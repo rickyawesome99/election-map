@@ -403,7 +403,7 @@ export const SOURCE_GROUPS: SourceGroup[] = [
     sources: [
       {
         name: "U.S. Census Geocoder", url: "https://geocoding.geo.census.gov/", kind: "service",
-        uses: [{ data: "Coordinates to congressional and state legislative districts in the District Finder, and its fallback address search", where: "app/api/districts/route.ts" }],
+        uses: [{ data: "Coordinates to congressional and state legislative districts in the District Finder, its address search, and street-address suggestions while typing", where: "app/api/districts/route.ts · app/api/address-suggest/route.ts" }],
       },
       {
         name: "OpenStreetMap Nominatim", url: "https://nominatim.openstreetmap.org/", kind: "service",
@@ -411,7 +411,7 @@ export const SOURCE_GROUPS: SourceGroup[] = [
       },
       {
         name: "Photon (Komoot) on OpenStreetMap data", url: "https://photon.komoot.io/", kind: "service",
-        uses: [{ data: "Address suggestions while typing in the District Finder", where: "components/DistrictFinder.tsx" }],
+        uses: [{ data: "Street, town and landmark suggestions while typing in the District Finder and the precinct map", where: "lib/geocode.ts" }],
       },
       {
         name: "OpenFreeMap basemaps on OpenStreetMap data", url: "https://openfreemap.org/", kind: "service",

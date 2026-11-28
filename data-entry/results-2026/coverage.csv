@@ -2,8 +2,8 @@ state,office,expected,found,missing,not_in_roster,source,not_on_ballot,flagged,w
 AL,senate,1,1,,,civicAPI,0,0,1,0,,
 AL,governor,1,1,,,civicAPI,0,0,1,0,,
 AL,house,7,7,,,civicAPI,0,0,7,0,,
-AL,state_house,105,105,,,civicAPI,0,105,69,0,,0.026
-AL,state_senate,35,35,,,civicAPI,0,35,19,0,,0.01
+AL,state_house,105,105,,,civicAPI,0,105,69,0,,0.677
+AL,state_senate,35,35,,,civicAPI,0,35,19,0,,0.604
 AK,senate,1,1,,,civicAPI,0,0,1,0,,
 AK,governor,1,1,,,civicAPI,0,0,1,0,,
 AK,house,1,1,,,civicAPI,0,0,1,0,,
@@ -11,8 +11,8 @@ AK,state_house,40,40,,,AP via NYT (unofficial),0,40,0,0,,
 AK,state_senate,10,10,,,AP via NYT (unofficial),0,10,0,0,,
 AZ,governor,1,1,,,Arizona Secretary of State,0,0,1,1,0.0,
 AZ,house,9,9,,,Arizona Secretary of State,0,0,9,9,0.0,
-AZ,state_house,30,30,,,Arizona Secretary of State,0,0,30,30,0.0,1.71
-AZ,state_senate,30,30,,,Arizona Secretary of State,0,0,30,30,0.0,0.76
+AZ,state_house,30,30,,,Arizona Secretary of State,0,0,30,30,0.0,1.01
+AZ,state_senate,30,30,,,Arizona Secretary of State,0,0,30,30,0.0,0.651
 AR,senate,1,1,,,civicAPI,0,0,1,0,,
 AR,governor,1,1,,,civicAPI,0,0,1,0,,
 AR,house,4,4,,,civicAPI,0,0,4,0,,
@@ -20,17 +20,17 @@ AR,state_house,101,101,,,AP via NYT (unofficial)/civicAPI,0,1,100,0,,0.0
 AR,state_senate,18,18,,,civicAPI,0,0,18,0,,0.0
 CA,governor,1,1,,,civicAPI,0,0,1,0,,
 CA,house,52,52,,,civicAPI,0,0,52,0,,
-CA,state_house,80,80,,,civicAPI,0,0,80,0,,0.063
-CA,state_senate,20,20,,,civicAPI,0,0,20,0,,0.0
+CA,state_house,80,80,,,civicAPI,0,0,80,0,,0.03
+CA,state_senate,20,20,,,civicAPI,0,0,20,0,,0.033
 CO,senate,1,1,,,civicAPI,0,0,1,0,,
 CO,governor,1,1,,,civicAPI,0,0,1,0,,
 CO,house,8,8,,,civicAPI,0,0,8,0,,
-CO,state_house,65,65,,,civicAPI,0,0,65,0,,0.009
-CO,state_senate,21,21,,,civicAPI,0,0,21,0,,0.004
+CO,state_house,65,65,,,civicAPI,0,0,65,0,,0.137
+CO,state_senate,21,21,,,civicAPI,0,0,21,0,,0.089
 CT,governor,1,1,,,civicAPI,0,0,1,0,,
 CT,house,5,5,,,civicAPI,0,0,5,0,,
-CT,state_house,151,151,,,civicAPI,0,0,151,0,,14.512
-CT,state_senate,36,36,,,civicAPI,0,0,36,0,,5.093
+CT,state_house,151,151,,,civicAPI,0,0,151,0,,0.601
+CT,state_senate,36,36,,,civicAPI,0,0,36,0,,0.095
 DE,senate,1,1,,,civicAPI,0,0,1,0,,
 DE,house,1,1,,,civicAPI,0,0,1,0,,
 DE,state_house,41,41,,,AP via NYT (unofficial),0,41,0,0,,
@@ -57,16 +57,16 @@ ID,state_senate,35,35,,,Idaho Secretary of State,0,0,35,35,0.0,0.0
 IL,senate,1,1,,,civicAPI,0,0,1,0,,
 IL,governor,1,1,,,civicAPI,0,0,1,0,,
 IL,house,17,17,,,civicAPI,0,0,17,0,,
-IL,state_house,118,118,,,civicAPI,0,97,29,0,,0.253
-IL,state_senate,39,39,,,civicAPI,0,32,14,0,,0.132
+IL,state_house,118,118,,,civicAPI,0,97,29,0,,0.0
+IL,state_senate,39,39,,,civicAPI,0,32,14,0,,0.0
 IN,house,9,9,,,civicAPI,0,1,9,0,,
-IN,state_house,100,100,,,civicAPI,0,6,97,0,,1.812
+IN,state_house,100,100,,,civicAPI,0,8,97,0,,2.96
 IN,state_senate,25,25,,,civicAPI,0,1,25,0,,0.953
 IA,senate,1,1,,,civicAPI,0,0,1,0,,
 IA,governor,1,1,,,civicAPI,0,0,1,0,,
 IA,house,4,4,,,civicAPI,0,0,4,0,,
-IA,state_house,100,100,,,civicAPI,0,2,100,0,,0.801
-IA,state_senate,25,25,,,civicAPI,0,0,25,0,,0.484
+IA,state_house,100,100,,,civicAPI,0,2,100,0,,1.332
+IA,state_senate,25,25,,,civicAPI,0,0,25,0,,0.187
 KS,senate,1,1,,,civicAPI,0,0,1,0,,
 KS,governor,1,1,,,civicAPI,0,0,1,0,,
 KS,house,4,4,,,civicAPI,0,0,4,0,,
@@ -82,12 +82,12 @@ LA,state_house,1,1,,,AP via NYT (unofficial),0,1,0,0,,
 ME,senate,1,1,,,civicAPI,0,0,1,0,,
 ME,governor,1,1,,,civicAPI,0,0,1,0,,
 ME,house,2,2,,,civicAPI,0,0,2,0,,
-ME,state_house,151,151,,,civicAPI,0,14,151,0,,43.682
+ME,state_house,151,151,,,civicAPI,0,11,151,0,,43.682
 ME,state_senate,35,35,,,civicAPI,0,8,35,0,,15.577
 MD,governor,1,1,,,civicAPI,0,0,1,0,,
 MD,house,8,8,,,civicAPI,0,0,8,0,,
-MD,state_house,71,71,,,civicAPI,0,8,64,0,,0.676
-MD,state_senate,47,47,,,civicAPI,0,6,43,0,,0.643
+MD,state_house,71,71,,,civicAPI,0,8,64,0,,1.592
+MD,state_senate,47,47,,,civicAPI,0,6,43,0,,1.164
 MA,senate,1,1,,,civicAPI,0,0,1,0,,
 MA,governor,1,1,,,civicAPI,0,0,1,0,,
 MA,house,9,9,,,civicAPI,0,0,9,0,,
@@ -97,7 +97,7 @@ MI,senate,1,1,,,civicAPI,0,0,1,0,,
 MI,governor,1,1,,,civicAPI,0,0,1,0,,
 MI,house,13,13,,,civicAPI,0,0,13,0,,
 MI,state_house,110,110,,,AP via NYT (unofficial)/civicAPI,0,70,71,0,,76.307
-MI,state_senate,38,38,,,AP via NYT (unofficial)/civicAPI,0,28,31,0,,2.173
+MI,state_senate,38,38,,,AP via NYT (unofficial)/civicAPI,0,28,31,0,,0.578
 MN,senate,1,1,,,Minnesota Secretary of State,0,0,1,1,0.0,
 MN,governor,1,1,,,Minnesota Secretary of State,0,0,1,1,0.0,
 MN,house,8,8,,,Minnesota Secretary of State,0,0,8,8,0.0,
@@ -109,8 +109,8 @@ MS,state_house,2,2,,,civicAPI,0,2,1,0,,0.0
 MO,house,8,8,,,civicAPI,0,0,8,0,,
 MO,state_house,163,163,,,civicAPI,0,163,0,0,,10.52
 MO,state_senate,17,17,,,civicAPI,0,17,0,0,,0.0
-MT,senate,1,1,,,Montana Secretary of State,0,0,1,0,0.001,
-MT,house,2,2,,,Montana Secretary of State,0,0,2,0,0.006,
+MT,senate,1,1,,,Montana Secretary of State,0,0,1,0,0.0,
+MT,house,2,2,,,Montana Secretary of State,0,0,2,0,0.0,
 MT,state_house,100,100,,,Montana Secretary of State,0,0,100,0,,1.548
 MT,state_senate,25,25,,,Montana Secretary of State,0,0,25,0,,1.129
 NE,senate,1,1,,,civicAPI,0,0,1,0,,
@@ -131,12 +131,12 @@ NJ,house,12,12,,,civicAPI,0,0,12,0,,
 NM,senate,1,1,,,civicAPI,0,0,1,0,,
 NM,governor,1,1,,,civicAPI,0,0,1,0,,
 NM,house,3,3,,,civicAPI,0,0,3,0,,
-NM,state_house,70,70,,,civicAPI,0,0,70,0,,0.203
+NM,state_house,70,70,,,civicAPI,0,0,70,0,,0.0
 NM,state_senate,1,1,,,civicAPI,0,0,1,0,,0.0
 NY,governor,1,1,,,civicAPI,0,0,1,0,,
 NY,house,26,26,,,civicAPI,0,0,26,0,,
-NY,state_house,150,150,,,civicAPI,0,14,150,0,,19.112
-NY,state_senate,63,63,,,civicAPI,0,8,63,0,,18.3
+NY,state_house,150,150,,,civicAPI,0,18,150,0,,19.112
+NY,state_senate,63,63,,,civicAPI,0,10,63,0,,18.3
 NC,senate,1,1,,,North Carolina State Board of Elections,0,0,1,1,0.0,
 NC,house,14,14,,,North Carolina State Board of Elections,0,0,14,14,0.0,
 NC,state_house,120,120,,,North Carolina State Board of Elections,0,0,120,120,0.0,0.043
@@ -147,8 +147,8 @@ ND,state_senate,24,24,,,civicAPI,0,0,24,0,,0.0
 OH,senate,1,1,,,civicAPI,0,0,1,0,,
 OH,governor,1,1,,,civicAPI,0,0,1,0,,
 OH,house,15,15,,,civicAPI,0,0,15,0,,
-OH,state_house,99,99,,,civicAPI,0,33,99,0,,4.599
-OH,state_senate,17,17,,,civicAPI,0,5,17,0,,4.136
+OH,state_house,99,99,,,civicAPI,0,46,99,0,,4.599
+OH,state_senate,17,17,,,civicAPI,0,8,17,0,,4.136
 OK,senate,1,1,,,civicAPI,0,1,1,0,,
 OK,governor,1,1,,,civicAPI,0,1,1,0,,
 OK,house,5,5,,,civicAPI,0,1,5,0,,
@@ -198,9 +198,9 @@ VT,state_senate,16,16,,,AP via NYT (unofficial),0,16,0,0,,
 VA,senate,1,1,,,civicAPI,0,0,1,0,,
 VA,house,11,11,,,civicAPI,0,0,11,0,,
 VA,state_house,1,1,,,civicAPI,0,0,1,0,,0.0
-WA,house,10,10,,,Washington Secretary of State,0,4,10,10,0.173,
-WA,state_house,98,98,,,Washington Secretary of State,0,37,98,98,0.955,0.31
-WA,state_senate,24,24,,,Washington Secretary of State,0,13,24,24,1.024,0.256
+WA,house,10,10,,,Washington Secretary of State,0,4,10,10,0.407,
+WA,state_house,98,98,,,Washington Secretary of State,0,43,98,98,1.503,0.0
+WA,state_senate,24,24,,,Washington Secretary of State,0,14,24,24,1.018,0.0
 WV,senate,1,1,,,civicAPI,0,0,1,0,,
 WV,house,2,2,,,civicAPI,0,0,2,0,,
 WV,state_house,100,100,,,civicAPI,0,2,100,0,,7.587

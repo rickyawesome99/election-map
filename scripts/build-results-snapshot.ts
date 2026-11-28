@@ -143,10 +143,10 @@ function holdBackDrops(all: RacePrior[], raw: Map<number, Payload>): Map<number,
  *  the feed never sends (it stays on first choices). dem / rep are the slots' final-round votes; exhausted ballots
  *  drop out of the total. County rows stay first-choice: the Division prints no rounds by county.
  *  Source: Division of Elections RCV Detailed Report, https://www.elections.alaska.gov/enr/26GENR/results/RCV-USRep.pdf
- *  (unofficial, tabulated 2026-11-18; certification targeted 2026-11-25, recheck then). Senate and governor were
+ *  (marked "Official results" when read 2026-11-28; the unofficial 2026-11-18 run had 140,346 to 132,961). Senate and governor were
  *  won on first choices, so they need no entry. */
 const RCV_FINAL_ROUND: Record<string, { dem: number; rep: number; candidates: string }> = {
-  "house|0201": { dem: 132961, rep: 140346, candidates: "Nick Begich III (Republican) 140346; Bill Hill (Nonpartisan) 132961" },
+  "house|0201": { dem: 133044, rep: 140412, candidates: "Nick Begich III (Republican) 140412; Bill Hill (Nonpartisan) 133044" },
 };
 
 async function main() {

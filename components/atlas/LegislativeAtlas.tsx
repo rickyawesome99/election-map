@@ -132,8 +132,9 @@ function boxTip(d: AtlasDistrict, mode: ColorMode, year: number | null, election
     const res = d.result2026;
     if (!res) return { heading, lines: [{ label: `Not on the ${electionYear} ballot`, value: d.nextElection ? `next ${d.nextElection}` : undefined }] };
     const lines: BoxTipLine[] = res.races.flatMap((r) => r.candidates.map((c) => ({
-      label: c.name, color: PARTY_TEXT[c.party],
-      sub: [c.winner ? "won" : "", r.special ? "special" : r.post ? `pos. ${r.post}` : "", c.incumbent ? "inc." : ""].filter(Boolean).join(" · ") || undefined,
+      // The winner carries a check in the party colour, as on the district map's card.
+      label: `${c.name}${c.winner ? " ✓" : ""}`, color: PARTY_TEXT[c.party],
+      sub: [r.special ? "special" : r.post ? `pos. ${r.post}` : "", c.incumbent ? "inc." : ""].filter(Boolean).join(" · ") || undefined,
       value: c.votes == null ? "—" : c.votes.toLocaleString(),
     })));
     const counted = res.races.length === 1 ? res.races[0].counted : null;

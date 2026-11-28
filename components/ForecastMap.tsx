@@ -33,7 +33,6 @@ import { CategoryPill, STANDFIRST_TITLE_STYLE } from "./StandfirstHeader";
 // code on the site and none of them is needed on the forecast tabs.
 const tabLoading = () => <div className="py-10 text-center text-xs" style={{ color: "var(--app-text-muted)" }}>Loading…</div>;
 const NationalCountyMap = dynamic(() => import("./NationalCountyMap"), { loading: tabLoading });
-const DistrictFinder = dynamic(() => import("./DistrictFinder"), { loading: tabLoading });
 
 const STATES_URL = "https://cdn.jsdelivr.net/npm/us-atlas@3/states-10m.json";
 // The shoreline-clipped, simplified 2026 district file the TPL hub map uses (see the header comment
@@ -153,7 +152,7 @@ function ChamberParamSync({ onChamber }: { onChamber: (type: RaceType) => void }
   return null;
 }
 
-type TopLevelTab = "forecast" | "states" | "historical" | "district-finder";
+type TopLevelTab = "forecast" | "states" | "historical";
 
 
 export type ForecastMapProps = {
@@ -598,7 +597,6 @@ export default function ForecastMap({
                 <ForecastRaceCards races={races} basePath={`/${raceType}`} showSpecialBadge={raceType === "senate"} />
               </div>
             )}
-            {activeTab === "district-finder" && <DistrictFinder />}
           </>
         ), [activeTab, raceType, races])}
 

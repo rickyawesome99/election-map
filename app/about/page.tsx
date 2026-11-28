@@ -48,7 +48,7 @@ export default function AboutPage() {
               { term: <A href="/model">TPL</A>, def: "True Partisan Lean: each state's, district's and county's lean once candidates, incumbency and money are accounted for, plus each candidate's record against it." },
               { term: <A href="/analysis">Analysis</A>, def: "Turnout, pollster ratings, the election calendar, and this forecast set against other forecasters." },
               { term: <A href="/methodology">Methodology</A>, def: "How every number is calculated, with backtests, a change log and the full list of sources." },
-              { term: <A href="/district-finder">District Finder</A>, def: "Enter an address to see who represents it and which of those seats are on the ballot this year." },
+              { term: <A href="/district-finder">District Finder</A>, def: "Enter an address to see every seat it is represented in, who holds each, how its last election went, and the results in its precinct." },
             ]} />
           </div>
         </Section>

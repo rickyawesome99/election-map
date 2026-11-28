@@ -28,6 +28,10 @@ import FinalForecastPill from "@/components/FinalForecastPill";
 import { StatePill, OfficePill, HeldPill, PILL } from "@/components/RaceHeroPills";
 import { RaceRail, DistrictLocatorMap, StateLocatorMap, type SwitcherDistrict, type RailItem } from "@/components/RaceLocator";
 import { ABBR_TO_FIPS } from "@/lib/fips";
+import StateTplTrendSection from "@/components/state/StateTplTrendSection";
+import { calculateDistrictModel, getTplFit } from "@/lib/tplCompute";
+import { tplOverTime } from "@/lib/modelSlices";
+import { districtLeanTrend } from "@/lib/leanTrend";
 
 
 function statewideRaceHref(stateAbbr: string, raceName: string, year: number): string | undefined {
@@ -121,6 +125,10 @@ export default async function HousePage({ params }: { params: Promise<{ id: stri
   const fundraisingSource = card.fundraisingSource;
   const financeDetail = card.financeDetail;
   const districtTpl = card.tpl;
+  // District TPL trend: today's live TPL (not the frozen 2026 forecast's), same as /states/[id].
+  const tplDistrictId = parseInt(race.id, 10).toString();
+  const districtModel = calculateDistrictModel(tplDistrictId);
+  const tplE = getTplFit().E;
   const moneyTerm = card.moneyTerm;
   const fundraisingPts = moneyTerm.pts;
   const gb = card.gb;
@@ -423,6 +431,18 @@ export default async function HousePage({ params }: { params: Promise<{ id: stri
               ]}
             />
           </section>
+
+          <StateTplTrendSection
+            abbr={stateAbbr}
+            name={race.name}
+            title="District TPL trend"
+            href={`/model/${stateAbbr.toLowerCase()}#${race.name.toLowerCase()}`}
+            className=""
+            tpl={districtModel.races.length > 0 && Number.isFinite(districtModel.tpl) ? districtModel.tpl : null}
+            yearAggregations={districtModel.yearAggregations.map((a) => ({ ...a, env: tplE[a.year] ?? 0 }))}
+            overTime={tplOverTime(districtModel)}
+            trend={districtLeanTrend(tplDistrictId)}
+          />
 
           {boundaryEntries.length > 0 && (
             <section>

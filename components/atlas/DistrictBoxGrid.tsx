@@ -5,7 +5,7 @@ import { useMapTooltip } from "@/lib/useMapTooltip";
 import type { Chamber } from "@/data/stateLegDistricts";
 import { shortDistrictName } from "@/lib/stateLegAtlas";
 import { flipBackground } from "@/components/FlipStripes";
-import { HOVER_LABEL, HoverBox, HoverFoot, HoverRow, HoverRows, HoverTitle, HoverTotal } from "@/components/StateLegHoverCard";
+import { HOVER_LABEL, HoverBox, HoverFigure, HoverFoot, HoverRow, HoverRows, HoverTitle, HoverTotal } from "@/components/StateLegHoverCard";
 
 export type BoxItem = {
   key: string;
@@ -36,13 +36,27 @@ export type BoxTip = {
 
 /** The hover card shared by the box grid and the seat strip. */
 function BoxTooltip({ tip, tooltipRef }: { tip: BoxTip; tooltipRef: React.Ref<HTMLDivElement> }) {
+  // A short bottom line (a margin, a lean, "D hold/gain") becomes the card's headline, as on the
+  // district map's card: the figure top right in the site serif, its label under the name. Longer
+  // ones ("3 D · 1 R · 1 I") keep the ruled row.
+  const headline = tip.total && tip.total.value.length <= 12 ? tip.total : undefined;
   return (
-    <HoverBox boxRef={tooltipRef}>
-      <HoverTitle>{tip.heading}</HoverTitle>
+    <HoverBox boxRef={tooltipRef} width={tip.lines.some((l) => l.sub) ? 250 : 228}>
+      {headline ? (
+        <div className={`flex items-center justify-between gap-3 ${tip.lines.length ? "mb-2" : ""}`}>
+          <div className="min-w-0">
+            <div className="text-[10.5px] font-bold uppercase tracking-[0.07em]" style={{ textWrap: "balance" }}>{tip.heading}</div>
+            <div className="mt-0.5 text-[10px] font-semibold uppercase tracking-[0.06em]" style={{ color: "var(--app-text-very-muted)" }}>{headline.label}</div>
+          </div>
+          <div className="shrink-0"><HoverFigure value={headline.value} color={headline.color} /></div>
+        </div>
+      ) : (
+        <HoverTitle>{tip.heading}</HoverTitle>
+      )}
       <HoverRows>
         {tip.lines.map((l, i) => <HoverRow key={i} label={l.label} value={l.value} color={l.color} sub={l.sub} />)}
       </HoverRows>
-      {tip.total && (
+      {tip.total && !headline && (
         <HoverTotal
           left={<span className={HOVER_LABEL} style={{ color: "var(--app-text-muted)" }}>{tip.total.label}</span>}
           right={<span className="text-[13px] font-bold" style={{ color: tip.total.color ?? "var(--app-text-primary)" }}>{tip.total.value}</span>}

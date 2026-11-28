@@ -273,16 +273,18 @@ function AnalysisSkeleton() {
 
 function FinderSkeleton() {
   return (
-    <div className="px-4 pt-3 sm:px-6">
-      <div className="relative h-[calc(100svh-8rem)] w-full overflow-hidden rounded-xl" style={{ border: "1px solid var(--app-border)" }}>
-        <Sk className="absolute inset-0 rounded-none" />
-        <div className="absolute left-3 top-3 flex gap-2">
-          <div className="h-11 w-64 max-w-[60vw] rounded-md" style={{ background: "var(--app-panel)", border: "1px solid var(--app-border)" }} />
-          <div className="h-11 w-20 rounded-md" style={{ background: "var(--app-panel)", border: "1px solid var(--app-border)" }} />
+    <>
+      <div className="mx-auto max-w-7xl px-4 pt-3 sm:px-6">
+        <div className="flex max-w-2xl gap-2">
+          <div className="h-[38px] flex-1 rounded-lg" style={{ background: "var(--app-panel)", border: "1px solid var(--app-border)" }} />
+          <Sk className="h-[38px] w-24 rounded-lg" />
         </div>
-        <div className="absolute bottom-4 left-1/2 -translate-x-1/2"><LoadingText>Loading the map…</LoadingText></div>
+        <div className="relative mt-3 h-[min(68svh,720px)] min-h-[340px] w-full overflow-hidden rounded-xl lg:h-[calc(100svh_-_9rem)] lg:min-h-[420px]" style={{ border: "1px solid var(--app-border)" }}>
+          <Sk className="absolute inset-0 rounded-none" />
+          <div className="absolute bottom-4 left-1/2 -translate-x-1/2"><LoadingText>Loading the map…</LoadingText></div>
+        </div>
       </div>
-    </div>
+    </>
   );
 }
 

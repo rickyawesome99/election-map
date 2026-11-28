@@ -6,7 +6,7 @@ import { TplOverTime } from "@/components/tpl/TplOverTime";
 import type { TplAsOf } from "@/components/tpl/types";
 
 /**
- * A snapshot of the state's TPL page: three headline figures (today's TPL, the latest cycle's
+ * A snapshot of a state's (or, on /house/[id], a district's) TPL page: three headline figures (today's TPL, the latest cycle's
  * blended vote, the 2020–24 presidential trend) and that page's own "TPL over time" graph.
  */
 
@@ -24,7 +24,7 @@ function Figure({ label, value, sub }: { label: string; value: number; sub?: Rea
   );
 }
 
-export default function StateTplTrendSection({ abbr, name, tpl, yearAggregations, overTime, trend }: { abbr: string; name: string; tpl: number | null; yearAggregations: YearAggregation[]; overTime: TplAsOf[]; trend?: { last: number; prior: number | null } | null }) {
+export default function StateTplTrendSection({ abbr, name, tpl, yearAggregations, overTime, trend, title = "State TPL trend", href, className = "mt-8" }: { abbr: string; name: string; tpl: number | null; yearAggregations: YearAggregation[]; overTime: TplAsOf[]; trend?: { last: number; prior: number | null } | null; title?: string; href?: string; className?: string }) {
   const points = yearAggregations
     .filter((y) => y.racesPresent.length > 0)
     .sort((a, b) => a.year - b.year)
@@ -40,12 +40,12 @@ export default function StateTplTrendSection({ abbr, name, tpl, yearAggregations
   const latest = points[points.length - 1];
 
   return (
-    <section id="tpl-trend" className="mt-8 scroll-mt-20">
+    <section id="tpl-trend" className={`${className} scroll-mt-20`}>
       <div className="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-1.5 sm:gap-3 pb-3 mb-1" style={{ borderBottom: "2px solid var(--app-text-primary)" }}>
         <div className="flex flex-col sm:flex-row sm:items-baseline gap-1.5 sm:gap-3">
-          <h2 className="text-[11px] uppercase tracking-wider font-bold" style={{ color: "var(--app-text-muted)" }}>State TPL trend</h2>
+          <h2 className="text-[11px] uppercase tracking-wider font-bold" style={{ color: "var(--app-text-muted)" }}>{title}</h2>
         </div>
-        <Link href={`/model/${abbr.toLowerCase()}`} prefetch={false} className="text-xs font-semibold underline underline-offset-2 hover:opacity-80" style={{ color: "var(--app-text-muted)" }}>Full calculation</Link>
+        <Link href={href ?? `/model/${abbr.toLowerCase()}`} prefetch={false} className="text-xs font-semibold underline underline-offset-2 hover:opacity-80" style={{ color: "var(--app-text-muted)" }}>Full calculation</Link>
       </div>
 
       <div className="grid grid-cols-3 gap-x-4 pt-3.5 sm:max-w-2xl sm:gap-x-6">

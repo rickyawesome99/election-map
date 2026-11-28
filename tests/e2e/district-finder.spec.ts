@@ -7,7 +7,8 @@ const LIVE = { tag: "@live-census" };
 
 // /district-finder: the address search must survive either geocoder failing. A street address is
 // answered by the Census (through /api/districts) with Nominatim as its fallback, a place name the
-// other way round; the suggestion list is fed by a stubbed Photon response.
+// other way round. The suggestion list is fed by the Census (through /api/address-suggest) for a
+// street address and by Photon for everything else; both are stubbed here.
 
 const ADDRESS = "350 Fifth Ave, New York, NY";
 
@@ -16,6 +17,9 @@ async function openFinder(page: Page) {
   await page.goto("/district-finder");
   await expect(page.locator("canvas.maplibregl-canvas")).toBeVisible({ timeout: 20_000 });
 }
+
+// The result section's U.S. House seat, named with its district.
+const houseSeat = (page: Page, district: string) => page.locator("#finder-result").getByText(district, { exact: true });
 
 async function search(page: Page, address: string) {
   await openFinder(page);
@@ -27,8 +31,8 @@ test("a street address is answered by the Census geocoder with Nominatim down", 
   await page.route("https://nominatim.openstreetmap.org/**", (route) => route.abort());
   await page.route("https://photon.komoot.io/**", (route) => route.fulfill({ json: { features: [] } }));
   await search(page, ADDRESS);
-  await expect(page.getByText("350 5th Ave, New York, NY 10118")).toBeVisible({ timeout: 25_000 });
-  await expect(page.getByText("US House · NY-12")).toBeVisible();
+  await expect(page.getByRole("heading", { name: "350 5th Ave, New York, NY 10118" })).toBeVisible({ timeout: 25_000 });
+  await expect(houseSeat(page, "NY-12")).toBeVisible();
 });
 
 test("a street address falls back to Nominatim when the Census lookup fails", LIVE, async ({ page }) => {
@@ -40,7 +44,7 @@ test("a street address falls back to Nominatim when the Census lookup fails", LI
   });
   await page.route("https://photon.komoot.io/**", (route) => route.fulfill({ json: { features: [] } }));
   await search(page, ADDRESS);
-  await expect(page.getByText("US House · NY-12")).toBeVisible({ timeout: 25_000 });
+  await expect(houseSeat(page, "NY-12")).toBeVisible({ timeout: 25_000 });
   expect(nominatimCalls).toBe(1);
 });
 
@@ -48,28 +52,60 @@ test("a place name falls back to the Census geocoder when Nominatim finds nothin
   await page.route("https://nominatim.openstreetmap.org/**", (route) => route.fulfill({ json: [] }));
   await page.route("https://photon.komoot.io/**", (route) => route.fulfill({ json: { features: [] } }));
   await search(page, "Empire State Building, 350 Fifth Ave, New York, NY");
-  await expect(page.getByText("US House · NY-12")).toBeVisible({ timeout: 25_000 });
+  await expect(houseSeat(page, "NY-12")).toBeVisible({ timeout: 25_000 });
 });
 
-test("suggestions come from Photon, US results only, and never from Nominatim", async ({ page }) => {
+const PHOTON_FEATURES = [
+  { properties: { countrycode: "US", type: "house", name: "Empire State Building", housenumber: "350", street: "5th Avenue", city: "New York", state: "New York", postcode: "10118" }, geometry: { coordinates: [-73.9857, 40.7484] } },
+  { properties: { countrycode: "CA", type: "house", name: "350 5th Avenue", housenumber: "350", street: "5th Avenue", city: "Calgary", state: "Alberta" }, geometry: { coordinates: [-114.07, 51.05] } },
+  { properties: { countrycode: "US", type: "city", name: "Springfield", county: "Sangamon", state: "Illinois" }, geometry: { coordinates: [-89.64, 39.8] } },
+];
+
+test("place suggestions come from Photon, US results only, and never from Nominatim", async ({ page }) => {
   let nominatimCalls = 0;
   await page.route("https://nominatim.openstreetmap.org/**", (route) => { nominatimCalls++; return route.abort(); });
+  await page.route("https://photon.komoot.io/**", (route) => route.fulfill({ json: { features: PHOTON_FEATURES } }));
+  await openFinder(page);
+  await page.getByPlaceholder("Enter any US address").pressSequentially("spring", { delay: 30 });
+  const items = page.locator("#finder-suggestions li");
+  await expect(items).toHaveText([/^350 5th Avenue, New York, NY 10118/, /^Springfield, IL/]);
+  expect(nominatimCalls).toBe(0);
+});
+
+test("with a house number typed, Census addresses lead and the same address from Photon is not repeated", async ({ page }) => {
+  await page.route("**/api/address-suggest?*", (route) =>
+    route.fulfill({ json: { suggestions: [{ address: "350 5th Ave, New York, NY 10118", lat: 40.74785, lng: -73.98508, state: "NY", zip: "10118" }] } }),
+  );
   await page.route("https://photon.komoot.io/**", (route) =>
     route.fulfill({
       json: {
         features: [
-          { properties: { countrycode: "US", name: "Empire State Building", housenumber: "350", street: "5th Avenue", city: "New York", state: "New York" } },
-          { properties: { countrycode: "CA", name: "350 5th Avenue", housenumber: "350", street: "5th Avenue", city: "Calgary", state: "Alberta" } },
-          { properties: { countrycode: "US", name: "Springfield", city: "Springfield", state: "Illinois" } },
+          ...PHOTON_FEATURES,
+          { properties: { countrycode: "US", type: "street", name: "Fifth Avenue", city: "Gloversville", state: "New York", postcode: "12078" }, geometry: { coordinates: [-74.3378, 43.0577] } },
         ],
       },
     }),
   );
   await openFinder(page);
-  await page.getByPlaceholder("Enter any US address").pressSequentially("350 fifth", { delay: 30 });
-  const items = page.locator("form ul li");
-  await expect(items).toHaveText(["350 5th Avenue, New York, New York", "Springfield, Illinois"]);
-  expect(nominatimCalls).toBe(0);
+  await page.getByPlaceholder("Enter any US address").pressSequentially("350 fifth ave new york", { delay: 20 });
+  const items = page.locator("#finder-suggestions li");
+  // The Census match, then the reader's number on another Fifth Avenue; the Springfield city is not an address.
+  await expect(items).toHaveText([/^350 5th Ave, New York, NY 10118/, /^350 Fifth Avenue, Gloversville, NY 12078/]);
+});
+
+test("picking a suggestion looks it up at once and closes the list", LIVE, async ({ page }) => {
+  await page.route("**/api/address-suggest?*", (route) =>
+    route.fulfill({ json: { suggestions: [{ address: "350 5th Ave, New York, NY 10118", lat: 40.74785, lng: -73.98508, state: "NY", zip: "10118" }] } }),
+  );
+  await page.route("https://photon.komoot.io/**", (route) => route.fulfill({ json: { features: [] } }));
+  await openFinder(page);
+  await page.getByPlaceholder("Enter any US address").pressSequentially("350 fifth ave new york", { delay: 20 });
+  await page.locator("#finder-suggestions li").first().click();
+  await expect(page.getByRole("heading", { name: "350 5th Ave, New York, NY 10118" })).toBeVisible({ timeout: 25_000 });
+  await expect(houseSeat(page, "NY-12")).toBeVisible();
+  await expect(page.locator("#finder-suggestions")).toHaveCount(0);
+  // The precinct is found from the precinct tiles and named in its own section.
+  await expect(page.locator("#finder-result").getByText("AD 75 ED 15")).toBeVisible({ timeout: 25_000 });
 });
 
 // Linn, Osage County: MO-03 on the 2022 lines Missouri votes on, but MO-05 in the Census's current
@@ -99,8 +135,7 @@ for (const [address, was, label, href] of [
 test("a redrawn-state search links to the race page for the 2026 district", LIVE, async ({ page }) => {
   await page.route("https://photon.komoot.io/**", (route) => route.fulfill({ json: { features: [] } }));
   await search(page, "301 W 2nd St, Austin, TX");
-  const row = page.getByRole("link", { name: /US House · TX-10/ });
-  await expect(row).toBeVisible({ timeout: 25_000 });
-  await row.click();
+  await expect(houseSeat(page, "TX-10")).toBeVisible({ timeout: 25_000 });
+  await page.locator("#finder-result").getByRole("link", { name: "U.S. House" }).click();
   await expect(page).toHaveURL(/\/house\/tx-10$/);
 });
