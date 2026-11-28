@@ -3,7 +3,7 @@
 // headline figures.
 
 import { candidateSlug } from "@/lib/candidateSlug";
-import type { RaceType, WarOffice, WarSlim } from "./types";
+import type { RaceType, WarOffice } from "./types";
 
 export function fmt2(v: number | null | undefined): string {
   if (v == null) return "—";

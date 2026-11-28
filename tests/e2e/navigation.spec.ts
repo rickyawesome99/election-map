@@ -1,9 +1,11 @@
 import { expect, test, type Page } from "@playwright/test";
 
 const RACE_PAGE = /\/senate\/[a-z]{2}\d?$/;
+// The pinned card's footer link ("Go to Alabama →"; the arrow is aria-hidden).
+const PIN_LINK = /^Go to /;
 
 // A mouse click on a forecast-map state goes straight to its race page; a tap (phones and tablets)
-// opens the preview card with a "Race page →" link instead. Presses walk the interactive features
+// opens the pinned hover card with a "Go to {state} →" link instead. Presses walk the interactive features
 // until one of those has happened, since some bounding-box points fall outside irregular shapes.
 async function openFirstInteractiveMapFeature(page: import("@playwright/test").Page, projectName: string) {
   const mobile = projectName.includes("mobile");
@@ -24,7 +26,7 @@ async function openFirstInteractiveMapFeature(page: import("@playwright/test").P
       if (mobile) await page.touchscreen.tap(x, y);
       else await page.mouse.click(x, y);
       try {
-        if (mobile) await expect(page.getByRole("link", { name: "Race page →" }).first()).toBeVisible({ timeout: 250 });
+        if (mobile) await expect(page.getByRole("link", { name: PIN_LINK }).first()).toBeVisible({ timeout: 250 });
         else await expect(page).toHaveURL(RACE_PAGE, { timeout: 500 });
         return;
       } catch {
@@ -37,7 +39,7 @@ async function openFirstInteractiveMapFeature(page: import("@playwright/test").P
 
 async function expectRaceOpened(page: import("@playwright/test").Page, projectName: string) {
   if (projectName.includes("mobile")) {
-    const moreInfo = page.getByRole("link", { name: "Race page →" }).first();
+    const moreInfo = page.getByRole("link", { name: PIN_LINK }).first();
     await expect(moreInfo).toBeVisible();
     await expect(moreInfo).toHaveAttribute("href", /^\/senate\/[a-z]{2}\d?$/);
   } else {
