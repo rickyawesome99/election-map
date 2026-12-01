@@ -9,7 +9,7 @@ import { stateLegDistricts, UNICAMERAL_STATES, type Chamber, type StateLegDistri
 import { stateLegCandidates2026 } from "@/data/stateLegCandidates2026";
 import { stateLegOutgoing2026 } from "@/data/stateLegOutgoing2026";
 import { candidateSlug } from "./candidateSlug";
-import { districtHash, resultMargin, shortDistrictName } from "./stateLegAtlas";
+import { districtPath, resultMargin, shortDistrictName } from "./stateLegAtlas";
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import { STATE_LEG_DISPLAY_NAME, STATE_LEG_IDENTITY_MERGE, STATE_LEG_IDENTITY_SPLIT } from "@/data/stateLegCandidateIdentityOverrides";
@@ -351,7 +351,7 @@ function buildIndex() {
       const raceBase = (d: StateLegDistrict | undefined, key: string) => ({
         abbr, stateId: state.id, stateName: state.name, chamber, chamberLabel: chLabel,
         district: key, districtShort: shortDistrictName(chamber, key), districtLabel: d?.label ?? `District ${key}`,
-        href: `/states/${state.id}/legislature/${chamber}${districtHash(chamber, key)}`,
+        href: districtPath(state.id, chamber, key),
       });
 
       // Past generals.
@@ -452,9 +452,9 @@ function buildIndex() {
     const party = races[0]?.party ?? "O";
     pages.set(slug, {
       name, slug, party, abbr: p.abbr, stateId: state.id, stateName: state.name,
-      position: p.position?.label, positionHref: p.position ? `/states/${state.id}/legislature/${p.position.chamber}${districtHash(p.position.chamber, p.position.district)}` : undefined,
+      position: p.position?.label, positionHref: p.position ? districtPath(state.id, p.position.chamber, p.position.district) : undefined,
       positionChamber: p.position?.chamber, positionDistrict: p.position?.district,
-      outgoing2026: p.outgoing ? { ...p.outgoing, districtShort: shortDistrictName(p.outgoing.chamber, p.outgoing.district), href: `/states/${state.id}/legislature/${p.outgoing.chamber}${districtHash(p.outgoing.chamber, p.outgoing.district)}` } : undefined,
+      outgoing2026: p.outgoing ? { ...p.outgoing, districtShort: shortDistrictName(p.outgoing.chamber, p.outgoing.district), href: districtPath(state.id, p.outgoing.chamber, p.outgoing.district) } : undefined,
       races, wins: past.filter((r) => r.winner === true).length, losses: past.filter((r) => r.winner === false).length, spellings,
     });
     bySlug.set(slug, slug);

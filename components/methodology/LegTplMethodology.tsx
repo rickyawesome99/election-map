@@ -75,7 +75,7 @@ export default function LegTplMethodology() {
 
       {ex && (
         <Section id="example" kicker="Worked example · live" title="Pennsylvania State House District 151"
-          lede={<>District page: {link("/states/pa/legislature/house#hd-151", "PA House 151")}.</>}>
+          lede={<>District page: {link("/states/pa/legislature/house/151", "PA House 151")}.</>}>
           <Block label="Year aggregation" meta="margin before the environment · WRS after">
             <DataTable head={["Year", "Offices", "Margin", "Env", "WRS", "Weight"]} align="llrrrr"
               rows={[...ex.years].sort((a, b) => b.year - a.year).map((y) => [y.year, y.racesPresent.join(" "), <M key="m" v={y.WRS + y.env} />, (-y.env).toFixed(1), <M key="w" v={y.WRS} />, `${Math.round(y.finalWeight * 100)}%`])} />

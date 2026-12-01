@@ -97,8 +97,8 @@ export async function generateMetadata({ params }: { params: Promise<{ id: strin
   const { id } = await params;
   const race = senateData.find((r) => senateUrlId(r.id) === id.toLowerCase());
   if (race) return {
-    title: `${race.name} Senate Race — ${electionYear} Forecast`,
-    description: `${electionYear} Senate forecast for ${race.name}: ${forecastRace(race).rating}, ${Math.round(forecastRace(race).probability * 100)}% Democratic win probability`,
+    title: `${race.name} — U.S. Senate Seat`,
+    description: `Who holds this ${race.name} Senate seat, the ${electionYear} result, its partisan lean and every result since 2016, with the final ${electionYear} forecast.`,
   };
   const noEl = senateNoElection.find((e) => e.abbr.toLowerCase() === id.toLowerCase());
   if (noEl) return { title: `${noEl.state} Senate — No Election in ${electionYear}` };

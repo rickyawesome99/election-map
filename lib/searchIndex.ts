@@ -14,7 +14,7 @@ import { getAllCandidateSlugs, getCandidatePage } from "@/lib/candidateIndex";
 import { pastElectionSearchEntries } from "@/lib/pastElections";
 import { stateLegDistricts, UNICAMERAL_STATES } from "@/data/stateLegDistricts";
 import { statesData } from "@/data/statesData";
-import { districtHash, shortDistrictName } from "@/lib/stateLegAtlas";
+import { districtPath, shortDistrictName } from "@/lib/stateLegAtlas";
 import { getAllStateLegCandidatePages } from "@/lib/stateLegCandidateIndex";
 import type { LegislatorSearchRow } from "@/lib/searchQuery";
 
@@ -160,7 +160,7 @@ function buildIndex(): SearchEntry[] {
           kind: "seat",
           label: `${state.name} ${chamberLabel} District ${d.number}`,
           sublabel: `State legislative district${members ? ` · ${members}` : ""}`,
-          href: `/states/${state.id}/legislature/${chamber}${districtHash(chamber, d.number)}`,
+          href: districtPath(state.id, chamber, d.number),
           terms: `${state.name} ${state.abbr} ${chamberLabel} ${chamber === "house" ? "hd" : "sd"} ${d.number} district legislature legislative ${members}`.toLowerCase(),
         });
       }

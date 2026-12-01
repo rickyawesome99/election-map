@@ -27,7 +27,7 @@ function subscribeToHash(onChange: () => void): () => void {
 
 import { ELECTION_YEAR as electionYear } from "@/lib/electionYear";
 import { districtResultMargin, useStateLegResults } from "@/lib/useStateLegResults";
-import { districtHash } from "@/lib/stateLegAtlas";
+import { districtPath } from "@/lib/stateLegAtlas";
 import { districtDisplayLabel, isUnassignedResultKey } from "@/lib/stateLegDistrictKey";
 import { fmtMargin } from "@/lib/colorScale";
 
@@ -73,7 +73,7 @@ function SelectedDistrictPanel({
   result?: StateLegDistrictResult;
   resultsYear: number | null;
   onClose: () => void;
-  /** The district's page in the atlas (/states/[id]/legislature/[chamber]#hd-N). */
+  /** The district's page in the atlas (/states/[id]/legislature/[chamber]/[district]). */
   profileHref?: string;
 }) {
   const incumbents = district?.incumbents ?? [];
@@ -612,7 +612,7 @@ export default function StateLegSection({
       result={results?.[selectedKey]}
       resultsYear={activeYear}
       onClose={() => setSelectedKey(null)}
-      profileHref={`/states/${stateAbbr.toLowerCase()}/legislature/${activeChamber}${districtHash(activeChamber, selectedKey)}`}
+      profileHref={districtPath(stateAbbr, activeChamber, selectedKey)}
     />
   ) : null;
 
@@ -811,7 +811,7 @@ export default function StateLegSection({
           results={results}
           resultsYear={activeYear}
           resultsLoading={resultsLoading}
-          atlasHref={(key) => `/states/${stateAbbr.toLowerCase()}/legislature/${activeChamber}${districtHash(activeChamber, key)}`}
+          atlasHref={(key) => districtPath(stateAbbr, activeChamber, key)}
           candidateHref={(name) => `/candidates/${candidateSlug(name)}-${stateAbbr.toLowerCase()}`}
           viewMode={viewMode}
           selectedKey={selectedKey}

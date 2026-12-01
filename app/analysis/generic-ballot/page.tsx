@@ -9,7 +9,7 @@ import { fmtMargin, marginColor } from "@/lib/colorScale";
 import { genericBallotPopularVote } from "@/lib/final2026";
 
 export const metadata = {
-  title: `Generic Ballot vs Popular Vote — ${electionYear} Forecast`,
+  title: "Generic Ballot vs Popular Vote",
   description: "What the generic-ballot poll measures, three ways of counting the House popular vote it is compared with, how the two have lined up since 2016 in every state, and how the forecast turns this year's generic ballot into a House vote.",
 };
 

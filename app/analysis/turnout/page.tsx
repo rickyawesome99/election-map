@@ -6,7 +6,7 @@ import { impliedGenericBallot, projectionNational, projectionSummary } from "@/l
 import { COMPETITIVENESS_SLOPE, DISTRICT_DROPOFF_WEIGHT, HOUSE_ONLY_TICKET_FACTOR, MIDTERM_WEIGHTS, SHRINK_VOTES } from "@/lib/turnoutModel";
 
 export const metadata = {
-  title: `Turnout — ${electionYear} Analysis`,
+  title: "Turnout",
   description: `Turnout in every general election since 2016 by state, House district and county, and the ${electionYear} turnout estimate.`,
 };
 

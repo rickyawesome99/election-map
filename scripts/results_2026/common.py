@@ -177,11 +177,11 @@ def classify(name):
         return ("governor", "", 0)
     if _NOT_ONE_OF_OURS.search(n):
         return None
-    if re.search(r"(u\.?\s?s\.?|united states)\s*senat", n, re.I):
+    if re.search(r"(u\.?\s?s\.?|united states)\s*senat|^senator in congress", n, re.I):   # Rhode Island's title
         return ("senate", "", special)
     if re.search(r"(u\.?\s?s\.?|united states)\s*(house|rep)|congress", n, re.I):
         return ("house", seat_from(n) or "1", special)
-    if re.search(r"state senat|^senat|legislative district .* senator|nc state senate", n, re.I):
+    if re.search(r"state senat|^senat|legislative district .* senator|nc state senate|member of the legislature", n, re.I):   # last: Nebraska's unicameral
         return ("state_senate", seat_from(n), special)
     if re.search(r"state rep|house of rep|state house|assembly|delegate|^representative", n, re.I):
         return ("state_house", seat_from(n), special)

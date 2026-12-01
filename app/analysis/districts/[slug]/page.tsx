@@ -14,7 +14,7 @@ import TargetList from "@/components/precinct-district/TargetList";
 import ModelComparison, { type LegModelSummary } from "@/components/precinct-district/ModelComparison";
 import { targetList } from "@/lib/precinctDistrict/targets";
 import { stateLegDistricts } from "@/data/stateLegDistricts";
-import { districtHash } from "@/lib/stateLegAtlas";
+import { districtPath } from "@/lib/stateLegAtlas";
 import { LedgerSectionHead } from "@/components/RaceDetailSections";
 import PollsterSectionTabs from "@/components/PollsterSectionTabs";
 
@@ -73,7 +73,7 @@ export default async function PrecinctDistrictPage({ params }: { params: Promise
   const legP = legDistrict ? projectLegDistrict(config.state, config.chamber, legDistrict) : null;
   const legYears = legP ? legP.rows.map((r) => r.year) : [];
   const leg: LegModelSummary | null = legP ? {
-    href: `/states/${config.state.toLowerCase()}/legislature/${config.chamber}${districtHash(config.chamber, legDistrict!.number)}`,
+    href: districtPath(config.state, config.chamber, legDistrict!.number),
     margin: legP.margin, sigma: legP.sigma, pD: legP.pD, rating: legP.rating,
     lean: legP.lean, envPts: legP.envPts, incPts: legP.incPts,
     money: legP.money ? { pts: legP.money.pts, K: stateLegMoneyConstants().K, CAP: stateLegMoneyConstants().CAP, gapPct: legP.money.gapPct, structuralGapPct: legP.money.structuralGapPct } : null,

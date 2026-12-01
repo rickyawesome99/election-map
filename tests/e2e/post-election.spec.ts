@@ -8,7 +8,7 @@ test("every state has a box and nothing reads the feed", async ({ page }) => {
   const feed: string[] = [];
   page.on("request", (r) => { if (r.url().includes("civicapi.org") || r.url().includes("/api/enight/")) feed.push(r.url()); });
   await page.goto("/overview");
-  await expect(page.getByRole("heading", { level: 1, name: "2026 Results" })).toBeVisible();
+  await expect(page.getByRole("heading", { level: 2, name: "2026 at a glance" })).toBeVisible();
   const boxes = page.getByRole("navigation", { name: "States" }).getByRole("link");
   await expect(boxes).toHaveCount(50);
   await expect(page.locator("button.rc-card")).toHaveCount(0);
@@ -159,8 +159,11 @@ test("the year arrows keep the switcher where it was on screen", async ({ page }
   // Let the page finish loading (this used to wait on the State TPL map, removed 2026-11-25) so late layout can't move the scroll set below.
   await page.waitForLoadState("networkidle");
   // Scrolled, with the arrows still clear of the sticky header (else the click itself scrolls them into view).
-  await page.evaluate(() => window.scrollTo(0, 150));
-  await expect.poll(() => page.evaluate(() => window.scrollY)).toBe(150);
+  // The home header is taller than a past year's (it carries the site's title and standfirst since 2026-11-30), so the
+  // arrows are put 200px down the screen: a past year's page still has that much above its own arrows to scroll to.
+  const y = await page.evaluate(() => Math.round(document.querySelector('button[aria-label^="Previous"]')!.getBoundingClientRect().top + window.scrollY - 200));
+  await page.evaluate((to) => window.scrollTo(0, to), y);
+  await expect.poll(() => page.evaluate(() => window.scrollY)).toBe(y);
   const top = () => page.evaluate(() => Math.round(document.querySelector('button[aria-label^="Previous"]')!.getBoundingClientRect().top));
   const before = await top();
   for (const year of ["2024", "2022"]) {

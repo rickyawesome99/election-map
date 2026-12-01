@@ -52,7 +52,76 @@ export const CERTIFIED_2026: Record<string, Certification> = {
     source: "https://www.yahoo.com/news/politics/articles/board-canvassers-certifies-idaho-general-011259881.html",
     note: "Latah County was asked to review a result-reporting discrepancy. The SoS results file read on Nov 25 is byte-identical to the one built on Nov 23.",
   },
-  NM: { date: "2026-11-24", body: "State Canvassing Board", source: "https://sourcenm.com/2026/11/25/new-mexico-certifies-nov-3-election-results/" },
+  NM: {
+    date: "2026-11-24",
+    body: "State Canvassing Board",
+    source: "https://sourcenm.com/2026/11/25/new-mexico-certifies-nov-3-election-results/",
+    note: "Read Nov 30 from the Secretary of State's precinct exports. Cells under the state's privacy threshold are masked there, so precincts add up 20 to 55 votes short of each statewide candidate's certified total.",
+  },
+  NC: {
+    date: "2026-11-24",
+    body: "State Board of Elections",
+    source: "https://www.wral.com/news/nccapitol/north-carolina-elections-results-certify-november-24/",
+    note: "5-0 vote; House District 62, under recount, was left out. Precinct file re-read Nov 30 (the State Board reposted it that day; 24 races moved by 1 to 17 votes).",
+  },
+  HI: {
+    date: "2026-11-24",
+    body: "Office of Elections",
+    source: "https://elections.hawaii.gov/election-results/",
+    note: "No certification vote is held; the results page lists the reports as certified, last updated Nov 24. The precinct file read Nov 28 is byte-identical to the one posted on Nov 30.",
+  },
+  IA: {
+    date: "2026-11-24",
+    body: "State Board of Canvass",
+    source: "https://iowacapitaldispatch.com/2026/11/24/state-of-iowa-certifies-2026-election-results-with-no-changes-from-unofficial-results/",
+    note: "Certified with no changes. Read Nov 30 from the 99 county precinct files; all 131 races equal the state's Nov 24 canvass summary to the vote.",
+  },
+  VT: {
+    date: "2026-11-10",
+    body: "Canvassing committee",
+    source: "https://www.mynbc5.com/article/committee-certifies-vt-record-breaking-midterm-results/74392260",
+    note: "Town level, Vermont's finest unit (split towns by House district part), from the Secretary of State's official results file of Nov 17.",
+  },
+  AL: {
+    date: "2026-11-23",
+    body: "State Canvassing Board",
+    source: "https://aldailynews.com/officials-certify-election-results-set-recount-for-east-alabamas-senate-district-10/",
+    note: "Senate District 10 left out pending an automatic recount. The Secretary of State's precinct file is dated Nov 16, a week before the canvass; absentee and provisional ballots are county-wide and spread over the county's precincts.",
+  },
+  ME: {
+    date: "2026-11-23",
+    body: "Secretary of State",
+    source: "https://mainemorningstar.com/2026/11/23/certified-election-results-affirm-record-turnout-expanded-democratic-majorities-in-legislature/",
+    note: "Town level, Maine's finest unit, from the Secretary of State's final workbooks. The 2nd Congressional District shows first choices; it was decided by ranked choice.",
+  },
+  RI: {
+    date: "2026-11-24",
+    body: "Board of Elections",
+    source: "https://news.ballotpedia.org/2026/11/25/rhode-island-voters-reject-bond-measures-for-the-first-time-in-20-years/",
+    note: "Read Nov 30 from the Board of Elections results feed, marked official. Every race's precincts add up to its statewide total exactly; early and mail ballots are under the voter's own precinct.",
+  },
+  NE: {
+    date: "2026-11-30",
+    body: "Board of State Canvassers",
+    source: "https://www.ketv.com/article/nebraska-election-results-certified-auditor-objection/74566943",
+    note: "Certified over the state auditor's objection about Cedar County procedures. Read Nov 30 from the Secretary of State's county exports, still titled Unofficial that night; every race equals the totals already held. The legislature is nonpartisan: candidates take the affiliation on file.",
+  },
+  CT: {
+    date: "2026-11-25",
+    body: "Secretary of the State, Treasurer and Comptroller (Board of Canvassers)",
+    source: "https://ctnewsjunkie.com/2026/11/25/ct-officials-complete-election-canvas-declare-winners-duly-elected/",
+    note: "The Nov 25 canvass covers U.S. House and the General Assembly; governor and the other statewide offices are due by Dec 3. Read Dec 1 by polling place from the Secretary of the State's results site, whose towns were still marked Unofficial Results; all 193 contests equal the site's statewide totals.",
+  },
+  // Certified, no 2026 precinct rows loaded yet.
+  FL: { date: "2026-11-17", body: "Elections Canvassing Commission", source: "https://flaccb.org/news/general-election-results-certified", note: "The state's precinct file for the general is not posted yet." },
+  AK: { date: "2026-11-23", body: "Division of Elections", source: "https://www.adn.com/politics/2026/11/23/division-of-elections-certifies-alaska-election-results/" },
+  NV: {
+    date: "2026-11-24",
+    body: "Secretary of State and Supreme Court justices (state canvass)",
+    source: "https://www.nvsos.gov/elections/election-information/voter-id-implementation",
+    note: "The Secretary of State's own page gives the date; no news report of the canvass was found.",
+  },
+  CO: { date: "2026-11-27", body: "Secretary of State", source: "https://www.coloradosos.gov/pubs/newsRoom/pressReleases/2026/PR20261127GeneralCertified.html" },
 };
 
 /**
@@ -70,4 +139,4 @@ export const SHOWN_EARLY_2026: Record<string, { since: string; note: string }> =
 export const shows2026 = (abbr: string): boolean => Boolean(CERTIFIED_2026[abbr] || SHOWN_EARLY_2026[abbr]);
 
 /** As-of date for the list above. */
-export const CERTIFIED_2026_AS_OF = "2026-11-25";
+export const CERTIFIED_2026_AS_OF = "2026-12-01";

@@ -61,7 +61,7 @@ SLOT = {"PRES", "USS", "USSS", "GOV", "USH"}
 VARIANT = ""
 ONLY: set[str] = set()
 # Where the per-state input was not written by split_medsl.py: what the rows really are.
-SRC = {**{(s_, 2026): "official-2026" for s_ in ("AZ", "GA", "HI", "ID", "MN", "NC", "ND", "OH", "SC", "SD", "UT", "WA", "WY")}, ("MS", 2019): "openelections-2019", ("MS", 2023): "openelections-2023", ("KY", 2023): "openelections-2023", ("NJ", 2017): "openelections-2017-municipal",
+SRC = {**{(s_, 2026): "official-2026" for s_ in ("AL", "AZ", "CT", "GA", "HI", "IA", "ID", "ME", "MN", "NC", "ND", "NE", "NM", "OH", "RI", "SC", "SD", "UT", "VT", "WA", "WY")}, ("MS", 2019): "openelections-2019", ("MS", 2023): "openelections-2023", ("KY", 2023): "openelections-2023", ("NJ", 2017): "openelections-2017-municipal",
        ("NJ", 2019): "nj-doe-2019-municipal", ("NJ", 2021): "nj-doe-2021-municipal", ("NJ", 2023): "nj-doe-2023-municipal", ("NJ", 2025): "nj-doe-2025-municipal",
        ("VA", 2021): "va-elections-2021", ("VA", 2023): "va-elections-2023", ("VA", 2025): "va-elections-2025", ("LA", 2019): "la-sos-2019", ("LA", 2023): "la-sos-2023"}
 # The second input of a --variant mix build, where it is not OpenElections.
@@ -268,6 +268,7 @@ KNOWN: dict[tuple[str, int, str], dict[str, str]] = {
     ("LA", 2020, "USH"): {"5": RUNOFF},
     ("SC", 2016, "USH"): {k: "Districts 1, 2 and 7: the Democratic candidates also ran on the Working Families and Green lines. Precincts report the Democratic line only; the certified totals add 9,240, 4,146 and 9,290 votes from the other lines, which the state does not publish by precinct." for k in ("1", "2", "7")},
     ("WV", 2016, "SLDU"): {"3": "District 3 filled two seats on the same day, the regular term and an unexpired one. The site adds both; precinct returns here are the regular-term contest (Boley 27,172, Vanzile 14,826)."},
+    ("ME", 2026, "USH"): {"2": "Maine's 2nd was decided by ranked choice: precincts report first choices."},
     ("ME", 2022, "USH"): {"2": "Maine's 2nd was decided by ranked choice: precincts report first choices, the site holds the final round."},
     ("ME", 2018, "USH"): {"2": "Maine's 2nd was decided by ranked choice: precincts report first choices, the site holds the final round."},
     ("AZ", 2018, "USH"): {"7": "No Republican ran in District 7: the Green candidate (18,706) takes the second side here, the site shows the Republican write-in."},

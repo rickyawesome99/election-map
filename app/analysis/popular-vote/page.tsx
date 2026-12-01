@@ -11,7 +11,7 @@ import { PREDICTORS, cycleOf, predictorValue, projectHouse, type CycleFilter } f
 import { computeTrumpApprovalAverage } from "@/lib/trumpApprovalAverage";
 
 export const metadata = {
-  title: `Popular Vote — ${electionYear} Analysis`,
+  title: "Popular Vote",
   description: `The national popular vote by office since 2016, and how presidential approval, direction of country and Gallup's third-quarter party ID anticipated the House and presidential vote in 2016–2024 and what each implies for ${electionYear}.`,
 };
 

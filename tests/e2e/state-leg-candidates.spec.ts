@@ -41,7 +41,7 @@ test("a state legislator who ran for federal office has one merged page, reachab
 });
 
 test("the atlas links candidates to their pages and search finds a legislator", async ({ page }) => {
-  await page.goto("/states/oh/legislature/house#hd-31");
+  await page.goto("/states/oh/legislature/house/31");
   await page.waitForLoadState("networkidle");
   const search = page.getByRole("combobox", { name: "Search states, seats, races, and candidates" });
   const results = page.getByRole("listbox", { name: "Search results" });

@@ -350,11 +350,34 @@ export function atlasSliceUrl(abbr: string, chamber: Chamber): string {
   return `/state-leg-atlas/${chamber}/${abbr}.json`;
 }
 
-/** URL hash for one district: #hd-31, #sd-5, #hd-BE1 (New Hampshire), #hd-Addison-1 (Vermont). */
-export function districtHash(chamber: Chamber, key: string): string {
-  return `#${chamber === "house" ? "hd" : "sd"}-${encodeURIComponent(key)}`;
+// Every district has an address of its own (user, 2026-11-30): /states/oh/legislature/house/31.
+// Before that a district was a hash on the chamber page (#hd-31), which never reaches the server:
+// search engines saw one page per chamber and every district shared the chamber's title and preview.
+// The chamber page forwards the old hashes (keyFromHash below).
+
+/** The district's URL segment: "31", "1a" (Maryland), "be1" (New Hampshire), "1st-barnstable"
+ *  (Massachusetts), "addison-1" (Vermont). Unique within every chamber. */
+export function districtSlug(key: string): string {
+  return key.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
 }
 
+/** A chamber's page: /states/oh/legislature/house. */
+export function chamberPath(stateId: string, chamber: Chamber): string {
+  return `/states/${stateId.toLowerCase()}/legislature/${chamber}`;
+}
+
+/** A district's page: /states/oh/legislature/house/31. */
+export function districtPath(stateId: string, chamber: Chamber, key: string): string {
+  return `${chamberPath(stateId, chamber)}/${districtSlug(key)}`;
+}
+
+/** A district page's title: "Ohio State House District 31"; a named district keeps its own name
+ *  ("Massachusetts State House: 1st Barnstable District"). */
+export function districtTitle(chamberTitle: string, key: string, label: string): string {
+  return /^\d+[A-Za-z]?$/.test(key) ? `${chamberTitle} District ${key}` : `${chamberTitle}: ${label}`;
+}
+
+/** The district in a pre-2026-11-30 link's hash (#hd-31, #sd-5, #hd-BE1), for the forward to its page. */
 export function keyFromHash(hash: string, chamber: Chamber): string | null {
   const prefix = chamber === "house" ? "#hd-" : "#sd-";
   if (!hash.startsWith(prefix)) return null;

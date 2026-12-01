@@ -8,7 +8,7 @@ import { SEAT_HOLDOVERS, TOTAL_SEATS_BY_TYPE } from "@/lib/forecastTypes";
 import { CHAMBERS, CHAMBER_LABEL, PROB_BANDS, comparisonFor } from "@/lib/forecastComparison";
 
 export const metadata = {
-  title: `Forecast Comparison — ${electionYear} Forecast`,
+  title: `${electionYear} Forecast Comparison`,
   description: `How CT Strategies' ${electionYear} House, Senate and governor forecasts line up against the major published models and race ratings, chamber by chamber and race by race.`,
 };
 
@@ -31,7 +31,7 @@ export default function ForecastComparisonPage() {
 
   const panel: PanelData = {
     rows: Object.fromEntries(CHAMBERS.map((c) => [c, [
-      { id: "ours", name: "CT Strategies", shortName: "CTS", kind: "model", asOf: "live", href: "/overview", external: false, t: cmp[c].ours, summary: null },
+      { id: "ours", name: "CT Strategies", shortName: "CTS", kind: "model", asOf: fmtDate("2026-11-03"), href: "/forecast", external: false, t: cmp[c].ours, summary: null },
       ...cmp[c].forecasters.map((f) => {
         const s = cmp[c].summaries.find((x) => x.forecasterId === f.id);
         return {

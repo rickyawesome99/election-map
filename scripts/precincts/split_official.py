@@ -22,6 +22,7 @@ data-entry/precincts/raw/medsl/{year}/by_state/{ST}.parquet (columns as in split
 """
 from __future__ import annotations
 
+import csv
 import re
 import sys
 from pathlib import Path
@@ -121,6 +122,12 @@ def results_2026(st: str) -> None:
     d.loc[hit, "candidate"] = tag.loc[hit, 0]
     d.loc[hit, "party_simple"] = tag.loc[hit, 1].str.upper().str[0]
     d["candidate"] = d["candidate"].str.replace(r"\s*\(I\)\s*$", "", regex=True)
+    if st == "VT":  # named districts: the results build folds "Addison-Rutland" to "addisonrutland"; the map build reads "ADDISON RUTLAND"
+        with open(ROOT / "data-entry" / "results-2026" / "races.csv", newline="") as fh:
+            name = {(r["office"], r["seat"]): re.sub(r"[\s-]+", " ", re.sub(r"^VT (House|Senate) ", "", r["label"])).upper()
+                    for r in csv.DictReader(fh) if r["state"] == "VT" and r["office"].startswith("state_")}
+        leg = d["office"].isin(["state_house", "state_senate"])
+        d.loc[leg, "seat"] = [name.get((o, x), x) for o, x in zip(d.loc[leg, "office"], d.loc[leg, "seat"])]
     write(st, 2026, pd.DataFrame({
         "county": d["county_fips"].str.zfill(5), "jurisdiction": d["county_name"].str.upper(), "precinct": d["precinct_name"].str.strip().where(d["precinct_name"].str.strip() != "", d["precinct_id"]),
         "office": office[d.index], "district": [re.sub(r"-P\d+$", "", x) if o in ("house", "state_house", "state_senate") else "" for x, o in zip(d["seat"], d["office"])],

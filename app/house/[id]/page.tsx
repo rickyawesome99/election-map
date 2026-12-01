@@ -92,8 +92,8 @@ export async function generateMetadata({ params }: { params: Promise<{ id: strin
   const race = houseData.find((r) => r.name.toLowerCase() === id.toLowerCase());
   if (!race) return { title: "Race Not Found" };
   return {
-    title: `${race.name} House Race — ${electionYear} Forecast`,
-    description: `${electionYear} House forecast for ${race.name}: ${forecastRace(race).rating}, ${Math.round(forecastRace(race).probability * 100)}% Democratic win probability`,
+    title: `${race.name} — U.S. House District`,
+    description: `Who holds ${race.name}, the ${electionYear} result, its partisan lean and every result since 2016, with the final ${electionYear} forecast.`,
   };
 }
 

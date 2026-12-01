@@ -3,7 +3,7 @@ import { electionYear } from "@/data/forecastData";
 import { buildStateRows } from "@/lib/stateRows";
 
 export const metadata = {
-  title: `Current Seat Delegation — ${electionYear} Forecast`,
+  title: "Current Seat Delegation",
   description: "Which party holds each state's governorship, Senate seats, House seats, and legislative chambers today.",
 };
 

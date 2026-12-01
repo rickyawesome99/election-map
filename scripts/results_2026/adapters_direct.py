@@ -10,6 +10,12 @@ where the file has them, otherwise build.py sums the counties).
     clarity           SC               Clarity ENR, one detail.xml per county, every contest by precinct
     results_export_counties  SD        ResultsExport.aspx per-county workbooks (postback per county), precinct
     wy_sos            WY               SoS official results zip: precinct-by-precinct workbook, one sheet per county
+    al_sos            AL               SoS precinct zip: one .xls per county, a column per precinct
+    me_sos            ME               SoS workbooks, one per office: every contest by town (CD-2 by ward, first choices)
+    nm_sos            NM               SoS precinct export per contest (postback): a sheet per county; totals CSV for state rows and parties
+    ri_boe            RI               Board of Elections results API: statewide totals, each city/town's contests by precinct
+    ct_sots           CT               SOTS report download: governor and district contests by polling place (CSV)
+    vt_sos            VT               SoS election-result-data.xml: every office by town (split towns by House district part)
 """
 import csv, io, re, zipfile
 from collections import defaultdict
@@ -302,4 +308,265 @@ def wy_sos(state="WY"):
     return out, unmatched
 
 
-ADAPTERS = {"results_export_counties": results_export_counties, "wy_sos": wy_sos, "clarity": clarity, "results_export": results_export, "enhanced_voting": enhanced_voting, "ncsbe": ncsbe, "mn_sos": mn_sos, "hi_oe": hi_oe}
+def al_sos(state="AL"):
+    """Alabama Secretary of State precinct zip (raw/direct/AL.zip): 67 workbooks named
+    2026_GENERAL_ELECTION-<COUNTY>.xls, one sheet, columns [Contest Title, Party, Candidate, one per
+    precinct ..., ABSENTEE, PROVISIONAL]. Absentee and provisional ballots are counted county-wide and
+    stay in as their own units (like NC's ABSENTEE rows); Jefferson has two absentee boxes. Alabama
+    has no early voting. Over/under-vote rows are dropped; "Write-In" is kept."""
+    import xlrd
+    out, unmatched = [], set()
+    with zipfile.ZipFile(RAW / "direct" / f"{state}.zip") as z:
+        for name in sorted(z.namelist()):
+            if not name.lower().endswith(".xls"):
+                continue
+            county = re.sub(r"_", " ", name.rsplit("-", 1)[1][:-4]).title()
+            fips = county_fips(state, county)
+            if not fips:
+                unmatched.add(county)
+            sh = xlrd.open_workbook(file_contents=z.read(name)).sheet_by_index(0)
+            pcts = [re.sub(r"\s+", " ", str(c)).strip() for c in sh.row_values(0)[3:]]
+            for i in range(1, sh.nrows):
+                row = sh.row_values(i)
+                contest = re.sub(r"\s+", " ", str(row[0])).strip()
+                cand = re.sub(r"\s+", " ", str(row[2])).strip()
+                if not classify(contest) or is_overunder(cand):
+                    continue
+                party = str(row[1]).strip()
+                for pct, v in zip(pcts, row[3:]):
+                    r = _row(state, contest, "precinct", f"{fips}:{pct}", pct, cand, "" if party == "NON" else party, num(v), fips)
+                    if r:
+                        out.append(r)
+    return out, unmatched
+
+
+def vt_sos(state="VT"):
+    """Vermont Secretary of State bulk XML (raw/direct/VT.xml): one <Town> block per town, or per part
+    of a town split between House districts, each with every office's candidates. Towns are the
+    finest unit Vermont counts (absentee included). Legislative districts are named, not numbered: the
+    seat key is the name folded as common.nyt_seat does ("ADDISON-3" → "addison3", "GRAND ISLE_" →
+    "grandisle"). A fusion candidate ("DEM/PROG") takes the first party listed. Write-ins are one
+    "Write-in" line per town."""
+    import xml.etree.ElementTree as ET
+    root = ET.parse(RAW / "direct" / f"{state}.xml").getroot()
+    office_of = {"REPRESENTATIVE TO CONGRESS": "house", "GOVERNOR": "governor", "STATE SENATOR": "state_senate", "STATE REPRESENTATIVE": "state_house"}
+    fold = lambda x: re.sub(r"[^a-z0-9]", "", x.lower())
+    agg, unmatched = defaultdict(int), set()
+    meta = {}
+    parts = defaultdict(set)   # a town in several House districts is counted in parts: "Burlington - Chittenden 13"
+    for t in root.iter("Town"):
+        parts[(t.findtext("TownName") or "").strip()].add((t.findtext("District") or "").strip())
+    for t in root.iter("Town"):
+        g = lambda k: (t.findtext(k) or "").strip()
+        town, hd, sd = g("TownName"), g("District"), g("SenateDistrict").rstrip("_")
+        fips = county_fips(state, g("County").title())
+        if not fips:
+            unmatched.add(g("County"))
+        for o in t.iter("Office"):
+            office = office_of.get((o.findtext("OfficeName") or "").strip().upper())
+            if not office:
+                continue
+            seat, label = {"house": ("1", "Representative to Congress"), "governor": ("", "Governor"),
+                           "state_senate": (fold(sd), f"State Senator {sd.title()}"), "state_house": (fold(hd), f"State Representative {hd.title()}")}[office]
+            for c in o.iter("Candidate"):
+                wi = (c.findtext("CandidateType") or "").strip().lower().startswith("write")
+                name = "Write-in" if wi else tidy_name(re.sub(r"\s+", " ", (c.findtext("Name") or "").strip()))
+                party = "" if wi else (c.findtext("PartyName") or "").split("/")[0].strip()
+                k = (office, seat, fips, town, hd, name)
+                agg[k] += num(c.findtext("Votes"))
+                meta[k] = (party, label, num(o.findtext("VoteFor")) or 1)
+    out = []
+    for (office, seat, fips, town, hd, name), votes in agg.items():
+        party, label, vf = meta[(office, seat, fips, town, hd, name)]
+        out.append(Row(office=office, state=state, seat=seat, special=0, level="precinct", unit=f"{fips}:{town}:{hd}", unit_name=town.title() + (" - " + hd.replace("-", " ").title() if len(parts[town]) > 1 else ""),
+                       candidate=name, party=party, votes=votes, county_fips=fips, vote_for=vf, contest=label))
+    return out, unmatched
+
+
+ME_COUNTY = {"AND": "Androscoggin", "ARO": "Aroostook", "CUM": "Cumberland", "FRA": "Franklin", "HAN": "Hancock", "KEN": "Kennebec", "KNO": "Knox", "LIN": "Lincoln",
+             "OXF": "Oxford", "PEN": "Penobscot", "PIS": "Piscataquis", "SAG": "Sagadahoc", "SOM": "Somerset", "WAL": "Waldo", "WAS": "Washington", "YOR": "York"}
+# file → (contest text, sheet, district column or None, county column, first candidate column, ward column or None)
+ME_FILES = {"US Senate.xlsx": ("United States Senator", 0, None, 0, 2, None), "Governor.xlsx": ("Governor", 0, None, 0, 2, None),
+            "CD1.xlsx": ("Representative to Congress District", 0, 0, 1, 3, None), "CD2.xlsx": ("Representative to Congress District", "Final", 0, 1, 4, 3),
+            "State Senate.xlsx": ("State Senator District", 0, 0, 1, 3, None), "State House.xlsx": ("State Representative District", 0, 0, 1, 3, None)}
+
+
+def me_sos(state="ME"):
+    """Maine Secretary of State workbooks (raw/direct/ME/, see fetch.py): a three-row header (candidate
+    "Last, First", their town, party), repeated above each district in the legislative files, then one
+    row per municipality, which is the finest unit Maine counts (absentee included; the CD-2 file
+    alone goes down to wards, with a CENTRAL ABSENTEE line in the cities: summed to the town here). Overseas ballots are one
+    "STATE UOCAVA" line per contest with no county. "Others" is the write-in column; BLANK and TBC
+    (total ballots cast) are dropped. CD-2 was decided by ranked choice: these are first choices."""
+    import openpyxl
+    out, unmatched = [], set()
+    for fname, (contest, sheet, dcol, ccol, first, wcol) in ME_FILES.items():
+        wb = openpyxl.load_workbook(RAW / "direct" / state / fname, read_only=True, data_only=True)
+        rows = [list(r) for r in (wb[sheet] if isinstance(sheet, str) else wb.worksheets[sheet]).iter_rows(values_only=True)]
+        mcol = ccol + 1
+        cands = {}
+        last_fips = ""
+        for i, row in enumerate(rows):
+            row += [None] * (first + 1 - len(row))
+            nxt = rows[i + 2] if i + 2 < len(rows) else []
+            if isinstance(row[first], str) and any(isinstance(x, str) and re.fullmatch(r"[A-Za-z .-]+", x) for x in nxt[first:first + 1]):
+                cands = {}                                    # a header: names here, parties two rows down
+                for j in range(first, len(row)):
+                    name = re.sub(r"\s+", " ", str(row[j] or "")).strip()
+                    if not name or name.upper() in ("BLANK", "TBC"):
+                        break
+                    if name.lower() == "others":
+                        cands[j] = ("Write-in", "")
+                        continue
+                    name = re.sub(r"\s*\(Declared Write-In\)", "", name)
+                    last, _, rest = name.partition(",")
+                    cands[j] = (f"{rest.strip()} {last.strip()}".strip(), str(nxt[j] or "").strip() if j < len(nxt) else "")
+                continue
+            town = str(row[mcol] or "").strip()
+            if not cands or not town or not isinstance(row[first], (int, float)) or re.search(r"total|^%$", town, re.I):
+                continue
+            county = ME_COUNTY.get(str(row[ccol] or "").strip().upper(), "")
+            fips = county_fips(state, county) if county else "" if town.upper() == "STATE UOCAVA" else last_fips   # one row (Woodstock/Milton Twp) has no county code: rows run in county order
+            last_fips = fips or last_fips
+            if not fips and town.upper() != "STATE UOCAVA":
+                unmatched.add(f"{row[ccol]} {town}")
+            unit = town   # CD-2's ward rows (and each city's CENTRAL ABSENTEE line) add up to the town, the unit every other file uses
+            text = contest + (f" {int(row[dcol])}" if dcol is not None and row[dcol] is not None else "")
+            for j, (name, party) in cands.items():
+                r = _row(state, text, "precinct", f"{fips}:{unit}", unit, name, party, num(row[j]), fips)
+                if r:
+                    out.append(r)
+    return out, unmatched
+
+
+def nm_sos(state="NM"):
+    """New Mexico Secretary of State (raw/direct/NM/, see fetch.py): <race id>.xlsx is one contest, a
+    sheet per county: a header row [contest, "Precinct", candidate, ...], one row per precinct, then
+    TOTALS (kept as the county row). Early and absentee votes are already in the voter's precinct.
+    The workbooks print no party and mask any cell under the state's privacy threshold with "*"
+    (read as 0, so precinct rows run a few votes under the county and state figures); _FED/_SW/_LGX.csv
+    are the statewide totals, with parties, and give the state rows. A governor line names the ticket
+    ("A AND B"): the running mate is dropped."""
+    import glob
+    import openpyxl
+    cand = lambda n: tidy_name(re.split(r"\s+AND\s+", re.sub(r"\s+", " ", str(n).replace("'", '"')).strip())[0])   # nicknames: the CSV quotes 'PATTY', the workbooks "PATTY"
+    out, unmatched, party = [], set(), {}
+    for path in sorted(glob.glob(str(RAW / "direct" / state / "_*.csv"))):
+        with open(path, newline="", encoding="utf-8-sig") as f:
+            for r in csv.DictReader(f):
+                text = f"{r['RaceName']} {r['AreaNum']}".strip()
+                party[(r["RaceID"], cand(r["CandidateName"]))] = r["PartyCode"]
+                row = _row(state, text, "state", "", state, cand(r["CandidateName"]), r["PartyCode"], num(r["CandidateVotes"]), "", vote_for=num(r["VoteFor"]) or 1)
+                if row:
+                    out.append(row)
+    for path in sorted(glob.glob(str(RAW / "direct" / state / "[0-9]*.xlsx"))):
+        rid = path.rsplit("/", 1)[1][:-5]
+        wb = openpyxl.load_workbook(path, read_only=True, data_only=True)
+        for ws in wb.worksheets:
+            fips = county_fips(state, ws.title)
+            if not fips:
+                unmatched.add(ws.title)
+            contest, names = None, []
+            for row in ws.iter_rows(values_only=True):
+                if len(row) > 2 and row[1] == "Precinct" and row[0]:
+                    contest, names = re.sub(r"\s+", " ", str(row[0])).strip(), [cand(c) if c else None for c in row[2:]]
+                    continue
+                if not contest or len(row) < 3 or not row[1]:
+                    continue
+                pct = str(row[1]).strip()
+                total = pct.upper() == "TOTALS"
+                for name, v in zip(names, row[2:]):
+                    if name:
+                        r = _row(state, contest, "county" if total else "precinct", fips if total else f"{fips}:{pct}", ws.title if total else pct, name,
+                                 party.get((rid, name), ""), 0 if str(v).strip() == "*" else num(v), fips)
+                        if r:
+                            out.append(r)
+    return out, unmatched
+
+
+RI_COUNTY = {**{t: "Bristol" for t in ("Barrington", "Bristol", "Warren")},
+             **{t: "Kent" for t in ("Coventry", "East Greenwich", "Warwick", "West Greenwich", "West Warwick")},
+             **{t: "Newport" for t in ("Jamestown", "Little Compton", "Middletown", "Newport", "Portsmouth", "Tiverton")},
+             **{t: "Washington" for t in ("Charlestown", "Exeter", "Hopkinton", "Narragansett", "New Shoreham", "North Kingstown", "Richmond", "South Kingstown", "Westerly")},
+             **{t: "Providence" for t in ("Burrillville", "Central Falls", "Cranston", "Cumberland", "East Providence", "Foster", "Glocester", "Johnston", "Lincoln", "North Providence",
+                                          "North Smithfield", "Pawtucket", "Providence", "Scituate", "Smithfield", "Woonsocket")}}
+
+
+def ri_boe(state="RI"):
+    """Rhode Island Board of Elections (raw/direct/RI.json, trimmed by fetch.py): statewide option totals
+    for the state rows; under each of the 39 cities and towns, each contest by precinct. Early and mail
+    ballots are counted under the voter's own precinct. A precinct prints as "POLLING PLACE (TOWN 2801)":
+    the unit is "Town 2801", the name the map's precincts carry. An option prints its party after the
+    name ("John F. Reed (DEM)"); results have no county, so the town's county is looked up."""
+    d = read_json(RAW / "direct" / f"{state}.json")
+    cand = lambda n: re.sub(r"\s*\([A-Za-z]{2,5}\)\s*$", "", n).strip()
+    out, unmatched = [], set()
+    for it in d["state"]:
+        for o in it["options"]:
+            r = _row(state, it["name"], "state", "", state, cand(o["name"]), o["party"], num(o["votes"]), "")
+            if r:
+                out.append(r)
+    for town in d["towns"].values():
+        fips = county_fips(state, RI_COUNTY.get(town["name"], ""))
+        federal = town["name"] == "Federal"   # federal-only ballots (overseas and the like): statewide boxes with no town or county
+        if not fips and not federal:
+            unmatched.add(town["name"])
+        for it in town["items"]:
+            for p in it["precincts"]:
+                m = re.search(r"\(([^()]*\d{3,4}[A-Z]?)\)\s*$", p["name"])
+                pct = m.group(1).title() if m else p["name"].title() if federal else f"{town['name']} {p['name'].title()}"
+                for o in p["options"]:
+                    r = _row(state, it["name"], "precinct", f"{fips}:{pct}", pct, cand(o["name"]), o["party"], num(o["votes"]), fips)
+                    if r:
+                        out.append(r)
+    return out, unmatched
+
+
+def ct_sots(state="CT"):
+    """Connecticut Secretary of the State report downloads (raw/direct/CT/governor.csv, congress.csv, senate.csv, assembly.csv; see
+    fetch.py): Candidate Name, Party Name, Office Name, Town Name, Vote Totals, Local District (the polling
+    place). A cross-endorsed candidate has one line per party (Democratic and Working Families): the
+    lines are added and the candidate keeps the major party. The unit is "<number>-<polling place>" as
+    Lookupdata.json numbers it within the town, the form the map's precincts carry; the county is the
+    town's (the eight historical counties). Probate judges ride along in the district reports and are
+    dropped by classify(). The governor's line names the ticket ("A and B")."""
+    look = read_json(RAW / "direct" / state / "Lookupdata.json")
+    county = {t["TownName"]: look["counties"][t["CountyID"]] for t in look["countyTowns"]}
+    place = {}
+    for label in look["pollingplaceIds"].values():          # "Ansonia-1-Ward 1 Ansonia Armory"
+        m = re.match(r"(.+?)-(\d+)-(.*)$", label)
+        if m:
+            place[(m.group(1).strip(), re.sub(r"\s+", " ", m.group(3)).strip().lower())] = f"{m.group(2)}-{m.group(3).strip()}"
+    agg, party, unmatched = defaultdict(int), {}, set()
+    rank = lambda p: 0 if re.match(r"democrat|republican", p, re.I) else 1
+    # Each report also leaks a few lines of the other chambers (its district filter matches loosely): only
+    # the report's own office is read. Identical lines are real (two voting districts at one polling place)
+    # and all count: read this way, all 193 contests equal the site's own statewide totals.
+    for fname, own in (("governor.csv", "Governor"), ("congress.csv", "Representative in Congress"), ("senate.csv", "State Senator"), ("assembly.csv", "State Representative")):
+        with open(RAW / "direct" / state / fname, newline="", encoding="utf-8-sig") as f:
+            for r in csv.DictReader(f):
+                if not r["Office Name"].startswith(own):
+                    continue
+                contest = re.sub(r"\s+", " ", r["Office Name"]).strip()
+                if not classify(contest):
+                    continue
+                town, local = r["Town Name"].strip(), re.sub(r"\s+", " ", r["Local District"]).strip()
+                wi = r["Party Name"].strip().lower() == "write in"
+                name = "Write-in" if wi else re.split(r"\s+and\s+", re.sub(r"\s+", " ", r["Candidate Name"]).strip())[0] if contest.lower().startswith("governor") else re.sub(r"\s+", " ", r["Candidate Name"]).strip()
+                fips = county_fips(state, county.get(town, ""))
+                if not fips:
+                    unmatched.add(town)
+                pct = place.get((town, local.lower()), local)
+                agg[(contest, fips, town, pct, name)] += num(r["Vote Totals"])
+                p = "" if wi else r["Party Name"].strip()
+                if (contest, name) not in party or rank(p) < rank(party[(contest, name)]):
+                    party[(contest, name)] = p
+    out = []
+    for (contest, fips, town, pct, name), votes in agg.items():
+        r = _row(state, contest, "precinct", f"{fips}:{town}:{pct}", f"{town} {pct}", name, party[(contest, name)], votes, fips)
+        if r:
+            out.append(r)
+    return out, unmatched
+
+
+ADAPTERS = {"ct_sots": ct_sots, "ri_boe": ri_boe, "nm_sos": nm_sos, "me_sos": me_sos, "vt_sos": vt_sos, "al_sos": al_sos, "results_export_counties": results_export_counties, "wy_sos": wy_sos, "clarity": clarity, "results_export": results_export, "enhanced_voting": enhanced_voting, "ncsbe": ncsbe, "mn_sos": mn_sos, "hi_oe": hi_oe}

@@ -17,7 +17,7 @@ import { racePollsMeta } from "@/data/racePolls";
 import { liveHouseEffects } from "@/lib/tplCompute";
 
 export const metadata = {
-  title: `Pollster Ratings — ${electionYear} Forecast`,
+  title: "Pollster Ratings",
   description: "How accurate every major pollster's late general-election polls have been since 2008, by cycle and by region, and which way each one leans this cycle.",
 };
 

@@ -13,8 +13,8 @@ import ChamberScoreboard, { StatFigure, flipsStat, voteStat } from "@/components
 import LegislatureControlMap, { type LegislatureMapChamber, type LegislatureMapState } from "@/components/LegislatureControlMap";
 
 export const metadata = {
-  title: `State Legislatures — ${electionYear} Forecast`,
-  description: `Every state legislative chamber on the ${electionYear} ballot: projected composition, control odds and the seats in play, from the district atlas.`,
+  title: "State Legislatures",
+  description: `The ${electionYear} result in every state legislative chamber, the seats that changed hands, and the final forecast.`,
 };
 
 export default function LegislaturesPage() {

@@ -29,79 +29,79 @@ year,state,district,county_fips,county_name,dem,gop,oth,total,source
 2026,AK,1,02275,Wrangell,75,542,294,911,civicAPI
 2026,AK,1,02282,Yakutat,34,131,224,389,civicAPI
 2026,AK,1,02290,Yukon-Koyukuk,171,806,1224,2201,civicAPI
-2026,AL,1,01003,Baldwin,23962,61887,0,85849,civicAPI
-2026,AL,1,01039,Covington,2068,7890,0,9958,civicAPI
-2026,AL,1,01053,Escambia,3336,6381,0,9717,civicAPI
-2026,AL,1,01097,Mobile,66446,61420,0,127866,civicAPI
-2026,AL,2,01005,Barbour,3896,3566,0,7462,civicAPI
-2026,AL,2,01011,Bullock,2883,772,0,3655,civicAPI
-2026,AL,2,01013,Butler,3261,3475,0,6736,civicAPI
-2026,AL,2,01031,Coffee,4913,11424,0,16337,civicAPI
-2026,AL,2,01039,Covington,135,994,0,1129,civicAPI
-2026,AL,2,01041,Crenshaw,1547,3181,0,4728,civicAPI
-2026,AL,2,01045,Dale,4494,9112,0,13606,civicAPI
-2026,AL,2,01051,Elmore,4995,8867,0,13862,civicAPI
-2026,AL,2,01061,Geneva,1631,7324,0,8955,civicAPI
-2026,AL,2,01067,Henry,2156,4631,0,6787,civicAPI
-2026,AL,2,01069,Houston,11587,20595,0,32182,civicAPI
-2026,AL,2,01085,Lowndes,3640,1184,0,4824,civicAPI
-2026,AL,2,01087,Macon,5500,1078,0,6578,civicAPI
-2026,AL,2,01101,Montgomery,60153,19935,0,80088,civicAPI
-2026,AL,2,01109,Pike,4920,5282,0,10202,civicAPI
-2026,AL,2,01113,Russell,9111,5789,0,14900,civicAPI
-2026,AL,3,01015,Calhoun,12314,20121,0,32435,civicAPI
-2026,AL,3,01017,Chambers,4795,5536,0,10331,civicAPI
-2026,AL,3,01019,Cherokee,1384,7103,0,8487,civicAPI
-2026,AL,3,01027,Clay,896,3638,0,4534,civicAPI
-2026,AL,3,01029,Cleburne,556,3891,0,4447,civicAPI
-2026,AL,3,01055,Etowah,9808,21101,0,30909,civicAPI
-2026,AL,3,01081,Lee,24565,29618,0,54183,civicAPI
-2026,AL,3,01111,Randolph,1745,5452,0,7197,civicAPI
-2026,AL,3,01115,St. Clair,8504,22695,0,31199,civicAPI
-2026,AL,3,01121,Talladega,10841,12860,0,23701,civicAPI
-2026,AL,3,01123,Tallapoosa,4716,9949,0,14665,civicAPI
-2026,AL,4,01009,Blount,3004,14816,0,17820,civicAPI
-2026,AL,4,01033,Colbert,6842,11629,0,18471,civicAPI
-2026,AL,4,01043,Cullman,4095,23017,0,27112,civicAPI
-2026,AL,4,01049,DeKalb,4472,14515,0,18987,civicAPI
-2026,AL,4,01057,Fayette,1067,4851,0,5918,civicAPI
-2026,AL,4,01059,Franklin,1974,6019,0,7993,civicAPI
-2026,AL,4,01075,Lamar,743,3776,0,4519,civicAPI
-2026,AL,4,01077,Lauderdale,8747,15086,0,23833,civicAPI
-2026,AL,4,01093,Marion,1149,7013,0,8162,civicAPI
-2026,AL,4,01095,Marshall,5957,20867,0,26824,civicAPI
-2026,AL,4,01125,Tuscaloosa,10887,17721,0,28608,civicAPI
-2026,AL,4,01127,Walker,3863,14904,0,18767,civicAPI
-2026,AL,4,01133,Winston,940,5989,0,6929,civicAPI
-2026,AL,5,01071,Jackson,3346,11026,0,14372,civicAPI
-2026,AL,5,01077,Lauderdale,1295,4694,0,5989,civicAPI
-2026,AL,5,01079,Lawrence,2980,7157,0,10137,civicAPI
-2026,AL,5,01083,Limestone,15902,24120,0,40022,civicAPI
-2026,AL,5,01089,Madison,89062,71173,0,160235,civicAPI
-2026,AL,5,01103,Morgan,12726,24216,0,36942,civicAPI
-2026,AL,6,01001,Autauga,7384,12752,0,20136,civicAPI
-2026,AL,6,01007,Bibb,1641,4511,0,6152,civicAPI
-2026,AL,6,01021,Chilton,2884,10121,0,13005,civicAPI
-2026,AL,6,01037,Coosa,1390,2430,0,3820,civicAPI
-2026,AL,6,01051,Elmore,5042,11841,0,16883,civicAPI
-2026,AL,6,01073,Jefferson,58378,55965,0,114343,civicAPI
-2026,AL,6,01117,Shelby,34371,51924,0,86295,civicAPI
-2026,AL,6,01121,Talladega,113,563,0,676,civicAPI
-2026,AL,7,01023,Choctaw,2488,2854,0,5342,civicAPI
-2026,AL,7,01025,Clarke,4982,4510,0,9492,civicAPI
-2026,AL,7,01035,Conecuh,2484,2333,0,4817,civicAPI
-2026,AL,7,01047,Dallas,10192,3429,0,13621,civicAPI
-2026,AL,7,01063,Greene,3021,556,0,3577,civicAPI
-2026,AL,7,01065,Hale,3899,2197,0,6096,civicAPI
-2026,AL,7,01073,Jefferson,102467,29583,0,132050,civicAPI
-2026,AL,7,01091,Marengo,4540,3367,0,7907,civicAPI
-2026,AL,7,01099,Monroe,3413,4040,0,7453,civicAPI
-2026,AL,7,01105,Perry,3124,967,0,4091,civicAPI
-2026,AL,7,01107,Pickens,3205,3714,0,6919,civicAPI
-2026,AL,7,01119,Sumter,3447,986,0,4433,civicAPI
-2026,AL,7,01125,Tuscaloosa,22154,12754,0,34908,civicAPI
-2026,AL,7,01129,Washington,1850,4347,0,6197,civicAPI
-2026,AL,7,01131,Wilcox,3557,1448,0,5005,civicAPI
+2026,AL,1,01003,Baldwin,23962,61887,81,85930,Alabama Secretary of State
+2026,AL,1,01039,Covington,2068,7890,9,9967,Alabama Secretary of State
+2026,AL,1,01053,Escambia,3336,6381,8,9725,Alabama Secretary of State
+2026,AL,1,01097,Mobile,66446,61420,93,127959,Alabama Secretary of State
+2026,AL,2,01005,Barbour,3896,3566,11,7473,Alabama Secretary of State
+2026,AL,2,01011,Bullock,2883,772,3,3658,Alabama Secretary of State
+2026,AL,2,01013,Butler,3261,3475,6,6742,Alabama Secretary of State
+2026,AL,2,01031,Coffee,4913,11424,42,16379,Alabama Secretary of State
+2026,AL,2,01039,Covington,135,994,2,1131,Alabama Secretary of State
+2026,AL,2,01041,Crenshaw,1547,3181,6,4734,Alabama Secretary of State
+2026,AL,2,01045,Dale,4494,9112,43,13649,Alabama Secretary of State
+2026,AL,2,01051,Elmore,4995,8867,24,13886,Alabama Secretary of State
+2026,AL,2,01061,Geneva,1631,7324,24,8979,Alabama Secretary of State
+2026,AL,2,01067,Henry,2156,4631,11,6798,Alabama Secretary of State
+2026,AL,2,01069,Houston,11587,20595,55,32237,Alabama Secretary of State
+2026,AL,2,01085,Lowndes,3640,1184,3,4827,Alabama Secretary of State
+2026,AL,2,01087,Macon,5500,1078,9,6587,Alabama Secretary of State
+2026,AL,2,01101,Montgomery,60153,19935,73,80161,Alabama Secretary of State
+2026,AL,2,01109,Pike,4920,5282,11,10213,Alabama Secretary of State
+2026,AL,2,01113,Russell,9111,5789,16,14916,Alabama Secretary of State
+2026,AL,3,01015,Calhoun,12314,20121,54,32489,Alabama Secretary of State
+2026,AL,3,01017,Chambers,4795,5536,20,10351,Alabama Secretary of State
+2026,AL,3,01019,Cherokee,1384,7103,13,8500,Alabama Secretary of State
+2026,AL,3,01027,Clay,896,3638,5,4539,Alabama Secretary of State
+2026,AL,3,01029,Cleburne,556,3891,6,4453,Alabama Secretary of State
+2026,AL,3,01055,Etowah,9808,21101,36,30945,Alabama Secretary of State
+2026,AL,3,01081,Lee,24565,29618,87,54270,Alabama Secretary of State
+2026,AL,3,01111,Randolph,1745,5452,6,7203,Alabama Secretary of State
+2026,AL,3,01115,St. Clair,8504,22695,37,31236,Alabama Secretary of State
+2026,AL,3,01121,Talladega,10841,12860,19,23720,Alabama Secretary of State
+2026,AL,3,01123,Tallapoosa,4716,9949,23,14688,Alabama Secretary of State
+2026,AL,4,01009,Blount,3004,14816,19,17839,Alabama Secretary of State
+2026,AL,4,01033,Colbert,6842,11629,21,18492,Alabama Secretary of State
+2026,AL,4,01043,Cullman,4095,23017,29,27141,Alabama Secretary of State
+2026,AL,4,01049,DeKalb,4472,14515,42,19029,Alabama Secretary of State
+2026,AL,4,01057,Fayette,1067,4851,10,5928,Alabama Secretary of State
+2026,AL,4,01059,Franklin,1974,6019,10,8003,Alabama Secretary of State
+2026,AL,4,01075,Lamar,743,3776,3,4522,Alabama Secretary of State
+2026,AL,4,01077,Lauderdale,8747,15086,21,23854,Alabama Secretary of State
+2026,AL,4,01093,Marion,1149,7013,15,8177,Alabama Secretary of State
+2026,AL,4,01095,Marshall,5957,20867,41,26865,Alabama Secretary of State
+2026,AL,4,01125,Tuscaloosa,10887,17721,23,28631,Alabama Secretary of State
+2026,AL,4,01127,Walker,3863,14904,26,18793,Alabama Secretary of State
+2026,AL,4,01133,Winston,940,5989,11,6940,Alabama Secretary of State
+2026,AL,5,01071,Jackson,3346,11026,10,14382,Alabama Secretary of State
+2026,AL,5,01077,Lauderdale,1295,4694,7,5996,Alabama Secretary of State
+2026,AL,5,01079,Lawrence,2980,7157,4,10141,Alabama Secretary of State
+2026,AL,5,01083,Limestone,15902,24120,44,40066,Alabama Secretary of State
+2026,AL,5,01089,Madison,89062,71173,203,160438,Alabama Secretary of State
+2026,AL,5,01103,Morgan,12726,24216,26,36968,Alabama Secretary of State
+2026,AL,6,01001,Autauga,7384,12752,19,20155,Alabama Secretary of State
+2026,AL,6,01007,Bibb,1641,4511,6,6158,Alabama Secretary of State
+2026,AL,6,01021,Chilton,2884,10121,8,13013,Alabama Secretary of State
+2026,AL,6,01037,Coosa,1390,2430,0,3820,Alabama Secretary of State
+2026,AL,6,01051,Elmore,5042,11841,16,16899,Alabama Secretary of State
+2026,AL,6,01073,Jefferson,58378,55965,108,114451,Alabama Secretary of State
+2026,AL,6,01117,Shelby,34371,51924,101,86396,Alabama Secretary of State
+2026,AL,6,01121,Talladega,113,563,0,676,Alabama Secretary of State
+2026,AL,7,01023,Choctaw,2492,2855,1,5348,Alabama Secretary of State
+2026,AL,7,01025,Clarke,4993,4519,4,9516,Alabama Secretary of State
+2026,AL,7,01035,Conecuh,2484,2333,0,4817,Alabama Secretary of State
+2026,AL,7,01047,Dallas,10193,3431,6,13630,Alabama Secretary of State
+2026,AL,7,01063,Greene,3022,556,5,3583,Alabama Secretary of State
+2026,AL,7,01065,Hale,3899,2197,4,6100,Alabama Secretary of State
+2026,AL,7,01073,Jefferson,100606,28330,68,129004,Alabama Secretary of State
+2026,AL,7,01091,Marengo,4545,3371,4,7920,Alabama Secretary of State
+2026,AL,7,01099,Monroe,3416,4044,1,7461,Alabama Secretary of State
+2026,AL,7,01105,Perry,3131,970,0,4101,Alabama Secretary of State
+2026,AL,7,01107,Pickens,3210,3718,2,6930,Alabama Secretary of State
+2026,AL,7,01119,Sumter,3450,986,2,4438,Alabama Secretary of State
+2026,AL,7,01125,Tuscaloosa,22185,12765,27,34977,Alabama Secretary of State
+2026,AL,7,01129,Washington,1850,4349,2,6201,Alabama Secretary of State
+2026,AL,7,01131,Wilcox,3558,1448,44,5050,Alabama Secretary of State
 2026,AR,1,05001,Arkansas,1197,2721,134,4052,civicAPI
 2026,AR,1,05005,Baxter,3293,10443,462,14198,civicAPI
 2026,AR,1,05009,Boone,2293,8580,441,11314,civicAPI
@@ -436,24 +436,24 @@ year,state,district,county_fips,county_name,dem,gop,oth,total,source
 2026,CO,8,08001,Adams,108987,61322,6824,177133,civicAPI
 2026,CO,8,08069,Larimer,5990,5759,431,12180,civicAPI
 2026,CO,8,08123,Weld,45978,50628,4013,100619,civicAPI
-2026,CT,1,09003,Hartford,148727,63493,3838,216058,civicAPI
-2026,CT,1,09005,Litchfield,8566,8584,278,17428,civicAPI
-2026,CT,1,09007,Middlesex,13184,6384,335,19903,civicAPI
-2026,CT,2,09003,Hartford,21265,13147,0,34412,civicAPI
-2026,CT,2,09007,Middlesex,25522,16604,10,42136,civicAPI
-2026,CT,2,09009,New Haven,6194,3242,1,9437,civicAPI
-2026,CT,2,09011,New London,67927,35084,7,103018,civicAPI
-2026,CT,2,09013,Tolland,37508,23077,8,60593,civicAPI
-2026,CT,2,09015,Windham,22418,18048,5,40471,civicAPI
-2026,CT,3,09001,Fairfield,18112,11475,765,30352,civicAPI
-2026,CT,3,09007,Middlesex,7993,5191,472,13656,civicAPI
-2026,CT,3,09009,New Haven,125156,71219,6748,203123,civicAPI
-2026,CT,4,09001,Fairfield,154672,74396,4473,233541,civicAPI
-2026,CT,4,09009,New Haven,2740,3656,120,6516,civicAPI
-2026,CT,5,09001,Fairfield,34190,23981,8,58179,civicAPI
-2026,CT,5,09003,Hartford,41172,23448,4,64624,civicAPI
-2026,CT,5,09005,Litchfield,31848,30974,12,62834,civicAPI
-2026,CT,5,09009,New Haven,39158,28267,38,67463,civicAPI
+2026,CT,1,09003,Hartford,148727,63493,3838,216058,Connecticut Secretary of the State
+2026,CT,1,09005,Litchfield,8566,8584,278,17428,Connecticut Secretary of the State
+2026,CT,1,09007,Middlesex,13184,6384,335,19903,Connecticut Secretary of the State
+2026,CT,2,09003,Hartford,21265,13147,0,34412,Connecticut Secretary of the State
+2026,CT,2,09007,Middlesex,25522,16604,10,42136,Connecticut Secretary of the State
+2026,CT,2,09009,New Haven,6194,3242,1,9437,Connecticut Secretary of the State
+2026,CT,2,09011,New London,67927,35084,7,103018,Connecticut Secretary of the State
+2026,CT,2,09013,Tolland,37508,23077,8,60593,Connecticut Secretary of the State
+2026,CT,2,09015,Windham,22418,18048,5,40471,Connecticut Secretary of the State
+2026,CT,3,09001,Fairfield,18112,11475,765,30352,Connecticut Secretary of the State
+2026,CT,3,09007,Middlesex,7993,5191,472,13656,Connecticut Secretary of the State
+2026,CT,3,09009,New Haven,125156,71219,6748,203123,Connecticut Secretary of the State
+2026,CT,4,09001,Fairfield,154672,74396,4473,233541,Connecticut Secretary of the State
+2026,CT,4,09009,New Haven,2740,3656,120,6516,Connecticut Secretary of the State
+2026,CT,5,09001,Fairfield,34190,23981,8,58179,Connecticut Secretary of the State
+2026,CT,5,09003,Hartford,41172,23448,4,64624,Connecticut Secretary of the State
+2026,CT,5,09005,Litchfield,31848,30974,12,62834,Connecticut Secretary of the State
+2026,CT,5,09009,New Haven,39158,28267,38,67463,Connecticut Secretary of the State
 2026,DE,1,10001,Kent,36823,26565,0,63388,civicAPI
 2026,DE,1,10003,New Castle,145716,53658,0,199374,civicAPI
 2026,DE,1,10005,Sussex,61148,54793,0,115941,civicAPI
@@ -742,105 +742,105 @@ year,state,district,county_fips,county_name,dem,gop,oth,total,source
 2026,HI,2,15003,Honolulu,45186,28272,0,73458,Hawaii Office of Elections
 2026,HI,2,15007,Kauai,14332,7321,0,21653,Hawaii Office of Elections
 2026,HI,2,15009,Maui,33099,14299,0,47398,Hawaii Office of Elections
-2026,IA,1,19031,Cedar,4023,4333,287,8643,civicAPI
-2026,IA,1,19045,Clinton,8909,8707,884,18500,civicAPI
-2026,IA,1,19057,Des Moines,7334,6814,664,14812,civicAPI
-2026,IA,1,19087,Henry,2968,4235,339,7542,civicAPI
-2026,IA,1,19095,Iowa,3308,4281,285,7874,civicAPI
-2026,IA,1,19097,Jackson,3486,4581,421,8488,civicAPI
-2026,IA,1,19099,Jasper,6854,8794,579,16227,civicAPI
-2026,IA,1,19101,Jefferson,3622,3001,265,6888,civicAPI
-2026,IA,1,19103,Johnson,58034,17198,1639,76871,civicAPI
-2026,IA,1,19105,Jones,3735,4554,325,8614,civicAPI
-2026,IA,1,19107,Keokuk,1258,2456,175,3889,civicAPI
-2026,IA,1,19111,Lee,5368,6128,494,11990,civicAPI
-2026,IA,1,19115,Louisa,1470,2228,174,3872,civicAPI
-2026,IA,1,19123,Mahaska,2495,5557,288,8340,civicAPI
-2026,IA,1,19125,Marion,5669,9659,601,15929,civicAPI
-2026,IA,1,19139,Muscatine,7847,6749,588,15184,civicAPI
-2026,IA,1,19163,Scott,39980,30520,3139,73639,civicAPI
-2026,IA,1,19177,Van Buren,810,1897,105,2812,civicAPI
-2026,IA,1,19181,Warren,12701,13877,1047,27625,civicAPI
-2026,IA,1,19183,Washington,4140,5151,364,9655,civicAPI
-2026,IA,2,19005,Allamakee,1998,3276,377,5651,civicAPI
-2026,IA,2,19011,Benton,4354,6709,683,11746,civicAPI
-2026,IA,2,19013,Black Hawk,29242,20552,2347,52141,civicAPI
-2026,IA,2,19017,Bremer,4897,6154,712,11763,civicAPI
-2026,IA,2,19019,Buchanan,3395,4445,668,8508,civicAPI
-2026,IA,2,19023,Butler,1959,3974,352,6285,civicAPI
-2026,IA,2,19033,Cerro Gordo,9007,8749,676,18432,civicAPI
-2026,IA,2,19037,Chickasaw,1704,2760,388,4852,civicAPI
-2026,IA,2,19043,Clayton,2641,4146,514,7301,civicAPI
-2026,IA,2,19055,Delaware,2664,4864,392,7920,civicAPI
-2026,IA,2,19061,Dubuque,22312,19453,1568,43333,civicAPI
-2026,IA,2,19065,Fayette,2704,3843,1277,7824,civicAPI
-2026,IA,2,19067,Floyd,2537,3184,313,6034,civicAPI
-2026,IA,2,19075,Grundy,1807,3628,269,5704,civicAPI
-2026,IA,2,19083,Hardin,2259,3942,337,6538,civicAPI
-2026,IA,2,19089,Howard,1374,2067,262,3703,civicAPI
-2026,IA,2,19113,Linn,62269,39264,4360,105893,civicAPI
-2026,IA,2,19131,Mitchell,1704,2529,180,4413,civicAPI
-2026,IA,2,19157,Poweshiek,3662,3937,311,7910,civicAPI
-2026,IA,2,19171,Tama,2873,3743,386,7002,civicAPI
-2026,IA,2,19191,Winneshiek,4859,4732,650,10241,civicAPI
-2026,IA,2,19195,Worth,1356,1824,186,3366,civicAPI
-2026,IA,3,19001,Adair,1010,2112,5,3127,civicAPI
-2026,IA,3,19003,Adams,533,1077,3,1613,civicAPI
-2026,IA,3,19007,Appanoose,1589,3190,17,4796,civicAPI
-2026,IA,3,19029,Cass,1731,3533,6,5270,civicAPI
-2026,IA,3,19039,Clarke,1238,2240,13,3491,civicAPI
-2026,IA,3,19049,Dallas,29420,26217,75,55712,civicAPI
-2026,IA,3,19051,Davis,853,2107,5,2965,civicAPI
-2026,IA,3,19053,Decatur,885,1898,11,2794,civicAPI
-2026,IA,3,19073,Greene,1393,2283,12,3688,civicAPI
-2026,IA,3,19077,Guthrie,1753,3433,9,5195,civicAPI
-2026,IA,3,19117,Lucas,1065,2368,4,3437,civicAPI
-2026,IA,3,19121,Madison,2904,5184,19,8107,civicAPI
-2026,IA,3,19135,Monroe,908,2140,5,3053,civicAPI
-2026,IA,3,19137,Montgomery,1231,2456,9,3696,civicAPI
-2026,IA,3,19145,Page,1742,3472,12,5226,civicAPI
-2026,IA,3,19153,Polk,133016,85987,624,219627,civicAPI
-2026,IA,3,19159,Ringgold,573,1522,7,2102,civicAPI
-2026,IA,3,19173,Taylor,578,1596,6,2180,civicAPI
-2026,IA,3,19175,Union,1755,2869,9,4633,civicAPI
-2026,IA,3,19179,Wapello,4628,6381,13,11022,civicAPI
-2026,IA,3,19185,Wayne,630,1622,5,2257,civicAPI
-2026,IA,4,19009,Audubon,855,1459,6,2320,civicAPI
-2026,IA,4,19015,Boone,5664,6415,20,12099,civicAPI
-2026,IA,4,19021,Buena Vista,2390,3310,7,5707,civicAPI
-2026,IA,4,19025,Calhoun,1227,2434,7,3668,civicAPI
-2026,IA,4,19027,Carroll,2865,5624,10,8499,civicAPI
-2026,IA,4,19035,Cherokee,1607,3073,7,4687,civicAPI
-2026,IA,4,19041,Clay,2201,4258,6,6465,civicAPI
-2026,IA,4,19047,Crawford,1816,3011,8,4835,civicAPI
-2026,IA,4,19059,Dickinson,3084,6253,10,9347,civicAPI
-2026,IA,4,19063,Emmet,1212,2256,5,3473,civicAPI
-2026,IA,4,19069,Franklin,1273,2459,2,3734,civicAPI
-2026,IA,4,19071,Fremont,914,1656,6,2576,civicAPI
-2026,IA,4,19079,Hamilton,2333,3395,1,5729,civicAPI
-2026,IA,4,19081,Hancock,1363,3125,6,4494,civicAPI
-2026,IA,4,19085,Harrison,2025,3635,18,5678,civicAPI
-2026,IA,4,19091,Humboldt,1137,2598,2,3737,civicAPI
-2026,IA,4,19093,Ida,749,1961,5,2715,civicAPI
-2026,IA,4,19109,Kossuth,2123,4471,5,6599,civicAPI
-2026,IA,4,19119,Lyon,953,4349,6,5308,civicAPI
-2026,IA,4,19127,Marshall,7165,7003,13,14181,civicAPI
-2026,IA,4,19129,Mills,2209,3848,14,6071,civicAPI
-2026,IA,4,19133,Monona,1088,2257,6,3351,civicAPI
-2026,IA,4,19141,O'Brien,1303,4128,4,5435,civicAPI
-2026,IA,4,19143,Osceola,502,1838,2,2342,civicAPI
-2026,IA,4,19147,Palo Alto,1287,2650,3,3940,civicAPI
-2026,IA,4,19149,Plymouth,2932,7742,11,10685,civicAPI
-2026,IA,4,19151,Pocahontas,780,1885,0,2665,civicAPI
-2026,IA,4,19155,Pottawattamie,15904,17332,48,33284,civicAPI
-2026,IA,4,19161,Sac,1231,2903,7,4141,civicAPI
-2026,IA,4,19165,Shelby,1562,3179,5,4746,civicAPI
-2026,IA,4,19167,Sioux,2569,12422,16,15007,civicAPI
-2026,IA,4,19169,Story,25837,15524,59,41420,civicAPI
-2026,IA,4,19187,Webster,5324,7152,13,12489,civicAPI
-2026,IA,4,19189,Winnebago,1678,2682,7,4367,civicAPI
-2026,IA,4,19193,Woodbury,15351,18015,48,33414,civicAPI
-2026,IA,4,19197,Wright,1615,2658,9,4282,civicAPI
+2026,IA,1,19031,Cedar,4023,4333,287,8643,Iowa Secretary of State
+2026,IA,1,19045,Clinton,8909,8707,884,18500,Iowa Secretary of State
+2026,IA,1,19057,Des Moines,7334,6814,664,14812,Iowa Secretary of State
+2026,IA,1,19087,Henry,2968,4235,339,7542,Iowa Secretary of State
+2026,IA,1,19095,Iowa,3308,4281,285,7874,Iowa Secretary of State
+2026,IA,1,19097,Jackson,3486,4581,421,8488,Iowa Secretary of State
+2026,IA,1,19099,Jasper,6854,8794,579,16227,Iowa Secretary of State
+2026,IA,1,19101,Jefferson,3622,3001,265,6888,Iowa Secretary of State
+2026,IA,1,19103,Johnson,58034,17198,1639,76871,Iowa Secretary of State
+2026,IA,1,19105,Jones,3735,4554,325,8614,Iowa Secretary of State
+2026,IA,1,19107,Keokuk,1258,2456,175,3889,Iowa Secretary of State
+2026,IA,1,19111,Lee,5368,6128,494,11990,Iowa Secretary of State
+2026,IA,1,19115,Louisa,1470,2228,174,3872,Iowa Secretary of State
+2026,IA,1,19123,Mahaska,2495,5557,288,8340,Iowa Secretary of State
+2026,IA,1,19125,Marion,5669,9659,601,15929,Iowa Secretary of State
+2026,IA,1,19139,Muscatine,7847,6749,588,15184,Iowa Secretary of State
+2026,IA,1,19163,Scott,39980,30520,3139,73639,Iowa Secretary of State
+2026,IA,1,19177,Van Buren,810,1897,105,2812,Iowa Secretary of State
+2026,IA,1,19181,Warren,12701,13877,1047,27625,Iowa Secretary of State
+2026,IA,1,19183,Washington,4140,5151,364,9655,Iowa Secretary of State
+2026,IA,2,19005,Allamakee,1998,3276,377,5651,Iowa Secretary of State
+2026,IA,2,19011,Benton,4354,6709,683,11746,Iowa Secretary of State
+2026,IA,2,19013,Black Hawk,29242,20552,2347,52141,Iowa Secretary of State
+2026,IA,2,19017,Bremer,4897,6154,712,11763,Iowa Secretary of State
+2026,IA,2,19019,Buchanan,3395,4445,668,8508,Iowa Secretary of State
+2026,IA,2,19023,Butler,1959,3974,352,6285,Iowa Secretary of State
+2026,IA,2,19033,Cerro Gordo,9007,8749,676,18432,Iowa Secretary of State
+2026,IA,2,19037,Chickasaw,1704,2760,388,4852,Iowa Secretary of State
+2026,IA,2,19043,Clayton,2641,4146,514,7301,Iowa Secretary of State
+2026,IA,2,19055,Delaware,2664,4864,392,7920,Iowa Secretary of State
+2026,IA,2,19061,Dubuque,22312,19453,1568,43333,Iowa Secretary of State
+2026,IA,2,19065,Fayette,2704,3843,1277,7824,Iowa Secretary of State
+2026,IA,2,19067,Floyd,2537,3184,313,6034,Iowa Secretary of State
+2026,IA,2,19075,Grundy,1807,3628,269,5704,Iowa Secretary of State
+2026,IA,2,19083,Hardin,2259,3942,337,6538,Iowa Secretary of State
+2026,IA,2,19089,Howard,1374,2067,262,3703,Iowa Secretary of State
+2026,IA,2,19113,Linn,62269,39264,4360,105893,Iowa Secretary of State
+2026,IA,2,19131,Mitchell,1704,2529,180,4413,Iowa Secretary of State
+2026,IA,2,19157,Poweshiek,3662,3937,311,7910,Iowa Secretary of State
+2026,IA,2,19171,Tama,2873,3743,386,7002,Iowa Secretary of State
+2026,IA,2,19191,Winneshiek,4859,4732,650,10241,Iowa Secretary of State
+2026,IA,2,19195,Worth,1356,1824,186,3366,Iowa Secretary of State
+2026,IA,3,19001,Adair,1010,2112,5,3127,Iowa Secretary of State
+2026,IA,3,19003,Adams,533,1077,3,1613,Iowa Secretary of State
+2026,IA,3,19007,Appanoose,1589,3190,17,4796,Iowa Secretary of State
+2026,IA,3,19029,Cass,1731,3533,6,5270,Iowa Secretary of State
+2026,IA,3,19039,Clarke,1238,2240,13,3491,Iowa Secretary of State
+2026,IA,3,19049,Dallas,29420,26217,75,55712,Iowa Secretary of State
+2026,IA,3,19051,Davis,853,2107,5,2965,Iowa Secretary of State
+2026,IA,3,19053,Decatur,885,1898,11,2794,Iowa Secretary of State
+2026,IA,3,19073,Greene,1393,2283,12,3688,Iowa Secretary of State
+2026,IA,3,19077,Guthrie,1753,3433,9,5195,Iowa Secretary of State
+2026,IA,3,19117,Lucas,1065,2368,4,3437,Iowa Secretary of State
+2026,IA,3,19121,Madison,2904,5184,19,8107,Iowa Secretary of State
+2026,IA,3,19135,Monroe,908,2140,5,3053,Iowa Secretary of State
+2026,IA,3,19137,Montgomery,1231,2456,9,3696,Iowa Secretary of State
+2026,IA,3,19145,Page,1742,3472,12,5226,Iowa Secretary of State
+2026,IA,3,19153,Polk,133016,85987,624,219627,Iowa Secretary of State
+2026,IA,3,19159,Ringgold,573,1522,7,2102,Iowa Secretary of State
+2026,IA,3,19173,Taylor,578,1596,6,2180,Iowa Secretary of State
+2026,IA,3,19175,Union,1755,2869,9,4633,Iowa Secretary of State
+2026,IA,3,19179,Wapello,4628,6381,13,11022,Iowa Secretary of State
+2026,IA,3,19185,Wayne,630,1622,5,2257,Iowa Secretary of State
+2026,IA,4,19009,Audubon,855,1459,6,2320,Iowa Secretary of State
+2026,IA,4,19015,Boone,5664,6415,20,12099,Iowa Secretary of State
+2026,IA,4,19021,Buena Vista,2390,3310,7,5707,Iowa Secretary of State
+2026,IA,4,19025,Calhoun,1227,2434,7,3668,Iowa Secretary of State
+2026,IA,4,19027,Carroll,2865,5624,10,8499,Iowa Secretary of State
+2026,IA,4,19035,Cherokee,1607,3073,7,4687,Iowa Secretary of State
+2026,IA,4,19041,Clay,2201,4258,6,6465,Iowa Secretary of State
+2026,IA,4,19047,Crawford,1816,3011,8,4835,Iowa Secretary of State
+2026,IA,4,19059,Dickinson,3084,6253,10,9347,Iowa Secretary of State
+2026,IA,4,19063,Emmet,1212,2256,5,3473,Iowa Secretary of State
+2026,IA,4,19069,Franklin,1273,2459,2,3734,Iowa Secretary of State
+2026,IA,4,19071,Fremont,914,1656,6,2576,Iowa Secretary of State
+2026,IA,4,19079,Hamilton,2333,3395,1,5729,Iowa Secretary of State
+2026,IA,4,19081,Hancock,1363,3125,6,4494,Iowa Secretary of State
+2026,IA,4,19085,Harrison,2025,3635,18,5678,Iowa Secretary of State
+2026,IA,4,19091,Humboldt,1137,2598,2,3737,Iowa Secretary of State
+2026,IA,4,19093,Ida,749,1961,5,2715,Iowa Secretary of State
+2026,IA,4,19109,Kossuth,2123,4471,5,6599,Iowa Secretary of State
+2026,IA,4,19119,Lyon,953,4349,6,5308,Iowa Secretary of State
+2026,IA,4,19127,Marshall,7165,7003,13,14181,Iowa Secretary of State
+2026,IA,4,19129,Mills,2209,3848,14,6071,Iowa Secretary of State
+2026,IA,4,19133,Monona,1088,2257,6,3351,Iowa Secretary of State
+2026,IA,4,19141,O'Brien,1303,4128,4,5435,Iowa Secretary of State
+2026,IA,4,19143,Osceola,502,1838,2,2342,Iowa Secretary of State
+2026,IA,4,19147,Palo Alto,1287,2650,3,3940,Iowa Secretary of State
+2026,IA,4,19149,Plymouth,2932,7742,11,10685,Iowa Secretary of State
+2026,IA,4,19151,Pocahontas,780,1885,0,2665,Iowa Secretary of State
+2026,IA,4,19155,Pottawattamie,15904,17332,48,33284,Iowa Secretary of State
+2026,IA,4,19161,Sac,1231,2903,7,4141,Iowa Secretary of State
+2026,IA,4,19165,Shelby,1562,3179,5,4746,Iowa Secretary of State
+2026,IA,4,19167,Sioux,2569,12422,16,15007,Iowa Secretary of State
+2026,IA,4,19169,Story,25837,15524,59,41420,Iowa Secretary of State
+2026,IA,4,19187,Webster,5324,7152,13,12489,Iowa Secretary of State
+2026,IA,4,19189,Winnebago,1678,2682,7,4367,Iowa Secretary of State
+2026,IA,4,19193,Woodbury,15351,18015,48,33414,Iowa Secretary of State
+2026,IA,4,19197,Wright,1615,2658,9,4282,Iowa Secretary of State
 2026,ID,1,16001,Ada,35756,65948,7876,109580,Idaho Secretary of State
 2026,ID,1,16003,Adams,484,1518,162,2164,Idaho Secretary of State
 2026,ID,1,16009,Benewah,734,3045,233,4012,Idaho Secretary of State
@@ -1523,23 +1523,23 @@ year,state,district,county_fips,county_name,dem,gop,oth,total,source
 2026,MD,7,24510,Baltimore,143297,12415,718,156430,civicAPI
 2026,MD,8,24031,Montgomery,245947,42947,5672,294566,civicAPI
 2026,MD,8,24033,Prince George's,2,0,0,2,civicAPI
-2026,ME,1,23005,Cumberland,125330,48307,0,173637,civicAPI
-2026,ME,1,23011,Kennebec,15611,12707,0,28318,civicAPI
-2026,ME,1,23013,Knox,14304,7324,0,21628,civicAPI
-2026,ME,1,23015,Lincoln,12153,8210,0,20363,civicAPI
-2026,ME,1,23023,Sagadahoc,13145,7167,0,20312,civicAPI
-2026,ME,1,23031,York,67404,43383,0,110787,civicAPI
-2026,ME,2,23001,Androscoggin,25005,25363,0,50368,civicAPI
-2026,ME,2,23003,Aroostook,11365,17290,0,28655,civicAPI
-2026,ME,2,23007,Franklin,7410,7833,0,15243,civicAPI
-2026,ME,2,23009,Hancock,19070,12792,0,31862,civicAPI
-2026,ME,2,23011,Kennebec,21276,17359,0,38635,civicAPI
-2026,ME,2,23017,Oxford,13538,15475,0,29013,civicAPI
-2026,ME,2,23019,Penobscot,35859,37155,0,73014,civicAPI
-2026,ME,2,23021,Piscataquis,3200,5221,0,8421,civicAPI
-2026,ME,2,23025,Somerset,9164,13889,0,23053,civicAPI
-2026,ME,2,23027,Waldo,12471,9649,0,22120,civicAPI
-2026,ME,2,23029,Washington,6497,8334,0,14831,civicAPI
+2026,ME,1,23005,Cumberland,126150,48445,0,174595,Maine Secretary of State
+2026,ME,1,23011,Kennebec,12889,12532,0,25421,Maine Secretary of State
+2026,ME,1,23013,Knox,15042,8139,0,23181,Maine Secretary of State
+2026,ME,1,23015,Lincoln,12943,8621,0,21564,Maine Secretary of State
+2026,ME,1,23023,Sagadahoc,13901,8099,0,22000,Maine Secretary of State
+2026,ME,1,23031,York,68548,44143,0,112691,Maine Secretary of State
+2026,ME,2,23001,Androscoggin,25014,25361,14,50389,Maine Secretary of State
+2026,ME,2,23003,Aroostook,11352,17282,24,28658,Maine Secretary of State
+2026,ME,2,23007,Franklin,7415,7837,6,15258,Maine Secretary of State
+2026,ME,2,23009,Hancock,19067,12789,10,31866,Maine Secretary of State
+2026,ME,2,23011,Kennebec,19544,17147,5,36696,Maine Secretary of State
+2026,ME,2,23017,Oxford,13535,15475,13,29023,Maine Secretary of State
+2026,ME,2,23019,Penobscot,35854,37154,22,73030,Maine Secretary of State
+2026,ME,2,23021,Piscataquis,3200,5219,3,8422,Maine Secretary of State
+2026,ME,2,23025,Somerset,9200,13950,11,23161,Maine Secretary of State
+2026,ME,2,23027,Waldo,12476,9655,9,22140,Maine Secretary of State
+2026,ME,2,23029,Washington,6501,8339,8,14848,Maine Secretary of State
 2026,MI,1,26001,Alcona,1945,4167,142,6254,civicAPI
 2026,MI,1,26003,Alger,1918,2393,100,4411,civicAPI
 2026,MI,1,26007,Alpena,5582,7970,274,13826,civicAPI
@@ -2015,14 +2015,14 @@ year,state,district,county_fips,county_name,dem,gop,oth,total,source
 2026,NC,1,37015,Bertie,4261,2355,96,6712,North Carolina State Board of Elections
 2026,NC,1,37029,Camden,1419,2906,191,4516,North Carolina State Board of Elections
 2026,NC,1,37031,Carteret,11676,21960,1444,35080,North Carolina State Board of Elections
-2026,NC,1,37041,Chowan,2567,3262,136,5965,North Carolina State Board of Elections
-2026,NC,1,37049,Craven,19053,21330,1539,41922,North Carolina State Board of Elections
+2026,NC,1,37041,Chowan,2568,3262,136,5966,North Carolina State Board of Elections
+2026,NC,1,37049,Craven,19049,21330,1539,41918,North Carolina State Board of Elections
 2026,NC,1,37053,Currituck,3988,8249,488,12725,North Carolina State Board of Elections
-2026,NC,1,37055,Dare,8851,9546,704,19101,North Carolina State Board of Elections
+2026,NC,1,37055,Dare,8851,9547,704,19102,North Carolina State Board of Elections
 2026,NC,1,37065,Edgecombe,12336,5239,444,18019,North Carolina State Board of Elections
 2026,NC,1,37073,Gates,1953,2106,138,4197,North Carolina State Board of Elections
 2026,NC,1,37077,Granville,3149,1333,103,4585,North Carolina State Board of Elections
-2026,NC,1,37083,Halifax,11534,5749,447,17730,North Carolina State Board of Elections
+2026,NC,1,37083,Halifax,11532,5737,447,17716,North Carolina State Board of Elections
 2026,NC,1,37091,Hertford,4904,2070,153,7127,North Carolina State Board of Elections
 2026,NC,1,37095,Hyde,926,956,80,1962,North Carolina State Board of Elections
 2026,NC,1,37117,Martin,4849,4056,277,9182,North Carolina State Board of Elections
@@ -2053,12 +2053,12 @@ year,state,district,county_fips,county_name,dem,gop,oth,total,source
 2026,NC,5,37003,Alexander,3425,9671,391,13487,North Carolina State Board of Elections
 2026,NC,5,37005,Alleghany,1401,3156,157,4714,North Carolina State Board of Elections
 2026,NC,5,37009,Ashe,4187,7244,389,11820,North Carolina State Board of Elections
-2026,NC,5,37027,Caldwell,8579,17945,788,27312,North Carolina State Board of Elections
-2026,NC,5,37081,Guilford,75918,28013,1825,105756,North Carolina State Board of Elections
-2026,NC,5,37157,Rockingham,12850,20353,1080,34283,North Carolina State Board of Elections
+2026,NC,5,37027,Caldwell,8579,17946,789,27314,North Carolina State Board of Elections
+2026,NC,5,37081,Guilford,75917,28009,1823,105749,North Carolina State Board of Elections
+2026,NC,5,37157,Rockingham,12850,20354,1080,34284,North Carolina State Board of Elections
 2026,NC,5,37169,Stokes,4577,12294,655,17526,North Carolina State Board of Elections
 2026,NC,5,37171,Surry,7515,15978,760,24253,North Carolina State Board of Elections
-2026,NC,5,37189,Watauga,14982,8314,673,23969,North Carolina State Board of Elections
+2026,NC,5,37189,Watauga,14982,8316,673,23971,North Carolina State Board of Elections
 2026,NC,5,37193,Wilkes,6336,16471,861,23668,North Carolina State Board of Elections
 2026,NC,6,37025,Cabarrus,22544,13603,0,36147,North Carolina State Board of Elections
 2026,NC,6,37057,Davidson,21316,39617,0,60933,North Carolina State Board of Elections
@@ -2072,13 +2072,13 @@ year,state,district,county_fips,county_name,dem,gop,oth,total,source
 2026,NC,7,37051,Cumberland,37106,25222,685,63013,North Carolina State Board of Elections
 2026,NC,7,37129,New Hanover,57156,44681,1354,103191,North Carolina State Board of Elections
 2026,NC,7,37141,Pender,10192,15350,243,25785,North Carolina State Board of Elections
-2026,NC,7,37155,Robeson,4052,5794,75,9921,North Carolina State Board of Elections
+2026,NC,7,37155,Robeson,4052,5793,75,9920,North Carolina State Board of Elections
 2026,NC,7,37163,Sampson,1039,3193,22,4254,North Carolina State Board of Elections
-2026,NC,8,37007,Anson,4220,3788,74,8082,North Carolina State Board of Elections
+2026,NC,8,37007,Anson,4220,3790,74,8084,North Carolina State Board of Elections
 2026,NC,8,37025,Cabarrus,26203,23818,617,50638,North Carolina State Board of Elections
 2026,NC,8,37119,Mecklenburg,33361,23097,501,56959,North Carolina State Board of Elections
-2026,NC,8,37123,Montgomery,3566,5368,79,9013,North Carolina State Board of Elections
-2026,NC,8,37153,Richmond,6324,6967,136,13427,North Carolina State Board of Elections
+2026,NC,8,37123,Montgomery,3568,5369,79,9016,North Carolina State Board of Elections
+2026,NC,8,37153,Richmond,6334,6968,137,13439,North Carolina State Board of Elections
 2026,NC,8,37155,Robeson,9334,9969,136,19439,North Carolina State Board of Elections
 2026,NC,8,37165,Scotland,5532,4755,106,10393,North Carolina State Board of Elections
 2026,NC,8,37167,Stanly,7687,16587,224,24498,North Carolina State Board of Elections
@@ -2088,14 +2088,14 @@ year,state,district,county_fips,county_name,dem,gop,oth,total,source
 2026,NC,9,37051,Cumberland,25224,7137,0,32361,North Carolina State Board of Elections
 2026,NC,9,37081,Guilford,25778,22503,0,48281,North Carolina State Board of Elections
 2026,NC,9,37093,Hoke,10282,5589,0,15871,North Carolina State Board of Elections
-2026,NC,9,37125,Moore,18752,26149,0,44901,North Carolina State Board of Elections
-2026,NC,9,37151,Randolph,14490,33252,0,47742,North Carolina State Board of Elections
-2026,NC,10,37035,Catawba,23175,36025,883,60083,North Carolina State Board of Elections
-2026,NC,10,37067,Forsyth,73168,32365,1897,107430,North Carolina State Board of Elections
+2026,NC,9,37125,Moore,18753,26151,0,44904,North Carolina State Board of Elections
+2026,NC,9,37151,Randolph,14490,33253,0,47743,North Carolina State Board of Elections
+2026,NC,10,37035,Catawba,23175,36024,884,60083,North Carolina State Board of Elections
+2026,NC,10,37067,Forsyth,73160,32364,1897,107421,North Carolina State Board of Elections
 2026,NC,10,37097,Iredell,31478,43352,1112,75942,North Carolina State Board of Elections
-2026,NC,10,37109,Lincoln,12890,24928,546,38364,North Carolina State Board of Elections
+2026,NC,10,37109,Lincoln,12890,24929,546,38365,North Carolina State Board of Elections
 2026,NC,10,37197,Yadkin,3370,9920,272,13562,North Carolina State Board of Elections
-2026,NC,11,37011,Avery,2127,4490,143,6760,North Carolina State Board of Elections
+2026,NC,11,37011,Avery,2128,4491,143,6762,North Carolina State Board of Elections
 2026,NC,11,37021,Buncombe,96830,33288,1453,131571,North Carolina State Board of Elections
 2026,NC,11,37039,Cherokee,3572,8390,326,12288,North Carolina State Board of Elections
 2026,NC,11,37043,Clay,1911,3686,130,5727,North Carolina State Board of Elections
@@ -2112,7 +2112,7 @@ year,state,district,county_fips,county_name,dem,gop,oth,total,source
 2026,NC,11,37175,Transylvania,8910,7124,249,16283,North Carolina State Board of Elections
 2026,NC,11,37199,Yancey,3973,4202,172,8347,North Carolina State Board of Elections
 2026,NC,12,37119,Mecklenburg,220770,51022,0,271792,North Carolina State Board of Elections
-2026,NC,13,37033,Caswell,3841,4739,110,8690,North Carolina State Board of Elections
+2026,NC,13,37033,Caswell,3841,4740,110,8691,North Carolina State Board of Elections
 2026,NC,13,37069,Franklin,16476,16232,489,33197,North Carolina State Board of Elections
 2026,NC,13,37077,Granville,9488,10218,251,19957,North Carolina State Board of Elections
 2026,NC,13,37085,Harnett,21442,23297,703,45442,North Carolina State Board of Elections
@@ -2179,101 +2179,101 @@ year,state,district,county_fips,county_name,dem,gop,oth,total,source
 2026,ND,1,38101,Ward,5486,9813,1102,16401,civicAPI
 2026,ND,1,38103,Wells,320,1066,144,1530,civicAPI
 2026,ND,1,38105,Williams,1608,4525,503,6636,civicAPI
-2026,NE,1,31023,Butler,758,2714,132,3604,civicAPI
-2026,NE,1,31025,Cass,4227,7732,572,12531,civicAPI
-2026,NE,1,31037,Colfax,910,1899,100,2909,civicAPI
-2026,NE,1,31039,Cuming,618,2657,94,3369,civicAPI
-2026,NE,1,31053,Dodge,4598,7849,556,13003,civicAPI
-2026,NE,1,31109,Lancaster,73632,53937,4321,131890,civicAPI
-2026,NE,1,31119,Madison,2857,9001,388,12246,civicAPI
-2026,NE,1,31141,Platte,2806,9264,386,12456,civicAPI
-2026,NE,1,31143,Polk,211,751,25,987,civicAPI
-2026,NE,1,31153,Sarpy,28365,25773,2272,56410,civicAPI
-2026,NE,1,31159,Seward,1995,5263,306,7564,civicAPI
-2026,NE,1,31167,Stanton,439,2115,114,2668,civicAPI
-2026,NE,2,31055,Douglas,133786,85273,5851,224910,civicAPI
-2026,NE,2,31153,Sarpy,10700,12967,594,24261,civicAPI
-2026,NE,2,31155,Saunders,3213,7177,373,10763,civicAPI
-2026,NE,3,31001,Adams,2875,7202,906,10983,civicAPI
-2026,NE,3,31003,Antelope,243,2280,196,2719,civicAPI
-2026,NE,3,31005,Arthur,14,199,15,228,civicAPI
-2026,NE,3,31007,Banner,19,265,31,315,civicAPI
-2026,NE,3,31009,Blaine,21,190,21,232,civicAPI
-2026,NE,3,31011,Boone,323,1966,157,2446,civicAPI
-2026,NE,3,31013,Box Butte,554,2433,626,3613,civicAPI
-2026,NE,3,31015,Boyd,87,745,43,875,civicAPI
-2026,NE,3,31017,Brown,114,1068,90,1272,civicAPI
-2026,NE,3,31019,Buffalo,4537,12603,1619,18759,civicAPI
-2026,NE,3,31021,Burt,708,1946,260,2914,civicAPI
-2026,NE,3,31027,Cedar,466,3121,294,3881,civicAPI
-2026,NE,3,31029,Chase,160,1275,99,1534,civicAPI
-2026,NE,3,31031,Cherry,228,2017,204,2449,civicAPI
-2026,NE,3,31033,Cheyenne,531,2611,281,3423,civicAPI
-2026,NE,3,31035,Clay,367,2210,286,2863,civicAPI
-2026,NE,3,31041,Custer,504,3823,325,4652,civicAPI
-2026,NE,3,31043,Dakota,2045,2557,411,5013,civicAPI
-2026,NE,3,31045,Dawes,638,2038,447,3123,civicAPI
-2026,NE,3,31047,Dawson,1564,4549,755,6868,civicAPI
-2026,NE,3,31049,Deuel,83,627,68,778,civicAPI
-2026,NE,3,31051,Dixon,455,1628,172,2255,civicAPI
-2026,NE,3,31057,Dundy,59,571,56,686,civicAPI
-2026,NE,3,31059,Fillmore,434,1765,183,2382,civicAPI
-2026,NE,3,31061,Franklin,141,997,88,1226,civicAPI
-2026,NE,3,31063,Frontier,97,923,99,1119,civicAPI
-2026,NE,3,31065,Furnas,238,1606,140,1984,civicAPI
-2026,NE,3,31067,Gage,2031,5547,940,8518,civicAPI
-2026,NE,3,31069,Garden,78,682,135,895,civicAPI
-2026,NE,3,31071,Garfield,87,689,36,812,civicAPI
-2026,NE,3,31073,Gosper,91,735,73,899,civicAPI
-2026,NE,3,31075,Grant,6,265,11,282,civicAPI
-2026,NE,3,31077,Greeley,141,772,68,981,civicAPI
-2026,NE,3,31079,Hall,5343,11182,1639,18164,civicAPI
-2026,NE,3,31081,Hamilton,753,3314,294,4361,civicAPI
-2026,NE,3,31083,Harlan,168,1117,109,1394,civicAPI
-2026,NE,3,31085,Hayes,13,355,18,386,civicAPI
-2026,NE,3,31087,Hitchcock,104,867,99,1070,civicAPI
-2026,NE,3,31089,Holt,416,3489,309,4214,civicAPI
-2026,NE,3,31091,Hooker,37,278,21,336,civicAPI
-2026,NE,3,31093,Howard,447,2109,180,2736,civicAPI
-2026,NE,3,31095,Jefferson,571,1872,312,2755,civicAPI
-2026,NE,3,31097,Johnson,444,1183,148,1775,civicAPI
-2026,NE,3,31099,Kearney,471,2207,230,2908,civicAPI
-2026,NE,3,31101,Keith,417,2558,403,3378,civicAPI
-2026,NE,3,31103,Keya Paha,24,380,20,424,civicAPI
-2026,NE,3,31105,Kimball,193,996,104,1293,civicAPI
-2026,NE,3,31107,Knox,500,2803,392,3695,civicAPI
-2026,NE,3,31111,Lincoln,2375,9147,1402,12924,civicAPI
-2026,NE,3,31113,Logan,19,283,20,322,civicAPI
-2026,NE,3,31115,Loup,49,267,21,337,civicAPI
-2026,NE,3,31117,McPherson,10,203,17,230,civicAPI
-2026,NE,3,31121,Merrick,474,2742,331,3547,civicAPI
-2026,NE,3,31123,Morrill,249,1545,225,2019,civicAPI
-2026,NE,3,31125,Nance,229,996,99,1324,civicAPI
-2026,NE,3,31127,Nemaha,634,1864,255,2753,civicAPI
-2026,NE,3,31129,Nuckolls,263,1341,109,1713,civicAPI
-2026,NE,3,31131,Otoe,1834,4052,523,6409,civicAPI
-2026,NE,3,31133,Pawnee,196,845,90,1131,civicAPI
-2026,NE,3,31135,Perkins,110,955,107,1172,civicAPI
-2026,NE,3,31137,Phelps,467,3055,297,3819,civicAPI
-2026,NE,3,31139,Pierce,302,2578,183,3063,civicAPI
-2026,NE,3,31143,Polk,168,930,59,1157,civicAPI
-2026,NE,3,31145,Red Willow,558,3377,328,4263,civicAPI
-2026,NE,3,31147,Richardson,676,2104,245,3025,civicAPI
-2026,NE,3,31149,Rock,54,606,39,699,civicAPI
-2026,NE,3,31151,Saline,1395,2605,456,4456,civicAPI
-2026,NE,3,31157,Scotts Bluff,2726,7460,1654,11840,civicAPI
-2026,NE,3,31161,Sheridan,209,1587,203,1999,civicAPI
-2026,NE,3,31163,Sherman,202,980,124,1306,civicAPI
-2026,NE,3,31165,Sioux,48,423,34,505,civicAPI
-2026,NE,3,31169,Thayer,358,1702,184,2244,civicAPI
-2026,NE,3,31171,Thomas,21,263,27,311,civicAPI
-2026,NE,3,31173,Thurston,634,727,163,1524,civicAPI
-2026,NE,3,31175,Valley,272,1425,103,1800,civicAPI
-2026,NE,3,31177,Washington,2592,6351,685,9628,civicAPI
-2026,NE,3,31179,Wayne,809,2211,277,3297,civicAPI
-2026,NE,3,31181,Webster,192,1047,97,1336,civicAPI
-2026,NE,3,31183,Wheeler,32,329,25,386,civicAPI
-2026,NE,3,31185,York,1112,3937,377,5426,civicAPI
+2026,NE,1,31023,Butler,758,2714,132,3604,Nebraska Secretary of State
+2026,NE,1,31025,Cass,4227,7732,572,12531,Nebraska Secretary of State
+2026,NE,1,31037,Colfax,910,1899,100,2909,Nebraska Secretary of State
+2026,NE,1,31039,Cuming,618,2657,94,3369,Nebraska Secretary of State
+2026,NE,1,31053,Dodge,4598,7849,556,13003,Nebraska Secretary of State
+2026,NE,1,31109,Lancaster,73632,53937,4321,131890,Nebraska Secretary of State
+2026,NE,1,31119,Madison,2857,9001,388,12246,Nebraska Secretary of State
+2026,NE,1,31141,Platte,2806,9264,386,12456,Nebraska Secretary of State
+2026,NE,1,31143,Polk,211,751,25,987,Nebraska Secretary of State
+2026,NE,1,31153,Sarpy,28365,25773,2272,56410,Nebraska Secretary of State
+2026,NE,1,31159,Seward,1995,5263,306,7564,Nebraska Secretary of State
+2026,NE,1,31167,Stanton,439,2115,114,2668,Nebraska Secretary of State
+2026,NE,2,31055,Douglas,133786,85273,5851,224910,Nebraska Secretary of State
+2026,NE,2,31153,Sarpy,10700,12967,594,24261,Nebraska Secretary of State
+2026,NE,2,31155,Saunders,3213,7177,373,10763,Nebraska Secretary of State
+2026,NE,3,31001,Adams,2875,7202,906,10983,Nebraska Secretary of State
+2026,NE,3,31003,Antelope,243,2280,196,2719,Nebraska Secretary of State
+2026,NE,3,31005,Arthur,14,199,15,228,Nebraska Secretary of State
+2026,NE,3,31007,Banner,19,265,31,315,Nebraska Secretary of State
+2026,NE,3,31009,Blaine,21,190,21,232,Nebraska Secretary of State
+2026,NE,3,31011,Boone,323,1966,157,2446,Nebraska Secretary of State
+2026,NE,3,31013,Box Butte,554,2433,626,3613,Nebraska Secretary of State
+2026,NE,3,31015,Boyd,87,745,43,875,Nebraska Secretary of State
+2026,NE,3,31017,Brown,114,1068,90,1272,Nebraska Secretary of State
+2026,NE,3,31019,Buffalo,4537,12603,1619,18759,Nebraska Secretary of State
+2026,NE,3,31021,Burt,708,1946,260,2914,Nebraska Secretary of State
+2026,NE,3,31027,Cedar,466,3121,294,3881,Nebraska Secretary of State
+2026,NE,3,31029,Chase,160,1275,99,1534,Nebraska Secretary of State
+2026,NE,3,31031,Cherry,228,2017,204,2449,Nebraska Secretary of State
+2026,NE,3,31033,Cheyenne,531,2611,281,3423,Nebraska Secretary of State
+2026,NE,3,31035,Clay,367,2210,286,2863,Nebraska Secretary of State
+2026,NE,3,31041,Custer,504,3823,325,4652,Nebraska Secretary of State
+2026,NE,3,31043,Dakota,2045,2557,411,5013,Nebraska Secretary of State
+2026,NE,3,31045,Dawes,638,2038,447,3123,Nebraska Secretary of State
+2026,NE,3,31047,Dawson,1564,4549,755,6868,Nebraska Secretary of State
+2026,NE,3,31049,Deuel,83,627,68,778,Nebraska Secretary of State
+2026,NE,3,31051,Dixon,455,1628,172,2255,Nebraska Secretary of State
+2026,NE,3,31057,Dundy,59,571,56,686,Nebraska Secretary of State
+2026,NE,3,31059,Fillmore,434,1765,183,2382,Nebraska Secretary of State
+2026,NE,3,31061,Franklin,141,997,88,1226,Nebraska Secretary of State
+2026,NE,3,31063,Frontier,97,923,99,1119,Nebraska Secretary of State
+2026,NE,3,31065,Furnas,238,1606,140,1984,Nebraska Secretary of State
+2026,NE,3,31067,Gage,2031,5547,940,8518,Nebraska Secretary of State
+2026,NE,3,31069,Garden,78,682,135,895,Nebraska Secretary of State
+2026,NE,3,31071,Garfield,87,689,36,812,Nebraska Secretary of State
+2026,NE,3,31073,Gosper,91,735,73,899,Nebraska Secretary of State
+2026,NE,3,31075,Grant,6,265,11,282,Nebraska Secretary of State
+2026,NE,3,31077,Greeley,141,772,68,981,Nebraska Secretary of State
+2026,NE,3,31079,Hall,5343,11182,1639,18164,Nebraska Secretary of State
+2026,NE,3,31081,Hamilton,753,3314,294,4361,Nebraska Secretary of State
+2026,NE,3,31083,Harlan,168,1117,109,1394,Nebraska Secretary of State
+2026,NE,3,31085,Hayes,13,355,18,386,Nebraska Secretary of State
+2026,NE,3,31087,Hitchcock,104,867,99,1070,Nebraska Secretary of State
+2026,NE,3,31089,Holt,416,3489,309,4214,Nebraska Secretary of State
+2026,NE,3,31091,Hooker,37,278,21,336,Nebraska Secretary of State
+2026,NE,3,31093,Howard,447,2109,180,2736,Nebraska Secretary of State
+2026,NE,3,31095,Jefferson,571,1872,312,2755,Nebraska Secretary of State
+2026,NE,3,31097,Johnson,444,1183,148,1775,Nebraska Secretary of State
+2026,NE,3,31099,Kearney,471,2207,230,2908,Nebraska Secretary of State
+2026,NE,3,31101,Keith,417,2558,403,3378,Nebraska Secretary of State
+2026,NE,3,31103,Keya Paha,24,380,20,424,Nebraska Secretary of State
+2026,NE,3,31105,Kimball,193,996,104,1293,Nebraska Secretary of State
+2026,NE,3,31107,Knox,500,2803,392,3695,Nebraska Secretary of State
+2026,NE,3,31111,Lincoln,2375,9147,1402,12924,Nebraska Secretary of State
+2026,NE,3,31113,Logan,19,283,20,322,Nebraska Secretary of State
+2026,NE,3,31115,Loup,49,267,21,337,Nebraska Secretary of State
+2026,NE,3,31117,McPherson,10,203,17,230,Nebraska Secretary of State
+2026,NE,3,31121,Merrick,474,2742,331,3547,Nebraska Secretary of State
+2026,NE,3,31123,Morrill,249,1545,225,2019,Nebraska Secretary of State
+2026,NE,3,31125,Nance,229,996,99,1324,Nebraska Secretary of State
+2026,NE,3,31127,Nemaha,634,1864,255,2753,Nebraska Secretary of State
+2026,NE,3,31129,Nuckolls,263,1341,109,1713,Nebraska Secretary of State
+2026,NE,3,31131,Otoe,1834,4052,523,6409,Nebraska Secretary of State
+2026,NE,3,31133,Pawnee,196,845,90,1131,Nebraska Secretary of State
+2026,NE,3,31135,Perkins,110,955,107,1172,Nebraska Secretary of State
+2026,NE,3,31137,Phelps,467,3055,297,3819,Nebraska Secretary of State
+2026,NE,3,31139,Pierce,302,2578,183,3063,Nebraska Secretary of State
+2026,NE,3,31143,Polk,168,930,59,1157,Nebraska Secretary of State
+2026,NE,3,31145,Red Willow,558,3377,328,4263,Nebraska Secretary of State
+2026,NE,3,31147,Richardson,676,2104,245,3025,Nebraska Secretary of State
+2026,NE,3,31149,Rock,54,606,39,699,Nebraska Secretary of State
+2026,NE,3,31151,Saline,1395,2605,456,4456,Nebraska Secretary of State
+2026,NE,3,31157,Scotts Bluff,2726,7460,1654,11840,Nebraska Secretary of State
+2026,NE,3,31161,Sheridan,209,1587,203,1999,Nebraska Secretary of State
+2026,NE,3,31163,Sherman,202,980,124,1306,Nebraska Secretary of State
+2026,NE,3,31165,Sioux,48,423,34,505,Nebraska Secretary of State
+2026,NE,3,31169,Thayer,358,1702,184,2244,Nebraska Secretary of State
+2026,NE,3,31171,Thomas,21,263,27,311,Nebraska Secretary of State
+2026,NE,3,31173,Thurston,634,727,163,1524,Nebraska Secretary of State
+2026,NE,3,31175,Valley,272,1425,103,1800,Nebraska Secretary of State
+2026,NE,3,31177,Washington,2592,6351,685,9628,Nebraska Secretary of State
+2026,NE,3,31179,Wayne,809,2211,277,3297,Nebraska Secretary of State
+2026,NE,3,31181,Webster,192,1047,97,1336,Nebraska Secretary of State
+2026,NE,3,31183,Wheeler,32,329,25,386,Nebraska Secretary of State
+2026,NE,3,31185,York,1112,3937,377,5426,Nebraska Secretary of State
 2026,NH,1,33001,Belknap,14049,14866,53,28968,civicAPI
 2026,NH,1,33003,Carroll,13568,12167,28,25763,civicAPI
 2026,NH,1,33011,Hillsborough,42041,28606,111,70758,civicAPI
@@ -2330,49 +2330,49 @@ year,state,district,county_fips,county_name,dem,gop,oth,total,source
 2026,NJ,12,34023,Middlesex,70856,40083,1782,112721,civicAPI
 2026,NJ,12,34035,Somerset,45640,16784,871,63295,civicAPI
 2026,NJ,12,34039,Union,9553,763,210,10526,civicAPI
-2026,NM,1,35001,Bernalillo,132374,60600,0,192974,civicAPI
-2026,NM,1,35005,Chaves,351,1242,0,1593,civicAPI
-2026,NM,1,35011,De Baca,236,472,0,708,civicAPI
-2026,NM,1,35019,Guadalupe,995,470,0,1465,civicAPI
-2026,NM,1,35027,Lincoln,2865,4716,0,7581,civicAPI
-2026,NM,1,35035,Otero,191,32,0,223,civicAPI
-2026,NM,1,35043,Sandoval,33279,24375,0,57654,civicAPI
-2026,NM,1,35049,Santa Fe,1773,2559,0,4332,civicAPI
-2026,NM,1,35057,Torrance,2267,3174,0,5441,civicAPI
-2026,NM,1,35061,Valencia,5549,5148,0,10697,civicAPI
-2026,NM,2,35001,Bernalillo,37399,18422,0,55821,civicAPI
-2026,NM,2,35003,Catron,576,1366,0,1942,civicAPI
-2026,NM,2,35005,Chaves,0,65,0,65,civicAPI
-2026,NM,2,35006,Cibola,4191,3039,0,7230,civicAPI
-2026,NM,2,35013,Doña Ana,43446,23248,0,66694,civicAPI
-2026,NM,2,35015,Eddy,3715,7784,0,11499,civicAPI
-2026,NM,2,35017,Grant,6922,4609,0,11531,civicAPI
-2026,NM,2,35023,Hidalgo,673,756,0,1429,civicAPI
-2026,NM,2,35025,Lea,1013,1883,0,2896,civicAPI
-2026,NM,2,35029,Luna,3188,2757,0,5945,civicAPI
-2026,NM,2,35031,McKinley,1610,356,0,1966,civicAPI
-2026,NM,2,35035,Otero,7648,10089,0,17737,civicAPI
-2026,NM,2,35051,Sierra,2185,2568,0,4753,civicAPI
-2026,NM,2,35053,Socorro,3356,2418,0,5774,civicAPI
-2026,NM,2,35061,Valencia,7832,7515,0,15347,civicAPI
-2026,NM,3,35005,Chaves,5177,8599,0,13776,civicAPI
-2026,NM,3,35007,Colfax,2359,2385,0,4744,civicAPI
-2026,NM,3,35009,Curry,3482,6922,0,10404,civicAPI
-2026,NM,3,35015,Eddy,951,3686,0,4637,civicAPI
-2026,NM,3,35021,Harding,125,252,0,377,civicAPI
-2026,NM,3,35025,Lea,2913,7506,0,10419,civicAPI
-2026,NM,3,35028,Los Alamos,6726,3101,0,9827,civicAPI
-2026,NM,3,35031,McKinley,13221,4590,0,17811,civicAPI
-2026,NM,3,35033,Mora,1458,727,0,2185,civicAPI
-2026,NM,3,35037,Quay,936,1851,0,2787,civicAPI
-2026,NM,3,35039,Rio Arriba,8652,3905,0,12557,civicAPI
-2026,NM,3,35041,Roosevelt,1581,3203,0,4784,civicAPI
-2026,NM,3,35045,San Juan,16213,22248,0,38461,civicAPI
-2026,NM,3,35047,San Miguel,6557,2458,0,9015,civicAPI
-2026,NM,3,35043,Sandoval,4990,1963,0,6953,civicAPI
-2026,NM,3,35049,Santa Fe,54858,11175,0,66033,civicAPI
-2026,NM,3,35055,Taos,10952,2494,0,13446,civicAPI
-2026,NM,3,35059,Union,361,904,0,1265,civicAPI
+2026,NM,1,35001,Bernalillo,132374,60600,0,192974,New Mexico Secretary of State
+2026,NM,1,35005,Chaves,350,1242,0,1592,New Mexico Secretary of State
+2026,NM,1,35011,De Baca,236,472,0,708,New Mexico Secretary of State
+2026,NM,1,35019,Guadalupe,995,470,0,1465,New Mexico Secretary of State
+2026,NM,1,35027,Lincoln,2865,4716,0,7581,New Mexico Secretary of State
+2026,NM,1,35035,Otero,191,32,0,223,New Mexico Secretary of State
+2026,NM,1,35043,Sandoval,33279,24375,0,57654,New Mexico Secretary of State
+2026,NM,1,35049,Santa Fe,1773,2559,0,4332,New Mexico Secretary of State
+2026,NM,1,35057,Torrance,2267,3174,0,5441,New Mexico Secretary of State
+2026,NM,1,35061,Valencia,5549,5148,0,10697,New Mexico Secretary of State
+2026,NM,2,35001,Bernalillo,37399,18418,0,55817,New Mexico Secretary of State
+2026,NM,2,35003,Catron,576,1366,0,1942,New Mexico Secretary of State
+2026,NM,2,35005,Chaves,0,65,0,65,New Mexico Secretary of State
+2026,NM,2,35006,Cibola,4191,3039,0,7230,New Mexico Secretary of State
+2026,NM,2,35013,Doña Ana,43446,23248,0,66694,New Mexico Secretary of State
+2026,NM,2,35015,Eddy,3710,7784,0,11494,New Mexico Secretary of State
+2026,NM,2,35017,Grant,6922,4609,0,11531,New Mexico Secretary of State
+2026,NM,2,35023,Hidalgo,673,756,0,1429,New Mexico Secretary of State
+2026,NM,2,35025,Lea,1013,1883,0,2896,New Mexico Secretary of State
+2026,NM,2,35029,Luna,3188,2757,0,5945,New Mexico Secretary of State
+2026,NM,2,35031,McKinley,1610,356,0,1966,New Mexico Secretary of State
+2026,NM,2,35035,Otero,7644,10089,0,17733,New Mexico Secretary of State
+2026,NM,2,35051,Sierra,2185,2568,0,4753,New Mexico Secretary of State
+2026,NM,2,35053,Socorro,3356,2418,0,5774,New Mexico Secretary of State
+2026,NM,2,35061,Valencia,7832,7515,0,15347,New Mexico Secretary of State
+2026,NM,3,35005,Chaves,5177,8595,0,13772,New Mexico Secretary of State
+2026,NM,3,35007,Colfax,2359,2385,0,4744,New Mexico Secretary of State
+2026,NM,3,35009,Curry,3481,6922,0,10403,New Mexico Secretary of State
+2026,NM,3,35015,Eddy,951,3686,0,4637,New Mexico Secretary of State
+2026,NM,3,35021,Harding,125,252,0,377,New Mexico Secretary of State
+2026,NM,3,35025,Lea,2912,7506,0,10418,New Mexico Secretary of State
+2026,NM,3,35028,Los Alamos,6726,3101,0,9827,New Mexico Secretary of State
+2026,NM,3,35031,McKinley,13221,4590,0,17811,New Mexico Secretary of State
+2026,NM,3,35033,Mora,1458,727,0,2185,New Mexico Secretary of State
+2026,NM,3,35037,Quay,931,1851,0,2782,New Mexico Secretary of State
+2026,NM,3,35039,Rio Arriba,8651,3905,0,12556,New Mexico Secretary of State
+2026,NM,3,35041,Roosevelt,1581,3203,0,4784,New Mexico Secretary of State
+2026,NM,3,35045,San Juan,16213,22248,0,38461,New Mexico Secretary of State
+2026,NM,3,35047,San Miguel,6557,2455,0,9012,New Mexico Secretary of State
+2026,NM,3,35043,Sandoval,4990,1963,0,6953,New Mexico Secretary of State
+2026,NM,3,35049,Santa Fe,54858,11175,0,66033,New Mexico Secretary of State
+2026,NM,3,35055,Taos,10952,2492,0,13444,New Mexico Secretary of State
+2026,NM,3,35059,Union,358,904,0,1262,New Mexico Secretary of State
 2026,NV,1,32003,Clark,140944,89724,7377,238045,civicAPI
 2026,NV,2,32510,Carson City,12710,10619,1648,24977,civicAPI
 2026,NV,2,32001,Churchill,2754,6076,791,9621,civicAPI
@@ -2808,12 +2808,12 @@ year,state,district,county_fips,county_name,dem,gop,oth,total,source
 2026,PA,16,42121,Venango,2441,4649,0,7090,civicAPI
 2026,PA,17,42003,Allegheny,177680,90234,0,267914,civicAPI
 2026,PA,17,42007,Beaver,32158,33186,0,65344,civicAPI
-2026,RI,1,44001,Bristol,13962,5648,812,20422,civicAPI
-2026,RI,1,44005,Newport,21721,9593,1133,32447,civicAPI
-2026,RI,1,44007,Providence,75990,29650,4484,110124,civicAPI
-2026,RI,2,44003,Kent,38641,26168,185,64994,civicAPI
-2026,RI,2,44007,Providence,46259,27198,221,73678,civicAPI
-2026,RI,2,44009,Washington,35815,20539,104,56458,civicAPI
+2026,RI,1,44001,Bristol,13962,5648,812,20422,Rhode Island Board of Elections
+2026,RI,1,44005,Newport,21721,9593,1133,32447,Rhode Island Board of Elections
+2026,RI,1,44007,Providence,75990,29650,4484,110124,Rhode Island Board of Elections
+2026,RI,2,44003,Kent,38641,26168,185,64994,Rhode Island Board of Elections
+2026,RI,2,44007,Providence,46259,27198,221,73678,Rhode Island Board of Elections
+2026,RI,2,44009,Washington,35815,20539,104,56458,Rhode Island Board of Elections
 2026,SC,1,45013,Beaufort,39347,45378,1285,86010,South Carolina Election Commission
 2026,SC,1,45015,Berkeley,46733,42453,1648,90834,South Carolina Election Commission
 2026,SC,1,45019,Charleston,49307,44642,1498,95447,South Carolina Election Commission
@@ -3532,20 +3532,20 @@ year,state,district,county_fips,county_name,dem,gop,oth,total,source
 2026,VA,10,51157,Rappahannock,1895,2166,54,4115,civicAPI
 2026,VA,11,51059,Fairfax,248337,80272,5219,333828,civicAPI
 2026,VA,11,51600,Fairfax,8256,2808,253,11317,civicAPI
-2026,VT,1,50001,Addison,12956,5998,569,19523,civicAPI
-2026,VT,1,50003,Bennington,10183,5385,699,16267,civicAPI
-2026,VT,1,50005,Caledonia,7673,5347,624,13644,civicAPI
-2026,VT,1,50007,Chittenden,61816,18697,2306,82819,civicAPI
-2026,VT,1,50009,Essex,1111,1276,165,2552,civicAPI
-2026,VT,1,50011,Franklin,10471,9209,1386,21066,civicAPI
-2026,VT,1,50013,Grand Isle,2464,1635,158,4257,civicAPI
-2026,VT,1,50015,Lamoille,8049,3696,486,12231,civicAPI
-2026,VT,1,50017,Orange,8733,5356,572,14661,civicAPI
-2026,VT,1,50019,Orleans,5601,5115,716,11432,civicAPI
-2026,VT,1,50021,Rutland,13772,11212,1529,26513,civicAPI
-2026,VT,1,50023,Washington,21228,8261,1027,30516,civicAPI
-2026,VT,1,50025,Windham,15702,4863,633,21198,civicAPI
-2026,VT,1,50027,Windsor,18999,8028,969,27996,civicAPI
+2026,VT,1,50001,Addison,12956,5998,562,19516,Vermont Secretary of State
+2026,VT,1,50003,Bennington,10183,5385,695,16263,Vermont Secretary of State
+2026,VT,1,50005,Caledonia,7673,5347,620,13640,Vermont Secretary of State
+2026,VT,1,50007,Chittenden,61816,18697,2224,82737,Vermont Secretary of State
+2026,VT,1,50009,Essex,1111,1276,165,2552,Vermont Secretary of State
+2026,VT,1,50011,Franklin,10471,9209,1380,21060,Vermont Secretary of State
+2026,VT,1,50013,Grand Isle,2464,1635,157,4256,Vermont Secretary of State
+2026,VT,1,50015,Lamoille,8049,3696,480,12225,Vermont Secretary of State
+2026,VT,1,50017,Orange,8733,5356,565,14654,Vermont Secretary of State
+2026,VT,1,50019,Orleans,5601,5115,714,11430,Vermont Secretary of State
+2026,VT,1,50021,Rutland,13772,11212,1522,26506,Vermont Secretary of State
+2026,VT,1,50023,Washington,21228,8261,1008,30497,Vermont Secretary of State
+2026,VT,1,50025,Windham,15702,4863,628,21193,Vermont Secretary of State
+2026,VT,1,50027,Windsor,18999,8028,955,27982,Vermont Secretary of State
 2026,WA,1,53033,King,87574,29084,467,117125,Washington Secretary of State
 2026,WA,1,53061,Snohomish,112205,66132,500,178837,Washington Secretary of State
 2026,WA,2,53029,Island,27932,16499,102,44533,Washington Secretary of State

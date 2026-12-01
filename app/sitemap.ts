@@ -17,6 +17,8 @@ import { generateStaticParams as precinctDistrictPages } from "@/app/analysis/di
 import { generateStaticParams as pollsterPages } from "@/app/analysis/pollsters/[slug]/page";
 import { generateStaticParams as methodologyPages } from "@/app/methodology/[[...model]]/page";
 import { countyHref } from "@/lib/countyHref";
+import { stateLegDistricts, type Chamber } from "@/data/stateLegDistricts";
+import { chamberPath, districtPath } from "@/lib/stateLegAtlas";
 import { YEAR_PAGE_YEARS } from "@/lib/yearPageTypes";
 
 // Every public page. Left out: /audit (internal data checks), /model/state and /model/district
@@ -66,7 +68,11 @@ export default async function sitemap({ id }: { id: number | string | Promise<nu
   paths.push("/legislatures");
   for (const s of states) {
     // The district atlas: one page per chamber (Nebraska's unicameral body is its "senate").
-    for (const chamber of s.id === "ne" ? ["senate"] : ["house", "senate"]) paths.push(`/states/${s.id}/legislature/${chamber}`);
+    for (const chamber of (s.id === "ne" ? ["senate"] : ["house", "senate"]) as Chamber[]) {
+      paths.push(chamberPath(s.id, chamber));
+      // And one per district (6,814), each at its own address since 2026-11-30; rendered on request.
+      for (const d of stateLegDistricts[s.id.toUpperCase()]?.[chamber] ?? []) paths.push(districtPath(s.id, chamber, d.number));
+    }
   }
   add("/model", modelStatePages(), "abbr");
   add("/analysis/districts", await precinctDistrictPages(), "slug");

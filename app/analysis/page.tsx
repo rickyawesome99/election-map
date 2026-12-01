@@ -8,8 +8,8 @@ import { modelReview2026 } from "@/lib/modelReview2026";
 import { PAGE_CONTAINER, PAGE_HERO_TOP, PAGE_TITLE_STYLE, PAGE_HERO_BG } from "@/lib/pageLayout";
 
 export const metadata = {
-  title: `Analysis — ${electionYear} Forecast`,
-  description: `${electionYear} U.S. election analysis`,
+  title: "Analysis",
+  description: `Polling, turnout, the popular vote, prediction markets and the ${electionYear} forecast, graded.`,
 };
 
 type Entry = { href: string; title: string; description: ReactNode; graphic?: HubGraphicId };

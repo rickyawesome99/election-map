@@ -51,7 +51,7 @@ function parseTab(segments: string[] | undefined): TabKey {
 export async function generateMetadata({ params }: { params: Promise<{ model?: string[] }> }) {
   const active = parseTab((await params).model);
   const tab = TABS.find((t) => t.key === active)!;
-  return { title: `${tab.label} · Internal Methodology — ${electionYear} Forecast`, description: `${tab.label} — ${tab.blurb.toLowerCase()}.`, robots: { index: false } };
+  return { title: `${tab.label} · Internal Methodology`, description: `${tab.label} — ${tab.blurb.toLowerCase()}.`, robots: { index: false } };
 }
 
 export default async function MethodologyPage({ params }: { params: Promise<{ model?: string[] }> }) {

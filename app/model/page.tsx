@@ -7,7 +7,7 @@ import { buildModelSummary } from "@/lib/modelSlices";
 import { PAGE_CONTAINER, PAGE_HERO_TOP, PAGE_TITLE_STYLE, PAGE_HERO_BG } from "@/lib/pageLayout";
 
 export const metadata = {
-  title: `True Partisan Lean — ${electionYear} Model`,
+  title: "True Partisan Lean",
   description: "Every state's and district's neutral partisan lean, with the races and years behind each number.",
 };
 

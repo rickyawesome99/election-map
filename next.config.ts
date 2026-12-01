@@ -6,6 +6,8 @@ const nextConfig: NextConfig = {
   // cannot follow on its own; list the directory so Vercel ships it with that function.
   outputFileTracingIncludes: {
     "/candidates/[slug]": ["./data/generated/candidate-pages/*.json.gz"],
+    // A district page reads its one district out of the chamber's atlas slice at render (lib/stateLegAtlasServer.ts).
+    "/states/[id]/legislature/[chamber]/[district]": ["./public/state-leg-atlas/**"],
   },
   // Pages that import model code but read no precinct or atlas file at render: keep the big data folders out of
   // their functions (Vercel's 250 MB limit; the methodology function reached 466 MB on 2026-11-27 when a tab

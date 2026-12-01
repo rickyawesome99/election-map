@@ -23,11 +23,12 @@ const ibmPlexMono = localFont({
   ],
 });
 
-// NOTE: Update year here manually when changing election cycle (all other references use electionYear from forecastData)
+// The site is named for what it holds (the results archive), not for one cycle's forecast (user,
+// 2026-11-30). Every page's own title is a bare name: the template adds the site name after it.
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: "2026 Election Forecast",
-  description: "Interactive U.S. election forecast map for House, Senate, and Governor races",
+  title: { default: "CT Strategies — U.S. Election Results, State to Precinct", template: "%s — CT Strategies" },
+  description: "U.S. election results from state down to precinct: president, Senate, governor, House and every state legislature since 2016, a partisan lean for every place, and the graded 2026 forecast.",
   // Share preview: app/opengraph-image.png on every page (scripts/buildSiteShareCard.tsx).
   openGraph: { siteName: "CT Strategies", type: "website" },
   twitter: { card: "summary_large_image" },

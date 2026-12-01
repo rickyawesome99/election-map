@@ -17,7 +17,7 @@ import { projectAllChambers } from "@/lib/final2026";
 import { stateLegDistricts, type Chamber } from "@/data/stateLegDistricts";
 import { statesData } from "@/data/statesData";
 import { indexByNormalizedKey, lookupByDistrictCode } from "@/lib/stateLegDistrictKey";
-import { districtHash, shortDistrictName } from "@/lib/stateLegAtlas";
+import { districtPath, shortDistrictName } from "@/lib/stateLegAtlas";
 import type { ComparisonDistrict, ComparisonSummary, ModelCall, ModelId } from "@/lib/stateLegComparison";
 
 const IN = path.join(process.cwd(), "data-entry", "state-leg-comparison");
@@ -110,7 +110,7 @@ for (const c of chambers) {
       lead: d.contest === "independent" ? ((d.pI ?? 0) >= 0.5 ? "I" : d.indep!.slot === "D" ? "R" : "D") : d.contest === "split" ? (d.guaranteed.dem >= d.guaranteed.rep ? "D" : "R") : d.pD == null ? null : d.pD >= 0.5 ? "D" : "R",
     };
     districts.push({
-      abbr: c.abbr, chamber: c.chamber, key: d.key, label: shortDistrictName(c.chamber, d.key), href: `/states/${state.id}/legislature/${c.chamber}${districtHash(c.chamber, d.key)}`,
+      abbr: c.abbr, chamber: c.chamber, key: d.key, label: shortDistrictName(c.chamber, d.key), href: districtPath(state.id, c.chamber, d.key),
       seats: d.seats, cur, contest: d.contest, ours, sn: callOf(snFold.get(d.key)), ei: callOf(eiFold.get(d.key)),
     });
   }

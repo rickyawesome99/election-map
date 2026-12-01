@@ -9,7 +9,7 @@ import { statesData } from "@/data/statesData";
 import { MODEL_NAME, type ComparisonSummary, type ModelId } from "@/lib/stateLegComparison";
 
 export const metadata = {
-  title: `State Legislature Model Comparison — ${electionYear} Forecast`,
+  title: `${electionYear} State Legislature Model Comparison`,
   description: `This site's ${electionYear} state legislative forecast against State Navigate's and ElectIndex's, chamber by chamber and district by district.`,
 };
 

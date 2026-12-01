@@ -19,8 +19,8 @@ export async function generateMetadata({ params }: { params: Promise<{ id: strin
   const state = statesData.find((s) => s.id === id);
   if (!state) return { title: "State Not Found" };
   return {
-    title: `${state.name} — ${electionYear} Forecast`,
-    description: `${electionYear} election forecast for ${state.name}: every race on the ballot, both legislative chambers, results since 2016, counties and demographics.`,
+    title: `${state.name} Election Results`,
+    description: `${state.name} election results: every race on the ballot, both legislative chambers, results since 2016, counties and demographics.`,
   };
 }
 

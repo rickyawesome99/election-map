@@ -231,7 +231,7 @@ console.log(`wrote ${files} chamber slices to public/state-leg-atlas/ (${(bytes 
   if (existsSync(ex)) {
     const d = JSON.parse(readFileSync(ex, "utf8")) as StateLegTplPageData;
     writeFileSync(join(process.cwd(), "data", "stateLegTplExample.json"), JSON.stringify({
-      label: "Pennsylvania State House District 151", href: "/states/pa/legislature/house#hd-151",
+      label: "Pennsylvania State House District 151", href: "/states/pa/legislature/house/151",
       tpl: d.tpl, stateTpl: d.stateTpl, anchor: d.anchor,
       years: d.yearAggregations.filter((y) => y.finalWeight > 0).map((y) => ({ year: y.year, racesPresent: y.racesPresent, WRS: y.WRS, env: y.env ?? 0, finalWeight: y.finalWeight })),
     }) + "\n");

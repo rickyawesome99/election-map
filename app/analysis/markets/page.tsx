@@ -13,7 +13,7 @@ import { KIND_LABEL, SOURCE_LABEL, fmtPct, worstMiss } from "@/lib/predictionMar
 import { byRace, calibration, droppedQuotes, marketDots, marketRaceRows, scoredMarkets, tally, type Tally } from "@/lib/predictionMarkets";
 
 export const metadata = {
-  title: `Prediction Markets — ${electionYear} Forecast`,
+  title: "Prediction Markets",
   description: "Polymarket's current price on every 2026 Senate, governor and House race, bucketed, and how Polymarket, Kalshi and PredictIt priced every race they listed on the eve of the 2018, 2020, 2022 and 2024 elections.",
 };
 

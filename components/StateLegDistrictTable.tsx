@@ -98,6 +98,7 @@ export default function StateLegDistrictTable({
   selectedKey = null,
   onSelect,
   atlasHref,
+  onAtlasOpen,
   candidateHref,
   first,
 }: {
@@ -108,6 +109,9 @@ export default function StateLegDistrictTable({
   candidateHref?: (name: string) => string;
   /** Builds the district's atlas page URL; the district cell links there when given. */
   atlasHref?: (key: string) => string;
+  /** On the chamber page itself: a plain click opens the district in place (its data is already
+   *  loaded) instead of navigating to its address; new-tab and modified clicks still follow the link. */
+  onAtlasOpen?: (key: string) => void;
   chamber: Chamber;
   stateName: string;
   isUnicameral?: boolean;
@@ -299,7 +303,8 @@ export default function StateLegDistrictTable({
                   >
                     <td className="py-2 pr-2 md:py-3 md:pr-3 text-left font-semibold whitespace-nowrap tabular-nums" style={{ color: "var(--app-text-primary)" }}>
                       {atlasHref ? (
-                        <Link prefetch={false} href={atlasHref(d.number)} className="hover:underline" title="Full district profile">{d.number}</Link>
+                        <Link prefetch={false} href={atlasHref(d.number)} className="hover:underline" title="Full district profile"
+                          onClick={onAtlasOpen ? (e) => { if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return; e.preventDefault(); e.stopPropagation(); onAtlasOpen(d.number); } : undefined}>{d.number}</Link>
                       ) : (
                         d.number
                       )}

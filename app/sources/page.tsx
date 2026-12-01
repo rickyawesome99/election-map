@@ -4,7 +4,7 @@ import MethodologyToc from "@/components/methodology/MethodologyToc";
 import { StandfirstHeader } from "@/components/StandfirstHeader";
 
 export const metadata = {
-  title: `Sources — ${electionYear} Forecast`,
+  title: "Sources",
   description: "Where the results, maps, polls and fundraising figures on this site come from.",
 };
 

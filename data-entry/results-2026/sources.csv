@@ -1,11 +1,11 @@
 state,kind,adapter,source,url,levels,notes
-AL,civicapi,civicapi,civicAPI,https://civicapi.org,state;county,Direct source not read yet: Alabama Secretary of State (HTML by contest): https://www2.alabamavotes.gov/electionNight/statewideResultsByContest.aspx?ecode=1001305
+AL,direct,al_sos,Alabama Secretary of State,https://www.sos.alabama.gov/sites/default/files/election-data/2026-11/2026GeneralElectionPrecinctResults.zip,state;county;precinct,"Precinct-level zip, one workbook per county (67); absentee and provisional ballots are county-wide columns; posted Nov 16, a week before the Nov 23 canvass"
 AK,civicapi,civicapi,civicAPI,https://civicapi.org,state;county,
 AZ,direct,enhanced_voting,Arizona Secretary of State,https://app.enhancedvoting.com/cdn/results/Arizona/export-110326GeneralElection.json,state;county;precinct,
 AR,civicapi,civicapi,civicAPI,https://civicapi.org,state;county,"Direct source not read yet: Arkansas Secretary of State (totalresults API, county): https://enr-results-api.totalresults.com/Contest/GetContestResults?cId=arkansas&electionID=11b07106-031e-4d7c-911a-d01fb473d6dd&contestType=Statewide"
 CA,civicapi,civicapi,civicAPI,https://civicapi.org,state;county,
 CO,civicapi,civicapi,civicAPI,https://civicapi.org,state;county,
-CT,civicapi,civicapi,civicAPI,https://civicapi.org,state;county,Direct source not read yet: Connecticut Secretary of the State (town JSON; CTM's election 108/53943 URL now 404s)
+CT,direct,ct_sots,Connecticut Secretary of the State,https://ctemspublic.tgstg.net,state;county;precinct,"Election results site report download (CSV by polling place) for governor, Congress and the General Assembly; towns still marked Unofficial Results on the site on Dec 1; the on-page report tab is switched off though the download answers"
 DE,civicapi,civicapi,civicAPI,https://civicapi.org,state;county,Direct source not read yet: Delaware Department of Elections (HTML): https://elections.delaware.gov/results/enr/GE2026.html
 FL,civicapi,civicapi,civicAPI,https://civicapi.org,state;county,
 GA,direct,enhanced_voting,Georgia Secretary of State,https://results.sos.ga.gov/cdn/results/Georgia/export-11032026GeneralAndSpecialElection.json,state;county;precinct,
@@ -13,11 +13,11 @@ HI,direct,hi_oe,Hawaii Office of Elections,https://elections.hawaii.gov/wp-conte
 ID,direct,enhanced_voting,Idaho Secretary of State,https://results.voteidaho.gov/cdn/results/id/export-nov2026.json,state;county;precinct,
 IL,civicapi,civicapi,civicAPI,https://civicapi.org,state;county,
 IN,civicapi,civicapi,civicAPI,https://civicapi.org,state;county,Direct source not read yet: Indiana Election Division (JSON per office category): https://enr.indianavoters.in.gov/site/data/OffCatC_1037_B.json
-IA,civicapi,civicapi,civicAPI,https://civicapi.org,state;county,
+IA,direct,clarity,Iowa Secretary of State,https://electionresults.iowa.gov/IA/127077,state;county;precinct,Clarity ENR; one detailxml.zip per county (99); absentee votes sit under each voter's home precinct
 KS,civicapi,civicapi,civicAPI,https://civicapi.org,state;county,
 KY,civicapi,civicapi,civicAPI,https://civicapi.org,state;county,
 LA,civicapi,civicapi,civicAPI,https://civicapi.org,state;county,Direct source not read yet: Louisiana Secretary of State (precinct CSV per contest): https://voterportal.sos.la.gov/ElectionResults/ElectionResults/Data?blob=20261103/csv/ByPrecinct_67997.csv
-ME,civicapi,civicapi,civicAPI,https://civicapi.org,state;county,
+ME,direct,me_sos,Maine Secretary of State,https://www.maine.gov/sos/elections-voting/election-results-data,state;county;precinct,"One workbook per office, by municipality (files marked FINAL, posted Nov 23-24); CD-2 by ward, first choices only (decided by ranked choice); overseas ballots are one STATE UOCAVA line"
 MD,civicapi,civicapi,civicAPI,https://civicapi.org,state;county,Direct source not read yet: Maryland State Board of Elections (HTML): https://elections.maryland.gov/elections/2026/general_Results/gen_results_2026_4_8.html
 MA,civicapi,civicapi,civicAPI,https://civicapi.org,state;county,
 MI,civicapi,civicapi,civicAPI,https://civicapi.org,state;county,
@@ -25,11 +25,11 @@ MN,direct,mn_sos,Minnesota Secretary of State,https://electionresultsfiles.sos.m
 MS,civicapi,civicapi,civicAPI,https://civicapi.org,state;county,
 MO,civicapi,civicapi,civicAPI,https://civicapi.org,state;county,
 MT,direct,results_export,Montana Secretary of State,https://electionresults.mt.gov/ResultsExport.aspx,state;county,
-NE,civicapi,civicapi,civicAPI,https://civicapi.org,state;county,Direct source not read yet: Nebraska Secretary of State (GetMapData POST): https://neresultswebservice.azurewebsites.us/ResultsAjax.svc/GetMapData
+NE,direct,results_export_counties,Nebraska Secretary of State,https://electionresults.nebraska.gov/ResultsExport.aspx,state;county;precinct,"Per-county ResultsExport workbooks; still titled Unofficial after the Nov 30 canvass; legislative races are nonpartisan (no party in the files)"
 NV,civicapi,civicapi,civicAPI,https://civicapi.org,state;county,
 NH,civicapi,civicapi,civicAPI,https://civicapi.org,state;county,Direct source not read yet: New Hampshire Secretary of State (town files; page 403s to scripts): https://www.sos.nh.gov/2026-general-election-results
 NJ,civicapi,civicapi,civicAPI,https://civicapi.org,state;county,
-NM,civicapi,civicapi,civicAPI,https://civicapi.org,state;county,
+NM,direct,nm_sos,New Mexico Secretary of State,https://electionresults.sos.nm.gov,state;county;precinct,"Precinct-level export per contest (postback), a sheet per county; site banner says Official Results (updated Nov 24) though the workbooks are still titled Unofficial; cells under a privacy threshold are masked with *"
 NY,civicapi,civicapi,civicAPI,https://civicapi.org,state;county,
 NC,direct,ncsbe,North Carolina State Board of Elections,https://s3.amazonaws.com/dl.ncsbe.gov/ENRS/2026_11_03/results_pct_20261103.zip,state;county;precinct,
 ND,civicapi,civicapi,civicAPI,https://civicapi.org,state;county,Direct source not read yet: North Dakota Secretary of State (totalresults API): https://api.resultsnd.sos.nd.gov/Contest/GetContestResults?cId=north-dakota&electionID=348&contestType=SW
@@ -37,13 +37,13 @@ OH,civicapi,civicapi,civicAPI,https://civicapi.org,state;county,
 OK,civicapi,civicapi,civicAPI,https://civicapi.org,state;county,
 OR,civicapi,civicapi,civicAPI,https://civicapi.org,state;county,Direct source read but not used: Oregon Secretary of State ResultsExport.aspx gives statewide XML only (no counties): https://results.oregonvotes.gov/ResultsExport.aspx
 PA,civicapi,civicapi,civicAPI,https://civicapi.org,state;county,
-RI,civicapi,civicapi,civicAPI,https://civicapi.org,state;county,Direct source not read yet: Rhode Island Board of Elections (results/public/api ballot items): https://electionresults.ri.gov/results/public/api/elections/rhodeisland/2026StatewideGeneralElection/data/ballot-item/01000000-59ac-daed-66fe-08df1e27a40e
+RI,direct,ri_boe,Rhode Island Board of Elections,https://electionresults.ri.gov/results/public/rhodeisland/elections/2026StatewideGeneralElection,state;county;precinct,"Results API: statewide totals plus each city and town's contests by precinct (early and mail votes under the voter's precinct); feed marked official, certified Nov 24"
 SC,direct,clarity,South Carolina Election Commission,https://www.enr-scvotes.org/SC/127300,state;county;precinct,Clarity ENR; one detailxml.zip per county (46)
 SD,direct,results_export_counties,South Dakota Secretary of State,https://electionresults.sd.gov/ResultsExport.aspx,state;county;precinct,"Per-county ResultsExport workbooks (671 of 671 precincts); still titled Unofficial after the 2026-11-10 canvass; no party in the files (civicAPI's used)"
 TN,civicapi,civicapi,civicAPI,https://civicapi.org,state;county,
 TX,civicapi,civicapi,civicAPI,https://civicapi.org,state;county,Direct source not read yet: Texas Secretary of State (civix ENR JSON): https://goelect.txelections.civixapps.com/api-ivis-system/api/s3/enr/election/53815
 UT,direct,enhanced_voting,Utah Lieutenant Governor,https://electionresults.utah.gov/cdn/results/Utah/export-General11032026.json,state;county,
-VT,civicapi,civicapi,civicAPI,https://civicapi.org,state;county,Direct source not read yet: Vermont Secretary of State: https://electionresults.vermont.gov/
+VT,direct,vt_sos,Vermont Secretary of State,https://static.electionresults.vermont.gov/elections/rss/68d61e96-1d28-4210-8c1d-8e90512ae105/election-result-data.xml,state;county;precinct,"Official bulk XML (isOfficial true, updated Nov 17): every office by town, split towns by House district part; towns are Vermont's finest unit"
 VA,civicapi,civicapi,civicAPI,https://civicapi.org,state;county,Direct source not read yet: Virginia Department of Elections (results/public/api ballot items): https://enr.elections.virginia.gov/results/public/api/elections/Virginia/2026-November-General/data/ballot-item/01000000-f030-c43d-c993-08df1fee52e3
 WA,direct,enhanced_voting,Washington Secretary of State,https://results.votewa.gov/cdn/results/washington/export-20261103.json,state;county;precinct,
 WV,civicapi,civicapi,civicAPI,https://civicapi.org,state;county,

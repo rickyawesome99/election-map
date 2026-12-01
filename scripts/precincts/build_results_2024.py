@@ -449,10 +449,25 @@ def load_truth() -> dict:
         omap = {"senate": "USS", "governor": "GOV", "house": "USH", "state_senate": "SLDU", "state_house": "SLDL"}
         with open(races, newline="") as f:
             rows = list(csv.DictReader(f))
+        # A statewide race with no Democrat (Nebraska's Senate: Osborn, independent, against Ricketts) or no
+        # Republican: the empty slot holds the leading other candidate, as the precinct files and the past-year
+        # results do (2024's Osborn sits in the Democratic slot).
+        top_other = {}
+        cands = de / "results-2026" / "candidates.csv"
+        if cands.exists():
+            with open(cands, newline="") as f:
+                for c in csv.DictReader(f):
+                    if c["party_simple"] not in ("D", "R", "W"):
+                        k = (c["office"], c["state"], c["special"])
+                        top_other[k] = max(top_other.get(k, 0), _num(c["votes"]))
         for row in rows:
             office = omap.get(row["office"])
             if office and row.get("special") in ("0", "", None):
-                add(2026, office, row["state"], _num(row["dem_votes"]), _num(row["rep_votes"]))
+                d, r = _num(row["dem_votes"]), _num(row["rep_votes"])
+                if row["office"] in ("senate", "governor") and (d == 0) != (r == 0):
+                    other = top_other.get((row["office"], row["state"], row["special"]), 0)
+                    d, r = (other, r) if d == 0 else (d, other)
+                add(2026, office, row["state"], d, r)
         # A Senate special that was the state's only Senate race that year (Ohio, Florida) is its Senate contest.
         for row in rows:
             if row["office"] == "senate" and row.get("special") not in ("0", "", None) and row["state"] not in t[2026]["USS"]:

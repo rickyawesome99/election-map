@@ -10,7 +10,7 @@ Raw files land in data-entry/results-2026/raw/ (gitignored), each one stamped in
 with when it was read. civicAPI is read for every state, direct states included: build.py checks a
 direct source's toplines against it, and falls back to it for any race the direct file lacks.
 """
-import gzip, json, sys, time, urllib.request
+import gzip, json, re, sys, time, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 
@@ -18,7 +18,7 @@ from common import RAW, STATES, UA, sources
 
 CIVIC = "https://civicapi.org/api/v2"
 CIVIC_TYPES = {"US Senate", "Governor", "House of Representatives", "State House", "State Senate"}
-EXT = {"enhanced_voting": "json", "ncsbe": "zip", "mn_sos": "txt", "hi_oe": "txt", "wy_sos": "zip"}
+EXT = {"enhanced_voting": "json", "ncsbe": "zip", "mn_sos": "txt", "hi_oe": "txt", "wy_sos": "zip", "al_sos": "zip", "vt_sos": "xml"}
 # ResultsExport.aspx (MT; SD and OR run the same platform but their exports differ, see sources.csv): ASP.NET page whose export links are postbacks returning xlsx.
 EXPORT_TARGETS = {"MT": ["Statewide", "Legislative"]}
 
@@ -99,10 +99,14 @@ def fetch_results_export_counties(s, manifest):
     dest.mkdir(parents=True, exist_ok=True)
     size = 0
     for target, county in targets:
-        _, form = page_form(opener)
-        data = urllib.parse.urlencode({**form, "__EVENTTARGET": target, "__EVENTARGUMENT": ""}).encode()
-        body = opener.open(urllib.request.Request(s["url"], data=data, headers=UA), timeout=300).read()
-        if not body.startswith(b"PK"):
+        for attempt in range(4):   # Nebraska's site now and then answers a postback with the page instead of the workbook
+            _, form = page_form(opener)
+            data = urllib.parse.urlencode({**form, "__EVENTTARGET": target, "__EVENTARGUMENT": ""}).encode()
+            body = opener.open(urllib.request.Request(s["url"], data=data, headers=UA), timeout=300).read()
+            if body.startswith(b"PK"):
+                break
+            time.sleep(2 * (attempt + 1))
+        else:
             raise RuntimeError(f"{s['state']} {county} export did not return a workbook")
         (dest / f"{county}.xlsx").write_bytes(body)
         size += len(body)
@@ -141,7 +145,10 @@ def _clarity_election(base, dest):
     settings = json.loads(get(f"{base}/{ver}/json/en/electionsettings.json"))
     counties = settings["settings"]["electiondetails"]["participatingcounties"]
     dest.mkdir(parents=True, exist_ok=True)
-    (dest / "_state.zip").write_bytes(get(f"{base}/{ver}/reports/detailxml.zip"))
+    try:
+        (dest / "_state.zip").write_bytes(get(f"{base}/{ver}/reports/detailxml.zip", tries=1))
+    except Exception:  # noqa: BLE001  Iowa's state election publishes detailtxt.zip only
+        pass
     size = 0
     for entry in counties:
         name, cid = entry.split("|")[:2]
@@ -166,6 +173,151 @@ def fetch_clarity(s, manifest):
     stamp(manifest, f"direct/{s['state']}", s["url"], size)
 
 
+# Maine posts one workbook per office (maine.gov/sos/elections-voting/election-results-data); saved under the adapter's names.
+ME_BASE = "https://www.maine.gov/sos/sites/maine.gov.sos/files/inline-files/"
+ME_WORKBOOKS = {"US Senate.xlsx": "US%20Senate%20-%20FINAL.xlsx", "Governor.xlsx": "Governor%20-%20FINAL.xlsx", "CD1.xlsx": "Rep%20to%20Congress%20District%201%20-%20FINAL.xlsx",
+                "CD2.xlsx": "Rep%20to%20Congress%20District%202.xlsx", "State Senate.xlsx": "State%20Senate%20-%20FINAL.xlsx",
+                "State House.xlsx": "Representative%20to%20the%20Legislature%20-%20FINAL.xlsx"}
+
+
+def fetch_me(s, manifest):
+    dest = RAW / "direct" / "ME"
+    dest.mkdir(parents=True, exist_ok=True)
+    size = 0
+    for name, remote in ME_WORKBOOKS.items():
+        body = get(ME_BASE + remote)
+        if not body.startswith(b"PK"):
+            raise RuntimeError(f"ME {remote}: not a workbook")
+        (dest / name).write_bytes(body)
+        size += len(body)
+    print(f"  ME {s['source']}: {len(ME_WORKBOOKS)} workbooks, {size:,} bytes")
+    stamp(manifest, "direct/ME", s["url"], size)
+
+
+def fetch_nm(s, manifest):
+    """New Mexico (electionresults.sos.nm.gov, ASP.NET): each contest's "Export > Precinct Level" button is
+    a postback that returns one workbook, a sheet per county. The session cookie from the first GET must
+    ride along, or the POST lands on the error page. The legislative page opens on districts 1-25;
+    its "All Districts" button is another postback. One workbook per contest: raw/direct/NM/<race id>.xlsx."""
+    import html as htmllib
+    import http.cookiejar
+    import urllib.parse
+    from common import classify
+    base = s["url"].rstrip("/") + "/"
+    op = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(http.cookiejar.CookieJar()))
+
+    def call(url, data=None):
+        req = urllib.request.Request(url, data=urllib.parse.urlencode(data).encode() if data else None, headers=UA)
+        with op.open(req, timeout=180) as r:
+            return r.read()
+
+    def form(page, **extra):
+        f = {m.group(1): htmllib.unescape(m.group(2)) for m in re.finditer(r'<input[^>]*type="hidden"[^>]*name="([^"]+)"[^>]*value="([^"]*)"', page)}
+        return {**f, "ctl00$txtQuickSearch": "", "ctl00$txtQuickSearchSide": "", **extra}
+
+    dest = RAW / "direct" / "NM"
+    dest.mkdir(parents=True, exist_ok=True)
+    for stale in dest.glob("*.xlsx"):
+        stale.unlink()
+    n = size = 0
+    for kind in ("FED", "SW", "LGX"):
+        url = f"{base}resultsSW.aspx?type={kind}&map=CTY"
+        page = call(url).decode("utf-8", "replace")
+        if kind == "LGX":
+            page = call(url, form(page, **{"ctl00$MainContent$btnHouse4": "All Districts"})).decode("utf-8", "replace")
+        (dest / f"_{kind}.csv").write_bytes(call(f"{base}resultsCSV.aspx?text=All&type={kind}&map=CTY"))   # statewide totals, with parties
+        blocks = re.findall(r'<h1>([^<]+)</h1>(?:(?!<h1>).)*?name="(ctl00\$MainContent\$rptRace\$ctl\d+\$PrecinctExport)"[^>]*raceid="(\d+)"', page, flags=re.S)
+        for title, button, rid in blocks:
+            if not classify(htmllib.unescape(title)):
+                continue
+            body = call(url, form(page, __EVENTTARGET=button, __EVENTARGUMENT=""))
+            if not body.startswith(b"PK"):
+                raise RuntimeError(f"NM {title}: precinct export is not a workbook")
+            (dest / f"{rid}.xlsx").write_bytes(body)
+            n += 1
+            size += len(body)
+            time.sleep(0.3)
+    print(f"  NM {s['source']}: {n} contest workbooks, {size:,} bytes")
+    stamp(manifest, "direct/NM", s["url"], size)
+
+
+def fetch_ri(s, manifest):
+    """Rhode Island Board of Elections (electionresults.ri.gov, results/public/api): the state election's
+    ballot-items give statewide totals; each of the 39 cities and towns has its own election whose
+    ballot-item detail breaks a contest down by precinct. The detail payloads are large (0.5 MB each,
+    mostly page furniture), so only the contest, options and precinct counts are kept:
+    raw/direct/RI.json = {"asOf", "official", "state": [...], "towns": {slug: {"name", "items": [...]}}}."""
+    from common import classify
+    api = "https://electionresults.ri.gov/results/public/api/elections"
+    eid = s["url"].rstrip("/").rsplit("/", 1)[1]
+    text = lambda v: (v[0]["text"] if isinstance(v, list) and v else v or "").strip()
+    js = lambda url: json.loads(get(url).decode("utf-8-sig"))
+    opts = lambda os: [{"name": text(o["name"]), "party": (o.get("party") or {}).get("abbreviation") or "", "votes": o.get("voteCount") or 0} for o in os or []]
+    head = js(f"{api}/rhodeisland/{eid}")
+    top = js(f"{api}/rhodeisland/{eid}/data")
+    out = {"asOf": head.get("asOf"), "official": head.get("isOfficialResults"), "state": [], "towns": {}}
+    for it in js(f"{api}/rhodeisland/{eid}/ballot-items")["data"]:
+        if classify(text(it["name"])):
+            out["state"].append({"name": text(it["name"]), "options": opts((it.get("summaryResults") or {}).get("ballotOptions"))})
+    for loc in top["jurisdiction"]["childLocalities"]:
+        slug = loc["shortName"]
+        items = []
+        for it in js(f"{api}/{slug}/{eid}/ballot-items")["data"]:
+            if not classify(text(it["name"])):
+                continue
+            b = js(f"{api}/{slug}/{eid}/data/ballot-item/{it['id']}")["ballotItemWithBreakdown"]
+            items.append({"name": text(b["name"]), "precincts": [
+                {"name": text(r["precinct"]["name"]), "virtual": bool(r["precinct"].get("isVirtual")), "options": opts(r["ballotOptions"])}
+                for r in b.get("breakdownResults") or [] if r.get("precinct")]})
+        out["towns"][slug] = {"name": text(loc["name"]), "items": items}
+        print(f"    RI {text(loc['name'])}: {len(items)} contests", flush=True)
+    body = json.dumps(out, separators=(",", ":")).encode()
+    (RAW / "direct" / "RI.json").write_bytes(body)
+    print(f"  RI {s['source']}: {len(out['towns'])} cities and towns, {len(body):,} bytes kept (official: {out['official']}, as of {out['asOf']})")
+    stamp(manifest, "direct/RI", s["url"], len(body))
+
+
+def fetch_ct(s, manifest):
+    """Connecticut Secretary of the State (ctemspublic.tgstg.net): the page shows town totals; its report
+    download (POST Default.aspx/GetDownloadValues with the towns, polling places and offices wanted, then
+    GET Default.aspx in the same session) returns a CSV by polling place. Two reports, every town and
+    polling place in each: the governor, the congressional, the state senate and the assembly districts.
+    Lookupdata.json (towns, counties, polling place numbers) is kept beside them: raw/direct/CT/."""
+    import http.cookiejar
+    base = s["url"].rstrip("/") + "/"
+    op = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(http.cookiejar.CookieJar()))
+    call = lambda url, data=None, hdr=None: op.open(urllib.request.Request(url, data=data, headers={**UA, **(hdr or {})}), timeout=600).read()
+    call(base)
+    eid = next(e["ID"] for e in json.loads(call(base + "ng-app/data/Elections.json").decode("utf-8-sig")) if e["Name"].startswith("11/03/2026"))
+    ver = json.loads(call(f"{base}ng-app/data/election/{eid}/Version.json").decode("utf-8-sig"))["Version"]
+    lookup_raw = call(f"{base}ng-app/data/election/{eid}/{ver}/Lookupdata.json")
+    look = json.loads(lookup_raw.decode("utf-8-sig"))
+    offices = [list(o.values())[0] for o in look["officeList"]]
+    join = lambda xs: "".join(f"{x}(" for x in xs)
+    towns = list(look["townIds"])
+    form = {"townID": join(towns), "fileType": "csv", "Congressional": "", "Senatorial": "", "Assembly": "", "Probational": "",
+            "pollingplaces": join(p for t in towns for p in look["townPollingPlaces"][t]), "stateOffice": "", "electionID": eid, "electionName": look["election"]["NM"]}
+    dist = lambda ot: join(sorted({o["D"] for o in offices if o["OT"] == ot}, key=int))
+    wanted = {"governor.csv": {"stateOffice": join(o["ID"] for o in offices if o["OT"] == "SW" and o["NM"].lower().startswith("governor"))},
+              # one chamber per report: asked for together, a polling place comes back once per matching combination
+              "congress.csv": {"Congressional": dist("C")}, "senate.csv": {"Senatorial": dist("S")}, "assembly.csv": {"Assembly": dist("A")}}
+    dest = RAW / "direct" / "CT"
+    dest.mkdir(parents=True, exist_ok=True)
+    for stale in dest.glob("*.csv"):
+        stale.unlink()
+    (dest / "Lookupdata.json").write_bytes(lookup_raw)
+    size = 0
+    for name, extra in wanted.items():
+        call(base + "Default.aspx/GetDownloadValues", json.dumps({**form, **extra}).encode(), {"Content-Type": "application/json; charset=utf-8"})
+        body = call(base + "Default.aspx")
+        if not body.lstrip(b"\xef\xbb\xbf").startswith(b"Candidate Name") or body.count(b"\n") < 100:
+            raise RuntimeError(f"CT {name}: report download did not return the CSV")
+        (dest / name).write_bytes(body)
+        size += len(body)
+    print(f"  CT {s['source']}: {len(wanted)} reports, {size:,} bytes (data version {ver})")
+    stamp(manifest, "direct/CT", s["url"], size)
+
+
 def fetch_direct(manifest, only=None):
     for s in sources():
         if s["kind"] != "direct" or (only and s["state"] not in only):
@@ -178,6 +330,18 @@ def fetch_direct(manifest, only=None):
             continue
         if s["adapter"] == "clarity":
             fetch_clarity(s, manifest)
+            continue
+        if s["adapter"] == "nm_sos":
+            fetch_nm(s, manifest)
+            continue
+        if s["adapter"] == "ri_boe":
+            fetch_ri(s, manifest)
+            continue
+        if s["adapter"] == "ct_sots":
+            fetch_ct(s, manifest)
+            continue
+        if s["adapter"] == "me_sos":
+            fetch_me(s, manifest)
             continue
         body = get(s["url"])
         path = RAW / "direct" / f"{s['state']}.{EXT[s['adapter']]}"

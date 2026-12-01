@@ -53,8 +53,8 @@ export async function generateMetadata({ params }: { params: Promise<{ id: strin
   const { id } = await params;
   const race = governorData.find((r) => r.id.toLowerCase() === id.toLowerCase());
   if (race) return {
-    title: `${race.name} Governor Race — ${electionYear} Forecast`,
-    description: `${electionYear} Governor forecast for ${race.name}: ${forecastRace(race).rating}, ${Math.round(forecastRace(race).probability * 100)}% Democratic win probability`,
+    title: `${race.name} Governor`,
+    description: `Who holds the ${race.name} governorship, the ${electionYear} result, its partisan lean and every result since 2016, with the final ${electionYear} forecast.`,
   };
   const noEl = governorNoElection.find((e) => e.abbr.toLowerCase() === id.toLowerCase());
   if (noEl) return { title: `${noEl.state} Governor — No Election in ${electionYear}` };

@@ -1,4 +1,4 @@
-import { atlasSliceUrl, districtHash, type AtlasChamber, type AtlasDistrict } from "@/lib/stateLegAtlas";
+import { atlasSliceUrl, districtPath, type AtlasChamber, type AtlasDistrict } from "@/lib/stateLegAtlas";
 import { NextRequest, NextResponse } from "next/server";
 import { unstable_cache } from "next/cache";
 import { statesData } from "@/data/statesData";
@@ -347,7 +347,7 @@ async function resolveLookup(geo: Record<string, Record<string, string>[]>, orig
   const houseDistricts = findRepresentingDistricts(abbr, "house", sldl?.GEOID ?? null, sldl?.BASENAME ?? null);
   const isUnicameral = abbr === "NE";
   // Straight to the district's view in the chamber atlas.
-  const legislatureHref = (chamber: "house" | "senate") => (key: string) => `/states/${stateMatch.id}/legislature/${chamber}${districtHash(chamber, key)}`;
+  const legislatureHref = (chamber: "house" | "senate") => (key: string) => districtPath(stateMatch.id, chamber, key);
 
   const statewideData = officeholders[abbr];
   const statewide: OfficeRowData[] = [];

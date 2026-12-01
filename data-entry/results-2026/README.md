@@ -40,7 +40,15 @@ state's own file is read. An official count with votes always wins.
 | `clarity` | SC | precinct (summed up); one Clarity ENR detail.xml per county; the state's recount election (`CLARITY_RECOUNTS` in fetch.py) replaces SC-02, HD-27, HD-89 |
 | `wy_sos` | WY | precinct (summed up); the Secretary of State's official results zip (precinct-by-precinct workbook, each county's Total row checked). Added 2026-11-23: civicAPI had 46 uncontested legislative seats at 0 votes and no write-ins |
 | `results_export_counties` | SD | precinct (summed up); ResultsExport.aspx, one postback per county (66 workbooks, TOTALS checked). The files print no party: civicAPI's party is taken for the matched name. Still titled "Unofficial" after the Nov 10 canvass; 74 of 75 races equal civicAPI to the vote, and HD-28B differs because civicAPI lacks Butte Precinct-20 (110 votes). Added 2026-11-23 |
-| `civicapi` | the other 38 states | state, county |
+| `clarity` (IA) | IA | precinct (summed up); 99 county detail.xml files; all 131 races equal the state canvass summary. Added 2026-11-30 |
+| `al_sos` | AL | precinct (summed up); the Secretary of State's precinct zip, one workbook per county; absentee and provisional are county-wide units. civicAPI had unopposed legislative seats at 0 and AL-07 Jefferson about 3,100 above the state file. Added 2026-11-30 |
+| `vt_sos` | VT | town (summed up); official bulk XML; replaces the AP fill-in for the legislature. Added 2026-11-30 |
+| `me_sos` | ME | town (summed up); one workbook per office; CD-2 is first choices (ranked choice). civicAPI had most legislative races near 0. Added 2026-11-30 |
+| `nm_sos` | NM | state (totals CSV), county (each sheet's TOTALS row), precinct; one precinct workbook per contest by postback. Masked cells ("*") read as 0 at precinct level. Added 2026-11-30 |
+| `ri_boe` | RI | state (the feed's totals), precinct; Board of Elections results API, one request per town and contest, trimmed to raw/direct/RI.json. All 117 races equal civicAPI and their own precinct sums. Added 2026-11-30 |
+| `results_export_counties` (NE) | NE | precinct (summed up); the same per-county postback as SD (93 workbooks, TOTALS checked). All 30 races equal civicAPI. Added 2026-11-30 |
+| `ct_sots` | CT | polling place (summed up); the results site's report download (one CSV per chamber, own office only: the reports leak lines of other chambers). Fusion lines added to the candidate. All 193 contests equal the site's statewide totals. Added 2026-12-01 |
+| `civicapi` | the other 30 states | state, county |
 | AP fill-in (unofficial) | state legislatures of AK, DE, MA, NH, VT; KY/MI zeros | state only |
 
 `sources.csv` also lists the direct sources not read yet (from Call the Map's page) with their URLs.

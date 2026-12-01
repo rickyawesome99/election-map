@@ -12,7 +12,7 @@ import { useStaticJson } from "@/lib/useStaticJson";
 import { useRevealOnce } from "@/lib/useRevealOnce";
 import { SlidingPills } from "@/components/state/StateMotion";
 import { useStateLegResults } from "@/lib/useStateLegResults";
-import { atlasSliceUrl, contest2026, projectedSeatWinners, districtHash, keyFromHash, resultMargin, shortDistrictName, type AtlasChamber, type AtlasDistrict, type AtlasResult2026 } from "@/lib/stateLegAtlas";
+import { atlasSliceUrl, contest2026, projectedSeatWinners, districtSlug, districtTitle, keyFromHash, resultMargin, shortDistrictName, type AtlasChamber, type AtlasDistrict, type AtlasEra, type AtlasResult2026 } from "@/lib/stateLegAtlas";
 import { summarizeUpcoming } from "@/lib/stateLegUpcoming";
 import { candidateSlug } from "@/lib/candidateSlug";
 import { fmtLean, getRaceColor, getRatingColors } from "@/lib/colorScale";
@@ -28,22 +28,38 @@ type ColorMode = "election" | "projection" | "seats" | "president" | "tpl" | "re
 type Filter = "all" | "up" | "competitive" | "open" | "unopposed";
 type BoxOrder = "sorted" | "district";
 
-// The open district lives in the URL hash. Besides hash and history changes, the hash is re-read
-// whenever the page is shown again (pageshow) and the tab comes back into view: Safari can restore
-// a cached copy of the page on Back with the address already moved but no hashchange or popstate,
-// which left the district on screen over the chamber's URL.
-function subscribeHash(onChange: () => void) {
+// The open district lives in the URL path: /states/oh/legislature/house/31 (user, 2026-11-30; it was
+// the hash #hd-31 before). The server renders that address as a page of its own, but inside the page
+// the address is moved with history.pushState / replaceState, never a router navigation: the chamber's
+// data is already in the browser, so a district opens at once and the explorer stays mounted.
+// Besides history changes, the path is re-read whenever the page is shown again (pageshow) and the
+// tab comes back into view: Safari can restore a cached copy of the page on Back with the address
+// already moved but no popstate, which left the district on screen over the chamber's URL.
+const PATH_EVENT = "atlas:path";
+function subscribePath(onChange: () => void) {
   const onVisible = () => { if (document.visibilityState === "visible") onChange(); };
-  window.addEventListener("hashchange", onChange);
+  window.addEventListener(PATH_EVENT, onChange);
   window.addEventListener("popstate", onChange);
   window.addEventListener("pageshow", onChange);
   document.addEventListener("visibilitychange", onVisible);
   return () => {
-    window.removeEventListener("hashchange", onChange);
+    window.removeEventListener(PATH_EVENT, onChange);
     window.removeEventListener("popstate", onChange);
     window.removeEventListener("pageshow", onChange);
     document.removeEventListener("visibilitychange", onVisible);
   };
+}
+/** Move the address without a navigation, and tell the atlas. */
+function movePath(path: string, how: "push" | "replace") {
+  if (how === "push") window.history.pushState(null, "", path);
+  else window.history.replaceState(null, "", path);
+  window.dispatchEvent(new Event(PATH_EVENT));
+}
+/** The district segment under the chamber's path, or null on the chamber page itself. */
+function slugFromPath(pathname: string, basePath: string): string | null {
+  if (!pathname.startsWith(`${basePath}/`)) return null;
+  const slug = decodeURIComponent(pathname.slice(basePath.length + 1).split("/")[0]);
+  return slug || null;
 }
 
 const PARTY_FILL: Record<string, string> = { D: "var(--party-dem)", R: "var(--party-rep)", I: "var(--party-ind)", O: "var(--party-ind)" };
@@ -215,11 +231,15 @@ function boxTip(d: AtlasDistrict, mode: ColorMode, year: number | null, election
 }
 
 /**
- * A chamber's district explorer and its district view, in one window. With no district in the hash
+ * A chamber's district explorer and its district view, in one window. On the chamber's own address
  * the page is the explorer: color modes, filters, search, the box grid and map, the chamber's
- * history and the district table. A district in the hash (#hd-12) swaps the explorer out for that
+ * history and the district table. A district's address (…/house/12) swaps the explorer out for that
  * district's page, with a locator strip to move between districts. The explorer stays mounted
  * underneath, so its mode, filter, search and scroll position are where the reader left them.
+ *
+ * A district address loaded directly arrives with that one district from the server (`initial`), so
+ * it is on screen, and in the HTML, before the chamber's file has been fetched; the selector's other
+ * districts and the locator map fill in when it lands.
  */
 export default function LegislativeAtlas({
   abbr,
@@ -237,6 +257,9 @@ export default function LegislativeAtlas({
   electionYear,
   summary,
   precinctResults = false,
+  basePath,
+  chamberTitle,
+  initial = null,
 }: {
   abbr: string;
   stateName: string;
@@ -257,10 +280,17 @@ export default function LegislativeAtlas({
   summary: React.ReactNode;
   /** An election-year precinct return is on file for this chamber (colours the district map). */
   precinctResults?: boolean;
+  /** The chamber page's path (/states/oh/legislature/house); a district's is one segment below it. */
+  basePath: string;
+  /** "Ohio State House", for the browser tab as the reader moves between districts. */
+  chamberTitle: string;
+  /** The district this address names, read on the server (a district page loaded directly). */
+  initial?: { district: AtlasDistrict; eras: AtlasEra[] } | null;
 }) {
   const { data, loading, failed } = useStaticJson<AtlasChamber>(atlasSliceUrl(abbr, chamber));
-  const hash = useSyncExternalStore(subscribeHash, () => window.location.hash, () => "");
-  const hashKey = keyFromHash(hash, chamber);
+  const initialPath = initial ? `${basePath}/${districtSlug(initial.district.key)}` : basePath;
+  const pathname = useSyncExternalStore(subscribePath, () => window.location.pathname, () => initialPath);
+  const slug = slugFromPath(pathname, basePath);
   const [modeChoice, setModeChoice] = useState<ColorMode | null>(null);
   const [filter, setFilter] = useState<Filter>("all");
   const [boxOrder, setBoxOrder] = useState<BoxOrder>("sorted");
@@ -282,6 +312,7 @@ export default function LegislativeAtlas({
 
   const districts = useMemo(() => data?.districts ?? [], [data]);
   const byKey = useMemo(() => new Map(districts.map((d) => [d.key, d])), [districts]);
+  const bySlug = useMemo(() => new Map(districts.map((d) => [districtSlug(d.key), d])), [districts]);
   // The projection leads where the chamber is on the ballot; a chamber sitting 2026 out opens on seat party.
   // Results too: where the chamber held a 2026 election, the count leads.
   const hasProjection = !!data?.projection;
@@ -289,9 +320,33 @@ export default function LegislativeAtlas({
   const defaultMode: ColorMode = hasElection ? "election" : hasProjection ? "projection" : "seats";
   const mode: ColorMode = modeChoice ?? defaultMode;
 
-  // A key the data doesn't know (a stale link) falls back to the explorer once the data is in.
-  const selected: AtlasDistrict | null = hashKey ? byKey.get(hashKey) ?? null : null;
-  const inDistrict = hashKey != null && (!data || selected != null);
+  // A district the data doesn't know (a stale link) falls back to the explorer once the data is in.
+  // Until then the server's copy of the district stands in for it.
+  const selected: AtlasDistrict | null = !slug ? null
+    : data ? bySlug.get(slug) ?? null
+    : initial && districtSlug(initial.district.key) === slug ? initial.district : null;
+  const eras = data?.eras ?? initial?.eras ?? null;
+  const inDistrict = slug != null && (!data || selected != null);
+
+  // A link from before districts had addresses (…/house#hd-31) forwards to the district's page.
+  useLayoutEffect(() => {
+    const key = keyFromHash(window.location.hash, chamber);
+    if (key) movePath(`${basePath}/${districtSlug(key)}`, "replace");
+  }, [basePath, chamber]);
+
+  // The browser tab follows the district on screen: the server sets the title only for the address
+  // that was loaded, and the moves from there are made in the browser. The title is held, not just
+  // set: when the address changes Next can put the loaded page's title back a moment later (its head
+  // is keyed on the URL), which intermittently left the first district's name on the tab.
+  const wantTitle = `${selected ? districtTitle(chamberTitle, selected.key, selected.label) : `${chamberTitle} Districts`} — CT Strategies`;
+  useLayoutEffect(() => {
+    // Only while the address is this chamber's: on the way out to another page the title is that page's.
+    const apply = () => { if (window.location.pathname.startsWith(basePath) && document.title !== wantTitle) document.title = wantTitle; };
+    apply();
+    const head = new MutationObserver(apply);
+    head.observe(document.head, { childList: true, subtree: true, characterData: true });
+    return () => head.disconnect();
+  }, [wantTitle, basePath]);
 
   // ── Scroll: the explorer's position is remembered, a district opens at the top ──
   const explorerScroll = useRef(0);
@@ -316,35 +371,33 @@ export default function LegislativeAtlas({
       navTopBefore.current = null;
     } else if (inDistrict && !was) window.scrollTo({ top: 0, behavior: "instant" as ScrollBehavior });
     else if (was) window.scrollTo({ top: explorerScroll.current, behavior: "instant" as ScrollBehavior });
-  }, [inDistrict, hashKey]);
+  }, [inDistrict, slug]);
 
   const select = useCallback(
     (key: string | null) => {
       if (!key || !byKey.has(key)) return;
-      const target = districtHash(chamber, key);
-      if (window.location.hash === target) return;
+      const target = `${basePath}/${districtSlug(key)}`;
+      if (window.location.pathname === target) return;
       // Explorer → district is one history step; moving between districts replaces it, so Back
       // (the browser's or "All districts") always lands on the explorer.
       if (!inDistrictRef.current) {
-        // Saved before the hash changes: the fragment navigation can itself scroll the page.
         explorerScroll.current = window.scrollY;
         inDistrictRef.current = true;
         cameFromExplorer.current = true;
-        window.location.hash = target;
+        movePath(target, "push");
       }
       else {
         navTopBefore.current = navRef.current?.getBoundingClientRect().top ?? null;
-        window.location.replace(target);
+        movePath(target, "replace");
       }
     },
-    [chamber, byKey],
+    [basePath, byKey],
   );
   const backToExplorer = useCallback(() => {
     // Back where the reader came from is a real history step; a district opened from a link gets a fresh entry.
     if (cameFromExplorer.current) { cameFromExplorer.current = false; window.history.back(); return; }
-    window.history.pushState(null, "", window.location.pathname + window.location.search);
-    window.dispatchEvent(new HashChangeEvent("hashchange"));
-  }, []);
+    movePath(basePath, "push");
+  }, [basePath]);
 
   // ── Past results: any year on the calendar, on the lines it ran on ──
   const electionYears = useMemo(() => [...(calendar?.electionYears ?? [])].sort((a, b) => b - a), [calendar]);
@@ -704,7 +757,8 @@ export default function LegislativeAtlas({
         className="min-w-0 flex-1 max-w-xs text-sm px-3 py-1.5 rounded-full"
         style={{ background: "var(--app-bg)", color: "var(--app-text-primary)", border: "1px solid var(--app-border)" }}
       >
-        {districts.map((d) => (
+        {/* Before the chamber's file lands, a district page loaded directly lists only itself. */}
+        {(districts.length ? districts : selected ? [selected] : []).map((d) => (
           <option key={d.key} value={d.key}>
             {shortDistrictName(chamber, d.key)} · {d.incumbents.map((i) => `${i.name} (${i.party})`).join(", ") || "vacant"}
           </option>
@@ -723,8 +777,8 @@ export default function LegislativeAtlas({
       {inDistrict && (
         // Keyed on the district, so stepping to the next one plays its entrance again.
         <div key={selected?.key ?? "loading"} className="vh-tab-in">
-          {selected && data ? (
-            <AtlasDistrictDetail abbr={abbr} chamber={chamber} district={selected} eras={data.eras} electionYear={electionYear} selector={navSelector} locatorMap={navMap} chamberLabel={chamberLabel} onBack={backToExplorer} stateName={stateName} precinctResults={precinctResults} />
+          {selected && eras ? (
+            <AtlasDistrictDetail abbr={abbr} chamber={chamber} district={selected} eras={eras} electionYear={electionYear} selector={navSelector} locatorMap={navMap} chamberLabel={chamberLabel} onBack={backToExplorer} stateName={stateName} precinctResults={precinctResults} />
           ) : (
             <p className="text-sm" style={{ color: "var(--app-text-muted)" }}>{failed ? "The district data for this chamber could not be loaded." : "Loading district…"}</p>
           )}
@@ -887,7 +941,8 @@ export default function LegislativeAtlas({
               results={results as Record<string, StateLegDistrictResult> | null}
               resultsYear={activeYear}
               resultsLoading={resultsLoading}
-              atlasHref={(key) => districtHash(chamber, key)}
+              atlasHref={(key) => `${basePath}/${districtSlug(key)}`}
+              onAtlasOpen={select}
               candidateHref={(name) => `/candidates/${candidateSlug(name)}-${abbr.toLowerCase()}`}
               viewMode={mapMode}
               selectedKey={null}
