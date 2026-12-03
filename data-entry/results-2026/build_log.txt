@@ -1,4 +1,4 @@
-built 2026-12-01T05:20:02Z
+built 2026-12-03T03:21:37Z
 civicAPI: 5166 races from 5166 payloads; 0 skipped
 AL: 149 races from Alabama Secretary of State
 AZ: 70 races from Arizona Secretary of State
@@ -8,6 +8,7 @@ HI: 40 races from Hawaii Office of Elections
 ID: 109 races from Idaho Secretary of State
 IA: 131 races from Iowa Secretary of State
 ME: 190 races from Maine Secretary of State
+MA: 211 races from Massachusetts Secretary of the Commonwealth
 MN: 211 races from Minnesota Secretary of State
 MT: 128 races from Montana Secretary of State
 NE: 30 races from Nebraska Secretary of State
@@ -20,10 +21,10 @@ UT: 94 races from Utah Lieutenant Governor
 VT: 127 races from Vermont Secretary of State
 WA: 132 races from Washington Secretary of State
 WY: 82 races from Wyoming Secretary of State
-AP fill-in (unofficial): 631 races: AK 50 AR 1 DE 52 KY 61 LA 1 MA 200 MI 39 NH 227
+AP fill-in (unofficial): 433 races: AK 50 AR 1 DE 52 KY 61 LA 1 MI 39 NH 227 OH 1 TN 1
 not on the ballot (unopposed, AP roster names only): 115
 coverage: 6262 of 6262 expected races have results
-direct vs civicAPI: 122 races differ by over 0.5%
+direct vs civicAPI: 126 races differ by over 0.5%
   ME-H-71 ME House District 71: direct 3,385 vs civicAPI 2 (+169150.0%)
   ME-H-66 ME House District 66: direct 3,370 vs civicAPI 4 (+84150.0%)
   ME-H-87 ME House District 87: direct 3,216 vs civicAPI 4 (+80300.0%)
@@ -59,49 +60,49 @@ direct vs civicAPI: 122 races differ by over 0.5%
   ME-H-48 ME House District 48: direct 5,711 vs civicAPI 4,514 (+26.518%)
   ME-H-119 ME House District 119: direct 5,741 vs civicAPI 7,680 (-25.247%)
   ME-H-44 ME House District 44: direct 4,526 vs civicAPI 3,744 (+20.887%)
+  2507 MA-07: direct 191,094 vs civicAPI 158,384 (+20.652%)
+  2502 MA-02: direct 239,754 vs civicAPI 198,782 (+20.612%)
   ME-S-26 ME Senate District 26: direct 21,289 vs civicAPI 17,891 (+18.993%)
   ME-H-45 ME House District 45: direct 4,651 vs civicAPI 3,940 (+18.046%)
   ME-H-72 ME House District 72: direct 4,234 vs civicAPI 3,653 (+15.905%)
-  ME-H-144 ME House District 144: direct 3,947 vs civicAPI 3,447 (+14.505%)
-  ME-H-73 ME House District 73: direct 5,161 vs civicAPI 4,591 (+12.416%)
-vs AP state-leg snapshot (2026-11-12): 270 races differ by over 1%
-  MI-H-8: civicAPI 24,110 vs AP 13,675 (+76.307%)
+vs AP state-leg snapshot (2026-11-12): 216 races differ by over 1%
   TX-S-22-SP: civicAPI 106,733 vs AP 331,688 (-67.821%)
-  ME-H-10: Maine Secretary of State 4,844 vs AP 3,047 (+58.976%)
-  MI-H-5: civicAPI 24,288 vs AP 15,282 (+58.932%)
-  ME-H-6: Maine Secretary of State 3,944 vs AP 3,053 (+29.184%)
+  MI-H-5: civicAPI 24,288 vs AP 39,498 (-38.508%)
+  MI-H-8: civicAPI 24,110 vs AP 37,741 (-36.117%)
   OR-H-22: civicAPI 20,338 vs AP 15,968 (+27.367%)
-  ME-H-18: Maine Secretary of State 4,838 vs AP 3,863 (+25.239%)
-  ME-H-119: Maine Secretary of State 5,741 vs AP 7,601 (-24.47%)
-  ME-H-7: Maine Secretary of State 3,392 vs AP 2,740 (+23.796%)
-  ME-H-44: Maine Secretary of State 4,526 vs AP 3,721 (+21.634%)
   OR-S-11: civicAPI 47,103 vs AP 38,776 (+21.475%)
   NY-H-14: civicAPI 49,184 vs AP 60,805 (-19.112%)
   OR-H-17: civicAPI 32,626 vs AP 27,435 (+18.921%)
-  ME-H-72: Maine Secretary of State 4,234 vs AP 3,572 (+18.533%)
   NY-S-5: civicAPI 109,461 vs AP 133,979 (-18.3%)
   OR-H-21: civicAPI 26,492 vs AP 22,600 (+17.221%)
   OR-H-19: civicAPI 29,343 vs AP 25,087 (+16.965%)
   NY-H-17: civicAPI 44,483 vs AP 53,046 (-16.143%)
-  ME-H-33: Maine Secretary of State 4,389 vs AP 3,783 (+16.019%)
-  ME-S-2: Maine Secretary of State 17,064 vs AP 14,912 (+14.431%)
   OR-H-35: civicAPI 23,096 vs AP 20,577 (+12.242%)
   NY-H-15: civicAPI 45,156 vs AP 51,243 (-11.879%)
   NY-H-18: civicAPI 29,576 vs AP 33,325 (-11.25%)
   OR-S-10: civicAPI 62,498 vs AP 56,297 (+11.015%)
-  ME-H-30: Maine Secretary of State 4,759 vs AP 4,294 (+10.829%)
   MO-H-146: civicAPI 15,570 vs AP 14,088 (+10.52%)
   OR-H-18: civicAPI 34,846 vs AP 31,587 (+10.318%)
   OR-H-25: civicAPI 32,298 vs AP 29,294 (+10.255%)
   OR-H-27: civicAPI 32,109 vs AP 29,146 (+10.166%)
   OR-H-30: civicAPI 26,604 vs AP 24,163 (+10.102%)
-  ME-H-29: Maine Secretary of State 4,325 vs AP 3,929 (+10.079%)
   OR-H-36: civicAPI 35,369 vs AP 32,174 (+9.93%)
   OR-H-34: civicAPI 29,161 vs AP 26,582 (+9.702%)
   OR-S-15: civicAPI 53,924 vs AP 49,209 (+9.582%)
   NY-H-19: civicAPI 47,144 vs AP 52,055 (-9.434%)
-  ME-S-6: Maine Secretary of State 20,178 vs AP 18,450 (+9.366%)
-  ME-H-3: Maine Secretary of State 4,065 vs AP 3,727 (+9.069%)
   NY-H-9: civicAPI 46,562 vs AP 51,175 (-9.014%)
   OR-H-29: civicAPI 27,117 vs AP 24,888 (+8.956%)
   GA-H-39: Georgia Secretary of State 19,717 vs AP 21,634 (-8.861%)
+  NY-H-22: civicAPI 42,531 vs AP 46,455 (-8.447%)
+  GA-H-137: Georgia Secretary of State 17,292 vs AP 18,801 (-8.026%)
+  OR-S-13: civicAPI 66,676 vs AP 61,947 (+7.634%)
+  WV-H-50: civicAPI 2,826 vs AP 3,058 (-7.587%)
+  NY-H-13: civicAPI 40,968 vs AP 44,169 (-7.247%)
+  NY-S-6: civicAPI 96,692 vs AP 104,203 (-7.208%)
+  WV-H-12: civicAPI 3,639 vs AP 3,900 (-6.692%)
+  NY-S-9: civicAPI 114,885 vs AP 122,533 (-6.242%)
+  OR-H-20: civicAPI 32,612 vs AP 30,736 (+6.104%)
+  NY-S-7: civicAPI 115,836 vs AP 122,591 (-5.51%)
+  OR-S-17: civicAPI 61,511 vs AP 58,308 (+5.493%)
+  OR-H-53: civicAPI 40,551 vs AP 38,498 (+5.333%)
+  NY-S-8: civicAPI 124,484 vs AP 131,464 (-5.309%)

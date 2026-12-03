@@ -138,6 +138,18 @@ def assemble(rows):
 AP_SRC = {"kind": "ap", "source": "AP via NYT (unofficial)", "url": "https://static01.nyt.com/elections-assets/pages/data/2026-11-03/"}
 
 
+# Races where the official feed's count is known to be wrong and AP's is right, as {key: the feed's
+# wrong total}. AP's count is used only while the feed still reads exactly that total, so an entry
+# turns itself off when the feed is repaired. Checked 2026-12-02:
+#   TN SD-13: civicAPI has White 62,240 / Wynn 26,130; the state's returns have about 33,400 / 31,000.
+#   OH HD-44: Lucas County found early ballots left out of the canvass and certified a corrected
+#     count on Dec 1 (Fournier 27,363, Schimmel 27,051); civicAPI still has the first count.
+FEED_STALE = {
+    ("state_senate", "TN", "13", 0): 88370,
+    ("state_house", "OH", "44", 0): 55481,
+}
+
+
 def ap_race(key, r):
     """A Race from the NYT/AP snapshot's candidate string ("Name (R) 2800; Name (NP) 1778")."""
     race = Race(key)
@@ -243,6 +255,8 @@ def race_row(key, race, meta, src, civic, ros, fetched):
         flags.append("unofficial_ap")
         if (meta or {}).get("ap_reason") == "replaced zero official count":
             flags.append("official_count_zero")
+        if (meta or {}).get("ap_reason") == "replaced stale official count":
+            flags.append("official_count_stale")
         ap_total = ""
     if not total:
         flags.append("ap_no_count" if src["kind"] == "ap" else "zero_votes")
@@ -339,12 +353,14 @@ def main():
         if not r.get("ap_candidates"):
             continue
         cur = chosen.get(k)
-        if cur and sum(cur[0].state.values()):
+        stale = bool(cur) and FEED_STALE.get(k) == sum(cur[0].state.values())
+        if cur and sum(cur[0].state.values()) and not stale:
             continue
         race = ap_race(k, r)
         if not sum(race.state.values()) and ((k[0], k[1]) in official or cur):
             continue
-        chosen[k] = (race, AP_SRC, {"ap_reason": "replaced zero official count" if cur else "no official source"}, r.get("ap_fetched", ""))
+        reason = "replaced stale official count" if stale else "replaced zero official count" if cur else "no official source"
+        chosen[k] = (race, AP_SRC, {"ap_reason": reason}, r.get("ap_fetched", ""))
         filled[k[1]] += 1
     log(f"AP fill-in (unofficial): {sum(filled.values())} races: " + " ".join(f"{st} {n}" for st, n in sorted(filled.items())))
 

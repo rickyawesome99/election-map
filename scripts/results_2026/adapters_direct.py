@@ -522,6 +522,77 @@ def ri_boe(state="RI"):
     return out, unmatched
 
 
+MA_COUNTY = {   # county → its cities and towns (the state's files carry no county)
+    "Barnstable": "Barnstable|Bourne|Brewster|Chatham|Dennis|Eastham|Falmouth|Harwich|Mashpee|Orleans|Provincetown|Sandwich|Truro|Wellfleet|Yarmouth",
+    "Berkshire": "Adams|Alford|Becket|Cheshire|Clarksburg|Dalton|Egremont|Florida|Great Barrington|Hancock|Hinsdale|Lanesborough|Lee|Lenox|Monterey|Mount Washington|N. Adams|New Ashford|New Marlborough|Otis|Peru|Pittsfield|Richmond|Sandisfield|Savoy|Sheffield|Stockbridge|Tyringham|W. Stockbridge|Washington|Williamstown|Windsor",
+    "Bristol": "Acushnet|Attleboro|Berkley|Dartmouth|Dighton|Easton|Fairhaven|Fall River|Freetown|Mansfield|N. Attleborough|New Bedford|Norton|Raynham|Rehoboth|Seekonk|Somerset|Swansea|Taunton|Westport",
+    "Dukes": "Aquinnah|Chilmark|Edgartown|Gosnold|Oak Bluffs|Tisbury|W. Tisbury",
+    "Essex": "Amesbury|Andover|Beverly|Boxford|Danvers|Essex|Georgetown|Gloucester|Groveland|Hamilton|Haverhill|Ipswich|Lawrence|Lynn|Lynnfield|Manchester-by-the-Sea|Marblehead|Merrimac|Methuen|Middleton|N. Andover|Nahant|Newbury|Newburyport|Peabody|Rockport|Rowley|Salem|Salisbury|Saugus|Swampscott|Topsfield|W. Newbury|Wenham",
+    "Franklin": "Ashfield|Bernardston|Buckland|Charlemont|Colrain|Conway|Deerfield|Erving|Gill|Greenfield|Hawley|Heath|Leverett|Leyden|Monroe|Montague|New Salem|Northfield|Orange|Rowe|Shelburne|Shutesbury|Sunderland|Warwick|Wendell|Whately",
+    "Hampden": "Agawam|Blandford|Brimfield|Chester|Chicopee|E. Longmeadow|Granville|Hampden|Holland|Holyoke|Longmeadow|Ludlow|Monson|Montgomery|Palmer|Russell|Southwick|Springfield|Tolland|W. Springfield|Wales|Westfield|Wilbraham",
+    "Hampshire": "Amherst|Belchertown|Chesterfield|Cummington|Easthampton|Goshen|Granby|Hadley|Hatfield|Huntington|Middlefield|Northampton|Pelham|Plainfield|S. Hadley|Southampton|Ware|Westhampton|Williamsburg|Worthington",
+    "Middlesex": "Acton|Arlington|Ashby|Ashland|Ayer|Bedford|Belmont|Billerica|Boxborough|Burlington|Cambridge|Carlisle|Chelmsford|Concord|Dracut|Dunstable|Everett|Framingham|Groton|Holliston|Hopkinton|Hudson|Lexington|Lincoln|Littleton|Lowell|Malden|Marlborough|Maynard|Medford|Melrose|N. Reading|Natick|Newton|Pepperell|Reading|Sherborn|Shirley|Somerville|Stoneham|Stow|Sudbury|Tewksbury|Townsend|Tyngsborough|Wakefield|Waltham|Watertown|Wayland|Westford|Weston|Wilmington|Winchester|Woburn",
+    "Nantucket": "Nantucket",
+    "Norfolk": "Avon|Bellingham|Braintree|Brookline|Canton|Cohasset|Dedham|Dover|Foxborough|Franklin|Holbrook|Medfield|Medway|Millis|Milton|Needham|Norfolk|Norwood|Plainville|Quincy|Randolph|Sharon|Stoughton|Walpole|Wellesley|Westwood|Weymouth|Wrentham",
+    "Plymouth": "Abington|Bridgewater|Brockton|Carver|Duxbury|E. Bridgewater|Halifax|Hanover|Hanson|Hingham|Hull|Kingston|Lakeville|Marion|Marshfield|Mattapoisett|Middleborough|Norwell|Pembroke|Plymouth|Plympton|Rochester|Rockland|Scituate|W. Bridgewater|Wareham|Whitman",
+    "Suffolk": "Boston|Chelsea|Revere|Winthrop",
+    "Worcester": "Ashburnham|Athol|Auburn|Barre|Berlin|Blackstone|Bolton|Boylston|Brookfield|Charlton|Clinton|Douglas|Dudley|E. Brookfield|Fitchburg|Gardner|Grafton|Hardwick|Harvard|Holden|Hopedale|Hubbardston|Lancaster|Leicester|Leominster|Lunenburg|Mendon|Milford|Millbury|Millville|N. Brookfield|New Braintree|Northborough|Northbridge|Oakham|Oxford|Paxton|Petersham|Phillipston|Princeton|Royalston|Rutland|Shrewsbury|Southborough|Southbridge|Spencer|Sterling|Sturbridge|Sutton|Templeton|Upton|Uxbridge|W. Boylston|W. Brookfield|Warren|Webster|Westborough|Westminster|Winchendon|Worcester",
+}
+MA_ORDINAL = {"first": "1st", "second": "2nd", "third": "3rd", "fourth": "4th", "fifth": "5th"}
+# The governor's contest prints the ticket by surname only: the candidate for governor, by full name.
+MA_TICKET = {"Healey and Driscoll": "Maura Healey", "Minogue and Oliver": "Michael Roger Minogue", "James and Kittredge": "Andrea James"}
+
+
+def ma_sec(state="MA"):
+    """Massachusetts Secretary of the Commonwealth, one CSV per contest (raw/direct/MA/<id>.csv, listed in
+    index.json; see fetch.py): a candidate row, a party row, then a line per precinct (City/Town, Ward,
+    Pct) and a TOTALS line, which is the state row. Early and mail ballots are counted in the voter's
+    precinct. The unit is "Town Pct 3" or "Town Pct 2-3" (ward-precinct), the name the map's precincts
+    carry. Legislative districts are named: the seat key is the name folded as common.nyt_seat folds
+    the site's ("First Plymouth & Norfolk" and "1st Plymouth and Norfolk" → "1stplymouthnorfolk").
+    "All Others" is the write-in line; Blanks and Total Votes Cast are dropped. "Unenrolled" (no party)
+    is filed as Independent."""
+    county = {t: c for c, ts in MA_COUNTY.items() for t in ts.split("|")}
+    index = read_json(RAW / "direct" / state / "index.json")
+
+    def fold(x):
+        x = x.lower()
+        for k, v in MA_ORDINAL.items():
+            x = re.sub(rf"\b{k}\b", v, x)
+        return re.sub(r"[^a-z0-9]", "", re.sub(r"\band\b", " ", x))
+
+    out, unmatched = [], set()
+    for eid, (office_name, district) in index.items():
+        office, seat, label = {
+            "U.S. Senate": ("senate", "", "U.S. Senate"), "Governor": ("governor", "", "Governor"),
+            "U.S. House": ("house", str(int(re.match(r"\d+", district).group())) if re.match(r"\d+", district) else "", f"U.S. House {district}"),
+            "State Senate": ("state_senate", fold(district), f"State Senate {district}"),
+            "State Representative": ("state_house", fold(district), f"State Representative {district}"),
+        }[office_name]
+        with open(RAW / "direct" / state / f"{eid}.csv", newline="", encoding="utf-8-sig") as f:
+            rows = list(csv.reader(f))
+        head, parties = rows[0], rows[1] + [""] * len(rows[0])
+        cols = [(j, "Write-in" if head[j] == "All Others" else MA_TICKET.get(head[j].strip()) or tidy_name(head[j]),
+                 "" if head[j] == "All Others" else "Independent" if parties[j].strip() == "Unenrolled" else parties[j].strip())
+                for j in range(3, len(head)) if head[j] not in ("Blanks", "Total Votes Cast")]
+        for r in rows[2:]:
+            if not r or not r[0].strip():
+                continue
+            town, ward, pct = r[0].strip(), r[1].strip(), r[2].strip()
+            if town == "TOTALS":
+                level, unit, name, fips = "state", "", state, ""
+            else:
+                fips = county_fips(state, county.get(town, ""))
+                if not fips:
+                    unmatched.add(town)
+                name = f"{town} Pct {pct}" if ward in ("", "-") else f"{town} Pct {ward}-{pct}"
+                level, unit = "precinct", f"{fips}:{name}"
+            for j, cand, party in cols:
+                out.append(Row(office=office, state=state, seat=seat, special=0, level=level, unit=unit, unit_name=name,
+                               candidate=cand, party=party, votes=num(r[j]) if j < len(r) else 0, county_fips=fips, vote_for=1, contest=label))
+    return out, unmatched
+
+
 def ct_sots(state="CT"):
     """Connecticut Secretary of the State report downloads (raw/direct/CT/governor.csv, congress.csv, senate.csv, assembly.csv; see
     fetch.py): Candidate Name, Party Name, Office Name, Town Name, Vote Totals, Local District (the polling
@@ -569,4 +640,4 @@ def ct_sots(state="CT"):
     return out, unmatched
 
 
-ADAPTERS = {"ct_sots": ct_sots, "ri_boe": ri_boe, "nm_sos": nm_sos, "me_sos": me_sos, "vt_sos": vt_sos, "al_sos": al_sos, "results_export_counties": results_export_counties, "wy_sos": wy_sos, "clarity": clarity, "results_export": results_export, "enhanced_voting": enhanced_voting, "ncsbe": ncsbe, "mn_sos": mn_sos, "hi_oe": hi_oe}
+ADAPTERS = {"ma_sec": ma_sec, "ct_sots": ct_sots, "ri_boe": ri_boe, "nm_sos": nm_sos, "me_sos": me_sos, "vt_sos": vt_sos, "al_sos": al_sos, "results_export_counties": results_export_counties, "wy_sos": wy_sos, "clarity": clarity, "results_export": results_export, "enhanced_voting": enhanced_voting, "ncsbe": ncsbe, "mn_sos": mn_sos, "hi_oe": hi_oe}

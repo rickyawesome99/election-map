@@ -1454,42 +1454,42 @@ year,state,district,county_fips,county_name,dem,gop,oth,total,source
 2026,LA,6,22095,St. John the Baptist,3357,2676,57,6090,civicAPI
 2026,LA,6,22099,St. Martin,36,418,2,456,civicAPI
 2026,LA,6,22121,West Baton Rouge,2278,3796,48,6122,civicAPI
-2026,MA,1,25003,Berkshire,36636,0,15470,52106,civicAPI
-2026,MA,1,25011,Franklin,628,0,340,968,civicAPI
-2026,MA,1,25013,Hampden,95605,0,52293,147898,civicAPI
-2026,MA,1,25015,Hampshire,23233,0,12365,35598,civicAPI
-2026,MA,1,25027,Worcester,24426,0,14400,38826,civicAPI
-2026,MA,2,25011,Franklin,27601,0,0,27601,civicAPI
-2026,MA,2,25015,Hampshire,25547,0,0,25547,civicAPI
-2026,MA,2,25017,Middlesex,7565,0,0,7565,civicAPI
-2026,MA,2,25021,Norfolk,4702,0,0,4702,civicAPI
-2026,MA,2,25027,Worcester,133367,0,0,133367,civicAPI
-2026,MA,3,25009,Essex,35695,15968,1296,52959,civicAPI
-2026,MA,3,25017,Middlesex,112467,46162,3942,162571,civicAPI
-2026,MA,3,25027,Worcester,32073,18509,1489,52071,civicAPI
-2026,MA,4,25005,Bristol,76642,53144,0,129786,civicAPI
-2026,MA,4,25017,Middlesex,31653,6044,0,37697,civicAPI
-2026,MA,4,25021,Norfolk,77992,30028,0,108020,civicAPI
-2026,MA,4,25023,Plymouth,2880,3013,0,5893,civicAPI
-2026,MA,4,25027,Worcester,12476,8101,0,20577,civicAPI
-2026,MA,5,25017,Middlesex,185931,0,0,185931,civicAPI
-2026,MA,5,25021,Norfolk,6892,0,0,6892,civicAPI
-2026,MA,5,25025,Suffolk,14102,0,0,14102,civicAPI
-2026,MA,6,25009,Essex,161426,89630,0,251056,civicAPI
-2026,MA,6,25017,Middlesex,50057,32053,0,82110,civicAPI
-2026,MA,7,25017,Middlesex,45796,0,0,45796,civicAPI
-2026,MA,7,25021,Norfolk,4185,0,0,4185,civicAPI
-2026,MA,7,25025,Suffolk,108403,0,0,108403,civicAPI
-2026,MA,8,25005,Bristol,6597,3691,356,10644,civicAPI
-2026,MA,8,25021,Norfolk,101096,42873,5310,149279,civicAPI
-2026,MA,8,25023,Plymouth,44749,18943,2351,66043,civicAPI
-2026,MA,8,25025,Suffolk,52090,11651,3013,66754,civicAPI
-2026,MA,9,25001,Barnstable,77734,42751,0,120485,civicAPI
-2026,MA,9,25005,Bristol,35591,25831,0,61422,civicAPI
-2026,MA,9,25007,Dukes,7571,1825,0,9396,civicAPI
-2026,MA,9,25019,Nantucket,3723,1247,0,4970,civicAPI
-2026,MA,9,25021,Norfolk,2855,1372,0,4227,civicAPI
-2026,MA,9,25023,Plymouth,90730,66641,0,157371,civicAPI
+2026,MA,1,25003,Berkshire,36636,0,15744,52380,Massachusetts Secretary of the Commonwealth
+2026,MA,1,25011,Franklin,628,0,344,972,Massachusetts Secretary of the Commonwealth
+2026,MA,1,25013,Hampden,95605,0,53419,149024,Massachusetts Secretary of the Commonwealth
+2026,MA,1,25015,Hampshire,23233,0,12774,36007,Massachusetts Secretary of the Commonwealth
+2026,MA,1,25027,Worcester,24426,0,14812,39238,Massachusetts Secretary of the Commonwealth
+2026,MA,2,25011,Franklin,28146,0,441,28587,Massachusetts Secretary of the Commonwealth
+2026,MA,2,25015,Hampshire,29152,0,203,29355,Massachusetts Secretary of the Commonwealth
+2026,MA,2,25017,Middlesex,18483,0,335,18818,Massachusetts Secretary of the Commonwealth
+2026,MA,2,25021,Norfolk,4801,0,68,4869,Massachusetts Secretary of the Commonwealth
+2026,MA,2,25027,Worcester,153763,0,4362,158125,Massachusetts Secretary of the Commonwealth
+2026,MA,3,25009,Essex,35695,15968,1387,53050,Massachusetts Secretary of the Commonwealth
+2026,MA,3,25017,Middlesex,112467,46162,4118,162747,Massachusetts Secretary of the Commonwealth
+2026,MA,3,25027,Worcester,32073,18509,1530,52112,Massachusetts Secretary of the Commonwealth
+2026,MA,4,25005,Bristol,76642,53144,328,130114,Massachusetts Secretary of the Commonwealth
+2026,MA,4,25017,Middlesex,31653,6044,372,38069,Massachusetts Secretary of the Commonwealth
+2026,MA,4,25021,Norfolk,77992,30028,464,108484,Massachusetts Secretary of the Commonwealth
+2026,MA,4,25023,Plymouth,2880,3013,9,5902,Massachusetts Secretary of the Commonwealth
+2026,MA,4,25027,Worcester,12476,8101,70,20647,Massachusetts Secretary of the Commonwealth
+2026,MA,5,25017,Middlesex,212496,0,4572,217068,Massachusetts Secretary of the Commonwealth
+2026,MA,5,25021,Norfolk,6940,0,102,7042,Massachusetts Secretary of the Commonwealth
+2026,MA,5,25025,Suffolk,14332,0,635,14967,Massachusetts Secretary of the Commonwealth
+2026,MA,6,25009,Essex,161426,89630,342,251398,Massachusetts Secretary of the Commonwealth
+2026,MA,6,25017,Middlesex,50057,32053,110,82220,Massachusetts Secretary of the Commonwealth
+2026,MA,7,25017,Middlesex,55435,0,1245,56680,Massachusetts Secretary of the Commonwealth
+2026,MA,7,25021,Norfolk,13579,0,423,14002,Massachusetts Secretary of the Commonwealth
+2026,MA,7,25025,Suffolk,116835,0,3577,120412,Massachusetts Secretary of the Commonwealth
+2026,MA,8,25005,Bristol,6597,3691,365,10653,Massachusetts Secretary of the Commonwealth
+2026,MA,8,25021,Norfolk,101096,42873,5588,149557,Massachusetts Secretary of the Commonwealth
+2026,MA,8,25023,Plymouth,44749,18943,2385,66077,Massachusetts Secretary of the Commonwealth
+2026,MA,8,25025,Suffolk,52090,11651,3426,67167,Massachusetts Secretary of the Commonwealth
+2026,MA,9,25001,Barnstable,77734,42751,105,120590,Massachusetts Secretary of the Commonwealth
+2026,MA,9,25005,Bristol,35591,25831,94,61516,Massachusetts Secretary of the Commonwealth
+2026,MA,9,25007,Dukes,7571,1825,12,9408,Massachusetts Secretary of the Commonwealth
+2026,MA,9,25019,Nantucket,3723,1247,7,4977,Massachusetts Secretary of the Commonwealth
+2026,MA,9,25021,Norfolk,2855,1372,2,4229,Massachusetts Secretary of the Commonwealth
+2026,MA,9,25023,Plymouth,90730,66641,95,157466,Massachusetts Secretary of the Commonwealth
 2026,MD,1,24005,Baltimore,12315,14318,40,26673,civicAPI
 2026,MD,1,24011,Caroline,4291,7460,17,11768,civicAPI
 2026,MD,1,24015,Cecil,15242,20262,53,35557,civicAPI

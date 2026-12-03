@@ -112,6 +112,12 @@ export const CERTIFIED_2026: Record<string, Certification> = {
     source: "https://ctnewsjunkie.com/2026/11/25/ct-officials-complete-election-canvas-declare-winners-duly-elected/",
     note: "The Nov 25 canvass covers U.S. House and the General Assembly; governor and the other statewide offices are due by Dec 3. Read Dec 1 by polling place from the Secretary of the State's results site, whose towns were still marked Unofficial Results; all 193 contests equal the site's statewide totals.",
   },
+  MA: {
+    date: "2026-12-01",
+    body: "Governor and Governor's Council",
+    source: "https://www.wwlp.com/news/massachusetts/turnout-in-midterm-elections-clocked-in-at-under-53/",
+    note: "Read Dec 2 from the Secretary of the Commonwealth's election statistics site, one file per contest by ward and precinct; all 211 contests equal the state's totals.",
+  },
   // Certified, no 2026 precinct rows loaded yet.
   FL: { date: "2026-11-17", body: "Elections Canvassing Commission", source: "https://flaccb.org/news/general-election-results-certified", note: "The state's precinct file for the general is not posted yet." },
   AK: { date: "2026-11-23", body: "Division of Elections", source: "https://www.adn.com/politics/2026/11/23/division-of-elections-certifies-alaska-election-results/" },
@@ -122,6 +128,8 @@ export const CERTIFIED_2026: Record<string, Certification> = {
     note: "The Secretary of State's own page gives the date; no news report of the canvass was found.",
   },
   CO: { date: "2026-11-27", body: "Secretary of State", source: "https://www.coloradosos.gov/pubs/newsRoom/pressReleases/2026/PR20261127GeneralCertified.html" },
+  WI: { date: "2026-11-30", body: "Elections Commission chair", source: "https://www.wmtv15news.com/2026/11/30/wisconsin-elections-commission-certifies-november-election/", note: "The commission's site refuses automated requests, so the ward file has to be downloaded by hand." },
+  KS: { date: "2026-12-01", body: "State Board of Canvassers", source: "https://kansasreflector.com/2026/12/01/kansas-officials-certify-november-election-outcomes-after-close-race-audits-tweak-totals/", note: "Official vote totals are posted; the general's precinct workbooks were not up on Dec 2." },
 };
 
 /**
@@ -139,4 +147,4 @@ export const SHOWN_EARLY_2026: Record<string, { since: string; note: string }> =
 export const shows2026 = (abbr: string): boolean => Boolean(CERTIFIED_2026[abbr] || SHOWN_EARLY_2026[abbr]);
 
 /** As-of date for the list above. */
-export const CERTIFIED_2026_AS_OF = "2026-12-01";
+export const CERTIFIED_2026_AS_OF = "2026-12-02";

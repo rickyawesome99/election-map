@@ -48,8 +48,9 @@ state's own file is read. An official count with votes always wins.
 | `ri_boe` | RI | state (the feed's totals), precinct; Board of Elections results API, one request per town and contest, trimmed to raw/direct/RI.json. All 117 races equal civicAPI and their own precinct sums. Added 2026-11-30 |
 | `results_export_counties` (NE) | NE | precinct (summed up); the same per-county postback as SD (93 workbooks, TOTALS checked). All 30 races equal civicAPI. Added 2026-11-30 |
 | `ct_sots` | CT | polling place (summed up); the results site's report download (one CSV per chamber, own office only: the reports leak lines of other chambers). Fusion lines added to the candidate. All 193 contests equal the site's statewide totals. Added 2026-12-01 |
-| `civicapi` | the other 30 states | state, county |
-| AP fill-in (unofficial) | state legislatures of AK, DE, MA, NH, VT; KY/MI zeros | state only |
+| `ma_sec` | MA | ward and precinct (summed up); the election statistics site, one CSV per contest (211, listed on the search page), TOTALS line as the state row. Replaces civicAPI and the AP fill-in for the legislature, so the 144 uncontested seats now carry votes. Governor's ticket (surnames only) mapped to the candidate by `MA_TICKET`; Unenrolled filed as Independent. Added 2026-12-02 |
+| `civicapi` | the other 29 states | state, county |
+| AP fill-in (unofficial) | state legislatures of AK, DE, NH; KY/MI zeros | state only |
 
 `sources.csv` also lists the direct sources not read yet (from Call the Map's page) with their URLs.
 

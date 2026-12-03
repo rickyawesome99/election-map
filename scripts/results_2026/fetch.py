@@ -10,7 +10,7 @@ Raw files land in data-entry/results-2026/raw/ (gitignored), each one stamped in
 with when it was read. civicAPI is read for every state, direct states included: build.py checks a
 direct source's toplines against it, and falls back to it for any race the direct file lacks.
 """
-import gzip, json, re, sys, time, urllib.request
+import gzip, html, json, re, sys, time, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 
@@ -277,6 +277,33 @@ def fetch_ri(s, manifest):
     stamp(manifest, "direct/RI", s["url"], len(body))
 
 
+def fetch_ma(s, manifest):
+    """Massachusetts Secretary of the Commonwealth election statistics (electionstats.state.ma.us): the
+    search page lists every contest of the general with an id; /elections/download/<id>/precincts_include:1/
+    is that contest's CSV by city or town, ward and precinct. Kept: the regular general's U.S. Senate,
+    governor, U.S. House, State Senate and State Representative contests, raw/direct/MA/<id>.csv, and
+    index.json = {id: [office, district]}. Same-day specials are separate contests and are left out."""
+    base = s["url"].rstrip("/")
+    page = get(f"{base}/elections/search/year_from:2026/year_to:2026/stage:General").decode("utf-8", "replace")
+    rows = re.findall(r'<tr id="election-id-(\d+)" class="election_item[^"]*">\s*<td[^>]*>(\d+)</td>\s*<td[^>]*>(.*?)</td>\s*<td[^>]*>(.*?)</td>\s*<td[^>]*>(.*?)</td>', page, re.S)
+    want = {"U.S. Senate", "Governor", "U.S. House", "State Senate", "State Representative"}
+    out = RAW / "direct" / "MA"
+    out.mkdir(parents=True, exist_ok=True)
+    index, size = {}, 0
+    for eid, year, office, district, stage in rows:
+        office, district, stage = (html.unescape(x).strip() for x in (office, district, stage))
+        if year != "2026" or office not in want or stage != "General Election":
+            continue
+        body = get(f"{base}/elections/download/{eid}/precincts_include:1/")
+        (out / f"{eid}.csv").write_bytes(body)
+        index[eid] = [office, district]
+        size += len(body)
+        time.sleep(0.3)
+    (out / "index.json").write_text(json.dumps(index, indent=0))
+    print(f"  MA {s['source']}: {len(index)} contests, {size:,} bytes")
+    stamp(manifest, "direct/MA", s["url"], size)
+
+
 def fetch_ct(s, manifest):
     """Connecticut Secretary of the State (ctemspublic.tgstg.net): the page shows town totals; its report
     download (POST Default.aspx/GetDownloadValues with the towns, polling places and offices wanted, then
@@ -342,6 +369,9 @@ def fetch_direct(manifest, only=None):
             continue
         if s["adapter"] == "me_sos":
             fetch_me(s, manifest)
+            continue
+        if s["adapter"] == "ma_sec":
+            fetch_ma(s, manifest)
             continue
         body = get(s["url"])
         path = RAW / "direct" / f"{s['state']}.{EXT[s['adapter']]}"

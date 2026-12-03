@@ -45,10 +45,11 @@ senate,KY,,0,KY,Christopher Campbell,Kentucky Party,O,29876,2.1,3,0,0,civicAPI
 senate,KY,,0,KY,Write-in,Nonpartisan,W,22,0.0,4,0,0,civicAPI
 senate,LA,,0,LA,Julia Letlow,Republican,R,746466,50.88,1,1,0,civicAPI
 senate,LA,,0,LA,Jamie Davis,Democratic,D,720516,49.12,2,0,0,civicAPI
-senate,MA,,0,MA-2,Edward J. Markey,Democratic,D,1718276,63.77,1,1,0,civicAPI
-senate,MA,,0,MA-2,John Deaton,Republican,R,855969,31.77,2,0,0,civicAPI
-senate,MA,,0,MA-2,Shiva Ayyadurai,Independent,I,61085,2.27,3,0,0,civicAPI
-senate,MA,,0,MA-2,Joe Tache,Socialism and Liberation,O,59097,2.19,4,0,0,civicAPI
+senate,MA,,0,MA-2,Edward J. Markey,Democratic,D,1718276,63.68,1,1,0,Massachusetts Secretary of the Commonwealth
+senate,MA,,0,MA-2,John Deaton,Republican,R,855969,31.72,2,0,0,Massachusetts Secretary of the Commonwealth
+senate,MA,,0,MA-2,Shiva Ayyadurai,Independent,I,61085,2.26,3,0,0,Massachusetts Secretary of the Commonwealth
+senate,MA,,0,MA-2,Joe Tache,Independent,I,59097,2.19,4,0,0,Massachusetts Secretary of the Commonwealth
+senate,MA,,0,MA-2,Write-in,,W,3811,0.14,5,,,Massachusetts Secretary of the Commonwealth
 senate,ME,,0,ME-2,Troy Jackson,Democratic,D,379629,52.82,1,1,0,Maine Secretary of State
 senate,ME,,0,ME-2,Susan Collins,Republican,R,338596,47.11,2,0,0,Maine Secretary of State
 senate,ME,,0,ME-2,Write-in,Nonpartisan,W,527,0.07,3,0,0,Maine Secretary of State
@@ -375,9 +376,10 @@ governor,IL,,0,IL,Joseph L. Mosely,Nonpartisan,I,0,0.0,19,0,0,civicAPI
 governor,IL,,0,IL,Elizabeth Ann Sebasta,Nonpartisan,I,0,0.0,20,0,0,civicAPI
 governor,KS,,0,KS,Cindy Holscher,Democratic,D,551243,50.35,1,1,0,civicAPI
 governor,KS,,0,KS,Ty Masterson,Republican,R,543599,49.65,2,0,0,civicAPI
-governor,MA,,0,MA,Maura Healey,Democratic,D,1691156,62.37,1,1,0,civicAPI
-governor,MA,,0,MA,Michael Roger Minogue,Republican,R,930508,34.32,2,0,0,civicAPI
-governor,MA,,0,MA,Andrea James,Independent,I,89951,3.32,3,0,0,civicAPI
+governor,MA,,0,MA,Maura Healey,Democratic,D,1691156,62.31,1,1,0,Massachusetts Secretary of the Commonwealth
+governor,MA,,0,MA,Michael Roger Minogue,Republican,R,930508,34.28,2,0,0,Massachusetts Secretary of the Commonwealth
+governor,MA,,0,MA,Andrea James,Independent,I,89951,3.31,3,0,0,Massachusetts Secretary of the Commonwealth
+governor,MA,,0,MA,Write-in,,W,2496,0.09,4,,,Massachusetts Secretary of the Commonwealth
 governor,MD,,0,MD,Wes Moore,Democratic,D,1472845,65.32,1,1,0,civicAPI
 governor,MD,,0,MD,Dan Cox,Republican,R,683775,30.32,2,0,0,civicAPI
 governor,MD,,0,MD,Andy Ellis,Green,G,48649,2.16,3,0,0,civicAPI
@@ -1023,23 +1025,32 @@ house,LA,6,0,2206,Larry Davis,Republican,R,11388,4.33,7,0,0,civicAPI
 house,LA,6,0,2206,Monique Appeaning,Republican,R,8139,3.1,8,0,0,civicAPI
 house,LA,6,0,2206,Rufus Craig,Libertarian,L,3478,1.32,9,0,0,civicAPI
 house,LA,6,0,2206,Michael Mebruer,Republican,R,3167,1.21,10,0,0,civicAPI
-house,MA,1,0,2501,Richard E. Neal,Democratic,D,180528,65.55,1,1,0,civicAPI
-house,MA,1,0,2501,Nadia Donya Milleron,Independent/Unenrolled,I,94868,34.45,2,0,0,civicAPI
-house,MA,2,0,2502,James P. McGovern,Democratic,D,198782,100.0,1,1,0,civicAPI
-house,MA,3,0,2503,Lori Loureiro Trahan,Democratic,D,180235,67.35,1,1,0,civicAPI
-house,MA,3,0,2503,Gary J. Grossi,Republican,R,80639,30.13,2,0,0,civicAPI
-house,MA,3,0,2503,Dennis R. Conlon,Unenrolled,O,6727,2.51,3,0,0,civicAPI
-house,MA,4,0,2504,Jake Auchincloss,Democratic,D,201643,66.78,1,1,0,civicAPI
-house,MA,4,0,2504,Thomas Stalcup,Republican,R,100330,33.22,2,0,0,civicAPI
-house,MA,5,0,2505,Katherine M. Clark,Democratic,D,206925,100.0,1,1,0,civicAPI
-house,MA,6,0,2506,Dan Koh,Democratic,D,211483,63.48,1,1,0,civicAPI
-house,MA,6,0,2506,Micah Quinney Jones,Republican,R,121683,36.52,2,0,0,civicAPI
-house,MA,7,0,2507,Ayanna S. Pressley,Democratic,D,158384,100.0,1,1,0,civicAPI
-house,MA,8,0,2508,Stephen F. Lynch,Democratic,D,204532,69.87,1,1,0,civicAPI
-house,MA,8,0,2508,Robert G. Burke,Republican,R,77158,26.36,2,0,0,civicAPI
-house,MA,8,0,2508,Rasheed Nicholas Walters,Independent,I,11030,3.77,3,0,0,civicAPI
-house,MA,9,0,2509,Bill Keating,Democratic,D,218204,60.97,1,1,0,civicAPI
-house,MA,9,0,2509,R. Tyler Macallister,Republican,R,139667,39.03,2,0,0,civicAPI
+house,MA,1,0,2501,Richard E. Neal,Democratic,D,180528,65.03,1,1,0,Massachusetts Secretary of the Commonwealth
+house,MA,1,0,2501,Nadia Donya Milleron,Independent,I,94868,34.17,2,0,0,Massachusetts Secretary of the Commonwealth
+house,MA,1,0,2501,Write-in,,W,2225,0.8,3,,,Massachusetts Secretary of the Commonwealth
+house,MA,2,0,2502,James P. McGovern,Democratic,D,234345,97.74,1,1,0,Massachusetts Secretary of the Commonwealth
+house,MA,2,0,2502,Write-in,,W,5409,2.26,2,,,Massachusetts Secretary of the Commonwealth
+house,MA,3,0,2503,Lori Loureiro Trahan,Democratic,D,180235,67.27,1,1,0,Massachusetts Secretary of the Commonwealth
+house,MA,3,0,2503,Gary J. Grossi,Republican,R,80639,30.1,2,0,0,Massachusetts Secretary of the Commonwealth
+house,MA,3,0,2503,Dennis R. Conlon,Independent,I,6727,2.51,3,0,0,Massachusetts Secretary of the Commonwealth
+house,MA,3,0,2503,Write-in,,W,308,0.11,4,,,Massachusetts Secretary of the Commonwealth
+house,MA,4,0,2504,Jake Auchincloss,Democratic,D,201643,66.5,1,1,0,Massachusetts Secretary of the Commonwealth
+house,MA,4,0,2504,Thomas Stalcup,Republican,R,100330,33.09,2,0,0,Massachusetts Secretary of the Commonwealth
+house,MA,4,0,2504,Write-in,,W,1243,0.41,3,,,Massachusetts Secretary of the Commonwealth
+house,MA,5,0,2505,Katherine M. Clark,Democratic,D,233768,97.78,1,1,0,Massachusetts Secretary of the Commonwealth
+house,MA,5,0,2505,Write-in,,W,5309,2.22,2,,,Massachusetts Secretary of the Commonwealth
+house,MA,6,0,2506,Dan Koh,Democratic,D,211483,63.39,1,1,0,Massachusetts Secretary of the Commonwealth
+house,MA,6,0,2506,Micah Quinney Jones,Republican,R,121683,36.47,2,0,0,Massachusetts Secretary of the Commonwealth
+house,MA,6,0,2506,Write-in,,W,452,0.14,3,,,Massachusetts Secretary of the Commonwealth
+house,MA,7,0,2507,Ayanna S. Pressley,Democratic,D,185849,97.26,1,1,0,Massachusetts Secretary of the Commonwealth
+house,MA,7,0,2507,Write-in,,W,5245,2.74,2,,,Massachusetts Secretary of the Commonwealth
+house,MA,8,0,2508,Stephen F. Lynch,Democratic,D,204532,69.7,1,1,0,Massachusetts Secretary of the Commonwealth
+house,MA,8,0,2508,Robert G. Burke,Republican,R,77158,26.29,2,0,0,Massachusetts Secretary of the Commonwealth
+house,MA,8,0,2508,Rasheed Nicholas Walters,Independent,I,11030,3.76,3,0,0,Massachusetts Secretary of the Commonwealth
+house,MA,8,0,2508,Write-in,,W,734,0.25,4,,,Massachusetts Secretary of the Commonwealth
+house,MA,9,0,2509,Bill Keating,Democratic,D,218204,60.92,1,1,0,Massachusetts Secretary of the Commonwealth
+house,MA,9,0,2509,R. Tyler Macallister,Republican,R,139667,38.99,2,0,0,Massachusetts Secretary of the Commonwealth
+house,MA,9,0,2509,Write-in,,W,315,0.09,3,,,Massachusetts Secretary of the Commonwealth
 house,MD,1,0,2401,Andy Harris,Republican,R,165256,52.12,1,1,0,civicAPI
 house,MD,1,0,2401,Dan Schwartz,Democratic,D,151285,47.71,2,0,0,civicAPI
 house,MD,1,0,2401,Write-in,Nonpartisan,W,479,0.15,3,0,0,civicAPI
@@ -2033,9 +2044,9 @@ state_house,AK,23,0,AK-H-23,Jim Arlington,D,D,3547,45.94,2,0,,AP via NYT (unoffi
 state_house,AK,23,0,AK-H-23,Lee Hammermeister,D,D,0,0.0,3,0,,AP via NYT (unofficial)
 state_house,AK,23,0,AK-H-23,Ruby Jones,R,R,0,0.0,4,0,,AP via NYT (unofficial)
 state_house,AK,23,0,AK-H-23,Total Write-ins,OTH,W,0,0.0,5,0,,AP via NYT (unofficial)
-state_house,AK,24,0,AK-H-24,Ken McCarty,R,R,3768,50.17,1,,,AP via NYT (unofficial)
-state_house,AK,24,0,AK-H-24,Gina Wall,R,R,3742,49.83,2,,,AP via NYT (unofficial)
-state_house,AK,24,0,AK-H-24,Total Write-ins,OTH,W,0,0.0,3,,,AP via NYT (unofficial)
+state_house,AK,24,0,AK-H-24,Ken McCarty,R,R,3768,50.17,1,1,,AP via NYT (unofficial)
+state_house,AK,24,0,AK-H-24,Gina Wall,R,R,3742,49.83,2,0,,AP via NYT (unofficial)
+state_house,AK,24,0,AK-H-24,Total Write-ins,OTH,W,0,0.0,3,0,,AP via NYT (unofficial)
 state_house,AK,25,0,AK-H-25,DeLena Johnson,R,R,3579,55.29,1,1,,AP via NYT (unofficial)
 state_house,AK,25,0,AK-H-25,Michael Bowles,R,R,2894,44.71,2,0,,AP via NYT (unofficial)
 state_house,AK,25,0,AK-H-25,Steven Merritt,NP,I,0,0.0,3,0,,AP via NYT (unofficial)
@@ -2050,15 +2061,15 @@ state_house,AK,28,0,AK-H-28,Stephen Wright,R,R,2869,50.4,1,1,,AP via NYT (unoffi
 state_house,AK,28,0,AK-H-28,Elexie Moore,R,R,2823,49.6,2,0,,AP via NYT (unofficial)
 state_house,AK,28,0,AK-H-28,Kathleen Kennedy,D,D,0,0.0,3,0,,AP via NYT (unofficial)
 state_house,AK,28,0,AK-H-28,Total Write-ins,OTH,W,0,0.0,4,0,,AP via NYT (unofficial)
-state_house,AK,29,0,AK-H-29,Gerald Nelson,R,R,3135,50.03,1,,,AP via NYT (unofficial)
-state_house,AK,29,0,AK-H-29,Steve Menard,R,R,3131,49.97,2,,,AP via NYT (unofficial)
-state_house,AK,29,0,AK-H-29,Kimberly Slone,D,D,0,0.0,3,,,AP via NYT (unofficial)
-state_house,AK,29,0,AK-H-29,Jessica Kusner-Kalarchik,NP,I,0,0.0,4,,,AP via NYT (unofficial)
-state_house,AK,29,0,AK-H-29,Total Write-ins,OTH,W,0,0.0,5,,,AP via NYT (unofficial)
-state_house,AK,30,0,AK-H-30,Doug Massie,R,R,3195,50.02,1,,,AP via NYT (unofficial)
-state_house,AK,30,0,AK-H-30,Kevin McCabe,R,R,3192,49.98,2,,,AP via NYT (unofficial)
-state_house,AK,30,0,AK-H-30,Sandra Loomis,D,D,0,0.0,3,,,AP via NYT (unofficial)
-state_house,AK,30,0,AK-H-30,Total Write-ins,OTH,W,0,0.0,4,,,AP via NYT (unofficial)
+state_house,AK,29,0,AK-H-29,Gerald Nelson,R,R,3135,50.02,1,1,,AP via NYT (unofficial)
+state_house,AK,29,0,AK-H-29,Steve Menard,R,R,3132,49.98,2,0,,AP via NYT (unofficial)
+state_house,AK,29,0,AK-H-29,Kimberly Slone,D,D,0,0.0,3,0,,AP via NYT (unofficial)
+state_house,AK,29,0,AK-H-29,Jessica Kusner-Kalarchik,NP,I,0,0.0,4,0,,AP via NYT (unofficial)
+state_house,AK,29,0,AK-H-29,Total Write-ins,OTH,W,0,0.0,5,0,,AP via NYT (unofficial)
+state_house,AK,30,0,AK-H-30,Doug Massie,R,R,3196,50.02,1,1,,AP via NYT (unofficial)
+state_house,AK,30,0,AK-H-30,Kevin McCabe,R,R,3193,49.98,2,0,,AP via NYT (unofficial)
+state_house,AK,30,0,AK-H-30,Sandra Loomis,D,D,0,0.0,3,0,,AP via NYT (unofficial)
+state_house,AK,30,0,AK-H-30,Total Write-ins,OTH,W,0,0.0,4,0,,AP via NYT (unofficial)
 state_house,AK,31,0,AK-H-31,Maxine Dibert,D,D,3300,59.59,1,1,,AP via NYT (unofficial)
 state_house,AK,31,0,AK-H-31,Aimée Moore,R,R,1950,35.21,2,0,,AP via NYT (unofficial)
 state_house,AK,31,0,AK-H-31,Jonathan Powell-Mark,LIB,L,279,5.04,3,0,,AP via NYT (unofficial)
@@ -5008,263 +5019,378 @@ state_house,KY,100,0,KY-H-100,Write-in,Nonpartisan,W,0,0,2,0,0,civicAPI
 state_house,LA,92,1,LA-H-92-SP,Gregory Carroll,D,D,6620,57.59,1,1,,AP via NYT (unofficial)
 state_house,LA,92,1,LA-H-92-SP,Michael Sigur,R,R,3050,26.53,2,0,,AP via NYT (unofficial)
 state_house,LA,92,1,LA-H-92-SP,Alex Perdomo,R,R,1826,15.88,3,0,,AP via NYT (unofficial)
-state_house,MA,1stbarnstable,0,MA-H-1stbarnstable,Christopher Lambton,D,D,15295,68.87,1,1,,AP via NYT (unofficial)
-state_house,MA,1stbarnstable,0,MA-H-1stbarnstable,Joe Glynn,OTH,O,6876,30.96,2,0,,AP via NYT (unofficial)
-state_house,MA,1stbarnstable,0,MA-H-1stbarnstable,Total Write-ins,OTH,W,38,0.17,3,0,,AP via NYT (unofficial)
-state_house,MA,1stberkshire,0,MA-H-1stberkshire,John Barrett,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_house,MA,1stbristol,0,MA-H-1stbristol,Michael Chaisson,R,R,0,0,1,1,,AP via NYT (unofficial)
-state_house,MA,1stessex,0,MA-H-1stessex,Dawne Shand,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_house,MA,1stfranklin,0,MA-H-1stfranklin,Lora Wondolowski,D,D,15476,75.37,1,1,,AP via NYT (unofficial)
-state_house,MA,1stfranklin,0,MA-H-1stfranklin,Amy Lavallee,UNR,O,5008,24.39,2,0,,AP via NYT (unofficial)
-state_house,MA,1stfranklin,0,MA-H-1stfranklin,Total Write-ins,OTH,W,50,0.24,3,0,,AP via NYT (unofficial)
-state_house,MA,1sthampden,0,MA-H-1sthampden,Todd Smola,R,R,0,0,1,1,,AP via NYT (unofficial)
-state_house,MA,1sthampshire,0,MA-H-1sthampshire,Lindsay Sabadosa,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_house,MA,1stmiddlesex,0,MA-H-1stmiddlesex,Margaret Scarsdale,D,D,12738,59.85,1,1,,AP via NYT (unofficial)
-state_house,MA,1stmiddlesex,0,MA-H-1stmiddlesex,Christopher Lyons,R,R,8532,40.09,2,0,,AP via NYT (unofficial)
-state_house,MA,1stmiddlesex,0,MA-H-1stmiddlesex,Total Write-ins,OTH,W,14,0.07,3,0,,AP via NYT (unofficial)
-state_house,MA,1stnorfolk,0,MA-H-1stnorfolk,Bruce Ayers,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_house,MA,1stplymouth,0,MA-H-1stplymouth,Michelle Badger,D,D,14560,59.62,1,1,,AP via NYT (unofficial)
-state_house,MA,1stplymouth,0,MA-H-1stplymouth,David Golden,R,R,9850,40.33,2,0,,AP via NYT (unofficial)
-state_house,MA,1stplymouth,0,MA-H-1stplymouth,Total Write-ins,OTH,W,11,0.05,3,0,,AP via NYT (unofficial)
-state_house,MA,1stsuffolk,0,MA-H-1stsuffolk,Adrian Madaro,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_house,MA,1stworcester,0,MA-H-1stworcester,Krista Ferrante,D,D,12363,53.24,1,1,,AP via NYT (unofficial)
-state_house,MA,1stworcester,0,MA-H-1stworcester,Stephanie Mulroy,R,R,10842,46.69,2,0,,AP via NYT (unofficial)
-state_house,MA,1stworcester,0,MA-H-1stworcester,Total Write-ins,OTH,W,17,0.07,3,0,,AP via NYT (unofficial)
-state_house,MA,2ndbarnstable,0,MA-H-2ndbarnstable,Kip Diggs,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_house,MA,2ndberkshire,0,MA-H-2ndberkshire,Tricia Farley-Bouvier,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_house,MA,2ndbristol,0,MA-H-2ndbristol,James Hawkins,D,D,10284,74.5,1,1,,AP via NYT (unofficial)
-state_house,MA,2ndbristol,0,MA-H-2ndbristol,Andrew Nelson,OTH,O,3465,25.1,2,0,,AP via NYT (unofficial)
-state_house,MA,2ndbristol,0,MA-H-2ndbristol,Total Write-ins,OTH,W,55,0.4,3,0,,AP via NYT (unofficial)
-state_house,MA,2ndessex,0,MA-H-2ndessex,Kristin Kassner,D,D,14700,59.33,1,1,,AP via NYT (unofficial)
-state_house,MA,2ndessex,0,MA-H-2ndessex,Daniel Kelly,R,R,10067,40.63,2,0,,AP via NYT (unofficial)
-state_house,MA,2ndessex,0,MA-H-2ndessex,Total Write-ins,OTH,W,8,0.03,3,0,,AP via NYT (unofficial)
-state_house,MA,2ndfranklin,0,MA-H-2ndfranklin,Susannah Whipps,IND,I,0,0,1,1,,AP via NYT (unofficial)
-state_house,MA,2ndhampden,0,MA-H-2ndhampden,Brian Ashe,D,D,12309,64.22,1,1,,AP via NYT (unofficial)
-state_house,MA,2ndhampden,0,MA-H-2ndhampden,Peter Warren,R,R,6830,35.64,2,0,,AP via NYT (unofficial)
-state_house,MA,2ndhampden,0,MA-H-2ndhampden,Total Write-ins,OTH,W,27,0.14,3,0,,AP via NYT (unofficial)
-state_house,MA,2ndhampshire,0,MA-H-2ndhampshire,Homar Gomez,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_house,MA,2ndmiddlesex,0,MA-H-2ndmiddlesex,James Arciero,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_house,MA,2ndnorfolk,0,MA-H-2ndnorfolk,Tackey Chan,D,D,10861,72.68,1,1,,AP via NYT (unofficial)
-state_house,MA,2ndnorfolk,0,MA-H-2ndnorfolk,Sharon Cintolo,R,R,4045,27.07,2,0,,AP via NYT (unofficial)
-state_house,MA,2ndnorfolk,0,MA-H-2ndnorfolk,Total Write-ins,OTH,W,37,0.25,3,0,,AP via NYT (unofficial)
-state_house,MA,2ndplymouth,0,MA-H-2ndplymouth,Sarah Hewins,D,D,9315,50.13,1,,,AP via NYT (unofficial)
-state_house,MA,2ndplymouth,0,MA-H-2ndplymouth,John Gaskey,R,R,9264,49.85,2,,,AP via NYT (unofficial)
-state_house,MA,2ndplymouth,0,MA-H-2ndplymouth,Total Write-ins,OTH,W,3,0.02,3,,,AP via NYT (unofficial)
-state_house,MA,2ndsuffolk,0,MA-H-2ndsuffolk,Daniel Ryan,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_house,MA,2ndworcester,0,MA-H-2ndworcester,Michael Nicholson,D,D,8611,56.1,1,1,,AP via NYT (unofficial)
-state_house,MA,2ndworcester,0,MA-H-2ndworcester,John Reilly,UNR,O,6623,43.15,2,0,,AP via NYT (unofficial)
-state_house,MA,2ndworcester,0,MA-H-2ndworcester,Total Write-ins,OTH,W,116,0.76,3,0,,AP via NYT (unofficial)
-state_house,MA,3rdbarnstable,0,MA-H-3rdbarnstable,Jack Richardson,D,D,12540,51.79,1,1,,AP via NYT (unofficial)
-state_house,MA,3rdbarnstable,0,MA-H-3rdbarnstable,David Vieira,R,R,11667,48.18,2,0,,AP via NYT (unofficial)
-state_house,MA,3rdbarnstable,0,MA-H-3rdbarnstable,Total Write-ins,OTH,W,6,0.02,3,0,,AP via NYT (unofficial)
-state_house,MA,3rdberkshire,0,MA-H-3rdberkshire,Leigh Davis,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_house,MA,3rdbristol,0,MA-H-3rdbristol,Lisa Field,D,D,9428,58.67,1,1,,AP via NYT (unofficial)
-state_house,MA,3rdbristol,0,MA-H-3rdbristol,Lawrence Quintal,R,R,6632,41.27,2,0,,AP via NYT (unofficial)
-state_house,MA,3rdbristol,0,MA-H-3rdbristol,Total Write-ins,OTH,W,10,0.06,3,0,,AP via NYT (unofficial)
-state_house,MA,3rdessex,0,MA-H-3rdessex,Andres Vargas,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_house,MA,3rdhampden,0,MA-H-3rdhampden,Nicholas Boldyga,R,R,10431,53.87,1,1,,AP via NYT (unofficial)
-state_house,MA,3rdhampden,0,MA-H-3rdhampden,Thomas Hendrickson,D,D,7100,36.66,2,0,,AP via NYT (unofficial)
-state_house,MA,3rdhampden,0,MA-H-3rdhampden,Jason Perron,IND,I,1827,9.43,3,0,,AP via NYT (unofficial)
-state_house,MA,3rdhampden,0,MA-H-3rdhampden,Total Write-ins,OTH,W,7,0.04,4,0,,AP via NYT (unofficial)
-state_house,MA,3rdhampshire,0,MA-H-3rdhampshire,Mindy Domb,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_house,MA,3rdmiddlesex,0,MA-H-3rdmiddlesex,Kate Hogan,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_house,MA,3rdnorfolk,0,MA-H-3rdnorfolk,Ronald Mariano,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_house,MA,3rdplymouth,0,MA-H-3rdplymouth,Joan Meschino,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_house,MA,3rdsuffolk,0,MA-H-3rdsuffolk,Aaron Michlewitz,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_house,MA,3rdworcester,0,MA-H-3rdworcester,Michael Kushmerek,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_house,MA,4thbarnstable,0,MA-H-4thbarnstable,Hadley Luddy,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_house,MA,4thbristol,0,MA-H-4thbristol,Steven Howitt,R,R,0,0,1,1,,AP via NYT (unofficial)
-state_house,MA,4thessex,0,MA-H-4thessex,Estela Reyes,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_house,MA,4thhampden,0,MA-H-4thhampden,Kelly Pease,R,R,10255,60.28,1,1,,AP via NYT (unofficial)
-state_house,MA,4thhampden,0,MA-H-4thhampden,Colby Hoffman,D,D,6742,39.63,2,0,,AP via NYT (unofficial)
-state_house,MA,4thhampden,0,MA-H-4thhampden,Total Write-ins,OTH,W,15,0.09,3,0,,AP via NYT (unofficial)
-state_house,MA,4thmiddlesex,0,MA-H-4thmiddlesex,Danielle Gregoire,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_house,MA,4thnorfolk,0,MA-H-4thnorfolk,James Murphy,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_house,MA,4thplymouth,0,MA-H-4thplymouth,Patrick Kearney,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_house,MA,4thsuffolk,0,MA-H-4thsuffolk,David Biele,D,D,10973,78.56,1,1,,AP via NYT (unofficial)
-state_house,MA,4thsuffolk,0,MA-H-4thsuffolk,Charles Delaney,IND,I,2931,20.98,2,0,,AP via NYT (unofficial)
-state_house,MA,4thsuffolk,0,MA-H-4thsuffolk,Total Write-ins,OTH,W,64,0.46,3,0,,AP via NYT (unofficial)
-state_house,MA,4thworcester,0,MA-H-4thworcester,Natalie Higgins,D,D,9633,63.11,1,1,,AP via NYT (unofficial)
-state_house,MA,4thworcester,0,MA-H-4thworcester,Josh Bowdridge,R,R,5624,36.84,2,0,,AP via NYT (unofficial)
-state_house,MA,4thworcester,0,MA-H-4thworcester,Total Write-ins,OTH,W,7,0.05,3,0,,AP via NYT (unofficial)
-state_house,MA,5thbarnstable,0,MA-H-5thbarnstable,Steven Xiarhos,R,R,0,0,1,1,,AP via NYT (unofficial)
-state_house,MA,5thbristol,0,MA-H-5thbristol,Justin Thurber,R,R,10130,54.51,1,1,,AP via NYT (unofficial)
-state_house,MA,5thbristol,0,MA-H-5thbristol,Jamison Souza,D,D,8430,45.36,2,0,,AP via NYT (unofficial)
-state_house,MA,5thbristol,0,MA-H-5thbristol,Total Write-ins,OTH,W,25,0.13,3,0,,AP via NYT (unofficial)
-state_house,MA,5thessex,0,MA-H-5thessex,Andrew Tarr,D,D,14718,64.4,1,1,,AP via NYT (unofficial)
-state_house,MA,5thessex,0,MA-H-5thessex,Christina Delisio,R,R,7188,31.45,2,0,,AP via NYT (unofficial)
-state_house,MA,5thessex,0,MA-H-5thessex,Gil Frieden,OTH,O,935,4.09,3,0,,AP via NYT (unofficial)
-state_house,MA,5thessex,0,MA-H-5thessex,Total Write-ins,OTH,W,13,0.06,4,0,,AP via NYT (unofficial)
-state_house,MA,5thhampden,0,MA-H-5thhampden,Patricia Duffy,D,D,8448,78.64,1,1,,AP via NYT (unofficial)
-state_house,MA,5thhampden,0,MA-H-5thhampden,Jose Candelario Gonzalez,IND,I,2269,21.12,2,0,,AP via NYT (unofficial)
-state_house,MA,5thhampden,0,MA-H-5thhampden,Total Write-ins,OTH,W,26,0.24,3,0,,AP via NYT (unofficial)
-state_house,MA,5thmiddlesex,0,MA-H-5thmiddlesex,David Linsky,D,D,15020,77.72,1,1,,AP via NYT (unofficial)
-state_house,MA,5thmiddlesex,0,MA-H-5thmiddlesex,Luisa Cestari,R,R,4244,21.96,2,0,,AP via NYT (unofficial)
-state_house,MA,5thmiddlesex,0,MA-H-5thmiddlesex,Total Write-ins,OTH,W,63,0.33,3,0,,AP via NYT (unofficial)
-state_house,MA,5thnorfolk,0,MA-H-5thnorfolk,Mark Cusack,D,D,10754,69.19,1,1,,AP via NYT (unofficial)
-state_house,MA,5thnorfolk,0,MA-H-5thnorfolk,Stephen Foley,UNR,O,4714,30.33,2,0,,AP via NYT (unofficial)
-state_house,MA,5thnorfolk,0,MA-H-5thnorfolk,Total Write-ins,OTH,W,75,0.48,3,0,,AP via NYT (unofficial)
-state_house,MA,5thplymouth,0,MA-H-5thplymouth,David DeCoste,R,R,11045,55.03,1,1,,AP via NYT (unofficial)
-state_house,MA,5thplymouth,0,MA-H-5thplymouth,Lori Childs,D,D,9017,44.93,2,0,,AP via NYT (unofficial)
-state_house,MA,5thplymouth,0,MA-H-5thplymouth,Total Write-ins,OTH,W,9,0.04,3,0,,AP via NYT (unofficial)
-state_house,MA,5thsuffolk,0,MA-H-5thsuffolk,Christopher Worrell,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_house,MA,5thworcester,0,MA-H-5thworcester,Donald Berthiaume,R,R,0,0,1,1,,AP via NYT (unofficial)
-state_house,MA,6thbristol,0,MA-H-6thbristol,Carole Fiola,D,D,7147,60.28,1,1,,AP via NYT (unofficial)
-state_house,MA,6thbristol,0,MA-H-6thbristol,Robert Anctil,R,R,4689,39.55,2,0,,AP via NYT (unofficial)
-state_house,MA,6thbristol,0,MA-H-6thbristol,Total Write-ins,OTH,W,21,0.18,3,0,,AP via NYT (unofficial)
-state_house,MA,6thessex,0,MA-H-6thessex,Hannah Bowen,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_house,MA,6thhampden,0,MA-H-6thhampden,Michael Finn,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_house,MA,6thmiddlesex,0,MA-H-6thmiddlesex,Priscila Sousa,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_house,MA,6thnorfolk,0,MA-H-6thnorfolk,Lisa Lopez,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_house,MA,6thplymouth,0,MA-H-6thplymouth,Kenneth Sweezey,R,R,12241,54.23,1,1,,AP via NYT (unofficial)
-state_house,MA,6thplymouth,0,MA-H-6thplymouth,Jessica Rushing,D,D,10319,45.72,2,0,,AP via NYT (unofficial)
-state_house,MA,6thplymouth,0,MA-H-6thplymouth,Total Write-ins,OTH,W,12,0.05,3,0,,AP via NYT (unofficial)
-state_house,MA,6thsuffolk,0,MA-H-6thsuffolk,Russell Holmes,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_house,MA,6thworcester,0,MA-H-6thworcester,John Marsi,R,R,8574,58.12,1,1,,AP via NYT (unofficial)
-state_house,MA,6thworcester,0,MA-H-6thworcester,Jeanne Costello,D,D,6156,41.73,2,0,,AP via NYT (unofficial)
-state_house,MA,6thworcester,0,MA-H-6thworcester,Total Write-ins,OTH,W,21,0.14,3,0,,AP via NYT (unofficial)
-state_house,MA,7thbristol,0,MA-H-7thbristol,Alan Silvia,D,D,4887,63.52,1,1,,AP via NYT (unofficial)
-state_house,MA,7thbristol,0,MA-H-7thbristol,Talos Farris,R,R,2794,36.31,2,0,,AP via NYT (unofficial)
-state_house,MA,7thbristol,0,MA-H-7thbristol,Total Write-ins,OTH,W,13,0.17,3,0,,AP via NYT (unofficial)
-state_house,MA,7thessex,0,MA-H-7thessex,Manny Cruz,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_house,MA,7thhampden,0,MA-H-7thhampden,Aaron Saunders,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_house,MA,7thmiddlesex,0,MA-H-7thmiddlesex,Jack Lewis,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_house,MA,7thnorfolk,0,MA-H-7thnorfolk,Richard Wells,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_house,MA,7thplymouth,0,MA-H-7thplymouth,Alyson Sullivan-Almeida,R,R,10763,58.56,1,1,,AP via NYT (unofficial)
-state_house,MA,7thplymouth,0,MA-H-7thplymouth,Rosemary Aahanna-Hill,D,D,7608,41.4,2,0,,AP via NYT (unofficial)
-state_house,MA,7thplymouth,0,MA-H-7thplymouth,Total Write-ins,OTH,W,8,0.04,3,0,,AP via NYT (unofficial)
-state_house,MA,7thsuffolk,0,MA-H-7thsuffolk,Chynah Tyler,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_house,MA,7thworcester,0,MA-H-7thworcester,Paul Frost,R,R,9719,49.68,1,1,,AP via NYT (unofficial)
-state_house,MA,7thworcester,0,MA-H-7thworcester,Nicholas Lazzaro,D,D,8567,43.79,2,0,,AP via NYT (unofficial)
-state_house,MA,7thworcester,0,MA-H-7thworcester,Terry Dotson,IND,I,1270,6.49,3,0,,AP via NYT (unofficial)
-state_house,MA,7thworcester,0,MA-H-7thworcester,Total Write-ins,OTH,W,7,0.04,4,0,,AP via NYT (unofficial)
-state_house,MA,8thbristol,0,MA-H-8thbristol,Jesse St. Gelais,R,R,9077,50.97,1,1,,AP via NYT (unofficial)
-state_house,MA,8thbristol,0,MA-H-8thbristol,Steven Ouellette,D,D,8719,48.96,2,0,,AP via NYT (unofficial)
-state_house,MA,8thbristol,0,MA-H-8thbristol,Total Write-ins,OTH,W,13,0.07,3,0,,AP via NYT (unofficial)
-state_house,MA,8thessex,0,MA-H-8thessex,Jennifer Armini,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_house,MA,8thhampden,0,MA-H-8thhampden,Shirley Arriaga,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_house,MA,8thmiddlesex,0,MA-H-8thmiddlesex,James Arena-DeRosa,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_house,MA,8thnorfolk,0,MA-H-8thnorfolk,Ted Philips,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_house,MA,8thplymouth,0,MA-H-8thplymouth,Dennis Gallagher,D,D,9506,55.0,1,1,,AP via NYT (unofficial)
-state_house,MA,8thplymouth,0,MA-H-8thplymouth,John Norris,R,R,7775,44.98,2,0,,AP via NYT (unofficial)
-state_house,MA,8thplymouth,0,MA-H-8thplymouth,Total Write-ins,OTH,W,4,0.02,3,0,,AP via NYT (unofficial)
-state_house,MA,8thsuffolk,0,MA-H-8thsuffolk,Jay Livingstone,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_house,MA,8thworcester,0,MA-H-8thworcester,Michael Soter,R,R,0,0,1,1,,AP via NYT (unofficial)
-state_house,MA,9thbristol,0,MA-H-9thbristol,Edward Pacheco,D,D,9790,56.24,1,1,,AP via NYT (unofficial)
-state_house,MA,9thbristol,0,MA-H-9thbristol,Chester Tam,R,R,7578,43.54,2,0,,AP via NYT (unofficial)
-state_house,MA,9thbristol,0,MA-H-9thbristol,Total Write-ins,OTH,W,38,0.22,3,0,,AP via NYT (unofficial)
-state_house,MA,9thessex,0,MA-H-9thessex,Donald Wong,R,R,10251,54.82,1,1,,AP via NYT (unofficial)
-state_house,MA,9thessex,0,MA-H-9thessex,Peter Meaney,D,D,8417,45.01,2,0,,AP via NYT (unofficial)
-state_house,MA,9thessex,0,MA-H-9thessex,Total Write-ins,OTH,W,32,0.17,3,0,,AP via NYT (unofficial)
-state_house,MA,9thhampden,0,MA-H-9thhampden,Orlando Ramos,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_house,MA,9thmiddlesex,0,MA-H-9thmiddlesex,Thomas Stanley,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_house,MA,9thnorfolk,0,MA-H-9thnorfolk,Marcus Vaughn,R,R,11383,52.18,1,1,,AP via NYT (unofficial)
-state_house,MA,9thnorfolk,0,MA-H-9thnorfolk,Thomas Melville,D,D,10411,47.72,2,0,,AP via NYT (unofficial)
-state_house,MA,9thnorfolk,0,MA-H-9thnorfolk,Total Write-ins,OTH,W,22,0.1,3,0,,AP via NYT (unofficial)
-state_house,MA,9thplymouth,0,MA-H-9thplymouth,Bridget Plouffe,D,D,11305,65.7,1,1,,AP via NYT (unofficial)
-state_house,MA,9thplymouth,0,MA-H-9thplymouth,Lawrence Novak,R,R,5898,34.28,2,0,,AP via NYT (unofficial)
-state_house,MA,9thplymouth,0,MA-H-9thplymouth,Total Write-ins,OTH,W,3,0.02,3,0,,AP via NYT (unofficial)
-state_house,MA,9thsuffolk,0,MA-H-9thsuffolk,John Moran,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_house,MA,9thworcester,0,MA-H-9thworcester,David Muradian,R,R,0,0,1,1,,AP via NYT (unofficial)
-state_house,MA,10thbristol,0,MA-H-10thbristol,Mark Sylvia,D,D,12730,59.65,1,1,,AP via NYT (unofficial)
-state_house,MA,10thbristol,0,MA-H-10thbristol,Brendalee Smith,R,R,8605,40.32,2,0,,AP via NYT (unofficial)
-state_house,MA,10thbristol,0,MA-H-10thbristol,Total Write-ins,OTH,W,6,0.03,3,0,,AP via NYT (unofficial)
-state_house,MA,10thessex,0,MA-H-10thessex,Daniel Cahill,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_house,MA,10thhampden,0,MA-H-10thhampden,Carlos Gonzalez,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_house,MA,10thmiddlesex,0,MA-H-10thmiddlesex,John Lawn,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_house,MA,10thnorfolk,0,MA-H-10thnorfolk,Jeffrey Roy,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_house,MA,10thplymouth,0,MA-H-10thplymouth,Michelle DuBois,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_house,MA,10thsuffolk,0,MA-H-10thsuffolk,William MacGregor,D,D,16735,89.98,1,1,,AP via NYT (unofficial)
-state_house,MA,10thsuffolk,0,MA-H-10thsuffolk,Devin Kreinbring,OTH,O,1677,9.02,2,0,,AP via NYT (unofficial)
-state_house,MA,10thsuffolk,0,MA-H-10thsuffolk,Total Write-ins,OTH,W,186,1.0,3,0,,AP via NYT (unofficial)
-state_house,MA,10thworcester,0,MA-H-10thworcester,Brian Murray,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_house,MA,11thbristol,0,MA-H-11thbristol,Christopher Hendricks,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_house,MA,11thessex,0,MA-H-11thessex,Sean Reid,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_house,MA,11thhampden,0,MA-H-11thhampden,Bud Williams,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_house,MA,11thmiddlesex,0,MA-H-11thmiddlesex,Amy Sangiolo,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_house,MA,11thnorfolk,0,MA-H-11thnorfolk,Paul McMurtry,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_house,MA,11thplymouth,0,MA-H-11thplymouth,Rita Mendes,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_house,MA,11thsuffolk,0,MA-H-11thsuffolk,Judith Garcia,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_house,MA,11thworcester,0,MA-H-11thworcester,Hannah Kane,R,R,0,0,1,1,,AP via NYT (unofficial)
-state_house,MA,12thbristol,0,MA-H-12thbristol,Norman Orrall,R,R,0,0,1,1,,AP via NYT (unofficial)
-state_house,MA,12thessex,0,MA-H-12thessex,Thomas Walsh,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_house,MA,12thhampden,0,MA-H-12thhampden,Angelo Puppolo,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_house,MA,12thmiddlesex,0,MA-H-12thmiddlesex,Greg Schwartz,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_house,MA,12thnorfolk,0,MA-H-12thnorfolk,John Rogers,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_house,MA,12thplymouth,0,MA-H-12thplymouth,Kathleen LaNatra,D,D,12327,56.89,1,1,,AP via NYT (unofficial)
-state_house,MA,12thplymouth,0,MA-H-12thplymouth,Eric Meschino,R,R,9321,43.02,2,0,,AP via NYT (unofficial)
-state_house,MA,12thplymouth,0,MA-H-12thplymouth,Total Write-ins,OTH,W,19,0.09,3,0,,AP via NYT (unofficial)
-state_house,MA,12thsuffolk,0,MA-H-12thsuffolk,Brandy Fluker Reid,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_house,MA,12thworcester,0,MA-H-12thworcester,Meghan Kilcoyne,D,D,12617,62.8,1,1,,AP via NYT (unofficial)
-state_house,MA,12thworcester,0,MA-H-12thworcester,Lisa Mair,R,R,7458,37.12,2,0,,AP via NYT (unofficial)
-state_house,MA,12thworcester,0,MA-H-12thworcester,Total Write-ins,OTH,W,17,0.08,3,0,,AP via NYT (unofficial)
-state_house,MA,13thbristol,0,MA-H-13thbristol,Antonio Cabral,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_house,MA,13thessex,0,MA-H-13thessex,Sally Kerans,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_house,MA,13thmiddlesex,0,MA-H-13thmiddlesex,Ravi Simon,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_house,MA,13thnorfolk,0,MA-H-13thnorfolk,Joshua Tarsky,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_house,MA,13thsuffolk,0,MA-H-13thsuffolk,Daniel Hunt,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_house,MA,13thworcester,0,MA-H-13thworcester,John Mahoney,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_house,MA,14thbristol,0,MA-H-14thbristol,Adam Scanlon,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_house,MA,14thessex,0,MA-H-14thessex,Adrianne Ramos,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_house,MA,14thmiddlesex,0,MA-H-14thmiddlesex,Simon Cataldo,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_house,MA,14thnorfolk,0,MA-H-14thnorfolk,Alice Peisch,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_house,MA,14thsuffolk,0,MA-H-14thsuffolk,Rob Consalvo,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_house,MA,14thworcester,0,MA-H-14thworcester,James O’Day,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_house,MA,15thessex,0,MA-H-15thessex,Ryan Hamilton,D,D,10910,61.93,1,1,,AP via NYT (unofficial)
-state_house,MA,15thessex,0,MA-H-15thessex,Ronald Heiseler,R,R,6683,37.93,2,0,,AP via NYT (unofficial)
-state_house,MA,15thessex,0,MA-H-15thessex,Total Write-ins,OTH,W,25,0.14,3,0,,AP via NYT (unofficial)
-state_house,MA,15thmiddlesex,0,MA-H-15thmiddlesex,Michelle Ciccolo,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_house,MA,15thnorfolk,0,MA-H-15thnorfolk,Tommy Vitolo,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_house,MA,15thsuffolk,0,MA-H-15thsuffolk,Samantha Montaño,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_house,MA,15thworcester,0,MA-H-15thworcester,Mary Keefe,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_house,MA,16thessex,0,MA-H-16thessex,Celina Reyes,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_house,MA,16thmiddlesex,0,MA-H-16thmiddlesex,Lorena Betts,D,D,8448,68.22,1,1,,AP via NYT (unofficial)
-state_house,MA,16thmiddlesex,0,MA-H-16thmiddlesex,Karla Miller,R,R,3911,31.58,2,0,,AP via NYT (unofficial)
-state_house,MA,16thmiddlesex,0,MA-H-16thmiddlesex,Total Write-ins,OTH,W,24,0.19,3,0,,AP via NYT (unofficial)
-state_house,MA,16thsuffolk,0,MA-H-16thsuffolk,Jessica Giannino,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_house,MA,16thworcester,0,MA-H-16thworcester,Daniel Donahue,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_house,MA,17thessex,0,MA-H-17thessex,Frank Moran,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_house,MA,17thmiddlesex,0,MA-H-17thmiddlesex,John Drinkwater,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_house,MA,17thsuffolk,0,MA-H-17thsuffolk,Kevin Honan,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_house,MA,17thworcester,0,MA-H-17thworcester,David LeBoeuf,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_house,MA,18thessex,0,MA-H-18thessex,Connor Murray,D,D,12339,62.17,1,1,,AP via NYT (unofficial)
-state_house,MA,18thessex,0,MA-H-18thessex,Christopher Shepley,R,R,7495,37.77,2,0,,AP via NYT (unofficial)
-state_house,MA,18thessex,0,MA-H-18thessex,Total Write-ins,OTH,W,12,0.06,3,0,,AP via NYT (unofficial)
-state_house,MA,18thmiddlesex,0,MA-H-18thmiddlesex,Tara Hong,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_house,MA,18thsuffolk,0,MA-H-18thsuffolk,Michael Moran,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_house,MA,18thworcester,0,MA-H-18thworcester,Joseph McKenna,R,R,11102,57.22,1,1,,AP via NYT (unofficial)
-state_house,MA,18thworcester,0,MA-H-18thworcester,Jenifer Heck,D,D,8290,42.73,2,0,,AP via NYT (unofficial)
-state_house,MA,18thworcester,0,MA-H-18thworcester,Total Write-ins,OTH,W,9,0.05,3,0,,AP via NYT (unofficial)
-state_house,MA,19thmiddlesex,0,MA-H-19thmiddlesex,David Robertson,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_house,MA,19thsuffolk,0,MA-H-19thsuffolk,Jeffrey Turco,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_house,MA,19thworcester,0,MA-H-19thworcester,Kate Donaghue,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_house,MA,20thmiddlesex,0,MA-H-20thmiddlesex,Joseph Markey,D,D,12121,55.65,1,1,,AP via NYT (unofficial)
-state_house,MA,20thmiddlesex,0,MA-H-20thmiddlesex,Trevor Currier,R,R,9650,44.3,2,0,,AP via NYT (unofficial)
-state_house,MA,20thmiddlesex,0,MA-H-20thmiddlesex,Total Write-ins,OTH,W,10,0.05,3,0,,AP via NYT (unofficial)
-state_house,MA,21stmiddlesex,0,MA-H-21stmiddlesex,Kenneth Gordon,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_house,MA,22ndmiddlesex,0,MA-H-22ndmiddlesex,Daniel Darris-O’Connor,D,D,9260,51.34,1,1,,AP via NYT (unofficial)
-state_house,MA,22ndmiddlesex,0,MA-H-22ndmiddlesex,Marc Lombardo,R,R,8737,48.44,2,0,,AP via NYT (unofficial)
-state_house,MA,22ndmiddlesex,0,MA-H-22ndmiddlesex,Total Write-ins,OTH,W,40,0.22,3,0,,AP via NYT (unofficial)
-state_house,MA,23rdmiddlesex,0,MA-H-23rdmiddlesex,Sean Garballey,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_house,MA,24thmiddlesex,0,MA-H-24thmiddlesex,David Rogers,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_house,MA,25thmiddlesex,0,MA-H-25thmiddlesex,Marjorie Decker,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_house,MA,26thmiddlesex,0,MA-H-26thmiddlesex,Mike Connolly,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_house,MA,27thmiddlesex,0,MA-H-27thmiddlesex,Ben Ewen-Campen,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_house,MA,28thmiddlesex,0,MA-H-28thmiddlesex,Joseph McGonagle,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_house,MA,29thmiddlesex,0,MA-H-29thmiddlesex,Steven Owens,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_house,MA,30thmiddlesex,0,MA-H-30thmiddlesex,Richard Haggerty,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_house,MA,31stmiddlesex,0,MA-H-31stmiddlesex,Michael Day,D,D,13180,68.36,1,1,,AP via NYT (unofficial)
-state_house,MA,31stmiddlesex,0,MA-H-31stmiddlesex,Stephen Ternullo,R,R,6092,31.6,2,0,,AP via NYT (unofficial)
-state_house,MA,31stmiddlesex,0,MA-H-31stmiddlesex,Total Write-ins,OTH,W,7,0.04,3,0,,AP via NYT (unofficial)
-state_house,MA,32ndmiddlesex,0,MA-H-32ndmiddlesex,Leila Migliorelli,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_house,MA,33rdmiddlesex,0,MA-H-33rdmiddlesex,Steven Ultrino,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_house,MA,34thmiddlesex,0,MA-H-34thmiddlesex,Will Mbah,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_house,MA,35thmiddlesex,0,MA-H-35thmiddlesex,Paul Donato,D,D,11627,82.22,1,1,,AP via NYT (unofficial)
-state_house,MA,35thmiddlesex,0,MA-H-35thmiddlesex,James Seibel,R,R,2447,17.3,2,0,,AP via NYT (unofficial)
-state_house,MA,35thmiddlesex,0,MA-H-35thmiddlesex,Total Write-ins,OTH,W,67,0.47,3,0,,AP via NYT (unofficial)
-state_house,MA,36thmiddlesex,0,MA-H-36thmiddlesex,Colleen Garry,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_house,MA,37thmiddlesex,0,MA-H-37thmiddlesex,Danillo Sena,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_house,MA,barnstabledukesnantucket,0,MA-H-barnstabledukesnantucket,Thomas Moakley,D,D,0,0,1,1,,AP via NYT (unofficial)
+state_house,MA,1stbarnstable,0,MA-H-1stbarnstable,Christopher Lambton,Democratic,D,15295,68.87,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,1stbarnstable,0,MA-H-1stbarnstable,Joe B. Glynn,Independent,I,6876,30.96,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,1stbarnstable,0,MA-H-1stbarnstable,Write-in,,W,38,0.17,3,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,1stberkshire,0,MA-H-1stberkshire,"John P. Barrett, III",Democratic,D,13875,98.19,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,1stberkshire,0,MA-H-1stberkshire,Andrew James Fitch,Democratic,D,158,1.12,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,1stberkshire,0,MA-H-1stberkshire,Write-in,,W,98,0.69,3,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,1stbristol,0,MA-H-1stbristol,Michael Chaisson,Republican,R,12258,98.73,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,1stbristol,0,MA-H-1stbristol,Write-in,,W,158,1.27,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,1stessex,0,MA-H-1stessex,Dawne Frances Shand,Democratic,D,16761,98.76,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,1stessex,0,MA-H-1stessex,Write-in,,W,211,1.24,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,1stfranklin,0,MA-H-1stfranklin,Lora L. Wondolowski,Democratic,D,15476,75.37,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,1stfranklin,0,MA-H-1stfranklin,Amy E. Lavallee,Independent,I,5008,24.39,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,1stfranklin,0,MA-H-1stfranklin,Write-in,,W,50,0.24,3,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,1sthampden,0,MA-H-1sthampden,Todd M. Smola,Republican,R,13917,97.1,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,1sthampden,0,MA-H-1sthampden,Write-in,,W,416,2.9,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,1sthampshire,0,MA-H-1sthampshire,Lindsay N. Sabadosa,Democratic,D,18823,99.66,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,1sthampshire,0,MA-H-1sthampshire,Write-in,,W,64,0.34,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,1stmiddlesex,0,MA-H-1stmiddlesex,Margaret R. Scarsdale,Democratic,D,12738,59.85,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,1stmiddlesex,0,MA-H-1stmiddlesex,Christopher M. Lyons,Republican,R,8532,40.09,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,1stmiddlesex,0,MA-H-1stmiddlesex,Write-in,,W,14,0.07,3,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,1stnorfolk,0,MA-H-1stnorfolk,Bruce J. Ayers,Democratic,D,11994,98.1,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,1stnorfolk,0,MA-H-1stnorfolk,Write-in,,W,232,1.9,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,1stplymouth,0,MA-H-1stplymouth,Michelle L. Badger,Democratic,D,14560,59.62,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,1stplymouth,0,MA-H-1stplymouth,"David Michael Golden, Jr",Republican,R,9850,40.33,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,1stplymouth,0,MA-H-1stplymouth,Write-in,,W,11,0.05,3,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,1stsuffolk,0,MA-H-1stsuffolk,Adrian C. Madaro,Democratic,D,8781,97.51,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,1stsuffolk,0,MA-H-1stsuffolk,Write-in,,W,224,2.49,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,1stworcester,0,MA-H-1stworcester,Krista Suzanne Ferrante,Democratic,D,12363,53.24,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,1stworcester,0,MA-H-1stworcester,Stephanie R. Mulroy,Republican,R,10842,46.69,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,1stworcester,0,MA-H-1stworcester,Write-in,,W,17,0.07,3,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,2ndbarnstable,0,MA-H-2ndbarnstable,Kip A. Diggs,Democratic,D,13767,97.19,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,2ndbarnstable,0,MA-H-2ndbarnstable,Write-in,,W,398,2.81,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,2ndberkshire,0,MA-H-2ndberkshire,Tricia Farley-Bouvier,Democratic,D,12197,97.95,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,2ndberkshire,0,MA-H-2ndberkshire,Write-in,,W,255,2.05,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,2ndbristol,0,MA-H-2ndbristol,James Kimball Hawkins,Democratic,D,10284,74.5,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,2ndbristol,0,MA-H-2ndbristol,Andrew Nelson,Workers Party,O,3465,25.1,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,2ndbristol,0,MA-H-2ndbristol,Write-in,,W,55,0.4,3,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,2ndessex,0,MA-H-2ndessex,Kristin Elena Kassner,Democratic,D,14700,59.33,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,2ndessex,0,MA-H-2ndessex,Daniel James Kelly,Republican,R,10067,40.63,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,2ndessex,0,MA-H-2ndessex,Write-in,,W,8,0.03,3,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,2ndfranklin,0,MA-H-2ndfranklin,Susannah M. Whipps,Independent,I,14391,98.67,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,2ndfranklin,0,MA-H-2ndfranklin,Write-in,,W,194,1.33,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,2ndhampden,0,MA-H-2ndhampden,Brian M. Ashe,Democratic,D,12309,64.22,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,2ndhampden,0,MA-H-2ndhampden,Peter Warren,Republican,R,6830,35.64,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,2ndhampden,0,MA-H-2ndhampden,Write-in,,W,27,0.14,3,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,2ndhampshire,0,MA-H-2ndhampshire,Homar Gomez,Democratic,D,16030,99.0,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,2ndhampshire,0,MA-H-2ndhampshire,Write-in,,W,162,1.0,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,2ndmiddlesex,0,MA-H-2ndmiddlesex,James Arciero,Democratic,D,16092,97.81,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,2ndmiddlesex,0,MA-H-2ndmiddlesex,Write-in,,W,360,2.19,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,2ndnorfolk,0,MA-H-2ndnorfolk,Tackey Chan,Democratic,D,10861,72.68,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,2ndnorfolk,0,MA-H-2ndnorfolk,Sharon Marie Cintolo,Republican,R,4045,27.07,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,2ndnorfolk,0,MA-H-2ndnorfolk,Write-in,,W,37,0.25,3,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,2ndplymouth,0,MA-H-2ndplymouth,Sarah G. Hewins,Democratic,D,9359,50.11,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,2ndplymouth,0,MA-H-2ndplymouth,John Robert Gaskey,Republican,R,9299,49.79,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,2ndplymouth,0,MA-H-2ndplymouth,Write-in,,W,19,0.1,3,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,2ndsuffolk,0,MA-H-2ndsuffolk,Daniel J. Ryan,Democratic,D,9767,97.9,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,2ndsuffolk,0,MA-H-2ndsuffolk,Write-in,,W,210,2.1,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,2ndworcester,0,MA-H-2ndworcester,Michael Joseph Nicholson,Democratic,D,8611,56.1,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,2ndworcester,0,MA-H-2ndworcester,"John D. Reilly, Jr",Independent,I,6623,43.15,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,2ndworcester,0,MA-H-2ndworcester,Write-in,,W,116,0.76,3,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,3rdbarnstable,0,MA-H-3rdbarnstable,Jack Peter Richardson,Democratic,D,12540,51.79,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,3rdbarnstable,0,MA-H-3rdbarnstable,David T. Vieira,Republican,R,11667,48.18,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,3rdbarnstable,0,MA-H-3rdbarnstable,Write-in,,W,6,0.02,3,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,3rdberkshire,0,MA-H-3rdberkshire,Leigh Susan Davis,Democratic,D,17055,99.11,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,3rdberkshire,0,MA-H-3rdberkshire,Write-in,,W,154,0.89,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,3rdbristol,0,MA-H-3rdbristol,Lisa M. Field,Democratic,D,9428,58.67,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,3rdbristol,0,MA-H-3rdbristol,Lawrence Joseph Quintal,Republican,R,6632,41.27,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,3rdbristol,0,MA-H-3rdbristol,Write-in,,W,10,0.06,3,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,3rdessex,0,MA-H-3rdessex,Andres Xavier Vargas,Democratic,D,10915,98.97,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,3rdessex,0,MA-H-3rdessex,Write-in,,W,114,1.03,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,3rdhampden,0,MA-H-3rdhampden,Nicholas A. Boldyga,Republican,R,10431,53.87,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,3rdhampden,0,MA-H-3rdhampden,Thomas D. Hendrickson,Democratic,D,7100,36.66,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,3rdhampden,0,MA-H-3rdhampden,Jason M. Perron,Independent,I,1827,9.43,3,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,3rdhampden,0,MA-H-3rdhampden,Write-in,,W,7,0.04,4,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,3rdhampshire,0,MA-H-3rdhampshire,Mindy Domb,Democratic,D,8815,99.26,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,3rdhampshire,0,MA-H-3rdhampshire,Write-in,,W,66,0.74,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,3rdmiddlesex,0,MA-H-3rdmiddlesex,Kate Hogan,Democratic,D,17324,99.44,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,3rdmiddlesex,0,MA-H-3rdmiddlesex,Write-in,,W,98,0.56,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,3rdnorfolk,0,MA-H-3rdnorfolk,Ronald Mariano,Democratic,D,10983,98.46,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,3rdnorfolk,0,MA-H-3rdnorfolk,Write-in,,W,172,1.54,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,3rdplymouth,0,MA-H-3rdplymouth,Joan Meschino,Democratic,D,16116,98.5,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,3rdplymouth,0,MA-H-3rdplymouth,Write-in,,W,245,1.5,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,3rdsuffolk,0,MA-H-3rdsuffolk,Aaron M. Michlewitz,Democratic,D,10238,98.07,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,3rdsuffolk,0,MA-H-3rdsuffolk,Write-in,,W,202,1.93,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,3rdworcester,0,MA-H-3rdworcester,Michael P. Kushmerek,Democratic,D,9755,98.13,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,3rdworcester,0,MA-H-3rdworcester,Write-in,,W,186,1.87,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,4thbarnstable,0,MA-H-4thbarnstable,Hadley Luddy,Democratic,D,19346,98.77,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,4thbarnstable,0,MA-H-4thbarnstable,Write-in,,W,241,1.23,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,4thbristol,0,MA-H-4thbristol,Steven S. Howitt,Republican,R,13767,98.79,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,4thbristol,0,MA-H-4thbristol,Write-in,,W,169,1.21,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,4thessex,0,MA-H-4thessex,Estela A. Reyes,Democratic,D,6041,94.76,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,4thessex,0,MA-H-4thessex,Write-in,,W,334,5.24,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,4thhampden,0,MA-H-4thhampden,Kelly W. Pease,Republican,R,10255,60.28,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,4thhampden,0,MA-H-4thhampden,Colby Walshe Hoffman,Democratic,D,6742,39.63,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,4thhampden,0,MA-H-4thhampden,Write-in,,W,15,0.09,3,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,4thmiddlesex,0,MA-H-4thmiddlesex,Danielle W. Gregoire,Democratic,D,11207,98.76,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,4thmiddlesex,0,MA-H-4thmiddlesex,Write-in,,W,141,1.24,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,4thnorfolk,0,MA-H-4thnorfolk,James Michael Murphy,Democratic,D,13225,99.89,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,4thnorfolk,0,MA-H-4thnorfolk,Write-in,,W,15,0.11,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,4thplymouth,0,MA-H-4thplymouth,Patrick Joseph Kearney,Democratic,D,17904,98.32,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,4thplymouth,0,MA-H-4thplymouth,Write-in,,W,306,1.68,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,4thsuffolk,0,MA-H-4thsuffolk,David Biele,Democratic,D,10973,78.56,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,4thsuffolk,0,MA-H-4thsuffolk,Charles J. Delaney,Independent,I,2931,20.98,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,4thsuffolk,0,MA-H-4thsuffolk,Write-in,,W,64,0.46,3,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,4thworcester,0,MA-H-4thworcester,Natalie Higgins,Democratic,D,9633,63.11,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,4thworcester,0,MA-H-4thworcester,Josh William Bowdridge,Republican,R,5624,36.84,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,4thworcester,0,MA-H-4thworcester,Write-in,,W,7,0.05,3,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,5thbarnstable,0,MA-H-5thbarnstable,Steven G. Xiarhos,Republican,R,15879,97.71,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,5thbarnstable,0,MA-H-5thbarnstable,Write-in,,W,372,2.29,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,5thbristol,0,MA-H-5thbristol,Justin Thurber,Republican,R,10130,54.51,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,5thbristol,0,MA-H-5thbristol,Jamison D. Souza,Democratic,D,8430,45.36,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,5thbristol,0,MA-H-5thbristol,Write-in,,W,25,0.13,3,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,5thessex,0,MA-H-5thessex,Andrew Francis Robert Tarr,Democratic,D,14718,64.4,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,5thessex,0,MA-H-5thessex,Christina Delisio,Republican,R,7188,31.45,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,5thessex,0,MA-H-5thessex,Gil Frieden,Independent,I,935,4.09,3,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,5thessex,0,MA-H-5thessex,Write-in,,W,13,0.06,4,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,5thhampden,0,MA-H-5thhampden,Patricia A. Duffy,Democratic,D,8448,78.64,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,5thhampden,0,MA-H-5thhampden,Jose Ramon Candelario Gonzalez,Independent,I,2269,21.12,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,5thhampden,0,MA-H-5thhampden,Write-in,,W,26,0.24,3,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,5thmiddlesex,0,MA-H-5thmiddlesex,David Paul Linsky,Democratic,D,15020,77.72,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,5thmiddlesex,0,MA-H-5thmiddlesex,Luisa A. Cestari,Republican,R,4244,21.96,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,5thmiddlesex,0,MA-H-5thmiddlesex,Write-in,,W,63,0.33,3,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,5thnorfolk,0,MA-H-5thnorfolk,Mark J. Cusack,Democratic,D,10754,69.19,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,5thnorfolk,0,MA-H-5thnorfolk,Stephen M. Foley,Independent,I,4714,30.33,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,5thnorfolk,0,MA-H-5thnorfolk,Write-in,,W,75,0.48,3,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,5thplymouth,0,MA-H-5thplymouth,David F. DeCoste,Republican,R,11045,55.03,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,5thplymouth,0,MA-H-5thplymouth,Lori Childs,Democratic,D,9017,44.93,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,5thplymouth,0,MA-H-5thplymouth,Write-in,,W,9,0.04,3,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,5thsuffolk,0,MA-H-5thsuffolk,Christopher J. Worrell,Democratic,D,8156,98.49,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,5thsuffolk,0,MA-H-5thsuffolk,Write-in,,W,125,1.51,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,5thworcester,0,MA-H-5thworcester,"Donald Roger Berthiaume, Jr",Republican,R,15105,98.69,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,5thworcester,0,MA-H-5thworcester,Write-in,,W,201,1.31,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,6thbristol,0,MA-H-6thbristol,Carole A. Fiola,Democratic,D,7147,60.28,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,6thbristol,0,MA-H-6thbristol,Robert G. Anctil,Republican,R,4689,39.55,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,6thbristol,0,MA-H-6thbristol,Write-in,,W,21,0.18,3,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,6thessex,0,MA-H-6thessex,Hannah Louise Bowen,Democratic,D,15201,99.79,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,6thessex,0,MA-H-6thessex,Write-in,,W,32,0.21,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,6thhampden,0,MA-H-6thhampden,Michael James Finn,Democratic,D,10210,98.43,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,6thhampden,0,MA-H-6thhampden,Write-in,,W,163,1.57,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,6thmiddlesex,0,MA-H-6thmiddlesex,Priscila S. Sousa,Democratic,D,7216,97.33,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,6thmiddlesex,0,MA-H-6thmiddlesex,Write-in,,W,198,2.67,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,6thnorfolk,0,MA-H-6thnorfolk,Lisa R. Lopez,Democratic,D,12680,98.47,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,6thnorfolk,0,MA-H-6thnorfolk,Write-in,,W,197,1.53,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,6thplymouth,0,MA-H-6thplymouth,Kenneth Sweezey,Republican,R,12241,54.23,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,6thplymouth,0,MA-H-6thplymouth,Jessica Marie Rushing,Democratic,D,10319,45.72,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,6thplymouth,0,MA-H-6thplymouth,Write-in,,W,12,0.05,3,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,6thsuffolk,0,MA-H-6thsuffolk,Russell Earl Holmes,Democratic,D,9543,97.92,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,6thsuffolk,0,MA-H-6thsuffolk,Write-in,,W,203,2.08,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,6thworcester,0,MA-H-6thworcester,"John J. Marsi, Jr",Republican,R,8574,58.12,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,6thworcester,0,MA-H-6thworcester,Jeanne Renaud Costello,Democratic,D,6156,41.73,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,6thworcester,0,MA-H-6thworcester,Write-in,,W,21,0.14,3,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,7thbristol,0,MA-H-7thbristol,Alan Silvia,Democratic,D,4887,63.52,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,7thbristol,0,MA-H-7thbristol,Talos D. Farris,Republican,R,2794,36.31,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,7thbristol,0,MA-H-7thbristol,Write-in,,W,13,0.17,3,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,7thessex,0,MA-H-7thessex,Manny Cruz,Democratic,D,15507,99.63,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,7thessex,0,MA-H-7thessex,Write-in,,W,58,0.37,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,7thhampden,0,MA-H-7thhampden,Aaron L. Saunders,Democratic,D,14553,99.25,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,7thhampden,0,MA-H-7thhampden,Write-in,,W,110,0.75,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,7thmiddlesex,0,MA-H-7thmiddlesex,Jack Patrick Lewis,Democratic,D,14400,98.82,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,7thmiddlesex,0,MA-H-7thmiddlesex,Write-in,,W,172,1.18,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,7thnorfolk,0,MA-H-7thnorfolk,"Richard Gerard Wells, Jr",Democratic,D,13485,98.26,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,7thnorfolk,0,MA-H-7thnorfolk,Write-in,,W,239,1.74,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,7thplymouth,0,MA-H-7thplymouth,Alyson M. Sullivan-Almeida,Republican,R,10763,58.56,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,7thplymouth,0,MA-H-7thplymouth,Rosemary Aahanna-Hill,Democratic,D,7608,41.4,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,7thplymouth,0,MA-H-7thplymouth,Write-in,,W,8,0.04,3,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,7thsuffolk,0,MA-H-7thsuffolk,Chynah Tyler,Democratic,D,6479,98.12,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,7thsuffolk,0,MA-H-7thsuffolk,Write-in,,W,124,1.88,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,7thworcester,0,MA-H-7thworcester,Paul K. Frost,Republican,R,9719,49.68,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,7thworcester,0,MA-H-7thworcester,Nicholas Lazzaro,Democratic,D,8567,43.79,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,7thworcester,0,MA-H-7thworcester,Terry Burke Dotson,Independent,I,1270,6.49,3,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,7thworcester,0,MA-H-7thworcester,Write-in,,W,7,0.04,4,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,8thbristol,0,MA-H-8thbristol,Jesse W. St. Gelais,Republican,R,9077,50.97,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,8thbristol,0,MA-H-8thbristol,Steven J. Ouellette,Democratic,D,8719,48.96,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,8thbristol,0,MA-H-8thbristol,Write-in,,W,13,0.07,3,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,8thessex,0,MA-H-8thessex,Jennifer WB Armini,Democratic,D,14573,99.06,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,8thessex,0,MA-H-8thessex,Write-in,,W,138,0.94,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,8thhampden,0,MA-H-8thhampden,Shirley B. Arriaga,Democratic,D,11186,96.14,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,8thhampden,0,MA-H-8thhampden,Write-in,,W,449,3.86,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,8thmiddlesex,0,MA-H-8thmiddlesex,James Arena-DeRosa,Democratic,D,16249,98.17,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,8thmiddlesex,0,MA-H-8thmiddlesex,Write-in,,W,303,1.83,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,8thnorfolk,0,MA-H-8thnorfolk,Ted Philips,Democratic,D,14369,99.16,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,8thnorfolk,0,MA-H-8thnorfolk,Write-in,,W,121,0.84,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,8thplymouth,0,MA-H-8thplymouth,Dennis C. Gallagher,Democratic,D,9506,55.0,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,8thplymouth,0,MA-H-8thplymouth,John Edward Norris,Republican,R,7775,44.98,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,8thplymouth,0,MA-H-8thplymouth,Write-in,,W,4,0.02,3,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,8thsuffolk,0,MA-H-8thsuffolk,Jay D. Livingstone,Democratic,D,10080,98.35,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,8thsuffolk,0,MA-H-8thsuffolk,Write-in,,W,169,1.65,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,8thworcester,0,MA-H-8thworcester,Michael J. Soter,Republican,R,14282,98.27,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,8thworcester,0,MA-H-8thworcester,Write-in,,W,252,1.73,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,9thbristol,0,MA-H-9thbristol,Edward M. Pacheco,Democratic,D,9790,56.24,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,9thbristol,0,MA-H-9thbristol,Chester M. Tam,Republican,R,7578,43.54,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,9thbristol,0,MA-H-9thbristol,Write-in,,W,38,0.22,3,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,9thessex,0,MA-H-9thessex,Donald H. Wong,Republican,R,10251,54.82,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,9thessex,0,MA-H-9thessex,Peter Meaney,Democratic,D,8417,45.01,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,9thessex,0,MA-H-9thessex,Write-in,,W,32,0.17,3,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,9thhampden,0,MA-H-9thhampden,Orlando Ramos,Democratic,D,8040,96.37,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,9thhampden,0,MA-H-9thhampden,Write-in,,W,303,3.63,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,9thmiddlesex,0,MA-H-9thmiddlesex,Thomas M. Stanley,Democratic,D,12128,98.33,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,9thmiddlesex,0,MA-H-9thmiddlesex,Write-in,,W,206,1.67,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,9thnorfolk,0,MA-H-9thnorfolk,Marcus S. Vaughn,Republican,R,11383,52.18,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,9thnorfolk,0,MA-H-9thnorfolk,Thomas R. Melville,Democratic,D,10411,47.72,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,9thnorfolk,0,MA-H-9thnorfolk,Write-in,,W,22,0.1,3,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,9thplymouth,0,MA-H-9thplymouth,Bridget Marie Plouffe,Democratic,D,11305,65.7,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,9thplymouth,0,MA-H-9thplymouth,Lawrence Peter Novak,Republican,R,5898,34.28,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,9thplymouth,0,MA-H-9thplymouth,Write-in,,W,3,0.02,3,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,9thsuffolk,0,MA-H-9thsuffolk,John Francis Moran,Democratic,D,10862,98.45,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,9thsuffolk,0,MA-H-9thsuffolk,Write-in,,W,171,1.55,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,9thworcester,0,MA-H-9thworcester,"David Kent Muradian, Jr",Republican,R,14259,99.01,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,9thworcester,0,MA-H-9thworcester,Write-in,,W,143,0.99,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,10thbristol,0,MA-H-10thbristol,Mark D. Sylvia,Democratic,D,12730,59.65,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,10thbristol,0,MA-H-10thbristol,Brendalee A. Smith,Republican,R,8605,40.32,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,10thbristol,0,MA-H-10thbristol,Write-in,,W,6,0.03,3,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,10thessex,0,MA-H-10thessex,Daniel Francis Cahill,Democratic,D,7356,96.74,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,10thessex,0,MA-H-10thessex,Write-in,,W,248,3.26,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,10thhampden,0,MA-H-10thhampden,Carlos Gonzalez,Democratic,D,5388,97.12,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,10thhampden,0,MA-H-10thhampden,Write-in,,W,160,2.88,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,10thmiddlesex,0,MA-H-10thmiddlesex,"John J. Lawn, Jr.",Democratic,D,10659,98.54,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,10thmiddlesex,0,MA-H-10thmiddlesex,Write-in,,W,158,1.46,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,10thnorfolk,0,MA-H-10thnorfolk,Jeffrey N. Roy,Democratic,D,14897,97.47,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,10thnorfolk,0,MA-H-10thnorfolk,Write-in,,W,386,2.53,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,10thplymouth,0,MA-H-10thplymouth,Michelle Marie Dubois,Democratic,D,9473,99.93,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,10thplymouth,0,MA-H-10thplymouth,Write-in,,W,7,0.07,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,10thsuffolk,0,MA-H-10thsuffolk,William MacGregor,Democratic,D,16735,89.98,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,10thsuffolk,0,MA-H-10thsuffolk,Devin Allen Kreinbring,Workers Party,O,1677,9.02,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,10thsuffolk,0,MA-H-10thsuffolk,Write-in,,W,186,1.0,3,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,10thworcester,0,MA-H-10thworcester,Brian W. Murray,Democratic,D,11676,97.47,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,10thworcester,0,MA-H-10thworcester,Write-in,,W,303,2.53,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,11thbristol,0,MA-H-11thbristol,Christopher Hendricks,Democratic,D,6336,97.09,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,11thbristol,0,MA-H-11thbristol,Write-in,,W,190,2.91,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,11thessex,0,MA-H-11thessex,Sean Reid,Democratic,D,8177,97.69,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,11thessex,0,MA-H-11thessex,Write-in,,W,193,2.31,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,11thhampden,0,MA-H-11thhampden,Bud L. Williams,Democratic,D,7795,96.03,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,11thhampden,0,MA-H-11thhampden,Write-in,,W,322,3.97,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,11thmiddlesex,0,MA-H-11thmiddlesex,Amy Mah Sangiolo,Democratic,D,13859,98.82,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,11thmiddlesex,0,MA-H-11thmiddlesex,Write-in,,W,165,1.18,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,11thnorfolk,0,MA-H-11thnorfolk,Paul McMurtry,Democratic,D,15095,98.79,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,11thnorfolk,0,MA-H-11thnorfolk,Write-in,,W,185,1.21,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,11thplymouth,0,MA-H-11thplymouth,Rita A. Mendes,Democratic,D,7467,100.0,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,11thplymouth,0,MA-H-11thplymouth,Write-in,,W,0,0.0,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,11thsuffolk,0,MA-H-11thsuffolk,Judith A. Garcia,Democratic,D,5926,99.45,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,11thsuffolk,0,MA-H-11thsuffolk,Write-in,,W,33,0.55,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,11thworcester,0,MA-H-11thworcester,Hannah Elizabeth Kane,Republican,R,11829,98.74,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,11thworcester,0,MA-H-11thworcester,Write-in,,W,151,1.26,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,12thbristol,0,MA-H-12thbristol,Norman J. Orrall,Republican,R,13625,98.72,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,12thbristol,0,MA-H-12thbristol,Write-in,,W,176,1.28,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,12thessex,0,MA-H-12thessex,Thomas P. Walsh,Democratic,D,12813,97.59,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,12thessex,0,MA-H-12thessex,Write-in,,W,316,2.41,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,12thhampden,0,MA-H-12thhampden,"Angelo J. Puppolo, Jr.",Democratic,D,14500,97.93,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,12thhampden,0,MA-H-12thhampden,Write-in,,W,307,2.07,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,12thmiddlesex,0,MA-H-12thmiddlesex,Greg Schwartz,Democratic,D,15109,98.67,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,12thmiddlesex,0,MA-H-12thmiddlesex,Write-in,,W,204,1.33,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,12thnorfolk,0,MA-H-12thnorfolk,John Healy Rogers,Democratic,D,13108,98.17,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,12thnorfolk,0,MA-H-12thnorfolk,Write-in,,W,245,1.83,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,12thplymouth,0,MA-H-12thplymouth,Kathleen R. LaNatra,Democratic,D,12327,56.89,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,12thplymouth,0,MA-H-12thplymouth,Eric J. Meschino,Republican,R,9321,43.02,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,12thplymouth,0,MA-H-12thplymouth,Write-in,,W,19,0.09,3,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,12thsuffolk,0,MA-H-12thsuffolk,Brandy Fluker Reid,Democratic,D,12329,98.64,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,12thsuffolk,0,MA-H-12thsuffolk,Write-in,,W,170,1.36,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,12thworcester,0,MA-H-12thworcester,Meghan Kilcoyne,Democratic,D,12617,62.8,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,12thworcester,0,MA-H-12thworcester,Lisa K. Mair,Republican,R,7458,37.12,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,12thworcester,0,MA-H-12thworcester,Write-in,,W,17,0.08,3,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,13thbristol,0,MA-H-13thbristol,Antonio F.D. Cabral,Democratic,D,8296,96.75,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,13thbristol,0,MA-H-13thbristol,Write-in,,W,279,3.25,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,13thessex,0,MA-H-13thessex,Sally Patrice Kerans,Democratic,D,14785,98.44,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,13thessex,0,MA-H-13thessex,Write-in,,W,234,1.56,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,13thmiddlesex,0,MA-H-13thmiddlesex,Ravi Simon,Democratic,D,17130,99.3,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,13thmiddlesex,0,MA-H-13thmiddlesex,Write-in,,W,121,0.7,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,13thnorfolk,0,MA-H-13thnorfolk,Joshua Tarsky,Democratic,D,16896,98.42,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,13thnorfolk,0,MA-H-13thnorfolk,Write-in,,W,272,1.58,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,13thsuffolk,0,MA-H-13thsuffolk,Daniel J. Hunt,Democratic,D,10269,97.57,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,13thsuffolk,0,MA-H-13thsuffolk,Write-in,,W,256,2.43,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,13thworcester,0,MA-H-13thworcester,"John J. Mahoney, Jr.",Democratic,D,11337,97.16,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,13thworcester,0,MA-H-13thworcester,Write-in,,W,331,2.84,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,14thbristol,0,MA-H-14thbristol,Adam J. Scanlon,Democratic,D,12655,97.41,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,14thbristol,0,MA-H-14thbristol,Write-in,,W,337,2.59,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,14thessex,0,MA-H-14thessex,Adrianne Pusateri Ramos,Democratic,D,15051,98.58,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,14thessex,0,MA-H-14thessex,Write-in,,W,217,1.42,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,14thmiddlesex,0,MA-H-14thmiddlesex,Simon Cataldo,Democratic,D,16789,99.14,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,14thmiddlesex,0,MA-H-14thmiddlesex,Write-in,,W,146,0.86,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,14thnorfolk,0,MA-H-14thnorfolk,Alice Hanlon Peisch,Democratic,D,13596,99.1,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,14thnorfolk,0,MA-H-14thnorfolk,Write-in,,W,124,0.9,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,14thsuffolk,0,MA-H-14thsuffolk,Rob Consalvo,Democratic,D,13711,98.15,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,14thsuffolk,0,MA-H-14thsuffolk,Write-in,,W,258,1.85,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,14thworcester,0,MA-H-14thworcester,James J. O'Day,Democratic,D,10296,96.24,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,14thworcester,0,MA-H-14thworcester,Write-in,,W,402,3.76,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,15thessex,0,MA-H-15thessex,Ryan M. Hamilton,Democratic,D,10910,61.93,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,15thessex,0,MA-H-15thessex,"Ronald L. Heiseler, III",Republican,R,6683,37.93,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,15thessex,0,MA-H-15thessex,Write-in,,W,25,0.14,3,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,15thmiddlesex,0,MA-H-15thmiddlesex,Michelle Ciccolo,Democratic,D,14351,99.66,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,15thmiddlesex,0,MA-H-15thmiddlesex,Write-in,,W,49,0.34,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,15thnorfolk,0,MA-H-15thnorfolk,Tommy Vitolo,Democratic,D,13414,98.77,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,15thnorfolk,0,MA-H-15thnorfolk,Write-in,,W,167,1.23,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,15thsuffolk,0,MA-H-15thsuffolk,Samantha Montaño,Democratic,D,14358,98.8,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,15thsuffolk,0,MA-H-15thsuffolk,Write-in,,W,175,1.2,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,15thworcester,0,MA-H-15thworcester,Mary S. Keefe,Democratic,D,5662,96.44,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,15thworcester,0,MA-H-15thworcester,Write-in,,W,209,3.56,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,16thessex,0,MA-H-16thessex,Celina A. Reyes,Democratic,D,6322,90.01,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,16thessex,0,MA-H-16thessex,Write-in,,W,702,9.99,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,16thmiddlesex,0,MA-H-16thmiddlesex,Lorena G. Betts,Democratic,D,8448,68.22,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,16thmiddlesex,0,MA-H-16thmiddlesex,Karla J. Miller,Republican,R,3911,31.58,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,16thmiddlesex,0,MA-H-16thmiddlesex,Write-in,,W,24,0.19,3,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,16thsuffolk,0,MA-H-16thsuffolk,Jessica Ann Giannino,Democratic,D,6947,97.28,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,16thsuffolk,0,MA-H-16thsuffolk,Write-in,,W,194,2.72,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,16thworcester,0,MA-H-16thworcester,Daniel M. Donahue,Democratic,D,7181,96.22,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,16thworcester,0,MA-H-16thworcester,Write-in,,W,282,3.78,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,17thessex,0,MA-H-17thessex,Frank A. Moran,Democratic,D,7037,97.63,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,17thessex,0,MA-H-17thessex,Write-in,,W,171,2.37,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,17thmiddlesex,0,MA-H-17thmiddlesex,John Drinkwater,Democratic,D,8645,97.17,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,17thmiddlesex,0,MA-H-17thmiddlesex,Write-in,,W,252,2.83,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,17thsuffolk,0,MA-H-17thsuffolk,Kevin G. Honan,Democratic,D,11342,98.43,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,17thsuffolk,0,MA-H-17thsuffolk,Write-in,,W,181,1.57,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,17thworcester,0,MA-H-17thworcester,David Henry Argosky LeBoeuf,Democratic,D,7231,96.65,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,17thworcester,0,MA-H-17thworcester,Write-in,,W,251,3.35,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,18thessex,0,MA-H-18thessex,Connor A. Murray,Democratic,D,12339,62.17,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,18thessex,0,MA-H-18thessex,Christopher C. Shepley,Republican,R,7495,37.77,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,18thessex,0,MA-H-18thessex,Write-in,,W,12,0.06,3,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,18thmiddlesex,0,MA-H-18thmiddlesex,Tara Hong,Democratic,D,6152,96.99,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,18thmiddlesex,0,MA-H-18thmiddlesex,Write-in,,W,191,3.01,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,18thsuffolk,0,MA-H-18thsuffolk,Michael J. Moran,Democratic,D,7475,97.96,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,18thsuffolk,0,MA-H-18thsuffolk,Write-in,,W,156,2.04,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,18thworcester,0,MA-H-18thworcester,Joseph D. McKenna,Republican,R,11102,57.22,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,18thworcester,0,MA-H-18thworcester,Jenifer Heck,Democratic,D,8290,42.73,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,18thworcester,0,MA-H-18thworcester,Write-in,,W,9,0.05,3,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,19thmiddlesex,0,MA-H-19thmiddlesex,David Allen Robertson,Democratic,D,13464,96.7,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,19thmiddlesex,0,MA-H-19thmiddlesex,Write-in,,W,460,3.3,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,19thsuffolk,0,MA-H-19thsuffolk,Jeffrey Rosario Turco,Democratic,D,9415,95.79,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,19thsuffolk,0,MA-H-19thsuffolk,Write-in,,W,414,4.21,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,19thworcester,0,MA-H-19thworcester,Kate Donaghue,Democratic,D,14306,98.74,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,19thworcester,0,MA-H-19thworcester,Write-in,,W,182,1.26,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,20thmiddlesex,0,MA-H-20thmiddlesex,Joseph Markey,Democratic,D,12121,55.65,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,20thmiddlesex,0,MA-H-20thmiddlesex,Trevor David Currier,Republican,R,9650,44.3,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,20thmiddlesex,0,MA-H-20thmiddlesex,Write-in,,W,10,0.05,3,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,21stmiddlesex,0,MA-H-21stmiddlesex,Kenneth Ira Gordon,Democratic,D,13930,97.85,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,21stmiddlesex,0,MA-H-21stmiddlesex,Write-in,,W,306,2.15,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,22ndmiddlesex,0,MA-H-22ndmiddlesex,Daniel Ronald Darris-O'Connor,Democratic,D,9260,51.34,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,22ndmiddlesex,0,MA-H-22ndmiddlesex,Marc T. Lombardo,Republican,R,8737,48.44,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,22ndmiddlesex,0,MA-H-22ndmiddlesex,Write-in,,W,40,0.22,3,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,23rdmiddlesex,0,MA-H-23rdmiddlesex,Sean Garballey,Democratic,D,18243,99.32,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,23rdmiddlesex,0,MA-H-23rdmiddlesex,Write-in,,W,125,0.68,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,24thmiddlesex,0,MA-H-24thmiddlesex,David M. Rogers,Democratic,D,17027,99.51,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,24thmiddlesex,0,MA-H-24thmiddlesex,Write-in,,W,84,0.49,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,25thmiddlesex,0,MA-H-25thmiddlesex,Marjorie C. Decker,Democratic,D,11624,97.98,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,25thmiddlesex,0,MA-H-25thmiddlesex,Evan Mackay,Democratic,D,150,1.26,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,25thmiddlesex,0,MA-H-25thmiddlesex,Write-in,,W,90,0.76,3,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,26thmiddlesex,0,MA-H-26thmiddlesex,Mike Connolly,Democratic,D,13997,99.0,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,26thmiddlesex,0,MA-H-26thmiddlesex,Write-in,,W,141,1.0,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,27thmiddlesex,0,MA-H-27thmiddlesex,Ben Ewen-Campen,Democratic,D,18095,98.65,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,27thmiddlesex,0,MA-H-27thmiddlesex,Write-in,,W,248,1.35,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,28thmiddlesex,0,MA-H-28thmiddlesex,"Joseph W. McGonagle, Jr",Democratic,D,6718,96.72,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,28thmiddlesex,0,MA-H-28thmiddlesex,Write-in,,W,228,3.28,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,29thmiddlesex,0,MA-H-29thmiddlesex,Steven Charles Owens,Democratic,D,16161,99.77,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,29thmiddlesex,0,MA-H-29thmiddlesex,Write-in,,W,38,0.23,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,30thmiddlesex,0,MA-H-30thmiddlesex,Richard M. Haggerty,Democratic,D,14403,99.55,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,30thmiddlesex,0,MA-H-30thmiddlesex,Write-in,,W,65,0.45,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,31stmiddlesex,0,MA-H-31stmiddlesex,Michael Seamus Day,Democratic,D,13180,68.36,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,31stmiddlesex,0,MA-H-31stmiddlesex,Stephen G. Ternullo,Republican,R,6092,31.6,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,31stmiddlesex,0,MA-H-31stmiddlesex,Write-in,,W,7,0.04,3,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,32ndmiddlesex,0,MA-H-32ndmiddlesex,Leila Bhatti Migliorelli,Democratic,D,15586,98.07,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,32ndmiddlesex,0,MA-H-32ndmiddlesex,Write-in,,W,306,1.93,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,33rdmiddlesex,0,MA-H-33rdmiddlesex,Steven Ultrino,Democratic,D,9098,97.48,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,33rdmiddlesex,0,MA-H-33rdmiddlesex,Write-in,,W,235,2.52,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,34thmiddlesex,0,MA-H-34thmiddlesex,Will Mbah,Democratic,D,13144,98.3,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,34thmiddlesex,0,MA-H-34thmiddlesex,Write-in,,W,227,1.7,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,35thmiddlesex,0,MA-H-35thmiddlesex,"Paul J. Donato, Sr.",Democratic,D,11627,82.22,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,35thmiddlesex,0,MA-H-35thmiddlesex,James C. Seibel,Republican,R,2447,17.3,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,35thmiddlesex,0,MA-H-35thmiddlesex,Write-in,,W,67,0.47,3,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,36thmiddlesex,0,MA-H-36thmiddlesex,Colleen M. Garry,Democratic,D,13656,97.14,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,36thmiddlesex,0,MA-H-36thmiddlesex,Write-in,,W,402,2.86,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,37thmiddlesex,0,MA-H-37thmiddlesex,Danillo A. Sena,Democratic,D,15771,98.21,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,37thmiddlesex,0,MA-H-37thmiddlesex,Write-in,,W,288,1.79,2,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,barnstabledukesnantucket,0,MA-H-barnstabledukesnantucket,Thomas W. Moakley,Democratic,D,16791,99.02,1,,,Massachusetts Secretary of the Commonwealth
+state_house,MA,barnstabledukesnantucket,0,MA-H-barnstabledukesnantucket,Write-in,,W,166,0.98,2,,,Massachusetts Secretary of the Commonwealth
 state_house,MD,1A,0,MD-H-1A,Dan Duggan,Republican,R,11438,75.52,1,1,0,civicAPI
 state_house,MD,1A,0,MD-H-1A,Jason M. Jobe,Democratic,D,3670,24.23,2,0,0,civicAPI
 state_house,MD,1A,0,MD-H-1A,Write-in,Nonpartisan,W,38,0.25,3,0,0,civicAPI
@@ -5844,8 +5970,8 @@ state_house,MI,4,0,MI-H-4,Write-in,Nonpartisan,W,114,0.4,3,0,0,civicAPI
 state_house,MI,5,0,MI-H-5,Candace Calloway,Democratic,D,23503,96.77,1,1,0,civicAPI
 state_house,MI,5,0,MI-H-5,Chris Venable,Republican,R,698,2.87,2,0,0,civicAPI
 state_house,MI,5,0,MI-H-5,Write-in,Nonpartisan,W,87,0.36,3,0,0,civicAPI
-state_house,MI,6,0,MI-H-6,Melanie Macey,D,D,37769,69.49,1,1,,AP via NYT (unofficial)
-state_house,MI,6,0,MI-H-6,Mike Steger,R,R,16581,30.51,2,0,,AP via NYT (unofficial)
+state_house,MI,6,0,MI-H-6,Melanie Macey,D,D,37775,69.49,1,1,,AP via NYT (unofficial)
+state_house,MI,6,0,MI-H-6,Mike Steger,R,R,16587,30.51,2,0,,AP via NYT (unofficial)
 state_house,MI,7,0,MI-H-7,Tonya Myers Phillips,Democratic,D,24947,94.59,1,1,0,civicAPI
 state_house,MI,7,0,MI-H-7,Reginald Moorer,Republican,R,1282,4.86,2,0,0,civicAPI
 state_house,MI,7,0,MI-H-7,Write-in,Nonpartisan,W,145,0.55,3,0,0,civicAPI
@@ -5884,14 +6010,15 @@ state_house,MI,16,0,MI-H-16,Write-in,Nonpartisan,W,90,0.21,3,0,0,civicAPI
 state_house,MI,17,0,MI-H-17,Laurie Pohutsky,Democratic,D,28107,71.9,1,1,0,civicAPI
 state_house,MI,17,0,MI-H-17,Ken Crider,Republican,R,10866,27.8,2,0,0,civicAPI
 state_house,MI,17,0,MI-H-17,Write-in,Nonpartisan,W,120,0.31,3,0,0,civicAPI
-state_house,MI,18,0,MI-H-18,Kelly Garrett,D,D,38400,81.25,1,1,,AP via NYT (unofficial)
-state_house,MI,18,0,MI-H-18,Ryan Foster,R,R,8864,18.75,2,0,,AP via NYT (unofficial)
-state_house,MI,19,0,MI-H-19,Samantha Steckloff,D,D,34850,69.41,1,1,,AP via NYT (unofficial)
-state_house,MI,19,0,MI-H-19,Kevin Hammer,R,R,15359,30.59,2,0,,AP via NYT (unofficial)
-state_house,MI,20,0,MI-H-20,Noah Arbit,D,D,30801,59.37,1,1,,AP via NYT (unofficial)
-state_house,MI,20,0,MI-H-20,S. Sullivan,R,R,21075,40.63,2,0,,AP via NYT (unofficial)
-state_house,MI,21,0,MI-H-21,Kelly Breen,D,D,26354,61.03,1,1,,AP via NYT (unofficial)
-state_house,MI,21,0,MI-H-21,Ross Barranco,R,R,16825,38.97,2,0,,AP via NYT (unofficial)
+state_house,MI,18,0,MI-H-18,Kelly Garrett,D,D,38445,81.24,1,1,,AP via NYT (unofficial)
+state_house,MI,18,0,MI-H-18,Ryan Foster,R,R,8878,18.76,2,0,,AP via NYT (unofficial)
+state_house,MI,18,0,MI-H-18,Total Write-ins,OTH,W,0,0.0,3,0,,AP via NYT (unofficial)
+state_house,MI,19,0,MI-H-19,Samantha Steckloff,D,D,34875,69.41,1,1,,AP via NYT (unofficial)
+state_house,MI,19,0,MI-H-19,Kevin Hammer,R,R,15368,30.59,2,0,,AP via NYT (unofficial)
+state_house,MI,20,0,MI-H-20,Noah Arbit,D,D,30818,59.38,1,1,,AP via NYT (unofficial)
+state_house,MI,20,0,MI-H-20,S. Sullivan,R,R,21078,40.62,2,0,,AP via NYT (unofficial)
+state_house,MI,21,0,MI-H-21,Kelly Breen,D,D,26378,61.05,1,1,,AP via NYT (unofficial)
+state_house,MI,21,0,MI-H-21,Ross Barranco,R,R,16827,38.95,2,0,,AP via NYT (unofficial)
 state_house,MI,22,0,MI-H-22,Lisa McIntyre,Democratic,D,30169,55.7,1,1,0,civicAPI
 state_house,MI,22,0,MI-H-22,Casey J. Noce,Republican,R,23921,44.16,2,0,0,civicAPI
 state_house,MI,22,0,MI-H-22,Write-in,Nonpartisan,W,74,0.14,3,0,0,civicAPI
@@ -5931,8 +6058,8 @@ state_house,MI,32,0,MI-H-32,Write-in,Nonpartisan,W,0,0.0,5,0,0,civicAPI
 state_house,MI,33,0,MI-H-33,Morgan Foreman,Democratic,D,40423,78.61,1,1,0,civicAPI
 state_house,MI,33,0,MI-H-33,Catherine Rogers,Republican,R,10998,21.39,2,0,0,civicAPI
 state_house,MI,33,0,MI-H-33,Write-in,Nonpartisan,W,0,0.0,3,0,0,civicAPI
-state_house,MI,34,0,MI-H-34,Nancy Jenkins-Arno,R,R,23444,58.08,1,1,,AP via NYT (unofficial)
-state_house,MI,34,0,MI-H-34,John Dahlgren,D,D,16918,41.92,2,0,,AP via NYT (unofficial)
+state_house,MI,34,0,MI-H-34,Nancy Jenkins-Arno,R,R,23444,58.07,1,1,,AP via NYT (unofficial)
+state_house,MI,34,0,MI-H-34,John Dahlgren,D,D,16927,41.93,2,0,,AP via NYT (unofficial)
 state_house,MI,35,0,MI-H-35,Jennifer Wortz,Republican,R,25610,70.89,1,1,0,civicAPI
 state_house,MI,35,0,MI-H-35,Jeff Cooley,Democratic,D,10514,29.11,2,0,0,civicAPI
 state_house,MI,35,0,MI-H-35,Joseph Raymond Sackett,Nonpartisan,I,0,0.0,3,0,0,civicAPI
@@ -5962,9 +6089,9 @@ state_house,MI,41,0,MI-H-41,Marcus Aaron Irvine,Write-In,W,1,0.0,5,0,0,civicAPI
 state_house,MI,42,0,MI-H-42,Matt Hall,Republican,R,23894,51.61,1,1,0,civicAPI
 state_house,MI,42,0,MI-H-42,Nick Rowe,Democratic,D,22406,48.39,2,0,0,civicAPI
 state_house,MI,42,0,MI-H-42,Write-in,Nonpartisan,W,0,0.0,3,0,0,civicAPI
-state_house,MI,43,0,MI-H-43,Rachelle Smit,R,R,31558,68.72,1,1,,AP via NYT (unofficial)
-state_house,MI,43,0,MI-H-43,Alan Swank,D,D,14367,31.28,2,0,,AP via NYT (unofficial)
-state_house,MI,44,0,MI-H-44,Jim Haadsma,D,D,17935,53.43,1,1,,AP via NYT (unofficial)
+state_house,MI,43,0,MI-H-43,Rachelle Smit,R,R,31847,68.71,1,1,,AP via NYT (unofficial)
+state_house,MI,43,0,MI-H-43,Alan Swank,D,D,14502,31.29,2,0,,AP via NYT (unofficial)
+state_house,MI,44,0,MI-H-44,Jim Haadsma,D,D,17939,53.43,1,1,,AP via NYT (unofficial)
 state_house,MI,44,0,MI-H-44,Steve Frisbie,R,R,15634,46.57,2,0,,AP via NYT (unofficial)
 state_house,MI,45,0,MI-H-45,Sarah Lightner,Republican,R,27588,65.73,1,1,0,civicAPI
 state_house,MI,45,0,MI-H-45,Randy Davis,Democratic,D,14382,34.27,2,0,0,civicAPI
@@ -5978,23 +6105,23 @@ state_house,MI,47,0,MI-H-47,Write-in,Nonpartisan,W,0,0.0,3,0,0,civicAPI
 state_house,MI,48,0,MI-H-48,Jennifer A. Conlin,Democratic,D,29774,55.41,1,1,0,civicAPI
 state_house,MI,48,0,MI-H-48,Brian Ignatowski,Republican,R,23956,44.59,2,0,0,civicAPI
 state_house,MI,48,0,MI-H-48,Write-in,Nonpartisan,W,0,0.0,3,0,0,civicAPI
-state_house,MI,49,0,MI-H-49,Ann Bollin,R,R,25527,52.99,1,1,,AP via NYT (unofficial)
-state_house,MI,49,0,MI-H-49,Dan Pelchat,D,D,21940,45.55,2,0,,AP via NYT (unofficial)
+state_house,MI,49,0,MI-H-49,Ann Bollin,R,R,25529,52.98,1,1,,AP via NYT (unofficial)
+state_house,MI,49,0,MI-H-49,Dan Pelchat,D,D,21952,45.56,2,0,,AP via NYT (unofficial)
 state_house,MI,49,0,MI-H-49,Trevor Step,LIB,L,702,1.46,3,0,,AP via NYT (unofficial)
-state_house,MI,50,0,MI-H-50,Jason Woolford,R,R,32452,64.27,1,1,,AP via NYT (unofficial)
-state_house,MI,50,0,MI-H-50,Cassie Canedo,D,D,18045,35.73,2,0,,AP via NYT (unofficial)
-state_house,MI,51,0,MI-H-51,Matt Maddock,R,R,28322,55.87,1,1,,AP via NYT (unofficial)
-state_house,MI,51,0,MI-H-51,Stacey McDuffie,D,D,22368,44.13,2,0,,AP via NYT (unofficial)
-state_house,MI,52,0,MI-H-52,Mike Harris,R,R,27667,56.99,1,1,,AP via NYT (unofficial)
-state_house,MI,52,0,MI-H-52,Brendan Leddy,D,D,20876,43.01,2,0,,AP via NYT (unofficial)
-state_house,MI,53,0,MI-H-53,Brenda Carter,D,D,23234,71.52,1,1,,AP via NYT (unofficial)
-state_house,MI,53,0,MI-H-53,Melissa Schultz,R,R,9253,28.48,2,0,,AP via NYT (unofficial)
-state_house,MI,54,0,MI-H-54,Sarah Pounds,D,D,25850,52.9,1,1,,AP via NYT (unofficial)
-state_house,MI,54,0,MI-H-54,Roman Gaskey,R,R,23018,47.1,2,0,,AP via NYT (unofficial)
-state_house,MI,55,0,MI-H-55,Alex Hawkins,D,D,24858,51.8,1,1,,AP via NYT (unofficial)
-state_house,MI,55,0,MI-H-55,Mark Tisdel,R,R,23130,48.2,2,0,,AP via NYT (unofficial)
-state_house,MI,56,0,MI-H-56,Sharon MacDonell,D,D,28625,62.96,1,1,,AP via NYT (unofficial)
-state_house,MI,56,0,MI-H-56,Ashok Baddi,R,R,16843,37.04,2,0,,AP via NYT (unofficial)
+state_house,MI,50,0,MI-H-50,Jason Woolford,R,R,32456,64.26,1,1,,AP via NYT (unofficial)
+state_house,MI,50,0,MI-H-50,Cassie Canedo,D,D,18049,35.74,2,0,,AP via NYT (unofficial)
+state_house,MI,51,0,MI-H-51,Matt Maddock,R,R,28326,55.87,1,1,,AP via NYT (unofficial)
+state_house,MI,51,0,MI-H-51,Stacey McDuffie,D,D,22376,44.13,2,0,,AP via NYT (unofficial)
+state_house,MI,52,0,MI-H-52,Mike Harris,R,R,27672,56.99,1,1,,AP via NYT (unofficial)
+state_house,MI,52,0,MI-H-52,Brendan Leddy,D,D,20884,43.01,2,0,,AP via NYT (unofficial)
+state_house,MI,53,0,MI-H-53,Brenda Carter,D,D,23243,71.52,1,1,,AP via NYT (unofficial)
+state_house,MI,53,0,MI-H-53,Melissa Schultz,R,R,9255,28.48,2,0,,AP via NYT (unofficial)
+state_house,MI,54,0,MI-H-54,Sarah Pounds,D,D,25881,52.92,1,1,,AP via NYT (unofficial)
+state_house,MI,54,0,MI-H-54,Roman Gaskey,R,R,23023,47.08,2,0,,AP via NYT (unofficial)
+state_house,MI,55,0,MI-H-55,Alex Hawkins,D,D,24902,51.83,1,1,,AP via NYT (unofficial)
+state_house,MI,55,0,MI-H-55,Mark Tisdel,R,R,23139,48.17,2,0,,AP via NYT (unofficial)
+state_house,MI,56,0,MI-H-56,Sharon MacDonell,D,D,28661,62.98,1,1,,AP via NYT (unofficial)
+state_house,MI,56,0,MI-H-56,Ashok Baddi,R,R,16847,37.02,2,0,,AP via NYT (unofficial)
 state_house,MI,57,0,MI-H-57,Tom Turner,Democratic,D,19854,50.37,1,1,0,civicAPI
 state_house,MI,57,0,MI-H-57,Thomas E. Kuhn,Republican,R,19562,49.63,2,0,0,civicAPI
 state_house,MI,57,0,MI-H-57,Write-in,Nonpartisan,W,0,0.0,3,0,0,civicAPI
@@ -6025,22 +6152,22 @@ state_house,MI,65,0,MI-H-65,Write-in,Nonpartisan,W,0,0.0,3,0,0,civicAPI
 state_house,MI,66,0,MI-H-66,Josh Schriver,Republican,R,32010,62.89,1,1,0,civicAPI
 state_house,MI,66,0,MI-H-66,Ned Zimmer,Democratic,D,18886,37.11,2,0,0,civicAPI
 state_house,MI,66,0,MI-H-66,Write-in,Nonpartisan,W,0,0.0,3,0,0,civicAPI
-state_house,MI,67,0,MI-H-67,Phil Green,R,R,25494,58.62,1,1,,AP via NYT (unofficial)
-state_house,MI,67,0,MI-H-67,Leslie Getz,D,D,17999,41.38,2,0,,AP via NYT (unofficial)
-state_house,MI,68,0,MI-H-68,Matt Schlinker,D,D,22822,50.16,1,1,,AP via NYT (unofficial)
-state_house,MI,68,0,MI-H-68,David Martin,R,R,21548,47.36,2,0,,AP via NYT (unofficial)
+state_house,MI,67,0,MI-H-67,Phil Green,R,R,25496,58.61,1,1,,AP via NYT (unofficial)
+state_house,MI,67,0,MI-H-67,Leslie Getz,D,D,18006,41.39,2,0,,AP via NYT (unofficial)
+state_house,MI,68,0,MI-H-68,Matt Schlinker,D,D,22833,50.17,1,1,,AP via NYT (unofficial)
+state_house,MI,68,0,MI-H-68,David Martin,R,R,21554,47.36,2,0,,AP via NYT (unofficial)
 state_house,MI,68,0,MI-H-68,Deanna Martin,LIB,L,698,1.53,3,0,,AP via NYT (unofficial)
 state_house,MI,68,0,MI-H-68,Joe McHugh,NPA,I,429,0.94,4,0,,AP via NYT (unofficial)
-state_house,MI,69,0,MI-H-69,Jasper Martus,D,D,24010,60.17,1,1,,AP via NYT (unofficial)
-state_house,MI,69,0,MI-H-69,Patrick Duvendeck,R,R,15103,37.85,2,0,,AP via NYT (unofficial)
+state_house,MI,69,0,MI-H-69,Jasper Martus,D,D,24019,60.18,1,1,,AP via NYT (unofficial)
+state_house,MI,69,0,MI-H-69,Patrick Duvendeck,R,R,15103,37.84,2,0,,AP via NYT (unofficial)
 state_house,MI,69,0,MI-H-69,Adam Childress,LIB,L,790,1.98,3,0,,AP via NYT (unofficial)
-state_house,MI,70,0,MI-H-70,Cynthia Neeley,D,D,23133,81.8,1,1,,AP via NYT (unofficial)
-state_house,MI,70,0,MI-H-70,Larry Hutchinson,R,R,5147,18.2,2,0,,AP via NYT (unofficial)
+state_house,MI,70,0,MI-H-70,Cynthia Neeley,D,D,23138,81.8,1,1,,AP via NYT (unofficial)
+state_house,MI,70,0,MI-H-70,Larry Hutchinson,R,R,5148,18.2,2,0,,AP via NYT (unofficial)
 state_house,MI,71,0,MI-H-71,Brian BeGole,Republican,R,26646,59.7,1,1,0,civicAPI
 state_house,MI,71,0,MI-H-71,Stephen Schlaack,Democratic,D,17990,40.3,2,0,0,civicAPI
 state_house,MI,71,0,MI-H-71,Write-in,Nonpartisan,W,0,0.0,3,0,0,civicAPI
-state_house,MI,72,0,MI-H-72,Mike Mueller,R,R,26488,54.61,1,1,,AP via NYT (unofficial)
-state_house,MI,72,0,MI-H-72,Thomas Ryan,D,D,22013,45.39,2,0,,AP via NYT (unofficial)
+state_house,MI,72,0,MI-H-72,Mike Mueller,R,R,26494,54.61,1,1,,AP via NYT (unofficial)
+state_house,MI,72,0,MI-H-72,Thomas Ryan,D,D,22023,45.39,2,0,,AP via NYT (unofficial)
 state_house,MI,73,0,MI-H-73,Julie Brixie,Democratic,D,24565,60.57,1,1,0,civicAPI
 state_house,MI,73,0,MI-H-73,Joshua Jon Rockey,Republican,R,15866,39.12,2,0,0,civicAPI
 state_house,MI,73,0,MI-H-73,Write-in,Nonpartisan,W,127,0.31,3,0,0,civicAPI
@@ -6079,14 +6206,14 @@ state_house,MI,83,0,MI-H-83,Write-in,Nonpartisan,W,107,0.32,3,0,0,civicAPI
 state_house,MI,84,0,MI-H-84,Khristian Silvis,Democratic,D,26618,60.36,1,1,0,civicAPI
 state_house,MI,84,0,MI-H-84,Drew Jake Robbins,Republican,R,17363,39.37,2,0,0,civicAPI
 state_house,MI,84,0,MI-H-84,Write-in,Nonpartisan,W,119,0.27,3,0,0,civicAPI
-state_house,MI,85,0,MI-H-85,Bradley Slagh,R,R,32911,67.5,1,1,,AP via NYT (unofficial)
-state_house,MI,85,0,MI-H-85,Richard Abraham,D,D,15843,32.5,2,0,,AP via NYT (unofficial)
-state_house,MI,86,0,MI-H-86,Joseph McClusky,D,D,24606,51.62,1,1,,AP via NYT (unofficial)
-state_house,MI,86,0,MI-H-86,Nancy DeBoer,R,R,23064,48.38,2,0,,AP via NYT (unofficial)
-state_house,MI,87,0,MI-H-87,Will Snyder,D,D,22675,65.55,1,1,,AP via NYT (unofficial)
-state_house,MI,87,0,MI-H-87,Cody Chipman,R,R,11916,34.45,2,0,,AP via NYT (unofficial)
-state_house,MI,88,0,MI-H-88,Greg VanWoerkom,R,R,27672,53.94,1,1,,AP via NYT (unofficial)
-state_house,MI,88,0,MI-H-88,Kiel Reid,D,D,23626,46.06,2,0,,AP via NYT (unofficial)
+state_house,MI,85,0,MI-H-85,Bradley Slagh,R,R,32908,67.49,1,1,,AP via NYT (unofficial)
+state_house,MI,85,0,MI-H-85,Richard Abraham,D,D,15849,32.51,2,0,,AP via NYT (unofficial)
+state_house,MI,86,0,MI-H-86,Joseph McClusky,D,D,22751,51.72,1,1,,AP via NYT (unofficial)
+state_house,MI,86,0,MI-H-86,Nancy DeBoer,R,R,21241,48.28,2,0,,AP via NYT (unofficial)
+state_house,MI,87,0,MI-H-87,Will Snyder,D,D,22683,65.55,1,1,,AP via NYT (unofficial)
+state_house,MI,87,0,MI-H-87,Cody Chipman,R,R,11919,34.45,2,0,,AP via NYT (unofficial)
+state_house,MI,88,0,MI-H-88,Greg VanWoerkom,R,R,27679,53.94,1,1,,AP via NYT (unofficial)
+state_house,MI,88,0,MI-H-88,Kiel Reid,D,D,23639,46.06,2,0,,AP via NYT (unofficial)
 state_house,MI,89,0,MI-H-89,Joe Moss,Republican,R,26898,62.42,1,1,0,civicAPI
 state_house,MI,89,0,MI-H-89,Meegan Zickus,Democratic,D,16192,37.58,2,0,0,civicAPI
 state_house,MI,89,0,MI-H-89,Write-in,Nonpartisan,W,0,0.0,3,0,0,civicAPI
@@ -6108,13 +6235,13 @@ state_house,MI,94,0,MI-H-94,Write-in,Nonpartisan,W,104,0.31,3,0,0,civicAPI
 state_house,MI,95,0,MI-H-95,Bill G. Schuette,Republican,R,26533,58.55,1,1,0,civicAPI
 state_house,MI,95,0,MI-H-95,AnnMarie Horseman,Democratic,D,18780,41.45,2,0,0,civicAPI
 state_house,MI,95,0,MI-H-95,Write-in,Nonpartisan,W,0,0.0,3,0,0,civicAPI
-state_house,MI,96,0,MI-H-96,Timothy Beson,R,R,22607,52.92,1,1,,AP via NYT (unofficial)
-state_house,MI,96,0,MI-H-96,Christopher Girard,D,D,20115,47.08,2,0,,AP via NYT (unofficial)
+state_house,MI,96,0,MI-H-96,Timothy Beson,R,R,22607,52.91,1,1,,AP via NYT (unofficial)
+state_house,MI,96,0,MI-H-96,Christopher Girard,D,D,20119,47.09,2,0,,AP via NYT (unofficial)
 state_house,MI,97,0,MI-H-97,Briar Bearss,Republican,R,27029,62.85,1,1,0,civicAPI
 state_house,MI,97,0,MI-H-97,Jack Bader,Democratic,D,15977,37.15,2,0,0,civicAPI
 state_house,MI,97,0,MI-H-97,Write-in,Nonpartisan,W,0,0.0,3,0,0,civicAPI
-state_house,MI,98,0,MI-H-98,Gregory Alexander,R,R,30021,72.02,1,1,,AP via NYT (unofficial)
-state_house,MI,98,0,MI-H-98,Keith Brusseau,D,D,11665,27.98,2,0,,AP via NYT (unofficial)
+state_house,MI,98,0,MI-H-98,Gregory Alexander,R,R,30020,72.01,1,1,,AP via NYT (unofficial)
+state_house,MI,98,0,MI-H-98,Keith Brusseau,D,D,11670,27.99,2,0,,AP via NYT (unofficial)
 state_house,MI,99,0,MI-H-99,Mike Hoadley,Republican,R,28839,66.72,1,1,0,civicAPI
 state_house,MI,99,0,MI-H-99,David Forgione,Democratic,D,13647,31.57,2,0,0,civicAPI
 state_house,MI,99,0,MI-H-99,Steven Jacob Lull,Libertarian,L,739,1.71,3,0,0,civicAPI
@@ -6125,8 +6252,8 @@ state_house,MI,100,0,MI-H-100,Write-in,Nonpartisan,W,0,0.0,3,0,0,civicAPI
 state_house,MI,101,0,MI-H-101,Jaxon Deur,Republican,R,28074,66.28,1,1,0,civicAPI
 state_house,MI,101,0,MI-H-101,Christopher R. Crain,Democratic,D,14281,33.72,2,0,0,civicAPI
 state_house,MI,101,0,MI-H-101,Write-in,Nonpartisan,W,0,0.0,3,0,0,civicAPI
-state_house,MI,102,0,MI-H-102,Curt Vanderwall,R,R,27043,58.66,1,1,,AP via NYT (unofficial)
-state_house,MI,102,0,MI-H-102,Angel Coon,D,D,18399,39.91,2,0,,AP via NYT (unofficial)
+state_house,MI,102,0,MI-H-102,Curt Vanderwall,R,R,27044,58.64,1,1,,AP via NYT (unofficial)
+state_house,MI,102,0,MI-H-102,Angel Coon,D,D,18409,39.92,2,0,,AP via NYT (unofficial)
 state_house,MI,102,0,MI-H-102,Shawn Orton,LIB,L,662,1.44,3,0,,AP via NYT (unofficial)
 state_house,MI,103,0,MI-H-103,Betsy Coffia,Democratic,D,32811,57.19,1,1,0,civicAPI
 state_house,MI,103,0,MI-H-103,Edwin B. Dean,Republican,R,23778,41.44,2,0,0,civicAPI
@@ -6136,20 +6263,20 @@ state_house,MI,104,0,MI-H-104,John R. Roth,Republican,R,29721,59.61,1,1,0,civicA
 state_house,MI,104,0,MI-H-104,Mitchell Ryan Distin,Democratic,D,19214,38.54,2,0,0,civicAPI
 state_house,MI,104,0,MI-H-104,Alexander Jarvis,Libertarian,L,923,1.85,3,0,0,civicAPI
 state_house,MI,104,0,MI-H-104,Write-in,Nonpartisan,W,0,0.0,4,0,0,civicAPI
-state_house,MI,105,0,MI-H-105,Ken Borton,R,R,30628,66.05,1,1,,AP via NYT (unofficial)
-state_house,MI,105,0,MI-H-105,Rachel Longendyke Teeter,D,D,14970,32.28,2,0,,AP via NYT (unofficial)
+state_house,MI,105,0,MI-H-105,Ken Borton,R,R,30628,66.04,1,1,,AP via NYT (unofficial)
+state_house,MI,105,0,MI-H-105,Rachel Longendyke Teeter,D,D,14975,32.29,2,0,,AP via NYT (unofficial)
 state_house,MI,105,0,MI-H-105,Frank Tillman,LIB,L,773,1.67,3,0,,AP via NYT (unofficial)
-state_house,MI,106,0,MI-H-106,Cam Cavitt,R,R,31867,68.65,1,1,,AP via NYT (unofficial)
-state_house,MI,106,0,MI-H-106,Mary Hamilton,D,D,14555,31.35,2,0,,AP via NYT (unofficial)
-state_house,MI,107,0,MI-H-107,Parker Fairbairn,R,R,28125,57.43,1,1,,AP via NYT (unofficial)
-state_house,MI,107,0,MI-H-107,Melissa Perron,D,D,20844,42.57,2,0,,AP via NYT (unofficial)
+state_house,MI,106,0,MI-H-106,Cam Cavitt,R,R,31872,68.64,1,1,,AP via NYT (unofficial)
+state_house,MI,106,0,MI-H-106,Mary Hamilton,D,D,14561,31.36,2,0,,AP via NYT (unofficial)
+state_house,MI,107,0,MI-H-107,Parker Fairbairn,R,R,28127,57.42,1,1,,AP via NYT (unofficial)
+state_house,MI,107,0,MI-H-107,Melissa Perron,D,D,20855,42.58,2,0,,AP via NYT (unofficial)
 state_house,MI,108,0,MI-H-108,Larry Johnson,Republican,R,25052,62.81,1,1,0,civicAPI
 state_house,MI,108,0,MI-H-108,Rachel M. Keys,Democratic,D,14834,37.19,2,0,0,civicAPI
 state_house,MI,108,0,MI-H-108,Write-in,Nonpartisan,W,0,0.0,3,0,0,civicAPI
-state_house,MI,109,0,MI-H-109,Anna Rink,D,D,23804,53.61,1,1,,AP via NYT (unofficial)
+state_house,MI,109,0,MI-H-109,Anna Rink,D,D,23811,53.61,1,1,,AP via NYT (unofficial)
 state_house,MI,109,0,MI-H-109,Karl Bohnak,R,R,20602,46.39,2,0,,AP via NYT (unofficial)
-state_house,MI,110,0,MI-H-110,Gregory Markkanen,R,R,24235,58.96,1,1,,AP via NYT (unofficial)
-state_house,MI,110,0,MI-H-110,Brian Irizarry,D,D,16871,41.04,2,0,,AP via NYT (unofficial)
+state_house,MI,110,0,MI-H-110,Gregory Markkanen,R,R,24237,58.95,1,1,,AP via NYT (unofficial)
+state_house,MI,110,0,MI-H-110,Brian Irizarry,D,D,16876,41.05,2,0,,AP via NYT (unofficial)
 state_house,MN,1A,0,MN-H-1A,John Burkel,R,R,13258,71.91,1,,,Minnesota Secretary of State
 state_house,MN,1A,0,MN-H-1A,Leanna Sandahl,DFL,D,5170,28.04,2,,,Minnesota Secretary of State
 state_house,MN,1A,0,MN-H-1A,Write-In,WI,W,9,0.05,3,,,Minnesota Secretary of State
@@ -8757,9 +8884,9 @@ state_house,OH,42,0,OH-H-42,Robert McMahon,Republican,R,8500,29.13,2,0,0,civicAP
 state_house,OH,43,0,OH-H-43,Michele Grim,Democratic,D,23569,65.79,1,1,0,civicAPI
 state_house,OH,43,0,OH-H-43,David Karmol,Republican,R,11070,30.9,2,0,0,civicAPI
 state_house,OH,43,0,OH-H-43,Zach Hall,Libertarian,L,1185,3.31,3,0,0,civicAPI
-state_house,OH,44,0,OH-H-44,Edward L. Schimmel,Republican,R,26612,47.97,1,0,0,civicAPI
-state_house,OH,44,0,OH-H-44,David J. Fournier,Democratic,D,26556,47.87,2,0,0,civicAPI
-state_house,OH,44,0,OH-H-44,Lyndsey A. Stough,Independent,I,2313,4.17,3,0,0,civicAPI
+state_house,OH,44,0,OH-H-44,David Fournier,D,D,27363,48.21,1,,,AP via NYT (unofficial)
+state_house,OH,44,0,OH-H-44,Edward Schimmel,R,R,27051,47.66,2,,,AP via NYT (unofficial)
+state_house,OH,44,0,OH-H-44,Lyndsey Stough,IND,I,2343,4.13,3,,,AP via NYT (unofficial)
 state_house,OH,45,0,OH-H-45,Jennifer Gross,Republican,R,29055,55.97,1,1,0,civicAPI
 state_house,OH,45,0,OH-H-45,Jayson Ameer Rasheed,Democratic,D,22859,44.03,2,0,0,civicAPI
 state_house,OH,46,0,OH-H-46,Thomas Hall,Republican,R,27016,58.54,1,1,0,civicAPI
@@ -12808,67 +12935,97 @@ state_senate,KY,36,0,KY-S-36,Sarah Cole McIntosh,D,D,26755,52.03,1,1,,AP via NYT
 state_senate,KY,36,0,KY-S-36,Julie Adams,R,R,24663,47.97,2,0,,AP via NYT (unofficial)
 state_senate,KY,38,0,KY-S-38,Mike Nemes,Republican,R,0,0,1,1,0,civicAPI
 state_senate,KY,38,0,KY-S-38,Write-in,Nonpartisan,W,0,0,2,0,0,civicAPI
-state_senate,MA,1stbristolplymouth,0,MA-S-1stbristolplymouth,Michael Rodrigues,D,D,33921,57.56,1,1,,AP via NYT (unofficial)
-state_senate,MA,1stbristolplymouth,0,MA-S-1stbristolplymouth,Gabriel Amaral,R,R,24961,42.35,2,0,,AP via NYT (unofficial)
-state_senate,MA,1stbristolplymouth,0,MA-S-1stbristolplymouth,Total Write-ins,OTH,W,51,0.09,3,0,,AP via NYT (unofficial)
-state_senate,MA,1stessex,0,MA-S-1stessex,Pavel Payano,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_senate,MA,1stessexmiddlesex,0,MA-S-1stessexmiddlesex,Bruce Tarr,R,R,0,0,1,1,,AP via NYT (unofficial)
-state_senate,MA,1stmiddlesex,0,MA-S-1stmiddlesex,Vanna Howard,D,D,28836,58.75,1,1,,AP via NYT (unofficial)
-state_senate,MA,1stmiddlesex,0,MA-S-1stmiddlesex,Sam Meas,R,R,12866,26.21,2,0,,AP via NYT (unofficial)
-state_senate,MA,1stmiddlesex,0,MA-S-1stmiddlesex,Joe Espinola,IND,I,7348,14.97,3,0,,AP via NYT (unofficial)
-state_senate,MA,1stmiddlesex,0,MA-S-1stmiddlesex,Total Write-ins,OTH,W,35,0.07,4,0,,AP via NYT (unofficial)
-state_senate,MA,1stplymouthnorfolk,0,MA-S-1stplymouthnorfolk,Patrick O’Connor,R,R,0,0,1,1,,AP via NYT (unofficial)
-state_senate,MA,1stsuffolk,0,MA-S-1stsuffolk,Nicholas Collins,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_senate,MA,1stworcester,0,MA-S-1stworcester,Robyn Kennedy,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_senate,MA,2ndbristolplymouth,0,MA-S-2ndbristolplymouth,Mark Montigny,D,D,35205,64.11,1,1,,AP via NYT (unofficial)
-state_senate,MA,2ndbristolplymouth,0,MA-S-2ndbristolplymouth,Robert McConnell,R,R,19655,35.79,2,0,,AP via NYT (unofficial)
-state_senate,MA,2ndbristolplymouth,0,MA-S-2ndbristolplymouth,Total Write-ins,OTH,W,55,0.1,3,0,,AP via NYT (unofficial)
-state_senate,MA,2ndessex,0,MA-S-2ndessex,Joan Lovely,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_senate,MA,2ndessexmiddlesex,0,MA-S-2ndessexmiddlesex,Barry Finegold,D,D,50438,65.05,1,1,,AP via NYT (unofficial)
-state_senate,MA,2ndessexmiddlesex,0,MA-S-2ndessexmiddlesex,Theodore Semesnyei,R,R,27034,34.87,2,0,,AP via NYT (unofficial)
-state_senate,MA,2ndessexmiddlesex,0,MA-S-2ndessexmiddlesex,Total Write-ins,OTH,W,65,0.08,3,0,,AP via NYT (unofficial)
-state_senate,MA,2ndmiddlesex,0,MA-S-2ndmiddlesex,Erika Uyterhoeven,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_senate,MA,2ndplymouthnorfolk,0,MA-S-2ndplymouthnorfolk,Michael Brady,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_senate,MA,2ndsuffolk,0,MA-S-2ndsuffolk,Liz Miranda,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_senate,MA,2ndworcester,0,MA-S-2ndworcester,Michael Moore,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_senate,MA,3rdbristolplymouth,0,MA-S-3rdbristolplymouth,Kelly Dooner,R,R,0,0,1,1,,AP via NYT (unofficial)
-state_senate,MA,3rdessex,0,MA-S-3rdessex,Brendan Crighton,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_senate,MA,3rdmiddlesex,0,MA-S-3rdmiddlesex,Michael Barrett,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_senate,MA,3rdsuffolk,0,MA-S-3rdsuffolk,Lydia Edwards,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_senate,MA,4thmiddlesex,0,MA-S-4thmiddlesex,Cindy Friedman,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_senate,MA,5thmiddlesex,0,MA-S-5thmiddlesex,Kate Lipper-Garabedian,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_senate,MA,berkshirehampdenfranklinhampshire,0,MA-S-berkshirehampdenfranklinhampshire,Paul Mark,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_senate,MA,bristolnorfolk,0,MA-S-bristolnorfolk,Paul Feeney,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_senate,MA,capeislands,0,MA-S-capeislands,Julian Cyr,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_senate,MA,hampden,0,MA-S-hampden,Adam Gomez,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_senate,MA,hampdenhampshire,0,MA-S-hampdenhampshire,John Velis,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_senate,MA,hampdenhampshireworcester,0,MA-S-hampdenhampshireworcester,Jacob Oliveira,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_senate,MA,hampshirefranklinworcester,0,MA-S-hampshirefranklinworcester,Joanne Comerford,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_senate,MA,middlesexnorfolk,0,MA-S-middlesexnorfolk,Karen Spilka,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_senate,MA,middlesexsuffolk,0,MA-S-middlesexsuffolk,Sal DiDomenico,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_senate,MA,middlesexworcester,0,MA-S-middlesexworcester,James Eldridge,D,D,56540,73.7,1,1,,AP via NYT (unofficial)
-state_senate,MA,middlesexworcester,0,MA-S-middlesexworcester,Joseph Shea,R,R,20091,26.19,2,0,,AP via NYT (unofficial)
-state_senate,MA,middlesexworcester,0,MA-S-middlesexworcester,Total Write-ins,OTH,W,87,0.11,3,0,,AP via NYT (unofficial)
-state_senate,MA,norfolkmiddlesex,0,MA-S-norfolkmiddlesex,Cynthia Creem,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_senate,MA,norfolkplymouth,0,MA-S-norfolkplymouth,John Keenan,D,D,41246,72.9,1,1,,AP via NYT (unofficial)
-state_senate,MA,norfolkplymouth,0,MA-S-norfolkplymouth,Alexander Mendez,IND,I,15095,26.68,2,0,,AP via NYT (unofficial)
-state_senate,MA,norfolkplymouth,0,MA-S-norfolkplymouth,Total Write-ins,OTH,W,241,0.43,3,0,,AP via NYT (unofficial)
-state_senate,MA,norfolkplymouthbristol,0,MA-S-norfolkplymouthbristol,William Driscoll,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_senate,MA,norfolksuffolk,0,MA-S-norfolksuffolk,Persis Yu,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_senate,MA,norfolkworcestermiddlesex,0,MA-S-norfolkworcestermiddlesex,Rebecca Rausch,D,D,0,0,1,1,,AP via NYT (unofficial)
-state_senate,MA,plymouthbarnstable,0,MA-S-plymouthbarnstable,Dylan Fernandes,D,D,57207,60.11,1,1,,AP via NYT (unofficial)
-state_senate,MA,plymouthbarnstable,0,MA-S-plymouthbarnstable,Kari MacRae,R,R,37909,39.83,2,0,,AP via NYT (unofficial)
-state_senate,MA,plymouthbarnstable,0,MA-S-plymouthbarnstable,Total Write-ins,OTH,W,51,0.05,3,0,,AP via NYT (unofficial)
-state_senate,MA,suffolkmiddlesex,0,MA-S-suffolkmiddlesex,William Brownsberger,D,D,46750,90.05,1,1,,AP via NYT (unofficial)
-state_senate,MA,suffolkmiddlesex,0,MA-S-suffolkmiddlesex,Brandon Wood,UNR,O,4713,9.08,2,0,,AP via NYT (unofficial)
-state_senate,MA,suffolkmiddlesex,0,MA-S-suffolkmiddlesex,Total Write-ins,OTH,W,452,0.87,3,0,,AP via NYT (unofficial)
-state_senate,MA,worcesterhampden,0,MA-S-worcesterhampden,Ryan Fattman,R,R,0,0,1,1,,AP via NYT (unofficial)
-state_senate,MA,worcesterhampshire,0,MA-S-worcesterhampshire,Peter Durant,R,R,38804,53.77,1,1,,AP via NYT (unofficial)
-state_senate,MA,worcesterhampshire,0,MA-S-worcesterhampshire,Shannon Teabo,D,D,33317,46.17,2,0,,AP via NYT (unofficial)
-state_senate,MA,worcesterhampshire,0,MA-S-worcesterhampshire,Total Write-ins,OTH,W,48,0.07,3,0,,AP via NYT (unofficial)
-state_senate,MA,worcestermiddlesex,0,MA-S-worcestermiddlesex,John Cronin,D,D,47819,79.64,1,1,,AP via NYT (unofficial)
-state_senate,MA,worcestermiddlesex,0,MA-S-worcestermiddlesex,Ming Zhang,UNR,O,11897,19.81,2,0,,AP via NYT (unofficial)
-state_senate,MA,worcestermiddlesex,0,MA-S-worcestermiddlesex,Total Write-ins,OTH,W,325,0.54,3,0,,AP via NYT (unofficial)
+state_senate,MA,1stbristolplymouth,0,MA-S-1stbristolplymouth,Michael J. Rodrigues,Democratic,D,33921,57.56,1,,,Massachusetts Secretary of the Commonwealth
+state_senate,MA,1stbristolplymouth,0,MA-S-1stbristolplymouth,Gabriel Boomer Amaral,Republican,R,24961,42.35,2,,,Massachusetts Secretary of the Commonwealth
+state_senate,MA,1stbristolplymouth,0,MA-S-1stbristolplymouth,Write-in,,W,51,0.09,3,,,Massachusetts Secretary of the Commonwealth
+state_senate,MA,1stessex,0,MA-S-1stessex,Pavel M. Payano,Democratic,D,26782,95.74,1,,,Massachusetts Secretary of the Commonwealth
+state_senate,MA,1stessex,0,MA-S-1stessex,Write-in,,W,1193,4.26,2,,,Massachusetts Secretary of the Commonwealth
+state_senate,MA,1stessexmiddlesex,0,MA-S-1stessexmiddlesex,Bruce E. Tarr,Republican,R,68502,98.41,1,,,Massachusetts Secretary of the Commonwealth
+state_senate,MA,1stessexmiddlesex,0,MA-S-1stessexmiddlesex,Write-in,,W,1109,1.59,2,,,Massachusetts Secretary of the Commonwealth
+state_senate,MA,1stmiddlesex,0,MA-S-1stmiddlesex,Vanna Howard,Democratic,D,28836,58.75,1,,,Massachusetts Secretary of the Commonwealth
+state_senate,MA,1stmiddlesex,0,MA-S-1stmiddlesex,Sam S. Meas,Republican,R,12866,26.21,2,,,Massachusetts Secretary of the Commonwealth
+state_senate,MA,1stmiddlesex,0,MA-S-1stmiddlesex,Joe Espinola,Independent,I,7348,14.97,3,,,Massachusetts Secretary of the Commonwealth
+state_senate,MA,1stmiddlesex,0,MA-S-1stmiddlesex,Write-in,,W,35,0.07,4,,,Massachusetts Secretary of the Commonwealth
+state_senate,MA,1stplymouthnorfolk,0,MA-S-1stplymouthnorfolk,Patrick M. O'Connor,Republican,R,62034,99.03,1,,,Massachusetts Secretary of the Commonwealth
+state_senate,MA,1stplymouthnorfolk,0,MA-S-1stplymouthnorfolk,Write-in,,W,609,0.97,2,,,Massachusetts Secretary of the Commonwealth
+state_senate,MA,1stsuffolk,0,MA-S-1stsuffolk,Nicholas P. Collins,Democratic,D,45827,97.51,1,,,Massachusetts Secretary of the Commonwealth
+state_senate,MA,1stsuffolk,0,MA-S-1stsuffolk,Write-in,,W,1172,2.49,2,,,Massachusetts Secretary of the Commonwealth
+state_senate,MA,1stworcester,0,MA-S-1stworcester,Robyn K. Kennedy,Democratic,D,37805,97.24,1,,,Massachusetts Secretary of the Commonwealth
+state_senate,MA,1stworcester,0,MA-S-1stworcester,Write-in,,W,1072,2.76,2,,,Massachusetts Secretary of the Commonwealth
+state_senate,MA,2ndbristolplymouth,0,MA-S-2ndbristolplymouth,Mark C. Montigny,Democratic,D,35205,64.11,1,,,Massachusetts Secretary of the Commonwealth
+state_senate,MA,2ndbristolplymouth,0,MA-S-2ndbristolplymouth,Robert Scott McConnell,Republican,R,19655,35.79,2,,,Massachusetts Secretary of the Commonwealth
+state_senate,MA,2ndbristolplymouth,0,MA-S-2ndbristolplymouth,Write-in,,W,55,0.1,3,,,Massachusetts Secretary of the Commonwealth
+state_senate,MA,2ndessex,0,MA-S-2ndessex,Joan B. Lovely,Democratic,D,55437,98.77,1,,,Massachusetts Secretary of the Commonwealth
+state_senate,MA,2ndessex,0,MA-S-2ndessex,Write-in,,W,690,1.23,2,,,Massachusetts Secretary of the Commonwealth
+state_senate,MA,2ndessexmiddlesex,0,MA-S-2ndessexmiddlesex,Barry R. Finegold,Democratic,D,50438,65.05,1,,,Massachusetts Secretary of the Commonwealth
+state_senate,MA,2ndessexmiddlesex,0,MA-S-2ndessexmiddlesex,Theodore T. Semesnyei,Republican,R,27034,34.87,2,,,Massachusetts Secretary of the Commonwealth
+state_senate,MA,2ndessexmiddlesex,0,MA-S-2ndessexmiddlesex,Write-in,,W,65,0.08,3,,,Massachusetts Secretary of the Commonwealth
+state_senate,MA,2ndmiddlesex,0,MA-S-2ndmiddlesex,Erika Uyterhoeven,Democratic,D,60115,98.38,1,,,Massachusetts Secretary of the Commonwealth
+state_senate,MA,2ndmiddlesex,0,MA-S-2ndmiddlesex,Write-in,,W,989,1.62,2,,,Massachusetts Secretary of the Commonwealth
+state_senate,MA,2ndplymouthnorfolk,0,MA-S-2ndplymouthnorfolk,Michael D. Brady,Democratic,D,42694,99.19,1,,,Massachusetts Secretary of the Commonwealth
+state_senate,MA,2ndplymouthnorfolk,0,MA-S-2ndplymouthnorfolk,Write-in,,W,350,0.81,2,,,Massachusetts Secretary of the Commonwealth
+state_senate,MA,2ndsuffolk,0,MA-S-2ndsuffolk,Liz Miranda,Democratic,D,41864,98.58,1,,,Massachusetts Secretary of the Commonwealth
+state_senate,MA,2ndsuffolk,0,MA-S-2ndsuffolk,Write-in,,W,604,1.42,2,,,Massachusetts Secretary of the Commonwealth
+state_senate,MA,2ndworcester,0,MA-S-2ndworcester,Michael O. Moore,Democratic,D,45350,98.42,1,,,Massachusetts Secretary of the Commonwealth
+state_senate,MA,2ndworcester,0,MA-S-2ndworcester,Write-in,,W,730,1.58,2,,,Massachusetts Secretary of the Commonwealth
+state_senate,MA,3rdbristolplymouth,0,MA-S-3rdbristolplymouth,Kelly A. Dooner,Republican,R,51497,98.79,1,,,Massachusetts Secretary of the Commonwealth
+state_senate,MA,3rdbristolplymouth,0,MA-S-3rdbristolplymouth,Write-in,,W,633,1.21,2,,,Massachusetts Secretary of the Commonwealth
+state_senate,MA,3rdessex,0,MA-S-3rdessex,Brendan Peter Crighton,Democratic,D,43016,98.26,1,,,Massachusetts Secretary of the Commonwealth
+state_senate,MA,3rdessex,0,MA-S-3rdessex,Write-in,,W,761,1.74,2,,,Massachusetts Secretary of the Commonwealth
+state_senate,MA,3rdmiddlesex,0,MA-S-3rdmiddlesex,Michael J. Barrett,Democratic,D,53557,98.8,1,,,Massachusetts Secretary of the Commonwealth
+state_senate,MA,3rdmiddlesex,0,MA-S-3rdmiddlesex,Write-in,,W,653,1.2,2,,,Massachusetts Secretary of the Commonwealth
+state_senate,MA,3rdsuffolk,0,MA-S-3rdsuffolk,Lydia Marie Edwards,Democratic,D,36945,96.9,1,,,Massachusetts Secretary of the Commonwealth
+state_senate,MA,3rdsuffolk,0,MA-S-3rdsuffolk,Write-in,,W,1183,3.1,2,,,Massachusetts Secretary of the Commonwealth
+state_senate,MA,4thmiddlesex,0,MA-S-4thmiddlesex,Cindy F. Friedman,Democratic,D,58344,98.56,1,,,Massachusetts Secretary of the Commonwealth
+state_senate,MA,4thmiddlesex,0,MA-S-4thmiddlesex,Write-in,,W,853,1.44,2,,,Massachusetts Secretary of the Commonwealth
+state_senate,MA,5thmiddlesex,0,MA-S-5thmiddlesex,Kate Lipper-Garabedian,Democratic,D,53186,98.41,1,,,Massachusetts Secretary of the Commonwealth
+state_senate,MA,5thmiddlesex,0,MA-S-5thmiddlesex,Write-in,,W,861,1.59,2,,,Massachusetts Secretary of the Commonwealth
+state_senate,MA,berkshirehampdenfranklinhampshire,0,MA-S-berkshirehampdenfranklinhampshire,Paul W. Mark,Democratic,D,58829,99.02,1,,,Massachusetts Secretary of the Commonwealth
+state_senate,MA,berkshirehampdenfranklinhampshire,0,MA-S-berkshirehampdenfranklinhampshire,Write-in,,W,584,0.98,2,,,Massachusetts Secretary of the Commonwealth
+state_senate,MA,bristolnorfolk,0,MA-S-bristolnorfolk,Paul Richard Feeney,Democratic,D,55261,98.64,1,,,Massachusetts Secretary of the Commonwealth
+state_senate,MA,bristolnorfolk,0,MA-S-bristolnorfolk,Write-in,,W,761,1.36,2,,,Massachusetts Secretary of the Commonwealth
+state_senate,MA,capeislands,0,MA-S-capeislands,Julian Cyr,Democratic,D,65025,97.78,1,,,Massachusetts Secretary of the Commonwealth
+state_senate,MA,capeislands,0,MA-S-capeislands,Write-in,,W,1473,2.22,2,,,Massachusetts Secretary of the Commonwealth
+state_senate,MA,hampden,0,MA-S-hampden,Adam Gomez,Democratic,D,30381,96.41,1,,,Massachusetts Secretary of the Commonwealth
+state_senate,MA,hampden,0,MA-S-hampden,Write-in,,W,1132,3.59,2,,,Massachusetts Secretary of the Commonwealth
+state_senate,MA,hampdenhampshire,0,MA-S-hampdenhampshire,John Christopher Velis,Democratic,D,47515,99.02,1,,,Massachusetts Secretary of the Commonwealth
+state_senate,MA,hampdenhampshire,0,MA-S-hampdenhampshire,Write-in,,W,472,0.98,2,,,Massachusetts Secretary of the Commonwealth
+state_senate,MA,hampdenhampshireworcester,0,MA-S-hampdenhampshireworcester,Jacob R. Oliveira,Democratic,D,53216,97.93,1,,,Massachusetts Secretary of the Commonwealth
+state_senate,MA,hampdenhampshireworcester,0,MA-S-hampdenhampshireworcester,Write-in,,W,1123,2.07,2,,,Massachusetts Secretary of the Commonwealth
+state_senate,MA,hampshirefranklinworcester,0,MA-S-hampshirefranklinworcester,Joanne M. Comerford,Democratic,D,56535,98.8,1,,,Massachusetts Secretary of the Commonwealth
+state_senate,MA,hampshirefranklinworcester,0,MA-S-hampshirefranklinworcester,Write-in,,W,689,1.2,2,,,Massachusetts Secretary of the Commonwealth
+state_senate,MA,middlesexnorfolk,0,MA-S-middlesexnorfolk,Karen E. Spilka,Democratic,D,55454,97.8,1,,,Massachusetts Secretary of the Commonwealth
+state_senate,MA,middlesexnorfolk,0,MA-S-middlesexnorfolk,Write-in,,W,1246,2.2,2,,,Massachusetts Secretary of the Commonwealth
+state_senate,MA,middlesexsuffolk,0,MA-S-middlesexsuffolk,Sal N. DiDomenico,Democratic,D,38034,98.58,1,,,Massachusetts Secretary of the Commonwealth
+state_senate,MA,middlesexsuffolk,0,MA-S-middlesexsuffolk,Write-in,,W,546,1.42,2,,,Massachusetts Secretary of the Commonwealth
+state_senate,MA,middlesexworcester,0,MA-S-middlesexworcester,James Bradley Eldridge,Democratic,D,56540,73.7,1,,,Massachusetts Secretary of the Commonwealth
+state_senate,MA,middlesexworcester,0,MA-S-middlesexworcester,Joseph Timothy Shea,Republican,R,20091,26.19,2,,,Massachusetts Secretary of the Commonwealth
+state_senate,MA,middlesexworcester,0,MA-S-middlesexworcester,Write-in,,W,87,0.11,3,,,Massachusetts Secretary of the Commonwealth
+state_senate,MA,norfolkmiddlesex,0,MA-S-norfolkmiddlesex,Cynthia Stone Creem,Democratic,D,55894,98.76,1,,,Massachusetts Secretary of the Commonwealth
+state_senate,MA,norfolkmiddlesex,0,MA-S-norfolkmiddlesex,Write-in,,W,701,1.24,2,,,Massachusetts Secretary of the Commonwealth
+state_senate,MA,norfolkplymouth,0,MA-S-norfolkplymouth,John F. Keenan,Democratic,D,41246,72.9,1,,,Massachusetts Secretary of the Commonwealth
+state_senate,MA,norfolkplymouth,0,MA-S-norfolkplymouth,Alexander N. Mendez,Independent,I,15095,26.68,2,,,Massachusetts Secretary of the Commonwealth
+state_senate,MA,norfolkplymouth,0,MA-S-norfolkplymouth,Write-in,,W,241,0.43,3,,,Massachusetts Secretary of the Commonwealth
+state_senate,MA,norfolkplymouthbristol,0,MA-S-norfolkplymouthbristol,"William J. Driscoll, Jr",Democratic,D,49358,98.51,1,,,Massachusetts Secretary of the Commonwealth
+state_senate,MA,norfolkplymouthbristol,0,MA-S-norfolkplymouthbristol,Write-in,,W,748,1.49,2,,,Massachusetts Secretary of the Commonwealth
+state_senate,MA,norfolksuffolk,0,MA-S-norfolksuffolk,Persis S. Yu,Democratic,D,56646,97.27,1,,,Massachusetts Secretary of the Commonwealth
+state_senate,MA,norfolksuffolk,0,MA-S-norfolksuffolk,Write-in,,W,1590,2.73,2,,,Massachusetts Secretary of the Commonwealth
+state_senate,MA,norfolkworcestermiddlesex,0,MA-S-norfolkworcestermiddlesex,Rebecca L. Rausch,Democratic,D,58147,97.2,1,,,Massachusetts Secretary of the Commonwealth
+state_senate,MA,norfolkworcestermiddlesex,0,MA-S-norfolkworcestermiddlesex,Write-in,,W,1675,2.8,2,,,Massachusetts Secretary of the Commonwealth
+state_senate,MA,plymouthbarnstable,0,MA-S-plymouthbarnstable,Dylan A. Fernandes,Democratic,D,57207,60.11,1,,,Massachusetts Secretary of the Commonwealth
+state_senate,MA,plymouthbarnstable,0,MA-S-plymouthbarnstable,Kari Macrae,Republican,R,37909,39.83,2,,,Massachusetts Secretary of the Commonwealth
+state_senate,MA,plymouthbarnstable,0,MA-S-plymouthbarnstable,Write-in,,W,51,0.05,3,,,Massachusetts Secretary of the Commonwealth
+state_senate,MA,suffolkmiddlesex,0,MA-S-suffolkmiddlesex,William N. Brownsberger,Democratic,D,46750,90.05,1,,,Massachusetts Secretary of the Commonwealth
+state_senate,MA,suffolkmiddlesex,0,MA-S-suffolkmiddlesex,Brandon Charles Wood,Independent,I,4713,9.08,2,,,Massachusetts Secretary of the Commonwealth
+state_senate,MA,suffolkmiddlesex,0,MA-S-suffolkmiddlesex,Write-in,,W,452,0.87,3,,,Massachusetts Secretary of the Commonwealth
+state_senate,MA,worcesterhampden,0,MA-S-worcesterhampden,Ryan C. Fattman,Republican,R,57433,97.68,1,,,Massachusetts Secretary of the Commonwealth
+state_senate,MA,worcesterhampden,0,MA-S-worcesterhampden,Write-in,,W,1362,2.32,2,,,Massachusetts Secretary of the Commonwealth
+state_senate,MA,worcesterhampshire,0,MA-S-worcesterhampshire,Peter J. Durant,Republican,R,38804,53.77,1,,,Massachusetts Secretary of the Commonwealth
+state_senate,MA,worcesterhampshire,0,MA-S-worcesterhampshire,Shannon M. Teabo,Democratic,D,33317,46.17,2,,,Massachusetts Secretary of the Commonwealth
+state_senate,MA,worcesterhampshire,0,MA-S-worcesterhampshire,Write-in,,W,48,0.07,3,,,Massachusetts Secretary of the Commonwealth
+state_senate,MA,worcestermiddlesex,0,MA-S-worcestermiddlesex,"John R. Cronin, Jr.",Democratic,D,47819,79.64,1,,,Massachusetts Secretary of the Commonwealth
+state_senate,MA,worcestermiddlesex,0,MA-S-worcestermiddlesex,Ming Zhang,Independent,I,11897,19.81,2,,,Massachusetts Secretary of the Commonwealth
+state_senate,MA,worcestermiddlesex,0,MA-S-worcestermiddlesex,Write-in,,W,325,0.54,3,,,Massachusetts Secretary of the Commonwealth
 state_senate,MD,1,0,MD-S-1,Mike McKay,Republican,R,30691,67.95,1,1,0,civicAPI
 state_senate,MD,1,0,MD-S-1,Ashley Emerick,Democratic,D,14419,31.92,2,0,0,civicAPI
 state_senate,MD,1,0,MD-S-1,Write-in,Nonpartisan,W,58,0.13,3,0,0,civicAPI
@@ -13080,8 +13237,8 @@ state_senate,MI,5,0,MI-S-5,Write-in,Nonpartisan,W,441,0.35,3,0,0,civicAPI
 state_senate,MI,6,0,MI-S-6,Mary Cavanagh,Democratic,D,91688,92.44,1,1,0,civicAPI
 state_senate,MI,6,0,MI-S-6,Joi Pokerwinski,Republican,R,7099,7.16,2,0,0,civicAPI
 state_senate,MI,6,0,MI-S-6,Write-in,Nonpartisan,W,395,0.4,3,0,0,civicAPI
-state_senate,MI,7,0,MI-S-7,Jason Hoskins,D,D,88879,71.36,1,1,,AP via NYT (unofficial)
-state_senate,MI,7,0,MI-S-7,Anthony Paesano,R,R,35675,28.64,2,0,,AP via NYT (unofficial)
+state_senate,MI,7,0,MI-S-7,Jason Hoskins,D,D,88930,71.36,1,1,,AP via NYT (unofficial)
+state_senate,MI,7,0,MI-S-7,Anthony Paesano,R,R,35698,28.64,2,0,,AP via NYT (unofficial)
 state_senate,MI,8,0,MI-S-8,Dayna Polehanki,Democratic,D,84917,60.01,1,1,0,civicAPI
 state_senate,MI,8,0,MI-S-8,Kenneth D. Massey,Republican,R,56584,39.99,2,0,0,civicAPI
 state_senate,MI,8,0,MI-S-8,Write-in,Nonpartisan,W,0,0.0,3,0,0,civicAPI
@@ -13099,8 +13256,8 @@ state_senate,MI,11,0,MI-S-11,Write-in,Nonpartisan,W,463,0.42,3,0,0,civicAPI
 state_senate,MI,12,0,MI-S-12,Kevin Hertel,Democratic,D,70548,53.26,1,1,0,civicAPI
 state_senate,MI,12,0,MI-S-12,John Goldwater,Republican,R,61414,46.37,2,0,0,civicAPI
 state_senate,MI,12,0,MI-S-12,Write-in,Nonpartisan,W,488,0.37,3,0,0,civicAPI
-state_senate,MI,13,0,MI-S-13,Sean Carlson,D,D,71577,53.04,1,1,,AP via NYT (unofficial)
-state_senate,MI,13,0,MI-S-13,Ryan Berman,R,R,63379,46.96,2,0,,AP via NYT (unofficial)
+state_senate,MI,13,0,MI-S-13,Sean Carlson,D,D,71616,53.05,1,1,,AP via NYT (unofficial)
+state_senate,MI,13,0,MI-S-13,Ryan Berman,R,R,63387,46.95,2,0,,AP via NYT (unofficial)
 state_senate,MI,14,0,MI-S-14,Sue Shink,Democratic,D,79201,60.49,1,1,0,civicAPI
 state_senate,MI,14,0,MI-S-14,Tawn Shawnelle Beliger,Republican,R,51736,39.51,2,0,0,civicAPI
 state_senate,MI,14,0,MI-S-14,Write-in,Nonpartisan,W,0,0.0,3,0,0,civicAPI
@@ -13130,8 +13287,8 @@ state_senate,MI,21,0,MI-S-21,Write-in,Nonpartisan,W,0,0.0,3,0,0,civicAPI
 state_senate,MI,22,0,MI-S-22,Mike Murphy,Republican,R,87884,60.3,1,1,0,civicAPI
 state_senate,MI,22,0,MI-S-22,Robert Hower,Democratic,D,57858,39.7,2,0,0,civicAPI
 state_senate,MI,22,0,MI-S-22,Write-in,Nonpartisan,W,0,0.0,3,0,0,civicAPI
-state_senate,MI,23,0,MI-S-23,Donni Steele,R,R,84995,58.77,1,1,,AP via NYT (unofficial)
-state_senate,MI,23,0,MI-S-23,Greg Hill,D,D,59619,41.23,2,0,,AP via NYT (unofficial)
+state_senate,MI,23,0,MI-S-23,Donni Steele,R,R,85006,58.76,1,1,,AP via NYT (unofficial)
+state_senate,MI,23,0,MI-S-23,Greg Hill,D,D,59658,41.24,2,0,,AP via NYT (unofficial)
 state_senate,MI,24,0,MI-S-24,Douglas Chester Wozniak,Republican,R,80333,60.1,1,1,0,civicAPI
 state_senate,MI,24,0,MI-S-24,Edlira Sako,Democratic,D,52880,39.56,2,0,0,civicAPI
 state_senate,MI,24,0,MI-S-24,Write-in,Nonpartisan,W,452,0.34,3,0,0,civicAPI
@@ -13141,8 +13298,8 @@ state_senate,MI,25,0,MI-S-25,Write-in,Nonpartisan,W,0,0.0,3,0,0,civicAPI
 state_senate,MI,26,0,MI-S-26,Matthew Bierlein,Republican,R,74613,60.62,1,1,0,civicAPI
 state_senate,MI,26,0,MI-S-26,Brendan J. Johnson,Democratic,D,48470,39.38,2,0,0,civicAPI
 state_senate,MI,26,0,MI-S-26,Write-in,Nonpartisan,W,0,0.0,3,0,0,civicAPI
-state_senate,MI,27,0,MI-S-27,John Cherry,D,D,71744,66.62,1,1,,AP via NYT (unofficial)
-state_senate,MI,27,0,MI-S-27,Bill Bain,R,R,35946,33.38,2,0,,AP via NYT (unofficial)
+state_senate,MI,27,0,MI-S-27,John Cherry,D,D,71771,66.63,1,1,,AP via NYT (unofficial)
+state_senate,MI,27,0,MI-S-27,Bill Bain,R,R,35949,33.37,2,0,,AP via NYT (unofficial)
 state_senate,MI,28,0,MI-S-28,Rashida Harrison,Democratic,D,71701,56.84,1,1,0,civicAPI
 state_senate,MI,28,0,MI-S-28,Julie L. DeRose,Republican,R,51058,40.48,2,0,0,civicAPI
 state_senate,MI,28,0,MI-S-28,Wes Peterson,Working Class,O,1878,1.49,3,0,0,civicAPI
@@ -13154,10 +13311,10 @@ state_senate,MI,29,0,MI-S-29,Write-in,Nonpartisan,W,276,0.25,3,0,0,civicAPI
 state_senate,MI,30,0,MI-S-30,Carol Glanville,Democratic,D,76081,54.85,1,1,0,civicAPI
 state_senate,MI,30,0,MI-S-30,Mark E. Huizenga,Republican,R,62625,45.15,2,0,0,civicAPI
 state_senate,MI,30,0,MI-S-30,Write-in,Nonpartisan,W,0,0.0,3,0,0,civicAPI
-state_senate,MI,31,0,MI-S-31,John Wetzel,R,R,83867,57.49,1,1,,AP via NYT (unofficial)
-state_senate,MI,31,0,MI-S-31,Chris Kleinjans,D,D,62013,42.51,2,0,,AP via NYT (unofficial)
-state_senate,MI,32,0,MI-S-32,Rebecca Amidon,D,D,62476,50.49,1,1,,AP via NYT (unofficial)
-state_senate,MI,32,0,MI-S-32,Kim Cole,R,R,61256,49.51,2,0,,AP via NYT (unofficial)
+state_senate,MI,31,0,MI-S-31,John Wetzel,R,R,82119,57.72,1,1,,AP via NYT (unofficial)
+state_senate,MI,31,0,MI-S-31,Chris Kleinjans,D,D,60140,42.28,2,0,,AP via NYT (unofficial)
+state_senate,MI,32,0,MI-S-32,Rebecca Amidon,D,D,62498,50.5,1,1,,AP via NYT (unofficial)
+state_senate,MI,32,0,MI-S-32,Kim Cole,R,R,61266,49.5,2,0,,AP via NYT (unofficial)
 state_senate,MI,33,0,MI-S-33,Gina Johnsen,Republican,R,79983,65.51,1,1,0,civicAPI
 state_senate,MI,33,0,MI-S-33,Stan Opal,Democratic,D,42113,34.49,2,0,0,civicAPI
 state_senate,MI,33,0,MI-S-33,Write-in,Nonpartisan,W,0,0.0,3,0,0,civicAPI
@@ -14222,8 +14379,8 @@ state_senate,TN,7,0,TN-S-7,Bryan Langan,Democratic,D,30044,47.28,2,0,0,civicAPI
 state_senate,TN,9,0,TN-S-9,Steve Southerland,Republican,R,0,0,1,1,0,civicAPI
 state_senate,TN,11,0,TN-S-11,Bo Watson,Republican,R,41395,52.95,1,1,0,civicAPI
 state_senate,TN,11,0,TN-S-11,Tim Roberts,Democratic,D,36789,47.05,2,0,0,civicAPI
-state_senate,TN,13,0,TN-S-13,Dawn White,Republican,R,62240,70.43,1,1,0,civicAPI
-state_senate,TN,13,0,TN-S-13,Angela Evans Wynn,Democratic,D,26130,29.57,2,0,0,civicAPI
+state_senate,TN,13,0,TN-S-13,Dawn White,R,R,33432,51.9,1,1,,AP via NYT (unofficial)
+state_senate,TN,13,0,TN-S-13,Angela Wynn,D,D,30988,48.1,2,0,,AP via NYT (unofficial)
 state_senate,TN,15,0,TN-S-15,Paul Bailey,Republican,R,0,0,1,1,0,civicAPI
 state_senate,TN,17,0,TN-S-17,Mark Pody,Republican,R,38466,52.71,1,1,0,civicAPI
 state_senate,TN,17,0,TN-S-17,Lindsey Patrick-Wright,Democratic,D,34517,47.29,2,0,0,civicAPI

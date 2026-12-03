@@ -19,7 +19,7 @@ KY,civicapi,civicapi,civicAPI,https://civicapi.org,state;county,
 LA,civicapi,civicapi,civicAPI,https://civicapi.org,state;county,Direct source not read yet: Louisiana Secretary of State (precinct CSV per contest): https://voterportal.sos.la.gov/ElectionResults/ElectionResults/Data?blob=20261103/csv/ByPrecinct_67997.csv
 ME,direct,me_sos,Maine Secretary of State,https://www.maine.gov/sos/elections-voting/election-results-data,state;county;precinct,"One workbook per office, by municipality (files marked FINAL, posted Nov 23-24); CD-2 by ward, first choices only (decided by ranked choice); overseas ballots are one STATE UOCAVA line"
 MD,civicapi,civicapi,civicAPI,https://civicapi.org,state;county,Direct source not read yet: Maryland State Board of Elections (HTML): https://elections.maryland.gov/elections/2026/general_Results/gen_results_2026_4_8.html
-MA,civicapi,civicapi,civicAPI,https://civicapi.org,state;county,
+MA,direct,ma_sec,Massachusetts Secretary of the Commonwealth,https://electionstats.state.ma.us,state;county;precinct,"Election statistics site: one CSV per contest by city or town, ward and precinct (certified Dec 1); blanks dropped, All Others is the write-in line"
 MI,civicapi,civicapi,civicAPI,https://civicapi.org,state;county,
 MN,direct,mn_sos,Minnesota Secretary of State,https://electionresultsfiles.sos.mn.gov/20261103/allracesbyprecinct.txt,state;county;precinct,
 MS,civicapi,civicapi,civicAPI,https://civicapi.org,state;county,

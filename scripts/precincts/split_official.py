@@ -122,10 +122,10 @@ def results_2026(st: str) -> None:
     d.loc[hit, "candidate"] = tag.loc[hit, 0]
     d.loc[hit, "party_simple"] = tag.loc[hit, 1].str.upper().str[0]
     d["candidate"] = d["candidate"].str.replace(r"\s*\(I\)\s*$", "", regex=True)
-    if st == "VT":  # named districts: the results build folds "Addison-Rutland" to "addisonrutland"; the map build reads "ADDISON RUTLAND"
+    if st in ("VT", "MA"):  # named districts: the results build folds "Addison-Rutland" to "addisonrutland"; the map build reads "ADDISON RUTLAND"
         with open(ROOT / "data-entry" / "results-2026" / "races.csv", newline="") as fh:
-            name = {(r["office"], r["seat"]): re.sub(r"[\s-]+", " ", re.sub(r"^VT (House|Senate) ", "", r["label"])).upper()
-                    for r in csv.DictReader(fh) if r["state"] == "VT" and r["office"].startswith("state_")}
+            name = {(r["office"], r["seat"]): re.sub(r"[\s-]+", " ", re.sub(rf"^{st} (House|Senate) ", "", r["label"])).upper()
+                    for r in csv.DictReader(fh) if r["state"] == st and r["office"].startswith("state_")}
         leg = d["office"].isin(["state_house", "state_senate"])
         d.loc[leg, "seat"] = [name.get((o, x), x) for o, x in zip(d.loc[leg, "office"], d.loc[leg, "seat"])]
     write(st, 2026, pd.DataFrame({

@@ -44,6 +44,13 @@ def nebraska_parties():
     with (ENTRY / "nebraska_2026_candidate_parties.csv").open() as f:
         return [r for r in csv.DictReader(f) if r["party"]]
 
+# AP rows known to be wrong, as {nyt_id: (AP's wrong total, divisor)}. Applied only while AP shows exactly
+# that total, so an entry turns itself off when AP repairs the row.
+#   MI HD-6 (2026-12-02): every count doubled on Nov 30 (Macey 75,550, Steger 33,174); the state's count
+#   is Macey 37,775, Steger 16,587.
+AP_FIXES = {"MI-G-SH-6-2026-11-03": (108724, 2)}
+
+
 def row(race, fetched_at, ne_party):
     unit = race["reporting_units"][0]
     meta = race["candidate_metadata"]
@@ -60,6 +67,10 @@ def row(race, fetched_at, ne_party):
             if hit: party = hit[0]
             else: print(f"  no Nebraska party: {name} ({race['seat']})", file=sys.stderr)
         cands.append({"id": nid, "name": name, "party": party, "incumbent": bool(m.get("incumbent")), "votes": c["votes"]["total"], "writein": name.lower() in ("total write-ins", "write-ins", "write-in")})
+    fix = AP_FIXES.get(race["nyt_id"])
+    if fix and unit["total_votes"] == fix[0]:
+        for c in cands: c["votes"] //= fix[1]
+        unit = {**unit, "total_votes": sum(c["votes"] for c in cands)}
     cands.sort(key=lambda c: -c["votes"])
     real = [c for c in cands if not c["writein"]]
     seats = race["max_winners"] or 1
