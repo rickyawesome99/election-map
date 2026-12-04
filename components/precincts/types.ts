@@ -47,6 +47,12 @@ export type StateResults = {
 // public/precincts/index/{ST}.json
 export type StateIndex = { first: number; names: string[]; county: number[]; counties: [string, string][] };
 
+/** The state map's two views: precincts filled by margin, or a circle per precinct sized by its net vote lead. */
+export type MapView = "results" | "bubbles";
+// public/precincts/points/{ST}.json (scripts/precincts/build_points.py): a point inside each precinct
+// ([lng, lat, …] × 1e5) and its rough width in metres, both by pid order.
+export type StatePoints = { first: number; pts: number[]; w: number[] };
+
 export type Selection = { abbr: string; pid: number } | null;
 
 /** R-positive margin in points, or null when nobody voted. */

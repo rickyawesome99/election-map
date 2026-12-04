@@ -9,10 +9,12 @@ import Link from "next/link";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { useDarkMode } from "@/lib/useDarkMode";
 import { fmtMargin, marginColor } from "@/lib/colorScale";
-import { RATING_SCALE, OFFICES, OFFICE_LABEL, marginOf, type Office, type StateDemographics, type StateIndex, type StateLocale, type StateResults, type StateShell } from "./types";
+import LineTabs from "@/components/LineTabs";
+import { RATING_SCALE, OFFICES, OFFICE_LABEL, marginOf, type MapView, type Office, type StateDemographics, type StateIndex, type StateLocale, type StatePoints, type StateResults, type StateShell } from "./types";
 import PrecinctDemographics from "./PrecinctDemographics";
 import PrecinctTrend from "./PrecinctTrend";
 import PlaceSearch, { type PlaceHit } from "./PlaceSearch";
+import PrecinctSearch from "./PrecinctSearch";
 import NationalTrends, { type NationalTrendsData } from "./NationalTrends";
 import PrecinctTurnout, { type TurnoutPoint } from "./PrecinctTurnout";
 import { EST_FLAG, ONE_PARTY_OPACITY, blendYear, districtHref, onePartyRace, type OnePartyData, type TplWeights } from "./shared";
@@ -60,9 +62,13 @@ export default function PrecinctExplorer({ states, years, tplWeights, national }
   const [demographics, setDemographics] = useState<Map<string, StateDemographics | null>>(() => new Map()); // keyed ST
   const [locales, setLocales] = useState<Map<string, StateLocale | null>>(() => new Map()); // keyed ST
   const [stateTrends, setStateTrends] = useState<Map<string, NationalTrendsData | null>>(() => new Map()); // keyed ST
+  // The state map's view, kept from state to state. Each open state's precinct points load with it:
+  // the Bubbles circles sit on them and the precinct search flies to them.
+  const [view, setView] = useState<MapView>("results");
+  const [points, setPoints] = useState<Map<string, StatePoints | null>>(() => new Map()); // keyed ST
   const byAbbr = useMemo(() => new Map(states.map((s) => [s.abbr, s])), [states]);
   // The last searched place; the map flies to it while its state is the one open.
-  const [target, setTarget] = useState<(PlaceHit & { nonce: number }) | null>(null);
+  const [target, setTarget] = useState<(PlaceHit & { nonce: number; pin?: boolean }) | null>(null);
 
   const openState = useCallback((abbr: string | null) => {
     setCurrent(abbr);
@@ -76,6 +82,19 @@ export default function PrecinctExplorer({ states, years, tplWeights, national }
     // zoom 0: the place is the whole state, so its full view is the answer.
     setTarget(hit.zoom > 0 ? { ...hit, nonce: Date.now() } : null);
   }, [current, openState]);
+
+  // A precinct picked from the name search: select it and fly in until it fills about a quarter of the map.
+  const goToPrecinct = useCallback((n: number) => {
+    const sh = current ? byAbbr.get(current) : undefined;
+    if (!sh) return;
+    setSelectedPid(sh.first + n);
+    const p = points.get(sh.abbr);
+    if (!p || p.pts[2 * n] === undefined) return; // points still loading: selected, not flown to
+    const lat = p.pts[2 * n + 1] / 1e5;
+    // 78,271 m per pixel at zoom 0 on the equator; the precinct's width is to take about 220 px.
+    const zoom = Math.log2((78271.5 * Math.cos((lat * Math.PI) / 180) * 220) / Math.max(p.w[n] ?? 1000, 50));
+    setTarget({ abbr: sh.abbr, lat, lng: p.pts[2 * n] / 1e5, zoom: Math.max(8, Math.min(15, zoom)), nonce: Date.now(), pin: false });
+  }, [current, byAbbr, points]);
 
   // /precincts#TX opens Texas. After hydration, so the server-rendered picker and the first client render agree.
   useEffect(() => {
@@ -113,6 +132,13 @@ export default function PrecinctExplorer({ states, years, tplWeights, national }
       .then((d) => { if (live && d) setOnePartyData(d); });
     return () => { live = false; };
   }, [selectedPid, onePartyData]);
+  useEffect(() => {
+    if (!current || points.has(current)) return;
+    let live = true;
+    fetch(`/precincts/points/${current}.json`).then((r) => (r.ok ? (r.json() as Promise<StatePoints>) : null)).catch(() => null)
+      .then((d) => { if (live) setPoints((prev) => new Map(prev).set(current, d)); });
+    return () => { live = false; };
+  }, [current, points]);
   // Census profile for the open state: fetched the first time a precinct is picked there.
   useEffect(() => {
     if (!current || !wantAll || demographics.has(current)) return;
@@ -157,6 +183,14 @@ export default function PrecinctExplorer({ states, years, tplWeights, national }
     return new Set(OFFICES.filter((o) => pool.some((s) => s.years[String(year)]?.[o])));
   }, [shell, states, year]);
   const shown: Office = available.has(office) ? office : (OFFICES.find((o) => available.has(o)) ?? office);
+
+  // Bubbles: the largest precinct lead in the race on the map, for the key under the map.
+  const bubbleMax = useMemo(() => {
+    if (view !== "bubbles") return 0;
+    let max = 0;
+    for (const row of cached?.results?.offices[shown] ?? []) if (row) max = Math.max(max, Math.abs(row[1] - row[0]));
+    return max;
+  }, [view, cached?.results, shown]);
 
   const i = shell && selectedPid !== null ? selectedPid - shell.first : -1;
   // On wide screens the sidebar scrolls inside the map's height; a new precinct starts at its top.
@@ -229,6 +263,7 @@ export default function PrecinctExplorer({ states, years, tplWeights, national }
       {/* controls: address search, state, office and year buttons */}
       <div className="flex flex-wrap items-center gap-x-3 gap-y-2 pb-3" style={{ borderBottom: "2px solid var(--app-text-primary)" }}>
         <PlaceSearch states={states} onFound={goTo} />
+        {shell && <PrecinctSearch key={shell.abbr} index={cached?.index ?? null} onPick={goToPrecinct} />}
         {/* No visible "State" label: the picker reads "All states" or the state's name, and the row needs the room. */}
         <label className="flex items-center text-sm">
           <span className="sr-only">State</span>
@@ -268,6 +303,11 @@ export default function PrecinctExplorer({ states, years, tplWeights, national }
             </button>
           ))}
         </div>
+        {shell && (
+          <div id="precinct-view" className="ml-auto">
+            <LineTabs label="Map of precincts" options={[["results", "Results"], ["bubbles", "Bubbles"]]} value={view} onChange={setView} />
+          </div>
+        )}
       </div>
 
       <div className="mt-4 grid gap-6 lg:grid-cols-[minmax(0,1fr)_400px] lg:gap-0">
@@ -280,6 +320,8 @@ export default function PrecinctExplorer({ states, years, tplWeights, national }
                 shell={shell}
                 year={year}
                 office={shown}
+                view={view}
+                points={points.get(shell.abbr)?.pts ?? null}
                 darkMode={darkMode}
                 results={cached?.results ?? null}
                 index={cached?.index ?? null}
@@ -304,6 +346,18 @@ export default function PrecinctExplorer({ states, years, tplWeights, national }
             <div style={MAP_BOX}><NationalMap states={states} year={year} office={shown} darkMode={darkMode} onPick={openState} /></div>
           )}
           {/* legend, as on the Historical map */}
+          {shell && view === "bubbles" ? (
+            <div id="precinct-bubble-key" className="mt-3 flex flex-wrap items-center justify-center gap-x-2 gap-y-1 text-[9px] font-medium tabular-nums md:text-[10px]" style={{ color: "var(--app-text-muted)" }}>
+              <span className="flex items-center gap-1" aria-hidden="true">
+                <i className="block h-2 w-2 rounded-full" style={{ background: "var(--party-dem-fill)", opacity: 0.72 }} />
+                <i className="block h-3 w-3 rounded-full" style={{ background: "var(--party-rep-fill)", opacity: 0.72 }} />
+              </span>
+              <span>
+                Circle area is each precinct&rsquo;s net vote lead, {OFFICE_LABEL[shown]} {year}
+                {bubbleMax > 0 ? `. Largest ${bubbleMax.toLocaleString("en-US")}` : ""}
+              </span>
+            </div>
+          ) : (
           <div className="mt-3 flex flex-wrap items-center justify-center gap-x-3 gap-y-1.5 md:gap-x-4">
             {RATING_SCALE.map((r) => (
               <div key={r.label} className="flex items-center gap-1 md:gap-1.5">
@@ -316,6 +370,7 @@ export default function PrecinctExplorer({ states, years, tplWeights, national }
               <span className="whitespace-nowrap text-[9px] font-medium md:text-[10px]" style={{ color: "var(--app-text-muted)" }}>No contest or uncounted</span>
             </div>
           </div>
+          )}
         </div>
 
         {/* panel */}

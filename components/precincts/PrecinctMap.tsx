@@ -14,13 +14,24 @@ import "maplibre-gl/dist/maplibre-gl.css";
 import CountyTooltip, { type CountyTooltipProps } from "@/components/CountyTooltip";
 import { useMapTooltip } from "@/lib/useMapTooltip";
 import { resultCard } from "./cards";
-import { MARGIN_STEPS, marginOf, type Office, type StateIndex, type StateResults, type StateShell } from "./types";
+import { MARGIN_STEPS, marginOf, type MapView, type Office, type StateIndex, type StateResults, type StateShell } from "./types";
 
 const LIGHT_STYLE = "https://tiles.openfreemap.org/styles/positron";
 const DARK_STYLE = "https://tiles.openfreemap.org/styles/dark";
 const LAYER = "precincts"; // source-layer name written by scripts/precincts/build_tiles.py
 const SRC = "state";
 const STREETS_ZOOM = 9; // roads and place names appear from here in
+const BUBBLES = "bubbles"; // the Bubbles view's point source and circle layer
+// Circles grow by this factor per zoom level, under the map's own 2: zooming in pulls a city's pile
+// of circles apart, while each still gains size.
+const BUBBLE_GROWTH = 1.35;
+// At the whole-state view the circles' areas add up to this multiple of the state's bounding box,
+// however many precincts it has. Most of that area piles up over the cities, where the big leads
+// are, so the countryside stays open.
+const BUBBLE_COVER = 1;
+const BUBBLE_MIN_R = 0.7; // px at the whole-state view
+const BUBBLE_OPACITY = 0.72;
+const cssVar = (name: string, fallback: string) => getComputedStyle(document.documentElement).getPropertyValue(name).trim() || fallback;
 
 let protocolRegistered = false;
 function registerPmtiles() {
@@ -30,11 +41,17 @@ function registerPmtiles() {
 }
 
 const ratingColor = (input: ExpressionSpecification): ExpressionSpecification => ["step", input, ...MARGIN_STEPS] as unknown as ExpressionSpecification;
+/** The Results fill: a precinct's rating colour once its margin is joined, the neutral grey until then. */
+const resultFill = (neutral: string): ExpressionSpecification => ["case", ["boolean", ["feature-state", "has"], false], ratingColor(["number", ["feature-state", "m"], 0]), neutral];
 
 export interface PrecinctMapProps {
   shell: StateShell;
   year: number;
   office: Office;
+  /** Results: each precinct filled by its margin. Bubbles: a circle per precinct over plain land, its area the net vote lead. */
+  view?: MapView;
+  /** Bubbles: where each precinct's circle sits, [lng, lat, …] × 1e5 by pid order (public/precincts/points). */
+  points?: number[] | null;
   darkMode: boolean;
   results: StateResults | null;
   index: StateIndex | null;
@@ -42,8 +59,9 @@ export interface PrecinctMapProps {
   onSelect: (pid: number | null) => void;
   onMoved: (moved: boolean) => void;
   resetNonce: number;
-  /** A searched place: the map flies there and drops a pin. A new nonce re-flies to the same place. */
-  target?: { lat: number; lng: number; zoom: number; nonce: number } | null;
+  /** A searched place: the map flies there and drops a pin. A new nonce re-flies to the same place.
+   *  `pin: false` for a searched precinct, which is marked by its selection outline instead. */
+  target?: { lat: number; lng: number; zoom: number; nonce: number; pin?: boolean } | null;
   /** Zoom from which roads and place names show (default STREETS_ZOOM). A small place such as DC
    *  fits past the default, so its embed sets this above its fitted zoom. */
   streetsZoom?: number;
@@ -119,7 +137,7 @@ export default function PrecinctMap(props: PrecinctMapProps) {
       map.addLayer({
         id: "precinct-fill", type: "fill", source: SRC, "source-layer": LAYER,
         paint: {
-          "fill-color": ["case", ["boolean", ["feature-state", "has"], false], ratingColor(["number", ["feature-state", "m"], 0]), neutral],
+          "fill-color": live.current.view === "bubbles" ? cssVar("--app-tab-bg", neutral) : resultFill(neutral),
           "fill-opacity": ["interpolate", ["linear"], ["zoom"], 8, 1, 10, 0.85, 13, 0.62],
           "fill-antialias": false,
         },
@@ -127,7 +145,23 @@ export default function PrecinctMap(props: PrecinctMapProps) {
       map.addLayer({
         id: "precinct-line", type: "line", source: SRC, "source-layer": LAYER, minzoom: 7,
         // Softer once zoomed in: the fills thin out there to show the streets, and a bold border would dominate.
-        paint: { "line-color": outline, "line-width": ["interpolate", ["linear"], ["zoom"], 7, 0.15, 10, 0.5, 13, 0.7], "line-opacity": ["interpolate", ["linear"], ["zoom"], 10, 0.8, 13, 0.45] },
+        paint: { "line-color": live.current.view === "bubbles" ? cssVar("--app-border", outline) : outline, "line-width": ["interpolate", ["linear"], ["zoom"], 7, 0.15, 10, 0.5, 13, 0.7], "line-opacity": ["interpolate", ["linear"], ["zoom"], 10, 0.8, 13, 0.45] },
+      }, before);
+      // Bubbles: one circle per precinct, the biggest leads drawn first so small ones stay on top.
+      // Each point carries its radius at zoom 0 (r0); the hover and click still read the precinct fill.
+      map.addSource(BUBBLES, { type: "geojson", data: { type: "FeatureCollection", features: [] } });
+      map.addLayer({
+        id: BUBBLES, type: "circle", source: BUBBLES,
+        layout: { "circle-sort-key": ["-", 0, ["get", "a"]], visibility: live.current.view === "bubbles" ? "visible" : "none" },
+        paint: {
+          "circle-radius": ["interpolate", ["exponential", BUBBLE_GROWTH], ["zoom"], 0, ["get", "r0"], 20, ["*", ["get", "r0"], BUBBLE_GROWTH ** 20]],
+          "circle-color": ["case", [">", ["get", "net"], 0], cssVar("--party-rep-fill", "#be1c29"), cssVar("--party-dem-fill", "#1b408c")],
+          "circle-opacity": BUBBLE_OPACITY,
+          "circle-stroke-color": pageBg,
+          // Hairline at the whole-state view, where a city's circles are a few pixels wide and a full outline would wash them out.
+          "circle-stroke-width": ["interpolate", ["linear"], ["zoom"], 6, 0.2, 10, 0.75],
+          "circle-stroke-opacity": BUBBLE_OPACITY,
+        },
       }, before);
       map.addLayer({
         id: "precinct-highlight", type: "line", source: SRC, "source-layer": LAYER,
@@ -155,7 +189,9 @@ export default function PrecinctMap(props: PrecinctMapProps) {
         const { index, results, office } = live.current;
         const i = pid - shell.first;
         const county = index ? index.counties[index.county[i]]?.[1] : "";
-        setCard(resultCard(index?.names[i] || `Precinct ${pid}`, county ? `${county}, ${shell.abbr}` : shell.name, results?.offices[office]?.[i], office));
+        const c = resultCard(index?.names[i] || `Precinct ${pid}`, county ? `${county}, ${shell.abbr}` : shell.name, results?.offices[office]?.[i], office);
+        // Bubbles leads with the votes the circle stands for.
+        setCard(live.current.view === "bubbles" && c.kind === "result" ? { ...c, voteLead: true } : c);
       }
       map.getCanvas().style.cursor = "pointer";
     });
@@ -189,6 +225,47 @@ export default function PrecinctMap(props: PrecinctMapProps) {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [ready, props.results, props.office, shell.first]);
 
+  // Results or Bubbles: the fills turn to plain land under the circles, and back.
+  useEffect(() => {
+    const map = mapRef.current;
+    if (!map || !ready) return;
+    const bubbles = props.view === "bubbles";
+    const neutral = darkMode ? "#39424f" : "#c9ced6";
+    map.setPaintProperty("precinct-fill", "fill-color", bubbles ? cssVar("--app-tab-bg", neutral) : resultFill(neutral));
+    map.setPaintProperty("precinct-line", "line-color", bubbles ? cssVar("--app-border", neutral) : darkMode ? "#0d1117" : "#faf9f6");
+    map.setLayoutProperty(BUBBLES, "visibility", bubbles ? "visible" : "none");
+    setCard(null);
+  }, [ready, props.view, darkMode]);
+
+  // The circles: rebuilt when the race on the map changes. Area is proportional to the net lead, scaled
+  // so that at the whole-state view their areas add up to BUBBLE_COVER times the state's box.
+  useEffect(() => {
+    const map = mapRef.current;
+    if (!map || !ready) return;
+    const src = map.getSource(BUBBLES) as maplibregl.GeoJSONSource | undefined;
+    if (!src) return;
+    const rows = props.results?.offices[props.office];
+    const pts = props.points;
+    const features: GeoJSON.Feature<GeoJSON.Point>[] = [];
+    if (props.view === "bubbles" && rows && pts) {
+      let sum = 0;
+      for (const row of rows) if (row) sum += Math.abs(row[1] - row[0]);
+      const fit = map.cameraForBounds([[shell.bbox[0], shell.bbox[1]], [shell.bbox[2], shell.bbox[3]]], { padding: 24 })?.zoom ?? map.getMinZoom();
+      const sw = maplibregl.MercatorCoordinate.fromLngLat([shell.bbox[0], shell.bbox[1]]), ne = maplibregl.MercatorCoordinate.fromLngLat([shell.bbox[2], shell.bbox[3]]);
+      const world = 512 * 2 ** fit; // px across the whole world at the fitted zoom
+      const boxPx = Math.abs(ne.x - sw.x) * Math.abs(sw.y - ne.y) * world * world;
+      const perVote = sum > 0 ? Math.sqrt((BUBBLE_COVER * boxPx) / (Math.PI * sum)) : 0; // radius of a one-vote lead, px at the fitted zoom
+      const toZoom0 = 1 / BUBBLE_GROWTH ** fit;
+      for (let i = 0; i < rows.length; i++) {
+        const net = rows[i] ? rows[i][1] - rows[i][0] : 0;
+        if (net === 0 || pts[2 * i] === undefined) continue;
+        const a = Math.abs(net);
+        features.push({ type: "Feature", geometry: { type: "Point", coordinates: [pts[2 * i] / 1e5, pts[2 * i + 1] / 1e5] }, properties: { net, a, r0: Math.max(BUBBLE_MIN_R, perVote * Math.sqrt(a)) * toZoom0 } });
+      }
+    }
+    src.setData({ type: "FeatureCollection", features });
+  }, [ready, props.view, props.results, props.office, props.points, shell.bbox]);
+
   // Selection outline.
   const prevSel = useRef<number | null>(null);
   useEffect(() => {
@@ -206,7 +283,7 @@ export default function PrecinctMap(props: PrecinctMapProps) {
     const t = props.target;
     if (!map || !ready || !t) return;
     pin.current?.remove();
-    pin.current = new maplibregl.Marker({ color: darkMode ? "#e6e8eb" : "#1f2328", scale: 0.8 }).setLngLat([t.lng, t.lat]).addTo(map);
+    pin.current = t.pin === false ? null : new maplibregl.Marker({ color: darkMode ? "#e6e8eb" : "#1f2328", scale: 0.8 }).setLngLat([t.lng, t.lat]).addTo(map);
     map.flyTo({ center: [t.lng, t.lat], zoom: Math.min(t.zoom, map.getMaxZoom()), duration: 1200 });
     live.current.onMoved(true);
   }, [props.target, ready, darkMode]);
