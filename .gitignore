@@ -99,3 +99,6 @@ data-entry/medsl/president_2020_precinct.csv
 
 # scratch scripts (screenshots etc.)
 *.tmp.mjs
+
+# Statewide races (2026-12): source downloads are refetched by scripts/statewide/ (MEDSL roll-ups, civicAPI, OpenElections, Wikipedia)
+data-entry/statewide/raw/

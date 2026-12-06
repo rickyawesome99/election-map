@@ -28,7 +28,7 @@ ELECTION_KEYS = ["year", "date", "type", "seat", "winner", "winner_party", "winn
                  "runner_up", "runner_up_party", "runner_up_pct", "note"]
 
 
-def check(abbr, d, errors, warns):
+def check(abbr, d, errors, warns, merged=False):
     e = lambda m: errors.append(f"{abbr}: {m}")
     w = lambda m: warns.append(f"{abbr}: {m}")
     if d.get("state") != abbr:
@@ -52,6 +52,9 @@ def check(abbr, d, errors, warns):
         if not isinstance(o.get("term_years"), (int, float)): e(f"{n}: term_years {o.get('term_years')!r}")
         if not isinstance(o.get("seats"), int): e(f"{n}: seats {o.get('seats')!r}")
         if not o.get("sources"): w(f"{n}: no sources")
+        if o.get("tracking") not in (None, "tracked", "elsewhere", "not_tracked", "undecided"): e(f"{n}: tracking {o.get('tracking')!r}")
+        if "tracking" in o and not o.get("tracking_rule"): e(f"{n}: tracking without tracking_rule")
+        if merged and "tracking" not in o: e(f"{n}: no tracking mark")
         regular = []
         for el in o.get("elections", []):
             for k in ELECTION_KEYS:
@@ -103,13 +106,16 @@ def main():
         if s not in data:
             errors.append(f"{s}: missing")
         else:
-            check(s, data[s], errors, warns)
+            check(s, data[s], errors, warns, merged=len(sys.argv) == 1)
     for m in warns: print("warn ", m)
     for m in errors: print("ERROR", m)
     n_off = sum(len(d["offices"]) for d in data.values())
     n_el = sum(len(o["elections"]) for d in data.values() for o in d["offices"])
     print(f"{len(data)} states, {n_off} offices, {n_el} elections, {len(warns)} warnings, {len(errors)} errors")
     if len(sys.argv) > 1:
+        # A re-merge would drop the tracking marks and hand corrections made in the merged file.
+        if OUT.exists() and OUT.stat().st_size > 100 and "--overwrite" not in sys.argv:
+            sys.exit(f"{OUT.relative_to(ROOT)} already exists; pass --overwrite to replace it (loses tracking marks and hand edits)")
         OUT.write_text(json.dumps({s: data[s] for s in STATES if s in data}, indent=1, ensure_ascii=False) + "\n")
         print(f"wrote {OUT.relative_to(ROOT)}")
     sys.exit(1 if errors else 0)

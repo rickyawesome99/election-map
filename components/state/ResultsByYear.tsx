@@ -44,7 +44,7 @@ function RaceCard({ card, blended, index }: { card: YearRaceCard; blended: numbe
   const fill = fillOf(card.winner);
   const soft = { color: fill ? "rgba(255,255,255,0.82)" : "var(--app-text-muted)" };
   const on = (c: string) => (fill ? "#ffffff" : c);
-  const winnerIsDem = card.winner != null && card.dem?.party === card.winner;
+  const winnerIsDem = card.winnerSlot ? card.winnerSlot === "dem" : card.winner != null && card.dem?.party === card.winner;
   const first = winnerIsDem ? card.dem : card.rep ?? card.dem;
   const second = first === card.dem ? card.rep : card.dem;
   const compare = card.office === "house"

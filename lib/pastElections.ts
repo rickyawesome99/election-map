@@ -15,15 +15,23 @@ import { computeWarTable } from "@/lib/tplCompute";
 import { historicalRacePolls, historicalPresidentPolls, type HistoricalRacePoll } from "@/lib/racePollsHistory";
 import { candidatePhoto } from "@/lib/candidatePhotos";
 import type { PastRaceRow } from "@/lib/pastRaceTableTypes";
+import { countyPresidentialData as countyNames } from "@/data/countyPresidentialData";
+import { raceResult2026, type RaceResult2026 } from "@/lib/raceResults2026";
+import { racePolls } from "@/data/racePolls";
+import { statewideSeats, statewideCounties, statewideRacesIn, type StatewideSeat, type StatewideRace } from "@/lib/statewideRaces";
 
 // One page per past election, nested under its seat: /senate/pa2/2022, /governor/pa/2022,
-// /president/pa/2020 (a state's presidential result; its "seat page" is the state page).
+// /president/pa/2020 (a state's presidential result; its "seat page" is the state page),
+// /statewide/tx-attorney-general/2022 (a tracked down-ballot statewide office, lib/statewideRaces.ts;
+// no seat page either, and unlike the others its pages run through the current election year).
+// The 2026 Senate, governor and House races have pages too, once called: their results come from
+// the saved count (lib/raceResults2026.ts), not forecastData's pastResults (see result2026()).
 // This module resolves a seat URL id + year to everything that page shows. It is the only
 // place that knows how seat ids map onto the forecast data's pastResults, so the seat pages,
 // candidate pages, state pages and county pages all build their links through
 // pastElectionHref() and never guess whether a page exists.
 
-export type PastElectionOffice = "senate" | "governor" | "president" | "house";
+export type PastElectionOffice = "senate" | "governor" | "president" | "house" | "statewide";
 
 export const FIRST_PAST_ELECTION_YEAR = 2016;
 
@@ -36,6 +44,8 @@ export type PastElectionCandidate = {
   votes: number | null;
   incumbent: boolean;
   appointed: boolean;
+  /** The party as published when it is neither D nor R ("Libertarian"); statewide races only. */
+  partyLabel?: string;
   photo: string | null;
   /** Signed toward this candidate; null when the WAR table has no row for them. */
   war: number | null;
@@ -104,7 +114,8 @@ export type PastElectionPolling = {
 
 export type PastElection = {
   office: PastElectionOffice;
-  officeLabel: "U.S. Senate" | "Governor" | "President" | "U.S. House";
+  /** "U.S. Senate" | "Governor" | "President" | "U.S. House", or a statewide office's own name. */
+  officeLabel: string;
   seatId: string;
   seatHref: string;
   seatLabel: string;
@@ -120,6 +131,8 @@ export type PastElection = {
   districtResults: { label: string; margin: number; electoralVotes: number }[];
   /** House only. */
   house: HouseMapInfo | null;
+  /** Statewide races only: where the result came from and whether the county rows reproduce it. */
+  statewide: { source: string; status: "ok" | "check" | "no_county"; note: string; short: string } | null;
   /** True when the stored figures are the runoff (GA 2020/2022, LA 2016, MS 2018 special…). */
   runoff: boolean;
   /** Date of the decisive round, ISO. */
@@ -173,7 +186,7 @@ export type StateBallot = { statewide: BallotRace[]; house: BallotRace[] };
 
 // ── Seats ─────────────────────────────────────────────────────────────────────
 
-type Seat = { seatId: string; stateAbbr: string; stateName: string; seat: 1 | 2 | null; results: PastResult[]; district?: number; geoid?: string; hasSeatPage?: boolean };
+type Seat = { seatId: string; stateAbbr: string; stateName: string; seat: 1 | 2 | null; results: PastResult[]; district?: number; geoid?: string; hasSeatPage?: boolean; statewide?: StatewideSeat };
 
 function ordinal(n: number): string {
   const s = ["th", "st", "nd", "rd"], v = n % 100;
@@ -186,7 +199,7 @@ function houseSeats(): Seat[] {
     const [abbr, num] = race.name.split("-");
     out.push({
       seatId: race.name.toLowerCase(), stateAbbr: abbr, stateName: race.state, seat: null,
-      results: dedupeResults([race.pastResults]), district: num === "AL" ? 1 : parseInt(num, 10), geoid: race.id, hasSeatPage: true,
+      results: dedupeResults([race.pastResults, result2026("house", race)]), district: num === "AL" ? 1 : parseInt(num, 10), geoid: race.id, hasSeatPage: true,
     });
   }
   // Districts that no longer exist (IL-18, MI-14…): results only, no seat page.
@@ -259,7 +272,7 @@ function senateSeats(): Seat[] {
   for (const race of senateData) {
     const abbr = race.id.replace(/-2$/, "");
     const seat2 = /-2$/.test(race.id);
-    add(seat2 ? `${abbr.toLowerCase()}2` : abbr.toLowerCase(), abbr, race.name, seat2 ? 2 : 1, race.pastResults);
+    add(seat2 ? `${abbr.toLowerCase()}2` : abbr.toLowerCase(), abbr, race.name, seat2 ? 2 : 1, [...(race.pastResults ?? []), ...result2026("senate", race)]);
   }
   for (const e of senateNoElection) add(e.abbr.toLowerCase(), e.abbr, e.state, 1, e.pastResults);
   for (const e of senateHoldovers) add(`${e.abbr.toLowerCase()}2`, e.abbr, e.state, 2, e.pastResults);
@@ -274,7 +287,7 @@ function governorSeats(): Seat[] {
     if (cur) cur.results = dedupeResults([cur.results, results]);
     else byId.set(seatId, { seatId, stateAbbr, stateName, seat: null, results: dedupeResults([results]) });
   };
-  for (const race of governorData) add(race.id, race.name, race.pastResults);
+  for (const race of governorData) add(race.id, race.name, [...(race.pastResults ?? []), ...result2026("governor", race)]);
   for (const e of governorNoElection) add(e.abbr, e.state, e.pastResults);
   return [...byId.values()];
 }
@@ -283,14 +296,82 @@ let seatCache: Partial<Record<PastElectionOffice, Map<string, Seat>>> = {};
 function seatsFor(office: PastElectionOffice): Map<string, Seat> {
   const cached = seatCache[office];
   if (cached) return cached;
-  const seats = office === "senate" ? senateSeats() : office === "governor" ? governorSeats() : office === "president" ? presidentSeats() : houseSeats();
+  const seats = office === "senate" ? senateSeats() : office === "governor" ? governorSeats() : office === "president" ? presidentSeats() : office === "statewide" ? statewideSeatList() : houseSeats();
   const map = new Map(seats.map((s) => [s.seatId, s]));
   seatCache = { ...seatCache, [office]: map };
   return map;
 }
 
+// Statewide races have no race page of their own, so their past pages include the current year.
+const statewideResults = new WeakMap<PastResult, StatewideRace>();
+function statewideSeatList(): Seat[] {
+  return statewideSeats().map((s) => {
+    for (const race of s.races) statewideResults.set(race.result, race);
+    return { seatId: s.seatId, stateAbbr: s.stateAbbr, stateName: s.stateName, seat: null, results: s.races.map((r) => r.result), hasSeatPage: false, statewide: s };
+  });
+}
+
 function hasPage(r: PastResult): boolean {
-  return r.year >= FIRST_PAST_ELECTION_YEAR && r.year < electionYear;
+  return r.year >= FIRST_PAST_ELECTION_YEAR && (r.year < electionYear || (r.year === electionYear && (statewideResults.has(r) || results2026.has(r))));
+}
+
+// ── The 2026 election ─────────────────────────────────────────────────────────
+// A 2026 race gets a page once it is called, built from the saved count the race page shows
+// (data-entry/results_2026_seats.csv + results_2026_counties.csv, refreshed by hand). The result is
+// shaped as a PastResult and appended to the seat's list, so every list and link above treats it
+// like any other year. Left out until called: a race still to be decided (Louisiana's runoffs).
+//
+// Each candidate's share is their own count. Where a party ran several candidates (Alaska's top
+// four), the margin is the two parties' blocs, as the race page and the county rows read it.
+const results2026 = new WeakMap<PastResult, RaceResult2026>();
+const round2 = (v: number) => parseFloat(v.toFixed(2));
+
+function result2026(office: "senate" | "governor" | "house", race: { id: string; seat?: number; seatClass?: number; electionType?: string; candidates?: { dem: { name: string; incumbent: boolean; appointed?: boolean }; rep: { name: string; incumbent: boolean; appointed?: boolean } } }): PastResult[] {
+  const res = raceResult2026(office, race.id);
+  if (!res || !res.called) return [];
+  const dem = res.candidates.find((c) => c.slot === "dem"), rep = res.candidates.find((c) => c.slot === "rep");
+  if (!dem && !rep) return [];
+  // No count printed for an unopposed race (Florida): the one candidate takes the whole share.
+  const noCount = res.total <= 0;
+  const demPct = noCount ? (dem ? 100 : 0) : round2(dem?.pct ?? 0), repPct = noCount ? (rep ? 100 : 0) : round2(rep?.pct ?? 0);
+  if (noCount && dem && rep) return [];
+  const bloc = (res.bloc.dem || res.bloc.rep) && res.slotMargin != null;
+  // The forecast's nominee flags carry "appointed"; they apply only when the same person ran.
+  const appointed = (side: "dem" | "rep", name?: string) => {
+    const c = race.candidates?.[side];
+    return !!(c?.appointed && name && lastToken(c.name) === lastToken(name)) || undefined;
+  };
+  const out: PastResult = {
+    year: electionYear, demPct, repPct,
+    demCandidate: dem?.name, repCandidate: rep?.name,
+    ...(res.demParty !== "D" ? { demParty: res.demParty } : {}), ...(res.repParty !== "R" ? { repParty: res.repParty } : {}),
+    ...(noCount ? {} : { demVotes: dem?.votes ?? 0, repVotes: rep?.votes ?? 0, totalVotes: res.total }),
+    margin: bloc ? round2(res.slotMargin!) : round2(repPct - demPct),
+    seat: race.seat, seatClass: race.seatClass,
+    electionType: res.special ? "Special" : race.electionType,
+    demIncumbent: dem?.incumbent || undefined, repIncumbent: rep?.incumbent || undefined,
+    demAppointed: dem?.incumbent ? appointed("dem", dem.name) : undefined, repAppointed: rep?.incumbent ? appointed("rep", rep.name) : undefined,
+  };
+  results2026.set(out, res);
+  return [out];
+}
+const lastToken = (name: string) => name.trim().split(/\s+/).pop()!.toLowerCase();
+
+/** Counties a state's 2026 House races share between districts (a county with rows in two races). */
+let split2026: Map<string, Set<string>> | null = null;
+function houseSplit2026(stateAbbr: string): Set<string> {
+  if (!split2026) {
+    split2026 = new Map();
+    const seen = new Map<string, Set<string>>();
+    for (const race of houseData) {
+      const res = raceResult2026("house", race.id);
+      if (!res) continue;
+      const st = seen.get(res.stateAbbr) ?? new Set<string>(), dup = split2026.get(res.stateAbbr) ?? new Set<string>();
+      for (const c of res.counties) (st.has(c.fips) ? dup : st).add(c.fips);
+      seen.set(res.stateAbbr, st); split2026.set(res.stateAbbr, dup);
+    }
+  }
+  return split2026.get(stateAbbr) ?? new Set();
 }
 
 /** Every (seat, year) that gets a page. */
@@ -370,7 +451,7 @@ export function pastRaceTableRows(office: PastElectionOffice, year: number): Pas
       prevMargin,
       prevYear: prev?.year ?? null,
       prevWinnerParty: prev && prevMargin != null ? (prevMargin < 0 ? prev.demParty ?? "D" : prev.repParty ?? "R") : null,
-      flipped: seatFlipped(office, office === "house" ? seat.geoid ?? seat.seatId : seat.stateAbbr, r, seat.results),
+      flipped: office === "statewide" ? false : seatFlipped(office, office === "house" ? seat.geoid ?? seat.seatId : seat.stateAbbr, r, seat.results),
       totalVotes: r.totalVotes ?? null,
       uncontested: (!r.demCandidate && r.demPct === 0) || (!r.repCandidate && r.repPct === 0),
     });
@@ -418,7 +499,8 @@ function houseMapYear(year: number): number {
   if (year <= 2019) return 2018;
   if (year <= 2021) return 2020;
   if (year <= 2023) return 2022;
-  return 2024;
+  if (year <= 2025) return 2024;
+  return 2026;
 }
 
 function formatLongDate(iso: string): string {
@@ -427,6 +509,7 @@ function formatLongDate(iso: string): string {
 }
 
 function calendarRunoff(office: PastElectionOffice, stateAbbr: string, year: number, isSpecial: boolean, seatName?: string): boolean {
+  if (office === "statewide") return false;
   const kind = office === "senate" ? "S" : office === "governor" ? "G" : office === "president" ? "P" : "H";
   return raceCalendar.some((r) => r.kind === kind && r.state === stateAbbr && r.year === year
     && (kind !== "H" || r.seat === seatName)
@@ -458,6 +541,7 @@ function countyResult(office: PastElectionOffice, fips: string, year: number, is
 }
 
 function warOffice(office: PastElectionOffice): "S" | "G" | "P" | "H" {
+  // Statewide races are not in the WAR table; callers skip them before the key is used.
   return office === "senate" ? "S" : office === "governor" ? "G" : office === "president" ? "P" : "H";
 }
 
@@ -488,8 +572,11 @@ function daysBetween(fromIso: string, toIso: string): number {
 }
 
 function buildPolling(office: PastElectionOffice, stateAbbr: string, year: number, isSpecial: boolean, electionDay: string, actualMargin: number, runoff: boolean, seatName?: string): PastElectionPolling | null {
-  const all = office === "president"
+  const all: HistoricalRacePoll[] = office === "president"
     ? historicalPresidentPolls(stateAbbr, year)
+    : year === electionYear
+    // The 2026 polls are the race pages' own file (data/racePolls.ts), not the archive.
+    ? (racePolls[`${warOffice(office)}:${stateAbbr}:${warRaceLabel(office, isSpecial, seatName)}`] ?? []).map((p) => ({ ...p, year }))
     : historicalRacePolls(warOffice(office) as "S" | "G" | "H", stateAbbr, warRaceLabel(office, isSpecial, seatName), year);
   if (all.length === 0) return null;
   const within = (days: number) => all.filter((p) => {
@@ -521,9 +608,16 @@ export function getPastElection(office: PastElectionOffice, seatIdRaw: string, y
 
   const isSpecial = isSpecialType(r.electionType);
   const seatName = office === "house" ? seat.seatId.toUpperCase() : undefined;
-  const runoff = calendarRunoff(office, seat.stateAbbr, year, isSpecial, seatName);
-  const override = DECIDED_ON[office === "house" ? `house-${seatName}-${year}` : `${office}-${seat.stateAbbr}-${year}${isSpecial ? "-special" : ""}`];
+  const sw = office === "statewide" ? statewideResults.get(r) ?? null : null;
+  const live = results2026.get(r) ?? null;
   const generalDay = generalElectionDate(year);
+  // A statewide race carries its own deciding date: later than the November general is a runoff,
+  // earlier is a primary that settled it (Louisiana's all-party primary, or a race with one party filing).
+  const swOverride = sw && sw.date && sw.date !== generalDay
+    ? { date: sw.date, label: sw.date > generalDay ? "Runoff" : seat.stateAbbr === "LA" ? "Jungle primary, decided outright" : "Decided in the primary" }
+    : undefined;
+  const runoff = sw ? !!swOverride && swOverride.label === "Runoff" : calendarRunoff(office, seat.stateAbbr, year, isSpecial, seatName);
+  const override = sw ? swOverride : DECIDED_ON[office === "house" ? `house-${seatName}-${year}` : `${office}-${seat.stateAbbr}-${year}${isSpecial ? "-special" : ""}`];
   const decidedOn = override?.date ?? generalDay;
   const dateLabel = `${override?.label ?? "General election"}, ${formatLongDate(decidedOn)}`;
 
@@ -533,7 +627,7 @@ export function getPastElection(office: PastElectionOffice, seatIdRaw: string, y
   const winner: "dem" | "rep" = margin < 0 ? "dem" : "rep";
   const uncontested = (!r.demCandidate && r.demPct === 0) || (!r.repCandidate && r.repPct === 0);
 
-  const rows = warRows(office, seat.stateAbbr, year, isSpecial, seatName);
+  const rows = sw ? [] : warRows(office, seat.stateAbbr, year, isSpecial, seatName);
   const warFor = (name: string | undefined) => {
     if (!name) return null;
     const row = rows.find((w) => w.candidate === name);
@@ -574,11 +668,33 @@ export function getPastElection(office: PastElectionOffice, seatIdRaw: string, y
     };
   })() : null;
 
-  const source = countySource(office);
+  const source = sw ? countyNames : countySource(office);
   const stateCounties = Object.entries(source).filter(([, c]) => c.state === seat.stateAbbr);
   const counties: PastElectionCounty[] = [];
   let house: HouseMapInfo | null = null;
-  if (office === "house") {
+  const liveCounty = (c: RaceResult2026["counties"][number]): CountyYearResult => ({
+    demVotes: c.result.demVotes, repVotes: c.result.repVotes, othVotes: Math.max(0, c.result.totalVotes - c.result.demVotes - c.result.repVotes), totalVotes: c.result.totalVotes,
+    demPct: round2(c.result.demPct), repPct: round2(c.result.repPct), margin: round2(c.result.margin),
+  });
+  if (office === "house" && live) {
+    const dnum = seat.district ?? 1;
+    const prevRows = previous ? houseDistrictCountyRows(previous.year, seat.stateAbbr, dnum) : [];
+    const shared = houseSplit2026(seat.stateAbbr);
+    for (const c of live.counties) {
+      const prevRow = prevRows.find((p) => p.fips === c.fips);
+      counties.push({ fips: c.fips, name: c.name, result: liveCounty(c), previous: prevRow ? houseCountyResult(prevRow) : null, houseSplit: shared.has(c.fips) });
+    }
+    house = {
+      piecesUrl: `/house-county-pieces/${houseMapYear(year)}/${seat.stateAbbr}.json`, district: dnum, mapYear: houseMapYear(year),
+      linesChanged: (seat.geoid ? houseDistrictInfo[seat.geoid] ?? [] : []).some((b) => b.year === year),
+      gaps: [], splitCounties: counties.filter((c) => c.houseSplit).length, source: null, status: null,
+    };
+  } else if (live) {
+    for (const c of live.counties) {
+      const prevCounty = previous ? countyResult(office, c.fips, previous.year, previous.isSpecial) : null;
+      counties.push({ fips: c.fips, name: c.name, result: liveCounty(c), previous: prevCounty });
+    }
+  } else if (office === "house") {
     const dnum = seat.district ?? 1;
     const rowsNow = houseDistrictCountyRows(year, seat.stateAbbr, dnum);
     const prevRows = previous ? houseDistrictCountyRows(previous.year, seat.stateAbbr, dnum) : [];
@@ -601,6 +717,14 @@ export function getPastElection(office: PastElectionOffice, seatIdRaw: string, y
       source: rowsNow[0]?.source ?? null,
       status: rowsNow[0]?.status ?? null,
     };
+  } else if (sw) {
+    const now = statewideCounties(sw.raceId);
+    const prevRace = previous ? seat.statewide!.races.find((x) => x.year === previous.year) : undefined;
+    const before = prevRace ? statewideCounties(prevRace.raceId) : null;
+    for (const [fips, c] of stateCounties) {
+      const result = now.get(fips);
+      if (result) counties.push({ fips, name: c.countyName, result, previous: before?.get(fips) ?? null });
+    }
   } else {
     for (const [fips, c] of stateCounties) {
       const result = countyResult(office, fips, year, isSpecial);
@@ -617,9 +741,10 @@ export function getPastElection(office: PastElectionOffice, seatIdRaw: string, y
     isSpecial: isSpecialType(x.electionType),
   }));
 
-  const officeLabel = office === "senate" ? "U.S. Senate" : office === "governor" ? "Governor" : office === "president" ? "President" : "U.S. House";
+  const officeLabel = sw ? seat.statewide!.office : office === "senate" ? "U.S. Senate" : office === "governor" ? "Governor" : office === "president" ? "President" : "U.S. House";
   const atLarge = office === "house" && houseData.filter((h) => h.state === seat.stateName).length === 1 && (seat.district ?? 1) === 1;
-  const seatLabel = office === "senate" ? `${seat.stateName} Senate · Seat ${seat.seat}`
+  const seatLabel = sw ? `${seat.stateName} ${seat.statewide!.office}${seat.statewide!.seat ? ` · ${seat.statewide!.seat.replace(/\s*\(.*\)$/, "")}` : ""}`
+    : office === "senate" ? `${seat.stateName} Senate · Seat ${seat.seat}`
     : office === "governor" ? `${seat.stateName} Governor`
     : office === "house" ? (atLarge ? `${seat.stateName} At-Large` : `${seat.stateName}'s ${ordinal(seat.district ?? 1)} District`)
     : seat.stateName;
@@ -644,12 +769,18 @@ export function getPastElection(office: PastElectionOffice, seatIdRaw: string, y
       votes: side === "dem" ? demVotes : repVotes,
       incumbent: side === "dem" ? !!r.demIncumbent : !!r.repIncumbent,
       appointed: side === "dem" ? !!r.demAppointed : !!r.repAppointed,
+      partyLabel: sw ? partyLabelOf(side === "dem" ? sw.demPartyLabel : sw.repPartyLabel) : undefined,
       photo: candidatePhoto(name, seat.stateAbbr),
       war: warFor(name),
     };
   };
 
-  const sources = office === "senate"
+  const blocNote = live && (live.bloc.dem || live.bloc.rep) ? " · Each candidate's share is their own; the margin and the county figures count each party's candidates together" : "";
+  const sources = live
+    ? [`Results: official counts via civicAPI as saved ${new Date(live.asOf).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric", timeZone: "America/New_York" })}; they can still change until the state certifies${blocNote}`]
+    : sw
+    ? [sw.status === "no_county" ? "Statewide shares: state results via Wikipedia and Ballotpedia; no county returns on file" : `Statewide and county results: ${statewideSourceLabel(sw.source)}`]
+    : office === "senate"
     ? ["Statewide results: state certified totals via Wikipedia", "Counties: OpenElections and state canvasses"]
     : office === "governor"
     ? ["Statewide results: state certified totals via Wikipedia", "Counties: state canvasses via Wikipedia"]
@@ -661,7 +792,7 @@ export function getPastElection(office: PastElectionOffice, seatIdRaw: string, y
     office,
     officeLabel,
     seatId: seat.seatId,
-    seatHref: office === "president" || (office === "house" && seat.hasSeatPage === false) ? `/states/${seat.stateAbbr.toLowerCase()}` : `/${office}/${seat.seatId}`,
+    seatHref: office === "president" || sw || (office === "house" && seat.hasSeatPage === false) ? `/states/${seat.stateAbbr.toLowerCase()}` : `/${office}/${seat.seatId}`,
     seatLabel,
     stateAbbr: seat.stateAbbr,
     stateName: seat.stateName,
@@ -672,6 +803,7 @@ export function getPastElection(office: PastElectionOffice, seatIdRaw: string, y
     electoralVotes,
     districtResults,
     house,
+    statewide: sw ? { source: sw.source, status: sw.status, note: sw.note, short: seat.statewide!.label } : null,
     runoff,
     decidedOn,
     dateLabel,
@@ -681,7 +813,9 @@ export function getPastElection(office: PastElectionOffice, seatIdRaw: string, y
     otherPct,
     totalVotes,
     margin,
-    voteMargin: demVotes != null && repVotes != null ? repVotes - demVotes : null,
+    // A bloc margin (2026 Alaska) is the parties' votes, not the two named candidates'.
+    voteMargin: live && (live.bloc.dem || live.bloc.rep) && live.slotMargin != null ? Math.round((live.slotMargin / 100) * live.total)
+      : demVotes != null && repVotes != null ? repVotes - demVotes : null,
     winner,
     uncontested,
     previous,
@@ -691,11 +825,20 @@ export function getPastElection(office: PastElectionOffice, seatIdRaw: string, y
     countiesInState: office === "house" ? counties.length : stateCounties.length,
     model,
     warHref: `/war?race=${year}-${seat.stateAbbr}-${warOffice(office)}-${encodeURIComponent(warRaceLabel(office, isSpecial, seatName))}`,
-    polling: buildPolling(office, seat.stateAbbr, year, isSpecial, override?.label === "Jungle primary, decided outright" ? decidedOn : generalDay, margin, runoff, seatName),
+    polling: sw ? null : buildPolling(office, seat.stateAbbr, year, isSpecial, override?.label === "Jungle primary, decided outright" ? decidedOn : generalDay, margin, runoff, seatName),
     seatElections,
     ballot: stateBallot(seat.stateAbbr, year, `/${office}/${seat.seatId}/${year}`),
     sources,
   };
+}
+
+const PARTY_LABEL: Record<string, string> = { L: "Libertarian", G: "Green", I: "Independent", NP: "No party", P: "Progressive", "P/D": "Progressive / Democratic", "D/P": "Democratic / Progressive", "D/R": "Democratic / Republican", "R/D": "Republican / Democratic" };
+function partyLabelOf(label: string): string | undefined {
+  if (!label || label === "D" || label === "R") return undefined;
+  return PARTY_LABEL[label] ?? label;
+}
+function statewideSourceLabel(source: string): string {
+  return source === "medsl" ? "MIT Election Lab precinct returns, summed by county" : source === "civicapi" ? "official counts via civicAPI" : source === "wikipedia" ? "state canvass via Wikipedia" : source === "openelections" ? "county returns via OpenElections" : source === "la_sos" ? "Louisiana Secretary of State" : source;
 }
 
 // ── The state's ballot ────────────────────────────────────────────────────────
@@ -719,7 +862,8 @@ function stateBallot(stateAbbr: string, year: number, selfHref: string): StateBa
       const href = `/${office}/${seat.seatId}/${year}`;
       out.push({
         href,
-        label: office === "house" ? seat.seatId.toUpperCase() : office === "senate" ? (isSpecialType(r.electionType) ? "Senate (special)" : "Senate") : office === "governor" ? "Governor" : "President",
+        label: seat.statewide ? `${seat.statewide.label}${isSpecialType(r.electionType) ? " (special)" : ""}`
+          : office === "house" ? seat.seatId.toUpperCase() : office === "senate" ? (isSpecialType(r.electionType) ? "Senate (special)" : "Senate") : office === "governor" ? "Governor" : "President",
         district: office === "house" ? seat.district ?? 1 : null,
         winner: (demWon ? r.demCandidate : r.repCandidate) ?? "",
         winnerParty: party,
@@ -731,8 +875,11 @@ function stateBallot(stateAbbr: string, year: number, selfHref: string): StateBa
     return out;
   };
   const senate = races("senate").sort((a, b) => a.label.length - b.label.length);
+  // The tracked down-ballot offices follow the top of the ticket, in ballot order.
+  const order = new Map(statewideRacesIn(stateAbbr, year).map((x, i) => [`/statewide/${x.seat.seatId}/${year}`, i]));
+  const downBallot = races("statewide").sort((a, b) => (order.get(a.href) ?? 0) - (order.get(b.href) ?? 0));
   return {
-    statewide: [...races("president"), ...senate, ...races("governor")],
+    statewide: [...races("president"), ...senate, ...races("governor"), ...downBallot],
     house: races("house").sort((a, b) => (a.district ?? 0) - (b.district ?? 0)),
   };
 }

@@ -39,6 +39,8 @@ export type ResultCandidate = {
 export type RaceResult2026 = {
   office: "senate" | "governor" | "house";
   raceId: string;
+  stateAbbr: string;
+  special: boolean;
   contest: string;
   total: number;
   /** Rows with their own line, most votes first: the slot candidates and any outside one at MIN_OWN_ROW_PCT. */
@@ -173,7 +175,7 @@ function load(): Map<string, RaceResult2026> {
     const blocParties = new Set([...(bloc.dem ? [dParty] : []), ...(bloc.rep ? [rParty] : [])]);
     for (const c of candidates) if (r.contest.startsWith("same-party") || blocParties.has(c.party)) c.projectedPct = null;
     out.set(`${office}|${r.race_id}`, {
-      office, raceId: r.race_id, contest: r.contest, total,
+      office, raceId: r.race_id, stateAbbr: r.state, special: r.special === "1", contest: r.contest, total,
       rcv: r.state === "AK",
       slotMargin: total > 0 ? ((num(r.rep_votes) - num(r.dem_votes)) / total) * 100 : null,
       candidates,

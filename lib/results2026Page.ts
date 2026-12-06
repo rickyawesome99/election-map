@@ -26,7 +26,7 @@ import type { R26Certification, R26CloseRace, R26County, R26CountySlice, R26Offi
 // Every path is spelled out in literals (Vercel's file tracing, see lib/stateLegResults2026.ts).
 
 /** The day the certification and recount files were last checked against their sources. */
-export const CERTIFICATION_AS_OF = "2026-12-05";
+export const CERTIFICATION_AS_OF = "2026-12-06";
 
 const num = (v: string | undefined) => Number(String(v ?? "").replace(/,/g, "")) || 0;
 const pct = (d: number, r: number, t: number) => (t > 0 ? ((r - d) / t) * 100 : 0);

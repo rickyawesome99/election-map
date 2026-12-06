@@ -28,9 +28,9 @@ CO,house,8,8,,,civicAPI,0,0,8,0,,
 CO,state_house,65,65,,,civicAPI,0,0,65,0,,0.098
 CO,state_senate,21,21,,,civicAPI,0,0,21,0,,0.0
 CT,governor,1,1,,,Connecticut Secretary of the State,0,0,1,1,0.001,
-CT,house,5,5,,,Connecticut Secretary of the State,0,0,5,5,0.0,
-CT,state_house,151,151,,,Connecticut Secretary of the State,0,0,151,151,0.0,0.019
-CT,state_senate,36,36,,,Connecticut Secretary of the State,0,0,36,36,0.0,0.004
+CT,house,5,5,,,Connecticut Secretary of the State,0,0,5,5,0.001,
+CT,state_house,151,151,,,Connecticut Secretary of the State,0,0,151,151,0.019,0.0
+CT,state_senate,36,36,,,Connecticut Secretary of the State,0,0,36,36,0.004,0.0
 DE,senate,1,1,,,civicAPI,0,0,1,0,,
 DE,house,1,1,,,civicAPI,0,0,1,0,,
 DE,state_house,41,41,,,AP via NYT (unofficial),0,41,0,0,,
@@ -58,7 +58,7 @@ IL,senate,1,1,,,civicAPI,0,0,1,0,,
 IL,governor,1,1,,,civicAPI,0,0,1,0,,
 IL,house,17,17,,,civicAPI,0,0,17,0,,
 IL,state_house,118,118,,,civicAPI,0,97,29,0,,0.0
-IL,state_senate,39,39,,,civicAPI,0,32,14,0,,0.0
+IL,state_senate,39,39,,,civicAPI,0,32,14,0,,0.011
 IN,house,9,9,,,civicAPI,0,1,9,0,,
 IN,state_house,100,100,,,civicAPI,0,5,97,0,,0.0
 IN,state_senate,25,25,,,civicAPI,0,1,25,0,,0.014
@@ -86,12 +86,12 @@ ME,state_house,151,151,,,Maine Secretary of State,0,105,151,151,169150.0,0.0
 ME,state_senate,35,35,,,Maine Secretary of State,0,27,35,35,11997.183,0.0
 MD,governor,1,1,,,Maryland State Board of Elections,0,0,1,1,0.249,
 MD,house,8,8,,,Maryland State Board of Elections,0,1,8,8,1.992,
-MD,state_house,71,71,,,Maryland State Board of Elections,0,7,71,71,5.0,3.287
-MD,state_senate,47,47,,,Maryland State Board of Elections,0,6,47,47,2.549,3.656
+MD,state_house,71,71,,,Maryland State Board of Elections,0,7,71,71,5.0,0.0
+MD,state_senate,47,47,,,Maryland State Board of Elections,0,6,47,47,2.549,0.0
 MA,senate,1,1,,,Massachusetts Secretary of the Commonwealth,0,0,1,1,0.141,
 MA,governor,1,1,,,Massachusetts Secretary of the Commonwealth,0,0,1,1,0.092,
 MA,house,9,9,,,Massachusetts Secretary of the Commonwealth,0,4,9,9,20.652,
-MA,state_house,160,160,,,Massachusetts Secretary of the Commonwealth,0,0,160,160,,0.511
+MA,state_house,160,160,,,Massachusetts Secretary of the Commonwealth,0,0,160,160,,0.016
 MA,state_senate,40,40,,,Massachusetts Secretary of the Commonwealth,0,0,40,40,,0.0
 MI,senate,1,1,,,civicAPI,0,0,1,0,,
 MI,governor,1,1,,,civicAPI,0,0,1,0,,
@@ -108,7 +108,7 @@ MS,house,4,4,,,civicAPI,0,0,4,0,,
 MS,state_house,2,2,,,civicAPI,0,2,1,0,,0.0
 MO,house,8,8,,,civicAPI,0,0,8,0,,
 MO,state_house,163,163,,,civicAPI,0,163,0,0,,10.52
-MO,state_senate,17,17,,,civicAPI,0,17,0,0,,0.0
+MO,state_senate,17,17,,,civicAPI,0,17,0,0,,0.657
 MT,senate,1,1,,,Montana Secretary of State,0,0,1,0,0.0,
 MT,house,2,2,,,Montana Secretary of State,0,0,2,0,0.0,
 MT,state_house,100,100,,,Montana Secretary of State,0,0,100,0,,0.0

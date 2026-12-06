@@ -196,6 +196,8 @@ export default async function GovernorPage({ params }: { params: Promise<{ id: s
   const countyProjection = projectRaceResults("governor", race.id);
   // The counted result, which the race page shows in place of the projection (archived in data/forecast-final-2026/).
   const result = raceResult2026("governor", race.id);
+  // The race's permanent results page (lib/pastElections.ts), once it is called.
+  const resultsHref2026 = pastElectionHref("governor", id, 2026);
   const raceHistory = getRaceForecastHistory("governor", race);
   const quality = card.quality;
   const forecastRating = forecast.rating; // Safe for a decided (same-party or uncontested) race, whatever the margin
@@ -254,7 +256,7 @@ export default async function GovernorPage({ params }: { params: Promise<{ id: s
 
           <section>
             {result ? (<>
-              <LedgerSectionHead label="2026 Election" meta={electionResultMeta(result)} />
+              <LedgerSectionHead label="2026 Election" meta={electionResultMeta(result)} right={resultsHref2026 ? <Link prefetch={false} href={resultsHref2026} className="text-[12px] font-semibold hover:underline" style={{ color: "var(--app-text-primary)" }}>Full results →</Link> : undefined} />
               <ElectionResultSection
                 r={result}
                 state={race.state}

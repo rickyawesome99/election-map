@@ -9,6 +9,9 @@ export function resolveDefaultBackHref(pathname: string): string {
   if (pathname.startsWith("/senate/")) return "/senate";
   if (pathname.startsWith("/governor/")) return "/governor";
   if (pathname.startsWith("/president/")) return "/analysis/delegation";
+  // A statewide race (/statewide/tx-attorney-general/2022) falls back to its state's page.
+  const statewide = pathname.match(/^\/statewide\/([a-z]{2})-/);
+  if (statewide) return `/states/${statewide[1]}`;
   // A county page (/states/oh/counties/39049) falls back to its state's page.
   const countyState = pathname.match(/^(\/states\/[^/]+)\/counties\//);
   if (countyState) return countyState[1];

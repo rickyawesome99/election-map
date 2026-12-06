@@ -328,7 +328,7 @@ governor,CO,,0,CO,Eric Mulder,Libertarian,L,44651,1.67,4,0,0,civicAPI
 governor,CO,,0,CO,Stephen T. Hamilton,American Constitution,O,17344,0.65,5,0,0,civicAPI
 governor,CO,,0,CO,Erik Underwood,Approval Voting,O,9533,0.36,6,0,0,civicAPI
 governor,CO,,0,CO,Jeff Peckman,Unity,O,6013,0.22,7,0,0,civicAPI
-governor,CT,,0,CT,Ned Lamont,Democratic Party,D,772249,59.56,1,1,0,Connecticut Secretary of the State
+governor,CT,,0,CT,Ned Lamont,Democratic Party,D,772250,59.56,1,1,0,Connecticut Secretary of the State
 governor,CT,,0,CT,Ryan Fazio,Republican Party,R,524233,40.43,2,0,0,Connecticut Secretary of the State
 governor,CT,,0,CT,Write-in,,W,65,0.01,3,,,Connecticut Secretary of the State
 governor,FL,,0,FL,Byron Donalds,Republican,R,4135827,49.95,1,1,0,civicAPI
@@ -741,7 +741,7 @@ house,CT,3,0,0903,Write-in,,W,663,0.27,4,,,Connecticut Secretary of the State
 house,CT,4,0,0904,Jim Himes,Democratic Party,D,157412,65.57,1,1,0,Connecticut Secretary of the State
 house,CT,4,0,0904,Michael Goldstein,Republican Party,R,78052,32.51,2,0,0,Connecticut Secretary of the State
 house,CT,4,0,0904,Benjamin Wesley,Independent Party,I,4593,1.91,3,0,0,Connecticut Secretary of the State
-house,CT,5,0,0905,Jahana Hayes,Democratic Party,D,146368,57.83,1,1,0,Connecticut Secretary of the State
+house,CT,5,0,0905,Jahana Hayes,Democratic Party,D,146370,57.83,1,1,0,Connecticut Secretary of the State
 house,CT,5,0,0905,Chris Shea,Republican Party,R,106670,42.15,2,0,0,Connecticut Secretary of the State
 house,CT,5,0,0905,Write-in,,W,62,0.02,3,,,Connecticut Secretary of the State
 house,DE,1,0,1001,Sarah McBride,Democratic,D,243687,64.35,1,1,0,civicAPI
@@ -1158,7 +1158,7 @@ house,MI,13,0,2613,Simone R. Coleman,Working Class,O,5743,2.09,3,0,0,civicAPI
 house,MI,13,0,2613,Chris Dardzinski,U.S. Taxpayers,O,2666,0.97,4,0,0,civicAPI
 house,MI,13,0,2613,Raelyn Light,Green,G,1549,0.56,5,0,0,civicAPI
 house,MI,13,0,2613,Write-in,Nonpartisan,W,868,0.32,6,0,0,civicAPI
-house,MN,1,0,2701,Jake Johnson,DFL,D,163065,49.99,1,0,0,Minnesota Secretary of State
+house,MN,1,0,2701,Jake Johnson,DFL,D,163065,49.99,1,1,0,Minnesota Secretary of State
 house,MN,1,0,2701,Brad Finstad,R,R,162741,49.89,2,0,0,Minnesota Secretary of State
 house,MN,1,0,2701,Write-In,WI,W,391,0.12,3,,,Minnesota Secretary of State
 house,MN,2,0,2702,Matt Little,DFL,D,214282,57.1,1,1,0,Minnesota Secretary of State
@@ -1986,9 +1986,9 @@ state_house,AK,4,0,AK-H-4,Total Write-ins,OTH,W,252,3.81,2,0,,AP via NYT (unoffi
 state_house,AK,5,0,AK-H-5,Kathy Simpler,NP,I,3596,58.48,1,1,,AP via NYT (unofficial)
 state_house,AK,5,0,AK-H-5,Sheldon Prout,R,R,2540,41.31,2,0,,AP via NYT (unofficial)
 state_house,AK,5,0,AK-H-5,Total Write-ins,OTH,W,13,0.21,3,0,,AP via NYT (unofficial)
-state_house,AK,6,0,AK-H-6,Brent Johnson,NP,I,5088,50.24,1,,,AP via NYT (unofficial)
-state_house,AK,6,0,AK-H-6,Sarah Vance,R,R,5029,49.65,2,,,AP via NYT (unofficial)
-state_house,AK,6,0,AK-H-6,Total Write-ins,OTH,W,11,0.11,3,,,AP via NYT (unofficial)
+state_house,AK,6,0,AK-H-6,Brent Johnson,NP,I,5087,50.21,1,1,,AP via NYT (unofficial)
+state_house,AK,6,0,AK-H-6,Sarah Vance,R,R,5034,49.68,2,0,,AP via NYT (unofficial)
+state_house,AK,6,0,AK-H-6,Total Write-ins,OTH,W,11,0.11,3,0,,AP via NYT (unofficial)
 state_house,AK,7,0,AK-H-7,Justin Ruffridge,R,R,5538,74.68,1,1,,AP via NYT (unofficial)
 state_house,AK,7,0,AK-H-7,Kate Veh,D,D,1841,24.82,2,0,,AP via NYT (unofficial)
 state_house,AK,7,0,AK-H-7,Total Write-ins,OTH,W,37,0.5,3,0,,AP via NYT (unofficial)
@@ -2984,8 +2984,8 @@ state_house,CT,22,0,CT-H-22,Rebecca Martinez,Democratic Party,D,5398,55.46,1,1,0
 state_house,CT,22,0,CT-H-22,Richard Mette,Republican Party,R,4336,44.54,2,0,0,Connecticut Secretary of the State
 state_house,CT,23,0,CT-H-23,Jane Wisialowski,Democratic Party,D,7528,57.79,1,1,0,Connecticut Secretary of the State
 state_house,CT,23,0,CT-H-23,Barbara Labriola,Republican Party,R,5499,42.21,2,0,0,Connecticut Secretary of the State
-state_house,CT,24,0,CT-H-24,"Emmanuel ""Manny"" Sanchez",Democratic Party,D,3857,71.49,1,1,0,Connecticut Secretary of the State
-state_house,CT,24,0,CT-H-24,Tina Santana,Republican Party,R,1538,28.51,2,0,0,Connecticut Secretary of the State
+state_house,CT,24,0,CT-H-24,"Emmanuel ""Manny"" Sanchez",Democratic Party,D,3858,71.5,1,1,0,Connecticut Secretary of the State
+state_house,CT,24,0,CT-H-24,Tina Santana,Republican Party,R,1538,28.5,2,0,0,Connecticut Secretary of the State
 state_house,CT,25,0,CT-H-25,Iris Noemi Sanchez,Democratic Party,D,2565,77.59,1,1,0,Connecticut Secretary of the State
 state_house,CT,25,0,CT-H-25,Jamie Bubba Vaughan,Republican Party,R,741,22.41,2,0,0,Connecticut Secretary of the State
 state_house,CT,26,0,CT-H-26,David DeFronzo,Democratic Party,D,3457,68.97,1,1,0,Connecticut Secretary of the State
@@ -12411,7 +12411,7 @@ state_senate,CT,3,0,CT-S-3,Eliott Hughes,Republican Party,R,10684,32.84,2,0,0,Co
 state_senate,CT,4,0,CT-S-4,MD Rahman,Democratic Party,D,26337,65.91,1,1,0,Connecticut Secretary of the State
 state_senate,CT,4,0,CT-S-4,Jenn Jennings,Republican Party,R,13622,34.09,2,0,0,Connecticut Secretary of the State
 state_senate,CT,5,0,CT-S-5,Derek Slap,Democratic Party,D,33092,100.0,1,1,0,Connecticut Secretary of the State
-state_senate,CT,6,0,CT-S-6,Rick Lopes,Democratic Party,D,15899,63.85,1,1,0,Connecticut Secretary of the State
+state_senate,CT,6,0,CT-S-6,Rick Lopes,Democratic Party,D,15900,63.85,1,1,0,Connecticut Secretary of the State
 state_senate,CT,6,0,CT-S-6,Tremell Collins,Republican Party,R,9001,36.15,2,0,0,Connecticut Secretary of the State
 state_senate,CT,7,0,CT-S-7,David W. Kiner,Democratic Party,D,22124,55.44,1,1,0,Connecticut Secretary of the State
 state_senate,CT,7,0,CT-S-7,John A. Kissel,Republican Party,R,17785,44.56,2,0,0,Connecticut Secretary of the State

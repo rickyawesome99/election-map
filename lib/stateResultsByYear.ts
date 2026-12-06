@@ -7,6 +7,7 @@ import { readResultsSnapshot } from "@/lib/resultsSnapshot";
 import { readStateLegSnapshot } from "@/lib/stateLegResultsSnapshot";
 import { partyVotes } from "@/lib/resultsNeedle";
 import type { Party } from "@/lib/resultsTypes";
+import { statewideRacesIn, statewideYears, statewideHref, type StatewideSeat, type StatewideRace } from "@/lib/statewideRaces";
 
 // The state page's "By year" results: every race the state held in a year as one spread of cards,
 // the year's blended popular vote on top. Even years and 2026 come from the files the /overview
@@ -14,17 +15,21 @@ import type { Party } from "@/lib/resultsTypes";
 // snapshot), so a race reads the same on both pages. Odd years (VA, NJ, KY, LA, MS) are not in
 // those files: their statewide races come from the state page's own history and their chambers
 // from state_leg.csv's rows (StateLegEntry). A chamber shows only in a year it held elections.
+// The tracked down-ballot statewide offices (lib/statewideRaces.ts) join every year's Statewide
+// group after the top of the ticket; a year with nothing else on file (a 2025 special) gets a tab.
 
 export type YearCandidate = { name: string; party: Party; pct: number | null; incumbent: boolean };
 
 export type YearRaceCard = {
   key: string;
-  office: "president" | "senate" | "governor" | "house";
+  office: "president" | "senate" | "governor" | "house" | "statewide";
   label: string;
   href: string | null;
   /** R-positive margin over all votes; null with no votes counted (an unopposed race). */
   margin: number | null;
   winner: Party | null;
+  /** Which slot won, where the parties cannot say (two candidates of one party). */
+  winnerSlot?: "dem" | "rep";
   flip: boolean;
   dem: YearCandidate | null;
   rep: YearCandidate | null;
@@ -55,7 +60,31 @@ const past = (year: number) => {
 let snap2026: { rows: PostElectionRow[]; leg: Record<string, LegChamberResult[]> } | null = null;
 const snapshot2026 = () => (snap2026 ??= { rows: readResultsSnapshot().rows, leg: readStateLegSnapshot().byState });
 
-const officeOrder = { president: 0, senate: 1, governor: 2, house: 3 } as const;
+const officeOrder = { president: 0, senate: 1, governor: 2, statewide: 3, house: 4 } as const;
+
+/** A tracked down-ballot statewide race as a card; a flip is against the same seat's previous election on file. */
+function fromStatewide(seat: StatewideSeat, race: StatewideRace): YearRaceCard {
+  const r = race.result;
+  const margin = r.margin ?? r.repPct - r.demPct;
+  const partyOf = (x: typeof r, m: number): Party => (m < 0 ? x.demParty ?? "D" : x.repParty ?? "R");
+  const winner = partyOf(r, margin);
+  const before = seat.races.filter((x) => x.year < race.year).sort((a, b) => b.year - a.year)[0];
+  const contested = !!r.demCandidate && !!r.repCandidate;
+  return {
+    key: `statewide-${race.raceId}`,
+    office: "statewide",
+    label: `${seat.label}${race.special ? " special" : ""}`,
+    href: statewideHref(seat.seatId, race.year),
+    // An unopposed race with no votes on file has no margin to show.
+    margin: contested || r.totalVotes ? margin : null,
+    winner,
+    winnerSlot: margin < 0 ? "dem" : "rep",
+    flip: !!before && partyOf(before.result, before.result.margin ?? 0) !== winner,
+    dem: r.demCandidate ? { name: r.demCandidate, party: r.demParty ?? "D", pct: r.demPct, incumbent: !!r.demIncumbent } : null,
+    rep: r.repCandidate ? { name: r.repCandidate, party: r.repParty ?? "R", pct: r.repPct, incumbent: !!r.repIncumbent } : null,
+    swing: null,
+  };
+}
 
 function href2026(row: PostElectionRow): string | null {
   const { office, id, label } = row.prior;
@@ -151,9 +180,11 @@ export function stateResultsByYear({ abbr, statewide, stateHouse, stateSenate, b
   blended: Record<number, number>;
 }): ResultsYear[] {
   const out: ResultsYear[] = [];
-  const sortCards = (cards: YearRaceCard[]) => cards.sort((a, b) => officeOrder[a.office] - officeOrder[b.office] || a.label.localeCompare(b.label, "en", { numeric: true }));
+  const sortCards = (cards: YearRaceCard[]) => cards.sort((a, b) => officeOrder[a.office] - officeOrder[b.office] || (a.office === "statewide" ? 0 : a.label.localeCompare(b.label, "en", { numeric: true })));
+  // Already in ballot order; sortCards keeps that order within the group.
+  const downBallot = (year: number) => statewideRacesIn(abbr, year).map(({ seat, race }) => fromStatewide(seat, race));
   const fromRows = (year: number, rows: PostElectionRow[], legislature: LegChamberResult[], hrefOf: (r: PostElectionRow) => string | null, counting: boolean) => {
-    const cards = sortCards(rows.map((r) => fromRow(r, hrefOf(r))));
+    const cards = sortCards([...rows.map((r) => fromRow(r, hrefOf(r))), ...downBallot(year)]);
     out.push({
       year,
       blended: blended[year] ?? null,
@@ -174,10 +205,10 @@ export function stateResultsByYear({ abbr, statewide, stateHouse, stateSenate, b
     fromRows(year, p.rows.filter((r) => r.prior.state === abbr), p.legislature[abbr] ?? [], (r) => r.past?.href ?? null, false);
   }
 
-  const oddYears = [...new Set([...statewide.map((e) => e.year), ...stateHouse.map((e) => e.year), ...stateSenate.map((e) => e.year)])]
+  const oddYears = [...new Set([...statewide.map((e) => e.year), ...stateHouse.map((e) => e.year), ...stateSenate.map((e) => e.year), ...statewideYears(abbr)])]
     .filter((y) => y >= 2016 && y < 2026 && !evenYears.has(y));
   for (const year of oddYears) {
-    const cards = sortCards(statewide.filter((e) => e.year === year && e.group !== "house").map((e) => fromHistory(e, statewide)));
+    const cards = sortCards([...statewide.filter((e) => e.year === year && e.group !== "house").map((e) => fromHistory(e, statewide)), ...downBallot(year)]);
     const legislature = [chamberFromEntries("house", stateHouse, year), chamberFromEntries("senate", stateSenate, year)].filter((c): c is LegChamberResult => !!c);
     out.push({ year, blended: blended[year] ?? null, housePv: null, statewide: cards, house: [], legislature, counting: false });
   }

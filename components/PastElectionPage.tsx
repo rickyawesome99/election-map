@@ -112,7 +112,7 @@ function CandidateRow({ c, e }: { c: PastElectionCandidate; e: PastElection }) {
           )}
         </div>
         <div className="mt-0.5 text-[12.5px]" style={{ color: "var(--app-text-muted)" }}>
-          {partyName(c.party)}
+          {c.partyLabel ?? partyName(c.party)}
           {c.incumbent ? (c.appointed ? " · Appointed incumbent" : " · Incumbent") : ""}
         </div>
       </div>
@@ -163,7 +163,9 @@ export default function PastElectionPage({ election: e }: { election: PastElecti
     e.house.status === "first-round" ? `${houseSourceLabel(e.house.source)}; ranked-choice first-round counts, so they do not sum to the certified final-round total.` : "",
     e.house.status === "unverified" ? `${houseSourceLabel(e.house.source)}; the rows do not sum to the certified district total, so treat them as incomplete.` : "",
     e.house.splitCounties ? `Counties shared with other districts are hatched on the map.` : "",
-  ].filter(Boolean).join(" ") : "";
+  ].filter(Boolean).join(" ")
+    : e.statewide?.status === "check" ? "A few counties are missing from the returns on file, or they sit 1 to 3 points from the certified statewide share; the statewide votes shown are the sum of the counties on file."
+    : "";
 
   return (
     <div className="min-h-screen" style={{ background: "var(--app-bg)", color: "var(--app-text-primary)" }}>
@@ -333,12 +335,13 @@ function houseSourceLabel(source: string | null): string {
 // Places drawn by precinct instead of by county: one county-equivalent, so a county map is a single
 // blob (DC). Only when the Precincts tab has this year and office loaded for the state.
 const PRECINCT_MAP_STATES: Record<string, string> = { DC: "11" };
-const PRECINCT_OFFICE: Record<PastElection["office"], Office> = { president: "PRES", senate: "USS", governor: "GOV", house: "USH" };
+const PRECINCT_OFFICE: Partial<Record<PastElection["office"], Office>> = { president: "PRES", senate: "USS", governor: "GOV", house: "USH" };
 function precinctMapFor(e: PastElection) {
   const fips = PRECINCT_MAP_STATES[e.stateAbbr];
   if (!fips) return null;
   const geo = (precinctStatesJson as unknown as Record<string, { n: number; first: number; bbox: [number, number, number, number] | null }>)[e.stateAbbr];
   const office = PRECINCT_OFFICE[e.office];
+  if (!office) return null;
   const cell = (precinctCoverageJson as unknown as { states: Record<string, { years: Record<string, Partial<Record<Office, { status: string }>>> }> })
     .states[e.stateAbbr]?.years[String(e.year)]?.[office];
   if (!geo?.bbox || !cell || !["reconciled", "explained", "loaded"].includes(cell.status)) return null;
@@ -441,6 +444,7 @@ const repMoneyShare = (gapPct: number) => (gapPct + 100) / 2;
 
 function ModelSection({ e }: { e: PastElection }) {
   const m = e.model;
+  if (e.office === "statewide") return null; // the model does not price down-ballot offices
   const place = e.office === "house" ? "district" : "state";
   // The state's TPL page; a House race opens at its district's row there.
   const tplLink = (
@@ -539,6 +543,7 @@ const BUILD_COLS = "grid-cols-[7rem_minmax(0,1fr)_3.75rem] sm:grid-cols-[9.5rem_
 
 function PollsSection({ e }: { e: PastElection }) {
   const p = e.polling;
+  if (e.office === "statewide") return null;
   if (!p) {
     return (
       <SectionShell label="Polls">
