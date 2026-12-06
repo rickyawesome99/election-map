@@ -18,7 +18,7 @@ from common import RAW, STATES, UA, sources
 
 CIVIC = "https://civicapi.org/api/v2"
 CIVIC_TYPES = {"US Senate", "Governor", "House of Representatives", "State House", "State Senate"}
-EXT = {"enhanced_voting": "json", "ncsbe": "zip", "mn_sos": "txt", "hi_oe": "txt", "wy_sos": "zip", "al_sos": "zip", "vt_sos": "xml"}
+EXT = {"enhanced_voting": "json", "ncsbe": "zip", "mn_sos": "txt", "hi_oe": "txt", "wy_sos": "zip", "al_sos": "zip", "vt_sos": "xml", "md_sbe": "csv"}
 # ResultsExport.aspx (MT; SD and OR run the same platform but their exports differ, see sources.csv): ASP.NET page whose export links are postbacks returning xlsx.
 EXPORT_TARGETS = {"MT": ["Statewide", "Legislative"]}
 
@@ -277,6 +277,21 @@ def fetch_ri(s, manifest):
     stamp(manifest, "direct/RI", s["url"], len(body))
 
 
+def fetch_wa_king(manifest):
+    """King County Elections' final precinct report: the state export carries King's precincts with no
+    votes in them. The county's results page links the CSV (the link carries a revision stamp, so it is
+    read off the page): raw/direct/WA_king.csv. Left alone when the page has no final report."""
+    url = "https://kingcounty.gov/en/dept/elections/results/2026/november-general"
+    m = re.search(r'href="([^"]*final-results-report\.csv[^"]*)"', get(url).decode("utf-8", "replace"))
+    if not m:
+        print("  WA King County: no final results report linked", file=sys.stderr)
+        return
+    body = get(html.unescape(m.group(1)))
+    (RAW / "direct" / "WA_king.csv").write_bytes(body)
+    print(f"  WA King County Elections final precinct report: {len(body):,} bytes")
+    stamp(manifest, "direct/WA_king", url, len(body))
+
+
 def fetch_ma(s, manifest):
     """Massachusetts Secretary of the Commonwealth election statistics (electionstats.state.ma.us): the
     search page lists every contest of the general with an id; /elections/download/<id>/precincts_include:1/
@@ -373,6 +388,8 @@ def fetch_direct(manifest, only=None):
         if s["adapter"] == "ma_sec":
             fetch_ma(s, manifest)
             continue
+        if s["state"] == "WA":
+            fetch_wa_king(manifest)
         body = get(s["url"])
         path = RAW / "direct" / f"{s['state']}.{EXT[s['adapter']]}"
         path.parent.mkdir(parents=True, exist_ok=True)

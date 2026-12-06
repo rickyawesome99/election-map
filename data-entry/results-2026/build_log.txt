@@ -1,4 +1,4 @@
-built 2026-12-03T03:21:37Z
+built 2026-12-05T23:34:02Z
 civicAPI: 5166 races from 5166 payloads; 0 skipped
 AL: 149 races from Alabama Secretary of State
 AZ: 70 races from Arizona Secretary of State
@@ -8,6 +8,7 @@ HI: 40 races from Hawaii Office of Elections
 ID: 109 races from Idaho Secretary of State
 IA: 131 races from Iowa Secretary of State
 ME: 190 races from Maine Secretary of State
+MD: 127 races from Maryland State Board of Elections
 MA: 211 races from Massachusetts Secretary of the Commonwealth
 MN: 211 races from Minnesota Secretary of State
 MT: 128 races from Montana Secretary of State
@@ -24,7 +25,7 @@ WY: 82 races from Wyoming Secretary of State
 AP fill-in (unofficial): 433 races: AK 50 AR 1 DE 52 KY 61 LA 1 MI 39 NH 227 OH 1 TN 1
 not on the ballot (unopposed, AP roster names only): 115
 coverage: 6262 of 6262 expected races have results
-direct vs civicAPI: 126 races differ by over 0.5%
+direct vs civicAPI: 140 races differ by over 0.5%
   ME-H-71 ME House District 71: direct 3,385 vs civicAPI 2 (+169150.0%)
   ME-H-66 ME House District 66: direct 3,370 vs civicAPI 4 (+84150.0%)
   ME-H-87 ME House District 87: direct 3,216 vs civicAPI 4 (+80300.0%)
@@ -65,7 +66,7 @@ direct vs civicAPI: 126 races differ by over 0.5%
   ME-S-26 ME Senate District 26: direct 21,289 vs civicAPI 17,891 (+18.993%)
   ME-H-45 ME House District 45: direct 4,651 vs civicAPI 3,940 (+18.046%)
   ME-H-72 ME House District 72: direct 4,234 vs civicAPI 3,653 (+15.905%)
-vs AP state-leg snapshot (2026-11-12): 216 races differ by over 1%
+vs AP state-leg snapshot (2026-11-12): 219 races differ by over 1%
   TX-S-22-SP: civicAPI 106,733 vs AP 331,688 (-67.821%)
   MI-H-5: civicAPI 24,288 vs AP 39,498 (-38.508%)
   MI-H-8: civicAPI 24,110 vs AP 37,741 (-36.117%)

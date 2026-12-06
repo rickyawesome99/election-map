@@ -84,10 +84,10 @@ ME,governor,1,1,,,Maine Secretary of State,0,1,1,1,1.526,
 ME,house,2,2,,,Maine Secretary of State,0,2,2,2,1.947,
 ME,state_house,151,151,,,Maine Secretary of State,0,105,151,151,169150.0,0.0
 ME,state_senate,35,35,,,Maine Secretary of State,0,27,35,35,11997.183,0.0
-MD,governor,1,1,,,civicAPI,0,0,1,0,,
-MD,house,8,8,,,civicAPI,0,0,8,0,,
-MD,state_house,71,71,,,civicAPI,0,8,64,0,,1.592
-MD,state_senate,47,47,,,civicAPI,0,6,43,0,,1.164
+MD,governor,1,1,,,Maryland State Board of Elections,0,0,1,1,0.249,
+MD,house,8,8,,,Maryland State Board of Elections,0,1,8,8,1.992,
+MD,state_house,71,71,,,Maryland State Board of Elections,0,7,71,71,5.0,3.287
+MD,state_senate,47,47,,,Maryland State Board of Elections,0,6,47,47,2.549,3.656
 MA,senate,1,1,,,Massachusetts Secretary of the Commonwealth,0,0,1,1,0.141,
 MA,governor,1,1,,,Massachusetts Secretary of the Commonwealth,0,0,1,1,0.092,
 MA,house,9,9,,,Massachusetts Secretary of the Commonwealth,0,4,9,9,20.652,
@@ -198,9 +198,9 @@ VT,state_senate,16,16,,,Vermont Secretary of State,0,0,16,16,,0.504
 VA,senate,1,1,,,civicAPI,0,0,1,0,,
 VA,house,11,11,,,civicAPI,0,0,11,0,,
 VA,state_house,1,1,,,civicAPI,0,0,1,0,,0.0
-WA,house,10,10,,,Washington Secretary of State,0,4,10,10,0.407,
-WA,state_house,98,98,,,Washington Secretary of State,0,43,98,98,1.503,0.068
-WA,state_senate,24,24,,,Washington Secretary of State,0,14,24,24,1.018,0.0
+WA,house,10,10,,,Washington Secretary of State,0,0,10,10,0.418,
+WA,state_house,98,98,,,Washington Secretary of State,0,10,98,98,1.572,0.002
+WA,state_senate,24,24,,,Washington Secretary of State,0,3,24,24,1.018,0.0
 WV,senate,1,1,,,civicAPI,0,0,1,0,,
 WV,house,2,2,,,civicAPI,0,0,2,0,,
 WV,state_house,100,100,,,civicAPI,0,2,100,0,,7.587

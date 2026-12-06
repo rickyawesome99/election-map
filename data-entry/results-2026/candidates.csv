@@ -380,11 +380,11 @@ governor,MA,,0,MA,Maura Healey,Democratic,D,1691156,62.31,1,1,0,Massachusetts Se
 governor,MA,,0,MA,Michael Roger Minogue,Republican,R,930508,34.28,2,0,0,Massachusetts Secretary of the Commonwealth
 governor,MA,,0,MA,Andrea James,Independent,I,89951,3.31,3,0,0,Massachusetts Secretary of the Commonwealth
 governor,MA,,0,MA,Write-in,,W,2496,0.09,4,,,Massachusetts Secretary of the Commonwealth
-governor,MD,,0,MD,Wes Moore,Democratic,D,1472845,65.32,1,1,0,civicAPI
-governor,MD,,0,MD,Dan Cox,Republican,R,683775,30.32,2,0,0,civicAPI
-governor,MD,,0,MD,Andy Ellis,Green,G,48649,2.16,3,0,0,civicAPI
-governor,MD,,0,MD,Cathy White,Working Class Party,O,43760,1.94,4,0,0,civicAPI
-governor,MD,,0,MD,Write-in,Nonpartisan,W,5958,0.26,5,0,0,civicAPI
+governor,MD,,0,MD,Wes Moore,DEM,D,1477881,65.38,1,1,0,Maryland State Board of Elections
+governor,MD,,0,MD,Dan Cox,REP,R,684056,30.26,2,0,0,Maryland State Board of Elections
+governor,MD,,0,MD,Andy Ellis,GRN,G,48826,2.16,3,0,0,Maryland State Board of Elections
+governor,MD,,0,MD,Cathy White,WCP,O,43863,1.94,4,0,0,Maryland State Board of Elections
+governor,MD,,0,MD,Write-in,Nonpartisan,W,5979,0.26,5,0,0,Maryland State Board of Elections
 governor,ME,,0,ME,Hannah Pingree,Democratic,D,391364,54.17,1,1,0,Maine Secretary of State
 governor,ME,,0,ME,Bobby Charles,Republican,R,272710,37.75,2,0,0,Maine Secretary of State
 governor,ME,,0,ME,Rick Bennett,Independent,I,58241,8.06,3,0,0,Maine Secretary of State
@@ -1051,36 +1051,33 @@ house,MA,8,0,2508,Write-in,,W,734,0.25,4,,,Massachusetts Secretary of the Common
 house,MA,9,0,2509,Bill Keating,Democratic,D,218204,60.92,1,1,0,Massachusetts Secretary of the Commonwealth
 house,MA,9,0,2509,R. Tyler Macallister,Republican,R,139667,38.99,2,0,0,Massachusetts Secretary of the Commonwealth
 house,MA,9,0,2509,Write-in,,W,315,0.09,3,,,Massachusetts Secretary of the Commonwealth
-house,MD,1,0,2401,Andy Harris,Republican,R,165256,52.12,1,1,0,civicAPI
-house,MD,1,0,2401,Dan Schwartz,Democratic,D,151285,47.71,2,0,0,civicAPI
-house,MD,1,0,2401,Write-in,Nonpartisan,W,479,0.15,3,0,0,civicAPI
-house,MD,1,0,2401,Edward Shlikas,Write-In,W,63,0.02,4,0,0,civicAPI
-house,MD,2,0,2402,Johnny Olszewski,Democratic,D,189855,65.04,1,1,0,civicAPI
-house,MD,2,0,2402,Dave Wallace,Republican,R,101464,34.76,2,0,0,civicAPI
-house,MD,2,0,2402,Write-in,Nonpartisan,W,601,0.21,3,0,0,civicAPI
-house,MD,3,0,2403,Sarah Elfreth,Democratic,D,212087,67.74,1,1,0,civicAPI
-house,MD,3,0,2403,Berney Flowers,Republican,R,100088,31.97,2,0,0,civicAPI
-house,MD,3,0,2403,Write-in,Nonpartisan,W,860,0.27,3,0,0,civicAPI
-house,MD,3,0,2403,Robert L. Coffman,Write-In,W,32,0.01,4,0,0,civicAPI
-house,MD,4,0,2404,Glenn Ivey,Democratic,D,182696,89.26,1,1,0,civicAPI
-house,MD,4,0,2404,George McDermott,Republican,R,12193,5.96,2,0,0,civicAPI
-house,MD,4,0,2404,Sam Husseini,Green,G,9456,4.62,3,0,0,civicAPI
-house,MD,4,0,2404,Write-in,Nonpartisan,W,334,0.16,4,0,0,civicAPI
-house,MD,5,0,2405,Adrian Boafo,Democratic,D,228755,70.67,1,1,0,civicAPI
-house,MD,5,0,2405,Chris Chaffee,Republican,R,92610,28.61,2,0,0,civicAPI
-house,MD,5,0,2405,Write-in,Nonpartisan,W,2249,0.69,3,0,0,civicAPI
-house,MD,5,0,2405,Mildred Marie Hall,Write-In,W,86,0.03,4,0,0,civicAPI
-house,MD,6,0,2406,April McClain Delaney,Democratic,D,165031,59.32,1,1,0,civicAPI
-house,MD,6,0,2406,Robin Ficker,Republican,R,104682,37.63,2,0,0,civicAPI
-house,MD,6,0,2406,Moshe Y. Landman,Green,G,7786,2.8,3,0,0,civicAPI
-house,MD,6,0,2406,Write-in,Nonpartisan,W,687,0.25,4,0,0,civicAPI
-house,MD,7,0,2407,Kweisi Mfume,Democratic,D,186984,85.12,1,1,0,civicAPI
-house,MD,7,0,2407,Scott Collier,Republican,R,31818,14.48,2,0,0,civicAPI
-house,MD,7,0,2407,Write-in,Nonpartisan,W,862,0.39,3,0,0,civicAPI
-house,MD,8,0,2408,Jamie Raskin,Democratic,D,245949,83.49,1,1,0,civicAPI
-house,MD,8,0,2408,Cheryl Riley,Republican,R,42947,14.58,2,0,0,civicAPI
-house,MD,8,0,2408,Nancy Wallace,Green,G,5122,1.74,3,0,0,civicAPI
-house,MD,8,0,2408,Write-in,Nonpartisan,W,550,0.19,4,0,0,civicAPI
+house,MD,1,0,2401,Andy Harris,REP,R,165256,52.12,1,1,0,Maryland State Board of Elections
+house,MD,1,0,2401,Dan Schwartz,DEM,D,151285,47.71,2,0,0,Maryland State Board of Elections
+house,MD,1,0,2401,Write-in,Nonpartisan,W,542,0.17,3,0,0,Maryland State Board of Elections
+house,MD,2,0,2402,Johnny Olszewski,DEM,D,189855,65.04,1,1,0,Maryland State Board of Elections
+house,MD,2,0,2402,Dave Wallace,REP,R,101464,34.76,2,0,0,Maryland State Board of Elections
+house,MD,2,0,2402,Write-in,Nonpartisan,W,601,0.21,3,0,0,Maryland State Board of Elections
+house,MD,3,0,2403,Sarah Elfreth,DEM,D,212087,67.74,1,1,0,Maryland State Board of Elections
+house,MD,3,0,2403,Berney Flowers,REP,R,100088,31.97,2,0,0,Maryland State Board of Elections
+house,MD,3,0,2403,Write-in,Nonpartisan,W,892,0.28,3,0,0,Maryland State Board of Elections
+house,MD,4,0,2404,Glenn Ivey,DEM,D,186318,89.25,1,1,0,Maryland State Board of Elections
+house,MD,4,0,2404,George McDermott,REP,R,12382,5.93,2,0,0,Maryland State Board of Elections
+house,MD,4,0,2404,Sam Husseini,GRN,G,9713,4.65,3,0,0,Maryland State Board of Elections
+house,MD,4,0,2404,Write-in,Nonpartisan,W,343,0.16,4,0,0,Maryland State Board of Elections
+house,MD,5,0,2405,Adrian Boafo,DEM,D,229408,70.72,1,1,0,Maryland State Board of Elections
+house,MD,5,0,2405,Chris Chaffee,REP,R,92643,28.56,2,0,0,Maryland State Board of Elections
+house,MD,5,0,2405,Write-in,Nonpartisan,W,2339,0.72,3,0,0,Maryland State Board of Elections
+house,MD,6,0,2406,April McClain Delaney,DEM,D,165031,59.32,1,1,0,Maryland State Board of Elections
+house,MD,6,0,2406,Robin Ficker,REP,R,104682,37.63,2,0,0,Maryland State Board of Elections
+house,MD,6,0,2406,Moshe Y. Landman,GRN,G,7786,2.8,3,0,0,Maryland State Board of Elections
+house,MD,6,0,2406,Write-in,Nonpartisan,W,687,0.25,4,0,0,Maryland State Board of Elections
+house,MD,7,0,2407,Kweisi Mfume,DEM,D,186984,85.12,1,1,0,Maryland State Board of Elections
+house,MD,7,0,2407,Scott Collier,REP,R,31818,14.48,2,0,0,Maryland State Board of Elections
+house,MD,7,0,2407,Write-in,Nonpartisan,W,862,0.39,3,0,0,Maryland State Board of Elections
+house,MD,8,0,2408,Jamie Raskin,DEM,D,245950,83.49,1,1,0,Maryland State Board of Elections
+house,MD,8,0,2408,Cheryl Riley,REP,R,42947,14.58,2,0,0,Maryland State Board of Elections
+house,MD,8,0,2408,Nancy Wallace,GRN,G,5122,1.74,3,0,0,Maryland State Board of Elections
+house,MD,8,0,2408,Write-in,Nonpartisan,W,550,0.19,4,0,0,Maryland State Board of Elections
 house,ME,1,0,2301,Chellie Pingree,Democratic,D,252194,65.96,1,1,0,Maine Secretary of State
 house,ME,1,0,2301,Ronald Russell,Republican,R,130155,34.04,2,0,0,Maine Secretary of State
 house,ME,2,0,2302,Paul LePage,Republican,R,170419,50.81,1,1,0,Maine Secretary of State
@@ -1922,9 +1919,9 @@ house,WA,3,0,5303,Write-in,Nonpartisan,W,3311,0.93,3,0,0,Washington Secretary of
 house,WA,4,0,5304,Amanda McKinney,(Prefers Republican Party),R,131334,53.51,1,1,0,Washington Secretary of State
 house,WA,4,0,5304,John Duresky,(Prefers Democratic Party),D,113521,46.26,2,0,0,Washington Secretary of State
 house,WA,4,0,5304,Write-in,Nonpartisan,W,569,0.23,3,0,0,Washington Secretary of State
-house,WA,5,0,5305,Michael Baumgartner,(Prefers Republican Party),R,173026,52.12,1,1,0,Washington Secretary of State
-house,WA,5,0,5305,Carmela Conroy,(Prefers Democratic Party),D,157718,47.51,2,0,0,Washington Secretary of State
-house,WA,5,0,5305,Write-in,Nonpartisan,W,1213,0.37,3,0,0,Washington Secretary of State
+house,WA,5,0,5305,Michael Baumgartner,(Prefers Republican Party),R,173037,52.12,1,1,0,Washington Secretary of State
+house,WA,5,0,5305,Carmela Conroy,(Prefers Democratic Party),D,157742,47.51,2,0,0,Washington Secretary of State
+house,WA,5,0,5305,Write-in,Nonpartisan,W,1215,0.37,3,0,0,Washington Secretary of State
 house,WA,6,0,5306,Emily Randall,(Prefers Democratic Party),D,225213,62.47,1,1,0,Washington Secretary of State
 house,WA,6,0,5306,Teresa Fox,(Prefers Republican Party),R,134575,37.33,2,0,0,Washington Secretary of State
 house,WA,6,0,5306,Write-in,Nonpartisan,W,710,0.2,3,0,0,Washington Secretary of State
@@ -5391,293 +5388,291 @@ state_house,MA,37thmiddlesex,0,MA-H-37thmiddlesex,Danillo A. Sena,Democratic,D,1
 state_house,MA,37thmiddlesex,0,MA-H-37thmiddlesex,Write-in,,W,288,1.79,2,,,Massachusetts Secretary of the Commonwealth
 state_house,MA,barnstabledukesnantucket,0,MA-H-barnstabledukesnantucket,Thomas W. Moakley,Democratic,D,16791,99.02,1,,,Massachusetts Secretary of the Commonwealth
 state_house,MA,barnstabledukesnantucket,0,MA-H-barnstabledukesnantucket,Write-in,,W,166,0.98,2,,,Massachusetts Secretary of the Commonwealth
-state_house,MD,1A,0,MD-H-1A,Dan Duggan,Republican,R,11438,75.52,1,1,0,civicAPI
-state_house,MD,1A,0,MD-H-1A,Jason M. Jobe,Democratic,D,3670,24.23,2,0,0,civicAPI
-state_house,MD,1A,0,MD-H-1A,Write-in,Nonpartisan,W,38,0.25,3,0,0,civicAPI
-state_house,MD,1B,0,MD-H-1B,Jason C. Buckel,Republican,R,8789,58.6,1,1,0,civicAPI
-state_house,MD,1B,0,MD-H-1B,Rhiannon C. Brown,Democratic,D,6198,41.32,2,0,0,civicAPI
-state_house,MD,1B,0,MD-H-1B,Write-in,Nonpartisan,W,12,0.08,3,0,0,civicAPI
-state_house,MD,1C,0,MD-H-1C,Terry Baker,Republican,R,10239,69.18,1,1,0,civicAPI
-state_house,MD,1C,0,MD-H-1C,Seth Funk,Democratic,D,4549,30.74,2,0,0,civicAPI
-state_house,MD,1C,0,MD-H-1C,Write-in,Nonpartisan,W,12,0.08,3,0,0,civicAPI
-state_house,MD,2A,0,MD-H-2A,William J. Wivell,Republican,R,18014,29.44,1,1,0,civicAPI
-state_house,MD,2A,0,MD-H-2A,William Valentine,Republican,R,17752,29.01,2,1,0,civicAPI
-state_house,MD,2A,0,MD-H-2A,John D. Leonard,Democratic,D,12732,20.81,3,0,0,civicAPI
-state_house,MD,2A,0,MD-H-2A,Brandon Thompson,Democratic,D,12653,20.68,4,0,0,civicAPI
-state_house,MD,2A,0,MD-H-2A,Write-in,Nonpartisan,W,42,0.07,5,0,0,civicAPI
-state_house,MD,2B,0,MD-H-2B,Matthew J. Schindler,Democratic,D,6532,65.72,1,1,0,civicAPI
-state_house,MD,2B,0,MD-H-2B,Brenda J. Thiam,Republican,R,3385,34.06,2,0,0,civicAPI
-state_house,MD,2B,0,MD-H-2B,Write-in,Nonpartisan,W,22,0.22,3,0,0,civicAPI
-state_house,MD,3,0,MD-H-3,Kris Fair,Democratic,D,34988,29.87,1,1,0,civicAPI
-state_house,MD,3,0,MD-H-3,Ken Kerr,Democratic,D,34433,29.4,2,1,0,civicAPI
-state_house,MD,3,0,MD-H-3,Karen Simpson,Democratic,D,34036,29.06,3,1,0,civicAPI
-state_house,MD,3,0,MD-H-3,Angela McIntosh,Republican,R,13091,11.18,4,0,0,civicAPI
-state_house,MD,3,0,MD-H-3,Write-in,Nonpartisan,W,579,0.49,5,0,0,civicAPI
-state_house,MD,4,0,MD-H-4,Jerry Donald,Democratic,D,29901,17.73,1,0,0,civicAPI
-state_house,MD,4,0,MD-H-4,Andrew Duck,Democratic,D,29106,17.26,2,0,0,civicAPI
-state_house,MD,4,0,MD-H-4,Jesse T. Pippy,Republican,R,28015,16.62,3,0,0,civicAPI
-state_house,MD,4,0,MD-H-4,Alleria Stanley,Democratic,D,27888,16.54,4,0,0,civicAPI
-state_house,MD,4,0,MD-H-4,April Fleming Miller,Republican,R,27084,16.06,5,0,0,civicAPI
-state_house,MD,4,0,MD-H-4,Jason E. Keckler,Republican,R,26530,15.73,6,0,0,civicAPI
-state_house,MD,4,0,MD-H-4,Write-in,Nonpartisan,W,87,0.05,7,0,0,civicAPI
-state_house,MD,5,0,MD-H-5,Chris Tomlinson,Republican,R,30787,19.69,1,1,0,civicAPI
-state_house,MD,5,0,MD-H-5,April R. Rose,Republican,R,30607,19.57,2,1,0,civicAPI
-state_house,MD,5,0,MD-H-5,Steve Whisler,Republican,R,29552,18.9,3,1,0,civicAPI
-state_house,MD,5,0,MD-H-5,Alison Rudolph,Democratic,D,22572,14.43,4,0,0,civicAPI
-state_house,MD,5,0,MD-H-5,Dayana Bergman,Democratic,D,21831,13.96,5,0,0,civicAPI
-state_house,MD,5,0,MD-H-5,Courtney Alexa Welch,Democratic,D,20881,13.35,6,0,0,civicAPI
-state_house,MD,5,0,MD-H-5,Write-in,Nonpartisan,W,158,0.1,7,0,0,civicAPI
-state_house,MD,6,0,MD-H-6,Bob Long,Republican,R,17041,18.79,1,0,0,civicAPI
-state_house,MD,6,0,MD-H-6,Ric Metzgar,Republican,R,16217,17.88,2,0,0,civicAPI
-state_house,MD,6,0,MD-H-6,Robin L. Grammer,Republican,R,16014,17.66,3,0,0,civicAPI
-state_house,MD,6,0,MD-H-6,Megan Ann Mioduszewski,Democratic,D,14247,15.71,4,0,0,civicAPI
-state_house,MD,6,0,MD-H-6,Artus W. Huffman,Democratic,D,13566,14.96,5,0,0,civicAPI
-state_house,MD,6,0,MD-H-6,Rayneika Robinson,Democratic,D,13460,14.84,6,0,0,civicAPI
-state_house,MD,6,0,MD-H-6,Write-in,Nonpartisan,W,133,0.15,7,0,0,civicAPI
-state_house,MD,7A,0,MD-H-7A,Ryan Nawrocki,Republican,R,18685,28.77,1,1,0,civicAPI
-state_house,MD,7A,0,MD-H-7A,Kathy Szeliga,Republican,R,18284,28.16,2,1,0,civicAPI
-state_house,MD,7A,0,MD-H-7A,Satish Chapagain,Democratic,D,14078,21.68,3,0,0,civicAPI
-state_house,MD,7A,0,MD-H-7A,Ly Xinzhen Brown,Democratic,D,13820,21.28,4,0,0,civicAPI
-state_house,MD,7A,0,MD-H-7A,Write-in,Nonpartisan,W,70,0.11,5,0,0,civicAPI
-state_house,MD,7B,0,MD-H-7B,Lauren Arikan,Republican,R,12304,60.87,1,1,0,civicAPI
-state_house,MD,7B,0,MD-H-7B,Candace Hart,Democratic,D,7893,39.05,2,0,0,civicAPI
-state_house,MD,7B,0,MD-H-7B,Write-in,Nonpartisan,W,18,0.09,3,0,0,civicAPI
-state_house,MD,8,0,MD-H-8,Nick Allen,Democratic,D,25028,23.45,1,1,0,civicAPI
-state_house,MD,8,0,MD-H-8,Harry Bhandari,Democratic,D,24609,23.06,2,1,0,civicAPI
-state_house,MD,8,0,MD-H-8,Kim L. Ross,Democratic,D,24412,22.87,3,1,0,civicAPI
-state_house,MD,8,0,MD-H-8,Brian A. Campbell,Republican,R,11523,10.8,4,0,0,civicAPI
-state_house,MD,8,0,MD-H-8,Glen Geelhaar,Republican,R,10535,9.87,5,0,0,civicAPI
-state_house,MD,8,0,MD-H-8,Steven J. Riemer,Republican,R,10469,9.81,6,0,0,civicAPI
-state_house,MD,8,0,MD-H-8,Write-in,Nonpartisan,W,148,0.14,7,0,0,civicAPI
-state_house,MD,9A,0,MD-H-9A,Chao Wu,Democratic,D,21606,31.37,1,1,0,civicAPI
-state_house,MD,9A,0,MD-H-9A,Natalie Ziegler,Democratic,D,21160,30.72,2,1,0,civicAPI
-state_house,MD,9A,0,MD-H-9A,Fitzgerald Mofor,Republican,R,11972,17.38,3,0,0,civicAPI
-state_house,MD,9A,0,MD-H-9A,Spencer Rhoda,Republican,R,11560,16.78,4,0,0,civicAPI
-state_house,MD,9A,0,MD-H-9A,Saif Rehman,Unaffiliated,I,2506,3.64,5,0,0,civicAPI
-state_house,MD,9A,0,MD-H-9A,Write-in,Nonpartisan,W,70,0.1,6,0,0,civicAPI
-state_house,MD,9B,0,MD-H-9B,Courtney Watson,Democratic,D,14578,97.1,1,1,0,civicAPI
-state_house,MD,9B,0,MD-H-9B,Write-in,Nonpartisan,W,435,2.9,2,0,0,civicAPI
-state_house,MD,10,0,MD-H-10,Robin Harvey,Democratic,D,35913,34.95,1,1,0,civicAPI
-state_house,MD,10,0,MD-H-10,Jennifer White Holland,Democratic,D,33519,32.62,2,1,0,civicAPI
-state_house,MD,10,0,MD-H-10,N. Scott Phillips,Democratic,D,32238,31.37,3,1,0,civicAPI
-state_house,MD,10,0,MD-H-10,Write-in,Nonpartisan,W,1089,1.06,4,0,0,civicAPI
-state_house,MD,11A,0,MD-H-11A,Cheryl E. Pasteur,Democratic,D,12838,98.56,1,1,0,civicAPI
-state_house,MD,11A,0,MD-H-11A,Write-in,Nonpartisan,W,187,1.44,2,0,0,civicAPI
-state_house,MD,11B,0,MD-H-11B,Jon S. Cardin,Democratic,D,24250,42.62,1,1,0,civicAPI
-state_house,MD,11B,0,MD-H-11B,Dana Stein,Democratic,D,22147,38.93,2,1,0,civicAPI
-state_house,MD,11B,0,MD-H-11B,John C. Gordon,Republican,R,10322,18.14,3,0,0,civicAPI
-state_house,MD,11B,0,MD-H-11B,Write-in,Nonpartisan,W,173,0.3,4,0,0,civicAPI
-state_house,MD,12A,0,MD-H-12A,Jessica Feldmark,Democratic,D,27283,45.86,1,1,0,civicAPI
-state_house,MD,12A,0,MD-H-12A,Terri Hill,Democratic,D,24769,41.64,2,1,0,civicAPI
-state_house,MD,12A,0,MD-H-12A,Frank Glover,Republican,R,7200,12.1,3,0,0,civicAPI
-state_house,MD,12A,0,MD-H-12A,Write-in,Nonpartisan,W,235,0.4,4,0,0,civicAPI
-state_house,MD,12B,0,MD-H-12B,Gary Simmons,Democratic,D,7937,64.43,1,1,0,civicAPI
-state_house,MD,12B,0,MD-H-12B,Blair L. Brannock,Republican,R,4359,35.38,2,0,0,civicAPI
-state_house,MD,12B,0,MD-H-12B,Write-in,Nonpartisan,W,21,0.17,3,0,0,civicAPI
-state_house,MD,12B,0,MD-H-12B,Timothy McGarrahan,Write-In,W,2,0.02,4,0,0,civicAPI
-state_house,MD,13,0,MD-H-13,Amy Brooks,Democratic,D,40467,32.54,1,1,0,civicAPI
-state_house,MD,13,0,MD-H-13,Pam Lanman Guzzone,Democratic,D,36143,29.06,2,1,0,civicAPI
-state_house,MD,13,0,MD-H-13,Gabriel Maximilian Moreno,Democratic,D,35933,28.89,3,1,0,civicAPI
-state_house,MD,13,0,MD-H-13,Mark Fisher,Republican,R,11214,9.02,4,0,0,civicAPI
-state_house,MD,13,0,MD-H-13,Write-in,Nonpartisan,W,610,0.49,5,0,0,civicAPI
-state_house,MD,14,0,MD-H-14,Anne R. Kaiser,Democratic,D,38765,34.34,1,1,0,civicAPI
-state_house,MD,14,0,MD-H-14,Matt Post,Democratic,D,36251,32.11,2,1,0,civicAPI
-state_house,MD,14,0,MD-H-14,Bernice Mireku-North,Democratic,D,35675,31.6,3,1,0,civicAPI
-state_house,MD,14,0,MD-H-14,Write-in,Nonpartisan,W,2198,1.95,4,0,0,civicAPI
-state_house,MD,15,0,MD-H-15,Linda Foley,Democratic,D,37675,30.98,1,1,0,civicAPI
-state_house,MD,15,0,MD-H-15,Lily Qi,Democratic,D,35792,29.43,2,1,0,civicAPI
-state_house,MD,15,0,MD-H-15,David V. Fraser-Hidalgo,Democratic,D,35399,29.11,3,1,0,civicAPI
-state_house,MD,15,0,MD-H-15,Peter Chan,Republican,R,12039,9.9,4,0,0,civicAPI
-state_house,MD,15,0,MD-H-15,Write-in,Nonpartisan,W,712,0.59,5,0,0,civicAPI
-state_house,MD,16,0,MD-H-16,Marc Korman,Democratic,D,44662,31.04,1,1,0,civicAPI
-state_house,MD,16,0,MD-H-16,Sarah Wolek,Democratic,D,43738,30.4,2,1,0,civicAPI
-state_house,MD,16,0,MD-H-16,Teresa Saavedra Woorman,Democratic,D,41018,28.51,3,1,0,civicAPI
-state_house,MD,16,0,MD-H-16,Ann Guthrie Hingston,Republican,R,10755,7.47,4,0,0,civicAPI
-state_house,MD,16,0,MD-H-16,Bob White,Working Class Party,O,3142,2.18,5,0,0,civicAPI
-state_house,MD,16,0,MD-H-16,Write-in,Nonpartisan,W,568,0.39,6,0,0,civicAPI
-state_house,MD,17,0,MD-H-17,Julie Palakovich Carr,Democratic,D,35627,35.23,1,1,0,civicAPI
-state_house,MD,17,0,MD-H-17,Ryan Spiegel,Democratic,D,32317,31.96,2,1,0,civicAPI
-state_house,MD,17,0,MD-H-17,Joe Vogel,Democratic,D,31952,31.6,3,1,0,civicAPI
-state_house,MD,17,0,MD-H-17,Write-in,Nonpartisan,W,1225,1.21,4,0,0,civicAPI
-state_house,MD,18,0,MD-H-18,Aaron M. Kaufman,Democratic,D,37982,33.52,1,1,0,civicAPI
-state_house,MD,18,0,MD-H-18,Emily Shetty,Democratic,D,37674,33.25,2,1,0,civicAPI
-state_house,MD,18,0,MD-H-18,Jared Solomon,Democratic,D,36378,32.11,3,1,0,civicAPI
-state_house,MD,18,0,MD-H-18,Write-in,Nonpartisan,W,1275,1.13,4,0,0,civicAPI
-state_house,MD,19,0,MD-H-19,Charlotte Crutchfield,Democratic,D,34980,34.23,1,1,0,civicAPI
-state_house,MD,19,0,MD-H-19,Vaughn Stewart,Democratic,D,32996,32.29,2,1,0,civicAPI
-state_house,MD,19,0,MD-H-19,Christa Tichy,Democratic,D,32488,31.79,3,1,0,civicAPI
-state_house,MD,19,0,MD-H-19,Write-in,Nonpartisan,W,1723,1.69,4,0,0,civicAPI
-state_house,MD,20,0,MD-H-20,David Moon,Democratic,D,36446,33.33,1,1,0,civicAPI
-state_house,MD,20,0,MD-H-20,Lorig Charkoudian,Democratic,D,36291,33.19,2,1,0,civicAPI
-state_house,MD,20,0,MD-H-20,Jheanelle K. Wilkins,Democratic,D,35809,32.75,3,1,0,civicAPI
-state_house,MD,20,0,MD-H-20,Write-in,Nonpartisan,W,805,0.74,4,0,0,civicAPI
-state_house,MD,21,0,MD-H-21,Ben Barnes,Democratic,D,29223,34.76,1,1,0,civicAPI
-state_house,MD,21,0,MD-H-21,Joseline A. Peña-Melnyk,Democratic,D,27077,32.2,2,1,0,civicAPI
-state_house,MD,21,0,MD-H-21,Mary A. Lehman,Democratic,D,26922,32.02,3,1,0,civicAPI
-state_house,MD,21,0,MD-H-21,Write-in,Nonpartisan,W,857,1.02,4,0,0,civicAPI
-state_house,MD,22,0,MD-H-22,Tracy Gant,Democratic,D,26805,35.84,1,1,0,civicAPI
-state_house,MD,22,0,MD-H-22,Ashanti Martinez,Democratic,D,24300,32.49,2,1,0,civicAPI
-state_house,MD,22,0,MD-H-22,Molly McKee-Seabrook,Democratic,D,23159,30.97,3,1,0,civicAPI
-state_house,MD,22,0,MD-H-22,Write-in,Nonpartisan,W,524,0.7,4,0,0,civicAPI
-state_house,MD,23,0,MD-H-23,Marvin E. Holmes Jr.,Democratic,D,47643,31.7,1,1,0,civicAPI
-state_house,MD,23,0,MD-H-23,Kym Taylor,Democratic,D,46054,30.64,2,1,0,civicAPI
-state_house,MD,23,0,MD-H-23,Keenon James,Democratic,D,44967,29.92,3,1,0,civicAPI
-state_house,MD,23,0,MD-H-23,Kimberly Simmons Robinson,Republican,R,5323,3.54,4,0,0,civicAPI
-state_house,MD,23,0,MD-H-23,Michael Riker,Republican,R,5315,3.54,5,0,0,civicAPI
-state_house,MD,23,0,MD-H-23,Write-in,Nonpartisan,W,1009,0.67,6,0,0,civicAPI
-state_house,MD,23,0,MD-H-23,Lisa Russell,Write-In,W,0,0.0,7,0,0,civicAPI
-state_house,MD,24,0,MD-H-24,Derrick L. Coley,Democratic,D,36984,33.85,1,1,0,civicAPI
-state_house,MD,24,0,MD-H-24,LaTasha R. Ward,Democratic,D,35953,32.9,2,1,0,civicAPI
-state_house,MD,24,0,MD-H-24,Andrea Fletcher Harrison,Democratic,D,35670,32.65,3,1,0,civicAPI
-state_house,MD,24,0,MD-H-24,Write-in,Nonpartisan,W,657,0.6,4,0,0,civicAPI
-state_house,MD,25,0,MD-H-25,Denise Roberts,Democratic,D,40753,34.65,1,1,0,civicAPI
-state_house,MD,25,0,MD-H-25,Kent Roberson,Democratic,D,39048,33.2,2,1,0,civicAPI
-state_house,MD,25,0,MD-H-25,Karen Toles,Democratic,D,37185,31.62,3,1,0,civicAPI
-state_house,MD,25,0,MD-H-25,Write-in,Nonpartisan,W,621,0.53,4,0,0,civicAPI
-state_house,MD,26,0,MD-H-26,Veronica Turner,Democratic,D,38864,33.51,1,1,0,civicAPI
-state_house,MD,26,0,MD-H-26,Jamila J. Woods,Democratic,D,36943,31.85,2,1,0,civicAPI
-state_house,MD,26,0,MD-H-26,Kriselda Valderrama,Democratic,D,35078,30.24,3,1,0,civicAPI
-state_house,MD,26,0,MD-H-26,JoAnn Y. Fisher,Republican,R,2597,2.24,4,0,0,civicAPI
-state_house,MD,26,0,MD-H-26,Ike Puzon,Republican,R,2291,1.98,5,0,0,civicAPI
-state_house,MD,26,0,MD-H-26,Write-in,Nonpartisan,W,220,0.19,6,0,0,civicAPI
-state_house,MD,27A,0,MD-H-27A,Darrell C. Odom Sr.,Democratic,D,15451,85.49,1,1,0,civicAPI
-state_house,MD,27A,0,MD-H-27A,Jim Crawford,Republican,R,2582,14.29,2,0,0,civicAPI
-state_house,MD,27A,0,MD-H-27A,Write-in,Nonpartisan,W,41,0.23,3,0,0,civicAPI
-state_house,MD,27B,0,MD-H-27B,Jeffrie E. Long Jr.,Democratic,D,14263,68.88,1,1,0,civicAPI
-state_house,MD,27B,0,MD-H-27B,Dan L. Thomas,Republican,R,6408,30.95,2,0,0,civicAPI
-state_house,MD,27B,0,MD-H-27B,Write-in,Nonpartisan,W,36,0.17,3,0,0,civicAPI
-state_house,MD,27C,0,MD-H-27C,Mark N. Fisher,Republican,R,10852,54.58,1,1,0,civicAPI
-state_house,MD,27C,0,MD-H-27C,Jennifer M. Davidson,Democratic,D,9011,45.32,2,0,0,civicAPI
-state_house,MD,27C,0,MD-H-27C,Write-in,Nonpartisan,W,20,0.1,3,0,0,civicAPI
-state_house,MD,28,0,MD-H-28,Debra Davis,Democratic,D,40475,28.11,1,1,0,civicAPI
-state_house,MD,28,0,MD-H-28,Abena Affum-McAllister,Democratic,D,39436,27.39,2,1,0,civicAPI
-state_house,MD,28,0,MD-H-28,Edith J. Patterson,Democratic,D,38127,26.48,3,1,0,civicAPI
-state_house,MD,28,0,MD-H-28,James Emerson Ashburn,Republican,R,13050,9.06,4,0,0,civicAPI
-state_house,MD,28,0,MD-H-28,Winfield W. Clark Jr.,Republican,R,12338,8.57,5,0,0,civicAPI
-state_house,MD,28,0,MD-H-28,Write-in,Nonpartisan,W,578,0.4,6,0,0,civicAPI
-state_house,MD,29A,0,MD-H-29A,Matt Morgan,Republican,R,11709,64.91,1,1,0,civicAPI
-state_house,MD,29A,0,MD-H-29A,Jennifer Lynn Clancy,Democratic,D,6324,35.06,2,0,0,civicAPI
-state_house,MD,29A,0,MD-H-29A,Write-in,Nonpartisan,W,7,0.04,3,0,0,civicAPI
-state_house,MD,29B,0,MD-H-29B,Adrianne M. Mathis,Democratic,D,7973,59.65,1,1,0,civicAPI
-state_house,MD,29B,0,MD-H-29B,BJ Hall,Republican,R,5379,40.24,2,0,0,civicAPI
-state_house,MD,29B,0,MD-H-29B,Write-in,Nonpartisan,W,14,0.1,3,0,0,civicAPI
-state_house,MD,29C,0,MD-H-29C,Todd B. Morgan,Republican,R,10811,56.22,1,1,0,civicAPI
-state_house,MD,29C,0,MD-H-29C,Shaara Watts,Democratic,D,8386,43.61,2,0,0,civicAPI
-state_house,MD,29C,0,MD-H-29C,Write-in,Nonpartisan,W,34,0.18,3,0,0,civicAPI
-state_house,MD,30A,0,MD-H-30A,Dylan Behler,Democratic,D,23274,49.13,1,1,0,civicAPI
-state_house,MD,30A,0,MD-H-30A,Dana Jones,Democratic,D,22843,48.22,2,1,0,civicAPI
-state_house,MD,30A,0,MD-H-30A,Write-in,Nonpartisan,W,1252,2.64,3,0,0,civicAPI
-state_house,MD,30B,0,MD-H-30B,Seth Howard,Republican,R,9701,51.72,1,1,0,civicAPI
-state_house,MD,30B,0,MD-H-30B,Matt Johnston,Democratic,D,9043,48.22,2,0,0,civicAPI
-state_house,MD,30B,0,MD-H-30B,Write-in,Nonpartisan,W,11,0.06,3,0,0,civicAPI
-state_house,MD,31,0,MD-H-31,Brian A. Chisholm,Republican,R,27474,18.19,1,0,0,civicAPI
-state_house,MD,31,0,MD-H-31,Mike Jacobs,Republican,R,26354,17.45,2,0,0,civicAPI
-state_house,MD,31,0,MD-H-31,LaToya Marie Caldwell-Nkongolo,Republican,R,24927,16.51,3,0,0,civicAPI
-state_house,MD,31,0,MD-H-31,Heidi Buchanan Schmidt,Democratic,D,24662,16.33,4,0,0,civicAPI
-state_house,MD,31,0,MD-H-31,Joan Barone Cole,Democratic,D,24435,16.18,5,0,0,civicAPI
-state_house,MD,31,0,MD-H-31,Ryan Kelly Shaban,Democratic,D,23002,15.23,6,0,0,civicAPI
-state_house,MD,31,0,MD-H-31,Write-in,Nonpartisan,W,158,0.1,7,0,0,civicAPI
-state_house,MD,32,0,MD-H-32,J. Sandy Bartlett,Democratic,D,28629,24.9,1,1,0,civicAPI
-state_house,MD,32,0,MD-H-32,Mike Rogers,Democratic,D,27731,24.12,2,1,0,civicAPI
-state_house,MD,32,0,MD-H-32,Spencer F. Dixon,Democratic,D,27057,23.53,3,1,0,civicAPI
-state_house,MD,32,0,MD-H-32,Mary Phelps,Republican,R,11052,9.61,4,0,0,civicAPI
-state_house,MD,32,0,MD-H-32,Colin McEvers,Republican,R,10621,9.24,5,0,0,civicAPI
-state_house,MD,32,0,MD-H-32,Marcus Damon Snipes Jr.,Republican,R,9789,8.51,6,0,0,civicAPI
-state_house,MD,32,0,MD-H-32,Write-in,Nonpartisan,W,115,0.1,7,0,0,civicAPI
-state_house,MD,33A,0,MD-H-33A,Andrew C. Pruski,Democratic,D,13377,96.22,1,1,0,civicAPI
-state_house,MD,33A,0,MD-H-33A,Write-in,Nonpartisan,W,526,3.78,2,0,0,civicAPI
-state_house,MD,33B,0,MD-H-33B,Chuck Cook,Democratic,D,11623,54.87,1,1,0,civicAPI
-state_house,MD,33B,0,MD-H-33B,Stuart M. Schmidt Jr.,Republican,R,9534,45.01,2,0,0,civicAPI
-state_house,MD,33B,0,MD-H-33B,Write-in,Nonpartisan,W,24,0.11,3,0,0,civicAPI
-state_house,MD,33C,0,MD-H-33C,Heather A. Bagnall,Democratic,D,12594,61.61,1,1,0,civicAPI
-state_house,MD,33C,0,MD-H-33C,Kristin M. Norris,Republican,R,7822,38.26,2,0,0,civicAPI
-state_house,MD,33C,0,MD-H-33C,Write-in,Nonpartisan,W,26,0.13,3,0,0,civicAPI
-state_house,MD,34A,0,MD-H-34A,Andre V. Johnson Jr.,Democratic,D,19789,42.42,1,1,0,civicAPI
-state_house,MD,34A,0,MD-H-34A,Steve Johnson,Democratic,D,15457,33.13,2,1,0,civicAPI
-state_house,MD,34A,0,MD-H-34A,Elliott Joseph Herneker,Republican,R,11146,23.89,3,0,0,civicAPI
-state_house,MD,34A,0,MD-H-34A,Write-in,Nonpartisan,W,258,0.55,4,0,0,civicAPI
-state_house,MD,34B,0,MD-H-34B,Jake Taylor,Republican,R,9828,50.51,1,0,0,civicAPI
-state_house,MD,34B,0,MD-H-34B,Anthony Lyon,Democratic,D,9603,49.35,2,0,0,civicAPI
-state_house,MD,34B,0,MD-H-34B,Write-in,Nonpartisan,W,28,0.14,3,0,0,civicAPI
-state_house,MD,35A,0,MD-H-35A,Mike Griffith,Republican,R,24419,34.51,1,1,0,civicAPI
-state_house,MD,35A,0,MD-H-35A,Teresa Reilly,Republican,R,22198,31.38,2,1,0,civicAPI
-state_house,MD,35A,0,MD-H-35A,Gregory V. Anderson,Democratic,D,12487,17.65,3,0,0,civicAPI
-state_house,MD,35A,0,MD-H-35A,Michael A. Eckels Jr.,Democratic,D,11579,16.37,4,0,0,civicAPI
-state_house,MD,35A,0,MD-H-35A,Write-in,Nonpartisan,W,66,0.09,5,0,0,civicAPI
-state_house,MD,35B,0,MD-H-35B,Derek J. Howell,Republican,R,10558,65.81,1,1,0,civicAPI
-state_house,MD,35B,0,MD-H-35B,Blessing T. Oluwadare,Democratic,D,5465,34.06,2,0,0,civicAPI
-state_house,MD,35B,0,MD-H-35B,Write-in,Nonpartisan,W,20,0.12,3,0,0,civicAPI
-state_house,MD,36,0,MD-H-36,Steve Arentz,Republican,R,29149,20.53,1,0,0,civicAPI
-state_house,MD,36,0,MD-H-36,Jay A. Jacobs,Republican,R,28279,19.92,2,0,0,civicAPI
-state_house,MD,36,0,MD-H-36,Jeff Ghrist,Republican,R,25936,18.27,3,0,0,civicAPI
-state_house,MD,36,0,MD-H-36,Crystal Woodward,Democratic,D,20294,14.29,4,0,0,civicAPI
-state_house,MD,36,0,MD-H-36,Michelle Ravert,Democratic,D,20143,14.19,5,0,0,civicAPI
-state_house,MD,36,0,MD-H-36,Nevin Crouse,Democratic,D,18085,12.74,6,0,0,civicAPI
-state_house,MD,36,0,MD-H-36,Write-in,Nonpartisan,W,84,0.06,7,0,0,civicAPI
-state_house,MD,37A,0,MD-H-37A,Sheree Sample-Hughes,Democratic,D,9395,96.42,1,1,0,civicAPI
-state_house,MD,37A,0,MD-H-37A,Write-in,Nonpartisan,W,349,3.58,2,0,0,civicAPI
-state_house,MD,37B,0,MD-H-37B,Tom Hutchinson,Republican,R,22634,30.14,1,1,0,civicAPI
-state_house,MD,37B,0,MD-H-37B,Chris Adams,Republican,R,21683,28.87,2,1,0,civicAPI
-state_house,MD,37B,0,MD-H-37B,Michele W. Johnson,Democratic,D,15877,21.14,3,0,0,civicAPI
-state_house,MD,37B,0,MD-H-37B,Edmund J. Barrett,Democratic,D,14874,19.8,4,0,0,civicAPI
-state_house,MD,37B,0,MD-H-37B,Write-in,Nonpartisan,W,35,0.05,5,0,0,civicAPI
-state_house,MD,38A,0,MD-H-38A,C. L. Marshall III,Republican,R,9730,57.61,1,1,0,civicAPI
-state_house,MD,38A,0,MD-H-38A,Shelley Johnson,Democratic,D,7148,42.33,2,0,0,civicAPI
-state_house,MD,38A,0,MD-H-38A,Write-in,Nonpartisan,W,10,0.06,3,0,0,civicAPI
-state_house,MD,38B,0,MD-H-38B,Josh Hastings,Democratic,D,8189,60.61,1,1,0,civicAPI
-state_house,MD,38B,0,MD-H-38B,Barry S. Beauchamp,Republican,R,5309,39.29,2,0,0,civicAPI
-state_house,MD,38B,0,MD-H-38B,Write-in,Nonpartisan,W,14,0.1,3,0,0,civicAPI
-state_house,MD,38C,0,MD-H-38C,Wayne A. Hartman,Republican,R,16137,97.02,1,1,0,civicAPI
-state_house,MD,38C,0,MD-H-38C,Write-in,Nonpartisan,W,495,2.98,2,0,0,civicAPI
-state_house,MD,39,0,MD-H-39,Gabriel Acevero,Democratic,D,30147,33.95,1,1,0,civicAPI
-state_house,MD,39,0,MD-H-39,Lesley J. Lopez,Democratic,D,28765,32.39,2,1,0,civicAPI
-state_house,MD,39,0,MD-H-39,Greg Wims,Democratic,D,28238,31.8,3,1,0,civicAPI
-state_house,MD,39,0,MD-H-39,Write-in,Nonpartisan,W,1647,1.85,4,0,0,civicAPI
-state_house,MD,40,0,MD-H-40,Tiffany Welch,Democratic,D,24790,33.68,1,1,0,civicAPI
-state_house,MD,40,0,MD-H-40,Marlon D. Amprey,Democratic,D,24731,33.6,2,1,0,civicAPI
-state_house,MD,40,0,MD-H-40,Melissa Wells,Democratic,D,23641,32.12,3,1,0,civicAPI
-state_house,MD,40,0,MD-H-40,Write-in,Nonpartisan,W,435,0.59,4,0,0,civicAPI
-state_house,MD,41,0,MD-H-41,"S. I. ""Sandy"" Rosenberg",Democratic,D,31067,34.92,1,1,0,civicAPI
-state_house,MD,41,0,MD-H-41,Sean A. Stinnett,Democratic,D,28668,32.22,2,1,0,civicAPI
-state_house,MD,41,0,MD-H-41,Ryan Turner,Democratic,D,28652,32.2,3,1,0,civicAPI
-state_house,MD,41,0,MD-H-41,Write-in,Nonpartisan,W,585,0.66,4,0,0,civicAPI
-state_house,MD,42A,0,MD-H-42A,Charles Edward Murphy III,Republican,R,11555,55.14,1,1,0,civicAPI
-state_house,MD,42A,0,MD-H-42A,Jyoti Mohan,Democratic,D,9361,44.67,2,0,0,civicAPI
-state_house,MD,42A,0,MD-H-42A,Write-in,Nonpartisan,W,40,0.19,3,0,0,civicAPI
-state_house,MD,42B,0,MD-H-42B,Michele Guyton,Democratic,D,10203,66.21,1,1,0,civicAPI
-state_house,MD,42B,0,MD-H-42B,Jeffry K. McDonald,Republican,R,5191,33.69,2,0,0,civicAPI
-state_house,MD,42B,0,MD-H-42B,Write-in,Nonpartisan,W,15,0.1,3,0,0,civicAPI
-state_house,MD,42C,0,MD-H-42C,Steve Patten,Republican,R,12479,64.98,1,1,0,civicAPI
-state_house,MD,42C,0,MD-H-42C,Corynne Courpas,Democratic,D,6709,34.94,2,0,0,civicAPI
-state_house,MD,42C,0,MD-H-42C,Write-in,Nonpartisan,W,15,0.08,3,0,0,civicAPI
-state_house,MD,43A,0,MD-H-43A,Regina T. Boyce,Democratic,D,23873,54.27,1,1,0,civicAPI
-state_house,MD,43A,0,MD-H-43A,Elizabeth Embry,Democratic,D,19888,45.21,2,1,0,civicAPI
-state_house,MD,43A,0,MD-H-43A,Write-in,Nonpartisan,W,229,0.52,3,0,0,civicAPI
-state_house,MD,43B,0,MD-H-43B,Cathi Forbes,Democratic,D,11677,98.45,1,1,0,civicAPI
-state_house,MD,43B,0,MD-H-43B,Write-in,Nonpartisan,W,184,1.55,2,0,0,civicAPI
-state_house,MD,44A,0,MD-H-44A,Eric Ebersole,Democratic,D,8505,69.36,1,1,0,civicAPI
-state_house,MD,44A,0,MD-H-44A,Chuck Linton,Republican,R,3737,30.48,2,0,0,civicAPI
-state_house,MD,44A,0,MD-H-44A,Write-in,Nonpartisan,W,20,0.16,3,0,0,civicAPI
-state_house,MD,44B,0,MD-H-44B,Aletheia McCaskill,Democratic,D,23261,45.32,1,1,0,civicAPI
-state_house,MD,44B,0,MD-H-44B,Sheila Ruth,Democratic,D,22405,43.65,2,1,0,civicAPI
-state_house,MD,44B,0,MD-H-44B,Domonic Martin,Republican,R,5482,10.68,3,0,0,civicAPI
-state_house,MD,44B,0,MD-H-44B,Write-in,Nonpartisan,W,177,0.34,4,0,0,civicAPI
-state_house,MD,45,0,MD-H-45,Jackie Addison,Democratic,D,26908,32.66,1,1,0,civicAPI
-state_house,MD,45,0,MD-H-45,Chanel A. Branch,Democratic,D,25861,31.39,2,1,0,civicAPI
-state_house,MD,45,0,MD-H-45,Caylin Young,Democratic,D,24652,29.92,3,1,0,civicAPI
-state_house,MD,45,0,MD-H-45,Renaud De'Aundre Brown,Green,G,4566,5.54,4,0,0,civicAPI
-state_house,MD,45,0,MD-H-45,Write-in,Nonpartisan,W,408,0.5,5,0,0,civicAPI
-state_house,MD,46,0,MD-H-46,Luke Clippinger,Democratic,D,27806,31.83,1,1,0,civicAPI
-state_house,MD,46,0,MD-H-46,Robbyn Lewis,Democratic,D,27248,31.19,2,1,0,civicAPI
-state_house,MD,46,0,MD-H-46,Mark Edelson,Democratic,D,26899,30.79,3,1,0,civicAPI
-state_house,MD,46,0,MD-H-46,Jeremy L. Amason,Republican,R,5147,5.89,4,0,0,civicAPI
-state_house,MD,46,0,MD-H-46,Write-in,Nonpartisan,W,255,0.29,5,0,0,civicAPI
-state_house,MD,47A,0,MD-H-47A,Diana M. Fennell,Democratic,D,15534,50.52,1,1,0,civicAPI
-state_house,MD,47A,0,MD-H-47A,Robert Julian Ivey,Democratic,D,13709,44.58,2,1,0,civicAPI
-state_house,MD,47A,0,MD-H-47A,Fred M. Price Jr.,Republican,R,1382,4.49,3,0,0,civicAPI
-state_house,MD,47A,0,MD-H-47A,Write-in,Nonpartisan,W,124,0.4,4,0,0,civicAPI
-state_house,MD,47B,0,MD-H-47B,Deni Taveras,Democratic,D,5266,98.61,1,1,0,civicAPI
-state_house,MD,47B,0,MD-H-47B,Write-in,Nonpartisan,W,74,1.39,2,0,0,civicAPI
+state_house,MD,1A,0,MD-H-1A,Dan Duggan,REP,R,11438,75.52,1,1,0,Maryland State Board of Elections
+state_house,MD,1A,0,MD-H-1A,Jason M. Jobe,DEM,D,3670,24.23,2,0,0,Maryland State Board of Elections
+state_house,MD,1A,0,MD-H-1A,Write-in,Nonpartisan,W,38,0.25,3,0,0,Maryland State Board of Elections
+state_house,MD,1B,0,MD-H-1B,Jason C. Buckel,REP,R,8789,58.6,1,1,0,Maryland State Board of Elections
+state_house,MD,1B,0,MD-H-1B,Rhiannon C. Brown,DEM,D,6198,41.32,2,0,0,Maryland State Board of Elections
+state_house,MD,1B,0,MD-H-1B,Write-in,Nonpartisan,W,12,0.08,3,0,0,Maryland State Board of Elections
+state_house,MD,1C,0,MD-H-1C,Terry Baker,REP,R,10239,69.18,1,1,0,Maryland State Board of Elections
+state_house,MD,1C,0,MD-H-1C,Seth Funk,DEM,D,4549,30.74,2,0,0,Maryland State Board of Elections
+state_house,MD,1C,0,MD-H-1C,Write-in,Nonpartisan,W,12,0.08,3,0,0,Maryland State Board of Elections
+state_house,MD,2A,0,MD-H-2A,William J. Wivell,REP,R,18014,29.44,1,1,0,Maryland State Board of Elections
+state_house,MD,2A,0,MD-H-2A,William Valentine,REP,R,17752,29.01,2,1,0,Maryland State Board of Elections
+state_house,MD,2A,0,MD-H-2A,John D. Leonard,DEM,D,12732,20.81,3,0,0,Maryland State Board of Elections
+state_house,MD,2A,0,MD-H-2A,Brandon Thompson,DEM,D,12653,20.68,4,0,0,Maryland State Board of Elections
+state_house,MD,2A,0,MD-H-2A,Write-in,Nonpartisan,W,42,0.07,5,0,0,Maryland State Board of Elections
+state_house,MD,2B,0,MD-H-2B,Matthew J. Schindler,DEM,D,6532,65.72,1,1,0,Maryland State Board of Elections
+state_house,MD,2B,0,MD-H-2B,Brenda J. Thiam,REP,R,3385,34.06,2,0,0,Maryland State Board of Elections
+state_house,MD,2B,0,MD-H-2B,Write-in,Nonpartisan,W,22,0.22,3,0,0,Maryland State Board of Elections
+state_house,MD,3,0,MD-H-3,Kris Fair,DEM,D,34988,29.87,1,1,0,Maryland State Board of Elections
+state_house,MD,3,0,MD-H-3,Ken Kerr,DEM,D,34433,29.4,2,1,0,Maryland State Board of Elections
+state_house,MD,3,0,MD-H-3,Karen Simpson,DEM,D,34036,29.06,3,1,0,Maryland State Board of Elections
+state_house,MD,3,0,MD-H-3,Angela McIntosh,REP,R,13091,11.18,4,0,0,Maryland State Board of Elections
+state_house,MD,3,0,MD-H-3,Write-in,Nonpartisan,W,579,0.49,5,0,0,Maryland State Board of Elections
+state_house,MD,4,0,MD-H-4,Jerry Donald,DEM,D,29901,17.73,1,0,0,Maryland State Board of Elections
+state_house,MD,4,0,MD-H-4,Andrew Duck,DEM,D,29106,17.26,2,0,0,Maryland State Board of Elections
+state_house,MD,4,0,MD-H-4,Jesse T. Pippy,REP,R,28015,16.62,3,0,0,Maryland State Board of Elections
+state_house,MD,4,0,MD-H-4,Alleria Stanley,DEM,D,27888,16.54,4,0,0,Maryland State Board of Elections
+state_house,MD,4,0,MD-H-4,April Fleming Miller,REP,R,27084,16.06,5,0,0,Maryland State Board of Elections
+state_house,MD,4,0,MD-H-4,Jason E. Keckler,REP,R,26530,15.73,6,0,0,Maryland State Board of Elections
+state_house,MD,4,0,MD-H-4,Write-in,Nonpartisan,W,87,0.05,7,0,0,Maryland State Board of Elections
+state_house,MD,5,0,MD-H-5,Chris Tomlinson,REP,R,30787,19.69,1,1,0,Maryland State Board of Elections
+state_house,MD,5,0,MD-H-5,April R. Rose,REP,R,30607,19.57,2,1,0,Maryland State Board of Elections
+state_house,MD,5,0,MD-H-5,Steve Whisler,REP,R,29552,18.9,3,1,0,Maryland State Board of Elections
+state_house,MD,5,0,MD-H-5,Alison Rudolph,DEM,D,22572,14.43,4,0,0,Maryland State Board of Elections
+state_house,MD,5,0,MD-H-5,Dayana Bergman,DEM,D,21831,13.96,5,0,0,Maryland State Board of Elections
+state_house,MD,5,0,MD-H-5,Courtney Alexa Welch,DEM,D,20881,13.35,6,0,0,Maryland State Board of Elections
+state_house,MD,5,0,MD-H-5,Write-in,Nonpartisan,W,158,0.1,7,0,0,Maryland State Board of Elections
+state_house,MD,6,0,MD-H-6,Bob Long,REP,R,17041,18.79,1,0,0,Maryland State Board of Elections
+state_house,MD,6,0,MD-H-6,Ric Metzgar,REP,R,16217,17.88,2,0,0,Maryland State Board of Elections
+state_house,MD,6,0,MD-H-6,Robin L. Grammer,REP,R,16014,17.66,3,0,0,Maryland State Board of Elections
+state_house,MD,6,0,MD-H-6,Megan Ann Mioduszewski,DEM,D,14247,15.71,4,0,0,Maryland State Board of Elections
+state_house,MD,6,0,MD-H-6,Artus W. Huffman,DEM,D,13566,14.96,5,0,0,Maryland State Board of Elections
+state_house,MD,6,0,MD-H-6,Rayneika Robinson,DEM,D,13460,14.84,6,0,0,Maryland State Board of Elections
+state_house,MD,6,0,MD-H-6,Write-in,Nonpartisan,W,133,0.15,7,0,0,Maryland State Board of Elections
+state_house,MD,7A,0,MD-H-7A,Ryan Nawrocki,REP,R,18685,28.77,1,1,0,Maryland State Board of Elections
+state_house,MD,7A,0,MD-H-7A,Kathy Szeliga,REP,R,18284,28.16,2,1,0,Maryland State Board of Elections
+state_house,MD,7A,0,MD-H-7A,Satish Chapagain,DEM,D,14078,21.68,3,0,0,Maryland State Board of Elections
+state_house,MD,7A,0,MD-H-7A,Ly Xinzhen Brown,DEM,D,13820,21.28,4,0,0,Maryland State Board of Elections
+state_house,MD,7A,0,MD-H-7A,Write-in,Nonpartisan,W,70,0.11,5,0,0,Maryland State Board of Elections
+state_house,MD,7B,0,MD-H-7B,Lauren Arikan,REP,R,12304,60.87,1,1,0,Maryland State Board of Elections
+state_house,MD,7B,0,MD-H-7B,Candace Hart,DEM,D,7893,39.05,2,0,0,Maryland State Board of Elections
+state_house,MD,7B,0,MD-H-7B,Write-in,Nonpartisan,W,18,0.09,3,0,0,Maryland State Board of Elections
+state_house,MD,8,0,MD-H-8,Nick Allen,DEM,D,25028,23.45,1,1,0,Maryland State Board of Elections
+state_house,MD,8,0,MD-H-8,Harry Bhandari,DEM,D,24609,23.06,2,1,0,Maryland State Board of Elections
+state_house,MD,8,0,MD-H-8,Kim L. Ross,DEM,D,24412,22.87,3,1,0,Maryland State Board of Elections
+state_house,MD,8,0,MD-H-8,Brian A. Campbell,REP,R,11523,10.8,4,0,0,Maryland State Board of Elections
+state_house,MD,8,0,MD-H-8,Glen Geelhaar,REP,R,10535,9.87,5,0,0,Maryland State Board of Elections
+state_house,MD,8,0,MD-H-8,Steven J. Riemer,REP,R,10469,9.81,6,0,0,Maryland State Board of Elections
+state_house,MD,8,0,MD-H-8,Write-in,Nonpartisan,W,148,0.14,7,0,0,Maryland State Board of Elections
+state_house,MD,9A,0,MD-H-9A,Chao Wu,DEM,D,21606,31.37,1,1,0,Maryland State Board of Elections
+state_house,MD,9A,0,MD-H-9A,Natalie Ziegler,DEM,D,21160,30.72,2,1,0,Maryland State Board of Elections
+state_house,MD,9A,0,MD-H-9A,Fitzgerald Mofor,REP,R,11972,17.38,3,0,0,Maryland State Board of Elections
+state_house,MD,9A,0,MD-H-9A,Spencer Rhoda,REP,R,11560,16.78,4,0,0,Maryland State Board of Elections
+state_house,MD,9A,0,MD-H-9A,Saif Rehman,UNA,I,2506,3.64,5,0,0,Maryland State Board of Elections
+state_house,MD,9A,0,MD-H-9A,Write-in,Nonpartisan,W,70,0.1,6,0,0,Maryland State Board of Elections
+state_house,MD,9B,0,MD-H-9B,Courtney Watson,DEM,D,14578,97.1,1,1,0,Maryland State Board of Elections
+state_house,MD,9B,0,MD-H-9B,Write-in,Nonpartisan,W,435,2.9,2,0,0,Maryland State Board of Elections
+state_house,MD,10,0,MD-H-10,Robin Harvey,DEM,D,35913,34.95,1,1,0,Maryland State Board of Elections
+state_house,MD,10,0,MD-H-10,Jennifer White Holland,DEM,D,33519,32.62,2,1,0,Maryland State Board of Elections
+state_house,MD,10,0,MD-H-10,N. Scott Phillips,DEM,D,32238,31.37,3,1,0,Maryland State Board of Elections
+state_house,MD,10,0,MD-H-10,Write-in,Nonpartisan,W,1089,1.06,4,0,0,Maryland State Board of Elections
+state_house,MD,11A,0,MD-H-11A,Cheryl E. Pasteur,DEM,D,12838,98.56,1,1,0,Maryland State Board of Elections
+state_house,MD,11A,0,MD-H-11A,Write-in,Nonpartisan,W,187,1.44,2,0,0,Maryland State Board of Elections
+state_house,MD,11B,0,MD-H-11B,Jon S. Cardin,DEM,D,24250,42.62,1,1,0,Maryland State Board of Elections
+state_house,MD,11B,0,MD-H-11B,Dana Stein,DEM,D,22147,38.93,2,1,0,Maryland State Board of Elections
+state_house,MD,11B,0,MD-H-11B,John C. Gordon,REP,R,10322,18.14,3,0,0,Maryland State Board of Elections
+state_house,MD,11B,0,MD-H-11B,Write-in,Nonpartisan,W,173,0.3,4,0,0,Maryland State Board of Elections
+state_house,MD,12A,0,MD-H-12A,Jessica Feldmark,DEM,D,27283,45.86,1,1,0,Maryland State Board of Elections
+state_house,MD,12A,0,MD-H-12A,Terri Hill,DEM,D,24769,41.64,2,1,0,Maryland State Board of Elections
+state_house,MD,12A,0,MD-H-12A,Frank Glover,REP,R,7200,12.1,3,0,0,Maryland State Board of Elections
+state_house,MD,12A,0,MD-H-12A,Write-in,Nonpartisan,W,235,0.4,4,0,0,Maryland State Board of Elections
+state_house,MD,12B,0,MD-H-12B,Gary Simmons,DEM,D,7937,64.43,1,1,0,Maryland State Board of Elections
+state_house,MD,12B,0,MD-H-12B,Blair L. Brannock,REP,R,4359,35.38,2,0,0,Maryland State Board of Elections
+state_house,MD,12B,0,MD-H-12B,Write-in,Nonpartisan,W,23,0.19,3,0,0,Maryland State Board of Elections
+state_house,MD,13,0,MD-H-13,Amy Brooks,DEM,D,40467,32.54,1,1,0,Maryland State Board of Elections
+state_house,MD,13,0,MD-H-13,Pam Lanman Guzzone,DEM,D,36143,29.06,2,1,0,Maryland State Board of Elections
+state_house,MD,13,0,MD-H-13,Gabriel Maximilian Moreno,DEM,D,35933,28.89,3,1,0,Maryland State Board of Elections
+state_house,MD,13,0,MD-H-13,Mark Fisher,REP,R,11214,9.02,4,0,0,Maryland State Board of Elections
+state_house,MD,13,0,MD-H-13,Write-in,Nonpartisan,W,610,0.49,5,0,0,Maryland State Board of Elections
+state_house,MD,14,0,MD-H-14,Anne R. Kaiser,DEM,D,38765,34.34,1,1,0,Maryland State Board of Elections
+state_house,MD,14,0,MD-H-14,Matt Post,DEM,D,36251,32.11,2,1,0,Maryland State Board of Elections
+state_house,MD,14,0,MD-H-14,Bernice Mireku-North,DEM,D,35675,31.6,3,1,0,Maryland State Board of Elections
+state_house,MD,14,0,MD-H-14,Write-in,Nonpartisan,W,2198,1.95,4,0,0,Maryland State Board of Elections
+state_house,MD,15,0,MD-H-15,Linda Foley,DEM,D,37675,30.98,1,1,0,Maryland State Board of Elections
+state_house,MD,15,0,MD-H-15,Lily Qi,DEM,D,35792,29.43,2,1,0,Maryland State Board of Elections
+state_house,MD,15,0,MD-H-15,David V. Fraser-Hidalgo,DEM,D,35399,29.11,3,1,0,Maryland State Board of Elections
+state_house,MD,15,0,MD-H-15,Peter Chan,REP,R,12039,9.9,4,0,0,Maryland State Board of Elections
+state_house,MD,15,0,MD-H-15,Write-in,Nonpartisan,W,712,0.59,5,0,0,Maryland State Board of Elections
+state_house,MD,16,0,MD-H-16,Marc Korman,DEM,D,44662,31.04,1,1,0,Maryland State Board of Elections
+state_house,MD,16,0,MD-H-16,Sarah Wolek,DEM,D,43738,30.4,2,1,0,Maryland State Board of Elections
+state_house,MD,16,0,MD-H-16,Teresa Saavedra Woorman,DEM,D,41018,28.51,3,1,0,Maryland State Board of Elections
+state_house,MD,16,0,MD-H-16,Ann Guthrie Hingston,REP,R,10755,7.47,4,0,0,Maryland State Board of Elections
+state_house,MD,16,0,MD-H-16,Bob White,WCP,O,3142,2.18,5,0,0,Maryland State Board of Elections
+state_house,MD,16,0,MD-H-16,Write-in,Nonpartisan,W,568,0.39,6,0,0,Maryland State Board of Elections
+state_house,MD,17,0,MD-H-17,Julie Palakovich Carr,DEM,D,35627,35.23,1,1,0,Maryland State Board of Elections
+state_house,MD,17,0,MD-H-17,Ryan Spiegel,DEM,D,32317,31.96,2,1,0,Maryland State Board of Elections
+state_house,MD,17,0,MD-H-17,Joe Vogel,DEM,D,31952,31.6,3,1,0,Maryland State Board of Elections
+state_house,MD,17,0,MD-H-17,Write-in,Nonpartisan,W,1225,1.21,4,0,0,Maryland State Board of Elections
+state_house,MD,18,0,MD-H-18,Aaron M. Kaufman,DEM,D,37982,33.52,1,1,0,Maryland State Board of Elections
+state_house,MD,18,0,MD-H-18,Emily Shetty,DEM,D,37674,33.25,2,1,0,Maryland State Board of Elections
+state_house,MD,18,0,MD-H-18,Jared Solomon,DEM,D,36378,32.11,3,1,0,Maryland State Board of Elections
+state_house,MD,18,0,MD-H-18,Write-in,Nonpartisan,W,1275,1.13,4,0,0,Maryland State Board of Elections
+state_house,MD,19,0,MD-H-19,Charlotte Crutchfield,DEM,D,34980,34.23,1,1,0,Maryland State Board of Elections
+state_house,MD,19,0,MD-H-19,Vaughn Stewart,DEM,D,32996,32.29,2,1,0,Maryland State Board of Elections
+state_house,MD,19,0,MD-H-19,Christa Tichy,DEM,D,32488,31.79,3,1,0,Maryland State Board of Elections
+state_house,MD,19,0,MD-H-19,Write-in,Nonpartisan,W,1723,1.69,4,0,0,Maryland State Board of Elections
+state_house,MD,20,0,MD-H-20,David Moon,DEM,D,36446,33.33,1,1,0,Maryland State Board of Elections
+state_house,MD,20,0,MD-H-20,Lorig Charkoudian,DEM,D,36291,33.19,2,1,0,Maryland State Board of Elections
+state_house,MD,20,0,MD-H-20,Jheanelle K. Wilkins,DEM,D,35809,32.75,3,1,0,Maryland State Board of Elections
+state_house,MD,20,0,MD-H-20,Write-in,Nonpartisan,W,805,0.74,4,0,0,Maryland State Board of Elections
+state_house,MD,21,0,MD-H-21,Ben Barnes,DEM,D,29879,34.83,1,1,0,Maryland State Board of Elections
+state_house,MD,21,0,MD-H-21,Joseline A. Peña-Melnyk,DEM,D,27608,32.18,2,1,0,Maryland State Board of Elections
+state_house,MD,21,0,MD-H-21,Mary A. Lehman,DEM,D,27435,31.98,3,1,0,Maryland State Board of Elections
+state_house,MD,21,0,MD-H-21,Write-in,Nonpartisan,W,865,1.01,4,0,0,Maryland State Board of Elections
+state_house,MD,22,0,MD-H-22,Tracy Gant,DEM,D,27451,35.92,1,1,0,Maryland State Board of Elections
+state_house,MD,22,0,MD-H-22,Ashanti Martinez,DEM,D,24815,32.47,2,1,0,Maryland State Board of Elections
+state_house,MD,22,0,MD-H-22,Molly McKee-Seabrook,DEM,D,23620,30.9,3,1,0,Maryland State Board of Elections
+state_house,MD,22,0,MD-H-22,Write-in,Nonpartisan,W,546,0.71,4,0,0,Maryland State Board of Elections
+state_house,MD,23,0,MD-H-23,Marvin E. Holmes Jr.,DEM,D,47857,31.7,1,1,0,Maryland State Board of Elections
+state_house,MD,23,0,MD-H-23,Kym Taylor,DEM,D,46247,30.64,2,1,0,Maryland State Board of Elections
+state_house,MD,23,0,MD-H-23,Keenon James,DEM,D,45167,29.92,3,1,0,Maryland State Board of Elections
+state_house,MD,23,0,MD-H-23,Kimberly Simmons Robinson,REP,R,5336,3.54,4,0,0,Maryland State Board of Elections
+state_house,MD,23,0,MD-H-23,Michael Riker,REP,R,5329,3.53,5,0,0,Maryland State Board of Elections
+state_house,MD,23,0,MD-H-23,Write-in,Nonpartisan,W,1009,0.67,6,0,0,Maryland State Board of Elections
+state_house,MD,24,0,MD-H-24,Derrick L. Coley,DEM,D,37243,33.86,1,1,0,Maryland State Board of Elections
+state_house,MD,24,0,MD-H-24,LaTasha R. Ward,DEM,D,36190,32.9,2,1,0,Maryland State Board of Elections
+state_house,MD,24,0,MD-H-24,Andrea Fletcher Harrison,DEM,D,35909,32.64,3,1,0,Maryland State Board of Elections
+state_house,MD,24,0,MD-H-24,Write-in,Nonpartisan,W,661,0.6,4,0,0,Maryland State Board of Elections
+state_house,MD,25,0,MD-H-25,Denise Roberts,DEM,D,41117,34.66,1,1,0,Maryland State Board of Elections
+state_house,MD,25,0,MD-H-25,Kent Roberson,DEM,D,39406,33.22,2,1,0,Maryland State Board of Elections
+state_house,MD,25,0,MD-H-25,Karen Toles,DEM,D,37467,31.59,3,1,0,Maryland State Board of Elections
+state_house,MD,25,0,MD-H-25,Write-in,Nonpartisan,W,629,0.53,4,0,0,Maryland State Board of Elections
+state_house,MD,26,0,MD-H-26,Veronica Turner,DEM,D,39141,33.51,1,1,0,Maryland State Board of Elections
+state_house,MD,26,0,MD-H-26,Jamila J. Woods,DEM,D,37202,31.85,2,1,0,Maryland State Board of Elections
+state_house,MD,26,0,MD-H-26,Kriselda Valderrama,DEM,D,35305,30.23,3,1,0,Maryland State Board of Elections
+state_house,MD,26,0,MD-H-26,JoAnn Y. Fisher,REP,R,2617,2.24,4,0,0,Maryland State Board of Elections
+state_house,MD,26,0,MD-H-26,Ike Puzon,REP,R,2314,1.98,5,0,0,Maryland State Board of Elections
+state_house,MD,26,0,MD-H-26,Write-in,Nonpartisan,W,220,0.19,6,0,0,Maryland State Board of Elections
+state_house,MD,27A,0,MD-H-27A,Darrell C. Odom Sr.,DEM,D,15480,85.5,1,1,0,Maryland State Board of Elections
+state_house,MD,27A,0,MD-H-27A,Jim Crawford,REP,R,2584,14.27,2,0,0,Maryland State Board of Elections
+state_house,MD,27A,0,MD-H-27A,Write-in,Nonpartisan,W,42,0.23,3,0,0,Maryland State Board of Elections
+state_house,MD,27B,0,MD-H-27B,Jeffrie E. Long Jr.,DEM,D,14302,68.93,1,1,0,Maryland State Board of Elections
+state_house,MD,27B,0,MD-H-27B,Dan L. Thomas,REP,R,6411,30.9,2,0,0,Maryland State Board of Elections
+state_house,MD,27B,0,MD-H-27B,Write-in,Nonpartisan,W,36,0.17,3,0,0,Maryland State Board of Elections
+state_house,MD,27C,0,MD-H-27C,Mark N. Fisher,REP,R,10852,54.58,1,1,0,Maryland State Board of Elections
+state_house,MD,27C,0,MD-H-27C,Jennifer M. Davidson,DEM,D,9011,45.32,2,0,0,Maryland State Board of Elections
+state_house,MD,27C,0,MD-H-27C,Write-in,Nonpartisan,W,20,0.1,3,0,0,Maryland State Board of Elections
+state_house,MD,28,0,MD-H-28,Debra Davis,DEM,D,40475,28.11,1,1,0,Maryland State Board of Elections
+state_house,MD,28,0,MD-H-28,Abena Affum-McAllister,DEM,D,39436,27.39,2,1,0,Maryland State Board of Elections
+state_house,MD,28,0,MD-H-28,Edith J. Patterson,DEM,D,38127,26.48,3,1,0,Maryland State Board of Elections
+state_house,MD,28,0,MD-H-28,James Emerson Ashburn,REP,R,13050,9.06,4,0,0,Maryland State Board of Elections
+state_house,MD,28,0,MD-H-28,Winfield W. Clark Jr.,REP,R,12338,8.57,5,0,0,Maryland State Board of Elections
+state_house,MD,28,0,MD-H-28,Write-in,Nonpartisan,W,578,0.4,6,0,0,Maryland State Board of Elections
+state_house,MD,29A,0,MD-H-29A,Matt Morgan,REP,R,11709,64.91,1,1,0,Maryland State Board of Elections
+state_house,MD,29A,0,MD-H-29A,Jennifer Lynn Clancy,DEM,D,6324,35.06,2,0,0,Maryland State Board of Elections
+state_house,MD,29A,0,MD-H-29A,Write-in,Nonpartisan,W,7,0.04,3,0,0,Maryland State Board of Elections
+state_house,MD,29B,0,MD-H-29B,Adrianne M. Mathis,DEM,D,7973,59.65,1,1,0,Maryland State Board of Elections
+state_house,MD,29B,0,MD-H-29B,BJ Hall,REP,R,5379,40.24,2,0,0,Maryland State Board of Elections
+state_house,MD,29B,0,MD-H-29B,Write-in,Nonpartisan,W,14,0.1,3,0,0,Maryland State Board of Elections
+state_house,MD,29C,0,MD-H-29C,Todd B. Morgan,REP,R,10811,56.22,1,1,0,Maryland State Board of Elections
+state_house,MD,29C,0,MD-H-29C,Shaara Watts,DEM,D,8386,43.61,2,0,0,Maryland State Board of Elections
+state_house,MD,29C,0,MD-H-29C,Write-in,Nonpartisan,W,34,0.18,3,0,0,Maryland State Board of Elections
+state_house,MD,30A,0,MD-H-30A,Dylan Behler,DEM,D,23274,49.13,1,1,0,Maryland State Board of Elections
+state_house,MD,30A,0,MD-H-30A,Dana Jones,DEM,D,22843,48.22,2,1,0,Maryland State Board of Elections
+state_house,MD,30A,0,MD-H-30A,Write-in,Nonpartisan,W,1252,2.64,3,0,0,Maryland State Board of Elections
+state_house,MD,30B,0,MD-H-30B,Seth Howard,REP,R,9701,51.72,1,1,0,Maryland State Board of Elections
+state_house,MD,30B,0,MD-H-30B,Matt Johnston,DEM,D,9043,48.22,2,0,0,Maryland State Board of Elections
+state_house,MD,30B,0,MD-H-30B,Write-in,Nonpartisan,W,11,0.06,3,0,0,Maryland State Board of Elections
+state_house,MD,31,0,MD-H-31,Brian A. Chisholm,REP,R,27474,18.19,1,0,0,Maryland State Board of Elections
+state_house,MD,31,0,MD-H-31,Mike Jacobs,REP,R,26354,17.45,2,0,0,Maryland State Board of Elections
+state_house,MD,31,0,MD-H-31,LaToya Marie Caldwell-Nkongolo,REP,R,24927,16.51,3,0,0,Maryland State Board of Elections
+state_house,MD,31,0,MD-H-31,Heidi Buchanan Schmidt,DEM,D,24662,16.33,4,0,0,Maryland State Board of Elections
+state_house,MD,31,0,MD-H-31,Joan Barone Cole,DEM,D,24435,16.18,5,0,0,Maryland State Board of Elections
+state_house,MD,31,0,MD-H-31,Ryan Kelly Shaban,DEM,D,23002,15.23,6,0,0,Maryland State Board of Elections
+state_house,MD,31,0,MD-H-31,Write-in,Nonpartisan,W,158,0.1,7,0,0,Maryland State Board of Elections
+state_house,MD,32,0,MD-H-32,J. Sandy Bartlett,DEM,D,28629,24.9,1,1,0,Maryland State Board of Elections
+state_house,MD,32,0,MD-H-32,Mike Rogers,DEM,D,27731,24.12,2,1,0,Maryland State Board of Elections
+state_house,MD,32,0,MD-H-32,Spencer F. Dixon,DEM,D,27057,23.53,3,1,0,Maryland State Board of Elections
+state_house,MD,32,0,MD-H-32,Mary Phelps,REP,R,11052,9.61,4,0,0,Maryland State Board of Elections
+state_house,MD,32,0,MD-H-32,Colin McEvers,REP,R,10621,9.24,5,0,0,Maryland State Board of Elections
+state_house,MD,32,0,MD-H-32,Marcus Damon Snipes Jr.,REP,R,9789,8.51,6,0,0,Maryland State Board of Elections
+state_house,MD,32,0,MD-H-32,Write-in,Nonpartisan,W,115,0.1,7,0,0,Maryland State Board of Elections
+state_house,MD,33A,0,MD-H-33A,Andrew C. Pruski,DEM,D,13377,96.22,1,1,0,Maryland State Board of Elections
+state_house,MD,33A,0,MD-H-33A,Write-in,Nonpartisan,W,526,3.78,2,0,0,Maryland State Board of Elections
+state_house,MD,33B,0,MD-H-33B,Chuck Cook,DEM,D,11623,54.87,1,1,0,Maryland State Board of Elections
+state_house,MD,33B,0,MD-H-33B,Stuart M. Schmidt Jr.,REP,R,9534,45.01,2,0,0,Maryland State Board of Elections
+state_house,MD,33B,0,MD-H-33B,Write-in,Nonpartisan,W,24,0.11,3,0,0,Maryland State Board of Elections
+state_house,MD,33C,0,MD-H-33C,Heather A. Bagnall,DEM,D,12594,61.61,1,1,0,Maryland State Board of Elections
+state_house,MD,33C,0,MD-H-33C,Kristin M. Norris,REP,R,7822,38.26,2,0,0,Maryland State Board of Elections
+state_house,MD,33C,0,MD-H-33C,Write-in,Nonpartisan,W,26,0.13,3,0,0,Maryland State Board of Elections
+state_house,MD,34A,0,MD-H-34A,"Andre V. Johnson, Jr.",DEM,D,19789,42.42,1,,,Maryland State Board of Elections
+state_house,MD,34A,0,MD-H-34A,Steve Johnson,DEM,D,15457,33.13,2,1,0,Maryland State Board of Elections
+state_house,MD,34A,0,MD-H-34A,Elliott Joseph Herneker,REP,R,11146,23.89,3,0,0,Maryland State Board of Elections
+state_house,MD,34A,0,MD-H-34A,Write-in,Nonpartisan,W,258,0.55,4,0,0,Maryland State Board of Elections
+state_house,MD,34B,0,MD-H-34B,Jake Taylor,REP,R,9828,50.51,1,0,0,Maryland State Board of Elections
+state_house,MD,34B,0,MD-H-34B,Anthony Lyon,DEM,D,9603,49.35,2,0,0,Maryland State Board of Elections
+state_house,MD,34B,0,MD-H-34B,Write-in,Nonpartisan,W,28,0.14,3,0,0,Maryland State Board of Elections
+state_house,MD,35A,0,MD-H-35A,Mike Griffith,REP,R,24419,34.51,1,1,0,Maryland State Board of Elections
+state_house,MD,35A,0,MD-H-35A,Teresa Reilly,REP,R,22198,31.38,2,1,0,Maryland State Board of Elections
+state_house,MD,35A,0,MD-H-35A,Gregory V. Anderson,DEM,D,12487,17.65,3,0,0,Maryland State Board of Elections
+state_house,MD,35A,0,MD-H-35A,Michael A. Eckels Jr.,DEM,D,11579,16.37,4,0,0,Maryland State Board of Elections
+state_house,MD,35A,0,MD-H-35A,Write-in,Nonpartisan,W,66,0.09,5,0,0,Maryland State Board of Elections
+state_house,MD,35B,0,MD-H-35B,Derek J. Howell,REP,R,10558,65.81,1,1,0,Maryland State Board of Elections
+state_house,MD,35B,0,MD-H-35B,Blessing T. Oluwadare,DEM,D,5465,34.06,2,0,0,Maryland State Board of Elections
+state_house,MD,35B,0,MD-H-35B,Write-in,Nonpartisan,W,20,0.12,3,0,0,Maryland State Board of Elections
+state_house,MD,36,0,MD-H-36,Steve Arentz,REP,R,29149,20.53,1,0,0,Maryland State Board of Elections
+state_house,MD,36,0,MD-H-36,Jay A. Jacobs,REP,R,28279,19.92,2,0,0,Maryland State Board of Elections
+state_house,MD,36,0,MD-H-36,Jeff Ghrist,REP,R,25936,18.27,3,0,0,Maryland State Board of Elections
+state_house,MD,36,0,MD-H-36,Crystal Woodward,DEM,D,20294,14.29,4,0,0,Maryland State Board of Elections
+state_house,MD,36,0,MD-H-36,Michelle Ravert,DEM,D,20143,14.19,5,0,0,Maryland State Board of Elections
+state_house,MD,36,0,MD-H-36,Nevin Crouse,DEM,D,18085,12.74,6,0,0,Maryland State Board of Elections
+state_house,MD,36,0,MD-H-36,Write-in,Nonpartisan,W,84,0.06,7,0,0,Maryland State Board of Elections
+state_house,MD,37A,0,MD-H-37A,Sheree Sample-Hughes,DEM,D,9395,96.42,1,1,0,Maryland State Board of Elections
+state_house,MD,37A,0,MD-H-37A,Write-in,Nonpartisan,W,349,3.58,2,0,0,Maryland State Board of Elections
+state_house,MD,37B,0,MD-H-37B,Tom Hutchinson,REP,R,22634,30.14,1,1,0,Maryland State Board of Elections
+state_house,MD,37B,0,MD-H-37B,Chris Adams,REP,R,21683,28.87,2,1,0,Maryland State Board of Elections
+state_house,MD,37B,0,MD-H-37B,Michele W. Johnson,DEM,D,15877,21.14,3,0,0,Maryland State Board of Elections
+state_house,MD,37B,0,MD-H-37B,Edmund J. Barrett,DEM,D,14874,19.8,4,0,0,Maryland State Board of Elections
+state_house,MD,37B,0,MD-H-37B,Write-in,Nonpartisan,W,35,0.05,5,0,0,Maryland State Board of Elections
+state_house,MD,38A,0,MD-H-38A,C. L. Marshall III,REP,R,9730,57.61,1,1,0,Maryland State Board of Elections
+state_house,MD,38A,0,MD-H-38A,Shelley Johnson,DEM,D,7148,42.33,2,0,0,Maryland State Board of Elections
+state_house,MD,38A,0,MD-H-38A,Write-in,Nonpartisan,W,10,0.06,3,0,0,Maryland State Board of Elections
+state_house,MD,38B,0,MD-H-38B,Josh Hastings,DEM,D,8189,60.61,1,1,0,Maryland State Board of Elections
+state_house,MD,38B,0,MD-H-38B,Barry S. Beauchamp,REP,R,5309,39.29,2,0,0,Maryland State Board of Elections
+state_house,MD,38B,0,MD-H-38B,Write-in,Nonpartisan,W,14,0.1,3,0,0,Maryland State Board of Elections
+state_house,MD,38C,0,MD-H-38C,Wayne A. Hartman,REP,R,16137,97.02,1,1,0,Maryland State Board of Elections
+state_house,MD,38C,0,MD-H-38C,Write-in,Nonpartisan,W,495,2.98,2,0,0,Maryland State Board of Elections
+state_house,MD,39,0,MD-H-39,Gabriel Acevero,DEM,D,30147,33.95,1,1,0,Maryland State Board of Elections
+state_house,MD,39,0,MD-H-39,Lesley J. Lopez,DEM,D,28765,32.39,2,1,0,Maryland State Board of Elections
+state_house,MD,39,0,MD-H-39,Greg Wims,DEM,D,28238,31.8,3,1,0,Maryland State Board of Elections
+state_house,MD,39,0,MD-H-39,Write-in,Nonpartisan,W,1647,1.85,4,0,0,Maryland State Board of Elections
+state_house,MD,40,0,MD-H-40,Tiffany Welch,DEM,D,24790,33.68,1,1,0,Maryland State Board of Elections
+state_house,MD,40,0,MD-H-40,Marlon D. Amprey,DEM,D,24731,33.6,2,1,0,Maryland State Board of Elections
+state_house,MD,40,0,MD-H-40,Melissa Wells,DEM,D,23641,32.12,3,1,0,Maryland State Board of Elections
+state_house,MD,40,0,MD-H-40,Write-in,Nonpartisan,W,435,0.59,4,0,0,Maryland State Board of Elections
+state_house,MD,41,0,MD-H-41,"S. I. ""Sandy"" Rosenberg",DEM,D,31067,34.92,1,1,0,Maryland State Board of Elections
+state_house,MD,41,0,MD-H-41,Sean A. Stinnett,DEM,D,28668,32.22,2,1,0,Maryland State Board of Elections
+state_house,MD,41,0,MD-H-41,Ryan Turner,DEM,D,28652,32.2,3,1,0,Maryland State Board of Elections
+state_house,MD,41,0,MD-H-41,Write-in,Nonpartisan,W,585,0.66,4,0,0,Maryland State Board of Elections
+state_house,MD,42A,0,MD-H-42A,Charles Edward Murphy III,REP,R,11555,55.14,1,1,0,Maryland State Board of Elections
+state_house,MD,42A,0,MD-H-42A,Jyoti Mohan,DEM,D,9361,44.67,2,0,0,Maryland State Board of Elections
+state_house,MD,42A,0,MD-H-42A,Write-in,Nonpartisan,W,40,0.19,3,0,0,Maryland State Board of Elections
+state_house,MD,42B,0,MD-H-42B,Michele Guyton,DEM,D,10203,66.21,1,1,0,Maryland State Board of Elections
+state_house,MD,42B,0,MD-H-42B,Jeffry K. McDonald,REP,R,5191,33.69,2,0,0,Maryland State Board of Elections
+state_house,MD,42B,0,MD-H-42B,Write-in,Nonpartisan,W,15,0.1,3,0,0,Maryland State Board of Elections
+state_house,MD,42C,0,MD-H-42C,Steve Patten,REP,R,12479,64.98,1,1,0,Maryland State Board of Elections
+state_house,MD,42C,0,MD-H-42C,Corynne Courpas,DEM,D,6709,34.94,2,0,0,Maryland State Board of Elections
+state_house,MD,42C,0,MD-H-42C,Write-in,Nonpartisan,W,15,0.08,3,0,0,Maryland State Board of Elections
+state_house,MD,43A,0,MD-H-43A,Regina T. Boyce,DEM,D,23873,54.27,1,1,0,Maryland State Board of Elections
+state_house,MD,43A,0,MD-H-43A,Elizabeth Embry,DEM,D,19888,45.21,2,1,0,Maryland State Board of Elections
+state_house,MD,43A,0,MD-H-43A,Write-in,Nonpartisan,W,229,0.52,3,0,0,Maryland State Board of Elections
+state_house,MD,43B,0,MD-H-43B,Cathi Forbes,DEM,D,11677,98.45,1,1,0,Maryland State Board of Elections
+state_house,MD,43B,0,MD-H-43B,Write-in,Nonpartisan,W,184,1.55,2,0,0,Maryland State Board of Elections
+state_house,MD,44A,0,MD-H-44A,Eric Ebersole,DEM,D,8505,69.36,1,1,0,Maryland State Board of Elections
+state_house,MD,44A,0,MD-H-44A,Chuck Linton,REP,R,3737,30.48,2,0,0,Maryland State Board of Elections
+state_house,MD,44A,0,MD-H-44A,Write-in,Nonpartisan,W,20,0.16,3,0,0,Maryland State Board of Elections
+state_house,MD,44B,0,MD-H-44B,Aletheia McCaskill,DEM,D,23261,45.32,1,1,0,Maryland State Board of Elections
+state_house,MD,44B,0,MD-H-44B,Sheila Ruth,DEM,D,22405,43.65,2,1,0,Maryland State Board of Elections
+state_house,MD,44B,0,MD-H-44B,Domonic Martin,REP,R,5482,10.68,3,0,0,Maryland State Board of Elections
+state_house,MD,44B,0,MD-H-44B,Write-in,Nonpartisan,W,177,0.34,4,0,0,Maryland State Board of Elections
+state_house,MD,45,0,MD-H-45,Jackie Addison,DEM,D,26908,32.66,1,1,0,Maryland State Board of Elections
+state_house,MD,45,0,MD-H-45,Chanel A. Branch,DEM,D,25861,31.39,2,1,0,Maryland State Board of Elections
+state_house,MD,45,0,MD-H-45,Caylin Young,DEM,D,24652,29.92,3,1,0,Maryland State Board of Elections
+state_house,MD,45,0,MD-H-45,Renaud De'Aundre Brown,GRN,G,4566,5.54,4,0,0,Maryland State Board of Elections
+state_house,MD,45,0,MD-H-45,Write-in,Nonpartisan,W,408,0.5,5,0,0,Maryland State Board of Elections
+state_house,MD,46,0,MD-H-46,Luke Clippinger,DEM,D,27806,31.83,1,1,0,Maryland State Board of Elections
+state_house,MD,46,0,MD-H-46,Robbyn Lewis,DEM,D,27248,31.19,2,1,0,Maryland State Board of Elections
+state_house,MD,46,0,MD-H-46,Mark Edelson,DEM,D,26899,30.79,3,1,0,Maryland State Board of Elections
+state_house,MD,46,0,MD-H-46,Jeremy L. Amason,REP,R,5147,5.89,4,0,0,Maryland State Board of Elections
+state_house,MD,46,0,MD-H-46,Write-in,Nonpartisan,W,255,0.29,5,0,0,Maryland State Board of Elections
+state_house,MD,47A,0,MD-H-47A,Diana M. Fennell,DEM,D,15822,50.61,1,1,0,Maryland State Board of Elections
+state_house,MD,47A,0,MD-H-47A,Robert Julian Ivey,DEM,D,13910,44.49,2,1,0,Maryland State Board of Elections
+state_house,MD,47A,0,MD-H-47A,Fred M. Price Jr.,REP,R,1403,4.49,3,0,0,Maryland State Board of Elections
+state_house,MD,47A,0,MD-H-47A,Write-in,Nonpartisan,W,127,0.41,4,0,0,Maryland State Board of Elections
+state_house,MD,47B,0,MD-H-47B,Deni Taveras,DEM,D,5532,98.66,1,1,0,Maryland State Board of Elections
+state_house,MD,47B,0,MD-H-47B,Write-in,Nonpartisan,W,75,1.34,2,0,0,Maryland State Board of Elections
 state_house,ME,1,0,ME-H-1,Austin Theriault,Republican,R,2554,62.43,1,1,0,Maine Secretary of State
 state_house,ME,1,0,ME-H-1,Jennifer L. Levesque,Democratic,D,1537,37.57,2,0,0,Maine Secretary of State
 state_house,ME,2,0,ME-H-2,Roger C. Albert,Republican,R,2210,52.0,1,1,0,Maine Secretary of State
@@ -11230,10 +11225,10 @@ state_house,WA,2-P1,0,WA-H-2-P1,Write-in,Nonpartisan,W,79,0.13,3,0,0,Washington 
 state_house,WA,2-P2,0,WA-H-2-P2,Matt Marshall,(Prefers Republican Party),R,33787,56.43,1,1,0,Washington Secretary of State
 state_house,WA,2-P2,0,WA-H-2-P2,Angela Taylor,(Prefers Democratic Party),D,26019,43.46,2,0,0,Washington Secretary of State
 state_house,WA,2-P2,0,WA-H-2-P2,Write-in,Nonpartisan,W,69,0.12,3,0,0,Washington Secretary of State
-state_house,WA,3-P1,0,WA-H-3-P1,Natasha Hill,(Prefers Democrat Party),D,43106,66.13,1,1,0,Washington Secretary of State
+state_house,WA,3-P1,0,WA-H-3-P1,Natasha Hill,(Prefers Democrat Party),D,43107,66.14,1,1,0,Washington Secretary of State
 state_house,WA,3-P1,0,WA-H-3-P1,Tony Kiepe,(Prefers Republican Party),R,21937,33.66,2,0,0,Washington Secretary of State
 state_house,WA,3-P1,0,WA-H-3-P1,Write-in,Nonpartisan,W,136,0.21,3,0,0,Washington Secretary of State
-state_house,WA,3-P2,0,WA-H-3-P2,Luc Jasmin III,(Prefers Democratic Party),D,41798,64.2,1,1,0,Washington Secretary of State
+state_house,WA,3-P2,0,WA-H-3-P2,Luc Jasmin III,(Prefers Democratic Party),D,41799,64.2,1,1,0,Washington Secretary of State
 state_house,WA,3-P2,0,WA-H-3-P2,Natalie Poulson,(Prefers Republican Party),R,23198,35.63,2,0,0,Washington Secretary of State
 state_house,WA,3-P2,0,WA-H-3-P2,Write-in,Nonpartisan,W,112,0.17,3,0,0,Washington Secretary of State
 state_house,WA,4-P1,0,WA-H-4-P1,Hillary Q. Pham,(Prefers Republican Party),R,29716,49.39,1,1,0,Washington Secretary of State
@@ -11302,12 +11297,12 @@ state_house,WA,15-P1,0,WA-H-15-P1,Write-in,Nonpartisan,W,77,0.14,3,0,0,Washingto
 state_house,WA,15-P2,0,WA-H-15-P2,Reedy Berg,(Prefers Republican Party),R,33688,61.65,1,1,0,Washington Secretary of State
 state_house,WA,15-P2,0,WA-H-15-P2,Liz Hallock,(Prefers No Kings Party),O,20729,37.93,2,0,0,Washington Secretary of State
 state_house,WA,15-P2,0,WA-H-15-P2,Write-in,Nonpartisan,W,227,0.42,3,0,0,Washington Secretary of State
-state_house,WA,16-P1,0,WA-H-16-P1,Mark Klicker,(Prefers Republican Party),R,33820,57.23,1,1,0,Washington Secretary of State
-state_house,WA,16-P1,0,WA-H-16-P1,Kyle Palmer,(Prefers Democratic Party),D,25221,42.68,2,0,0,Washington Secretary of State
-state_house,WA,16-P1,0,WA-H-16-P1,Write-in,Nonpartisan,W,51,0.09,3,0,0,Washington Secretary of State
-state_house,WA,16-P2,0,WA-H-16-P2,Skyler Rude,(Prefers Republican Party),R,31575,53.62,1,1,0,Washington Secretary of State
-state_house,WA,16-P2,0,WA-H-16-P2,Derek Sarley,(Prefers Democratic Party),D,27248,46.27,2,0,0,Washington Secretary of State
-state_house,WA,16-P2,0,WA-H-16-P2,Write-in,Nonpartisan,W,69,0.12,3,0,0,Washington Secretary of State
+state_house,WA,16-P1,0,WA-H-16-P1,Mark Klicker,(Prefers Republican Party),R,33834,57.23,1,1,0,Washington Secretary of State
+state_house,WA,16-P1,0,WA-H-16-P1,Kyle Palmer,(Prefers Democratic Party),D,25237,42.69,2,0,0,Washington Secretary of State
+state_house,WA,16-P1,0,WA-H-16-P1,Write-in,Nonpartisan,W,49,0.08,3,0,0,Washington Secretary of State
+state_house,WA,16-P2,0,WA-H-16-P2,Skyler Rude,(Prefers Republican Party),R,31583,53.59,1,1,0,Washington Secretary of State
+state_house,WA,16-P2,0,WA-H-16-P2,Derek Sarley,(Prefers Democratic Party),D,27278,46.29,2,0,0,Washington Secretary of State
+state_house,WA,16-P2,0,WA-H-16-P2,Write-in,Nonpartisan,W,71,0.12,3,0,0,Washington Secretary of State
 state_house,WA,17-P1,0,WA-H-17-P1,Ben Christly,(Prefers Democratic Party),D,42534,55.32,1,1,0,Washington Secretary of State
 state_house,WA,17-P1,0,WA-H-17-P1,Kevin Waters,(Prefers Republican Party),R,34221,44.5,2,0,0,Washington Secretary of State
 state_house,WA,17-P1,0,WA-H-17-P1,Write-in,Nonpartisan,W,139,0.18,3,0,0,Washington Secretary of State
@@ -13026,128 +13021,128 @@ state_senate,MA,worcesterhampshire,0,MA-S-worcesterhampshire,Write-in,,W,48,0.07
 state_senate,MA,worcestermiddlesex,0,MA-S-worcestermiddlesex,"John R. Cronin, Jr.",Democratic,D,47819,79.64,1,,,Massachusetts Secretary of the Commonwealth
 state_senate,MA,worcestermiddlesex,0,MA-S-worcestermiddlesex,Ming Zhang,Independent,I,11897,19.81,2,,,Massachusetts Secretary of the Commonwealth
 state_senate,MA,worcestermiddlesex,0,MA-S-worcestermiddlesex,Write-in,,W,325,0.54,3,,,Massachusetts Secretary of the Commonwealth
-state_senate,MD,1,0,MD-S-1,Mike McKay,Republican,R,30691,67.95,1,1,0,civicAPI
-state_senate,MD,1,0,MD-S-1,Ashley Emerick,Democratic,D,14419,31.92,2,0,0,civicAPI
-state_senate,MD,1,0,MD-S-1,Write-in,Nonpartisan,W,58,0.13,3,0,0,civicAPI
-state_senate,MD,2,0,MD-S-2,Paul D. Corderman,Republican,R,23212,54.69,1,1,0,civicAPI
-state_senate,MD,2,0,MD-S-2,Eric Martin Van Buren,Democratic,D,19183,45.2,2,0,0,civicAPI
-state_senate,MD,2,0,MD-S-2,Write-in,Nonpartisan,W,45,0.11,3,0,0,civicAPI
-state_senate,MD,3,0,MD-S-3,Karen Lewis Young,Democratic,D,36337,74.19,1,1,0,civicAPI
-state_senate,MD,3,0,MD-S-3,Shelley Aloi,Republican,R,12583,25.69,2,0,0,civicAPI
-state_senate,MD,3,0,MD-S-3,Write-in,Nonpartisan,W,59,0.12,3,0,0,civicAPI
-state_senate,MD,4,0,MD-S-4,Lara Westdorp,Democratic,D,30870,51.9,1,0,0,civicAPI
-state_senate,MD,4,0,MD-S-4,"William ""Bill"" Folden",Republican,R,28565,48.02,2,0,0,civicAPI
-state_senate,MD,4,0,MD-S-4,Write-in,Nonpartisan,W,46,0.08,3,0,0,civicAPI
-state_senate,MD,5,0,MD-S-5,Justin Ready,Republican,R,32761,58.79,1,1,0,civicAPI
-state_senate,MD,5,0,MD-S-5,Gary Foote,Democratic,D,22926,41.14,2,0,0,civicAPI
-state_senate,MD,5,0,MD-S-5,Write-in,Nonpartisan,W,39,0.07,3,0,0,civicAPI
-state_senate,MD,6,0,MD-S-6,Johnny Ray Salling,Republican,R,18068,52.23,1,1,0,civicAPI
-state_senate,MD,6,0,MD-S-6,Justin Holliday,Democratic,D,16453,47.56,2,0,0,civicAPI
-state_senate,MD,6,0,MD-S-6,Write-in,Nonpartisan,W,73,0.21,3,0,0,civicAPI
-state_senate,MD,7,0,MD-S-7,J. B. Jennings,Republican,R,31518,56.54,1,1,0,civicAPI
-state_senate,MD,7,0,MD-S-7,Bill Geibler,Democratic,D,24170,43.36,2,0,0,civicAPI
-state_senate,MD,7,0,MD-S-7,Write-in,Nonpartisan,W,53,0.1,3,0,0,civicAPI
-state_senate,MD,8,0,MD-S-8,Carl Jackson,Democratic,D,28135,71.18,1,1,0,civicAPI
-state_senate,MD,8,0,MD-S-8,Yahu Blackwell,Republican,R,11321,28.64,2,0,0,civicAPI
-state_senate,MD,8,0,MD-S-8,Write-in,Nonpartisan,W,71,0.18,3,0,0,civicAPI
-state_senate,MD,9,0,MD-S-9,Katie Fry Hester,Democratic,D,37614,67.59,1,1,0,civicAPI
-state_senate,MD,9,0,MD-S-9,Ben Hightower,Republican,R,17961,32.28,2,0,0,civicAPI
-state_senate,MD,9,0,MD-S-9,Write-in,Nonpartisan,W,73,0.13,3,0,0,civicAPI
-state_senate,MD,10,0,MD-S-10,Ben Brooks,Democratic,D,40046,98.07,1,1,0,civicAPI
-state_senate,MD,10,0,MD-S-10,Write-in,Nonpartisan,W,790,1.93,2,0,0,civicAPI
-state_senate,MD,11,0,MD-S-11,Shelly L. Hettleman,Democratic,D,37812,76.34,1,1,0,civicAPI
-state_senate,MD,11,0,MD-S-11,Jim Simpson,Republican,R,11668,23.56,2,0,0,civicAPI
-state_senate,MD,11,0,MD-S-11,Write-in,Nonpartisan,W,52,0.1,3,0,0,civicAPI
-state_senate,MD,12,0,MD-S-12,Clarence Lam,Democratic,D,40139,96.79,1,1,0,civicAPI
-state_senate,MD,12,0,MD-S-12,Write-in,Nonpartisan,W,1332,3.21,2,0,0,civicAPI
-state_senate,MD,13,0,MD-S-13,Guy Guzzone,Democratic,D,44653,97.64,1,1,0,civicAPI
-state_senate,MD,13,0,MD-S-13,Write-in,Nonpartisan,W,1080,2.36,2,0,0,civicAPI
-state_senate,MD,14,0,MD-S-14,Craig J. Zucker,Democratic,D,41956,96.72,1,1,0,civicAPI
-state_senate,MD,14,0,MD-S-14,Write-in,Nonpartisan,W,1424,3.28,2,0,0,civicAPI
-state_senate,MD,15,0,MD-S-15,Brian J. Feldman,Democratic,D,41489,96.27,1,1,0,civicAPI
-state_senate,MD,15,0,MD-S-15,Write-in,Nonpartisan,W,1609,3.73,2,0,0,civicAPI
-state_senate,MD,16,0,MD-S-16,Sara N. Love,Democratic,D,47924,97.51,1,1,0,civicAPI
-state_senate,MD,16,0,MD-S-16,Write-in,Nonpartisan,W,1226,2.49,2,0,0,civicAPI
-state_senate,MD,17,0,MD-S-17,Cheryl C. Kagan,Democratic,D,36280,84.06,1,1,0,civicAPI
-state_senate,MD,17,0,MD-S-17,Helene Meister,Republican,R,6747,15.63,2,0,0,civicAPI
-state_senate,MD,17,0,MD-S-17,Write-in,Nonpartisan,W,135,0.31,3,0,0,civicAPI
-state_senate,MD,18,0,MD-S-18,Jeff Waldstreicher,Democratic,D,40783,97.68,1,1,0,civicAPI
-state_senate,MD,18,0,MD-S-18,Write-in,Nonpartisan,W,968,2.32,2,0,0,civicAPI
-state_senate,MD,19,0,MD-S-19,Ben Kramer,Democratic,D,37702,97.18,1,1,0,civicAPI
-state_senate,MD,19,0,MD-S-19,Write-in,Nonpartisan,W,1095,2.82,2,0,0,civicAPI
-state_senate,MD,20,0,MD-S-20,Will Smith,Democratic,D,39929,98.79,1,1,0,civicAPI
-state_senate,MD,20,0,MD-S-20,Write-in,Nonpartisan,W,491,1.21,2,0,0,civicAPI
-state_senate,MD,21,0,MD-S-21,Jim Rosapepe,Democratic,D,31272,84.58,1,1,0,civicAPI
-state_senate,MD,21,0,MD-S-21,Lee Havis,Republican,R,5626,15.22,2,0,0,civicAPI
-state_senate,MD,21,0,MD-S-21,Write-in,Nonpartisan,W,77,0.21,3,0,0,civicAPI
-state_senate,MD,22,0,MD-S-22,Alonzo T. Washington,Democratic,D,29949,92.6,1,1,0,civicAPI
-state_senate,MD,22,0,MD-S-22,Jim Wass,Republican,R,2315,7.16,2,0,0,civicAPI
-state_senate,MD,22,0,MD-S-22,Write-in,Nonpartisan,W,79,0.24,3,0,0,civicAPI
-state_senate,MD,23,0,MD-S-23,Ron Watson,Democratic,D,52190,90.58,1,1,0,civicAPI
-state_senate,MD,23,0,MD-S-23,James A. T. Amah,Republican,R,5121,8.89,2,0,0,civicAPI
-state_senate,MD,23,0,MD-S-23,Write-in,Nonpartisan,W,309,0.54,3,0,0,civicAPI
-state_senate,MD,24,0,MD-S-24,Tiffany Alston,Democratic,D,42662,98.8,1,1,0,civicAPI
-state_senate,MD,24,0,MD-S-24,Write-in,Nonpartisan,W,516,1.2,2,0,0,civicAPI
-state_senate,MD,25,0,MD-S-25,Nick Charles,Democratic,D,46080,99.27,1,1,0,civicAPI
-state_senate,MD,25,0,MD-S-25,Write-in,Nonpartisan,W,337,0.73,2,0,0,civicAPI
-state_senate,MD,26,0,MD-S-26,C. Anthony Muse,Democratic,D,42176,98.94,1,1,0,civicAPI
-state_senate,MD,26,0,MD-S-26,Write-in,Nonpartisan,W,454,1.06,2,0,0,civicAPI
-state_senate,MD,27,0,MD-S-27,Kevin M. Harris,Democratic,D,39280,66.68,1,1,0,civicAPI
-state_senate,MD,27,0,MD-S-27,Al Larsen,Republican,R,19551,33.19,2,0,0,civicAPI
-state_senate,MD,27,0,MD-S-27,Write-in,Nonpartisan,W,73,0.12,3,0,0,civicAPI
-state_senate,MD,28,0,MD-S-28,C. T. Wilson,Democratic,D,48477,97.02,1,1,0,civicAPI
-state_senate,MD,28,0,MD-S-28,Write-in,Nonpartisan,W,1487,2.98,2,0,0,civicAPI
-state_senate,MD,29,0,MD-S-29,Jack Bailey,Republican,R,27655,54.44,1,1,0,civicAPI
-state_senate,MD,29,0,MD-S-29,Chuck Borges,Democratic,D,23103,45.48,2,0,0,civicAPI
-state_senate,MD,29,0,MD-S-29,Write-in,Nonpartisan,W,45,0.09,3,0,0,civicAPI
-state_senate,MD,30,0,MD-S-30,Shaneka T. Henson,Democratic,D,31776,58.92,1,1,0,civicAPI
-state_senate,MD,30,0,MD-S-30,Jessica Haire,Republican,R,22043,40.87,2,0,0,civicAPI
-state_senate,MD,30,0,MD-S-30,Write-in,Nonpartisan,W,114,0.21,3,0,0,civicAPI
-state_senate,MD,31,0,MD-S-31,Nicholaus Kipke,Republican,R,29612,54.38,1,1,0,civicAPI
-state_senate,MD,31,0,MD-S-31,Brent Mulrooney,Democratic,D,24783,45.51,2,0,0,civicAPI
-state_senate,MD,31,0,MD-S-31,Write-in,Nonpartisan,W,56,0.1,3,0,0,civicAPI
-state_senate,MD,32,0,MD-S-32,Mark S. Chang,Democratic,D,30932,73.6,1,1,0,civicAPI
-state_senate,MD,32,0,MD-S-32,Justin Gallucci,Republican,R,11040,26.27,2,0,0,civicAPI
-state_senate,MD,32,0,MD-S-32,Write-in,Nonpartisan,W,55,0.13,3,0,0,civicAPI
-state_senate,MD,33,0,MD-S-33,Dawn D. Gile,Democratic,D,37066,63.78,1,1,0,civicAPI
-state_senate,MD,33,0,MD-S-33,Amy Leahy,Republican,R,20972,36.09,2,0,0,civicAPI
-state_senate,MD,33,0,MD-S-33,Write-in,Nonpartisan,W,73,0.13,3,0,0,civicAPI
-state_senate,MD,34,0,MD-S-34,Mary-Dulany James,Democratic,D,31161,60.32,1,1,0,civicAPI
-state_senate,MD,34,0,MD-S-34,Raj Goel,Republican,R,20397,39.48,2,0,0,civicAPI
-state_senate,MD,34,0,MD-S-34,Write-in,Nonpartisan,W,105,0.2,3,0,0,civicAPI
-state_senate,MD,35,0,MD-S-35,Jason C. Gallion,Republican,R,37412,66.21,1,1,0,civicAPI
-state_senate,MD,35,0,MD-S-35,Neil Jennings,Democratic,D,19046,33.71,2,0,0,civicAPI
-state_senate,MD,35,0,MD-S-35,Write-in,Nonpartisan,W,48,0.08,3,0,0,civicAPI
-state_senate,MD,36,0,MD-S-36,Steve Hershey,Republican,R,32117,59.2,1,1,0,civicAPI
-state_senate,MD,36,0,MD-S-36,Nivek Johnson,Democratic,D,22099,40.74,2,0,0,civicAPI
-state_senate,MD,36,0,MD-S-36,Write-in,Nonpartisan,W,34,0.06,3,0,0,civicAPI
-state_senate,MD,37,0,MD-S-37,Johnny Mautz,Republican,R,29419,55.24,1,1,0,civicAPI
-state_senate,MD,37,0,MD-S-37,Katie G. Clendaniel,Democratic,D,23819,44.72,2,0,0,civicAPI
-state_senate,MD,37,0,MD-S-37,Write-in,Nonpartisan,W,19,0.04,3,0,0,civicAPI
-state_senate,MD,38,0,MD-S-38,Mary Beth Carozza,Republican,R,31748,61.23,1,1,0,civicAPI
-state_senate,MD,38,0,MD-S-38,Lino V. Cressotti,Democratic,D,20067,38.7,2,0,0,civicAPI
-state_senate,MD,38,0,MD-S-38,Write-in,Nonpartisan,W,33,0.06,3,0,0,civicAPI
-state_senate,MD,39,0,MD-S-39,Amar Mukunda,Democratic,D,33249,96.88,1,1,0,civicAPI
-state_senate,MD,39,0,MD-S-39,Write-in,Nonpartisan,W,1071,3.12,2,0,0,civicAPI
-state_senate,MD,40,0,MD-S-40,Antonio Hayes,Democratic,D,27661,89.07,1,1,0,civicAPI
-state_senate,MD,40,0,MD-S-40,Alan Rebar,Working Class Party,O,3284,10.57,2,0,0,civicAPI
-state_senate,MD,40,0,MD-S-40,Write-in,Nonpartisan,W,110,0.35,3,0,0,civicAPI
-state_senate,MD,41,0,MD-S-41,Malcolm P. Ruff,Democratic,D,35113,98.43,1,1,0,civicAPI
-state_senate,MD,41,0,MD-S-41,Write-in,Nonpartisan,W,561,1.57,2,0,0,civicAPI
-state_senate,MD,42,0,MD-S-42,Kevin Ford,Republican,R,29667,53.3,1,1,0,civicAPI
-state_senate,MD,42,0,MD-S-42,Stephanie Popescu,Democratic,D,25942,46.61,2,0,0,civicAPI
-state_senate,MD,42,0,MD-S-42,Write-in,Nonpartisan,W,53,0.1,3,0,0,civicAPI
-state_senate,MD,43,0,MD-S-43,Mary Washington,Democratic,D,37330,98.79,1,1,0,civicAPI
-state_senate,MD,43,0,MD-S-43,Write-in,Nonpartisan,W,457,1.21,2,0,0,civicAPI
-state_senate,MD,44,0,MD-S-44,Charles E. Sydnor III,Democratic,D,36505,97.59,1,1,0,civicAPI
-state_senate,MD,44,0,MD-S-44,Write-in,Nonpartisan,W,903,2.41,2,0,0,civicAPI
-state_senate,MD,45,0,MD-S-45,Cory V. McCray,Democratic,D,31912,99.04,1,1,0,civicAPI
-state_senate,MD,45,0,MD-S-45,Write-in,Nonpartisan,W,310,0.96,2,0,0,civicAPI
-state_senate,MD,46,0,MD-S-46,Bill Ferguson,Democratic,D,30475,87.67,1,1,0,civicAPI
-state_senate,MD,46,0,MD-S-46,Emmanuel Digman,Republican,R,4065,11.69,2,0,0,civicAPI
-state_senate,MD,46,0,MD-S-46,Write-in,Nonpartisan,W,222,0.64,3,0,0,civicAPI
-state_senate,MD,47,0,MD-S-47,Malcolm Augustine,Democratic,D,22754,98.81,1,1,0,civicAPI
-state_senate,MD,47,0,MD-S-47,Write-in,Nonpartisan,W,274,1.19,2,0,0,civicAPI
+state_senate,MD,1,0,MD-S-1,Mike McKay,REP,R,30691,67.95,1,1,0,Maryland State Board of Elections
+state_senate,MD,1,0,MD-S-1,Ashley Emerick,DEM,D,14419,31.92,2,0,0,Maryland State Board of Elections
+state_senate,MD,1,0,MD-S-1,Write-in,Nonpartisan,W,58,0.13,3,0,0,Maryland State Board of Elections
+state_senate,MD,2,0,MD-S-2,Paul D. Corderman,REP,R,23212,54.69,1,1,0,Maryland State Board of Elections
+state_senate,MD,2,0,MD-S-2,Eric Martin Van Buren,DEM,D,19183,45.2,2,0,0,Maryland State Board of Elections
+state_senate,MD,2,0,MD-S-2,Write-in,Nonpartisan,W,45,0.11,3,0,0,Maryland State Board of Elections
+state_senate,MD,3,0,MD-S-3,Karen Lewis Young,DEM,D,36337,74.19,1,1,0,Maryland State Board of Elections
+state_senate,MD,3,0,MD-S-3,Shelley Aloi,REP,R,12583,25.69,2,0,0,Maryland State Board of Elections
+state_senate,MD,3,0,MD-S-3,Write-in,Nonpartisan,W,59,0.12,3,0,0,Maryland State Board of Elections
+state_senate,MD,4,0,MD-S-4,Lara Westdorp,DEM,D,30870,51.9,1,0,0,Maryland State Board of Elections
+state_senate,MD,4,0,MD-S-4,"William ""Bill"" Folden",REP,R,28565,48.02,2,0,0,Maryland State Board of Elections
+state_senate,MD,4,0,MD-S-4,Write-in,Nonpartisan,W,46,0.08,3,0,0,Maryland State Board of Elections
+state_senate,MD,5,0,MD-S-5,Justin Ready,REP,R,32761,58.79,1,1,0,Maryland State Board of Elections
+state_senate,MD,5,0,MD-S-5,Gary Foote,DEM,D,22926,41.14,2,0,0,Maryland State Board of Elections
+state_senate,MD,5,0,MD-S-5,Write-in,Nonpartisan,W,39,0.07,3,0,0,Maryland State Board of Elections
+state_senate,MD,6,0,MD-S-6,Johnny Ray Salling,REP,R,18068,52.23,1,1,0,Maryland State Board of Elections
+state_senate,MD,6,0,MD-S-6,Justin Holliday,DEM,D,16453,47.56,2,0,0,Maryland State Board of Elections
+state_senate,MD,6,0,MD-S-6,Write-in,Nonpartisan,W,73,0.21,3,0,0,Maryland State Board of Elections
+state_senate,MD,7,0,MD-S-7,J. B. Jennings,REP,R,31518,56.54,1,1,0,Maryland State Board of Elections
+state_senate,MD,7,0,MD-S-7,Bill Geibler,DEM,D,24170,43.36,2,0,0,Maryland State Board of Elections
+state_senate,MD,7,0,MD-S-7,Write-in,Nonpartisan,W,53,0.1,3,0,0,Maryland State Board of Elections
+state_senate,MD,8,0,MD-S-8,Carl Jackson,DEM,D,28135,71.18,1,1,0,Maryland State Board of Elections
+state_senate,MD,8,0,MD-S-8,Yahu Blackwell,REP,R,11321,28.64,2,0,0,Maryland State Board of Elections
+state_senate,MD,8,0,MD-S-8,Write-in,Nonpartisan,W,71,0.18,3,0,0,Maryland State Board of Elections
+state_senate,MD,9,0,MD-S-9,Katie Fry Hester,DEM,D,37614,67.59,1,1,0,Maryland State Board of Elections
+state_senate,MD,9,0,MD-S-9,Ben Hightower,REP,R,17961,32.28,2,0,0,Maryland State Board of Elections
+state_senate,MD,9,0,MD-S-9,Write-in,Nonpartisan,W,73,0.13,3,0,0,Maryland State Board of Elections
+state_senate,MD,10,0,MD-S-10,Ben Brooks,DEM,D,40046,98.07,1,1,0,Maryland State Board of Elections
+state_senate,MD,10,0,MD-S-10,Write-in,Nonpartisan,W,790,1.93,2,0,0,Maryland State Board of Elections
+state_senate,MD,11,0,MD-S-11,Shelly L. Hettleman,DEM,D,37812,76.34,1,1,0,Maryland State Board of Elections
+state_senate,MD,11,0,MD-S-11,Jim Simpson,REP,R,11668,23.56,2,0,0,Maryland State Board of Elections
+state_senate,MD,11,0,MD-S-11,Write-in,Nonpartisan,W,52,0.1,3,0,0,Maryland State Board of Elections
+state_senate,MD,12,0,MD-S-12,Clarence Lam,DEM,D,40139,96.79,1,1,0,Maryland State Board of Elections
+state_senate,MD,12,0,MD-S-12,Write-in,Nonpartisan,W,1332,3.21,2,0,0,Maryland State Board of Elections
+state_senate,MD,13,0,MD-S-13,Guy Guzzone,DEM,D,44653,97.64,1,1,0,Maryland State Board of Elections
+state_senate,MD,13,0,MD-S-13,Write-in,Nonpartisan,W,1080,2.36,2,0,0,Maryland State Board of Elections
+state_senate,MD,14,0,MD-S-14,Craig J. Zucker,DEM,D,41956,96.72,1,1,0,Maryland State Board of Elections
+state_senate,MD,14,0,MD-S-14,Write-in,Nonpartisan,W,1424,3.28,2,0,0,Maryland State Board of Elections
+state_senate,MD,15,0,MD-S-15,Brian J. Feldman,DEM,D,41489,96.27,1,1,0,Maryland State Board of Elections
+state_senate,MD,15,0,MD-S-15,Write-in,Nonpartisan,W,1609,3.73,2,0,0,Maryland State Board of Elections
+state_senate,MD,16,0,MD-S-16,Sara N. Love,DEM,D,47924,97.51,1,1,0,Maryland State Board of Elections
+state_senate,MD,16,0,MD-S-16,Write-in,Nonpartisan,W,1226,2.49,2,0,0,Maryland State Board of Elections
+state_senate,MD,17,0,MD-S-17,Cheryl C. Kagan,DEM,D,36280,84.06,1,1,0,Maryland State Board of Elections
+state_senate,MD,17,0,MD-S-17,Helene Meister,REP,R,6747,15.63,2,0,0,Maryland State Board of Elections
+state_senate,MD,17,0,MD-S-17,Write-in,Nonpartisan,W,135,0.31,3,0,0,Maryland State Board of Elections
+state_senate,MD,18,0,MD-S-18,Jeff Waldstreicher,DEM,D,40783,97.68,1,1,0,Maryland State Board of Elections
+state_senate,MD,18,0,MD-S-18,Write-in,Nonpartisan,W,968,2.32,2,0,0,Maryland State Board of Elections
+state_senate,MD,19,0,MD-S-19,Ben Kramer,DEM,D,37702,97.18,1,1,0,Maryland State Board of Elections
+state_senate,MD,19,0,MD-S-19,Write-in,Nonpartisan,W,1095,2.82,2,0,0,Maryland State Board of Elections
+state_senate,MD,20,0,MD-S-20,Will Smith,DEM,D,39929,98.79,1,1,0,Maryland State Board of Elections
+state_senate,MD,20,0,MD-S-20,Write-in,Nonpartisan,W,491,1.21,2,0,0,Maryland State Board of Elections
+state_senate,MD,21,0,MD-S-21,Jim Rosapepe,DEM,D,32065,84.79,1,1,0,Maryland State Board of Elections
+state_senate,MD,21,0,MD-S-21,Lee Havis,REP,R,5672,15.0,2,0,0,Maryland State Board of Elections
+state_senate,MD,21,0,MD-S-21,Write-in,Nonpartisan,W,79,0.21,3,0,0,Maryland State Board of Elections
+state_senate,MD,22,0,MD-S-22,Alonzo T. Washington,DEM,D,30692,92.61,1,1,0,Maryland State Board of Elections
+state_senate,MD,22,0,MD-S-22,Jim Wass,REP,R,2363,7.13,2,0,0,Maryland State Board of Elections
+state_senate,MD,22,0,MD-S-22,Write-in,Nonpartisan,W,85,0.26,3,0,0,Maryland State Board of Elections
+state_senate,MD,23,0,MD-S-23,Ron Watson,DEM,D,52441,90.59,1,1,0,Maryland State Board of Elections
+state_senate,MD,23,0,MD-S-23,James A. T. Amah,REP,R,5137,8.87,2,0,0,Maryland State Board of Elections
+state_senate,MD,23,0,MD-S-23,Write-in,Nonpartisan,W,310,0.54,3,0,0,Maryland State Board of Elections
+state_senate,MD,24,0,MD-S-24,Tiffany Alston,DEM,D,42993,98.81,1,1,0,Maryland State Board of Elections
+state_senate,MD,24,0,MD-S-24,Write-in,Nonpartisan,W,519,1.19,2,0,0,Maryland State Board of Elections
+state_senate,MD,25,0,MD-S-25,Nick Charles,DEM,D,46536,99.28,1,1,0,Maryland State Board of Elections
+state_senate,MD,25,0,MD-S-25,Write-in,Nonpartisan,W,338,0.72,2,0,0,Maryland State Board of Elections
+state_senate,MD,26,0,MD-S-26,C. Anthony Muse,DEM,D,42496,98.93,1,1,0,Maryland State Board of Elections
+state_senate,MD,26,0,MD-S-26,Write-in,Nonpartisan,W,458,1.07,2,0,0,Maryland State Board of Elections
+state_senate,MD,27,0,MD-S-27,Kevin M. Harris,DEM,D,39356,66.72,1,1,0,Maryland State Board of Elections
+state_senate,MD,27,0,MD-S-27,Al Larsen,REP,R,19558,33.16,2,0,0,Maryland State Board of Elections
+state_senate,MD,27,0,MD-S-27,Write-in,Nonpartisan,W,74,0.13,3,0,0,Maryland State Board of Elections
+state_senate,MD,28,0,MD-S-28,C. T. Wilson,DEM,D,48477,97.02,1,1,0,Maryland State Board of Elections
+state_senate,MD,28,0,MD-S-28,Write-in,Nonpartisan,W,1487,2.98,2,0,0,Maryland State Board of Elections
+state_senate,MD,29,0,MD-S-29,Jack Bailey,REP,R,27655,54.44,1,1,0,Maryland State Board of Elections
+state_senate,MD,29,0,MD-S-29,Chuck Borges,DEM,D,23103,45.48,2,0,0,Maryland State Board of Elections
+state_senate,MD,29,0,MD-S-29,Write-in,Nonpartisan,W,45,0.09,3,0,0,Maryland State Board of Elections
+state_senate,MD,30,0,MD-S-30,Shaneka T. Henson,DEM,D,31776,58.92,1,1,0,Maryland State Board of Elections
+state_senate,MD,30,0,MD-S-30,Jessica Haire,REP,R,22043,40.87,2,0,0,Maryland State Board of Elections
+state_senate,MD,30,0,MD-S-30,Write-in,Nonpartisan,W,114,0.21,3,0,0,Maryland State Board of Elections
+state_senate,MD,31,0,MD-S-31,Nicholaus Kipke,REP,R,29612,54.38,1,1,0,Maryland State Board of Elections
+state_senate,MD,31,0,MD-S-31,Brent Mulrooney,DEM,D,24783,45.51,2,0,0,Maryland State Board of Elections
+state_senate,MD,31,0,MD-S-31,Write-in,Nonpartisan,W,56,0.1,3,0,0,Maryland State Board of Elections
+state_senate,MD,32,0,MD-S-32,Mark S. Chang,DEM,D,30932,73.6,1,1,0,Maryland State Board of Elections
+state_senate,MD,32,0,MD-S-32,Justin Gallucci,REP,R,11040,26.27,2,0,0,Maryland State Board of Elections
+state_senate,MD,32,0,MD-S-32,Write-in,Nonpartisan,W,55,0.13,3,0,0,Maryland State Board of Elections
+state_senate,MD,33,0,MD-S-33,Dawn D. Gile,DEM,D,37066,63.78,1,1,0,Maryland State Board of Elections
+state_senate,MD,33,0,MD-S-33,Amy Leahy,REP,R,20972,36.09,2,0,0,Maryland State Board of Elections
+state_senate,MD,33,0,MD-S-33,Write-in,Nonpartisan,W,73,0.13,3,0,0,Maryland State Board of Elections
+state_senate,MD,34,0,MD-S-34,Mary-Dulany James,DEM,D,31161,60.32,1,1,0,Maryland State Board of Elections
+state_senate,MD,34,0,MD-S-34,Raj Goel,REP,R,20397,39.48,2,0,0,Maryland State Board of Elections
+state_senate,MD,34,0,MD-S-34,Write-in,Nonpartisan,W,105,0.2,3,0,0,Maryland State Board of Elections
+state_senate,MD,35,0,MD-S-35,Jason C. Gallion,REP,R,37412,66.21,1,1,0,Maryland State Board of Elections
+state_senate,MD,35,0,MD-S-35,Neil Jennings,DEM,D,19046,33.71,2,0,0,Maryland State Board of Elections
+state_senate,MD,35,0,MD-S-35,Write-in,Nonpartisan,W,48,0.08,3,0,0,Maryland State Board of Elections
+state_senate,MD,36,0,MD-S-36,Steve Hershey,REP,R,32117,59.2,1,1,0,Maryland State Board of Elections
+state_senate,MD,36,0,MD-S-36,Nivek Johnson,DEM,D,22099,40.74,2,0,0,Maryland State Board of Elections
+state_senate,MD,36,0,MD-S-36,Write-in,Nonpartisan,W,34,0.06,3,0,0,Maryland State Board of Elections
+state_senate,MD,37,0,MD-S-37,Johnny Mautz,REP,R,29419,55.24,1,1,0,Maryland State Board of Elections
+state_senate,MD,37,0,MD-S-37,Katie G. Clendaniel,DEM,D,23819,44.72,2,0,0,Maryland State Board of Elections
+state_senate,MD,37,0,MD-S-37,Write-in,Nonpartisan,W,19,0.04,3,0,0,Maryland State Board of Elections
+state_senate,MD,38,0,MD-S-38,Mary Beth Carozza,REP,R,31748,61.23,1,1,0,Maryland State Board of Elections
+state_senate,MD,38,0,MD-S-38,Lino V. Cressotti,DEM,D,20067,38.7,2,0,0,Maryland State Board of Elections
+state_senate,MD,38,0,MD-S-38,Write-in,Nonpartisan,W,33,0.06,3,0,0,Maryland State Board of Elections
+state_senate,MD,39,0,MD-S-39,Amar Mukunda,DEM,D,33249,96.88,1,1,0,Maryland State Board of Elections
+state_senate,MD,39,0,MD-S-39,Write-in,Nonpartisan,W,1071,3.12,2,0,0,Maryland State Board of Elections
+state_senate,MD,40,0,MD-S-40,Antonio Hayes,DEM,D,27661,89.07,1,1,0,Maryland State Board of Elections
+state_senate,MD,40,0,MD-S-40,Alan Rebar,WCP,O,3284,10.57,2,0,0,Maryland State Board of Elections
+state_senate,MD,40,0,MD-S-40,Write-in,Nonpartisan,W,110,0.35,3,0,0,Maryland State Board of Elections
+state_senate,MD,41,0,MD-S-41,Malcolm P. Ruff,DEM,D,35113,98.43,1,1,0,Maryland State Board of Elections
+state_senate,MD,41,0,MD-S-41,Write-in,Nonpartisan,W,561,1.57,2,0,0,Maryland State Board of Elections
+state_senate,MD,42,0,MD-S-42,Kevin Ford,REP,R,29667,53.3,1,1,0,Maryland State Board of Elections
+state_senate,MD,42,0,MD-S-42,Stephanie Popescu,DEM,D,25942,46.61,2,0,0,Maryland State Board of Elections
+state_senate,MD,42,0,MD-S-42,Write-in,Nonpartisan,W,53,0.1,3,0,0,Maryland State Board of Elections
+state_senate,MD,43,0,MD-S-43,Mary Washington,DEM,D,37330,98.79,1,1,0,Maryland State Board of Elections
+state_senate,MD,43,0,MD-S-43,Write-in,Nonpartisan,W,457,1.21,2,0,0,Maryland State Board of Elections
+state_senate,MD,44,0,MD-S-44,Charles E. Sydnor III,DEM,D,36505,97.59,1,1,0,Maryland State Board of Elections
+state_senate,MD,44,0,MD-S-44,Write-in,Nonpartisan,W,903,2.41,2,0,0,Maryland State Board of Elections
+state_senate,MD,45,0,MD-S-45,Cory V. McCray,DEM,D,31912,99.04,1,1,0,Maryland State Board of Elections
+state_senate,MD,45,0,MD-S-45,Write-in,Nonpartisan,W,310,0.96,2,0,0,Maryland State Board of Elections
+state_senate,MD,46,0,MD-S-46,Bill Ferguson,DEM,D,30475,87.67,1,1,0,Maryland State Board of Elections
+state_senate,MD,46,0,MD-S-46,Emmanuel Digman,REP,R,4065,11.69,2,0,0,Maryland State Board of Elections
+state_senate,MD,46,0,MD-S-46,Write-in,Nonpartisan,W,222,0.64,3,0,0,Maryland State Board of Elections
+state_senate,MD,47,0,MD-S-47,Malcolm Augustine,DEM,D,23338,98.83,1,1,0,Maryland State Board of Elections
+state_senate,MD,47,0,MD-S-47,Write-in,Nonpartisan,W,277,1.17,2,0,0,Maryland State Board of Elections
 state_senate,ME,1,0,ME-S-1,Lucien J.B. Daigle,Republican,R,10181,60.15,1,1,0,Maine Secretary of State
 state_senate,ME,1,0,ME-S-1,Vaughn J. Mclaughlin,Democratic,D,6745,39.85,2,0,0,Maine Secretary of State
 state_senate,ME,2,0,ME-S-2,Harold L. Stewart III,Republican,R,11444,67.07,1,1,0,Maine Secretary of State

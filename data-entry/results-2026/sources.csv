@@ -18,7 +18,7 @@ KS,civicapi,civicapi,civicAPI,https://civicapi.org,state;county,
 KY,civicapi,civicapi,civicAPI,https://civicapi.org,state;county,
 LA,civicapi,civicapi,civicAPI,https://civicapi.org,state;county,Direct source not read yet: Louisiana Secretary of State (precinct CSV per contest): https://voterportal.sos.la.gov/ElectionResults/ElectionResults/Data?blob=20261103/csv/ByPrecinct_67997.csv
 ME,direct,me_sos,Maine Secretary of State,https://www.maine.gov/sos/elections-voting/election-results-data,state;county;precinct,"One workbook per office, by municipality (files marked FINAL, posted Nov 23-24); CD-2 by ward, first choices only (decided by ranked choice); overseas ballots are one STATE UOCAVA line"
-MD,civicapi,civicapi,civicAPI,https://civicapi.org,state;county,Direct source not read yet: Maryland State Board of Elections (HTML): https://elections.maryland.gov/elections/2026/general_Results/gen_results_2026_4_8.html
+MD,direct,md_sbe,Maryland State Board of Elections,https://elections.maryland.gov/elections/2026/election_data/GG26_AllPrecincts.csv,state;county;precinct,"Statewide precinct file (official results; federal and statewide offices certified Dec 3): every contest by precinct with a column per counting stage, added together"
 MA,direct,ma_sec,Massachusetts Secretary of the Commonwealth,https://electionstats.state.ma.us,state;county;precinct,"Election statistics site: one CSV per contest by city or town, ward and precinct (certified Dec 1); blanks dropped, All Others is the write-in line"
 MI,civicapi,civicapi,civicAPI,https://civicapi.org,state;county,
 MN,direct,mn_sos,Minnesota Secretary of State,https://electionresultsfiles.sos.mn.gov/20261103/allracesbyprecinct.txt,state;county;precinct,
@@ -45,7 +45,7 @@ TX,civicapi,civicapi,civicAPI,https://civicapi.org,state;county,Direct source no
 UT,direct,enhanced_voting,Utah Lieutenant Governor,https://electionresults.utah.gov/cdn/results/Utah/export-General11032026.json,state;county,
 VT,direct,vt_sos,Vermont Secretary of State,https://static.electionresults.vermont.gov/elections/rss/68d61e96-1d28-4210-8c1d-8e90512ae105/election-result-data.xml,state;county;precinct,"Official bulk XML (isOfficial true, updated Nov 17): every office by town, split towns by House district part; towns are Vermont's finest unit"
 VA,civicapi,civicapi,civicAPI,https://civicapi.org,state;county,Direct source not read yet: Virginia Department of Elections (results/public/api ballot items): https://enr.elections.virginia.gov/results/public/api/elections/Virginia/2026-November-General/data/ballot-item/01000000-f030-c43d-c993-08df1fee52e3
-WA,direct,enhanced_voting,Washington Secretary of State,https://results.votewa.gov/cdn/results/washington/export-20261103.json,state;county;precinct,
+WA,direct,enhanced_voting,Washington Secretary of State,https://results.votewa.gov/cdn/results/washington/export-20261103.json,state;county;precinct,"Export of Dec 4 (certified Dec 3). King County's precincts are empty in it: they come from King County Elections' final precinct report (kingcounty.gov/en/dept/elections/results/2026/november-general), 141 candidate totals equal to the export's"
 WV,civicapi,civicapi,civicAPI,https://civicapi.org,state;county,
 WI,civicapi,civicapi,civicAPI,https://civicapi.org,state;county,
 WY,direct,wy_sos,Wyoming Secretary of State,https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_Wyoming_General_Results.zip,state;county;precinct,"Official canvass workbooks (dated 2026-11-09, certified 2026-11-10); civicAPI had uncontested legislative seats at 0 votes"

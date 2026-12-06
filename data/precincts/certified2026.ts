@@ -118,6 +118,24 @@ export const CERTIFIED_2026: Record<string, Certification> = {
     source: "https://www.wwlp.com/news/massachusetts/turnout-in-midterm-elections-clocked-in-at-under-53/",
     note: "Read Dec 2 from the Secretary of the Commonwealth's election statistics site, one file per contest by ward and precinct; all 211 contests equal the state's totals.",
   },
+  OH: {
+    date: "2026-12-04",
+    body: "Secretary of State",
+    source: "https://www.ohiosos.gov/office/media-center/categories/press-releases/2026-12-04",
+    note: "Shown since Nov 26 from the county boards' official canvass, loaded county by county, 15 so far: Clermont, Crawford, Cuyahoga, Delaware, Franklin, Guernsey, Hancock, Lorain, Mercer, Morrow, Ottawa, Summit, Union, Warren and Wayne. The other 73 counties are empty until the statewide precinct file is read.",
+  },
+  MD: {
+    date: "2026-12-03",
+    body: "Board of State Canvassers",
+    source: "https://thebaynet.com/maryland-certifies-2026-election-results-making-question-3-redistricting-win-official/",
+    note: "Federal and statewide offices; the State Board of Elections release is dated Dec 3. Read Dec 5 from the board's statewide precinct file, early, election-day, mail and provisional votes added together; the governor's total equals the board's results page.",
+  },
+  WA: {
+    date: "2026-12-03",
+    body: "Secretary of State",
+    source: "https://mynorthwest.com/mynorthwest-politics/washington-election/4307739",
+    note: "Read Dec 5 from the Secretary of State's export of Dec 4. The export lists King County's precincts with no votes, so King comes from the county's own final precinct report, whose totals equal the state's. About 80% of votes sit on their own precinct; Snohomish, Yakima, Cowlitz and Lewis print precinct names the map cannot place and are spread within the county.",
+  },
   // Certified, no 2026 precinct rows loaded yet.
   FL: { date: "2026-11-17", body: "Elections Canvassing Commission", source: "https://flaccb.org/news/general-election-results-certified", note: "The state's precinct file for the general is not posted yet." },
   AK: { date: "2026-11-23", body: "Division of Elections", source: "https://www.adn.com/politics/2026/11/23/division-of-elections-certifies-alaska-election-results/" },
@@ -136,15 +154,10 @@ export const CERTIFIED_2026: Record<string, Certification> = {
  * States shown on the precinct page BEFORE the state certifies, by the site owner's decision. `note` says
  * what the rows are, and appears on /audit/precincts. Move the state to CERTIFIED_2026 when it certifies.
  */
-export const SHOWN_EARLY_2026: Record<string, { since: string; note: string }> = {
-  OH: {
-    since: "2026-11-26",
-    note: "County boards' official canvass (complete Nov 24); the Secretary of State has not certified or published a statewide precinct file. Loaded county by county, 15 so far: Clermont, Crawford, Cuyahoga, Delaware, Franklin, Guernsey, Hancock, Lorain, Mercer, Morrow, Ottawa, Summit, Union, Warren and Wayne. The other 73 counties are empty.",
-  },
-};
+export const SHOWN_EARLY_2026: Record<string, { since: string; note: string }> = {};
 
 /** True when a state's 2026 precinct results are on the precinct page. */
 export const shows2026 = (abbr: string): boolean => Boolean(CERTIFIED_2026[abbr] || SHOWN_EARLY_2026[abbr]);
 
 /** As-of date for the list above. */
-export const CERTIFIED_2026_AS_OF = "2026-12-02";
+export const CERTIFIED_2026_AS_OF = "2026-12-05";

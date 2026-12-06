@@ -107,6 +107,43 @@ def kansas_house_2022() -> None:
     }), append=True)
 
 
+def washington_names(d: pd.DataFrame) -> pd.Series:
+    """Washington's map precincts are named by county code and precinct number ("KI00001927"); each county
+    prints its precincts its own way ("SEA 37-1927", "31-705", "001  CP3", "PORT ANGELES 101"). Per county,
+    the number in the printed name that most often is a map precinct's number - the last number, the first,
+    or all the digits run together - is taken as the precinct number, and the line gets the map's name. A
+    county is renamed only when that reading places at least 80% of its precincts, each on its own map
+    precinct; the rest keep their printed names (Snohomish, Cowlitz and Lewis, whose printed names carry no
+    usable number)."""
+    import json
+    anchor: dict[str, dict[int, str]] = {}
+    with open(ROOT / "data-entry" / "precincts" / "anchor" / "WA.geojsonl") as fh:
+        for line in fh:
+            p = json.loads(line)["properties"]
+            m = re.search(r"\d+$", p["name"])
+            if m:
+                anchor.setdefault(p["county"], {})[int(m.group())] = p["name"]
+    readings = {
+        "last": lambda n: int(m[-1]) if (m := re.findall(r"\d+", n)) else None,
+        "first": lambda n: int(m[0]) if (m := re.findall(r"\d+", n)) else None,
+        "digits": lambda n: int(x) if (x := re.sub(r"\D", "", n)) else None,
+    }
+    out = d["precinct_name"].copy()
+    for county, g in d.groupby("county_fips"):
+        names = sorted(set(g["precinct_name"]))
+        have = anchor.get(county.zfill(5), {})
+        best: dict[str, str] = {}
+        for read in readings.values():
+            nums = {n: read(n) for n in names}
+            seen = pd.Series(list(nums.values())).value_counts()
+            hit = {n: have[k] for n, k in nums.items() if k is not None and k in have and seen[k] == 1}
+            if len(hit) > len(best):
+                best = hit
+        if len(best) >= 0.8 * len(names):
+            out.loc[g.index] = g["precinct_name"].map(lambda n: best.get(n, n))
+    return out
+
+
 def results_2026(st: str) -> None:
     """The site's own 2026 official-results build already keeps precinct rows for the states whose election
     offices publish them (data-entry/results-2026/precincts/{ST}.csv.gz, written by `npm run results-2026`).
@@ -128,6 +165,8 @@ def results_2026(st: str) -> None:
                     for r in csv.DictReader(fh) if r["state"] == st and r["office"].startswith("state_")}
         leg = d["office"].isin(["state_house", "state_senate"])
         d.loc[leg, "seat"] = [name.get((o, x), x) for o, x in zip(d.loc[leg, "office"], d.loc[leg, "seat"])]
+    if st == "WA":
+        d["precinct_name"] = washington_names(d)
     write(st, 2026, pd.DataFrame({
         "county": d["county_fips"].str.zfill(5), "jurisdiction": d["county_name"].str.upper(), "precinct": d["precinct_name"].str.strip().where(d["precinct_name"].str.strip() != "", d["precinct_id"]),
         "office": office[d.index], "district": [re.sub(r"-P\d+$", "", x) if o in ("house", "state_house", "state_senate") else "" for x, o in zip(d["seat"], d["office"])],

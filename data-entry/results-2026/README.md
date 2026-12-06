@@ -32,7 +32,7 @@ state's own file is read. An official count with votes always wins.
 
 | Adapter | States | Levels |
 |---|---|---|
-| `enhanced_voting` | AZ, GA, ID, WA (UT: county only) | state, county, precinct |
+| `enhanced_voting` | AZ, GA, ID, WA (UT: county only) | state, county, precinct. WA: King County's precincts are empty in the export and come from the county's final precinct report (`fetch_wa_king`, `raw/direct/WA_king.csv`) |
 | `ncsbe` | NC | precinct (summed up) |
 | `mn_sos` | MN | precinct (summed up) |
 | `hi_oe` | HI | precinct (summed up; county from the House district) |
@@ -49,7 +49,8 @@ state's own file is read. An official count with votes always wins.
 | `results_export_counties` (NE) | NE | precinct (summed up); the same per-county postback as SD (93 workbooks, TOTALS checked). All 30 races equal civicAPI. Added 2026-11-30 |
 | `ct_sots` | CT | polling place (summed up); the results site's report download (one CSV per chamber, own office only: the reports leak lines of other chambers). Fusion lines added to the candidate. All 193 contests equal the site's statewide totals. Added 2026-12-01 |
 | `ma_sec` | MA | ward and precinct (summed up); the election statistics site, one CSV per contest (211, listed on the search page), TOTALS line as the state row. Replaces civicAPI and the AP fill-in for the legislature, so the 144 uncontested seats now carry votes. Governor's ticket (surnames only) mapped to the candidate by `MA_TICKET`; Unenrolled filed as Independent. Added 2026-12-02 |
-| `civicapi` | the other 29 states | state, county |
+| `md_sbe` | MD | precinct (summed up); the board's statewide precinct file, one column per counting stage, added. Governor's ticket cut to the first name; vote-for taken from the winners marked. Added 2026-12-05 |
+| `civicapi` | the other 28 states | state, county |
 | AP fill-in (unofficial) | state legislatures of AK, DE, NH; KY/MI zeros | state only |
 
 `sources.csv` also lists the direct sources not read yet (from Call the Map's page) with their URLs.

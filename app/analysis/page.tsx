@@ -102,6 +102,7 @@ export default function AnalysisPage() {
       entries: [
         { href: "/analysis/internal-methodology", title: "Internal Methodology", description: "Every model constant, formula and fitted value read live from the code, with backtests and the change log." },
         { href: "/analysis/state-leg-models", title: "State Legislature Model Comparison", description: "Our state legislative forecast against State Navigate’s and ElectIndex’s, chamber by chamber and district by district." },
+        { href: "/analysis/statewide-offices", title: "Statewide Elected Offices", description: "Every office each state fills by a statewide vote below governor: terms, term limits, election years and results since 2016." },
         { href: "/audit/precincts", title: "Precinct Data Tracker", description: "Every state, year and office in the precinct project: loaded, reconciled, or still missing." },
         { href: "/audit/state-leg-results", title: "State Leg Results Audit", description: "Coverage and provenance of the 2016–2025 chamber-year figures, with the district-sum reconciliation." },
         { href: "/audit/state-leg-pres2024", title: "State Leg 2024 President Audit", description: "Aggregated state legislative district votes compared with official state totals." },

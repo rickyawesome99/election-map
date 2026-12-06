@@ -1490,39 +1490,39 @@ year,state,district,county_fips,county_name,dem,gop,oth,total,source
 2026,MA,9,25019,Nantucket,3723,1247,7,4977,Massachusetts Secretary of the Commonwealth
 2026,MA,9,25021,Norfolk,2855,1372,2,4229,Massachusetts Secretary of the Commonwealth
 2026,MA,9,25023,Plymouth,90730,66641,95,157466,Massachusetts Secretary of the Commonwealth
-2026,MD,1,24005,Baltimore,12315,14318,40,26673,civicAPI
-2026,MD,1,24011,Caroline,4291,7460,17,11768,civicAPI
-2026,MD,1,24015,Cecil,15242,20262,53,35557,civicAPI
-2026,MD,1,24019,Dorchester,6123,6949,23,13095,civicAPI
-2026,MD,1,24025,Harford,55672,55664,208,111544,civicAPI
-2026,MD,1,24029,Kent,4816,4033,13,8862,civicAPI
-2026,MD,1,24035,Queen Anne's,10383,14151,50,24584,civicAPI
-2026,MD,1,24039,Somerset,3141,4261,8,7410,civicAPI
-2026,MD,1,24041,Talbot,10203,8408,25,18636,civicAPI
-2026,MD,1,24045,Wicomico,18367,15770,70,34207,civicAPI
-2026,MD,1,24047,Worcester,10732,13980,35,24747,civicAPI
-2026,MD,2,24005,Baltimore,150753,62722,471,213946,civicAPI
-2026,MD,2,24510,Baltimore,11556,1278,56,12890,civicAPI
-2026,MD,2,24013,Carroll,27546,37464,74,65084,civicAPI
-2026,MD,3,24003,Anne Arundel,101779,62727,315,164821,civicAPI
-2026,MD,3,24013,Carroll,3782,5040,10,8832,civicAPI
-2026,MD,3,24027,Howard,106526,32321,567,139414,civicAPI
-2026,MD,4,24031,Montgomery,9633,1220,425,11278,civicAPI
-2026,MD,4,24033,Prince George's,173063,10973,9365,193401,civicAPI
-2026,MD,5,24003,Anne Arundel,42856,23811,324,66991,civicAPI
-2026,MD,5,24009,Calvert,18985,20607,139,39731,civicAPI
-2026,MD,5,24017,Charles,52843,16454,394,69691,civicAPI
-2026,MD,5,24033,Prince George's,95056,8916,1286,105258,civicAPI
-2026,MD,5,24037,St. Mary's,19015,22822,192,42029,civicAPI
-2026,MD,6,24001,Allegany,7708,13249,575,21532,civicAPI
-2026,MD,6,24021,Frederick,69818,42536,3665,116019,civicAPI
-2026,MD,6,24023,Garrett,2835,7882,195,10912,civicAPI
-2026,MD,6,24031,Montgomery,62506,14779,2521,79806,civicAPI
-2026,MD,6,24043,Washington,22164,26236,1517,49917,civicAPI
-2026,MD,7,24005,Baltimore,43687,19403,144,63234,civicAPI
-2026,MD,7,24510,Baltimore,143297,12415,718,156430,civicAPI
-2026,MD,8,24031,Montgomery,245947,42947,5672,294566,civicAPI
-2026,MD,8,24033,Prince George's,2,0,0,2,civicAPI
+2026,MD,1,24005,Baltimore,12315,14318,40,26673,Maryland State Board of Elections
+2026,MD,1,24011,Caroline,4291,7460,17,11768,Maryland State Board of Elections
+2026,MD,1,24015,Cecil,15242,20262,53,35557,Maryland State Board of Elections
+2026,MD,1,24019,Dorchester,6123,6949,23,13095,Maryland State Board of Elections
+2026,MD,1,24025,Harford,55672,55664,208,111544,Maryland State Board of Elections
+2026,MD,1,24029,Kent,4816,4033,13,8862,Maryland State Board of Elections
+2026,MD,1,24035,Queen Anne's,10383,14151,50,24584,Maryland State Board of Elections
+2026,MD,1,24039,Somerset,3141,4261,8,7410,Maryland State Board of Elections
+2026,MD,1,24041,Talbot,10203,8408,25,18636,Maryland State Board of Elections
+2026,MD,1,24045,Wicomico,18367,15770,70,34207,Maryland State Board of Elections
+2026,MD,1,24047,Worcester,10732,13980,35,24747,Maryland State Board of Elections
+2026,MD,2,24510,Baltimore,11556,1278,56,12890,Maryland State Board of Elections
+2026,MD,2,24005,Baltimore,150753,62722,471,213946,Maryland State Board of Elections
+2026,MD,2,24013,Carroll,27546,37464,74,65084,Maryland State Board of Elections
+2026,MD,3,24003,Anne Arundel,101779,62727,315,164821,Maryland State Board of Elections
+2026,MD,3,24013,Carroll,3782,5040,10,8832,Maryland State Board of Elections
+2026,MD,3,24027,Howard,106526,32321,567,139414,Maryland State Board of Elections
+2026,MD,4,24031,Montgomery,9633,1220,425,11278,Maryland State Board of Elections
+2026,MD,4,24033,Prince George's,176685,11162,9631,197478,Maryland State Board of Elections
+2026,MD,5,24003,Anne Arundel,42856,23811,324,66991,Maryland State Board of Elections
+2026,MD,5,24009,Calvert,18985,20607,139,39731,Maryland State Board of Elections
+2026,MD,5,24017,Charles,52843,16454,394,69691,Maryland State Board of Elections
+2026,MD,5,24033,Prince George's,95709,8949,1290,105948,Maryland State Board of Elections
+2026,MD,5,24037,St. Mary's,19015,22822,192,42029,Maryland State Board of Elections
+2026,MD,6,24001,Allegany,7708,13249,575,21532,Maryland State Board of Elections
+2026,MD,6,24021,Frederick,69818,42536,3665,116019,Maryland State Board of Elections
+2026,MD,6,24023,Garrett,2835,7882,195,10912,Maryland State Board of Elections
+2026,MD,6,24031,Montgomery,62506,14779,2521,79806,Maryland State Board of Elections
+2026,MD,6,24043,Washington,22164,26236,1517,49917,Maryland State Board of Elections
+2026,MD,7,24510,Baltimore,143297,12415,718,156430,Maryland State Board of Elections
+2026,MD,7,24005,Baltimore,43687,19403,144,63234,Maryland State Board of Elections
+2026,MD,8,24031,Montgomery,245947,42947,5672,294566,Maryland State Board of Elections
+2026,MD,8,24033,Prince George's,3,0,0,3,Maryland State Board of Elections
 2026,ME,1,23005,Cumberland,126150,48445,0,174595,Maine Secretary of State
 2026,ME,1,23011,Kennebec,12889,12532,0,25421,Maine Secretary of State
 2026,ME,1,23013,Knox,15042,8139,0,23181,Maine Secretary of State
@@ -3576,9 +3576,9 @@ year,state,district,county_fips,county_name,dem,gop,oth,total,source
 2026,WA,5,53023,Garfield,283,992,4,1279,Washington Secretary of State
 2026,WA,5,53043,Lincoln,1420,4209,16,5645,Washington Secretary of State
 2026,WA,5,53051,Pend Oreille,2208,4697,25,6930,Washington Secretary of State
-2026,WA,5,53063,Spokane,119414,114535,886,234835,Washington Secretary of State
+2026,WA,5,53063,Spokane,119415,114535,886,234836,Washington Secretary of State
 2026,WA,5,53065,Stevens,6789,16095,113,22997,Washington Secretary of State
-2026,WA,5,53071,Walla Walla,12113,12707,49,24869,Washington Secretary of State
+2026,WA,5,53071,Walla Walla,12136,12718,51,24905,Washington Secretary of State
 2026,WA,5,53075,Whitman,9061,7011,62,16134,Washington Secretary of State
 2026,WA,6,53009,Clallam,23400,17613,50,41063,Washington Secretary of State
 2026,WA,6,53027,Grays Harbor,14947,14498,43,29488,Washington Secretary of State

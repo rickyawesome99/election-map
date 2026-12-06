@@ -35,8 +35,15 @@ def _row(state, contest, level, unit, unit_name, cand, party, votes, fips, vote_
 
 
 def enhanced_voting(state):
+    """Enhanced Voting export (Washington, Arizona...): statewide items, then each county's items with
+    precinct results under every option. Washington's export lists King County's precincts with no votes
+    in them: King's own final precinct report (raw/direct/WA_king.csv, see fetch.py) fills them in. Its
+    contest and candidate names match the export's once "No." is dropped, and its 141 candidate totals
+    equal the export's King County totals exactly."""
     d = read_json(RAW / "direct" / f"{state}.json")
     out, unmatched = [], set()
+    king = RAW / "direct" / "WA_king.csv"
+    king = king if state == "WA" and king.exists() else None
     for item in d["results"]["ballotItems"]:
         for o in item.get("ballotOptions") or []:
             r = _row(state, item["name"], "state", "", state, o["name"], o.get("politicalParty") or "", num(o.get("voteCount")), "", vote_for=item.get("voteFor") or 1)
@@ -52,9 +59,20 @@ def enhanced_voting(state):
                 if not r:
                     break
                 out.append(r)
+                if king and fips == "53033":
+                    continue
                 for p in o.get("precinctResults") or []:
                     out.append(_row(state, item["name"], "precinct", f"{fips}:{p['id']}", p.get("name") or p["id"], o["name"], o.get("politicalParty") or "",
                                     num(p.get("voteCount")), fips, vote_for=item.get("voteFor") or 1))
+    if king:
+        with open(king, newline="", encoding="utf-8-sig") as f:
+            for r in csv.DictReader(f):
+                if r["CounterType"] in ("Registered Voters", "Times Counted", "Times Under Voted", "Times Over Voted"):
+                    continue
+                row = _row(state, re.sub(r"\bNo\. ", "", r["Race"]), "precinct", f"53033:{r['Precinct']}", r["Precinct"], r["CounterType"],
+                           re.sub(r"^\(Prefers (.*) Party\)$", r"\1", r["Party"]) if r["Party"] != "NP" else "", num(r["SumOfCount"]), "53033")
+                if row:
+                    out.append(row)
     return out, unmatched
 
 
@@ -522,6 +540,44 @@ def ri_boe(state="RI"):
     return out, unmatched
 
 
+def md_sbe(state="MD"):
+    """Maryland State Board of Elections statewide precinct file (raw/direct/MD.csv = GG26_AllPrecincts.csv):
+    one line per precinct, contest and candidate, with a vote column per counting stage (early, election
+    day, two mail-in canvasses, provisional), which are added. The unit is the "Election District -
+    Precinct" code ("001-000") within its county, as the map's precincts carry it. The governor's line
+    names the ticket ("Wes Moore and Aruna Miller"): the first name is kept. Named write-ins and "Other
+    Write-Ins" are one write-in line. The file has no vote-for count: a House of Delegates district
+    elects as many as it marks winners."""
+    office_of = {"Governor / Lt. Governor": "governor", "U.S. Senator": "senate", "U.S. Congress": "house", "State Senator": "state_senate", "House of Delegates": "state_house"}
+    with open(RAW / "direct" / f"{state}.csv", newline="", encoding="utf-8-sig") as f:
+        rows = [{k.strip(): (v or "").strip() for k, v in r.items() if k} for r in csv.DictReader(f)]
+    rows = [r for r in rows if r["Office Name"] in office_of]
+    stages = [k for k in rows[0] if k.endswith("Votes")]
+    winners = defaultdict(set)
+    for r in rows:
+        if r["Winner"] == "Y":
+            winners[(r["Office Name"], r["Office District"])].add(r["Candidate Name"])
+    agg, meta, unmatched = defaultdict(int), {}, set()
+    for r in rows:
+        office = office_of[r["Office Name"]]
+        dist = re.sub(r"^0+", "", r["Office District"])
+        seat = "" if office in ("governor", "senate") else dist
+        fips = "24510" if r["County Name"] == "Baltimore City" else county_fips(state, r["County Name"])   # the template calls both Baltimores "Baltimore"
+        if not fips:
+            unmatched.add(r["County Name"])
+        wi = r["Write-In?"] == "Y" or r["Candidate Name"] == "Other Write-Ins"
+        name = "Write-in" if wi else tidy_name(r["Candidate Name"].split(" and ")[0] if office == "governor" else r["Candidate Name"])
+        k = (office, seat, fips, r["Election District - Precinct"], name)
+        agg[k] += sum(num(r[s]) for s in stages)
+        meta[k] = ("" if wi else r["Party"], f"{r['Office Name']} {dist}".strip(), max(1, len(winners[(r["Office Name"], r["Office District"])])))
+    out = []
+    for (office, seat, fips, pct, name), votes in agg.items():
+        party, label, vf = meta[(office, seat, fips, pct, name)]
+        out.append(Row(office=office, state=state, seat=seat, special=0, level="precinct", unit=f"{fips}:{pct}", unit_name=pct,
+                       candidate=name, party=party, votes=votes, county_fips=fips, vote_for=vf, contest=label))
+    return out, unmatched
+
+
 MA_COUNTY = {   # county → its cities and towns (the state's files carry no county)
     "Barnstable": "Barnstable|Bourne|Brewster|Chatham|Dennis|Eastham|Falmouth|Harwich|Mashpee|Orleans|Provincetown|Sandwich|Truro|Wellfleet|Yarmouth",
     "Berkshire": "Adams|Alford|Becket|Cheshire|Clarksburg|Dalton|Egremont|Florida|Great Barrington|Hancock|Hinsdale|Lanesborough|Lee|Lenox|Monterey|Mount Washington|N. Adams|New Ashford|New Marlborough|Otis|Peru|Pittsfield|Richmond|Sandisfield|Savoy|Sheffield|Stockbridge|Tyringham|W. Stockbridge|Washington|Williamstown|Windsor",
@@ -640,4 +696,4 @@ def ct_sots(state="CT"):
     return out, unmatched
 
 
-ADAPTERS = {"ma_sec": ma_sec, "ct_sots": ct_sots, "ri_boe": ri_boe, "nm_sos": nm_sos, "me_sos": me_sos, "vt_sos": vt_sos, "al_sos": al_sos, "results_export_counties": results_export_counties, "wy_sos": wy_sos, "clarity": clarity, "results_export": results_export, "enhanced_voting": enhanced_voting, "ncsbe": ncsbe, "mn_sos": mn_sos, "hi_oe": hi_oe}
+ADAPTERS = {"md_sbe": md_sbe, "ma_sec": ma_sec, "ct_sots": ct_sots, "ri_boe": ri_boe, "nm_sos": nm_sos, "me_sos": me_sos, "vt_sos": vt_sos, "al_sos": al_sos, "results_export_counties": results_export_counties, "wy_sos": wy_sos, "clarity": clarity, "results_export": results_export, "enhanced_voting": enhanced_voting, "ncsbe": ncsbe, "mn_sos": mn_sos, "hi_oe": hi_oe}
