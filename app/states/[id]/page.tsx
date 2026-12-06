@@ -3,10 +3,12 @@ import { statesData } from "@/data/statesData";
 import { electionYear } from "@/data/forecastData";
 import { stateDemographics } from "@/data/demographics";
 import { buildStatePage } from "@/lib/statePage";
+import { buildKeyAreas } from "@/lib/keyAreas";
 import StateHero from "@/components/state/StateHero";
 import StateExplorer from "@/components/state/StateExplorer";
 import StateDemographicsSection from "@/components/StateDemographicsSection";
 import StateTplTrendSection from "@/components/state/StateTplTrendSection";
+import KeyAreasSection from "@/components/state/KeyAreasSection";
 import StateRedistrictingSection from "@/components/state/StateRedistrictingSection";
 import { PAGE_CONTAINER } from "@/lib/pageLayout";
 
@@ -51,6 +53,7 @@ export default async function StateDetailPage({ params }: { params: Promise<{ id
         )}
 
         <StateTplTrendSection abbr={state.abbr} name={state.name} tpl={data.tpl} yearAggregations={data.tplTrend} overTime={data.tplOverTime} trend={data.leanTrend} />
+        <KeyAreasSection abbr={state.abbr} name={state.name} stateTpl={data.tpl} data={buildKeyAreas(state.abbr, data.counties.tpl, data.counties.votes)} />
         <StateRedistrictingSection stateAbbr={state.abbr} stateFips={data.stateFips} stateName={state.name} years={data.redistricting} />
       </main>
     </div>

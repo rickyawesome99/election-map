@@ -1,0 +1,74 @@
+{
+  "state": "NM",
+  "areas": [
+    {
+      "key": "albuquerque",
+      "name": "Albuquerque",
+      "kind": "urban-core",
+      "fips": ["35001"],
+      "why": "Bernalillo County casts a third of the state's vote and has grown more Democratic, from D+16 in 2012 to D+21 in 2024, as the rest of the state moved the other way."
+    },
+    {
+      "key": "albuquerque-suburbs",
+      "name": "Albuquerque suburbs",
+      "kind": "suburbs",
+      "fips": ["35043", "35061", "35057"],
+      "why": "Sandoval (Rio Rancho), Valencia (Los Lunas, Belen) and Torrance are the metro's outer ring and the closest thing New Mexico has to swing territory. Sandoval has stayed narrowly Democratic; Valencia went from D+3 in 2012 to R+16 in 2024."
+    },
+    {
+      "key": "santa-fe-los-alamos",
+      "name": "Santa Fe and Los Alamos",
+      "kind": "metro",
+      "fips": ["35049", "35028"],
+      "why": "The state capital and the national laboratory town: the best-educated and most Democratic part of the state. Santa Fe has been about D+50 since 2012, and Los Alamos, 70% college graduates, moved from D+4 to D+30."
+    },
+    {
+      "key": "northern-new-mexico",
+      "name": "Northern New Mexico",
+      "kind": "special",
+      "fips": ["35055", "35039", "35047", "35033", "35019", "35007"],
+      "why": "The rural Hispano counties north and east of Santa Fe (Taos, Española, Las Vegas, Mora), settled since Spanish colonial times and long the most loyal Democratic counties in the state. Still Democratic, but margins have fallen sharply: Rio Arriba from D+53 in 2012 to D+19 in 2024, Mora from D+52 to D+17, Guadalupe from D+44 to D+1."
+    },
+    {
+      "key": "navajo-country",
+      "name": "Gallup and Indian Country",
+      "kind": "special",
+      "fips": ["35031", "35006"],
+      "why": "McKinley and Cibola counties cover the Navajo Nation's New Mexico side and the Zuni, Acoma and Laguna pueblos; McKinley is only 8% white. Democratic, but McKinley slipped from D+47 in 2012 to D+25 in 2024 and Cibola from D+24 to D+2."
+    },
+    {
+      "key": "san-juan",
+      "name": "San Juan County",
+      "kind": "region",
+      "fips": ["35045"],
+      "why": "Farmington and the San Juan Basin oil and gas fields in the Four Corners. Although the county is only 36% white, with a large Navajo population, it has voted R+28 to R+33 in every presidential election since 2012."
+    },
+    {
+      "key": "southern-border",
+      "name": "Las Cruces and the southwest",
+      "kind": "region",
+      "fips": ["35013", "35029", "35023", "35017", "35051", "35053", "35003"],
+      "why": "Doña Ana County (Las Cruces, New Mexico State University) is the state's second-largest county and Democratic, but fell from D+18 in 2020 to D+10 in 2024. The border and mining counties around it (Luna, Hidalgo, Grant, Socorro) have moved right since 2012; Hidalgo went from D+5 to R+23."
+    },
+    {
+      "key": "little-texas",
+      "name": "Little Texas and the eastern plains",
+      "kind": "rural",
+      "fips": ["35015", "35025", "35005", "35009", "35041", "35035", "35027", "35037", "35011", "35059", "35021"],
+      "why": "The Permian Basin oil counties (Eddy, Lea), Roswell, Clovis, Alamogordo and the ranching plains along the Texas line: culturally tied to West Texas and the Republican base of the state. Lea and Eddy have gone from R+50 and R+33 in 2012 to R+62 and R+56 in 2024."
+    }
+  ],
+  "notes": "Eight areas, following Split Ticket's seven-region scheme (Albuquerque, Dinetah, Frontera, Little Texas, Northeast, Novo Mexico, Santa Fe) with changes. That article describes its regions but does not list the counties, so membership here is from the packet and general knowledge. Judgement calls: (1) Split Ticket's 'Dinetah' is three Native-heavy northwestern counties, which I take to be San Juan, McKinley and Cibola; I split San Juan off because it votes R+32 against McKinley's D+25, a gap of more than 55 points, and is large enough (5.7%) to stand alone. McKinley + Cibola is 3.8%. The name 'Gallup and Indian Country' is mine and a reviewer may prefer 'Navajo Nation and the western pueblos' or 'Northwest New Mexico'. (2) Split Ticket's separate 'Northeast' (rural non-college whites) would be under 1.5% of the vote, so Union, Harding and Quay are folded into the eastern plains group and Colfax (R+14, was D+2 in 2012, moved like the Hispano north) into Northern New Mexico; Colfax is the weakest fit there. (3) Otero (Alamogordo, Holloman AFB) and Lincoln (Ruidoso) are south-central rather than strictly 'Little Texas' but vote R+27 and R+39 and are placed with the southeast; Otero could go with the Las Cruces group. (4) Catron (R+50) and Sierra (R+19) are much more Republican than the rest of the southwest group; they are there for geography. (5) Sandoval contains Pueblo and Navajo land as well as Rio Rancho; Torrance is rural but in the Albuquerque metro. Area names avoid Split Ticket's coinages ('Frontera', 'Novo Mexico', 'Dinetah'), which local reporters do not use; 'Little Texas' is in common use.",
+  "sources": [
+    {
+      "title": "New Mexico, Land of Enchanting Politics (Split Ticket, 2021-12-31)",
+      "url": "https://split-ticket.org/2021/12/31/new-mexico-land-of-enchanting-politics/",
+      "used_for": "The seven-region scheme and the character of each region: Albuquerque metro, Native northwest, Las Cruces-centred southwest, oil-country 'Little Texas', rural white northeast, rural Hispano counties north and east of Santa Fe, and Santa Fe + Los Alamos."
+    },
+    {
+      "title": "Despite losing NM again, Trump got larger vote share than four years ago in 29 of state's 33 counties (Albuquerque Journal)",
+      "url": "https://www.abqjournal.com/election/despite-losing-nm-again-trump-got-larger-vote-share-than-four-years-ago-in-29-of-states-33-counties/553673",
+      "used_for": "Confirmation that the northern Hispanic counties (Rio Arriba, Mora, Guadalupe, San Miguel) and McKinley moved together toward Republicans in 2024."
+    }
+  ]
+}

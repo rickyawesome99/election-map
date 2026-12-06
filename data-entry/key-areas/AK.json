@@ -1,0 +1,90 @@
+{
+  "state": "AK",
+  "areas": [
+    {
+      "key": "anchorage",
+      "name": "Anchorage",
+      "kind": "urban-core",
+      "fips": [
+        "02020"
+      ],
+      "why": "About 39% of the state's vote. Reliably Republican for decades, it voted R+5.6 in 2016, then went Democratic for president in 2020 (D+1.7) and again in 2024 (D+1.4)."
+    },
+    {
+      "key": "mat-su",
+      "name": "Mat-Su Valley",
+      "kind": "exurbs",
+      "fips": [
+        "02170"
+      ],
+      "why": "Anchorage's fast-growing exurbs around Wasilla and Palmer, and the Republican base of the state: R+47.7 in 2024."
+    },
+    {
+      "key": "fairbanks-interior",
+      "name": "Fairbanks and the Interior",
+      "kind": "region",
+      "fips": [
+        "02090",
+        "02240",
+        "02068"
+      ],
+      "why": "The university-and-military city of Fairbanks plus the road-system Interior around Delta Junction and Denali. Republican, but Fairbanks has narrowed from R+20.9 in 2016 to R+18.7 in 2024."
+    },
+    {
+      "key": "kenai-gulf-coast",
+      "name": "Kenai Peninsula and Gulf Coast",
+      "kind": "region",
+      "fips": [
+        "02122",
+        "02150",
+        "02261"
+      ],
+      "why": "Oil, fishing and tourism towns from Kenai and Homer to Kodiak, Valdez and Cordova. Strongly Republican (Kenai R+34.8 in 2024), though each county has moved a few points left since 2016."
+    },
+    {
+      "key": "southeast",
+      "name": "Juneau and Southeast",
+      "kind": "region",
+      "fips": [
+        "02110",
+        "02130",
+        "02220",
+        "02198",
+        "02100",
+        "02195",
+        "02105",
+        "02275",
+        "02230",
+        "02282"
+      ],
+      "why": "The Panhandle: the state capital, fishing and cruise-ship towns and Tlingit and Haida villages. Juneau (D+26.5 in 2024) makes it the most Democratic region; Ketchikan and Wrangell still vote Republican."
+    },
+    {
+      "key": "bush",
+      "name": "The Bush",
+      "kind": "special",
+      "fips": [
+        "02050",
+        "02180",
+        "02290",
+        "02185",
+        "02188",
+        "02070",
+        "02158",
+        "02016",
+        "02164",
+        "02060",
+        "02013"
+      ],
+      "why": "Off-road, largely Alaska Native western, northern and southwestern Alaska. Democratic-leaning but volatile and low-turnout: Bethel went from D+34.4 in 2016 to D+11.4 in 2024, and the North Slope from D+14.9 to R+13.5."
+    }
+  ],
+  "notes": "No 2012 county figures in the packet. Judgement calls: (1) Kodiak and Valdez-Cordova grouped with the Kenai as a Gulf Coast area; Kodiak is sometimes counted with the Bush or Southwest. (2) Yukon-Koyukuk (majority Native, D+5) is in the Bush rather than the Interior; Denali and Southeast Fairbanks are with Fairbanks. (3) Bristol Bay and Aleutians East vote Republican but are kept in the Bush with their neighbours. (4) Anchorage is 39% of the vote and cannot be split by county; Eagle River and South Anchorage are its Republican parts.",
+  "sources": [
+    {
+      "title": "Turnout, ballot splitting and a blue Anchorage: 3 takeaways from Alaska's election results (Anchorage Daily News)",
+      "url": "https://www.adn.com/politics/2024/11/22/turnout-ballot-splitting-and-a-blue-anchorage-3-takeaways-from-alaskas-election-results/",
+      "used_for": "Anchorage's shift to Democrats; Mat-Su, Kenai and Fairbanks as the conservative strongholds; low-turnout rural and Bush districts"
+    }
+  ]
+}

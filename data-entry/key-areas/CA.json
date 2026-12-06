@@ -1,0 +1,151 @@
+{
+  "state": "CA",
+  "areas": [
+    {
+      "key": "los-angeles",
+      "name": "Los Angeles County",
+      "kind": "metro",
+      "fips": [
+        "06037"
+      ],
+      "why": "Nearly a quarter of the state's vote in one county that is about half Hispanic. Still heavily Democratic, but its presidential margin fell from D+49.4 in 2016 to D+32.9 in 2024."
+    },
+    {
+      "key": "orange-county",
+      "name": "Orange County",
+      "kind": "suburbs",
+      "fips": [
+        "06059"
+      ],
+      "why": "The historic Republican suburban base that voted R+6.2 in 2012 and has backed Democrats for president since 2016; college-educated and 22% Asian, it stayed narrowly Democratic (D+2.6) in 2024."
+    },
+    {
+      "key": "san-diego",
+      "name": "San Diego County",
+      "kind": "metro",
+      "fips": [
+        "06073"
+      ],
+      "why": "A military and biotech metro that moved from D+7.6 in 2012 to D+16.8 in 2024, holding its Democratic gains better than the counties to its north and east."
+    },
+    {
+      "key": "inland-empire",
+      "name": "Inland Empire and Imperial Valley",
+      "kind": "region",
+      "fips": [
+        "06065",
+        "06071",
+        "06025"
+      ],
+      "why": "Majority-Hispanic, lower-college inland counties that grew on Los Angeles overflow. All three voted for Clinton and Biden and then flipped narrowly Republican in 2024; Imperial, 86% Hispanic, fell from D+41.5 in 2016 to R+0.9."
+    },
+    {
+      "key": "bay-area-core",
+      "name": "Bay Area core",
+      "kind": "urban-core",
+      "fips": [
+        "06075",
+        "06001",
+        "06081",
+        "06085",
+        "06041",
+        "06013"
+      ],
+      "why": "San Francisco, the East Bay, the Peninsula, Silicon Valley and Marin: the most Democratic and most college-educated part of the state, with large Asian populations. Every county was at least D+38 in 2024, though margins are down from 2016."
+    },
+    {
+      "key": "north-bay-north-coast",
+      "name": "North Bay and North Coast",
+      "kind": "region",
+      "fips": [
+        "06097",
+        "06055",
+        "06095",
+        "06045",
+        "06033",
+        "06023",
+        "06015"
+      ],
+      "why": "Wine country, Solano's working suburbs and the redwood coast up to the Oregon line. Mostly white and solidly Democratic (Sonoma D+46.2, Humboldt D+28.4 in 2024), with small Lake and Del Norte the conservative exceptions."
+    },
+    {
+      "key": "sacramento",
+      "name": "Sacramento and Yolo",
+      "kind": "metro",
+      "fips": [
+        "06067",
+        "06113"
+      ],
+      "why": "The state capital and the UC Davis county: a diverse government-and-university metro core that has sat near D+20 (Sacramento) and D+35 (Yolo) since 2012."
+    },
+    {
+      "key": "sierra-north-state",
+      "name": "Sierra, Gold Country and North State",
+      "kind": "rural",
+      "fips": [
+        "06061",
+        "06017",
+        "06057",
+        "06005",
+        "06009",
+        "06109",
+        "06043",
+        "06003",
+        "06051",
+        "06027",
+        "06007",
+        "06089",
+        "06103",
+        "06021",
+        "06011",
+        "06101",
+        "06115",
+        "06093",
+        "06049",
+        "06035",
+        "06105",
+        "06063",
+        "06091"
+      ],
+      "why": "The Sierra foothills and mountain counties east of Sacramento, including suburban Placer and El Dorado, and the rural far north around Redding and Chico. The most Republican part of California outside the San Joaquin Valley, with a few Democratic resort and college exceptions."
+    },
+    {
+      "key": "san-joaquin-valley",
+      "name": "San Joaquin Valley",
+      "kind": "region",
+      "fips": [
+        "06077",
+        "06099",
+        "06047",
+        "06039",
+        "06019",
+        "06031",
+        "06107",
+        "06029"
+      ],
+      "why": "The farm-and-oil valley from Stockton to Bakersfield: majority Hispanic in most counties, low college attainment, and the state's largest Republican-leaning bloc. San Joaquin, Stanislaus, Merced and Fresno all voted for Clinton in 2016 and for Trump in 2024."
+    },
+    {
+      "key": "central-coast",
+      "name": "Central Coast",
+      "kind": "region",
+      "fips": [
+        "06111",
+        "06083",
+        "06079",
+        "06053",
+        "06087",
+        "06069"
+      ],
+      "why": "The coastal counties between Los Angeles and the Bay Area, mixing university and resort towns with Hispanic farm valleys (Salinas, Santa Maria, Oxnard). Democratic throughout, from San Luis Obispo at D+10.9 to Santa Cruz at D+54.4 in 2024."
+    }
+  ],
+  "notes": "Web: PPIC's region definitions could not be read (survey PDFs came back unreadable, the political-geography page returned 403), so the split relies on the packet and general knowledge of the standard regions. Judgement calls: (1) Imperial (0.34% of the vote) is too small to stand alone; placed with the Inland Empire because its profile and 2016-24 swing match Riverside/San Bernardino, though state planning regions pair it with San Diego. (2) Placer and El Dorado are in the Sacramento metro but vote like the foothills (R+8.5, R+12.0 vs Sacramento D+19.7), so they anchor the Sierra area; most of their vote is suburban Roseville/Folsom-side, so a reviewer may prefer a single Sacramento-area group. (3) The North Coast proper (Humboldt, Mendocino, Lake, Del Norte) is under 1% of the vote, so it is joined to Sonoma, Napa and Solano; Solano could instead go in the Bay Area core. Trinity went to the North State. (4) Contra Costa kept in the Bay core (D+38). (5) Ventura placed on the Central Coast rather than with Los Angeles. (6) San Joaquin Valley kept whole (8.8%); a north (San Joaquin, Stanislaus, Merced) / south split is defensible if a 12th area is wanted. (7) North State is 2.2% of the vote, below the 3% guide, kept because it is a named, distinctive region. Reviewer change (10-area cap): merged Sierra and Gold Country + North State into Sierra, Gold Country and North State.",
+  "sources": [
+    {
+      "title": "Politics of California - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Politics_of_California",
+      "used_for": "Coastal-Democratic vs inland-Republican divide; Orange and Riverside as former Republican bastions trending Democratic; Del Norte as the coastal exception"
+    }
+  ]
+}

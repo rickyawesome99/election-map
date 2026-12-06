@@ -1,0 +1,62 @@
+{
+  "state": "AZ",
+  "areas": [
+    {
+      "key": "maricopa",
+      "name": "Maricopa County",
+      "kind": "metro",
+      "fips": ["04013"],
+      "why": "Phoenix and nearly all of its suburbs sit in one county that casts about 61% of the state's vote, so it decides Arizona. It moved from R+11 in 2012 to D+2 in 2020, then back to R+4 in 2024."
+    },
+    {
+      "key": "pima",
+      "name": "Pima County",
+      "kind": "metro",
+      "fips": ["04019"],
+      "why": "Tucson and the University of Arizona: the state's second-largest county and its main Democratic vote, D+15 in 2024 and up from D+7 in 2012."
+    },
+    {
+      "key": "pinal",
+      "name": "Pinal County",
+      "kind": "exurbs",
+      "fips": ["04021"],
+      "why": "The fast-growing exurban county between Phoenix and Tucson (San Tan Valley, Maricopa city, Casa Grande). Reliably Republican, R+16 to R+22 in every election since 2012, with fewer college graduates than either metro."
+    },
+    {
+      "key": "northern-arizona",
+      "name": "Northern Arizona",
+      "kind": "special",
+      "fips": ["04005", "04017", "04001"],
+      "why": "Flagstaff and the Navajo, Hopi and White Mountain Apache lands. Apache County is under 20% white and Coconino has Northern Arizona University; both vote Democratic, but Apache fell from D+34 in 2020 to D+19 in 2024 and Navajo County moved from R+8 to R+17."
+    },
+    {
+      "key": "prescott-rim-country",
+      "name": "Prescott and the central highlands",
+      "kind": "region",
+      "fips": ["04025", "04007", "04009", "04011"],
+      "why": "Yavapai County (Prescott, Prescott Valley) is a large retiree destination that has voted R+29 to R+34 since 2012. Gila, Graham and Greenlee to its east are the old copper-mining counties, which have moved right; Greenlee went from R+10 in 2012 to R+41 in 2024."
+    },
+    {
+      "key": "colorado-river",
+      "name": "Mohave and La Paz counties",
+      "kind": "rural",
+      "fips": ["04015", "04012"],
+      "why": "The Colorado River retiree and snowbird towns (Lake Havasu City, Bullhead City, Kingman, Parker). The most Republican part of Arizona and getting more so: Mohave was R+42 in 2012 and R+56 in 2024."
+    },
+    {
+      "key": "border-counties",
+      "name": "Border counties",
+      "kind": "special",
+      "fips": ["04027", "04023", "04003"],
+      "why": "Yuma, Santa Cruz (Nogales) and Cochise (Sierra Vista, Douglas) line the Mexican border outside Tucson. Yuma and Santa Cruz are heavily Hispanic and swung hard to the right: Santa Cruz from D+47 in 2016 to D+19 in 2024, Yuma from R+1 to R+20."
+    }
+  ],
+  "notes": "Maricopa County is about 61% of the vote and whole counties cannot split it; that single very large area is unavoidable. Arizona has only 15 counties, so several areas are small groups. Judgement calls: (1) Border counties is a category area, not contiguous (Pima sits between Yuma and Santa Cruz), and it mixes D+19 Santa Cruz with R+20 Yuma and R+23 Cochise; what unites them is the border and the 2020-24 Hispanic swing. Cochise fits least well (military/retiree, steady at about R+20 since 2012) and could instead join the central highlands group through Graham. (2) Gila, Graham and Greenlee (1.4% together) are attached to Yavapai as a central/eastern highlands group; all four are contiguous and vote R+31 to R+44, but Prescott retirees and the copper towns are different economies, and Graham/Greenlee could alternatively go with Cochise as 'southeastern Arizona'. (3) Navajo County is half reservation and half Republican Mormon/retiree towns (Show Low, Snowflake) and votes R+17; it is kept with Coconino and Apache because that is the conventional tribal/northern grouping, which makes the area's combined lean much less Democratic than Coconino or Apache alone. (4) Yuma could be read as a Colorado River county with Mohave and La Paz; it is with the border group because it is 29% white and moved 19 points right from 2016 to 2024, unlike Mohave. The FiveThirtyEight Arizona geography piece could not be opened (redirects to a generic page), so it is not cited.",
+  "sources": [
+    {
+      "title": "The Political Geography of Arizona (Daily Kos, 2019)",
+      "url": "https://www.dailykos.com/stories/2019/8/22/1872645/-The-Political-Geography-of-Arizona",
+      "used_for": "Conventional grouping: Maricopa as about 60% of the vote, Pima and Coconino as the Democratic anchors, and Mohave, Yavapai, La Paz, Greenlee, Pinal as the Republican rural/exurban counties, with Mohave, La Paz and Greenlee moving right."
+    }
+  ]
+}

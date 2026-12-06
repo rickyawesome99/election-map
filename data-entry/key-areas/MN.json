@@ -1,0 +1,184 @@
+{
+  "state": "MN",
+  "areas": [
+    {
+      "key": "twin-cities-core",
+      "name": "Minneapolis and St. Paul",
+      "kind": "urban-core",
+      "fips": [
+        "27053",
+        "27123"
+      ],
+      "why": "Hennepin and Ramsey counties hold the two central cities and their inner suburbs; both vote Democratic by more than 40 points and Hennepin has moved about 15 points further Democratic since 2012."
+    },
+    {
+      "key": "twin-cities-suburbs",
+      "name": "Twin Cities suburbs",
+      "kind": "suburbs",
+      "fips": [
+        "27037",
+        "27003",
+        "27163",
+        "27139",
+        "27019"
+      ],
+      "why": "The five suburban counties of the seven-county metro. Dakota and Washington have gone from near-ties in 2012 to Democratic wins of 9 to 13 points, Carver and Scott have narrowed sharply, and blue-collar Anoka stays narrowly Republican."
+    },
+    {
+      "key": "twin-cities-exurbs",
+      "name": "Twin Cities exurbs",
+      "kind": "exurbs",
+      "fips": [
+        "27171",
+        "27141",
+        "27025",
+        "27059"
+      ],
+      "why": "Fast-growing commuter counties north and west of the metro with college shares of 21 to 34 percent. Unlike the inner suburbs they moved right after 2012 and now vote Republican by roughly 30 to 40 points."
+    },
+    {
+      "key": "arrowhead-iron-range",
+      "name": "Iron Range and the Arrowhead",
+      "kind": "region",
+      "fips": [
+        "27137",
+        "27017",
+        "27075",
+        "27031",
+        "27061",
+        "27071",
+        "27001"
+      ],
+      "why": "Duluth, the mining Range and the North Shore: the old union Democratic stronghold. St. Louis County fell from D+30 in 2012 to D+14 in 2024, and Itasca, Koochiching and Carlton flipped from Obama to Trump, while resort-heavy Cook has grown more Democratic."
+    },
+    {
+      "key": "southeast",
+      "name": "Rochester and southeast Minnesota",
+      "kind": "region",
+      "fips": [
+        "27109",
+        "27039",
+        "27045",
+        "27157",
+        "27169",
+        "27055",
+        "27049",
+        "27099",
+        "27047",
+        "27147",
+        "27131"
+      ],
+      "why": "Rochester's Olmsted County (Mayo Clinic, 49 percent college) has moved to D+11, while the surrounding river and farm counties, several of which Obama carried in 2012 (Mower, Freeborn, Winona, Fillmore), swung 15 to 35 points Republican."
+    },
+    {
+      "key": "southwest",
+      "name": "Mankato and southwest Minnesota",
+      "kind": "rural",
+      "fips": [
+        "27013",
+        "27103",
+        "27079",
+        "27161",
+        "27043",
+        "27091",
+        "27165",
+        "27015",
+        "27143",
+        "27085",
+        "27129",
+        "27127",
+        "27033",
+        "27063",
+        "27105",
+        "27133",
+        "27117",
+        "27101",
+        "27081",
+        "27083",
+        "27173",
+        "27073",
+        "27023",
+        "27151",
+        "27011"
+      ],
+      "why": "Corn and soybean country along the Minnesota River and the prairie to the South Dakota and Iowa lines. Mankato's Blue Earth and Nicollet counties are close to even; almost everything else votes Republican by 25 to 45 points after large swings since 2012."
+    },
+    {
+      "key": "central",
+      "name": "St. Cloud and central Minnesota",
+      "kind": "region",
+      "fips": [
+        "27145",
+        "27009",
+        "27097",
+        "27153",
+        "27095",
+        "27065",
+        "27115",
+        "27035",
+        "27021",
+        "27159",
+        "27057",
+        "27093",
+        "27067",
+        "27041",
+        "27121"
+      ],
+      "why": "St. Cloud, the Brainerd lakes and the heavily Catholic farm counties between them. It is the most Republican large region of the state (Morrison is R+56, Todd R+54 in 2024) and every county in it moved right after 2012."
+    },
+    {
+      "key": "northwest",
+      "name": "Red River Valley and the northwest",
+      "kind": "rural",
+      "fips": [
+        "27027",
+        "27119",
+        "27111",
+        "27005",
+        "27007",
+        "27167",
+        "27107",
+        "27087",
+        "27029",
+        "27113",
+        "27125",
+        "27089",
+        "27069",
+        "27135",
+        "27077",
+        "27155",
+        "27051",
+        "27149"
+      ],
+      "why": "Sugar-beet and wheat counties along the North Dakota border plus the lake and reservation counties behind them. Moorhead's Clay County and Bemidji's Beltrami are close; most of the rest shifted from competitive in 2012 to Republican margins of 20 to 50 points."
+    }
+  ],
+  "notes": "Judgement calls: (1) Aitkin is placed with the Arrowhead (it is in the Arrowhead development region and was near-even in 2012 like the Range counties) though it now votes like the central lakes counties. (2) Le Sueur and Mille Lacs are outlying Twin Cities metro counties by the federal definition but are placed with southwest and central Minnesota; the exurb group is limited to Wright, Sherburne, Chisago, Isanti. (3) Rice (Northfield/Faribault) and Goodhue could be called outer metro; kept with the southeast. (4) Pine could go with the Arrowhead or the exurbs; kept in central. (5) Grant, Stevens, Traverse sit on the line between northwest and southwest. Hubbard could go northwest with Beltrami. Web research was partial: several pages (FiveThirtyEight archive, Missouri Independent, Axios) redirected or returned 403, so county lists lean on the packet and on Wikipedia/270toWin pages that did open.",
+  "sources": [
+    {
+      "title": "Arrowhead Region - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Arrowhead_Region",
+      "used_for": "core (St. Louis, Lake, Cook, Carlton) and extended (Aitkin, Itasca, Koochiching) county lists"
+    },
+    {
+      "title": "Iron Range - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Iron_Range",
+      "used_for": "which counties hold the Mesabi, Vermilion and Cuyuna ranges"
+    },
+    {
+      "title": "Politics of Minnesota - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Politics_of_Minnesota",
+      "used_for": "five-region framing (central cities, suburbs, Iron Range, southeast, Greater Minnesota) and congressional-district county groups"
+    },
+    {
+      "title": "The Road to 270: Minnesota - 270toWin",
+      "url": "https://www.270towin.com/news/2020/08/10/the-road-270-minnesota_1080.html",
+      "used_for": "metro vs. outstate split and the southern, Iron Range and western sub-regions"
+    },
+    {
+      "title": "Driftless Area - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Driftless_Area",
+      "used_for": "Minnesota counties in the Driftless southeast"
+    }
+  ]
+}

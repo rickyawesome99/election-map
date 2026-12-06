@@ -6,7 +6,7 @@
     "node": "24.x"
   },
   "scripts": {
-    "dev": "next dev",
+    "dev": "NODE_OPTIONS=--max-old-space-size=4096 next dev",
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
@@ -14,6 +14,7 @@
     "refresh": "node scripts/refresh-polls.mjs",
     "export:model": "npx tsx --conditions=react-server scripts/exportModelCsv.ts",
     "export:county-tpl": "npx tsx --conditions=react-server scripts/exportCountyTplCsv.ts",
+    "key-areas": "python3 scripts/build-key-areas.py",
     "snapshot": "tsx --conditions=react-server scripts/saveForecastSnapshot.ts",
     "check-lock": "tsx --conditions=react-server scripts/saveForecastSnapshot.ts --check",
     "freeze-final-2026": "tsx --conditions=react-server scripts/freezeFinal2026.ts",

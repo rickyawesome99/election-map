@@ -1,0 +1,165 @@
+{
+  "state": "FL",
+  "areas": [
+    {
+      "key": "miami-dade",
+      "name": "Miami-Dade and the Keys",
+      "kind": "urban-core",
+      "fips": [
+        "12086",
+        "12087"
+      ],
+      "why": "Miami-Dade is 69.3% Hispanic, and its swing is the largest in the state: from D+23.7 in 2012 to R+11.4 in 2024, driven by Cuban, Venezuelan and other Hispanic voters. The Keys (Monroe) moved the same direction, from even to R+18.3."
+    },
+    {
+      "key": "broward-palm-beach",
+      "name": "Broward and Palm Beach",
+      "kind": "metro",
+      "fips": [
+        "12011",
+        "12099"
+      ],
+      "why": "The rest of the Gold Coast and the Democrats' remaining base: Black and Caribbean communities and Northeastern retirees. Both counties have slid since 2012, Broward from D+34.9 to D+17.0 and Palm Beach from D+17.0 to nearly even."
+    },
+    {
+      "key": "tampa-bay",
+      "name": "Tampa Bay",
+      "kind": "metro",
+      "fips": [
+        "12057",
+        "12103",
+        "12101",
+        "12053"
+      ],
+      "why": "The western end of the I-4 corridor and long the state's bellwether: Hillsborough and Pinellas voted Democratic in 2012 and narrowly Republican in 2024. Pasco and Hernando to the north, full of retirees and new subdivisions, swung about 19 and 29 points toward Republicans."
+    },
+    {
+      "key": "orlando",
+      "name": "Orlando area",
+      "kind": "metro",
+      "fips": [
+        "12095",
+        "12117",
+        "12097"
+      ],
+      "why": "The eastern end of the I-4 corridor, with a large Puerto Rican population. Orange is the most reliably Democratic big county left outside Broward (D+13.6); Seminole has edged left since 2012, while majority-Hispanic Osceola went from D+24.5 to R+1.4."
+    },
+    {
+      "key": "polk-heartland",
+      "name": "Polk and the Heartland",
+      "kind": "region",
+      "fips": [
+        "12105",
+        "12055",
+        "12049",
+        "12027",
+        "12093",
+        "12043",
+        "12051"
+      ],
+      "why": "Lakeland and the inland citrus, cattle and sugar counties south of I-4, with large Hispanic farmworker populations and no coastline. Polk moved from R+6.8 to R+20.7 between 2012 and 2024, and the small counties moved further still."
+    },
+    {
+      "key": "atlantic-coast",
+      "name": "Daytona, Space and Treasure coasts",
+      "kind": "region",
+      "fips": [
+        "12127",
+        "12035",
+        "12009",
+        "12061",
+        "12111",
+        "12085"
+      ],
+      "why": "The Atlantic coast between Jacksonville's orbit and Palm Beach: Daytona Beach, Cape Canaveral's aerospace economy and the retirement communities to the south. Volusia, Flagler and St. Lucie were swing counties in 2012 (R+1.2, R+7.4, D+7.9) and are now Republican by 9 to 28 points."
+    },
+    {
+      "key": "southwest",
+      "name": "Southwest Florida",
+      "kind": "region",
+      "fips": [
+        "12071",
+        "12021",
+        "12015",
+        "12115",
+        "12081"
+      ],
+      "why": "The Gulf coast from Bradenton to Naples, settled heavily by Midwestern retirees and one of the largest Republican vote sources in the state. Every county has become more Republican since 2012, Charlotte and Lee most of all."
+    },
+    {
+      "key": "jacksonville",
+      "name": "Jacksonville and the First Coast",
+      "kind": "metro",
+      "fips": [
+        "12031",
+        "12109",
+        "12019",
+        "12089",
+        "12003"
+      ],
+      "why": "Duval County is one of the few places in Florida that moved toward Democrats, from R+3.6 in 2012 to R+1.5 in 2024, with a 28.2% Black population and a large Navy presence. The suburban counties around it, led by fast-growing St. Johns, are Republican by 30 points or more."
+    },
+    {
+      "key": "villages-nature-coast",
+      "name": "The Villages and the retiree belt",
+      "kind": "exurbs",
+      "fips": [
+        "12083",
+        "12119",
+        "12069",
+        "12017"
+      ],
+      "why": "Ocala, The Villages and the retirement communities north-west of Orlando, among the oldest electorates in the country. Marion and Citrus moved 15 and 24 points toward Republicans after 2012, and the area's fast growth keeps adding to its Republican margin."
+    },
+    {
+      "key": "panhandle-north-florida",
+      "name": "Panhandle and North Florida",
+      "kind": "region",
+      "fips": [
+        "12033",
+        "12113",
+        "12091",
+        "12131",
+        "12005",
+        "12059",
+        "12133",
+        "12063",
+        "12013",
+        "12045",
+        "12073",
+        "12039",
+        "12129",
+        "12065",
+        "12079",
+        "12123",
+        "12077",
+        "12037",
+        "12047",
+        "12121",
+        "12067",
+        "12029",
+        "12023",
+        "12041",
+        "12075",
+        "12001",
+        "12125",
+        "12007",
+        "12107"
+      ],
+      "why": "Pensacola to the Big Bend and the inland counties south to Gainesville. The military and beach counties of the western Panhandle and the rural counties are among the most Republican in the state; Tallahassee (Leon), Gainesville (Alachua) and majority-Black Gadsden are the Democratic exceptions."
+    }
+  ],
+  "notes": "Eleven areas (Florida is one of the states allowed 10-12). Judgement calls: (1) 'Big Bend and North Florida' deliberately mixes Leon/Alachua/Gadsden (D+21 to D+31) with rural counties at R+40 to R+76, which breaks the 40-point guideline. The alternative is a non-contiguous 'Tallahassee and Gainesville' area (Leon, Gadsden, Alachua, about 2.9% of the vote) with the rural counties (about 2%) merged into the Panhandle; a reviewer may prefer that. (2) The I-4 corridor is split into Tampa Bay, the Orlando area and Polk rather than kept as one area of roughly 30%; Polk is grouped with the Heartland counties to its south. (3) Volusia and Flagler (I-4 corridor / Orlando media market by many definitions) are grouped with Brevard and the Treasure Coast as an Atlantic-coast area; that area is a string of four separate metros and its name is the least conventional here. St. Lucie and Martin could instead go with Palm Beach. (4) Lake County is part of the federal Orlando metro but is placed with The Villages/Ocala group on its age profile and lean (R+24.7); Hernando is kept with Tampa Bay though it also fits the retiree belt; Citrus is in the retiree belt. (5) Monroe (the Keys, 0.4%) rides with Miami-Dade. (6) Panhandle follows the ten counties west of the Apalachicola; Liberty and Franklin go with the Big Bend. Levy and Putnam are at the southern edge of North Florida. (7) Hendry and Glades could go with Southwest Florida (Fort Myers media market) rather than the Heartland. Fetch failures: FiveThirtyEight's 'The Political Geography of Florida' now redirects to an ABC News landing page and could not be read; not cited. Reviewer change (10-area cap): merged Panhandle + Big Bend and North Florida into Panhandle and North Florida.",
+  "sources": [
+    {
+      "title": "Florida Panhandle - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Florida_Panhandle",
+      "used_for": "ten always-included Panhandle counties west of the Apalachicola; Big Bend counties"
+    },
+    {
+      "title": "I-4 corridor - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/I-4_corridor",
+      "used_for": "the six counties along I-4 (Hillsborough, Polk, Osceola, Orange, Seminole, Volusia) and its swing-region role"
+    }
+  ]
+}

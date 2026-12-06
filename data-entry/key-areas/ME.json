@@ -1,0 +1,90 @@
+{
+  "state": "ME",
+  "areas": [
+    {
+      "key": "greater-portland",
+      "name": "Greater Portland",
+      "kind": "urban-core",
+      "fips": [
+        "23005"
+      ],
+      "why": "Cumberland County is the state's largest and best-educated county (53% college) and its Democratic base, casting about 24% of the vote at D+32.8. Its margin grew from D+26 in 2012 and 2016 to D+36 in 2020 and 2024 while most of the state moved the other way."
+    },
+    {
+      "key": "york-county",
+      "name": "York County",
+      "kind": "suburbs",
+      "fips": [
+        "23031"
+      ],
+      "why": "The southern tip of the state, in the Portland metro and tied to the New Hampshire and Boston job markets, with Democratic coastal towns and more Republican inland ones. It leans D+9.5, well short of Cumberland, and swung from D+16 in 2012 to D+5 in 2016 before settling near D+10."
+    },
+    {
+      "key": "midcoast",
+      "name": "Midcoast and Hancock County",
+      "kind": "region",
+      "fips": [
+        "23023",
+        "23015",
+        "23013",
+        "23027",
+        "23009"
+      ],
+      "why": "The coastal counties from Bath to Bar Harbor: older, tourism and fishing economies, around 40% college, and Democratic in every presidential race since 2012. Margins here in 2024 were within a few points of 2012's in every county but Waldo, unlike the interior, where they collapsed."
+    },
+    {
+      "key": "central-maine",
+      "name": "Lewiston-Auburn and Augusta",
+      "kind": "small-metros",
+      "fips": [
+        "23001",
+        "23011"
+      ],
+      "why": "Androscoggin and Kennebec are the old mill cities and the state capital, the closest thing Maine has to swing counties: both went for Obama by about 13 points in 2012 and both have leaned Republican by single digits since 2016, apart from a narrow Biden win in Kennebec."
+    },
+    {
+      "key": "bangor-area",
+      "name": "Bangor and Piscataquis County",
+      "kind": "metro",
+      "fips": [
+        "23019",
+        "23021"
+      ],
+      "why": "Penobscot County is the hub of the 2nd District, with Bangor and the University of Maine offsetting a Republican rural ring; Piscataquis to its north is the state's most Republican county. Penobscot moved from D+3 in 2012 to R+11 in 2024."
+    },
+    {
+      "key": "western-mountains",
+      "name": "Western mountains",
+      "kind": "rural",
+      "fips": [
+        "23017",
+        "23007",
+        "23025"
+      ],
+      "why": "Oxford, Franklin and Somerset are paper-mill, logging and ski country along the New Hampshire and Quebec borders. All three voted for Obama in 2012 (Franklin by 18 points) and all three have voted Republican since 2016."
+    },
+    {
+      "key": "aroostook-washington",
+      "name": "Aroostook and Washington counties",
+      "kind": "rural",
+      "fips": [
+        "23003",
+        "23029"
+      ],
+      "why": "The far north and far east: potato farming, forestry, blueberries and fishing, with the state's two lowest median incomes. Both voted for Obama in 2012 and went Republican by about 25 points in 2024; Aroostook's 34-point change is the largest in the state."
+    }
+  ],
+  "notes": "Maine votes by town, and the real line runs between coastal towns and inland ones inside several counties, so every county grouping loses something. Judgement calls: (1) Hancock is conventionally 'Down East' with Washington County, but it votes D+12 against Washington's R+20 and has held steady since 2012, so it is grouped with the Midcoast; Washington is paired with Aroostook, which it borders and moves with. (2) Piscataquis (1.2% of the vote) could sit with Penobscot, with Somerset in the western mountains, or with Aroostook; it is in the Bangor area because it borders Penobscot and Dover-Foxcroft looks to Bangor. (3) Sagadahoc is an outlying county of the Portland metro but is kept with the Midcoast (Bath, Brunswick's neighbours) as the Daily Kos series does. (4) Cumberland and York together would be 40% of the vote and differ by 23 points of lean, so they are separate. The Daily Kos series (2013) used six regions: SW (York, Cumberland), Mid-Coast (Sagadahoc, Lincoln, Knox, Waldo), Central (Androscoggin, Kennebec), Down East (Hancock, Washington), NW (Oxford, Franklin, Somerset), North (Piscataquis, Penobscot, Aroostook); this file follows it except for the Hancock/Washington and Aroostook changes above.",
+  "sources": [
+    {
+      "title": "Political Geography of Maine Part 1: Southwest Maine (Daily Kos, 2013)",
+      "url": "https://www.dailykos.com/stories/2013/6/19/1217096/-Political-Geography-of-Maine-Part-1-Southwest-Maine",
+      "used_for": "Six-region county grouping of Maine; the coastal/inland split inside York and Cumberland."
+    },
+    {
+      "title": "Maine's shift toward Republicans runs from Portland to rural places (Bangor Daily News, 2026)",
+      "url": "https://www.bangordailynews.com/2026/03/12/politics/elections/maines-shift-toward-republicans-joam40zk0w/",
+      "used_for": "Registration shifts by county: Aroostook, Somerset, Washington and Piscataquis moving most toward Republicans; Kennebec and Oxford flipping; Democratic gains confined to coastal towns."
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "state": "LA",
+  "areas": [
+    {
+      "key": "new-orleans",
+      "name": "New Orleans",
+      "kind": "urban-core",
+      "fips": [
+        "22071"
+      ],
+      "why": "Orleans Parish is majority Black and the most Democratic parish in the state by a wide margin (D+67 in 2024, D+63 in 2012)."
+    },
+    {
+      "key": "new-orleans-suburbs",
+      "name": "New Orleans suburbs",
+      "kind": "suburbs",
+      "fips": [
+        "22051",
+        "22075",
+        "22087"
+      ],
+      "why": "Jefferson Parish, the state's second-largest vote, has diversified (about 19% Hispanic, 25% Black) and narrowed from R+18 in 2012 to R+13 in 2024. St. Bernard and Plaquemines downriver are smaller and more Republican."
+    },
+    {
+      "key": "northshore",
+      "name": "The Northshore",
+      "kind": "suburbs",
+      "fips": [
+        "22103",
+        "22105",
+        "22117"
+      ],
+      "why": "The parishes north of Lake Pontchartrain. St. Tammany is the affluent, mostly white Republican stronghold of the New Orleans area (R+44 in 2024, down from R+52 in 2012); Tangipahoa and Washington have moved the other way, each about 10 points more Republican than in 2012."
+    },
+    {
+      "key": "baton-rouge",
+      "name": "Baton Rouge",
+      "kind": "urban-core",
+      "fips": [
+        "22033"
+      ],
+      "why": "The capital and LSU, the largest parish by votes. About 44% Black and 39% college-educated, it votes Democratic by about 10 points and has edged left since 2012 (D+5 to D+11)."
+    },
+    {
+      "key": "baton-rouge-suburbs",
+      "name": "Baton Rouge suburbs",
+      "kind": "suburbs",
+      "fips": [
+        "22005",
+        "22037",
+        "22063",
+        "22077",
+        "22091",
+        "22125"
+      ],
+      "why": "Livingston (R+69) and Ascension (R+34) hold most of the vote and are the Republican counterweight to the city. The smaller Felicianas, St. Helena and Pointe Coupee have large Black populations and have drifted Republican since 2012."
+    },
+    {
+      "key": "river-parishes",
+      "name": "River Parishes",
+      "kind": "special",
+      "fips": [
+        "22007",
+        "22047",
+        "22089",
+        "22093",
+        "22095",
+        "22121"
+      ],
+      "why": "The Mississippi River industrial corridor between Baton Rouge and New Orleans, with petrochemical plants and large Black populations. St. John is solidly Democratic (D+29); St. James and Iberville, Democratic in 2012, were essentially tied in 2024."
+    },
+    {
+      "key": "acadiana",
+      "name": "Acadiana and the bayou parishes",
+      "kind": "region",
+      "fips": [
+        "22001",
+        "22039",
+        "22045",
+        "22055",
+        "22057",
+        "22097",
+        "22099",
+        "22101",
+        "22109",
+        "22113"
+      ],
+      "why": "Cajun country: Lafayette and its surrounding parishes plus Houma-Thibodaux. Catholic, oil-and-gas and once a base for conservative Democrats, it has moved steadily Republican: Lafourche went from R+49 in 2012 to R+62, St. Martin from R+25 to R+41, St. Landry from R+4 to R+19."
+    },
+    {
+      "key": "southwest",
+      "name": "Southwest Louisiana",
+      "kind": "region",
+      "fips": [
+        "22003",
+        "22011",
+        "22019",
+        "22023",
+        "22053"
+      ],
+      "why": "Lake Charles and its petrochemical and LNG economy, with rural parishes around it. Calcasieu moved from R+29 in 2012 to R+40 in 2024; the smaller parishes vote Republican by 60 points or more."
+    },
+    {
+      "key": "central",
+      "name": "Central Louisiana",
+      "kind": "region",
+      "fips": [
+        "22009",
+        "22025",
+        "22029",
+        "22043",
+        "22059",
+        "22079",
+        "22115",
+        "22127"
+      ],
+      "why": "Alexandria (Rapides) and the piney-woods parishes around it, including Fort Polk in Vernon. Protestant and heavily Republican outside Alexandria: Grant and LaSalle vote Republican by about 77 to 83 points."
+    },
+    {
+      "key": "north",
+      "name": "North Louisiana",
+      "kind": "region",
+      "fips": [
+        "22013",
+        "22015",
+        "22017",
+        "22021",
+        "22027",
+        "22031",
+        "22035",
+        "22041",
+        "22049",
+        "22061",
+        "22065",
+        "22067",
+        "22069",
+        "22073",
+        "22081",
+        "22083",
+        "22085",
+        "22107",
+        "22111",
+        "22119",
+        "22123"
+      ],
+      "why": "Shreveport-Bossier, Monroe and Ruston along I-20, with pine hills between them and the Mississippi Delta parishes in the east. Culturally closer to the Protestant Deep South than to south Louisiana and sharply split by race: Caddo (Shreveport) is narrowly Democratic and East Carroll and Madison are majority-Black Democratic parishes, while white rural parishes vote Republican by 50 to 70 points."
+    }
+  ],
+  "notes": "Ten areas, one more than the usual ceiling because both big metros need a core/suburb split and the River Parishes are distinct; built from the state's planning regions (regions 5, 6 and 7+8 are used whole for Southwest, Central and North) with the two big metros cut into core and suburbs. Judgement calls: (1) 'River Parishes' is drawn wider than the usual three (St. Charles, St. John, St. James) to reach 4.8% of the vote, adding Assumption, Iberville and West Baton Rouge, the other river industrial parishes with large Black populations; St. Charles (R+32) votes more like a New Orleans suburb and could move there, and Ascension, sometimes called a River Parish, is kept with the Baton Rouge suburbs because it votes like one. (2) The Northshore is separated from the south-shore suburbs because St. Tammany (R+44) and Jefferson (R+13) are very different; Tangipahoa and Washington are Florida Parishes that could instead sit with the Baton Rouge suburbs. (3) Lafourche and Terrebonne are folded into Acadiana (they are among the 22 legally designated Acadiana parishes) rather than made a separate 4.2% bayou area. (4) North Louisiana is one 18% area; it could be split into Shreveport-Bossier (state region 7, about 11.8%) and Monroe and the Delta (region 8, about 6.4%). St. Helena and the Felicianas lean much less Republican than Livingston but are too small to stand alone.",
+  "sources": [
+    {
+      "title": "Louisiana State Planning Regions by Parish (Division of Administration)",
+      "url": "https://doa.louisiana.gov/media/gqfhp5vf/louisiana-state-planning-regions-by-parish.docx",
+      "used_for": "Parish lists for the eight state planning regions; basis for Southwest, Central, North and Acadiana."
+    },
+    {
+      "title": "Acadiana - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Acadiana",
+      "used_for": "The 22 Acadiana parishes and the River Parishes definition (St. Charles, St. James, St. John, sometimes Ascension)."
+    },
+    {
+      "title": "Florida Parishes - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Florida_Parishes",
+      "used_for": "The eight Florida Parishes, used to place Tangipahoa, Washington, St. Helena, Livingston and the Felicianas."
+    }
+  ]
+}

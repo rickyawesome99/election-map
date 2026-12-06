@@ -1,0 +1,181 @@
+{
+  "state": "MI",
+  "areas": [
+    {
+      "key": "detroit-wayne",
+      "name": "Detroit and Wayne County",
+      "kind": "urban-core",
+      "fips": [
+        "26163"
+      ],
+      "why": "Wayne County is the Democrats' biggest source of votes, and the least white large county in the state (47.9% white). Its margin has fallen from D+46.8 in 2012 to D+29.0 in 2024."
+    },
+    {
+      "key": "oakland",
+      "name": "Oakland County",
+      "kind": "suburbs",
+      "fips": [
+        "26125"
+      ],
+      "why": "The affluent, college-educated suburbs north of Detroit (51% college). Once Republican, Oakland has kept moving toward Democrats: D+8.1 in 2012, D+10.6 in 2024."
+    },
+    {
+      "key": "macomb",
+      "name": "Macomb County",
+      "kind": "suburbs",
+      "fips": [
+        "26099"
+      ],
+      "why": "The blue-collar suburban county analysts watch as the home of the Reagan Democrats and then the Obama-Trump voter: D+4.0 in 2012, R+13.7 in 2024."
+    },
+    {
+      "key": "ann-arbor",
+      "name": "Ann Arbor",
+      "kind": "urban-core",
+      "fips": [
+        "26161"
+      ],
+      "why": "Washtenaw County, home of the University of Michigan, is the most Democratic and best-educated county in the state (58.7% college) and is still moving left: D+35.9 in 2012, D+44.4 in 2024."
+    },
+    {
+      "key": "exurbs-thumb",
+      "name": "Detroit exurbs and the Thumb",
+      "kind": "exurbs",
+      "fips": [
+        "26093",
+        "26115",
+        "26147",
+        "26087",
+        "26151",
+        "26063",
+        "26157"
+      ],
+      "why": "The heavily white, Republican outer ring of Metro Detroit (Livingston, Monroe, St. Clair, Lapeer) and the farm counties of the Thumb beyond it. Livingston has been steadily Republican; Monroe and St. Clair were close in 2012 (D+1.0 and R+7.1) and are now R+27 and R+35."
+    },
+    {
+      "key": "flint-tri-cities",
+      "name": "Flint and the Tri-Cities",
+      "kind": "region",
+      "fips": [
+        "26049",
+        "26145",
+        "26017",
+        "26111",
+        "26155"
+      ],
+      "why": "The auto-industry cities along I-75 with a long history of Democratic labor support. Genesee has gone from D+28.2 in 2012 to D+4.2 in 2024, Saginaw from D+11.9 to R+3.3 and Bay from D+5.5 to R+14.7."
+    },
+    {
+      "key": "lansing",
+      "name": "Lansing area",
+      "kind": "metro",
+      "fips": [
+        "26065",
+        "26045",
+        "26037"
+      ],
+      "why": "The state capital and Michigan State University make Ingham County solidly Democratic (D+29.7 in 2024), with suburban Eaton and Clinton closely divided. The area has moved little since 2012."
+    },
+    {
+      "key": "west-michigan",
+      "name": "Grand Rapids and West Michigan",
+      "kind": "region",
+      "fips": [
+        "26081",
+        "26139",
+        "26121",
+        "26005",
+        "26015",
+        "26067",
+        "26117",
+        "26123",
+        "26127"
+      ],
+      "why": "The historically Republican, Dutch Reformed west side of the state. Kent County (Grand Rapids) flipped from R+7.7 in 2012 to D+5.4 in 2024 and Ottawa narrowed from R+34.3 to R+20.4, while industrial Muskegon went from D+17.8 to R+1.8."
+    },
+    {
+      "key": "southern-southwest",
+      "name": "Southwest and southern Michigan",
+      "kind": "region",
+      "fips": [
+        "26077",
+        "26021",
+        "26159",
+        "26027",
+        "26149",
+        "26025",
+        "26023",
+        "26059",
+        "26075",
+        "26091"
+      ],
+      "why": "The I-94 corridor and the Indiana and Ohio border counties: Democratic Kalamazoo (D+17.7), closely divided Berrien, and small manufacturing cities such as Jackson and Battle Creek that were near even in 2012 and are now firmly Republican."
+    },
+    {
+      "key": "northern-michigan",
+      "name": "Northern Michigan and the UP",
+      "kind": "rural",
+      "fips": [
+        "26055",
+        "26073",
+        "26047",
+        "26107",
+        "26057",
+        "26165",
+        "26105",
+        "26089",
+        "26029",
+        "26035",
+        "26007",
+        "26009",
+        "26031",
+        "26143",
+        "26137",
+        "26069",
+        "26051",
+        "26101",
+        "26133",
+        "26019",
+        "26129",
+        "26079",
+        "26011",
+        "26113",
+        "26141",
+        "26039",
+        "26001",
+        "26085",
+        "26119",
+        "26135",
+        "26103",
+        "26041",
+        "26061",
+        "26033",
+        "26043",
+        "26109",
+        "26053",
+        "26097",
+        "26071",
+        "26003",
+        "26153",
+        "26013",
+        "26131",
+        "26095",
+        "26083"
+      ],
+      "why": "The northern Lower Peninsula from Mount Pleasant to the Mackinac Bridge, and the Upper Peninsula. Rural and Republican, with exceptions in the resort counties around Traverse City and in Marquette, the UP's university county."
+    }
+  ],
+  "notes": "Eleven areas; Michigan's vote is spread over many mid-sized metros. Judgement calls: (1) 'Detroit exurbs and the Thumb' combines Bridge Michigan's Thumb (St. Clair, Sanilac, Lapeer, Huron, Tuscola) with Livingston and Monroe, the other two Republican outer-ring counties. Livingston and Monroe do not touch the rest of the group (Oakland, Macomb, Wayne and Washtenaw sit between), so this is the state's one non-contiguous area. Livingston is much better educated and richer than the rest but leans the same (R+25). Alternatives: Monroe to the southern area next to Lenawee; Livingston with Lansing. (2) Bridge puts Shiawassee and Monroe in an 'I-75 corridor' with Genesee, Saginaw and Bay; Shiawassee is kept there, Monroe is not. Midland (Republican, Dow Chemical, steady since 2012) is included as one of the Tri-Cities though it does not share the Obama-to-Trump swing. (3) The southern/southwest area mixes Kalamazoo (D+17) with Hillsdale (R+50); it could be split into Southwest (Kalamazoo, Berrien, Van Buren, Cass, St. Joseph, 5.8%) and the southern tier (Calhoun, Branch, Hillsdale, Jackson, Lenawee, 4.5%). Bridge instead groups Kalamazoo and Berrien with West Michigan and Jackson/Lenawee/Hillsdale with Lansing. (4) Isabella, Gratiot, Mecosta and Clare are often called Mid-Michigan; they are placed in Northern Lower Michigan (Bridge's 'Up North' runs from Midland north). (5) The Upper Peninsula is about 3% of the vote, at the floor, but is always treated on its own. EPIC-MRA's regional crosstab definitions were not found. Reviewer change (10-area cap): merged Northern Lower Michigan + Upper Peninsula into Northern Michigan and the UP.",
+  "sources": [
+    {
+      "title": "Six Michigan regions view politics far differently. They may decide election (Bridge Michigan)",
+      "url": "https://bridgemi.com/michigan-government/six-michigan-regions-view-politics-far-differently-they-may-decide-election",
+      "used_for": "County lists for Metro Detroit, the Thumb, the I-75 corridor, Tri-state/Central and West/Southwest, and the description of Up North"
+    },
+    {
+      "title": "The 'blue wall' crumbled: Michigan a swing state again, maps show how it evolved (Bridge Michigan)",
+      "url": "https://bridgemi.com/michigan-politics/blue-wall-crumbled-michigan-swing-state-again-maps-show-how-it-evolved/",
+      "used_for": "Which northern and central counties flipped from Democratic to Republican, and that only Leelanau and Marquette voted Democratic in the north in 2024"
+    }
+  ]
+}

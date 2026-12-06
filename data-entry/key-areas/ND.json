@@ -1,0 +1,122 @@
+{
+  "state": "ND",
+  "areas": [
+    {
+      "key": "fargo",
+      "name": "Fargo",
+      "kind": "urban-core",
+      "fips": [
+        "38017"
+      ],
+      "why": "Cass County casts about a quarter of the state's vote and is its least Republican large county (R+8.4 in 2024, R+2.7 in 2020), with the highest college share in the state. It is the one place where statewide Democrats can still run close."
+    },
+    {
+      "key": "red-river-valley",
+      "name": "Grand Forks and the Red River Valley",
+      "kind": "region",
+      "fips": [
+        "38035",
+        "38077",
+        "38097",
+        "38099",
+        "38067",
+        "38091",
+        "38073",
+        "38081",
+        "38003",
+        "38063",
+        "38039"
+      ],
+      "why": "The farm counties along the Minnesota line plus the university city of Grand Forks: the old Democratic-NPL base outside Fargo. Ransom, Sargent and Steele voted for Obama in 2012 and Grand Forks was R+3.4 that year; by 2024 the whole strip was R+18 to R+53."
+    },
+    {
+      "key": "bismarck-mandan",
+      "name": "Bismarck-Mandan",
+      "kind": "metro",
+      "fips": [
+        "38015",
+        "38059"
+      ],
+      "why": "The capital and its twin city across the Missouri. Solidly Republican government-and-energy-services metro (Burleigh R+43.2, Morton R+53.8 in 2024), far to the right of Fargo despite a similar college share in Burleigh."
+    },
+    {
+      "key": "minot",
+      "name": "Minot and the north central",
+      "kind": "region",
+      "fips": [
+        "38101",
+        "38049",
+        "38075",
+        "38009",
+        "38069"
+      ],
+      "why": "Minot, its Air Force base and the farm counties around it. Ward County moved from R+30.6 in 2012 to R+47.4 in 2024; the surrounding counties are R+54 to R+68."
+    },
+    {
+      "key": "western-oil-patch",
+      "name": "Western oil and coal country",
+      "kind": "region",
+      "fips": [
+        "38105",
+        "38089",
+        "38053",
+        "38061",
+        "38025",
+        "38007",
+        "38023",
+        "38013",
+        "38011",
+        "38087",
+        "38033",
+        "38041",
+        "38001",
+        "38037",
+        "38057",
+        "38065",
+        "38055"
+      ],
+      "why": "The Bakken oil counties around Williston and Dickinson, the Badlands ranch counties and the lignite coal counties along the Missouri (Mercer, Oliver, McLean). The most Republican part of the state: Williams, Stark, McKenzie and Mercer were all R+65 to R+70 in 2024, up from the mid-to-high 40s in 2012."
+    },
+    {
+      "key": "reservation-counties",
+      "name": "Reservation counties",
+      "kind": "special",
+      "fips": [
+        "38079",
+        "38085",
+        "38005"
+      ],
+      "why": "Turtle Mountain (Rolette), Standing Rock (Sioux) and Spirit Lake (Benson): the state's three Native-majority counties. Rolette and Sioux are the only counties Democrats carry for president; Benson went from D+17.0 in 2012 to R+18.4 in 2024. Small in votes but the state's only Democratic geography."
+    },
+    {
+      "key": "rural-centre",
+      "name": "Rural central North Dakota",
+      "kind": "rural",
+      "fips": [
+        "38093",
+        "38071",
+        "38021",
+        "38045",
+        "38103",
+        "38031",
+        "38027",
+        "38043",
+        "38047",
+        "38051",
+        "38029",
+        "38083",
+        "38095",
+        "38019"
+      ],
+      "why": "Jamestown, Devils Lake and the wheat and cattle counties between the Red River Valley and the Missouri, including the German-Russian counties of the south centre (Emmons, Logan, McIntosh, all R+65 or more). Stutsman County moved from R+22.0 in 2012 to R+44.6 in 2024."
+    }
+  ],
+  "notes": "Web sources gave only a coarse east/west picture; county assignments rest on the packet and general knowledge of the state's planning regions. Judgement calls: (1) Barnes, Nelson and Griggs are not on the Red River but vote like the valley's outer counties (R+28 to R+48) and are placed there rather than with the rural centre; Griggs is the weakest fit. (2) Mountrail holds much of the Fort Berthold reservation (56% white) but votes R+43 and is the core of the Bakken, so it stays in the oil patch; McLean, Dunn, McKenzie and Mercer also hold parts of Fort Berthold. (3) The reservation area is non-contiguous and Benson (R+18) now leans opposite to Rolette and Sioux; it is kept because Spirit Lake makes it demographically alike and it was Democratic through 2012. (4) Oliver is in the Bismarck metro but is a coal county voting like Mercer, so it is in the west. (5) Cavalier and Towner could equally sit with the valley or with Minot. FiveThirtyEight's North Dakota oil article could not be opened (redirects to ABC News).",
+  "sources": [
+    {
+      "title": "The Road to 270: North Dakota - 270toWin",
+      "url": "https://270towin.com/news/2019/12/30/the-road-to-270-north-dakota_924.html",
+      "used_for": "East (Fargo, Grand Forks) as the Democrats' best ground, increasingly Republican west tied to the Bakken boom, Rolette and Sioux as the Native-majority Democratic counties"
+    }
+  ]
+}

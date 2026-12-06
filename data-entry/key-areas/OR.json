@@ -1,0 +1,118 @@
+{
+  "state": "OR",
+  "areas": [
+    {
+      "key": "portland",
+      "name": "Portland (Multnomah County)",
+      "kind": "urban-core",
+      "fips": [
+        "41051"
+      ],
+      "why": "The state's largest county and its Democratic anchor, D+54.7 in 2012 and D+61.6 in 2024."
+    },
+    {
+      "key": "portland-suburbs",
+      "name": "Washington and Clackamas counties",
+      "kind": "suburbs",
+      "fips": [
+        "41067",
+        "41005"
+      ],
+      "why": "Portland's two big suburban counties, where statewide races are usually decided. College-educated Washington County has moved from D+17.4 in 2012 to D+33.7 in 2024; Clackamas stays the closer of the two at D+9.8."
+    },
+    {
+      "key": "eugene-corvallis",
+      "name": "Eugene and Corvallis",
+      "kind": "small-metros",
+      "fips": [
+        "41039",
+        "41003"
+      ],
+      "why": "The University of Oregon and Oregon State counties at the south end of the Willamette Valley, reliably Democratic (Lane D+22.9, Benton D+39.3 in 2024)."
+    },
+    {
+      "key": "mid-willamette-valley",
+      "name": "Mid-Willamette Valley",
+      "kind": "region",
+      "fips": [
+        "41047",
+        "41053",
+        "41071",
+        "41043"
+      ],
+      "why": "Salem and the farm and mill counties around it. Marion (29% Hispanic), Polk and Yamhill lean Republican by single digits; Linn is the valley's conservative county at R+24.3 in 2024."
+    },
+    {
+      "key": "coast-lower-columbia",
+      "name": "Coast and lower Columbia",
+      "kind": "rural",
+      "fips": [
+        "41007",
+        "41057",
+        "41041",
+        "41011",
+        "41015",
+        "41009"
+      ],
+      "why": "Timber, fishing and tourism counties along the Pacific and the lower Columbia River. Once Democratic, they have moved right since 2012: Columbia went from D+5.2 to R+13.8 and Coos from R+6.4 to R+19.9, while Lincoln and Clatsop still vote Democratic."
+    },
+    {
+      "key": "southern-oregon",
+      "name": "Southern Oregon",
+      "kind": "region",
+      "fips": [
+        "41029",
+        "41033",
+        "41019",
+        "41035"
+      ],
+      "why": "Medford, Grants Pass, Roseburg and Klamath Falls. Jackson County is competitive (R+6.4 in 2024) thanks to Ashland and Medford; Josephine, Douglas and Klamath are deeply Republican."
+    },
+    {
+      "key": "bend",
+      "name": "Bend (Deschutes County)",
+      "kind": "metro",
+      "fips": [
+        "41017"
+      ],
+      "why": "A fast-growing, college-educated resort metro that flipped from R+6.7 in 2012 to D+10.4 in 2024, the one place east of the Cascades moving toward Democrats."
+    },
+    {
+      "key": "eastern-oregon",
+      "name": "Eastern Oregon and the Gorge",
+      "kind": "rural",
+      "fips": [
+        "41027",
+        "41065",
+        "41055",
+        "41021",
+        "41049",
+        "41059",
+        "41061",
+        "41063",
+        "41001",
+        "41045",
+        "41023",
+        "41025",
+        "41037",
+        "41069",
+        "41013",
+        "41031"
+      ],
+      "why": "Ranch, wheat and irrigated-farm counties east of the Cascades, the most Republican part of the state (several counties R+50 or more) and the home of the Greater Idaho movement. Hood River (D+35.5 in 2024) and swingy Wasco in the Columbia Gorge are the exceptions."
+    }
+  ],
+  "notes": "Judgement calls: (1) Columbia County is in the Portland metro but votes and moves like the coast's timber counties (D+5.2 in 2012 to R+13.8 in 2024), so it is grouped with the coast rather than the suburbs. (2) Yamhill is also federally Portland-metro but is conventionally mid-valley and votes like Polk and Marion. (3) Crook and Jefferson are Central Oregon by the usual definition but lean R+52 and R+30 against Deschutes at D+5, so Deschutes stands alone and they go east. (4) Hood River (lean D+32, 0.6% of the vote) is far out of line with the rest of the eastern group but too small to stand alone; a reviewer might move it. (5) Klamath is in Southern Oregon per Wikipedia though it lies east of the Cascades; Lake goes east. Coos and Curry kept with the coast rather than Southern Oregon.",
+  "sources": [
+    {
+      "title": "Oregon Political Geography 201: Acres Don't Vote (Daily Kos)",
+      "url": "https://www.dailykos.com/story/2013/06/30/1197371/-Oregon-Political-Geography-201-Acres-Don-t-Vote",
+      "used_for": "Six-region county scheme: Coast, Southern Oregon, Eastern Oregon, Upper and Mid Willamette Valley, Portland metro"
+    },
+    {
+      "title": "List of regions of Oregon - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/List_of_regions_of_Oregon",
+      "used_for": "County lists for Southern, Central and Eastern Oregon and the Columbia Gorge"
+    }
+  ]
+}

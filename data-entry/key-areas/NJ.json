@@ -1,0 +1,90 @@
+{
+  "state": "NJ",
+  "areas": [
+    {
+      "key": "urban-core",
+      "name": "Newark and Hudson County",
+      "kind": "urban-core",
+      "fips": [
+        "34013",
+        "34017",
+        "34039"
+      ],
+      "why": "Essex, Hudson and Union: the dense, majority-minority cities across from Manhattan and the state's largest Democratic vote bank. All three shifted toward Republicans from 2016 to 2024, Hudson the most (D+52.4 to D+28.1)."
+    },
+    {
+      "key": "bergen-passaic",
+      "name": "Bergen and Passaic",
+      "kind": "suburbs",
+      "fips": [
+        "34003",
+        "34031"
+      ],
+      "why": "The northeastern suburbs along the New York line. Both swung hard right in 2024: Bergen from D+13.3 in 2016 to D+3.4, and heavily Hispanic Passaic from D+22.5 to R+2.9."
+    },
+    {
+      "key": "northwest",
+      "name": "Northwest Jersey",
+      "kind": "exurbs",
+      "fips": [
+        "34027",
+        "34037",
+        "34041",
+        "34019"
+      ],
+      "why": "Morris, Sussex, Warren and Hunterdon: affluent outer suburbs and hill country, the Republican base in North Jersey. Morris and Hunterdon, both about 57% college-educated, have narrowed since 2016 while Sussex and Warren stay strongly Republican."
+    },
+    {
+      "key": "central",
+      "name": "Central Jersey",
+      "kind": "suburbs",
+      "fips": [
+        "34023",
+        "34035",
+        "34021"
+      ],
+      "why": "Middlesex, Somerset and Mercer: the diverse, well-educated Route 1 and Raritan Valley corridor including Trenton, Princeton and New Brunswick. Democratic throughout; Somerset moved slightly toward Democrats from 2016 to 2024 while Middlesex fell from D+21.5 to D+8.0."
+    },
+    {
+      "key": "shore",
+      "name": "Monmouth and Ocean",
+      "kind": "suburbs",
+      "fips": [
+        "34025",
+        "34029"
+      ],
+      "why": "The northern Jersey Shore counties and the state's largest Republican vote bank. Ocean was R+36.0 in 2024 and Monmouth R+11.4."
+    },
+    {
+      "key": "south-jersey-suburbs",
+      "name": "South Jersey Philadelphia suburbs",
+      "kind": "suburbs",
+      "fips": [
+        "34007",
+        "34005",
+        "34015"
+      ],
+      "why": "Camden, Burlington and Gloucester, in the Philadelphia metro. Camden and Burlington are solidly Democratic and moved little from 2016 to 2024; Gloucester is a toss-up county."
+    },
+    {
+      "key": "south-jersey-shore",
+      "name": "Atlantic City and far South Jersey",
+      "kind": "region",
+      "fips": [
+        "34001",
+        "34009",
+        "34011",
+        "34033"
+      ],
+      "why": "Atlantic, Cape May, Cumberland and Salem: casino and resort towns, farms and small cities. Lower-income and less college-educated than the rest of the state; Atlantic and Cumberland went from Democratic in 2016 to narrowly Republican in 2024."
+    }
+  ],
+  "notes": "Base is the Monmouth University Poll's county definition (North: Bergen, Essex, Hudson, Morris, Passaic, Sussex, Union, Warren; Central: Hunterdon, Mercer, Middlesex, Monmouth, Somerset; South: Atlantic, Burlington, Camden, Cape May, Cumberland, Gloucester, Ocean, Salem), then cut by how counties vote. Departures: Monmouth and Ocean are pulled out together as the Shore (Monmouth's own poll finds about half of Ocean residents call themselves Central Jersey, and the two vote alike); Hunterdon is grouped with the Republican northwest (R+6.7 in 2024) instead of Democratic Central Jersey. Judgement calls: Union is placed in the urban core with Essex and Hudson (it leans D+24.2 and is 35% Hispanic, 19% Black) though half of it identifies as Central Jersey; Passaic could instead join the urban core, but its 2024 flip resembles Bergen's swing more than Essex's steadiness; Atlantic and Cape May are also Shore counties but are conventionally South Jersey. Morris (R+2.7) is far closer than Sussex (R+24.9) but both are the Republican-leaning northwest.",
+  "sources": [
+    {
+      "title": "Monmouth University Poll: New Jersey regions (April 2024)",
+      "url": "https://www.monmouth.edu/polling-institute/reports/monmouthpoll_NJ_041624/",
+      "used_for": "County definitions of North, Central and South Jersey and the disputed status of Union and Ocean"
+    }
+  ]
+}

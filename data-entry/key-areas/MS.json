@@ -1,0 +1,172 @@
+{
+  "state": "MS",
+  "areas": [
+    {
+      "key": "delta",
+      "name": "The Delta",
+      "kind": "special",
+      "fips": [
+        "28151",
+        "28011",
+        "28027",
+        "28083",
+        "28133",
+        "28053",
+        "28125",
+        "28055",
+        "28119",
+        "28143",
+        "28135",
+        "28051",
+        "28163",
+        "28149"
+      ],
+      "why": "The flat cotton country between the Mississippi and Yazoo rivers, 57% to 81% Black outside Vicksburg, and the Democrats' rural base. It is losing population, and every county voted less Democratic in 2024 than in 2012."
+    },
+    {
+      "key": "jackson",
+      "name": "Jackson",
+      "kind": "urban-core",
+      "fips": [
+        "28049"
+      ],
+      "why": "Hinds County, home of the capital, is 71.7% Black and the largest source of Democratic votes in the state (D+46.1 in 2024, D+43.6 in 2012)."
+    },
+    {
+      "key": "jackson-suburbs",
+      "name": "Jackson suburbs",
+      "kind": "suburbs",
+      "fips": [
+        "28121",
+        "28089"
+      ],
+      "why": "The affluent suburban counties that hold much of the state's Republican vote. Rankin remains overwhelmingly Republican but less so than in 2012 (R+52.1 to R+47.1); Madison, 37% Black with the state's highest incomes, is far closer at R+17.3."
+    },
+    {
+      "key": "memphis-suburbs",
+      "name": "DeSoto and the Memphis suburbs",
+      "kind": "suburbs",
+      "fips": [
+        "28033",
+        "28137",
+        "28093"
+      ],
+      "why": "Mississippi's share of the Memphis metro. DeSoto, the state's second-largest county, has moved from R+33.4 in 2012 to R+24.1 in 2024 as Black families have moved out of Memphis; Tate and Marshall, more rural, moved toward Republicans."
+    },
+    {
+      "key": "gulf-coast",
+      "name": "Gulf Coast",
+      "kind": "region",
+      "fips": [
+        "28047",
+        "28059",
+        "28045",
+        "28109",
+        "28131",
+        "28039"
+      ],
+      "why": "Gulfport-Biloxi-Pascagoula and the piney counties behind them: casinos, shipbuilding, Keesler Air Force Base and retirees, with a smaller Black population than the rest of the state. Solidly Republican, from R+28.9 in Harrison to R+78.8 in George."
+    },
+    {
+      "key": "pine-belt",
+      "name": "Pine Belt",
+      "kind": "region",
+      "fips": [
+        "28035",
+        "28073",
+        "28067",
+        "28111",
+        "28041",
+        "28153",
+        "28031",
+        "28065",
+        "28091",
+        "28061",
+        "28129",
+        "28127"
+      ],
+      "why": "Hattiesburg, Laurel and the timber counties of the southeast. Forrest (University of Southern Mississippi) is the least Republican large county at R+17.9; the suburbs in Lamar and the rural white counties vote Republican by 40 points or more."
+    },
+    {
+      "key": "southwest",
+      "name": "Southwest Mississippi",
+      "kind": "region",
+      "fips": [
+        "28001",
+        "28157",
+        "28063",
+        "28021",
+        "28037",
+        "28005",
+        "28113",
+        "28085",
+        "28147",
+        "28077",
+        "28029"
+      ],
+      "why": "Natchez, McComb, Brookhaven and the old river plantation counties. Claiborne and Jefferson, more than 80% Black, are the most Democratic counties in the state, while Lincoln and the eastern counties are Republican; Pike and Copiah flipped from Democratic in 2012 to narrowly Republican in 2024."
+    },
+    {
+      "key": "east-central",
+      "name": "Golden Triangle and east-central",
+      "kind": "region",
+      "fips": [
+        "28075",
+        "28023",
+        "28101",
+        "28099",
+        "28069",
+        "28123",
+        "28079",
+        "28159",
+        "28103",
+        "28007",
+        "28087",
+        "28105",
+        "28025",
+        "28155",
+        "28019",
+        "28097",
+        "28015",
+        "28043"
+      ],
+      "why": "Meridian, Columbus, Starkville (Mississippi State) and West Point, plus the hill and prairie counties between them. Racially mixed and closer than the rest of white rural Mississippi: Oktibbeha and Lowndes are near even, Noxubee, Clay and Kemper are Democratic, and the rest Republican."
+    },
+    {
+      "key": "north-hills",
+      "name": "Tupelo, Oxford and the northeast hills",
+      "kind": "region",
+      "fips": [
+        "28081",
+        "28003",
+        "28115",
+        "28145",
+        "28057",
+        "28117",
+        "28139",
+        "28141",
+        "28095",
+        "28009",
+        "28013",
+        "28017",
+        "28071",
+        "28161",
+        "28107"
+      ],
+      "why": "The Appalachian foothills around Tupelo, once the home of white Democrats and now the most Republican part of the state (Alcorn, Itawamba, Prentiss and Tishomingo all moved 17 to 24 points right after 2012). Oxford's Lafayette County (University of Mississippi) is the exception at R+21.8."
+    }
+  ],
+  "notes": "Nine areas. Judgement calls: (1) The Delta uses the core counties plus Warren (Vicksburg, R+4.0, listed in Wikipedia's Delta county list); Wikipedia's list also includes DeSoto, Tate, Panola, Carroll and Grenada, which are only partly in the Delta and vote differently (Carroll R+44), so they are placed elsewhere. Tunica is in the Memphis metro area but is 80% Black and is kept in the Delta. (2) Southwest Mississippi mixes very Democratic river counties (Claiborne D+67.5) with Republican ones (Lincoln R+45.4); the alternative is to attach Claiborne, Jefferson, Adams and Wilkinson to the Delta as 'river counties' and fold the rest into the Pine Belt. (3) Copiah, Simpson, Scott, Yazoo and Holmes are in the federal Jackson metro area but are rural; they are assigned to the neighbouring regions and the Jackson areas are just Hinds, Rankin and Madison. (4) 'Golden Triangle and east-central' is the least conventional grouping: it joins the Meridian area with Columbus/Starkville/West Point and takes Carroll, Montgomery and Grenada; it could be cut in two (each roughly 6-8%). (5) Panola, Yalobusha and Lafayette (north-central, I-55) are attached to the northeast hills; Panola (R+14.8, 48% Black, D+8.6 in 2012) fits least well. (6) Marshall (R+7.3, 42.8% Black) is far less Republican than DeSoto but is in the Memphis metro. (7) Benton is in the Memphis metro area on paper but rural; placed in the hills.",
+  "sources": [
+    {
+      "title": "Mississippi Delta - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mississippi_Delta",
+      "used_for": "list of counties wholly or partly in the Delta (tagged citation needed there)"
+    },
+    {
+      "title": "Mississippi: Jeepers vs. the Delta (Battleground, Substack)",
+      "url": "https://battleground.substack.com/p/the-fifty-mississippi-2020",
+      "used_for": "three-way political division: Gulf Coast, north Mississippi hills / DeSoto, Black Belt and Delta"
+    }
+  ]
+}

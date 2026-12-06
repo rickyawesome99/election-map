@@ -1,0 +1,74 @@
+{
+  "state": "CT",
+  "areas": [
+    {
+      "key": "fairfield-county",
+      "name": "Fairfield County",
+      "kind": "suburbs",
+      "fips": [
+        "09001"
+      ],
+      "why": "The New York suburbs: the wealthy Gold Coast towns from Greenwich to Westport plus the cities of Stamford, Norwalk, Bridgeport and Danbury. It is the state's highest-income and best-educated county and moved from D+11 in 2012 to D+27 in 2020, easing to D+20 in 2024 as Bridgeport and Danbury shifted toward Trump."
+    },
+    {
+      "key": "greater-hartford",
+      "name": "Greater Hartford",
+      "kind": "metro",
+      "fips": [
+        "09003"
+      ],
+      "why": "Hartford County: the capital, New Britain and Bristol, and suburbs running from affluent Farmington Valley towns to blue-collar ones. It is the most Democratic county in the state (D+22.8) and the steadiest, between D+22 and D+28 in every presidential race since 2012."
+    },
+    {
+      "key": "greater-new-haven",
+      "name": "New Haven and the Naugatuck Valley",
+      "kind": "metro",
+      "fips": [
+        "09009"
+      ],
+      "why": "New Haven County pairs New Haven and its shoreline with Waterbury, Meriden and the working-class Naugatuck Valley towns. It is the least Democratic of the three big counties (D+12.0), down from D+22 in 2012, with several towns around New Haven swinging double digits to Trump in 2016."
+    },
+    {
+      "key": "southeast-shoreline",
+      "name": "Southeastern Connecticut",
+      "kind": "region",
+      "fips": [
+        "09011",
+        "09007"
+      ],
+      "why": "New London and Middlesex counties: the lower Connecticut River valley, Middletown, and the submarine base, shipyard and casinos around New London and Groton. Coastal towns are liberal and inland ones lean Republican; both counties dipped to single digits in 2016 and are back in the low-to-mid teens."
+    },
+    {
+      "key": "northeast-connecticut",
+      "name": "Northeastern Connecticut",
+      "kind": "region",
+      "fips": [
+        "09013",
+        "09015"
+      ],
+      "why": "Tolland and Windham counties, running from the eastern Hartford suburbs and the University of Connecticut out to the old mill towns of the Quiet Corner on the Rhode Island line. Windham is the state's lowest-income county and went from D+13 in 2012 to R+10 in 2024."
+    },
+    {
+      "key": "litchfield-hills",
+      "name": "Litchfield County",
+      "kind": "rural",
+      "fips": [
+        "09005"
+      ],
+      "why": "The rural northwest hills, with Torrington and New Milford the only sizeable towns and a weekend-home economy in the far corner. It is the state's most Republican county (R+9.3) and has voted Republican for president in each race since 2012."
+    }
+  ],
+  "notes": "The packet gives no metro areas for Connecticut (the eight historical counties predate the planning-region county equivalents), so the grouping rests on 270toWin's five regions plus Litchfield, which that article folds in elsewhere or omits. Connecticut's sharpest divides are by town inside counties and are lost here: Fairfield holds both the Gold Coast and Bridgeport/Danbury; New Haven County holds both the city and the Republican-leaning Naugatuck Valley (which also reaches into Fairfield and Litchfield); Hartford County holds both the city and Republican-leaning outer towns. Judgement calls: (1) Tolland (D+10.2, 45.5% college, UConn and Hartford suburbs) is quite unlike Windham (R+4.6, 25.4% college). They are grouped as 270toWin does; the alternative is Tolland with Hartford and Windham alone at 3.2% as 'the Quiet Corner'. (2) Middlesex could go with Hartford (Middletown is in the Hartford labour market) rather than with New London; it is placed with New London following 270toWin, and the two vote alike (D+12.6 and D+16.3). (3) Litchfield stands alone at 6.0% rather than being merged with anything, as it is the only reliably Republican county and its neighbours are 20 to 30 points more Democratic. Chris Kirkwood's Connecticut map page and CTData's 2024 analysis were seen only as search summaries and are not listed.",
+  "sources": [
+    {
+      "title": "The Road to 270: Connecticut (270toWin, 2020)",
+      "url": "https://270towin.com/news/2020/04/27/the-road-to-270-connecticut_1012.html",
+      "used_for": "Five-region split by county: Hartford; Fairfield; Tolland and Windham; New Haven; Middlesex and New London. Trend notes for each (Fairfield's Democratic gains, New Haven suburbs swinging to Trump, eastern border towns)."
+    },
+    {
+      "title": "Trump made gains across Connecticut (CT Mirror, 2024)",
+      "url": "https://ctmirror.org/2024/11/08/ct-election-results-red-shift/",
+      "used_for": "2024 shifts toward Trump in Bridgeport, Danbury and Bethlehem (preliminary figures)."
+    }
+  ]
+}

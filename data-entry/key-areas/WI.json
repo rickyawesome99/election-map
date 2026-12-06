@@ -1,0 +1,72 @@
+{
+  "state": "WI",
+  "areas": [
+    {
+      "key": "milwaukee",
+      "name": "Milwaukee County",
+      "kind": "urban-core",
+      "fips": ["55079"],
+      "why": "The state's largest county and its most diverse (48.1% white), one of the two pillars of the Democratic vote. The margin has held steady, D+36.0 in 2012 and D+38.5 in 2024."
+    },
+    {
+      "key": "wow-counties",
+      "name": "The WOW counties",
+      "kind": "suburbs",
+      "fips": ["55133", "55089", "55131"],
+      "why": "Waukesha, Ozaukee and Washington, the suburban Republican stronghold around Milwaukee. The two better-educated counties have been drifting toward Democrats (Waukesha from R+34.5 in 2012 to R+19.8 in 2024, Ozaukee from R+30.3 to R+10.5) while Washington has barely moved."
+    },
+    {
+      "key": "madison",
+      "name": "Madison and Dane County",
+      "kind": "urban-core",
+      "fips": ["55025"],
+      "why": "The state capital and the University of Wisconsin: the best-educated county (55.3% college), fast-growing, and the Democrats' largest and still-growing margin, D+43.5 in 2012 and D+51.7 in 2024."
+    },
+    {
+      "key": "racine-kenosha",
+      "name": "Racine, Kenosha and the southeast",
+      "kind": "region",
+      "fips": ["55101", "55059", "55127", "55055"],
+      "why": "The industrial lakeshore cities between Milwaukee and Chicago and the counties behind them. Racine and Kenosha both voted for Obama in 2012 (D+3.5 and D+12.2) and for Trump by R+6.2 in 2024."
+    },
+    {
+      "key": "fox-valley-green-bay",
+      "name": "Fox Valley and Green Bay",
+      "kind": "metro",
+      "fips": ["55009", "55087", "55139", "55015"],
+      "why": "The BOW counties (Brown, Outagamie, Winnebago) plus Calumet: Green Bay, Appleton and Oshkosh. One of the state's most evenly divided areas, close in 2012 and Republican by 5 to 10 points in 2024."
+    },
+    {
+      "key": "northeast-lakeshore",
+      "name": "Northeast and the lakeshore",
+      "kind": "rural",
+      "fips": ["55117", "55071", "55039", "55027", "55061", "55029", "55083", "55075", "55115", "55078", "55135", "55047", "55137"],
+      "why": "Small manufacturing cities (Sheboygan, Manitowoc, Fond du Lac) and dairy country around the Fox Valley. Republican and getting more so: Manitowoc went from R+2.8 in 2012 to R+23.4 in 2024 and Oconto from R+9.4 to R+43.0. Door County, a resort county, stays even."
+    },
+    {
+      "key": "driftless-southwest",
+      "name": "The Driftless and southwest",
+      "kind": "region",
+      "fips": ["55063", "55123", "55023", "55103", "55043", "55049", "55065", "55045", "55111", "55021", "55105", "55081", "55121", "55053"],
+      "why": "The hilly southwest along the Mississippi and the small cities south and west of Madison. Almost all of it voted for Obama in 2012, often by double digits, and rural counties have swung 20 to 35 points Republican, yet it remains the least Republican rural area in the state; La Crosse, Rock and Iowa counties still vote Democratic."
+    },
+    {
+      "key": "western-wisconsin",
+      "name": "Western Wisconsin",
+      "kind": "region",
+      "fips": ["55035", "55017", "55033", "55109", "55093", "55095", "55005", "55013", "55129", "55011", "55091", "55107"],
+      "why": "The Chippewa Valley and the Twin Cities exurbs. Eau Claire (a university city) is solidly Democratic at D+10.6; St. Croix and Polk, across the river from Minnesota, are growing commuter counties that vote Republican, and the rural counties between have moved Republican since 2012."
+    },
+    {
+      "key": "northwoods-central",
+      "name": "The Northwoods and central Wisconsin",
+      "kind": "rural",
+      "fips": ["55073", "55141", "55097", "55069", "55085", "55125", "55067", "55041", "55037", "55099", "55119", "55019", "55051", "55003", "55007", "55031", "55113", "55001", "55077", "55057"],
+      "why": "Wausau, the paper-mill towns of the Wisconsin River and the forest and lake counties to the north. Mostly Republican and moving that way (Marathon R+6.1 in 2012, R+18.7 in 2024), with a Democratic strip on Lake Superior (Douglas, Bayfield, Ashland) and a college county in Portage."
+    }
+  ],
+  "notes": "Judgement calls: (1) The Driftless area is stretched east to take in Rock, Columbia, Green and Sauk, the ring around Dane County, because they share the southwest's profile (Obama counties, still the most Democratic non-metro ground in the state). Rock (Janesville and Beloit, 2.6%) is an industrial county rather than Driftless and is the weakest fit; a separate 'Madison ring' area (Rock, Columbia, Sauk, Green, Iowa, about 5.8%) is the alternative. (2) Jefferson County is put with Racine/Kenosha/Walworth as southeast exurbia; it could equally sit with Dodge. Dodge is put with Fond du Lac in the northeast area. (3) Buffalo and Pepin are geologically Driftless but placed in Western Wisconsin with the Eau Claire area; Trempealeau, Jackson and Monroe go with La Crosse. (4) The Lake Superior counties (Douglas, Bayfield, Ashland, about 1.3%) are Democratic but too small to stand alone and sit in the Northwoods area; Menominee County (tribal, D+57, 0.05%) sits in the northeast. (5) Adams, Marquette and Juneau (central sands) are placed with central Wisconsin. Marquette Law School Poll's regions are media markets (Milwaukee city/county, rest of Milwaukee market, Madison market, Green Bay/Appleton market, north and west), known here only from a search summary; the methodology PDF could not be read, so no county list from Marquette was used and it is not listed as a source. The Crystal Ball Wisconsin article returned 403.",
+  "sources": [
+    { "title": "BOW counties - Wikipedia", "url": "https://en.wikipedia.org/wiki/BOW_counties", "used_for": "Definition of the BOW counties (Brown, Outagamie, Winnebago) as an evenly divided swing area, contrasted with the WOW counties" }
+  ]
+}

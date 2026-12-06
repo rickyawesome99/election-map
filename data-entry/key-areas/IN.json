@@ -1,0 +1,73 @@
+{
+  "state": "IN",
+  "areas": [
+    {
+      "key": "indianapolis",
+      "name": "Indianapolis",
+      "kind": "urban-core",
+      "fips": ["18097"],
+      "why": "Marion County is the Democrats' base in the state and the least white county (49.5% white). It has moved from D+22.2 in 2012 to D+27.7 in 2024."
+    },
+    {
+      "key": "doughnut-counties",
+      "name": "The doughnut counties",
+      "kind": "suburbs",
+      "fips": ["18057", "18063", "18081", "18059", "18011", "18109", "18145"],
+      "why": "The suburban ring around Indianapolis, a traditional base of Republican votes where Democratic gains have spread outward from Marion County. Hamilton, the best-educated county in the state (61.9% college), went from R+34.3 in 2012 to R+6.1 in 2024; Boone from R+37.8 to R+16.0."
+    },
+    {
+      "key": "the-region",
+      "name": "The Region",
+      "kind": "region",
+      "fips": ["18089", "18127", "18091"],
+      "why": "Northwest Indiana's steel towns and Chicago suburbs on Lake Michigan, the other Democratic base in the state, where Republicans have made up ground: Lake County went from D+31.0 in 2012 to D+5.6 in 2024, and Porter and LaPorte flipped Republican."
+    },
+    {
+      "key": "michiana",
+      "name": "South Bend and Michiana",
+      "kind": "region",
+      "fips": ["18141", "18039", "18099", "18085", "18087"],
+      "why": "South Bend's St. Joseph County (Notre Dame) is narrowly Democratic and has barely moved since 2012, next to strongly Republican Elkhart County, the RV-manufacturing centre, and the Amish and lake country around Warsaw and LaGrange."
+    },
+    {
+      "key": "fort-wayne-northeast",
+      "name": "Fort Wayne and northeast Indiana",
+      "kind": "region",
+      "fips": ["18003", "18183", "18179", "18001", "18069", "18033", "18113", "18151"],
+      "why": "The state's second city and its ring of manufacturing counties, long Republican. Allen County has edged toward Democrats (R+16.7 in 2012, R+12.5 in 2024) while every surrounding county has moved further Republican."
+    },
+    {
+      "key": "east-central",
+      "name": "East central Indiana",
+      "kind": "region",
+      "fips": ["18035", "18095", "18065", "18177", "18135", "18075", "18009", "18053", "18067", "18159", "18139", "18041", "18161"],
+      "why": "Old auto and factory cities, Muncie, Anderson, Kokomo, Marion and Richmond, that were competitive in 2012 and are not now: Delaware County went from D+3.1 to R+15.8 and Madison from R+4.5 to R+26.9."
+    },
+    {
+      "key": "college-counties",
+      "name": "Bloomington and Lafayette",
+      "kind": "special",
+      "fips": ["18105", "18157"],
+      "why": "The Indiana University and Purdue counties, the best-educated outside the Indianapolis suburbs and both moving toward Democrats: Monroe from D+19.1 in 2012 to D+27.4 in 2024, Tippecanoe from R+3.6 to R+0.1."
+    },
+    {
+      "key": "wabash-valley-west",
+      "name": "Wabash Valley and western Indiana",
+      "kind": "rural",
+      "fips": ["18167", "18021", "18153", "18165", "18121", "18133", "18107", "18045", "18171", "18007", "18181", "18015", "18023", "18017", "18103", "18169", "18049", "18131", "18073", "18111", "18149", "18119", "18055"],
+      "why": "Corn and soybean counties and small towns from Terre Haute north to the Kankakee. Vigo County (Terre Haute), a famous presidential bellwether, voted D+0.9 in 2012 and R+18.1 in 2024; the farm counties around it are R+45 to R+60."
+    },
+    {
+      "key": "southern-indiana",
+      "name": "Southern Indiana",
+      "kind": "region",
+      "fips": ["18163", "18173", "18129", "18051", "18147", "18123", "18037", "18125", "18083", "18027", "18101", "18117", "18025", "18093", "18019", "18043", "18061", "18175", "18143", "18077", "18155", "18115", "18029", "18137", "18047", "18079", "18071", "18031", "18005", "18013"],
+      "why": "The hill country and Ohio River counties, including Evansville and the Louisville and Cincinnati suburbs. Ancestrally Democratic and culturally Southern, it has moved sharply Republican: Perry County went from D+11.6 in 2012 to R+29.8 in 2024 and Scott from R+6.2 to R+51.5."
+    }
+  ],
+  "notes": "Judgement calls: (1) Madison County (Anderson) is one of the eight counties usually called the doughnut, but it is placed in East central Indiana because it is an old factory county that has swung 22 points Republican since 2012, like Muncie next door and unlike the other suburbs. Reviewer may prefer to move it back. (2) 'Bloomington and Lafayette' is the state's one non-contiguous category area (4.3% of the vote); Delaware (Ball State), Vigo (Indiana State) and St. Joseph (Notre Dame) are left in their regions because their vote is driven by the old industrial base, not the campus. (3) Southern Indiana is large (about 19%) and could be split into a southwest/Evansville half and a southeast/Louisville-Cincinnati-suburb half; both lean and move the same way, so they are kept together. Bartholomew (Columbus, home of Cummins, 34% college) and Brown are the northern edge and could arguably sit with the doughnut. (4) Jasper and Newton are in the Chicago federal metro but are rural R+50 counties and are placed with western Indiana, not the Region; Starke likewise. (5) The western area stretches beyond the Wabash Valley proper to take in north central farm counties (Fulton, Pulaski, White, Cass, Miami, Wabash); the IU survey regions split these between a 'Corn and Soy Belt' and a 'Wabash River Valley'. (6) Kosciusko and LaGrange are placed with Michiana rather than Fort Wayne. The Importantville Substack piece on Indiana's political regions returned no text and was not used.",
+  "sources": [
+    { "title": "Indiana Realignment (Split Ticket)", "url": "https://split-ticket.org/2022/09/28/indiana-realignment/", "used_for": "The regional breakdown: Marion and the doughnut suburbs, working-class Northwest Indiana, ancestrally Democratic southern Indiana, and the other metros (Bloomington, Fort Wayne, Evansville, Lafayette)" },
+    { "title": "One State, Many Places: The HLS Regions (Indiana University Environmental Resilience Institute)", "url": "https://eri.iu.edu/resources/hoosier-life-survey/the-hls-regions.html", "used_for": "A county-by-county seven-region division of Indiana, used to check the Industrial Northwest, Metropolitan Indianapolis, Wabash Valley, Southeast, Uplands and Ohio River groupings" }
+  ]
+}

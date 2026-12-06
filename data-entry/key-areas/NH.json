@@ -1,0 +1,81 @@
+{
+  "state": "NH",
+  "areas": [
+    {
+      "key": "manchester-nashua",
+      "name": "Manchester and Nashua",
+      "kind": "metro",
+      "fips": [
+        "33011"
+      ],
+      "why": "Hillsborough County holds the state's two largest cities and their suburbs and casts 28% of the vote. It is the state's bellwether: about a point either way in 2012 and 2016, D+8 in 2020, D+3 in 2024, and its lean (D+4.2) sits almost exactly on the state's (D+3.8)."
+    },
+    {
+      "key": "rockingham",
+      "name": "Rockingham County",
+      "kind": "suburbs",
+      "fips": [
+        "33015"
+      ],
+      "why": "The Boston-commuter southern tier (Salem, Derry, Londonderry) plus Portsmouth and the wealthier Seacoast towns; the state's highest-income county and a quarter of its vote. It leans slightly Republican and has flipped back and forth: R+5 in 2012, D+2 in 2020, R+2 in 2024."
+    },
+    {
+      "key": "strafford",
+      "name": "Dover, Rochester and Durham",
+      "kind": "small-metros",
+      "fips": [
+        "33017"
+      ],
+      "why": "Strafford County is the northern half of the Seacoast: the cities of Dover, Rochester and Somersworth plus the University of New Hampshire in Durham. It has been Democratic by 8 to 15 points in every presidential race since 2012."
+    },
+    {
+      "key": "concord-area",
+      "name": "Concord area",
+      "kind": "small-metros",
+      "fips": [
+        "33013"
+      ],
+      "why": "Merrimack County is the state capital and the towns around it, with a large state-government workforce. It leans D+7.3 and has stayed Democratic in each presidential race since 2012, by between 3 and 13 points."
+    },
+    {
+      "key": "western-nh",
+      "name": "Upper Valley and Monadnock",
+      "kind": "region",
+      "fips": [
+        "33009",
+        "33019",
+        "33005"
+      ],
+      "why": "The Connecticut River side of the state: Hanover and Lebanon (Dartmouth), Claremont, and Keene. Grafton is the state's most Democratic county (D+20.4); Cheshire's margin has fallen from D+25 in 2012 to D+10 in 2024, and blue-collar Sullivan went from D+13 to a narrow Trump win."
+    },
+    {
+      "key": "lakes-north-country",
+      "name": "Lakes Region and North Country",
+      "kind": "rural",
+      "fips": [
+        "33001",
+        "33003",
+        "33007"
+      ],
+      "why": "Belknap, Carroll and Coos: lake and mountain tourism, retirees, and the old paper-mill towns of the far north. Belknap is the state's most Republican county, and Coos swung furthest of any county, from D+17.5 in 2012 to R+14 in 2024."
+    }
+  ],
+  "notes": "New Hampshire's seven conventional regions (Great North Woods, White Mountains, Lakes Region, Seacoast, Merrimack Valley, Monadnock, Dartmouth-Lake Sunapee) are town-based and cut across counties, so this is the county fit that loses least. Judgement calls: (1) Rockingham mixes two different places, the Republican southern-tier commuter towns and the Democratic Portsmouth/Exeter Seacoast; it cannot be split at county level, so it is named for the county rather than called 'Seacoast'. Strafford, the other half of the Seacoast, votes 16 points to Rockingham's left and is kept separate. (2) Grafton's northern half (Littleton, Franconia, the White Mountains) is North Country, but most of its vote is the Upper Valley around Hanover and Lebanon and it leans D+20, so it sits with the western group, not with Coos. (3) Sullivan (D+1.0, moving Republican) votes unlike Grafton and Cheshire but lies between them and shares the Lebanon-Claremont micro area with Grafton; putting it with the Lakes/North Country group would break contiguity. (4) Merrimack could be merged with Hillsborough as 'Merrimack Valley' (40% of the vote); kept separate to stay under the size ceiling. The NHPR piece is about the 2024 Republican primary but describes the same geography (southern tier towns and working-class cities for Trump, Seacoast, Upper Valley and college towns against). An AOL/Seacoastonline county-shift article found in search returned a 404 and is not listed.",
+  "sources": [
+    {
+      "title": "Regions (NH Department of Business and Economic Affairs)",
+      "url": "https://www.nheconomy.com/Why-New-Hampshire/Regions",
+      "used_for": "The state's seven named regions."
+    },
+    {
+      "title": "New Hampshire (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/New_Hampshire",
+      "used_for": "Confirmation of the seven-region list."
+    },
+    {
+      "title": "NH primary race breakdown shows Trump's strength in southern tier, rural communities (NHPR, 2024)",
+      "url": "https://www.nhpr.org/nh-news/2024-01-24/nh-primary-race-breakdown-shows-trumps-strength-in-southern-tier-rural-communities",
+      "used_for": "How NHPR describes the state's political geography: southern tier (Salem, Derry, Hudson, Pelham), working-class cities (Manchester, Nashua, Rochester), wealthier Seacoast towns, Upper Valley, college towns."
+    }
+  ]
+}

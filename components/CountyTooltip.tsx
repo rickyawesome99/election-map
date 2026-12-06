@@ -7,7 +7,8 @@ import CandidateLink from "@/components/CandidateLink";
 // The one county card for county maps: race-page and past-election county maps, House district
 // county maps, the state page's County TPL layer and the national Counties map. Variants:
 //   tooltip — the hover popup, a floating 228px box: the margin as a serif headline with the
-//             vote total beside it, a share bar, then candidate rows by last name (the
+//             vote total beside it, a share bar, then candidate rows by last name, each
+//             name, votes, percent (the
 //             Results page puts its counted margin, with the projection under it, top right
 //             beside the name and % in bar; no share bar, larger candidate rows, and the net
 //             vote lead under them)
@@ -166,8 +167,9 @@ export default function CountyTooltip(props: CountyTooltipProps) {
     const row = (who: string, pct: number, votes: number | null, color: string, muted = false, note?: string, incumbent?: boolean) => (
       <div className={`grid items-baseline ${isCard ? "gap-x-2" : "gap-x-2.5"}`} style={{ gridTemplateColumns: showVotes ? "minmax(0,1fr) auto auto" : "minmax(0,1fr) auto" }}>
         <span className="truncate" style={{ color, fontWeight: muted ? 500 : 600 }}>{who}{incumbent && "*"}{note && <span className="ml-1 text-[10px] font-medium" style={{ color: "var(--app-text-very-muted)" }}>{note}</span>}</span>
-        <span className="text-right" style={{ color, fontWeight: muted ? 500 : 700 }}>{pct.toFixed(1)}%</span>
-        {showVotes && <span className={`min-w-[4.6em] text-right ${projected ? "text-[12.5px]" : isCard ? "text-[10px]" : "text-[11px]"}`} style={{ color: projected && !muted ? "var(--app-text-primary)" : "var(--app-text-very-muted)" }}>{votes != null ? fmtInt(votes) : "—"}</span>}
+        {showVotes && <span className={`text-right ${projected ? "text-[12.5px]" : isCard ? "text-[10px]" : "text-[11px]"}`} style={{ color: projected && !muted ? "var(--app-text-primary)" : "var(--app-text-very-muted)" }}>{votes != null ? fmtInt(votes) : "—"}</span>}
+        {/* Each row is its own grid, so the percent takes a fixed width ("100.0%") to keep the votes column aligned. */}
+        <span className="min-w-[3.7em] text-right" style={{ color, fontWeight: muted ? 500 : 700 }}>{pct.toFixed(1)}%</span>
       </div>
     );
     body = (

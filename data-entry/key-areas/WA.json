@@ -1,0 +1,124 @@
+{
+  "state": "WA",
+  "areas": [
+    {
+      "key": "seattle-king",
+      "name": "Seattle and King County",
+      "kind": "urban-core",
+      "fips": [
+        "53033"
+      ],
+      "why": "Seattle, Bellevue and the Eastside tech suburbs: 29% of the state's vote, 57% college-educated, and D+51.7 in 2024, up from D+40.6 in 2012."
+    },
+    {
+      "key": "pierce-snohomish",
+      "name": "Pierce and Snohomish counties",
+      "kind": "suburbs",
+      "fips": [
+        "53053",
+        "53061"
+      ],
+      "why": "Tacoma, Everett and the outer Seattle suburbs. Less college-educated and far closer than King County (Pierce D+10.8, Snohomish D+19.0 in 2024), and little changed since 2012."
+    },
+    {
+      "key": "olympia-kitsap-peninsula",
+      "name": "Olympia, Kitsap and the Peninsula",
+      "kind": "region",
+      "fips": [
+        "53067",
+        "53035",
+        "53009",
+        "53031"
+      ],
+      "why": "The state capital, the Navy county across the Sound and the northern Olympic Peninsula. All four voted Democratic in 2024; Kitsap and Jefferson have moved left since 2012, and Clallam is the long-running bellwether."
+    },
+    {
+      "key": "northwest",
+      "name": "Northwest Washington",
+      "kind": "region",
+      "fips": [
+        "53073",
+        "53057",
+        "53029",
+        "53055"
+      ],
+      "why": "Bellingham, the Skagit Valley and the islands north of Seattle. Democratic and trending more so (Whatcom D+14.0 in 2012 to D+24.9 in 2024, Island D+4.5 to D+16.6)."
+    },
+    {
+      "key": "clark-vancouver",
+      "name": "Vancouver (Clark County)",
+      "kind": "suburbs",
+      "fips": [
+        "53011"
+      ],
+      "why": "Portland's Washington-side suburbs: a near-even county in 2012 and 2016 (D+0.2) that moved to D+7.0 in 2024."
+    },
+    {
+      "key": "southwest-timber",
+      "name": "Southwest timber country",
+      "kind": "rural",
+      "fips": [
+        "53015",
+        "53041",
+        "53027",
+        "53045",
+        "53049",
+        "53069",
+        "53059"
+      ],
+      "why": "Logging and mill counties from Grays Harbor to the Columbia. Lewis was always Republican, but Cowlitz, Grays Harbor, Mason and Pacific all voted for Obama in 2012 and have voted Republican since 2016."
+    },
+    {
+      "key": "central-washington",
+      "name": "Central Washington",
+      "kind": "region",
+      "fips": [
+        "53077",
+        "53005",
+        "53021",
+        "53025",
+        "53001",
+        "53007",
+        "53017",
+        "53037",
+        "53047",
+        "53039"
+      ],
+      "why": "The irrigated farm belt east of the Cascades: Yakima, the Tri-Cities, Wenatchee and the Columbia Basin. Heavily Hispanic (Yakima, Franklin and Adams are majority Hispanic) yet solidly Republican, from Chelan at R+9.5 to Adams at R+43.3."
+    },
+    {
+      "key": "spokane",
+      "name": "Spokane County",
+      "kind": "metro",
+      "fips": [
+        "53063"
+      ],
+      "why": "The state's second city and the Inland Northwest hub. Leans Republican by single digits (R+5.0 in 2024), far less than the rural counties around it."
+    },
+    {
+      "key": "rural-eastern",
+      "name": "Rural eastern Washington",
+      "kind": "rural",
+      "fips": [
+        "53065",
+        "53051",
+        "53019",
+        "53043",
+        "53075",
+        "53071",
+        "53003",
+        "53023",
+        "53013"
+      ],
+      "why": "The northeast forest counties and the Palouse wheat country around Spokane. Deeply Republican and moving further that way (Stevens R+26.8 in 2012 to R+44.1 in 2024), except Whitman, home of Washington State University, at D+9.0."
+    }
+  ],
+  "notes": "Web sources opened described only the east/west Cascade divide; no pollster region list with counties was found, so county assignments rest on the packet. Judgement calls: (1) Thurston grouped with Kitsap and the Olympic Peninsula rather than with Pierce/Snohomish; it could also stand with the Seattle-area suburbs. (2) Mason and Grays Harbor are on the Olympic Peninsula geographically but vote and have moved like Cowlitz and Pacific (Obama-to-Trump timber counties), so they are in the southwest group; Skamania (Portland metro) is there too rather than with Clark. (3) Klickitat placed in Central Washington (east of the Cascade crest). (4) Walla Walla (24% Hispanic, lean R+10.8) could go with Central Washington/Tri-Cities instead of the rural east; it is with the Palouse counties to keep that area near 3%. (5) Rural eastern Washington is 2.9% of the vote and wraps around Spokane; Stevens is in the Spokane metro but leans R+45. Whitman (lean D+5.6) is the odd county in that group.",
+  "sources": [
+    {
+      "title": "Washington State's Election Results Show a Widening East-West Divide (Battleground)",
+      "url": "https://battleground.substack.com/p/2022-midterms-washington",
+      "used_for": "The Cascade east/west divide, its widening, and southwest Washington (WA-3) as the conservative part of the west side"
+    }
+  ]
+}

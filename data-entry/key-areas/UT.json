@@ -1,0 +1,69 @@
+{
+  "state": "UT",
+  "areas": [
+    {
+      "key": "salt-lake",
+      "name": "Salt Lake County",
+      "kind": "urban-core",
+      "fips": ["49035"],
+      "why": "A third of the state's vote and its only large Democratic county: R+20 with Romney on the ballot in 2012, D+9 to D+11 in every presidential election since. It is the least white and most urban part of Utah."
+    },
+    {
+      "key": "utah-county",
+      "name": "Utah County",
+      "kind": "metro",
+      "fips": ["49049"],
+      "why": "Provo, Orem and Brigham Young University: the second-largest county, fast-growing, heavily Latter-day Saint and about R+40 in each of the last three presidential elections. It is where Republican statewide margins are built."
+    },
+    {
+      "key": "davis-weber",
+      "name": "Davis and Weber counties",
+      "kind": "suburbs",
+      "fips": ["49011", "49057", "49029"],
+      "why": "The northern Wasatch Front, from Salt Lake's northern suburbs through Ogden and Hill Air Force Base. Republican by R+23 to R+25 in 2024, well short of Utah County's margin, and little changed since 2016."
+    },
+    {
+      "key": "cache-northern",
+      "name": "Cache Valley and northern Utah",
+      "kind": "region",
+      "fips": ["49005", "49003", "49033"],
+      "why": "Logan and Utah State University plus the farm counties along the Idaho line. Cache is R+34, Box Elder and Rich R+61 to R+69."
+    },
+    {
+      "key": "southwest",
+      "name": "St. George and southwest Utah",
+      "kind": "region",
+      "fips": ["49053", "49021", "49025", "49001", "49017"],
+      "why": "Washington County (St. George) is one of the fastest-growing places in the state, a retirement and Sun Belt-style growth area that has stayed R+52 through three elections. Cedar City and the park-gateway counties around it vote the same way or redder."
+    },
+    {
+      "key": "resort-counties",
+      "name": "Park City, Heber and Moab",
+      "kind": "special",
+      "fips": ["49043", "49051", "49019"],
+      "why": "The ski and outdoor-recreation counties, with the highest college shares in the state outside the Wasatch Front. Summit (Park City) and Grand (Moab) are the only Democratic counties besides Salt Lake; Wasatch (Heber) is still R+27 but has moved from R+52 in 2012."
+    },
+    {
+      "key": "eastern-utah",
+      "name": "Eastern Utah",
+      "kind": "rural",
+      "fips": ["49047", "49013", "49009", "49007", "49015", "49037"],
+      "why": "The Uinta Basin oil and gas counties and the Carbon/Emery coal country, R+44 to R+76 in 2024; Carbon, once a union Democratic county, was R+37 already in 2012. San Juan County, majority non-white and largely Navajo, is the outlier at R+16."
+    },
+    {
+      "key": "central-west-desert",
+      "name": "Central Utah and the West Desert",
+      "kind": "rural",
+      "fips": ["49045", "49023", "49027", "49039", "49041", "49031", "49055"],
+      "why": "Farm and ranch valleys south of the Wasatch Front (Sanpete, Sevier, Juab, Millard) are among the most Republican counties in the country, R+68 to R+79. Tooele, a growing Salt Lake commuter county, is the largest and least lopsided at R+41."
+    }
+  ],
+  "notes": "Web search turned up no analyst piece with a county-by-county regional scheme for Utah (results were canvass PDFs and 2011 redistricting maps), so this split rests on the packet, the Wasatch Front definition on Wikipedia, and general knowledge of the state's Association of Governments regions (Five County AOG = Washington, Iron, Kane, Beaver, Garfield; Bear River = Cache, Box Elder, Rich). Judgement calls: (1) the resort group is a non-contiguous category area (Grand is far from Summit/Wasatch) and includes Wasatch County, which is 40+ points to the right of Summit but is moving the same direction and is the same Wasatch Back economy; without Wasatch the group is only 2.1% of the vote. (2) San Juan County (0.43% of the vote, 45% white with a large Navajo population, R+16) is too small to stand alone and is placed in Eastern Utah, where it is 30-60 points less Republican than its neighbours; a reviewer could instead pair it with Grand as a tiny 'southeast canyon country' area (0.8%). (3) Morgan (Ogden metro, R+60) is with Davis/Weber; it could equally go with the rural north. (4) Tooele (Salt Lake metro) and Juab (Provo metro) are placed with the rural central/west group because they vote 50+ and 35 points away from their metro's core county. (5) Salt Lake County at 34% is one area because counties cannot split it. Eastern Utah is 3.1% of the vote.",
+  "sources": [
+    {
+      "title": "Wasatch Front (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Wasatch_Front",
+      "used_for": "Which counties are counted as the Wasatch Front (Salt Lake, Utah, Davis, Weber, with Box Elder and Juab at the edges) and which towns define the Wasatch Back (Park City, Heber, Morgan)."
+    }
+  ]
+}

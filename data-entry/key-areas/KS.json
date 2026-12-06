@@ -1,0 +1,200 @@
+{
+  "state": "KS",
+  "areas": [
+    {
+      "key": "johnson-county",
+      "name": "Johnson County",
+      "kind": "suburbs",
+      "fips": [
+        "20091"
+      ],
+      "why": "The Kansas City suburbs: a quarter of the state's vote, 58 percent college, and the biggest shift in Kansas, from R+17 in 2012 to D+9 in 2024."
+    },
+    {
+      "key": "wyandotte",
+      "name": "Kansas City, Kansas (Wyandotte)",
+      "kind": "urban-core",
+      "fips": [
+        "20209"
+      ],
+      "why": "The state's most diverse county (34 percent Hispanic, 18 percent Black) and long its Democratic base, but the margin has slipped from D+37 in 2012 to D+24."
+    },
+    {
+      "key": "topeka-lawrence",
+      "name": "Topeka and Lawrence",
+      "kind": "metro",
+      "fips": [
+        "20177",
+        "20045"
+      ],
+      "why": "Lawrence's Douglas County (University of Kansas) is the most Democratic in the state at D+38, up from D+25 in 2012; the capital's Shawnee County is the state's truest swing county, within about three points in each presidential election since 2012."
+    },
+    {
+      "key": "northeast",
+      "name": "KC exurbs and northeast Kansas",
+      "kind": "region",
+      "fips": [
+        "20103",
+        "20121",
+        "20059",
+        "20005",
+        "20087",
+        "20085",
+        "20043",
+        "20013",
+        "20131",
+        "20117",
+        "20139"
+      ],
+      "why": "Outer Kansas City counties (Leavenworth with its Army post, Miami, Franklin) and the farm counties up to the Nebraska line. Republican by 20 to 65 points, and unlike Johnson County they have not moved toward Democrats."
+    },
+    {
+      "key": "wichita",
+      "name": "Wichita (Sedgwick County)",
+      "kind": "urban-core",
+      "fips": [
+        "20173"
+      ],
+      "why": "The state's largest city and its aircraft industry. Republican, but by less than it was: R+19 in 2012, R+14 in 2024."
+    },
+    {
+      "key": "south-central",
+      "name": "South-central Kansas",
+      "kind": "region",
+      "fips": [
+        "20015",
+        "20079",
+        "20191",
+        "20035",
+        "20155",
+        "20113",
+        "20095",
+        "20077",
+        "20115"
+      ],
+      "why": "Wichita's suburban and commuter ring (Butler, Harvey, Sumner) plus Hutchinson, McPherson and the wheat counties around them. Republican by 20 to 60 points with little change since 2012."
+    },
+    {
+      "key": "flint-hills",
+      "name": "Manhattan and the Flint Hills",
+      "kind": "region",
+      "fips": [
+        "20161",
+        "20061",
+        "20149",
+        "20197",
+        "20127",
+        "20017",
+        "20111"
+      ],
+      "why": "Kansas State University, Fort Riley and Emporia. Riley County has moved from R+12 in 2012 to D+2, and Geary and Lyon are among the least Republican counties outside the big metros."
+    },
+    {
+      "key": "southeast",
+      "name": "Southeast Kansas",
+      "kind": "rural",
+      "fips": [
+        "20037",
+        "20021",
+        "20099",
+        "20125",
+        "20133",
+        "20011",
+        "20001",
+        "20205",
+        "20207",
+        "20107",
+        "20003",
+        "20019",
+        "20049",
+        "20031",
+        "20073"
+      ],
+      "why": "The old coal and zinc mining corner, once the most Democratic rural part of Kansas. Pittsburg's Crawford County went from R+6 in 2012 to R+25, and Cherokee swung further still."
+    },
+    {
+      "key": "western",
+      "name": "Western Kansas",
+      "kind": "rural",
+      "fips": [
+        "20169",
+        "20143",
+        "20041",
+        "20027",
+        "20029",
+        "20157",
+        "20201",
+        "20089",
+        "20123",
+        "20105",
+        "20053",
+        "20159",
+        "20009",
+        "20167",
+        "20141",
+        "20183",
+        "20147",
+        "20163",
+        "20051",
+        "20165",
+        "20145",
+        "20185",
+        "20151",
+        "20007",
+        "20097",
+        "20033",
+        "20047",
+        "20135",
+        "20195",
+        "20065",
+        "20137",
+        "20039",
+        "20179",
+        "20063",
+        "20109",
+        "20199",
+        "20181",
+        "20193",
+        "20153",
+        "20023",
+        "20055",
+        "20057",
+        "20175",
+        "20067",
+        "20069",
+        "20189",
+        "20119",
+        "20093",
+        "20081",
+        "20129",
+        "20025",
+        "20083",
+        "20075",
+        "20187",
+        "20203",
+        "20071",
+        "20171",
+        "20101"
+      ],
+      "why": "Salina, Hays and the High Plains: the most Republican part of the state, with many counties at 65 to 85 points. The meatpacking counties of the southwest (Finney, Ford, Seward) are majority Hispanic and less lopsided at 35 to 39 points."
+    }
+  ],
+  "notes": "Judgement calls: (1) Western Kansas (14 percent, 58 counties) could be split into a central/northwest group (Salina, Hays, Great Bend, about 10.7 percent) and a Hispanic-majority southwest (Garden City, Dodge City, Liberal, about 3.2 percent); kept as one to stay at nine areas, since the southwest still votes Republican by 30 points or more. Saline (Salina) is central rather than western by most definitions. (2) Shawnee and Douglas are kept as a two-county pair; their rural metro counties (Jefferson, Jackson, Osage) go to the northeast and Wabaunsee to the Flint Hills. (3) Linn is an outlying Kansas City metro county but is placed in the southeast (it is in the broader 'Little Ozarks' definition); Coffey and Greenwood are in the southeast by the broad definitions only. (4) Lyon (Emporia) with the Flint Hills rather than the southeast; Osage and Marshall are edge cases for the northeast. (5) Wyandotte is 3.8 percent but distinct enough from Johnson to stand alone. Web research was partial: several pages (FiveThirtyEight archive, Missouri Independent, Axios) redirected or returned 403, so county lists lean on the packet and on Wikipedia/270toWin pages that did open.",
+  "sources": [
+    {
+      "title": "Southeast Kansas - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Southeast_Kansas",
+      "used_for": "core nine-county list and broader definitions (Anderson, Chautauqua, Coffey, Elk, Linn, Greenwood); mining history"
+    },
+    {
+      "title": "The Road to 270: Kansas - 270toWin",
+      "url": "https://www.270towin.com/news/2020/03/23/the-road-to-270-kansas_996.html",
+      "used_for": "eastern urban/suburban counties (Wyandotte, Johnson, Douglas) vs. Sedgwick/Shawnee vs. rural west and southeast"
+    },
+    {
+      "title": "Kansas is becoming more divided - KCUR",
+      "url": "https://www.kcur.org/news/2023-01-03/kansas-is-becoming-more-divided-democrats-win-suburban-areas-and-the-gop-holds-rural-communities",
+      "used_for": "Johnson County trending Democratic while Wyandotte, Sedgwick and rural Kansas do not"
+    }
+  ]
+}

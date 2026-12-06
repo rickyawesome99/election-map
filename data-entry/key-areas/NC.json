@@ -1,0 +1,83 @@
+{
+  "state": "NC",
+  "areas": [
+    {
+      "key": "triangle",
+      "name": "The Triangle",
+      "kind": "urban-core",
+      "fips": ["37183", "37063", "37135", "37037"],
+      "why": "Wake, Durham, Orange and Chatham: Raleigh, Durham, Chapel Hill and Research Triangle Park. The best-educated part of the state and the Democrats' biggest and fastest-growing margin; Wake went from D+11 in 2012 to the mid-20s."
+    },
+    {
+      "key": "triangle-exurbs",
+      "name": "Triangle exurbs",
+      "kind": "exurbs",
+      "fips": ["37101", "37069", "37085", "37077", "37145", "37105"],
+      "why": "Johnston, Franklin, Harnett and the other counties ringing the Triangle: Republican, growing quickly from Raleigh spillover, and in Johnston's case about 6 points less Republican than in 2012."
+    },
+    {
+      "key": "charlotte",
+      "name": "Charlotte",
+      "kind": "urban-core",
+      "fips": ["37119"],
+      "why": "Mecklenburg County, a tenth of the state vote, about 30% Black and heavily Democratic; its lean has grown by more than 10 points since 2012."
+    },
+    {
+      "key": "charlotte-ring",
+      "name": "Charlotte ring counties",
+      "kind": "suburbs",
+      "fips": ["37179", "37025", "37071", "37097", "37159", "37109", "37045", "37167"],
+      "why": "The suburban and former mill counties around Mecklenburg. Republican throughout, but closest-in Cabarrus has gone from R+20 in 2012 to about R+8 in 2024 and Union is also moving, while Lincoln and Stanly stay above R+40."
+    },
+    {
+      "key": "triad-cities",
+      "name": "Greensboro and Winston-Salem",
+      "kind": "urban-core",
+      "fips": ["37081", "37067"],
+      "why": "Guilford and Forsyth, the two urban counties of the Piedmont Triad. Both are Democratic with large Black populations and have moved several points further that way since 2012."
+    },
+    {
+      "key": "western-piedmont-foothills",
+      "name": "Western Piedmont and foothills",
+      "kind": "region",
+      "fips": ["37057", "37151", "37001", "37157", "37169", "37059", "37197", "37171", "37033", "37123", "37035", "37023", "37027", "37003", "37193", "37111", "37161"],
+      "why": "The furniture, textile and NASCAR counties around the Triad and west through Hickory to the Blue Ridge foothills: mostly white, low college attainment, and the Republicans' largest block of votes in the state. Alamance, between the Triad and the Triangle, is the exception at about R+5."
+    },
+    {
+      "key": "mountains",
+      "name": "Asheville and the mountains",
+      "kind": "region",
+      "fips": ["37021", "37089", "37087", "37189", "37099", "37113", "37175", "37039", "37009", "37115", "37149", "37199", "37011", "37121", "37043", "37173", "37005", "37075"],
+      "why": "The Blue Ridge and Smokies. Asheville (Buncombe) and the college town of Boone (Watauga) are Democratic and trending that way; the remaining mountain counties are Republican, some historically so (Avery, Mitchell) and some retiree-heavy."
+    },
+    {
+      "key": "northeast",
+      "name": "Northeast and the Black Belt",
+      "kind": "special",
+      "fips": ["37083", "37065", "37131", "37091", "37015", "37185", "37181", "37117", "37187", "37127", "37195", "37147", "37107", "37079", "37073", "37041", "37139", "37143", "37177"],
+      "why": "The inland northeast, the state's rural Black heartland, with the small cities of Greenville, Rocky Mount and Wilson. Still Democratic-leaning overall, but the rural majority-Black counties have slipped 10-15 points since 2012 as they lose population."
+    },
+    {
+      "key": "coast",
+      "name": "The coast",
+      "kind": "region",
+      "fips": ["37129", "37019", "37141", "37133", "37031", "37049", "37137", "37103", "37013", "37055", "37053", "37029", "37095"],
+      "why": "Wilmington, the retiree-driven growth counties around it, Camp Lejeune (Onslow), the Crystal Coast and the Outer Banks. Republican apart from New Hanover, which voted Republican in 2012 and is now about even; Brunswick is one of the fastest-growing counties in the state."
+    },
+    {
+      "key": "sandhills-southeast",
+      "name": "Sandhills and the southeast",
+      "kind": "region",
+      "fips": ["37051", "37093", "37155", "37165", "37153", "37125", "37007", "37017", "37047", "37163", "37061", "37191"],
+      "why": "Fayetteville and Fort Bragg, the Lumbee homeland in Robeson County, and the hog and tobacco counties of the inland southeast. The state's most racially mixed region and the one that has moved most toward Republicans: Robeson voted Democratic by 17 in 2012 and Republican by about 28 in 2024."
+    }
+  ],
+  "notes": "Ten areas. Judgement calls: (1) The Hickory/foothills counties (Catawba, Burke, Caldwell, Alexander, Wilkes, McDowell, Rutherford) are merged with the Triad's ring counties into one Western Piedmont and foothills area because they vote alike; they could be split into 'Triad ring' (about 8%) and 'Foothills' (about 5%) if 11 areas are acceptable. (2) Harnett and Lee are placed in Triangle exurbs (some sources, including the Daily Kos piece, call them Sandhills); Moore (Pinehurst, R+27, affluent retirees) is left in the Sandhills although it is unlike Robeson or Cumberland. (3) Pitt, Nash, Wilson and Lenoir are included with the Black Belt northeast; they are 35-40% Black and near even, less Democratic than Halifax/Edgecombe/Hertford. The Albemarle Sound counties Gates, Chowan, Pasquotank, Perquimans and Tyrrell are with the northeast, while Currituck, Camden, Dare and Hyde go with the coast. (4) Wayne, Sampson and Duplin are placed with the Sandhills/southeast rather than the northeast. (5) Anson (44% Black, close to even) is in the Charlotte metro but placed with the Sandhills; Montgomery goes with the western Piedmont. (6) The coast is kept as one area; it could be split into the Wilmington area (New Hanover, Brunswick, Pender, about 5%) and the central coast/Outer Banks (about 5%). (7) Alamance sits between the Triad and the Triangle and is much closer than its neighbours in the western Piedmont area.",
+  "sources": [
+    {
+      "title": "Why North Carolina is turning blue: A look at the state's political geography (Daily Kos Elections, 2015)",
+      "url": "https://www.dailykos.com/story/2015/9/10/1414999/-Why-North-Carolina-is-turning-blue-A-look-at-the-state-s-political-geography",
+      "used_for": "An eight-region political division (Northeast, Outer Banks, Sandhills, Southeast, Triangle, Charlotte, Piedmont Triad, Mountains) with example counties and each region's partisan character."
+    }
+  ]
+}

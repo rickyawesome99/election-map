@@ -1,0 +1,123 @@
+{
+  "state": "ID",
+  "areas": [
+    {
+      "key": "boise",
+      "name": "Boise and Ada County",
+      "kind": "urban-core",
+      "fips": [
+        "16001"
+      ],
+      "why": "Ada County casts almost 30% of Idaho's vote and is its only large competitive county: R+10.3 in 2024 after R+3.9 in 2020, with a 45% college share."
+    },
+    {
+      "key": "canyon-southwest",
+      "name": "Canyon County and southwest Idaho",
+      "kind": "region",
+      "fips": [
+        "16027",
+        "16045",
+        "16075",
+        "16087",
+        "16073",
+        "16039",
+        "16015",
+        "16003"
+      ],
+      "why": "Nampa, Caldwell and the western Treasure Valley, plus the farm and ranch counties around it and Mountain Home Air Force Base. Canyon is the state's second-largest county, 26% Hispanic, and R+46.6: fast suburban growth that has stayed firmly Republican, unlike Ada."
+    },
+    {
+      "key": "panhandle",
+      "name": "North Idaho Panhandle",
+      "kind": "region",
+      "fips": [
+        "16055",
+        "16017",
+        "16021",
+        "16079",
+        "16009"
+      ],
+      "why": "Coeur d'Alene, Sandpoint and the Silver Valley. A former union-mining Democratic area that has drawn conservative newcomers: Kootenai went from R+34.3 in 2012 to R+51.9 in 2024 and Shoshone from R+8.2 to R+49.4, the largest Republican shift in the state."
+    },
+    {
+      "key": "north-central",
+      "name": "Palouse and Clearwater",
+      "kind": "region",
+      "fips": [
+        "16057",
+        "16069",
+        "16049",
+        "16035",
+        "16061"
+      ],
+      "why": "Moscow (University of Idaho), Lewiston and the timber and wheat counties of north central Idaho. Latah voted Democratic in 2012, 2016 and 2020 before going R+8.0 in 2024; Nez Perce moved from R+20.9 to R+38.6 and the rural counties are over R+60."
+    },
+    {
+      "key": "magic-valley",
+      "name": "Magic Valley",
+      "kind": "region",
+      "fips": [
+        "16083",
+        "16053",
+        "16047",
+        "16063",
+        "16025",
+        "16031",
+        "16067"
+      ],
+      "why": "Twin Falls and the irrigated dairy and row-crop counties of south central Idaho. The most Hispanic part of the state (Jerome 39%, Minidoka 37%, Gooding 32%, Cassia 30%) and solidly Republican at R+49 to R+69."
+    },
+    {
+      "key": "eastern-idaho",
+      "name": "Eastern Idaho",
+      "kind": "region",
+      "fips": [
+        "16019",
+        "16005",
+        "16011",
+        "16065",
+        "16051",
+        "16041",
+        "16043",
+        "16029",
+        "16007",
+        "16077",
+        "16071",
+        "16023",
+        "16033",
+        "16059",
+        "16037"
+      ],
+      "why": "Idaho Falls, Pocatello, Rexburg and the heavily Latter-day Saint upper Snake River and Bear River country. Deeply Republican, with a visible 2016 dip when margins fell (Madison R+87.5 in 2012, R+49.3 in 2016, R+64.3 in 2024); Bannock (Pocatello, Idaho State) is the mild exception at R+25.1."
+    },
+    {
+      "key": "resort-counties",
+      "name": "Sun Valley and resort counties",
+      "kind": "special",
+      "fips": [
+        "16013",
+        "16081",
+        "16085"
+      ],
+      "why": "Sun Valley (Blaine), the Idaho side of the Tetons (Teton) and McCall (Valley): wealthy, high-college ski and second-home counties. Blaine is the state's most Democratic county (D+31.7); Teton flipped from R+11.8 in 2012 to D+6.8 in 2024; Valley is R+18.6 among neighbours at R+50 or more."
+    }
+  ],
+  "notes": "Judgement calls: (1) The resort area is a non-contiguous category of three counties holding 3.0% of the vote. Valley (R+18.6) votes Republican and is the weakest member; without it the area is 2.2%. Wikipedia lists Blaine with the Magic Valley and Teton with Eastern Idaho; both are pulled out because they vote 60 to 100 points to the left of those regions. (2) Lemhi and Custer (the Salmon country, 0.8% together) are attached to Eastern Idaho rather than made a leftover central-mountains area; they are not notably Latter-day Saint. (3) Eastern Idaho is kept whole at 20.5%; a reviewer could split Pocatello and the southeast (Bannock, Power, Bingham, Caribou, Bear Lake, Franklin, Oneida) from the Idaho Falls/Rexburg upper valley, since Bannock is about 25 points less Republican. (4) 'Palouse and Clearwater' spans Latah (R+8) to Idaho County (R+68), a wide range, but it is the standard north central region and too small to split; Wikipedia counts these five counties as part of the wider Panhandle. (5) Elmore, Boise, Adams and Washington follow Idaho Fish and Game's Southwest Region and sit with Canyon rather than Ada.",
+  "sources": [
+    {
+      "title": "Eastern Idaho - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Eastern_Idaho",
+      "used_for": "13-county definition; Latter-day Saint dominance; Teton County as the lone Democratic exception; third-party strength including McMullin in 2016"
+    },
+    {
+      "title": "Magic Valley - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Magic_Valley",
+      "used_for": "eight-county definition and dairy/agriculture economy"
+    },
+    {
+      "title": "Idaho panhandle - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Idaho_panhandle",
+      "used_for": "ten northern counties; former union-mining Democratic strength, conservative in-migration, Latah as the exception"
+    }
+  ]
+}

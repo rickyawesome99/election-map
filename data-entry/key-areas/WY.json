@@ -1,0 +1,84 @@
+{
+  "state": "WY",
+  "areas": [
+    {
+      "key": "teton-albany",
+      "name": "Teton and Albany",
+      "kind": "special",
+      "fips": [
+        "56039",
+        "56001"
+      ],
+      "why": "The state's two Democratic outliers: Jackson Hole's resort county (D+35.3 in 2024, up from D+11.8 in 2012, highest income in the state) and Laramie's University of Wyoming county (R+3.2 in 2024, D+2.8 in 2020). Both have college shares of 55% or more against a state where no other county reaches 40%."
+    },
+    {
+      "key": "cheyenne-southeast",
+      "name": "Cheyenne and the southeast",
+      "kind": "region",
+      "fips": [
+        "56021",
+        "56015",
+        "56031",
+        "56027"
+      ],
+      "why": "The capital, F.E. Warren Air Force Base and the farm counties on the Nebraska line. Laramie County is the largest in the state (16% of the vote) and, at R+32.4, the least Republican after Teton and Albany; the farm counties are R+60 to R+81."
+    },
+    {
+      "key": "casper-wind-river",
+      "name": "Casper and the Wind River country",
+      "kind": "region",
+      "fips": [
+        "56025",
+        "56013"
+      ],
+      "why": "Casper, the oil-services hub of central Wyoming (R+48.6), and Fremont County (Riverton, Lander and the Wind River Reservation), which at R+37.4 and 69% white is the least Republican of the rural counties."
+    },
+    {
+      "key": "powder-river-basin",
+      "name": "Powder River Basin and the northeast",
+      "kind": "region",
+      "fips": [
+        "56005",
+        "56033",
+        "56009",
+        "56019",
+        "56011",
+        "56045"
+      ],
+      "why": "Coal, oil and gas country around Gillette, plus Sheridan and the Black Hills fringe. The most Republican region of the most Republican state: Campbell, Crook and Weston were all R+77 or more in 2024."
+    },
+    {
+      "key": "big-horn-basin",
+      "name": "Big Horn Basin",
+      "kind": "rural",
+      "fips": [
+        "56029",
+        "56003",
+        "56043",
+        "56017"
+      ],
+      "why": "Cody, Powell, Worland and Thermopolis in the irrigated basin east of Yellowstone. Farming, tourism and some oil; uniformly R+59 to R+73 with almost no change since 2012."
+    },
+    {
+      "key": "southwest",
+      "name": "Southwest and the I-80 corridor",
+      "kind": "region",
+      "fips": [
+        "56037",
+        "56041",
+        "56023",
+        "56035",
+        "56007"
+      ],
+      "why": "Rock Springs and Green River's trona and gas fields, Rawlins, Evanston, and the Star Valley and Pinedale country. Sweetwater and Carbon were only R+39 and R+31 in 2012 and were R+53 and R+58 in 2024; Carbon's is the biggest Republican shift in the state."
+    }
+  ],
+  "notes": "Six areas, more than the 2-4 the brief suggests for Wyoming; Big Horn Basin could merge with the Powder River group as 'northern Wyoming' and Casper with the southwest to reach four, at the cost of less natural regions. Judgement calls: (1) 'Teton and Albany' is a non-contiguous category area; it is the standard pairing in Wyoming coverage. (2) Converse is next to Casper but is a Powder River Basin energy county voting R+73.5, so it is with Campbell. (3) Carbon (Rawlins) is placed with the I-80 southwest because it shares Sweetwater's sharp post-2012 shift; it could go with Casper. (4) Fremont is paired with Casper for size; it is distinctive because of the Wind River Reservation but on its own would be a one-county 6% area. (5) Lincoln and Sublette border Teton but vote R+60 or more and are in the southwest.",
+  "sources": [
+    {
+      "title": "While Wyoming's Red Sea Became Redder, Its Blue Island Teton County Got Bluer - Cowboy State Daily",
+      "url": "https://cowboystatedaily.com/2022/11/10/while-wyomings-red-sea-became-redder-its-blue-island-teton-county-got-bluer",
+      "used_for": "Teton as the Democratic base; Democrats competitive only in Teton, Albany and Laramie counties; rural rest of the state getting more Republican"
+    }
+  ]
+}

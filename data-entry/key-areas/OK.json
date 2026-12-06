@@ -1,0 +1,164 @@
+{
+  "state": "OK",
+  "areas": [
+    {
+      "key": "oklahoma-city",
+      "name": "Oklahoma City (Oklahoma County)",
+      "kind": "urban-core",
+      "fips": [
+        "40109"
+      ],
+      "why": "The largest county and the only competitive one: R+17 in 2012, R+1.7 in 2024. About 20% Hispanic and 14% Black, with 36% college graduates."
+    },
+    {
+      "key": "okc-suburbs",
+      "name": "Oklahoma City suburbs",
+      "kind": "suburbs",
+      "fips": [
+        "40017",
+        "40027",
+        "40051",
+        "40081",
+        "40083",
+        "40087",
+        "40125"
+      ],
+      "why": "Cleveland (Norman, the University of Oklahoma) and fast-growing Canadian hold most of the vote and have both narrowed by 11 to 14 points since 2012, to R+15 and R+40. The outer counties (Grady, McClain, Lincoln) remain R+60 or more."
+    },
+    {
+      "key": "tulsa",
+      "name": "Tulsa (Tulsa County)",
+      "kind": "urban-core",
+      "fips": [
+        "40143"
+      ],
+      "why": "The second city: more Republican than Oklahoma County but moving the same way, from R+27 in 2012 to R+15 in 2024."
+    },
+    {
+      "key": "tulsa-suburbs",
+      "name": "Tulsa suburbs",
+      "kind": "suburbs",
+      "fips": [
+        "40037",
+        "40111",
+        "40113",
+        "40117",
+        "40131",
+        "40145"
+      ],
+      "why": "The rest of the Tulsa metro. Rogers, Wagoner and Creek are mostly white commuter counties voting Republican by 50 to 56 points; unlike the Oklahoma City suburbs they have not narrowed since 2012."
+    },
+    {
+      "key": "green-country",
+      "name": "Green Country",
+      "kind": "region",
+      "fips": [
+        "40001",
+        "40021",
+        "40035",
+        "40041",
+        "40091",
+        "40097",
+        "40101",
+        "40105",
+        "40115",
+        "40135",
+        "40147"
+      ],
+      "why": "Northeast Oklahoma outside the Tulsa metro: the Cherokee and Muscogee nations' heartland, with the largest Native American populations in the state, plus Bartlesville. Formerly Democratic at the local level, it swung sharply: Muskogee went from R+15 in 2012 to R+38 in 2024, Mayes from R+33 to R+58, while Cherokee (Tahlequah) remains the least Republican at R+33."
+    },
+    {
+      "key": "little-dixie",
+      "name": "Little Dixie",
+      "kind": "region",
+      "fips": [
+        "40005",
+        "40013",
+        "40019",
+        "40023",
+        "40029",
+        "40049",
+        "40061",
+        "40063",
+        "40069",
+        "40077",
+        "40079",
+        "40085",
+        "40089",
+        "40095",
+        "40099",
+        "40107",
+        "40121",
+        "40123",
+        "40127",
+        "40133"
+      ],
+      "why": "Southeast Oklahoma, settled from the South and for a century a Democratic stronghold. It is now among the most Republican parts of the state and has moved the most: Atoka went from R+48 in 2012 to R+72 in 2024, Le Flore from R+41 to R+65, Pittsburg from R+38 to R+59."
+    },
+    {
+      "key": "southwest",
+      "name": "Southwest Oklahoma",
+      "kind": "region",
+      "fips": [
+        "40015",
+        "40031",
+        "40033",
+        "40055",
+        "40057",
+        "40065",
+        "40067",
+        "40075",
+        "40137",
+        "40141"
+      ],
+      "why": "Lawton and Fort Sill, Altus Air Force Base, Duncan and the cotton and cattle counties along the Red River. Comanche, with large Black and Hispanic populations, is the least Republican county outside the two big metros (R+23); most of the rural counties have shifted right by 10 to 25 points since 2012."
+    },
+    {
+      "key": "northwest-panhandle",
+      "name": "Northwest Oklahoma and the Panhandle",
+      "kind": "rural",
+      "fips": [
+        "40003",
+        "40007",
+        "40009",
+        "40011",
+        "40025",
+        "40039",
+        "40043",
+        "40045",
+        "40047",
+        "40053",
+        "40059",
+        "40071",
+        "40073",
+        "40093",
+        "40103",
+        "40119",
+        "40129",
+        "40139",
+        "40149",
+        "40151",
+        "40153"
+      ],
+      "why": "The wheat, cattle and oil-and-gas plains from Enid and Ponca City west to the Panhandle. Republican long before the rest of rural Oklahoma, so it has barely moved since 2012: Enid and Ponca City's counties vote Republican by about 50 points and most rural counties by 65 to 85. Payne (Stillwater, Oklahoma State University) is the exception at R+25."
+    }
+  ],
+  "notes": "Eight areas. Judgement calls: (1) Payne (Stillwater), Kay (Ponca City) and Noble are north-central counties placed with the northwest plains; Payne is a university county that leans far less Republican (R+25) than its neighbours and could instead be attached to the Oklahoma City suburbs. (2) Green Country follows the state tourism department's 18-county list minus the six Tulsa metro counties, which are split into Tulsa and Tulsa suburbs; Osage and Okmulgee are in the Tulsa metro and kept as suburbs, though both have large Native American populations and vote more like Green Country. Washington (Bartlesville) is in Green Country, not Tulsa suburbs. (3) Little Dixie uses the Oklahoma Historical Society's 13 core counties plus the outlying Coal, Haskell, Hughes, Pontotoc, Seminole and Garvin, and Okfuskee; the outlying Cotton, Jefferson and Stephens are in Southwest Oklahoma instead. Sequoyah and Haskell sit on the Green Country / Little Dixie line. (4) Western Oklahoma is split into a Lawton-centred southwest (5.4%) and the northwest plains and Panhandle; they could be merged as one 'Western Oklahoma' area. (5) Pottawatomie (Shawnee) and Lincoln are in the Oklahoma City suburbs. Statements about Native American population come from general knowledge and the tribal-nation geography, not the packet, which has no Native American column.",
+  "sources": [
+    {
+      "title": "Green Country - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Green_Country",
+      "used_for": "The Oklahoma tourism department's 18 Green Country counties."
+    },
+    {
+      "title": "Little Dixie - Encyclopedia of Oklahoma History and Culture (Oklahoma Historical Society)",
+      "url": "https://www.okhistory.org/publications/enc/entry?entry=LI013",
+      "used_for": "The 13 core and 9 outlying Little Dixie counties and its history as a Democratic stronghold."
+    },
+    {
+      "title": "Little Dixie (Oklahoma) - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Little_Dixie_(Oklahoma)",
+      "used_for": "Confirmation that Little Dixie means southeast Oklahoma, largely the Choctaw Nation area, with boundaries that vary by source."
+    }
+  ]
+}

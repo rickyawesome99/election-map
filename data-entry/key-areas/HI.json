@@ -1,0 +1,42 @@
+{
+  "state": "HI",
+  "areas": [
+    {
+      "key": "oahu",
+      "name": "Oahu (Honolulu)",
+      "kind": "metro",
+      "fips": [
+        "15003"
+      ],
+      "why": "Two-thirds of the state's vote. Heavily Democratic, but its margin has shrunk from D+39.0 in 2012 to D+21.6 in 2024, with Trump's biggest gains reported in working-class neighborhoods such as Kalihi and Waipahu."
+    },
+    {
+      "key": "hawaii-island",
+      "name": "Hawaii Island",
+      "kind": "region",
+      "fips": [
+        "15001"
+      ],
+      "why": "The Big Island (Hilo and Kona), the most Democratic county in 2024 at D+28.3, down from D+51.2 in 2012."
+    },
+    {
+      "key": "maui-kauai",
+      "name": "Maui and Kauai counties",
+      "kind": "region",
+      "fips": [
+        "15009",
+        "15007",
+        "15005"
+      ],
+      "why": "The other neighbor islands, tourism-driven and Democratic. Both were near D+50 in 2012 and have fallen to D+25.9 (Maui) and D+19.5 (Kauai)."
+    }
+  ],
+  "notes": "Kalawao (no votes) is placed with Maui as instructed. Honolulu vs. the neighbor islands is the main divide and all four voting counties have moved the same way; the neighbor islands are split in two only so Hawaii Island (16%) is shown apart from Maui and Kauai (18%, not adjacent islands). Merging them into one 'Neighbor islands' area is equally defensible. Honolulu is 66% of the vote and cannot be split by county.",
+  "sources": [
+    {
+      "title": "Trump's Support In Hawaii Has Grown Since He First Appeared On Ballots In 2016 (Honolulu Civil Beat)",
+      "url": "https://www.civilbeat.org/2024/11/trumps-support-in-hawaii-has-grown-since-he-first-appeared-on-ballots-in-2016/",
+      "used_for": "Where on Oahu Trump gained most (Kalihi, Waipahu)"
+    }
+  ]
+}

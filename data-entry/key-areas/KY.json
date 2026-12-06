@@ -1,0 +1,76 @@
+{
+  "state": "KY",
+  "areas": [
+    {
+      "key": "louisville",
+      "name": "Louisville",
+      "kind": "urban-core",
+      "fips": ["21111"],
+      "why": "Jefferson County, 17% of the state vote and the Democrats' main base; about a fifth Black, and it has moved further Democratic since 2012."
+    },
+    {
+      "key": "louisville-ring",
+      "name": "Louisville ring counties",
+      "kind": "suburbs",
+      "fips": ["21029", "21185", "21211", "21179", "21215", "21163", "21103", "21223", "21093", "21123"],
+      "why": "The suburban and exurban counties around Louisville plus the Elizabethtown-Fort Knox area. All Republican, but they split: college-educated Oldham has moved toward Democrats since 2012, while blue-collar Bullitt, Nelson and Meade moved the other way."
+    },
+    {
+      "key": "lexington",
+      "name": "Lexington",
+      "kind": "urban-core",
+      "fips": ["21067"],
+      "why": "Fayette County, home of the University of Kentucky and the state's best-educated county; it was about even in 2012 and now leans Democratic by high teens."
+    },
+    {
+      "key": "bluegrass",
+      "name": "The Bluegrass",
+      "kind": "region",
+      "fips": ["21209", "21113", "21151", "21073", "21239", "21049", "21017", "21005", "21167", "21021", "21079", "21137", "21097", "21181", "21173", "21229", "21155", "21065", "21197", "21011", "21161", "21201", "21069"],
+      "why": "The horse-farm and small-city counties around Lexington, including Frankfort (Franklin County, close to even), Richmond, Georgetown and Danville. Republican overall but less so than the rest of rural Kentucky, with the growing Lexington suburbs holding steady."
+    },
+    {
+      "key": "northern-kentucky",
+      "name": "Northern Kentucky",
+      "kind": "suburbs",
+      "fips": ["21117", "21015", "21037", "21081", "21191", "21077", "21023", "21041", "21187"],
+      "why": "The Cincinnati suburbs: Kenton, Boone and Campbell cast most of the vote. Long a Republican stronghold, but the three big counties have each moved several points toward Democrats since 2012."
+    },
+    {
+      "key": "eastern-coalfields",
+      "name": "Eastern Kentucky coalfields",
+      "kind": "rural",
+      "fips": ["21195", "21071", "21115", "21159", "21127", "21019", "21089", "21043", "21063", "21135", "21205", "21175", "21153", "21165", "21237", "21025", "21193", "21119", "21133", "21095", "21131", "21129", "21189", "21013"],
+      "why": "Appalachian coal country from Ashland to Harlan. Much of it was Democratic within living memory (Elliott County voted for Obama in 2012 and is now R+51); it has the lowest incomes and college rates in the state."
+    },
+    {
+      "key": "south-central",
+      "name": "South-central Kentucky",
+      "kind": "rural",
+      "fips": ["21125", "21199", "21235", "21121", "21051", "21109", "21203", "21147", "21231", "21207", "21053", "21057", "21001", "21045", "21087", "21217", "21171", "21169"],
+      "why": "The London-Somerset-Lake Cumberland country: Republican since the Civil War, not a recent convert, and the most lopsided part of the state. Jackson, Clay and McCreary are all above R+75."
+    },
+    {
+      "key": "pennyrile-western-coalfield",
+      "name": "Pennyrile and Western Coalfield",
+      "kind": "region",
+      "fips": ["21227", "21009", "21003", "21213", "21141", "21061", "21031", "21099", "21219", "21047", "21221", "21033", "21085", "21027", "21059", "21101", "21107", "21177", "21183", "21225", "21233", "21149", "21091", "21055"],
+      "why": "Western Kentucky between the Bluegrass and the lakes: the small metros of Bowling Green, Owensboro, Henderson and Hopkinsville and the farm and coal counties around them. The cities run R+20 to R+30; the old Democratic coal counties (Muhlenberg, Union, Webster) have swung sharply Republican since 2012."
+    },
+    {
+      "key": "jackson-purchase",
+      "name": "Jackson Purchase",
+      "kind": "rural",
+      "fips": ["21145", "21157", "21035", "21083", "21007", "21039", "21105", "21075", "21139", "21143"],
+      "why": "The far-western tip beyond the Tennessee River, centred on Paducah and Murray. Culturally Deep South and once the most Democratic part of rural Kentucky; now heavily Republican."
+    }
+  ],
+  "notes": "Judgement calls: (1) Eastern Kentucky is split in two on political history rather than geology: the coalfield counties (Big Sandy, Kentucky River, Ashland area), mostly ex-Democratic, versus the old-line Republican south-central counties (Laurel, Pulaski, Whitley, Knox, Clay, Jackson, Rockcastle and Lake Cumberland). Harlan, Bell, Leslie, Lee and Owsley are coal counties placed in the coalfields even though they were Republican in 2012 like the south-central group; a reviewer could move them. Laurel, Knox, Whitley, Clay and Jackson are in the UK list's Eastern Coal Field but placed in South-central here. (2) Pennyrile and Western Coalfield (about 16%) could be split into 'Bowling Green and the Pennyrile' (Warren, Barren, Allen, Simpson, Logan, Edmonson, Butler, Hart, Todd, Christian, Trigg, Caldwell, Grayson, Breckinridge, about 9%) and 'Owensboro and the Western Coalfield' (Daviess, Henderson, Hopkins, Muhlenberg, Ohio, Union, Webster, McLean, Hancock, Crittenden, about 7%) if ten areas are acceptable. (3) Hardin and Larue (Elizabethtown/Fort Knox) are attached to the Louisville ring rather than the Pennyrile. (4) Livingston and Lyon are added to the Jackson Purchase (Paducah metro / lakes) though they are east of the Tennessee River. (5) Mason, Robertson and Fleming go with the Bluegrass, Bracken with Northern Kentucky (Cincinnati metro), Lewis with the coalfields; Estill, Powell, Bath and Montgomery are on the Bluegrass/Appalachian edge and are placed in the Bluegrass. (6) Franklin County (Frankfort, nearly even) sits in the Bluegrass and is unlike its neighbours.",
+  "sources": [
+    {
+      "title": "Kentucky regions (University of Kentucky, National Digital Newspaper Program)",
+      "url": "https://www.uky.edu/Projects/NDNP/regions.html",
+      "used_for": "County lists for the Eastern Mountain Coal Fields, Bluegrass, Knobs, Pennyrile, Jackson Purchase and Western Coal Fields; the base for the Purchase, Western Coalfield, Pennyrile and coalfield memberships."
+    }
+  ]
+}

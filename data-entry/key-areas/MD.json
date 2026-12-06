@@ -1,0 +1,109 @@
+{
+  "state": "MD",
+  "areas": [
+    {
+      "key": "baltimore-city",
+      "name": "Baltimore city",
+      "kind": "urban-core",
+      "fips": [
+        "24510"
+      ],
+      "why": "Majority-Black independent city, D+73.0 in 2024 and little changed since 2016."
+    },
+    {
+      "key": "baltimore-suburbs",
+      "name": "Baltimore suburbs",
+      "kind": "suburbs",
+      "fips": [
+        "24005",
+        "24003",
+        "24027"
+      ],
+      "why": "Baltimore County, Anne Arundel and Howard, about 30% of the state vote. All three moved Democratic from 2016 to 2024, Anne Arundel the most (D+2.2 to D+13.9)."
+    },
+    {
+      "key": "baltimore-exurbs",
+      "name": "Harford and Carroll",
+      "kind": "exurbs",
+      "fips": [
+        "24025",
+        "24013"
+      ],
+      "why": "The outer ring north and west of Baltimore and the largest Republican vote in the state, though both counties narrowed by about 9 points between 2016 and 2024."
+    },
+    {
+      "key": "montgomery",
+      "name": "Montgomery County",
+      "kind": "suburbs",
+      "fips": [
+        "24031"
+      ],
+      "why": "The largest county in the state and one of the best educated in the country (61% college); D+53.3 in 2024."
+    },
+    {
+      "key": "prince-georges-charles",
+      "name": "Prince George's and Charles",
+      "kind": "suburbs",
+      "fips": [
+        "24033",
+        "24017"
+      ],
+      "why": "The majority-Black suburbs south and east of Washington. Prince George's is the most Democratic county in the state (D+75.2 in 2024); Charles, 48% Black, moved from D+30.3 in 2016 to D+40.7."
+    },
+    {
+      "key": "southern-maryland",
+      "name": "Southern Maryland",
+      "kind": "exurbs",
+      "fips": [
+        "24037",
+        "24009"
+      ],
+      "why": "Calvert and St. Mary's: outer Washington exurbs and the Patuxent River naval air station. Republican, with margins slightly smaller in 2024 than in 2016."
+    },
+    {
+      "key": "frederick",
+      "name": "Frederick County",
+      "kind": "exurbs",
+      "fips": [
+        "24021"
+      ],
+      "why": "A fast-growing county pulled into the Washington orbit that flipped from R+2.4 in 2016 to D+8.8 in 2024."
+    },
+    {
+      "key": "western-maryland",
+      "name": "Western Maryland",
+      "kind": "rural",
+      "fips": [
+        "24043",
+        "24001",
+        "24023"
+      ],
+      "why": "Hagerstown, Cumberland and the Appalachian panhandle. Strongly Republican; Garrett (R+54.0 in 2024) is the most Republican county in the state."
+    },
+    {
+      "key": "eastern-shore",
+      "name": "Eastern Shore",
+      "kind": "rural",
+      "fips": [
+        "24015",
+        "24045",
+        "24047",
+        "24035",
+        "24041",
+        "24019",
+        "24011",
+        "24029",
+        "24039"
+      ],
+      "why": "The nine counties east of the Chesapeake Bay: farms, watermen, Salisbury and Ocean City. Republican overall, with Talbot and Kent close to even and Wicomico competitive."
+    }
+  ],
+  "notes": "Base is the Goucher College Poll's regions (Central: Carroll, Harford, Howard; Southern: Calvert, Charles, St. Mary's; Eastern Shore: the nine shore counties including Cecil; Western: Allegany, Garrett, Frederick, Washington; with Montgomery, Prince George's, Baltimore County, Baltimore city and Anne Arundel reported on their own). Departures, all made on the packet's numbers: (1) Charles is moved out of Southern Maryland and paired with Prince George's, because it is D+40.7 and 48% Black while Calvert and St. Mary's are Republican; this is the least conventional call and leaves Southern Maryland at 3.7% of the vote. (2) Frederick (D+8.8, trending Democratic) is separated from Western Maryland (Washington, Allegany, Garrett, all R+23 or more). (3) Howard is grouped with Baltimore County and Anne Arundel as Democratic inner suburbs instead of with Republican Carroll and Harford. (4) Montgomery and Prince George's are kept apart rather than pooled as 'the Washington suburbs' (pooled they are 30% of the vote); merge them, and Frederick into Western Maryland, if nine areas is too many. Cecil is kept on the Eastern Shore by convention although it is in the Philadelphia-Wilmington metro and votes like Harford. Queen Anne's is in the federal Baltimore metro but is an Eastern Shore county.",
+  "sources": [
+    {
+      "title": "Goucher College Poll, October 2021 (Part 3)",
+      "url": "https://www.goucher.edu/hughes-center/documents/Goucher-College-Poll-Oct-2021-Part-3.pdf",
+      "used_for": "County lists for the poll's Central, Southern, Eastern Shore and Western regions"
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "state": "VT",
+  "areas": [
+    {
+      "key": "burlington-area",
+      "name": "Burlington area",
+      "kind": "urban-core",
+      "fips": [
+        "50007"
+      ],
+      "why": "Chittenden County is the state's only real metro, home to Burlington and the University of Vermont, and casts 26% of the vote. It is the most Democratic county (D+46.0) and the only one whose presidential margin is clearly larger now than in 2012 (D+42 to D+54)."
+    },
+    {
+      "key": "franklin-grand-isle",
+      "name": "Franklin and Grand Isle counties",
+      "kind": "exurbs",
+      "fips": [
+        "50011",
+        "50013"
+      ],
+      "why": "The dairy country and lake islands north of Burlington, around St. Albans; in the Burlington metro but voting nothing like it. Franklin leans D+0.4 and its presidential margin fell from D+23 in 2012 to D+3 in 2024."
+    },
+    {
+      "key": "northeast-kingdom",
+      "name": "Northeast Kingdom",
+      "kind": "rural",
+      "fips": [
+        "50009",
+        "50019",
+        "50005"
+      ],
+      "why": "Essex, Orleans and Caledonia: the state's most rural corner, built on dairy, maple and ski tourism, with the lowest college shares outside Franklin County. It is the most Republican part of Vermont; Essex and Orleans voted for Trump in 2024 after backing Obama by 13 and 24 points in 2012."
+    },
+    {
+      "key": "central-vermont",
+      "name": "Central Vermont",
+      "kind": "region",
+      "fips": [
+        "50023",
+        "50015",
+        "50001",
+        "50017"
+      ],
+      "why": "Montpelier and Barre, the Stowe and Mad River ski towns, Middlebury and the upper White River valley: state government, colleges and resorts. Washington, Lamoille and Addison all lean about D+30 or more, with Orange lower at D+16."
+    },
+    {
+      "key": "southwest-vermont",
+      "name": "Rutland and Bennington",
+      "kind": "region",
+      "fips": [
+        "50021",
+        "50003"
+      ],
+      "why": "The western side of the Green Mountains in the south, centred on the old industrial city of Rutland. Rutland County is the most competitive of the state's larger counties (D+2.3; its presidential margin fell from D+22 in 2012 to D+5 in 2024) and, with Caledonia, saw the most legislative seats flip to Republicans in 2024."
+    },
+    {
+      "key": "southeast-vermont",
+      "name": "Windham and Windsor counties",
+      "kind": "region",
+      "fips": [
+        "50025",
+        "50027"
+      ],
+      "why": "The Connecticut River side of southern Vermont: Brattleboro, the Upper Valley towns across from Dartmouth, and Woodstock. Both counties are strongly Democratic (D+40.5 and D+30.6) and have moved far less than the western side of the mountains."
+    }
+  ],
+  "notes": "Vermont could be done in four areas; six are used because the three places analysts single out as where Republicans compete (Franklin County, the Northeast Kingdom, Rutland County) each sit next to counties 30+ points more Democratic. All six areas hold at least 8% of the vote. Judgement calls: (1) Franklin and Grand Isle are outlying counties of the Burlington metro but are split from Chittenden because Franklin's lean is 45 points to its right; they could instead be merged with the Northeast Kingdom as a 'northern tier' (about 18% of the vote) if fewer areas are wanted. Grand Isle (D+14.9) is between the two and follows Franklin by geography. (2) Addison is usually called Champlain Valley; it is placed in Central Vermont because it votes like Washington and Lamoille (about D+30), not like Franklin, and adding it to Chittenden would push that area past 32%. (3) Orange is split between the Montpelier/Barre orbit and the Upper Valley (it is in the Lebanon-Claremont micro area); it could go with Windsor. (4) Bennington (D+20.7) is 18 points more Democratic than Rutland; the pair follows the conventional southwest grouping, and the difference is within the checker's tolerance. The Polidata regional map PDF (a five-region scheme: Southwest, Champlain Valley, Southeast, Central, Northeast Kingdom) could not be read by the fetch tool and was seen only as a search summary, so it is not listed as a source.",
+  "sources": [
+    {
+      "title": "Northeast Kingdom (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Northeast_Kingdom",
+      "used_for": "Definition of the Northeast Kingdom as Essex, Orleans and Caledonia counties; its farm and tourism economy."
+    },
+    {
+      "title": "Those Republican gains in the Vermont House and Senate? Here's where they came from (Vermont Public, 2024)",
+      "url": "https://www.vermontpublic.org/local-news/2024-11-06/those-republican-gains-in-the-vermont-house-and-senate-heres-where-they-came-from",
+      "used_for": "Where Republican legislative pickups were in 2024: most in Rutland and Caledonia, also Franklin, Orleans and others; Democratic holds in Windham."
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "state": "WV",
+  "areas": [
+    {
+      "key": "eastern-panhandle",
+      "name": "Eastern Panhandle",
+      "kind": "exurbs",
+      "fips": ["54003", "54037", "54065"],
+      "why": "Berkeley, Jefferson and Morgan: the fast-growing Washington-Baltimore commuter end of the state, with the highest incomes in West Virginia. Jefferson is one of the least Republican counties in the state; Berkeley is solidly Republican."
+    },
+    {
+      "key": "potomac-highlands-greenbrier",
+      "name": "Potomac Highlands and Greenbrier Valley",
+      "kind": "rural",
+      "fips": ["54057", "54027", "54031", "54023", "54071", "54083", "54093", "54075", "54025", "54063", "54089"],
+      "why": "The thinly populated Allegheny mountain counties along the Virginia line: farming, timber and ski/resort country. The northern end (Grant, Mineral, Hampshire) has been Republican since the Civil War and is the reddest ground in the state."
+    },
+    {
+      "key": "northern-panhandle",
+      "name": "Northern Panhandle",
+      "kind": "region",
+      "fips": ["54029", "54009", "54069", "54051", "54103", "54095"],
+      "why": "The Wheeling-Weirton steel and chemical valley wedged between Ohio and Pennsylvania. Formerly union Democratic; Brooke and Hancock were R+11 and R+21 in 2012 and voted Republican by about 45 in 2024."
+    },
+    {
+      "key": "north-central",
+      "name": "North Central (Morgantown-Clarksburg)",
+      "kind": "region",
+      "fips": ["54061", "54049", "54033", "54077", "54091", "54001", "54097", "54041", "54017", "54021", "54007", "54101"],
+      "why": "The I-79 corridor: Morgantown (West Virginia University; Monongalia is the only county here with a Democratic lean), Fairmont and Clarksburg, plus the rural counties around them. The corridor counties are the least Republican part of the state outside Kanawha and Jefferson."
+    },
+    {
+      "key": "mid-ohio-valley",
+      "name": "Mid-Ohio Valley",
+      "kind": "region",
+      "fips": ["54107", "54035", "54073", "54085", "54105", "54087", "54013"],
+      "why": "Parkersburg (Wood County) and the small Ohio River and oil-and-gas counties around it; steadily and heavily Republican, with Wood alone casting nearly 5% of the state vote."
+    },
+    {
+      "key": "charleston",
+      "name": "Charleston and the Kanawha Valley",
+      "kind": "metro",
+      "fips": ["54039", "54079", "54015"],
+      "why": "The state capital region. Kanawha is the largest county and the closest of the big ones (single-digit Republican lean), while suburban Putnam is strongly Republican."
+    },
+    {
+      "key": "huntington",
+      "name": "Huntington area",
+      "kind": "metro",
+      "fips": ["54011", "54099", "54053"],
+      "why": "Huntington (Cabell County, home of Marshall University) and its neighbours on the Ohio River. Cabell is among the less Republican counties; Wayne and Mason have swung hard right since 2012."
+    },
+    {
+      "key": "southern-coalfields",
+      "name": "Southern coalfields",
+      "kind": "rural",
+      "fips": ["54045", "54059", "54005", "54043", "54109", "54047", "54081", "54055", "54019", "54067"],
+      "why": "The historic coal counties from Logan and Mingo to Beckley and Bluefield: once the Democratic heart of the state, now among its most Republican, with low college attainment and falling population."
+    }
+  ],
+  "notes": "Judgement calls: (1) Boone and Lincoln are in the Charleston metro but are coal counties that vote and have moved like Logan and Mingo, so they are in the Southern coalfields; Clay stays with Charleston (it is small either way). (2) The Potomac Highlands (Mineral, Hampshire, Hardy, Grant, Pendleton, plus Randolph, Tucker, Pocahontas per the wider tourism definition) are joined with Greenbrier, Monroe and Summers to make one eastern-mountain area; Summers and Greenbrier could instead go with the coalfields. Mineral, Hampshire and Hardy are sometimes counted in a wider Eastern Panhandle; kept out because they are rural and far more Republican than Berkeley/Jefferson. (3) Wetzel and Tyler are in the Northern Panhandle per the state tourism definition, though Tyler could go with the Mid-Ohio Valley. (4) Mason is placed with Huntington rather than the Mid-Ohio Valley. (5) Braxton, Webster, Gilmer and Lewis (central 'Mountain Lakes' counties) are attached to North Central; Nicholas to the coalfields. The Wikipedia regions list has no county assignments and the tourism page only names a few counties, so membership mostly rests on the packet and general knowledge of the state's travel/planning regions.",
+  "sources": [
+    {
+      "title": "What's a 'panhandle'? Explore West Virginia's most northern and eastern arms (WV Tourism)",
+      "url": "https://wvtourism.com/whats-panhandle-explore-west-virginias-northern-eastern-arms/",
+      "used_for": "Confirms Wetzel in the Northern Panhandle, Berkeley in the Eastern Panhandle, and Grant/Hardy/Hampshire in the Potomac Highlands."
+    },
+    {
+      "title": "List of regions of West Virginia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/List_of_regions_of_West_Virginia",
+      "used_for": "Region names in common use (Eastern Panhandle, Northern Panhandle, Potomac Highlands, North Central, Southern); it gives no county lists."
+    }
+  ]
+}

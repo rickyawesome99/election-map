@@ -1,0 +1,141 @@
+{
+  "state": "MT",
+  "areas": [
+    {
+      "key": "missoula",
+      "name": "Missoula",
+      "kind": "urban-core",
+      "fips": [
+        "30063"
+      ],
+      "why": "The University of Montana's county and the Democrats' largest vote bank: D+21.4 in 2024 on 12% of the state's vote, and more Democratic than in 2012."
+    },
+    {
+      "key": "bozeman",
+      "name": "Bozeman and Paradise Valley",
+      "kind": "region",
+      "fips": [
+        "30031",
+        "30067"
+      ],
+      "why": "Montana State University, tech and resort growth. Gallatin has the state's highest college share (54%) and flipped from R+5.0 in 2012 to D+3.2 in 2024; neighbouring Park (Livingston, Yellowstone gateway) has edged the same way, from R+10.6 to R+7.7."
+    },
+    {
+      "key": "helena-butte",
+      "name": "Helena, Butte and Anaconda",
+      "kind": "region",
+      "fips": [
+        "30049",
+        "30043",
+        "30093",
+        "30023"
+      ],
+      "why": "The state capital and the old union mining and smelter towns. Lewis and Clark is a near-even government county (R+5.7); Silver Bow and Deer Lodge were D+32 in 2012 and D+7.0 and D+1.0 in 2024, the steepest Democratic decline in western Montana."
+    },
+    {
+      "key": "flathead-northwest",
+      "name": "Flathead and the northwest",
+      "kind": "region",
+      "fips": [
+        "30029",
+        "30053",
+        "30089",
+        "30047",
+        "30061"
+      ],
+      "why": "Kalispell, Whitefish and the timber counties of the far northwest: fast-growing and strongly Republican (Flathead R+33.8, Lincoln and Sanders over R+50). Lake County, partly on the Flathead Reservation, is the mildest at R+19.9."
+    },
+    {
+      "key": "bitterroot-southwest",
+      "name": "Bitterroot and southwest valleys",
+      "kind": "rural",
+      "fips": [
+        "30081",
+        "30001",
+        "30057",
+        "30039",
+        "30077"
+      ],
+      "why": "The Bitterroot Valley south of Missoula and the ranching valleys of the southwest. Ravalli holds most of the votes and is R+40.6; the whole group has sat near R+40 to R+50 with little change since 2012."
+    },
+    {
+      "key": "billings",
+      "name": "Billings area",
+      "kind": "metro",
+      "fips": [
+        "30111",
+        "30009",
+        "30095"
+      ],
+      "why": "The state's largest city and its metro: energy, refining, agriculture and medical services. Yellowstone County casts 13.5% of the vote and has been steady at about R+27 in 2016 and 2024."
+    },
+    {
+      "key": "great-falls-central",
+      "name": "Great Falls and central Montana",
+      "kind": "region",
+      "fips": [
+        "30013",
+        "30041",
+        "30099",
+        "30015",
+        "30073",
+        "30101",
+        "30051",
+        "30027",
+        "30045",
+        "30059",
+        "30107",
+        "30007",
+        "30037",
+        "30065",
+        "30069",
+        "30097"
+      ],
+      "why": "Great Falls with Malmstrom Air Force Base, the Golden Triangle wheat counties, Havre and the central ranching counties around Lewistown. Cascade went from R+9.0 in 2012 to R+22.3 in 2024 and Hill from D+3.5 to R+18.2: once-competitive ground that Democrats have lost."
+    },
+    {
+      "key": "eastern-plains",
+      "name": "Eastern plains and Hi-Line",
+      "kind": "rural",
+      "fips": [
+        "30071",
+        "30105",
+        "30019",
+        "30091",
+        "30083",
+        "30021",
+        "30017",
+        "30087",
+        "30025",
+        "30011",
+        "30075",
+        "30033",
+        "30055",
+        "30079",
+        "30109",
+        "30103"
+      ],
+      "why": "The thinly populated wheat, cattle, oil and coal counties east of Billings and along the eastern Hi-Line (Glendive, Miles City, Sidney, Glasgow). The most Republican part of the state: Garfield was R+89.6 in 2024 and most counties are over R+50."
+    },
+    {
+      "key": "reservation-counties",
+      "name": "Reservation counties",
+      "kind": "special",
+      "fips": [
+        "30035",
+        "30003",
+        "30085",
+        "30005"
+      ],
+      "why": "Blackfeet (Glacier), Crow and Northern Cheyenne (Big Horn), Fort Peck (Roosevelt) and Fort Belknap (Blaine): the four counties under 45% white. All voted Democratic by 15 points or more in 2012; in 2024 only Glacier did (D+19.6), with the other three narrowly Republican."
+    }
+  ],
+  "notes": "Nine areas, more than the 3-6 suggested for small states, because Montana's western cities differ sharply; merging 'Bitterroot and southwest valleys' into the Flathead group (both conservative in-migration valleys, but not contiguous without Missoula) and the reservations into their neighbours would give seven. Judgement calls: (1) The reservation area is non-contiguous and limited to the four counties under 45% white. Lake (Flathead Reservation, 65% white, R+20), Hill (Rocky Boy's, 67% white), Rosebud (Northern Cheyenne, 51% white, R+37) and Pondera stay in their geographic regions. (2) Jefferson (R+36.5) is a Helena commuter county placed with Helena and Butte to keep that area contiguous, though it votes well to the right of them; Broadwater, also in the Helena metro, votes R+60 and is placed with central Montana. (3) Hill, Liberty and Toole are Hi-Line counties placed with Great Falls (Golden Triangle) rather than the eastern Hi-Line, since the Blaine reservation county sits between them and Phillips. (4) Mineral is in the Missoula metro but votes like Sanders and is in the northwest. (5) Park is paired with Gallatin on the strength of its lean (R+7.7 against R+30 or more in other neighbours). FiveThirtyEight's 'Presidential Geography: Montana' could not be opened (redirects to ABC News), and Wikipedia's Hi-Line page lists no counties.",
+  "sources": [
+    {
+      "title": "Montana's Changing Electoral Geography - GeoCurrents",
+      "url": "https://www.geocurrents.info/geopolitics/elections/montanas-changing-electoral-geography",
+      "used_for": "Gallatin's move to the Democrats, Cascade's move to Republicans, Silver Bow's fading Democratic margin, solidly Republican east, Native-majority counties as the Democratic exceptions on the plains, Flathead detail"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "state": "RI",
+  "areas": [
+    {
+      "key": "providence-county",
+      "name": "Providence County",
+      "kind": "metro",
+      "fips": [
+        "44007"
+      ],
+      "why": "More than half the state's vote: Providence, Pawtucket, Central Falls, Cranston and Woonsocket plus the Republican-leaning rural towns of the northwest. It is a quarter Hispanic and has the state's lowest college share, and its Democratic margin has fallen from D+35 in 2012 to D+14 in 2024."
+    },
+    {
+      "key": "kent-county",
+      "name": "Warwick and Kent County",
+      "kind": "suburbs",
+      "fips": [
+        "44003"
+      ],
+      "why": "The West Bay suburbs south of Providence: Warwick, West Warwick, Coventry and East Greenwich. It is the state's swing county, D+18 in 2012, narrowly for Trump in 2016, and D+2 in 2024; West Warwick flipped to Trump in 2024."
+    },
+    {
+      "key": "south-county",
+      "name": "South County",
+      "kind": "region",
+      "fips": [
+        "44009"
+      ],
+      "why": "Washington County, known locally as South County: the University of Rhode Island, beach towns, and an electorate that is 52% college-educated. Unlike Providence and Kent it votes about as Democratic now (D+15) as it did in 2012 (D+17)."
+    },
+    {
+      "key": "east-bay-newport",
+      "name": "East Bay and Newport",
+      "kind": "region",
+      "fips": [
+        "44001",
+        "44005"
+      ],
+      "why": "Bristol and Newport counties on the east side of Narragansett Bay: Barrington, Bristol, Aquidneck Island and the Navy presence at Newport, both over half college-educated. They are now the state's most Democratic counties (about D+26) and have moved left since 2012 while Providence County moved right."
+    }
+  ],
+  "notes": "Rhode Island has five counties and Providence County is 52.9% of the vote; it cannot be split at county level, so it is far over the 35% guideline. Its internal divide (Providence and the Blackstone Valley cities vs. Trump-voting western towns such as Foster, Glocester, Scituate and Johnston) is invisible here. Judgement calls: (1) Bristol and Newport counties are merged as the East Bay; they are joined by the Mount Hope Bridge rather than by land, vote within two points of each other and move together. (2) Kent and Washington are kept separate, though both are small, because they differ by 10 points of lean and Kent has swung much more. No source dividing Rhode Island into election regions with a county list was found; the Polidata regional map PDF could not be read by the fetch tool, and the Providence Journal town-by-town article returned a 404. Town-level statements about Foster, Glocester, Scituate and Johnston come from search-result summaries only (not opened pages) and are in these notes, not in any 'why'.",
+  "sources": [
+    {
+      "title": "2024 United States presidential election in Rhode Island (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/2024_United_States_presidential_election_in_Rhode_Island",
+      "used_for": "Trump flipped Richmond, West Warwick and Woonsocket in 2024."
+    }
+  ]
+}

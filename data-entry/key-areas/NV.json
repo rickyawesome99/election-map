@@ -1,0 +1,46 @@
+{
+  "state": "NV",
+  "areas": [
+    {
+      "key": "clark",
+      "name": "Clark County",
+      "kind": "metro",
+      "fips": ["32003"],
+      "why": "Las Vegas and its suburbs cast about 69% of the vote and are the Democrats' base, but the margin has shrunk every cycle: D+15 in 2012, D+11 in 2016, D+9 in 2020, D+3 in 2024. It is the only majority non-white county in the state."
+    },
+    {
+      "key": "washoe",
+      "name": "Washoe County",
+      "kind": "metro",
+      "fips": ["32031"],
+      "why": "Reno and Sparks, about 18% of the vote and the state's swing county: once Republican, it has voted Democratic for president by one to five points in each election from 2012 to 2024."
+    },
+    {
+      "key": "carson-douglas-lyon",
+      "name": "Carson City, Douglas and Lyon",
+      "kind": "exurbs",
+      "fips": ["32510", "32005", "32019", "32029"],
+      "why": "The state capital and the fast-growing counties south and east of Reno (Minden/Gardnerville, Lake Tahoe's east shore, Fernley, Dayton, Virginia City). Republican, from R+11 in Carson City to R+44 in Lyon, and together larger than the rest of rural Nevada."
+    },
+    {
+      "key": "rural-nevada",
+      "name": "Rural Nevada",
+      "kind": "rural",
+      "fips": ["32023", "32007", "32001", "32013", "32033", "32015", "32017", "32027", "32021", "32011", "32009"],
+      "why": "The mining and ranching counties locals call 'the rurals' or 'cow counties': the gold-mining I-80 corridor (Elko, Humboldt, Lander, Eureka, Pershing), Pahrump in Nye County, and the empty centre. R+36 to R+78 in 2024 and far more Republican than in 2012, when Nye was R+24 and Mineral R+11."
+    }
+  ],
+  "notes": "Clark County is 69% of the vote and cannot be split with whole counties; this is unavoidable and the Clark / Washoe / rurals scheme is what every Nevada source uses (Brookings counts everything outside Clark and Washoe, 15 counties, as 'the Rurals'). I split those 15 in two so neither is a pure leftover: the Carson/Douglas/Lyon/Storey group (7.0% of the vote, the Reno-Carson combined area's southern and eastern edge) and the remaining 11 (5.8%). Judgement calls: Churchill (Fallon, R+50) is in Rural Nevada although the 'Rurals of Nevada' Substack puts it in its 'Western Rural' group with Douglas, Lyon and Storey; I kept it rural because it is a farm/Navy county outside the Reno-Carson commuter zone and votes like Elko rather than like Carson City. Storey (0.2%, R+39, part of the Reno metro) is with Carson/Douglas/Lyon, which surround it. Nye (Pahrump) is functionally a Las Vegas exurb and the biggest rural county; it stays in Rural Nevada because it is too small (1.8%) to stand alone and votes R+42. Four areas is at the low end, but the rural remainder is too small to cut further (the I-80 mining corridor would be about 2.5%).",
+  "sources": [
+    {
+      "title": "Blue metros, red state politics in the 2022 Nevada midterm elections (Brookings)",
+      "url": "https://www.brookings.edu/articles/blue-metros-red-state-politics-in-the-2022-nevada-midterm-elections",
+      "used_for": "The three-region convention (Clark, Washoe, the Rurals = the other 15 counties) and the description of Clark as the Democratic firewall and Washoe as a former Republican county that moved Democratic."
+    },
+    {
+      "title": "Deeper Red Rurals but Still Losing Senate Races (Rurals of Nevada, Substack)",
+      "url": "https://ruralsofnevada.substack.com/p/deeper-red-rurals-but-still-losing",
+      "used_for": "A sub-division of the rural counties: Western Rural (Churchill, Douglas, Lyon, Storey), I-80 Corridor (Elko, Eureka, Humboldt, Lander, Pershing), Central Rurals (Esmeralda, Lincoln, Mineral, Nye, White Pine), with Carson City counted as urban."
+    }
+  ]
+}

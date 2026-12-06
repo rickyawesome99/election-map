@@ -1,0 +1,226 @@
+{
+  "state": "VA",
+  "areas": [
+    {
+      "key": "inner-nova",
+      "name": "Inner Northern Virginia",
+      "kind": "urban-core",
+      "fips": [
+        "51059",
+        "51013",
+        "51510",
+        "51600",
+        "51610"
+      ],
+      "why": "Fairfax County, Arlington, Alexandria and the two small cities inside Fairfax: the dense, highly educated Washington suburbs (college share 62-80%) that are the Democrats' largest vote bank in the state. Margins slipped a little in 2024 from their 2020 peak but remain far above 2012."
+    },
+    {
+      "key": "outer-nova",
+      "name": "Outer Northern Virginia",
+      "kind": "suburbs",
+      "fips": [
+        "51107",
+        "51153",
+        "51683",
+        "51685",
+        "51179",
+        "51177",
+        "51630"
+      ],
+      "why": "Loudoun, Prince William and the I-95 corridor down to Fredericksburg: fast-growing, diverse commuter counties that were close or Republican in 2012 and have moved Democratic since. Stafford is now about even and Spotsylvania still leans Republican."
+    },
+    {
+      "key": "richmond-core",
+      "name": "Richmond and Henrico",
+      "kind": "urban-core",
+      "fips": [
+        "51760",
+        "51087"
+      ],
+      "why": "The city of Richmond and Henrico County, the Democratic centre of the capital region; Henrico went from D+12 in 2012 to the high 20s."
+    },
+    {
+      "key": "richmond-suburbs",
+      "name": "Richmond suburbs and Tri-Cities",
+      "kind": "suburbs",
+      "fips": [
+        "51041",
+        "51085",
+        "51145",
+        "51075",
+        "51127",
+        "51007",
+        "51036",
+        "51730",
+        "51670",
+        "51570",
+        "51149",
+        "51053"
+      ],
+      "why": "Chesterfield, which flipped from Republican in 2012 to Democratic by 2024, plus the still strongly Republican outer counties (Hanover, Powhatan, Goochland, New Kent) and the Petersburg-Hopewell Tri-Cities to the south."
+    },
+    {
+      "key": "hampton-roads-cities",
+      "name": "Hampton Roads core cities",
+      "kind": "urban-core",
+      "fips": [
+        "51710",
+        "51740",
+        "51650",
+        "51700",
+        "51800"
+      ],
+      "why": "Norfolk, Portsmouth, Hampton, Newport News and Suffolk: port and shipyard cities that are 39-50% Black and reliably Democratic, with margins that have barely moved since 2012."
+    },
+    {
+      "key": "hampton-roads-suburbs",
+      "name": "Hampton Roads suburbs",
+      "kind": "suburbs",
+      "fips": [
+        "51810",
+        "51550",
+        "51095",
+        "51199",
+        "51830",
+        "51735",
+        "51093",
+        "51181"
+      ],
+      "why": "Virginia Beach, Chesapeake and the upper Peninsula (James City, York, Williamsburg): military-heavy swing territory. Virginia Beach and James City voted Republican in 2012 and narrowly Democratic in 2024."
+    },
+    {
+      "key": "southside-tidewater",
+      "name": "Southside and rural Tidewater",
+      "kind": "rural",
+      "fips": [
+        "51193",
+        "51133",
+        "51103",
+        "51159",
+        "51099",
+        "51057",
+        "51119",
+        "51097",
+        "51101",
+        "51073",
+        "51115",
+        "51033",
+        "51001",
+        "51131",
+        "51143",
+        "51590",
+        "51089",
+        "51690",
+        "51141",
+        "51083",
+        "51117",
+        "51037",
+        "51111",
+        "51135",
+        "51147",
+        "51049",
+        "51029",
+        "51025",
+        "51081",
+        "51595",
+        "51183",
+        "51175",
+        "51620"
+      ],
+      "why": "The rural south and east: the tobacco and timber counties along the North Carolina line, the Northern Neck and Middle Peninsula, and the Eastern Shore. Many counties have large Black populations and were closely divided a decade ago; most have moved toward Republicans since."
+    },
+    {
+      "key": "charlottesville-piedmont",
+      "name": "Charlottesville and the Piedmont",
+      "kind": "region",
+      "fips": [
+        "51003",
+        "51540",
+        "51065",
+        "51079",
+        "51125",
+        "51109",
+        "51137",
+        "51113",
+        "51061",
+        "51047",
+        "51157"
+      ],
+      "why": "The University of Virginia's home (Charlottesville and Albemarle, strongly Democratic and still moving that way) surrounded by Republican horse-country and exurban counties running north to Fauquier and Culpeper."
+    },
+    {
+      "key": "valley-roanoke-lynchburg",
+      "name": "Shenandoah Valley, Roanoke, Lynchburg",
+      "kind": "region",
+      "fips": [
+        "51069",
+        "51840",
+        "51043",
+        "51187",
+        "51171",
+        "51139",
+        "51165",
+        "51660",
+        "51015",
+        "51790",
+        "51820",
+        "51163",
+        "51678",
+        "51530",
+        "51091",
+        "51017",
+        "51005",
+        "51580",
+        "51161",
+        "51770",
+        "51775",
+        "51023",
+        "51045",
+        "51067",
+        "51019",
+        "51680",
+        "51031",
+        "51009",
+        "51011",
+        "51121",
+        "51750",
+        "51155",
+        "51071",
+        "51063"
+      ],
+      "why": "The Valley from Winchester to Staunton, then Roanoke, Lynchburg and the New River Valley. Republican country with Democratic islands in the college towns and small cities: Harrisonburg, Roanoke city, Lynchburg's core, and Blacksburg in Montgomery County."
+    },
+    {
+      "key": "southwest",
+      "name": "Southwest Virginia",
+      "kind": "rural",
+      "fips": [
+        "51191",
+        "51185",
+        "51195",
+        "51035",
+        "51197",
+        "51173",
+        "51167",
+        "51169",
+        "51105",
+        "51027",
+        "51077",
+        "51520",
+        "51051",
+        "51021",
+        "51640",
+        "51720"
+      ],
+      "why": "The Appalachian coalfields and the far southwest: almost entirely white, low college attainment, and the most Republican part of the state. Coal counties such as Buchanan and Dickenson moved 30 points or more toward Republicans between 2012 and 2024."
+    }
+  ],
+  "notes": "Twelve areas, more than the usual 5-9; Virginia has 133 localities and three large metros that each split core/suburb. If fewer are wanted, the cleanest merges are Richmond core + suburbs (one 'Richmond area', about 16%) or the two Hampton Roads areas. Independent cities sit with their surrounding county except core cities. Judgement calls: (1) Stafford, Spotsylvania and Fredericksburg are placed in Outer Northern Virginia (the Cooper Center also puts them in its Northern region) because they are about even to mildly Republican and moving Democratic like Loudoun and Prince William, not like the rural counties east of them. (2) Fauquier, Culpeper and Rappahannock are in the Washington metro but placed with the Piedmont; Clarke and Warren likewise placed with the Shenandoah Valley (geographically in it, and vote like it). (3) Rural Tidewater is only about 3% and includes King George (a Dahlgren/DC exurb), Caroline and King William to reach that size; Gloucester and Mathews are in the Hampton Roads metro but are Middle Peninsula counties and vote like their rural neighbours, so they are here too. The Eastern Shore is not connected to the rest by land. (4) Suffolk is with the core cities because it is 42% Black and D+16; Isle of Wight and Surry go with the suburbs. (5) Southampton and Franklin city are in the Virginia Beach metro but are placed in Southside, following the Cooper Center. (6) The Tri-Cities (Petersburg, Hopewell, Colonial Heights, Prince George, Dinwiddie) are folded into Richmond suburbs; Petersburg (D+71) is very unlike Hanover or Powhatan, so that area has a wide internal spread. (7) Buckingham, Cumberland, Nottoway and Prince Edward are in Southside per the Cooper Center rather than in the Piedmont. The VPAP regional-voting page could not be opened (SSL failure). Reviewer change (10-area cap): merged Shenandoah Valley + Roanoke, Lynchburg and New River Valley into Shenandoah Valley, Roanoke, Lynchburg. Reviewer change (10-area cap): merged Rural Tidewater and Eastern Shore + Southside into Southside and rural Tidewater.",
+  "sources": [
+    {
+      "title": "Virginia's Demographic Regions (Weldon Cooper Center, UVA)",
+      "url": "https://www.coopercenter.org/virginias-demographic-regions",
+      "used_for": "Locality lists for eight regions (Northern, Central, Hampton Roads, Eastern, Valley, West Central, Southwest, Southside); used as the starting point for Valley, West Central, Southwest and Southside membership."
+    }
+  ]
+}

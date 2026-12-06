@@ -1,0 +1,6475 @@
+{
+ "AK": [
+  {
+   "key": "anchorage",
+   "name": "Anchorage",
+   "kind": "urban-core",
+   "fips": [
+    "02020"
+   ],
+   "why": "About 39% of the state's vote. Reliably Republican for decades, it voted R+5.6 in 2016, then went Democratic for president in 2020 (D+1.7) and again in 2024 (D+1.4)."
+  },
+  {
+   "key": "mat-su",
+   "name": "Mat-Su Valley",
+   "kind": "exurbs",
+   "fips": [
+    "02170"
+   ],
+   "why": "Anchorage's fast-growing exurbs around Wasilla and Palmer, and the Republican base of the state: R+47.7 in 2024."
+  },
+  {
+   "key": "fairbanks-interior",
+   "name": "Fairbanks and the Interior",
+   "kind": "region",
+   "fips": [
+    "02068",
+    "02090",
+    "02240"
+   ],
+   "why": "The university-and-military city of Fairbanks plus the road-system Interior around Delta Junction and Denali. Republican, but Fairbanks has narrowed from R+20.9 in 2016 to R+18.7 in 2024."
+  },
+  {
+   "key": "kenai-gulf-coast",
+   "name": "Kenai Peninsula and Gulf Coast",
+   "kind": "region",
+   "fips": [
+    "02122",
+    "02150",
+    "02261"
+   ],
+   "why": "Oil, fishing and tourism towns from Kenai and Homer to Kodiak, Valdez and Cordova. Strongly Republican (Kenai R+34.8 in 2024), though each county has moved a few points left since 2016."
+  },
+  {
+   "key": "southeast",
+   "name": "Juneau and Southeast",
+   "kind": "region",
+   "fips": [
+    "02100",
+    "02105",
+    "02110",
+    "02130",
+    "02195",
+    "02198",
+    "02220",
+    "02230",
+    "02275",
+    "02282"
+   ],
+   "why": "The Panhandle: the state capital, fishing and cruise-ship towns and Tlingit and Haida villages. Juneau (D+26.5 in 2024) makes it the most Democratic region; Ketchikan and Wrangell still vote Republican."
+  },
+  {
+   "key": "bush",
+   "name": "The Bush",
+   "kind": "special",
+   "fips": [
+    "02013",
+    "02016",
+    "02050",
+    "02060",
+    "02070",
+    "02158",
+    "02164",
+    "02180",
+    "02185",
+    "02188",
+    "02290"
+   ],
+   "why": "Off-road, largely Alaska Native western, northern and southwestern Alaska. Democratic-leaning but volatile and low-turnout: Bethel went from D+34.4 in 2016 to D+11.4 in 2024, and the North Slope from D+14.9 to R+13.5."
+  }
+ ],
+ "AL": [
+  {
+   "key": "birmingham",
+   "name": "Birmingham",
+   "kind": "urban-core",
+   "fips": [
+    "01073"
+   ],
+   "why": "Jefferson County is the state's largest pool of votes and its biggest Democratic one, 42.1% Black with Birmingham's close-in suburbs trending Democratic. Its margin has grown from D+6.0 in 2012 to D+10.4 in 2024."
+  },
+  {
+   "key": "birmingham-suburbs",
+   "name": "Birmingham suburbs and exurbs",
+   "kind": "exurbs",
+   "fips": [
+    "01007",
+    "01009",
+    "01021",
+    "01115",
+    "01117",
+    "01127"
+   ],
+   "why": "The ring around Jefferson County. Shelby, the affluent suburban county, is still heavily Republican but has moved 15 points toward Democrats since 2012 (R+55.5 to R+40.9); the outer counties are among the most Republican in the state, and former coal county Walker moved right."
+  },
+  {
+   "key": "tennessee-valley",
+   "name": "Huntsville and the Tennessee Valley",
+   "kind": "region",
+   "fips": [
+    "01033",
+    "01077",
+    "01079",
+    "01083",
+    "01089",
+    "01103"
+   ],
+   "why": "Huntsville's aerospace and defense economy has made Madison County the fastest-moving place in Alabama, from R+18.6 in 2012 to R+9.0 in 2024. Downriver, Decatur and the Shoals (Lauderdale, Colbert) are old TVA and union country that has moved hard the other way."
+  },
+  {
+   "key": "north-hills",
+   "name": "North Alabama hill country",
+   "kind": "rural",
+   "fips": [
+    "01019",
+    "01043",
+    "01049",
+    "01055",
+    "01057",
+    "01059",
+    "01071",
+    "01075",
+    "01093",
+    "01095",
+    "01133"
+   ],
+   "why": "Sand Mountain, Gadsden and the Appalachian hill counties: almost entirely white, and the most Republican part of the state, with margins of 55 to 84 points in 2024. Counties such as Jackson, Franklin and Etowah shifted 17 to 33 points toward Republicans after 2012."
+  },
+  {
+   "key": "east-alabama",
+   "name": "East Alabama",
+   "kind": "region",
+   "fips": [
+    "01015",
+    "01017",
+    "01027",
+    "01029",
+    "01037",
+    "01081",
+    "01111",
+    "01121",
+    "01123"
+   ],
+   "why": "The Piedmont counties along the Georgia line, from Anniston south through the old textile towns to Auburn-Opelika. Lee County (Auburn University) is the growing and less Republican end at R+27.8; the mill and rural counties have all moved right since 2012."
+  },
+  {
+   "key": "montgomery-suburbs",
+   "name": "Montgomery suburbs",
+   "kind": "suburbs",
+   "fips": [
+    "01001",
+    "01051"
+   ],
+   "why": "Prattville, Millbrook and Wetumpka: the white-flight suburbs north of the capital, home to many state and Maxwell Air Force Base workers. Both counties voted Republican by 46 to 52 points in 2012 and again in 2024."
+  },
+  {
+   "key": "black-belt",
+   "name": "Black Belt",
+   "kind": "special",
+   "fips": [
+    "01005",
+    "01011",
+    "01013",
+    "01023",
+    "01025",
+    "01035",
+    "01047",
+    "01063",
+    "01065",
+    "01085",
+    "01087",
+    "01091",
+    "01099",
+    "01101",
+    "01105",
+    "01107",
+    "01113",
+    "01119",
+    "01131"
+   ],
+   "why": "The band of majority-Black and near-majority-Black counties across the middle of the state, including the city of Montgomery, Selma and Tuskegee: the Democratic base outside Birmingham. Montgomery County has grown more Democratic (D+24.3 to D+30.7) while the shrinking rural counties have all become less so."
+  },
+  {
+   "key": "tuscaloosa",
+   "name": "Tuscaloosa",
+   "kind": "metro",
+   "fips": [
+    "01125"
+   ],
+   "why": "The University of Alabama and the Mercedes plant make Tuscaloosa County a mid-sized metro that votes well to the left of its white rural neighbours but to the right of the Black Belt counties south of it (R+20.4 in 2024, little changed from R+17.4 in 2012)."
+  },
+  {
+   "key": "gulf-coast",
+   "name": "Mobile and the Gulf Coast",
+   "kind": "region",
+   "fips": [
+    "01003",
+    "01053",
+    "01097",
+    "01129"
+   ],
+   "why": "Mobile County is a port city that is more than a third Black and votes Republican by a modest margin; Baldwin, across the bay, is a booming retirement and beach county that gives Republicans margins near 58 points and now casts over 5% of the state vote."
+  },
+  {
+   "key": "wiregrass",
+   "name": "Wiregrass",
+   "kind": "region",
+   "fips": [
+    "01031",
+    "01039",
+    "01041",
+    "01045",
+    "01061",
+    "01067",
+    "01069",
+    "01109"
+   ],
+   "why": "The southeast corner around Dothan, Enterprise and Fort Novosel (formerly Fort Rucker): peanut farming, the Army and a strongly Republican white majority. Margins run from the mid-40s to the 70s outside Pike County (Troy University)."
+  }
+ ],
+ "AR": [
+  {
+   "key": "little-rock",
+   "name": "Little Rock (Pulaski County)",
+   "kind": "urban-core",
+   "fips": [
+    "05119"
+   ],
+   "why": "The capital county and the state's Democratic base: 37% Black, 38% college-educated, and D+22 in 2024, up from D+11.5 in 2012 while most of the state moved the other way."
+  },
+  {
+   "key": "little-rock-suburbs",
+   "name": "Little Rock suburbs",
+   "kind": "suburbs",
+   "fips": [
+    "05045",
+    "05053",
+    "05085",
+    "05105",
+    "05125"
+   ],
+   "why": "The mostly white commuter counties around Pulaski. Saline, Lonoke and Faulkner (Conway) vote Republican by 30 to 55 points and have barely moved since 2012."
+  },
+  {
+   "key": "northwest-arkansas",
+   "name": "Northwest Arkansas",
+   "kind": "metro",
+   "fips": [
+    "05007",
+    "05087",
+    "05143"
+   ],
+   "why": "The fast-growing Walmart, Tyson and University of Arkansas corridor, with a large Hispanic population (about 18%). The historic Republican base of the state is now its fastest-moving area toward Democrats: Benton went from R+40 in 2012 to R+27 in 2024 and Washington (Fayetteville) from R+16 to R+7."
+  },
+  {
+   "key": "ozarks",
+   "name": "The Ozarks",
+   "kind": "rural",
+   "fips": [
+    "05005",
+    "05009",
+    "05015",
+    "05023",
+    "05049",
+    "05063",
+    "05065",
+    "05089",
+    "05101",
+    "05129",
+    "05135",
+    "05137",
+    "05141",
+    "05145"
+   ],
+   "why": "The north Arkansas hill country outside the Northwest Arkansas metro: about 90% white, older, with many retirees around Mountain Home and Harrison. It votes Republican by 55 to 70 points and has moved further right since 2012; Carroll (Eureka Springs) is the least Republican."
+  },
+  {
+   "key": "river-valley-ouachitas",
+   "name": "River Valley and the Ouachitas",
+   "kind": "region",
+   "fips": [
+    "05029",
+    "05033",
+    "05047",
+    "05051",
+    "05059",
+    "05071",
+    "05083",
+    "05097",
+    "05113",
+    "05115",
+    "05127",
+    "05131",
+    "05149"
+   ],
+   "why": "Western Arkansas along the Arkansas River from Fort Smith to Russellville, and the Ouachita Mountains south to Hot Springs. Manufacturing and poultry towns with a sizeable Hispanic population in Sebastian, Yell and Johnson; Sebastian has held near R+37 since 2012 while the rural counties moved 10 to 25 points right."
+  },
+  {
+   "key": "northeast",
+   "name": "Northeast Arkansas",
+   "kind": "region",
+   "fips": [
+    "05021",
+    "05031",
+    "05055",
+    "05067",
+    "05075",
+    "05093",
+    "05111",
+    "05121"
+   ],
+   "why": "Jonesboro and the mostly white farm counties of the upper Delta and Crowley's Ridge. Once a rural Democratic stronghold, it has swung harder than any other part of the state: Clay went from R+29 in 2012 to R+62 in 2024, Randolph from R+28 to R+64, Mississippi from R+1 to R+32."
+  },
+  {
+   "key": "delta",
+   "name": "The Delta",
+   "kind": "special",
+   "fips": [
+    "05001",
+    "05017",
+    "05035",
+    "05037",
+    "05041",
+    "05069",
+    "05077",
+    "05079",
+    "05095",
+    "05107",
+    "05117",
+    "05123",
+    "05147"
+   ],
+   "why": "The Mississippi River plantation counties from West Memphis to Lake Village, plus Pine Bluff: the state's Black Belt and the only Democratic-leaning rural area. It is trending Republican: Phillips went from D+33 in 2012 to D+13 in 2024 and Lee from D+24 to D+3.5."
+  },
+  {
+   "key": "south-arkansas",
+   "name": "South Arkansas",
+   "kind": "rural",
+   "fips": [
+    "05003",
+    "05011",
+    "05013",
+    "05019",
+    "05025",
+    "05027",
+    "05039",
+    "05043",
+    "05057",
+    "05061",
+    "05073",
+    "05081",
+    "05091",
+    "05099",
+    "05103",
+    "05109",
+    "05133",
+    "05139"
+   ],
+   "why": "The timber, oil and brine country of the Gulf Coastal Plain: El Dorado, Texarkana, Magnolia, Camden. About a quarter to a third Black in many counties, with a Deep South voting pattern; less Republican than the hills but moving right in every county since 2012."
+  }
+ ],
+ "AZ": [
+  {
+   "key": "maricopa",
+   "name": "Maricopa County",
+   "kind": "metro",
+   "fips": [
+    "04013"
+   ],
+   "why": "Phoenix and nearly all of its suburbs sit in one county that casts about 61% of the state's vote, so it decides Arizona. It moved from R+11 in 2012 to D+2 in 2020, then back to R+4 in 2024."
+  },
+  {
+   "key": "pima",
+   "name": "Pima County",
+   "kind": "metro",
+   "fips": [
+    "04019"
+   ],
+   "why": "Tucson and the University of Arizona: the state's second-largest county and its main Democratic vote, D+15 in 2024 and up from D+7 in 2012."
+  },
+  {
+   "key": "pinal",
+   "name": "Pinal County",
+   "kind": "exurbs",
+   "fips": [
+    "04021"
+   ],
+   "why": "The fast-growing exurban county between Phoenix and Tucson (San Tan Valley, Maricopa city, Casa Grande). Reliably Republican, R+16 to R+22 in every election since 2012, with fewer college graduates than either metro."
+  },
+  {
+   "key": "northern-arizona",
+   "name": "Northern Arizona",
+   "kind": "special",
+   "fips": [
+    "04001",
+    "04005",
+    "04017"
+   ],
+   "why": "Flagstaff and the Navajo, Hopi and White Mountain Apache lands. Apache County is under 20% white and Coconino has Northern Arizona University; both vote Democratic, but Apache fell from D+34 in 2020 to D+19 in 2024 and Navajo County moved from R+8 to R+17."
+  },
+  {
+   "key": "prescott-rim-country",
+   "name": "Prescott and the central highlands",
+   "kind": "region",
+   "fips": [
+    "04007",
+    "04009",
+    "04011",
+    "04025"
+   ],
+   "why": "Yavapai County (Prescott, Prescott Valley) is a large retiree destination that has voted R+29 to R+34 since 2012. Gila, Graham and Greenlee to its east are the old copper-mining counties, which have moved right; Greenlee went from R+10 in 2012 to R+41 in 2024."
+  },
+  {
+   "key": "colorado-river",
+   "name": "Mohave and La Paz counties",
+   "kind": "rural",
+   "fips": [
+    "04012",
+    "04015"
+   ],
+   "why": "The Colorado River retiree and snowbird towns (Lake Havasu City, Bullhead City, Kingman, Parker). The most Republican part of Arizona and getting more so: Mohave was R+42 in 2012 and R+56 in 2024."
+  },
+  {
+   "key": "border-counties",
+   "name": "Border counties",
+   "kind": "special",
+   "fips": [
+    "04003",
+    "04023",
+    "04027"
+   ],
+   "why": "Yuma, Santa Cruz (Nogales) and Cochise (Sierra Vista, Douglas) line the Mexican border outside Tucson. Yuma and Santa Cruz are heavily Hispanic and swung hard to the right: Santa Cruz from D+47 in 2016 to D+19 in 2024, Yuma from R+1 to R+20."
+  }
+ ],
+ "CA": [
+  {
+   "key": "los-angeles",
+   "name": "Los Angeles County",
+   "kind": "metro",
+   "fips": [
+    "06037"
+   ],
+   "why": "Nearly a quarter of the state's vote in one county that is about half Hispanic. Still heavily Democratic, but its presidential margin fell from D+49.4 in 2016 to D+32.9 in 2024."
+  },
+  {
+   "key": "orange-county",
+   "name": "Orange County",
+   "kind": "suburbs",
+   "fips": [
+    "06059"
+   ],
+   "why": "The historic Republican suburban base that voted R+6.2 in 2012 and has backed Democrats for president since 2016; college-educated and 22% Asian, it stayed narrowly Democratic (D+2.6) in 2024."
+  },
+  {
+   "key": "san-diego",
+   "name": "San Diego County",
+   "kind": "metro",
+   "fips": [
+    "06073"
+   ],
+   "why": "A military and biotech metro that moved from D+7.6 in 2012 to D+16.8 in 2024, holding its Democratic gains better than the counties to its north and east."
+  },
+  {
+   "key": "inland-empire",
+   "name": "Inland Empire and Imperial Valley",
+   "kind": "region",
+   "fips": [
+    "06025",
+    "06065",
+    "06071"
+   ],
+   "why": "Majority-Hispanic, lower-college inland counties that grew on Los Angeles overflow. All three voted for Clinton and Biden and then flipped narrowly Republican in 2024; Imperial, 86% Hispanic, fell from D+41.5 in 2016 to R+0.9."
+  },
+  {
+   "key": "bay-area-core",
+   "name": "Bay Area core",
+   "kind": "urban-core",
+   "fips": [
+    "06001",
+    "06013",
+    "06041",
+    "06075",
+    "06081",
+    "06085"
+   ],
+   "why": "San Francisco, the East Bay, the Peninsula, Silicon Valley and Marin: the most Democratic and most college-educated part of the state, with large Asian populations. Every county was at least D+38 in 2024, though margins are down from 2016."
+  },
+  {
+   "key": "north-bay-north-coast",
+   "name": "North Bay and North Coast",
+   "kind": "region",
+   "fips": [
+    "06015",
+    "06023",
+    "06033",
+    "06045",
+    "06055",
+    "06095",
+    "06097"
+   ],
+   "why": "Wine country, Solano's working suburbs and the redwood coast up to the Oregon line. Mostly white and solidly Democratic (Sonoma D+46.2, Humboldt D+28.4 in 2024), with small Lake and Del Norte the conservative exceptions."
+  },
+  {
+   "key": "sacramento",
+   "name": "Sacramento and Yolo",
+   "kind": "metro",
+   "fips": [
+    "06067",
+    "06113"
+   ],
+   "why": "The state capital and the UC Davis county: a diverse government-and-university metro core that has sat near D+20 (Sacramento) and D+35 (Yolo) since 2012."
+  },
+  {
+   "key": "sierra-north-state",
+   "name": "Sierra, Gold Country and North State",
+   "kind": "rural",
+   "fips": [
+    "06003",
+    "06005",
+    "06007",
+    "06009",
+    "06011",
+    "06017",
+    "06021",
+    "06027",
+    "06035",
+    "06043",
+    "06049",
+    "06051",
+    "06057",
+    "06061",
+    "06063",
+    "06089",
+    "06091",
+    "06093",
+    "06101",
+    "06103",
+    "06105",
+    "06109",
+    "06115"
+   ],
+   "why": "The Sierra foothills and mountain counties east of Sacramento, including suburban Placer and El Dorado, and the rural far north around Redding and Chico. The most Republican part of California outside the San Joaquin Valley, with a few Democratic resort and college exceptions."
+  },
+  {
+   "key": "san-joaquin-valley",
+   "name": "San Joaquin Valley",
+   "kind": "region",
+   "fips": [
+    "06019",
+    "06029",
+    "06031",
+    "06039",
+    "06047",
+    "06077",
+    "06099",
+    "06107"
+   ],
+   "why": "The farm-and-oil valley from Stockton to Bakersfield: majority Hispanic in most counties, low college attainment, and the state's largest Republican-leaning bloc. San Joaquin, Stanislaus, Merced and Fresno all voted for Clinton in 2016 and for Trump in 2024."
+  },
+  {
+   "key": "central-coast",
+   "name": "Central Coast",
+   "kind": "region",
+   "fips": [
+    "06053",
+    "06069",
+    "06079",
+    "06083",
+    "06087",
+    "06111"
+   ],
+   "why": "The coastal counties between Los Angeles and the Bay Area, mixing university and resort towns with Hispanic farm valleys (Salinas, Santa Maria, Oxnard). Democratic throughout, from San Luis Obispo at D+10.9 to Santa Cruz at D+54.4 in 2024."
+  }
+ ],
+ "CO": [
+  {
+   "key": "denver",
+   "name": "Denver",
+   "kind": "urban-core",
+   "fips": [
+    "08031"
+   ],
+   "why": "The city and county of Denver is the state's Democratic base, D+56 for president in 2024 and above D+49 in every election since 2012. It casts about 11% of the vote."
+  },
+  {
+   "key": "denver-suburbs",
+   "name": "Denver suburbs",
+   "kind": "suburbs",
+   "fips": [
+    "08001",
+    "08005",
+    "08014",
+    "08059"
+   ],
+   "why": "Jefferson, Arapahoe, Adams and Broomfield were the swing counties that decided Colorado a decade ago; Jefferson went from D+5 in 2012 to D+20 in 2024 and Arapahoe from D+10 to D+20. Adams, the least college-educated and most Hispanic of the four, is the exception and slipped from D+17 to D+9."
+  },
+  {
+   "key": "douglas-elbert",
+   "name": "Douglas and Elbert counties",
+   "kind": "exurbs",
+   "fips": [
+    "08035",
+    "08039"
+   ],
+   "why": "The affluent Republican side of metro Denver, with the highest incomes in the state. Douglas has moved from R+26 in 2012 to R+7 in 2024 as it filled with college graduates; Elbert, further out, is still R+51."
+  },
+  {
+   "key": "boulder",
+   "name": "Boulder County",
+   "kind": "urban-core",
+   "fips": [
+    "08013"
+   ],
+   "why": "The University of Colorado's home county votes like Denver (D+56 in 2024) and has the highest share of college graduates of any large county in the state, 64%."
+  },
+  {
+   "key": "northern-front-range",
+   "name": "Northern Front Range",
+   "kind": "region",
+   "fips": [
+    "08069",
+    "08123"
+   ],
+   "why": "Fort Collins and Greeley, two fast-growing neighbours that vote opposite ways: Larimer (Colorado State University) has gone from D+6 to D+18 since 2012, while Weld, the state's oil, gas and farm county, has gone from R+13 to R+21."
+  },
+  {
+   "key": "colorado-springs",
+   "name": "Colorado Springs and Pikes Peak",
+   "kind": "metro",
+   "fips": [
+    "08027",
+    "08041",
+    "08043",
+    "08093",
+    "08119"
+   ],
+   "why": "El Paso County, a military and evangelical centre, is the largest Republican vote in the state but has narrowed from R+20 in 2012 to R+10 in 2024. The foothill counties around it (Teller, Fremont, Park, Custer) remain R+17 to R+38."
+  },
+  {
+   "key": "pueblo-southern",
+   "name": "Pueblo and southern Colorado",
+   "kind": "special",
+   "fips": [
+    "08003",
+    "08021",
+    "08023",
+    "08055",
+    "08071",
+    "08079",
+    "08101",
+    "08105",
+    "08109"
+   ],
+   "why": "The old steel city of Pueblo, the Raton Basin coal counties and the San Luis Valley share a long-settled Hispano population and a union Democratic past. This is the part of Colorado that moved right: Pueblo went from D+14 in 2012 to R+5 in 2024, Conejos from D+9 to R+18, Costilla from D+49 to D+15."
+  },
+  {
+   "key": "resort-counties",
+   "name": "Ski and resort counties",
+   "kind": "special",
+   "fips": [
+    "08015",
+    "08019",
+    "08037",
+    "08047",
+    "08049",
+    "08051",
+    "08065",
+    "08067",
+    "08091",
+    "08097",
+    "08107",
+    "08111",
+    "08113",
+    "08117"
+   ],
+   "why": "Mountain counties built on skiing and tourism (Vail, Aspen, Breckenridge, Steamboat, Telluride, Crested Butte, Durango) are well educated and Democratic, and almost all moved further left between 2012 and 2024, for example Routt from D+16 to D+28 and Chaffee from even to D+14."
+  },
+  {
+   "key": "western-slope",
+   "name": "Western Slope",
+   "kind": "rural",
+   "fips": [
+    "08007",
+    "08029",
+    "08033",
+    "08045",
+    "08053",
+    "08057",
+    "08077",
+    "08081",
+    "08083",
+    "08085",
+    "08103"
+   ],
+   "why": "The ranching, farming and energy counties west of the Divide, led by Mesa County (Grand Junction, R+24). Solidly Republican but slightly less so than in 2016; Garfield, which reaches toward Aspen and Vail, has flipped narrowly Democratic."
+  },
+  {
+   "key": "eastern-plains",
+   "name": "Eastern Plains",
+   "kind": "rural",
+   "fips": [
+    "08009",
+    "08011",
+    "08017",
+    "08025",
+    "08061",
+    "08063",
+    "08073",
+    "08075",
+    "08087",
+    "08089",
+    "08095",
+    "08099",
+    "08115",
+    "08121",
+    "08125"
+   ],
+   "why": "Wheat, corn and cattle counties from the Front Range to Kansas and Nebraska, the most Republican part of the state (most are R+45 or more) and more so than in 2012. Thinly populated: together about 2% of the vote."
+  }
+ ],
+ "CT": [
+  {
+   "key": "fairfield-county",
+   "name": "Fairfield County",
+   "kind": "suburbs",
+   "fips": [
+    "09001"
+   ],
+   "why": "The New York suburbs: the wealthy Gold Coast towns from Greenwich to Westport plus the cities of Stamford, Norwalk, Bridgeport and Danbury. It is the state's highest-income and best-educated county and moved from D+11 in 2012 to D+27 in 2020, easing to D+20 in 2024 as Bridgeport and Danbury shifted toward Trump."
+  },
+  {
+   "key": "greater-hartford",
+   "name": "Greater Hartford",
+   "kind": "metro",
+   "fips": [
+    "09003"
+   ],
+   "why": "Hartford County: the capital, New Britain and Bristol, and suburbs running from affluent Farmington Valley towns to blue-collar ones. It is the most Democratic county in the state (D+22.8) and the steadiest, between D+22 and D+28 in every presidential race since 2012."
+  },
+  {
+   "key": "greater-new-haven",
+   "name": "New Haven and the Naugatuck Valley",
+   "kind": "metro",
+   "fips": [
+    "09009"
+   ],
+   "why": "New Haven County pairs New Haven and its shoreline with Waterbury, Meriden and the working-class Naugatuck Valley towns. It is the least Democratic of the three big counties (D+12.0), down from D+22 in 2012, with several towns around New Haven swinging double digits to Trump in 2016."
+  },
+  {
+   "key": "southeast-shoreline",
+   "name": "Southeastern Connecticut",
+   "kind": "region",
+   "fips": [
+    "09007",
+    "09011"
+   ],
+   "why": "New London and Middlesex counties: the lower Connecticut River valley, Middletown, and the submarine base, shipyard and casinos around New London and Groton. Coastal towns are liberal and inland ones lean Republican; both counties dipped to single digits in 2016 and are back in the low-to-mid teens."
+  },
+  {
+   "key": "northeast-connecticut",
+   "name": "Northeastern Connecticut",
+   "kind": "region",
+   "fips": [
+    "09013",
+    "09015"
+   ],
+   "why": "Tolland and Windham counties, running from the eastern Hartford suburbs and the University of Connecticut out to the old mill towns of the Quiet Corner on the Rhode Island line. Windham is the state's lowest-income county and went from D+13 in 2012 to R+10 in 2024."
+  },
+  {
+   "key": "litchfield-hills",
+   "name": "Litchfield County",
+   "kind": "rural",
+   "fips": [
+    "09005"
+   ],
+   "why": "The rural northwest hills, with Torrington and New Milford the only sizeable towns and a weekend-home economy in the far corner. It is the state's most Republican county (R+9.3) and has voted Republican for president in each race since 2012."
+  }
+ ],
+ "DE": [
+  {
+   "key": "new-castle",
+   "name": "New Castle County",
+   "kind": "metro",
+   "fips": [
+    "10003"
+   ],
+   "why": "Wilmington and its suburbs, part of the Philadelphia metro and more than half the state vote. The Democratic base at D+32.6 in 2024."
+  },
+  {
+   "key": "kent",
+   "name": "Kent County",
+   "kind": "region",
+   "fips": [
+    "10001"
+   ],
+   "why": "Dover and central Delaware, the state's swing county: R+4.9 in 2016 and D+2.0 in 2024."
+  },
+  {
+   "key": "sussex",
+   "name": "Sussex County",
+   "kind": "region",
+   "fips": [
+    "10005"
+   ],
+   "why": "The beaches, retirees and poultry country of southern Delaware. The Republican county, though the margin has narrowed from R+22.0 in 2016 to R+11.0 in 2024."
+  }
+ ],
+ "FL": [
+  {
+   "key": "miami-dade",
+   "name": "Miami-Dade and the Keys",
+   "kind": "urban-core",
+   "fips": [
+    "12086",
+    "12087"
+   ],
+   "why": "Miami-Dade is 69.3% Hispanic, and its swing is the largest in the state: from D+23.7 in 2012 to R+11.4 in 2024, driven by Cuban, Venezuelan and other Hispanic voters. The Keys (Monroe) moved the same direction, from even to R+18.3."
+  },
+  {
+   "key": "broward-palm-beach",
+   "name": "Broward and Palm Beach",
+   "kind": "metro",
+   "fips": [
+    "12011",
+    "12099"
+   ],
+   "why": "The rest of the Gold Coast and the Democrats' remaining base: Black and Caribbean communities and Northeastern retirees. Both counties have slid since 2012, Broward from D+34.9 to D+17.0 and Palm Beach from D+17.0 to nearly even."
+  },
+  {
+   "key": "tampa-bay",
+   "name": "Tampa Bay",
+   "kind": "metro",
+   "fips": [
+    "12053",
+    "12057",
+    "12101",
+    "12103"
+   ],
+   "why": "The western end of the I-4 corridor and long the state's bellwether: Hillsborough and Pinellas voted Democratic in 2012 and narrowly Republican in 2024. Pasco and Hernando to the north, full of retirees and new subdivisions, swung about 19 and 29 points toward Republicans."
+  },
+  {
+   "key": "orlando",
+   "name": "Orlando area",
+   "kind": "metro",
+   "fips": [
+    "12095",
+    "12097",
+    "12117"
+   ],
+   "why": "The eastern end of the I-4 corridor, with a large Puerto Rican population. Orange is the most reliably Democratic big county left outside Broward (D+13.6); Seminole has edged left since 2012, while majority-Hispanic Osceola went from D+24.5 to R+1.4."
+  },
+  {
+   "key": "polk-heartland",
+   "name": "Polk and the Heartland",
+   "kind": "region",
+   "fips": [
+    "12027",
+    "12043",
+    "12049",
+    "12051",
+    "12055",
+    "12093",
+    "12105"
+   ],
+   "why": "Lakeland and the inland citrus, cattle and sugar counties south of I-4, with large Hispanic farmworker populations and no coastline. Polk moved from R+6.8 to R+20.7 between 2012 and 2024, and the small counties moved further still."
+  },
+  {
+   "key": "atlantic-coast",
+   "name": "Daytona, Space and Treasure coasts",
+   "kind": "region",
+   "fips": [
+    "12009",
+    "12035",
+    "12061",
+    "12085",
+    "12111",
+    "12127"
+   ],
+   "why": "The Atlantic coast between Jacksonville's orbit and Palm Beach: Daytona Beach, Cape Canaveral's aerospace economy and the retirement communities to the south. Volusia, Flagler and St. Lucie were swing counties in 2012 (R+1.2, R+7.4, D+7.9) and are now Republican by 9 to 28 points."
+  },
+  {
+   "key": "southwest",
+   "name": "Southwest Florida",
+   "kind": "region",
+   "fips": [
+    "12015",
+    "12021",
+    "12071",
+    "12081",
+    "12115"
+   ],
+   "why": "The Gulf coast from Bradenton to Naples, settled heavily by Midwestern retirees and one of the largest Republican vote sources in the state. Every county has become more Republican since 2012, Charlotte and Lee most of all."
+  },
+  {
+   "key": "jacksonville",
+   "name": "Jacksonville and the First Coast",
+   "kind": "metro",
+   "fips": [
+    "12003",
+    "12019",
+    "12031",
+    "12089",
+    "12109"
+   ],
+   "why": "Duval County is one of the few places in Florida that moved toward Democrats, from R+3.6 in 2012 to R+1.5 in 2024, with a 28.2% Black population and a large Navy presence. The suburban counties around it, led by fast-growing St. Johns, are Republican by 30 points or more."
+  },
+  {
+   "key": "villages-nature-coast",
+   "name": "The Villages and the retiree belt",
+   "kind": "exurbs",
+   "fips": [
+    "12017",
+    "12069",
+    "12083",
+    "12119"
+   ],
+   "why": "Ocala, The Villages and the retirement communities north-west of Orlando, among the oldest electorates in the country. Marion and Citrus moved 15 and 24 points toward Republicans after 2012, and the area's fast growth keeps adding to its Republican margin."
+  },
+  {
+   "key": "panhandle-north-florida",
+   "name": "Panhandle and North Florida",
+   "kind": "region",
+   "fips": [
+    "12001",
+    "12005",
+    "12007",
+    "12013",
+    "12023",
+    "12029",
+    "12033",
+    "12037",
+    "12039",
+    "12041",
+    "12045",
+    "12047",
+    "12059",
+    "12063",
+    "12065",
+    "12067",
+    "12073",
+    "12075",
+    "12077",
+    "12079",
+    "12091",
+    "12107",
+    "12113",
+    "12121",
+    "12123",
+    "12125",
+    "12129",
+    "12131",
+    "12133"
+   ],
+   "why": "Pensacola to the Big Bend and the inland counties south to Gainesville. The military and beach counties of the western Panhandle and the rural counties are among the most Republican in the state; Tallahassee (Leon), Gainesville (Alachua) and majority-Black Gadsden are the Democratic exceptions."
+  }
+ ],
+ "GA": [
+  {
+   "key": "atlanta-core",
+   "name": "Atlanta core",
+   "kind": "urban-core",
+   "fips": [
+    "13063",
+    "13089",
+    "13121"
+   ],
+   "why": "The three core counties of metro Atlanta cast about a fifth of the state vote and give Democrats their largest margins (D+44.9, D+64.8 and D+69.2 in 2024). Fulton has moved 15 points toward Democrats since 2012 as its northern suburbs changed."
+  },
+  {
+   "key": "cobb-gwinnett",
+   "name": "Cobb and Gwinnett",
+   "kind": "suburbs",
+   "fips": [
+    "13067",
+    "13135"
+   ],
+   "why": "The two big suburban counties north of the city that were Republican strongholds through 2012 (R+12.4 and R+9.2) and have voted Democratic since 2016 (D+14.9 and D+16.5 in 2024) as they became majority non-white. Gwinnett slipped slightly in 2024."
+  },
+  {
+   "key": "south-east-suburbs",
+   "name": "South and east metro suburbs",
+   "kind": "suburbs",
+   "fips": [
+    "13097",
+    "13113",
+    "13151",
+    "13217",
+    "13247"
+   ],
+   "why": "Suburbs south, east and west of the core transformed by Black suburban growth: Henry went from R+3.3 in 2012 to D+29.7 in 2024, Rockdale from D+16.6 to D+47.5, Douglas from D+4.0 to D+31.4. Fayette, the wealthiest, is the last to hold out, down from R+31.3 to R+3.1."
+  },
+  {
+   "key": "atlanta-exurbs",
+   "name": "Atlanta exurbs",
+   "kind": "exurbs",
+   "fips": [
+    "13013",
+    "13015",
+    "13035",
+    "13045",
+    "13057",
+    "13077",
+    "13117",
+    "13133",
+    "13139",
+    "13143",
+    "13149",
+    "13157",
+    "13159",
+    "13171",
+    "13199",
+    "13211",
+    "13223",
+    "13231",
+    "13237",
+    "13255",
+    "13285",
+    "13293",
+    "13297"
+   ],
+   "why": "The outer ring, where Republicans now find the votes to offset the core. Still heavily Republican, but the big fast-growing counties have narrowed sharply since 2012: Forsyth from R+62.8 to R+33.1, Cherokee from R+57.7 to R+39.0, Paulding from R+43.6 to R+24.1."
+  },
+  {
+   "key": "north-georgia",
+   "name": "North Georgia",
+   "kind": "rural",
+   "fips": [
+    "13011",
+    "13047",
+    "13055",
+    "13083",
+    "13085",
+    "13105",
+    "13111",
+    "13115",
+    "13119",
+    "13123",
+    "13129",
+    "13137",
+    "13147",
+    "13187",
+    "13213",
+    "13227",
+    "13233",
+    "13241",
+    "13257",
+    "13281",
+    "13291",
+    "13295",
+    "13311",
+    "13313"
+   ],
+   "why": "The Appalachian mountain counties and the carpet-mill and Chattanooga-suburb counties of the northwest: almost entirely white apart from a large Hispanic workforce around Dalton, and Republican by 40 to 78 points. Most of the larger counties' margins have changed little since 2012."
+  },
+  {
+   "key": "smaller-cities",
+   "name": "Georgia's smaller cities",
+   "kind": "small-metros",
+   "fips": [
+    "13021",
+    "13053",
+    "13059",
+    "13073",
+    "13079",
+    "13125",
+    "13145",
+    "13153",
+    "13169",
+    "13181",
+    "13189",
+    "13195",
+    "13207",
+    "13215",
+    "13219",
+    "13221",
+    "13245"
+   ],
+   "why": "Augusta, Macon-Warner Robins, Columbus and Athens with their suburban counties. The four central counties are Democratic (Richmond D+36.1, Clarke D+38.3, Muscogee D+23.4, Bibb D+22.4) and their suburbs Republican; Columbia and Houston counties, both military-linked, have moved toward Democrats since 2012."
+  },
+  {
+   "key": "black-belt",
+   "name": "Black Belt",
+   "kind": "special",
+   "fips": [
+    "13007",
+    "13009",
+    "13033",
+    "13037",
+    "13061",
+    "13081",
+    "13093",
+    "13095",
+    "13099",
+    "13141",
+    "13163",
+    "13193",
+    "13197",
+    "13205",
+    "13225",
+    "13239",
+    "13243",
+    "13259",
+    "13261",
+    "13263",
+    "13265",
+    "13269",
+    "13273",
+    "13289",
+    "13301",
+    "13303",
+    "13307",
+    "13317",
+    "13319"
+   ],
+   "why": "The band of heavily Black rural counties running from the Alabama line near Columbus through middle Georgia toward Augusta, plus Albany (Dougherty, 70.2% Black). Democrats still carry the area, but nearly every county has moved toward Republicans since 2012 as population has fallen; Baldwin, Washington, Burke, Peach and Dooly flipped."
+  },
+  {
+   "key": "coast",
+   "name": "Savannah and the coast",
+   "kind": "region",
+   "fips": [
+    "13029",
+    "13039",
+    "13051",
+    "13103",
+    "13127",
+    "13179",
+    "13183",
+    "13191"
+   ],
+   "why": "Savannah's Chatham County is Democratic and growing more so (D+12.0 in 2012, D+18.0 in 2024); its fast-growing suburbs in Effingham and Bryan and the Brunswick-St. Simons area are Republican. Fort Stewart and Kings Bay give the coast a large military vote."
+  },
+  {
+   "key": "south-georgia",
+   "name": "South Georgia",
+   "kind": "rural",
+   "fips": [
+    "13001",
+    "13003",
+    "13005",
+    "13017",
+    "13019",
+    "13023",
+    "13025",
+    "13027",
+    "13031",
+    "13043",
+    "13049",
+    "13065",
+    "13069",
+    "13071",
+    "13075",
+    "13087",
+    "13091",
+    "13101",
+    "13107",
+    "13109",
+    "13131",
+    "13155",
+    "13161",
+    "13165",
+    "13167",
+    "13173",
+    "13175",
+    "13177",
+    "13185",
+    "13201",
+    "13209",
+    "13229",
+    "13235",
+    "13249",
+    "13251",
+    "13253",
+    "13267",
+    "13271",
+    "13275",
+    "13277",
+    "13279",
+    "13283",
+    "13287",
+    "13299",
+    "13305",
+    "13309",
+    "13315",
+    "13321"
+   ],
+   "why": "The farm, timber and small-city counties of the coastal plain, from Valdosta, Thomasville and Tifton to Statesboro, Dublin and Waycross. White voters here are close to unanimous for Republicans, and many counties moved 10 to 20 points further right after 2012."
+  }
+ ],
+ "HI": [
+  {
+   "key": "oahu",
+   "name": "Oahu (Honolulu)",
+   "kind": "metro",
+   "fips": [
+    "15003"
+   ],
+   "why": "Two-thirds of the state's vote. Heavily Democratic, but its margin has shrunk from D+39.0 in 2012 to D+21.6 in 2024, with Trump's biggest gains reported in working-class neighborhoods such as Kalihi and Waipahu."
+  },
+  {
+   "key": "hawaii-island",
+   "name": "Hawaii Island",
+   "kind": "region",
+   "fips": [
+    "15001"
+   ],
+   "why": "The Big Island (Hilo and Kona), the most Democratic county in 2024 at D+28.3, down from D+51.2 in 2012."
+  },
+  {
+   "key": "maui-kauai",
+   "name": "Maui and Kauai counties",
+   "kind": "region",
+   "fips": [
+    "15005",
+    "15007",
+    "15009"
+   ],
+   "why": "The other neighbor islands, tourism-driven and Democratic. Both were near D+50 in 2012 and have fallen to D+25.9 (Maui) and D+19.5 (Kauai)."
+  }
+ ],
+ "IA": [
+  {
+   "key": "des-moines",
+   "name": "Des Moines (Polk County)",
+   "kind": "urban-core",
+   "fips": [
+    "19153"
+   ],
+   "why": "The state's largest county and its biggest source of Democratic votes; it has voted Democratic by 11 to 15 points in each presidential election since 2012."
+  },
+  {
+   "key": "des-moines-suburbs",
+   "name": "Des Moines suburbs",
+   "kind": "suburbs",
+   "fips": [
+    "19049",
+    "19121",
+    "19181"
+   ],
+   "why": "Dallas County is the fastest-changing place in Iowa: 51 percent college, median income above $100,000, and R+12 in 2012 to R+5 in 2024, one of the few Iowa counties that did not move right. Warren and Madison to the south are more Republican and moved the other way."
+  },
+  {
+   "key": "central",
+   "name": "Ames and central Iowa",
+   "kind": "region",
+   "fips": [
+    "19015",
+    "19073",
+    "19077",
+    "19079",
+    "19083",
+    "19099",
+    "19127",
+    "19157",
+    "19169",
+    "19171"
+   ],
+   "why": "Iowa State's Story County stays Democratic by double digits, but the ring of factory and farm counties around it (Jasper, Marshall, Boone, Poweshiek, Tama), all carried by Obama in 2012, now vote Republican by 15 to 30 points."
+  },
+  {
+   "key": "corridor",
+   "name": "Cedar Rapids-Iowa City corridor",
+   "kind": "metro",
+   "fips": [
+    "19011",
+    "19031",
+    "19095",
+    "19103",
+    "19105",
+    "19113",
+    "19183"
+   ],
+   "why": "Linn and Johnson are the Democratic anchor of eastern Iowa; Johnson (University of Iowa, 55 percent college) is the most Democratic county in the state at D+38 in 2024. The five small counties around them vote Republican by 20 to 33 points."
+  },
+  {
+   "key": "river-counties",
+   "name": "Mississippi River counties",
+   "kind": "region",
+   "fips": [
+    "19005",
+    "19043",
+    "19045",
+    "19057",
+    "19061",
+    "19097",
+    "19111",
+    "19115",
+    "19139",
+    "19163"
+   ],
+   "why": "The old industrial river towns (Davenport, Dubuque, Clinton, Burlington, Fort Madison) and the bluff counties between them. Every one voted for Obama in 2012 and for Trump in 2024; Clinton, Jackson and Lee each swung more than 40 points."
+  },
+  {
+   "key": "northeast",
+   "name": "Waterloo and northeast Iowa",
+   "kind": "region",
+   "fips": [
+    "19013",
+    "19017",
+    "19019",
+    "19023",
+    "19033",
+    "19037",
+    "19055",
+    "19065",
+    "19067",
+    "19069",
+    "19075",
+    "19081",
+    "19089",
+    "19131",
+    "19189",
+    "19191",
+    "19195"
+   ],
+   "why": "Waterloo-Cedar Falls, Mason City and the small-town counties toward the Minnesota line. Black Hawk fell from D+20 in 2012 to D+1 in 2024, and counties such as Howard, Floyd and Chickasaw went from Obama wins to Republican margins of 25 points or more."
+  },
+  {
+   "key": "northwest",
+   "name": "Sioux City and northwest Iowa",
+   "kind": "rural",
+   "fips": [
+    "19021",
+    "19025",
+    "19027",
+    "19035",
+    "19041",
+    "19047",
+    "19059",
+    "19063",
+    "19091",
+    "19093",
+    "19109",
+    "19119",
+    "19133",
+    "19141",
+    "19143",
+    "19147",
+    "19149",
+    "19151",
+    "19161",
+    "19167",
+    "19187",
+    "19193",
+    "19197"
+   ],
+   "why": "The Republican base of the state. Dutch-settled Sioux County votes Republican by about 70 points, as it did in 2012, and Lyon is now the same; Sioux City's Woodbury County went from D+1 in 2012 to R+23."
+  },
+  {
+   "key": "southwest",
+   "name": "Council Bluffs and southwest Iowa",
+   "kind": "region",
+   "fips": [
+    "19001",
+    "19003",
+    "19009",
+    "19029",
+    "19071",
+    "19085",
+    "19129",
+    "19137",
+    "19145",
+    "19155",
+    "19159",
+    "19165",
+    "19173",
+    "19175"
+   ],
+   "why": "Council Bluffs and the Iowa side of the Omaha metro plus the thinly populated farm counties behind them. Long Republican, and Pottawattamie, Page and Montgomery have been steadier since 2016 than the rest of rural Iowa."
+  },
+  {
+   "key": "south",
+   "name": "Ottumwa and southern Iowa",
+   "kind": "rural",
+   "fips": [
+    "19007",
+    "19039",
+    "19051",
+    "19053",
+    "19087",
+    "19101",
+    "19107",
+    "19117",
+    "19123",
+    "19125",
+    "19135",
+    "19177",
+    "19179",
+    "19185"
+   ],
+   "why": "Some of the lowest household incomes in the state: old coal and meatpacking towns along the Missouri border, plus Dutch-settled Pella. Wapello went from D+12 in 2012 to R+31 in 2024; Fairfield's Jefferson County is the one close county."
+  }
+ ],
+ "ID": [
+  {
+   "key": "boise",
+   "name": "Boise and Ada County",
+   "kind": "urban-core",
+   "fips": [
+    "16001"
+   ],
+   "why": "Ada County casts almost 30% of Idaho's vote and is its only large competitive county: R+10.3 in 2024 after R+3.9 in 2020, with a 45% college share."
+  },
+  {
+   "key": "canyon-southwest",
+   "name": "Canyon County and southwest Idaho",
+   "kind": "region",
+   "fips": [
+    "16003",
+    "16015",
+    "16027",
+    "16039",
+    "16045",
+    "16073",
+    "16075",
+    "16087"
+   ],
+   "why": "Nampa, Caldwell and the western Treasure Valley, plus the farm and ranch counties around it and Mountain Home Air Force Base. Canyon is the state's second-largest county, 26% Hispanic, and R+46.6: fast suburban growth that has stayed firmly Republican, unlike Ada."
+  },
+  {
+   "key": "panhandle",
+   "name": "North Idaho Panhandle",
+   "kind": "region",
+   "fips": [
+    "16009",
+    "16017",
+    "16021",
+    "16055",
+    "16079"
+   ],
+   "why": "Coeur d'Alene, Sandpoint and the Silver Valley. A former union-mining Democratic area that has drawn conservative newcomers: Kootenai went from R+34.3 in 2012 to R+51.9 in 2024 and Shoshone from R+8.2 to R+49.4, the largest Republican shift in the state."
+  },
+  {
+   "key": "north-central",
+   "name": "Palouse and Clearwater",
+   "kind": "region",
+   "fips": [
+    "16035",
+    "16049",
+    "16057",
+    "16061",
+    "16069"
+   ],
+   "why": "Moscow (University of Idaho), Lewiston and the timber and wheat counties of north central Idaho. Latah voted Democratic in 2012, 2016 and 2020 before going R+8.0 in 2024; Nez Perce moved from R+20.9 to R+38.6 and the rural counties are over R+60."
+  },
+  {
+   "key": "magic-valley",
+   "name": "Magic Valley",
+   "kind": "region",
+   "fips": [
+    "16025",
+    "16031",
+    "16047",
+    "16053",
+    "16063",
+    "16067",
+    "16083"
+   ],
+   "why": "Twin Falls and the irrigated dairy and row-crop counties of south central Idaho. The most Hispanic part of the state (Jerome 39%, Minidoka 37%, Gooding 32%, Cassia 30%) and solidly Republican at R+49 to R+69."
+  },
+  {
+   "key": "eastern-idaho",
+   "name": "Eastern Idaho",
+   "kind": "region",
+   "fips": [
+    "16005",
+    "16007",
+    "16011",
+    "16019",
+    "16023",
+    "16029",
+    "16033",
+    "16037",
+    "16041",
+    "16043",
+    "16051",
+    "16059",
+    "16065",
+    "16071",
+    "16077"
+   ],
+   "why": "Idaho Falls, Pocatello, Rexburg and the heavily Latter-day Saint upper Snake River and Bear River country. Deeply Republican, with a visible 2016 dip when margins fell (Madison R+87.5 in 2012, R+49.3 in 2016, R+64.3 in 2024); Bannock (Pocatello, Idaho State) is the mild exception at R+25.1."
+  },
+  {
+   "key": "resort-counties",
+   "name": "Sun Valley and resort counties",
+   "kind": "special",
+   "fips": [
+    "16013",
+    "16081",
+    "16085"
+   ],
+   "why": "Sun Valley (Blaine), the Idaho side of the Tetons (Teton) and McCall (Valley): wealthy, high-college ski and second-home counties. Blaine is the state's most Democratic county (D+31.7); Teton flipped from R+11.8 in 2012 to D+6.8 in 2024; Valley is R+18.6 among neighbours at R+50 or more."
+  }
+ ],
+ "IL": [
+  {
+   "key": "chicago-cook",
+   "name": "Chicago and Cook County",
+   "kind": "urban-core",
+   "fips": [
+    "17031"
+   ],
+   "why": "Cook County casts more than a third of the state's vote and is the Democrats' base; its margin is what decides statewide races. It has slipped from D+49.4 in 2012 to D+42.0 in 2024."
+  },
+  {
+   "key": "collar-counties",
+   "name": "Chicago collar counties",
+   "kind": "suburbs",
+   "fips": [
+    "17043",
+    "17089",
+    "17097",
+    "17111",
+    "17197"
+   ],
+   "why": "DuPage, Lake, Will, Kane and McHenry were historically Republican and have shifted Democratic since 2008. DuPage went from D+1.1 in 2012 to D+13.3 in 2024 and Lake from D+8.3 to D+20.8; McHenry is the one that still votes Republican."
+  },
+  {
+   "key": "chicago-exurbs",
+   "name": "Chicago's outer ring",
+   "kind": "exurbs",
+   "fips": [
+    "17037",
+    "17063",
+    "17091",
+    "17093"
+   ],
+   "why": "The next ring out, where suburbia meets farm country. Fast-growing Kendall has flipped from R+3.3 in 2012 to D+1.5 in 2024 and DeKalb (Northern Illinois University) stays narrowly Democratic, while Grundy and Kankakee have moved about 20 points Republican."
+  },
+  {
+   "key": "northern-northwest",
+   "name": "Rockford and northwest Illinois",
+   "kind": "region",
+   "fips": [
+    "17007",
+    "17011",
+    "17015",
+    "17073",
+    "17085",
+    "17099",
+    "17103",
+    "17131",
+    "17141",
+    "17155",
+    "17161",
+    "17177",
+    "17195",
+    "17201"
+   ],
+   "why": "The manufacturing cities and river towns of the north and northwest: Rockford, the Quad Cities and the Illinois Valley. Much of it voted for Obama in 2012 and has swung Republican: Whiteside from D+17.5 to R+14.7, Rock Island from D+21.9 to D+9.6, LaSalle from R+0.4 to R+18.5."
+  },
+  {
+   "key": "central-illinois",
+   "name": "Central Illinois",
+   "kind": "region",
+   "fips": [
+    "17001",
+    "17009",
+    "17017",
+    "17019",
+    "17021",
+    "17023",
+    "17029",
+    "17039",
+    "17041",
+    "17045",
+    "17053",
+    "17057",
+    "17061",
+    "17067",
+    "17071",
+    "17075",
+    "17095",
+    "17105",
+    "17107",
+    "17109",
+    "17113",
+    "17115",
+    "17123",
+    "17125",
+    "17129",
+    "17135",
+    "17137",
+    "17139",
+    "17143",
+    "17147",
+    "17149",
+    "17167",
+    "17169",
+    "17171",
+    "17173",
+    "17175",
+    "17179",
+    "17183",
+    "17187",
+    "17203"
+   ],
+   "why": "Farm country dotted with mid-sized cities. The university and state-government counties are Democratic or close (Champaign D+24.1, McLean and Peoria narrowly Democratic, Sangamon R+5.0), and McLean has flipped from R+11.0 in 2012; the rural counties between them are R+40 or more."
+  },
+  {
+   "key": "metro-east",
+   "name": "Metro East",
+   "kind": "suburbs",
+   "fips": [
+    "17005",
+    "17013",
+    "17027",
+    "17083",
+    "17117",
+    "17119",
+    "17133",
+    "17163"
+   ],
+   "why": "The Illinois side of the St. Louis area. St. Clair County (East St. Louis, Belleville; 59.1% white) remains Democratic at D+7.9, down from D+14.4 in 2012, while Madison County, once a union Democratic county, went from R+1.4 to R+13.3."
+  },
+  {
+   "key": "southern-illinois",
+   "name": "Southern Illinois",
+   "kind": "rural",
+   "fips": [
+    "17003",
+    "17025",
+    "17033",
+    "17035",
+    "17047",
+    "17049",
+    "17051",
+    "17055",
+    "17059",
+    "17065",
+    "17069",
+    "17077",
+    "17079",
+    "17081",
+    "17087",
+    "17101",
+    "17121",
+    "17127",
+    "17145",
+    "17151",
+    "17153",
+    "17157",
+    "17159",
+    "17165",
+    "17181",
+    "17185",
+    "17189",
+    "17191",
+    "17193",
+    "17199"
+   ],
+   "why": "The old coal and farm country south of I-70, culturally closer to Kentucky than Chicago. Once home to conservative Democrats, it is now the most Republican part of the state; Franklin County went from R+16.8 in 2012 to R+50.6 in 2024. Jackson County (Southern Illinois University) is the lone Democratic county."
+  }
+ ],
+ "IN": [
+  {
+   "key": "indianapolis",
+   "name": "Indianapolis",
+   "kind": "urban-core",
+   "fips": [
+    "18097"
+   ],
+   "why": "Marion County is the Democrats' base in the state and the least white county (49.5% white). It has moved from D+22.2 in 2012 to D+27.7 in 2024."
+  },
+  {
+   "key": "doughnut-counties",
+   "name": "The doughnut counties",
+   "kind": "suburbs",
+   "fips": [
+    "18011",
+    "18057",
+    "18059",
+    "18063",
+    "18081",
+    "18109",
+    "18145"
+   ],
+   "why": "The suburban ring around Indianapolis, a traditional base of Republican votes where Democratic gains have spread outward from Marion County. Hamilton, the best-educated county in the state (61.9% college), went from R+34.3 in 2012 to R+6.1 in 2024; Boone from R+37.8 to R+16.0."
+  },
+  {
+   "key": "the-region",
+   "name": "The Region",
+   "kind": "region",
+   "fips": [
+    "18089",
+    "18091",
+    "18127"
+   ],
+   "why": "Northwest Indiana's steel towns and Chicago suburbs on Lake Michigan, the other Democratic base in the state, where Republicans have made up ground: Lake County went from D+31.0 in 2012 to D+5.6 in 2024, and Porter and LaPorte flipped Republican."
+  },
+  {
+   "key": "michiana",
+   "name": "South Bend and Michiana",
+   "kind": "region",
+   "fips": [
+    "18039",
+    "18085",
+    "18087",
+    "18099",
+    "18141"
+   ],
+   "why": "South Bend's St. Joseph County (Notre Dame) is narrowly Democratic and has barely moved since 2012, next to strongly Republican Elkhart County, the RV-manufacturing centre, and the Amish and lake country around Warsaw and LaGrange."
+  },
+  {
+   "key": "fort-wayne-northeast",
+   "name": "Fort Wayne and northeast Indiana",
+   "kind": "region",
+   "fips": [
+    "18001",
+    "18003",
+    "18033",
+    "18069",
+    "18113",
+    "18151",
+    "18179",
+    "18183"
+   ],
+   "why": "The state's second city and its ring of manufacturing counties, long Republican. Allen County has edged toward Democrats (R+16.7 in 2012, R+12.5 in 2024) while every surrounding county has moved further Republican."
+  },
+  {
+   "key": "east-central",
+   "name": "East central Indiana",
+   "kind": "region",
+   "fips": [
+    "18009",
+    "18035",
+    "18041",
+    "18053",
+    "18065",
+    "18067",
+    "18075",
+    "18095",
+    "18135",
+    "18139",
+    "18159",
+    "18161",
+    "18177"
+   ],
+   "why": "Old auto and factory cities, Muncie, Anderson, Kokomo, Marion and Richmond, that were competitive in 2012 and are not now: Delaware County went from D+3.1 to R+15.8 and Madison from R+4.5 to R+26.9."
+  },
+  {
+   "key": "college-counties",
+   "name": "Bloomington and Lafayette",
+   "kind": "special",
+   "fips": [
+    "18105",
+    "18157"
+   ],
+   "why": "The Indiana University and Purdue counties, the best-educated outside the Indianapolis suburbs and both moving toward Democrats: Monroe from D+19.1 in 2012 to D+27.4 in 2024, Tippecanoe from R+3.6 to R+0.1."
+  },
+  {
+   "key": "wabash-valley-west",
+   "name": "Wabash Valley and western Indiana",
+   "kind": "rural",
+   "fips": [
+    "18007",
+    "18015",
+    "18017",
+    "18021",
+    "18023",
+    "18045",
+    "18049",
+    "18055",
+    "18073",
+    "18103",
+    "18107",
+    "18111",
+    "18119",
+    "18121",
+    "18131",
+    "18133",
+    "18149",
+    "18153",
+    "18165",
+    "18167",
+    "18169",
+    "18171",
+    "18181"
+   ],
+   "why": "Corn and soybean counties and small towns from Terre Haute north to the Kankakee. Vigo County (Terre Haute), a famous presidential bellwether, voted D+0.9 in 2012 and R+18.1 in 2024; the farm counties around it are R+45 to R+60."
+  },
+  {
+   "key": "southern-indiana",
+   "name": "Southern Indiana",
+   "kind": "region",
+   "fips": [
+    "18005",
+    "18013",
+    "18019",
+    "18025",
+    "18027",
+    "18029",
+    "18031",
+    "18037",
+    "18043",
+    "18047",
+    "18051",
+    "18061",
+    "18071",
+    "18077",
+    "18079",
+    "18083",
+    "18093",
+    "18101",
+    "18115",
+    "18117",
+    "18123",
+    "18125",
+    "18129",
+    "18137",
+    "18143",
+    "18147",
+    "18155",
+    "18163",
+    "18173",
+    "18175"
+   ],
+   "why": "The hill country and Ohio River counties, including Evansville and the Louisville and Cincinnati suburbs. Ancestrally Democratic and culturally Southern, it has moved sharply Republican: Perry County went from D+11.6 in 2012 to R+29.8 in 2024 and Scott from R+6.2 to R+51.5."
+  }
+ ],
+ "KS": [
+  {
+   "key": "johnson-county",
+   "name": "Johnson County",
+   "kind": "suburbs",
+   "fips": [
+    "20091"
+   ],
+   "why": "The Kansas City suburbs: a quarter of the state's vote, 58 percent college, and the biggest shift in Kansas, from R+17 in 2012 to D+9 in 2024."
+  },
+  {
+   "key": "wyandotte",
+   "name": "Kansas City, Kansas (Wyandotte)",
+   "kind": "urban-core",
+   "fips": [
+    "20209"
+   ],
+   "why": "The state's most diverse county (34 percent Hispanic, 18 percent Black) and long its Democratic base, but the margin has slipped from D+37 in 2012 to D+24."
+  },
+  {
+   "key": "topeka-lawrence",
+   "name": "Topeka and Lawrence",
+   "kind": "metro",
+   "fips": [
+    "20045",
+    "20177"
+   ],
+   "why": "Lawrence's Douglas County (University of Kansas) is the most Democratic in the state at D+38, up from D+25 in 2012; the capital's Shawnee County is the state's truest swing county, within about three points in each presidential election since 2012."
+  },
+  {
+   "key": "northeast",
+   "name": "KC exurbs and northeast Kansas",
+   "kind": "region",
+   "fips": [
+    "20005",
+    "20013",
+    "20043",
+    "20059",
+    "20085",
+    "20087",
+    "20103",
+    "20117",
+    "20121",
+    "20131",
+    "20139"
+   ],
+   "why": "Outer Kansas City counties (Leavenworth with its Army post, Miami, Franklin) and the farm counties up to the Nebraska line. Republican by 20 to 65 points, and unlike Johnson County they have not moved toward Democrats."
+  },
+  {
+   "key": "wichita",
+   "name": "Wichita (Sedgwick County)",
+   "kind": "urban-core",
+   "fips": [
+    "20173"
+   ],
+   "why": "The state's largest city and its aircraft industry. Republican, but by less than it was: R+19 in 2012, R+14 in 2024."
+  },
+  {
+   "key": "south-central",
+   "name": "South-central Kansas",
+   "kind": "region",
+   "fips": [
+    "20015",
+    "20035",
+    "20077",
+    "20079",
+    "20095",
+    "20113",
+    "20115",
+    "20155",
+    "20191"
+   ],
+   "why": "Wichita's suburban and commuter ring (Butler, Harvey, Sumner) plus Hutchinson, McPherson and the wheat counties around them. Republican by 20 to 60 points with little change since 2012."
+  },
+  {
+   "key": "flint-hills",
+   "name": "Manhattan and the Flint Hills",
+   "kind": "region",
+   "fips": [
+    "20017",
+    "20061",
+    "20111",
+    "20127",
+    "20149",
+    "20161",
+    "20197"
+   ],
+   "why": "Kansas State University, Fort Riley and Emporia. Riley County has moved from R+12 in 2012 to D+2, and Geary and Lyon are among the least Republican counties outside the big metros."
+  },
+  {
+   "key": "southeast",
+   "name": "Southeast Kansas",
+   "kind": "rural",
+   "fips": [
+    "20001",
+    "20003",
+    "20011",
+    "20019",
+    "20021",
+    "20031",
+    "20037",
+    "20049",
+    "20073",
+    "20099",
+    "20107",
+    "20125",
+    "20133",
+    "20205",
+    "20207"
+   ],
+   "why": "The old coal and zinc mining corner, once the most Democratic rural part of Kansas. Pittsburg's Crawford County went from R+6 in 2012 to R+25, and Cherokee swung further still."
+  },
+  {
+   "key": "western",
+   "name": "Western Kansas",
+   "kind": "rural",
+   "fips": [
+    "20007",
+    "20009",
+    "20023",
+    "20025",
+    "20027",
+    "20029",
+    "20033",
+    "20039",
+    "20041",
+    "20047",
+    "20051",
+    "20053",
+    "20055",
+    "20057",
+    "20063",
+    "20065",
+    "20067",
+    "20069",
+    "20071",
+    "20075",
+    "20081",
+    "20083",
+    "20089",
+    "20093",
+    "20097",
+    "20101",
+    "20105",
+    "20109",
+    "20119",
+    "20123",
+    "20129",
+    "20135",
+    "20137",
+    "20141",
+    "20143",
+    "20145",
+    "20147",
+    "20151",
+    "20153",
+    "20157",
+    "20159",
+    "20163",
+    "20165",
+    "20167",
+    "20169",
+    "20171",
+    "20175",
+    "20179",
+    "20181",
+    "20183",
+    "20185",
+    "20187",
+    "20189",
+    "20193",
+    "20195",
+    "20199",
+    "20201",
+    "20203"
+   ],
+   "why": "Salina, Hays and the High Plains: the most Republican part of the state, with many counties at 65 to 85 points. The meatpacking counties of the southwest (Finney, Ford, Seward) are majority Hispanic and less lopsided at 35 to 39 points."
+  }
+ ],
+ "KY": [
+  {
+   "key": "louisville",
+   "name": "Louisville",
+   "kind": "urban-core",
+   "fips": [
+    "21111"
+   ],
+   "why": "Jefferson County, 17% of the state vote and the Democrats' main base; about a fifth Black, and it has moved further Democratic since 2012."
+  },
+  {
+   "key": "louisville-ring",
+   "name": "Louisville ring counties",
+   "kind": "suburbs",
+   "fips": [
+    "21029",
+    "21093",
+    "21103",
+    "21123",
+    "21163",
+    "21179",
+    "21185",
+    "21211",
+    "21215",
+    "21223"
+   ],
+   "why": "The suburban and exurban counties around Louisville plus the Elizabethtown-Fort Knox area. All Republican, but they split: college-educated Oldham has moved toward Democrats since 2012, while blue-collar Bullitt, Nelson and Meade moved the other way."
+  },
+  {
+   "key": "lexington",
+   "name": "Lexington",
+   "kind": "urban-core",
+   "fips": [
+    "21067"
+   ],
+   "why": "Fayette County, home of the University of Kentucky and the state's best-educated county; it was about even in 2012 and now leans Democratic by high teens."
+  },
+  {
+   "key": "bluegrass",
+   "name": "The Bluegrass",
+   "kind": "region",
+   "fips": [
+    "21005",
+    "21011",
+    "21017",
+    "21021",
+    "21049",
+    "21065",
+    "21069",
+    "21073",
+    "21079",
+    "21097",
+    "21113",
+    "21137",
+    "21151",
+    "21155",
+    "21161",
+    "21167",
+    "21173",
+    "21181",
+    "21197",
+    "21201",
+    "21209",
+    "21229",
+    "21239"
+   ],
+   "why": "The horse-farm and small-city counties around Lexington, including Frankfort (Franklin County, close to even), Richmond, Georgetown and Danville. Republican overall but less so than the rest of rural Kentucky, with the growing Lexington suburbs holding steady."
+  },
+  {
+   "key": "northern-kentucky",
+   "name": "Northern Kentucky",
+   "kind": "suburbs",
+   "fips": [
+    "21015",
+    "21023",
+    "21037",
+    "21041",
+    "21077",
+    "21081",
+    "21117",
+    "21187",
+    "21191"
+   ],
+   "why": "The Cincinnati suburbs: Kenton, Boone and Campbell cast most of the vote. Long a Republican stronghold, but the three big counties have each moved several points toward Democrats since 2012."
+  },
+  {
+   "key": "eastern-coalfields",
+   "name": "Eastern Kentucky coalfields",
+   "kind": "rural",
+   "fips": [
+    "21013",
+    "21019",
+    "21025",
+    "21043",
+    "21063",
+    "21071",
+    "21089",
+    "21095",
+    "21115",
+    "21119",
+    "21127",
+    "21129",
+    "21131",
+    "21133",
+    "21135",
+    "21153",
+    "21159",
+    "21165",
+    "21175",
+    "21189",
+    "21193",
+    "21195",
+    "21205",
+    "21237"
+   ],
+   "why": "Appalachian coal country from Ashland to Harlan. Much of it was Democratic within living memory (Elliott County voted for Obama in 2012 and is now R+51); it has the lowest incomes and college rates in the state."
+  },
+  {
+   "key": "south-central",
+   "name": "South-central Kentucky",
+   "kind": "rural",
+   "fips": [
+    "21001",
+    "21045",
+    "21051",
+    "21053",
+    "21057",
+    "21087",
+    "21109",
+    "21121",
+    "21125",
+    "21147",
+    "21169",
+    "21171",
+    "21199",
+    "21203",
+    "21207",
+    "21217",
+    "21231",
+    "21235"
+   ],
+   "why": "The London-Somerset-Lake Cumberland country: Republican since the Civil War, not a recent convert, and the most lopsided part of the state. Jackson, Clay and McCreary are all above R+75."
+  },
+  {
+   "key": "pennyrile-western-coalfield",
+   "name": "Pennyrile and Western Coalfield",
+   "kind": "region",
+   "fips": [
+    "21003",
+    "21009",
+    "21027",
+    "21031",
+    "21033",
+    "21047",
+    "21055",
+    "21059",
+    "21061",
+    "21085",
+    "21091",
+    "21099",
+    "21101",
+    "21107",
+    "21141",
+    "21149",
+    "21177",
+    "21183",
+    "21213",
+    "21219",
+    "21221",
+    "21225",
+    "21227",
+    "21233"
+   ],
+   "why": "Western Kentucky between the Bluegrass and the lakes: the small metros of Bowling Green, Owensboro, Henderson and Hopkinsville and the farm and coal counties around them. The cities run R+20 to R+30; the old Democratic coal counties (Muhlenberg, Union, Webster) have swung sharply Republican since 2012."
+  },
+  {
+   "key": "jackson-purchase",
+   "name": "Jackson Purchase",
+   "kind": "rural",
+   "fips": [
+    "21007",
+    "21035",
+    "21039",
+    "21075",
+    "21083",
+    "21105",
+    "21139",
+    "21143",
+    "21145",
+    "21157"
+   ],
+   "why": "The far-western tip beyond the Tennessee River, centred on Paducah and Murray. Culturally Deep South and once the most Democratic part of rural Kentucky; now heavily Republican."
+  }
+ ],
+ "LA": [
+  {
+   "key": "new-orleans",
+   "name": "New Orleans",
+   "kind": "urban-core",
+   "fips": [
+    "22071"
+   ],
+   "why": "Orleans Parish is majority Black and the most Democratic parish in the state by a wide margin (D+67 in 2024, D+63 in 2012)."
+  },
+  {
+   "key": "new-orleans-suburbs",
+   "name": "New Orleans suburbs",
+   "kind": "suburbs",
+   "fips": [
+    "22051",
+    "22075",
+    "22087"
+   ],
+   "why": "Jefferson Parish, the state's second-largest vote, has diversified (about 19% Hispanic, 25% Black) and narrowed from R+18 in 2012 to R+13 in 2024. St. Bernard and Plaquemines downriver are smaller and more Republican."
+  },
+  {
+   "key": "northshore",
+   "name": "The Northshore",
+   "kind": "suburbs",
+   "fips": [
+    "22103",
+    "22105",
+    "22117"
+   ],
+   "why": "The parishes north of Lake Pontchartrain. St. Tammany is the affluent, mostly white Republican stronghold of the New Orleans area (R+44 in 2024, down from R+52 in 2012); Tangipahoa and Washington have moved the other way, each about 10 points more Republican than in 2012."
+  },
+  {
+   "key": "baton-rouge",
+   "name": "Baton Rouge",
+   "kind": "urban-core",
+   "fips": [
+    "22033"
+   ],
+   "why": "The capital and LSU, the largest parish by votes. About 44% Black and 39% college-educated, it votes Democratic by about 10 points and has edged left since 2012 (D+5 to D+11)."
+  },
+  {
+   "key": "baton-rouge-suburbs",
+   "name": "Baton Rouge suburbs",
+   "kind": "suburbs",
+   "fips": [
+    "22005",
+    "22037",
+    "22063",
+    "22077",
+    "22091",
+    "22125"
+   ],
+   "why": "Livingston (R+69) and Ascension (R+34) hold most of the vote and are the Republican counterweight to the city. The smaller Felicianas, St. Helena and Pointe Coupee have large Black populations and have drifted Republican since 2012."
+  },
+  {
+   "key": "river-parishes",
+   "name": "River Parishes",
+   "kind": "special",
+   "fips": [
+    "22007",
+    "22047",
+    "22089",
+    "22093",
+    "22095",
+    "22121"
+   ],
+   "why": "The Mississippi River industrial corridor between Baton Rouge and New Orleans, with petrochemical plants and large Black populations. St. John is solidly Democratic (D+29); St. James and Iberville, Democratic in 2012, were essentially tied in 2024."
+  },
+  {
+   "key": "acadiana",
+   "name": "Acadiana and the bayou parishes",
+   "kind": "region",
+   "fips": [
+    "22001",
+    "22039",
+    "22045",
+    "22055",
+    "22057",
+    "22097",
+    "22099",
+    "22101",
+    "22109",
+    "22113"
+   ],
+   "why": "Cajun country: Lafayette and its surrounding parishes plus Houma-Thibodaux. Catholic, oil-and-gas and once a base for conservative Democrats, it has moved steadily Republican: Lafourche went from R+49 in 2012 to R+62, St. Martin from R+25 to R+41, St. Landry from R+4 to R+19."
+  },
+  {
+   "key": "southwest",
+   "name": "Southwest Louisiana",
+   "kind": "region",
+   "fips": [
+    "22003",
+    "22011",
+    "22019",
+    "22023",
+    "22053"
+   ],
+   "why": "Lake Charles and its petrochemical and LNG economy, with rural parishes around it. Calcasieu moved from R+29 in 2012 to R+40 in 2024; the smaller parishes vote Republican by 60 points or more."
+  },
+  {
+   "key": "central",
+   "name": "Central Louisiana",
+   "kind": "region",
+   "fips": [
+    "22009",
+    "22025",
+    "22029",
+    "22043",
+    "22059",
+    "22079",
+    "22115",
+    "22127"
+   ],
+   "why": "Alexandria (Rapides) and the piney-woods parishes around it, including Fort Polk in Vernon. Protestant and heavily Republican outside Alexandria: Grant and LaSalle vote Republican by about 77 to 83 points."
+  },
+  {
+   "key": "north",
+   "name": "North Louisiana",
+   "kind": "region",
+   "fips": [
+    "22013",
+    "22015",
+    "22017",
+    "22021",
+    "22027",
+    "22031",
+    "22035",
+    "22041",
+    "22049",
+    "22061",
+    "22065",
+    "22067",
+    "22069",
+    "22073",
+    "22081",
+    "22083",
+    "22085",
+    "22107",
+    "22111",
+    "22119",
+    "22123"
+   ],
+   "why": "Shreveport-Bossier, Monroe and Ruston along I-20, with pine hills between them and the Mississippi Delta parishes in the east. Culturally closer to the Protestant Deep South than to south Louisiana and sharply split by race: Caddo (Shreveport) is narrowly Democratic and East Carroll and Madison are majority-Black Democratic parishes, while white rural parishes vote Republican by 50 to 70 points."
+  }
+ ],
+ "MA": [
+  {
+   "key": "boston",
+   "name": "Boston",
+   "kind": "urban-core",
+   "fips": [
+    "25025"
+   ],
+   "why": "Suffolk County is Boston plus Chelsea, Revere and Winthrop: the state's only majority-minority county and its most Democratic (D+55.5). Its 2024 margin (D+52.5) was about 11 points below 2020, with the heavily Hispanic city of Chelsea among the places where the Democratic margin fell most."
+  },
+  {
+   "key": "middlesex",
+   "name": "Middlesex County",
+   "kind": "suburbs",
+   "fips": [
+    "25017"
+   ],
+   "why": "Cambridge, Somerville, the Route 128 technology belt, MetroWest and Lowell: nearly a quarter of the state's vote, 59.5% college-educated and 13.6% Asian. It moved from D+27 in 2012 to D+45 in 2020 and D+40 in 2024."
+  },
+  {
+   "key": "norfolk",
+   "name": "Norfolk County",
+   "kind": "suburbs",
+   "fips": [
+    "25021"
+   ],
+   "why": "The south and west suburbs from Brookline and Quincy out to Wellesley and Franklin, tied with Middlesex for the state's highest incomes among mainland counties. It nearly doubled its Democratic margin between 2012 (D+15) and 2024 (D+29)."
+  },
+  {
+   "key": "north-shore-merrimack-valley",
+   "name": "North Shore and Merrimack Valley",
+   "kind": "suburbs",
+   "fips": [
+    "25009"
+   ],
+   "why": "Essex County mixes affluent North Shore towns with the old mill cities of Lynn, Lawrence and Haverhill; it is 24% Hispanic. Lawrence's Democratic margin fell by more than 30 points in 2024, pulling the county from D+29 in 2020 to D+20."
+  },
+  {
+   "key": "south-shore",
+   "name": "South Shore",
+   "kind": "suburbs",
+   "fips": [
+    "25023"
+   ],
+   "why": "Plymouth County is the least Democratic part of metro Boston (D+9.8): Brockton, commuter towns and the cranberry-country interior that CommonWealth's regional map classed as leaning Republican. It was the closest county in the state in 2012 (D+4) and is D+9 now."
+  },
+  {
+   "key": "south-coast",
+   "name": "South Coast",
+   "kind": "small-metros",
+   "fips": [
+    "25005"
+   ],
+   "why": "Bristol County: Fall River, New Bedford, Taunton and Attleboro, working-class and heavily Portuguese-American, with the lowest college share of the large counties (31%). It was D+20 in 2012 and D+1 in 2024, the state's sharpest move toward Republicans; Fall River voted Republican for president for the first time in a century."
+  },
+  {
+   "key": "cape-and-islands",
+   "name": "Cape Cod and the Islands",
+   "kind": "special",
+   "fips": [
+    "25001",
+    "25007",
+    "25019"
+   ],
+   "why": "Barnstable, Dukes and Nantucket: a resort and retirement economy with an older, mostly white electorate. Barnstable was one of the two closest counties in the state in 2012 (D+8) and has moved Democratic since, to D+21 in 2024."
+  },
+  {
+   "key": "central-mass",
+   "name": "Central Massachusetts",
+   "kind": "metro",
+   "fips": [
+    "25027"
+   ],
+   "why": "Worcester County: the state's second-largest city surrounded by small towns that reach to the New Hampshire and Connecticut lines. It is a swing region in close statewide races and one of the counties where Trump ran strongest in 2024; its presidential margin (D+10) is less than half Middlesex's or Norfolk's."
+  },
+  {
+   "key": "springfield-area",
+   "name": "Greater Springfield",
+   "kind": "metro",
+   "fips": [
+    "25013"
+   ],
+   "why": "Hampden County: Springfield, Holyoke and Chicopee, the lowest-income county in the state and 27% Hispanic. Its Democratic margin has fallen from D+25 in 2012 to D+9 in 2024; Springfield and Holyoke were among the Hispanic-heavy cities with the largest 2024 shifts."
+  },
+  {
+   "key": "berkshires-upper-valley",
+   "name": "Berkshires and upper Pioneer Valley",
+   "kind": "region",
+   "fips": [
+    "25003",
+    "25011",
+    "25015"
+   ],
+   "why": "Hampshire, Franklin and Berkshire: the Five Colleges around Amherst and Northampton, hill towns, and the Berkshires' arts and second-home economy. All three lean D+40 or more and have barely moved since 2012."
+  }
+ ],
+ "MD": [
+  {
+   "key": "baltimore-city",
+   "name": "Baltimore city",
+   "kind": "urban-core",
+   "fips": [
+    "24510"
+   ],
+   "why": "Majority-Black independent city, D+73.0 in 2024 and little changed since 2016."
+  },
+  {
+   "key": "baltimore-suburbs",
+   "name": "Baltimore suburbs",
+   "kind": "suburbs",
+   "fips": [
+    "24003",
+    "24005",
+    "24027"
+   ],
+   "why": "Baltimore County, Anne Arundel and Howard, about 30% of the state vote. All three moved Democratic from 2016 to 2024, Anne Arundel the most (D+2.2 to D+13.9)."
+  },
+  {
+   "key": "baltimore-exurbs",
+   "name": "Harford and Carroll",
+   "kind": "exurbs",
+   "fips": [
+    "24013",
+    "24025"
+   ],
+   "why": "The outer ring north and west of Baltimore and the largest Republican vote in the state, though both counties narrowed by about 9 points between 2016 and 2024."
+  },
+  {
+   "key": "montgomery",
+   "name": "Montgomery County",
+   "kind": "suburbs",
+   "fips": [
+    "24031"
+   ],
+   "why": "The largest county in the state and one of the best educated in the country (61% college); D+53.3 in 2024."
+  },
+  {
+   "key": "prince-georges-charles",
+   "name": "Prince George's and Charles",
+   "kind": "suburbs",
+   "fips": [
+    "24017",
+    "24033"
+   ],
+   "why": "The majority-Black suburbs south and east of Washington. Prince George's is the most Democratic county in the state (D+75.2 in 2024); Charles, 48% Black, moved from D+30.3 in 2016 to D+40.7."
+  },
+  {
+   "key": "southern-maryland",
+   "name": "Southern Maryland",
+   "kind": "exurbs",
+   "fips": [
+    "24009",
+    "24037"
+   ],
+   "why": "Calvert and St. Mary's: outer Washington exurbs and the Patuxent River naval air station. Republican, with margins slightly smaller in 2024 than in 2016."
+  },
+  {
+   "key": "frederick",
+   "name": "Frederick County",
+   "kind": "exurbs",
+   "fips": [
+    "24021"
+   ],
+   "why": "A fast-growing county pulled into the Washington orbit that flipped from R+2.4 in 2016 to D+8.8 in 2024."
+  },
+  {
+   "key": "western-maryland",
+   "name": "Western Maryland",
+   "kind": "rural",
+   "fips": [
+    "24001",
+    "24023",
+    "24043"
+   ],
+   "why": "Hagerstown, Cumberland and the Appalachian panhandle. Strongly Republican; Garrett (R+54.0 in 2024) is the most Republican county in the state."
+  },
+  {
+   "key": "eastern-shore",
+   "name": "Eastern Shore",
+   "kind": "rural",
+   "fips": [
+    "24011",
+    "24015",
+    "24019",
+    "24029",
+    "24035",
+    "24039",
+    "24041",
+    "24045",
+    "24047"
+   ],
+   "why": "The nine counties east of the Chesapeake Bay: farms, watermen, Salisbury and Ocean City. Republican overall, with Talbot and Kent close to even and Wicomico competitive."
+  }
+ ],
+ "ME": [
+  {
+   "key": "greater-portland",
+   "name": "Greater Portland",
+   "kind": "urban-core",
+   "fips": [
+    "23005"
+   ],
+   "why": "Cumberland County is the state's largest and best-educated county (53% college) and its Democratic base, casting about 24% of the vote at D+32.8. Its margin grew from D+26 in 2012 and 2016 to D+36 in 2020 and 2024 while most of the state moved the other way."
+  },
+  {
+   "key": "york-county",
+   "name": "York County",
+   "kind": "suburbs",
+   "fips": [
+    "23031"
+   ],
+   "why": "The southern tip of the state, in the Portland metro and tied to the New Hampshire and Boston job markets, with Democratic coastal towns and more Republican inland ones. It leans D+9.5, well short of Cumberland, and swung from D+16 in 2012 to D+5 in 2016 before settling near D+10."
+  },
+  {
+   "key": "midcoast",
+   "name": "Midcoast and Hancock County",
+   "kind": "region",
+   "fips": [
+    "23009",
+    "23013",
+    "23015",
+    "23023",
+    "23027"
+   ],
+   "why": "The coastal counties from Bath to Bar Harbor: older, tourism and fishing economies, around 40% college, and Democratic in every presidential race since 2012. Margins here in 2024 were within a few points of 2012's in every county but Waldo, unlike the interior, where they collapsed."
+  },
+  {
+   "key": "central-maine",
+   "name": "Lewiston-Auburn and Augusta",
+   "kind": "small-metros",
+   "fips": [
+    "23001",
+    "23011"
+   ],
+   "why": "Androscoggin and Kennebec are the old mill cities and the state capital, the closest thing Maine has to swing counties: both went for Obama by about 13 points in 2012 and both have leaned Republican by single digits since 2016, apart from a narrow Biden win in Kennebec."
+  },
+  {
+   "key": "bangor-area",
+   "name": "Bangor and Piscataquis County",
+   "kind": "metro",
+   "fips": [
+    "23019",
+    "23021"
+   ],
+   "why": "Penobscot County is the hub of the 2nd District, with Bangor and the University of Maine offsetting a Republican rural ring; Piscataquis to its north is the state's most Republican county. Penobscot moved from D+3 in 2012 to R+11 in 2024."
+  },
+  {
+   "key": "western-mountains",
+   "name": "Western mountains",
+   "kind": "rural",
+   "fips": [
+    "23007",
+    "23017",
+    "23025"
+   ],
+   "why": "Oxford, Franklin and Somerset are paper-mill, logging and ski country along the New Hampshire and Quebec borders. All three voted for Obama in 2012 (Franklin by 18 points) and all three have voted Republican since 2016."
+  },
+  {
+   "key": "aroostook-washington",
+   "name": "Aroostook and Washington counties",
+   "kind": "rural",
+   "fips": [
+    "23003",
+    "23029"
+   ],
+   "why": "The far north and far east: potato farming, forestry, blueberries and fishing, with the state's two lowest median incomes. Both voted for Obama in 2012 and went Republican by about 25 points in 2024; Aroostook's 34-point change is the largest in the state."
+  }
+ ],
+ "MI": [
+  {
+   "key": "detroit-wayne",
+   "name": "Detroit and Wayne County",
+   "kind": "urban-core",
+   "fips": [
+    "26163"
+   ],
+   "why": "Wayne County is the Democrats' biggest source of votes, and the least white large county in the state (47.9% white). Its margin has fallen from D+46.8 in 2012 to D+29.0 in 2024."
+  },
+  {
+   "key": "oakland",
+   "name": "Oakland County",
+   "kind": "suburbs",
+   "fips": [
+    "26125"
+   ],
+   "why": "The affluent, college-educated suburbs north of Detroit (51% college). Once Republican, Oakland has kept moving toward Democrats: D+8.1 in 2012, D+10.6 in 2024."
+  },
+  {
+   "key": "macomb",
+   "name": "Macomb County",
+   "kind": "suburbs",
+   "fips": [
+    "26099"
+   ],
+   "why": "The blue-collar suburban county analysts watch as the home of the Reagan Democrats and then the Obama-Trump voter: D+4.0 in 2012, R+13.7 in 2024."
+  },
+  {
+   "key": "ann-arbor",
+   "name": "Ann Arbor",
+   "kind": "urban-core",
+   "fips": [
+    "26161"
+   ],
+   "why": "Washtenaw County, home of the University of Michigan, is the most Democratic and best-educated county in the state (58.7% college) and is still moving left: D+35.9 in 2012, D+44.4 in 2024."
+  },
+  {
+   "key": "exurbs-thumb",
+   "name": "Detroit exurbs and the Thumb",
+   "kind": "exurbs",
+   "fips": [
+    "26063",
+    "26087",
+    "26093",
+    "26115",
+    "26147",
+    "26151",
+    "26157"
+   ],
+   "why": "The heavily white, Republican outer ring of Metro Detroit (Livingston, Monroe, St. Clair, Lapeer) and the farm counties of the Thumb beyond it. Livingston has been steadily Republican; Monroe and St. Clair were close in 2012 (D+1.0 and R+7.1) and are now R+27 and R+35."
+  },
+  {
+   "key": "flint-tri-cities",
+   "name": "Flint and the Tri-Cities",
+   "kind": "region",
+   "fips": [
+    "26017",
+    "26049",
+    "26111",
+    "26145",
+    "26155"
+   ],
+   "why": "The auto-industry cities along I-75 with a long history of Democratic labor support. Genesee has gone from D+28.2 in 2012 to D+4.2 in 2024, Saginaw from D+11.9 to R+3.3 and Bay from D+5.5 to R+14.7."
+  },
+  {
+   "key": "lansing",
+   "name": "Lansing area",
+   "kind": "metro",
+   "fips": [
+    "26037",
+    "26045",
+    "26065"
+   ],
+   "why": "The state capital and Michigan State University make Ingham County solidly Democratic (D+29.7 in 2024), with suburban Eaton and Clinton closely divided. The area has moved little since 2012."
+  },
+  {
+   "key": "west-michigan",
+   "name": "Grand Rapids and West Michigan",
+   "kind": "region",
+   "fips": [
+    "26005",
+    "26015",
+    "26067",
+    "26081",
+    "26117",
+    "26121",
+    "26123",
+    "26127",
+    "26139"
+   ],
+   "why": "The historically Republican, Dutch Reformed west side of the state. Kent County (Grand Rapids) flipped from R+7.7 in 2012 to D+5.4 in 2024 and Ottawa narrowed from R+34.3 to R+20.4, while industrial Muskegon went from D+17.8 to R+1.8."
+  },
+  {
+   "key": "southern-southwest",
+   "name": "Southwest and southern Michigan",
+   "kind": "region",
+   "fips": [
+    "26021",
+    "26023",
+    "26025",
+    "26027",
+    "26059",
+    "26075",
+    "26077",
+    "26091",
+    "26149",
+    "26159"
+   ],
+   "why": "The I-94 corridor and the Indiana and Ohio border counties: Democratic Kalamazoo (D+17.7), closely divided Berrien, and small manufacturing cities such as Jackson and Battle Creek that were near even in 2012 and are now firmly Republican."
+  },
+  {
+   "key": "northern-michigan",
+   "name": "Northern Michigan and the UP",
+   "kind": "rural",
+   "fips": [
+    "26001",
+    "26003",
+    "26007",
+    "26009",
+    "26011",
+    "26013",
+    "26019",
+    "26029",
+    "26031",
+    "26033",
+    "26035",
+    "26039",
+    "26041",
+    "26043",
+    "26047",
+    "26051",
+    "26053",
+    "26055",
+    "26057",
+    "26061",
+    "26069",
+    "26071",
+    "26073",
+    "26079",
+    "26083",
+    "26085",
+    "26089",
+    "26095",
+    "26097",
+    "26101",
+    "26103",
+    "26105",
+    "26107",
+    "26109",
+    "26113",
+    "26119",
+    "26129",
+    "26131",
+    "26133",
+    "26135",
+    "26137",
+    "26141",
+    "26143",
+    "26153",
+    "26165"
+   ],
+   "why": "The northern Lower Peninsula from Mount Pleasant to the Mackinac Bridge, and the Upper Peninsula. Rural and Republican, with exceptions in the resort counties around Traverse City and in Marquette, the UP's university county."
+  }
+ ],
+ "MN": [
+  {
+   "key": "twin-cities-core",
+   "name": "Minneapolis and St. Paul",
+   "kind": "urban-core",
+   "fips": [
+    "27053",
+    "27123"
+   ],
+   "why": "Hennepin and Ramsey counties hold the two central cities and their inner suburbs; both vote Democratic by more than 40 points and Hennepin has moved about 15 points further Democratic since 2012."
+  },
+  {
+   "key": "twin-cities-suburbs",
+   "name": "Twin Cities suburbs",
+   "kind": "suburbs",
+   "fips": [
+    "27003",
+    "27019",
+    "27037",
+    "27139",
+    "27163"
+   ],
+   "why": "The five suburban counties of the seven-county metro. Dakota and Washington have gone from near-ties in 2012 to Democratic wins of 9 to 13 points, Carver and Scott have narrowed sharply, and blue-collar Anoka stays narrowly Republican."
+  },
+  {
+   "key": "twin-cities-exurbs",
+   "name": "Twin Cities exurbs",
+   "kind": "exurbs",
+   "fips": [
+    "27025",
+    "27059",
+    "27141",
+    "27171"
+   ],
+   "why": "Fast-growing commuter counties north and west of the metro with college shares of 21 to 34 percent. Unlike the inner suburbs they moved right after 2012 and now vote Republican by roughly 30 to 40 points."
+  },
+  {
+   "key": "arrowhead-iron-range",
+   "name": "Iron Range and the Arrowhead",
+   "kind": "region",
+   "fips": [
+    "27001",
+    "27017",
+    "27031",
+    "27061",
+    "27071",
+    "27075",
+    "27137"
+   ],
+   "why": "Duluth, the mining Range and the North Shore: the old union Democratic stronghold. St. Louis County fell from D+30 in 2012 to D+14 in 2024, and Itasca, Koochiching and Carlton flipped from Obama to Trump, while resort-heavy Cook has grown more Democratic."
+  },
+  {
+   "key": "southeast",
+   "name": "Rochester and southeast Minnesota",
+   "kind": "region",
+   "fips": [
+    "27039",
+    "27045",
+    "27047",
+    "27049",
+    "27055",
+    "27099",
+    "27109",
+    "27131",
+    "27147",
+    "27157",
+    "27169"
+   ],
+   "why": "Rochester's Olmsted County (Mayo Clinic, 49 percent college) has moved to D+11, while the surrounding river and farm counties, several of which Obama carried in 2012 (Mower, Freeborn, Winona, Fillmore), swung 15 to 35 points Republican."
+  },
+  {
+   "key": "southwest",
+   "name": "Mankato and southwest Minnesota",
+   "kind": "rural",
+   "fips": [
+    "27011",
+    "27013",
+    "27015",
+    "27023",
+    "27033",
+    "27043",
+    "27063",
+    "27073",
+    "27079",
+    "27081",
+    "27083",
+    "27085",
+    "27091",
+    "27101",
+    "27103",
+    "27105",
+    "27117",
+    "27127",
+    "27129",
+    "27133",
+    "27143",
+    "27151",
+    "27161",
+    "27165",
+    "27173"
+   ],
+   "why": "Corn and soybean country along the Minnesota River and the prairie to the South Dakota and Iowa lines. Mankato's Blue Earth and Nicollet counties are close to even; almost everything else votes Republican by 25 to 45 points after large swings since 2012."
+  },
+  {
+   "key": "central",
+   "name": "St. Cloud and central Minnesota",
+   "kind": "region",
+   "fips": [
+    "27009",
+    "27021",
+    "27035",
+    "27041",
+    "27057",
+    "27065",
+    "27067",
+    "27093",
+    "27095",
+    "27097",
+    "27115",
+    "27121",
+    "27145",
+    "27153",
+    "27159"
+   ],
+   "why": "St. Cloud, the Brainerd lakes and the heavily Catholic farm counties between them. It is the most Republican large region of the state (Morrison is R+56, Todd R+54 in 2024) and every county in it moved right after 2012."
+  },
+  {
+   "key": "northwest",
+   "name": "Red River Valley and the northwest",
+   "kind": "rural",
+   "fips": [
+    "27005",
+    "27007",
+    "27027",
+    "27029",
+    "27051",
+    "27069",
+    "27077",
+    "27087",
+    "27089",
+    "27107",
+    "27111",
+    "27113",
+    "27119",
+    "27125",
+    "27135",
+    "27149",
+    "27155",
+    "27167"
+   ],
+   "why": "Sugar-beet and wheat counties along the North Dakota border plus the lake and reservation counties behind them. Moorhead's Clay County and Bemidji's Beltrami are close; most of the rest shifted from competitive in 2012 to Republican margins of 20 to 50 points."
+  }
+ ],
+ "MO": [
+  {
+   "key": "st-louis-core",
+   "name": "St. Louis city and county",
+   "kind": "urban-core",
+   "fips": [
+    "29189",
+    "29510"
+   ],
+   "why": "The independent city (42 percent Black, D+65 in 2024) and St. Louis County, which has moved from D+14 in 2012 to D+23. Together they are the largest Democratic vote bank in the state."
+  },
+  {
+   "key": "st-louis-collar",
+   "name": "St. Charles and St. Louis exurbs",
+   "kind": "exurbs",
+   "fips": [
+    "29071",
+    "29099",
+    "29113",
+    "29183",
+    "29219"
+   ],
+   "why": "The Republican counties around St. Louis. St. Charles (43 percent college) has edged toward Democrats, from R+26 in 2016 to R+17, while blue-collar Jefferson went from R+13 in 2012 to R+37 and Franklin, Lincoln and Warren moved the same way."
+  },
+  {
+   "key": "kansas-city",
+   "name": "Kansas City (Jackson County)",
+   "kind": "urban-core",
+   "fips": [
+    "29095"
+   ],
+   "why": "Kansas City proper and its eastern suburbs; steadily Democratic, by 17 to 20 points in the 2012, 2016 and 2024 presidential elections."
+  },
+  {
+   "key": "kansas-city-suburbs",
+   "name": "Kansas City suburbs and exurbs",
+   "kind": "suburbs",
+   "fips": [
+    "29013",
+    "29025",
+    "29037",
+    "29047",
+    "29049",
+    "29101",
+    "29107",
+    "29165",
+    "29177"
+   ],
+   "why": "The Northland counties, Clay and Platte, have moved from R+8 and R+14 in 2012 to R+6 and R+3 and are now the closest counties in the state. Cass and the outer metro counties vote Republican by 30 to 60 points."
+  },
+  {
+   "key": "mid-missouri",
+   "name": "Mid-Missouri",
+   "kind": "region",
+   "fips": [
+    "29007",
+    "29019",
+    "29027",
+    "29051",
+    "29053",
+    "29089",
+    "29135",
+    "29151",
+    "29159",
+    "29175",
+    "29195"
+   ],
+   "why": "Columbia's Boone County (University of Missouri, 52 percent college) has moved from D+3 in 2012 to D+10; Jefferson City and the old Little Dixie farm counties around it are solidly Republican."
+  },
+  {
+   "key": "southwest",
+   "name": "Springfield and southwest Missouri",
+   "kind": "region",
+   "fips": [
+    "29009",
+    "29011",
+    "29039",
+    "29043",
+    "29057",
+    "29059",
+    "29077",
+    "29097",
+    "29109",
+    "29119",
+    "29145",
+    "29167",
+    "29209",
+    "29213",
+    "29217",
+    "29225"
+   ],
+   "why": "Springfield, Joplin and Branson: the traditional Republican heartland of the state, Republican by about 40 points or more already in 2012 outside Greene County. Greene itself has narrowed slightly, from R+27 in 2016 to R+21."
+  },
+  {
+   "key": "ozarks",
+   "name": "The Ozarks and Lake of the Ozarks",
+   "kind": "rural",
+   "fips": [
+    "29015",
+    "29029",
+    "29055",
+    "29065",
+    "29067",
+    "29073",
+    "29083",
+    "29085",
+    "29091",
+    "29105",
+    "29125",
+    "29131",
+    "29141",
+    "29149",
+    "29153",
+    "29161",
+    "29169",
+    "29185",
+    "29203",
+    "29215",
+    "29229"
+   ],
+   "why": "The south-central hill counties from the lake resorts through Rolla and Fort Leonard Wood to West Plains. Overwhelmingly white, low college attainment, and mostly Republican by 50 to 75 points, with most counties up 15 to 40 points since 2012."
+  },
+  {
+   "key": "southeast",
+   "name": "Southeast Missouri and the Bootheel",
+   "kind": "region",
+   "fips": [
+    "29017",
+    "29023",
+    "29031",
+    "29035",
+    "29069",
+    "29093",
+    "29123",
+    "29133",
+    "29143",
+    "29155",
+    "29157",
+    "29179",
+    "29181",
+    "29186",
+    "29187",
+    "29201",
+    "29207",
+    "29221",
+    "29223"
+   ],
+   "why": "Cape Girardeau, the Lead Belt mining counties and the cotton-growing Bootheel, which has rural Missouri's largest Black population. The Lead Belt and Bootheel were long Democratic; Washington, Iron and Ste. Genevieve went from Republican margins under 20 points in 2012 to 45 to 65 points in 2024."
+  },
+  {
+   "key": "north",
+   "name": "Northern Missouri",
+   "kind": "rural",
+   "fips": [
+    "29001",
+    "29003",
+    "29005",
+    "29021",
+    "29033",
+    "29041",
+    "29045",
+    "29061",
+    "29063",
+    "29075",
+    "29079",
+    "29081",
+    "29087",
+    "29103",
+    "29111",
+    "29115",
+    "29117",
+    "29121",
+    "29127",
+    "29129",
+    "29137",
+    "29139",
+    "29147",
+    "29163",
+    "29171",
+    "29173",
+    "29197",
+    "29199",
+    "29205",
+    "29211",
+    "29227"
+   ],
+   "why": "St. Joseph, Hannibal, Kirksville and the farm counties north of the Missouri River. Republican by 50 to 70 points in most counties; St. Joseph's Buchanan County went from R+9 in 2012 to R+28."
+  }
+ ],
+ "MS": [
+  {
+   "key": "delta",
+   "name": "The Delta",
+   "kind": "special",
+   "fips": [
+    "28011",
+    "28027",
+    "28051",
+    "28053",
+    "28055",
+    "28083",
+    "28119",
+    "28125",
+    "28133",
+    "28135",
+    "28143",
+    "28149",
+    "28151",
+    "28163"
+   ],
+   "why": "The flat cotton country between the Mississippi and Yazoo rivers, 57% to 81% Black outside Vicksburg, and the Democrats' rural base. It is losing population, and every county voted less Democratic in 2024 than in 2012."
+  },
+  {
+   "key": "jackson",
+   "name": "Jackson",
+   "kind": "urban-core",
+   "fips": [
+    "28049"
+   ],
+   "why": "Hinds County, home of the capital, is 71.7% Black and the largest source of Democratic votes in the state (D+46.1 in 2024, D+43.6 in 2012)."
+  },
+  {
+   "key": "jackson-suburbs",
+   "name": "Jackson suburbs",
+   "kind": "suburbs",
+   "fips": [
+    "28089",
+    "28121"
+   ],
+   "why": "The affluent suburban counties that hold much of the state's Republican vote. Rankin remains overwhelmingly Republican but less so than in 2012 (R+52.1 to R+47.1); Madison, 37% Black with the state's highest incomes, is far closer at R+17.3."
+  },
+  {
+   "key": "memphis-suburbs",
+   "name": "DeSoto and the Memphis suburbs",
+   "kind": "suburbs",
+   "fips": [
+    "28033",
+    "28093",
+    "28137"
+   ],
+   "why": "Mississippi's share of the Memphis metro. DeSoto, the state's second-largest county, has moved from R+33.4 in 2012 to R+24.1 in 2024 as Black families have moved out of Memphis; Tate and Marshall, more rural, moved toward Republicans."
+  },
+  {
+   "key": "gulf-coast",
+   "name": "Gulf Coast",
+   "kind": "region",
+   "fips": [
+    "28039",
+    "28045",
+    "28047",
+    "28059",
+    "28109",
+    "28131"
+   ],
+   "why": "Gulfport-Biloxi-Pascagoula and the piney counties behind them: casinos, shipbuilding, Keesler Air Force Base and retirees, with a smaller Black population than the rest of the state. Solidly Republican, from R+28.9 in Harrison to R+78.8 in George."
+  },
+  {
+   "key": "pine-belt",
+   "name": "Pine Belt",
+   "kind": "region",
+   "fips": [
+    "28031",
+    "28035",
+    "28041",
+    "28061",
+    "28065",
+    "28067",
+    "28073",
+    "28091",
+    "28111",
+    "28127",
+    "28129",
+    "28153"
+   ],
+   "why": "Hattiesburg, Laurel and the timber counties of the southeast. Forrest (University of Southern Mississippi) is the least Republican large county at R+17.9; the suburbs in Lamar and the rural white counties vote Republican by 40 points or more."
+  },
+  {
+   "key": "southwest",
+   "name": "Southwest Mississippi",
+   "kind": "region",
+   "fips": [
+    "28001",
+    "28005",
+    "28021",
+    "28029",
+    "28037",
+    "28063",
+    "28077",
+    "28085",
+    "28113",
+    "28147",
+    "28157"
+   ],
+   "why": "Natchez, McComb, Brookhaven and the old river plantation counties. Claiborne and Jefferson, more than 80% Black, are the most Democratic counties in the state, while Lincoln and the eastern counties are Republican; Pike and Copiah flipped from Democratic in 2012 to narrowly Republican in 2024."
+  },
+  {
+   "key": "east-central",
+   "name": "Golden Triangle and east-central",
+   "kind": "region",
+   "fips": [
+    "28007",
+    "28015",
+    "28019",
+    "28023",
+    "28025",
+    "28043",
+    "28069",
+    "28075",
+    "28079",
+    "28087",
+    "28097",
+    "28099",
+    "28101",
+    "28103",
+    "28105",
+    "28123",
+    "28155",
+    "28159"
+   ],
+   "why": "Meridian, Columbus, Starkville (Mississippi State) and West Point, plus the hill and prairie counties between them. Racially mixed and closer than the rest of white rural Mississippi: Oktibbeha and Lowndes are near even, Noxubee, Clay and Kemper are Democratic, and the rest Republican."
+  },
+  {
+   "key": "north-hills",
+   "name": "Tupelo, Oxford and the northeast hills",
+   "kind": "region",
+   "fips": [
+    "28003",
+    "28009",
+    "28013",
+    "28017",
+    "28057",
+    "28071",
+    "28081",
+    "28095",
+    "28107",
+    "28115",
+    "28117",
+    "28139",
+    "28141",
+    "28145",
+    "28161"
+   ],
+   "why": "The Appalachian foothills around Tupelo, once the home of white Democrats and now the most Republican part of the state (Alcorn, Itawamba, Prentiss and Tishomingo all moved 17 to 24 points right after 2012). Oxford's Lafayette County (University of Mississippi) is the exception at R+21.8."
+  }
+ ],
+ "MT": [
+  {
+   "key": "missoula",
+   "name": "Missoula",
+   "kind": "urban-core",
+   "fips": [
+    "30063"
+   ],
+   "why": "The University of Montana's county and the Democrats' largest vote bank: D+21.4 in 2024 on 12% of the state's vote, and more Democratic than in 2012."
+  },
+  {
+   "key": "bozeman",
+   "name": "Bozeman and Paradise Valley",
+   "kind": "region",
+   "fips": [
+    "30031",
+    "30067"
+   ],
+   "why": "Montana State University, tech and resort growth. Gallatin has the state's highest college share (54%) and flipped from R+5.0 in 2012 to D+3.2 in 2024; neighbouring Park (Livingston, Yellowstone gateway) has edged the same way, from R+10.6 to R+7.7."
+  },
+  {
+   "key": "helena-butte",
+   "name": "Helena, Butte and Anaconda",
+   "kind": "region",
+   "fips": [
+    "30023",
+    "30043",
+    "30049",
+    "30093"
+   ],
+   "why": "The state capital and the old union mining and smelter towns. Lewis and Clark is a near-even government county (R+5.7); Silver Bow and Deer Lodge were D+32 in 2012 and D+7.0 and D+1.0 in 2024, the steepest Democratic decline in western Montana."
+  },
+  {
+   "key": "flathead-northwest",
+   "name": "Flathead and the northwest",
+   "kind": "region",
+   "fips": [
+    "30029",
+    "30047",
+    "30053",
+    "30061",
+    "30089"
+   ],
+   "why": "Kalispell, Whitefish and the timber counties of the far northwest: fast-growing and strongly Republican (Flathead R+33.8, Lincoln and Sanders over R+50). Lake County, partly on the Flathead Reservation, is the mildest at R+19.9."
+  },
+  {
+   "key": "bitterroot-southwest",
+   "name": "Bitterroot and southwest valleys",
+   "kind": "rural",
+   "fips": [
+    "30001",
+    "30039",
+    "30057",
+    "30077",
+    "30081"
+   ],
+   "why": "The Bitterroot Valley south of Missoula and the ranching valleys of the southwest. Ravalli holds most of the votes and is R+40.6; the whole group has sat near R+40 to R+50 with little change since 2012."
+  },
+  {
+   "key": "billings",
+   "name": "Billings area",
+   "kind": "metro",
+   "fips": [
+    "30009",
+    "30095",
+    "30111"
+   ],
+   "why": "The state's largest city and its metro: energy, refining, agriculture and medical services. Yellowstone County casts 13.5% of the vote and has been steady at about R+27 in 2016 and 2024."
+  },
+  {
+   "key": "great-falls-central",
+   "name": "Great Falls and central Montana",
+   "kind": "region",
+   "fips": [
+    "30007",
+    "30013",
+    "30015",
+    "30027",
+    "30037",
+    "30041",
+    "30045",
+    "30051",
+    "30059",
+    "30065",
+    "30069",
+    "30073",
+    "30097",
+    "30099",
+    "30101",
+    "30107"
+   ],
+   "why": "Great Falls with Malmstrom Air Force Base, the Golden Triangle wheat counties, Havre and the central ranching counties around Lewistown. Cascade went from R+9.0 in 2012 to R+22.3 in 2024 and Hill from D+3.5 to R+18.2: once-competitive ground that Democrats have lost."
+  },
+  {
+   "key": "eastern-plains",
+   "name": "Eastern plains and Hi-Line",
+   "kind": "rural",
+   "fips": [
+    "30011",
+    "30017",
+    "30019",
+    "30021",
+    "30025",
+    "30033",
+    "30055",
+    "30071",
+    "30075",
+    "30079",
+    "30083",
+    "30087",
+    "30091",
+    "30103",
+    "30105",
+    "30109"
+   ],
+   "why": "The thinly populated wheat, cattle, oil and coal counties east of Billings and along the eastern Hi-Line (Glendive, Miles City, Sidney, Glasgow). The most Republican part of the state: Garfield was R+89.6 in 2024 and most counties are over R+50."
+  },
+  {
+   "key": "reservation-counties",
+   "name": "Reservation counties",
+   "kind": "special",
+   "fips": [
+    "30003",
+    "30005",
+    "30035",
+    "30085"
+   ],
+   "why": "Blackfeet (Glacier), Crow and Northern Cheyenne (Big Horn), Fort Peck (Roosevelt) and Fort Belknap (Blaine): the four counties under 45% white. All voted Democratic by 15 points or more in 2012; in 2024 only Glacier did (D+19.6), with the other three narrowly Republican."
+  }
+ ],
+ "NC": [
+  {
+   "key": "triangle",
+   "name": "The Triangle",
+   "kind": "urban-core",
+   "fips": [
+    "37037",
+    "37063",
+    "37135",
+    "37183"
+   ],
+   "why": "Wake, Durham, Orange and Chatham: Raleigh, Durham, Chapel Hill and Research Triangle Park. The best-educated part of the state and the Democrats' biggest and fastest-growing margin; Wake went from D+11 in 2012 to the mid-20s."
+  },
+  {
+   "key": "triangle-exurbs",
+   "name": "Triangle exurbs",
+   "kind": "exurbs",
+   "fips": [
+    "37069",
+    "37077",
+    "37085",
+    "37101",
+    "37105",
+    "37145"
+   ],
+   "why": "Johnston, Franklin, Harnett and the other counties ringing the Triangle: Republican, growing quickly from Raleigh spillover, and in Johnston's case about 6 points less Republican than in 2012."
+  },
+  {
+   "key": "charlotte",
+   "name": "Charlotte",
+   "kind": "urban-core",
+   "fips": [
+    "37119"
+   ],
+   "why": "Mecklenburg County, a tenth of the state vote, about 30% Black and heavily Democratic; its lean has grown by more than 10 points since 2012."
+  },
+  {
+   "key": "charlotte-ring",
+   "name": "Charlotte ring counties",
+   "kind": "suburbs",
+   "fips": [
+    "37025",
+    "37045",
+    "37071",
+    "37097",
+    "37109",
+    "37159",
+    "37167",
+    "37179"
+   ],
+   "why": "The suburban and former mill counties around Mecklenburg. Republican throughout, but closest-in Cabarrus has gone from R+20 in 2012 to about R+8 in 2024 and Union is also moving, while Lincoln and Stanly stay above R+40."
+  },
+  {
+   "key": "triad-cities",
+   "name": "Greensboro and Winston-Salem",
+   "kind": "urban-core",
+   "fips": [
+    "37067",
+    "37081"
+   ],
+   "why": "Guilford and Forsyth, the two urban counties of the Piedmont Triad. Both are Democratic with large Black populations and have moved several points further that way since 2012."
+  },
+  {
+   "key": "western-piedmont-foothills",
+   "name": "Western Piedmont and foothills",
+   "kind": "region",
+   "fips": [
+    "37001",
+    "37003",
+    "37023",
+    "37027",
+    "37033",
+    "37035",
+    "37057",
+    "37059",
+    "37111",
+    "37123",
+    "37151",
+    "37157",
+    "37161",
+    "37169",
+    "37171",
+    "37193",
+    "37197"
+   ],
+   "why": "The furniture, textile and NASCAR counties around the Triad and west through Hickory to the Blue Ridge foothills: mostly white, low college attainment, and the Republicans' largest block of votes in the state. Alamance, between the Triad and the Triangle, is the exception at about R+5."
+  },
+  {
+   "key": "mountains",
+   "name": "Asheville and the mountains",
+   "kind": "region",
+   "fips": [
+    "37005",
+    "37009",
+    "37011",
+    "37021",
+    "37039",
+    "37043",
+    "37075",
+    "37087",
+    "37089",
+    "37099",
+    "37113",
+    "37115",
+    "37121",
+    "37149",
+    "37173",
+    "37175",
+    "37189",
+    "37199"
+   ],
+   "why": "The Blue Ridge and Smokies. Asheville (Buncombe) and the college town of Boone (Watauga) are Democratic and trending that way; the remaining mountain counties are Republican, some historically so (Avery, Mitchell) and some retiree-heavy."
+  },
+  {
+   "key": "northeast",
+   "name": "Northeast and the Black Belt",
+   "kind": "special",
+   "fips": [
+    "37015",
+    "37041",
+    "37065",
+    "37073",
+    "37079",
+    "37083",
+    "37091",
+    "37107",
+    "37117",
+    "37127",
+    "37131",
+    "37139",
+    "37143",
+    "37147",
+    "37177",
+    "37181",
+    "37185",
+    "37187",
+    "37195"
+   ],
+   "why": "The inland northeast, the state's rural Black heartland, with the small cities of Greenville, Rocky Mount and Wilson. Still Democratic-leaning overall, but the rural majority-Black counties have slipped 10-15 points since 2012 as they lose population."
+  },
+  {
+   "key": "coast",
+   "name": "The coast",
+   "kind": "region",
+   "fips": [
+    "37013",
+    "37019",
+    "37029",
+    "37031",
+    "37049",
+    "37053",
+    "37055",
+    "37095",
+    "37103",
+    "37129",
+    "37133",
+    "37137",
+    "37141"
+   ],
+   "why": "Wilmington, the retiree-driven growth counties around it, Camp Lejeune (Onslow), the Crystal Coast and the Outer Banks. Republican apart from New Hanover, which voted Republican in 2012 and is now about even; Brunswick is one of the fastest-growing counties in the state."
+  },
+  {
+   "key": "sandhills-southeast",
+   "name": "Sandhills and the southeast",
+   "kind": "region",
+   "fips": [
+    "37007",
+    "37017",
+    "37047",
+    "37051",
+    "37061",
+    "37093",
+    "37125",
+    "37153",
+    "37155",
+    "37163",
+    "37165",
+    "37191"
+   ],
+   "why": "Fayetteville and Fort Bragg, the Lumbee homeland in Robeson County, and the hog and tobacco counties of the inland southeast. The state's most racially mixed region and the one that has moved most toward Republicans: Robeson voted Democratic by 17 in 2012 and Republican by about 28 in 2024."
+  }
+ ],
+ "ND": [
+  {
+   "key": "fargo",
+   "name": "Fargo",
+   "kind": "urban-core",
+   "fips": [
+    "38017"
+   ],
+   "why": "Cass County casts about a quarter of the state's vote and is its least Republican large county (R+8.4 in 2024, R+2.7 in 2020), with the highest college share in the state. It is the one place where statewide Democrats can still run close."
+  },
+  {
+   "key": "red-river-valley",
+   "name": "Grand Forks and the Red River Valley",
+   "kind": "region",
+   "fips": [
+    "38003",
+    "38035",
+    "38039",
+    "38063",
+    "38067",
+    "38073",
+    "38077",
+    "38081",
+    "38091",
+    "38097",
+    "38099"
+   ],
+   "why": "The farm counties along the Minnesota line plus the university city of Grand Forks: the old Democratic-NPL base outside Fargo. Ransom, Sargent and Steele voted for Obama in 2012 and Grand Forks was R+3.4 that year; by 2024 the whole strip was R+18 to R+53."
+  },
+  {
+   "key": "bismarck-mandan",
+   "name": "Bismarck-Mandan",
+   "kind": "metro",
+   "fips": [
+    "38015",
+    "38059"
+   ],
+   "why": "The capital and its twin city across the Missouri. Solidly Republican government-and-energy-services metro (Burleigh R+43.2, Morton R+53.8 in 2024), far to the right of Fargo despite a similar college share in Burleigh."
+  },
+  {
+   "key": "minot",
+   "name": "Minot and the north central",
+   "kind": "region",
+   "fips": [
+    "38009",
+    "38049",
+    "38069",
+    "38075",
+    "38101"
+   ],
+   "why": "Minot, its Air Force base and the farm counties around it. Ward County moved from R+30.6 in 2012 to R+47.4 in 2024; the surrounding counties are R+54 to R+68."
+  },
+  {
+   "key": "western-oil-patch",
+   "name": "Western oil and coal country",
+   "kind": "region",
+   "fips": [
+    "38001",
+    "38007",
+    "38011",
+    "38013",
+    "38023",
+    "38025",
+    "38033",
+    "38037",
+    "38041",
+    "38053",
+    "38055",
+    "38057",
+    "38061",
+    "38065",
+    "38087",
+    "38089",
+    "38105"
+   ],
+   "why": "The Bakken oil counties around Williston and Dickinson, the Badlands ranch counties and the lignite coal counties along the Missouri (Mercer, Oliver, McLean). The most Republican part of the state: Williams, Stark, McKenzie and Mercer were all R+65 to R+70 in 2024, up from the mid-to-high 40s in 2012."
+  },
+  {
+   "key": "reservation-counties",
+   "name": "Reservation counties",
+   "kind": "special",
+   "fips": [
+    "38005",
+    "38079",
+    "38085"
+   ],
+   "why": "Turtle Mountain (Rolette), Standing Rock (Sioux) and Spirit Lake (Benson): the state's three Native-majority counties. Rolette and Sioux are the only counties Democrats carry for president; Benson went from D+17.0 in 2012 to R+18.4 in 2024. Small in votes but the state's only Democratic geography."
+  },
+  {
+   "key": "rural-centre",
+   "name": "Rural central North Dakota",
+   "kind": "rural",
+   "fips": [
+    "38019",
+    "38021",
+    "38027",
+    "38029",
+    "38031",
+    "38043",
+    "38045",
+    "38047",
+    "38051",
+    "38071",
+    "38083",
+    "38093",
+    "38095",
+    "38103"
+   ],
+   "why": "Jamestown, Devils Lake and the wheat and cattle counties between the Red River Valley and the Missouri, including the German-Russian counties of the south centre (Emmons, Logan, McIntosh, all R+65 or more). Stutsman County moved from R+22.0 in 2012 to R+44.6 in 2024."
+  }
+ ],
+ "NE": [
+  {
+   "key": "omaha",
+   "name": "Omaha (Douglas County)",
+   "kind": "urban-core",
+   "fips": [
+    "31055"
+   ],
+   "why": "Nearly 29 percent of the state's vote and the heart of the 2nd Congressional District, which casts its own electoral vote. It has moved from R+3 in 2012 to D+10 in 2024."
+  },
+  {
+   "key": "sarpy",
+   "name": "Sarpy County",
+   "kind": "suburbs",
+   "fips": [
+    "31153"
+   ],
+   "why": "Omaha's southern suburbs and Offutt Air Force Base (Bellevue, Papillion, La Vista). Still Republican, but the margin has been cut in half, from R+23 in 2012 to R+12."
+  },
+  {
+   "key": "lincoln",
+   "name": "Lincoln (Lancaster County)",
+   "kind": "urban-core",
+   "fips": [
+    "31109"
+   ],
+   "why": "The capital and the University of Nebraska. A tie in 2012 and 2016, D+4 in 2024."
+  },
+  {
+   "key": "southeast",
+   "name": "Omaha-Lincoln exurbs and the southeast",
+   "kind": "exurbs",
+   "fips": [
+    "31023",
+    "31025",
+    "31053",
+    "31067",
+    "31095",
+    "31097",
+    "31127",
+    "31131",
+    "31133",
+    "31147",
+    "31151",
+    "31155",
+    "31159",
+    "31177"
+   ],
+   "why": "The commuter counties ringing Omaha and Lincoln (Cass, Saunders, Washington, Seward, Dodge) and the small-town counties down to the Kansas line. Republican by 30 to 60 points; Gage and Saline were close in 2012 (R+17 and R+5) and have moved 20 to 30 points right."
+  },
+  {
+   "key": "northeast",
+   "name": "Northeast Nebraska",
+   "kind": "rural",
+   "fips": [
+    "31003",
+    "31011",
+    "31021",
+    "31027",
+    "31037",
+    "31039",
+    "31043",
+    "31051",
+    "31107",
+    "31119",
+    "31125",
+    "31139",
+    "31141",
+    "31167",
+    "31173",
+    "31179"
+   ],
+   "why": "Norfolk, Columbus and South Sioux City. It includes meatpacking counties with large Hispanic populations (Colfax 48 percent, Dakota 42 percent) and Thurston County, home of the Omaha and Winnebago reservations and the only rural county that is close (R+7)."
+  },
+  {
+   "key": "central",
+   "name": "Tri-Cities and central Nebraska",
+   "kind": "region",
+   "fips": [
+    "31001",
+    "31019",
+    "31035",
+    "31047",
+    "31059",
+    "31061",
+    "31065",
+    "31073",
+    "31079",
+    "31081",
+    "31083",
+    "31093",
+    "31099",
+    "31121",
+    "31129",
+    "31137",
+    "31143",
+    "31163",
+    "31169",
+    "31181",
+    "31185"
+   ],
+   "why": "Grand Island, Kearney and Hastings along the Platte and Interstate 80, plus the farm counties south to Kansas. Republican by 40 to 70 points; Grand Island's Hall County (32 percent Hispanic) is the least lopsided at R+38."
+  },
+  {
+   "key": "sandhills",
+   "name": "Sandhills and southwest Nebraska",
+   "kind": "rural",
+   "fips": [
+    "31005",
+    "31009",
+    "31015",
+    "31017",
+    "31029",
+    "31031",
+    "31041",
+    "31057",
+    "31063",
+    "31071",
+    "31075",
+    "31077",
+    "31085",
+    "31087",
+    "31089",
+    "31091",
+    "31101",
+    "31103",
+    "31111",
+    "31113",
+    "31115",
+    "31117",
+    "31135",
+    "31145",
+    "31149",
+    "31171",
+    "31175",
+    "31183"
+   ],
+   "why": "Ranch country and the North Platte and McCook areas. The most Republican part of a Republican state: most counties are at 70 points or more, and Grant and Hayes exceed 90."
+  },
+  {
+   "key": "panhandle",
+   "name": "The Panhandle",
+   "kind": "rural",
+   "fips": [
+    "31007",
+    "31013",
+    "31033",
+    "31045",
+    "31049",
+    "31069",
+    "31105",
+    "31123",
+    "31157",
+    "31161",
+    "31165"
+   ],
+   "why": "The eleven far-western counties around Scottsbluff, Alliance, Sidney and Chadron, on Mountain time and oriented toward Wyoming and Colorado. Republican by 45 to 80 points; railroad town Alliance's Box Butte County went from R+25 in 2012 to R+57."
+  }
+ ],
+ "NH": [
+  {
+   "key": "manchester-nashua",
+   "name": "Manchester and Nashua",
+   "kind": "metro",
+   "fips": [
+    "33011"
+   ],
+   "why": "Hillsborough County holds the state's two largest cities and their suburbs and casts 28% of the vote. It is the state's bellwether: about a point either way in 2012 and 2016, D+8 in 2020, D+3 in 2024, and its lean (D+4.2) sits almost exactly on the state's (D+3.8)."
+  },
+  {
+   "key": "rockingham",
+   "name": "Rockingham County",
+   "kind": "suburbs",
+   "fips": [
+    "33015"
+   ],
+   "why": "The Boston-commuter southern tier (Salem, Derry, Londonderry) plus Portsmouth and the wealthier Seacoast towns; the state's highest-income county and a quarter of its vote. It leans slightly Republican and has flipped back and forth: R+5 in 2012, D+2 in 2020, R+2 in 2024."
+  },
+  {
+   "key": "strafford",
+   "name": "Dover, Rochester and Durham",
+   "kind": "small-metros",
+   "fips": [
+    "33017"
+   ],
+   "why": "Strafford County is the northern half of the Seacoast: the cities of Dover, Rochester and Somersworth plus the University of New Hampshire in Durham. It has been Democratic by 8 to 15 points in every presidential race since 2012."
+  },
+  {
+   "key": "concord-area",
+   "name": "Concord area",
+   "kind": "small-metros",
+   "fips": [
+    "33013"
+   ],
+   "why": "Merrimack County is the state capital and the towns around it, with a large state-government workforce. It leans D+7.3 and has stayed Democratic in each presidential race since 2012, by between 3 and 13 points."
+  },
+  {
+   "key": "western-nh",
+   "name": "Upper Valley and Monadnock",
+   "kind": "region",
+   "fips": [
+    "33005",
+    "33009",
+    "33019"
+   ],
+   "why": "The Connecticut River side of the state: Hanover and Lebanon (Dartmouth), Claremont, and Keene. Grafton is the state's most Democratic county (D+20.4); Cheshire's margin has fallen from D+25 in 2012 to D+10 in 2024, and blue-collar Sullivan went from D+13 to a narrow Trump win."
+  },
+  {
+   "key": "lakes-north-country",
+   "name": "Lakes Region and North Country",
+   "kind": "rural",
+   "fips": [
+    "33001",
+    "33003",
+    "33007"
+   ],
+   "why": "Belknap, Carroll and Coos: lake and mountain tourism, retirees, and the old paper-mill towns of the far north. Belknap is the state's most Republican county, and Coos swung furthest of any county, from D+17.5 in 2012 to R+14 in 2024."
+  }
+ ],
+ "NJ": [
+  {
+   "key": "urban-core",
+   "name": "Newark and Hudson County",
+   "kind": "urban-core",
+   "fips": [
+    "34013",
+    "34017",
+    "34039"
+   ],
+   "why": "Essex, Hudson and Union: the dense, majority-minority cities across from Manhattan and the state's largest Democratic vote bank. All three shifted toward Republicans from 2016 to 2024, Hudson the most (D+52.4 to D+28.1)."
+  },
+  {
+   "key": "bergen-passaic",
+   "name": "Bergen and Passaic",
+   "kind": "suburbs",
+   "fips": [
+    "34003",
+    "34031"
+   ],
+   "why": "The northeastern suburbs along the New York line. Both swung hard right in 2024: Bergen from D+13.3 in 2016 to D+3.4, and heavily Hispanic Passaic from D+22.5 to R+2.9."
+  },
+  {
+   "key": "northwest",
+   "name": "Northwest Jersey",
+   "kind": "exurbs",
+   "fips": [
+    "34019",
+    "34027",
+    "34037",
+    "34041"
+   ],
+   "why": "Morris, Sussex, Warren and Hunterdon: affluent outer suburbs and hill country, the Republican base in North Jersey. Morris and Hunterdon, both about 57% college-educated, have narrowed since 2016 while Sussex and Warren stay strongly Republican."
+  },
+  {
+   "key": "central",
+   "name": "Central Jersey",
+   "kind": "suburbs",
+   "fips": [
+    "34021",
+    "34023",
+    "34035"
+   ],
+   "why": "Middlesex, Somerset and Mercer: the diverse, well-educated Route 1 and Raritan Valley corridor including Trenton, Princeton and New Brunswick. Democratic throughout; Somerset moved slightly toward Democrats from 2016 to 2024 while Middlesex fell from D+21.5 to D+8.0."
+  },
+  {
+   "key": "shore",
+   "name": "Monmouth and Ocean",
+   "kind": "suburbs",
+   "fips": [
+    "34025",
+    "34029"
+   ],
+   "why": "The northern Jersey Shore counties and the state's largest Republican vote bank. Ocean was R+36.0 in 2024 and Monmouth R+11.4."
+  },
+  {
+   "key": "south-jersey-suburbs",
+   "name": "South Jersey Philadelphia suburbs",
+   "kind": "suburbs",
+   "fips": [
+    "34005",
+    "34007",
+    "34015"
+   ],
+   "why": "Camden, Burlington and Gloucester, in the Philadelphia metro. Camden and Burlington are solidly Democratic and moved little from 2016 to 2024; Gloucester is a toss-up county."
+  },
+  {
+   "key": "south-jersey-shore",
+   "name": "Atlantic City and far South Jersey",
+   "kind": "region",
+   "fips": [
+    "34001",
+    "34009",
+    "34011",
+    "34033"
+   ],
+   "why": "Atlantic, Cape May, Cumberland and Salem: casino and resort towns, farms and small cities. Lower-income and less college-educated than the rest of the state; Atlantic and Cumberland went from Democratic in 2016 to narrowly Republican in 2024."
+  }
+ ],
+ "NM": [
+  {
+   "key": "albuquerque",
+   "name": "Albuquerque",
+   "kind": "urban-core",
+   "fips": [
+    "35001"
+   ],
+   "why": "Bernalillo County casts a third of the state's vote and has grown more Democratic, from D+16 in 2012 to D+21 in 2024, as the rest of the state moved the other way."
+  },
+  {
+   "key": "albuquerque-suburbs",
+   "name": "Albuquerque suburbs",
+   "kind": "suburbs",
+   "fips": [
+    "35043",
+    "35057",
+    "35061"
+   ],
+   "why": "Sandoval (Rio Rancho), Valencia (Los Lunas, Belen) and Torrance are the metro's outer ring and the closest thing New Mexico has to swing territory. Sandoval has stayed narrowly Democratic; Valencia went from D+3 in 2012 to R+16 in 2024."
+  },
+  {
+   "key": "santa-fe-los-alamos",
+   "name": "Santa Fe and Los Alamos",
+   "kind": "metro",
+   "fips": [
+    "35028",
+    "35049"
+   ],
+   "why": "The state capital and the national laboratory town: the best-educated and most Democratic part of the state. Santa Fe has been about D+50 since 2012, and Los Alamos, 70% college graduates, moved from D+4 to D+30."
+  },
+  {
+   "key": "northern-new-mexico",
+   "name": "Northern New Mexico",
+   "kind": "special",
+   "fips": [
+    "35007",
+    "35019",
+    "35033",
+    "35039",
+    "35047",
+    "35055"
+   ],
+   "why": "The rural Hispano counties north and east of Santa Fe (Taos, Española, Las Vegas, Mora), settled since Spanish colonial times and long the most loyal Democratic counties in the state. Still Democratic, but margins have fallen sharply: Rio Arriba from D+53 in 2012 to D+19 in 2024, Mora from D+52 to D+17, Guadalupe from D+44 to D+1."
+  },
+  {
+   "key": "navajo-country",
+   "name": "Gallup and Indian Country",
+   "kind": "special",
+   "fips": [
+    "35006",
+    "35031"
+   ],
+   "why": "McKinley and Cibola counties cover the Navajo Nation's New Mexico side and the Zuni, Acoma and Laguna pueblos; McKinley is only 8% white. Democratic, but McKinley slipped from D+47 in 2012 to D+25 in 2024 and Cibola from D+24 to D+2."
+  },
+  {
+   "key": "san-juan",
+   "name": "San Juan County",
+   "kind": "region",
+   "fips": [
+    "35045"
+   ],
+   "why": "Farmington and the San Juan Basin oil and gas fields in the Four Corners. Although the county is only 36% white, with a large Navajo population, it has voted R+28 to R+33 in every presidential election since 2012."
+  },
+  {
+   "key": "southern-border",
+   "name": "Las Cruces and the southwest",
+   "kind": "region",
+   "fips": [
+    "35003",
+    "35013",
+    "35017",
+    "35023",
+    "35029",
+    "35051",
+    "35053"
+   ],
+   "why": "Doña Ana County (Las Cruces, New Mexico State University) is the state's second-largest county and Democratic, but fell from D+18 in 2020 to D+10 in 2024. The border and mining counties around it (Luna, Hidalgo, Grant, Socorro) have moved right since 2012; Hidalgo went from D+5 to R+23."
+  },
+  {
+   "key": "little-texas",
+   "name": "Little Texas and the eastern plains",
+   "kind": "rural",
+   "fips": [
+    "35005",
+    "35009",
+    "35011",
+    "35015",
+    "35021",
+    "35025",
+    "35027",
+    "35035",
+    "35037",
+    "35041",
+    "35059"
+   ],
+   "why": "The Permian Basin oil counties (Eddy, Lea), Roswell, Clovis, Alamogordo and the ranching plains along the Texas line: culturally tied to West Texas and the Republican base of the state. Lea and Eddy have gone from R+50 and R+33 in 2012 to R+62 and R+56 in 2024."
+  }
+ ],
+ "NV": [
+  {
+   "key": "clark",
+   "name": "Clark County",
+   "kind": "metro",
+   "fips": [
+    "32003"
+   ],
+   "why": "Las Vegas and its suburbs cast about 69% of the vote and are the Democrats' base, but the margin has shrunk every cycle: D+15 in 2012, D+11 in 2016, D+9 in 2020, D+3 in 2024. It is the only majority non-white county in the state."
+  },
+  {
+   "key": "washoe",
+   "name": "Washoe County",
+   "kind": "metro",
+   "fips": [
+    "32031"
+   ],
+   "why": "Reno and Sparks, about 18% of the vote and the state's swing county: once Republican, it has voted Democratic for president by one to five points in each election from 2012 to 2024."
+  },
+  {
+   "key": "carson-douglas-lyon",
+   "name": "Carson City, Douglas and Lyon",
+   "kind": "exurbs",
+   "fips": [
+    "32005",
+    "32019",
+    "32029",
+    "32510"
+   ],
+   "why": "The state capital and the fast-growing counties south and east of Reno (Minden/Gardnerville, Lake Tahoe's east shore, Fernley, Dayton, Virginia City). Republican, from R+11 in Carson City to R+44 in Lyon, and together larger than the rest of rural Nevada."
+  },
+  {
+   "key": "rural-nevada",
+   "name": "Rural Nevada",
+   "kind": "rural",
+   "fips": [
+    "32001",
+    "32007",
+    "32009",
+    "32011",
+    "32013",
+    "32015",
+    "32017",
+    "32021",
+    "32023",
+    "32027",
+    "32033"
+   ],
+   "why": "The mining and ranching counties locals call 'the rurals' or 'cow counties': the gold-mining I-80 corridor (Elko, Humboldt, Lander, Eureka, Pershing), Pahrump in Nye County, and the empty centre. R+36 to R+78 in 2024 and far more Republican than in 2012, when Nye was R+24 and Mineral R+11."
+  }
+ ],
+ "NY": [
+  {
+   "key": "manhattan",
+   "name": "Manhattan",
+   "kind": "urban-core",
+   "fips": [
+    "36061"
+   ],
+   "why": "The most Democratic and best-educated county in the state (64% college, D+64.8 in 2024). It moved far less than the rest of the city between 2016 and 2024."
+  },
+  {
+   "key": "outer-boroughs",
+   "name": "New York City outside Manhattan",
+   "kind": "urban-core",
+   "fips": [
+    "36005",
+    "36047",
+    "36081",
+    "36085"
+   ],
+   "why": "Brooklyn, Queens, the Bronx and Staten Island. The first three are the Democrats' largest vote bank in the state, though all three moved toward Republicans in 2024; Staten Island is the city's one Republican borough."
+  },
+  {
+   "key": "long-island",
+   "name": "Long Island",
+   "kind": "suburbs",
+   "fips": [
+    "36059",
+    "36103"
+   ],
+   "why": "Nassau and Suffolk are the state's largest suburban bloc and its main swing ground. Nassau went from D+5.9 in 2016 to R+4.2 in 2024 and Suffolk from R+6.8 to R+10.0."
+  },
+  {
+   "key": "lower-hudson",
+   "name": "Lower Hudson suburbs",
+   "kind": "suburbs",
+   "fips": [
+    "36079",
+    "36087",
+    "36119"
+   ],
+   "why": "The northern commuter suburbs. Westchester is solidly Democratic (D+26.3 in 2024), while Rockland flipped from D+6.2 in 2016 to R+11.8 in 2024 and Putnam is reliably Republican."
+  },
+  {
+   "key": "mid-hudson",
+   "name": "Mid-Hudson Valley",
+   "kind": "region",
+   "fips": [
+    "36027",
+    "36071",
+    "36105",
+    "36111"
+   ],
+   "why": "Orange, Dutchess, Ulster and Sullivan: small cities, exurbs and Catskill country beyond the commuter ring. Closely divided overall, with Ulster and Dutchess moving Democratic since 2016 while Orange and Sullivan moved Republican."
+  },
+  {
+   "key": "capital-region",
+   "name": "Capital Region",
+   "kind": "metro",
+   "fips": [
+    "36001",
+    "36021",
+    "36039",
+    "36083",
+    "36091",
+    "36093",
+    "36113",
+    "36115"
+   ],
+   "why": "Albany, Schenectady, Troy and Saratoga plus the upper Hudson counties around them. Albany County is strongly Democratic and Saratoga and Rensselaer both moved from narrowly Republican in 2016 to narrowly Democratic in 2024."
+  },
+  {
+   "key": "central-north",
+   "name": "Central New York and North Country",
+   "kind": "region",
+   "fips": [
+    "36011",
+    "36019",
+    "36023",
+    "36031",
+    "36033",
+    "36035",
+    "36041",
+    "36043",
+    "36045",
+    "36049",
+    "36053",
+    "36057",
+    "36065",
+    "36067",
+    "36075",
+    "36077",
+    "36089",
+    "36095"
+   ],
+   "why": "Syracuse, Utica and the Mohawk Valley, plus the sparsely populated Adirondack and St. Lawrence counties to the north. Onondaga (Syracuse) leans Democratic; most of the rest is Republican, including North Country counties that voted for Obama in 2012."
+  },
+  {
+   "key": "rochester-finger-lakes",
+   "name": "Rochester and the Finger Lakes",
+   "kind": "metro",
+   "fips": [
+    "36037",
+    "36051",
+    "36055",
+    "36069",
+    "36073",
+    "36099",
+    "36117",
+    "36121",
+    "36123"
+   ],
+   "why": "Monroe County (Rochester) is Democratic and has edged further that way since 2016 (D+15.0 to D+19.1); the farm counties around it, such as Wyoming, Orleans and Genesee, are among the most Republican in the state."
+  },
+  {
+   "key": "western-ny",
+   "name": "Buffalo and Western New York",
+   "kind": "metro",
+   "fips": [
+    "36003",
+    "36009",
+    "36013",
+    "36029",
+    "36063"
+   ],
+   "why": "Erie County (Buffalo) is the upstate Democratic anchor at D+9.7 in 2024; Niagara and the rural counties down to the Pennsylvania line are Republican."
+  },
+  {
+   "key": "southern-tier",
+   "name": "Southern Tier",
+   "kind": "region",
+   "fips": [
+    "36007",
+    "36015",
+    "36017",
+    "36025",
+    "36097",
+    "36101",
+    "36107",
+    "36109"
+   ],
+   "why": "The counties along the Pennsylvania border from Corning and Elmira to Binghamton. Republican outside two exceptions: Tompkins (Ithaca and Cornell, D+50.6 in 2024) and closely divided Broome."
+  }
+ ],
+ "OH": [
+  {
+   "key": "cleveland",
+   "name": "Cleveland",
+   "kind": "urban-core",
+   "fips": [
+    "39035"
+   ],
+   "why": "Cuyahoga County is the Democrats' largest margin in the state, with the largest Black share of any big county (28.5%). Its presidential margin has slipped from D+39.8 in 2012 to D+31.5 in 2024."
+  },
+  {
+   "key": "cleveland-suburbs",
+   "name": "Cleveland suburbs and exurbs",
+   "kind": "suburbs",
+   "fips": [
+    "39055",
+    "39085",
+    "39093",
+    "39103"
+   ],
+   "why": "The ring around Cuyahoga: Lorain, Lake, Medina and Geauga. Industrial Lorain went from D+15.4 in 2012 to R+5.7 in 2024 and Lake from R+0.9 to R+14.3, while wealthier Medina and Geauga were already Republican."
+  },
+  {
+   "key": "akron-canton-youngstown",
+   "name": "Akron, Canton and Youngstown",
+   "kind": "region",
+   "fips": [
+    "39007",
+    "39029",
+    "39099",
+    "39133",
+    "39151",
+    "39153",
+    "39155"
+   ],
+   "why": "The industrial northeast outside Cleveland: Summit, Stark and Portage with the Mahoning Valley and Ashtabula. Once the Democrats' union base, it is where the party lost the most ground after 2012; Trumbull and Mahoning both flipped to Republicans, and only Summit still leans Democratic."
+  },
+  {
+   "key": "columbus",
+   "name": "Columbus",
+   "kind": "urban-core",
+   "fips": [
+    "39049"
+   ],
+   "why": "Franklin County is now the state's largest county by votes and the one big county still moving toward Democrats over the long run (D+22.8 in 2012, D+28.4 in 2024), driven by the state capital, Ohio State and a growing, diverse population."
+  },
+  {
+   "key": "columbus-suburbs",
+   "name": "Columbus suburbs and exurbs",
+   "kind": "suburbs",
+   "fips": [
+    "39041",
+    "39045",
+    "39089",
+    "39097",
+    "39117",
+    "39129",
+    "39159"
+   ],
+   "why": "The fast-growing ring around Franklin County. Delaware, the best-educated county in Ohio (59.4% college), has gone from R+23.2 in 2012 to R+6.6 in 2024, while the outer counties such as Licking, Pickaway and Morrow have moved the other way."
+  },
+  {
+   "key": "cincinnati",
+   "name": "Cincinnati",
+   "kind": "urban-core",
+   "fips": [
+    "39061"
+   ],
+   "why": "Hamilton County was a Republican-leaning swing county and is now safely Democratic: D+6.3 in 2012, D+14.9 in 2024."
+  },
+  {
+   "key": "dayton-cincinnati-suburbs",
+   "name": "Dayton and the Cincinnati suburbs",
+   "kind": "region",
+   "fips": [
+    "39017",
+    "39023",
+    "39025",
+    "39057",
+    "39109",
+    "39113",
+    "39135",
+    "39165"
+   ],
+   "why": "Southwest Ohio outside Hamilton County: Butler, Warren and Clermont, the state's largest Republican suburban bloc, and the Dayton area up the Miami Valley, where Montgomery County is close to even and its neighbours are strongly Republican."
+  },
+  {
+   "key": "toledo-lakeshore",
+   "name": "Toledo and the Lake Erie shore",
+   "kind": "region",
+   "fips": [
+    "39043",
+    "39051",
+    "39095",
+    "39123",
+    "39143",
+    "39173"
+   ],
+   "why": "Toledo and the western lakeshore counties voted for Obama in 2012 and have swung hard since: Lucas from D+31.7 to D+12.6, Wood from D+4.8 to R+10.2, Erie from D+12.3 to R+14.1, Sandusky from D+2.7 to R+30.9."
+  },
+  {
+   "key": "western-north-central",
+   "name": "Western and north central farm country",
+   "kind": "rural",
+   "fips": [
+    "39003",
+    "39005",
+    "39011",
+    "39021",
+    "39033",
+    "39037",
+    "39039",
+    "39063",
+    "39065",
+    "39069",
+    "39075",
+    "39077",
+    "39083",
+    "39091",
+    "39101",
+    "39107",
+    "39125",
+    "39137",
+    "39139",
+    "39147",
+    "39149",
+    "39161",
+    "39169",
+    "39171",
+    "39175"
+   ],
+   "why": "Farm counties and small factory cities (Lima, Findlay, Mansfield, Wooster) that were Republican long before 2016 and are now the party's deepest base: Mercer, Putnam, Darke, Shelby, Auglaize and Holmes all sit above R+60."
+  },
+  {
+   "key": "appalachian-ohio",
+   "name": "Appalachian southeast Ohio",
+   "kind": "rural",
+   "fips": [
+    "39001",
+    "39009",
+    "39013",
+    "39015",
+    "39019",
+    "39027",
+    "39031",
+    "39047",
+    "39053",
+    "39059",
+    "39067",
+    "39071",
+    "39073",
+    "39079",
+    "39081",
+    "39087",
+    "39105",
+    "39111",
+    "39115",
+    "39119",
+    "39121",
+    "39127",
+    "39131",
+    "39141",
+    "39145",
+    "39157",
+    "39163",
+    "39167"
+   ],
+   "why": "The hill and Ohio River counties, once coal, steel and union country that split evenly: Pike was tied in 2012 and R+53.7 in 2024, Belmont went from R+8.2 to R+47.3, Monroe from R+7.6 to R+59.8. Athens (Ohio University) is the only Democratic county."
+  }
+ ],
+ "OK": [
+  {
+   "key": "oklahoma-city",
+   "name": "Oklahoma City (Oklahoma County)",
+   "kind": "urban-core",
+   "fips": [
+    "40109"
+   ],
+   "why": "The largest county and the only competitive one: R+17 in 2012, R+1.7 in 2024. About 20% Hispanic and 14% Black, with 36% college graduates."
+  },
+  {
+   "key": "okc-suburbs",
+   "name": "Oklahoma City suburbs",
+   "kind": "suburbs",
+   "fips": [
+    "40017",
+    "40027",
+    "40051",
+    "40081",
+    "40083",
+    "40087",
+    "40125"
+   ],
+   "why": "Cleveland (Norman, the University of Oklahoma) and fast-growing Canadian hold most of the vote and have both narrowed by 11 to 14 points since 2012, to R+15 and R+40. The outer counties (Grady, McClain, Lincoln) remain R+60 or more."
+  },
+  {
+   "key": "tulsa",
+   "name": "Tulsa (Tulsa County)",
+   "kind": "urban-core",
+   "fips": [
+    "40143"
+   ],
+   "why": "The second city: more Republican than Oklahoma County but moving the same way, from R+27 in 2012 to R+15 in 2024."
+  },
+  {
+   "key": "tulsa-suburbs",
+   "name": "Tulsa suburbs",
+   "kind": "suburbs",
+   "fips": [
+    "40037",
+    "40111",
+    "40113",
+    "40117",
+    "40131",
+    "40145"
+   ],
+   "why": "The rest of the Tulsa metro. Rogers, Wagoner and Creek are mostly white commuter counties voting Republican by 50 to 56 points; unlike the Oklahoma City suburbs they have not narrowed since 2012."
+  },
+  {
+   "key": "green-country",
+   "name": "Green Country",
+   "kind": "region",
+   "fips": [
+    "40001",
+    "40021",
+    "40035",
+    "40041",
+    "40091",
+    "40097",
+    "40101",
+    "40105",
+    "40115",
+    "40135",
+    "40147"
+   ],
+   "why": "Northeast Oklahoma outside the Tulsa metro: the Cherokee and Muscogee nations' heartland, with the largest Native American populations in the state, plus Bartlesville. Formerly Democratic at the local level, it swung sharply: Muskogee went from R+15 in 2012 to R+38 in 2024, Mayes from R+33 to R+58, while Cherokee (Tahlequah) remains the least Republican at R+33."
+  },
+  {
+   "key": "little-dixie",
+   "name": "Little Dixie",
+   "kind": "region",
+   "fips": [
+    "40005",
+    "40013",
+    "40019",
+    "40023",
+    "40029",
+    "40049",
+    "40061",
+    "40063",
+    "40069",
+    "40077",
+    "40079",
+    "40085",
+    "40089",
+    "40095",
+    "40099",
+    "40107",
+    "40121",
+    "40123",
+    "40127",
+    "40133"
+   ],
+   "why": "Southeast Oklahoma, settled from the South and for a century a Democratic stronghold. It is now among the most Republican parts of the state and has moved the most: Atoka went from R+48 in 2012 to R+72 in 2024, Le Flore from R+41 to R+65, Pittsburg from R+38 to R+59."
+  },
+  {
+   "key": "southwest",
+   "name": "Southwest Oklahoma",
+   "kind": "region",
+   "fips": [
+    "40015",
+    "40031",
+    "40033",
+    "40055",
+    "40057",
+    "40065",
+    "40067",
+    "40075",
+    "40137",
+    "40141"
+   ],
+   "why": "Lawton and Fort Sill, Altus Air Force Base, Duncan and the cotton and cattle counties along the Red River. Comanche, with large Black and Hispanic populations, is the least Republican county outside the two big metros (R+23); most of the rural counties have shifted right by 10 to 25 points since 2012."
+  },
+  {
+   "key": "northwest-panhandle",
+   "name": "Northwest Oklahoma and the Panhandle",
+   "kind": "rural",
+   "fips": [
+    "40003",
+    "40007",
+    "40009",
+    "40011",
+    "40025",
+    "40039",
+    "40043",
+    "40045",
+    "40047",
+    "40053",
+    "40059",
+    "40071",
+    "40073",
+    "40093",
+    "40103",
+    "40119",
+    "40129",
+    "40139",
+    "40149",
+    "40151",
+    "40153"
+   ],
+   "why": "The wheat, cattle and oil-and-gas plains from Enid and Ponca City west to the Panhandle. Republican long before the rest of rural Oklahoma, so it has barely moved since 2012: Enid and Ponca City's counties vote Republican by about 50 points and most rural counties by 65 to 85. Payne (Stillwater, Oklahoma State University) is the exception at R+25."
+  }
+ ],
+ "OR": [
+  {
+   "key": "portland",
+   "name": "Portland (Multnomah County)",
+   "kind": "urban-core",
+   "fips": [
+    "41051"
+   ],
+   "why": "The state's largest county and its Democratic anchor, D+54.7 in 2012 and D+61.6 in 2024."
+  },
+  {
+   "key": "portland-suburbs",
+   "name": "Washington and Clackamas counties",
+   "kind": "suburbs",
+   "fips": [
+    "41005",
+    "41067"
+   ],
+   "why": "Portland's two big suburban counties, where statewide races are usually decided. College-educated Washington County has moved from D+17.4 in 2012 to D+33.7 in 2024; Clackamas stays the closer of the two at D+9.8."
+  },
+  {
+   "key": "eugene-corvallis",
+   "name": "Eugene and Corvallis",
+   "kind": "small-metros",
+   "fips": [
+    "41003",
+    "41039"
+   ],
+   "why": "The University of Oregon and Oregon State counties at the south end of the Willamette Valley, reliably Democratic (Lane D+22.9, Benton D+39.3 in 2024)."
+  },
+  {
+   "key": "mid-willamette-valley",
+   "name": "Mid-Willamette Valley",
+   "kind": "region",
+   "fips": [
+    "41043",
+    "41047",
+    "41053",
+    "41071"
+   ],
+   "why": "Salem and the farm and mill counties around it. Marion (29% Hispanic), Polk and Yamhill lean Republican by single digits; Linn is the valley's conservative county at R+24.3 in 2024."
+  },
+  {
+   "key": "coast-lower-columbia",
+   "name": "Coast and lower Columbia",
+   "kind": "rural",
+   "fips": [
+    "41007",
+    "41009",
+    "41011",
+    "41015",
+    "41041",
+    "41057"
+   ],
+   "why": "Timber, fishing and tourism counties along the Pacific and the lower Columbia River. Once Democratic, they have moved right since 2012: Columbia went from D+5.2 to R+13.8 and Coos from R+6.4 to R+19.9, while Lincoln and Clatsop still vote Democratic."
+  },
+  {
+   "key": "southern-oregon",
+   "name": "Southern Oregon",
+   "kind": "region",
+   "fips": [
+    "41019",
+    "41029",
+    "41033",
+    "41035"
+   ],
+   "why": "Medford, Grants Pass, Roseburg and Klamath Falls. Jackson County is competitive (R+6.4 in 2024) thanks to Ashland and Medford; Josephine, Douglas and Klamath are deeply Republican."
+  },
+  {
+   "key": "bend",
+   "name": "Bend (Deschutes County)",
+   "kind": "metro",
+   "fips": [
+    "41017"
+   ],
+   "why": "A fast-growing, college-educated resort metro that flipped from R+6.7 in 2012 to D+10.4 in 2024, the one place east of the Cascades moving toward Democrats."
+  },
+  {
+   "key": "eastern-oregon",
+   "name": "Eastern Oregon and the Gorge",
+   "kind": "rural",
+   "fips": [
+    "41001",
+    "41013",
+    "41021",
+    "41023",
+    "41025",
+    "41027",
+    "41031",
+    "41037",
+    "41045",
+    "41049",
+    "41055",
+    "41059",
+    "41061",
+    "41063",
+    "41065",
+    "41069"
+   ],
+   "why": "Ranch, wheat and irrigated-farm counties east of the Cascades, the most Republican part of the state (several counties R+50 or more) and the home of the Greater Idaho movement. Hood River (D+35.5 in 2024) and swingy Wasco in the Columbia Gorge are the exceptions."
+  }
+ ],
+ "PA": [
+  {
+   "key": "philadelphia",
+   "name": "Philadelphia",
+   "kind": "urban-core",
+   "fips": [
+    "42101"
+   ],
+   "why": "The state's Democratic base: D+58.8 in 2024, down from D+67.2 in 2016 as its margin has slipped."
+  },
+  {
+   "key": "collar-counties",
+   "name": "Philadelphia collar counties",
+   "kind": "suburbs",
+   "fips": [
+    "42017",
+    "42029",
+    "42045",
+    "42091"
+   ],
+   "why": "Montgomery, Delaware, Chester and Bucks, more than a fifth of the state vote. Well educated and the main source of Democratic gains since 2016, with Chester moving from D+9.5 to D+14.5; Bucks remains a true toss-up."
+  },
+  {
+   "key": "lehigh-valley-berks",
+   "name": "Lehigh Valley and Berks",
+   "kind": "small-metros",
+   "fips": [
+    "42011",
+    "42077",
+    "42095"
+   ],
+   "why": "Allentown, Bethlehem, Easton and Reading: post-industrial cities with large Hispanic populations (Lehigh 28%, Berks 25%). Lehigh and Northampton are bellwethers decided by a few points; Berks leans Republican."
+  },
+  {
+   "key": "northeast",
+   "name": "Northeast Pennsylvania",
+   "kind": "region",
+   "fips": [
+    "42025",
+    "42069",
+    "42079",
+    "42089",
+    "42103",
+    "42107",
+    "42115",
+    "42127",
+    "42131"
+   ],
+   "why": "Scranton, Wilkes-Barre, the anthracite coal counties and the Poconos. Historically Democratic working-class territory that moved sharply to Trump in 2016; Lackawanna and Monroe stay close while Luzerne and Schuylkill are now firmly Republican."
+  },
+  {
+   "key": "south-central",
+   "name": "South-central Pennsylvania",
+   "kind": "region",
+   "fips": [
+    "42001",
+    "42041",
+    "42043",
+    "42055",
+    "42071",
+    "42075",
+    "42099",
+    "42133"
+   ],
+   "why": "Harrisburg, Lancaster, York and the counties to the Maryland line. Traditionally Republican but growing and shifting Democratic: Cumberland went from R+18.1 in 2016 to R+9.4 in 2024, Lancaster from R+19.4 to R+15.9, and Dauphin is Democratic."
+  },
+  {
+   "key": "allegheny",
+   "name": "Pittsburgh (Allegheny County)",
+   "kind": "urban-core",
+   "fips": [
+    "42003"
+   ],
+   "why": "Pittsburgh and its inner suburbs, a tenth of the state vote. Democratic and moving more so (D+16.6 in 2016, D+20.3 in 2024), unlike the counties around it."
+  },
+  {
+   "key": "southwest",
+   "name": "Southwest Pennsylvania",
+   "kind": "exurbs",
+   "fips": [
+    "42005",
+    "42007",
+    "42019",
+    "42021",
+    "42051",
+    "42059",
+    "42063",
+    "42073",
+    "42111",
+    "42125",
+    "42129"
+   ],
+   "why": "The steel and coal counties ringing Pittsburgh, from Beaver and Butler through Westmoreland, Washington and Fayette to Johnstown. Once union Democratic, now Republican by 20 points or more in every county."
+  },
+  {
+   "key": "northwest",
+   "name": "Erie and the northwest",
+   "kind": "region",
+   "fips": [
+    "42031",
+    "42039",
+    "42049",
+    "42053",
+    "42085",
+    "42121",
+    "42123"
+   ],
+   "why": "Erie County is a statewide bellwether (R+1.6 in 2016, R+1.0 in 2024); the smaller manufacturing and rural counties south and east of it are strongly Republican."
+  },
+  {
+   "key": "central-t",
+   "name": "Central Pennsylvania (the T)",
+   "kind": "rural",
+   "fips": [
+    "42009",
+    "42013",
+    "42015",
+    "42023",
+    "42027",
+    "42033",
+    "42035",
+    "42037",
+    "42047",
+    "42057",
+    "42061",
+    "42065",
+    "42067",
+    "42081",
+    "42083",
+    "42087",
+    "42093",
+    "42097",
+    "42105",
+    "42109",
+    "42113",
+    "42117",
+    "42119"
+   ],
+   "why": "The rural Appalachian middle and northern tier, the most Republican part of the state, with many counties above R+40. The exception is Centre County (Penn State), which is narrowly Democratic."
+  }
+ ],
+ "RI": [
+  {
+   "key": "providence-county",
+   "name": "Providence County",
+   "kind": "metro",
+   "fips": [
+    "44007"
+   ],
+   "why": "More than half the state's vote: Providence, Pawtucket, Central Falls, Cranston and Woonsocket plus the Republican-leaning rural towns of the northwest. It is a quarter Hispanic and has the state's lowest college share, and its Democratic margin has fallen from D+35 in 2012 to D+14 in 2024."
+  },
+  {
+   "key": "kent-county",
+   "name": "Warwick and Kent County",
+   "kind": "suburbs",
+   "fips": [
+    "44003"
+   ],
+   "why": "The West Bay suburbs south of Providence: Warwick, West Warwick, Coventry and East Greenwich. It is the state's swing county, D+18 in 2012, narrowly for Trump in 2016, and D+2 in 2024; West Warwick flipped to Trump in 2024."
+  },
+  {
+   "key": "south-county",
+   "name": "South County",
+   "kind": "region",
+   "fips": [
+    "44009"
+   ],
+   "why": "Washington County, known locally as South County: the University of Rhode Island, beach towns, and an electorate that is 52% college-educated. Unlike Providence and Kent it votes about as Democratic now (D+15) as it did in 2012 (D+17)."
+  },
+  {
+   "key": "east-bay-newport",
+   "name": "East Bay and Newport",
+   "kind": "region",
+   "fips": [
+    "44001",
+    "44005"
+   ],
+   "why": "Bristol and Newport counties on the east side of Narragansett Bay: Barrington, Bristol, Aquidneck Island and the Navy presence at Newport, both over half college-educated. They are now the state's most Democratic counties (about D+26) and have moved left since 2012 while Providence County moved right."
+  }
+ ],
+ "SC": [
+  {
+   "key": "upstate",
+   "name": "Upstate",
+   "kind": "region",
+   "fips": [
+    "45001",
+    "45007",
+    "45021",
+    "45045",
+    "45047",
+    "45059",
+    "45073",
+    "45077",
+    "45083",
+    "45087"
+   ],
+   "why": "The Greenville-Spartanburg industrial corridor and the foothill counties around it: the largest and most Republican block of votes in the state, with evangelical roots. Greenville itself has edged toward Democrats since 2012 (R+27.8 to R+22.2) while Anderson, Laurens, Cherokee and Union moved sharply the other way."
+  },
+  {
+   "key": "charlotte-suburbs",
+   "name": "Charlotte suburbs",
+   "kind": "suburbs",
+   "fips": [
+    "45023",
+    "45057",
+    "45091"
+   ],
+   "why": "Fast-growing counties in the Charlotte metro area just across the North Carolina line. York has held roughly steady (R+20.4 in 2012, R+19.1 in 2024) as newcomers arrive, while Lancaster and formerly Democratic Chester moved right."
+  },
+  {
+   "key": "columbia",
+   "name": "Columbia",
+   "kind": "urban-core",
+   "fips": [
+    "45039",
+    "45079"
+   ],
+   "why": "The capital, the University of South Carolina, Fort Jackson and a large Black electorate make Richland the Democrats' biggest source of votes in the state (D+34.6 in 2024). Majority-Black Fairfield to the north is in the Columbia metro and votes the same way, though by a shrinking margin."
+  },
+  {
+   "key": "western-midlands",
+   "name": "Lexington, Aiken and western Midlands",
+   "kind": "suburbs",
+   "fips": [
+    "45003",
+    "45037",
+    "45055",
+    "45063",
+    "45065",
+    "45071",
+    "45081"
+   ],
+   "why": "Lexington County is the Republican counterweight to Richland across the Congaree and has become somewhat less lopsided (R+37.8 in 2012, R+33.5 in 2024). Aiken, on the South Carolina side of the Augusta metro and shaped by the Savannah River Site, has been a stable Republican county (R+26.6, then R+25.9); the smaller counties between them moved right."
+  },
+  {
+   "key": "charleston",
+   "name": "Charleston area",
+   "kind": "metro",
+   "fips": [
+    "45015",
+    "45019",
+    "45035"
+   ],
+   "why": "The state's fastest-diversifying metro: Charleston County votes Democratic (D+5.7 in 2024) and the college-educated coastal suburbs are competitive, while Berkeley and Dorchester remain Republican by mid-teens margins. Charleston County has moved toward Democrats since 2012 (from D+2.4) while the two suburban counties barely moved."
+  },
+  {
+   "key": "southern-lowcountry",
+   "name": "Hilton Head and southern Lowcountry",
+   "kind": "region",
+   "fips": [
+    "45013",
+    "45029",
+    "45053"
+   ],
+   "why": "Beaufort County's retirees, resort communities and the Marine Corps installations vote Republican by a steady mid-teens margin; fast-growing Jasper (Bluffton and Hardeeville spillover) flipped from D+15.8 in 2012 to R+9.6 in 2024 as newcomers outnumbered its older Black electorate. Colleton made the same switch."
+  },
+  {
+   "key": "grand-strand",
+   "name": "Grand Strand",
+   "kind": "region",
+   "fips": [
+    "45043",
+    "45051"
+   ],
+   "why": "Myrtle Beach and the coast south to Georgetown, driven by tourism and a large inflow of retirees. Horry now casts over 8% of the state vote and has become more Republican as it has grown (R+29.6 in 2012, R+38.5 in 2024)."
+  },
+  {
+   "key": "pee-dee",
+   "name": "Pee Dee",
+   "kind": "region",
+   "fips": [
+    "45025",
+    "45031",
+    "45033",
+    "45041",
+    "45067",
+    "45069"
+   ],
+   "why": "The tobacco and textile country of the northeast, centered on Florence, with a Black population of 30% to 55% in every county. It was close to even in 2012 and has moved steadily toward Republicans: Darlington, Dillon and Chesterfield all shifted by double digits."
+  },
+  {
+   "key": "black-belt",
+   "name": "I-95 corridor Black Belt",
+   "kind": "special",
+   "fips": [
+    "45005",
+    "45009",
+    "45011",
+    "45017",
+    "45027",
+    "45049",
+    "45061",
+    "45075",
+    "45085",
+    "45089"
+   ],
+   "why": "Rural, heavily Black counties along and near I-95 that anchor the Democratic vote outside the cities, with Orangeburg (60.7% Black) and Sumter the largest. Every county here was more Democratic in 2012 than in 2024, as population loss and lower turnout cut margins."
+  }
+ ],
+ "SD": [
+  {
+   "key": "sioux-falls",
+   "name": "Sioux Falls",
+   "kind": "urban-core",
+   "fips": [
+    "46099"
+   ],
+   "why": "Minnehaha County casts 22% of the state's vote and is the least Republican large county (R+12.7 in 2024). It is where Democrats' statewide vote is concentrated."
+  },
+  {
+   "key": "sioux-falls-suburbs",
+   "name": "Lincoln County and Sioux Falls suburbs",
+   "kind": "suburbs",
+   "fips": [
+    "46083",
+    "46087",
+    "46125"
+   ],
+   "why": "The fast-growing south side of the Sioux Falls metro. Lincoln County has the state's highest income and a 44% college share yet votes R+26.5, twice as Republican as Minnehaha; Turner and McCook are farm-and-commuter counties around R+50."
+  },
+  {
+   "key": "northeast",
+   "name": "Northeast and the I-29 corridor",
+   "kind": "region",
+   "fips": [
+    "46011",
+    "46013",
+    "46025",
+    "46029",
+    "46037",
+    "46039",
+    "46045",
+    "46049",
+    "46051",
+    "46057",
+    "46077",
+    "46079",
+    "46089",
+    "46091",
+    "46097",
+    "46101",
+    "46109",
+    "46115"
+   ],
+   "why": "Aberdeen, Watertown, Brookings (South Dakota State) and the glacial-lakes farm counties: the state's former Democratic farm belt. Day, Marshall and Roberts voted for Obama in 2012 and Brown and Brookings were within 7 points; all were R+17 to R+31 in 2024."
+  },
+  {
+   "key": "southeast",
+   "name": "Southeast",
+   "kind": "region",
+   "fips": [
+    "46009",
+    "46023",
+    "46027",
+    "46043",
+    "46067",
+    "46127",
+    "46135"
+   ],
+   "why": "The Missouri River corner: Yankton, Vermillion (University of South Dakota) and the Sioux City commuter county of Union. Clay is the only county outside the reservations that votes Democratic (D+6.5 in 2024); the rest runs R+25 to R+72."
+  },
+  {
+   "key": "central",
+   "name": "Pierre, Huron and Mitchell",
+   "kind": "region",
+   "fips": [
+    "46003",
+    "46005",
+    "46015",
+    "46021",
+    "46035",
+    "46059",
+    "46061",
+    "46065",
+    "46069",
+    "46073",
+    "46107",
+    "46111",
+    "46119",
+    "46129"
+   ],
+   "why": "The James River valley towns and the east bank of the Missouri around the capital. The western half of East River votes more like West River than like Sioux Falls: Davison and Beadle were about R+20 in 2012 and about R+40 in 2024."
+  },
+  {
+   "key": "black-hills",
+   "name": "Rapid City and the Black Hills",
+   "kind": "region",
+   "fips": [
+    "46019",
+    "46033",
+    "46047",
+    "46081",
+    "46093",
+    "46103"
+   ],
+   "why": "Rapid City, Ellsworth Air Force Base, and the tourism, retirement and mining towns of the Hills: nearly a quarter of the state's vote. Steadily Republican with little movement since 2012 (Pennington R+29.5 then, R+26.4 in 2024), unlike East River's sharp shift."
+  },
+  {
+   "key": "west-river-plains",
+   "name": "West River plains",
+   "kind": "rural",
+   "fips": [
+    "46007",
+    "46053",
+    "46055",
+    "46063",
+    "46071",
+    "46075",
+    "46085",
+    "46095",
+    "46105",
+    "46117",
+    "46123"
+   ],
+   "why": "Ranch country west of the Missouri outside the Hills and the reservation cores. Home to the state's most Republican counties (Harding R+86.1, Haakon R+79.9); Mellette, Bennett and Jackson have Native majorities but vote Republican on low turnout."
+  },
+  {
+   "key": "reservations",
+   "name": "Reservation counties",
+   "kind": "special",
+   "fips": [
+    "46017",
+    "46031",
+    "46041",
+    "46102",
+    "46121",
+    "46137"
+   ],
+   "why": "Pine Ridge, Rosebud, Cheyenne River, Standing Rock and Crow Creek. Oglala Lakota (D+70.6) and Todd (D+50.5) are the most Democratic counties in the state, but margins have fallen since 2012 everywhere, and Corson and Ziebach, Democratic in 2012, voted narrowly Republican in 2024."
+  }
+ ],
+ "TN": [
+  {
+   "key": "memphis",
+   "name": "Memphis",
+   "kind": "urban-core",
+   "fips": [
+    "47157"
+   ],
+   "why": "Shelby County, majority Black and the Democrats' largest vote source in the state; its lean has been nearly flat since 2012."
+  },
+  {
+   "key": "west-tennessee",
+   "name": "West Tennessee outside Memphis",
+   "kind": "rural",
+   "fips": [
+    "47005",
+    "47017",
+    "47023",
+    "47033",
+    "47039",
+    "47045",
+    "47047",
+    "47053",
+    "47069",
+    "47071",
+    "47075",
+    "47077",
+    "47079",
+    "47095",
+    "47097",
+    "47109",
+    "47113",
+    "47131",
+    "47167",
+    "47183"
+   ],
+   "why": "The cotton and soybean country between the Mississippi and Tennessee rivers, with Jackson as its one small city and Memphis's outer suburbs in Tipton and Fayette. It has the state's largest rural Black population (Haywood is the only Democratic-leaning rural county), and the rest has moved steadily Republican."
+  },
+  {
+   "key": "nashville",
+   "name": "Nashville",
+   "kind": "urban-core",
+   "fips": [
+    "47037"
+   ],
+   "why": "Davidson County: the state capital, nearly half college-educated, and moving Democratic faster than anywhere else in Tennessee (D+19 in 2012, about D+27 in 2024)."
+  },
+  {
+   "key": "nashville-ring",
+   "name": "Nashville ring counties",
+   "kind": "suburbs",
+   "fips": [
+    "47021",
+    "47043",
+    "47119",
+    "47125",
+    "47147",
+    "47149",
+    "47165",
+    "47187",
+    "47189"
+   ],
+   "why": "The fast-growing suburban counties around Nashville plus Clarksville. More than a fifth of the state vote and Republican throughout, but Williamson has moved about 14 points toward Democrats since 2012 and Rutherford is drifting the same way."
+  },
+  {
+   "key": "rural-middle-tennessee",
+   "name": "Rural Middle Tennessee",
+   "kind": "rural",
+   "fips": [
+    "47003",
+    "47015",
+    "47027",
+    "47031",
+    "47035",
+    "47041",
+    "47049",
+    "47051",
+    "47055",
+    "47061",
+    "47081",
+    "47083",
+    "47085",
+    "47087",
+    "47099",
+    "47101",
+    "47103",
+    "47111",
+    "47117",
+    "47127",
+    "47133",
+    "47135",
+    "47137",
+    "47141",
+    "47153",
+    "47159",
+    "47161",
+    "47169",
+    "47175",
+    "47177",
+    "47181",
+    "47185"
+   ],
+   "why": "The Highland Rim and Upper Cumberland counties beyond the Nashville commuter belt. This was the state's rural Democratic base into the 2000s; counties such as Houston, Jackson and Trousdale were close in 2012 and are now R+50 or more."
+  },
+  {
+   "key": "knoxville",
+   "name": "Knoxville",
+   "kind": "urban-core",
+   "fips": [
+    "47093"
+   ],
+   "why": "Knox County, home of the University of Tennessee. Still Republican, but it has moved from about R+29 in 2012 to about R+20 in 2024."
+  },
+  {
+   "key": "chattanooga",
+   "name": "Chattanooga",
+   "kind": "urban-core",
+   "fips": [
+    "47065"
+   ],
+   "why": "Hamilton County, the closest of the big Republican counties (single-digit lean) and drifting toward Democrats."
+  },
+  {
+   "key": "tri-cities",
+   "name": "Tri-Cities",
+   "kind": "small-metros",
+   "fips": [
+    "47019",
+    "47059",
+    "47067",
+    "47073",
+    "47091",
+    "47163",
+    "47171",
+    "47179"
+   ],
+   "why": "Kingsport, Johnson City, Bristol and the upper northeast corner: Republican since the Civil War and still among the party's deepest ground, with Washington County (East Tennessee State University) the least lopsided."
+  },
+  {
+   "key": "rural-east-tennessee",
+   "name": "Small-town and rural East Tennessee",
+   "kind": "rural",
+   "fips": [
+    "47001",
+    "47007",
+    "47009",
+    "47011",
+    "47013",
+    "47025",
+    "47029",
+    "47057",
+    "47063",
+    "47089",
+    "47105",
+    "47107",
+    "47115",
+    "47121",
+    "47123",
+    "47129",
+    "47139",
+    "47143",
+    "47145",
+    "47151",
+    "47155",
+    "47173"
+   ],
+   "why": "The Tennessee Valley and Smoky Mountain counties around Knoxville and Chattanooga, including Maryville, Oak Ridge, Sevierville, Morristown and Cleveland. Historically Republican and nearly all white; the bloc gives Republicans margins of 45 to 70 points."
+  }
+ ],
+ "TX": [
+  {
+   "key": "houston-harris",
+   "name": "Houston (Harris County)",
+   "kind": "urban-core",
+   "fips": [
+    "48201"
+   ],
+   "why": "The state's largest county, about a seventh of the Texas vote, and a diverse urban county that is about a quarter non-Hispanic white. It went from a tie in 2012 (D+0.1) to D+13 in 2020, then fell back to D+5.5 in 2024."
+  },
+  {
+   "key": "houston-suburbs",
+   "name": "Houston suburbs and exurbs",
+   "kind": "suburbs",
+   "fips": [
+    "48015",
+    "48039",
+    "48071",
+    "48089",
+    "48157",
+    "48167",
+    "48291",
+    "48321",
+    "48339",
+    "48407",
+    "48471",
+    "48473",
+    "48481"
+   ],
+   "why": "The ring around Harris County. Fort Bend, diverse and half college-educated, moved from R+6.8 in 2012 to narrowly Democratic; Montgomery (R+45.5 in 2024) is one of the largest Republican vote banks in the state; Brazoria and Galveston sit in between and the outer counties are rural and heavily Republican."
+  },
+  {
+   "key": "dallas",
+   "name": "Dallas County",
+   "kind": "urban-core",
+   "fips": [
+    "48113"
+   ],
+   "why": "The Democratic anchor of North Texas: D+15 in 2012, D+32 in 2020, D+22 in 2024. About a quarter non-Hispanic white and 22% Black."
+  },
+  {
+   "key": "tarrant",
+   "name": "Fort Worth (Tarrant County)",
+   "kind": "urban-core",
+   "fips": [
+    "48439"
+   ],
+   "why": "The largest closely divided county in Texas, long watched as the state's bellwether urban county. It moved from R+15.7 in 2012 to a narrow Democratic win in 2020 (D+0.2), then back to R+5.1 in 2024."
+  },
+  {
+   "key": "collin-denton",
+   "name": "Collin and Denton counties",
+   "kind": "suburbs",
+   "fips": [
+    "48085",
+    "48121"
+   ],
+   "why": "The two big suburban counties north of Dallas, affluent and about half college-educated. Both voted Republican by about 32 points for president in 2012 and by 11 and 13 in 2024, the largest long-run move toward Democrats among the state's big counties."
+  },
+  {
+   "key": "east-texas-dfw-exurbs",
+   "name": "East Texas and the DFW exurbs",
+   "kind": "region",
+   "fips": [
+    "48001",
+    "48005",
+    "48037",
+    "48063",
+    "48067",
+    "48073",
+    "48097",
+    "48119",
+    "48139",
+    "48143",
+    "48147",
+    "48159",
+    "48181",
+    "48183",
+    "48199",
+    "48203",
+    "48213",
+    "48221",
+    "48223",
+    "48225",
+    "48231",
+    "48241",
+    "48245",
+    "48251",
+    "48257",
+    "48277",
+    "48315",
+    "48343",
+    "48347",
+    "48349",
+    "48351",
+    "48361",
+    "48363",
+    "48365",
+    "48367",
+    "48373",
+    "48379",
+    "48387",
+    "48397",
+    "48401",
+    "48403",
+    "48405",
+    "48419",
+    "48423",
+    "48425",
+    "48449",
+    "48455",
+    "48457",
+    "48459",
+    "48467",
+    "48497",
+    "48499"
+   ],
+   "why": "The Piney Woods cities of Tyler and Longview, the small counties around them, and the outer ring of the Dallas-Fort Worth metro (Parker, Johnson, Wise, Hood, Hunt, Grayson). Heavily white and Republican by about 50 points on both sides of the line; fast-growing Ellis and Kaufman are the part that has narrowed since 2016."
+  },
+  {
+   "key": "austin-area",
+   "name": "Austin area",
+   "kind": "metro",
+   "fips": [
+    "48021",
+    "48055",
+    "48209",
+    "48453",
+    "48491"
+   ],
+   "why": "Travis is the most Democratic big county in Texas (D+39 in 2024, 57% college-educated). Its fast-growing suburbs followed it: Williamson went from R+21.5 in 2012 to R+2.5 in 2024 and Hays from R+10.4 to D+5.7."
+  },
+  {
+   "key": "san-antonio",
+   "name": "San Antonio (Bexar County)",
+   "kind": "urban-core",
+   "fips": [
+    "48029"
+   ],
+   "why": "A majority-Hispanic urban county that votes Democratic by smaller margins than Dallas or Travis: D+4.5 in 2012, D+18 in 2020, D+10 in 2024."
+  },
+  {
+   "key": "central-west-texas",
+   "name": "Central and West Texas",
+   "kind": "region",
+   "fips": [
+    "48003",
+    "48009",
+    "48011",
+    "48017",
+    "48019",
+    "48023",
+    "48027",
+    "48031",
+    "48033",
+    "48035",
+    "48041",
+    "48045",
+    "48049",
+    "48051",
+    "48053",
+    "48059",
+    "48065",
+    "48069",
+    "48075",
+    "48077",
+    "48079",
+    "48081",
+    "48083",
+    "48087",
+    "48091",
+    "48093",
+    "48095",
+    "48099",
+    "48101",
+    "48103",
+    "48105",
+    "48107",
+    "48111",
+    "48115",
+    "48117",
+    "48125",
+    "48129",
+    "48133",
+    "48135",
+    "48137",
+    "48145",
+    "48149",
+    "48151",
+    "48153",
+    "48155",
+    "48161",
+    "48165",
+    "48169",
+    "48171",
+    "48173",
+    "48177",
+    "48179",
+    "48185",
+    "48187",
+    "48189",
+    "48191",
+    "48193",
+    "48195",
+    "48197",
+    "48205",
+    "48207",
+    "48211",
+    "48217",
+    "48219",
+    "48227",
+    "48233",
+    "48235",
+    "48237",
+    "48253",
+    "48259",
+    "48263",
+    "48265",
+    "48267",
+    "48269",
+    "48275",
+    "48279",
+    "48281",
+    "48285",
+    "48287",
+    "48289",
+    "48293",
+    "48295",
+    "48299",
+    "48301",
+    "48303",
+    "48305",
+    "48307",
+    "48309",
+    "48313",
+    "48317",
+    "48319",
+    "48325",
+    "48327",
+    "48329",
+    "48331",
+    "48333",
+    "48335",
+    "48337",
+    "48341",
+    "48345",
+    "48353",
+    "48357",
+    "48359",
+    "48369",
+    "48371",
+    "48375",
+    "48381",
+    "48383",
+    "48385",
+    "48389",
+    "48393",
+    "48395",
+    "48399",
+    "48411",
+    "48413",
+    "48415",
+    "48417",
+    "48421",
+    "48429",
+    "48431",
+    "48433",
+    "48435",
+    "48437",
+    "48441",
+    "48443",
+    "48445",
+    "48447",
+    "48451",
+    "48461",
+    "48475",
+    "48477",
+    "48483",
+    "48485",
+    "48487",
+    "48493",
+    "48495",
+    "48501",
+    "48503"
+   ],
+   "why": "The Republican interior west of I-35 and outside the big metros: Waco, Killeen-Temple and Bryan-College Station, the Hill Country and San Antonio's outer suburbs, then Lubbock, Amarillo, Midland-Odessa and the ranch and oil counties beyond. The Panhandle and Permian Basin counties are the most Republican part of the state."
+  },
+  {
+   "key": "south-texas-border",
+   "name": "South Texas and the border",
+   "kind": "special",
+   "fips": [
+    "48007",
+    "48013",
+    "48025",
+    "48043",
+    "48047",
+    "48057",
+    "48061",
+    "48109",
+    "48123",
+    "48127",
+    "48131",
+    "48141",
+    "48163",
+    "48175",
+    "48215",
+    "48229",
+    "48239",
+    "48243",
+    "48247",
+    "48249",
+    "48255",
+    "48261",
+    "48271",
+    "48273",
+    "48283",
+    "48297",
+    "48311",
+    "48323",
+    "48355",
+    "48377",
+    "48391",
+    "48409",
+    "48427",
+    "48463",
+    "48465",
+    "48469",
+    "48479",
+    "48489",
+    "48505",
+    "48507"
+   ],
+   "why": "The heavily Hispanic counties along the Rio Grande from El Paso to Brownsville, with Laredo, the Rio Grande Valley and Corpus Christi. Long the Democrats' rural base, the Valley and Laredo swung sharply toward Republicans between 2016 and 2024; El Paso moved less and remains solidly Democratic."
+  }
+ ],
+ "UT": [
+  {
+   "key": "salt-lake",
+   "name": "Salt Lake County",
+   "kind": "urban-core",
+   "fips": [
+    "49035"
+   ],
+   "why": "A third of the state's vote and its only large Democratic county: R+20 with Romney on the ballot in 2012, D+9 to D+11 in every presidential election since. It is the least white and most urban part of Utah."
+  },
+  {
+   "key": "utah-county",
+   "name": "Utah County",
+   "kind": "metro",
+   "fips": [
+    "49049"
+   ],
+   "why": "Provo, Orem and Brigham Young University: the second-largest county, fast-growing, heavily Latter-day Saint and about R+40 in each of the last three presidential elections. It is where Republican statewide margins are built."
+  },
+  {
+   "key": "davis-weber",
+   "name": "Davis and Weber counties",
+   "kind": "suburbs",
+   "fips": [
+    "49011",
+    "49029",
+    "49057"
+   ],
+   "why": "The northern Wasatch Front, from Salt Lake's northern suburbs through Ogden and Hill Air Force Base. Republican by R+23 to R+25 in 2024, well short of Utah County's margin, and little changed since 2016."
+  },
+  {
+   "key": "cache-northern",
+   "name": "Cache Valley and northern Utah",
+   "kind": "region",
+   "fips": [
+    "49003",
+    "49005",
+    "49033"
+   ],
+   "why": "Logan and Utah State University plus the farm counties along the Idaho line. Cache is R+34, Box Elder and Rich R+61 to R+69."
+  },
+  {
+   "key": "southwest",
+   "name": "St. George and southwest Utah",
+   "kind": "region",
+   "fips": [
+    "49001",
+    "49017",
+    "49021",
+    "49025",
+    "49053"
+   ],
+   "why": "Washington County (St. George) is one of the fastest-growing places in the state, a retirement and Sun Belt-style growth area that has stayed R+52 through three elections. Cedar City and the park-gateway counties around it vote the same way or redder."
+  },
+  {
+   "key": "resort-counties",
+   "name": "Park City, Heber and Moab",
+   "kind": "special",
+   "fips": [
+    "49019",
+    "49043",
+    "49051"
+   ],
+   "why": "The ski and outdoor-recreation counties, with the highest college shares in the state outside the Wasatch Front. Summit (Park City) and Grand (Moab) are the only Democratic counties besides Salt Lake; Wasatch (Heber) is still R+27 but has moved from R+52 in 2012."
+  },
+  {
+   "key": "eastern-utah",
+   "name": "Eastern Utah",
+   "kind": "rural",
+   "fips": [
+    "49007",
+    "49009",
+    "49013",
+    "49015",
+    "49037",
+    "49047"
+   ],
+   "why": "The Uinta Basin oil and gas counties and the Carbon/Emery coal country, R+44 to R+76 in 2024; Carbon, once a union Democratic county, was R+37 already in 2012. San Juan County, majority non-white and largely Navajo, is the outlier at R+16."
+  },
+  {
+   "key": "central-west-desert",
+   "name": "Central Utah and the West Desert",
+   "kind": "rural",
+   "fips": [
+    "49023",
+    "49027",
+    "49031",
+    "49039",
+    "49041",
+    "49045",
+    "49055"
+   ],
+   "why": "Farm and ranch valleys south of the Wasatch Front (Sanpete, Sevier, Juab, Millard) are among the most Republican counties in the country, R+68 to R+79. Tooele, a growing Salt Lake commuter county, is the largest and least lopsided at R+41."
+  }
+ ],
+ "VA": [
+  {
+   "key": "inner-nova",
+   "name": "Inner Northern Virginia",
+   "kind": "urban-core",
+   "fips": [
+    "51013",
+    "51059",
+    "51510",
+    "51600",
+    "51610"
+   ],
+   "why": "Fairfax County, Arlington, Alexandria and the two small cities inside Fairfax: the dense, highly educated Washington suburbs (college share 62-80%) that are the Democrats' largest vote bank in the state. Margins slipped a little in 2024 from their 2020 peak but remain far above 2012."
+  },
+  {
+   "key": "outer-nova",
+   "name": "Outer Northern Virginia",
+   "kind": "suburbs",
+   "fips": [
+    "51107",
+    "51153",
+    "51177",
+    "51179",
+    "51630",
+    "51683",
+    "51685"
+   ],
+   "why": "Loudoun, Prince William and the I-95 corridor down to Fredericksburg: fast-growing, diverse commuter counties that were close or Republican in 2012 and have moved Democratic since. Stafford is now about even and Spotsylvania still leans Republican."
+  },
+  {
+   "key": "richmond-core",
+   "name": "Richmond and Henrico",
+   "kind": "urban-core",
+   "fips": [
+    "51087",
+    "51760"
+   ],
+   "why": "The city of Richmond and Henrico County, the Democratic centre of the capital region; Henrico went from D+12 in 2012 to the high 20s."
+  },
+  {
+   "key": "richmond-suburbs",
+   "name": "Richmond suburbs and Tri-Cities",
+   "kind": "suburbs",
+   "fips": [
+    "51007",
+    "51036",
+    "51041",
+    "51053",
+    "51075",
+    "51085",
+    "51127",
+    "51145",
+    "51149",
+    "51570",
+    "51670",
+    "51730"
+   ],
+   "why": "Chesterfield, which flipped from Republican in 2012 to Democratic by 2024, plus the still strongly Republican outer counties (Hanover, Powhatan, Goochland, New Kent) and the Petersburg-Hopewell Tri-Cities to the south."
+  },
+  {
+   "key": "hampton-roads-cities",
+   "name": "Hampton Roads core cities",
+   "kind": "urban-core",
+   "fips": [
+    "51650",
+    "51700",
+    "51710",
+    "51740",
+    "51800"
+   ],
+   "why": "Norfolk, Portsmouth, Hampton, Newport News and Suffolk: port and shipyard cities that are 39-50% Black and reliably Democratic, with margins that have barely moved since 2012."
+  },
+  {
+   "key": "hampton-roads-suburbs",
+   "name": "Hampton Roads suburbs",
+   "kind": "suburbs",
+   "fips": [
+    "51093",
+    "51095",
+    "51181",
+    "51199",
+    "51550",
+    "51735",
+    "51810",
+    "51830"
+   ],
+   "why": "Virginia Beach, Chesapeake and the upper Peninsula (James City, York, Williamsburg): military-heavy swing territory. Virginia Beach and James City voted Republican in 2012 and narrowly Democratic in 2024."
+  },
+  {
+   "key": "southside-tidewater",
+   "name": "Southside and rural Tidewater",
+   "kind": "rural",
+   "fips": [
+    "51001",
+    "51025",
+    "51029",
+    "51033",
+    "51037",
+    "51049",
+    "51057",
+    "51073",
+    "51081",
+    "51083",
+    "51089",
+    "51097",
+    "51099",
+    "51101",
+    "51103",
+    "51111",
+    "51115",
+    "51117",
+    "51119",
+    "51131",
+    "51133",
+    "51135",
+    "51141",
+    "51143",
+    "51147",
+    "51159",
+    "51175",
+    "51183",
+    "51193",
+    "51590",
+    "51595",
+    "51620",
+    "51690"
+   ],
+   "why": "The rural south and east: the tobacco and timber counties along the North Carolina line, the Northern Neck and Middle Peninsula, and the Eastern Shore. Many counties have large Black populations and were closely divided a decade ago; most have moved toward Republicans since."
+  },
+  {
+   "key": "charlottesville-piedmont",
+   "name": "Charlottesville and the Piedmont",
+   "kind": "region",
+   "fips": [
+    "51003",
+    "51047",
+    "51061",
+    "51065",
+    "51079",
+    "51109",
+    "51113",
+    "51125",
+    "51137",
+    "51157",
+    "51540"
+   ],
+   "why": "The University of Virginia's home (Charlottesville and Albemarle, strongly Democratic and still moving that way) surrounded by Republican horse-country and exurban counties running north to Fauquier and Culpeper."
+  },
+  {
+   "key": "valley-roanoke-lynchburg",
+   "name": "Shenandoah Valley, Roanoke, Lynchburg",
+   "kind": "region",
+   "fips": [
+    "51005",
+    "51009",
+    "51011",
+    "51015",
+    "51017",
+    "51019",
+    "51023",
+    "51031",
+    "51043",
+    "51045",
+    "51063",
+    "51067",
+    "51069",
+    "51071",
+    "51091",
+    "51121",
+    "51139",
+    "51155",
+    "51161",
+    "51163",
+    "51165",
+    "51171",
+    "51187",
+    "51530",
+    "51580",
+    "51660",
+    "51678",
+    "51680",
+    "51750",
+    "51770",
+    "51775",
+    "51790",
+    "51820",
+    "51840"
+   ],
+   "why": "The Valley from Winchester to Staunton, then Roanoke, Lynchburg and the New River Valley. Republican country with Democratic islands in the college towns and small cities: Harrisonburg, Roanoke city, Lynchburg's core, and Blacksburg in Montgomery County."
+  },
+  {
+   "key": "southwest",
+   "name": "Southwest Virginia",
+   "kind": "rural",
+   "fips": [
+    "51021",
+    "51027",
+    "51035",
+    "51051",
+    "51077",
+    "51105",
+    "51167",
+    "51169",
+    "51173",
+    "51185",
+    "51191",
+    "51195",
+    "51197",
+    "51520",
+    "51640",
+    "51720"
+   ],
+   "why": "The Appalachian coalfields and the far southwest: almost entirely white, low college attainment, and the most Republican part of the state. Coal counties such as Buchanan and Dickenson moved 30 points or more toward Republicans between 2012 and 2024."
+  }
+ ],
+ "VT": [
+  {
+   "key": "burlington-area",
+   "name": "Burlington area",
+   "kind": "urban-core",
+   "fips": [
+    "50007"
+   ],
+   "why": "Chittenden County is the state's only real metro, home to Burlington and the University of Vermont, and casts 26% of the vote. It is the most Democratic county (D+46.0) and the only one whose presidential margin is clearly larger now than in 2012 (D+42 to D+54)."
+  },
+  {
+   "key": "franklin-grand-isle",
+   "name": "Franklin and Grand Isle counties",
+   "kind": "exurbs",
+   "fips": [
+    "50011",
+    "50013"
+   ],
+   "why": "The dairy country and lake islands north of Burlington, around St. Albans; in the Burlington metro but voting nothing like it. Franklin leans D+0.4 and its presidential margin fell from D+23 in 2012 to D+3 in 2024."
+  },
+  {
+   "key": "northeast-kingdom",
+   "name": "Northeast Kingdom",
+   "kind": "rural",
+   "fips": [
+    "50005",
+    "50009",
+    "50019"
+   ],
+   "why": "Essex, Orleans and Caledonia: the state's most rural corner, built on dairy, maple and ski tourism, with the lowest college shares outside Franklin County. It is the most Republican part of Vermont; Essex and Orleans voted for Trump in 2024 after backing Obama by 13 and 24 points in 2012."
+  },
+  {
+   "key": "central-vermont",
+   "name": "Central Vermont",
+   "kind": "region",
+   "fips": [
+    "50001",
+    "50015",
+    "50017",
+    "50023"
+   ],
+   "why": "Montpelier and Barre, the Stowe and Mad River ski towns, Middlebury and the upper White River valley: state government, colleges and resorts. Washington, Lamoille and Addison all lean about D+30 or more, with Orange lower at D+16."
+  },
+  {
+   "key": "southwest-vermont",
+   "name": "Rutland and Bennington",
+   "kind": "region",
+   "fips": [
+    "50003",
+    "50021"
+   ],
+   "why": "The western side of the Green Mountains in the south, centred on the old industrial city of Rutland. Rutland County is the most competitive of the state's larger counties (D+2.3; its presidential margin fell from D+22 in 2012 to D+5 in 2024) and, with Caledonia, saw the most legislative seats flip to Republicans in 2024."
+  },
+  {
+   "key": "southeast-vermont",
+   "name": "Windham and Windsor counties",
+   "kind": "region",
+   "fips": [
+    "50025",
+    "50027"
+   ],
+   "why": "The Connecticut River side of southern Vermont: Brattleboro, the Upper Valley towns across from Dartmouth, and Woodstock. Both counties are strongly Democratic (D+40.5 and D+30.6) and have moved far less than the western side of the mountains."
+  }
+ ],
+ "WA": [
+  {
+   "key": "seattle-king",
+   "name": "Seattle and King County",
+   "kind": "urban-core",
+   "fips": [
+    "53033"
+   ],
+   "why": "Seattle, Bellevue and the Eastside tech suburbs: 29% of the state's vote, 57% college-educated, and D+51.7 in 2024, up from D+40.6 in 2012."
+  },
+  {
+   "key": "pierce-snohomish",
+   "name": "Pierce and Snohomish counties",
+   "kind": "suburbs",
+   "fips": [
+    "53053",
+    "53061"
+   ],
+   "why": "Tacoma, Everett and the outer Seattle suburbs. Less college-educated and far closer than King County (Pierce D+10.8, Snohomish D+19.0 in 2024), and little changed since 2012."
+  },
+  {
+   "key": "olympia-kitsap-peninsula",
+   "name": "Olympia, Kitsap and the Peninsula",
+   "kind": "region",
+   "fips": [
+    "53009",
+    "53031",
+    "53035",
+    "53067"
+   ],
+   "why": "The state capital, the Navy county across the Sound and the northern Olympic Peninsula. All four voted Democratic in 2024; Kitsap and Jefferson have moved left since 2012, and Clallam is the long-running bellwether."
+  },
+  {
+   "key": "northwest",
+   "name": "Northwest Washington",
+   "kind": "region",
+   "fips": [
+    "53029",
+    "53055",
+    "53057",
+    "53073"
+   ],
+   "why": "Bellingham, the Skagit Valley and the islands north of Seattle. Democratic and trending more so (Whatcom D+14.0 in 2012 to D+24.9 in 2024, Island D+4.5 to D+16.6)."
+  },
+  {
+   "key": "clark-vancouver",
+   "name": "Vancouver (Clark County)",
+   "kind": "suburbs",
+   "fips": [
+    "53011"
+   ],
+   "why": "Portland's Washington-side suburbs: a near-even county in 2012 and 2016 (D+0.2) that moved to D+7.0 in 2024."
+  },
+  {
+   "key": "southwest-timber",
+   "name": "Southwest timber country",
+   "kind": "rural",
+   "fips": [
+    "53015",
+    "53027",
+    "53041",
+    "53045",
+    "53049",
+    "53059",
+    "53069"
+   ],
+   "why": "Logging and mill counties from Grays Harbor to the Columbia. Lewis was always Republican, but Cowlitz, Grays Harbor, Mason and Pacific all voted for Obama in 2012 and have voted Republican since 2016."
+  },
+  {
+   "key": "central-washington",
+   "name": "Central Washington",
+   "kind": "region",
+   "fips": [
+    "53001",
+    "53005",
+    "53007",
+    "53017",
+    "53021",
+    "53025",
+    "53037",
+    "53039",
+    "53047",
+    "53077"
+   ],
+   "why": "The irrigated farm belt east of the Cascades: Yakima, the Tri-Cities, Wenatchee and the Columbia Basin. Heavily Hispanic (Yakima, Franklin and Adams are majority Hispanic) yet solidly Republican, from Chelan at R+9.5 to Adams at R+43.3."
+  },
+  {
+   "key": "spokane",
+   "name": "Spokane County",
+   "kind": "metro",
+   "fips": [
+    "53063"
+   ],
+   "why": "The state's second city and the Inland Northwest hub. Leans Republican by single digits (R+5.0 in 2024), far less than the rural counties around it."
+  },
+  {
+   "key": "rural-eastern",
+   "name": "Rural eastern Washington",
+   "kind": "rural",
+   "fips": [
+    "53003",
+    "53013",
+    "53019",
+    "53023",
+    "53043",
+    "53051",
+    "53065",
+    "53071",
+    "53075"
+   ],
+   "why": "The northeast forest counties and the Palouse wheat country around Spokane. Deeply Republican and moving further that way (Stevens R+26.8 in 2012 to R+44.1 in 2024), except Whitman, home of Washington State University, at D+9.0."
+  }
+ ],
+ "WI": [
+  {
+   "key": "milwaukee",
+   "name": "Milwaukee County",
+   "kind": "urban-core",
+   "fips": [
+    "55079"
+   ],
+   "why": "The state's largest county and its most diverse (48.1% white), one of the two pillars of the Democratic vote. The margin has held steady, D+36.0 in 2012 and D+38.5 in 2024."
+  },
+  {
+   "key": "wow-counties",
+   "name": "The WOW counties",
+   "kind": "suburbs",
+   "fips": [
+    "55089",
+    "55131",
+    "55133"
+   ],
+   "why": "Waukesha, Ozaukee and Washington, the suburban Republican stronghold around Milwaukee. The two better-educated counties have been drifting toward Democrats (Waukesha from R+34.5 in 2012 to R+19.8 in 2024, Ozaukee from R+30.3 to R+10.5) while Washington has barely moved."
+  },
+  {
+   "key": "madison",
+   "name": "Madison and Dane County",
+   "kind": "urban-core",
+   "fips": [
+    "55025"
+   ],
+   "why": "The state capital and the University of Wisconsin: the best-educated county (55.3% college), fast-growing, and the Democrats' largest and still-growing margin, D+43.5 in 2012 and D+51.7 in 2024."
+  },
+  {
+   "key": "racine-kenosha",
+   "name": "Racine, Kenosha and the southeast",
+   "kind": "region",
+   "fips": [
+    "55055",
+    "55059",
+    "55101",
+    "55127"
+   ],
+   "why": "The industrial lakeshore cities between Milwaukee and Chicago and the counties behind them. Racine and Kenosha both voted for Obama in 2012 (D+3.5 and D+12.2) and for Trump by R+6.2 in 2024."
+  },
+  {
+   "key": "fox-valley-green-bay",
+   "name": "Fox Valley and Green Bay",
+   "kind": "metro",
+   "fips": [
+    "55009",
+    "55015",
+    "55087",
+    "55139"
+   ],
+   "why": "The BOW counties (Brown, Outagamie, Winnebago) plus Calumet: Green Bay, Appleton and Oshkosh. One of the state's most evenly divided areas, close in 2012 and Republican by 5 to 10 points in 2024."
+  },
+  {
+   "key": "northeast-lakeshore",
+   "name": "Northeast and the lakeshore",
+   "kind": "rural",
+   "fips": [
+    "55027",
+    "55029",
+    "55039",
+    "55047",
+    "55061",
+    "55071",
+    "55075",
+    "55078",
+    "55083",
+    "55115",
+    "55117",
+    "55135",
+    "55137"
+   ],
+   "why": "Small manufacturing cities (Sheboygan, Manitowoc, Fond du Lac) and dairy country around the Fox Valley. Republican and getting more so: Manitowoc went from R+2.8 in 2012 to R+23.4 in 2024 and Oconto from R+9.4 to R+43.0. Door County, a resort county, stays even."
+  },
+  {
+   "key": "driftless-southwest",
+   "name": "The Driftless and southwest",
+   "kind": "region",
+   "fips": [
+    "55021",
+    "55023",
+    "55043",
+    "55045",
+    "55049",
+    "55053",
+    "55063",
+    "55065",
+    "55081",
+    "55103",
+    "55105",
+    "55111",
+    "55121",
+    "55123"
+   ],
+   "why": "The hilly southwest along the Mississippi and the small cities south and west of Madison. Almost all of it voted for Obama in 2012, often by double digits, and rural counties have swung 20 to 35 points Republican, yet it remains the least Republican rural area in the state; La Crosse, Rock and Iowa counties still vote Democratic."
+  },
+  {
+   "key": "western-wisconsin",
+   "name": "Western Wisconsin",
+   "kind": "region",
+   "fips": [
+    "55005",
+    "55011",
+    "55013",
+    "55017",
+    "55033",
+    "55035",
+    "55091",
+    "55093",
+    "55095",
+    "55107",
+    "55109",
+    "55129"
+   ],
+   "why": "The Chippewa Valley and the Twin Cities exurbs. Eau Claire (a university city) is solidly Democratic at D+10.6; St. Croix and Polk, across the river from Minnesota, are growing commuter counties that vote Republican, and the rural counties between have moved Republican since 2012."
+  },
+  {
+   "key": "northwoods-central",
+   "name": "The Northwoods and central Wisconsin",
+   "kind": "rural",
+   "fips": [
+    "55001",
+    "55003",
+    "55007",
+    "55019",
+    "55031",
+    "55037",
+    "55041",
+    "55051",
+    "55057",
+    "55067",
+    "55069",
+    "55073",
+    "55077",
+    "55085",
+    "55097",
+    "55099",
+    "55113",
+    "55119",
+    "55125",
+    "55141"
+   ],
+   "why": "Wausau, the paper-mill towns of the Wisconsin River and the forest and lake counties to the north. Mostly Republican and moving that way (Marathon R+6.1 in 2012, R+18.7 in 2024), with a Democratic strip on Lake Superior (Douglas, Bayfield, Ashland) and a college county in Portage."
+  }
+ ],
+ "WV": [
+  {
+   "key": "eastern-panhandle",
+   "name": "Eastern Panhandle",
+   "kind": "exurbs",
+   "fips": [
+    "54003",
+    "54037",
+    "54065"
+   ],
+   "why": "Berkeley, Jefferson and Morgan: the fast-growing Washington-Baltimore commuter end of the state, with the highest incomes in West Virginia. Jefferson is one of the least Republican counties in the state; Berkeley is solidly Republican."
+  },
+  {
+   "key": "potomac-highlands-greenbrier",
+   "name": "Potomac Highlands and Greenbrier Valley",
+   "kind": "rural",
+   "fips": [
+    "54023",
+    "54025",
+    "54027",
+    "54031",
+    "54057",
+    "54063",
+    "54071",
+    "54075",
+    "54083",
+    "54089",
+    "54093"
+   ],
+   "why": "The thinly populated Allegheny mountain counties along the Virginia line: farming, timber and ski/resort country. The northern end (Grant, Mineral, Hampshire) has been Republican since the Civil War and is the reddest ground in the state."
+  },
+  {
+   "key": "northern-panhandle",
+   "name": "Northern Panhandle",
+   "kind": "region",
+   "fips": [
+    "54009",
+    "54029",
+    "54051",
+    "54069",
+    "54095",
+    "54103"
+   ],
+   "why": "The Wheeling-Weirton steel and chemical valley wedged between Ohio and Pennsylvania. Formerly union Democratic; Brooke and Hancock were R+11 and R+21 in 2012 and voted Republican by about 45 in 2024."
+  },
+  {
+   "key": "north-central",
+   "name": "North Central (Morgantown-Clarksburg)",
+   "kind": "region",
+   "fips": [
+    "54001",
+    "54007",
+    "54017",
+    "54021",
+    "54033",
+    "54041",
+    "54049",
+    "54061",
+    "54077",
+    "54091",
+    "54097",
+    "54101"
+   ],
+   "why": "The I-79 corridor: Morgantown (West Virginia University; Monongalia is the only county here with a Democratic lean), Fairmont and Clarksburg, plus the rural counties around them. The corridor counties are the least Republican part of the state outside Kanawha and Jefferson."
+  },
+  {
+   "key": "mid-ohio-valley",
+   "name": "Mid-Ohio Valley",
+   "kind": "region",
+   "fips": [
+    "54013",
+    "54035",
+    "54073",
+    "54085",
+    "54087",
+    "54105",
+    "54107"
+   ],
+   "why": "Parkersburg (Wood County) and the small Ohio River and oil-and-gas counties around it; steadily and heavily Republican, with Wood alone casting nearly 5% of the state vote."
+  },
+  {
+   "key": "charleston",
+   "name": "Charleston and the Kanawha Valley",
+   "kind": "metro",
+   "fips": [
+    "54015",
+    "54039",
+    "54079"
+   ],
+   "why": "The state capital region. Kanawha is the largest county and the closest of the big ones (single-digit Republican lean), while suburban Putnam is strongly Republican."
+  },
+  {
+   "key": "huntington",
+   "name": "Huntington area",
+   "kind": "metro",
+   "fips": [
+    "54011",
+    "54053",
+    "54099"
+   ],
+   "why": "Huntington (Cabell County, home of Marshall University) and its neighbours on the Ohio River. Cabell is among the less Republican counties; Wayne and Mason have swung hard right since 2012."
+  },
+  {
+   "key": "southern-coalfields",
+   "name": "Southern coalfields",
+   "kind": "rural",
+   "fips": [
+    "54005",
+    "54019",
+    "54043",
+    "54045",
+    "54047",
+    "54055",
+    "54059",
+    "54067",
+    "54081",
+    "54109"
+   ],
+   "why": "The historic coal counties from Logan and Mingo to Beckley and Bluefield: once the Democratic heart of the state, now among its most Republican, with low college attainment and falling population."
+  }
+ ],
+ "WY": [
+  {
+   "key": "teton-albany",
+   "name": "Teton and Albany",
+   "kind": "special",
+   "fips": [
+    "56001",
+    "56039"
+   ],
+   "why": "The state's two Democratic outliers: Jackson Hole's resort county (D+35.3 in 2024, up from D+11.8 in 2012, highest income in the state) and Laramie's University of Wyoming county (R+3.2 in 2024, D+2.8 in 2020). Both have college shares of 55% or more against a state where no other county reaches 40%."
+  },
+  {
+   "key": "cheyenne-southeast",
+   "name": "Cheyenne and the southeast",
+   "kind": "region",
+   "fips": [
+    "56015",
+    "56021",
+    "56027",
+    "56031"
+   ],
+   "why": "The capital, F.E. Warren Air Force Base and the farm counties on the Nebraska line. Laramie County is the largest in the state (16% of the vote) and, at R+32.4, the least Republican after Teton and Albany; the farm counties are R+60 to R+81."
+  },
+  {
+   "key": "casper-wind-river",
+   "name": "Casper and the Wind River country",
+   "kind": "region",
+   "fips": [
+    "56013",
+    "56025"
+   ],
+   "why": "Casper, the oil-services hub of central Wyoming (R+48.6), and Fremont County (Riverton, Lander and the Wind River Reservation), which at R+37.4 and 69% white is the least Republican of the rural counties."
+  },
+  {
+   "key": "powder-river-basin",
+   "name": "Powder River Basin and the northeast",
+   "kind": "region",
+   "fips": [
+    "56005",
+    "56009",
+    "56011",
+    "56019",
+    "56033",
+    "56045"
+   ],
+   "why": "Coal, oil and gas country around Gillette, plus Sheridan and the Black Hills fringe. The most Republican region of the most Republican state: Campbell, Crook and Weston were all R+77 or more in 2024."
+  },
+  {
+   "key": "big-horn-basin",
+   "name": "Big Horn Basin",
+   "kind": "rural",
+   "fips": [
+    "56003",
+    "56017",
+    "56029",
+    "56043"
+   ],
+   "why": "Cody, Powell, Worland and Thermopolis in the irrigated basin east of Yellowstone. Farming, tourism and some oil; uniformly R+59 to R+73 with almost no change since 2012."
+  },
+  {
+   "key": "southwest",
+   "name": "Southwest and the I-80 corridor",
+   "kind": "region",
+   "fips": [
+    "56007",
+    "56023",
+    "56035",
+    "56037",
+    "56041"
+   ],
+   "why": "Rock Springs and Green River's trona and gas fields, Rawlins, Evanston, and the Star Valley and Pinedale country. Sweetwater and Carbon were only R+39 and R+31 in 2012 and were R+53 and R+58 in 2024; Carbon's is the biggest Republican shift in the state."
+  }
+ ]
+}

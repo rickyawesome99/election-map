@@ -1,0 +1,112 @@
+{
+  "state": "MA",
+  "areas": [
+    {
+      "key": "boston",
+      "name": "Boston",
+      "kind": "urban-core",
+      "fips": [
+        "25025"
+      ],
+      "why": "Suffolk County is Boston plus Chelsea, Revere and Winthrop: the state's only majority-minority county and its most Democratic (D+55.5). Its 2024 margin (D+52.5) was about 11 points below 2020, with the heavily Hispanic city of Chelsea among the places where the Democratic margin fell most."
+    },
+    {
+      "key": "middlesex",
+      "name": "Middlesex County",
+      "kind": "suburbs",
+      "fips": [
+        "25017"
+      ],
+      "why": "Cambridge, Somerville, the Route 128 technology belt, MetroWest and Lowell: nearly a quarter of the state's vote, 59.5% college-educated and 13.6% Asian. It moved from D+27 in 2012 to D+45 in 2020 and D+40 in 2024."
+    },
+    {
+      "key": "norfolk",
+      "name": "Norfolk County",
+      "kind": "suburbs",
+      "fips": [
+        "25021"
+      ],
+      "why": "The south and west suburbs from Brookline and Quincy out to Wellesley and Franklin, tied with Middlesex for the state's highest incomes among mainland counties. It nearly doubled its Democratic margin between 2012 (D+15) and 2024 (D+29)."
+    },
+    {
+      "key": "north-shore-merrimack-valley",
+      "name": "North Shore and Merrimack Valley",
+      "kind": "suburbs",
+      "fips": [
+        "25009"
+      ],
+      "why": "Essex County mixes affluent North Shore towns with the old mill cities of Lynn, Lawrence and Haverhill; it is 24% Hispanic. Lawrence's Democratic margin fell by more than 30 points in 2024, pulling the county from D+29 in 2020 to D+20."
+    },
+    {
+      "key": "south-shore",
+      "name": "South Shore",
+      "kind": "suburbs",
+      "fips": [
+        "25023"
+      ],
+      "why": "Plymouth County is the least Democratic part of metro Boston (D+9.8): Brockton, commuter towns and the cranberry-country interior that CommonWealth's regional map classed as leaning Republican. It was the closest county in the state in 2012 (D+4) and is D+9 now."
+    },
+    {
+      "key": "south-coast",
+      "name": "South Coast",
+      "kind": "small-metros",
+      "fips": [
+        "25005"
+      ],
+      "why": "Bristol County: Fall River, New Bedford, Taunton and Attleboro, working-class and heavily Portuguese-American, with the lowest college share of the large counties (31%). It was D+20 in 2012 and D+1 in 2024, the state's sharpest move toward Republicans; Fall River voted Republican for president for the first time in a century."
+    },
+    {
+      "key": "cape-and-islands",
+      "name": "Cape Cod and the Islands",
+      "kind": "special",
+      "fips": [
+        "25001",
+        "25007",
+        "25019"
+      ],
+      "why": "Barnstable, Dukes and Nantucket: a resort and retirement economy with an older, mostly white electorate. Barnstable was one of the two closest counties in the state in 2012 (D+8) and has moved Democratic since, to D+21 in 2024."
+    },
+    {
+      "key": "central-mass",
+      "name": "Central Massachusetts",
+      "kind": "metro",
+      "fips": [
+        "25027"
+      ],
+      "why": "Worcester County: the state's second-largest city surrounded by small towns that reach to the New Hampshire and Connecticut lines. It is a swing region in close statewide races and one of the counties where Trump ran strongest in 2024; its presidential margin (D+10) is less than half Middlesex's or Norfolk's."
+    },
+    {
+      "key": "springfield-area",
+      "name": "Greater Springfield",
+      "kind": "metro",
+      "fips": [
+        "25013"
+      ],
+      "why": "Hampden County: Springfield, Holyoke and Chicopee, the lowest-income county in the state and 27% Hispanic. Its Democratic margin has fallen from D+25 in 2012 to D+9 in 2024; Springfield and Holyoke were among the Hispanic-heavy cities with the largest 2024 shifts."
+    },
+    {
+      "key": "berkshires-upper-valley",
+      "name": "Berkshires and upper Pioneer Valley",
+      "kind": "region",
+      "fips": [
+        "25015",
+        "25011",
+        "25003"
+      ],
+      "why": "Hampshire, Franklin and Berkshire: the Five Colleges around Amherst and Northampton, hill towns, and the Berkshires' arts and second-home economy. All three lean D+40 or more and have barely moved since 2012."
+    }
+  ],
+  "notes": "Ten areas for 14 counties is at the top of the range; the simplest merge, if fewer are wanted, is Middlesex + Norfolk as 'Boston's inner suburbs' (34.5% of the vote, both about D+30 to D+38 and moving the same way). They are kept apart because Middlesex alone is 23% of the state. Massachusetts votes by town and the classic analyses (CommonWealth's ten regions) ignore county lines, so several counties hold two places: Middlesex contains Cambridge/Somerville, wealthy Route 128 suburbs and blue-collar Lowell; Essex contains the North Shore and the Merrimack Valley mill cities; Bristol's northern end (Attleboro, Easton) is Boston/Providence suburbia rather than South Coast; Worcester County's city and its towns vote differently. Judgement calls: (1) Plymouth and Bristol are separate because they are moving in opposite directions (Plymouth D+4 to D+9, Bristol D+20 to D+1 between 2012 and 2024). (2) Hampden is split from the rest of western Massachusetts: it leans D+12.9 and is trending Republican while Hampshire/Franklin/Berkshire lean D+40 and are flat. (3) Cape and Islands is 4.8% of the vote and is kept as its own area because it is a named region with its own trend; Dukes and Nantucket are islands, so contiguity is by ferry.",
+  "sources": [
+    {
+      "title": "Mapping Massachusetts Politics (CommonWealth Beacon, originally 2002)",
+      "url": "https://commonwealthbeacon.org/politics/mapping-massachusetts-politics/",
+      "used_for": "The ten town-based political regions (Bigger Boston, Cranberry Country in Plymouth County, Movers and Makers in Worcester County, mini-metropolises of Fall River-New Bedford/Springfield/Pittsfield, immigrant cities of Essex and eastern Middlesex)."
+    },
+    {
+      "title": "Massachusetts election results: trends, Trump, Hispanic voters, Bristol County (WBUR, 2024)",
+      "url": "https://www.wbur.org/news/2024/11/06/massachusetts-election-results-trends-trump-hispanic-voters-bristol-county",
+      "used_for": "2024 shifts: Bristol County nearly voting Republican, Lawrence's margin falling more than 30 points, the six most Hispanic cities (Lawrence, Chelsea, Holyoke, Springfield, Lynn, Everett), Trump strength in Hampden, Worcester and Bristol counties."
+    }
+  ]
+}

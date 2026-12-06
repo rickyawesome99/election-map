@@ -1,0 +1,76 @@
+{
+  "state": "TN",
+  "areas": [
+    {
+      "key": "memphis",
+      "name": "Memphis",
+      "kind": "urban-core",
+      "fips": ["47157"],
+      "why": "Shelby County, majority Black and the Democrats' largest vote source in the state; its lean has been nearly flat since 2012."
+    },
+    {
+      "key": "west-tennessee",
+      "name": "West Tennessee outside Memphis",
+      "kind": "rural",
+      "fips": ["47167", "47047", "47113", "47053", "47045", "47183", "47131", "47079", "47017", "47077", "47071", "47109", "47069", "47075", "47097", "47023", "47033", "47005", "47039", "47095"],
+      "why": "The cotton and soybean country between the Mississippi and Tennessee rivers, with Jackson as its one small city and Memphis's outer suburbs in Tipton and Fayette. It has the state's largest rural Black population (Haywood is the only Democratic-leaning rural county), and the rest has moved steadily Republican."
+    },
+    {
+      "key": "nashville",
+      "name": "Nashville",
+      "kind": "urban-core",
+      "fips": ["47037"],
+      "why": "Davidson County: the state capital, nearly half college-educated, and moving Democratic faster than anywhere else in Tennessee (D+19 in 2012, about D+27 in 2024)."
+    },
+    {
+      "key": "nashville-ring",
+      "name": "Nashville ring counties",
+      "kind": "suburbs",
+      "fips": ["47149", "47187", "47165", "47189", "47119", "47147", "47043", "47021", "47125"],
+      "why": "The fast-growing suburban counties around Nashville plus Clarksville. More than a fifth of the state vote and Republican throughout, but Williamson has moved about 14 points toward Democrats since 2012 and Rutherford is drifting the same way."
+    },
+    {
+      "key": "rural-middle-tennessee",
+      "name": "Rural Middle Tennessee",
+      "kind": "rural",
+      "fips": ["47161", "47083", "47085", "47081", "47135", "47101", "47181", "47099", "47055", "47103", "47117", "47003", "47127", "47031", "47051", "47061", "47177", "47015", "47041", "47159", "47169", "47111", "47087", "47027", "47141", "47133", "47137", "47049", "47185", "47175", "47153", "47035"],
+      "why": "The Highland Rim and Upper Cumberland counties beyond the Nashville commuter belt. This was the state's rural Democratic base into the 2000s; counties such as Houston, Jackson and Trousdale were close in 2012 and are now R+50 or more."
+    },
+    {
+      "key": "knoxville",
+      "name": "Knoxville",
+      "kind": "urban-core",
+      "fips": ["47093"],
+      "why": "Knox County, home of the University of Tennessee. Still Republican, but it has moved from about R+29 in 2012 to about R+20 in 2024."
+    },
+    {
+      "key": "chattanooga",
+      "name": "Chattanooga",
+      "kind": "urban-core",
+      "fips": ["47065"],
+      "why": "Hamilton County, the closest of the big Republican counties (single-digit lean) and drifting toward Democrats."
+    },
+    {
+      "key": "tri-cities",
+      "name": "Tri-Cities",
+      "kind": "small-metros",
+      "fips": ["47163", "47179", "47019", "47059", "47073", "47171", "47091", "47067"],
+      "why": "Kingsport, Johnson City, Bristol and the upper northeast corner: Republican since the Civil War and still among the party's deepest ground, with Washington County (East Tennessee State University) the least lopsided."
+    },
+    {
+      "key": "rural-east-tennessee",
+      "name": "Small-town and rural East Tennessee",
+      "kind": "rural",
+      "fips": ["47009", "47001", "47105", "47145", "47155", "47089", "47063", "47029", "47057", "47173", "47025", "47013", "47151", "47129", "47123", "47011", "47107", "47139", "47121", "47143", "47115", "47007"],
+      "why": "The Tennessee Valley and Smoky Mountain counties around Knoxville and Chattanooga, including Maryville, Oak Ridge, Sevierville, Morristown and Cleveland. Historically Republican and nearly all white; the bloc gives Republicans margins of 45 to 70 points."
+    }
+  ],
+  "notes": "Areas follow the three Grand Divisions with Memphis, Nashville, the Nashville ring, Knoxville and Chattanooga cut out; the Grand Divisions page did not list counties, so division membership is from memory of the statute (33 East / 41 Middle / 21 West) and matches those counts. Judgement calls: (1) Montgomery County (Clarksville, its own metro, military) is placed in the Nashville ring because it is large, fast-growing and votes like Rutherford (about R+14); it could instead stand with Rural Middle Tennessee. (2) Macon, Smith, Trousdale, Cannon and Hickman are in the Nashville metro but are small rural counties and are placed in Rural Middle Tennessee. (3) Cumberland County (Crossville) is legally East Tennessee but sits on the Plateau with the Upper Cumberland counties, so it is in Rural Middle Tennessee; Sequatchie is legally Middle and stays there even though it is in the Chattanooga metro. (4) Rural Middle Tennessee could be split into the Upper Cumberland (Cookeville) and southern Middle Tennessee if more areas are wanted. (5) West Tennessee outside Memphis mixes Black-belt counties (Haywood, Hardeman, Lauderdale, Madison, Fayette) with very Republican white counties (Hardin, McNairy); the Black-belt group alone is about 3% and could be a separate special area. (6) Bradley (Cleveland) and the other southeast counties are grouped with the Knoxville-ring counties rather than with Chattanooga because they vote R+50 or more, unlike Hamilton.",
+  "sources": [
+    {
+      "title": "Grand Divisions of Tennessee (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Grand_Divisions_of_Tennessee",
+      "used_for": "County counts per Grand Division and the notes that Cumberland and Marion are legally East and Sequatchie and Perry are legally Middle; it did not list every county."
+    }
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "state": "NE",
+  "areas": [
+    {
+      "key": "omaha",
+      "name": "Omaha (Douglas County)",
+      "kind": "urban-core",
+      "fips": [
+        "31055"
+      ],
+      "why": "Nearly 29 percent of the state's vote and the heart of the 2nd Congressional District, which casts its own electoral vote. It has moved from R+3 in 2012 to D+10 in 2024."
+    },
+    {
+      "key": "sarpy",
+      "name": "Sarpy County",
+      "kind": "suburbs",
+      "fips": [
+        "31153"
+      ],
+      "why": "Omaha's southern suburbs and Offutt Air Force Base (Bellevue, Papillion, La Vista). Still Republican, but the margin has been cut in half, from R+23 in 2012 to R+12."
+    },
+    {
+      "key": "lincoln",
+      "name": "Lincoln (Lancaster County)",
+      "kind": "urban-core",
+      "fips": [
+        "31109"
+      ],
+      "why": "The capital and the University of Nebraska. A tie in 2012 and 2016, D+4 in 2024."
+    },
+    {
+      "key": "southeast",
+      "name": "Omaha-Lincoln exurbs and the southeast",
+      "kind": "exurbs",
+      "fips": [
+        "31025",
+        "31155",
+        "31177",
+        "31053",
+        "31159",
+        "31131",
+        "31067",
+        "31151",
+        "31097",
+        "31127",
+        "31147",
+        "31133",
+        "31095",
+        "31023"
+      ],
+      "why": "The commuter counties ringing Omaha and Lincoln (Cass, Saunders, Washington, Seward, Dodge) and the small-town counties down to the Kansas line. Republican by 30 to 60 points; Gage and Saline were close in 2012 (R+17 and R+5) and have moved 20 to 30 points right."
+    },
+    {
+      "key": "northeast",
+      "name": "Northeast Nebraska",
+      "kind": "rural",
+      "fips": [
+        "31119",
+        "31141",
+        "31037",
+        "31043",
+        "31173",
+        "31051",
+        "31027",
+        "31179",
+        "31039",
+        "31021",
+        "31167",
+        "31139",
+        "31107",
+        "31003",
+        "31011",
+        "31125"
+      ],
+      "why": "Norfolk, Columbus and South Sioux City. It includes meatpacking counties with large Hispanic populations (Colfax 48 percent, Dakota 42 percent) and Thurston County, home of the Omaha and Winnebago reservations and the only rural county that is close (R+7)."
+    },
+    {
+      "key": "central",
+      "name": "Tri-Cities and central Nebraska",
+      "kind": "region",
+      "fips": [
+        "31079",
+        "31019",
+        "31001",
+        "31047",
+        "31081",
+        "31185",
+        "31121",
+        "31093",
+        "31099",
+        "31137",
+        "31035",
+        "31059",
+        "31143",
+        "31169",
+        "31129",
+        "31181",
+        "31061",
+        "31083",
+        "31073",
+        "31163",
+        "31065"
+      ],
+      "why": "Grand Island, Kearney and Hastings along the Platte and Interstate 80, plus the farm counties south to Kansas. Republican by 40 to 70 points; Grand Island's Hall County (32 percent Hispanic) is the least lopsided at R+38."
+    },
+    {
+      "key": "sandhills",
+      "name": "Sandhills and southwest Nebraska",
+      "kind": "rural",
+      "fips": [
+        "31111",
+        "31041",
+        "31089",
+        "31145",
+        "31101",
+        "31031",
+        "31175",
+        "31029",
+        "31017",
+        "31087",
+        "31135",
+        "31063",
+        "31077",
+        "31015",
+        "31071",
+        "31057",
+        "31149",
+        "31103",
+        "31085",
+        "31183",
+        "31113",
+        "31115",
+        "31091",
+        "31171",
+        "31075",
+        "31009",
+        "31117",
+        "31005"
+      ],
+      "why": "Ranch country and the North Platte and McCook areas. The most Republican part of a Republican state: most counties are at 70 points or more, and Grant and Hayes exceed 90."
+    },
+    {
+      "key": "panhandle",
+      "name": "The Panhandle",
+      "kind": "rural",
+      "fips": [
+        "31157",
+        "31013",
+        "31033",
+        "31045",
+        "31161",
+        "31123",
+        "31105",
+        "31069",
+        "31049",
+        "31165",
+        "31007"
+      ],
+      "why": "The eleven far-western counties around Scottsbluff, Alliance, Sidney and Chadron, on Mountain time and oriented toward Wyoming and Colorado. Republican by 45 to 80 points; railroad town Alliance's Box Butte County went from R+25 in 2012 to R+57."
+    }
+  ],
+  "notes": "Judgement calls: (1) Sarpy (10.6 percent) is kept separate from Douglas because it votes 20 points to its right and is the standard swing-suburb reference; Douglas plus Sarpy would be a 39.5 percent area. (2) Dodge (Fremont), Butler and Saline could go to the northeast or central groups; Dodge is in the Omaha combined area so it stays with the exurbs. (3) York, Hamilton, Polk, Fillmore, Thayer are placed in central (Grand Island/Hastings orbit) rather than the southeast. (4) Boone, Nance, Antelope, Knox sit between the northeast and the Sandhills; Holt, Boyd, Greeley, Valley, Custer are placed with the Sandhills. (5) Lincoln County (North Platte) and the southwest corner (Red Willow, Chase, Dundy) are not Sandhills proper but are grouped with it as the non-Panhandle west. The Panhandle is 4 percent of the vote; merging it with the Sandhills group (about 10.4 percent together) is the alternative. The Wikipedia Sandhills page did not give a county list, so that group is my own reading. Web research was partial: several pages (FiveThirtyEight archive, Missouri Independent, Axios) redirected or returned 403, so county lists lean on the packet and on Wikipedia/270toWin pages that did open.",
+  "sources": [
+    {
+      "title": "Nebraska Panhandle - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Nebraska_Panhandle",
+      "used_for": "the eleven Panhandle counties"
+    },
+    {
+      "title": "Nebraskans voted along long-held political divides, county analysis shows - Nebraska Public Media",
+      "url": "https://nebraskapublicmedia.org/en/news/news-articles/nebraskans-voted-along-long-held-political-divides-county-analysis-shows/",
+      "used_for": "metro counties vs. eastern half and I-80 corridor vs. Sandhills; Sarpy and Thurston as the next-closest counties; Dakota County in the northeast"
+    },
+    {
+      "title": "The Road to 270: Nebraska - 270toWin",
+      "url": "https://www.270towin.com/news/2020/03/16/the-road-to-270-nebraska_991.html",
+      "used_for": "Douglas, Lancaster, Sarpy and the 2nd District vs. the rest of the state"
+    }
+  ]
+}

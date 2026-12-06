@@ -1,0 +1,184 @@
+{
+  "state": "IA",
+  "areas": [
+    {
+      "key": "des-moines",
+      "name": "Des Moines (Polk County)",
+      "kind": "urban-core",
+      "fips": [
+        "19153"
+      ],
+      "why": "The state's largest county and its biggest source of Democratic votes; it has voted Democratic by 11 to 15 points in each presidential election since 2012."
+    },
+    {
+      "key": "des-moines-suburbs",
+      "name": "Des Moines suburbs",
+      "kind": "suburbs",
+      "fips": [
+        "19049",
+        "19181",
+        "19121"
+      ],
+      "why": "Dallas County is the fastest-changing place in Iowa: 51 percent college, median income above $100,000, and R+12 in 2012 to R+5 in 2024, one of the few Iowa counties that did not move right. Warren and Madison to the south are more Republican and moved the other way."
+    },
+    {
+      "key": "central",
+      "name": "Ames and central Iowa",
+      "kind": "region",
+      "fips": [
+        "19169",
+        "19015",
+        "19127",
+        "19099",
+        "19157",
+        "19171",
+        "19073",
+        "19077",
+        "19083",
+        "19079"
+      ],
+      "why": "Iowa State's Story County stays Democratic by double digits, but the ring of factory and farm counties around it (Jasper, Marshall, Boone, Poweshiek, Tama), all carried by Obama in 2012, now vote Republican by 15 to 30 points."
+    },
+    {
+      "key": "corridor",
+      "name": "Cedar Rapids-Iowa City corridor",
+      "kind": "metro",
+      "fips": [
+        "19113",
+        "19103",
+        "19011",
+        "19105",
+        "19031",
+        "19183",
+        "19095"
+      ],
+      "why": "Linn and Johnson are the Democratic anchor of eastern Iowa; Johnson (University of Iowa, 55 percent college) is the most Democratic county in the state at D+38 in 2024. The five small counties around them vote Republican by 20 to 33 points."
+    },
+    {
+      "key": "river-counties",
+      "name": "Mississippi River counties",
+      "kind": "region",
+      "fips": [
+        "19163",
+        "19045",
+        "19097",
+        "19061",
+        "19139",
+        "19115",
+        "19057",
+        "19111",
+        "19043",
+        "19005"
+      ],
+      "why": "The old industrial river towns (Davenport, Dubuque, Clinton, Burlington, Fort Madison) and the bluff counties between them. Every one voted for Obama in 2012 and for Trump in 2024; Clinton, Jackson and Lee each swung more than 40 points."
+    },
+    {
+      "key": "northeast",
+      "name": "Waterloo and northeast Iowa",
+      "kind": "region",
+      "fips": [
+        "19013",
+        "19017",
+        "19075",
+        "19023",
+        "19019",
+        "19055",
+        "19065",
+        "19191",
+        "19089",
+        "19037",
+        "19067",
+        "19131",
+        "19033",
+        "19195",
+        "19189",
+        "19081",
+        "19069"
+      ],
+      "why": "Waterloo-Cedar Falls, Mason City and the small-town counties toward the Minnesota line. Black Hawk fell from D+20 in 2012 to D+1 in 2024, and counties such as Howard, Floyd and Chickasaw went from Obama wins to Republican margins of 25 points or more."
+    },
+    {
+      "key": "northwest",
+      "name": "Sioux City and northwest Iowa",
+      "kind": "rural",
+      "fips": [
+        "19193",
+        "19149",
+        "19167",
+        "19119",
+        "19143",
+        "19141",
+        "19059",
+        "19041",
+        "19021",
+        "19035",
+        "19093",
+        "19161",
+        "19063",
+        "19147",
+        "19151",
+        "19025",
+        "19133",
+        "19047",
+        "19027",
+        "19187",
+        "19091",
+        "19109",
+        "19197"
+      ],
+      "why": "The Republican base of the state. Dutch-settled Sioux County votes Republican by about 70 points, as it did in 2012, and Lyon is now the same; Sioux City's Woodbury County went from D+1 in 2012 to R+23."
+    },
+    {
+      "key": "southwest",
+      "name": "Council Bluffs and southwest Iowa",
+      "kind": "region",
+      "fips": [
+        "19155",
+        "19129",
+        "19085",
+        "19165",
+        "19009",
+        "19029",
+        "19137",
+        "19145",
+        "19071",
+        "19003",
+        "19173",
+        "19001",
+        "19175",
+        "19159"
+      ],
+      "why": "Council Bluffs and the Iowa side of the Omaha metro plus the thinly populated farm counties behind them. Long Republican, and Pottawattamie, Page and Montgomery have been steadier since 2016 than the rest of rural Iowa."
+    },
+    {
+      "key": "south",
+      "name": "Ottumwa and southern Iowa",
+      "kind": "rural",
+      "fips": [
+        "19179",
+        "19125",
+        "19123",
+        "19107",
+        "19101",
+        "19087",
+        "19177",
+        "19051",
+        "19007",
+        "19135",
+        "19117",
+        "19185",
+        "19053",
+        "19039"
+      ],
+      "why": "Some of the lowest household incomes in the state: old coal and meatpacking towns along the Missouri border, plus Dutch-settled Pella. Wapello went from D+12 in 2012 to R+31 in 2024; Fairfield's Jefferson County is the one close county."
+    }
+  ],
+  "notes": "Judgement calls: (1) Polk is kept alone and Story (Ames) is grouped with the central ring rather than with Polk or with Johnson as a college-county category. (2) Jasper and Guthrie are outlying Des Moines metro counties by the federal definition but vote like the central small-industrial counties, so the suburb group is only Dallas, Warren, Madison. (3) Dubuque and Scott could be treated as 'eastern Iowa cities' with Linn/Johnson; they are placed with the river counties because they swung with them (Dubuque D+15 to R+9). Allamakee and Clayton (Driftless) are in the river group, Winneshiek in the northeast. (4) The north-central counties were split between northeast (Mason City side) and northwest (Fort Dodge side) to stay within nine areas; Webster, Kossuth, Wright, Humboldt are the least natural fits. (5) Marion (Pella) could go with the Des Moines suburbs. Iowa-specific analyst pages mostly failed to open; the split rests on the packet and metro definitions. Web research was partial: several pages (FiveThirtyEight archive, Missouri Independent, Axios) redirected or returned 403, so county lists lean on the packet and on Wikipedia/270toWin pages that did open.",
+  "sources": [
+    {
+      "title": "Driftless Area - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Driftless_Area",
+      "used_for": "Iowa counties in the Driftless northeast (Allamakee, Clayton, Fayette, Delaware, Winneshiek, Howard, Dubuque, Jackson)"
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "state": "CO",
+  "areas": [
+    {
+      "key": "denver",
+      "name": "Denver",
+      "kind": "urban-core",
+      "fips": ["08031"],
+      "why": "The city and county of Denver is the state's Democratic base, D+56 for president in 2024 and above D+49 in every election since 2012. It casts about 11% of the vote."
+    },
+    {
+      "key": "denver-suburbs",
+      "name": "Denver suburbs",
+      "kind": "suburbs",
+      "fips": ["08059", "08005", "08001", "08014"],
+      "why": "Jefferson, Arapahoe, Adams and Broomfield were the swing counties that decided Colorado a decade ago; Jefferson went from D+5 in 2012 to D+20 in 2024 and Arapahoe from D+10 to D+20. Adams, the least college-educated and most Hispanic of the four, is the exception and slipped from D+17 to D+9."
+    },
+    {
+      "key": "douglas-elbert",
+      "name": "Douglas and Elbert counties",
+      "kind": "exurbs",
+      "fips": ["08035", "08039"],
+      "why": "The affluent Republican side of metro Denver, with the highest incomes in the state. Douglas has moved from R+26 in 2012 to R+7 in 2024 as it filled with college graduates; Elbert, further out, is still R+51."
+    },
+    {
+      "key": "boulder",
+      "name": "Boulder County",
+      "kind": "urban-core",
+      "fips": ["08013"],
+      "why": "The University of Colorado's home county votes like Denver (D+56 in 2024) and has the highest share of college graduates of any large county in the state, 64%."
+    },
+    {
+      "key": "northern-front-range",
+      "name": "Northern Front Range",
+      "kind": "region",
+      "fips": ["08069", "08123"],
+      "why": "Fort Collins and Greeley, two fast-growing neighbours that vote opposite ways: Larimer (Colorado State University) has gone from D+6 to D+18 since 2012, while Weld, the state's oil, gas and farm county, has gone from R+13 to R+21."
+    },
+    {
+      "key": "colorado-springs",
+      "name": "Colorado Springs and Pikes Peak",
+      "kind": "metro",
+      "fips": ["08041", "08119", "08043", "08093", "08027"],
+      "why": "El Paso County, a military and evangelical centre, is the largest Republican vote in the state but has narrowed from R+20 in 2012 to R+10 in 2024. The foothill counties around it (Teller, Fremont, Park, Custer) remain R+17 to R+38."
+    },
+    {
+      "key": "pueblo-southern",
+      "name": "Pueblo and southern Colorado",
+      "kind": "special",
+      "fips": ["08101", "08055", "08071", "08003", "08021", "08023", "08105", "08109", "08079"],
+      "why": "The old steel city of Pueblo, the Raton Basin coal counties and the San Luis Valley share a long-settled Hispano population and a union Democratic past. This is the part of Colorado that moved right: Pueblo went from D+14 in 2012 to R+5 in 2024, Conejos from D+9 to R+18, Costilla from D+49 to D+15."
+    },
+    {
+      "key": "resort-counties",
+      "name": "Ski and resort counties",
+      "kind": "special",
+      "fips": ["08037", "08117", "08097", "08107", "08049", "08051", "08113", "08091", "08111", "08067", "08065", "08015", "08019", "08047"],
+      "why": "Mountain counties built on skiing and tourism (Vail, Aspen, Breckenridge, Steamboat, Telluride, Crested Butte, Durango) are well educated and Democratic, and almost all moved further left between 2012 and 2024, for example Routt from D+16 to D+28 and Chaffee from even to D+14."
+    },
+    {
+      "key": "western-slope",
+      "name": "Western Slope",
+      "kind": "rural",
+      "fips": ["08077", "08045", "08085", "08029", "08083", "08007", "08081", "08103", "08033", "08053", "08057"],
+      "why": "The ranching, farming and energy counties west of the Divide, led by Mesa County (Grand Junction, R+24). Solidly Republican but slightly less so than in 2016; Garfield, which reaches toward Aspen and Vail, has flipped narrowly Democratic."
+    },
+    {
+      "key": "eastern-plains",
+      "name": "Eastern Plains",
+      "kind": "rural",
+      "fips": ["08087", "08075", "08089", "08099", "08125", "08063", "08121", "08073", "08095", "08011", "08009", "08025", "08115", "08017", "08061"],
+      "why": "Wheat, corn and cattle counties from the Front Range to Kansas and Nebraska, the most Republican part of the state (most are R+45 or more) and more so than in 2012. Thinly populated: together about 2% of the vote."
+    }
+  ],
+  "notes": "Ten areas, one over the usual 5-9; if nine are wanted, the least costly merge is Boulder into the Denver suburbs group or Douglas/Elbert into Colorado Springs, but both blur real differences. Eastern Plains is only about 2% of the vote; kept because every Colorado source names it and it is the reddest region. Northern Front Range pairs D+16 Larimer with R+19 Weld on purpose (conventional pairing, each is too connected to the other to group elsewhere), so its combined lean hides a 35-point internal gap. Judgement calls: Elbert (Denver metro by federal definition, treated as Denver metro by Cronin and Loevy) is with Douglas rather than the Plains; Park (federally Denver metro) is with Colorado Springs/Pikes Peak because it votes R+17 like Teller, not like the mountain resort counties; Clear Creek and Gilpin (federally Denver metro) are with the resort counties because they are mountain tourism counties that vote D+13 to D+17; Chaffee and Lake are with the resort counties (Democratic, trending left) rather than with Fremont/Custer; Garfield (D+2) is kept on the Western Slope with Mesa although its eastern end is tied to Aspen/Vail; La Plata (Durango, D+19) is a resort county, not contiguous with the main resort block except through San Juan/Ouray/San Miguel; Jackson (North Park, east of the Divide) is placed with the Western Slope ranching counties it resembles; Otero is with the Eastern Plains although it is 40%+ Hispanic and could go with Pueblo; Mineral and Hinsdale are tiny and could swap between the southern and Western Slope groups. Cronin and Loevy's own lists (10 ski counties, 6 southern Hispanic counties, 14 plains counties) were not fully enumerated on the page I could read, so my membership is from the packet numbers and general knowledge, not a copy of theirs.",
+  "sources": [
+    {
+      "title": "How Coloradans across the state voted for president by region | Cronin and Loevy (Colorado Politics, 2024-11-17)",
+      "url": "https://www.coloradopolitics.com/2024/11/17/how-coloradans-across-the-state-voted-for-president-by-region-cronin-loevy",
+      "used_for": "The standard regional scheme: Denver metro, Front Range, Eastern Plains, eastern mountain counties, southern Hispanic-heritage counties, ski-resort counties, Western Slope without ski counties; which named counties fall where."
+    },
+    {
+      "title": "San Luis Valley (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/San_Luis_Valley",
+      "used_for": "County membership of the San Luis Valley: Saguache, Alamosa, Rio Grande, Conejos, Costilla, with Mineral partly in the basin."
+    }
+  ]
+}

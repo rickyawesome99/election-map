@@ -1,0 +1,141 @@
+{
+  "state": "SC",
+  "areas": [
+    {
+      "key": "upstate",
+      "name": "Upstate",
+      "kind": "region",
+      "fips": [
+        "45045",
+        "45083",
+        "45007",
+        "45077",
+        "45073",
+        "45059",
+        "45021",
+        "45087",
+        "45047",
+        "45001"
+      ],
+      "why": "The Greenville-Spartanburg industrial corridor and the foothill counties around it: the largest and most Republican block of votes in the state, with evangelical roots. Greenville itself has edged toward Democrats since 2012 (R+27.8 to R+22.2) while Anderson, Laurens, Cherokee and Union moved sharply the other way."
+    },
+    {
+      "key": "charlotte-suburbs",
+      "name": "Charlotte suburbs",
+      "kind": "suburbs",
+      "fips": [
+        "45091",
+        "45057",
+        "45023"
+      ],
+      "why": "Fast-growing counties in the Charlotte metro area just across the North Carolina line. York has held roughly steady (R+20.4 in 2012, R+19.1 in 2024) as newcomers arrive, while Lancaster and formerly Democratic Chester moved right."
+    },
+    {
+      "key": "columbia",
+      "name": "Columbia",
+      "kind": "urban-core",
+      "fips": [
+        "45079",
+        "45039"
+      ],
+      "why": "The capital, the University of South Carolina, Fort Jackson and a large Black electorate make Richland the Democrats' biggest source of votes in the state (D+34.6 in 2024). Majority-Black Fairfield to the north is in the Columbia metro and votes the same way, though by a shrinking margin."
+    },
+    {
+      "key": "western-midlands",
+      "name": "Lexington, Aiken and western Midlands",
+      "kind": "suburbs",
+      "fips": [
+        "45063",
+        "45055",
+        "45071",
+        "45081",
+        "45003",
+        "45037",
+        "45065"
+      ],
+      "why": "Lexington County is the Republican counterweight to Richland across the Congaree and has become somewhat less lopsided (R+37.8 in 2012, R+33.5 in 2024). Aiken, on the South Carolina side of the Augusta metro and shaped by the Savannah River Site, has been a stable Republican county (R+26.6, then R+25.9); the smaller counties between them moved right."
+    },
+    {
+      "key": "charleston",
+      "name": "Charleston area",
+      "kind": "metro",
+      "fips": [
+        "45019",
+        "45015",
+        "45035"
+      ],
+      "why": "The state's fastest-diversifying metro: Charleston County votes Democratic (D+5.7 in 2024) and the college-educated coastal suburbs are competitive, while Berkeley and Dorchester remain Republican by mid-teens margins. Charleston County has moved toward Democrats since 2012 (from D+2.4) while the two suburban counties barely moved."
+    },
+    {
+      "key": "southern-lowcountry",
+      "name": "Hilton Head and southern Lowcountry",
+      "kind": "region",
+      "fips": [
+        "45013",
+        "45053",
+        "45029"
+      ],
+      "why": "Beaufort County's retirees, resort communities and the Marine Corps installations vote Republican by a steady mid-teens margin; fast-growing Jasper (Bluffton and Hardeeville spillover) flipped from D+15.8 in 2012 to R+9.6 in 2024 as newcomers outnumbered its older Black electorate. Colleton made the same switch."
+    },
+    {
+      "key": "grand-strand",
+      "name": "Grand Strand",
+      "kind": "region",
+      "fips": [
+        "45051",
+        "45043"
+      ],
+      "why": "Myrtle Beach and the coast south to Georgetown, driven by tourism and a large inflow of retirees. Horry now casts over 8% of the state vote and has become more Republican as it has grown (R+29.6 in 2012, R+38.5 in 2024)."
+    },
+    {
+      "key": "pee-dee",
+      "name": "Pee Dee",
+      "kind": "region",
+      "fips": [
+        "45041",
+        "45031",
+        "45025",
+        "45069",
+        "45033",
+        "45067"
+      ],
+      "why": "The tobacco and textile country of the northeast, centered on Florence, with a Black population of 30% to 55% in every county. It was close to even in 2012 and has moved steadily toward Republicans: Darlington, Dillon and Chesterfield all shifted by double digits."
+    },
+    {
+      "key": "black-belt",
+      "name": "I-95 corridor Black Belt",
+      "kind": "special",
+      "fips": [
+        "45075",
+        "45085",
+        "45027",
+        "45089",
+        "45061",
+        "45017",
+        "45009",
+        "45005",
+        "45049",
+        "45011"
+      ],
+      "why": "Rural, heavily Black counties along and near I-95 that anchor the Democratic vote outside the cities, with Orangeburg (60.7% Black) and Sumter the largest. Every county here was more Democratic in 2012 than in 2024, as population loss and lower turnout cut margins."
+    }
+  ],
+  "notes": "Nine areas. Judgement calls: (1) Fairfield is majority Black and Democratic but does not touch the I-95 group, so it sits with Richland as part of Columbia (same metro, same lean). (2) Horry and Georgetown are 'usually included' in the Pee Dee by Wikipedia; they are split off as the Grand Strand because they vote and grow very differently (Horry R+38.5 versus Florence R+8.0). (3) Sumter, Lee and Clarendon are 'rarely included' Pee Dee counties and Williamsburg 'usually included'; all four go to the Black Belt group on their numbers. (4) Barnwell (R+10.9, 42.8% Black, D+5.3 in 2012) could sit with Aiken instead (Savannah River Site); kept in the Black Belt because it moved like those counties. (5) Colleton is placed with Beaufort/Jasper rather than Charleston. (6) Aiken, Edgefield and McCormick (the Augusta side, 4.2% of the vote, lean close to Lexington's) are merged with the Columbia suburbs to stay at nine areas; they could stand alone as 'Aiken and the Savannah River'. McCormick is listed as Upstate by some maps. (7) Greenwood and Abbeville follow the ten-county Upstate definition; Newberry and Saluda go with the Columbia suburbs. (8) Calhoun (R+11.9, 39% Black) is in the Columbia metro but sits with Orangeburg; a case exists for the Columbia suburbs. The Upstate (about 29% of the vote) was kept whole; it could be cut into Greenville-Spartanburg and the outer counties. Fetch failures: the SCDOT regions PDF came back unreadable, so the SC DOT county grouping is not used.",
+  "sources": [
+    {
+      "title": "Upstate South Carolina - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Upstate_South_Carolina",
+      "used_for": "ten-county Upstate definition"
+    },
+    {
+      "title": "Pee Dee - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Pee_Dee",
+      "used_for": "always / usually / rarely included Pee Dee counties"
+    },
+    {
+      "title": "South Carolina Region By Region: Mapping the Politics of the Palmetto State (ABC News)",
+      "url": "https://goodmorningamerica.com/news/story/south-carolina-region-region-mapping-politics-palmetto-state-37030246",
+      "used_for": "Upstate / Midlands / Lowcountry political character"
+    }
+  ]
+}

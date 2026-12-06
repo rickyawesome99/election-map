@@ -1,0 +1,215 @@
+{
+  "state": "MO",
+  "areas": [
+    {
+      "key": "st-louis-core",
+      "name": "St. Louis city and county",
+      "kind": "urban-core",
+      "fips": [
+        "29510",
+        "29189"
+      ],
+      "why": "The independent city (42 percent Black, D+65 in 2024) and St. Louis County, which has moved from D+14 in 2012 to D+23. Together they are the largest Democratic vote bank in the state."
+    },
+    {
+      "key": "st-louis-collar",
+      "name": "St. Charles and St. Louis exurbs",
+      "kind": "exurbs",
+      "fips": [
+        "29183",
+        "29099",
+        "29071",
+        "29113",
+        "29219"
+      ],
+      "why": "The Republican counties around St. Louis. St. Charles (43 percent college) has edged toward Democrats, from R+26 in 2016 to R+17, while blue-collar Jefferson went from R+13 in 2012 to R+37 and Franklin, Lincoln and Warren moved the same way."
+    },
+    {
+      "key": "kansas-city",
+      "name": "Kansas City (Jackson County)",
+      "kind": "urban-core",
+      "fips": [
+        "29095"
+      ],
+      "why": "Kansas City proper and its eastern suburbs; steadily Democratic, by 17 to 20 points in the 2012, 2016 and 2024 presidential elections."
+    },
+    {
+      "key": "kansas-city-suburbs",
+      "name": "Kansas City suburbs and exurbs",
+      "kind": "suburbs",
+      "fips": [
+        "29047",
+        "29165",
+        "29037",
+        "29107",
+        "29177",
+        "29049",
+        "29025",
+        "29013",
+        "29101"
+      ],
+      "why": "The Northland counties, Clay and Platte, have moved from R+8 and R+14 in 2012 to R+6 and R+3 and are now the closest counties in the state. Cass and the outer metro counties vote Republican by 30 to 60 points."
+    },
+    {
+      "key": "mid-missouri",
+      "name": "Mid-Missouri",
+      "kind": "region",
+      "fips": [
+        "29019",
+        "29051",
+        "29027",
+        "29053",
+        "29089",
+        "29135",
+        "29151",
+        "29007",
+        "29175",
+        "29195",
+        "29159"
+      ],
+      "why": "Columbia's Boone County (University of Missouri, 52 percent college) has moved from D+3 in 2012 to D+10; Jefferson City and the old Little Dixie farm counties around it are solidly Republican."
+    },
+    {
+      "key": "southwest",
+      "name": "Springfield and southwest Missouri",
+      "kind": "region",
+      "fips": [
+        "29077",
+        "29043",
+        "29225",
+        "29167",
+        "29059",
+        "29097",
+        "29145",
+        "29213",
+        "29209",
+        "29109",
+        "29009",
+        "29119",
+        "29011",
+        "29057",
+        "29039",
+        "29217"
+      ],
+      "why": "Springfield, Joplin and Branson: the traditional Republican heartland of the state, Republican by about 40 points or more already in 2012 outside Greene County. Greene itself has narrowed slightly, from R+27 in 2016 to R+21."
+    },
+    {
+      "key": "ozarks",
+      "name": "The Ozarks and Lake of the Ozarks",
+      "kind": "rural",
+      "fips": [
+        "29029",
+        "29131",
+        "29141",
+        "29105",
+        "29169",
+        "29161",
+        "29125",
+        "29073",
+        "29055",
+        "29065",
+        "29215",
+        "29229",
+        "29067",
+        "29153",
+        "29091",
+        "29149",
+        "29203",
+        "29085",
+        "29015",
+        "29185",
+        "29083"
+      ],
+      "why": "The south-central hill counties from the lake resorts through Rolla and Fort Leonard Wood to West Plains. Overwhelmingly white, low college attainment, and mostly Republican by 50 to 75 points, with most counties up 15 to 40 points since 2012."
+    },
+    {
+      "key": "southeast",
+      "name": "Southeast Missouri and the Bootheel",
+      "kind": "region",
+      "fips": [
+        "29031",
+        "29017",
+        "29157",
+        "29186",
+        "29187",
+        "29221",
+        "29093",
+        "29123",
+        "29179",
+        "29223",
+        "29023",
+        "29181",
+        "29035",
+        "29207",
+        "29201",
+        "29133",
+        "29143",
+        "29069",
+        "29155"
+      ],
+      "why": "Cape Girardeau, the Lead Belt mining counties and the cotton-growing Bootheel, which has rural Missouri's largest Black population. The Lead Belt and Bootheel were long Democratic; Washington, Iron and Ste. Genevieve went from Republican margins under 20 points in 2012 to 45 to 65 points in 2024."
+    },
+    {
+      "key": "north",
+      "name": "Northern Missouri",
+      "kind": "rural",
+      "fips": [
+        "29021",
+        "29003",
+        "29063",
+        "29147",
+        "29005",
+        "29087",
+        "29075",
+        "29227",
+        "29081",
+        "29061",
+        "29079",
+        "29129",
+        "29117",
+        "29033",
+        "29115",
+        "29211",
+        "29171",
+        "29041",
+        "29121",
+        "29001",
+        "29197",
+        "29199",
+        "29103",
+        "29045",
+        "29111",
+        "29205",
+        "29127",
+        "29173",
+        "29137",
+        "29163",
+        "29139"
+      ],
+      "why": "St. Joseph, Hannibal, Kirksville and the farm counties north of the Missouri River. Republican by 50 to 70 points in most counties; St. Joseph's Buchanan County went from R+9 in 2012 to R+28."
+    }
+  ],
+  "notes": "Judgement calls: (1) St. Charles was merged with Jefferson, Franklin, Lincoln and Warren to stay at nine areas although it is moving the opposite way from them; splitting it out (7.6 percent alone) is a reasonable alternative. (2) Kansas City's outer metro counties and Johnson (Warrensburg) were attached to Clay/Platte/Cass rather than made a separate west-central area; Clay and Platte differ sharply from the rest of that group. (3) Saline and Pettis (Sedalia) are placed in Mid-Missouri; Henry, St. Clair and Benton in the Ozarks; Montgomery, Pike, Monroe (Little Dixie by some lists) in northern Missouri. (4) The strict three-county Bootheel is under 1 percent of the vote so it is combined with Cape Girardeau and the Lead Belt; Crawford, Dent, Shannon (partly lead district) are kept in the Ozarks. (5) Mid-Missouri mixes D+14 Boone with R+69 Osage; Boone alone would be 3 percent. Web research was partial: several pages (FiveThirtyEight archive, Missouri Independent, Axios) redirected or returned 403, so county lists lean on the packet and on Wikipedia/270toWin pages that did open.",
+  "sources": [
+    {
+      "title": "Little Dixie (Missouri) - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Little_Dixie_(Missouri)",
+      "used_for": "county lists for Little Dixie (Audrain, Boone, Callaway, Chariton, Howard, Randolph, Saline and others)"
+    },
+    {
+      "title": "Missouri Bootheel - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Missouri_Bootheel",
+      "used_for": "strict (Dunklin, New Madrid, Pemiscot) and broad Bootheel county lists, Black population, Democratic history"
+    },
+    {
+      "title": "Southeast Missouri Lead District - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Southeast_Missouri_Lead_District",
+      "used_for": "Lead Belt county list"
+    },
+    {
+      "title": "The Road to 270: Missouri - 270toWin",
+      "url": "https://www.270towin.com/news/2020/06/08/the-road-to-270-missouri_1036.html",
+      "used_for": "regional framing: urban core, suburbs, Lead Belt, Bootheel, Ozarks/southwest"
+    }
+  ]
+}

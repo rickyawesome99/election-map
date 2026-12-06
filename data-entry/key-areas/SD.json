@@ -1,0 +1,148 @@
+{
+  "state": "SD",
+  "areas": [
+    {
+      "key": "sioux-falls",
+      "name": "Sioux Falls",
+      "kind": "urban-core",
+      "fips": [
+        "46099"
+      ],
+      "why": "Minnehaha County casts 22% of the state's vote and is the least Republican large county (R+12.7 in 2024). It is where Democrats' statewide vote is concentrated."
+    },
+    {
+      "key": "sioux-falls-suburbs",
+      "name": "Lincoln County and Sioux Falls suburbs",
+      "kind": "suburbs",
+      "fips": [
+        "46083",
+        "46125",
+        "46087"
+      ],
+      "why": "The fast-growing south side of the Sioux Falls metro. Lincoln County has the state's highest income and a 44% college share yet votes R+26.5, twice as Republican as Minnehaha; Turner and McCook are farm-and-commuter counties around R+50."
+    },
+    {
+      "key": "northeast",
+      "name": "Northeast and the I-29 corridor",
+      "kind": "region",
+      "fips": [
+        "46013",
+        "46029",
+        "46011",
+        "46079",
+        "46101",
+        "46109",
+        "46051",
+        "46037",
+        "46091",
+        "46039",
+        "46057",
+        "46025",
+        "46115",
+        "46045",
+        "46089",
+        "46049",
+        "46077",
+        "46097"
+      ],
+      "why": "Aberdeen, Watertown, Brookings (South Dakota State) and the glacial-lakes farm counties: the state's former Democratic farm belt. Day, Marshall and Roberts voted for Obama in 2012 and Brown and Brookings were within 7 points; all were R+17 to R+31 in 2024."
+    },
+    {
+      "key": "southeast",
+      "name": "Southeast",
+      "kind": "region",
+      "fips": [
+        "46135",
+        "46127",
+        "46027",
+        "46009",
+        "46067",
+        "46023",
+        "46043"
+      ],
+      "why": "The Missouri River corner: Yankton, Vermillion (University of South Dakota) and the Sioux City commuter county of Union. Clay is the only county outside the reservations that votes Democratic (D+6.5 in 2024); the rest runs R+25 to R+72."
+    },
+    {
+      "key": "central",
+      "name": "Pierre, Huron and Mitchell",
+      "kind": "region",
+      "fips": [
+        "46065",
+        "46035",
+        "46005",
+        "46119",
+        "46069",
+        "46059",
+        "46107",
+        "46129",
+        "46021",
+        "46073",
+        "46111",
+        "46003",
+        "46061",
+        "46015"
+      ],
+      "why": "The James River valley towns and the east bank of the Missouri around the capital. The western half of East River votes more like West River than like Sioux Falls: Davison and Beadle were about R+20 in 2012 and about R+40 in 2024."
+    },
+    {
+      "key": "black-hills",
+      "name": "Rapid City and the Black Hills",
+      "kind": "region",
+      "fips": [
+        "46103",
+        "46093",
+        "46081",
+        "46033",
+        "46047",
+        "46019"
+      ],
+      "why": "Rapid City, Ellsworth Air Force Base, and the tourism, retirement and mining towns of the Hills: nearly a quarter of the state's vote. Steadily Republican with little movement since 2012 (Pennington R+29.5 then, R+26.4 in 2024), unlike East River's sharp shift."
+    },
+    {
+      "key": "west-river-plains",
+      "name": "West River plains",
+      "kind": "rural",
+      "fips": [
+        "46063",
+        "46105",
+        "46055",
+        "46075",
+        "46117",
+        "46085",
+        "46123",
+        "46053",
+        "46095",
+        "46007",
+        "46071"
+      ],
+      "why": "Ranch country west of the Missouri outside the Hills and the reservation cores. Home to the state's most Republican counties (Harding R+86.1, Haakon R+79.9); Mellette, Bennett and Jackson have Native majorities but vote Republican on low turnout."
+    },
+    {
+      "key": "reservations",
+      "name": "Reservation counties",
+      "kind": "special",
+      "fips": [
+        "46102",
+        "46121",
+        "46041",
+        "46137",
+        "46031",
+        "46017"
+      ],
+      "why": "Pine Ridge, Rosebud, Cheyenne River, Standing Rock and Crow Creek. Oglala Lakota (D+70.6) and Todd (D+50.5) are the most Democratic counties in the state, but margins have fallen since 2012 everywhere, and Corson and Ziebach, Democratic in 2012, voted narrowly Republican in 2024."
+    }
+  ],
+  "notes": "Judgement calls: (1) The reservation area is the six counties that are 70%+ Native and Democratic or close to it; Bennett, Mellette and Jackson (about 35% white, R+20 to R+35) are left in the West River plains because they vote Republican, and Roberts (Sisseton), Charles Mix (Yankton Sioux) and Lyman (Lower Brule) stay with their geographic regions. A reviewer may prefer to move Bennett, Mellette and Jackson in. Buffalo is east of the Missouri, so the area is not contiguous. (2) Brookings, Lake, Moody, Kingsbury and Miner are east-central rather than strictly northeast; they are joined to the northeast because they share its ex-Democratic farm-belt movement, and a separate Brookings area would be about 6.5%. (3) The line between 'Northeast' and 'Pierre, Huron and Mitchell' roughly follows the James River idea but Spink, Faulk, Edmunds and McPherson could go either way. (4) Sioux Falls is split from Lincoln County because the two differ by about 14 points of lean; merged, the metro would be 32% of the vote. (5) Union is in the Sioux City metro and is placed in the Southeast, not the Sioux Falls suburbs. Eight areas is more than the 3-6 suggested for small states; merging the suburbs into Sioux Falls and the West River plains into the Black Hills would give six.",
+  "sources": [
+    {
+      "title": "West River (South Dakota) - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/West_River_(South_Dakota)",
+      "used_for": "East River / West River divide at the Missouri; West River's white voters more Republican, reservations west of the river strongly Democratic"
+    },
+    {
+      "title": "South Dakota: White voters v. Native residents - Battleground (Substack)",
+      "url": "https://battleground.substack.com/p/the-fifty-south-dakota-2020",
+      "used_for": "East River farming vs. West River ranching split; every Biden county except Clay is Native-majority; low reservation turnout"
+    }
+  ]
+}

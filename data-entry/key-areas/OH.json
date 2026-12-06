@@ -1,0 +1,186 @@
+{
+  "state": "OH",
+  "areas": [
+    {
+      "key": "cleveland",
+      "name": "Cleveland",
+      "kind": "urban-core",
+      "fips": [
+        "39035"
+      ],
+      "why": "Cuyahoga County is the Democrats' largest margin in the state, with the largest Black share of any big county (28.5%). Its presidential margin has slipped from D+39.8 in 2012 to D+31.5 in 2024."
+    },
+    {
+      "key": "cleveland-suburbs",
+      "name": "Cleveland suburbs and exurbs",
+      "kind": "suburbs",
+      "fips": [
+        "39093",
+        "39085",
+        "39103",
+        "39055"
+      ],
+      "why": "The ring around Cuyahoga: Lorain, Lake, Medina and Geauga. Industrial Lorain went from D+15.4 in 2012 to R+5.7 in 2024 and Lake from R+0.9 to R+14.3, while wealthier Medina and Geauga were already Republican."
+    },
+    {
+      "key": "akron-canton-youngstown",
+      "name": "Akron, Canton and Youngstown",
+      "kind": "region",
+      "fips": [
+        "39153",
+        "39151",
+        "39133",
+        "39099",
+        "39155",
+        "39029",
+        "39007"
+      ],
+      "why": "The industrial northeast outside Cleveland: Summit, Stark and Portage with the Mahoning Valley and Ashtabula. Once the Democrats' union base, it is where the party lost the most ground after 2012; Trumbull and Mahoning both flipped to Republicans, and only Summit still leans Democratic."
+    },
+    {
+      "key": "columbus",
+      "name": "Columbus",
+      "kind": "urban-core",
+      "fips": [
+        "39049"
+      ],
+      "why": "Franklin County is now the state's largest county by votes and the one big county still moving toward Democrats over the long run (D+22.8 in 2012, D+28.4 in 2024), driven by the state capital, Ohio State and a growing, diverse population."
+    },
+    {
+      "key": "columbus-suburbs",
+      "name": "Columbus suburbs and exurbs",
+      "kind": "suburbs",
+      "fips": [
+        "39041",
+        "39089",
+        "39045",
+        "39159",
+        "39129",
+        "39097",
+        "39117"
+      ],
+      "why": "The fast-growing ring around Franklin County. Delaware, the best-educated county in Ohio (59.4% college), has gone from R+23.2 in 2012 to R+6.6 in 2024, while the outer counties such as Licking, Pickaway and Morrow have moved the other way."
+    },
+    {
+      "key": "cincinnati",
+      "name": "Cincinnati",
+      "kind": "urban-core",
+      "fips": [
+        "39061"
+      ],
+      "why": "Hamilton County was a Republican-leaning swing county and is now safely Democratic: D+6.3 in 2012, D+14.9 in 2024."
+    },
+    {
+      "key": "dayton-cincinnati-suburbs",
+      "name": "Dayton and the Cincinnati suburbs",
+      "kind": "region",
+      "fips": [
+        "39017",
+        "39165",
+        "39025",
+        "39113",
+        "39057",
+        "39109",
+        "39023",
+        "39135"
+      ],
+      "why": "Southwest Ohio outside Hamilton County: Butler, Warren and Clermont, the state's largest Republican suburban bloc, and the Dayton area up the Miami Valley, where Montgomery County is close to even and its neighbours are strongly Republican."
+    },
+    {
+      "key": "toledo-lakeshore",
+      "name": "Toledo and the Lake Erie shore",
+      "kind": "region",
+      "fips": [
+        "39095",
+        "39173",
+        "39123",
+        "39143",
+        "39043",
+        "39051"
+      ],
+      "why": "Toledo and the western lakeshore counties voted for Obama in 2012 and have swung hard since: Lucas from D+31.7 to D+12.6, Wood from D+4.8 to R+10.2, Erie from D+12.3 to R+14.1, Sandusky from D+2.7 to R+30.9."
+    },
+    {
+      "key": "western-north-central",
+      "name": "Western and north central farm country",
+      "kind": "rural",
+      "fips": [
+        "39063",
+        "39003",
+        "39037",
+        "39011",
+        "39149",
+        "39107",
+        "39091",
+        "39021",
+        "39137",
+        "39039",
+        "39171",
+        "39069",
+        "39161",
+        "39065",
+        "39175",
+        "39125",
+        "39147",
+        "39033",
+        "39101",
+        "39077",
+        "39139",
+        "39169",
+        "39005",
+        "39083",
+        "39075"
+      ],
+      "why": "Farm counties and small factory cities (Lima, Findlay, Mansfield, Wooster) that were Republican long before 2016 and are now the party's deepest base: Mercer, Putnam, Darke, Shelby, Auglaize and Holmes all sit above R+60."
+    },
+    {
+      "key": "appalachian-ohio",
+      "name": "Appalachian southeast Ohio",
+      "kind": "rural",
+      "fips": [
+        "39001",
+        "39009",
+        "39013",
+        "39015",
+        "39019",
+        "39031",
+        "39053",
+        "39059",
+        "39067",
+        "39071",
+        "39073",
+        "39079",
+        "39081",
+        "39087",
+        "39105",
+        "39111",
+        "39115",
+        "39119",
+        "39121",
+        "39127",
+        "39131",
+        "39141",
+        "39145",
+        "39157",
+        "39163",
+        "39167",
+        "39027",
+        "39047"
+      ],
+      "why": "The hill and Ohio River counties, once coal, steel and union country that split evenly: Pike was tied in 2012 and R+53.7 in 2024, Belmont went from R+8.2 to R+47.3, Monroe from R+7.6 to R+59.8. Athens (Ohio University) is the only Democratic county."
+    }
+  ],
+  "notes": "Twelve areas, above the usual 5-9; Ohio has eight separate metros of 3%+ and each area here holds at least 4.4% of the vote. If fewer are wanted, the cleanest merges are Akron-Canton with the Mahoning Valley (one Northeast Ohio industrial belt) or Cincinnati with its suburbs. Judgement calls: (1) Ashtabula is in the Cleveland metro on paper but is placed with the Mahoning Valley because it votes and moves like Trumbull (D+12.8 in 2012, R+28.4 in 2024) rather than like Lake or Geauga. (2) Lorain is kept in the Cleveland ring although it is industrial and behaves more like Akron/Youngstown. (3) Appalachian Ohio follows the Appalachian Regional Commission's 32 counties, minus Mahoning, Trumbull, Columbiana and Ashtabula (Mahoning Valley), Clermont (Cincinnati suburb) and Holmes (Amish country, placed with Wayne in north central), plus Clinton and Fayette, two non-ARC rural counties in the south that have no other home and vote like Highland next door. Brown is ARC and in the Cincinnati metro; placed in Appalachia because it votes R+58 like Adams and Highland, not like Clermont. (4) Perry and Hocking are Columbus-metro outlying counties but ARC Appalachian and placed there. (5) The rural west and north central counties are merged into one area of about 11%; they could be split into a western farm belt (Lima/Findlay/Mercer) and north central (Mansfield/Wooster/Amish country), which lean the same. (6) Preble is placed with Dayton; Darke, Shelby and Champaign, sometimes called Miami Valley, are placed with the western farm counties. The University of Akron 'Five Ohios' paper could not be opened (file download); the Cleveland State chapter describing it was used instead. Reviewer change (10-area cap): merged Akron-Canton + Youngstown and the Mahoning Valley into Akron, Canton and Youngstown. Reviewer change (10-area cap): merged Cincinnati suburbs + Dayton and the Miami Valley into Dayton and the Cincinnati suburbs.",
+  "sources": [
+    {
+      "title": "Chapter 5 - Ohio's Two-Party System & Voter Behavior (Cleveland State University Pressbooks)",
+      "url": "https://pressbooks.ulib.csuohio.edu/statelocalgov/chapter/evaluating-voter-behavior-models-in-ohio-elections/",
+      "used_for": "The 'Five Ohios' regional model, and that urban Cincinnati moved Democratic while the Mahoning Valley and Ohio River blue-collar areas moved Republican"
+    },
+    {
+      "title": "Appalachian Ohio - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Appalachian_Ohio",
+      "used_for": "The Appalachian Regional Commission's 32-county list and the region's shift from split to Republican since 2016, Athens excepted"
+    }
+  ]
+}

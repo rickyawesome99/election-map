@@ -1,0 +1,160 @@
+{
+  "state": "NY",
+  "areas": [
+    {
+      "key": "manhattan",
+      "name": "Manhattan",
+      "kind": "urban-core",
+      "fips": [
+        "36061"
+      ],
+      "why": "The most Democratic and best-educated county in the state (64% college, D+64.8 in 2024). It moved far less than the rest of the city between 2016 and 2024."
+    },
+    {
+      "key": "outer-boroughs",
+      "name": "New York City outside Manhattan",
+      "kind": "urban-core",
+      "fips": [
+        "36047",
+        "36081",
+        "36005",
+        "36085"
+      ],
+      "why": "Brooklyn, Queens, the Bronx and Staten Island. The first three are the Democrats' largest vote bank in the state, though all three moved toward Republicans in 2024; Staten Island is the city's one Republican borough."
+    },
+    {
+      "key": "long-island",
+      "name": "Long Island",
+      "kind": "suburbs",
+      "fips": [
+        "36059",
+        "36103"
+      ],
+      "why": "Nassau and Suffolk are the state's largest suburban bloc and its main swing ground. Nassau went from D+5.9 in 2016 to R+4.2 in 2024 and Suffolk from R+6.8 to R+10.0."
+    },
+    {
+      "key": "lower-hudson",
+      "name": "Lower Hudson suburbs",
+      "kind": "suburbs",
+      "fips": [
+        "36119",
+        "36087",
+        "36079"
+      ],
+      "why": "The northern commuter suburbs. Westchester is solidly Democratic (D+26.3 in 2024), while Rockland flipped from D+6.2 in 2016 to R+11.8 in 2024 and Putnam is reliably Republican."
+    },
+    {
+      "key": "mid-hudson",
+      "name": "Mid-Hudson Valley",
+      "kind": "region",
+      "fips": [
+        "36071",
+        "36027",
+        "36111",
+        "36105"
+      ],
+      "why": "Orange, Dutchess, Ulster and Sullivan: small cities, exurbs and Catskill country beyond the commuter ring. Closely divided overall, with Ulster and Dutchess moving Democratic since 2016 while Orange and Sullivan moved Republican."
+    },
+    {
+      "key": "capital-region",
+      "name": "Capital Region",
+      "kind": "metro",
+      "fips": [
+        "36001",
+        "36091",
+        "36083",
+        "36093",
+        "36113",
+        "36115",
+        "36021",
+        "36039"
+      ],
+      "why": "Albany, Schenectady, Troy and Saratoga plus the upper Hudson counties around them. Albany County is strongly Democratic and Saratoga and Rensselaer both moved from narrowly Republican in 2016 to narrowly Democratic in 2024."
+    },
+    {
+      "key": "central-north",
+      "name": "Central New York and North Country",
+      "kind": "region",
+      "fips": [
+        "36019",
+        "36031",
+        "36033",
+        "36041",
+        "36045",
+        "36049",
+        "36089",
+        "36067",
+        "36075",
+        "36053",
+        "36011",
+        "36023",
+        "36065",
+        "36043",
+        "36035",
+        "36057",
+        "36077",
+        "36095"
+      ],
+      "why": "Syracuse, Utica and the Mohawk Valley, plus the sparsely populated Adirondack and St. Lawrence counties to the north. Onondaga (Syracuse) leans Democratic; most of the rest is Republican, including North Country counties that voted for Obama in 2012."
+    },
+    {
+      "key": "rochester-finger-lakes",
+      "name": "Rochester and the Finger Lakes",
+      "kind": "metro",
+      "fips": [
+        "36055",
+        "36069",
+        "36117",
+        "36051",
+        "36037",
+        "36121",
+        "36073",
+        "36099",
+        "36123"
+      ],
+      "why": "Monroe County (Rochester) is Democratic and has edged further that way since 2016 (D+15.0 to D+19.1); the farm counties around it, such as Wyoming, Orleans and Genesee, are among the most Republican in the state."
+    },
+    {
+      "key": "western-ny",
+      "name": "Buffalo and Western New York",
+      "kind": "metro",
+      "fips": [
+        "36029",
+        "36063",
+        "36013",
+        "36009",
+        "36003"
+      ],
+      "why": "Erie County (Buffalo) is the upstate Democratic anchor at D+9.7 in 2024; Niagara and the rural counties down to the Pennsylvania line are Republican."
+    },
+    {
+      "key": "southern-tier",
+      "name": "Southern Tier",
+      "kind": "region",
+      "fips": [
+        "36007",
+        "36109",
+        "36101",
+        "36015",
+        "36107",
+        "36025",
+        "36017",
+        "36097"
+      ],
+      "why": "The counties along the Pennsylvania border from Corning and Elmira to Binghamton. Republican outside two exceptions: Tompkins (Ithaca and Cornell, D+50.6 in 2024) and closely divided Broome."
+    }
+  ],
+  "notes": "Upstate groupings follow the New York State Department of Labor's ten labor-market regions (same as the state economic development regions) with three changes: (1) the Hudson Valley region is split into the Lower Hudson suburbs (Westchester, Rockland, Putnam, all in the New York metro) and the Mid-Hudson Valley (Orange, Dutchess, Ulster, Sullivan); (2) Central New York and the Mohawk Valley are merged, since the Mohawk Valley alone is about 2.5% of the vote; (3) New York City is split three ways. Judgement calls: Columbia and Greene are kept in the Capital Region as the state has them, though Columbia (D+14.7 in 2024, up from D+5.0 in 2016) votes and moves like Ulster and could go to the Mid-Hudson. Schoharie is in the federal Albany metro but the state puts it in the Mohawk Valley; left there. Warren and Washington (Glens Falls) are sometimes called North Country; left in the Capital Region. Tompkins sits in the Southern Tier although it leans 70+ points away from its neighbours; it is too small (0.56%) to stand alone. Staten Island (2.41%) and the North Country (2.17%) are under the 3% guide but are both named, distinct places. Brooklyn, Queens and the Bronx are kept as one area (23% of the vote) to stay within 12 areas; it could be split by borough. Siena's crosstabs only use NYC / Suburbs / Upstate and I could not find its county definition; the Franklin & Marshall and Siena PDFs did not yield county lists. Reviewer change (10-area cap): merged Brooklyn, Queens and the Bronx + Staten Island into New York City outside Manhattan. Reviewer change (10-area cap): merged North Country + Central New York and Mohawk Valley into Central New York and North Country.",
+  "sources": [
+    {
+      "title": "New York State Geography (NYS Department of Labor)",
+      "url": "https://dol.ny.gov/new-york-state-geography",
+      "used_for": "County lists for the ten labor-market regions used as the base for the upstate areas"
+    },
+    {
+      "title": "Downstate New York (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Downstate_New_York",
+      "used_for": "No agreed upstate/downstate line; Lower Hudson treated as downstate, Mid and Upper Hudson as upstate"
+    }
+  ]
+}

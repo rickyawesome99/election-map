@@ -1,0 +1,40 @@
+{
+  "state": "DE",
+  "areas": [
+    {
+      "key": "new-castle",
+      "name": "New Castle County",
+      "kind": "metro",
+      "fips": [
+        "10003"
+      ],
+      "why": "Wilmington and its suburbs, part of the Philadelphia metro and more than half the state vote. The Democratic base at D+32.6 in 2024."
+    },
+    {
+      "key": "kent",
+      "name": "Kent County",
+      "kind": "region",
+      "fips": [
+        "10001"
+      ],
+      "why": "Dover and central Delaware, the state's swing county: R+4.9 in 2016 and D+2.0 in 2024."
+    },
+    {
+      "key": "sussex",
+      "name": "Sussex County",
+      "kind": "region",
+      "fips": [
+        "10005"
+      ],
+      "why": "The beaches, retirees and poultry country of southern Delaware. The Republican county, though the margin has narrowed from R+22.0 in 2016 to R+11.0 in 2024."
+    }
+  ],
+  "notes": "Delaware has three counties and each is its own conventional political unit. The local shorthand is 'above the canal' versus 'below the canal' (the C&D Canal cuts across southern New Castle County), which cannot be drawn with whole counties. Kent and Sussex could be pooled as 'Downstate' (46% of the vote), but they lean in opposite directions.",
+  "sources": [
+    {
+      "title": "The Road to 270: Delaware (270toWin)",
+      "url": "https://www.270towin.com/news/2020/05/18/the-road-to-270-delaware_1025.html",
+      "used_for": "New Castle as the Democratic core, Kent as the only swing county, Sussex as the rural Republican county"
+    }
+  ]
+}

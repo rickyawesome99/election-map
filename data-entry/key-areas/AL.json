@@ -1,0 +1,160 @@
+{
+  "state": "AL",
+  "areas": [
+    {
+      "key": "birmingham",
+      "name": "Birmingham",
+      "kind": "urban-core",
+      "fips": [
+        "01073"
+      ],
+      "why": "Jefferson County is the state's largest pool of votes and its biggest Democratic one, 42.1% Black with Birmingham's close-in suburbs trending Democratic. Its margin has grown from D+6.0 in 2012 to D+10.4 in 2024."
+    },
+    {
+      "key": "birmingham-suburbs",
+      "name": "Birmingham suburbs and exurbs",
+      "kind": "exurbs",
+      "fips": [
+        "01117",
+        "01115",
+        "01009",
+        "01127",
+        "01021",
+        "01007"
+      ],
+      "why": "The ring around Jefferson County. Shelby, the affluent suburban county, is still heavily Republican but has moved 15 points toward Democrats since 2012 (R+55.5 to R+40.9); the outer counties are among the most Republican in the state, and former coal county Walker moved right."
+    },
+    {
+      "key": "tennessee-valley",
+      "name": "Huntsville and the Tennessee Valley",
+      "kind": "region",
+      "fips": [
+        "01089",
+        "01083",
+        "01103",
+        "01077",
+        "01033",
+        "01079"
+      ],
+      "why": "Huntsville's aerospace and defense economy has made Madison County the fastest-moving place in Alabama, from R+18.6 in 2012 to R+9.0 in 2024. Downriver, Decatur and the Shoals (Lauderdale, Colbert) are old TVA and union country that has moved hard the other way."
+    },
+    {
+      "key": "north-hills",
+      "name": "North Alabama hill country",
+      "kind": "rural",
+      "fips": [
+        "01043",
+        "01095",
+        "01049",
+        "01071",
+        "01055",
+        "01019",
+        "01133",
+        "01093",
+        "01075",
+        "01057",
+        "01059"
+      ],
+      "why": "Sand Mountain, Gadsden and the Appalachian hill counties: almost entirely white, and the most Republican part of the state, with margins of 55 to 84 points in 2024. Counties such as Jackson, Franklin and Etowah shifted 17 to 33 points toward Republicans after 2012."
+    },
+    {
+      "key": "east-alabama",
+      "name": "East Alabama",
+      "kind": "region",
+      "fips": [
+        "01015",
+        "01121",
+        "01029",
+        "01027",
+        "01111",
+        "01037",
+        "01123",
+        "01017",
+        "01081"
+      ],
+      "why": "The Piedmont counties along the Georgia line, from Anniston south through the old textile towns to Auburn-Opelika. Lee County (Auburn University) is the growing and less Republican end at R+27.8; the mill and rural counties have all moved right since 2012."
+    },
+    {
+      "key": "montgomery-suburbs",
+      "name": "Montgomery suburbs",
+      "kind": "suburbs",
+      "fips": [
+        "01051",
+        "01001"
+      ],
+      "why": "Prattville, Millbrook and Wetumpka: the white-flight suburbs north of the capital, home to many state and Maxwell Air Force Base workers. Both counties voted Republican by 46 to 52 points in 2012 and again in 2024."
+    },
+    {
+      "key": "black-belt",
+      "name": "Black Belt",
+      "kind": "special",
+      "fips": [
+        "01101",
+        "01047",
+        "01085",
+        "01087",
+        "01011",
+        "01131",
+        "01105",
+        "01065",
+        "01063",
+        "01119",
+        "01091",
+        "01023",
+        "01107",
+        "01013",
+        "01113",
+        "01005",
+        "01025",
+        "01099",
+        "01035"
+      ],
+      "why": "The band of majority-Black and near-majority-Black counties across the middle of the state, including the city of Montgomery, Selma and Tuskegee: the Democratic base outside Birmingham. Montgomery County has grown more Democratic (D+24.3 to D+30.7) while the shrinking rural counties have all become less so."
+    },
+    {
+      "key": "tuscaloosa",
+      "name": "Tuscaloosa",
+      "kind": "metro",
+      "fips": [
+        "01125"
+      ],
+      "why": "The University of Alabama and the Mercedes plant make Tuscaloosa County a mid-sized metro that votes well to the left of its white rural neighbours but to the right of the Black Belt counties south of it (R+20.4 in 2024, little changed from R+17.4 in 2012)."
+    },
+    {
+      "key": "gulf-coast",
+      "name": "Mobile and the Gulf Coast",
+      "kind": "region",
+      "fips": [
+        "01097",
+        "01003",
+        "01129",
+        "01053"
+      ],
+      "why": "Mobile County is a port city that is more than a third Black and votes Republican by a modest margin; Baldwin, across the bay, is a booming retirement and beach county that gives Republicans margins near 58 points and now casts over 5% of the state vote."
+    },
+    {
+      "key": "wiregrass",
+      "name": "Wiregrass",
+      "kind": "region",
+      "fips": [
+        "01069",
+        "01045",
+        "01031",
+        "01061",
+        "01067",
+        "01039",
+        "01109",
+        "01041"
+      ],
+      "why": "The southeast corner around Dothan, Enterprise and Fort Novosel (formerly Fort Rucker): peanut farming, the Army and a strongly Republican white majority. Margins run from the mid-40s to the 70s outside Pike County (Troy University)."
+    }
+  ],
+  "notes": "Ten areas, one above the usual 5-9; the two smallest (Montgomery suburbs 3.1%, Tuscaloosa 3.8%) are the merge candidates if nine are wanted: Autauga/Elmore could rejoin Montgomery as a 'Montgomery area' metro (but Montgomery D+31 and the suburbs R+46 to R+52 pull in opposite directions), and Tuscaloosa has no natural partner (its metro area partners Hale, Greene and Pickens are Black Belt). Judgement calls: (1) Montgomery County is in the traditional 18-county Black Belt list and is kept there, which makes the area about 10.7% of the vote rather than a rural-only 6.7%. (2) Clarke, Monroe and Conecuh ('sometimes included' on Wikipedia; 42-45% Black, R+13 to R+23) are placed in the Black Belt rather than with Mobile; Escambia and Washington (also 'sometimes included') go with Mobile on their much more Republican numbers. (3) Pike and Crenshaw are in the traditional Black Belt list but placed in the Wiregrass (R+25 and R+55); Butler stays Black Belt. (4) Russell (Phenix City, a Columbus GA suburb, D+1.7) is kept in the Black Belt per the traditional list. (5) Jackson County lies in the Tennessee Valley but votes like Sand Mountain (R+71) so it is in the hill country; Morgan (R+53) is the reverse case and stays with the Valley because of Decatur. (6) Mobile (R+16) and Baldwin (R+58) are 42 points apart; they are kept together as the Gulf Coast, but could be two single-county areas. (7) Lee County (Auburn) anchors East Alabama rather than standing alone. Fetch failures: the Alabama statute page listing communities of interest (Wiregrass nine counties) returned HTTP 429 and was only seen as a search snippet; it is not cited.",
+  "sources": [
+    {
+      "title": "Black Belt (region of Alabama) - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Black_Belt_(region_of_Alabama)",
+      "used_for": "traditional 18-county Black Belt list and the five 'sometimes included' counties"
+    }
+  ]
+}

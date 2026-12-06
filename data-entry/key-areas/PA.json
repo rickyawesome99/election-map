@@ -1,0 +1,157 @@
+{
+  "state": "PA",
+  "areas": [
+    {
+      "key": "philadelphia",
+      "name": "Philadelphia",
+      "kind": "urban-core",
+      "fips": [
+        "42101"
+      ],
+      "why": "The state's Democratic base: D+58.8 in 2024, down from D+67.2 in 2016 as its margin has slipped."
+    },
+    {
+      "key": "collar-counties",
+      "name": "Philadelphia collar counties",
+      "kind": "suburbs",
+      "fips": [
+        "42091",
+        "42017",
+        "42045",
+        "42029"
+      ],
+      "why": "Montgomery, Delaware, Chester and Bucks, more than a fifth of the state vote. Well educated and the main source of Democratic gains since 2016, with Chester moving from D+9.5 to D+14.5; Bucks remains a true toss-up."
+    },
+    {
+      "key": "lehigh-valley-berks",
+      "name": "Lehigh Valley and Berks",
+      "kind": "small-metros",
+      "fips": [
+        "42077",
+        "42095",
+        "42011"
+      ],
+      "why": "Allentown, Bethlehem, Easton and Reading: post-industrial cities with large Hispanic populations (Lehigh 28%, Berks 25%). Lehigh and Northampton are bellwethers decided by a few points; Berks leans Republican."
+    },
+    {
+      "key": "northeast",
+      "name": "Northeast Pennsylvania",
+      "kind": "region",
+      "fips": [
+        "42069",
+        "42079",
+        "42089",
+        "42103",
+        "42127",
+        "42025",
+        "42131",
+        "42115",
+        "42107"
+      ],
+      "why": "Scranton, Wilkes-Barre, the anthracite coal counties and the Poconos. Historically Democratic working-class territory that moved sharply to Trump in 2016; Lackawanna and Monroe stay close while Luzerne and Schuylkill are now firmly Republican."
+    },
+    {
+      "key": "south-central",
+      "name": "South-central Pennsylvania",
+      "kind": "region",
+      "fips": [
+        "42071",
+        "42133",
+        "42043",
+        "42041",
+        "42075",
+        "42001",
+        "42055",
+        "42099"
+      ],
+      "why": "Harrisburg, Lancaster, York and the counties to the Maryland line. Traditionally Republican but growing and shifting Democratic: Cumberland went from R+18.1 in 2016 to R+9.4 in 2024, Lancaster from R+19.4 to R+15.9, and Dauphin is Democratic."
+    },
+    {
+      "key": "allegheny",
+      "name": "Pittsburgh (Allegheny County)",
+      "kind": "urban-core",
+      "fips": [
+        "42003"
+      ],
+      "why": "Pittsburgh and its inner suburbs, a tenth of the state vote. Democratic and moving more so (D+16.6 in 2016, D+20.3 in 2024), unlike the counties around it."
+    },
+    {
+      "key": "southwest",
+      "name": "Southwest Pennsylvania",
+      "kind": "exurbs",
+      "fips": [
+        "42129",
+        "42125",
+        "42019",
+        "42007",
+        "42051",
+        "42059",
+        "42073",
+        "42005",
+        "42021",
+        "42111",
+        "42063"
+      ],
+      "why": "The steel and coal counties ringing Pittsburgh, from Beaver and Butler through Westmoreland, Washington and Fayette to Johnstown. Once union Democratic, now Republican by 20 points or more in every county."
+    },
+    {
+      "key": "northwest",
+      "name": "Erie and the northwest",
+      "kind": "region",
+      "fips": [
+        "42049",
+        "42085",
+        "42039",
+        "42121",
+        "42123",
+        "42031",
+        "42053"
+      ],
+      "why": "Erie County is a statewide bellwether (R+1.6 in 2016, R+1.0 in 2024); the smaller manufacturing and rural counties south and east of it are strongly Republican."
+    },
+    {
+      "key": "central-t",
+      "name": "Central Pennsylvania (the T)",
+      "kind": "rural",
+      "fips": [
+        "42027",
+        "42013",
+        "42081",
+        "42097",
+        "42033",
+        "42037",
+        "42015",
+        "42009",
+        "42061",
+        "42065",
+        "42087",
+        "42117",
+        "42119",
+        "42109",
+        "42083",
+        "42035",
+        "42047",
+        "42067",
+        "42093",
+        "42105",
+        "42057",
+        "42113",
+        "42023"
+      ],
+      "why": "The rural Appalachian middle and northern tier, the most Republican part of the state, with many counties above R+40. The exception is Centre County (Penn State), which is narrowly Democratic."
+    }
+  ],
+  "notes": "Region scheme follows the usual seven-region split used by the Franklin & Marshall poll (Philadelphia & Southeast, Northeast, Allegheny & Southwest, Northwest, Central), with south-central and the Lehigh Valley broken out of Central and Northeast because they behave differently; F&M's topline lists the regions but not their counties, so county assignments on the borders are mine. Judgement calls: Berks is grouped with the Lehigh Valley (similar Hispanic small-city profile) rather than with south-central; Carbon is in the Allentown metro but is placed in the Northeast with the other coal counties (R+34.8, votes like Schuylkill, not Lehigh); Schuylkill is in the Northeast (anthracite region) though some put it in central PA; Cambria, Somerset and Indiana are placed in the Southwest (Johnstown coal-and-steel country) rather than the T; Columbia, Montour, Northumberland and Bradford are in the T rather than the Northeast; Franklin, Adams and Perry are in south-central though they are far more Republican than Dauphin or Cumberland. Erie (D+3 county lean) and Centre (D+4.6) are Democratic-leaning islands inside Republican areas; neither is big enough to stand alone (1.96% and 1.15%). 'The T' as used here is its rural core; in the loose sense it covers everything outside the Philadelphia and Pittsburgh areas.",
+  "sources": [
+    {
+      "title": "Franklin & Marshall College Poll, October 2025 topline",
+      "url": "https://www.fandmpoll.org/content/files/2025/10/KEYOCT25_Topline-2.pdf",
+      "used_for": "Names and sample shares of the poll's regions (no county lists)"
+    },
+    {
+      "title": "American Communities Project: Pennsylvania county reclassification",
+      "url": "https://americancommunities.org/?p=10475",
+      "used_for": "Lehigh Valley and south-central PA converging on the collar counties; southwest PA outside Allegheny converging on rural PA"
+    }
+  ]
+}

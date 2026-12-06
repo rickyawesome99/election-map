@@ -1,0 +1,58 @@
+{
+  "state": "IL",
+  "areas": [
+    {
+      "key": "chicago-cook",
+      "name": "Chicago and Cook County",
+      "kind": "urban-core",
+      "fips": ["17031"],
+      "why": "Cook County casts more than a third of the state's vote and is the Democrats' base; its margin is what decides statewide races. It has slipped from D+49.4 in 2012 to D+42.0 in 2024."
+    },
+    {
+      "key": "collar-counties",
+      "name": "Chicago collar counties",
+      "kind": "suburbs",
+      "fips": ["17043", "17097", "17197", "17089", "17111"],
+      "why": "DuPage, Lake, Will, Kane and McHenry were historically Republican and have shifted Democratic since 2008. DuPage went from D+1.1 in 2012 to D+13.3 in 2024 and Lake from D+8.3 to D+20.8; McHenry is the one that still votes Republican."
+    },
+    {
+      "key": "chicago-exurbs",
+      "name": "Chicago's outer ring",
+      "kind": "exurbs",
+      "fips": ["17093", "17037", "17063", "17091"],
+      "why": "The next ring out, where suburbia meets farm country. Fast-growing Kendall has flipped from R+3.3 in 2012 to D+1.5 in 2024 and DeKalb (Northern Illinois University) stays narrowly Democratic, while Grundy and Kankakee have moved about 20 points Republican."
+    },
+    {
+      "key": "northern-northwest",
+      "name": "Rockford and northwest Illinois",
+      "kind": "region",
+      "fips": ["17201", "17007", "17177", "17141", "17103", "17195", "17085", "17015", "17161", "17073", "17131", "17099", "17011", "17155"],
+      "why": "The manufacturing cities and river towns of the north and northwest: Rockford, the Quad Cities and the Illinois Valley. Much of it voted for Obama in 2012 and has swung Republican: Whiteside from D+17.5 to R+14.7, Rock Island from D+21.9 to D+9.6, LaSalle from R+0.4 to R+18.5."
+    },
+    {
+      "key": "central-illinois",
+      "name": "Central Illinois",
+      "kind": "region",
+      "fips": ["17167", "17019", "17113", "17143", "17179", "17115", "17001", "17183", "17095", "17029", "17203", "17105", "17057", "17021", "17137", "17075", "17135", "17107", "17109", "17173", "17147", "17067", "17041", "17023", "17045", "17039", "17149", "17187", "17053", "17139", "17129", "17125", "17123", "17061", "17017", "17169", "17071", "17175", "17171", "17009"],
+      "why": "Farm country dotted with mid-sized cities. The university and state-government counties are Democratic or close (Champaign D+24.1, McLean and Peoria narrowly Democratic, Sangamon R+5.0), and McLean has flipped from R+11.0 in 2012; the rural counties between them are R+40 or more."
+    },
+    {
+      "key": "metro-east",
+      "name": "Metro East",
+      "kind": "suburbs",
+      "fips": ["17119", "17163", "17133", "17027", "17083", "17117", "17005", "17013"],
+      "why": "The Illinois side of the St. Louis area. St. Clair County (East St. Louis, Belleville; 59.1% white) remains Democratic at D+7.9, down from D+14.4 in 2012, while Madison County, once a union Democratic county, went from R+1.4 to R+13.3."
+    },
+    {
+      "key": "southern-illinois",
+      "name": "Southern Illinois",
+      "kind": "rural",
+      "fips": ["17199", "17077", "17055", "17121", "17081", "17049", "17157", "17165", "17051", "17145", "17033", "17191", "17181", "17159", "17189", "17193", "17025", "17127", "17087", "17101", "17079", "17185", "17065", "17047", "17059", "17153", "17003", "17151", "17069", "17035"],
+      "why": "The old coal and farm country south of I-70, culturally closer to Kentucky than Chicago. Once home to conservative Democrats, it is now the most Republican part of the state; Franklin County went from R+16.8 in 2012 to R+50.6 in 2024. Jackson County (Southern Illinois University) is the lone Democratic county."
+    }
+  ],
+  "notes": "Judgement calls: (1) Cook County is 36.8% of the vote, above the ~35% guide, and cannot be split into Chicago and suburban Cook with whole counties. (2) The collar counties are kept as the conventional five (26%). Kendall, DeKalb, Grundy and Kankakee form a separate outer ring of 3.3%; Kendall now votes like Will and Kane and could be added to the collars, with the other three going to the northern or central areas. (3) Central Illinois (about 15%) spans counties from D+20 (Champaign) to R+60 (Iroquois). A non-contiguous 'downstate cities and universities' area (Champaign, McLean, Peoria, Sangamon, and so on) would be more uniform, but the geographic region is how the state is usually described; it also takes in western Illinois (Quincy, Galesburg, Macomb), which is only about 2% on its own. Knox, Warren, Fulton and Henderson were Obama counties and could go with the northwest group. (4) The line between central and southern Illinois is drawn roughly at I-70: Effingham, Cumberland, Fayette, Jasper, Crawford and everything south is Southern; Montgomery, Shelby, Clark and Coles are Central. (5) Metro East follows the St. Louis federal metro's Illinois counties, including rural Macoupin, Bond, Jersey, Calhoun and Clinton, which lean far more Republican than Madison and St. Clair. (6) LaSalle, Bureau and Putnam (the Illinois Valley) are placed with the northwest group because they share its Obama-to-Trump swing. The FiveThirtyEight 'political geography of Illinois' page no longer loads; the Illinois Issues and Axios pages turned up by search were not opened and are not listed.",
+  "sources": [
+    { "title": "Illinois is thought to be a blue state. So why is so much of the state so red? (WBEZ)", "url": "https://www.wbez.org/stories/the-political-battle-for-illinois-counties/a2ef057e-aa35-4e06-b86a-7a4cd6fdb3cc", "used_for": "The Cook / collar counties / downstate framing, the downstate Democratic pockets (Peoria, Rock Island, Champaign, Knox, DeKalb, Alexander), and southern Illinois's move from Democratic to Republican" }
+  ]
+}

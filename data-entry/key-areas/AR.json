@@ -1,0 +1,162 @@
+{
+  "state": "AR",
+  "areas": [
+    {
+      "key": "little-rock",
+      "name": "Little Rock (Pulaski County)",
+      "kind": "urban-core",
+      "fips": [
+        "05119"
+      ],
+      "why": "The capital county and the state's Democratic base: 37% Black, 38% college-educated, and D+22 in 2024, up from D+11.5 in 2012 while most of the state moved the other way."
+    },
+    {
+      "key": "little-rock-suburbs",
+      "name": "Little Rock suburbs",
+      "kind": "suburbs",
+      "fips": [
+        "05045",
+        "05053",
+        "05085",
+        "05105",
+        "05125"
+      ],
+      "why": "The mostly white commuter counties around Pulaski. Saline, Lonoke and Faulkner (Conway) vote Republican by 30 to 55 points and have barely moved since 2012."
+    },
+    {
+      "key": "northwest-arkansas",
+      "name": "Northwest Arkansas",
+      "kind": "metro",
+      "fips": [
+        "05007",
+        "05087",
+        "05143"
+      ],
+      "why": "The fast-growing Walmart, Tyson and University of Arkansas corridor, with a large Hispanic population (about 18%). The historic Republican base of the state is now its fastest-moving area toward Democrats: Benton went from R+40 in 2012 to R+27 in 2024 and Washington (Fayetteville) from R+16 to R+7."
+    },
+    {
+      "key": "ozarks",
+      "name": "The Ozarks",
+      "kind": "rural",
+      "fips": [
+        "05005",
+        "05009",
+        "05015",
+        "05023",
+        "05049",
+        "05063",
+        "05065",
+        "05089",
+        "05101",
+        "05129",
+        "05135",
+        "05137",
+        "05141",
+        "05145"
+      ],
+      "why": "The north Arkansas hill country outside the Northwest Arkansas metro: about 90% white, older, with many retirees around Mountain Home and Harrison. It votes Republican by 55 to 70 points and has moved further right since 2012; Carroll (Eureka Springs) is the least Republican."
+    },
+    {
+      "key": "river-valley-ouachitas",
+      "name": "River Valley and the Ouachitas",
+      "kind": "region",
+      "fips": [
+        "05029",
+        "05033",
+        "05047",
+        "05051",
+        "05059",
+        "05071",
+        "05083",
+        "05097",
+        "05113",
+        "05115",
+        "05127",
+        "05131",
+        "05149"
+      ],
+      "why": "Western Arkansas along the Arkansas River from Fort Smith to Russellville, and the Ouachita Mountains south to Hot Springs. Manufacturing and poultry towns with a sizeable Hispanic population in Sebastian, Yell and Johnson; Sebastian has held near R+37 since 2012 while the rural counties moved 10 to 25 points right."
+    },
+    {
+      "key": "northeast",
+      "name": "Northeast Arkansas",
+      "kind": "region",
+      "fips": [
+        "05021",
+        "05031",
+        "05055",
+        "05067",
+        "05075",
+        "05093",
+        "05111",
+        "05121"
+      ],
+      "why": "Jonesboro and the mostly white farm counties of the upper Delta and Crowley's Ridge. Once a rural Democratic stronghold, it has swung harder than any other part of the state: Clay went from R+29 in 2012 to R+62 in 2024, Randolph from R+28 to R+64, Mississippi from R+1 to R+32."
+    },
+    {
+      "key": "delta",
+      "name": "The Delta",
+      "kind": "special",
+      "fips": [
+        "05001",
+        "05017",
+        "05035",
+        "05037",
+        "05041",
+        "05069",
+        "05077",
+        "05079",
+        "05095",
+        "05107",
+        "05117",
+        "05123",
+        "05147"
+      ],
+      "why": "The Mississippi River plantation counties from West Memphis to Lake Village, plus Pine Bluff: the state's Black Belt and the only Democratic-leaning rural area. It is trending Republican: Phillips went from D+33 in 2012 to D+13 in 2024 and Lee from D+24 to D+3.5."
+    },
+    {
+      "key": "south-arkansas",
+      "name": "South Arkansas",
+      "kind": "rural",
+      "fips": [
+        "05003",
+        "05011",
+        "05013",
+        "05019",
+        "05025",
+        "05027",
+        "05039",
+        "05043",
+        "05057",
+        "05061",
+        "05073",
+        "05081",
+        "05091",
+        "05099",
+        "05103",
+        "05109",
+        "05133",
+        "05139"
+      ],
+      "why": "The timber, oil and brine country of the Gulf Coastal Plain: El Dorado, Texarkana, Magnolia, Camden. About a quarter to a third Black in many counties, with a Deep South voting pattern; less Republican than the hills but moving right in every county since 2012."
+    }
+  ],
+  "notes": "Eight areas. No published county-level political regionalisation was found; areas follow the state's commonly named regions (Northwest, Ozarks, River Valley, Ouachitas, Delta, Timberlands/South Arkansas, Central) with the Delta split by race and voting. Judgement calls: (1) The Delta is split: the mostly white upper Delta and Crowley's Ridge counties around Jonesboro (R+35 to R+64) are 'Northeast Arkansas', and the plantation counties with large Black populations plus Pine Bluff are 'The Delta'. Cross, Woodruff, Prairie, Arkansas and Lincoln counties are Republican (R+31 to R+64) but sit inside the lower Delta geographically; Jackson and Mississippi could go either way. (2) White County (Searcy, 2.6% of the vote) is placed in the Ozarks because it votes like Cleburne and Independence; it is also commonly counted as central Arkansas and could join the Little Rock suburbs. (3) Garland (Hot Springs) and Hot Spring counties are grouped with the River Valley as western Arkansas / Ouachitas rather than central Arkansas. (4) Clark, Pike, Howard and Sevier are placed in South Arkansas though they sit on the southern edge of the Ouachitas. (5) Carroll is in the Ozarks, not Northwest Arkansas; Madison is in Northwest Arkansas only because it is in the federal metro area and votes like the Ozarks. A 2012 FiveThirtyEight piece and Talk Business coverage appeared in search results but were not opened, so they are not listed as sources.",
+  "sources": [
+    {
+      "title": "Arkansas Delta - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Arkansas_Delta",
+      "used_for": "The 15 whole and 10 partial Delta counties; basis for the Delta and Northeast Arkansas areas."
+    },
+    {
+      "title": "Arkansas River Valley - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Arkansas_River_Valley",
+      "used_for": "River Valley counties (Logan, Sebastian, parts of Conway, Franklin, Johnson, Perry, Pope, Yell)."
+    },
+    {
+      "title": "South Arkansas - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/South_Arkansas",
+      "used_for": "The 15 South Arkansas counties and the timber, oil and brine economy."
+    }
+  ]
+}
