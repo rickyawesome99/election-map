@@ -179,9 +179,9 @@ function AreaDetail({ area, abbr }: { area: KeyArea; abbr: string }) {
   );
 }
 
-const ROW_GRID = "grid grid-cols-[minmax(0,1fr)_4.25rem_6.5rem] sm:grid-cols-[minmax(0,1fr)_4.5rem_7.25rem_6.5rem] items-center gap-x-2.5";
+const ROW_GRID = "grid grid-cols-[minmax(0,1fr)_4.25rem_6.5rem] sm:grid-cols-[minmax(0,1fr)_4.5rem_4.75rem_6.5rem] items-center gap-x-2.5";
 
-/** The 2020–24 presidential swing: the side the area moved toward and by how much ("R+3.2" = 3.2 points toward Republicans). */
+/** The 2024–26 TPL shift: the side the area moved toward and by how much ("R+3.2" = 3.2 points toward Republicans). */
 function Swing({ value, bold }: { value: number | null; bold?: boolean }) {
   return (
     <span className={`hidden text-right text-[13px] tabular-nums sm:block ${bold ? "font-bold" : "font-semibold"}`} style={{ color: leanColor(value) }}>
@@ -217,7 +217,7 @@ export default function KeyAreasSection({ abbr, name, stateTpl, data }: { abbr: 
           <div className={`${ROW_GRID} pb-1.5 text-[10px] font-semibold uppercase tracking-wider`} style={{ color: "var(--app-text-very-muted)", borderBottom: "1px solid var(--app-border)" }}>
             <span>Area</span>
             <span className="text-right">TPL</span>
-            <span className="hidden whitespace-nowrap text-right sm:block">Pres 20&ndash;24</span>
+            <span className="hidden whitespace-nowrap text-right sm:block">TPL 24&ndash;26</span>
             <span className="text-right">Net votes</span>
           </div>
           {areas.map((a) => {
@@ -261,7 +261,7 @@ export default function KeyAreasSection({ abbr, name, stateTpl, data }: { abbr: 
             <span className="text-right text-[13px] font-bold tabular-nums" style={{ color: leanColor(data.netVotes) }}>{fmtNet(data.netVotes)}</span>
           </div>
           <p className="mt-2 text-[11px] leading-relaxed" style={{ color: "var(--app-text-very-muted)" }}>
-            An area&rsquo;s TPL is its counties&rsquo; TPL weighted by their 2024 presidential ballots; net votes are that lean at the same turnout. Swing is the change in the presidential margin from 2020 to 2024.
+            An area&rsquo;s TPL is its counties&rsquo; TPL weighted by their 2024 presidential ballots; net votes are that lean at the same turnout. TPL 24&ndash;26 is how far that TPL moved with the 2025 and 2026 elections, beyond the national shift.
             {stateTpl != null && data.impliedTpl != null && Math.abs(stateTpl - data.impliedTpl) >= 0.05 && (
               <> The counties add up to {fmtLean(data.impliedTpl)}; the state&rsquo;s own TPL, graded on statewide races, is {fmtLean(stateTpl)}.</>
             )}
