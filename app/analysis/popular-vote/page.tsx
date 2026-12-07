@@ -55,7 +55,7 @@ function InputsTable({ years }: { years: PopVotePredictorYear[] }) {
             return (
               <tr key={y.year} style={y.complete ? rowStyle : { borderTop: "2px solid var(--app-text-primary)" }}>
                 <th scope="row" className="whitespace-nowrap px-2 py-2 text-left font-semibold tabular-nums">{y.year}<span className="ml-2 text-xs font-normal" style={{ color: "var(--app-text-very-muted)" }}>{cycleOf(y) === "midterm" ? "midterm" : "presidential"}</span></th>
-                <td className="px-2 py-2"><span style={{ color: y.presidentParty === "R" ? "var(--party-rep)" : "var(--party-dem)" }}>{y.president}</span></td>
+                <td className="px-2 py-2"><span style={{ color: y.presidentParty === "R" ? "var(--party-rep)" : "var(--party-dem)" }}>{y.president}</span><span className="ml-1 text-xs" style={{ color: "var(--app-text-very-muted)" }}>({y.presidentParty === "R" ? "R" : "D"})</span></td>
                 <td className="px-2 py-2 text-right tabular-nums">{y.approval ? <>{signed(y.approval.approve - y.approval.disapprove)}<span className="ml-1.5 text-xs" style={{ color: "var(--app-text-very-muted)" }}>{y.approval.approve.toFixed(1)}–{y.approval.disapprove.toFixed(1)}</span></> : "—"}</td>
                 <td className="px-2 py-2 text-right tabular-nums">{y.direction ? <>{signed(y.direction.right - y.direction.wrong)}<span className="ml-1.5 text-xs" style={{ color: "var(--app-text-very-muted)" }}>{y.direction.right.toFixed(1)}–{y.direction.wrong.toFixed(1)}</span></> : "—"}</td>
                 <td className="px-2 py-2 text-right tabular-nums">{y.partyId ? <><Margin v={pid} /><span className="ml-1.5 text-xs" style={{ color: "var(--app-text-very-muted)" }}>R {y.partyId.rep} · D {y.partyId.dem}</span></> : "—"}</td>

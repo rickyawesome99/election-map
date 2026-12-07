@@ -47,7 +47,9 @@ function HeatCell({ rating, pDem, inferred, strong, title }: { rating: string; p
   return (
     <div title={title} className="flex h-6 w-full items-center justify-center rounded-sm text-[10px] tabular-nums leading-none"
       style={{ background: c.bg, color: rating === "Toss-up" && pDem != null ? (pDem >= 0.5 ? "var(--party-dem)" : "var(--party-rep)") : c.text, fontWeight: strong ? 800 : 600, opacity: inferred ? 0.55 : 1 }}>
-      {pDem != null ? Math.round(Math.max(pDem, 1 - pDem) * 100) : ""}{inferred && <span aria-hidden="true">*</span>}
+      {pDem != null ? Math.round(Math.max(pDem, 1 - pDem) * 100) : ""}
+      {/* A toss-up cell's favorite shows only in its text colour, so it gets the letter too. */}
+      {rating === "Toss-up" && pDem != null ? (pDem >= 0.5 ? "D" : "R") : ""}{inferred && <span aria-hidden="true">*</span>}
     </div>
   );
 }

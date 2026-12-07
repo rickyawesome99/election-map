@@ -3,6 +3,7 @@
 
 import { LedgerSectionHead } from "@/components/LedgerSectionHead";
 import type { PrecinctDistrictData } from "@/lib/precinctDistrict/types";
+import { PRECINCT_CREDITS } from "@/data/methodologySources";
 
 export default function DataNotes({ data }: { data: PrecinctDistrictData }) {
   const { config, crosswalk, results } = data;
@@ -74,6 +75,7 @@ export default function DataNotes({ data }: { data: PrecinctDistrictData }) {
             {config.election2026?.sources?.length ? (
               <li><b style={{ color: "var(--app-text-primary)" }}>2026 candidates.</b> {config.election2026.sources.map((u, i) => <span key={u}>{i > 0 ? ", " : ""}<a href={u} className="underline" target="_blank" rel="noreferrer">{new URL(u).hostname.replace(/^www\./, "")}</a></span>)}</li>
             ) : null}
+            <li><b style={{ color: "var(--app-text-primary)" }}>Credits.</b> {PRECINCT_CREDITS.filter((c) => c.analysisCitation).flatMap((c) => [c.analysisCitation, c.citation]).join(" ")}</li>
           </ul>
         </div>
       </div>

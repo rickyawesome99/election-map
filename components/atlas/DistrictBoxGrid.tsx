@@ -25,7 +25,7 @@ const BOX_W = 36;
 const BOX_H = 30;
 const GAP = 4;
 
-export type BoxTipLine = { label: string; value?: string; color?: string; sub?: string };
+export type BoxTipLine = { label: string; value?: string; color?: string; sub?: string; /** A candidate row's party: "(D)" after the name. */ party?: string };
 export type BoxTip = {
   heading: string;
   lines: BoxTipLine[];
@@ -54,7 +54,7 @@ function BoxTooltip({ tip, tooltipRef }: { tip: BoxTip; tooltipRef: React.Ref<HT
         <HoverTitle>{tip.heading}</HoverTitle>
       )}
       <HoverRows>
-        {tip.lines.map((l, i) => <HoverRow key={i} label={l.label} value={l.value} color={l.color} sub={l.sub} />)}
+        {tip.lines.map((l, i) => <HoverRow key={i} label={l.label} value={l.value} color={l.color} sub={l.sub} party={l.party} />)}
       </HoverRows>
       {tip.total && !headline && (
         <HoverTotal

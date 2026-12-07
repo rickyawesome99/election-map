@@ -12,8 +12,11 @@ import { usePanZoom } from "@/lib/usePanZoom";
 import { fmtLean, fmtMargin, getRaceColor, leanColor } from "@/lib/colorScale";
 import { normalizeDistrictKey } from "@/lib/stateLegDistrictKey";
 import CountyTooltip, { CountyCardClose, type CountyTooltipProps } from "@/components/CountyTooltip";
+import PinnedMapCard, { PinnedCardClose, pinFromEvent, type MapPin } from "@/components/maps/PinnedMapCard";
+import { useDesktopPointer } from "@/lib/useDesktopPointer";
 import { resultCard } from "@/components/precincts/cards";
 import { marginOf, type Office, type StateIndex, type StateResults } from "@/components/precincts/types";
+import { RDH_MAP_CREDIT } from "@/lib/precinctCredit";
 import { loadEraFeatures, lookup, type DistrictFeature } from "./AtlasEraMaps";
 
 // The district map on a legislative district's detail view, drawn like a House page's county map
@@ -32,7 +35,9 @@ import { loadEraFeatures, lookup, type DistrictFeature } from "./AtlasEraMaps";
 //            from that year's precinct file: every year's file is on the same 2024 precincts, so a
 //            precinct lines up by pid. On older lines only the precincts that voted for this same
 //            district number then have a swing.
-// The hover card and click panel show the chosen view's figure.
+// The hover card and click panel show the chosen view's figure. On a phone a tap pins the hover
+// card itself where it landed (components/maps/PinnedMapCard) in place of the panel under the map;
+// a precinct has no page, so the pinned card has only its close button.
 
 type View = "results" | "bubbles" | "swing";
 const SWATCH_MARGINS = [-20, -10, -3, -0.5, 0.5, 3, 10, 20];
@@ -249,6 +254,8 @@ export default function AtlasPrecinctMap({
   const zoom = usePanZoom(size.width, size.height, 24, scene ? { minZoom: scene.minZoom, bounds: scene.stateBounds } : undefined);
   const [hovered, setHovered] = useState<{ pid: number; inside: boolean } | null>(null);
   const [selected, setSelected] = useState<{ pid: number; inside: boolean } | null>(null);
+  const [pin, setPin] = useState<MapPin | null>(null);
+  const pinTaps = !useDesktopPointer();
   const { onMouseMove, tooltipRef } = useMapTooltip(12, 8);
 
   const greyMessage = !up
@@ -333,7 +340,9 @@ export default function AtlasPrecinctMap({
     const h = pieceAt(e.target);
     if (!h) return;
     if (!wantNames) setWantNames(true);
-    setSelected((s) => (s?.pid === h.pid && s.inside === h.inside ? null : h));
+    const same = selected?.pid === h.pid && selected.inside === h.inside;
+    setPin(same ? null : pinFromEvent(e));
+    setSelected(same ? null : h);
   };
 
   const selectedD = selected?.inside ? scene?.mine.filter(({ p }) => p.properties.p === selected.pid).map(({ d }) => d).join(" ") : undefined;
@@ -357,15 +366,21 @@ export default function AtlasPrecinctMap({
   const tabs: View[] = canSwing ? ["results", "bubbles", "swing"] : ["results", "bubbles"];
   const key = shown === "bubbles" && bubbles ? (
     <span className="flex shrink-0 items-center gap-1.5 text-[10.5px] tabular-nums" style={{ color: "var(--app-text-muted)" }}>
-      <span className="flex items-center gap-1" aria-hidden="true">
-        <i className="block h-2 w-2 rounded-full" style={{ background: bubbleFill(-1), opacity: 0.72 }} />
-        <i className="block h-3 w-3 rounded-full" style={{ background: bubbleFill(1), opacity: 0.72 }} />
+      <span className="flex items-center gap-1">
+        <i className="block h-2 w-2 rounded-full" style={{ background: bubbleFill(-1), opacity: 0.72 }} aria-hidden="true" />
+        <span className="font-bold" style={{ color: "var(--party-dem)" }}>D</span>
+        <i className="ml-1 block h-3 w-3 rounded-full" style={{ background: bubbleFill(1), opacity: 0.72 }} aria-hidden="true" />
+        <span className="font-bold" style={{ color: "var(--party-rep)" }}>R</span>
       </span>
       Largest {fmtInt(bubbles.maxNet)}
     </span>
   ) : (
-    <span className="flex shrink-0 items-center gap-px" aria-hidden="true">
-      {SWATCH_MARGINS.map((m) => <i key={m} className="block h-2 w-3.5" style={{ background: getRaceColor(m) }} />)}
+    <span className="flex shrink-0 items-center gap-1">
+      <span className="text-[10px] font-bold leading-none" style={{ color: "var(--party-dem)" }}>D</span>
+      <span className="flex items-center gap-px" aria-hidden="true">
+        {SWATCH_MARGINS.map((m) => <i key={m} className="block h-2 w-3.5" style={{ background: getRaceColor(m) }} />)}
+      </span>
+      <span className="text-[10px] font-bold leading-none" style={{ color: "var(--party-rep)" }}>R</span>
     </span>
   );
 
@@ -377,8 +392,16 @@ export default function AtlasPrecinctMap({
           {key}
         </div>
       )}
-      <div ref={containerRef} className="relative" style={{ height, background: "var(--app-bg)" }} onMouseMove={onMouseMove}>
+      <div ref={containerRef} data-map-pin="" className="relative" style={{ height, background: "var(--app-bg)" }} onMouseMove={onMouseMove}>
         {hovered && <CountyTooltip {...card(hovered)} boxRef={tooltipRef} className="absolute z-20 hidden md:block" />}
+        {pinTaps && selected && pin && (() => {
+          const c = card(selected);
+          return (
+            <PinnedMapCard pin={pin} label={c.title}>
+              <CountyTooltip {...c} variant="pinned" aside={<PinnedCardClose onClick={() => setSelected(null)} />} />
+            </PinnedMapCard>
+          );
+        })()}
         {shapes === null && <div className="absolute inset-0 flex items-center justify-center text-xs" style={{ color: "var(--app-text-very-muted)" }}>Map unavailable.</div>}
         {scene && (
           <svg width={size.width} height={size.height} viewBox={`0 0 ${size.width} ${size.height}`} role="img" aria-label={`${districtLabel} by precinct`} {...zoom.svgProps}>
@@ -404,8 +427,8 @@ export default function AtlasPrecinctMap({
           </div>
         )}
       </div>
-      <div className="px-1 pt-2 text-[11px]" style={{ color: "var(--app-text-very-muted)" }}>{caption}</div>
-      {selected && (
+      <div className="px-1 pt-2 text-[11px]" style={{ color: "var(--app-text-very-muted)" }}>{caption}{scene && <> {RDH_MAP_CREDIT}</>}</div>
+      {selected && !pinTaps && (
         <div className="mt-2 px-1 py-3" style={{ borderTop: "1px solid var(--app-border)" }}>
           <CountyTooltip {...card(selected)} variant="panel" size="wide" aside={<CountyCardClose onClick={() => setSelected(null)} />} />
         </div>

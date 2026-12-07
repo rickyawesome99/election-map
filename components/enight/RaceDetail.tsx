@@ -458,7 +458,12 @@ const CAPTION_H = "min-h-[36px]";
 const mapCaption = (note: string) => (
   <div className={`mt-1 flex items-start justify-between gap-3 ${CAPTION_H}`}>
     <p className="text-[11px]" style={veryMuted}>{note}</p>
-    <span className="mt-1 flex shrink-0 items-center gap-px" aria-hidden="true">{SWATCHES.map((s) => <i key={s} className="block h-2 w-3.5" style={{ background: s }} />)}</span>
+    {/* D and R at its ends, so the key never rests on colour alone. */}
+    <span className="mt-1 flex shrink-0 items-center gap-1">
+      <span className="text-[10px] font-bold leading-none" style={{ color: "var(--party-dem)" }}>D</span>
+      <span className="flex items-center gap-px" aria-hidden="true">{SWATCHES.map((s) => <i key={s} className="block h-2 w-3.5" style={{ background: s }} />)}</span>
+      <span className="text-[10px] font-bold leading-none" style={{ color: "var(--party-rep)" }}>R</span>
+    </span>
   </div>
 );
 
@@ -469,9 +474,11 @@ const remainingCaption = (note: string, maxNet: number, left: { votes: number; n
     <p className="text-[11px]" style={veryMuted}>{note}</p>
     <span className="mt-0.5 flex shrink-0 flex-col items-end gap-0.5 text-[10.5px] tabular-nums" style={muted}>
       <span className="flex items-center gap-2">
-        <span className="flex items-center gap-1" aria-hidden="true">
-          <i className="block h-2 w-2 rounded-full" style={{ background: partyColor(prior.dem.party), opacity: 0.72 }} />
-          <i className="block h-3 w-3 rounded-full" style={{ background: partyColor(prior.rep.party), opacity: 0.72 }} />
+        <span className="flex items-center gap-1">
+          <i className="block h-2 w-2 rounded-full" style={{ background: partyColor(prior.dem.party), opacity: 0.72 }} aria-hidden="true" />
+          <span className="font-bold" style={{ color: partyColor(prior.dem.party) }}>{prior.dem.party}</span>
+          <i className="ml-1 block h-3 w-3 rounded-full" style={{ background: partyColor(prior.rep.party), opacity: 0.72 }} aria-hidden="true" />
+          <span className="font-bold" style={{ color: partyColor(prior.rep.party) }}>{prior.rep.party}</span>
         </span>
         {maxNet >= 1 ? <>Net votes left · largest {fmtInt(maxNet)}</> : "Nothing left to count"}
       </span>
@@ -505,10 +512,10 @@ function SeatStatistics({ past, swing, swingEstimated, swingVs, swingSides }: { 
       const winner = r.margin > 0 ? r.rep : r.dem, loser = r.margin > 0 ? r.dem : r.rep;
       const unopposed = Math.abs(r.margin) >= 99.9 || !loser.name;
       return {
-        key: `${r.year}-${r.office}`, head: String(r.year), label: `${r.office}${r.special ? " special" : ""}`, href: r.href,
+        key: `${r.year}-${r.office}`, head: String(r.year), label: `${r.office}${r.special ? " special" : ""}${unopposed ? " · unopposed" : ""}`, href: r.href,
         // A state has two Senate seats; these rows are always this race's (RacePrior.past), not the other's.
         tag: r.oldLines ? tag("old lines", "Held on different district lines than 2026's") : r.office === "Senate" ? tag("this seat", "An election for this same Senate seat, not the state's other one") : null,
-        figure: unopposed ? "Unopposed" : `${winner.party}+${Math.abs(r.margin).toFixed(1)}`, color: partyColor(winner.party), size: unopposed ? "1.1rem" : "1.75rem",
+        figure: unopposed ? (winner.name ? `${winner.name.trim().split(/\s+/).pop()} (${winner.party})` : `Unopposed (${winner.party})`) : `${winner.party}+${Math.abs(r.margin).toFixed(1)}`, color: partyColor(winner.party), size: unopposed ? "1.1rem" : "1.75rem",
       };
     }),
   ];

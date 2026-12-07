@@ -186,3 +186,115 @@ export const statewideYears = (stateAbbr: string): number[] =>
   [...new Set(statewideSeats().filter((s) => s.stateAbbr === stateAbbr).flatMap((s) => s.races.map((r) => r.year)))].sort((a, b) => a - b);
 
 export const statewideHref = (seatId: string, year: number) => `/statewide/${seatId}/${year}`;
+
+// ── By congressional district ─────────────────────────────────────────────────────────────────
+// data-entry/statewide/statewide_district_results.csv (scripts/statewide/build_district_results.py):
+// every race on the House lines in use at that election. Whole counties are exact; a county divided
+// between districts is split with the office's own precinct votes where a precinct file holds them,
+// otherwise as the top of the ticket split. A one-district state has one row, the statewide result.
+// Texas 2022 and 2024 are the Texas Legislative Council's own by-district counts ("official").
+
+export type StatewideDistrictRow = {
+  raceId: string;
+  /** The House seat's id as in houseData: "4807". */
+  geoid: string;
+  /** "TX-07". */
+  name: string;
+  year: number;
+  demVotes: number;
+  repVotes: number;
+  totalVotes: number;
+  demPct: number;
+  repPct: number;
+  /** R-positive, points of the total vote. */
+  margin: number;
+  /** Share of the district's votes that came from counties divided between districts (the estimated part). */
+  estPct: number;
+  /** Share of the district lying in counties the race has no county results for. */
+  missingPct: number;
+  /** "published" = a by-district result somebody else published (president, governor, Senate through 2025). */
+  method: "official" | "statewide" | "published" | "counties + precinct votes" | "counties + top of ticket";
+};
+
+type DistrictIndex = { byRace: Map<string, StatewideDistrictRow[]>; byDistrict: Map<string, StatewideDistrictRow[]> };
+let districtCache: DistrictIndex | null = null;
+
+function loadDistricts(): DistrictIndex {
+  if (districtCache) return districtCache;
+  const byRace = new Map<string, StatewideDistrictRow[]>(), byDistrict = new Map<string, StatewideDistrictRow[]>();
+  for (const r of readCsv("statewide_district_results.csv")) {
+    const total = Number(r.total_votes);
+    if (!(total > 0)) continue;
+    const demPct = Number(r.dem_pct), repPct = Number(r.rep_pct);
+    const row: StatewideDistrictRow = {
+      raceId: r.race_id, geoid: r.district_id.padStart(4, "0"), name: r.district_name, year: Number(r.year),
+      demVotes: Number(r.dem_votes), repVotes: Number(r.rep_votes), totalVotes: total, demPct, repPct,
+      margin: parseFloat((repPct - demPct).toFixed(2)), estPct: Number(r.est_pct || 0), missingPct: Number(r.missing_pct || 0),
+      method: r.method as StatewideDistrictRow["method"],
+    };
+    const a = byRace.get(row.raceId); if (a) a.push(row); else byRace.set(row.raceId, [row]);
+    const b = byDistrict.get(row.geoid); if (b) b.push(row); else byDistrict.set(row.geoid, [row]);
+  }
+  districtCache = { byRace, byDistrict };
+  return districtCache;
+}
+
+/** One race by congressional district, on that year's lines; empty when it could not be built. */
+export const statewideDistricts = (raceId: string): StatewideDistrictRow[] => loadDistricts().byRace.get(raceId) ?? [];
+
+/** Every tracked statewide race in one House seat, newest first then in ballot order. The seat id is
+ *  the district's number, so across a redraw the rows describe different ground under one label. */
+export function statewideRacesInDistrict(geoid: string): { seat: StatewideSeat; race: StatewideRace; row: StatewideDistrictRow }[] {
+  const races = new Map(statewideSeats().flatMap((seat) => seat.races.map((race) => [race.raceId, { seat, race }] as const)));
+  return (loadDistricts().byDistrict.get(geoid) ?? [])
+    .flatMap((row) => { const x = races.get(row.raceId); return x ? [{ ...x, row }] : []; })
+    .sort((a, b) => b.row.year - a.row.year || a.seat.order - b.seat.order || a.seat.label.localeCompare(b.seat.label, "en", { numeric: true }));
+}
+
+// ── President, governor and U.S. Senate by congressional district ─────────────────────────────
+// 2016–2025 are published results (data-entry/house_statewide_results.csv, on each election's own
+// lines). 2026 governor and Senate are built here the way the other offices are
+// (scripts/statewide/build_gov_senate_2026.py → gov_senate_district_results_2026.csv).
+
+let topTicketCache: Map<string, StatewideDistrictRow[][]> | null = null;
+
+/** Every by-district result on file for one office, state and year: one list per contest, since a
+ *  state can hold a general and a runoff, or a regular and a special, in the same year. The caller
+ *  picks the list whose statewide margin matches the contest it is showing. */
+export function topTicketDistricts(office: "president" | "governor" | "senate", stateAbbr: string, year: number): StatewideDistrictRow[][] {
+  if (!topTicketCache) {
+    const sets = new Map<string, StatewideDistrictRow[]>();
+    const add = (key: string, row: StatewideDistrictRow) => { const a = sets.get(key); if (a) a.push(row); else sets.set(key, [row]); };
+    const num = (v: string) => Number((v ?? "").replace(/,/g, ""));
+    const text = readFileSync(join(process.cwd(), "data-entry", "house_statewide_results.csv"), "utf8").split(/\r?\n/).filter((l) => l.length > 0);
+    const header = splitCsvLine(text[0]);
+    for (const line of text.slice(1)) {
+      const c = splitCsvLine(line);
+      const r = Object.fromEntries(header.map((h, i) => [h, c[i] ?? ""]));
+      const off = /^President/.test(r.race) ? "president" : /^Governor/.test(r.race) ? "governor" : /^Senate/.test(r.race) ? "senate" : null;
+      const total = num(r.total_votes), demPct = Number(r.dem_pct), repPct = Number(r.rep_pct);
+      if (!off || !(total > 0) || !Number.isFinite(demPct) || !Number.isFinite(repPct)) continue;
+      add(`${off}|${r.state_abbr}|${r.year}|${r.race}`, {
+        raceId: `${r.race}-${r.state_abbr}-${r.year}`, geoid: r.district_id.padStart(4, "0"), name: r.district_name, year: Number(r.year),
+        demVotes: num(r.dem_votes), repVotes: num(r.rep_votes), totalVotes: total, demPct, repPct,
+        margin: parseFloat((repPct - demPct).toFixed(2)), estPct: 0, missingPct: 0, method: "published",
+      });
+    }
+    for (const r of readCsv("gov_senate_district_results_2026.csv")) {
+      const total = Number(r.total_votes), demPct = Number(r.dem_pct), repPct = Number(r.rep_pct);
+      if (!(total > 0)) continue;
+      const off = r.race_id.startsWith("governor") ? "governor" : "senate";
+      add(`${off}|${r.state}|${r.year}|${r.race_id}`, {
+        raceId: r.race_id, geoid: r.district_id.padStart(4, "0"), name: r.district_name, year: Number(r.year),
+        demVotes: Number(r.dem_votes), repVotes: Number(r.rep_votes), totalVotes: total, demPct, repPct,
+        margin: parseFloat((repPct - demPct).toFixed(2)), estPct: Number(r.est_pct || 0), missingPct: 0, method: r.method as StatewideDistrictRow["method"],
+      });
+    }
+    topTicketCache = new Map();
+    for (const [key, rows] of sets) {
+      const k = key.split("|").slice(0, 3).join("|");
+      const a = topTicketCache.get(k); if (a) a.push(rows); else topTicketCache.set(k, [rows]);
+    }
+  }
+  return topTicketCache.get(`${office}|${stateAbbr}|${year}`) ?? [];
+}

@@ -67,7 +67,7 @@ function TrendPanel({ label, dates, values, domain, line, headline, caption, axi
         <div className="text-[11px] font-semibold tabular-nums" style={{ color: "var(--app-text-primary)" }}>{headline(values[n - 1])}</div>
       </div>
       <div className="mt-3 flex">
-        <div className="relative w-9 shrink-0 text-[9px] font-semibold tabular-nums" style={{ color: "var(--app-text-very-muted)", height: H }}>
+        <div className="relative w-11 shrink-0 whitespace-nowrap text-[9px] font-semibold tabular-nums" style={{ color: "var(--app-text-very-muted)", height: H }}>
           <span className="absolute right-1.5 top-0 -translate-y-1/2">{axis[0]}</span>
           <span className="absolute right-1.5 -translate-y-1/2" style={{ top: lineY }}>{axis[1]}</span>
           <span className="absolute bottom-0 right-1.5 translate-y-1/2">{axis[2]}</span>
@@ -122,11 +122,11 @@ export default function ForecastTrend({ days }: { days: ForecastTrendDay[] }) {
   };
   return (
     <div className="grid grid-cols-1 gap-x-10 sm:grid-cols-3">
-      <TrendPanel label="House" dates={dates} values={days.map((d) => d.house)} domain={[0, 1]} line={0.5} axis={["100%", "50%", "0%"]}
+      <TrendPanel label="House" dates={dates} values={days.map((d) => d.house)} domain={[0, 1]} line={0.5} axis={["D 100%", "50%", "R 100%"]}
         headline={(v) => `${control(v)} control`} caption={(i) => `${wins(days[i].house)} · ${seats(i, "house", 435, "seats")}`} />
-      <TrendPanel label="Senate" dates={dates} values={days.map((d) => d.senate)} domain={[0, 1]} line={0.5} axis={["100%", "50%", "0%"]}
+      <TrendPanel label="Senate" dates={dates} values={days.map((d) => d.senate)} domain={[0, 1]} line={0.5} axis={["D 100%", "50%", "R 100%"]}
         headline={(v) => `${control(v)} control`} caption={(i) => `${wins(days[i].senate)} · ${seats(i, "senate", 100, "seats")}`} />
-      <TrendPanel label="Governors" dates={dates} values={gov} domain={govDomain} line={25} axis={[String(govDomain[1]), "25", String(govDomain[0])]}
+      <TrendPanel label="Governors" dates={dates} values={gov} domain={govDomain} line={25} axis={[`${govDomain[1]} D`, "25", `${govDomain[0]} D`]}
         headline={(v) => `${v.toFixed(1)} D expected`} caption={(i) => seats(i, "governor", 50, "governors")} />
     </div>
   );
@@ -193,7 +193,7 @@ export function RaceForecastTrend({ dates, probD, margins, dem, rep, inline = fa
         </span>
       </div>
       <div className="mt-4 flex">
-        <div className="relative w-9 shrink-0 text-[9px] font-semibold tabular-nums" style={{ color: "var(--app-text-very-muted)", height: H }}>
+        <div className="relative w-11 shrink-0 whitespace-nowrap text-[9px] font-semibold tabular-nums" style={{ color: "var(--app-text-very-muted)", height: H }}>
           <span className="absolute right-1.5 top-0 -translate-y-1/2">{`${favored.party}+${lim}`}</span>
           <span className="absolute right-1.5 -translate-y-1/2" style={{ top: zeroY }}>Even</span>
           <span className="absolute bottom-0 right-1.5 translate-y-1/2">{`${other.party}+${lim}`}</span>

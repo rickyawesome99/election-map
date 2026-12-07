@@ -1,5 +1,6 @@
 import { getPrecinctDistrict, precinctDistrictSlugs } from "@/lib/precinctDistrict/registry";
 import { precinctDistrictProjection } from "@/lib/final2026"; // the 2026 outlook as published
+import { PRECINCT_CREDITS } from "@/data/methodologySources";
 import { A, BuildUp, Chapter, Label, QA, SeeIt, Steps } from "./kit";
 
 // Public Precinct districts tab: the plain-language version of
@@ -47,6 +48,13 @@ export default function PrecinctPublic() {
           { q: "How does it compare with the statewide model?", a: <>Each page shows its outlook next to the site&rsquo;s general <A href="/methodology/state-leg">state legislature projection</A> for the same seat. The two share most of their parts. The precinct page also counts every statewide race in the lean and measures fundraising against the state&rsquo;s own legislative races.</> },
         ]} />
         <SeeIt><A href={`/analysis/districts/${slug}`}>{name}</A>, under Analysis.</SeeIt>
+      </Chapter>
+
+      <Chapter id="sources" kicker="Credits" title="Where the precinct data comes from"
+        intro={<>Precinct boundaries are each state&rsquo;s 2024 lines, from the Redistricting Data Hub. Older results come from the Voting and Election Science Team and the MIT Election Data and Science Lab, moved onto the 2024 lines by population. The full list is on the <A href="/sources#precincts">Sources</A> page.</>}>
+        <ul className="max-w-[66ch] space-y-2 text-[15px] leading-[1.65]">
+          {PRECINCT_CREDITS.map((c) => <li key={c.name}>{c.analysisCitation ?? c.citation}</li>)}
+        </ul>
       </Chapter>
     </>
   );

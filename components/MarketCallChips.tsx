@@ -25,7 +25,7 @@ export default function MarketCallChips({ row }: { row: MarketRaceRow }) {
               <span className={`${lead} col-span-3`} style={{ color: "var(--app-text-muted)" }}>50–50, no favorite</span>
             ) : (
               <>
-                <span className={`${lead} font-semibold`} style={{ color: partyColor(partyOf(row, m.favorite)) }}>{surname(nameOf(row, m.favorite))}</span>
+                <span className={`${lead} font-semibold`} style={{ color: partyColor(partyOf(row, m.favorite)) }}>{surname(nameOf(row, m.favorite))}<span className="ml-1 text-[10px] font-semibold" style={{ color: "var(--app-text-very-muted)" }}>({partyOf(row, m.favorite)})</span></span>
                 <span className={`${lead} text-right tabular-nums font-semibold`}>{fmtPct(m.favProb)}</span>
                 {m.correct
                   ? <span className={lead} aria-label="Called correctly" title="The favorite won" style={{ color: "var(--app-text-very-muted)" }}>✓</span>

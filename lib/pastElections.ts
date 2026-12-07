@@ -18,7 +18,7 @@ import type { PastRaceRow } from "@/lib/pastRaceTableTypes";
 import { countyPresidentialData as countyNames } from "@/data/countyPresidentialData";
 import { raceResult2026, type RaceResult2026 } from "@/lib/raceResults2026";
 import { racePolls } from "@/data/racePolls";
-import { statewideSeats, statewideCounties, statewideRacesIn, type StatewideSeat, type StatewideRace } from "@/lib/statewideRaces";
+import { statewideSeats, statewideCounties, statewideDistricts, topTicketDistricts, statewideRacesIn, type StatewideSeat, type StatewideRace } from "@/lib/statewideRaces";
 
 // One page per past election, nested under its seat: /senate/pa2/2022, /governor/pa/2022,
 // /president/pa/2020 (a state's presidential result; its "seat page" is the state page),
@@ -131,6 +131,12 @@ export type PastElection = {
   districtResults: { label: string; margin: number; electoralVotes: number }[];
   /** House only. */
   house: HouseMapInfo | null;
+  /** Statewide races only: the race by congressional district on that year's House lines (empty for
+   *  the other offices and where it could not be built). `previous` is the seat's previous election
+   *  in the same district, null when the district's lines changed in between. */
+  congressionalDistricts: { geoid: string; name: string; href: string | null; result: CountyYearResult; previous: CountyYearResult | null; estPct: number; missingPct: number }[];
+  /** How the divided counties of `congressionalDistricts` were split. */
+  congressionalDistrictMethod: "official" | "statewide" | "published" | "counties + precinct votes" | "counties + top of ticket" | null;
   /** Statewide races only: where the result came from and whether the county rows reproduce it. */
   statewide: { source: string; status: "ok" | "check" | "no_county"; note: string; short: string } | null;
   /** True when the stored figures are the runoff (GA 2020/2022, LA 2016, MS 2018 special…). */
@@ -399,6 +405,14 @@ export function pastElectionSearchEntries(office: PastElectionOffice) {
   );
 }
 
+/** A seat's results oldest first, the called 2026 result included (the seat pages' Vote History),
+ * or undefined for a seat not on file. */
+export function seatResults(office: PastElectionOffice, seatId: string): PastResult[] | undefined {
+  const seat = seatsFor(office).get(seatId.toLowerCase());
+  // The 2026 row carries the forecast's "Regular" label, which older rows leave blank; the list prints any label.
+  return seat?.results.map((r) => (/^regular$/i.test(r.electionType ?? "") ? { ...r, electionType: undefined } : r));
+}
+
 /** The page's URL when it exists, else undefined — link sites call this instead of guessing. */
 export function pastElectionHref(office: PastElectionOffice, seatId: string, year: number): string | undefined {
   const seat = seatsFor(office).get(seatId.toLowerCase());
@@ -406,6 +420,15 @@ export function pastElectionHref(office: PastElectionOffice, seatId: string, yea
   const r = seat.results.find((x) => x.year === year);
   if (!r || !hasPage(r)) return undefined;
   return `/${office}/${seat.seatId}/${year}`;
+}
+
+let houseSeatByGeoid: Map<string, Seat> | null = null;
+/** The House seat's page for an election year (its own election page when it has one, else the seat page). */
+function houseSeatHrefFor(geoid: string, year: number): string | null {
+  houseSeatByGeoid ??= new Map([...seatsFor("house").values()].flatMap((s) => (s.geoid ? [[s.geoid, s] as const] : [])));
+  const seat = houseSeatByGeoid.get(geoid);
+  if (!seat) return null;
+  return pastElectionHref("house", seat.seatId, year) ?? (seat.hasSeatPage !== false ? `/house/${seat.seatId}` : null);
 }
 
 /** A state's past-election pages for one office and year, split by election type, for the
@@ -735,6 +758,46 @@ export function getPastElection(office: PastElectionOffice, seatIdRaw: string, y
   }
   counties.sort((a, b) => b.result.totalVotes - a.result.totalVotes);
 
+  // A statewide contest by congressional district, on the House lines of its own year.
+  const congressionalDistricts: PastElection["congressionalDistricts"] = [];
+  let congressionalDistrictMethod: PastElection["congressionalDistrictMethod"] = null;
+  if (office !== "house") {
+    type DistrictRow = ReturnType<typeof statewideDistricts>[number];
+    const toResult = (d: { demVotes: number; repVotes: number; totalVotes: number; demPct: number; repPct: number; margin: number }): CountyYearResult =>
+      ({ demVotes: d.demVotes, repVotes: d.repVotes, othVotes: d.totalVotes - d.demVotes - d.repVotes, totalVotes: d.totalVotes, demPct: d.demPct, repPct: d.repPct, margin: d.margin });
+    // President, governor and Senate: a state can have a general and a runoff, or a regular and a special,
+    // on file for one year, so take the by-district set whose statewide two-party margin is this contest's
+    // (and none at all when nothing on file is within 1.5 points of it).
+    const topTicket = (y: number, statewideMargin: number): DistrictRow[] => {
+      let best: DistrictRow[] = [], gap = 1.5;
+      for (const set of topTicketDistricts(office as "president" | "governor" | "senate", seat.stateAbbr, y)) {
+        const two = set.reduce((s, d) => s + d.repVotes + d.demVotes, 0);
+        if (!(two > 0)) continue;
+        const g = Math.abs(set.reduce((s, d) => s + d.repVotes - d.demVotes, 0) / two * 100 - statewideMargin);
+        if (g < gap) { best = set; gap = g; }
+      }
+      return best;
+    };
+    const prevSwRace = sw && previous ? seat.statewide!.races.find((x) => x.year === previous.year) : undefined;
+    const prevResult = !sw && previous ? seat.results.find((x) => x.year === previous.year && isSpecialType(x.electionType) === previous.isSpecial) : undefined;
+    const twoParty = (x: { demPct: number; repPct: number }) => (x.demPct + x.repPct > 0 ? (x.repPct - x.demPct) / (x.demPct + x.repPct) * 100 : 0);
+    const nowRows = sw ? statewideDistricts(sw.raceId) : topTicket(year, twoParty(r));
+    const prevRows = sw ? (prevSwRace ? statewideDistricts(prevSwRace.raceId) : [])
+      : prevResult ? topTicket(prevResult.year, twoParty(prevResult)) : [];
+    const before = new Map(prevRows.map((d) => [d.geoid, d]));
+    const houseYearOf = (y: number) => (y % 2 === 0 ? y : y - 1);
+    for (const d of nowRows) {
+      // Lines changed if any redraw of this seat falls after the previous election's House year, up to this one's.
+      const redrawn = !previous || (houseDistrictInfo[d.geoid] ?? []).some((b) => b.year > houseYearOf(previous.year) && b.year <= houseYearOf(year));
+      const prev = !redrawn ? before.get(d.geoid) : undefined;
+      congressionalDistricts.push({
+        geoid: d.geoid, name: d.name, href: houseSeatHrefFor(d.geoid, year), result: toResult(d), previous: prev ? toResult(prev) : null, estPct: d.estPct, missingPct: d.missingPct,
+      });
+      congressionalDistrictMethod = d.method;
+    }
+    congressionalDistricts.sort((a, b) => a.geoid.localeCompare(b.geoid));
+  }
+
   const seatElections = seat.results.filter(hasPage).map((x) => ({
     year: x.year,
     href: `/${office}/${seat.seatId}/${x.year}`,
@@ -803,6 +866,8 @@ export function getPastElection(office: PastElectionOffice, seatIdRaw: string, y
     electoralVotes,
     districtResults,
     house,
+    congressionalDistricts,
+    congressionalDistrictMethod,
     statewide: sw ? { source: sw.source, status: sw.status, note: sw.note, short: seat.statewide!.label } : null,
     runoff,
     decidedOn,

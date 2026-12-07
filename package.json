@@ -15,6 +15,7 @@
     "export:model": "npx tsx --conditions=react-server scripts/exportModelCsv.ts",
     "export:county-tpl": "npx tsx --conditions=react-server scripts/exportCountyTplCsv.ts",
     "key-areas": "python3 scripts/build-key-areas.py",
+    "county-area-type": "python3 scripts/build-county-area-type.py",
     "snapshot": "tsx --conditions=react-server scripts/saveForecastSnapshot.ts",
     "check-lock": "tsx --conditions=react-server scripts/saveForecastSnapshot.ts --check",
     "freeze-final-2026": "tsx --conditions=react-server scripts/freezeFinal2026.ts",
@@ -39,6 +40,7 @@
     "results-2026": "python3 scripts/results_2026/fetch.py && python3 scripts/results_2026/build.py",
     "publish-sim-night": "tsx --conditions=react-server scripts/publish-sim-night.ts",
     "publish-results-archive": "tsx --conditions=react-server scripts/publish-results-archive.ts",
+    "statewide-districts": "python3 scripts/statewide/build_district_results.py && python3 scripts/statewide/build_gov_senate_2026.py",
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {

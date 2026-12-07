@@ -30,6 +30,8 @@ import { stateLeanTrend } from "@/lib/leanTrend";
 import { tplOverTime } from "@/lib/modelSlices";
 import { stateResultsByYear, type ResultsYear } from "@/lib/stateResultsByYear";
 import type { TplAsOf } from "@/components/tpl/types";
+import { statewideSeats, statewideHref, type StatewideSeat } from "@/lib/statewideRaces";
+import { stateOffices } from "@/lib/statewideOffices";
 import type { UpcomingChamber } from "@/lib/stateLegUpcoming";
 
 export const GENERAL_ELECTION = "November 3, 2026";
@@ -80,6 +82,10 @@ export type BallotRace = {
   margin: number;
   rating: string;
   result: BallotOutcome | null;
+  /** Second line under the office name (a seat on a commission, "Special election"). */
+  sub?: string | null;
+  /** Incumbency is not known well enough to call the seat open (the other statewide offices). */
+  noOpenTag?: boolean;
 };
 export type BallotHoldover = {
   kind: "holdover";
@@ -87,8 +93,14 @@ export type BallotHoldover = {
   href: string;
   name: string;
   party: "D" | "R" | "I";
-  nextElection: number | string;
+  /** Null where the next election is not known. */
+  nextElection: number | string | null;
   photo: string | null;
+  sub?: string | null;
+  /** The year the holder last won the seat, where the row is read from that election. */
+  elected?: number;
+  /** The party as the ballot printed it when it is not D or R ("Libertarian"). */
+  partyName?: string;
 };
 export type HouseRow = {
   id: string;
@@ -217,6 +229,8 @@ export type StatePageData = {
   ballotSentence: string;
   bodies: HeroBody[];
   governor: BallotRace | BallotHoldover | null;
+  /** The tracked statewide offices below governor, in ballot order (lib/statewideRaces.ts). */
+  otherOffices: (BallotRace | BallotHoldover)[];
   senate: (BallotRace | BallotHoldover)[];
   house: { rows: HouseRow[]; demProj: number; repProj: number; demWon: number; repWon: number; open: number };
   chambers: ChamberBlock[];
@@ -276,7 +290,7 @@ function chamberShading(summary: ReturnType<typeof chamberSummary>, chamberLabel
     } else if (pr.contest === "uncontested-D" || pr.contest === "uncontested-R") {
       const dem = pr.contest === "uncontested-D";
       fill[pr.key] = dem ? PARTY_FILL.D : PARTY_FILL.R;
-      tip[pr.key] = [{ label: dem ? "No Republican on the ballot" : "No Democrat on the ballot", value: dem ? "Democratic hold/gain" : "Republican hold/gain", color: dem ? "var(--party-dem)" : "var(--party-rep)" }];
+      tip[pr.key] = [{ label: dem ? "No Republican running" : "No Democrat running", value: dem ? "D hold/gain" : "R hold/gain", color: dem ? "var(--party-dem)" : "var(--party-rep)" }];
     } else if (pr.contest === "independent" && pr.pI != null && pr.margin != null) {
       fill[pr.key] = pr.pI >= 0.5 ? PARTY_FILL.I : getRaceColor(pr.margin);
       tip[pr.key] = [{ label: "Independent contest", value: `P(independent) ${Math.round(pr.pI * 100)}%` }];
@@ -441,6 +455,61 @@ function raceOutcome(office: RaceResult2026["office"], race: ForecastedRace): Ba
     flip: r.seatParty ? r.seatParty !== party : r.flip,
     called: r.called,
   };
+}
+
+/**
+ * The tracked statewide offices below governor, one row a seat: its 2026 count where it was on the
+ * ballot, else the winner of its most recent election as the holder. The holder is read from that
+ * election, so someone appointed to the seat since then is not shown. Every row links to the seat's
+ * most recent past-election page; these offices have no page of their own.
+ */
+function otherStatewideOffices(abbr: string): (BallotRace | BallotHoldover)[] {
+  const offices = stateOffices(abbr)?.offices ?? [];
+  const PARTY_NAMES: Record<string, string> = { L: "Libertarian", G: "Green", P: "Progressive", I: "Independent", NP: "Nonpartisan" };
+  const row = (seat: StatewideSeat): BallotRace | BallotHoldover | null => {
+    const office = offices.find((o) => o.office.replace(/\s*\(abolished.*?\)/, "") === seat.office);
+    if (office?.abolished) return null;
+    const last = seat.races[seat.races.length - 1];
+    if (!last) return null;
+    const res = last.result;
+    const demWon = (res.margin ?? 0) < 0;
+    const slot = (side: "dem" | "rep") => {
+      const name = side === "dem" ? res.demCandidate : res.repCandidate;
+      if (!name) return null;
+      const label = side === "dem" ? last.demPartyLabel : last.repPartyLabel;
+      const party: "D" | "R" | "I" = (side === "dem" ? res.demParty : res.repParty) ?? (side === "dem" ? "D" : "R");
+      const cand: BallotCandidate = { name, party, incumbent: !!(side === "dem" ? res.demIncumbent : res.repIncumbent), photo: candidatePhoto(name, abbr) };
+      return { cand, partyName: party === "I" ? PARTY_NAMES[label] ?? label : undefined };
+    };
+    const winner = slot(demWon ? "dem" : "rep"), loser = slot(demWon ? "rep" : "dem");
+    if (!winner) return null;
+    const href = statewideHref(seat.seatId, last.year);
+    const seatName = seat.seat.replace(/\s*\(.*\)$/, "");
+    if (last.year === electionYear) {
+      const prev = seat.races[seat.races.length - 2];
+      const prevParty = prev ? ((prev.result.margin ?? 0) < 0 ? prev.result.demParty ?? "D" : prev.result.repParty ?? "R") : null;
+      const party = winner.cand.party;
+      return {
+        kind: "race", label: seat.office, href, dem: null, rep: null, margin: res.margin ?? 0, rating: "",
+        sub: [seatName, last.special ? "Special election" : null].filter(Boolean).join(" · ") || null,
+        noOpenTag: true,
+        result: { winner: winner.cand, loser: loser?.cand ?? null, margin: loser ? Math.abs(res.repPct - res.demPct) : null, party, flip: prevParty != null && prevParty !== party, called: true },
+      };
+    }
+    // Next election: the office's own where it is one seat; a commission seat's from its last regular election.
+    let next: number | null = null;
+    if (!seat.seat) next = office?.next_regular ?? null;
+    else {
+      const regular = [...seat.races].reverse().find((r) => !r.special);
+      if (regular && office?.term_years) next = regular.year + office.term_years;
+    }
+    if (next != null && next <= electionYear) next = null;
+    return { kind: "holdover", label: seat.office, href, name: winner.cand.name, party: winner.cand.party, partyName: winner.partyName, nextElection: next, photo: winner.cand.photo, sub: seatName || null, elected: last.year };
+  };
+  return statewideSeats()
+    .filter((s) => s.stateAbbr === abbr)
+    .sort((a, b) => a.order - b.order || a.label.localeCompare(b.label, "en", { numeric: true }))
+    .flatMap((s) => row(s) ?? []);
 }
 
 function toBallotRace(race: ForecastedRace, label: string, href: string, office: RaceResult2026["office"]): BallotRace {
@@ -701,6 +770,7 @@ export function buildStatePage(state: StateInfo): StatePageData {
     ballotSentence,
     bodies,
     governor,
+    otherOffices: otherStatewideOffices(abbr),
     senate,
     house: {
       rows: houseRows,

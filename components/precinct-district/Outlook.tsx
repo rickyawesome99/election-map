@@ -168,8 +168,8 @@ export default function Outlook({ config, p, statewide, finance }: { config: Dis
                 <th className="py-2 pr-3 text-left text-[11px] font-semibold uppercase tracking-wider">Turnout</th>
                 <th className="py-2 px-2 text-right text-[11px] font-semibold uppercase tracking-wider sm:px-3">Ballots</th>
                 <th className="hidden py-2 px-3 text-right text-[11px] font-semibold uppercase tracking-wider sm:table-cell">Rate</th>
-                <th className="py-2 px-2 text-right text-[11px] font-semibold uppercase tracking-wider sm:px-3" style={{ color: "var(--party-dem)" }}>{dName.split(" ").pop()}</th>
-                <th className="py-2 px-2 text-right text-[11px] font-semibold uppercase tracking-wider sm:px-3" style={{ color: "var(--party-rep)" }}>{rName.split(" ").pop()}</th>
+                <th className="py-2 px-2 text-right text-[11px] font-semibold uppercase tracking-wider sm:px-3" style={{ color: "var(--party-dem)" }}>{e?.candidates?.d?.name ? `${dName.split(" ").pop()} (D)` : "Democrat"}</th>
+                <th className="py-2 px-2 text-right text-[11px] font-semibold uppercase tracking-wider sm:px-3" style={{ color: "var(--party-rep)" }}>{e?.candidates?.r?.name ? `${rName.split(" ").pop()} (R)` : "Republican"}</th>
                 <th className="py-2 pl-2 text-right text-[11px] font-semibold uppercase tracking-wider sm:pl-3">Net to flip</th>
               </tr>
             </thead>

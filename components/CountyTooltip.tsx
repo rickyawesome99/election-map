@@ -44,7 +44,7 @@ type Base = {
 export type CountyTooltipProps = Base & (
   | { kind: "result"; dem: CountyTooltipSide; rep: CountyTooltipSide; /** R-positive. */ margin: number; totalVotes: number | null; /** How much of the county is counted, e.g. "50% in" (the Results page); upper right. */ reporting?: string; /** The Results page's projected final margin, R-positive: shown beside a smaller counted margin. */ projectedMargin?: number; /** The Results page's vote still to count: votes left, the net votes they carry and the net votes counted so far, both R-positive. */ remaining?: { votes: number; net: number; current: number }; /** Headline the lead in votes ("R+5,209") instead of the margin: a bubbles map, whose circles are that lead. */ voteLead?: boolean }
   | { kind: "tpl"; /** R-positive; null when the county has none. */ tpl: number | null; votes: number | null }
-  | { kind: "message"; headline?: { text: string; party: Party }; message?: string }
+  | { kind: "message"; /** A name headline gets its party letter after it, "(D)", so the party never rests on colour alone; `tag: false` for a headline that is not a person ("Uncontested"). */ headline?: { text: string; party: Party; tag?: boolean }; message?: string }
   /** One figure with its label (the turnout map, the TPL hub map): the value as the serif headline, the metric name under it, and an optional note with the numbers behind it. With no note the box shrinks to fit. */
   | { kind: "figure"; label: string; value: string | null; note?: string; /** The headline's color (default the primary text color). */ valueColor?: string }
 );
@@ -52,6 +52,8 @@ export type CountyTooltipProps = Base & (
 const WIDTH = 228;
 
 const partyText = (p: Party) => (p === "R" ? "var(--party-rep)" : p === "I" ? "var(--party-ind)" : "var(--party-dem)");
+/** "(D)" after a candidate's name, so a colour-blind reader never depends on the colour; none for a party word standing in for a name ("Democrat"). */
+const partyTag = (name: string, p: Party) => (/democrat|republican|independent/i.test(name) ? "" : `(${p})`);
 const partyFill = (p: Party) => (p === "R" ? "var(--party-rep-fill)" : p === "I" ? "var(--party-ind-fill)" : "var(--party-dem-fill)");
 const fmtInt = (n: number) => n.toLocaleString("en-US");
 
@@ -139,7 +141,7 @@ export default function CountyTooltip(props: CountyTooltipProps) {
         {name}
         {sub}
         {props.headline && (
-          <div className="mt-1" style={{ ...headlineStyle, fontSize: 22, color: partyText(props.headline.party) }}>{props.headline.text}</div>
+          <div className="mt-1" style={{ ...headlineStyle, fontSize: 22, color: partyText(props.headline.party) }}>{props.headline.text}{props.headline.tag !== false && partyTag(props.headline.text, props.headline.party) && <span className="ml-1.5 text-[13px] font-semibold" style={{ fontFamily: "var(--font-sans)", color: "var(--app-text-very-muted)" }}>{partyTag(props.headline.text, props.headline.party)}</span>}</div>
         )}
         {props.message && <div className="mt-1.5 text-[11.5px] leading-snug" style={{ color: "var(--app-text-muted)" }}>{props.message}</div>}
       </>
@@ -164,9 +166,13 @@ export default function CountyTooltip(props: CountyTooltipProps) {
         </div>
       </div>
     );
-    const row = (who: string, pct: number, votes: number | null, color: string, muted = false, note?: string, incumbent?: boolean) => (
+    const row = (who: string, pct: number, votes: number | null, color: string, muted = false, note?: string, incumbent?: boolean, tag?: string) => (
       <div className={`grid items-baseline ${isCard ? "gap-x-2" : "gap-x-2.5"}`} style={{ gridTemplateColumns: showVotes ? "minmax(0,1fr) auto auto" : "minmax(0,1fr) auto" }}>
-        <span className="truncate" style={{ color, fontWeight: muted ? 500 : 600 }}>{who}{incumbent && "*"}{note && <span className="ml-1 text-[10px] font-medium" style={{ color: "var(--app-text-very-muted)" }}>{note}</span>}</span>
+        <span className="flex min-w-0 items-baseline" style={{ color, fontWeight: muted ? 500 : 600 }}>
+          <span className="truncate">{who}{incumbent && "*"}</span>
+          {tag && <span className="ml-1 shrink-0 text-[10px] font-semibold" style={{ color: "var(--app-text-very-muted)" }}>{tag}</span>}
+          {note && <span className="ml-1 shrink-0 text-[10px] font-medium" style={{ color: "var(--app-text-very-muted)" }}>{note}</span>}
+        </span>
         {showVotes && <span className={`text-right ${projected ? "text-[12.5px]" : isCard ? "text-[10px]" : "text-[11px]"}`} style={{ color: projected && !muted ? "var(--app-text-primary)" : "var(--app-text-very-muted)" }}>{votes != null ? fmtInt(votes) : "—"}</span>}
         {/* Each row is its own grid, so the percent takes a fixed width ("100.0%") to keep the votes column aligned. */}
         <span className="min-w-[3.7em] text-right" style={{ color, fontWeight: muted ? 500 : 700 }}>{pct.toFixed(1)}%</span>
@@ -206,8 +212,8 @@ export default function CountyTooltip(props: CountyTooltipProps) {
           </>
         )}
         <div className={`grid tabular-nums ${projected ? "mt-2.5 gap-1 text-[15px]" : isCard ? "mt-1.5 gap-px text-[11px]" : "mt-2 gap-[3px] text-[12px]"}`}>
-          {row(lastName(dem.name), dem.pct, dem.votes, partyText(dem.party), false, dem.note, dem.incumbent)}
-          {row(lastName(rep.name), rep.pct, rep.votes, partyText(rep.party), false, rep.note, rep.incumbent)}
+          {row(lastName(dem.name), dem.pct, dem.votes, partyText(dem.party), false, dem.note, dem.incumbent, partyTag(dem.name, dem.party))}
+          {row(lastName(rep.name), rep.pct, rep.votes, partyText(rep.party), false, rep.note, rep.incumbent, partyTag(rep.name, rep.party))}
           {other.show && row("Other", other.pct, other.votes, "var(--app-text-very-muted)", true)}
           {projected && dem.votes != null && rep.votes != null && (() => {
             // The lead in raw votes, party-signed like the margin.
@@ -227,10 +233,10 @@ export default function CountyTooltip(props: CountyTooltipProps) {
     // still to come (the circle), the net votes counted so far, and the votes left to count.
     if (props.remaining) {
       const { votes, net, current } = props.remaining;
-      // "Booker +2,710", in the gaining candidate's colour; "Even" at a true zero.
+      // "Booker (D) +2,710", in the gaining candidate's colour; "Even" at a true zero.
       const lead = (n: number) => {
         const v = Math.round(Math.abs(n)), s = n > 0 ? rep : dem;
-        return { text: v === 0 ? "Even" : `${lastName(s.name)} +${fmtInt(v)}`, color: v === 0 ? "var(--app-text-muted)" : partyText(s.party) };
+        return { text: v === 0 ? "Even" : `${[lastName(s.name), partyTag(s.name, s.party)].filter(Boolean).join(" ")} +${fmtInt(v)}`, color: v === 0 ? "var(--app-text-muted)" : partyText(s.party) };
       };
       const left = votes > 0 ? lead(net) : { text: "None", color: "var(--app-text-muted)" };
       // The counted lead by party letter ("R+1,922") so a long name never pushes it to a second line.
@@ -300,7 +306,7 @@ function CountyPanel(props: CountyTooltipProps) {
     // circle) as the headline, then the net votes counted so far and the votes left to count.
     const { dem, rep } = props, { votes, net, current } = props.remaining;
     const v = Math.round(Math.abs(net)), s = net > 0 ? rep : dem;
-    const leftFig = votes <= 0 ? { text: "None", color: "var(--app-text-muted)" } : { text: v === 0 ? "Even" : `${lastName(s.name)} +${fmtInt(v)}`, color: v === 0 ? "var(--app-text-muted)" : partyText(s.party) };
+    const leftFig = votes <= 0 ? { text: "None", color: "var(--app-text-muted)" } : { text: v === 0 ? "Even" : `${[lastName(s.name), partyTag(s.name, s.party)].filter(Boolean).join(" ")} +${fmtInt(v)}`, color: v === 0 ? "var(--app-text-muted)" : partyText(s.party) };
     const nowVotes = Math.round(Math.abs(current)), nowParty = current > 0 ? rep.party : dem.party;
     const line = (k: string, val: ReactNode, color: string) => (
       <div className="flex items-baseline justify-between gap-3">
@@ -412,7 +418,7 @@ function CountyPanel(props: CountyTooltipProps) {
   } else {
     left = (
       <>
-        {props.headline && <div className="text-sm font-bold" style={{ color: partyText(props.headline.party) }}>{props.headline.text}</div>}
+        {props.headline && <div className="text-sm font-bold" style={{ color: partyText(props.headline.party) }}>{props.headline.text}{props.headline.tag !== false && partyTag(props.headline.text, props.headline.party) && <span className="ml-1 text-xs font-semibold" style={{ color: "var(--app-text-very-muted)" }}>{partyTag(props.headline.text, props.headline.party)}</span>}</div>}
         {props.message && <div className="text-sm" style={{ color: "var(--app-text-muted)" }}>{props.message}</div>}
       </>
     );

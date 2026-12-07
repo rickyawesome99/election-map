@@ -18,6 +18,7 @@ import "maplibre-gl/dist/maplibre-gl.css";
 import type { Feature, FeatureCollection } from "geojson";
 import { FIPS_TO_STATE } from "@/lib/fips";
 import { precinctTilesUrl } from "@/lib/precinctLookup";
+import { RDH_MAP_CREDIT } from "@/lib/precinctCredit";
 
 export type FinderLayer = "cd" | "senate" | "house" | "precinct";
 export type FinderView = { lat: number; lng: number; zoom: number; moved: boolean };
@@ -254,7 +255,7 @@ export default function DistrictFinderMap({ darkMode, pinPosition, flyTarget, st
     const wanted = new Set(precinctStates.split(",").filter(Boolean));
     for (const abbr of wanted) {
       const src = `df-pct-${abbr}`;
-      if (!map.getSource(src)) map.addSource(src, { type: "vector", url: `pmtiles://${precinctTilesUrl(abbr)}` });
+      if (!map.getSource(src)) map.addSource(src, { type: "vector", url: `pmtiles://${precinctTilesUrl(abbr)}`, attribution: RDH_MAP_CREDIT });
       const base = { source: src, "source-layer": PRECINCT_LAYER } as const;
       ensure({ id: `${src}-fill`, type: "fill", ...base, filter: ["==", ["id"], -1], paint: { "fill-color": SELECTED, "fill-opacity": 0.22 } }, "df-states-line");
       ensure({ id: `${src}-line`, type: "line", ...base, minzoom: 7, paint: { "line-color": line, "line-opacity": 0.85, "line-width": ["interpolate", ["linear"], ["zoom"], 7, 0.15, 10, 0.5, 14, 1.2] } }, "df-states-line");

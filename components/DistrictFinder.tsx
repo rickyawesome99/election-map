@@ -206,7 +206,7 @@ function SeatBlock({ seat, stateAbbr, layer, onLayer }: { seat: Seat; stateAbbr:
       </div>
       {newcomer && (
         <div className="mt-2 text-xs" style={{ color: "var(--app-text-muted)" }}>
-          Elected in {latest!.year}: <b style={{ color: partyColor(newcomer.party) }}>{newcomer.name}</b>
+          Elected in {latest!.year}: <b style={{ color: partyColor(newcomer.party) }}>{newcomer.name}</b>{newcomer.party === "D" || newcomer.party === "R" || newcomer.party === "I" ? ` (${newcomer.party})` : ""}
         </div>
       )}
 

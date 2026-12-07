@@ -2,6 +2,7 @@ import Link from "next/link";
 import { houseData, houseDistrictInfo, houseStatewideResults, presPastResults, senateData, senateNoElection, senateHoldovers, electionYear } from "@/data/forecastData";
 import { candidatePageHref } from "@/lib/candidatePages";
 import { getStatewideMargin, getNationalMargin } from "@/lib/statewideMargins";
+import { statewideRacesInDistrict, statewideHref } from "@/lib/statewideRaces";
 import { pviHistory } from "@/lib/pviHistory";
 import { getRatingColors } from "@/lib/colorScale";
 import RaceHero from "@/components/RaceHero";
@@ -15,16 +16,15 @@ import PastElectionMapPanel from "@/components/PastElectionMapPanel";
 import { raceResult2026 } from "@/lib/raceResults2026";
 import DemographicsStrip from "@/components/DemographicsStrip";
 import { districtDemographics, REDRAWN_SINCE_ACS_VINTAGE, TRACT_ESTIMATED_DISTRICTS } from "@/data/demographics";
-import { AboutRaceCard, incumbentFact, LedgerSubhead, CandidatesLedgerSection, ForecastCalculationCard, FundraisingLedgerSection, HouseOnlyRecentStatewideResultsSection, LedgerSectionHead, RacePollsSection, PastElectionResultsSection } from "@/components/RaceDetailSections";
+import { AboutRaceCard, incumbentFact, LedgerSubhead, CandidatesLedgerSection, HouseOnlyRecentStatewideResultsSection, LedgerSectionHead, PastElectionResultsSection } from "@/components/RaceDetailSections";
 import DistrictVoteHistoryChart from "@/components/DistrictVoteHistoryChart";
 import VoteHistoryTabbedSection from "@/components/VoteHistoryTabbedSection";
-import { forecastRace, forecastsFor, raceCard, projectRaceResults, projectedCountyMapEntries, getRaceForecastHistory } from "@/lib/final2026";
-import { RaceForecastTrend } from "@/components/ForecastTrend";
+import { forecastRace, forecastsFor, raceCard, projectRaceResults, projectedCountyMapEntries } from "@/lib/final2026";
 import { senateCandidatesByYear, specialSenateCandidatesByYear } from "@/data/senateCandidatesByYear";
 import { governorCandidatesByYear } from "@/data/governorCandidatesByYear";
-import { pastElectionHref, seatSwingBaseline } from "@/lib/pastElections";
+import { pastElectionHref, seatResults, seatSwingBaseline } from "@/lib/pastElections";
 import { PAGE_CONTAINER } from "@/lib/pageLayout";
-import FinalForecastPill from "@/components/FinalForecastPill";
+import FinalForecastSections from "@/components/FinalForecastSections";
 import { StatePill, OfficePill, HeldPill, PILL } from "@/components/RaceHeroPills";
 import { RaceRail, DistrictLocatorMap, StateLocatorMap, type SwitcherDistrict, type RailItem } from "@/components/RaceLocator";
 import { ABBR_TO_FIPS } from "@/lib/fips";
@@ -120,18 +120,11 @@ export default async function HousePage({ params }: { params: Promise<{ id: stri
     : "ACS 2020–24 5-year estimates.";
   // Every forecast number on this page is the final 2026 forecast, frozen (lib/final2026.ts).
   const card = raceCard("house", race.id);
-  const incumbentPts = card.incumbentPts; // office advantage + competitive-seat extra
-  const fundraising = card.fundraising;
-  const fundraisingSource = card.fundraisingSource;
-  const financeDetail = card.financeDetail;
   const districtTpl = card.tpl;
   // District TPL trend: today's live TPL (not the frozen 2026 forecast's), same as /states/[id].
   const tplDistrictId = parseInt(race.id, 10).toString();
   const districtModel = calculateDistrictModel(tplDistrictId);
   const tplE = getTplFit().E;
-  const moneyTerm = card.moneyTerm;
-  const fundraisingPts = moneyTerm.pts;
-  const gb = card.gb;
   const polling = card.polling;
   const pollMargin = polling.avg?.diff ?? null;
   const projectedMargin = card.projectedMargin;
@@ -141,8 +134,6 @@ export default async function HousePage({ params }: { params: Promise<{ id: stri
   const result = raceResult2026("house", race.id);
   // The race's permanent results page (lib/pastElections.ts), once it is called.
   const resultsHref2026 = pastElectionHref("house", race.name, 2026);
-  const raceHistory = getRaceForecastHistory("house", race);
-  const quality = card.quality;
   const forecastRating = forecast.rating; // Safe for a decided (same-party or uncontested) race, whatever the margin
   const { bg, text } = getRatingColors(forecastRating);
   // Headline shares are the projected vote's (shares of all votes, others set aside), except in a
@@ -158,7 +149,8 @@ export default async function HousePage({ params }: { params: Promise<{ id: stri
     ? (race.polyDem + race.kalshiDem) / 2
     : (race.polyDem ?? race.kalshiDem ?? null);
 
-  const pastResultsWithDiff = (race.pastResults ?? []).map((res) => {
+  // Newest first, 2026 included once called.
+  const pastResultsWithDiff = (seatResults("house", race.name)?.reverse() ?? race.pastResults ?? []).map((res) => {
     const nationalMargin = getNationalMargin("House", res.year);
     return {
       ...res,
@@ -201,6 +193,25 @@ export default async function HousePage({ params }: { params: Promise<{ id: stri
       swing,
     };
   });
+
+  // The state's other statewide offices (attorney general, secretary of state…) inside this district,
+  // each on the lines of its own year. A race with one candidate is left out: its district figure says nothing.
+  const stateOfficeResults = statewideRacesInDistrict(race.id)
+    .filter(({ race: sw }) => sw.result.demCandidate && sw.result.repCandidate)
+    .map(({ seat, race: sw, row }) => ({
+      year: sw.year,
+      race: `${seat.label}${sw.special ? " (special)" : ""}`,
+      raceHref: statewideHref(seat.seatId, sw.year),
+      demCandidate: sw.result.demCandidate,
+      repCandidate: sw.result.repCandidate,
+      demLabel: sw.result.demParty ?? "D",
+      repLabel: sw.result.repParty ?? "R",
+      demPct: row.demPct,
+      repPct: row.repPct,
+      demVotes: row.demVotes,
+      repVotes: row.repVotes,
+      stateDiff: stateDistrictCount > 1 && sw.year >= (multiDistrictSince[stateAbbr] ?? 0) ? parseFloat(((row.demPct - row.repPct) + (sw.result.margin ?? 0)).toFixed(1)) : null,
+    }));
 
   const PVI_DISPLAY_YEARS = [2026, 2024, 2022, 2020, 2018, 2016] as const;
   const districtPviByYear = pviHistory[race.id] ?? {};
@@ -351,53 +362,8 @@ export default async function HousePage({ params }: { params: Promise<{ id: stri
             </>)}
           </section>
 
-          <section>
-            <LedgerSectionHead label="Forecast Calculation" right={<FinalForecastPill />} rightClassName="self-center -my-1.5" />
-            <ForecastCalculationCard
-              bare
-              tpl={districtTpl}
-              genericBallot={gb}
-              tplLabel="District TPL"
-              tplHref={`/model/${stateAbbr.toLowerCase()}#${race.name.toLowerCase()}`}
-              incumbentPts={incumbentPts}
-              fundraisingPts={fundraising ? fundraisingPts : null}
-              moneyTerm={moneyTerm}
-              candidatePts={quality.pts}
-              candidateDetail={quality}
-              polling={polling}
-              projectedMargin={projectedMargin}
-              probabilityD={forecast.probability}
-              interval80={forecast.interval80}
-            />
-            {raceHistory && (<>
-              <LedgerSubhead rule={false} top="mt-3" label="Forecast Over Time" meta={<Link href="/analysis/internal-methodology#over-time" className="underline underline-offset-2" prefetch={false}>How this is built</Link>} />
-              <RaceForecastTrend inline dates={raceHistory.dates} probD={raceHistory.probD} margins={raceHistory.margins}
-                dem={{ name: race.candidates?.dem.name ?? "Democrat", party: race.candidates?.dem.party ?? "D" }}
-                rep={{ name: race.candidates?.rep.name ?? "Republican", party: race.candidates?.rep.party ?? "R" }} />
-            </>)}
-          </section>
-
-          {polling.avg && race.candidates && (
-            <section>
-              <LedgerSectionHead label="Polls" meta={`${polling.avg.n} pollster${polling.avg.n === 1 ? "" : "s"} (${polling.avg.nEff.toFixed(1)} effective) · ${Math.round(polling.weight * 100)}% of the projection`} />
-              <RacePollsSection polling={polling} demName={race.candidates.dem.name} repName={race.candidates.rep.name} />
-            </section>
-          )}
-
-          <section>
-            <LedgerSectionHead label="Fundraising" />
-            <FundraisingLedgerSection
-              dem={fundraising?.dem ?? null}
-              rep={fundraising?.rep ?? null}
-              demName={race.candidates?.dem.name}
-              repName={race.candidates?.rep.name}
-              source={fundraisingSource}
-              pendingNote={`no ${electionYear} FEC filings on record for this race yet`}
-              fundraisingPts={fundraisingPts}
-              typicalGapPct={moneyTerm.structuralGapPct}
-              detail={financeDetail}
-            />
-          </section>
+          {/* The final forecast lives on the race's 2026 results page once it has one; until then, here. */}
+          {!resultsHref2026 && <FinalForecastSections office="house" seatId={race.name} />}
 
           <section>
             <VoteHistoryTabbedSection
@@ -425,10 +391,22 @@ export default async function HousePage({ params }: { params: Promise<{ id: stri
                   label: "Statewide",
                   content: <HouseOnlyRecentStatewideResultsSection results={statewideResultsWithDiff} state={stateAbbr} density="compact" cardStyle="ledger" bare />,
                 },
+                ...(stateOfficeResults.length > 0 ? [{
+                  key: "state-offices",
+                  label: "State Offices",
+                  content: (
+                    <>
+                      <HouseOnlyRecentStatewideResultsSection results={stateOfficeResults} state={stateAbbr} density="compact" cardStyle="ledger" bare />
+                      <p className="mt-2 text-[11px]" style={{ color: "var(--app-text-very-muted)" }}>
+                        Each race on the district&apos;s lines of that year. Whole counties are exact; a county divided between districts is split with the office&apos;s precinct returns where they are on file, otherwise the way its top-of-the-ticket vote split.
+                      </p>
+                    </>
+                  ),
+                }] : []),
                 ...((pastResultsWithDiff.length > 0 || statewideResultsWithDiff.length > 0) ? [{
                   key: "chart",
                   label: "Graph",
-                  content: <DistrictVoteHistoryChart houseResults={pastResultsWithDiff} statewideResults={statewideResultsWithDiff} forecast={{ year: electionYear, margin: projectedMargin }} />,
+                  content: <DistrictVoteHistoryChart houseResults={pastResultsWithDiff} statewideResults={statewideResultsWithDiff} forecast={result ? null : { year: electionYear, margin: projectedMargin }} />,
                 }] : []),
               ]}
             />

@@ -97,7 +97,8 @@ function BodyCell({ body, className }: { body: HeroBody; className?: string }) {
         <div className={`mt-0 truncate text-[1.1rem] font-bold leading-none sm:whitespace-normal sm:leading-[1.1] sm:[text-wrap:balance] sm:mt-1 ${(body.holder?.length ?? 0) > 17 ? "sm:text-[1rem]" : (body.holder?.length ?? 0) > 11 ? "sm:text-[1.15rem]" : "sm:text-[1.3rem]"}`} style={{ fontFamily: "var(--font-serif)", color: gov ? PARTY_COLOR[gov] : undefined }} title={body.holder}>
           {body.holder ?? "—"}
         </div>
-        <div className="mt-1.5 hidden text-[11px] font-semibold leading-none sm:block" style={{ color: "var(--app-text-muted)" }}>
+        {/* The party: under the name at desktop, beside it on a phone, so it never rests on the name's colour. */}
+        <div className="shrink-0 text-[11px] font-semibold leading-none sm:mt-1.5" style={{ color: "var(--app-text-muted)" }}>
           {gov ? PARTY_NAME[gov] : "Vacant"}
         </div>
       </div>

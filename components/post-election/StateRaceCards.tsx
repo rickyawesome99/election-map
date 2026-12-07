@@ -87,7 +87,7 @@ function RaceCard({ row, popularVote, year, onSelect, index }: { row: PostElecti
           <span className="truncate text-[15px] font-semibold">{name}</span>
           {hasVotes && !won && <span className="rc-live" style={{ color: callSideColor(proj.currentMargin, prior) }} title="Counting" />}
         </span>
-        {won && (!past || flipped) && <span key={won} className="rc-badge font-mono text-[10px] font-bold uppercase tracking-wider" style={{ color: on(partyColor(won)) }} title={flipped ? `${past ? "Flips" : "Called; flips"} a seat ${prior.seatParty} ${past ? "won last time" : "held"}` : undefined}>{flipped ? "Flip" : "Called"}</span>}
+        {won && (!past || flipped) && <span key={won} className="rc-badge font-mono text-[10px] font-bold uppercase tracking-wider" style={{ color: on(partyColor(won)) }} title={flipped ? `${past ? "Flips" : "Called; flips"} a seat ${prior.seatParty} ${past ? "won last time" : "held"}` : undefined}>{flipped ? "Flip" : "Called"} {won}</span>}
       </div>
       {hasVotes ? (
         <>
@@ -100,7 +100,11 @@ function RaceCard({ row, popularVote, year, onSelect, index }: { row: PostElecti
       ) : past ? (
         <>
           <div className="mt-1 text-xl font-extrabold leading-none">Unopposed</div>
-          <div className="mt-1 text-[11px]" style={soft ?? veryMuted}>No votes reported</div>
+          {/* The winner by name and party: the card's fill is otherwise the only sign of the party. */}
+          {(() => {
+            const w = won ? (prior.dem.party === won ? prior.dem : prior.rep.party === won ? prior.rep : null) : null;
+            return <div className="mt-1 truncate text-[11px]" style={soft ?? veryMuted}>{w?.name ? <><b style={{ color: on(partyColor(won)) }}>{w.name.trim().split(/\s+/).pop()} ({won})</b> · no votes reported</> : "No votes reported"}</div>;
+          })()}
         </>
       ) : (
         <>

@@ -132,8 +132,8 @@ export default function LegislaturesPage() {
                 voteStat("Adjusted vote", res.adjVotes > 0 ? res.adjSum / res.adjVotes : null, "one-party seats given a two-party race"),
                 {
                   label: "Chambers",
-                  value: <><StatFigure color="var(--party-dem)">{res.demAfter}</StatFigure> <StatFigure color="var(--app-text-very-muted)">–</StatFigure> <StatFigure color="var(--party-rep)">{res.chambers - res.demAfter}</StatFigure></>,
-                  sub: <>was {res.demBefore}–{res.chambers - res.demBefore}{flipped > 0 ? <> · {[res.chamberFlipD ? `${res.chamberFlipD} to D` : "", res.chamberFlipR ? `${res.chamberFlipR} to R` : ""].filter(Boolean).join(", ")}</> : null}</>,
+                  value: <><StatFigure color="var(--party-dem)">{res.demAfter}D</StatFigure> <StatFigure color="var(--app-text-very-muted)">–</StatFigure> <StatFigure color="var(--party-rep)">{res.chambers - res.demAfter}R</StatFigure></>,
+                  sub: <>was {res.demBefore}D–{res.chambers - res.demBefore}R{flipped > 0 ? <> · {[res.chamberFlipD ? `${res.chamberFlipD} to D` : "", res.chamberFlipR ? `${res.chamberFlipR} to R` : ""].filter(Boolean).join(", ")}</> : null}</>,
                 },
               ]}
             />

@@ -8,7 +8,7 @@ import { A, BuildUp, Chapter, KeyFigures, Label, Num, QA, SeeIt, SimpleTable, St
 
 const OFFICE = { P: "President", S: "Senate", G: "Governor", H: "House" } as const;
 const signed = (v: number) => `${v >= 0 ? "+" : "−"}${Math.abs(v).toFixed(1)}`;
-const Name = ({ row }: { row: WarRow }) => <span className="font-semibold" style={{ color: row.party === "R" ? "var(--party-rep)" : row.party === "D" ? "var(--party-dem)" : "var(--app-text-primary)" }}>{row.candidate}</span>;
+const Name = ({ row }: { row: WarRow }) => <span className="font-semibold" style={{ color: row.party === "R" ? "var(--party-rep)" : row.party === "D" ? "var(--party-dem)" : "var(--app-text-primary)" }}>{row.candidate}{row.party === "D" || row.party === "R" || row.party === "I" ? <span className="ml-1 text-[0.8em]" style={{ color: "var(--app-text-very-muted)" }}>({row.party})</span> : null}</span>;
 
 export default function WarPublic() {
   const rows = computeWarTable();

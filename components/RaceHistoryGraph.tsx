@@ -303,7 +303,7 @@ export default function RaceHistoryGraph({ series, forecast, subject }: {
                 const st = styleOf(s.key);
                 const v = valueOf(p)!;
                 // A single seat names its winner; several lines name the office.
-                const winner = p.margin > 0 ? { name: lastName(p.repName) ?? "Republican", ink: "var(--party-rep)" } : { name: lastName(p.demName) ?? "Democrat", ink: "var(--party-dem)" };
+                const winner = p.margin > 0 ? { name: lastName(p.repName) ? `${lastName(p.repName)} (R)` : "Republican", ink: "var(--party-rep)" } : { name: lastName(p.demName) ? `${lastName(p.demName)} (D)` : "Democrat", ink: "var(--party-dem)" };
                 return (
                   <div key={pk(s.key, p)} className="flex items-baseline justify-between gap-3">
                     <span className="flex items-center gap-1.5 font-semibold" style={single ? { color: winner.ink } : undefined}>

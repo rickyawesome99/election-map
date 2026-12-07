@@ -1,0 +1,617 @@
+race_id,state,year,district_id,district_name,dem_votes,rep_votes,total_votes,dem_pct,rep_pct,margin,est_pct,missing_pct,method
+governor-AK-2026,AK,2026,201,AK-01,145546,138531,284077,51.23,48.77,2.47,0.0,0,statewide
+governor-AL-2026,AL,2026,101,AL-01,102216,132255,235144,43.47,56.24,-12.77,4.8,0,counties + precinct votes
+governor-AL-2026,AL,2026,102,AL-02,125436,106111,232084,54.05,45.72,8.33,19.6,0,counties + precinct votes
+governor-AL-2026,AL,2026,103,AL-03,87359,134966,223252,39.13,60.45,-21.32,66.9,0,counties + precinct votes
+governor-AL-2026,AL,2026,104,AL-04,62152,151355,214539,28.97,70.55,-41.58,71.6,0,counties + precinct votes
+governor-AL-2026,AL,2026,105,AL-05,132199,134782,268120,49.31,50.27,-0.96,85.1,0,counties + precinct votes
+governor-AL-2026,AL,2026,106,AL-06,112591,137815,251421,44.78,54.81,-10.03,93.3,0,counties + precinct votes
+governor-AL-2026,AL,2026,107,AL-07,184915,75626,261142,70.81,28.96,41.85,76.3,0,counties + precinct votes
+governor-AR-2026,AR,2026,501,AR-01,61400,119781,195856,31.35,61.16,-29.81,1.4,0,counties + top of ticket
+governor-AR-2026,AR,2026,502,AR-02,113167,121386,252720,44.78,48.03,-3.25,48.1,0,counties + top of ticket
+governor-AR-2026,AR,2026,503,AR-03,101322,119984,235613,43.0,50.92,-7.92,12.8,0,counties + top of ticket
+governor-AR-2026,AR,2026,504,AR-04,67168,116845,203889,32.94,57.31,-24.36,4.8,0,counties + top of ticket
+governor-AZ-2026,AZ,2026,401,AZ-01,217252,174112,396529,54.79,43.91,10.88,100.0,0,counties + precinct votes
+governor-AZ-2026,AZ,2026,402,AZ-02,159368,158016,324955,49.04,48.63,0.42,18.8,0,counties + precinct votes
+governor-AZ-2026,AZ,2026,403,AZ-03,126319,23973,153866,82.1,15.58,66.52,100.0,0,counties + precinct votes
+governor-AZ-2026,AZ,2026,404,AZ-04,159812,90003,254873,62.7,35.31,27.39,100.0,0,counties + precinct votes
+governor-AZ-2026,AZ,2026,405,AZ-05,159659,158141,323175,49.4,48.93,0.47,100.0,0,counties + precinct votes
+governor-AZ-2026,AZ,2026,406,AZ-06,201568,147578,356031,56.62,41.45,15.16,99.4,0,counties + precinct votes
+governor-AZ-2026,AZ,2026,407,AZ-07,147119,51877,204699,71.87,25.34,46.53,93.1,0,counties + precinct votes
+governor-AZ-2026,AZ,2026,408,AZ-08,140378,133911,279316,50.26,47.94,2.32,100.0,0,counties + precinct votes
+governor-AZ-2026,AZ,2026,409,AZ-09,123349,156811,285703,43.17,54.89,-11.71,98.2,0,counties + precinct votes
+governor-CA-2026,CA,2026,601,CA-01,172089,119338,291588,59.02,40.93,18.09,55.7,0,counties + top of ticket
+governor-CA-2026,CA,2026,602,CA-02,209370,116224,325300,64.36,35.73,28.63,13.5,0,counties + top of ticket
+governor-CA-2026,CA,2026,603,CA-03,183765,130564,315081,58.32,41.44,16.88,82.9,0,counties + top of ticket
+governor-CA-2026,CA,2026,604,CA-04,183216,112367,296149,61.87,37.94,23.92,59.9,0,counties + top of ticket
+governor-CA-2026,CA,2026,605,CA-05,136529,161774,302691,45.11,53.45,-8.34,71.6,0,counties + top of ticket
+governor-CA-2026,CA,2026,606,CA-06,167461,120177,288644,58.02,41.64,16.38,100.0,0,counties + top of ticket
+governor-CA-2026,CA,2026,607,CA-07,180593,116768,296291,60.95,39.41,21.54,100.0,0,counties + top of ticket
+governor-CA-2026,CA,2026,608,CA-08,186400,75827,261137,71.38,29.04,42.34,39.8,0,counties + top of ticket
+governor-CA-2026,CA,2026,609,CA-09,142138,83214,224447,63.33,37.08,26.25,100.0,0,counties + top of ticket
+governor-CA-2026,CA,2026,610,CA-10,221220,98506,321287,68.85,30.66,38.19,100.0,0,counties + top of ticket
+governor-CA-2026,CA,2026,611,CA-11,263599,43173,306266,86.07,14.1,71.97,100.0,0,counties + top of ticket
+governor-CA-2026,CA,2026,612,CA-12,247634,26239,268472,92.24,9.77,82.46,100.0,0,counties + top of ticket
+governor-CA-2026,CA,2026,613,CA-13,107789,70031,175232,61.51,39.96,21.55,57.5,0,counties + top of ticket
+governor-CA-2026,CA,2026,614,CA-14,171202,66492,242128,70.71,27.46,43.25,100.0,0,counties + top of ticket
+governor-CA-2026,CA,2026,615,CA-15,192471,63776,256887,74.92,24.83,50.1,100.0,0,counties + top of ticket
+governor-CA-2026,CA,2026,616,CA-16,213212,70510,282803,75.39,24.93,50.46,100.0,0,counties + top of ticket
+governor-CA-2026,CA,2026,617,CA-17,156829,61037,218951,71.63,27.88,43.75,100.0,0,counties + top of ticket
+governor-CA-2026,CA,2026,618,CA-18,136578,63215,200239,68.21,31.57,36.64,88.3,0,counties + top of ticket
+governor-CA-2026,CA,2026,619,CA-19,224063,96456,320707,69.87,30.08,39.79,100.0,0,counties + top of ticket
+governor-CA-2026,CA,2026,620,CA-20,113113,144406,265564,42.59,54.38,-11.78,100.0,0,counties + top of ticket
+governor-CA-2026,CA,2026,621,CA-21,107636,66522,170053,63.3,39.12,24.18,100.0,0,counties + top of ticket
+governor-CA-2026,CA,2026,622,CA-22,90395,59026,143342,63.06,41.18,21.88,100.0,0,counties + top of ticket
+governor-CA-2026,CA,2026,623,CA-23,111979,108308,229008,48.9,47.29,1.6,100.0,0,counties + top of ticket
+governor-CA-2026,CA,2026,624,CA-24,196883,104077,300044,65.62,34.69,30.93,47.1,0,counties + top of ticket
+governor-CA-2026,CA,2026,625,CA-25,143750,82375,222437,64.63,37.03,27.59,81.3,0,counties + top of ticket
+governor-CA-2026,CA,2026,626,CA-26,181017,107210,290442,62.32,36.91,25.41,100.0,0,counties + top of ticket
+governor-CA-2026,CA,2026,627,CA-27,148869,88955,246685,60.35,36.06,24.29,100.0,0,counties + top of ticket
+governor-CA-2026,CA,2026,628,CA-28,190309,81299,272636,69.8,29.82,39.98,100.0,0,counties + top of ticket
+governor-CA-2026,CA,2026,629,CA-29,148045,51549,198832,74.46,25.93,48.53,100.0,0,counties + top of ticket
+governor-CA-2026,CA,2026,630,CA-30,223141,65600,284911,78.32,23.02,55.29,100.0,0,counties + top of ticket
+governor-CA-2026,CA,2026,631,CA-31,151766,85560,243237,62.39,35.18,27.22,100.0,0,counties + top of ticket
+governor-CA-2026,CA,2026,632,CA-32,207233,93657,302208,68.57,30.99,37.58,100.0,0,counties + top of ticket
+governor-CA-2026,CA,2026,633,CA-33,138094,72737,205286,67.27,35.43,31.84,100.0,0,counties + top of ticket
+governor-CA-2026,CA,2026,634,CA-34,148731,33019,177437,83.82,18.61,65.21,100.0,0,counties + top of ticket
+governor-CA-2026,CA,2026,635,CA-35,138958,79052,216106,64.3,36.58,27.72,100.0,0,counties + top of ticket
+governor-CA-2026,CA,2026,636,CA-36,245303,80810,323907,75.73,24.95,50.78,100.0,0,counties + top of ticket
+governor-CA-2026,CA,2026,637,CA-37,174235,30219,195587,89.08,15.45,73.63,100.0,0,counties + top of ticket
+governor-CA-2026,CA,2026,638,CA-38,133469,79945,217271,61.43,36.8,24.63,100.0,0,counties + top of ticket
+governor-CA-2026,CA,2026,639,CA-39,129494,70873,196071,66.04,36.15,29.9,100.0,0,counties + top of ticket
+governor-CA-2026,CA,2026,640,CA-40,158012,151780,317461,49.77,47.81,1.96,100.0,0,counties + top of ticket
+governor-CA-2026,CA,2026,641,CA-41,161410,92433,258919,62.34,35.7,26.64,100.0,0,counties + top of ticket
+governor-CA-2026,CA,2026,642,CA-42,178451,112757,290964,61.33,38.75,22.58,100.0,0,counties + top of ticket
+governor-CA-2026,CA,2026,643,CA-43,153054,37539,185810,82.37,20.2,62.17,100.0,0,counties + top of ticket
+governor-CA-2026,CA,2026,644,CA-44,136895,46827,182881,74.85,25.61,49.25,100.0,0,counties + top of ticket
+governor-CA-2026,CA,2026,645,CA-45,141624,106008,248583,56.97,42.64,14.33,100.0,0,counties + top of ticket
+governor-CA-2026,CA,2026,646,CA-46,120397,70973,188432,63.89,37.67,26.23,100.0,0,counties + top of ticket
+governor-CA-2026,CA,2026,647,CA-47,175400,122401,296522,59.15,41.28,17.87,100.0,0,counties + top of ticket
+governor-CA-2026,CA,2026,648,CA-48,161855,112762,275664,58.71,40.91,17.81,100.0,0,counties + top of ticket
+governor-CA-2026,CA,2026,649,CA-49,196123,130488,327630,59.86,39.83,20.03,100.0,0,counties + top of ticket
+governor-CA-2026,CA,2026,650,CA-50,198980,115256,314262,63.32,36.68,26.64,100.0,0,counties + top of ticket
+governor-CA-2026,CA,2026,651,CA-51,192228,108199,299749,64.13,36.1,28.03,100.0,0,counties + top of ticket
+governor-CA-2026,CA,2026,652,CA-52,147869,82781,229726,64.37,36.03,28.33,100.0,0,counties + top of ticket
+governor-CO-2026,CO,2026,801,CO-01,261004,36522,309662,84.29,11.79,72.49,100.0,0,counties + top of ticket
+governor-CO-2026,CO,2026,802,CO-02,279074,79996,373921,74.63,21.39,53.24,41.3,0,counties + top of ticket
+governor-CO-2026,CO,2026,803,CO-03,166907,152852,336013,49.67,45.49,4.18,1.3,0,counties + top of ticket
+governor-CO-2026,CO,2026,804,CO-04,175148,178897,385602,45.42,46.39,-0.97,84.6,0,counties + top of ticket
+governor-CO-2026,CO,2026,805,CO-05,155266,135669,310667,49.98,43.67,6.31,100.0,0,counties + top of ticket
+governor-CO-2026,CO,2026,806,CO-06,198937,81450,297593,66.85,27.37,39.48,100.0,0,counties + top of ticket
+governor-CO-2026,CO,2026,807,CO-07,236662,120134,378586,62.51,31.73,30.78,72.7,0,counties + top of ticket
+governor-CO-2026,CO,2026,808,CO-08,166210,105018,289383,57.44,36.29,21.15,100.0,0,counties + top of ticket
+governor-CT-2026,CT,2026,901,CT-01,164161,93288,257453,63.76,36.23,27.53,100.0,0,counties + precinct votes
+governor-CT-2026,CT,2026,902,CT-02,161827,128458,290295,55.75,44.25,11.49,29.1,0,counties + precinct votes
+governor-CT-2026,CT,2026,903,CT-03,154718,100942,255702,60.51,39.48,21.03,100.0,0,counties + precinct votes
+governor-CT-2026,CT,2026,904,CT-04,152629,90600,243234,62.75,37.25,25.5,100.0,0,counties + precinct votes
+governor-CT-2026,CT,2026,905,CT-05,138915,110945,249864,55.6,44.4,11.19,100.0,0,counties + precinct votes
+governor-FL-2026,FL,2026,1201,FL-01,101976,183870,290544,35.1,63.28,-28.19,7.8,0,counties + top of ticket
+governor-FL-2026,FL,2026,1202,FL-02,144567,163432,312296,46.29,52.33,-6.04,4.1,0,counties + top of ticket
+governor-FL-2026,FL,2026,1203,FL-03,131255,162302,297661,44.1,54.53,-10.43,31.6,0,counties + top of ticket
+governor-FL-2026,FL,2026,1204,FL-04,148465,149885,299549,49.56,50.04,-0.47,52.0,0,counties + top of ticket
+governor-FL-2026,FL,2026,1205,FL-05,145661,183557,337726,43.13,54.35,-11.22,100.0,0,counties + top of ticket
+governor-FL-2026,FL,2026,1206,FL-06,130721,204378,340303,38.41,60.06,-21.64,73.5,0,counties + top of ticket
+governor-FL-2026,FL,2026,1207,FL-07,159766,162390,327363,48.8,49.61,-0.8,40.2,0,counties + top of ticket
+governor-FL-2026,FL,2026,1208,FL-08,150273,167393,322898,46.54,51.84,-5.3,16.6,0,counties + top of ticket
+governor-FL-2026,FL,2026,1209,FL-09,134674,146293,286595,46.99,51.05,-4.05,55.2,0,counties + top of ticket
+governor-FL-2026,FL,2026,1210,FL-10,162763,70297,231835,70.21,30.32,39.88,100.0,0,counties + top of ticket
+governor-FL-2026,FL,2026,1211,FL-11,164182,192548,363507,45.17,52.97,-7.8,73.8,0,counties + top of ticket
+governor-FL-2026,FL,2026,1212,FL-12,141360,145405,291538,48.49,49.88,-1.39,100.0,0,counties + top of ticket
+governor-FL-2026,FL,2026,1213,FL-13,150343,160110,316858,47.45,50.53,-3.08,100.0,0,counties + top of ticket
+governor-FL-2026,FL,2026,1214,FL-14,151734,139256,298547,50.82,46.64,4.18,100.0,0,counties + top of ticket
+governor-FL-2026,FL,2026,1215,FL-15,135744,161953,300084,45.24,53.97,-8.73,48.3,0,counties + top of ticket
+governor-FL-2026,FL,2026,1216,FL-16,159381,177813,340333,46.83,52.25,-5.42,42.0,0,counties + top of ticket
+governor-FL-2026,FL,2026,1217,FL-17,146651,210988,361720,40.54,58.33,-17.79,100.0,0,counties + top of ticket
+governor-FL-2026,FL,2026,1218,FL-18,134436,136858,274858,48.91,49.79,-0.88,100.0,0,counties + top of ticket
+governor-FL-2026,FL,2026,1219,FL-19,123799,201888,329375,37.59,61.29,-23.71,100.0,0,counties + top of ticket
+governor-FL-2026,FL,2026,1220,FL-20,188439,61295,245414,76.78,24.98,51.81,100.0,0,counties + top of ticket
+governor-FL-2026,FL,2026,1221,FL-21,158974,177789,343268,46.31,51.79,-5.48,37.2,0,counties + top of ticket
+governor-FL-2026,FL,2026,1222,FL-22,147468,143245,297404,49.59,48.17,1.42,96.6,0,counties + top of ticket
+governor-FL-2026,FL,2026,1223,FL-23,163692,97278,260128,62.93,37.4,25.53,100.0,0,counties + top of ticket
+governor-FL-2026,FL,2026,1224,FL-24,165060,49790,203032,81.3,24.52,56.77,100.0,0,counties + top of ticket
+governor-FL-2026,FL,2026,1225,FL-25,145578,129278,282888,51.46,45.7,5.76,100.0,0,counties + top of ticket
+governor-FL-2026,FL,2026,1226,FL-26,112311,115569,238922,47.01,48.37,-1.36,100.0,0,counties + top of ticket
+governor-FL-2026,FL,2026,1227,FL-27,123378,114783,242812,50.81,47.27,3.54,100.0,0,counties + top of ticket
+governor-FL-2026,FL,2026,1228,FL-28,107340,126184,242121,44.33,52.12,-7.78,86.6,0,counties + top of ticket
+governor-GA-2026,GA,2026,1301,GA-01,128367,145199,273567,46.92,53.08,-6.15,6.7,0,counties + precinct votes
+governor-GA-2026,GA,2026,1302,GA-02,142904,102160,245064,58.31,41.69,16.63,40.6,0,counties + precinct votes
+governor-GA-2026,GA,2026,1303,GA-03,129000,193813,322813,39.96,60.04,-20.08,28.9,0,counties + precinct votes
+governor-GA-2026,GA,2026,1304,GA-04,212807,51537,264344,80.5,19.5,61.01,100.0,0,counties + precinct votes
+governor-GA-2026,GA,2026,1305,GA-05,269370,37405,306775,87.81,12.19,75.61,100.0,0,counties + precinct votes
+governor-GA-2026,GA,2026,1306,GA-06,256714,70743,327456,78.4,21.6,56.79,100.0,0,counties + precinct votes
+governor-GA-2026,GA,2026,1307,GA-07,140128,201115,341243,41.06,58.94,-17.87,60.6,0,counties + precinct votes
+governor-GA-2026,GA,2026,1308,GA-08,105053,161033,266086,39.48,60.52,-21.04,26.9,0,counties + precinct votes
+governor-GA-2026,GA,2026,1309,GA-09,119778,190127,309905,38.65,61.35,-22.7,55.7,0,counties + precinct votes
+governor-GA-2026,GA,2026,1310,GA-10,147562,179207,326770,45.16,54.84,-9.68,26.0,0,counties + precinct votes
+governor-GA-2026,GA,2026,1311,GA-11,139695,190835,330530,42.26,57.74,-15.47,76.8,0,counties + precinct votes
+governor-GA-2026,GA,2026,1312,GA-12,128558,142338,270897,47.46,52.54,-5.09,3.8,0,counties + precinct votes
+governor-GA-2026,GA,2026,1313,GA-13,244513,67570,312081,78.35,21.65,56.7,87.6,0,counties + precinct votes
+governor-GA-2026,GA,2026,1314,GA-14,109469,177844,287313,38.1,61.9,-23.8,23.8,0,counties + precinct votes
+governor-HI-2026,HI,2026,1501,HI-01,139194,48890,188084,74.01,25.99,48.01,100.0,0,counties + precinct votes
+governor-HI-2026,HI,2026,1502,HI-02,140251,56368,196619,71.33,28.67,42.66,35.4,0,counties + precinct votes
+governor-IA-2026,IA,2026,1901,IA-01,201663,147460,349591,57.69,42.18,15.5,0.0,0,counties + precinct votes
+governor-IA-2026,IA,2026,1902,IA-02,199926,150654,350984,56.96,42.92,14.04,0.0,0,counties + precinct votes
+governor-IA-2026,IA,2026,1903,IA-03,215600,140558,356622,60.46,39.41,21.04,0.0,0,counties + precinct votes
+governor-IA-2026,IA,2026,1904,IA-04,142381,169353,312154,45.61,54.25,-8.64,0.0,0,counties + precinct votes
+governor-ID-2026,ID,2026,1601,ID-01,102546,239254,382931,26.78,62.48,-35.7,28.9,0,counties + precinct votes
+governor-ID-2026,ID,2026,1602,ID-02,128939,169293,334827,38.51,50.56,-12.05,35.0,0,counties + precinct votes
+governor-IL-2026,IL,2026,1701,IL-01,183228,60387,244286,75.01,24.72,50.29,100.0,0,counties + top of ticket
+governor-IL-2026,IL,2026,1702,IL-02,163971,58396,217951,75.23,26.79,48.44,95.5,0,counties + top of ticket
+governor-IL-2026,IL,2026,1703,IL-03,147937,46120,201366,73.47,22.9,50.56,100.0,0,counties + top of ticket
+governor-IL-2026,IL,2026,1704,IL-04,115584,35998,160712,71.92,22.4,49.52,100.0,0,counties + top of ticket
+governor-IL-2026,IL,2026,1705,IL-05,218886,55330,284367,76.97,19.46,57.52,100.0,0,counties + top of ticket
+governor-IL-2026,IL,2026,1706,IL-06,163475,87517,280133,58.36,31.24,27.11,100.0,0,counties + top of ticket
+governor-IL-2026,IL,2026,1707,IL-07,196497,21853,210951,93.15,10.36,82.79,100.0,0,counties + top of ticket
+governor-IL-2026,IL,2026,1708,IL-08,140442,75528,234083,60.0,32.27,27.73,100.0,0,counties + top of ticket
+governor-IL-2026,IL,2026,1709,IL-09,201525,54298,263287,76.54,20.62,55.92,100.0,0,counties + top of ticket
+governor-IL-2026,IL,2026,1710,IL-10,168101,70708,247670,67.87,28.55,39.32,100.0,0,counties + top of ticket
+governor-IL-2026,IL,2026,1711,IL-11,169375,92040,270249,62.67,34.06,28.62,100.0,0,counties + top of ticket
+governor-IL-2026,IL,2026,1712,IL-12,75852,199766,284658,26.65,70.18,-43.53,15.1,0,counties + top of ticket
+governor-IL-2026,IL,2026,1713,IL-13,148361,101548,256341,57.88,39.61,18.26,93.1,0,counties + top of ticket
+governor-IL-2026,IL,2026,1714,IL-14,146139,94991,248273,58.86,38.26,20.6,80.2,0,counties + top of ticket
+governor-IL-2026,IL,2026,1715,IL-15,85234,193076,289286,29.46,66.74,-37.28,43.6,0,counties + top of ticket
+governor-IL-2026,IL,2026,1716,IL-16,117189,164510,294805,39.75,55.8,-16.05,71.6,0,counties + top of ticket
+governor-IL-2026,IL,2026,1717,IL-17,130331,101903,239963,54.31,42.47,11.85,62.4,0,counties + top of ticket
+governor-KS-2026,KS,2026,2001,KS-01,108328,144835,252221,42.95,57.42,-14.47,20.8,0,counties + top of ticket
+governor-KS-2026,KS,2026,2002,KS-02,119064,126217,245688,48.46,51.37,-2.91,16.0,0,counties + top of ticket
+governor-KS-2026,KS,2026,2003,KS-03,201377,135954,337866,59.6,40.24,19.36,4.7,0,counties + top of ticket
+governor-KS-2026,KS,2026,2004,KS-04,122474,136593,259067,47.28,52.72,-5.45,0.4,0,counties + top of ticket
+governor-MA-2026,MA,2026,2501,MA-01,164672,116379,294341,55.95,39.54,16.41,28.0,0,counties + precinct votes
+governor-MA-2026,MA,2026,2502,MA-02,186983,106392,305345,61.24,34.84,26.39,100.0,0,counties + precinct votes
+governor-MA-2026,MA,2026,2503,MA-03,167201,96915,273922,61.04,35.38,25.66,100.0,0,counties + precinct votes
+governor-MA-2026,MA,2026,2504,MA-04,185948,117674,313892,59.24,37.49,21.75,100.0,0,counties + precinct votes
+governor-MA-2026,MA,2026,2505,MA-05,217602,73062,299188,72.73,24.42,48.31,100.0,0,counties + precinct votes
+governor-MA-2026,MA,2026,2506,MA-06,205927,128391,342633,60.1,37.47,22.63,100.0,0,counties + precinct votes
+governor-MA-2026,MA,2026,2507,MA-07,178397,27983,215614,82.74,12.98,69.76,100.0,0,counties + precinct votes
+governor-MA-2026,MA,2026,2508,MA-08,188237,104620,302384,62.25,34.6,27.65,100.0,0,counties + precinct votes
+governor-MA-2026,MA,2026,2509,MA-09,196189,159092,366792,53.49,43.37,10.11,62.5,0,counties + precinct votes
+governor-MD-2026,MD,2026,2401,MD-01,128960,175364,317469,40.62,55.24,-14.62,8.5,0,counties + precinct votes
+governor-MD-2026,MD,2026,2402,MD-02,169111,107360,290641,58.19,36.94,21.25,100.0,0,counties + precinct votes
+governor-MD-2026,MD,2026,2403,MD-03,194183,105794,314369,61.77,33.65,28.12,55.5,0,counties + precinct votes
+governor-MD-2026,MD,2026,2404,MD-04,187490,13788,210259,89.17,6.56,82.61,100.0,0,counties + precinct votes
+governor-MD-2026,MD,2026,2405,MD-05,224090,92016,329461,68.02,27.93,40.09,53.7,0,counties + precinct votes
+governor-MD-2026,MD,2026,2406,MD-06,159326,110055,280292,56.84,39.26,17.58,28.8,0,counties + precinct votes
+governor-MD-2026,MD,2026,2407,MD-07,175138,34725,223719,78.28,15.52,62.76,100.0,0,counties + precinct votes
+governor-MD-2026,MD,2026,2408,MD-08,239583,44954,294395,81.38,15.27,66.11,100.0,0,counties + precinct votes
+governor-ME-2026,ME,2026,2301,ME-01,235922,116079,382273,61.72,30.37,31.35,6.7,0,counties + precinct votes
+governor-ME-2026,ME,2026,2302,ME-02,151205,156258,335333,45.09,46.6,-1.51,11.0,0,counties + precinct votes
+governor-MI-2026,MI,2026,2601,MI-01,177934,219922,405841,43.84,54.19,-10.35,0.5,0,counties + top of ticket
+governor-MI-2026,MI,2026,2602,MI-02,141116,213455,365664,38.59,58.37,-19.78,30.4,0,counties + top of ticket
+governor-MI-2026,MI,2026,2603,MI-03,217299,153030,373520,58.18,40.97,17.21,100.0,0,counties + top of ticket
+governor-MI-2026,MI,2026,2604,MI-04,188728,177409,371456,50.81,47.76,3.05,74.5,0,counties + top of ticket
+governor-MI-2026,MI,2026,2605,MI-05,138920,193340,340592,40.79,56.77,-15.98,43.1,0,counties + top of ticket
+governor-MI-2026,MI,2026,2606,MI-06,268834,122152,403724,66.59,30.26,36.33,50.4,0,counties + top of ticket
+governor-MI-2026,MI,2026,2607,MI-07,216281,176785,400127,54.05,44.18,9.87,19.6,0,counties + top of ticket
+governor-MI-2026,MI,2026,2608,MI-08,191038,157273,355162,53.79,44.28,9.51,61.7,0,counties + top of ticket
+governor-MI-2026,MI,2026,2609,MI-09,155539,236956,405275,38.38,58.47,-20.09,60.8,0,counties + top of ticket
+governor-MI-2026,MI,2026,2610,MI-10,196669,160764,361303,54.43,44.5,9.94,100.0,0,counties + top of ticket
+governor-MI-2026,MI,2026,2611,MI-11,250595,146309,400697,62.54,36.51,26.03,100.0,0,counties + top of ticket
+governor-MI-2026,MI,2026,2612,MI-12,238055,69837,312837,76.1,22.32,53.77,100.0,0,counties + top of ticket
+governor-MI-2026,MI,2026,2613,MI-13,220431,60662,277803,79.35,21.84,57.51,100.0,0,counties + top of ticket
+governor-MN-2026,MN,2026,2701,MN-01,155084,164984,326616,47.48,50.51,-3.03,6.8,0,counties + precinct votes
+governor-MN-2026,MN,2026,2702,MN-02,210579,158977,376296,55.96,42.25,13.71,13.6,0,counties + precinct votes
+governor-MN-2026,MN,2026,2703,MN-03,239633,136019,381610,62.8,35.64,27.15,100.0,0,counties + precinct votes
+governor-MN-2026,MN,2026,2704,MN-04,239729,89919,337008,71.13,26.68,44.45,100.0,0,counties + precinct votes
+governor-MN-2026,MN,2026,2705,MN-05,289141,48622,346876,83.36,14.02,69.34,100.0,0,counties + precinct votes
+governor-MN-2026,MN,2026,2706,MN-06,158909,204330,369221,43.04,55.34,-12.3,44.9,0,counties + precinct votes
+governor-MN-2026,MN,2026,2707,MN-07,111921,214614,332004,33.71,64.64,-30.93,15.5,0,counties + precinct votes
+governor-MN-2026,MN,2026,2708,MN-08,165676,189240,361636,45.81,52.33,-6.52,9.5,0,counties + precinct votes
+governor-NE-2026,NE,2026,3101,NE-01,123013,119099,259681,47.37,45.86,1.51,22.1,0,counties + precinct votes
+governor-NE-2026,NE,2026,3102,NE-02,142870,100083,260667,54.81,38.39,16.41,9.3,0,counties + precinct votes
+governor-NE-2026,NE,2026,3103,NE-03,62423,166320,247919,25.18,67.09,-41.91,0.5,0,counties + precinct votes
+governor-NH-2026,NH,2026,3301,NH-01,145703,165575,316413,46.05,52.33,-6.28,81.8,0,counties + top of ticket
+governor-NH-2026,NH,2026,3302,NH-02,151070,159271,315568,47.87,50.47,-2.6,64.9,0,counties + top of ticket
+governor-NM-2026,NM,2026,3501,NM-01,163058,123146,286204,56.97,43.03,13.95,94.6,0,counties + precinct votes
+governor-NM-2026,NM,2026,3502,NM-02,118348,90896,209244,56.56,43.44,13.12,49.6,0,counties + precinct votes
+governor-NM-2026,NM,2026,3503,NM-03,135014,95491,230505,58.57,41.43,17.15,52.2,0,counties + precinct votes
+governor-NV-2026,NV,2026,3201,NV-01,133710,97077,241120,55.45,40.26,15.19,100.0,0,counties + top of ticket
+governor-NV-2026,NV,2026,3202,NV-02,143219,165716,324468,44.14,51.07,-6.93,10.5,0,counties + top of ticket
+governor-NV-2026,NV,2026,3203,NV-03,149663,115684,276710,54.09,41.81,12.28,100.0,0,counties + top of ticket
+governor-NV-2026,NV,2026,3204,NV-04,136559,102118,249283,54.78,40.96,13.82,90.5,0,counties + top of ticket
+governor-NY-2026,NY,2026,3601,NY-01,150753,149416,300838,50.11,49.67,0.44,100.0,0,counties + top of ticket
+governor-NY-2026,NY,2026,3602,NY-02,120677,130589,251705,47.94,51.88,-3.94,100.0,0,counties + top of ticket
+governor-NY-2026,NY,2026,3603,NY-03,132640,121916,257158,51.58,47.41,4.17,100.0,0,counties + top of ticket
+governor-NY-2026,NY,2026,3604,NY-04,139512,122621,261881,53.27,46.82,6.45,100.0,0,counties + top of ticket
+governor-NY-2026,NY,2026,3605,NY-05,136916,35473,167130,81.92,21.22,60.7,100.0,0,counties + top of ticket
+governor-NY-2026,NY,2026,3606,NY-06,90195,49627,144287,62.51,34.39,28.12,100.0,0,counties + top of ticket
+governor-NY-2026,NY,2026,3607,NY-07,137720,31540,167535,82.2,18.83,63.38,100.0,0,counties + top of ticket
+governor-NY-2026,NY,2026,3608,NY-08,138310,35453,173443,79.74,20.44,59.3,100.0,0,counties + top of ticket
+governor-NY-2026,NY,2026,3609,NY-09,143171,38739,182781,78.33,21.19,57.14,100.0,0,counties + top of ticket
+governor-NY-2026,NY,2026,3610,NY-10,171464,32532,202123,84.83,16.1,68.74,100.0,0,counties + top of ticket
+governor-NY-2026,NY,2026,3611,NY-11,82114,100320,187086,43.89,53.62,-9.73,28.0,0,counties + top of ticket
+governor-NY-2026,NY,2026,3612,NY-12,204911,45649,250979,81.64,18.19,63.46,100.0,0,counties + top of ticket
+governor-NY-2026,NY,2026,3613,NY-13,141895,28168,171192,82.89,16.45,66.43,100.0,0,counties + top of ticket
+governor-NY-2026,NY,2026,3614,NY-14,104928,31490,138101,75.98,22.8,53.18,100.0,0,counties + top of ticket
+governor-NY-2026,NY,2026,3615,NY-15,106188,19360,124796,85.09,15.51,69.58,100.0,0,counties + top of ticket
+governor-NY-2026,NY,2026,3616,NY-16,170117,74149,243085,69.98,30.5,39.48,100.0,0,counties + top of ticket
+governor-NY-2026,NY,2026,3617,NY-17,170310,133502,304614,55.91,43.83,12.08,45.4,0,counties + top of ticket
+governor-NY-2026,NY,2026,3618,NY-18,156080,114168,270570,57.69,42.2,15.49,54.2,0,counties + top of ticket
+governor-NY-2026,NY,2026,3619,NY-19,152018,139809,292512,51.97,47.8,4.17,20.6,0,counties + top of ticket
+governor-NY-2026,NY,2026,3620,NY-20,173999,116672,291664,59.66,40.0,19.66,40.6,0,counties + top of ticket
+governor-NY-2026,NY,2026,3621,NY-21,109466,172547,282097,38.8,61.17,-22.36,24.0,0,counties + top of ticket
+governor-NY-2026,NY,2026,3622,NY-22,150095,127092,278403,53.91,45.65,8.26,27.5,0,counties + top of ticket
+governor-NY-2026,NY,2026,3623,NY-23,117685,186607,304670,38.63,61.25,-22.62,56.2,0,counties + top of ticket
+governor-NY-2026,NY,2026,3624,NY-24,106976,177984,285495,37.47,62.34,-24.87,41.0,0,counties + top of ticket
+governor-NY-2026,NY,2026,3625,NY-25,171836,109093,281704,61.0,38.73,22.27,3.2,0,counties + top of ticket
+governor-NY-2026,NY,2026,3626,NY-26,158051,102104,261624,60.41,39.03,21.38,100.0,0,counties + top of ticket
+governor-OH-2026,OH,2026,3901,OH-01,179664,138686,326185,55.08,42.52,12.56,60.7,0,counties + top of ticket
+governor-OH-2026,OH,2026,3902,OH-02,104303,161548,276605,37.71,58.4,-20.7,10.1,0,counties + top of ticket
+governor-OH-2026,OH,2026,3903,OH-03,236237,66904,308663,76.54,21.68,54.86,100.0,0,counties + top of ticket
+governor-OH-2026,OH,2026,3904,OH-04,107714,184105,304977,35.32,60.37,-25.05,31.3,0,counties + top of ticket
+governor-OH-2026,OH,2026,3905,OH-05,140204,150582,304130,46.1,49.51,-3.41,62.4,0,counties + top of ticket
+governor-OH-2026,OH,2026,3906,OH-06,112722,150442,275717,40.88,54.56,-13.68,54.4,0,counties + top of ticket
+governor-OH-2026,OH,2026,3907,OH-07,179877,152094,341935,52.61,44.48,8.13,69.2,0,counties + top of ticket
+governor-OH-2026,OH,2026,3908,OH-08,159384,154533,323998,49.19,47.7,1.5,89.1,0,counties + top of ticket
+governor-OH-2026,OH,2026,3909,OH-09,155809,135504,303164,51.39,44.7,6.7,6.2,0,counties + top of ticket
+governor-OH-2026,OH,2026,3910,OH-10,161200,132659,303746,53.07,43.67,9.4,9.0,0,counties + top of ticket
+governor-OH-2026,OH,2026,3911,OH-11,220966,41715,267957,82.46,15.57,66.9,100.0,0,counties + top of ticket
+governor-OH-2026,OH,2026,3912,OH-12,140696,173007,325175,43.27,53.2,-9.94,29.7,0,counties + top of ticket
+governor-OH-2026,OH,2026,3913,OH-13,190479,118991,317492,59.99,37.48,22.52,29.0,0,counties + top of ticket
+governor-OH-2026,OH,2026,3914,OH-14,158044,156532,328575,48.1,47.64,0.46,21.7,0,counties + top of ticket
+governor-OH-2026,OH,2026,3915,OH-15,156879,122428,288951,54.29,42.37,11.92,78.7,0,counties + top of ticket
+governor-OK-2026,OK,2026,4001,OK-01,118984,108101,231734,51.35,46.65,4.7,17.1,0,counties + top of ticket
+governor-OK-2026,OK,2026,4002,OK-02,68151,127941,201911,33.75,63.37,-29.61,15.3,0,counties + top of ticket
+governor-OK-2026,OK,2026,4003,OK-03,80425,108625,193416,41.58,56.16,-14.58,32.6,0,counties + top of ticket
+governor-OK-2026,OK,2026,4004,OK-04,103294,114599,221923,46.54,51.64,-5.09,10.5,0,counties + top of ticket
+governor-OK-2026,OK,2026,4005,OK-05,140924,114607,260545,54.09,43.99,10.1,86.2,0,counties + top of ticket
+governor-OR-2026,OR,2026,4101,OR-01,211582,104955,327733,64.56,32.02,32.53,81.1,0,counties + top of ticket
+governor-OR-2026,OR,2026,4102,OR-02,103790,200904,313591,33.1,64.07,-30.97,11.4,0,counties + top of ticket
+governor-OR-2026,OR,2026,4103,OR-03,219114,88013,314520,69.67,27.98,41.68,96.3,0,counties + top of ticket
+governor-OR-2026,OR,2026,4104,OR-04,176880,154793,343433,51.5,45.07,6.43,12.7,0,counties + top of ticket
+governor-OR-2026,OR,2026,4105,OR-05,182326,174816,368473,49.48,47.44,2.04,100.0,0,counties + top of ticket
+governor-OR-2026,OR,2026,4106,OR-06,162325,141906,314104,51.68,45.18,6.5,70.4,0,counties + top of ticket
+governor-PA-2026,PA,2026,4201,PA-01,223959,129753,360476,62.13,35.99,26.13,15.3,0,counties + top of ticket
+governor-PA-2026,PA,2026,4202,PA-02,154867,32108,202306,76.55,15.87,60.68,100.0,0,counties + top of ticket
+governor-PA-2026,PA,2026,4203,PA-03,270427,15038,273059,99.04,5.51,93.53,100.0,0,counties + top of ticket
+governor-PA-2026,PA,2026,4204,PA-04,241615,102064,348011,69.43,29.33,40.1,100.0,0,counties + top of ticket
+governor-PA-2026,PA,2026,4205,PA-05,227660,73460,302021,75.38,24.32,51.06,22.0,0,counties + top of ticket
+governor-PA-2026,PA,2026,4206,PA-06,209750,101795,312875,67.04,32.54,34.5,100.0,0,counties + top of ticket
+governor-PA-2026,PA,2026,4207,PA-07,180933,110873,296590,61.0,37.38,23.62,1.8,0,counties + top of ticket
+governor-PA-2026,PA,2026,4208,PA-08,166139,113340,281879,58.94,40.21,18.73,53.1,0,counties + top of ticket
+governor-PA-2026,PA,2026,4209,PA-09,113327,150912,270725,41.86,55.74,-13.88,23.8,0,counties + top of ticket
+governor-PA-2026,PA,2026,4210,PA-10,183708,125639,312301,58.82,40.23,18.59,63.1,0,counties + top of ticket
+governor-PA-2026,PA,2026,4211,PA-11,150015,149253,305647,49.08,48.83,0.25,29.2,0,counties + top of ticket
+governor-PA-2026,PA,2026,4212,PA-12,221375,87727,307351,72.03,28.54,43.48,100.0,0,counties + top of ticket
+governor-PA-2026,PA,2026,4213,PA-13,105938,171685,282814,37.46,60.71,-23.25,3.5,0,counties + top of ticket
+governor-PA-2026,PA,2026,4214,PA-14,128492,146710,279405,45.99,52.51,-6.52,52.6,0,counties + top of ticket
+governor-PA-2026,PA,2026,4215,PA-15,109073,154577,268550,40.62,57.56,-16.94,11.0,0,counties + top of ticket
+governor-PA-2026,PA,2026,4216,PA-16,143439,139567,287279,49.93,48.58,1.35,2.4,0,counties + top of ticket
+governor-PA-2026,PA,2026,4217,PA-17,209064,109850,327836,63.77,33.51,30.26,80.2,0,counties + top of ticket
+governor-RI-2026,RI,2026,4401,RI-01,102765,19193,164087,62.63,11.7,50.93,67.6,0,counties + precinct votes
+governor-RI-2026,RI,2026,4402,RI-02,104835,28209,195622,53.59,14.42,39.17,37.8,0,counties + precinct votes
+governor-SC-2026,SC,2026,4501,SC-01,154195,168381,326712,47.2,51.54,-4.34,45.9,0,counties + precinct votes
+governor-SC-2026,SC,2026,4502,SC-02,147775,146520,298018,49.59,49.16,0.42,35.9,0,counties + precinct votes
+governor-SC-2026,SC,2026,4503,SC-03,95310,175458,274151,34.77,64.0,-29.23,10.4,0,counties + precinct votes
+governor-SC-2026,SC,2026,4504,SC-04,128586,152737,284978,45.12,53.6,-8.47,100.0,0,counties + precinct votes
+governor-SC-2026,SC,2026,4505,SC-05,131795,152093,287741,45.8,52.86,-7.05,16.8,0,counties + precinct votes
+governor-SC-2026,SC,2026,4506,SC-06,175951,82582,262175,67.11,31.5,35.61,82.6,0,counties + precinct votes
+governor-SC-2026,SC,2026,4507,SC-07,126922,173563,304439,41.69,57.01,-15.32,14.9,0,counties + precinct votes
+governor-SD-2026,SD,2026,4601,SD-01,111161,193335,304496,36.51,63.49,-26.99,0.0,0,statewide
+governor-TN-2026,TN,2026,4701,TN-01,59367,121065,219034,27.1,55.27,-28.17,6.9,0,counties + top of ticket
+governor-TN-2026,TN,2026,4702,TN-02,103092,122397,252241,40.87,48.52,-7.65,73.8,0,counties + top of ticket
+governor-TN-2026,TN,2026,4703,TN-03,97989,116684,241562,40.56,48.3,-7.74,9.2,0,counties + top of ticket
+governor-TN-2026,TN,2026,4704,TN-04,100483,85973,208978,48.08,41.14,6.94,72.2,0,counties + top of ticket
+governor-TN-2026,TN,2026,4705,TN-05,98737,99854,219191,45.05,45.56,-0.51,68.3,0,counties + top of ticket
+governor-TN-2026,TN,2026,4706,TN-06,115256,106924,247926,46.49,43.13,3.36,41.3,0,counties + top of ticket
+governor-TN-2026,TN,2026,4707,TN-07,120686,104576,253155,47.67,41.31,6.36,75.6,0,counties + top of ticket
+governor-TN-2026,TN,2026,4708,TN-08,102832,97256,231986,44.33,41.92,2.4,68.3,0,counties + top of ticket
+governor-TN-2026,TN,2026,4709,TN-09,104173,100569,227190,45.85,44.27,1.59,76.9,0,counties + top of ticket
+governor-TX-2026,TX,2026,4801,TX-01,85953,175981,266005,32.31,66.16,-33.84,7.8,0,counties + top of ticket
+governor-TX-2026,TX,2026,4802,TX-02,141224,144285,292788,48.23,49.28,-1.05,100.0,0,counties + top of ticket
+governor-TX-2026,TX,2026,4803,TX-03,146845,168890,322279,45.56,52.4,-6.84,89.9,0,counties + top of ticket
+governor-TX-2026,TX,2026,4804,TX-04,141937,169532,315376,45.01,53.76,-8.75,72.2,0,counties + top of ticket
+governor-TX-2026,TX,2026,4805,TX-05,124214,127915,258526,48.05,49.48,-1.43,49.2,0,counties + top of ticket
+governor-TX-2026,TX,2026,4806,TX-06,130880,136473,274266,47.72,49.76,-2.04,61.7,0,counties + top of ticket
+governor-TX-2026,TX,2026,4807,TX-07,167822,64054,227824,73.66,28.12,45.55,100.0,0,counties + top of ticket
+governor-TX-2026,TX,2026,4808,TX-08,121052,138790,266109,45.49,52.16,-6.67,91.1,0,counties + top of ticket
+governor-TX-2026,TX,2026,4809,TX-09,88950,77855,174003,51.12,44.74,6.38,85.3,0,counties + top of ticket
+governor-TX-2026,TX,2026,4810,TX-10,143475,156007,309785,46.31,50.36,-4.05,48.6,0,counties + top of ticket
+governor-TX-2026,TX,2026,4811,TX-11,99965,134088,238630,41.89,56.19,-14.3,34.9,0,counties + top of ticket
+governor-TX-2026,TX,2026,4812,TX-12,127197,141770,275799,46.12,51.4,-5.28,100.0,0,counties + top of ticket
+governor-TX-2026,TX,2026,4813,TX-13,85650,156188,244878,34.98,63.78,-28.81,26.4,0,counties + top of ticket
+governor-TX-2026,TX,2026,4814,TX-14,133573,147006,284191,47.0,51.73,-4.73,43.2,0,counties + top of ticket
+governor-TX-2026,TX,2026,4815,TX-15,119973,81300,203259,59.02,40.0,19.03,78.0,0,counties + top of ticket
+governor-TX-2026,TX,2026,4816,TX-16,142822,55644,201619,70.84,27.6,43.24,100.0,0,counties + top of ticket
+governor-TX-2026,TX,2026,4817,TX-17,129889,141951,275092,47.22,51.6,-4.38,49.2,0,counties + top of ticket
+governor-TX-2026,TX,2026,4818,TX-18,202260,35509,218248,92.67,16.27,76.4,100.0,0,counties + top of ticket
+governor-TX-2026,TX,2026,4819,TX-19,72770,147538,224674,32.39,65.67,-33.28,0.3,0,counties + top of ticket
+governor-TX-2026,TX,2026,4820,TX-20,150933,51896,198898,75.88,26.09,49.79,100.0,0,counties + top of ticket
+governor-TX-2026,TX,2026,4821,TX-21,169432,188720,364832,46.44,51.73,-5.29,52.6,0,counties + top of ticket
+governor-TX-2026,TX,2026,4822,TX-22,142517,144859,303759,46.92,47.69,-0.77,100.0,0,counties + top of ticket
+governor-TX-2026,TX,2026,4823,TX-23,146045,119790,275683,52.98,43.45,9.52,72.6,0,counties + top of ticket
+governor-TX-2026,TX,2026,4824,TX-24,164019,155803,335929,48.83,46.38,2.45,100.0,0,counties + top of ticket
+governor-TX-2026,TX,2026,4825,TX-25,125674,138679,262676,47.84,52.79,-4.95,68.2,0,counties + top of ticket
+governor-TX-2026,TX,2026,4826,TX-26,152999,181219,340555,44.93,53.21,-8.29,94.9,0,counties + top of ticket
+governor-TX-2026,TX,2026,4827,TX-27,138504,142992,285501,48.51,50.08,-1.57,55.7,0,counties + top of ticket
+governor-TX-2026,TX,2026,4828,TX-28,114958,57656,174969,65.7,32.95,32.75,40.6,0,counties + top of ticket
+governor-TX-2026,TX,2026,4829,TX-29,126201,39735,159728,79.01,24.88,54.13,100.0,0,counties + top of ticket
+governor-TX-2026,TX,2026,4830,TX-30,186578,43964,222125,84.0,19.79,64.2,100.0,0,counties + top of ticket
+governor-TX-2026,TX,2026,4831,TX-31,139666,158463,305845,45.67,51.81,-6.15,88.9,0,counties + top of ticket
+governor-TX-2026,TX,2026,4832,TX-32,137993,138954,285426,48.35,48.68,-0.34,65.5,0,counties + top of ticket
+governor-TX-2026,TX,2026,4833,TX-33,144164,48087,192547,74.87,24.97,49.9,100.0,0,counties + top of ticket
+governor-TX-2026,TX,2026,4834,TX-34,121342,80712,204991,59.19,39.37,19.82,43.5,0,counties + top of ticket
+governor-TX-2026,TX,2026,4835,TX-35,140550,113194,258661,54.34,43.76,10.58,62.4,0,counties + top of ticket
+governor-TX-2026,TX,2026,4836,TX-36,123504,133558,260995,47.32,51.17,-3.85,64.9,0,counties + top of ticket
+governor-TX-2026,TX,2026,4837,TX-37,262452,49449,308546,85.06,16.03,69.03,100.0,0,counties + top of ticket
+governor-TX-2026,TX,2026,4838,TX-38,150316,143613,316153,47.55,45.43,2.12,100.0,0,counties + top of ticket
+governor-VT-2026,VT,2026,5001,VT-01,141631,162048,308811,45.86,52.47,-6.61,0.0,0,statewide
+governor-WI-2026,WI,2026,5501,WI-01,161360,141863,306998,52.56,46.21,6.35,51.3,0,counties + top of ticket
+governor-WI-2026,WI,2026,5502,WI-02,293783,97652,391443,75.05,24.95,50.1,11.5,0,counties + top of ticket
+governor-WI-2026,WI,2026,5503,WI-03,168836,160375,329067,51.31,48.74,2.57,20.5,0,counties + top of ticket
+governor-WI-2026,WI,2026,5504,WI-04,221138,49699,265720,83.22,18.7,64.52,100.0,0,counties + top of ticket
+governor-WI-2026,WI,2026,5505,WI-05,155626,218829,375801,41.41,58.23,-16.82,12.9,0,counties + top of ticket
+governor-WI-2026,WI,2026,5506,WI-06,147287,180188,327537,44.97,55.01,-10.04,28.2,0,counties + top of ticket
+governor-WI-2026,WI,2026,5507,WI-07,141822,201072,343105,41.33,58.6,-17.27,9.6,0,counties + top of ticket
+governor-WI-2026,WI,2026,5508,WI-08,151142,177998,329143,45.92,54.08,-8.16,7.2,0,counties + top of ticket
+governor-WY-2026,WY,2026,5601,WY-01,31444,128496,188624,16.67,68.12,-51.45,0.0,0,statewide
+senate-AK-2026,AK,2026,201,AK-01,144338,138112,287214,50.25,48.09,2.17,0.0,0,statewide
+senate-AL-2026,AL,2026,101,AL-01,96123,138484,234817,40.94,58.98,-18.04,4.8,0,counties + precinct votes
+senate-AL-2026,AL,2026,102,AL-02,120391,110724,231353,52.04,47.86,4.18,19.6,0,counties + precinct votes
+senate-AL-2026,AL,2026,103,AL-03,80933,141050,222276,36.41,63.46,-27.05,66.9,0,counties + precinct votes
+senate-AL-2026,AL,2026,104,AL-04,54967,158464,213683,25.72,74.16,-48.43,71.6,0,counties + precinct votes
+senate-AL-2026,AL,2026,105,AL-05,123410,143378,267106,46.2,53.68,-7.48,85.0,0,counties + precinct votes
+senate-AL-2026,AL,2026,106,AL-06,103982,146126,250514,41.51,58.33,-16.82,93.3,0,counties + precinct votes
+senate-AL-2026,AL,2026,107,AL-07,179212,79981,259518,69.06,30.82,38.24,76.4,0,counties + precinct votes
+senate-AR-2026,AR,2026,501,AR-01,67829,120944,195821,34.64,61.76,-27.12,1.4,0,counties + top of ticket
+senate-AR-2026,AR,2026,502,AR-02,124708,120441,252833,49.32,47.64,1.69,48.1,0,counties + top of ticket
+senate-AR-2026,AR,2026,503,AR-03,110748,117810,235668,46.99,49.99,-3.0,12.7,0,counties + top of ticket
+senate-AR-2026,AR,2026,504,AR-04,73823,122300,203820,36.22,60.0,-23.78,4.8,0,counties + top of ticket
+senate-CO-2026,CO,2026,801,CO-01,257354,39879,309170,83.24,12.9,70.34,100.0,0,counties + top of ticket
+senate-CO-2026,CO,2026,802,CO-02,276544,85050,375239,73.7,22.67,51.03,41.3,0,counties + top of ticket
+senate-CO-2026,CO,2026,803,CO-03,169181,155758,337458,50.13,46.16,3.98,1.3,0,counties + top of ticket
+senate-CO-2026,CO,2026,804,CO-04,173093,192417,388432,44.56,49.54,-4.97,84.6,0,counties + top of ticket
+senate-CO-2026,CO,2026,805,CO-05,156596,141473,311918,50.2,45.36,4.85,100.0,0,counties + top of ticket
+senate-CO-2026,CO,2026,806,CO-06,196713,88935,299710,65.63,29.67,35.96,100.0,0,counties + top of ticket
+senate-CO-2026,CO,2026,807,CO-07,234127,128625,380941,61.46,33.77,27.7,72.7,0,counties + top of ticket
+senate-CO-2026,CO,2026,808,CO-08,165996,110022,290826,57.08,37.83,19.25,100.0,0,counties + top of ticket
+senate-DE-2026,DE,2026,1001,DE-01,240587,137837,378424,63.58,36.42,27.15,0.0,0,statewide
+senate-GA-2026,GA,2026,1301,GA-01,139793,134084,273877,51.04,48.96,2.08,6.7,0,counties + precinct votes
+senate-GA-2026,GA,2026,1302,GA-02,150307,94424,244732,61.42,38.58,22.83,40.7,0,counties + precinct votes
+senate-GA-2026,GA,2026,1303,GA-03,143585,178647,322233,44.56,55.44,-10.88,29.0,0,counties + precinct votes
+senate-GA-2026,GA,2026,1304,GA-04,223651,40875,264525,84.55,15.45,69.1,100.0,0,counties + precinct votes
+senate-GA-2026,GA,2026,1305,GA-05,282390,25745,308135,91.64,8.36,83.29,100.0,0,counties + precinct votes
+senate-GA-2026,GA,2026,1306,GA-06,271672,56183,327855,82.86,17.14,65.73,100.0,0,counties + precinct votes
+senate-GA-2026,GA,2026,1307,GA-07,165914,175023,340938,48.66,51.34,-2.67,60.6,0,counties + precinct votes
+senate-GA-2026,GA,2026,1308,GA-08,115339,150237,265576,43.43,56.57,-13.14,26.9,0,counties + precinct votes
+senate-GA-2026,GA,2026,1309,GA-09,136236,173202,309437,44.03,55.97,-11.95,55.7,0,counties + precinct votes
+senate-GA-2026,GA,2026,1310,GA-10,161703,164185,325888,49.62,50.38,-0.76,26.0,0,counties + precinct votes
+senate-GA-2026,GA,2026,1311,GA-11,160322,169623,329945,48.59,51.41,-2.82,76.9,0,counties + precinct votes
+senate-GA-2026,GA,2026,1312,GA-12,138964,131665,270629,51.35,48.65,2.7,3.8,0,counties + precinct votes
+senate-GA-2026,GA,2026,1313,GA-13,254695,57177,311871,81.67,18.33,63.33,87.6,0,counties + precinct votes
+senate-GA-2026,GA,2026,1314,GA-14,124488,162603,287091,43.36,56.64,-13.28,23.8,0,counties + precinct votes
+senate-IA-2026,IA,2026,1901,IA-01,183802,152732,347935,52.83,43.9,8.93,0.0,0,counties + precinct votes
+senate-IA-2026,IA,2026,1902,IA-02,179957,160172,350358,51.36,45.72,5.65,0.0,0,counties + precinct votes
+senate-IA-2026,IA,2026,1903,IA-03,196054,149058,355765,55.11,41.9,13.21,0.0,0,counties + precinct votes
+senate-IA-2026,IA,2026,1904,IA-04,128800,169314,309313,41.64,54.74,-13.1,0.0,0,counties + precinct votes
+senate-ID-2026,ID,2026,1601,ID-01,106027,238069,380617,27.86,62.55,-34.69,28.8,0,counties + precinct votes
+senate-ID-2026,ID,2026,1602,ID-02,133395,164914,332664,40.1,49.57,-9.47,35.0,0,counties + precinct votes
+senate-IL-2026,IL,2026,1701,IL-01,184221,61869,243720,75.59,25.39,50.2,100.0,0,counties + top of ticket
+senate-IL-2026,IL,2026,1702,IL-02,165747,58590,217200,76.31,26.98,49.34,95.5,0,counties + top of ticket
+senate-IL-2026,IL,2026,1703,IL-03,148204,48861,201083,73.7,24.3,49.4,100.0,0,counties + top of ticket
+senate-IL-2026,IL,2026,1704,IL-04,115630,38191,160341,72.12,23.82,48.3,100.0,0,counties + top of ticket
+senate-IL-2026,IL,2026,1705,IL-05,218850,58800,283659,77.15,20.73,56.42,100.0,0,counties + top of ticket
+senate-IL-2026,IL,2026,1706,IL-06,164077,92732,279887,58.62,33.13,25.49,100.0,0,counties + top of ticket
+senate-IL-2026,IL,2026,1707,IL-07,196437,23201,210372,93.38,11.03,82.35,100.0,0,counties + top of ticket
+senate-IL-2026,IL,2026,1708,IL-08,141398,79511,233833,60.47,34.0,26.47,100.0,0,counties + top of ticket
+senate-IL-2026,IL,2026,1709,IL-09,202075,57407,262783,76.9,21.85,55.05,100.0,0,counties + top of ticket
+senate-IL-2026,IL,2026,1710,IL-10,168669,75385,247854,68.05,30.42,37.64,100.0,0,counties + top of ticket
+senate-IL-2026,IL,2026,1711,IL-11,172252,95780,270353,63.71,35.43,28.29,100.0,0,counties + top of ticket
+senate-IL-2026,IL,2026,1712,IL-12,85414,190358,281417,30.35,67.64,-37.29,15.2,0,counties + top of ticket
+senate-IL-2026,IL,2026,1713,IL-13,152550,101908,255944,59.6,39.82,19.79,93.2,0,counties + top of ticket
+senate-IL-2026,IL,2026,1714,IL-14,150374,95725,247825,60.68,38.63,22.05,80.1,0,counties + top of ticket
+senate-IL-2026,IL,2026,1715,IL-15,91344,189622,287377,31.79,65.98,-34.2,43.8,0,counties + top of ticket
+senate-IL-2026,IL,2026,1716,IL-16,123408,162895,293314,42.07,55.54,-13.46,71.6,0,counties + top of ticket
+senate-IL-2026,IL,2026,1717,IL-17,136427,100582,238796,57.13,42.12,15.01,62.3,0,counties + top of ticket
+senate-KS-2026,KS,2026,2001,KS-01,109366,136132,253049,43.22,53.8,-10.58,20.8,0,counties + top of ticket
+senate-KS-2026,KS,2026,2002,KS-02,120803,115456,246758,48.96,46.79,2.17,16.1,0,counties + top of ticket
+senate-KS-2026,KS,2026,2003,KS-03,207560,124349,339702,61.1,36.61,24.5,4.7,0,counties + top of ticket
+senate-KS-2026,KS,2026,2004,KS-04,123414,129621,260387,47.4,49.78,-2.38,0.4,0,counties + top of ticket
+senate-KY-2026,KY,2026,2101,KY-01,74589,148736,228655,32.62,65.05,-32.43,10.1,0,counties + top of ticket
+senate-KY-2026,KY,2026,2102,KY-02,85753,139852,231326,37.07,60.46,-23.39,10.3,0,counties + top of ticket
+senate-KY-2026,KY,2026,2103,KY-03,166096,80831,248826,66.75,32.48,34.27,100.0,0,counties + top of ticket
+senate-KY-2026,KY,2026,2104,KY-04,101172,147776,255509,39.6,57.84,-18.24,4.0,0,counties + top of ticket
+senate-KY-2026,KY,2026,2105,KY-05,52188,139589,197080,26.48,70.83,-44.35,4.5,0,counties + top of ticket
+senate-KY-2026,KY,2026,2106,KY-06,132189,127216,264489,49.98,48.1,1.88,3.3,0,counties + top of ticket
+senate-LA-2026,LA,2026,2201,LA-01,102382,154131,262906,38.94,58.63,-19.68,58.4,0,counties + top of ticket
+senate-LA-2026,LA,2026,2202,LA-02,209722,48464,246989,84.91,19.62,65.29,96.2,0,counties + top of ticket
+senate-LA-2026,LA,2026,2203,LA-03,100513,136909,235301,42.72,58.18,-15.47,31.4,0,counties + top of ticket
+senate-LA-2026,LA,2026,2204,LA-04,94475,134353,230787,40.94,58.22,-17.28,10.8,0,counties + top of ticket
+senate-LA-2026,LA,2026,2205,LA-05,98771,133311,231213,42.72,57.66,-14.94,13.2,0,counties + top of ticket
+senate-LA-2026,LA,2026,2206,LA-06,114653,139298,259786,44.13,53.62,-9.49,94.1,0,counties + top of ticket
+senate-MA-2026,MA,2026,2501,MA-01,171477,105867,292353,58.65,36.21,22.44,28.0,0,counties + precinct votes
+senate-MA-2026,MA,2026,2502,MA-02,189876,99316,303942,62.47,32.68,29.8,100.0,0,counties + precinct votes
+senate-MA-2026,MA,2026,2503,MA-03,169005,90807,272732,61.97,33.3,28.67,100.0,0,counties + precinct votes
+senate-MA-2026,MA,2026,2504,MA-04,188941,109493,311587,60.64,35.14,25.5,100.0,0,counties + precinct votes
+senate-MA-2026,MA,2026,2505,MA-05,217539,66574,297871,73.03,22.35,50.68,100.0,0,counties + precinct votes
+senate-MA-2026,MA,2026,2506,MA-06,209640,117047,340030,61.65,34.42,27.23,100.0,0,counties + precinct votes
+senate-MA-2026,MA,2026,2507,MA-07,175675,24701,215122,81.66,11.48,70.18,100.0,0,counties + precinct votes
+senate-MA-2026,MA,2026,2508,MA-08,192014,95260,300091,63.99,31.74,32.24,100.0,0,counties + precinct votes
+senate-MA-2026,MA,2026,2509,MA-09,204109,146904,364510,56.0,40.3,15.69,62.5,0,counties + precinct votes
+senate-ME-2026,ME,2026,2301,ME-01,229537,150159,379986,60.41,39.52,20.89,6.7,0,counties + precinct votes
+senate-ME-2026,ME,2026,2302,ME-02,145742,187964,333943,43.64,56.29,-12.64,11.0,0,counties + precinct votes
+senate-MI-2026,MI,2026,2601,MI-01,169461,226516,405445,41.8,55.87,-14.07,0.5,0,counties + top of ticket
+senate-MI-2026,MI,2026,2602,MI-02,135327,218717,365517,37.02,59.84,-22.81,30.4,0,counties + top of ticket
+senate-MI-2026,MI,2026,2603,MI-03,212825,155587,373618,56.96,41.64,15.32,100.0,0,counties + top of ticket
+senate-MI-2026,MI,2026,2604,MI-04,183461,181051,371529,49.38,48.73,0.65,74.5,0,counties + top of ticket
+senate-MI-2026,MI,2026,2605,MI-05,132389,199277,340712,38.86,58.49,-19.63,43.1,0,counties + top of ticket
+senate-MI-2026,MI,2026,2606,MI-06,264607,129102,405811,65.2,31.81,33.39,50.5,0,counties + top of ticket
+senate-MI-2026,MI,2026,2607,MI-07,207446,185788,400292,51.82,46.41,5.41,19.6,0,counties + top of ticket
+senate-MI-2026,MI,2026,2608,MI-08,183157,163822,355329,51.55,46.1,5.44,61.8,0,counties + top of ticket
+senate-MI-2026,MI,2026,2609,MI-09,146452,248755,405388,36.13,61.36,-25.24,60.8,0,counties + top of ticket
+senate-MI-2026,MI,2026,2610,MI-10,185822,169958,361840,51.35,46.97,4.38,100.0,0,counties + top of ticket
+senate-MI-2026,MI,2026,2611,MI-11,236490,157482,400559,59.04,39.32,19.72,100.0,0,counties + top of ticket
+senate-MI-2026,MI,2026,2612,MI-12,233211,73605,314956,74.05,23.37,50.68,100.0,0,counties + top of ticket
+senate-MI-2026,MI,2026,2613,MI-13,217762,63752,280067,77.75,22.76,54.99,100.0,0,counties + top of ticket
+senate-MN-2026,MN,2026,2701,MN-01,149820,166582,326643,45.87,51.0,-5.13,6.8,0,counties + precinct votes
+senate-MN-2026,MN,2026,2702,MN-02,202450,164079,376478,53.77,43.58,10.19,13.6,0,counties + precinct votes
+senate-MN-2026,MN,2026,2703,MN-03,229257,143320,381495,60.09,37.57,22.53,100.0,0,counties + precinct votes
+senate-MN-2026,MN,2026,2704,MN-04,235459,93702,337795,69.7,27.74,41.97,100.0,0,counties + precinct votes
+senate-MN-2026,MN,2026,2705,MN-05,288510,52114,348189,82.86,14.97,67.89,100.0,0,counties + precinct votes
+senate-MN-2026,MN,2026,2706,MN-06,151180,207651,369104,40.96,56.26,-15.3,44.9,0,counties + precinct votes
+senate-MN-2026,MN,2026,2707,MN-07,105434,215819,331566,31.8,65.09,-33.29,15.5,0,counties + precinct votes
+senate-MN-2026,MN,2026,2708,MN-08,159725,190325,361598,44.17,52.63,-8.46,9.5,0,counties + precinct votes
+senate-MS-2026,MS,2026,2801,MS-01,104652,135030,244777,42.75,55.16,-12.41,0.5,0,counties + top of ticket
+senate-MS-2026,MS,2026,2802,MS-02,172638,74107,248398,69.5,29.83,39.67,31.8,0,counties + top of ticket
+senate-MS-2026,MS,2026,2803,MS-03,115845,136833,259469,44.65,52.74,-8.09,24.9,0,counties + top of ticket
+senate-MS-2026,MS,2026,2804,MS-04,87018,126152,220100,39.54,57.32,-17.78,8.0,0,counties + top of ticket
+senate-MT-2026,MT,2026,3001,MT-01,110597,119077,267650,41.32,44.49,-3.17,0.3,0,counties + top of ticket
+senate-MT-2026,MT,2026,3002,MT-02,73977,116616,221619,33.38,52.62,-19.24,0.7,0,counties + top of ticket
+senate-NC-2026,NC,2026,3701,NC-01,161416,147060,315028,51.24,46.68,4.56,2.2,0,counties + precinct votes
+senate-NC-2026,NC,2026,3702,NC-02,190011,63518,258299,73.56,24.59,48.97,100.0,0,counties + precinct votes
+senate-NC-2026,NC,2026,3703,NC-03,125794,108873,239917,52.43,45.38,7.05,26.1,0,counties + precinct votes
+senate-NC-2026,NC,2026,3704,NC-04,361857,75135,444500,81.41,16.9,64.5,49.6,0,counties + precinct votes
+senate-NC-2026,NC,2026,3705,NC-05,144863,130319,282230,51.33,46.17,5.15,35.8,0,counties + precinct votes
+senate-NC-2026,NC,2026,3706,NC-06,147795,128148,282382,52.34,45.38,6.96,53.8,0,counties + precinct votes
+senate-NC-2026,NC,2026,3707,NC-07,169241,145777,322599,52.46,45.19,7.27,24.0,0,counties + precinct votes
+senate-NC-2026,NC,2026,3708,NC-08,147272,138629,292236,50.39,47.44,2.96,43.0,0,counties + precinct votes
+senate-NC-2026,NC,2026,3709,NC-09,147190,119670,273144,53.89,43.81,10.08,35.2,0,counties + precinct votes
+senate-NC-2026,NC,2026,3710,NC-10,152077,137137,296147,51.35,46.31,5.04,36.4,0,counties + precinct votes
+senate-NC-2026,NC,2026,3711,NC-11,191410,143714,344260,55.6,41.75,13.85,1.0,0,counties + precinct votes
+senate-NC-2026,NC,2026,3712,NC-12,224849,43466,274001,82.06,15.86,66.2,100.0,0,counties + precinct votes
+senate-NC-2026,NC,2026,3713,NC-13,161950,139259,308350,52.52,45.16,7.36,30.6,0,counties + precinct votes
+senate-NC-2026,NC,2026,3714,NC-14,154924,128162,289221,53.57,44.31,9.25,40.9,0,counties + precinct votes
+senate-NE-2026,NE,2026,3101,NE-01,127103,118274,259424,48.99,45.59,3.4,22.1,0,counties + precinct votes
+senate-NE-2026,NE,2026,3102,NE-02,143738,100562,260285,55.22,38.64,16.59,9.3,0,counties + precinct votes
+senate-NE-2026,NE,2026,3103,NE-03,67900,163565,247493,27.44,66.09,-38.65,0.5,0,counties + precinct votes
+senate-NH-2026,NH,2026,3301,NH-01,177415,137329,319971,55.45,42.92,12.53,81.8,0,counties + top of ticket
+senate-NH-2026,NH,2026,3302,NH-02,178483,131230,317353,56.24,41.35,14.89,65.0,0,counties + top of ticket
+senate-NJ-2026,NJ,2026,3401,NJ-01,182151,77680,265108,68.71,29.3,39.41,34.3,0,counties + top of ticket
+senate-NJ-2026,NJ,2026,3402,NJ-02,142654,123259,271074,52.63,45.47,7.15,28.0,0,counties + top of ticket
+senate-NJ-2026,NJ,2026,3403,NJ-03,177848,99255,285159,62.37,34.81,27.56,100.0,0,counties + top of ticket
+senate-NJ-2026,NJ,2026,3404,NJ-04,124488,142115,274121,45.41,51.84,-6.43,100.0,0,counties + top of ticket
+senate-NJ-2026,NJ,2026,3405,NJ-05,165100,108214,281337,58.68,38.46,20.22,100.0,0,counties + top of ticket
+senate-NJ-2026,NJ,2026,3406,NJ-06,143424,69882,217737,65.87,32.09,33.78,100.0,0,counties + top of ticket
+senate-NJ-2026,NJ,2026,3407,NJ-07,183596,135129,330475,55.56,40.89,14.67,68.5,0,counties + top of ticket
+senate-NJ-2026,NJ,2026,3408,NJ-08,114915,27315,149380,76.93,18.29,58.64,100.0,0,counties + top of ticket
+senate-NJ-2026,NJ,2026,3409,NJ-09,122093,60984,188654,64.72,32.33,32.39,100.0,0,counties + top of ticket
+senate-NJ-2026,NJ,2026,3410,NJ-10,165863,28722,196906,84.23,14.59,69.65,100.0,0,counties + top of ticket
+senate-NJ-2026,NJ,2026,3411,NJ-11,176599,101532,288963,61.11,35.14,25.98,100.0,0,counties + top of ticket
+senate-NJ-2026,NJ,2026,3412,NJ-12,174737,64498,245192,71.27,26.31,44.96,100.0,0,counties + top of ticket
+senate-NM-2026,NM,2026,3501,NM-01,182055,103939,285994,63.66,36.34,27.31,94.6,0,counties + precinct votes
+senate-NM-2026,NM,2026,3502,NM-02,128802,80232,209034,61.62,38.38,23.24,49.6,0,counties + precinct votes
+senate-NM-2026,NM,2026,3503,NM-03,148170,82333,230503,64.28,35.72,28.56,52.2,0,counties + precinct votes
+senate-OK-2026,OK,2026,4001,OK-01,103762,119986,231650,44.79,51.8,-7.0,17.2,0,counties + top of ticket
+senate-OK-2026,OK,2026,4002,OK-02,56503,138025,201764,28.0,68.41,-40.4,15.3,0,counties + top of ticket
+senate-OK-2026,OK,2026,4003,OK-03,64617,121773,193053,33.47,63.08,-29.61,32.5,0,counties + top of ticket
+senate-OK-2026,OK,2026,4004,OK-04,89234,124252,221252,40.33,56.16,-15.83,10.5,0,counties + top of ticket
+senate-OK-2026,OK,2026,4005,OK-05,122797,127399,259632,47.3,49.07,-1.77,86.2,0,counties + top of ticket
+senate-OR-2026,OR,2026,4101,OR-01,226969,88797,326478,69.52,27.2,42.32,81.1,0,counties + top of ticket
+senate-OR-2026,OR,2026,4102,OR-02,117563,184462,311600,37.73,59.2,-21.47,11.4,0,counties + top of ticket
+senate-OR-2026,OR,2026,4103,OR-03,230234,70537,313492,73.44,22.5,50.94,96.3,0,counties + top of ticket
+senate-OR-2026,OR,2026,4104,OR-04,191919,137738,341838,56.14,40.29,15.85,12.7,0,counties + top of ticket
+senate-OR-2026,OR,2026,4105,OR-05,200849,153307,365467,54.96,41.95,13.01,100.0,0,counties + top of ticket
+senate-OR-2026,OR,2026,4106,OR-06,176325,124268,310337,56.82,40.04,16.77,70.4,0,counties + top of ticket
+senate-RI-2026,RI,2026,4401,RI-01,116147,41150,164105,70.78,25.08,45.7,67.6,0,counties + precinct votes
+senate-RI-2026,RI,2026,4402,RI-02,123807,64296,195541,63.32,32.88,30.43,37.8,0,counties + precinct votes
+senate-SC-2026,SC,2026,4501,SC-01,170986,149678,327483,52.21,45.71,6.51,45.9,0,counties + precinct votes
+senate-SC-2026,SC,2026,4502,SC-02,160645,131039,298381,53.84,43.92,9.92,35.9,0,counties + precinct votes
+senate-SC-2026,SC,2026,4503,SC-03,106325,160745,274358,38.75,58.59,-19.84,10.4,0,counties + precinct votes
+senate-SC-2026,SC,2026,4504,SC-04,141992,135581,285475,49.74,47.49,2.25,100.0,0,counties + precinct votes
+senate-SC-2026,SC,2026,4505,SC-05,140941,139866,288090,48.92,48.55,0.37,16.7,0,counties + precinct votes
+senate-SC-2026,SC,2026,4506,SC-06,184536,73308,262434,70.32,27.93,42.38,82.6,0,counties + precinct votes
+senate-SC-2026,SC,2026,4507,SC-07,138576,161974,305266,45.4,53.06,-7.66,14.9,0,counties + precinct votes
+senate-SD-2026,SD,2026,4601,SD-01,120513,184590,305103,39.5,60.5,-21.0,0.0,0,statewide
+senate-TN-2026,TN,2026,4701,TN-01,58737,150278,214107,27.43,70.19,-42.75,6.9,0,counties + top of ticket
+senate-TN-2026,TN,2026,4702,TN-02,101376,144693,250117,40.53,57.85,-17.32,74.0,0,counties + top of ticket
+senate-TN-2026,TN,2026,4703,TN-03,95199,138888,238887,39.85,58.14,-18.29,9.2,0,counties + top of ticket
+senate-TN-2026,TN,2026,4704,TN-04,97846,102664,205081,47.71,50.06,-2.35,72.4,0,counties + top of ticket
+senate-TN-2026,TN,2026,4705,TN-05,97100,116724,215257,45.11,54.23,-9.12,68.4,0,counties + top of ticket
+senate-TN-2026,TN,2026,4706,TN-06,112454,130581,246310,45.66,53.01,-7.36,40.9,0,counties + top of ticket
+senate-TN-2026,TN,2026,4707,TN-07,117892,124590,248832,47.38,50.07,-2.69,75.7,0,counties + top of ticket
+senate-TN-2026,TN,2026,4708,TN-08,103481,113425,227037,45.58,49.96,-4.38,68.2,0,counties + top of ticket
+senate-TN-2026,TN,2026,4709,TN-09,102889,116614,221262,46.5,52.7,-6.2,77.5,0,counties + top of ticket
+senate-TX-2026,TX,2026,4801,TX-01,89726,169659,265385,33.81,63.93,-30.12,7.8,0,counties + top of ticket
+senate-TX-2026,TX,2026,4802,TX-02,147235,136765,292667,50.31,46.73,3.58,100.0,0,counties + top of ticket
+senate-TX-2026,TX,2026,4803,TX-03,156608,156437,321537,48.71,48.65,0.05,89.9,0,counties + top of ticket
+senate-TX-2026,TX,2026,4804,TX-04,150960,159156,314804,47.95,50.56,-2.6,72.2,0,counties + top of ticket
+senate-TX-2026,TX,2026,4805,TX-05,129389,120097,258307,50.09,46.49,3.6,49.2,0,counties + top of ticket
+senate-TX-2026,TX,2026,4806,TX-06,136062,129079,273901,49.68,47.13,2.55,61.8,0,counties + top of ticket
+senate-TX-2026,TX,2026,4807,TX-07,173926,59565,227965,76.3,26.13,50.17,100.0,0,counties + top of ticket
+senate-TX-2026,TX,2026,4808,TX-08,125871,132382,265959,47.33,49.78,-2.45,91.1,0,counties + top of ticket
+senate-TX-2026,TX,2026,4809,TX-09,91751,73349,173974,52.74,42.16,10.58,85.4,0,counties + top of ticket
+senate-TX-2026,TX,2026,4810,TX-10,149604,144847,309460,48.34,46.81,1.54,48.6,0,counties + top of ticket
+senate-TX-2026,TX,2026,4811,TX-11,104469,127038,238251,43.85,53.32,-9.47,35.0,0,counties + top of ticket
+senate-TX-2026,TX,2026,4812,TX-12,132628,134420,275490,48.14,48.79,-0.65,100.0,0,counties + top of ticket
+senate-TX-2026,TX,2026,4813,TX-13,90204,149751,243906,36.98,61.4,-24.41,26.4,0,counties + top of ticket
+senate-TX-2026,TX,2026,4814,TX-14,138729,140575,283895,48.87,49.52,-0.65,43.2,0,counties + top of ticket
+senate-TX-2026,TX,2026,4815,TX-15,123274,76070,202483,60.88,37.57,23.31,78.0,0,counties + top of ticket
+senate-TX-2026,TX,2026,4816,TX-16,148130,49447,201429,73.54,24.55,48.99,100.0,0,counties + top of ticket
+senate-TX-2026,TX,2026,4817,TX-17,136509,133252,274249,49.78,48.59,1.19,49.2,0,counties + top of ticket
+senate-TX-2026,TX,2026,4818,TX-18,209604,33014,218379,95.98,15.12,80.86,100.0,0,counties + top of ticket
+senate-TX-2026,TX,2026,4819,TX-19,75859,142662,224207,33.83,63.63,-29.8,0.3,0,counties + top of ticket
+senate-TX-2026,TX,2026,4820,TX-20,155447,48106,198637,78.26,24.22,54.04,100.0,0,counties + top of ticket
+senate-TX-2026,TX,2026,4821,TX-21,176653,178965,364239,48.5,49.13,-0.63,52.6,0,counties + top of ticket
+senate-TX-2026,TX,2026,4822,TX-22,148689,134882,304109,48.89,44.35,4.54,100.0,0,counties + top of ticket
+senate-TX-2026,TX,2026,4823,TX-23,150505,110894,274543,54.82,40.39,14.43,72.7,0,counties + top of ticket
+senate-TX-2026,TX,2026,4824,TX-24,170926,143853,335771,50.91,42.84,8.06,100.0,0,counties + top of ticket
+senate-TX-2026,TX,2026,4825,TX-25,130897,133440,262124,49.94,50.91,-0.97,68.2,0,counties + top of ticket
+senate-TX-2026,TX,2026,4826,TX-26,162035,169669,339966,47.66,49.91,-2.25,95.0,0,counties + top of ticket
+senate-TX-2026,TX,2026,4827,TX-27,143791,135081,284694,50.51,47.45,3.06,55.8,0,counties + top of ticket
+senate-TX-2026,TX,2026,4828,TX-28,118249,51261,173347,68.22,29.57,38.64,40.8,0,counties + top of ticket
+senate-TX-2026,TX,2026,4829,TX-29,130314,37103,159755,81.57,23.22,58.35,100.0,0,counties + top of ticket
+senate-TX-2026,TX,2026,4830,TX-30,194594,40053,222165,87.59,18.03,69.56,100.0,0,counties + top of ticket
+senate-TX-2026,TX,2026,4831,TX-31,146794,146972,305153,48.11,48.16,-0.06,89.0,0,counties + top of ticket
+senate-TX-2026,TX,2026,4832,TX-32,144523,129769,285196,50.67,45.5,5.17,65.6,0,counties + top of ticket
+senate-TX-2026,TX,2026,4833,TX-33,150449,42813,192685,78.08,22.22,55.86,100.0,0,counties + top of ticket
+senate-TX-2026,TX,2026,4834,TX-34,124284,75252,204063,60.9,36.88,24.03,43.6,0,counties + top of ticket
+senate-TX-2026,TX,2026,4835,TX-35,145242,106517,258077,56.28,41.27,15.01,62.4,0,counties + top of ticket
+senate-TX-2026,TX,2026,4836,TX-36,127801,127377,260503,49.06,48.9,0.16,65.0,0,counties + top of ticket
+senate-TX-2026,TX,2026,4837,TX-37,272378,42656,308558,88.27,13.82,74.45,100.0,0,counties + top of ticket
+senate-TX-2026,TX,2026,4838,TX-38,155215,134100,316206,49.09,42.41,6.68,100.0,0,counties + top of ticket
+senate-VA-2026,VA,2026,5101,VA-01,225716,184656,412379,54.74,44.78,9.96,57.1,0,counties + top of ticket
+senate-VA-2026,VA,2026,5102,VA-02,196504,144384,342188,57.43,42.19,15.23,73.5,0,counties + top of ticket
+senate-VA-2026,VA,2026,5103,VA-03,194099,62703,256631,75.63,24.43,51.2,17.0,0,counties + top of ticket
+senate-VA-2026,VA,2026,5104,VA-04,237240,82571,319354,74.29,25.86,48.43,49.7,0,counties + top of ticket
+senate-VA-2026,VA,2026,5105,VA-05,185758,181432,368186,50.45,49.28,1.17,23.4,0,counties + top of ticket
+senate-VA-2026,VA,2026,5106,VA-06,149150,171136,321208,46.43,53.28,-6.84,7.8,0,counties + top of ticket
+senate-VA-2026,VA,2026,5107,VA-07,201145,122318,322787,62.32,37.89,24.42,30.4,0,counties + top of ticket
+senate-VA-2026,VA,2026,5108,VA-08,266055,58014,325026,81.86,17.85,64.01,43.3,0,counties + top of ticket
+senate-VA-2026,VA,2026,5109,VA-09,112851,185949,299380,37.69,62.11,-24.42,14.7,0,counties + top of ticket
+senate-VA-2026,VA,2026,5110,VA-10,219951,118385,341193,64.47,34.7,29.77,28.9,0,counties + top of ticket
+senate-VA-2026,VA,2026,5111,VA-11,263249,82315,347050,75.85,23.72,52.13,96.7,0,counties + top of ticket
+senate-WV-2026,WV,2026,5401,WV-01,77738,126801,211579,36.74,59.93,-23.19,0.9,0,counties + top of ticket
+senate-WV-2026,WV,2026,5402,WV-02,95918,139971,246032,38.99,56.89,-17.91,0.0,0,counties + top of ticket
+senate-WY-2026,WY,2026,5601,WY-01,65105,122174,188318,34.57,64.88,-30.3,0.0,0,statewide
+senate-special-FL-2026,FL,2026,1201,FL-01,102358,185286,291242,35.15,63.62,-28.47,7.8,0,counties + top of ticket
+senate-special-FL-2026,FL,2026,1202,FL-02,141773,167660,312687,45.34,53.62,-8.28,4.1,0,counties + top of ticket
+senate-special-FL-2026,FL,2026,1203,FL-03,130392,165055,298240,43.72,55.34,-11.62,31.6,0,counties + top of ticket
+senate-special-FL-2026,FL,2026,1204,FL-04,148236,152004,299908,49.43,50.68,-1.26,52.0,0,counties + top of ticket
+senate-special-FL-2026,FL,2026,1205,FL-05,144611,186203,337866,42.8,55.11,-12.31,100.0,0,counties + top of ticket
+senate-special-FL-2026,FL,2026,1206,FL-06,127034,208993,340605,37.3,61.36,-24.06,73.5,0,counties + top of ticket
+senate-special-FL-2026,FL,2026,1207,FL-07,155506,167820,327518,47.48,51.24,-3.76,40.3,0,counties + top of ticket
+senate-special-FL-2026,FL,2026,1208,FL-08,146363,172550,323705,45.21,53.3,-8.09,16.6,0,counties + top of ticket
+senate-special-FL-2026,FL,2026,1209,FL-09,133818,148529,286978,46.63,51.76,-5.13,55.3,0,counties + top of ticket
+senate-special-FL-2026,FL,2026,1210,FL-10,162064,71692,232119,69.82,30.89,38.93,100.0,0,counties + top of ticket
+senate-special-FL-2026,FL,2026,1211,FL-11,160593,197038,363694,44.16,54.18,-10.02,73.9,0,counties + top of ticket
+senate-special-FL-2026,FL,2026,1212,FL-12,138518,149359,291653,47.49,51.21,-3.72,100.0,0,counties + top of ticket
+senate-special-FL-2026,FL,2026,1213,FL-13,144678,166537,317020,45.64,52.53,-6.9,100.0,0,counties + top of ticket
+senate-special-FL-2026,FL,2026,1214,FL-14,148687,144005,298446,49.82,48.25,1.57,100.0,0,counties + top of ticket
+senate-special-FL-2026,FL,2026,1215,FL-15,132084,166108,300213,44.0,55.33,-11.33,48.2,0,counties + top of ticket
+senate-special-FL-2026,FL,2026,1216,FL-16,153646,183258,340355,45.14,53.84,-8.7,42.0,0,counties + top of ticket
+senate-special-FL-2026,FL,2026,1217,FL-17,143353,214510,361783,39.62,59.29,-19.67,100.0,0,counties + top of ticket
+senate-special-FL-2026,FL,2026,1218,FL-18,133303,139794,275233,48.43,50.79,-2.36,100.0,0,counties + top of ticket
+senate-special-FL-2026,FL,2026,1219,FL-19,123321,202599,329414,37.44,61.5,-24.07,100.0,0,counties + top of ticket
+senate-special-FL-2026,FL,2026,1220,FL-20,188538,61127,245023,76.95,24.95,52.0,100.0,0,counties + top of ticket
+senate-special-FL-2026,FL,2026,1221,FL-21,156237,181100,342936,45.56,52.81,-7.25,37.2,0,counties + top of ticket
+senate-special-FL-2026,FL,2026,1222,FL-22,146107,144533,296894,49.21,48.68,0.53,96.6,0,counties + top of ticket
+senate-special-FL-2026,FL,2026,1223,FL-23,160340,99375,259487,61.79,38.3,23.49,100.0,0,counties + top of ticket
+senate-special-FL-2026,FL,2026,1224,FL-24,165283,49730,202747,81.52,24.53,56.99,100.0,0,counties + top of ticket
+senate-special-FL-2026,FL,2026,1225,FL-25,144629,130163,282370,51.22,46.1,5.12,100.0,0,counties + top of ticket
+senate-special-FL-2026,FL,2026,1226,FL-26,112423,115433,238577,47.12,48.38,-1.26,100.0,0,counties + top of ticket
+senate-special-FL-2026,FL,2026,1227,FL-27,123588,114749,242495,50.97,47.32,3.65,100.0,0,counties + top of ticket
+senate-special-FL-2026,FL,2026,1228,FL-28,107280,126382,241822,44.36,52.26,-7.9,86.6,0,counties + top of ticket
+senate-special-OH-2026,OH,2026,3901,OH-01,172046,140444,326214,52.74,43.05,9.69,60.6,0,counties + top of ticket
+senate-special-OH-2026,OH,2026,3902,OH-02,99163,161728,276712,35.84,58.45,-22.61,10.1,0,counties + top of ticket
+senate-special-OH-2026,OH,2026,3903,OH-03,227300,69695,308269,73.73,22.61,51.13,100.0,0,counties + top of ticket
+senate-special-OH-2026,OH,2026,3904,OH-04,102437,186118,305823,33.5,60.86,-27.36,31.5,0,counties + top of ticket
+senate-special-OH-2026,OH,2026,3905,OH-05,133999,152310,304513,44.0,50.02,-6.01,62.4,0,counties + top of ticket
+senate-special-OH-2026,OH,2026,3906,OH-06,107557,152349,276903,38.84,55.02,-16.18,54.4,0,counties + top of ticket
+senate-special-OH-2026,OH,2026,3907,OH-07,172945,155959,341815,50.6,45.63,4.97,69.2,0,counties + top of ticket
+senate-special-OH-2026,OH,2026,3908,OH-08,152032,156248,323927,46.93,48.24,-1.3,89.1,0,counties + top of ticket
+senate-special-OH-2026,OH,2026,3909,OH-09,148758,139048,303461,49.02,45.82,3.2,6.2,0,counties + top of ticket
+senate-special-OH-2026,OH,2026,3910,OH-10,154694,135634,304563,50.79,44.53,6.26,9.0,0,counties + top of ticket
+senate-special-OH-2026,OH,2026,3911,OH-11,213843,43135,267734,79.87,16.11,63.76,100.0,0,counties + top of ticket
+senate-special-OH-2026,OH,2026,3912,OH-12,133384,176450,325741,40.95,54.17,-13.22,29.7,0,counties + top of ticket
+senate-special-OH-2026,OH,2026,3913,OH-13,182083,121364,317285,57.39,38.25,19.14,29.0,0,counties + top of ticket
+senate-special-OH-2026,OH,2026,3914,OH-14,150566,161192,329964,45.63,48.85,-3.22,21.6,0,counties + top of ticket
+senate-special-OH-2026,OH,2026,3915,OH-15,150235,126074,289001,51.98,43.62,8.36,78.6,0,counties + top of ticket

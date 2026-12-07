@@ -5,6 +5,7 @@ import { useEffect, useRef, useState } from "react";
 import type { RedistrictingYear } from "@/lib/statePage";
 import { REDISTRICT_LABEL } from "@/lib/redistrictingCalendar";
 import RedistrictingMaps from "./RedistrictingMaps";
+import MarginKey from "@/components/MarginKey";
 
 function pviLabel(pvi: number): string {
   if (pvi === 0) return "EVEN";
@@ -65,8 +66,9 @@ export default function RedistrictingYearBlock({ stateAbbr, stateFips, year, las
         selectedId={selectedId}
         onSelect={(id) => { fromMap.current = true; setSelectedId(id); }}
       />
-      <div className="mt-2 text-[11px]" style={{ color: "var(--app-text-very-muted)" }}>
-        Districts coloured by PVI on each map; grey has no figure on that side. Click a district to find its account below.
+      <div className="mt-2 flex flex-wrap items-start justify-between gap-x-4 gap-y-1 text-[11px]" style={{ color: "var(--app-text-very-muted)" }}>
+        <span>Districts coloured by PVI on each map; grey has no figure on that side. Click a district to find its account below.</span>
+        <MarginKey className="mt-0.5" />
       </div>
 
       {year.districts.length > 0 && (

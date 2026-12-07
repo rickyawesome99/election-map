@@ -1,3 +1,5 @@
+import { RDH_ANALYSIS_CREDIT, RDH_MAP_CREDIT } from "@/lib/precinctCredit";
+
 // Every external source behind the data on this site — the Sources tab of Internal Methodology
 // (/analysis/internal-methodology/sources) and, in plain language, the public /sources page. A new
 // group also wants a one-line description in components/methodology-public/SourcesPublic.tsx (PLAIN).
@@ -30,6 +32,8 @@ export interface Source {
   kind: SourceKind;
   uses: SourceUse[];
   note?: string; // coverage limits, access method, caveats worth knowing before re-pulling
+  citation?: string; // the credit line the publisher asks for, or the dataset's own citation (shown on /sources)
+  analysisCitation?: string; // where the publisher asks for different wording on an analysis than on a map
 }
 
 export interface SourceGroup {
@@ -176,6 +180,26 @@ export const SOURCE_GROUPS: SourceGroup[] = [
         name: "U.S. Census Bureau — congressional district relationship files", url: "https://www.census.gov/geographies/reference-files/time-series/geo/relationship-files.html", kind: "official",
         uses: [{ data: "Which counties sit in which district on each map (tab20_cd118…); the check that caught four states drawn on the wrong map", where: "county-to-district audits" }],
       },
+      {
+        name: "U.S. Census Bureau — block files by congressional district", url: "https://www.census.gov/geographies/reference-files/time-series/geo/block-assignment-files.html", kind: "official",
+        uses: [{ data: "Every 2020 block's district on the 2018, 2022 and 2024 lines (2020 Block Assignment Files; 118th and 119th Congress block equivalency files), used to place precincts in districts for the other statewide offices (attorney general, treasurer and the rest)", where: "scripts/statewide/build_cd_shares.py → data-entry/statewide/statewide_district_results.csv" }],
+        note: "The 2018 file also serves 2016 everywhere but Pennsylvania and 2020 everywhere but North Carolina; those two use the U.S. House contest each precinct voted in.",
+      },
+      {
+        name: "State block files for the 2026 lines", url: "https://data.capitol.texas.gov/dataset/planc2333", kind: "official",
+        uses: [{ data: "Texas (Legislative Council, PLANC2333), Florida (Office of Economic and Demographic Research, EOGPCRP2026) and California (Statewide Database, AB 604) blocks by 2026 district", where: "scripts/statewide/build_cd_shares.py" }],
+        note: "Alabama and Ohio have no block file on disk; their blocks are placed with the site's own drawn 2026 map, which misplaces under 0.1% of people where it was measured.",
+      },
+      {
+        name: "Texas Legislative Council — Red-206 election reports", url: "https://data.capitol.texas.gov/dataset/planc2193", kind: "official",
+        uses: [{ data: "The state's own count of every 2022 and 2024 statewide office by congressional district (PLANC2193)", where: "scripts/statewide/texas_tlc.py · data-entry/statewide/raw/tlc/" }],
+      },
+      {
+        name: "MIT Election Data and Science Lab — precinct returns, state offices", publisher: "Harvard Dataverse", url: "https://dataverse.harvard.edu/dataverse/medsl_election_returns", kind: "academic",
+        uses: [{ data: "Precinct votes for the other statewide offices, 2016–2024, used to split a county that sits in more than one district; 2026 comes from the official state precinct files", where: "scripts/statewide/extract_medsl_precinct.py · extract_2026_precinct.py → build_district_results.py" },
+          { data: "2026 governor and Senate by congressional district, built the same way from the 2026 county results and precinct files (no published cut exists yet)", where: "scripts/statewide/build_gov_senate_2026.py → data-entry/statewide/gov_senate_district_results_2026.csv" }],
+        note: "Whole counties are exact. Checked against published Senate and governor results by district, a divided-county split is off by 0.14 points on average with the office's precinct votes and 0.57 without them.",
+      },
     ],
   },
   {
@@ -280,6 +304,71 @@ export const SOURCE_GROUPS: SourceGroup[] = [
       {
         name: "us-atlas", publisher: "Mike Bostock, from Census data", url: "https://github.com/topojson/us-atlas", kind: "project",
         uses: [{ data: "State and county outlines", where: "public/us-counties.json · states-10m.json via jsDelivr" }],
+      },
+    ],
+  },
+  {
+    id: "precincts",
+    kicker: "179,000 precincts",
+    title: "Precinct results and boundaries",
+    lede: "The /precincts map, the district precinct maps and every figure summed up from precincts. Every year is shown on each state's November 2024 precinct lines; an older year's votes are moved onto them through 2020 Census blocks, by population.",
+    sources: [
+      {
+        name: "Redistricting Data Hub — 2024 precinct-level results and boundaries", url: "https://redistrictingdatahub.org/", kind: "project",
+        uses: [
+          { data: "2024 precinct boundaries for 50 states (the anchor layer every year is drawn on), and the 2024 precinct vote columns in the same files", where: "data-entry/precincts/raw/rdh/ → scripts/precincts/build_anchor.py · build_results_2024.py" },
+          { data: "Corrections to site figures from the 2024 precinct counts", where: "scripts/precincts/correct_site_from_rdh_2024.py" },
+        ],
+        note: "Terms and Conditions of Use (redistrictingdatahub.org/terms-and-conditions, last updated 2021-06-24): noncommercial, not for resale, nonpartisan and no gerrymandering; any other use needs the Hub's prior consent; anyone the data is passed to must accept the same terms. Credit is required in fixed wording per use: maps take `citation`, analyses take `analysisCitation`. Free account; files downloaded by hand.",
+        citation: RDH_MAP_CREDIT,
+        analysisCitation: RDH_ANALYSIS_CREDIT,
+      },
+      {
+        name: "Voting and Election Science Team (VEST) — precinct-level election results", publisher: "Harvard Dataverse", url: "https://dataverse.harvard.edu/dataverse/electionscience", kind: "academic",
+        uses: [
+          { data: "Precinct shapes with statewide results (president, U.S. Senate, governor), 2016–2021, moved onto the 2024 precincts through 2020 Census blocks", where: "scripts/precincts/fetch_vest_blocks.py → build_results_vest.py" },
+          { data: "The shapes MEDSL's and OpenElections' unshaped House and legislative rows are joined to", where: "scripts/precincts/build_results_medsl.py" },
+          { data: "County figures checked against the precinct sums", where: "scripts/precincts/correct_site_counties_from_vest.py" },
+        ],
+        note: "CC BY 4.0. Datasets: 2016 doi:10.7910/DVN/NH5S2I · 2017 VNJAB1 · 2018 UBKYRU · 2019 2AJUII · 2020 K7760H · 2021 FDMI5F.",
+        citation: "Voting and Election Science Team, Precinct-Level Election Results, 2016–2021, Harvard Dataverse (doi:10.7910/DVN/NH5S2I, VNJAB1, UBKYRU, 2AJUII, K7760H, FDMI5F). Licensed CC BY 4.0.",
+      },
+      {
+        name: "MIT Election Data and Science Lab — U.S. precinct-level returns", publisher: "Harvard Dataverse", url: "https://dataverse.harvard.edu/dataverse/medsl_election_returns", kind: "academic",
+        uses: [
+          { data: "U.S. House and state-legislative results by precinct, 2016–2022, and every office in 2022 and 2024 where the Hub's files lack it", where: "scripts/precincts/fetch_medsl.py → split_medsl.py → build_results_medsl.py" },
+        ],
+        note: "CC0. Datasets: 2016 doi:10.7910/DVN/GSZG1O · 2018 ZFXEJU · 2020 OKL2K1 · 2022 OAARCY · 2024 NYTPDU. No odd-year returns.",
+        citation: "MIT Election Data and Science Lab, U.S. Precinct-Level Returns, 2016–2024, Harvard Dataverse (doi:10.7910/DVN/GSZG1O, ZFXEJU, OKL2K1, OAARCY, NYTPDU).",
+      },
+      {
+        name: "OpenElections — precinct files", url: "https://openelections.net/", kind: "project",
+        uses: [{ data: "Odd-year and missing contests MEDSL does not carry (Kentucky, Mississippi, New Jersey, Michigan Senate and others)", where: "scripts/precincts/split_openelections.py → build_results_medsl.py" }],
+        note: "Volunteer transcriptions of official returns, on GitHub. No licence published.",
+        citation: "Precinct returns from OpenElections (openelections.net).",
+      },
+      {
+        name: "Statewide Database (UC Berkeley)", url: "https://statewidedatabase.org/", kind: "academic",
+        uses: [{ data: "California 2016–2022: Statement of Vote by SR precinct with that election's precinct shapes", where: "scripts/precincts/build_results_swdb.py" }],
+        citation: "California results and precinct shapes from the Statewide Database, Berkeley Law, University of California, Berkeley.",
+      },
+      {
+        name: "State and county election offices — precinct returns and certified 2026 results", kind: "official",
+        uses: [
+          { data: "Precinct files no national collection covers: Virginia 2021–2025, New Jersey municipal returns, New York county canvasses, Louisiana, New Mexico, Indiana, New Hampshire, Utah, Vermont, Alaska cast-vote records", where: "scripts/precincts/split_official.py · fetch_*.py · newyork_certified.py → data-entry/precincts/raw/official/" },
+          { data: "2026 precinct results, added once a state certifies", where: "scripts/precincts/split_official.py" },
+        ],
+      },
+      {
+        name: "Open Data DC — voting precincts", url: "https://opendata.dc.gov/", kind: "official",
+        uses: [{ data: "District of Columbia precinct boundaries", where: "data-entry/precincts/raw/official/DC_voting_precincts.geojson" }],
+      },
+      {
+        name: "U.S. Census Bureau — 2020 TIGER/Line blocks and DHC", url: "https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html", kind: "official",
+        uses: [
+          { data: "2020 blocks with population: the crosswalk that moves an older precinct's votes onto the 2024 precincts", where: "scripts/precincts/fetch_vest_blocks.py blocks → raw/crosswalk" },
+          { data: "Precinct population, race and ethnicity (block sums), and urban / suburban / rural class", where: "scripts/precincts/build_demographics.py · build_locale.py" },
+        ],
       },
     ],
   },
@@ -422,6 +511,10 @@ export const SOURCE_GROUPS: SourceGroup[] = [
 ];
 
 /** Looked into and not usable — so nobody spends the afternoon again. */
+/** The precinct sources that ask for (or carry) a credit line, in the order /sources lists them: the
+ *  /precincts footer and both precinct methodology tabs print these, so a credit is edited in one place. */
+export const PRECINCT_CREDITS: Source[] = (SOURCE_GROUPS.find((g) => g.id === "precincts")?.sources ?? []).filter((s) => s.citation);
+
 export const DEAD_ENDS: { name: string; why: string }[] = [
   { name: "Ballotpedia", why: "Blocks automated fetches, and its governor race pages carry no campaign-finance section. Used only for hand lookups of legislative calendars." },
   { name: "Dave Leip's Atlas of U.S. Elections", why: "County tables sit behind a paid membership." },
@@ -430,8 +523,8 @@ export const DEAD_ENDS: { name: string; why: string }[] = [
   { name: "Mississippi SoS portal · Mississippi Today (direct)", why: "403 and bot-blocked; the article is reachable through the Wayback Machine." },
   { name: "New Jersey ELEC portal", why: "Blocked; its PDF press releases are fetchable." },
   { name: "Wikipedia, for campaign finance", why: "Race pages carry at most a primary-season fundraising table." },
-  { name: "VEST precinct shapefiles", why: "Lag one to two cycles; nothing for 2024 yet. Dave's Redistricting's VTD data stands in." },
-  { name: "Redistricting Data Hub 2024 precinct shapefiles · Dave's Redistricting map downloads", why: "Behind account registration; state GIS portals are tried first." },
+  { name: "VEST precinct shapefiles, for the 2024 presidential vote by legislative district", why: "VEST had no 2024 release when that dataset was built; Dave's Redistricting's VTD data stood in. VEST is used for 2016–2021 on the precinct map (Precinct results and boundaries, above)." },
+  { name: "Dave's Redistricting map downloads", why: "Behind account registration; state GIS portals are tried first. (The Redistricting Data Hub's 2024 precinct files, also behind a free account, were downloaded by hand and are the precinct map's anchor.)" },
   { name: "Census TIGER / cartographic files, for 2026 congressional maps", why: "Return 2024 lines for most states that redrew mid-decade." },
   { name: "Klarner's own site · MEDSL odd-year volumes", why: "The site advertises the older 1967–2016 release; MEDSL publishes no odd-year state-legislative returns." },
   { name: "TransparencyUSA for Idaho · FollowTheMoney after 2024", why: "Idaho values repeat across cycles; FollowTheMoney's data stops at the 2024 election year." },

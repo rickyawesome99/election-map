@@ -69,11 +69,11 @@ function SeatBar({ t, total, majority }: { t: ChamberTopline | null; total: numb
       {s.toss > 0 && <div className="absolute inset-y-0" style={{ left: w(s.dem), width: w(s.toss), background: "var(--rating-tossup)" }} />}
       <div className="absolute inset-y-0 right-0" style={{ width: w(s.rep), background: "var(--party-rep-fill)" }} />
       {majority && <div className="absolute -inset-y-px w-0.5" style={{ left: w(majority - 0.5), background: "var(--app-bg)" }} />}
-      <span className="absolute inset-y-0 left-1 flex items-center text-[10px] font-bold sm:left-1.5 sm:text-[11px] tabular-nums text-white">{seats(s.dem)}</span>
+      <span className="absolute inset-y-0 left-1 flex items-center text-[10px] font-bold sm:left-1.5 sm:text-[11px] tabular-nums text-white">{seats(s.dem)}D</span>
       {s.toss > 0 && s.toss / total > 0.06 && (
         <span className="absolute inset-y-0 flex items-center justify-center text-[10px] font-bold tabular-nums text-white" style={{ left: w(s.dem), width: w(s.toss) }}>{s.toss}</span>
       )}
-      <span className="absolute inset-y-0 right-1 flex items-center text-[10px] font-bold sm:right-1.5 sm:text-[11px] tabular-nums text-white">{seats(s.rep)}</span>
+      <span className="absolute inset-y-0 right-1 flex items-center text-[10px] font-bold sm:right-1.5 sm:text-[11px] tabular-nums text-white">{seats(s.rep)}R</span>
     </div>
   );
 }
@@ -180,9 +180,9 @@ export default function ForecastToplinePanel({ data }: { data: PanelData }) {
                   {lean == null ? "" : Math.abs(lean) < 0.005 ? "even" : `${lean > 0 ? "R" : "D"} ${Math.abs(lean).toFixed(2)}`}
                 </td>
                 <td className="hidden px-1.5 py-1 text-right text-xs tabular-nums md:table-cell" title={s ? `They favor the Democrat where we favor the Republican in ${s.theyDweR}, the reverse in ${s.theyRweD}, of ${s.compared} races` : undefined}>
-                  {s && <><span style={{ color: s.theyDweR ? "var(--party-dem)" : "var(--app-text-very-muted)" }}>{s.theyDweR}</span>
+                  {s && <><span style={{ color: s.theyDweR ? "var(--party-dem)" : "var(--app-text-very-muted)" }}>{s.theyDweR}D</span>
                     <span style={{ color: "var(--app-text-very-muted)" }}>/</span>
-                    <span style={{ color: s.theyRweD ? "var(--party-rep)" : "var(--app-text-very-muted)" }}>{s.theyRweD}</span></>}
+                    <span style={{ color: s.theyRweD ? "var(--party-rep)" : "var(--app-text-very-muted)" }}>{s.theyRweD}R</span></>}
                 </td>
               </tr>
             );

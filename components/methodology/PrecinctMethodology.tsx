@@ -5,6 +5,7 @@ import { getTplFit, getWarMoneyModel } from "@/lib/tplCompute";
 import { getNationalEnvironment, precinctDistrictProjection } from "@/lib/final2026";
 import { getPrecinctDistrict, precinctDistrictSlugs } from "@/lib/precinctDistrict/registry";
 import { PROJECTION_CONSTANTS } from "@/lib/precinctDistrict/project";
+import { PRECINCT_CREDITS } from "@/data/methodologySources";
 import { Block, Code, Constants, DataTable, Defs, FilesAndCommands, Formula, Ledger, M, N, P, Section, pct, signed, type ConstantRow, type LedgerLine } from "./kit";
 
 // Every PROJECTION_CONSTANTS key and where it is documented on this tab.
@@ -161,6 +162,11 @@ export default function PrecinctMethodology() {
       <Section id="models" kicker="Comparison" title="Against the state legislature model"
         lede="Every precinct-district page shows its own projection beside the site's general state legislature projection for the same seat, term by term.">
         <P>The two share the TPL fit (β*, incumbency, the 2026 environment) and the nominees&apos; receipts, and differ in what they read the lean from and how they price money. The legislature model (Methodology → State legislatures) weights the seat&apos;s own State House rows against presidential results alone, relocating pre-2022 rows through its redistricting crosswalk with a presidential correction; this page&apos;s lean adds every statewide race as counted in these precincts, each stripped of incumbency and environment, with the State House rows at the legislature model&apos;s own seat weight. Since 2026-10-20 the two also share the legislature model&apos;s fitted incumbency, seat noise, chamber shock, money K and cap; what remains of this page&apos;s own is the statewide rows in the lean and the state-fitted typical money gap. The section prints both ledgers and the gap between the margins; neither is adjusted toward the other.</P>
+      </Section>
+
+      <Section id="sources" kicker="Credits" title="Precinct sources"
+        lede="Every precinct figure on these pages comes from the precinct layer behind /precincts: 2024 boundaries from the Redistricting Data Hub, older years from VEST shapes and MIT Election Lab returns moved onto them through 2020 Census blocks. What each source supplies, and the file it lands in, is on the Sources tab.">
+        <Defs items={PRECINCT_CREDITS.map((c) => ({ term: c.name.split(" — ")[0], def: c.analysisCitation ?? c.citation! }))} />
       </Section>
     </>
   );

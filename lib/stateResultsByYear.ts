@@ -7,6 +7,7 @@ import { readResultsSnapshot } from "@/lib/resultsSnapshot";
 import { readStateLegSnapshot } from "@/lib/stateLegResultsSnapshot";
 import { partyVotes } from "@/lib/resultsNeedle";
 import type { Party } from "@/lib/resultsTypes";
+import { pastElectionHref } from "@/lib/pastElections";
 import { statewideRacesIn, statewideYears, statewideHref, type StatewideSeat, type StatewideRace } from "@/lib/statewideRaces";
 
 // The state page's "By year" results: every race the state held in a year as one spread of cards,
@@ -86,12 +87,12 @@ function fromStatewide(seat: StatewideSeat, race: StatewideRace): YearRaceCard {
   };
 }
 
+/** A 2026 card opens the race's 2026 past-election page once it has one, else the seat page. */
 function href2026(row: PostElectionRow): string | null {
   const { office, id, label } = row.prior;
-  if (office === "senate") return `/senate/${id.replace("-", "").toLowerCase()}`;
-  if (office === "governor") return `/governor/${id.toLowerCase()}`;
-  if (office === "house") return `/house/${label.toLowerCase()}`;
-  return null;
+  const seat = office === "senate" ? id.replace("-", "").toLowerCase() : office === "governor" ? id.toLowerCase() : office === "house" ? label.toLowerCase() : null;
+  if (!seat || office === "president") return null;
+  return pastElectionHref(office, seat, 2026) ?? `/${office}/${seat}`;
 }
 
 function fromRow(row: PostElectionRow, href: string | null): YearRaceCard {

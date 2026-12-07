@@ -4,6 +4,7 @@ import { useEffect, useRef, useState, type ReactNode } from "react";
 import Link from "next/link";
 import { flipBackground } from "@/components/FlipStripes";
 import { LegislatureCard, tiltCard, untiltCard } from "@/components/post-election/StateRaceCards";
+import { getRaceColor } from "@/lib/colorScale";
 import { useTouchHover } from "@/lib/useTouchHover";
 import type { ResultsYear, YearCandidate, YearRaceCard } from "@/lib/stateResultsByYear";
 
@@ -20,7 +21,20 @@ import type { ResultsYear, YearCandidate, YearRaceCard } from "@/lib/stateResult
 // Never "Even": a margin names its leader (margin <= 0 is D, as everywhere on the site).
 const fmt = (m: number) => `${m > 0 ? "R" : "D"}+${Math.abs(m).toFixed(1)}`;
 const sideColor = (m: number) => (m > 0 ? "var(--party-rep)" : "var(--party-dem)");
-const fillOf = (p: string | null) => (p === "R" ? "var(--party-rep-fill)" : p === "D" ? "var(--party-dem-fill)" : p ? "var(--party-ind-fill)" : null);
+/**
+ * A race card's fill: the winner's party shaded by the margin, in the map's tilt / lean / likely /
+ * safe buckets (the past-election pages' ballot tiles). The two lightest shades on each side take
+ * dark text. An independent winner keeps the flat independent fill; an unopposed race reads as safe.
+ */
+const LIGHT_FILLS = new Set(["#8bafff", "#959bb3", "#cf8980", "#ff8b98"]);
+function toneOf(winner: string | null, margin: number | null): { bg: string; light: boolean } | null {
+  if (!winner) return null;
+  if (winner !== "R" && winner !== "D") return { bg: "var(--party-ind-fill)", light: false };
+  const size = margin == null ? 100 : Math.abs(margin);
+  const bg = getRaceColor(winner === "R" ? size : -size);
+  return { bg, light: LIGHT_FILLS.has(bg) };
+}
+const INK = "#1f2328";
 const surname = (name: string) => name.replace(/\s+(Jr\.?|Sr\.?|II|III|IV)$/i, "").split(" ").pop() ?? name;
 const FIG = { fontFamily: "var(--font-serif)", fontWeight: 700 } as const;
 
@@ -34,16 +48,18 @@ function resetTilt(e: React.PointerEvent<HTMLElement>) {
 function Candidate({ c, won, style }: { c: YearCandidate; won: boolean; style?: React.CSSProperties }) {
   return (
     <div className={`flex min-w-0 items-baseline justify-between gap-2 ${won ? "font-bold" : ""}`} style={style} title={`${c.name}${c.incumbent ? " (incumbent)" : ""}${c.pct != null ? ` ${c.pct.toFixed(1)}%` : ""}`}>
-      <span className="min-w-0 truncate">{surname(c.name)}{c.incumbent && "*"}</span>
+      <span className="min-w-0 truncate">{surname(c.name)}{c.incumbent && "*"}{c.party === "D" || c.party === "R" || c.party === "I" ? <span className="font-medium opacity-80"> ({c.party})</span> : null}</span>
       {c.pct != null && <span className="shrink-0 tabular-nums">{c.pct.toFixed(1)}%</span>}
     </div>
   );
 }
 
 function RaceCard({ card, blended, index }: { card: YearRaceCard; blended: number | null; index: number }) {
-  const fill = fillOf(card.winner);
-  const soft = { color: fill ? "rgba(255,255,255,0.82)" : "var(--app-text-muted)" };
-  const on = (c: string) => (fill ? "#ffffff" : c);
+  const tone = toneOf(card.winner, card.margin);
+  const fill = tone?.bg ?? null;
+  const ink = tone?.light ? INK : "#ffffff";
+  const soft = { color: fill ? (tone?.light ? "rgba(31,35,40,0.78)" : "rgba(255,255,255,0.82)") : "var(--app-text-muted)" };
+  const on = (c: string) => (fill ? ink : c);
   const winnerIsDem = card.winnerSlot ? card.winnerSlot === "dem" : card.winner != null && card.dem?.party === card.winner;
   const first = winnerIsDem ? card.dem : card.rep ?? card.dem;
   const second = first === card.dem ? card.rep : card.dem;
@@ -77,25 +93,27 @@ function RaceCard({ card, blended, index }: { card: YearRaceCard; blended: numbe
     animationDelay: `${Math.min(index, 10) * 40}ms`,
     borderLeft: `1px solid ${fill ?? "var(--app-border)"}`,
     backgroundColor: fill ?? undefined,
-    backgroundImage: card.flip ? flipBackground("linear-gradient(transparent, transparent)", 3, "rgba(255,255,255,0.18)") : undefined,
-    color: fill ? "#ffffff" : undefined,
+    backgroundImage: card.flip ? flipBackground("linear-gradient(transparent, transparent)", 3, tone?.light ? "rgba(255,255,255,0.4)" : "rgba(255,255,255,0.18)") : undefined,
+    color: fill ? ink : undefined,
   };
   const common = { onPointerMove: tiltToPointer, onPointerLeave: resetTilt, "data-touch-hover": "", "data-filled": fill ? "" : undefined, className, style };
   return card.href ? <Link prefetch={false} href={card.href} aria-label={`${card.label} results`} {...common}>{body}</Link> : <div {...common}>{body}</div>;
 }
 
 function HousePvCard({ pv, index }: { pv: NonNullable<ResultsYear["housePv"]>; index: number }) {
-  const fill = pv.margin > 0 ? "var(--party-rep-fill)" : "var(--party-dem-fill)";
+  const light = LIGHT_FILLS.has(getRaceColor(pv.margin));
+  const fill = getRaceColor(pv.margin);
+  const ink = light ? INK : "#ffffff";
   return (
     <div onPointerMove={tiltToPointer} onPointerLeave={resetTilt} data-touch-hover="" data-filled="" className="rc-card block h-full w-full rounded-r-md py-1.5 pl-3 pr-2 text-left"
-      style={{ animationDelay: `${index * 40}ms`, borderLeft: `1px solid ${fill}`, backgroundColor: fill, color: "#ffffff" }}
+      style={{ animationDelay: `${index * 40}ms`, borderLeft: `1px solid ${fill}`, backgroundColor: fill, color: ink }}
       title="Every House race's votes summed by party, margin over all votes">
       <div className="flex flex-col pb-1">
         <div className="truncate text-[15px] font-semibold">House popular vote</div>
         <div className="mt-1 text-xl font-extrabold leading-none tabular-nums">{fmt(pv.margin)}</div>
         <div className="mt-1.5 grid text-[11.5px] leading-snug tabular-nums">
           {[{ k: "Democrats", v: pv.demPct, won: pv.margin <= 0 }, { k: "Republicans", v: pv.repPct, won: pv.margin > 0 }].sort((a, b) => Number(b.won) - Number(a.won)).map((p) => (
-            <div key={p.k} className={`flex items-baseline justify-between gap-2 ${p.won ? "font-bold" : ""}`} style={p.won ? undefined : { color: "rgba(255,255,255,0.82)" }}>
+            <div key={p.k} className={`flex items-baseline justify-between gap-2 ${p.won ? "font-bold" : ""}`} style={p.won ? undefined : { color: light ? "rgba(31,35,40,0.78)" : "rgba(255,255,255,0.82)" }}>
               <span>{p.k}</span><span>{p.v.toFixed(1)}%</span>
             </div>
           ))}

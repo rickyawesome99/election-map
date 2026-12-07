@@ -348,9 +348,11 @@ export default function PrecinctExplorer({ states, years, tplWeights, national }
           {/* legend, as on the Historical map */}
           {shell && view === "bubbles" ? (
             <div id="precinct-bubble-key" className="mt-3 flex flex-wrap items-center justify-center gap-x-2 gap-y-1 text-[9px] font-medium tabular-nums md:text-[10px]" style={{ color: "var(--app-text-muted)" }}>
-              <span className="flex items-center gap-1" aria-hidden="true">
-                <i className="block h-2 w-2 rounded-full" style={{ background: "var(--party-dem-fill)", opacity: 0.72 }} />
-                <i className="block h-3 w-3 rounded-full" style={{ background: "var(--party-rep-fill)", opacity: 0.72 }} />
+              <span className="flex items-center gap-1">
+                <i className="block h-2 w-2 rounded-full" style={{ background: "var(--party-dem-fill)", opacity: 0.72 }} aria-hidden="true" />
+                <span className="font-bold" style={{ color: "var(--party-dem)" }}>D</span>
+                <i className="ml-1 block h-3 w-3 rounded-full" style={{ background: "var(--party-rep-fill)", opacity: 0.72 }} aria-hidden="true" />
+                <span className="font-bold" style={{ color: "var(--party-rep)" }}>R</span>
               </span>
               <span>
                 Circle area is each precinct&rsquo;s net vote lead, {OFFICE_LABEL[shown]} {year}

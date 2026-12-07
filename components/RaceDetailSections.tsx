@@ -755,8 +755,8 @@ export function CandidatesLedgerSection({
         return (
           <div
             key={`${candidate.name}-${candidate.party}`}
-            className={`flex items-center justify-between ${compact ? "gap-3 py-2.5" : "gap-4 py-4"}`}
-            style={{ borderBottom: isLast ? "none" : "1px solid var(--app-border)" }}
+            className={`vh-row flex items-center justify-between ${compact ? "gap-3 py-2.5" : "gap-4 py-4"}`}
+            style={{ borderBottom: isLast ? "none" : "1px solid var(--app-border)", animationDelay: `${Math.min(i, 8) * 55}ms` }}
           >
             <div className="flex items-center gap-4 min-w-0">
               <div
@@ -807,7 +807,7 @@ export function CandidatesLedgerSection({
             <div className="shrink-0 text-right tabular-nums" style={{ color: accentColor }}>
               <div className="flex items-baseline justify-end gap-2">
                 {candidate.vsProjected != null && <VsProjected pts={candidate.vsProjected} />}
-                <div className="text-3xl font-bold" style={{ fontFamily: "var(--font-serif)" }}>{fmtCandidatePct(candidate.pct)}%</div>
+                <div className="vh-margin text-3xl font-bold" style={{ fontFamily: "var(--font-serif)" }}>{fmtCandidatePct(candidate.pct)}%</div>
               </div>
               {candidate.votes != null && (
                 <div className={`text-sm font-medium${compact ? "" : " mt-0.5"}`}>{candidate.votes.toLocaleString("en-US")} votes</div>
@@ -1540,12 +1540,12 @@ export function PastElectionResultsSection({
                     <span className="text-[10px] font-semibold shrink-0 px-1 py-0.5 rounded" style={{ background: partySubtle(demParty), color: demAccent }}>Inc.</span>
                   )}
                 </div>
-                <div className="flex items-baseline gap-1 shrink-0">
-                  <span className="text-sm font-bold tabular-nums w-12" style={{ color: demAccent }}>
-                    {isPlaceholder ? "—" : `${res.demPct.toFixed(1)}%`}
-                  </span>
+                <div className="flex items-baseline gap-2 shrink-0">
                   <span className="text-xs tabular-nums w-16 text-right" style={{ color: "var(--app-text-very-muted)" }}>
                     {!isPlaceholder && (res.demVotes != null ? res.demVotes.toLocaleString() : "—")}
+                  </span>
+                  <span className="text-sm font-bold tabular-nums w-12 text-right" style={{ color: demAccent }}>
+                    {isPlaceholder ? "—" : `${res.demPct.toFixed(1)}%`}
                   </span>
                 </div>
               </div>
@@ -1567,12 +1567,12 @@ export function PastElectionResultsSection({
                     <span className="text-[10px] font-semibold shrink-0 px-1 py-0.5 rounded" style={{ background: partySubtle(repParty), color: repAccent }}>Inc.</span>
                   )}
                 </div>
-                <div className="flex items-baseline gap-1 shrink-0">
-                  <span className="text-sm font-bold tabular-nums w-12" style={{ color: repAccent }}>
-                    {isPlaceholder ? "—" : `${res.repPct.toFixed(1)}%`}
-                  </span>
+                <div className="flex items-baseline gap-2 shrink-0">
                   <span className="text-xs tabular-nums w-16 text-right" style={{ color: "var(--app-text-very-muted)" }}>
                     {!isPlaceholder && (res.repVotes != null ? res.repVotes.toLocaleString() : "—")}
+                  </span>
+                  <span className="text-sm font-bold tabular-nums w-12 text-right" style={{ color: repAccent }}>
+                    {isPlaceholder ? "—" : `${res.repPct.toFixed(1)}%`}
                   </span>
                 </div>
               </div>
@@ -1588,7 +1588,7 @@ export function PastElectionResultsSection({
                       style={{ color: diffIsD ? "var(--party-dem)" : "var(--party-rep)" }}
                       title="National Differential: national popular vote minus district result"
                     >
-                      N<span className="vh-lean" data-dir={diffIsD ? "d" : "u"}>{diffIsD ? "↓" : "↑"}</span>{diffAbs}
+                      N<span className="vh-lean" data-dir={diffIsD ? "d" : "u"}>{diffIsD ? "↓" : "↑"}</span>{diffIsD ? "D" : "R"}+{diffAbs}
                     </span>
                   );
                 })()}
@@ -1677,6 +1677,9 @@ export function HouseOnlyRecentStatewideResultsSection({
     raceHref?: string;
     demCandidate?: string;
     repCandidate?: string;
+    /** Who sits in each slot when it is not a Democrat / Republican ("I"); statewide offices only. */
+    demLabel?: string;
+    repLabel?: string;
     demPct: number;
     repPct: number;
     demVotes?: number;
@@ -1703,7 +1706,8 @@ export function HouseOnlyRecentStatewideResultsSection({
     <div className={`flex flex-col ${isLedger ? "" : (isCompact ? "gap-2.5" : "gap-3")}`}>
         {results.map((res, idx) => {
           const isPlaceholder = !!res.placeholder;
-          const winner = res.demPct > res.repPct ? "D" : "R";
+          const winnerSlot = res.demPct > res.repPct ? "D" : "R";
+          const winner = winnerSlot === "D" ? res.demLabel ?? "D" : res.repLabel ?? "R";
           const margin = Math.abs(res.demPct - res.repPct).toFixed(1);
           const total = res.demPct + res.repPct;
           const dWidth = total > 0 ? (res.demPct / total) * 100 : 50;
@@ -1739,13 +1743,13 @@ export function HouseOnlyRecentStatewideResultsSection({
                 {isPlaceholder ? (
                   <span className="text-xs italic shrink-0" style={{ color: "var(--app-text-very-muted)" }}>Data TBD</span>
                 ) : isLedger ? (
-                  <span className="vh-margin text-sm font-bold whitespace-nowrap shrink-0" style={{ color: winner === "D" ? "var(--party-dem)" : "var(--party-rep)" }}>
+                  <span className="vh-margin text-sm font-bold whitespace-nowrap shrink-0" style={{ color: winnerSlot === "D" ? "var(--party-dem)" : "var(--party-rep)" }}>
                     {winner}+{margin}
                   </span>
                 ) : (
                   <span
                     className="text-[11px] font-bold px-2 py-0.5 rounded-full whitespace-nowrap shrink-0"
-                    style={winner === "D"
+                    style={winnerSlot === "D"
                       ? { background: "var(--party-dem-subtle)", color: "var(--party-dem)" }
                       : { background: "var(--party-rep-subtle)", color: "var(--party-rep)" }}
                   >
@@ -1757,7 +1761,7 @@ export function HouseOnlyRecentStatewideResultsSection({
               {/* Dem row */}
               <div className="flex items-baseline gap-2 mb-1">
                 <span className="text-sm font-semibold min-w-0 flex-1 truncate" style={{ color: "var(--party-dem)" }}>
-                  {res.demCandidate ? <CandidateLink name={res.demCandidate} state={state} className="hover:underline" /> : "Democratic Candidate"} (D)
+                  {res.demCandidate ? <CandidateLink name={res.demCandidate} state={state} className="hover:underline" /> : "Democratic Candidate"} ({res.demLabel ?? "D"})
                 </span>
                 <div className="flex items-baseline gap-1 ml-auto shrink-0">
                   <span className="text-sm font-bold tabular-nums w-12" style={{ color: "var(--party-dem)" }}>
@@ -1772,7 +1776,7 @@ export function HouseOnlyRecentStatewideResultsSection({
               {/* Rep row */}
               <div className={`flex items-baseline gap-2 ${hasDiffs ? "mb-1.5" : ""}`}>
                 <span className="text-sm font-semibold min-w-0 flex-1 truncate" style={{ color: "var(--party-rep)" }}>
-                  {res.repCandidate ? <CandidateLink name={res.repCandidate} state={state} className="hover:underline" /> : "Republican Candidate"} (R)
+                  {res.repCandidate ? <CandidateLink name={res.repCandidate} state={state} className="hover:underline" /> : "Republican Candidate"} ({res.repLabel ?? "R"})
                 </span>
                 <div className="flex items-baseline gap-1 ml-auto shrink-0">
                   <span className="text-sm font-bold tabular-nums w-12" style={{ color: "var(--party-rep)" }}>
@@ -1796,7 +1800,7 @@ export function HouseOnlyRecentStatewideResultsSection({
                         style={{ color: diffIsD ? "var(--party-dem)" : "var(--party-rep)" }}
                         title="National Differential: national popular vote minus district result"
                       >
-                        N<span className="vh-lean" data-dir={diffIsD ? "d" : "u"}>{diffIsD ? "↓" : "↑"}</span>{diffAbs}
+                        N<span className="vh-lean" data-dir={diffIsD ? "d" : "u"}>{diffIsD ? "↓" : "↑"}</span>{diffIsD ? "D" : "R"}+{diffAbs}
                       </span>
                     );
                   })()}
@@ -1809,7 +1813,7 @@ export function HouseOnlyRecentStatewideResultsSection({
                         style={{ color: diffIsD ? "var(--party-dem)" : "var(--party-rep)" }}
                         title="State Differential: district result minus statewide result"
                       >
-                        S<span className="vh-lean" data-dir={diffIsD ? "d" : "u"}>{diffIsD ? "↓" : "↑"}</span>{diffAbs}
+                        S<span className="vh-lean" data-dir={diffIsD ? "d" : "u"}>{diffIsD ? "↓" : "↑"}</span>{diffIsD ? "D" : "R"}+{diffAbs}
                       </span>
                     );
                   })()}
@@ -1869,7 +1873,7 @@ export function HouseOnlyRecentStatewideResultsSection({
 /** Polls listed before the race page's "Show all N polls" button. */
 const POLLS_FIRST = 10;
 
-export function RacePollsSection({ polling, demName, repName }: { polling: RacePolling; demName: string; repName: string }) {
+export function RacePollsSection({ polling, demName, repName, demParty = "D", repParty = "R" }: { polling: RacePolling; demName: string; repName: string; /** The slot's party letter, shown after each surname ("Brown (D)"); an independent can hold the D slot. */ demParty?: string; repParty?: string }) {
   const avg = polling.avg;
   if (!avg) return null;
   const fmtMargin = (v: number) => (Math.abs(v) < 0.05 ? "EVEN" : `${v > 0 ? "R" : "D"}+${Math.abs(v).toFixed(1)}`);
@@ -1888,8 +1892,8 @@ export function RacePollsSection({ polling, demName, repName }: { polling: RaceP
         <thead>
           <tr className="text-[10px] uppercase tracking-wider" style={{ color: "var(--app-text-very-muted)" }}>
             <th className="text-left font-semibold py-2 pr-2">Pollster</th>
-            <th className="text-right font-semibold py-2 pr-2">{surname(demName)}</th>
-            <th className="text-right font-semibold py-2 pr-2">{surname(repName)}</th>
+            <th className="text-right font-semibold py-2 pr-2">{surname(demName)} ({demParty})</th>
+            <th className="text-right font-semibold py-2 pr-2">{surname(repName)} ({repParty})</th>
             <th className="text-right font-semibold py-2 pr-2">Margin</th>
             <th className="text-right font-semibold py-2 pr-2" title="The published margin, aged by the generic ballot's movement and net of the pollster's house effect — what the average uses">Adj.</th>
             <th className="text-right font-semibold py-2">Wt.</th>
@@ -1919,8 +1923,8 @@ export function RacePollsSection({ polling, demName, repName }: { polling: RaceP
               <th className="text-left font-semibold py-2 pr-2">Pollster</th>
               <th className="text-left font-semibold py-2 pr-2">Dates</th>
               <th className="text-right font-semibold py-2 pr-2">Sample</th>
-              <th className="text-right font-semibold py-2 pr-2">{surname(demName)}</th>
-              <th className="text-right font-semibold py-2 pr-2">{surname(repName)}</th>
+              <th className="text-right font-semibold py-2 pr-2">{surname(demName)} ({demParty})</th>
+              <th className="text-right font-semibold py-2 pr-2">{surname(repName)} ({repParty})</th>
               <th className="text-right font-semibold py-2 pr-2">Margin</th>
               <th className="text-right font-semibold py-2 pr-2" title="The published margin, aged by the generic ballot's movement and net of the pollster's house effect — what the average uses">Adjusted</th>
               <th className="text-right font-semibold py-2">Weight</th>

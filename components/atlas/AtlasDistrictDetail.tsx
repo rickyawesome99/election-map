@@ -311,7 +311,7 @@ export default function AtlasDistrictDetail({
     ...(nextElections.length ? [{ label: "Next Election", value: nextElections.join(", ") }] : []),
     ...(district.outgoing2026?.length ? [{ label: "Incumbent not running", value: joinNodes(district.outgoing2026.map((o) => (
       <Fragment key={o.name}>
-        {(incs.length !== 1 || incs[0].name !== o.name) && <><CandidateLink name={o.name} abbr={abbr} color={PARTY_COLOR[o.party] ?? "var(--app-text-primary)"} weight={700} />{o.post ? ` (seat ${o.post})` : ""}{o.reason ? " · " : ""}</>}
+        {(incs.length !== 1 || incs[0].name !== o.name) && <><CandidateLink name={o.name} abbr={abbr} color={PARTY_COLOR[o.party] ?? "var(--app-text-primary)"} weight={700} />{o.party === "D" || o.party === "R" ? ` (${o.party})` : ""}{o.post ? ` (seat ${o.post})` : ""}{o.reason ? " · " : ""}</>}
         {o.reason && o.reason[0].toUpperCase() + o.reason.slice(1)}
       </Fragment>
     ))) }] : []),

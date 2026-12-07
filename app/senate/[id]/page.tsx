@@ -7,7 +7,7 @@ import { RaceRail, type RailItem } from "@/components/RaceLocator";
 import { getNationalMargin } from "@/lib/statewideMargins";
 import { notFound } from "next/navigation";
 import { candidatePhoto } from "@/lib/candidatePhotos";
-import { AboutRaceCard, incumbentFact, StateDemographicsSubsection, CandidatesLedgerSection, CurrentIncumbentLedgerRow, ForecastCalculationCard, FundraisingLedgerSection, LedgerSectionHead, LedgerSubhead, RacePollsSection, PastElectionResultsSection, type DetailPastResult } from "@/components/RaceDetailSections";
+import { AboutRaceCard, incumbentFact, StateDemographicsSubsection, CandidatesLedgerSection, CurrentIncumbentLedgerRow, LedgerSectionHead, PastElectionResultsSection, type DetailPastResult } from "@/components/RaceDetailSections";
 import PastElectionCountyMap from "@/components/PastElectionCountyMap";
 import ProjectedVoteSection, { ProjectedVoteFootnote, withProjectedVotes } from "@/components/ProjectedVoteSection";
 import ElectionResultSection, { ElectionResultFootnote, electionResultMeta, raceMapProps } from "@/components/ElectionResultSection";
@@ -15,12 +15,10 @@ import PastElectionMapPanel from "@/components/PastElectionMapPanel";
 import { raceResult2026 } from "@/lib/raceResults2026";
 import SeatVoteHistoryChart from "@/components/SeatVoteHistoryChart";
 import VoteHistoryTabbedSection from "@/components/VoteHistoryTabbedSection";
-import { forecastRace, raceCard, projectRaceResults, projectedCountyMapEntries, getRaceForecastHistory } from "@/lib/final2026";
-import { RaceForecastTrend } from "@/components/ForecastTrend";
-import { alignedParty } from "@/data/raceEligibility";
-import { pastElectionHref, seatSwingBaseline } from "@/lib/pastElections";
+import { forecastRace, raceCard, projectRaceResults, projectedCountyMapEntries } from "@/lib/final2026";
+import { pastElectionHref, seatResults, seatSwingBaseline } from "@/lib/pastElections";
 import { PAGE_CONTAINER, heroTint } from "@/lib/pageLayout";
-import FinalForecastPill from "@/components/FinalForecastPill";
+import FinalForecastSections from "@/components/FinalForecastSections";
 import { StatePill, OfficePill, HeldPill, SeatPill, PILL, type SeatNavLink } from "@/components/RaceHeroPills";
 
 
@@ -292,17 +290,9 @@ export default async function SenatePage({ params }: { params: Promise<{ id: str
   const incumbent = race.candidates
     ? [race.candidates.dem, race.candidates.rep].find((c) => c.incumbent) ?? null
     : null;
-  const incumbentParty = incumbent ? alignedParty(incumbent) : null;
   // Every forecast number on this page is the final 2026 forecast, frozen (lib/final2026.ts).
   const card = raceCard("senate", race.id);
-  const incumbentPts = card.incumbentPts; // office advantage + competitive-seat extra
-  const fundraising = card.fundraising;
-  const fundraisingSource = card.fundraisingSource;
-  const financeDetail = card.financeDetail;
   const stateTpl = card.tpl;
-  const moneyTerm = card.moneyTerm;
-  const fundraisingPts = moneyTerm.pts;
-  const gb = card.gb;
   const polling = card.polling;
   const pollMargin = polling.avg?.diff ?? null;
   const projectedMargin = card.projectedMargin;
@@ -312,8 +302,6 @@ export default async function SenatePage({ params }: { params: Promise<{ id: str
   const result = raceResult2026("senate", race.id);
   // The race's permanent results page (lib/pastElections.ts), once it is called.
   const resultsHref2026 = pastElectionHref("senate", id, 2026);
-  const raceHistory = getRaceForecastHistory("senate", race);
-  const quality = card.quality;
   const forecastRating = forecast.rating; // Safe for a decided (same-party or uncontested) race, whatever the margin
   const { bg, text } = getRatingColors(forecastRating);
   // Headline shares are the projected vote's (shares of all votes, others set aside), except in a
@@ -323,7 +311,7 @@ export default async function SenatePage({ params }: { params: Promise<{ id: str
   const repVoteShare = useProjectedShares ? countyProjection.shares.rep : parseFloat(((100 + projectedMargin) / 2).toFixed(1));
   const currentSenatorName = race.seatHolder ?? incumbent?.name ?? "TBD";
   const currentSenatorParty = incumbent?.party ?? race.seatParty ?? null;
-  const enrichedPastResults = enrichSenateResults(race.pastResults, senateUrlId(race.id));
+  const enrichedPastResults = enrichSenateResults(seatResults("senate", senateUrlId(race.id)) ?? race.pastResults, senateUrlId(race.id)); // 2026 included once called
   const seatNav = otherSenateSeat(id);
 
   // Prediction-market win probability (Dem share) — averages Polymarket/Kalshi when both exist.
@@ -428,56 +416,10 @@ export default async function SenatePage({ params }: { params: Promise<{ id: str
             </>)}
           </section>
 
-          <section>
-            <LedgerSectionHead label="Forecast Calculation" right={<FinalForecastPill />} rightClassName="self-center -my-1.5" />
-            <ForecastCalculationCard
-              bare
-              tpl={stateTpl}
-              genericBallot={gb}
-              tplLabel="State TPL"
-              tplHref={`/model/${abbr.toLowerCase()}`}
-              incumbentPts={incumbentPts}
-              appointedIncumbent={incumbent?.appointed ? incumbentParty : null}
-              fundraisingPts={fundraising ? fundraisingPts : null}
-              moneyTerm={moneyTerm}
-              candidatePts={quality.pts}
-              candidateDetail={quality}
-              polling={polling}
-              projectedMargin={projectedMargin}
-              probabilityD={forecast.probability}
-              interval80={forecast.interval80}
-            />
-            {raceHistory && (<>
-              <LedgerSubhead rule={false} top="mt-3" label="Forecast Over Time" meta={<Link href="/analysis/internal-methodology#over-time" className="underline underline-offset-2" prefetch={false}>How this is built</Link>} />
-              <RaceForecastTrend inline dates={raceHistory.dates} probD={raceHistory.probD} margins={raceHistory.margins}
-                dem={{ name: race.candidates?.dem.name ?? "Democrat", party: race.candidates?.dem.party ?? "D" }}
-                rep={{ name: race.candidates?.rep.name ?? "Republican", party: race.candidates?.rep.party ?? "R" }} />
-            </>)}
-          </section>
+          {/* The final forecast lives on the race's 2026 results page once it has one; until then, here. */}
+          {!resultsHref2026 && <FinalForecastSections office="senate" seatId={senateUrlId(race.id)} />}
 
-          {polling.avg && race.candidates && (
-            <section>
-              <LedgerSectionHead label="Polls" meta={`${polling.avg.n} pollster${polling.avg.n === 1 ? "" : "s"} (${polling.avg.nEff.toFixed(1)} effective) · ${Math.round(polling.weight * 100)}% of the projection`} />
-              <RacePollsSection polling={polling} demName={race.candidates.dem.name} repName={race.candidates.rep.name} />
-            </section>
-          )}
-
-          <section>
-            <LedgerSectionHead label="Fundraising" />
-            <FundraisingLedgerSection
-              dem={fundraising?.dem ?? null}
-              rep={fundraising?.rep ?? null}
-              demName={race.candidates?.dem.name}
-              repName={race.candidates?.rep.name}
-              source={fundraisingSource}
-              pendingNote={`no ${electionYear} FEC filings on record for this race yet`}
-              fundraisingPts={fundraisingPts}
-              typicalGapPct={moneyTerm.structuralGapPct}
-              detail={financeDetail}
-            />
-          </section>
-
-          {race.pastResults && race.pastResults.length > 0 && (
+          {enrichedPastResults.length > 0 && (
             <section>
               <VoteHistoryTabbedSection
                 variant="plain"
@@ -501,7 +443,7 @@ export default async function SenatePage({ params }: { params: Promise<{ id: str
                   ...(enrichedPastResults.length > 0 ? [{
                     key: "graph",
                     label: "Graph",
-                    content: <SeatVoteHistoryChart results={enrichedPastResults} electionType="Senate" forecast={{ year: electionYear, margin: projectedMargin }} />,
+                    content: <SeatVoteHistoryChart results={enrichedPastResults} electionType="Senate" forecast={result ? null : { year: electionYear, margin: projectedMargin }} />,
                   }] : []),
                 ]}
               />

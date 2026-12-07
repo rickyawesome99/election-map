@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useRef, useEffect, useCallback, useMemo, type ReactNode } from "react";
+import { useState, useRef, useEffect, useCallback, useMemo, type MouseEvent, type ReactNode } from "react";
 import { fitStateProjection, stateMercatorAspect, type ProjectionConfig } from "@/lib/mapProjection";
 import { ComposableMap, Geographies, Geography, ZoomableGroup } from "react-simple-maps";
 import { useDarkMode, usePageBg } from "@/lib/useDarkMode";
@@ -10,6 +10,7 @@ import { normalizeGeographyWinding } from "@/lib/geoWinding";
 import { ABBR_TO_FIPS } from "@/lib/fips";
 import { getRaceColor, getRatingColors, fmtMargin } from "@/lib/colorScale";
 import { FlipPatternDefs } from "@/components/FlipStripes";
+import PinnedMapCard, { PinnedCardClose, PinnedCardLink, pinFromEvent, type MapPin } from "@/components/maps/PinnedMapCard";
 import { HOVER_LABEL, HoverBox, HoverFoot, HoverNote, HoverRow, HoverRows, HoverFigure, HoverTitle, HoverTotal } from "@/components/StateLegHoverCard";
 import { districtDisplayLabel, indexByNormalizedKey, lookupByDistrictCode } from "@/lib/stateLegDistrictKey";
 import { extractDistrictCode } from "@/lib/stateLegBoundaryCode";
@@ -117,6 +118,8 @@ export default function StateLegDistrictMap({
   hideLegend = false,
   hideFinePrint = false,
   fitHeight = null,
+  pinTaps = false,
+  pinHref,
 }: {
   stateAbbr: string;
   stateName: string;
@@ -150,7 +153,7 @@ export default function StateLegDistrictMap({
    * A caller-defined shading (the atlas's 2026 projection): per-district fill, tooltip lines,
    * legend and footnote. When set it replaces the view-mode fill, tooltip body and legend.
    */
-  custom?: { fill: Record<string, string>; tip: Record<string, { label: string; value: string; color?: string }[]>; legend: { label: string; bg: string }[]; note?: string; flipColors?: string[]; /** A district's margin, shown top right of its hover card. */ headline?: Record<string, { value: string; color?: string }>; /** Leave the "Last elected" line off the hover card. */ hideLastElected?: boolean } | null;
+  custom?: { fill: Record<string, string>; tip: Record<string, { label: string; value: string; color?: string; /** A candidate row's party: "(D)" after the name. */ party?: string }[]>; legend: { label: string; bg: string }[]; note?: string; flipColors?: string[]; /** A district's margin, shown top right of its hover card. */ headline?: Record<string, { value: string; color?: string }>; /** Leave the "Last elected" line off the hover card. */ hideLastElected?: boolean } | null;
   /** Drop the legend and the fine print under it (projection note, boundary/source line). */
   hideLegend?: boolean;
   /** Keep the legend but drop the fine print under it (view note, boundary/source line). */
@@ -158,6 +161,11 @@ export default function StateLegDistrictMap({
   /** Size the map's height to the state's shape at the measured width, held within [min, max]
    *  px, so a tall state gets a tall map and a wide one no empty band. Unset: a fixed 360px. */
   fitHeight?: { min: number; max: number } | null;
+  /** A phone: a tap pins the hover card where it landed (components/maps/PinnedMapCard) instead of
+   *  calling onSelect, so the page shows no panel of its own under the map. */
+  pinTaps?: boolean;
+  /** The pinned card's "Go to" link for a district; null leaves the link off (superseded lines). */
+  pinHref?: (key: string) => string | null;
 }) {
   const [mapKey, setMapKey] = useState(0);
   const [viewChanged, setViewChanged] = useState(false);
@@ -269,9 +277,24 @@ export default function StateLegDistrictMap({
 
   const handleHoverEnter = useCallback((key: string) => setHoveredKey(key), []);
   const handleHoverLeave = useCallback(() => setHoveredKey(null), []);
+  // With pinTaps the map keeps the pinned district itself (outlined as the selected one).
+  const [pin, setPin] = useState<{ key: string; at: MapPin } | null>(null);
+  const pinnedKey = pinTaps ? pin?.key ?? null : null;
+  const shownKey = selectedKey ?? pinnedKey;
+  const clearPin = useCallback(() => setPin(null), []);
+  // A new boundary file (another chamber or year) is another map: drop the pin (set in render).
+  const [pinFor, setPinFor] = useState(boundaryUrl);
+  if (pinFor !== boundaryUrl) { setPinFor(boundaryUrl); setPin(null); }
   const handleClick = useCallback(
-    (key: string) => onSelect?.(selectedKey === key ? null : key),
-    [onSelect, selectedKey]
+    (key: string, e: MouseEvent) => {
+      if (pinTaps) {
+        const at = pinFromEvent(e);
+        setPin((cur) => (cur?.key === key || !at ? null : { key, at }));
+        return;
+      }
+      onSelect?.(selectedKey === key ? null : key);
+    },
+    [onSelect, selectedKey, pinTaps]
   );
 
   // The district SVG paths are expensive to reconcile (up to ~150 per state, filtered down from
@@ -305,7 +328,7 @@ export default function StateLegDistrictMap({
           // district; in the results view the result itself is what makes it interactive, since
           // a superseded era's districts have no StateLegDistrict record at all.
           const interactive = !!districtNumber && (isResultsView ? !!resultFor(districtNumber) : !!districtByNumber[districtNumber]);
-          const isSelected = !!districtNumber && selectedKey === districtNumber;
+          const isSelected = !!districtNumber && shownKey === districtNumber;
           const fillOpacity = districtNumber && dimmedKeys?.has(districtNumber) ? 0.22 : 1;
           // Estimated (not precinct-exact) districts get a dashed outline in president view — see
           // NO_DATA_FILL comment above for why "no data" and "real but light" already need to
@@ -318,7 +341,7 @@ export default function StateLegDistrictMap({
               geography={geo}
               onMouseEnter={() => interactive && districtNumber && handleHoverEnter(districtNumber)}
               onMouseLeave={handleHoverLeave}
-              onClick={() => interactive && districtNumber && handleClick(districtNumber)}
+              onClick={(e: MouseEvent) => interactive && districtNumber && handleClick(districtNumber, e)}
               style={{
                 default: { fill, fillOpacity, stroke: isSelected ? hoverStroke : districtStroke, strokeWidth: isSelected ? 1.75 : 0.75, strokeDasharray: isEstimated ? "2,1.5" : undefined, outline: "none", cursor: interactive ? "pointer" : "default" },
                 hover: { fill, fillOpacity, stroke: interactive ? hoverStroke : districtStroke, strokeWidth: interactive ? 1.5 : 1, strokeDasharray: isEstimated ? "2,1.5" : undefined, outline: "none", cursor: interactive ? "pointer" : "default" },
@@ -329,7 +352,7 @@ export default function StateLegDistrictMap({
         });
       }}
     </Geographies>
-  ), [boundaryUrl, chamber, stateAbbr, fillForDistrict, districtByNumber, isResultsView, resultFor, districtStroke, hoverStroke, handleHoverEnter, handleHoverLeave, handleClick, selectedKey, hasDistricts, viewMode, pres2024, drawnGeos, dimmedKeys]);
+  ), [boundaryUrl, chamber, stateAbbr, fillForDistrict, districtByNumber, isResultsView, resultFor, districtStroke, hoverStroke, handleHoverEnter, handleHoverLeave, handleClick, shownKey, hasDistricts, viewMode, pres2024, drawnGeos, dimmedKeys]);
 
   const geosByKey = useMemo(() => {
     const out = new Map<string, DistrictGeometry[]>();
@@ -364,122 +387,139 @@ export default function StateLegDistrictMap({
     ) : null
   ), [hasDistricts, stateFips, outlineFill]);
 
-  const hoveredDistrict = hoveredKey ? districtByNumber[hoveredKey] : undefined;
-  const hoveredLabel = hoveredKey ? hoveredDistrict?.label ?? districtDisplayLabel(hoveredKey, chamberLabel) : "";
   const showMarginLegend = !!hasDistricts && (!!custom || (viewMode === "president" && hasPres2024) || (isResultsView && hasResults));
   const hasEstimatedPres = Object.values(pres2024).some((p) => p.estimated);
+
+  // Names where the source carried them (2024 only); zero-vote bookkeeping lines
+  // ("Blank Ballots") are not candidacies and are dropped. See StateLegSection.
+  const cardCandidates = (key: string) => (isResultsView ? (resultFor(key)?.candidates ?? []).filter((c) => c.votes == null || c.votes > 0) : []);
+  // Wider only when it has names to fit.
+  const pinWidth = (key: string) => (cardCandidates(key).length > 0 ? 250 : 228);
+
+  // One district's card: the hover card that follows the pointer, and the same card pinned by a
+  // tap on a phone (with its close button and link), so the two never drift apart.
+  const districtCard = (key: string, { pinned = false, close, footer }: { pinned?: boolean; close?: ReactNode; footer?: ReactNode } = {}) => {
+    const district = districtByNumber[key];
+    const label = district?.label ?? districtDisplayLabel(key, chamberLabel);
+    const figure = custom?.headline?.[key] ? <HoverFigure {...custom.headline[key]} /> : undefined;
+    const incumbents = district?.incumbents ?? [];
+    const pres = pres2024[key];
+    const result = resultFor(key);
+    const margin = districtResultMargin(result);
+    const candidates = cardCandidates(key);
+    const tipW = pinWidth(key);
+    return (
+      <HoverBox boxRef={pinned ? undefined : tip.tooltipRef} width={tipW} pinned={pinned}>
+        <HoverTitle aside={figure && close ? <div className="flex items-start gap-2">{figure}{close}</div> : figure ?? close}>{label}</HoverTitle>
+        {custom ? (
+          <HoverRows>
+            {(custom.tip[key] ?? [{ label: "No projection", value: "" }]).map((line, i) => (
+              <HoverRow key={i} label={line.label} value={line.value} color={line.color} party={line.party} />
+            ))}
+          </HoverRows>
+        ) : isResultsView ? (
+          result ? (
+            margin == null ? (
+              <HoverNote>Seat filled, no vote count published</HoverNote>
+            ) : (
+              <>
+                <HoverRows>
+                  {candidates.length > 0 ? (
+                    candidates.map((c, i) => (
+                      <HoverRow key={i} label={c.name} value={c.votes == null ? "—" : c.votes.toLocaleString()} color={partyColor(c.party)} party={c.party} />
+                    ))
+                  ) : (
+                    <>
+                      <HoverRow label="Democratic" value={(result.demVotes ?? 0).toLocaleString()} color="var(--party-dem)" />
+                      <HoverRow label="Republican" value={(result.repVotes ?? 0).toLocaleString()} color="var(--party-rep)" />
+                      {!!result.othVotes && <HoverRow label="Other" value={result.othVotes.toLocaleString()} />}
+                    </>
+                  )}
+                </HoverRows>
+                <HoverTotal
+                  left={<span className="text-[13px] font-bold" style={{ color: margin <= 0 ? "var(--party-dem)" : "var(--party-rep)" }}>{fmtMargin(margin)}</span>}
+                  right={result.uncontested ? <span className={HOVER_LABEL} style={{ color: "var(--app-text-very-muted)" }}>unopposed</span> : undefined}
+                />
+              </>
+            )
+          ) : (
+            <HoverNote>No {resultsYear} result for this district</HoverNote>
+          )
+        ) : viewMode === "president" ? (
+          pres ? (
+            <>
+              <HoverRows>
+                <HoverRow label="Trump" value={`${pres.repPct.toFixed(1)}%`} color="var(--party-rep)" party="R" />
+                <HoverRow label="Harris" value={`${pres.demPct.toFixed(1)}%`} color="var(--party-dem)" party="D" />
+              </HoverRows>
+              <HoverTotal left={<span className="text-[13px] font-bold" style={{ color: pres.margin <= 0 ? "var(--party-dem)" : "var(--party-rep)" }}>{fmtMargin(pres.margin)}</span>} />
+              {pres.estimated && <HoverFoot>Estimated — no 2024 election in this district</HoverFoot>}
+            </>
+          ) : (
+            <HoverNote>2024 result not yet sourced</HoverNote>
+          )
+        ) : incumbents.length > 0 ? (
+          <HoverRows>
+            {incumbents.map((inc, i) => (
+              <HoverRow
+                key={i}
+                label={inc.name}
+                labelColor="var(--app-text-primary)"
+                value={<span title={PARTY_LABEL[inc.party]}>{inc.party}</span>}
+                valueColor={partyColor(inc.party)}
+                // Per-incumbent lastElection override (currently WV Senate only, where the
+                // district's 2 seats stagger independently) shown inline instead of the shared
+                // footer below, which would otherwise misreport one seat.
+                aside={inc.lastElection != null ? <span className="text-[10px]" style={{ color: "var(--app-text-very-muted)" }}>{inc.lastElection}</span> : undefined}
+              />
+            ))}
+          </HoverRows>
+        ) : (
+          <HoverNote>Vacant</HoverNote>
+        )}
+        {viewMode === "seats" && !custom?.hideLastElected && district?.lastElection != null && !incumbents.some((inc) => inc.lastElection != null) && (
+          <HoverFoot>Last elected {district.lastElection}</HoverFoot>
+        )}
+        {/* In the upcoming view the one thing worth saying is whether this district is voting,
+            and for a partly-staggered boundary (WV Senate) how many of its seats are. */}
+        {isUpcomingView && district && (() => {
+          const up = seatsUpIn(district, upcomingYear);
+          const total = district.seats ?? Math.max(incumbents.length, 1);
+          return (
+            <HoverFoot>
+              {up === 0
+                ? `Not up until ${district.nextElection ?? "—"}`
+                : up < total
+                  ? `${up} of ${total} seats up in ${upcomingYear}`
+                  : `On the ballot in ${upcomingYear}`}
+            </HoverFoot>
+          );
+        })()}
+        {footer}
+      </HoverBox>
+    );
+  };
 
   return (
     <div>
       <div
         ref={containerRef}
+        data-map-pin=""
         className="relative"
         style={{ height: fitHeight ? mapViewport.height : 360, background: "var(--app-bg)" }}
         onMouseMove={tip.onMouseMove}
       >
         {/* Hover tooltip */}
-        {hoveredKey && (() => {
-          const incumbents = hoveredDistrict?.incumbents ?? [];
-          const hoveredPres = pres2024[hoveredKey];
-          const hoveredResult = resultFor(hoveredKey);
-          const hoveredMargin = districtResultMargin(hoveredResult);
-          // Names where the source carried them (2024 only); zero-vote bookkeeping lines
-          // ("Blank Ballots") are not candidacies and are dropped. See StateLegSection.
-          const hoveredCandidates = isResultsView
-            ? (hoveredResult?.candidates ?? []).filter((c) => c.votes == null || c.votes > 0)
-            : [];
-          // Wider only when it has names to fit.
-          const tipW = hoveredCandidates.length > 0 ? 250 : 228;
-          return (
-            <HoverBox boxRef={tip.tooltipRef} width={tipW}>
-              <HoverTitle aside={custom?.headline?.[hoveredKey] ? <HoverFigure {...custom.headline[hoveredKey]} /> : undefined}>{hoveredLabel}</HoverTitle>
-              {custom ? (
-                <HoverRows>
-                  {(custom.tip[hoveredKey] ?? [{ label: "No projection", value: "" }]).map((line, i) => (
-                    <HoverRow key={i} label={line.label} value={line.value} color={line.color} />
-                  ))}
-                </HoverRows>
-              ) : isResultsView ? (
-                hoveredResult ? (
-                  hoveredMargin == null ? (
-                    <HoverNote>Seat filled, no vote count published</HoverNote>
-                  ) : (
-                    <>
-                      <HoverRows>
-                        {hoveredCandidates.length > 0 ? (
-                          hoveredCandidates.map((c, i) => (
-                            <HoverRow key={i} label={c.name} value={c.votes == null ? "—" : c.votes.toLocaleString()} color={partyColor(c.party)} />
-                          ))
-                        ) : (
-                          <>
-                            <HoverRow label="Democratic" value={(hoveredResult.demVotes ?? 0).toLocaleString()} color="var(--party-dem)" />
-                            <HoverRow label="Republican" value={(hoveredResult.repVotes ?? 0).toLocaleString()} color="var(--party-rep)" />
-                            {!!hoveredResult.othVotes && <HoverRow label="Other" value={hoveredResult.othVotes.toLocaleString()} />}
-                          </>
-                        )}
-                      </HoverRows>
-                      <HoverTotal
-                        left={<span className="text-[13px] font-bold" style={{ color: hoveredMargin <= 0 ? "var(--party-dem)" : "var(--party-rep)" }}>{fmtMargin(hoveredMargin)}</span>}
-                        right={hoveredResult.uncontested ? <span className={HOVER_LABEL} style={{ color: "var(--app-text-very-muted)" }}>unopposed</span> : undefined}
-                      />
-                    </>
-                  )
-                ) : (
-                  <HoverNote>No {resultsYear} result for this district</HoverNote>
-                )
-              ) : viewMode === "president" ? (
-                hoveredPres ? (
-                  <>
-                    <HoverRows>
-                      <HoverRow label="Trump" value={`${hoveredPres.repPct.toFixed(1)}%`} color="var(--party-rep)" />
-                      <HoverRow label="Harris" value={`${hoveredPres.demPct.toFixed(1)}%`} color="var(--party-dem)" />
-                    </HoverRows>
-                    <HoverTotal left={<span className="text-[13px] font-bold" style={{ color: hoveredPres.margin <= 0 ? "var(--party-dem)" : "var(--party-rep)" }}>{fmtMargin(hoveredPres.margin)}</span>} />
-                    {hoveredPres.estimated && <HoverFoot>Estimated — no 2024 election in this district</HoverFoot>}
-                  </>
-                ) : (
-                  <HoverNote>2024 result not yet sourced</HoverNote>
-                )
-              ) : incumbents.length > 0 ? (
-                <HoverRows>
-                  {incumbents.map((inc, i) => (
-                    <HoverRow
-                      key={i}
-                      label={inc.name}
-                      labelColor="var(--app-text-primary)"
-                      value={<span title={PARTY_LABEL[inc.party]}>{inc.party}</span>}
-                      valueColor={partyColor(inc.party)}
-                      // Per-incumbent lastElection override (currently WV Senate only, where the
-                      // district's 2 seats stagger independently) shown inline instead of the shared
-                      // footer below, which would otherwise misreport one seat.
-                      aside={inc.lastElection != null ? <span className="text-[10px]" style={{ color: "var(--app-text-very-muted)" }}>{inc.lastElection}</span> : undefined}
-                    />
-                  ))}
-                </HoverRows>
-              ) : (
-                <HoverNote>Vacant</HoverNote>
-              )}
-              {viewMode === "seats" && !custom?.hideLastElected && hoveredDistrict?.lastElection != null && !incumbents.some((inc) => inc.lastElection != null) && (
-                <HoverFoot>Last elected {hoveredDistrict.lastElection}</HoverFoot>
-              )}
-              {/* In the upcoming view the one thing worth saying is whether this district is voting,
-                  and for a partly-staggered boundary (WV Senate) how many of its seats are. */}
-              {isUpcomingView && hoveredDistrict && (() => {
-                const up = seatsUpIn(hoveredDistrict, upcomingYear);
-                const total = hoveredDistrict.seats ?? Math.max(incumbents.length, 1);
-                return (
-                  <HoverFoot>
-                    {up === 0
-                      ? `Not up until ${hoveredDistrict.nextElection ?? "—"}`
-                      : up < total
-                        ? `${up} of ${total} seats up in ${upcomingYear}`
-                        : `On the ballot in ${upcomingYear}`}
-                  </HoverFoot>
-                );
-              })()}
-            </HoverBox>
-          );
-        })()}
+        {hoveredKey && districtCard(hoveredKey)}
+        {pinTaps && pin && (
+          <PinnedMapCard pin={pin.at} width={pinWidth(pin.key)} label={districtByNumber[pin.key]?.label ?? districtDisplayLabel(pin.key, chamberLabel)}>
+            {districtCard(pin.key, {
+              pinned: true,
+              close: <PinnedCardClose onClick={clearPin} />,
+              footer: (() => { const href = pinHref?.(pin.key); return href ? <div className="mt-2"><PinnedCardLink href={href}>Go to {districtByNumber[pin.key]?.label ?? districtDisplayLabel(pin.key, chamberLabel)}</PinnedCardLink></div> : null; })(),
+            })}
+          </PinnedMapCard>
+        )}
 
         <ComposableMap
           width={mapViewport.width}

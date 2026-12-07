@@ -265,7 +265,7 @@ function MapLegend({ mode, office, t }: { mode: MapMode; office: ResultsOffice; 
   const none = item("none", sw(t.mapUnfilled), swing ? "No votes, or no D vs R race" : "No votes yet");
   const noRace = item("noRace", sw(t.noElection), "No election");
   const items = mode === "status"
-    ? [item("lead", <>{sw(getRaceColor(-10))}{sw(getRaceColor(10))}</>, "Leading"), item("called", <>{sw(getRaceColor(-20))}{sw(getRaceColor(20))}</>, "Called"), flip, none, ...(office === "house" ? [] : [noRace])]
+    ? [item("lead", <>{sw(getRaceColor(-10))}D {sw(getRaceColor(10))}R</>, "Leading"), item("called", <>{sw(getRaceColor(-20))}D {sw(getRaceColor(20))}R</>, "Called"), flip, none, ...(office === "house" ? [] : [noRace])]
     : [...["Safe D", "Likely D", "Lean D", "Tilt D", "Tilt R", "Lean R", "Likely R", "Safe R"].map((label, i) => item(label, sw(getRaceColor([-20, -10, -3, -0.5, 0.5, 3, 10, 20][i])), label.replace("Safe", "15+").replace("Likely", "5–15").replace("Lean", "1–5").replace("Tilt", "<1"))), ...(swing ? [] : [flip]), none, ...(office === "house" ? [] : [noRace])];
   return (
     <div className="border-t pt-3" style={{ borderColor: "var(--app-border)" }}>

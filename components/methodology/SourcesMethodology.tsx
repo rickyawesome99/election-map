@@ -27,6 +27,7 @@ function SourceRows({ sources }: { sources: Source[] }) {
               </div>
             ))}
             {s.note && <p className="text-xs leading-relaxed" style={MUTED}>{s.note}</p>}
+            {s.citation && <p className="text-xs leading-relaxed" style={MUTED}><span className="font-semibold">Credit as: </span>{s.citation}{s.analysisCitation && <> (on an analysis: {s.analysisCitation})</>}</p>}
           </div>
         </div>
       ))}

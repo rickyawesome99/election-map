@@ -5,7 +5,7 @@ import Link from "next/link";
 import type { Chamber } from "@/data/stateLegDistricts";
 import type { ForecastedRace } from "@/lib/forecast";
 import type { BallotRace, ChamberBlock, HouseRow, StatePageData } from "@/lib/statePage";
-import { HouseLedger, SenateCards, StateLedger } from "./BallotSection";
+import { HouseLedger, OtherOfficesLedger, SenateCards, StateLedger } from "./BallotSection";
 import { SegTrack, SlidingPills, SlidingTabs } from "./StateMotion";
 import { useRevealOnce } from "@/lib/useRevealOnce";
 import { useDesktopPointer } from "@/lib/useDesktopPointer";
@@ -18,6 +18,7 @@ import { getRatingColors } from "@/lib/colorScale";
 import CandidateLink from "@/components/CandidateLink";
 import StateLegCompositionBox from "@/components/StateLegCompositionBox";
 import { ResultRow } from "@/components/StatewideVoteHistoryPanel";
+import MarginKey from "@/components/MarginKey";
 import StateLayerMap, { chamberOfLayer, layerYears, type MapLayer } from "./StateLayerMap";
 import StateCountyMap from "@/components/StateCountyMap";
 import PastElectionCountyMap from "@/components/PastElectionCountyMap";
@@ -135,6 +136,13 @@ export default function StateExplorer({ data, electionYear }: { data: StatePageD
   // only apply when the year ran on today's map.
   const legPastOnCurrentLines = legPastYear && !!legData && legData.historicalMaps[String(activeYear)] == null;
 
+  // A phone's pinned district card links to the district's page, except on superseded lines,
+  // where the number belongs to a different place now.
+  const legPinHref = (key: string) => {
+    const d = legChamber && (!legPastYear || legPastOnCurrentLines) ? legData?.roster.find((r) => r.number === key) : undefined;
+    return d && legChamber ? chamberDistrictHref(state.id, legChamber, d.number) : null;
+  };
+
   const senateRaces = data.senate.filter((s): s is BallotRace => s.kind === "race");
   // The Senate heading's count, as the House heading's: a seat on the ballot goes to its projected
   // winner (margin <= 0 is D), a seat not up to the party holding it. Seat counts put the
@@ -234,9 +242,13 @@ export default function StateExplorer({ data, electionYear }: { data: StatePageD
           onOpenHouse={desktop ? openPage : undefined}
           selectedLegKey={selectedLegKey}
           onSelectLeg={setSelectedLegKey}
+          legPinHref={desktop ? undefined : legPinHref}
         />
         )}
         </div>
+        {/* The margin key, D to R, for every map coloured by margin (the upcoming legislature map is
+            coloured by seat holder, which its hover card names). */}
+        {!(layer !== "counties" && chamberOfLayer(layer) && activeYear === electionYear) && <div className="mt-1 flex justify-end"><MarginKey /></div>}
 
         {/* What the map shows, under it: the layer, then that layer's own choices. */}
         <div className="mt-3 flex flex-wrap items-center justify-center gap-x-3 gap-y-2" style={{ color: "var(--app-text-muted)" }}>
@@ -432,6 +444,13 @@ export default function StateExplorer({ data, electionYear }: { data: StatePageD
                 <SubHead id="state" right={chambers.some((c) => c.result) ? "each seat by its winner · striped = flipped · line = majority" : chambers.length > 0 ? "each seat by its projected rating · line = majority" : undefined}>State</SubHead>
                 <span id="legislature" className="block scroll-mt-20" />
                 <StateLedger governor={data.governor} chambers={chambers} state={state.abbr} electionYear={electionYear} />
+              </>
+            )}
+
+            {data.otherOffices.length > 0 && (
+              <>
+                <SubHead id="statewide-offices" right="each office links to its most recent election">Other Statewide Offices</SubHead>
+                <OtherOfficesLedger offices={data.otherOffices} state={state.abbr} electionYear={electionYear} />
               </>
             )}
         </div>

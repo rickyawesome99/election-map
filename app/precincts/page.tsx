@@ -6,6 +6,8 @@ import { statesData } from "@/data/statesData";
 import coverageJson from "@/data/precincts/coverage.json";
 import statesJson from "@/data/precincts/states.json";
 import nationalTrends from "@/data/precincts/nationalTrends.json";
+import Link from "next/link";
+import { PRECINCT_CREDITS } from "@/data/methodologySources";
 import { CERTIFIED_2026, SHOWN_EARLY_2026, shows2026 } from "@/data/precincts/certified2026";
 
 export const metadata = {
@@ -70,15 +72,22 @@ export default function PrecinctsPage() {
       <main className="mx-auto max-w-7xl px-4 pb-10 pt-1 sm:px-6">
         <PrecinctExplorer states={states} years={years} national={nationalTrends} tplWeights={{ presidential: TPL_GLOBAL_CONSTANTS.RACE_TYPE_WEIGHTS, midterm: TPL_GLOBAL_CONSTANTS.RACE_TYPE_WEIGHTS_MIDTERM }} />
         <p className="mt-6 max-w-4xl text-xs leading-relaxed" style={{ color: "var(--app-text-muted)" }}>
-          Precinct boundaries are each state&rsquo;s November 2024 lines. This map was created using data from the Redistricting
-          Data Hub; District of Columbia boundaries are from Open Data DC. Results not carried in those files come from the MIT
-          Election Data and Science Lab&rsquo;s precinct returns. Some states report early or absentee votes for a whole county;
+          Precinct boundaries are each state&rsquo;s November 2024 lines, from the Redistricting Data Hub; District of Columbia
+          boundaries are from Open Data DC. Results for 2016&ndash;2021 statewide races and the
+          precinct shapes they were counted on come from the Voting and Election Science Team (VEST, Harvard Dataverse, CC BY 4.0),
+          moved onto the 2024 lines through 2020 Census blocks. House and legislative results, and anything else not carried in
+          those files, come from the MIT Election Data and Science Lab&rsquo;s precinct returns, OpenElections, the Statewide
+          Database (California) and state election offices. Some states report early or absentee votes for a whole county;
           those votes are allocated to precincts by the source and are estimates at precinct level. 2026 results are added
           state by state once a state certifies its count and publishes it by precinct: so far{" "}
           {certified2026.length ? certified2026.map((s) => s.name).join(", ") : "none"}.
           {early2026.length
             ? ` Shown before certification, from county canvass results and only for the counties loaded so far: ${early2026.map((s) => s.name).join(", ")}.`
             : ""}
+        </p>
+        <p className="mt-2 max-w-4xl text-xs leading-relaxed" style={{ color: "var(--app-text-muted)" }}>
+          Credits: {PRECINCT_CREDITS.map((c) => c.citation).join(" ")} Full list on the{" "}
+          <Link href="/sources#precincts" prefetch={false} className="underline underline-offset-2">Sources</Link> page.
         </p>
       </main>
     </div>

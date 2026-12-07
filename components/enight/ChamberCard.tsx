@@ -58,9 +58,9 @@ export default function ChamberCard({ office, tally, rows, history }: { office: 
 
       {/* Called seats over the bar; on phones and at xl, either side of it */}
       <div className="mt-1 grid grid-cols-[auto_minmax(0,1fr)_auto] items-baseline gap-x-3 max-sm:items-center xl:items-center">
-        <span className="text-[2rem] font-bold leading-none tabular-nums max-sm:col-start-1 max-sm:row-start-1 xl:col-start-1 xl:row-start-1" style={{ ...serif, color: "var(--party-dem)" }}>{called.dem}</span>
-        <span className="justify-self-center max-sm:hidden xl:hidden">{called.ind > 0 && <span className="text-xl font-bold tabular-nums" style={{ ...serif, color: "var(--party-ind)" }}>{called.ind}</span>}</span>
-        <span className="text-[2rem] font-bold leading-none tabular-nums max-sm:col-start-3 max-sm:row-start-1 xl:col-start-3 xl:row-start-1" style={{ ...serif, color: "var(--party-rep)" }}>{called.rep}</span>
+        <span className="text-[2rem] font-bold leading-none tabular-nums max-sm:col-start-1 max-sm:row-start-1 xl:col-start-1 xl:row-start-1" style={{ ...serif, color: "var(--party-dem)" }}>{called.dem}<span className="text-[0.55em]">D</span></span>
+        <span className="justify-self-center max-sm:hidden xl:hidden">{called.ind > 0 && <span className="text-xl font-bold tabular-nums" style={{ ...serif, color: "var(--party-ind)" }}>{called.ind}<span className="text-[0.6em]">I</span></span>}</span>
+        <span className="text-[2rem] font-bold leading-none tabular-nums max-sm:col-start-3 max-sm:row-start-1 xl:col-start-3 xl:row-start-1" style={{ ...serif, color: "var(--party-rep)" }}>{called.rep}<span className="text-[0.55em]">R</span></span>
 
         {/* Balance of power */}
         <div className="col-span-3 mt-2 max-sm:col-span-1 max-sm:col-start-2 max-sm:row-start-1 max-sm:mt-0 xl:col-span-1 xl:col-start-2 xl:row-start-1 xl:mt-0">
@@ -71,9 +71,9 @@ export default function ChamberCard({ office, tally, rows, history }: { office: 
             <div className="absolute -top-1 h-[22px] w-0.5" style={{ left: `calc(${w(majority)} - 1px)`, background: "var(--app-text-primary)" }} />
           </div>
           <div className="mt-1 flex justify-between text-[10.5px] sm:text-[11px] xl:text-[10.5px]" style={muted}>
-            <span>{lead.dem > 0 ? `+${lead.dem} leading` : ""}</span>
+            <span>{lead.dem > 0 ? `+${lead.dem} D leading` : ""}</span>
             <span className="tabular-nums" style={{ color: "var(--app-text-primary)" }}>{majority} for majority</span>
-            <span>{lead.rep > 0 ? `+${lead.rep} leading` : ""}</span>
+            <span>{lead.rep > 0 ? `+${lead.rep} R leading` : ""}</span>
           </div>
         </div>
       </div>

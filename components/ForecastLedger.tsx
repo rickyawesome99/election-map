@@ -48,9 +48,9 @@ export function RaceTypeHeader({
       </nav>
       <div className="flex items-baseline gap-x-2 pb-1.5 sm:gap-x-3">
         <span className="flex items-baseline gap-1">
-          <span className="text-xl font-bold leading-none tabular-nums sm:text-2xl" style={{ fontFamily: "var(--font-serif)", color: "var(--party-dem)" }}>{demSeats}</span>
+          <span className="text-xl font-bold leading-none tabular-nums sm:text-2xl" style={{ fontFamily: "var(--font-serif)", color: "var(--party-dem)" }}>{demSeats}<span className="text-[0.6em]">D</span></span>
           <span className="leading-none" style={{ fontFamily: "var(--font-serif)", color: "var(--app-text-very-muted)" }}>&mdash;</span>
-          <span className="text-xl font-bold leading-none tabular-nums sm:text-2xl" style={{ fontFamily: "var(--font-serif)", color: "var(--party-rep)" }}>{repSeats}</span>
+          <span className="text-xl font-bold leading-none tabular-nums sm:text-2xl" style={{ fontFamily: "var(--font-serif)", color: "var(--party-rep)" }}>{repSeats}<span className="text-[0.6em]">R</span></span>
         </span>
         <span className="whitespace-nowrap text-[11px] sm:text-sm" style={{ color: "var(--app-text-muted)" }}>
           {count} {raceType === "house" ? "districts" : "races"}

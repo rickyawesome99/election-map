@@ -54,6 +54,7 @@ export default function HouseDistrictCountyMap({
   focus = null,
   onSelectedChange,
   stateContext = false,
+  onOpen,
 }: {
   piecesUrl: string;
   district: number;
@@ -85,6 +86,8 @@ export default function HouseDistrictCountyMap({
   onSelectedChange?: (fips: string | null) => void;
   /** Also draw the rest of the state (zoom out to see it); the opening view stays on the district. */
   stateContext?: boolean;
+  /** Desktop: open the county's page on click instead of selecting it. */
+  onOpen?: (href: string) => void;
 }) {
   const { data: topo, failed } = useStaticJson<PiecesTopology>(piecesUrl);
   const byFips = useMemo(() => new Map(counties.map((c) => [c.fips, c.result])), [counties]);
@@ -167,6 +170,9 @@ export default function HouseDistrictCountyMap({
   const selectedFips = selected?.inDistrict ? selected.fips : null;
   const reportRef = useRef(onSelectedChange);
   useEffect(() => { reportRef.current = onSelectedChange; });
+  // Read through a ref so the memoized pieces below need not redraw when the callback changes.
+  const openRef = useRef(onOpen);
+  useEffect(() => { openRef.current = onOpen; });
   useEffect(() => { reportRef.current?.(selectedFips); }, [selectedFips]);
   // A new focus request selects that county's district piece (set during render, as PastElectionCountyMap does).
   const [focusN, setFocusN] = useState<number | undefined>(undefined);
@@ -213,7 +219,7 @@ export default function HouseDistrictCountyMap({
     const outside = (p: PieceFeature, d: string | undefined, key: string, fill: string, fillOpacity?: number) => (
       <path key={key} d={d} fill={fill} fillOpacity={fillOpacity} stroke="none"
         onMouseEnter={() => setHovered(describe(p))} onMouseLeave={() => setHovered(null)}
-        onClick={(e) => { setPin(pinFromEvent(e)); setSelected((s) => (s?.fips === p.properties.c && !s.inDistrict ? null : describe(p))); }} />
+        onClick={(e) => { if (openRef.current) { openRef.current(countyHref(p.properties.c)); return; } setPin(pinFromEvent(e)); setSelected((s) => (s?.fips === p.properties.c && !s.inDistrict ? null : describe(p))); }} />
     );
     return (
       <>
@@ -226,7 +232,7 @@ export default function HouseDistrictCountyMap({
           return (
             <path key={`in-${p.properties.c}`} d={d} fill={fillFor(h.result)} style={{ cursor: "pointer" }}
               onMouseEnter={() => setHovered(h)} onMouseLeave={() => setHovered(null)}
-              onClick={(e) => { setPin(pinFromEvent(e)); setSelected((s) => (s?.fips === p.properties.c && s.inDistrict ? null : h)); }} />
+              onClick={(e) => { if (openRef.current) { openRef.current(countyHref(p.properties.c)); return; } setPin(pinFromEvent(e)); setSelected((s) => (s?.fips === p.properties.c && s.inDistrict ? null : h)); }} />
           );
         })}
       </>

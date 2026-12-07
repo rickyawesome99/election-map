@@ -6,11 +6,13 @@ import type { ReactNode, Ref } from "react";
 
 export const HOVER_LABEL = "text-[10px] font-semibold uppercase tracking-[0.06em]";
 
-export function HoverBox({ boxRef, width = 228, children }: { boxRef?: Ref<HTMLDivElement>; width?: number; children: ReactNode }) {
+/** `pinned`: the same card pinned by a tap (inside PinnedMapCard, which positions it), so shown at
+ *  every width and taking presses, rather than following the pointer on desktop only. */
+export function HoverBox({ boxRef, width = 228, pinned = false, children }: { boxRef?: Ref<HTMLDivElement>; width?: number; pinned?: boolean; children: ReactNode }) {
   return (
     <div
       ref={boxRef}
-      className="hidden md:block absolute z-20 pointer-events-none rounded-lg"
+      className={pinned ? "rounded-lg" : "hidden md:block absolute z-20 pointer-events-none rounded-lg"}
       style={{ width, padding: "10px 12px", background: "var(--app-panel)", border: "1px solid var(--app-border)", boxShadow: "0 4px 16px rgba(0,0,0,0.18)", color: "var(--app-text-primary)" }}
     >
       {children}
@@ -35,17 +37,26 @@ export function HoverRows({ children }: { children: ReactNode }) {
   return <div className="grid gap-[3px] text-[12px] tabular-nums">{children}</div>;
 }
 
-/** A label and its figure; a coloured row (a party, a candidate) is set heavier, as on the county card. */
-export function HoverRow({ label, value, color, labelColor, valueColor, sub, aside }: { label: ReactNode; value?: ReactNode; color?: string; labelColor?: string; valueColor?: string; sub?: ReactNode; aside?: ReactNode }) {
+/** "(D)" for a candidate row's `party`, so the party never rests on colour alone; none for a party
+ *  outside D/R/I, which is drawn grey, not in a party colour. */
+export const hoverPartyTag = (party: string | undefined) => (party === "D" || party === "R" || party === "I" ? `(${party})` : undefined);
+
+/** A label and its figure; a coloured row (a party, a candidate) is set heavier, as on the county card.
+ *  `party` puts the candidate's letter after the name, "(D)". */
+export function HoverRow({ label, value, color, labelColor, valueColor, sub, aside, party }: { label: ReactNode; value?: ReactNode; color?: string; labelColor?: string; valueColor?: string; sub?: ReactNode; aside?: ReactNode; party?: string }) {
+  const tag = hoverPartyTag(party);
   return (
     <div className="grid items-baseline gap-x-2.5" style={{ gridTemplateColumns: "minmax(0,1fr) auto" }}>
-      <span className="truncate" style={{ color: labelColor ?? color ?? "var(--app-text-muted)", fontWeight: color ? 600 : 500 }}>
+      {/* Wraps rather than truncates: a long label beside a long figure ("No Democrat on the
+          ballot" · "Republican hold/gain") was cut to "No Democ…". */}
+      <span className="min-w-0 break-words" style={{ color: labelColor ?? color ?? "var(--app-text-muted)", fontWeight: color ? 600 : 500 }}>
         {label}
+        {tag && <span className="ml-1 text-[10px] font-semibold" style={{ color: "var(--app-text-very-muted)" }}>{tag}</span>}
         {sub && <span className="ml-1 text-[10px] font-medium" style={{ color: "var(--app-text-very-muted)" }}>{sub}</span>}
       </span>
       <span className="flex items-baseline gap-1.5 text-right">
         {aside}
-        {value != null && value !== "" && <span className="font-bold" style={{ color: valueColor ?? color ?? "var(--app-text-primary)" }}>{value}</span>}
+        {value != null && value !== "" && <span className="whitespace-nowrap font-bold" style={{ color: valueColor ?? color ?? "var(--app-text-primary)" }}>{value}</span>}
       </span>
     </div>
   );

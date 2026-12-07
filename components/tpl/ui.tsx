@@ -69,14 +69,14 @@ export function WarChip({ war, size = "xs" }: { war: number | null | undefined; 
 }
 
 /** A candidate name that opens their candidate page. */
-export function CandidateLink({ name, label, state, party, war, tint, letter, className = "" }: { name: string | undefined; /** Shown in place of the name (e.g. the surname); the full name goes in the tooltip. */ label?: string; /** The race's state (two candidates can share a name). */ state?: string; party?: string; war?: number | null; /** Color the name by party instead of a D/R letter after it. */ tint?: boolean; /** With tint: keep the D/R letter as well. */ letter?: boolean; className?: string }) {
+export function CandidateLink({ name, label, state, party, war, tint, className = "" }: { name: string | undefined; /** Shown in place of the name (e.g. the surname); the full name goes in the tooltip. */ label?: string; /** The race's state (two candidates can share a name). */ state?: string; party?: string; war?: number | null; /** Color the name by party as well; the D/R letter after it always shows, so the party never rests on colour alone. */ tint?: boolean; className?: string }) {
   if (!name) return <span style={VERY_MUTED}>—</span>;
   const p = party === "D" || party === "R" ? party : party ? "I" : undefined;
   const color = p === "R" ? "var(--party-rep)" : p === "D" ? "var(--party-dem)" : p ? "var(--party-ind)" : undefined;
   return (
     <span className={`inline-flex flex-wrap items-center gap-1.5 ${className}`}>
       <Link href={`/candidates/${candidateSlug(name, state)}`} prefetch={false} className="underline decoration-dotted underline-offset-4 hover:decoration-solid" style={{ textDecorationColor: tint && color ? `color-mix(in srgb, ${color} 40%, transparent)` : "var(--app-border)", color: tint ? color : undefined }} title={label ? name : undefined}>{label ?? name}</Link>
-      {p && (!tint || letter) && <span className="text-[11px] font-bold" style={{ color: p === "R" ? "var(--party-rep)" : p === "D" ? "var(--party-dem)" : "var(--party-ind)" }}>{p}</span>}
+      {p && <span className="text-[11px] font-bold" style={{ color: p === "R" ? "var(--party-rep)" : p === "D" ? "var(--party-dem)" : "var(--party-ind)" }}>{p}</span>}
       <WarChip war={war} />
     </span>
   );

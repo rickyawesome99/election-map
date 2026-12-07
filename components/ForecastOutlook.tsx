@@ -64,8 +64,8 @@ function ForecastCellView({ cell, type, theme: t }: { cell: ForecastCell | null;
         {!!cell.tossups && <div className="absolute inset-y-0" style={{ left: w(cell.dem), width: w(cell.tossups), background: "var(--rating-tossup)" }} />}
         <div className="absolute inset-y-0 right-0" style={{ width: w(cell.rep), background: "var(--party-rep-fill)" }} />
         <div className="absolute -inset-y-px w-0.5" style={{ left: w(MAJORITY[type].dem - 0.5), background: t.bg }} />
-        <span className="absolute inset-y-0 left-1.5 flex items-center text-[11px] font-bold tabular-nums text-white sm:text-xs">{cell.dem}</span>
-        <span className="absolute inset-y-0 right-1.5 flex items-center text-[11px] font-bold tabular-nums text-white sm:text-xs">{cell.rep}</span>
+        <span className="absolute inset-y-0 left-1.5 flex items-center text-[11px] font-bold tabular-nums text-white sm:text-xs">{cell.dem}D</span>
+        <span className="absolute inset-y-0 right-1.5 flex items-center text-[11px] font-bold tabular-nums text-white sm:text-xs">{cell.rep}R</span>
       </div>
       <div className="mt-1.5 whitespace-nowrap text-[10px] leading-tight tabular-nums sm:text-[11px]" style={{ color: t.textMuted }}>
         {cell.pDem != null

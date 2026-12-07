@@ -13,6 +13,7 @@ import { Protocol } from "pmtiles";
 import "maplibre-gl/dist/maplibre-gl.css";
 import CountyTooltip, { type CountyTooltipProps } from "@/components/CountyTooltip";
 import { useMapTooltip } from "@/lib/useMapTooltip";
+import { RDH_MAP_CREDIT } from "@/lib/precinctCredit";
 import { resultCard } from "./cards";
 import { MARGIN_STEPS, marginOf, type MapView, type Office, type StateIndex, type StateResults, type StateShell } from "./types";
 
@@ -133,7 +134,7 @@ export default function PrecinctMap(props: PrecinctMapProps) {
         else map.setLayerZoomRange(l.id, Math.max(l.minzoom ?? 0, props.streetsZoom ?? STREETS_ZOOM), l.maxzoom ?? 24);
       }
       const before = map.getStyle().layers.find((l) => l.type === "symbol")?.id;
-      map.addSource(SRC, { type: "vector", url: `pmtiles://${window.location.origin}/precincts/tiles/${shell.abbr}.pmtiles` });
+      map.addSource(SRC, { type: "vector", url: `pmtiles://${window.location.origin}/precincts/tiles/${shell.abbr}.pmtiles`, attribution: RDH_MAP_CREDIT });
       map.addLayer({
         id: "precinct-fill", type: "fill", source: SRC, "source-layer": LAYER,
         paint: {

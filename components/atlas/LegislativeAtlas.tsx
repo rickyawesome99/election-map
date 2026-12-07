@@ -149,7 +149,7 @@ function boxTip(d: AtlasDistrict, mode: ColorMode, year: number | null, election
     if (!res) return { heading, lines: [{ label: `Not on the ${electionYear} ballot`, value: d.nextElection ? `next ${d.nextElection}` : undefined }] };
     const lines: BoxTipLine[] = res.races.flatMap((r) => r.candidates.map((c) => ({
       // The winner carries a check in the party colour, as on the district map's card.
-      label: `${c.name}${c.winner ? " ✓" : ""}`, color: PARTY_TEXT[c.party],
+      label: `${c.name}${c.winner ? " ✓" : ""}`, color: PARTY_TEXT[c.party], party: c.party,
       sub: [r.special ? "special" : r.post ? `pos. ${r.post}` : "", c.incumbent ? "inc." : ""].filter(Boolean).join(" · ") || undefined,
       value: c.votes == null ? "—" : c.votes.toLocaleString(),
     })));
@@ -175,7 +175,7 @@ function boxTip(d: AtlasDistrict, mode: ColorMode, year: number | null, election
     }
     if (pr.contest === "uncontested-D" || pr.contest === "uncontested-R") {
       const dem = pr.contest === "uncontested-D";
-      return { heading, lines, total: { label: dem ? "No Republican on the ballot" : "No Democrat on the ballot", value: dem ? "D hold/gain" : "R hold/gain", color: dem ? "var(--party-dem)" : "var(--party-rep)" } };
+      return { heading, lines, total: { label: dem ? "No Republican running" : "No Democrat running", value: dem ? "D hold/gain" : "R hold/gain", color: dem ? "var(--party-dem)" : "var(--party-rep)" } };
     }
     if (pr.contest === "independent" && pr.indep && pr.pI != null) {
       const opp = pr.indep.slot === "D" ? "R" : "D";
@@ -205,8 +205,8 @@ function boxTip(d: AtlasDistrict, mode: ColorMode, year: number | null, election
     return {
       heading,
       lines: [
-        { label: "Harris", value: `${p.demPct.toFixed(1)}%`, color: "var(--party-dem)" },
-        { label: "Trump", value: `${p.repPct.toFixed(1)}%`, color: "var(--party-rep)" },
+        { label: "Harris", value: `${p.demPct.toFixed(1)}%`, color: "var(--party-dem)", party: "D" },
+        { label: "Trump", value: `${p.repPct.toFixed(1)}%`, color: "var(--party-rep)", party: "R" },
       ],
       total: { label: "2024 President", value: fmtMargin(p.margin), color: marginColor(p.margin) },
       note: p.estimated ? "Estimated from precinct overlay" : undefined,
@@ -216,7 +216,7 @@ function boxTip(d: AtlasDistrict, mode: ColorMode, year: number | null, election
   if (!r) return { heading, lines: [{ label: `No ${year ?? ""} race for this district`.replace("  ", " ") }] };
   const cands = (r.candidates ?? []).filter((c) => (c.votes == null || c.votes > 0) && !NOT_A_CANDIDATE.test(c.name));
   const lines: BoxTipLine[] = cands.length
-    ? cands.map((c) => ({ label: c.name, color: PARTY_TEXT[c.party], sub: [c.winner ? "won" : "", c.incumbent ? "inc." : ""].filter(Boolean).join(" · ") || undefined, value: c.votes == null ? "—" : c.votes.toLocaleString() }))
+    ? cands.map((c) => ({ label: c.name, color: PARTY_TEXT[c.party], party: c.party, sub: [c.winner ? "won" : "", c.incumbent ? "inc." : ""].filter(Boolean).join(" · ") || undefined, value: c.votes == null ? "—" : c.votes.toLocaleString() }))
     : [
         { label: "Democratic", value: (r.demVotes ?? 0).toLocaleString(), color: "var(--party-dem)" },
         { label: "Republican", value: (r.repVotes ?? 0).toLocaleString(), color: "var(--party-rep)" },
@@ -586,19 +586,26 @@ export default function LegislativeAtlas({
     const shownBoxes: BoxItem[] = sorted ? seatBoxes : boxes;
     const used = new Set(shownBoxes.map((b) => b.fill));
     const out: { label: string; bg: string }[] = [];
+    // A party-coloured category as one entry per party in use, the party named ("D · Unopposed"),
+    // so the key never rests on telling blue from red.
+    const pair = (label: string, fills: Record<string, string>, inUse: Set<string>) => {
+      for (const p of ["D", "R"]) if (inUse.has(fills[p])) out.push({ label: `${p} · ${label}`, bg: fills[p] });
+      // A muted independent holdover shares one fill with "other"; only the holdover set has it.
+      if (fills === HOLDOVER_FILL && inUse.has(fills.I)) out.push({ label: `I · ${label}`, bg: fills.I });
+    };
     if (mode === "election") {
-      if (used.has(PARTY_FILL.D) || used.has(PARTY_FILL.R)) out.push({ label: "One major party or no count", bg: `linear-gradient(135deg, ${PARTY_FILL.D} 50%, ${PARTY_FILL.R} 50%)` });
+      pair("One major party or no count", PARTY_FILL, used);
       if (used.has(PARTY_FILL.I)) out.push({ label: "Independent", bg: PARTY_FILL.I });
       if (used.has(SPLIT_FILL)) out.push({ label: "Split between parties", bg: SPLIT_FILL });
       if (shownBoxes.some((b) => b.flip)) out.push(FLIPPED_LEGEND);
-      if (Object.values(HOLDOVER_FILL).some((f) => used.has(f))) out.push({ label: `Not up in ${electionYear}`, bg: `linear-gradient(135deg, ${HOLDOVER_FILL.D} 50%, ${HOLDOVER_FILL.R} 50%)` });
+      pair(`Not up in ${electionYear}`, HOLDOVER_FILL, used);
       if (used.has(NO_DATA)) out.push({ label: "No result", bg: NO_DATA });
     } else if (mode === "projection") {
-      if (used.has(PARTY_FILL.D) || used.has(PARTY_FILL.R)) out.push({ label: "Unopposed", bg: `linear-gradient(135deg, ${PARTY_FILL.D} 50%, ${PARTY_FILL.R} 50%)` });
+      pair("Unopposed", PARTY_FILL, used);
       if (used.has(PARTY_FILL.I)) out.push({ label: "Independent favored", bg: PARTY_FILL.I });
       if (used.has(SPLIT_FILL)) out.push({ label: "Split by the field", bg: SPLIT_FILL });
       if (shownBoxes.some((b) => b.flip)) out.push(FLIP_LEGEND);
-      if (Object.values(HOLDOVER_FILL).some((f) => used.has(f))) out.push({ label: `Not up in ${electionYear}`, bg: `linear-gradient(135deg, ${HOLDOVER_FILL.D} 50%, ${HOLDOVER_FILL.R} 50%)` });
+      pair(`Not up in ${electionYear}`, HOLDOVER_FILL, used);
       if (used.has(NO_DATA)) out.push({ label: "No projection", bg: NO_DATA });
     } else if (mode === "seats") {
       if (used.has(PARTY_FILL.D)) out.push({ label: "Democrat", bg: PARTY_FILL.D });
@@ -607,7 +614,7 @@ export default function LegislativeAtlas({
       if (used.has(SPLIT_FILL)) out.push({ label: "Both parties", bg: SPLIT_FILL });
       if (used.has(NO_DATA)) out.push({ label: "Vacant", bg: NO_DATA });
     } else {
-      if (mode === "results" && shownBoxes.some((b) => b.fill === PARTY_FILL.D || b.fill === PARTY_FILL.R)) out.push({ label: "Unopposed, no count", bg: `linear-gradient(135deg, ${PARTY_FILL.D} 50%, ${PARTY_FILL.R} 50%)` });
+      if (mode === "results") pair("Unopposed, no count", PARTY_FILL, used);
       if (used.has(NO_DATA)) out.push({ label: mode === "results" ? "No result" : "No data", bg: NO_DATA });
     }
     return out;
@@ -638,7 +645,7 @@ export default function LegislativeAtlas({
   const customShading = useMemo(() => {
     if (mode === "election") {
       const fill: Record<string, string> = {};
-      const tip: Record<string, { label: string; value: string; color?: string }[]> = {};
+      const tip: Record<string, { label: string; value: string; color?: string; party?: string }[]> = {};
       const flipColors: string[] = [];
       // The margin sits top right of the hover card, as on the other result cards.
       const headline: Record<string, { value: string; color?: string }> = {};
@@ -646,11 +653,11 @@ export default function LegislativeAtlas({
         const res = d.result2026;
         if (!res) { tip[d.key] = [{ label: "Not on the ballot", value: d.nextElection ? `next ${d.nextElection}` : "" }]; continue; }
         const sh = electionShade(res);
-        const lines: { label: string; value: string; color?: string }[] = [];
+        const lines: { label: string; value: string; color?: string; party?: string }[] = [];
         // The leading candidates, up to four, then the margin or the seats.
         for (const r of res.races) for (const c of r.candidates.slice(0, Math.max(2, r.seats + 1))) {
           if (lines.length >= 4) break;
-          lines.push({ label: `${c.name}${c.winner ? " ✓" : ""}`, value: c.pct != null ? `${c.pct.toFixed(1)}%` : c.party === "O" ? "I" : c.party, color: PARTY_TEXT[c.party] });
+          lines.push({ label: `${c.name}${c.winner ? " ✓" : ""}`, value: c.pct != null ? `${c.pct.toFixed(1)}%` : c.party === "O" ? "I" : c.party, color: PARTY_TEXT[c.party], party: c.pct != null ? c.party : undefined });
         }
         if (sh.kind === "split") lines.push({ label: "Seats", value: `${res.winners.D} D · ${res.winners.R} R${res.winners.I ? ` · ${res.winners.I} I` : ""}` });
         else if (res.margin != null && res.dem > 0 && res.rep > 0) headline[d.key] = { value: fmtMargin(res.margin), color: res.margin === 0 ? undefined : marginColor(res.margin) };
@@ -670,7 +677,7 @@ export default function LegislativeAtlas({
     }
     if (mode === "tpl") {
       const fill: Record<string, string> = {};
-      const tip: Record<string, { label: string; value: string; color?: string }[]> = {};
+      const tip: Record<string, { label: string; value: string; color?: string; party?: string }[]> = {};
       const headline: Record<string, { value: string; color?: string }> = {};
       for (const d of districts) {
         if (d.tpl == null) { tip[d.key] = [{ label: "No TPL for this district", value: "" }]; continue; }
@@ -684,7 +691,7 @@ export default function LegislativeAtlas({
     }
     if (mode !== "projection") return null;
     const fill: Record<string, string> = {};
-    const tip: Record<string, { label: string; value: string; color?: string }[]> = {};
+    const tip: Record<string, { label: string; value: string; color?: string; party?: string }[]> = {};
     for (const d of districts) {
       const pr = d.projection;
       if (!pr || pr.contest === "not-up") { tip[d.key] = [{ label: "Not on the ballot", value: d.nextElection ? `next ${d.nextElection}` : "" }]; continue; }
@@ -698,7 +705,7 @@ export default function LegislativeAtlas({
       } else if (pr.contest === "uncontested-D" || pr.contest === "uncontested-R") {
         const dem = pr.contest === "uncontested-D";
         fill[d.key] = dem ? PARTY_FILL.D : PARTY_FILL.R;
-        tip[d.key] = [{ label: dem ? "No Republican on the ballot" : "No Democrat on the ballot", value: dem ? "Democratic hold/gain" : "Republican hold/gain", color: dem ? "var(--party-dem)" : "var(--party-rep)" }, ...(pr.lean != null ? [{ label: "Lean", value: fmtMargin(pr.lean) }] : [])];
+        tip[d.key] = [{ label: dem ? "No Republican running" : "No Democrat running", value: dem ? "D hold/gain" : "R hold/gain", color: dem ? "var(--party-dem)" : "var(--party-rep)" }, ...(pr.lean != null ? [{ label: "Lean", value: fmtMargin(pr.lean) }] : [])];
       } else if (pr.contest === "independent" && pr.indep && pr.pI != null && pr.margin != null) {
         const opp = pr.indep.slot === "D" ? "R" : "D";
         fill[d.key] = pr.pI >= 0.5 ? PARTY_FILL.I : getRaceColor(pr.margin);

@@ -21,6 +21,9 @@ from races import ROOT, STATE_NAMES, Race
 
 RAW = ROOT / "data-entry" / "statewide" / "raw"
 SUFFIX = {"JR", "SR", "II", "III", "IV", "V"}
+# County codes a source uses for something the site files under another county: the Kansas City Election
+# Board (the city's part of Jackson County, Missouri), and Shannon County, South Dakota (renamed Oglala Lakota).
+COUNTY_FIX = {"36000": "29095", "29380": "29095", "46113": "46102"}
 # Rows that are not votes for anyone.
 NOT_A_CANDIDATE = re.compile(r"^(OVER ?VOTES?|UNDER ?VOTES?|BLANKS?( VOTES?)?|BLANK BALLOTS?|BLANK ?/ ?VOID|PUBLIC COUNTER|ABSENTEE ?/ ?MILITARY|MANUALLY COUNTED.*|AFFIDAVIT|FEDERAL|SPECIAL PRESIDENTIAL|EMERGENCY|SPOILED|VOID|REGISTERED VOTERS.*|BALLOTS CAST.*|TOTAL.*|NO VOTE|TIMES COUNTED|CONTEST TOTAL|TURNOUT|REJECTED.*|INVALID.*|UNRESOLVED.*|NOT ASSIGNED|ALL OTHERS? BLANK.*|EXHAUSTED.*|EQUIPMENT.*)$")
 
@@ -149,7 +152,7 @@ def medsl(race: Race) -> Found | None:
         if NOT_A_CANDIDATE.match(c) or not c:
             continue
         label = "WRITE-IN" if r["writein"] == "TRUE" and c not in named else c
-        counties[r["county_fips"]][label] += int(r["votes"])
+        counties[COUNTY_FIX.get(r["county_fips"], r["county_fips"])][label] += int(r["votes"])
         if label != "WRITE-IN" and r["party"]:
             parties.setdefault(label, r["party"])
     return Found("medsl", f"MEDSL {race.year} precinct file, office {keys[0][0]!r}", {k: dict(v) for k, v in counties.items()}, parties)

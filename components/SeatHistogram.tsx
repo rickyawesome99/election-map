@@ -72,6 +72,8 @@ export default function SeatHistogram({ label, sim, total }: { label: string; si
       </svg>
       <div className="mt-1 flex justify-between text-[10px] font-medium tabular-nums" style={{ color: "var(--app-text-very-muted)" }}>
         <span>{min} D</span>
+        {/* Which side of the line is whose, in words: the columns' colour alone doesn't say. */}
+        <span>R control ← line → D control</span>
         <span>{max} D</span>
       </div>
       <div className="mt-1.5 text-[11px] font-medium tabular-nums" style={{ color: "var(--app-text-muted)" }} aria-live="polite">{caption}</div>

@@ -113,6 +113,10 @@ export function CandidateName({
           <span style={{ color: "var(--app-text-very-muted)" }} className="italic">TBD</span>
         )}
       </span>
+      {/* The party letter after the name, so the party never rests on the colour alone. */}
+      {!showPartyLabel && candidate?.name && (
+        <span className="shrink-0 text-[10px] font-semibold" style={{ color: "var(--app-text-very-muted)" }}>({actualParty})</span>
+      )}
       {candidate?.incumbent && (
         <span
           className="shrink-0 rounded-full px-1.5 py-0.5 text-[9px] font-medium"

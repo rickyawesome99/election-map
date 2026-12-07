@@ -62,8 +62,8 @@ function SeatsCell({ r }: { r: ChamberRow }) {
   return (
     <div title={`Projected ${r.expectedDem.toFixed(1)} D – ${r.expectedRep.toFixed(1)} R${r.expectedOth >= 0.05 ? ` – ${r.expectedOth.toFixed(1)} other` : ""} of ${total}; 80% of simulations give Democrats ${r.lo80}–${r.hi80}${r.majority ? `; majority ${r.majority}` : ""}`}>
       <div className="flex items-baseline justify-between gap-2 whitespace-nowrap text-xs tabular-nums">
-        <span style={{ color: "var(--party-dem)" }}><b className="text-sm">{r.expectedDem.toFixed(1)}</b> <span style={{ color: "var(--app-text-very-muted)" }}>({r.lo80}–{r.hi80})</span></span>
-        <b className="text-sm" style={{ color: "var(--party-rep)" }}>{r.expectedRep.toFixed(1)}</b>
+        <span style={{ color: "var(--party-dem)" }}><b className="text-sm">{r.expectedDem.toFixed(1)}D</b> <span style={{ color: "var(--app-text-very-muted)" }}>({r.lo80}–{r.hi80})</span></span>
+        <b className="text-sm" style={{ color: "var(--party-rep)" }}>{r.expectedRep.toFixed(1)}R</b>
       </div>
       <div className="relative mt-1.5">
         <span aria-hidden className="absolute -top-[5px] h-[3px] rounded-full" style={{ left: at(r.lo80), width: `calc(${at(r.hi80)} - ${at(r.lo80)})`, background: "var(--app-text-muted)" }} />
@@ -150,7 +150,7 @@ function NowStatus({ s }: { s: ChamberOutcome | null }) {
 /** The chamber today: D–R(–other). */
 function NowSplit({ now }: { now: ChamberRow["now"] }) {
   if (!now) return <>—</>;
-  return <><span style={{ color: "var(--party-dem)" }}>{now.dem}</span>–<span style={{ color: "var(--party-rep)" }}>{now.rep}</span>{now.oth ? <span style={{ color: "var(--party-ind)" }}>–{now.oth}</span> : null}</>;
+  return <><span style={{ color: "var(--party-dem)" }}>{now.dem}D</span>–<span style={{ color: "var(--party-rep)" }}>{now.rep}R</span>{now.oth ? <span style={{ color: "var(--party-ind)" }}>–{now.oth}O</span> : null}</>;
 }
 
 function MiniLabel({ children, className = "" }: { children: React.ReactNode; className?: string }) {

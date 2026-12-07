@@ -104,7 +104,7 @@ function CandidateStack({ row }: { row: ResultsRow }) {
         return (
           <div key={i} className={`grid items-center gap-x-2 text-[13px] tabular-nums lg:gap-x-3 ${STACK_COLS}`}>
             <span className="truncate" style={{ color: PARTY_TEXT[c.party], fontWeight: won || lead ? 700 : 500 }} title={c.name}>
-              {lastName(c.name)}{c.incumbent && <span className="text-[11px] font-medium" style={VERY_MUTED}> · inc.</span>}{won ? " ✓" : ""}
+              {lastName(c.name)}<span className="text-[11px] font-semibold" style={VERY_MUTED}> ({c.party})</span>{c.incumbent && <span className="text-[11px] font-medium" style={VERY_MUTED}> · inc.</span>}{won ? " ✓" : ""}
             </span>
             <span className="h-2.5 overflow-hidden rounded-sm" style={{ background: "var(--app-tab-bg)" }}>
               <span className="block h-full rounded-sm" style={{ width: `${pct ?? 0}%`, background: won ? PARTY_FILL[c.party] : `color-mix(in srgb, ${PARTY_TEXT[c.party]} 45%, transparent)` }} />
@@ -177,7 +177,7 @@ const RaceRow = memo(function RaceRow({ row, isSelected, onSelect }: { row: Resu
         {/* Columns (lg+) */}
         <div className="hidden flex-col items-end gap-0.5 lg:flex">
           {margin}
-          {proj.locked && proj.winner && <span className="rounded px-1 py-px text-[9px] font-bold uppercase tracking-wider text-white" style={{ background: PARTY_FILL[proj.winner] }}>Called</span>}
+          {proj.locked && proj.winner && <span className="rounded px-1 py-px text-[9px] font-bold uppercase tracking-wider text-white" style={{ background: PARTY_FILL[proj.winner] }}>Called {proj.winner}</span>}
         </div>
         <div className="hidden text-right lg:block">
           {hasVotes ? <>

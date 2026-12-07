@@ -1,0 +1,695 @@
+# Statewide races by congressional district: coverage
+
+668 tracked races, 5828 district rows. counties + precinct votes: 332, counties + top of ticket: 193, statewide: 117, none: 19, official: 7.
+
+- `official`: a by-district count published by the state (Texas Legislative Council, 2022 and 2024).
+- `statewide`: a one-district state; the district is the state.
+- `counties + precinct votes`: whole counties exact; a divided county split with the office's own precinct votes (MEDSL 2016-2024; the official state file in 2026).
+- `counties + top of ticket`: whole counties exact; a divided county split as its governor / Senate / president vote split.
+- `none`: not built.
+
+`est_pct` on each row is the share of the district's votes that came from divided counties.
+`missing_pct` is the share of the district that lies in counties the race has no county results for (the district's votes are short by about that much).
+
+## none
+
+- al-commissioner-of-agriculture-and-industries-2022: no county results for this race (statewide_races.csv status no_county)
+- al-public-service-commission-place-1-2022: no county results for this race (statewide_races.csv status no_county)
+- al-public-service-commission-place-2-2022: no county results for this race (statewide_races.csv status no_county)
+- al-public-service-commission-president-2016: no county results for this race (statewide_races.csv status no_county)
+- az-state-mine-inspector-2022: no county results for this race (statewide_races.csv status no_county)
+- ga-public-service-commission-district-2-2025-special: no county results for this race (statewide_races.csv status no_county)
+- ga-public-service-commission-district-3-2025-special: no county results for this race (statewide_races.csv status no_county)
+- ga-public-service-commission-district-4-2020: no county results for this race (statewide_races.csv status no_county)
+- id-superintendent-of-public-instruction-2022: no county results for this race (statewide_races.csv status no_county)
+- in-auditor-of-state-2022: no county results for this race (statewide_races.csv status no_county)
+- la-commissioner-of-agriculture-and-forestry-2023: no county results for this race (statewide_races.csv status no_county)
+- la-commissioner-of-insurance-2023: no county results for this race (statewide_races.csv status no_county)
+- ma-auditor-2026: no county results for this race (statewide_races.csv status no_county)
+- mo-auditor-2026: no county results for this race (statewide_races.csv status no_county)
+- ok-auditor-and-inspector-2022: no county results for this race (statewide_races.csv status no_county)
+- ok-auditor-and-inspector-2026: no county results for this race (statewide_races.csv status no_county)
+- ok-corporation-commission-seat-2-2024: no county results for this race (statewide_races.csv status no_county)
+- ok-insurance-commissioner-2022: no county results for this race (statewide_races.csv status no_county)
+- ri-secretary-of-state-2018: no county results for this race (statewide_races.csv status no_county)
+
+## counties + top of ticket
+
+- al-public-service-commission-president-2020: census blocks, 116th Congress; divided counties by 2020 USS+PRES
+- al-public-service-commission-president-2024: census blocks, 119th Congress; divided counties by 2024 PRES
+- ar-attorney-general-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS (1 counties by 2020 USS+PRES)
+- ar-attorney-general-2026: census blocks, 119th Congress; divided counties by 2024 PRES
+- ar-auditor-of-state-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS (1 counties by 2020 USS+PRES); county results missing for part of AR-01 (5%)
+- ar-auditor-of-state-2026: census blocks, 119th Congress; divided counties by 2024 PRES
+- ar-commissioner-of-state-lands-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS (1 counties by 2020 USS+PRES)
+- ar-commissioner-of-state-lands-2026: census blocks, 119th Congress; divided counties by 2024 PRES
+- ar-lieutenant-governor-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS (1 counties by 2020 USS+PRES)
+- ar-lieutenant-governor-2026: census blocks, 119th Congress; divided counties by 2024 PRES
+- ar-secretary-of-state-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS (1 counties by 2020 USS+PRES)
+- ar-secretary-of-state-2026: census blocks, 119th Congress; divided counties by 2024 PRES
+- ar-treasurer-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS (1 counties by 2020 USS+PRES)
+- ar-treasurer-2026: census blocks, 119th Congress; divided counties by 2024 PRES
+- az-attorney-general-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS
+- az-secretary-of-state-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS
+- az-superintendent-of-public-instruction-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS
+- az-treasurer-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS
+- ca-attorney-general-2026: census blocks, 2026 lines (state block file); divided counties by 2024 USS+PRES
+- ca-controller-2026: census blocks, 2026 lines (state block file); divided counties by 2024 USS+PRES
+- ca-insurance-commissioner-2026: census blocks, 2026 lines (state block file); divided counties by 2024 USS+PRES
+- ca-lieutenant-governor-2026: census blocks, 2026 lines (state block file); divided counties by 2024 USS+PRES
+- ca-secretary-of-state-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS
+- ca-secretary-of-state-2026: census blocks, 2026 lines (state block file); divided counties by 2024 USS+PRES
+- ca-treasurer-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS
+- ca-treasurer-2026: census blocks, 2026 lines (state block file); divided counties by 2024 USS+PRES
+- co-attorney-general-2026: census blocks, 119th Congress; divided counties by 2024 PRES
+- co-secretary-of-state-2026: census blocks, 119th Congress; divided counties by 2024 PRES
+- co-treasurer-2026: census blocks, 119th Congress; divided counties by 2024 PRES
+- ct-attorney-general-2026: census blocks, 119th Congress; divided counties by 2026 GOV
+- ct-comptroller-2026: census blocks, 119th Congress; divided counties by 2026 GOV
+- ct-secretary-of-the-state-2026: census blocks, 119th Congress; divided counties by 2026 GOV
+- ct-treasurer-2026: census blocks, 119th Congress; divided counties by 2026 GOV
+- fl-attorney-general-2026: census blocks, 2026 lines (state block file); divided counties by 2024 USS+PRES
+- fl-chief-financial-officer-2026: census blocks, 2026 lines (state block file); divided counties by 2024 USS+PRES
+- fl-commissioner-of-agriculture-2026: census blocks, 2026 lines (state block file); divided counties by 2024 USS+PRES
+- ga-public-service-commission-district-3-2018: census blocks, 116th Congress; divided counties by 2018 GOV
+- ga-public-service-commission-district-3-2026: census blocks, 119th Congress; divided counties by 2026 GOV+USS
+- ga-public-service-commission-district-5-2026: census blocks, 119th Congress; divided counties by 2026 GOV+USS
+- ga-secretary-of-state-2018: census blocks, 116th Congress; divided counties by 2018 GOV
+- ia-attorney-general-2018: census blocks, 116th Congress; divided counties by 2018 GOV
+- ia-attorney-general-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS
+- ia-attorney-general-2026: census blocks, 119th Congress; divided counties by 2026 GOV+USS
+- ia-auditor-of-state-2018: census blocks, 116th Congress; divided counties by 2018 GOV
+- ia-auditor-of-state-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS
+- ia-auditor-of-state-2026: census blocks, 119th Congress; divided counties by 2026 GOV+USS
+- ia-secretary-of-agriculture-2018: census blocks, 116th Congress; divided counties by 2018 GOV
+- ia-secretary-of-agriculture-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS
+- ia-secretary-of-agriculture-2026: census blocks, 119th Congress; divided counties by 2026 GOV+USS
+- ia-secretary-of-state-2018: census blocks, 116th Congress; divided counties by 2018 GOV
+- ia-secretary-of-state-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS
+- ia-secretary-of-state-2026: census blocks, 119th Congress; divided counties by 2026 GOV+USS
+- ia-treasurer-of-state-2018: census blocks, 116th Congress; divided counties by 2018 GOV
+- ia-treasurer-of-state-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS
+- ia-treasurer-of-state-2026: census blocks, 119th Congress; divided counties by 2026 GOV+USS
+- id-lieutenant-governor-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS (1 counties by 2020 USS+PRES)
+- id-secretary-of-state-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS (1 counties by 2020 USS+PRES)
+- id-treasurer-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS (1 counties by 2020 USS+PRES)
+- il-attorney-general-2026: census blocks, 119th Congress; divided counties by 2024 PRES
+- il-comptroller-2026: census blocks, 119th Congress; divided counties by 2024 PRES
+- il-secretary-of-state-2026: census blocks, 119th Congress; divided counties by 2024 PRES
+- il-treasurer-2026: census blocks, 119th Congress; divided counties by 2024 PRES
+- in-attorney-general-2020: census blocks, 116th Congress; divided counties by 2020 GOV+PRES
+- in-attorney-general-2024: census blocks, 119th Congress; divided counties by 2024 GOV+USS+PRES
+- in-auditor-of-state-2026: census blocks, 119th Congress; divided counties by 2024 GOV+USS+PRES
+- in-secretary-of-state-2022: census blocks, 118th Congress; divided counties by 2022 USS
+- in-secretary-of-state-2026: census blocks, 119th Congress; divided counties by 2024 GOV+USS+PRES
+- in-treasurer-of-state-2022: census blocks, 118th Congress; divided counties by 2022 USS
+- in-treasurer-of-state-2026: census blocks, 119th Congress; divided counties by 2024 GOV+USS+PRES
+- ks-attorney-general-2026: census blocks, 119th Congress; divided counties by 2024 PRES
+- ks-commissioner-of-insurance-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS
+- ks-commissioner-of-insurance-2026: census blocks, 119th Congress; divided counties by 2024 PRES
+- ks-secretary-of-state-2026: census blocks, 119th Congress; divided counties by 2024 PRES
+- ks-treasurer-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS
+- ks-treasurer-2026: census blocks, 119th Congress; divided counties by 2024 PRES
+- ky-attorney-general-2019: census blocks, 116th Congress; divided counties by 2019 GOV
+- ky-attorney-general-2023: census blocks, 118th Congress; divided counties by 2023 GOV; county results missing for part of KY-05 (5%)
+- ky-auditor-of-public-accounts-2019: census blocks, 116th Congress; divided counties by 2019 GOV
+- ky-auditor-of-public-accounts-2023: census blocks, 118th Congress; divided counties by 2023 GOV; county results missing for part of KY-05 (5%)
+- ky-commissioner-of-agriculture-2019: census blocks, 116th Congress; divided counties by 2019 GOV
+- ky-commissioner-of-agriculture-2023: census blocks, 118th Congress; divided counties by 2023 GOV; county results missing for part of KY-05 (5%)
+- ky-secretary-of-state-2019: census blocks, 116th Congress; divided counties by 2019 GOV
+- ky-secretary-of-state-2023: census blocks, 118th Congress; divided counties by 2023 GOV; county results missing for part of KY-05 (5%)
+- ky-treasurer-2019: census blocks, 116th Congress; divided counties by 2019 GOV
+- ky-treasurer-2023: census blocks, 118th Congress; divided counties by 2023 GOV; county results missing for part of KY-05 (5%)
+- la-attorney-general-2019: census blocks, 116th Congress; divided counties by 2019 GOV
+- la-attorney-general-2023: census blocks, 118th Congress; divided counties by 2023 GOV
+- la-commissioner-of-agriculture-and-forestry-2019: census blocks, 116th Congress; divided counties by 2019 GOV
+- la-commissioner-of-insurance-2019: census blocks, 116th Congress; divided counties by 2019 GOV
+- la-lieutenant-governor-2019: census blocks, 116th Congress; divided counties by 2019 GOV
+- la-lieutenant-governor-2023: census blocks, 118th Congress; divided counties by 2023 GOV
+- la-secretary-of-state-2018-special: census blocks, 116th Congress; divided counties by 2019 GOV
+- la-secretary-of-state-2019: census blocks, 116th Congress; divided counties by 2019 GOV
+- la-secretary-of-state-2023: census blocks, 118th Congress; divided counties by 2023 GOV
+- la-treasurer-2017-special: census blocks, 116th Congress; divided counties by 2016 USS+PRES
+- la-treasurer-2019: census blocks, 116th Congress; divided counties by 2019 GOV
+- la-treasurer-2023: census blocks, 118th Congress; divided counties by 2023 GOV
+- ma-attorney-general-2026: census blocks, 119th Congress; divided counties by 2026 GOV+USS
+- ma-secretary-of-the-commonwealth-2026: census blocks, 119th Congress; divided counties by 2026 GOV+USS
+- ma-treasurer-and-receiver-general-2026: census blocks, 119th Congress; divided counties by 2026 GOV+USS
+- md-attorney-general-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS
+- md-attorney-general-2026: census blocks, 119th Congress; divided counties by 2026 GOV
+- md-comptroller-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS
+- md-comptroller-2026: census blocks, 119th Congress; divided counties by 2026 GOV
+- mi-attorney-general-2018: census blocks, 116th Congress; divided counties by 2018 GOV+USS; county results missing for part of MI-01 (15%)
+- mi-attorney-general-2022: census blocks, 118th Congress; divided counties by 2022 GOV
+- mi-attorney-general-2026: census blocks, 119th Congress; divided counties by 2024 USS+PRES
+- mi-secretary-of-state-2022: census blocks, 118th Congress; divided counties by 2022 GOV
+- mi-secretary-of-state-2026: census blocks, 119th Congress; divided counties by 2024 USS+PRES
+- ms-attorney-general-2019: census blocks, 116th Congress; divided counties by 2019 GOV
+- ms-attorney-general-2023: census blocks, 118th Congress; divided counties by 2023 GOV
+- ms-auditor-2019: census blocks, 116th Congress; divided counties by 2019 GOV
+- ms-auditor-2023: census blocks, 118th Congress; divided counties by 2023 GOV; county results missing for part of MS-03 (2%)
+- ms-commissioner-of-agriculture-and-commerce-2019: census blocks, 116th Congress; divided counties by 2019 GOV
+- ms-commissioner-of-agriculture-and-commerce-2023: census blocks, 118th Congress; divided counties by 2023 GOV; county results missing for part of MS-03 (2%)
+- ms-commissioner-of-insurance-2019: census blocks, 116th Congress; divided counties by 2019 GOV
+- ms-commissioner-of-insurance-2023: census blocks, 118th Congress; divided counties by 2023 GOV; county results missing for part of MS-03 (2%)
+- ms-lieutenant-governor-2019: census blocks, 116th Congress; divided counties by 2019 GOV
+- ms-lieutenant-governor-2023: census blocks, 118th Congress; divided counties by 2023 GOV
+- ms-secretary-of-state-2019: census blocks, 116th Congress; divided counties by 2019 GOV; county results missing for part of MS-03 (2%)
+- ms-secretary-of-state-2023: census blocks, 118th Congress; divided counties by 2023 GOV; county results missing for part of MS-03 (2%)
+- ms-treasurer-2019: census blocks, 116th Congress; divided counties by 2019 GOV
+- ms-treasurer-2023: census blocks, 118th Congress; divided counties by 2023 GOV; county results missing for part of MS-03 (2%)
+- mt-superintendent-of-public-instruction-2024: census blocks, 119th Congress; divided counties by 2024 GOV+USS+PRES
+- ne-attorney-general-2026: census blocks, 119th Congress; divided counties by 2026 GOV+USS; precinct rows not used: no top-of-ticket contest in both the precinct rows and the precinct layer
+- ne-auditor-of-public-accounts-2026: census blocks, 119th Congress; divided counties by 2026 GOV+USS; precinct rows not used: no top-of-ticket contest in both the precinct rows and the precinct layer
+- ne-secretary-of-state-2026: census blocks, 119th Congress; divided counties by 2026 GOV+USS; precinct rows not used: no top-of-ticket contest in both the precinct rows and the precinct layer
+- ne-treasurer-2026: census blocks, 119th Congress; divided counties by 2026 GOV+USS; precinct rows not used: no top-of-ticket contest in both the precinct rows and the precinct layer
+- nm-attorney-general-2022: census blocks, 118th Congress; divided counties by 2022 GOV; precinct rows not used: no top-of-ticket contest in both the precinct rows and the precinct layer
+- nm-attorney-general-2026: census blocks, 119th Congress; divided counties by 2026 GOV+USS
+- nm-auditor-2022: census blocks, 118th Congress; divided counties by 2022 GOV; precinct rows not used: no top-of-ticket contest in both the precinct rows and the precinct layer
+- nm-auditor-2026: census blocks, 119th Congress; divided counties by 2026 GOV+USS
+- nm-commissioner-of-public-lands-2022: census blocks, 118th Congress; divided counties by 2022 GOV; precinct rows not used: no top-of-ticket contest in both the precinct rows and the precinct layer
+- nm-commissioner-of-public-lands-2026: census blocks, 119th Congress; divided counties by 2026 GOV+USS
+- nm-secretary-of-state-2022: census blocks, 118th Congress; divided counties by 2022 GOV; precinct rows not used: no top-of-ticket contest in both the precinct rows and the precinct layer
+- nm-secretary-of-state-2026: census blocks, 119th Congress; divided counties by 2026 GOV+USS
+- nm-treasurer-2022: census blocks, 118th Congress; divided counties by 2022 GOV; precinct rows not used: no top-of-ticket contest in both the precinct rows and the precinct layer
+- nm-treasurer-2026: census blocks, 119th Congress; divided counties by 2026 GOV+USS
+- nv-attorney-general-2026: census blocks, 119th Congress; divided counties by 2024 USS+PRES
+- nv-controller-2026: census blocks, 119th Congress; divided counties by 2024 USS+PRES
+- nv-lieutenant-governor-2026: census blocks, 119th Congress; divided counties by 2024 USS+PRES
+- nv-secretary-of-state-2026: census blocks, 119th Congress; divided counties by 2024 USS+PRES
+- nv-treasurer-2026: census blocks, 119th Congress; divided counties by 2024 USS+PRES
+- ny-attorney-general-2026: census blocks, 119th Congress; divided counties by 2024 USS+PRES
+- ny-comptroller-2026: census blocks, 119th Congress; divided counties by 2024 USS+PRES
+- oh-attorney-general-2026: census blocks, 2026 lines (site's district drawing); divided counties by 2026 GOV+USS (73 counties by 2024 USS+PRES)
+- oh-auditor-of-state-2026: census blocks, 2026 lines (site's district drawing); divided counties by 2026 GOV+USS (73 counties by 2024 USS+PRES)
+- oh-secretary-of-state-2026: census blocks, 2026 lines (site's district drawing); divided counties by 2026 GOV+USS (73 counties by 2024 USS+PRES)
+- oh-treasurer-of-state-2026: census blocks, 2026 lines (site's district drawing); divided counties by 2026 GOV+USS (73 counties by 2024 USS+PRES)
+- ok-attorney-general-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS
+- ok-attorney-general-2026: census blocks, 119th Congress; divided counties by 2024 PRES
+- ok-commissioner-of-labor-2026: census blocks, 119th Congress; divided counties by 2024 PRES
+- ok-corporation-commission-seat-1-2016: census blocks, 116th Congress; divided counties by 2016 USS+PRES
+- ok-corporation-commission-seat-3-2026: census blocks, 119th Congress; divided counties by 2024 PRES
+- ok-insurance-commissioner-2026: census blocks, 119th Congress; divided counties by 2024 PRES
+- ok-lieutenant-governor-2026: census blocks, 119th Congress; divided counties by 2024 PRES
+- ok-superintendent-of-public-instruction-2026: census blocks, 119th Congress; divided counties by 2024 PRES
+- ok-treasurer-2026: census blocks, 119th Congress; divided counties by 2024 PRES
+- or-attorney-general-2020: census blocks, 116th Congress; divided counties by 2020 USS+PRES
+- or-attorney-general-2024: census blocks, 119th Congress; divided counties by 2024 PRES
+- or-secretary-of-state-2020: census blocks, 116th Congress; divided counties by 2020 USS+PRES
+- or-secretary-of-state-2024: census blocks, 119th Congress; divided counties by 2024 PRES
+- or-treasurer-2020: census blocks, 116th Congress; divided counties by 2020 USS+PRES
+- or-treasurer-2024: census blocks, 119th Congress; divided counties by 2024 PRES
+- pa-attorney-general-2020: census blocks, 116th Congress; divided counties by 2020 PRES; precinct rows not used: no top-of-ticket contest in both the precinct rows and the precinct layer
+- pa-auditor-general-2020: census blocks, 116th Congress; divided counties by 2020 PRES; precinct rows not used: no top-of-ticket contest in both the precinct rows and the precinct layer
+- pa-treasurer-2020: census blocks, 116th Congress; divided counties by 2020 PRES; precinct rows not used: no top-of-ticket contest in both the precinct rows and the precinct layer
+- ri-attorney-general-2026: census blocks, 119th Congress; divided counties by 2026 GOV+USS
+- ri-general-treasurer-2026: census blocks, 119th Congress; divided counties by 2026 GOV+USS
+- ri-lieutenant-governor-2026: census blocks, 119th Congress; divided counties by 2026 GOV+USS
+- ri-secretary-of-state-2026: census blocks, 119th Congress; divided counties by 2026 GOV+USS
+- sc-commissioner-of-agriculture-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS
+- sc-comptroller-general-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS
+- tx-attorney-general-2026: census blocks, 2026 lines (state block file); divided counties by 2024 USS+PRES
+- tx-commissioner-of-agriculture-2026: census blocks, 2026 lines (state block file); divided counties by 2024 USS+PRES
+- tx-commissioner-of-the-general-land-office-2026: census blocks, 2026 lines (state block file); divided counties by 2024 USS+PRES
+- tx-comptroller-of-public-accounts-2026: census blocks, 2026 lines (state block file); divided counties by 2024 USS+PRES
+- tx-lieutenant-governor-2026: census blocks, 2026 lines (state block file); divided counties by 2024 USS+PRES
+- tx-railroad-commission-seat-3-2026: census blocks, 2026 lines (state block file); divided counties by 2024 USS+PRES
+- ut-treasurer-2022-special: census blocks, 118th Congress; divided counties by 2022 USS; precinct rows not used: no top-of-ticket contest in both the precinct rows and the precinct layer
+- va-attorney-general-2017: census blocks, 116th Congress; divided counties by 2017 GOV
+- va-attorney-general-2021: census blocks, 116th Congress; divided counties by 2021 GOV
+- va-attorney-general-2025: census blocks, 119th Congress; divided counties by 2025 GOV
+- va-lieutenant-governor-2017: census blocks, 116th Congress; divided counties by 2017 GOV
+- va-lieutenant-governor-2021: census blocks, 116th Congress; divided counties by 2021 GOV
+- va-lieutenant-governor-2025: census blocks, 119th Congress; divided counties by 2025 GOV
+- wa-insurance-commissioner-2020: census blocks, 116th Congress; divided counties by 2020 GOV+PRES
+- wa-lieutenant-governor-2016: census blocks, 116th Congress; divided counties by 2016 GOV+USS+PRES
+- wa-lieutenant-governor-2020: census blocks, 116th Congress; divided counties by 2020 GOV+PRES
+- wa-secretary-of-state-2022-special: census blocks, 118th Congress; divided counties by 2022 USS
+- wi-attorney-general-2026: census blocks, 119th Congress; divided counties by 2024 USS+PRES
+- wi-secretary-of-state-2026: census blocks, 119th Congress; divided counties by 2024 USS+PRES
+- wi-treasurer-2026: census blocks, 119th Congress; divided counties by 2024 USS+PRES
+
+## counties + precinct votes
+
+- al-attorney-general-2018: census blocks, 116th Congress; divided counties by 2018 GOV; office's own precinct votes in 100% of divided-county votes
+- al-attorney-general-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- al-attorney-general-2026: census blocks, 2026 lines (site's district drawing); divided counties by 2026 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- al-auditor-2018: census blocks, 116th Congress; divided counties by 2018 GOV; office's own precinct votes in 100% of divided-county votes
+- al-auditor-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- al-auditor-2026: census blocks, 2026 lines (site's district drawing); divided counties by 2026 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- al-commissioner-of-agriculture-and-industries-2018: census blocks, 116th Congress; divided counties by 2018 GOV; office's own precinct votes in 100% of divided-county votes
+- al-commissioner-of-agriculture-and-industries-2026: census blocks, 2026 lines (site's district drawing); divided counties by 2026 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- al-lieutenant-governor-2018: census blocks, 116th Congress; divided counties by 2018 GOV; office's own precinct votes in 100% of divided-county votes
+- al-lieutenant-governor-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- al-lieutenant-governor-2026: census blocks, 2026 lines (site's district drawing); divided counties by 2026 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- al-public-service-commission-place-1-2018: census blocks, 116th Congress; divided counties by 2018 GOV; office's own precinct votes in 100% of divided-county votes
+- al-public-service-commission-place-1-2026: census blocks, 2026 lines (site's district drawing); divided counties by 2026 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- al-public-service-commission-place-2-2018: census blocks, 116th Congress; divided counties by 2018 GOV; office's own precinct votes in 100% of divided-county votes
+- al-public-service-commission-place-2-2026: census blocks, 2026 lines (site's district drawing); divided counties by 2026 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- al-secretary-of-state-2018: census blocks, 116th Congress; divided counties by 2018 GOV; office's own precinct votes in 100% of divided-county votes
+- al-secretary-of-state-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- al-secretary-of-state-2026: census blocks, 2026 lines (site's district drawing); divided counties by 2026 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- al-treasurer-2018: census blocks, 116th Congress; divided counties by 2018 GOV; office's own precinct votes in 100% of divided-county votes
+- al-treasurer-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- al-treasurer-2026: census blocks, 2026 lines (site's district drawing); divided counties by 2026 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- ar-attorney-general-2018: census blocks, 116th Congress; divided counties by 2018 GOV; office's own precinct votes in 100% of divided-county votes
+- ar-auditor-of-state-2018: census blocks, 116th Congress; divided counties by 2018 GOV; office's own precinct votes in 100% of divided-county votes
+- ar-commissioner-of-state-lands-2018: census blocks, 116th Congress; divided counties by 2018 GOV; office's own precinct votes in 100% of divided-county votes
+- ar-lieutenant-governor-2018: census blocks, 116th Congress; divided counties by 2018 GOV; office's own precinct votes in 100% of divided-county votes
+- ar-secretary-of-state-2018: census blocks, 116th Congress; divided counties by 2018 GOV; office's own precinct votes in 100% of divided-county votes
+- ar-treasurer-2018: census blocks, 116th Congress; divided counties by 2018 GOV; office's own precinct votes in 100% of divided-county votes
+- ar-treasurer-2024-special: census blocks, 119th Congress; divided counties by 2024 PRES; office's own precinct votes in 100% of divided-county votes
+- az-attorney-general-2018: census blocks, 116th Congress; divided counties by 2018 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- az-attorney-general-2026: census blocks, 119th Congress; divided counties by 2026 GOV; office's own precinct votes in 100% of divided-county votes
+- az-secretary-of-state-2018: census blocks, 116th Congress; divided counties by 2018 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- az-secretary-of-state-2026: census blocks, 119th Congress; divided counties by 2026 GOV; office's own precinct votes in 100% of divided-county votes
+- az-state-mine-inspector-2018: census blocks, 116th Congress; divided counties by 2018 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- az-state-mine-inspector-2026: census blocks, 119th Congress; divided counties by 2026 GOV; office's own precinct votes in 100% of divided-county votes
+- az-superintendent-of-public-instruction-2018: census blocks, 116th Congress; divided counties by 2018 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- az-superintendent-of-public-instruction-2026: census blocks, 119th Congress; divided counties by 2026 GOV; office's own precinct votes in 100% of divided-county votes
+- az-treasurer-2018: census blocks, 116th Congress; divided counties by 2018 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- az-treasurer-2026: census blocks, 119th Congress; divided counties by 2026 GOV; office's own precinct votes in 100% of divided-county votes
+- ca-attorney-general-2018: census blocks, 116th Congress; divided counties by 2018 GOV; office's own precinct votes in 100% of divided-county votes
+- ca-attorney-general-2022: census blocks, 118th Congress; divided counties by 2022 GOV; office's own precinct votes in 100% of divided-county votes
+- ca-controller-2018: census blocks, 116th Congress; divided counties by 2018 GOV; office's own precinct votes in 100% of divided-county votes
+- ca-controller-2022: census blocks, 118th Congress; divided counties by 2022 GOV; office's own precinct votes in 100% of divided-county votes
+- ca-insurance-commissioner-2018: census blocks, 116th Congress; divided counties by 2018 GOV; office's own precinct votes in 100% of divided-county votes
+- ca-insurance-commissioner-2022: census blocks, 118th Congress; divided counties by 2022 GOV; office's own precinct votes in 100% of divided-county votes
+- ca-lieutenant-governor-2018: census blocks, 116th Congress; divided counties by 2018 GOV; office's own precinct votes in 100% of divided-county votes
+- ca-lieutenant-governor-2022: census blocks, 118th Congress; divided counties by 2022 GOV; office's own precinct votes in 100% of divided-county votes
+- ca-secretary-of-state-2018: census blocks, 116th Congress; divided counties by 2018 GOV; office's own precinct votes in 100% of divided-county votes
+- ca-treasurer-2018: census blocks, 116th Congress; divided counties by 2018 GOV; office's own precinct votes in 100% of divided-county votes
+- co-attorney-general-2018: census blocks, 116th Congress; divided counties by 2018 GOV; office's own precinct votes in 100% of divided-county votes
+- co-attorney-general-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- co-regent-of-the-university-of-colorado-2016: census blocks, 116th Congress; divided counties by 2016 USS+PRES; office's own precinct votes in 100% of divided-county votes
+- co-regent-of-the-university-of-colorado-2018: census blocks, 116th Congress; divided counties by 2018 GOV; office's own precinct votes in 100% of divided-county votes
+- co-regent-of-the-university-of-colorado-2024: census blocks, 119th Congress; divided counties by 2024 PRES; office's own precinct votes in 100% of divided-county votes
+- co-secretary-of-state-2018: census blocks, 116th Congress; divided counties by 2018 GOV; office's own precinct votes in 100% of divided-county votes
+- co-secretary-of-state-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- co-state-board-of-education-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- co-treasurer-2018: census blocks, 116th Congress; divided counties by 2018 GOV; office's own precinct votes in 100% of divided-county votes
+- co-treasurer-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- ct-attorney-general-2018: census blocks, 116th Congress; divided counties by 2018 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- ct-attorney-general-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- ct-comptroller-2018: census blocks, 116th Congress; divided counties by 2018 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- ct-comptroller-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- ct-secretary-of-the-state-2018: census blocks, 116th Congress; divided counties by 2018 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- ct-secretary-of-the-state-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- ct-treasurer-2018: census blocks, 116th Congress; divided counties by 2018 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- ct-treasurer-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- fl-attorney-general-2018: census blocks, 116th Congress; divided counties by 2018 GOV+USS; office's own precinct votes in 71% of divided-county votes
+- fl-attorney-general-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS; office's own precinct votes in 91% of divided-county votes
+- fl-chief-financial-officer-2018: census blocks, 116th Congress; divided counties by 2018 GOV+USS; office's own precinct votes in 71% of divided-county votes
+- fl-chief-financial-officer-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS; office's own precinct votes in 91% of divided-county votes
+- fl-commissioner-of-agriculture-2018: census blocks, 116th Congress; divided counties by 2018 GOV+USS; office's own precinct votes in 71% of divided-county votes
+- fl-commissioner-of-agriculture-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS; office's own precinct votes in 91% of divided-county votes
+- ga-attorney-general-2018: census blocks, 116th Congress; divided counties by 2018 GOV; office's own precinct votes in 100% of divided-county votes
+- ga-attorney-general-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- ga-attorney-general-2026: census blocks, 119th Congress; divided counties by 2026 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- ga-commissioner-of-agriculture-2018: census blocks, 116th Congress; divided counties by 2018 GOV; office's own precinct votes in 100% of divided-county votes
+- ga-commissioner-of-agriculture-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- ga-commissioner-of-agriculture-2026: census blocks, 119th Congress; divided counties by 2026 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- ga-commissioner-of-insurance-2018: census blocks, 116th Congress; divided counties by 2018 GOV; office's own precinct votes in 100% of divided-county votes
+- ga-commissioner-of-insurance-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- ga-commissioner-of-insurance-2026: census blocks, 119th Congress; divided counties by 2026 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- ga-commissioner-of-labor-2018: census blocks, 116th Congress; divided counties by 2018 GOV; office's own precinct votes in 100% of divided-county votes
+- ga-commissioner-of-labor-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- ga-commissioner-of-labor-2026: census blocks, 119th Congress; divided counties by 2026 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- ga-lieutenant-governor-2018: census blocks, 116th Congress; divided counties by 2018 GOV; office's own precinct votes in 100% of divided-county votes
+- ga-lieutenant-governor-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- ga-lieutenant-governor-2026: census blocks, 119th Congress; divided counties by 2026 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- ga-public-service-commission-district-1-2020: census blocks, 116th Congress; divided counties by 2020 USS; office's own precinct votes in 100% of divided-county votes
+- ga-public-service-commission-district-2-2016: census blocks, 116th Congress; divided counties by 2016 USS+PRES; office's own precinct votes in 100% of divided-county votes
+- ga-public-service-commission-district-5-2018: census blocks, 116th Congress; divided counties by 2018 GOV; office's own precinct votes in 100% of divided-county votes
+- ga-secretary-of-state-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- ga-secretary-of-state-2026: census blocks, 119th Congress; divided counties by 2026 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- ga-state-school-superintendent-2018: census blocks, 116th Congress; divided counties by 2018 GOV; office's own precinct votes in 100% of divided-county votes
+- ga-state-school-superintendent-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- ga-state-school-superintendent-2026: census blocks, 119th Congress; divided counties by 2026 GOV+USS; office's own precinct votes in 85% of divided-county votes
+- id-attorney-general-2018: census blocks, 116th Congress; divided counties by 2018 GOV; office's own precinct votes in 100% of divided-county votes
+- id-attorney-general-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- id-attorney-general-2026: census blocks, 119th Congress; divided counties by 2026 GOV; office's own precinct votes in 100% of divided-county votes
+- id-controller-2018: census blocks, 116th Congress; divided counties by 2018 GOV; office's own precinct votes in 100% of divided-county votes
+- id-controller-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS; office's own precinct votes in 100% of divided-county votes; county results missing for part of ID-02 (1%)
+- id-controller-2026: census blocks, 119th Congress; divided counties by 2026 GOV; office's own precinct votes in 100% of divided-county votes
+- id-lieutenant-governor-2018: census blocks, 116th Congress; divided counties by 2018 GOV; office's own precinct votes in 100% of divided-county votes
+- id-lieutenant-governor-2026: census blocks, 119th Congress; divided counties by 2026 GOV; office's own precinct votes in 100% of divided-county votes
+- id-secretary-of-state-2018: census blocks, 116th Congress; divided counties by 2018 GOV; office's own precinct votes in 100% of divided-county votes
+- id-secretary-of-state-2026: census blocks, 119th Congress; divided counties by 2026 GOV; office's own precinct votes in 100% of divided-county votes
+- id-superintendent-of-public-instruction-2018: census blocks, 116th Congress; divided counties by 2018 GOV; office's own precinct votes in 100% of divided-county votes
+- id-superintendent-of-public-instruction-2026: census blocks, 119th Congress; divided counties by 2026 GOV; office's own precinct votes in 100% of divided-county votes
+- id-treasurer-2018: census blocks, 116th Congress; divided counties by 2018 GOV; office's own precinct votes in 100% of divided-county votes
+- id-treasurer-2026: census blocks, 119th Congress; divided counties by 2026 GOV; office's own precinct votes in 100% of divided-county votes
+- il-attorney-general-2018: census blocks, 116th Congress; divided counties by 2018 GOV; office's own precinct votes in 100% of divided-county votes
+- il-attorney-general-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- il-comptroller-2016-special: census blocks, 116th Congress; divided counties by 2016 USS+PRES; office's own precinct votes in 100% of divided-county votes
+- il-comptroller-2018: census blocks, 116th Congress; divided counties by 2018 GOV; office's own precinct votes in 100% of divided-county votes
+- il-comptroller-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- il-secretary-of-state-2018: census blocks, 116th Congress; divided counties by 2018 GOV; office's own precinct votes in 100% of divided-county votes
+- il-secretary-of-state-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- il-treasurer-2018: census blocks, 116th Congress; divided counties by 2018 GOV; office's own precinct votes in 100% of divided-county votes
+- il-treasurer-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- in-attorney-general-2016: census blocks, 116th Congress; divided counties by 2016 GOV+USS+PRES; office's own precinct votes in 100% of divided-county votes
+- in-auditor-of-state-2018: census blocks, 116th Congress; divided counties by 2018 USS; office's own precinct votes in 100% of divided-county votes; county results missing for part of IN-09 (3%)
+- in-secretary-of-state-2018: census blocks, 116th Congress; divided counties by 2018 USS; office's own precinct votes in 100% of divided-county votes; county results missing for part of IN-09 (3%)
+- in-superintendent-of-public-instruction-2016: census blocks, 116th Congress; divided counties by 2016 GOV+USS+PRES; office's own precinct votes in 100% of divided-county votes; county results missing for part of IN-05 (15%), IN-06 (17%)
+- in-treasurer-of-state-2018: census blocks, 116th Congress; divided counties by 2018 USS; office's own precinct votes in 100% of divided-county votes; county results missing for part of IN-09 (3%)
+- ks-attorney-general-2018: census blocks, 116th Congress; divided counties by 2018 GOV; office's own precinct votes in 100% of divided-county votes
+- ks-attorney-general-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- ks-commissioner-of-insurance-2018: census blocks, 116th Congress; divided counties by 2018 GOV; office's own precinct votes in 100% of divided-county votes
+- ks-secretary-of-state-2018: census blocks, 116th Congress; divided counties by 2018 GOV; office's own precinct votes in 100% of divided-county votes
+- ks-secretary-of-state-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- ks-treasurer-2018: census blocks, 116th Congress; divided counties by 2018 GOV; office's own precinct votes in 100% of divided-county votes
+- ma-attorney-general-2018: census blocks, 116th Congress; divided counties by 2018 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- ma-attorney-general-2022: census blocks, 118th Congress; divided counties by 2022 GOV; office's own precinct votes in 100% of divided-county votes
+- ma-auditor-2018: census blocks, 116th Congress; divided counties by 2018 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- ma-auditor-2022: census blocks, 118th Congress; divided counties by 2022 GOV; office's own precinct votes in 100% of divided-county votes
+- ma-secretary-of-the-commonwealth-2018: census blocks, 116th Congress; divided counties by 2018 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- ma-secretary-of-the-commonwealth-2022: census blocks, 118th Congress; divided counties by 2022 GOV; office's own precinct votes in 100% of divided-county votes
+- ma-treasurer-and-receiver-general-2018: census blocks, 116th Congress; divided counties by 2018 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- ma-treasurer-and-receiver-general-2022: census blocks, 118th Congress; divided counties by 2022 GOV; office's own precinct votes in 100% of divided-county votes
+- md-attorney-general-2018: census blocks, 116th Congress; divided counties by 2018 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- md-comptroller-2018: census blocks, 116th Congress; divided counties by 2018 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- mi-secretary-of-state-2018: census blocks, 116th Congress; divided counties by 2018 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- mn-attorney-general-2018: census blocks, 116th Congress; divided counties by 2018 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- mn-attorney-general-2022: census blocks, 118th Congress; divided counties by 2022 GOV; office's own precinct votes in 100% of divided-county votes
+- mn-attorney-general-2026: census blocks, 119th Congress; divided counties by 2026 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- mn-auditor-2018: census blocks, 116th Congress; divided counties by 2018 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- mn-auditor-2022: census blocks, 118th Congress; divided counties by 2022 GOV; office's own precinct votes in 100% of divided-county votes
+- mn-auditor-2026: census blocks, 119th Congress; divided counties by 2026 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- mn-secretary-of-state-2018: census blocks, 116th Congress; divided counties by 2018 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- mn-secretary-of-state-2022: census blocks, 118th Congress; divided counties by 2022 GOV; office's own precinct votes in 100% of divided-county votes
+- mn-secretary-of-state-2026: census blocks, 119th Congress; divided counties by 2026 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- mo-attorney-general-2016: census blocks, 116th Congress; divided counties by 2016 GOV+USS+PRES; office's own precinct votes in 100% of divided-county votes
+- mo-attorney-general-2020: census blocks, 116th Congress; divided counties by 2020 GOV; office's own precinct votes in 100% of divided-county votes
+- mo-attorney-general-2024: census blocks, 119th Congress; divided counties by 2024 GOV+USS+PRES; office's own precinct votes in 100% of divided-county votes
+- mo-auditor-2018: census blocks, 116th Congress; divided counties by 2018 USS; office's own precinct votes in 100% of divided-county votes
+- mo-auditor-2022: census blocks, 118th Congress; divided counties by 2022 USS; office's own precinct votes in 100% of divided-county votes
+- mo-lieutenant-governor-2016: census blocks, 116th Congress; divided counties by 2016 GOV+USS+PRES; office's own precinct votes in 100% of divided-county votes
+- mo-lieutenant-governor-2020: census blocks, 116th Congress; divided counties by 2020 GOV; office's own precinct votes in 100% of divided-county votes
+- mo-lieutenant-governor-2024: census blocks, 119th Congress; divided counties by 2024 GOV+USS+PRES; office's own precinct votes in 100% of divided-county votes
+- mo-secretary-of-state-2016: census blocks, 116th Congress; divided counties by 2016 GOV+USS+PRES; office's own precinct votes in 100% of divided-county votes
+- mo-secretary-of-state-2020: census blocks, 116th Congress; divided counties by 2020 GOV; office's own precinct votes in 100% of divided-county votes
+- mo-secretary-of-state-2024: census blocks, 119th Congress; divided counties by 2024 GOV+USS+PRES; office's own precinct votes in 100% of divided-county votes
+- mo-treasurer-2016: census blocks, 116th Congress; divided counties by 2016 GOV+USS+PRES; office's own precinct votes in 100% of divided-county votes
+- mo-treasurer-2020: census blocks, 116th Congress; divided counties by 2020 GOV; office's own precinct votes in 100% of divided-county votes
+- mo-treasurer-2024: census blocks, 119th Congress; divided counties by 2024 GOV+USS+PRES; office's own precinct votes in 100% of divided-county votes
+- mt-attorney-general-2024: census blocks, 119th Congress; divided counties by 2024 GOV+USS+PRES; office's own precinct votes in 100% of divided-county votes
+- mt-auditor-2024: census blocks, 119th Congress; divided counties by 2024 GOV+USS+PRES; office's own precinct votes in 100% of divided-county votes
+- mt-clerk-of-the-supreme-court-2024: census blocks, 119th Congress; divided counties by 2024 GOV+USS+PRES; office's own precinct votes in 100% of divided-county votes
+- mt-secretary-of-state-2024: census blocks, 119th Congress; divided counties by 2024 GOV+USS+PRES; office's own precinct votes in 100% of divided-county votes
+- nc-attorney-general-2016: census blocks, 116th Congress; divided counties by 2016 GOV+USS+PRES; office's own precinct votes in 100% of divided-county votes
+- nc-attorney-general-2020: 2020 U.S. House vote by precinct; divided counties by 2020 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- nc-attorney-general-2024: census blocks, 119th Congress; divided counties by 2024 GOV+PRES; office's own precinct votes in 100% of divided-county votes
+- nc-auditor-2016: census blocks, 116th Congress; divided counties by 2016 GOV+USS+PRES; office's own precinct votes in 100% of divided-county votes
+- nc-auditor-2020: 2020 U.S. House vote by precinct; divided counties by 2020 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- nc-auditor-2024: census blocks, 119th Congress; divided counties by 2024 GOV+PRES; office's own precinct votes in 100% of divided-county votes
+- nc-commissioner-of-agriculture-2016: census blocks, 116th Congress; divided counties by 2016 GOV+USS+PRES; office's own precinct votes in 100% of divided-county votes
+- nc-commissioner-of-agriculture-2020: 2020 U.S. House vote by precinct; divided counties by 2020 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- nc-commissioner-of-agriculture-2024: census blocks, 119th Congress; divided counties by 2024 GOV+PRES; office's own precinct votes in 100% of divided-county votes
+- nc-commissioner-of-insurance-2016: census blocks, 116th Congress; divided counties by 2016 GOV+USS+PRES; office's own precinct votes in 100% of divided-county votes
+- nc-commissioner-of-insurance-2020: 2020 U.S. House vote by precinct; divided counties by 2020 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- nc-commissioner-of-insurance-2024: census blocks, 119th Congress; divided counties by 2024 GOV+PRES; office's own precinct votes in 100% of divided-county votes
+- nc-commissioner-of-labor-2016: census blocks, 116th Congress; divided counties by 2016 GOV+USS+PRES; office's own precinct votes in 100% of divided-county votes
+- nc-commissioner-of-labor-2020: 2020 U.S. House vote by precinct; divided counties by 2020 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- nc-commissioner-of-labor-2024: census blocks, 119th Congress; divided counties by 2024 GOV+PRES; office's own precinct votes in 100% of divided-county votes
+- nc-lieutenant-governor-2016: census blocks, 116th Congress; divided counties by 2016 GOV+USS+PRES; office's own precinct votes in 100% of divided-county votes
+- nc-lieutenant-governor-2020: 2020 U.S. House vote by precinct; divided counties by 2020 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- nc-lieutenant-governor-2024: census blocks, 119th Congress; divided counties by 2024 GOV+PRES; office's own precinct votes in 100% of divided-county votes
+- nc-secretary-of-state-2016: census blocks, 116th Congress; divided counties by 2016 GOV+USS+PRES; office's own precinct votes in 100% of divided-county votes
+- nc-secretary-of-state-2020: 2020 U.S. House vote by precinct; divided counties by 2020 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- nc-secretary-of-state-2024: census blocks, 119th Congress; divided counties by 2024 GOV+PRES; office's own precinct votes in 100% of divided-county votes
+- nc-superintendent-of-public-instruction-2016: census blocks, 116th Congress; divided counties by 2016 GOV+USS+PRES; office's own precinct votes in 100% of divided-county votes
+- nc-superintendent-of-public-instruction-2020: 2020 U.S. House vote by precinct; divided counties by 2020 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- nc-superintendent-of-public-instruction-2024: census blocks, 119th Congress; divided counties by 2024 GOV+PRES; office's own precinct votes in 100% of divided-county votes
+- nc-treasurer-2016: census blocks, 116th Congress; divided counties by 2016 GOV+USS+PRES; office's own precinct votes in 100% of divided-county votes
+- nc-treasurer-2020: 2020 U.S. House vote by precinct; divided counties by 2020 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- nc-treasurer-2024: census blocks, 119th Congress; divided counties by 2024 GOV+PRES; office's own precinct votes in 100% of divided-county votes
+- ne-attorney-general-2018: census blocks, 116th Congress; divided counties by 2018 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- ne-attorney-general-2022: census blocks, 118th Congress; divided counties by 2022 GOV; office's own precinct votes in 100% of divided-county votes
+- ne-auditor-of-public-accounts-2018: census blocks, 116th Congress; divided counties by 2018 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- ne-auditor-of-public-accounts-2022: census blocks, 118th Congress; divided counties by 2022 GOV; office's own precinct votes in 100% of divided-county votes
+- ne-secretary-of-state-2018: census blocks, 116th Congress; divided counties by 2018 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- ne-secretary-of-state-2022: census blocks, 118th Congress; divided counties by 2022 GOV; office's own precinct votes in 100% of divided-county votes
+- ne-treasurer-2018: census blocks, 116th Congress; divided counties by 2018 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- ne-treasurer-2022: census blocks, 118th Congress; divided counties by 2022 GOV; office's own precinct votes in 100% of divided-county votes
+- nm-attorney-general-2018: census blocks, 116th Congress; divided counties by 2018 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- nm-auditor-2018: census blocks, 116th Congress; divided counties by 2018 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- nm-commissioner-of-public-lands-2018: census blocks, 116th Congress; divided counties by 2018 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- nm-secretary-of-state-2016-special: census blocks, 116th Congress; divided counties by 2016 PRES; office's own precinct votes in 100% of divided-county votes
+- nm-secretary-of-state-2018: census blocks, 116th Congress; divided counties by 2018 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- nm-treasurer-2018: census blocks, 116th Congress; divided counties by 2018 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- nv-attorney-general-2018: census blocks, 116th Congress; divided counties by 2018 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- nv-attorney-general-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- nv-controller-2018: census blocks, 116th Congress; divided counties by 2018 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- nv-controller-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- nv-lieutenant-governor-2018: census blocks, 116th Congress; divided counties by 2018 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- nv-lieutenant-governor-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- nv-secretary-of-state-2018: census blocks, 116th Congress; divided counties by 2018 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- nv-secretary-of-state-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- nv-treasurer-2018: census blocks, 116th Congress; divided counties by 2018 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- nv-treasurer-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- ny-attorney-general-2018: census blocks, 116th Congress; divided counties by 2018 GOV+USS; office's own precinct votes in 93% of divided-county votes; county results missing for part of NY-19 (10%)
+- ny-attorney-general-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- ny-comptroller-2018: census blocks, 116th Congress; divided counties by 2018 GOV+USS; office's own precinct votes in 92% of divided-county votes; 26 districts found, 27 expected; county results missing for part of NY-03 (13%), NY-05 (85%), NY-06 (100%), NY-07 (13%), NY-08 (6%), NY-12 (14%), NY-14 (64%), NY-19 (10%), NY-21 (11%)
+- ny-comptroller-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS; office's own precinct votes in 100% of divided-county votes; county results missing for part of NY-18 (19%), NY-19 (10%)
+- oh-attorney-general-2018: census blocks, 116th Congress; divided counties by 2018 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- oh-attorney-general-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- oh-auditor-of-state-2018: census blocks, 116th Congress; divided counties by 2018 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- oh-auditor-of-state-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- oh-secretary-of-state-2018: census blocks, 116th Congress; divided counties by 2018 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- oh-secretary-of-state-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- oh-treasurer-of-state-2018: census blocks, 116th Congress; divided counties by 2018 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- oh-treasurer-of-state-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- ok-attorney-general-2018: census blocks, 116th Congress; divided counties by 2018 GOV; office's own precinct votes in 100% of divided-county votes
+- ok-auditor-and-inspector-2018: census blocks, 116th Congress; divided counties by 2018 GOV; office's own precinct votes in 100% of divided-county votes
+- ok-commissioner-of-labor-2018: census blocks, 116th Congress; divided counties by 2018 GOV; office's own precinct votes in 100% of divided-county votes
+- ok-commissioner-of-labor-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- ok-corporation-commission-seat-1-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- ok-corporation-commission-seat-2-2018: census blocks, 116th Congress; divided counties by 2018 GOV; office's own precinct votes in 100% of divided-county votes
+- ok-corporation-commission-seat-3-2020: census blocks, 116th Congress; divided counties by 2020 USS; office's own precinct votes in 100% of divided-county votes
+- ok-insurance-commissioner-2018: census blocks, 116th Congress; divided counties by 2018 GOV; office's own precinct votes in 100% of divided-county votes
+- ok-lieutenant-governor-2018: census blocks, 116th Congress; divided counties by 2018 GOV; office's own precinct votes in 100% of divided-county votes
+- ok-lieutenant-governor-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- ok-superintendent-of-public-instruction-2018: census blocks, 116th Congress; divided counties by 2018 GOV; office's own precinct votes in 100% of divided-county votes
+- ok-superintendent-of-public-instruction-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- ok-treasurer-2018: census blocks, 116th Congress; divided counties by 2018 GOV; office's own precinct votes in 100% of divided-county votes
+- ok-treasurer-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- or-attorney-general-2016: census blocks, 116th Congress; divided counties by 2016 GOV+USS+PRES; office's own precinct votes in 100% of divided-county votes
+- or-secretary-of-state-2016: census blocks, 116th Congress; divided counties by 2016 GOV+USS+PRES; office's own precinct votes in 100% of divided-county votes
+- or-treasurer-2016: census blocks, 116th Congress; divided counties by 2016 GOV+USS+PRES; office's own precinct votes in 100% of divided-county votes
+- pa-attorney-general-2016: 2016 U.S. House vote by precinct; divided counties by 2016 USS+PRES; office's own precinct votes in 100% of divided-county votes
+- pa-attorney-general-2024: census blocks, 119th Congress; divided counties by 2024 USS+PRES; office's own precinct votes in 100% of divided-county votes
+- pa-auditor-general-2016: 2016 U.S. House vote by precinct; divided counties by 2016 USS+PRES; office's own precinct votes in 100% of divided-county votes
+- pa-auditor-general-2024: census blocks, 119th Congress; divided counties by 2024 USS+PRES; office's own precinct votes in 100% of divided-county votes
+- pa-treasurer-2016: 2016 U.S. House vote by precinct; divided counties by 2016 USS+PRES; office's own precinct votes in 100% of divided-county votes
+- pa-treasurer-2024: census blocks, 119th Congress; divided counties by 2024 USS+PRES; office's own precinct votes in 100% of divided-county votes
+- ri-attorney-general-2018: census blocks, 116th Congress; divided counties by 2018 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- ri-attorney-general-2022: census blocks, 118th Congress; divided counties by 2022 GOV; office's own precinct votes in 100% of divided-county votes
+- ri-general-treasurer-2018: census blocks, 116th Congress; divided counties by 2018 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- ri-general-treasurer-2022: census blocks, 118th Congress; divided counties by 2022 GOV; office's own precinct votes in 100% of divided-county votes
+- ri-lieutenant-governor-2018: census blocks, 116th Congress; divided counties by 2018 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- ri-lieutenant-governor-2022: census blocks, 118th Congress; divided counties by 2022 GOV; office's own precinct votes in 100% of divided-county votes
+- ri-secretary-of-state-2022: census blocks, 118th Congress; divided counties by 2022 GOV; office's own precinct votes in 100% of divided-county votes
+- sc-attorney-general-2018: census blocks, 116th Congress; divided counties by 2018 GOV; office's own precinct votes in 100% of divided-county votes
+- sc-attorney-general-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- sc-attorney-general-2026: census blocks, 119th Congress; divided counties by 2026 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- sc-commissioner-of-agriculture-2018: census blocks, 116th Congress; divided counties by 2018 GOV; office's own precinct votes in 100% of divided-county votes
+- sc-commissioner-of-agriculture-2026: census blocks, 119th Congress; divided counties by 2026 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- sc-comptroller-general-2018: census blocks, 116th Congress; divided counties by 2018 GOV; office's own precinct votes in 100% of divided-county votes
+- sc-comptroller-general-2026: census blocks, 119th Congress; divided counties by 2026 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- sc-secretary-of-state-2018: census blocks, 116th Congress; divided counties by 2018 GOV; office's own precinct votes in 100% of divided-county votes
+- sc-secretary-of-state-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- sc-secretary-of-state-2026: census blocks, 119th Congress; divided counties by 2026 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- sc-superintendent-of-education-2018: census blocks, 116th Congress; divided counties by 2018 GOV; office's own precinct votes in 100% of divided-county votes
+- sc-superintendent-of-education-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- sc-superintendent-of-education-2026: census blocks, 119th Congress; divided counties by 2026 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- sc-treasurer-2018: census blocks, 116th Congress; divided counties by 2018 GOV; office's own precinct votes in 100% of divided-county votes
+- sc-treasurer-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- sc-treasurer-2026: census blocks, 119th Congress; divided counties by 2026 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- tx-attorney-general-2018: census blocks, 116th Congress; divided counties by 2018 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- tx-commissioner-of-agriculture-2018: census blocks, 116th Congress; divided counties by 2018 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- tx-commissioner-of-the-general-land-office-2018: census blocks, 116th Congress; divided counties by 2018 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- tx-comptroller-of-public-accounts-2018: census blocks, 116th Congress; divided counties by 2018 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- tx-lieutenant-governor-2018: census blocks, 116th Congress; divided counties by 2018 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- tx-railroad-commission-seat-1-2016: census blocks, 116th Congress; divided counties by 2016 PRES; office's own precinct votes in 100% of divided-county votes
+- tx-railroad-commission-seat-2-2018: census blocks, 116th Congress; divided counties by 2018 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- tx-railroad-commission-seat-3-2020: census blocks, 116th Congress; divided counties by 2020 USS; office's own precinct votes in 100% of divided-county votes
+- ut-attorney-general-2016: census blocks, 116th Congress; divided counties by 2016 GOV+USS+PRES; office's own precinct votes in 100% of divided-county votes
+- ut-attorney-general-2020: census blocks, 116th Congress; divided counties by 2020 GOV; office's own precinct votes in 100% of divided-county votes
+- ut-attorney-general-2024: census blocks, 119th Congress; divided counties by 2024 GOV+USS+PRES; office's own precinct votes in 100% of divided-county votes
+- ut-auditor-2016: census blocks, 116th Congress; divided counties by 2016 GOV+USS+PRES; office's own precinct votes in 100% of divided-county votes
+- ut-auditor-2020: census blocks, 116th Congress; divided counties by 2020 GOV; office's own precinct votes in 100% of divided-county votes
+- ut-auditor-2024: census blocks, 119th Congress; divided counties by 2024 GOV+USS+PRES; office's own precinct votes in 100% of divided-county votes
+- ut-treasurer-2016: census blocks, 116th Congress; divided counties by 2016 GOV+USS+PRES; office's own precinct votes in 100% of divided-county votes
+- ut-treasurer-2020: census blocks, 116th Congress; divided counties by 2020 GOV; office's own precinct votes in 100% of divided-county votes
+- ut-treasurer-2024: census blocks, 119th Congress; divided counties by 2024 GOV+USS+PRES; office's own precinct votes in 100% of divided-county votes
+- wa-attorney-general-2016: census blocks, 116th Congress; divided counties by 2016 GOV+USS+PRES; office's own precinct votes in 100% of divided-county votes
+- wa-attorney-general-2020: census blocks, 116th Congress; divided counties by 2020 GOV; office's own precinct votes in 100% of divided-county votes
+- wa-attorney-general-2024: census blocks, 119th Congress; divided counties by 2024 GOV+USS+PRES; office's own precinct votes in 100% of divided-county votes
+- wa-auditor-2016: census blocks, 116th Congress; divided counties by 2016 GOV+USS+PRES; office's own precinct votes in 100% of divided-county votes
+- wa-auditor-2020: census blocks, 116th Congress; divided counties by 2020 GOV; office's own precinct votes in 100% of divided-county votes
+- wa-auditor-2024: census blocks, 119th Congress; divided counties by 2024 GOV+USS+PRES; office's own precinct votes in 100% of divided-county votes
+- wa-commissioner-of-public-lands-2016: census blocks, 116th Congress; divided counties by 2016 GOV+USS+PRES; office's own precinct votes in 100% of divided-county votes
+- wa-commissioner-of-public-lands-2020: census blocks, 116th Congress; divided counties by 2020 GOV; office's own precinct votes in 100% of divided-county votes
+- wa-commissioner-of-public-lands-2024: census blocks, 119th Congress; divided counties by 2024 GOV+USS+PRES; office's own precinct votes in 100% of divided-county votes
+- wa-insurance-commissioner-2016: census blocks, 116th Congress; divided counties by 2016 GOV+USS+PRES; office's own precinct votes in 100% of divided-county votes
+- wa-insurance-commissioner-2024: census blocks, 119th Congress; divided counties by 2024 GOV+USS+PRES; office's own precinct votes in 100% of divided-county votes
+- wa-lieutenant-governor-2024: census blocks, 119th Congress; divided counties by 2024 GOV+USS+PRES; office's own precinct votes in 100% of divided-county votes
+- wa-secretary-of-state-2016: census blocks, 116th Congress; divided counties by 2016 GOV+USS+PRES; office's own precinct votes in 100% of divided-county votes
+- wa-secretary-of-state-2020: census blocks, 116th Congress; divided counties by 2020 GOV; office's own precinct votes in 100% of divided-county votes
+- wa-secretary-of-state-2024: census blocks, 119th Congress; divided counties by 2024 GOV+USS+PRES; office's own precinct votes in 100% of divided-county votes
+- wa-treasurer-2016: census blocks, 116th Congress; divided counties by 2016 GOV+USS+PRES; office's own precinct votes in 100% of divided-county votes
+- wa-treasurer-2020: census blocks, 116th Congress; divided counties by 2020 GOV; office's own precinct votes in 100% of divided-county votes
+- wa-treasurer-2024: census blocks, 119th Congress; divided counties by 2024 GOV+USS+PRES; office's own precinct votes in 100% of divided-county votes
+- wi-attorney-general-2018: census blocks, 116th Congress; divided counties by 2018 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- wi-attorney-general-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- wi-secretary-of-state-2018: census blocks, 116th Congress; divided counties by 2018 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- wi-secretary-of-state-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- wi-treasurer-2018: census blocks, 116th Congress; divided counties by 2018 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- wi-treasurer-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- wv-attorney-general-2016: census blocks, 116th Congress; divided counties by 2016 GOV+PRES; office's own precinct votes in 100% of divided-county votes
+- wv-attorney-general-2020: census blocks, 116th Congress; divided counties by 2020 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- wv-attorney-general-2024: census blocks, 119th Congress; divided counties by 2024 GOV+USS+PRES; office's own precinct votes in 100% of divided-county votes
+- wv-auditor-2016: census blocks, 116th Congress; divided counties by 2016 GOV+PRES; office's own precinct votes in 100% of divided-county votes
+- wv-auditor-2020: census blocks, 116th Congress; divided counties by 2020 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- wv-auditor-2024: census blocks, 119th Congress; divided counties by 2024 GOV+USS+PRES; office's own precinct votes in 100% of divided-county votes
+- wv-commissioner-of-agriculture-2016: census blocks, 116th Congress; divided counties by 2016 GOV+PRES; office's own precinct votes in 100% of divided-county votes
+- wv-commissioner-of-agriculture-2020: census blocks, 116th Congress; divided counties by 2020 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- wv-commissioner-of-agriculture-2024: census blocks, 119th Congress; divided counties by 2024 GOV+USS+PRES; office's own precinct votes in 100% of divided-county votes
+- wv-secretary-of-state-2016: census blocks, 116th Congress; divided counties by 2016 GOV+PRES; office's own precinct votes in 100% of divided-county votes
+- wv-secretary-of-state-2020: census blocks, 116th Congress; divided counties by 2020 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- wv-secretary-of-state-2024: census blocks, 119th Congress; divided counties by 2024 GOV+USS+PRES; office's own precinct votes in 100% of divided-county votes
+- wv-treasurer-2016: census blocks, 116th Congress; divided counties by 2016 GOV+PRES; office's own precinct votes in 100% of divided-county votes
+- wv-treasurer-2020: census blocks, 116th Congress; divided counties by 2020 GOV+USS; office's own precinct votes in 100% of divided-county votes
+- wv-treasurer-2024: census blocks, 119th Congress; divided counties by 2024 GOV+USS+PRES; office's own precinct votes in 100% of divided-county votes
+
+## official
+
+- tx-attorney-general-2022: Texas Legislative Council Red-206 election analysis, PLANC2193, 2022 general election
+- tx-commissioner-of-agriculture-2022: Texas Legislative Council Red-206 election analysis, PLANC2193, 2022 general election
+- tx-commissioner-of-the-general-land-office-2022: Texas Legislative Council Red-206 election analysis, PLANC2193, 2022 general election
+- tx-comptroller-of-public-accounts-2022: Texas Legislative Council Red-206 election analysis, PLANC2193, 2022 general election
+- tx-lieutenant-governor-2022: Texas Legislative Council Red-206 election analysis, PLANC2193, 2022 general election
+- tx-railroad-commission-seat-1-2022: Texas Legislative Council Red-206 election analysis, PLANC2193, 2022 general election
+- tx-railroad-commission-seat-2-2024: Texas Legislative Council Red-206 election analysis, PLANC2193, 2024 general election
+
+## statewide
+
+- de-attorney-general-2018: one district: the statewide result
+- de-attorney-general-2022: one district: the statewide result
+- de-attorney-general-2026: one district: the statewide result
+- de-auditor-of-accounts-2018: one district: the statewide result
+- de-auditor-of-accounts-2022: one district: the statewide result
+- de-auditor-of-accounts-2026: one district: the statewide result
+- de-insurance-commissioner-2016: one district: the statewide result
+- de-insurance-commissioner-2020: one district: the statewide result
+- de-insurance-commissioner-2024: one district: the statewide result
+- de-lieutenant-governor-2016: one district: the statewide result
+- de-lieutenant-governor-2020: one district: the statewide result
+- de-lieutenant-governor-2024: one district: the statewide result
+- de-treasurer-2018: one district: the statewide result
+- de-treasurer-2022: one district: the statewide result
+- de-treasurer-2026: one district: the statewide result
+- mt-attorney-general-2016: one district: the statewide result
+- mt-attorney-general-2020: one district: the statewide result
+- mt-auditor-2016: one district: the statewide result
+- mt-auditor-2020: one district: the statewide result
+- mt-clerk-of-the-supreme-court-2018: one district: the statewide result
+- mt-secretary-of-state-2016: one district: the statewide result
+- mt-secretary-of-state-2020: one district: the statewide result
+- mt-superintendent-of-public-instruction-2016: one district: the statewide result
+- mt-superintendent-of-public-instruction-2020: one district: the statewide result
+- nd-agriculture-commissioner-2018: one district: the statewide result
+- nd-agriculture-commissioner-2022: one district: the statewide result
+- nd-agriculture-commissioner-2026: one district: the statewide result
+- nd-attorney-general-2018: one district: the statewide result
+- nd-attorney-general-2022: one district: the statewide result
+- nd-attorney-general-2026: one district: the statewide result
+- nd-auditor-2016: one district: the statewide result
+- nd-auditor-2020: one district: the statewide result
+- nd-auditor-2024: one district: the statewide result
+- nd-insurance-commissioner-2016: one district: the statewide result
+- nd-insurance-commissioner-2020: one district: the statewide result
+- nd-insurance-commissioner-2024: one district: the statewide result
+- nd-public-service-commission-seat-1-2016: one district: the statewide result
+- nd-public-service-commission-seat-1-2022: one district: the statewide result
+- nd-public-service-commission-seat-1-2026-special: one district: the statewide result
+- nd-public-service-commission-seat-2-2018: one district: the statewide result
+- nd-public-service-commission-seat-2-2024: one district: the statewide result
+- nd-public-service-commission-seat-3-2018-special: one district: the statewide result
+- nd-public-service-commission-seat-3-2020: one district: the statewide result
+- nd-public-service-commission-seat-3-2022-special: one district: the statewide result
+- nd-public-service-commission-seat-3-2026: one district: the statewide result
+- nd-secretary-of-state-2018: one district: the statewide result
+- nd-secretary-of-state-2022: one district: the statewide result
+- nd-secretary-of-state-2026: one district: the statewide result
+- nd-tax-commissioner-2018: one district: the statewide result
+- nd-tax-commissioner-2022: one district: the statewide result
+- nd-tax-commissioner-2026: one district: the statewide result
+- nd-treasurer-2016: one district: the statewide result
+- nd-treasurer-2020: one district: the statewide result
+- nd-treasurer-2024: one district: the statewide result
+- sd-attorney-general-2018: one district: the statewide result
+- sd-attorney-general-2022: one district: the statewide result
+- sd-attorney-general-2026: one district: the statewide result
+- sd-auditor-2018: one district: the statewide result
+- sd-auditor-2022: one district: the statewide result
+- sd-auditor-2026: one district: the statewide result
+- sd-commissioner-of-school-and-public-lands-2018: one district: the statewide result
+- sd-commissioner-of-school-and-public-lands-2022: one district: the statewide result
+- sd-commissioner-of-school-and-public-lands-2026: one district: the statewide result
+- sd-public-utilities-commission-seat-1-2016: one district: the statewide result
+- sd-public-utilities-commission-seat-1-2022: one district: the statewide result
+- sd-public-utilities-commission-seat-2-2018: one district: the statewide result
+- sd-public-utilities-commission-seat-2-2024: one district: the statewide result
+- sd-public-utilities-commission-seat-3-2020: one district: the statewide result
+- sd-public-utilities-commission-seat-3-2026: one district: the statewide result
+- sd-secretary-of-state-2018: one district: the statewide result
+- sd-secretary-of-state-2022: one district: the statewide result
+- sd-secretary-of-state-2026: one district: the statewide result
+- sd-treasurer-2018: one district: the statewide result
+- sd-treasurer-2022: one district: the statewide result
+- sd-treasurer-2026: one district: the statewide result
+- vt-attorney-general-2016: one district: the statewide result
+- vt-attorney-general-2018: one district: the statewide result
+- vt-attorney-general-2020: one district: the statewide result
+- vt-attorney-general-2022: one district: the statewide result
+- vt-attorney-general-2024: one district: the statewide result
+- vt-attorney-general-2026: one district: the statewide result
+- vt-auditor-of-accounts-2016: one district: the statewide result
+- vt-auditor-of-accounts-2018: one district: the statewide result
+- vt-auditor-of-accounts-2020: one district: the statewide result
+- vt-auditor-of-accounts-2022: one district: the statewide result
+- vt-auditor-of-accounts-2024: one district: the statewide result
+- vt-auditor-of-accounts-2026: one district: the statewide result
+- vt-lieutenant-governor-2016: one district: the statewide result
+- vt-lieutenant-governor-2018: one district: the statewide result
+- vt-lieutenant-governor-2020: one district: the statewide result
+- vt-lieutenant-governor-2022: one district: the statewide result
+- vt-lieutenant-governor-2024: one district: the statewide result
+- vt-lieutenant-governor-2026: one district: the statewide result
+- vt-secretary-of-state-2016: one district: the statewide result
+- vt-secretary-of-state-2018: one district: the statewide result
+- vt-secretary-of-state-2020: one district: the statewide result
+- vt-secretary-of-state-2022: one district: the statewide result
+- vt-secretary-of-state-2024: one district: the statewide result
+- vt-secretary-of-state-2026: one district: the statewide result
+- vt-treasurer-2016: one district: the statewide result
+- vt-treasurer-2018: one district: the statewide result
+- vt-treasurer-2020: one district: the statewide result
+- vt-treasurer-2022: one district: the statewide result
+- vt-treasurer-2024: one district: the statewide result
+- vt-treasurer-2026: one district: the statewide result
+- wy-auditor-2018: one district: the statewide result
+- wy-auditor-2022: one district: the statewide result
+- wy-auditor-2026: one district: the statewide result
+- wy-secretary-of-state-2018: one district: the statewide result
+- wy-secretary-of-state-2022: one district: the statewide result
+- wy-secretary-of-state-2026: one district: the statewide result
+- wy-superintendent-of-public-instruction-2018: one district: the statewide result
+- wy-superintendent-of-public-instruction-2022: one district: the statewide result
+- wy-superintendent-of-public-instruction-2026: one district: the statewide result
+- wy-treasurer-2018: one district: the statewide result
+- wy-treasurer-2022: one district: the statewide result
+- wy-treasurer-2026: one district: the statewide result

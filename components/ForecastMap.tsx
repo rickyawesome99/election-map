@@ -17,7 +17,15 @@ export { SEAT_HOLDOVERS, TOTAL_SEATS_BY_TYPE } from "@/lib/forecastTypes";
 import Sidebar, { ForecastCardBox, ForecastRatingPill, forecastCard, noElectionCard, raceHref } from "./Sidebar";
 import CountyTooltip, { CountyCardClose, CountyCardLink } from "./CountyTooltip";
 import PinnedMapCard, { PinnedCardClose, PinnedCardLink, pinFromEvent, type MapPin } from "./maps/PinnedMapCard";
-import StatesOverviewMap, { type MapMode, type StateRow } from "./StatesOverviewMap";
+import StatesOverviewMap, { DEM_FILL, REP_FILL, SPLIT_FILL, type MapMode, type StateRow } from "./StatesOverviewMap";
+
+/** The States tab's key, per mode: what each fill means, the party named in words. */
+const STATES_LEGEND: Record<MapMode, { color: string; label: string }[]> = {
+  governor: [{ color: DEM_FILL, label: "Democratic governor" }, { color: REP_FILL, label: "Republican governor" }, { color: "#a08c20", label: "Independent" }],
+  senate: [{ color: DEM_FILL, label: "Two Democrats" }, { color: REP_FILL, label: "Two Republicans" }, { color: SPLIT_FILL, label: "Split" }],
+  house: [{ color: DEM_FILL, label: "Democratic majority" }, { color: REP_FILL, label: "Republican majority" }, { color: SPLIT_FILL, label: "Even" }],
+  legislature: [{ color: DEM_FILL, label: "Democratic control" }, { color: REP_FILL, label: "Republican control" }, { color: SPLIT_FILL, label: "Split" }],
+};
 import StatesCartogramGrid from "./StatesCartogramGrid";
 import StatesLedgerList from "./StatesLedgerList";
 import { filterMapZoomEvent } from "@/lib/mapZoom";
@@ -557,6 +565,18 @@ export default function ForecastMap({
             </PinnedMapCard>
           )}
         </div>}
+
+        {/* The States tab's key, so the fills name their party in words. */}
+        {activeTab === "states" && (
+          <div className="mt-3 flex flex-wrap gap-x-3 gap-y-1.5">
+            {STATES_LEGEND[statesMode].map(({ color, label }) => (
+              <span key={label} className="flex items-center gap-1.5 text-[10px] font-medium" style={{ color: t.textMuted }}>
+                <span className="h-2 w-2 rounded-sm" style={{ background: color }} />
+                {label}
+              </span>
+            ))}
+          </div>
+        )}
 
         {/* ── Quiet map legend (forecast tab only — sits under the map, not floating over it) ── */}
         {activeTab === "forecast" && (

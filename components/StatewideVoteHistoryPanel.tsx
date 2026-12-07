@@ -93,6 +93,8 @@ export function ResultRow({ entry, state, delay }: { entry: StatewideHistoryEntr
             {incumbent && !dem && <span className="shrink-0 self-start font-bold leading-none -mr-1" style={{ color: "var(--party-rep)" }} aria-label="incumbent">*</span>}
             <span className="min-w-0 truncate">{candidate ? <CandidateLink name={candidate} state={state} className="relative pointer-events-auto hover:underline" /> : (dem ? "Democrat" : "Republican")}</span>
             {incumbent && dem && <span className="shrink-0 self-start font-bold leading-none -ml-1" style={{ color: "var(--party-dem)" }} aria-label="incumbent">*</span>}
+            {/* The party letter, so the party never rests on the colour alone. */}
+            {candidate && <span className="shrink-0 text-[11px] font-semibold" style={{ color: "var(--app-text-very-muted)" }}>({party})</span>}
           </span>
         }
         headline={`${(dem ? entry.demPct : entry.repPct).toFixed(1)}%`}

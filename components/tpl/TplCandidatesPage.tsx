@@ -218,7 +218,7 @@ export function TplCandidatesPage({ initialRows, initialYear, totals }: { initia
                       onKeyDown={(e) => { if ((e.key === "Enter" || e.key === " ") && e.target === e.currentTarget) { e.preventDefault(); toggle(); } }}>
                       <td className={`${CELL} hidden sm:table-cell`} style={VERY_MUTED}>{i + 1}</td>
                       <td className={`${CELL} font-medium max-sm:whitespace-normal max-sm:pl-0`}>
-                        <CandidateLink name={r.candidate} state={r.state} party={r.party} tint letter className="sm:flex-nowrap" />
+                        <CandidateLink name={r.candidate} state={r.state} party={r.party} tint className="sm:flex-nowrap" />
                         {r.incumb !== 0 && <IncTag incumb={r.incumb} className="ml-1.5 max-sm:hidden" />}
                         {/* Phones: the race and year under the name instead of their own columns. */}
                         <span className="mt-0.5 block text-[11px] font-normal sm:hidden" style={{ color: "var(--app-text-muted)" }}>{r.year} · {raceWithState(r)}{r.incumb !== 0 && <IncTag incumb={r.incumb} className="ml-1.5" />}</span>

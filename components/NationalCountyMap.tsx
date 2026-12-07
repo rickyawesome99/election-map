@@ -433,7 +433,7 @@ export default function NationalCountyMap({ theme: t }: { theme: Theme }) {
       const winner = r.margin > 0 ? repParty : demParty;
       const winnerName = (r.margin > 0 ? names?.[1] : names?.[0]) ?? `The ${partyWord(winner)}`;
       const winnerInc = names?.[2] === (r.margin > 0 ? 1 : 0) ? "*" : "";
-      return { ...base, kind: "message", headline: { text: "Uncontested", party: winner }, message: `${winnerName}${winnerInc} ran unopposed in ${year}, so no vote count was reported.` };
+      return { ...base, kind: "message", headline: { text: "Uncontested", party: winner, tag: false }, message: `${winnerName}${winnerInc}${(r.margin > 0 ? names?.[1] : names?.[0]) ? ` (${winner})` : ""} ran unopposed in ${year}, so no vote count was reported.` };
     }
     // Control view: tag the winner when the seat flipped or they never took it.
     const winnerNote = control ? (sel.notSeated ? "Not seated" : sel.flipped ? "Flip" : undefined) : undefined;
@@ -677,9 +677,9 @@ export default function NationalCountyMap({ theme: t }: { theme: Theme }) {
           {/* Popular vote share bar */}
           <div className="col-span-2 md:col-span-1 md:border-l md:px-6" style={{ borderColor: t.border }}>
             <div className="flex items-baseline justify-between tabular-nums">
-              <span className="text-base font-bold" style={{ fontFamily: "var(--font-serif)", color: t.demText }}>{stats.demPct.toFixed(1)}%</span>
+              <span className="text-base font-bold" style={{ fontFamily: "var(--font-serif)", color: t.demText }}><span className="text-[0.75em]">D </span>{stats.demPct.toFixed(1)}%</span>
               <span className={STAT_LABEL} style={{ color: t.textMuted, marginBottom: 0 }}>Popular vote</span>
-              <span className="text-base font-bold" style={{ fontFamily: "var(--font-serif)", color: t.repText }}>{stats.repPct.toFixed(1)}%</span>
+              <span className="text-base font-bold" style={{ fontFamily: "var(--font-serif)", color: t.repText }}><span className="text-[0.75em]">R </span>{stats.repPct.toFixed(1)}%</span>
             </div>
             <div className="relative my-1 flex h-2 overflow-hidden rounded-full" style={{ background: t.border }}>
               <div style={{ width: `${stats.demPct}%`, background: "var(--party-dem-fill)" }} />
@@ -701,9 +701,9 @@ export default function NationalCountyMap({ theme: t }: { theme: Theme }) {
             <div key={row.label} className="md:border-l md:px-6 md:last:pr-0" style={{ borderColor: t.border }}>
               <div className={STAT_LABEL} style={{ color: t.textMuted }}>{row.label}</div>
               <div className="flex items-baseline gap-1.5 whitespace-nowrap tabular-nums text-lg font-bold">
-                <span style={{ fontFamily: "var(--font-serif)", color: t.demText }}>{row.dem.toLocaleString()}</span>
+                <span style={{ fontFamily: "var(--font-serif)", color: t.demText }}>{row.dem.toLocaleString()}<span className="text-[0.7em]">D</span></span>
                 <span className="text-xs font-normal" style={{ color: t.textVeryMuted }}>–</span>
-                <span style={{ fontFamily: "var(--font-serif)", color: t.repText }}>{row.rep.toLocaleString()}</span>
+                <span style={{ fontFamily: "var(--font-serif)", color: t.repText }}>{row.rep.toLocaleString()}<span className="text-[0.7em]">R</span></span>
               </div>
             </div>
           ))}

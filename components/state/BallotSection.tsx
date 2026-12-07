@@ -8,6 +8,7 @@ import { getRatingColors } from "@/lib/colorScale";
 import CandidateLink from "@/components/CandidateLink";
 import { useRevealOnce } from "@/lib/useRevealOnce";
 import { MiniDistrictLocator } from "@/components/RaceLocator";
+import PartyTag from "@/components/PartyTag";
 
 /**
  * The state page's "On the ballot" section, in two parts. Federal: the Senate seats, then the House
@@ -90,7 +91,7 @@ function Name({ c, state, dot, align = "left", size = "md", check = false }: { c
   const incMark = (side: "before" | "after") => c.incumbent ? <span className={`shrink-0 self-start font-bold leading-none ${side === "after" ? "-ml-1" : "-mr-1"}`} style={{ color: partyColor(c.party) }} aria-label="incumbent">*</span> : null;
   return (
     <span className={`grid min-w-0 leading-[1.15] ${align === "right" ? "text-right" : ""}`}>
-      <span className="truncate text-xs font-medium" style={{ color: "var(--app-text-muted)" }}>{given}{c.party === "I" ? " · Ind." : ""}</span>
+      <span className="truncate text-xs font-medium" style={{ color: "var(--app-text-muted)" }}>{given}</span>
       <span className={`flex min-w-0 items-center gap-1.5 ${align === "right" ? "justify-end" : ""}`} title={c.incumbent ? `${c.name} (incumbent)` : c.name}>
         {dot === "before" && incMark("before")}
         <CandidateLink
@@ -103,6 +104,7 @@ function Name({ c, state, dot, align = "left", size = "md", check = false }: { c
           {surname}
         </CandidateLink>
         {dot === "after" && incMark("after")}
+        <PartyTag party={c.party} className="-ml-0.5 text-[11px]" />
         {check && <span className="shrink-0 font-bold leading-none" style={{ color: "var(--app-text-primary)", fontSize: size === "md" ? "1rem" : "0.9rem" }} aria-label="winner" title="Winner">✓</span>}
       </span>
     </span>
@@ -284,7 +286,7 @@ function StatewideRow({ item, title, sub, state, electionYear, delay = 0 }: { it
           <Photo name={item.name} party={item.party} photo={item.photo} w={40} />
           <span className="min-w-0 leading-tight">
             <Link href={item.href} prefetch={false} className="block truncate hover:underline" style={{ fontFamily: "var(--font-serif)", fontWeight: 700, fontSize: "1.12rem", color: partyColor(item.party) }}>{item.name}</Link>
-            <span className="block text-xs" style={{ color: "var(--app-text-very-muted)" }}>{partyWord(item.party)} · next election {item.nextElection}</span>
+            <span className="block text-xs" style={{ color: "var(--app-text-very-muted)" }}>{[item.partyName ?? partyWord(item.party), item.elected ? `elected ${item.elected}` : null, item.nextElection != null ? `next election ${item.nextElection}` : null].filter(Boolean).join(" · ")}</span>
           </span>
         </div>
         <div className="bl-mg" />
@@ -292,7 +294,7 @@ function StatewideRow({ item, title, sub, state, electionYear, delay = 0 }: { it
       </div>
     );
   }
-  const open = item.result ? !item.result.winner.incumbent && !item.result.loser?.incumbent : item.dem && item.rep && !item.dem.incumbent && !item.rep.incumbent;
+  const open = item.noOpenTag ? false : item.result ? !item.result.winner.incumbent && !item.result.loser?.incumbent : item.dem && item.rep && !item.dem.incumbent && !item.rep.incumbent;
   const subLine = [sub, open ? "Open seat" : null].filter(Boolean).join(" · ");
   return (
     <div className="bl-row vh-row" style={{ animationDelay: `${delay}ms` }}>
@@ -300,7 +302,6 @@ function StatewideRow({ item, title, sub, state, electionYear, delay = 0 }: { it
         <span className="min-w-0 leading-tight">
           {label}
           {subLine && <span className="block text-xs" style={{ color: "var(--app-text-very-muted)" }}>{subLine}</span>}
-          <Link href={item.href} prefetch={false} className="mt-0.5 block text-xs font-bold hover:underline" style={{ color: "var(--app-text-primary)" }}>View race <span className="vh-lean" data-dir="r">→</span></Link>
         </span>
       </div>
       {item.result ? (
@@ -337,6 +338,17 @@ export function SenateCards({ senate, state, electionYear }: { senate: (BallotRa
         const { title, sub } = officeLabel(x.label);
         return <StatewideRow key={x.href} item={x} title={title} sub={sub} state={state} electionYear={electionYear} delay={enter(i)} />;
       })}
+    </div>
+  );
+}
+
+/** The statewide offices below governor: each seat's 2026 count, or its holder and next election. */
+export function OtherOfficesLedger({ offices, state, electionYear }: { offices: (BallotRace | BallotHoldover)[]; state: string; electionYear: number }) {
+  const { ref, vh } = useRevealOnce();
+  if (offices.length === 0) return null;
+  return (
+    <div ref={ref} data-vh={vh} className="bl-ledger">
+      {offices.map((x, i) => <StatewideRow key={x.href} item={x} title={x.label} sub={x.sub ?? null} state={state} electionYear={electionYear} delay={enter(i)} />)}
     </div>
   );
 }

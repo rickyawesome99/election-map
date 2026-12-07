@@ -12,6 +12,7 @@ const PLAIN: Record<string, { title: string; intro: string }> = {
   county: { title: "County results", intro: "Results by county for president since 2008, and for Senate, governor and House since 2016. Each state's counties are checked to add up to its statewide total." },
   "by-district": { title: "Results by congressional district", intro: "How each House district voted for president and in statewide races, including on the district lines in place for 2026." },
   "state-leg": { title: "State legislatures", intro: "Results for every state legislative chamber since 2016, how each legislative district voted for president, and who holds each seat today." },
+  precincts: { title: "Precinct results and maps", intro: "Precinct boundaries and returns behind the precinct map. Every year is shown on 2024 precinct lines; where those lines changed, older votes are moved onto them by population and marked as estimates. Each source is credited as it asks." },
   boundaries: { title: "Maps", intro: "District, county and state boundaries, mostly from the Census Bureau. Past results are always drawn on the lines they were run on." },
   finance: { title: "Fundraising", intro: "Money raised by each candidate: federal filings for House and Senate, state filings for governors. Both candidates in a race always come from the same source." },
   polling: { title: "Polls", intro: "This year's polls, and an archive of past polls used to test how much a polling average should count." },
@@ -31,6 +32,7 @@ function SourceList({ sources }: { sources: Source[] }) {
             {s.url ? <a href={s.url} target="_blank" rel="noreferrer" className="underline decoration-dotted underline-offset-2 hover:decoration-solid">{s.name}</a> : s.name}
           </div>
           <div className="mt-0.5 text-[11px] font-semibold uppercase tracking-wider" style={VERY_MUTED}>{SOURCE_KIND_LABEL[s.kind]}</div>
+          {s.citation && <p className="mt-1 text-xs leading-relaxed" style={{ color: "var(--app-text-muted)" }}>{s.citation}{s.analysisCitation ? ` ${s.analysisCitation}` : ""}</p>}
         </li>
       ))}
     </ul>

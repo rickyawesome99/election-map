@@ -290,7 +290,7 @@ export default function PrecinctExplorer({ data, projection }: { data: PrecinctD
         if (p.projected != null) { const dS = (1 - p.projected / 100) / 2; d += two * dS; r += two * (1 - dS); }
       }
       const m = d + r > 0 ? ((r - d) / (d + r)) * 100 : null;
-      const dn = config.election2026?.candidates?.d?.name ?? "D"; const rn = config.election2026?.candidates?.r?.name ?? "R";
+      const dn = config.election2026?.candidates?.d?.name ? `${config.election2026.candidates.d.name} (D)` : "D"; const rn = config.election2026?.candidates?.r?.name ? `${config.election2026.candidates.r.name} (R)` : "R";
       return { value: projMetric === "net" ? r - d : m, text: `projected 2026 State House${projMetric === "net" ? " net votes" : ""} · ${scope} · ${fmtInt(b)} est. ballots · ${dn} ${fmtInt(d)} · ${rn} ${fmtInt(r)} · ${fmtInt(Math.abs(r - d))} net votes separate them` };
     }
     const tr = [...targeting.values()].filter((r) => !subFilter || (level === "subdivision" ? r.id === subFilter : r.sub === subFilter));
@@ -412,8 +412,8 @@ export default function PrecinctExplorer({ data, projection }: { data: PrecinctD
             <FragmentRow label={`${projection?.baseline.year ?? ""} baseline`} value={fmtMargin(u?.base ?? null)} t={t} color={u?.base == null ? t.textPrimary : u.base > 0 ? t.repText : t.demText} />
             <FragmentRow label="Projected 2026" value={fmtMargin(u?.projected ?? null)} strong={projMetric === "margin"} t={t} color={u?.projected == null ? t.textPrimary : u.projected > 0 ? t.repText : t.demText} />
             <FragmentRow label={TURNOUT_LABEL} value={fmtInt(u?.ballots)} t={t} />
-            <FragmentRow label={config.election2026?.candidates?.d?.name ?? "D"} value={fmtInt(u?.d)} t={t} color={t.demText} />
-            <FragmentRow label={config.election2026?.candidates?.r?.name ?? "R"} value={fmtInt(u?.r)} t={t} color={t.repText} />
+            <FragmentRow label={config.election2026?.candidates?.d?.name ? `${config.election2026.candidates.d.name} (D)` : "D"} value={fmtInt(u?.d)} t={t} color={t.demText} />
+            <FragmentRow label={config.election2026?.candidates?.r?.name ? `${config.election2026.candidates.r.name} (R)` : "R"} value={fmtInt(u?.r)} t={t} color={t.repText} />
             <FragmentRow label="Net votes" value={fmtNetVotes(u ? u.r - u.d : null)} strong={projMetric === "net"} t={t} color={!u || Math.round(u.r - u.d) === 0 ? t.textPrimary : u.r > u.d ? t.repText : t.demText} />
           </div>
         </>
@@ -429,7 +429,7 @@ export default function PrecinctExplorer({ data, projection }: { data: PrecinctD
           <div className="grid grid-cols-[1fr_auto] gap-x-3 gap-y-0.5 text-[11px]">
             <FragmentRow label="Avg R" value={tr?.avgR == null ? "—" : fmtPct1(tr.avgR)} t={t} />
             <FragmentRow label="Split votes" value={fmtInt(tr?.persuadable)} t={t} />
-            <FragmentRow label="Turnout votes" value={tr?.turnoutVotes == null ? "—" : `${tr.turnoutVotes > 0 ? "+" : tr.turnoutVotes < 0 ? "−" : ""}${fmtInt(Math.abs(tr.turnoutVotes))}`} t={t} color={tr?.turnoutVotes == null || Math.round(tr.turnoutVotes) === 0 ? undefined : tr.turnoutVotes > 0 ? t.repText : t.demText} />
+            <FragmentRow label="Turnout votes" value={tr?.turnoutVotes == null ? "—" : `${Math.round(tr.turnoutVotes) === 0 ? "" : tr.turnoutVotes > 0 ? "R+" : "D+"}${fmtInt(Math.abs(tr.turnoutVotes))}`} t={t} color={tr?.turnoutVotes == null || Math.round(tr.turnoutVotes) === 0 ? undefined : tr.turnoutVotes > 0 ? t.repText : t.demText} />
             <FragmentRow label="Net votes available" value={fmtInt(tr?.priority)} strong t={t} />
           </div>
           {tr?.estimated && <div className="mt-1 text-[10px]" style={{ color: t.textMuted }}>uses ≈ estimated older years</div>}
@@ -546,8 +546,8 @@ export default function PrecinctExplorer({ data, projection }: { data: PrecinctD
       return cols;
     }
     if (mode === "projection" && projection) {
-      const dn = config.election2026?.candidates?.d?.name?.split(" ").pop() ?? "D";
-      const rn = config.election2026?.candidates?.r?.name?.split(" ").pop() ?? "R";
+      const dLast = config.election2026?.candidates?.d?.name?.split(" ").pop(); const dn = dLast ? `${dLast} (D)` : "D";
+      const rLast = config.election2026?.candidates?.r?.name?.split(" ").pop(); const rn = rLast ? `${rLast} (R)` : "R";
       cols.push({ key: "base", label: `${projection.baseline.year} baseline`, sortValue: (r) => projUnits.get(r.id)?.base ?? null, render: (r) => num(projUnits.get(r.id)?.base, fmtMargin, mcol), hideOnMobile: true });
       cols.push({ key: "proj", label: "Projected", sortValue: (r) => projUnits.get(r.id)?.projected ?? null, render: (r) => <b>{num(projUnits.get(r.id)?.projected, fmtMargin, mcol)}</b> });
       cols.push({ key: "pballots", label: "Ballots", group: TURNOUT_LABEL, borderLeft: true, sortValue: (r) => projUnits.get(r.id)?.ballots ?? null, render: (r) => num(projUnits.get(r.id)?.ballots, (x) => fmtInt(x)) });

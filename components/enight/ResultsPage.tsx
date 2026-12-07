@@ -463,8 +463,8 @@ function BarLegend() {
   const sw = (bg: string) => <i className="inline-block h-2 w-3 rounded-[1px] align-middle" style={{ background: bg }} />;
   return (
     <span className="inline-flex flex-wrap items-center gap-x-3 gap-y-1 text-[11px]">
-      <span className="inline-flex items-center gap-1">{sw("var(--party-dem)")}{sw("var(--party-rep)")} called</span>
-      <span className="inline-flex items-center gap-1">{sw("color-mix(in srgb, var(--party-dem) 38%, var(--app-bg))")}{sw("color-mix(in srgb, var(--party-rep) 38%, var(--app-bg))")} leading</span>
+      <span className="inline-flex items-center gap-1">{sw("var(--party-dem)")}D {sw("var(--party-rep)")}R called</span>
+      <span className="inline-flex items-center gap-1">{sw("color-mix(in srgb, var(--party-dem) 38%, var(--app-bg))")}D {sw("color-mix(in srgb, var(--party-rep) 38%, var(--app-bg))")}R leading</span>
       <span className="inline-flex items-center gap-1">{sw("var(--app-tab-bg)")} no votes yet</span>
     </span>
   );
@@ -585,7 +585,7 @@ const RaceCard = memo(function RaceCard({ row, selected, onSelect, index }: { ro
           <span className="truncate text-sm font-semibold">{name}</span>
           {hasVotes && !won && <span className="rc-live" style={{ color: callSideColor(proj.currentMargin, prior) }} title="Counting" />}
         </span>
-        {won && <span key={won} className="rc-badge font-mono text-[9px] font-bold uppercase tracking-wider" style={{ color: on(partyColor(won)) }} title={flipped ? `Called; flips a seat ${prior.seatParty} held` : undefined}>{flipped ? "Flip" : "Called"}</span>}
+        {won && <span key={won} className="rc-badge font-mono text-[9px] font-bold uppercase tracking-wider" style={{ color: on(partyColor(won)) }} title={flipped ? `Called; flips a seat ${prior.seatParty} held` : undefined}>{flipped ? "Flip" : "Called"} {won}</span>}
       </div>
       {hasVotes ? (
         <>

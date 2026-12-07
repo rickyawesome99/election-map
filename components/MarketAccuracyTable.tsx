@@ -112,8 +112,8 @@ export default function MarketAccuracyTable({ rows, years }: { rows: MarketRaceR
                 </td>
                 <td className="px-2 py-2 align-top"><MarketCallChips row={r} /></td>
                 <td className="px-2 py-2 align-top">
-                  <span className="font-semibold" style={{ color: partyColor(partyOf(r, r.winner)) }}>{nameOf(r, r.winner)}</span>
-                  <div className="text-xs" style={{ color: "var(--app-text-very-muted)" }}>def. {nameOf(r, r.winner === "D" ? "R" : "D")}</div>
+                  <span className="font-semibold" style={{ color: partyColor(partyOf(r, r.winner)) }}>{nameOf(r, r.winner)}</span><span className="ml-1 text-[10px] font-semibold" style={{ color: "var(--app-text-very-muted)" }}>({partyOf(r, r.winner)})</span>
+                  <div className="text-xs" style={{ color: "var(--app-text-very-muted)" }}>def. {nameOf(r, r.winner === "D" ? "R" : "D")} ({partyOf(r, r.winner === "D" ? "R" : "D")})</div>
                 </td>
                 <td className="px-2 py-2 text-right align-top font-semibold tabular-nums" style={{ color: partyColor(partyOf(r, r.winner)) }}>{fmtWinMargin(r)}</td>
               </tr>

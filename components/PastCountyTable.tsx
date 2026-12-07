@@ -138,14 +138,14 @@ export default function PastCountyTable({ rows, label, noun, dem, rep, prevYear,
       <div className={`hidden pt-2.5 pb-1.5 text-[10px] font-bold uppercase tracking-wider ${GRID}`} style={{ color: "var(--app-text-muted)" }}>
         {header("name", noun, "left")}
         <span />
-        <span className="truncate text-right" style={{ color: PARTY_TEXT[dem.party] }} title={dem.name}>{lastName(dem.name)}</span>
-        <span className="truncate text-right" style={{ color: PARTY_TEXT[rep.party] }} title={rep.name}>{lastName(rep.name)}</span>
+        <span className="truncate text-right" style={{ color: PARTY_TEXT[dem.party] }} title={dem.name}>{lastName(dem.name)} ({dem.party})</span>
+        <span className="truncate text-right" style={{ color: PARTY_TEXT[rep.party] }} title={rep.name}>{lastName(rep.name)} ({rep.party})</span>
         {header("margin", "Margin")}
         {prevYear != null ? header("swing", `vs ${prevYear}${prevNote ?? ""}`) : <span />}
         {header("votes", "Votes")}
       </div>
       <div className="flex items-center justify-between pt-2 pb-0.5 text-[10px] font-bold uppercase tracking-wider md:hidden" style={{ color: "var(--app-text-muted)" }}>
-        <span className="normal-case tracking-normal text-[11px]"><span style={{ color: PARTY_TEXT[dem.party] }}>{dem.name}</span> · <span style={{ color: PARTY_TEXT[rep.party] }}>{rep.name}</span></span>
+        <span className="normal-case tracking-normal text-[11px]"><span style={{ color: PARTY_TEXT[dem.party] }}>{dem.name} ({dem.party})</span> · <span style={{ color: PARTY_TEXT[rep.party] }}>{rep.name} ({rep.party})</span></span>
         {/* A transparent 16px select over a small label: tapping opens the native picker. */}
         <label className="relative flex items-center gap-1" style={{ color: "var(--app-text-primary)" }}>
           <span>{SORT_OPTIONS[sortIndex < 0 ? 0 : sortIndex].label}</span>

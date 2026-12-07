@@ -231,9 +231,9 @@ function HistoryRow({ row, seatWord }: { row: PopVoteRow; seatWord: string }) {
             {row.year}
           </span>
           <span className="text-sm">
-            <span className="font-semibold" style={{ color: "var(--party-dem)" }}>{row.demPct.toFixed(1)}%</span>
+            <span className="font-semibold" style={{ color: "var(--party-dem)" }}>D {row.demPct.toFixed(1)}%</span>
             <span style={{ color: "var(--app-text-very-muted)" }}> vs </span>
-            <span className="font-semibold" style={{ color: "var(--party-rep)" }}>{row.repPct.toFixed(1)}%</span>
+            <span className="font-semibold" style={{ color: "var(--party-rep)" }}>R {row.repPct.toFixed(1)}%</span>
           </span>
         </div>
         <div className="mt-0.5 text-xs" style={{ color: "var(--app-text-very-muted)" }}>

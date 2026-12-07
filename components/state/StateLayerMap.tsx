@@ -49,6 +49,7 @@ export default function StateLayerMap({
   onOpenHouse,
   selectedLegKey,
   onSelectLeg,
+  legPinHref,
 }: {
   stateAbbr: string;
   stateName: string;
@@ -66,6 +67,8 @@ export default function StateLayerMap({
   onOpenHouse?: (href: string) => void;
   selectedLegKey: string | null;
   onSelectLeg: (key: string | null) => void;
+  /** A phone: a state-leg tap pins the hover card, with this link to the district (null: none). */
+  legPinHref?: (key: string) => string | null;
 }) {
   const chamber = chamberOfLayer(layer);
   const data = chamber ? chambers[chamber] : undefined;
@@ -106,6 +109,8 @@ export default function StateLayerMap({
         upcomingYear={electionYear}
         selectedKey={selectedLegKey}
         onSelect={onSelectLeg}
+        pinTaps={!!legPinHref}
+        pinHref={legPinHref}
         hideLegend
       />
     );

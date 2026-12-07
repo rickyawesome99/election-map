@@ -1,5 +1,6 @@
 import { notFound } from "next/navigation";
 import PastElectionPage from "@/components/PastElectionPage";
+import FinalForecastSections, { hasFinalForecast } from "@/components/FinalForecastSections";
 import { getPastElection, listPastElections } from "@/lib/pastElections";
 
 // One page per past Senate election, nested under its seat: the URL that seat pages,
@@ -27,5 +28,9 @@ export default async function Page({ params }: { params: Promise<{ id: string; y
   const { id, year } = await params;
   const e = getPastElection("senate", id, parseInt(year, 10));
   if (!e) notFound();
-  return <PastElectionPage election={e} />;
+  // 2026: the race's final forecast, archived here from the seat page.
+  const forecast = hasFinalForecast("senate", e.seatId, e.year)
+    ? <FinalForecastSections office="senate" seatId={e.seatId} sectionClassName="mt-6" pollsLabel="Polls in the forecast" />
+    : undefined;
+  return <PastElectionPage election={e} forecast={forecast} />;
 }

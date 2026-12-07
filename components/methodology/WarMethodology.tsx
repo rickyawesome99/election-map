@@ -9,7 +9,7 @@ const link = (href: string, text: ReactNode) => <Link href={href} className="und
 const OFFICE = { P: "President", S: "Senate", G: "Governor", H: "House" } as const;
 /** A candidate-signed number: positive = better than a generic nominee. */
 const War = ({ v }: { v: number }) => <span className="font-bold tabular-nums" style={{ color: v >= 0 ? "var(--app-text-primary)" : "var(--app-text-muted)" }}>{signed(v)}</span>;
-const Name = ({ row }: { row: WarRow }) => <span style={{ color: row.party === "R" ? "var(--party-rep)" : row.party === "D" ? "var(--party-dem)" : "var(--app-text-primary)" }} className="font-semibold">{row.candidate}</span>;
+const Name = ({ row }: { row: WarRow }) => <span style={{ color: row.party === "R" ? "var(--party-rep)" : row.party === "D" ? "var(--party-dem)" : "var(--app-text-primary)" }} className="font-semibold">{row.candidate}{row.party === "D" || row.party === "R" || row.party === "I" ? <span className="ml-1 text-[0.8em]" style={{ color: "var(--app-text-very-muted)" }}>({row.party})</span> : null}</span>;
 
 export default function WarMethodology() {
   const rows = computeWarTable();
@@ -269,7 +269,7 @@ export default function WarMethodology() {
         </Block>
         <Block label="Highest and lowest" meta="each person once">
           <DataTable align="llrrrr" maxWidth="max-w-4xl" head={["Candidate", "Race", "Actual", "Expected", "Vs. Opp", "WAR"]}
-            rows={[...LW.top, ...LW.bottom].map((r) => [<span key="n" className="font-semibold" style={{ color: r.party === "R" ? "var(--party-rep)" : "var(--party-dem)" }}>{r.candidate}</span>, `${r.year} ${r.race}`, <M key="a" v={r.actual} />, <M key="e" v={r.expected} />, <M key="o" v={r.vsOpp} />, <War key="w" v={r.war} />])} />
+            rows={[...LW.top, ...LW.bottom].map((r) => [<span key="n" className="font-semibold" style={{ color: r.party === "R" ? "var(--party-rep)" : "var(--party-dem)" }}>{r.candidate}<span className="ml-1 text-[0.8em]" style={{ color: "var(--app-text-very-muted)" }}>({r.party})</span></span>, `${r.year} ${r.race}`, <M key="a" v={r.actual} />, <M key="e" v={r.expected} />, <M key="o" v={r.vsOpp} />, <War key="w" v={r.war} />])} />
         </Block>
         <Constants rows={[
           { name: "LEG_WAR.INCUMBENCY_PTS", value: LW.constants.INCUMBENCY_PTS, basis: "calibrated", meaning: "Incumbency in Expected, every chamber.", source: "STATE_LEG_FORECAST_CONSTANTS.INCUMBENCY_PTS (scripts/stateLegBacktest.ts)." },

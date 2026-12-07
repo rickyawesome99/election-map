@@ -18,7 +18,7 @@ export default function MarketRaceCards({ rows, className = "" }: { rows: Market
               <span className="shrink-0 text-sm font-semibold tabular-nums" style={{ color }}>{fmtWinMargin(r)}</span>
             </div>
             <div className="mt-0.5 text-xs" style={{ color: "var(--app-text-very-muted)" }}>
-              <span className="font-semibold" style={{ color }}>{nameOf(r, r.winner)}</span> def. {nameOf(r, r.winner === "D" ? "R" : "D")}
+              <span className="font-semibold" style={{ color }}>{nameOf(r, r.winner)}</span> ({partyOf(r, r.winner)}) def. {nameOf(r, r.winner === "D" ? "R" : "D")} ({partyOf(r, r.winner === "D" ? "R" : "D")})
             </div>
             <div className="mt-2"><MarketCallChips row={r} /></div>
           </li>

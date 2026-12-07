@@ -97,7 +97,7 @@ function Segment({ c, won, share, align, compact }: { c: PastRaceCandidate; won:
   const name = showName ? (
     <span className="min-w-0 truncate" title={c.name ?? undefined}>
       {dotFirst && c.incumbent && <span aria-label="incumbent" title="Incumbent">• </span>}
-      {lastName(c.name!)}{!dotFirst && c.incumbent && <span aria-label="incumbent" title="Incumbent">{compact ? " •" : " · inc."}</span>}
+      {lastName(c.name!)}{c.party === "I" && " (I)"}{!dotFirst && c.incumbent && <span aria-label="incumbent" title="Incumbent">{compact ? " •" : " · inc."}</span>}
     </span>
   ) : null;
   // A sliver too narrow for its figure drops it rather than clipping it (the row's hover has it).
@@ -134,6 +134,9 @@ export default memo(function PastRaceTable({ office, year }: { office: MapOffice
   const router = useRouter();
   const { data, loading } = useStaticJson<TableData>(pastRaceTableUrl(office, year));
   const rows = data?.rows ?? null;
+  // An independent can stand in the Democratic slot (Osborn, Nebraska 2024): the slot's header
+  // says so when any listed race has one.
+  const indSlot = !rows?.length ? "none" : rows.every((r) => r.dem.party === "I") ? "all" : rows.some((r) => r.dem.party === "I") ? "some" : "none";
   const [query, setQuery] = useState("");
   const [show, setShow] = useState<Show>("all");
   const [showAll, setShowAll] = useState(false);
@@ -238,13 +241,13 @@ export default memo(function PastRaceTable({ office, year }: { office: MapOffice
           {/* Column headers (md+) / sort menu (phones) */}
           <div className={`hidden pt-2.5 pb-1.5 text-[10px] font-bold uppercase tracking-wider ${GRID}`} style={{ color: "var(--app-text-muted)" }}>
             {header("race", office === "house" ? "District" : "State", "left")}
-            <span className="flex justify-between"><span style={{ color: "var(--party-dem)" }}>Democrat</span><span style={{ color: "var(--party-rep)" }}>Republican</span></span>
+            <span className="flex justify-between"><span style={{ color: "var(--party-dem)" }}>{indSlot === "all" ? "Independent" : indSlot === "some" ? "Democrat / Ind." : "Democrat"}</span><span style={{ color: "var(--party-rep)" }}>Republican</span></span>
             {header("margin", "Margin")}
             {header("swing", "Swing")}
             {header("votes", "Votes")}
           </div>
           <div className="flex items-center justify-between pt-2 pb-0.5 text-[10px] font-bold uppercase tracking-wider md:hidden" style={{ color: "var(--app-text-muted)" }}>
-            <span><span style={{ color: "var(--party-dem)" }}>Dem</span> · <span style={{ color: "var(--party-rep)" }}>Rep</span></span>
+            <span><span style={{ color: "var(--party-dem)" }}>{indSlot === "all" ? "Ind" : indSlot === "some" ? "Dem/Ind" : "Dem"}</span> · <span style={{ color: "var(--party-rep)" }}>Rep</span></span>
             {/* A transparent 16px select over a small label: tapping opens the native picker, and
                 16px keeps iOS Safari from zooming in on focus. */}
             <label className="relative flex items-center gap-1" style={{ color: "var(--app-text-primary)" }}>

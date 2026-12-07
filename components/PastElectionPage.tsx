@@ -1,3 +1,4 @@
+import type { ReactNode } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import CandidateLink from "@/components/CandidateLink";
@@ -80,12 +81,7 @@ function subhead(e: PastElection): string {
   } else if (w.appointed) {
     parts.push(`${lastName(w.name)} had been appointed to the seat.`);
   }
-  if (e.totalVotes != null) {
-    const change = e.turnoutChangePct != null && e.previous
-      ? `, ${e.turnoutChangePct >= 0 ? "up" : "down"} ${Math.abs(e.turnoutChangePct).toFixed(1)}% from ${e.previous.year}`
-      : "";
-    parts.push(`Turnout ${fmtMillions(e.totalVotes)}${change}.`);
-  }
+  // Turnout is left out: the Ballots figure under the candidates gives it, with its change.
   return parts.join(" ");
 }
 
@@ -126,7 +122,8 @@ function CandidateRow({ c, e }: { c: PastElectionCandidate; e: PastElection }) {
   );
 }
 
-export default function PastElectionPage({ election: e }: { election: PastElection }) {
+/** `forecast`: the race's archived final forecast (components/FinalForecastSections.tsx), on 2026 pages; it sits above the counties. */
+export default function PastElectionPage({ election: e, forecast }: { election: PastElection; forecast?: ReactNode }) {
   const demShare = e.dem.pct;
   const repShare = e.rep.pct;
   const otherShare = e.otherPct ?? Math.max(0, 100 - demShare - repShare);
@@ -148,10 +145,15 @@ export default function PastElectionPage({ election: e }: { election: PastElecti
 
   // Under the map: the colour key only, so a clicked county's panel sits close to the map. The
   // data-quality notes that used to follow it are in the source line at the foot of the page.
+  // D and R at its ends, so the key never rests on colour alone.
   const mapCaption = (
-    <div className="mt-1 flex justify-end" aria-hidden="true">
-      <span className="flex items-center gap-px">
-        {[-20, -10, -3, -0.5, 0.5, 3, 10, 20].map((m) => <i key={m} className="block h-2 w-3.5" style={{ background: getSwatch(m) }} />)}
+    <div className="mt-1 flex justify-end">
+      <span className="flex items-center gap-1">
+        <span className="text-[10px] font-bold leading-none" style={{ color: "var(--party-dem)" }}>D</span>
+        <span className="flex items-center gap-px" aria-hidden="true">
+          {[-20, -10, -3, -0.5, 0.5, 3, 10, 20].map((m) => <i key={m} className="block h-2 w-3.5" style={{ background: getSwatch(m) }} />)}
+        </span>
+        <span className="text-[10px] font-bold leading-none" style={{ color: "var(--party-rep)" }}>R</span>
       </span>
     </div>
   );
@@ -200,7 +202,7 @@ export default function PastElectionPage({ election: e }: { election: PastElecti
               <h1 className="mt-1.5" style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(1.6rem, 3.4vw, 2rem)", fontWeight: 700, lineHeight: 1.15, letterSpacing: "-0.01em", textWrap: "balance" }}>
                 {headline(e)}
               </h1>
-              <p className="mt-1.5 text-[13px]" style={{ color: "var(--app-text-muted)" }}>{subhead(e)}</p>
+              {subhead(e) && <p className="mt-1.5 text-[13px]" style={{ color: "var(--app-text-muted)" }}>{subhead(e)}</p>}
 
               {/* No share bar: its height went to the candidate cards, so the block stays as tall. */}
               <div className="mt-[14px]">
@@ -286,6 +288,7 @@ export default function PastElectionPage({ election: e }: { election: PastElecti
 
         <ModelSection e={e} />
         <PollsSection e={e} />
+        {forecast}
 
         {/* ── Counties ────────────────────────────────────────────────────── */}
         {counted > 0 && (
@@ -306,6 +309,38 @@ export default function PastElectionPage({ election: e }: { election: PastElecti
             {e.house?.linesChanged && e.previous && (
               <p className="mt-2 text-[11px]" style={{ color: "var(--app-text-very-muted)" }}>* The district was redrawn for {e.year}; the {e.previous.year} column is the same county&apos;s result in the district as numbered then, on different lines.</p>
             )}
+          </>
+        )}
+
+        {/* ── Congressional districts (every statewide contest) ───────────── */}
+        {e.congressionalDistricts.length > 1 && (
+          <>
+            <PastCountyTable
+              label="Congressional districts"
+              noun="district"
+              dem={{ name: lastName(e.dem.name), party: e.dem.party }}
+              rep={{ name: lastName(e.rep.name), party: e.rep.party }}
+              prevYear={e.congressionalDistricts.some((d) => d.previous) ? e.previous?.year ?? null : null}
+              rows={e.congressionalDistricts.map((d) => ({
+                fips: d.geoid, name: d.missingPct >= 0.5 ? `${d.name} †` : d.name, href: d.href ?? e.href, split: false,
+                demVotes: d.result.demVotes, repVotes: d.result.repVotes, demPct: d.result.demPct, repPct: d.result.repPct,
+                margin: d.result.margin, prevMargin: d.previous?.margin ?? null, total: d.result.totalVotes,
+              }))}
+            />
+            <p className="mt-2 text-[11px]" style={{ color: "var(--app-text-very-muted)" }}>
+              Districts as drawn for the {e.year % 2 === 0 ? e.year : e.year - 1} U.S. House election.{" "}
+              {e.congressionalDistrictMethod === "official"
+                ? "By-district count published by the Texas Legislative Council, from its own precinct returns; it can differ from the certified statewide totals by a few votes."
+                : e.congressionalDistrictMethod === "published"
+                ? "By-district results as published, most of them by The Downballot (formerly Daily Kos Elections); the rest come from state returns and precinct files. They can differ from the certified statewide totals by a few votes."
+                : e.congressionalDistrictMethod === "counties + precinct votes"
+                ? `A district made of whole ${areaWord} is exact. A ${areaSingular} divided between districts is split using this office\u2019s own precinct returns.`
+                : e.office !== "statewide"
+                ? `A district made of whole ${areaWord} is exact. A ${areaSingular} divided between districts is split the way its vote split in the nearest earlier election with precinct returns, since this state\u2019s ${e.year} precinct returns are not on file yet.`
+                : `A district made of whole ${areaWord} is exact. A ${areaSingular} divided between districts is split the way its top-of-the-ticket vote split, since no precinct returns for this office are on file.`}
+              {e.congressionalDistricts.some((d) => d.previous) ? ` Swing is shown only where a district kept its lines since ${e.previous?.year}.` : ""}
+              {e.congressionalDistricts.some((d) => d.missingPct >= 0.5) ? ` \u2020 Part of the district lies in a ${areaSingular} with no returns on file, so its votes run short.` : ""}
+            </p>
           </>
         )}
 

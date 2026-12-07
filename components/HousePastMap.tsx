@@ -126,7 +126,7 @@ function DistrictCard({ hovered, year, boxRef, aside, footer }: { hovered: Hover
           {result.demCandidate && (
             <div className="flex justify-between items-baseline">
               <span className="truncate mr-1" style={{ color: "var(--party-dem)", fontSize: 11 }}>
-                {result.demCandidate}{result.demIncumbent ? <span style={{ opacity: 0.7 }}> (inc)</span> : null}
+                {result.demCandidate} (D){result.demIncumbent ? <span style={{ opacity: 0.7 }}> (inc)</span> : null}
               </span>
               <span className="font-semibold shrink-0" style={{ color: "var(--party-dem)", fontSize: 11 }}>{result.demPct.toFixed(1)}%</span>
             </div>
@@ -134,7 +134,7 @@ function DistrictCard({ hovered, year, boxRef, aside, footer }: { hovered: Hover
           {result.repCandidate && (
             <div className="flex justify-between items-baseline">
               <span className="truncate mr-1" style={{ color: "var(--party-rep)", fontSize: 11 }}>
-                {result.repCandidate}{result.repIncumbent ? <span style={{ opacity: 0.7 }}> (inc)</span> : null}
+                {result.repCandidate} (R){result.repIncumbent ? <span style={{ opacity: 0.7 }}> (inc)</span> : null}
               </span>
               <span className="font-semibold shrink-0" style={{ color: "var(--party-rep)", fontSize: 11 }}>{result.repPct.toFixed(1)}%</span>
             </div>
