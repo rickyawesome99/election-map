@@ -8,10 +8,28 @@ import type { MapOffice } from "@/lib/mapSliceTypes";
 
 type ControlParty = "D" | "R";
 
-/** Who held the seat going into an election whose previous result predates the data (Senate and
- * Governor start in 2012/2014, the House in 2016) and whose incumbent didn't run. Keyed
- * "office:seat:year", seat = state abbreviation or House GEOID, with ":S" for a Senate special. */
+/** Who held the seat going into an election whose previous result predates the data (results start
+ * in 2012) and whose incumbent didn't run. Only seats that changed hands need an entry: with no entry
+ * and no earlier result, a race is not a flip. Keyed "office:seat:year", seat = state abbreviation
+ * (president: the state or "NE-02") or House GEOID, with ":S" for a Senate special. */
 const PRIOR_HOLDER: Record<string, ControlParty> = {
+  // President 2012 against 2008: Indiana, North Carolina and Nebraska's 2nd district went back to the Republican.
+  "president:IN:2012": "D", "president:NC:2012": "D", "president:NE-02:2012": "D",
+  // Senate 2012 open seats that changed hands, last elected 2006 (Lugar lost his primary; Snowe and Ben Nelson retired).
+  "senate:IN:2012": "R", "senate:ME:2012": "R", "senate:NE:2012": "D",
+  // Senate 2014 open seats that changed hands, last elected 2008 (Harkin, Baucus's seat, Tim Johnson, Rockefeller).
+  "senate:IA:2014": "D", "senate:MT:2014": "D", "senate:SD:2014": "D", "senate:WV:2014": "D",
+  // Governor open seats that changed hands: 2012 (last elected 2008), 2013 (2009), 2014 (2010), 2015 (2011).
+  "governor:NC:2012": "D", "governor:VA:2013": "R",
+  "governor:AR:2014": "D", "governor:MA:2014": "D", "governor:MD:2014": "D",
+  "governor:KY:2015": "D", "governor:LA:2015": "R",
+  // House 2012, first election on the post-2010 maps: districts with no single incumbent running whose
+  // winner's party differs from the 2010 winner of the same-numbered district (MIT Election Lab returns).
+  "house:0504:2012": "D", "house:0601:2012": "D", "house:0608:2012": "D", "house:1203:2012": "D", "house:1219:2012": "D",
+  "house:1903:2012": "D", "house:1802:2012": "D", "house:3711:2012": "D", "house:3713:2012": "D", "house:4002:2012": "D",
+  "house:4204:2012": "D", "house:4825:2012": "D", "house:4902:2012": "D",
+  "house:0401:2012": "R", "house:0602:2012": "R", "house:0626:2012": "R", "house:0641:2012": "R", "house:0644:2012": "R",
+  "house:1209:2012": "R", "house:1222:2012": "R", "house:3903:2012": "R",
   // Senate 2016 open seats, last elected 2010.
   "senate:CA:2016": "D", "senate:IN:2016": "R", "senate:LA:2016": "R", "senate:MD:2016": "D", "senate:NV:2016": "D",
   // Governor open seats, last elected 2012 (2016), 2013 (2017), or 2014 for NH and VT's two-year terms.

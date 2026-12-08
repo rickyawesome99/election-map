@@ -19,6 +19,28 @@ export type NationalEnvironmentYear = {
 
 export const nationalEnvironmentHistory: NationalEnvironmentYear[] = [
   {
+    "year": 2012,
+    "gbMidSept": -3,
+    "gbFinal": 0.2,
+    "approvalMidSept": 1.7,
+    "approvalFinal": 3,
+    "presidentParty": "D",
+    "housePv": -1.3,
+    "housePvImputed": -2.8,
+    "notes": "gb_mid_sept and gb_final = RealClearPolitics average on Sept 15 and election day (daily history feed), the same basis as 2016; approval from the RealClearPolitics Obama approval history for the same days; house_pv_margin from the Clerk's totals as Wikipedia gives them; house_pv_imputed from lib/genericBallotPopularVote.ts with the 2012 presidential vote on the 2012-2014 lines (Louisiana counted on its stored rows, not the November party vote)"
+  },
+  {
+    "year": 2014,
+    "gbMidSept": 3,
+    "gbFinal": 2.4,
+    "approvalMidSept": -12.6,
+    "approvalFinal": -11.3,
+    "presidentParty": "D",
+    "housePv": 5.8,
+    "housePvImputed": 4.3,
+    "notes": "gb_mid_sept and gb_final = RealClearPolitics average on Sept 15 and election day (daily history feed), the same basis as 2016; approval from the RealClearPolitics Obama approval history for the same days; house_pv_margin from the Clerk's totals as Wikipedia gives them; house_pv_imputed from lib/genericBallotPopularVote.ts with the 2012 presidential vote on the 2012-2014 lines (Louisiana counted on its stored rows, not the November party vote)"
+  },
+  {
     "year": 2016,
     "gbMidSept": -2.5,
     "gbFinal": -0.6,

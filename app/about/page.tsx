@@ -42,9 +42,9 @@ export default function AboutPage() {
           <div className="max-w-3xl space-y-7">
             <Defs items={[
               { term: <A href="/overview">Overview</A>, def: `The ${electionYear} results at a glance: the national vote, and every state's races and legislature in one grid. Earlier years are one step back.` },
-              { term: "States", def: "A page for every state: its seats and who holds them, both legislative chambers, results since 2016, counties and demographics. Every county has a page under its state." },
+              { term: "States", def: "A page for every state: its seats and who holds them, both legislative chambers, results since 2012, counties and demographics. Every county has a page under its state." },
               { term: "Chambers", def: <>The <A href="/house">House</A>, <A href="/senate">Senate</A>, <A href="/governor">governors</A> and <A href="/legislatures">state legislatures</A>: who won each chamber, the seats that changed hands, and a page for every seat and every past election.</> },
-              { term: <A href="/years">Years</A>, def: `Each election year from 2016 to ${electionYear} as a whole: the national environment and the seats won and lost in every office.` },
+              { term: <A href="/years">Years</A>, def: `Each election year from 2012 to ${electionYear} as a whole: the national environment and the seats won and lost in every office.` },
               { term: <A href="/model">TPL</A>, def: "True Partisan Lean: each state's, district's and county's lean once candidates, incumbency and money are accounted for." },
               { term: <A href="/war">WAR</A>, def: "Wins Above Replacement: how far each candidate ran ahead of or behind what the seat and the year would predict, for every scored race since 2016." },
               { term: <A href="/precincts">Precincts</A>, def: "Results for every precinct in the country on one map: president, Senate, governor, U.S. House and both legislative chambers since 2016." },

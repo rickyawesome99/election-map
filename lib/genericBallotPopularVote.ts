@@ -165,7 +165,23 @@ const seatTotal = (r: Row) => Math.max(r.total, r.dem + r.rep);
 const r1 = (v: number) => Math.round(v * 10) / 10;
 const median = (a: number[]) => { const s = [...a].sort((p, q) => p - q); return s.length ? s[Math.floor(s.length / 2)] : 0; };
 
+// 2012 and 2014 ran on one map, which the vintage table does not carry yet: the 2012 presidential
+// vote on those lines (The Downballot, data-entry/pres_by_cd_downballot/) stands in for both years.
+let early2012: Map<string, number> | null = null;
+function presMargin2012Lines(code: string): number | null {
+  if (!early2012) {
+    early2012 = new Map();
+    const text = readFileSync(join(process.cwd(), "data-entry", "pres_by_cd_downballot", "pres_by_cd_2012_lines.csv"), "utf8");
+    for (const l of text.split("\n").slice(1)) {
+      const c = l.trim().split(",");
+      if (c.length >= 6 && c[2] === "2012") early2012.set(c[1], Number(c[4]) - Number(c[3]));
+    }
+  }
+  return early2012.get(code.replace(/-AL$/, "-01")) ?? null;
+}
+
 function presMarginOnLines(r: Row): number | null {
+  if (r.year === 2012 || r.year === 2014) return presMargin2012Lines(r.code);
   const v = boundaryVintageForHouseYear(r.year);
   if (!v) return null;
   const ms = PRES_YEARS_FOR_VINTAGE[v].map((py) => presByBoundaryVintage[v][py]?.[r.id]?.margin).filter((m): m is number => m != null);

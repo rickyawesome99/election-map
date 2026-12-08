@@ -26,3 +26,8 @@ Counts: 2012 â€” 406 D-vs-R contests, 24 stand-ins, 8 same-party finals; 2014 â€
 Intended use: House rows for 2012-cycle-map district leans in the 2018/2020 House backtest, with
 data-entry/pres_by_cd_downballot/ (presidential by district on those lines) and data-entry/fec_weball_pre2016/
 (receipts). The same parser covers 2010 if 2012 leans ever want a third House cycle.
+
+Update 2026-12-07 (Project 2012): these rows are now merged into data-entry/house_past_results.csv by
+scripts/project2012/merge-statewide-totals.py, which respells names to the site's, stores the three Louisiana
+runoffs and corrects 37 incumbent flags. This file stays as the untouched MIT-derived source; the backtest
+still reads it.

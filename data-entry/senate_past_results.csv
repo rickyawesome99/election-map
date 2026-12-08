@@ -50,7 +50,7 @@ HI,2024,1,1,,Mazie Hirono,Bob McDermott,D,64.61,31.90,-32.71,324194,160075,-1641
 HI,2022,2,3,,Brian Schatz,Bob McDermott,D,71.21,26.04,-45.17,290894,106358,-184536,419363,https://en.wikipedia.org/wiki/2022_United_States_Senate_election_in_Hawaii
 HI,2018,1,1,,Mazie Hirono,Ron Curtis,D,71.15,28.85,-42.30,276316,112035,-164281,398657,https://en.wikipedia.org/wiki/2018_United_States_Senate_election_in_Hawaii
 HI,2016,2,3,,Brian Schatz,John Carroll,D,73.60,22.24,-51.36,306604,92653,-213951,437664,https://en.wikipedia.org/wiki/2016_United_States_Senate_election_in_Hawaii
-HI,2014,2,3,Special,Brian Schatz,Cam Cavasso,D,69.77,27.70,-42.07,246827,98006,-148821,369703,https://en.wikipedia.org/wiki/2014_United_States_Senate_special_election_in_Hawaii
+HI,2014,2,3,Special,Brian Schatz,Cam Cavasso,D*,69.77,27.70,-42.07,246827,98006,-148821,369703,https://en.wikipedia.org/wiki/2014_United_States_Senate_special_election_in_Hawaii
 HI,2012,1,1,,Mazie Hirono,Linda Lingle,None,62.60,37.40,-25.20,269489,160994,-108495,437159,https://en.wikipedia.org/wiki/2012_United_States_Senate_election_in_Hawaii
 IA,2022,2,3,,Michael Franken,Chuck Grassley,R,43.84,56.01,12.18,533330,681501,148171,1230416,https://en.wikipedia.org/wiki/2022_United_States_Senate_election_in_Iowa
 IA,2020,1,2,,Theresa Greenfield,Joni Ernst,R,45.15,51.74,6.59,754859,864997,110138,1700130,https://en.wikipedia.org/wiki/2020_United_States_Senate_election_in_Iowa
@@ -156,7 +156,7 @@ NV,2024,1,1,,Jacky Rosen,Sam Brown,D,47.87,46.22,-1.64,701105,677046,-24059,1464
 NV,2022,2,3,,Catherine Cortez Masto,Adam Laxalt,D,48.81,48.04,-0.78,498316,490388,-7928,1020850,https://en.wikipedia.org/wiki/2022_United_States_Senate_election_in_Nevada
 NV,2018,1,1,,Jacky Rosen,Dean Heller,R,50.41,45.38,-5.03,490071,441202,-48869,972132,https://en.wikipedia.org/wiki/2018_United_States_Senate_election_in_Nevada
 NV,2016,2,3,,Catherine Cortez Masto,Joe Heck,None,47.10,44.67,-2.43,521994,495079,-26915,1108294,https://en.wikipedia.org/wiki/2016_United_States_Senate_election_in_Nevada
-NV,2012,1,1,,Shelley Berkley,Dean Heller,R,44.71,45.87,1.16,446080,457656,11576,997805,https://en.wikipedia.org/wiki/2012_United_States_Senate_election_in_Nevada
+NV,2012,1,1,,Shelley Berkley,Dean Heller,R*,44.71,45.87,1.16,446080,457656,11576,997805,https://en.wikipedia.org/wiki/2012_United_States_Senate_election_in_Nevada
 NY,2024,1,1,,Kirsten Gillibrand,Mike Sapraicone,D,58.82,40.52,-18.29,4711298,3246114,-1465184,8010317,https://en.wikipedia.org/wiki/2024_United_States_Senate_election_in_New_York
 NY,2022,2,3,,Chuck Schumer,Joe Pinion,D,56.74,42.73,-14.00,3320561,2501151,-819410,5852707,https://en.wikipedia.org/wiki/2022_United_States_Senate_election_in_New_York
 NY,2018,1,1,,Kirsten Gillibrand,Chele Farley,D,66.96,32.98,-33.98,4056931,1998220,-2058711,6055151,https://en.wikipedia.org/wiki/2018_United_States_Senate_election_in_New_York
@@ -191,7 +191,7 @@ SC,2022,2,3,,Krystle Matthews,Tim Scott,R,37.01,62.88,25.87,627616,1066274,43865
 SC,2020,1,2,,Jaime Harrison,Lindsey Graham,R,44.17,54.44,10.27,1110828,1369137,258309,2515104,https://en.wikipedia.org/wiki/2020_United_States_Senate_election_in_South_Carolina
 SC,2016,2,3,,Thomas Dixon,Tim Scott,R,36.93,60.57,23.64,757022,1241609,484587,2049893,https://en.wikipedia.org/wiki/2016_United_States_Senate_election_in_South_Carolina
 SC,2014,1,2,,Brad Hutto,Lindsey Graham,R,38.78,54.27,15.48,480933,672941,192008,1240075,https://en.wikipedia.org/wiki/2014_United_States_Senate_election_in_South_Carolina
-SC,2014,2,3,Special,Joyce Dickerson,Tim Scott,R,37.09,61.12,24.03,459583,757215,297632,1238982,https://en.wikipedia.org/wiki/2014_United_States_Senate_special_election_in_South_Carolina
+SC,2014,2,3,Special,Joyce Dickerson,Tim Scott,R*,37.09,61.12,24.03,459583,757215,297632,1238982,https://en.wikipedia.org/wiki/2014_United_States_Senate_special_election_in_South_Carolina
 SD,2022,2,3,,Brian Bengs,John Thune,R,26.15,69.63,43.48,91007,242316,151309,348020,https://en.wikipedia.org/wiki/2022_United_States_Senate_election_in_South_Dakota
 SD,2020,1,2,,Dan Ahlers,Mike Rounds,R,34.26,65.74,31.47,143987,276232,132245,420219,https://en.wikipedia.org/wiki/2020_United_States_Senate_election_in_South_Dakota
 SD,2016,2,3,,Jay Williams,John Thune,R,28.17,71.83,43.66,104140,265516,161376,369656,https://en.wikipedia.org/wiki/2016_United_States_Senate_election_in_South_Dakota
@@ -241,3 +241,5 @@ WY,2020,2,2,,Merav Ben-David,Cynthia Lummis,None,26.76,72.85,46.09,72766,198100,
 WY,2018,1,1,,Gary Trauner,John Barrasso,R,30.10,66.96,36.86,61227,136210,74983,203420,https://en.wikipedia.org/wiki/2018_United_States_Senate_election_in_Wyoming
 WY,2014,2,2,,Charlie Hardy,Michael Enzi,R,17.45,72.19,54.74,29377,121554,92177,168390,https://en.wikipedia.org/wiki/2014_United_States_Senate_election_in_Wyoming
 WY,2012,1,1,,Tim Chesnut,John Barrasso,R,21.65,75.66,54.01,53019,185250,132231,244862,https://en.wikipedia.org/wiki/2012_United_States_Senate_election_in_Wyoming
+MA,2013,2,2,Special,Ed Markey,Gabriel Gomez,None,54.80,44.60,-10.20,645429,525307,-120122,1177790,https://en.wikipedia.org/wiki/2013_United_States_Senate_special_election_in_Massachusetts
+NJ,2013,2,2,Special,Cory Booker,Steve Lonegan,None,54.92,44.02,-10.90,740742,593684,-147058,1348659,https://en.wikipedia.org/wiki/2013_United_States_Senate_special_election_in_New_Jersey

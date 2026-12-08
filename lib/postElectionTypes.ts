@@ -5,7 +5,7 @@ export type PostElectionOffice = ResultsOffice | "president";
 
 /** Past years with a page (lib/pastPostElection.ts), newest first. Each needs its offices in the
  *  past-results files and its legislatures in state_leg.csv. */
-export const PAST_POST_ELECTION_YEARS = [2024, 2022, 2020, 2018, 2016];
+export const PAST_POST_ELECTION_YEARS = [2024, 2022, 2020, 2018, 2016, 2014, 2012];
 
 export type LegSeats = { dem: number; rep: number; oth: number };
 

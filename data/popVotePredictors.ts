@@ -13,6 +13,10 @@
 // housePv / presPv = data/popVoteData.ts. The 2026 row's approval is filled at build time from
 // the site's own approval average (lib/trumpApprovalAverage.ts); its direction and party ID are
 // the latest readings on file, dated below.
+//
+// 2012 and 2014: approval, direction and the generic ballot are read from RealClearPolitics's daily
+// history for election day. Gallup's quarterly series starts in 2015, so the party ID figures are the
+// mean of Gallup's individual polls begun July to September (within about half a point of a quarter).
 
 export type PredictorKey = "approval" | "direction" | "partyId";
 export type OutcomeKey = "house" | "president";
@@ -29,6 +33,25 @@ export type PopVotePredictorYear = {
   presPv: number | null;                               // R − D, presidential popular vote (presidential years)
   gbFinal: number | null;                              // election-eve generic-ballot average, R − D
 };
+
+// 2012 and 2014, on file but not yet part of the analysis on /analysis/popular-vote, whose text
+// and fits describe the five elections 2016–2024.
+export const popVotePredictorYearsEarly: PopVotePredictorYear[] = [
+  {
+    year: 2012, president: "Obama", presidentParty: "D", complete: true,
+    approval: { approve: 50.1, disapprove: 47.1, asOf: "2012-11-06" },
+    direction: { right: 40.6, wrong: 54.1, asOf: "2012-11-06" },
+    partyId: { rep: 43.3, dem: 47.5, quarter: "Q3 2012" },
+    housePv: -1.3, presPv: -3.9, gbFinal: 0.2,
+  },
+  {
+    year: 2014, president: "Obama", presidentParty: "D", complete: true,
+    approval: { approve: 42.0, disapprove: 53.3, asOf: "2014-11-04" },
+    direction: { right: 27.8, wrong: 66.0, asOf: "2014-11-04" },
+    partyId: { rep: 43.2, dem: 44.5, quarter: "Q3 2014" },
+    housePv: 5.8, presPv: null, gbFinal: 2.4,
+  },
+];
 
 export const popVotePredictorYears: PopVotePredictorYear[] = [
   {

@@ -513,16 +513,20 @@ const PVI_YEAR_COLS = [
   { col: "2020_pvi", year: 2020 },
   { col: "2018_pvi", year: 2018 },
   { col: "2016_pvi", year: 2016 },
+  // The 2012-2014 lines: Cook's method of the time, the 2008 and 2012 two-party presidential share
+  // against the nation, weighted equally (2012 alone in California, where 2008 on these lines is
+  // not published). From data-entry/pres_by_cd_downballot/pres_by_cd_2012_lines.csv.
+  { col: "2014_pvi", year: 2014 },
 ];
 
-// Maps redistrict year → [newPviYear, oldPviYear] (oldPviYear null for 2016 baseline)
+// Maps redistrict year → [newPviYear, oldPviYear]
 const REDISTRICT_PVI_YEARS = {
   2026: [2026, 2024],
   2024: [2024, 2022],
   2022: [2022, 2020],
   2020: [2020, 2018],
   2018: [2018, 2016],
-  2016: [2016, null],
+  2016: [2016, 2014],
 };
 
 const pviByDistrict = {};

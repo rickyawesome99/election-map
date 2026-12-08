@@ -243,7 +243,7 @@ function StateDetail({ name, d }: { name: string; d: StateOffices }) {
         </>
       )}
 
-      <LedgerSubhead label="Tracked races since 2016" meta="a tag marks an election that was not a Democrat against a Republican" />
+      <LedgerSubhead label="Tracked races since 2012" meta="a tag marks an election that was not a Democrat against a Republican" />
       {d.offices.some((o) => o.tracking === "tracked") ? <ElectionTable offices={d.offices.filter((o) => o.tracking === "tracked")} /> : <p className="text-sm" style={muted}>None: this state has no statewide race that fits the rules.</p>}
       {nonJudicial.some((o) => o.tracking !== "tracked" && !isGovernor(o) && !isJointLg(o) && o.elections.length) && (
         <>
@@ -303,7 +303,7 @@ function TrackingPlan({ rows }: { rows: StateOfficeRow[] }) {
       <LedgerSectionHead label="Tracking plan" meta="single-winner partisan contests for a state office below governor" />
       <p className="max-w-[72ch] text-[15px] leading-relaxed">
         The site will carry <Fig>{tracked.length}</Fig> statewide offices in <Fig>{new Set(tracked.map((x) => x.r.abbr)).size}</Fig> states: <Fig>{els.length}</Fig> elections
-        since 2016, of which <Fig>{shape("dvr")}</Fig> were a Democrat against a Republican, <Fig>{shape("unopposed")}</Fig> had one candidate, <Fig>{shape("same_party")}</Fig> were
+        since 2012, of which <Fig>{shape("dvr")}</Fig> were a Democrat against a Republican, <Fig>{shape("unopposed")}</Fig> had one candidate, <Fig>{shape("same_party")}</Fig> were
         between two candidates of one party and <Fig>{shape("other")}</Fig> had an independent or third-party candidate in the top two.
       </p>
 

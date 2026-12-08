@@ -1,0 +1,467 @@
+{
+ "senate": {
+  "source": "Nebraska SoS canvass (party = known affiliation; NE ballot is nonpartisan)",
+  "note": "Party is each candidate's known affiliation at the election; the ballot is nonpartisan, and two candidates of one party can meet in November. Candidates whose affiliation could not be established count as other",
+  "districts": {
+   "1": {
+    "demVotes": 6926,
+    "repVotes": 8737,
+    "othVotes": 0,
+    "totalVotes": 15663,
+    "candidates": [
+     {
+      "name": "Dan Watermeier",
+      "party": "R",
+      "votes": 8737,
+      "winner": true
+     },
+     {
+      "name": "Jerry Joy",
+      "party": "D",
+      "votes": 6926
+     }
+    ]
+   },
+   "3": {
+    "demVotes": 5490,
+    "repVotes": 6997,
+    "othVotes": 0,
+    "totalVotes": 12487,
+    "candidates": [
+     {
+      "name": "Scott Price",
+      "party": "R",
+      "votes": 6997,
+      "winner": true
+     },
+     {
+      "name": "Suzanne McNamara",
+      "party": "D",
+      "votes": 5490
+     }
+    ]
+   },
+   "5": {
+    "demVotes": 7769,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 7769,
+    "candidates": [
+     {
+      "name": "Heath Mello",
+      "party": "D",
+      "votes": 7769,
+      "winner": true
+     }
+    ],
+    "uncontested": true
+   },
+   "7": {
+    "demVotes": 4211,
+    "repVotes": 1792,
+    "othVotes": 0,
+    "totalVotes": 6003,
+    "candidates": [
+     {
+      "name": "Jeremiah J. Nordquist",
+      "party": "D",
+      "votes": 4211,
+      "winner": true
+     },
+     {
+      "name": "Christopher N. Geary",
+      "party": "R",
+      "votes": 1792
+     }
+    ]
+   },
+   "9": {
+    "demVotes": 7904,
+    "repVotes": 4092,
+    "othVotes": 0,
+    "totalVotes": 11996,
+    "candidates": [
+     {
+      "name": "Sara Howard",
+      "party": "D",
+      "votes": 7904,
+      "winner": true
+     },
+     {
+      "name": "Erica Fish",
+      "party": "R",
+      "votes": 4092
+     }
+    ]
+   },
+   "11": {
+    "demVotes": 3326,
+    "repVotes": 0,
+    "othVotes": 6734,
+    "totalVotes": 10060,
+    "candidates": [
+     {
+      "name": "Ernie Chambers",
+      "party": "O",
+      "votes": 6734,
+      "winner": true
+     },
+     {
+      "name": "Brenda J. Council",
+      "party": "D",
+      "votes": 3326
+     }
+    ]
+   },
+   "13": {
+    "demVotes": 12560,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 12560,
+    "candidates": [
+     {
+      "name": "Tanya Cook",
+      "party": "D",
+      "votes": 7620,
+      "winner": true
+     },
+     {
+      "name": "Timothy Ashford",
+      "party": "D",
+      "votes": 4940
+     }
+    ]
+   },
+   "15": {
+    "demVotes": 4654,
+    "repVotes": 9358,
+    "othVotes": 0,
+    "totalVotes": 14012,
+    "candidates": [
+     {
+      "name": "Charlie Janssen",
+      "party": "R",
+      "votes": 9358,
+      "winner": true
+     },
+     {
+      "name": "Mike Petersen",
+      "party": "D",
+      "votes": 4654
+     }
+    ]
+   },
+   "17": {
+    "demVotes": 0,
+    "repVotes": 6577,
+    "othVotes": 4203,
+    "totalVotes": 10780,
+    "candidates": [
+     {
+      "name": "Dave Bloomfield",
+      "party": "R",
+      "votes": 6577,
+      "winner": true
+     },
+     {
+      "name": "Van Phillips",
+      "party": "O",
+      "votes": 4203
+     }
+    ]
+   },
+   "19": {
+    "demVotes": 0,
+    "repVotes": 10441,
+    "othVotes": 3014,
+    "totalVotes": 13455,
+    "candidates": [
+     {
+      "name": "Jim Scheer",
+      "party": "R",
+      "votes": 10441,
+      "winner": true
+     },
+     {
+      "name": "William T. Goodpasture",
+      "party": "O",
+      "votes": 3014
+     }
+    ]
+   },
+   "21": {
+    "demVotes": 6869,
+    "repVotes": 6784,
+    "othVotes": 0,
+    "totalVotes": 13653,
+    "candidates": [
+     {
+      "name": "Ken Haar",
+      "party": "D",
+      "votes": 6869,
+      "winner": true
+     },
+     {
+      "name": "Mike Hilgers",
+      "party": "R",
+      "votes": 6784
+     }
+    ]
+   },
+   "23": {
+    "demVotes": 6934,
+    "repVotes": 8032,
+    "othVotes": 0,
+    "totalVotes": 14966,
+    "candidates": [
+     {
+      "name": "Jerry Johnson",
+      "party": "R",
+      "votes": 8032,
+      "winner": true
+     },
+     {
+      "name": "Vern Barrett",
+      "party": "D",
+      "votes": 6934
+     }
+    ]
+   },
+   "25": {
+    "demVotes": 0,
+    "repVotes": 15970,
+    "othVotes": 0,
+    "totalVotes": 15970,
+    "candidates": [
+     {
+      "name": "Kathy Campbell",
+      "party": "R",
+      "votes": 15970,
+      "winner": true
+     }
+    ],
+    "uncontested": true
+   },
+   "27": {
+    "demVotes": 4175,
+    "repVotes": 7389,
+    "othVotes": 0,
+    "totalVotes": 11564,
+    "candidates": [
+     {
+      "name": "Colby Coash",
+      "party": "R",
+      "votes": 7389,
+      "winner": true
+     },
+     {
+      "name": "Kyle Michaelis",
+      "party": "D",
+      "votes": 4175
+     }
+    ]
+   },
+   "29": {
+    "demVotes": 9073,
+    "repVotes": 8750,
+    "othVotes": 0,
+    "totalVotes": 17823,
+    "candidates": [
+     {
+      "name": "Kate Bolz",
+      "party": "D",
+      "votes": 9073,
+      "winner": true
+     },
+     {
+      "name": "Larry Zimmerman",
+      "party": "R",
+      "votes": 8750
+     }
+    ]
+   },
+   "31": {
+    "demVotes": 9121,
+    "repVotes": 8413,
+    "othVotes": 0,
+    "totalVotes": 17534,
+    "candidates": [
+     {
+      "name": "Rick Kolowski",
+      "party": "D",
+      "votes": 9121,
+      "winner": true
+     },
+     {
+      "name": "Acela Turco",
+      "party": "R",
+      "votes": 8413
+     }
+    ]
+   },
+   "33": {
+    "demVotes": 0,
+    "repVotes": 8867,
+    "othVotes": 4785,
+    "totalVotes": 13652,
+    "candidates": [
+     {
+      "name": "Les Seiler",
+      "party": "R",
+      "votes": 8867,
+      "winner": true
+     },
+     {
+      "name": "Marvin Butch Hughes",
+      "party": "O",
+      "votes": 4785
+     }
+    ]
+   },
+   "35": {
+    "demVotes": 0,
+    "repVotes": 8810,
+    "othVotes": 0,
+    "totalVotes": 8810,
+    "candidates": [
+     {
+      "name": "Mike Gloor",
+      "party": "R",
+      "votes": 8810,
+      "winner": true
+     }
+    ],
+    "uncontested": true
+   },
+   "37": {
+    "demVotes": 0,
+    "repVotes": 7376,
+    "othVotes": 6772,
+    "totalVotes": 14148,
+    "candidates": [
+     {
+      "name": "Galen Hadley",
+      "party": "R",
+      "votes": 7376,
+      "winner": true
+     },
+     {
+      "name": "Josiah H. Woodward",
+      "party": "O",
+      "votes": 6772
+     }
+    ]
+   },
+   "39": {
+    "demVotes": 6316,
+    "repVotes": 9391,
+    "othVotes": 0,
+    "totalVotes": 15707,
+    "candidates": [
+     {
+      "name": "Beau McCoy",
+      "party": "R",
+      "votes": 9391,
+      "winner": true
+     },
+     {
+      "name": "Judy M. Domina",
+      "party": "D",
+      "votes": 6316
+     }
+    ]
+   },
+   "41": {
+    "demVotes": 14062,
+    "repVotes": 3088,
+    "othVotes": 0,
+    "totalVotes": 17150,
+    "candidates": [
+     {
+      "name": "Kate Sullivan",
+      "party": "D",
+      "votes": 14062,
+      "winner": true
+     },
+     {
+      "name": "Brook Curtiss",
+      "party": "R",
+      "votes": 3088
+     }
+    ]
+   },
+   "43": {
+    "demVotes": 0,
+    "repVotes": 16887,
+    "othVotes": 0,
+    "totalVotes": 16887,
+    "candidates": [
+     {
+      "name": "Al Davis",
+      "party": "R",
+      "votes": 8750,
+      "winner": true
+     },
+     {
+      "name": "John W. Ravenscroft",
+      "party": "R",
+      "votes": 8137
+     }
+    ]
+   },
+   "45": {
+    "demVotes": 7111,
+    "repVotes": 6729,
+    "othVotes": 0,
+    "totalVotes": 13840,
+    "candidates": [
+     {
+      "name": "Sue Crawford",
+      "party": "D",
+      "votes": 7111,
+      "winner": true
+     },
+     {
+      "name": "Richard Carter",
+      "party": "R",
+      "votes": 6729
+     }
+    ]
+   },
+   "47": {
+    "demVotes": 0,
+    "repVotes": 13681,
+    "othVotes": 0,
+    "totalVotes": 13681,
+    "candidates": [
+     {
+      "name": "Ken Schilz",
+      "party": "R",
+      "votes": 13681,
+      "winner": true
+     }
+    ],
+    "uncontested": true
+   },
+   "49": {
+    "demVotes": 0,
+    "repVotes": 8508,
+    "othVotes": 4398,
+    "totalVotes": 12906,
+    "candidates": [
+     {
+      "name": "John Murante",
+      "party": "R",
+      "votes": 8508,
+      "winner": true
+     },
+     {
+      "name": "Frank C. Wellenstein",
+      "party": "O",
+      "votes": 4398
+     }
+    ]
+   }
+  }
+ }
+}

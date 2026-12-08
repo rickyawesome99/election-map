@@ -1,0 +1,3536 @@
+{
+ "house": {
+  "source": "Klarner SLERS 1967-2022",
+  "districts": {
+   "1st Essex": {
+    "demVotes": 18398,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 18398,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Michael A. Costello",
+      "party": "D",
+      "votes": 18398,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "2nd Essex": {
+    "demVotes": 11583,
+    "repVotes": 12663,
+    "othVotes": 0,
+    "totalVotes": 24246,
+    "candidates": [
+     {
+      "name": "Leonard Mirra",
+      "party": "R",
+      "votes": 12663,
+      "winner": true
+     },
+     {
+      "name": "Barry P. Fogel",
+      "party": "D",
+      "votes": 11583
+     }
+    ]
+   },
+   "3rd Essex": {
+    "demVotes": 14394,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 14394,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Brian S. Dempsey",
+      "party": "D",
+      "votes": 14394,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "4th Essex": {
+    "demVotes": 0,
+    "repVotes": 21129,
+    "othVotes": 0,
+    "totalVotes": 21129,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Bradford R. Hill",
+      "party": "R",
+      "votes": 21129,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "5th Essex": {
+    "demVotes": 17997,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 17997,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Annmargaret Ferrante",
+      "party": "D",
+      "votes": 17997,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "6th Essex": {
+    "demVotes": 16355,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 16355,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Jerald A. Parisella",
+      "party": "D",
+      "votes": 16355,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "7th Essex": {
+    "demVotes": 16344,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 16344,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "John D. Keenan",
+      "party": "D",
+      "votes": 16344,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "8th Essex": {
+    "demVotes": 17186,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 17186,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Lori A. Ehrlich",
+      "party": "D",
+      "votes": 17186,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "9th Essex": {
+    "demVotes": 0,
+    "repVotes": 16034,
+    "othVotes": 0,
+    "totalVotes": 16034,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Donald H. Wong",
+      "party": "R",
+      "votes": 16034,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "10th Essex": {
+    "demVotes": 10739,
+    "repVotes": 2201,
+    "othVotes": 0,
+    "totalVotes": 12940,
+    "candidates": [
+     {
+      "name": "Robert F. Fennell",
+      "party": "D",
+      "votes": 10739,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Dwight J. Caufield",
+      "party": "R",
+      "votes": 2201
+     }
+    ]
+   },
+   "11th Essex": {
+    "demVotes": 11607,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 11607,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Steven M. Walsh",
+      "party": "D",
+      "votes": 11607,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "12th Essex": {
+    "demVotes": 15884,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 15884,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Joyce A. Spiliotis",
+      "party": "D",
+      "votes": 15884,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "13th Essex": {
+    "demVotes": 14019,
+    "repVotes": 8304,
+    "othVotes": 0,
+    "totalVotes": 22323,
+    "candidates": [
+     {
+      "name": "Theodore C. Speliotis",
+      "party": "D",
+      "votes": 14019,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Daniel C. Bennett",
+      "party": "R",
+      "votes": 8304
+     }
+    ]
+   },
+   "14th Essex": {
+    "demVotes": 11191,
+    "repVotes": 6595,
+    "othVotes": 0,
+    "totalVotes": 17786,
+    "candidates": [
+     {
+      "name": "Diana Dizoglio",
+      "party": "D",
+      "votes": 11191,
+      "winner": true
+     },
+     {
+      "name": "Karin K. Rhoton",
+      "party": "R",
+      "votes": 6595
+     }
+    ]
+   },
+   "15th Essex": {
+    "demVotes": 15154,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 15154,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Linda Dean Campbell",
+      "party": "D",
+      "votes": 15154,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "16th Essex": {
+    "demVotes": 9270,
+    "repVotes": 0,
+    "othVotes": 1710,
+    "totalVotes": 10980,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Marcos A. Devers",
+      "party": "D",
+      "votes": 9270,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Jose L. Santiago",
+      "party": "O",
+      "votes": 1710
+     }
+    ]
+   },
+   "17th Essex": {
+    "demVotes": 8419,
+    "repVotes": 0,
+    "othVotes": 4838,
+    "totalVotes": 13257,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Frank A. Moran",
+      "party": "D",
+      "votes": 8419,
+      "winner": true
+     },
+     {
+      "name": "Kevin M. Cuff",
+      "party": "O",
+      "votes": 4838
+     }
+    ]
+   },
+   "18th Essex": {
+    "demVotes": 11301,
+    "repVotes": 11810,
+    "othVotes": 0,
+    "totalVotes": 23111,
+    "candidates": [
+     {
+      "name": "James J. Lyons Jr.",
+      "party": "R",
+      "votes": 11810,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Barbara A. Litalien",
+      "party": "D",
+      "votes": 11301
+     }
+    ]
+   },
+   "1st Bristol": {
+    "demVotes": 0,
+    "repVotes": 15747,
+    "othVotes": 0,
+    "totalVotes": 15747,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Fred Barrows",
+      "party": "R",
+      "votes": 15747,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "1st Hampden": {
+    "demVotes": 0,
+    "repVotes": 15962,
+    "othVotes": 0,
+    "totalVotes": 15962,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Todd M. Smola",
+      "party": "R",
+      "votes": 15962,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "1st Norfolk": {
+    "demVotes": 14722,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 14722,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Bruce J. Ayers",
+      "party": "D",
+      "votes": 14722,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "1st Suffolk": {
+    "demVotes": 8137,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 8137,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Carlo Basile",
+      "party": "D",
+      "votes": 8137,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "2nd Bristol": {
+    "demVotes": 9738,
+    "repVotes": 6992,
+    "othVotes": 0,
+    "totalVotes": 16730,
+    "candidates": [
+     {
+      "name": "Paul R. Heroux",
+      "party": "D",
+      "votes": 9738,
+      "winner": true
+     },
+     {
+      "name": "George T. Ross",
+      "party": "R",
+      "votes": 6992,
+      "incumbent": true
+     }
+    ]
+   },
+   "2nd Hampden": {
+    "demVotes": 12609,
+    "repVotes": 9470,
+    "othVotes": 0,
+    "totalVotes": 22079,
+    "candidates": [
+     {
+      "name": "Brian M. Ashe",
+      "party": "D",
+      "votes": 12609,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Marie Angelides",
+      "party": "R",
+      "votes": 9470
+     }
+    ]
+   },
+   "2nd Norfolk": {
+    "demVotes": 13980,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 13980,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Tackey Chan",
+      "party": "D",
+      "votes": 13980,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "2nd Suffolk": {
+    "demVotes": 10282,
+    "repVotes": 2253,
+    "othVotes": 0,
+    "totalVotes": 12535,
+    "candidates": [
+     {
+      "name": "Eugene L. Oflaherty",
+      "party": "D",
+      "votes": 10282,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Charles F. Klauder",
+      "party": "R",
+      "votes": 2253
+     }
+    ]
+   },
+   "3rd Bristol": {
+    "demVotes": 7274,
+    "repVotes": 9434,
+    "othVotes": 0,
+    "totalVotes": 16708,
+    "candidates": [
+     {
+      "name": "Shaunna L. Oconnell",
+      "party": "R",
+      "votes": 9434,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Sherry Costahanlon",
+      "party": "D",
+      "votes": 7274
+     }
+    ]
+   },
+   "3rd Hampden": {
+    "demVotes": 7403,
+    "repVotes": 11674,
+    "othVotes": 0,
+    "totalVotes": 19077,
+    "candidates": [
+     {
+      "name": "Nicholas A. Boldyga",
+      "party": "R",
+      "votes": 11674,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Samuel Salvatore Disanti Jr.",
+      "party": "D",
+      "votes": 7403
+     }
+    ]
+   },
+   "3rd Norfolk": {
+    "demVotes": 14871,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 14871,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Ronald Mariano",
+      "party": "D",
+      "votes": 14871,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "3rd Suffolk": {
+    "demVotes": 13031,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 13031,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Aaron Michlewitz",
+      "party": "D",
+      "votes": 13031,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "4th Bristol": {
+    "demVotes": 7515,
+    "repVotes": 11961,
+    "othVotes": 0,
+    "totalVotes": 19476,
+    "candidates": [
+     {
+      "name": "Steven S. Howitt",
+      "party": "R",
+      "votes": 11961,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "A. Keith Carreiro",
+      "party": "D",
+      "votes": 7515
+     }
+    ]
+   },
+   "4th Hampden": {
+    "demVotes": 0,
+    "repVotes": 14732,
+    "othVotes": 0,
+    "totalVotes": 14732,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Donald F. Humason Jr.",
+      "party": "R",
+      "votes": 14732,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "4th Norfolk": {
+    "demVotes": 15822,
+    "repVotes": 0,
+    "othVotes": 3728,
+    "totalVotes": 19550,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "James Michael Murphy",
+      "party": "D",
+      "votes": 15822,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Robert Montgomery Thomas",
+      "party": "O",
+      "votes": 3728
+     }
+    ]
+   },
+   "4th Suffolk": {
+    "demVotes": 14927,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 14927,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Nick Collins",
+      "party": "D",
+      "votes": 14927,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "5th Bristol": {
+    "demVotes": 16120,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 16120,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Patricia A. Haddad",
+      "party": "D",
+      "votes": 16120,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "5th Hampden": {
+    "demVotes": 9545,
+    "repVotes": 3211,
+    "othVotes": 2939,
+    "totalVotes": 15695,
+    "candidates": [
+     {
+      "name": "Aaron Vega",
+      "party": "D",
+      "votes": 9545,
+      "winner": true
+     },
+     {
+      "name": "Linda Vacon",
+      "party": "R",
+      "votes": 3211
+     },
+     {
+      "name": "Jerome T. Hobert",
+      "party": "O",
+      "votes": 2939
+     }
+    ]
+   },
+   "5th Norfolk": {
+    "demVotes": 15422,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 15422,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Mark J. Cusack",
+      "party": "D",
+      "votes": 15422,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "5th Suffolk": {
+    "demVotes": 9179,
+    "repVotes": 0,
+    "othVotes": 2564,
+    "totalVotes": 11743,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Carlos Tony Henriquez",
+      "party": "D",
+      "votes": 9179,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Althea Garrison",
+      "party": "O",
+      "votes": 2564
+     }
+    ]
+   },
+   "6th Bristol": {
+    "demVotes": 12288,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 12288,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "David B. Sullivan",
+      "party": "D",
+      "votes": 12288,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "6th Hampden": {
+    "demVotes": 9477,
+    "repVotes": 0,
+    "othVotes": 5402,
+    "totalVotes": 14879,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Michael J. Finn",
+      "party": "D",
+      "votes": 9477,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Lincoln A. Blackie",
+      "party": "O",
+      "votes": 5402
+     }
+    ]
+   },
+   "6th Norfolk": {
+    "demVotes": 16540,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 16540,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "William C. Galvin",
+      "party": "D",
+      "votes": 16540,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "6th Suffolk": {
+    "demVotes": 12357,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 12357,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Russell E. Holmes",
+      "party": "D",
+      "votes": 12357,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "7th Bristol": {
+    "demVotes": 9449,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 9449,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Alan Silvia",
+      "party": "D",
+      "votes": 9449,
+      "winner": true
+     }
+    ]
+   },
+   "7th Hampden": {
+    "demVotes": 15013,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 15013,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Thomas M. Petrolati",
+      "party": "D",
+      "votes": 15013,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "7th Norfolk": {
+    "demVotes": 16844,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 16844,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Walter F. Timilty",
+      "party": "D",
+      "votes": 16844,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "7th Suffolk": {
+    "demVotes": 9561,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 9561,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Gloria L. Fox",
+      "party": "D",
+      "votes": 9561,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "8th Bristol": {
+    "demVotes": 14576,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 14576,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Paul A. Schmid III",
+      "party": "D",
+      "votes": 14576,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "8th Hampden": {
+    "demVotes": 13860,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 13860,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Joseph F. Wagner",
+      "party": "D",
+      "votes": 13860,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "8th Norfolk": {
+    "demVotes": 17576,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 17576,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Louis L. Kafka",
+      "party": "D",
+      "votes": 17576,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "8th Suffolk": {
+    "demVotes": 14844,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 14844,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Martha Marty Walz",
+      "party": "D",
+      "votes": 14844,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "9th Bristol": {
+    "demVotes": 15175,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 15175,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Christopher Markey",
+      "party": "D",
+      "votes": 15175,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "9th Hampden": {
+    "demVotes": 12134,
+    "repVotes": 0,
+    "othVotes": 2180,
+    "totalVotes": 14314,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Sean Curran",
+      "party": "D",
+      "votes": 12134,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Robert J. Underwood",
+      "party": "O",
+      "votes": 2180
+     }
+    ]
+   },
+   "9th Norfolk": {
+    "demVotes": 0,
+    "repVotes": 18091,
+    "othVotes": 0,
+    "totalVotes": 18091,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Daniel B. Winslow",
+      "party": "R",
+      "votes": 18091,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "9th Suffolk": {
+    "demVotes": 11517,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 11517,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Byron Rushing",
+      "party": "D",
+      "votes": 11517,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "10th Bristol": {
+    "demVotes": 15991,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 15991,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "William M. Straus",
+      "party": "D",
+      "votes": 15991,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "10th Hampden": {
+    "demVotes": 10136,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 10136,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Cheryl Rivera",
+      "party": "D",
+      "votes": 10136,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "10th Norfolk": {
+    "demVotes": 11850,
+    "repVotes": 9997,
+    "othVotes": 0,
+    "totalVotes": 21847,
+    "candidates": [
+     {
+      "name": "Jeffrey N. Roy",
+      "party": "D",
+      "votes": 11850,
+      "winner": true
+     },
+     {
+      "name": "Richard A. Eustis",
+      "party": "R",
+      "votes": 9997
+     }
+    ]
+   },
+   "10th Suffolk": {
+    "demVotes": 15926,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 15926,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Edward F. Coppinger",
+      "party": "D",
+      "votes": 15926,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "11th Bristol": {
+    "demVotes": 12001,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 12001,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Robert M. Koczera",
+      "party": "D",
+      "votes": 12001,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "11th Hampden": {
+    "demVotes": 10084,
+    "repVotes": 0,
+    "othVotes": 3020,
+    "totalVotes": 13104,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Benjamin Swan",
+      "party": "D",
+      "votes": 10084,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Norman W. Oliver",
+      "party": "O",
+      "votes": 3020
+     }
+    ]
+   },
+   "11th Norfolk": {
+    "demVotes": 17318,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 17318,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Paul McMurtry",
+      "party": "D",
+      "votes": 17318,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "11th Suffolk": {
+    "demVotes": 14632,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 14632,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Elizabeth A. Malia",
+      "party": "D",
+      "votes": 14632,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "12th Bristol": {
+    "demVotes": 7532,
+    "repVotes": 10251,
+    "othVotes": 0,
+    "totalVotes": 17783,
+    "candidates": [
+     {
+      "name": "Keiko M. Orrall",
+      "party": "R",
+      "votes": 10251,
+      "winner": true
+     },
+     {
+      "name": "Roger P. Brunelle Jr.",
+      "party": "D",
+      "votes": 7532
+     }
+    ]
+   },
+   "12th Hampden": {
+    "demVotes": 13271,
+    "repVotes": 5615,
+    "othVotes": 0,
+    "totalVotes": 18886,
+    "candidates": [
+     {
+      "name": "Angelo J. Puppolo Jr.",
+      "party": "D",
+      "votes": 13271,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Dennis John McCarthy",
+      "party": "R",
+      "votes": 5615
+     }
+    ]
+   },
+   "12th Norfolk": {
+    "demVotes": 12579,
+    "repVotes": 8136,
+    "othVotes": 0,
+    "totalVotes": 20715,
+    "candidates": [
+     {
+      "name": "John H. Rogers",
+      "party": "D",
+      "votes": 12579,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "James M. Stanton",
+      "party": "R",
+      "votes": 8136
+     }
+    ]
+   },
+   "12th Suffolk": {
+    "demVotes": 15443,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 15443,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Linda Dorcena Forry",
+      "party": "D",
+      "votes": 15443,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "13th Bristol": {
+    "demVotes": 12620,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 12620,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Antonio F. D. Cabral",
+      "party": "D",
+      "votes": 12620,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "13th Norfolk": {
+    "demVotes": 17531,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 17531,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Denise C. Garlick",
+      "party": "D",
+      "votes": 17531,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "13th Suffolk": {
+    "demVotes": 13744,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 13744,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Martin J. Walsh",
+      "party": "D",
+      "votes": 13744,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "14th Bristol": {
+    "demVotes": 0,
+    "repVotes": 16136,
+    "othVotes": 0,
+    "totalVotes": 16136,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Elizabeth A. Poirier",
+      "party": "R",
+      "votes": 16136,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "14th Norfolk": {
+    "demVotes": 17129,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 17129,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Alice Hanlon Peisch",
+      "party": "D",
+      "votes": 17129,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "14th Suffolk": {
+    "demVotes": 14183,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 14183,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Angelo M. Scaccia",
+      "party": "D",
+      "votes": 14183,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "15th Norfolk": {
+    "demVotes": 15033,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 15033,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Frank Israel Smizik",
+      "party": "D",
+      "votes": 15033,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "15th Suffolk": {
+    "demVotes": 14417,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 14417,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Jeffrey Sanchez",
+      "party": "D",
+      "votes": 14417,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "16th Suffolk": {
+    "demVotes": 11761,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 11761,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Kathianne Reinstein",
+      "party": "D",
+      "votes": 11761,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "17th Suffolk": {
+    "demVotes": 11267,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 11267,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Kevin G. Honan",
+      "party": "D",
+      "votes": 11267,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "18th Suffolk": {
+    "demVotes": 9557,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 9557,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Michael J. Moran",
+      "party": "D",
+      "votes": 9557,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "19th Suffolk": {
+    "demVotes": 11455,
+    "repVotes": 3301,
+    "othVotes": 0,
+    "totalVotes": 14756,
+    "candidates": [
+     {
+      "name": "Robert A. Deleo",
+      "party": "D",
+      "votes": 11455,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Paul A. Caruccio",
+      "party": "R",
+      "votes": 3301
+     }
+    ]
+   },
+   "1st Franklin": {
+    "demVotes": 20002,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 20002,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Stephen Kulik",
+      "party": "D",
+      "votes": 20002,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "1st Plymouth": {
+    "demVotes": 0,
+    "repVotes": 17926,
+    "othVotes": 0,
+    "totalVotes": 17926,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Vinny M. Demacedo",
+      "party": "R",
+      "votes": 17926,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "2nd Franklin": {
+    "demVotes": 8296,
+    "repVotes": 8099,
+    "othVotes": 1916,
+    "totalVotes": 18311,
+    "candidates": [
+     {
+      "name": "Denise Andrews",
+      "party": "D",
+      "votes": 8296,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Susannah M. Whipps Lee",
+      "party": "R",
+      "votes": 8099
+     },
+     {
+      "name": "Richard F. Schober Jr.",
+      "party": "O",
+      "votes": 1916
+     }
+    ]
+   },
+   "2nd Plymouth": {
+    "demVotes": 0,
+    "repVotes": 15996,
+    "othVotes": 0,
+    "totalVotes": 15996,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Susan Williams Gifford",
+      "party": "R",
+      "votes": 15996,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "3rd Plymouth": {
+    "demVotes": 18942,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 18942,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Garrett J. Bradley",
+      "party": "D",
+      "votes": 18942,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "4th Plymouth": {
+    "demVotes": 16128,
+    "repVotes": 7450,
+    "othVotes": 0,
+    "totalVotes": 23578,
+    "candidates": [
+     {
+      "name": "James M. Cantwell",
+      "party": "D",
+      "votes": 16128,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Stephen W. Coulter",
+      "party": "R",
+      "votes": 7450
+     }
+    ]
+   },
+   "5th Plymouth": {
+    "demVotes": 12965,
+    "repVotes": 9438,
+    "othVotes": 0,
+    "totalVotes": 22403,
+    "candidates": [
+     {
+      "name": "Rhonda L. Nyman",
+      "party": "D",
+      "votes": 12965,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Korey M. Welch",
+      "party": "R",
+      "votes": 9438
+     }
+    ]
+   },
+   "6th Plymouth": {
+    "demVotes": 12433,
+    "repVotes": 10144,
+    "othVotes": 0,
+    "totalVotes": 22577,
+    "candidates": [
+     {
+      "name": "Josh S. Cutler",
+      "party": "D",
+      "votes": 12433,
+      "winner": true
+     },
+     {
+      "name": "Karen E. Barry",
+      "party": "R",
+      "votes": 10144
+     }
+    ]
+   },
+   "7th Plymouth": {
+    "demVotes": 9232,
+    "repVotes": 10942,
+    "othVotes": 0,
+    "totalVotes": 20174,
+    "candidates": [
+     {
+      "name": "Geoff Diehl",
+      "party": "R",
+      "votes": 10942,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Robert L. Toomey Jr.",
+      "party": "D",
+      "votes": 9232
+     }
+    ]
+   },
+   "8th Plymouth": {
+    "demVotes": 8463,
+    "repVotes": 9287,
+    "othVotes": 0,
+    "totalVotes": 17750,
+    "candidates": [
+     {
+      "name": "Angelo L. Demilia",
+      "party": "R",
+      "votes": 9287,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Marilee Kenney Hunt",
+      "party": "D",
+      "votes": 8463
+     }
+    ]
+   },
+   "9th Plymouth": {
+    "demVotes": 10474,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 10474,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Michael D. Brady",
+      "party": "D",
+      "votes": 10474,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "10th Plymouth": {
+    "demVotes": 13687,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 13687,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Christine E. Canavan",
+      "party": "D",
+      "votes": 13687,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "11th Plymouth": {
+    "demVotes": 11422,
+    "repVotes": 6630,
+    "othVotes": 0,
+    "totalVotes": 18052,
+    "candidates": [
+     {
+      "name": "Claire D. Cronin",
+      "party": "D",
+      "votes": 11422,
+      "winner": true
+     },
+     {
+      "name": "Daniel J. Murphy",
+      "party": "R",
+      "votes": 6630
+     }
+    ]
+   },
+   "12th Plymouth": {
+    "demVotes": 13436,
+    "repVotes": 8053,
+    "othVotes": 0,
+    "totalVotes": 21489,
+    "candidates": [
+     {
+      "name": "Thomas J. Calter III",
+      "party": "D",
+      "votes": 13436,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Debra A. Betz",
+      "party": "R",
+      "votes": 8053
+     }
+    ]
+   },
+   "1st Berkshire": {
+    "demVotes": 15705,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 15705,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Gailanne M. Cariddi",
+      "party": "D",
+      "votes": 15705,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "1st Hampshire": {
+    "demVotes": 19090,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 19090,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Peter V. Kocot",
+      "party": "D",
+      "votes": 19090,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "1st Middlesex": {
+    "demVotes": 0,
+    "repVotes": 17592,
+    "othVotes": 0,
+    "totalVotes": 17592,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Sheila C. Harrington",
+      "party": "R",
+      "votes": 17592,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "1st Worcester": {
+    "demVotes": 0,
+    "repVotes": 18218,
+    "othVotes": 0,
+    "totalVotes": 18218,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Kimberly N. Ferguson",
+      "party": "R",
+      "votes": 18218,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "2nd Berkshire": {
+    "demVotes": 16917,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 16917,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Paul W. Mark",
+      "party": "D",
+      "votes": 16917,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "2nd Hampshire": {
+    "demVotes": 17881,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 17881,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "John W. Scibak",
+      "party": "D",
+      "votes": 17881,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "2nd Middlesex": {
+    "demVotes": 15043,
+    "repVotes": 8065,
+    "othVotes": 0,
+    "totalVotes": 23108,
+    "candidates": [
+     {
+      "name": "James Arciero",
+      "party": "D",
+      "votes": 15043,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Valerie A. Wormell",
+      "party": "R",
+      "votes": 8065
+     }
+    ]
+   },
+   "2nd Worcester": {
+    "demVotes": 8528,
+    "repVotes": 8194,
+    "othVotes": 0,
+    "totalVotes": 16722,
+    "candidates": [
+     {
+      "name": "Jonathan D. Zlotnik",
+      "party": "D",
+      "votes": 8528,
+      "winner": true
+     },
+     {
+      "name": "Richard Bastien",
+      "party": "R",
+      "votes": 8194,
+      "incumbent": true
+     }
+    ]
+   },
+   "3rd Berkshire": {
+    "demVotes": 14419,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 14419,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Tricia Farley-Bouvier",
+      "party": "D",
+      "votes": 14419,
+      "winner": true
+     }
+    ]
+   },
+   "3rd Hampshire": {
+    "demVotes": 15365,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 15365,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Ellen Story",
+      "party": "D",
+      "votes": 15365,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "3rd Middlesex": {
+    "demVotes": 14074,
+    "repVotes": 7865,
+    "othVotes": 0,
+    "totalVotes": 21939,
+    "candidates": [
+     {
+      "name": "Kate Hogan",
+      "party": "D",
+      "votes": 14074,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Chuck S. Kuniewich Jr.",
+      "party": "R",
+      "votes": 7865
+     }
+    ]
+   },
+   "3rd Worcester": {
+    "demVotes": 12835,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 12835,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Stephen L. Dinatale",
+      "party": "D",
+      "votes": 12835,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "4th Berkshire": {
+    "demVotes": 16670,
+    "repVotes": 0,
+    "othVotes": 3624,
+    "totalVotes": 20294,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "William Pignatelli",
+      "party": "D",
+      "votes": 16670,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Lee Scott Laugenour",
+      "party": "O",
+      "votes": 3624
+     }
+    ]
+   },
+   "4th Middlesex": {
+    "demVotes": 9135,
+    "repVotes": 8921,
+    "othVotes": 0,
+    "totalVotes": 18056,
+    "candidates": [
+     {
+      "name": "Danielle W. Gregoire",
+      "party": "D",
+      "votes": 9135,
+      "winner": true
+     },
+     {
+      "name": "Steven L. Levy",
+      "party": "R",
+      "votes": 8921,
+      "incumbent": true
+     }
+    ]
+   },
+   "4th Worcester": {
+    "demVotes": 10346,
+    "repVotes": 7743,
+    "othVotes": 0,
+    "totalVotes": 18089,
+    "candidates": [
+     {
+      "name": "Dennis A. Rosa",
+      "party": "D",
+      "votes": 10346,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Justin A. Brooks",
+      "party": "R",
+      "votes": 7743
+     }
+    ]
+   },
+   "5th Middlesex": {
+    "demVotes": 14818,
+    "repVotes": 8103,
+    "othVotes": 0,
+    "totalVotes": 22921,
+    "candidates": [
+     {
+      "name": "David Paul Linsky",
+      "party": "D",
+      "votes": 14818,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "William J. Callahan",
+      "party": "R",
+      "votes": 8103
+     }
+    ]
+   },
+   "5th Worcester": {
+    "demVotes": 14063,
+    "repVotes": 6113,
+    "othVotes": 0,
+    "totalVotes": 20176,
+    "candidates": [
+     {
+      "name": "Anne M. Gobi",
+      "party": "D",
+      "votes": 14063,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Jason M. Petraitis",
+      "party": "R",
+      "votes": 6113
+     }
+    ]
+   },
+   "6th Middlesex": {
+    "demVotes": 14931,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 14931,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Chris Walsh",
+      "party": "D",
+      "votes": 14931,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "6th Worcester": {
+    "demVotes": 7761,
+    "repVotes": 9676,
+    "othVotes": 0,
+    "totalVotes": 17437,
+    "candidates": [
+     {
+      "name": "Peter J. Durant",
+      "party": "R",
+      "votes": 9676,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Kathleen Walker",
+      "party": "D",
+      "votes": 7761
+     }
+    ]
+   },
+   "7th Middlesex": {
+    "demVotes": 10054,
+    "repVotes": 4083,
+    "othVotes": 0,
+    "totalVotes": 14137,
+    "candidates": [
+     {
+      "name": "Tom Sannicandro",
+      "party": "D",
+      "votes": 10054,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Jon Andrew Fetherston",
+      "party": "R",
+      "votes": 4083
+     }
+    ]
+   },
+   "7th Worcester": {
+    "demVotes": 0,
+    "repVotes": 15489,
+    "othVotes": 0,
+    "totalVotes": 15489,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Paul K. Frost",
+      "party": "R",
+      "votes": 15489,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "8th Middlesex": {
+    "demVotes": 14141,
+    "repVotes": 8903,
+    "othVotes": 0,
+    "totalVotes": 23044,
+    "candidates": [
+     {
+      "name": "Carolyn C. Dykema",
+      "party": "D",
+      "votes": 14141,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Martin A. Lamb",
+      "party": "R",
+      "votes": 8903
+     }
+    ]
+   },
+   "8th Worcester": {
+    "demVotes": 9976,
+    "repVotes": 10487,
+    "othVotes": 0,
+    "totalVotes": 20463,
+    "candidates": [
+     {
+      "name": "Kevin J. Kuros",
+      "party": "R",
+      "votes": 10487,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Robert J. Dubois",
+      "party": "D",
+      "votes": 9976
+     }
+    ]
+   },
+   "9th Middlesex": {
+    "demVotes": 15821,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 15821,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Thomas M. Stanley",
+      "party": "D",
+      "votes": 15821,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "9th Worcester": {
+    "demVotes": 0,
+    "repVotes": 16543,
+    "othVotes": 0,
+    "totalVotes": 16543,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "George N. Peterson Jr.",
+      "party": "R",
+      "votes": 16543,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "10th Middlesex": {
+    "demVotes": 10479,
+    "repVotes": 3310,
+    "othVotes": 0,
+    "totalVotes": 13789,
+    "candidates": [
+     {
+      "name": "John J. Lawn Jr.",
+      "party": "D",
+      "votes": 10479,
+      "winner": true
+     },
+     {
+      "name": "Francis Xavier Stanton III",
+      "party": "R",
+      "votes": 3310
+     }
+    ]
+   },
+   "10th Worcester": {
+    "demVotes": 16234,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 16234,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "John V. Fernandes",
+      "party": "D",
+      "votes": 16234,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "11th Middlesex": {
+    "demVotes": 14329,
+    "repVotes": 4935,
+    "othVotes": 0,
+    "totalVotes": 19264,
+    "candidates": [
+     {
+      "name": "Kay S. Khan",
+      "party": "D",
+      "votes": 14329,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Greer Tan Swiston",
+      "party": "R",
+      "votes": 4935
+     }
+    ]
+   },
+   "11th Worcester": {
+    "demVotes": 0,
+    "repVotes": 16572,
+    "othVotes": 0,
+    "totalVotes": 16572,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Matthew A. Beaton",
+      "party": "R",
+      "votes": 16572,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "12th Middlesex": {
+    "demVotes": 15923,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 15923,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Ruth B. Balser",
+      "party": "D",
+      "votes": 15923,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "12th Worcester": {
+    "demVotes": 15859,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 15859,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Harold P. Naughton Jr.",
+      "party": "D",
+      "votes": 15859,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "13th Middlesex": {
+    "demVotes": 16734,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 16734,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Thomas P. Conroy",
+      "party": "D",
+      "votes": 16734,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "13th Worcester": {
+    "demVotes": 12019,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 12019,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "John J. Mahoney",
+      "party": "D",
+      "votes": 12019,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "14th Middlesex": {
+    "demVotes": 14869,
+    "repVotes": 7866,
+    "othVotes": 0,
+    "totalVotes": 22735,
+    "candidates": [
+     {
+      "name": "Cory Atkins",
+      "party": "D",
+      "votes": 14869,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Michael J. Benn",
+      "party": "R",
+      "votes": 7866
+     }
+    ]
+   },
+   "14th Worcester": {
+    "demVotes": 9914,
+    "repVotes": 4863,
+    "othVotes": 1420,
+    "totalVotes": 16197,
+    "candidates": [
+     {
+      "name": "James J. Oday",
+      "party": "D",
+      "votes": 9914,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "William J. McCarthy",
+      "party": "R",
+      "votes": 4863
+     },
+     {
+      "name": "Winthrop E. Handy",
+      "party": "O",
+      "votes": 1420
+     }
+    ]
+   },
+   "15th Middlesex": {
+    "demVotes": 18138,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 18138,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Jay R. Kaufman",
+      "party": "D",
+      "votes": 18138,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "15th Worcester": {
+    "demVotes": 7654,
+    "repVotes": 2489,
+    "othVotes": 0,
+    "totalVotes": 10143,
+    "candidates": [
+     {
+      "name": "Mary S. Keefe",
+      "party": "D",
+      "votes": 7654,
+      "winner": true
+     },
+     {
+      "name": "Brian J. Omalley",
+      "party": "R",
+      "votes": 2489
+     }
+    ]
+   },
+   "16th Middlesex": {
+    "demVotes": 13382,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 13382,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Thomas A. Golden Jr.",
+      "party": "D",
+      "votes": 13382,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "16th Worcester": {
+    "demVotes": 9287,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 9287,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "John P. Fresolo",
+      "party": "D",
+      "votes": 9287,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "17th Middlesex": {
+    "demVotes": 10246,
+    "repVotes": 3096,
+    "othVotes": 0,
+    "totalVotes": 13342,
+    "candidates": [
+     {
+      "name": "David M. Nangle",
+      "party": "D",
+      "votes": 10246,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Martin D. Burke",
+      "party": "R",
+      "votes": 3096
+     }
+    ]
+   },
+   "17th Worcester": {
+    "demVotes": 10595,
+    "repVotes": 3230,
+    "othVotes": 0,
+    "totalVotes": 13825,
+    "candidates": [
+     {
+      "name": "John J. Binienda Sr.",
+      "party": "D",
+      "votes": 10595,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "William G. Lebeau",
+      "party": "R",
+      "votes": 3230
+     }
+    ]
+   },
+   "18th Middlesex": {
+    "demVotes": 8595,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 8595,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Kevin J. Murphy",
+      "party": "D",
+      "votes": 8595,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "18th Worcester": {
+    "demVotes": 5732,
+    "repVotes": 13411,
+    "othVotes": 0,
+    "totalVotes": 19143,
+    "candidates": [
+     {
+      "name": "Ryan C. Fattman",
+      "party": "R",
+      "votes": 13411,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Donald D. Bourque",
+      "party": "D",
+      "votes": 5732
+     }
+    ]
+   },
+   "19th Middlesex": {
+    "demVotes": 15755,
+    "repVotes": 5676,
+    "othVotes": 0,
+    "totalVotes": 21431,
+    "candidates": [
+     {
+      "name": "James R. Miceli",
+      "party": "D",
+      "votes": 15755,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Douglas W. Sears",
+      "party": "R",
+      "votes": 5676
+     }
+    ]
+   },
+   "1st Barnstable": {
+    "demVotes": 19389,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 19389,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Cleon H. Turner",
+      "party": "D",
+      "votes": 19389,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "20th Middlesex": {
+    "demVotes": 0,
+    "repVotes": 19539,
+    "othVotes": 0,
+    "totalVotes": 19539,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Bradley H. Jones Jr.",
+      "party": "R",
+      "votes": 19539,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "21st Middlesex": {
+    "demVotes": 11802,
+    "repVotes": 9549,
+    "othVotes": 0,
+    "totalVotes": 21351,
+    "candidates": [
+     {
+      "name": "Kenneth I. Gordon",
+      "party": "D",
+      "votes": 11802,
+      "winner": true
+     },
+     {
+      "name": "Walter Zenkin",
+      "party": "R",
+      "votes": 9549
+     }
+    ]
+   },
+   "22nd Middlesex": {
+    "demVotes": 0,
+    "repVotes": 11368,
+    "othVotes": 7328,
+    "totalVotes": 18696,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Marc T. Lombardo Jr.",
+      "party": "R",
+      "votes": 11368,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "James F. Odonnell Jr.",
+      "party": "O",
+      "votes": 7328
+     }
+    ]
+   },
+   "23rd Middlesex": {
+    "demVotes": 19077,
+    "repVotes": 4374,
+    "othVotes": 0,
+    "totalVotes": 23451,
+    "candidates": [
+     {
+      "name": "Sean Garballey",
+      "party": "D",
+      "votes": 19077,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Joseph J. Monju",
+      "party": "R",
+      "votes": 4374
+     }
+    ]
+   },
+   "24th Middlesex": {
+    "demVotes": 12633,
+    "repVotes": 4448,
+    "othVotes": 4898,
+    "totalVotes": 21979,
+    "candidates": [
+     {
+      "name": "David M. Rogers",
+      "party": "D",
+      "votes": 12633,
+      "winner": true
+     },
+     {
+      "name": "James F. Gammill",
+      "party": "O",
+      "votes": 4898
+     },
+     {
+      "name": "Tommasina Anne Olson",
+      "party": "R",
+      "votes": 4448
+     }
+    ]
+   },
+   "25th Middlesex": {
+    "demVotes": 15453,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 15453,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Marjorie C. Decker",
+      "party": "D",
+      "votes": 15453,
+      "winner": true
+     }
+    ]
+   },
+   "26th Middlesex": {
+    "demVotes": 10898,
+    "repVotes": 1021,
+    "othVotes": 4010,
+    "totalVotes": 15929,
+    "candidates": [
+     {
+      "name": "Timothy J. Toomey Jr.",
+      "party": "D",
+      "votes": 10898,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Mike Connolly",
+      "party": "O",
+      "votes": 4010
+     },
+     {
+      "name": "Thomas Michael Vasconcelos",
+      "party": "R",
+      "votes": 1021
+     }
+    ]
+   },
+   "27th Middlesex": {
+    "demVotes": 16843,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 16843,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Denise Provost",
+      "party": "D",
+      "votes": 16843,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "28th Middlesex": {
+    "demVotes": 9597,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 9597,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Stephen Stat Smith",
+      "party": "D",
+      "votes": 9597,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "29th Middlesex": {
+    "demVotes": 17742,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 17742,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Jonathan Hecht",
+      "party": "D",
+      "votes": 17742,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "2nd Barnstable": {
+    "demVotes": 15568,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 15568,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Brian R. Mannal",
+      "party": "D",
+      "votes": 15568,
+      "winner": true
+     }
+    ]
+   },
+   "30th Middlesex": {
+    "demVotes": 15567,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 15567,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "James J. Dwyer",
+      "party": "D",
+      "votes": 15567,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "31st Middlesex": {
+    "demVotes": 13989,
+    "repVotes": 9388,
+    "othVotes": 0,
+    "totalVotes": 23377,
+    "candidates": [
+     {
+      "name": "Jason M. Lewis",
+      "party": "D",
+      "votes": 13989,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "George Georgountzos",
+      "party": "R",
+      "votes": 9388
+     }
+    ]
+   },
+   "32nd Middlesex": {
+    "demVotes": 16427,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 16427,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Paul Brodeur",
+      "party": "D",
+      "votes": 16427,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "33rd Middlesex": {
+    "demVotes": 10730,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 10730,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Christopher G. Fallon",
+      "party": "D",
+      "votes": 10730,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "34th Middlesex": {
+    "demVotes": 13842,
+    "repVotes": 2595,
+    "othVotes": 0,
+    "totalVotes": 16437,
+    "candidates": [
+     {
+      "name": "Carl M. Sciortino Jr.",
+      "party": "D",
+      "votes": 13842,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "David M. Rajczewski",
+      "party": "R",
+      "votes": 2595
+     }
+    ]
+   },
+   "35th Middlesex": {
+    "demVotes": 14305,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 14305,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Paul J. Donato",
+      "party": "D",
+      "votes": 14305,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "36th Middlesex": {
+    "demVotes": 12076,
+    "repVotes": 8543,
+    "othVotes": 0,
+    "totalVotes": 20619,
+    "candidates": [
+     {
+      "name": "Colleen M. Garry",
+      "party": "D",
+      "votes": 12076,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Cathy Richardson",
+      "party": "R",
+      "votes": 8543
+     }
+    ]
+   },
+   "37th Middlesex": {
+    "demVotes": 16701,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 16701,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Jennifer E. Benson",
+      "party": "D",
+      "votes": 16701,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "3rd Barnstable": {
+    "demVotes": 0,
+    "repVotes": 17724,
+    "othVotes": 0,
+    "totalVotes": 17724,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "David T. Vieira",
+      "party": "R",
+      "votes": 17724,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "4th Barnstable": {
+    "demVotes": 22502,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 22502,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Sarah K. Peake",
+      "party": "D",
+      "votes": 22502,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "5th Barnstable": {
+    "demVotes": 9747,
+    "repVotes": 12483,
+    "othVotes": 0,
+    "totalVotes": 22230,
+    "candidates": [
+     {
+      "name": "Randy Hunt",
+      "party": "R",
+      "votes": 12483,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "R. Patrick Ellis",
+      "party": "D",
+      "votes": 9747
+     }
+    ]
+   },
+   "Barnstable-Dukes-Nantucket": {
+    "demVotes": 20070,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 20070,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Timothy R. Madden",
+      "party": "D",
+      "votes": 20070,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   }
+  }
+ },
+ "senate": {
+  "source": "Klarner SLERS 1967-2022",
+  "note": "8 district key(s) could not be matched to the boundary data's naming",
+  "districts": {
+   "Hampden": {
+    "demVotes": 44180,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 44180,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "James T. Welch",
+      "party": "D",
+      "votes": 44180,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "First Essex": {
+    "demVotes": 36405,
+    "repVotes": 26654,
+    "othVotes": 16228,
+    "totalVotes": 79287,
+    "candidates": [
+     {
+      "name": "Kathleen A. Oconnor Ives",
+      "party": "D",
+      "votes": 36405,
+      "winner": true
+     },
+     {
+      "name": "Shaun P. Toohey",
+      "party": "R",
+      "votes": 26654
+     },
+     {
+      "name": "Paul A. Magliocchetti",
+      "party": "O",
+      "votes": 12870
+     },
+     {
+      "name": "James M. Kelcourse",
+      "party": "O",
+      "votes": 3358
+     }
+    ]
+   },
+   "Third Essex": {
+    "demVotes": 56936,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 56936,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Thomas M. McGee",
+      "party": "D",
+      "votes": 56936,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "Second Essex": {
+    "demVotes": 56088,
+    "repVotes": 23185,
+    "othVotes": 0,
+    "totalVotes": 79273,
+    "candidates": [
+     {
+      "name": "Joan B. Lovely",
+      "party": "D",
+      "votes": 56088,
+      "winner": true
+     },
+     {
+      "name": "Richard A. Jolitz",
+      "party": "R",
+      "votes": 23185
+     }
+    ]
+   },
+   "First Suffolk": {
+    "demVotes": 54191,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 54191,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "John Hart",
+      "party": "D",
+      "votes": 54191,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "Second Suffolk": {
+    "demVotes": 54886,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 54886,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Sonia Rosa Chang-Diaz",
+      "party": "D",
+      "votes": 54886,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "Fifth Middlesex": {
+    "demVotes": 58256,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 58256,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Katherine M. Clark",
+      "party": "D",
+      "votes": 58256,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "First Middlesex": {
+    "demVotes": 44177,
+    "repVotes": 17884,
+    "othVotes": 0,
+    "totalVotes": 62061,
+    "candidates": [
+     {
+      "name": "Eileen M. Donoghue",
+      "party": "D",
+      "votes": 44177,
+      "winner": true
+     },
+     {
+      "name": "James J. Buba",
+      "party": "R",
+      "votes": 17884
+     }
+    ]
+   },
+   "First Worcester": {
+    "demVotes": 52477,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 52477,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Harriette L. Chandler",
+      "party": "D",
+      "votes": 52477,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "Third Middlesex": {
+    "demVotes": 49213,
+    "repVotes": 32003,
+    "othVotes": 0,
+    "totalVotes": 81216,
+    "candidates": [
+     {
+      "name": "Michael J. Barrett",
+      "party": "D",
+      "votes": 49213,
+      "winner": true
+     },
+     {
+      "name": "Sandi Martinez",
+      "party": "R",
+      "votes": 32003
+     }
+    ]
+   },
+   "plymouthnorfolk": {
+    "demVotes": 28579,
+    "repVotes": 61686,
+    "othVotes": 0,
+    "totalVotes": 90265,
+    "candidates": [
+     {
+      "name": "Robert L. Hedlund Jr.",
+      "party": "R",
+      "votes": 61686,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Genevieve S. Davis",
+      "party": "D",
+      "votes": 28579
+     }
+    ]
+   },
+   "Cape and Islands": {
+    "demVotes": 80236,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 80236,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Daniel A. Wolf",
+      "party": "D",
+      "votes": 80236,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "Fourth Middlesex": {
+    "demVotes": 56100,
+    "repVotes": 26210,
+    "othVotes": 0,
+    "totalVotes": 82310,
+    "candidates": [
+     {
+      "name": "Kenneth J. Donnelly",
+      "party": "D",
+      "votes": 56100,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Gerry C. Dembrowski",
+      "party": "R",
+      "votes": 26210
+     }
+    ]
+   },
+   "Second Middlesex": {
+    "demVotes": 66267,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 66267,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Patricia D. Jehlen",
+      "party": "D",
+      "votes": 66267,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "Second Worcester": {
+    "demVotes": 48609,
+    "repVotes": 22949,
+    "othVotes": 0,
+    "totalVotes": 71558,
+    "candidates": [
+     {
+      "name": "Michael O. Moore",
+      "party": "D",
+      "votes": 48609,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Stephen R. Simonian",
+      "party": "R",
+      "votes": 22949
+     }
+    ]
+   },
+   "worcesternorfolk": {
+    "demVotes": 59561,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 59561,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Richard T. Moore",
+      "party": "D",
+      "votes": 59561,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "plymouthbristol-1": {
+    "demVotes": 61506,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 61506,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Marc R. Pacheco",
+      "party": "D",
+      "votes": 61506,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "plymouthbristol-2": {
+    "demVotes": 53717,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 53717,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Thomas P. Kennedy",
+      "party": "D",
+      "votes": 53717,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "Bristol and Norfolk": {
+    "demVotes": 47333,
+    "repVotes": 28354,
+    "othVotes": 0,
+    "totalVotes": 75687,
+    "candidates": [
+     {
+      "name": "James E. Timilty",
+      "party": "D",
+      "votes": 47333,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Jeffrey Robert Bailey",
+      "party": "R",
+      "votes": 28354
+     }
+    ]
+   },
+   "Norfolk and Suffolk": {
+    "demVotes": 60699,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 60699,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Michael F. Rush",
+      "party": "D",
+      "votes": 60699,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "Norfolk and Plymouth": {
+    "demVotes": 56518,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 56518,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "John F. Keenan",
+      "party": "D",
+      "votes": 56518,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "Middlesex and Suffolk": {
+    "demVotes": 47586,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 47586,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Sal N. di Domenico",
+      "party": "D",
+      "votes": 47586,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "norfolkbristolplymouth": {
+    "demVotes": 64019,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 64019,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Brian A. Joyce",
+      "party": "D",
+      "votes": 64019,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "Middlesex and Worcester": {
+    "demVotes": 52922,
+    "repVotes": 28797,
+    "othVotes": 0,
+    "totalVotes": 81719,
+    "candidates": [
+     {
+      "name": "James B. Eldridge",
+      "party": "D",
+      "votes": 52922,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Dean J. Cavaretta",
+      "party": "R",
+      "votes": 28797
+     }
+    ]
+   },
+   "Plymouth and Barnstable": {
+    "demVotes": 49723,
+    "repVotes": 35776,
+    "othVotes": 0,
+    "totalVotes": 85499,
+    "candidates": [
+     {
+      "name": "Therese Murray",
+      "party": "D",
+      "votes": 49723,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Thomas F. Keyes",
+      "party": "R",
+      "votes": 35776
+     }
+    ]
+   },
+   "Worcester and Middlesex": {
+    "demVotes": 55228,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 55228,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Jennifer L. Flanagan",
+      "party": "D",
+      "votes": 55228,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "norfolkbristolmiddlesex": {
+    "demVotes": 0,
+    "repVotes": 60885,
+    "othVotes": 0,
+    "totalVotes": 60885,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Richard J. Ross",
+      "party": "R",
+      "votes": 60885,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "First Essex and Middlesex": {
+    "demVotes": 0,
+    "repVotes": 78386,
+    "othVotes": 0,
+    "totalVotes": 78386,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Bruce E. Tarr",
+      "party": "R",
+      "votes": 78386,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "First Bristol and Plymouth": {
+    "demVotes": 53169,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 53169,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Michael J. Rodrigues",
+      "party": "D",
+      "votes": 53169,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "Second Essex and Middlesex": {
+    "demVotes": 44394,
+    "repVotes": 23716,
+    "othVotes": 0,
+    "totalVotes": 68110,
+    "candidates": [
+     {
+      "name": "Barry R. Finegold",
+      "party": "D",
+      "votes": 44394,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Paul Adams",
+      "party": "R",
+      "votes": 23716
+     }
+    ]
+   },
+   "First Hampden and Hampshire": {
+    "demVotes": 59213,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 59213,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Gale D. Candaras",
+      "party": "D",
+      "votes": 59213,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "First Middlesex and Norfolk": {
+    "demVotes": 61397,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 61397,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Cynthia Stone Creem",
+      "party": "D",
+      "votes": 61397,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "First Suffolk and Middlesex": {
+    "demVotes": 45230,
+    "repVotes": 10199,
+    "othVotes": 0,
+    "totalVotes": 55429,
+    "candidates": [
+     {
+      "name": "Anthony W. Petruccelli",
+      "party": "D",
+      "votes": 45230,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Thomas J. Dooley III",
+      "party": "R",
+      "votes": 10199
+     }
+    ]
+   },
+   "Second Bristol and Plymouth": {
+    "demVotes": 55059,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 55059,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Mark C. Montigny",
+      "party": "D",
+      "votes": 55059,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "Hampshire-Franklin-Worcester": {
+    "demVotes": 66072,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 66072,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Stanley C. Rosenberg",
+      "party": "D",
+      "votes": 66072,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "Second Hampden and Hampshire": {
+    "demVotes": 0,
+    "repVotes": 54649,
+    "othVotes": 0,
+    "totalVotes": 54649,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Michael R. Knapik",
+      "party": "R",
+      "votes": 54649,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "Second Middlesex and Norfolk": {
+    "demVotes": 57863,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 57863,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Karen E. Spilka",
+      "party": "D",
+      "votes": 57863,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "Second Suffolk and Middlesex": {
+    "demVotes": 45852,
+    "repVotes": 14190,
+    "othVotes": 0,
+    "totalVotes": 60042,
+    "candidates": [
+     {
+      "name": "William N. Brownsberger",
+      "party": "D",
+      "votes": 45852,
+      "winner": true
+     },
+     {
+      "name": "Steven W. Aylward",
+      "party": "R",
+      "votes": 14190
+     }
+    ]
+   },
+   "berkshirehampshirefranklinhampden": {
+    "demVotes": 64679,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 64679,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Benjamin B. Downing",
+      "party": "D",
+      "votes": 64679,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "worcesterhampdenhampshiremiddlesex": {
+    "demVotes": 63777,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 63777,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Stephen M. Brewer",
+      "party": "D",
+      "votes": 63777,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   }
+  }
+ }
+}

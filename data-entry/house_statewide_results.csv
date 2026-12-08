@@ -55,13 +55,6 @@ district_id,district_name,state_abbr,state_name,year,race,dem_pct,rep_pct,margin
 105,AL-05,AL,Alabama,2016,Senate,32.8,67,34.2,"101,600","207,205","105,605","309,307"
 106,AL-06,AL,Alabama,2016,Senate,27,72.8,45.8,"89,586","241,398","151,812","331,607"
 107,AL-07,AL,Alabama,2016,Senate,69.2,30.7,-38.5,"200,106","88,721","-111,385","289,138"
-101,AL-01,AL,Alabama,2014,Governor,,,,,,,
-102,AL-02,AL,Alabama,2014,Governor,,,,,,,
-103,AL-03,AL,Alabama,2014,Governor,,,,,,,
-104,AL-04,AL,Alabama,2014,Governor,,,,,,,
-105,AL-05,AL,Alabama,2014,Governor,,,,,,,
-106,AL-06,AL,Alabama,2014,Governor,,,,,,,
-107,AL-07,AL,Alabama,2014,Governor,,,,,,,
 201,AK-01,AK,Alaska,2024,President,41.4,54.5,13.1,140026,184458,44432,338177
 201,AK-01,AK,Alaska,2022,Governor,24.21,50.29,26.08,63851,132632,68781,263752
 201,AK-01,AK,Alaska,2022,Senate,10.37,43.37,33.00,27145,113495,86350,261705
@@ -160,15 +153,6 @@ district_id,district_name,state_abbr,state_name,year,race,dem_pct,rep_pct,margin
 407,AZ-07,AZ,Arizona,2016,Senate,62.3,32.1,-30.2,"102,143","52,694","-49,449","163,901"
 408,AZ-08,AZ,Arizona,2016,Senate,32.7,60.7,28,"106,452","197,488","91,036","325,573"
 409,AZ-09,AZ,Arizona,2016,Senate,46.6,47.8,1.2,"132,760","136,137","3,377","284,612"
-401,AZ-01,AZ,Arizona,2014,Governor,,,,,,,
-402,AZ-02,AZ,Arizona,2014,Governor,,,,,,,
-403,AZ-03,AZ,Arizona,2014,Governor,,,,,,,
-404,AZ-04,AZ,Arizona,2014,Governor,,,,,,,
-405,AZ-05,AZ,Arizona,2014,Governor,,,,,,,
-406,AZ-06,AZ,Arizona,2014,Governor,,,,,,,
-407,AZ-07,AZ,Arizona,2014,Governor,,,,,,,
-408,AZ-08,AZ,Arizona,2014,Governor,,,,,,,
-409,AZ-09,AZ,Arizona,2014,Governor,,,,,,,
 501,AR-01,AR,Arkansas,2024,President,26.4,71.7,45.3,72183,196035,123852,273446
 502,AR-02,AR,Arkansas,2024,President,41.0,56.6,15.5,131089,180710,49621,319500
 503,AR-03,AR,Arkansas,2024,President,36.2,61.1,24.9,112073,189161,77088,309672
@@ -201,10 +185,6 @@ district_id,district_name,state_abbr,state_name,year,race,dem_pct,rep_pct,margin
 502,AR-02,AR,Arkansas,2016,Senate,44.7,51.4,6.7,"135,698","156,193","20,495","303,598"
 503,AR-03,AR,Arkansas,2016,Senate,31.5,63.9,32.4,"90,815","184,619","93,804","288,732"
 504,AR-04,AR,Arkansas,2016,Senate,34.6,61.7,27.1,"90,949","162,307","71,358","262,919"
-501,AR-01,AR,Arkansas,2014,Governor,,,,,,,
-502,AR-02,AR,Arkansas,2014,Governor,,,,,,,
-503,AR-03,AR,Arkansas,2014,Governor,,,,,,,
-504,AR-04,AR,Arkansas,2014,Governor,,,,,,,
 601,CA-01,CA,California,2024,President,36.1,61.1,25,"118,071","199,592","81,521","326,816"
 602,CA-02,CA,California,2024,President,70.9,25.7,-45.2,"276,666","100,337","-176,329","390,252"
 603,CA-03,CA,California,2024,President,46.5,50.3,3.8,"201,872","218,348","16,476","433,846"
@@ -678,59 +658,6 @@ district_id,district_name,state_abbr,state_name,year,race,dem_pct,rep_pct,margin
 651,CA-51,CA,California,2016,Senate,43.4,56.6,13.2,"81,483","106,401","24,918","187,884"
 652,CA-52,CA,California,2016,Senate,63.5,36.5,-27.0,"172,659","99,114","-73,545","271,773"
 653,CA-53,CA,California,2016,Senate,60.0,40.0,-20.0,"161,173","107,371","-53,802","268,544"
-601,CA-01,CA,California,2014,Governor,,,,,,,
-602,CA-02,CA,California,2014,Governor,,,,,,,
-603,CA-03,CA,California,2014,Governor,,,,,,,
-604,CA-04,CA,California,2014,Governor,,,,,,,
-605,CA-05,CA,California,2014,Governor,,,,,,,
-606,CA-06,CA,California,2014,Governor,,,,,,,
-607,CA-07,CA,California,2014,Governor,,,,,,,
-608,CA-08,CA,California,2014,Governor,,,,,,,
-609,CA-09,CA,California,2014,Governor,,,,,,,
-610,CA-10,CA,California,2014,Governor,,,,,,,
-611,CA-11,CA,California,2014,Governor,,,,,,,
-612,CA-12,CA,California,2014,Governor,,,,,,,
-613,CA-13,CA,California,2014,Governor,,,,,,,
-614,CA-14,CA,California,2014,Governor,,,,,,,
-615,CA-15,CA,California,2014,Governor,,,,,,,
-616,CA-16,CA,California,2014,Governor,,,,,,,
-617,CA-17,CA,California,2014,Governor,,,,,,,
-618,CA-18,CA,California,2014,Governor,,,,,,,
-619,CA-19,CA,California,2014,Governor,,,,,,,
-620,CA-20,CA,California,2014,Governor,,,,,,,
-621,CA-21,CA,California,2014,Governor,,,,,,,
-622,CA-22,CA,California,2014,Governor,,,,,,,
-623,CA-23,CA,California,2014,Governor,,,,,,,
-624,CA-24,CA,California,2014,Governor,,,,,,,
-625,CA-25,CA,California,2014,Governor,,,,,,,
-626,CA-26,CA,California,2014,Governor,,,,,,,
-627,CA-27,CA,California,2014,Governor,,,,,,,
-628,CA-28,CA,California,2014,Governor,,,,,,,
-629,CA-29,CA,California,2014,Governor,,,,,,,
-630,CA-30,CA,California,2014,Governor,,,,,,,
-631,CA-31,CA,California,2014,Governor,,,,,,,
-632,CA-32,CA,California,2014,Governor,,,,,,,
-633,CA-33,CA,California,2014,Governor,,,,,,,
-634,CA-34,CA,California,2014,Governor,,,,,,,
-635,CA-35,CA,California,2014,Governor,,,,,,,
-636,CA-36,CA,California,2014,Governor,,,,,,,
-637,CA-37,CA,California,2014,Governor,,,,,,,
-638,CA-38,CA,California,2014,Governor,,,,,,,
-639,CA-39,CA,California,2014,Governor,,,,,,,
-640,CA-40,CA,California,2014,Governor,,,,,,,
-641,CA-41,CA,California,2014,Governor,,,,,,,
-642,CA-42,CA,California,2014,Governor,,,,,,,
-643,CA-43,CA,California,2014,Governor,,,,,,,
-644,CA-44,CA,California,2014,Governor,,,,,,,
-645,CA-45,CA,California,2014,Governor,,,,,,,
-646,CA-46,CA,California,2014,Governor,,,,,,,
-647,CA-47,CA,California,2014,Governor,,,,,,,
-648,CA-48,CA,California,2014,Governor,,,,,,,
-649,CA-49,CA,California,2014,Governor,,,,,,,
-650,CA-50,CA,California,2014,Governor,,,,,,,
-651,CA-51,CA,California,2014,Governor,,,,,,,
-652,CA-52,CA,California,2014,Governor,,,,,,,
-653,CA-53,CA,California,2014,Governor,,,,,,,
 801,CO-01,CO,Colorado,2024,President,76.6,20.6,-56,"280,662","75,479","-205,183","366,354"
 802,CO-02,CO,Colorado,2024,President,68.5,28.7,-39.8,"295,692","123,973","-171,719","431,937"
 803,CO-03,CO,Colorado,2024,President,43.9,53.6,9.7,"178,501","218,065","39,564","406,766"
@@ -790,13 +717,6 @@ district_id,district_name,state_abbr,state_name,year,race,dem_pct,rep_pct,margin
 805,CO-05,CO,Colorado,2016,Senate,35.6,58.4,22.8,"131,591","215,756","84,165","369,421"
 806,CO-06,CO,Colorado,2016,Senate,51.5,43.7,-7.8,"194,398","164,954","-29,444","377,495"
 807,CO-07,CO,Colorado,2016,Senate,53.7,40,-13.7,"194,566","144,792","-49,774","362,159"
-801,CO-01,CO,Colorado,2014,Governor,,,,,,,
-802,CO-02,CO,Colorado,2014,Governor,,,,,,,
-803,CO-03,CO,Colorado,2014,Governor,,,,,,,
-804,CO-04,CO,Colorado,2014,Governor,,,,,,,
-805,CO-05,CO,Colorado,2014,Governor,,,,,,,
-806,CO-06,CO,Colorado,2014,Governor,,,,,,,
-807,CO-07,CO,Colorado,2014,Governor,,,,,,,
 901,CT-01,CT,Connecticut,2024,President,60.6,37.7,-22.9,208405,129726,-78679,"343,967"
 902,CT-02,CT,Connecticut,2024,President,53.0,45.3,-7.7,206112,176080,-30032,"388,818"
 903,CT-03,CT,Connecticut,2024,President,56.0,42.0,-14.1,191831,143737,-48094,"342,278"
@@ -842,11 +762,6 @@ district_id,district_name,state_abbr,state_name,year,race,dem_pct,rep_pct,margin
 903,CT-03,CT,Connecticut,2016,Senate,67.6,30.2,-37.4,"211,152","94,260","-116,892","312,204"
 904,CT-04,CT,Connecticut,2016,Senate,61.9,36.3,-25.5,"196,794","115,611","-81,183","318,056"
 905,CT-05,CT,Connecticut,2016,Senate,58.2,39.7,-18.4,"181,965","124,338","-57,627","312,907"
-901,CT-01,CT,Connecticut,2014,Governor,,,,,,,
-902,CT-02,CT,Connecticut,2014,Governor,,,,,,,
-903,CT-03,CT,Connecticut,2014,Governor,,,,,,,
-904,CT-04,CT,Connecticut,2014,Governor,,,,,,,
-905,CT-05,CT,Connecticut,2014,Governor,,,,,,,
 1001,DE-01,DE,Delaware,2024,President,56.5,41.8,-14.7,"289,758","214,351","-75,407","512,912"
 1001,DE-01,DE,Delaware,2024,Senate,56.6,39.5,-17.1,283298,197753,-85545,500606
 1001,DE-01,DE,Delaware,2024,Governor,56.1,43.9,-12.1,279585,219050,-60535,498635
@@ -1103,33 +1018,6 @@ district_id,district_name,state_abbr,state_name,year,race,dem_pct,rep_pct,margin
 1225,FL-25,FL,Florida,2016,Senate,37.6,60,22.4,"98,059","156,467","58,408","260,643"
 1226,FL-26,FL,Florida,2016,Senate,48.2,49.3,1.2,"138,214","141,586","3,372","286,931"
 1227,FL-27,FL,Florida,2016,Senate,49.3,48.5,-0.7,"145,746","143,531","-2,215","295,885"
-1201,FL-01,FL,Florida,2014,Governor,,,,,,,
-1202,FL-02,FL,Florida,2014,Governor,,,,,,,
-1203,FL-03,FL,Florida,2014,Governor,,,,,,,
-1204,FL-04,FL,Florida,2014,Governor,,,,,,,
-1205,FL-05,FL,Florida,2014,Governor,,,,,,,
-1206,FL-06,FL,Florida,2014,Governor,,,,,,,
-1207,FL-07,FL,Florida,2014,Governor,,,,,,,
-1208,FL-08,FL,Florida,2014,Governor,,,,,,,
-1209,FL-09,FL,Florida,2014,Governor,,,,,,,
-1210,FL-10,FL,Florida,2014,Governor,,,,,,,
-1211,FL-11,FL,Florida,2014,Governor,,,,,,,
-1212,FL-12,FL,Florida,2014,Governor,,,,,,,
-1213,FL-13,FL,Florida,2014,Governor,,,,,,,
-1214,FL-14,FL,Florida,2014,Governor,,,,,,,
-1215,FL-15,FL,Florida,2014,Governor,,,,,,,
-1216,FL-16,FL,Florida,2014,Governor,,,,,,,
-1217,FL-17,FL,Florida,2014,Governor,,,,,,,
-1218,FL-18,FL,Florida,2014,Governor,,,,,,,
-1219,FL-19,FL,Florida,2014,Governor,,,,,,,
-1220,FL-20,FL,Florida,2014,Governor,,,,,,,
-1221,FL-21,FL,Florida,2014,Governor,,,,,,,
-1222,FL-22,FL,Florida,2014,Governor,,,,,,,
-1223,FL-23,FL,Florida,2014,Governor,,,,,,,
-1224,FL-24,FL,Florida,2014,Governor,,,,,,,
-1225,FL-25,FL,Florida,2014,Governor,,,,,,,
-1226,FL-26,FL,Florida,2014,Governor,,,,,,,
-1227,FL-27,FL,Florida,2014,Governor,,,,,,,
 1301,GA-01,GA,Georgia,2024,President,41.8,57.6,15.8,"152,157","209,766","57,609","363,903"
 1302,GA-02,GA,Georgia,2024,President,53.6,46,-7.6,"169,767","145,620","-24,147","316,657"
 1303,GA-03,GA,Georgia,2024,President,34.9,64.6,29.7,"145,846","270,151","124,305","418,466"
@@ -1256,20 +1144,6 @@ district_id,district_name,state_abbr,state_name,year,race,dem_pct,rep_pct,margin
 1312,GA-12,GA,Georgia,2016,Senate,36.7,60.1,23.5,"92,308","151,354","59,046","251,779"
 1313,GA-13,GA,Georgia,2016,Senate,66.5,30.1,-36.4,"190,550","86,340","-104,210","286,682"
 1314,GA-14,GA,Georgia,2016,Senate,20.8,74.5,53.7,"49,803","178,330","128,527","239,495"
-1301,GA-01,GA,Georgia,2014,Governor,,,,,,,
-1302,GA-02,GA,Georgia,2014,Governor,,,,,,,
-1303,GA-03,GA,Georgia,2014,Governor,,,,,,,
-1304,GA-04,GA,Georgia,2014,Governor,,,,,,,
-1305,GA-05,GA,Georgia,2014,Governor,,,,,,,
-1306,GA-06,GA,Georgia,2014,Governor,,,,,,,
-1307,GA-07,GA,Georgia,2014,Governor,,,,,,,
-1308,GA-08,GA,Georgia,2014,Governor,,,,,,,
-1309,GA-09,GA,Georgia,2014,Governor,,,,,,,
-1310,GA-10,GA,Georgia,2014,Governor,,,,,,,
-1311,GA-11,GA,Georgia,2014,Governor,,,,,,,
-1312,GA-12,GA,Georgia,2014,Governor,,,,,,,
-1313,GA-13,GA,Georgia,2014,Governor,,,,,,,
-1314,GA-14,GA,Georgia,2014,Governor,,,,,,,
 1501,HI-01,HI,Hawaii,2024,President,61.5,36.8,-24.7,"153,039","91,498","-61,541","248,840"
 1502,HI-02,HI,Hawaii,2024,President,59.7,38.1,-21.6,"160,005","102,163","-57,842","267,861"
 1501,HI-01,HI,Hawaii,2024,Senate,64.8,32,-32.8,"156,888","77,450","-79,438","242,229"
@@ -1288,8 +1162,6 @@ district_id,district_name,state_abbr,state_name,year,race,dem_pct,rep_pct,margin
 1502,HI-02,HI,Hawaii,2016,President,61.4,29.6,-31.8,"134,882","64,931","-69,951","219,637"
 1501,HI-01,HI,Hawaii,2016,Senate,74,22.5,-51.5,"150,888","45,865","-105,023","203,931"
 1502,HI-02,HI,Hawaii,2016,Senate,73.2,22,-51.2,"155,716","46,788","-108,928","212,631"
-1501,HI-01,HI,Hawaii,2014,Governor,,,,,,,
-1502,HI-02,HI,Hawaii,2014,Governor,,,,,,,
 1601,ID-01,ID,Idaho,2024,President,26.2,71.3,45.1,"126,556","343,893","217,337","482,392"
 1602,ID-02,ID,Idaho,2024,President,35.1,61.8,26.7,"148,416","261,353","112,937","422,665"
 1601,ID-01,ID,Idaho,2022,Senate,24.1,63.9,39.9,75394,200274,124880,313349
@@ -1306,8 +1178,6 @@ district_id,district_name,state_abbr,state_name,year,race,dem_pct,rep_pct,margin
 1602,ID-02,ID,Idaho,2016,President,29.8,54.4,24.7,"98,479","180,024","81,545","330,644"
 1601,ID-01,ID,Idaho,2016,Senate,25.3,68.9,43.6,"89,455","243,615","154,160","353,503"
 1602,ID-02,ID,Idaho,2016,Senate,30.4,63.1,32.8,"98,796","205,401","106,605","325,438"
-1601,ID-01,ID,Idaho,2014,Governor,,,,,,,
-1602,ID-02,ID,Idaho,2014,Governor,,,,,,,
 1701,IL-01,IL,Illinois,2024,President,64.8,33.2,-31.6,"213,695","109,427","-104,268","329,810"
 1702,IL-02,IL,Illinois,2024,President,65.6,32.6,-33,"196,546","97,680","-98,866","299,486"
 1703,IL-03,IL,Illinois,2024,President,63.9,33.1,-30.9,"171,937","88,946","-82,991","268,964"
@@ -1449,24 +1319,6 @@ district_id,district_name,state_abbr,state_name,year,race,dem_pct,rep_pct,margin
 1716,IL-16,IL,Illinois,2016,Senate,39.3,53.9,14.6,"122,205","167,546","45,341","310,835"
 1717,IL-17,IL,Illinois,2016,Senate,47.7,46.3,-1.3,"136,958","133,128","-3,830","287,389"
 1718,IL-18,IL,Illinois,2016,Senate,35,59.4,24.4,"121,835","206,941","85,106","348,556"
-1701,IL-01,IL,Illinois,2014,Governor,,,,,,,
-1702,IL-02,IL,Illinois,2014,Governor,,,,,,,
-1703,IL-03,IL,Illinois,2014,Governor,,,,,,,
-1704,IL-04,IL,Illinois,2014,Governor,,,,,,,
-1705,IL-05,IL,Illinois,2014,Governor,,,,,,,
-1706,IL-06,IL,Illinois,2014,Governor,,,,,,,
-1707,IL-07,IL,Illinois,2014,Governor,,,,,,,
-1708,IL-08,IL,Illinois,2014,Governor,,,,,,,
-1709,IL-09,IL,Illinois,2014,Governor,,,,,,,
-1710,IL-10,IL,Illinois,2014,Governor,,,,,,,
-1711,IL-11,IL,Illinois,2014,Governor,,,,,,,
-1712,IL-12,IL,Illinois,2014,Governor,,,,,,,
-1713,IL-13,IL,Illinois,2014,Governor,,,,,,,
-1714,IL-14,IL,Illinois,2014,Governor,,,,,,,
-1715,IL-15,IL,Illinois,2014,Governor,,,,,,,
-1716,IL-16,IL,Illinois,2014,Governor,,,,,,,
-1717,IL-17,IL,Illinois,2014,Governor,,,,,,,
-1718,IL-18,IL,Illinois,2014,Governor,,,,,,,
 1801,IN-01,IN,Indiana,2024,President,49.4,49,-0.4,"161,625","160,330","-1,295","327,083"
 1802,IN-02,IN,Indiana,2024,President,36,62.5,26.5,"107,779","187,184","79,405","299,606"
 1803,IN-03,IN,Indiana,2024,President,33.6,64.7,31.2,"107,772","207,943","100,171","321,169"
@@ -1589,10 +1441,6 @@ district_id,district_name,state_abbr,state_name,year,race,dem_pct,rep_pct,margin
 1902,IA-02,IA,Iowa,2016,Senate,39.4,56.2,16.8,"148,542","212,040","63,498","377,335"
 1903,IA-03,IA,Iowa,2016,Senate,37.5,58,20.5,"148,217","229,415","81,198","395,714"
 1904,IA-04,IA,Iowa,2016,Senate,28.1,68,39.9,"105,998","256,943","150,945","377,657"
-1901,IA-01,IA,Iowa,2014,Governor,,,,,,,
-1902,IA-02,IA,Iowa,2014,Governor,,,,,,,
-1903,IA-03,IA,Iowa,2014,Governor,,,,,,,
-1904,IA-04,IA,Iowa,2014,Governor,,,,,,,
 2001,KS-01,KS,Kansas,2024,President,33.5,64.7,31.2,"103,889","200,988","97,099","310,550"
 2002,KS-02,KS,Kansas,2024,President,39.2,58.9,19.7,"120,738","181,316","60,578","307,903"
 2003,KS-03,KS,Kansas,2024,President,51.2,47.1,-4.1,"203,405","187,105","-16,300","397,590"
@@ -1625,10 +1473,6 @@ district_id,district_name,state_abbr,state_name,year,race,dem_pct,rep_pct,margin
 2002,KS-02,KS,Kansas,2016,Senate,35.6,59.1,23.5,"105,700","175,647","69,947","297,070"
 2003,KS-03,KS,Kansas,2016,Senate,41.6,52.7,11.1,"142,171","180,130","37,959","342,021"
 2004,KS-04,KS,Kansas,2016,Senate,29.7,64,34.3,"81,524","175,680","94,156","274,340"
-2001,KS-01,KS,Kansas,2014,Governor,,,,,,,
-2002,KS-02,KS,Kansas,2014,Governor,,,,,,,
-2003,KS-03,KS,Kansas,2014,Governor,,,,,,,
-2004,KS-04,KS,Kansas,2014,Governor,,,,,,,
 2101,KY-01,KY,Kentucky,2024,President,25.7,73,47.3,"88,125","250,232","162,107","342,821"
 2102,KY-02,KY,Kentucky,2024,President,28.6,69.9,41.3,"100,536","245,734","145,198","351,430"
 2103,KY-03,KY,Kentucky,2024,President,58.5,39.6,-18.9,"194,712","131,797","-62,915","332,660"
@@ -1677,12 +1521,6 @@ district_id,district_name,state_abbr,state_name,year,race,dem_pct,rep_pct,margin
 2104,KY-04,KY,Kentucky,2016,Senate,34.3,65.7,31.4,"115,110","220,048","104,938","335,158"
 2105,KY-05,KY,Kentucky,2016,Senate,33.8,66.2,32.4,"90,854","177,792","86,938","268,646"
 2106,KY-06,KY,Kentucky,2016,Senate,52.1,47.9,-4.2,"173,097","159,189","-13,908","332,286"
-2101,KY-01,KY,Kentucky,2015,Governor,,,,,,,
-2102,KY-02,KY,Kentucky,2015,Governor,,,,,,,
-2103,KY-03,KY,Kentucky,2015,Governor,,,,,,,
-2104,KY-04,KY,Kentucky,2015,Governor,,,,,,,
-2105,KY-05,KY,Kentucky,2015,Governor,,,,,,,
-2106,KY-06,KY,Kentucky,2015,Governor,,,,,,,
 2201,LA-01,LA,Louisiana,2024,President,30,68.2,38.2,"112,920","256,662","143,742","376,557"
 2202,LA-02,LA,Louisiana,2024,President,64.7,33.4,-31.3,"207,146","106,785","-100,361","320,161"
 2203,LA-03,LA,Louisiana,2024,President,26.8,71.8,45,"89,993","241,083","151,090","335,590"
@@ -1731,12 +1569,6 @@ district_id,district_name,state_abbr,state_name,year,race,dem_pct,rep_pct,margin
 2204,LA-04,LA,Louisiana,2016,Senate,38,62,24,"52,637","85,908","33,271","138,545"
 2205,LA-05,LA,Louisiana,2016,Senate,35.2,64.8,29.6,"45,284","83,516","38,232","128,800"
 2206,LA-06,LA,Louisiana,2016,Senate,33.7,66.3,32.6,"57,520","113,073","55,553","170,593"
-2201,LA-01,LA,Louisiana,2015,Governor,,,,,,,
-2202,LA-02,LA,Louisiana,2015,Governor,,,,,,,
-2203,LA-03,LA,Louisiana,2015,Governor,,,,,,,
-2204,LA-04,LA,Louisiana,2015,Governor,,,,,,,
-2205,LA-05,LA,Louisiana,2015,Governor,,,,,,,
-2206,LA-06,LA,Louisiana,2015,Governor,,,,,,,
 2301,ME-01,ME,Maine,2024,President,59.8,38.0,-21.8,"261,038","165,742","-95,296","436,532"
 2302,ME-02,ME,Maine,2024,President,44.2,53.8,9.5,"174,614","212,235","37,621","394,843"
 2301,ME-01,ME,Maine,2024,Senate,55.3,30.1,-25.1,232163,126552,-105611,420061
@@ -1753,8 +1585,6 @@ district_id,district_name,state_abbr,state_name,year,race,dem_pct,rep_pct,margin
 2302,ME-02,ME,Maine,2018,Governor,45,48.3,3.3,"129,762","139,396","9,634","288,410"
 2301,ME-01,ME,Maine,2016,President,53.9,39.2,-14.7,"212,778","154,430","-58,348","394,406"
 2302,ME-02,ME,Maine,2016,President,41,51.2,10.2,"144,957","181,163","36,206","353,529"
-2301,ME-01,ME,Maine,2014,Governor,,,,,,,
-2302,ME-02,ME,Maine,2014,Governor,,,,,,,
 2401,MD-01,MD,Maryland,2024,President,40.2,57,16.8,"171,555","243,356","71,801","427,049"
 2402,MD-02,MD,Maryland,2024,President,57.5,39.2,-18.3,"227,251","154,851","-72,400","395,335"
 2403,MD-03,MD,Maryland,2024,President,59.8,36.3,-23.5,"249,542","151,360","-98,182","416,995"
@@ -1827,14 +1657,6 @@ district_id,district_name,state_abbr,state_name,year,race,dem_pct,rep_pct,margin
 2406,MD-06,MD,Maryland,2016,Senate,56.9,39.4,-17.5,"190,949","132,315","-58,634","335,750"
 2407,MD-07,MD,Maryland,2016,Senate,71.9,24,-47.9,"221,361","73,843","-147,518","308,015"
 2408,MD-08,MD,Maryland,2016,Senate,64.4,32.6,-31.8,"236,101","119,583","-116,518","366,366"
-2401,MD-01,MD,Maryland,2014,Governor,,,,,,,
-2402,MD-02,MD,Maryland,2014,Governor,,,,,,,
-2403,MD-03,MD,Maryland,2014,Governor,,,,,,,
-2404,MD-04,MD,Maryland,2014,Governor,,,,,,,
-2405,MD-05,MD,Maryland,2014,Governor,,,,,,,
-2406,MD-06,MD,Maryland,2014,Governor,,,,,,,
-2407,MD-07,MD,Maryland,2014,Governor,,,,,,,
-2408,MD-08,MD,Maryland,2014,Governor,,,,,,,
 2501,MA-01,MA,Massachusetts,2024,President,55.5,42,-13.6,"211,784","160,045","-51,739","381,359"
 2502,MA-02,MA,Massachusetts,2024,President,60.3,36.7,-23.6,"231,966","141,308","-90,658","384,958"
 2503,MA-03,MA,Massachusetts,2024,President,58.1,39.2,-18.9,"208,626","140,854","-67,772","358,902"
@@ -1907,15 +1729,6 @@ district_id,district_name,state_abbr,state_name,year,race,dem_pct,rep_pct,margin
 2507,MA-07,MA,Massachusetts,2016,President,83,11.8,-71.2,"254,002","36,003","-217,999","306,058"
 2508,MA-08,MA,Massachusetts,2016,President,59.5,33.8,-25.6,"231,245","131,504","-99,741","388,898"
 2509,MA-09,MA,Massachusetts,2016,President,51.7,41.2,-10.6,"205,581","163,643","-41,938","397,353"
-2501,MA-01,MA,Massachusetts,2014,Governor,,,,,,,
-2502,MA-02,MA,Massachusetts,2014,Governor,,,,,,,
-2503,MA-03,MA,Massachusetts,2014,Governor,,,,,,,
-2504,MA-04,MA,Massachusetts,2014,Governor,,,,,,,
-2505,MA-05,MA,Massachusetts,2014,Governor,,,,,,,
-2506,MA-06,MA,Massachusetts,2014,Governor,,,,,,,
-2507,MA-07,MA,Massachusetts,2014,Governor,,,,,,,
-2508,MA-08,MA,Massachusetts,2014,Governor,,,,,,,
-2509,MA-09,MA,Massachusetts,2014,Governor,,,,,,,
 2601,MI-01,MI,Michigan,2024,President,38.7,59.7,21,"187,191","288,956","101,765","483,631"
 2602,MI-02,MI,Michigan,2024,President,34.2,64.2,30,"151,091","283,937","132,846","442,037"
 2603,MI-03,MI,Michigan,2024,President,53,45.1,-7.9,"226,447","192,690","-33,757","427,334"
@@ -2025,20 +1838,6 @@ district_id,district_name,state_abbr,state_name,year,race,dem_pct,rep_pct,margin
 2612,MI-12,MI,Michigan,2016,President,60.8,34.5,-26.3,"206,079","116,794","-89,285","338,724"
 2613,MI-13,MI,Michigan,2016,President,78.8,18.1,-60.7,"209,110","48,113","-160,997","265,350"
 2614,MI-14,MI,Michigan,2016,President,79.2,18.2,-61,"252,379","58,168","-194,211","318,732"
-2601,MI-01,MI,Michigan,2014,Governor,,,,,,,
-2602,MI-02,MI,Michigan,2014,Governor,,,,,,,
-2603,MI-03,MI,Michigan,2014,Governor,,,,,,,
-2604,MI-04,MI,Michigan,2014,Governor,,,,,,,
-2605,MI-05,MI,Michigan,2014,Governor,,,,,,,
-2606,MI-06,MI,Michigan,2014,Governor,,,,,,,
-2607,MI-07,MI,Michigan,2014,Governor,,,,,,,
-2608,MI-08,MI,Michigan,2014,Governor,,,,,,,
-2609,MI-09,MI,Michigan,2014,Governor,,,,,,,
-2610,MI-10,MI,Michigan,2014,Governor,,,,,,,
-2611,MI-11,MI,Michigan,2014,Governor,,,,,,,
-2612,MI-12,MI,Michigan,2014,Governor,,,,,,,
-2613,MI-13,MI,Michigan,2014,Governor,,,,,,,
-2614,MI-14,MI,Michigan,2014,Governor,,,,,,,
 2701,MN-01,MN,Minnesota,2024,President,42.9,54.9,12,"167,186","213,794","46,608","389,557"
 2702,MN-02,MN,Minnesota,2024,President,51.7,45.9,-5.8,"220,555","195,780","-24,775","426,655"
 2703,MN-03,MN,Minnesota,2024,President,59.3,38.1,-21.2,"251,791","161,935","-89,856","424,914"
@@ -2111,14 +1910,6 @@ district_id,district_name,state_abbr,state_name,year,race,dem_pct,rep_pct,margin
 2706,MN-06,MN,Minnesota,2016,President,33,58.4,25.4,"123,262","218,443","95,181","373,734"
 2707,MN-07,MN,Minnesota,2016,President,30.8,61.4,30.6,"104,569","208,225","103,656","339,299"
 2708,MN-08,MN,Minnesota,2016,President,38.3,53.8,15.5,"138,664","194,776","56,112","362,337"
-2701,MN-01,MN,Minnesota,2014,Governor,,,,,,,
-2702,MN-02,MN,Minnesota,2014,Governor,,,,,,,
-2703,MN-03,MN,Minnesota,2014,Governor,,,,,,,
-2704,MN-04,MN,Minnesota,2014,Governor,,,,,,,
-2705,MN-05,MN,Minnesota,2014,Governor,,,,,,,
-2706,MN-06,MN,Minnesota,2014,Governor,,,,,,,
-2707,MN-07,MN,Minnesota,2014,Governor,,,,,,,
-2708,MN-08,MN,Minnesota,2014,Governor,,,,,,,
 2801,MS-01,MS,Mississippi,2024,President,30.8,67.9,37.1,"99,871","219,880","120,009","324,051"
 2802,MS-02,MS,Mississippi,2024,President,59.7,39.3,-20.4,"171,061","112,641","-58,420","286,655"
 2803,MS-03,MS,Mississippi,2024,President,34.9,64.1,29.2,"112,896","207,370","94,474","323,422"
@@ -2155,10 +1946,6 @@ district_id,district_name,state_abbr,state_name,year,race,dem_pct,rep_pct,margin
 2802,MS-02,MS,Mississippi,2016,President,63.5,35.2,-28.3,"185,391","102,650","-82,741","291,878"
 2803,MS-03,MS,Mississippi,2016,President,36.8,61.3,24.5,"118,927","198,263","79,336","323,401"
 2804,MS-04,MS,Mississippi,2016,President,28.2,69.4,41.2,"80,055","196,654","116,599","283,467"
-2801,MS-01,MS,Mississippi,2015,Governor,,,,,,,
-2802,MS-02,MS,Mississippi,2015,Governor,,,,,,,
-2803,MS-03,MS,Mississippi,2015,Governor,,,,,,,
-2804,MS-04,MS,Mississippi,2015,Governor,,,,,,,
 2901,MO-01,MO,Missouri,2024,President,77.7,20.5,-57.2,"244,276","64,565","-179,711","314,564"
 2902,MO-02,MO,Missouri,2024,President,45.2,53.1,7.9,"196,301","230,858","34,557","434,594"
 2903,MO-03,MO,Missouri,2024,President,35.9,62.6,26.7,"145,345","253,502","108,157","404,749"
@@ -2278,9 +2065,6 @@ district_id,district_name,state_abbr,state_name,year,race,dem_pct,rep_pct,margin
 3101,NE-01,NE,Nebraska,2016,President,36.2,57.5,21.3,"100,080","158,710","58,630","276,187"
 3102,NE-02,NE,Nebraska,2016,President,46,48.2,2.2,"131,056","137,432","6,376","285,083"
 3103,NE-03,NE,Nebraska,2016,President,20,74.9,54.9,"53,358","199,819","146,461","266,906"
-3101,NE-01,NE,Nebraska,2014,Governor,,,,,,,
-3102,NE-02,NE,Nebraska,2014,Governor,,,,,,,
-3103,NE-03,NE,Nebraska,2014,Governor,,,,,,,
 3201,NV-01,NV,Nevada,2024,President,50.2,48,-2.2,"168,436","160,856","-7,580","335,236"
 3202,NV-02,NV,Nevada,2024,President,41.9,55.8,13.9,"176,235","234,860","58,625","420,931"
 3203,NV-03,NV,Nevada,2024,President,48.8,49.5,0.7,"187,977","190,808","2,831","385,136"
@@ -2317,10 +2101,6 @@ district_id,district_name,state_abbr,state_name,year,race,dem_pct,rep_pct,margin
 3202,NV-02,NV,Nevada,2016,Senate,39.6,52.9,13.3,"127,904","171,068","43,164","323,151"
 3203,NV-03,NV,Nevada,2016,Senate,45.3,46.8,1.5,"145,130","149,795","4,665","320,028"
 3204,NV-04,NV,Nevada,2016,Senate,48.8,42.5,-6.3,"133,078","115,751","-17,327","272,522"
-3201,NV-01,NV,Nevada,2014,Governor,,,,,,,
-3202,NV-02,NV,Nevada,2014,Governor,,,,,,,
-3203,NV-03,NV,Nevada,2014,Governor,,,,,,,
-3204,NV-04,NV,Nevada,2014,Governor,,,,,,,
 3301,NH-01,NH,New Hampshire,2024,President,50.3,48.3,-2,"208,186","199,942","-8,244","413,940"
 3302,NH-02,NH,New Hampshire,2024,President,51,47.4,-3.6,"210,302","195,581","-14,721","412,249"
 3301,NH-01,NH,New Hampshire,2024,Governor,43.7,54.3,10.6,"178,193","221,570","43,377","408,012"
@@ -2475,9 +2255,6 @@ district_id,district_name,state_abbr,state_name,year,race,dem_pct,rep_pct,margin
 3501,NM-01,NM,New Mexico,2016,President,51.6,35.1,-16.5,"147,252","100,135","-47,117","285,176"
 3502,NM-02,NM,New Mexico,2016,President,39.9,50.1,10.2,"93,365","117,213","23,848","234,100"
 3503,NM-03,NM,New Mexico,2016,President,51.8,36.7,-15.1,"144,617","102,319","-42,298","279,043"
-3501,NM-01,NM,New Mexico,2014,Governor,,,,,,,
-3502,NM-02,NM,New Mexico,2014,Governor,,,,,,,
-3503,NM-03,NM,New Mexico,2014,Governor,,,,,,,
 3601,NY-01,NY,New York,2024,President,44.3,54.3,10,"190,070","233,206","43,136","429,463"
 3602,NY-02,NY,New York,2024,President,42.5,56.4,13.9,"153,928","204,363","50,435","362,137"
 3603,NY-03,NY,New York,2024,President,47.1,51.4,4.3,"178,095","194,280","16,185","378,292"
@@ -2717,33 +2494,6 @@ district_id,district_name,state_abbr,state_name,year,race,dem_pct,rep_pct,margin
 3625,NY-25,NY,New York,2016,Senate,67.6,30,-37.6,"218,859","97,223","-121,636","323,795"
 3626,NY-26,NY,New York,2016,Senate,74.4,23.4,-51,"218,559","68,813","-149,746","293,868"
 3627,NY-27,NY,New York,2016,Senate,55,43,-12,"185,700","145,081","-40,619","337,362"
-3601,NY-01,NY,New York,2014,Governor,,,,,,,
-3602,NY-02,NY,New York,2014,Governor,,,,,,,
-3603,NY-03,NY,New York,2014,Governor,,,,,,,
-3604,NY-04,NY,New York,2014,Governor,,,,,,,
-3605,NY-05,NY,New York,2014,Governor,,,,,,,
-3606,NY-06,NY,New York,2014,Governor,,,,,,,
-3607,NY-07,NY,New York,2014,Governor,,,,,,,
-3608,NY-08,NY,New York,2014,Governor,,,,,,,
-3609,NY-09,NY,New York,2014,Governor,,,,,,,
-3610,NY-10,NY,New York,2014,Governor,,,,,,,
-3611,NY-11,NY,New York,2014,Governor,,,,,,,
-3612,NY-12,NY,New York,2014,Governor,,,,,,,
-3613,NY-13,NY,New York,2014,Governor,,,,,,,
-3614,NY-14,NY,New York,2014,Governor,,,,,,,
-3615,NY-15,NY,New York,2014,Governor,,,,,,,
-3616,NY-16,NY,New York,2014,Governor,,,,,,,
-3617,NY-17,NY,New York,2014,Governor,,,,,,,
-3618,NY-18,NY,New York,2014,Governor,,,,,,,
-3619,NY-19,NY,New York,2014,Governor,,,,,,,
-3620,NY-20,NY,New York,2014,Governor,,,,,,,
-3621,NY-21,NY,New York,2014,Governor,,,,,,,
-3622,NY-22,NY,New York,2014,Governor,,,,,,,
-3623,NY-23,NY,New York,2014,Governor,,,,,,,
-3624,NY-24,NY,New York,2014,Governor,,,,,,,
-3625,NY-25,NY,New York,2014,Governor,,,,,,,
-3626,NY-26,NY,New York,2014,Governor,,,,,,,
-3627,NY-27,NY,New York,2014,Governor,,,,,,,
 3701,NC-01,NC,North Carolina,2024,President,47.9,51.1,3.2,"182,367","194,336","11,969","380,458"
 3702,NC-02,NC,North Carolina,2024,President,65.8,32.1,-33.7,"271,772","132,620","-139,152","413,074"
 3703,NC-03,NC,North Carolina,2024,President,38.5,60.3,21.8,"147,302","230,754","83,452","382,467"
@@ -3014,22 +2764,6 @@ district_id,district_name,state_abbr,state_name,year,race,dem_pct,rep_pct,margin
 3914,OH-14,OH,Ohio,2016,Senate,34.3,60.8,26.5,"123,808","219,250","95,442","360,741"
 3915,OH-15,OH,Ohio,2016,Senate,34.1,61.6,27.5,"118,993","215,342","96,349","349,416"
 3916,OH-16,OH,Ohio,2016,Senate,32.1,62.6,30.5,"115,617","225,132","109,515","359,883"
-3901,OH-01,OH,Ohio,2014,Governor,,,,,,,
-3902,OH-02,OH,Ohio,2014,Governor,,,,,,,
-3903,OH-03,OH,Ohio,2014,Governor,,,,,,,
-3904,OH-04,OH,Ohio,2014,Governor,,,,,,,
-3905,OH-05,OH,Ohio,2014,Governor,,,,,,,
-3906,OH-06,OH,Ohio,2014,Governor,,,,,,,
-3907,OH-07,OH,Ohio,2014,Governor,,,,,,,
-3908,OH-08,OH,Ohio,2014,Governor,,,,,,,
-3909,OH-09,OH,Ohio,2014,Governor,,,,,,,
-3910,OH-10,OH,Ohio,2014,Governor,,,,,,,
-3911,OH-11,OH,Ohio,2014,Governor,,,,,,,
-3912,OH-12,OH,Ohio,2014,Governor,,,,,,,
-3913,OH-13,OH,Ohio,2014,Governor,,,,,,,
-3914,OH-14,OH,Ohio,2014,Governor,,,,,,,
-3915,OH-15,OH,Ohio,2014,Governor,,,,,,,
-3916,OH-16,OH,Ohio,2014,Governor,,,,,,,
 4001,OK-01,OK,Oklahoma,2024,President,38.2,59.7,21.5,"120,251","188,080","67,829","314,998"
 4002,OK-02,OK,Oklahoma,2024,President,21.4,77,55.6,"69,690","250,807","181,117","325,621"
 4003,OK-03,OK,Oklahoma,2024,President,26.7,71.5,44.8,"73,290","196,570","123,280","274,885"
@@ -3075,11 +2809,6 @@ district_id,district_name,state_abbr,state_name,year,race,dem_pct,rep_pct,margin
 4003,OK-03,OK,Oklahoma,2016,Senate,17.2,76.2,59,"50,243","223,023","172,780","292,846"
 4004,OK-04,OK,Oklahoma,2016,Senate,23.1,68,44.9,"68,165","200,582","132,417","294,833"
 4005,OK-05,OK,Oklahoma,2016,Senate,31.4,60,28.6,"88,302","168,608","80,306","281,234"
-4001,OK-01,OK,Oklahoma,2014,Governor,,,,,,,
-4002,OK-02,OK,Oklahoma,2014,Governor,,,,,,,
-4003,OK-03,OK,Oklahoma,2014,Governor,,,,,,,
-4004,OK-04,OK,Oklahoma,2014,Governor,,,,,,,
-4005,OK-05,OK,Oklahoma,2014,Governor,,,,,,,
 4101,OR-01,OR,Oregon,2024,President,66.8,29.2,-37.6,"245,702","107,307","-138,395","368,037"
 4102,OR-02,OR,Oregon,2024,President,34.9,62,27.1,"128,140","227,486","99,346","367,172"
 4103,OR-03,OR,Oregon,2024,President,70.7,25.1,-45.6,"248,433","88,226","-160,207","351,240"
@@ -3286,24 +3015,6 @@ district_id,district_name,state_abbr,state_name,year,race,dem_pct,rep_pct,margin
 4216,PA-16,PA,Pennsylvania,2016,Senate,42.9,53.1,10.2,"135,980","168,223","32,243","316,892"
 4217,PA-17,PA,Pennsylvania,2016,Senate,46.3,48,1.7,"138,957","144,169","5,212","300,040"
 4218,PA-18,PA,Pennsylvania,2016,Senate,38.9,56.2,17.3,"143,508","207,295","63,787","368,638"
-4201,PA-01,PA,Pennsylvania,2014,Governor,,,,,,,
-4202,PA-02,PA,Pennsylvania,2014,Governor,,,,,,,
-4203,PA-03,PA,Pennsylvania,2014,Governor,,,,,,,
-4204,PA-04,PA,Pennsylvania,2014,Governor,,,,,,,
-4205,PA-05,PA,Pennsylvania,2014,Governor,,,,,,,
-4206,PA-06,PA,Pennsylvania,2014,Governor,,,,,,,
-4207,PA-07,PA,Pennsylvania,2014,Governor,,,,,,,
-4208,PA-08,PA,Pennsylvania,2014,Governor,,,,,,,
-4209,PA-09,PA,Pennsylvania,2014,Governor,,,,,,,
-4210,PA-10,PA,Pennsylvania,2014,Governor,,,,,,,
-4211,PA-11,PA,Pennsylvania,2014,Governor,,,,,,,
-4212,PA-12,PA,Pennsylvania,2014,Governor,,,,,,,
-4213,PA-13,PA,Pennsylvania,2014,Governor,,,,,,,
-4214,PA-14,PA,Pennsylvania,2014,Governor,,,,,,,
-4215,PA-15,PA,Pennsylvania,2014,Governor,,,,,,,
-4216,PA-16,PA,Pennsylvania,2014,Governor,,,,,,,
-4217,PA-17,PA,Pennsylvania,2014,Governor,,,,,,,
-4218,PA-18,PA,Pennsylvania,2014,Governor,,,,,,,
 4401,RI-01,RI,Rhode Island,2024,President,59.6,37.6,-22,"140,675","88,768","-51,907","235,877"
 4402,RI-02,RI,Rhode Island,2024,President,52.1,45.3,-6.8,"144,457","125,630","-18,827","277,477"
 4401,RI-01,RI,Rhode Island,2024,Senate,64,35.8,-28.2,"143,517","80,253","-63,264","224,355"
@@ -3320,8 +3031,6 @@ district_id,district_name,state_abbr,state_name,year,race,dem_pct,rep_pct,margin
 4402,RI-02,RI,Rhode Island,2018,Governor,47.2,42.6,-4.6,"95,010","85,698","-9,312","201,315"
 4401,RI-01,RI,Rhode Island,2016,President,59.3,34.3,-25,"130,686","75,511","-55,175","220,331"
 4402,RI-02,RI,Rhode Island,2016,President,50,43.1,-6.9,"121,839","105,032","-16,807","243,813"
-4401,RI-01,RI,Rhode Island,2014,Governor,,,,,,,
-4402,RI-02,RI,Rhode Island,2014,Governor,,,,,,,
 4501,SC-01,SC,South Carolina,2024,President,42.7,55.8,13.1,"171,283","223,769","52,486","401,148"
 4502,SC-02,SC,South Carolina,2024,President,42.3,56.2,13.9,"154,598","205,591","50,993","365,657"
 4503,SC-03,SC,South Carolina,2024,President,27.8,70.9,43.1,"99,238","252,775","153,537","356,551"
@@ -3378,13 +3087,6 @@ district_id,district_name,state_abbr,state_name,year,race,dem_pct,rep_pct,margin
 4505,SC-05,SC,South Carolina,2016,Senate,37.9,59.2,21.3,"112,577","175,940","63,363","297,185"
 4506,SC-06,SC,South Carolina,2016,Senate,63.4,34.8,-28.6,"165,146","90,679","-74,467","260,625"
 4507,SC-07,SC,South Carolina,2016,Senate,36.7,61.4,24.7,"106,047","177,368","71,321","289,016"
-4501,SC-01,SC,South Carolina,2014,Governor,,,,,,,
-4502,SC-02,SC,South Carolina,2014,Governor,,,,,,,
-4503,SC-03,SC,South Carolina,2014,Governor,,,,,,,
-4504,SC-04,SC,South Carolina,2014,Governor,,,,,,,
-4505,SC-05,SC,South Carolina,2014,Governor,,,,,,,
-4506,SC-06,SC,South Carolina,2014,Governor,,,,,,,
-4507,SC-07,SC,South Carolina,2014,Governor,,,,,,,
 4601,SD-01,SD,South Dakota,2024,President,34.2,63.4,29.2,146859,272081,125222,428922
 4601,SD-01,SD,South Dakota,2022,Senate,26.1,69.6,43.5,91007,242316,151309,348020
 4601,SD-01,SD,South Dakota,2022,Governor,35.2,62.0,26.8,123148,217035,93887,350166
@@ -3465,15 +3167,6 @@ district_id,district_name,state_abbr,state_name,year,race,dem_pct,rep_pct,margin
 4707,TN-07,TN,Tennessee,2016,President,28,67,39,"82,392","197,025","114,633","293,884"
 4708,TN-08,TN,Tennessee,2016,President,30.4,66.1,35.6,"90,143","195,657","105,514","296,219"
 4709,TN-09,TN,Tennessee,2016,President,77,20,-57,"173,275","45,014","-128,261","225,129"
-4701,TN-01,TN,Tennessee,2014,Governor,,,,,,,
-4702,TN-02,TN,Tennessee,2014,Governor,,,,,,,
-4703,TN-03,TN,Tennessee,2014,Governor,,,,,,,
-4704,TN-04,TN,Tennessee,2014,Governor,,,,,,,
-4705,TN-05,TN,Tennessee,2014,Governor,,,,,,,
-4706,TN-06,TN,Tennessee,2014,Governor,,,,,,,
-4707,TN-07,TN,Tennessee,2014,Governor,,,,,,,
-4708,TN-08,TN,Tennessee,2014,Governor,,,,,,,
-4709,TN-09,TN,Tennessee,2014,Governor,,,,,,,
 4801,TX-01,TX,Texas,2024,President,24,75.2,51.2,"78,554","246,341","167,787","327,762"
 4802,TX-02,TX,Texas,2024,President,37.5,61.3,23.8,"124,591","203,572","78,981","332,296"
 4803,TX-03,TX,Texas,2024,President,38.7,58.6,20,"153,496","232,845","79,349","397,086"
@@ -3768,42 +3461,6 @@ district_id,district_name,state_abbr,state_name,year,race,dem_pct,rep_pct,margin
 4834,TX-34,TX,Texas,2016,President,58.8,37.4,-21.4,"101,796","64,768","-37,028","173,078"
 4835,TX-35,TX,Texas,2016,President,63.6,30.2,-33.4,"128,575","61,142","-67,433","202,138"
 4836,TX-36,TX,Texas,2016,President,25.1,71.7,46.5,"64,225","183,175","118,950","255,552"
-4801,TX-01,TX,Texas,2014,Governor,,,,,,,
-4802,TX-02,TX,Texas,2014,Governor,,,,,,,
-4803,TX-03,TX,Texas,2014,Governor,,,,,,,
-4804,TX-04,TX,Texas,2014,Governor,,,,,,,
-4805,TX-05,TX,Texas,2014,Governor,,,,,,,
-4806,TX-06,TX,Texas,2014,Governor,,,,,,,
-4807,TX-07,TX,Texas,2014,Governor,,,,,,,
-4808,TX-08,TX,Texas,2014,Governor,,,,,,,
-4809,TX-09,TX,Texas,2014,Governor,,,,,,,
-4810,TX-10,TX,Texas,2014,Governor,,,,,,,
-4811,TX-11,TX,Texas,2014,Governor,,,,,,,
-4812,TX-12,TX,Texas,2014,Governor,,,,,,,
-4813,TX-13,TX,Texas,2014,Governor,,,,,,,
-4814,TX-14,TX,Texas,2014,Governor,,,,,,,
-4815,TX-15,TX,Texas,2014,Governor,,,,,,,
-4816,TX-16,TX,Texas,2014,Governor,,,,,,,
-4817,TX-17,TX,Texas,2014,Governor,,,,,,,
-4818,TX-18,TX,Texas,2014,Governor,,,,,,,
-4819,TX-19,TX,Texas,2014,Governor,,,,,,,
-4820,TX-20,TX,Texas,2014,Governor,,,,,,,
-4821,TX-21,TX,Texas,2014,Governor,,,,,,,
-4822,TX-22,TX,Texas,2014,Governor,,,,,,,
-4823,TX-23,TX,Texas,2014,Governor,,,,,,,
-4824,TX-24,TX,Texas,2014,Governor,,,,,,,
-4825,TX-25,TX,Texas,2014,Governor,,,,,,,
-4826,TX-26,TX,Texas,2014,Governor,,,,,,,
-4827,TX-27,TX,Texas,2014,Governor,,,,,,,
-4828,TX-28,TX,Texas,2014,Governor,,,,,,,
-4829,TX-29,TX,Texas,2014,Governor,,,,,,,
-4830,TX-30,TX,Texas,2014,Governor,,,,,,,
-4831,TX-31,TX,Texas,2014,Governor,,,,,,,
-4832,TX-32,TX,Texas,2014,Governor,,,,,,,
-4833,TX-33,TX,Texas,2014,Governor,,,,,,,
-4834,TX-34,TX,Texas,2014,Governor,,,,,,,
-4835,TX-35,TX,Texas,2014,Governor,,,,,,,
-4836,TX-36,TX,Texas,2014,Governor,,,,,,,
 4901,UT-01,UT,Utah,2024,President,38.5,58.4,19.9,"144,765","219,981","75,216","376,428"
 4902,UT-02,UT,Utah,2024,President,38.6,58.9,20.3,"140,129","213,956","73,827","363,454"
 4903,UT-03,UT,Utah,2024,President,38.9,58.2,19.3,"145,920","218,258","72,338","374,760"
@@ -4151,14 +3808,6 @@ district_id,district_name,state_abbr,state_name,year,race,dem_pct,rep_pct,margin
 5506,WI-06,WI,Wisconsin,2016,Senate,38.1,58.5,20.4,"140,474","215,338","74,864","368,239"
 5507,WI-07,WI,Wisconsin,2016,Senate,39.6,56.7,17.1,"145,771","208,673","62,902","368,211"
 5508,WI-08,WI,Wisconsin,2016,Senate,37.6,58.7,21.1,"138,706","216,880","78,174","369,193"
-5501,WI-01,WI,Wisconsin,2014,Governor,,,,,,,
-5502,WI-02,WI,Wisconsin,2014,Governor,,,,,,,
-5503,WI-03,WI,Wisconsin,2014,Governor,,,,,,,
-5504,WI-04,WI,Wisconsin,2014,Governor,,,,,,,
-5505,WI-05,WI,Wisconsin,2014,Governor,,,,,,,
-5506,WI-06,WI,Wisconsin,2014,Governor,,,,,,,
-5507,WI-07,WI,Wisconsin,2014,Governor,,,,,,,
-5508,WI-08,WI,Wisconsin,2014,Governor,,,,,,,
 5601,WY-01,WY,Wyoming,2024,President,25.8,71.6,45.8,69527,192633,123106,269048
 5601,WY-01,WY,Wyoming,2024,Senate,24.1,75.1,51.0,63727,198418,134691,264162
 5601,WY-01,WY,Wyoming,2022,Governor,15.8,74.1,58.3,30686,143696,113010,194000
@@ -4170,3 +3819,1474 @@ district_id,district_name,state_abbr,state_name,year,race,dem_pct,rep_pct,margin
 1198,DC-AL,DC,District of Columbia,2016,President,90.86,4.09,-86.77,282830,12723,-270107,311268
 1198,DC-AL,DC,District of Columbia,2020,President,92.15,5.4,-86.75,317323,18586,-298737,344356
 1198,DC-AL,DC,District of Columbia,2024,President,90.28,6.47,-83.81,294185,21076,-273109,325869
+101,AL-01,AL,Alabama,2012,President,37.4,61.8,24.4,111735,184786,73051,298942
+102,AL-02,AL,Alabama,2012,President,36.4,62.9,26.5,105572,182287,76715,289888
+103,AL-03,AL,Alabama,2012,President,36.8,62.3,25.5,103089,174465,71376,280075
+104,AL-04,AL,Alabama,2012,President,24,74.8,50.8,65818,205423,139605,274535
+105,AL-05,AL,Alabama,2012,President,34.9,63.9,29,103598,189860,86262,297022
+106,AL-06,AL,Alabama,2012,President,24.7,74.3,49.6,77517,233566,156049,314225
+107,AL-07,AL,Alabama,2012,President,72.4,27.1,-45.3,228276,85488,-142788,315341
+201,AK-01,AK,Alaska,2012,President,41.2,55.3,14.1,122640,164676,42036,297737
+401,AZ-01,AZ,Arizona,2012,President,47.9,50.4,2.5,124550,131115,6565,260086
+401,AZ-01,AZ,Arizona,2012,Senate,49.1,46.3,-2.8,125244,118144,-7100,255016
+402,AZ-02,AZ,Arizona,2012,President,48.4,49.9,1.5,144966,149651,4685,299712
+402,AZ-02,AZ,Arizona,2012,Senate,51.5,45,-6.5,151178,132126,-19052,293418
+403,AZ-03,AZ,Arizona,2012,President,61.4,36.9,-24.5,108902,65482,-43420,177400
+403,AZ-03,AZ,Arizona,2012,Senate,63,32.7,-30.3,108879,56591,-52288,172933
+404,AZ-04,AZ,Arizona,2012,President,31,67.2,36.2,80035,173394,93359,258074
+404,AZ-04,AZ,Arizona,2012,Senate,33.4,60.9,27.5,84019,153480,69461,251867
+405,AZ-05,AZ,Arizona,2012,President,34.6,63.8,29.2,101511,187304,85793,293511
+405,AZ-05,AZ,Arizona,2012,Senate,35.6,60.2,24.6,101917,172296,70379,286008
+406,AZ-06,AZ,Arizona,2012,President,38.8,59.5,20.7,121661,186537,64876,313528
+406,AZ-06,AZ,Arizona,2012,Senate,40.2,55.2,15,122946,168758,45812,305512
+407,AZ-07,AZ,Arizona,2012,President,71.7,26.5,-45.2,101028,37353,-63675,140918
+407,AZ-07,AZ,Arizona,2012,Senate,71.9,23.1,-48.8,98713,31782,-66931,137315
+408,AZ-08,AZ,Arizona,2012,President,36.9,61.7,24.8,107335,179555,72220,290963
+408,AZ-08,AZ,Arizona,2012,Senate,38.9,56.2,17.3,110159,159386,49227,283524
+409,AZ-09,AZ,Arizona,2012,President,51.1,46.6,-4.5,135244,123263,-11981,264593
+409,AZ-09,AZ,Arizona,2012,Senate,51.8,43.4,-8.4,133487,111894,-21593,257828
+501,AR-01,AR,Arkansas,2012,President,36.3,61,24.7,92086,154549,62463,253479
+502,AR-02,AR,Arkansas,2012,President,42.9,54.7,11.8,125527,160140,34613,292692
+503,AR-03,AR,Arkansas,2012,President,31.6,65.5,33.9,81413,168703,87290,257586
+504,AR-04,AR,Arkansas,2012,President,35.9,61.8,25.9,95383,164352,68969,265850
+601,CA-01,CA,California,2012,President,40.3,56.6,16.3,122379,171902,49523,303696
+601,CA-01,CA,California,2012,Senate,42.5,57.5,15,126677,171691,45014,298368
+602,CA-02,CA,California,2012,President,69,27,-42,230212,89908,-140304,333458
+602,CA-02,CA,California,2012,Senate,73.4,26.6,-46.8,239291,86589,-152702,325880
+603,CA-03,CA,California,2012,President,54.3,43.1,-11.2,131237,104145,-27092,241665
+603,CA-03,CA,California,2012,Senate,56.5,43.5,-13,133354,102795,-30559,236149
+604,CA-04,CA,California,2012,President,39.5,57.9,18.4,133473,195386,61913,337638
+604,CA-04,CA,California,2012,Senate,41.5,58.5,17,136694,192729,56035,329665
+605,CA-05,CA,California,2012,President,69.7,27.5,-42.2,199924,78703,-121221,286653
+605,CA-05,CA,California,2012,Senate,72.4,27.5,-44.9,202789,76997,-125792,279979
+606,CA-06,CA,California,2012,President,69.1,28.3,-40.8,156141,63862,-92279,225876
+606,CA-06,CA,California,2012,Senate,71.1,28.7,-42.4,155048,62531,-92517,218095
+607,CA-07,CA,California,2012,President,50.8,46.8,-4,145147,133888,-11259,285897
+607,CA-07,CA,California,2012,Senate,53.5,46.5,-7,147712,128482,-19230,276194
+608,CA-08,CA,California,2012,President,41.7,55.6,13.9,88579,118278,29699,212597
+608,CA-08,CA,California,2012,Senate,43.5,56.5,13,88361,114860,26499,203221
+609,CA-09,CA,California,2012,President,57.8,40.1,-17.7,127418,88403,-39015,220450
+609,CA-09,CA,California,2012,Senate,59.6,40.4,-19.2,128530,87101,-41429,215631
+610,CA-10,CA,California,2012,President,50.6,47,-3.6,108923,101160,-7763,215249
+610,CA-10,CA,California,2012,Senate,52.1,47.9,-4.2,109500,100799,-8701,210299
+611,CA-11,CA,California,2012,President,67.6,30,-37.6,203699,90226,-113473,301153
+611,CA-11,CA,California,2012,Senate,71.4,28.5,-42.9,210766,83994,-126772,295089
+612,CA-12,CA,California,2012,President,84.1,12.5,-71.6,269461,40003,-229458,320356
+612,CA-12,CA,California,2012,Senate,88.8,11.2,-77.6,271892,34264,-237628,306352
+613,CA-13,CA,California,2012,President,87.5,9,-78.5,268093,27474,-240619,306287
+613,CA-13,CA,California,2012,Senate,90.3,9.1,-81.2,266010,26755,-239255,294625
+614,CA-14,CA,California,2012,President,74.2,23.6,-50.6,200343,63589,-136754,269869
+614,CA-14,CA,California,2012,Senate,79.3,20.7,-58.6,207231,53937,-153294,261168
+615,CA-15,CA,California,2012,President,68,29.8,-38.2,177243,77748,-99495,260727
+615,CA-15,CA,California,2012,Senate,70.7,29.3,-41.4,178224,73915,-104309,252139
+616,CA-16,CA,California,2012,President,58.6,39.4,-19.2,88973,59808,-29165,151817
+616,CA-16,CA,California,2012,Senate,59.3,40.7,-18.6,87736,60182,-27554,147918
+617,CA-17,CA,California,2012,President,71.9,25.5,-46.4,163862,58193,-105669,227983
+617,CA-17,CA,California,2012,Senate,74.7,25.2,-49.5,165112,55683,-109429,220892
+618,CA-18,CA,California,2012,President,68.2,28.9,-39.3,218082,92457,-125625,319814
+618,CA-18,CA,California,2012,Senate,71.4,28.4,-43,221674,88127,-133547,310590
+619,CA-19,CA,California,2012,President,71.2,26.5,-44.7,165530,61643,-103887,232521
+619,CA-19,CA,California,2012,Senate,73.5,26.5,-47,166564,60011,-106553,226575
+620,CA-20,CA,California,2012,President,70.9,26.2,-44.7,168956,62427,-106529,238294
+620,CA-20,CA,California,2012,Senate,73.1,26.9,-46.2,170826,62769,-108057,233595
+621,CA-21,CA,California,2012,President,54.6,43.5,-11.1,65146,51917,-13229,119330
+621,CA-21,CA,California,2012,Senate,55.1,44,-11.1,65509,52236,-13273,118789
+622,CA-22,CA,California,2012,President,41.6,56.6,15,92005,125213,33208,221200
+622,CA-22,CA,California,2012,Senate,43.2,56.8,13.6,93615,122906,29291,216521
+623,CA-23,CA,California,2012,President,36.1,61.5,25.4,82119,139816,57697,227392
+623,CA-23,CA,California,2012,Senate,38,62,24,85098,138766,53668,223864
+624,CA-24,CA,California,2012,President,54.1,43.1,-11,158119,126049,-32070,292354
+624,CA-24,CA,California,2012,Senate,55.9,44.1,-11.8,158863,125338,-33525,284201
+625,CA-25,CA,California,2012,President,47.8,49.7,1.9,120701,125258,4557,252266
+625,CA-25,CA,California,2012,Senate,49.2,50.8,1.6,119642,123556,3914,243198
+626,CA-26,CA,California,2012,President,54,43.7,-10.3,147753,119677,-28076,273726
+626,CA-26,CA,California,2012,Senate,56.2,43.8,-12.4,148613,115838,-32775,264451
+627,CA-27,CA,California,2012,President,62.6,35,-27.6,161528,90278,-71250,257998
+627,CA-27,CA,California,2012,Senate,65.1,34.8,-30.3,161220,86233,-74987,247773
+628,CA-28,CA,California,2012,President,70.3,26.5,-43.8,187441,70757,-116684,266733
+628,CA-28,CA,California,2012,Senate,73.4,26.6,-46.8,188227,68189,-120038,256416
+629,CA-29,CA,California,2012,President,77,20.5,-56.5,129323,34454,-94869,167976
+629,CA-29,CA,California,2012,Senate,77.3,22.1,-55.2,124795,35629,-89166,161444
+630,CA-30,CA,California,2012,President,65.3,32.1,-33.2,186301,91680,-94621,285401
+630,CA-30,CA,California,2012,Senate,68.5,31.4,-37.1,187778,86101,-101677,274305
+631,CA-31,CA,California,2012,President,57.2,40.6,-16.6,118043,83822,-34221,206406
+631,CA-31,CA,California,2012,Senate,58.6,41.3,-17.3,114857,80914,-33943,196150
+632,CA-32,CA,California,2012,President,65.2,32.5,-32.7,133061,66269,-66792,204023
+632,CA-32,CA,California,2012,Senate,66.7,33.3,-33.4,131330,65659,-65671,196989
+633,CA-33,CA,California,2012,President,60.6,36.8,-23.8,210010,127421,-82589,346438
+633,CA-33,CA,California,2012,Senate,64.3,35.4,-28.9,214196,117880,-96316,332966
+634,CA-34,CA,California,2012,President,83,14.1,-68.9,127510,21739,-105771,153706
+634,CA-34,CA,California,2012,Senate,84.1,15.3,-68.8,124183,22609,-101574,147729
+635,CA-35,CA,California,2012,President,67.4,30.6,-36.8,108983,49433,-59550,161649
+635,CA-35,CA,California,2012,Senate,67.4,31.7,-35.7,103846,48778,-55068,153982
+636,CA-36,CA,California,2012,President,50.7,47.5,-3.2,107914,101156,-6758,212902
+636,CA-36,CA,California,2012,Senate,53.4,46.1,-7.3,108646,93856,-14790,203486
+637,CA-37,CA,California,2012,President,84.9,12.7,-72.2,222329,33307,-189022,261922
+637,CA-37,CA,California,2012,Senate,86.1,13.9,-72.2,217118,35119,-181999,252237
+638,CA-38,CA,California,2012,President,64.9,33,-31.9,149141,75780,-73361,229746
+638,CA-38,CA,California,2012,Senate,66.6,33.4,-33.2,147421,74038,-73383,221459
+639,CA-39,CA,California,2012,President,47.1,50.8,3.7,124108,133742,9634,263381
+639,CA-39,CA,California,2012,Senate,49.2,50.8,1.6,125178,129362,4184,254540
+640,CA-40,CA,California,2012,President,81.5,16.5,-65,115637,23446,-92191,141921
+640,CA-40,CA,California,2012,Senate,81.1,18.7,-62.4,110659,25547,-85112,136402
+641,CA-41,CA,California,2012,President,61.5,36.3,-25.2,114040,67314,-46726,185434
+641,CA-41,CA,California,2012,Senate,63,37,-26,112120,65930,-46190,178050
+642,CA-42,CA,California,2012,President,41.4,56.5,15.1,96212,131438,35226,232533
+642,CA-42,CA,California,2012,Senate,43.2,56.8,13.6,96041,126387,30346,222428
+643,CA-43,CA,California,2012,President,78,20,-58,173342,44485,-128857,222272
+643,CA-43,CA,California,2012,Senate,78,21.6,-56.4,166611,46188,-120423,213628
+644,CA-44,CA,California,2012,President,84.7,13.6,-71.1,155459,24995,-130464,183575
+644,CA-44,CA,California,2012,Senate,84.4,15.2,-69.2,148846,26858,-121988,176436
+645,CA-45,CA,California,2012,President,43,54.8,11.8,133114,169489,36375,309410
+645,CA-45,CA,California,2012,Senate,44.4,55.5,11.1,133100,166484,33384,299972
+646,CA-46,CA,California,2012,President,61.4,36.2,-25.2,95479,56252,-39227,155462
+646,CA-46,CA,California,2012,Senate,63,37,-26,95192,55860,-39332,151052
+647,CA-47,CA,California,2012,President,60,37.5,-22.5,147456,92010,-55446,245606
+647,CA-47,CA,California,2012,Senate,61.4,38.5,-22.9,145405,91262,-54143,236871
+648,CA-48,CA,California,2012,President,43,54.7,11.7,133103,169249,36146,309470
+648,CA-48,CA,California,2012,Senate,44.9,55,10.1,134696,165061,30365,300030
+649,CA-49,CA,California,2012,President,45.7,52.4,6.7,134447,153856,19409,293887
+649,CA-49,CA,California,2012,Senate,46.7,53.3,6.6,132390,151156,18766,283546
+650,CA-50,CA,California,2012,President,37.6,60.4,22.8,102649,165104,62455,273217
+650,CA-50,CA,California,2012,Senate,39.5,60.5,21,104381,159734,55353,264115
+651,CA-51,CA,California,2012,President,69.4,28.9,-40.5,115610,48108,-67502,166549
+651,CA-51,CA,California,2012,Senate,70.1,29.9,-40.2,113109,48299,-64810,161408
+652,CA-52,CA,California,2012,President,52.1,45.7,-6.4,163911,143726,-20185,314557
+652,CA-52,CA,California,2012,Senate,54.4,45.5,-8.9,164676,137559,-27117,302608
+653,CA-53,CA,California,2012,President,61.4,36.4,-25,174616,103513,-71103,284385
+653,CA-53,CA,California,2012,Senate,63.3,36.7,-26.6,173272,100342,-72930,273614
+801,CO-01,CO,Colorado,2012,President,69,28.8,-40.2,254400,106334,-148066,368849
+802,CO-02,CO,Colorado,2012,President,57.9,39.5,-18.4,255209,174095,-81114,440764
+803,CO-03,CO,Colorado,2012,President,45.8,51.8,6,163886,185459,21573,357935
+804,CO-04,CO,Colorado,2012,President,39.2,58.5,19.3,140404,209415,69011,358054
+805,CO-05,CO,Colorado,2012,President,38.3,59.1,20.8,129903,200491,70588,339214
+806,CO-06,CO,Colorado,2012,President,51.6,46.5,-5.1,183024,165070,-17954,354836
+807,CO-07,CO,Colorado,2012,President,56.1,41.3,-14.8,196276,144379,-51897,349748
+901,CT-01,CT,Connecticut,2012,President,63.3,35.6,-27.7,200960,112982,-87978,317434
+901,CT-01,CT,Connecticut,2012,Senate,59.8,38.6,-21.2,183613,118527,-65086,307023
+902,CT-02,CT,Connecticut,2012,President,55.9,42.6,-13.3,177544,135235,-42309,317542
+902,CT-02,CT,Connecticut,2012,Senate,52.8,44.9,-7.9,160705,136857,-23848,304496
+903,CT-03,CT,Connecticut,2012,President,62.6,36.3,-26.3,191296,110912,-80384,305569
+903,CT-03,CT,Connecticut,2012,Senate,59.9,38.8,-21.1,175725,113834,-61891,293590
+904,CT-04,CT,Connecticut,2012,President,55.1,44,-11.1,170884,136600,-34284,310276
+904,CT-04,CT,Connecticut,2012,Senate,52.7,44.5,-8.2,159502,134909,-24593,302946
+905,CT-05,CT,Connecticut,2012,President,53.5,45.3,-8.2,164621,139347,-25274,307660
+905,CT-05,CT,Connecticut,2012,Senate,50.8,47.9,-2.9,150798,142104,-8694,296840
+1001,DE-01,DE,Delaware,2012,Governor,69.3,28.6,-40.7,275993,113793,-162200,398029
+1001,DE-01,DE,Delaware,2012,President,58.6,40,-18.6,242584,165484,-77100,413862
+1001,DE-01,DE,Delaware,2012,Senate,66.4,29,-37.4,265415,115700,-149715,399606
+1198,DC-AL,DC,District of Columbia,2012,President,90.9,7.3,-83.6,267070,21381,-245689,293764
+1201,FL-01,FL,Florida,2012,President,30.2,68.7,38.5,106814,242972,136158,353676
+1201,FL-01,FL,Florida,2012,Senate,35.8,61.3,25.5,123645,211474,87829,344935
+1202,FL-02,FL,Florida,2012,President,46.5,52.3,5.8,158751,178780,20029,341631
+1202,FL-02,FL,Florida,2012,Senate,54,43.4,-10.6,180226,144755,-35471,333595
+1203,FL-03,FL,Florida,2012,President,37.4,61.5,24.1,122708,202003,79295,328323
+1203,FL-03,FL,Florida,2012,Senate,44.7,52.4,7.7,142887,167644,24757,319828
+1204,FL-04,FL,Florida,2012,President,35.5,63.6,28.1,123938,222443,98505,349527
+1204,FL-04,FL,Florida,2012,Senate,42.1,54.5,12.4,143280,185525,42245,340497
+1205,FL-05,FL,Florida,2012,President,71.2,28.1,-43.1,196608,77414,-119194,275954
+1205,FL-05,FL,Florida,2012,Senate,74.1,24.3,-49.8,197575,64935,-132640,266702
+1206,FL-06,FL,Florida,2012,President,41.4,57.7,16.3,149955,209150,59195,362366
+1206,FL-06,FL,Florida,2012,Senate,47.9,49,1.1,169219,172977,3758,352908
+1207,FL-07,FL,Florida,2012,President,47.1,51.8,4.7,156382,172042,15660,332077
+1207,FL-07,FL,Florida,2012,Senate,53.6,43.8,-9.8,171707,140220,-31487,320357
+1208,FL-08,FL,Florida,2012,President,42.2,56.8,14.6,153138,206074,52936,362840
+1208,FL-08,FL,Florida,2012,Senate,49.5,47.2,-2.3,174595,166396,-8199,352824
+1209,FL-09,FL,Florida,2012,President,61.9,37.2,-24.7,170093,102173,-67920,274739
+1209,FL-09,FL,Florida,2012,Senate,66.1,31.1,-35,174252,81851,-92401,263587
+1210,FL-10,FL,Florida,2012,President,45.7,53.4,7.7,149532,174484,24952,326959
+1210,FL-10,FL,Florida,2012,Senate,52,45.2,-6.8,163754,142219,-21535,314709
+1211,FL-11,FL,Florida,2012,President,40.2,58.8,18.6,143380,209720,66340,356667
+1211,FL-11,FL,Florida,2012,Senate,48,48.3,0.3,167714,168882,1168,349308
+1212,FL-12,FL,Florida,2012,President,44.8,54,9.2,153386,185157,31771,342655
+1212,FL-12,FL,Florida,2012,Senate,52.5,43.8,-8.7,175032,145911,-29121,333211
+1213,FL-13,FL,Florida,2012,President,50.1,48.6,-1.5,171102,166087,-5015,341630
+1213,FL-13,FL,Florida,2012,Senate,57.4,39.1,-18.3,190826,129898,-60928,332357
+1214,FL-14,FL,Florida,2012,President,65.1,34,-31.1,191255,99834,-91421,293733
+1214,FL-14,FL,Florida,2012,Senate,69.2,28.4,-40.8,197489,81097,-116392,285327
+1215,FL-15,FL,Florida,2012,President,45.6,53.3,7.7,138145,161622,23477,303101
+1215,FL-15,FL,Florida,2012,Senate,52.4,45.1,-7.3,154146,132686,-21460,294294
+1216,FL-16,FL,Florida,2012,President,44.9,54.2,9.3,161079,194525,33446,358834
+1216,FL-16,FL,Florida,2012,Senate,50.4,46.7,-3.7,175818,162939,-12879,348951
+1217,FL-17,FL,Florida,2012,President,41.2,57.9,16.7,122440,172038,49598,297152
+1217,FL-17,FL,Florida,2012,Senate,47.2,49.2,2,136566,142247,5681,289311
+1218,FL-18,FL,Florida,2012,President,47.6,51.7,4.1,163067,177320,14253,342787
+1218,FL-18,FL,Florida,2012,Senate,53.6,44.5,-9.1,176172,146173,-29999,328608
+1219,FL-19,FL,Florida,2012,President,38.8,60.6,21.8,124296,194306,70010,320525
+1219,FL-19,FL,Florida,2012,Senate,42.7,54.5,11.8,133050,170010,36960,311713
+1220,FL-20,FL,Florida,2012,President,82.6,17,-65.6,216641,44526,-172115,262216
+1220,FL-20,FL,Florida,2012,Senate,84.6,15.2,-69.4,213163,38283,-174880,251876
+1221,FL-21,FL,Florida,2012,President,60.6,38.9,-21.7,196227,125822,-70405,323667
+1221,FL-21,FL,Florida,2012,Senate,65.7,32.9,-32.8,202558,101421,-101137,308489
+1222,FL-22,FL,Florida,2012,President,54.4,44.9,-9.5,178229,147262,-30967,327785
+1222,FL-22,FL,Florida,2012,Senate,58.9,39.7,-19.2,184361,124135,-60226,312761
+1223,FL-23,FL,Florida,2012,President,61.5,37.9,-23.6,176266,108696,-67570,286682
+1223,FL-23,FL,Florida,2012,Senate,65.1,34,-31.1,178057,93008,-85049,273614
+1224,FL-24,FL,Florida,2012,President,87.4,12.2,-75.2,227960,31710,-196250,260713
+1224,FL-24,FL,Florida,2012,Senate,87.1,11.7,-75.4,219344,29428,-189916,251900
+1225,FL-25,FL,Florida,2012,President,48.7,50.8,2.1,115565,120524,4959,237275
+1225,FL-25,FL,Florida,2012,Senate,49.3,45.7,-3.6,113170,105093,-8077,229750
+1226,FL-26,FL,Florida,2012,President,53.1,46.4,-6.7,141449,123521,-17928,266302
+1226,FL-26,FL,Florida,2012,Senate,55.5,44,-11.5,138775,110107,-28668,250153
+1227,FL-27,FL,Florida,2012,President,53.1,46.4,-6.7,129350,113241,-16109,243810
+1227,FL-27,FL,Florida,2012,Senate,55.2,43.3,-11.9,126069,98953,-27116,228383
+1301,GA-01,GA,Georgia,2012,President,43,55.9,12.9,111949,145460,33511,260272
+1302,GA-02,GA,Georgia,2012,President,58.6,40.8,-17.8,153998,107242,-46756,262817
+1303,GA-03,GA,Georgia,2012,President,33,65.9,32.9,97746,195071,97325,296074
+1304,GA-04,GA,Georgia,2012,President,73.6,25.6,-48,218499,75951,-142548,296825
+1305,GA-05,GA,Georgia,2012,President,83.1,15.8,-67.3,241217,45887,-195330,290297
+1306,GA-06,GA,Georgia,2012,President,37.5,60.8,23.3,115017,186807,71790,307044
+1307,GA-07,GA,Georgia,2012,President,38.3,60.2,21.9,101065,158854,57789,263877
+1308,GA-08,GA,Georgia,2012,President,37.5,61.6,24.1,99677,163908,64231,265979
+1309,GA-09,GA,Georgia,2012,President,20.5,78.1,57.6,54388,207498,153110,265604
+1310,GA-10,GA,Georgia,2012,President,36.3,62.5,26.2,107039,184160,77121,294736
+1311,GA-11,GA,Georgia,2012,President,31.5,66.9,35.4,94447,201014,106567,300265
+1312,GA-12,GA,Georgia,2012,President,43.6,55.4,11.8,117085,148688,31603,268458
+1313,GA-13,GA,Georgia,2012,President,69.2,30,-39.2,202794,87785,-115009,292922
+1314,GA-14,GA,Georgia,2012,President,25.3,73.2,47.9,58906,170364,111458,232761
+1501,HI-01,HI,Hawaii,2012,President,69.7,29,-40.7,151023,62875,-88148,216715
+1501,HI-01,HI,Hawaii,2012,Senate,59.9,40.1,-19.8,128540,85905,-42635,214445
+1502,HI-02,HI,Hawaii,2012,President,71.4,26.7,-44.7,155635,58140,-97495,217915
+1502,HI-02,HI,Hawaii,2012,Senate,65.2,34.8,-30.4,140949,75089,-65860,216038
+1601,ID-01,ID,Idaho,2012,President,32.2,64.9,32.7,105645,213080,107435,328244
+1602,ID-02,ID,Idaho,2012,President,33.1,64.1,31,107142,207831,100689,324046
+1701,IL-01,IL,Illinois,2012,President,79,20.2,-58.8,262668,67367,-195301,332697
+1702,IL-02,IL,Illinois,2012,President,80.7,18.5,-62.2,251147,57674,-193473,311311
+1703,IL-03,IL,Illinois,2012,President,55.9,42.6,-13.3,143676,109396,-34280,256926
+1704,IL-04,IL,Illinois,2012,President,80.9,17.1,-63.8,137065,28899,-108166,169351
+1705,IL-05,IL,Illinois,2012,President,66,31.8,-34.2,188324,90747,-97577,285349
+1706,IL-06,IL,Illinois,2012,President,45.1,53.3,8.2,151937,179606,27669,336934
+1707,IL-07,IL,Illinois,2012,President,87.2,11.8,-75.4,264185,35713,-228472,302927
+1708,IL-08,IL,Illinois,2012,President,57.4,40.9,-16.5,133206,95031,-38175,232184
+1709,IL-09,IL,Illinois,2012,President,65,33.3,-31.7,200656,102689,-97967,308591
+1710,IL-10,IL,Illinois,2012,President,57.5,41.1,-16.4,157397,112555,-44842,273785
+1711,IL-11,IL,Illinois,2012,President,57.8,40.6,-17.2,152265,107028,-45237,263509
+1712,IL-12,IL,Illinois,2012,President,49.8,48.1,-1.7,154346,149339,-5007,310199
+1713,IL-13,IL,Illinois,2012,President,48.6,48.9,0.3,146442,147377,935,301353
+1714,IL-14,IL,Illinois,2012,President,44.2,54.2,10,139858,171582,31724,316504
+1715,IL-15,IL,Illinois,2012,President,34.1,63.9,29.8,105065,197243,92178,308478
+1716,IL-16,IL,Illinois,2012,President,45.2,52.9,7.7,137165,160606,23441,303538
+1717,IL-17,IL,Illinois,2012,President,57.6,40.6,-17,169702,119753,-49949,294761
+1718,IL-18,IL,Illinois,2012,President,37.4,60.7,23.3,125036,202785,77749,334170
+1801,IN-01,IN,Indiana,2012,Governor,64,33.6,-30.4,176105,92502,-83603,275210
+1801,IN-01,IN,Indiana,2012,President,61.2,37.4,-23.8,182021,111217,-70804,297402
+1801,IN-01,IN,Indiana,2012,Senate,66.3,31,-35.3,183731,85877,-97854,276959
+1802,IN-02,IN,Indiana,2012,Governor,46.2,50.7,4.5,125793,138002,12209,272294
+1802,IN-02,IN,Indiana,2012,President,42.1,56.1,14,116324,154841,38517,276135
+1802,IN-02,IN,Indiana,2012,Senate,50,45.5,-4.5,136423,124073,-12350,272973
+1803,IN-03,IN,Indiana,2012,Governor,38.8,58.3,19.5,109682,164746,55064,282776
+1803,IN-03,IN,Indiana,2012,President,35.7,62.5,26.8,102534,179628,77094,287334
+1803,IN-03,IN,Indiana,2012,Senate,40.5,54,13.5,113365,151137,37772,279981
+1804,IN-04,IN,Indiana,2012,Governor,41,53.9,12.9,113322,149212,35890,276635
+1804,IN-04,IN,Indiana,2012,President,36.9,60.9,24,103103,170245,67142,279497
+1804,IN-04,IN,Indiana,2012,Senate,43.9,49.5,5.6,119793,134836,15043,272619
+1805,IN-05,IN,Indiana,2012,Governor,40.5,55.5,15,137259,187819,50560,338711
+1805,IN-05,IN,Indiana,2012,President,40.7,57.5,16.8,139300,196744,57444,342204
+1805,IN-05,IN,Indiana,2012,Senate,47.5,46.3,-1.2,159543,155541,-4002,336178
+1806,IN-06,IN,Indiana,2012,Governor,38.5,56.6,18.1,108369,159254,50885,281480
+1806,IN-06,IN,Indiana,2012,President,37.3,60.4,23.1,106371,172456,66085,285391
+1806,IN-06,IN,Indiana,2012,Senate,43.7,49,5.3,120752,135287,14535,276367
+1807,IN-07,IN,Indiana,2012,Governor,62.1,33.3,-28.8,161004,86258,-74746,259374
+1807,IN-07,IN,Indiana,2012,President,62.9,35.4,-27.5,164902,92674,-72228,262031
+1807,IN-07,IN,Indiana,2012,Senate,66.5,28.2,-38.3,171605,72782,-98823,258202
+1808,IN-08,IN,Indiana,2012,Governor,48.7,48.3,-0.4,141976,140778,-1198,291464
+1808,IN-08,IN,Indiana,2012,President,39.6,58.4,18.8,116465,171648,55183,293993
+1808,IN-08,IN,Indiana,2012,Senate,47.8,46.9,-0.9,137693,135122,-2571,288324
+1809,IN-09,IN,Indiana,2012,Governor,42.7,53.1,10.4,127970,159072,31102,299385
+1809,IN-09,IN,Indiana,2012,President,40.7,57.2,16.5,123436,173433,49997,303237
+1809,IN-09,IN,Indiana,2012,Senate,46.8,47.2,0.4,139843,141028,1185,298499
+1901,IA-01,IA,Iowa,2012,President,56.2,42.5,-13.7,225585,170753,-54832,401558
+1902,IA-02,IA,Iowa,2012,President,55.8,42.7,-13.1,219946,168534,-51412,394396
+1903,IA-03,IA,Iowa,2012,President,51.4,47.2,-4.2,203622,186645,-16977,395808
+1904,IA-04,IA,Iowa,2012,President,45.3,53.4,8.1,173391,204685,31294,383056
+2001,KS-01,KS,Kansas,2012,President,27.6,70.1,42.5,72699,184288,111589,263037
+2002,KS-02,KS,Kansas,2012,President,42.2,55.4,13.2,124370,163082,38712,294520
+2003,KS-03,KS,Kansas,2012,President,44.3,53.8,9.5,146406,177886,31480,330573
+2004,KS-04,KS,Kansas,2012,President,36.1,61.6,25.5,96433,164553,68120,267130
+2101,KY-01,KY,Kentucky,2012,President,32.1,66.4,34.3,95273,197074,101801,296799
+2102,KY-02,KY,Kentucky,2012,President,35.1,63.3,28.2,103432,186207,82775,294349
+2103,KY-03,KY,Kentucky,2012,President,55.7,42.8,-12.9,183015,140539,-42476,328481
+2104,KY-04,KY,Kentucky,2012,President,34.8,63.4,28.6,108328,197131,88803,311058
+2105,KY-05,KY,Kentucky,2012,President,23.2,75,51.8,60785,196167,135382,261662
+2106,KY-06,KY,Kentucky,2012,President,42.2,55.8,13.6,128537,170076,41539,304707
+2201,LA-01,LA,Louisiana,2012,President,26.9,70.9,44,89418,235877,146459,332612
+2202,LA-02,LA,Louisiana,2012,President,75.8,22.8,-53,248982,74893,-174089,328474
+2203,LA-03,LA,Louisiana,2012,President,32.3,66.1,33.8,107611,220490,112879,333436
+2204,LA-04,LA,Louisiana,2012,President,39.7,59,19.3,128612,191416,62804,324243
+2205,LA-05,LA,Louisiana,2012,President,37.7,61,23.3,124102,201058,76956,329443
+2206,LA-06,LA,Louisiana,2012,President,32,66.1,34.1,110416,228528,118112,345509
+2301,ME-01,ME,Maine,2012,President,59.6,38.2,-21.4,223103,142993,-80110,374331
+2301,ME-01,ME,Maine,2012,Senate,56.7,28.2,-28.5,207707,103391,-104316,366450
+2302,ME-02,ME,Maine,2012,President,52.9,44.4,-8.5,178203,149283,-28920,336573
+2302,ME-02,ME,Maine,2012,Senate,49.2,33.8,-15.4,162873,112008,-50865,331238
+2401,MD-01,MD,Maryland,2012,President,37.7,60.4,22.7,134072,214704,80632,355531
+2401,MD-01,MD,Maryland,2012,Senate,33.8,42.8,9,117897,148974,31077,348459
+2402,MD-02,MD,Maryland,2012,President,63.1,35,-28.1,195114,108261,-86853,309251
+2402,MD-02,MD,Maryland,2012,Senate,56.9,22.6,-34.3,172609,68621,-103988,303478
+2403,MD-03,MD,Maryland,2012,President,60.7,37.1,-23.6,203772,124541,-79231,335698
+2403,MD-03,MD,Maryland,2012,Senate,54.3,26.3,-28,178416,86490,-91926,328329
+2404,MD-04,MD,Maryland,2012,President,78.1,20.8,-57.3,255707,68196,-187511,327506
+2404,MD-04,MD,Maryland,2012,Senate,70.1,15.6,-54.5,223796,49944,-173852,319436
+2405,MD-05,MD,Maryland,2012,President,66.1,32.4,-33.7,234908,115052,-119856,355289
+2405,MD-05,MD,Maryland,2012,Senate,59.5,23.6,-35.9,205381,81585,-123796,345256
+2406,MD-06,MD,Maryland,2012,President,55.2,42.8,-12.4,178613,138675,-39938,323763
+2406,MD-06,MD,Maryland,2012,Senate,50.1,34.6,-15.5,157508,108606,-48902,314178
+2407,MD-07,MD,Maryland,2012,President,76.2,22.3,-53.9,256965,75289,-181676,337314
+2407,MD-07,MD,Maryland,2012,Senate,67.9,15.4,-52.5,223418,50701,-172717,329242
+2408,MD-08,MD,Maryland,2012,President,62,36,-26,218691,127151,-91540,352900
+2408,MD-08,MD,Maryland,2012,Senate,56.5,28.5,-28,195003,98369,-96634,344857
+2501,MA-01,MA,Massachusetts,2012,President,64,34.3,-29.7,213423,114339,-99084,333430
+2501,MA-01,MA,Massachusetts,2012,Senate,57.1,42.8,-14.3,189931,142268,-47663,332355
+2502,MA-02,MA,Massachusetts,2012,President,58.7,39.2,-19.5,199549,133195,-66354,339882
+2502,MA-02,MA,Massachusetts,2012,Senate,51.4,48.6,-2.8,174649,164828,-9821,339477
+2503,MA-03,MA,Massachusetts,2012,President,56.9,41.4,-15.5,189461,137869,-51592,332991
+2503,MA-03,MA,Massachusetts,2012,Senate,49.1,50.8,1.7,163391,168826,5435,332501
+2504,MA-04,MA,Massachusetts,2012,President,57.2,41.2,-16,211895,152845,-59050,370671
+2504,MA-04,MA,Massachusetts,2012,Senate,49.6,50.3,0.7,183479,186059,2580,369647
+2505,MA-05,MA,Massachusetts,2012,President,65.2,33.1,-32.1,235984,119934,-116050,362073
+2505,MA-05,MA,Massachusetts,2012,Senate,58.7,41.2,-17.5,212382,148935,-63447,361679
+2506,MA-06,MA,Massachusetts,2012,President,54.7,43.9,-10.8,212003,169966,-42037,387392
+2506,MA-06,MA,Massachusetts,2012,Senate,46.4,53.6,7.2,179444,207491,28047,386953
+2507,MA-07,MA,Massachusetts,2012,President,82.5,15.6,-66.9,233382,44275,-189107,283035
+2507,MA-07,MA,Massachusetts,2012,Senate,78.4,21.3,-57.1,221376,60140,-161236,282263
+2508,MA-08,MA,Massachusetts,2012,President,57.8,40.8,-17,213364,150825,-62539,369360
+2508,MA-08,MA,Massachusetts,2012,Senate,50.1,49.9,-0.2,184797,184076,-721,369071
+2509,MA-09,MA,Massachusetts,2012,President,55.5,43.1,-12.4,212701,165212,-47489,383279
+2509,MA-09,MA,Massachusetts,2012,Senate,48.8,51,2.2,186897,195425,8528,382952
+2601,MI-01,MI,Michigan,2012,President,45.3,53.6,8.3,160199,189406,29207,353493
+2601,MI-01,MI,Michigan,2012,Senate,52.3,44.4,-7.9,182542,154852,-27690,348928
+2602,MI-02,MI,Michigan,2012,President,43.1,56,12.9,142080,184755,42675,329803
+2602,MI-02,MI,Michigan,2012,Senate,44.8,52.3,7.5,146333,170792,24459,326681
+2603,MI-03,MI,Michigan,2012,President,45.8,53.1,7.3,153069,177742,24673,334490
+2603,MI-03,MI,Michigan,2012,Senate,47.9,48.5,0.6,158973,160870,1897,331868
+2604,MI-04,MI,Michigan,2012,President,45.5,53.5,8,146088,171864,25776,321164
+2604,MI-04,MI,Michigan,2012,Senate,53.1,43.7,-9.4,168097,138265,-29832,316371
+2605,MI-05,MI,Michigan,2012,President,60.7,38.3,-22.4,205800,129903,-75897,339094
+2605,MI-05,MI,Michigan,2012,Senate,66.6,30.1,-36.5,223313,101000,-122313,335121
+2606,MI-06,MI,Michigan,2012,President,48.8,50.2,1.4,158950,163309,4359,325514
+2606,MI-06,MI,Michigan,2012,Senate,50.2,46.3,-3.9,160774,148128,-12646,320080
+2607,MI-07,MI,Michigan,2012,President,47.9,51,3.1,159012,169268,10256,331931
+2607,MI-07,MI,Michigan,2012,Senate,53.5,43.1,-10.4,173634,140114,-33520,324818
+2608,MI-08,MI,Michigan,2012,President,48,51.1,3.1,172131,183512,11381,358873
+2608,MI-08,MI,Michigan,2012,Senate,52.5,44.2,-8.3,185097,156142,-28955,352871
+2609,MI-09,MI,Michigan,2012,President,57.2,41.9,-15.3,199625,146185,-53440,348951
+2609,MI-09,MI,Michigan,2012,Senate,63.1,33.5,-29.6,216210,114828,-101382,342437
+2610,MI-10,MI,Michigan,2012,President,43.7,55.3,11.6,148429,187653,39224,339477
+2610,MI-10,MI,Michigan,2012,Senate,54,42.7,-11.3,179553,142182,-37371,332740
+2611,MI-11,MI,Michigan,2012,President,46.9,52.3,5.4,178768,199308,20540,381125
+2611,MI-11,MI,Michigan,2012,Senate,51.2,45,-6.2,192023,168929,-23094,375268
+2612,MI-12,MI,Michigan,2012,President,66.2,32.8,-33.4,217492,107675,-109817,328452
+2612,MI-12,MI,Michigan,2012,Senate,69.5,26.6,-42.9,225112,86103,-139009,324069
+2613,MI-13,MI,Michigan,2012,President,85.2,14.3,-70.9,249656,41881,-207775,293002
+2613,MI-13,MI,Michigan,2012,Senate,86.5,11.1,-75.4,250055,32124,-217931,289237
+2614,MI-14,MI,Michigan,2012,President,81,18.6,-62.4,273270,62794,-210476,337414
+2614,MI-14,MI,Michigan,2012,Senate,82.5,16,-66.5,274111,53057,-221054,332430
+2701,MN-01,MN,Minnesota,2012,President,49.6,48.2,-1.4,170377,165720,-4657,343657
+2701,MN-01,MN,Minnesota,2012,Senate,62.6,32.3,-30.3,207533,107055,-100478,331535
+2702,MN-02,MN,Minnesota,2012,President,49.1,49,-0.1,184802,184576,-226,376532
+2702,MN-02,MN,Minnesota,2012,Senate,61.6,34.3,-27.3,226102,125988,-100114,366787
+2703,MN-03,MN,Minnesota,2012,President,49.6,48.8,-0.8,199093,195802,-3291,401316
+2703,MN-03,MN,Minnesota,2012,Senate,62.6,34.3,-28.3,244967,134333,-110634,391396
+2704,MN-04,MN,Minnesota,2012,President,62.5,35.5,-27,231511,131521,-99990,370441
+2704,MN-04,MN,Minnesota,2012,Senate,71.2,24.6,-46.6,255214,88336,-166878,358652
+2705,MN-05,MN,Minnesota,2012,President,73.5,24,-49.5,274635,89643,-184992,373618
+2705,MN-05,MN,Minnesota,2012,Senate,78,16.9,-61.1,284354,61738,-222616,364699
+2706,MN-06,MN,Minnesota,2012,President,41.5,56.5,15,151238,205652,54414,364173
+2706,MN-06,MN,Minnesota,2012,Senate,58.7,37.2,-21.5,207462,131551,-75911,353241
+2707,MN-07,MN,Minnesota,2012,President,44.1,53.9,9.8,147750,180334,32584,334780
+2707,MN-07,MN,Minnesota,2012,Senate,61.2,34.2,-27,200024,111575,-88449,326670
+2708,MN-08,MN,Minnesota,2012,President,51.7,46.2,-5.5,186761,166977,-19784,361326
+2708,MN-08,MN,Minnesota,2012,Senate,65.4,30.7,-34.7,228939,107398,-121541,350227
+2801,MS-01,MS,Mississippi,2012,President,37,61.9,24.9,118438,197984,79546,319941
+2801,MS-01,MS,Mississippi,2012,Senate,35.2,63,27.8,110365,197558,87193,313628
+2802,MS-02,MS,Mississippi,2012,President,66.4,33,-33.4,219416,109228,-110188,330628
+2802,MS-02,MS,Mississippi,2012,Senate,60.9,36.5,-24.4,188587,113006,-75581,309561
+2803,MS-03,MS,Mississippi,2012,President,39.1,60,20.9,132968,204180,71212,340210
+2803,MS-03,MS,Mississippi,2012,Senate,35.8,62.5,26.7,118251,206278,88027,330093
+2804,MS-04,MS,Mississippi,2012,President,31.2,67.6,36.4,92127,199354,107227,295021
+2804,MS-04,MS,Mississippi,2012,Senate,29.9,66.9,37,86263,192784,106521,288285
+2901,MO-01,MO,Missouri,2012,Governor,81.3,16.2,-65.1,280769,55932,-224837,345192
+2901,MO-01,MO,Missouri,2012,President,79.9,18.9,-61,280194,66286,-213908,350688
+2901,MO-01,MO,Missouri,2012,Senate,84.3,13.3,-71,292329,46044,-246285,346670
+2902,MO-02,MO,Missouri,2012,Governor,50.7,47.4,-3.3,206018,192578,-13440,406678
+2902,MO-02,MO,Missouri,2012,President,41.4,57.1,15.7,170727,235428,64701,412340
+2902,MO-02,MO,Missouri,2012,Senate,51.7,42.6,-9.1,210433,173195,-37238,406808
+2903,MO-03,MO,Missouri,2012,Governor,48.2,49.1,0.9,168996,172092,3096,350546
+2903,MO-03,MO,Missouri,2012,President,36.1,62,25.9,127443,219156,91713,353312
+2903,MO-03,MO,Missouri,2012,Senate,47.1,46.5,-0.6,164506,162655,-1851,349534
+2904,MO-04,MO,Missouri,2012,Governor,49.1,47.4,-1.7,159940,154421,-5519,325539
+2904,MO-04,MO,Missouri,2012,President,36.4,61.2,24.8,119908,201672,81764,329488
+2904,MO-04,MO,Missouri,2012,Senate,48.6,43.3,-5.3,158204,140756,-17448,325420
+2905,MO-05,MO,Missouri,2012,Governor,66,31.2,-34.8,220289,104158,-116131,333695
+2905,MO-05,MO,Missouri,2012,President,58.9,39.4,-19.5,199298,133185,-66113,338233
+2905,MO-05,MO,Missouri,2012,Senate,66.6,27.6,-39,222545,92443,-130102,334349
+2906,MO-06,MO,Missouri,2012,Governor,50.1,47,-3.1,169786,159163,-10623,338945
+2906,MO-06,MO,Missouri,2012,President,37.9,60,22.1,129610,205283,75673,342077
+2906,MO-06,MO,Missouri,2012,Senate,50.7,41.9,-8.8,171414,141872,-29542,338330
+2907,MO-07,MO,Missouri,2012,Governor,43.7,53.4,9.7,141908,173176,31268,324381
+2907,MO-07,MO,Missouri,2012,President,30.3,67.6,37.3,98916,220216,121300,325978
+2907,MO-07,MO,Missouri,2012,Senate,41.8,51.1,9.3,134596,164673,30077,322253
+2908,MO-08,MO,Missouri,2012,Governor,48.3,49.1,0.8,146349,148745,2396,302908
+2908,MO-08,MO,Missouri,2012,President,32,65.9,33.9,97700,201214,103514,305326
+2908,MO-08,MO,Missouri,2012,Senate,46.3,47.8,1.5,140098,144521,4423,302429
+3001,MT-01,MT,Montana,2012,Governor,48.9,47.3,-1.6,236450,228879,-7571,483489
+3001,MT-01,MT,Montana,2012,President,41.7,55.4,13.7,201839,267928,66089,483797
+3001,MT-01,MT,Montana,2012,Senate,48.6,44.9,-3.7,236123,218051,-18072,486066
+3101,NE-01,NE,Nebraska,2012,President,40.8,57.4,16.6,107994,152122,44128,264884
+3101,NE-01,NE,Nebraska,2012,Senate,45,55,10,118817,145302,26485,264160
+3102,NE-02,NE,Nebraska,2012,President,45.8,52.8,7,121971,140880,18909,266583
+3102,NE-02,NE,Nebraska,2012,Senate,49.8,50,0.2,132456,132795,339,265840
+3103,NE-03,NE,Nebraska,2012,President,27.8,70.2,42.4,72116,182062,109946,259365
+3103,NE-03,NE,Nebraska,2012,Senate,31.5,68.5,37,81705,177495,95790,259200
+3201,NV-01,NV,Nevada,2012,President,65.6,32.4,-33.2,123205,60813,-62392,187773
+3201,NV-01,NV,Nevada,2012,Senate,58.3,31.4,-26.9,107206,57841,-49365,184005
+3202,NV-02,NV,Nevada,2012,President,44.8,52.9,8.1,131542,155187,23645,293479
+3202,NV-02,NV,Nevada,2012,Senate,34.3,55.8,21.5,99453,162039,62586,290204
+3203,NV-03,NV,Nevada,2012,President,49.5,48.7,-0.8,140501,138238,-2263,283848
+3203,NV-03,NV,Nevada,2012,Senate,43.4,48,4.6,120847,133651,12804,278153
+3204,NV-04,NV,Nevada,2012,President,54.4,43.7,-10.7,136124,109330,-26794,250208
+3204,NV-04,NV,Nevada,2012,Senate,48.3,42.4,-5.9,118574,104125,-14449,245443
+3301,NH-01,NH,New Hampshire,2012,Governor,53,44.4,-8.6,185242,155351,-29891,349560
+3301,NH-01,NH,New Hampshire,2012,President,50.2,48.6,-1.6,179148,173419,-5729,356849
+3302,NH-02,NH,New Hampshire,2012,Governor,56.3,40.6,-15.7,193692,139675,-54017,344317
+3302,NH-02,NH,New Hampshire,2012,President,54.2,44.5,-9.7,190413,156499,-33914,351481
+3401,NJ-01,NJ,New Jersey,2012,President,65.1,33.8,-31.3,212236,110377,-101859,326201
+3401,NJ-01,NJ,New Jersey,2012,Senate,66.8,31.7,-35.1,207568,98568,-109000,310844
+3402,NJ-02,NJ,New Jersey,2012,President,53.5,45.4,-8.1,166906,141479,-25427,311815
+3402,NJ-02,NJ,New Jersey,2012,Senate,54.6,43.3,-11.3,158116,125301,-32815,289432
+3403,NJ-03,NJ,New Jersey,2012,President,51.8,47.2,-4.6,179028,163203,-15825,345688
+3403,NJ-03,NJ,New Jersey,2012,Senate,52.1,47,-5.1,170159,153489,-16670,326694
+3404,NJ-04,NJ,New Jersey,2012,President,44.7,54.2,9.5,148622,180439,31817,332721
+3404,NJ-04,NJ,New Jersey,2012,Senate,44.7,53.3,8.6,140391,167368,26977,313896
+3405,NJ-05,NJ,New Jersey,2012,President,47.9,51,3.1,162305,172486,10181,338515
+3405,NJ-05,NJ,New Jersey,2012,Senate,49.5,49,-0.5,154877,153261,-1616,312702
+3406,NJ-06,NJ,New Jersey,2012,President,61.4,37.4,-24,163391,99466,-63925,266050
+3406,NJ-06,NJ,New Jersey,2012,Senate,60.5,37.3,-23.2,151077,93134,-57943,249650
+3407,NJ-07,NJ,New Jersey,2012,President,46.3,52.5,6.2,157635,178521,20886,340239
+3407,NJ-07,NJ,New Jersey,2012,Senate,46.4,52.1,5.7,146690,164732,18042,316229
+3408,NJ-08,NJ,New Jersey,2012,President,78.2,20.8,-57.4,162232,43032,-119200,207337
+3408,NJ-08,NJ,New Jersey,2012,Senate,80.1,17.7,-62.4,148244,32697,-115547,185127
+3409,NJ-09,NJ,New Jersey,2012,President,68.3,30.8,-37.5,173082,77951,-95131,253313
+3409,NJ-09,NJ,New Jersey,2012,Senate,69.9,27.7,-42.2,159727,63237,-96490,228427
+3410,NJ-10,NJ,New Jersey,2012,President,87.9,11.5,-76.4,239483,31379,-208104,272497
+3410,NJ-10,NJ,New Jersey,2012,Senate,87.3,10.6,-76.7,212606,25729,-186877,243405
+3411,NJ-11,NJ,New Jersey,2012,President,46.6,52.4,5.8,163493,183775,20282,350776
+3411,NJ-11,NJ,New Jersey,2012,Senate,47.5,50.8,3.3,151815,162359,10544,319727
+3412,NJ-12,NJ,New Jersey,2012,President,66.5,32.4,-34.1,198197,96642,-101555,298118
+3412,NJ-12,NJ,New Jersey,2012,Senate,66.5,32.4,-34.1,185160,90255,-94905,278535
+3501,NM-01,NM,New Mexico,2012,President,55.3,39.6,-15.7,155915,111749,-44166,282048
+3501,NM-01,NM,New Mexico,2012,Senate,53.5,43.3,-10.2,149725,121288,-28437,280071
+3502,NM-02,NM,New Mexico,2012,President,44.9,51.7,6.8,103438,119168,15730,230441
+3502,NM-02,NM,New Mexico,2012,Senate,44.3,51.1,6.8,100871,116280,15409,227560
+3503,NM-03,NM,New Mexico,2012,President,57.5,38.7,-18.8,155982,104871,-51111,271157
+3503,NM-03,NM,New Mexico,2012,Senate,54.1,42.4,-11.7,145121,113691,-31430,268161
+3601,NY-01,NY,New York,2012,President,49.6,49.1,-0.5,146708,145115,-1593,295667
+3601,NY-01,NY,New York,2012,Senate,62.2,36.6,-25.6,173753,102306,-71447,279419
+3602,NY-02,NY,New York,2012,President,51.6,47.2,-4.4,140817,128791,-12026,272883
+3602,NY-02,NY,New York,2012,Senate,63,35.3,-27.7,162371,91040,-71331,257811
+3603,NY-03,NY,New York,2012,President,50.8,48.2,-2.6,155451,147617,-7834,306129
+3603,NY-03,NY,New York,2012,Senate,62.8,36.5,-26.3,182189,105757,-76432,289989
+3604,NY-04,NY,New York,2012,President,56.3,42.8,-13.5,173508,131750,-41758,308030
+3604,NY-04,NY,New York,2012,Senate,66.2,32.9,-33.3,192336,95573,-96763,290687
+3605,NY-05,NY,New York,2012,President,90.6,9.1,-81.5,192374,19325,-173049,212336
+3605,NY-05,NY,New York,2012,Senate,92.7,7.2,-85.5,184226,14388,-169838,198778
+3606,NY-06,NY,New York,2012,President,67.8,31,-36.8,125496,57455,-68041,185173
+3606,NY-06,NY,New York,2012,Senate,75.1,22.3,-52.8,130075,38647,-91428,173154
+3607,NY-07,NY,New York,2012,President,88.4,10.3,-78.1,159552,18671,-140881,180570
+3607,NY-07,NY,New York,2012,Senate,88.8,7.5,-81.3,151035,12749,-138286,170064
+3608,NY-08,NY,New York,2012,President,89.3,10.1,-79.2,210018,23869,-186149,235299
+3608,NY-08,NY,New York,2012,Senate,92.2,7.4,-84.8,201956,16189,-185767,219090
+3609,NY-09,NY,New York,2012,President,85.3,13.8,-71.5,204281,33156,-171125,239593
+3609,NY-09,NY,New York,2012,Senate,90.6,9.4,-81.2,203223,21153,-182070,224376
+3610,NY-10,NY,New York,2012,President,73.7,25,-48.7,173650,58992,-114658,235706
+3610,NY-10,NY,New York,2012,Senate,80.6,17,-63.6,180268,38027,-142241,223706
+3611,NY-11,NY,New York,2012,President,51.6,47.3,-4.3,110407,101262,-9145,214023
+3611,NY-11,NY,New York,2012,Senate,64.4,34.2,-30.2,131444,69747,-61697,203952
+3612,NY-12,NY,New York,2012,President,76.9,21.5,-55.4,205919,57575,-148344,267778
+3612,NY-12,NY,New York,2012,Senate,83.2,16.8,-66.4,209645,42303,-167342,251948
+3613,NY-13,NY,New York,2012,President,94.6,4.6,-90,219361,10558,-208803,231773
+3613,NY-13,NY,New York,2012,Senate,91.8,3.8,-88,198640,8164,-190476,216501
+3614,NY-14,NY,New York,2012,President,80.7,18.3,-62.4,136783,30978,-105805,169456
+3614,NY-14,NY,New York,2012,Senate,85.3,13.8,-71.5,134880,21870,-113010,158056
+3615,NY-15,NY,New York,2012,President,96.7,3,-93.7,171366,5315,-166051,177213
+3615,NY-15,NY,New York,2012,Senate,95.7,2.7,-93,157584,4399,-153185,164592
+3616,NY-16,NY,New York,2012,President,73.7,25.5,-48.2,197365,68373,-128992,267881
+3616,NY-16,NY,New York,2012,Senate,79.8,19.2,-60.6,198813,47929,-150884,249281
+3617,NY-17,NY,New York,2012,President,57.1,41.9,-15.2,168020,123190,-44830,294152
+3617,NY-17,NY,New York,2012,Senate,68.8,30.5,-38.3,188540,83580,-104960,273927
+3618,NY-18,NY,New York,2012,President,51.4,47.1,-4.3,149610,137144,-12466,291121
+3618,NY-18,NY,New York,2012,Senate,64.3,34.2,-30.1,178992,95207,-83785,278567
+3619,NY-19,NY,New York,2012,President,52.1,45.9,-6.2,157967,138981,-18986,303008
+3619,NY-19,NY,New York,2012,Senate,66.1,32.4,-33.7,193162,94671,-98491,292242
+3620,NY-20,NY,New York,2012,President,59.2,38.8,-20.4,186460,122230,-64230,314990
+3620,NY-20,NY,New York,2012,Senate,71.1,27.3,-43.8,216585,83079,-133506,304456
+3621,NY-21,NY,New York,2012,President,52.2,46.1,-6.1,138889,122471,-16418,265880
+3621,NY-21,NY,New York,2012,Senate,65.5,33.1,-32.4,165689,83839,-81850,252982
+3622,NY-22,NY,New York,2012,President,48.8,49.2,0.4,135172,136500,1328,277216
+3622,NY-22,NY,New York,2012,Senate,61.8,36.1,-25.7,161790,94409,-67381,261724
+3623,NY-23,NY,New York,2012,President,48.4,49.6,1.2,133949,137312,3363,276797
+3623,NY-23,NY,New York,2012,Senate,59,39.2,-19.8,156037,103589,-52448,264450
+3624,NY-24,NY,New York,2012,President,57,41.1,-15.9,171502,123534,-47968,300750
+3624,NY-24,NY,New York,2012,Senate,65.3,32,-33.3,187190,91844,-95346,286625
+3625,NY-25,NY,New York,2012,President,58.8,39.4,-19.4,187753,125897,-61856,319399
+3625,NY-25,NY,New York,2012,Senate,66.8,31.4,-35.4,202819,95479,-107340,303828
+3626,NY-26,NY,New York,2012,President,63.9,34.3,-29.6,193362,103743,-89619,302551
+3626,NY-26,NY,New York,2012,Senate,72.7,24.8,-47.9,207409,70699,-136710,285276
+3627,NY-27,NY,New York,2012,President,42.9,55.3,12.4,140176,180703,40527,326761
+3627,NY-27,NY,New York,2012,Senate,55.9,43,-12.9,171857,132126,-39731,307426
+3701,NC-01,NC,North Carolina,2012,Governor,69.2,29.3,-39.9,237869,100806,-137063,343929
+3701,NC-01,NC,North Carolina,2012,President,71.6,27.9,-43.7,247611,96402,-151209,345742
+3702,NC-02,NC,North Carolina,2012,Governor,37.6,60.1,22.5,120159,191995,71836,319322
+3702,NC-02,NC,North Carolina,2012,President,41.7,57.3,15.6,134016,183972,49956,321200
+3703,NC-03,NC,North Carolina,2012,Governor,38.2,59.4,21.2,120040,186394,66354,314032
+3703,NC-03,NC,North Carolina,2012,President,41,58,17,130053,183925,53872,317149
+3704,NC-04,NC,North Carolina,2012,Governor,65.5,31.3,-34.2,235134,112283,-122851,358711
+3704,NC-04,NC,North Carolina,2012,President,71.4,27.4,-44,258202,99068,-159134,361609
+3705,NC-05,NC,North Carolina,2012,Governor,34.2,63.8,29.6,120475,224778,104303,352455
+3705,NC-05,NC,North Carolina,2012,President,39.8,59.1,19.3,140633,208869,68236,353389
+3706,NC-06,NC,North Carolina,2012,Governor,36.6,61.3,24.7,135269,226801,91532,370084
+3706,NC-06,NC,North Carolina,2012,President,41.3,57.7,16.4,154073,214871,60798,372671
+3707,NC-07,NC,North Carolina,2012,Governor,36.6,61.4,24.8,124282,208208,83926,339122
+3707,NC-07,NC,North Carolina,2012,President,39.9,59.2,19.3,136091,202259,66168,341423
+3708,NC-08,NC,North Carolina,2012,Governor,35.6,62.7,27.1,109181,192336,83155,306870
+3708,NC-08,NC,North Carolina,2012,President,41,58.1,17.1,126223,178731,52508,307724
+3709,NC-09,NC,North Carolina,2012,Governor,30.5,67.8,37.3,116696,259745,143049,382976
+3709,NC-09,NC,North Carolina,2012,President,42.8,56.2,13.4,164739,216215,51476,384802
+3710,NC-10,NC,North Carolina,2012,Governor,36.3,61.8,25.5,123410,209721,86311,339505
+3710,NC-10,NC,North Carolina,2012,President,40.9,58,17.1,139439,197769,58330,340959
+3711,NC-11,NC,North Carolina,2012,Governor,34.3,63.4,29.1,114985,212412,97427,335298
+3711,NC-11,NC,North Carolina,2012,President,37.8,60.9,23.1,127563,205553,77990,337504
+3712,NC-12,NC,North Carolina,2012,Governor,70.9,26.7,-44.2,224369,84420,-139949,316541
+3712,NC-12,NC,North Carolina,2012,President,78.5,20.8,-57.7,249654,66088,-183566,317968
+3713,NC-13,NC,North Carolina,2012,Governor,38.4,59.3,20.9,149710,230808,81098,389451
+3713,NC-13,NC,North Carolina,2012,President,43.5,55.4,11.9,170093,216674,46581,391069
+3801,ND-01,ND,North Dakota,2012,Governor,34.3,63.1,28.8,109048,200525,91477,317814
+3801,ND-01,ND,North Dakota,2012,President,38.9,58.7,19.8,124827,188163,63336,320686
+3801,ND-01,ND,North Dakota,2012,Senate,50.2,49.3,-0.9,161337,158401,-2936,321144
+3901,OH-01,OH,Ohio,2012,President,46.3,52.4,6.1,168195,190504,22309,363424
+3901,OH-01,OH,Ohio,2012,Senate,47.2,49.1,1.9,168095,174942,6847,356028
+3902,OH-02,OH,Ohio,2012,President,43.7,54.7,11,155027,194409,39382,355118
+3902,OH-02,OH,Ohio,2012,Senate,44.5,51,6.5,153734,176153,22419,345278
+3903,OH-03,OH,Ohio,2012,President,69.7,28.9,-40.8,217969,90434,-127535,312782
+3903,OH-03,OH,Ohio,2012,Senate,68.5,27.8,-40.7,210391,85282,-125109,307153
+3904,OH-04,OH,Ohio,2012,President,42,56,14,139228,185512,46284,331367
+3904,OH-04,OH,Ohio,2012,Senate,40.5,54.2,13.7,132219,177008,44789,326728
+3905,OH-05,OH,Ohio,2012,President,44.1,53.9,9.8,159592,195075,35483,361905
+3905,OH-05,OH,Ohio,2012,Senate,43.3,51.8,8.5,153571,183742,30171,354728
+3906,OH-06,OH,Ohio,2012,President,42.7,55.2,12.5,136522,176593,40071,319831
+3906,OH-06,OH,Ohio,2012,Senate,44.6,49.9,5.3,138804,155293,16489,311207
+3907,OH-07,OH,Ohio,2012,President,44.2,53.7,9.5,147660,179312,31652,333986
+3907,OH-07,OH,Ohio,2012,Senate,44.1,49.8,5.7,144545,162955,18410,327416
+3908,OH-08,OH,Ohio,2012,President,36.4,61.9,25.5,124478,211436,86958,341723
+3908,OH-08,OH,Ohio,2012,Senate,36.5,58.9,22.4,122780,198038,75258,336168
+3909,OH-09,OH,Ohio,2012,President,67.6,30.9,-36.7,217146,99223,-117923,321187
+3909,OH-09,OH,Ohio,2012,Senate,66.6,29,-37.6,207668,90393,-117275,312003
+3910,OH-10,OH,Ohio,2012,President,48.2,50.1,1.9,172942,179813,6871,358856
+3910,OH-10,OH,Ohio,2012,Senate,48.5,47.7,-0.8,170800,168057,-2743,352139
+3911,OH-11,OH,Ohio,2012,President,82.8,16.5,-66.3,298788,59753,-239035,361068
+3911,OH-11,OH,Ohio,2012,Senate,81.4,15.6,-65.8,281775,54056,-227719,346111
+3912,OH-12,OH,Ohio,2012,President,43.9,54.4,10.5,167441,207387,39946,381310
+3912,OH-12,OH,Ohio,2012,Senate,44.3,51.1,6.8,165987,191583,25596,375009
+3913,OH-13,OH,Ohio,2012,President,62.9,35.4,-27.5,212616,119625,-92991,337987
+3913,OH-13,OH,Ohio,2012,Senate,63.8,31,-32.8,208918,101458,-107460,327512
+3914,OH-14,OH,Ohio,2012,President,47.6,50.9,3.3,179769,192270,12501,377705
+3914,OH-14,OH,Ohio,2012,Senate,48.2,47.2,-1,176662,173271,-3391,366816
+3915,OH-15,OH,Ohio,2012,President,46.3,51.9,5.6,161227,180443,19216,347933
+3915,OH-15,OH,Ohio,2012,Senate,46.1,48.8,2.7,157758,167131,9373,342254
+3916,OH-16,OH,Ohio,2012,President,45.2,53.4,8.2,169108,199650,30542,373994
+3916,OH-16,OH,Ohio,2012,Senate,46.6,48.6,2,169059,176382,7323,362566
+4001,OK-01,OK,Oklahoma,2012,President,34.2,65.8,31.6,98321,188961,90640,287282
+4002,OK-02,OK,Oklahoma,2012,President,32.2,67.8,35.6,81179,170983,89804,252162
+4003,OK-03,OK,Oklahoma,2012,President,26.1,73.9,47.8,70346,199390,129044,269736
+4004,OK-04,OK,Oklahoma,2012,President,32.9,67.1,34.2,86285,176067,89782,262352
+4005,OK-05,OK,Oklahoma,2012,President,40.8,59.2,18.4,107416,155924,48508,263340
+4101,OR-01,OR,Oregon,2012,President,57.3,40,-17.3,201028,140410,-60618,350913
+4102,OR-02,OR,Oregon,2012,President,40.5,56.8,16.3,139940,196568,56628,345846
+4103,OR-03,OR,Oregon,2012,President,72,24.7,-47.3,267966,91827,-176139,372071
+4104,OR-04,OR,Oregon,2012,President,51.7,45,-6.7,188563,163931,-24632,364523
+4105,OR-05,OR,Oregon,2012,President,50.5,47.1,-3.4,172991,161439,-11552,342654
+4201,PA-01,PA,Pennsylvania,2012,President,82.3,16.9,-65.4,244605,50211,-194394,297194
+4201,PA-01,PA,Pennsylvania,2012,Senate,82.5,15.7,-66.8,234403,44557,-189846,284151
+4202,PA-02,PA,Pennsylvania,2012,President,90.4,9,-81.4,338543,33525,-305018,374314
+4202,PA-02,PA,Pennsylvania,2012,Senate,90.9,8.6,-82.3,323349,30694,-292655,355693
+4203,PA-03,PA,Pennsylvania,2012,President,43,55.6,12.6,132484,171121,38637,307916
+4203,PA-03,PA,Pennsylvania,2012,Senate,43.8,53.9,10.1,133689,164375,30686,304975
+4204,PA-04,PA,Pennsylvania,2012,President,41.5,57.1,15.6,129239,177711,48472,311308
+4204,PA-04,PA,Pennsylvania,2012,Senate,42.6,54.6,12,131832,168909,37077,309216
+4205,PA-05,PA,Pennsylvania,2012,President,41.5,57.1,15.6,119958,165210,45252,289217
+4205,PA-05,PA,Pennsylvania,2012,Senate,41.6,56,14.4,119071,160335,41264,286352
+4206,PA-06,PA,Pennsylvania,2012,President,48.1,50.6,2.5,165916,174379,8463,344777
+4206,PA-06,PA,Pennsylvania,2012,Senate,49.8,48.7,-1.1,168845,164898,-3947,338894
+4207,PA-07,PA,Pennsylvania,2012,President,48.5,50.4,1.9,177252,183955,6703,365224
+4207,PA-07,PA,Pennsylvania,2012,Senate,50.9,48.5,-2.4,181150,172722,-8428,355819
+4208,PA-08,PA,Pennsylvania,2012,President,49.3,49.4,0.1,177940,178195,255,360826
+4208,PA-08,PA,Pennsylvania,2012,Senate,50.9,47.7,-3.2,179813,168510,-11303,353009
+4209,PA-09,PA,Pennsylvania,2012,President,35.9,62.8,26.9,100907,176724,75817,281288
+4209,PA-09,PA,Pennsylvania,2012,Senate,38.9,58.9,20,108936,165020,56084,280173
+4210,PA-10,PA,Pennsylvania,2012,President,38.4,60.1,21.7,108944,170277,61333,283473
+4210,PA-10,PA,Pennsylvania,2012,Senate,39.8,58.1,18.3,111606,162823,51217,280346
+4211,PA-11,PA,Pennsylvania,2012,President,44.5,53.9,9.4,130502,157841,27339,293032
+4211,PA-11,PA,Pennsylvania,2012,Senate,46.6,51.4,4.8,134385,148276,13891,288475
+4212,PA-12,PA,Pennsylvania,2012,President,40.9,57.8,16.9,141918,200396,58478,346823
+4212,PA-12,PA,Pennsylvania,2012,Senate,45.5,53,7.5,155678,181363,25685,342397
+4213,PA-13,PA,Pennsylvania,2012,President,66.2,32.9,-33.3,210561,104711,-105850,318135
+4213,PA-13,PA,Pennsylvania,2012,Senate,68.4,30.9,-37.5,209710,94593,-115117,306563
+4214,PA-14,PA,Pennsylvania,2012,President,68,30.6,-37.4,230750,103977,-126773,339480
+4214,PA-14,PA,Pennsylvania,2012,Senate,69.6,27.6,-42,232400,92084,-140316,333775
+4215,PA-15,PA,Pennsylvania,2012,President,47.9,50.8,2.9,147234,156165,8931,307395
+4215,PA-15,PA,Pennsylvania,2012,Senate,50.2,48.4,-1.8,150650,145149,-5501,300132
+4216,PA-16,PA,Pennsylvania,2012,President,46.3,52.4,6.1,135331,153189,17858,292320
+4216,PA-16,PA,Pennsylvania,2012,Senate,46.3,51.4,5.1,134010,148623,14613,289206
+4217,PA-17,PA,Pennsylvania,2012,President,55.4,43.3,-12.1,156019,121870,-34149,281549
+4217,PA-17,PA,Pennsylvania,2012,Senate,57.3,41,-16.3,158328,113241,-45087,276272
+4218,PA-18,PA,Pennsylvania,2012,President,41,57.9,16.9,142178,200985,58807,346980
+4218,PA-18,PA,Pennsylvania,2012,Senate,44.9,53.5,8.6,153519,182963,29444,341974
+4401,RI-01,RI,Rhode Island,2012,President,66.2,32.2,-34,141332,68685,-72647,213432
+4401,RI-01,RI,Rhode Island,2012,Senate,68.3,31.4,-36.9,136640,62829,-73811,199980
+4402,RI-02,RI,Rhode Island,2012,President,59.8,38.3,-21.5,138345,88519,-49826,231258
+4402,RI-02,RI,Rhode Island,2012,Senate,61.7,38.3,-23.4,134394,83393,-51001,217919
+4501,SC-01,SC,South Carolina,2012,President,40.2,58.3,18.1,119756,173550,53794,297773
+4502,SC-02,SC,South Carolina,2012,President,39.4,59.1,19.7,113338,170005,56667,287658
+4503,SC-03,SC,South Carolina,2012,President,33.9,64.5,30.6,89494,170173,80679,263889
+4504,SC-04,SC,South Carolina,2012,President,36.2,62.2,26,99387,170679,71292,274457
+4505,SC-05,SC,South Carolina,2012,President,43.6,55.1,11.5,124832,157710,32878,286263
+4506,SC-06,SC,South Carolina,2012,President,70.9,28.1,-42.8,195131,77299,-117832,275182
+4507,SC-07,SC,South Carolina,2012,President,44.4,54.5,10.1,124002,152230,28228,279304
+4601,SD-01,SD,South Dakota,2012,President,39.9,57.9,18,145039,210610,65571,363649
+4701,TN-01,TN,Tennessee,2012,President,25.7,72.7,47,65767,186310,120543,256176
+4701,TN-01,TN,Tennessee,2012,Senate,19.2,76.6,57.4,46591,185442,138851,242106
+4702,TN-02,TN,Tennessee,2012,President,30.9,67.3,36.4,85525,186368,100843,276877
+4702,TN-02,TN,Tennessee,2012,Senate,21.2,72.7,51.5,55921,191544,135623,263434
+4703,TN-03,TN,Tennessee,2012,President,35.1,63.3,28.2,95226,171838,76612,271407
+4703,TN-03,TN,Tennessee,2012,Senate,25.6,70.6,45,66858,184354,117496,261153
+4704,TN-04,TN,Tennessee,2012,President,33.1,65.3,32.2,86133,169977,83844,260274
+4704,TN-04,TN,Tennessee,2012,Senate,26.3,69.2,42.9,64775,170587,105812,246412
+4705,TN-05,TN,Tennessee,2012,President,55.9,42.5,-13.4,152939,116229,-36710,273545
+4705,TN-05,TN,Tennessee,2012,Senate,43.2,50.1,6.9,112281,130154,17873,259683
+4706,TN-06,TN,Tennessee,2012,President,29.5,69.1,39.6,82297,192662,110365,278863
+4706,TN-06,TN,Tennessee,2012,Senate,22,73.3,51.3,57424,191055,133631,260710
+4707,TN-07,TN,Tennessee,2012,President,32.9,65.7,32.8,92042,183757,91715,279715
+4707,TN-07,TN,Tennessee,2012,Senate,25.7,69.6,43.9,67904,183594,115690,263841
+4708,TN-08,TN,Tennessee,2012,President,32.8,66.1,33.3,100213,201645,101432,305215
+4708,TN-08,TN,Tennessee,2012,Senate,26.7,71.1,44.4,76005,202303,126298,284353
+4709,TN-09,TN,Tennessee,2012,President,78.3,20.9,-57.4,200568,53544,-147024,256161
+4709,TN-09,TN,Tennessee,2012,Senate,65.9,28.1,-37.8,158123,67411,-90712,239785
+4801,TX-01,TX,Texas,2012,President,27.5,71.6,44.1,69858,181835,111977,253979
+4801,TX-01,TX,Texas,2012,Senate,30.6,67.8,37.2,76442,169490,93048,250092
+4802,TX-02,TX,Texas,2012,President,35.6,62.9,27.3,88751,157094,68343,249589
+4802,TX-02,TX,Texas,2012,Senate,34.4,63.1,28.7,84949,155605,70656,246791
+4803,TX-03,TX,Texas,2012,President,34.2,64.3,30.1,93290,175383,82093,272764
+4803,TX-03,TX,Texas,2012,Senate,33.5,63.5,30,88929,168511,79582,265462
+4804,TX-04,TX,Texas,2012,President,24.8,74,49.2,63559,189554,125995,256187
+4804,TX-04,TX,Texas,2012,Senate,27.6,69.8,42.2,69186,174926,105740,250592
+4805,TX-05,TX,Texas,2012,President,34.4,64.5,30.1,73085,137239,64154,212663
+4805,TX-05,TX,Texas,2012,Senate,35.1,62.4,27.3,73712,130916,57204,209817
+4806,TX-06,TX,Texas,2012,President,40.8,57.9,17.1,103444,146985,43541,253727
+4806,TX-06,TX,Texas,2012,Senate,40.1,57.2,17.1,100573,143297,42724,250509
+4807,TX-07,TX,Texas,2012,President,38.6,59.9,21.3,92499,143631,51132,239726
+4807,TX-07,TX,Texas,2012,Senate,37.7,59.6,21.9,89471,141393,51922,237038
+4808,TX-08,TX,Texas,2012,President,21.7,77,55.3,55273,195742,140469,254321
+4808,TX-08,TX,Texas,2012,Senate,21.9,75.6,53.7,55148,190634,135486,252178
+4809,TX-09,TX,Texas,2012,President,78,21.1,-56.9,145332,39392,-105940,186402
+4809,TX-09,TX,Texas,2012,Senate,76,21.8,-54.2,140231,40235,-99996,184620
+4810,TX-10,TX,Texas,2012,President,38.8,59.1,20.3,104839,159714,54875,270228
+4810,TX-10,TX,Texas,2012,Senate,38.8,57.8,19,103526,154293,50767,266739
+4811,TX-11,TX,Texas,2012,President,19.6,79.2,59.6,45070,182355,137285,230187
+4811,TX-11,TX,Texas,2012,Senate,19.9,77.4,57.5,45236,175570,130334,226917
+4812,TX-12,TX,Texas,2012,President,31.7,66.8,35.1,79147,166992,87845,249887
+4812,TX-12,TX,Texas,2012,Senate,31.2,65.8,34.6,77255,162670,85415,247367
+4813,TX-13,TX,Texas,2012,President,18.5,80.2,61.7,42521,184104,141583,229610
+4813,TX-13,TX,Texas,2012,Senate,19.1,78.2,59.1,43024,175910,132886,225027
+4814,TX-14,TX,Texas,2012,President,39.5,59.3,19.8,97958,147213,49255,248149
+4814,TX-14,TX,Texas,2012,Senate,39.8,58,18.2,97621,142234,44613,245344
+4815,TX-15,TX,Texas,2012,President,57.4,41.5,-15.9,86941,62885,-24056,151492
+4815,TX-15,TX,Texas,2012,Senate,54.5,42.7,-11.8,79486,62279,-17207,145809
+4816,TX-16,TX,Texas,2012,President,64.2,34.5,-29.7,100993,54315,-46678,157354
+4816,TX-16,TX,Texas,2012,Senate,59.7,37,-22.7,91289,56636,-34653,152932
+4817,TX-17,TX,Texas,2012,President,37.7,60.4,22.7,84531,135309,50778,224098
+4817,TX-17,TX,Texas,2012,Senate,37.3,59.5,22.2,82359,131284,48925,220800
+4818,TX-18,TX,Texas,2012,President,76.1,22.8,-53.3,150129,44991,-105138,197290
+4818,TX-18,TX,Texas,2012,Senate,74.4,23.5,-50.9,145099,45871,-99228,195078
+4819,TX-19,TX,Texas,2012,President,25,73.6,48.6,54461,160141,105680,217649
+4819,TX-19,TX,Texas,2012,Senate,24.4,72.7,48.3,52092,155265,103173,213685
+4820,TX-20,TX,Texas,2012,President,58.9,39.7,-19.2,110663,74540,-36123,187833
+4820,TX-20,TX,Texas,2012,Senate,57.5,39.4,-18.1,106970,73209,-33761,186038
+4821,TX-21,TX,Texas,2012,President,37.9,59.8,21.9,119220,188241,69021,314699
+4821,TX-21,TX,Texas,2012,Senate,37.3,58.4,21.1,115768,181094,65326,310308
+4822,TX-22,TX,Texas,2012,President,36.7,62.1,25.4,93582,158452,64870,255095
+4822,TX-22,TX,Texas,2012,Senate,35.7,62,26.3,90475,157006,66531,253312
+4823,TX-23,TX,Texas,2012,President,48.1,50.7,2.6,94420,99666,5246,196443
+4823,TX-23,TX,Texas,2012,Senate,45.2,51.6,6.4,86246,98410,12164,190630
+4824,TX-24,TX,Texas,2012,President,38,60.4,22.4,94634,150547,55913,249168
+4824,TX-24,TX,Texas,2012,Senate,36.9,59.9,23,90672,147419,56747,245907
+4825,TX-25,TX,Texas,2012,President,37.8,59.9,22.1,102433,162279,59846,270944
+4825,TX-25,TX,Texas,2012,Senate,37.8,58.1,20.3,101059,155305,54246,267414
+4826,TX-26,TX,Texas,2012,President,30.7,67.6,36.9,80828,177941,97113,263244
+4826,TX-26,TX,Texas,2012,Senate,29.7,66.8,37.1,77304,173933,96629,260553
+4827,TX-27,TX,Texas,2012,President,38.2,60.5,22.3,83158,131821,48663,217811
+4827,TX-27,TX,Texas,2012,Senate,38.1,59.1,21,81174,125935,44761,212935
+4828,TX-28,TX,Texas,2012,President,60.3,38.7,-21.6,101843,65372,-36471,168904
+4828,TX-28,TX,Texas,2012,Senate,55.2,41.5,-13.7,90481,68096,-22385,164010
+4829,TX-29,TX,Texas,2012,President,65.9,33,-32.9,75720,37909,-37811,114893
+4829,TX-29,TX,Texas,2012,Senate,62.9,34.3,-28.6,71504,38959,-32545,113605
+4830,TX-30,TX,Texas,2012,President,79.6,19.6,-60,175637,43333,-132304,220736
+4830,TX-30,TX,Texas,2012,Senate,77.7,20.6,-57.1,168805,44782,-124023,217242
+4831,TX-31,TX,Texas,2012,President,38.3,59.6,21.3,92842,144634,51792,242570
+4831,TX-31,TX,Texas,2012,Senate,37.5,58.2,20.7,89486,138886,49400,238622
+4832,TX-32,TX,Texas,2012,President,41.5,57,15.5,106563,146420,39857,256836
+4832,TX-32,TX,Texas,2012,Senate,41,56,15,103610,141469,37859,252590
+4833,TX-33,TX,Texas,2012,President,72,27.1,-44.9,86686,32641,-54045,120411
+4833,TX-33,TX,Texas,2012,Senate,68.7,28.6,-40.1,81568,33956,-47612,118772
+4834,TX-34,TX,Texas,2012,President,60.8,38.3,-22.5,90885,57303,-33582,149534
+4834,TX-34,TX,Texas,2012,Senate,55.2,41.7,-13.5,79622,60126,-19496,144265
+4835,TX-35,TX,Texas,2012,President,63,34.6,-28.4,105545,57989,-47556,167555
+4835,TX-35,TX,Texas,2012,Senate,61.3,34.1,-27.2,101466,56431,-45035,165524
+4836,TX-36,TX,Texas,2012,President,25.7,73.2,47.5,61786,175883,114097,240312
+4836,TX-36,TX,Texas,2012,Senate,26.7,71.1,44.4,63089,168103,105014,236295
+4901,UT-01,UT,Utah,2012,Governor,23.3,72.7,49.4,57831,179957,122126,247678
+4901,UT-01,UT,Utah,2012,President,20.4,77.4,57,51098,193672,142574,250276
+4901,UT-01,UT,Utah,2012,Senate,25.6,69.8,44.2,63465,172922,109457,247625
+4902,UT-02,UT,Utah,2012,Governor,32.2,63.7,31.5,81340,160809,79469,252631
+4902,UT-02,UT,Utah,2012,President,29.2,68,38.8,74556,173513,98957,255215
+4902,UT-02,UT,Utah,2012,Senate,33.8,60.8,27,85426,153549,68123,252388
+4903,UT-03,UT,Utah,2012,Governor,22.4,74.2,51.8,58621,193775,135154,261193
+4903,UT-03,UT,Utah,2012,President,19.5,78.3,58.8,51791,208121,156330,265759
+4903,UT-03,UT,Utah,2012,Senate,25.3,70.7,45.4,66097,184982,118885,261480
+4904,UT-04,UT,Utah,2012,Governor,32.6,62.9,30.3,79830,154051,74221,245021
+4904,UT-04,UT,Utah,2012,President,30.2,67.2,37,74368,165294,90926,246060
+4904,UT-04,UT,Utah,2012,Senate,35.4,59.6,24.2,86885,146155,59270,245408
+5001,VT-01,VT,Vermont,2012,Governor,57.8,37.6,-20.2,170749,110940,-59809,295412
+5001,VT-01,VT,Vermont,2012,President,67,31.2,-35.8,199239,92698,-106541,297288
+5001,VT-01,VT,Vermont,2012,Senate,71,24.9,-46.1,207848,72898,-134950,292746
+5101,VA-01,VA,Virginia,2012,President,45.6,53,7.4,166510,193647,27137,365271
+5101,VA-01,VA,Virginia,2012,Senate,47.1,52.6,5.5,170644,190476,19832,362010
+5102,VA-02,VA,Virginia,2012,President,50.1,48.6,-1.5,159695,154935,-4760,318774
+5102,VA-02,VA,Virginia,2012,Senate,52.1,47.9,-4.2,162559,149674,-12885,312233
+5103,VA-03,VA,Virginia,2012,President,79,20,-59,262265,66391,-195874,331976
+5103,VA-03,VA,Virginia,2012,Senate,79.1,20.6,-58.5,258995,67382,-191613,327362
+5104,VA-04,VA,Virginia,2012,President,48.8,50.1,1.3,176311,181265,4954,361553
+5104,VA-04,VA,Virginia,2012,Senate,50,49.8,-0.2,178354,177758,-596,356735
+5105,VA-05,VA,Virginia,2012,President,45.9,52.5,6.6,164555,188485,23930,358780
+5105,VA-05,VA,Virginia,2012,Senate,47,52.9,5.9,166620,187616,20996,354514
+5106,VA-06,VA,Virginia,2012,President,39.5,58.8,19.3,132153,197045,64892,334891
+5106,VA-06,VA,Virginia,2012,Senate,40.9,59,18.1,135834,195768,59934,331831
+5107,VA-07,VA,Virginia,2012,President,41.7,56.9,15.2,163331,222915,59584,391730
+5107,VA-07,VA,Virginia,2012,Senate,44.7,55,10.3,173778,213898,40120,388853
+5108,VA-08,VA,Virginia,2012,President,67.8,31,-36.8,243746,111518,-132228,359579
+5108,VA-08,VA,Virginia,2012,Senate,69.3,30.4,-38.9,245842,108084,-137758,354957
+5109,VA-09,VA,Virginia,2012,President,34.9,63.1,28.2,108641,196354,87713,311219
+5109,VA-09,VA,Virginia,2012,Senate,38.1,61.9,23.8,117462,190494,73032,307956
+5110,VA-10,VA,Virginia,2012,President,48.8,49.9,1.1,182432,186650,4218,373943
+5110,VA-10,VA,Virginia,2012,Senate,50.4,49.5,-0.9,186183,182850,-3333,369489
+5111,VA-11,VA,Virginia,2012,President,62.5,36.3,-26.2,212181,123317,-88864,339573
+5111,VA-11,VA,Virginia,2012,Senate,63.5,36.1,-27.4,213796,121542,-92254,336497
+5301,WA-01,WA,Washington,2012,Governor,47.9,52.1,4.2,160179,173904,13725,334083
+5301,WA-01,WA,Washington,2012,President,54.1,43.3,-10.8,183802,147074,-36728,339708
+5301,WA-01,WA,Washington,2012,Senate,57.4,42.6,-14.8,191190,141883,-49307,333119
+5302,WA-02,WA,Washington,2012,Governor,54.3,45.5,-8.8,167868,140420,-27448,308912
+5302,WA-02,WA,Washington,2012,President,59.2,38,-21.2,185771,119266,-66505,313824
+5302,WA-02,WA,Washington,2012,Senate,62.8,37.1,-25.7,193842,114532,-79310,308817
+5303,WA-03,WA,Washington,2012,Governor,45.7,54.3,8.6,135318,160519,25201,295837
+5303,WA-03,WA,Washington,2012,President,47.9,49.6,1.7,145442,150409,4967,303437
+5303,WA-03,WA,Washington,2012,Senate,52.6,47.4,-5.2,156104,140557,-15547,296661
+5304,WA-04,WA,Washington,2012,Governor,36.9,63.1,26.2,87152,148945,61793,236187
+5304,WA-04,WA,Washington,2012,President,37.9,59.7,21.8,90612,142741,52129,239091
+5304,WA-04,WA,Washington,2012,Senate,44.7,55.2,10.5,105788,130507,24719,236398
+5305,WA-05,WA,Washington,2012,Governor,41.8,58.2,16.4,129386,180011,50625,309397
+5305,WA-05,WA,Washington,2012,President,43.7,53.5,9.8,137771,168671,30900,315270
+5305,WA-05,WA,Washington,2012,Senate,48.3,51.7,3.4,150176,160782,10606,310958
+5306,WA-06,WA,Washington,2012,Governor,51.4,48.6,-2.8,166984,157871,-9113,325105
+5306,WA-06,WA,Washington,2012,President,56.1,41.2,-14.9,184820,135573,-49247,329284
+5306,WA-06,WA,Washington,2012,Senate,60.8,39.1,-21.7,197584,127002,-70582,324771
+5307,WA-07,WA,Washington,2012,Governor,73.6,26.3,-47.3,283147,100977,-182170,384539
+5307,WA-07,WA,Washington,2012,President,79.2,18.1,-61.1,310828,70973,-239855,392396
+5307,WA-07,WA,Washington,2012,Senate,81.9,18.1,-63.8,314213,69449,-244764,383662
+5308,WA-08,WA,Washington,2012,Governor,43.1,56.9,13.8,133250,175906,42656,309156
+5308,WA-08,WA,Washington,2012,President,49.7,48.1,-1.6,155982,151069,-4913,313958
+5308,WA-08,WA,Washington,2012,Senate,54.8,45.2,-9.6,168630,139225,-29405,307855
+5309,WA-09,WA,Washington,2012,Governor,61.3,38.7,-22.6,172375,108779,-63596,281154
+5309,WA-09,WA,Washington,2012,President,68.3,29.6,-38.7,195863,84828,-111035,286712
+5309,WA-09,WA,Washington,2012,Senate,71.8,28.2,-43.6,201443,78981,-122462,280424
+5310,WA-10,WA,Washington,2012,Governor,51.1,48.9,-2.2,147143,140913,-6230,288111
+5310,WA-10,WA,Washington,2012,President,56.3,41.1,-15.2,164505,120066,-44439,292167
+5310,WA-10,WA,Washington,2012,Senate,61.4,38.6,-22.8,176523,111006,-65517,287529
+5401,WV-01,WV,West Virginia,2012,Governor,48,48.2,0.2,108235,108713,478,225522
+5401,WV-01,WV,West Virginia,2012,President,35.5,62.2,26.7,81017,141736,60719,227997
+5401,WV-01,WV,West Virginia,2012,Senate,58.3,38.9,-19.4,130957,87447,-43510,224585
+5402,WV-02,WV,West Virginia,2012,Governor,49.4,46.2,-3.2,114702,107230,-7472,232171
+5402,WV-02,WV,West Virginia,2012,President,38,60,22,89079,140783,51704,234553
+5402,WV-02,WV,West Virginia,2012,Senate,58.5,38.2,-20.3,135108,88252,-46856,231047
+5403,WV-03,WV,West Virginia,2012,Governor,54.4,42.2,-12.2,112531,87348,-25183,206762
+5403,WV-03,WV,West Virginia,2012,President,32.8,65,32.2,68173,135136,66963,207882
+5403,WV-03,WV,West Virginia,2012,Senate,65.4,31.8,-33.6,133843,65088,-68755,204580
+5501,WI-01,WI,Wisconsin,2012,Governor Special,42.1,57.5,15.4,128394,175537,47143,305282
+5501,WI-01,WI,Wisconsin,2012,President,47.4,51.6,4.2,179872,195835,15963,379502
+5501,WI-01,WI,Wisconsin,2012,Senate,46.5,50.5,4,173381,188489,15108,372967
+5502,WI-02,WI,Wisconsin,2012,Governor Special,64.4,35,-29.4,223978,121937,-102041,347949
+5502,WI-02,WI,Wisconsin,2012,President,68.3,30.5,-37.8,284084,126688,-157396,415761
+5502,WI-02,WI,Wisconsin,2012,Senate,65.8,32.3,-33.5,270645,132747,-137898,411238
+5503,WI-03,WI,Wisconsin,2012,Governor Special,47,52.1,5.1,133262,147518,14256,283382
+5503,WI-03,WI,Wisconsin,2012,President,54.8,43.8,-11,199188,159205,-39983,363482
+5503,WI-03,WI,Wisconsin,2012,Senate,52.7,44.3,-8.4,187952,157828,-30124,356502
+5504,WI-04,WI,Wisconsin,2012,Governor Special,71.5,27.5,-44,206340,79362,-126978,288587
+5504,WI-04,WI,Wisconsin,2012,President,75.3,23.8,-51.5,268440,84751,-183689,356399
+5504,WI-04,WI,Wisconsin,2012,Senate,72.1,24.9,-47.2,250951,86531,-164420,348100
+5505,WI-05,WI,Wisconsin,2012,Governor Special,32.2,67.8,35.6,116485,244862,128377,361347
+5505,WI-05,WI,Wisconsin,2012,President,37.7,61.3,23.6,158226,257017,98791,419437
+5505,WI-05,WI,Wisconsin,2012,Senate,36.6,61,24.4,151436,252115,100679,413620
+5506,WI-06,WI,Wisconsin,2012,Governor Special,37.7,61.7,24,121671,199234,77563,322760
+5506,WI-06,WI,Wisconsin,2012,President,45.8,53.1,7.3,174988,202979,27991,382171
+5506,WI-06,WI,Wisconsin,2012,Senate,44,52.9,8.9,165765,199168,33403,376508
+5507,WI-07,WI,Wisconsin,2012,Governor Special,40.5,58.8,18.3,122352,177779,55427,302103
+5507,WI-07,WI,Wisconsin,2012,President,47.8,50.9,3.1,178841,190364,11523,374068
+5507,WI-07,WI,Wisconsin,2012,Senate,48,48.9,0.9,176424,179602,3178,367350
+5508,WI-08,WI,Wisconsin,2012,Governor Special,38,61.5,23.5,115770,187480,71710,304846
+5508,WI-08,WI,Wisconsin,2012,President,47.6,51.3,3.7,177346,191127,13781,372571
+5508,WI-08,WI,Wisconsin,2012,Senate,47,50.6,3.6,170550,183646,13096,363126
+5601,WY-01,WY,Wyoming,2012,President,27.6,68.2,40.6,69286,170962,101676,250781
+5601,WY-01,WY,Wyoming,2012,Senate,21.7,75.7,54,53019,185250,132231,244862
+2501,MA-01,MA,Massachusetts,2013,Senate Special,52.3,46.5,-5.8,60428,53655,-6773,115439
+2502,MA-02,MA,Massachusetts,2013,Senate Special,51,49,-2,65713,63198,-2515,128911
+2503,MA-03,MA,Massachusetts,2013,Senate Special,45.5,47,1.5,58252,60178,1926,128140
+2504,MA-04,MA,Massachusetts,2013,Senate Special,54.9,45.1,-9.8,74042,60733,-13309,134775
+2505,MA-05,MA,Massachusetts,2013,Senate Special,65.1,34.9,-30.2,99473,53440,-46033,152913
+2506,MA-06,MA,Massachusetts,2013,Senate Special,48.4,49.9,1.5,68999,71182,2183,142526
+2507,MA-07,MA,Massachusetts,2013,Senate Special,76.5,17.5,-59,81188,18556,-62632,106154
+2508,MA-08,MA,Massachusetts,2013,Senate Special,51,49,-2,71915,69025,-2890,140940
+2509,MA-09,MA,Massachusetts,2013,Senate Special,45.6,52.6,7,65419,75340,9921,143345
+3401,NJ-01,NJ,New Jersey,2013,Governor,40.8,56.7,15.9,72221,100235,28014,176907
+3401,NJ-01,NJ,New Jersey,2013,Senate Special,61.1,37.1,-24,64235,38959,-25276,105129
+3402,NJ-02,NJ,New Jersey,2013,Governor,33.6,65.9,32.3,65238,127781,62543,194004
+3402,NJ-02,NJ,New Jersey,2013,Senate Special,46,53.4,7.4,48102,55886,7784,104594
+3403,NJ-03,NJ,New Jersey,2013,Governor,31.1,68.7,37.6,66393,146758,80365,213481
+3403,NJ-03,NJ,New Jersey,2013,Senate Special,45.7,52.1,6.4,60737,69238,8501,132862
+3404,NJ-04,NJ,New Jersey,2013,Governor,30,70,40,63943,149094,85151,213037
+3404,NJ-04,NJ,New Jersey,2013,Senate Special,41.9,58.1,16.2,55171,76468,21297,131639
+3405,NJ-05,NJ,New Jersey,2013,Governor,33.8,66.2,32.4,67673,132639,64966,200312
+3405,NJ-05,NJ,New Jersey,2013,Senate Special,49.4,50.6,1.2,65837,67516,1679,133353
+3406,NJ-06,NJ,New Jersey,2013,Governor,37.7,58.4,20.7,59168,91662,32494,157078
+3406,NJ-06,NJ,New Jersey,2013,Senate Special,53.5,41.1,-12.4,51716,39665,-12051,96620
+3407,NJ-07,NJ,New Jersey,2013,Governor,29.1,70.9,41.8,60015,145884,85869,205899
+3407,NJ-07,NJ,New Jersey,2013,Senate Special,44.2,55.8,11.6,60691,76607,15916,137298
+3408,NJ-08,NJ,New Jersey,2013,Governor,52.5,41.5,-11,54968,43400,-11568,104652
+3408,NJ-08,NJ,New Jersey,2013,Senate Special,70.6,18.5,-52.1,48879,12807,-36072,69258
+3409,NJ-09,NJ,New Jersey,2013,Governor,46.7,47,0.3,67472,67789,317,144365
+3409,NJ-09,NJ,New Jersey,2013,Senate Special,61,30.6,-30.4,55802,28033,-27769,91493
+3410,NJ-10,NJ,New Jersey,2013,Governor,66.6,24.6,-42,93387,34443,-58944,140155
+3410,NJ-10,NJ,New Jersey,2013,Senate Special,85.8,12.6,-73.2,86802,12717,-74085,101171
+3411,NJ-11,NJ,New Jersey,2013,Governor,32.8,67.2,34.4,70085,143601,73516,213686
+3411,NJ-11,NJ,New Jersey,2013,Senate Special,47.1,52.9,5.8,67873,76312,8439,144185
+3412,NJ-12,NJ,New Jersey,2013,Governor,39.6,54.5,14.9,69415,95647,26232,175380
+3412,NJ-12,NJ,New Jersey,2013,Senate Special,65.5,34.5,-31,74898,39475,-35423,114373
+5101,VA-01,VA,Virginia,2013,Governor,41.6,52.5,10.9,88907,112007,23100,213493
+5102,VA-02,VA,Virginia,2013,Governor,48,47,-1,84050,82331,-1719,175028
+5103,VA-03,VA,Virginia,2013,Governor,72.6,18.4,-54.2,138752,35106,-103646,191136
+5104,VA-04,VA,Virginia,2013,Governor,44.5,47.2,2.7,94826,100659,5833,213087
+5105,VA-05,VA,Virginia,2013,Governor,41.1,51.1,10,88754,110521,21767,216166
+5106,VA-06,VA,Virginia,2013,Governor,34.9,57.6,22.7,68801,113577,44776,197210
+5107,VA-07,VA,Virginia,2013,Governor,38.5,52.2,13.7,94090,127470,33380,244331
+5108,VA-08,VA,Virginia,2013,Governor,66.7,26.1,-40.6,138384,54117,-84267,207471
+5109,VA-09,VA,Virginia,2013,Governor,32.2,61,28.8,56955,107986,51031,177118
+5110,VA-10,VA,Virginia,2013,Governor,48,49,1,101387,103356,1969,211021
+5111,VA-11,VA,Virginia,2013,Governor,58.9,34,-24.9,114883,66224,-48659,195010
+101,AL-01,AL,Alabama,2014,Governor,33.7,66.3,32.6,51550,101327,49777,152877
+101,AL-01,AL,Alabama,2014,Senate,0,98.2,98.2,0,105905,105905,107794
+102,AL-02,AL,Alabama,2014,Governor,35.3,64.2,28.9,59478,108266,48788,168550
+102,AL-02,AL,Alabama,2014,Senate,0,100,100,0,117337,117337,117337
+103,AL-03,AL,Alabama,2014,Governor,36.3,63.7,27.4,57168,100327,43159,157495
+103,AL-03,AL,Alabama,2014,Senate,0,100,100,0,107531,107531,107531
+104,AL-04,AL,Alabama,2014,Governor,26.7,73.3,46.6,46581,127818,81237,174399
+104,AL-04,AL,Alabama,2014,Senate,0,100,100,0,134012,134012,134012
+105,AL-05,AL,Alabama,2014,Governor,28.1,71.4,43.3,48834,124296,75462,174010
+105,AL-05,AL,Alabama,2014,Senate,0,96.7,96.7,0,127760,127760,132126
+106,AL-06,AL,Alabama,2014,Governor,23.9,76.1,52.2,42204,134353,92149,176557
+106,AL-06,AL,Alabama,2014,Senate,0,100,100,0,147064,147064,147064
+107,AL-07,AL,Alabama,2014,Governor,68.4,30.2,-38.2,121972,53844,-68128,178247
+107,AL-07,AL,Alabama,2014,Senate,0,58.3,58.3,0,55997,55997,96014
+201,AK-01,AK,Alaska,2014,Governor,48.1,45.9,-2.2,134658,128435,-6223,279958
+201,AK-01,AK,Alaska,2014,Senate,45.8,48,2.2,129431,135445,6014,282400
+401,AZ-01,AZ,Arizona,2014,Governor,46.7,49.6,2.9,85931,91288,5357,184170
+402,AZ-02,AZ,Arizona,2014,Governor,48.2,50,1.8,103082,107009,3927,214027
+403,AZ-03,AZ,Arizona,2014,Governor,49.9,34.3,-15.6,59103,40692,-18411,118501
+404,AZ-04,AZ,Arizona,2014,Governor,27.6,67.2,39.6,48896,119144,70248,177276
+405,AZ-05,AZ,Arizona,2014,Governor,32.5,62.5,30,59434,114408,54974,182937
+406,AZ-06,AZ,Arizona,2014,Governor,39.2,60.8,21.6,76860,119252,42392,196112
+407,AZ-07,AZ,Arizona,2014,Governor,57.5,25.9,-31.6,50526,22705,-27821,87830
+408,AZ-08,AZ,Arizona,2014,Governor,35,63.6,28.6,63407,115362,51955,181349
+409,AZ-09,AZ,Arizona,2014,Governor,48.3,45.6,-2.7,79682,75202,-4480,164913
+501,AR-01,AR,Arkansas,2014,Governor,42.5,54.2,11.7,84949,108158,23209,199660
+501,AR-01,AR,Arkansas,2014,Senate,39.7,56.1,16.4,79311,111952,32641,199702
+502,AR-02,AR,Arkansas,2014,Governor,45.6,51.6,6,109026,123442,14416,239114
+502,AR-02,AR,Arkansas,2014,Senate,45,51.5,6.5,107368,122931,15563,238830
+503,AR-03,AR,Arkansas,2014,Governor,32.6,63.8,31.2,65121,127450,62329,199900
+503,AR-03,AR,Arkansas,2014,Senate,32.2,63,30.8,64252,125927,61675,199794
+504,AR-04,AR,Arkansas,2014,Governor,44.3,53.1,8.8,93019,111379,18360,209918
+504,AR-04,AR,Arkansas,2014,Senate,39.8,56.4,16.6,83243,118010,34767,209179
+601,CA-01,CA,California,2014,Governor,43.5,56.5,13,94195,122521,28326,216716
+602,CA-02,CA,California,2014,Governor,73.5,26.5,-47,164816,59560,-105256,224376
+603,CA-03,CA,California,2014,Governor,56,44,-12,84729,66686,-18043,151415
+604,CA-04,CA,California,2014,Governor,44.8,55,10.2,103215,126862,23647,230452
+605,CA-05,CA,California,2014,Governor,70.5,26.6,-43.9,130068,49028,-81040,184374
+606,CA-06,CA,California,2014,Governor,69.1,26,-43.1,98128,36896,-61232,141967
+607,CA-07,CA,California,2014,Governor,56.2,43.8,-12.4,105234,81914,-23320,187148
+608,CA-08,CA,California,2014,Governor,37.7,62.3,24.6,43692,72069,28377,115761
+609,CA-09,CA,California,2014,Governor,53.2,43.3,-9.9,67665,55058,-12607,127265
+610,CA-10,CA,California,2014,Governor,51.7,48.3,-3.4,64982,60797,-4185,125779
+611,CA-11,CA,California,2014,Governor,70.4,29.6,-40.8,126915,53280,-73635,180195
+612,CA-12,CA,California,2014,Governor,88.6,11.3,-77.3,175706,22503,-153203,198348
+613,CA-13,CA,California,2014,Governor,91.2,8.8,-82.4,176413,16929,-159484,193342
+614,CA-14,CA,California,2014,Governor,76,22,-54,116769,33878,-82891,153676
+615,CA-15,CA,California,2014,Governor,65.5,28.5,-37,102124,44368,-57756,155846
+616,CA-16,CA,California,2014,Governor,52.8,44.3,-8.5,49896,41792,-8104,94411
+617,CA-17,CA,California,2014,Governor,74.6,25.4,-49.2,104406,35621,-68785,140027
+618,CA-18,CA,California,2014,Governor,71.6,28.4,-43.2,144381,57141,-87240,201522
+619,CA-19,CA,California,2014,Governor,70.8,25.6,-45.2,101575,36775,-64800,143420
+620,CA-20,CA,California,2014,Governor,72.1,26.7,-45.4,104902,38884,-66018,145469
+621,CA-21,CA,California,2014,Governor,52.4,47.6,-4.8,41407,37650,-3757,79057
+622,CA-22,CA,California,2014,Governor,39.4,59.7,20.3,53607,81290,27683,136174
+623,CA-23,CA,California,2014,Governor,35.5,64.5,29,47686,86743,39057,134429
+624,CA-24,CA,California,2014,Governor,56.6,43.3,-13.3,113082,86534,-26548,199773
+625,CA-25,CA,California,2014,Governor,42.8,57.2,14.4,54413,72607,18194,127020
+626,CA-26,CA,California,2014,Governor,55.1,44.9,-10.2,94159,76787,-17372,170946
+627,CA-27,CA,California,2014,Governor,62.3,37.7,-24.6,80988,48998,-31990,129986
+628,CA-28,CA,California,2014,Governor,71.2,28.8,-42.4,89491,36152,-53339,125643
+629,CA-29,CA,California,2014,Governor,65.6,23.3,-42.3,50793,18037,-32756,77392
+630,CA-30,CA,California,2014,Governor,64.3,35.7,-28.6,86926,48322,-38604,135248
+631,CA-31,CA,California,2014,Governor,51.5,47.3,-4.2,52497,48282,-4215,102032
+632,CA-32,CA,California,2014,Governor,55.2,37.1,-18.1,51935,34846,-17089,94000
+633,CA-33,CA,California,2014,Governor,61.6,38.4,-23.2,115870,72232,-43638,188102
+634,CA-34,CA,California,2014,Governor,79.3,15.4,-63.9,56187,10902,-45285,70817
+635,CA-35,CA,California,2014,Governor,52.6,34.2,-18.4,41462,26976,-14486,78772
+636,CA-36,CA,California,2014,Governor,52.6,47.4,-5.2,71143,64025,-7118,135168
+637,CA-37,CA,California,2014,Governor,82.6,15.9,-66.7,99722,19211,-80511,120676
+638,CA-38,CA,California,2014,Governor,56.3,38,-18.3,59977,40490,-19487,106458
+639,CA-39,CA,California,2014,Governor,43.5,54.3,10.8,60009,74874,14865,137920
+640,CA-40,CA,California,2014,Governor,62.5,19.6,-42.9,40856,12788,-28068,65388
+641,CA-41,CA,California,2014,Governor,47,39.3,-7.7,46376,38739,-7637,98574
+642,CA-42,CA,California,2014,Governor,34.6,59.4,24.8,42755,73412,30657,123611
+643,CA-43,CA,California,2014,Governor,71.3,26.9,-44.4,73051,27510,-45541,102408
+644,CA-44,CA,California,2014,Governor,67.8,17,-50.8,57337,14419,-42918,84579
+645,CA-45,CA,California,2014,Governor,40.5,57.2,16.7,69468,98031,28563,171324
+646,CA-46,CA,California,2014,Governor,57.8,39.4,-18.4,49714,33876,-15838,86081
+647,CA-47,CA,California,2014,Governor,56.5,43.5,-13,71617,55043,-16574,126660
+648,CA-48,CA,California,2014,Governor,42.4,57.6,15.2,75434,102289,26855,177723
+649,CA-49,CA,California,2014,Governor,45,55,10,75032,91540,16508,166572
+650,CA-50,CA,California,2014,Governor,36,64,28,57440,102224,44784,159664
+651,CA-51,CA,California,2014,Governor,58.7,30,-28.7,55099,28136,-26963,93907
+652,CA-52,CA,California,2014,Governor,52.3,47.7,-4.6,102346,93269,-9077,195615
+653,CA-53,CA,California,2014,Governor,55.9,37.3,-18.6,90678,60417,-30261,162133
+801,CO-01,CO,Colorado,2014,Governor,69.4,26.5,-42.9,198617,75821,-122796,286320
+801,CO-01,CO,Colorado,2014,Senate,65.6,29.4,-36.2,187606,83949,-103657,285817
+802,CO-02,CO,Colorado,2014,Governor,57.1,37.8,-19.3,202488,134104,-68384,354516
+802,CO-02,CO,Colorado,2014,Senate,55.3,40.1,-15.2,196546,142573,-53973,355605
+803,CO-03,CO,Colorado,2014,Governor,44.3,50.9,6.6,125990,144738,18748,284627
+803,CO-03,CO,Colorado,2014,Senate,40.6,54,13.4,115502,153552,38050,284230
+804,CO-04,CO,Colorado,2014,Governor,36.2,59.8,23.6,105095,173901,68806,290682
+804,CO-04,CO,Colorado,2014,Senate,32.3,62.3,30,93775,180792,87017,290381
+805,CO-05,CO,Colorado,2014,Governor,33.6,60.9,27.3,90559,164174,73615,269415
+805,CO-05,CO,Colorado,2014,Senate,32.1,61.8,29.7,86622,166554,79932,269622
+806,CO-06,CO,Colorado,2014,Governor,49.9,46.7,-3.2,139169,130140,-9029,278706
+806,CO-06,CO,Colorado,2014,Senate,45.8,49.4,3.6,127446,137438,9992,278262
+807,CO-07,CO,Colorado,2014,Governor,52.1,41.6,-10.5,144515,115317,-29198,277341
+807,CO-07,CO,Colorado,2014,Senate,49.3,43,-6.3,136706,119033,-17673,277141
+901,CT-01,CT,Connecticut,2014,Governor,54.1,44.3,-9.8,122097,100031,-22066,225873
+902,CT-02,CT,Connecticut,2014,Governor,48.2,50.9,2.7,111560,117788,6228,231455
+903,CT-03,CT,Connecticut,2014,Governor,56.2,42.8,-13.4,120938,92107,-28831,215272
+904,CT-04,CT,Connecticut,2014,Governor,49.6,49.6,0,100667,100711,44,203100
+905,CT-05,CT,Connecticut,2014,Governor,45.8,53.5,7.7,99052,115658,16606,216365
+1001,DE-01,DE,Delaware,2014,Senate,55.8,42.2,-13.6,130655,98823,-31832,234038
+1201,FL-01,FL,Florida,2014,Governor,26,69.7,43.7,61369,164714,103345,236362
+1202,FL-02,FL,Florida,2014,Governor,46.4,49.7,3.3,116238,124623,8385,250752
+1203,FL-03,FL,Florida,2014,Governor,36.4,59.3,22.9,83519,136224,52705,229579
+1204,FL-04,FL,Florida,2014,Governor,31.9,66.1,34.2,74839,154790,79951,234321
+1205,FL-05,FL,Florida,2014,Governor,60.5,29.3,-31.2,111295,53942,-57353,184077
+1206,FL-06,FL,Florida,2014,Governor,38.8,56.8,18,105440,154249,48809,271601
+1207,FL-07,FL,Florida,2014,Governor,44.5,50.2,5.7,102769,116003,13234,230912
+1208,FL-08,FL,Florida,2014,Governor,40.2,53.8,13.6,111973,149758,37785,278216
+1209,FL-09,FL,Florida,2014,Governor,51.8,40.5,-11.3,93768,73414,-20354,181119
+1210,FL-10,FL,Florida,2014,Governor,43.5,52.7,9.2,101069,122680,21611,232583
+1211,FL-11,FL,Florida,2014,Governor,37.8,55.6,17.8,105946,155969,50023,280436
+1212,FL-12,FL,Florida,2014,Governor,44.5,48.6,4.1,113645,123990,10345,255171
+1213,FL-13,FL,Florida,2014,Governor,50.8,43,-7.8,133396,112948,-20448,262532
+1214,FL-14,FL,Florida,2014,Governor,57.3,32.5,-24.8,117707,66699,-51008,205426
+1215,FL-15,FL,Florida,2014,Governor,42.3,51.7,9.4,92664,113254,20590,219054
+1216,FL-16,FL,Florida,2014,Governor,43.9,49.9,6,122734,139452,16718,279364
+1217,FL-17,FL,Florida,2014,Governor,39.4,56.3,16.9,88641,126468,37827,224760
+1218,FL-18,FL,Florida,2014,Governor,48.9,48.9,0,121494,121564,70,248584
+1219,FL-19,FL,Florida,2014,Governor,35.6,61.1,25.5,89352,153307,63955,250882
+1220,FL-20,FL,Florida,2014,Governor,79.4,16.1,-63.3,133500,27002,-106498,168061
+1221,FL-21,FL,Florida,2014,Governor,62.9,34.9,-28,135865,75316,-60549,216061
+1222,FL-22,FL,Florida,2014,Governor,57.1,42.3,-14.8,123645,91668,-31977,216659
+1223,FL-23,FL,Florida,2014,Governor,62.1,34.2,-27.9,108055,59497,-48558,174018
+1224,FL-24,FL,Florida,2014,Governor,84.4,12,-72.4,134616,19191,-115425,159477
+1225,FL-25,FL,Florida,2014,Governor,39,52.2,13.2,60551,80938,20387,155152
+1226,FL-26,FL,Florida,2014,Governor,51.5,47.1,-4.4,83693,76563,-7130,162568
+1227,FL-27,FL,Florida,2014,Governor,50.8,49.2,-1.6,73415,71117,-2298,144532
+1301,GA-01,GA,Georgia,2014,Governor,41.5,56.2,14.7,64575,87443,22868,155586
+1301,GA-01,GA,Georgia,2014,Senate,41.9,56.4,14.5,65869,88844,22975,157390
+1302,GA-02,GA,Georgia,2014,Governor,56.7,41.5,-15.2,92799,67883,-24916,163631
+1302,GA-02,GA,Georgia,2014,Senate,56.2,42.2,-14,92828,69825,-23003,165286
+1303,GA-03,GA,Georgia,2014,Governor,33.2,64.2,31,64748,125204,60456,194919
+1303,GA-03,GA,Georgia,2014,Senate,33.1,64.8,31.7,65000,127143,62143,196277
+1304,GA-04,GA,Georgia,2014,Governor,72.8,25.4,-47.4,147174,51315,-95859,202275
+1304,GA-04,GA,Georgia,2014,Senate,73.9,25,-48.9,150454,50791,-99663,203457
+1305,GA-05,GA,Georgia,2014,Governor,81.7,16,-65.7,159420,31269,-128151,195065
+1305,GA-05,GA,Georgia,2014,Senate,83.6,15.4,-68.2,164152,30334,-133818,196448
+1306,GA-06,GA,Georgia,2014,Governor,36.7,61.2,24.5,76591,127706,51115,208578
+1306,GA-06,GA,Georgia,2014,Senate,37.6,59.7,22.1,78772,125239,46467,209662
+1307,GA-07,GA,Georgia,2014,Governor,36.8,60.4,23.6,65525,107401,41876,177823
+1307,GA-07,GA,Georgia,2014,Senate,37.6,60.2,22.6,67136,107694,40558,178770
+1308,GA-08,GA,Georgia,2014,Governor,37,61,24,61008,100786,39778,165108
+1308,GA-08,GA,Georgia,2014,Senate,35.7,62.7,27,59644,104695,45051,166934
+1309,GA-09,GA,Georgia,2014,Governor,20.8,76.4,55.6,37957,139361,101404,182315
+1309,GA-09,GA,Georgia,2014,Senate,21.3,76.2,54.9,39062,139511,100449,183014
+1310,GA-10,GA,Georgia,2014,Governor,35.2,62.4,27.2,69232,122526,53294,196474
+1310,GA-10,GA,Georgia,2014,Senate,35.5,62.4,26.9,70337,123480,53143,197898
+1311,GA-11,GA,Georgia,2014,Governor,31.4,65.7,34.3,63841,133700,69859,203443
+1311,GA-11,GA,Georgia,2014,Senate,31.7,66,34.3,64631,134716,70085,204162
+1312,GA-12,GA,Georgia,2014,Governor,40.8,56.9,16.1,67763,94510,26747,165985
+1312,GA-12,GA,Georgia,2014,Senate,41.4,56.9,15.5,69172,95126,25954,167163
+1313,GA-13,GA,Georgia,2014,Governor,68,29.9,-38.1,134606,59220,-75386,197989
+1313,GA-13,GA,Georgia,2014,Senate,69.2,29.6,-39.6,137863,58899,-78964,199316
+1314,GA-14,GA,Georgia,2014,Governor,28,68.5,40.5,39555,96912,57357,141458
+1314,GA-14,GA,Georgia,2014,Senate,25.3,71.7,46.4,35890,101792,65902,142027
+1501,HI-01,HI,Hawaii,2014,Governor,48.7,39.4,-9.3,88008,71212,-16796,180849
+1501,HI-01,HI,Hawaii,2014,Senate Special,68.9,29,-39.9,120537,50766,-69771,174879
+1502,HI-02,HI,Hawaii,2014,Governor,50.2,34.8,-15.4,93098,64563,-28535,185361
+1502,HI-02,HI,Hawaii,2014,Senate Special,70.6,26.4,-44.2,126240,47229,-79011,178834
+1601,ID-01,ID,Idaho,2014,Governor,34.6,56.5,21.9,77718,126861,49143,224533
+1601,ID-01,ID,Idaho,2014,Senate,31.5,68.5,37,70306,152887,82581,223193
+1602,ID-02,ID,Idaho,2014,Governor,42.5,50.5,8,91501,108725,17224,215297
+1602,ID-02,ID,Idaho,2014,Senate,37.7,62.3,24.6,80642,133488,52846,214130
+1701,IL-01,IL,Illinois,2014,Governor,70.5,26.5,-44,158764,59677,-99087,225197
+1701,IL-01,IL,Illinois,2014,Senate,74.9,21.3,-53.6,166810,47558,-119252,222836
+1702,IL-02,IL,Illinois,2014,Governor,72.5,24.5,-48,154395,52175,-102220,212958
+1702,IL-02,IL,Illinois,2014,Senate,76.1,19.8,-56.3,160612,41735,-118877,210973
+1703,IL-03,IL,Illinois,2014,Governor,48.2,49.3,1.1,84362,86287,1925,175025
+1703,IL-03,IL,Illinois,2014,Senate,52.7,44.3,-8.4,91238,76779,-14459,173161
+1704,IL-04,IL,Illinois,2014,Governor,71.5,24.5,-47,80799,27686,-53113,113006
+1704,IL-04,IL,Illinois,2014,Senate,77.7,18,-59.7,87053,20130,-66923,111988
+1705,IL-05,IL,Illinois,2014,Governor,55.5,42.5,-13,106758,81752,-25006,192357
+1705,IL-05,IL,Illinois,2014,Senate,62.8,33.5,-29.3,119830,63985,-55845,190777
+1706,IL-06,IL,Illinois,2014,Governor,32.5,65.5,33,76740,154661,77921,236123
+1706,IL-06,IL,Illinois,2014,Senate,41.1,55.9,14.8,96414,130999,34585,234529
+1707,IL-07,IL,Illinois,2014,Governor,80.5,17.5,-63,162723,35375,-127348,202140
+1707,IL-07,IL,Illinois,2014,Senate,83.8,12.4,-71.4,167790,24877,-142913,200319
+1708,IL-08,IL,Illinois,2014,Governor,43.5,53.5,10,69470,85440,15970,159701
+1708,IL-08,IL,Illinois,2014,Senate,53.6,42.9,-10.7,85111,68083,-17028,158772
+1709,IL-09,IL,Illinois,2014,Governor,54.5,44.5,-10,112226,91634,-20592,205920
+1709,IL-09,IL,Illinois,2014,Senate,62.5,35.1,-27.4,127441,71532,-55909,204064
+1710,IL-10,IL,Illinois,2014,Governor,43.5,54.5,11,82336,103157,20821,189278
+1710,IL-10,IL,Illinois,2014,Senate,53.7,42.9,-10.8,98551,78773,-19778,183479
+1711,IL-11,IL,Illinois,2014,Governor,45.5,51.5,6,84089,95178,11089,184812
+1711,IL-11,IL,Illinois,2014,Senate,52.8,42.7,-10.1,96513,78055,-18458,182873
+1712,IL-12,IL,Illinois,2014,Governor,38.2,55.8,17.6,80286,117236,36950,210077
+1712,IL-12,IL,Illinois,2014,Senate,47.9,48,0.1,100876,101125,249,210657
+1713,IL-13,IL,Illinois,2014,Governor,37.5,56.5,19,80481,121259,40778,214617
+1713,IL-13,IL,Illinois,2014,Senate,45.4,49.9,4.5,97724,107506,9782,215285
+1714,IL-14,IL,Illinois,2014,Governor,32.5,65.5,33,71619,144339,72720,220366
+1714,IL-14,IL,Illinois,2014,Senate,39,57.4,18.4,85089,125026,39937,217987
+1715,IL-15,IL,Illinois,2014,Governor,23.5,71.4,47.9,52451,159295,106844,223195
+1715,IL-15,IL,Illinois,2014,Senate,35,60.9,25.9,77907,135638,57731,222753
+1716,IL-16,IL,Illinois,2014,Governor,34.7,61.5,26.8,75251,133480,58229,217063
+1716,IL-16,IL,Illinois,2014,Senate,39.4,56.3,16.9,85335,122025,36690,216643
+1717,IL-17,IL,Illinois,2014,Governor,42.5,51.5,9,86966,105383,18417,204626
+1717,IL-17,IL,Illinois,2014,Senate,50.2,45.2,-5,102708,92432,-10276,204673
+1718,IL-18,IL,Illinois,2014,Governor,28.4,66.5,38.1,68517,160417,91900,241228
+1718,IL-18,IL,Illinois,2014,Senate,34.2,63,28.8,82637,152261,69624,241750
+1901,IA-01,IA,Iowa,2014,Governor,40.9,55.9,15,120110,163972,43862,293323
+1901,IA-01,IA,Iowa,2014,Senate,47.8,48.3,0.5,140371,141629,1258,293478
+1902,IA-02,IA,Iowa,2014,Governor,39.8,56.6,16.8,109834,156171,46337,275856
+1902,IA-02,IA,Iowa,2014,Senate,47,48.9,1.9,129459,134546,5087,275375
+1903,IA-03,IA,Iowa,2014,Governor,38.8,56.5,17.7,110149,160595,50446,284213
+1903,IA-03,IA,Iowa,2014,Senate,43.8,52.1,8.3,124601,148174,23573,284276
+1904,IA-04,IA,Iowa,2014,Governor,29.4,67.2,37.8,81532,186587,105055,277706
+1904,IA-04,IA,Iowa,2014,Senate,36.1,59.4,23.3,99939,164226,64287,276571
+2001,KS-01,KS,Kansas,2014,Governor,37.8,57.2,19.4,78244,118463,40219,206953
+2001,KS-01,KS,Kansas,2014,Senate,31.9,63.5,31.6,65801,130942,65141,206207
+2002,KS-02,KS,Kansas,2014,Governor,51.3,44.8,-6.5,115958,101149,-14809,225976
+2002,KS-02,KS,Kansas,2014,Senate,46.2,49,2.8,103709,110187,6478,224656
+2003,KS-03,KS,Kansas,2014,Governor,50,47,-3,112689,106041,-6648,225554
+2003,KS-03,KS,Kansas,2014,Senate,49.9,47.2,-2.7,112131,106143,-5988,224892
+2004,KS-04,KS,Kansas,2014,Governor,44.6,51,6.4,94209,107543,13334,211019
+2004,KS-04,KS,Kansas,2014,Senate,41.2,53.7,12.5,86731,113060,26329,210436
+2101,KY-01,KY,Kentucky,2014,Senate,35.1,61.7,26.6,85758,150675,64917,244092
+2102,KY-02,KY,Kentucky,2014,Senate,37.8,58.8,21,89293,138872,49579,236039
+2103,KY-03,KY,Kentucky,2014,Senate,56.8,41,-15.8,141968,102507,-39461,250134
+2104,KY-04,KY,Kentucky,2014,Senate,35.7,61.2,25.5,82418,141404,58986,230919
+2105,KY-05,KY,Kentucky,2014,Senate,31.4,65.2,33.8,71357,148143,76786,227183
+2106,KY-06,KY,Kentucky,2014,Senate,46,50.6,4.6,113904,125186,11282,247500
+2201,LA-01,LA,Louisiana,2014,Senate (Runoff),34.4,65.6,31.2,74460,142260,67800,216720
+2202,LA-02,LA,Louisiana,2014,Senate (Runoff),78.8,19.3,-59.5,168306,41144,-127162,213697
+2203,LA-03,LA,Louisiana,2014,Senate (Runoff),33.8,66.2,32.4,69364,135799,66435,205259
+2204,LA-04,LA,Louisiana,2014,Senate (Runoff),41.6,58.4,16.8,84265,118214,33949,202479
+2205,LA-05,LA,Louisiana,2014,Senate (Runoff),39,60.9,21.9,84182,131451,47269,215855
+2206,LA-06,LA,Louisiana,2014,Senate (Runoff),36,64,28,80633,143510,62877,224143
+2301,ME-01,ME,Maine,2014,Governor,46.9,44.5,-2.4,149031,141315,-7716,317562
+2301,ME-01,ME,Maine,2014,Senate,34.4,65.6,31.2,108213,206681,98468,314894
+2302,ME-02,ME,Maine,2014,Governor,39.5,52.1,12.6,115660,152683,37023,292809
+2302,ME-02,ME,Maine,2014,Senate,28.2,71.5,43.3,81607,206595,124988,288944
+2401,MD-01,MD,Maryland,2014,Governor,22.5,77.5,55,57082,196087,139005,253169
+2402,MD-02,MD,Maryland,2014,Governor,42.9,50.9,8,90412,107416,17004,210979
+2403,MD-03,MD,Maryland,2014,Governor,45.3,54.7,9.4,98860,119435,20575,218295
+2404,MD-04,MD,Maryland,2014,Governor,66.9,32.1,-34.8,133024,63738,-69286,198717
+2405,MD-05,MD,Maryland,2014,Governor,53.1,46.9,-6.2,118888,104840,-14048,223728
+2406,MD-06,MD,Maryland,2014,Governor,43.2,55,11.8,86977,110900,23923,201462
+2407,MD-07,MD,Maryland,2014,Governor,59.1,34.9,-24.2,125399,74019,-51380,212181
+2408,MD-08,MD,Maryland,2014,Governor,49.1,49,-0.1,108248,107966,-282,220350
+2501,MA-01,MA,Massachusetts,2014,Governor,45.9,44.9,-1,101691,99501,-2190,221690
+2501,MA-01,MA,Massachusetts,2014,Senate,62.4,37.6,-24.8,133308,80416,-52892,213724
+2502,MA-02,MA,Massachusetts,2014,Governor,43.1,50.7,7.6,100714,118330,17616,233622
+2502,MA-02,MA,Massachusetts,2014,Senate,57.7,41.8,-15.9,130498,94454,-36044,226154
+2503,MA-03,MA,Massachusetts,2014,Governor,42,51.3,9.3,97485,119007,21522,232019
+2503,MA-03,MA,Massachusetts,2014,Senate,56.7,41.1,-15.6,127596,92550,-35046,225205
+2504,MA-04,MA,Massachusetts,2014,Governor,44.8,53.3,8.5,110121,131026,20905,245894
+2504,MA-04,MA,Massachusetts,2014,Senate,58.6,41.4,-17.2,143080,101011,-42069,244091
+2505,MA-05,MA,Massachusetts,2014,Governor,53.6,43.4,-10.2,134589,109012,-25577,251062
+2505,MA-05,MA,Massachusetts,2014,Senate,69.3,30.7,-38.6,171304,75712,-95592,247016
+2506,MA-06,MA,Massachusetts,2014,Governor,41.6,56.1,14.5,112617,151987,39370,270700
+2506,MA-06,MA,Massachusetts,2014,Senate,57.9,42.1,-15.8,154640,112248,-42392,266888
+2507,MA-07,MA,Massachusetts,2014,Governor,66.5,23.4,-43.1,122852,43211,-79641,184707
+2507,MA-07,MA,Massachusetts,2014,Senate,78.5,14.5,-64,137317,25412,-111905,174856
+2508,MA-08,MA,Massachusetts,2014,Governor,44.6,52.7,8.1,113579,134129,20550,254637
+2508,MA-08,MA,Massachusetts,2014,Senate,61,39,-22,150695,96486,-54209,247181
+2509,MA-09,MA,Massachusetts,2014,Governor,42,52.4,10.4,110760,138370,27610,263994
+2509,MA-09,MA,Massachusetts,2014,Senate,55,44.2,-10.8,141506,113661,-27845,257151
+2601,MI-01,MI,Michigan,2014,Governor,43.3,54,10.7,108711,135627,26916,251049
+2601,MI-01,MI,Michigan,2014,Senate,46.8,49.6,2.8,116464,123433,6969,248743
+2602,MI-02,MI,Michigan,2014,Governor,34.4,61.9,27.5,75475,135712,60237,219128
+2602,MI-02,MI,Michigan,2014,Senate,40.9,53.5,12.6,88935,116327,27392,217317
+2603,MI-03,MI,Michigan,2014,Governor,37.6,61.3,23.7,82625,134654,52029,219755
+2603,MI-03,MI,Michigan,2014,Senate,45.6,50.9,5.3,99332,110848,11516,217760
+2604,MI-04,MI,Michigan,2014,Governor,42.4,55.5,13.1,94884,124332,29448,223900
+2604,MI-04,MI,Michigan,2014,Senate,48.4,47.6,-0.8,107267,105399,-1868,221448
+2605,MI-05,MI,Michigan,2014,Governor,57.2,39.7,-17.5,129996,90175,-39821,227231
+2605,MI-05,MI,Michigan,2014,Senate,63.3,32.3,-31,142578,72718,-69860,225358
+2606,MI-06,MI,Michigan,2014,Governor,41.2,56,14.8,86570,117443,30873,209879
+2606,MI-06,MI,Michigan,2014,Senate,45.9,49.4,3.5,95470,102770,7300,207967
+2607,MI-07,MI,Michigan,2014,Governor,44,55.3,11.3,98699,123966,25267,224322
+2607,MI-07,MI,Michigan,2014,Senate,49.4,47.8,-1.6,109284,105852,-3432,221326
+2608,MI-08,MI,Michigan,2014,Governor,40.3,58.5,18.2,99925,145096,45171,248206
+2608,MI-08,MI,Michigan,2014,Senate,49.9,46.6,-3.3,122418,114233,-8185,245234
+2609,MI-09,MI,Michigan,2014,Governor,46.9,50.4,3.5,109325,117427,8102,232994
+2609,MI-09,MI,Michigan,2014,Senate,59,36,-23,135568,82772,-52796,229674
+2610,MI-10,MI,Michigan,2014,Governor,39,60,21,89688,137931,48243,229863
+2610,MI-10,MI,Michigan,2014,Senate,47.3,49.2,1.9,107210,111632,4422,226770
+2611,MI-11,MI,Michigan,2014,Governor,36.6,63.4,26.8,94283,163123,68840,257406
+2611,MI-11,MI,Michigan,2014,Senate,50.5,48.3,-2.2,126489,121012,-5477,250385
+2612,MI-12,MI,Michigan,2014,Governor,56.4,41.2,-15.2,119551,87289,-32262,211910
+2612,MI-12,MI,Michigan,2014,Senate,66.1,29.3,-36.8,138495,61510,-76985,209656
+2613,MI-13,MI,Michigan,2014,Governor,72.8,18.9,-53.9,133624,34636,-98988,183631
+2613,MI-13,MI,Michigan,2014,Senate,78,12.7,-65.3,141623,23070,-118553,181481
+2614,MI-14,MI,Michigan,2014,Governor,70.4,27.1,-43.3,155702,59988,-95714,221273
+2614,MI-14,MI,Michigan,2014,Senate,79.5,17.7,-61.8,173803,38623,-135180,218655
+2701,MN-01,MN,Minnesota,2014,Governor,45.5,48.5,3,103107,109809,6702,226608
+2701,MN-01,MN,Minnesota,2014,Senate,49.5,45.4,-4.1,112584,103205,-9379,227443
+2702,MN-02,MN,Minnesota,2014,Governor,45.9,49.1,3.2,113943,121775,7832,248179
+2702,MN-02,MN,Minnesota,2014,Senate,48.7,47.7,-1,121266,118659,-2607,248776
+2703,MN-03,MN,Minnesota,2014,Governor,46.5,49.5,3,124010,132011,8001,266689
+2703,MN-03,MN,Minnesota,2014,Senate,48.9,48.3,-0.6,130618,128927,-1691,267194
+2704,MN-04,MN,Minnesota,2014,Governor,58.8,36.1,-22.7,142736,87659,-55077,242944
+2704,MN-04,MN,Minnesota,2014,Senate,61.5,35,-26.5,149930,85434,-64496,243788
+2705,MN-05,MN,Minnesota,2014,Governor,70.5,23.5,-47,174481,58160,-116321,247491
+2705,MN-05,MN,Minnesota,2014,Senate,73.5,23.5,-50,182229,58264,-123965,247930
+2706,MN-06,MN,Minnesota,2014,Governor,39.1,55.5,16.4,92714,131454,38740,236854
+2706,MN-06,MN,Minnesota,2014,Senate,42.3,53.9,11.6,100583,128092,27509,237561
+2707,MN-07,MN,Minnesota,2014,Governor,43.6,50.4,6.8,105307,121858,16551,241583
+2707,MN-07,MN,Minnesota,2014,Senate,47.5,47.4,-0.1,115278,115081,-197,242690
+2708,MN-08,MN,Minnesota,2014,Governor,51,43.4,-7.6,135150,114993,-20157,265058
+2708,MN-08,MN,Minnesota,2014,Senate,53.7,42.1,-11.6,142920,112132,-30788,266145
+2801,MS-01,MS,Mississippi,2014,Senate,37,61.3,24.3,56654,93887,37233,153243
+2802,MS-02,MS,Mississippi,2014,Senate,53.5,44.5,-9,83829,69727,-14102,156689
+2803,MS-03,MS,Mississippi,2014,Senate,32.9,65.5,32.6,55489,110448,54959,168623
+2804,MS-04,MS,Mississippi,2014,Senate,28.4,67.6,39.2,43603,103623,60020,153303
+3001,MT-01,MT,Montana,2014,Senate,40.1,57.8,17.7,148184,213709,65525,369826
+3101,NE-01,NE,Nebraska,2014,Governor,42.3,54.1,11.8,76851,98475,21624,181857
+3101,NE-01,NE,Nebraska,2014,Senate,34.4,61.3,26.9,62541,111602,49061,181945
+3102,NE-02,NE,Nebraska,2014,Governor,43.7,52.9,9.2,75330,91274,15944,172497
+3102,NE-02,NE,Nebraska,2014,Senate,38.7,58.5,19.8,66573,100593,34020,171926
+3103,NE-03,NE,Nebraska,2014,Governor,32.1,64,31.9,59724,119002,59278,185848
+3103,NE-03,NE,Nebraska,2014,Senate,22,72.6,50.6,41013,135441,94428,186465
+3201,NV-01,NV,Nevada,2014,Governor,34.5,58.5,24,31632,53637,22005,91688
+3202,NV-02,NV,Nevada,2014,Governor,16.2,77.7,61.5,30449,146492,116043,188425
+3203,NV-03,NV,Nevada,2014,Governor,24.5,71.5,47,33957,99100,65143,138601
+3204,NV-04,NV,Nevada,2014,Governor,27.5,66.5,39,35375,85543,50168,128636
+3301,NH-01,NH,New Hampshire,2014,Governor,50.5,48.8,-1.7,124087,119870,-4217,245561
+3301,NH-01,NH,New Hampshire,2014,Senate,48.9,50.2,1.3,120671,123922,3251,246696
+3302,NH-02,NH,New Hampshire,2014,Governor,54.1,45.9,-8.2,130579,110740,-19839,241319
+3302,NH-02,NH,New Hampshire,2014,Senate,53.9,46.1,-7.8,130513,111425,-19088,241938
+3401,NJ-01,NJ,New Jersey,2014,Senate,62.5,35.9,-26.6,103619,59487,-44132,165831
+3402,NJ-02,NJ,New Jersey,2014,Senate,47.7,50.5,2.8,82044,86979,4935,172171
+3403,NJ-03,NJ,New Jersey,2014,Senate,47.9,50,2.1,91203,95120,3917,190243
+3404,NJ-04,NJ,New Jersey,2014,Senate,44.3,53.8,9.5,78143,94939,16796,176577
+3405,NJ-05,NJ,New Jersey,2014,Senate,50.5,49.5,-1,94878,92911,-1967,187789
+3406,NJ-06,NJ,New Jersey,2014,Senate,56.1,38.5,-17.6,72258,49557,-22701,128834
+3407,NJ-07,NJ,New Jersey,2014,Senate,44.8,54.4,9.6,79654,96764,17110,177841
+3408,NJ-08,NJ,New Jersey,2014,Senate,74.5,17.7,-56.8,69932,16583,-53349,93874
+3409,NJ-09,NJ,New Jersey,2014,Senate,63.4,29.5,-33.9,83572,38964,-44608,131889
+3410,NJ-10,NJ,New Jersey,2014,Senate,83.4,11.9,-71.5,104972,14935,-90037,125895
+3411,NJ-11,NJ,New Jersey,2014,Senate,47.9,52.1,4.2,85403,92889,7486,178292
+3412,NJ-12,NJ,New Jersey,2014,Senate,65.3,34.7,-30.6,98188,52170,-46018,150358
+3501,NM-01,NM,New Mexico,2014,Governor,44.6,55.4,10.8,80152,99404,19252,179556
+3501,NM-01,NM,New Mexico,2014,Senate,56.7,43.3,-13.4,102694,78459,-24235,181153
+3502,NM-02,NM,New Mexico,2014,Governor,34.6,65.3,30.7,51438,97165,45727,148782
+3502,NM-02,NM,New Mexico,2014,Senate,46.9,53,6.1,69740,78715,8975,148643
+3503,NM-03,NM,New Mexico,2014,Governor,47.4,52.3,4.9,87772,96874,9102,185273
+3503,NM-03,NM,New Mexico,2014,Senate,61.1,38.6,-22.5,113975,71923,-42052,186535
+3601,NY-01,NY,New York,2014,Governor,48.9,51.1,2.2,79515,83119,3604,162634
+3602,NY-02,NY,New York,2014,Governor,43.9,47.3,3.4,65880,71106,5226,150195
+3603,NY-03,NY,New York,2014,Governor,53.3,44.8,-8.5,87100,73155,-13945,163286
+3604,NY-04,NY,New York,2014,Governor,53.7,42.3,-11.4,92884,73039,-19845,172844
+3605,NY-05,NY,New York,2014,Governor,86.1,13.9,-72.2,77993,12579,-65414,90572
+3606,NY-06,NY,New York,2014,Governor,66.8,29.2,-37.6,49931,21820,-28111,74764
+3607,NY-07,NY,New York,2014,Governor,71.5,9.7,-61.8,53400,7249,-46151,74709
+3608,NY-08,NY,New York,2014,Governor,81.8,10.8,-71,78413,10336,-68077,95851
+3609,NY-09,NY,New York,2014,Governor,82.5,12,-70.5,80425,11690,-68735,97516
+3610,NY-10,NY,New York,2014,Governor,80,18.7,-61.3,80713,18885,-61828,100870
+3611,NY-11,NY,New York,2014,Governor,57.9,42.1,-15.8,60973,44385,-16588,105358
+3612,NY-12,NY,New York,2014,Governor,73.7,18.4,-55.3,83113,20695,-62418,112764
+3613,NY-13,NY,New York,2014,Governor,82.3,5.8,-76.5,79149,5550,-73599,96205
+3614,NY-14,NY,New York,2014,Governor,73.8,20.2,-53.6,49073,13444,-35629,66485
+3615,NY-15,NY,New York,2014,Governor,84,5.2,-78.8,55586,3470,-52116,66159
+3616,NY-16,NY,New York,2014,Governor,64.8,30.6,-34.2,88953,41971,-46982,137174
+3617,NY-17,NY,New York,2014,Governor,54.6,45.3,-9.3,92632,76787,-15845,169640
+3618,NY-18,NY,New York,2014,Governor,45.1,51.4,6.3,80255,91469,11214,177956
+3619,NY-19,NY,New York,2014,Governor,37.8,53.8,16,76140,108339,32199,201514
+3620,NY-20,NY,New York,2014,Governor,41.6,46,4.4,85735,94720,8985,205872
+3621,NY-21,NY,New York,2014,Governor,41.2,52.5,11.3,71612,91220,19608,173910
+3622,NY-22,NY,New York,2014,Governor,43,49.9,6.9,73840,85701,11861,171659
+3623,NY-23,NY,New York,2014,Governor,37.2,56.8,19.6,68707,104989,36282,184908
+3624,NY-24,NY,New York,2014,Governor,47.1,45.3,-1.8,93516,89854,-3662,198476
+3625,NY-25,NY,New York,2014,Governor,47.3,47,-0.3,91613,91053,-560,193527
+3626,NY-26,NY,New York,2014,Governor,56.3,34.8,-21.5,99225,61371,-37854,176122
+3627,NY-27,NY,New York,2014,Governor,36.2,63.8,27.6,73104,128960,55856,202064
+3701,NC-01,NC,North Carolina,2014,Senate,69.5,27.6,-41.9,155437,61648,-93789,223535
+3702,NC-02,NC,North Carolina,2014,Senate,40.7,55.6,14.9,84760,115893,31133,208393
+3703,NC-03,NC,North Carolina,2014,Senate,39.4,56.7,17.3,81976,118035,36059,208001
+3704,NC-04,NC,North Carolina,2014,Senate,71.3,25.9,-45.4,171276,62174,-109102,240136
+3705,NC-05,NC,North Carolina,2014,Senate,38.1,57.5,19.4,86681,130688,44007,227402
+3706,NC-06,NC,North Carolina,2014,Senate,40.1,56.2,16.1,97799,137148,39349,243878
+3707,NC-07,NC,North Carolina,2014,Senate,39.2,55.7,16.5,88135,125201,37066,224707
+3708,NC-08,NC,North Carolina,2014,Senate,39.1,56.2,17.1,75810,108938,33128,193849
+3709,NC-09,NC,North Carolina,2014,Senate,41,55.5,14.5,95947,129860,33913,233780
+3710,NC-10,NC,North Carolina,2014,Senate,40.7,54.8,14.1,89771,120798,31027,220401
+3711,NC-11,NC,North Carolina,2014,Senate,38.1,56.8,18.7,88636,132081,43445,232680
+3712,NC-12,NC,North Carolina,2014,Senate,75.8,20.5,-55.3,148318,40096,-108222,195612
+3713,NC-13,NC,North Carolina,2014,Senate,43,53.5,10.5,113107,140698,27591,262907
+3901,OH-01,OH,Ohio,2014,Governor,31.8,64.5,32.7,64041,129895,65854,201285
+3902,OH-02,OH,Ohio,2014,Governor,29.8,68.5,38.7,58847,135388,76541,197646
+3903,OH-03,OH,Ohio,2014,Governor,48.5,46.5,-2,77292,74105,-3187,159366
+3904,OH-04,OH,Ohio,2014,Governor,25.8,70.6,44.8,48886,133661,84775,189251
+3905,OH-05,OH,Ohio,2014,Governor,28.3,69.5,41.2,55348,136031,80683,195728
+3906,OH-06,OH,Ohio,2014,Governor,33.5,63.5,30,62674,118800,56126,187087
+3907,OH-07,OH,Ohio,2014,Governor,27.5,69.7,42.2,51887,131426,79539,188680
+3908,OH-08,OH,Ohio,2014,Governor,23.5,74.2,50.7,44129,139107,94978,187398
+3909,OH-09,OH,Ohio,2014,Governor,44.5,51.5,7,76026,87986,11960,170846
+3910,OH-10,OH,Ohio,2014,Governor,32.3,65.1,32.8,64593,130170,65577,199819
+3911,OH-11,OH,Ohio,2014,Governor,60.5,34.5,-26,113655,64812,-48843,187860
+3912,OH-12,OH,Ohio,2014,Governor,26.9,70.5,43.6,57499,150463,92964,213422
+3913,OH-13,OH,Ohio,2014,Governor,42.5,52.5,10,76959,95068,18109,181081
+3914,OH-14,OH,Ohio,2014,Governor,29.5,68.5,39,62133,144275,82142,210620
+3915,OH-15,OH,Ohio,2014,Governor,30.5,66.5,36,57443,125245,67802,188339
+3916,OH-16,OH,Ohio,2014,Governor,27.5,70.5,43,54309,139228,84919,197486
+4001,OK-01,OK,Oklahoma,2014,Governor,38.4,58.6,20.2,64220,98068,33848,167328
+4001,OK-01,OK,Oklahoma,2014,Senate,30.6,66.4,35.8,51064,110697,59633,166722
+4001,OK-01,OK,Oklahoma,2014,Senate Special,29,68.1,39.1,48196,113275,65079,166428
+4002,OK-02,OK,Oklahoma,2014,Governor,43.1,53.3,10.2,68640,84963,16323,159405
+4002,OK-02,OK,Oklahoma,2014,Senate,28.9,67.4,38.5,45871,106899,61028,158686
+4002,OK-02,OK,Oklahoma,2014,Senate Special,30.3,65.7,35.4,47751,103722,55971,157816
+4003,OK-03,OK,Oklahoma,2014,Governor,35.7,61.1,25.4,60750,104174,43424,170368
+4003,OK-03,OK,Oklahoma,2014,Senate,20.9,75.7,54.8,35499,128419,92920,169675
+4003,OK-03,OK,Oklahoma,2014,Senate Special,21.3,75.7,54.4,36235,128557,92322,169884
+4004,OK-04,OK,Oklahoma,2014,Governor,43.2,53.5,10.3,72252,89619,17367,167411
+4004,OK-04,OK,Oklahoma,2014,Senate,27.8,68.6,40.8,46348,114152,67804,166506
+4004,OK-04,OK,Oklahoma,2014,Senate Special,29.3,67.4,38.1,48837,112365,63528,166664
+4005,OK-05,OK,Oklahoma,2014,Governor,45.1,52.1,7,72377,83473,11096,160319
+4005,OK-05,OK,Oklahoma,2014,Senate,34.9,61.6,26.7,55526,97999,42473,159144
+4005,OK-05,OK,Oklahoma,2014,Senate Special,35.5,61.9,26.4,56904,99083,42179,160097
+4101,OR-01,OR,Oregon,2014,Governor,51.1,43.1,-8,146124,123006,-23118,285714
+4101,OR-01,OR,Oregon,2014,Senate,56.6,36.2,-20.4,160956,102851,-58105,284392
+4102,OR-02,OR,Oregon,2014,Governor,38.6,56.8,18.2,111536,164358,52822,289273
+4102,OR-02,OR,Oregon,2014,Senate,45.1,47.8,2.7,128898,136765,7867,286057
+4103,OR-03,OR,Oregon,2014,Governor,65.4,26.8,-38.6,197448,81022,-116426,301860
+4103,OR-03,OR,Oregon,2014,Senate,70.1,21.6,-48.5,212012,65236,-146776,302265
+4104,OR-04,OR,Oregon,2014,Governor,48.9,45.3,-3.6,149206,138326,-10880,305264
+4104,OR-04,OR,Oregon,2014,Senate,54.7,38.3,-16.4,166012,116084,-49928,303439
+4105,OR-05,OR,Oregon,2014,Governor,44.8,49.3,4.5,128916,141829,12913,287605
+4105,OR-05,OR,Oregon,2014,Senate,51.4,41.3,-10.1,146658,117911,-28747,285465
+4201,PA-01,PA,Pennsylvania,2014,Governor,80.3,15.1,-65.2,137085,25850,-111235,170769
+4202,PA-02,PA,Pennsylvania,2014,Governor,91.8,8.2,-83.6,196687,17576,-179111,214263
+4203,PA-03,PA,Pennsylvania,2014,Governor,45.6,53.6,8,86768,101904,15136,190160
+4204,PA-04,PA,Pennsylvania,2014,Governor,44,55.3,11.3,89649,112511,22862,203529
+4205,PA-05,PA,Pennsylvania,2014,Governor,48.6,51.4,2.8,88076,93254,5178,181330
+4206,PA-06,PA,Pennsylvania,2014,Governor,51.3,48.7,-2.6,110416,104913,-5503,215329
+4207,PA-07,PA,Pennsylvania,2014,Governor,51.6,48.4,-3.2,122456,114982,-7474,237438
+4208,PA-08,PA,Pennsylvania,2014,Governor,51.5,48.4,-3.1,115240,108210,-7030,223565
+4209,PA-09,PA,Pennsylvania,2014,Governor,44.8,55.2,10.4,79130,97609,18479,176739
+4210,PA-10,PA,Pennsylvania,2014,Governor,41.6,58.4,16.8,75490,106144,30654,181634
+4211,PA-11,PA,Pennsylvania,2014,Governor,47.4,52.6,5.2,88023,97519,9496,185542
+4212,PA-12,PA,Pennsylvania,2014,Governor,46.9,53.1,6.2,101317,114687,13370,216004
+4213,PA-13,PA,Pennsylvania,2014,Governor,69,30.2,-38.8,130842,57207,-73635,189705
+4214,PA-14,PA,Pennsylvania,2014,Governor,65.4,28.3,-37.1,127072,54934,-72138,194326
+4215,PA-15,PA,Pennsylvania,2014,Governor,49.7,50.3,0.6,89680,90720,1040,180400
+4216,PA-16,PA,Pennsylvania,2014,Governor,44.5,52.4,7.9,81630,95980,14350,183290
+4217,PA-17,PA,Pennsylvania,2014,Governor,60.2,38.3,-21.9,102297,65095,-37202,169905
+4218,PA-18,PA,Pennsylvania,2014,Governor,45.8,54.2,8.4,98497,116416,17919,214913
+4401,RI-01,RI,Rhode Island,2014,Governor,43.8,33,-10.8,67377,50825,-16552,153973
+4401,RI-01,RI,Rhode Island,2014,Senate,74.1,25.9,-48.2,111368,39008,-72360,150376
+4402,RI-02,RI,Rhode Island,2014,Governor,37.9,39.2,1.3,64522,66603,2081,170082
+4402,RI-02,RI,Rhode Island,2014,Senate,67.4,32.2,-35.2,112286,53675,-58611,166651
+4501,SC-01,SC,South Carolina,2014,Governor,37.5,59.8,22.3,69859,111513,41654,186450
+4501,SC-01,SC,South Carolina,2014,Senate,35.3,58.6,23.3,65529,108651,43122,185533
+4501,SC-01,SC,South Carolina,2014,Senate Special,33.2,66.8,33.6,61609,124152,62543,185795
+4502,SC-02,SC,South Carolina,2014,Governor,39,57.4,18.4,75622,111289,35667,194016
+4502,SC-02,SC,South Carolina,2014,Senate,35.4,58.9,23.5,68410,113828,45418,193207
+4502,SC-02,SC,South Carolina,2014,Senate Special,33.7,65.2,31.5,64848,125707,60859,192676
+4503,SC-03,SC,South Carolina,2014,Governor,29.6,67.7,38.1,49219,112374,63155,166073
+4503,SC-03,SC,South Carolina,2014,Senate,26.8,64.2,37.4,44318,106192,61874,165326
+4503,SC-03,SC,South Carolina,2014,Senate Special,25.5,72.5,47,42078,119879,77801,165254
+4504,SC-04,SC,South Carolina,2014,Governor,31.2,66.3,35.1,53699,114128,60429,172202
+4504,SC-04,SC,South Carolina,2014,Senate,28.2,59.8,31.6,48046,101849,53803,170175
+4504,SC-04,SC,South Carolina,2014,Senate Special,26.2,72,45.8,44816,123175,78359,171053
+4505,SC-05,SC,South Carolina,2014,Governor,41,56.7,15.7,71964,99653,27689,175708
+4505,SC-05,SC,South Carolina,2014,Senate,38.1,55.7,17.6,66706,97622,30916,175111
+4505,SC-05,SC,South Carolina,2014,Senate Special,37.7,60.3,22.6,65675,105075,39400,174246
+4506,SC-06,SC,South Carolina,2014,Governor,69.9,27.9,-42,126016,50359,-75657,180276
+4506,SC-06,SC,South Carolina,2014,Senate,66.9,27.9,-39,120002,50022,-69980,179486
+4506,SC-06,SC,South Carolina,2014,Senate Special,64.6,31.1,-33.5,115594,55692,-59902,179007
+4507,SC-07,SC,South Carolina,2014,Governor,40.7,56.7,16,69787,97330,27543,171577
+4507,SC-07,SC,South Carolina,2014,Senate,39.7,55.3,15.6,67922,94776,26854,171237
+4507,SC-07,SC,South Carolina,2014,Senate Special,38,60.6,22.6,64963,103535,38572,170951
+4601,SD-01,SD,South Dakota,2014,Governor,25.4,70.5,45.1,70549,195477,124928,277390
+4601,SD-01,SD,South Dakota,2014,Senate,29.5,50.4,20.9,82456,140741,58285,279412
+4701,TN-01,TN,Tennessee,2014,Governor,14.4,79,64.6,20329,111739,91410,141474
+4701,TN-01,TN,Tennessee,2014,Senate,21.3,72.2,50.9,30240,102469,72229,141882
+4702,TN-02,TN,Tennessee,2014,Governor,15,78.2,63.2,24666,128838,104172,164676
+4702,TN-02,TN,Tennessee,2014,Senate,27.4,66.5,39.1,45583,110440,64857,166075
+4703,TN-03,TN,Tennessee,2014,Governor,21.1,74,52.9,32774,114818,82044,155136
+4703,TN-03,TN,Tennessee,2014,Senate,28.5,67,38.5,44340,104256,59916,155579
+4704,TN-04,TN,Tennessee,2014,Governor,20.4,72.5,52.1,28938,102880,73942,141951
+4704,TN-04,TN,Tennessee,2014,Senate,28,65.5,37.5,40489,94793,54304,144723
+4705,TN-05,TN,Tennessee,2014,Governor,33.9,55.3,21.4,50916,82898,31982,149979
+4705,TN-05,TN,Tennessee,2014,Senate,48.9,46,-2.9,74661,70199,-4462,152746
+4706,TN-06,TN,Tennessee,2014,Governor,18.3,74.3,56,28848,117216,88368,157675
+4706,TN-06,TN,Tennessee,2014,Senate,26.5,66.1,39.6,42402,105875,63473,160294
+4707,TN-07,TN,Tennessee,2014,Governor,19.4,73.7,54.3,29944,113870,83926,154584
+4707,TN-07,TN,Tennessee,2014,Senate,27.1,66.5,39.4,42445,104072,61627,156500
+4708,TN-08,TN,Tennessee,2014,Governor,19.4,80.6,61.2,33117,137265,104148,170382
+4708,TN-08,TN,Tennessee,2014,Senate,25.5,69.5,44,40902,111567,70665,160528
+4709,TN-09,TN,Tennessee,2014,Governor,46.7,33.1,-13.6,59705,42271,-17434,127785
+4709,TN-09,TN,Tennessee,2014,Senate,63.5,31.5,-32,81471,40415,-41056,128300
+4801,TX-01,TX,Texas,2014,Governor,22.3,76.6,54.3,33485,114800,81315,149880
+4801,TX-01,TX,Texas,2014,Senate,20.8,76.7,55.9,30758,113449,82691,147857
+4802,TX-02,TX,Texas,2014,Governor,36.3,63.7,27.4,53836,94622,40786,148458
+4802,TX-02,TX,Texas,2014,Senate,31.7,68.3,36.6,45236,97665,52429,142901
+4803,TX-03,TX,Texas,2014,Governor,33.2,64.8,31.6,53054,103382,50328,159597
+4803,TX-03,TX,Texas,2014,Senate,28.5,67.6,39.1,45137,106983,61846,158233
+4804,TX-04,TX,Texas,2014,Governor,23.1,75.4,52.3,34864,113772,78908,150869
+4804,TX-04,TX,Texas,2014,Senate,19.8,77.2,57.4,29415,114649,85234,148435
+4805,TX-05,TX,Texas,2014,Governor,32.4,66.3,33.9,41032,84009,42977,126787
+4805,TX-05,TX,Texas,2014,Senate,28.3,68.6,40.3,35329,85659,50330,124811
+4806,TX-06,TX,Texas,2014,Governor,39.8,57.5,17.7,61387,88707,27320,154209
+4806,TX-06,TX,Texas,2014,Senate,35.5,60.2,24.7,53955,91487,37532,152077
+4807,TX-07,TX,Texas,2014,Governor,38.9,61.1,22.2,55523,87098,31575,142621
+4807,TX-07,TX,Texas,2014,Senate,32.7,67.3,34.6,45007,92466,47459,137473
+4808,TX-08,TX,Texas,2014,Governor,20.4,78.2,57.8,31385,120143,88758,153722
+4808,TX-08,TX,Texas,2014,Senate,16.9,79.9,63,25592,121064,95472,151505
+4809,TX-09,TX,Texas,2014,Governor,69.4,21.5,-47.9,75199,23283,-51916,108389
+4809,TX-09,TX,Texas,2014,Senate,66.2,23.1,-43.1,70703,24641,-46062,106746
+4810,TX-10,TX,Texas,2014,Governor,40.5,59.5,19,71021,104347,33326,175368
+4810,TX-10,TX,Texas,2014,Senate,35.8,63.5,27.7,60677,107559,46882,169429
+4811,TX-11,TX,Texas,2014,Governor,15.2,83.2,68,19467,106534,87067,128098
+4811,TX-11,TX,Texas,2014,Senate,12.9,83.7,70.8,16272,105885,89613,126512
+4812,TX-12,TX,Texas,2014,Governor,33.6,66.4,32.8,52590,104095,51505,156685
+4812,TX-12,TX,Texas,2014,Senate,28.3,70.3,42,43228,107462,64234,152879
+4813,TX-13,TX,Texas,2014,Governor,15.6,82.9,67.3,20544,109404,88860,131919
+4813,TX-13,TX,Texas,2014,Senate,12.9,83.8,70.9,16826,109013,92187,130019
+4814,TX-14,TX,Texas,2014,Governor,38.7,60.1,21.4,56827,88366,31539,146928
+4814,TX-14,TX,Texas,2014,Senate,35.1,61.7,26.6,50802,89355,38553,144718
+4815,TX-15,TX,Texas,2014,Governor,52,46.9,-5.1,46968,42374,-4594,90305
+4815,TX-15,TX,Texas,2014,Senate,48.1,47.9,-0.2,42401,42252,-149,88128
+4816,TX-16,TX,Texas,2014,Governor,59,38.7,-20.3,43281,28423,-14858,73409
+4816,TX-16,TX,Texas,2014,Senate,52.6,41.5,-11.1,38255,30186,-8069,72752
+4817,TX-17,TX,Texas,2014,Governor,34.4,61.8,27.4,47090,84591,37501,136842
+4817,TX-17,TX,Texas,2014,Senate,30.3,63.8,33.5,40769,85934,45165,134730
+4818,TX-18,TX,Texas,2014,Governor,70.9,22.5,-48.4,80116,25374,-54742,112920
+4818,TX-18,TX,Texas,2014,Senate,66.4,24.6,-41.8,73721,27327,-46394,110992
+4819,TX-19,TX,Texas,2014,Governor,17.7,80.7,63,20906,95233,74327,118020
+4819,TX-19,TX,Texas,2014,Senate,15.7,80.8,65.1,18241,94037,75796,116439
+4820,TX-20,TX,Texas,2014,Governor,53.4,40.5,-12.9,58821,44555,-14266,110081
+4820,TX-20,TX,Texas,2014,Senate,47,44.3,-2.7,51061,48175,-2886,108694
+4821,TX-21,TX,Texas,2014,Governor,40.1,59.9,19.8,83333,124583,41250,207916
+4821,TX-21,TX,Texas,2014,Senate,33.9,64.4,30.5,68678,130291,61613,202383
+4822,TX-22,TX,Texas,2014,Governor,34.9,64.2,29.3,52934,97530,44596,151834
+4822,TX-22,TX,Texas,2014,Senate,30.7,66.6,35.9,46001,99888,53887,149885
+4823,TX-23,TX,Texas,2014,Governor,43,57,14,49063,65149,16086,114212
+4823,TX-23,TX,Texas,2014,Senate,38.4,59.4,21,42891,66354,23463,111667
+4824,TX-24,TX,Texas,2014,Governor,36.2,61,24.8,53429,90122,36693,147661
+4824,TX-24,TX,Texas,2014,Senate,31,64.2,33.2,45068,93479,48411,145525
+4825,TX-25,TX,Texas,2014,Governor,40.2,59.4,19.2,71476,105530,34054,177616
+4825,TX-25,TX,Texas,2014,Senate,34.7,62.3,27.6,60844,109230,48386,175344
+4826,TX-26,TX,Texas,2014,Governor,31.1,68.6,37.5,48891,107807,58916,157222
+4826,TX-26,TX,Texas,2014,Senate,26,71.2,45.2,40452,110786,70334,155552
+4827,TX-27,TX,Texas,2014,Governor,34.1,63.9,29.8,45085,84435,39350,132178
+4827,TX-27,TX,Texas,2014,Senate,29.6,66.3,36.7,38409,85978,47569,129638
+4828,TX-28,TX,Texas,2014,Governor,51.5,44,-7.5,48451,41335,-7116,93996
+4828,TX-28,TX,Texas,2014,Senate,45.6,45.7,0.1,41901,42010,109,91939
+4829,TX-29,TX,Texas,2014,Governor,53.9,31.2,-22.7,35434,20536,-14898,65760
+4829,TX-29,TX,Texas,2014,Senate,50,32.4,-17.6,32343,20940,-11403,64637
+4830,TX-30,TX,Texas,2014,Governor,74.3,20.3,-54,94058,25648,-68410,126632
+4830,TX-30,TX,Texas,2014,Senate,71.4,21.5,-49.9,88968,26794,-62174,124656
+4831,TX-31,TX,Texas,2014,Governor,36.3,61.9,25.6,52355,89431,37076,144382
+4831,TX-31,TX,Texas,2014,Senate,31.8,63.8,32,45504,91375,45871,143181
+4832,TX-32,TX,Texas,2014,Governor,42,58,16,65206,90107,24901,155313
+4832,TX-32,TX,Texas,2014,Senate,36.3,63.7,27.4,54395,95549,41154,149944
+4833,TX-33,TX,Texas,2014,Governor,59.6,25.7,-33.9,42546,18330,-24216,71432
+4833,TX-33,TX,Texas,2014,Senate,56.1,26.8,-29.3,39423,18841,-20582,70329
+4834,TX-34,TX,Texas,2014,Governor,51.7,45.3,-6.4,42496,37237,-5259,82199
+4834,TX-34,TX,Texas,2014,Senate,47.1,46.4,-0.7,37609,37063,-546,79795
+4835,TX-35,TX,Texas,2014,Governor,56.8,32.5,-24.3,60800,34848,-25952,107101
+4835,TX-35,TX,Texas,2014,Senate,50.6,35,-15.6,53492,36970,-16522,105756
+4836,TX-36,TX,Texas,2014,Governor,24.1,74.4,50.3,32505,100511,68006,135073
+4836,TX-36,TX,Texas,2014,Senate,21.1,75.8,54.7,27909,100448,72539,132540
+5001,VT-01,VT,Vermont,2014,Governor,46.4,45.1,-1.3,89509,87075,-2434,193087
+5101,VA-01,VA,Virginia,2014,Senate,42.1,55.9,13.8,88484,117408,28924,210041
+5102,VA-02,VA,Virginia,2014,Senate,49.2,50.8,1.6,83310,86088,2778,169398
+5103,VA-03,VA,Virginia,2014,Senate,73.1,19.7,-53.4,128569,34636,-93933,175982
+5104,VA-04,VA,Virginia,2014,Senate,46.2,50,3.8,94721,102662,7941,205159
+5105,VA-05,VA,Virginia,2014,Senate,43.9,53.5,9.6,91512,111428,19916,208239
+5106,VA-06,VA,Virginia,2014,Senate,37.4,60.1,22.7,71049,114304,43255,190101
+5107,VA-07,VA,Virginia,2014,Senate,41.9,57.6,15.7,99394,136693,37299,237191
+5108,VA-08,VA,Virginia,2014,Senate,65.6,30.4,-35.2,136249,63250,-72999,207748
+5109,VA-09,VA,Virginia,2014,Senate,38.3,59.5,21.2,65632,102021,36389,171403
+5110,VA-10,VA,Virginia,2014,Senate,47.3,52.7,5.4,103234,115010,11776,218244
+5111,VA-11,VA,Virginia,2014,Senate,57.5,37.4,-20.1,111513,72440,-39073,193905
+5401,WV-01,WV,West Virginia,2014,Senate,33.9,62.2,28.3,50730,93020,42290,149571
+5402,WV-02,WV,West Virginia,2014,Senate,33.7,63.1,29.4,53847,100797,46950,159669
+5403,WV-03,WV,West Virginia,2014,Senate,35.9,60.9,25,51783,88003,36220,144419
+5501,WI-01,WI,Wisconsin,2014,Governor,41.2,58.8,17.6,118606,169621,51015,288227
+5502,WI-02,WI,Wisconsin,2014,Governor,65.4,33.3,-32.1,222163,113110,-109053,339662
+5503,WI-03,WI,Wisconsin,2014,Governor,48.5,50.1,1.6,135778,140208,4430,280018
+5504,WI-04,WI,Wisconsin,2014,Governor,69.6,26.6,-43,186600,71217,-115383,268126
+5505,WI-05,WI,Wisconsin,2014,Governor,31.6,67.7,36.1,108240,232237,123997,342849
+5506,WI-06,WI,Wisconsin,2014,Governor,38.1,60.6,22.5,117168,186329,69161,307432
+5507,WI-07,WI,Wisconsin,2014,Governor,41,57.9,16.9,119131,168134,49003,290513
+5508,WI-08,WI,Wisconsin,2014,Governor,39.1,60.7,21.6,115227,178850,63623,294482
+5601,WY-01,WY,Wyoming,2014,Governor,27.3,59.4,32.1,45752,99700,53948,167877
+5601,WY-01,WY,Wyoming,2014,Senate,17.4,72.2,54.8,29377,121554,92177,168390
+2101,KY-01,KY,Kentucky,2015,Governor,39.1,58,18.9,60933,90275,29342,155648
+2102,KY-02,KY,Kentucky,2015,Governor,39.5,57.1,17.6,64128,92595,28467,162230
+2103,KY-03,KY,Kentucky,2015,Governor,58.8,37.4,-21.4,109748,69841,-39907,186692
+2104,KY-04,KY,Kentucky,2015,Governor,38.1,58.9,20.8,60115,92950,32835,157904
+2105,KY-05,KY,Kentucky,2015,Governor,34,62.7,28.7,45333,83674,38341,133405
+2106,KY-06,KY,Kentucky,2015,Governor,48.6,46.1,-2.5,86363,82039,-4324,177813
+2201,LA-01,LA,Louisiana,2015,Governor (Runoff),42.5,56.5,14,84928,112988,28060,199832
+2202,LA-02,LA,Louisiana,2015,Governor (Runoff),82.7,17.3,-65.4,167569,35119,-132450,202688
+2203,LA-03,LA,Louisiana,2015,Governor (Runoff),50,49.9,-0.1,94063,93770,-293,187948
+2204,LA-04,LA,Louisiana,2015,Governor (Runoff),52.9,47,-5.9,94506,84050,-10456,178680
+2205,LA-05,LA,Louisiana,2015,Governor (Runoff),53.6,46.4,-7.2,97938,84825,-13113,182763
+2206,LA-06,LA,Louisiana,2015,Governor (Runoff),53.5,46.5,-7,108768,94537,-14231,203305
+2801,MS-01,MS,Mississippi,2015,Governor,26.1,72.8,46.7,46998,131065,84067,180122
+2802,MS-02,MS,Mississippi,2015,Governor,49.9,48.5,-1.4,92684,90008,-2676,185582
+2803,MS-03,MS,Mississippi,2015,Governor,29.5,69.5,40,60015,141391,81376,203440
+2804,MS-04,MS,Mississippi,2015,Governor,22.6,75.5,52.9,35233,117827,82594,156063

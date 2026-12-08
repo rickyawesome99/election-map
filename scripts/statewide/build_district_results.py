@@ -530,8 +530,13 @@ def build():
         county[r["race_id"]][r["county_fips"].zfill(5)] = (float(r["dem_votes"] or 0), float(r["rep_votes"] or 0), float(r["total_votes"] or 0))
     out, log = [], []
     import texas_tlc
+    # 2012-2015 races have no precinct files and their own builder (scripts/project2012/
+    # build-statewide-districts-2012-2015.py); their rows are carried over untouched.
+    early = [x for x in csv.DictReader(open(SW / "statewide_district_results.csv", newline="")) if int(x["year"]) < 2016]
     for r in races:
         rid, st, year = r["race_id"], r["state"], int(r["year"])
+        if year < 2016:
+            continue
         # Texas 2022 and 2024: the Legislative Council's own by-district count, in place of an estimate.
         official = texas_tlc.district_rows(year, r["dem_candidate"], r["rep_candidate"]) if st == "TX" and year in (2022, 2024) and r["dem_party"] == "D" and r["rep_party"] == "R" else None
         if official:
@@ -594,7 +599,8 @@ def build():
     with open(SW / "statewide_district_results.csv", "w", newline="") as f:
         w = csv.DictWriter(f, fieldnames=FIELDS)
         w.writeheader()
-        w.writerows(out)
+        order = {r["race_id"]: i for i, r in enumerate(races)}
+        w.writerows(sorted(out + early, key=lambda x: (order.get(x["race_id"], 1e9), int(x["district_id"]))) if early else out)
     from collections import Counter
     c = Counter(m for _, m, _ in log)
     lines_ = ["# Statewide races by congressional district: coverage", "",

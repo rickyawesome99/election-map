@@ -12,7 +12,7 @@ import { countyGovernorData } from "@/data/countyGovernorData";
 import { countyPresidentialData } from "@/data/countyPresidentialData";
 import { raceCalendar } from "@/data/raceCalendar";
 import { computeWarTable } from "@/lib/tplCompute";
-import { historicalRacePolls, historicalPresidentPolls, type HistoricalRacePoll } from "@/lib/racePollsHistory";
+import { historicalRacePolls, historicalPresidentPolls, earlyPollsMatch, type HistoricalRacePoll } from "@/lib/racePollsHistory";
 import { candidatePhoto } from "@/lib/candidatePhotos";
 import type { PastRaceRow } from "@/lib/pastRaceTableTypes";
 import { countyPresidentialData as countyNames } from "@/data/countyPresidentialData";
@@ -33,7 +33,7 @@ import { statewideSeats, statewideCounties, statewideDistricts, topTicketDistric
 
 export type PastElectionOffice = "senate" | "governor" | "president" | "house" | "statewide";
 
-export const FIRST_PAST_ELECTION_YEAR = 2016;
+export const FIRST_PAST_ELECTION_YEAR = 2012;
 
 type Party = "D" | "R" | "I";
 
@@ -514,10 +514,20 @@ const DECIDED_ON: Record<string, { date: string; label: string }> = {
   "house-LA-03-2016": { date: "2016-12-10", label: "Runoff" },
   "house-LA-04-2016": { date: "2016-12-10", label: "Runoff" },
   "house-LA-05-2020": { date: "2020-12-05", label: "Runoff" },
+  "senate-AL-2017-special": { date: "2017-12-12", label: "Special election" },
+  "governor-LA-2015": { date: "2015-11-21", label: "Runoff" },
+  "senate-LA-2014": { date: "2014-12-06", label: "Runoff" },
+  "house-LA-05-2014": { date: "2014-12-06", label: "Runoff" },
+  "house-LA-06-2014": { date: "2014-12-06", label: "Runoff" },
+  "senate-NJ-2013-special": { date: "2013-10-16", label: "Special election" },
+  "senate-MA-2013-special": { date: "2013-06-25", label: "Special election" },
+  "house-LA-03-2012": { date: "2012-12-08", label: "Runoff" },
+  "governor-WI-2012": { date: "2012-06-05", label: "Recall election" },
 };
 
 /** Year of the congressional map in force for a House election year (lib/congressionalDistricts.ts). */
 function houseMapYear(year: number): number {
+  if (year <= 2015) return 2012; // 2012 and 2014 used the same lines
   if (year <= 2017) return 2016;
   if (year <= 2019) return 2018;
   if (year <= 2021) return 2020;
@@ -602,6 +612,9 @@ function buildPolling(office: PastElectionOffice, stateAbbr: string, year: numbe
     ? (racePolls[`${warOffice(office)}:${stateAbbr}:${warRaceLabel(office, isSpecial, seatName)}`] ?? []).map((p) => ({ ...p, year }))
     : historicalRacePolls(warOffice(office) as "S" | "G" | "H", stateAbbr, warRaceLabel(office, isSpecial, seatName), year);
   if (all.length === 0) return null;
+  // Before 2018 the polls come from a file that pairs the leading Democrat with the leading Republican.
+  // Where the page's two candidates are a different pair (an independent in a slot), they are not shown.
+  if (office !== "president" && year < 2018 && !earlyPollsMatch(warOffice(office) as "S" | "G" | "H", stateAbbr, warRaceLabel(office, isSpecial, seatName), year, actualMargin)) return null;
   const within = (days: number) => all.filter((p) => {
     const d = daysBetween(p.endDate, electionDay);
     return d >= 0 && d <= days;
@@ -890,7 +903,7 @@ export function getPastElection(office: PastElectionOffice, seatIdRaw: string, y
     countiesInState: office === "house" ? counties.length : stateCounties.length,
     model,
     warHref: `/war?race=${year}-${seat.stateAbbr}-${warOffice(office)}-${encodeURIComponent(warRaceLabel(office, isSpecial, seatName))}`,
-    polling: sw ? null : buildPolling(office, seat.stateAbbr, year, isSpecial, override?.label === "Jungle primary, decided outright" ? decidedOn : generalDay, margin, runoff, seatName),
+    polling: sw ? null : buildPolling(office, seat.stateAbbr, year, isSpecial, override && override.label !== "Runoff" ? decidedOn : generalDay, margin, runoff, seatName),
     seatElections,
     ballot: stateBallot(seat.stateAbbr, year, `/${office}/${seat.seatId}/${year}`),
     sources,
@@ -903,7 +916,7 @@ function partyLabelOf(label: string): string | undefined {
   return PARTY_LABEL[label] ?? label;
 }
 function statewideSourceLabel(source: string): string {
-  return source === "medsl" ? "MIT Election Lab precinct returns, summed by county" : source === "civicapi" ? "official counts via civicAPI" : source === "wikipedia" ? "state canvass via Wikipedia" : source === "openelections" ? "county returns via OpenElections" : source === "la_sos" ? "Louisiana Secretary of State" : source;
+  return source === "medsl" ? "MIT Election Lab precinct returns, summed by county" : source === "civicapi" ? "official counts via civicAPI" : source === "wikipedia" ? "state canvass via Wikipedia" : source === "openelections" ? "county returns via OpenElections" : source === "la_sos" ? "Louisiana Secretary of State" : source === "state" ? "state election board returns, summed by county" : source;
 }
 
 // ── The state's ballot ────────────────────────────────────────────────────────

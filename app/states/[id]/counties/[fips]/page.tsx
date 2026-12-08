@@ -11,6 +11,7 @@ import { countyDemographics } from "@/data/countyDemographics";
 import { countyRaces2026 } from "@/lib/raceResults2026";
 import { FIPS_TO_STATE } from "@/lib/fips";
 import { countyHref } from "@/lib/countyHref";
+import { countyDescription } from "@/lib/countyDescription";
 import { calculateCountyModel } from "@/lib/tplCompute";
 import { countyLeanTrend } from "@/lib/leanTrend";
 import { marginToRating, getRatingColors, fmtLean, leanColor } from "@/lib/colorScale";
@@ -414,7 +415,7 @@ export default async function CountyPage({ params }: { params: Promise<{ id: str
       <main className={`${PAGE_CONTAINER} pb-10`}>
         <div className="flex flex-col gap-8">
           <section>
-            <AboutRaceCard bare fitFacts title={`About this ${areaLabel}`} items={facts}>
+            <AboutRaceCard bare fitFacts title={`About this ${areaLabel}`} items={facts} description={countyDescription(fips) ?? undefined}>
               {demographics && (
                 <>
                   <LedgerSubhead rule={false} label="Demographics" meta="ACS 2020–24 5-year estimates." />

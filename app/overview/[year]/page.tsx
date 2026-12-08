@@ -45,7 +45,7 @@ export default async function PastPostElectionPage({ params }: { params: Promise
               <strong className="font-semibold">Swing.</strong> A House seat&rsquo;s margin minus its {year - 2} margin. An asterisk marks a seat whose lines changed for {year}: its {year - 2} margin is our estimate on the new lines, from how the latest presidential vote counted on both maps shifted between them.
             </p>
             <p>
-              <strong className="font-semibold">Flips.</strong> A seat won by a different party than last time it was up, the same district number for the House. Below each margin is the seat&rsquo;s previous result. The historical results begin in 2016 for the House and president, 2012 for the Senate and 2014 for governors, so a seat whose last race came before that shows no previous result, flip or swing, and a legislature with no earlier election on file shows no net change.
+              <strong className="font-semibold">Flips.</strong> A seat won by a different party than last time it was up, the same district number for the House. Below each margin is the seat&rsquo;s previous result. The historical results begin in 2012, so a seat whose last race came before that shows no previous result or swing; its flip is read from who held it. A legislature&rsquo;s first election on file is compared with its seats going in.
             </p>
             <p>
               <strong className="font-semibold">Legislature seats.</strong> Each chamber&rsquo;s seats after the election. Net change is against the chamber&rsquo;s seats after its previous election, and the striped seats are each party&rsquo;s net gain, not every seat that changed hands. A chamber with no {year} election shows its seats from its last one.

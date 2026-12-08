@@ -11,7 +11,7 @@ import HousePastMap from "@/components/HousePastMap";
 import StateLegDistrictMap from "@/components/StateLegDistrictMap";
 
 export type MapLayer = "house" | "stateHouse" | "stateSenate";
-const HOUSE_YEARS = [2024, 2022, 2020, 2018, 2016];
+const HOUSE_YEARS = [2024, 2022, 2020, 2018, 2016, 2014, 2012];
 
 export function chamberOfLayer(layer: MapLayer): Chamber | null {
   return layer === "stateHouse" ? "house" : layer === "stateSenate" ? "senate" : null;

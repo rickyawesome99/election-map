@@ -12,11 +12,15 @@ export const stateLegHistoricalMaps: Record<string, Partial<Record<Chamber, Reco
 {
  "AK": {
   "house": {
+   "2012": 2012,
+   "2014": 2020,
    "2016": 2020,
    "2018": 2020,
    "2020": 2020
   },
   "senate": {
+   "2012": 2012,
+   "2014": 2020,
    "2016": 2020,
    "2018": 2020,
    "2020": 2020
@@ -24,19 +28,25 @@ export const stateLegHistoricalMaps: Record<string, Partial<Record<Chamber, Reco
  },
  "AL": {
   "house": {
+   "2014": 2014,
    "2018": 2018
   },
   "senate": {
+   "2014": 2014,
    "2018": 2018
   }
  },
  "AR": {
   "house": {
+   "2012": 2020,
+   "2014": 2020,
    "2016": 2020,
    "2018": 2020,
    "2020": 2020
   },
   "senate": {
+   "2012": 2020,
+   "2014": 2020,
    "2016": 2020,
    "2018": 2020,
    "2020": 2020
@@ -44,11 +54,15 @@ export const stateLegHistoricalMaps: Record<string, Partial<Record<Chamber, Reco
  },
  "AZ": {
   "house": {
+   "2012": 2020,
+   "2014": 2020,
    "2016": 2020,
    "2018": 2020,
    "2020": 2020
   },
   "senate": {
+   "2012": 2020,
+   "2014": 2020,
    "2016": 2020,
    "2018": 2020,
    "2020": 2020
@@ -56,11 +70,15 @@ export const stateLegHistoricalMaps: Record<string, Partial<Record<Chamber, Reco
  },
  "CA": {
   "house": {
+   "2012": 2020,
+   "2014": 2020,
    "2016": 2020,
    "2018": 2020,
    "2020": 2020
   },
   "senate": {
+   "2012": 2020,
+   "2014": 2020,
    "2016": 2020,
    "2018": 2020,
    "2020": 2020
@@ -68,11 +86,15 @@ export const stateLegHistoricalMaps: Record<string, Partial<Record<Chamber, Reco
  },
  "CO": {
   "house": {
+   "2012": 2020,
+   "2014": 2020,
    "2016": 2020,
    "2018": 2020,
    "2020": 2020
   },
   "senate": {
+   "2012": 2020,
+   "2014": 2020,
    "2016": 2020,
    "2018": 2020,
    "2020": 2020
@@ -80,11 +102,15 @@ export const stateLegHistoricalMaps: Record<string, Partial<Record<Chamber, Reco
  },
  "CT": {
   "house": {
+   "2012": 2020,
+   "2014": 2020,
    "2016": 2020,
    "2018": 2020,
    "2020": 2020
   },
   "senate": {
+   "2012": 2020,
+   "2014": 2020,
    "2016": 2020,
    "2018": 2020,
    "2020": 2020
@@ -92,11 +118,15 @@ export const stateLegHistoricalMaps: Record<string, Partial<Record<Chamber, Reco
  },
  "DE": {
   "house": {
+   "2012": 2020,
+   "2014": 2020,
    "2016": 2020,
    "2018": 2020,
    "2020": 2020
   },
   "senate": {
+   "2012": 2020,
+   "2014": 2020,
    "2016": 2020,
    "2018": 2020,
    "2020": 2020
@@ -104,11 +134,15 @@ export const stateLegHistoricalMaps: Record<string, Partial<Record<Chamber, Reco
  },
  "FL": {
   "house": {
+   "2012": 2020,
+   "2014": 2020,
    "2016": 2020,
    "2018": 2020,
    "2020": 2020
   },
   "senate": {
+   "2012": 2014,
+   "2014": 2014,
    "2016": 2020,
    "2018": 2020,
    "2020": 2020
@@ -116,12 +150,16 @@ export const stateLegHistoricalMaps: Record<string, Partial<Record<Chamber, Reco
  },
  "GA": {
   "house": {
+   "2012": 2014,
+   "2014": 2014,
    "2016": 2020,
    "2018": 2020,
    "2020": 2020,
    "2022": 2022
   },
   "senate": {
+   "2012": 2012,
+   "2014": 2020,
    "2016": 2020,
    "2018": 2020,
    "2020": 2020,
@@ -130,11 +168,15 @@ export const stateLegHistoricalMaps: Record<string, Partial<Record<Chamber, Reco
  },
  "HI": {
   "house": {
+   "2012": 2020,
+   "2014": 2020,
    "2016": 2020,
    "2018": 2020,
    "2020": 2020
   },
   "senate": {
+   "2012": 2020,
+   "2014": 2020,
    "2016": 2020,
    "2018": 2020,
    "2020": 2020
@@ -142,11 +184,15 @@ export const stateLegHistoricalMaps: Record<string, Partial<Record<Chamber, Reco
  },
  "IA": {
   "house": {
+   "2012": 2020,
+   "2014": 2020,
    "2016": 2020,
    "2018": 2020,
    "2020": 2020
   },
   "senate": {
+   "2012": 2020,
+   "2014": 2020,
    "2016": 2020,
    "2018": 2020,
    "2020": 2020
@@ -154,11 +200,15 @@ export const stateLegHistoricalMaps: Record<string, Partial<Record<Chamber, Reco
  },
  "ID": {
   "house": {
+   "2012": 2020,
+   "2014": 2020,
    "2016": 2020,
    "2018": 2020,
    "2020": 2020
   },
   "senate": {
+   "2012": 2020,
+   "2014": 2020,
    "2016": 2020,
    "2018": 2020,
    "2020": 2020
@@ -166,11 +216,15 @@ export const stateLegHistoricalMaps: Record<string, Partial<Record<Chamber, Reco
  },
  "IL": {
   "house": {
+   "2012": 2020,
+   "2014": 2020,
    "2016": 2020,
    "2018": 2020,
    "2020": 2020
   },
   "senate": {
+   "2012": 2020,
+   "2014": 2020,
    "2016": 2020,
    "2018": 2020,
    "2020": 2020
@@ -178,11 +232,15 @@ export const stateLegHistoricalMaps: Record<string, Partial<Record<Chamber, Reco
  },
  "IN": {
   "house": {
+   "2012": 2020,
+   "2014": 2020,
    "2016": 2020,
    "2018": 2020,
    "2020": 2020
   },
   "senate": {
+   "2012": 2020,
+   "2014": 2020,
    "2016": 2020,
    "2018": 2020,
    "2020": 2020
@@ -190,22 +248,29 @@ export const stateLegHistoricalMaps: Record<string, Partial<Record<Chamber, Reco
  },
  "KS": {
   "house": {
+   "2012": 2020,
+   "2014": 2020,
    "2016": 2020,
    "2018": 2020,
    "2020": 2020
   },
   "senate": {
+   "2012": 2020,
    "2016": 2020,
    "2020": 2020
   }
  },
  "KY": {
   "house": {
+   "2012": 2012,
+   "2014": 2020,
    "2016": 2020,
    "2018": 2020,
    "2020": 2020
   },
   "senate": {
+   "2012": 2012,
+   "2014": 2020,
    "2016": 2020,
    "2018": 2020,
    "2020": 2020
@@ -213,19 +278,25 @@ export const stateLegHistoricalMaps: Record<string, Partial<Record<Chamber, Reco
  },
  "LA": {
   "house": {
+   "2015": 2019,
    "2019": 2019
   },
   "senate": {
+   "2015": 2019,
    "2019": 2019
   }
  },
  "MA": {
   "house": {
+   "2012": 2020,
+   "2014": 2020,
    "2016": 2020,
    "2018": 2020,
    "2020": 2020
   },
   "senate": {
+   "2012": 2020,
+   "2014": 2020,
    "2016": 2020,
    "2018": 2020,
    "2020": 2020
@@ -233,19 +304,25 @@ export const stateLegHistoricalMaps: Record<string, Partial<Record<Chamber, Reco
  },
  "MD": {
   "house": {
+   "2014": 2018,
    "2018": 2018
   },
   "senate": {
+   "2014": 2018,
    "2018": 2018
   }
  },
  "ME": {
   "house": {
+   "2012": 2012,
+   "2014": 2020,
    "2016": 2020,
    "2018": 2020,
    "2020": 2020
   },
   "senate": {
+   "2012": 2012,
+   "2014": 2020,
    "2016": 2020,
    "2018": 2020,
    "2020": 2020
@@ -253,34 +330,44 @@ export const stateLegHistoricalMaps: Record<string, Partial<Record<Chamber, Reco
  },
  "MI": {
   "house": {
+   "2012": 2020,
+   "2014": 2020,
    "2016": 2020,
    "2018": 2020,
    "2020": 2020,
    "2022": 2022
   },
   "senate": {
+   "2014": 2018,
    "2018": 2018,
    "2022": 2022
   }
  },
  "MN": {
   "house": {
+   "2012": 2020,
+   "2014": 2020,
    "2016": 2020,
    "2018": 2020,
    "2020": 2020
   },
   "senate": {
+   "2012": 2020,
    "2016": 2020,
    "2020": 2020
   }
  },
  "MO": {
   "house": {
+   "2012": 2020,
+   "2014": 2020,
    "2016": 2020,
    "2018": 2020,
    "2020": 2020
   },
   "senate": {
+   "2012": 2020,
+   "2014": 2020,
    "2016": 2020,
    "2018": 2020,
    "2020": 2020
@@ -288,22 +375,28 @@ export const stateLegHistoricalMaps: Record<string, Partial<Record<Chamber, Reco
  },
  "MS": {
   "house": {
+   "2015": 2019,
    "2019": 2019,
    "2023": 2023
   },
   "senate": {
+   "2015": 2019,
    "2019": 2019,
    "2023": 2023
   }
  },
  "MT": {
   "house": {
+   "2012": 2012,
+   "2014": 2020,
    "2016": 2020,
    "2018": 2020,
    "2020": 2020,
    "2022": 2022
   },
   "senate": {
+   "2012": 2012,
+   "2014": 2020,
    "2016": 2020,
    "2018": 2020,
    "2020": 2020,
@@ -312,12 +405,16 @@ export const stateLegHistoricalMaps: Record<string, Partial<Record<Chamber, Reco
  },
  "NC": {
   "house": {
+   "2012": 2016,
+   "2014": 2016,
    "2016": 2016,
    "2018": 2018,
    "2020": 2020,
    "2022": 2022
   },
   "senate": {
+   "2012": 2016,
+   "2014": 2016,
    "2016": 2016,
    "2018": 2018,
    "2020": 2020,
@@ -326,12 +423,16 @@ export const stateLegHistoricalMaps: Record<string, Partial<Record<Chamber, Reco
  },
  "ND": {
   "house": {
+   "2012": 2020,
+   "2014": 2020,
    "2016": 2020,
    "2018": 2020,
    "2020": 2020,
    "2022": 2022
   },
   "senate": {
+   "2012": 2020,
+   "2014": 2020,
    "2016": 2020,
    "2018": 2020,
    "2020": 2020
@@ -339,6 +440,8 @@ export const stateLegHistoricalMaps: Record<string, Partial<Record<Chamber, Reco
  },
  "NE": {
   "senate": {
+   "2012": 2020,
+   "2014": 2020,
    "2016": 2020,
    "2018": 2020,
    "2020": 2020
@@ -346,11 +449,15 @@ export const stateLegHistoricalMaps: Record<string, Partial<Record<Chamber, Reco
  },
  "NH": {
   "house": {
+   "2012": 2020,
+   "2014": 2020,
    "2016": 2020,
    "2018": 2020,
    "2020": 2020
   },
   "senate": {
+   "2012": 2020,
+   "2014": 2020,
    "2016": 2020,
    "2018": 2020,
    "2020": 2020
@@ -358,33 +465,43 @@ export const stateLegHistoricalMaps: Record<string, Partial<Record<Chamber, Reco
  },
  "NJ": {
   "house": {
+   "2013": 2021,
+   "2015": 2021,
    "2017": 2021,
    "2019": 2021,
    "2021": 2021
   },
   "senate": {
+   "2013": 2021,
    "2017": 2021,
    "2021": 2021
   }
  },
  "NM": {
   "house": {
+   "2012": 2020,
+   "2014": 2020,
    "2016": 2020,
    "2018": 2020,
    "2020": 2020
   },
   "senate": {
+   "2012": 2020,
    "2016": 2020,
    "2020": 2020
   }
  },
  "NV": {
   "house": {
+   "2012": 2020,
+   "2014": 2020,
    "2016": 2020,
    "2018": 2020,
    "2020": 2020
   },
   "senate": {
+   "2012": 2020,
+   "2014": 2020,
    "2016": 2020,
    "2018": 2020,
    "2020": 2020
@@ -392,12 +509,16 @@ export const stateLegHistoricalMaps: Record<string, Partial<Record<Chamber, Reco
  },
  "NY": {
   "house": {
+   "2012": 2020,
+   "2014": 2020,
    "2016": 2020,
    "2018": 2020,
    "2020": 2020,
    "2022": 2022
   },
   "senate": {
+   "2012": 2020,
+   "2014": 2020,
    "2016": 2020,
    "2018": 2020,
    "2020": 2020
@@ -405,12 +526,16 @@ export const stateLegHistoricalMaps: Record<string, Partial<Record<Chamber, Reco
  },
  "OH": {
   "house": {
+   "2012": 2020,
+   "2014": 2020,
    "2016": 2020,
    "2018": 2020,
    "2020": 2020,
    "2022": 2022
   },
   "senate": {
+   "2012": 2020,
+   "2014": 2020,
    "2016": 2020,
    "2018": 2020,
    "2020": 2020,
@@ -419,11 +544,15 @@ export const stateLegHistoricalMaps: Record<string, Partial<Record<Chamber, Reco
  },
  "OK": {
   "house": {
+   "2012": 2020,
+   "2014": 2020,
    "2016": 2020,
    "2018": 2020,
    "2020": 2020
   },
   "senate": {
+   "2012": 2020,
+   "2014": 2020,
    "2016": 2020,
    "2018": 2020,
    "2020": 2020
@@ -431,11 +560,15 @@ export const stateLegHistoricalMaps: Record<string, Partial<Record<Chamber, Reco
  },
  "OR": {
   "house": {
+   "2012": 2020,
+   "2014": 2020,
    "2016": 2020,
    "2018": 2020,
    "2020": 2020
   },
   "senate": {
+   "2012": 2020,
+   "2014": 2020,
    "2016": 2020,
    "2018": 2020,
    "2020": 2020
@@ -443,11 +576,15 @@ export const stateLegHistoricalMaps: Record<string, Partial<Record<Chamber, Reco
  },
  "PA": {
   "house": {
+   "2012": 2012,
+   "2014": 2020,
    "2016": 2020,
    "2018": 2020,
    "2020": 2020
   },
   "senate": {
+   "2012": 2012,
+   "2014": 2020,
    "2016": 2020,
    "2018": 2020,
    "2020": 2020
@@ -455,11 +592,15 @@ export const stateLegHistoricalMaps: Record<string, Partial<Record<Chamber, Reco
  },
  "RI": {
   "house": {
+   "2012": 2020,
+   "2014": 2020,
    "2016": 2020,
    "2018": 2020,
    "2020": 2020
   },
   "senate": {
+   "2012": 2020,
+   "2014": 2020,
    "2016": 2020,
    "2018": 2020,
    "2020": 2020
@@ -467,23 +608,30 @@ export const stateLegHistoricalMaps: Record<string, Partial<Record<Chamber, Reco
  },
  "SC": {
   "house": {
+   "2012": 2020,
+   "2014": 2020,
    "2016": 2020,
    "2018": 2020,
    "2020": 2020,
    "2022": 2022
   },
   "senate": {
+   "2012": 2020,
    "2016": 2020,
    "2020": 2020
   }
  },
  "SD": {
   "house": {
+   "2012": 2020,
+   "2014": 2020,
    "2016": 2020,
    "2018": 2020,
    "2020": 2020
   },
   "senate": {
+   "2012": 2020,
+   "2014": 2020,
    "2016": 2020,
    "2018": 2020,
    "2020": 2020
@@ -491,11 +639,15 @@ export const stateLegHistoricalMaps: Record<string, Partial<Record<Chamber, Reco
  },
  "TN": {
   "house": {
+   "2012": 2020,
+   "2014": 2020,
    "2016": 2020,
    "2018": 2020,
    "2020": 2020
   },
   "senate": {
+   "2012": 2020,
+   "2014": 2020,
    "2016": 2020,
    "2018": 2020,
    "2020": 2020
@@ -503,11 +655,15 @@ export const stateLegHistoricalMaps: Record<string, Partial<Record<Chamber, Reco
  },
  "TX": {
   "house": {
+   "2012": 2012,
+   "2014": 2020,
    "2016": 2020,
    "2018": 2020,
    "2020": 2020
   },
   "senate": {
+   "2012": 2020,
+   "2014": 2020,
    "2016": 2020,
    "2018": 2020,
    "2020": 2020
@@ -515,11 +671,15 @@ export const stateLegHistoricalMaps: Record<string, Partial<Record<Chamber, Reco
  },
  "UT": {
   "house": {
+   "2012": 2020,
+   "2014": 2020,
    "2016": 2020,
    "2018": 2020,
    "2020": 2020
   },
   "senate": {
+   "2012": 2020,
+   "2014": 2020,
    "2016": 2020,
    "2018": 2020,
    "2020": 2020
@@ -527,21 +687,28 @@ export const stateLegHistoricalMaps: Record<string, Partial<Record<Chamber, Reco
  },
  "VA": {
   "house": {
+   "2013": 2017,
+   "2015": 2017,
    "2017": 2017,
    "2019": 2021,
    "2021": 2021
   },
   "senate": {
+   "2015": 2019,
    "2019": 2019
   }
  },
  "VT": {
   "house": {
+   "2012": 2020,
+   "2014": 2020,
    "2016": 2020,
    "2018": 2020,
    "2020": 2020
   },
   "senate": {
+   "2012": 2020,
+   "2014": 2020,
    "2016": 2020,
    "2018": 2020,
    "2020": 2020
@@ -549,11 +716,15 @@ export const stateLegHistoricalMaps: Record<string, Partial<Record<Chamber, Reco
  },
  "WA": {
   "house": {
+   "2012": 2020,
+   "2014": 2020,
    "2016": 2020,
    "2018": 2020,
    "2020": 2020
   },
   "senate": {
+   "2012": 2020,
+   "2014": 2020,
    "2016": 2020,
    "2018": 2020,
    "2020": 2020
@@ -561,12 +732,16 @@ export const stateLegHistoricalMaps: Record<string, Partial<Record<Chamber, Reco
  },
  "WI": {
   "house": {
+   "2012": 2020,
+   "2014": 2020,
    "2016": 2020,
    "2018": 2020,
    "2020": 2020,
    "2022": 2022
   },
   "senate": {
+   "2012": 2020,
+   "2014": 2020,
    "2016": 2020,
    "2018": 2020,
    "2020": 2020,
@@ -575,11 +750,15 @@ export const stateLegHistoricalMaps: Record<string, Partial<Record<Chamber, Reco
  },
  "WV": {
   "house": {
+   "2012": 2020,
+   "2014": 2020,
    "2016": 2020,
    "2018": 2020,
    "2020": 2020
   },
   "senate": {
+   "2012": 2020,
+   "2014": 2020,
    "2016": 2020,
    "2018": 2020,
    "2020": 2020
@@ -587,11 +766,15 @@ export const stateLegHistoricalMaps: Record<string, Partial<Record<Chamber, Reco
  },
  "WY": {
   "house": {
+   "2012": 2020,
+   "2014": 2020,
    "2016": 2020,
    "2018": 2020,
    "2020": 2020
   },
   "senate": {
+   "2012": 2020,
+   "2014": 2020,
    "2016": 2020,
    "2018": 2020,
    "2020": 2020

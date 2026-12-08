@@ -62,7 +62,7 @@ def check(abbr, d, errors, warns, merged=False):
                     e(f"{n} {el.get('year')}: missing {k}")
             if el.get("type") not in TYPE: e(f"{n} {el.get('year')}: type {el.get('type')!r}")
             y = el.get("year")
-            if not isinstance(y, int) or not 2016 <= y <= 2026: e(f"{n}: year {y!r}")
+            if not isinstance(y, int) or not 2012 <= y <= 2026: e(f"{n}: year {y!r}")
             if el.get("date") and not str(el["date"]).startswith(str(y)) and el.get("type") != "regular":
                 w(f"{n} {y}: date {el['date']} is in another year")
             for k in ("winner_pct", "runner_up_pct"):

@@ -195,7 +195,7 @@ export type ChamberOutcome = {
 };
 
 
-// ── Results since 2016 ───────────────────────────────────────────────────────
+// ── Results since 2012 ───────────────────────────────────────────────────────
 
 export type MajorityInfo = { totalSeats?: number; supermajoritySeats?: number };
 export type VintageItem = { label: string; value: string; sub?: string };
@@ -635,15 +635,15 @@ export function buildStatePage(state: StateInfo): StatePageData {
   const senatePast = [
     ...(senateSeat1Race?.pastResults ?? senateSeat1NoEl?.pastResults ?? []).map((r) => ({ ...r, seat: 1 as const })),
     ...(senateSeat2Race?.pastResults ?? senateSeat2Holdover?.pastResults ?? []).map((r) => ({ ...r, seat: 2 as const })),
-  ].filter((r) => r.year >= 2016).sort((a, b) => b.year - a.year || a.seat - b.seat);
-  const govPast = (governorRace?.pastResults ?? governorNoEl?.pastResults ?? []).filter((r) => r.year >= 2016);
+  ].filter((r) => r.year >= 2012).sort((a, b) => b.year - a.year || a.seat - b.seat);
+  const govPast = (governorRace?.pastResults ?? governorNoEl?.pastResults ?? []).filter((r) => r.year >= 2012);
   const govPageId = governorRace ? governorRace.id.toLowerCase() : governorNoEl?.abbr.toLowerCase();
 
   // ── Counties ──
   const countyTpl = countyTplForState(abbr);
   const countyFips = Object.keys(countyPresidentialData).filter((f) => countyPresidentialData[f].state === abbr);
   const layers: CountyLayer[] = [];
-  const presYears = ([2024, 2020, 2016] as const).filter((y) => countyFips.some((f) => countyPresidentialData[f].years[y]));
+  const presYears = ([2024, 2020, 2016, 2012] as const).filter((y) => countyFips.some((f) => countyPresidentialData[f].years[y]));
   for (const y of presYears) {
     const row = presRows.find((r) => r.year === y && r.stateAbbr === abbr);
     layers.push({
@@ -691,7 +691,7 @@ export function buildStatePage(state: StateInfo): StatePageData {
   ];
 
   const chart: ChartResult[] = [
-    ...delegation.filter((r) => r.year >= 2016).map((r) => ({ year: r.year, race: "House", demPct: r.demPct, repPct: r.repPct })),
+    ...delegation.filter((r) => r.year >= 2012).map((r) => ({ year: r.year, race: "House", demPct: r.demPct, repPct: r.repPct })),
     ...presRows.map((r) => ({ year: r.year, race: "President", demPct: r.demPct, repPct: r.repPct, label: r.stateAbbr === abbr ? String(r.year) : `${r.year} ${presRaceLabel(r.stateAbbr).replace("Pres. ", "")}` })),
     ...senatePast.map((r) => ({ year: r.year, race: isSpecialElection(r.electionType) ? "Senate Special" : "Senate", demPct: r.demPct, repPct: r.repPct, label: `${r.year}${r.seat === 2 ? " S2" : ""}` })),
     ...govPast.map((r) => ({ year: r.year, race: "Governor", demPct: r.demPct, repPct: r.repPct })),

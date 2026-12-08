@@ -7,7 +7,7 @@ import { statesData } from "@/data/statesData";
 import { splitCsvLine } from "@/lib/racePollsHistory";
 
 // "Statewide races": the tracked down-ballot statewide offices (attorney general, secretary of
-// state, separately elected lieutenant governors, single-seat commission contests…), 2016–2026.
+// state, separately elected lieutenant governors, single-seat commission contests…), 2012–2026 (2012–2015 added by scripts/project2012/).
 // Which offices are tracked is decided in data/statewideOffices.json (see lib/statewideOffices.ts);
 // their results are built by scripts/statewide/build_results.py into data-entry/statewide/ and read
 // here with fs, on the server only. lib/pastElections.ts turns each into a past-election page
@@ -252,7 +252,8 @@ export function statewideRacesInDistrict(geoid: string): { seat: StatewideSeat; 
 }
 
 // ── President, governor and U.S. Senate by congressional district ─────────────────────────────
-// 2016–2025 are published results (data-entry/house_statewide_results.csv, on each election's own
+// 2012–2025 come from data-entry/house_statewide_results.csv (published results from 2016; 2012–2015
+// published where they exist, otherwise built from county results), on each election's own
 // lines). 2026 governor and Senate are built here the way the other offices are
 // (scripts/statewide/build_gov_senate_2026.py → gov_senate_district_results_2026.csv).
 
@@ -267,6 +268,14 @@ export function topTicketDistricts(office: "president" | "governor" | "senate", 
     const add = (key: string, row: StatewideDistrictRow) => { const a = sets.get(key); if (a) a.push(row); else sets.set(key, [row]); };
     const num = (v: string) => Number((v ?? "").replace(/,/g, ""));
     const text = readFileSync(join(process.cwd(), "data-entry", "house_statewide_results.csv"), "utf8").split(/\r?\n/).filter((l) => l.length > 0);
+    // 2012–2015 rows are not all published figures: how each was built is in a file beside them
+    // (scripts/project2012/build-statewide-by-cd.py), keyed year|state|race|district id.
+    const built = new Map<string, { method: StatewideDistrictRow["method"]; estPct: number }>();
+    const methodLines = readFileSync(join(process.cwd(), "data-entry", "statewide_by_cd_2012_2015", "methods.csv"), "utf8").split(/\r?\n/).filter((l) => l.length > 0);
+    for (const line of methodLines.slice(1)) {
+      const c = splitCsvLine(line);
+      built.set(`${c[0]}|${c[1]}|${c[2]}|${c[3]}`, { method: c[4] as StatewideDistrictRow["method"], estPct: Number(c[5]) || 0 });
+    }
     const header = splitCsvLine(text[0]);
     for (const line of text.slice(1)) {
       const c = splitCsvLine(line);
@@ -277,7 +286,8 @@ export function topTicketDistricts(office: "president" | "governor" | "senate", 
       add(`${off}|${r.state_abbr}|${r.year}|${r.race}`, {
         raceId: `${r.race}-${r.state_abbr}-${r.year}`, geoid: r.district_id.padStart(4, "0"), name: r.district_name, year: Number(r.year),
         demVotes: num(r.dem_votes), repVotes: num(r.rep_votes), totalVotes: total, demPct, repPct,
-        margin: parseFloat((repPct - demPct).toFixed(2)), estPct: 0, missingPct: 0, method: "published",
+        margin: parseFloat((repPct - demPct).toFixed(2)), missingPct: 0,
+        ...(built.get(`${r.year}|${r.state_abbr}|${r.race}|${r.district_id}`) ?? { method: "published" as const, estPct: 0 }),
       });
     }
     for (const r of readCsv("gov_senate_district_results_2026.csv")) {

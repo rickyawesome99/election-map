@@ -207,7 +207,7 @@ export function stateResultsByYear({ abbr, statewide, stateHouse, stateSenate, b
   }
 
   const oddYears = [...new Set([...statewide.map((e) => e.year), ...stateHouse.map((e) => e.year), ...stateSenate.map((e) => e.year), ...statewideYears(abbr)])]
-    .filter((y) => y >= 2016 && y < 2026 && !evenYears.has(y));
+    .filter((y) => y >= 2012 && y < 2026 && !evenYears.has(y));
   for (const year of oddYears) {
     const cards = sortCards([...statewide.filter((e) => e.year === year && e.group !== "house").map((e) => fromHistory(e, statewide)), ...downBallot(year)]);
     const legislature = [chamberFromEntries("house", stateHouse, year), chamberFromEntries("senate", stateSenate, year)].filter((c): c is LegChamberResult => !!c);

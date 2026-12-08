@@ -38,7 +38,7 @@ const MAP_INFO_TS = "data/stateLegMapInfo.ts";
 const STATES_TS = "data/statesData.ts";
 const OUT_FILE = "data/stateLegCalendar.ts";
 
-const FIRST_YEAR = 2016;
+const FIRST_YEAR = 2012;
 const LAST_YEAR = 2025;
 
 /**
@@ -83,7 +83,50 @@ const NC_2020 = (bill) => ({
   verified: true,
 });
 
+/**
+ * Chambers whose 2012 election (2012 and 2014 for the Georgia House and the Florida Senate) was NOT
+ * held on the lines the 2016 files show. Each one is two entries: what the opening era really was
+ * (FIRST_ELECTION_ON_OLD_LINES replaces the assumed "2011-cycle map" text) and, in MID_DECADE_ERAS,
+ * the map that followed it. All were found by comparing the TIGER 2013/2014 district geometry with
+ * the 2016 files district by district (docs/PROJECT_2012_SOURCES.md), which is why they are verified.
+ */
+const LATE_2010S_MAP = (firstYear, source, note) => ({ firstYear, source, note, verified: true });
+const OLD_LINES = (source, note) => ({ source, note, verified: true });
+
+const LATE_DECENNIAL_NOTE = (why) =>
+  `${why} The 2012 election was therefore held on the previous decade's districts, and the 2011-cycle map first applied in 2014.`;
+
+const FIRST_ELECTION_ON_OLD_LINES = {
+  "KY|house": OLD_LINES("2002 map (2000s districts)", "The 2012 plan (HB 1) was struck down by the Kentucky Supreme Court in February 2012 for population deviations and county splits, so the 2012 election ran on the 2002 districts."),
+  "KY|senate": OLD_LINES("2002 map (2000s districts)", "The 2012 plan (HB 1) was struck down by the Kentucky Supreme Court in February 2012, so the 2012 election ran on the 2002 districts."),
+  "ME|house": OLD_LINES("2003 map (2000s districts)", "Maine redrew its legislature in the third year of the decade until a 2011 constitutional amendment; the 2012 election still used the 2003 districts."),
+  "ME|senate": OLD_LINES("2003 map (2000s districts)", "Maine redrew its legislature in the third year of the decade until a 2011 constitutional amendment; the 2012 election still used the 2003 districts."),
+  "MT|house": OLD_LINES("2003 map (2000s districts)", "Montana's commission files its plan after the legislative session that follows the census, so the 2012 election still used the 2003 districts."),
+  "MT|senate": OLD_LINES("2003 map (2000s districts)", "Montana's commission files its plan after the legislative session that follows the census, so the 2012 election still used the 2003 districts."),
+  "PA|house": OLD_LINES("2001 map (2000s districts)", "The Pennsylvania Supreme Court rejected the 2011 Legislative Reapportionment Commission plan in January 2012 (Holt v. LRC), so the 2012 election ran on the 2001 districts."),
+  "PA|senate": OLD_LINES("2001 map (2000s districts)", "The Pennsylvania Supreme Court rejected the 2011 Legislative Reapportionment Commission plan in January 2012 (Holt v. LRC), so the 2012 election ran on the 2001 districts."),
+  "AK|house": OLD_LINES("2012 interim plan", "The Alaska Supreme Court sent the Redistricting Board's 2011 plan back and ordered an amended plan used on an interim basis for 2012 only. District geometry is the Census Bureau's 2013 file, not checked against the state's own."),
+  "AK|senate": OLD_LINES("2012 interim plan", "The Alaska Supreme Court sent the Redistricting Board's 2011 plan back and ordered an amended plan used on an interim basis for 2012 only. District geometry is the Census Bureau's 2013 file, not checked against the state's own."),
+  "TX|house": OLD_LINES("Court interim plan H309", "A federal court in San Antonio drew an interim House plan for the 2012 election while the legislature's 2011 plan awaited preclearance. Eleven districts differ from the plan used afterwards."),
+  "GA|senate": OLD_LINES("2011 plan (SB 1EX)", "The 2011 special-session Senate plan, used once. Four districts differ from the plan used from 2014."),
+  "GA|house": OLD_LINES("2011 plan as amended in 2012", "The 2011 special-session House plan with the legislature's 2012 amendments, used in 2012 and 2014."),
+  "FL|senate": OLD_LINES("2012 plan (SJR 2-B)", "The legislature's second 2012 Senate plan, approved by the Florida Supreme Court in April 2012 and used in 2012 and 2014 before the court-ordered redraw."),
+};
+
 const MID_DECADE_ERAS = {
+  "KY|house": [LATE_2010S_MAP(2014, "2013 plan (HB 1, special session)", LATE_DECENNIAL_NOTE("Enacted in an August 2013 special session after the 2012 plan was struck down."))],
+  "KY|senate": [LATE_2010S_MAP(2014, "2013 plan (HB 1, special session)", LATE_DECENNIAL_NOTE("Enacted in an August 2013 special session after the 2012 plan was struck down."))],
+  "ME|house": [LATE_2010S_MAP(2014, "2013 apportionment plan", LATE_DECENNIAL_NOTE("Enacted in 2013 under the old third-year schedule."))],
+  "ME|senate": [LATE_2010S_MAP(2014, "2013 apportionment plan", LATE_DECENNIAL_NOTE("Enacted in 2013 under the old third-year schedule."))],
+  "MT|house": [LATE_2010S_MAP(2014, "2013 Districting and Apportionment Commission plan", LATE_DECENNIAL_NOTE("Filed in February 2013."))],
+  "MT|senate": [LATE_2010S_MAP(2014, "2013 Districting and Apportionment Commission plan", LATE_DECENNIAL_NOTE("Filed in February 2013."))],
+  "PA|house": [LATE_2010S_MAP(2014, "2012 Legislative Reapportionment Commission final plan", LATE_DECENNIAL_NOTE("The commission's revised plan was upheld in May 2013."))],
+  "PA|senate": [LATE_2010S_MAP(2014, "2012 Legislative Reapportionment Commission final plan", LATE_DECENNIAL_NOTE("The commission's revised plan was upheld in May 2013."))],
+  "AK|house": [LATE_2010S_MAP(2014, "2013 Redistricting Board proclamation plan", "The board's final plan, adopted in July 2013 after the interim plan used in 2012.")],
+  "AK|senate": [LATE_2010S_MAP(2014, "2013 Redistricting Board proclamation plan", "The board's final plan, adopted in July 2013 after the interim plan used in 2012.")],
+  "TX|house": [LATE_2010S_MAP(2014, "2013 plan H358", "The legislature adopted the court's interim plan with small changes in a 2013 special session; used from 2014.")],
+  "GA|senate": [LATE_2010S_MAP(2014, "2011 plan as amended (2014 lines)", "The Senate plan as the legislature amended it after the 2012 election; four districts differ from the 2012 lines.")],
+  "GA|house": [LATE_2010S_MAP(2016, "2015 amended plan (HB 566)", "The legislature redrew 17 House districts in 2015; used from 2016.")],
   // Alabama elects only in gubernatorial years, so its single in-range 2010s election (2018) fell
   // entirely on the remedial map rather than the 2011 one.
   "AL|house": [
@@ -234,8 +277,9 @@ function buildEras(abbr, chamber, info, byYear, electionYears) {
   boundaries.push({
     firstYear: ODD_YEAR_STATES.has(abbr) ? 2011 : 2012,
     source: "2011-cycle map",
-    note: "Assumed decennial map preceding the current one; this project's data begins in 2016, so its earlier years are outside the checked range.",
+    note: "Assumed decennial map preceding the current one; its start year is the ordinary first election of the decade and has not been checked against the enacting instrument.",
     verified: false,
+    ...(FIRST_ELECTION_ON_OLD_LINES[key] ?? {}),
   });
 
   for (const era of MID_DECADE_ERAS[key] ?? []) boundaries.push({ ...era });

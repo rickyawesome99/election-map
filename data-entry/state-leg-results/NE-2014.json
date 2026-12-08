@@ -1,0 +1,448 @@
+{
+ "senate": {
+  "source": "Nebraska SoS canvass (party = known affiliation; NE ballot is nonpartisan)",
+  "note": "Party is each candidate's known affiliation at the election; the ballot is nonpartisan, and two candidates of one party can meet in November. Candidates whose affiliation could not be established count as other",
+  "districts": {
+   "2": {
+    "demVotes": 0,
+    "repVotes": 11731,
+    "othVotes": 0,
+    "totalVotes": 11731,
+    "candidates": [
+     {
+      "name": "Bill Kintner",
+      "party": "R",
+      "votes": 7244,
+      "winner": true
+     },
+     {
+      "name": "Ron Nolte",
+      "party": "R",
+      "votes": 4487
+     }
+    ]
+   },
+   "4": {
+    "demVotes": 0,
+    "repVotes": 11681,
+    "othVotes": 0,
+    "totalVotes": 11681,
+    "candidates": [
+     {
+      "name": "Robert Bob Hilkemann",
+      "party": "R",
+      "votes": 6698,
+      "winner": true
+     },
+     {
+      "name": "Stacy Ryan",
+      "party": "R",
+      "votes": 4983
+     }
+    ]
+   },
+   "6": {
+    "demVotes": 5401,
+    "repVotes": 5726,
+    "othVotes": 0,
+    "totalVotes": 11127,
+    "candidates": [
+     {
+      "name": "Joni Craighead",
+      "party": "R",
+      "votes": 5726,
+      "winner": true
+     },
+     {
+      "name": "John Stalnaker",
+      "party": "D",
+      "votes": 5401
+     }
+    ]
+   },
+   "8": {
+    "demVotes": 4834,
+    "repVotes": 3916,
+    "othVotes": 0,
+    "totalVotes": 8750,
+    "candidates": [
+     {
+      "name": "Burke J. Harr",
+      "party": "D",
+      "votes": 4834,
+      "winner": true
+     },
+     {
+      "name": "Gwenn Aspen",
+      "party": "R",
+      "votes": 3916
+     }
+    ]
+   },
+   "10": {
+    "demVotes": 0,
+    "repVotes": 7988,
+    "othVotes": 0,
+    "totalVotes": 7988,
+    "candidates": [
+     {
+      "name": "Bob Krist",
+      "party": "R",
+      "votes": 7988,
+      "winner": true
+     }
+    ],
+    "uncontested": true
+   },
+   "12": {
+    "demVotes": 3167,
+    "repVotes": 5622,
+    "othVotes": 0,
+    "totalVotes": 8789,
+    "candidates": [
+     {
+      "name": "Merv Riepe",
+      "party": "R",
+      "votes": 5622,
+      "winner": true
+     },
+     {
+      "name": "Greg Hosch",
+      "party": "D",
+      "votes": 3167
+     }
+    ]
+   },
+   "14": {
+    "demVotes": 0,
+    "repVotes": 8475,
+    "othVotes": 0,
+    "totalVotes": 8475,
+    "candidates": [
+     {
+      "name": "Jim Smith",
+      "party": "R",
+      "votes": 8475,
+      "winner": true
+     }
+    ],
+    "uncontested": true
+   },
+   "16": {
+    "demVotes": 0,
+    "repVotes": 7786,
+    "othVotes": 3868,
+    "totalVotes": 11654,
+    "candidates": [
+     {
+      "name": "Lydia Brasch",
+      "party": "R",
+      "votes": 7786,
+      "winner": true
+     },
+     {
+      "name": "Scott Japp",
+      "party": "O",
+      "votes": 3868
+     }
+    ]
+   },
+   "18": {
+    "demVotes": 0,
+    "repVotes": 4907,
+    "othVotes": 4031,
+    "totalVotes": 8938,
+    "candidates": [
+     {
+      "name": "Brett Lindstrom",
+      "party": "R",
+      "votes": 4907,
+      "winner": true
+     },
+     {
+      "name": "J. Michael Tesar",
+      "party": "O",
+      "votes": 4031
+     }
+    ]
+   },
+   "20": {
+    "demVotes": 5898,
+    "repVotes": 6409,
+    "othVotes": 0,
+    "totalVotes": 12307,
+    "candidates": [
+     {
+      "name": "John S. McCollister",
+      "party": "R",
+      "votes": 6409,
+      "winner": true
+     },
+     {
+      "name": "Matt Lathrop",
+      "party": "D",
+      "votes": 5898
+     }
+    ]
+   },
+   "22": {
+    "demVotes": 0,
+    "repVotes": 7743,
+    "othVotes": 2159,
+    "totalVotes": 9902,
+    "candidates": [
+     {
+      "name": "Paul Schumacher",
+      "party": "R",
+      "votes": 7743,
+      "winner": true
+     },
+     {
+      "name": "Douglas J. Liewer",
+      "party": "O",
+      "votes": 2159
+     }
+    ]
+   },
+   "24": {
+    "demVotes": 1937,
+    "repVotes": 7971,
+    "othVotes": 0,
+    "totalVotes": 9908,
+    "candidates": [
+     {
+      "name": "Mark A. Kolterman",
+      "party": "R",
+      "votes": 7971,
+      "winner": true
+     },
+     {
+      "name": "Kirk Tesar",
+      "party": "D",
+      "votes": 1937
+     }
+    ]
+   },
+   "26": {
+    "demVotes": 5376,
+    "repVotes": 4442,
+    "othVotes": 0,
+    "totalVotes": 9818,
+    "candidates": [
+     {
+      "name": "Matt Hansen",
+      "party": "D",
+      "votes": 5376,
+      "winner": true
+     },
+     {
+      "name": "Brent Smoyer",
+      "party": "R",
+      "votes": 4442
+     }
+    ]
+   },
+   "28": {
+    "demVotes": 7481,
+    "repVotes": 4706,
+    "othVotes": 0,
+    "totalVotes": 12187,
+    "candidates": [
+     {
+      "name": "Patty Pansing Brooks",
+      "party": "D",
+      "votes": 7481,
+      "winner": true
+     },
+     {
+      "name": "Dallas Jones",
+      "party": "R",
+      "votes": 4706
+     }
+    ]
+   },
+   "30": {
+    "demVotes": 0,
+    "repVotes": 11712,
+    "othVotes": 0,
+    "totalVotes": 11712,
+    "candidates": [
+     {
+      "name": "Roy Baker",
+      "party": "R",
+      "votes": 6565,
+      "winner": true
+     },
+     {
+      "name": "Bob Tiemann",
+      "party": "R",
+      "votes": 5147
+     }
+    ]
+   },
+   "32": {
+    "demVotes": 5941,
+    "repVotes": 6102,
+    "othVotes": 0,
+    "totalVotes": 12043,
+    "candidates": [
+     {
+      "name": "Laura Ebke",
+      "party": "R",
+      "votes": 6102,
+      "winner": true
+     },
+     {
+      "name": "Phil Hardenburger",
+      "party": "D",
+      "votes": 5941
+     }
+    ]
+   },
+   "34": {
+    "demVotes": 0,
+    "repVotes": 8853,
+    "othVotes": 0,
+    "totalVotes": 8853,
+    "candidates": [
+     {
+      "name": "Curt Friesen",
+      "party": "R",
+      "votes": 8853,
+      "winner": true
+     }
+    ],
+    "uncontested": true
+   },
+   "36": {
+    "demVotes": 2148,
+    "repVotes": 7599,
+    "othVotes": 0,
+    "totalVotes": 9747,
+    "candidates": [
+     {
+      "name": "Matt Williams",
+      "party": "R",
+      "votes": 7599,
+      "winner": true
+     },
+     {
+      "name": "Luis Sotelo",
+      "party": "D",
+      "votes": 2148
+     }
+    ]
+   },
+   "38": {
+    "demVotes": 0,
+    "repVotes": 9933,
+    "othVotes": 0,
+    "totalVotes": 9933,
+    "candidates": [
+     {
+      "name": "John L. Kuehn",
+      "party": "R",
+      "votes": 9933,
+      "winner": true
+     }
+    ],
+    "uncontested": true
+   },
+   "40": {
+    "demVotes": 0,
+    "repVotes": 8511,
+    "othVotes": 4179,
+    "totalVotes": 12690,
+    "candidates": [
+     {
+      "name": "Tyson Rope Larson",
+      "party": "R",
+      "votes": 8511,
+      "winner": true
+     },
+     {
+      "name": "Keith F. Kube",
+      "party": "O",
+      "votes": 4179
+     }
+    ]
+   },
+   "42": {
+    "demVotes": 0,
+    "repVotes": 10330,
+    "othVotes": 0,
+    "totalVotes": 10330,
+    "candidates": [
+     {
+      "name": "Michael Groene",
+      "party": "R",
+      "votes": 5322,
+      "winner": true
+     },
+     {
+      "name": "Roric R. Paulman",
+      "party": "R",
+      "votes": 5008
+     }
+    ]
+   },
+   "44": {
+    "demVotes": 0,
+    "repVotes": 12113,
+    "othVotes": 0,
+    "totalVotes": 12113,
+    "candidates": [
+     {
+      "name": "Dan Hughes",
+      "party": "R",
+      "votes": 6924,
+      "winner": true
+     },
+     {
+      "name": "Steve Stroup",
+      "party": "R",
+      "votes": 5189
+     }
+    ]
+   },
+   "46": {
+    "demVotes": 4500,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 4500,
+    "candidates": [
+     {
+      "name": "Adam Morfeld",
+      "party": "D",
+      "votes": 3073,
+      "winner": true
+     },
+     {
+      "name": "James Michael Bowers",
+      "party": "D",
+      "votes": 1427
+     }
+    ]
+   },
+   "48": {
+    "demVotes": 2757,
+    "repVotes": 6484,
+    "othVotes": 0,
+    "totalVotes": 9241,
+    "candidates": [
+     {
+      "name": "John P. Stinner Sr.",
+      "party": "R",
+      "votes": 6484,
+      "winner": true
+     },
+     {
+      "name": "Mike Meister",
+      "party": "D",
+      "votes": 2757
+     }
+    ]
+   }
+  }
+ }
+}

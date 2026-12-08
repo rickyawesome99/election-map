@@ -173,6 +173,52 @@ SAME_PARTY_NOTES = {
     },
 }
 
+def early_same_party_notes(years=(2012, 2014)):
+    """2012 and 2014: the notes are built from the data instead of written by hand. A race is same-party
+    when house_past_results.csv tags a candidate (D) or (R) in the other party's column; the counties it
+    reaches come from data-entry/house_district_county_results_2012_2014.csv."""
+    base = os.path.join(os.path.dirname(__file__), "../data-entry")
+    races = {}
+    with open(os.path.join(base, "house_past_results.csv"), newline="") as f:
+        for r in csv.DictReader(f):
+            year = int(r["year"])
+            if year not in years:
+                continue
+            m = re.search(r"\((D|R)\)\s*$", r["dem_candidate"]) or re.search(r"\((D|R)\)\s*$", r["rep_candidate"])
+            if m:
+                strip = lambda n: re.sub(r"\s*\((D|R)\)\s*$", "", n)
+                races[(year, r["state_abbr"], int(r["district_name"].split("-")[1]))] = (
+                    r["district_name"], "Democrats" if m.group(1) == "D" else "Republicans",
+                    f"{strip(r['dem_candidate'])} vs. {strip(r['rep_candidate'])}")
+    reach, pieces = {}, {}
+    with open(os.path.join(base, "house_district_county_results_2012_2014.csv"), newline="") as f:
+        for r in csv.DictReader(f):
+            key = (int(r["year"]), r["state"], int(r["district"]))
+            pieces.setdefault((key[0], r["county_fips"]), set()).add(key[2])
+            if key in races:
+                reach.setdefault((key[0], r["county_fips"]), []).append(races[key])
+    notes = {y: {} for y in years}
+    for (year, fips), hits in reach.items():
+        unit = "parish" if fips.startswith("22") else "county"
+        kind = "a runoff election" if fips.startswith("22") else "a general election"
+        listed = ", ".join(f"{name} ({who})" for name, _p, who in hits[:-1]) + (" and " if len(hits) > 1 else "") + f"{hits[-1][0]} ({hits[-1][2]})"
+        parties = {p for _n, p, _w in hits}
+        between = f"between two {next(iter(parties))}" if len(parties) == 1 else "each between two candidates of one party"
+        if len(pieces[(year, fips)]) == len(hits) == 1:
+            notes[year][fips] = (f"This {unit}'s entire {year} House total is {hits[0][0]}, {kind} between two {hits[0][1]} "
+                                 f"({hits[0][2]}) - the party split shown here doesn't reflect a Democrat-vs-Republican contest.")
+        elif len(hits) == 1:
+            notes[year][fips] = (f"Part of this {unit}'s {year} House total includes {hits[0][0]}, {kind} between two {hits[0][1]} "
+                                 f"({hits[0][2]}); the party split shown here blends that with the {unit}'s other district(s).")
+        else:
+            notes[year][fips] = (f"Part of this {unit}'s {year} House total includes {listed} - {kind}s {between}; "
+                                 f"the party split shown here blends those with the {unit}'s other districts.")
+    return notes
+
+
+SAME_PARTY_NOTES.update(early_same_party_notes())
+
+
 def share_pct(a, total):
     return round(a / total * 100, 2) if total else 0.0
 

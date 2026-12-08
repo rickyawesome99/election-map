@@ -1,0 +1,1268 @@
+{
+ "house": {
+  "source": "Klarner SLERS 1967-2022",
+  "note": "11 contest(s) missing votes in source",
+  "districts": {
+   "1": {
+    "demVotes": 6314,
+    "repVotes": 0,
+    "othVotes": 1452,
+    "totalVotes": 7766,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Mark M. Nakashima",
+      "party": "D",
+      "votes": 6314,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Eric Drake Weinert",
+      "party": "O",
+      "votes": 1452
+     }
+    ]
+   },
+   "2": {
+    "demVotes": null,
+    "repVotes": null,
+    "othVotes": null,
+    "totalVotes": null,
+    "noCount": true,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Clifton K. Tsuji",
+      "party": "D",
+      "votes": null,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "3": {
+    "demVotes": 5075,
+    "repVotes": 997,
+    "othVotes": 811,
+    "totalVotes": 6883,
+    "candidates": [
+     {
+      "name": "Richard H. K. Onishi",
+      "party": "D",
+      "votes": 5075,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Bill Dickson",
+      "party": "R",
+      "votes": 997
+     },
+     {
+      "name": "Fred F. Fogel",
+      "party": "O",
+      "votes": 811
+     }
+    ]
+   },
+   "4": {
+    "demVotes": 4337,
+    "repVotes": 1719,
+    "othVotes": 0,
+    "totalVotes": 6056,
+    "candidates": [
+     {
+      "name": "Joy A. San Buena Ventura",
+      "party": "D",
+      "votes": 4337,
+      "winner": true
+     },
+     {
+      "name": "Gary Thomas",
+      "party": "R",
+      "votes": 1719
+     }
+    ]
+   },
+   "5": {
+    "demVotes": 3712,
+    "repVotes": 2389,
+    "othVotes": 0,
+    "totalVotes": 6101,
+    "candidates": [
+     {
+      "name": "Richard P. Creagan",
+      "party": "D",
+      "votes": 3712,
+      "winner": true
+     },
+     {
+      "name": "Dave Bateman",
+      "party": "R",
+      "votes": 2389
+     }
+    ]
+   },
+   "6": {
+    "demVotes": 3823,
+    "repVotes": 2334,
+    "othVotes": 0,
+    "totalVotes": 6157,
+    "candidates": [
+     {
+      "name": "Nicole Lowen",
+      "party": "D",
+      "votes": 3823,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Kelly Valenzuela",
+      "party": "R",
+      "votes": 2334
+     }
+    ]
+   },
+   "7": {
+    "demVotes": null,
+    "repVotes": null,
+    "othVotes": null,
+    "totalVotes": null,
+    "noCount": true,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Cindy Evans",
+      "party": "D",
+      "votes": null,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "8": {
+    "demVotes": 5359,
+    "repVotes": 2715,
+    "othVotes": 0,
+    "totalVotes": 8074,
+    "candidates": [
+     {
+      "name": "Joe Souki",
+      "party": "D",
+      "votes": 5359,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Cranston Kaleialoha Kapoi",
+      "party": "R",
+      "votes": 2715
+     }
+    ]
+   },
+   "9": {
+    "demVotes": null,
+    "repVotes": null,
+    "othVotes": null,
+    "totalVotes": null,
+    "noCount": true,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Justin Woodson",
+      "party": "D",
+      "votes": null,
+      "winner": true
+     }
+    ]
+   },
+   "10": {
+    "demVotes": 3522,
+    "repVotes": 1666,
+    "othVotes": 0,
+    "totalVotes": 5188,
+    "candidates": [
+     {
+      "name": "Angus L. McKelvey",
+      "party": "D",
+      "votes": 3522,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Chayne M. Marten",
+      "party": "R",
+      "votes": 1666
+     }
+    ]
+   },
+   "11": {
+    "demVotes": 4926,
+    "repVotes": 0,
+    "othVotes": 1362,
+    "totalVotes": 6288,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Kaniela Ing",
+      "party": "D",
+      "votes": 4926,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Pat Brock",
+      "party": "O",
+      "votes": 1362
+     }
+    ]
+   },
+   "12": {
+    "demVotes": 6639,
+    "repVotes": 1950,
+    "othVotes": 0,
+    "totalVotes": 8589,
+    "candidates": [
+     {
+      "name": "Kyle T. Yamashita",
+      "party": "D",
+      "votes": 6639,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Richard H. Pohle",
+      "party": "R",
+      "votes": 1950
+     }
+    ]
+   },
+   "13": {
+    "demVotes": null,
+    "repVotes": null,
+    "othVotes": null,
+    "totalVotes": null,
+    "noCount": true,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Mele Carroll",
+      "party": "D",
+      "votes": null,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "14": {
+    "demVotes": 5617,
+    "repVotes": 1736,
+    "othVotes": 0,
+    "totalVotes": 7353,
+    "candidates": [
+     {
+      "name": "Derek S. K. Kawakami",
+      "party": "D",
+      "votes": 5617,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Jonathan K. Hoomanawanui",
+      "party": "R",
+      "votes": 1736
+     }
+    ]
+   },
+   "15": {
+    "demVotes": 5367,
+    "repVotes": 1892,
+    "othVotes": 0,
+    "totalVotes": 7259,
+    "candidates": [
+     {
+      "name": "James Kunane Tokioka",
+      "party": "D",
+      "votes": 5367,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Steve Yoder",
+      "party": "R",
+      "votes": 1892
+     }
+    ]
+   },
+   "16": {
+    "demVotes": 5320,
+    "repVotes": 1812,
+    "othVotes": 0,
+    "totalVotes": 7132,
+    "candidates": [
+     {
+      "name": "Daynette Morikawa",
+      "party": "D",
+      "votes": 5320,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Victoria Franks",
+      "party": "R",
+      "votes": 1812
+     }
+    ]
+   },
+   "17": {
+    "demVotes": 2555,
+    "repVotes": 7535,
+    "othVotes": 0,
+    "totalVotes": 10090,
+    "candidates": [
+     {
+      "name": "Gene Ward",
+      "party": "R",
+      "votes": 7535,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Chris Stump",
+      "party": "D",
+      "votes": 2555
+     }
+    ]
+   },
+   "18": {
+    "demVotes": 6888,
+    "repVotes": 3474,
+    "othVotes": 0,
+    "totalVotes": 10362,
+    "candidates": [
+     {
+      "name": "Mark Jun Hashem",
+      "party": "D",
+      "votes": 6888,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Susan Kehaulani Halvorsen",
+      "party": "R",
+      "votes": 3474
+     }
+    ]
+   },
+   "19": {
+    "demVotes": 5466,
+    "repVotes": 1925,
+    "othVotes": 763,
+    "totalVotes": 8154,
+    "candidates": [
+     {
+      "name": "Bertrand Kobayashi",
+      "party": "D",
+      "votes": 5466,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Victoria Elizabeth Mathieu",
+      "party": "R",
+      "votes": 1925
+     },
+     {
+      "name": "Anthony Higa",
+      "party": "O",
+      "votes": 763
+     }
+    ]
+   },
+   "20": {
+    "demVotes": 4624,
+    "repVotes": 1795,
+    "othVotes": 2047,
+    "totalVotes": 8466,
+    "candidates": [
+     {
+      "name": "Calvin K. y. Say",
+      "party": "D",
+      "votes": 4624,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Keiko Bonk",
+      "party": "O",
+      "votes": 2047
+     },
+     {
+      "name": "Julia E. Allen",
+      "party": "R",
+      "votes": 1795
+     }
+    ]
+   },
+   "21": {
+    "demVotes": 4129,
+    "repVotes": 1185,
+    "othVotes": 0,
+    "totalVotes": 5314,
+    "candidates": [
+     {
+      "name": "Scott y. Nishimoto",
+      "party": "D",
+      "votes": 4129,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Larie Kuulei Langi Manutai",
+      "party": "R",
+      "votes": 1185
+     }
+    ]
+   },
+   "22": {
+    "demVotes": 2626,
+    "repVotes": 1929,
+    "othVotes": 0,
+    "totalVotes": 4555,
+    "candidates": [
+     {
+      "name": "Tom Brower",
+      "party": "D",
+      "votes": 2626,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Janet M. Grace",
+      "party": "R",
+      "votes": 1929
+     }
+    ]
+   },
+   "23": {
+    "demVotes": null,
+    "repVotes": null,
+    "othVotes": null,
+    "totalVotes": null,
+    "noCount": true,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Isaac W. Choy",
+      "party": "D",
+      "votes": null,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "24": {
+    "demVotes": 4465,
+    "repVotes": 1784,
+    "othVotes": 0,
+    "totalVotes": 6249,
+    "candidates": [
+     {
+      "name": "Della Au Belatti",
+      "party": "D",
+      "votes": 4465,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "C. Kaui Jochanan Amsterdam",
+      "party": "R",
+      "votes": 1784
+     }
+    ]
+   },
+   "25": {
+    "demVotes": 5215,
+    "repVotes": 2328,
+    "othVotes": 0,
+    "totalVotes": 7543,
+    "candidates": [
+     {
+      "name": "Sylvia Luke",
+      "party": "D",
+      "votes": 5215,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Ronald y. K. Lam",
+      "party": "R",
+      "votes": 2328
+     }
+    ]
+   },
+   "26": {
+    "demVotes": 3858,
+    "repVotes": 1768,
+    "othVotes": 0,
+    "totalVotes": 5626,
+    "candidates": [
+     {
+      "name": "Scott K. Saiki",
+      "party": "D",
+      "votes": 3858,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Eric B. Marshall",
+      "party": "R",
+      "votes": 1768
+     }
+    ]
+   },
+   "27": {
+    "demVotes": 4746,
+    "repVotes": 2654,
+    "othVotes": 0,
+    "totalVotes": 7400,
+    "candidates": [
+     {
+      "name": "Takashi Ohno",
+      "party": "D",
+      "votes": 4746,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Max R. Fowler",
+      "party": "R",
+      "votes": 2654
+     }
+    ]
+   },
+   "28": {
+    "demVotes": 3197,
+    "repVotes": 1540,
+    "othVotes": 0,
+    "totalVotes": 4737,
+    "candidates": [
+     {
+      "name": "John M. Mizuno",
+      "party": "D",
+      "votes": 3197,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Carole Kauhiwai Kaapu",
+      "party": "R",
+      "votes": 1540
+     }
+    ]
+   },
+   "29": {
+    "demVotes": null,
+    "repVotes": null,
+    "othVotes": null,
+    "totalVotes": null,
+    "noCount": true,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Karl A. Rhoads",
+      "party": "D",
+      "votes": null,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "30": {
+    "demVotes": null,
+    "repVotes": null,
+    "othVotes": null,
+    "totalVotes": null,
+    "noCount": true,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Romy M. Cachola",
+      "party": "D",
+      "votes": null,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "31": {
+    "demVotes": 1452,
+    "repVotes": 3698,
+    "othVotes": 0,
+    "totalVotes": 5150,
+    "candidates": [
+     {
+      "name": "Aaron Ling Johanson",
+      "party": "R",
+      "votes": 3698,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Lei Sharsh",
+      "party": "D",
+      "votes": 1452
+     }
+    ]
+   },
+   "32": {
+    "demVotes": 4724,
+    "repVotes": 2340,
+    "othVotes": 0,
+    "totalVotes": 7064,
+    "candidates": [
+     {
+      "name": "Linda E. Ichiyama",
+      "party": "D",
+      "votes": 4724,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Marcia Ann R. Tagavilla",
+      "party": "R",
+      "votes": 2340
+     }
+    ]
+   },
+   "33": {
+    "demVotes": 6527,
+    "repVotes": 2347,
+    "othVotes": 0,
+    "totalVotes": 8874,
+    "candidates": [
+     {
+      "name": "Sam Kong",
+      "party": "D",
+      "votes": 6527,
+      "winner": true
+     },
+     {
+      "name": "Robert C. Helsham Sr.",
+      "party": "R",
+      "votes": 2347
+     }
+    ]
+   },
+   "34": {
+    "demVotes": 5473,
+    "repVotes": 3569,
+    "othVotes": 0,
+    "totalVotes": 9042,
+    "candidates": [
+     {
+      "name": "Gregg Takayama",
+      "party": "D",
+      "votes": 5473,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Jaci Agustin",
+      "party": "R",
+      "votes": 3569
+     }
+    ]
+   },
+   "35": {
+    "demVotes": 3578,
+    "repVotes": 2023,
+    "othVotes": 0,
+    "totalVotes": 5601,
+    "candidates": [
+     {
+      "name": "Roy M. Takumi",
+      "party": "D",
+      "votes": 3578,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Luann M. Poti",
+      "party": "R",
+      "votes": 2023
+     }
+    ]
+   },
+   "36": {
+    "demVotes": 3034,
+    "repVotes": 5880,
+    "othVotes": 0,
+    "totalVotes": 8914,
+    "candidates": [
+     {
+      "name": "Beth Fukumoto",
+      "party": "R",
+      "votes": 5880,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Marilyn B. Lee",
+      "party": "D",
+      "votes": 3034
+     }
+    ]
+   },
+   "37": {
+    "demVotes": 7268,
+    "repVotes": 2294,
+    "othVotes": 0,
+    "totalVotes": 9562,
+    "candidates": [
+     {
+      "name": "Ryan I. Yamane",
+      "party": "D",
+      "votes": 7268,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Emil Svrcina",
+      "party": "R",
+      "votes": 2294
+     }
+    ]
+   },
+   "38": {
+    "demVotes": null,
+    "repVotes": null,
+    "othVotes": null,
+    "totalVotes": null,
+    "noCount": true,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Henry J. C. Aquino",
+      "party": "D",
+      "votes": null,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "39": {
+    "demVotes": null,
+    "repVotes": null,
+    "othVotes": null,
+    "totalVotes": null,
+    "noCount": true,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Ty J. K. Cullen",
+      "party": "D",
+      "votes": null,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "40": {
+    "demVotes": 1915,
+    "repVotes": 3161,
+    "othVotes": 0,
+    "totalVotes": 5076,
+    "candidates": [
+     {
+      "name": "Bob McDermott",
+      "party": "R",
+      "votes": 3161,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Rose Martinez",
+      "party": "D",
+      "votes": 1915
+     }
+    ]
+   },
+   "41": {
+    "demVotes": 2983,
+    "repVotes": 2178,
+    "othVotes": 956,
+    "totalVotes": 6117,
+    "candidates": [
+     {
+      "name": "Matthew Lopresti",
+      "party": "D",
+      "votes": 2983,
+      "winner": true
+     },
+     {
+      "name": "Bryan E. Jeremiah",
+      "party": "R",
+      "votes": 2178
+     },
+     {
+      "name": "Tom Berg",
+      "party": "O",
+      "votes": 956
+     }
+    ]
+   },
+   "42": {
+    "demVotes": 5134,
+    "repVotes": 2073,
+    "othVotes": 0,
+    "totalVotes": 7207,
+    "candidates": [
+     {
+      "name": "Sharon E. Har",
+      "party": "D",
+      "votes": 5134,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Suk Moses",
+      "party": "R",
+      "votes": 2073
+     }
+    ]
+   },
+   "43": {
+    "demVotes": 2096,
+    "repVotes": 2829,
+    "othVotes": 0,
+    "totalVotes": 4925,
+    "candidates": [
+     {
+      "name": "Andria P. Tupola",
+      "party": "R",
+      "votes": 2829,
+      "winner": true
+     },
+     {
+      "name": "Karen Leinani Awana",
+      "party": "D",
+      "votes": 2096,
+      "incumbent": true
+     }
+    ]
+   },
+   "44": {
+    "demVotes": 2703,
+    "repVotes": 0,
+    "othVotes": 1747,
+    "totalVotes": 4450,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Jo Jordan",
+      "party": "D",
+      "votes": 2703,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Cedric Asuega Gates",
+      "party": "O",
+      "votes": 1025
+     },
+     {
+      "name": "Allen Frenzel",
+      "party": "O",
+      "votes": 722
+     }
+    ]
+   },
+   "45": {
+    "demVotes": 1176,
+    "repVotes": 3070,
+    "othVotes": 0,
+    "totalVotes": 4246,
+    "candidates": [
+     {
+      "name": "Lauren Cheape Matsumoto",
+      "party": "R",
+      "votes": 3070,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Michael Yadao Magaoay",
+      "party": "D",
+      "votes": 1176
+     }
+    ]
+   },
+   "46": {
+    "demVotes": null,
+    "repVotes": null,
+    "othVotes": null,
+    "totalVotes": null,
+    "noCount": true,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Marcus R. Oshiro",
+      "party": "D",
+      "votes": null,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "47": {
+    "demVotes": 2816,
+    "repVotes": 2999,
+    "othVotes": 0,
+    "totalVotes": 5815,
+    "candidates": [
+     {
+      "name": "Feki Pouha",
+      "party": "R",
+      "votes": 2999,
+      "winner": true
+     },
+     {
+      "name": "Kent K. Fonoimoana",
+      "party": "D",
+      "votes": 2816
+     }
+    ]
+   },
+   "48": {
+    "demVotes": 5444,
+    "repVotes": 3677,
+    "othVotes": 0,
+    "totalVotes": 9121,
+    "candidates": [
+     {
+      "name": "Jarrett K. Keohokalole",
+      "party": "D",
+      "votes": 5444,
+      "winner": true
+     },
+     {
+      "name": "Eldean L. Kukahiko",
+      "party": "R",
+      "votes": 3677
+     }
+    ]
+   },
+   "49": {
+    "demVotes": null,
+    "repVotes": null,
+    "othVotes": null,
+    "totalVotes": null,
+    "noCount": true,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Ken Ito",
+      "party": "D",
+      "votes": null,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "50": {
+    "demVotes": 1719,
+    "repVotes": 6346,
+    "othVotes": 0,
+    "totalVotes": 8065,
+    "candidates": [
+     {
+      "name": "Cynthia Thielen",
+      "party": "R",
+      "votes": 6346,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Holly A. Broman",
+      "party": "D",
+      "votes": 1719
+     }
+    ]
+   },
+   "51": {
+    "demVotes": 5884,
+    "repVotes": 3071,
+    "othVotes": 0,
+    "totalVotes": 8955,
+    "candidates": [
+     {
+      "name": "Chris Lee",
+      "party": "D",
+      "votes": 5884,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Wayne T. Hikida",
+      "party": "R",
+      "votes": 3071
+     }
+    ]
+   }
+  }
+ },
+ "senate": {
+  "source": "Klarner SLERS 1967-2022",
+  "note": "2 contest(s) missing votes in source",
+  "districts": {
+   "1": {
+    "demVotes": 11638,
+    "repVotes": 0,
+    "othVotes": 1850,
+    "totalVotes": 13488,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Gilbert Kahele",
+      "party": "D",
+      "votes": 11638,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Gregory Arianoff",
+      "party": "O",
+      "votes": 1850
+     }
+    ]
+   },
+   "3": {
+    "demVotes": 8896,
+    "repVotes": 0,
+    "othVotes": 1891,
+    "totalVotes": 10787,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Josh Green",
+      "party": "D",
+      "votes": 8896,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Michael L. Last",
+      "party": "O",
+      "votes": 1891
+     }
+    ]
+   },
+   "4": {
+    "demVotes": 8882,
+    "repVotes": 0,
+    "othVotes": 2536,
+    "totalVotes": 11418,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Lorraine Rodero Inouye",
+      "party": "D",
+      "votes": 8882,
+      "winner": true
+     },
+     {
+      "name": "Alain Schiller",
+      "party": "O",
+      "votes": 2536
+     }
+    ]
+   },
+   "5": {
+    "demVotes": 9770,
+    "repVotes": 4149,
+    "othVotes": 0,
+    "totalVotes": 13919
+   },
+   "6": {
+    "demVotes": 7210,
+    "repVotes": 2916,
+    "othVotes": 1196,
+    "totalVotes": 11322,
+    "candidates": [
+     {
+      "name": "Roz Baker",
+      "party": "D",
+      "votes": 7210,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Jared P. Dubois",
+      "party": "R",
+      "votes": 2916
+     },
+     {
+      "name": "Bronson Kekahuna Kaahui",
+      "party": "O",
+      "votes": 1196
+     }
+    ]
+   },
+   "7": {
+    "demVotes": null,
+    "repVotes": null,
+    "othVotes": null,
+    "totalVotes": null,
+    "noCount": true,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "J. Kalani English",
+      "party": "D",
+      "votes": null,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "12": {
+    "demVotes": 6428,
+    "repVotes": 4545,
+    "othVotes": 0,
+    "totalVotes": 10973,
+    "candidates": [
+     {
+      "name": "Brickwood M. Galuteria",
+      "party": "D",
+      "votes": 6428,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Chris Lethem",
+      "party": "R",
+      "votes": 4545
+     }
+    ]
+   },
+   "16": {
+    "demVotes": null,
+    "repVotes": null,
+    "othVotes": null,
+    "totalVotes": null,
+    "noCount": true,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Breene Harimoto",
+      "party": "D",
+      "votes": null,
+      "winner": true
+     }
+    ]
+   },
+   "17": {
+    "demVotes": 8316,
+    "repVotes": 0,
+    "othVotes": 3531,
+    "totalVotes": 11847,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Clarence Nishihara",
+      "party": "D",
+      "votes": 8316,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Roger Clemente",
+      "party": "O",
+      "votes": 3531
+     }
+    ]
+   },
+   "18": {
+    "demVotes": 10257,
+    "repVotes": 7348,
+    "othVotes": 0,
+    "totalVotes": 17605,
+    "candidates": [
+     {
+      "name": "Michelle Kidani",
+      "party": "D",
+      "votes": 10257,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Dennis C. H. Kim",
+      "party": "R",
+      "votes": 7348
+     }
+    ]
+   },
+   "21": {
+    "demVotes": 6079,
+    "repVotes": 2870,
+    "othVotes": 0,
+    "totalVotes": 8949,
+    "candidates": [
+     {
+      "name": "Maile S. L. Shimabukuro",
+      "party": "D",
+      "votes": 6079,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Tercia L. Ku",
+      "party": "R",
+      "votes": 2870
+     }
+    ]
+   },
+   "23": {
+    "demVotes": 5320,
+    "repVotes": 4857,
+    "othVotes": 0,
+    "totalVotes": 10177,
+    "candidates": [
+     {
+      "name": "Gil Riviere",
+      "party": "D",
+      "votes": 5320,
+      "winner": true
+     },
+     {
+      "name": "Richard Lee Fale",
+      "party": "R",
+      "votes": 4857
+     }
+    ]
+   },
+   "24": {
+    "demVotes": 13817,
+    "repVotes": 4626,
+    "othVotes": 0,
+    "totalVotes": 18443,
+    "candidates": [
+     {
+      "name": "Jill N. Tokuda",
+      "party": "D",
+      "votes": 13817,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Kilomana Michael Danner",
+      "party": "R",
+      "votes": 4626
+     }
+    ]
+   }
+  }
+ }
+}

@@ -79,9 +79,18 @@ SOURCE_LABEL = "Klarner SLERS 1967-2022"
 # Carried over from build-state-leg-votes-from-klarner.py - the same defects apply here, and
 # a chamber-year excluded from the statewide file must not reappear at district level.
 KNOWN_DEFECTS = {("New Hampshire", 2022, "Senate"): 2}
+# Chamber-years in the file that are not a regular election and that the one-seat rule below does not catch:
+# Kansas Senate 2014 is two special elections (the chamber elects in presidential years only).
+NOT_REGULAR = {("Kansas", 2014, "Senate")}
 SKIP = {
     ("New Hampshire", 2022, "House"),
     ("Vermont", 2018, "Senate"),
+}
+
+MA_SENATE_PAIRS = {
+    "hampdenhampshire": "Hampden and Hampshire",
+    "middlesexnorfolk": "Middlesex and Norfolk",
+    "suffolkmiddlesex": "Suffolk and Middlesex",
 }
 
 NH_COUNTY_CODES = {
@@ -188,6 +197,12 @@ def district_key(sab, chamber, row):
             return (f"{ordinal(int(dno))} {dname.title()}", True)
         return (f"{dno} {dname}".strip(), False)
 
+    # Three Massachusetts Senate names were each a First/Second pair on the 2012-2021 map and are a single
+    # district on today's. Looked up by name they land on today's key and the pair collapses into one row
+    # (found in 2012 and 2014: 37 keys for 40 seats), so the pair is spelled out here, as the 2016+ files have it.
+    if sab == "MA" and chamber == "Senate" and dname in MA_SENATE_PAIRS and dno in ("1", "2"):
+        return (f"{'First' if dno == '1' else 'Second'} {MA_SENATE_PAIRS[dname]}", True)
+
     # Vermont/Massachusetts Senate names are multi-county and not reconstructable.
     if sab in ("VT", "MA") and chamber == "Senate":
         return (f"{dname}{('-' + dno) if dno else ''}", False)
@@ -292,6 +307,9 @@ def collect(path, years, current):
             del agg[ckey]
             continue
         sab, year, chamber = ckey
+        if (ABBR_TO_NAME[sab], year, chamber) in NOT_REGULAR:
+            del agg[ckey]
+            continue
         divisor = KNOWN_DEFECTS.get((ABBR_TO_NAME[sab], year, chamber))
         if divisor:
             for d in agg[ckey].values():

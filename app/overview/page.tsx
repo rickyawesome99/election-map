@@ -24,7 +24,7 @@ export default function OverviewPage() {
         <div className={`${PAGE_CONTAINER} ${PAGE_HERO_TOP} pb-3 sm:pb-4`}>
           <h1 style={PAGE_TITLE_STYLE}>U.S. election results, state to precinct</h1>
           <p className="mt-3 max-w-3xl text-base leading-relaxed" style={{ color: "var(--app-text-muted)" }}>
-            Results for president, Senate, governor, U.S. House and all 99 state legislative chambers since 2016, by state, county,
+            Results for president, Senate, governor, U.S. House and all 99 state legislative chambers since 2012, by state, county,
             district and precinct. Every place has a partisan lean and every candidate a record against it.
           </p>
         </div>

@@ -121,7 +121,17 @@ function plan(calendar) {
   return jobs.sort((a, b) => a.abbr.localeCompare(b.abbr) || a.chamber.localeCompare(b.chamber) || a.vintage - b.vintage);
 }
 
-function tigerUrl(abbr, chamber, vintage) {
+/**
+ * The one exception to "the era's last election year is the TIGER vintage": 2012. TIGER 2012 was cut
+ * before most states' post-census plans reached the Census Bureau and still shows the 2000s
+ * districts everywhere; the lines the November 2012 election used first appear in TIGER 2013
+ * (checked district by district, docs/PROJECT_2012_SOURCES.md). The output file keeps the era's
+ * own year in its name.
+ */
+const tigerVintage = (vintage) => (vintage === 2012 ? 2013 : vintage);
+
+function tigerUrl(abbr, chamber, eraVintage) {
+  const vintage = tigerVintage(eraVintage);
   const layer = chamber === "house" ? "sldl" : "sldu";
   return `https://www2.census.gov/geo/tiger/TIGER${vintage}/${layer.toUpperCase()}/tl_${vintage}_${ABBR_TO_FIPS[abbr]}_${layer}.zip`;
 }
@@ -136,7 +146,7 @@ function download(job) {
     return path;
   }
   const layer = job.chamber === "house" ? "sldl" : "sldu";
-  const zip = join(CACHE_DIR, `tl_${job.vintage}_${ABBR_TO_FIPS[job.abbr]}_${layer}.zip`);
+  const zip = join(CACHE_DIR, `tl_${tigerVintage(job.vintage)}_${ABBR_TO_FIPS[job.abbr]}_${layer}.zip`);
   if (!existsSync(zip)) {
     execSync(`curl -sS --fail --max-time 300 -o "${zip}" "${tigerUrl(job.abbr, job.chamber, job.vintage)}"`, { stdio: "pipe" });
   }

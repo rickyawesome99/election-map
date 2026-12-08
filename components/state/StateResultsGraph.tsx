@@ -8,7 +8,7 @@ import { fmtMargin, marginColor } from "@/lib/colorScale";
 import { Legend, MarginField, MarkerShape, RevealClip, Tip, marginAxis, partyFill, smoothPath, useWidth, type Marker } from "@/components/MarginGraphKit";
 
 /**
- * The graph view of "Results since 2016", one view per results tab. Margins are R-positive (R up,
+ * The graph view of "Results since 2012", one view per results tab. Margins are R-positive (R up,
  * D down) like every other margin on the site.
  *
  *  - Statewide: president, Senate and governor margins as three smooth lines, told apart by marker
@@ -184,7 +184,7 @@ function StatewideGraph({ entries, forecasts }: { entries: StatewideHistoryEntry
             width={width}
             height={H}
             role="img"
-            aria-label="Statewide election margins since 2016"
+            aria-label="Statewide election margins since 2012"
             onPointerMove={(e) => { const r = e.currentTarget.getBoundingClientRect(); setHoverYear(nearestYear(e.clientX - r.left)); }}
             onPointerLeave={() => setHoverYear(null)}
             style={{ display: "block", overflow: "visible", touchAction: "pan-y" }}
@@ -342,7 +342,7 @@ function BodyGraph({ label, entries, presidential, majority, halfLine, newMapYea
             width={width}
             height={H}
             role="img"
-            aria-label={`${label} seats and popular vote since 2016`}
+            aria-label={`${label} seats and popular vote since 2012`}
             onPointerMove={(e) => { const r = e.currentTarget.getBoundingClientRect(); setHoverYear(nearestYear(e.clientX - r.left)); }}
             onPointerLeave={() => setHoverYear(null)}
             style={{ display: "block", overflow: "visible", touchAction: "pan-y" }}

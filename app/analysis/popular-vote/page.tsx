@@ -12,7 +12,7 @@ import { computeTrumpApprovalAverage } from "@/lib/trumpApprovalAverage";
 
 export const metadata = {
   title: "Popular Vote",
-  description: `The national popular vote by office since 2016, and how presidential approval, direction of country and Gallup's third-quarter party ID anticipated the House and presidential vote in 2016–2024 and what each implies for ${electionYear}.`,
+  description: `The national popular vote by office since 2012, and how presidential approval, direction of country and Gallup's third-quarter party ID anticipated the House and presidential vote in 2016–2024 and what each implies for ${electionYear}.`,
 };
 
 const th = "whitespace-nowrap px-2 py-2 text-[10px] font-bold uppercase tracking-wider";
@@ -130,7 +130,7 @@ export default function PopularVotePage() {
   return (
     <div className="min-h-screen" style={{ background: "var(--app-bg)", color: "var(--app-text-primary)" }}>
       <StandfirstHeader kicker="National" title="Popular Vote">
-        How the national vote for president, House, Senate and governor has moved since 2016, and whether three national markers
+        How the national vote for president, House, Senate and governor has moved since 2012, and whether three national markers
         saw it coming. Today Trump&rsquo;s net approval is <Colored v={net} text={signed(net)} />
         {direction != null && <>, right direction minus wrong track is <Colored v={direction} text={signed(direction)} /></>}
         {partyId != null && <> and Gallup&rsquo;s {target.partyId?.quarter ?? "Q3"} party ID is <Colored v={partyId} text={fmtMargin(partyId)} /></>}.
@@ -141,7 +141,7 @@ export default function PopularVotePage() {
 
       <main className="mx-auto max-w-7xl px-4 pb-14 pt-7 sm:px-6 sm:pt-8">
         <section className="mb-12">
-          <LedgerSectionHead label="The Record" meta="National popular vote by office since 2016, with the sitting president's net approval" />
+          <LedgerSectionHead label="The Record" meta="National popular vote by office since 2012, with the sitting president's net approval" />
           <PopularVoteChart />
           <p className={note} style={{ color: "var(--app-text-very-muted)" }}>
             The Senate and governor totals are what they are: a third of the Senate and a shifting slate of governorships,

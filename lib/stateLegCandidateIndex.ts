@@ -134,6 +134,14 @@ type Person = {
 
 const STATE_BY_ABBR = new Map(statesData.map((s) => [s.abbr, s]));
 
+/**
+ * First election year that feeds candidate pages, and through them legislative WAR's person records. The
+ * 2012–2015 district results are on file (Project 2012) but their candidates have not been through the
+ * same-person review, so they join in that project's WAR phase; lower this there together with
+ * LEG_WAR_FIRST_YEAR in lib/stateLegWar.ts.
+ */
+export const CANDIDATE_INDEX_FIRST_YEAR = 2016;
+
 function eraLabelFor(abbr: string, chamber: Chamber, year: number): { era: string; label: string } {
   const map = stateLegHistoricalMaps[abbr]?.[chamber] ?? {};
   const vintage = map[String(year)];
@@ -359,6 +367,7 @@ function buildIndex() {
         const block = blocks[chamber];
         if (!block) continue;
         const year = Number(yearKey);
+        if (year < CANDIDATE_INDEX_FIRST_YEAR) continue;
         const { era, label: eraLabel } = eraLabelFor(abbr, chamber, year);
         const index = indexByNormalizedKey(block.districts);
         for (const d of roster) {

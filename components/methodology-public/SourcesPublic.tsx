@@ -9,9 +9,9 @@ import { A, Chapter, KeyFigures, Steps, VERY_MUTED } from "./kit";
 
 const PLAIN: Record<string, { title: string; intro: string }> = {
   results: { title: "Election results", intro: "Results for president, Senate, governor and House, statewide and by district. Every row was checked against the certified count." },
-  county: { title: "County results", intro: "Results by county for president since 2008, and for Senate, governor and House since 2016. Each state's counties are checked to add up to its statewide total." },
+  county: { title: "County results", intro: "Results by county for president since 2008, and for Senate, governor and House since 2012. Each state's counties are checked to add up to its statewide total." },
   "by-district": { title: "Results by congressional district", intro: "How each House district voted for president and in statewide races, including on the district lines in place for 2026." },
-  "state-leg": { title: "State legislatures", intro: "Results for every state legislative chamber since 2016, how each legislative district voted for president, and who holds each seat today." },
+  "state-leg": { title: "State legislatures", intro: "Results for every state legislative chamber since 2012, how each legislative district voted for president, and who holds each seat today." },
   precincts: { title: "Precinct results and maps", intro: "Precinct boundaries and returns behind the precinct map. Every year is shown on 2024 precinct lines; where those lines changed, older votes are moved onto them by population and marked as estimates. Each source is credited as it asks." },
   boundaries: { title: "Maps", intro: "District, county and state boundaries, mostly from the Census Bureau. Past results are always drawn on the lines they were run on." },
   finance: { title: "Fundraising", intro: "Money raised by each candidate: federal filings for House and Senate, state filings for governors. Both candidates in a race always come from the same source." },

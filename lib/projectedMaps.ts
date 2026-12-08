@@ -26,6 +26,7 @@ const WIDE: MapFrame = { width: 800, height: 480, scale: 1000 }; // TplMaps WIDE
 // The district files by map era (lib/congressionalDistricts getCongressionalDistrictsGeoUrl), drawn
 // with their rings rewound (lib/geoWinding) as both maps that use them do.
 const DISTRICT_ERAS = [
+  "/congressional-districts-2012.json",
   "/congressional-districts-2016.json", "/congressional-districts-2018.json", "/congressional-districts-pre2022.json",
   "/congressional-districts-2022.json", "/congressional-districts-2024.json", "/congressional-districts-2026-land.json",
 ];

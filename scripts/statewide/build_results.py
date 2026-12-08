@@ -91,7 +91,10 @@ def main():
     counties_in_state = Counter(v[:2] for v in {f for m in S._fips_map().values() for f in m.values()})
     state_fips = {st: next(iter(m.values()))[:2] for st, m in S._fips_map().items() if m}
 
-    races = [r for r in tracked_races() if (not want_state or r.state in want_state) and (not want_year or r.year in want_year)]
+    # 2012-2015 races are built by scripts/project2012/build-statewide-2012-2015.py (no MEDSL or civicAPI that far
+    # back, and researched vote counts in place of rounded shares); their rows are carried over untouched.
+    races = [r for r in tracked_races() if r.year >= 2016 and (not want_state or r.state in want_state) and (not want_year or r.year in want_year)]
+    early = {name: [x for x in csv.DictReader(open(OUT / name, newline="")) if int(x["year"]) < 2016] for name in ("statewide_races.csv", "statewide_county_results.csv")}
     race_rows, county_rows, log = [], [], []
     for race in sorted(races, key=lambda r: (r.state, r.seat_id, r.year, r.special)):
         tried, chosen = [], None
@@ -142,9 +145,10 @@ def main():
 
     if not (want_state or want_year):
         with open(OUT / "statewide_races.csv", "w", newline="") as f:
-            w = csv.DictWriter(f, fieldnames=list(race_rows[0].keys())); w.writeheader(); w.writerows(race_rows)
+            w = csv.DictWriter(f, fieldnames=list(race_rows[0].keys())); w.writeheader()
+            w.writerows(sorted(race_rows + early["statewide_races.csv"], key=lambda x: (x["state"], x["seat_id"], int(x["year"]), int(x["special"]))))
         with open(OUT / "statewide_county_results.csv", "w", newline="") as f:
-            w = csv.DictWriter(f, fieldnames=list(county_rows[0].keys())); w.writeheader(); w.writerows(county_rows)
+            w = csv.DictWriter(f, fieldnames=list(county_rows[0].keys())); w.writeheader(); w.writerows(county_rows + early["statewide_county_results.csv"])
         by = defaultdict(list)
         for race, status, source, tried in log:
             by[status].append((race, source, tried))

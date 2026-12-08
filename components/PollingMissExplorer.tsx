@@ -120,7 +120,7 @@ export default function PollingMissExplorer({ data }: { data: PollingMissSet }) 
       <p className="mb-5 max-w-3xl text-sm leading-relaxed" style={{ color: "var(--app-text-muted)" }}>
         {summaries.length === 0 ? "No statewide race matches these filters." : (
           <>
-            Across the {raceCount} {office === "all" ? "statewide" : office.toLowerCase()} race{raceCount === 1 ? "" : "s"}{year === "all" ? " since 2016" : ` of ${year}`} with
+            Across the {raceCount} {office === "all" ? "statewide" : office.toLowerCase()} race{raceCount === 1 ? "" : "s"}{year === "all" ? " since 2012" : ` of ${year}`} with
             final polls, Republicans beat their polls in <b style={{ color: "var(--party-rep)" }}>{repStates}</b> state{repStates === 1 ? "" : "s"} and Democrats in{" "}
             <b style={{ color: "var(--party-dem)" }}>{demStates}</b>{median != null && <>; the median state&rsquo;s miss is <b style={{ color: leanColor(median) }}>{fmtLean(median)}</b></>}.
             {" "}Select a state to filter the table.
@@ -148,7 +148,7 @@ export default function PollingMissExplorer({ data }: { data: PollingMissSet }) 
       {stateFilter === "all" ? (
         <p className="py-6 text-center text-sm" style={{ color: "var(--app-text-very-muted)" }}>Select a state on the map or from the list to show its polling data.</p>
       ) : !group ? (
-        <p className="py-6 text-center text-sm" style={{ color: "var(--app-text-very-muted)" }}>No {office === "all" ? "statewide" : office.toLowerCase()} race in {statesData.find((s) => s.abbr === stateFilter)?.name ?? stateFilter}{year === "all" ? " since 2016" : ` in ${year}`} has final polls.</p>
+        <p className="py-6 text-center text-sm" style={{ color: "var(--app-text-very-muted)" }}>No {office === "all" ? "statewide" : office.toLowerCase()} race in {statesData.find((s) => s.abbr === stateFilter)?.name ?? stateFilter}{year === "all" ? " since 2012" : ` in ${year}`} has final polls.</p>
       ) : (
 
       <div className="overflow-x-auto">

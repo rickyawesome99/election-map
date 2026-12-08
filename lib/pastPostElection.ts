@@ -19,6 +19,9 @@ export type PastPostElection = { year: number; rows: PostElectionRow[]; legislat
  *  bipartisan coalitions (null), and New York's Senate, which Republicans ran with a Democrat's vote
  *  though Democrats held 32 of 63 seats. */
 const PRIOR_CONTROL: Record<number, Record<string, "D" | "R" | null>> = {
+  // After 2012 Republicans ran the New York Senate with the Independent Democratic Conference and the
+  // Washington Senate through the Majority Coalition Caucus, though Democrats held more seats in both.
+  2014: { "NY-senate": "R", "WA-senate": "R" },
   2018: { "AK-house": null, "NY-senate": "R" },
   2020: { "AK-house": null },
   2022: { "AK-house": null },
@@ -115,20 +118,37 @@ function legislature(year: number, abbrOf: Map<string, string>, governors: Recor
     byChamber.set(k, [...(byChamber.get(k) ?? []), r]);
   }
   const seatsOf = (r: Record<string, string>): LegSeats => ({ dem: num(r.dem_seats), rep: num(r.rep_seats), oth: num(r.oth_seats) });
+  // Seats going into each 2012–2015 election (data-entry/state_leg_composition_2012_2015.csv): the "before"
+  // of a chamber's first election on file, and the standing of a chamber that has not voted yet in the files.
+  const goingIn = new Map<string, { year: number; seats: LegSeats }[]>();
+  for (const r of read(join(process.cwd(), "data-entry", "state_leg_composition_2012_2015.csv"))) {
+    const abbr = abbrOf.get(r.state_name);
+    if (!abbr) continue;
+    const k = `${abbr}-${r.type === "Senate" ? "senate" : "house"}`;
+    goingIn.set(k, [...(goingIn.get(k) ?? []), { year: num(r.year), seats: { dem: num(r.dem_before), rep: num(r.rep_before), oth: num(r.oth_before) } }]);
+  }
   const out: Record<string, LegChamberResult[]> = {};
   for (const abbr of [...new Set(abbrOf.values())].sort()) {
     const gov = previous(governors.filter((g) => g.state_abbr === abbr), year + 1);
     const chambers = (["house", "senate"] as const).flatMap((chamber): LegChamberResult[] => {
       const list = (byChamber.get(`${abbr}-${chamber}`) ?? []).sort((a, b) => num(b.year) - num(a.year));
-      if (!list.length) return [];
+      const entering = (goingIn.get(`${abbr}-${chamber}`) ?? []).sort((a, b) => a.year - b.year);
+      if (!list.length) {
+        // No election on file yet (a four-year chamber last elected in 2010 or 2011): its seats going into its next one.
+        const next = entering.find((e) => e.year > year);
+        if (!next) return [];
+        const s = next.seats;
+        return [{ chamber, total: s.dem + s.rep + s.oth, leading: { dem: 0, rep: 0, oth: 0 }, incumbentGovernor: gov?.party ?? "", up: 0, calledSeats: 0, noElection: true, seats: s, flipped: { dem: 0, rep: 0, oth: 0 }, net: { dem: 0, rep: 0, oth: 0 }, priorControl: s.dem > s.rep ? "D" : s.rep > s.dem ? "R" : null }];
+      }
       const [latest] = list;
       const seats = seatsOf(latest);
       const empty = { dem: 0, rep: 0, oth: 0 };
       const base = { chamber, total: num(latest.total_seats), leading: empty, incumbentGovernor: gov?.party ?? "" };
       if (num(latest.year) !== year) return [{ ...base, up: 0, calledSeats: 0, noElection: true, seats, flipped: empty, net: empty, priorControl: seats.dem > seats.rep ? "D" : seats.rep > seats.dem ? "R" : null }];
-      // With no earlier election in the file (most chambers before 2016), there's no change to show.
-      const noPrior = !list[1];
-      const before = list[1] ? seatsOf(list[1]) : seats;
+      // With no earlier election in the file and no going-in count, there's no change to show.
+      const first = !list[1] ? entering.find((e) => e.year === year) : undefined;
+      const noPrior = !list[1] && !first;
+      const before = list[1] ? seatsOf(list[1]) : first ? first.seats : seats;
       const net = { dem: seats.dem - before.dem, rep: seats.rep - before.rep, oth: seats.oth - before.oth };
       const k = `${abbr}-${chamber}`;
       const priorControl = PRIOR_CONTROL[year] && k in PRIOR_CONTROL[year] ? PRIOR_CONTROL[year][k] : before.dem > before.rep ? "D" : before.rep > before.dem ? "R" : null;

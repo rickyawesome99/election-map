@@ -57,15 +57,15 @@ export type MapSlice = {
 // President's underlying county data also has 2008 and 2012 — omitted to keep the year
 // picker to one row; those years still show on individual county pages.
 export const YEARS_BY_OFFICE: Record<MapOffice, number[]> = {
-  president: [2024, 2020, 2016],
-  governor: [2025, 2024, 2023, 2022, 2021, 2020, 2019, 2018, 2017, 2016],
-  senate: [2024, 2022, 2020, 2018, 2016],
-  house: [2024, 2022, 2020, 2018, 2016],
+  president: [2024, 2020, 2016, 2012],
+  governor: [2025, 2024, 2023, 2022, 2021, 2020, 2019, 2018, 2017, 2016, 2015, 2014, 2013, 2012],
+  senate: [2024, 2022, 2020, 2018, 2016, 2014, 2012],
+  house: [2024, 2022, 2020, 2018, 2016, 2014, 2012],
 };
 
 // District/State views are built from house_statewide_results.csv, president_past_results.csv,
 // etc., which only go back to 2016.
-const DISTRICT_STATE_MIN_YEAR: Partial<Record<MapOffice, number>> = { president: 2016 };
+const DISTRICT_STATE_MIN_YEAR: Partial<Record<MapOffice, number>> = { president: 2012 };
 
 export function yearsForLevel(office: MapOffice, level: MapLevel): number[] {
   const years = YEARS_BY_OFFICE[office];

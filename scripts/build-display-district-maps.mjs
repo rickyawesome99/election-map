@@ -16,12 +16,12 @@
  *     -o data-entry/shoreline/us-land-cb2024-500k.json format=topojson force
  *
  * Inputs (untrimmed; never overwritten here):
- *   data-entry/district-maps-untrimmed/congressional-districts-{2016,2018,pre2022,2022,2024}.json
+ *   data-entry/district-maps-untrimmed/congressional-districts-{2012,2016,2018,pre2022,2022,2024}.json
  *   public/congressional-districts-2026.json — stays untrimmed on purpose: DistrictFinder looks
  *     addresses up in it (a 1:500k shoreline would drop some waterfront points) and the tract /
  *     demographics builders read it as source data.
  * Outputs (display only):
- *   public/congressional-districts-{2016,2018,pre2022,2022,2024}.json  (clipped in place)
+ *   public/congressional-districts-{2012,2016,2018,pre2022,2022,2024}.json  (clipped in place)
  *   public/congressional-districts-2026-land.json                       (clipped 2026, full detail)
  *   public/state-congressional-districts-2026/{ST}.json                 (split of the clipped 2026)
  *   public/congressional-districts-2026-lite.json                       (clipped 2026, 20% simplified)
@@ -76,7 +76,7 @@ function assertSameDistricts(src, out) {
 }
 
 console.log("Older map eras (clipped in place)...");
-for (const v of ["2016", "2018", "pre2022", "2022", "2024"]) {
+for (const v of ["2012", "2016", "2018", "pre2022", "2022", "2024"]) {
   const src = `data-entry/district-maps-untrimmed/congressional-districts-${v}.json`;
   const out = `public/congressional-districts-${v}.json`;
   clip(src, out, `congressional-districts-${v}`, 1000, 3e4);

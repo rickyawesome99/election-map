@@ -35,7 +35,8 @@ function geoUrlForYear(year: number, stateAbbr: string): string {
   if (year >= 2022) return "/congressional-districts-2022.json";
   if (year >= 2020) return "/congressional-districts-pre2022.json";
   if (year >= 2018) return "/congressional-districts-2018.json";
-  return "/congressional-districts-2016.json";
+  if (year >= 2016) return "/congressional-districts-2016.json";
+  return "/congressional-districts-2012.json";
 }
 const FIRST_MAP_YEAR = 2016;
 

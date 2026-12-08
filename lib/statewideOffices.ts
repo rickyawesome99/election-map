@@ -28,7 +28,7 @@ export const TRACKING_RULE: Record<TrackingRule, { label: string; why: string }>
   nonpartisan: { label: "Nonpartisan", why: "No party label on the ballot." },
   retention: { label: "Retention vote", why: "A yes/no vote on a sitting judge, with no opponent." },
   multi_winner: { label: "Multi-winner contest", why: "Several seats are filled in one vote-for-N contest." },
-  abolished: { label: "No longer elected", why: "The office was made appointive; its elections from 2016 on are tracked." },
+  abolished: { label: "No longer elected", why: "The office was made appointive; its earlier elections are tracked." },
   partisan_court: { label: "Court seat on a partisan ballot", why: "A partisan contest, but for a judge; no courts are tracked for now." },
   body_single_seat: { label: "Seat on a multi-member body", why: "The body has several members, but each seat is its own single-winner partisan contest." },
   nonpartisan_endorsed: { label: "Nonpartisan, parties take sides", why: "No party label, though parties back candidates; not tracked for now." },

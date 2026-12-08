@@ -1,0 +1,1132 @@
+{
+ "house": {
+  "source": "Klarner SLERS 1967-2022",
+  "districts": {
+   "1": {
+    "demVotes": 1525,
+    "repVotes": 5428,
+    "othVotes": 0,
+    "totalVotes": 6953,
+    "candidates": [
+     {
+      "name": "Doug Isaacson",
+      "party": "R",
+      "votes": 5428,
+      "winner": true
+     },
+     {
+      "name": "Janice L. Golub",
+      "party": "D",
+      "votes": 1525
+     }
+    ]
+   },
+   "2": {
+    "demVotes": 4012,
+    "repVotes": 4420,
+    "othVotes": 0,
+    "totalVotes": 8432,
+    "candidates": [
+     {
+      "name": "Tammie Wilson",
+      "party": "R",
+      "votes": 4420,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Bob Miller",
+      "party": "D",
+      "votes": 4012,
+      "incumbent": true
+     }
+    ]
+   },
+   "3": {
+    "demVotes": 0,
+    "repVotes": 4306,
+    "othVotes": 0,
+    "totalVotes": 4306,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Steve M. Thompson",
+      "party": "R",
+      "votes": 4306,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "4": {
+    "demVotes": 3160,
+    "repVotes": 2992,
+    "othVotes": 0,
+    "totalVotes": 6152,
+    "candidates": [
+     {
+      "name": "Scott J. Kawasaki",
+      "party": "D",
+      "votes": 3160,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "David Pruhs",
+      "party": "R",
+      "votes": 2992
+     }
+    ]
+   },
+   "5": {
+    "demVotes": 3410,
+    "repVotes": 3950,
+    "othVotes": 0,
+    "totalVotes": 7360,
+    "candidates": [
+     {
+      "name": "Pete Higgins",
+      "party": "R",
+      "votes": 3950,
+      "winner": true
+     },
+     {
+      "name": "David Watts",
+      "party": "D",
+      "votes": 3410
+     }
+    ]
+   },
+   "6": {
+    "demVotes": 1878,
+    "repVotes": 4879,
+    "othVotes": 0,
+    "totalVotes": 6757,
+    "candidates": [
+     {
+      "name": "Eric A. Feige",
+      "party": "R",
+      "votes": 4879,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Jamey E. Duhamel",
+      "party": "D",
+      "votes": 1878
+     }
+    ]
+   },
+   "7": {
+    "demVotes": 0,
+    "repVotes": 5517,
+    "othVotes": 0,
+    "totalVotes": 5517,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Wes Keller",
+      "party": "R",
+      "votes": 5517,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "8": {
+    "demVotes": 0,
+    "repVotes": 6183,
+    "othVotes": 0,
+    "totalVotes": 6183,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Shelley Hughes",
+      "party": "R",
+      "votes": 6183,
+      "winner": true
+     }
+    ]
+   },
+   "9": {
+    "demVotes": 1767,
+    "repVotes": 4759,
+    "othVotes": 0,
+    "totalVotes": 6526,
+    "candidates": [
+     {
+      "name": "Lynn Gattis",
+      "party": "R",
+      "votes": 4759,
+      "winner": true
+     },
+     {
+      "name": "Blake A. Merrifield",
+      "party": "D",
+      "votes": 1767
+     }
+    ]
+   },
+   "10": {
+    "demVotes": 1179,
+    "repVotes": 4755,
+    "othVotes": 0,
+    "totalVotes": 5934,
+    "candidates": [
+     {
+      "name": "Mark A. Neuman",
+      "party": "R",
+      "votes": 4755,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Pam Rahn",
+      "party": "D",
+      "votes": 1179
+     }
+    ]
+   },
+   "11": {
+    "demVotes": 0,
+    "repVotes": 6754,
+    "othVotes": 0,
+    "totalVotes": 6754,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Bill Stoltze",
+      "party": "R",
+      "votes": 6754,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "12": {
+    "demVotes": 0,
+    "repVotes": 4663,
+    "othVotes": 0,
+    "totalVotes": 4663,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Dan Saddler",
+      "party": "R",
+      "votes": 4663,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "13": {
+    "demVotes": 1480,
+    "repVotes": 3278,
+    "othVotes": 0,
+    "totalVotes": 4758,
+    "candidates": [
+     {
+      "name": "Gabrielle Ledoux",
+      "party": "R",
+      "votes": 3278,
+      "winner": true
+     },
+     {
+      "name": "Kay L. Rollison",
+      "party": "D",
+      "votes": 1480
+     }
+    ]
+   },
+   "14": {
+    "demVotes": 3391,
+    "repVotes": 2883,
+    "othVotes": 0,
+    "totalVotes": 6274,
+    "candidates": [
+     {
+      "name": "Max F. Gruenberg Jr.",
+      "party": "D",
+      "votes": 3391,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Don Hadley",
+      "party": "R",
+      "votes": 2883
+     }
+    ]
+   },
+   "15": {
+    "demVotes": 3142,
+    "repVotes": 2276,
+    "othVotes": 0,
+    "totalVotes": 5418,
+    "candidates": [
+     {
+      "name": "Andrew L. Josephson",
+      "party": "D",
+      "votes": 3142,
+      "winner": true
+     },
+     {
+      "name": "Dick Traini",
+      "party": "R",
+      "votes": 2276
+     }
+    ]
+   },
+   "16": {
+    "demVotes": 3434,
+    "repVotes": 2278,
+    "othVotes": 343,
+    "totalVotes": 6055,
+    "candidates": [
+     {
+      "name": "Harriet A. Drummond",
+      "party": "D",
+      "votes": 3434,
+      "winner": true
+     },
+     {
+      "name": "Jimmy Crawford",
+      "party": "R",
+      "votes": 2278
+     },
+     {
+      "name": "Phil Isley",
+      "party": "O",
+      "votes": 343
+     }
+    ]
+   },
+   "17": {
+    "demVotes": 2416,
+    "repVotes": 1568,
+    "othVotes": 0,
+    "totalVotes": 3984,
+    "candidates": [
+     {
+      "name": "Geran Tarr",
+      "party": "D",
+      "votes": 2416,
+      "winner": true
+     },
+     {
+      "name": "Cean Stevens",
+      "party": "R",
+      "votes": 1568
+     }
+    ]
+   },
+   "18": {
+    "demVotes": 4356,
+    "repVotes": 1654,
+    "othVotes": 0,
+    "totalVotes": 6010,
+    "candidates": [
+     {
+      "name": "Les S. Gara",
+      "party": "D",
+      "votes": 4356,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Cris A. Eichenlaub",
+      "party": "R",
+      "votes": 1654
+     }
+    ]
+   },
+   "19": {
+    "demVotes": 4199,
+    "repVotes": 3419,
+    "othVotes": 0,
+    "totalVotes": 7618,
+    "candidates": [
+     {
+      "name": "Lindsey Holmes",
+      "party": "D",
+      "votes": 4199,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Anand Dubey",
+      "party": "R",
+      "votes": 3419
+     }
+    ]
+   },
+   "20": {
+    "demVotes": 2117,
+    "repVotes": 5134,
+    "othVotes": 0,
+    "totalVotes": 7251,
+    "candidates": [
+     {
+      "name": "Mia Costello",
+      "party": "R",
+      "votes": 5134,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Michelle Scannell",
+      "party": "D",
+      "votes": 2117
+     }
+    ]
+   },
+   "21": {
+    "demVotes": 2988,
+    "repVotes": 5156,
+    "othVotes": 0,
+    "totalVotes": 8144,
+    "candidates": [
+     {
+      "name": "Craig W. Johnson",
+      "party": "R",
+      "votes": 5156,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Jodie S. Dominguez",
+      "party": "D",
+      "votes": 2988
+     }
+    ]
+   },
+   "22": {
+    "demVotes": 3169,
+    "repVotes": 2708,
+    "othVotes": 0,
+    "totalVotes": 5877,
+    "candidates": [
+     {
+      "name": "Chris Tuck",
+      "party": "D",
+      "votes": 3169,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Lisa M. Vaught",
+      "party": "R",
+      "votes": 2708
+     }
+    ]
+   },
+   "23": {
+    "demVotes": 2804,
+    "repVotes": 4737,
+    "othVotes": 0,
+    "totalVotes": 7541,
+    "candidates": [
+     {
+      "name": "Bob Lynn",
+      "party": "R",
+      "votes": 4737,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Lupe Marroquin",
+      "party": "D",
+      "votes": 2804
+     }
+    ]
+   },
+   "24": {
+    "demVotes": 2944,
+    "repVotes": 3667,
+    "othVotes": 0,
+    "totalVotes": 6611,
+    "candidates": [
+     {
+      "name": "Charisse E. Millett",
+      "party": "R",
+      "votes": 3667,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Patti Higgins",
+      "party": "D",
+      "votes": 2944
+     }
+    ]
+   },
+   "25": {
+    "demVotes": 3896,
+    "repVotes": 4119,
+    "othVotes": 0,
+    "totalVotes": 8015,
+    "candidates": [
+     {
+      "name": "Lance D. Pruitt",
+      "party": "R",
+      "votes": 4119,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Pete Petersen",
+      "party": "D",
+      "votes": 3896,
+      "incumbent": true
+     }
+    ]
+   },
+   "26": {
+    "demVotes": 2535,
+    "repVotes": 6903,
+    "othVotes": 0,
+    "totalVotes": 9438,
+    "candidates": [
+     {
+      "name": "Lora Reinbold",
+      "party": "R",
+      "votes": 6903,
+      "winner": true
+     },
+     {
+      "name": "Roberta C. Goughnour",
+      "party": "D",
+      "votes": 2535
+     }
+    ]
+   },
+   "27": {
+    "demVotes": 0,
+    "repVotes": 7807,
+    "othVotes": 0,
+    "totalVotes": 7807,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Mike Hawker",
+      "party": "R",
+      "votes": 7807,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "28": {
+    "demVotes": 0,
+    "repVotes": 6274,
+    "othVotes": 0,
+    "totalVotes": 6274,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Charles M. Chenault",
+      "party": "R",
+      "votes": 6274,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "29": {
+    "demVotes": 0,
+    "repVotes": 6260,
+    "othVotes": 0,
+    "totalVotes": 6260,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Kurt E. Olson",
+      "party": "R",
+      "votes": 6260,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "30": {
+    "demVotes": 2413,
+    "repVotes": 6287,
+    "othVotes": 0,
+    "totalVotes": 8700,
+    "candidates": [
+     {
+      "name": "Paul Seaton",
+      "party": "R",
+      "votes": 6287,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Elizabeth R. Diament",
+      "party": "D",
+      "votes": 2413
+     }
+    ]
+   },
+   "31": {
+    "demVotes": 0,
+    "repVotes": 7243,
+    "othVotes": 0,
+    "totalVotes": 7243,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Cathy Munoz",
+      "party": "R",
+      "votes": 7243,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "32": {
+    "demVotes": 7112,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 7112,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Beth Kerttula",
+      "party": "D",
+      "votes": 7112,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "33": {
+    "demVotes": 2332,
+    "repVotes": 4131,
+    "othVotes": 641,
+    "totalVotes": 7104,
+    "candidates": [
+     {
+      "name": "Peggy Wilson",
+      "party": "R",
+      "votes": 4131,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Matt Olsen",
+      "party": "D",
+      "votes": 2332
+     },
+     {
+      "name": "Kyle B. Johansen",
+      "party": "O",
+      "votes": 641,
+      "incumbent": true
+     }
+    ]
+   },
+   "34": {
+    "demVotes": 4125,
+    "repVotes": 4091,
+    "othVotes": 0,
+    "totalVotes": 8216,
+    "candidates": [
+     {
+      "name": "Jona Kreiss-Tomkins",
+      "party": "D",
+      "votes": 4125,
+      "winner": true
+     },
+     {
+      "name": "William A. Thomas",
+      "party": "R",
+      "votes": 4091,
+      "incumbent": true
+     }
+    ]
+   },
+   "35": {
+    "demVotes": 0,
+    "repVotes": 5226,
+    "othVotes": 0,
+    "totalVotes": 5226,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Alan Austerman",
+      "party": "R",
+      "votes": 5226,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "36": {
+    "demVotes": 2536,
+    "repVotes": 2071,
+    "othVotes": 0,
+    "totalVotes": 4607,
+    "candidates": [
+     {
+      "name": "Bryce Edgmon",
+      "party": "D",
+      "votes": 2536,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Carl M. Morgan Jr.",
+      "party": "R",
+      "votes": 2071
+     }
+    ]
+   },
+   "37": {
+    "demVotes": 3291,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 3291,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Bob Herron",
+      "party": "D",
+      "votes": 3291,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "38": {
+    "demVotes": 2894,
+    "repVotes": 2583,
+    "othVotes": 857,
+    "totalVotes": 6334,
+    "candidates": [
+     {
+      "name": "David Guttenberg",
+      "party": "D",
+      "votes": 2894,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Alan S. Dick",
+      "party": "R",
+      "votes": 2583,
+      "incumbent": true
+     },
+     {
+      "name": "Dorothy J. Shockley",
+      "party": "O",
+      "votes": 857
+     }
+    ]
+   },
+   "39": {
+    "demVotes": 4854,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 4854,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Neal W. Foster",
+      "party": "D",
+      "votes": 4854,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "40": {
+    "demVotes": 3444,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 3444,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Benjamin P. Nageak",
+      "party": "D",
+      "votes": 3444,
+      "winner": true
+     }
+    ]
+   }
+  }
+ },
+ "senate": {
+  "source": "Klarner SLERS 1967-2022",
+  "districts": {
+   "A": {
+    "demVotes": 6175,
+    "repVotes": 9464,
+    "othVotes": 0,
+    "totalVotes": 15639,
+    "candidates": [
+     {
+      "name": "John B. Coghill Jr.",
+      "party": "R",
+      "votes": 9464,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Joe J. Thomas",
+      "party": "D",
+      "votes": 6175,
+      "incumbent": true
+     }
+    ]
+   },
+   "B": {
+    "demVotes": 5249,
+    "repVotes": 6232,
+    "othVotes": 0,
+    "totalVotes": 11481,
+    "candidates": [
+     {
+      "name": "Pete Kelly",
+      "party": "R",
+      "votes": 6232,
+      "winner": true
+     },
+     {
+      "name": "Joe Paskvan",
+      "party": "D",
+      "votes": 5249,
+      "incumbent": true
+     }
+    ]
+   },
+   "C": {
+    "demVotes": 4074,
+    "repVotes": 10051,
+    "othVotes": 0,
+    "totalVotes": 14125,
+    "candidates": [
+     {
+      "name": "Click Bishop",
+      "party": "R",
+      "votes": 10051,
+      "winner": true
+     },
+     {
+      "name": "Anne Sudkamp",
+      "party": "D",
+      "votes": 4074
+     }
+    ]
+   },
+   "D": {
+    "demVotes": 0,
+    "repVotes": 11724,
+    "othVotes": 0,
+    "totalVotes": 11724,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Mike J. Dunleavy",
+      "party": "R",
+      "votes": 11724,
+      "winner": true
+     }
+    ]
+   },
+   "E": {
+    "demVotes": 2790,
+    "repVotes": 9828,
+    "othVotes": 0,
+    "totalVotes": 12618,
+    "candidates": [
+     {
+      "name": "Charles R. Huggins",
+      "party": "R",
+      "votes": 9828,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Susan M. Par Herman",
+      "party": "D",
+      "votes": 2790
+     }
+    ]
+   },
+   "F": {
+    "demVotes": 3238,
+    "repVotes": 9954,
+    "othVotes": 0,
+    "totalVotes": 13192,
+    "candidates": [
+     {
+      "name": "Fred J. Dyson",
+      "party": "R",
+      "votes": 9954,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Martin J. Lindeke",
+      "party": "D",
+      "votes": 3238
+     }
+    ]
+   },
+   "G": {
+    "demVotes": 6378,
+    "repVotes": 4977,
+    "othVotes": 0,
+    "totalVotes": 11355,
+    "candidates": [
+     {
+      "name": "Bill Wielechowski",
+      "party": "D",
+      "votes": 6378,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Bob Roses",
+      "party": "R",
+      "votes": 4977
+     }
+    ]
+   },
+   "H": {
+    "demVotes": 6950,
+    "repVotes": 4730,
+    "othVotes": 0,
+    "totalVotes": 11680,
+    "candidates": [
+     {
+      "name": "Berta Gardner",
+      "party": "D",
+      "votes": 6950,
+      "winner": true
+     },
+     {
+      "name": "Don Smith",
+      "party": "R",
+      "votes": 4730
+     }
+    ]
+   },
+   "I": {
+    "demVotes": 6818,
+    "repVotes": 3190,
+    "othVotes": 0,
+    "totalVotes": 10008,
+    "candidates": [
+     {
+      "name": "Johnny Ellis",
+      "party": "D",
+      "votes": 6818,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Paul D. Kendall",
+      "party": "R",
+      "votes": 3190
+     }
+    ]
+   },
+   "J": {
+    "demVotes": 7593,
+    "repVotes": 7542,
+    "othVotes": 0,
+    "totalVotes": 15135,
+    "candidates": [
+     {
+      "name": "Hollis S. French II",
+      "party": "D",
+      "votes": 7593,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Bob Bell",
+      "party": "R",
+      "votes": 7542
+     }
+    ]
+   },
+   "K": {
+    "demVotes": 4694,
+    "repVotes": 9291,
+    "othVotes": 0,
+    "totalVotes": 13985,
+    "candidates": [
+     {
+      "name": "Lesil L. McGuire",
+      "party": "R",
+      "votes": 9291,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Roselynn Cacy",
+      "party": "D",
+      "votes": 4694
+     }
+    ]
+   },
+   "L": {
+    "demVotes": 3894,
+    "repVotes": 10304,
+    "othVotes": 0,
+    "totalVotes": 14198,
+    "candidates": [
+     {
+      "name": "Kevin Meyer",
+      "party": "R",
+      "votes": 10304,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Jacob O. Hale",
+      "party": "D",
+      "votes": 3894
+     }
+    ]
+   },
+   "M": {
+    "demVotes": 6676,
+    "repVotes": 11012,
+    "othVotes": 0,
+    "totalVotes": 17688,
+    "candidates": [
+     {
+      "name": "Anna I. Fairclough",
+      "party": "R",
+      "votes": 11012,
+      "winner": true
+     },
+     {
+      "name": "Bettye Davis",
+      "party": "D",
+      "votes": 6676,
+      "incumbent": true
+     }
+    ]
+   },
+   "N": {
+    "demVotes": 0,
+    "repVotes": 10405,
+    "othVotes": 7202,
+    "totalVotes": 17607,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Catherine A. Giessel",
+      "party": "R",
+      "votes": 10405,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Ron Devon",
+      "party": "O",
+      "votes": 7202
+     }
+    ]
+   },
+   "O": {
+    "demVotes": 0,
+    "repVotes": 12947,
+    "othVotes": 0,
+    "totalVotes": 12947,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Peter A. Micciche",
+      "party": "R",
+      "votes": 12947,
+      "winner": true
+     }
+    ]
+   },
+   "Q": {
+    "demVotes": 5413,
+    "repVotes": 9829,
+    "othVotes": 0,
+    "totalVotes": 15242,
+    "candidates": [
+     {
+      "name": "Bert K. Stedman",
+      "party": "R",
+      "votes": 9829,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Albert M. Kookesh",
+      "party": "D",
+      "votes": 5413,
+      "incumbent": true
+     }
+    ]
+   },
+   "R": {
+    "demVotes": 3277,
+    "repVotes": 7673,
+    "othVotes": 0,
+    "totalVotes": 10950,
+    "candidates": [
+     {
+      "name": "Gary L. Stevens",
+      "party": "R",
+      "votes": 7673,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Robert J. Henrichs",
+      "party": "D",
+      "votes": 3277
+     }
+    ]
+   },
+   "S": {
+    "demVotes": 8194,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 8194,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Lyman F. Hoffman",
+      "party": "D",
+      "votes": 8194,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "T": {
+    "demVotes": 7455,
+    "repVotes": 2415,
+    "othVotes": 0,
+    "totalVotes": 9870,
+    "candidates": [
+     {
+      "name": "Donald C. Olson",
+      "party": "D",
+      "votes": 7455,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Allen Minish",
+      "party": "R",
+      "votes": 2415
+     }
+    ]
+   }
+  }
+ }
+}

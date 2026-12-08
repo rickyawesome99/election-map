@@ -351,7 +351,11 @@ def main():
     g.add_argument("--report", action="store_true")
     g.add_argument("--write", action="store_true")
     g.add_argument("--fix-names", action="store_true", help="rename only: apply surname_fix() to names already written, nothing else")
+    ap.add_argument("--years", help="comma-separated years to run instead of 2016-2022 (2012-2015 were added by Project 2012)")
     args = ap.parse_args()
+    if args.years:
+        global YEARS
+        YEARS = {int(y) for y in args.years.split(",")}
     if args.fix_names:
         return fix_names()
 
@@ -375,6 +379,11 @@ def main():
         block = data.get(ch)
         if not block:
             print(f"{sab:3s} {year:<5d} {chamber:8s} {'no chamber':>8s}")
+            continue
+        if block.get("source", "").startswith("Louisiana SoS"):
+            # The Secretary of State's workbook already supplied these candidates, for the October round the
+            # votes are stored for; Klarner's rows are the runoff where there was one.
+            print(f"{sab:3s} {year:<5d} {chamber:8s} {'SoS kept':>8s}")
             continue
         divisor = contest.KNOWN_DEFECTS.get((contest.ABBR_TO_NAME[sab], year, chamber), 1)
         named = nokey = bad = ncand = ninc = nwin = 0

@@ -121,15 +121,20 @@ function tally(races: Race[]): Tally & { open: number } {
 
 /** Seats an independent held going in, "office:state:year": a flip there took nothing from the other party. */
 const INDEPENDENT_HELD = new Set(["governor:AK:2018"]);
+/** Seats an independent won who sits with neither party: the gain is nobody's. */
+const INDEPENDENT_WON = new Set(["governor:AK:2014"]);
+
+/** Bill Walker's 2014 win, the one independent gain, came from a Republican. */
+const PRIOR_PARTY_OF_INDEPENDENT_GAIN = "rep" as const;
 
 /** Each party's seats gained less seats lost among the flips on the map. */
 function flipDelta(races: Race[], year: number): Tally {
   const d = { dem: 0, rep: 0, oth: 0 };
   for (const r of races) {
     if (!r.flipped || !r.winner) continue;
-    const to = side(r.winner);
+    const to = INDEPENDENT_WON.has(`${r.office}:${r.state}:${year}`) ? "oth" : side(r.winner);
     d[to]++;
-    d[INDEPENDENT_HELD.has(`${r.office}:${r.state}:${year}`) ? "oth" : to === "dem" ? "rep" : "dem"]--;
+    d[INDEPENDENT_HELD.has(`${r.office}:${r.state}:${year}`) ? "oth" : to === "dem" ? "rep" : to === "rep" ? "dem" : PRIOR_PARTY_OF_INDEPENDENT_GAIN]--;
   }
   return d;
 }
@@ -237,22 +242,29 @@ const voteOf = (env: YearEnvironment, key: YearEnvironmentOffice["key"]): YearVo
 
 // ── Seat counts ──────────────────────────────────────────────────────────────
 
-/** Senate seats after each election, independents with the Democrats they caucus with. 2014 is the last election before the data. */
-const SENATE_AFTER_2014: Tally = { dem: 46, rep: 54, oth: 0 };
-const HOUSE_AFTER_2014: Tally = { dem: 188, rep: 247, oth: 0 };
-const ELECTORAL_VOTES_2012: Tally = { dem: 332, rep: 206, oth: 0 };
+/** Senate seats after each election, independents with the Democrats they caucus with, for the years data/popVoteData.ts does not cover. */
+const SENATE_AFTER: Record<number, Tally> = { 2012: { dem: 55, rep: 45, oth: 0 }, 2014: { dem: 46, rep: 54, oth: 0 } };
+/** The 2010 House, the last election before the data. */
+const HOUSE_AFTER_2010: Tally = { dem: 193, rep: 242, oth: 0 };
+const ELECTORAL_VOTES_2008: Tally = { dem: 365, rep: 173, oth: 0 };
+/** Governorships after the 2012–2015 elections. The one other is Rhode Island's Lincoln Chafee after
+ *  2012 (he became a Democrat in 2013) and Alaska's Bill Walker from 2014. */
+const GOVERNORS_AFTER: Record<number, Tally> = {
+  2012: { dem: 19, rep: 30, oth: 1 }, 2013: { dem: 21, rep: 29, oth: 0 }, 2014: { dem: 18, rep: 31, oth: 1 }, 2015: { dem: 18, rep: 31, oth: 1 },
+};
 
 /** Governorships after each election, from data/popVoteData.ts, with Alaska's independent Bill
  *  Walker (2014–2018) as the one other. Its 2016 row is the count after Jim Justice of West
  *  Virginia, elected a Democrat that year, changed parties in 2017; the election itself left 16. */
 function governorsAfter(year: number): Tally | null {
   if (year === 2016) return { dem: 16, rep: 33, oth: 1 };
+  if (GOVERNORS_AFTER[year]) return GOVERNORS_AFTER[year];
   const row = popVoteData.find((r) => r.year === year && r.type === "Governor");
   return row ? { dem: row.seatsD, rep: row.seatsR, oth: 50 - row.seatsD - row.seatsR } : null;
 }
 
 function senateAfter(year: number): Tally | null {
-  if (year === 2014) return SENATE_AFTER_2014;
+  if (SENATE_AFTER[year]) return SENATE_AFTER[year];
   const row = popVoteData.find((r) => r.year === year && r.type === "Senate");
   return row ? { dem: row.seatsD, rep: row.seatsR, oth: 0 } : null;
 }
@@ -321,7 +333,7 @@ function president(year: number, env: YearEnvironment): YearOfficeSummary | null
   };
   const now = evOf(year);
   if (!now) return null;
-  const before = year === 2016 ? ELECTORAL_VOTES_2012 : evOf(year - 4)?.ev ?? null;
+  const before = year === 2012 ? ELECTORAL_VOTES_2008 : evOf(year - 4)?.ev ?? null;
   const any = rows.find((r) => num(r.year) === year)!;
   const demWon = now.ev.dem > now.ev.rep;
   const winner = demWon ? any.dem_candidate : any.rep_candidate, loser = demWon ? any.rep_candidate : any.dem_candidate;
@@ -384,7 +396,7 @@ function house(year: number, env: YearEnvironment): YearOfficeSummary | null {
   if (!races.length) return null;
   const t = tally(races);
   const after = { dem: t.dem, rep: t.rep, oth: 0 };
-  const last = year - 2 < 2016 ? HOUSE_AFTER_2014 : (() => { const b = tally(pastRaces("house", year - 2)); return { dem: b.dem, rep: b.rep, oth: 0 }; })();
+  const last = year - 2 < 2012 ? HOUSE_AFTER_2010 : (() => { const b = tally(pastRaces("house", year - 2)); return { dem: b.dem, rep: b.rep, oth: 0 }; })();
   const units = raceUnits(races);
   const vacant = races.filter((r) => r.vacant);
   // The newest map's light display file, as the forecast and chamber maps draw it.
@@ -419,16 +431,21 @@ function governor(year: number, env: YearEnvironment): YearOfficeSummary | null 
     unit: "governorships", beforeLabel: "Before", before: seats.before, after: seats.after, open: 0, total: 50, majority: null,
     map: { level: "state", geoUrl: STATES_10M_URL, units, legend: legendFor(units, "", "Not called"), unfilledLabel: `No ${year} race` },
     flips, flipsLabel: "Governorships that changed party", vote: voteOf(env, "G"),
-    notes: seats.before.oth > 0 ? ["The one other governor is Alaska's Bill Walker, an independent elected in 2014."] : [],
+    notes: seats.before.oth + seats.after.oth === 0 ? [] : year <= 2013 ? ["The one other governor is Rhode Island's Lincoln Chafee, an independent elected in 2010 who became a Democrat in 2013."] : ["The one other governor is Alaska's Bill Walker, an independent elected in 2014."],
     more: moreFor(year, "governor", "Governor"),
   };
 }
 
 /** Chambers a coalition or the other party ran after an election, whatever the seats say: Alaska's
- *  bipartisan coalitions (null), and New York's Senate, which Republicans ran after 2016 with a
- *  Democrat's vote. Keyed by the even year; the odd year after it reads the same entry. */
+ *  bipartisan coalitions (null), and the New York and Washington Senates, which Republicans ran after
+ *  2016 with a Democrat's vote (Washington's 25 Democrats included one who sat with the Republican-led
+ *  coalition). Keyed by the even year; the odd year after it reads the same entry. */
 const CONTROL_AFTER: Record<number, Record<string, "D" | "R" | null>> = {
-  2016: { "AK-house": null, "NY-senate": "R" },
+  // 2012: the New York Senate went to Republicans and the Independent Democratic Conference, the
+  // Washington Senate to the Republican-led Majority Coalition Caucus; both lasted through 2014.
+  2012: { "NY-senate": "R", "WA-senate": "R" },
+  2014: { "WA-senate": "R" },
+  2016: { "AK-house": null, "NY-senate": "R", "WA-senate": "R" },
   2018: { "AK-house": null },
   2020: { "AK-house": null },
   2022: { "AK-house": null, "AK-senate": null },

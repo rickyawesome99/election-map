@@ -361,6 +361,8 @@ function houseSourceLabel(source: string | null): string {
     case "louisiana": return "Parish rows from the Louisiana Secretary of State's canvass";
     case "openelections": return "County rows from OpenElections' county-level file";
     case "wikipedia": return "County rows from the race's certified by-county table";
+    case "canvass": return "County rows from the state's canvass";
+    case "openelections-precinct": return "County rows summed from OpenElections' precinct files";
     case "district": return "The district lies within one county";
     case "aggregate": return "County rows from the county canvasses, shared counties from precinct returns";
     default: return "County rows from precinct returns";
@@ -582,7 +584,7 @@ function PollsSection({ e }: { e: PastElection }) {
   if (!p) {
     return (
       <SectionShell label="Polls">
-        <p className="text-[12.5px]" style={muted}>{e.year < 2018 && e.office !== "president" ? "The poll archive starts with the 2018 cycle." : "No polls of this race in the archive."}</p>
+        <p className="text-[12.5px]" style={muted}>No polls of this race in the archive.</p>
       </SectionShell>
     );
   }

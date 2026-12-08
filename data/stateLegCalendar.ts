@@ -6,7 +6,7 @@ import type { Chamber } from "./stateLegDistricts";
 // seats) and data/stateLegMapInfo.ts (when the current map took effect); see that script's
 // docstring for what is evidence and what is assumption.
 //
-// Covers 2016-2025, the range the historical results project targets.
+// Covers 2012-2025, the range the historical results project targets.
 
 export type StateLegMapEra = {
   /** First general election held on these district lines. */
@@ -15,7 +15,7 @@ export type StateLegMapEra = {
   lastYear: number | null;
   /** Chamber size under this map - it can change across eras (Wyoming grew in 2022). */
   totalSeats: number;
-  /** The elections in 2016-2025 that used this map. */
+  /** The elections in 2012-2025 that used this map. */
   electionYears: number[];
   enactedDate?: string;
   source?: string;
@@ -37,7 +37,7 @@ export type StateLegCalendar = {
   staggered: boolean;
   /** Human-readable summary carried through from data/stateLegMapInfo.ts. */
   frequency: string;
-  /** Election years held in 2016-2025. A chamber's off-years are simply absent. */
+  /** Election years held in 2012-2025. A chamber's off-years are simply absent. */
   electionYears: number[];
   /** Seats contested per election year - the redistricting resets are visible here. */
   seatsUp: Record<string, number>;
@@ -53,6 +53,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
    "staggered": false,
    "frequency": "All 40 seats every 2 years",
    "electionYears": [
+    2012,
+    2014,
     2016,
     2018,
     2020,
@@ -60,6 +62,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
     2024
    ],
    "seatsUp": {
+    "2012": 40,
+    "2014": 40,
     "2016": 40,
     "2018": 40,
     "2020": 40,
@@ -69,16 +73,28 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
    "eras": [
     {
      "firstYear": 2012,
+     "lastYear": 2013,
+     "totalSeats": 40,
+     "electionYears": [
+      2012
+     ],
+     "source": "2012 interim plan",
+     "note": "The Alaska Supreme Court sent the Redistricting Board's 2011 plan back and ordered an amended plan used on an interim basis for 2012 only. District geometry is the Census Bureau's 2013 file, not checked against the state's own.",
+     "verified": true
+    },
+    {
+     "firstYear": 2014,
      "lastYear": 2021,
      "totalSeats": 40,
      "electionYears": [
+      2014,
       2016,
       2018,
       2020
      ],
-     "source": "2011-cycle map",
-     "note": "Assumed decennial map preceding the current one; this project's data begins in 2016, so its earlier years are outside the checked range.",
-     "verified": false
+     "source": "2013 Redistricting Board proclamation plan",
+     "note": "The board's final plan, adopted in July 2013 after the interim plan used in 2012.",
+     "verified": true
     },
     {
      "firstYear": 2022,
@@ -100,6 +116,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
    "staggered": true,
    "frequency": "Staggered: half of 20 seats every 2 years (4-year terms)",
    "electionYears": [
+    2012,
+    2014,
     2016,
     2018,
     2020,
@@ -107,6 +125,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
     2024
    ],
    "seatsUp": {
+    "2012": 19,
+    "2014": 14,
     "2016": 10,
     "2018": 10,
     "2020": 11,
@@ -116,16 +136,28 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
    "eras": [
     {
      "firstYear": 2012,
+     "lastYear": 2013,
+     "totalSeats": 20,
+     "electionYears": [
+      2012
+     ],
+     "source": "2012 interim plan",
+     "note": "The Alaska Supreme Court sent the Redistricting Board's 2011 plan back and ordered an amended plan used on an interim basis for 2012 only. District geometry is the Census Bureau's 2013 file, not checked against the state's own.",
+     "verified": true
+    },
+    {
+     "firstYear": 2014,
      "lastYear": 2021,
      "totalSeats": 20,
      "electionYears": [
+      2014,
       2016,
       2018,
       2020
      ],
-     "source": "2011-cycle map",
-     "note": "Assumed decennial map preceding the current one; this project's data begins in 2016, so its earlier years are outside the checked range.",
-     "verified": false
+     "source": "2013 Redistricting Board proclamation plan",
+     "note": "The board's final plan, adopted in July 2013 after the interim plan used in 2012.",
+     "verified": true
     },
     {
      "firstYear": 2022,
@@ -149,14 +181,27 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
    "staggered": false,
    "frequency": "All 105 seats elected together every 4 years (not staggered)",
    "electionYears": [
+    2014,
     2018,
     2022
    ],
    "seatsUp": {
+    "2014": 105,
     "2018": 105,
     "2022": 105
    },
    "eras": [
+    {
+     "firstYear": 2012,
+     "lastYear": 2017,
+     "totalSeats": 105,
+     "electionYears": [
+      2014
+     ],
+     "source": "2011-cycle map",
+     "note": "Assumed decennial map preceding the current one; its start year is the ordinary first election of the decade and has not been checked against the enacting instrument.",
+     "verified": false
+    },
     {
      "firstYear": 2018,
      "lastYear": 2021,
@@ -188,14 +233,27 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
    "staggered": false,
    "frequency": "All 35 seats elected together every 4 years (not staggered)",
    "electionYears": [
+    2014,
     2018,
     2022
    ],
    "seatsUp": {
+    "2014": 35,
     "2018": 35,
     "2022": 35
    },
    "eras": [
+    {
+     "firstYear": 2012,
+     "lastYear": 2017,
+     "totalSeats": 35,
+     "electionYears": [
+      2014
+     ],
+     "source": "2011-cycle map",
+     "note": "Assumed decennial map preceding the current one; its start year is the ordinary first election of the decade and has not been checked against the enacting instrument.",
+     "verified": false
+    },
     {
      "firstYear": 2018,
      "lastYear": 2021,
@@ -229,6 +287,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
    "staggered": false,
    "frequency": "All 100 seats elected together every 2 years",
    "electionYears": [
+    2012,
+    2014,
     2016,
     2018,
     2020,
@@ -236,6 +296,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
     2024
    ],
    "seatsUp": {
+    "2012": 100,
+    "2014": 100,
     "2016": 100,
     "2018": 100,
     "2020": 100,
@@ -248,12 +310,14 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
      "lastYear": 2021,
      "totalSeats": 100,
      "electionYears": [
+      2012,
+      2014,
       2016,
       2018,
       2020
      ],
      "source": "2011-cycle map",
-     "note": "Assumed decennial map preceding the current one; this project's data begins in 2016, so its earlier years are outside the checked range.",
+     "note": "Assumed decennial map preceding the current one; its start year is the ordinary first election of the decade and has not been checked against the enacting instrument.",
      "verified": false
     },
     {
@@ -276,6 +340,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
    "staggered": true,
    "frequency": "Staggered: roughly half of 35 seats every 2 years (4-year terms)",
    "electionYears": [
+    2012,
+    2014,
     2016,
     2018,
     2020,
@@ -283,6 +349,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
     2024
    ],
    "seatsUp": {
+    "2012": 35,
+    "2014": 18,
     "2016": 17,
     "2018": 18,
     "2020": 17,
@@ -295,12 +363,14 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
      "lastYear": 2021,
      "totalSeats": 35,
      "electionYears": [
+      2012,
+      2014,
       2016,
       2018,
       2020
      ],
      "source": "2011-cycle map",
-     "note": "Assumed decennial map preceding the current one; this project's data begins in 2016, so its earlier years are outside the checked range.",
+     "note": "Assumed decennial map preceding the current one; its start year is the ordinary first election of the decade and has not been checked against the enacting instrument.",
      "verified": false
     },
     {
@@ -325,6 +395,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
    "staggered": false,
    "frequency": "All 60 seats every 2 years",
    "electionYears": [
+    2012,
+    2014,
     2016,
     2018,
     2020,
@@ -332,6 +404,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
     2024
    ],
    "seatsUp": {
+    "2012": 60,
+    "2014": 60,
     "2016": 60,
     "2018": 60,
     "2020": 60,
@@ -344,12 +418,14 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
      "lastYear": 2021,
      "totalSeats": 60,
      "electionYears": [
+      2012,
+      2014,
       2016,
       2018,
       2020
      ],
      "source": "2011-cycle map",
-     "note": "Assumed decennial map preceding the current one; this project's data begins in 2016, so its earlier years are outside the checked range.",
+     "note": "Assumed decennial map preceding the current one; its start year is the ordinary first election of the decade and has not been checked against the enacting instrument.",
      "verified": false
     },
     {
@@ -372,6 +448,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
    "staggered": false,
    "frequency": "All 30 seats every 2 years",
    "electionYears": [
+    2012,
+    2014,
     2016,
     2018,
     2020,
@@ -379,6 +457,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
     2024
    ],
    "seatsUp": {
+    "2012": 30,
+    "2014": 30,
     "2016": 30,
     "2018": 30,
     "2020": 30,
@@ -391,12 +471,14 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
      "lastYear": 2021,
      "totalSeats": 30,
      "electionYears": [
+      2012,
+      2014,
       2016,
       2018,
       2020
      ],
      "source": "2011-cycle map",
-     "note": "Assumed decennial map preceding the current one; this project's data begins in 2016, so its earlier years are outside the checked range.",
+     "note": "Assumed decennial map preceding the current one; its start year is the ordinary first election of the decade and has not been checked against the enacting instrument.",
      "verified": false
     },
     {
@@ -421,6 +503,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
    "staggered": false,
    "frequency": "All 80 seats every 2 years",
    "electionYears": [
+    2012,
+    2014,
     2016,
     2018,
     2020,
@@ -428,6 +512,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
     2024
    ],
    "seatsUp": {
+    "2012": 80,
+    "2014": 80,
     "2016": 80,
     "2018": 80,
     "2020": 80,
@@ -440,12 +526,14 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
      "lastYear": 2021,
      "totalSeats": 80,
      "electionYears": [
+      2012,
+      2014,
       2016,
       2018,
       2020
      ],
      "source": "2011-cycle map",
-     "note": "Assumed decennial map preceding the current one; this project's data begins in 2016, so its earlier years are outside the checked range.",
+     "note": "Assumed decennial map preceding the current one; its start year is the ordinary first election of the decade and has not been checked against the enacting instrument.",
      "verified": false
     },
     {
@@ -467,6 +555,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
    "staggered": true,
    "frequency": "Staggered: half of 40 seats every 2 years (4-year terms)",
    "electionYears": [
+    2012,
+    2014,
     2016,
     2018,
     2020,
@@ -474,6 +564,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
     2024
    ],
    "seatsUp": {
+    "2012": 20,
+    "2014": 20,
     "2016": 20,
     "2018": 20,
     "2020": 20,
@@ -486,12 +578,14 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
      "lastYear": 2021,
      "totalSeats": 40,
      "electionYears": [
+      2012,
+      2014,
       2016,
       2018,
       2020
      ],
      "source": "2011-cycle map",
-     "note": "Assumed decennial map preceding the current one; this project's data begins in 2016, so its earlier years are outside the checked range.",
+     "note": "Assumed decennial map preceding the current one; its start year is the ordinary first election of the decade and has not been checked against the enacting instrument.",
      "verified": false
     },
     {
@@ -515,6 +609,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
    "staggered": false,
    "frequency": "All 65 seats every 2 years",
    "electionYears": [
+    2012,
+    2014,
     2016,
     2018,
     2020,
@@ -522,6 +618,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
     2024
    ],
    "seatsUp": {
+    "2012": 65,
+    "2014": 65,
     "2016": 65,
     "2018": 65,
     "2020": 65,
@@ -534,12 +632,14 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
      "lastYear": 2021,
      "totalSeats": 65,
      "electionYears": [
+      2012,
+      2014,
       2016,
       2018,
       2020
      ],
      "source": "2011-cycle map",
-     "note": "Assumed decennial map preceding the current one; this project's data begins in 2016, so its earlier years are outside the checked range.",
+     "note": "Assumed decennial map preceding the current one; its start year is the ordinary first election of the decade and has not been checked against the enacting instrument.",
      "verified": false
     },
     {
@@ -561,6 +661,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
    "staggered": true,
    "frequency": "Staggered: half of 35 seats every 2 years (4-year terms)",
    "electionYears": [
+    2012,
+    2014,
     2016,
     2018,
     2020,
@@ -568,6 +670,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
     2024
    ],
    "seatsUp": {
+    "2012": 20,
+    "2014": 18,
     "2016": 18,
     "2018": 17,
     "2020": 18,
@@ -580,12 +684,14 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
      "lastYear": 2021,
      "totalSeats": 35,
      "electionYears": [
+      2012,
+      2014,
       2016,
       2018,
       2020
      ],
      "source": "2011-cycle map",
-     "note": "Assumed decennial map preceding the current one; this project's data begins in 2016, so its earlier years are outside the checked range.",
+     "note": "Assumed decennial map preceding the current one; its start year is the ordinary first election of the decade and has not been checked against the enacting instrument.",
      "verified": false
     },
     {
@@ -609,6 +715,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
    "staggered": false,
    "frequency": "All 151 seats every 2 years (no staggering)",
    "electionYears": [
+    2012,
+    2014,
     2016,
     2018,
     2020,
@@ -616,6 +724,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
     2024
    ],
    "seatsUp": {
+    "2012": 151,
+    "2014": 151,
     "2016": 151,
     "2018": 151,
     "2020": 151,
@@ -628,12 +738,14 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
      "lastYear": 2021,
      "totalSeats": 151,
      "electionYears": [
+      2012,
+      2014,
       2016,
       2018,
       2020
      ],
      "source": "2011-cycle map",
-     "note": "Assumed decennial map preceding the current one; this project's data begins in 2016, so its earlier years are outside the checked range.",
+     "note": "Assumed decennial map preceding the current one; its start year is the ordinary first election of the decade and has not been checked against the enacting instrument.",
      "verified": false
     },
     {
@@ -655,6 +767,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
    "staggered": false,
    "frequency": "All 36 seats every 2 years (no staggering)",
    "electionYears": [
+    2012,
+    2014,
     2016,
     2018,
     2020,
@@ -662,6 +776,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
     2024
    ],
    "seatsUp": {
+    "2012": 36,
+    "2014": 36,
     "2016": 36,
     "2018": 36,
     "2020": 36,
@@ -674,12 +790,14 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
      "lastYear": 2021,
      "totalSeats": 36,
      "electionYears": [
+      2012,
+      2014,
       2016,
       2018,
       2020
      ],
      "source": "2011-cycle map",
-     "note": "Assumed decennial map preceding the current one; this project's data begins in 2016, so its earlier years are outside the checked range.",
+     "note": "Assumed decennial map preceding the current one; its start year is the ordinary first election of the decade and has not been checked against the enacting instrument.",
      "verified": false
     },
     {
@@ -704,6 +822,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
    "staggered": false,
    "frequency": "All 41 seats every 2 years",
    "electionYears": [
+    2012,
+    2014,
     2016,
     2018,
     2020,
@@ -711,6 +831,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
     2024
    ],
    "seatsUp": {
+    "2012": 41,
+    "2014": 41,
     "2016": 41,
     "2018": 41,
     "2020": 41,
@@ -723,12 +845,14 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
      "lastYear": 2021,
      "totalSeats": 41,
      "electionYears": [
+      2012,
+      2014,
       2016,
       2018,
       2020
      ],
      "source": "2011-cycle map",
-     "note": "Assumed decennial map preceding the current one; this project's data begins in 2016, so its earlier years are outside the checked range.",
+     "note": "Assumed decennial map preceding the current one; its start year is the ordinary first election of the decade and has not been checked against the enacting instrument.",
      "verified": false
     },
     {
@@ -751,6 +875,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
    "staggered": true,
    "frequency": "Staggered: ~10-11 of 21 seats every 2 years (4-year terms)",
    "electionYears": [
+    2012,
+    2014,
     2016,
     2018,
     2020,
@@ -758,6 +884,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
     2024
    ],
    "seatsUp": {
+    "2012": 21,
+    "2014": 10,
     "2016": 11,
     "2018": 10,
     "2020": 11,
@@ -770,12 +898,14 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
      "lastYear": 2021,
      "totalSeats": 21,
      "electionYears": [
+      2012,
+      2014,
       2016,
       2018,
       2020
      ],
      "source": "2011-cycle map",
-     "note": "Assumed decennial map preceding the current one; this project's data begins in 2016, so its earlier years are outside the checked range.",
+     "note": "Assumed decennial map preceding the current one; its start year is the ordinary first election of the decade and has not been checked against the enacting instrument.",
      "verified": false
     },
     {
@@ -800,6 +930,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
    "staggered": false,
    "frequency": "All 120 seats every 2 years",
    "electionYears": [
+    2012,
+    2014,
     2016,
     2018,
     2020,
@@ -807,6 +939,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
     2024
    ],
    "seatsUp": {
+    "2012": 120,
+    "2014": 120,
     "2016": 120,
     "2018": 120,
     "2020": 120,
@@ -819,12 +953,14 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
      "lastYear": 2021,
      "totalSeats": 120,
      "electionYears": [
+      2012,
+      2014,
       2016,
       2018,
       2020
      ],
      "source": "2011-cycle map",
-     "note": "Assumed decennial map preceding the current one; this project's data begins in 2016, so its earlier years are outside the checked range.",
+     "note": "Assumed decennial map preceding the current one; its start year is the ordinary first election of the decade and has not been checked against the enacting instrument.",
      "verified": false
     },
     {
@@ -846,6 +982,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
    "staggered": true,
    "frequency": "Staggered: 20 of 40 seats every 2 years (4-year terms)",
    "electionYears": [
+    2012,
+    2014,
     2016,
     2018,
     2020,
@@ -853,6 +991,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
     2024
    ],
    "seatsUp": {
+    "2012": 40,
+    "2014": 20,
     "2016": 40,
     "2018": 22,
     "2020": 21,
@@ -860,6 +1000,18 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
     "2024": 20
    },
    "eras": [
+    {
+     "firstYear": 2012,
+     "lastYear": 2015,
+     "totalSeats": 40,
+     "electionYears": [
+      2012,
+      2014
+     ],
+     "source": "2012 plan (SJR 2-B)",
+     "note": "The legislature's second 2012 Senate plan, approved by the Florida Supreme Court in April 2012 and used in 2012 and 2014 before the court-ordered redraw.",
+     "verified": true
+    },
     {
      "firstYear": 2016,
      "lastYear": 2021,
@@ -895,6 +1047,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
    "staggered": false,
    "frequency": "All 180 seats every 2 years",
    "electionYears": [
+    2012,
+    2014,
     2016,
     2018,
     2020,
@@ -902,6 +1056,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
     2024
    ],
    "seatsUp": {
+    "2012": 180,
+    "2014": 180,
     "2016": 180,
     "2018": 180,
     "2020": 180,
@@ -911,6 +1067,18 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
    "eras": [
     {
      "firstYear": 2012,
+     "lastYear": 2015,
+     "totalSeats": 180,
+     "electionYears": [
+      2012,
+      2014
+     ],
+     "source": "2011 plan as amended in 2012",
+     "note": "The 2011 special-session House plan with the legislature's 2012 amendments, used in 2012 and 2014.",
+     "verified": true
+    },
+    {
+     "firstYear": 2016,
      "lastYear": 2021,
      "totalSeats": 180,
      "electionYears": [
@@ -918,9 +1086,9 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
       2018,
       2020
      ],
-     "source": "2011-cycle map",
-     "note": "Assumed decennial map preceding the current one; this project's data begins in 2016, so its earlier years are outside the checked range.",
-     "verified": false
+     "source": "2015 amended plan (HB 566)",
+     "note": "The legislature redrew 17 House districts in 2015; used from 2016.",
+     "verified": true
     },
     {
      "firstYear": 2022,
@@ -952,6 +1120,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
    "staggered": false,
    "frequency": "All 56 seats every 2 years (no staggering)",
    "electionYears": [
+    2012,
+    2014,
     2016,
     2018,
     2020,
@@ -959,6 +1129,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
     2024
    ],
    "seatsUp": {
+    "2012": 56,
+    "2014": 56,
     "2016": 56,
     "2018": 56,
     "2020": 56,
@@ -968,16 +1140,28 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
    "eras": [
     {
      "firstYear": 2012,
+     "lastYear": 2013,
+     "totalSeats": 56,
+     "electionYears": [
+      2012
+     ],
+     "source": "2011 plan (SB 1EX)",
+     "note": "The 2011 special-session Senate plan, used once. Four districts differ from the plan used from 2014.",
+     "verified": true
+    },
+    {
+     "firstYear": 2014,
      "lastYear": 2021,
      "totalSeats": 56,
      "electionYears": [
+      2014,
       2016,
       2018,
       2020
      ],
-     "source": "2011-cycle map",
-     "note": "Assumed decennial map preceding the current one; this project's data begins in 2016, so its earlier years are outside the checked range.",
-     "verified": false
+     "source": "2011 plan as amended (2014 lines)",
+     "note": "The Senate plan as the legislature amended it after the 2012 election; four districts differ from the 2012 lines.",
+     "verified": true
     },
     {
      "firstYear": 2022,
@@ -1011,6 +1195,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
    "staggered": false,
    "frequency": "All 51 seats every 2 years",
    "electionYears": [
+    2012,
+    2014,
     2016,
     2018,
     2020,
@@ -1018,6 +1204,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
     2024
    ],
    "seatsUp": {
+    "2012": 51,
+    "2014": 51,
     "2016": 51,
     "2018": 51,
     "2020": 51,
@@ -1030,12 +1218,14 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
      "lastYear": 2021,
      "totalSeats": 51,
      "electionYears": [
+      2012,
+      2014,
       2016,
       2018,
       2020
      ],
      "source": "2011-cycle map",
-     "note": "Assumed decennial map preceding the current one; this project's data begins in 2016, so its earlier years are outside the checked range.",
+     "note": "Assumed decennial map preceding the current one; its start year is the ordinary first election of the decade and has not been checked against the enacting instrument.",
      "verified": false
     },
     {
@@ -1058,6 +1248,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
    "staggered": true,
    "frequency": "Staggered: roughly half of 25 seats every 2 years (4-year terms)",
    "electionYears": [
+    2012,
+    2014,
     2016,
     2018,
     2020,
@@ -1065,6 +1257,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
     2024
    ],
    "seatsUp": {
+    "2012": 25,
+    "2014": 13,
     "2016": 14,
     "2018": 13,
     "2020": 14,
@@ -1077,12 +1271,14 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
      "lastYear": 2021,
      "totalSeats": 25,
      "electionYears": [
+      2012,
+      2014,
       2016,
       2018,
       2020
      ],
      "source": "2011-cycle map",
-     "note": "Assumed decennial map preceding the current one; this project's data begins in 2016, so its earlier years are outside the checked range.",
+     "note": "Assumed decennial map preceding the current one; its start year is the ordinary first election of the decade and has not been checked against the enacting instrument.",
      "verified": false
     },
     {
@@ -1107,6 +1303,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
    "staggered": false,
    "frequency": "All 100 seats every 2 years",
    "electionYears": [
+    2012,
+    2014,
     2016,
     2018,
     2020,
@@ -1114,6 +1312,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
     2024
    ],
    "seatsUp": {
+    "2012": 100,
+    "2014": 100,
     "2016": 100,
     "2018": 100,
     "2020": 100,
@@ -1126,12 +1326,14 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
      "lastYear": 2021,
      "totalSeats": 100,
      "electionYears": [
+      2012,
+      2014,
       2016,
       2018,
       2020
      ],
      "source": "2011-cycle map",
-     "note": "Assumed decennial map preceding the current one; this project's data begins in 2016, so its earlier years are outside the checked range.",
+     "note": "Assumed decennial map preceding the current one; its start year is the ordinary first election of the decade and has not been checked against the enacting instrument.",
      "verified": false
     },
     {
@@ -1154,6 +1356,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
    "staggered": true,
    "frequency": "Staggered: half of 50 seats every 2 years (4-year terms)",
    "electionYears": [
+    2012,
+    2014,
     2016,
     2018,
     2020,
@@ -1161,6 +1365,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
     2024
    ],
    "seatsUp": {
+    "2012": 26,
+    "2014": 25,
     "2016": 25,
     "2018": 25,
     "2020": 25,
@@ -1173,12 +1379,14 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
      "lastYear": 2021,
      "totalSeats": 50,
      "electionYears": [
+      2012,
+      2014,
       2016,
       2018,
       2020
      ],
      "source": "2011-cycle map",
-     "note": "Assumed decennial map preceding the current one; this project's data begins in 2016, so its earlier years are outside the checked range.",
+     "note": "Assumed decennial map preceding the current one; its start year is the ordinary first election of the decade and has not been checked against the enacting instrument.",
      "verified": false
     },
     {
@@ -1203,6 +1411,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
    "staggered": false,
    "frequency": "All 70 seats every 2 years (no staggering)",
    "electionYears": [
+    2012,
+    2014,
     2016,
     2018,
     2020,
@@ -1210,6 +1420,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
     2024
    ],
    "seatsUp": {
+    "2012": 70,
+    "2014": 70,
     "2016": 70,
     "2018": 70,
     "2020": 70,
@@ -1222,12 +1434,14 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
      "lastYear": 2021,
      "totalSeats": 70,
      "electionYears": [
+      2012,
+      2014,
       2016,
       2018,
       2020
      ],
      "source": "2011-cycle map",
-     "note": "Assumed decennial map preceding the current one; this project's data begins in 2016, so its earlier years are outside the checked range.",
+     "note": "Assumed decennial map preceding the current one; its start year is the ordinary first election of the decade and has not been checked against the enacting instrument.",
      "verified": false
     },
     {
@@ -1250,6 +1464,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
    "staggered": false,
    "frequency": "All 35 seats every 2 years (no staggering)",
    "electionYears": [
+    2012,
+    2014,
     2016,
     2018,
     2020,
@@ -1257,6 +1473,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
     2024
    ],
    "seatsUp": {
+    "2012": 35,
+    "2014": 35,
     "2016": 35,
     "2018": 35,
     "2020": 35,
@@ -1269,12 +1487,14 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
      "lastYear": 2021,
      "totalSeats": 35,
      "electionYears": [
+      2012,
+      2014,
       2016,
       2018,
       2020
      ],
      "source": "2011-cycle map",
-     "note": "Assumed decennial map preceding the current one; this project's data begins in 2016, so its earlier years are outside the checked range.",
+     "note": "Assumed decennial map preceding the current one; its start year is the ordinary first election of the decade and has not been checked against the enacting instrument.",
      "verified": false
     },
     {
@@ -1299,6 +1519,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
    "staggered": false,
    "frequency": "All 118 seats every 2 years",
    "electionYears": [
+    2012,
+    2014,
     2016,
     2018,
     2020,
@@ -1306,6 +1528,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
     2024
    ],
    "seatsUp": {
+    "2012": 118,
+    "2014": 118,
     "2016": 118,
     "2018": 118,
     "2020": 118,
@@ -1318,12 +1542,14 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
      "lastYear": 2021,
      "totalSeats": 118,
      "electionYears": [
+      2012,
+      2014,
       2016,
       2018,
       2020
      ],
      "source": "2011-cycle map",
-     "note": "Assumed decennial map preceding the current one; this project's data begins in 2016, so its earlier years are outside the checked range.",
+     "note": "Assumed decennial map preceding the current one; its start year is the ordinary first election of the decade and has not been checked against the enacting instrument.",
      "verified": false
     },
     {
@@ -1347,6 +1573,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
    "staggered": true,
    "frequency": "Staggered 2-4-4 term cycles; seats up vary (39 of 59 in 2026)",
    "electionYears": [
+    2012,
+    2014,
     2016,
     2018,
     2020,
@@ -1354,6 +1582,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
     2024
    ],
    "seatsUp": {
+    "2012": 59,
+    "2014": 19,
     "2016": 40,
     "2018": 39,
     "2020": 22,
@@ -1366,12 +1596,14 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
      "lastYear": 2021,
      "totalSeats": 59,
      "electionYears": [
+      2012,
+      2014,
       2016,
       2018,
       2020
      ],
      "source": "2011-cycle map",
-     "note": "Assumed decennial map preceding the current one; this project's data begins in 2016, so its earlier years are outside the checked range.",
+     "note": "Assumed decennial map preceding the current one; its start year is the ordinary first election of the decade and has not been checked against the enacting instrument.",
      "verified": false
     },
     {
@@ -1396,6 +1628,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
    "staggered": false,
    "frequency": "All 100 seats every 2 years",
    "electionYears": [
+    2012,
+    2014,
     2016,
     2018,
     2020,
@@ -1403,6 +1637,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
     2024
    ],
    "seatsUp": {
+    "2012": 100,
+    "2014": 100,
     "2016": 100,
     "2018": 100,
     "2020": 100,
@@ -1415,12 +1651,14 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
      "lastYear": 2021,
      "totalSeats": 100,
      "electionYears": [
+      2012,
+      2014,
       2016,
       2018,
       2020
      ],
      "source": "2011-cycle map",
-     "note": "Assumed decennial map preceding the current one; this project's data begins in 2016, so its earlier years are outside the checked range.",
+     "note": "Assumed decennial map preceding the current one; its start year is the ordinary first election of the decade and has not been checked against the enacting instrument.",
      "verified": false
     },
     {
@@ -1443,6 +1681,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
    "staggered": true,
    "frequency": "Staggered: half of 50 seats every 2 years (4-year terms)",
    "electionYears": [
+    2012,
+    2014,
     2016,
     2018,
     2020,
@@ -1450,6 +1690,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
     2024
    ],
    "seatsUp": {
+    "2012": 25,
+    "2014": 25,
     "2016": 25,
     "2018": 25,
     "2020": 25,
@@ -1462,12 +1704,14 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
      "lastYear": 2021,
      "totalSeats": 50,
      "electionYears": [
+      2012,
+      2014,
       2016,
       2018,
       2020
      ],
      "source": "2011-cycle map",
-     "note": "Assumed decennial map preceding the current one; this project's data begins in 2016, so its earlier years are outside the checked range.",
+     "note": "Assumed decennial map preceding the current one; its start year is the ordinary first election of the decade and has not been checked against the enacting instrument.",
      "verified": false
     },
     {
@@ -1492,6 +1736,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
    "staggered": false,
    "frequency": "All 125 seats every 2 years",
    "electionYears": [
+    2012,
+    2014,
     2016,
     2018,
     2020,
@@ -1499,6 +1745,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
     2024
    ],
    "seatsUp": {
+    "2012": 125,
+    "2014": 125,
     "2016": 125,
     "2018": 125,
     "2020": 125,
@@ -1511,12 +1759,14 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
      "lastYear": 2021,
      "totalSeats": 125,
      "electionYears": [
+      2012,
+      2014,
       2016,
       2018,
       2020
      ],
      "source": "2011-cycle map",
-     "note": "Assumed decennial map preceding the current one; this project's data begins in 2016, so its earlier years are outside the checked range.",
+     "note": "Assumed decennial map preceding the current one; its start year is the ordinary first election of the decade and has not been checked against the enacting instrument.",
      "verified": false
     },
     {
@@ -1539,11 +1789,13 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
    "staggered": false,
    "frequency": "All 40 seats elected together every 4 years, off the governor's cycle",
    "electionYears": [
+    2012,
     2016,
     2020,
     2024
    ],
    "seatsUp": {
+    "2012": 40,
     "2016": 40,
     "2020": 40,
     "2024": 40
@@ -1554,11 +1806,12 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
      "lastYear": 2023,
      "totalSeats": 40,
      "electionYears": [
+      2012,
       2016,
       2020
      ],
      "source": "2011-cycle map",
-     "note": "Assumed decennial map preceding the current one; this project's data begins in 2016, so its earlier years are outside the checked range.",
+     "note": "Assumed decennial map preceding the current one; its start year is the ordinary first election of the decade and has not been checked against the enacting instrument.",
      "verified": false
     },
     {
@@ -1582,6 +1835,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
    "staggered": false,
    "frequency": "All 100 seats every 2 years",
    "electionYears": [
+    2012,
+    2014,
     2016,
     2018,
     2020,
@@ -1589,6 +1844,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
     2024
    ],
    "seatsUp": {
+    "2012": 100,
+    "2014": 100,
     "2016": 100,
     "2018": 100,
     "2020": 100,
@@ -1598,16 +1855,28 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
    "eras": [
     {
      "firstYear": 2012,
+     "lastYear": 2013,
+     "totalSeats": 100,
+     "electionYears": [
+      2012
+     ],
+     "source": "2002 map (2000s districts)",
+     "note": "The 2012 plan (HB 1) was struck down by the Kentucky Supreme Court in February 2012 for population deviations and county splits, so the 2012 election ran on the 2002 districts.",
+     "verified": true
+    },
+    {
+     "firstYear": 2014,
      "lastYear": 2021,
      "totalSeats": 100,
      "electionYears": [
+      2014,
       2016,
       2018,
       2020
      ],
-     "source": "2011-cycle map",
-     "note": "Assumed decennial map preceding the current one; this project's data begins in 2016, so its earlier years are outside the checked range.",
-     "verified": false
+     "source": "2013 plan (HB 1, special session)",
+     "note": "Enacted in an August 2013 special session after the 2012 plan was struck down. The 2012 election was therefore held on the previous decade's districts, and the 2011-cycle map first applied in 2014.",
+     "verified": true
     },
     {
      "firstYear": 2022,
@@ -1629,6 +1898,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
    "staggered": true,
    "frequency": "Staggered: half of 38 seats every 2 years (4-year terms)",
    "electionYears": [
+    2012,
+    2014,
     2016,
     2018,
     2020,
@@ -1636,6 +1907,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
     2024
    ],
    "seatsUp": {
+    "2012": 19,
+    "2014": 19,
     "2016": 19,
     "2018": 19,
     "2020": 19,
@@ -1645,16 +1918,28 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
    "eras": [
     {
      "firstYear": 2012,
+     "lastYear": 2013,
+     "totalSeats": 38,
+     "electionYears": [
+      2012
+     ],
+     "source": "2002 map (2000s districts)",
+     "note": "The 2012 plan (HB 1) was struck down by the Kentucky Supreme Court in February 2012, so the 2012 election ran on the 2002 districts.",
+     "verified": true
+    },
+    {
+     "firstYear": 2014,
      "lastYear": 2021,
      "totalSeats": 38,
      "electionYears": [
+      2014,
       2016,
       2018,
       2020
      ],
-     "source": "2011-cycle map",
-     "note": "Assumed decennial map preceding the current one; this project's data begins in 2016, so its earlier years are outside the checked range.",
-     "verified": false
+     "source": "2013 plan (HB 1, special session)",
+     "note": "Enacted in an August 2013 special session after the 2012 plan was struck down. The 2012 election was therefore held on the previous decade's districts, and the 2011-cycle map first applied in 2014.",
+     "verified": true
     },
     {
      "firstYear": 2022,
@@ -1678,10 +1963,12 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
    "staggered": false,
    "frequency": "All 105 seats elected together every 4 years, concurrent with governor",
    "electionYears": [
+    2015,
     2019,
     2023
    ],
    "seatsUp": {
+    "2015": 105,
     "2019": 105,
     "2023": 105
    },
@@ -1691,10 +1978,11 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
      "lastYear": 2022,
      "totalSeats": 105,
      "electionYears": [
+      2015,
       2019
      ],
      "source": "2011-cycle map",
-     "note": "Assumed decennial map preceding the current one; this project's data begins in 2016, so its earlier years are outside the checked range.",
+     "note": "Assumed decennial map preceding the current one; its start year is the ordinary first election of the decade and has not been checked against the enacting instrument.",
      "verified": false
     },
     {
@@ -1716,10 +2004,12 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
    "staggered": false,
    "frequency": "All 39 seats elected together every 4 years, concurrent with governor",
    "electionYears": [
+    2015,
     2019,
     2023
    ],
    "seatsUp": {
+    "2015": 39,
     "2019": 39,
     "2023": 39
    },
@@ -1729,10 +2019,11 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
      "lastYear": 2022,
      "totalSeats": 39,
      "electionYears": [
+      2015,
       2019
      ],
      "source": "2011-cycle map",
-     "note": "Assumed decennial map preceding the current one; this project's data begins in 2016, so its earlier years are outside the checked range.",
+     "note": "Assumed decennial map preceding the current one; its start year is the ordinary first election of the decade and has not been checked against the enacting instrument.",
      "verified": false
     },
     {
@@ -1756,6 +2047,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
    "staggered": false,
    "frequency": "All 160 seats every 2 years",
    "electionYears": [
+    2012,
+    2014,
     2016,
     2018,
     2020,
@@ -1763,6 +2056,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
     2024
    ],
    "seatsUp": {
+    "2012": 160,
+    "2014": 160,
     "2016": 160,
     "2018": 160,
     "2020": 160,
@@ -1775,12 +2070,14 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
      "lastYear": 2021,
      "totalSeats": 160,
      "electionYears": [
+      2012,
+      2014,
       2016,
       2018,
       2020
      ],
      "source": "2011-cycle map",
-     "note": "Assumed decennial map preceding the current one; this project's data begins in 2016, so its earlier years are outside the checked range.",
+     "note": "Assumed decennial map preceding the current one; its start year is the ordinary first election of the decade and has not been checked against the enacting instrument.",
      "verified": false
     },
     {
@@ -1803,6 +2100,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
    "staggered": false,
    "frequency": "All 40 seats every 2 years",
    "electionYears": [
+    2012,
+    2014,
     2016,
     2018,
     2020,
@@ -1810,6 +2109,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
     2024
    ],
    "seatsUp": {
+    "2012": 40,
+    "2014": 40,
     "2016": 40,
     "2018": 40,
     "2020": 40,
@@ -1822,12 +2123,14 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
      "lastYear": 2021,
      "totalSeats": 40,
      "electionYears": [
+      2012,
+      2014,
       2016,
       2018,
       2020
      ],
      "source": "2011-cycle map",
-     "note": "Assumed decennial map preceding the current one; this project's data begins in 2016, so its earlier years are outside the checked range.",
+     "note": "Assumed decennial map preceding the current one; its start year is the ordinary first election of the decade and has not been checked against the enacting instrument.",
      "verified": false
     },
     {
@@ -1851,10 +2154,12 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
    "staggered": false,
    "frequency": "All 141 seats elected together every 4 years, concurrent with governor",
    "electionYears": [
+    2014,
     2018,
     2022
    ],
    "seatsUp": {
+    "2014": 141,
     "2018": 141,
     "2022": 141
    },
@@ -1864,10 +2169,11 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
      "lastYear": 2021,
      "totalSeats": 141,
      "electionYears": [
+      2014,
       2018
      ],
      "source": "2011-cycle map",
-     "note": "Assumed decennial map preceding the current one; this project's data begins in 2016, so its earlier years are outside the checked range.",
+     "note": "Assumed decennial map preceding the current one; its start year is the ordinary first election of the decade and has not been checked against the enacting instrument.",
      "verified": false
     },
     {
@@ -1889,10 +2195,12 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
    "staggered": false,
    "frequency": "All 47 seats elected together every 4 years, concurrent with governor",
    "electionYears": [
+    2014,
     2018,
     2022
    ],
    "seatsUp": {
+    "2014": 47,
     "2018": 47,
     "2022": 47
    },
@@ -1902,10 +2210,11 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
      "lastYear": 2021,
      "totalSeats": 47,
      "electionYears": [
+      2014,
       2018
      ],
      "source": "2011-cycle map",
-     "note": "Assumed decennial map preceding the current one; this project's data begins in 2016, so its earlier years are outside the checked range.",
+     "note": "Assumed decennial map preceding the current one; its start year is the ordinary first election of the decade and has not been checked against the enacting instrument.",
      "verified": false
     },
     {
@@ -1929,6 +2238,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
    "staggered": false,
    "frequency": "All 151 seats every 2 years",
    "electionYears": [
+    2012,
+    2014,
     2016,
     2018,
     2020,
@@ -1936,6 +2247,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
     2024
    ],
    "seatsUp": {
+    "2012": 151,
+    "2014": 151,
     "2016": 151,
     "2018": 151,
     "2020": 151,
@@ -1945,16 +2258,28 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
    "eras": [
     {
      "firstYear": 2012,
+     "lastYear": 2013,
+     "totalSeats": 151,
+     "electionYears": [
+      2012
+     ],
+     "source": "2003 map (2000s districts)",
+     "note": "Maine redrew its legislature in the third year of the decade until a 2011 constitutional amendment; the 2012 election still used the 2003 districts.",
+     "verified": true
+    },
+    {
+     "firstYear": 2014,
      "lastYear": 2021,
      "totalSeats": 151,
      "electionYears": [
+      2014,
       2016,
       2018,
       2020
      ],
-     "source": "2011-cycle map",
-     "note": "Assumed decennial map preceding the current one; this project's data begins in 2016, so its earlier years are outside the checked range.",
-     "verified": false
+     "source": "2013 apportionment plan",
+     "note": "Enacted in 2013 under the old third-year schedule. The 2012 election was therefore held on the previous decade's districts, and the 2011-cycle map first applied in 2014.",
+     "verified": true
     },
     {
      "firstYear": 2022,
@@ -1976,6 +2301,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
    "staggered": false,
    "frequency": "All 35 seats every 2 years",
    "electionYears": [
+    2012,
+    2014,
     2016,
     2018,
     2020,
@@ -1983,6 +2310,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
     2024
    ],
    "seatsUp": {
+    "2012": 35,
+    "2014": 35,
     "2016": 35,
     "2018": 35,
     "2020": 35,
@@ -1992,16 +2321,28 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
    "eras": [
     {
      "firstYear": 2012,
+     "lastYear": 2013,
+     "totalSeats": 35,
+     "electionYears": [
+      2012
+     ],
+     "source": "2003 map (2000s districts)",
+     "note": "Maine redrew its legislature in the third year of the decade until a 2011 constitutional amendment; the 2012 election still used the 2003 districts.",
+     "verified": true
+    },
+    {
+     "firstYear": 2014,
      "lastYear": 2021,
      "totalSeats": 35,
      "electionYears": [
+      2014,
       2016,
       2018,
       2020
      ],
-     "source": "2011-cycle map",
-     "note": "Assumed decennial map preceding the current one; this project's data begins in 2016, so its earlier years are outside the checked range.",
-     "verified": false
+     "source": "2013 apportionment plan",
+     "note": "Enacted in 2013 under the old third-year schedule. The 2012 election was therefore held on the previous decade's districts, and the 2011-cycle map first applied in 2014.",
+     "verified": true
     },
     {
      "firstYear": 2022,
@@ -2025,6 +2366,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
    "staggered": false,
    "frequency": "All 110 seats every 2 years",
    "electionYears": [
+    2012,
+    2014,
     2016,
     2018,
     2020,
@@ -2032,6 +2375,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
     2024
    ],
    "seatsUp": {
+    "2012": 110,
+    "2014": 110,
     "2016": 110,
     "2018": 110,
     "2020": 110,
@@ -2044,12 +2389,14 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
      "lastYear": 2021,
      "totalSeats": 110,
      "electionYears": [
+      2012,
+      2014,
       2016,
       2018,
       2020
      ],
      "source": "2011-cycle map",
-     "note": "Assumed decennial map preceding the current one; this project's data begins in 2016, so its earlier years are outside the checked range.",
+     "note": "Assumed decennial map preceding the current one; its start year is the ordinary first election of the decade and has not been checked against the enacting instrument.",
      "verified": false
     },
     {
@@ -2082,10 +2429,12 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
    "staggered": false,
    "frequency": "All 38 seats elected together every 4 years, with the governor",
    "electionYears": [
+    2014,
     2018,
     2022
    ],
    "seatsUp": {
+    "2014": 38,
     "2018": 38,
     "2022": 38
    },
@@ -2095,10 +2444,11 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
      "lastYear": 2021,
      "totalSeats": 38,
      "electionYears": [
+      2014,
       2018
      ],
      "source": "2011-cycle map",
-     "note": "Assumed decennial map preceding the current one; this project's data begins in 2016, so its earlier years are outside the checked range.",
+     "note": "Assumed decennial map preceding the current one; its start year is the ordinary first election of the decade and has not been checked against the enacting instrument.",
      "verified": false
     },
     {
@@ -2131,6 +2481,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
    "staggered": false,
    "frequency": "All 134 seats every 2 years",
    "electionYears": [
+    2012,
+    2014,
     2016,
     2018,
     2020,
@@ -2138,6 +2490,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
     2024
    ],
    "seatsUp": {
+    "2012": 134,
+    "2014": 134,
     "2016": 134,
     "2018": 134,
     "2020": 134,
@@ -2150,12 +2504,14 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
      "lastYear": 2021,
      "totalSeats": 134,
      "electionYears": [
+      2012,
+      2014,
       2016,
       2018,
       2020
      ],
      "source": "2011-cycle map",
-     "note": "Assumed decennial map preceding the current one; this project's data begins in 2016, so its earlier years are outside the checked range.",
+     "note": "Assumed decennial map preceding the current one; its start year is the ordinary first election of the decade and has not been checked against the enacting instrument.",
      "verified": false
     },
     {
@@ -2179,11 +2535,13 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
    "staggered": false,
    "frequency": "All together; 4-year terms (2-year after redistricting)",
    "electionYears": [
+    2012,
     2016,
     2020,
     2022
    ],
    "seatsUp": {
+    "2012": 67,
     "2016": 67,
     "2020": 67,
     "2022": 67
@@ -2194,11 +2552,12 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
      "lastYear": 2021,
      "totalSeats": 67,
      "electionYears": [
+      2012,
       2016,
       2020
      ],
      "source": "2011-cycle map",
-     "note": "Assumed decennial map preceding the current one; this project's data begins in 2016, so its earlier years are outside the checked range.",
+     "note": "Assumed decennial map preceding the current one; its start year is the ordinary first election of the decade and has not been checked against the enacting instrument.",
      "verified": false
     },
     {
@@ -2222,6 +2581,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
    "staggered": false,
    "frequency": "All 163 seats every 2 years",
    "electionYears": [
+    2012,
+    2014,
     2016,
     2018,
     2020,
@@ -2229,6 +2590,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
     2024
    ],
    "seatsUp": {
+    "2012": 163,
+    "2014": 163,
     "2016": 163,
     "2018": 163,
     "2020": 163,
@@ -2241,12 +2604,14 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
      "lastYear": 2021,
      "totalSeats": 163,
      "electionYears": [
+      2012,
+      2014,
       2016,
       2018,
       2020
      ],
      "source": "2011-cycle map",
-     "note": "Assumed decennial map preceding the current one; this project's data begins in 2016, so its earlier years are outside the checked range.",
+     "note": "Assumed decennial map preceding the current one; its start year is the ordinary first election of the decade and has not been checked against the enacting instrument.",
      "verified": false
     },
     {
@@ -2268,6 +2633,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
    "staggered": true,
    "frequency": "Staggered: half of 34 seats every 2 years (4-year terms)",
    "electionYears": [
+    2012,
+    2014,
     2016,
     2018,
     2020,
@@ -2275,6 +2642,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
     2024
    ],
    "seatsUp": {
+    "2012": 17,
+    "2014": 17,
     "2016": 17,
     "2018": 17,
     "2020": 17,
@@ -2287,12 +2656,14 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
      "lastYear": 2021,
      "totalSeats": 34,
      "electionYears": [
+      2012,
+      2014,
       2016,
       2018,
       2020
      ],
      "source": "2011-cycle map",
-     "note": "Assumed decennial map preceding the current one; this project's data begins in 2016, so its earlier years are outside the checked range.",
+     "note": "Assumed decennial map preceding the current one; its start year is the ordinary first election of the decade and has not been checked against the enacting instrument.",
      "verified": false
     },
     {
@@ -2317,10 +2688,12 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
    "staggered": false,
    "frequency": "All seats elected together every 4 years (odd-year cycle; next 2027)",
    "electionYears": [
+    2015,
     2019,
     2023
    ],
    "seatsUp": {
+    "2015": 122,
     "2019": 122,
     "2023": 122
    },
@@ -2330,10 +2703,11 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
      "lastYear": 2022,
      "totalSeats": 122,
      "electionYears": [
+      2015,
       2019
      ],
      "source": "2011-cycle map",
-     "note": "Assumed decennial map preceding the current one; this project's data begins in 2016, so its earlier years are outside the checked range.",
+     "note": "Assumed decennial map preceding the current one; its start year is the ordinary first election of the decade and has not been checked against the enacting instrument.",
      "verified": false
     },
     {
@@ -2364,10 +2738,12 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
    "staggered": false,
    "frequency": "All seats elected together every 4 years (odd-year cycle; next 2027)",
    "electionYears": [
+    2015,
     2019,
     2023
    ],
    "seatsUp": {
+    "2015": 52,
     "2019": 52,
     "2023": 52
    },
@@ -2377,10 +2753,11 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
      "lastYear": 2022,
      "totalSeats": 52,
      "electionYears": [
+      2015,
       2019
      ],
      "source": "2011-cycle map",
-     "note": "Assumed decennial map preceding the current one; this project's data begins in 2016, so its earlier years are outside the checked range.",
+     "note": "Assumed decennial map preceding the current one; its start year is the ordinary first election of the decade and has not been checked against the enacting instrument.",
      "verified": false
     },
     {
@@ -2413,6 +2790,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
    "staggered": false,
    "frequency": "All 100 seats every 2 years",
    "electionYears": [
+    2012,
+    2014,
     2016,
     2018,
     2020,
@@ -2420,6 +2799,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
     2024
    ],
    "seatsUp": {
+    "2012": 100,
+    "2014": 100,
     "2016": 100,
     "2018": 100,
     "2020": 100,
@@ -2429,16 +2810,28 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
    "eras": [
     {
      "firstYear": 2012,
+     "lastYear": 2013,
+     "totalSeats": 100,
+     "electionYears": [
+      2012
+     ],
+     "source": "2003 map (2000s districts)",
+     "note": "Montana's commission files its plan after the legislative session that follows the census, so the 2012 election still used the 2003 districts.",
+     "verified": true
+    },
+    {
+     "firstYear": 2014,
      "lastYear": 2021,
      "totalSeats": 100,
      "electionYears": [
+      2014,
       2016,
       2018,
       2020
      ],
-     "source": "2011-cycle map",
-     "note": "Assumed decennial map preceding the current one; this project's data begins in 2016, so its earlier years are outside the checked range.",
-     "verified": false
+     "source": "2013 Districting and Apportionment Commission plan",
+     "note": "Filed in February 2013. The 2012 election was therefore held on the previous decade's districts, and the 2011-cycle map first applied in 2014.",
+     "verified": true
     },
     {
      "firstYear": 2022,
@@ -2470,6 +2863,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
    "staggered": true,
    "frequency": "Staggered: half of 50 seats every 2 years (4-year terms)",
    "electionYears": [
+    2012,
+    2014,
     2016,
     2018,
     2020,
@@ -2477,6 +2872,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
     2024
    ],
    "seatsUp": {
+    "2012": 26,
+    "2014": 25,
     "2016": 25,
     "2018": 25,
     "2020": 25,
@@ -2486,16 +2883,28 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
    "eras": [
     {
      "firstYear": 2012,
+     "lastYear": 2013,
+     "totalSeats": 50,
+     "electionYears": [
+      2012
+     ],
+     "source": "2003 map (2000s districts)",
+     "note": "Montana's commission files its plan after the legislative session that follows the census, so the 2012 election still used the 2003 districts.",
+     "verified": true
+    },
+    {
+     "firstYear": 2014,
      "lastYear": 2021,
      "totalSeats": 50,
      "electionYears": [
+      2014,
       2016,
       2018,
       2020
      ],
-     "source": "2011-cycle map",
-     "note": "Assumed decennial map preceding the current one; this project's data begins in 2016, so its earlier years are outside the checked range.",
-     "verified": false
+     "source": "2013 Districting and Apportionment Commission plan",
+     "note": "Filed in February 2013. The 2012 election was therefore held on the previous decade's districts, and the 2011-cycle map first applied in 2014.",
+     "verified": true
     },
     {
      "firstYear": 2022,
@@ -2529,6 +2938,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
    "staggered": false,
    "frequency": "All 120 seats every 2 years",
    "electionYears": [
+    2012,
+    2014,
     2016,
     2018,
     2020,
@@ -2536,6 +2947,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
     2024
    ],
    "seatsUp": {
+    "2012": 120,
+    "2014": 120,
     "2016": 120,
     "2018": 120,
     "2020": 120,
@@ -2548,10 +2961,12 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
      "lastYear": 2017,
      "totalSeats": 120,
      "electionYears": [
+      2012,
+      2014,
       2016
      ],
      "source": "2011-cycle map",
-     "note": "Assumed decennial map preceding the current one; this project's data begins in 2016, so its earlier years are outside the checked range.",
+     "note": "Assumed decennial map preceding the current one; its start year is the ordinary first election of the decade and has not been checked against the enacting instrument.",
      "verified": false
     },
     {
@@ -2608,6 +3023,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
    "staggered": false,
    "frequency": "All 50 seats every 2 years",
    "electionYears": [
+    2012,
+    2014,
     2016,
     2018,
     2020,
@@ -2615,6 +3032,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
     2024
    ],
    "seatsUp": {
+    "2012": 50,
+    "2014": 50,
     "2016": 50,
     "2018": 50,
     "2020": 50,
@@ -2627,10 +3046,12 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
      "lastYear": 2017,
      "totalSeats": 50,
      "electionYears": [
+      2012,
+      2014,
       2016
      ],
      "source": "2011-cycle map",
-     "note": "Assumed decennial map preceding the current one; this project's data begins in 2016, so its earlier years are outside the checked range.",
+     "note": "Assumed decennial map preceding the current one; its start year is the ordinary first election of the decade and has not been checked against the enacting instrument.",
      "verified": false
     },
     {
@@ -2689,6 +3110,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
    "staggered": true,
    "frequency": "Staggered: roughly half of 94 seats every 2 years (4-year terms)",
    "electionYears": [
+    2012,
+    2014,
     2016,
     2018,
     2020,
@@ -2696,6 +3119,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
     2024
    ],
    "seatsUp": {
+    "2012": 50,
+    "2014": 48,
     "2016": 48,
     "2018": 48,
     "2020": 46,
@@ -2708,12 +3133,14 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
      "lastYear": 2021,
      "totalSeats": 94,
      "electionYears": [
+      2012,
+      2014,
       2016,
       2018,
       2020
      ],
      "source": "2011-cycle map",
-     "note": "Assumed decennial map preceding the current one; this project's data begins in 2016, so its earlier years are outside the checked range.",
+     "note": "Assumed decennial map preceding the current one; its start year is the ordinary first election of the decade and has not been checked against the enacting instrument.",
      "verified": false
     },
     {
@@ -2746,6 +3173,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
    "staggered": true,
    "frequency": "Staggered: ~23-24 of 47 seats every 2 years (4-year terms)",
    "electionYears": [
+    2012,
+    2014,
     2016,
     2018,
     2020,
@@ -2753,6 +3182,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
     2024
    ],
    "seatsUp": {
+    "2012": 25,
+    "2014": 24,
     "2016": 23,
     "2018": 24,
     "2020": 23,
@@ -2765,12 +3196,14 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
      "lastYear": 2021,
      "totalSeats": 47,
      "electionYears": [
+      2012,
+      2014,
       2016,
       2018,
       2020
      ],
      "source": "2011-cycle map",
-     "note": "Assumed decennial map preceding the current one; this project's data begins in 2016, so its earlier years are outside the checked range.",
+     "note": "Assumed decennial map preceding the current one; its start year is the ordinary first election of the decade and has not been checked against the enacting instrument.",
      "verified": false
     },
     {
@@ -2795,6 +3228,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
    "staggered": true,
    "frequency": "Staggered: roughly half of 49 seats every 2 years (4-year terms)",
    "electionYears": [
+    2012,
+    2014,
     2016,
     2018,
     2020,
@@ -2802,6 +3237,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
     2024
    ],
    "seatsUp": {
+    "2012": 25,
+    "2014": 24,
     "2016": 25,
     "2018": 24,
     "2020": 25,
@@ -2814,12 +3251,14 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
      "lastYear": 2021,
      "totalSeats": 49,
      "electionYears": [
+      2012,
+      2014,
       2016,
       2018,
       2020
      ],
      "source": "2011-cycle map",
-     "note": "Assumed decennial map preceding the current one; this project's data begins in 2016, so its earlier years are outside the checked range.",
+     "note": "Assumed decennial map preceding the current one; its start year is the ordinary first election of the decade and has not been checked against the enacting instrument.",
      "verified": false
     },
     {
@@ -2844,6 +3283,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
    "staggered": false,
    "frequency": "All 400 seats every 2 years",
    "electionYears": [
+    2012,
+    2014,
     2016,
     2018,
     2020,
@@ -2851,6 +3292,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
     2024
    ],
    "seatsUp": {
+    "2012": 400,
+    "2014": 400,
     "2016": 400,
     "2018": 400,
     "2020": 400,
@@ -2863,12 +3306,14 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
      "lastYear": 2021,
      "totalSeats": 400,
      "electionYears": [
+      2012,
+      2014,
       2016,
       2018,
       2020
      ],
      "source": "2011-cycle map",
-     "note": "Assumed decennial map preceding the current one; this project's data begins in 2016, so its earlier years are outside the checked range.",
+     "note": "Assumed decennial map preceding the current one; its start year is the ordinary first election of the decade and has not been checked against the enacting instrument.",
      "verified": false
     },
     {
@@ -2891,6 +3336,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
    "staggered": false,
    "frequency": "All 24 seats every 2 years",
    "electionYears": [
+    2012,
+    2014,
     2016,
     2018,
     2020,
@@ -2898,6 +3345,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
     2024
    ],
    "seatsUp": {
+    "2012": 24,
+    "2014": 24,
     "2016": 24,
     "2018": 24,
     "2020": 24,
@@ -2910,12 +3359,14 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
      "lastYear": 2021,
      "totalSeats": 24,
      "electionYears": [
+      2012,
+      2014,
       2016,
       2018,
       2020
      ],
      "source": "2011-cycle map",
-     "note": "Assumed decennial map preceding the current one; this project's data begins in 2016, so its earlier years are outside the checked range.",
+     "note": "Assumed decennial map preceding the current one; its start year is the ordinary first election of the decade and has not been checked against the enacting instrument.",
      "verified": false
     },
     {
@@ -2939,6 +3390,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
    "staggered": false,
    "frequency": "All 80 seats every 2 years (odd-year elections)",
    "electionYears": [
+    2013,
+    2015,
     2017,
     2019,
     2021,
@@ -2946,6 +3399,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
     2025
    ],
    "seatsUp": {
+    "2013": 80,
+    "2015": 80,
     "2017": 80,
     "2019": 80,
     "2021": 80,
@@ -2958,12 +3413,14 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
      "lastYear": 2022,
      "totalSeats": 80,
      "electionYears": [
+      2013,
+      2015,
       2017,
       2019,
       2021
      ],
      "source": "2011-cycle map",
-     "note": "Assumed decennial map preceding the current one; this project's data begins in 2016, so its earlier years are outside the checked range.",
+     "note": "Assumed decennial map preceding the current one; its start year is the ordinary first election of the decade and has not been checked against the enacting instrument.",
      "verified": false
     },
     {
@@ -2987,11 +3444,13 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
    "staggered": false,
    "frequency": "All 40 seats together in odd years, 2-4-4 decade cycle (next 2027)",
    "electionYears": [
+    2013,
     2017,
     2021,
     2023
    ],
    "seatsUp": {
+    "2013": 40,
     "2017": 40,
     "2021": 40,
     "2023": 40
@@ -3002,11 +3461,12 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
      "lastYear": 2022,
      "totalSeats": 40,
      "electionYears": [
+      2013,
       2017,
       2021
      ],
      "source": "2011-cycle map",
-     "note": "Assumed decennial map preceding the current one; this project's data begins in 2016, so its earlier years are outside the checked range.",
+     "note": "Assumed decennial map preceding the current one; its start year is the ordinary first election of the decade and has not been checked against the enacting instrument.",
      "verified": false
     },
     {
@@ -3030,6 +3490,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
    "staggered": false,
    "frequency": "All 70 seats every 2 years",
    "electionYears": [
+    2012,
+    2014,
     2016,
     2018,
     2020,
@@ -3037,6 +3499,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
     2024
    ],
    "seatsUp": {
+    "2012": 70,
+    "2014": 70,
     "2016": 70,
     "2018": 70,
     "2020": 70,
@@ -3049,12 +3513,14 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
      "lastYear": 2021,
      "totalSeats": 70,
      "electionYears": [
+      2012,
+      2014,
       2016,
       2018,
       2020
      ],
      "source": "2011-cycle map",
-     "note": "Assumed decennial map preceding the current one; this project's data begins in 2016, so its earlier years are outside the checked range.",
+     "note": "Assumed decennial map preceding the current one; its start year is the ordinary first election of the decade and has not been checked against the enacting instrument.",
      "verified": false
     },
     {
@@ -3077,11 +3543,13 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
    "staggered": false,
    "frequency": "All 42 seats elected together every 4 years",
    "electionYears": [
+    2012,
     2016,
     2020,
     2024
    ],
    "seatsUp": {
+    "2012": 42,
     "2016": 42,
     "2020": 42,
     "2024": 42
@@ -3092,11 +3560,12 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
      "lastYear": 2023,
      "totalSeats": 42,
      "electionYears": [
+      2012,
       2016,
       2020
      ],
      "source": "2011-cycle map",
-     "note": "Assumed decennial map preceding the current one; this project's data begins in 2016, so its earlier years are outside the checked range.",
+     "note": "Assumed decennial map preceding the current one; its start year is the ordinary first election of the decade and has not been checked against the enacting instrument.",
      "verified": false
     },
     {
@@ -3120,6 +3589,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
    "staggered": false,
    "frequency": "All 42 seats every 2 years",
    "electionYears": [
+    2012,
+    2014,
     2016,
     2018,
     2020,
@@ -3127,6 +3598,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
     2024
    ],
    "seatsUp": {
+    "2012": 42,
+    "2014": 42,
     "2016": 42,
     "2018": 42,
     "2020": 42,
@@ -3139,12 +3612,14 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
      "lastYear": 2021,
      "totalSeats": 42,
      "electionYears": [
+      2012,
+      2014,
       2016,
       2018,
       2020
      ],
      "source": "2011-cycle map",
-     "note": "Assumed decennial map preceding the current one; this project's data begins in 2016, so its earlier years are outside the checked range.",
+     "note": "Assumed decennial map preceding the current one; its start year is the ordinary first election of the decade and has not been checked against the enacting instrument.",
      "verified": false
     },
     {
@@ -3167,6 +3642,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
    "staggered": true,
    "frequency": "Staggered: half of 21 seats every 2 years (4-year terms)",
    "electionYears": [
+    2012,
+    2014,
     2016,
     2018,
     2020,
@@ -3174,6 +3651,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
     2024
    ],
    "seatsUp": {
+    "2012": 12,
+    "2014": 11,
     "2016": 11,
     "2018": 11,
     "2020": 10,
@@ -3186,12 +3665,14 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
      "lastYear": 2021,
      "totalSeats": 21,
      "electionYears": [
+      2012,
+      2014,
       2016,
       2018,
       2020
      ],
      "source": "2011-cycle map",
-     "note": "Assumed decennial map preceding the current one; this project's data begins in 2016, so its earlier years are outside the checked range.",
+     "note": "Assumed decennial map preceding the current one; its start year is the ordinary first election of the decade and has not been checked against the enacting instrument.",
      "verified": false
     },
     {
@@ -3216,6 +3697,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
    "staggered": false,
    "frequency": "All 150 seats every 2 years",
    "electionYears": [
+    2012,
+    2014,
     2016,
     2018,
     2020,
@@ -3223,6 +3706,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
     2024
    ],
    "seatsUp": {
+    "2012": 150,
+    "2014": 150,
     "2016": 150,
     "2018": 150,
     "2020": 150,
@@ -3235,12 +3720,14 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
      "lastYear": 2021,
      "totalSeats": 150,
      "electionYears": [
+      2012,
+      2014,
       2016,
       2018,
       2020
      ],
      "source": "2011-cycle map",
-     "note": "Assumed decennial map preceding the current one; this project's data begins in 2016, so its earlier years are outside the checked range.",
+     "note": "Assumed decennial map preceding the current one; its start year is the ordinary first election of the decade and has not been checked against the enacting instrument.",
      "verified": false
     },
     {
@@ -3273,6 +3760,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
    "staggered": false,
    "frequency": "All 63 seats every 2 years",
    "electionYears": [
+    2012,
+    2014,
     2016,
     2018,
     2020,
@@ -3280,6 +3769,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
     2024
    ],
    "seatsUp": {
+    "2012": 63,
+    "2014": 63,
     "2016": 63,
     "2018": 63,
     "2020": 63,
@@ -3292,12 +3783,14 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
      "lastYear": 2021,
      "totalSeats": 63,
      "electionYears": [
+      2012,
+      2014,
       2016,
       2018,
       2020
      ],
      "source": "2011-cycle map",
-     "note": "Assumed decennial map preceding the current one; this project's data begins in 2016, so its earlier years are outside the checked range.",
+     "note": "Assumed decennial map preceding the current one; its start year is the ordinary first election of the decade and has not been checked against the enacting instrument.",
      "verified": false
     },
     {
@@ -3322,6 +3815,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
    "staggered": false,
    "frequency": "All 99 seats every 2 years",
    "electionYears": [
+    2012,
+    2014,
     2016,
     2018,
     2020,
@@ -3329,6 +3824,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
     2024
    ],
    "seatsUp": {
+    "2012": 99,
+    "2014": 99,
     "2016": 99,
     "2018": 99,
     "2020": 99,
@@ -3341,12 +3838,14 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
      "lastYear": 2021,
      "totalSeats": 99,
      "electionYears": [
+      2012,
+      2014,
       2016,
       2018,
       2020
      ],
      "source": "2011-cycle map",
-     "note": "Assumed decennial map preceding the current one; this project's data begins in 2016, so its earlier years are outside the checked range.",
+     "note": "Assumed decennial map preceding the current one; its start year is the ordinary first election of the decade and has not been checked against the enacting instrument.",
      "verified": false
     },
     {
@@ -3379,6 +3878,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
    "staggered": true,
    "frequency": "Staggered: half of 33 seats every 2 years (4-year terms)",
    "electionYears": [
+    2012,
+    2014,
     2016,
     2018,
     2020,
@@ -3386,6 +3887,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
     2024
    ],
    "seatsUp": {
+    "2012": 18,
+    "2014": 17,
     "2016": 16,
     "2018": 17,
     "2020": 16,
@@ -3398,12 +3901,14 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
      "lastYear": 2021,
      "totalSeats": 33,
      "electionYears": [
+      2012,
+      2014,
       2016,
       2018,
       2020
      ],
      "source": "2011-cycle map",
-     "note": "Assumed decennial map preceding the current one; this project's data begins in 2016, so its earlier years are outside the checked range.",
+     "note": "Assumed decennial map preceding the current one; its start year is the ordinary first election of the decade and has not been checked against the enacting instrument.",
      "verified": false
     },
     {
@@ -3438,6 +3943,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
    "staggered": false,
    "frequency": "All 101 seats every 2 years",
    "electionYears": [
+    2012,
+    2014,
     2016,
     2018,
     2020,
@@ -3445,6 +3952,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
     2024
    ],
    "seatsUp": {
+    "2012": 101,
+    "2014": 101,
     "2016": 101,
     "2018": 101,
     "2020": 101,
@@ -3457,12 +3966,14 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
      "lastYear": 2021,
      "totalSeats": 101,
      "electionYears": [
+      2012,
+      2014,
       2016,
       2018,
       2020
      ],
      "source": "2011-cycle map",
-     "note": "Assumed decennial map preceding the current one; this project's data begins in 2016, so its earlier years are outside the checked range.",
+     "note": "Assumed decennial map preceding the current one; its start year is the ordinary first election of the decade and has not been checked against the enacting instrument.",
      "verified": false
     },
     {
@@ -3485,6 +3996,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
    "staggered": true,
    "frequency": "Staggered: half of 48 seats every 2 years (4-year terms)",
    "electionYears": [
+    2012,
+    2014,
     2016,
     2018,
     2020,
@@ -3492,6 +4005,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
     2024
    ],
    "seatsUp": {
+    "2012": 24,
+    "2014": 25,
     "2016": 25,
     "2018": 24,
     "2020": 25,
@@ -3504,12 +4019,14 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
      "lastYear": 2021,
      "totalSeats": 48,
      "electionYears": [
+      2012,
+      2014,
       2016,
       2018,
       2020
      ],
      "source": "2011-cycle map",
-     "note": "Assumed decennial map preceding the current one; this project's data begins in 2016, so its earlier years are outside the checked range.",
+     "note": "Assumed decennial map preceding the current one; its start year is the ordinary first election of the decade and has not been checked against the enacting instrument.",
      "verified": false
     },
     {
@@ -3533,6 +4050,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
    "staggered": false,
    "frequency": "All 60 seats every 2 years",
    "electionYears": [
+    2012,
+    2014,
     2016,
     2018,
     2020,
@@ -3540,6 +4059,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
     2024
    ],
    "seatsUp": {
+    "2012": 60,
+    "2014": 60,
     "2016": 60,
     "2018": 60,
     "2020": 60,
@@ -3552,12 +4073,14 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
      "lastYear": 2021,
      "totalSeats": 60,
      "electionYears": [
+      2012,
+      2014,
       2016,
       2018,
       2020
      ],
      "source": "2011-cycle map",
-     "note": "Assumed decennial map preceding the current one; this project's data begins in 2016, so its earlier years are outside the checked range.",
+     "note": "Assumed decennial map preceding the current one; its start year is the ordinary first election of the decade and has not been checked against the enacting instrument.",
      "verified": false
     },
     {
@@ -3580,6 +4103,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
    "staggered": true,
    "frequency": "Staggered: half of 30 seats every 2 years (4-year terms)",
    "electionYears": [
+    2012,
+    2014,
     2016,
     2018,
     2020,
@@ -3587,6 +4112,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
     2024
    ],
    "seatsUp": {
+    "2012": 16,
+    "2014": 16,
     "2016": 16,
     "2018": 17,
     "2020": 16,
@@ -3599,12 +4126,14 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
      "lastYear": 2021,
      "totalSeats": 30,
      "electionYears": [
+      2012,
+      2014,
       2016,
       2018,
       2020
      ],
      "source": "2011-cycle map",
-     "note": "Assumed decennial map preceding the current one; this project's data begins in 2016, so its earlier years are outside the checked range.",
+     "note": "Assumed decennial map preceding the current one; its start year is the ordinary first election of the decade and has not been checked against the enacting instrument.",
      "verified": false
     },
     {
@@ -3629,6 +4158,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
    "staggered": false,
    "frequency": "All 203 seats every 2 years",
    "electionYears": [
+    2012,
+    2014,
     2016,
     2018,
     2020,
@@ -3636,6 +4167,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
     2024
    ],
    "seatsUp": {
+    "2012": 203,
+    "2014": 203,
     "2016": 203,
     "2018": 203,
     "2020": 203,
@@ -3645,16 +4178,28 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
    "eras": [
     {
      "firstYear": 2012,
+     "lastYear": 2013,
+     "totalSeats": 203,
+     "electionYears": [
+      2012
+     ],
+     "source": "2001 map (2000s districts)",
+     "note": "The Pennsylvania Supreme Court rejected the 2011 Legislative Reapportionment Commission plan in January 2012 (Holt v. LRC), so the 2012 election ran on the 2001 districts.",
+     "verified": true
+    },
+    {
+     "firstYear": 2014,
      "lastYear": 2021,
      "totalSeats": 203,
      "electionYears": [
+      2014,
       2016,
       2018,
       2020
      ],
-     "source": "2011-cycle map",
-     "note": "Assumed decennial map preceding the current one; this project's data begins in 2016, so its earlier years are outside the checked range.",
-     "verified": false
+     "source": "2012 Legislative Reapportionment Commission final plan",
+     "note": "The commission's revised plan was upheld in May 2013. The 2012 election was therefore held on the previous decade's districts, and the 2011-cycle map first applied in 2014.",
+     "verified": true
     },
     {
      "firstYear": 2022,
@@ -3676,6 +4221,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
    "staggered": true,
    "frequency": "Staggered: half of 50 seats every 2 years (4-year terms)",
    "electionYears": [
+    2012,
+    2014,
     2016,
     2018,
     2020,
@@ -3683,6 +4230,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
     2024
    ],
    "seatsUp": {
+    "2012": 25,
+    "2014": 25,
     "2016": 25,
     "2018": 25,
     "2020": 25,
@@ -3692,16 +4241,28 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
    "eras": [
     {
      "firstYear": 2012,
+     "lastYear": 2013,
+     "totalSeats": 50,
+     "electionYears": [
+      2012
+     ],
+     "source": "2001 map (2000s districts)",
+     "note": "The Pennsylvania Supreme Court rejected the 2011 Legislative Reapportionment Commission plan in January 2012 (Holt v. LRC), so the 2012 election ran on the 2001 districts.",
+     "verified": true
+    },
+    {
+     "firstYear": 2014,
      "lastYear": 2021,
      "totalSeats": 50,
      "electionYears": [
+      2014,
       2016,
       2018,
       2020
      ],
-     "source": "2011-cycle map",
-     "note": "Assumed decennial map preceding the current one; this project's data begins in 2016, so its earlier years are outside the checked range.",
-     "verified": false
+     "source": "2012 Legislative Reapportionment Commission final plan",
+     "note": "The commission's revised plan was upheld in May 2013. The 2012 election was therefore held on the previous decade's districts, and the 2011-cycle map first applied in 2014.",
+     "verified": true
     },
     {
      "firstYear": 2022,
@@ -3725,6 +4286,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
    "staggered": false,
    "frequency": "All 75 seats every 2 years",
    "electionYears": [
+    2012,
+    2014,
     2016,
     2018,
     2020,
@@ -3732,6 +4295,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
     2024
    ],
    "seatsUp": {
+    "2012": 75,
+    "2014": 75,
     "2016": 75,
     "2018": 75,
     "2020": 75,
@@ -3744,12 +4309,14 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
      "lastYear": 2021,
      "totalSeats": 75,
      "electionYears": [
+      2012,
+      2014,
       2016,
       2018,
       2020
      ],
      "source": "2011-cycle map",
-     "note": "Assumed decennial map preceding the current one; this project's data begins in 2016, so its earlier years are outside the checked range.",
+     "note": "Assumed decennial map preceding the current one; its start year is the ordinary first election of the decade and has not been checked against the enacting instrument.",
      "verified": false
     },
     {
@@ -3772,6 +4339,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
    "staggered": false,
    "frequency": "All 38 seats every 2 years",
    "electionYears": [
+    2012,
+    2014,
     2016,
     2018,
     2020,
@@ -3779,6 +4348,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
     2024
    ],
    "seatsUp": {
+    "2012": 38,
+    "2014": 38,
     "2016": 38,
     "2018": 38,
     "2020": 38,
@@ -3791,12 +4362,14 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
      "lastYear": 2021,
      "totalSeats": 38,
      "electionYears": [
+      2012,
+      2014,
       2016,
       2018,
       2020
      ],
      "source": "2011-cycle map",
-     "note": "Assumed decennial map preceding the current one; this project's data begins in 2016, so its earlier years are outside the checked range.",
+     "note": "Assumed decennial map preceding the current one; its start year is the ordinary first election of the decade and has not been checked against the enacting instrument.",
      "verified": false
     },
     {
@@ -3821,6 +4394,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
    "staggered": false,
    "frequency": "All 124 seats every 2 years, concurrent with US House elections",
    "electionYears": [
+    2012,
+    2014,
     2016,
     2018,
     2020,
@@ -3828,6 +4403,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
     2024
    ],
    "seatsUp": {
+    "2012": 124,
+    "2014": 124,
     "2016": 124,
     "2018": 124,
     "2020": 124,
@@ -3840,12 +4417,14 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
      "lastYear": 2021,
      "totalSeats": 124,
      "electionYears": [
+      2012,
+      2014,
       2016,
       2018,
       2020
      ],
      "source": "2011-cycle map",
-     "note": "Assumed decennial map preceding the current one; this project's data begins in 2016, so its earlier years are outside the checked range.",
+     "note": "Assumed decennial map preceding the current one; its start year is the ordinary first election of the decade and has not been checked against the enacting instrument.",
      "verified": false
     },
     {
@@ -3878,11 +4457,13 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
    "staggered": false,
    "frequency": "All 46 seats elected together every 4 years (presidential-election years)",
    "electionYears": [
+    2012,
     2016,
     2020,
     2024
    ],
    "seatsUp": {
+    "2012": 46,
     "2016": 46,
     "2020": 46,
     "2024": 46
@@ -3893,11 +4474,12 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
      "lastYear": 2023,
      "totalSeats": 46,
      "electionYears": [
+      2012,
       2016,
       2020
      ],
      "source": "2011-cycle map",
-     "note": "Assumed decennial map preceding the current one; this project's data begins in 2016, so its earlier years are outside the checked range.",
+     "note": "Assumed decennial map preceding the current one; its start year is the ordinary first election of the decade and has not been checked against the enacting instrument.",
      "verified": false
     },
     {
@@ -3921,6 +4503,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
    "staggered": false,
    "frequency": "All 70 seats every 2 years (no staggering)",
    "electionYears": [
+    2012,
+    2014,
     2016,
     2018,
     2020,
@@ -3928,6 +4512,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
     2024
    ],
    "seatsUp": {
+    "2012": 70,
+    "2014": 70,
     "2016": 70,
     "2018": 70,
     "2020": 70,
@@ -3940,12 +4526,14 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
      "lastYear": 2021,
      "totalSeats": 70,
      "electionYears": [
+      2012,
+      2014,
       2016,
       2018,
       2020
      ],
      "source": "2011-cycle map",
-     "note": "Assumed decennial map preceding the current one; this project's data begins in 2016, so its earlier years are outside the checked range.",
+     "note": "Assumed decennial map preceding the current one; its start year is the ordinary first election of the decade and has not been checked against the enacting instrument.",
      "verified": false
     },
     {
@@ -3968,6 +4556,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
    "staggered": false,
    "frequency": "All 35 seats every 2 years (no staggering)",
    "electionYears": [
+    2012,
+    2014,
     2016,
     2018,
     2020,
@@ -3975,6 +4565,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
     2024
    ],
    "seatsUp": {
+    "2012": 35,
+    "2014": 35,
     "2016": 35,
     "2018": 35,
     "2020": 35,
@@ -3987,12 +4579,14 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
      "lastYear": 2021,
      "totalSeats": 35,
      "electionYears": [
+      2012,
+      2014,
       2016,
       2018,
       2020
      ],
      "source": "2011-cycle map",
-     "note": "Assumed decennial map preceding the current one; this project's data begins in 2016, so its earlier years are outside the checked range.",
+     "note": "Assumed decennial map preceding the current one; its start year is the ordinary first election of the decade and has not been checked against the enacting instrument.",
      "verified": false
     },
     {
@@ -4017,6 +4611,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
    "staggered": false,
    "frequency": "All 99 seats every 2 years",
    "electionYears": [
+    2012,
+    2014,
     2016,
     2018,
     2020,
@@ -4024,6 +4620,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
     2024
    ],
    "seatsUp": {
+    "2012": 99,
+    "2014": 99,
     "2016": 99,
     "2018": 99,
     "2020": 99,
@@ -4036,12 +4634,14 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
      "lastYear": 2021,
      "totalSeats": 99,
      "electionYears": [
+      2012,
+      2014,
       2016,
       2018,
       2020
      ],
      "source": "2011-cycle map",
-     "note": "Assumed decennial map preceding the current one; this project's data begins in 2016, so its earlier years are outside the checked range.",
+     "note": "Assumed decennial map preceding the current one; its start year is the ordinary first election of the decade and has not been checked against the enacting instrument.",
      "verified": false
     },
     {
@@ -4064,6 +4664,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
    "staggered": true,
    "frequency": "Staggered: ~16-17 of 33 seats every 2 years (4-year terms)",
    "electionYears": [
+    2012,
+    2014,
     2016,
     2018,
     2020,
@@ -4071,6 +4673,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
     2024
    ],
    "seatsUp": {
+    "2012": 16,
+    "2014": 18,
     "2016": 16,
     "2018": 18,
     "2020": 16,
@@ -4083,12 +4687,14 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
      "lastYear": 2021,
      "totalSeats": 33,
      "electionYears": [
+      2012,
+      2014,
       2016,
       2018,
       2020
      ],
      "source": "2011-cycle map",
-     "note": "Assumed decennial map preceding the current one; this project's data begins in 2016, so its earlier years are outside the checked range.",
+     "note": "Assumed decennial map preceding the current one; its start year is the ordinary first election of the decade and has not been checked against the enacting instrument.",
      "verified": false
     },
     {
@@ -4113,6 +4719,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
    "staggered": false,
    "frequency": "All 150 seats every 2 years (no staggering)",
    "electionYears": [
+    2012,
+    2014,
     2016,
     2018,
     2020,
@@ -4120,6 +4728,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
     2024
    ],
    "seatsUp": {
+    "2012": 150,
+    "2014": 150,
     "2016": 150,
     "2018": 150,
     "2020": 150,
@@ -4129,16 +4739,28 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
    "eras": [
     {
      "firstYear": 2012,
+     "lastYear": 2013,
+     "totalSeats": 150,
+     "electionYears": [
+      2012
+     ],
+     "source": "Court interim plan H309",
+     "note": "A federal court in San Antonio drew an interim House plan for the 2012 election while the legislature's 2011 plan awaited preclearance. Eleven districts differ from the plan used afterwards.",
+     "verified": true
+    },
+    {
+     "firstYear": 2014,
      "lastYear": 2021,
      "totalSeats": 150,
      "electionYears": [
+      2014,
       2016,
       2018,
       2020
      ],
-     "source": "2011-cycle map",
-     "note": "Assumed decennial map preceding the current one; this project's data begins in 2016, so its earlier years are outside the checked range.",
-     "verified": false
+     "source": "2013 plan H358",
+     "note": "The legislature adopted the court's interim plan with small changes in a 2013 special session; used from 2014.",
+     "verified": true
     },
     {
      "firstYear": 2022,
@@ -4160,6 +4782,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
    "staggered": true,
    "frequency": "Staggered: half of 31 seats every 2 years (4-year terms)",
    "electionYears": [
+    2012,
+    2014,
     2016,
     2018,
     2020,
@@ -4167,6 +4791,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
     2024
    ],
    "seatsUp": {
+    "2012": 31,
+    "2014": 15,
     "2016": 16,
     "2018": 15,
     "2020": 16,
@@ -4179,12 +4805,14 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
      "lastYear": 2021,
      "totalSeats": 31,
      "electionYears": [
+      2012,
+      2014,
       2016,
       2018,
       2020
      ],
      "source": "2011-cycle map",
-     "note": "Assumed decennial map preceding the current one; this project's data begins in 2016, so its earlier years are outside the checked range.",
+     "note": "Assumed decennial map preceding the current one; its start year is the ordinary first election of the decade and has not been checked against the enacting instrument.",
      "verified": false
     },
     {
@@ -4209,6 +4837,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
    "staggered": false,
    "frequency": "All 75 seats every 2 years",
    "electionYears": [
+    2012,
+    2014,
     2016,
     2018,
     2020,
@@ -4216,6 +4846,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
     2024
    ],
    "seatsUp": {
+    "2012": 75,
+    "2014": 75,
     "2016": 75,
     "2018": 75,
     "2020": 75,
@@ -4228,12 +4860,14 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
      "lastYear": 2021,
      "totalSeats": 75,
      "electionYears": [
+      2012,
+      2014,
       2016,
       2018,
       2020
      ],
      "source": "2011-cycle map",
-     "note": "Assumed decennial map preceding the current one; this project's data begins in 2016, so its earlier years are outside the checked range.",
+     "note": "Assumed decennial map preceding the current one; its start year is the ordinary first election of the decade and has not been checked against the enacting instrument.",
      "verified": false
     },
     {
@@ -4256,6 +4890,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
    "staggered": true,
    "frequency": "Staggered: half of 29 seats every 2 years (4-year terms)",
    "electionYears": [
+    2012,
+    2014,
     2016,
     2018,
     2020,
@@ -4263,6 +4899,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
     2024
    ],
    "seatsUp": {
+    "2012": 16,
+    "2014": 14,
     "2016": 15,
     "2018": 15,
     "2020": 15,
@@ -4275,12 +4913,14 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
      "lastYear": 2021,
      "totalSeats": 29,
      "electionYears": [
+      2012,
+      2014,
       2016,
       2018,
       2020
      ],
      "source": "2011-cycle map",
-     "note": "Assumed decennial map preceding the current one; this project's data begins in 2016, so its earlier years are outside the checked range.",
+     "note": "Assumed decennial map preceding the current one; its start year is the ordinary first election of the decade and has not been checked against the enacting instrument.",
      "verified": false
     },
     {
@@ -4305,6 +4945,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
    "staggered": false,
    "frequency": "All 100 seats every 2 years (odd-year elections)",
    "electionYears": [
+    2013,
+    2015,
     2017,
     2019,
     2021,
@@ -4312,6 +4954,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
     2025
    ],
    "seatsUp": {
+    "2013": 100,
+    "2015": 100,
     "2017": 100,
     "2019": 100,
     "2021": 100,
@@ -4324,10 +4968,12 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
      "lastYear": 2018,
      "totalSeats": 100,
      "electionYears": [
+      2013,
+      2015,
       2017
      ],
      "source": "2011-cycle map",
-     "note": "Assumed decennial map preceding the current one; this project's data begins in 2016, so its earlier years are outside the checked range.",
+     "note": "Assumed decennial map preceding the current one; its start year is the ordinary first election of the decade and has not been checked against the enacting instrument.",
      "verified": false
     },
     {
@@ -4363,10 +5009,12 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
    "staggered": false,
    "frequency": "All 40 seats elected together every 4 years (not staggered)",
    "electionYears": [
+    2015,
     2019,
     2023
    ],
    "seatsUp": {
+    "2015": 40,
     "2019": 40,
     "2023": 40
    },
@@ -4376,10 +5024,11 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
      "lastYear": 2022,
      "totalSeats": 40,
      "electionYears": [
+      2015,
       2019
      ],
      "source": "2011-cycle map",
-     "note": "Assumed decennial map preceding the current one; this project's data begins in 2016, so its earlier years are outside the checked range.",
+     "note": "Assumed decennial map preceding the current one; its start year is the ordinary first election of the decade and has not been checked against the enacting instrument.",
      "verified": false
     },
     {
@@ -4403,6 +5052,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
    "staggered": false,
    "frequency": "All 150 seats every 2 years (no staggering)",
    "electionYears": [
+    2012,
+    2014,
     2016,
     2018,
     2020,
@@ -4410,6 +5061,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
     2024
    ],
    "seatsUp": {
+    "2012": 150,
+    "2014": 150,
     "2016": 150,
     "2018": 150,
     "2020": 150,
@@ -4422,12 +5075,14 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
      "lastYear": 2021,
      "totalSeats": 150,
      "electionYears": [
+      2012,
+      2014,
       2016,
       2018,
       2020
      ],
      "source": "2011-cycle map",
-     "note": "Assumed decennial map preceding the current one; this project's data begins in 2016, so its earlier years are outside the checked range.",
+     "note": "Assumed decennial map preceding the current one; its start year is the ordinary first election of the decade and has not been checked against the enacting instrument.",
      "verified": false
     },
     {
@@ -4450,6 +5105,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
    "staggered": false,
    "frequency": "All 30 seats every 2 years (no staggering)",
    "electionYears": [
+    2012,
+    2014,
     2016,
     2018,
     2020,
@@ -4457,6 +5114,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
     2024
    ],
    "seatsUp": {
+    "2012": 30,
+    "2014": 30,
     "2016": 30,
     "2018": 30,
     "2020": 30,
@@ -4469,12 +5128,14 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
      "lastYear": 2021,
      "totalSeats": 30,
      "electionYears": [
+      2012,
+      2014,
       2016,
       2018,
       2020
      ],
      "source": "2011-cycle map",
-     "note": "Assumed decennial map preceding the current one; this project's data begins in 2016, so its earlier years are outside the checked range.",
+     "note": "Assumed decennial map preceding the current one; its start year is the ordinary first election of the decade and has not been checked against the enacting instrument.",
      "verified": false
     },
     {
@@ -4499,6 +5160,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
    "staggered": false,
    "frequency": "All 98 seats every 2 years",
    "electionYears": [
+    2012,
+    2014,
     2016,
     2018,
     2020,
@@ -4506,6 +5169,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
     2024
    ],
    "seatsUp": {
+    "2012": 98,
+    "2014": 98,
     "2016": 98,
     "2018": 98,
     "2020": 98,
@@ -4518,12 +5183,14 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
      "lastYear": 2021,
      "totalSeats": 98,
      "electionYears": [
+      2012,
+      2014,
       2016,
       2018,
       2020
      ],
      "source": "2011-cycle map",
-     "note": "Assumed decennial map preceding the current one; this project's data begins in 2016, so its earlier years are outside the checked range.",
+     "note": "Assumed decennial map preceding the current one; its start year is the ordinary first election of the decade and has not been checked against the enacting instrument.",
      "verified": false
     },
     {
@@ -4546,6 +5213,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
    "staggered": true,
    "frequency": "Staggered: half of 49 seats every 2 years (4-year terms, ~24/25 split)",
    "electionYears": [
+    2012,
+    2014,
     2016,
     2018,
     2020,
@@ -4553,6 +5222,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
     2024
    ],
    "seatsUp": {
+    "2012": 26,
+    "2014": 25,
     "2016": 26,
     "2018": 25,
     "2020": 26,
@@ -4565,12 +5236,14 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
      "lastYear": 2021,
      "totalSeats": 49,
      "electionYears": [
+      2012,
+      2014,
       2016,
       2018,
       2020
      ],
      "source": "2011-cycle map",
-     "note": "Assumed decennial map preceding the current one; this project's data begins in 2016, so its earlier years are outside the checked range.",
+     "note": "Assumed decennial map preceding the current one; its start year is the ordinary first election of the decade and has not been checked against the enacting instrument.",
      "verified": false
     },
     {
@@ -4595,6 +5268,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
    "staggered": false,
    "frequency": "All 99 seats every 2 years",
    "electionYears": [
+    2012,
+    2014,
     2016,
     2018,
     2020,
@@ -4602,6 +5277,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
     2024
    ],
    "seatsUp": {
+    "2012": 99,
+    "2014": 99,
     "2016": 99,
     "2018": 99,
     "2020": 99,
@@ -4614,12 +5291,14 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
      "lastYear": 2021,
      "totalSeats": 99,
      "electionYears": [
+      2012,
+      2014,
       2016,
       2018,
       2020
      ],
      "source": "2011-cycle map",
-     "note": "Assumed decennial map preceding the current one; this project's data begins in 2016, so its earlier years are outside the checked range.",
+     "note": "Assumed decennial map preceding the current one; its start year is the ordinary first election of the decade and has not been checked against the enacting instrument.",
      "verified": false
     },
     {
@@ -4652,6 +5331,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
    "staggered": true,
    "frequency": "Staggered 4-year terms: 16 even districts in presidential years, 17 odd in midterms",
    "electionYears": [
+    2012,
+    2014,
     2016,
     2018,
     2020,
@@ -4659,6 +5340,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
     2024
    ],
    "seatsUp": {
+    "2012": 16,
+    "2014": 17,
     "2016": 16,
     "2018": 17,
     "2020": 16,
@@ -4671,12 +5354,14 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
      "lastYear": 2021,
      "totalSeats": 33,
      "electionYears": [
+      2012,
+      2014,
       2016,
       2018,
       2020
      ],
      "source": "2011-cycle map",
-     "note": "Assumed decennial map preceding the current one; this project's data begins in 2016, so its earlier years are outside the checked range.",
+     "note": "Assumed decennial map preceding the current one; its start year is the ordinary first election of the decade and has not been checked against the enacting instrument.",
      "verified": false
     },
     {
@@ -4711,6 +5396,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
    "staggered": false,
    "frequency": "All 100 seats every 2 years",
    "electionYears": [
+    2012,
+    2014,
     2016,
     2018,
     2020,
@@ -4718,6 +5405,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
     2024
    ],
    "seatsUp": {
+    "2012": 100,
+    "2014": 100,
     "2016": 100,
     "2018": 100,
     "2020": 100,
@@ -4730,12 +5419,14 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
      "lastYear": 2021,
      "totalSeats": 100,
      "electionYears": [
+      2012,
+      2014,
       2016,
       2018,
       2020
      ],
      "source": "2011-cycle map",
-     "note": "Assumed decennial map preceding the current one; this project's data begins in 2016, so its earlier years are outside the checked range.",
+     "note": "Assumed decennial map preceding the current one; its start year is the ordinary first election of the decade and has not been checked against the enacting instrument.",
      "verified": false
     },
     {
@@ -4758,6 +5449,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
    "staggered": true,
    "frequency": "Staggered: 17 of 34 seats every 2 years (4-year terms)",
    "electionYears": [
+    2012,
+    2014,
     2016,
     2018,
     2020,
@@ -4765,6 +5458,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
     2024
    ],
    "seatsUp": {
+    "2012": 17,
+    "2014": 17,
     "2016": 18,
     "2018": 17,
     "2020": 17,
@@ -4777,12 +5472,14 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
      "lastYear": 2021,
      "totalSeats": 34,
      "electionYears": [
+      2012,
+      2014,
       2016,
       2018,
       2020
      ],
      "source": "2011-cycle map",
-     "note": "Assumed decennial map preceding the current one; this project's data begins in 2016, so its earlier years are outside the checked range.",
+     "note": "Assumed decennial map preceding the current one; its start year is the ordinary first election of the decade and has not been checked against the enacting instrument.",
      "verified": false
     },
     {
@@ -4807,6 +5504,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
    "staggered": false,
    "frequency": "All 62 seats every 2 years",
    "electionYears": [
+    2012,
+    2014,
     2016,
     2018,
     2020,
@@ -4814,6 +5513,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
     2024
    ],
    "seatsUp": {
+    "2012": 60,
+    "2014": 60,
     "2016": 60,
     "2018": 60,
     "2020": 60,
@@ -4826,12 +5527,14 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
      "lastYear": 2021,
      "totalSeats": 60,
      "electionYears": [
+      2012,
+      2014,
       2016,
       2018,
       2020
      ],
      "source": "2011-cycle map",
-     "note": "Assumed decennial map preceding the current one; this project's data begins in 2016, so its earlier years are outside the checked range.",
+     "note": "Assumed decennial map preceding the current one; its start year is the ordinary first election of the decade and has not been checked against the enacting instrument.",
      "verified": false
     },
     {
@@ -4854,6 +5557,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
    "staggered": true,
    "frequency": "Staggered: half of 31 seats every 2 years (4-year terms)",
    "electionYears": [
+    2012,
+    2014,
     2016,
     2018,
     2020,
@@ -4861,6 +5566,8 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
     2024
    ],
    "seatsUp": {
+    "2012": 15,
+    "2014": 15,
     "2016": 15,
     "2018": 15,
     "2020": 15,
@@ -4873,12 +5580,14 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
      "lastYear": 2021,
      "totalSeats": 30,
      "electionYears": [
+      2012,
+      2014,
       2016,
       2018,
       2020
      ],
      "source": "2011-cycle map",
-     "note": "Assumed decennial map preceding the current one; this project's data begins in 2016, so its earlier years are outside the checked range.",
+     "note": "Assumed decennial map preceding the current one; its start year is the ordinary first election of the decade and has not been checked against the enacting instrument.",
      "verified": false
     },
     {

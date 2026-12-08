@@ -265,12 +265,18 @@ const NOT_A_NAME = /^(invalid votes|all others)$/i;
 type Cand = { name: string; party: string; votes: number | null; incumbent?: boolean; post?: string };
 type SeatRace = { abbr: string; chamber: Chamber; year: number; key: string; dem: number; rep: number; total: number; candidates: Cand[] };
 
+/**
+ * First election year legislative WAR reads. The 2012–2015 district results are on file (Project 2012) but stay
+ * out of WAR until that project's WAR phase, which follows the TPL backfill; lower this there, not before.
+ */
+export const LEG_WAR_FIRST_YEAR = 2016;
+
 function seatRaces(abbr: string, chamber: Chamber): SeatRace[] {
   const out: SeatRace[] = [];
   const multi = new Set((stateLegDistricts[abbr]?.[chamber] ?? []).filter((d) => (d.seats ?? 1) > 1).map((d) => normalizeDistrictKey(d.number)));
   for (const [yearKey, blocks] of Object.entries(stateLegResults[abbr] ?? {})) {
     const year = Number(yearKey);
-    if (year === RESULTS_YEAR) continue;
+    if (year === RESULTS_YEAR || year < LEG_WAR_FIRST_YEAR) continue;
     for (const [key, r] of Object.entries(blocks[chamber]?.districts ?? {})) {
       if (r.noCount || !r.demVotes || !r.repVotes || !r.totalVotes || !r.candidates?.length) continue;
       if (eraOf(abbr, chamber, year) === "current" && multi.has(normalizeDistrictKey(key))) continue;

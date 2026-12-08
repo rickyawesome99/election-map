@@ -9,7 +9,7 @@ import { fmtLean, leanColor } from "@/lib/pollsterDisplay";
 
 export const metadata = {
   title: "Polling Misses by State",
-  description: "How far the final polls of every presidential, Senate and governor race since 2016 missed the result in each state, and which party kept beating its polls.",
+  description: "How far the final polls of every presidential, Senate and governor race since 2012 missed the result in each state, and which party kept beating its polls.",
 };
 
 export default function PollingMissesPage() {

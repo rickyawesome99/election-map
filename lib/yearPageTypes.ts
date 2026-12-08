@@ -2,7 +2,7 @@
 import type { LegChamberResult, PostElectionRow } from "@/lib/postElectionTypes";
 
 /** Every year with a page, newest first: the even years and the odd-year elections between them. */
-export const YEAR_PAGE_YEARS = [2026, 2025, 2024, 2023, 2022, 2021, 2020, 2019, 2018, 2017, 2016];
+export const YEAR_PAGE_YEARS = [2026, 2025, 2024, 2023, 2022, 2021, 2020, 2019, 2018, 2017, 2016, 2015, 2014, 2013, 2012];
 
 /** The page for a year: the newest at /years, the rest at /years/[year]. */
 export const yearPagePath = (year: number) => (year === YEAR_PAGE_YEARS[0] ? "/years" : `/years/${year}`);

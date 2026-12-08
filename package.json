@@ -16,6 +16,7 @@
     "export:county-tpl": "npx tsx --conditions=react-server scripts/exportCountyTplCsv.ts",
     "key-areas": "python3 scripts/build-key-areas.py",
     "county-area-type": "python3 scripts/build-county-area-type.py",
+    "county-places": "python3 scripts/build-county-places.py",
     "snapshot": "tsx --conditions=react-server scripts/saveForecastSnapshot.ts",
     "check-lock": "tsx --conditions=react-server scripts/saveForecastSnapshot.ts --check",
     "freeze-final-2026": "tsx --conditions=react-server scripts/freezeFinal2026.ts",

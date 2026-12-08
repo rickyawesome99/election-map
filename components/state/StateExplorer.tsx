@@ -59,7 +59,7 @@ function SubHead({ id, children, right }: { id?: string; children: ReactNode; ri
 
 /**
  * Sections 2–3 of the state page: the map (counties by default, then the district layers), the
- * ballot and results since 2016. They share one client component because a ballot row drives
+ * ballot and results since 2012. They share one client component because a ballot row drives
  * the map's layer and selection.
  */
 type ResultsOffice = "statewide" | "federal" | "stateHouse" | "stateSenate";
@@ -456,9 +456,9 @@ export default function StateExplorer({ data, electionYear }: { data: StatePageD
         </div>
       </section>
 
-      {/* ── 3 · Results since 2016 ── */}
+      {/* ── 3 · Results since 2012 ── */}
       <section id="results" ref={resultsRef} data-vh={resultsVh} className="mt-10">
-        <SectionHead title="Results since 2016" right={
+        <SectionHead title="Results since 2012" right={
           <SegTrack label="Results view" options={[...(results.byYear.length ? [{ key: "year" as const, label: "By year" }] : []), { key: "cards" as const, label: "By office" }, { key: "graph" as const, label: "Graph" }]} value={resultsView} onChange={setResultsView} />
         } />
 

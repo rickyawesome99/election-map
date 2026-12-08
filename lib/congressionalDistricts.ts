@@ -18,6 +18,8 @@ export function isCongressionalDistrictGeoid(
  * cartographic boundary release on 2026-09-16 (see the audit note below); two of them
  * had been built from the wrong Congress and were rebuilt then:
  *
+ *   2012.json     114th  cb_2014_us_cd114_500k   (the 2012 and 2014 elections; same lines as
+ *                                                 the 113th. Added 2026-12-08, simplified 5%)
  *   2016.json     115th  cb_2016_us_cd115_500k   (was the 114th — FL/NC/VA all redrew
  *                                                 for 2016 and were showing 2014 lines)
  *   2018.json     116th  cb_2018_us_cd116_500k
@@ -39,6 +41,7 @@ export function isCongressionalDistrictGeoid(
  * (several ran coastal districts out into the water); the unclipped originals of the older five
  * are in data-entry/district-maps-untrimmed/. */
 export function getCongressionalDistrictsGeoUrl(year: number): string {
+  if (year <= 2015) return "/congressional-districts-2012.json";
   if (year <= 2017) return "/congressional-districts-2016.json";
   if (year <= 2019) return "/congressional-districts-2018.json";
   if (year <= 2021) return "/congressional-districts-pre2022.json";

@@ -50,6 +50,7 @@ CACHE = os.path.join(tempfile.gettempdir(), "election-map-cb")
 BASE = "https://www2.census.gov/geo/tiger/"
 COUNTY_ZIP = "GENZ2018/shp/cb_2018_us_county_500k.zip"
 CD_ZIP = {
+    2012: ("GENZ2014/shp/cb_2014_us_cd114_500k.zip", "CD114FP"),  # also the 2014 election
     2016: ("GENZ2016/shp/cb_2016_us_cd115_500k.zip", "CD115FP"),
     2018: ("GENZ2018/shp/cb_2018_us_cd116_500k.zip", "CD116FP"),
     2020: ("GENZ2020/shp/cb_2020_us_cd116_500k.zip", "CD116FP"),
@@ -145,6 +146,22 @@ def county_district_pairs_2026() -> set:
         return {(r["county_fips"], int(r["district"][2:]) or 1) for r in csv.DictReader(f)}
 
 
+def county_district_pairs_2012() -> set:
+    """(county FIPS, district number) pairs on the 2012-2014 lines, from the Census 113th Congress
+    county relationship file. The 2014 cartographic district file is generalized differently from
+    the 2018 county file, which leaves about 50 strips along shared borders; a piece the Census
+    list does not have is dropped when it is under 1% of its county. One-district states are not
+    in the list and are left alone."""
+    pairs = set()
+    path = os.path.join(ROOT, "data-entry/county_sg_2012_2015/census_cd113_counties.txt")
+    for line in open(path, encoding="latin-1").read().split("\n")[2:]:
+        p = line.strip().split(",")
+        if len(p) == 3 and p[0] in STATE_FIPS:
+            pairs.add(({"46113": "46102", "51515": "51019"}.get(p[0] + p[1], p[0] + p[1]), max(1, int(p[2]))))
+    listed_states = {c[:2] for c, _d in pairs}
+    return pairs, listed_states
+
+
 def build_state(year: int, abbr: str, counties: gpd.GeoDataFrame, districts: gpd.GeoDataFrame, tmpdir: str, pairs: set | None = None) -> dict:
     pieces = gpd.overlay(counties, districts[["d", "geometry"]], how="intersection", keep_geom_type=True)
     if pieces.empty:
@@ -208,6 +225,7 @@ def main():
                     print(f"[2026] {abbr}: {info['pieces']} pieces, {info['dropped']} slivers dropped, {info.get('bytes', 0) // 1024} KB", flush=True)
             continue
         districts = load_districts(year)
+        pairs_2012, listed_states = county_district_pairs_2012() if year == 2012 else (None, set())
         total_bytes = 0
         with tempfile.TemporaryDirectory() as tmpdir:
             for fips, abbr in sorted(STATE_FIPS.items(), key=lambda kv: kv[1]):
@@ -216,7 +234,7 @@ def main():
                 if c.empty or d.empty:
                     print(f"[{year}] {abbr}: no geometry", flush=True)
                     continue
-                info = build_state(year, abbr, c, d, tmpdir)
+                info = build_state(year, abbr, c, d, tmpdir, pairs_2012 if fips in listed_states else None)
                 total_bytes += info.get("bytes", 0)
                 print(f"[{year}] {abbr}: {info['pieces']} pieces, {info['dropped']} slivers dropped, {info.get('bytes', 0) // 1024} KB", flush=True)
         print(f"[{year}] total {total_bytes // 1024} KB", flush=True)

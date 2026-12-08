@@ -6,7 +6,7 @@ import { POLLSTER_RATING_META } from "@/data/pollsterRatings";
 import { gradedRaceHref } from "@/lib/pollsterRecord";
 import { splitCsvLine } from "@/lib/racePollsHistory";
 
-// /analysis/polling-misses: how far the final polls of every statewide race since 2016 landed
+// /analysis/polling-misses: how far the final polls of every statewide race since 2012 landed
 // from the result, one number per race. Built from data-entry/pollster_graded_polls.csv (the
 // 538 archive the pollster grades use), read with fs on the server like lib/racePollsHistory.ts.
 //
@@ -60,7 +60,7 @@ export type PollingMissSet = {
 
 const OFFICE: Record<string, PollingMissOffice> = { P: "President", S: "Senate", G: "Governor" };
 const STAGE: Record<string, PollingMissStage> = { G: null, GS: "Special", R: "Runoff", SR: "Special runoff" };
-const FIRST_YEAR = 2016;
+const FIRST_YEAR = 2012;
 const STATE_NAME = new Map(statesData.map((s) => [s.abbr, s.name] as const));
 
 let cache: PollingMissSet | null = null;
