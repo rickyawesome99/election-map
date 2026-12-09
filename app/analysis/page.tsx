@@ -74,7 +74,7 @@ export default function AnalysisPage() {
         { href: "/analysis/generic-ballot", title: "Generic Ballot vs Popular Vote", graphic: "genericBallot",
           description: <>Since 2016 the contested House vote landed <Fig>{f.genericBallot.miss}</Fig> points more Republican than the final generic-ballot average.</> },
         { href: "/analysis/popular-vote", title: "Popular Vote", graphic: "popularVote",
-          description: <>National margins since 2016, and whether approval, direction of country and party ID saw them coming.</> },
+          description: <>National margins since 2012, and whether approval, direction of country and party ID saw them coming.</> },
         { href: "/analysis/turnout", title: "Turnout", graphic: "turnout",
           description: <><Fig>{f.turnout.presRate}</Fig> of eligible citizens voted in {f.turnout.presYear}, <Fig>{f.turnout.midRate}</Fig> in {f.turnout.midYear}; who votes, where, and in which races.</> },
       ],
@@ -90,7 +90,7 @@ export default function AnalysisPage() {
       id: "reference", title: "Reference",
       entries: [
         { href: "/historical", title: "Historical Results", graphic: "historical",
-          description: <>Results by state, county and district from 2008, and every state legislative chamber from 2016.</> },
+          description: <>Results by state, county and district from 2008, and every state legislative chamber from 2012.</> },
         { href: "/analysis/delegation", title: "Current Seat Delegation", graphic: "delegation",
           description: <>Which party holds each state&rsquo;s governorship, Senate and House seats and legislative chambers today.</> },
         { href: "/analysis/calendar", title: "Election Calendar", graphic: "calendar",
@@ -102,7 +102,7 @@ export default function AnalysisPage() {
       entries: [
         { href: "/analysis/internal-methodology", title: "Internal Methodology", description: "Every model constant, formula and fitted value read live from the code, with backtests and the change log." },
         { href: "/analysis/state-leg-models", title: "State Legislature Model Comparison", description: "Our state legislative forecast against State Navigate’s and ElectIndex’s, chamber by chamber and district by district." },
-        { href: "/analysis/statewide-offices", title: "Statewide Elected Offices", description: "Every office each state fills by a statewide vote below governor: terms, term limits, election years and results since 2016." },
+        { href: "/analysis/statewide-offices", title: "Statewide Elected Offices", description: "Every office each state fills by a statewide vote below governor: terms, term limits, election years and results since 2012." },
         { href: "/audit/precincts", title: "Precinct Data Tracker", description: "Every state, year and office in the precinct project: loaded, reconciled, or still missing." },
         { href: "/audit/state-leg-results", title: "State Leg Results Audit", description: "Coverage and provenance of the 2016–2025 chamber-year figures, with the district-sum reconciliation." },
         { href: "/audit/state-leg-pres2024", title: "State Leg 2024 President Audit", description: "Aggregated state legislative district votes compared with official state totals." },

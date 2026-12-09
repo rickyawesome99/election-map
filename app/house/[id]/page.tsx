@@ -93,7 +93,7 @@ export async function generateMetadata({ params }: { params: Promise<{ id: strin
   if (!race) return { title: "Race Not Found" };
   return {
     title: `${race.name} — U.S. House District`,
-    description: `Who holds ${race.name}, the ${electionYear} result, its partisan lean and every result since 2016, with the final ${electionYear} forecast.`,
+    description: `Who holds ${race.name}, the ${electionYear} result, its partisan lean and every result since 2012, with the final ${electionYear} forecast.`,
   };
 }
 

@@ -126,7 +126,7 @@ export function TplCandidatesPage({ initialRows, initialYear, totals }: { initia
               <div className="min-w-0">
                 <h1 style={PAGE_TITLE_STYLE}>Wins Above Replacement</h1>
                 <p className="mt-2 max-w-2xl text-sm leading-relaxed sm:min-h-[3lh] md:min-h-[2lh]" style={{ color: "var(--app-text-muted)" }}>
-                  How far each candidate ran ahead of a generic candidate of their party in every race since 2016, given the state or district&apos;s blended popular vote that year.
+                  How far each candidate ran ahead of a generic candidate of their party in every race since 2012, given the state or district&apos;s blended popular vote that year.
                 </p>
               </div>
               <div className="flex shrink-0 items-end justify-between gap-6 sm:justify-end sm:gap-8">

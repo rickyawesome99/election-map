@@ -26,7 +26,7 @@ export default function WarPublic() {
       <Chapter id="overview" kicker="WAR · Wins Above Replacement" title="How much better than a generic nominee"
         intro={<>Borrowed from baseball, WAR measures how much a candidate added over a <em>replacement-level</em> nominee: a typical, non-incumbent candidate of the same party running in the same seat, in the same year, against the same opponent. It is counted in points of margin. A positive WAR means the candidate did better than that stand-in would have; a negative one means they did worse.</>}>
         <KeyFigures items={[
-          { value: rows.length.toLocaleString(), label: "candidate races scored, 2016 to 2026" },
+          { value: rows.length.toLocaleString(), label: "candidate races scored, 2012 to 2026" },
           { value: candidates.toLocaleString(), label: "candidates" },
         ]} />
       </Chapter>
@@ -66,7 +66,7 @@ export default function WarPublic() {
       <Chapter id="legislature" kicker="State House and Senate" title="State legislative candidates"
         intro={<>Candidates for state legislatures are scored the same way, against their own seat. The yardstick is how the seat&rsquo;s voters cast the rest of their ballot that year (president, Senate, governor, the U.S. House and the other chamber of the legislature), adjusted by how the chamber&rsquo;s other candidates ran against their own seats, plus the usual advantage of an incumbent.</>}>
         <KeyFigures items={[
-          { value: LW.rows.toLocaleString(), label: "legislative candidate races scored, 2016 to 2026" },
+          { value: LW.rows.toLocaleString(), label: "legislative candidate races scored, 2012 to 2026" },
           { value: LW.people.toLocaleString(), label: "candidates" },
         ]} />
         <QA items={[
@@ -85,7 +85,7 @@ export default function WarPublic() {
           { q: "Does money count?", a: "Money a typical candidate would have raised in that situation is part of the expected result. Raising more than that counts toward the candidate." },
           { q: "Is it used in the forecast?", a: <>A closely related number is: the forecast&rsquo;s <A href="/methodology">candidate ingredient</A> uses each nominee&rsquo;s strength measured the same way, but with incumbency and all fundraising counted separately.</> },
           { q: "Why grade a candidate against their own state's or district's vote?", a: "Because that vote is known once the election is over, and it is a closer yardstick than a national average. In a year when one state moves much further than the country, every candidate there would otherwise be credited or blamed for it. Where little else was on the ballot, as in an odd-year governor race, or where a district's precinct results are not reliable enough to use, the place's partisan lean and the national mood fill in." },
-          { q: "What are its limits?", a: "Records start in 2016, so a long career before that is invisible. A candidate whose strength changed a lot over the years is measured with one number. A candidate who lifts the rest of their party's ticket raises the bar they are measured against. In a state with only a few House seats, each candidate's result moves the bar the others are measured against. The 2026 scores are on the count as it stands, and most 2026 House races are measured against the district's lean and the state's other House races for now, because precinct results are in for only eight states." },
+          { q: "What are its limits?", a: "Records start in 2012, so a long career before that is invisible. A candidate whose strength changed a lot over the years is measured with one number. A candidate who lifts the rest of their party's ticket raises the bar they are measured against. In a state with only a few House seats, each candidate's result moves the bar the others are measured against. The 2026 scores are on the count as it stands, and most 2026 House races are measured against the district's lean and the state's other House races for now, because precinct results are in for only eight states." },
         ]} />
         <SeeIt>Every candidate&rsquo;s record is on the <A href="/war">WAR</A> tab.</SeeIt>
       </Chapter>

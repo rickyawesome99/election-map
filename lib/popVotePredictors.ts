@@ -1,11 +1,11 @@
 // Popular-vote predictors: how presidential approval, direction of country and Gallup's
 // quarterly party ID lined up with the national House popular vote (the realized generic
-// ballot) and the presidential popular vote in 2016–2024, and what each would imply for 2026.
+// ballot) and the presidential popular vote in 2012–2024, and what each would imply for 2026.
 //
 // Sign conventions. Vote margins and party ID are R-positive (R − D), matching the rest of the
 // site. Approval and direction of country are a verdict on the sitting president, so they are
 // compared with the president's party's margin: a D-president year has its margins flipped
-// (incumbentSigned) so that 2016/2022/2024 and 2018/2020 sit on the same axis. The projection
+// (incumbentSigned) so that Democratic-president years and 2018/2020 sit on the same axis. The projection
 // for 2026 is then turned back into an R − D margin, which under a Republican president is the
 // same number.
 //
@@ -80,13 +80,14 @@ export function fitLine(points: FitPoint[]): Fit | null {
 }
 
 /**
- * A line for a subset of the elections. Three or more points get their own least-squares line.
- * Fewer cannot support a slope (a line through two midterms is exact and wild), so the subset
+ * A line for a subset of the elections. Four or more points get their own least-squares line.
+ * Fewer cannot support a slope (a line through two midterms is exact, and through the three on file
+ * it runs to a slope of 8 on party ID and the wrong sign on approval), so the subset
  * borrows the slope fitted to every election and only moves the line to pass through its own
  * centroid: the subset says where the relationship sits, the full record says how steep it is.
  */
 export function fitSubset(points: FitPoint[], all: FitPoint[]): Fit | null {
-  if (points.length >= 3) return fitLine(points);
+  if (points.length >= 4) return fitLine(points);
   const base = fitLine(all);
   if (!base || points.length === 0) return null;
   const n = points.length;
@@ -131,7 +132,7 @@ export type Projection = {
 
 /**
  * What a predictor's 2026 reading implies for an outcome, two ways: the fitted line (the usual
- * regression read; a subset with fewer than three elections borrows the all-election slope, see
+ * regression read; a subset with fewer than four elections borrows the all-election slope, see
  * fitSubset) and the average shift (how far the president's party ran
  * ahead of or behind the marker, added to this year's reading). There is no presidential vote in
  * 2026, so the presidential projection is what that vote would be at this reading.

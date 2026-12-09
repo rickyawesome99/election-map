@@ -35,7 +35,7 @@ export async function generateMetadata({ params }: { params: Promise<Params> }) 
   const held = district.incumbents.map((i) => `${i.name} (${i.party})`).join(", ");
   return {
     title,
-    description: `${title}${held ? `, held by ${held}` : ""}: election results since 2016, presidential results on each map, partisan lean, candidates and redistricting history.`,
+    description: `${title}${held ? `, held by ${held}` : ""}: election results since 2012, presidential results on each map, partisan lean, candidates and redistricting history.`,
     alternates: { canonical: districtPath(state.id, chamber, district.key) },
   };
 }

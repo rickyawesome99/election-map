@@ -1,5 +1,4 @@
 import ForecastMap from "@/components/ForecastMap";
-import { electionYear } from "@/data/forecastData";
 import { buildStateRows } from "@/lib/stateRows";
 
 export const metadata = {

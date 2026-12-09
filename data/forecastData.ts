@@ -3067,8 +3067,8 @@ export const houseData: RaceForecast[] = [
       { "year": 2020, "demPct": 76.69, "repPct": 23.28, "demCandidate": "Ruben Gallego", "repCandidate": "Joshua Barnett", "demVotes": 165452, "repVotes": 50226, "totalVotes": 215732, "margin": -53.41, "demIncumbent": true },
       { "year": 2018, "demPct": 85.61, "repPct": 0.23, "demCandidate": "Ruben Gallego", "repCandidate": "007 Bond IV", "demVotes": 113044, "repVotes": 301, "totalVotes": 132051, "margin": -85.38, "demIncumbent": true },
       { "year": 2016, "demPct": 75.22, "repPct": 24.74, "demCandidate": "Ruben Gallego", "repCandidate": "Eve Nunez", "demVotes": 119465, "repVotes": 39286, "totalVotes": 158811, "margin": -50.48, "demIncumbent": true },
-      { "year": 2014, "demPct": 74.85, "repPct": 14.79, "demCandidate": "Ruben Gallego", "repCandidate": "Joe Cobb (L)", "demVotes": 54235, "repVotes": 10715, "totalVotes": 72454, "margin": -60.06 },
-      { "year": 2012, "demPct": 81.74, "repPct": 18.26, "demCandidate": "Ed Pastor", "repCandidate": "Joe Cobb (L)", "demVotes": 104489, "repVotes": 23338, "totalVotes": 127827, "margin": -63.48, "demIncumbent": true }
+      { "year": 2014, "demPct": 74.85, "repPct": 14.79, "demCandidate": "Ruben Gallego", "repCandidate": "Joe Cobb", "repParty": "I", "demVotes": 54235, "repVotes": 10715, "totalVotes": 72454, "margin": -60.06 },
+      { "year": 2012, "demPct": 81.74, "repPct": 18.26, "demCandidate": "Ed Pastor", "repCandidate": "Joe Cobb", "repParty": "I", "demVotes": 104489, "repVotes": 23338, "totalVotes": 127827, "margin": -63.48, "demIncumbent": true }
     ]
   },
   {
@@ -3091,7 +3091,7 @@ export const houseData: RaceForecast[] = [
       { "year": 2020, "demPct": 40.43, "repPct": 59.56, "demCandidate": "Michael Muscato", "repCandidate": "Debbie Lesko", "demVotes": 170816, "repVotes": 251633, "totalVotes": 422467, "margin": 19.13, "repIncumbent": true },
       { "year": 2018, "demPct": 44.53, "repPct": 55.46, "demCandidate": "Hiral Tipirneni", "repCandidate": "Debbie Lesko", "demVotes": 135569, "repVotes": 168835, "totalVotes": 304417, "margin": 10.93, "repIncumbent": true },
       { "year": 2016, "demPct": 31.43, "repPct": 68.55, "demCandidate": "Mark Salazar", "demParty": "I", "repCandidate": "Trent Franks", "demVotes": 93954, "repVotes": 204942, "totalVotes": 298971, "margin": 37.12, "repIncumbent": true },
-      { "year": 2014, "demPct": 24.19, "repPct": 75.81, "demCandidate": "Stephen Dolgos (A)", "repCandidate": "Trent Franks", "demVotes": 41066, "repVotes": 128710, "totalVotes": 169776, "margin": 51.62, "repIncumbent": true },
+      { "year": 2014, "demPct": 24.19, "repPct": 75.81, "demCandidate": "Stephen Dolgos", "demParty": "I", "repCandidate": "Trent Franks", "demVotes": 41066, "repVotes": 128710, "totalVotes": 169776, "margin": 51.62, "repIncumbent": true },
       { "year": 2012, "demPct": 35.06, "repPct": 63.35, "demCandidate": "Gene Scharer", "repCandidate": "Trent Franks", "demVotes": 95635, "repVotes": 172809, "totalVotes": 272791, "margin": 28.29, "repIncumbent": true }
     ]
   },
@@ -3187,8 +3187,8 @@ export const houseData: RaceForecast[] = [
       { "year": 2020, "demPct": 31.81, "repPct": 64.31, "demCandidate": "Celeste Williams", "repCandidate": "Steve Womack", "demVotes": 106325, "repVotes": 214960, "totalVotes": 334262, "margin": 32.5, "repIncumbent": true },
       { "year": 2018, "demPct": 32.65, "repPct": 64.78, "demCandidate": "Josh Mahony", "repCandidate": "Steve Womack", "demVotes": 74952, "repVotes": 148717, "totalVotes": 229568, "margin": 32.13, "repIncumbent": true },
       { "year": 2016, "demPct": 22.68, "repPct": 77.32, "demCandidate": "Steve Isaacson", "demParty": "I", "repCandidate": "Steve Womack", "demVotes": 63715, "repVotes": 217192, "totalVotes": 280907, "margin": 54.64, "repIncumbent": true },
-      { "year": 2014, "demPct": 20.59, "repPct": 79.41, "demCandidate": "Grant Brand (L)", "repCandidate": "Steve Womack", "demVotes": 39305, "repVotes": 151630, "totalVotes": 190935, "margin": 58.82, "repIncumbent": true },
-      { "year": 2012, "demPct": 16.01, "repPct": 75.9, "demCandidate": "Rebekah J Kennedy (G)", "repCandidate": "Steve Womack", "demVotes": 39318, "repVotes": 186467, "totalVotes": 245660, "margin": 59.89, "repIncumbent": true }
+      { "year": 2014, "demPct": 20.59, "repPct": 79.41, "demCandidate": "Grant Brand", "demParty": "I", "repCandidate": "Steve Womack", "demVotes": 39305, "repVotes": 151630, "totalVotes": 190935, "margin": 58.82, "repIncumbent": true },
+      { "year": 2012, "demPct": 16.01, "repPct": 75.9, "demCandidate": "Rebekah J Kennedy", "demParty": "I", "repCandidate": "Steve Womack", "demVotes": 39318, "repVotes": 186467, "totalVotes": 245660, "margin": 59.89, "repIncumbent": true }
     ]
   },
   {
@@ -3331,7 +3331,7 @@ export const houseData: RaceForecast[] = [
       { "year": 2020, "demPct": 76.09, "repPct": 23.91, "demCandidate": "Mike Thompson", "repCandidate": "Scott Giblin", "demVotes": 271233, "repVotes": 85227, "totalVotes": 356460, "margin": -52.18, "demIncumbent": true },
       { "year": 2018, "demPct": 78.87, "repPct": 21.13, "demCandidate": "Mike Thompson", "repCandidate": "Anthony Mills", "repParty": "I", "demVotes": 205860, "repVotes": 55158, "totalVotes": 261018, "margin": -57.74, "demIncumbent": true },
       { "year": 2016, "demPct": 76.87, "repPct": 23.13, "demCandidate": "Mike Thompson", "repCandidate": "Carlos Santamaria", "demVotes": 224526, "repVotes": 67565, "totalVotes": 292091, "margin": -53.74, "demIncumbent": true },
-      { "year": 2014, "demPct": 75.73, "repPct": 24.27, "demCandidate": "Mike Thompson", "repCandidate": "James Hinton (N)", "demVotes": 129613, "repVotes": 41535, "totalVotes": 171148, "margin": -51.46, "demIncumbent": true },
+      { "year": 2014, "demPct": 75.73, "repPct": 24.27, "demCandidate": "Mike Thompson", "repCandidate": "James Hinton", "repParty": "I", "demVotes": 129613, "repVotes": 41535, "totalVotes": 171148, "margin": -51.46, "demIncumbent": true },
       { "year": 2012, "demPct": 74.47, "repPct": 25.53, "demCandidate": "Mike Thompson", "repCandidate": "Randy Loftin", "demVotes": 202872, "repVotes": 69545, "totalVotes": 272417, "margin": -48.94, "demIncumbent": true }
     ]
   },
@@ -3691,7 +3691,7 @@ export const houseData: RaceForecast[] = [
       { "year": 2020, "demPct": 76.78, "repPct": 23.22, "demCandidate": "Jimmy Panetta", "repCandidate": "Jeff Gorman", "demVotes": 236896, "repVotes": 71658, "totalVotes": 308554, "margin": -53.56, "demIncumbent": true },
       { "year": 2018, "demPct": 81.37, "repPct": 18.63, "demCandidate": "Jimmy Panetta", "repCandidate": "Ronald Paul Kabat", "repParty": "I", "demVotes": 183677, "repVotes": 42044, "totalVotes": 225721, "margin": -62.74, "demIncumbent": true },
       { "year": 2016, "demPct": 70.75, "repPct": 29.25, "demCandidate": "Jimmy Panetta", "repCandidate": "Casey Lucius", "demVotes": 180980, "repVotes": 74811, "totalVotes": 255791, "margin": -41.5 },
-      { "year": 2014, "demPct": 75.18, "repPct": 24.82, "demCandidate": "Sam Farr", "repCandidate": "Ronald Paul Kabat (N)", "demVotes": 106034, "repVotes": 35010, "totalVotes": 141044, "margin": -50.36, "demIncumbent": true },
+      { "year": 2014, "demPct": 75.18, "repPct": 24.82, "demCandidate": "Sam Farr", "repCandidate": "Ronald Paul Kabat", "repParty": "I", "demVotes": 106034, "repVotes": 35010, "totalVotes": 141044, "margin": -50.36, "demIncumbent": true },
       { "year": 2012, "demPct": 74.07, "repPct": 25.93, "demCandidate": "Sam Farr", "repCandidate": "Jeff Taylor", "demVotes": 172996, "repVotes": 60566, "totalVotes": 233562, "margin": -48.14, "demIncumbent": true }
     ]
   },
@@ -3883,7 +3883,7 @@ export const houseData: RaceForecast[] = [
       { "year": 2020, "demPct": 72.66, "repPct": 27.34, "demCandidate": "Adam Schiff", "repCandidate": "Eric Early", "demVotes": 244271, "repVotes": 91928, "totalVotes": 336199, "margin": -45.32, "demIncumbent": true },
       { "year": 2018, "demPct": 78.37, "repPct": 21.63, "demCandidate": "Adam Schiff", "repCandidate": "Johnny Nalbandian", "demVotes": 196662, "repVotes": 54272, "totalVotes": 250934, "margin": -56.74, "demIncumbent": true },
       { "year": 2016, "demPct": 77.99, "repPct": 22.01, "demCandidate": "Adam Schiff", "repCandidate": "Lenore Solis", "demVotes": 210883, "repVotes": 59526, "totalVotes": 270409, "margin": -55.98, "demIncumbent": true },
-      { "year": 2014, "demPct": 76.5, "repPct": 23.5, "demCandidate": "Adam Schiff", "repCandidate": "Steve Stokes (N)", "demVotes": 91996, "repVotes": 28268, "totalVotes": 120264, "margin": -53, "demIncumbent": true },
+      { "year": 2014, "demPct": 76.5, "repPct": 23.5, "demCandidate": "Adam Schiff", "repCandidate": "Steve Stokes", "repParty": "I", "demVotes": 91996, "repVotes": 28268, "totalVotes": 120264, "margin": -53, "demIncumbent": true },
       { "year": 2012, "demPct": 76.49, "repPct": 23.51, "demCandidate": "Adam Schiff", "repCandidate": "Phil Jennerjahn", "demVotes": 188703, "repVotes": 58008, "totalVotes": 246711, "margin": -52.98, "demIncumbent": true }
     ]
   },
@@ -4267,7 +4267,7 @@ export const houseData: RaceForecast[] = [
       { "year": 2020, "demPct": 67.78, "repPct": 32.22, "demCandidate": "Nanette Diaz Barragán", "repCandidate": "Analilia Joya", "repParty": "D", "demVotes": 139661, "repVotes": 66375, "totalVotes": 206036, "margin": -35.56, "demIncumbent": true },
       { "year": 2018, "demPct": 68.34, "repPct": 31.66, "demCandidate": "Nanette Diaz Barragán", "repCandidate": "Aja Brown", "repParty": "D", "demVotes": 97944, "repVotes": 45378, "totalVotes": 143322, "margin": -36.68, "demIncumbent": true },
       { "year": 2016, "demPct": 52.2, "repPct": 47.8, "demCandidate": "Nanette Diaz Barragán", "repCandidate": "Isadore Hall III", "repParty": "D", "demVotes": 93124, "repVotes": 85289, "totalVotes": 178413, "margin": -4.4 },
-      { "year": 2014, "demPct": 86.65, "repPct": 13.35, "demCandidate": "Janice Hahn", "repCandidate": "Adam Shbeita (P)", "demVotes": 59670, "repVotes": 9192, "totalVotes": 68862, "margin": -73.3, "demIncumbent": true },
+      { "year": 2014, "demPct": 86.65, "repPct": 13.35, "demCandidate": "Janice Hahn", "repCandidate": "Adam Shbeita", "repParty": "I", "demVotes": 59670, "repVotes": 9192, "totalVotes": 68862, "margin": -73.3, "demIncumbent": true },
       { "year": 2012, "demPct": 60.22, "repPct": 39.78, "demCandidate": "Janice Hahn", "repCandidate": "Laura Richardson", "repParty": "D", "demVotes": 99909, "repVotes": 65989, "totalVotes": 165898, "margin": -20.44 }
     ]
   },
@@ -5102,7 +5102,7 @@ export const houseData: RaceForecast[] = [
       { "year": 2020, "demPct": 53.04, "repPct": 46.96, "demCandidate": "Charlie Crist", "repCandidate": "Anna Paulina Luna", "demVotes": 215405, "repVotes": 190713, "totalVotes": 406125, "margin": -6.08, "demIncumbent": true },
       { "year": 2018, "demPct": 57.64, "repPct": 42.36, "demCandidate": "Charlie Crist", "repCandidate": "George Buck", "demVotes": 182717, "repVotes": 134254, "totalVotes": 316971, "margin": -15.28, "demIncumbent": true },
       { "year": 2016, "demPct": 51.9, "repPct": 48.1, "demCandidate": "Charlie Crist", "repCandidate": "David Jolly", "demVotes": 184693, "repVotes": 171149, "totalVotes": 355842, "margin": -3.8, "repIncumbent": true },
-      { "year": 2014, "demPct": 24.74, "repPct": 75.22, "demCandidate": "Lucas Overby (L)", "repCandidate": "David Jolly", "demVotes": 55318, "repVotes": 168172, "totalVotes": 223576, "margin": 50.48, "repIncumbent": true },
+      { "year": 2014, "demPct": 24.74, "repPct": 75.22, "demCandidate": "Lucas Overby", "demParty": "I", "repCandidate": "David Jolly", "demVotes": 55318, "repVotes": 168172, "totalVotes": 223576, "margin": 50.48, "repIncumbent": true },
       { "year": 2012, "demPct": 42.43, "repPct": 57.57, "demCandidate": "Jessica Ehrlich", "repCandidate": "C W Bill Young", "demVotes": 139742, "repVotes": 189605, "totalVotes": 329347, "margin": 15.14, "repIncumbent": true }
     ]
   },
@@ -6682,7 +6682,7 @@ export const houseData: RaceForecast[] = [
       { "year": 2018, "demPct": 53.57, "repPct": 43.91, "demCandidate": "Sharice Davids", "repCandidate": "Kevin Yoder", "demVotes": 170518, "repVotes": 139762, "totalVotes": 318301, "margin": -9.66, "repIncumbent": true },
       { "year": 2016, "demPct": 40.6, "repPct": 51.3, "demCandidate": "Jay Sidie", "repCandidate": "Kevin Yoder", "demVotes": 139300, "repVotes": 176022, "totalVotes": 343113, "margin": 10.7, "repIncumbent": true },
       { "year": 2014, "demPct": 39.98, "repPct": 60.02, "demCandidate": "Kelly Kultala", "repCandidate": "Kevin Yoder", "demVotes": 89584, "repVotes": 134493, "totalVotes": 224077, "margin": 20.04, "repIncumbent": true },
-      { "year": 2012, "demPct": 31.55, "repPct": 68.45, "demCandidate": "Joel Balam (L)", "repCandidate": "Kevin Yoder", "demVotes": 92675, "repVotes": 201087, "totalVotes": 293762, "margin": 36.9, "repIncumbent": true }
+      { "year": 2012, "demPct": 31.55, "repPct": 68.45, "demCandidate": "Joel Balam", "demParty": "I", "repCandidate": "Kevin Yoder", "demVotes": 92675, "repVotes": 201087, "totalVotes": 293762, "margin": 36.9, "repIncumbent": true }
     ]
   },
   {
@@ -6897,7 +6897,7 @@ export const houseData: RaceForecast[] = [
       { "year": 2020, "demPct": 63.61, "repPct": 15.01, "demCandidate": "Cedric Richmond", "repCandidate": "David Schilling", "demVotes": 201636, "repVotes": 47575, "totalVotes": 316982, "margin": -48.6, "demIncumbent": true },
       { "year": 2018, "demPct": 80.59, "repPct": 8.67, "demCandidate": "Cedric Richmond", "repCandidate": "Jesse Schmidt", "repParty": "I", "demVotes": 190182, "repVotes": 20465, "totalVotes": 235982, "margin": -71.92, "demIncumbent": true },
       { "year": 2016, "demPct": 69.75, "repPct": 0, "demCandidate": "Cedric Richmond", "demVotes": 198289, "repVotes": 0, "totalVotes": 284269, "margin": -69.75, "demIncumbent": true },
-      { "year": 2014, "demPct": 68.69, "repPct": 7.37, "demCandidate": "Cedric Richmond", "repCandidate": "David Brooks (N)", "demVotes": 152201, "repVotes": 16327, "totalVotes": 221570, "margin": -61.32, "demIncumbent": true },
+      { "year": 2014, "demPct": 68.69, "repPct": 7.37, "demCandidate": "Cedric Richmond", "repCandidate": "David Brooks", "repParty": "I", "demVotes": 152201, "repVotes": 16327, "totalVotes": 221570, "margin": -61.32, "demIncumbent": true },
       { "year": 2012, "demPct": 55.16, "repPct": 13.5, "demCandidate": "Cedric Richmond", "repCandidate": "Dwayne Bailey", "demVotes": 158501, "repVotes": 38801, "totalVotes": 287354, "margin": -41.66, "demIncumbent": true }
     ]
   },
@@ -6921,7 +6921,7 @@ export const houseData: RaceForecast[] = [
       { "year": 2020, "demPct": 17.89, "repPct": 67.76, "demCandidate": "Braylon Harris", "repCandidate": "Clay Higgins", "demVotes": 60852, "repVotes": 230480, "totalVotes": 340120, "margin": 49.87, "repIncumbent": true },
       { "year": 2018, "demPct": 17.78, "repPct": 55.65, "demCandidate": "Mimi Methvin", "repCandidate": "Clay Higgins", "demVotes": 43729, "repVotes": 136876, "totalVotes": 245943, "margin": 37.87, "repIncumbent": true },
       { "year": 2016, "demPct": 43.89, "repPct": 56.11, "demCandidate": "Scott Angelle", "demParty": "R", "repCandidate": "Clay Higgins", "demVotes": 60762, "repVotes": 77671, "totalVotes": 138433, "margin": 12.22 },
-      { "year": 2014, "demPct": 12, "repPct": 78.67, "demCandidate": "Russell Richard (N)", "repCandidate": "Charles W Boustany Jr", "demVotes": 28342, "repVotes": 185867, "totalVotes": 236268, "margin": 66.67, "repIncumbent": true },
+      { "year": 2014, "demPct": 12, "repPct": 78.67, "demCandidate": "Russell Richard", "demParty": "I", "repCandidate": "Charles W Boustany Jr", "demVotes": 28342, "repVotes": 185867, "totalVotes": 236268, "margin": 66.67, "repIncumbent": true },
       { "year": 2012, "demPct": 39.1, "repPct": 60.9, "demCandidate": "Jeff Landry", "demParty": "R", "repCandidate": "Charles Boustany", "demVotes": 37767, "repVotes": 58820, "totalVotes": 96587, "margin": 21.8 }
     ]
   },
@@ -6945,8 +6945,8 @@ export const houseData: RaceForecast[] = [
       { "year": 2020, "demPct": 25.49, "repPct": 60.43, "demCandidate": "Kenny Houston", "repCandidate": "Mike Johnson", "demVotes": 78157, "repVotes": 185265, "totalVotes": 306578, "margin": 34.94, "repIncumbent": true },
       { "year": 2018, "demPct": 33.63, "repPct": 64.24, "demCandidate": "Ryan Trundle", "repCandidate": "Mike Johnson", "demVotes": 72934, "repVotes": 139326, "totalVotes": 216872, "margin": 30.61, "repIncumbent": true },
       { "year": 2016, "demPct": 34.77, "repPct": 65.23, "demCandidate": "Marshall Jones", "repCandidate": "Mike Johnson", "demVotes": 46579, "repVotes": 87370, "totalVotes": 133949, "margin": 30.46 },
-      { "year": 2014, "demPct": 26.57, "repPct": 73.43, "demCandidate": "Randall Lord (L)", "repCandidate": "John Fleming", "demVotes": 55236, "repVotes": 152683, "totalVotes": 207919, "margin": 46.86, "repIncumbent": true },
-      { "year": 2012, "demPct": 24.7, "repPct": 75.3, "demCandidate": "Randall Lord (L)", "repCandidate": "John Fleming", "demVotes": 61637, "repVotes": 187894, "totalVotes": 249531, "margin": 50.6, "repIncumbent": true }
+      { "year": 2014, "demPct": 26.57, "repPct": 73.43, "demCandidate": "Randall Lord", "demParty": "I", "repCandidate": "John Fleming", "demVotes": 55236, "repVotes": 152683, "totalVotes": 207919, "margin": 46.86, "repIncumbent": true },
+      { "year": 2012, "demPct": 24.7, "repPct": 75.3, "demCandidate": "Randall Lord", "demParty": "I", "repCandidate": "John Fleming", "demVotes": 61637, "repVotes": 187894, "totalVotes": 249531, "margin": 50.6, "repIncumbent": true }
     ]
   },
   {
@@ -6994,7 +6994,7 @@ export const houseData: RaceForecast[] = [
       { "year": 2018, "demPct": 20.52, "repPct": 69.47, "demCandidate": "Justin Dewitt", "repCandidate": "Garret Graves", "demVotes": 55089, "repVotes": 186553, "totalVotes": 268525, "margin": 48.95, "repIncumbent": true },
       { "year": 2016, "demPct": 14.91, "repPct": 62.67, "demCandidate": "Richard Lieberman", "repCandidate": "Garret Graves", "demVotes": 49380, "repVotes": 207483, "totalVotes": 331098, "margin": 47.76, "repIncumbent": true },
       { "year": 2014, "demPct": 37.57, "repPct": 62.43, "demCandidate": "Edwin Edwards", "repCandidate": "Garret Graves", "demVotes": 83781, "repVotes": 139209, "totalVotes": 222990, "margin": 24.86 },
-      { "year": 2012, "demPct": 10.49, "repPct": 79.41, "demCandidate": "Rufus Holt Craig Jr. (L)", "repCandidate": "Bill Cassidy", "demVotes": 32185, "repVotes": 243553, "totalVotes": 306713, "margin": 68.92, "repIncumbent": true }
+      { "year": 2012, "demPct": 10.49, "repPct": 79.41, "demCandidate": "Rufus Holt Craig Jr.", "demParty": "I", "repCandidate": "Bill Cassidy", "demVotes": 32185, "repVotes": 243553, "totalVotes": 306713, "margin": 68.92, "repIncumbent": true }
     ]
   },
   {
@@ -8980,7 +8980,7 @@ export const houseData: RaceForecast[] = [
       { "year": 2020, "demPct": 100, "repPct": 0, "demCandidate": "Gregory Meeks", "demVotes": 229125, "repVotes": 0, "totalVotes": 229125, "margin": -100, "demIncumbent": true },
       { "year": 2018, "demPct": 100, "repPct": 0, "demCandidate": "Gregory Meeks", "demVotes": 160500, "repVotes": 0, "totalVotes": 160500, "margin": -100, "demIncumbent": true },
       { "year": 2016, "demPct": 85.5, "repPct": 12.96, "demCandidate": "Gregory Meeks", "repCandidate": "Michael O'Reilly", "demVotes": 199552, "repVotes": 30257, "totalVotes": 233392, "margin": -72.54, "demIncumbent": true },
-      { "year": 2014, "demPct": 80.2, "repPct": 4.1, "demCandidate": "Gregory Meeks", "repCandidate": "Allen F Steinhardt (A)", "demVotes": 75712, "repVotes": 3870, "totalVotes": 94400, "margin": -76.1, "demIncumbent": true },
+      { "year": 2014, "demPct": 80.2, "repPct": 4.1, "demCandidate": "Gregory Meeks", "repCandidate": "Allen F Steinhardt", "repParty": "I", "demVotes": 75712, "repVotes": 3870, "totalVotes": 94400, "margin": -76.1, "demIncumbent": true },
       { "year": 2012, "demPct": 74.76, "repPct": 7.96, "demCandidate": "Gregory Meeks", "repCandidate": "Allan W Jennings", "demVotes": 167835, "repVotes": 17875, "totalVotes": 224508, "margin": -66.8, "demIncumbent": true }
     ]
   },
@@ -9029,7 +9029,7 @@ export const houseData: RaceForecast[] = [
       { "year": 2018, "demPct": 93.37, "repPct": 5.52, "demCandidate": "Nydia Velázquez", "repCandidate": "Joseph Lieberman", "repParty": "I", "demVotes": 146687, "repVotes": 8670, "totalVotes": 157097, "margin": -87.85, "demIncumbent": true },
       { "year": 2016, "demPct": 90.78, "repPct": 9.22, "demCandidate": "Nydia Velázquez", "repCandidate": "Allan Romaguera", "demVotes": 172146, "repVotes": 17478, "totalVotes": 189624, "margin": -81.56, "demIncumbent": true },
       { "year": 2014, "demPct": 82.59, "repPct": 8.34, "demCandidate": "Nydia Velázquez", "repCandidate": "Jose Luis Fernandez", "demVotes": 56593, "repVotes": 5713, "totalVotes": 68522, "margin": -74.25, "demIncumbent": true },
-      { "year": 2012, "demPct": 79.03, "repPct": 4.37, "demCandidate": "Nydia Velázquez", "repCandidate": "James Murray (C)", "demVotes": 141322, "repVotes": 7811, "totalVotes": 178825, "margin": -74.66, "demIncumbent": true }
+      { "year": 2012, "demPct": 79.03, "repPct": 4.37, "demCandidate": "Nydia Velázquez", "repCandidate": "James Murray", "repParty": "I", "demVotes": 141322, "repVotes": 7811, "totalVotes": 178825, "margin": -74.66, "demIncumbent": true }
     ]
   },
   {
@@ -9052,7 +9052,7 @@ export const houseData: RaceForecast[] = [
       { "year": 2020, "demPct": 84.83, "repPct": 15.17, "demCandidate": "Hakeem Jeffries", "repCandidate": "Garfield Wallace", "demVotes": 234933, "repVotes": 42007, "totalVotes": 276940, "margin": -69.66, "demIncumbent": true },
       { "year": 2018, "demPct": 94.24, "repPct": 5.22, "demCandidate": "Hakeem Jeffries", "repCandidate": "Ernest Johnson", "repParty": "I", "demVotes": 180376, "repVotes": 9997, "totalVotes": 191404, "margin": -89.02, "demIncumbent": true },
       { "year": 2016, "demPct": 93.3, "repPct": 6.7, "demCandidate": "Hakeem Jeffries", "repCandidate": "Daniel Cavanagh", "repParty": "I", "demVotes": 214595, "repVotes": 15401, "totalVotes": 229996, "margin": -86.6, "demIncumbent": true },
-      { "year": 2014, "demPct": 81.22, "repPct": 7.02, "demCandidate": "Hakeem Jeffries", "repCandidate": "Alan Bellone (C)", "demVotes": 77255, "repVotes": 6673, "totalVotes": 95113, "margin": -74.2, "demIncumbent": true },
+      { "year": 2014, "demPct": 81.22, "repPct": 7.02, "demCandidate": "Hakeem Jeffries", "repCandidate": "Alan Bellone", "repParty": "I", "demVotes": 77255, "repVotes": 6673, "totalVotes": 95113, "margin": -74.2, "demIncumbent": true },
       { "year": 2012, "demPct": 77.89, "repPct": 7.47, "demCandidate": "Hakeem Jeffries", "repCandidate": "Alan Bellone", "demVotes": 184038, "repVotes": 17650, "totalVotes": 236292, "margin": -70.42 }
     ]
   },
@@ -9076,7 +9076,7 @@ export const houseData: RaceForecast[] = [
       { "year": 2020, "demPct": 83.15, "repPct": 15.87, "demCandidate": "Yvette Clarke", "repCandidate": "Constantine Jean-Pierre", "demVotes": 230221, "repVotes": 43950, "totalVotes": 276867, "margin": -67.28, "demIncumbent": true },
       { "year": 2018, "demPct": 89.33, "repPct": 10.29, "demCandidate": "Yvette Clarke", "repCandidate": "Lutchi Gayot", "demVotes": 181455, "repVotes": 20901, "totalVotes": 203135, "margin": -79.04, "demIncumbent": true },
       { "year": 2016, "demPct": 92.42, "repPct": 7.58, "demCandidate": "Yvette Clarke", "repCandidate": "Alan Bellone", "repParty": "I", "demVotes": 214189, "repVotes": 17576, "totalVotes": 231765, "margin": -84.84, "demIncumbent": true },
-      { "year": 2014, "demPct": 81.35, "repPct": 9.57, "demCandidate": "Yvette Clarke", "repCandidate": "Daniel Cavanagh (C)", "demVotes": 82659, "repVotes": 9727, "totalVotes": 101606, "margin": -71.78, "demIncumbent": true },
+      { "year": 2014, "demPct": 81.35, "repPct": 9.57, "demCandidate": "Yvette Clarke", "repCandidate": "Daniel Cavanagh", "repParty": "I", "demVotes": 82659, "repVotes": 9727, "totalVotes": 101606, "margin": -71.78, "demIncumbent": true },
       { "year": 2012, "demPct": 77.9, "repPct": 10.11, "demCandidate": "Yvette Clarke", "repCandidate": "Daniel Cavanagh", "demVotes": 186141, "repVotes": 24164, "totalVotes": 238957, "margin": -67.79, "demIncumbent": true }
     ]
   },
@@ -9100,7 +9100,7 @@ export const houseData: RaceForecast[] = [
       { "year": 2020, "demPct": 74.6, "repPct": 24.19, "demCandidate": "Jerrold Nadler", "repCandidate": "Cathy Bernstein", "demVotes": 206310, "repVotes": 66889, "totalVotes": 276569, "margin": -50.41, "demIncumbent": true },
       { "year": 2018, "demPct": 82.15, "repPct": 17.85, "demCandidate": "Jerrold Nadler", "repCandidate": "Naomi Levin", "demVotes": 173095, "repVotes": 37619, "totalVotes": 210714, "margin": -64.3, "demIncumbent": true },
       { "year": 2016, "demPct": 78.13, "repPct": 21.87, "demCandidate": "Jerrold Nadler", "repCandidate": "Philip Rosenthal", "demVotes": 192371, "repVotes": 53857, "totalVotes": 246228, "margin": -56.26, "demIncumbent": true },
-      { "year": 2014, "demPct": 78.67, "repPct": 10.64, "demCandidate": "Jerrold Nadler", "repCandidate": "Ross Brady (C)", "demVotes": 89080, "repVotes": 12042, "totalVotes": 113226, "margin": -68.03, "demIncumbent": true },
+      { "year": 2014, "demPct": 78.67, "repPct": 10.64, "demCandidate": "Jerrold Nadler", "repCandidate": "Ross Brady", "repParty": "I", "demVotes": 89080, "repVotes": 12042, "totalVotes": 113226, "margin": -68.03, "demIncumbent": true },
       { "year": 2012, "demPct": 69.82, "repPct": 16.63, "demCandidate": "Jerrold Nadler", "repCandidate": "Michael W Chan", "demVotes": 165000, "repVotes": 39311, "totalVotes": 236323, "margin": -53.19, "demIncumbent": true }
     ]
   },
@@ -9172,7 +9172,7 @@ export const houseData: RaceForecast[] = [
       { "year": 2020, "demPct": 90.93, "repPct": 7.78, "demCandidate": "Adriano Espaillat", "repCandidate": "Lovelynn Gwinn", "demVotes": 231841, "repVotes": 19829, "totalVotes": 254965, "margin": -83.15, "demIncumbent": true },
       { "year": 2018, "demPct": 94.6, "repPct": 5.4, "demCandidate": "Adriano Espaillat", "repCandidate": "Jineea Butler", "demVotes": 180035, "repVotes": 10268, "totalVotes": 190303, "margin": -89.2, "demIncumbent": true },
       { "year": 2016, "demPct": 88.77, "repPct": 6.89, "demCandidate": "Adriano Espaillat", "repCandidate": "Robert Evans", "demVotes": 207194, "repVotes": 16089, "totalVotes": 233408, "margin": -81.88 },
-      { "year": 2014, "demPct": 74.48, "repPct": 10.68, "demCandidate": "Charles B Rangel", "repCandidate": "Daniel Vila Rivera (G)", "demVotes": 68396, "repVotes": 9806, "totalVotes": 91834, "margin": -63.8, "demIncumbent": true },
+      { "year": 2014, "demPct": 74.48, "repPct": 10.68, "demCandidate": "Charles B Rangel", "repCandidate": "Daniel Vila Rivera", "repParty": "I", "demVotes": 68396, "repVotes": 9806, "totalVotes": 91834, "margin": -63.8, "demIncumbent": true },
       { "year": 2012, "demPct": 74.96, "repPct": 5.2, "demCandidate": "Charles B Rangel", "repCandidate": "Craig Schley", "demVotes": 174789, "repVotes": 12132, "totalVotes": 233172, "margin": -69.76, "demIncumbent": true }
     ]
   },
@@ -9196,7 +9196,7 @@ export const houseData: RaceForecast[] = [
       { "year": 2020, "demPct": 71.64, "repPct": 27.42, "demCandidate": "Alexandria Ocasio-Cortez", "repCandidate": "John Cummings", "demVotes": 152661, "repVotes": 58440, "totalVotes": 213101, "margin": -44.22, "demIncumbent": true },
       { "year": 2018, "demPct": 78.17, "repPct": 13.61, "demCandidate": "Alexandria Ocasio-Cortez", "repCandidate": "Anthony Pappas", "demVotes": 110318, "repVotes": 19202, "totalVotes": 141122, "margin": -64.56 },
       { "year": 2016, "demPct": 82.85, "repPct": 17.15, "demCandidate": "Joseph Crowley", "repCandidate": "Frank Spotorno", "demVotes": 147587, "repVotes": 30545, "totalVotes": 178132, "margin": -65.7, "demIncumbent": true },
-      { "year": 2014, "demPct": 74.74, "repPct": 10, "demCandidate": "Joseph Crowley", "repCandidate": "Elizabeth Perri (C)", "demVotes": 50352, "repVotes": 6735, "totalVotes": 67372, "margin": -64.74, "demIncumbent": true },
+      { "year": 2014, "demPct": 74.74, "repPct": 10, "demCandidate": "Joseph Crowley", "repCandidate": "Elizabeth Perri", "repParty": "I", "demVotes": 50352, "repVotes": 6735, "totalVotes": 67372, "margin": -64.74, "demIncumbent": true },
       { "year": 2012, "demPct": 70.62, "repPct": 12.72, "demCandidate": "Joseph Crowley", "repCandidate": "William F Gibbons", "demVotes": 120761, "repVotes": 21755, "totalVotes": 170995, "margin": -57.9, "demIncumbent": true }
     ]
   },
@@ -9220,7 +9220,7 @@ export const houseData: RaceForecast[] = [
       { "year": 2020, "demPct": 88.88, "repPct": 11.12, "demCandidate": "Ritchie Torres", "repCandidate": "Patrick Delices", "demVotes": 169533, "repVotes": 21221, "totalVotes": 190754, "margin": -77.76 },
       { "year": 2018, "demPct": 95.99, "repPct": 4.01, "demCandidate": "José Serrano", "repCandidate": "Jason Gonzalez", "demVotes": 124469, "repVotes": 5205, "totalVotes": 129674, "margin": -91.98, "demIncumbent": true },
       { "year": 2016, "demPct": 95.27, "repPct": 3.52, "demCandidate": "José Serrano", "repCandidate": "Alejandro Vega", "demVotes": 165688, "repVotes": 6129, "totalVotes": 173921, "margin": -91.75, "demIncumbent": true },
-      { "year": 2014, "demPct": 89.62, "repPct": 1.71, "demCandidate": "José Serrano", "repCandidate": "Eduardo Ramirez (C)", "demVotes": 54906, "repVotes": 1047, "totalVotes": 61268, "margin": -87.91, "demIncumbent": true },
+      { "year": 2014, "demPct": 89.62, "repPct": 1.71, "demCandidate": "José Serrano", "repCandidate": "Eduardo Ramirez", "repParty": "I", "demVotes": 54906, "repVotes": 1047, "totalVotes": 61268, "margin": -87.91, "demIncumbent": true },
       { "year": 2012, "demPct": 85.45, "repPct": 2.48, "demCandidate": "José Serrano", "repCandidate": "Frank L Della Valle", "demVotes": 152661, "repVotes": 4427, "totalVotes": 178645, "margin": -82.97, "demIncumbent": true }
     ]
   },
@@ -10794,8 +10794,8 @@ export const houseData: RaceForecast[] = [
       { "year": 2020, "demPct": 35.31, "repPct": 64.69, "demCandidate": "William Marx", "repCandidate": "Guy Reschenthaler", "demVotes": 131895, "repVotes": 241688, "totalVotes": 373583, "margin": 29.38, "repIncumbent": true },
       { "year": 2018, "demPct": 42.09, "repPct": 57.91, "demCandidate": "Bibiana Boerio", "repCandidate": "Guy Reschenthaler", "demVotes": 110051, "repVotes": 151386, "totalVotes": 261437, "margin": 15.82 },
       { "year": 2016, "demPct": 74.37, "repPct": 25.63, "demCandidate": "Michael Doyle", "repCandidate": "Lenny McAllister", "demVotes": 255293, "repVotes": 87999, "totalVotes": 343292, "margin": -48.74, "demIncumbent": true },
-      { "year": 2014, "demPct": 100, "repPct": 0, "demCandidate": "Mike Doyle", "demVotes": 148351, "repVotes": 0, "totalVotes": 148351, "margin": -100, "demIncumbent": true },
-      { "year": 2012, "demPct": 76.89, "repPct": 23.11, "demCandidate": "Mike Doyle", "repCandidate": "Hans Lessmann", "demVotes": 251932, "repVotes": 75702, "totalVotes": 327634, "margin": -53.78, "demIncumbent": true }
+      { "year": 2014, "demPct": 100, "repPct": 0, "demCandidate": "Michael Doyle", "demVotes": 148351, "repVotes": 0, "totalVotes": 148351, "margin": -100, "demIncumbent": true },
+      { "year": 2012, "demPct": 76.89, "repPct": 23.11, "demCandidate": "Michael Doyle", "repCandidate": "Hans Lessmann", "demVotes": 251932, "repVotes": 75702, "totalVotes": 327634, "margin": -53.78, "demIncumbent": true }
     ]
   },
   {
@@ -11010,7 +11010,7 @@ export const houseData: RaceForecast[] = [
       { "year": 2020, "demPct": 36.89, "repPct": 61.61, "demCandidate": "Kim Nelson", "repCandidate": "William Timmons", "demVotes": 133023, "repVotes": 222126, "totalVotes": 360550, "margin": 24.72, "repIncumbent": true },
       { "year": 2018, "demPct": 36.56, "repPct": 59.57, "demCandidate": "Brandon Brown", "repCandidate": "William Timmons", "demVotes": 89182, "repVotes": 145321, "totalVotes": 243950, "margin": 23.01 },
       { "year": 2016, "demPct": 31.01, "repPct": 67.19, "demCandidate": "Chris Fedalei", "repCandidate": "Trey Gowdy", "demVotes": 91676, "repVotes": 198648, "totalVotes": 295670, "margin": 36.18, "repIncumbent": true },
-      { "year": 2014, "demPct": 14.74, "repPct": 84.84, "demCandidate": "Curtis E McLaughlin (L)", "repCandidate": "Trey Gowdy", "demVotes": 21969, "repVotes": 126452, "totalVotes": 149049, "margin": 70.1, "repIncumbent": true },
+      { "year": 2014, "demPct": 14.74, "repPct": 84.84, "demCandidate": "Curtis E McLaughlin", "demParty": "I", "repCandidate": "Trey Gowdy", "demVotes": 21969, "repVotes": 126452, "totalVotes": 149049, "margin": 70.1, "repIncumbent": true },
       { "year": 2012, "demPct": 33.71, "repPct": 64.9, "demCandidate": "Deb Morrow", "repCandidate": "Trey Gowdy", "demVotes": 89964, "repVotes": 173201, "totalVotes": 266884, "margin": 31.19, "repIncumbent": true }
     ]
   },
@@ -11059,7 +11059,7 @@ export const houseData: RaceForecast[] = [
       { "year": 2018, "demPct": 70.13, "repPct": 28.23, "demCandidate": "James Clyburn", "repCandidate": "Gerhard Gressmann", "demVotes": 144765, "repVotes": 58282, "totalVotes": 206433, "margin": -41.9, "demIncumbent": true },
       { "year": 2016, "demPct": 70.09, "repPct": 27.61, "demCandidate": "James Clyburn", "repCandidate": "Laura Sterling", "demVotes": 177947, "repVotes": 70099, "totalVotes": 253901, "margin": -42.48, "demIncumbent": true },
       { "year": 2014, "demPct": 72.51, "repPct": 25.55, "demCandidate": "James Clyburn", "repCandidate": "Anthony Culler", "demVotes": 125747, "repVotes": 44311, "totalVotes": 173432, "margin": -46.96, "demIncumbent": true },
-      { "year": 2012, "demPct": 93.62, "repPct": 5.53, "demCandidate": "James Clyburn", "repCandidate": "Nammu Y Muhammad (G)", "demVotes": 218717, "repVotes": 12920, "totalVotes": 233615, "margin": -88.09, "demIncumbent": true }
+      { "year": 2012, "demPct": 93.62, "repPct": 5.53, "demCandidate": "James Clyburn", "repCandidate": "Nammu Y Muhammad", "repParty": "I", "demVotes": 218717, "repVotes": 12920, "totalVotes": 233615, "margin": -88.09, "demIncumbent": true }
     ]
   },
   {
@@ -11394,7 +11394,7 @@ export const houseData: RaceForecast[] = [
       { "year": 2020, "demPct": 42.87, "repPct": 55.07, "demCandidate": "Lulu Seikaly", "repCandidate": "Van Taylor", "demVotes": 179458, "repVotes": 230512, "totalVotes": 418591, "margin": 12.2, "repIncumbent": true },
       { "year": 2018, "demPct": 44.25, "repPct": 54.27, "demCandidate": "Lorie Burch", "repCandidate": "Van Taylor", "demVotes": 138234, "repVotes": 169520, "totalVotes": 312358, "margin": 10.02 },
       { "year": 2016, "demPct": 34.58, "repPct": 61.2, "demCandidate": "Adam Bell", "repCandidate": "Sam Johnson", "demVotes": 109420, "repVotes": 193684, "totalVotes": 316467, "margin": 26.62, "repIncumbent": true },
-      { "year": 2014, "demPct": 17.99, "repPct": 82.01, "demCandidate": "Paul Blair (G)", "repCandidate": "Sam Johnson", "demVotes": 24876, "repVotes": 113404, "totalVotes": 138280, "margin": 64.02, "repIncumbent": true },
+      { "year": 2014, "demPct": 17.99, "repPct": 82.01, "demCandidate": "Paul Blair", "demParty": "I", "repCandidate": "Sam Johnson", "demVotes": 24876, "repVotes": 113404, "totalVotes": 138280, "margin": 64.02, "repIncumbent": true },
       { "year": 2012, "demPct": 0, "repPct": 100, "repCandidate": "Sam Johnson", "demVotes": 0, "repVotes": 187180, "totalVotes": 187180, "margin": 100, "repIncumbent": true }
     ]
   },
@@ -11442,7 +11442,7 @@ export const houseData: RaceForecast[] = [
       { "year": 2020, "demPct": 35.93, "repPct": 61.99, "demCandidate": "Carolyn Salter", "repCandidate": "Lance Gooden", "demVotes": 100743, "repVotes": 173836, "totalVotes": 280413, "margin": 26.06, "repIncumbent": true },
       { "year": 2018, "demPct": 37.55, "repPct": 62.34, "demCandidate": "Dan Wood", "repCandidate": "Lance Gooden", "demVotes": 78666, "repVotes": 130617, "totalVotes": 209507, "margin": 24.79 },
       { "year": 2016, "demPct": 19.39, "repPct": 80.61, "demCandidate": "Ken Ashby", "demParty": "I", "repCandidate": "Jeb Hensarling", "demVotes": 37406, "repVotes": 155469, "totalVotes": 192875, "margin": 61.22, "repIncumbent": true },
-      { "year": 2014, "demPct": 14.64, "repPct": 85.36, "demCandidate": "Ken Ashby (L)", "repCandidate": "Jeb Hensarling", "demVotes": 15264, "repVotes": 88998, "totalVotes": 104262, "margin": 70.72, "repIncumbent": true },
+      { "year": 2014, "demPct": 14.64, "repPct": 85.36, "demCandidate": "Ken Ashby", "demParty": "I", "repCandidate": "Jeb Hensarling", "demVotes": 15264, "repVotes": 88998, "totalVotes": 104262, "margin": 70.72, "repIncumbent": true },
       { "year": 2012, "demPct": 33.22, "repPct": 64.4, "demCandidate": "Linda S Mrosko", "repCandidate": "Jeb Hensarling", "demVotes": 69178, "repVotes": 134091, "totalVotes": 208230, "margin": 31.18, "repIncumbent": true }
     ]
   },
@@ -11514,7 +11514,7 @@ export const houseData: RaceForecast[] = [
       { "year": 2020, "demPct": 25.47, "repPct": 72.51, "demCandidate": "Elizabeth Hernandez", "repCandidate": "Kevin Brady", "demVotes": 97409, "repVotes": 277327, "totalVotes": 382471, "margin": 47.04, "repIncumbent": true },
       { "year": 2018, "demPct": 24.87, "repPct": 73.44, "demCandidate": "Steven David", "repCandidate": "Kevin Brady", "demVotes": 67930, "repVotes": 200619, "totalVotes": 273170, "margin": 48.57, "repIncumbent": true },
       { "year": 2016, "demPct": 0, "repPct": 100, "repCandidate": "Kevin Brady", "demVotes": 0, "repVotes": 236379, "totalVotes": 236379, "margin": 100, "repIncumbent": true },
-      { "year": 2014, "demPct": 10.68, "repPct": 89.32, "demCandidate": "Ken Petty (L)", "repCandidate": "Kevin Brady", "demVotes": 14947, "repVotes": 125066, "totalVotes": 140013, "margin": 78.64, "repIncumbent": true },
+      { "year": 2014, "demPct": 10.68, "repPct": 89.32, "demCandidate": "Ken Petty", "demParty": "I", "repCandidate": "Kevin Brady", "demVotes": 14947, "repVotes": 125066, "totalVotes": 140013, "margin": 78.64, "repIncumbent": true },
       { "year": 2012, "demPct": 20.33, "repPct": 77.29, "demCandidate": "Neil Burns", "repCandidate": "Kevin Brady", "demVotes": 51051, "repVotes": 194043, "totalVotes": 251052, "margin": 56.96, "repIncumbent": true }
     ]
   },
@@ -11538,7 +11538,7 @@ export const houseData: RaceForecast[] = [
       { "year": 2020, "demPct": 75.48, "repPct": 21.64, "demCandidate": "Al Green", "repCandidate": "Johnny Teague", "demVotes": 172938, "repVotes": 49575, "totalVotes": 229107, "margin": -53.84, "demIncumbent": true },
       { "year": 2018, "demPct": 89.06, "repPct": 3.88, "demCandidate": "Al Green", "repCandidate": "Phil Kurtz", "repParty": "I", "demVotes": 136256, "repVotes": 5940, "totalVotes": 153001, "margin": -85.18, "demIncumbent": true },
       { "year": 2016, "demPct": 80.64, "repPct": 19.36, "demCandidate": "Al Green", "repCandidate": "Jeff Martin", "demVotes": 152032, "repVotes": 36491, "totalVotes": 188523, "margin": -61.28, "demIncumbent": true },
-      { "year": 2014, "demPct": 90.82, "repPct": 9.18, "demCandidate": "Al Green", "repCandidate": "Johnny Johnson (L)", "demVotes": 78109, "repVotes": 7894, "totalVotes": 86003, "margin": -81.64, "demIncumbent": true },
+      { "year": 2014, "demPct": 90.82, "repPct": 9.18, "demCandidate": "Al Green", "repCandidate": "Johnny Johnson", "repParty": "I", "demVotes": 78109, "repVotes": 7894, "totalVotes": 86003, "margin": -81.64, "demIncumbent": true },
       { "year": 2012, "demPct": 78.49, "repPct": 19.69, "demCandidate": "Al Green", "repCandidate": "Steve Mueller", "demVotes": 144075, "repVotes": 36139, "totalVotes": 183566, "margin": -58.8, "demIncumbent": true }
     ]
   },
@@ -11586,7 +11586,7 @@ export const houseData: RaceForecast[] = [
       { "year": 2020, "demPct": 18.3, "repPct": 79.71, "demCandidate": "Jon Mark Hogg", "repCandidate": "August Pfluger", "demVotes": 53394, "repVotes": 232568, "totalVotes": 291773, "margin": 61.41 },
       { "year": 2018, "demPct": 18.44, "repPct": 80.14, "demCandidate": "Jennie Lou Leeder", "repCandidate": "Michael Conaway", "demVotes": 40631, "repVotes": 176603, "totalVotes": 220377, "margin": 61.7, "repIncumbent": true },
       { "year": 2016, "demPct": 10.5, "repPct": 89.5, "demCandidate": "Nicholas Landholt", "demParty": "I", "repCandidate": "Michael Conaway", "demVotes": 23677, "repVotes": 201871, "totalVotes": 225548, "margin": 79, "repIncumbent": true },
-      { "year": 2014, "demPct": 9.73, "repPct": 90.27, "demCandidate": "Ryan T Lange (L)", "repCandidate": "K Michael Conaway", "demVotes": 11635, "repVotes": 107939, "totalVotes": 119574, "margin": 80.54, "repIncumbent": true },
+      { "year": 2014, "demPct": 9.73, "repPct": 90.27, "demCandidate": "Ryan T Lange", "demParty": "I", "repCandidate": "K Michael Conaway", "demVotes": 11635, "repVotes": 107939, "totalVotes": 119574, "margin": 80.54, "repIncumbent": true },
       { "year": 2012, "demPct": 18.57, "repPct": 78.64, "demCandidate": "Jim Riley", "repCandidate": "K Michael Conaway", "demVotes": 41970, "repVotes": 177742, "totalVotes": 226023, "margin": 60.07, "repIncumbent": true }
     ]
   },
@@ -11635,7 +11635,7 @@ export const houseData: RaceForecast[] = [
       { "year": 2018, "demPct": 16.93, "repPct": 81.54, "demCandidate": "Greg Sagan", "repCandidate": "Mac Thornberry", "demVotes": 35083, "repVotes": 169027, "totalVotes": 207285, "margin": 64.61, "repIncumbent": true },
       { "year": 2016, "demPct": 6.66, "repPct": 89.97, "demCandidate": "Calvin DeWeese", "demParty": "I", "repCandidate": "Mac Thornberry", "demVotes": 14725, "repVotes": 199050, "totalVotes": 221242, "margin": 83.31, "repIncumbent": true },
       { "year": 2014, "demPct": 12.8, "repPct": 84.32, "demCandidate": "Mike Minter", "repCandidate": "Mac Thornberry", "demVotes": 16822, "repVotes": 110842, "totalVotes": 131451, "margin": 71.52, "repIncumbent": true },
-      { "year": 2012, "demPct": 6.15, "repPct": 90.98, "demCandidate": "John Robert Deek (L)", "repCandidate": "Mac Thornberry", "demVotes": 12701, "repVotes": 187775, "totalVotes": 206388, "margin": 84.83, "repIncumbent": true }
+      { "year": 2012, "demPct": 6.15, "repPct": 90.98, "demCandidate": "John Robert Deek", "demParty": "I", "repCandidate": "Mac Thornberry", "demVotes": 12701, "repVotes": 187775, "totalVotes": 206388, "margin": 84.83, "repIncumbent": true }
     ]
   },
   {
@@ -11731,7 +11731,7 @@ export const houseData: RaceForecast[] = [
       { "year": 2018, "demPct": 41.32, "repPct": 56.81, "demCandidate": "Rick Kennedy", "repCandidate": "Bill Flores", "demVotes": 98070, "repVotes": 134841, "totalVotes": 237351, "margin": 15.49, "repIncumbent": true },
       { "year": 2016, "demPct": 35.24, "repPct": 60.81, "demCandidate": "William Matta", "repCandidate": "Bill Flores", "demVotes": 86603, "repVotes": 149417, "totalVotes": 245728, "margin": 25.57, "repIncumbent": true },
       { "year": 2014, "demPct": 32.4, "repPct": 64.58, "demCandidate": "Nick Haynes", "repCandidate": "Bill Flores", "demVotes": 43049, "repVotes": 85807, "totalVotes": 132865, "margin": 32.18, "repIncumbent": true },
-      { "year": 2012, "demPct": 20.07, "repPct": 79.93, "demCandidate": "Ben Easton (L)", "repCandidate": "Bill Flores", "demVotes": 35978, "repVotes": 143284, "totalVotes": 179262, "margin": 59.86, "repIncumbent": true }
+      { "year": 2012, "demPct": 20.07, "repPct": 79.93, "demCandidate": "Ben Easton", "demParty": "I", "repCandidate": "Bill Flores", "demVotes": 35978, "repVotes": 143284, "totalVotes": 179262, "margin": 59.86, "repIncumbent": true }
     ]
   },
   {
@@ -11779,7 +11779,7 @@ export const houseData: RaceForecast[] = [
       { "year": 2018, "demPct": 24.77, "repPct": 75.23, "demCandidate": "Miguel Levario", "repCandidate": "Jodey Arrington", "demVotes": 50039, "repVotes": 151946, "totalVotes": 201985, "margin": 50.46, "repIncumbent": true },
       { "year": 2016, "demPct": 8.54, "repPct": 86.65, "demCandidate": "Troy Bonar", "demParty": "I", "repCandidate": "Jodey Arrington", "demVotes": 17376, "repVotes": 176314, "totalVotes": 203475, "margin": 78.11 },
       { "year": 2014, "demPct": 18.37, "repPct": 77.18, "demCandidate": "Neal Marchbanks", "repCandidate": "Randy Neugebauer", "demVotes": 21458, "repVotes": 90160, "totalVotes": 116818, "margin": 58.81, "repIncumbent": true },
-      { "year": 2012, "demPct": 15.01, "repPct": 84.99, "demCandidate": "Chip Peterson (L)", "repCandidate": "Randy Neugebauer", "demVotes": 28824, "repVotes": 163239, "totalVotes": 192063, "margin": 69.98, "repIncumbent": true }
+      { "year": 2012, "demPct": 15.01, "repPct": 84.99, "demCandidate": "Chip Peterson", "demParty": "I", "repCandidate": "Randy Neugebauer", "demVotes": 28824, "repVotes": 163239, "totalVotes": 192063, "margin": 69.98, "repIncumbent": true }
     ]
   },
   {
@@ -11802,7 +11802,7 @@ export const houseData: RaceForecast[] = [
       { "year": 2020, "demPct": 64.67, "repPct": 33.11, "demCandidate": "Joaquin Castro", "repCandidate": "Mauro Garza", "demVotes": 175078, "repVotes": 89628, "totalVotes": 270723, "margin": -31.56, "demIncumbent": true },
       { "year": 2018, "demPct": 80.85, "repPct": 19.15, "demCandidate": "Joaquin Castro", "repCandidate": "Jeffrey Blunt", "repParty": "I", "demVotes": 139038, "repVotes": 32925, "totalVotes": 171963, "margin": -61.7, "demIncumbent": true },
       { "year": 2016, "demPct": 79.74, "repPct": 15.48, "demCandidate": "Joaquin Castro", "repCandidate": "Jeffrey Blunt", "repParty": "I", "demVotes": 149640, "repVotes": 29055, "totalVotes": 187669, "margin": -64.26, "demIncumbent": true },
-      { "year": 2014, "demPct": 75.66, "repPct": 24.34, "demCandidate": "Joaquin Castro", "repCandidate": "Jeffrey Blunt (L)", "demVotes": 66554, "repVotes": 21410, "totalVotes": 87964, "margin": -51.32, "demIncumbent": true },
+      { "year": 2014, "demPct": 75.66, "repPct": 24.34, "demCandidate": "Joaquin Castro", "repCandidate": "Jeffrey Blunt", "repParty": "I", "demVotes": 66554, "repVotes": 21410, "totalVotes": 87964, "margin": -51.32, "demIncumbent": true },
       { "year": 2012, "demPct": 63.93, "repPct": 33.5, "demCandidate": "Joaquin Castro", "repCandidate": "David Rosa", "demVotes": 119032, "repVotes": 62376, "totalVotes": 186177, "margin": -30.43 }
     ]
   },
@@ -11826,7 +11826,7 @@ export const houseData: RaceForecast[] = [
       { "year": 2020, "demPct": 45.35, "repPct": 51.95, "demCandidate": "Wendy Davis", "repCandidate": "Chip Roy", "demVotes": 205780, "repVotes": 235740, "totalVotes": 453750, "margin": 6.6, "repIncumbent": true },
       { "year": 2018, "demPct": 47.63, "repPct": 50.24, "demCandidate": "Joseph Kopser", "repCandidate": "Chip Roy", "demVotes": 168421, "repVotes": 177654, "totalVotes": 353617, "margin": 2.61 },
       { "year": 2016, "demPct": 36.45, "repPct": 57.01, "demCandidate": "Tom Wakely", "repCandidate": "Lamar Smith", "demVotes": 129765, "repVotes": 202967, "totalVotes": 356031, "margin": 20.56, "repIncumbent": true },
-      { "year": 2014, "demPct": 14.73, "repPct": 71.78, "demCandidate": "Antonio Diaz (G)", "repCandidate": "Lamar Smith", "demVotes": 27831, "repVotes": 135660, "totalVotes": 188996, "margin": 57.05, "repIncumbent": true },
+      { "year": 2014, "demPct": 14.73, "repPct": 71.78, "demCandidate": "Antonio Diaz", "demParty": "I", "repCandidate": "Lamar Smith", "demVotes": 27831, "repVotes": 135660, "totalVotes": 188996, "margin": 57.05, "repIncumbent": true },
       { "year": 2012, "demPct": 35.4, "repPct": 60.55, "demCandidate": "Candace E Duval", "repCandidate": "Lamar Smith", "demVotes": 109326, "repVotes": 187015, "totalVotes": 308865, "margin": 25.15, "repIncumbent": true }
     ]
   },
@@ -11946,7 +11946,7 @@ export const houseData: RaceForecast[] = [
       { "year": 2020, "demPct": 37.25, "repPct": 60.61, "demCandidate": "Carol Iannuzzi", "repCandidate": "Michael Burgess", "demVotes": 161009, "repVotes": 261963, "totalVotes": 432215, "margin": 23.36, "repIncumbent": true },
       { "year": 2018, "demPct": 39.02, "repPct": 59.38, "demCandidate": "Linsey Fagan", "repCandidate": "Michael Burgess", "demVotes": 121938, "repVotes": 185551, "totalVotes": 312505, "margin": 20.36, "repIncumbent": true },
       { "year": 2016, "demPct": 29.62, "repPct": 66.36, "demCandidate": "Eric Mauck", "repCandidate": "Michael Burgess", "demVotes": 94507, "repVotes": 211730, "totalVotes": 319080, "margin": 36.74, "repIncumbent": true },
-      { "year": 2014, "demPct": 17.34, "repPct": 82.66, "demCandidate": "Mark Boler (L)", "repCandidate": "Michael Burgess", "demVotes": 24526, "repVotes": 116944, "totalVotes": 141470, "margin": 65.32, "repIncumbent": true },
+      { "year": 2014, "demPct": 17.34, "repPct": 82.66, "demCandidate": "Mark Boler", "demParty": "I", "repCandidate": "Michael Burgess", "demVotes": 24526, "repVotes": 116944, "totalVotes": 141470, "margin": 65.32, "repIncumbent": true },
       { "year": 2012, "demPct": 28.69, "repPct": 68.27, "demCandidate": "David Sanchez", "repCandidate": "Michael Burgess", "demVotes": 74237, "repVotes": 176642, "totalVotes": 258723, "margin": 39.58, "repIncumbent": true }
     ]
   },
@@ -11994,7 +11994,7 @@ export const houseData: RaceForecast[] = [
       { "year": 2020, "demPct": 58.3, "repPct": 38.98, "demCandidate": "Henry Cuellar", "repCandidate": "Sandra Whitten", "demVotes": 137494, "repVotes": 91925, "totalVotes": 235844, "margin": -19.32, "demIncumbent": true },
       { "year": 2018, "demPct": 84.39, "repPct": 15.61, "demCandidate": "Henry Cuellar", "repCandidate": "Arthur Thomas IV", "repParty": "I", "demVotes": 117494, "repVotes": 21732, "totalVotes": 139226, "margin": -68.78, "demIncumbent": true },
       { "year": 2016, "demPct": 66.19, "repPct": 31.31, "demCandidate": "Henry Cuellar", "repCandidate": "Zeffen Hardin", "demVotes": 122086, "repVotes": 57740, "totalVotes": 184442, "margin": -34.88, "demIncumbent": true },
-      { "year": 2014, "demPct": 82.1, "repPct": 13.34, "demCandidate": "Henry Cuellar", "repCandidate": "William Aikens (L)", "demVotes": 62508, "repVotes": 10153, "totalVotes": 76136, "margin": -68.76, "demIncumbent": true },
+      { "year": 2014, "demPct": 82.1, "repPct": 13.34, "demCandidate": "Henry Cuellar", "repCandidate": "William Aikens", "repParty": "I", "demVotes": 62508, "repVotes": 10153, "totalVotes": 76136, "margin": -68.76, "demIncumbent": true },
       { "year": 2012, "demPct": 67.89, "repPct": 29.77, "demCandidate": "Henry Cuellar", "repCandidate": "William R Hayward", "demVotes": 112456, "repVotes": 49309, "totalVotes": 165645, "margin": -38.12, "demIncumbent": true }
     ]
   },
@@ -12018,8 +12018,8 @@ export const houseData: RaceForecast[] = [
       { "year": 2020, "demPct": 71.13, "repPct": 27.38, "demCandidate": "Sylvia Garcia", "repCandidate": "Jaimy Blanco", "demVotes": 111305, "repVotes": 42840, "totalVotes": 156473, "margin": -43.75, "demIncumbent": true },
       { "year": 2018, "demPct": 75.06, "repPct": 23.91, "demCandidate": "Sylvia Garcia", "repCandidate": "Phillip Aronoff", "demVotes": 88188, "repVotes": 28098, "totalVotes": 117494, "margin": -51.15 },
       { "year": 2016, "demPct": 72.47, "repPct": 23.98, "demCandidate": "Gene Green", "repCandidate": "Julio Garza", "demVotes": 95649, "repVotes": 31646, "totalVotes": 131982, "margin": -48.49, "demIncumbent": true },
-      { "year": 2014, "demPct": 89.55, "repPct": 10.45, "demCandidate": "Gene Green", "repCandidate": "James Stanczak (L)", "demVotes": 41321, "repVotes": 4822, "totalVotes": 46143, "margin": -79.1, "demIncumbent": true },
-      { "year": 2012, "demPct": 90, "repPct": 5.23, "demCandidate": "Gene Green", "repCandidate": "James Stanczak (L)", "demVotes": 86053, "repVotes": 4996, "totalVotes": 95611, "margin": -84.77, "demIncumbent": true }
+      { "year": 2014, "demPct": 89.55, "repPct": 10.45, "demCandidate": "Gene Green", "repCandidate": "James Stanczak", "repParty": "I", "demVotes": 41321, "repVotes": 4822, "totalVotes": 46143, "margin": -79.1, "demIncumbent": true },
+      { "year": 2012, "demPct": 90, "repPct": 5.23, "demCandidate": "Gene Green", "repCandidate": "James Stanczak", "repParty": "I", "demVotes": 86053, "repVotes": 4996, "totalVotes": 95611, "margin": -84.77, "demIncumbent": true }
     ]
   },
   {
@@ -12042,7 +12042,7 @@ export const houseData: RaceForecast[] = [
       { "year": 2020, "demPct": 77.49, "repPct": 18.41, "demCandidate": "Eddie Bernice Johnson", "repCandidate": "Tre Pennie", "demVotes": 204928, "repVotes": 48685, "totalVotes": 264464, "margin": -59.08, "demIncumbent": true },
       { "year": 2018, "demPct": 91.05, "repPct": 8.95, "demCandidate": "Eddie Bernice Johnson", "repCandidate": "Shawn Jones", "repParty": "I", "demVotes": 166784, "repVotes": 16390, "totalVotes": 183174, "margin": -82.1, "demIncumbent": true },
       { "year": 2016, "demPct": 77.92, "repPct": 18.97, "demCandidate": "Eddie Bernice Johnson", "repCandidate": "Charles Lingerfelt", "demVotes": 170502, "repVotes": 41518, "totalVotes": 218826, "margin": -58.95, "demIncumbent": true },
-      { "year": 2014, "demPct": 87.95, "repPct": 6.76, "demCandidate": "Eddie Bernice Johnson", "repCandidate": "Max W Koch III (L)", "demVotes": 93041, "repVotes": 7154, "totalVotes": 105793, "margin": -81.19, "demIncumbent": true },
+      { "year": 2014, "demPct": 87.95, "repPct": 6.76, "demCandidate": "Eddie Bernice Johnson", "repCandidate": "Max W Koch III", "repParty": "I", "demVotes": 93041, "repVotes": 7154, "totalVotes": 105793, "margin": -81.19, "demIncumbent": true },
       { "year": 2012, "demPct": 78.82, "repPct": 19, "demCandidate": "Eddie Bernice Johnson", "repCandidate": "Travis Washington Jr", "demVotes": 171059, "repVotes": 41222, "totalVotes": 217014, "margin": -59.82, "demIncumbent": true }
     ]
   },
@@ -12114,7 +12114,7 @@ export const houseData: RaceForecast[] = [
       { "year": 2020, "demPct": 66.82, "repPct": 25.15, "demCandidate": "Marc Veasey", "repCandidate": "Fabian Cordova Vasquez", "demVotes": 105317, "repVotes": 39638, "totalVotes": 157606, "margin": -41.67, "demIncumbent": true },
       { "year": 2018, "demPct": 76.16, "repPct": 21.91, "demCandidate": "Marc Veasey", "repCandidate": "Willie Billups", "demVotes": 90805, "repVotes": 26120, "totalVotes": 119224, "margin": -54.25, "demIncumbent": true },
       { "year": 2016, "demPct": 73.71, "repPct": 26.29, "demCandidate": "Marc Veasey", "repCandidate": "Mark Mitchell", "demVotes": 93147, "repVotes": 33222, "totalVotes": 126369, "margin": -47.42, "demIncumbent": true },
-      { "year": 2014, "demPct": 86.51, "repPct": 13.49, "demCandidate": "Marc Veasey", "repCandidate": "Jason Reeves (L)", "demVotes": 43769, "repVotes": 6823, "totalVotes": 50592, "margin": -73.02, "demIncumbent": true },
+      { "year": 2014, "demPct": 86.51, "repPct": 13.49, "demCandidate": "Marc Veasey", "repCandidate": "Jason Reeves", "repParty": "I", "demVotes": 43769, "repVotes": 6823, "totalVotes": 50592, "margin": -73.02, "demIncumbent": true },
       { "year": 2012, "demPct": 72.51, "repPct": 25.77, "demCandidate": "Marc Veasey", "repCandidate": "Chuck Bradley", "demVotes": 85114, "repVotes": 30252, "totalVotes": 117375, "margin": -46.74 }
     ]
   },
@@ -12488,7 +12488,7 @@ export const houseData: RaceForecast[] = [
       { "year": 2020, "demPct": 35.29, "repPct": 64.59, "demCandidate": "Nicholas Betts", "repCandidate": "Ben Cline", "demVotes": 134729, "repVotes": 246606, "totalVotes": 381813, "margin": 29.3, "repIncumbent": true },
       { "year": 2018, "demPct": 40.21, "repPct": 59.69, "demCandidate": "Jennifer Lynn Lewis", "repCandidate": "Ben Cline", "demVotes": 113133, "repVotes": 167957, "totalVotes": 281377, "margin": 19.48 },
       { "year": 2016, "demPct": 33.15, "repPct": 66.63, "demCandidate": "Kai Degner", "repCandidate": "Bob Goodlatte", "demVotes": 112170, "repVotes": 225471, "totalVotes": 338409, "margin": 33.48, "repIncumbent": true },
-      { "year": 2014, "demPct": 12.33, "repPct": 74.51, "demCandidate": "Will Hammer (L)", "repCandidate": "Bob Goodlatte", "demVotes": 22161, "repVotes": 133898, "totalVotes": 179708, "margin": 62.18, "repIncumbent": true },
+      { "year": 2014, "demPct": 12.33, "repPct": 74.51, "demCandidate": "Will Hammer", "demParty": "I", "repCandidate": "Bob Goodlatte", "demVotes": 22161, "repVotes": 133898, "totalVotes": 179708, "margin": 62.18, "repIncumbent": true },
       { "year": 2012, "demPct": 34.56, "repPct": 65.23, "demCandidate": "Andy B Schmookler", "repCandidate": "Bob Goodlatte", "demVotes": 111949, "repVotes": 211278, "totalVotes": 323893, "margin": 30.67, "repIncumbent": true }
     ]
   },
@@ -15936,8 +15936,8 @@ export const houseStatewideResults: Record<string, HouseStatewideResult[]> = {
     { "year": 2018, "race": "Governor", "demPct": 42.6, "repPct": 56.5, "demVotes": 108182, "repVotes": 143440, "totalVotes": 253910 },
     { "year": 2016, "race": "President", "demPct": 40.9, "repPct": 56.4, "demVotes": 110359, "repVotes": 152388, "totalVotes": 270150 },
     { "year": 2016, "race": "Senate", "demPct": 36.4, "repPct": 59.7, "demVotes": 92196, "repVotes": 151284, "totalVotes": 253410 },
-    { "year": 2014, "race": "Governor", "demPct": 41.5, "repPct": 56.2, "demVotes": 64575, "repVotes": 87443, "totalVotes": 155586 },
-    { "year": 2014, "race": "Senate", "demPct": 41.9, "repPct": 56.4, "demVotes": 65869, "repVotes": 88844, "totalVotes": 157390 },
+    { "year": 2014, "race": "Governor", "demPct": 41.6, "repPct": 56.1, "demVotes": 64785, "repVotes": 87412, "totalVotes": 155750 },
+    { "year": 2014, "race": "Senate", "demPct": 41.9, "repPct": 56.4, "demVotes": 66000, "repVotes": 88860, "totalVotes": 157532 },
     { "year": 2012, "race": "President", "demPct": 43, "repPct": 55.9, "demVotes": 111949, "repVotes": 145460, "totalVotes": 260272 }
   ],
   "1302": [
@@ -15950,8 +15950,8 @@ export const houseStatewideResults: Record<string, HouseStatewideResult[]> = {
     { "year": 2018, "race": "Governor", "demPct": 55.9, "repPct": 43.6, "demVotes": 130087, "repVotes": 101537, "totalVotes": 232755 },
     { "year": 2016, "race": "President", "demPct": 55, "repPct": 43.2, "demVotes": 136539, "repVotes": 107244, "totalVotes": 248064 },
     { "year": 2016, "race": "Senate", "demPct": 50.5, "repPct": 46.9, "demVotes": 116598, "repVotes": 108405, "totalVotes": 230924 },
-    { "year": 2014, "race": "Governor", "demPct": 56.7, "repPct": 41.5, "demVotes": 92799, "repVotes": 67883, "totalVotes": 163631 },
-    { "year": 2014, "race": "Senate", "demPct": 56.2, "repPct": 42.2, "demVotes": 92828, "repVotes": 69825, "totalVotes": 165286 },
+    { "year": 2014, "race": "Governor", "demPct": 56.6, "repPct": 41.8, "demVotes": 91710, "repVotes": 67676, "totalVotes": 161937 },
+    { "year": 2014, "race": "Senate", "demPct": 56.1, "repPct": 42.5, "demVotes": 91861, "repVotes": 69576, "totalVotes": 163646 },
     { "year": 2012, "race": "President", "demPct": 58.6, "repPct": 40.8, "demVotes": 153998, "repVotes": 107242, "totalVotes": 262817 }
   ],
   "1303": [
@@ -15964,8 +15964,8 @@ export const houseStatewideResults: Record<string, HouseStatewideResult[]> = {
     { "year": 2018, "race": "Governor", "demPct": 34.8, "repPct": 64.2, "demVotes": 103785, "repVotes": 191382, "totalVotes": 298123 },
     { "year": 2016, "race": "President", "demPct": 32.7, "repPct": 64.4, "demVotes": 102052, "repVotes": 201076, "totalVotes": 312229 },
     { "year": 2016, "race": "Senate", "demPct": 29.2, "repPct": 66.6, "demVotes": 86833, "repVotes": 197827, "totalVotes": 297186 },
-    { "year": 2014, "race": "Governor", "demPct": 33.2, "repPct": 64.2, "demVotes": 64748, "repVotes": 125204, "totalVotes": 194919 },
-    { "year": 2014, "race": "Senate", "demPct": 33.1, "repPct": 64.8, "demVotes": 65000, "repVotes": 127143, "totalVotes": 196277 },
+    { "year": 2014, "race": "Governor", "demPct": 33.8, "repPct": 63.7, "demVotes": 66115, "repVotes": 124716, "totalVotes": 195707 },
+    { "year": 2014, "race": "Senate", "demPct": 33.6, "repPct": 64.3, "demVotes": 66241, "repVotes": 126654, "totalVotes": 197053 },
     { "year": 2012, "race": "President", "demPct": 33, "repPct": 65.9, "demVotes": 97746, "repVotes": 195071, "totalVotes": 296074 }
   ],
   "1304": [
@@ -15978,8 +15978,8 @@ export const houseStatewideResults: Record<string, HouseStatewideResult[]> = {
     { "year": 2018, "race": "Governor", "demPct": 79.3, "repPct": 20, "demVotes": 233715, "repVotes": 59072, "totalVotes": 294773 },
     { "year": 2016, "race": "President", "demPct": 75.3, "repPct": 22.3, "demVotes": 224801, "repVotes": 66489, "totalVotes": 298610 },
     { "year": 2016, "race": "Senate", "demPct": 70.3, "repPct": 26.2, "demVotes": 200675, "repVotes": 74904, "totalVotes": 285542 },
-    { "year": 2014, "race": "Governor", "demPct": 72.8, "repPct": 25.4, "demVotes": 147174, "repVotes": 51315, "totalVotes": 202275 },
-    { "year": 2014, "race": "Senate", "demPct": 73.9, "repPct": 25, "demVotes": 150454, "repVotes": 50791, "totalVotes": 203457 },
+    { "year": 2014, "race": "Governor", "demPct": 72.6, "repPct": 25.8, "demVotes": 146154, "repVotes": 51916, "totalVotes": 201357 },
+    { "year": 2014, "race": "Senate", "demPct": 73.6, "repPct": 25.1, "demVotes": 149223, "repVotes": 50843, "totalVotes": 202742 },
     { "year": 2012, "race": "President", "demPct": 73.6, "repPct": 25.6, "demVotes": 218499, "repVotes": 75951, "totalVotes": 296825 }
   ],
   "1305": [
@@ -15992,8 +15992,8 @@ export const houseStatewideResults: Record<string, HouseStatewideResult[]> = {
     { "year": 2018, "race": "Governor", "demPct": 87.9, "repPct": 11.3, "demVotes": 268485, "repVotes": 34577, "totalVotes": 305501 },
     { "year": 2016, "race": "President", "demPct": 85, "repPct": 11.9, "demVotes": 260021, "repVotes": 36400, "totalVotes": 305988 },
     { "year": 2016, "race": "Senate", "demPct": 76, "repPct": 19.9, "demVotes": 222784, "repVotes": 58278, "totalVotes": 293162 },
-    { "year": 2014, "race": "Governor", "demPct": 81.7, "repPct": 16, "demVotes": 159420, "repVotes": 31269, "totalVotes": 195065 },
-    { "year": 2014, "race": "Senate", "demPct": 83.6, "repPct": 15.4, "demVotes": 164152, "repVotes": 30334, "totalVotes": 196448 },
+    { "year": 2014, "race": "Governor", "demPct": 83, "repPct": 15.4, "demVotes": 159933, "repVotes": 29635, "totalVotes": 192779 },
+    { "year": 2014, "race": "Senate", "demPct": 84.4, "repPct": 14.4, "demVotes": 163853, "repVotes": 27881, "totalVotes": 194207 },
     { "year": 2012, "race": "President", "demPct": 83.1, "repPct": 15.8, "demVotes": 241217, "repVotes": 45887, "totalVotes": 290297 }
   ],
   "1306": [
@@ -16006,8 +16006,8 @@ export const houseStatewideResults: Record<string, HouseStatewideResult[]> = {
     { "year": 2018, "race": "Governor", "demPct": 51, "repPct": 47.5, "demVotes": 163083, "repVotes": 151979, "totalVotes": 319931 },
     { "year": 2016, "race": "President", "demPct": 46.8, "repPct": 48.3, "demVotes": 155185, "repVotes": 160105, "totalVotes": 331445 },
     { "year": 2016, "race": "Senate", "demPct": 37, "repPct": 57.9, "demVotes": 119970, "repVotes": 187952, "totalVotes": 324455 },
-    { "year": 2014, "race": "Governor", "demPct": 36.7, "repPct": 61.2, "demVotes": 76591, "repVotes": 127706, "totalVotes": 208578 },
-    { "year": 2014, "race": "Senate", "demPct": 37.6, "repPct": 59.7, "demVotes": 78772, "repVotes": 125239, "totalVotes": 209662 },
+    { "year": 2014, "race": "Governor", "demPct": 36.5, "repPct": 60.6, "demVotes": 78131, "repVotes": 129919, "totalVotes": 214262 },
+    { "year": 2014, "race": "Senate", "demPct": 38.1, "repPct": 59.9, "demVotes": 81859, "repVotes": 128867, "totalVotes": 215097 },
     { "year": 2012, "race": "President", "demPct": 37.5, "repPct": 60.8, "demVotes": 115017, "repVotes": 186807, "totalVotes": 307044 }
   ],
   "1307": [
@@ -16020,8 +16020,8 @@ export const houseStatewideResults: Record<string, HouseStatewideResult[]> = {
     { "year": 2018, "race": "Governor", "demPct": 50, "repPct": 48.7, "demVotes": 141732, "repVotes": 137894, "totalVotes": 283368 },
     { "year": 2016, "race": "President", "demPct": 44.7, "repPct": 51.2, "demVotes": 131853, "repVotes": 151153, "totalVotes": 295088 },
     { "year": 2016, "race": "Senate", "demPct": 38.7, "repPct": 56.2, "demVotes": 109482, "repVotes": 158816, "totalVotes": 282838 },
-    { "year": 2014, "race": "Governor", "demPct": 36.8, "repPct": 60.4, "demVotes": 65525, "repVotes": 107401, "totalVotes": 177823 },
-    { "year": 2014, "race": "Senate", "demPct": 37.6, "repPct": 60.2, "demVotes": 67136, "repVotes": 107694, "totalVotes": 178770 },
+    { "year": 2014, "race": "Governor", "demPct": 36.4, "repPct": 60.8, "demVotes": 63831, "repVotes": 106841, "totalVotes": 175584 },
+    { "year": 2014, "race": "Senate", "demPct": 37.1, "repPct": 60.7, "demVotes": 65507, "repVotes": 107100, "totalVotes": 176483 },
     { "year": 2012, "race": "President", "demPct": 38.3, "repPct": 60.2, "demVotes": 101065, "repVotes": 158854, "totalVotes": 263877 }
   ],
   "1308": [
@@ -16034,8 +16034,8 @@ export const houseStatewideResults: Record<string, HouseStatewideResult[]> = {
     { "year": 2018, "race": "Governor", "demPct": 35.2, "repPct": 64.1, "demVotes": 90331, "repVotes": 164589, "totalVotes": 256640 },
     { "year": 2016, "race": "President", "demPct": 34.4, "repPct": 63.4, "demVotes": 91065, "repVotes": 167908, "totalVotes": 264920 },
     { "year": 2016, "race": "Senate", "demPct": 30.8, "repPct": 66, "demVotes": 76755, "repVotes": 164237, "totalVotes": 248910 },
-    { "year": 2014, "race": "Governor", "demPct": 37, "repPct": 61, "demVotes": 61008, "repVotes": 100786, "totalVotes": 165108 },
-    { "year": 2014, "race": "Senate", "demPct": 35.7, "repPct": 62.7, "demVotes": 59644, "repVotes": 104695, "totalVotes": 166934 },
+    { "year": 2014, "race": "Governor", "demPct": 37.1, "repPct": 60.8, "demVotes": 61511, "repVotes": 100927, "totalVotes": 166016 },
+    { "year": 2014, "race": "Senate", "demPct": 35.8, "repPct": 62.5, "demVotes": 60149, "repVotes": 104845, "totalVotes": 167794 },
     { "year": 2012, "race": "President", "demPct": 37.5, "repPct": 61.6, "demVotes": 99677, "repVotes": 163908, "totalVotes": 265979 }
   ],
   "1309": [
@@ -16048,8 +16048,8 @@ export const houseStatewideResults: Record<string, HouseStatewideResult[]> = {
     { "year": 2018, "race": "Governor", "demPct": 20.1, "repPct": 78.8, "demVotes": 57736, "repVotes": 225989, "totalVotes": 286751 },
     { "year": 2016, "race": "President", "demPct": 19.4, "repPct": 77.7, "demVotes": 57619, "repVotes": 230909, "totalVotes": 297117 },
     { "year": 2016, "race": "Senate", "demPct": 17.6, "repPct": 77.5, "demVotes": 49839, "repVotes": 219542, "totalVotes": 283178 },
-    { "year": 2014, "race": "Governor", "demPct": 20.8, "repPct": 76.4, "demVotes": 37957, "repVotes": 139361, "totalVotes": 182315 },
-    { "year": 2014, "race": "Senate", "demPct": 21.3, "repPct": 76.2, "demVotes": 39062, "repVotes": 139511, "totalVotes": 183014 },
+    { "year": 2014, "race": "Governor", "demPct": 20.8, "repPct": 76.4, "demVotes": 37893, "repVotes": 139547, "totalVotes": 182545 },
+    { "year": 2014, "race": "Senate", "demPct": 21.3, "repPct": 76.2, "demVotes": 39041, "repVotes": 139691, "totalVotes": 183280 },
     { "year": 2012, "race": "President", "demPct": 20.5, "repPct": 78.1, "demVotes": 54388, "repVotes": 207498, "totalVotes": 265604 }
   ],
   "1310": [
@@ -16062,8 +16062,8 @@ export const houseStatewideResults: Record<string, HouseStatewideResult[]> = {
     { "year": 2018, "race": "Governor", "demPct": 37.8, "repPct": 61.4, "demVotes": 116203, "repVotes": 188897, "totalVotes": 307786 },
     { "year": 2016, "race": "President", "demPct": 35.9, "repPct": 61.2, "demVotes": 112894, "repVotes": 192608, "totalVotes": 314845 },
     { "year": 2016, "race": "Senate", "demPct": 32, "repPct": 64, "demVotes": 95913, "repVotes": 191984, "totalVotes": 299988 },
-    { "year": 2014, "race": "Governor", "demPct": 35.2, "repPct": 62.4, "demVotes": 69232, "repVotes": 122526, "totalVotes": 196474 },
-    { "year": 2014, "race": "Senate", "demPct": 35.5, "repPct": 62.4, "demVotes": 70337, "repVotes": 123480, "totalVotes": 197898 },
+    { "year": 2014, "race": "Governor", "demPct": 35.4, "repPct": 62.2, "demVotes": 70349, "repVotes": 123693, "totalVotes": 198821 },
+    { "year": 2014, "race": "Senate", "demPct": 35.6, "repPct": 62.4, "demVotes": 71266, "repVotes": 124890, "totalVotes": 200197 },
     { "year": 2012, "race": "President", "demPct": 36.3, "repPct": 62.5, "demVotes": 107039, "repVotes": 184160, "totalVotes": 294736 }
   ],
   "1311": [
@@ -16076,8 +16076,8 @@ export const houseStatewideResults: Record<string, HouseStatewideResult[]> = {
     { "year": 2018, "race": "Governor", "demPct": 39.2, "repPct": 59.4, "demVotes": 123374, "repVotes": 186636, "totalVotes": 314392 },
     { "year": 2016, "race": "President", "demPct": 35.3, "repPct": 60.3, "demVotes": 116295, "repVotes": 198681, "totalVotes": 329306 },
     { "year": 2016, "race": "Senate", "demPct": 30, "repPct": 64.5, "demVotes": 96020, "repVotes": 206553, "totalVotes": 320243 },
-    { "year": 2014, "race": "Governor", "demPct": 31.4, "repPct": 65.7, "demVotes": 63841, "repVotes": 133700, "totalVotes": 203443 },
-    { "year": 2014, "race": "Senate", "demPct": 31.7, "repPct": 66, "demVotes": 64631, "repVotes": 134716, "totalVotes": 204162 },
+    { "year": 2014, "race": "Governor", "demPct": 31.1, "repPct": 65.9, "demVotes": 62711, "repVotes": 132970, "totalVotes": 201795 },
+    { "year": 2014, "race": "Senate", "demPct": 31.4, "repPct": 66.3, "demVotes": 63495, "repVotes": 134228, "totalVotes": 202470 },
     { "year": 2012, "race": "President", "demPct": 31.5, "repPct": 66.9, "demVotes": 94447, "repVotes": 201014, "totalVotes": 300265 }
   ],
   "1312": [
@@ -16090,8 +16090,8 @@ export const houseStatewideResults: Record<string, HouseStatewideResult[]> = {
     { "year": 2018, "race": "Governor", "demPct": 41.6, "repPct": 57.7, "demVotes": 105630, "repVotes": 146624, "totalVotes": 254099 },
     { "year": 2016, "race": "President", "demPct": 40.7, "repPct": 56.9, "demVotes": 108997, "repVotes": 152277, "totalVotes": 267810 },
     { "year": 2016, "race": "Senate", "demPct": 36.7, "repPct": 60.1, "demVotes": 92308, "repVotes": 151354, "totalVotes": 251779 },
-    { "year": 2014, "race": "Governor", "demPct": 40.8, "repPct": 56.9, "demVotes": 67763, "repVotes": 94510, "totalVotes": 165985 },
-    { "year": 2014, "race": "Senate", "demPct": 41.4, "repPct": 56.9, "demVotes": 69172, "repVotes": 95126, "totalVotes": 167163 },
+    { "year": 2014, "race": "Governor", "demPct": 40.8, "repPct": 56.9, "demVotes": 67591, "repVotes": 94269, "totalVotes": 165531 },
+    { "year": 2014, "race": "Senate", "demPct": 41.4, "repPct": 56.9, "demVotes": 69067, "repVotes": 94857, "totalVotes": 166738 },
     { "year": 2012, "race": "President", "demPct": 43.6, "repPct": 55.4, "demVotes": 117085, "repVotes": 148688, "totalVotes": 268458 }
   ],
   "1313": [
@@ -16104,8 +16104,8 @@ export const houseStatewideResults: Record<string, HouseStatewideResult[]> = {
     { "year": 2018, "race": "Governor", "demPct": 76, "repPct": 23.4, "demVotes": 226028, "repVotes": 69499, "totalVotes": 297409 },
     { "year": 2016, "race": "President", "demPct": 71, "repPct": 26.6, "demVotes": 213757, "repVotes": 80048, "totalVotes": 300950 },
     { "year": 2016, "race": "Senate", "demPct": 66.5, "repPct": 30.1, "demVotes": 190550, "repVotes": 86340, "totalVotes": 286682 },
-    { "year": 2014, "race": "Governor", "demPct": 68, "repPct": 29.9, "demVotes": 134606, "repVotes": 59220, "totalVotes": 197989 },
-    { "year": 2014, "race": "Senate", "demPct": 69.2, "repPct": 29.6, "demVotes": 137863, "repVotes": 58899, "totalVotes": 199316 },
+    { "year": 2014, "race": "Governor", "demPct": 68.2, "repPct": 29.9, "demVotes": 134527, "repVotes": 58936, "totalVotes": 197237 },
+    { "year": 2014, "race": "Senate", "demPct": 69.2, "repPct": 29.3, "demVotes": 137391, "repVotes": 58122, "totalVotes": 198677 },
     { "year": 2012, "race": "President", "demPct": 69.2, "repPct": 30, "demVotes": 202794, "repVotes": 87785, "totalVotes": 292922 }
   ],
   "1314": [
@@ -16118,8 +16118,8 @@ export const houseStatewideResults: Record<string, HouseStatewideResult[]> = {
     { "year": 2018, "race": "Governor", "demPct": 23.6, "repPct": 75.4, "demVotes": 55314, "repVotes": 176293, "totalVotes": 233890 },
     { "year": 2016, "race": "President", "demPct": 22.1, "repPct": 75, "demVotes": 56526, "repVotes": 191818, "totalVotes": 255851 },
     { "year": 2016, "race": "Senate", "demPct": 20.8, "repPct": 74.5, "demVotes": 49803, "repVotes": 178330, "totalVotes": 239495 },
-    { "year": 2014, "race": "Governor", "demPct": 28, "repPct": 68.5, "demVotes": 39555, "repVotes": 96912, "totalVotes": 141458 },
-    { "year": 2014, "race": "Senate", "demPct": 25.3, "repPct": 71.7, "demVotes": 35890, "repVotes": 101792, "totalVotes": 142027 },
+    { "year": 2014, "race": "Governor", "demPct": 28, "repPct": 68.5, "demVotes": 39553, "repVotes": 96779, "totalVotes": 141326 },
+    { "year": 2014, "race": "Senate", "demPct": 25.3, "repPct": 71.7, "demVotes": 35858, "repVotes": 101675, "totalVotes": 141888 },
     { "year": 2012, "race": "President", "demPct": 25.3, "repPct": 73.2, "demVotes": 58906, "repVotes": 170364, "totalVotes": 232761 }
   ],
   "1501": [
@@ -16132,8 +16132,8 @@ export const houseStatewideResults: Record<string, HouseStatewideResult[]> = {
     { "year": 2018, "race": "Senate", "demPct": 70.1, "repPct": 29.9, "demVotes": 130918, "repVotes": 55789, "totalVotes": 186707 },
     { "year": 2016, "race": "President", "demPct": 63.1, "repPct": 30.5, "demVotes": 132009, "repVotes": 63916, "totalVotes": 209300 },
     { "year": 2016, "race": "Senate", "demPct": 74, "repPct": 22.5, "demVotes": 150888, "repVotes": 45865, "totalVotes": 203931 },
-    { "year": 2014, "race": "Governor", "demPct": 48.7, "repPct": 39.4, "demVotes": 88008, "repVotes": 71212, "totalVotes": 180849 },
-    { "year": 2014, "race": "Senate Special", "demPct": 68.9, "repPct": 29, "demVotes": 120537, "repVotes": 50766, "totalVotes": 174879 },
+    { "year": 2014, "race": "Governor", "demPct": 50.2, "repPct": 39, "demVotes": 96065, "repVotes": 74612, "totalVotes": 191392 },
+    { "year": 2014, "race": "Senate Special", "demPct": 70, "repPct": 28.2, "demVotes": 129016, "repVotes": 51949, "totalVotes": 184432 },
     { "year": 2012, "race": "President", "demPct": 69.7, "repPct": 29, "demVotes": 151023, "repVotes": 62875, "totalVotes": 216715 },
     { "year": 2012, "race": "Senate", "demPct": 59.9, "repPct": 40.1, "demVotes": 128540, "repVotes": 85905, "totalVotes": 214445 }
   ],
@@ -16147,8 +16147,8 @@ export const houseStatewideResults: Record<string, HouseStatewideResult[]> = {
     { "year": 2018, "race": "Senate", "demPct": 72.1, "repPct": 27.9, "demVotes": 145398, "repVotes": 56246, "totalVotes": 201644 },
     { "year": 2016, "race": "President", "demPct": 61.4, "repPct": 29.6, "demVotes": 134882, "repVotes": 64931, "totalVotes": 219637 },
     { "year": 2016, "race": "Senate", "demPct": 73.2, "repPct": 22, "demVotes": 155716, "repVotes": 46788, "totalVotes": 212631 },
-    { "year": 2014, "race": "Governor", "demPct": 50.2, "repPct": 34.8, "demVotes": 93098, "repVotes": 64563, "totalVotes": 185361 },
-    { "year": 2014, "race": "Senate Special", "demPct": 70.6, "repPct": 26.4, "demVotes": 126240, "repVotes": 47229, "totalVotes": 178834 },
+    { "year": 2014, "race": "Governor", "demPct": 48.6, "repPct": 35, "demVotes": 85041, "repVotes": 61163, "totalVotes": 174818 },
+    { "year": 2014, "race": "Senate Special", "demPct": 69.6, "repPct": 27.2, "demVotes": 117761, "repVotes": 46046, "totalVotes": 169281 },
     { "year": 2012, "race": "President", "demPct": 71.4, "repPct": 26.7, "demVotes": 155635, "repVotes": 58140, "totalVotes": 217915 },
     { "year": 2012, "race": "Senate", "demPct": 65.2, "repPct": 34.8, "demVotes": 140949, "repVotes": 75089, "totalVotes": 216038 }
   ],
@@ -16188,7 +16188,7 @@ export const houseStatewideResults: Record<string, HouseStatewideResult[]> = {
     { "year": 2016, "race": "President", "demPct": 74.7, "repPct": 21.3, "demVotes": 245396, "repVotes": 69896, "totalVotes": 328480 },
     { "year": 2016, "race": "Senate", "demPct": 74.5, "repPct": 21, "demVotes": 240635, "repVotes": 67998, "totalVotes": 323179 },
     { "year": 2014, "race": "Governor", "demPct": 70.5, "repPct": 26.5, "demVotes": 158764, "repVotes": 59677, "totalVotes": 225197 },
-    { "year": 2014, "race": "Senate", "demPct": 74.9, "repPct": 21.3, "demVotes": 166810, "repVotes": 47558, "totalVotes": 222836 },
+    { "year": 2014, "race": "Senate", "demPct": 75, "repPct": 22, "demVotes": 169262, "repVotes": 49731, "totalVotes": 225675 },
     { "year": 2012, "race": "President", "demPct": 79, "repPct": 20.2, "demVotes": 262668, "repVotes": 67367, "totalVotes": 332697 }
   ],
   "1702": [
@@ -16201,7 +16201,7 @@ export const houseStatewideResults: Record<string, HouseStatewideResult[]> = {
     { "year": 2016, "race": "President", "demPct": 77.4, "repPct": 19, "demVotes": 236826, "repVotes": 58036, "totalVotes": 306098 },
     { "year": 2016, "race": "Senate", "demPct": 77.2, "repPct": 18.7, "demVotes": 232887, "repVotes": 56283, "totalVotes": 301553 },
     { "year": 2014, "race": "Governor", "demPct": 72.5, "repPct": 24.5, "demVotes": 154395, "repVotes": 52175, "totalVotes": 212958 },
-    { "year": 2014, "race": "Senate", "demPct": 76.1, "repPct": 19.8, "demVotes": 160612, "repVotes": 41735, "totalVotes": 210973 },
+    { "year": 2014, "race": "Senate", "demPct": 76.5, "repPct": 20.5, "demVotes": 158529, "repVotes": 42591, "totalVotes": 207301 },
     { "year": 2012, "race": "President", "demPct": 80.7, "repPct": 18.5, "demVotes": 251147, "repVotes": 57674, "totalVotes": 311311 }
   ],
   "1703": [
@@ -16214,7 +16214,7 @@ export const houseStatewideResults: Record<string, HouseStatewideResult[]> = {
     { "year": 2016, "race": "President", "demPct": 54.7, "repPct": 39.5, "demVotes": 157618, "repVotes": 113848, "totalVotes": 288340 },
     { "year": 2016, "race": "Senate", "demPct": 55.6, "repPct": 38.1, "demVotes": 156471, "repVotes": 107177, "totalVotes": 281369 },
     { "year": 2014, "race": "Governor", "demPct": 48.2, "repPct": 49.3, "demVotes": 84362, "repVotes": 86287, "totalVotes": 175025 },
-    { "year": 2014, "race": "Senate", "demPct": 52.7, "repPct": 44.3, "demVotes": 91238, "repVotes": 76779, "totalVotes": 173161 },
+    { "year": 2014, "race": "Senate", "demPct": 54.6, "repPct": 41.5, "demVotes": 100110, "repVotes": 76044, "totalVotes": 183446 },
     { "year": 2012, "race": "President", "demPct": 55.9, "repPct": 42.6, "demVotes": 143676, "repVotes": 109396, "totalVotes": 256926 }
   ],
   "1704": [
@@ -16227,7 +16227,7 @@ export const houseStatewideResults: Record<string, HouseStatewideResult[]> = {
     { "year": 2016, "race": "President", "demPct": 81.2, "repPct": 13.1, "demVotes": 172476, "repVotes": 27860, "totalVotes": 212330 },
     { "year": 2016, "race": "Senate", "demPct": 76.9, "repPct": 16.4, "demVotes": 157678, "repVotes": 33568, "totalVotes": 204991 },
     { "year": 2014, "race": "Governor", "demPct": 71.5, "repPct": 24.5, "demVotes": 80799, "repVotes": 27686, "totalVotes": 113006 },
-    { "year": 2014, "race": "Senate", "demPct": 77.7, "repPct": 18, "demVotes": 87053, "repVotes": 20130, "totalVotes": 111988 },
+    { "year": 2014, "race": "Senate", "demPct": 76.6, "repPct": 19.2, "demVotes": 79368, "repVotes": 19867, "totalVotes": 103663 },
     { "year": 2012, "race": "President", "demPct": 80.9, "repPct": 17.1, "demVotes": 137065, "repVotes": 28899, "totalVotes": 169351 }
   ],
   "1705": [
@@ -16240,7 +16240,7 @@ export const houseStatewideResults: Record<string, HouseStatewideResult[]> = {
     { "year": 2016, "race": "President", "demPct": 69.5, "repPct": 23.6, "demVotes": 229771, "repVotes": 78038, "totalVotes": 330392 },
     { "year": 2016, "race": "Senate", "demPct": 63.8, "repPct": 30.9, "demVotes": 206211, "repVotes": 99840, "totalVotes": 323422 },
     { "year": 2014, "race": "Governor", "demPct": 55.5, "repPct": 42.5, "demVotes": 106758, "repVotes": 81752, "totalVotes": 192357 },
-    { "year": 2014, "race": "Senate", "demPct": 62.8, "repPct": 33.5, "demVotes": 119830, "repVotes": 63985, "totalVotes": 190777 },
+    { "year": 2014, "race": "Senate", "demPct": 63.8, "repPct": 32.5, "demVotes": 120094, "repVotes": 61177, "totalVotes": 188262 },
     { "year": 2012, "race": "President", "demPct": 66, "repPct": 31.8, "demVotes": 188324, "repVotes": 90747, "totalVotes": 285349 }
   ],
   "1706": [
@@ -16253,7 +16253,7 @@ export const houseStatewideResults: Record<string, HouseStatewideResult[]> = {
     { "year": 2016, "race": "President", "demPct": 49.5, "repPct": 42.6, "demVotes": 177503, "repVotes": 152850, "totalVotes": 358865 },
     { "year": 2016, "race": "Senate", "demPct": 44.2, "repPct": 50.2, "demVotes": 157701, "repVotes": 178917, "totalVotes": 356753 },
     { "year": 2014, "race": "Governor", "demPct": 32.5, "repPct": 65.5, "demVotes": 76740, "repVotes": 154661, "totalVotes": 236123 },
-    { "year": 2014, "race": "Senate", "demPct": 41.1, "repPct": 55.9, "demVotes": 96414, "repVotes": 130999, "totalVotes": 234529 },
+    { "year": 2014, "race": "Senate", "demPct": 41.7, "repPct": 54.6, "demVotes": 100631, "repVotes": 131800, "totalVotes": 241471 },
     { "year": 2012, "race": "President", "demPct": 45.1, "repPct": 53.3, "demVotes": 151937, "repVotes": 179606, "totalVotes": 336934 }
   ],
   "1707": [
@@ -16266,7 +16266,7 @@ export const houseStatewideResults: Record<string, HouseStatewideResult[]> = {
     { "year": 2016, "race": "President", "demPct": 86.5, "repPct": 9.1, "demVotes": 271404, "repVotes": 28587, "totalVotes": 313682 },
     { "year": 2016, "race": "Senate", "demPct": 81.5, "repPct": 14.6, "demVotes": 250251, "repVotes": 44799, "totalVotes": 306891 },
     { "year": 2014, "race": "Governor", "demPct": 80.5, "repPct": 17.5, "demVotes": 162723, "repVotes": 35375, "totalVotes": 202140 },
-    { "year": 2014, "race": "Senate", "demPct": 83.8, "repPct": 12.4, "demVotes": 167790, "repVotes": 24877, "totalVotes": 200319 },
+    { "year": 2014, "race": "Senate", "demPct": 84.2, "repPct": 13.1, "demVotes": 155973, "repVotes": 24237, "totalVotes": 185218 },
     { "year": 2012, "race": "President", "demPct": 87.2, "repPct": 11.8, "demVotes": 264185, "repVotes": 35713, "totalVotes": 302927 }
   ],
   "1708": [
@@ -16279,7 +16279,7 @@ export const houseStatewideResults: Record<string, HouseStatewideResult[]> = {
     { "year": 2016, "race": "President", "demPct": 57.5, "repPct": 36, "demVotes": 148367, "repVotes": 93060, "totalVotes": 258200 },
     { "year": 2016, "race": "Senate", "demPct": 55.9, "repPct": 38.2, "demVotes": 141733, "repVotes": 96772, "totalVotes": 253454 },
     { "year": 2014, "race": "Governor", "demPct": 43.5, "repPct": 53.5, "demVotes": 69470, "repVotes": 85440, "totalVotes": 159701 },
-    { "year": 2014, "race": "Senate", "demPct": 53.6, "repPct": 42.9, "demVotes": 85111, "repVotes": 68083, "totalVotes": 158772 },
+    { "year": 2014, "race": "Senate", "demPct": 51.4, "repPct": 44.7, "demVotes": 78126, "repVotes": 67872, "totalVotes": 151961 },
     { "year": 2012, "race": "President", "demPct": 57.4, "repPct": 40.9, "demVotes": 133206, "repVotes": 95031, "totalVotes": 232184 }
   ],
   "1709": [
@@ -16292,7 +16292,7 @@ export const houseStatewideResults: Record<string, HouseStatewideResult[]> = {
     { "year": 2016, "race": "President", "demPct": 69.1, "repPct": 24.5, "demVotes": 237979, "repVotes": 84354, "totalVotes": 344292 },
     { "year": 2016, "race": "Senate", "demPct": 63, "repPct": 32.5, "demVotes": 212443, "repVotes": 109698, "totalVotes": 337394 },
     { "year": 2014, "race": "Governor", "demPct": 54.5, "repPct": 44.5, "demVotes": 112226, "repVotes": 91634, "totalVotes": 205920 },
-    { "year": 2014, "race": "Senate", "demPct": 62.5, "repPct": 35.1, "demVotes": 127441, "repVotes": 71532, "totalVotes": 204064 },
+    { "year": 2014, "race": "Senate", "demPct": 63.9, "repPct": 33.2, "demVotes": 140408, "repVotes": 72881, "totalVotes": 219640 },
     { "year": 2012, "race": "President", "demPct": 65, "repPct": 33.3, "demVotes": 200656, "repVotes": 102689, "totalVotes": 308591 }
   ],
   "1710": [
@@ -16305,7 +16305,7 @@ export const houseStatewideResults: Record<string, HouseStatewideResult[]> = {
     { "year": 2016, "race": "President", "demPct": 61, "repPct": 32.1, "demVotes": 178842, "repVotes": 94094, "totalVotes": 293195 },
     { "year": 2016, "race": "Senate", "demPct": 53.3, "repPct": 42.2, "demVotes": 154251, "repVotes": 122159, "totalVotes": 289493 },
     { "year": 2014, "race": "Governor", "demPct": 43.5, "repPct": 54.5, "demVotes": 82336, "repVotes": 103157, "totalVotes": 189278 },
-    { "year": 2014, "race": "Senate", "demPct": 53.7, "repPct": 42.9, "demVotes": 98551, "repVotes": 78773, "totalVotes": 183479 },
+    { "year": 2014, "race": "Senate", "demPct": 54.3, "repPct": 42.5, "demVotes": 99955, "repVotes": 78178, "totalVotes": 183934 },
     { "year": 2012, "race": "President", "demPct": 57.5, "repPct": 41.1, "demVotes": 157397, "repVotes": 112555, "totalVotes": 273785 }
   ],
   "1711": [
@@ -16318,7 +16318,7 @@ export const houseStatewideResults: Record<string, HouseStatewideResult[]> = {
     { "year": 2016, "race": "President", "demPct": 58.1, "repPct": 35, "demVotes": 164556, "repVotes": 99051, "totalVotes": 283278 },
     { "year": 2016, "race": "Senate", "demPct": 56.6, "repPct": 37.2, "demVotes": 158128, "repVotes": 104018, "totalVotes": 279388 },
     { "year": 2014, "race": "Governor", "demPct": 45.5, "repPct": 51.5, "demVotes": 84089, "repVotes": 95178, "totalVotes": 184812 },
-    { "year": 2014, "race": "Senate", "demPct": 52.8, "repPct": 42.7, "demVotes": 96513, "repVotes": 78055, "totalVotes": 182873 },
+    { "year": 2014, "race": "Senate", "demPct": 52.5, "repPct": 43.3, "demVotes": 92078, "repVotes": 76006, "totalVotes": 175431 },
     { "year": 2012, "race": "President", "demPct": 57.8, "repPct": 40.6, "demVotes": 152265, "repVotes": 107028, "totalVotes": 263509 }
   ],
   "1712": [
@@ -16331,7 +16331,7 @@ export const houseStatewideResults: Record<string, HouseStatewideResult[]> = {
     { "year": 2016, "race": "President", "demPct": 39.7, "repPct": 54.4, "demVotes": 126822, "repVotes": 173699, "totalVotes": 319432 },
     { "year": 2016, "race": "Senate", "demPct": 52, "repPct": 43.2, "demVotes": 163118, "repVotes": 135520, "totalVotes": 313954 },
     { "year": 2014, "race": "Governor", "demPct": 38.2, "repPct": 55.8, "demVotes": 80286, "repVotes": 117236, "totalVotes": 210077 },
-    { "year": 2014, "race": "Senate", "demPct": 47.9, "repPct": 48, "demVotes": 100876, "repVotes": 101125, "totalVotes": 210657 },
+    { "year": 2014, "race": "Senate", "demPct": 47.9, "repPct": 48, "demVotes": 99858, "repVotes": 100203, "totalVotes": 208681 },
     { "year": 2012, "race": "President", "demPct": 49.8, "repPct": 48.1, "demVotes": 154346, "repVotes": 149339, "totalVotes": 310199 }
   ],
   "1713": [
@@ -16344,7 +16344,7 @@ export const houseStatewideResults: Record<string, HouseStatewideResult[]> = {
     { "year": 2016, "race": "President", "demPct": 43.6, "repPct": 49, "demVotes": 141653, "repVotes": 159077, "totalVotes": 324665 },
     { "year": 2016, "race": "Senate", "demPct": 46.9, "repPct": 47.2, "demVotes": 149694, "repVotes": 150569, "totalVotes": 318843 },
     { "year": 2014, "race": "Governor", "demPct": 37.5, "repPct": 56.5, "demVotes": 80481, "repVotes": 121259, "totalVotes": 214617 },
-    { "year": 2014, "race": "Senate", "demPct": 45.4, "repPct": 49.9, "demVotes": 97724, "repVotes": 107506, "totalVotes": 215285 },
+    { "year": 2014, "race": "Senate", "demPct": 45.3, "repPct": 50.6, "demVotes": 95785, "repVotes": 107029, "totalVotes": 211677 },
     { "year": 2012, "race": "President", "demPct": 48.6, "repPct": 48.9, "demVotes": 146442, "repVotes": 147377, "totalVotes": 301353 }
   ],
   "1714": [
@@ -16357,7 +16357,7 @@ export const houseStatewideResults: Record<string, HouseStatewideResult[]> = {
     { "year": 2016, "race": "President", "demPct": 44.5, "repPct": 48.3, "demVotes": 154118, "repVotes": 167443, "totalVotes": 346651 },
     { "year": 2016, "race": "Senate", "demPct": 42.5, "repPct": 50.8, "demVotes": 146057, "repVotes": 174616, "totalVotes": 344026 },
     { "year": 2014, "race": "Governor", "demPct": 32.5, "repPct": 65.5, "demVotes": 71619, "repVotes": 144339, "totalVotes": 220366 },
-    { "year": 2014, "race": "Senate", "demPct": 39, "repPct": 57.4, "demVotes": 85089, "repVotes": 125026, "totalVotes": 217987 },
+    { "year": 2014, "race": "Senate", "demPct": 39.2, "repPct": 56.2, "demVotes": 88522, "repVotes": 127090, "totalVotes": 226040 },
     { "year": 2012, "race": "President", "demPct": 44.2, "repPct": 54.2, "demVotes": 139858, "repVotes": 171582, "totalVotes": 316504 }
   ],
   "1715": [
@@ -16370,7 +16370,7 @@ export const houseStatewideResults: Record<string, HouseStatewideResult[]> = {
     { "year": 2016, "race": "President", "demPct": 24.3, "repPct": 70.1, "demVotes": 78569, "repVotes": 226598, "totalVotes": 323453 },
     { "year": 2016, "race": "Senate", "demPct": 33.1, "repPct": 61.7, "demVotes": 104684, "repVotes": 195143, "totalVotes": 316516 },
     { "year": 2014, "race": "Governor", "demPct": 23.5, "repPct": 71.4, "demVotes": 52451, "repVotes": 159295, "totalVotes": 223195 },
-    { "year": 2014, "race": "Senate", "demPct": 35, "repPct": 60.9, "demVotes": 77907, "repVotes": 135638, "totalVotes": 222753 },
+    { "year": 2014, "race": "Senate", "demPct": 34.9, "repPct": 60.7, "demVotes": 78172, "repVotes": 135869, "totalVotes": 223841 },
     { "year": 2012, "race": "President", "demPct": 34.1, "repPct": 63.9, "demVotes": 105065, "repVotes": 197243, "totalVotes": 308478 }
   ],
   "1716": [
@@ -16383,7 +16383,7 @@ export const houseStatewideResults: Record<string, HouseStatewideResult[]> = {
     { "year": 2016, "race": "President", "demPct": 37.8, "repPct": 54.7, "demVotes": 119261, "repVotes": 172831, "totalVotes": 315828 },
     { "year": 2016, "race": "Senate", "demPct": 39.3, "repPct": 53.9, "demVotes": 122205, "repVotes": 167546, "totalVotes": 310835 },
     { "year": 2014, "race": "Governor", "demPct": 34.7, "repPct": 61.5, "demVotes": 75251, "repVotes": 133480, "totalVotes": 217063 },
-    { "year": 2014, "race": "Senate", "demPct": 39.4, "repPct": 56.3, "demVotes": 85335, "repVotes": 122025, "totalVotes": 216643 },
+    { "year": 2014, "race": "Senate", "demPct": 39.5, "repPct": 55.8, "demVotes": 86744, "repVotes": 122494, "totalVotes": 219471 },
     { "year": 2012, "race": "President", "demPct": 45.2, "repPct": 52.9, "demVotes": 137165, "repVotes": 160606, "totalVotes": 303538 }
   ],
   "1717": [
@@ -16396,7 +16396,7 @@ export const houseStatewideResults: Record<string, HouseStatewideResult[]> = {
     { "year": 2016, "race": "President", "demPct": 46.1, "repPct": 46.8, "demVotes": 134388, "repVotes": 136491, "totalVotes": 291653 },
     { "year": 2016, "race": "Senate", "demPct": 47.7, "repPct": 46.3, "demVotes": 136958, "repVotes": 133128, "totalVotes": 287389 },
     { "year": 2014, "race": "Governor", "demPct": 42.5, "repPct": 51.5, "demVotes": 86966, "repVotes": 105383, "totalVotes": 204626 },
-    { "year": 2014, "race": "Senate", "demPct": 50.2, "repPct": 45.2, "demVotes": 102708, "repVotes": 92432, "totalVotes": 204673 },
+    { "year": 2014, "race": "Senate", "demPct": 50.2, "repPct": 45.8, "demVotes": 99937, "repVotes": 91302, "totalVotes": 199216 },
     { "year": 2012, "race": "President", "demPct": 57.6, "repPct": 40.6, "demVotes": 169702, "repVotes": 119753, "totalVotes": 294761 }
   ],
   "1718": [
@@ -16406,7 +16406,7 @@ export const houseStatewideResults: Record<string, HouseStatewideResult[]> = {
     { "year": 2016, "race": "President", "demPct": 32.8, "repPct": 59.9, "demVotes": 115180, "repVotes": 210202, "totalVotes": 351091 },
     { "year": 2016, "race": "Senate", "demPct": 35, "repPct": 59.4, "demVotes": 121835, "repVotes": 206941, "totalVotes": 348556 },
     { "year": 2014, "race": "Governor", "demPct": 28.4, "repPct": 66.5, "demVotes": 68517, "repVotes": 160417, "totalVotes": 241228 },
-    { "year": 2014, "race": "Senate", "demPct": 34.2, "repPct": 63, "demVotes": 82637, "repVotes": 152261, "totalVotes": 241750 },
+    { "year": 2014, "race": "Senate", "demPct": 34.6, "repPct": 62, "demVotes": 86084, "repVotes": 154151, "totalVotes": 248589 },
     { "year": 2012, "race": "President", "demPct": 37.4, "repPct": 60.7, "demVotes": 125036, "repVotes": 202785, "totalVotes": 334170 }
   ],
   "1801": [
@@ -16842,9 +16842,9 @@ export const houseStatewideResults: Record<string, HouseStatewideResult[]> = {
     { "year": 2018, "race": "Senate", "demPct": 39.9, "repPct": 54, "demVotes": 121976, "repVotes": 165067, "totalVotes": 305518 },
     { "year": 2016, "race": "President", "demPct": 33, "repPct": 61, "demVotes": 121852, "repVotes": 225257, "totalVotes": 369090 },
     { "year": 2016, "race": "Senate", "demPct": 34.8, "repPct": 62.4, "demVotes": 126203, "repVotes": 226078, "totalVotes": 362567 },
-    { "year": 2014, "race": "Governor", "demPct": 22.5, "repPct": 77.5, "demVotes": 57082, "repVotes": 196087, "totalVotes": 253169 },
+    { "year": 2014, "race": "Governor", "demPct": 21.7, "repPct": 76.4, "demVotes": 55126, "repVotes": 193948, "totalVotes": 253924 },
     { "year": 2012, "race": "President", "demPct": 37.7, "repPct": 60.4, "demVotes": 134072, "repVotes": 214704, "totalVotes": 355531 },
-    { "year": 2012, "race": "Senate", "demPct": 33.8, "repPct": 42.8, "demVotes": 117897, "repVotes": 148974, "totalVotes": 348459 }
+    { "year": 2012, "race": "Senate", "demPct": 33.6, "repPct": 43.1, "demVotes": 116655, "repVotes": 149664, "totalVotes": 347561 }
   ],
   "2402": [
     { "year": 2024, "race": "President", "demPct": 57.5, "repPct": 39.2, "demVotes": 227251, "repVotes": 154851, "totalVotes": 395335 },
@@ -16856,9 +16856,9 @@ export const houseStatewideResults: Record<string, HouseStatewideResult[]> = {
     { "year": 2018, "race": "Senate", "demPct": 64.6, "repPct": 29.5, "demVotes": 170209, "repVotes": 77854, "totalVotes": 263653 },
     { "year": 2016, "race": "President", "demPct": 59.4, "repPct": 35.2, "demVotes": 193225, "repVotes": 114452, "totalVotes": 325416 },
     { "year": 2016, "race": "Senate", "demPct": 60.6, "repPct": 35.8, "demVotes": 194297, "repVotes": 114831, "totalVotes": 320576 },
-    { "year": 2014, "race": "Governor", "demPct": 42.9, "repPct": 50.9, "demVotes": 90412, "repVotes": 107416, "totalVotes": 210979 },
+    { "year": 2014, "race": "Governor", "demPct": 43.8, "repPct": 54.6, "demVotes": 88167, "repVotes": 110014, "totalVotes": 201490 },
     { "year": 2012, "race": "President", "demPct": 63.1, "repPct": 35, "demVotes": 195114, "repVotes": 108261, "totalVotes": 309251 },
-    { "year": 2012, "race": "Senate", "demPct": 56.9, "repPct": 22.6, "demVotes": 172609, "repVotes": 68621, "totalVotes": 303478 }
+    { "year": 2012, "race": "Senate", "demPct": 57, "repPct": 22.2, "demVotes": 173104, "repVotes": 67540, "totalVotes": 303625 }
   ],
   "2403": [
     { "year": 2024, "race": "President", "demPct": 59.8, "repPct": 36.3, "demVotes": 249542, "repVotes": 151360, "totalVotes": 416995 },
@@ -16870,9 +16870,9 @@ export const houseStatewideResults: Record<string, HouseStatewideResult[]> = {
     { "year": 2018, "race": "Senate", "demPct": 67.3, "repPct": 26.9, "demVotes": 204981, "repVotes": 81927, "totalVotes": 304387 },
     { "year": 2016, "race": "President", "demPct": 61.7, "repPct": 31.5, "demVotes": 221835, "repVotes": 113324, "totalVotes": 359411 },
     { "year": 2016, "race": "Senate", "demPct": 61.8, "repPct": 34.6, "demVotes": 218483, "repVotes": 122409, "totalVotes": 353665 },
-    { "year": 2014, "race": "Governor", "demPct": 45.3, "repPct": 54.7, "demVotes": 98860, "repVotes": 119435, "totalVotes": 218295 },
+    { "year": 2014, "race": "Governor", "demPct": 45.2, "repPct": 54.8, "demVotes": 100346, "repVotes": 121792, "totalVotes": 222138 },
     { "year": 2012, "race": "President", "demPct": 60.7, "repPct": 37.1, "demVotes": 203772, "repVotes": 124541, "totalVotes": 335698 },
-    { "year": 2012, "race": "Senate", "demPct": 54.3, "repPct": 26.3, "demVotes": 178416, "repVotes": 86490, "totalVotes": 328329 }
+    { "year": 2012, "race": "Senate", "demPct": 54.6, "repPct": 25.8, "demVotes": 178099, "repVotes": 84078, "totalVotes": 326030 }
   ],
   "2404": [
     { "year": 2024, "race": "President", "demPct": 85, "repPct": 11.8, "demVotes": 240880, "repVotes": 33369, "totalVotes": 283398 },
@@ -16884,9 +16884,9 @@ export const houseStatewideResults: Record<string, HouseStatewideResult[]> = {
     { "year": 2018, "race": "Senate", "demPct": 78.7, "repPct": 18, "demVotes": 214525, "repVotes": 49101, "totalVotes": 272746 },
     { "year": 2016, "race": "President", "demPct": 76.7, "repPct": 18.9, "demVotes": 256600, "repVotes": 63372, "totalVotes": 334552 },
     { "year": 2016, "race": "Senate", "demPct": 76.1, "repPct": 20.8, "demVotes": 248841, "repVotes": 68068, "totalVotes": 327112 },
-    { "year": 2014, "race": "Governor", "demPct": 66.9, "repPct": 32.1, "demVotes": 133024, "repVotes": 63738, "totalVotes": 198717 },
+    { "year": 2014, "race": "Governor", "demPct": 66.4, "repPct": 32.5, "demVotes": 128979, "repVotes": 63219, "totalVotes": 194227 },
     { "year": 2012, "race": "President", "demPct": 78.1, "repPct": 20.8, "demVotes": 255707, "repVotes": 68196, "totalVotes": 327506 },
-    { "year": 2012, "race": "Senate", "demPct": 70.1, "repPct": 15.6, "demVotes": 223796, "repVotes": 49944, "totalVotes": 319436 }
+    { "year": 2012, "race": "Senate", "demPct": 70.3, "repPct": 16.2, "demVotes": 223343, "repVotes": 51446, "totalVotes": 317585 }
   ],
   "2405": [
     { "year": 2024, "race": "President", "demPct": 65.1, "repPct": 32, "demVotes": 280941, "repVotes": 138217, "totalVotes": 431467 },
@@ -16898,9 +16898,9 @@ export const houseStatewideResults: Record<string, HouseStatewideResult[]> = {
     { "year": 2018, "race": "Senate", "demPct": 68, "repPct": 28.6, "demVotes": 203408, "repVotes": 85556, "totalVotes": 299221 },
     { "year": 2016, "race": "President", "demPct": 62.6, "repPct": 32.1, "demVotes": 225971, "repVotes": 115877, "totalVotes": 360729 },
     { "year": 2016, "race": "Senate", "demPct": 63.5, "repPct": 32.8, "demVotes": 223672, "repVotes": 115430, "totalVotes": 352119 },
-    { "year": 2014, "race": "Governor", "demPct": 53.1, "repPct": 46.9, "demVotes": 118888, "repVotes": 104840, "totalVotes": 223728 },
+    { "year": 2014, "race": "Governor", "demPct": 53.3, "repPct": 45.1, "demVotes": 122633, "repVotes": 103791, "totalVotes": 230174 },
     { "year": 2012, "race": "President", "demPct": 66.1, "repPct": 32.4, "demVotes": 234908, "repVotes": 115052, "totalVotes": 355289 },
-    { "year": 2012, "race": "Senate", "demPct": 59.5, "repPct": 23.6, "demVotes": 205381, "repVotes": 81585, "totalVotes": 345256 }
+    { "year": 2012, "race": "Senate", "demPct": 59.2, "repPct": 23.3, "demVotes": 205298, "repVotes": 80917, "totalVotes": 346766 }
   ],
   "2406": [
     { "year": 2024, "race": "President", "demPct": 51.2, "repPct": 45.5, "demVotes": 200059, "repVotes": 177663, "totalVotes": 390367 },
@@ -16912,9 +16912,9 @@ export const houseStatewideResults: Record<string, HouseStatewideResult[]> = {
     { "year": 2018, "race": "Senate", "demPct": 60.3, "repPct": 35.3, "demVotes": 168350, "repVotes": 98634, "totalVotes": 279275 },
     { "year": 2016, "race": "President", "demPct": 54.8, "repPct": 39, "demVotes": 189526, "repVotes": 134853, "totalVotes": 345799 },
     { "year": 2016, "race": "Senate", "demPct": 56.9, "repPct": 39.4, "demVotes": 190949, "repVotes": 132315, "totalVotes": 335750 },
-    { "year": 2014, "race": "Governor", "demPct": 43.2, "repPct": 55, "demVotes": 86977, "repVotes": 110900, "totalVotes": 201462 },
+    { "year": 2014, "race": "Governor", "demPct": 41.4, "repPct": 55.3, "demVotes": 81359, "repVotes": 108649, "totalVotes": 196557 },
     { "year": 2012, "race": "President", "demPct": 55.2, "repPct": 42.8, "demVotes": 178613, "repVotes": 138675, "totalVotes": 323763 },
-    { "year": 2012, "race": "Senate", "demPct": 50.1, "repPct": 34.6, "demVotes": 157508, "repVotes": 108606, "totalVotes": 314178 }
+    { "year": 2012, "race": "Senate", "demPct": 49.5, "repPct": 34.8, "demVotes": 155535, "repVotes": 109315, "totalVotes": 314049 }
   ],
   "2407": [
     { "year": 2024, "race": "President", "demPct": 77.7, "repPct": 19.1, "demVotes": 236114, "repVotes": 58120, "totalVotes": 303970 },
@@ -16926,9 +16926,9 @@ export const houseStatewideResults: Record<string, HouseStatewideResult[]> = {
     { "year": 2018, "race": "Senate", "demPct": 75.4, "repPct": 19.6, "demVotes": 191552, "repVotes": 49824, "totalVotes": 254167 },
     { "year": 2016, "race": "President", "demPct": 74.3, "repPct": 20.2, "demVotes": 233825, "repVotes": 63458, "totalVotes": 314621 },
     { "year": 2016, "race": "Senate", "demPct": 71.9, "repPct": 24, "demVotes": 221361, "repVotes": 73843, "totalVotes": 308015 },
-    { "year": 2014, "race": "Governor", "demPct": 59.1, "repPct": 34.9, "demVotes": 125399, "repVotes": 74019, "totalVotes": 212181 },
+    { "year": 2014, "race": "Governor", "demPct": 60.2, "repPct": 34.8, "demVotes": 126700, "repVotes": 73267, "totalVotes": 210530 },
     { "year": 2012, "race": "President", "demPct": 76.2, "repPct": 22.3, "demVotes": 256965, "repVotes": 75289, "totalVotes": 337314 },
-    { "year": 2012, "race": "Senate", "demPct": 67.9, "repPct": 15.4, "demVotes": 223418, "repVotes": 50701, "totalVotes": 329242 }
+    { "year": 2012, "race": "Senate", "demPct": 67.5, "repPct": 15.7, "demVotes": 221242, "repVotes": 51354, "totalVotes": 327894 }
   ],
   "2408": [
     { "year": 2024, "race": "President", "demPct": 76, "repPct": 20.2, "demVotes": 296235, "repVotes": 78614, "totalVotes": 389753 },
@@ -16940,9 +16940,9 @@ export const houseStatewideResults: Record<string, HouseStatewideResult[]> = {
     { "year": 2018, "race": "Senate", "demPct": 67.5, "repPct": 27.7, "demVotes": 216613, "repVotes": 89054, "totalVotes": 320922 },
     { "year": 2016, "race": "President", "demPct": 63.2, "repPct": 30.3, "demVotes": 235094, "repVotes": 112576, "totalVotes": 371828 },
     { "year": 2016, "race": "Senate", "demPct": 64.4, "repPct": 32.6, "demVotes": 236101, "repVotes": 119583, "totalVotes": 366366 },
-    { "year": 2014, "race": "Governor", "demPct": 49.1, "repPct": 49, "demVotes": 108248, "repVotes": 107966, "totalVotes": 220350 },
+    { "year": 2014, "race": "Governor", "demPct": 51.2, "repPct": 48.6, "demVotes": 115582, "repVotes": 109719, "totalVotes": 225850 },
     { "year": 2012, "race": "President", "demPct": 62, "repPct": 36, "demVotes": 218691, "repVotes": 127151, "totalVotes": 352900 },
-    { "year": 2012, "race": "Senate", "demPct": 56.5, "repPct": 28.5, "demVotes": 195003, "repVotes": 98369, "totalVotes": 344857 }
+    { "year": 2012, "race": "Senate", "demPct": 57.4, "repPct": 28.3, "demVotes": 200752, "repVotes": 98977, "totalVotes": 349725 }
   ],
   "2501": [
     { "year": 2024, "race": "President", "demPct": 55.5, "repPct": 42, "demVotes": 211784, "repVotes": 160045, "totalVotes": 381359 },
@@ -17405,7 +17405,7 @@ export const houseStatewideResults: Record<string, HouseStatewideResult[]> = {
     { "year": 2015, "race": "Governor", "demPct": 26.1, "repPct": 72.8, "demVotes": 46998, "repVotes": 131065, "totalVotes": 180122 },
     { "year": 2014, "race": "Senate", "demPct": 37, "repPct": 61.3, "demVotes": 56654, "repVotes": 93887, "totalVotes": 153243 },
     { "year": 2012, "race": "President", "demPct": 37, "repPct": 61.9, "demVotes": 118438, "repVotes": 197984, "totalVotes": 319941 },
-    { "year": 2012, "race": "Senate", "demPct": 35.2, "repPct": 63, "demVotes": 110365, "repVotes": 197558, "totalVotes": 313628 }
+    { "year": 2012, "race": "Senate", "demPct": 35.2, "repPct": 63, "demVotes": 110352, "repVotes": 197539, "totalVotes": 313631 }
   ],
   "2802": [
     { "year": 2024, "race": "President", "demPct": 59.7, "repPct": 39.3, "demVotes": 171061, "repVotes": 112641, "totalVotes": 286655 },
@@ -17420,7 +17420,7 @@ export const houseStatewideResults: Record<string, HouseStatewideResult[]> = {
     { "year": 2015, "race": "Governor", "demPct": 49.9, "repPct": 48.5, "demVotes": 92684, "repVotes": 90008, "totalVotes": 185582 },
     { "year": 2014, "race": "Senate", "demPct": 53.5, "repPct": 44.5, "demVotes": 83829, "repVotes": 69727, "totalVotes": 156689 },
     { "year": 2012, "race": "President", "demPct": 66.4, "repPct": 33, "demVotes": 219416, "repVotes": 109228, "totalVotes": 330628 },
-    { "year": 2012, "race": "Senate", "demPct": 60.9, "repPct": 36.5, "demVotes": 188587, "repVotes": 113006, "totalVotes": 309561 }
+    { "year": 2012, "race": "Senate", "demPct": 61.1, "repPct": 36.7, "demVotes": 188516, "repVotes": 113274, "totalVotes": 308353 }
   ],
   "2803": [
     { "year": 2024, "race": "President", "demPct": 34.9, "repPct": 64.1, "demVotes": 112896, "repVotes": 207370, "totalVotes": 323422 },
@@ -17435,7 +17435,7 @@ export const houseStatewideResults: Record<string, HouseStatewideResult[]> = {
     { "year": 2015, "race": "Governor", "demPct": 29.5, "repPct": 69.5, "demVotes": 60015, "repVotes": 141391, "totalVotes": 203440 },
     { "year": 2014, "race": "Senate", "demPct": 32.9, "repPct": 65.5, "demVotes": 55489, "repVotes": 110448, "totalVotes": 168623 },
     { "year": 2012, "race": "President", "demPct": 39.1, "repPct": 60, "demVotes": 132968, "repVotes": 204180, "totalVotes": 340210 },
-    { "year": 2012, "race": "Senate", "demPct": 35.8, "repPct": 62.5, "demVotes": 118251, "repVotes": 206278, "totalVotes": 330093 }
+    { "year": 2012, "race": "Senate", "demPct": 35.7, "repPct": 62.2, "demVotes": 118336, "repVotes": 206004, "totalVotes": 331408 }
   ],
   "2804": [
     { "year": 2024, "race": "President", "demPct": 28.2, "repPct": 70.7, "demVotes": 82839, "repVotes": 207853, "totalVotes": 293879 },
@@ -17450,7 +17450,7 @@ export const houseStatewideResults: Record<string, HouseStatewideResult[]> = {
     { "year": 2015, "race": "Governor", "demPct": 22.6, "repPct": 75.5, "demVotes": 35233, "repVotes": 117827, "totalVotes": 156063 },
     { "year": 2014, "race": "Senate", "demPct": 28.4, "repPct": 67.6, "demVotes": 43603, "repVotes": 103623, "totalVotes": 153303 },
     { "year": 2012, "race": "President", "demPct": 31.2, "repPct": 67.6, "demVotes": 92127, "repVotes": 199354, "totalVotes": 295021 },
-    { "year": 2012, "race": "Senate", "demPct": 29.9, "repPct": 66.9, "demVotes": 86263, "repVotes": 192784, "totalVotes": 288285 }
+    { "year": 2012, "race": "Senate", "demPct": 29.9, "repPct": 66.9, "demVotes": 86263, "repVotes": 192808, "totalVotes": 288176 }
   ],
   "2901": [
     { "year": 2024, "race": "President", "demPct": 77.7, "repPct": 20.5, "demVotes": 244276, "repVotes": 64565, "totalVotes": 314564 },
@@ -18345,7 +18345,7 @@ export const houseStatewideResults: Record<string, HouseStatewideResult[]> = {
     { "year": 2016, "race": "President", "demPct": 66.8, "repPct": 30.2, "demVotes": 240089, "repVotes": 108690, "totalVotes": 359452 },
     { "year": 2016, "race": "Governor", "demPct": 67.4, "repPct": 31.3, "demVotes": 240939, "repVotes": 111669, "totalVotes": 357313 },
     { "year": 2016, "race": "Senate", "demPct": 65.8, "repPct": 32, "demVotes": 234240, "repVotes": 113984, "totalVotes": 356219 },
-    { "year": 2014, "race": "Senate", "demPct": 69.5, "repPct": 27.6, "demVotes": 155437, "repVotes": 61648, "totalVotes": 223535 },
+    { "year": 2014, "race": "Senate", "demPct": 66.7, "repPct": 30.7, "demVotes": 142737, "repVotes": 65559, "totalVotes": 213880 },
     { "year": 2012, "race": "President", "demPct": 71.6, "repPct": 27.9, "demVotes": 247611, "repVotes": 96402, "totalVotes": 345742 },
     { "year": 2012, "race": "Governor", "demPct": 69.2, "repPct": 29.3, "demVotes": 237869, "repVotes": 100806, "totalVotes": 343929 }
   ],
@@ -18359,7 +18359,7 @@ export const houseStatewideResults: Record<string, HouseStatewideResult[]> = {
     { "year": 2016, "race": "President", "demPct": 43, "repPct": 52.5, "demVotes": 172677, "repVotes": 210869, "totalVotes": 401692 },
     { "year": 2016, "race": "Governor", "demPct": 46, "repPct": 52, "demVotes": 184412, "repVotes": 208634, "totalVotes": 400881 },
     { "year": 2016, "race": "Senate", "demPct": 42.1, "repPct": 54.8, "demVotes": 168090, "repVotes": 218694, "totalVotes": 399363 },
-    { "year": 2014, "race": "Senate", "demPct": 40.7, "repPct": 55.6, "demVotes": 84760, "repVotes": 115893, "totalVotes": 208393 },
+    { "year": 2014, "race": "Senate", "demPct": 41.3, "repPct": 54.9, "demVotes": 86393, "repVotes": 114833, "totalVotes": 209317 },
     { "year": 2012, "race": "President", "demPct": 41.7, "repPct": 57.3, "demVotes": 134016, "repVotes": 183972, "totalVotes": 321200 },
     { "year": 2012, "race": "Governor", "demPct": 37.6, "repPct": 60.1, "demVotes": 120159, "repVotes": 191995, "totalVotes": 319322 }
   ],
@@ -18373,7 +18373,7 @@ export const houseStatewideResults: Record<string, HouseStatewideResult[]> = {
     { "year": 2016, "race": "President", "demPct": 36.5, "repPct": 60, "demVotes": 121046, "repVotes": 198843, "totalVotes": 331394 },
     { "year": 2016, "race": "Governor", "demPct": 37.8, "repPct": 60.2, "demVotes": 124175, "repVotes": 197609, "totalVotes": 328200 },
     { "year": 2016, "race": "Senate", "demPct": 36.1, "repPct": 60.3, "demVotes": 117829, "repVotes": 197103, "totalVotes": 326608 },
-    { "year": 2014, "race": "Senate", "demPct": 39.4, "repPct": 56.7, "demVotes": 81976, "repVotes": 118035, "totalVotes": 208001 },
+    { "year": 2014, "race": "Senate", "demPct": 40.1, "repPct": 55.7, "demVotes": 83205, "repVotes": 115639, "totalVotes": 207677 },
     { "year": 2012, "race": "President", "demPct": 41, "repPct": 58, "demVotes": 130053, "repVotes": 183925, "totalVotes": 317149 },
     { "year": 2012, "race": "Governor", "demPct": 38.2, "repPct": 59.4, "demVotes": 120040, "repVotes": 186394, "totalVotes": 314032 }
   ],
@@ -18387,7 +18387,7 @@ export const houseStatewideResults: Record<string, HouseStatewideResult[]> = {
     { "year": 2016, "race": "President", "demPct": 67, "repPct": 27.7, "demVotes": 281304, "repVotes": 116361, "totalVotes": 419733 },
     { "year": 2016, "race": "Governor", "demPct": 69.2, "repPct": 28.6, "demVotes": 289694, "repVotes": 119810, "totalVotes": 418597 },
     { "year": 2016, "race": "Senate", "demPct": 64.9, "repPct": 32.1, "demVotes": 270747, "repVotes": 134009, "totalVotes": 417234 },
-    { "year": 2014, "race": "Senate", "demPct": 71.3, "repPct": 25.9, "demVotes": 171276, "repVotes": 62174, "totalVotes": 240136 },
+    { "year": 2014, "race": "Senate", "demPct": 69.2, "repPct": 27.9, "demVotes": 159599, "repVotes": 64393, "totalVotes": 230496 },
     { "year": 2012, "race": "President", "demPct": 71.4, "repPct": 27.4, "demVotes": 258202, "repVotes": 99068, "totalVotes": 361609 },
     { "year": 2012, "race": "Governor", "demPct": 65.5, "repPct": 31.3, "demVotes": 235134, "repVotes": 112283, "totalVotes": 358711 }
   ],
@@ -18401,7 +18401,7 @@ export const houseStatewideResults: Record<string, HouseStatewideResult[]> = {
     { "year": 2016, "race": "President", "demPct": 39.2, "repPct": 56.6, "demVotes": 142363, "repVotes": 205334, "totalVotes": 362877 },
     { "year": 2016, "race": "Governor", "demPct": 43.7, "repPct": 54, "demVotes": 157838, "repVotes": 194974, "totalVotes": 361086 },
     { "year": 2016, "race": "Senate", "demPct": 38.3, "repPct": 58, "demVotes": 137717, "repVotes": 208843, "totalVotes": 359875 },
-    { "year": 2014, "race": "Senate", "demPct": 38.1, "repPct": 57.5, "demVotes": 86681, "repVotes": 130688, "totalVotes": 227402 },
+    { "year": 2014, "race": "Senate", "demPct": 38.3, "repPct": 57.1, "demVotes": 88220, "repVotes": 131498, "totalVotes": 230213 },
     { "year": 2012, "race": "President", "demPct": 39.8, "repPct": 59.1, "demVotes": 140633, "repVotes": 208869, "totalVotes": 353389 },
     { "year": 2012, "race": "Governor", "demPct": 34.2, "repPct": 63.8, "demVotes": 120475, "repVotes": 224778, "totalVotes": 352455 }
   ],
@@ -18415,7 +18415,7 @@ export const houseStatewideResults: Record<string, HouseStatewideResult[]> = {
     { "year": 2016, "race": "President", "demPct": 41, "repPct": 55.6, "demVotes": 148528, "repVotes": 201278, "totalVotes": 362175 },
     { "year": 2016, "race": "Governor", "demPct": 44.7, "repPct": 53.3, "demVotes": 161156, "repVotes": 192028, "totalVotes": 360234 },
     { "year": 2016, "race": "Senate", "demPct": 40.4, "repPct": 56.2, "demVotes": 145112, "repVotes": 201928, "totalVotes": 359039 },
-    { "year": 2014, "race": "Senate", "demPct": 40.1, "repPct": 56.2, "demVotes": 97799, "repVotes": 137148, "totalVotes": 243878 },
+    { "year": 2014, "race": "Senate", "demPct": 41.9, "repPct": 54.4, "demVotes": 106467, "repVotes": 138126, "totalVotes": 254141 },
     { "year": 2012, "race": "President", "demPct": 41.3, "repPct": 57.7, "demVotes": 154073, "repVotes": 214871, "totalVotes": 372671 },
     { "year": 2012, "race": "Governor", "demPct": 36.6, "repPct": 61.3, "demVotes": 135269, "repVotes": 226801, "totalVotes": 370084 }
   ],
@@ -18429,7 +18429,7 @@ export const houseStatewideResults: Record<string, HouseStatewideResult[]> = {
     { "year": 2016, "race": "President", "demPct": 39.5, "repPct": 57.1, "demVotes": 142776, "repVotes": 206130, "totalVotes": 361302 },
     { "year": 2016, "race": "Governor", "demPct": 42.5, "repPct": 55.4, "demVotes": 152235, "repVotes": 198120, "totalVotes": 357819 },
     { "year": 2016, "race": "Senate", "demPct": 38.9, "repPct": 57.4, "demVotes": 138438, "repVotes": 204621, "totalVotes": 356183 },
-    { "year": 2014, "race": "Senate", "demPct": 39.2, "repPct": 55.7, "demVotes": 88135, "repVotes": 125201, "totalVotes": 224707 },
+    { "year": 2014, "race": "Senate", "demPct": 39.8, "repPct": 55.3, "demVotes": 91165, "repVotes": 126589, "totalVotes": 229052 },
     { "year": 2012, "race": "President", "demPct": 39.9, "repPct": 59.2, "demVotes": 136091, "repVotes": 202259, "totalVotes": 341423 },
     { "year": 2012, "race": "Governor", "demPct": 36.6, "repPct": 61.4, "demVotes": 124282, "repVotes": 208208, "totalVotes": 339122 }
   ],
@@ -18443,7 +18443,7 @@ export const houseStatewideResults: Record<string, HouseStatewideResult[]> = {
     { "year": 2016, "race": "President", "demPct": 40.7, "repPct": 55.5, "demVotes": 136231, "repVotes": 185868, "totalVotes": 334677 },
     { "year": 2016, "race": "Governor", "demPct": 42.8, "repPct": 54.8, "demVotes": 142203, "repVotes": 182262, "totalVotes": 332411 },
     { "year": 2016, "race": "Senate", "demPct": 40.2, "repPct": 55.5, "demVotes": 133214, "repVotes": 183932, "totalVotes": 331144 },
-    { "year": 2014, "race": "Senate", "demPct": 39.1, "repPct": 56.2, "demVotes": 75810, "repVotes": 108938, "totalVotes": 193849 },
+    { "year": 2014, "race": "Senate", "demPct": 39.1, "repPct": 56.1, "demVotes": 75212, "repVotes": 107881, "totalVotes": 192431 },
     { "year": 2012, "race": "President", "demPct": 41, "repPct": 58.1, "demVotes": 126223, "repVotes": 178731, "totalVotes": 307724 },
     { "year": 2012, "race": "Governor", "demPct": 35.6, "repPct": 62.7, "demVotes": 109181, "repVotes": 192336, "totalVotes": 306870 }
   ],
@@ -18457,7 +18457,7 @@ export const houseStatewideResults: Record<string, HouseStatewideResult[]> = {
     { "year": 2016, "race": "President", "demPct": 42.2, "repPct": 53.7, "demVotes": 147161, "repVotes": 187009, "totalVotes": 348361 },
     { "year": 2016, "race": "Governor", "demPct": 43.4, "repPct": 54.7, "demVotes": 149797, "repVotes": 188700, "totalVotes": 345053 },
     { "year": 2016, "race": "Senate", "demPct": 40.5, "repPct": 56.2, "demVotes": 138677, "repVotes": 192404, "totalVotes": 342570 },
-    { "year": 2014, "race": "Senate", "demPct": 41, "repPct": 55.5, "demVotes": 95947, "repVotes": 129860, "totalVotes": 233780 },
+    { "year": 2014, "race": "Senate", "demPct": 42.5, "repPct": 54, "demVotes": 103301, "repVotes": 131337, "totalVotes": 243197 },
     { "year": 2012, "race": "President", "demPct": 42.8, "repPct": 56.2, "demVotes": 164739, "repVotes": 216215, "totalVotes": 384802 },
     { "year": 2012, "race": "Governor", "demPct": 30.5, "repPct": 67.8, "demVotes": 116696, "repVotes": 259745, "totalVotes": 382976 }
   ],
@@ -18471,7 +18471,7 @@ export const houseStatewideResults: Record<string, HouseStatewideResult[]> = {
     { "year": 2016, "race": "President", "demPct": 35.9, "repPct": 60.2, "demVotes": 129230, "repVotes": 216784, "totalVotes": 359874 },
     { "year": 2016, "race": "Governor", "demPct": 39.7, "repPct": 57.9, "demVotes": 141935, "repVotes": 206740, "totalVotes": 357335 },
     { "year": 2016, "race": "Senate", "demPct": 36.3, "repPct": 59.3, "demVotes": 129146, "repVotes": 210752, "totalVotes": 355322 },
-    { "year": 2014, "race": "Senate", "demPct": 40.7, "repPct": 54.8, "demVotes": 89771, "repVotes": 120798, "totalVotes": 220401 },
+    { "year": 2014, "race": "Senate", "demPct": 40.2, "repPct": 55, "demVotes": 89007, "repVotes": 121649, "totalVotes": 221340 },
     { "year": 2012, "race": "President", "demPct": 40.9, "repPct": 58, "demVotes": 139439, "repVotes": 197769, "totalVotes": 340959 },
     { "year": 2012, "race": "Governor", "demPct": 36.3, "repPct": 61.8, "demVotes": 123410, "repVotes": 209721, "totalVotes": 339505 }
   ],
@@ -18485,7 +18485,7 @@ export const houseStatewideResults: Record<string, HouseStatewideResult[]> = {
     { "year": 2016, "race": "President", "demPct": 33.5, "repPct": 62.2, "demVotes": 123811, "repVotes": 230008, "totalVotes": 369957 },
     { "year": 2016, "race": "Governor", "demPct": 39.7, "repPct": 57.4, "demVotes": 145756, "repVotes": 210455, "totalVotes": 366763 },
     { "year": 2016, "race": "Senate", "demPct": 35, "repPct": 60.6, "demVotes": 127756, "repVotes": 221303, "totalVotes": 364940 },
-    { "year": 2014, "race": "Senate", "demPct": 38.1, "repPct": 56.8, "demVotes": 88636, "repVotes": 132081, "totalVotes": 232680 },
+    { "year": 2014, "race": "Senate", "demPct": 38.4, "repPct": 56.3, "demVotes": 89500, "repVotes": 131205, "totalVotes": 232973 },
     { "year": 2012, "race": "President", "demPct": 37.8, "repPct": 60.9, "demVotes": 127563, "repVotes": 205553, "totalVotes": 337504 },
     { "year": 2012, "race": "Governor", "demPct": 34.3, "repPct": 63.4, "demVotes": 114985, "repVotes": 212412, "totalVotes": 335298 }
   ],
@@ -18499,7 +18499,7 @@ export const houseStatewideResults: Record<string, HouseStatewideResult[]> = {
     { "year": 2016, "race": "President", "demPct": 67.4, "repPct": 28, "demVotes": 243694, "repVotes": 101165, "totalVotes": 361465 },
     { "year": 2016, "race": "Governor", "demPct": 68.3, "repPct": 29, "demVotes": 245332, "repVotes": 104247, "totalVotes": 359214 },
     { "year": 2016, "race": "Senate", "demPct": 64.8, "repPct": 31.4, "demVotes": 231855, "repVotes": 112422, "totalVotes": 357834 },
-    { "year": 2014, "race": "Senate", "demPct": 75.8, "repPct": 20.5, "demVotes": 148318, "repVotes": 40096, "totalVotes": 195612 },
+    { "year": 2014, "race": "Senate", "demPct": 76.1, "repPct": 21.4, "demVotes": 134894, "repVotes": 37953, "totalVotes": 177278 },
     { "year": 2012, "race": "President", "demPct": 78.5, "repPct": 20.8, "demVotes": 249654, "repVotes": 66088, "totalVotes": 317968 },
     { "year": 2012, "race": "Governor", "demPct": 70.9, "repPct": 26.7, "demVotes": 224369, "repVotes": 84420, "totalVotes": 316541 }
   ],
@@ -18513,7 +18513,7 @@ export const houseStatewideResults: Record<string, HouseStatewideResult[]> = {
     { "year": 2016, "race": "President", "demPct": 43.5, "repPct": 52.7, "demVotes": 160194, "repVotes": 194277, "totalVotes": 368391 },
     { "year": 2016, "race": "Governor", "demPct": 47.4, "repPct": 50.2, "demVotes": 173453, "repVotes": 183688, "totalVotes": 365935 },
     { "year": 2016, "race": "Senate", "demPct": 42.6, "repPct": 53.6, "demVotes": 155198, "repVotes": 195389, "totalVotes": 364658 },
-    { "year": 2014, "race": "Senate", "demPct": 43, "repPct": 53.5, "demVotes": 113107, "repVotes": 140698, "totalVotes": 262907 },
+    { "year": 2014, "race": "Senate", "demPct": 46.8, "repPct": 50, "demVotes": 127951, "repVotes": 136597, "totalVotes": 273285 },
     { "year": 2012, "race": "President", "demPct": 43.5, "repPct": 55.4, "demVotes": 170093, "repVotes": 216674, "totalVotes": 391069 },
     { "year": 2012, "race": "Governor", "demPct": 38.4, "repPct": 59.3, "demVotes": 149710, "repVotes": 230808, "totalVotes": 389451 }
   ],
@@ -19164,8 +19164,8 @@ export const houseStatewideResults: Record<string, HouseStatewideResult[]> = {
     { "year": 2018, "race": "Governor", "demPct": 58.9, "repPct": 31, "demVotes": 103112, "repVotes": 54234, "totalVotes": 175086 },
     { "year": 2018, "race": "Senate", "demPct": 66.1, "repPct": 33.6, "demVotes": 115831, "repVotes": 58928, "totalVotes": 175161 },
     { "year": 2016, "race": "President", "demPct": 59.3, "repPct": 34.3, "demVotes": 130686, "repVotes": 75511, "totalVotes": 220331 },
-    { "year": 2014, "race": "Governor", "demPct": 43.8, "repPct": 33, "demVotes": 67377, "repVotes": 50825, "totalVotes": 153973 },
-    { "year": 2014, "race": "Senate", "demPct": 74.1, "repPct": 25.9, "demVotes": 111368, "repVotes": 39008, "totalVotes": 150376 },
+    { "year": 2014, "race": "Governor", "demPct": 45.8, "repPct": 31.2, "demVotes": 68470, "repVotes": 46670, "totalVotes": 149642 },
+    { "year": 2014, "race": "Senate", "demPct": 74.1, "repPct": 25.7, "demVotes": 108319, "repVotes": 37588, "totalVotes": 146156 },
     { "year": 2012, "race": "President", "demPct": 66.2, "repPct": 32.2, "demVotes": 141332, "repVotes": 68685, "totalVotes": 213432 },
     { "year": 2012, "race": "Senate", "demPct": 68.3, "repPct": 31.4, "demVotes": 136640, "repVotes": 62829, "totalVotes": 199980 }
   ],
@@ -19178,8 +19178,8 @@ export const houseStatewideResults: Record<string, HouseStatewideResult[]> = {
     { "year": 2018, "race": "Governor", "demPct": 47.2, "repPct": 42.6, "demVotes": 95010, "repVotes": 85698, "totalVotes": 201315 },
     { "year": 2018, "race": "Senate", "demPct": 57.4, "repPct": 42.4, "demVotes": 115646, "repVotes": 85493, "totalVotes": 201577 },
     { "year": 2016, "race": "President", "demPct": 50, "repPct": 43.1, "demVotes": 121839, "repVotes": 105032, "totalVotes": 243813 },
-    { "year": 2014, "race": "Governor", "demPct": 37.9, "repPct": 39.2, "demVotes": 64522, "repVotes": 66603, "totalVotes": 170082 },
-    { "year": 2014, "race": "Senate", "demPct": 67.4, "repPct": 32.2, "demVotes": 112286, "repVotes": 53675, "totalVotes": 166651 },
+    { "year": 2014, "race": "Governor", "demPct": 36.4, "repPct": 40.6, "demVotes": 63429, "repVotes": 70758, "totalVotes": 174413 },
+    { "year": 2014, "race": "Senate", "demPct": 67.6, "repPct": 32.3, "demVotes": 115335, "repVotes": 55095, "totalVotes": 170720 },
     { "year": 2012, "race": "President", "demPct": 59.8, "repPct": 38.3, "demVotes": 138345, "repVotes": 88519, "totalVotes": 231258 },
     { "year": 2012, "race": "Senate", "demPct": 61.7, "repPct": 38.3, "demVotes": 134394, "repVotes": 83393, "totalVotes": 217919 }
   ],
@@ -19192,9 +19192,9 @@ export const houseStatewideResults: Record<string, HouseStatewideResult[]> = {
     { "year": 2018, "race": "Governor", "demPct": 47.8, "repPct": 52, "demVotes": 136045, "repVotes": 148045, "totalVotes": 284443 },
     { "year": 2016, "race": "President", "demPct": 40.4, "repPct": 53.5, "demVotes": 134565, "repVotes": 177978, "totalVotes": 332842 },
     { "year": 2016, "race": "Senate", "demPct": 32.6, "repPct": 65, "demVotes": 106214, "repVotes": 211764, "totalVotes": 325580 },
-    { "year": 2014, "race": "Governor", "demPct": 37.5, "repPct": 59.8, "demVotes": 69859, "repVotes": 111513, "totalVotes": 186450 },
-    { "year": 2014, "race": "Senate", "demPct": 35.3, "repPct": 58.6, "demVotes": 65529, "repVotes": 108651, "totalVotes": 185533 },
-    { "year": 2014, "race": "Senate Special", "demPct": 33.2, "repPct": 66.8, "demVotes": 61609, "repVotes": 124152, "totalVotes": 185795 },
+    { "year": 2014, "race": "Governor", "demPct": 37.8, "repPct": 59, "demVotes": 70026, "repVotes": 109333, "totalVotes": 185249 },
+    { "year": 2014, "race": "Senate", "demPct": 34.8, "repPct": 57.9, "demVotes": 64213, "repVotes": 106628, "totalVotes": 184279 },
+    { "year": 2014, "race": "Senate Special", "demPct": 32.7, "repPct": 66, "demVotes": 60366, "repVotes": 121787, "totalVotes": 184537 },
     { "year": 2012, "race": "President", "demPct": 40.2, "repPct": 58.3, "demVotes": 119756, "repVotes": 173550, "totalVotes": 297773 }
   ],
   "4502": [
@@ -19206,9 +19206,9 @@ export const houseStatewideResults: Record<string, HouseStatewideResult[]> = {
     { "year": 2018, "race": "Governor", "demPct": 45.8, "repPct": 54.1, "demVotes": 117858, "repVotes": 139214, "totalVotes": 257406 },
     { "year": 2016, "race": "President", "demPct": 38.5, "repPct": 56.4, "demVotes": 119905, "repVotes": 175689, "totalVotes": 311598 },
     { "year": 2016, "race": "Senate", "demPct": 34.2, "repPct": 62.9, "demVotes": 104297, "repVotes": 191987, "totalVotes": 305317 },
-    { "year": 2014, "race": "Governor", "demPct": 39, "repPct": 57.4, "demVotes": 75622, "repVotes": 111289, "totalVotes": 194016 },
-    { "year": 2014, "race": "Senate", "demPct": 35.4, "repPct": 58.9, "demVotes": 68410, "repVotes": 113828, "totalVotes": 193207 },
-    { "year": 2014, "race": "Senate Special", "demPct": 33.7, "repPct": 65.2, "demVotes": 64848, "repVotes": 125707, "totalVotes": 192676 },
+    { "year": 2014, "race": "Governor", "demPct": 40.5, "repPct": 56.3, "demVotes": 79649, "repVotes": 110746, "totalVotes": 196626 },
+    { "year": 2014, "race": "Senate", "demPct": 35.8, "repPct": 57.9, "demVotes": 70103, "repVotes": 113381, "totalVotes": 195808 },
+    { "year": 2014, "race": "Senate Special", "demPct": 34, "repPct": 64.1, "demVotes": 66485, "repVotes": 125193, "totalVotes": 195269 },
     { "year": 2012, "race": "President", "demPct": 39.4, "repPct": 59.1, "demVotes": 113338, "repVotes": 170005, "totalVotes": 287658 }
   ],
   "4503": [
@@ -19220,9 +19220,9 @@ export const houseStatewideResults: Record<string, HouseStatewideResult[]> = {
     { "year": 2018, "race": "Governor", "demPct": 33.3, "repPct": 66.5, "demVotes": 75262, "repVotes": 150294, "totalVotes": 225895 },
     { "year": 2016, "race": "President", "demPct": 29, "repPct": 67, "demVotes": 82458, "repVotes": 190378, "totalVotes": 284100 },
     { "year": 2016, "race": "Senate", "demPct": 26.6, "repPct": 70.7, "demVotes": 73671, "repVotes": 195642, "totalVotes": 276603 },
-    { "year": 2014, "race": "Governor", "demPct": 29.6, "repPct": 67.7, "demVotes": 49219, "repVotes": 112374, "totalVotes": 166073 },
-    { "year": 2014, "race": "Senate", "demPct": 26.8, "repPct": 64.2, "demVotes": 44318, "repVotes": 106192, "totalVotes": 165326 },
-    { "year": 2014, "race": "Senate Special", "demPct": 25.5, "repPct": 72.5, "demVotes": 42078, "repVotes": 119879, "totalVotes": 165254 },
+    { "year": 2014, "race": "Governor", "demPct": 29.6, "repPct": 67.8, "demVotes": 49024, "repVotes": 112360, "totalVotes": 165672 },
+    { "year": 2014, "race": "Senate", "demPct": 27, "repPct": 64.1, "demVotes": 44490, "repVotes": 105804, "totalVotes": 164951 },
+    { "year": 2014, "race": "Senate Special", "demPct": 25.6, "repPct": 72.4, "demVotes": 42237, "repVotes": 119408, "totalVotes": 164876 },
     { "year": 2012, "race": "President", "demPct": 33.9, "repPct": 64.5, "demVotes": 89494, "repVotes": 170173, "totalVotes": 263889 }
   ],
   "4504": [
@@ -19234,9 +19234,9 @@ export const houseStatewideResults: Record<string, HouseStatewideResult[]> = {
     { "year": 2018, "race": "Governor", "demPct": 41.1, "repPct": 58.7, "demVotes": 100036, "repVotes": 143127, "totalVotes": 243663 },
     { "year": 2016, "race": "President", "demPct": 34.5, "repPct": 60.2, "demVotes": 104023, "repVotes": 181702, "totalVotes": 301877 },
     { "year": 2016, "race": "Senate", "demPct": 30.1, "repPct": 67.1, "demVotes": 89070, "repVotes": 198229, "totalVotes": 295567 },
-    { "year": 2014, "race": "Governor", "demPct": 31.2, "repPct": 66.3, "demVotes": 53699, "repVotes": 114128, "totalVotes": 172202 },
-    { "year": 2014, "race": "Senate", "demPct": 28.2, "repPct": 59.8, "demVotes": 48046, "repVotes": 101849, "totalVotes": 170175 },
-    { "year": 2014, "race": "Senate Special", "demPct": 26.2, "repPct": 72, "demVotes": 44816, "repVotes": 123175, "totalVotes": 171053 },
+    { "year": 2014, "race": "Governor", "demPct": 31.2, "repPct": 66.2, "demVotes": 53841, "repVotes": 114146, "totalVotes": 172478 },
+    { "year": 2014, "race": "Senate", "demPct": 28.1, "repPct": 60, "demVotes": 47876, "repVotes": 102246, "totalVotes": 170409 },
+    { "year": 2014, "race": "Senate Special", "demPct": 26.1, "repPct": 72.2, "demVotes": 44657, "repVotes": 123654, "totalVotes": 171289 },
     { "year": 2012, "race": "President", "demPct": 36.2, "repPct": 62.2, "demVotes": 99387, "repVotes": 170679, "totalVotes": 274457 }
   ],
   "4505": [
@@ -19248,9 +19248,9 @@ export const houseStatewideResults: Record<string, HouseStatewideResult[]> = {
     { "year": 2018, "race": "Governor", "demPct": 43.1, "repPct": 56.9, "demVotes": 107069, "repVotes": 141445, "totalVotes": 248682 },
     { "year": 2016, "race": "President", "demPct": 38.8, "repPct": 57.3, "demVotes": 118726, "repVotes": 175434, "totalVotes": 306186 },
     { "year": 2016, "race": "Senate", "demPct": 37.9, "repPct": 59.2, "demVotes": 112577, "repVotes": 175940, "totalVotes": 297185 },
-    { "year": 2014, "race": "Governor", "demPct": 41, "repPct": 56.7, "demVotes": 71964, "repVotes": 99653, "totalVotes": 175708 },
-    { "year": 2014, "race": "Senate", "demPct": 38.1, "repPct": 55.7, "demVotes": 66706, "repVotes": 97622, "totalVotes": 175111 },
-    { "year": 2014, "race": "Senate Special", "demPct": 37.7, "repPct": 60.3, "demVotes": 65675, "repVotes": 105075, "totalVotes": 174246 },
+    { "year": 2014, "race": "Governor", "demPct": 41.2, "repPct": 56.4, "demVotes": 72646, "repVotes": 99455, "totalVotes": 176405 },
+    { "year": 2014, "race": "Senate", "demPct": 38.2, "repPct": 55.4, "demVotes": 67211, "repVotes": 97419, "totalVotes": 175825 },
+    { "year": 2014, "race": "Senate Special", "demPct": 37.8, "repPct": 59.9, "demVotes": 66169, "repVotes": 104855, "totalVotes": 174958 },
     { "year": 2012, "race": "President", "demPct": 43.6, "repPct": 55.1, "demVotes": 124832, "repVotes": 157710, "totalVotes": 286263 }
   ],
   "4506": [
@@ -19262,9 +19262,9 @@ export const houseStatewideResults: Record<string, HouseStatewideResult[]> = {
     { "year": 2018, "race": "Governor", "demPct": 70, "repPct": 29.9, "demVotes": 145794, "repVotes": 62357, "totalVotes": 208346 },
     { "year": 2016, "race": "President", "demPct": 66.8, "repPct": 30.3, "demVotes": 179058, "repVotes": 81175, "totalVotes": 268200 },
     { "year": 2016, "race": "Senate", "demPct": 63.4, "repPct": 34.8, "demVotes": 165146, "repVotes": 90679, "totalVotes": 260625 },
-    { "year": 2014, "race": "Governor", "demPct": 69.9, "repPct": 27.9, "demVotes": 126016, "repVotes": 50359, "totalVotes": 180276 },
-    { "year": 2014, "race": "Senate", "demPct": 66.9, "repPct": 27.9, "demVotes": 120002, "repVotes": 50022, "totalVotes": 179486 },
-    { "year": 2014, "race": "Senate Special", "demPct": 64.6, "repPct": 31.1, "demVotes": 115594, "repVotes": 55692, "totalVotes": 179007 },
+    { "year": 2014, "race": "Governor", "demPct": 67.9, "repPct": 29.9, "demVotes": 120764, "repVotes": 53160, "totalVotes": 177782 },
+    { "year": 2014, "race": "Senate", "demPct": 67.1, "repPct": 29.7, "demVotes": 118731, "repVotes": 52632, "totalVotes": 177053 },
+    { "year": 2014, "race": "Senate Special", "demPct": 64.7, "repPct": 33.3, "demVotes": 114330, "repVotes": 58721, "totalVotes": 176588 },
     { "year": 2012, "race": "President", "demPct": 70.9, "repPct": 28.1, "demVotes": 195131, "repVotes": 77299, "totalVotes": 275182 }
   ],
   "4507": [
@@ -19276,9 +19276,9 @@ export const houseStatewideResults: Record<string, HouseStatewideResult[]> = {
     { "year": 2018, "race": "Governor", "demPct": 42.7, "repPct": 57.2, "demVotes": 102118, "repVotes": 136860, "totalVotes": 239134 },
     { "year": 2016, "race": "President", "demPct": 39.1, "repPct": 58, "demVotes": 116638, "repVotes": 173033, "totalVotes": 298224 },
     { "year": 2016, "race": "Senate", "demPct": 36.7, "repPct": 61.4, "demVotes": 106047, "repVotes": 177368, "totalVotes": 289016 },
-    { "year": 2014, "race": "Governor", "demPct": 40.7, "repPct": 56.7, "demVotes": 69787, "repVotes": 97330, "totalVotes": 171577 },
-    { "year": 2014, "race": "Senate", "demPct": 39.7, "repPct": 55.3, "demVotes": 67922, "repVotes": 94776, "totalVotes": 171237 },
-    { "year": 2014, "race": "Senate Special", "demPct": 38, "repPct": 60.6, "demVotes": 64963, "repVotes": 103535, "totalVotes": 170951 },
+    { "year": 2014, "race": "Governor", "demPct": 40.8, "repPct": 56.6, "demVotes": 70216, "repVotes": 97445, "totalVotes": 172089 },
+    { "year": 2014, "race": "Senate", "demPct": 39.8, "repPct": 55.2, "demVotes": 68310, "repVotes": 94831, "totalVotes": 171750 },
+    { "year": 2014, "race": "Senate Special", "demPct": 38.1, "repPct": 60.4, "demVotes": 65339, "repVotes": 103596, "totalVotes": 171464 },
     { "year": 2012, "race": "President", "demPct": 44.4, "repPct": 54.5, "demVotes": 124002, "repVotes": 152230, "totalVotes": 279304 }
   ],
   "4601": [
@@ -19303,7 +19303,7 @@ export const houseStatewideResults: Record<string, HouseStatewideResult[]> = {
     { "year": 2018, "race": "Governor", "demPct": 22.7, "repPct": 76.2, "demVotes": 52535, "repVotes": 176075, "totalVotes": 230996 },
     { "year": 2018, "race": "Senate", "demPct": 28.1, "repPct": 70.6, "demVotes": 64911, "repVotes": 163231, "totalVotes": 231330 },
     { "year": 2016, "race": "President", "demPct": 19.6, "repPct": 76.4, "demVotes": 52241, "repVotes": 203669, "totalVotes": 266419 },
-    { "year": 2014, "race": "Governor", "demPct": 14.4, "repPct": 79, "demVotes": 20329, "repVotes": 111739, "totalVotes": 141474 },
+    { "year": 2014, "race": "Governor", "demPct": 14.4, "repPct": 78.9, "demVotes": 20343, "repVotes": 111717, "totalVotes": 141544 },
     { "year": 2014, "race": "Senate", "demPct": 21.3, "repPct": 72.2, "demVotes": 30240, "repVotes": 102469, "totalVotes": 141882 },
     { "year": 2012, "race": "President", "demPct": 25.7, "repPct": 72.7, "demVotes": 65767, "repVotes": 186310, "totalVotes": 256176 },
     { "year": 2012, "race": "Senate", "demPct": 19.2, "repPct": 76.6, "demVotes": 46591, "repVotes": 185442, "totalVotes": 242106 }
@@ -19317,7 +19317,7 @@ export const houseStatewideResults: Record<string, HouseStatewideResult[]> = {
     { "year": 2018, "race": "Governor", "demPct": 35.4, "repPct": 63.5, "demVotes": 93541, "repVotes": 167974, "totalVotes": 264528 },
     { "year": 2018, "race": "Senate", "demPct": 41.5, "repPct": 56.9, "demVotes": 109701, "repVotes": 150207, "totalVotes": 264170 },
     { "year": 2016, "race": "President", "demPct": 29.5, "repPct": 64.7, "demVotes": 86213, "repVotes": 188955, "totalVotes": 291982 },
-    { "year": 2014, "race": "Governor", "demPct": 15, "repPct": 78.2, "demVotes": 24666, "repVotes": 128838, "totalVotes": 164676 },
+    { "year": 2014, "race": "Governor", "demPct": 15, "repPct": 78.3, "demVotes": 24699, "repVotes": 129034, "totalVotes": 164832 },
     { "year": 2014, "race": "Senate", "demPct": 27.4, "repPct": 66.5, "demVotes": 45583, "repVotes": 110440, "totalVotes": 166075 },
     { "year": 2012, "race": "President", "demPct": 30.9, "repPct": 67.3, "demVotes": 85525, "repVotes": 186368, "totalVotes": 276877 },
     { "year": 2012, "race": "Senate", "demPct": 21.2, "repPct": 72.7, "demVotes": 55921, "repVotes": 191544, "totalVotes": 263434 }
@@ -19331,7 +19331,7 @@ export const houseStatewideResults: Record<string, HouseStatewideResult[]> = {
     { "year": 2018, "race": "Governor", "demPct": 35, "repPct": 64, "demVotes": 87217, "repVotes": 159391, "totalVotes": 249078 },
     { "year": 2018, "race": "Senate", "demPct": 40.1, "repPct": 58.5, "demVotes": 99926, "repVotes": 145826, "totalVotes": 249387 },
     { "year": 2016, "race": "President", "demPct": 30.1, "repPct": 65.1, "demVotes": 83460, "repVotes": 180655, "totalVotes": 277667 },
-    { "year": 2014, "race": "Governor", "demPct": 21.1, "repPct": 74, "demVotes": 32774, "repVotes": 114818, "totalVotes": 155136 },
+    { "year": 2014, "race": "Governor", "demPct": 21.1, "repPct": 73.9, "demVotes": 32735, "repVotes": 114411, "totalVotes": 154883 },
     { "year": 2014, "race": "Senate", "demPct": 28.5, "repPct": 67, "demVotes": 44340, "repVotes": 104256, "totalVotes": 155579 },
     { "year": 2012, "race": "President", "demPct": 35.1, "repPct": 63.3, "demVotes": 95226, "repVotes": 171838, "totalVotes": 271407 },
     { "year": 2012, "race": "Senate", "demPct": 25.6, "repPct": 70.6, "demVotes": 66858, "repVotes": 184354, "totalVotes": 261153 }
@@ -19345,7 +19345,7 @@ export const houseStatewideResults: Record<string, HouseStatewideResult[]> = {
     { "year": 2018, "race": "Governor", "demPct": 33, "repPct": 66, "demVotes": 81272, "repVotes": 162831, "totalVotes": 246558 },
     { "year": 2018, "race": "Senate", "demPct": 37.3, "repPct": 61.3, "demVotes": 92110, "repVotes": 151213, "totalVotes": 246688 },
     { "year": 2016, "race": "President", "demPct": 27.3, "repPct": 68.2, "demVotes": 75820, "repVotes": 189727, "totalVotes": 278167 },
-    { "year": 2014, "race": "Governor", "demPct": 20.4, "repPct": 72.5, "demVotes": 28938, "repVotes": 102880, "totalVotes": 141951 },
+    { "year": 2014, "race": "Governor", "demPct": 20.4, "repPct": 72.6, "demVotes": 28964, "repVotes": 103253, "totalVotes": 142260 },
     { "year": 2014, "race": "Senate", "demPct": 28, "repPct": 65.5, "demVotes": 40489, "repVotes": 94793, "totalVotes": 144723 },
     { "year": 2012, "race": "President", "demPct": 33.1, "repPct": 65.3, "demVotes": 86133, "repVotes": 169977, "totalVotes": 260274 },
     { "year": 2012, "race": "Senate", "demPct": 26.3, "repPct": 69.2, "demVotes": 64775, "repVotes": 170587, "totalVotes": 246412 }
@@ -19359,7 +19359,7 @@ export const houseStatewideResults: Record<string, HouseStatewideResult[]> = {
     { "year": 2018, "race": "Governor", "demPct": 59.2, "repPct": 35.6, "demVotes": 161143, "repVotes": 96906, "totalVotes": 271997 },
     { "year": 2018, "race": "Senate", "demPct": 67.2, "repPct": 31.9, "demVotes": 182165, "repVotes": 86390, "totalVotes": 271095 },
     { "year": 2016, "race": "President", "demPct": 56.1, "repPct": 37.9, "demVotes": 156626, "repVotes": 105853, "totalVotes": 279437 },
-    { "year": 2014, "race": "Governor", "demPct": 33.9, "repPct": 55.3, "demVotes": 50916, "repVotes": 82898, "totalVotes": 149979 },
+    { "year": 2014, "race": "Governor", "demPct": 33.9, "repPct": 55.3, "demVotes": 50894, "repVotes": 82974, "totalVotes": 150108 },
     { "year": 2014, "race": "Senate", "demPct": 48.9, "repPct": 46, "demVotes": 74661, "repVotes": 70199, "totalVotes": 152746 },
     { "year": 2012, "race": "President", "demPct": 55.9, "repPct": 42.5, "demVotes": 152939, "repVotes": 116229, "totalVotes": 273545 },
     { "year": 2012, "race": "Senate", "demPct": 43.2, "repPct": 50.1, "demVotes": 112281, "repVotes": 130154, "totalVotes": 259683 }
@@ -19373,7 +19373,7 @@ export const houseStatewideResults: Record<string, HouseStatewideResult[]> = {
     { "year": 2018, "race": "Governor", "demPct": 29.3, "repPct": 69.7, "demVotes": 78866, "repVotes": 187502, "totalVotes": 268933 },
     { "year": 2018, "race": "Senate", "demPct": 33.6, "repPct": 64.9, "demVotes": 90351, "repVotes": 174305, "totalVotes": 268586 },
     { "year": 2016, "race": "President", "demPct": 23.6, "repPct": 72.3, "demVotes": 70525, "repVotes": 216370, "totalVotes": 299123 },
-    { "year": 2014, "race": "Governor", "demPct": 18.3, "repPct": 74.3, "demVotes": 28848, "repVotes": 117216, "totalVotes": 157675 },
+    { "year": 2014, "race": "Governor", "demPct": 18.3, "repPct": 74.3, "demVotes": 28867, "repVotes": 117153, "totalVotes": 157574 },
     { "year": 2014, "race": "Senate", "demPct": 26.5, "repPct": 66.1, "demVotes": 42402, "repVotes": 105875, "totalVotes": 160294 },
     { "year": 2012, "race": "President", "demPct": 29.5, "repPct": 69.1, "demVotes": 82297, "repVotes": 192662, "totalVotes": 278863 },
     { "year": 2012, "race": "Senate", "demPct": 22, "repPct": 73.3, "demVotes": 57424, "repVotes": 191055, "totalVotes": 260710 }
@@ -19387,7 +19387,7 @@ export const houseStatewideResults: Record<string, HouseStatewideResult[]> = {
     { "year": 2018, "race": "Governor", "demPct": 32.6, "repPct": 65.4, "demVotes": 87076, "repVotes": 174664, "totalVotes": 267006 },
     { "year": 2018, "race": "Senate", "demPct": 37.8, "repPct": 60.8, "demVotes": 100917, "repVotes": 162409, "totalVotes": 266909 },
     { "year": 2016, "race": "President", "demPct": 28, "repPct": 67, "demVotes": 82392, "repVotes": 197025, "totalVotes": 293884 },
-    { "year": 2014, "race": "Governor", "demPct": 19.4, "repPct": 73.7, "demVotes": 29944, "repVotes": 113870, "totalVotes": 154584 },
+    { "year": 2014, "race": "Governor", "demPct": 19.4, "repPct": 73.7, "demVotes": 29913, "repVotes": 113717, "totalVotes": 154313 },
     { "year": 2014, "race": "Senate", "demPct": 27.1, "repPct": 66.5, "demVotes": 42445, "repVotes": 104072, "totalVotes": 156500 },
     { "year": 2012, "race": "President", "demPct": 32.9, "repPct": 65.7, "demVotes": 92042, "repVotes": 183757, "totalVotes": 279715 },
     { "year": 2012, "race": "Senate", "demPct": 25.7, "repPct": 69.6, "demVotes": 67904, "repVotes": 183594, "totalVotes": 263841 }
@@ -19401,7 +19401,7 @@ export const houseStatewideResults: Record<string, HouseStatewideResult[]> = {
     { "year": 2018, "race": "Governor", "demPct": 32.2, "repPct": 66.5, "demVotes": 82692, "repVotes": 170635, "totalVotes": 256670 },
     { "year": 2018, "race": "Senate", "demPct": 36.9, "repPct": 61.7, "demVotes": 94926, "repVotes": 158511, "totalVotes": 257095 },
     { "year": 2016, "race": "President", "demPct": 30.4, "repPct": 66.1, "demVotes": 90143, "repVotes": 195657, "totalVotes": 296219 },
-    { "year": 2014, "race": "Governor", "demPct": 19.4, "repPct": 80.6, "demVotes": 33117, "repVotes": 137265, "totalVotes": 170382 },
+    { "year": 2014, "race": "Governor", "demPct": 19.4, "repPct": 80.6, "demVotes": 33117, "repVotes": 137266, "totalVotes": 170383 },
     { "year": 2014, "race": "Senate", "demPct": 25.5, "repPct": 69.5, "demVotes": 40902, "repVotes": 111567, "totalVotes": 160528 },
     { "year": 2012, "race": "President", "demPct": 32.8, "repPct": 66.1, "demVotes": 100213, "repVotes": 201645, "totalVotes": 305215 },
     { "year": 2012, "race": "Senate", "demPct": 26.7, "repPct": 71.1, "demVotes": 76005, "repVotes": 202303, "totalVotes": 284353 }
@@ -20539,7 +20539,7 @@ export const houseStatewideResults: Record<string, HouseStatewideResult[]> = {
     { "year": 2016, "race": "President", "demPct": 32, "repPct": 64.7, "demVotes": 92999, "repVotes": 188210, "totalVotes": 290731 },
     { "year": 2016, "race": "Senate", "demPct": 33.7, "repPct": 66.2, "demVotes": 96477, "repVotes": 189696, "totalVotes": 286617 },
     { "year": 2014, "race": "Governor", "demPct": 36.3, "repPct": 63.7, "demVotes": 57168, "repVotes": 100327, "totalVotes": 157495 },
-    { "year": 2014, "race": "Senate", "demPct": 0, "repPct": 100, "demVotes": 0, "repVotes": 107531, "totalVotes": 107531 },
+    { "year": 2014, "race": "Senate", "demPct": 0, "repPct": 100, "demVotes": 0, "repVotes": 107622, "totalVotes": 107622 },
     { "year": 2012, "race": "President", "demPct": 36.8, "repPct": 62.3, "demVotes": 103089, "repVotes": 174465, "totalVotes": 280075 }
   ],
   "0104": [
@@ -20552,7 +20552,7 @@ export const houseStatewideResults: Record<string, HouseStatewideResult[]> = {
     { "year": 2016, "race": "President", "demPct": 17.3, "repPct": 79.7, "demVotes": 50846, "repVotes": 234147, "totalVotes": 293678 },
     { "year": 2016, "race": "Senate", "demPct": 21, "repPct": 78.8, "demVotes": 60513, "repVotes": 226829, "totalVotes": 287765 },
     { "year": 2014, "race": "Governor", "demPct": 26.7, "repPct": 73.3, "demVotes": 46581, "repVotes": 127818, "totalVotes": 174399 },
-    { "year": 2014, "race": "Senate", "demPct": 0, "repPct": 100, "demVotes": 0, "repVotes": 134012, "totalVotes": 134012 },
+    { "year": 2014, "race": "Senate", "demPct": 0, "repPct": 100, "demVotes": 0, "repVotes": 134089, "totalVotes": 134089 },
     { "year": 2012, "race": "President", "demPct": 24, "repPct": 74.8, "demVotes": 65818, "repVotes": 205423, "totalVotes": 274535 }
   ],
   "0105": [
@@ -20565,7 +20565,7 @@ export const houseStatewideResults: Record<string, HouseStatewideResult[]> = {
     { "year": 2016, "race": "President", "demPct": 30.9, "repPct": 63.7, "demVotes": 97157, "repVotes": 200562, "totalVotes": 314740 },
     { "year": 2016, "race": "Senate", "demPct": 32.8, "repPct": 67, "demVotes": 101600, "repVotes": 207205, "totalVotes": 309307 },
     { "year": 2014, "race": "Governor", "demPct": 28.1, "repPct": 71.4, "demVotes": 48834, "repVotes": 124296, "totalVotes": 174010 },
-    { "year": 2014, "race": "Senate", "demPct": 0, "repPct": 96.7, "demVotes": 0, "repVotes": 127760, "totalVotes": 132126 },
+    { "year": 2014, "race": "Senate", "demPct": 0, "repPct": 96.6, "demVotes": 0, "repVotes": 127765, "totalVotes": 132208 },
     { "year": 2012, "race": "President", "demPct": 34.9, "repPct": 63.9, "demVotes": 103598, "repVotes": 189860, "totalVotes": 297022 }
   ],
   "0106": [
@@ -20578,7 +20578,7 @@ export const houseStatewideResults: Record<string, HouseStatewideResult[]> = {
     { "year": 2016, "race": "President", "demPct": 25.8, "repPct": 69.6, "demVotes": 86481, "repVotes": 233512, "totalVotes": 335672 },
     { "year": 2016, "race": "Senate", "demPct": 27, "repPct": 72.8, "demVotes": 89586, "repVotes": 241398, "totalVotes": 331607 },
     { "year": 2014, "race": "Governor", "demPct": 23.9, "repPct": 76.1, "demVotes": 42204, "repVotes": 134353, "totalVotes": 176557 },
-    { "year": 2014, "race": "Senate", "demPct": 0, "repPct": 100, "demVotes": 0, "repVotes": 147064, "totalVotes": 147064 },
+    { "year": 2014, "race": "Senate", "demPct": 0, "repPct": 100, "demVotes": 0, "repVotes": 146890, "totalVotes": 146890 },
     { "year": 2012, "race": "President", "demPct": 24.7, "repPct": 74.3, "demVotes": 77517, "repVotes": 233566, "totalVotes": 314225 }
   ],
   "0107": [

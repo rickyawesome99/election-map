@@ -1,0 +1,500 @@
+{
+ "meta": {
+  "built": "2026-12-08",
+  "dra": "NE_2020_VD_tabblock.vtd.datasets.geojson"
+ },
+ "senate": {
+  "2020": {
+   "1": {
+    "demPct": 35.2,
+    "demVotes": 5556,
+    "margin": 29.6,
+    "othVotes": 0,
+    "repPct": 64.8,
+    "repVotes": 10218,
+    "splitPct": 9.2,
+    "totalVotes": 15774
+   },
+   "10": {
+    "demPct": 41.8,
+    "demVotes": 7621,
+    "margin": 16.4,
+    "othVotes": 0,
+    "repPct": 58.2,
+    "repVotes": 10605,
+    "splitPct": 41.5,
+    "totalVotes": 18226
+   },
+   "11": {
+    "demPct": 89.3,
+    "demVotes": 9044,
+    "margin": -78.6,
+    "othVotes": 0,
+    "repPct": 10.7,
+    "repVotes": 1088,
+    "splitPct": 58.4,
+    "totalVotes": 10132
+   },
+   "12": {
+    "demPct": 40.5,
+    "demVotes": 7720,
+    "margin": 19.0,
+    "othVotes": 0,
+    "repPct": 59.5,
+    "repVotes": 11346,
+    "splitPct": 70.2,
+    "totalVotes": 19066
+   },
+   "13": {
+    "demPct": 67.4,
+    "demVotes": 9796,
+    "margin": -34.8,
+    "othVotes": 0,
+    "repPct": 32.6,
+    "repVotes": 4734,
+    "splitPct": 43.2,
+    "totalVotes": 14530
+   },
+   "14": {
+    "demPct": 38.5,
+    "demVotes": 6715,
+    "margin": 23.0,
+    "othVotes": 0,
+    "repPct": 61.5,
+    "repVotes": 10742,
+    "splitPct": 46.8,
+    "totalVotes": 17457
+   },
+   "15": {
+    "demPct": 38.5,
+    "demVotes": 5629,
+    "margin": 23.0,
+    "othVotes": 0,
+    "repPct": 61.5,
+    "repVotes": 8993,
+    "splitPct": 4.1,
+    "totalVotes": 14622
+   },
+   "16": {
+    "demPct": 31.3,
+    "demVotes": 5367,
+    "margin": 37.4,
+    "othVotes": 0,
+    "repPct": 68.7,
+    "repVotes": 11804,
+    "splitPct": 0.0,
+    "totalVotes": 17171
+   },
+   "17": {
+    "demPct": 44.2,
+    "demVotes": 5124,
+    "margin": 11.6,
+    "othVotes": 0,
+    "repPct": 55.8,
+    "repVotes": 6468,
+    "splitPct": 0.0,
+    "totalVotes": 11592
+   },
+   "18": {
+    "demPct": 42.7,
+    "demVotes": 7305,
+    "margin": 14.6,
+    "othVotes": 0,
+    "repPct": 57.3,
+    "repVotes": 9790,
+    "splitPct": 36.4,
+    "totalVotes": 17095
+   },
+   "19": {
+    "demPct": 25.6,
+    "demVotes": 3658,
+    "margin": 48.8,
+    "othVotes": 0,
+    "repPct": 74.4,
+    "repVotes": 10657,
+    "splitPct": 2.0,
+    "totalVotes": 14315
+   },
+   "2": {
+    "demPct": 35.5,
+    "demVotes": 6408,
+    "margin": 29.0,
+    "othVotes": 0,
+    "repPct": 64.5,
+    "repVotes": 11618,
+    "splitPct": 14.2,
+    "totalVotes": 18026
+   },
+   "20": {
+    "demPct": 38.4,
+    "demVotes": 7940,
+    "margin": 23.2,
+    "othVotes": 0,
+    "repPct": 61.6,
+    "repVotes": 12764,
+    "splitPct": 22.2,
+    "totalVotes": 20704
+   },
+   "21": {
+    "demPct": 48.1,
+    "demVotes": 7495,
+    "margin": 3.8,
+    "othVotes": 0,
+    "repPct": 51.9,
+    "repVotes": 8085,
+    "splitPct": 21.1,
+    "totalVotes": 15580
+   },
+   "22": {
+    "demPct": 23.0,
+    "demVotes": 3548,
+    "margin": 54.0,
+    "othVotes": 0,
+    "repPct": 77.0,
+    "repVotes": 11852,
+    "splitPct": 0.0,
+    "totalVotes": 15400
+   },
+   "23": {
+    "demPct": 31.4,
+    "demVotes": 5033,
+    "margin": 37.2,
+    "othVotes": 0,
+    "repPct": 68.6,
+    "repVotes": 10977,
+    "splitPct": 0.0,
+    "totalVotes": 16010
+   },
+   "24": {
+    "demPct": 26.1,
+    "demVotes": 4142,
+    "margin": 47.8,
+    "othVotes": 0,
+    "repPct": 73.9,
+    "repVotes": 11718,
+    "splitPct": 0.0,
+    "totalVotes": 15860
+   },
+   "25": {
+    "demPct": 39.6,
+    "demVotes": 8700,
+    "margin": 20.8,
+    "othVotes": 0,
+    "repPct": 60.4,
+    "repVotes": 13295,
+    "splitPct": 28.1,
+    "totalVotes": 21995
+   },
+   "26": {
+    "demPct": 52.4,
+    "demVotes": 7041,
+    "margin": -4.8,
+    "othVotes": 0,
+    "repPct": 47.6,
+    "repVotes": 6386,
+    "splitPct": 23.8,
+    "totalVotes": 13427
+   },
+   "27": {
+    "demPct": 54.1,
+    "demVotes": 7911,
+    "margin": -8.2,
+    "othVotes": 0,
+    "repPct": 45.9,
+    "repVotes": 6711,
+    "splitPct": 48.3,
+    "totalVotes": 14622
+   },
+   "28": {
+    "demPct": 62.2,
+    "demVotes": 11395,
+    "margin": -24.4,
+    "othVotes": 0,
+    "repPct": 37.8,
+    "repVotes": 6933,
+    "splitPct": 28.1,
+    "totalVotes": 18328
+   },
+   "29": {
+    "demPct": 48.3,
+    "demVotes": 9169,
+    "margin": 3.4,
+    "othVotes": 0,
+    "repPct": 51.7,
+    "repVotes": 9803,
+    "splitPct": 56.8,
+    "totalVotes": 18972
+   },
+   "3": {
+    "demPct": 39.8,
+    "demVotes": 5915,
+    "margin": 20.4,
+    "othVotes": 0,
+    "repPct": 60.2,
+    "repVotes": 8930,
+    "splitPct": 50.5,
+    "totalVotes": 14845
+   },
+   "30": {
+    "demPct": 39.4,
+    "demVotes": 6915,
+    "margin": 21.2,
+    "othVotes": 0,
+    "repPct": 60.6,
+    "repVotes": 10628,
+    "splitPct": 19.6,
+    "totalVotes": 17543
+   },
+   "31": {
+    "demPct": 38.2,
+    "demVotes": 6717,
+    "margin": 23.6,
+    "othVotes": 0,
+    "repPct": 61.8,
+    "repVotes": 10863,
+    "splitPct": 54.1,
+    "totalVotes": 17580
+   },
+   "32": {
+    "demPct": 35.8,
+    "demVotes": 5989,
+    "margin": 28.4,
+    "othVotes": 0,
+    "repPct": 64.2,
+    "repVotes": 10717,
+    "splitPct": 0.0,
+    "totalVotes": 16706
+   },
+   "33": {
+    "demPct": 31.9,
+    "demVotes": 4750,
+    "margin": 36.2,
+    "othVotes": 0,
+    "repPct": 68.1,
+    "repVotes": 10136,
+    "splitPct": 2.7,
+    "totalVotes": 14886
+   },
+   "34": {
+    "demPct": 28.1,
+    "demVotes": 4081,
+    "margin": 43.8,
+    "othVotes": 0,
+    "repPct": 71.9,
+    "repVotes": 10442,
+    "splitPct": 0.6,
+    "totalVotes": 14523
+   },
+   "35": {
+    "demPct": 39.7,
+    "demVotes": 4873,
+    "margin": 20.6,
+    "othVotes": 0,
+    "repPct": 60.3,
+    "repVotes": 7396,
+    "splitPct": 32.7,
+    "totalVotes": 12269
+   },
+   "36": {
+    "demPct": 23.9,
+    "demVotes": 3354,
+    "margin": 52.2,
+    "othVotes": 0,
+    "repPct": 76.1,
+    "repVotes": 10691,
+    "splitPct": 0.0,
+    "totalVotes": 14045
+   },
+   "37": {
+    "demPct": 29.2,
+    "demVotes": 4647,
+    "margin": 41.6,
+    "othVotes": 0,
+    "repPct": 70.8,
+    "repVotes": 11278,
+    "splitPct": 1.4,
+    "totalVotes": 15925
+   },
+   "38": {
+    "demPct": 22.5,
+    "demVotes": 3808,
+    "margin": 55.0,
+    "othVotes": 0,
+    "repPct": 77.5,
+    "repVotes": 13114,
+    "splitPct": 3.1,
+    "totalVotes": 16922
+   },
+   "39": {
+    "demPct": 35.2,
+    "demVotes": 6705,
+    "margin": 29.6,
+    "othVotes": 0,
+    "repPct": 64.8,
+    "repVotes": 12320,
+    "splitPct": 9.6,
+    "totalVotes": 19025
+   },
+   "4": {
+    "demPct": 39.0,
+    "demVotes": 7034,
+    "margin": 22.0,
+    "othVotes": 0,
+    "repPct": 61.0,
+    "repVotes": 11021,
+    "splitPct": 28.5,
+    "totalVotes": 18055
+   },
+   "40": {
+    "demPct": 22.1,
+    "demVotes": 3773,
+    "margin": 55.8,
+    "othVotes": 0,
+    "repPct": 77.9,
+    "repVotes": 13306,
+    "splitPct": 0.7,
+    "totalVotes": 17079
+   },
+   "41": {
+    "demPct": 23.0,
+    "demVotes": 4151,
+    "margin": 54.0,
+    "othVotes": 0,
+    "repPct": 77.0,
+    "repVotes": 13904,
+    "splitPct": 0.0,
+    "totalVotes": 18055
+   },
+   "42": {
+    "demPct": 29.0,
+    "demVotes": 4374,
+    "margin": 42.0,
+    "othVotes": 0,
+    "repPct": 71.0,
+    "repVotes": 10725,
+    "splitPct": 0.0,
+    "totalVotes": 15099
+   },
+   "43": {
+    "demPct": 22.9,
+    "demVotes": 3909,
+    "margin": 54.2,
+    "othVotes": 0,
+    "repPct": 77.1,
+    "repVotes": 13129,
+    "splitPct": 3.5,
+    "totalVotes": 17038
+   },
+   "44": {
+    "demPct": 17.4,
+    "demVotes": 2938,
+    "margin": 65.2,
+    "othVotes": 0,
+    "repPct": 82.6,
+    "repVotes": 13902,
+    "splitPct": 0.0,
+    "totalVotes": 16840
+   },
+   "45": {
+    "demPct": 41.6,
+    "demVotes": 6391,
+    "margin": 16.8,
+    "othVotes": 0,
+    "repPct": 58.4,
+    "repVotes": 8976,
+    "splitPct": 11.0,
+    "totalVotes": 15367
+   },
+   "46": {
+    "demPct": 61.4,
+    "demVotes": 6001,
+    "margin": -22.8,
+    "othVotes": 0,
+    "repPct": 38.6,
+    "repVotes": 3768,
+    "splitPct": 68.9,
+    "totalVotes": 9769
+   },
+   "47": {
+    "demPct": 21.9,
+    "demVotes": 3577,
+    "margin": 56.2,
+    "othVotes": 0,
+    "repPct": 78.1,
+    "repVotes": 12736,
+    "splitPct": 0.0,
+    "totalVotes": 16313
+   },
+   "48": {
+    "demPct": 30.7,
+    "demVotes": 4266,
+    "margin": 38.6,
+    "othVotes": 0,
+    "repPct": 69.3,
+    "repVotes": 9623,
+    "splitPct": 0.0,
+    "totalVotes": 13889
+   },
+   "49": {
+    "demPct": 34.9,
+    "demVotes": 5988,
+    "margin": 30.2,
+    "othVotes": 0,
+    "repPct": 65.1,
+    "repVotes": 11173,
+    "splitPct": 12.1,
+    "totalVotes": 17161
+   },
+   "5": {
+    "demPct": 57.9,
+    "demVotes": 6955,
+    "margin": -15.8,
+    "othVotes": 0,
+    "repPct": 42.1,
+    "repVotes": 5053,
+    "splitPct": 29.6,
+    "totalVotes": 12008
+   },
+   "6": {
+    "demPct": 44.9,
+    "demVotes": 8979,
+    "margin": 10.2,
+    "othVotes": 0,
+    "repPct": 55.1,
+    "repVotes": 11015,
+    "splitPct": 32.9,
+    "totalVotes": 19994
+   },
+   "7": {
+    "demPct": 65.2,
+    "demVotes": 4469,
+    "margin": -30.4,
+    "othVotes": 0,
+    "repPct": 34.8,
+    "repVotes": 2387,
+    "splitPct": 36.4,
+    "totalVotes": 6856
+   },
+   "8": {
+    "demPct": 62.5,
+    "demVotes": 8850,
+    "margin": -25.0,
+    "othVotes": 0,
+    "repPct": 37.5,
+    "repVotes": 5306,
+    "splitPct": 56.3,
+    "totalVotes": 14156
+   },
+   "9": {
+    "demPct": 60.3,
+    "demVotes": 7253,
+    "margin": -20.6,
+    "othVotes": 0,
+    "repPct": 39.7,
+    "repVotes": 4777,
+    "splitPct": 77.4,
+    "totalVotes": 12030
+   }
+  }
+ }
+}

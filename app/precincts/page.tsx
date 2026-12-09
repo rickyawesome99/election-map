@@ -78,7 +78,11 @@ export default function PrecinctsPage() {
           moved onto the 2024 lines through 2020 Census blocks. House and legislative results, and anything else not carried in
           those files, come from the MIT Election Data and Science Lab&rsquo;s precinct returns, OpenElections, the Statewide
           Database (California) and state election offices. Some states report early or absentee votes for a whole county;
-          those votes are allocated to precincts by the source and are estimates at precinct level. 2026 results are added
+          those votes are allocated to precincts by the source and are estimates at precinct level. 2012&ndash;2015 is
+          partial and rougher: no national precinct file with boundaries exists for those years. The 2012 presidential vote
+          is on the map for every state, in most of them an estimate built from Dave&rsquo;s Redistricting&rsquo;s voting-district
+          figures and each county&rsquo;s certified count; other offices appear where a state&rsquo;s precinct file could be
+          placed, often by precinct name alone. Values marked ~ are estimates. 2026 results are added
           state by state once a state certifies its count and publishes it by precinct: so far{" "}
           {certified2026.length ? certified2026.map((s) => s.name).join(", ") : "none"}.
           {early2026.length

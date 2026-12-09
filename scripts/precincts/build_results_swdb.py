@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""California 2016-2022 from the Statewide Database (SWDB), fitted onto the 2024 precincts.
+"""California 2012-2022 from the Statewide Database (SWDB), fitted onto the 2024 precincts.
 
 California redraws its precincts for every election and has no VEST file for 2018; MEDSL lacks its 2022
 U.S. Senate and state Senate rows. The Statewide Database (the state's redistricting database, UC Berkeley)
@@ -24,7 +24,9 @@ from __future__ import annotations
 
 import json
 import re
+import shutil
 import sys
+import tempfile
 import zipfile
 from pathlib import Path
 
@@ -64,8 +66,18 @@ def load(year: int) -> tuple[pd.DataFrame, gpd.GeoDataFrame]:
     z = RAW / f"srprec_state_g{yy}_v01_shp.zip"
     with zipfile.ZipFile(z) as zf:
         shp = next(n for n in zf.namelist() if n.lower().endswith(".shp"))
-    old = gpd.read_file(f"/vsizip/{z}/{shp}", engine="pyogrio")
+    with zipfile.ZipFile(z) as zf:
+        mixed = len({Path(n).stem for n in zf.namelist() if Path(n).suffix.lower() in (".shp", ".dbf")}) > 1
+        if mixed:  # 2012 and 2014 ship the .DBF in capitals beside a lower-case .shp, which hides the attributes
+            tmp = Path(tempfile.mkdtemp())
+            for n in zf.namelist():
+                (tmp / Path(n).name.lower()).write_bytes(zf.read(n))
+    old = gpd.read_file(tmp / Path(shp).name.lower() if mixed else f"/vsizip/{z}/{shp}", engine="pyogrio")
+    if mixed:
+        shutil.rmtree(tmp)
     old.columns = [c.upper() if c != "geometry" else c for c in old.columns]
+    if "SRPREC_KEY" not in old.columns and "PRECINCT_KEY" in old.columns:
+        old = old.rename(columns={"PRECINCT_KEY": "SRPREC_KEY"})
     if old.crs is None:  # the 2018 file ships without a .prj; like the other years it is in degrees (NAD83)
         b = old.total_bounds
         old = old.set_crs(4269 if abs(b[0]) <= 180 else 3310)

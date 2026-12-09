@@ -1,6 +1,5 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { electionYear } from "@/data/forecastData";
 import { METHODOLOGY_CHANGELOG } from "@/data/methodologyChangelog";
 import ForecastMethodology from "@/components/methodology/ForecastMethodology";
 import { StateTplMethodology, DistrictTplMethodology, CountyTplMethodology } from "@/components/methodology/TplMethodology";

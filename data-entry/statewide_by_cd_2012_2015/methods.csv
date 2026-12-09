@@ -560,14 +560,14 @@ year,state,race,district_id,method,est_pct,source
 2012,MA,Senate,2507,published,0.0,"DKE ""2012-20 results by CD"" workbook, MA tab https://docs.google.com/spreadsheets/d/17yr9mcAtuUdNjI9NEPYKxXsEldzzQ2ZaDwEAbnPRyS4"
 2012,MA,Senate,2508,published,0.0,"DKE ""2012-20 results by CD"" workbook, MA tab https://docs.google.com/spreadsheets/d/17yr9mcAtuUdNjI9NEPYKxXsEldzzQ2ZaDwEAbnPRyS4"
 2012,MA,Senate,2509,published,0.0,"DKE ""2012-20 results by CD"" workbook, MA tab https://docs.google.com/spreadsheets/d/17yr9mcAtuUdNjI9NEPYKxXsEldzzQ2ZaDwEAbnPRyS4"
-2012,MD,Senate,2401,counties + top of ticket,42.3,county results; divided counties split by the 2012 presidential vote
-2012,MD,Senate,2402,counties + top of ticket,100.0,county results; divided counties split by the 2012 presidential vote
-2012,MD,Senate,2403,counties + top of ticket,100.0,county results; divided counties split by the 2012 presidential vote
-2012,MD,Senate,2404,counties + top of ticket,100.0,county results; divided counties split by the 2012 presidential vote
-2012,MD,Senate,2405,counties + top of ticket,52.8,county results; divided counties split by the 2012 presidential vote
-2012,MD,Senate,2406,counties + top of ticket,67.7,county results; divided counties split by the 2012 presidential vote
-2012,MD,Senate,2407,counties + top of ticket,100.0,county results; divided counties split by the 2012 presidential vote
-2012,MD,Senate,2408,counties + top of ticket,100.0,county results; divided counties split by the 2012 presidential vote
+2012,MD,Senate,2401,counties + precinct votes,8.9,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2012,MD,Senate,2402,counties + precinct votes,70.9,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2012,MD,Senate,2403,counties + precinct votes,40.4,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2012,MD,Senate,2404,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2012,MD,Senate,2405,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2012,MD,Senate,2406,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2012,MD,Senate,2407,counties + precinct votes,74.5,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2012,MD,Senate,2408,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
 2012,ME,Senate,2301,published,0.0,"DKE ""2012-20 results by CD"" workbook, ME tab (King-I in dem slot; source also gives Dill-D) https://docs.google.com/spreadsheets/d/17yr9mcAtuUdNjI9NEPYKxXsEldzzQ2ZaDwEAbnPRyS4"
 2012,ME,Senate,2302,published,0.0,"DKE ""2012-20 results by CD"" workbook, ME tab (King-I in dem slot; source also gives Dill-D) https://docs.google.com/spreadsheets/d/17yr9mcAtuUdNjI9NEPYKxXsEldzzQ2ZaDwEAbnPRyS4"
 2012,MI,Senate,2601,published,0.0,"DKE ""2012-20 results by CD"" workbook, MI tab https://docs.google.com/spreadsheets/d/17yr9mcAtuUdNjI9NEPYKxXsEldzzQ2ZaDwEAbnPRyS4"
@@ -608,10 +608,10 @@ year,state,race,district_id,method,est_pct,source
 2012,MO,Senate,2906,published,0.0,"DKE ""2012-20 results by CD"" workbook, MO tab https://docs.google.com/spreadsheets/d/17yr9mcAtuUdNjI9NEPYKxXsEldzzQ2ZaDwEAbnPRyS4"
 2012,MO,Senate,2907,published,0.0,"DKE ""2012-20 results by CD"" workbook, MO tab https://docs.google.com/spreadsheets/d/17yr9mcAtuUdNjI9NEPYKxXsEldzzQ2ZaDwEAbnPRyS4"
 2012,MO,Senate,2908,published,0.0,"DKE ""2012-20 results by CD"" workbook, MO tab https://docs.google.com/spreadsheets/d/17yr9mcAtuUdNjI9NEPYKxXsEldzzQ2ZaDwEAbnPRyS4"
-2012,MS,Senate,2801,counties + top of ticket,0.5,county results; divided counties split by the 2012 presidential vote
-2012,MS,Senate,2802,counties + top of ticket,32.6,county results; divided counties split by the 2012 presidential vote
-2012,MS,Senate,2803,counties + top of ticket,21.2,county results; divided counties split by the 2012 presidential vote
-2012,MS,Senate,2804,counties + top of ticket,0.4,county results; divided counties split by the 2012 presidential vote
+2012,MS,Senate,2801,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2012,MS,Senate,2802,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2012,MS,Senate,2803,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2012,MS,Senate,2804,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
 2012,MT,Governor,3001,statewide,0.0,statewide result
 2012,MT,Senate,3001,statewide,0.0,statewide result
 2012,NC,Governor,3701,published,0.0,DKE NC 2012 Governor by CD detail sheet (Summary tab) https://docs.google.com/spreadsheets/d/0Av8O-dN2giY6dGljU3dQOWJHakFpSHN1RlRXN3FjWkE
@@ -878,13 +878,13 @@ year,state,race,district_id,method,est_pct,source
 2014,AL,Governor,105,published,0.0,"Unattributed Google Sheet cited by Wikipedia ""2014 Alabama gubernatorial election"" by-congressional-district table https://docs.google.com/spreadsheets/d/1WuUVLyeJqY2r57vBttLsHMYTOm-5gV7fEeQBdld8N_0"
 2014,AL,Governor,106,published,0.0,"Unattributed Google Sheet cited by Wikipedia ""2014 Alabama gubernatorial election"" by-congressional-district table https://docs.google.com/spreadsheets/d/1WuUVLyeJqY2r57vBttLsHMYTOm-5gV7fEeQBdld8N_0"
 2014,AL,Governor,107,published,0.0,"Unattributed Google Sheet cited by Wikipedia ""2014 Alabama gubernatorial election"" by-congressional-district table https://docs.google.com/spreadsheets/d/1WuUVLyeJqY2r57vBttLsHMYTOm-5gV7fEeQBdld8N_0"
-2014,AL,Senate,101,counties + top of ticket,1.5,county results; divided counties split by the 2012 presidential vote
-2014,AL,Senate,102,counties + top of ticket,14.7,county results; divided counties split by the 2012 presidential vote
-2014,AL,Senate,103,counties + top of ticket,8.7,county results; divided counties split by the 2012 presidential vote
-2014,AL,Senate,104,counties + top of ticket,7.8,county results; divided counties split by the 2012 presidential vote
-2014,AL,Senate,105,counties + top of ticket,6.4,county results; divided counties split by the 2012 presidential vote
-2014,AL,Senate,106,counties + top of ticket,52.3,county results; divided counties split by the 2012 presidential vote
-2014,AL,Senate,107,counties + top of ticket,76.1,county results; divided counties split by the 2012 presidential vote
+2014,AL,Senate,101,counties + precinct votes,1.5,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2014,AL,Senate,102,counties + precinct votes,14.7,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2014,AL,Senate,103,counties + precinct votes,4.1,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2014,AL,Senate,104,counties + precinct votes,6.6,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2014,AL,Senate,105,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2014,AL,Senate,106,counties + precinct votes,43.0,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2014,AL,Senate,107,counties + precinct votes,76.1,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
 2014,AR,Governor,501,published,0.0,Wikipedia by-congressional-district table (percent only; table cites https://x.com/DrewSav/status/1945900276528923104) https://en.wikipedia.org/wiki/2014_Arkansas_gubernatorial_election (whole-number percentages; vote counts from the county-built total)
 2014,AR,Governor,502,published,0.0,Wikipedia by-congressional-district table (percent only; table cites https://x.com/DrewSav/status/1945900276528923104) https://en.wikipedia.org/wiki/2014_Arkansas_gubernatorial_election (whole-number percentages; vote counts from the county-built total)
 2014,AR,Governor,503,published,0.0,Wikipedia by-congressional-district table (percent only; table cites https://x.com/DrewSav/status/1945900276528923104) https://en.wikipedia.org/wiki/2014_Arkansas_gubernatorial_election (whole-number percentages; vote counts from the county-built total)
@@ -1002,38 +1002,38 @@ year,state,race,district_id,method,est_pct,source
 2014,FL,Governor,1225,published,0.0,DKE FL 2014 Governor by CD detail sheet (Summary tab) https://docs.google.com/spreadsheets/d/1NQQ5o9BvOA-6RajqGgZywhYXGvOha2qk3D45PxV3mu0
 2014,FL,Governor,1226,published,0.0,DKE FL 2014 Governor by CD detail sheet (Summary tab) https://docs.google.com/spreadsheets/d/1NQQ5o9BvOA-6RajqGgZywhYXGvOha2qk3D45PxV3mu0
 2014,FL,Governor,1227,published,0.0,DKE FL 2014 Governor by CD detail sheet (Summary tab) https://docs.google.com/spreadsheets/d/1NQQ5o9BvOA-6RajqGgZywhYXGvOha2qk3D45PxV3mu0
-2014,GA,Governor,1301,counties + top of ticket,5.6,county results; divided counties split by the 2012 presidential vote
-2014,GA,Governor,1302,counties + top of ticket,36.1,county results; divided counties split by the 2012 presidential vote
-2014,GA,Governor,1303,counties + top of ticket,32.3,county results; divided counties split by the 2012 presidential vote
-2014,GA,Governor,1304,counties + top of ticket,86.9,county results; divided counties split by the 2012 presidential vote
-2014,GA,Governor,1305,counties + top of ticket,100.0,county results; divided counties split by the 2012 presidential vote
-2014,GA,Governor,1306,counties + top of ticket,100.0,county results; divided counties split by the 2012 presidential vote
-2014,GA,Governor,1307,counties + top of ticket,100.0,county results; divided counties split by the 2012 presidential vote
-2014,GA,Governor,1308,counties + top of ticket,20.7,county results; divided counties split by the 2012 presidential vote
-2014,GA,Governor,1309,counties + top of ticket,13.6,county results; divided counties split by the 2012 presidential vote
-2014,GA,Governor,1310,counties + top of ticket,34.4,county results; divided counties split by the 2012 presidential vote
-2014,GA,Governor,1311,counties + top of ticket,56.0,county results; divided counties split by the 2012 presidential vote
-2014,GA,Governor,1312,counties + top of ticket,24.1,county results; divided counties split by the 2012 presidential vote
-2014,GA,Governor,1313,counties + top of ticket,81.1,county results; divided counties split by the 2012 presidential vote
-2014,GA,Governor,1314,counties + top of ticket,2.0,county results; divided counties split by the 2012 presidential vote
-2014,GA,Senate,1301,counties + top of ticket,5.5,county results; divided counties split by the 2012 presidential vote
-2014,GA,Senate,1302,counties + top of ticket,36.1,county results; divided counties split by the 2012 presidential vote
-2014,GA,Senate,1303,counties + top of ticket,32.3,county results; divided counties split by the 2012 presidential vote
-2014,GA,Senate,1304,counties + top of ticket,86.9,county results; divided counties split by the 2012 presidential vote
-2014,GA,Senate,1305,counties + top of ticket,100.0,county results; divided counties split by the 2012 presidential vote
-2014,GA,Senate,1306,counties + top of ticket,100.0,county results; divided counties split by the 2012 presidential vote
-2014,GA,Senate,1307,counties + top of ticket,100.0,county results; divided counties split by the 2012 presidential vote
-2014,GA,Senate,1308,counties + top of ticket,20.6,county results; divided counties split by the 2012 presidential vote
-2014,GA,Senate,1309,counties + top of ticket,13.7,county results; divided counties split by the 2012 presidential vote
-2014,GA,Senate,1310,counties + top of ticket,34.3,county results; divided counties split by the 2012 presidential vote
-2014,GA,Senate,1311,counties + top of ticket,56.0,county results; divided counties split by the 2012 presidential vote
-2014,GA,Senate,1312,counties + top of ticket,24.0,county results; divided counties split by the 2012 presidential vote
-2014,GA,Senate,1313,counties + top of ticket,81.0,county results; divided counties split by the 2012 presidential vote
-2014,GA,Senate,1314,counties + top of ticket,2.0,county results; divided counties split by the 2012 presidential vote
-2014,HI,Governor,1501,counties + top of ticket,100.0,county results; divided counties split by the 2012 presidential vote
-2014,HI,Governor,1502,counties + top of ticket,36.2,county results; divided counties split by the 2012 presidential vote
-2014,HI,Senate Special,1501,counties + top of ticket,100.0,county results; divided counties split by the 2012 presidential vote
-2014,HI,Senate Special,1502,counties + top of ticket,36.3,county results; divided counties split by the 2012 presidential vote
+2014,GA,Governor,1301,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2014,GA,Governor,1302,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2014,GA,Governor,1303,counties + precinct votes,17.9,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2014,GA,Governor,1304,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2014,GA,Governor,1305,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2014,GA,Governor,1306,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2014,GA,Governor,1307,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2014,GA,Governor,1308,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2014,GA,Governor,1309,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2014,GA,Governor,1310,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2014,GA,Governor,1311,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2014,GA,Governor,1312,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2014,GA,Governor,1313,counties + precinct votes,3.6,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2014,GA,Governor,1314,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2014,GA,Senate,1301,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2014,GA,Senate,1302,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2014,GA,Senate,1303,counties + precinct votes,17.9,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2014,GA,Senate,1304,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2014,GA,Senate,1305,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2014,GA,Senate,1306,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2014,GA,Senate,1307,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2014,GA,Senate,1308,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2014,GA,Senate,1309,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2014,GA,Senate,1310,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2014,GA,Senate,1311,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2014,GA,Senate,1312,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2014,GA,Senate,1313,counties + precinct votes,3.6,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2014,GA,Senate,1314,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2014,HI,Governor,1501,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2014,HI,Governor,1502,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2014,HI,Senate Special,1501,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2014,HI,Senate Special,1502,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
 2014,IA,Governor,1901,published,0.0,"DKE ""2012-20 results by CD"" workbook, IA tab https://docs.google.com/spreadsheets/d/17yr9mcAtuUdNjI9NEPYKxXsEldzzQ2ZaDwEAbnPRyS4"
 2014,IA,Governor,1902,published,0.0,"DKE ""2012-20 results by CD"" workbook, IA tab https://docs.google.com/spreadsheets/d/17yr9mcAtuUdNjI9NEPYKxXsEldzzQ2ZaDwEAbnPRyS4"
 2014,IA,Governor,1903,published,0.0,"DKE ""2012-20 results by CD"" workbook, IA tab https://docs.google.com/spreadsheets/d/17yr9mcAtuUdNjI9NEPYKxXsEldzzQ2ZaDwEAbnPRyS4"
@@ -1064,24 +1064,24 @@ year,state,race,district_id,method,est_pct,source
 2014,IL,Governor,1716,published,0.0,Wikipedia by-congressional-district table (percent only; table cites https://www.ourcampaigns.com/RaceDetail.html?RaceID=736979) https://en.wikipedia.org/wiki/2014_Illinois_gubernatorial_election (whole-number percentages; vote counts from the county-built total)
 2014,IL,Governor,1717,published,0.0,Wikipedia by-congressional-district table (percent only; table cites https://www.ourcampaigns.com/RaceDetail.html?RaceID=736979) https://en.wikipedia.org/wiki/2014_Illinois_gubernatorial_election (whole-number percentages; vote counts from the county-built total)
 2014,IL,Governor,1718,published,0.0,Wikipedia by-congressional-district table (percent only; table cites https://www.ourcampaigns.com/RaceDetail.html?RaceID=736979) https://en.wikipedia.org/wiki/2014_Illinois_gubernatorial_election (whole-number percentages; vote counts from the county-built total)
-2014,IL,Senate,1701,counties + top of ticket,100.0,county results; divided counties split by the 2012 presidential vote
-2014,IL,Senate,1702,counties + top of ticket,83.9,county results; divided counties split by the 2012 presidential vote
-2014,IL,Senate,1703,counties + top of ticket,100.0,county results; divided counties split by the 2012 presidential vote
-2014,IL,Senate,1704,counties + top of ticket,100.0,county results; divided counties split by the 2012 presidential vote
-2014,IL,Senate,1705,counties + top of ticket,100.0,county results; divided counties split by the 2012 presidential vote
-2014,IL,Senate,1706,counties + top of ticket,100.0,county results; divided counties split by the 2012 presidential vote
-2014,IL,Senate,1707,counties + top of ticket,100.0,county results; divided counties split by the 2012 presidential vote
-2014,IL,Senate,1708,counties + top of ticket,100.0,county results; divided counties split by the 2012 presidential vote
-2014,IL,Senate,1709,counties + top of ticket,100.0,county results; divided counties split by the 2012 presidential vote
-2014,IL,Senate,1710,counties + top of ticket,100.0,county results; divided counties split by the 2012 presidential vote
-2014,IL,Senate,1711,counties + top of ticket,100.0,county results; divided counties split by the 2012 presidential vote
-2014,IL,Senate,1712,counties + top of ticket,14.5,county results; divided counties split by the 2012 presidential vote
-2014,IL,Senate,1713,counties + top of ticket,55.2,county results; divided counties split by the 2012 presidential vote
-2014,IL,Senate,1714,counties + top of ticket,100.0,county results; divided counties split by the 2012 presidential vote
-2014,IL,Senate,1715,counties + top of ticket,17.0,county results; divided counties split by the 2012 presidential vote
-2014,IL,Senate,1716,counties + top of ticket,39.5,county results; divided counties split by the 2012 presidential vote
-2014,IL,Senate,1717,counties + top of ticket,26.8,county results; divided counties split by the 2012 presidential vote
-2014,IL,Senate,1718,counties + top of ticket,57.9,county results; divided counties split by the 2012 presidential vote
+2014,IL,Senate,1701,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2014,IL,Senate,1702,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2014,IL,Senate,1703,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2014,IL,Senate,1704,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2014,IL,Senate,1705,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2014,IL,Senate,1706,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2014,IL,Senate,1707,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2014,IL,Senate,1708,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2014,IL,Senate,1709,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2014,IL,Senate,1710,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2014,IL,Senate,1711,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2014,IL,Senate,1712,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2014,IL,Senate,1713,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2014,IL,Senate,1714,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2014,IL,Senate,1715,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2014,IL,Senate,1716,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2014,IL,Senate,1717,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2014,IL,Senate,1718,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
 2014,KS,Governor,2001,published,0.0,"Unattributed Google Sheet cited by Wikipedia ""2014 Kansas gubernatorial election"" by-congressional-district table https://docs.google.com/spreadsheets/d/18Gp_TbqVd4uCy2VzhhHMPNrgsbwo7InZOcwolhQe8l4"
 2014,KS,Governor,2002,published,0.0,"Unattributed Google Sheet cited by Wikipedia ""2014 Kansas gubernatorial election"" by-congressional-district table https://docs.google.com/spreadsheets/d/18Gp_TbqVd4uCy2VzhhHMPNrgsbwo7InZOcwolhQe8l4"
 2014,KS,Governor,2003,published,0.0,"Unattributed Google Sheet cited by Wikipedia ""2014 Kansas gubernatorial election"" by-congressional-district table https://docs.google.com/spreadsheets/d/18Gp_TbqVd4uCy2VzhhHMPNrgsbwo7InZOcwolhQe8l4"
@@ -1120,14 +1120,14 @@ year,state,race,district_id,method,est_pct,source
 2014,MA,Senate,2507,published,0.0,"DKE ""2012-20 results by CD"" workbook, MA tab https://docs.google.com/spreadsheets/d/17yr9mcAtuUdNjI9NEPYKxXsEldzzQ2ZaDwEAbnPRyS4"
 2014,MA,Senate,2508,published,0.0,"DKE ""2012-20 results by CD"" workbook, MA tab https://docs.google.com/spreadsheets/d/17yr9mcAtuUdNjI9NEPYKxXsEldzzQ2ZaDwEAbnPRyS4"
 2014,MA,Senate,2509,published,0.0,"DKE ""2012-20 results by CD"" workbook, MA tab https://docs.google.com/spreadsheets/d/17yr9mcAtuUdNjI9NEPYKxXsEldzzQ2ZaDwEAbnPRyS4"
-2014,MD,Governor,2401,counties + top of ticket,43.5,county results; divided counties split by the 2012 presidential vote
-2014,MD,Governor,2402,counties + top of ticket,100.0,county results; divided counties split by the 2012 presidential vote
-2014,MD,Governor,2403,counties + top of ticket,100.0,county results; divided counties split by the 2012 presidential vote
-2014,MD,Governor,2404,counties + top of ticket,100.0,county results; divided counties split by the 2012 presidential vote
-2014,MD,Governor,2405,counties + top of ticket,49.4,county results; divided counties split by the 2012 presidential vote
-2014,MD,Governor,2406,counties + top of ticket,66.0,county results; divided counties split by the 2012 presidential vote
-2014,MD,Governor,2407,counties + top of ticket,100.0,county results; divided counties split by the 2012 presidential vote
-2014,MD,Governor,2408,counties + top of ticket,100.0,county results; divided counties split by the 2012 presidential vote
+2014,MD,Governor,2401,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2014,MD,Governor,2402,counties + precinct votes,7.9,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2014,MD,Governor,2403,counties + precinct votes,17.9,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2014,MD,Governor,2404,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2014,MD,Governor,2405,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2014,MD,Governor,2406,counties + precinct votes,19.6,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2014,MD,Governor,2407,counties + precinct votes,40.6,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2014,MD,Governor,2408,counties + precinct votes,18.4,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
 2014,ME,Governor,2301,published,0.0,Wikipedia by-congressional-district table (percent only; table cites https://www.ourcampaigns.com/RaceDetail.html?RaceID=738434) https://en.wikipedia.org/wiki/2014_Maine_gubernatorial_election (whole-number percentages; vote counts from the county-built total)
 2014,ME,Governor,2302,published,0.0,Wikipedia by-congressional-district table (percent only; table cites https://www.ourcampaigns.com/RaceDetail.html?RaceID=738434) https://en.wikipedia.org/wiki/2014_Maine_gubernatorial_election (whole-number percentages; vote counts from the county-built total)
 2014,ME,Senate,2301,published,0.0,Wikipedia by-congressional-district table (percent only; table cites https://www.ourcampaigns.com/RaceDetail.html?RaceID=490755) https://en.wikipedia.org/wiki/2014_United_States_Senate_election_in_Maine (whole-number percentages; vote counts from the county-built total)
@@ -1181,19 +1181,19 @@ year,state,race,district_id,method,est_pct,source
 2014,MS,Senate,2803,published,0.0,Wikipedia by-congressional-district table (percent only; table cites https://x.com/DrewSav/status/1950314948870959584) https://en.wikipedia.org/wiki/2014_United_States_Senate_election_in_Mississippi (whole-number percentages; vote counts from the county-built total)
 2014,MS,Senate,2804,published,0.0,Wikipedia by-congressional-district table (percent only; table cites https://x.com/DrewSav/status/1950314948870959584) https://en.wikipedia.org/wiki/2014_United_States_Senate_election_in_Mississippi (whole-number percentages; vote counts from the county-built total)
 2014,MT,Senate,3001,statewide,0.0,statewide result
-2014,NC,Senate,3701,counties + top of ticket,80.5,county results; divided counties split by the 2012 presidential vote
-2014,NC,Senate,3702,counties + top of ticket,76.7,county results; divided counties split by the 2012 presidential vote
-2014,NC,Senate,3703,counties + top of ticket,55.4,county results; divided counties split by the 2012 presidential vote
-2014,NC,Senate,3704,counties + top of ticket,100.0,county results; divided counties split by the 2012 presidential vote
-2014,NC,Senate,3705,counties + top of ticket,62.0,county results; divided counties split by the 2012 presidential vote
-2014,NC,Senate,3706,counties + top of ticket,66.6,county results; divided counties split by the 2012 presidential vote
-2014,NC,Senate,3707,counties + top of ticket,34.5,county results; divided counties split by the 2012 presidential vote
-2014,NC,Senate,3708,counties + top of ticket,70.5,county results; divided counties split by the 2012 presidential vote
-2014,NC,Senate,3709,counties + top of ticket,100.0,county results; divided counties split by the 2012 presidential vote
-2014,NC,Senate,3710,counties + top of ticket,39.4,county results; divided counties split by the 2012 presidential vote
-2014,NC,Senate,3711,counties + top of ticket,15.9,county results; divided counties split by the 2012 presidential vote
-2014,NC,Senate,3712,counties + top of ticket,100.0,county results; divided counties split by the 2012 presidential vote
-2014,NC,Senate,3713,counties + top of ticket,100.0,county results; divided counties split by the 2012 presidential vote
+2014,NC,Senate,3701,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2014,NC,Senate,3702,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2014,NC,Senate,3703,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2014,NC,Senate,3704,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2014,NC,Senate,3705,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2014,NC,Senate,3706,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2014,NC,Senate,3707,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2014,NC,Senate,3708,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2014,NC,Senate,3709,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2014,NC,Senate,3710,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2014,NC,Senate,3711,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2014,NC,Senate,3712,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2014,NC,Senate,3713,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
 2014,NE,Governor,3101,counties + top of ticket,9.5,county results; divided counties split by the 2012 presidential vote
 2014,NE,Governor,3102,counties + top of ticket,16.2,county results; divided counties split by the 2012 presidential vote
 2014,NE,Governor,3103,counties + top of ticket,2.3,county results; divided counties split by the 2012 presidential vote
@@ -1312,42 +1312,42 @@ year,state,race,district_id,method,est_pct,source
 2014,PA,Governor,4216,published,0.0,DKE PA 2014 Governor by CD detail sheet (Summary tab) https://docs.google.com/spreadsheets/d/1uZaguN7v6w5rz9RoDeBQ6jTl6egtXEj4MObdJEGPuoo
 2014,PA,Governor,4217,published,0.0,DKE PA 2014 Governor by CD detail sheet (Summary tab) https://docs.google.com/spreadsheets/d/1uZaguN7v6w5rz9RoDeBQ6jTl6egtXEj4MObdJEGPuoo
 2014,PA,Governor,4218,published,0.0,DKE PA 2014 Governor by CD detail sheet (Summary tab) https://docs.google.com/spreadsheets/d/1uZaguN7v6w5rz9RoDeBQ6jTl6egtXEj4MObdJEGPuoo
-2014,RI,Governor,4401,counties + top of ticket,68.9,county results; divided counties split by the 2012 presidential vote
-2014,RI,Governor,4402,counties + top of ticket,37.4,county results; divided counties split by the 2012 presidential vote
-2014,RI,Senate,4401,counties + top of ticket,68.8,county results; divided counties split by the 2012 presidential vote
-2014,RI,Senate,4402,counties + top of ticket,37.2,county results; divided counties split by the 2012 presidential vote
-2014,SC,Governor,4501,counties + top of ticket,100.0,county results; divided counties split by the 2012 presidential vote
-2014,SC,Governor,4502,counties + top of ticket,34.2,county results; divided counties split by the 2012 presidential vote
-2014,SC,Governor,4503,counties + top of ticket,10.0,county results; divided counties split by the 2012 presidential vote
-2014,SC,Governor,4504,counties + top of ticket,100.0,county results; divided counties split by the 2012 presidential vote
-2014,SC,Governor,4505,counties + top of ticket,20.5,county results; divided counties split by the 2012 presidential vote
-2014,SC,Governor,4506,counties + top of ticket,74.4,county results; divided counties split by the 2012 presidential vote
-2014,SC,Governor,4507,counties + top of ticket,18.7,county results; divided counties split by the 2012 presidential vote
-2014,SC,Senate,4501,counties + top of ticket,100.0,county results; divided counties split by the 2012 presidential vote
-2014,SC,Senate,4502,counties + top of ticket,34.1,county results; divided counties split by the 2012 presidential vote
-2014,SC,Senate,4503,counties + top of ticket,9.9,county results; divided counties split by the 2012 presidential vote
-2014,SC,Senate,4504,counties + top of ticket,100.0,county results; divided counties split by the 2012 presidential vote
-2014,SC,Senate,4505,counties + top of ticket,20.5,county results; divided counties split by the 2012 presidential vote
-2014,SC,Senate,4506,counties + top of ticket,74.4,county results; divided counties split by the 2012 presidential vote
-2014,SC,Senate,4507,counties + top of ticket,18.7,county results; divided counties split by the 2012 presidential vote
-2014,SC,Senate Special,4501,counties + top of ticket,100.0,county results; divided counties split by the 2012 presidential vote
-2014,SC,Senate Special,4502,counties + top of ticket,34.1,county results; divided counties split by the 2012 presidential vote
-2014,SC,Senate Special,4503,counties + top of ticket,9.9,county results; divided counties split by the 2012 presidential vote
-2014,SC,Senate Special,4504,counties + top of ticket,100.0,county results; divided counties split by the 2012 presidential vote
-2014,SC,Senate Special,4505,counties + top of ticket,20.6,county results; divided counties split by the 2012 presidential vote
-2014,SC,Senate Special,4506,counties + top of ticket,74.4,county results; divided counties split by the 2012 presidential vote
-2014,SC,Senate Special,4507,counties + top of ticket,18.7,county results; divided counties split by the 2012 presidential vote
+2014,RI,Governor,4401,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2014,RI,Governor,4402,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2014,RI,Senate,4401,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2014,RI,Senate,4402,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2014,SC,Governor,4501,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2014,SC,Governor,4502,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2014,SC,Governor,4503,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2014,SC,Governor,4504,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2014,SC,Governor,4505,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2014,SC,Governor,4506,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2014,SC,Governor,4507,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2014,SC,Senate,4501,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2014,SC,Senate,4502,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2014,SC,Senate,4503,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2014,SC,Senate,4504,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2014,SC,Senate,4505,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2014,SC,Senate,4506,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2014,SC,Senate,4507,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2014,SC,Senate Special,4501,counties + precinct votes,0.0,"county results; divided counties split by the regular Senate race's precinct vote that day (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2014,SC,Senate Special,4502,counties + precinct votes,0.0,"county results; divided counties split by the regular Senate race's precinct vote that day (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2014,SC,Senate Special,4503,counties + precinct votes,0.0,"county results; divided counties split by the regular Senate race's precinct vote that day (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2014,SC,Senate Special,4504,counties + precinct votes,0.0,"county results; divided counties split by the regular Senate race's precinct vote that day (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2014,SC,Senate Special,4505,counties + precinct votes,0.0,"county results; divided counties split by the regular Senate race's precinct vote that day (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2014,SC,Senate Special,4506,counties + precinct votes,0.0,"county results; divided counties split by the regular Senate race's precinct vote that day (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2014,SC,Senate Special,4507,counties + precinct votes,0.0,"county results; divided counties split by the regular Senate race's precinct vote that day (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
 2014,SD,Governor,4601,statewide,0.0,statewide result
 2014,SD,Senate,4601,statewide,0.0,statewide result
-2014,TN,Governor,4701,counties + top of ticket,1.4,county results; divided counties split by the 2012 presidential vote
-2014,TN,Governor,4702,counties + top of ticket,5.6,county results; divided counties split by the 2012 presidential vote
-2014,TN,Governor,4703,counties + top of ticket,7.1,county results; divided counties split by the 2012 presidential vote
-2014,TN,Governor,4704,counties + top of ticket,20.8,county results; divided counties split by the 2012 presidential vote
-2014,TN,Governor,4705,counties + top of ticket,4.1,county results; divided counties split by the 2012 presidential vote
-2014,TN,Governor,4706,counties + top of ticket,1.6,county results; divided counties split by the 2012 presidential vote
-2014,TN,Governor,4707,counties + top of ticket,5.6,county results; divided counties split by the 2012 presidential vote
-2014,TN,Governor,4708,counties + top of ticket,35.9,county results; divided counties split by the 2012 presidential vote
-2014,TN,Governor,4709,counties + top of ticket,100.0,county results; divided counties split by the 2012 presidential vote
+2014,TN,Governor,4701,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2014,TN,Governor,4702,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2014,TN,Governor,4703,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2014,TN,Governor,4704,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2014,TN,Governor,4705,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2014,TN,Governor,4706,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2014,TN,Governor,4707,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2014,TN,Governor,4708,counties + precinct votes,35.8,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2014,TN,Governor,4709,counties + precinct votes,100.0,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
 2014,TN,Senate,4701,published,0.0,Wikipedia by-congressional-district table (percent only; table cites https://x.com/DrewSav/status/1184614639549800448) https://en.wikipedia.org/wiki/2014_United_States_Senate_election_in_Tennessee (whole-number percentages; vote counts from the county-built total)
 2014,TN,Senate,4702,published,0.0,Wikipedia by-congressional-district table (percent only; table cites https://x.com/DrewSav/status/1184614639549800448) https://en.wikipedia.org/wiki/2014_United_States_Senate_election_in_Tennessee (whole-number percentages; vote counts from the county-built total)
 2014,TN,Senate,4703,published,0.0,Wikipedia by-congressional-district table (percent only; table cites https://x.com/DrewSav/status/1184614639549800448) https://en.wikipedia.org/wiki/2014_United_States_Senate_election_in_Tennessee (whole-number percentages; vote counts from the county-built total)

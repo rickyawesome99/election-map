@@ -7,7 +7,8 @@ same job for 2012-2015 only and leaves every other row of the two files as it is
 
 Same rules as build_results.py (slots, the 1-point and 3-point tests against the researched share, the 95% county
 floor), with these differences:
-  - sources tried: Louisiana's Secretary of State workbooks, OpenElections, Wikipedia's by-county table. The MEDSL
+  - sources tried: Louisiana's Secretary of State workbooks, a state board file, OpenElections, the Harvard Election
+    Data Archive's precinct returns summed by county, Wikipedia's by-county table. The MEDSL
     precinct files and civicAPI do not reach back this far.
   - the researched result is a vote count, not a rounded share (data-entry/statewide/research_votes_2012_2015.csv,
     written by merge-statewide-offices-2012-2015.py). A race with no county source keeps those counts, so its
@@ -189,7 +190,8 @@ def state_file_reading(race):
     fmap = S._fips_map().get(race.state, {})
     groups = defaultdict(list)
     for r in csv.DictReader(open(f, newline="")):
-        fips = S.wp.resolve_fips(fmap, r["county"])
+        # a five-digit code is taken as it is (St. Louis County and City share a name the map cannot tell apart)
+        fips = r["county"] if re.fullmatch(r"\d{5}", r["county"]) else S.wp.resolve_fips(fmap, r["county"])
         if fips and not S.NOT_A_CANDIDATE.match(S.fold(r["candidate"])):
             groups[(r["office"], "")].append((fips, r["candidate"], r["party"], int(r["votes"])))
     found = found_from(race, groups, f.name)
@@ -197,6 +199,32 @@ def state_file_reading(race):
         found.source = "state"
         found.detail = found.detail.replace("OpenElections", "State election board returns")
     return found
+
+
+HEDA_CODE = [(r"attorney general", "ATG"), (r"auditor", "AUD"), (r"secretary of (the )?state", "SOS"), (r"treasurer", "TRE"), (r"lieutenant governor", "LTG"),
+             (r"comptroller|controller", "COM"), (r"agriculture", "AGR"), (r"superintendent of public instruction", "SPI"), (r"insurance", "INS"),
+             (r"public lands|land office", "LND"), (r"chief financial officer", "CFO"), (r"labor", "LBR")]
+_heda = {}
+
+
+def heda_reading(race):
+    """Harvard Election Data Archive precinct returns summed by county (data-entry/statewide_by_cd_2012_2015/
+    precinct_county_totals.csv, written by build-precinct-county-pieces.py). The archive gives a Democratic, a
+    Republican and a total column per office and no names, so it serves a race with a nominee of each party."""
+    if not _heda:
+        _heda[None] = None
+        with open(ROOT / "data-entry" / "statewide_by_cd_2012_2015" / "precinct_county_totals.csv", newline="") as f:
+            for r in csv.DictReader(f):
+                _heda.setdefault((r["state"], r["year"], r["office"]), {})[r["county_fips"]] = (int(r["dem"]), int(r["rep"]), int(r["total"]))
+    code = next((c for pat, c in HEDA_CODE if re.search(pat, race.office.lower())), None)
+    rows = _heda.get((race.state, str(race.year), code)) if code and not race.special and race.date[5:7] == "11" else None
+    d, r = B.slots(race)
+    if not rows or not d or not r or d[1] != "D" or r[1] != "R":
+        return None
+    name = {"winner": race.winner, "runner": race.runner_up}
+    counties = {fips: {name[d[0]]: dv, name[r[0]]: rv, "Other candidates": max(tv - dv - rv, 0)} for fips, (dv, rv, tv) in rows.items()}
+    return S.Found("heda", f"Harvard Election Data Archive precinct returns, {race.state} {race.year}, office code {code}, summed by county", counties,
+                   {name[d[0]]: "D", name[r[0]]: "R"})
 
 
 def repeated(found, race, k):
@@ -254,6 +282,9 @@ def main():
         readings += oe_readings(race)
         if not any(True for _ in readings):
             tried.append("openelections: not found")
+        f = heda_reading(race)
+        if f:
+            readings.append(("heda", f))
         try:
             f = S.wikipedia(race, office_sources[(race.state, race.office)])
             if f:

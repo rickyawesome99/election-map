@@ -93,6 +93,22 @@ export const SAME_PERSON_IN_STATE: Record<string, string> = {
   "VA|Abigail Davis Spanberger": "Abigail Spanberger",
   "VA|Jen Kiggans": "Jennifer Kiggans",
   "WA|David Reichert": "Dave Reichert",
+  // 2012 and 2014 results (Project 2012): the formal ballot name beside the spelling later years use
+  "AZ|W John Williamson": "John Williamson",
+  "FL|William Bronson": "Will Bronson",
+  "HI|Charles K Djou": "Charles Djou",
+  "IA|Bruce L Braley": "Bruce Braley",
+  "LA|Ralph Lee Abraham": "Ralph Abraham",
+  "MA|Roseann L Ehrhard Wofford": "Ann Wofford",
+  "MD|C A Dutch Ruppersberger": "Dutch Ruppersberger",
+  "NC|Butterfield": "G K Butterfield", // the 2016–2020 rows carry the surname alone
+  "NY|Bruce A Blakeman": "Bruce Blakeman",
+  "NY|Nan A S Hayworth": "Nan Hayworth",
+  "PA|Manan M Trivedi": "Manan Trivedi",
+  "TX|K Michael Conaway": "Michael Conaway",
+  "UT|Donna M McAleer": "Donna McAleer",
+  "VA|H Morgan Griffith": "Morgan Griffith",
+  "WI|F James Sensenbrenner Jr": "James Sensenbrenner",
 };
 
 /** The name a candidate's page goes by: the SAME_PERSON spelling, or the name itself. `state`

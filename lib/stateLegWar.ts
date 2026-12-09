@@ -5,6 +5,8 @@ import { stateLegResults } from "@/data/stateLegResults";
 import { stateLegDistricts, UNICAMERAL_STATES, type Chamber } from "@/data/stateLegDistricts";
 import { stateLegHistoricalMaps } from "@/data/stateLegHistoricalMaps";
 import { stateLegPresByEra } from "@/data/stateLegPresByEra";
+import { stateLegPres2012ByEra } from "@/data/stateLegPres2012ByEra";
+import { stateLegBallot2012, type LegBallot2012 } from "@/data/stateLegBallot2012";
 import { statesData } from "@/data/statesData";
 import { allocateByRecord, calculateStateModel, computeWarTable, crossRecordStart, getTplFit, raceTypeWeightsFor, recencyDecayFor, warCandidateKey, WAR_CROSS_K, type EffectRace } from "@/lib/tplCompute";
 import { personKey, STATE_LEG_FORECAST_CONSTANTS as LC } from "@/lib/stateLegForecast";
@@ -266,10 +268,11 @@ type Cand = { name: string; party: string; votes: number | null; incumbent?: boo
 type SeatRace = { abbr: string; chamber: Chamber; year: number; key: string; dem: number; rep: number; total: number; candidates: Cand[] };
 
 /**
- * First election year legislative WAR reads. The 2012–2015 district results are on file (Project 2012) but stay
- * out of WAR until that project's WAR phase, which follows the TPL backfill; lower this there, not before.
+ * First election year legislative WAR reads: 2012 since 2026-12-08 (Project 2012). Races before
+ * LEG_WAR_PRECINCT_FIRST_YEAR have no precinct results and are graded on the published results by legislative
+ * district instead (see buildPending). LEG_WAR_FIRST_YEAR=2016 in the environment restores the table as it was.
  */
-export const LEG_WAR_FIRST_YEAR = 2016;
+export const LEG_WAR_FIRST_YEAR = process.env.LEG_WAR_FIRST_YEAR != null ? Number(process.env.LEG_WAR_FIRST_YEAR) : 2012;
 
 function seatRaces(abbr: string, chamber: Chamber): SeatRace[] {
   const out: SeatRace[] = [];
@@ -304,6 +307,24 @@ function sitePres(abbr: string, chamber: Chamber, key: string, year: number): { 
   for (const py of NEAREST_PRES(year)) if (d[py]) return { year: Number(py), margin: d[py]!.margin, total: d[py]!.totalVotes };
   return null;
 }
+
+const pres2012Index = new Map<string, Record<string, [number, number]>>();
+/** The 2012 presidential margin on the lines the seat's 2012–2015 elections were run on (data/stateLegPres2012ByEra.ts). */
+function sitePres2012(abbr: string, chamber: Chamber, key: string, year: number): number | null {
+  const ck = `${abbr}|${chamber}|${eraOf(abbr, chamber, year)}`;
+  if (!pres2012Index.has(ck)) pres2012Index.set(ck, indexByNormalizedKey(stateLegPres2012ByEra[abbr]?.[chamber]?.[eraOf(abbr, chamber, year)] ?? {}));
+  return (lookupByDistrictCode(pres2012Index.get(ck)!, abbr, chamber, key) as [number, number] | undefined)?.[0] ?? null;
+}
+const ballot2012Index = new Map<string, Record<string, LegBallot2012>>();
+/** What the seat voted on in a 2012–2015 election, from the published results by legislative district (data/stateLegBallot2012.ts). */
+function publishedBallot(abbr: string, chamber: Chamber, key: string, year: number): LegBallot2012 | null {
+  const ck = `${abbr}|${chamber}|${year}`;
+  if (!ballot2012Index.has(ck)) ballot2012Index.set(ck, indexByNormalizedKey(stateLegBallot2012[abbr]?.[chamber]?.[String(year)] ?? {}));
+  return (lookupByDistrictCode(ballot2012Index.get(ck)!, abbr, chamber, key) as LegBallot2012 | undefined) ?? null;
+}
+/** Precinct results start here; an earlier race reads the published figures instead. */
+export const LEG_WAR_PRECINCT_FIRST_YEAR = 2016;
+const LEG_WAR_EARLY = (process.env.LEG_WAR_EARLY as "interpolate" | "nearest" | "2016" | undefined) ?? "interpolate";
 
 type Pending = {
   race: SeatRace; D: { name: string; person: string; slug: string; incumbent: boolean }; R: { name: string; person: string; slug: string; incumbent: boolean };
@@ -364,10 +385,32 @@ function buildPending(): Pending[] {
           const ballot = ballotOf.get(race.key) ?? null;
           const ownPres = ballot?.pres ? NEAREST_PRES(year).map((py) => (ballot.pres![py] ? { year: Number(py), margin: ballot.pres![py][0] } : null)).find((x) => x != null) ?? null : null;
           const modelSrc = pres ?? ownPres;
-          const modelled = modelSrc ? modelSrc.margin - E(modelSrc.year) + E(year) : null;
+          const published = year < LEG_WAR_PRECINCT_FIRST_YEAR && LEG_WAR_EARLY !== "2016" ? publishedBallot(abbr, chamber, race.key, year) : null;
+          let modelled = modelSrc ? modelSrc.margin - E(modelSrc.year) + E(year) : null;
+          // 2012–2015: no precinct results reach these years, so the modelled baseline is all a race has, and
+          // the nearest presidential vote on file (2016) sits across the 2012 → 2016 realignment. The seat's
+          // 2012 presidential vote on the same lines is read in, and the baseline is interpolated between
+          // the two with each year's environment removed, as the federal table does for a midterm.
+          if (year < 2016 && modelSrc?.year === 2016 && LEG_WAR_EARLY !== "2016") {
+            const p12 = published?.P2012?.[0] ?? sitePres2012(abbr, chamber, race.key, year);
+            const w12 = LEG_WAR_EARLY === "nearest" ? (year <= 2013 ? 1 : 0) : (2016 - year) / 4;
+            if (p12 != null) modelled = w12 * (p12 - E(2012)) + (1 - w12) * (modelSrc.margin - E(2016)) + E(year);
+          }
 
           let generic: number | null = null, weight = 0, offices: string[] = [], note = "";
-          if (!ballot?.L) note = "no precinct figure for the seat";
+          if (year < LEG_WAR_PRECINCT_FIRST_YEAR) {
+            // 2012–2015: the seat's own vote from the published results by legislative district, at the same
+            // office weights. There is no figure for the other chamber, and the U.S. House only in one-seat
+            // states, so a presidential year is whole on the President and a midterm seat is mostly modelled.
+            const parts: [string, number, number][] = [];
+            if (year % 4 === 0 && published?.P) parts.push(["P", W.P ?? 0, published.P[0]]);
+            for (const t of ["S", "G"] as const) { const strip = strips.get(`${year}|${t}`); if (published?.[t] && strip != null) parts.push([t, W[t] ?? 0, published[t]![0] + strip]); }
+            if (published?.H) parts.push(["H", W.H ?? 0, published.H[0]]);
+            const sum = parts.reduce((s, p) => s + p[1], 0);
+            if (sum > 0) { generic = parts.reduce((s, p) => s + p[1] * p[2], 0) / sum; weight = Math.min(1, sum / (W.H || 1)); offices = parts.map((p) => p[0]); }
+            else note = published ? "nothing else on the seat's ballot that year" : "no published figure for the seat (2012–2015)";
+          }
+          else if (!ballot?.L) note = "no precinct figure for the seat";
           else if (Math.abs(ballot.L[0] - actual) > LEG_WAR.CHECK_SEAT_PTS) note = "precinct sum of the seat's own race is off the certified result";
           else if (pres && (!ballot.pres?.[String(pres.year)] || Math.abs(ballot.pres[String(pres.year)][0] - pres.margin) > LEG_WAR.CHECK_PRES_PTS)) note = "presidential vote on the seat's precincts is off the site's figure for the seat";
           else {
@@ -460,6 +503,9 @@ function solve(pending: Pending[], start?: (p: Pending, side: "R" | "D") => numb
 /** Same name, same state, same party, and known to be two people (the name join cannot tell). */
 const CROSS_DIFFERENT_PEOPLE = new Set<string>([
   "bill-schuette-mi", // the 2018 nominee for governor and his son, a state representative since 2022
+  // 2026-12-08 review of all 393 joins (Project 2012, Phase 9): two more wrong ones.
+  "robert-garcia-ca", // Rep. Robert Garcia of Long Beach (CA-42) and the Assembly District 50 member elected the same day in 2024
+  "robert-williams-sc", // state Rep. Robert Q. Williams of Darlington (SC-07 nominee 2018) and Robert Larry Williams, House District 42 in 2026
 ]);
 
 type FedRow = ReturnType<typeof computeWarTable>[number];
@@ -492,6 +538,17 @@ function crossLinks() {
   }
   _cross = { fedOf, personOf };
   return _cross;
+}
+
+/** Every name join between the two tables, for review (scripts/audit-war-cross-links.ts): the page, the federal races and the legislative ones. */
+export function crossLinkList(): { slug: string; state: string; party: string; federal: string[]; legislative: string[] }[] {
+  const { fedOf } = crossLinks();
+  const own = solve(buildPending());
+  return [...fedOf].map(([person, fed]) => {
+    const leg = own.filter((r) => r.person === person);
+    return { slug: leg[0]?.slug ?? person, state: fed[0].state, party: fed[0].party,
+      federal: fed.map((r) => `${r.year} ${r.race} (${r.candidate})`).sort(), legislative: leg.map((r) => `${r.year} ${r.chamber} ${r.district} (${r.candidate})`).sort() };
+  });
 }
 
 /** Federal candidate key → that person's legislative races (year, strength without the incumbency credit),

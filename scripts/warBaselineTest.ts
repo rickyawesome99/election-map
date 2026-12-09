@@ -72,7 +72,7 @@ for (const [label, set] of [["Senate + governor, all", rows.filter((r) => r.own.
 const moved = rows.map((r) => ({ r, d: r.own.war - r.lean.war })).sort((a, b) => Math.abs(b.d) - Math.abs(a.d));
 const abs = moved.map((m) => Math.abs(m.d)).sort((a, b) => a - b);
 console.log(`\nWAR change, own-year − lean: median |Δ| ${f2(abs[Math.floor(abs.length / 2)])}, 90th pct ${f2(abs[Math.floor(abs.length * 0.9)])}; rows moved > 2: ${abs.filter((x) => x > 2).length}, > 5: ${abs.filter((x) => x > 5).length}`);
-for (const y of [2016, 2018, 2020, 2022, 2024, 2026]) { const a = moved.filter((m) => m.r.own.year === y).map((m) => Math.abs(m.d)).sort((x, z) => x - z); if (a.length) console.log(`  ${y}: n ${a.length} median |Δ| ${f2(a[Math.floor(a.length / 2)])}`); }
+for (const y of [2012, 2014, 2016, 2018, 2020, 2022, 2024, 2026]) { const a = moved.filter((m) => m.r.own.year === y).map((m) => Math.abs(m.d)).sort((x, z) => x - z); if (a.length) console.log(`  ${y}: n ${a.length} median |Δ| ${f2(a[Math.floor(a.length / 2)])}`); }
 console.log("largest moves:");
 for (const { r, d } of moved.slice(0, LIST ? 60 : 20)) console.log(`  ${r.own.year} ${r.own.state} ${r.own.office} ${r.own.candidate.padEnd(24)} WAR ${sg(r.lean.war).padStart(6)} → ${sg(r.own.war).padStart(6)}  (${sg(d)})  expected ${sg(r.lean.expected)} → ${sg(r.own.expected)}`);
 console.log("\nTexas and Georgia 2026:");
@@ -90,7 +90,7 @@ for (const r of rows.filter((x) => x.own.year === 2026 && (x.own.state === "TX" 
   const oneSide = hp.filter((r, i, a) => a.findIndex((x) => x.o.state === r.o.state && x.o.race === r.o.race && x.o.year === r.o.year) === i);
   console.log(`\n\n══ House ══  candidate rows ${hp.length}, races ${oneSide.length}`);
   console.log(`  races wholly on the district's own vote ${oneSide.filter((r) => r.o.genericWeight >= 1).length} · part ${oneSide.filter((r) => r.o.genericWeight > 0 && r.o.genericWeight < 1).length} · modelled baseline only ${oneSide.filter((r) => r.o.genericWeight === 0).length}`);
-  for (const y of [2016, 2018, 2020, 2022, 2024, 2026]) { const v = oneSide.filter((r) => r.o.year === y); console.log(`    ${y}: ${v.length} races · whole ${v.filter((r) => r.o.genericWeight >= 1).length} · part ${v.filter((r) => r.o.genericWeight > 0 && r.o.genericWeight < 1).length} · none ${v.filter((r) => r.o.genericWeight === 0).length}`); }
+  for (const y of [2012, 2014, 2016, 2018, 2020, 2022, 2024, 2026]) { const v = oneSide.filter((r) => r.o.year === y); console.log(`    ${y}: ${v.length} races · whole ${v.filter((r) => r.o.genericWeight >= 1).length} · part ${v.filter((r) => r.o.genericWeight > 0 && r.o.genericWeight < 1).length} · none ${v.filter((r) => r.o.genericWeight === 0).length}`); }
   const cen = (b: "m" | "o") => { const out = new Map<HP, number>(); for (const y of new Set(hp.map((r) => r.o.year))) { const g = hp.filter((r) => r.o.year === y); const mu = mean(g.filter((r) => r.o.party === "R").map((r) => r[b].actual - r[b].expected)); for (const r of g) out.set(r, (r.o.party === "R" ? 1 : -1) * (r[b].actual - r[b].expected - mu)); } return out; };
   const sc = { m: cen("m"), o: cen("o") };
   const both = (label: string, ps: [HP, HP][]) => console.log(`  ${label.padEnd(50)} n ${String(ps.length).padStart(4)}   modelled ${f2(corr(ps.map(([a]) => sc.m.get(a)!), ps.map(([, b]) => sc.m.get(b)!)))}   own-year ${f2(corr(ps.map(([a]) => sc.o.get(a)!), ps.map(([, b]) => sc.o.get(b)!)))}`);
@@ -98,7 +98,7 @@ for (const r of rows.filter((x) => x.own.year === 2026 && (x.own.state === "TX" 
   const byC = new Map<string, HP[]>(); for (const r of hp) (byC.get(r.key) ?? byC.set(r.key, []).get(r.key)!).push(r);
   const cons: [HP, HP][] = []; for (const v of byC.values()) { v.sort((a, b) => a.o.year - b.o.year); for (let i = 1; i < v.length; i++) if (v[i].o.year !== v[i - 1].o.year) cons.push([v[i - 1], v[i]]); }
   console.log("repeat: a candidate's score against their next race's");
-  both("all", tr(cons)); both("second race 2018 or 2020", tr(cons.filter(([, b]) => b.o.year <= 2020))); both("second race 2022 or 2024", tr(cons.filter(([, b]) => b.o.year >= 2022 && b.o.year <= 2024))); both("second race 2026", tr(cons.filter(([, b]) => b.o.year === 2026)));
+  both("all", tr(cons)); both("second race through 2020", tr(cons.filter(([, b]) => b.o.year <= 2020))); both("second race 2022 or 2024", tr(cons.filter(([, b]) => b.o.year >= 2022 && b.o.year <= 2024))); both("second race 2026", tr(cons.filter(([, b]) => b.o.year === 2026)));
   both("second race 2026, on the district's own vote", tr(cons.filter(([, b]) => b.o.year === 2026 && b.o.genericWeight >= 1))); both("second race 2026, modelled baseline", tr(cons.filter(([, b]) => b.o.year === 2026 && b.o.genericWeight === 0)));
   // The same seat on unchanged lines in consecutive elections, by how many of the two candidates
   // are the same people. With neither the same there is no candidate quality in common: what
@@ -112,11 +112,11 @@ for (const r of rows.filter((x) => x.own.year === 2026 && (x.own.state === "TX" 
   const whole = (ps: [HP, HP][]) => ps.filter(([a, b]) => a.o.genericWeight >= 1 && b.o.genericWeight >= 1);
   console.log("  the same, only where BOTH races are wholly on the district's own vote:");
   both("  rematch", tr(whole(cat.both))); both("  one candidate the same", tr(whole(cat.one))); both("  NEITHER candidate the same", tr(whole(cat.none)));
-  both("  NEITHER, second race 2018 or 2020", tr(whole(cat.none).filter(([, b]) => b.o.year <= 2020))); both("  NEITHER, second race 2022 or 2024", tr(whole(cat.none).filter(([, b]) => b.o.year >= 2022)));
+  both("  NEITHER, second race through 2020", tr(whole(cat.none).filter(([, b]) => b.o.year <= 2020))); both("  NEITHER, second race 2022 or 2024", tr(whole(cat.none).filter(([, b]) => b.o.year >= 2022)));
   both("repeat, both races wholly on the district's vote", tr(whole(cons)));
   const share = (b: "m" | "o") => { const g = new Map<string, HP[]>(); for (const r of hp) { const k = `${r.o.state}|${r.o.year}|${r.o.party}`; (g.get(k) ?? g.set(k, []).get(k)!).push(r); } let between = 0, n = 0; for (const v of g.values()) { if (v.length < 3) continue; const mu = mean(v.map((r) => sc[b].get(r)!)); between += v.length * mu * mu; n += v.length; } return between / n / mean(hp.map((r) => sc[b].get(r)! ** 2)); };
   console.log(`share of score variance that is a state-party-year average (3+ seats): modelled ${f2(share("m"))}   own-year ${f2(share("o"))}`);
-  console.log("spread of scores (sd, pts) by year: " + [2016, 2018, 2020, 2022, 2024, 2026].map((y) => { const v = hp.filter((r) => r.o.year === y); return `${y} ${sd(v.map((r) => sc.m.get(r)!)).toFixed(1)} → ${sd(v.map((r) => sc.o.get(r)!)).toFixed(1)}`; }).join(" · "));
+  console.log("spread of scores (sd, pts) by year: " + [2012, 2014, 2016, 2018, 2020, 2022, 2024, 2026].map((y) => { const v = hp.filter((r) => r.o.year === y); return `${y} ${sd(v.map((r) => sc.m.get(r)!)).toFixed(1)} → ${sd(v.map((r) => sc.o.get(r)!)).toFixed(1)}`; }).join(" · "));
   const mv = hp.map((r) => ({ r, d: r.o.war - r.m.war })).sort((a, b) => Math.abs(b.d) - Math.abs(a.d)); const ab = mv.map((x) => Math.abs(x.d)).sort((a, b) => a - b);
   console.log(`WAR change: median |Δ| ${f2(ab[Math.floor(ab.length / 2)])}, 90th pct ${f2(ab[Math.floor(ab.length * 0.9)])}; rows moved > 2: ${ab.filter((x) => x > 2).length}, > 5: ${ab.filter((x) => x > 5).length}, > 10: ${ab.filter((x) => x > 10).length}; WAR old against new r ${f2(corr(hp.map((r) => r.m.war), hp.map((r) => r.o.war)))}`);
   console.log("largest moves:");

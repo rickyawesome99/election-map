@@ -1,4 +1,3 @@
-import { electionYear } from "@/data/forecastData";
 import SourcesPublic from "@/components/methodology-public/SourcesPublic";
 import MethodologyToc from "@/components/methodology/MethodologyToc";
 import { StandfirstHeader } from "@/components/StandfirstHeader";

@@ -3,7 +3,7 @@ import { buildModelSummary, warSlice } from "@/lib/modelSlices";
 
 export const metadata = {
   title: "Wins Above Replacement",
-  description: "Every scored race since 2016 with both nominees' Wins Above Replacement, and each candidate's record.",
+  description: "Every scored race since 2012 with both nominees' Wins Above Replacement, and each candidate's record.",
 };
 
 // The newest cycle's rows are rendered in so the first paint is a full table; the whole

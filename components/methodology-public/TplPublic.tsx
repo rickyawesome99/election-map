@@ -116,7 +116,7 @@ export function DistrictTplPublic() {
         intro="District TPL follows the same steps as the state version, so a district and its state can be compared directly. Two things are different.">
         <Steps items={[
           { title: "Only presidential and House races",
-            body: "Senate, governor and state legislative results are not reported by congressional district, so a district's lean comes from the 2016, 2020 and 2024 presidential votes counted inside its 2026 lines, plus its House races since 2016, including 2026 as counted so far." },
+            body: "Senate, governor and state legislative results are not reported by congressional district, so a district's lean comes from the 2016, 2020 and 2024 presidential votes counted inside its 2026 lines, an estimate of the 2012 vote on those lines, and its House races since 2012, including 2026 as counted so far." },
           { title: "Old races are moved onto the new lines",
             body: "When a district has been redrawn, its old House results were cast on different ground. We can't rebuild an old race on new lines, so we shift it by how much more Republican or Democratic the new lines voted for president than the old ones." },
         ]} />

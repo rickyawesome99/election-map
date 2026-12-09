@@ -42,7 +42,7 @@
     "publish-sim-night": "tsx --conditions=react-server scripts/publish-sim-night.ts",
     "publish-results-archive": "tsx --conditions=react-server scripts/publish-results-archive.ts",
     "statewide-districts": "python3 scripts/statewide/build_district_results.py && python3 scripts/statewide/build_gov_senate_2026.py",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "NODE_OPTIONS=--max-old-space-size=6144 tsc --noEmit"
   },
   "dependencies": {
     "@mapbox/vector-tile": "2.0.5",

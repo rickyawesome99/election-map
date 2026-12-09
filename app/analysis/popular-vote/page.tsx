@@ -12,7 +12,7 @@ import { computeTrumpApprovalAverage } from "@/lib/trumpApprovalAverage";
 
 export const metadata = {
   title: "Popular Vote",
-  description: `The national popular vote by office since 2012, and how presidential approval, direction of country and Gallup's third-quarter party ID anticipated the House and presidential vote in 2016–2024 and what each implies for ${electionYear}.`,
+  description: `The national popular vote by office since 2012, and how presidential approval, direction of country and Gallup's third-quarter party ID anticipated the House and presidential vote in 2012–2024 and what each implies for ${electionYear}.`,
 };
 
 const th = "whitespace-nowrap px-2 py-2 text-[10px] font-bold uppercase tracking-wider";
@@ -22,9 +22,9 @@ const note = "mt-4 max-w-3xl text-xs leading-relaxed";
 
 // What each marker's record actually shows, beyond the fitted numbers.
 const CAVEAT: Record<string, string> = {
-  approval: "The line is flat because the two Biden years broke it: his party ran 10 and 13 points ahead of his approval in 2022 and 2024, after Trump's had run only a point ahead in 2018. Approval has been a verdict on the president that voters stopped carrying over to his party's House candidates, which is why the fitted line and the midterm shift disagree so widely.",
-  direction: "The slope runs the wrong way: the worst right-track readings, 2022 and 2024, came with the best results for the president's party. Direction of country has been underwater by 14 to 44 points in every election here and mostly measures the mood of the moment, not who it will be taken out on, so its line should be read as a non-finding.",
-  partyId: "The strongest of the three. Party ID with leaners tracks the presidential vote almost one for one and the House vote with a slope near one; 2018, when the House vote ran six points ahead of a Democratic ID lead of under three, is the outlier. Gallup's third quarter of 2026 is the widest Democratic lead since 2008.",
+  approval: "A weak line: ten points of net approval have gone with about two points of House vote. The president's party runs ahead of an unpopular president (by 10 and 13 points in the two Biden years and 5.5 in 2014) and behind a popular one (by 9 in 2016), so approval is a verdict on the president that voters carry over to his party's House candidates only in part. That is why the fitted line and the midterm shift disagree so widely.",
+  direction: "No relationship. The two least-bad right-track readings, 2012 and 2018, came with the best and the worst House results for the president's party. Direction of country has been underwater by 14 to 44 points in every election here and mostly measures the mood of the moment, not who it will be taken out on, so its line should be read as a non-finding.",
+  partyId: "The strongest of the three for the presidential vote, which it has tracked almost one for one, within about half a point in each of the four elections. The House vote is noisier: the slope is near one, but the midterms of 2014 and 2018 each ran six to seven points further against the president's party than party ID stood. Gallup's third quarter of 2026 is the widest Democratic lead since 2008.",
 };
 
 const Colored = ({ v, text }: { v: number | null; text: string }) => <Fig><span style={{ color: marginColor(v) }}>{text}</span></Fig>;
@@ -72,7 +72,7 @@ function InputsTable({ years }: { years: PopVotePredictorYear[] }) {
 }
 
 function ProjectionTable({ years, target }: { years: PopVotePredictorYear[]; target: PopVotePredictorYear }) {
-  const cycles: [CycleFilter, string][] = [["all", "All five elections"], ["midterm", "Midterms only"], ["presidential", "Presidential years only"]];
+  const cycles: [CycleFilter, string][] = [["all", "All seven elections"], ["midterm", "Midterms only"], ["presidential", "Presidential years only"]];
   return (
     <div className="overflow-x-auto">
       <table className="w-full max-w-4xl border-collapse text-sm">
@@ -173,8 +173,9 @@ export default function PopularVotePage() {
             back out as an R − D margin. Party ID is already a partisan margin and plots as one. The solid line is the least-squares
             fit through the elections selected, the dashed line is where the marker stands today, and the colored point is
             the House vote the line implies for {target.year}. There is no presidential vote in {target.year}, so the presidential
-            panels show the record only. Five elections is a small sample, so the correlation shown above each panel is as
-            important as the line.
+            panels show the record only. Seven elections is a small sample, so the correlation shown above each panel is as
+            important as the line. Gallup&rsquo;s quarterly party ID series starts in 2015; the 2012 and 2014 figures are the average of its
+            individual polls from July to September, good to about half a point.
           </p>
         </section>
 
@@ -182,9 +183,9 @@ export default function PopularVotePage() {
           <LedgerSectionHead label={`What ${target.year} Looks Like`} meta="The House popular vote each marker implies, by which elections it is read against" />
           <ProjectionTable years={years} target={target} />
           <p className={note} style={{ color: "var(--app-text-very-muted)" }}>
-            Two readings for each cell. The main figure is the fitted line. Two midterms cannot carry a slope of their
-            own, so that column keeps the all-five slope and moves the line to pass through the two midterm points; three
-            presidential years get their own line, for what three points are worth. The small figure is the average shift: how far the result ran from the marker in those elections,
+            Two readings for each cell. The main figure is the fitted line. Three midterms cannot carry a slope of their
+            own, so that column keeps the all-seven slope and moves the line to pass through the three midterm points; four
+            presidential years get their own line, for what four points are worth. The small figure is the average shift: how far the result ran from the marker in those elections,
             added to this year&rsquo;s reading.
             Both are set against today&rsquo;s generic-ballot average of <Margin v={gb.diff} />.
           </p>
@@ -196,9 +197,9 @@ export default function PopularVotePage() {
             {projections.map(({ spec, all, mid }) => (
               <p key={spec.key}>
                 <strong style={{ color: "var(--app-text-primary)" }}>{spec.label}.</strong>{" "}
-                {all?.fit?.r != null && <>Across the five elections the line has a slope of {all.fit.slope.toFixed(2)} and a correlation of {all.fit.r.toFixed(2)} with the House vote, missing by {all.fit.mae.toFixed(1)} points on average. </>}
+                {all?.fit?.r != null && <>Across the seven elections the line has a slope of {(Math.abs(all.fit.slope) < 0.005 ? 0 : all.fit.slope).toFixed(2)} and a correlation of {all.fit.r.toFixed(2)} with the House vote, missing by {all.fit.mae.toFixed(1)} points on average. </>}
                 {all?.fitted != null && <>At today&rsquo;s reading of {spec.incumbentSigned ? signed(all.reading) : fmtMargin(all.readingRMinusD)} it implies <Margin v={all.fitted} />{mid?.fitted != null ? "; " : ". "}</>}
-                {mid?.fitted != null && <>centered on the two midterms it implies <Margin v={mid.fitted} />{mid.shifted != null ? ", and their average shift " : ". "}</>}
+                {mid?.fitted != null && <>centered on the three midterms it implies <Margin v={mid.fitted} />{mid.shifted != null ? ", and their average shift " : ". "}</>}
                 {mid?.shifted != null && <>puts it at <Margin v={mid.shifted} />. </>}
                 {CAVEAT[spec.key]}
               </p>

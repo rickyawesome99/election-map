@@ -11,10 +11,10 @@ test("popular vote page shows the markers, the panels and the projection table",
   await expect(standfirst).toContainText(/Gallup’s Q3 2026 party ID is [DR]\+\d+\.\d/);
   await expect(standfirst).toContainText(/the generic ballot average is [DR]\+\d+\.\d/);
 
-  // Inputs: five complete elections plus 2026, with Gallup's Q3 2026 reading on the last row.
+  // Inputs: seven complete elections (2012 to 2024) plus 2026, with Gallup's Q3 2026 reading on the last row.
   const inputs = page.locator("table").first();
   const rows = inputs.locator("tbody tr");
-  await expect(rows).toHaveCount(6);
+  await expect(rows).toHaveCount(8);
   await expect(rows.last()).toContainText("2026");
   await expect(rows.last()).toContainText("R 39 · D 50");
 
@@ -22,7 +22,7 @@ test("popular vote page shows the markers, the panels and the projection table",
   const panels = page.locator("svg[role=img][aria-label*='against the']");
   await expect(panels).toHaveCount(3);
   await page.getByRole("button", { name: "Midterms", exact: true }).click();
-  await expect(page.getByText(/all-five slope, centered on these/).first()).toBeVisible();
+  await expect(page.getByText(/all-seven slope, centered on these/).first()).toBeVisible();
   // every House view carries a 2026 point; the presidential panels have none
   await expect(panels.first().locator("text", { hasText: /^2026 [DR]\+/ })).toBeVisible();
   await page.getByRole("button", { name: "Presidential popular vote", exact: true }).click();

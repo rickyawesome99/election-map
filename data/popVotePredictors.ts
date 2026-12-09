@@ -34,9 +34,7 @@ export type PopVotePredictorYear = {
   gbFinal: number | null;                              // election-eve generic-ballot average, R − D
 };
 
-// 2012 and 2014, on file but not yet part of the analysis on /analysis/popular-vote, whose text
-// and fits describe the five elections 2016–2024.
-export const popVotePredictorYearsEarly: PopVotePredictorYear[] = [
+export const popVotePredictorYears: PopVotePredictorYear[] = [
   {
     year: 2012, president: "Obama", presidentParty: "D", complete: true,
     approval: { approve: 50.1, disapprove: 47.1, asOf: "2012-11-06" },
@@ -51,9 +49,6 @@ export const popVotePredictorYearsEarly: PopVotePredictorYear[] = [
     partyId: { rep: 43.2, dem: 44.5, quarter: "Q3 2014" },
     housePv: 5.8, presPv: null, gbFinal: 2.4,
   },
-];
-
-export const popVotePredictorYears: PopVotePredictorYear[] = [
   {
     year: 2016, president: "Obama", presidentParty: "D", complete: true,
     approval: { approve: 52.4, disapprove: 44.6, asOf: "2016-11-08" },

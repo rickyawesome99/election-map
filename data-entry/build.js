@@ -78,9 +78,12 @@ function splitCSVLine(line) {
 //           "Barry Moore"      → { name: "Barry Moore",  party: defaultParty }
 function parseCandidateName(raw, defaultParty) {
   if (!raw) return { name: raw, party: defaultParty };
-  const m = raw.match(/\(([DRI])\)/i);
+  const m = raw.match(/\(([DRI])\)/i) || raw.match(/\(([A-Z]{1,3})\)\s*$/);
   if (!m) return { name: raw.trim(), party: defaultParty };
-  return { name: raw.replace(m[0], "").trim(), party: m[1].toUpperCase() };
+  // The 2012 and 2014 House rows tag a third-party stand-in with its own letter (L, G, C, ...). Any tag that is
+  // not D or R is recorded as "I", the site's one label for a candidate outside the two parties.
+  const tag = m[1].toUpperCase();
+  return { name: raw.replace(m[0], "").trim(), party: tag === "D" || tag === "R" ? tag : "I" };
 }
 
 const num  = (v, def = 0) => { const n = parseFloat(v); return isNaN(n) ? def : n; };

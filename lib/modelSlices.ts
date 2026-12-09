@@ -41,7 +41,7 @@ import type {
 export type { CountyScore, ModelSummary, StatePageData, DistrictPageData, WarSlim } from "@/components/tpl/types";
 
 /** The cycles every state has a result for — what the map's year lens can switch between. */
-export const LENS_YEARS = [2016, 2018, 2020, 2022, 2024];
+export const LENS_YEARS = [2012, 2014, 2016, 2018, 2020, 2022, 2024];
 
 function median(values: number[]): number {
   const sorted = [...values].sort((a, b) => a - b);

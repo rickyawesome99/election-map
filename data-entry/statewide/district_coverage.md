@@ -1,6 +1,6 @@
 # Statewide races by congressional district: coverage
 
-668 tracked races, 5828 district rows. counties + precinct votes: 332, counties + top of ticket: 193, statewide: 117, none: 19, official: 7.
+668 tracked races, 5828 district rows. counties + precinct votes: 330, counties + top of ticket: 195, statewide: 117, none: 19, official: 7.
 
 - `official`: a by-district count published by the state (Texas Legislative Council, 2022 and 2024).
 - `statewide`: a one-district state; the district is the state.
@@ -90,6 +90,8 @@
 - ia-treasurer-of-state-2018: census blocks, 116th Congress; divided counties by 2018 GOV
 - ia-treasurer-of-state-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS
 - ia-treasurer-of-state-2026: census blocks, 119th Congress; divided counties by 2026 GOV+USS
+- id-attorney-general-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS (1 counties by 2020 USS+PRES)
+- id-controller-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS (1 counties by 2020 USS+PRES); county results missing for part of ID-02 (1%)
 - id-lieutenant-governor-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS (1 counties by 2020 USS+PRES)
 - id-secretary-of-state-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS (1 counties by 2020 USS+PRES)
 - id-treasurer-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS (1 counties by 2020 USS+PRES)
@@ -327,10 +329,8 @@
 - ga-state-school-superintendent-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS; office's own precinct votes in 100% of divided-county votes
 - ga-state-school-superintendent-2026: census blocks, 119th Congress; divided counties by 2026 GOV+USS; office's own precinct votes in 85% of divided-county votes
 - id-attorney-general-2018: census blocks, 116th Congress; divided counties by 2018 GOV; office's own precinct votes in 100% of divided-county votes
-- id-attorney-general-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS; office's own precinct votes in 100% of divided-county votes
 - id-attorney-general-2026: census blocks, 119th Congress; divided counties by 2026 GOV; office's own precinct votes in 100% of divided-county votes
 - id-controller-2018: census blocks, 116th Congress; divided counties by 2018 GOV; office's own precinct votes in 100% of divided-county votes
-- id-controller-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS; office's own precinct votes in 100% of divided-county votes; county results missing for part of ID-02 (1%)
 - id-controller-2026: census blocks, 119th Congress; divided counties by 2026 GOV; office's own precinct votes in 100% of divided-county votes
 - id-lieutenant-governor-2018: census blocks, 116th Congress; divided counties by 2018 GOV; office's own precinct votes in 100% of divided-county votes
 - id-lieutenant-governor-2026: census blocks, 119th Congress; divided counties by 2026 GOV; office's own precinct votes in 100% of divided-county votes

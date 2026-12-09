@@ -20,7 +20,7 @@ export async function generateMetadata({ params }: { params: Promise<{ id: strin
   const name = chamberName(state.name, chamber as Chamber, UNICAMERAL_STATES.has(state.abbr));
   return {
     title: `${name} Districts`,
-    description: `Every ${name} district: incumbents, election results since 2016, presidential results on each map, redistricting history and the ${electionYear} outlook.`,
+    description: `Every ${name} district: incumbents, election results since 2012, presidential results on each map, redistricting history and the ${electionYear} outlook.`,
   };
 }
 

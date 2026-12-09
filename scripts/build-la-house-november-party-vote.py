@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Louisiana U.S. House, November all-party primary: every Democratic candidate's votes and every
-Republican candidate's votes summed per district, 2016-2024, from the Secretary of State's results
+Republican candidate's votes summed per district, 2012-2024, from the Secretary of State's results
 workbooks cached in data-entry/la-sos-results/ (downloaded by fetch-house-district-county-louisiana.py).
 
 WHY. Until 2026 Louisiana's November House election was an all-party primary: several candidates of
@@ -18,7 +18,7 @@ import openpyxl
 
 ROOT = os.path.join(os.path.dirname(__file__), "..")
 CACHE = os.path.join(ROOT, "data-entry/la-sos-results")
-NOVEMBER = {2016: "20161108.xlsx", 2018: "20181106.xlsx", 2020: "20201103.xlsx", 2022: "20221108.xlsx", 2024: "../la_2024_official_results.xlsx"}
+NOVEMBER = {2012: "20121106.xlsx", 2014: "20141104.xlsx", 2016: "20161108.xlsx", 2018: "20181106.xlsx", 2020: "20201103.xlsx", 2022: "20221108.xlsx", 2024: "../la_2024_official_results.xlsx"}
 PARTY_RE = re.compile(r"\(([A-Z/]+)\)\s*$")
 
 

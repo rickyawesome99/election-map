@@ -16,7 +16,8 @@ import {
 import { statesData } from "@/data/statesData";
 import { candidateOffices, type CandidateOfficeRecord } from "@/data/candidateOffices";
 import { SAME_PERSON, SAME_PERSON_IN_STATE } from "@/lib/candidateSlug";
-import { TPL_GLOBAL_CONSTANTS as G, FORECAST_CONSTANTS as F, TPL_NEUTRAL_ANCHOR } from "@/data/tplModelData";
+import { TPL_GLOBAL_CONSTANTS as G, FORECAST_CONSTANTS as F, TPL_NEUTRAL_ANCHOR, TPL_FIRST_YEAR, TPL_FIT_FIRST_YEAR } from "@/data/tplModelData";
+import { districtPres2012 } from "@/data/districtPres2012";
 import { nationalEnvironmentHistory } from "@/data/nationalEnvironmentHistory";
 import { fundraisingData, fundraisingSources, fundraisingDetails, type RaceFinanceDetail } from "@/data/fundraisingData";
 import { districtPresidentialData } from "@/data/districtPresidentialData";
@@ -39,6 +40,7 @@ import { getChamberMargins, legislatureRowPool, unopposedPresPool, type NotUpMod
 import type { ChamberMarginYear } from "@/lib/stateLegChamberMargin";
 import { tplInputs2026, TPL_2026, type Tpl2026Race } from "@/lib/tpl2026Inputs";
 import { districtBallot, type DistrictBallotEntry } from "@/lib/districtBallot";
+import { statewideByCdEstimatedPct } from "@/data/statewideByCdEstimated";
 import { laHouseNovemberPartyVote, type LaNovemberPartyVote } from "@/data/laHouseNovemberPartyVote";
 import { countyHousePieces, houseSeatInfo } from "@/lib/houseRaceInfo";
 
@@ -546,7 +548,7 @@ export function generateRaceList(stateAbbr: string, stateName: string): RaceStub
     margin: result.repPct - result.demPct,
   }));
   for (const r of presidentialResults) {
-    if (r.year >= 2016) {
+    if (r.year >= TPL_FIRST_YEAR) {
       stubs.push(makeStub("President", "P", r.year, undefined, incumbentFromResult(r), presidentialMargins, stateHref, classifyEligibility(r, stateAbbr), whoOf(r), appointedFromResult(r)));
     }
   }
@@ -557,7 +559,7 @@ export function generateRaceList(stateAbbr: string, stateName: string): RaceStub
       margin: result.repPct - result.demPct,
     }));
     for (const r of seat.pastResults ?? []) {
-      if (r.year >= 2016) {
+      if (r.year >= TPL_FIRST_YEAR) {
         const raceName = r.electionType === "Special" ? "Senate Special" : "Senate";
         stubs.push(makeStub(raceName, "S", r.year, undefined, incumbentFromResult(r), historicalMargins, detailHref, classifyEligibility(r, stateAbbr), whoOf(r), appointedFromResult(r)));
       }
@@ -580,7 +582,7 @@ export function generateRaceList(stateAbbr: string, stateName: string): RaceStub
       margin: result.repPct - result.demPct,
     }));
     for (const r of seat.pastResults ?? []) {
-      if (r.year >= 2016) {
+      if (r.year >= TPL_FIRST_YEAR) {
         stubs.push(makeStub("Governor", "G", r.year, undefined, incumbentFromResult(r), historicalMargins, detailHref, classifyEligibility(r, stateAbbr), whoOf(r), appointedFromResult(r)));
       }
     }
@@ -599,7 +601,7 @@ export function generateRaceList(stateAbbr: string, stateName: string): RaceStub
       margin: result.repPct - result.demPct,
     }));
     for (const r of dist.pastResults ?? []) {
-      if (r.year >= 2016) {
+      if (r.year >= TPL_FIRST_YEAR) {
         const la = laNovemberPartyVote(dist.name, r.year);
         stubs.push({ ...makeStub(`House ${dist.name}`, "H", r.year, dist.name, incumbentFromResult(r), historicalMargins, `/house/${dist.name.toLowerCase()}`, la ? laNovemberEligibility(la) : classifyEligibility(r, stateAbbr), la ? undefined : whoOf(r), appointedFromResult(r)), totalVotes: la?.total ?? r.totalVotes });
       }
@@ -634,7 +636,7 @@ export function generateRaceList(stateAbbr: string, stateName: string): RaceStub
   // genuine single-chamber year in.
   const legYears = [...new Set(legEntries.map((e) => e.year))]
     .filter((year) => {
-      if (year < 2016) return false;
+      if (year < TPL_FIRST_YEAR) return false;
       const yearEntries = legEntries.filter((e) => e.year === year);
       const sourced = yearEntries.filter((e) => e.demVotes != null && e.repVotes != null);
       // Nebraska's unicameral body is stored under "House"; its "Senate" rows are deliberate
@@ -761,6 +763,7 @@ export function getTplFit(): TplFit {
   // incumbency estimate stripped too (recomputed each round as inc(office) moves).
   interface FitRow { abbr: string; year: number; type: string; incSign: number; raw: number; adj: number; base: number; w: number; }
   const rows: FitRow[] = [];
+  const earlyRows: FitRow[] = []; // years before the fit window (TPL_FIT_FIRST_YEAR): an environment only
   const typeCount: Record<string, number> = {};
   const pending: { abbr: string; year: number; raw: number; incSign: number; key: string; type: string }[] = [];
   for (const { abbr, name } of statesData) {
@@ -784,8 +787,9 @@ export function getTplFit(): TplFit {
   // House weight rather than outvoting its single presidential row, so the fitted
   // lean answers the same question TPL does instead of a downballot-heavy average.
   for (const r of pending) {
-    if (r.incSign !== 0 && r.type in incumbencyN) incumbencyN[r.type] += 1;
-    rows.push({ abbr: r.abbr, year: r.year, type: r.type, incSign: r.incSign, raw: r.raw, adj: r.raw - stripInc(r), base: (raceTypeWeightsFor(r.year)[r.type] ?? 0.05) / typeCount[r.key], w: 1 });
+    const inWindow = r.year >= TPL_FIT_FIRST_YEAR;
+    if (inWindow && r.incSign !== 0 && r.type in incumbencyN) incumbencyN[r.type] += 1;
+    (inWindow ? rows : earlyRows).push({ abbr: r.abbr, year: r.year, type: r.type, incSign: r.incSign, raw: r.raw, adj: r.raw - stripInc(r), base: (raceTypeWeightsFor(r.year)[r.type] ?? 0.05) / typeCount[r.key], w: 1 });
   }
   const years = [...new Set(rows.map((r) => r.year))].sort((a, b) => a - b);
   const E: Record<number, number> = Object.fromEntries(years.map((y) => [y, 0]));
@@ -843,13 +847,35 @@ export function getTplFit(): TplFit {
     for (const r of rows) r.adj = r.raw - stripInc(r);
   }
 
+  // Years before the fit window. Each gets its environment against the leans just fitted: the
+  // weighted mean of (margin − incumbency − money − lean), Huber-weighted and shrunk when the year
+  // is sparse, as inside the window. Nothing fitted above moves.
+  const earlyYears = [...new Set(earlyRows.map((r) => r.year))].sort((a, b) => a - b);
+  for (const r of earlyRows) r.adj = r.raw - stripInc(r);
+  for (const y of earlyYears) {
+    const yr = earlyRows.filter((r) => r.year === y && lean[r.abbr] != null);
+    E[y] = 0;
+    for (let iter = 0; iter < 4; iter += 1) {
+      let num = 0, den = 0;
+      for (const r of yr) {
+        const res = r.adj - lean[r.abbr] - E[y];
+        r.w = r.base * (Math.abs(res) <= G.HUBER_C ? 1 : G.HUBER_C / Math.abs(res));
+        num += r.w * (r.adj - lean[r.abbr]);
+        den += r.w;
+      }
+      E[y] = den > 0 ? (num / den) * (yr.length / (yr.length + G.SPARSE_YEAR_K)) : 0;
+    }
+  }
+  const allYears = [...earlyYears, ...years];
+
   // Pin the level (see NEUTRAL POINT above). Needs at least three even years with a House vote.
+  // Only years inside the fit window set the pin.
   let neutral: TplFitNeutral | null = null;
   if (neutralAnchor === "house-vote") {
     const points: TplFitNeutral["points"] = [];
     for (const h of nationalEnvironmentHistory) {
       const pv = h.housePvImputed ?? h.housePv;
-      if (pv != null && E[h.year] != null) points.push({ year: h.year, housePv: pv, E: E[h.year] });
+      if (pv != null && E[h.year] != null && h.year >= TPL_FIT_FIRST_YEAR) points.push({ year: h.year, housePv: pv, E: E[h.year] });
     }
     if (HAS_2026 && E[TPL_2026] != null && !points.some((p) => p.year === TPL_2026)) points.push({ year: TPL_2026, housePv: tplInputs2026().housePv.imputed, E: E[TPL_2026] });
     if (points.length >= 3) {
@@ -858,12 +884,12 @@ export function getTplFit(): TplFit {
       for (const p of points) { sxy += (p.housePv - mx) * (p.E - my); sxx += (p.housePv - mx) ** 2; }
       const slope = sxx > 0 ? sxy / sxx : 1;
       const shift = my - slope * mx;
-      for (const y of years) E[y] -= shift;
+      for (const y of allYears) E[y] -= shift;
       for (const abbr of Object.keys(lean)) lean[abbr] += shift;
       neutral = { shift, slope, points: points.map((p) => ({ ...p, E: p.E - shift })) };
     }
   }
-  _fitCache = { E, beta, neutral, lean, incumbency: inc, incumbencyN, years, rowsUsed: rows.length };
+  _fitCache = { E, beta, neutral, lean, incumbency: inc, incumbencyN, years: allYears, rowsUsed: rows.length };
   return _fitCache;
 }
 
@@ -1004,15 +1030,17 @@ export function calculateStateModel(stateAbbr: string, stateName: string): State
 //
 // Zero-shift races (266 of 435 in the 2022 era, 301 in 2024 — most states did not redraw)
 // keep full weight and are unaffected by the choice of K.
+/** States whose 2016 congressional map differs from the one used in 2012 and 2014. */
+const REDRAWN_FOR_2016 = new Set(["FL", "NC", "VA"]);
+
 function boundaryStripFor(
   districtId: string,
   houseYear: number,
-  d: { pres16RepPct: number; pres16DemPct: number; pres20RepPct: number; pres20DemPct: number; pres24RepPct: number; pres24DemPct: number }
+  d: { state: string; pres16RepPct: number; pres16DemPct: number; pres20RepPct: number; pres20DemPct: number; pres24RepPct: number; pres24DemPct: number }
 ): { BS_pts: number; shift: number | null; weight: number } {
-  const vintage = boundaryVintageForHouseYear(houseYear);
-  if (vintage == null) return { BS_pts: 0, shift: null, weight: 1 }; // 2026 IS the reference map
   const on2026 = (py: number) =>
-    py === 2016 ? d.pres16RepPct - d.pres16DemPct
+    py === 2012 ? districtPres2012[districtId]?.margin
+    : py === 2016 ? d.pres16RepPct - d.pres16DemPct
     : py === 2020 ? d.pres20RepPct - d.pres20DemPct
     : d.pres24RepPct - d.pres24DemPct;
   // A midterm is measured with BOTH neighbouring presidential elections, weighted by distance —
@@ -1022,11 +1050,32 @@ function boundaryStripFor(
   // remaining weight is renormalised.
   let shift = 0;
   let wsum = 0;
-  for (const [py, w] of presInterpWeights(houseYear)) {
-    const onOld = presByBoundaryVintage[vintage][py]?.[districtId]?.margin;
-    if (onOld == null) continue;
-    shift += w * (onOld - on2026(py));
-    wsum += w;
+  if (houseYear < 2016) {
+    // The 2012 map (used in 2012 and 2014). 2012 is on file on those lines; on today's lines it
+    // is an estimate (data/districtPres2012.ts, about a point of error). A 2014 race also uses
+    // 2016, which is on file on the 2016 map: the same lines as 2014 everywhere but Florida,
+    // North Carolina and Virginia, where that neighbour drops out.
+    const padded = districtId.padStart(4, "0");
+    for (const [py, w] of presInterpWeights(houseYear)) {
+      const p12 = py === 2012 ? (houseStatewideResults[padded] ?? []).find((e) => e.race === "President" && e.year === 2012) : undefined;
+      const onOld = py === 2012 ? (p12 ? p12.repPct - p12.demPct : undefined)
+        : py === 2016 && !REDRAWN_FOR_2016.has(d.state) ? presByBoundaryVintage[2016][2016]?.[districtId]?.margin
+        : undefined;
+      const onNew = on2026(py);
+      if (onOld == null || onNew == null) continue;
+      shift += w * (onOld - onNew);
+      wsum += w;
+    }
+  } else {
+    const vintage = boundaryVintageForHouseYear(houseYear);
+    if (vintage == null) return { BS_pts: 0, shift: null, weight: 1 }; // 2026 IS the reference map
+    for (const [py, w] of presInterpWeights(houseYear)) {
+      const onOld = presByBoundaryVintage[vintage][py]?.[districtId]?.margin;
+      const onNew = on2026(py);
+      if (onOld == null || onNew == null) continue;
+      shift += w * (onOld - onNew);
+      wsum += w;
+    }
   }
   if (wsum === 0) return { BS_pts: 0, shift: null, weight: 1 };
   shift /= wsum;
@@ -1044,7 +1093,10 @@ export function calculateDistrictModel(districtId: string): DistrictModelCalcula
   const eraStart = infoYears.length > 0 ? Math.max(...infoYears) : 2016;
 
   const rows: ComputedRace[] = [];
+  // 2012 on today's lines is an estimate from county swings (data/districtPres2012.ts).
+  const p12 = TPL_FIRST_YEAR <= 2012 ? districtPres2012[districtId] : undefined;
   const presMargins: [number, number][] = [
+    ...(p12 ? [[2012, p12.margin] as [number, number]] : []),
     [2016, d.pres16RepPct - d.pres16DemPct],
     [2020, d.pres20RepPct - d.pres20DemPct],
     [2024, d.pres24RepPct - d.pres24DemPct],
@@ -1062,7 +1114,7 @@ export function calculateDistrictModel(districtId: string): DistrictModelCalcula
   type HouseResult = { year: number; margin: number; incumbent: string; who: { demCandidate?: string; repCandidate?: string; demParty?: string; repParty?: string } };
   const houseResults: HouseResult[] = [];
   for (const r of houseRace?.pastResults ?? []) {
-    if (r.year < 2016 || r.year > 2025) continue;
+    if (r.year < TPL_FIRST_YEAR || r.year > 2025) continue;
     const la = laNovemberPartyVote(houseRace?.name, r.year);
     if ((la ? laNovemberEligibility(la) : classifyEligibility(r, stateAbbr)) !== "eligible") continue;
     const x = r as PastResult & { demCandidate?: string; repCandidate?: string; demParty?: string; repParty?: string };
@@ -1210,7 +1262,7 @@ function generateCountyRaceList(fips: string, stateAbbr: string, stateName: stri
     }
   }
   const houseStubs: RaceStub[] = houseHistoricalMargins
-    .filter((m) => m.year >= 2016)
+    .filter((m) => m.year >= TPL_FIRST_YEAR)
     .map((m) => ({
       race: "House",
       raceType: "H",
@@ -2231,7 +2283,9 @@ export function allocateByRecord(races: EffectRace[], gamma: number, lambda: num
 // taken as that table stands on its own (solved with no start), so the two solves do not chase each
 // other. A candidate with no race in the other table is untouched. The weight a candidate carries
 // when a surprise is divided counts races of the same table only.
-export const WAR_CROSS_K: Record<string, number> = { H: 0.05, S: 0.35, G: 0.35, P: 0 };
+// Refitted 2026-12-08 with the 2012–2015 races in both tables (396 people): Senate or governor 0.20
+// (n 69), U.S. House 0.06 (n 327). The House value stays; Senate and governor move from 0.35 to 0.20.
+export const WAR_CROSS_K: Record<string, number> = { H: 0.05, S: 0.2, G: 0.2, P: 0 };
 /** The discounted record a candidate brings from the other table into a race in `year`.
  *  `k` = κ for the pair (the federal race's office decides it, whichever side is being scored). */
 export function crossRecordStart(year: number, others: { year: number; q: number; k: number; decay: number }[], lambda: number = WAR_RECORD_LAMBDA): number {
@@ -2438,6 +2492,8 @@ const warBaselineDefault = (process.env.WAR_BASELINE as WarBaseline | undefined)
  *  WA): a 2026 House race elsewhere has no district ballot yet and is scored on the modelled
  *  baseline plus the state's other House races, until its state's precinct file is in.
  *  WAR_LAST_YEAR=2025 with WAR_BASELINE=lean reproduces the table as it was before 2026-11-23. */
+/** First year scored. 2012 since 2026-12-08 (Project 2012); WAR_FIRST_YEAR=2016 in the environment restores the table as it was. */
+export const WAR_FIRST_YEAR = process.env.WAR_FIRST_YEAR != null ? Number(process.env.WAR_FIRST_YEAR) : TPL_FIRST_YEAR;
 export const WAR_STATEWIDE_LAST_YEAR = process.env.WAR_LAST_YEAR != null ? Number(process.env.WAR_LAST_YEAR) : HAS_2026 ? TPL_2026 : 2025;
 
 export interface OwnYearGeneric {
@@ -2484,6 +2540,32 @@ function houseMaxValidYear(district: string | undefined, year: number): number {
   return later.length > 0 ? Math.min(...later) : Number.POSITIVE_INFINITY;
 }
 
+/** Before this year there are no precinct results, so a district's own vote comes from the site's statewide-by-district rows. */
+export const WAR_DISTRICT_BALLOT_FIRST_YEAR = 2016;
+/** A 2012–2015 statewide-by-district row estimated from county returns for more than this share of the district is left out. */
+export const WAR_DISTRICT_ESTIMATED_MAX_PCT = 25;
+// 2012 and 2014 (Project 2012). No precinct file reaches these years, so the district's own vote is
+// read from the site's results by congressional district on that year's lines (published figures,
+// data-entry/statewide_by_cd_2012_2015): President, Senate and governor, each at its office weight,
+// Senate and governor with the state race's incumbency and money removed as above. There is no
+// legislature figure, so the weight rule does the rest unchanged: a presidential year is whole, a
+// midterm district is at most (S + G) ÷ L of the way to its own vote and otherwise on the modelled
+// baseline. The precinct checks do not apply (nothing is summed from precincts).
+function districtOwnYearFromSite(districtId: string, year: number, stateStrip: (type: "S" | "G") => number | undefined): OwnYearGeneric {
+  const none: OwnYearGeneric = { margin: null, weight: 0, offices: [], houseFilled: 0, houseDropped: 0 };
+  const rows = (houseStatewideResults[districtId.padStart(4, "0")] ?? []).filter((e) => e.year === year);
+  const W = raceTypeWeightsFor(year);
+  const parts: [string, number][] = [];
+  for (const [t, label] of [["P", "President"], ["S", "Senate"], ["G", "Governor"]] as const) {
+    const e = rows.find((x) => x.race === label);
+    if (!e || (statewideByCdEstimatedPct[`${year}|${label}|${parseInt(districtId, 10)}`] ?? 0) > WAR_DISTRICT_ESTIMATED_MAX_PCT) continue;
+    const strip = t === "P" ? 0 : stateStrip(t);
+    if (strip != null) parts.push([t, e.repPct - e.demPct + strip]);
+  }
+  const weightSum = parts.reduce((sum, [t]) => sum + (W[t] ?? 0), 0);
+  if (weightSum <= 0) return none;
+  return { margin: parts.reduce((sum, [t, v]) => sum + (W[t] ?? 0) * v, 0) / weightSum, weight: Math.min(1, weightSum / W.L), offices: parts.map(([t]) => t), houseFilled: 0, houseDropped: 0 };
+}
 function stateOwnYearGeneric(stateAbbr: string, stateRaces: ComputedRace[], year: number, exclude: ComputedRace, leanPlusE: number): OwnYearGeneric {
   // A row's margin with incumbency and money removed and the environment left in.
   const own = (r: ComputedRace) => r.adjustedMargin! + (r.incumbencyPts ?? 0) + (r.FF_pts ?? 0);
@@ -2539,7 +2621,7 @@ let _warPendingCache: WarPending[] | null = null;
 // presidential average the lean embodies. Presidential margins exist only every four years,
 // so any other year is linearly interpolated between the bracketing ones.
 
-const PRES_ANCHOR_YEARS = [2016, 2020, 2024];
+const PRES_ANCHOR_YEARS = [2012, 2016, 2020, 2024].filter((y) => y >= TPL_FIRST_YEAR);
 
 /** Bracketing presidential years for a race year, with linear-interpolation weights.
  *  2018 → {2016: .5, 2020: .5}; 2017 → {2016: .75, 2020: .25}; 2025 clamps to 2024. */
@@ -2588,15 +2670,18 @@ function buildWarPending(): WarPending[] {
     // 2016–2025), so the presidential average it embodies is an EQUAL-year one — unlike
     // District TPL, whose recency weighting the district anchor below mirrors. Mixing the two
     // would bake a decay-shaped bias back in. Huber factors (aggWeight) are kept.
-    const presRows = stateRaces.filter((x) => x.raceType === "P" && x.NM != null && x.year <= 2025);
+    // The fitted lean covers the fit window only, so the presidential average it embodies does too;
+    // presNM keeps earlier years for interpolating a race year before the window.
+    const presAll = stateRaces.filter((x) => x.raceType === "P" && x.NM != null && x.year <= 2025);
+    const presRows = presAll.filter((x) => x.year >= TPL_FIT_FIRST_YEAR);
     const presWSum = presRows.reduce((a, x) => a + x.aggWeight, 0);
     const presBar = presWSum > 0 ? presRows.reduce((a, x) => a + x.aggWeight * x.NM!, 0) / presWSum : null;
-    const presNM = new Map(presRows.map((x) => [x.year, x.NM!]));
+    const presNM = new Map(presAll.map((x) => [x.year, x.NM!]));
     for (const r of stateRaces) {
       if ((r.raceType === "S" || r.raceType === "G") && !r.imputed && r.eligibility === "eligible" && r.rawMargin != null && r.race !== "Senate Special") stateStrips.set(`${abbr}|${r.year}|${r.raceType}`, (r.incumbencyPts ?? 0) + (r.FF_pts ?? 0));
     }
     for (const r of stateRaces) {
-      if (r.raceType === "L" || r.raceType === "H" || r.year > WAR_STATEWIDE_LAST_YEAR || r.rawMargin == null) continue;
+      if (r.raceType === "L" || r.raceType === "H" || r.year > WAR_STATEWIDE_LAST_YEAR || r.year < WAR_FIRST_YEAR || r.rawMargin == null) continue;
       const E = fit.E[r.year] ?? 0;
       const office = r.raceType as WarRow["office"];
       // The state's own vote that year without this race, blended toward the modelled baseline
@@ -2614,7 +2699,9 @@ function buildWarPending(): WarPending[] {
         const incPts = -(r.incumbencyPts ?? 0);
         const leanCore = lean + trend + beta * E;
         pending.push({ r, office, raceLabel: r.race, state: abbr, base: leanCore + incPts, ownBase: ownCore(leanCore) + incPts, own, ownNote, incPts, incSign: incSignOf(r), gap: gapOf(r), withMoney: true, note: r.raceType === "P" ? "vs state fitted lean" : `vs state lean in ${r.year}` });
-      } else if (r.imputed && r.NM != null && (r.eligibility === "no-dem" || r.eligibility === "no-rep")) {
+      } else if (r.imputed && r.NM != null && (r.eligibility === "no-dem" || r.eligibility === "no-rep") && r.demCandidate && r.repCandidate) {
+        // Both slots must hold a candidate: a race with one name on the ballot (Sessions, Alabama
+        // 2014, 97% against write-ins) measures nobody.
         // Same-party and jungle-fragmented generals carry no signable R-vs-D margin.
         // Imputed baselines carry no money term (the imputation is a presidential lean).
         const incPts = -incumbencyPtsFor(r.raceType, r.incumbent, r.incumbentAppointed);
@@ -2650,7 +2737,7 @@ function buildWarPending(): WarPending[] {
     const presBar = presWSum > 0 ? presRows.reduce((acc, x, i) => acc + presW[i] * x.NM!, 0) / presWSum : calc.tpl;
     const presNM = new Map(presRows.map((x) => [x.year, x.NM!]));
     for (const r of calc.races) {
-      if (r.raceType !== "H" || r.rawMargin == null || r.year > WAR_STATEWIDE_LAST_YEAR) continue;
+      if (r.raceType !== "H" || r.rawMargin == null || r.year > WAR_STATEWIDE_LAST_YEAR || r.year < WAR_FIRST_YEAR) continue;
       const yearPres = interpolatedPresNM(presNM, r.year);
       const trend = yearPres != null ? yearPres - presBar : 0;
       // `actual` is the margin as recorded on the map the race was RUN on, so the expectation
@@ -2663,7 +2750,9 @@ function buildWarPending(): WarPending[] {
       const leanCore = calc.tpl + trend + shift + beta * (fit.E[r.year] ?? 0);
       const districtNumber = parseInt(r.race.split("-").pop() ?? "", 10);
       const sitePres = nearestPresidentialLean(calc.stateAbbr, r.district, r.year, houseMinValidYear(r.district, r.year), houseMaxValidYear(r.district, r.year));
-      const own = districtOwnYearGeneric(Number.isFinite(districtNumber) ? districtBallot("run", r.year, calc.stateAbbr, districtNumber) : null, r.year, r.rawMargin, sitePres, (t) => stateStrips.get(`${calc.stateAbbr}|${r.year}|${t}`));
+      const strip = (t: "S" | "G") => stateStrips.get(`${calc.stateAbbr}|${r.year}|${t}`);
+      const own = r.year < WAR_DISTRICT_BALLOT_FIRST_YEAR ? districtOwnYearFromSite(districtId, r.year, strip)
+        : districtOwnYearGeneric(Number.isFinite(districtNumber) ? districtBallot("run", r.year, calc.stateAbbr, districtNumber) : null, r.year, r.rawMargin, sitePres, strip);
       const ownBase = (own.margin == null ? leanCore : own.weight * own.margin + (1 - own.weight) * leanCore) + incPts;
       const ownNote = own.margin == null ? undefined
         : own.weight < 1 ? `vs the district's ${r.year} vote (${Math.round(own.weight * 100)}%) and its lean (${Math.round((1 - own.weight) * 100)}%)`

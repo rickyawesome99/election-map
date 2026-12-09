@@ -22,13 +22,13 @@ export async function generateMetadata({ params }: { params: Promise<{ id: strin
   if (!state) return { title: "State Not Found" };
   return {
     title: `${state.name} Election Results`,
-    description: `${state.name} election results: every race on the ballot, both legislative chambers, results since 2016, counties and demographics.`,
+    description: `${state.name} election results: every race on the ballot, both legislative chambers, results since 2012, counties and demographics.`,
   };
 }
 
 /**
  * One state, top to bottom: who holds what today (hero), what is on this year's ballot beside a
- * map of it, results since 2016 as office columns that drive the same map, the counties, and the
+ * map of it, results since 2012 as office columns that drive the same map, the counties, and the
  * demographics. Everything the sections show is computed in lib/statePage.ts on the server; the
  * explorer below is a client component only so the three sections can share the map's state.
  */

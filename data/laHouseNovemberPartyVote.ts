@@ -2,6 +2,18 @@
 // November results workbooks. Do not edit by hand.
 export interface LaNovemberPartyVote { year: number; district: string; dem: number; rep: number; total: number; demCandidates: number; repCandidates: number }
 export const laHouseNovemberPartyVote: LaNovemberPartyVote[] = [
+  {"year": 2012, "district": "LA-01", "dem": 61703, "rep": 218340, "total": 290410, "demCandidates": 1, "repCandidates": 2},
+  {"year": 2012, "district": "LA-02", "dem": 230417, "rep": 50146, "total": 287354, "demCandidates": 2, "repCandidates": 2},
+  {"year": 2012, "district": "LA-03", "dem": 67070, "rep": 240558, "total": 311393, "demCandidates": 1, "repCandidates": 3},
+  {"year": 2012, "district": "LA-04", "dem": 0, "rep": 187894, "total": 249531, "demCandidates": 0, "repCandidates": 1},
+  {"year": 2012, "district": "LA-05", "dem": 0, "rep": 202536, "total": 260216, "demCandidates": 0, "repCandidates": 1},
+  {"year": 2012, "district": "LA-06", "dem": 0, "rep": 243553, "total": 306713, "demCandidates": 0, "repCandidates": 1},
+  {"year": 2014, "district": "LA-01", "dem": 46047, "rep": 189250, "total": 244004, "demCandidates": 2, "repCandidates": 1},
+  {"year": 2014, "district": "LA-02", "dem": 190006, "rep": 0, "total": 221570, "demCandidates": 2, "repCandidates": 0},
+  {"year": 2014, "district": "LA-03", "dem": 0, "rep": 207926, "total": 236268, "demCandidates": 0, "repCandidates": 2},
+  {"year": 2014, "district": "LA-04", "dem": 0, "rep": 152683, "total": 207919, "demCandidates": 0, "repCandidates": 1},
+  {"year": 2014, "district": "LA-05", "dem": 67611, "rep": 168084, "total": 239551, "demCandidates": 1, "repCandidates": 6},
+  {"year": 2014, "district": "LA-06", "dem": 89212, "rep": 165706, "total": 258479, "demCandidates": 3, "repCandidates": 8},
   {"year": 2016, "district": "LA-01", "dem": 63785, "rep": 243645, "total": 326788, "demCandidates": 3, "repCandidates": 1},
   {"year": 2016, "district": "LA-02", "dem": 284269, "rep": 0, "total": 284269, "demCandidates": 3, "repCandidates": 0},
   {"year": 2016, "district": "LA-03", "dem": 56215, "rep": 258632, "total": 320454, "demCandidates": 2, "repCandidates": 8},

@@ -81,7 +81,7 @@ const CONDITIONAL = argv.includes("--conditional");
 const DISTRICT_BALLOT = argv.find((a) => a.startsWith("--district-ballot"));
 const BALLOT_OFFICES = DISTRICT_BALLOT ? (DISTRICT_BALLOT.split("=")[1] ?? "SGL") : "";
 let ballotDistricts = 0, ballotRows = 0;
-const YEARS = (argOf("--years") ?? (CONDITIONAL ? "2018,2020,2022,2024,2026" : "2018,2020,2022,2024")).split(",").map(Number);
+const YEARS = (argOf("--years") ?? (CONDITIONAL ? "2016,2018,2020,2022,2024,2026" : "2018,2020,2022,2024")).split(",").map(Number);
 const ENV = argOf("--env") ?? "all";
 const ABLATE = argv.includes("--ablate");
 const QUALITY_SWEEP = argv.includes("--quality");
@@ -441,7 +441,7 @@ function houseSeat(race: typeof houseData[number], state: string, pr: PastResult
   return { status: wonAsInc === true ? "veteran" : "freshman", sign };
 }
 
-// ── House on the lines of the day (2018, 2020) ───────────────────────────────
+// ── House on the lines of the day (2016, 2018, 2020) ───────────────────────────────
 // The 2026-lines rule above can score a 2018 or 2020 House race only where its district was never
 // redrawn since — 6 and 5 races. With --house-vintage (default on) those years are scored on the map
 // actually in force: presidential results by district on that map (The Downballot, data-entry/
@@ -449,10 +449,10 @@ function houseSeat(race: typeof houseData[number], state: string, pr: PastResult
 // house_past_results_pre2016/), keyed by the district codes of the day — the codes the polls and
 // fundraising files already use. Environment strips for years before the panel (2008, 2012, 2014)
 // use the structural conversion of the actual House vote, E ≈ c + s × PV, fitted without year Y.
-// Money strips for 2012/2014 House rows are not on file yet (FEC weball12/14 nominees unmatched)
-// and enter as 0. --house-vintage off restores the 2026-lines rule for every year.
+// Since 2026-12-08 the panel starts in 2012 (Project 2012), so 2012 and 2014 strips use the fit's own E and the
+// FEC money on file, and 2016 is scored too (on the 2016 map, from 2012 and 2014). --house-vintage off restores the 2026-lines rule for every year.
 const HOUSE_VINTAGE = argOf("--house-vintage") !== "off";
-const VINTAGE_YEARS = new Set([2018, 2020]);
+const VINTAGE_YEARS = new Set([2016, 2018, 2020]);
 const MAP_OF_HOUSE_YEAR: Record<number, number> = { 2012: 2012, 2014: 2012, 2016: 2016, 2018: 2018, 2020: 2020 };
 // Mid-decade redraws on the 2012-cycle map: the first election on the lines in force in Y (else 2012).
 const MID_DECADE_REDRAWS: Record<string, number[]> = { FL: [2016], VA: [2016], NC: [2016, 2020], PA: [2018] };
@@ -506,7 +506,7 @@ function vintageDistrictLeanAsOf(code: string, st: string, Y: number, fit: Fit):
     const r = house.get(year)?.get(code); if (!r) continue;
     if (classifyEligibility(r, st) !== "eligible") continue;
     const E = envForStrip(year, Y, fit); if (E == null) continue;
-    const gap = year >= 2016 ? gapOf(fundraisingData[`H:${code}:${year}`]) : null;
+    const gap = gapOf(fundraisingData[`H:${code}:${year}`]);
     rows.push({ year, type: "H", nm: r.repPct - r.demPct + incPts({ H: H_INC }, "H", r.incumbent) + ffPts(THETA, gap) - beta * E - (fit.d[`H${year}`] ?? 0), w: 1 });
   }
   if (rows.length === 0) return null;

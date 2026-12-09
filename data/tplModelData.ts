@@ -43,7 +43,22 @@ export interface RaceModelInputs {
 // Phase 3 rebuild — VA/NJ/KY/LA/MS odd-year governor races are first-class).
 // 2026 was added on 2026-11-19 on the counts as they stood (lib/tpl2026Inputs.ts); the numbers
 // move again when the results are certified.
-const TPL_YEARS = [2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026];
+// 2012–2015 were added on 2026-12-08 (Project 2012). At the 0.75 decay a 2012 row weighs 1.8% of
+// a 2026 row, so the old years barely touch today's lean; they are there so the fit sees two more
+// national environments (one a Republican wave) and TPL over time reaches back to 2012.
+// TPL_FIRST_YEAR=2016 in the environment restores the earlier window for the harnesses.
+export const TPL_FIRST_YEAR = (typeof process !== "undefined" && process.env?.TPL_FIRST_YEAR) ? Number(process.env.TPL_FIRST_YEAR) : 2012;
+// THE FIT WINDOW. The fit behind the model (one lean per state, the environment of each year, incumbency, the
+// neutral point) is estimated on the last ten years before the anchor year and the anchor year itself: 2016–2026.
+// A state's lean is one number in that fit, and over fourteen years states move too far for one number
+// (North Dakota 4 points, Utah and South Dakota 3): fitted on 2012–2026 the model predicted 2024 worse
+// from 2022 (president 2.22 → 2.32, House 3.33 → 3.56 on scripts/tplBacktest.ts). So a year before the
+// window takes no part in those estimates. It gets an environment of its own, measured against the leans
+// the window fitted, and its rows enter the lean at their recency weight like any other year's.
+// TPL_FIT_FIRST_YEAR=2012 in the environment fits on every year, for the harnesses.
+export const TPL_FIT_WINDOW_YEARS = 10;
+export const TPL_FIT_FIRST_YEAR = (typeof process !== "undefined" && process.env?.TPL_FIT_FIRST_YEAR) ? Number(process.env.TPL_FIT_FIRST_YEAR) : 2026 - TPL_FIT_WINDOW_YEARS;
+const TPL_YEARS = [2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026].filter((y) => y >= TPL_FIRST_YEAR);
 
 // Recency decay: weight(y) ∝ YEAR_DECAY^(ANCHOR_YEAR − y), anchored to the cycle
 // being forecast. In aggregation the year weight is additionally scaled by the

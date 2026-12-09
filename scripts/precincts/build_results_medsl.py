@@ -56,12 +56,14 @@ DISTRICT_OFFICES = ["USH", "SLDU", "SLDL"]
 # Years with no public precinct shapes: MEDSL rows go straight onto the 2024 precincts by name, and the
 # statewide offices come from MEDSL too.
 NO_SHAPES = {2022, 2023, 2025, 2026}
+# 2012 president by name, only where no source with shapes carries it (build_results_older.py covers the rest).
+PRES_BY_NAME = {(s_, 2012) for s_ in ("AK", "DC", "MA", "MT", "ND", "PA", "SD", "VT", "WY")}
 SLOT = {"PRES", "USS", "USSS", "GOV", "USH"}
 # Command-line switches: --variant oe reads {ST}.oe.parquet (OpenElections, for contests MEDSL lacks); --only SLDU,SLDL limits the offices written.
 VARIANT = ""
 ONLY: set[str] = set()
 # Where the per-state input was not written by split_medsl.py: what the rows really are.
-SRC = {**{(s_, 2026): "official-2026" for s_ in ("AL", "AZ", "CT", "GA", "HI", "IA", "ID", "MA", "MD", "ME", "MN", "NC", "ND", "NE", "NM", "OH", "RI", "SC", "SD", "UT", "VT", "WA", "WY")}, ("MS", 2019): "openelections-2019", ("MS", 2023): "openelections-2023", ("KY", 2023): "openelections-2023", ("NJ", 2017): "openelections-2017-municipal",
+SRC = {**{(s_, 2012): "heda-2012" for s_ in ("AK", "DC", "MA", "VT")}, **{(s_, 2026): "official-2026" for s_ in ("AL", "AZ", "CT", "GA", "HI", "IA", "ID", "MA", "MD", "ME", "MN", "NC", "ND", "NE", "NM", "OH", "RI", "SC", "SD", "UT", "VT", "WA", "WY")}, ("MS", 2019): "openelections-2019", ("MS", 2023): "openelections-2023", ("KY", 2023): "openelections-2023", ("NJ", 2017): "openelections-2017-municipal",
        ("NJ", 2019): "nj-doe-2019-municipal", ("NJ", 2021): "nj-doe-2021-municipal", ("NJ", 2023): "nj-doe-2023-municipal", ("NJ", 2025): "nj-doe-2025-municipal",
        ("VA", 2021): "va-elections-2021", ("VA", 2023): "va-elections-2023", ("VA", 2025): "va-elections-2025", ("LA", 2019): "la-sos-2019", ("LA", 2023): "la-sos-2023"}
 # The second input of a --variant mix build, where it is not OpenElections.
@@ -1429,11 +1431,13 @@ def build_state(st: str, year: int, truth: dict) -> str:
         if af is None:
             return f"{st}: missing inputs"
         old, vcounty, vweight, first, n = af
-        df = load_medsl(st, year, statewide={o: truth.get(year, {}).get(o, {}).get(st) for o in ("USS", "GOV")})
+        df = load_medsl(st, year, statewide={o: truth.get(year, {}).get(o, {}).get(st) for o in ("PRES", "USS", "GOV")})
         rows = cols_idx = np.arange(n)
         w, split = np.ones(n), np.zeros(n, dtype=bool)
         vsig: dict[str, np.ndarray] = {}
         wanted = ["USS", "USSS", "GOV"] + DISTRICT_OFFICES
+        if (st, year) in PRES_BY_NAME:
+            wanted = ["PRES"] + wanted
         by_name = True
         pweight = party_weights_2024(st, n)
     else:
@@ -1453,7 +1457,7 @@ def build_state(st: str, year: int, truth: dict) -> str:
         pweight = None if top is None else np.vstack([top[:, 0], top[:, 1], np.clip(vweight - top[:, 0] - top[:, 1], 0, None)]).astype(float)
     if ONLY:
         wanted = [o for o in wanted if o in ONLY]
-    src_label = f"openelections-{year}" if VARIANT == "oe" else f"medsl-{year}+{SECOND.get((st, year), f'openelections-{year}')}" if VARIANT == "mix" else SRC.get((st, year), f"medsl-{year}")
+    src_label = f"heda-{year}" if VARIANT == "heda" else f"openelections-{year}" if VARIANT == "oe" else f"medsl-{year}+{SECOND.get((st, year), f'openelections-{year}')}" if VARIANT == "mix" else SRC.get((st, year), f"medsl-{year}" if year >= 2016 else f"openelections-{year}")
     nold = len(old)
     comp = slot_table(df)
     mk2oid, stats, use_county, multi = match(df, comp, old, vcounty, vsig, st)

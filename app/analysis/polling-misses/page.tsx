@@ -2,7 +2,6 @@ import Link from "next/link";
 import PollingMissExplorer from "@/components/PollingMissExplorer";
 import { LedgerSectionHead } from "@/components/LedgerSectionHead";
 import { Fig, StandfirstHeader } from "@/components/StandfirstHeader";
-import { electionYear } from "@/data/forecastData";
 import { POLLSTER_RATING_META as META } from "@/data/pollsterRatings";
 import { pollingMisses } from "@/lib/pollingMisses";
 import { fmtLean, leanColor } from "@/lib/pollsterDisplay";

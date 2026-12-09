@@ -54,7 +54,7 @@ export const FORMULA_PANELS: Record<FormulaKey, FormulaPanel> = {
     lede: "Some years are simply good for one party. ENV removes that year's national tilt, so 2018 and 2022 can be compared on equal terms. It is taken off once, from the year's margin, not from each race.",
     equation: "ENV = −E(year)      the same in every state\nWRS = year's margin + ENV",
     points: [
-      { label: "E(year)", text: "How far the country leaned that year: positive for Republicans, negative for Democrats. One number per year, 2016–2026, odd years included." },
+      { label: "E(year)", text: "How far the country leaned that year: positive for Republicans, negative for Democrats. One number per year, 2012–2026, odd years included." },
       { label: "How it's found", text: "Estimated alongside every state's lean from contested races, using how each state moved against its own past. Which seats happen to be up, uncontested races, and big swings in a few large states can't distort it, as they would the popular vote." },
       { label: "Zero", text: "E = 0 is a year in which the national House vote, with every seat contested, would be tied." },
       { label: "Sign", text: "Negative ENV takes out a Republican-leaning year; positive takes out a Democratic-leaning one." },
@@ -115,7 +115,7 @@ export const FORMULA_PANELS: Record<FormulaKey, FormulaPanel> = {
 };
 
 export const GLOSSARY: { abbr: string; term: string; desc: string }[] = [
-  { abbr: "TPL", term: "True Partisan Lean", desc: "The place's neutral partisan composition — what a generic R vs generic D race in a neutral year would produce. Recency-weighted average of WRS scores, 2016–2026, odd years included. A baseline, not a forecast." },
+  { abbr: "TPL", term: "True Partisan Lean", desc: "The place's neutral partisan composition — what a generic R vs generic D race in a neutral year would produce. Recency-weighted average of WRS scores, 2012–2026, odd years included. A baseline, not a forecast." },
   { abbr: "Centered TPL", term: "Centered True Partisan Lean", desc: "TPL minus the median TPL of the 50 states (or 435 districts). How a place compares to the typical one, with systematic model bias removed." },
   { abbr: "NM", term: "Neutralized Margin", desc: "Adjusted + IF pts + FF pts (+ BS pts for a district's House race): the race with incumbency and money removed, still in its own year's environment. Every strip is additive and applied exactly once." },
   { abbr: "WRS", term: "Weighted Race Score", desc: "One year's TPL signal: the year's margin (the weighted average of NMs across the race types present) plus ENV, which removes that year's national environment." },

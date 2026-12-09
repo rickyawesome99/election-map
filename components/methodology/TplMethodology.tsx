@@ -1,6 +1,6 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
-import { TPL_NEUTRAL_ANCHOR, TPL_GLOBAL_CONSTANTS as G, FORECAST_CONSTANTS as F } from "@/data/tplModelData";
+import { TPL_NEUTRAL_ANCHOR, TPL_FIT_FIRST_YEAR, TPL_FIT_WINDOW_YEARS, TPL_GLOBAL_CONSTANTS as G, FORECAST_CONSTANTS as F } from "@/data/tplModelData";
 import { TPL_VALIDATION } from "@/data/tplValidation";
 import { STATE_LEG_NOT_UP_VALIDATION } from "@/data/stateLegNotUpValidation";
 import { statesData } from "@/data/statesData";
@@ -65,7 +65,7 @@ function Eligibility() {
         ["no-dem / no-rep", "A major party absent — nobody, or a minor-party or unaligned independent stand-in (Osborn NE 2024, McMullin UT 2022)", "Imputed"],
         ["same-party", "Top-two or runoff between two candidates of one party", "Imputed"],
         ["fragmented", "Louisiana Senate or Governor jungle general decided without a runoff: the top candidate of each party understates split fields. Detected as D% + R% < 90 in LA", "Imputed"],
-        ["Louisiana House, 2016–2024", "The November all-party primary: every Democratic candidate's votes against every Republican candidate's, as a share of the total vote. A seat where one party ran nobody is no-dem / no-rep", "Used as is"],
+        ["Louisiana House, 2012–2024", "The November all-party primary: every Democratic candidate's votes against every Republican candidate's, as a share of the total vote. A seat where one party ran nobody is no-dem / no-rep", "Used as is"],
       ]} />
       <Defs items={[
         { term: "Aligned independents", def: <>Count as their party&rsquo;s nominee: {Object.entries(ALIGNED_INDEPENDENTS).map(([n, p]) => `${n} (${p})`).join(", ")}. Every other independent does not.</> },
@@ -133,7 +133,15 @@ export function StateTplMethodology() {
           `E(y) = Σ w·(adj − lean) / Σ w  ×  n / (n + SPARSE_YEAR_K)                  SPARSE_YEAR_K = ${G.SPARSE_YEAR_K}`,
           "inc(office) = Σ w·sign·(margin + FF strip − lean − E) / Σ w               over incumbent-held Senate / Governor rows",
           "neutral: fit E(y) = c + s × House vote(y) over the even years, then  E ← E − c,  lean ← lean + c",
-        ]} note={`${G.FIT_ITERATIONS} alternating rounds (converged by round 4). The base weight makes a state-year's House rows share the House weight instead of outvoting its single presidential row, so the fitted lean answers the same question TPL does. Only contested races enter the fit, so a seat with no opponent cannot move E.`} />
+        ]} note={`${G.FIT_ITERATIONS} alternating rounds (converged by round 4). The base weight makes a state-year's House rows share the House weight instead of outvoting its single presidential row, so the fitted lean answers the same question TPL does. Only contested races enter the fit, so a seat with no opponent cannot move E. The fit runs on the fit window, ${TPL_FIT_FIRST_YEAR} to ${G.YEARS.at(-1)}; see the next block for the years before it.`} />
+        <Block label="Fit window" meta={`TPL_FIT_WINDOW_YEARS = ${TPL_FIT_WINDOW_YEARS}`}>
+          <P>The model holds results from {G.YEARS[0]}, but the lean of each state, the incumbency values and the neutral point are fitted on {TPL_FIT_FIRST_YEAR} to {G.YEARS.at(-1)} only. In the fit a state&rsquo;s lean is one number for the whole span, and over fourteen years states move too far for one number: fitted on every year from 2012, North Dakota&rsquo;s moved 4 points, Utah&rsquo;s and South Dakota&rsquo;s 3, and that number is what each race is checked against for the outlier weight. A year before the window ({G.YEARS.filter((y) => y < TPL_FIT_FIRST_YEAR).join(", ")}) takes no part in those estimates. It gets an environment of its own, the weighted mean of its races&rsquo; distance from the leans the window fitted (same Huber weight, same sparse-year shrink), and its rows then enter TPL at their recency weight like any other year&rsquo;s. Those early environments carry one known bias: they are measured against leans from a later period, so the average state&rsquo;s drift since then is inside them. It is common to every state and enters at about 2% of the weight.</P>
+          <DataTable align="lrrr" maxWidth="max-w-2xl" head={["2024 predicted from years through 2022 (scripts/tplBacktest.ts)", "President", "Senate", "House"]} rows={[
+            ["Years from 2016 (the model until 2026-12-08)", "2.22", "4.99", "3.33"],
+            ["Years from 2012, fitted together", "2.32", "5.02", "3.56"],
+            ["Years from 2012, fit window (adopted)", "2.29", "5.01", "3.46"],
+          ]} caption="Mean error after one national shift is removed. On the conditional test below (same five target years, 2018 to 2026): Senate 4.39 / 4.42 / 4.30, Governor 7.54 / 7.14 / 7.10, House 4.64 / 4.64 / 4.64 in the same order." />
+        </Block>
         <Block label="Fitted national environment E(year)" meta="identified from within-state changes, so which seats happen to be up cannot skew it">
           <DataTable align={"l" + "r".repeat(fit.years.length)} maxWidth="max-w-4xl" head={["", ...fit.years]} rows={[["E", ...fit.years.map((y) => <M key={y} v={fit.E[y]} />)]]}
             caption="After the neutral point is applied: E = 0 is a tied House vote, not the average of these years. Odd years get their own E from the VA / NJ / KY / LA / MS races, shrunk hard by the sparse-year factor." />
@@ -155,6 +163,7 @@ export function StateTplMethodology() {
           { name: "SPARSE_YEAR_K", value: G.SPARSE_YEAR_K, basis: "designed", meaning: "E(y) shrink n/(n + K): reins in thin odd years.", source: "2–8 move the objective ≤ 0.01." },
           { name: "TPL_NEUTRAL_ANCHOR", value: TPL_NEUTRAL_ANCHOR, basis: "decision", meaning: "Where E = 0 sits: a tied every-seat-contested House vote (house-vote), or the average of the model's years (window, the behaviour until 2026-11-19).", source: "User decision 2026-11-19. Changes no difference between two places." },
           { name: "FIT_ITERATIONS", value: G.FIT_ITERATIONS, basis: "designed", meaning: "Alternating least-squares rounds." },
+          { name: "TPL_FIT_WINDOW_YEARS", value: TPL_FIT_WINDOW_YEARS, basis: "decision", meaning: "Years before the anchor year that the fit (lean, E, incumbency, neutral point) is estimated on. Earlier years get an environment only.", source: "2026-12-08, with the 2012–2015 results: fitting on all fourteen years scored worse on both harnesses (table above). 10 reproduces the 2016–2026 fit exactly." },
         ]} />
       </Section>
 
@@ -223,7 +232,7 @@ export function StateTplMethodology() {
             ...TPL_VALIDATION.rows.map((r) => [r.year, r.office, r.n, <M key="e" v={r.environment} />, r.tplAlone.toFixed(2), r.tplFull <= r.presFull ? <N key="t">{r.tplFull.toFixed(2)}</N> : r.tplFull.toFixed(2), r.presAlone.toFixed(2), r.presFull < r.tplFull ? <N key="p">{r.presFull.toFixed(2)}</N> : r.presFull.toFixed(2)]),
             ...TPL_VALIDATION.pooled.map((p) => [`All ${p.years}`, p.office, p.n, "", p.tplAlone.toFixed(2), <N key="t">{p.tplFull.toFixed(2)}</N>, p.presAlone.toFixed(2), p.presFull.toFixed(2)]),
           ]}
-          caption={<>The last two columns run the same equation with the most recent presidential margin, on the lines the race was run on, in place of TPL: the fair form of &ldquo;a presidential margin does the same job&rdquo;. Bold marks the lower of the two full equations. House races are scored district by district: 2018 and 2020 on the maps of the day, 2022 and 2024 only where the lines were not redrawn afterwards, 2026 everywhere. The 2018 lean rests on 2016 and 2017 alone. 2026 uses the counts as they stand. Race terms are the forecast&rsquo;s own (incumbency, money, candidate record), each built without the year being scored. This table replaced the 2024 holdout on 2026-11-19: that table gave TPL no environment beyond one national shift and no race terms, which tested it as a forecast, and it set a lean with incumbency removed against margins that still contained it.</>} />
+          caption={<>The last two columns run the same equation with the most recent presidential margin, on the lines the race was run on, in place of TPL: the fair form of &ldquo;a presidential margin does the same job&rdquo;. Bold marks the lower of the two full equations. House races are scored district by district: 2016, 2018 and 2020 on the maps of the day, 2022 and 2024 only where the lines were not redrawn afterwards, 2026 everywhere. The 2016 lean rests on 2012 to 2015 alone (one presidential year), which is why its leftovers are the largest. Until 2026-12-08 the table started in 2018 and its 2018 lean rested on 2016 and 2017. 2026 uses the counts as they stand. Race terms are the forecast&rsquo;s own (incumbency, money, candidate record), each built without the year being scored. This table replaced the 2024 holdout on 2026-11-19: that table gave TPL no environment beyond one national shift and no race terms, which tested it as a forecast, and it set a lean with incumbency removed against margins that still contained it.</>} />
       </Section>
 
       <Section id="limits" kicker="Open items" title="Known limitations">
@@ -246,7 +255,7 @@ export function StateTplMethodology() {
           { path: "lib/tpl2026Inputs.ts ← scripts/buildTplInputs2026.ts", role: "The 2026 rows, from the results CSVs, until 2026 is certified and merged into the historical files." },
           { path: "data/tplModelData.ts", role: "TPL_GLOBAL_CONSTANTS with calibration provenance." },
           { path: "data/raceEligibility.ts", role: "classifyEligibility, ALIGNED_INDEPENDENTS, the Louisiana jungle rule." },
-          { path: "data/laHouseNovemberPartyVote.ts", role: "Louisiana House November party totals by district, 2016–2024 (scripts/build-la-house-november-party-vote.py)." },
+          { path: "data/laHouseNovemberPartyVote.ts", role: "Louisiana House November party totals by district, 2012–2024 (scripts/build-la-house-november-party-vote.py)." },
           { path: "data/fundraisingData.ts ← data-entry/fundraising_2016_2026.csv", role: "Receipts behind the fundraising strip." },
           { path: "components/TplModelPage.tsx", role: "The ledger UI on the TPL tab." },
           { path: "docs/TPL_MODEL_SPEC.md", role: "Long-form design history." },
@@ -282,10 +291,10 @@ export function DistrictTplMethodology() {
   return (
     <>
       <Section id="overview" kicker="District TPL" title="A district's lean, on the 2026 lines"
-        lede={<>District TPL runs the {link("/analysis/internal-methodology/state-tpl", "State TPL")} pipeline at district level: the same additive strips, the same national environment, the same decay and coverage, so district and state leans sit on one scale. Its inputs are the district&rsquo;s presidential results re-aggregated onto the 2026 map, plus every House race from 2016 to 2026, the earlier ones relocated onto today&rsquo;s lines. 2026 is in on the counts as they stand. The {link("/analysis/internal-methodology/forecast", "2026 House forecast")} started from the lean as it stood before the election.</>}>
+        lede={<>District TPL runs the {link("/analysis/internal-methodology/state-tpl", "State TPL")} pipeline at district level: the same additive strips, the same national environment, the same decay and coverage, so district and state leans sit on one scale. Its inputs are the district&rsquo;s presidential results re-aggregated onto the 2026 map, plus every House race from {G.YEARS[0]} to 2026, the earlier ones relocated onto today&rsquo;s lines. 2026 is in on the counts as they stand. The {link("/analysis/internal-methodology/forecast", "2026 House forecast")} started from the lean as it stood before the election.</>}>
         <Formula lines={[
-          "President rows (2016 · 2020 · 2024, on 2026 lines):   NM = Raw − E(year)",
-          "House rows (2016–2026):                               NM = Raw + incumbency strip + fundraising strip + BS − E(year)",
+          "President rows (2012 est. · 2016 · 2020 · 2024, on 2026 lines):   NM = Raw − E(year)",
+          "House rows (2012–2026):                               NM = Raw + incumbency strip + fundraising strip + BS − E(year)",
           `District TPL = the State TPL aggregation over those rows   (presidential year P ${G.RACE_TYPE_WEIGHTS.P} / H ${G.RACE_TYPE_WEIGHTS.H} redistributed, midterm H ${G.RACE_TYPE_WEIGHTS_MIDTERM.H}; year decay ${(G.YEAR_WEIGHTS[2024] / G.YEAR_WEIGHTS[2025]).toFixed(2)} × coverage)`,
           "Centered     = TPL − median of the 435 district TPLs",
         ]} />
@@ -306,6 +315,7 @@ export function DistrictTplMethodology() {
           { term: "No row weights", def: "A district-year holds one presidential row and at most one House row, and the year's value is a mean within each office before the offices are blended, so a weight on a single row cancels. Until 2026-11-19 the code computed an outlier (Huber) factor and a boundary weight per row and this page described them as active; they never reached the number. Applied as described they scored worse on 2026 (4.56 against 4.50), so they were removed, not repaired." },
           { term: "Appointed incumbents", def: "Not distinguished at district level; a House incumbent always gets the full strip." },
           { term: "Presidential data", def: <>2016, 2020 and 2024 presidential votes re-aggregated to the 2026 boundaries (<Code>data/districtPresidentialData.ts</Code>), full-total-vote basis. Verified on the new maps of all ten redrawn states.</> },
+          { term: "2012 president", def: <>An estimate (<Code>data/districtPres2012.ts</Code>): no precinct file covers 2012, so the 2016 margin on today&rsquo;s lines is moved by the 2012 to 2016 swing of the district&rsquo;s counties, each county piece weighted by its share of the district and its 2016 vote. A one-district state takes its statewide result. Run where the answer is known, the same method gave 2016 from 2020 with a mean error of 1.3 points (median 0.7, worst 11.8 in CA-52) and 2020 from 2024 with 1.1 (median 0.5); the large misses are districts inside one big, divided county (Los Angeles, San Diego, Harris, Cook). The row carries about 2% of a 2026 row&rsquo;s weight.</> },
         ]} />
       </Section>
 
@@ -315,7 +325,7 @@ export function DistrictTplMethodology() {
           "shift  = pres_P(lines used in year Y) − pres_P(2026 lines)        same election P, two maps",
           "BS pts = −shift",
           `weight = 1 / (1 + (|shift| / BS_WEIGHT_K)²)                        BS_WEIGHT_K = ${K}      candidate table only`,
-        ]} note="P is the presidential election contemporaneous with the map; a midterm uses both neighbours weighted by distance (2018 = ½·2016 + ½·2020). Each term is a same-election, two-map difference, so no election-to-election trend leaks in." />
+        ]} note="P is the presidential election contemporaneous with the map; a midterm uses both neighbours weighted by distance (2018 = ½·2016 + ½·2020). Each term is a same-election, two-map difference, so no election-to-election trend leaks in. A 2012 or 2014 race was run on the 2012 map: its shift uses 2012 president on that map against the 2012 estimate on today's lines, and for 2014 also 2016 president on the 2016 map, which is the 2014 map everywhere but Florida, North Carolina and Virginia (there the 2016 neighbour drops out)." />
         <P>What transfers is performance relative to the presidential baseline, not the margin: &ldquo;ran a point behind the top of the ticket&rdquo; carries over, &ldquo;won by 15&rdquo; does not. The uniform shift assumes that relative performance is constant across the district&rsquo;s territory, which is weakest exactly where the shift is largest. The weight below expresses that, but it acts only in the {link("/analysis/internal-methodology/war", "candidate table")}, where each relocated race is a row of its own. It does not change District TPL: the House row is the only one of its office in its year, so its weight cancels.</P>
         <DataTable align="rr" maxWidth="max-w-xs" head={["|shift| (pts)", "Weight"]} rows={[0, 2, 5, 10, 20, 32].map((s) => [s, (1 / (1 + (s / K) ** 2)).toFixed(2)])} />
         <Constants rows={[{ name: "BS_WEIGHT_K", value: K, basis: "designed", meaning: "Shift (pts) at which a relocated race counts half in the candidate table. No effect on District TPL.", source: "Designed. Tested on the 2026 House results as a District TPL weight (K 3 to 40): every setting scored worse than no weight." }]} />

@@ -43,7 +43,7 @@ COVERAGE = ROOT / "data" / "precincts" / "coverage.json"
 
 YEAR = 2024
 OFFICES = ["PRES", "USS", "USSS", "GOV", "USH", "SLDU", "SLDL"]  # USSS = a U.S. Senate special held beside the regular race
-YEARS = [2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026]
+YEARS = [2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026]
 # Statewide D and R precinct sums must each sit within this share of the site's two-party total.
 RECONCILE_TOL = 0.005
 
@@ -390,12 +390,12 @@ def _num(v: str) -> int:
 
 
 def house_certified() -> dict[tuple[int, str, str], tuple[int, int]]:
-    """(year, state, district number as text, at-large = "1") → certified (Dem, Rep) votes, 2016-2024."""
+    """(year, state, district number as text, at-large = "1") → certified (Dem, Rep) votes, 2012-2024."""
     out = {}
     with open(ROOT / "data-entry" / "house_past_results.csv", newline="") as f:
         for row in csv.DictReader(f):
             y = int(row["year"])
-            if 2016 <= y <= 2024 and y % 2 == 0:
+            if 2012 <= y <= 2024 and y % 2 == 0:
                 tail = row["district_name"].split("-")[-1]
                 out[(y, row["state_abbr"], str(int(tail)) if tail.isdigit() else "1")] = (_num(row["dem_votes"]), _num(row["rep_votes"]))
     return out
@@ -413,9 +413,15 @@ def load_truth() -> dict:
 
     with open(ROOT / "data" / "county_presidential_results_2008_2024.csv", newline="") as f:
         for row in csv.DictReader(f):
-            for y in (2016, 2020, 2024):
+            for y in (2012, 2016, 2020, 2024):
                 if row.get(f"total_{y}"):
                     add(y, "PRES", row["state"], _num(row[f"dem_{y}"]), _num(row[f"gop_{y}"]))
+    # A state the county file does not hold for a year (Alaska 2012): the certified statewide row.
+    with open(de / "president_past_results.csv", newline="") as f:
+        for row in csv.DictReader(f):
+            y = int(row["year"])
+            if y in YEARS and row["state_abbr"] not in t[y]["PRES"]:
+                add(y, "PRES", row["state_abbr"], _num(row["dem_votes"].replace(",", "")), _num(row["rep_votes"].replace(",", "")))
     for office, stem in (("USS", "county_senate_results"), ("GOV", "county_governor_results")):
         for p in sorted(de.glob(f"{stem}_*.csv")):
             y = int(p.stem.rsplit("_", 1)[1])
@@ -430,7 +436,7 @@ def load_truth() -> dict:
     regular = {(r["state_abbr"], int(r["year"])) for r in sen if r.get("type") != "Special"}
     for r in sen:
         y = int(r["year"])
-        if r.get("type") == "Special" and y >= 2016 and (r["state_abbr"], y) in regular:
+        if r.get("type") == "Special" and y >= 2012 and (r["state_abbr"], y) in regular:
             add(y, "USSS", r["state_abbr"], _num(r["dem_votes"]), _num(r["rep_votes"]))
     # U.S. House: the certified district totals (house_past_results.csv), not the county breakdown, which
     # leaves out county pieces it could not split and is short in a few dozen districts.

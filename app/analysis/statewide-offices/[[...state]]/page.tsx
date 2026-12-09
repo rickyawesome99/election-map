@@ -30,7 +30,7 @@ export async function generateMetadata({ params }: { params: Promise<{ state?: s
   const s = parseState((await params).state);
   return {
     title: s ? `${s.name} · Statewide Elected Offices` : "Statewide Elected Offices",
-    description: "Every office each state fills by a statewide vote: terms, term limits, election years and results since 2016.",
+    description: "Every office each state fills by a statewide vote: terms, term limits, election years and results since 2012.",
     robots: { index: false },
   };
 }

@@ -28,7 +28,7 @@ ROOT = Path(__file__).resolve().parents[2]
 RAW = ROOT / "data-entry" / "precincts" / "raw"
 OFFICE = {"governor": "GOV", "state house": "SLDL", "state senate": "SLDU", "state representative": "SLDL", "state senator": "SLDU", "house of delegates": "SLDL",
           "general assembly": "SLDL", "state assembly": "SLDL", "assembly": "SLDL", "u.s. house": "USH", "us house": "USH", "u.s. senate": "USS", "us senate": "USS", "president": "PRES", "governor and lieutenant governor": "GOV"}
-PARTY = {"R": "REPUBLICAN", "REP": "REPUBLICAN", "D": "DEMOCRAT", "DEM": "DEMOCRAT", "IND": "INDEPENDENT", "I": "INDEPENDENT", "NPA": "INDEPENDENT", "L": "LIBERTARIAN", "LBT": "LIBERTARIAN", "LIB": "LIBERTARIAN"}
+PARTY = {"DEMOCRATIC": "DEMOCRAT", "DEMOCRATIC-NPL": "DEMOCRAT", "DFL": "DEMOCRAT", "GOP": "REPUBLICAN", "R": "REPUBLICAN", "REP": "REPUBLICAN", "D": "DEMOCRAT", "DEM": "DEMOCRAT", "IND": "INDEPENDENT", "I": "INDEPENDENT", "NPA": "INDEPENDENT", "L": "LIBERTARIAN", "LBT": "LIBERTARIAN", "LIB": "LIBERTARIAN"}
 NOT_A_CANDIDATE = re.compile(r"^(total|totals|registered voters|ballots cast.*|over ?votes?|under ?votes?|blank.*|turnout)$", re.I)
 
 
@@ -45,7 +45,7 @@ def files(st: str, year: int, level: str = "precinct") -> list[Path]:
     have = sorted(dest.glob("*.csv"))
     if have:
         return have
-    req = urllib.request.Request(f"https://api.github.com/repos/openelections/openelections-data-{st.lower()}/git/trees/master?recursive=1", headers={"User-Agent": "precinct pipeline"})
+    req = urllib.request.Request(f"https://api.github.com/repos/openelections/openelections-data-{st.lower()}/git/trees/master?recursive=1", headers={"User-Agent": "Mozilla/5.0 (research script)"})
     with urllib.request.urlopen(req, timeout=60) as r:
         tree = [x["path"] for x in json.load(r)["tree"]]
     names = [p for p in tree if re.match(rf"{year}/(counties/|General/)?{year}1[01]\d{{2}}__{st.lower()}__general_+(\w+__)?precinct\.csv$", p)]
@@ -71,6 +71,38 @@ def county_codes(st: str) -> dict[str, str]:
     return out
 
 
+def office_code(o: str) -> str | None:
+    """2012-2015 files spell offices every which way ("PRESIDENT & VICE PRESIDENT", "UNITED STATES SENATOR")."""
+    o = re.sub(r"\s+", " ", o)
+    if o in OFFICE:
+        return OFFICE[o]
+    if re.match(r"(u\.?s\.? |united states )?president", o) or "presidential elector" in o:
+        return "PRES"
+    if re.match(r"(u\.? ?s\.?|united states) senat", o):
+        return "USS"
+    if re.match(r"(u\.? ?s\.?|united states) (house|rep|congress)|(representative|rep\.?) (in|to) congress|congress", o):
+        return "USH"
+    if re.match(r"governor", o):
+        return "GOV"
+    if re.match(r"state senat|senate", o):
+        return "SLDU"
+    if re.match(r"state (house|rep)|(state )?assembly|house of (delegates|representatives)|general assembly|representative|house", o):
+        return "SLDL"
+    return None
+
+
+def pennsylvania(path: Path) -> pd.DataFrame:
+    """Pennsylvania 2012-2014: the Department of State's own precinct file, with no header line. Field 3 is the
+    county's precinct code (the name the 2024 precincts carry), 5 the district, 8 the office, 9 the party,
+    11-14 the candidate's name, 15 the votes, 27 the county's FIPS code."""
+    r = pd.read_csv(path, dtype=str, na_filter=False, header=None)
+    office = r[8].map({"USP": "president", "USS": "u.s. senate", "GOV": "governor", "USC": "u.s. house", "STS": "state senate", "STH": "state house"})
+    d = pd.DataFrame({"county": "", "county_fips": "42" + r[27].str.strip().str.zfill(3), "precinct": r[3].str.strip(), "office": office.fillna(""),
+                      "district": r[5].str.strip().where(r[8].isin(["USC", "STS", "STH"]), ""), "candidate": (r[12].str.strip() + " " + r[11].str.strip()).str.strip(),
+                      "party": r[9].str.strip(), "votes": r[15]})
+    return d[d["office"] != ""].reset_index(drop=True)
+
+
 def main() -> None:
     st, year = sys.argv[1].upper(), int(sys.argv[2])
     level = sys.argv[3] if len(sys.argv) > 3 else "precinct"
@@ -80,8 +112,18 @@ def main() -> None:
     extra = {Path(x).name for x in EXTRA.get((st, year), [])}
     seen: set[tuple[str, str, str]] = set()
     for p in sorted(files(st, year, level), key=lambda q: q.name in extra):  # the statewide file first
-        d = pd.read_csv(p, dtype=str, na_filter=False)
+        if st == "PA" and year <= 2015:
+            d = pennsylvania(p)
+        else:
+            d = pd.read_csv(p, dtype=str, na_filter=False)
         d.columns = [c.strip().lower() for c in d.columns]
+        if "votes" not in d.columns and "total_votes" in d.columns:  # Oklahoma 2012-2014: mail / early / election-day columns and their total
+            d = d.rename(columns={"total_votes": "votes"})
+        if st == "OK" and year <= 2015:  # "10001" is precinct 010001 (county number, then the precinct), the name the 2024 precincts carry
+            d["precinct"] = d["precinct"].str.strip().str.zfill(6)
+            if year == 2014:  # both Senate seats are filed as "U.S. Senate": the unexpired term (Lankford) is the special
+                special = d["office"].str.strip().eq("U.S. Senate") & d["candidate"].str.strip().isin(["James Lankford", "Connie Johnson", "Mark Beard"])
+                d["office"] = d["office"].where(~special, "U.S. Senate Special")
         if level == "municipal":  # the municipality stands in for the precinct; the builder keeps its votes inside that town
             d = d[d["office"].str.lower().isin(["state senate", "general assembly"])].rename(columns={"municipality": "precinct"})
         if st == "MA" and "town" in d.columns:  # town / ward / precinct columns, a "TOTALS" line per contest, no county
@@ -104,13 +146,15 @@ def main() -> None:
             d = d[~d["district"].astype(str).str.contains("unexpired", case=False)].copy()
         if st == "ND":  # the seats given two-year terms after redistricting are that year's regular contests
             d["office"] = d["office"].str.replace(r" unexpired 2-year term$", "", regex=True)
-        d["office"] = d["office"].map(OFFICE)
+        d["office"] = d["office"].map(lambda o: "USS_S" if o == "u.s. senate special" else OFFICE.get(o) if year > 2015 else office_code(o))
         d = d[d["office"].notna()]
         ck = list(zip(d["county"].str.lower().str.strip(), d["office"], d["district"].str.strip().str.lstrip("0")))
         if p.name in extra:  # an extra county file adds only the contests the statewide file lacks for that county
             d = d[[k not in seen for k in ck]]
         seen.update(ck)
-        frames.append(d[["county", "precinct", "office", "district", "candidate", "party", "votes"]])
+        if "county_fips" not in d.columns:
+            d["county_fips"] = ""
+        frames.append(d[["county", "county_fips", "precinct", "office", "district", "candidate", "party", "votes"]])
     d = pd.concat(frames, ignore_index=True)
     if (st, year) == ("TX", 2016):  # the statewide file carries every precinct line twice
         d = d.drop_duplicates(["county", "precinct", "office", "district", "candidate", "party", "votes"]).reset_index(drop=True)
@@ -133,8 +177,14 @@ def main() -> None:
     ckey = ckey.replace(close)
     if st == "IL":  # city election boards report apart from their county
         ckey = ckey.replace({"cityofchicago": "cook", "cityofbloomington": "mclean", "cityofdanville": "vermilion", "cityofeaststlouis": "stclair", "cityofgalesburg": "knox", "cityofrockford": "winnebago"})
+    if st == "ND" and year <= 2015:
+        # 2024 precincts are named by number: the county's place in the alphabet, then the four-digit precinct code
+        # (legislative district + sequence). The 2012-2015 names carry the same code ("Barnes 2401 VC City Hall").
+        order = {c: f"{i + 1:02d}" for i, c in enumerate(sorted(code))}
+        num = d["precinct"].str.extract(r"(\d{4})")[0]
+        d["precinct"] = [f"{order.get(k, '')}{n}" if isinstance(n, str) and k in order else p_ for k, n, p_ in zip(ckey, num, d["precinct"])]
     out = pd.DataFrame({
-        "county": ckey.map(code).fillna(""), "jurisdiction": d["county"].str.upper().str.strip(), "precinct": d["precinct"].str.strip(), "office": d["office"],
+        "county": d["county_fips"].where(d["county_fips"] != "", ckey.map(code).fillna("")), "jurisdiction": d["county"].str.upper().str.strip(), "precinct": d["precinct"].str.strip(), "office": d["office"],
         "district": d["district"].str.strip(), "candidate": d["candidate"].str.upper().str.strip(),
         "party": d["party"].str.strip().str.upper().map(lambda x: PARTY.get(x, x)), "writein": d["candidate"].str.contains(r"write.?in", case=False, regex=True),
         "mode": "TOTAL", "votes": pd.to_numeric(d["votes"].str.replace(",", ""), errors="coerce").fillna(0).round().astype("int64"),
@@ -143,6 +193,7 @@ def main() -> None:
     dest.mkdir(parents=True, exist_ok=True)
     out.to_parquet(dest / (f"{st}.{variant}.parquet" if variant else f"{st}.parquet"), index=False)
     missing = sorted(set(d["county"][out["county"].to_numpy() == ""]))
+    out["jurisdiction"] = out["jurisdiction"].where(out["jurisdiction"] != "", out["county"])
     print(st, year, len(out), out["office"].value_counts().to_dict(), "counties without a code:", missing[:8])
 
 

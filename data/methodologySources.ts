@@ -56,9 +56,15 @@ export const SOURCE_GROUPS: SourceGroup[] = [
         uses: [
           { data: "Certified results used to audit every President, Senate, Governor and House row 2012–2025 (about 340 rows corrected; 250 state-year House pages diffed by script)", where: "data-entry/{president,senate,governor,house}_past_results.csv · house_del_history.csv · AUDIT_LOG.md" },
           { data: "Per-race article URL kept beside each Senate row", where: "senate_past_results.csv → wikipedia_url" },
+          { data: "Rows added for 2012–2015: president 2012 (the 51 state rows equal the certified file), governors 2012–2015 including the Wisconsin recall, the 2013 Senate specials; national totals for the popular-vote tables", where: "scripts/project2012/merge-statewide-totals.py · data-entry/pres_2012_state_results_wikipedia.json · data/popVoteData.ts" },
           { data: "2026 nominees for all 506 races, read from each race article's raw wikitext after the primaries", where: "data-entry/{senate,governor,house}_seats.csv" },
         ],
         note: "Conventions fixed by the audit: Louisiana and Georgia rows hold the decisive (runoff) round, Alaska and Maine the final ranked-choice round, New York and Connecticut fusion candidates their all-lines total, and total_votes is the percentage denominator (sum of candidate votes), not ballots cast.",
+      },
+      {
+        name: "MIT Election Data and Science Lab — U.S. House 1976–2024", publisher: "Harvard Dataverse", url: "https://doi.org/10.7910/DVN/IG0UN2", kind: "academic",
+        uses: [{ data: "House results for 2012 and 2014, all 870 district-years (386 names moved to the spelling the site already uses; 37 incumbent flags corrected)", where: "data-entry/house_past_results_pre2016/ · scripts/project2012/merge-statewide-totals.py → house_past_results.csv" }],
+        note: "Louisiana rows are replaced by the deciding round (runoffs in LA-03 2012, LA-05 and LA-06 2014). Three reference rows were corrected against state returns: IN-03 2014, CT-02 2012, MS-03 2012.",
       },
       {
         name: "Alaska Division of Elections", url: "https://www.elections.alaska.gov/election-results/", kind: "official",
@@ -68,7 +74,7 @@ export const SOURCE_GROUPS: SourceGroup[] = [
   },
   {
     id: "county",
-    kicker: "President 2008–2024 · Senate 2016–2024 · Governor 2016–2025 · House 2016–2024",
+    kicker: "President 2008–2024 · Senate 2012–2024 · Governor 2012–2025 · House 2012–2024",
     title: "County-level results",
     lede: "Built source by source in a fixed order — a ready-made county file, then Wikipedia's by-county tables, then precinct returns summed to counties, then the state's own canvass — with every state's county sum cross-checked against the statewide row.",
     sources: [
@@ -86,8 +92,24 @@ export const SOURCE_GROUPS: SourceGroup[] = [
           { data: "Governor by county, 2016 and 2018", where: "scripts/fetch-openelections-governor-*.py" },
           { data: "House by county, 2022 (SD, TN, WV, WY) and 2024; New York House 2018", where: "scripts/fetch-openelections-house-*.py · fill-county-house-2018-ny-openelections.py" },
           { data: "Tennessee 2022 precinct returns", where: "data-entry/medsl/tn22_openelections_precinct.csv" },
+          { data: "House by county, 2012 and 2014 (county files, and precinct files summed where a state has no county file); Missouri 2012 Senate and governor, with the Kansas City election board added to Jackson County", where: "scripts/project2012/build-house-county-2012-2014.py · build-county-senate-governor.py" },
+          { data: "County returns for the other statewide offices, 2012–2015 (152 of the 173 races with county rows)", where: "scripts/project2012/build-statewide-2012-2015.py → data-entry/statewide/statewide_county_results.csv" },
         ],
         note: "Coverage has to be re-surveyed every cycle; a state's 2024 folder says nothing about its 2022 one.",
+      },
+      {
+        name: "Algara & Amlani — county returns 1872–2020", publisher: "Harvard Dataverse", url: "https://doi.org/10.7910/DVN/DGUMFI", kind: "academic",
+        uses: [{ data: "Senate and governor by county, 2012–2015 (Democratic, Republican and total votes; “other” is the remainder)", where: "data-entry/county_sg_2012_2015/ · scripts/project2012/build-county-senate-governor.py → county_{senate,governor}_results_201*.csv" }],
+        note: "Not used where it is wrong or silent: Maine 2012 Senate, Kansas 2014 Senate and the 2012 Wisconsin recall come from Wikipedia county tables, Missouri 2012 from OpenElections. Two county rows corrected after a turnout cross-check (Oklahoma 2014 Senate, Beaver and Beckham swapped; Iowa 2014 governor, Union County). No Alaska.",
+        citation: "Algara, Carlos; Amlani, Sharif, 2021, “Replication Data for: Partisanship & Nationalization in American Elections: Evidence from Presidential, Senatorial, & Gubernatorial Elections in the U.S. Counties, 1872–2020”, Harvard Dataverse, doi:10.7910/DVN/DGUMFI.",
+      },
+      {
+        name: "State election offices — 2012 and 2014 canvasses", kind: "official",
+        uses: [
+          { data: "House by county from the state's own canvass: Louisiana, North Carolina, Virginia, Maryland, Iowa; by town for Massachusetts, Connecticut, Maine 2014 and New Hampshire 2014; single states and districts gathered by hand (AL, UT, WV 2012, NY 2012, SD 2012, AR, IN-03 2014, WA-01 and WA-04 2012)", where: "scripts/project2012/convert-house-county-sources.py → data-entry/house_county_2012_2014/" },
+          { data: "North Carolina State Board of Elections 2012 results file, for the state's ten Council of State offices by county", where: "data-entry/statewide/raw/state_files/ · scripts/project2012/build-statewide-2012-2015.py" },
+        ],
+        note: "Gaps that no source filled: Alaska in both years, and Columbia, Ouachita and Union counties, Arkansas, 2012.",
       },
       {
         name: "MIT Election Data and Science Lab — precinct-level returns", publisher: "Harvard Dataverse", url: "https://dataverse.harvard.edu/dataverse/medsl_election_returns", kind: "academic",
@@ -121,9 +143,9 @@ export const SOURCE_GROUPS: SourceGroup[] = [
         uses: [
           { data: "2024 House by parish (replaces MEDSL, which omits early voting)", where: "data-entry/la_2024_official_results.xlsx · scripts/patch-county-house-2024-la-official.py" },
           { data: "Runoff results by parish: Senate 2016, House 2016 and 2020, Governor 2019 and 2023 (supplied by hand)", where: "scripts/patch-county-*-la.py" },
-          { data: "House November all-party primaries 2016–2024: every Democratic and every Republican candidate's votes by district", where: "data-entry/la-sos-results/ · scripts/build-la-house-november-party-vote.py → data/laHouseNovemberPartyVote.ts" },
+          { data: "House November all-party primaries 2012–2024: every Democratic and every Republican candidate's votes by district", where: "data-entry/la-sos-results/ · scripts/build-la-house-november-party-vote.py → data/laHouseNovemberPartyVote.ts" },
         ],
-        note: "The portal is a JavaScript app with no fetchable data; these figures were exported or transcribed by hand.",
+        note: "The portal is a JavaScript app with no fetchable data; these figures were exported or transcribed by hand. The 2012, 2014 and 2015 workbooks also supply the parish returns of six statewide offices and the 2015 legislative elections.",
       },
       {
         name: "Illinois State Board of Elections", url: "https://www.elections.il.gov/", kind: "official",
@@ -155,6 +177,7 @@ export const SOURCE_GROUPS: SourceGroup[] = [
         uses: [
           { data: "2020 president on the 2022 lines, all 435 districts; 2008–2016 president on Pennsylvania's 2018 lines", where: "data-entry/downballot/*.csv → pres_by_boundary_vintage.csv" },
           { data: "First stop for Senate and Governor results by congressional district", where: "data-entry/house_statewide_results.csv" },
+          { data: "2012 president on the 2012–2014 lines, all 435 districts; Senate and governor by district 2012–2014 (126 of 175 race-states are published figures; 23 are built from counties and marked as estimates)", where: "data-entry/pres_by_cd_downballot/pres_by_cd_2012_lines.csv · statewide_by_cd_2012_2015/published.csv · scripts/project2012/build-statewide-by-cd.py" },
         ],
       },
       {
@@ -167,6 +190,10 @@ export const SOURCE_GROUPS: SourceGroup[] = [
       {
         name: "North Carolina State Board of Elections — precinct results", url: "https://www.ncsbe.gov/results-data/election-results", kind: "official",
         uses: [{ data: "2020 president on North Carolina's 2018 map; 2024 president on its 2022 map", where: "pres_on_old_lines_precinct.csv" }],
+      },
+      {
+        name: "U.S. Census Bureau — 113th Congress county relationship file", url: "https://www.census.gov/geographies/reference-files/time-series/geo/relationship-files.html", kind: "official",
+        uses: [{ data: "Which counties lie in each 2012–2014 district: the check that every House county row belongs to its district, and the frame for splitting a divided county's 2012 presidential vote", where: "scripts/project2012/build-house-county-2012-2014.py · build-pres-2012-county-pieces.py" }],
       },
       {
         name: "California Secretary of State — Statement of Vote", url: "https://www.sos.ca.gov/elections/prior-elections/statewide-election-results", kind: "official",
@@ -206,12 +233,15 @@ export const SOURCE_GROUPS: SourceGroup[] = [
     id: "state-leg",
     kicker: "99 chambers",
     title: "State legislatures",
-    lede: "Chamber results 2016–2025 statewide and by district, the 2024 presidential vote inside every legislative district, who holds each seat, and when it is next up.",
+    lede: "Chamber results 2012–2025 statewide and by district, the 2024 presidential vote inside every legislative district, who holds each seat, and when it is next up.",
     sources: [
       {
         name: "Klarner, State Legislative Election Returns 1967–2022", publisher: "Harvard Dataverse", url: "https://doi.org/10.7910/DVN/FJOGJB", kind: "academic",
-        uses: [{ data: "Votes and seats by chamber and by district, 2016–2022 (357 chamber-year rows)", where: "data-entry/state_leg_klarner.csv · scripts/build-state-leg-*-from-klarner.py" }],
-        note: "Ends at 2022. Omits Louisiana and Nebraska. Defective for the New Hampshire House 2022 (doubled districts).",
+        uses: [
+          { data: "Votes and seats by chamber and by district, 2016–2022 (357 chamber-year rows)", where: "data-entry/state_leg_klarner.csv · scripts/build-state-leg-*-from-klarner.py" },
+          { data: "The same for 2012–2015: 183 chamber-years, 11,600 districts with candidates, incumbency and winners", where: "scripts/build-state-leg-{results,candidates}-from-klarner.py --years 2012,2013,2014,2015 · scripts/project2012/build-state-leg-2012-2015.py" },
+        ],
+        note: "Ends at 2022. Omits Louisiana and Nebraska. Defective for the New Hampshire House 2022 (doubled districts). Nine 2012–2014 districts corrected (data-entry/state_leg_klarner_fixes_2012_2015.json); Vermont and the 2012 South Carolina Senate take seats won from the researched make-up, because the file folds Progressive and fusion winners into the Democrats.",
       },
       {
         name: "MIT Election Data and Science Lab — State Precinct-Level Returns 2024", publisher: "Harvard Dataverse", url: "https://doi.org/10.7910/DVN/DODOBJ", kind: "academic",
@@ -224,16 +254,22 @@ export const SOURCE_GROUPS: SourceGroup[] = [
         name: "Dave's Redistricting App — VTD election data", url: "https://github.com/dra2020/vtd_data", kind: "project",
         uses: [
           { data: "2024 president by legislative district where the precinct crosswalk cannot reach: off-cycle halves of staggered senates, partly-tagged states, dense urban precincts (area-weighted overlay of 2020 VTDs carrying E_24_PRES)", where: "scripts/dra-overlay-state-leg-pres2024.py" },
+          { data: "2012 president on the legislative lines of 2012–2015, 43 states (E_12_PRES, the 2012 vote already carried to 2020 VTDs, overlaid on each map era): the modelled baseline of legislative WAR for those years, and the unopposed-seat estimates of the 2012–2015 chamber margins", where: "scripts/project2012/build-state-leg-pres-2012-by-era.py → data-entry/state-leg-pres-2012-by-era/ · data/stateLegPres2012ByEra.ts" },
           { data: "2016 president on Missouri's 2022 congressional lines (E_16_PRES overlaid on the Census TIGER 119th-Congress districts; the same overlay's 2020 and 2024 land within 0.07 and 0.04 points of the published figures)", where: "scripts/dra-overlay-cd-pres.py → house_pres_2026_dist.csv" },
         ],
-        note: "No 2024 presidential layer for AK, AR, CT, ID, ME, MI, ND, NJ, OK, OR, PA, SD as of August 2026.",
+        note: "No 2024 presidential layer for AK, AR, CT, ID, ME, MI, ND, NJ, OK, OR, PA, SD as of August 2026. No 2012 layer for AK, DE, MT, ND, SD, VT, WY; the 2012 “total” is the two-party vote, so those margins are scaled by each state's certified two-party share. Licence: CC BY-SA with a no-sale condition.",
+      },
+      {
+        name: "Daily Kos Elections — statewide results by legislative district", publisher: "The Downballot", url: "https://www.the-downballot.com/p/data", kind: "project",
+        uses: [{ data: "President, U.S. Senate, governor and U.S. House by state legislative district, 2012–2015, on the lines then in use: the seat's own vote that legislative WAR grades a 2012–2015 race against", where: "data-entry/state-leg-ballot-2012-2015-source/ (the workbook's tabs as downloaded) · scripts/project2012/build-state-leg-ballot-2012-2015.py → data/stateLegBallot2012.ts" }],
+        note: "A contest is used only if its districts add up to the certified statewide result within 3% for both parties. Not in the workbook: Alabama, Maryland and Mississippi 2012 president, and the 2012-election lines of Kentucky, Maine, Montana, Pennsylvania and the Texas House. Against the Dave's Redistricting overlay the median difference is 0.29 points.",
       },
       {
         name: "State election offices — official canvasses", kind: "official",
         uses: [
-          { data: "Louisiana SoS 2019 and 2023 · Mississippi SoS 2023 recapitulation sheet · New Jersey Division of Elections 2023 · New Mexico SoS 2024 state canvass · New York State Board of Elections 2024 canvass · New Hampshire SoS 2022 county canvasses · Vermont SoS 2018 town returns", where: "scripts/build-{state}-{year}-leg-votes.py → data-entry/{state}_{year}_legislature.csv" },
+          { data: "Louisiana SoS 2015, 2019 and 2023 · Mississippi SoS 2023 recapitulation sheet · New Jersey Division of Elections 2023 · New Mexico SoS 2024 state canvass · New York State Board of Elections 2024 canvass · New Hampshire SoS 2022 county canvasses · Vermont SoS 2018 town returns", where: "scripts/build-{state}-{year}-leg-votes.py → data-entry/{state}_{year}_legislature.csv" },
         ],
-        note: "Used where Klarner stops, MEDSL has no odd-year volume, or both are wrong for the chamber.",
+        note: "Used where Klarner stops, MEDSL has no odd-year volume, or both are wrong for the chamber. Nebraska 2012 and 2014 are OpenElections precinct files with every total found in the state canvass (data-entry/nebraska_2012_2014_legislature.csv).",
       },
       {
         name: "Wikipedia legislative election district tables", publisher: "Wikimedia Foundation", url: "https://en.wikipedia.org/wiki/2024_Nebraska_Legislature_election", kind: "wiki",
@@ -262,7 +298,11 @@ export const SOURCE_GROUPS: SourceGroup[] = [
       },
       {
         name: "Ballotpedia · National Conference of State Legislatures", kind: "project",
-        uses: [{ data: "Term lengths, staggering and off-cycle calendars behind each seat's next election", where: "data-entry/state-leg-election-years.mjs" }],
+        uses: [
+          { data: "Term lengths, staggering and off-cycle calendars behind each seat's next election", where: "data-entry/state-leg-election-years.mjs" },
+          { data: "Seats held before and after each 2012–2015 election, with Wikipedia's yearly summary tables: the 26 chambers where those disagreed with the Klarner winners were settled against Ballotpedia district lists and NCSL composition tables", where: "data-entry/state_leg_composition_2012_2015.csv" },
+        ],
+        note: "Members are counted by the party they were elected under; the New York Assembly by ballot line.",
       },
       {
         name: "New Hampshire General Court", url: "https://gc.nh.gov/", kind: "official",
@@ -278,7 +318,7 @@ export const SOURCE_GROUPS: SourceGroup[] = [
     sources: [
       {
         name: "U.S. Census Bureau — cartographic boundary files", url: "https://www.census.gov/geographies/mapping-files/time-series/geo/cartographic-boundary.html", kind: "official",
-        uses: [{ data: "Congressional districts for each map era: 115th (2016), 116th (2018 and 2020), 118th (2022), 119th (2024)", where: "public/congressional-districts-{2016,2018,pre2022,2022,2024}.json" }],
+        uses: [{ data: "Congressional districts for each map era: 114th (2012 and 2014, identical lines in all 435 districts; cb_2014_us_cd114_500k), 115th (2016), 116th (2018 and 2020), 118th (2022), 119th (2024)", where: "public/congressional-districts-{2012,2016,2018,pre2022,2022,2024}.json" }],
         note: "Census releases lag mid-decade redraws; the 119th files still carry old lines for most states that redrew for 2026.",
       },
       {
@@ -291,6 +331,7 @@ export const SOURCE_GROUPS: SourceGroup[] = [
         uses: [
           { data: "Current state legislative districts (SLDL / SLDU), both chambers", where: "scripts/build-state-leg-districts.mjs → public/state-leg-districts/" },
           { data: "121 superseded legislative maps, one TIGER vintage per map era", where: "scripts/build-state-leg-districts-historical.mjs → public/state-leg-districts-historical/" },
+          { data: "Legislative lines of 2012–2015 that differ from the 2016 file: the plans used in November 2012 in Kentucky, Maine, Montana, Pennsylvania and Alaska, the Texas House and Georgia Senate (TIGER 2013); Georgia House and Florida Senate through 2014 (TIGER 2014); Alabama 2014", where: "scripts/build-state-leg-districts-historical.mjs" },
           { data: "119th Congress districts by API", where: "scripts/update-districts.mjs" },
         ],
       },
@@ -311,7 +352,7 @@ export const SOURCE_GROUPS: SourceGroup[] = [
     id: "precincts",
     kicker: "179,000 precincts",
     title: "Precinct results and boundaries",
-    lede: "The /precincts map, the district precinct maps and every figure summed up from precincts. Every year is shown on each state's November 2024 precinct lines; an older year's votes are moved onto them through 2020 Census blocks, by population.",
+    lede: "The /precincts map, the district precinct maps and every figure summed up from precincts. Every year is shown on each state's November 2024 precinct lines; an older year's votes are moved onto them through 2020 Census blocks, by population. 2012–2015 is partial: president 2012 in every state, other offices where a precinct file was readily available.",
     sources: [
       {
         name: "Redistricting Data Hub — 2024 precinct-level results and boundaries", url: "https://redistrictingdatahub.org/", kind: "project",
@@ -329,8 +370,9 @@ export const SOURCE_GROUPS: SourceGroup[] = [
           { data: "Precinct shapes with statewide results (president, U.S. Senate, governor), 2016–2021, moved onto the 2024 precincts through 2020 Census blocks", where: "scripts/precincts/fetch_vest_blocks.py → build_results_vest.py" },
           { data: "The shapes MEDSL's and OpenElections' unshaped House and legislative rows are joined to", where: "scripts/precincts/build_results_medsl.py" },
           { data: "County figures checked against the precinct sums", where: "scripts/precincts/correct_site_counties_from_vest.py" },
+          { data: "Florida and Kansas 2012 (president; Florida also U.S. Senate) and Virginia's 2015 legislature, the only pre-2016 files it publishes", where: "scripts/precincts/build_results_vest.py 2012 FL KS · 2015 VA" },
         ],
-        note: "CC BY 4.0. Datasets: 2016 doi:10.7910/DVN/NH5S2I · 2017 VNJAB1 · 2018 UBKYRU · 2019 2AJUII · 2020 K7760H · 2021 FDMI5F.",
+        note: "CC BY 4.0. Datasets: 2012 doi:10.7910/DVN/B3NTZR · 2015 KTXHEW · 2016 doi:10.7910/DVN/NH5S2I · 2017 VNJAB1 · 2018 UBKYRU · 2019 2AJUII · 2020 K7760H · 2021 FDMI5F.",
         citation: "Voting and Election Science Team, Precinct-Level Election Results, 2016–2021, Harvard Dataverse (doi:10.7910/DVN/NH5S2I, VNJAB1, UBKYRU, 2AJUII, K7760H, FDMI5F). Licensed CC BY 4.0.",
       },
       {
@@ -343,14 +385,45 @@ export const SOURCE_GROUPS: SourceGroup[] = [
       },
       {
         name: "OpenElections — precinct files", url: "https://openelections.net/", kind: "project",
-        uses: [{ data: "Odd-year and missing contests MEDSL does not carry (Kentucky, Mississippi, New Jersey, Michigan Senate and others)", where: "scripts/precincts/split_openelections.py → build_results_medsl.py" }],
-        note: "Volunteer transcriptions of official returns, on GitHub. No licence published.",
+        uses: [
+          { data: "Odd-year and missing contests MEDSL does not carry (Kentucky, Mississippi, New Jersey, Michigan Senate and others)", where: "scripts/precincts/split_openelections.py → build_results_medsl.py" },
+          { data: "2012, 2014 and 2015 U.S. Senate, governor, U.S. House and legislature in the states with a statewide precinct file, placed on the 2024 precincts by precinct name (no boundaries of those years exist); president 2012 in Montana, North Dakota, South Dakota and Wyoming", where: "scripts/precincts/split_openelections.py → build_results_medsl.py 2012|2014|2015 · build_results_older.py prune" },
+        ],
+        note: "Volunteer transcriptions of official returns, on GitHub. No licence published. For 2012–2015 a contest is shown only if its statewide sum is within 3% of the certified two-party vote and at least 40% of its votes were placed on a 2024 precinct or its town by name; the rest is spread within the county and district and marked as an estimate.",
         citation: "Precinct returns from OpenElections (openelections.net).",
       },
       {
         name: "Statewide Database (UC Berkeley)", url: "https://statewidedatabase.org/", kind: "academic",
-        uses: [{ data: "California 2016–2022: Statement of Vote by SR precinct with that election's precinct shapes", where: "scripts/precincts/build_results_swdb.py" }],
+        uses: [{ data: "California 2012–2022 (even years): Statement of Vote by SR precinct with that election's precinct shapes", where: "scripts/precincts/build_results_swdb.py" }],
         citation: "California results and precinct shapes from the Statewide Database, Berkeley Law, University of California, Berkeley.",
+      },
+      {
+        name: "Dave's Redistricting App — 2012 president on 2020 voting districts", url: "https://github.com/dra2020/vtd_data", kind: "project",
+        uses: [{ data: "The 2012 presidential vote by precinct in 35 states: the package's E_12_PRES dataset (two-party votes on 2020 voting districts), scaled to each county's certified Democratic, Republican and other votes and moved onto the 2024 precincts", where: "scripts/precincts/build_results_older.py dra" }],
+        note: "CC BY-SA 4.0 with the added term \"you agree not to sell any of this data under any circumstances\". The package credits Ryne Rohla / Decision Desk HQ for the 2012 figures. Every value is an estimate (the votes were already moved once, from 2012 precincts to 2020 voting districts) and is marked so on the map. Before scaling, the median county was 0.1%–1% off the certified two-party vote.",
+        citation: "2012 presidential results by voting district from Dave's Redistricting (vtd_data; 2012 data by Ryne Rohla / Decision Desk HQ), CC BY-SA 4.0.",
+      },
+      {
+        name: "Texas Legislative Council — election data by voting district, 2012 and 2014", url: "https://data.capitol.texas.gov/dataset/historical_elections_2010s", kind: "official",
+        uses: [{ data: "Texas 2012 and 2014, every office, with the voting-district layer of the same election", where: "data-entry/precincts/raw/tlc/ → scripts/precincts/build_results_older.py tlc" }],
+        note: "CC BY. The Council's own compilation; it leaves out races with one major-party candidate, so those House and legislative districts have no precinct votes.",
+        citation: "Texas 2012 and 2014 results by voting district from the Texas Legislative Council.",
+      },
+      {
+        name: "MGGG States — precinct shapefiles with election results", publisher: "Metric Geometry and Gerrymandering Group", url: "https://github.com/mggg-states", kind: "academic",
+        uses: [{ data: "Delaware, Minnesota and Wisconsin 2012 and 2014: president, U.S. Senate, governor, U.S. House and legislature on the precincts (Wisconsin: wards) of the time", where: "data-entry/precincts/raw/mggg/ → scripts/precincts/build_results_older.py mggg" }],
+        note: "Open Database License. Legislature columns are checked against the certified district results: a district with transposed party columns is swapped, one more than 1% off is scaled, and votes from a special election are dropped (noted per state). The Vermont town file was tried and dropped (about 60% of the 2012 Democratic vote).",
+        citation: "Delaware, Minnesota and Wisconsin 2012–2014 precinct results from MGGG States (Metric Geometry and Gerrymandering Group), Open Database License.",
+      },
+      {
+        name: "Harvard Election Data Archive — precinct-level election data", publisher: "Harvard Dataverse", url: "https://dataverse.harvard.edu/dataverse/eda", kind: "academic",
+        uses: [
+          { data: "Alaska, Massachusetts, Vermont (by town) and District of Columbia 2012, placed on the 2024 precincts by name", where: "scripts/precincts/split_heda.py → build_results_medsl.py 2012 AK MA VT DC" },
+          { data: "2012 and 2014 contests OpenElections lacks (governor, Senate, U.S. House; legislature where the rows add up to the certified count)", where: "scripts/precincts/split_heda.py ST YEAR heda → build_results_medsl.py YEAR ST --variant heda" },
+          { data: "How a county divided between congressional districts split its vote in 16 Senate and governor races and 73 down-ballot races of 2012 and 2014; county results for 32 down-ballot races", where: "scripts/project2012/build-precinct-county-pieces.py → build-statewide-by-cd.py · build-statewide-2012-2015.py · build-statewide-districts-2012-2015.py" },
+        ],
+        note: "2002–2012: doi:10.7910/DVN/YN4TLR (Ansolabehere, Palmer and Lee), CC BY. 2014: doi:10.7910/DVN/B51MPX, CC0. Democratic, Republican and total votes only; no candidate names, no boundaries. A precinct that lies in several districts has a vote column for each, and is filed under every district it voted in.",
+        citation: "Stephen Ansolabehere, Maxwell Palmer and Amanda Lee, Precinct-Level Election Data, 2002–2012, Harvard Election Data Archive (doi:10.7910/DVN/YN4TLR); Precinct-Level Election Data, 2014 (doi:10.7910/DVN/B51MPX).",
       },
       {
         name: "State and county election offices — precinct returns and certified 2026 results", kind: "official",
@@ -380,7 +453,8 @@ export const SOURCE_GROUPS: SourceGroup[] = [
     sources: [
       {
         name: "Federal Election Commission — bulk data", url: "https://www.fec.gov/data/browse-data/?tab=bulk-data", kind: "official",
-        uses: [{ data: "House and Senate candidate-committee total receipts per cycle, 2016–2026 (webl / weball “all candidates” files; 2026 is the 2026-09-15 vintage)", where: "data-entry/fundraising_2016_2026.csv → data/fundraisingData.ts" }],
+        uses: [{ data: "House and Senate candidate-committee total receipts per cycle, 2016–2026 (webl / weball “all candidates” files; 2026 is the 2026-09-15 vintage)", where: "data-entry/fundraising_2016_2026.csv → data/fundraisingData.ts" },
+          { data: "The same for House 2012 and 2014 and Senate 2012–2014 (weball12, weball14): 1,695 nominees matched to a filer, 143 who never filed entered as $0", where: "scripts/project2012/build-fundraising-2012-2015.py → fundraising_2016_2026.csv" }],
         note: "Matched by name, then by FEC ID. Candidates file under legal names (Hinson as ARENHOLZ, Santos as DEVOLDER-SANTOS), and the bulk files drop some large committees (Kunce, Ivey) that have to be pulled by committee.",
       },
       {
@@ -394,7 +468,7 @@ export const SOURCE_GROUPS: SourceGroup[] = [
       {
         name: "FollowTheMoney", publisher: "National Institute on Money in Politics", url: "https://www.followthemoney.org/", kind: "project",
         uses: [{ data: "Governor total contributions through the 2024 cycle (77 races)", where: "scripts/fetch-governor-fundraising-ftm.py" }],
-        note: "Needs FTM_API_KEY. A candidate with zero records is a coverage gap, never $0.",
+        note: "Needs FTM_API_KEY. A candidate with zero records is a coverage gap, never $0. Governor rows for 2012–2015 are blank: the service refused every request in December 2026 (free call limit pending review).",
       },
       {
         name: "TransparencyUSA", url: "https://www.transparencyusa.org/", kind: "project",
@@ -433,8 +507,14 @@ export const SOURCE_GROUPS: SourceGroup[] = [
           { data: "Historical Senate, House and Governor polls 2018–2024 (6,698 polls) that the poll weight was fitted on", where: "scripts/build-race-polls-history.py → race_polls_history.csv" },
           { data: "Historical generic-ballot polls (4,832) behind the poll-aging test", where: "scripts/build-generic-ballot-history.py" },
           { data: "raw_polls.csv, the graded poll file through 2022, for pollster ratings", where: "scripts/build-pollster-graded-polls.py" },
+          { data: "The same file's Senate, governor and House polls of 2012–2016, shown on past race pages and in the polling-miss table (a race shows polls only if the file's result for that pairing is within 3 points of the page's)", where: "data-entry/pollster_graded_polls.csv → lib/racePollsHistory.ts" },
         ],
         note: "The live site now redirects; the Wayback copies are what download.",
+      },
+      {
+        name: "RealClearPolitics — polling averages, daily history", url: "https://www.realclearpolitics.com/epolls/other/generic_congressional_vote-2170.html", kind: "news",
+        uses: [{ data: "2012 and 2014: generic-ballot average on 15 September and on election day, Obama approval and direction of the country on the same days", where: "data-entry/national_environment_history.csv · data/popVoteData.ts · data/popVotePredictors.ts" }],
+        note: "Party identification for those two years is the mean of Gallup's individual polls begun July to September (Gallup's quarterly series starts in 2015).",
       },
       {
         name: "Pollster releases", kind: "news",

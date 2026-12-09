@@ -62,7 +62,7 @@ HAND = {
     ("WA", "David G Reichert"): "Dave Reichert", ("MA", "Edward J Markey"): "Ed Markey",
     ("OH", "James B Renacci"): "Jim Renacci", ("IL", "Jesse L Jackson Jr"): "Jesse Jackson Jr.",
     ("NV", "Joseph J Heck"): "Joe Heck", ("CA", "Linda T Sanchez"): "Linda Sánchez",
-    ("PA", "Michael F Doyle"): "Mike Doyle", ("ME", "Michael H Michaud"): "Mike Michaud",
+    ("PA", "Michael F Doyle"): "Michael Doyle", ("ME", "Michael H Michaud"): "Mike Michaud",
     ("CA", "Michael M Honda"): "Mike Honda", ("OH", "Michael R Turner"): "Mike Turner",
     ("NY", "Peter T King"): "Peter King", ("AZ", "Raul M Grijalva"): "Raúl Grijalva",
     ("ID", "Raul R Labrador"): "Raúl Labrador", ("NM", "Steven Pearce"): "Steve Pearce",

@@ -11,7 +11,7 @@
 import { calculateStateModel, IMPUTED_HOUSE_ROW_WEIGHT, IMPUTED_LEG_ROW_WEIGHT } from "@/lib/tplCompute";
 
 const ROW_DISCOUNT = process.env.TPL_ROW_DISCOUNT !== "off";
-import { TPL_GLOBAL_CONSTANTS as G, FORECAST_CONSTANTS as F } from "@/data/tplModelData";
+import { TPL_GLOBAL_CONSTANTS as G, FORECAST_CONSTANTS as F, TPL_FIT_WINDOW_YEARS } from "@/data/tplModelData";
 import { statesData } from "@/data/statesData";
 
 export const TYPES = ["P", "G", "S", "H", "L"] as const;
@@ -56,6 +56,10 @@ export interface Theta {
   // The rows' own discounts (Huber, imputed half weight) also scale their office's weight in the
   // year (aggregateYears since 2026-11-19). Absent = they only act within the office, as before.
   rowDiscount?: boolean;
+  // The fit window (TPL_FIT_WINDOW_YEARS, 2026-12-08): a fit through year M estimates lean, E and incumbency
+  // on the years from M + 1 − fitWindowYears; an earlier year gets only its own E, against those leans.
+  // Absent = every year on file is fitted together.
+  fitWindowYears?: number;
 }
 
 // The pre-calibration baseline the coordinate search starts from (kept verbatim
@@ -84,6 +88,7 @@ export const LIVE: Theta = {
   typeWMid: { ...G.RACE_TYPE_WEIGHTS_MIDTERM },
   betaShrink: 0, // β = 1 in every state
   rowDiscount: true,
+  fitWindowYears: process.env.TPL_FIT_FIRST_YEAR ? undefined : TPL_FIT_WINDOW_YEARS,
 };
 
 // The constants the 2026 forecast was locked with (per-state elasticity, one weight set), for
@@ -160,7 +165,9 @@ export interface Fit { E: Record<number, number>; beta: Record<string, number>; 
 export const envOf = (fit: Fit, type: string, year: number): number | null => (fit.E[year] == null ? null : fit.E[year] + (fit.d[`${type}${year}`] ?? 0));
 
 export function fitWindow(t: Theta, maxYear: number): Fit {
-  const src = panel.filter((r) => !r.imputed && r.value != null && r.year <= maxYear);
+  const all = panel.filter((r) => !r.imputed && r.value != null && r.year <= maxYear);
+  const fitFirst = t.fitWindowYears != null ? maxYear + 1 - t.fitWindowYears : -Infinity;
+  const src = all.filter((r) => r.year >= fitFirst);
   const typeCount: Record<string, number> = {};
   for (const r of src) { const k = `${r.abbr}:${r.year}:${r.type}`; typeCount[k] = (typeCount[k] ?? 0) + 1; }
   // Incumbency: fixed entries are used as-is; null entries (S/G) are estimated each
@@ -224,6 +231,24 @@ export function fitWindow(t: Theta, maxYear: number): Fit {
       if (den > 0) inc[type] = num / den;
     }
     for (const r of rows) r.adj = r.raw - r.incSign * (inc[r.type] ?? 0);
+  }
+  // Years before the fit window: an environment each, against the leans just fitted (getTplFit does the same).
+  const early = all.filter((r) => r.year < fitFirst && lean[r.abbr] != null);
+  const earlyCount: Record<string, number> = {};
+  for (const r of early) { const k = `${r.abbr}:${r.year}:${r.type}`; earlyCount[k] = (earlyCount[k] ?? 0) + 1; }
+  for (const y of [...new Set(early.map((r) => r.year))]) {
+    const yr = early.filter((r) => r.year === y).map((r) => ({
+      abbr: r.abbr,
+      adj: r.value! + incPts(inc, r.type, r.incumbent, r.incumbentAppointed) + ffPts(t, r.ffGapPct),
+      base: (typeWFor(t, r.year)[r.type] ?? 0.05) / earlyCount[`${r.abbr}:${r.year}:${r.type}`],
+    }));
+    let e = 0;
+    for (let it = 0; it < 4; it += 1) {
+      let num = 0, den = 0;
+      for (const r of yr) { const res = r.adj - lean[r.abbr] - e; const w = r.base * (Math.abs(res) <= t.huberC ? 1 : t.huberC / Math.abs(res)); num += w * (r.adj - lean[r.abbr]); den += w; }
+      e = den > 0 ? (num / den) * (yr.length / (yr.length + t.sparseK)) : 0;
+    }
+    E[y] = e;
   }
   return { E, beta, lean, inc, d };
 }

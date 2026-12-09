@@ -10,6 +10,12 @@ sidecar data-entry/statewide_by_cd_2012_2015/methods.csv says how each race was 
                              to the statewide result. Where only whole-number percentages are published, the
                              county-built share is held within half a point of the printed figure.
   statewide                  one-district states: the statewide result.
+  counties + precinct votes  a county divided between districts is split by the contest's OWN vote in each piece,
+                             summed from precinct returns that name each precinct's district (Harvard Election
+                             Data Archive; scripts/project2012/build-precinct-county-pieces.py). Used for a county
+                             when at least 90% of its precinct vote names a district that the county's piece
+                             table has and each piece's size is within 5 points of the fitted presidential piece; other divided counties fall back to the rule below. The OK and SC 2014
+                             Senate specials use the split of the regular Senate race held the same day.
   counties + top of ticket   everything else. A county in one district counts whole (county files from Phase 2).
                              A county divided between districts is split, party by party, in proportion to the 2012
                              presidential vote in each piece (scripts/project2012/build-pres-2012-county-pieces.py).
@@ -96,22 +102,54 @@ def districts_of(shares):
     return out
 
 
-def estimate(counties, shares, districts):
-    """district -> [dem, rep, total, votes from divided counties]; counties with no piece table are reported."""
-    out = {d: [0.0, 0.0, 0.0, 0.0] for d in districts}
+def estimate(counties, shares, districts, own=None):
+    """district -> [dem, rep, total, votes from divided counties split by the presidential vote, votes split by
+    the contest's own precinct vote]; counties with no piece table are reported."""
+    out = {d: [0.0, 0.0, 0.0, 0.0, 0.0] for d in districts}
     lost = []
     for fips, v in counties.items():
         pieces = shares.get(fips)
         if not pieces:
             lost.append(fips)
             continue
+        mine = (own or {}).get(fips) if len(pieces) > 1 else None
+        # The contest's own split is trusted only where it puts about as much of the county's vote in each
+        # district as the fitted presidential pieces do: a larger gap means precincts filed under the wrong district.
+        if mine and {p[0] for p in mine} <= {p[0] for p in pieces} and all(
+                abs(dict((p[0], p[3]) for p in mine).get(q[0], 0.0) - q[3]) <= SIZE_GAP_MAX for q in pieces):
+            pieces, slot = mine, 4
+        else:
+            slot = 3
         for d, sd, sr, stot in pieces:
             out[d][0] += v[0] * sd
             out[d][1] += v[1] * sr
             out[d][2] += v[2] * stot
-            if len(pieces) > 1:
-                out[d][3] += v[2] * stot
+            if len(pieces) > 1 or slot == 4:
+                out[d][slot] += v[2] * stot
     return out, lost
+
+
+KNOWN_MIN = 0.9
+SIZE_GAP_MAX = 0.05
+
+
+def load_precinct_pieces():
+    """(year, state, archive office code) -> {county: [(district, dem share, rep share, total share)]}."""
+    out = collections.defaultdict(lambda: collections.defaultdict(list))
+    path = os.path.join(SRC, "precinct_pieces.csv")
+    if not os.path.exists(path):
+        return out
+    for r in csv.DictReader(open(path, encoding="utf-8")):
+        if float(r["known"]) >= KNOWN_MIN:
+            out[(int(r["year"]), r["state"], r["office"])][r["county_fips"]].append((int(r["district"]), num(r["dem"]), num(r["rep"]), num(r["total"])))
+    done = {}
+    for key, by_county in out.items():
+        done[key] = {}
+        for fips, pieces in by_county.items():
+            sums = [sum(p[i] for p in pieces) for i in (1, 2, 3)]
+            if sums[2] > 0:
+                done[key][fips] = [(p[0], *[(p[i + 1] / sums[i]) if sums[i] else p[3] / sums[2] for i in range(3)]) for p in pieces]
+    return done
 
 
 def load_published():
@@ -138,6 +176,8 @@ def main():
     ref = statewide_rows()
     races = county_races()
     pub = load_published()
+    ppieces = load_precinct_pieces()
+    errors_own = []
     header = None
     old = []
     for r in csv.DictReader(open(HSR, encoding="utf-8")):
@@ -179,8 +219,19 @@ def main():
             continue
         counties = races.get(key)
         est = None
+        code = "USS" if office == "S" else "GOV"
+        own = ppieces.get((year, st, code))
+        proxy = False
+        if office == "S" and special and st in ("OK", "SC") and year == 2014:  # the archive holds the regular race only
+            proxy = True
+        elif office == "S" and special and st not in ("HI",):  # MA and NJ 2013: no precinct file
+            own = None
+        elif (st, year) in (("WI", 2012), ("LA", 2014), ("LA", 2015)):  # the recall and the runoffs are other elections
+            own = None
+        est_top = None
         if counties:
-            est, lost = estimate(counties, shares, districts)
+            est_top, _ = estimate(counties, shares, districts)
+            est, lost = estimate(counties, shares, districts, own)
             if lost:
                 notes.append(f"{year} {st} {label}: counties with no piece table {lost[:5]}")
         p = pub.get((year, st, label)) or (pub.get((year, st, label.replace(" (Runoff)", ""))) if "Runoff" in label else None)
@@ -205,21 +256,25 @@ def main():
                         pd_, pr = float(p[d]["dem_pct"]), float(p[d]["rep_pct"])
                     else:
                         continue
-                    e = est[d]
+                    e = est_top[d]
                     if pd_ + pr > 0 and e[0] + e[1] > 0:
                         errors.append((abs(100 * (pr - pd_) / (pr + pd_) - 100 * (e[1] - e[0]) / (e[1] + e[0])), year, st, label, d, 100 * e[3] / e[2] if e[2] else 0))
+                    e2 = est[d]
+                    if own and pd_ + pr > 0 and e2[0] + e2[1] > 0 and (p[d]["dem_votes"] and p[d]["rep_votes"]):
+                        errors_own.append((abs(100 * (pr - pd_) / (pr + pd_) - 100 * (e2[1] - e2[0]) / (e2[1] + e2[0])),
+                                           abs(100 * (pr - pd_) / (pr + pd_) - 100 * (e[1] - e[0]) / (e[1] + e[0])), year, st, label, d))
         if use_pub is True:
             for d in districts:
                 # Sources define the total differently (with or without blanks and write-ins); the county-built
                 # total is the one that adds up to the statewide figure.
-                total = round(est[d][2]) if est else num(p[d]["total_votes"])
+                total = round(est_top[d][2]) if est_top else num(p[d]["total_votes"])
                 emit(year, st, label, d, num(p[d]["dem_votes"]), num(p[d]["rep_votes"]), total, "published", 0, p[d]["source"])
         elif use_pub == "pct":
             # Whole-number percentages with no vote counts: the true share lies within half a point of the
             # printed figure, so the county-built share is kept where it agrees and pulled to the edge of that
             # band where it does not. Vote counts follow from the county-built total.
             for d in districts:
-                e = est[d]
+                e = est_top[d]
                 held = []
                 for i, col in ((0, "dem_pct"), (1, "rep_pct")):
                     printed = float(p[d][col])
@@ -231,9 +286,15 @@ def main():
             sums = [sum(est[d][i] for d in districts) for i in range(3)]
             if any(abs(sums[i] - want[i]) > max(50, 0.01 * want[i]) for i in (0, 1)):
                 notes.append(f"{year} {st} {label}: county-built sums D {sums[0]:,.0f} R {sums[1]:,.0f} vs statewide D {want[0]:,} R {want[1]:,}")
+            used_own = own and sum(est[d][4] for d in districts) > 0
             for d in districts:
                 e = est[d]
-                emit(year, st, label, d, e[0], e[1], e[2], "counties + top of ticket", 100 * e[3] / e[2] if e[2] else 0, "county results; divided counties split by the 2012 presidential vote")
+                if used_own:
+                    what = "the regular Senate race's precinct vote that day" if proxy else "the contest's own precinct vote"
+                    emit(year, st, label, d, e[0], e[1], e[2], "counties + precinct votes", 100 * e[3] / e[2] if e[2] else 0,
+                         f"county results; divided counties split by {what} (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district")
+                else:
+                    emit(year, st, label, d, e[0], e[1], e[2], "counties + top of ticket", 100 * e[3] / e[2] if e[2] else 0, "county results; divided counties split by the 2012 presidential vote")
         else:
             notes.append(f"{year} {st} {label}: NOT BUILT (no county results, no published figures)")
 
@@ -242,6 +303,13 @@ def main():
     print(f"{len(new)} rows; races by method: {dict(races_by_method)}")
     for n in notes:
         print("  " + n)
+    if errors_own:
+        a = [e[0] for e in errors_own]; b = [e[1] for e in errors_own]
+        print(f"precinct split vs published, {len(a)} districts with vote counts: mean {statistics.mean(a):.2f}, median {statistics.median(a):.2f}, "
+              f"90th {sorted(a)[int(0.9 * len(a))]:.2f}, worst {max(a):.2f}   (top-of-ticket split on the same districts: mean {statistics.mean(b):.2f}, "
+              f"median {statistics.median(b):.2f}, 90th {sorted(b)[int(0.9 * len(b))]:.2f}, worst {max(b):.2f})")
+        for e in sorted(errors_own, reverse=True)[:8]:
+            print(f"    {e[2]} {e[3]} {e[4]} district {e[5]}: precinct split off {e[0]:.2f}, top-of-ticket off {e[1]:.2f}")
     if errors:
         gaps = sorted(e[0] for e in errors)
         split = sorted(e[0] for e in errors if e[5] > 5)

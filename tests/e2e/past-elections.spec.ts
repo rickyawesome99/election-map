@@ -47,7 +47,10 @@ test("presidential state pages render with electoral votes, and Maine lists its 
   await expect(page.getByText("Polls missed by")).toBeVisible();
   await page.goto("/president/me/2020");
   await expect(page.getByText(/ME-02: R\+/)).toBeVisible();
-  const missing = await page.goto("/president/pa/2012");
+  // Presidential pages reach back to 2012 (Project 2012); 2008 is before the first year on file.
+  await page.goto("/president/pa/2012");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Obama");
+  const missing = await page.goto("/president/pa/2008");
   expect(missing?.status()).toBe(404);
 });
 

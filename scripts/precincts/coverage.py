@@ -17,7 +17,7 @@ COVERAGE = ROOT / "data" / "precincts" / "coverage.json"
 RECONCILE_TOL = 0.005
 
 
-def update_cells(st: str, year: int, n: int, sums: dict[str, dict], truth: dict, explained: dict | None = None, suspect: dict | None = None) -> str:
+def update_cells(st: str, year: int, n: int, sums: dict[str, dict], truth: dict, explained: dict | None = None, suspect: dict | None = None, remarks: dict | None = None) -> str:
     # Builders for different years run side by side: one at a time through the read-change-write.
     lock = open(COVERAGE.with_suffix(".lock"), "w")
     fcntl.flock(lock, fcntl.LOCK_EX)
@@ -44,6 +44,8 @@ def update_cells(st: str, year: int, n: int, sums: dict[str, dict], truth: dict,
             cell["note"] = note
             if (st, office) in (explained or {}):
                 cell["status"] = "explained"
+        if "note" not in cell and (remarks or {}).get((st, office)):
+            cell["note"] = remarks[(st, office)]  # how the figures were made; kept whatever the status
         ycell[office] = cell
         line.append(f"{office}:{'ok' if cell['status'] == 'reconciled' else cell['status'].upper() + ' ' + format(cell.get('diffD', float('nan')) * 100, '+.1f') + '/' + format(cell.get('diffR', float('nan')) * 100, '+.1f')}")
     cov["generated"] = dt.date.today().isoformat()

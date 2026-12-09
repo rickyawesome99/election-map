@@ -83,6 +83,42 @@ def judge(race, tot):
     return ("ok" if d <= OK_TOL else "check" if d <= CHECK_TOL else "off"), wp
 
 
+def top_of_ticket():
+    """(state, year) -> the largest vote total among that year's presidential, Senate and governor races on the site."""
+    out = {}
+    for name in ("president_past_results.csv", "senate_past_results.csv", "governor_past_results.csv"):
+        for r in csv.DictReader(open(ROOT / "data-entry" / name, newline="")):
+            try:
+                t = int(str(r["total_votes"]).replace(",", ""))
+            except ValueError:
+                continue
+            k = (r["state_abbr"], int(r["year"]))
+            out[k] = max(out.get(k, 0), t)
+    return out
+
+
+TURNOUT_MAX = 1.15   # a down-ballot race cannot draw this many times the top of the ticket
+
+
+def turnout_guard(race, found, counties, tot, ref):
+    """A source can hold every vote two or three times (precinct rows beside a county total row, or one row per
+    vote type beside their sum): the shares are right and the counts are not. With no researched count to test
+    against (2016+ research is shares only), the total is compared with the state's top-of-ticket turnout that
+    year. Over TURNOUT_MAX of it: if at least nine counties in ten have a winner count that is a multiple of k and the total divided by k
+    fits, the counts are divided by k; otherwise the source is refused. Returns (counties, tot, verdict or None)."""
+    if not ref or tot["t"] <= TURNOUT_MAX * ref:
+        return counties, tot, None
+    for k in (2, 3, 4):
+        vals = [w for w, _, _ in counties.values() if w > 0]
+        exact = sum(1 for v in vals if v % k == 0)
+        if vals and exact >= 0.9 * len(vals) and tot["t"] / k <= TURNOUT_MAX * ref:
+            counties = {f: (round(w / k), round(r / k), round(o / k)) for f, (w, r, o) in counties.items()}
+            tot = Counter(w=sum(c[0] for c in counties.values()), r=sum(c[1] for c in counties.values()), t=sum(sum(c) for c in counties.values()))
+            found.detail += f"; each county's count is in the source {k} times and is divided by {k}" + (f" ({len(vals) - exact} counties are not an exact multiple and are rounded)" if exact < len(vals) else "")
+            return counties, tot, None
+    return counties, tot, "inflated"
+
+
 def main():
     args = sys.argv[1:]
     want_state = {a for a in args if a.isalpha()}
@@ -95,6 +131,7 @@ def main():
     # back, and researched vote counts in place of rounded shares); their rows are carried over untouched.
     races = [r for r in tracked_races() if r.year >= 2016 and (not want_state or r.state in want_state) and (not want_year or r.year in want_year)]
     early = {name: [x for x in csv.DictReader(open(OUT / name, newline="")) if int(x["year"]) < 2016] for name in ("statewide_races.csv", "statewide_county_results.csv")}
+    turnout = top_of_ticket()
     race_rows, county_rows, log = [], [], []
     for race in sorted(races, key=lambda r: (r.state, r.seat_id, r.year, r.special)):
         tried, chosen = [], None
@@ -105,7 +142,10 @@ def main():
             if not found:
                 tried.append(f"{name}: not found"); continue
             counties, tot = tally(race, found)
+            counties, tot, refused = turnout_guard(race, found, counties, tot, turnout.get((race.state, race.year)))
             verdict, wp = judge(race, tot)
+            if refused and verdict in ("ok", "check"):
+                verdict = refused
             n_expected = counties_in_state.get(state_fips.get(race.state, ""), 0)
             # A source that covers only part of the state can match the statewide share by accident.
             if verdict in ("ok", "check") and n_expected and len(counties) < 0.95 * n_expected:

@@ -18,7 +18,7 @@ export default function StateLegPublic() {
   return (
     <>
       <Chapter id="scope" kicker="Legislative atlas" title="Every state legislative seat"
-        intro={<>The state legislature pages show every district in every chamber: who represents it, every general election since 2016 with the candidates&rsquo; names, how it voted for president on each map it has existed on, who lives there, and how its lines have changed. They also carry a {2026} projection for every seat on the ballot.</>}>
+        intro={<>The state legislature pages show every district in every chamber: who represents it, every general election since 2012 with the candidates&rsquo; names, how it voted for president on each map it has existed on, who lives there, and how its lines have changed. They also carry a {2026} projection for every seat on the ballot.</>}>
         <KeyFigures items={[
           { value: seatsUp.toLocaleString(), label: "seats on the 2026 ballot" },
           { value: chambers.length, label: "chambers projected" },

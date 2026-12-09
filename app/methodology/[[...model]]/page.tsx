@@ -1,6 +1,5 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { electionYear } from "@/data/forecastData";
 import ForecastPublic from "@/components/methodology-public/ForecastPublic";
 import { StateTplPublic, DistrictTplPublic, CountyTplPublic, LegTplPublic } from "@/components/methodology-public/TplPublic";
 import WarPublic from "@/components/methodology-public/WarPublic";

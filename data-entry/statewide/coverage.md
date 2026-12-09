@@ -34,7 +34,7 @@ By source: medsl 402, civicapi 118, openelections 77, wikipedia 36, research 23,
 
 - ar-auditor-of-state-2022 (Dennis Milligan R 66.8): medsl: not found; civicapi: not found; la_sos: not found; openelections: check, 73/75 counties, winner 67.0% vs 66.8; wikipedia: not found
 - id-controller-2022 (Brandon Woolf R 69.5): medsl: check, 43/44 counties, winner 69.5% vs 69.5; civicapi: not found; la_sos: not found; openelections: not found; wikipedia: not found
-- in-attorney-general-2016 (Curtis Hill R 62.3): medsl: check, 92/92 counties, winner 60.0% vs 62.3; civicapi: not found; la_sos: not found; openelections: check, 92/92 counties, winner 61.0% vs 62.3; wikipedia: not found
+- in-attorney-general-2016 (Curtis Hill R 62.3): medsl: check, 92/92 counties, winner 60.0% vs 62.3; civicapi: not found; la_sos: not found; openelections: inflated, 92/92 counties, winner 61.0% vs 62.3; wikipedia: not found
 - in-auditor-of-state-2018 (Tera Klutz R 55.5): medsl: check, 91/92 counties, winner 54.5% vs 55.5; civicapi: not found; la_sos: not found; openelections: off, 28/92 counties, winner 64.5% vs 55.5; wikipedia: not found
 - in-secretary-of-state-2018 (Connie Lawson R 56.2): medsl: check, 91/92 counties, winner 55.2% vs 56.2; civicapi: not found; la_sos: not found; openelections: off, 28/92 counties, winner 64.8% vs 56.2; wikipedia: not found
 - in-superintendent-of-public-instruction-2016 (Jennifer McCormick R 53.4): medsl: check, 89/92 counties, winner 53.2% vs 53.4; civicapi: not found; la_sos: not found; openelections: off, 23/92 counties, winner 60.9% vs 53.4; wikipedia: not found

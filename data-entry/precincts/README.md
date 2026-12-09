@@ -33,3 +33,11 @@ Everything else about a precinct (district assignments per era, population, flag
 
 Credit lines required by sources (keep /sources in step): Redistricting Data Hub boundaries →
 "This map was created using data from the Redistricting Data Hub."
+
+## 2012–2015
+
+Partial, and rougher than 2016 on: no national precinct file with boundaries exists for those years. Sources,
+run order and the rules for dropping weak contests are in `docs/PROJECT_2012_SOURCES.md` ("Precinct results for
+2012–2015"). Builders: `build_results_swdb.py`, `build_results_vest.py`, `build_results_older.py` (dra, tlc,
+mggg, prune, seed), and the by-name route `split_openelections.py` / `split_heda.py` → `build_results_medsl.py`.
+Raw inputs: `raw/swdb`, `raw/vest/2012|2015`, `raw/tlc`, `raw/mggg`, `raw/heda`, `raw/openelections`.

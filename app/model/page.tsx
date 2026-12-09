@@ -1,4 +1,4 @@
-import { electionYear, presPastResults } from "@/data/forecastData";
+import { presPastResults } from "@/data/forecastData";
 import { TplHub } from "@/components/tpl/TplHub";
 import { TplGeoProvider } from "@/components/tpl/TplGeo";
 import { HeaderMethodLink } from "@/components/tpl/HeaderMethodLink";

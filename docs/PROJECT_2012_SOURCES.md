@@ -223,10 +223,10 @@ Run order:
 2. `python3 scripts/project2012/build-statewide-by-cd.py --report --write` → 1,471 rows for 2012–2015 in `data-entry/house_statewide_results.csv` and `statewide_by_cd_2012_2015/methods.csv` (method, share estimated, source per row; `lib/statewideRaces.ts` reads it).
 3. `node data-entry/build.js`.
 
-Methods (175 race-states):
+Methods (175 race-states; counts as of the 2026-12-08 gap pass, see "Gap pass" at the end of this file):
 - **published** (126): president 2012 from The Downballot; Senate and governor from `statewide_by_cd_2012_2015/published.csv` (Daily Kos Elections workbooks; official reports for CA, NY and TX 2014; Connecticut Statement of Vote). 17 of these are published only as whole-number percentages (Wikipedia tables): there the county-built share is held within half a point of the printed figure and vote counts come from the county-built total.
 - **statewide** (26): one-district states.
-- **counties + top of ticket** (23): county results, divided counties split party by party in proportion to the fitted 2012 presidential pieces. These are 2012 Senate MD, MS; 2014 Senate AL, GA, IL, NC, NE, OK, OR, RI, SC and the HI, OK, SC specials; 2014 governor GA, HI, MD, NE, OK, OR, RI, SC, TN.
+- **counties + precinct votes** (16) and **counties + top of ticket** (7; before the gap pass all 23 were top of ticket): county results, divided counties split party by party in proportion to the fitted 2012 presidential pieces. These are 2012 Senate MD, MS; 2014 Senate AL, GA, IL, NC, NE, OK, OR, RI, SC and the HI, OK, SC specials; 2014 governor GA, HI, MD, NE, OK, OR, RI, SC, TN.
 
 Measured error of the county method, against every published district (862): two-party margin mean 1.0, median 0.5, 90th percentile 2.6, worst 9.6 (districts wholly inside large divided counties: Los Angeles, New York City, northern New Jersey, Boston). Read the 23 estimated races with that in mind.
 
@@ -276,7 +276,7 @@ Appointed incumbents (`R*` / `D*`): Heller NV 2012, Schatz HI 2014 special, Scot
 ### Environment and popular vote
 
 - `data-entry/national_environment_history.csv` rows for 2012 and 2014 (generic ballot and approval read from the RealClearPolitics daily series; raw files were in the session scratchpad). `node data-entry/build-national-environment.js`. Model readers skip years they have no entry for, so the rows are inert until Phase 7.
-- Every-seat-contested House vote (lib/genericBallotPopularVote.ts): 2012 and 2014 use the 2012 presidential vote on the 2012 lines (`pres_by_cd_downballot/pres_by_cd_2012_lines.csv`). 2012: raw D+1.1, contested D+2.3, imputed D+2.8. 2014: raw R+5.7, contested R+6.3, imputed R+4.3.
+- Every-seat-contested House vote (lib/genericBallotPopularVote.ts): 2012 and 2014 use the 2012 presidential vote on the 2012 lines (`pres_by_cd_downballot/pres_by_cd_2012_lines.csv`). 2012: raw D+1.1, contested D+2.2, imputed D+2.7 (D+2.8 until Phase 7 read the third-party stand-ins and Louisiana's November vote). 2014: raw R+5.7, contested R+6.3, imputed R+4.3.
 - `data/popVoteData.ts`: president 2012, House 2012/2014, Senate 2012/2014, governors 2012–2015, Obama approval. Totals from the Wikipedia infoboxes.
 - `data/popVotePredictors.ts`: 2012 and 2014 are in `popVotePredictorYearsEarly`, NOT in the array the popular-vote analysis fits, because that page's text describes five elections. Gallup party ID for those two years is derived from quarterly figures (±0.5).
 
@@ -303,8 +303,210 @@ Sources, tried in this order: Louisiana Secretary of State; a state board file i
 
 THE COUNT TEST. A source is accepted only if the winner's count is within 5% of the researched canvass (1.5% for a clean "ok"). Shares alone passed files that held every vote two or three times (IA, KY, DE, OR, WY and partly TX, MS, KS, NE, AL, NV). The builder picks one OpenElections file set per day instead of adding them, and divides when every county is an exact multiple.
 
-Result: 232 races. 173 have county rows (152 OpenElections, 9 state file, 6 Louisiana, 6 Wikipedia); 21 of those are "check" (count 1.5–5% off or a county short). 59 have the statewide canvass only: AL 2012 (1) and 2014 (8), CO 2012 (1), CT 2014 (4, fusion lines), DE (4), ID 2014 (5), KS 2014 (4), MD 2014 (2), MO 2012 (4) and 2014 (1), NV 2014 (1), NY 2014 (1), RI 2014 (4), SD 2012 (1), UT (4), VT 2012 (2), WV 2012 (5), and seven Oklahoma races with no vote. District rows: 1,787 for 180 races.
+After the gap pass 206 races have county rows and 26 the canvass only (see "Gap pass"). Before it: 232 races. 173 have county rows (152 OpenElections, 9 state file, 6 Louisiana, 6 Wikipedia); 21 of those are "check" (count 1.5–5% off or a county short). 59 have the statewide canvass only: AL 2012 (1) and 2014 (8), CO 2012 (1), CT 2014 (4, fusion lines), DE (4), ID 2014 (5), KS 2014 (4), MD 2014 (2), MO 2012 (4) and 2014 (1), NV 2014 (1), NY 2014 (1), RI 2014 (4), SD 2012 (1), UT (4), VT 2012 (2), WV 2012 (5), and seven Oklahoma races with no vote. District rows: 1,787 for 180 races.
 
 Seat labels: specials on the Texas Railroad Commission and South Dakota PUC carry the seat's regular cycle (`SEAT_LABEL` in the merge script).
 
-Found and NOT fixed (2016+ data, outside this project): 16 down-ballot races show vote totals 1.5–3 times the real turnout with correct shares: AZ attorney general / secretary of state / treasurer 2022, ID attorney general / controller 2022, five MS 2019 races, OR secretary of state 2020, three OR 2024 races, SC agriculture commissioner and comptroller 2022.
+Found here and fixed in Phase 9 (see that section): 16 down-ballot races of 2019–2024 showed vote totals 1.5–3 times the real turnout with correct shares: AZ attorney general / secretary of state / treasurer 2022, ID attorney general / controller 2022, five MS 2019 races, OR secretary of state 2020, three OR 2024 races, SC agriculture commissioner and comptroller 2022.
+
+## Phase 7: TPL backfill (2026-12-08)
+
+2012–2015 now feed State, District and County TPL. Legislative-district TPL is untouched (no figure moves). The frozen 2026 forecast passes its check. The full account, with numbers, is the 2026-12-08 entry in `data/methodologyChangelog.ts`; the internal Methodology tabs (State TPL "Fit window", District TPL) describe the rules.
+
+### What was built
+
+- `TPL_FIRST_YEAR = 2012` (data/tplModelData.ts): one constant behind every former 2016 floor in lib/tplCompute.ts. `TPL_FIRST_YEAR=2016` in the environment reproduces the model as it was, to the last digit.
+- **Fit window** (`TPL_FIT_WINDOW_YEARS = 10`, `TPL_FIT_FIRST_YEAR = 2016`): lean per state, E, incumbency and the neutral point are fitted on 2016–2026 only. Years before the window get an environment of their own against those leans and enter TPL at their recency weight. Reason: fitted on all fourteen years the model scored worse (tracking backtest 2.22 → 2.32 president, 3.33 → 3.56 House), Senate incumbency rose 3.6 → 5.1, and every lean moved 0.3 toward D through the neutral point. `TPL_FIT_FIRST_YEAR=2012` runs that version. The harness mirror is `fitWindowYears` in scripts/tplWindowFit.ts.
+- **2012 president on today's congressional lines**: `python3 scripts/project2012/build-pres-2012-on-current-lines.py --test | --write` → `data-entry/pres_2012_on_current_lines.csv`, `data/districtPres2012.ts`. An estimate: the precinct-built 2016 margin on today's lines less the 2012 → 2016 swing of the district's counties (`data-entry/county_district_shares_2026.csv` × the county's 2016 vote). Tested where the answer is known: 2016 from 2020 mean error 1.27 (median 0.66, worst CA-52 11.8); 2020 from 2024 mean 1.13. Rerun if the 2026 county shares or the county presidential file change.
+- **Boundary shift for 2012 and 2014 House races** (`boundaryStripFor`): 2012 president on the 2012 map (house_statewide_results.csv) against the estimate above; 2014 also uses the 2016 neighbour on the 2016 map except in FL, NC, VA.
+- **Louisiana**: `20121106.xlsx` and `20141104.xlsx` added to `data-entry/la-sos-results/`; `python3 scripts/build-la-house-november-party-vote.py` now covers 2012–2024.
+- **Third-party stand-ins**: `data-entry/build.js` reads any trailing party tag; a tag other than D or R becomes "I". 43 rows of 2012 / 2014 changed, none later.
+- **WAR held back**: `WAR_FIRST_YEAR = 2016` in lib/tplCompute.ts. Phase 8 lowers it. The state WAR anchor's presidential average is limited to the fit window, because the fitted lean is.
+- Validation: `npx tsx --conditions=react-server scripts/forwardBacktest.ts --conditional --emit` now scores 2016 too (House on the 2016 map) → `data/tplValidation.ts`. `scripts/tplBacktest.ts` passes.
+- Snapshot tool for before / after reports: `npx tsx --conditions=react-server scripts/project2012/tpl-snapshot.ts out.json [--leg]`.
+- Pages: TPL matrix, TPL over time, National environment, year lens (2012, 2014) and the year-page environment tiles pick the years up with no page code changed, apart from `LENS_YEARS`.
+
+### What moved
+
+State TPL median 0.09, largest 0.27. District TPL median 0.15, largest 0.63. County TPL median 0.22, largest 1.44 (Starr TX). Legislative districts 0. WAR table: same 5,746 rows, largest 0.32.
+
+### Known limits
+
+- Governor rows 2012–2015 have no money strip (FollowTheMoney blocked, Phase 6).
+- Early-year environments are measured against 2016–2026 leans, so the average state's drift since then is inside them (common to every state, about 2% of the weight).
+- The 2012 district estimate is weakest inside big divided counties (Los Angeles, San Diego, Harris, Cook).
+- `data/forecastCalibration.ts` not regenerated (documents the locked forecast). methodologySources entries are Phase 9.
+
+## Phase 8: WAR for 2012–2015 (2026-12-08)
+
+Floors: `WAR_FIRST_YEAR` (lib/tplCompute.ts), `LEG_WAR_FIRST_YEAR` (lib/stateLegWar.ts), `CANDIDATE_INDEX_FIRST_YEAR` (lib/stateLegCandidateIndex.ts) are 2012. Each reads an environment variable of the same name; `=2016` restores the old tables.
+
+### Baselines without precincts
+
+| Table | 2012–2015 baseline | Data |
+|---|---|---|
+| Senate, governor, president | unchanged: the state's own vote that year without the race | statewide rows |
+| U.S. House | the district's own vote from the site's President / Senate / governor by congressional district on that year's lines (`districtOwnYearFromSite`). 2012 whole; 2014 at most (S + G) ÷ L = half. Rows estimated from county returns for more than 25% of a district are left out | `data/statewideByCdEstimated.ts` ← `scripts/project2012/build-statewide-by-cd-estimated.py` ← Phase 3 `methods.csv` |
+| Legislature | the seat's own vote from Daily Kos Elections' results by legislative district: President, Senate, governor, U.S. House (one-seat states). No other-chamber figure. Modelled part: 2012 and 2016 presidential on the race's lines, interpolated | `data/stateLegBallot2012.ts`, `data/stateLegPres2012ByEra.ts` |
+
+### Sources
+
+- **Daily Kos Elections, "Statewide Results by LD (public)"**, Google Sheets `1YZRfFiCDBEYB7M18fDGLH8IrmyMQGdQKqpOu9lLvmdo` (linked from the-downballot.com/data). Each tab exported as CSV (`export?format=csv&gid=…`), named `<ST>_house.csv` / `_senate.csv` / `_legislative.csv`. The downloaded tabs are in `data-entry/state-leg-ballot-2012-2015-source/` (94 files, 2.4 MB); the parsed result is `data-entry/state-leg-ballot-2012-2015.json`. Parser: `python3 -I scripts/project2012/build-state-leg-ballot-2012-2015.py data-entry/state-leg-ballot-2012-2015-source --write`. A contest is kept only if its districts sum to the certified statewide result within 3% for both parties. Not in the workbook: Alabama, Maryland and Mississippi 2012 president; the 2012-election lines of KY, ME, MT, PA and the Texas House (their tabs are "2014-present").
+- **Dave's Redistricting 2020-VTD packages** (`E_12_PRES`), overlaid on each era's lines by `scripts/project2012/build-state-leg-pres-2012-by-era.py ALL` then `--emit` (43 states; AK DE MT ND SD VT WY packages carry no 2012 vote). Its "Total" for 2012 is the two-party vote, so margins are scaled by the state's certified two-party share. Separate from `stateLegPresByEra` on purpose: that file feeds legislative TPL and must not move. Arkansas's newest package holds no GeoJSON; the script steps back a version.
+- Check of one against the other: `npx tsx scripts/project2012/check-leg-pres-2012.ts` (median difference 0.29, 90th percentile 1.55; Connecticut House, Maine House 2014 and Nebraska average over 2 points).
+- Only Montana's 2012 lines have neither source; those races read the 2016 vote as before.
+
+### Identity
+
+- Federal: `scripts/project2012/audit-war-identity-2012.ts` lists same-surname candidates in a state with different WAR keys. 15 spellings added to `SAME_PERSON_IN_STATE`; PA-14 2012/2014 respelled "Michael Doyle" at the source (a Republican Mike Doyle ran in PA-12 in 2022). Left apart, unverified: MD Dave Wallace (MD-08 2014) and David Wallace (MD-02 2026).
+- Legislative: `python3 scripts/build-state-leg-seat-links.py AK FL GA KY ME MT PA TX NH` (links for the 2012-era maps; additions only), then the audit. 45 review pairs researched; rulings in `data/stateLegCandidateIdentityOverrides.ts` (23 joined, 17 held apart). The five pairs left open were ruled in Phase 9: IA Joshua Herbert, NH Douglas Grant, NY Robert Goodman and RI Rufus Bailey Jr. are one person each; GA Gregory Williams is two. The audit lists no review rows. SD Koch settled: two people.
+- Legislative ↔ federal name joins: all 393 reviewed in Phase 9 (`data-entry/war-cross-links-review.csv`, produced by `scripts/audit-war-cross-links.ts`). 391 are one person; Robert Garcia (CA) and Robert Williams (SC) are not and are in `CROSS_DIFFERENT_PEOPLE`. 81 of the 391 were accepted without an individual look-up.
+
+### Run order after a change
+
+`npm run candidate-pages` → `npm run war-cross` → `npx tsx --conditions=react-server scripts/stateLegWarTest.ts --emit` → `npm run candidate-pages` → restart the dev server. Before/after tools: `scripts/project2012/model-snapshot.ts`, `scripts/project2012/leg-war-snapshot.ts`.
+
+### Results and limits
+
+- Federal table 5,746 → 7,562 rows; legislative 39,156 → 50,922. Existing rows keep their Expected (federal: within 0.25, from the money model's larger sample); their WAR moves only through longer records.
+- Weaker than later years, by the same-seat test (neither candidate the same; lower is better): House 0.17 → 0.25 with the new years in, legislature 0.26 → 0.30. 2014 is the weak year in both tables: little or no own-year figure below the top of the ticket.
+- A race with one name on the ballot is not scored (Sessions 2014).
+- Crossover between the tables weakened (slope 0.14 → 0.09). `WAR_CROSS_K` refitted in Phase 9: Senate and governor 0.35 → 0.20, House stays 0.05.
+- Governor money 2012–2015 still blank (Phase 6), so those governor rows carry no money term.
+
+## Phase 9: close-out (2026-12-08)
+
+- **Sources page**: `data/methodologySources.ts` carries every source above (new entries: MIT U.S. House file, Algara & Amlani, 2012/2014 state canvasses, the 113th Congress county relationship file, Daily Kos Elections by legislative district, RealClearPolitics daily history; amended: Wikipedia, OpenElections, Louisiana SoS, The Downballot, Klarner, Dave's Redistricting, Ballotpedia/NCSL, Census boundary files, TIGER, FEC, FollowTheMoney, the 538 archive). The public `/sources` page reads the same list.
+- **Wording**: "since 2016" → 2012 on race, state and legislature page descriptions, the analysis index, statewide offices and two TPL explainers. Left at 2016 where it is still true (precincts, turnout, the forecast's training years, legislative-district TPL, redistricting history, the generic-ballot page).
+- **Legislative identity**: the five open pairs ruled (four joined, Georgia's Gregory Williams split). Audit: no review rows.
+- **Cross-table joins**: `npx tsx --conditions=react-server scripts/audit-war-cross-links.ts` lists every join; the reviewed list is `data-entry/war-cross-links-review.csv` (391 same person, 2 different, now in `CROSS_DIFFERENT_PEOPLE`).
+- **`WAR_CROSS_K`**: Senate and governor 0.35 → 0.20, House 0.05 unchanged. Six federal rows move over a point (largest 2.8), no legislative row over 0.31. Changelog entry of the day.
+- **Down-ballot turnout guard** (`turnout_guard` in `scripts/statewide/build_results.py`): a source total over 1.15 times the state's top-of-ticket turnout is divided by 2, 3 or 4 when at least nine counties in ten have a winner count that is an exact multiple and the divided total fits; otherwise the source is refused (`inflated`). It fixed the 16 races listed under Phase 6 (AZ, ID, OR, SC by 2; MS 2019 by 3) in `statewide_races.csv`, `statewide_county_results.csv` and, after `npm run statewide-districts`, `statewide_district_results.csv`. No other race changed. Shares were already right; only the counts moved. NOTE for shell loops: `build_results.py "AZ 2022"` as one quoted argument runs the FULL rebuild and writes; pass state and year as two arguments for a filtered dry run.
+- **Tests**: Playwright against the dev server, one worker. Two tests updated for the new years (`/president/pa/2012` now renders, 2008 is the 404; the popular-vote inputs table has 8 rows). Two failures predate the project and were left: `forecast-derived.spec.ts` "race page shows the derived probability" and `pollster-ratings.spec.ts` "race polls table shows the house-effect adjustment" look for a forecast card and an adjusted-polls table that race pages no longer show since the post-election redesign.
+- **Lint**: six unused `electionYear` imports removed (not from this project). 0 errors, 0 warnings.
+
+
+## Precinct results for 2012–2015 (started 2026-12-08)
+
+Scope set by the user: 2012 president first, then any other 2012–2015 race whose precinct data is readily
+available. Everything is placed on the 2024 precinct layer like the later years. No model reads these years:
+`scripts/buildStateLegBallot.ts` and `scripts/buildDistrictBallot.ts` keep their own 2016+ year lists, so
+legislative WAR for 2012–2015 still uses the Daily Kos figures.
+
+| Source | What | Command |
+|---|---|---|
+| Statewide Database | California 2012, 2014: every office, that election's own precinct shapes | `python3 scripts/precincts/build_results_swdb.py 2012 2014` |
+| VEST | Florida, Kansas 2012 (president; FL Senate); Virginia 2015 legislature | `build_results_vest.py 2012 FL KS` · `2015 VA` |
+| Texas Legislative Council | Texas 2012, 2014: every office on that election's voting districts. Unopposed races are not in the file | `build_results_older.py tlc` |
+| MGGG States | Delaware, Minnesota, Wisconsin 2012 and 2014 incl. legislature | `build_results_older.py mggg` |
+| Dave's Redistricting `E_12_PRES` | 2012 president in the other 35 states with a package: two-party votes on 2020 voting districts, scaled per county to certified D, R and other | `build_results_older.py dra` |
+| OpenElections | 2012 president in MT ND PA SD WY; other offices 2012/2014/2015 wherever a statewide precinct file passed the checks. Placed by precinct NAME on the 2024 precincts | `split_openelections.py ST YEAR` → `build_results_medsl.py YEAR ST [--only ...]` |
+| Harvard Election Data Archive | AK, VT (towns), DC, MA 2012 (MA: president, Senate, U.S. House). 2014 (doi B51MPX, CC0): the contests OpenElections lacks, in 22 states | `split_heda.py ST 2012` → `build_results_medsl.py 2012 ST`; 2014: `split_heda.py ST 2014 heda` → `build_results_medsl.py 2014 ST --variant heda --only OFFICES` |
+
+Run order for a full rebuild: swdb, vest, `older dra`, `older mggg`, `older tlc`, the by-name states, then
+`build_results_older.py prune` and `build_results_older.py seed`. The dra pass must come before mggg/tlc (they
+replace its president figures for MN, WI and TX). Restart the dev server afterwards: it caches coverage.json.
+
+Rules:
+- `prune` drops a by-name contest whose statewide sum is more than 3% of the two-party vote from certified, or
+  with under 40% of its votes placed on a precinct or its town by name. The cell goes back to "missing" with a note.
+- Dave's Redistricting figures are written with `est` = 100 for every precinct (already moved once by the source).
+- MGGG legislature columns are fitted to the certified district results (`fit_legislature`): transposed party
+  columns swapped (DE SD16, HD30 2012), a party over 1% off scaled (DE SD8 2012), specials dropped (WI SD33 2012).
+- The truth loader (`build_results_2024.load_truth`) now covers 2012–2015; Alaska 2012 president comes from the
+  statewide certified row because the county file has no Alaska rows for that year.
+- ND 2012: precinct names are matched by their four-digit code within the county.
+- Pennsylvania 2012/2014 (OpenElections copy of the Department of State file, no header line) and Oklahoma
+  (vote columns by mode; six-digit precinct number) are matched by precinct code. Oklahoma 2014 files both Senate
+  seats under one office: Lankford, Johnson and Beard are the special.
+- Harvard archive rows carry no candidate names. A precinct that lies in several districts of an office has one
+  district column and one set of vote columns per district (`ld`, `ld2`, … beside `g2014_STH_dv`, `g2014_STH_dv2`,
+  …): the reader writes each pair as its own line (2026-12-08; before that it read only the first pair and left
+  the district blank, which is why AL, GA House, NC and SC legislatures fell short). `d2v`, `r3v` are a party's
+  further candidates in a multi-member district: added to the party's line for a legislature. North Carolina's
+  12th U.S. House column in 2014 adds the regular and the special election and is halved (`SUMMED_CONTESTS`). Other reader fixes:
+  Iowa 2014 figures are multiplied by the contest's number of candidate lines (divided back out by the common
+  divisor per contest); South Carolina has a "Totals:" row per county; Delaware writes election district before
+  representative district; Maine's county column is wrong on statewide rows (county taken from the town);
+  Maryland counties are the State Board's numbers.
+
+Result (2026-12-08, after the format fixes and the Harvard 2014 pass): president 2012 in all 51. Other offices
+matching or near certified: 2012 Senate 20 of 33, governor 7 of 12, U.S. House 25 of 50, state Senate 20 of 43,
+state House 21 of 43; 2014 Senate 28 of 32 (and Oklahoma's special), governor 32 of 35, U.S. House 37 of 50,
+state Senate 27 of 42, state House 27 of 45; 2015 Mississippi (loaded, 1–3% off) and Virginia's legislature.
+Harvard 2014 contests dropped by `prune`: all of Maryland (early and absentee votes are not in precinct rows,
+10–14% short), Connecticut (town rows, 2024 precincts are polling places) and North Dakota (precinct names do
+not match), and the multi-member or split-precinct legislatures (AL, GA House, ME, NC, NH House, NV Senate,
+SC House, SD House, VT, WV House), plus U.S. House in AL, ME (district 2 absent), SC and VA. Nothing for 2013 (New Jersey has municipal returns only; Virginia 2013
+needs the state's historical database).
+
+Harvard 2012 pass (same day): `split_heda.py ST 2012 heda` for every 2012 contest still missing. 2012 now stands
+at Senate 26 of 33, governor 10 of 12, U.S. House 39 of 50, state Senate 25 of 43, state House 23 of 43. The 2012
+files name columns differently (vtd, precinct_name, ed, town); the reader maps them. Dropped: Connecticut (towns),
+Maryland (17–19% short), Kansas U.S. House, Maine Senate (King, an independent, has no column), NE and NM U.S.
+House, SC legislature, NC House.
+
+Per-district columns pass (2026-12-08, later): every Harvard-sourced or missing 2012/2014 contest rebuilt with the
+reader above. 2012: state Senate 25 → 26 of 43, state House 23 → 25 (GA and NC now match to the vote; SC Senate and
+ME House added). 2014: U.S. House 37 → 38 of 50, state Senate 27 → 30 of 42, state House 27 → 35 of 45 (new: AL
+both chambers, GA House, IA House match, ME both, NC both and U.S. House to the vote, NH House, NV House, SC House,
+SD both, WV House). 37 states now have a legislative chamber for 2012 or 2014. Still dropped: SC House 2012
+(3% short), AL and VA U.S. House 2014, NV Senate 2014, VT legislature 2014, and the Maryland, Connecticut and
+North Dakota files as before.
+
+Not done yet: Massachusetts 2012 legislature (the OpenElections file triple-counts and codes districts by
+abbreviation); per-county OpenElections states (KY, CT, CA); the other MGGG files (MD, MA, NC, PA, NH, ME, LA 2015),
+which would replace estimated president figures with ones on real 2012 lines; Louisiana 2014/2015 (primary and
+runoff); Virginia 2013; filling Texas's unopposed districts. Licence: Dave's Redistricting forbids sale, so the
+35-state president layer cannot go into paid work as it stands.
+
+
+## Gap pass: by-district and down-ballot rows from precinct returns (2026-12-08)
+
+The Harvard Election Data Archive precinct files (downloaded for the precinct map, `data-entry/precincts/raw/heda/`)
+name each precinct's county and congressional district. Two builders now use that.
+
+Run order:
+1. `python3 scripts/project2012/build-precinct-county-pieces.py --write` → `statewide_by_cd_2012_2015/precinct_pieces.csv`
+   (contest × county × district) and `precinct_county_totals.csv` (contest × county). Needs the raw archive files.
+2. `python3 scripts/project2012/convert-statewide-state-files.py` → `data-entry/statewide/raw/state_files/` for
+   Missouri 2012/2014 and Kansas 2014 (from the OpenElections precinct files; gitignored like the rest of `raw/`).
+3. `python3 scripts/project2012/build-statewide-by-cd.py --report | --write`, `node data-entry/build.js`,
+   `python3 scripts/project2012/build-statewide-by-cd-estimated.py`.
+4. `python3 scripts/project2012/build-statewide-2012-2015.py --write`, then `build-statewide-districts-2012-2015.py --write`.
+5. The WAR chain of Phase 8 ("Run order after a change").
+
+Senate and governor by congressional district:
+- 16 of the 23 county-estimated races now split a divided county by the contest's own precinct vote (method
+  `counties + precinct votes`): 2012 Senate MD, MS; 2014 Senate AL, GA, IL, NC, RI, SC, the HI special and the SC
+  special (by the regular race's split); 2014 governor GA, HI, MD, RI, SC, TN.
+- A county keeps the presidential split when under 90% of its precinct vote names a district (`KNOWN_MIN`) or a
+  piece's size is more than 5 points from the fitted presidential piece (`SIZE_GAP_MAX`; without it Alabama's and
+  Connecticut's files put precincts in the wrong district).
+- Measured on 339 published districts: two-party margin mean 0.19, median 0.00, 90th percentile 0.57, against
+  0.69 / 0.33 / 1.90 for the presidential split on the same districts.
+- 2026-12-08, later: a precinct row that names several districts is divided between them by its U.S. House vote in
+  each (the file's per-district House columns) instead of equally. Same 16 races; error on 341 published districts
+  mean 0.15, median 0.00, 90th percentile 0.40 (presidential split 0.68 / 0.33 / 1.88). 65 Senate/governor rows move
+  (mean 0.5; largest NC-04 and NC-13 Senate 2014, 4.6 and 4.3) and 391 down-ballot rows (mean 0.3; largest Ohio 2014
+  attorney general in OH-03, 3.3). House WAR: 31 rows over 0.1, 3 over a point (Holding 2.4, Price 1.6, Butterfield 1.4).
+- Still top of ticket: NE and OK 2014 (the files leave the district blank on many rows), OR 2014 (not in the archive).
+- Published rows are unchanged. 116 rows moved (mean 0.9, largest IL-03 Senate 2014, 4.5). House WAR 2014: 26 rows
+  move over a point (changelog entry of the day). TPL does not move.
+
+Down-ballot statewide offices:
+- New county source `heda` (archive precinct returns summed by county, same count test): 27 ok, 5 check. Alabama
+  2014 (4), Connecticut attorney general, Delaware (4), Idaho (4), Nevada controller, Rhode Island (3), Vermont
+  2012 (2), West Virginia 2012 (5) and others the earlier sources had as "check".
+- Missouri 2012 (4) and 2014 auditor, Kansas 2014 (4): the OpenElections precinct files equal the canvass once
+  read properly (Kansas holds two transcriptions; St. Louis County and City share a name the county map drops).
+- Canvass only now: 26 (was 59). With a count: AL agriculture 2014 and three uncontested AL races, AL PSC president
+  2012, CO regent 2012, CT comptroller / secretary / treasurer 2014 (archive leaves out fusion lines), ID controller
+  (unopposed), MD attorney general and comptroller 2014 (archive has no early or absentee vote), NY comptroller 2014,
+  RI treasurer 2014 (no Republican), SD PUC 2012, four Utah races. Seven Oklahoma races had no vote.
+- District rows: 1,909 (was 1,787). 73 races use the precinct split, 92 the presidential split, 42 are one-district.
+  729 existing rows moved, mean 1.1; the largest are Cook County districts (IL-03 attorney general 12.4), where the
+  down-ballot vote does not follow the presidential one.
+
+Checked and still missing: Columbia, Ouachita and Union counties, Arkansas, 2012 U.S. House (absent from the archive
+too); Alaska by borough; governor fundraising (FollowTheMoney).

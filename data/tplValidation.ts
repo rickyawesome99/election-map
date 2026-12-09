@@ -4,8 +4,9 @@
 // year's environment supplied exactly (one number per office) and the race's own terms added. Each figure is the
 // mean leftover in points; the pres* columns run the same equation with the last presidential margin in place of TPL.
 export const TPL_VALIDATION = {
-  "generatedAt": "2026-11-24",
+  "generatedAt": "2026-12-08",
   "years": [
+    2016,
     2018,
     2020,
     2022,
@@ -14,90 +15,120 @@ export const TPL_VALIDATION = {
   ],
   "rows": [
     {
+      "year": 2016,
+      "office": "Senate",
+      "n": 33,
+      "environment": -1.71,
+      "tplAlone": 9.13,
+      "tplFull": 5.43,
+      "presAlone": 8.67,
+      "presFull": 6.58
+    },
+    {
+      "year": 2016,
+      "office": "Governor",
+      "n": 12,
+      "environment": 0.18,
+      "tplAlone": 12.5,
+      "tplFull": 13.31,
+      "presAlone": 14.31,
+      "presFull": 15.5
+    },
+    {
+      "year": 2016,
+      "office": "House",
+      "n": 375,
+      "environment": 0.99,
+      "tplAlone": 9.24,
+      "tplFull": 7.04,
+      "presAlone": 10.36,
+      "presFull": 8.19
+    },
+    {
       "year": 2018,
       "office": "Senate",
       "n": 34,
-      "environment": -8.25,
-      "tplAlone": 6.46,
-      "tplFull": 5.39,
+      "environment": -2.96,
+      "tplAlone": 5.61,
+      "tplFull": 4.87,
       "presAlone": 6.68,
-      "presFull": 5.48
+      "presFull": 5.6
     },
     {
       "year": 2018,
       "office": "Governor",
       "n": 36,
-      "environment": -5.65,
-      "tplAlone": 10.63,
-      "tplFull": 9.23,
+      "environment": -4.01,
+      "tplAlone": 9.94,
+      "tplFull": 7.74,
       "presAlone": 10.54,
-      "presFull": 9.15
+      "presFull": 7.9
     },
     {
       "year": 2018,
       "office": "House",
       "n": 411,
-      "environment": -7.05,
-      "tplAlone": 5.21,
-      "tplFull": 4.94,
+      "environment": -6.95,
+      "tplAlone": 5.29,
+      "tplFull": 4.91,
       "presAlone": 6.1,
-      "presFull": 5.83
+      "presFull": 5.8
     },
     {
       "year": 2020,
       "office": "Senate",
       "n": 33,
-      "environment": -0.43,
-      "tplAlone": 5.12,
-      "tplFull": 4.32,
+      "environment": -0.42,
+      "tplAlone": 5.43,
+      "tplFull": 4.33,
       "presAlone": 4.63,
-      "presFull": 4.13
+      "presFull": 4.04
     },
     {
       "year": 2020,
       "office": "Governor",
       "n": 11,
-      "environment": 5.01,
-      "tplAlone": 12.77,
-      "tplFull": 7.98,
+      "environment": 5.5,
+      "tplAlone": 13.22,
+      "tplFull": 7.55,
       "presAlone": 14.58,
-      "presFull": 10.11
+      "presFull": 10.38
     },
     {
       "year": 2020,
       "office": "House",
       "n": 419,
-      "environment": 1.53,
-      "tplAlone": 5.89,
-      "tplFull": 4.81,
+      "environment": 0.94,
+      "tplAlone": 5.92,
+      "tplFull": 4.82,
       "presAlone": 5.57,
-      "presFull": 4.95
+      "presFull": 4.96
     },
     {
       "year": 2022,
       "office": "Senate",
-      "n": 33,
-      "environment": 1.75,
-      "tplAlone": 5.64,
-      "tplFull": 4.59,
-      "presAlone": 5.44,
-      "presFull": 4.91
+      "n": 32,
+      "environment": 2.79,
+      "tplAlone": 5.2,
+      "tplFull": 4.76,
+      "presAlone": 4.94,
+      "presFull": 5.45
     },
     {
       "year": 2022,
       "office": "Governor",
       "n": 36,
-      "environment": 4.52,
-      "tplAlone": 9.49,
-      "tplFull": 6.42,
+      "environment": 3.76,
+      "tplAlone": 9.55,
+      "tplFull": 6.43,
       "presAlone": 9.13,
-      "presFull": 5.88
+      "presFull": 6.11
     },
     {
       "year": 2022,
       "office": "House",
       "n": 209,
-      "environment": 1.43,
+      "environment": 1.3,
       "tplAlone": 4.24,
       "tplFull": 4.3,
       "presAlone": 4.12,
@@ -107,27 +138,27 @@ export const TPL_VALIDATION = {
       "year": 2024,
       "office": "Senate",
       "n": 33,
-      "environment": 3.38,
-      "tplAlone": 4.71,
-      "tplFull": 2.78,
+      "environment": 3.82,
+      "tplAlone": 4.7,
+      "tplFull": 2.7,
       "presAlone": 4.66,
-      "presFull": 2.62
+      "presFull": 2.85
     },
     {
       "year": 2024,
       "office": "Governor",
       "n": 11,
-      "environment": 4.29,
-      "tplAlone": 12.09,
-      "tplFull": 6.98,
+      "environment": 4.03,
+      "tplAlone": 12.15,
+      "tplFull": 7,
       "presAlone": 13.37,
-      "presFull": 7.34
+      "presFull": 7.76
     },
     {
       "year": 2024,
       "office": "House",
       "n": 245,
-      "environment": 3.04,
+      "environment": 2.44,
       "tplAlone": 4.16,
       "tplFull": 3.39,
       "presAlone": 4.07,
@@ -137,63 +168,63 @@ export const TPL_VALIDATION = {
       "year": 2026,
       "office": "Senate",
       "n": 31,
-      "environment": -14.07,
-      "tplAlone": 4.55,
-      "tplFull": 5.07,
-      "presAlone": 4.87,
-      "presFull": 5.66
+      "environment": -13.34,
+      "tplAlone": 4.58,
+      "tplFull": 4.88,
+      "presAlone": 4.88,
+      "presFull": 5.45
     },
     {
       "year": 2026,
       "office": "Governor",
       "n": 36,
-      "environment": -11.04,
-      "tplAlone": 7.89,
-      "tplFull": 7.02,
+      "environment": -10.16,
+      "tplAlone": 7.9,
+      "tplFull": 7.03,
       "presAlone": 8.38,
-      "presFull": 7.38
+      "presFull": 7.4
     },
     {
       "year": 2026,
       "office": "House",
       "n": 416,
       "environment": -12.53,
-      "tplAlone": 4.49,
-      "tplFull": 5.09,
-      "presAlone": 4.97,
+      "tplAlone": 4.5,
+      "tplFull": 5.1,
+      "presAlone": 4.98,
       "presFull": 5.4
     }
   ],
   "pooled": [
     {
       "office": "Senate",
-      "n": 164,
-      "years": 5,
-      "tplAlone": 5.31,
-      "tplFull": 4.43,
-      "presAlone": 5.27,
-      "presFull": 4.55,
-      "tplBetterIn": 3
+      "n": 196,
+      "years": 6,
+      "tplAlone": 5.79,
+      "tplFull": 4.49,
+      "presAlone": 5.76,
+      "presFull": 4.99,
+      "tplBetterIn": 5
     },
     {
       "office": "Governor",
-      "n": 130,
-      "years": 5,
-      "tplAlone": 9.86,
-      "tplFull": 7.54,
-      "presAlone": 10.13,
-      "presFull": 7.68,
-      "tplBetterIn": 3
+      "n": 142,
+      "years": 6,
+      "tplAlone": 9.97,
+      "tplFull": 7.63,
+      "presAlone": 10.49,
+      "presFull": 8.14,
+      "tplBetterIn": 5
     },
     {
       "office": "House",
-      "n": 1700,
-      "years": 5,
-      "tplAlone": 4.93,
-      "tplFull": 4.64,
-      "presAlone": 5.16,
-      "presFull": 4.98,
-      "tplBetterIn": 4
+      "n": 2075,
+      "years": 6,
+      "tplAlone": 5.73,
+      "tplFull": 5.07,
+      "presAlone": 6.1,
+      "presFull": 5.56,
+      "tplBetterIn": 5
     }
   ]
 };

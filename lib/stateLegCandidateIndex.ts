@@ -17,7 +17,7 @@ import { indexByNormalizedKey, lookupByDistrictCode, normalizeDistrictKey } from
 import { nameConflict, parseName, type ParsedName } from "./stateLegCandidateIdentity";
 
 /**
- * One page per person who stood in a state legislative general election 2016–2026 (or sits in a
+ * One page per person who stood in a state legislative general election 2012–2026 (or sits in a
  * chamber today), built from the atlas's candidate lists the way lib/candidateIndex.ts builds the
  * federal pages. Served at /candidates/[slug] alongside them: a state legislator who later ran for
  * Congress gets ONE page with both records (the two indexes are joined on name and state by the
@@ -135,12 +135,11 @@ type Person = {
 const STATE_BY_ABBR = new Map(statesData.map((s) => [s.abbr, s]));
 
 /**
- * First election year that feeds candidate pages, and through them legislative WAR's person records. The
- * 2012–2015 district results are on file (Project 2012) but their candidates have not been through the
- * same-person review, so they join in that project's WAR phase; lower this there together with
- * LEG_WAR_FIRST_YEAR in lib/stateLegWar.ts.
+ * First election year that feeds candidate pages, and through them legislative WAR's person records: 2012 since
+ * 2026-12-08 (Project 2012), after the 2012–2015 names went through the same-person review. Keep it equal to
+ * LEG_WAR_FIRST_YEAR in lib/stateLegWar.ts. CANDIDATE_INDEX_FIRST_YEAR=2016 in the environment restores the old index.
  */
-export const CANDIDATE_INDEX_FIRST_YEAR = 2016;
+export const CANDIDATE_INDEX_FIRST_YEAR = process.env.CANDIDATE_INDEX_FIRST_YEAR != null ? Number(process.env.CANDIDATE_INDEX_FIRST_YEAR) : 2012;
 
 function eraLabelFor(abbr: string, chamber: Chamber, year: number): { era: string; label: string } {
   const map = stateLegHistoricalMaps[abbr]?.[chamber] ?? {};

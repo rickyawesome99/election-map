@@ -916,7 +916,7 @@ function partyLabelOf(label: string): string | undefined {
   return PARTY_LABEL[label] ?? label;
 }
 function statewideSourceLabel(source: string): string {
-  return source === "medsl" ? "MIT Election Lab precinct returns, summed by county" : source === "civicapi" ? "official counts via civicAPI" : source === "wikipedia" ? "state canvass via Wikipedia" : source === "openelections" ? "county returns via OpenElections" : source === "la_sos" ? "Louisiana Secretary of State" : source === "state" ? "state election board returns, summed by county" : source;
+  return source === "medsl" ? "MIT Election Lab precinct returns, summed by county" : source === "civicapi" ? "official counts via civicAPI" : source === "wikipedia" ? "state canvass via Wikipedia" : source === "openelections" ? "county returns via OpenElections" : source === "la_sos" ? "Louisiana Secretary of State" : source === "state" ? "state election board returns, summed by county" : source === "heda" ? "precinct returns from the Harvard Election Data Archive, summed by county" : source;
 }
 
 // ── The state's ballot ────────────────────────────────────────────────────────

@@ -75,7 +75,7 @@ function Panel({ predictor, outcome, cycle, years, target, onTip }: {
       <div className="flex items-baseline justify-between gap-2 pb-1">
         <div className="text-[11px] font-bold uppercase tracking-wider" style={{ color: "var(--app-text-muted)" }}>{spec.label}</div>
         {fit && !fit.borrowedSlope && fit.r != null && <div className="text-[11px] tabular-nums" style={{ color: "var(--app-text-very-muted)" }}>r = {fit.r.toFixed(2)} · n = {fit.n}</div>}
-        {fit && fit.borrowedSlope && <div className="text-[11px]" style={{ color: "var(--app-text-very-muted)" }}>n = {fit.n} · all-five slope, centered on these</div>}
+        {fit && fit.borrowedSlope && <div className="text-[11px]" style={{ color: "var(--app-text-very-muted)" }}>n = {fit.n} · all-seven slope, centered on these</div>}
       </div>
       <svg viewBox={`0 0 ${W} ${H}`} className="block w-full" role="img"
         aria-label={`${spec.label} against the ${outSpec.label.toLowerCase()}: ${all.map((p) => `${p.year} ${fmtSigned(p.x)} → ${fmtSigned(p.y)}`).join("; ")}.`}>
@@ -167,7 +167,7 @@ export default function PopVotePredictorCharts({ years, target }: { years: PopVo
           onChange={(o) => { setOutcome(o); if (o === "president" && cycle === "midterm") setCycle("all"); }} />
         {/* No midterm has a presidential vote, so that filter only exists for the House outcome. */}
         <Segmented label="Elections" value={cycle}
-          options={outcome === "house" ? [["all", "All five"], ["midterm", "Midterms"], ["presidential", "Presidential years"]] : [["all", "All three"], ["presidential", "Presidential years"]]}
+          options={outcome === "house" ? [["all", "All seven"], ["midterm", "Midterms"], ["presidential", "Presidential years"]] : [["all", "All four"], ["presidential", "Presidential years"]]}
           onChange={setCycle} />
         <div className="flex items-center gap-3 text-[11px]" style={{ color: "var(--app-text-muted)" }}>
           <span className="inline-flex items-center gap-1"><span className="inline-block h-2.5 w-2.5 rounded-full" style={{ background: "var(--app-text-primary)" }} /> Midterm</span>

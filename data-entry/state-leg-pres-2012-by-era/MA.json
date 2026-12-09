@@ -1,0 +1,2014 @@
+{
+ "house": {
+  "2020": {
+   "10th Bristol": {
+    "demPct": 58.8,
+    "demVotes": 12424,
+    "margin": -17.6,
+    "othVotes": 0,
+    "repPct": 41.2,
+    "repVotes": 8700,
+    "splitPct": 23.5,
+    "totalVotes": 21124
+   },
+   "10th Essex": {
+    "demPct": 74.2,
+    "demVotes": 10651,
+    "margin": -48.4,
+    "othVotes": 0,
+    "repPct": 25.8,
+    "repVotes": 3697,
+    "splitPct": 51.3,
+    "totalVotes": 14348
+   },
+   "10th Hampden": {
+    "demPct": 89.9,
+    "demVotes": 10991,
+    "margin": -79.8,
+    "othVotes": 0,
+    "repPct": 10.1,
+    "repVotes": 1237,
+    "splitPct": 71.3,
+    "totalVotes": 12228
+   },
+   "10th Middlesex": {
+    "demPct": 68.2,
+    "demVotes": 10902,
+    "margin": -36.4,
+    "othVotes": 0,
+    "repPct": 31.8,
+    "repVotes": 5074,
+    "splitPct": 82.9,
+    "totalVotes": 15976
+   },
+   "10th Norfolk": {
+    "demPct": 50.7,
+    "demVotes": 11896,
+    "margin": -1.4,
+    "othVotes": 0,
+    "repPct": 49.3,
+    "repVotes": 11560,
+    "splitPct": 8.1,
+    "totalVotes": 23456
+   },
+   "10th Plymouth": {
+    "demPct": 62.5,
+    "demVotes": 11274,
+    "margin": -25.0,
+    "othVotes": 0,
+    "repPct": 37.5,
+    "repVotes": 6773,
+    "splitPct": 51.2,
+    "totalVotes": 18047
+   },
+   "10th Suffolk": {
+    "demPct": 64.9,
+    "demVotes": 13667,
+    "margin": -29.8,
+    "othVotes": 0,
+    "repPct": 35.1,
+    "repVotes": 7403,
+    "splitPct": 59.4,
+    "totalVotes": 21070
+   },
+   "10th Worcester": {
+    "demPct": 52.9,
+    "demVotes": 10403,
+    "margin": -5.8,
+    "othVotes": 0,
+    "repPct": 47.1,
+    "repVotes": 9246,
+    "splitPct": 10.3,
+    "totalVotes": 19649
+   },
+   "11th Bristol": {
+    "demPct": 67.7,
+    "demVotes": 10330,
+    "margin": -35.4,
+    "othVotes": 0,
+    "repPct": 32.3,
+    "repVotes": 4920,
+    "splitPct": 42.3,
+    "totalVotes": 15250
+   },
+   "11th Essex": {
+    "demPct": 73.2,
+    "demVotes": 10353,
+    "margin": -46.4,
+    "othVotes": 0,
+    "repPct": 26.8,
+    "repVotes": 3796,
+    "splitPct": 48.9,
+    "totalVotes": 14149
+   },
+   "11th Hampden": {
+    "demPct": 87.7,
+    "demVotes": 12368,
+    "margin": -75.4,
+    "othVotes": 0,
+    "repPct": 12.3,
+    "repVotes": 1738,
+    "splitPct": 56.9,
+    "totalVotes": 14106
+   },
+   "11th Middlesex": {
+    "demPct": 73.3,
+    "demVotes": 14433,
+    "margin": -46.6,
+    "othVotes": 0,
+    "repPct": 26.7,
+    "repVotes": 5269,
+    "splitPct": 69.3,
+    "totalVotes": 19702
+   },
+   "11th Norfolk": {
+    "demPct": 53.3,
+    "demVotes": 13297,
+    "margin": -6.6,
+    "othVotes": 0,
+    "repPct": 46.7,
+    "repVotes": 11637,
+    "splitPct": 40.5,
+    "totalVotes": 24934
+   },
+   "11th Plymouth": {
+    "demPct": 58.0,
+    "demVotes": 11018,
+    "margin": -16.0,
+    "othVotes": 0,
+    "repPct": 42.0,
+    "repVotes": 7992,
+    "splitPct": 32.1,
+    "totalVotes": 19010
+   },
+   "11th Suffolk": {
+    "demPct": 94.2,
+    "demVotes": 16549,
+    "margin": -88.4,
+    "othVotes": 0,
+    "repPct": 5.8,
+    "repVotes": 1018,
+    "splitPct": 78.2,
+    "totalVotes": 17567
+   },
+   "11th Worcester": {
+    "demPct": 53.9,
+    "demVotes": 11536,
+    "margin": -7.8,
+    "othVotes": 0,
+    "repPct": 46.1,
+    "repVotes": 9886,
+    "splitPct": 26.9,
+    "totalVotes": 21422
+   },
+   "12th Bristol": {
+    "demPct": 48.4,
+    "demVotes": 8597,
+    "margin": 3.2,
+    "othVotes": 0,
+    "repPct": 51.6,
+    "repVotes": 9164,
+    "splitPct": 65.3,
+    "totalVotes": 17761
+   },
+   "12th Essex": {
+    "demPct": 58.8,
+    "demVotes": 11021,
+    "margin": -17.6,
+    "othVotes": 0,
+    "repPct": 41.2,
+    "repVotes": 7720,
+    "splitPct": 47.2,
+    "totalVotes": 18741
+   },
+   "12th Hampden": {
+    "demPct": 57.0,
+    "demVotes": 11459,
+    "margin": -14.0,
+    "othVotes": 0,
+    "repPct": 43.0,
+    "repVotes": 8644,
+    "splitPct": 50.1,
+    "totalVotes": 20103
+   },
+   "12th Middlesex": {
+    "demPct": 72.3,
+    "demVotes": 14928,
+    "margin": -44.6,
+    "othVotes": 0,
+    "repPct": 27.7,
+    "repVotes": 5713,
+    "splitPct": 72.7,
+    "totalVotes": 20641
+   },
+   "12th Norfolk": {
+    "demPct": 53.2,
+    "demVotes": 11672,
+    "margin": -6.4,
+    "othVotes": 0,
+    "repPct": 46.8,
+    "repVotes": 10288,
+    "splitPct": 49.9,
+    "totalVotes": 21960
+   },
+   "12th Plymouth": {
+    "demPct": 48.0,
+    "demVotes": 10908,
+    "margin": 4.0,
+    "othVotes": 0,
+    "repPct": 52.0,
+    "repVotes": 11804,
+    "splitPct": 45.9,
+    "totalVotes": 22712
+   },
+   "12th Suffolk": {
+    "demPct": 88.4,
+    "demVotes": 16904,
+    "margin": -76.8,
+    "othVotes": 0,
+    "repPct": 11.6,
+    "repVotes": 2214,
+    "splitPct": 64.0,
+    "totalVotes": 19118
+   },
+   "12th Worcester": {
+    "demPct": 52.0,
+    "demVotes": 11165,
+    "margin": -4.0,
+    "othVotes": 0,
+    "repPct": 48.0,
+    "repVotes": 10309,
+    "splitPct": 9.5,
+    "totalVotes": 21474
+   },
+   "13th Bristol": {
+    "demPct": 79.8,
+    "demVotes": 12339,
+    "margin": -59.6,
+    "othVotes": 0,
+    "repPct": 20.2,
+    "repVotes": 3130,
+    "splitPct": 26.9,
+    "totalVotes": 15469
+   },
+   "13th Essex": {
+    "demPct": 49.6,
+    "demVotes": 12086,
+    "margin": 0.8,
+    "othVotes": 0,
+    "repPct": 50.4,
+    "repVotes": 12298,
+    "splitPct": 50.8,
+    "totalVotes": 24384
+   },
+   "13th Middlesex": {
+    "demPct": 61.0,
+    "demVotes": 14030,
+    "margin": -22.0,
+    "othVotes": 0,
+    "repPct": 39.0,
+    "repVotes": 8955,
+    "splitPct": 42.4,
+    "totalVotes": 22985
+   },
+   "13th Norfolk": {
+    "demPct": 56.9,
+    "demVotes": 14112,
+    "margin": -13.8,
+    "othVotes": 0,
+    "repPct": 43.1,
+    "repVotes": 10706,
+    "splitPct": 42.9,
+    "totalVotes": 24818
+   },
+   "13th Suffolk": {
+    "demPct": 76.9,
+    "demVotes": 13257,
+    "margin": -53.8,
+    "othVotes": 0,
+    "repPct": 23.1,
+    "repVotes": 3980,
+    "splitPct": 63.9,
+    "totalVotes": 17237
+   },
+   "13th Worcester": {
+    "demPct": 64.9,
+    "demVotes": 11096,
+    "margin": -29.8,
+    "othVotes": 0,
+    "repPct": 35.1,
+    "repVotes": 6011,
+    "splitPct": 44.8,
+    "totalVotes": 17107
+   },
+   "14th Bristol": {
+    "demPct": 48.4,
+    "demVotes": 9499,
+    "margin": 3.2,
+    "othVotes": 0,
+    "repPct": 51.6,
+    "repVotes": 10113,
+    "splitPct": 8.3,
+    "totalVotes": 19612
+   },
+   "14th Essex": {
+    "demPct": 54.5,
+    "demVotes": 10736,
+    "margin": -9.0,
+    "othVotes": 0,
+    "repPct": 45.5,
+    "repVotes": 8952,
+    "splitPct": 70.7,
+    "totalVotes": 19688
+   },
+   "14th Middlesex": {
+    "demPct": 62.4,
+    "demVotes": 15030,
+    "margin": -24.8,
+    "othVotes": 0,
+    "repPct": 37.6,
+    "repVotes": 9053,
+    "splitPct": 26.9,
+    "totalVotes": 24083
+   },
+   "14th Norfolk": {
+    "demPct": 56.4,
+    "demVotes": 12442,
+    "margin": -12.8,
+    "othVotes": 0,
+    "repPct": 43.6,
+    "repVotes": 9622,
+    "splitPct": 52.0,
+    "totalVotes": 22064
+   },
+   "14th Suffolk": {
+    "demPct": 79.8,
+    "demVotes": 14479,
+    "margin": -59.6,
+    "othVotes": 0,
+    "repPct": 20.2,
+    "repVotes": 3659,
+    "splitPct": 51.0,
+    "totalVotes": 18138
+   },
+   "14th Worcester": {
+    "demPct": 64.2,
+    "demVotes": 11293,
+    "margin": -28.4,
+    "othVotes": 0,
+    "repPct": 35.8,
+    "repVotes": 6299,
+    "splitPct": 45.1,
+    "totalVotes": 17592
+   },
+   "15th Essex": {
+    "demPct": 50.7,
+    "demVotes": 10608,
+    "margin": -1.4,
+    "othVotes": 0,
+    "repPct": 49.3,
+    "repVotes": 10328,
+    "splitPct": 51.9,
+    "totalVotes": 20936
+   },
+   "15th Middlesex": {
+    "demPct": 66.2,
+    "demVotes": 16086,
+    "margin": -32.4,
+    "othVotes": 0,
+    "repPct": 33.8,
+    "repVotes": 8213,
+    "splitPct": 11.5,
+    "totalVotes": 24299
+   },
+   "15th Norfolk": {
+    "demPct": 81.2,
+    "demVotes": 16279,
+    "margin": -62.4,
+    "othVotes": 0,
+    "repPct": 18.8,
+    "repVotes": 3770,
+    "splitPct": 82.7,
+    "totalVotes": 20049
+   },
+   "15th Suffolk": {
+    "demPct": 87.1,
+    "demVotes": 16143,
+    "margin": -74.2,
+    "othVotes": 0,
+    "repPct": 12.9,
+    "repVotes": 2382,
+    "splitPct": 67.2,
+    "totalVotes": 18525
+   },
+   "15th Worcester": {
+    "demPct": 75.8,
+    "demVotes": 8560,
+    "margin": -51.6,
+    "othVotes": 0,
+    "repPct": 24.2,
+    "repVotes": 2734,
+    "splitPct": 87.5,
+    "totalVotes": 11294
+   },
+   "16th Essex": {
+    "demPct": 86.0,
+    "demVotes": 10429,
+    "margin": -72.0,
+    "othVotes": 0,
+    "repPct": 14.0,
+    "repVotes": 1694,
+    "splitPct": 69.0,
+    "totalVotes": 12123
+   },
+   "16th Middlesex": {
+    "demPct": 58.6,
+    "demVotes": 9912,
+    "margin": -17.2,
+    "othVotes": 0,
+    "repPct": 41.4,
+    "repVotes": 7007,
+    "splitPct": 52.8,
+    "totalVotes": 16919
+   },
+   "16th Suffolk": {
+    "demPct": 64.2,
+    "demVotes": 10021,
+    "margin": -28.4,
+    "othVotes": 0,
+    "repPct": 35.8,
+    "repVotes": 5582,
+    "splitPct": 72.1,
+    "totalVotes": 15603
+   },
+   "16th Worcester": {
+    "demPct": 70.7,
+    "demVotes": 8171,
+    "margin": -41.4,
+    "othVotes": 0,
+    "repPct": 29.3,
+    "repVotes": 3385,
+    "splitPct": 52.8,
+    "totalVotes": 11556
+   },
+   "17th Essex": {
+    "demPct": 69.7,
+    "demVotes": 10315,
+    "margin": -39.4,
+    "othVotes": 0,
+    "repPct": 30.3,
+    "repVotes": 4485,
+    "splitPct": 89.0,
+    "totalVotes": 14800
+   },
+   "17th Middlesex": {
+    "demPct": 65.2,
+    "demVotes": 9495,
+    "margin": -30.4,
+    "othVotes": 0,
+    "repPct": 34.8,
+    "repVotes": 5060,
+    "splitPct": 50.8,
+    "totalVotes": 14555
+   },
+   "17th Suffolk": {
+    "demPct": 80.0,
+    "demVotes": 10767,
+    "margin": -60.0,
+    "othVotes": 0,
+    "repPct": 20.0,
+    "repVotes": 2689,
+    "splitPct": 71.6,
+    "totalVotes": 13456
+   },
+   "17th Worcester": {
+    "demPct": 64.9,
+    "demVotes": 9666,
+    "margin": -29.8,
+    "othVotes": 0,
+    "repPct": 35.1,
+    "repVotes": 5238,
+    "splitPct": 41.9,
+    "totalVotes": 14904
+   },
+   "18th Essex": {
+    "demPct": 46.3,
+    "demVotes": 10861,
+    "margin": 7.4,
+    "othVotes": 0,
+    "repPct": 53.7,
+    "repVotes": 12572,
+    "splitPct": 40.5,
+    "totalVotes": 23433
+   },
+   "18th Middlesex": {
+    "demPct": 73.3,
+    "demVotes": 7923,
+    "margin": -46.6,
+    "othVotes": 0,
+    "repPct": 26.7,
+    "repVotes": 2880,
+    "splitPct": 55.0,
+    "totalVotes": 10803
+   },
+   "18th Suffolk": {
+    "demPct": 76.9,
+    "demVotes": 9915,
+    "margin": -53.8,
+    "othVotes": 0,
+    "repPct": 23.1,
+    "repVotes": 2983,
+    "splitPct": 95.1,
+    "totalVotes": 12898
+   },
+   "18th Worcester": {
+    "demPct": 46.6,
+    "demVotes": 8792,
+    "margin": 6.8,
+    "othVotes": 0,
+    "repPct": 53.4,
+    "repVotes": 10067,
+    "splitPct": 21.2,
+    "totalVotes": 18859
+   },
+   "19th Middlesex": {
+    "demPct": 48.3,
+    "demVotes": 11032,
+    "margin": 3.4,
+    "othVotes": 0,
+    "repPct": 51.7,
+    "repVotes": 11816,
+    "splitPct": 53.5,
+    "totalVotes": 22848
+   },
+   "19th Suffolk": {
+    "demPct": 63.6,
+    "demVotes": 9526,
+    "margin": -27.2,
+    "othVotes": 0,
+    "repPct": 36.4,
+    "repVotes": 5448,
+    "splitPct": 50.9,
+    "totalVotes": 14974
+   },
+   "1st Barnstable": {
+    "demPct": 53.4,
+    "demVotes": 14196,
+    "margin": -6.8,
+    "othVotes": 0,
+    "repPct": 46.6,
+    "repVotes": 12400,
+    "splitPct": 23.7,
+    "totalVotes": 26596
+   },
+   "1st Berkshire": {
+    "demPct": 77.6,
+    "demVotes": 14110,
+    "margin": -55.2,
+    "othVotes": 0,
+    "repPct": 22.4,
+    "repVotes": 4083,
+    "splitPct": 2.1,
+    "totalVotes": 18193
+   },
+   "1st Bristol": {
+    "demPct": 50.7,
+    "demVotes": 10738,
+    "margin": -1.4,
+    "othVotes": 0,
+    "repPct": 49.3,
+    "repVotes": 10427,
+    "splitPct": 18.3,
+    "totalVotes": 21165
+   },
+   "1st Essex": {
+    "demPct": 60.0,
+    "demVotes": 13231,
+    "margin": -20.0,
+    "othVotes": 0,
+    "repPct": 40.0,
+    "repVotes": 8815,
+    "splitPct": 21.6,
+    "totalVotes": 22046
+   },
+   "1st Franklin": {
+    "demPct": 75.0,
+    "demVotes": 17118,
+    "margin": -50.0,
+    "othVotes": 0,
+    "repPct": 25.0,
+    "repVotes": 5718,
+    "splitPct": 10.8,
+    "totalVotes": 22836
+   },
+   "1st Hampden": {
+    "demPct": 51.6,
+    "demVotes": 9176,
+    "margin": -3.2,
+    "othVotes": 0,
+    "repPct": 48.4,
+    "repVotes": 8622,
+    "splitPct": 22.8,
+    "totalVotes": 17798
+   },
+   "1st Hampshire": {
+    "demPct": 77.4,
+    "demVotes": 17350,
+    "margin": -54.8,
+    "othVotes": 0,
+    "repPct": 22.6,
+    "repVotes": 5054,
+    "splitPct": 13.8,
+    "totalVotes": 22404
+   },
+   "1st Middlesex": {
+    "demPct": 48.2,
+    "demVotes": 11052,
+    "margin": 3.6,
+    "othVotes": 0,
+    "repPct": 51.8,
+    "repVotes": 11872,
+    "splitPct": 17.4,
+    "totalVotes": 22924
+   },
+   "1st Norfolk": {
+    "demPct": 63.9,
+    "demVotes": 10848,
+    "margin": -27.8,
+    "othVotes": 0,
+    "repPct": 36.1,
+    "repVotes": 6139,
+    "splitPct": 76.1,
+    "totalVotes": 16987
+   },
+   "1st Plymouth": {
+    "demPct": 51.8,
+    "demVotes": 10107,
+    "margin": -3.6,
+    "othVotes": 0,
+    "repPct": 48.2,
+    "repVotes": 9390,
+    "splitPct": 24.8,
+    "totalVotes": 19497
+   },
+   "1st Suffolk": {
+    "demPct": 74.6,
+    "demVotes": 7661,
+    "margin": -49.2,
+    "othVotes": 0,
+    "repPct": 25.4,
+    "repVotes": 2602,
+    "splitPct": 46.8,
+    "totalVotes": 10263
+   },
+   "1st Worcester": {
+    "demPct": 46.9,
+    "demVotes": 11183,
+    "margin": 6.2,
+    "othVotes": 0,
+    "repPct": 53.1,
+    "repVotes": 12641,
+    "splitPct": 10.2,
+    "totalVotes": 23824
+   },
+   "20th Middlesex": {
+    "demPct": 44.9,
+    "demVotes": 11471,
+    "margin": 10.2,
+    "othVotes": 0,
+    "repPct": 55.1,
+    "repVotes": 14061,
+    "splitPct": 30.5,
+    "totalVotes": 25532
+   },
+   "21st Middlesex": {
+    "demPct": 54.4,
+    "demVotes": 11320,
+    "margin": -8.8,
+    "othVotes": 0,
+    "repPct": 45.6,
+    "repVotes": 9483,
+    "splitPct": 34.8,
+    "totalVotes": 20803
+   },
+   "22nd Middlesex": {
+    "demPct": 49.7,
+    "demVotes": 9957,
+    "margin": 0.6,
+    "othVotes": 0,
+    "repPct": 50.3,
+    "repVotes": 10087,
+    "splitPct": 17.9,
+    "totalVotes": 20044
+   },
+   "23rd Middlesex": {
+    "demPct": 71.4,
+    "demVotes": 18176,
+    "margin": -42.8,
+    "othVotes": 0,
+    "repPct": 28.6,
+    "repVotes": 7267,
+    "splitPct": 81.7,
+    "totalVotes": 25443
+   },
+   "24th Middlesex": {
+    "demPct": 72.0,
+    "demVotes": 16833,
+    "margin": -44.0,
+    "othVotes": 0,
+    "repPct": 28.0,
+    "repVotes": 6558,
+    "splitPct": 73.5,
+    "totalVotes": 23391
+   },
+   "25th Middlesex": {
+    "demPct": 90.4,
+    "demVotes": 17261,
+    "margin": -80.8,
+    "othVotes": 0,
+    "repPct": 9.6,
+    "repVotes": 1835,
+    "splitPct": 73.3,
+    "totalVotes": 19096
+   },
+   "26th Middlesex": {
+    "demPct": 86.8,
+    "demVotes": 14181,
+    "margin": -73.6,
+    "othVotes": 0,
+    "repPct": 13.2,
+    "repVotes": 2154,
+    "splitPct": 67.0,
+    "totalVotes": 16335
+   },
+   "27th Middlesex": {
+    "demPct": 87.0,
+    "demVotes": 17165,
+    "margin": -74.0,
+    "othVotes": 0,
+    "repPct": 13.0,
+    "repVotes": 2567,
+    "splitPct": 71.4,
+    "totalVotes": 19732
+   },
+   "28th Middlesex": {
+    "demPct": 72.4,
+    "demVotes": 9480,
+    "margin": -44.8,
+    "othVotes": 0,
+    "repPct": 27.6,
+    "repVotes": 3616,
+    "splitPct": 54.8,
+    "totalVotes": 13096
+   },
+   "29th Middlesex": {
+    "demPct": 79.7,
+    "demVotes": 18087,
+    "margin": -59.4,
+    "othVotes": 0,
+    "repPct": 20.3,
+    "repVotes": 4605,
+    "splitPct": 73.8,
+    "totalVotes": 22692
+   },
+   "2nd Barnstable": {
+    "demPct": 51.9,
+    "demVotes": 11304,
+    "margin": -3.8,
+    "othVotes": 0,
+    "repPct": 48.1,
+    "repVotes": 10457,
+    "splitPct": 40.5,
+    "totalVotes": 21761
+   },
+   "2nd Berkshire": {
+    "demPct": 74.2,
+    "demVotes": 15278,
+    "margin": -48.4,
+    "othVotes": 0,
+    "repPct": 25.8,
+    "repVotes": 5317,
+    "splitPct": 20.5,
+    "totalVotes": 20595
+   },
+   "2nd Bristol": {
+    "demPct": 55.2,
+    "demVotes": 9793,
+    "margin": -10.4,
+    "othVotes": 0,
+    "repPct": 44.8,
+    "repVotes": 7939,
+    "splitPct": 17.1,
+    "totalVotes": 17732
+   },
+   "2nd Essex": {
+    "demPct": 48.0,
+    "demVotes": 10204,
+    "margin": 4.0,
+    "othVotes": 0,
+    "repPct": 52.0,
+    "repVotes": 11033,
+    "splitPct": 22.0,
+    "totalVotes": 21237
+   },
+   "2nd Franklin": {
+    "demPct": 58.8,
+    "demVotes": 10622,
+    "margin": -17.6,
+    "othVotes": 0,
+    "repPct": 41.2,
+    "repVotes": 7436,
+    "splitPct": 20.1,
+    "totalVotes": 18058
+   },
+   "2nd Hampden": {
+    "demPct": 49.6,
+    "demVotes": 11344,
+    "margin": 0.8,
+    "othVotes": 0,
+    "repPct": 50.4,
+    "repVotes": 11535,
+    "splitPct": 23.8,
+    "totalVotes": 22879
+   },
+   "2nd Hampshire": {
+    "demPct": 66.7,
+    "demVotes": 14773,
+    "margin": -33.4,
+    "othVotes": 0,
+    "repPct": 33.3,
+    "repVotes": 7379,
+    "splitPct": 33.0,
+    "totalVotes": 22152
+   },
+   "2nd Middlesex": {
+    "demPct": 51.4,
+    "demVotes": 12676,
+    "margin": -2.8,
+    "othVotes": 0,
+    "repPct": 48.6,
+    "repVotes": 11997,
+    "splitPct": 26.1,
+    "totalVotes": 24673
+   },
+   "2nd Norfolk": {
+    "demPct": 62.6,
+    "demVotes": 12145,
+    "margin": -25.2,
+    "othVotes": 0,
+    "repPct": 37.4,
+    "repVotes": 7268,
+    "splitPct": 44.6,
+    "totalVotes": 19413
+   },
+   "2nd Plymouth": {
+    "demPct": 52.0,
+    "demVotes": 10958,
+    "margin": -4.0,
+    "othVotes": 0,
+    "repPct": 48.0,
+    "repVotes": 10127,
+    "splitPct": 35.1,
+    "totalVotes": 21085
+   },
+   "2nd Suffolk": {
+    "demPct": 72.8,
+    "demVotes": 10592,
+    "margin": -45.6,
+    "othVotes": 0,
+    "repPct": 27.2,
+    "repVotes": 3967,
+    "splitPct": 56.5,
+    "totalVotes": 14559
+   },
+   "2nd Worcester": {
+    "demPct": 54.4,
+    "demVotes": 9690,
+    "margin": -8.8,
+    "othVotes": 0,
+    "repPct": 45.6,
+    "repVotes": 8114,
+    "splitPct": 11.2,
+    "totalVotes": 17804
+   },
+   "30th Middlesex": {
+    "demPct": 55.0,
+    "demVotes": 11284,
+    "margin": -10.0,
+    "othVotes": 0,
+    "repPct": 45.0,
+    "repVotes": 9221,
+    "splitPct": 47.0,
+    "totalVotes": 20505
+   },
+   "31st Middlesex": {
+    "demPct": 55.1,
+    "demVotes": 13973,
+    "margin": -10.2,
+    "othVotes": 0,
+    "repPct": 44.9,
+    "repVotes": 11374,
+    "splitPct": 11.4,
+    "totalVotes": 25347
+   },
+   "32nd Middlesex": {
+    "demPct": 59.4,
+    "demVotes": 14073,
+    "margin": -18.8,
+    "othVotes": 0,
+    "repPct": 40.6,
+    "repVotes": 9603,
+    "splitPct": 39.2,
+    "totalVotes": 23676
+   },
+   "33rd Middlesex": {
+    "demPct": 72.1,
+    "demVotes": 9760,
+    "margin": -44.2,
+    "othVotes": 0,
+    "repPct": 27.9,
+    "repVotes": 3783,
+    "splitPct": 62.4,
+    "totalVotes": 13543
+   },
+   "34th Middlesex": {
+    "demPct": 79.4,
+    "demVotes": 14748,
+    "margin": -58.8,
+    "othVotes": 0,
+    "repPct": 20.6,
+    "repVotes": 3835,
+    "splitPct": 85.7,
+    "totalVotes": 18583
+   },
+   "35th Middlesex": {
+    "demPct": 68.5,
+    "demVotes": 12234,
+    "margin": -37.0,
+    "othVotes": 0,
+    "repPct": 31.5,
+    "repVotes": 5630,
+    "splitPct": 59.7,
+    "totalVotes": 17864
+   },
+   "36th Middlesex": {
+    "demPct": 46.2,
+    "demVotes": 9871,
+    "margin": 7.6,
+    "othVotes": 0,
+    "repPct": 53.8,
+    "repVotes": 11500,
+    "splitPct": 22.0,
+    "totalVotes": 21371
+   },
+   "37th Middlesex": {
+    "demPct": 58.6,
+    "demVotes": 13300,
+    "margin": -17.2,
+    "othVotes": 0,
+    "repPct": 41.4,
+    "repVotes": 9412,
+    "splitPct": 31.6,
+    "totalVotes": 22712
+   },
+   "3rd Barnstable": {
+    "demPct": 52.0,
+    "demVotes": 11861,
+    "margin": -4.0,
+    "othVotes": 0,
+    "repPct": 48.0,
+    "repVotes": 10962,
+    "splitPct": 31.0,
+    "totalVotes": 22823
+   },
+   "3rd Berkshire": {
+    "demPct": 79.5,
+    "demVotes": 14603,
+    "margin": -59.0,
+    "othVotes": 0,
+    "repPct": 20.5,
+    "repVotes": 3765,
+    "splitPct": 8.0,
+    "totalVotes": 18368
+   },
+   "3rd Bristol": {
+    "demPct": 58.8,
+    "demVotes": 10772,
+    "margin": -17.6,
+    "othVotes": 0,
+    "repPct": 41.2,
+    "repVotes": 7545,
+    "splitPct": 35.6,
+    "totalVotes": 18317
+   },
+   "3rd Essex": {
+    "demPct": 59.1,
+    "demVotes": 10535,
+    "margin": -18.2,
+    "othVotes": 0,
+    "repPct": 40.9,
+    "repVotes": 7290,
+    "splitPct": 47.6,
+    "totalVotes": 17825
+   },
+   "3rd Hampden": {
+    "demPct": 48.9,
+    "demVotes": 9724,
+    "margin": 2.2,
+    "othVotes": 0,
+    "repPct": 51.1,
+    "repVotes": 10145,
+    "splitPct": 25.4,
+    "totalVotes": 19869
+   },
+   "3rd Hampshire": {
+    "demPct": 83.6,
+    "demVotes": 14465,
+    "margin": -67.2,
+    "othVotes": 0,
+    "repPct": 16.4,
+    "repVotes": 2847,
+    "splitPct": 7.2,
+    "totalVotes": 17312
+   },
+   "3rd Middlesex": {
+    "demPct": 58.0,
+    "demVotes": 12218,
+    "margin": -16.0,
+    "othVotes": 0,
+    "repPct": 42.0,
+    "repVotes": 8839,
+    "splitPct": 6.2,
+    "totalVotes": 21057
+   },
+   "3rd Norfolk": {
+    "demPct": 58.7,
+    "demVotes": 11447,
+    "margin": -17.4,
+    "othVotes": 0,
+    "repPct": 41.3,
+    "repVotes": 8061,
+    "splitPct": 80.3,
+    "totalVotes": 19508
+   },
+   "3rd Plymouth": {
+    "demPct": 50.6,
+    "demVotes": 12066,
+    "margin": -1.2,
+    "othVotes": 0,
+    "repPct": 49.4,
+    "repVotes": 11787,
+    "splitPct": 8.9,
+    "totalVotes": 23853
+   },
+   "3rd Suffolk": {
+    "demPct": 72.1,
+    "demVotes": 12625,
+    "margin": -44.2,
+    "othVotes": 0,
+    "repPct": 27.9,
+    "repVotes": 4883,
+    "splitPct": 62.1,
+    "totalVotes": 17508
+   },
+   "3rd Worcester": {
+    "demPct": 59.5,
+    "demVotes": 9573,
+    "margin": -19.0,
+    "othVotes": 0,
+    "repPct": 40.5,
+    "repVotes": 6503,
+    "splitPct": 25.0,
+    "totalVotes": 16076
+   },
+   "4th Barnstable": {
+    "demPct": 60.2,
+    "demVotes": 17571,
+    "margin": -20.4,
+    "othVotes": 0,
+    "repPct": 39.8,
+    "repVotes": 11625,
+    "splitPct": 0.0,
+    "totalVotes": 29196
+   },
+   "4th Berkshire": {
+    "demPct": 74.5,
+    "demVotes": 15760,
+    "margin": -49.0,
+    "othVotes": 0,
+    "repPct": 25.5,
+    "repVotes": 5408,
+    "splitPct": 0.0,
+    "totalVotes": 21168
+   },
+   "4th Bristol": {
+    "demPct": 50.5,
+    "demVotes": 10410,
+    "margin": -1.0,
+    "othVotes": 0,
+    "repPct": 49.5,
+    "repVotes": 10193,
+    "splitPct": 24.7,
+    "totalVotes": 20603
+   },
+   "4th Essex": {
+    "demPct": 50.1,
+    "demVotes": 13335,
+    "margin": -0.2,
+    "othVotes": 0,
+    "repPct": 49.9,
+    "repVotes": 13283,
+    "splitPct": 21.8,
+    "totalVotes": 26618
+   },
+   "4th Hampden": {
+    "demPct": 53.0,
+    "demVotes": 9285,
+    "margin": -6.0,
+    "othVotes": 0,
+    "repPct": 47.0,
+    "repVotes": 8220,
+    "splitPct": 27.2,
+    "totalVotes": 17505
+   },
+   "4th Middlesex": {
+    "demPct": 57.7,
+    "demVotes": 11247,
+    "margin": -15.4,
+    "othVotes": 0,
+    "repPct": 42.3,
+    "repVotes": 8248,
+    "splitPct": 54.6,
+    "totalVotes": 19495
+   },
+   "4th Norfolk": {
+    "demPct": 54.8,
+    "demVotes": 12086,
+    "margin": -9.6,
+    "othVotes": 0,
+    "repPct": 45.2,
+    "repVotes": 9980,
+    "splitPct": 55.8,
+    "totalVotes": 22066
+   },
+   "4th Plymouth": {
+    "demPct": 47.9,
+    "demVotes": 11889,
+    "margin": 4.2,
+    "othVotes": 0,
+    "repPct": 52.1,
+    "repVotes": 12909,
+    "splitPct": 34.4,
+    "totalVotes": 24798
+   },
+   "4th Suffolk": {
+    "demPct": 62.2,
+    "demVotes": 11750,
+    "margin": -24.4,
+    "othVotes": 0,
+    "repPct": 37.8,
+    "repVotes": 7150,
+    "splitPct": 27.2,
+    "totalVotes": 18900
+   },
+   "4th Worcester": {
+    "demPct": 53.2,
+    "demVotes": 10158,
+    "margin": -6.4,
+    "othVotes": 0,
+    "repPct": 46.8,
+    "repVotes": 8920,
+    "splitPct": 17.9,
+    "totalVotes": 19078
+   },
+   "5th Barnstable": {
+    "demPct": 47.4,
+    "demVotes": 10921,
+    "margin": 5.2,
+    "othVotes": 0,
+    "repPct": 52.6,
+    "repVotes": 12128,
+    "splitPct": 27.4,
+    "totalVotes": 23049
+   },
+   "5th Bristol": {
+    "demPct": 59.5,
+    "demVotes": 12439,
+    "margin": -19.0,
+    "othVotes": 0,
+    "repPct": 40.5,
+    "repVotes": 8475,
+    "splitPct": 44.0,
+    "totalVotes": 20914
+   },
+   "5th Essex": {
+    "demPct": 62.9,
+    "demVotes": 14226,
+    "margin": -25.8,
+    "othVotes": 0,
+    "repPct": 37.1,
+    "repVotes": 8408,
+    "splitPct": 9.6,
+    "totalVotes": 22634
+   },
+   "5th Hampden": {
+    "demPct": 77.4,
+    "demVotes": 12531,
+    "margin": -54.8,
+    "othVotes": 0,
+    "repPct": 22.6,
+    "repVotes": 3656,
+    "splitPct": 19.9,
+    "totalVotes": 16187
+   },
+   "5th Middlesex": {
+    "demPct": 61.0,
+    "demVotes": 14900,
+    "margin": -22.0,
+    "othVotes": 0,
+    "repPct": 39.0,
+    "repVotes": 9538,
+    "splitPct": 12.8,
+    "totalVotes": 24438
+   },
+   "5th Norfolk": {
+    "demPct": 53.7,
+    "demVotes": 11816,
+    "margin": -7.4,
+    "othVotes": 0,
+    "repPct": 46.3,
+    "repVotes": 10190,
+    "splitPct": 32.0,
+    "totalVotes": 22006
+   },
+   "5th Plymouth": {
+    "demPct": 45.8,
+    "demVotes": 11019,
+    "margin": 8.4,
+    "othVotes": 0,
+    "repPct": 54.2,
+    "repVotes": 13058,
+    "splitPct": 34.0,
+    "totalVotes": 24077
+   },
+   "5th Suffolk": {
+    "demPct": 95.3,
+    "demVotes": 13227,
+    "margin": -90.6,
+    "othVotes": 0,
+    "repPct": 4.7,
+    "repVotes": 647,
+    "splitPct": 61.4,
+    "totalVotes": 13874
+   },
+   "5th Worcester": {
+    "demPct": 49.1,
+    "demVotes": 10446,
+    "margin": 1.8,
+    "othVotes": 0,
+    "repPct": 50.9,
+    "repVotes": 10814,
+    "splitPct": 5.8,
+    "totalVotes": 21260
+   },
+   "6th Bristol": {
+    "demPct": 69.7,
+    "demVotes": 10721,
+    "margin": -39.4,
+    "othVotes": 0,
+    "repPct": 30.3,
+    "repVotes": 4670,
+    "splitPct": 53.7,
+    "totalVotes": 15391
+   },
+   "6th Essex": {
+    "demPct": 59.1,
+    "demVotes": 12397,
+    "margin": -18.2,
+    "othVotes": 0,
+    "repPct": 40.9,
+    "repVotes": 8564,
+    "splitPct": 26.8,
+    "totalVotes": 20961
+   },
+   "6th Hampden": {
+    "demPct": 58.0,
+    "demVotes": 9167,
+    "margin": -16.0,
+    "othVotes": 0,
+    "repPct": 42.0,
+    "repVotes": 6634,
+    "splitPct": 50.9,
+    "totalVotes": 15801
+   },
+   "6th Middlesex": {
+    "demPct": 64.8,
+    "demVotes": 12616,
+    "margin": -29.6,
+    "othVotes": 0,
+    "repPct": 35.2,
+    "repVotes": 6858,
+    "splitPct": 60.9,
+    "totalVotes": 19474
+   },
+   "6th Norfolk": {
+    "demPct": 55.6,
+    "demVotes": 11839,
+    "margin": -11.2,
+    "othVotes": 0,
+    "repPct": 44.4,
+    "repVotes": 9461,
+    "splitPct": 44.5,
+    "totalVotes": 21300
+   },
+   "6th Plymouth": {
+    "demPct": 45.8,
+    "demVotes": 10791,
+    "margin": 8.4,
+    "othVotes": 0,
+    "repPct": 54.2,
+    "repVotes": 12771,
+    "splitPct": 6.8,
+    "totalVotes": 23562
+   },
+   "6th Suffolk": {
+    "demPct": 96.0,
+    "demVotes": 15200,
+    "margin": -92.0,
+    "othVotes": 0,
+    "repPct": 4.0,
+    "repVotes": 631,
+    "splitPct": 87.9,
+    "totalVotes": 15831
+   },
+   "6th Worcester": {
+    "demPct": 54.3,
+    "demVotes": 9641,
+    "margin": -8.6,
+    "othVotes": 0,
+    "repPct": 45.7,
+    "repVotes": 8129,
+    "splitPct": 35.4,
+    "totalVotes": 17770
+   },
+   "7th Bristol": {
+    "demPct": 78.4,
+    "demVotes": 9027,
+    "margin": -56.8,
+    "othVotes": 0,
+    "repPct": 21.6,
+    "repVotes": 2486,
+    "splitPct": 42.1,
+    "totalVotes": 11513
+   },
+   "7th Essex": {
+    "demPct": 70.2,
+    "demVotes": 13956,
+    "margin": -40.4,
+    "othVotes": 0,
+    "repPct": 29.8,
+    "repVotes": 5916,
+    "splitPct": 32.5,
+    "totalVotes": 19872
+   },
+   "7th Hampden": {
+    "demPct": 59.2,
+    "demVotes": 11392,
+    "margin": -18.4,
+    "othVotes": 0,
+    "repPct": 40.8,
+    "repVotes": 7866,
+    "splitPct": 38.7,
+    "totalVotes": 19258
+   },
+   "7th Middlesex": {
+    "demPct": 67.1,
+    "demVotes": 8931,
+    "margin": -34.2,
+    "othVotes": 0,
+    "repPct": 32.9,
+    "repVotes": 4384,
+    "splitPct": 26.5,
+    "totalVotes": 13315
+   },
+   "7th Norfolk": {
+    "demPct": 64.3,
+    "demVotes": 12266,
+    "margin": -28.6,
+    "othVotes": 0,
+    "repPct": 35.7,
+    "repVotes": 6800,
+    "splitPct": 55.9,
+    "totalVotes": 19066
+   },
+   "7th Plymouth": {
+    "demPct": 49.2,
+    "demVotes": 9556,
+    "margin": 1.6,
+    "othVotes": 0,
+    "repPct": 50.8,
+    "repVotes": 9864,
+    "splitPct": 22.8,
+    "totalVotes": 19420
+   },
+   "7th Suffolk": {
+    "demPct": 93.8,
+    "demVotes": 10941,
+    "margin": -87.6,
+    "othVotes": 0,
+    "repPct": 6.2,
+    "repVotes": 727,
+    "splitPct": 95.9,
+    "totalVotes": 11668
+   },
+   "7th Worcester": {
+    "demPct": 50.8,
+    "demVotes": 10449,
+    "margin": -1.6,
+    "othVotes": 0,
+    "repPct": 49.2,
+    "repVotes": 10135,
+    "splitPct": 15.5,
+    "totalVotes": 20584
+   },
+   "8th Bristol": {
+    "demPct": 62.4,
+    "demVotes": 10762,
+    "margin": -24.8,
+    "othVotes": 0,
+    "repPct": 37.6,
+    "repVotes": 6497,
+    "splitPct": 13.2,
+    "totalVotes": 17259
+   },
+   "8th Essex": {
+    "demPct": 59.7,
+    "demVotes": 14229,
+    "margin": -19.4,
+    "othVotes": 0,
+    "repPct": 40.3,
+    "repVotes": 9595,
+    "splitPct": 25.7,
+    "totalVotes": 23824
+   },
+   "8th Hampden": {
+    "demPct": 64.3,
+    "demVotes": 10326,
+    "margin": -28.6,
+    "othVotes": 0,
+    "repPct": 35.7,
+    "repVotes": 5743,
+    "splitPct": 42.1,
+    "totalVotes": 16069
+   },
+   "8th Middlesex": {
+    "demPct": 52.8,
+    "demVotes": 12730,
+    "margin": -5.6,
+    "othVotes": 0,
+    "repPct": 47.2,
+    "repVotes": 11359,
+    "splitPct": 13.5,
+    "totalVotes": 24089
+   },
+   "8th Norfolk": {
+    "demPct": 58.3,
+    "demVotes": 13998,
+    "margin": -16.6,
+    "othVotes": 0,
+    "repPct": 41.7,
+    "repVotes": 10016,
+    "splitPct": 40.0,
+    "totalVotes": 24014
+   },
+   "8th Plymouth": {
+    "demPct": 47.9,
+    "demVotes": 8103,
+    "margin": 4.2,
+    "othVotes": 0,
+    "repPct": 52.1,
+    "repVotes": 8818,
+    "splitPct": 41.3,
+    "totalVotes": 16921
+   },
+   "8th Suffolk": {
+    "demPct": 73.7,
+    "demVotes": 14003,
+    "margin": -47.4,
+    "othVotes": 0,
+    "repPct": 26.3,
+    "repVotes": 4993,
+    "splitPct": 38.9,
+    "totalVotes": 18996
+   },
+   "8th Worcester": {
+    "demPct": 49.6,
+    "demVotes": 10790,
+    "margin": 0.8,
+    "othVotes": 0,
+    "repPct": 50.4,
+    "repVotes": 10956,
+    "splitPct": 6.6,
+    "totalVotes": 21746
+   },
+   "9th Bristol": {
+    "demPct": 64.4,
+    "demVotes": 12283,
+    "margin": -28.8,
+    "othVotes": 0,
+    "repPct": 35.6,
+    "repVotes": 6779,
+    "splitPct": 35.3,
+    "totalVotes": 19062
+   },
+   "9th Essex": {
+    "demPct": 51.7,
+    "demVotes": 11770,
+    "margin": -3.4,
+    "othVotes": 0,
+    "repPct": 48.3,
+    "repVotes": 10983,
+    "splitPct": 75.8,
+    "totalVotes": 22753
+   },
+   "9th Hampden": {
+    "demPct": 75.0,
+    "demVotes": 12280,
+    "margin": -50.0,
+    "othVotes": 0,
+    "repPct": 25.0,
+    "repVotes": 4094,
+    "splitPct": 87.3,
+    "totalVotes": 16374
+   },
+   "9th Middlesex": {
+    "demPct": 63.1,
+    "demVotes": 12357,
+    "margin": -26.2,
+    "othVotes": 0,
+    "repPct": 36.9,
+    "repVotes": 7230,
+    "splitPct": 47.3,
+    "totalVotes": 19587
+   },
+   "9th Norfolk": {
+    "demPct": 45.7,
+    "demVotes": 10262,
+    "margin": 8.6,
+    "othVotes": 0,
+    "repPct": 54.3,
+    "repVotes": 12216,
+    "splitPct": 40.1,
+    "totalVotes": 22478
+   },
+   "9th Plymouth": {
+    "demPct": 81.5,
+    "demVotes": 10526,
+    "margin": -63.0,
+    "othVotes": 0,
+    "repPct": 18.5,
+    "repVotes": 2391,
+    "splitPct": 69.4,
+    "totalVotes": 12917
+   },
+   "9th Suffolk": {
+    "demPct": 83.8,
+    "demVotes": 12423,
+    "margin": -67.6,
+    "othVotes": 0,
+    "repPct": 16.2,
+    "repVotes": 2399,
+    "splitPct": 81.7,
+    "totalVotes": 14822
+   },
+   "9th Worcester": {
+    "demPct": 48.7,
+    "demVotes": 9571,
+    "margin": 2.6,
+    "othVotes": 0,
+    "repPct": 51.3,
+    "repVotes": 10072,
+    "splitPct": 0.1,
+    "totalVotes": 19643
+   },
+   "Barnstable, Dukes & Nantucket": {
+    "demPct": 66.9,
+    "demVotes": 17604,
+    "margin": -33.8,
+    "othVotes": 0,
+    "repPct": 33.1,
+    "repVotes": 8720,
+    "splitPct": 8.4,
+    "totalVotes": 26324
+   }
+  }
+ },
+ "meta": {
+  "built": "2026-12-08",
+  "dra": "MA_2020_VD_tabblock.vtd.datasets.geojson"
+ },
+ "senate": {
+  "2020": {
+   "Berkshire, Hampshire, Franklin & Hampden": {
+    "demPct": 76.1,
+    "demVotes": 58599,
+    "margin": -52.2,
+    "othVotes": 0,
+    "repPct": 23.9,
+    "repVotes": 18356,
+    "splitPct": 0.0,
+    "totalVotes": 76955
+   },
+   "Bristol & Norfolk": {
+    "demPct": 51.1,
+    "demVotes": 42557,
+    "margin": -2.2,
+    "othVotes": 0,
+    "repPct": 48.9,
+    "repVotes": 40753,
+    "splitPct": 17.9,
+    "totalVotes": 83310
+   },
+   "Cape & Islands": {
+    "demPct": 57.1,
+    "demVotes": 61342,
+    "margin": -14.2,
+    "othVotes": 0,
+    "repPct": 42.9,
+    "repVotes": 46047,
+    "splitPct": 1.7,
+    "totalVotes": 107389
+   },
+   "Fifth Middlesex": {
+    "demPct": 60.0,
+    "demVotes": 50314,
+    "margin": -20.0,
+    "othVotes": 0,
+    "repPct": 40.0,
+    "repVotes": 33485,
+    "splitPct": 31.9,
+    "totalVotes": 83799
+   },
+   "First Bristol & Plymouth": {
+    "demPct": 63.2,
+    "demVotes": 42872,
+    "margin": -26.4,
+    "othVotes": 0,
+    "repPct": 36.8,
+    "repVotes": 24918,
+    "splitPct": 5.9,
+    "totalVotes": 67790
+   },
+   "First Essex": {
+    "demPct": 55.6,
+    "demVotes": 45579,
+    "margin": -11.2,
+    "othVotes": 0,
+    "repPct": 44.4,
+    "repVotes": 36430,
+    "splitPct": 19.6,
+    "totalVotes": 82009
+   },
+   "First Essex & Middlesex": {
+    "demPct": 51.1,
+    "demVotes": 49254,
+    "margin": -2.2,
+    "othVotes": 0,
+    "repPct": 48.9,
+    "repVotes": 47210,
+    "splitPct": 21.4,
+    "totalVotes": 96464
+   },
+   "First Hampden & Hampshire": {
+    "demPct": 57.1,
+    "demVotes": 45453,
+    "margin": -14.2,
+    "othVotes": 0,
+    "repPct": 42.9,
+    "repVotes": 34141,
+    "splitPct": 25.0,
+    "totalVotes": 79594
+   },
+   "First Middlesex": {
+    "demPct": 58.6,
+    "demVotes": 39397,
+    "margin": -17.2,
+    "othVotes": 0,
+    "repPct": 41.4,
+    "repVotes": 27881,
+    "splitPct": 18.7,
+    "totalVotes": 67278
+   },
+   "First Middlesex & Norfolk": {
+    "demPct": 72.9,
+    "demVotes": 58997,
+    "margin": -45.8,
+    "othVotes": 0,
+    "repPct": 27.1,
+    "repVotes": 21936,
+    "splitPct": 47.3,
+    "totalVotes": 80933
+   },
+   "First Plymouth & Bristol": {
+    "demPct": 53.0,
+    "demVotes": 40986,
+    "margin": -6.0,
+    "othVotes": 0,
+    "repPct": 47.0,
+    "repVotes": 36397,
+    "splitPct": 7.3,
+    "totalVotes": 77383
+   },
+   "First Suffolk": {
+    "demPct": 81.2,
+    "demVotes": 55893,
+    "margin": -62.4,
+    "othVotes": 0,
+    "repPct": 18.8,
+    "repVotes": 12900,
+    "splitPct": 31.3,
+    "totalVotes": 68793
+   },
+   "First Suffolk & Middlesex": {
+    "demPct": 70.2,
+    "demVotes": 42836,
+    "margin": -40.4,
+    "othVotes": 0,
+    "repPct": 29.8,
+    "repVotes": 18220,
+    "splitPct": 39.6,
+    "totalVotes": 61056
+   },
+   "First Worcester": {
+    "demPct": 62.4,
+    "demVotes": 44973,
+    "margin": -24.8,
+    "othVotes": 0,
+    "repPct": 37.6,
+    "repVotes": 27109,
+    "splitPct": 22.8,
+    "totalVotes": 72082
+   },
+   "Fourth Middlesex": {
+    "demPct": 61.0,
+    "demVotes": 54547,
+    "margin": -22.0,
+    "othVotes": 0,
+    "repPct": 39.0,
+    "repVotes": 34873,
+    "splitPct": 21.3,
+    "totalVotes": 89420
+   },
+   "Hampden": {
+    "demPct": 77.6,
+    "demVotes": 41678,
+    "margin": -55.2,
+    "othVotes": 0,
+    "repPct": 22.4,
+    "repVotes": 12011,
+    "splitPct": 37.0,
+    "totalVotes": 53689
+   },
+   "Hampshire, Franklin & Worcester": {
+    "demPct": 77.4,
+    "demVotes": 58702,
+    "margin": -54.8,
+    "othVotes": 0,
+    "repPct": 22.6,
+    "repVotes": 17167,
+    "splitPct": 7.1,
+    "totalVotes": 75869
+   },
+   "Middlesex & Suffolk": {
+    "demPct": 80.1,
+    "demVotes": 49309,
+    "margin": -60.2,
+    "othVotes": 0,
+    "repPct": 19.9,
+    "repVotes": 12283,
+    "splitPct": 54.9,
+    "totalVotes": 61592
+   },
+   "Middlesex & Worcester": {
+    "demPct": 58.6,
+    "demVotes": 50879,
+    "margin": -17.2,
+    "othVotes": 0,
+    "repPct": 41.4,
+    "repVotes": 35944,
+    "splitPct": 16.9,
+    "totalVotes": 86823
+   },
+   "Norfolk & Plymouth": {
+    "demPct": 58.2,
+    "demVotes": 43454,
+    "margin": -16.4,
+    "othVotes": 0,
+    "repPct": 41.8,
+    "repVotes": 31146,
+    "splitPct": 27.4,
+    "totalVotes": 74600
+   },
+   "Norfolk & Suffolk": {
+    "demPct": 62.2,
+    "demVotes": 52912,
+    "margin": -24.4,
+    "othVotes": 0,
+    "repPct": 37.8,
+    "repVotes": 32103,
+    "splitPct": 48.1,
+    "totalVotes": 85015
+   },
+   "Norfolk, Bristol & Middlesex": {
+    "demPct": 53.6,
+    "demVotes": 45861,
+    "margin": -7.2,
+    "othVotes": 0,
+    "repPct": 46.4,
+    "repVotes": 39633,
+    "splitPct": 41.5,
+    "totalVotes": 85494
+   },
+   "Norfolk, Bristol & Plymouth": {
+    "demPct": 57.9,
+    "demVotes": 47034,
+    "margin": -15.8,
+    "othVotes": 0,
+    "repPct": 42.1,
+    "repVotes": 34171,
+    "splitPct": 32.0,
+    "totalVotes": 81205
+   },
+   "Plymouth & Barnstable": {
+    "demPct": 51.1,
+    "demVotes": 43280,
+    "margin": -2.2,
+    "othVotes": 0,
+    "repPct": 48.9,
+    "repVotes": 41449,
+    "splitPct": 18.0,
+    "totalVotes": 84729
+   },
+   "Plymouth & Norfolk": {
+    "demPct": 50.0,
+    "demVotes": 47944,
+    "margin": 0.0,
+    "othVotes": 0,
+    "repPct": 50.0,
+    "repVotes": 47888,
+    "splitPct": 10.8,
+    "totalVotes": 95832
+   },
+   "Second Bristol & Plymouth": {
+    "demPct": 68.6,
+    "demVotes": 46531,
+    "margin": -37.2,
+    "othVotes": 0,
+    "repPct": 31.4,
+    "repVotes": 21307,
+    "splitPct": 2.8,
+    "totalVotes": 67838
+   },
+   "Second Essex": {
+    "demPct": 58.7,
+    "demVotes": 50264,
+    "margin": -17.4,
+    "othVotes": 0,
+    "repPct": 41.3,
+    "repVotes": 35298,
+    "splitPct": 12.6,
+    "totalVotes": 85562
+   },
+   "Second Essex & Middlesex": {
+    "demPct": 59.3,
+    "demVotes": 42631,
+    "margin": -18.6,
+    "othVotes": 0,
+    "repPct": 40.7,
+    "repVotes": 29291,
+    "splitPct": 18.8,
+    "totalVotes": 71922
+   },
+   "Second Hampden & Hampshire": {
+    "demPct": 60.4,
+    "demVotes": 43459,
+    "margin": -20.8,
+    "othVotes": 0,
+    "repPct": 39.6,
+    "repVotes": 28444,
+    "splitPct": 19.1,
+    "totalVotes": 71903
+   },
+   "Second Middlesex": {
+    "demPct": 78.1,
+    "demVotes": 66452,
+    "margin": -56.2,
+    "othVotes": 0,
+    "repPct": 21.9,
+    "repVotes": 18666,
+    "splitPct": 37.8,
+    "totalVotes": 85118
+   },
+   "Second Middlesex & Norfolk": {
+    "demPct": 59.9,
+    "demVotes": 45581,
+    "margin": -19.8,
+    "othVotes": 0,
+    "repPct": 40.1,
+    "repVotes": 30467,
+    "splitPct": 16.0,
+    "totalVotes": 76048
+   },
+   "Second Plymouth & Bristol": {
+    "demPct": 59.6,
+    "demVotes": 42104,
+    "margin": -19.2,
+    "othVotes": 0,
+    "repPct": 40.4,
+    "repVotes": 28489,
+    "splitPct": 19.9,
+    "totalVotes": 70593
+   },
+   "Second Suffolk": {
+    "demPct": 91.8,
+    "demVotes": 61813,
+    "margin": -83.6,
+    "othVotes": 0,
+    "repPct": 8.2,
+    "repVotes": 5512,
+    "splitPct": 35.0,
+    "totalVotes": 67325
+   },
+   "Second Suffolk & Middlesex": {
+    "demPct": 73.0,
+    "demVotes": 48541,
+    "margin": -46.0,
+    "othVotes": 0,
+    "repPct": 27.0,
+    "repVotes": 17994,
+    "splitPct": 37.9,
+    "totalVotes": 66535
+   },
+   "Second Worcester": {
+    "demPct": 56.4,
+    "demVotes": 41920,
+    "margin": -12.8,
+    "othVotes": 0,
+    "repPct": 43.6,
+    "repVotes": 32409,
+    "splitPct": 14.4,
+    "totalVotes": 74329
+   },
+   "Third Essex": {
+    "demPct": 61.1,
+    "demVotes": 47220,
+    "margin": -22.2,
+    "othVotes": 0,
+    "repPct": 38.9,
+    "repVotes": 30008,
+    "splitPct": 13.5,
+    "totalVotes": 77228
+   },
+   "Third Middlesex": {
+    "demPct": 60.4,
+    "demVotes": 53337,
+    "margin": -20.8,
+    "othVotes": 0,
+    "repPct": 39.6,
+    "repVotes": 34949,
+    "splitPct": 24.2,
+    "totalVotes": 88286
+   },
+   "Worcester & Middlesex": {
+    "demPct": 52.9,
+    "demVotes": 39528,
+    "margin": -5.8,
+    "othVotes": 0,
+    "repPct": 47.1,
+    "repVotes": 35238,
+    "splitPct": 8.1,
+    "totalVotes": 74766
+   },
+   "Worcester & Norfolk": {
+    "demPct": 51.0,
+    "demVotes": 40028,
+    "margin": -2.0,
+    "othVotes": 0,
+    "repPct": 49.0,
+    "repVotes": 38529,
+    "splitPct": 12.1,
+    "totalVotes": 78557
+   },
+   "Worcester, Hampden, Hampshire & Middlesex": {
+    "demPct": 49.8,
+    "demVotes": 36720,
+    "margin": 0.4,
+    "othVotes": 0,
+    "repPct": 50.2,
+    "repVotes": 37018,
+    "splitPct": 7.5,
+    "totalVotes": 73738
+   }
+  }
+ }
+}
