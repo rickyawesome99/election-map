@@ -58,8 +58,9 @@ export function ElectionResultFootnote({ r, house = false }: { r: RaceResult2026
     <p className="mt-3 text-[11px]" style={{ color: "var(--app-text-very-muted)" }}>
       {r.total <= 0
         ? "The only candidate on the ballot; the state prints no count for an unopposed race."
-        : <>Votes counted as of {fmtDate(r.asOf)}{house ? ", by the district's part of each county" : ", by county"}, from the <a href="https://civicapi.org" className="underline underline-offset-2" target="_blank" rel="noreferrer">civicAPI</a> feed. Unofficial until certified.</>}
+        : <>Votes counted as of {fmtDate(r.asOf)}{house ? ", by the district's part of each county" : ", by county"}, from {r.source === "official" ? "the state election office's count." : r.source === "ap" ? "The Associated Press's count of the state's results." : <>the <a href="https://civicapi.org" className="underline underline-offset-2" target="_blank" rel="noreferrer">civicAPI</a> feed.</>}</>}
       {r.total > 0 ? blocNote : ""}
+      {r.runoff && r.runoff.length === 2 ? ` These are the November 3 all-party round's votes. ${r.runoff[0].name} won the December 12 runoff over ${r.runoff[1].name}, ${fmtInt(r.runoff[0].votes)} to ${fmtInt(r.runoff[1].votes)}.` : ""}
       {r.called && !resultCalled(r) ? ` The seat is called for the ${r.winnerParty === "R" ? "Republicans" : "Democrats"}; the race between the two finalists is not.` : ""}{" "}
       <Link href="/overview" className="underline underline-offset-2" prefetch={false}>All results</Link>.
     </p>

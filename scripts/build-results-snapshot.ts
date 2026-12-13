@@ -19,13 +19,18 @@
 // the log. Review those: a real correction is taken with --accept IN-03,FL-08 (race labels). The all-time
 // high is no guide, since the feed's New York races once ran at exactly three times the real count.
 //
+// The feed stopped on 2026-11-28, before most states certified. data-entry/results_2026_certified.json
+// (scripts/build-results-certified.py) holds the certified counts, a state office's own file where we
+// read one and AP's elsewhere, and is laid over each payload before it is read: source = official or
+// ap on a row it changed. --no-certified leaves the feed as it is.
+//
 // A race that keeps failing falls back to the local intake's copy (data-entry/results-live/), and
 // is named in the log; with no copy either, nothing is written.
 import { existsSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { gunzipSync } from "node:zlib";
 import { resultsPriors } from "@/lib/final2026"; // the election-day priors, frozen
-import { CIVIC_BASE, normalizeRace } from "@/lib/resultsFeed";
+import { CIVIC_BASE, normalizeRace, partyOf, type RawCandidate } from "@/lib/resultsFeed";
 import { nightObservations, partyVotes, projectRace } from "@/lib/resultsNeedle";
 import { fitNight } from "@/lib/resultsNight";
 import { parseCsv } from "@/lib/turnout";
@@ -46,7 +51,7 @@ const SEAT_COLUMNS = [
   "dem_votes", "rep_votes", "other_votes", "total_votes", "party_d_votes", "party_r_votes", "margin", "feed_pct_reporting", "counted_share",
   "called", "called_at", "winner_party", "winner_name", "flip",
   "forecast_margin", "forecast_rating", "projected_margin", "projected_sigma", "projected_total", "projection_tier",
-  "county_votes", "candidates", "last_updated", "fetched_at", "source",
+  "county_votes", "candidates", "last_updated", "fetched_at", "source", "runoff",
 ] as const;
 const COUNTY_COLUMNS = [
   "office", "race_id", "label", "state", "fips", "county", "region_type", "feed_pct_reporting",
@@ -108,7 +113,8 @@ function holdBackDrops(all: RacePrior[], raw: Map<number, Payload>): Map<number,
   if (!existsSync(SEATS_FILE)) return held;
   const flag = process.argv.indexOf("--accept");
   const accepted = new Set(flag > 0 ? process.argv[flag + 1].split(",") : []);
-  const saved = new Map(parseCsv(readFileSync(SEATS_FILE, "utf8")).map((r) => [Number(r.civic_id), Number(r.total_votes)]));
+  // Only rows saved from the feed are a guide to the feed: a certified row's total is not the feed's.
+  const saved = new Map(parseCsv(readFileSync(SEATS_FILE, "utf8")).filter((r) => r.source === "feed" || r.source === "held").map((r) => [Number(r.civic_id), Number(r.total_votes)]));
   const waiting = new Map<number, { prior: RacePrior; total: number }>();
   for (const prior of all) {
     const hit = prior.civicId ? raw.get(prior.civicId) : undefined, total = saved.get(prior.civicId ?? 0);
@@ -139,6 +145,85 @@ function holdBackDrops(all: RacePrior[], raw: Map<number, Payload>): Map<number,
   return held;
 }
 
+// ---------------------------------------------------------------- certified counts over the feed
+
+type CertCand = { name: string; party: string; votes: number; write_in: boolean };
+type CertRace = { kind: "official" | "ap"; source: string; candidates: CertCand[]; counties: Record<string, { name: string; candidates: CertCand[] }> | null; total: number };
+type FeedRegion = { name?: string; type?: string; fips?: string; percent_reporting?: number | null; candidates?: RawCandidate[] };
+type FeedRace = { candidates?: RawCandidate[]; region_results?: Record<string, FeedRegion | null> | null; [k: string]: unknown };
+
+const CERTIFIED_FILE = join(process.cwd(), "data-entry", "results_2026_certified.json");
+const votesOf = (c: RawCandidate) => (typeof c.votes === "number" ? c.votes : Number(String(c.votes ?? 0).replace(/,/g, "")) || 0);
+const isWriteIn = (c: RawCandidate) => /write-?ins?\b|scatter/i.test(c.name ?? "") || c.party === "Write-In";
+/** A candidate's surname, as the feed, AP and the state files each spell the name. */
+const surname = (n: string) => n.normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[’`]/g, "'").split(/\s+and\s+|\s*\/\s*/i)[0].replace(/"[^"]*"|\([^)]*\)/g, " ").trim().toLowerCase().replace(/[.,']/g, "").replace(/\s+(jr|sr|ii|iii|iv)$/i, "").split(/\s+/).pop() ?? "";
+const sameSurname = (a: string, b: string) => !!a && !!b && (a === b || a.endsWith(`-${b}`) || b.endsWith(`-${a}`));
+const placeKey = (n: string) => n.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/\s+(county|parish|city|borough|census area|municipality)$/i, "").replace(/[^a-z0-9]/g, "");
+
+/** One list of candidates with the certified counts in. A state file replaces the feed's list (the
+ *  feed's spelling, winner and incumbent flags are kept where the surname and party match). AP's named
+ *  candidates take AP's count, and its write-in total takes the place of the feed's write-ins when AP
+ *  has one; whatever else the feed lists stays. */
+function certify(feed: RawCandidate[], cert: CertCand[], kind: CertRace["kind"], spelling?: RawCandidate[]): RawCandidate[] {
+  const pool = spelling ?? feed, used = new Set<RawCandidate>();
+  const match = (c: CertCand, from: RawCandidate[]) => {
+    if (c.write_in) return undefined;
+    const named = from.filter((f) => !used.has(f) && !isWriteIn(f) && sameSurname(surname(f.name ?? ""), surname(c.name)));
+    const hit = named.find((f) => partyOf(f.party) === partyOf(c.party)) ?? (named.length === 1 ? named[0] : undefined);
+    if (hit) used.add(hit);
+    return hit;
+  };
+  let out: RawCandidate[];
+  if (kind === "official") {
+    out = cert.map((c) => { const m = match(c, pool); return { name: m?.name ?? c.name, party: m?.party ?? c.party, votes: c.votes, winner: m?.winner, incumbent: m?.incumbent }; });
+  } else {
+    const apWriteIns = cert.filter((c) => c.write_in).reduce((a, c) => a + c.votes, 0);
+    out = feed.filter((f) => !(apWriteIns > 0 && isWriteIn(f))).map((f) => ({ ...f }));
+    for (const c of cert) {
+      if (c.write_in) continue;
+      const m = match(c, out);
+      if (m) m.votes = c.votes;
+      else { const sp = spelling ? match(c, spelling) : undefined; out.push({ name: sp?.name ?? c.name, party: sp?.party ?? c.party, votes: c.votes, winner: sp?.winner, incumbent: sp?.incumbent }); }
+    }
+    if (apWriteIns > 0) out.push({ name: "Write-in", party: "Nonpartisan", votes: apWriteIns });
+  }
+  const total = out.reduce((a, c) => a + votesOf(c), 0);
+  return out.map((c) => ({ ...c, percent: total > 0 ? Math.round((votesOf(c) / total) * 1e4) / 100 : 0 }));
+}
+
+/** The payload with a race's certified counts laid over it; `changed` when any count moved. */
+function applyCertified(raw: FeedRace, cert: CertRace | undefined): { raw: FeedRace; changed: boolean } {
+  if (!cert) return { raw, changed: false };
+  const feed = raw.candidates ?? [];
+  const candidates = certify(feed, cert.candidates, cert.kind);
+  let regions = raw.region_results ?? null;
+  if (cert.counties) {
+    // The feed's region for a certified county: by FIPS, else by name (it sends Virginia's cities without one).
+    const feedRegions = Object.values(raw.region_results ?? {}).filter((r): r is FeedRegion => !!r);
+    const byFips = new Map(feedRegions.filter((r) => r.fips).map((r) => [r.fips!, r]));
+    const byName = new Map<string, FeedRegion[]>();
+    for (const r of feedRegions) if (!r.fips) byName.set(placeKey(r.name ?? ""), [...(byName.get(placeKey(r.name ?? "")) ?? []), r]);
+    regions = Object.fromEntries(Object.entries(cert.counties).map(([fips, c]) => {
+      const named = byName.get(placeKey(c.name)) ?? [], city = fips.startsWith("51") && Number(fips.slice(2)) >= 500;
+      const old = byFips.get(fips) ?? named.find((r) => (r.type === "City") === city) ?? (named.length === 1 ? named[0] : undefined);
+      return [fips, { name: old?.name ?? c.name, type: old?.type ?? "County", fips, percent_reporting: 100, candidates: certify(old?.candidates ?? [], c.candidates, cert.kind, candidates) }];
+    }));
+  }
+  const sig = (cs: RawCandidate[] | undefined) => (cs ?? []).map(votesOf).filter((v) => v > 0).sort((a, b) => a - b).join(",");
+  const regionVotes = (rs: FeedRace["region_results"]) => Object.values(rs ?? {}).reduce((a, r) => a + (r?.candidates ?? []).reduce((x, c) => x + votesOf(c), 0), 0);
+  const changed = sig(feed) !== sig(candidates) || regionVotes(raw.region_results) !== regionVotes(regions);
+  return { raw: { ...raw, candidates, region_results: regions }, changed };
+}
+
+/** Louisiana's two House seats that went to the Dec 12 runoff. The row's votes stay the November round's party
+ *  blocs (the site counts Louisiana's House vote as the November party vote); the runoff decides the names, the
+ *  call and the winner, and its count goes in the `runoff` column (the race page's note reads it). Counts: Secretary of State, voterportal.sos.la.gov (unofficial when read 2026-12-13):
+ *  LA-05 Firment 83,499, Moore 60,718; LA-06 Miguez 80,132, Banks 62,091. */
+const RUNOFFS: Record<string, { dem: string; rep: string; winner: "D" | "R"; winnerName: string; at: string; runoff: string }> = {
+  "house|2205": { dem: "Pat Moore", rep: "Gabe Firment", winner: "R", winnerName: "Gabe Firment", at: "2026-12-12", runoff: "Gabe Firment (Republican) 83499; Pat Moore (Democratic) 60718" },
+  "house|2206": { dem: "Chauna Banks", rep: "Blake Miguez", winner: "R", winnerName: "Blake Miguez", at: "2026-12-12", runoff: "Blake Miguez (Republican) 80132; Chauna Banks (Democratic) 62091" },
+};
+
 /** Alaska ranked-choice races that went to a tabulation: the seat row carries the FINAL round (site rule), which
  *  the feed never sends (it stays on first choices). dem / rep are the slots' final-round votes; exhausted ballots
  *  drop out of the total. County rows stay first-choice: the Division prints no rounds by county.
@@ -157,10 +242,16 @@ async function main() {
   console.log(`Fetching ${all.length} races from civicAPI…`);
   const raw = await fetchAll(all);
   const held = holdBackDrops(all, raw);
+  const certified: Record<string, CertRace> = process.argv.includes("--no-certified") || !existsSync(CERTIFIED_FILE) ? {} : JSON.parse(readFileSync(CERTIFIED_FILE, "utf8")).races;
+  const certifiedBy = new Map<string, CertRace["kind"]>();
 
   // As the Results page: test payloads read as nothing in; the night fit is over every race at once.
   const pairs = all.map((prior) => {
-    const hit = prior.civicId ? held.get(prior.civicId) ?? raw.get(prior.civicId) : undefined;
+    const fed = prior.civicId ? held.get(prior.civicId) ?? raw.get(prior.civicId) : undefined;
+    const key = `${prior.office}|${prior.id}`;
+    const laid = fed ? applyCertified(fed.raw as FeedRace, certified[key]) : null;
+    if (laid?.changed) certifiedBy.set(key, certified[key].kind);
+    const hit = fed && laid ? { raw: laid.raw, at: fed.at } : undefined;
     const live: LiveRace | null = hit ? normalizeRace(prior, hit.raw as never, hit.at) : null;
     // A held race keeps any call the feed has made since.
     const latest = prior.civicId && held.has(prior.civicId) ? normalizeRace(prior, raw.get(prior.civicId)!.raw as never) : null;
@@ -188,8 +279,17 @@ async function main() {
       dem_votes: live?.dem ?? 0, rep_votes: live?.rep ?? 0, other_votes: live?.oth ?? 0, total_votes: live?.total ?? 0, party_d_votes: live ? partyVotes(prior, live).dem : 0, party_r_votes: live ? partyVotes(prior, live).rep : 0, margin: round(marginOf(live?.dem ?? 0, live?.rep ?? 0, live?.total ?? 0)), feed_pct_reporting: live ? round(live.percentReporting, 2) : "", counted_share: round(proj.countedShare, 4),
       called: proj.locked ? 1 : 0, called_at: live?.calledAt, winner_party: won, winner_name: live?.candidates.find((c) => c.winner)?.name, flip: won && prior.seatParty && won !== prior.seatParty ? 1 : 0,
       forecast_margin: round(prior.forecast.margin), forecast_rating: prior.forecast.rating, projected_margin: round(proj.margin), projected_sigma: round(proj.sigma), projected_total: proj.projectedTotal, projection_tier: proj.tier,
-      county_votes: live?.counties ? countyVotes : "", candidates: live?.candidates.map((c) => `${c.name} (${c.party}) ${c.votes}`).join("; "), last_updated: live?.lastUpdated, fetched_at: live ? new Date(live.fetchedAt).toISOString() : "", source: prior.civicId && held.has(prior.civicId) ? "held" : "feed",
+      county_votes: live?.counties ? countyVotes : "", candidates: live?.candidates.map((c) => `${c.name} (${c.party}) ${c.votes}`).join("; "), last_updated: live?.lastUpdated, fetched_at: live ? new Date(live.fetchedAt).toISOString() : "", source: certifiedBy.get(`${prior.office}|${prior.id}`) ?? (prior.civicId && held.has(prior.civicId) ? "held" : "feed"),
     });
+    if (live?.candidates.some((c) => c.winner) === false && proj.locked) console.warn(`  ${prior.label}: called, but no candidate carries the winner flag`);
+
+    const runoff = RUNOFFS[`${prior.office}|${prior.id}`];
+    if (runoff) {
+      Object.assign(seats[seats.length - 1], {
+        dem_name: runoff.dem, rep_name: runoff.rep, dem_incumbent: 0, rep_incumbent: 0, called: 1, called_at: runoff.at, winner_party: runoff.winner, winner_name: runoff.winnerName,
+        flip: prior.seatParty && runoff.winner !== prior.seatParty ? 1 : 0, runoff: runoff.runoff,
+      });
+    }
 
     const final = RCV_FINAL_ROUND[`${prior.office}|${prior.id}`];
     if (final && live && live.total > 0) {
@@ -226,7 +326,8 @@ async function main() {
   writeFileSync(SEATS_FILE, csv(SEAT_COLUMNS, seats));
   writeFileSync(COUNTIES_FILE, csv(COUNTY_COLUMNS, counties));
   const called = seats.filter((s) => s.called === 1).length, withVotes = seats.filter((s) => Number(s.total_votes) > 0).length;
-  console.log(`Wrote ${seats.length} seats (${withVotes} with votes, ${called} called, ${held.size} held) and ${counties.length} county rows.`);
+  const kinds = [...certifiedBy.values()];
+  console.log(`Wrote ${seats.length} seats (${withVotes} with votes, ${called} called, ${held.size} held; certified counts over the feed in ${kinds.length}: ${kinds.filter((k) => k === "official").length} state file, ${kinds.filter((k) => k === "ap").length} AP) and ${counties.length} county rows.`);
   if (gaps.length) console.log(`County rows differ from the race total by over ${AUDIT_GAP * 100}% in ${gaps.length} races:\n  ${gaps.join("\n  ")}`);
 }
 

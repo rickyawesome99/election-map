@@ -20,6 +20,7 @@ builder reads: data-entry/precincts/raw/medsl/{year}/by_state/LA.parquet.
 
   python3 scripts/precincts/fetch_louisiana.py 2019
   python3 scripts/precincts/fetch_louisiana.py 2023
+  python3 scripts/precincts/fetch_louisiana.py 2026   U.S. Senate and U.S. House, November 3 general (Level 140, 145)
 """
 from __future__ import annotations
 
@@ -35,8 +36,11 @@ import pandas as pd
 ROOT = Path(__file__).resolve().parents[2]
 RAW = ROOT / "data-entry" / "precincts" / "raw"
 BASE = "https://voterportal.sos.la.gov/ElectionResults/ElectionResults/Data?blob="
-DATES = {2019: ("20191012", "20191116"), 2023: ("20231014", "20231118")}
+DATES = {2019: ("20191012", "20191116"), 2023: ("20231014", "20231118"), 2026: ("20261103", None)}
 LEVEL = {"100": "GOV", "200": "SLDU", "205": "SLDL"}
+# 2026: the November 3 general for U.S. Senate and U.S. House, held under closed party primaries for the first time.
+# Districts 5 and 6 went on to a December 12 runoff; November is what is kept, as for the legislature.
+LEVEL_FEDERAL = {"140": "USS", "145": "USH"}
 PARTY = {"REP": "REPUBLICAN", "DEM": "DEMOCRAT", "IND": "INDEPENDENT", "NOPTY": "INDEPENDENT", "LBT": "LIBERTARIAN", "GRN": "GREEN"}
 
 
@@ -60,10 +64,10 @@ def as_list(x: object) -> list:
     return x if isinstance(x, list) else [] if x is None else [x]
 
 
-def election(date: str) -> dict[tuple[str, str], list[tuple]]:
+def election(date: str | None, level: dict[str, str] = LEVEL) -> dict[tuple[str, str], list[tuple]]:
     """(office, district) → rows (parish code, precinct, candidate, party, votes)."""
-    races = get(date, "ElectionRaces.htm")
     out: dict[tuple[str, str], list[tuple]] = {}
+    races = get(date, "ElectionRaces.htm") if date else None
     if not races:
         return out
     names: dict[str, str] = {}
@@ -75,11 +79,11 @@ def election(date: str) -> dict[tuple[str, str], list[tuple]]:
 
     learn(get(date, "RacesCandidates_Multiparish.htm"))
     for r in as_list(races["Races"]["Race"]):
-        office = LEVEL.get(r.get("Level"))
+        office = level.get(r.get("Level"))
         if not office:
             continue
         m = re.search(r"(\d+)(?:st|nd|rd|th)", r["OfficeTitleAndDesc"])
-        district = m.group(1) if (m and office != "GOV") else ""
+        district = m.group(1) if (m and office not in ("GOV", "USS")) else ""
         par = get(date, f"VotesRaceByParish/Votes_{r['RaceID']}.htm")
         rows = []
         for p in as_list(((par or {}).get("Parishes") or {}).get("Parish")):
@@ -98,9 +102,34 @@ def election(date: str) -> dict[tuple[str, str], list[tuple]]:
     return out
 
 
+def map_names(df: pd.DataFrame) -> pd.Series:
+    """The 2026 service prints "ward/precinct" with padding the precinct map does not carry ("00/01 A",
+    "01/003", "00/C01", "00/01-01"), and most parishes have no wards ("00"). Two readings, zeros and
+    spaces dropped: "ward-precinct" and the precinct alone; each parish takes the one that puts more of
+    its votes on a name the map has. Early Voting and Provisional Votes lines are left as they are."""
+    names: dict[str, set[str]] = {}
+    with open(ROOT / "data-entry" / "precincts" / "anchor" / "LA.geojsonl") as f:
+        for line in f:
+            p = json.loads(line)
+            p = p.get("properties", p)
+            names.setdefault(p["county"], set()).add(p["name"].upper())
+    bare = lambda x: re.sub(r"(?<![0-9])0+(?=[0-9])", "", re.sub(r"\s+", "", x)).upper()
+
+    def forms(x: str) -> tuple[str, str]:
+        m = re.fullmatch(r"(\d+)/(.+)", x)
+        return (f"{int(m.group(1))}-{bare(m.group(2))}", bare(m.group(2))) if m else (x, x)
+
+    out = df["precinct"].copy()
+    for county, g in df.groupby("county"):
+        f = g["precinct"].map(forms)
+        hit = [g["votes"][f.map(lambda t: t[i] in names.get(county, set()))].sum() for i in (0, 1)]
+        out[g.index] = f.map(lambda t: t[0 if hit[0] >= hit[1] else 1])
+    return out
+
+
 def main() -> None:
     year = int(sys.argv[1])
-    primary, runoff = (election(d) for d in DATES[year])
+    primary, runoff = (election(d, LEVEL_FEDERAL if year == 2026 else LEVEL) for d in DATES[year])
     rows = []
     stage = {}
     for key in sorted(set(primary) | set(runoff)):
@@ -112,6 +141,17 @@ def main() -> None:
         for pp, precinct, cand, party, votes in use:
             rows.append((f"22{2 * int(pp) - 1:03d}", f"PARISH {pp}", precinct, key[0], key[1], cand.upper(), PARTY.get(party, party), False, "TOTAL", votes))
     df = pd.DataFrame(rows, columns=["county", "jurisdiction", "precinct", "office", "district", "candidate", "party", "writein", "mode", "votes"])
+    if year == 2026:
+        df["precinct"] = map_names(df)
+        # Several Democrats and several Republicans ran in each House district in November. The site holds
+        # Louisiana's House vote as each party's November total, so a party with more than one candidate
+        # is one line here ("DEMOCRATIC CANDIDATES (3)"); other parties' candidates stay as they are.
+        major = df["office"].eq("USH") & df["party"].isin(["DEMOCRAT", "REPUBLICAN"])
+        n = df[major].groupby(["district", "party"])["candidate"].transform("nunique")
+        many = n[n > 1]
+        word = df.loc[many.index, "party"].map({"DEMOCRAT": "DEMOCRATIC", "REPUBLICAN": "REPUBLICAN"})
+        df.loc[many.index, "candidate"] = word + " CANDIDATES (" + many.astype(str) + ")"
+        df = df.groupby([c for c in df.columns if c != "votes"], as_index=False, sort=False)["votes"].sum()
     dest = RAW / "medsl" / str(year) / "by_state"
     dest.mkdir(parents=True, exist_ok=True)
     df.to_parquet(dest / "LA.parquet", index=False)

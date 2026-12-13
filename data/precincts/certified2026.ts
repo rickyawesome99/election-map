@@ -122,7 +122,7 @@ export const CERTIFIED_2026: Record<string, Certification> = {
     date: "2026-12-04",
     body: "Secretary of State",
     source: "https://www.ohiosos.gov/office/media-center/categories/press-releases/2026-12-04",
-    note: "Shown since Nov 26 from the county boards' official canvass, loaded county by county, 15 so far: Clermont, Crawford, Cuyahoga, Delaware, Franklin, Guernsey, Hancock, Lorain, Mercer, Morrow, Ottawa, Summit, Union, Warren and Wayne. The other 73 counties are empty until the statewide precinct file is read.",
+    note: "All 88 counties, read Dec 13 from the Secretary of State's official canvass by precinct; every candidate's precincts add up to the state's printed total. Write-in candidates have no precinct figures in the file. From Nov 26 to Dec 13 the page showed 15 counties read from the county boards' own canvass files.",
   },
   MD: {
     date: "2026-12-03",
@@ -136,6 +136,42 @@ export const CERTIFIED_2026: Record<string, Certification> = {
     source: "https://mynorthwest.com/mynorthwest-politics/washington-election/4307739",
     note: "Read Dec 5 from the Secretary of State's export of Dec 4. The export lists King County's precincts with no votes, so King comes from the county's own final precinct report, whose totals equal the state's. About 80% of votes sit on their own precinct; Snohomish, Yakima, Cowlitz and Lewis print precinct names the map cannot place and are spread within the county.",
   },
+  LA: {
+    date: "2026-11-17",
+    body: "Secretary of State (promulgation)",
+    source: "https://voterportal.sos.la.gov/ElectionResults/ElectionResults/Data?blob=ElectionDates.htm",
+    note: "No report of the promulgation was found: the Secretary of State's results service marks the Nov 3 election official, and Nov 17 is the statutory day. U.S. Senate and U.S. House only, read Dec 13; every race equals the totals already held. Early and provisional votes, 36% of the total, are parish-wide and spread over the parish's precincts. A party with several House candidates is shown as one line; districts 5 and 6 went to a Dec 12 runoff, which is not shown.",
+  },
+  AR: {
+    date: "2026-11-24",
+    body: "Secretary of State",
+    source: "https://governor.arkansas.gov/news_post/governor-sanders-declares-results-of-the-november-3rd-congressional-elections/",
+    note: "The governor's Nov 24 proclamation cites the certification; the day it was signed was not found. Read Dec 13 from the Secretary of State's results file, marked official, absentee and early votes under the voter's own precinct. The file leaves out eleven legislative districts that sit inside one county (House 9, 19 to 23, 84, 85, 91; Senate 30, 31).",
+  },
+  DE: {
+    date: "2026-11-10",
+    body: "Commissioner of Elections",
+    source: "https://www.thegreenpapers.com/G26/DE",
+    note: "The date is a third-party tracker's; no state notice was found. Read Dec 13 from the Department of Elections file by election district, marked OFFICIAL RESULTS, with absentee and early votes under the voter's own district; all 54 races equal the totals already held.",
+  },
+  TN: {
+    date: "2026-11-23",
+    body: "County election commissions; Secretary of State",
+    source: "https://sos.tn.gov/elections/results",
+    note: "No report of the state certification was found: Nov 23 is the day county certifications were due, and the Secretary of State has posted the Results by Precinct workbook read here on Dec 13. U.S. Senate, U.S. House and the legislature; the governor's race is canvassed by the General Assembly in January and is not in the file. Early and absentee votes are under the voter's own precinct.",
+  },
+  OK: {
+    date: "2026-11-10",
+    body: "State Election Board",
+    source: "https://oklahoma.gov/elections/elections-results/election-results/2026-election-results/november-general-election.html",
+    note: "No report of the certification was found: the board said it would certify Nov 10 and its page is headed Official Results. Read Dec 13 from the board's precinct-level export; all five offices equal the totals already held.",
+  },
+  KY: {
+    date: "2026-11-23",
+    body: "State Board of Elections",
+    source: "https://elect.ky.gov/results/2020-2029/Documents/2026%20General%20Certification%20of%20Vote%20Totals%20Final.pdf",
+    note: "The board has posted its Official Certification of vote totals; the document is undated, and Nov 23 is the statutory day. Read Dec 13 from the county recap sheets the board posts, 115 of 120 counties: Breathitt and Rowan are not posted, Lee's is a county summary, Magoffin's holds only a city election and Robertson's is the May primary. Calloway, Marshall, Kenton and Knox report fewer, combined precincts than the map has. Mail-in and early votes are under the voter's own precinct.",
+  },
   // Certified, no 2026 precinct rows loaded yet.
   FL: { date: "2026-11-17", body: "Elections Canvassing Commission", source: "https://flaccb.org/news/general-election-results-certified", note: "The state's precinct file for the general is not posted yet." },
   AK: { date: "2026-11-23", body: "Division of Elections", source: "https://www.adn.com/politics/2026/11/23/division-of-elections-certifies-alaska-election-results/" },
@@ -147,7 +183,16 @@ export const CERTIFIED_2026: Record<string, Certification> = {
   },
   CO: { date: "2026-11-27", body: "Secretary of State", source: "https://www.coloradosos.gov/pubs/newsRoom/pressReleases/2026/PR20261127GeneralCertified.html" },
   WI: { date: "2026-11-30", body: "Elections Commission chair", source: "https://www.wmtv15news.com/2026/11/30/wisconsin-elections-commission-certifies-november-election/", note: "The commission's site refuses automated requests, so the ward file has to be downloaded by hand." },
-  KS: { date: "2026-12-01", body: "State Board of Canvassers", source: "https://kansasreflector.com/2026/12/01/kansas-officials-certify-november-election-outcomes-after-close-race-audits-tweak-totals/", note: "Official vote totals are posted; the general's precinct workbooks were not up on Dec 2." },
+  PA: { date: "2026-12-08", body: "Secretary of the Commonwealth", source: "https://pa.gov/agencies/dos/newsroom/secretary-certifies-2026-general-election-results-" },
+  VA: { date: "2026-12-07", body: "State Board of Elections", source: "https://www.wdbj7.com/2026/12/07/virginia-board-elections-certifies-2026-midterm-election-results/", note: "Recount petitions are due Dec 17. U.S. Senate and U.S. House, read Dec 13 from the Department of Elections statewide precinct file, marked official Dec 7; absentee and early votes are under the voter's own precinct." },
+  OR: { date: "2026-12-10", body: "Secretary of State", source: "https://apps.oregon.gov/oregon-newsroom/OR/SOS/Posts/Post/secretary-read-certifies-2026-general-election-verifying-record-turnout" },
+  CA: {
+    date: "2026-12-11",
+    body: "Secretary of State",
+    source: "https://www.sos.ca.gov/administration/news-releases-and-advisories/2026-news-releases-and-advisories/california-secretary-state-shirley-n-weber-phd-has-certified-results-november-3-2026-general-election",
+    note: "The release is dated Dec 11 and does not give the day of signature.",
+  },
+  KS: { date: "2026-12-01", body: "State Board of Canvassers", source: "https://kansasreflector.com/2026/12/01/kansas-officials-certify-november-election-outcomes-after-close-race-audits-tweak-totals/", note: "U.S. Senate, U.S. House and governor, read Dec 13 from the Secretary of State's precinct workbooks; totals equal the Official Vote Totals. The Kansas House workbook was not posted yet. One small Johnson County precinct is redacted by the state." },
 };
 
 /**
@@ -160,4 +205,4 @@ export const SHOWN_EARLY_2026: Record<string, { since: string; note: string }> =
 export const shows2026 = (abbr: string): boolean => Boolean(CERTIFIED_2026[abbr] || SHOWN_EARLY_2026[abbr]);
 
 /** As-of date for the list above. */
-export const CERTIFIED_2026_AS_OF = "2026-12-05";
+export const CERTIFIED_2026_AS_OF = "2026-12-13";

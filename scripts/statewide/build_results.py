@@ -135,7 +135,7 @@ def main():
     race_rows, county_rows, log = [], [], []
     for race in sorted(races, key=lambda r: (r.state, r.seat_id, r.year, r.special)):
         tried, chosen = [], None
-        for name, fn in (("medsl", lambda: S.medsl(race)), ("civicapi", lambda: S.civicapi(race)), ("la_sos", lambda: S.louisiana(race)), ("openelections", lambda: S.openelections(race)), ("wikipedia", lambda: S.wikipedia(race, office_sources[(race.state, race.office)]))):
+        for name, fn in (("medsl", lambda: S.medsl(race)), ("ap", lambda: S.ap(race)), ("civicapi", lambda: S.civicapi(race)), ("la_sos", lambda: S.louisiana(race)), ("openelections", lambda: S.openelections(race)), ("wikipedia", lambda: S.wikipedia(race, office_sources[(race.state, race.office)]))):
             if name == "medsl" and (race.year % 2 or race.year > 2024):
                 continue
             found = fn()

@@ -14,13 +14,15 @@ where the file has them, otherwise build.py sums the counties).
     me_sos            ME               SoS workbooks, one per office: every contest by town (CD-2 by ward, first choices)
     nm_sos            NM               SoS precinct export per contest (postback): a sheet per county; totals CSV for state rows and parties
     ri_boe            RI               Board of Elections results API: statewide totals, each city/town's contests by precinct
+    de_doe            DE               Department of Elections JSON: every contest by election district, vote types in columns
+    ks_sos            KS               SoS precinct workbooks, one per office: a long sheet for 101 counties, a wide sheet for each of the four largest
     ct_sots           CT               SOTS report download: governor and district contests by polling place (CSV)
     vt_sos            VT               SoS election-result-data.xml: every office by town (split towns by House district part)
 """
-import csv, io, re, zipfile
+import csv, io, json, re, zipfile
 from collections import defaultdict
 
-from common import RAW, STATE_FIPS, Row, classify, county_fips, is_overunder, num, read_json, tidy_name
+from common import RAW, STATE_FIPS, Row, classify, county_fips, is_overunder, name_key, num, read_json, tidy_name
 
 
 def _row(state, contest, level, unit, unit_name, cand, party, votes, fips, vote_for=1, **kw):
@@ -656,7 +658,17 @@ def ct_sots(state="CT"):
     lines are added and the candidate keeps the major party. The unit is "<number>-<polling place>" as
     Lookupdata.json numbers it within the town, the form the map's precincts carry; the county is the
     town's (the eight historical counties). Probate judges ride along in the district reports and are
-    dropped by classify(). The governor's line names the ticket ("A and B")."""
+    dropped by classify(). The governor's line names the ticket ("A and B").
+
+    On 2026-12-13 the site's report download returned only its header line. With no reports on disk the
+    last build's Connecticut precinct rows are read instead (raw/direct/CT/last_build.csv.gz: the committed
+    precincts/CT.csv.gz with each candidate's party from candidates.csv), which gives the same races."""
+    last = RAW / "direct" / state / "last_build.csv.gz"
+    if not (RAW / "direct" / state / "governor.csv").exists() and last.exists():
+        import gzip
+        with gzip.open(last, "rt", newline="") as f:
+            return [Row(office=r["office"], state=state, seat=r["seat"], special=int(r["special"]), level="precinct", unit=f"{r['county_fips']}:{r['precinct_id']}",
+                        unit_name=r["precinct_name"], candidate=r["candidate"], party=r["party"], votes=int(r["votes"]), county_fips=r["county_fips"]) for r in csv.DictReader(f)], set()
     look = read_json(RAW / "direct" / state / "Lookupdata.json")
     county = {t["TownName"]: look["counties"][t["CountyID"]] for t in look["countyTowns"]}
     place = {}
@@ -696,4 +708,116 @@ def ct_sots(state="CT"):
     return out, unmatched
 
 
-ADAPTERS = {"md_sbe": md_sbe, "ma_sec": ma_sec, "ct_sots": ct_sots, "ri_boe": ri_boe, "nm_sos": nm_sos, "me_sos": me_sos, "vt_sos": vt_sos, "al_sos": al_sos, "results_export_counties": results_export_counties, "wy_sos": wy_sos, "clarity": clarity, "results_export": results_export, "enhanced_voting": enhanced_voting, "ncsbe": ncsbe, "mn_sos": mn_sos, "hi_oe": hi_oe}
+def ks_sos(state="KS"):
+    """Kansas Secretary of State precinct-level workbooks, one per office (raw/direct/KS/*.xlsx, see
+    fetch.py). The first sheet is long (County, Precinct, Race, Candidate "Last, First", Party, Votes,
+    VTD) and holds 101 counties. Johnson, Sedgwick, Shawnee and Wyandotte each have a sheet of their own
+    in the county's layout: header rows ending in the candidates ("DEM Adam Hamilton" or just the name),
+    a row per precinct, then COUNTY TOTALS. Their candidates are matched to the long sheet's by surname,
+    which also gives the party and, where the header names no district, the contest. Advance and mail
+    ballots are already in the voter's precinct. A cell printed REDACTED (one small Johnson precinct) reads
+    0, so county and state rows are given here: the four counties' own totals lines and, for the rest,
+    the precincts added up. The unit is "County-Precinct", the name the map's precincts carry. The
+    governor's line names the ticket ("A / B"): the first name is kept."""
+    import glob
+    import openpyxl
+    party_of = {"DEM": "Democratic", "REP": "Republican", "LIB": "Libertarian"}
+    out, unmatched = [], set()
+    for path in sorted(glob.glob(str(RAW / "direct" / state / "*.xlsx"))):
+        wb = openpyxl.load_workbook(path, read_only=True, data_only=True)
+        known = defaultdict(list)                 # surname → [(contest, candidate, party)]
+        county = defaultdict(int)                 # (contest, candidate, party, fips, county name) → votes
+        vote = lambda v: 0 if "redact" in str(v).lower() else num(v)   # "REDACTED", "redacted per KSA 25-2701(a)(2)"
+
+        def add(contest, cand, party, fips, cname, pct, v):
+            r = _row(state, contest, "precinct", f"{fips}:{cname}-{pct}", f"{cname}-{pct}", cand, party, v, fips)
+            if r:
+                out.append(r)
+
+        for i, row in enumerate(wb.worksheets[0].iter_rows(values_only=True)):
+            if i == 0 or not row or not row[0]:
+                continue
+            cname, pct, contest, cand, party, v = (str(x).strip() if isinstance(x, str) else x for x in row[:6])
+            last, _, first = cand.split(" / ")[0].partition(",")
+            name = re.sub(r"\s+", " ", f"{first.strip()} {last.strip()}").strip()
+            if (contest, name, party) not in known[name_key(name)]:
+                known[name_key(name)].append((contest, name, party))
+            fips = county_fips(state, cname)
+            if not fips:
+                unmatched.add(cname)
+            add(contest, name, party, fips, cname, pct, num(v))
+            county[(contest, name, party, fips, cname)] += num(v)
+        for ws in wb.worksheets[1:]:
+            cname = ws.title.strip().title()
+            fips = county_fips(state, cname)
+            if not fips:
+                unmatched.add(cname)
+            rows = [list(r) for r in ws.iter_rows(values_only=True)]
+            first = next(i for i, r in enumerate(rows) if len(r) > 2 and (isinstance(r[2], (int, float)) or "redact" in str(r[2]).lower()))
+            cols = {}
+            for j in range(2, len(rows[0])):
+                label = re.sub(r"^(DEM|REP|LIB)\s+", "", str(rows[first - 1][j] or "").strip())
+                if not label:
+                    continue
+                head = str(rows[0][j] or "")
+                dist = re.search(r"(\d+)", head)
+                hits = [k for k in known[name_key(label.split(" / ")[0])] if not dist or re.search(rf"\b{dist.group(1)}$", k[0])]
+                if len(hits) != 1:
+                    raise RuntimeError(f"KS {ws.title} {head!r} {label!r}: {len(hits)} candidates match")
+                cols[j] = hits[0]
+            for r in rows[first:]:
+                pct = str(r[1] if r[1] is not None else "").strip()
+                if not pct:
+                    continue
+                for j, (contest, name, party) in cols.items():
+                    if pct.upper() == "COUNTY TOTALS":
+                        county[(contest, name, party, fips, cname)] += vote(r[j])
+                    else:
+                        add(contest, name, party, fips, cname, pct, vote(r[j]))
+        state_tot = defaultdict(int)
+        for (contest, name, party, fips, cname), v in county.items():
+            state_tot[(contest, name, party)] += v
+            r = _row(state, contest, "county", fips, cname, name, party, v, fips)
+            if r:
+                out.append(r)
+        for (contest, name, party), v in state_tot.items():
+            r = _row(state, contest, "state", "", state, name, party, v, "")
+            if r:
+                out.append(r)
+    return out, unmatched
+
+
+def de_doe(state="DE"):
+    """Delaware Department of Elections, results by election district (raw/direct/DE.json =
+    Election_ByElectionDistrict_ID_GE2026.json): one line per district, contest and candidate, with
+    machine, absentee and early votes already under the voter's own district and a Total Votes column
+    (numbers are strings with thousands commas). A district prints as "Election District 01-02":
+    representative district 1, election district 2, and "01-02" is the name the map's precincts carry.
+    The file has no county, so each district takes the county of the map precinct of that name."""
+    with open(RAW.parents[2] / "data-entry" / "precincts" / "anchor" / f"{state}.geojsonl") as f:
+        county = {}
+        for line in f:
+            p = json.loads(line)
+            p = p.get("properties", p)
+            county[p["name"]] = p["county"]
+    with open(RAW / "direct" / f"{state}.json", encoding="utf-8-sig") as f:
+        d = json.load(f)
+    out, unmatched = [], set()
+    rd_county = {}
+    for name, fips in county.items():
+        rd_county.setdefault(name.split("-")[0], set()).add(fips)
+    for r in d:
+        ed = r["Election District"].replace("Election District", "").strip()
+        fips = county.get(ed, "")
+        if not fips:                                   # a district the map lacks: its representative district's county, when that is a single one
+            alt = rd_county.get(ed.split("-")[0], set())
+            fips = next(iter(alt)) if len(alt) == 1 else ""
+        if not fips:
+            unmatched.add(ed)
+        row = _row(state, r["Contest Title"], "precinct", f"{fips}:{ed}", ed, tidy_name(r["Candidate Name"]), r["Party Name"], num(r["Total Votes"]), fips)
+        if row:
+            out.append(row)
+    return out, unmatched
+
+
+ADAPTERS = {"de_doe": de_doe, "ks_sos": ks_sos, "md_sbe": md_sbe, "ma_sec": ma_sec, "ct_sots": ct_sots, "ri_boe": ri_boe, "nm_sos": nm_sos, "me_sos": me_sos, "vt_sos": vt_sos, "al_sos": al_sos, "results_export_counties": results_export_counties, "wy_sos": wy_sos, "clarity": clarity, "results_export": results_export, "enhanced_voting": enhanced_voting, "ncsbe": ncsbe, "mn_sos": mn_sos, "hi_oe": hi_oe}

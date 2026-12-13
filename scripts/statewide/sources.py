@@ -190,6 +190,50 @@ def civicapi(race: Race) -> Found | None:
     return Found("civicapi", f"civicAPI race {keys[0]} ({races[keys[0]]['election_name']})", counties, parties)
 
 
+# ── AP's 2026 counts fetched by scripts/statewide/fetch_ap.py ──────────────────────────────
+
+@lru_cache(maxsize=None)
+def _ap_state(state: str):
+    f = RAW / "ap" / f"{STATE_NAMES[state].lower().replace(' ', '-')}.json"
+    out = []
+    for r in json.loads(f.read_text()).get("races", []) if f.exists() else []:
+        # A race's own file has the county rows the state file leaves out.
+        m = re.search(r"/results-([^/]+)\.html$", r.get("url") or "")
+        own = RAW / "ap" / "race" / f"{m.group(1)}.json" if m else None
+        out.append(json.loads(own.read_text())["races"][0] if own and own.exists() and len(r["reporting_units"]) == 1 else r)
+    return out
+
+
+def ap(race: Race) -> Found | None:
+    """The Associated Press's count of a Nov 3, 2026 race, by county (New England's towns summed to their
+    county). Used ahead of civicAPI, which stopped before certification."""
+    if race.date != "2026-11-03":
+        return None
+    def name(r, c):
+        m = r["candidate_metadata"][c["nyt_id"]]
+        return " ".join(x for x in (m.get("first_name"), m.get("last_name")) if x)
+    races = {r["nyt_id"]: r for r in _ap_state(race.state) if r.get("coverage") == "state" and r["office_id"] not in ("I", "S", "G") and len(r["reporting_units"]) > 1}
+    keys = pick_group(race, races, lambda r: {name(r, c) for c in r["reporting_units"][0]["candidates"]})
+    if len(keys) > 1:
+        keys = sorted(keys, key=lambda k: -office_overlap(race, races[k]["office"]))[:1]
+    if not keys:
+        return None
+    r = races[keys[0]]
+    counties, parties = defaultdict(lambda: defaultdict(int)), {}
+    for u in r["reporting_units"][1:]:
+        if u["level"] not in ("county", "township") or not u.get("fips_county"):
+            continue
+        for c in u["candidates"]:
+            counties[u["fips_state"] + u["fips_county"]][name(r, c)] += c["votes"]["total"]
+    top = r["reporting_units"][0]
+    for c in top["candidates"]:
+        parties[name(r, c)] = {"DEM": "Democratic", "GOP": "Republican"}.get((r["candidate_metadata"][c["nyt_id"]].get("party") or {}).get("nyt_id") or "", (r["candidate_metadata"][c["nyt_id"]].get("party") or {}).get("name") or "")
+    # Towns and wards can repeat one another; rows that do not add up to the race are not used.
+    if not counties or sum(v for row in counties.values() for v in row.values()) != top["total_votes"]:
+        return None
+    return Found("ap", f"The Associated Press, {r['office']} ({r['nyt_id']})", {k: dict(v) for k, v in counties.items()}, parties)
+
+
 # ── Wikipedia "By county" tables ────────────────────────────────────────────────
 
 _spec = importlib.util.spec_from_file_location("wp", ROOT / "scripts" / "scrape-county-house-2024.py")

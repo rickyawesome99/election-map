@@ -454,9 +454,9 @@ year,state,district,county_fips,county_name,dem,gop,oth,total,source
 2026,CT,5,09003,Hartford,41174,23448,4,64626,Connecticut Secretary of the State
 2026,CT,5,09005,Litchfield,31848,30974,12,62834,Connecticut Secretary of the State
 2026,CT,5,09009,New Haven,39158,28267,38,67463,Connecticut Secretary of the State
-2026,DE,1,10001,Kent,36823,26565,0,63388,civicAPI
-2026,DE,1,10003,New Castle,145716,53658,0,199374,civicAPI
-2026,DE,1,10005,Sussex,61148,54793,0,115941,civicAPI
+2026,DE,1,10001,Kent,36823,26565,0,63388,Delaware Department of Elections
+2026,DE,1,10003,New Castle,145716,53658,0,199374,Delaware Department of Elections
+2026,DE,1,10005,Sussex,61148,54793,0,115941,Delaware Department of Elections
 2026,FL,1,12033,Escambia,52455,61726,2045,116226,civicAPI
 2026,FL,1,12091,Okaloosa,24925,50906,1531,77362,civicAPI
 2026,FL,1,12113,Santa Rosa,21288,51663,1382,74333,civicAPI
@@ -1140,115 +1140,115 @@ year,state,district,county_fips,county_name,dem,gop,oth,total,source
 2026,IN,9,18143,Scott,2021,3885,157,6063,civicAPI
 2026,IN,9,18155,Switzerland,764,1748,47,2559,civicAPI
 2026,IN,9,18175,Washington,2571,5607,344,8522,civicAPI
-2026,KS,1,20009,Barton,1935,6291,202,8428,civicAPI
-2026,KS,1,20023,Cheyenne,155,893,28,1076,civicAPI
-2026,KS,1,20025,Clark,119,607,23,749,civicAPI
-2026,KS,1,20027,Clay,707,2501,102,3310,civicAPI
-2026,KS,1,20029,Cloud,697,2353,96,3146,civicAPI
-2026,KS,1,20039,Decatur,160,916,19,1095,civicAPI
-2026,KS,1,20041,Dickinson,1680,5291,208,7179,civicAPI
-2026,KS,1,20045,Douglas,31393,7070,1055,39518,civicAPI
-2026,KS,1,20051,Ellis,3174,7177,265,10616,civicAPI
-2026,KS,1,20053,Ellsworth,522,1659,68,2249,civicAPI
-2026,KS,1,20055,Finney,4135,4772,275,9182,civicAPI
-2026,KS,1,20057,Ford,3215,3787,184,7186,civicAPI
-2026,KS,1,20063,Gove,119,819,21,959,civicAPI
-2026,KS,1,20065,Graham,165,805,40,1010,civicAPI
-2026,KS,1,20067,Grant,397,1190,59,1646,civicAPI
-2026,KS,1,20069,Gray,301,1292,53,1646,civicAPI
-2026,KS,1,20071,Greeley,65,366,12,443,civicAPI
-2026,KS,1,20075,Hamilton,114,442,17,573,civicAPI
-2026,KS,1,20081,Haskell,214,751,28,993,civicAPI
-2026,KS,1,20083,Hodgeman,105,605,21,731,civicAPI
-2026,KS,1,20085,Jackson,1537,3169,234,4940,civicAPI
-2026,KS,1,20087,Jefferson,2683,4931,260,7874,civicAPI
-2026,KS,1,20089,Jewell,134,1038,31,1203,civicAPI
-2026,KS,1,20093,Kearny,194,818,21,1033,civicAPI
-2026,KS,1,20101,Lane,89,564,21,674,civicAPI
-2026,KS,1,20105,Lincoln,195,1058,28,1281,civicAPI
-2026,KS,1,20109,Logan,154,938,23,1115,civicAPI
-2026,KS,1,20117,Marshall,968,2825,109,3902,civicAPI
-2026,KS,1,20113,McPherson,3474,7754,260,11488,civicAPI
-2026,KS,1,20119,Meade,239,1078,42,1359,civicAPI
-2026,KS,1,20123,Mitchell,397,2033,43,2473,civicAPI
-2026,KS,1,20129,Morton,111,623,23,757,civicAPI
-2026,KS,1,20135,Ness,126,939,15,1080,civicAPI
-2026,KS,1,20137,Norton,289,1472,36,1797,civicAPI
-2026,KS,1,20141,Osborne,182,1073,42,1297,civicAPI
-2026,KS,1,20143,Ottawa,379,1994,66,2439,civicAPI
-2026,KS,1,20145,Pawnee,228,756,32,1016,civicAPI
-2026,KS,1,20147,Phillips,223,1706,45,1974,civicAPI
-2026,KS,1,20149,Pottawatomie,3011,7496,319,10826,civicAPI
-2026,KS,1,20153,Rawlins,160,895,24,1079,civicAPI
-2026,KS,1,20155,Reno,7502,13498,626,21626,civicAPI
-2026,KS,1,20157,Republic,341,1555,49,1945,civicAPI
-2026,KS,1,20159,Rice,749,2413,90,3252,civicAPI
-2026,KS,1,20161,Riley,10758,8697,497,19952,civicAPI
-2026,KS,1,20163,Rooks,295,1581,48,1924,civicAPI
-2026,KS,1,20165,Rush,229,1032,31,1292,civicAPI
-2026,KS,1,20167,Russell,489,1978,84,2551,civicAPI
-2026,KS,1,20169,Saline,6869,12161,528,19558,civicAPI
-2026,KS,1,20171,Scott,252,1356,47,1655,civicAPI
-2026,KS,1,20175,Seward,2114,1949,104,4167,civicAPI
-2026,KS,1,20179,Sheridan,110,960,16,1086,civicAPI
-2026,KS,1,20181,Sherman,310,1556,42,1908,civicAPI
-2026,KS,1,20183,Smith,235,1255,33,1523,civicAPI
-2026,KS,1,20187,Stanton,107,407,13,527,civicAPI
-2026,KS,1,20189,Stevens,249,1064,47,1360,civicAPI
-2026,KS,1,20193,Thomas,526,2264,55,2845,civicAPI
-2026,KS,1,20195,Trego,184,1141,32,1357,civicAPI
-2026,KS,1,20199,Wallace,45,552,6,603,civicAPI
-2026,KS,1,20201,Washington,294,1811,46,2151,civicAPI
-2026,KS,1,20203,Wichita,108,567,19,694,civicAPI
-2026,KS,2,20001,Allen,1401,2576,123,4100,civicAPI
-2026,KS,2,20005,Atchison,1874,3098,193,5165,civicAPI
-2026,KS,2,20011,Bourbon,1298,3131,142,4571,civicAPI
-2026,KS,2,20013,Brown,955,2299,131,3385,civicAPI
-2026,KS,2,20017,Chase,309,811,30,1150,civicAPI
-2026,KS,2,20021,Cherokee,1811,4083,157,6051,civicAPI
-2026,KS,2,20031,Coffey,800,2473,102,3375,civicAPI
-2026,KS,2,20037,Crawford,5668,6312,257,12237,civicAPI
-2026,KS,2,20043,Doniphan,511,1972,85,2568,civicAPI
-2026,KS,2,20045,Douglas,5450,5220,375,11045,civicAPI
-2026,KS,2,20061,Geary,3015,3336,369,6720,civicAPI
-2026,KS,2,20085,Jackson,77,211,13,301,civicAPI
-2026,KS,2,20099,Labette,2278,3450,112,5840,civicAPI
-2026,KS,2,20103,Leavenworth,12176,14887,1208,28271,civicAPI
-2026,KS,2,20107,Linn,754,2765,107,3626,civicAPI
-2026,KS,2,20111,Lyon,5067,5667,470,11204,civicAPI
-2026,KS,2,20115,Marion,1167,3397,141,4705,civicAPI
-2026,KS,2,20125,Montgomery,2602,6207,227,9036,civicAPI
-2026,KS,2,20127,Morris,691,1553,93,2337,civicAPI
-2026,KS,2,20131,Nemaha,748,3631,126,4505,civicAPI
-2026,KS,2,20133,Neosho,1951,2896,87,4934,civicAPI
-2026,KS,2,20139,Osage,1797,4034,257,6088,civicAPI
-2026,KS,2,20177,Shawnee,36388,30202,3254,69844,civicAPI
-2026,KS,2,20197,Wabaunsee,891,2278,89,3258,civicAPI
-2026,KS,2,20205,Wilson,681,2057,61,2799,civicAPI
-2026,KS,2,20207,Woodson,252,836,30,1118,civicAPI
-2026,KS,2,20209,Wyandotte,20065,6461,962,27488,civicAPI
-2026,KS,3,20003,Anderson,750,2036,72,2858,civicAPI
-2026,KS,3,20059,Franklin,3817,5733,239,9789,civicAPI
-2026,KS,3,20091,Johnson,180732,108829,5895,295456,civicAPI
-2026,KS,3,20121,Miami,5402,8360,331,14093,civicAPI
-2026,KS,3,20209,Wyandotte,10349,4579,385,15313,civicAPI
-2026,KS,4,20007,Barber,248,1367,54,1669,civicAPI
-2026,KS,4,20015,Butler,8646,16694,721,26061,civicAPI
-2026,KS,4,20019,Chautauqua,180,909,21,1110,civicAPI
-2026,KS,4,20033,Comanche,106,507,18,631,civicAPI
-2026,KS,4,20035,Cowley,3657,6574,249,10480,civicAPI
-2026,KS,4,20047,Edwards,195,809,18,1022,civicAPI
-2026,KS,4,20049,Elk,168,821,33,1022,civicAPI
-2026,KS,4,20073,Greenwood,469,1689,55,2213,civicAPI
-2026,KS,4,20077,Harper,371,1462,32,1865,civicAPI
-2026,KS,4,20079,Harvey,5762,7640,298,13700,civicAPI
-2026,KS,4,20095,Kingman,719,2344,58,3121,civicAPI
-2026,KS,4,20097,Kiowa,132,732,18,882,civicAPI
-2026,KS,4,20145,Pawnee,265,752,26,1043,civicAPI
-2026,KS,4,20151,Pratt,905,2298,92,3295,civicAPI
-2026,KS,4,20173,Sedgwick,90031,87904,4220,182155,civicAPI
-2026,KS,4,20185,Stafford,306,1164,34,1504,civicAPI
-2026,KS,4,20191,Sumner,2408,5489,240,8137,civicAPI
+2026,KS,1,20009,Barton,1957,6324,203,8484,Kansas Secretary of State
+2026,KS,1,20023,Cheyenne,156,896,28,1080,Kansas Secretary of State
+2026,KS,1,20025,Clark,121,615,23,759,Kansas Secretary of State
+2026,KS,1,20027,Clay,720,2546,103,3369,Kansas Secretary of State
+2026,KS,1,20029,Cloud,713,2375,97,3185,Kansas Secretary of State
+2026,KS,1,20039,Decatur,163,925,19,1107,Kansas Secretary of State
+2026,KS,1,20041,Dickinson,1701,5350,213,7264,Kansas Secretary of State
+2026,KS,1,20045,Douglas,32288,7198,1096,40582,Kansas Secretary of State
+2026,KS,1,20051,Ellis,3236,7249,268,10753,Kansas Secretary of State
+2026,KS,1,20053,Ellsworth,531,1692,68,2291,Kansas Secretary of State
+2026,KS,1,20055,Finney,4292,4855,280,9427,Kansas Secretary of State
+2026,KS,1,20057,Ford,3344,3835,194,7373,Kansas Secretary of State
+2026,KS,1,20063,Gove,137,953,21,1111,Kansas Secretary of State
+2026,KS,1,20065,Graham,168,816,40,1024,Kansas Secretary of State
+2026,KS,1,20067,Grant,407,1200,61,1668,Kansas Secretary of State
+2026,KS,1,20069,Gray,305,1304,55,1664,Kansas Secretary of State
+2026,KS,1,20071,Greeley,66,374,12,452,Kansas Secretary of State
+2026,KS,1,20075,Hamilton,115,446,17,578,Kansas Secretary of State
+2026,KS,1,20081,Haskell,216,761,30,1007,Kansas Secretary of State
+2026,KS,1,20083,Hodgeman,107,617,23,747,Kansas Secretary of State
+2026,KS,1,20085,Jackson,1553,3196,236,4985,Kansas Secretary of State
+2026,KS,1,20087,Jefferson,2737,4992,263,7992,Kansas Secretary of State
+2026,KS,1,20089,Jewell,135,1045,32,1212,Kansas Secretary of State
+2026,KS,1,20093,Kearny,200,827,22,1049,Kansas Secretary of State
+2026,KS,1,20101,Lane,89,570,21,680,Kansas Secretary of State
+2026,KS,1,20105,Lincoln,196,1065,28,1289,Kansas Secretary of State
+2026,KS,1,20109,Logan,156,940,23,1119,Kansas Secretary of State
+2026,KS,1,20117,Marshall,976,2857,112,3945,Kansas Secretary of State
+2026,KS,1,20113,McPherson,3572,7911,267,11750,Kansas Secretary of State
+2026,KS,1,20119,Meade,243,1089,42,1374,Kansas Secretary of State
+2026,KS,1,20123,Mitchell,404,2046,43,2493,Kansas Secretary of State
+2026,KS,1,20129,Morton,114,631,23,768,Kansas Secretary of State
+2026,KS,1,20135,Ness,129,954,16,1099,Kansas Secretary of State
+2026,KS,1,20137,Norton,292,1491,36,1819,Kansas Secretary of State
+2026,KS,1,20141,Osborne,186,1084,43,1313,Kansas Secretary of State
+2026,KS,1,20143,Ottawa,384,2017,66,2467,Kansas Secretary of State
+2026,KS,1,20145,Pawnee,234,765,32,1031,Kansas Secretary of State
+2026,KS,1,20147,Phillips,230,1733,48,2011,Kansas Secretary of State
+2026,KS,1,20149,Pottawatomie,3040,7581,322,10943,Kansas Secretary of State
+2026,KS,1,20153,Rawlins,161,904,25,1090,Kansas Secretary of State
+2026,KS,1,20155,Reno,7621,13667,640,21928,Kansas Secretary of State
+2026,KS,1,20157,Republic,351,1569,49,1969,Kansas Secretary of State
+2026,KS,1,20159,Rice,757,2423,93,3273,Kansas Secretary of State
+2026,KS,1,20161,Riley,11014,8847,518,20379,Kansas Secretary of State
+2026,KS,1,20163,Rooks,296,1597,49,1942,Kansas Secretary of State
+2026,KS,1,20165,Rush,229,1037,31,1297,Kansas Secretary of State
+2026,KS,1,20167,Russell,492,1989,84,2565,Kansas Secretary of State
+2026,KS,1,20169,Saline,6983,12299,535,19817,Kansas Secretary of State
+2026,KS,1,20171,Scott,260,1374,49,1683,Kansas Secretary of State
+2026,KS,1,20175,Seward,2172,1979,105,4256,Kansas Secretary of State
+2026,KS,1,20179,Sheridan,111,950,18,1079,Kansas Secretary of State
+2026,KS,1,20181,Sherman,312,1577,42,1931,Kansas Secretary of State
+2026,KS,1,20183,Smith,244,1274,34,1552,Kansas Secretary of State
+2026,KS,1,20187,Stanton,110,411,13,534,Kansas Secretary of State
+2026,KS,1,20189,Stevens,253,1089,48,1390,Kansas Secretary of State
+2026,KS,1,20193,Thomas,539,2297,59,2895,Kansas Secretary of State
+2026,KS,1,20195,Trego,187,1151,32,1370,Kansas Secretary of State
+2026,KS,1,20199,Wallace,48,568,7,623,Kansas Secretary of State
+2026,KS,1,20201,Washington,296,1822,46,2164,Kansas Secretary of State
+2026,KS,1,20203,Wichita,110,572,21,703,Kansas Secretary of State
+2026,KS,2,20001,Allen,1407,2595,124,4126,Kansas Secretary of State
+2026,KS,2,20005,Atchison,1898,3116,196,5210,Kansas Secretary of State
+2026,KS,2,20011,Bourbon,1314,3179,145,4638,Kansas Secretary of State
+2026,KS,2,20013,Brown,966,2313,134,3413,Kansas Secretary of State
+2026,KS,2,20017,Chase,311,815,31,1157,Kansas Secretary of State
+2026,KS,2,20021,Cherokee,1834,4132,161,6127,Kansas Secretary of State
+2026,KS,2,20031,Coffey,807,2487,107,3401,Kansas Secretary of State
+2026,KS,2,20037,Crawford,5785,6398,270,12453,Kansas Secretary of State
+2026,KS,2,20043,Doniphan,513,1978,85,2576,Kansas Secretary of State
+2026,KS,2,20045,Douglas,5526,5278,381,11185,Kansas Secretary of State
+2026,KS,2,20061,Geary,3084,3397,380,6861,Kansas Secretary of State
+2026,KS,2,20085,Jackson,77,213,13,303,Kansas Secretary of State
+2026,KS,2,20099,Labette,2299,3470,116,5885,Kansas Secretary of State
+2026,KS,2,20103,Leavenworth,12266,15020,1224,28510,Kansas Secretary of State
+2026,KS,2,20107,Linn,768,2816,111,3695,Kansas Secretary of State
+2026,KS,2,20111,Lyon,5157,5728,482,11367,Kansas Secretary of State
+2026,KS,2,20115,Marion,1191,3449,146,4786,Kansas Secretary of State
+2026,KS,2,20125,Montgomery,2666,6297,232,9195,Kansas Secretary of State
+2026,KS,2,20127,Morris,698,1571,94,2363,Kansas Secretary of State
+2026,KS,2,20131,Nemaha,753,3676,128,4557,Kansas Secretary of State
+2026,KS,2,20133,Neosho,1979,2936,91,5006,Kansas Secretary of State
+2026,KS,2,20139,Osage,1811,4072,261,6144,Kansas Secretary of State
+2026,KS,2,20177,Shawnee,36910,30462,3340,70712,Kansas Secretary of State
+2026,KS,2,20197,Wabaunsee,896,2304,90,3290,Kansas Secretary of State
+2026,KS,2,20205,Wilson,681,2057,61,2799,Kansas Secretary of State
+2026,KS,2,20207,Woodson,261,854,30,1145,Kansas Secretary of State
+2026,KS,2,20209,Wyandotte,20615,6576,990,28181,Kansas Secretary of State
+2026,KS,3,20003,Anderson,756,2053,72,2881,Kansas Secretary of State
+2026,KS,3,20059,Franklin,3882,5804,242,9928,Kansas Secretary of State
+2026,KS,3,20091,Johnson,184049,110533,6046,300628,Kansas Secretary of State
+2026,KS,3,20121,Miami,5462,8449,335,14246,Kansas Secretary of State
+2026,KS,3,20209,Wyandotte,10542,4650,394,15586,Kansas Secretary of State
+2026,KS,4,20007,Barber,254,1382,55,1691,Kansas Secretary of State
+2026,KS,4,20015,Butler,8720,16865,729,26314,Kansas Secretary of State
+2026,KS,4,20019,Chautauqua,181,915,22,1118,Kansas Secretary of State
+2026,KS,4,20033,Comanche,107,520,19,646,Kansas Secretary of State
+2026,KS,4,20035,Cowley,3702,6644,253,10599,Kansas Secretary of State
+2026,KS,4,20047,Edwards,195,813,18,1026,Kansas Secretary of State
+2026,KS,4,20049,Elk,168,826,33,1027,Kansas Secretary of State
+2026,KS,4,20073,Greenwood,475,1714,56,2245,Kansas Secretary of State
+2026,KS,4,20077,Harper,379,1487,32,1898,Kansas Secretary of State
+2026,KS,4,20079,Harvey,5844,7715,302,13861,Kansas Secretary of State
+2026,KS,4,20095,Kingman,730,2375,58,3163,Kansas Secretary of State
+2026,KS,4,20097,Kiowa,135,739,18,892,Kansas Secretary of State
+2026,KS,4,20145,Pawnee,266,759,27,1052,Kansas Secretary of State
+2026,KS,4,20151,Pratt,905,2298,92,3295,Kansas Secretary of State
+2026,KS,4,20173,Sedgwick,92493,89589,4361,186443,Kansas Secretary of State
+2026,KS,4,20185,Stafford,307,1173,34,1514,Kansas Secretary of State
+2026,KS,4,20191,Sumner,2430,5535,241,8206,Kansas Secretary of State
 2026,KY,1,21001,Adair,1040,4870,0,5910,civicAPI
 2026,KY,1,21003,Allen,1164,4155,0,5319,civicAPI
 2026,KY,1,21005,Anderson,468,1275,0,1743,civicAPI
@@ -1644,27 +1644,27 @@ year,state,district,county_fips,county_name,dem,gop,oth,total,source
 2026,MI,12,26125,Oakland,40779,8929,1193,50901,civicAPI
 2026,MI,12,26163,Wayne,206406,60031,8589,275026,civicAPI
 2026,MI,13,26163,Wayne,209882,54484,10826,275192,civicAPI
-2026,MN,1,27013,Blue Earth,16682,12943,41,29666,Minnesota Secretary of State
-2026,MN,1,27015,Brown,3925,6096,14,10035,Minnesota Secretary of State
-2026,MN,1,27039,Dodge,3977,6342,12,10331,Minnesota Secretary of State
-2026,MN,1,27043,Faribault,2322,4061,11,6394,Minnesota Secretary of State
-2026,MN,1,27045,Fillmore,4300,5842,24,10166,Minnesota Secretary of State
-2026,MN,1,27047,Freeborn,5995,7384,18,13397,Minnesota Secretary of State
-2026,MN,1,27049,Goodhue,11275,13113,28,24416,Minnesota Secretary of State
-2026,MN,1,27055,Houston,4316,4957,6,9279,Minnesota Secretary of State
-2026,MN,1,27063,Jackson,1566,3298,5,4869,Minnesota Secretary of State
-2026,MN,1,27091,Martin,2863,5771,15,8649,Minnesota Secretary of State
-2026,MN,1,27099,Mower,8102,7572,14,15688,Minnesota Secretary of State
-2026,MN,1,27103,Nicollet,8929,7626,21,16576,Minnesota Secretary of State
-2026,MN,1,27105,Nobles,2729,3859,6,6594,Minnesota Secretary of State
-2026,MN,1,27109,Olmsted,49058,29778,93,78929,Minnesota Secretary of State
-2026,MN,1,27131,Rice,5836,6365,14,12215,Minnesota Secretary of State
-2026,MN,1,27133,Rock,1519,2929,4,4452,Minnesota Secretary of State
-2026,MN,1,27147,Steele,7811,10154,26,17991,Minnesota Secretary of State
-2026,MN,1,27157,Wabasha,4577,6609,13,11199,Minnesota Secretary of State
-2026,MN,1,27161,Waseca,3240,5136,11,8387,Minnesota Secretary of State
-2026,MN,1,27165,Watonwan,1699,2349,6,4054,Minnesota Secretary of State
-2026,MN,1,27169,Winona,12344,10557,9,22910,Minnesota Secretary of State
+2026,MN,1,27013,Blue Earth,16685,12946,41,29672,Minnesota Secretary of State
+2026,MN,1,27015,Brown,3928,6103,14,10045,Minnesota Secretary of State
+2026,MN,1,27039,Dodge,3979,6348,12,10339,Minnesota Secretary of State
+2026,MN,1,27043,Faribault,2322,4067,11,6400,Minnesota Secretary of State
+2026,MN,1,27045,Fillmore,4303,5844,24,10171,Minnesota Secretary of State
+2026,MN,1,27047,Freeborn,5997,7386,18,13401,Minnesota Secretary of State
+2026,MN,1,27049,Goodhue,11277,13121,28,24426,Minnesota Secretary of State
+2026,MN,1,27055,Houston,4316,4958,6,9280,Minnesota Secretary of State
+2026,MN,1,27063,Jackson,1566,3299,5,4870,Minnesota Secretary of State
+2026,MN,1,27091,Martin,2866,5776,15,8657,Minnesota Secretary of State
+2026,MN,1,27099,Mower,8112,7578,14,15704,Minnesota Secretary of State
+2026,MN,1,27103,Nicollet,8928,7631,21,16580,Minnesota Secretary of State
+2026,MN,1,27105,Nobles,2734,3864,6,6604,Minnesota Secretary of State
+2026,MN,1,27109,Olmsted,49077,29789,93,78959,Minnesota Secretary of State
+2026,MN,1,27131,Rice,5848,6374,14,12236,Minnesota Secretary of State
+2026,MN,1,27133,Rock,1520,2930,4,4454,Minnesota Secretary of State
+2026,MN,1,27147,Steele,7819,10158,26,18003,Minnesota Secretary of State
+2026,MN,1,27157,Wabasha,4582,6613,13,11208,Minnesota Secretary of State
+2026,MN,1,27161,Waseca,3244,5138,11,8393,Minnesota Secretary of State
+2026,MN,1,27165,Watonwan,1704,2350,6,4060,Minnesota Secretary of State
+2026,MN,1,27169,Winona,12347,10564,9,22920,Minnesota Secretary of State
 2026,MN,2,27037,Dakota,140340,89405,198,229943,Minnesota Secretary of State
 2026,MN,2,27079,Le Sueur,5111,9153,11,14275,Minnesota Secretary of State
 2026,MN,2,27131,Rice,10906,7952,8,18866,Minnesota Secretary of State

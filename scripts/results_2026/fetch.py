@@ -18,7 +18,7 @@ from common import RAW, STATES, UA, sources
 
 CIVIC = "https://civicapi.org/api/v2"
 CIVIC_TYPES = {"US Senate", "Governor", "House of Representatives", "State House", "State Senate"}
-EXT = {"enhanced_voting": "json", "ncsbe": "zip", "mn_sos": "txt", "hi_oe": "txt", "wy_sos": "zip", "al_sos": "zip", "vt_sos": "xml", "md_sbe": "csv"}
+EXT = {"enhanced_voting": "json", "ncsbe": "zip", "mn_sos": "txt", "hi_oe": "txt", "wy_sos": "zip", "al_sos": "zip", "vt_sos": "xml", "md_sbe": "csv", "de_doe": "json"}
 # ResultsExport.aspx (MT; SD and OR run the same platform but their exports differ, see sources.csv): ASP.NET page whose export links are postbacks returning xlsx.
 EXPORT_TARGETS = {"MT": ["Statewide", "Legislative"]}
 
@@ -194,6 +194,30 @@ def fetch_me(s, manifest):
     stamp(manifest, "direct/ME", s["url"], size)
 
 
+# Kansas posts one precinct-level workbook per office (sos.ks.gov/elections/election-results.html). The Kansas House
+# workbook was not up on Dec 13; it is taken when it appears.
+KS_BASE = "https://sos.ks.gov/elections/26elec/2026-General-Election-{}-Precinct-Level-Results.xlsx"
+KS_WORKBOOKS = {"senate.xlsx": ("United-States-Senate", True), "house.xlsx": ("United-States-House-of-Representatives", True), "governor.xlsx": ("Governor", True),
+                "state_house.xlsx": ("Kansas-House-of-Representatives", False)}
+
+
+def fetch_ks(s, manifest):
+    dest = RAW / "direct" / "KS"
+    dest.mkdir(parents=True, exist_ok=True)
+    size, n = 0, 0
+    for name, (remote, required) in KS_WORKBOOKS.items():
+        body = get(KS_BASE.format(remote))
+        if not body.startswith(b"PK"):          # a missing file answers 200 with the site's "Page Not Found"
+            if required:
+                raise RuntimeError(f"KS {remote}: not a workbook")
+            continue
+        (dest / name).write_bytes(body)
+        size += len(body)
+        n += 1
+    print(f"  KS {s['source']}: {n} workbooks, {size:,} bytes")
+    stamp(manifest, "direct/KS", s["url"], size)
+
+
 def fetch_nm(s, manifest):
     """New Mexico (electionresults.sos.nm.gov, ASP.NET): each contest's "Export > Precinct Level" button is
     a postback that returns one workbook, a sheet per county. The session cookie from the first GET must
@@ -345,15 +369,19 @@ def fetch_ct(s, manifest):
               "congress.csv": {"Congressional": dist("C")}, "senate.csv": {"Senatorial": dist("S")}, "assembly.csv": {"Assembly": dist("A")}}
     dest = RAW / "direct" / "CT"
     dest.mkdir(parents=True, exist_ok=True)
-    for stale in dest.glob("*.csv"):
-        stale.unlink()
-    (dest / "Lookupdata.json").write_bytes(lookup_raw)
-    size = 0
+    # Every report is read before anything on disk changes: a failed download must not cost the last good
+    # copy (on 2026-12-13 the site returned only the header line, and the earlier files had been cleared first).
+    size, bodies = 0, {}
     for name, extra in wanted.items():
         call(base + "Default.aspx/GetDownloadValues", json.dumps({**form, **extra}).encode(), {"Content-Type": "application/json; charset=utf-8"})
         body = call(base + "Default.aspx")
         if not body.lstrip(b"\xef\xbb\xbf").startswith(b"Candidate Name") or body.count(b"\n") < 100:
             raise RuntimeError(f"CT {name}: report download did not return the CSV")
+        bodies[name] = body
+    for stale in dest.glob("*.csv"):
+        stale.unlink()
+    (dest / "Lookupdata.json").write_bytes(lookup_raw)
+    for name, body in bodies.items():
         (dest / name).write_bytes(body)
         size += len(body)
     print(f"  CT {s['source']}: {len(wanted)} reports, {size:,} bytes (data version {ver})")
@@ -372,6 +400,9 @@ def fetch_direct(manifest, only=None):
             continue
         if s["adapter"] == "clarity":
             fetch_clarity(s, manifest)
+            continue
+        if s["adapter"] == "ks_sos":
+            fetch_ks(s, manifest)
             continue
         if s["adapter"] == "nm_sos":
             fetch_nm(s, manifest)

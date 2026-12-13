@@ -6,7 +6,7 @@ AR,civicapi,civicapi,civicAPI,https://civicapi.org,state;county,"Direct source n
 CA,civicapi,civicapi,civicAPI,https://civicapi.org,state;county,
 CO,civicapi,civicapi,civicAPI,https://civicapi.org,state;county,
 CT,direct,ct_sots,Connecticut Secretary of the State,https://ctemspublic.tgstg.net,state;county;precinct,"Election results site report download (CSV by polling place) for governor, Congress and the General Assembly; towns still marked Unofficial Results on the site on Dec 1; the on-page report tab is switched off though the download answers"
-DE,civicapi,civicapi,civicAPI,https://civicapi.org,state;county,Direct source not read yet: Delaware Department of Elections (HTML): https://elections.delaware.gov/results/enr/GE2026.html
+DE,direct,de_doe,Delaware Department of Elections,https://elections.delaware.gov/results/enr/Election_ByElectionDistrict_ID_GE2026.json,state;county;precinct,"Every contest by election district, marked OFFICIAL RESULTS; machine, absentee and early votes are under the voter's own district. All 54 races equal the totals already held and the file adds counts for 22 unopposed legislative seats."
 FL,civicapi,civicapi,civicAPI,https://civicapi.org,state;county,
 GA,direct,enhanced_voting,Georgia Secretary of State,https://results.sos.ga.gov/cdn/results/Georgia/export-11032026GeneralAndSpecialElection.json,state;county;precinct,
 HI,direct,hi_oe,Hawaii Office of Elections,https://elections.hawaii.gov/wp-content/results/2026%20General/media.txt,state;county;precinct,
@@ -14,7 +14,7 @@ ID,direct,enhanced_voting,Idaho Secretary of State,https://results.voteidaho.gov
 IL,civicapi,civicapi,civicAPI,https://civicapi.org,state;county,
 IN,civicapi,civicapi,civicAPI,https://civicapi.org,state;county,Direct source not read yet: Indiana Election Division (JSON per office category): https://enr.indianavoters.in.gov/site/data/OffCatC_1037_B.json
 IA,direct,clarity,Iowa Secretary of State,https://electionresults.iowa.gov/IA/127077,state;county;precinct,Clarity ENR; one detailxml.zip per county (99); absentee votes sit under each voter's home precinct
-KS,civicapi,civicapi,civicAPI,https://civicapi.org,state;county,
+KS,direct,ks_sos,Kansas Secretary of State,https://sos.ks.gov/elections/election-results.html,state;county;precinct,"Precinct-level workbooks for U.S. Senate, U.S. House and governor (certified Dec 1; totals equal the Official Vote Totals). No Kansas House workbook posted as of Dec 13: the legislature stays on civicAPI."
 KY,civicapi,civicapi,civicAPI,https://civicapi.org,state;county,
 LA,civicapi,civicapi,civicAPI,https://civicapi.org,state;county,Direct source not read yet: Louisiana Secretary of State (precinct CSV per contest): https://voterportal.sos.la.gov/ElectionResults/ElectionResults/Data?blob=20261103/csv/ByPrecinct_67997.csv
 ME,direct,me_sos,Maine Secretary of State,https://www.maine.gov/sos/elections-voting/election-results-data,state;county;precinct,"One workbook per office, by municipality (files marked FINAL, posted Nov 23-24); CD-2 by ward, first choices only (decided by ranked choice); overseas ballots are one STATE UOCAVA line"

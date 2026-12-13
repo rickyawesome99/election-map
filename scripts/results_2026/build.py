@@ -144,6 +144,7 @@ AP_SRC = {"kind": "ap", "source": "AP via NYT (unofficial)", "url": "https://sta
 #   TN SD-13: civicAPI has White 62,240 / Wynn 26,130; the state's returns have about 33,400 / 31,000.
 #   OH HD-44: Lucas County found early ballots left out of the canvass and certified a corrected
 #     count on Dec 1 (Fournier 27,363, Schimmel 27,051); civicAPI still has the first count.
+STALE_GAP = 0.005
 FEED_STALE = {
     ("state_senate", "TN", "13", 0): 88370,
     ("state_house", "OH", "44", 0): 55481,
@@ -155,7 +156,7 @@ def ap_race(key, r):
     race = Race(key)
     race.vote_for = r.get("ap_seats", 1)
     for part in (r.get("ap_candidates") or "").split(";"):
-        m = re.match(r"^(.*) \(([^()]*)\) (\d+)$", part.strip())
+        m = re.match(r"^(.*) \(([^()]*)\) (\d+)$", part.strip().replace("’", "'"))
         if m:
             race.state[m.group(1)] += int(m.group(3))
             race.party.setdefault(m.group(1), m.group(2))
@@ -354,11 +355,19 @@ def main():
             continue
         cur = chosen.get(k)
         stale = bool(cur) and FEED_STALE.get(k) == sum(cur[0].state.values())
+        # civicAPI stopped on 2026-11-28, before most states certified, and AP kept taking the certified
+        # counts (where a state's own file is read, AP equals it). A legislative race civicAPI has more
+        # than STALE_GAP behind AP takes AP's count, flagged like the FEED_STALE races.
+        if cur and not stale and cur[1].get("kind") == "civicapi" and k[0].startswith("state_"):
+            have, ap_total = sum(cur[0].state.values()), int(float(r.get("ap_total") or 0))
+            stale = have > 0 and ap_total > have * (1 + STALE_GAP)
         if cur and sum(cur[0].state.values()) and not stale:
             continue
         race = ap_race(k, r)
         if not sum(race.state.values()) and ((k[0], k[1]) in official or cur):
             continue
+        if stale:   # the feed's spelling of each name is kept, so candidate pages still join
+            race = rename(race, match_names(race, cur[0]), cur[0])
         reason = "replaced stale official count" if stale else "replaced zero official count" if cur else "no official source"
         chosen[k] = (race, AP_SRC, {"ap_reason": reason}, r.get("ap_fetched", ""))
         filled[k[1]] += 1

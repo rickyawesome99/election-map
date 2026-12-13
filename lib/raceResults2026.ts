@@ -67,6 +67,10 @@ export type RaceResult2026 = {
   counties: CountyMapEntry[];
   /** When the snapshot was fetched (ms). */
   asOf: number;
+  /** Whose count the row is: a state office's own file, AP's (the certified count where the feed stopped short), or the feed's. */
+  source: "official" | "ap" | "feed";
+  /** A later runoff's count, winner first (Louisiana's Dec 12 House runoffs); the votes above are the first round's. */
+  runoff?: { name: string; votes: number }[];
 };
 
 const num = (v: string) => Number(v) || 0;
@@ -191,6 +195,8 @@ function load(): Map<string, RaceResult2026> {
       demParty: dParty, repParty: rParty,
       counties: countiesByRace.get(`${office}|${r.race_id}`) ?? [],
       asOf: Date.parse(r.fetched_at) || 0,
+      source: r.source === "official" || r.source === "ap" ? r.source : "feed",
+      runoff: r.runoff ? r.runoff.split(";").map((c) => /^(.*) \([^()]*\) (\d+)$/.exec(c.trim())).filter((m): m is RegExpExecArray => !!m).map((m) => ({ name: m[1], votes: Number(m[2]) })) : undefined,
     });
   }
   cache = out;
