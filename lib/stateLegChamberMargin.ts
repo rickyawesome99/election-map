@@ -8,6 +8,22 @@ import { stateLegCalendar } from "@/data/stateLegCalendar";
 import { stateLegDistricts, UNICAMERAL_STATES, type Chamber } from "@/data/stateLegDistricts";
 import { indexByNormalizedKey, isUnassignedResultKey, lookupByDistrictCode } from "@/lib/stateLegDistrictKey";
 import type { NotUpPool } from "@/lib/chamberMargins";
+import specialElections from "@/data/specialElections.json";
+
+/**
+ * Special elections that count toward TPL (user rule 2026-12-14, scripts/specials/rule.py): held on the state's
+ * regular November election day, for a seat that was not otherwise on that ballot. Such a seat joins its
+ * chamber-year's contested pool with its own votes and leaves the not-up pool. Only the pools behind the TPL's
+ * State Legislature row change: the chamber's raw and adjusted votes still describe the regular election.
+ * Left out: a special in a year its chamber held no regular election (one or two seats cannot stand for a
+ * chamber), and one held in the first election year of a new map (it was run on the old lines).
+ */
+export const LEG_SPECIALS_IN_TPL = process.env.TPL_LEG_SPECIALS !== "off";
+type TplSpecial = { state: string; office: string; seat: string; date: string; first_round_date?: string; tpl?: number; tpl_used?: number; dem_votes?: number; rep_votes?: number; total_votes?: number };
+function tplSpecials(abbr: string, chamber: Chamber, year: number): TplSpecial[] {
+  if (!LEG_SPECIALS_IN_TPL) return [];
+  return (specialElections as TplSpecial[]).filter((s) => s.tpl_used === 1 && s.state === abbr && s.office === `state-${chamber}` && Number((s.first_round_date ?? s.date).slice(0, 4)) === year);
+}
 
 /**
  * The corrected state-legislative chamber margin behind the State TPL's "State Legislature" rows.
@@ -68,6 +84,8 @@ export interface ChamberMarginDetail {
   rawMargin: number | null;
   /** Absent districts imputed as unreported unopposed seats (already inside `imputed`). */
   unreported: number;
+  /** Special elections for seats not otherwise up, counted in `contested` (LEG_SPECIALS_IN_TPL). */
+  specials?: number;
   /** The seats not up this year, summarized for the State TPL; null when none (or no gap). */
   notUp: NotUpPool | null;
   /**
@@ -244,9 +262,26 @@ export function chamberMarginYear(abbr: string, yearKey: string, chambers: YearC
         skipped += 1;
       }
     }
+    // Special elections for seats not otherwise up, held with this election on the same lines.
+    const eraYears = Object.keys(stateLegResults[abbr] ?? {}).filter((y) => String(stateLegHistoricalMaps[abbr]?.[chamber]?.[y] ?? "current") === era && stateLegResults[abbr][y][chamber]).map(Number);
+    const firstYearOfMap = eraYears.length > 0 && Math.min(...eraYears) >= year;
+    const specialSeats: Record<string, true> = {};
+    let specialsCounted = 0;
+    if (!firstYearOfMap) {
+      const have = indexByNormalizedKey(block.districts);
+      for (const sp of tplSpecials(abbr, chamber, year)) {
+        if (lookupByDistrictCode(have, abbr, chamber, sp.seat)) continue; // the seat's regular election is already here
+        const dv = sp.dem_votes ?? 0, rv = sp.rep_votes ?? 0, tv = Math.max(sp.total_votes ?? 0, dv + rv);
+        if (!(dv > 0 && rv > 0 && tv > 0)) continue;
+        const pres = srcKey ? presOf(lookupByDistrictCode(presIndex, abbr, chamber, sp.seat), sp.seat, srcKey) : undefined;
+        cDem += dv; cRep += rv; cTot += tv; cN += 1; specialsCounted += 1;
+        if (pres) { cPres += pres.totalVotes; gapSeats.push({ leg: ((rv - dv) / tv) * 100, pres: pres.margin, votes: tv }); }
+        specialSeats[sp.seat] = true;
+      }
+    }
     // Districts on the year's map with no results row: unreported (imputed above) or not up.
     const staggered = stateLegCalendar[abbr]?.[chamber]?.staggered ?? false;
-    const resultIndex = indexByNormalizedKey(block.districts);
+    const resultIndex = indexByNormalizedKey({ ...block.districts, ...specialSeats });
     const notUpRows: { margin: number; presTotal: number }[] = [];
     let unreported = 0;
     for (const [key, d] of Object.entries(presEra)) {
@@ -287,6 +322,7 @@ export function chamberMarginYear(abbr: string, yearKey: string, chambers: YearC
       adjusted,
       chamber, era, srcYear, turnoutRatio,
       contested: contestedPool, imputed: imputedPool, skipped,
+      ...(specialsCounted ? { specials: specialsCounted } : {}),
       rawMargin: rawTot > 0 ? ((rawRep - rawDem) / rawTot) * 100 : null,
       unreported,
       notUp: notUpRows.length === 0 ? null : {

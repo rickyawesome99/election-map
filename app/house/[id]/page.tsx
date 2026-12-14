@@ -1,3 +1,4 @@
+import { specialResultRows } from "@/lib/specialElections";
 import Link from "next/link";
 import { houseData, houseDistrictInfo, houseStatewideResults, presPastResults, senateData, senateNoElection, senateHoldovers, electionYear } from "@/data/forecastData";
 import { candidatePageHref } from "@/lib/candidatePages";
@@ -150,7 +151,7 @@ export default async function HousePage({ params }: { params: Promise<{ id: stri
     : (race.polyDem ?? race.kalshiDem ?? null);
 
   // Newest first, 2026 included once called.
-  const pastResultsWithDiff = (seatResults("house", race.name)?.reverse() ?? race.pastResults ?? []).map((res) => {
+  const regularResultsWithDiff = (seatResults("house", race.name)?.reverse() ?? race.pastResults ?? []).map((res) => {
     const nationalMargin = getNationalMargin("House", res.year);
     return {
       ...res,
@@ -158,6 +159,13 @@ export default async function HousePage({ params }: { params: Promise<{ id: stri
       electionHref: pastElectionHref("house", race.name.toLowerCase(), res.year),
     };
   });
+  // Special elections for the seat sit in the same list, after the regular election of their year
+  // when both were on the same ballot (lib/specialElections.ts).
+  const specialRows = specialResultRows("house", stateAbbr, race.name);
+  const pastResultsWithDiff = [
+    ...regularResultsWithDiff.map((r) => ({ ...r, sortKey: `${r.year}-11-99` })),
+    ...specialRows.map((r) => ({ ...r, sortKey: r.date })),
+  ].sort((x, y) => y.sortKey.localeCompare(x.sortKey));
 
   const rawStatewideResults = houseStatewideResults[race.id] ?? [];
   const stateDistrictCount = houseData.filter(r => r.state === race.state && r.raceType === "house").length;
@@ -379,7 +387,7 @@ export default async function HousePage({ params }: { params: Promise<{ id: stri
                       results={pastResultsWithDiff}
                       state={race.state}
                       fallbackYears={[2024, 2022, 2020]}
-                      showElectionType={false}
+                      showElectionType={specialRows.length > 0}
                       density="compact"
                       cardStyle="ledger"
                       bare
@@ -406,7 +414,7 @@ export default async function HousePage({ params }: { params: Promise<{ id: stri
                 ...((pastResultsWithDiff.length > 0 || statewideResultsWithDiff.length > 0) ? [{
                   key: "chart",
                   label: "Graph",
-                  content: <DistrictVoteHistoryChart houseResults={pastResultsWithDiff} statewideResults={statewideResultsWithDiff} forecast={result ? null : { year: electionYear, margin: projectedMargin }} />,
+                  content: <DistrictVoteHistoryChart houseResults={regularResultsWithDiff} statewideResults={statewideResultsWithDiff} forecast={result ? null : { year: electionYear, margin: projectedMargin }} />,
                 }] : []),
               ]}
             />

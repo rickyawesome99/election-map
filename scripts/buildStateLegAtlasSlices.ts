@@ -32,7 +32,8 @@ import { stateLegTplPages } from "../lib/stateLegTplPage";
 import type { StateLegTplPageData } from "../components/tpl/types";
 import { stateLegMoneyHistory } from "../lib/stateLegMoney";
 import { getNationalEnvironment } from "../lib/tplCompute";
-import { compareDistrictKeys, type AtlasChamber, type AtlasDistrict, type AtlasEra, type AtlasPresVote, type AtlasResult } from "../lib/stateLegAtlas";
+import { compareDistrictKeys, type AtlasChamber, type AtlasDistrict, type AtlasEra, type AtlasPresVote, type AtlasResult, type AtlasSpecial } from "../lib/stateLegAtlas";
+import specialElections from "../data/specialElections.json";
 import { indexByNormalizedKey, lookupByDistrictCode, normalizeDistrictKey } from "../lib/stateLegDistrictKey";
 
 const OUT_ROOT = join(process.cwd(), "public", "state-leg-atlas");
@@ -58,6 +59,13 @@ function buildChamber(abbr: string, chamber: Chamber): AtlasChamber | null {
   const demographics = stateLegDemographics[abbr]?.[chamber] ?? {};
   const redistricting = stateLegRedistricting[abbr]?.[chamber] ?? {};
   const resultsByYear = stateLegResults[abbr] ?? {};
+  type SpecialRow = { id: string; office: string; state: string; seat: string; date: string; round: string; total_votes?: number; candidates?: unknown[] };
+  const chamberSpecials = new Map<string, SpecialRow[]>();
+  for (const sp of specialElections as SpecialRow[]) {
+    if (sp.state !== abbr || sp.office !== `state-${chamber}`) continue;
+    const k = normalizeDistrictKey(sp.seat);
+    chamberSpecials.set(k, [...(chamberSpecials.get(k) ?? []), sp]);
+  }
   const candidates2026 = stateLegCandidates2026[abbr]?.[chamber];
   const outgoing2026 = stateLegOutgoing2026[abbr]?.[chamber];
   const chamberProjection = projectChamber(abbr, chamber);
@@ -141,6 +149,27 @@ function buildChamber(abbr: string, chamber: Chamber): AtlasChamber | null {
       }
       results.sort((a, b) => b.year - a.year);
 
+      // Special elections for the seat (data/specialElections.json), on the lines of the last regular election before them.
+      const regularYears = Object.keys(resultsByYear).filter((y) => resultsByYear[y][chamber]).map(Number).sort((x, y) => x - y);
+      const specials: AtlasSpecial[] = (chamberSpecials.get(normalizeDistrictKey(key)) ?? []).map((sp) => {
+        const y = Number(sp.date.slice(0, 4));
+        const before = regularYears.filter((r) => r < y).pop() ?? regularYears[0];
+        const cands = (sp.candidates ?? []) as NonNullable<AtlasResult["candidates"]>;
+        const sum = (p: string) => cands.filter((c) => c.party === p).reduce((t, c) => t + (c.votes ?? 0), 0);
+        const total = sp.total_votes ?? 0;
+        const noCount = !total;
+        return {
+          demVotes: noCount ? null : sum("D"), repVotes: noCount ? null : sum("R"), othVotes: noCount ? null : Math.max(0, total - sum("D") - sum("R")),
+          totalVotes: noCount ? null : total,
+          ...(noCount ? { noCount: true } : {}),
+          ...(cands.length === 1 ? { uncontested: true } : {}),
+          ...(cands.length ? { candidates: cands } : {}),
+          year: y,
+          era: before != null && String(before) in yearToVintage ? String(yearToVintage[String(before)]) : "current",
+          special: { id: sp.id, date: sp.date, round: sp.round },
+        };
+      }).sort((a, b) => b.special.date.localeCompare(a.special.date));
+
       const history = eraKeys
         .map((era) => redistricting[era]?.[key])
         .filter((x): x is NonNullable<typeof x> => x != null);
@@ -154,6 +183,7 @@ function buildChamber(abbr: string, chamber: Chamber): AtlasChamber | null {
         presCurrent,
         presByEra: byEra,
         results,
+        ...(specials.length ? { specials } : {}),
         redistricting: history,
       };
       if (d.geoid) out.geoid = d.geoid;

@@ -1,6 +1,7 @@
 "use client";
 
 import { Fragment } from "react";
+import Link from "next/link";
 import { LedgerSectionHead, LedgerSubhead } from "@/components/LedgerSectionHead";
 import DemographicsStrip from "@/components/DemographicsStrip";
 import AtlasOutlook from "./AtlasOutlook";
@@ -9,7 +10,7 @@ import { AtlasCandidatesSection, AtlasFundraisingSection, AtlasResultSection, Ca
 import { AtlasOverlayMap, AtlasTransitionMaps } from "./AtlasEraMaps";
 import AtlasPrecinctMap from "./AtlasPrecinctMap";
 import type { Chamber } from "@/data/stateLegDistricts";
-import type { AtlasDistrict, AtlasEra, AtlasMoney, AtlasPresVote, AtlasResult } from "@/lib/stateLegAtlas";
+import type { AtlasDistrict, AtlasEra, AtlasMoney, AtlasPresVote, AtlasResult, AtlasSpecial } from "@/lib/stateLegAtlas";
 import { resultMargin } from "@/lib/stateLegAtlas";
 import { formatReceipts } from "@/components/FundraisingLedger";
 import { getRatingColors, projectedMarginColor, fmtLean, leanColor } from "@/lib/colorScale";
@@ -108,7 +109,12 @@ function ResultLine({ name, party, color, pct, votes, incumbent, winner, post, r
  * (votes descending, as the source lists them) with share, votes and the cycle's money, and a foot
  * with the money gap and, for an election on superseded lines, the map it was held on.
  */
-function ElectoralHistory({ results, eras, abbr, chamber, money }: { results: AtlasResult[]; eras: AtlasEra[]; abbr: string; chamber: Chamber; money: AtlasMoney[] }) {
+function ElectoralHistory({ results: regular, specials = [], eras, abbr, chamber, money }: { results: AtlasResult[]; specials?: AtlasSpecial[]; eras: AtlasEra[]; abbr: string; chamber: Chamber; money: AtlasMoney[] }) {
+  // Special elections sit among the regular ones by date; a special on a general-election day follows that year's regular row.
+  const results: (AtlasResult & Partial<Pick<AtlasSpecial, "special">>)[] = [
+    ...regular.map((r) => ({ r, k: `${r.year}-11-99` })),
+    ...specials.map((r) => ({ r, k: r.special.date })),
+  ].sort((a, b) => b.k.localeCompare(a.k)).map((x) => x.r);
   return (
     <div>
       {results.map((r, i) => {
@@ -116,15 +122,21 @@ function ElectoralHistory({ results, eras, abbr, chamber, money }: { results: At
         const total = r.totalVotes ?? 0;
         const pct = (v: number | null | undefined) => (total > 0 && v != null ? `${((v / total) * 100).toFixed(1)}%` : "—");
         const cands = (r.candidates ?? []).filter((c) => c.votes == null || c.votes > 0);
-        const yearMoney = money.find((x) => x.year === r.year);
+        const yearMoney = r.special ? undefined : money.find((x) => x.year === r.year);
+        const specialDay = r.special ? new Date(`${r.special.date}T12:00:00Z`).toLocaleDateString("en-US", { month: "short", day: "numeric", timeZone: "UTC" }) : null;
         const byName = new Map((yearMoney?.candidates ?? []).map((c) => [c.name, c]));
         const oldMap = r.era !== "current";
         const enterMs = enter(i);
         return (
-          <div key={r.year} className="vh-row" style={{ padding: i === 0 ? "0.15rem 0 0.5rem" : "0.5rem 0", borderBottom: i === results.length - 1 ? "none" : "1px solid var(--app-border)", animationDelay: `${enterMs}ms` }}>
+          <div key={r.special ? r.special.id : r.year} className="vh-row" style={{ padding: i === 0 ? "0.15rem 0 0.5rem" : "0.5rem 0", borderBottom: i === results.length - 1 ? "none" : "1px solid var(--app-border)", animationDelay: `${enterMs}ms` }}>
             <div className="flex items-baseline justify-between gap-2 mb-0.5">
               <div className="flex min-w-0 flex-wrap items-baseline gap-x-3 gap-y-1">
                 <span className="tabular-nums shrink-0" style={{ fontFamily: "var(--font-serif)", fontSize: "1.375rem", fontWeight: 700, color: "var(--app-text-primary)" }}>{r.year}</span>
+                {r.special && (
+                  <Link prefetch={false} href={`/specials/${encodeURIComponent(r.special.id)}`} className="shrink-0 hover:underline underline-offset-2">
+                    <Pill>Special, {specialDay}{r.special.round === "runoff" ? " runoff" : ""}</Pill>
+                  </Link>
+                )}
                 {r.uncontested && <Pill>Unopposed</Pill>}
                 {yearMoney?.gapPct != null && cands.length > 1 && (
                   <span className="text-xs font-semibold whitespace-nowrap shrink-0" style={{ color: "var(--app-text-muted)" }} title="Gap in the two parties' shares of the money raised">
@@ -471,12 +483,12 @@ export default function AtlasDistrictDetail({
 
       {/* Electoral history */}
       <Reveal>
-        <LedgerSectionHead label="Electoral history" meta={`${district.results.length} general election${district.results.length === 1 ? "" : "s"} for this district number`} />
-        {district.results.length === 0 ? (
+        <LedgerSectionHead label="Electoral history" meta={`${district.results.length} general election${district.results.length === 1 ? "" : "s"}${district.specials?.length ? ` and ${district.specials.length} special election${district.specials.length === 1 ? "" : "s"}` : ""} for this district number`} />
+        {district.results.length + (district.specials?.length ?? 0) === 0 ? (
           <p className="text-sm" style={{ color: "var(--app-text-muted)" }}>No results on file.</p>
         ) : (
           <div>
-            <ElectoralHistory results={district.results} eras={eras} abbr={abbr} chamber={chamber} money={hasMoney ? district.money ?? [] : []} />
+            <ElectoralHistory results={district.results} specials={district.specials} eras={eras} abbr={abbr} chamber={chamber} money={hasMoney ? district.money ?? [] : []} />
             {district.results.some((r) => r.era !== "current") && (
               <p className="mt-2 text-xs" style={{ color: "var(--app-text-very-muted)" }}>
                 Rows on a superseded map are the race held under this district number on those lines, which may cover different ground than today&rsquo;s district. See Redistricting history.

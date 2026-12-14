@@ -25,6 +25,9 @@ export type AtlasResult = StateLegDistrictResult & {
   era: string;
 };
 
+/** A special election for the seat (lib/specialElections.ts): shown in Electoral History, never in `results`. */
+export type AtlasSpecial = AtlasResult & { special: { id: string; date: string; round: string } };
+
 export type AtlasDistrict = {
   key: string;
   label: string;
@@ -40,6 +43,9 @@ export type AtlasDistrict = {
   presByEra: AtlasPresByEra[];
   /** This district key's legislative results, newest first, each tagged with the lines it ran on. */
   results: AtlasResult[];
+  /** Special elections for the seat since November 2012, newest first. Kept apart from `results`, which every
+   *  model and chart reads as the regular elections. */
+  specials?: AtlasSpecial[];
   /** Redistricting history, oldest transition first. */
   redistricting: StateLegRedistrictingEntry[];
   /** 2026 general-election field, where the chamber is on the ballot (Ballotpedia). */

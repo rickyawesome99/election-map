@@ -248,6 +248,20 @@ export const SOURCE_GROUPS: SourceGroup[] = [
     lede: "Chamber results 2012–2025 statewide and by district, the 2024 presidential vote inside every legislative district, who holds each seat, and when it is next up.",
     sources: [
       {
+        name: "Ballotpedia — State legislative special elections, 2012–2026", publisher: "Ballotpedia", url: "https://ballotpedia.org/State_legislative_special_elections,_2025", kind: "service",
+        uses: [
+          { data: "Every state legislative special election since November 2012 (1,020): date, vacancy, candidates, parties and votes; 867 with a vote count", where: "scripts/specials/{fetch_bp_index,fetch_bp_pages,parse_bp,build_state_leg}.py → data-entry/specials/state_leg_specials.csv → data/specialElections.json" },
+        ],
+        note: "Single source, not checked against state canvasses. 153 specials have no vote count there (data-entry/specials/state_leg_gaps.csv), most of them from 2016 and 2012–2015, where the district pages give the winner in prose only.",
+      },
+      {
+        name: "Wikipedia — special election articles for U.S. House and Senate", publisher: "Wikimedia Foundation", url: "https://en.wikipedia.org/wiki/List_of_special_elections_to_the_United_States_House_of_Representatives", kind: "wiki",
+        uses: [
+          { data: "The 82 U.S. House specials since November 2012 and the Senate specials of Alabama 2017 and California 2022 and 2024: results boxes, and by-county tables for 43 of them", where: "scripts/specials/{house_list,build_house,county_tables,build_master}.py → data-entry/specials/ · Alabama 2017 also in senate_past_results.csv and county_senate_special_results_2017.csv" },
+        ],
+        note: "New Jersey's 1st district 2014 special is from Ballotpedia, which marks the count unofficial. Alaska 2022 is the final ranked-choice round.",
+      },
+      {
         name: "Klarner, State Legislative Election Returns 1967–2022", publisher: "Harvard Dataverse", url: "https://doi.org/10.7910/DVN/FJOGJB", kind: "academic",
         uses: [
           { data: "Votes and seats by chamber and by district, 2016–2022 (357 chamber-year rows)", where: "data-entry/state_leg_klarner.csv · scripts/build-state-leg-*-from-klarner.py" },

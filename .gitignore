@@ -102,3 +102,6 @@ data-entry/medsl/president_2020_precinct.csv
 
 # Statewide races (2026-12): source downloads are refetched by scripts/statewide/ (MEDSL roll-ups, civicAPI, OpenElections, Wikipedia)
 data-entry/statewide/raw/
+
+# Special-election pipeline (2026-12): cached Ballotpedia / Wikipedia pages, rebuilt by scripts/specials/
+data-entry/specials/raw/

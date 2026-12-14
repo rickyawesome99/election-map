@@ -1,3 +1,4 @@
+import { specialCountsTowardTpl } from "@/lib/specialElections";
 import { legislativeRacesOf } from "./warCross";
 import "server-only";
 import {
@@ -573,6 +574,9 @@ export function generateRaceList(stateAbbr: string, stateName: string): RaceStub
     }));
     for (const r of seat.pastResults ?? []) {
       if (r.year >= TPL_FIRST_YEAR) {
+        // A special counts only when held with the state's regular November election (user rule 2026-12-14,
+        // scripts/specials/rule.py): Massachusetts and New Jersey 2013 and Alabama 2017 are shown, not counted.
+        if (r.electionType === "Special" && !specialCountsTowardTpl("senate", stateAbbr, r.year)) continue;
         const raceName = r.electionType === "Special" ? "Senate Special" : "Senate";
         stubs.push(makeStub(raceName, "S", r.year, undefined, incumbentFromResult(r), historicalMargins, detailHref, classifyEligibility(r, stateAbbr), whoOf(r), appointedFromResult(r)));
       }
@@ -596,6 +600,7 @@ export function generateRaceList(stateAbbr: string, stateName: string): RaceStub
     }));
     for (const r of seat.pastResults ?? []) {
       if (r.year >= TPL_FIRST_YEAR) {
+        if (r.electionType === "Special" && !specialCountsTowardTpl("governor", stateAbbr, r.year)) continue;
         stubs.push(makeStub("Governor", "G", r.year, undefined, incumbentFromResult(r), historicalMargins, detailHref, classifyEligibility(r, stateAbbr), whoOf(r), appointedFromResult(r)));
       }
     }

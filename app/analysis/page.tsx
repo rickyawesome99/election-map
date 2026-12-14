@@ -93,6 +93,8 @@ export default function AnalysisPage() {
           description: <>Results by state, county and district from 2008, and every state legislative chamber from 2012.</> },
         { href: "/analysis/delegation", title: "Current Seat Delegation", graphic: "delegation",
           description: <>Which party holds each state&rsquo;s governorship, Senate and House seats and legislative chambers today.</> },
+        { href: "/specials", title: "Special Elections",
+          description: <>Every special election since November 2012 for U.S. House, U.S. Senate, governor, state legislatures and tracked statewide offices, with results and whether each counts toward TPL.</> },
         { href: "/analysis/calendar", title: "Election Calendar", graphic: "calendar",
           description: <>Every office on the ballot by state and year, {f.calendar.firstYear}–{f.calendar.lastYear}: <Fig>{f.calendar.races}</Fig> races and <Fig>{f.calendar.redraws}</Fig> redistrictings.</> },
       ],

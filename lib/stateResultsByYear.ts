@@ -8,6 +8,7 @@ import { readStateLegSnapshot } from "@/lib/stateLegResultsSnapshot";
 import { partyVotes } from "@/lib/resultsNeedle";
 import type { Party } from "@/lib/resultsTypes";
 import { pastElectionHref } from "@/lib/pastElections";
+import { heldOnElectionDay, specialHref, specialLead, specialsIn, type SpecialElection } from "@/lib/specialElections";
 import { statewideRacesIn, statewideYears, statewideHref, type StatewideSeat, type StatewideRace } from "@/lib/statewideRaces";
 
 // The state page's "By year" results: every race the state held in a year as one spread of cards,
@@ -173,6 +174,26 @@ function chamberFromEntries(chamber: "house" | "senate", entries: StateLegEntry[
   };
 }
 
+/** A special kept in lib/specialElections.ts only (a Senate special on the same ballot as the seat's regular election). */
+function fromSpecial(s: SpecialElection): YearRaceCard {
+  const total = s.total_votes || 1;
+  const lead = specialLead(s);
+  const winner: Party = s.winner_party === "R" ? "R" : "D";
+  return {
+    key: `special-${s.id}`,
+    office: s.office === "governor" ? "governor" : "senate",
+    label: s.office === "governor" ? "Governor special" : "Senate special",
+    href: specialHref(s),
+    margin: lead.pts != null ? s.margin ?? null : null,
+    winner,
+    winnerSlot: winner === "D" ? "dem" : "rep",
+    flip: false,
+    dem: s.dem_candidate ? { name: s.dem_candidate, party: "D", pct: ((s.dem_votes ?? 0) / total) * 100, incumbent: false } : null,
+    rep: s.rep_candidate ? { name: s.rep_candidate, party: "R", pct: ((s.rep_votes ?? 0) / total) * 100, incumbent: false } : null,
+    swing: null,
+  };
+}
+
 export function stateResultsByYear({ abbr, statewide, stateHouse, stateSenate, blended }: {
   abbr: string;
   statewide: StatewideHistoryEntry[];
@@ -183,9 +204,17 @@ export function stateResultsByYear({ abbr, statewide, stateHouse, stateSenate, b
   const out: ResultsYear[] = [];
   const sortCards = (cards: YearRaceCard[]) => cards.sort((a, b) => officeOrder[a.office] - officeOrder[b.office] || (a.office === "statewide" ? 0 : a.label.localeCompare(b.label, "en", { numeric: true })));
   // Already in ballot order; sortCards keeps that order within the group.
-  const downBallot = (year: number) => statewideRacesIn(abbr, year).map(({ seat, race }) => fromStatewide(seat, race));
+  // A special election shows here only when it was on the ballot of the year's regular election day
+  // (user rule 2026-12-14); the others are on the seat's page and /specials.
+  const offDay = (office: "senate" | "statewide", year: number, seatId?: string) => {
+    const hits = specialsIn(office, abbr, year).filter((x) => !seatId || x.seat === seatId);
+    return hits.length > 0 && !hits.some(heldOnElectionDay);
+  };
+  const downBallot = (year: number) => statewideRacesIn(abbr, year).filter(({ seat, race }) => !(race.special && offDay("statewide", year, seat.seatId))).map(({ seat, race }) => fromStatewide(seat, race));
+  // Senate specials the regular files cannot hold (same seat, same day as its regular election).
+  const extraSpecials = (year: number) => specialsIn("senate", abbr, year).filter((x) => !x.tracked_before && heldOnElectionDay(x)).map(fromSpecial);
   const fromRows = (year: number, rows: PostElectionRow[], legislature: LegChamberResult[], hrefOf: (r: PostElectionRow) => string | null, counting: boolean) => {
-    const cards = sortCards([...rows.map((r) => fromRow(r, hrefOf(r))), ...downBallot(year)]);
+    const cards = sortCards([...rows.filter((r) => !(r.prior.office === "senate" && r.prior.special && offDay("senate", year))).map((r) => fromRow(r, hrefOf(r))), ...extraSpecials(year), ...downBallot(year)]);
     out.push({
       year,
       blended: blended[year] ?? null,
@@ -209,7 +238,7 @@ export function stateResultsByYear({ abbr, statewide, stateHouse, stateSenate, b
   const oddYears = [...new Set([...statewide.map((e) => e.year), ...stateHouse.map((e) => e.year), ...stateSenate.map((e) => e.year), ...statewideYears(abbr)])]
     .filter((y) => y >= 2012 && y < 2026 && !evenYears.has(y));
   for (const year of oddYears) {
-    const cards = sortCards([...statewide.filter((e) => e.year === year && e.group !== "house").map((e) => fromHistory(e, statewide)), ...downBallot(year)]);
+    const cards = sortCards([...statewide.filter((e) => e.year === year && e.group !== "house" && !(e.group === "senate" && /special/i.test(e.label) && offDay("senate", year))).map((e) => fromHistory(e, statewide)), ...downBallot(year)]);
     const legislature = [chamberFromEntries("house", stateHouse, year), chamberFromEntries("senate", stateSenate, year)].filter((c): c is LegChamberResult => !!c);
     out.push({ year, blended: blended[year] ?? null, housePv: null, statewide: cards, house: [], legislature, counting: false });
   }
