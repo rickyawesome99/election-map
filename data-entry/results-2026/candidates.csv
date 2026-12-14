@@ -1006,25 +1006,10 @@ house,LA,4,0,2204,Conrad Cable,Democratic,D,52899,22.96,2,0,0,civicAPI
 house,LA,4,0,2204,Matt Gromlich,Democratic,D,32868,14.27,3,0,0,civicAPI
 house,LA,4,0,2204,Mike Nichols,Republican,R,7271,3.16,4,0,0,civicAPI
 house,LA,4,0,2204,Gordon Heslop,Republican,R,2571,1.12,5,0,0,civicAPI
-house,LA,5,0,2205,"Patricia ""Pat"" Moore",Democratic,D,40786,17.89,1,0,0,civicAPI
-house,LA,5,0,2205,Gabe Firment,Republican,R,39126,17.17,2,0,0,civicAPI
-house,LA,5,0,2205,Misti Cordell,Republican,R,33371,14.64,3,0,0,civicAPI
-house,LA,5,0,2205,Michael Echols,Republican,R,32905,14.44,4,0,0,civicAPI
-house,LA,5,0,2205,"Stewart Cathey, Jr.",Republican,R,28168,12.36,5,0,0,civicAPI
-house,LA,5,0,2205,Antonio Wilson,Democratic,D,27373,12.01,6,0,0,civicAPI
-house,LA,5,0,2205,Dan McKay,Democratic,D,16051,7.04,7,0,0,civicAPI
-house,LA,5,0,2205,Austin Magee,Republican,R,7910,3.47,8,0,0,civicAPI
-house,LA,5,0,2205,"Oscar ""Omar"" Dantzler",Republican,R,2233,0.98,9,0,0,civicAPI
-house,LA,6,0,2206,Chauna Banks,Democratic,D,51004,19.41,1,0,0,civicAPI
-house,LA,6,0,2206,Blake Miguez,Republican,R,50376,19.18,2,0,0,civicAPI
-house,LA,6,0,2206,Rick Edmonds,Republican,R,49420,18.81,3,0,0,civicAPI
-house,LA,6,0,2206,Lindsay Garcia,Democratic,D,33632,12.8,4,0,0,civicAPI
-house,LA,6,0,2206,Stephen Wagley,Republican,R,28239,10.75,5,0,0,civicAPI
-house,LA,6,0,2206,"Patrick ""Pat"" Forbes",Democratic,D,23869,9.09,6,0,0,civicAPI
-house,LA,6,0,2206,Larry Davis,Republican,R,11388,4.33,7,0,0,civicAPI
-house,LA,6,0,2206,Monique Appeaning,Republican,R,8139,3.1,8,0,0,civicAPI
-house,LA,6,0,2206,Rufus Craig,Libertarian,L,3478,1.32,9,0,0,civicAPI
-house,LA,6,0,2206,Michael Mebruer,Republican,R,3167,1.21,10,0,0,civicAPI
+house,LA,5,0,2205,Gabe Firment,Republican,R,83499,57.9,1,1,0,Louisiana Secretary of State (2026-12-12 runoff)
+house,LA,5,0,2205,"Patricia ""Pat"" Moore",Democratic,D,60718,42.1,2,0,0,Louisiana Secretary of State (2026-12-12 runoff)
+house,LA,6,0,2206,Blake Miguez,Republican,R,80132,56.34,1,1,0,Louisiana Secretary of State (2026-12-12 runoff)
+house,LA,6,0,2206,Chauna Banks,Democratic,D,62091,43.66,2,0,0,Louisiana Secretary of State (2026-12-12 runoff)
 house,MA,1,0,2501,Richard E. Neal,Democratic,D,180528,65.03,1,1,0,Massachusetts Secretary of the Commonwealth
 house,MA,1,0,2501,Nadia Donya Milleron,Independent,I,94868,34.17,2,0,0,Massachusetts Secretary of the Commonwealth
 house,MA,1,0,2501,Write-in,,W,2225,0.8,3,,,Massachusetts Secretary of the Commonwealth
@@ -3726,9 +3711,8 @@ state_house,GA,149,0,GA-H-149,Floyd Griffin,Dem,D,11547,60.46,1,1,1,Georgia Secr
 state_house,GA,149,0,GA-H-149,Randy Peters,Rep,R,7553,39.54,2,0,0,Georgia Secretary of State
 state_house,GA,150,0,GA-H-150,Patty Bentley Stinson,Dem,D,10578,57.96,1,1,1,Georgia Secretary of State
 state_house,GA,150,0,GA-H-150,Cary Moore,Rep,R,7674,42.04,2,0,0,Georgia Secretary of State
-state_house,GA,151,0,GA-H-151,Mike Cheokas,Rep,R,9403,47.88,1,0,1,Georgia Secretary of State
-state_house,GA,151,0,GA-H-151,Ethan Wolfe,Dem,D,8022,40.85,2,0,0,Georgia Secretary of State
-state_house,GA,151,0,GA-H-151,Travis Lockhart,Ind,I,2212,11.26,3,0,0,Georgia Secretary of State
+state_house,GA,151,0,GA-H-151,Mike Cheokas,Rep,R,5035,56.24,1,1,1,Georgia Secretary of State (2026-12-01 runoff)
+state_house,GA,151,0,GA-H-151,Ethan Wolfe,Dem,D,3918,43.76,2,0,0,Georgia Secretary of State (2026-12-01 runoff)
 state_house,GA,152,0,GA-H-152,"William J. ""Bill"" Yearta",Rep,R,14528,65.51,1,1,1,Georgia Secretary of State
 state_house,GA,152,0,GA-H-152,Mitchell Rosa,Dem,D,7649,34.49,2,0,0,Georgia Secretary of State
 state_house,GA,153,0,GA-H-153,David Lee Sampson,Dem,D,14616,100.0,1,1,1,Georgia Secretary of State
@@ -6960,13 +6944,10 @@ state_house,MO,161,0,MO-H-161,Thomas Ross,Republican,R,0,0.0,3,0,0,civicAPI
 state_house,MO,162,0,MO-H-162,Roger Koch,Republican,R,0,0,1,1,0,civicAPI
 state_house,MO,163,0,MO-H-163,Cathy Jo Loy,Republican,R,6998,69.73,1,1,0,civicAPI
 state_house,MO,163,0,MO-H-163,Brenna Barksdale,Democratic,D,3038,30.27,2,0,0,civicAPI
-state_house,MS,70,1,MS-H-70-SP,Marcus A. Cheatham,Independent,I,3427,44.61,1,0,0,civicAPI
-state_house,MS,70,1,MS-H-70-SP,James Lott III,Independent,I,2432,31.66,2,0,0,civicAPI
-state_house,MS,70,1,MS-H-70-SP,Imelda A. Brown,Independent,I,1823,23.73,3,0,0,civicAPI
-state_house,MS,77,1,MS-H-77-SP,Melissa C Sullivan,Independent,I,3364,40.18,1,0,0,civicAPI
-state_house,MS,77,1,MS-H-77-SP,"Christopher ""Chris"" Dunn",Independent,I,2758,32.94,2,0,0,civicAPI
-state_house,MS,77,1,MS-H-77-SP,Dianne McNair Gaddis,Independent,I,1498,17.89,3,0,0,civicAPI
-state_house,MS,77,1,MS-H-77-SP,Craig T. Williams,Independent,I,752,8.98,4,0,0,civicAPI
+state_house,MS,70,1,MS-H-70-SP,Marcus A. Cheatham,Democratic,D,1156,51.52,1,1,0,Mississippi Secretary of State (2026-12-01 runoff)
+state_house,MS,70,1,MS-H-70-SP,James Lott III,Democratic,D,1088,48.48,2,0,0,Mississippi Secretary of State (2026-12-01 runoff)
+state_house,MS,77,1,MS-H-77-SP,Melissa C Sullivan,Republican,R,2133,65.11,1,1,0,Mississippi Secretary of State (2026-12-01 runoff)
+state_house,MS,77,1,MS-H-77-SP,"Christopher ""Chris"" Dunn",Independent,I,1143,34.89,2,0,0,Mississippi Secretary of State (2026-12-01 runoff)
 state_house,MT,1,0,MT-H-1,Michelle Bianco,Republican,R,4546,76.13,1,,,Montana Secretary of State
 state_house,MT,1,0,MT-H-1,Dakota V Adams,Democrat,D,1425,23.87,2,,,Montana Secretary of State
 state_house,MT,2,0,MT-H-2,Tom Millett,Republican,R,3789,75.36,1,,,Montana Secretary of State

@@ -15,7 +15,7 @@ import { useStateLegResults } from "@/lib/useStateLegResults";
 import { atlasSliceUrl, contest2026, projectedSeatWinners, districtSlug, districtTitle, keyFromHash, resultMargin, shortDistrictName, type AtlasChamber, type AtlasDistrict, type AtlasEra, type AtlasResult2026 } from "@/lib/stateLegAtlas";
 import { summarizeUpcoming } from "@/lib/stateLegUpcoming";
 import { candidateSlug } from "@/lib/candidateSlug";
-import { fmtLean, getRaceColor, getRatingColors } from "@/lib/colorScale";
+import { fmtLean, getRaceColor, getIndColor, getRatingColors, LIGHT_RATING_FILLS } from "@/lib/colorScale";
 import { flipBackground, flipFill } from "@/components/FlipStripes";
 import type { Chamber, StateLegDistrict } from "@/data/stateLegDistricts";
 import type { ChamberMapInfo } from "@/data/stateLegMapInfo";
@@ -473,7 +473,11 @@ export default function LegislativeAtlas({
           if (pr?.contest === "contested" && pr.margin != null) { fill = getRaceColor(pr.margin); darkText = Math.abs(pr.margin) < 10; }
           else if (pr?.contest === "uncontested-D") { fill = PARTY_FILL.D; darkText = false; }
           else if (pr?.contest === "uncontested-R") { fill = PARTY_FILL.R; darkText = false; }
-          else if (pr?.contest === "independent" && pr.margin != null) { fill = (pr.pI ?? 0) >= 0.5 ? PARTY_FILL.I : getRaceColor(pr.margin); darkText = (pr.pI ?? 0) < 0.5 && Math.abs(pr.margin) < 10; }
+          else if (pr?.contest === "independent" && pr.margin != null) {
+            const indWins = (pr.pI ?? 0) >= 0.5;
+            fill = indWins ? (pr.indep ? getIndColor(pr.indep.advantage) : PARTY_FILL.I) : getRaceColor(pr.margin);
+            darkText = indWins ? LIGHT_RATING_FILLS.has(fill) : Math.abs(pr.margin) < 10;
+          }
           else if (pr?.contest === "other" && pr.pI === 1) { fill = PARTY_FILL.I; darkText = false; }
           else if (pr?.contest === "split") { fill = SPLIT_FILL; darkText = false; }
         } else if (mode === "seats") {

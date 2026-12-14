@@ -1,0 +1,510 @@
+office,year,state,district,fips,dem,gop,oth,reason
+house,2016,AL,1,01003,0,76995,1991,not in precinct file
+house,2016,AL,1,01025,0,2848,44,not in precinct file
+house,2016,AL,1,01053,0,10394,203,not in precinct file
+house,2016,AL,1,01099,0,5910,146,not in precinct file
+house,2016,AL,1,01129,0,5677,75,not in precinct file
+house,2016,AL,4,01009,0,1657,14,not in precinct file
+house,2016,AL,4,01019,0,608,5,not in precinct file
+house,2016,AL,4,01033,0,16676,319,not in precinct file
+house,2016,AL,4,01043,0,33239,311,not in precinct file
+house,2016,AL,4,01049,0,21043,344,not in precinct file
+house,2016,AL,4,01055,0,33845,797,not in precinct file
+house,2016,AL,4,01057,0,6692,59,not in precinct file
+house,2016,AL,4,01059,0,9063,125,not in precinct file
+house,2016,AL,4,01071,0,73,1,not in precinct file
+house,2016,AL,4,01075,0,5675,55,not in precinct file
+house,2016,AL,4,01079,0,10564,134,not in precinct file
+house,2016,AL,4,01093,0,11282,120,not in precinct file
+house,2016,AL,4,01095,0,29774,395,not in precinct file
+house,2016,AL,4,01125,0,22125,363,not in precinct file
+house,2016,AL,4,01127,0,24770,376,not in precinct file
+house,2016,AL,4,01133,0,9097,106,not in precinct file
+house,2016,AL,7,01023,4332,0,94,not in precinct file
+house,2016,AL,7,01025,5214,0,83,not in precinct file
+house,2016,AL,7,01047,14872,0,201,not in precinct file
+house,2016,AL,7,01063,4205,0,25,not in precinct file
+house,2016,AL,7,01065,5700,0,92,not in precinct file
+house,2016,AL,7,01073,108417,0,1062,not in precinct file
+house,2016,AL,7,01085,5174,0,61,not in precinct file
+house,2016,AL,7,01091,7343,0,139,not in precinct file
+house,2016,AL,7,01101,19739,0,51,not in precinct file
+house,2016,AL,7,01105,4224,0,36,not in precinct file
+house,2016,AL,7,01107,5755,0,320,not in precinct file
+house,2016,AL,7,01119,5303,0,43,not in precinct file
+house,2016,AL,7,01125,34244,0,1445,not in precinct file
+house,2016,AL,7,01131,4541,0,43,not in precinct file
+house,2016,AZ,3,04013,46832,0,7093,not in precinct file
+house,2016,AZ,3,04019,69048,0,6115,not in precinct file
+house,2016,AZ,3,04021,117,0,1,not in precinct file
+house,2016,AZ,3,04023,12774,0,708,not in precinct file
+house,2016,AZ,3,04027,20202,0,876,not in precinct file
+house,2016,IL,16,17007,0,18991,6,no named third candidate
+house,2016,IL,16,17011,0,13769,4,no named third candidate
+house,2016,IL,16,17037,0,19120,27,no named third candidate
+house,2016,IL,16,17063,0,19640,4,no named third candidate
+house,2016,IL,16,17075,0,11669,5,no named third candidate
+house,2016,IL,16,17099,0,39890,18,no named third candidate
+house,2016,IL,16,17103,0,13102,8,no named third candidate
+house,2016,IL,16,17105,0,13548,10,no named third candidate
+house,2016,IL,16,17141,0,20757,26,no named third candidate
+house,2016,IL,16,17197,0,11128,10,no named third candidate
+house,2016,IL,16,17201,0,71972,13,no named third candidate
+house,2016,IL,3,17031,194555,0,46,no named third candidate
+house,2016,IL,3,17197,30244,0,45,no named third candidate
+house,2016,MA,2,25011,24842,0,157,no named third candidate
+house,2016,MA,2,25013,143,0,2,no named third candidate
+house,2016,MA,2,25015,42116,0,253,no named third candidate
+house,2016,MA,2,25021,1320,0,43,no named third candidate
+house,2016,MA,2,25027,207066,0,4469,no named third candidate
+house,2016,MA,5,25017,261980,0,3651,no named third candidate
+house,2016,MA,5,25025,19337,0,447,no named third candidate
+house,2016,MA,5,25027,4289,0,103,no named third candidate
+house,2016,MA,6,25009,226319,0,3267,no named third candidate
+house,2016,MA,6,25017,82604,0,1865,no named third candidate
+house,2016,MA,7,25017,69756,0,891,no named third candidate
+house,2016,MA,7,25021,15485,0,145,no named third candidate
+house,2016,MA,7,25025,168113,0,2521,no named third candidate
+house,2016,VA,11,51059,181460,0,27533,no named third candidate
+house,2016,VA,11,51153,58049,0,5726,no named third candidate
+house,2016,VA,11,51600,8309,0,1245,no named third candidate
+house,2018,AL,7,01023,3520,0,135,slot counts do not match the precinct file
+house,2018,AL,7,01025,4033,0,105,slot counts do not match the precinct file
+house,2018,AL,7,01047,10817,0,275,slot counts do not match the precinct file
+house,2018,AL,7,01063,3610,0,22,slot counts do not match the precinct file
+house,2018,AL,7,01065,4658,0,109,slot counts do not match the precinct file
+house,2018,AL,7,01073,91062,0,1225,no named third candidate
+house,2018,AL,7,01085,3831,0,77,slot counts do not match the precinct file
+house,2018,AL,7,01091,5269,0,154,slot counts do not match the precinct file
+house,2018,AL,7,01101,14729,0,49,no named third candidate
+house,2018,AL,7,01105,3342,0,44,slot counts do not match the precinct file
+house,2018,AL,7,01119,4540,0,57,slot counts do not match the precinct file
+house,2018,AL,7,01125,27540,0,1514,slot counts do not match the precinct file
+house,2018,AL,7,01131,3478,0,71,slot counts do not match the precinct file
+house,2018,AZ,7,04013,113044,301,18706,slot counts do not match the precinct file
+house,2018,FL,20,12011,147258,0,4744,no named third candidate
+house,2018,FL,20,12099,55401,0,3233,no named third candidate
+house,2018,MA,1,25003,44678,0,475,no named third candidate
+house,2018,MA,1,25011,6263,0,107,no named third candidate
+house,2018,MA,1,25013,121380,0,3548,no named third candidate
+house,2018,MA,1,25015,22729,0,351,no named third candidate
+house,2018,MA,1,25027,16740,0,629,no named third candidate
+house,2018,MA,4,25005,90732,0,2043,no named third candidate
+house,2018,MA,4,25017,41055,0,878,no named third candidate
+house,2018,MA,4,25021,99965,0,2351,no named third candidate
+house,2018,MA,4,25023,3563,0,91,no named third candidate
+house,2018,MA,4,25027,9974,0,364,no named third candidate
+house,2018,MA,7,25017,60383,0,1089,no named third candidate
+house,2018,MA,7,25021,12909,0,234,no named third candidate
+house,2018,MA,7,25025,143267,0,2529,no named third candidate
+house,2018,MA,8,25021,129765,0,2076,no named third candidate
+house,2018,MA,8,25023,70165,0,758,no named third candidate
+house,2018,MA,8,25025,57312,0,1314,no named third candidate
+house,2018,NY,16,36005,65166,0,254,third candidate exceeds other votes
+house,2018,NY,16,36119,116878,0,1066,no named third candidate
+house,2018,NY,5,36059,21936,0,108,no named third candidate
+house,2018,NY,5,36081,138564,0,1178,third candidate exceeds other votes
+house,2018,VA,3,51093,8975,0,2297,no named third candidate
+house,2018,VA,3,51550,29758,0,3648,no named third candidate
+house,2018,VA,3,51620,2152,0,221,no named third candidate
+house,2018,VA,3,51650,31900,0,2097,no named third candidate
+house,2018,VA,3,51700,44518,0,4747,no named third candidate
+house,2018,VA,3,51710,38121,0,2388,no named third candidate
+house,2018,VA,3,51740,26301,0,1868,no named third candidate
+house,2018,VA,3,51800,16890,0,1911,no named third candidate
+house,2020,AL,5,01071,0,19420,205,slot counts do not match the precinct file
+house,2020,AL,5,01077,0,33023,907,slot counts do not match the precinct file
+house,2020,AL,5,01083,0,37371,1288,slot counts do not match the precinct file
+house,2020,AL,5,01089,0,121634,7866,no named third candidate
+house,2020,AL,5,01103,0,41646,800,slot counts do not match the precinct file
+house,2020,AL,6,01007,0,7744,93,slot counts do not match the precinct file
+house,2020,AL,6,01009,0,22877,146,slot counts do not match the precinct file
+house,2020,AL,6,01021,0,16111,117,slot counts do not match the precinct file
+house,2020,AL,6,01037,0,3774,61,slot counts do not match the precinct file
+house,2020,AL,6,01073,0,135207,5361,no named third candidate
+house,2020,AL,6,01117,0,88447,2323,slot counts do not match the precinct file
+house,2020,AL,7,01023,3894,0,553,slot counts do not match the precinct file
+house,2020,AL,7,01025,4855,0,508,slot counts do not match the precinct file
+house,2020,AL,7,01047,13294,0,273,slot counts do not match the precinct file
+house,2020,AL,7,01063,4033,0,73,slot counts do not match the precinct file
+house,2020,AL,7,01065,5353,0,197,slot counts do not match the precinct file
+house,2020,AL,7,01073,110212,0,1110,no named third candidate
+house,2020,AL,7,01085,5238,0,68,slot counts do not match the precinct file
+house,2020,AL,7,01091,6399,0,740,slot counts do not match the precinct file
+house,2020,AL,7,01101,18252,0,62,slot counts do not match the precinct file
+house,2020,AL,7,01105,4119,0,63,slot counts do not match the precinct file
+house,2020,AL,7,01107,5070,0,339,slot counts do not match the precinct file
+house,2020,AL,7,01119,5037,0,125,slot counts do not match the precinct file
+house,2020,AL,7,01125,35642,0,2279,slot counts do not match the precinct file
+house,2020,AL,7,01131,4344,0,199,slot counts do not match the precinct file
+house,2020,FL,2,12005,0,76997,5160,no named third candidate
+house,2020,FL,2,12013,0,5662,154,no named third candidate
+house,2020,FL,2,12023,0,24293,1102,no named third candidate
+house,2020,FL,2,12029,0,6993,188,no named third candidate
+house,2020,FL,2,12037,0,5220,443,no named third candidate
+house,2020,FL,2,12041,0,8484,265,no named third candidate
+house,2020,FL,2,12045,0,6806,301,no named third candidate
+house,2020,FL,2,12059,0,2968,71,no named third candidate
+house,2020,FL,2,12063,0,18262,922,no named third candidate
+house,2020,FL,2,12065,0,586,59,no named third candidate
+house,2020,FL,2,12067,0,3307,20,no named third candidate
+house,2020,FL,2,12073,0,47294,10490,no named third candidate
+house,2020,FL,2,12075,0,18959,861,no named third candidate
+house,2020,FL,2,12077,0,2973,73,no named third candidate
+house,2020,FL,2,12083,0,24888,1393,no named third candidate
+house,2020,FL,2,12121,0,17971,156,no named third candidate
+house,2020,FL,2,12123,0,8541,308,no named third candidate
+house,2020,FL,2,12129,0,14514,1042,no named third candidate
+house,2020,FL,2,12133,0,10619,457,no named third candidate
+house,2020,MA,1,25003,56461,0,960,third candidate exceeds other votes
+house,2020,MA,1,25011,7317,0,175,third candidate exceeds other votes
+house,2020,MA,1,25013,160997,0,6866,third candidate exceeds other votes
+house,2020,MA,1,25015,27333,0,1103,third candidate exceeds other votes
+house,2020,MA,1,25027,23268,0,852,third candidate exceeds other votes
+house,2020,MA,3,25009,72445,0,2630,third candidate exceeds other votes
+house,2020,MA,3,25017,164077,0,2555,third candidate exceeds other votes
+house,2020,MA,3,25027,50374,0,1458,third candidate exceeds other votes
+house,2020,NY,16,36119,136170,32833,49264,no named third candidate
+house,2020,NY,5,36059,28672,0,115,no named third candidate
+house,2020,VA,9,51005,0,6550,240,no named third candidate
+house,2020,VA,9,51021,0,2936,55,no named third candidate
+house,2020,VA,9,51027,0,8255,239,no named third candidate
+house,2020,VA,9,51035,0,12912,439,no named third candidate
+house,2020,VA,9,51045,0,2765,102,no named third candidate
+house,2020,VA,9,51051,0,5802,277,no named third candidate
+house,2020,VA,9,51063,0,6979,847,no named third candidate
+house,2020,VA,9,51071,0,7371,341,no named third candidate
+house,2020,VA,9,51077,0,6556,203,no named third candidate
+house,2020,VA,9,51089,0,14501,629,no named third candidate
+house,2020,VA,9,51105,0,8654,245,no named third candidate
+house,2020,VA,9,51121,0,28571,5338,no named third candidate
+house,2020,VA,9,51141,0,7663,259,no named third candidate
+house,2020,VA,9,51155,0,13869,777,no named third candidate
+house,2020,VA,9,51161,0,10832,896,no named third candidate
+house,2020,VA,9,51167,0,11129,409,no named third candidate
+house,2020,VA,9,51169,0,9354,263,no named third candidate
+house,2020,VA,9,51173,0,11946,574,no named third candidate
+house,2020,VA,9,51185,0,17059,443,no named third candidate
+house,2020,VA,9,51191,0,23583,1567,no named third candidate
+house,2020,VA,9,51195,0,13623,648,no named third candidate
+house,2020,VA,9,51197,0,12302,534,no named third candidate
+house,2020,VA,9,51520,0,6062,370,no named third candidate
+house,2020,VA,9,51580,0,1956,77,no named third candidate
+house,2020,VA,9,51640,0,2057,30,no named third candidate
+house,2020,VA,9,51690,0,3054,221,no named third candidate
+house,2020,VA,9,51720,0,1254,95,no named third candidate
+house,2020,VA,9,51750,0,4253,815,no named third candidate
+house,2020,VA,9,51775,0,10003,518,no named third candidate
+house,2022,AZ,9,04012,0,4260,207,no named third candidate
+house,2022,AZ,9,04015,0,63643,2512,no named third candidate
+house,2022,AZ,9,04027,0,19549,1065,no named third candidate
+house,2022,IL,7,17031,167650,0,96,not in precinct file
+house,2022,LA,3,22001,1341,14972,3248,slot counts do not match the precinct file
+house,2022,LA,3,22019,6694,32210,14444,slot counts do not match the precinct file
+house,2022,LA,3,22023,59,1964,407,slot counts do not match the precinct file
+house,2022,LA,3,22045,2287,12839,4392,slot counts do not match the precinct file
+house,2022,LA,3,22053,830,7318,1916,slot counts do not match the precinct file
+house,2022,LA,3,22055,7798,42295,21956,slot counts do not match the precinct file
+house,2022,LA,3,22099,1851,10978,3669,slot counts do not match the precinct file
+house,2022,LA,3,22101,1564,8413,3185,slot counts do not match the precinct file
+house,2022,LA,3,22113,1217,13434,3271,slot counts do not match the precinct file
+house,2022,LA,5,22009,1507,8056,1565,slot counts do not match the precinct file
+house,2022,LA,5,22021,203,2686,281,slot counts do not match the precinct file
+house,2022,LA,5,22025,431,2584,441,slot counts do not match the precinct file
+house,2022,LA,5,22029,940,3881,946,slot counts do not match the precinct file
+house,2022,LA,5,22037,1616,3715,1885,slot counts do not match the precinct file
+house,2022,LA,5,22041,560,4884,593,slot counts do not match the precinct file
+house,2022,LA,5,22043,128,3471,443,slot counts do not match the precinct file
+house,2022,LA,5,22059,160,4405,384,slot counts do not match the precinct file
+house,2022,LA,5,22077,1715,3822,3565,slot counts do not match the precinct file
+house,2022,LA,5,22079,5618,26971,5796,slot counts do not match the precinct file
+house,2022,LA,5,22083,787,4982,794,slot counts do not match the precinct file
+house,2022,LA,5,22091,989,1659,1338,slot counts do not match the precinct file
+house,2022,LA,5,22105,4190,12728,5871,slot counts do not match the precinct file
+house,2022,LA,5,22117,2304,8106,2329,slot counts do not match the precinct file
+house,2022,LA,5,22123,146,2970,239,slot counts do not match the precinct file
+house,2022,LA,6,22007,292,4246,309,slot counts do not match the precinct file
+house,2022,LA,6,22063,2330,35916,3031,slot counts do not match the precinct file
+house,2022,LA,6,22099,20,390,94,slot counts do not match the precinct file
+house,2022,LA,6,22101,105,635,225,slot counts do not match the precinct file
+house,2022,MA,4,25005,77595,0,2914,no named third candidate
+house,2022,MA,4,25017,30733,0,677,no named third candidate
+house,2022,MA,4,25021,77693,0,2393,no named third candidate
+house,2022,MA,4,25023,3170,0,194,no named third candidate
+house,2022,MA,4,25027,12691,0,219,no named third candidate
+house,2022,MI,1,26083,0,0,1382,third candidate exceeds other votes
+house,2022,NY,13,36005,17044,0,52,third candidate exceeds other votes
+house,2022,NY,13,36061,99545,0,458,third candidate exceeds other votes
+house,2022,SC,3,45001,0,6689,66,no named third candidate
+house,2022,SC,3,45007,0,52308,1325,no named third candidate
+house,2022,SC,3,45037,0,6628,78,no named third candidate
+house,2022,SC,3,45045,0,17150,471,no named third candidate
+house,2022,SC,3,45047,0,16318,389,no named third candidate
+house,2022,SC,3,45059,0,15651,349,no named third candidate
+house,2022,SC,3,45065,0,3071,41,no named third candidate
+house,2022,SC,3,45071,0,9803,127,no named third candidate
+house,2022,SC,3,45073,0,24094,679,no named third candidate
+house,2022,SC,3,45077,0,33781,1046,no named third candidate
+house,2022,SC,3,45081,0,5319,44,no named third candidate
+house,2022,SC,4,45045,0,108510,13725,no named third candidate
+house,2022,SC,4,45083,0,58086,3120,no named third candidate
+house,2024,AL,3,01015,0,37429,1065,slot counts do not match the precinct file
+house,2024,AL,3,01017,0,9695,203,slot counts do not match the precinct file
+house,2024,AL,3,01019,0,11435,78,slot counts do not match the precinct file
+house,2024,AL,3,01027,0,5830,47,slot counts do not match the precinct file
+house,2024,AL,3,01029,0,6979,42,slot counts do not match the precinct file
+house,2024,AL,3,01055,0,36720,537,slot counts do not match the precinct file
+house,2024,AL,3,01081,0,51769,1849,slot counts do not match the precinct file
+house,2024,AL,3,01111,0,9192,101,slot counts do not match the precinct file
+house,2024,AL,3,01115,0,36641,543,slot counts do not match the precinct file
+house,2024,AL,3,01121,0,22759,474,slot counts do not match the precinct file
+house,2024,AL,3,01123,0,15399,221,slot counts do not match the precinct file
+house,2024,AL,4,01009,0,25499,176,slot counts do not match the precinct file
+house,2024,AL,4,01033,0,20595,331,slot counts do not match the precinct file
+house,2024,AL,4,01043,0,39110,319,slot counts do not match the precinct file
+house,2024,AL,4,01049,0,25753,284,slot counts do not match the precinct file
+house,2024,AL,4,01057,0,7245,51,slot counts do not match the precinct file
+house,2024,AL,4,01059,0,10496,80,slot counts do not match the precinct file
+house,2024,AL,4,01075,0,6037,30,slot counts do not match the precinct file
+house,2024,AL,4,01077,0,26275,532,slot counts do not match the precinct file
+house,2024,AL,4,01093,0,12275,87,slot counts do not match the precinct file
+house,2024,AL,4,01095,0,35330,429,slot counts do not match the precinct file
+house,2024,AL,4,01125,0,29640,668,slot counts do not match the precinct file
+house,2024,AL,4,01127,0,26026,297,slot counts do not match the precinct file
+house,2024,AL,4,01133,0,10217,90,slot counts do not match the precinct file
+house,2024,AL,5,01071,0,20055,178,slot counts do not match the precinct file
+house,2024,AL,5,01077,0,7891,86,slot counts do not match the precinct file
+house,2024,AL,5,01079,0,12992,127,slot counts do not match the precinct file
+house,2024,AL,5,01083,0,40891,1403,slot counts do not match the precinct file
+house,2024,AL,5,01089,0,126175,9464,slot counts do not match the precinct file
+house,2024,AL,5,01103,0,42318,830,slot counts do not match the precinct file
+house,2024,LA,1,22005,1640,8872,2582,slot counts do not match the precinct file
+house,2024,LA,1,22057,1682,15251,1941,slot counts do not match the precinct file
+house,2024,LA,1,22063,645,4692,1088,slot counts do not match the precinct file
+house,2024,LA,2,22005,12342,7668,11123,slot counts do not match the precinct file
+house,2024,LA,2,22007,3336,2702,3551,slot counts do not match the precinct file
+house,2024,LA,2,22047,6407,3215,4450,slot counts do not match the precinct file
+house,2024,LA,2,22051,40373,10748,15353,slot counts do not match the precinct file
+house,2024,LA,2,22057,2699,1740,3124,slot counts do not match the precinct file
+house,2024,LA,2,22071,93206,4842,25546,slot counts do not match the precinct file
+house,2024,LA,2,22087,3110,1888,2731,slot counts do not match the precinct file
+house,2024,LA,2,22089,5826,4034,5793,slot counts do not match the precinct file
+house,2024,LA,2,22093,5881,2348,3107,slot counts do not match the precinct file
+house,2024,LA,2,22095,10829,2456,4756,slot counts do not match the precinct file
+house,2024,LA,4,22003,0,6937,900,slot counts do not match the precinct file
+house,2024,LA,4,22011,0,13197,1768,slot counts do not match the precinct file
+house,2024,LA,4,22013,0,4225,1161,slot counts do not match the precinct file
+house,2024,LA,4,22015,0,40291,7703,slot counts do not match the precinct file
+house,2024,LA,4,22017,0,40262,8860,slot counts do not match the precinct file
+house,2024,LA,4,22019,0,28383,4017,slot counts do not match the precinct file
+house,2024,LA,4,22027,0,4006,901,slot counts do not match the precinct file
+house,2024,LA,4,22031,0,5978,643,slot counts do not match the precinct file
+house,2024,LA,4,22039,0,10829,1276,slot counts do not match the precinct file
+house,2024,LA,4,22043,0,7379,778,slot counts do not match the precinct file
+house,2024,LA,4,22049,0,5475,960,slot counts do not match the precinct file
+house,2024,LA,4,22061,0,12850,2996,slot counts do not match the precinct file
+house,2024,LA,4,22073,0,23763,2818,slot counts do not match the precinct file
+house,2024,LA,4,22079,0,9869,1145,slot counts do not match the precinct file
+house,2024,LA,4,22081,0,2712,534,slot counts do not match the precinct file
+house,2024,LA,4,22085,0,8317,905,slot counts do not match the precinct file
+house,2024,LA,4,22111,0,8344,1101,slot counts do not match the precinct file
+house,2024,LA,4,22115,0,13372,1741,slot counts do not match the precinct file
+house,2024,LA,4,22119,0,12048,2605,slot counts do not match the precinct file
+house,2024,LA,4,22127,0,4584,615,slot counts do not match the precinct file
+house,2024,LA,5,22063,8036,37152,11337,slot counts do not match the precinct file
+house,2024,MA,3,25009,55724,0,1707,no named third candidate
+house,2024,MA,3,25017,159518,0,3509,no named third candidate
+house,2024,MA,3,25027,49456,0,1645,no named third candidate
+house,2024,MA,5,25017,259308,0,4323,no named third candidate
+house,2024,MA,5,25021,8862,0,129,no named third candidate
+house,2024,MA,5,25025,18519,0,749,no named third candidate
+house,2024,MA,6,25009,244339,0,5264,no named third candidate
+house,2024,MA,6,25017,76847,0,1927,no named third candidate
+house,2024,MA,7,25017,66139,0,1799,no named third candidate
+house,2024,MA,7,25021,17216,0,658,no named third candidate
+house,2024,MA,7,25025,148739,0,4450,no named third candidate
+senate,2012,MD,,24033,305771,25080,44797,not in precinct file
+senate,2012,MD,,24510,189128,16931,38944,not in precinct file
+senate,2012,NV,,32009,62,308,64,not in precinct file
+senate,2014,AL,,01001,0,10345,169,not in precinct file
+senate,2014,AL,,01003,0,39135,710,not in precinct file
+senate,2014,AL,,01005,0,3475,80,not in precinct file
+senate,2014,AL,,01007,0,3901,64,not in precinct file
+senate,2014,AL,,01009,0,12674,129,not in precinct file
+senate,2014,AL,,01011,0,852,47,not in precinct file
+senate,2014,AL,,01013,0,3391,59,not in precinct file
+senate,2014,AL,,01015,0,19264,536,not in precinct file
+senate,2014,AL,,01017,0,4670,128,not in precinct file
+senate,2014,AL,,01019,0,5193,56,not in precinct file
+senate,2014,AL,,01021,0,9546,88,not in precinct file
+senate,2014,AL,,01023,0,2428,44,not in precinct file
+senate,2014,AL,,01025,0,5083,80,not in precinct file
+senate,2014,AL,,01027,0,3394,59,not in precinct file
+senate,2014,AL,,01029,0,3222,36,not in precinct file
+senate,2014,AL,,01031,0,8888,117,not in precinct file
+senate,2014,AL,,01033,0,10065,263,not in precinct file
+senate,2014,AL,,01035,0,2372,48,not in precinct file
+senate,2014,AL,,01037,0,2434,59,not in precinct file
+senate,2014,AL,,01039,0,6496,47,not in precinct file
+senate,2014,AL,,01041,0,3159,44,not in precinct file
+senate,2014,AL,,01043,0,17298,159,not in precinct file
+senate,2014,AL,,01045,0,8735,168,not in precinct file
+senate,2014,AL,,01047,0,4825,325,not in precinct file
+senate,2014,AL,,01049,0,12445,117,not in precinct file
+senate,2014,AL,,01051,0,16660,252,not in precinct file
+senate,2014,AL,,01053,0,6323,87,not in precinct file
+senate,2014,AL,,01055,0,19224,449,not in precinct file
+senate,2014,AL,,01057,0,5166,47,not in precinct file
+senate,2014,AL,,01059,0,5185,89,not in precinct file
+senate,2014,AL,,01061,0,6143,73,not in precinct file
+senate,2014,AL,,01063,0,629,34,not in precinct file
+senate,2014,AL,,01065,0,2142,66,not in precinct file
+senate,2014,AL,,01067,0,3437,70,not in precinct file
+senate,2014,AL,,01069,0,18212,327,not in precinct file
+senate,2014,AL,,01071,0,8413,179,not in precinct file
+senate,2014,AL,,01073,0,91243,4938,not in precinct file
+senate,2014,AL,,01075,0,3387,43,not in precinct file
+senate,2014,AL,,01077,0,16508,520,not in precinct file
+senate,2014,AL,,01079,0,6091,99,not in precinct file
+senate,2014,AL,,01081,0,17514,614,not in precinct file
+senate,2014,AL,,01083,0,17740,419,not in precinct file
+senate,2014,AL,,01085,0,1344,57,not in precinct file
+senate,2014,AL,,01087,0,1133,127,not in precinct file
+senate,2014,AL,,01089,0,62126,2906,not in precinct file
+senate,2014,AL,,01091,0,3408,57,not in precinct file
+senate,2014,AL,,01093,0,6467,76,not in precinct file
+senate,2014,AL,,01095,0,16589,200,not in precinct file
+senate,2014,AL,,01097,0,51264,1481,not in precinct file
+senate,2014,AL,,01099,0,3688,54,not in precinct file
+senate,2014,AL,,01101,0,27252,1567,not in precinct file
+senate,2014,AL,,01103,0,23008,420,not in precinct file
+senate,2014,AL,,01105,0,1079,35,not in precinct file
+senate,2014,AL,,01107,0,3652,84,not in precinct file
+senate,2014,AL,,01109,0,5949,164,not in precinct file
+senate,2014,AL,,01111,0,4119,57,not in precinct file
+senate,2014,AL,,01113,0,4756,205,not in precinct file
+senate,2014,AL,,01115,0,16648,210,not in precinct file
+senate,2014,AL,,01117,0,42275,906,not in precinct file
+senate,2014,AL,,01119,0,1206,51,not in precinct file
+senate,2014,AL,,01121,0,12465,318,not in precinct file
+senate,2014,AL,,01123,0,8552,114,not in precinct file
+senate,2014,AL,,01125,0,27260,1074,not in precinct file
+senate,2014,AL,,01127,0,13600,264,not in precinct file
+senate,2014,AL,,01129,0,3393,33,not in precinct file
+senate,2014,AL,,01131,0,1494,34,not in precinct file
+senate,2014,AL,,01133,0,5572,52,not in precinct file
+senate,2014,NE,,31009,24,147,32,not in precinct file
+senate,2014,NE,,31041,420,2536,1316,not in precinct file
+senate,2014,SD,,46019,539,1910,764,not in precinct file
+senate,2014,SD,,46025,394,737,419,not in precinct file
+senate,2014,SD,,46043,205,877,247,not in precinct file
+senate,2014,SD,,46047,674,1587,677,not in precinct file
+senate,2014,SD,,46049,180,508,204,not in precinct file
+senate,2014,SD,,46055,96,563,204,not in precinct file
+senate,2014,SD,,46063,46,371,181,not in precinct file
+senate,2014,SD,,46075,66,292,105,not in precinct file
+senate,2014,SD,,46089,173,677,181,not in precinct file
+senate,2014,SD,,46093,1565,4910,1901,not in precinct file
+senate,2014,SD,,46102,2277,226,292,not in precinct file
+senate,2014,SD,,46105,242,792,309,not in precinct file
+senate,2014,SD,,46111,211,407,254,not in precinct file
+senate,2014,SD,,46119,115,446,124,not in precinct file
+senate,2014,TX,,48173,10,372,12,not in precinct file
+senate,2014,TX,,48269,1,87,2,not in precinct file
+senate,2014,WY,,56003,351,3398,402,not in precinct file
+senate,2014,WY,,56005,716,8903,1032,not in precinct file
+senate,2014,WY,,56009,384,3255,598,not in precinct file
+senate,2014,WY,,56011,196,2369,225,not in precinct file
+senate,2014,WY,,56017,190,1529,316,not in precinct file
+senate,2014,WY,,56027,84,875,92,not in precinct file
+senate,2014,WY,,56043,263,2280,310,not in precinct file
+senate,2014,WY,,56045,194,2027,264,not in precinct file
+senate,2016,AK,,02013,37,292,88,not in precinct file
+senate,2016,AK,,02016,216,724,335,not in precinct file
+senate,2016,AK,,02020,16762,57342,53006,not in precinct file
+senate,2016,AK,,02050,614,2544,1641,not in precinct file
+senate,2016,AK,,02060,42,286,121,not in precinct file
+senate,2016,AK,,02068,119,467,484,not in precinct file
+senate,2016,AK,,02070,210,1045,579,not in precinct file
+senate,2016,AK,,02090,4258,17601,17630,not in precinct file
+senate,2016,AK,,02100,303,630,691,not in precinct file
+senate,2016,AK,,02105,271,610,507,not in precinct file
+senate,2016,AK,,02110,3040,6896,6181,not in precinct file
+senate,2016,AK,,02122,2224,10036,14745,not in precinct file
+senate,2016,AK,,02130,599,3223,2260,not in precinct file
+senate,2016,AK,,02150,551,2600,2409,not in precinct file
+senate,2016,AK,,02158,183,1223,567,not in precinct file
+senate,2016,AK,,02164,39,297,146,not in precinct file
+senate,2016,AK,,02170,3091,17313,23411,not in precinct file
+senate,2016,AK,,02180,291,1825,1063,not in precinct file
+senate,2016,AK,,02185,219,1288,728,not in precinct file
+senate,2016,AK,,02188,227,1197,682,not in precinct file
+senate,2016,AK,,02195,227,863,571,not in precinct file
+senate,2016,AK,,02198,389,1424,953,not in precinct file
+senate,2016,AK,,02220,740,2009,1596,not in precinct file
+senate,2016,AK,,02230,195,312,307,not in precinct file
+senate,2016,AK,,02240,267,1433,1608,not in precinct file
+senate,2016,AK,,02261,422,1925,1971,not in precinct file
+senate,2016,AK,,02275,95,629,369,not in precinct file
+senate,2016,AK,,02282,44,157,134,not in precinct file
+senate,2016,AK,,02290,335,1889,1566,not in precinct file
+senate,2022,ID,,16031,584,4619,593,slot counts do not match the precinct file
+senate,2022,ID,,16033,19,161,26,slot counts do not match the precinct file
+senate,2022,ID,,16041,302,3588,415,slot counts do not match the precinct file
+senate,2022,ID,,16045,1076,5118,1377,slot counts do not match the precinct file
+senate,2022,ID,,16051,836,7396,862,slot counts do not match the precinct file
+senate,2022,ID,,16071,117,1330,154,slot counts do not match the precinct file
+senate,2022,ID,,16073,411,2376,488,slot counts do not match the precinct file
+senate,2022,LA,,22001,1687,15864,2096,slot counts do not match the precinct file
+senate,2022,LA,,22003,541,5033,812,slot counts do not match the precinct file
+senate,2022,LA,,22005,6370,27149,7257,slot counts do not match the precinct file
+senate,2022,LA,,22007,1256,5126,1273,slot counts do not match the precinct file
+senate,2022,LA,,22009,936,8102,2384,slot counts do not match the precinct file
+senate,2022,LA,,22011,622,8979,1229,slot counts do not match the precinct file
+senate,2022,LA,,22013,957,2704,1108,slot counts do not match the precinct file
+senate,2022,LA,,22015,3751,23910,4520,slot counts do not match the precinct file
+senate,2022,LA,,22017,15902,33687,16760,slot counts do not match the precinct file
+senate,2022,LA,,22019,7401,36865,9407,slot counts do not match the precinct file
+senate,2022,LA,,22021,151,2738,330,slot counts do not match the precinct file
+senate,2022,LA,,22023,52,2158,237,slot counts do not match the precinct file
+senate,2022,LA,,22025,411,2590,567,slot counts do not match the precinct file
+senate,2022,LA,,22029,781,3912,1254,slot counts do not match the precinct file
+senate,2022,LA,,22031,1236,6284,1727,slot counts do not match the precinct file
+senate,2022,LA,,22039,1524,7841,1751,slot counts do not match the precinct file
+senate,2022,LA,,22041,582,4871,696,slot counts do not match the precinct file
+senate,2022,LA,,22043,250,5550,550,slot counts do not match the precinct file
+senate,2022,LA,,22045,2908,13796,2928,slot counts do not match the precinct file
+senate,2022,LA,,22049,655,4045,970,slot counts do not match the precinct file
+senate,2022,LA,,22051,19705,68954,29524,slot counts do not match the precinct file
+senate,2022,LA,,22053,885,7965,1259,slot counts do not match the precinct file
+senate,2022,LA,,22055,11967,48435,12042,slot counts do not match the precinct file
+senate,2022,LA,,22057,2032,24016,4129,slot counts do not match the precinct file
+senate,2022,LA,,22059,141,4486,356,slot counts do not match the precinct file
+senate,2022,LA,,22061,1869,8155,2559,slot counts do not match the precinct file
+senate,2022,LA,,22063,2469,35213,4589,slot counts do not match the precinct file
+senate,2022,LA,,22067,1336,4455,1398,slot counts do not match the precinct file
+senate,2022,LA,,22069,1607,6600,2087,slot counts do not match the precinct file
+senate,2022,LA,,22071,45713,17931,47341,slot counts do not match the precinct file
+senate,2022,LA,,22073,6239,28727,8086,slot counts do not match the precinct file
+senate,2022,LA,,22075,1101,5398,1370,slot counts do not match the precinct file
+senate,2022,LA,,22077,1727,6039,1865,slot counts do not match the precinct file
+senate,2022,LA,,22079,5384,27110,6585,slot counts do not match the precinct file
+senate,2022,LA,,22081,379,1714,395,slot counts do not match the precinct file
+senate,2022,LA,,22083,935,4771,1013,slot counts do not match the precinct file
+senate,2022,LA,,22085,444,6316,728,slot counts do not match the precinct file
+senate,2022,LA,,22087,1708,6950,2081,slot counts do not match the precinct file
+senate,2022,LA,,22089,2663,11876,3477,slot counts do not match the precinct file
+senate,2022,LA,,22091,925,2034,1211,slot counts do not match the precinct file
+senate,2022,LA,,22093,1385,4468,2985,slot counts do not match the precinct file
+senate,2022,LA,,22095,3475,4457,3711,slot counts do not match the precinct file
+senate,2022,LA,,22101,2289,9755,2417,slot counts do not match the precinct file
+senate,2022,LA,,22103,8520,68694,17441,slot counts do not match the precinct file
+senate,2022,LA,,22105,4402,24754,6333,slot counts do not match the precinct file
+senate,2022,LA,,22109,2362,20731,4273,slot counts do not match the precinct file
+senate,2022,LA,,22111,574,6070,1036,slot counts do not match the precinct file
+senate,2022,LA,,22113,1321,14573,2059,slot counts do not match the precinct file
+senate,2022,LA,,22115,658,9413,1168,slot counts do not match the precinct file
+senate,2022,LA,,22117,2034,9020,2117,slot counts do not match the precinct file
+senate,2022,LA,,22123,165,2964,260,slot counts do not match the precinct file
+senate,2022,LA,,22125,430,2800,1047,slot counts do not match the precinct file
+senate,2022,LA,,22127,397,3153,448,slot counts do not match the precinct file

@@ -254773,7 +254773,7 @@ export const stateLegResults: Record<
   "2015": {
    "house": {
     "source": "Louisiana SoS 2015 official results (per-district)",
-    "note": "October jungle primary (the round all voters cast in); unopposed seats are declared elected with no vote printed, so the total sits below statewide turnout",
+    "note": "Each seat's deciding round: the October all-party primary, or the November runoff where the seat went to one; unopposed seats are declared elected with no vote printed, so the total sits below statewide turnout",
     "districts": {
      "1": {
       "demVotes": 1755,
@@ -255038,31 +255038,21 @@ export const stateLegResults: Record<
       ]
      },
      "29": {
-      "demVotes": 10346,
+      "demVotes": 11655,
       "repVotes": 0,
       "othVotes": 0,
-      "totalVotes": 10346,
+      "totalVotes": 11655,
       "candidates": [
        {
         "name": "Ronnie Edwards",
         "party": "D",
-        "votes": 3733,
+        "votes": 6887,
         "winner": true
        },
        {
         "name": "Edmond Jordan",
         "party": "D",
-        "votes": 2966
-       },
-       {
-        "name": "Vereta T. Lee",
-        "party": "D",
-        "votes": 2593
-       },
-       {
-        "name": "Daniel Banguel",
-        "party": "D",
-        "votes": 1054
+        "votes": 4768
        }
       ]
      },
@@ -255086,55 +255076,40 @@ export const stateLegResults: Record<
       ]
      },
      "32": {
-      "demVotes": 6621,
-      "repVotes": 3957,
+      "demVotes": 5840,
+      "repVotes": 4737,
       "othVotes": 0,
-      "totalVotes": 10578,
+      "totalVotes": 10577,
       "candidates": [
        {
         "name": "Dorothy Sue Hill",
         "party": "D",
-        "votes": 5226,
+        "votes": 5840,
         "winner": true
        },
        {
         "name": "Llewellyn \"Biscuit\" Smith",
         "party": "R",
-        "votes": 3957
-       },
-       {
-        "name": "Zollie \"Ty\" Pearce",
-        "party": "D",
-        "votes": 1395
+        "votes": 4737
        }
       ]
      },
      "34": {
-      "demVotes": 7459,
-      "repVotes": 1668,
+      "demVotes": 10530,
+      "repVotes": 0,
       "othVotes": 0,
-      "totalVotes": 9127,
+      "totalVotes": 10530,
       "candidates": [
-       {
-        "name": "Wilford Dan Carter, Sr.",
-        "party": "D",
-        "votes": 3501
-       },
        {
         "name": "\"A. B.\" Franklin",
         "party": "D",
-        "votes": 3215,
+        "votes": 5325,
         "winner": true
        },
        {
-        "name": "Thomas \"Tom\" Quirk",
-        "party": "R",
-        "votes": 1668
-       },
-       {
-        "name": "Alvin Joseph",
+        "name": "Wilford Dan Carter, Sr.",
         "party": "D",
-        "votes": 743
+        "votes": 5205
        }
       ]
      },
@@ -255177,51 +255152,21 @@ export const stateLegResults: Record<
       ]
      },
      "40": {
-      "demVotes": 9519,
-      "repVotes": 1624,
+      "demVotes": 11720,
+      "repVotes": 0,
       "othVotes": 0,
-      "totalVotes": 11143,
+      "totalVotes": 11720,
       "candidates": [
        {
         "name": "Dustin Miller",
         "party": "D",
-        "votes": 3285,
+        "votes": 6589,
         "winner": true
        },
        {
         "name": "Donovan K. Hudson",
         "party": "D",
-        "votes": 2116
-       },
-       {
-        "name": "Allen Guillory, Sr.",
-        "party": "R",
-        "votes": 1624
-       },
-       {
-        "name": "Charles G. Renaud",
-        "party": "D",
-        "votes": 1176
-       },
-       {
-        "name": "Pamela Burleigh",
-        "party": "D",
-        "votes": 924
-       },
-       {
-        "name": "\"Val\" Senegal",
-        "party": "D",
-        "votes": 806
-       },
-       {
-        "name": "\"Mike\" Grimes",
-        "party": "D",
-        "votes": 682
-       },
-       {
-        "name": "\"Joe\" Charles",
-        "party": "D",
-        "votes": 530
+        "votes": 5131
        }
       ]
      },
@@ -255270,25 +255215,20 @@ export const stateLegResults: Record<
      },
      "45": {
       "demVotes": 0,
-      "repVotes": 11134,
+      "repVotes": 11270,
       "othVotes": 0,
-      "totalVotes": 11134,
+      "totalVotes": 11270,
       "candidates": [
-       {
-        "name": "Andre' Comeaux",
-        "party": "R",
-        "votes": 4578
-       },
        {
         "name": "Jean-Paul Coussan",
         "party": "R",
-        "votes": 4098,
+        "votes": 5765,
         "winner": true
        },
        {
-        "name": "Jan Swift",
+        "name": "Andre' Comeaux",
         "party": "R",
-        "votes": 2458
+        "votes": 5505
        }
       ]
      },
@@ -255312,26 +255252,21 @@ export const stateLegResults: Record<
       ]
      },
      "51": {
-      "demVotes": 1899,
-      "repVotes": 6461,
+      "demVotes": 0,
+      "repVotes": 7884,
       "othVotes": 0,
-      "totalVotes": 8360,
+      "totalVotes": 7884,
       "candidates": [
        {
         "name": "Beryl Adams Amedee",
         "party": "R",
-        "votes": 3391,
+        "votes": 4101,
         "winner": true
        },
        {
         "name": "\"Joe\" Harrison",
         "party": "R",
-        "votes": 3070
-       },
-       {
-        "name": "Howard J. Castay, Jr.",
-        "party": "D",
-        "votes": 1899
+        "votes": 3783
        }
       ]
      },
@@ -255355,26 +255290,21 @@ export const stateLegResults: Record<
       ]
      },
      "53": {
-      "demVotes": 2809,
-      "repVotes": 6157,
+      "demVotes": 0,
+      "repVotes": 8184,
       "othVotes": 0,
-      "totalVotes": 8966,
+      "totalVotes": 8184,
       "candidates": [
        {
         "name": "Tanner Magee",
         "party": "R",
-        "votes": 3093,
+        "votes": 4978,
         "winner": true
        },
        {
         "name": "Lenar Whitney",
         "party": "R",
-        "votes": 3064
-       },
-       {
-        "name": "Brenda Leroux Babin",
-        "party": "D",
-        "votes": 2809
+        "votes": 3206
        }
       ]
      },
@@ -255493,70 +255423,40 @@ export const stateLegResults: Record<
       ]
      },
      "63": {
-      "demVotes": 9237,
+      "demVotes": 10746,
       "repVotes": 0,
       "othVotes": 0,
-      "totalVotes": 9237,
+      "totalVotes": 10746,
       "candidates": [
-       {
-        "name": "Ulysses \"Bones\" Addison, Jr.",
-        "party": "D",
-        "votes": 3030
-       },
        {
         "name": "Barbara West Carpenter",
         "party": "D",
-        "votes": 2739,
+        "votes": 6255,
         "winner": true
        },
        {
-        "name": "Joyce Marie Plummer",
+        "name": "Ulysses \"Bones\" Addison, Jr.",
         "party": "D",
-        "votes": 2047
-       },
-       {
-        "name": "Dean \"Deaneaux\" Vicknair",
-        "party": "D",
-        "votes": 724
-       },
-       {
-        "name": "James Slaughter, Jr.",
-        "party": "D",
-        "votes": 697
+        "votes": 4491
        }
       ]
      },
      "66": {
-      "demVotes": 1889,
-      "repVotes": 10460,
+      "demVotes": 0,
+      "repVotes": 13649,
       "othVotes": 0,
-      "totalVotes": 12349,
+      "totalVotes": 13649,
       "candidates": [
-       {
-        "name": "Darrell Ourso",
-        "party": "R",
-        "votes": 4660
-       },
        {
         "name": "\"Rick\" Edmonds",
         "party": "R",
-        "votes": 2869,
+        "votes": 7109,
         "winner": true
        },
        {
-        "name": "\"Rick\" Bond",
+        "name": "Darrell Ourso",
         "party": "R",
-        "votes": 1924
-       },
-       {
-        "name": "Antoine Pierce",
-        "party": "D",
-        "votes": 1889
-       },
-       {
-        "name": "\"Rusty\" Secrist",
-        "party": "R",
-        "votes": 1007
+        "votes": 6540
        }
       ]
      },
@@ -255585,26 +255485,21 @@ export const stateLegResults: Record<
       ]
      },
      "69": {
-      "demVotes": 2782,
-      "repVotes": 8508,
+      "demVotes": 0,
+      "repVotes": 12079,
       "othVotes": 0,
-      "totalVotes": 11290,
+      "totalVotes": 12079,
       "candidates": [
        {
         "name": "Paula Davis",
         "party": "R",
-        "votes": 4295,
+        "votes": 6679,
         "winner": true
        },
        {
         "name": "Ryan Heck",
         "party": "R",
-        "votes": 4213
-       },
-       {
-        "name": "Mark Holden",
-        "party": "D",
-        "votes": 2782
+        "votes": 5400
        }
       ]
      },
@@ -255628,36 +255523,21 @@ export const stateLegResults: Record<
       ]
      },
      "72": {
-      "demVotes": 12653,
+      "demVotes": 12904,
       "repVotes": 0,
       "othVotes": 0,
-      "totalVotes": 12653,
+      "totalVotes": 12904,
       "candidates": [
        {
-        "name": "\"Robby\" Carter",
+        "name": "Hunter Carter",
         "party": "D",
-        "votes": 5457,
+        "votes": 8156,
         "winner": true
        },
        {
         "name": "Hunter Carter",
         "party": "D",
-        "votes": 2536
-       },
-       {
-        "name": "Janice Reid Holland",
-        "party": "D",
-        "votes": 2046
-       },
-       {
-        "name": "Osa Betts-Williams",
-        "party": "D",
-        "votes": 1585
-       },
-       {
-        "name": "David Ridder",
-        "party": "D",
-        "votes": 1029
+        "votes": 4748
        }
       ]
      },
@@ -255833,55 +255713,40 @@ export const stateLegResults: Record<
       ]
      },
      "99": {
-      "demVotes": 8400,
+      "demVotes": 10814,
       "repVotes": 0,
       "othVotes": 0,
-      "totalVotes": 8400,
+      "totalVotes": 10814,
       "candidates": [
        {
         "name": "\"Jimmy\" Harris",
         "party": "D",
-        "votes": 3957,
+        "votes": 6629,
         "winner": true
        },
        {
         "name": "Ray Crawford",
         "party": "D",
-        "votes": 2514
-       },
-       {
-        "name": "Markeita Prevost",
-        "party": "D",
-        "votes": 1929
+        "votes": 4185
        }
       ]
      },
      "100": {
-      "demVotes": 8000,
+      "demVotes": 11412,
       "repVotes": 0,
       "othVotes": 0,
-      "totalVotes": 8000,
+      "totalVotes": 11412,
       "candidates": [
        {
         "name": "John Bagneris",
         "party": "D",
-        "votes": 3007,
+        "votes": 6262,
         "winner": true
        },
        {
         "name": "Alicia Plummer Clivens",
         "party": "D",
-        "votes": 2202
-       },
-       {
-        "name": "Willie Jones",
-        "party": "D",
-        "votes": 1906
-       },
-       {
-        "name": "Shawn Lockett",
-        "party": "D",
-        "votes": 885
+        "votes": 5150
        }
       ]
      },
@@ -255925,31 +255790,21 @@ export const stateLegResults: Record<
       ]
      },
      "103": {
-      "demVotes": 4872,
-      "repVotes": 6832,
+      "demVotes": 6079,
+      "repVotes": 6562,
       "othVotes": 0,
-      "totalVotes": 11704,
+      "totalVotes": 12641,
       "candidates": [
        {
         "name": "\"Ray\" Garofalo",
         "party": "R",
-        "votes": 4588,
+        "votes": 6562,
         "winner": true
        },
        {
         "name": "Casey Hunnicutt",
         "party": "D",
-        "votes": 2597
-       },
-       {
-        "name": "Leola Anderson",
-        "party": "D",
-        "votes": 2275
-       },
-       {
-        "name": "George Cavignac",
-        "party": "R",
-        "votes": 2244
+        "votes": 6079
        }
       ]
      },
@@ -255976,7 +255831,7 @@ export const stateLegResults: Record<
    },
    "senate": {
     "source": "Louisiana SoS 2015 official results (per-district)",
-    "note": "October jungle primary (the round all voters cast in); unopposed seats are declared elected with no vote printed, so the total sits below statewide turnout",
+    "note": "Each seat's deciding round: the October all-party primary, or the November runoff where the seat went to one; unopposed seats are declared elected with no vote printed, so the total sits below statewide turnout",
     "districts": {
      "1": {
       "demVotes": 0,
@@ -256046,31 +255901,21 @@ export const stateLegResults: Record<
       ]
      },
      "7": {
-      "demVotes": 20612,
+      "demVotes": 22787,
       "repVotes": 0,
       "othVotes": 0,
-      "totalVotes": 20612,
+      "totalVotes": 22787,
       "candidates": [
        {
         "name": "Troy Carter",
         "party": "D",
-        "votes": 7700,
+        "votes": 12935,
         "winner": true
        },
        {
         "name": "Jeffery \"Jeff\" Arnold",
         "party": "D",
-        "votes": 6858
-       },
-       {
-        "name": "Leslie Ellison",
-        "party": "D",
-        "votes": 3097
-       },
-       {
-        "name": "Roy A. Glapion",
-        "party": "D",
-        "votes": 2957
+        "votes": 9852
        }
       ]
      },
@@ -256094,31 +255939,21 @@ export const stateLegResults: Record<
       ]
      },
      "12": {
-      "demVotes": 10767,
-      "repVotes": 21171,
-      "othVotes": 1138,
-      "totalVotes": 33076,
+      "demVotes": 14033,
+      "repVotes": 19404,
+      "othVotes": 0,
+      "totalVotes": 33437,
       "candidates": [
        {
         "name": "\"Beth\" Mizell",
         "party": "R",
-        "votes": 14344,
+        "votes": 19404,
         "winner": true
        },
        {
         "name": "\"Mickey\" Murphy",
         "party": "D",
-        "votes": 10767
-       },
-       {
-        "name": "Brett K. Duncan",
-        "party": "R",
-        "votes": 6827
-       },
-       {
-        "name": "John Seal",
-        "party": "O",
-        "votes": 1138
+        "votes": 14033
        }
       ]
      },
@@ -256328,55 +256163,40 @@ export const stateLegResults: Record<
       ]
      },
      "36": {
-      "demVotes": 6465,
-      "repVotes": 18851,
+      "demVotes": 0,
+      "repVotes": 27721,
       "othVotes": 0,
-      "totalVotes": 25316,
+      "totalVotes": 27721,
       "candidates": [
-       {
-        "name": "Henry Burns",
-        "party": "R",
-        "votes": 10202
-       },
        {
         "name": "Ryan Gatti",
         "party": "R",
-        "votes": 8649,
+        "votes": 14023,
         "winner": true
        },
        {
-        "name": "Todd Hollenshead",
-        "party": "D",
-        "votes": 6465
+        "name": "Henry Burns",
+        "party": "R",
+        "votes": 13698
        }
       ]
      },
      "38": {
-      "demVotes": 11754,
-      "repVotes": 15451,
+      "demVotes": 15665,
+      "repVotes": 14206,
       "othVotes": 0,
-      "totalVotes": 27205,
+      "totalVotes": 29871,
       "candidates": [
-       {
-        "name": "Richard \"Richie\" Burford",
-        "party": "R",
-        "votes": 9566
-       },
        {
         "name": "John Milkovich",
         "party": "D",
-        "votes": 9061,
+        "votes": 15665,
         "winner": true
        },
        {
-        "name": "Cloyce Clark",
+        "name": "Richard \"Richie\" Burford",
         "party": "R",
-        "votes": 5885
-       },
-       {
-        "name": "Jemayel Warren",
-        "party": "D",
-        "votes": 2693
+        "votes": 14206
        }
       ]
      }
@@ -256386,7 +256206,7 @@ export const stateLegResults: Record<
   "2019": {
    "house": {
     "source": "Louisiana SoS 2019 official results (per-district)",
-    "note": "October jungle primary (the round all voters cast in); unopposed seats are declared elected with no vote printed, so the total sits below statewide turnout",
+    "note": "Each seat's deciding round: the October all-party primary, or the November runoff where the seat went to one; unopposed seats are declared elected with no vote printed, so the total sits below statewide turnout",
     "districts": {
      "1": {
       "demVotes": 0,
@@ -256413,26 +256233,21 @@ export const stateLegResults: Record<
       ]
      },
      "3": {
-      "demVotes": 6983,
+      "demVotes": 9765,
       "repVotes": 0,
       "othVotes": 0,
-      "totalVotes": 6983,
+      "totalVotes": 9765,
       "candidates": [
        {
         "name": "Tammy Phelps",
         "party": "D",
-        "votes": 3214,
+        "votes": 4939,
         "winner": true
        },
        {
         "name": "Daryl Joy Walters",
         "party": "D",
-        "votes": 2333
-       },
-       {
-        "name": "Lester Smith",
-        "party": "D",
-        "votes": 1436
+        "votes": 4826
        }
       ]
      },
@@ -256476,30 +256291,20 @@ export const stateLegResults: Record<
      },
      "15": {
       "demVotes": 0,
-      "repVotes": 12921,
+      "repVotes": 15206,
       "othVotes": 0,
-      "totalVotes": 12921,
+      "totalVotes": 15206,
       "candidates": [
        {
         "name": "Foy Gadberry",
         "party": "R",
-        "votes": 4881,
+        "votes": 8092,
         "winner": true
        },
        {
         "name": "Justin M. Tidwell",
         "party": "R",
-        "votes": 3815
-       },
-       {
-        "name": "Drake H. Graves",
-        "party": "R",
-        "votes": 2828
-       },
-       {
-        "name": "Ryan Reid",
-        "party": "R",
-        "votes": 1397
+        "votes": 7114
        }
       ]
      },
@@ -256552,60 +256357,40 @@ export const stateLegResults: Record<
       ]
      },
      "20": {
-      "demVotes": 2474,
-      "repVotes": 13815,
+      "demVotes": 0,
+      "repVotes": 16467,
       "othVotes": 0,
-      "totalVotes": 16289,
+      "totalVotes": 16467,
       "candidates": [
        {
         "name": "Neil Riser",
         "party": "R",
-        "votes": 7720,
+        "votes": 8368,
         "winner": true
        },
        {
         "name": "Kevin Bates",
         "party": "R",
-        "votes": 6095
-       },
-       {
-        "name": "Tammy Reed",
-        "party": "D",
-        "votes": 1822
-       },
-       {
-        "name": "Marteze Singleton",
-        "party": "D",
-        "votes": 652
+        "votes": 8099
        }
       ]
      },
      "21": {
-      "demVotes": 7135,
+      "demVotes": 7856,
       "repVotes": 0,
-      "othVotes": 5833,
-      "totalVotes": 12968,
+      "othVotes": 5528,
+      "totalVotes": 13384,
       "candidates": [
        {
         "name": "C. Travis Johnson",
         "party": "D",
-        "votes": 5768,
+        "votes": 7856,
         "winner": true
        },
        {
         "name": "Glen B. McGlothin, Jr.",
         "party": "O",
-        "votes": 3018
-       },
-       {
-        "name": "\"Clint\" Vegas",
-        "party": "O",
-        "votes": 2815
-       },
-       {
-        "name": "Jane Netterville",
-        "party": "D",
-        "votes": 1367
+        "votes": 5528
        }
       ]
      },
@@ -256707,54 +256492,39 @@ export const stateLegResults: Record<
      },
      "30": {
       "demVotes": 0,
-      "repVotes": 8038,
+      "repVotes": 8405,
       "othVotes": 0,
-      "totalVotes": 8038,
+      "totalVotes": 8405,
       "candidates": [
-       {
-        "name": "A. C. \"Chuck\" Dowden, Jr.",
-        "party": "R",
-        "votes": 3721
-       },
        {
         "name": "Charles \"Chuck\" Owen",
         "party": "R",
-        "votes": 3062,
+        "votes": 4485,
         "winner": true
        },
        {
-        "name": "Sam Fulton, Jr.",
+        "name": "A. C. \"Chuck\" Dowden, Jr.",
         "party": "R",
-        "votes": 1255
+        "votes": 3920
        }
       ]
      },
      "31": {
-      "demVotes": 1935,
-      "repVotes": 12077,
+      "demVotes": 0,
+      "repVotes": 15540,
       "othVotes": 0,
-      "totalVotes": 14012,
+      "totalVotes": 15540,
       "candidates": [
        {
         "name": "Jonathan Goudeau",
         "party": "R",
-        "votes": 4643,
+        "votes": 8379,
         "winner": true
        },
        {
         "name": "\"Gus\" Rantz",
         "party": "R",
-        "votes": 3935
-       },
-       {
-        "name": "\"Jim\" Dore",
-        "party": "R",
-        "votes": 3499
-       },
-       {
-        "name": "Quinta Thompson",
-        "party": "D",
-        "votes": 1935
+        "votes": 7161
        }
       ]
      },
@@ -256802,26 +256572,21 @@ export const stateLegResults: Record<
       ]
      },
      "34": {
-      "demVotes": 11341,
+      "demVotes": 12965,
       "repVotes": 0,
       "othVotes": 0,
-      "totalVotes": 11341,
+      "totalVotes": 12965,
       "candidates": [
        {
         "name": "Wilford Carter, Sr.",
         "party": "D",
-        "votes": 5479,
+        "votes": 7410,
         "winner": true
        },
        {
         "name": "Kevin D. Guidry",
         "party": "D",
-        "votes": 4624
-       },
-       {
-        "name": "Matilda Green Miller",
-        "party": "D",
-        "votes": 1238
+        "votes": 5555
        }
       ]
      },
@@ -256865,25 +256630,20 @@ export const stateLegResults: Record<
      },
      "37": {
       "demVotes": 0,
-      "repVotes": 12412,
+      "repVotes": 13140,
       "othVotes": 0,
-      "totalVotes": 12412,
+      "totalVotes": 13140,
       "candidates": [
        {
         "name": "Troy D. Romero",
         "party": "R",
-        "votes": 4940,
+        "votes": 7358,
         "winner": true
        },
        {
         "name": "Shalon Latour",
         "party": "R",
-        "votes": 4106
-       },
-       {
-        "name": "Marion \"Butch\" Fox",
-        "party": "R",
-        "votes": 3366
+        "votes": 5782
        }
       ]
      },
@@ -256989,88 +256749,58 @@ export const stateLegResults: Record<
      },
      "46": {
       "demVotes": 0,
-      "repVotes": 14837,
+      "repVotes": 15224,
       "othVotes": 0,
-      "totalVotes": 14837,
+      "totalVotes": 15224,
       "candidates": [
        {
         "name": "Michael \"Mike Pete\" Huval",
         "party": "R",
-        "votes": 6568,
+        "votes": 7744,
         "winner": true
        },
        {
         "name": "Keith Baudin",
         "party": "R",
-        "votes": 5207
-       },
-       {
-        "name": "Virginia \"Ginger\" Benoit",
-        "party": "R",
-        "votes": 3062
+        "votes": 7480
        }
       ]
      },
      "48": {
-      "demVotes": 2039,
-      "repVotes": 13739,
+      "demVotes": 0,
+      "repVotes": 16815,
       "othVotes": 0,
-      "totalVotes": 15778,
+      "totalVotes": 16815,
       "candidates": [
        {
         "name": "\"Beau\" Beaullieu",
         "party": "R",
-        "votes": 6810,
+        "votes": 9586,
         "winner": true
        },
        {
         "name": "Ricky Gonsoulin",
         "party": "R",
-        "votes": 5329
-       },
-       {
-        "name": "David Levy",
-        "party": "D",
-        "votes": 2039
-       },
-       {
-        "name": "Dana Dugas",
-        "party": "R",
-        "votes": 1600
+        "votes": 7229
        }
       ]
      },
      "50": {
       "demVotes": 0,
-      "repVotes": 7480,
-      "othVotes": 4328,
-      "totalVotes": 11808,
+      "repVotes": 7760,
+      "othVotes": 5601,
+      "totalVotes": 13361,
       "candidates": [
        {
         "name": "Vincent J. St. Blanc III",
         "party": "R",
-        "votes": 3921,
+        "votes": 7760,
         "winner": true
        },
        {
         "name": "Raymond Harris, Jr.",
         "party": "O",
-        "votes": 2961
-       },
-       {
-        "name": "Shawn Canty",
-        "party": "R",
-        "votes": 1946
-       },
-       {
-        "name": "Chet Howard",
-        "party": "R",
-        "votes": 1613
-       },
-       {
-        "name": "Javon Charles",
-        "party": "O",
-        "votes": 1367
+        "votes": 5601
        }
       ]
      },
@@ -257157,30 +256887,20 @@ export const stateLegResults: Record<
      },
      "62": {
       "demVotes": 0,
-      "repVotes": 7972,
-      "othVotes": 7423,
-      "totalVotes": 15395,
+      "repVotes": 8327,
+      "othVotes": 9491,
+      "totalVotes": 17818,
       "candidates": [
        {
         "name": "Roy Daryl Adams",
         "party": "O",
-        "votes": 5854,
+        "votes": 9491,
         "winner": true
        },
        {
         "name": "\"Johnny\" Arceneaux",
         "party": "R",
-        "votes": 4709
-       },
-       {
-        "name": "Bradley Behrnes",
-        "party": "R",
-        "votes": 3263
-       },
-       {
-        "name": "Derald Spears, Sr.",
-        "party": "O",
-        "votes": 1569
+        "votes": 8327
        }
       ]
      },
@@ -257228,65 +256948,40 @@ export const stateLegResults: Record<
       ]
      },
      "67": {
-      "demVotes": 6075,
-      "repVotes": 939,
+      "demVotes": 9086,
+      "repVotes": 0,
       "othVotes": 0,
-      "totalVotes": 7014,
+      "totalVotes": 9086,
       "candidates": [
        {
         "name": "Larry Selders",
         "party": "D",
-        "votes": 2654,
+        "votes": 4977,
         "winner": true
        },
        {
         "name": "Leah Cullins",
         "party": "D",
-        "votes": 2036
-       },
-       {
-        "name": "Sonya E. Hall",
-        "party": "D",
-        "votes": 1385
-       },
-       {
-        "name": "Jocita Williams",
-        "party": "R",
-        "votes": 939
+        "votes": 4109
        }
       ]
      },
      "68": {
-      "demVotes": 4832,
-      "repVotes": 9198,
+      "demVotes": 6720,
+      "repVotes": 9165,
       "othVotes": 0,
-      "totalVotes": 14030,
+      "totalVotes": 15885,
       "candidates": [
        {
         "name": "Scott McKnight",
         "party": "R",
-        "votes": 4674,
+        "votes": 9165,
         "winner": true
        },
        {
         "name": "Taryn C. Branson",
         "party": "D",
-        "votes": 3318
-       },
-       {
-        "name": "Laura White \"Laurie\" Adams",
-        "party": "R",
-        "votes": 2784
-       },
-       {
-        "name": "\"Tommy\" Dewey",
-        "party": "R",
-        "votes": 1740
-       },
-       {
-        "name": "Joshua \"Fini\" Hajiakbarifini",
-        "party": "D",
-        "votes": 1514
+        "votes": 6720
        }
       ]
      },
@@ -257310,70 +257005,40 @@ export const stateLegResults: Record<
       ]
      },
      "70": {
-      "demVotes": 5504,
-      "repVotes": 8476,
-      "othVotes": 478,
-      "totalVotes": 14458,
+      "demVotes": 7891,
+      "repVotes": 8758,
+      "othVotes": 0,
+      "totalVotes": 16649,
       "candidates": [
-       {
-        "name": "Belinda Davis",
-        "party": "D",
-        "votes": 5504
-       },
        {
         "name": "Barbara Reich Freiberg",
         "party": "R",
-        "votes": 4151,
+        "votes": 8758,
         "winner": true
        },
        {
-        "name": "Michael DiResto",
-        "party": "R",
-        "votes": 2978
-       },
-       {
-        "name": "\"Ricky\" Sheldon",
-        "party": "R",
-        "votes": 1347
-       },
-       {
-        "name": "Mallory Mayeux",
-        "party": "O",
-        "votes": 478
+        "name": "Belinda Davis",
+        "party": "D",
+        "votes": 7891
        }
       ]
      },
      "71": {
-      "demVotes": 1736,
-      "repVotes": 9764,
+      "demVotes": 2903,
+      "repVotes": 9559,
       "othVotes": 0,
-      "totalVotes": 11500,
+      "totalVotes": 12462,
       "candidates": [
        {
         "name": "\"Buddy\" Mincey, Jr.",
         "party": "R",
-        "votes": 5230,
+        "votes": 9559,
         "winner": true
        },
        {
         "name": "Lori Callais",
         "party": "D",
-        "votes": 1736
-       },
-       {
-        "name": "Jonathan Davis",
-        "party": "R",
-        "votes": 1705
-       },
-       {
-        "name": "Ivy Graham",
-        "party": "R",
-        "votes": 1448
-       },
-       {
-        "name": "Robert Poole",
-        "party": "R",
-        "votes": 1381
+        "votes": 2903
        }
       ]
      },
@@ -257617,59 +257282,39 @@ export const stateLegResults: Record<
      },
      "88": {
       "demVotes": 0,
-      "repVotes": 12961,
+      "repVotes": 13618,
       "othVotes": 0,
-      "totalVotes": 12961,
+      "totalVotes": 13618,
       "candidates": [
-       {
-        "name": "Brandon Trosclair",
-        "party": "R",
-        "votes": 5794
-       },
        {
         "name": "Kathy Edmonston",
         "party": "R",
-        "votes": 4727,
+        "votes": 6956,
         "winner": true
        },
        {
-        "name": "Ryan Beissinger",
+        "name": "Brandon Trosclair",
         "party": "R",
-        "votes": 2440
+        "votes": 6662
        }
       ]
      },
      "89": {
-      "demVotes": 2431,
-      "repVotes": 11809,
+      "demVotes": 0,
+      "repVotes": 15889,
       "othVotes": 0,
-      "totalVotes": 14240,
+      "totalVotes": 15889,
       "candidates": [
-       {
-        "name": "\"Vince\" Liuzza",
-        "party": "R",
-        "votes": 3698
-       },
        {
         "name": "Richard Nelson",
         "party": "R",
-        "votes": 3503,
+        "votes": 8465,
         "winner": true
        },
        {
-        "name": "\"Pat\" Phillips",
+        "name": "\"Vince\" Liuzza",
         "party": "R",
-        "votes": 2582
-       },
-       {
-        "name": "Erin Feys Powell",
-        "party": "D",
-        "votes": 2431
-       },
-       {
-        "name": "David Ellis",
-        "party": "R",
-        "votes": 2026
+        "votes": 7424
        }
       ]
      },
@@ -257698,60 +257343,40 @@ export const stateLegResults: Record<
       ]
      },
      "91": {
-      "demVotes": 11323,
+      "demVotes": 14903,
       "repVotes": 0,
       "othVotes": 0,
-      "totalVotes": 11323,
+      "totalVotes": 14903,
       "candidates": [
-       {
-        "name": "Robert McKnight",
-        "party": "D",
-        "votes": 3398
-       },
        {
         "name": "Mandie Landry",
         "party": "D",
-        "votes": 3380,
+        "votes": 7878,
         "winner": true
        },
        {
-        "name": "Carling Dinkler",
+        "name": "Robert McKnight",
         "party": "D",
-        "votes": 3101
-       },
-       {
-        "name": "\"Pepper\" Bowen Roussel",
-        "party": "D",
-        "votes": 1444
+        "votes": 7025
        }
       ]
      },
      "94": {
-      "demVotes": 5317,
-      "repVotes": 10287,
-      "othVotes": 226,
-      "totalVotes": 15830,
+      "demVotes": 7809,
+      "repVotes": 11110,
+      "othVotes": 0,
+      "totalVotes": 18919,
       "candidates": [
        {
         "name": "Stephanie Hilferty",
         "party": "R",
-        "votes": 6435,
+        "votes": 11110,
         "winner": true
        },
        {
         "name": "Tammy Savoie",
         "party": "D",
-        "votes": 5317
-       },
-       {
-        "name": "Kirk Williamson",
-        "party": "R",
-        "votes": 3852
-       },
-       {
-        "name": "Saudia Marcha Broyard",
-        "party": "O",
-        "votes": 226
+        "votes": 7809
        }
       ]
      },
@@ -257804,99 +257429,59 @@ export const stateLegResults: Record<
       ]
      },
      "97": {
-      "demVotes": 15142,
+      "demVotes": 19320,
       "repVotes": 0,
       "othVotes": 0,
-      "totalVotes": 15142,
+      "totalVotes": 19320,
       "candidates": [
        {
         "name": "Matthew Willard",
         "party": "D",
-        "votes": 5132,
+        "votes": 9849,
         "winner": true
        },
        {
         "name": "Eugene Green",
         "party": "D",
-        "votes": 4461
-       },
-       {
-        "name": "Ethan Ashley",
-        "party": "D",
-        "votes": 4185
-       },
-       {
-        "name": "Durrell L. Laurent",
-        "party": "D",
-        "votes": 1364
+        "votes": 9471
        }
       ]
      },
      "98": {
-      "demVotes": 12345,
+      "demVotes": 15729,
       "repVotes": 0,
       "othVotes": 0,
-      "totalVotes": 12345,
+      "totalVotes": 15729,
       "candidates": [
        {
         "name": "Aimee Adatto Freeman",
         "party": "D",
-        "votes": 3967,
+        "votes": 9091,
         "winner": true
        },
        {
         "name": "Kea Sherman",
         "party": "D",
-        "votes": 2330
-       },
-       {
-        "name": "Ravi Sangisetty",
-        "party": "D",
-        "votes": 2290
-       },
-       {
-        "name": "Carlos L. Zervigon",
-        "party": "D",
-        "votes": 2095
-       },
-       {
-        "name": "Evan J. Bergeron",
-        "party": "D",
-        "votes": 845
-       },
-       {
-        "name": "Marion \"Penny\" Freistadt",
-        "party": "D",
-        "votes": 554
-       },
-       {
-        "name": "Max Hayden Chiz",
-        "party": "D",
-        "votes": 264
+        "votes": 6638
        }
       ]
      },
      "99": {
-      "demVotes": 11216,
+      "demVotes": 15111,
       "repVotes": 0,
       "othVotes": 0,
-      "totalVotes": 11216,
+      "totalVotes": 15111,
       "candidates": [
        {
         "name": "Candace N. Newell",
         "party": "D",
-        "votes": 5590,
+        "votes": 8254,
         "winner": true
        },
        {
         "name": "Adonis C. Expose'",
         "party": "D",
-        "votes": 4526
-       },
-       {
-        "name": "L. Jameel Shaheer",
-        "party": "D",
-        "votes": 1100
+        "votes": 6857
        }
       ]
      },
@@ -257920,26 +257505,21 @@ export const stateLegResults: Record<
       ]
      },
      "105": {
-      "demVotes": 4557,
-      "repVotes": 7135,
+      "demVotes": 7177,
+      "repVotes": 6075,
       "othVotes": 0,
-      "totalVotes": 11692,
+      "totalVotes": 13252,
       "candidates": [
-       {
-        "name": "Christopher J. \"Chris\" Leopold",
-        "party": "R",
-        "votes": 5360
-       },
        {
         "name": "Mack Cormier",
         "party": "D",
-        "votes": 4557,
+        "votes": 7177,
         "winner": true
        },
        {
-        "name": "Christopher Schulz",
+        "name": "Christopher J. \"Chris\" Leopold",
         "party": "R",
-        "votes": 1775
+        "votes": 6075
        }
       ]
      }
@@ -257947,7 +257527,7 @@ export const stateLegResults: Record<
    },
    "senate": {
     "source": "Louisiana SoS 2019 official results (per-district)",
-    "note": "October jungle primary (the round all voters cast in); unopposed seats are declared elected with no vote printed, so the total sits below statewide turnout",
+    "note": "Each seat's deciding round: the October all-party primary, or the November runoff where the seat went to one; unopposed seats are declared elected with no vote printed, so the total sits below statewide turnout",
     "districts": {
      "2": {
       "demVotes": 36719,
@@ -257969,31 +257549,21 @@ export const stateLegResults: Record<
       ]
      },
      "3": {
-      "demVotes": 23221,
-      "repVotes": 5287,
+      "demVotes": 34761,
+      "repVotes": 0,
       "othVotes": 0,
-      "totalVotes": 28508,
+      "totalVotes": 34761,
       "candidates": [
        {
         "name": "Joseph \"Joe\" Bouie",
         "party": "D",
-        "votes": 12639,
+        "votes": 20734,
         "winner": true
        },
        {
         "name": "John H. Bagneris",
         "party": "D",
-        "votes": 8295
-       },
-       {
-        "name": "Kathleen \"Kay\" Doody",
-        "party": "R",
-        "votes": 5287
-       },
-       {
-        "name": "Brandon Gregoire",
-        "party": "D",
-        "votes": 2287
+        "votes": 14027
        }
       ]
      },
@@ -258075,25 +257645,20 @@ export const stateLegResults: Record<
      },
      "11": {
       "demVotes": 0,
-      "repVotes": 42997,
+      "repVotes": 49999,
       "othVotes": 0,
-      "totalVotes": 42997,
+      "totalVotes": 49999,
       "candidates": [
-       {
-        "name": "Reid Falconer",
-        "party": "R",
-        "votes": 20404
-       },
        {
         "name": "Patrick McMath",
         "party": "R",
-        "votes": 17248,
+        "votes": 27801,
         "winner": true
        },
        {
-        "name": "Daniel Ducote",
+        "name": "Reid Falconer",
         "party": "R",
-        "votes": 5345
+        "votes": 22198
        }
       ]
      },
@@ -258179,36 +257744,21 @@ export const stateLegResults: Record<
       ]
      },
      "16": {
-      "demVotes": 14213,
-      "repVotes": 26868,
-      "othVotes": 1086,
-      "totalVotes": 42167,
+      "demVotes": 19912,
+      "repVotes": 27090,
+      "othVotes": 0,
+      "totalVotes": 47002,
       "candidates": [
-       {
-        "name": "Beverly Brooks Thompson",
-        "party": "D",
-        "votes": 14213
-       },
        {
         "name": "Franklin Foil",
         "party": "R",
-        "votes": 12523,
+        "votes": 27090,
         "winner": true
        },
        {
-        "name": "\"Steve\" Carter",
-        "party": "R",
-        "votes": 12519
-       },
-       {
-        "name": "\"Bob\" Bell",
-        "party": "R",
-        "votes": 1826
-       },
-       {
-        "name": "Everett Baudean",
-        "party": "O",
-        "votes": 1086
+        "name": "Beverly Brooks Thompson",
+        "party": "D",
+        "votes": 19912
        }
       ]
      },
@@ -258454,49 +258004,39 @@ export const stateLegResults: Record<
      },
      "35": {
       "demVotes": 0,
-      "repVotes": 32495,
+      "repVotes": 36061,
       "othVotes": 0,
-      "totalVotes": 32495,
+      "totalVotes": 36061,
       "candidates": [
-       {
-        "name": "James R. \"Jim\" Fannin",
-        "party": "R",
-        "votes": 12559
-       },
        {
         "name": "\"Jay\" Morris",
         "party": "R",
-        "votes": 11782,
+        "votes": 18167,
         "winner": true
        },
        {
-        "name": "Matt Parker",
+        "name": "James R. \"Jim\" Fannin",
         "party": "R",
-        "votes": 8154
+        "votes": 17894
        }
       ]
      },
      "36": {
-      "demVotes": 4976,
-      "repVotes": 29187,
+      "demVotes": 0,
+      "repVotes": 39259,
       "othVotes": 0,
-      "totalVotes": 34163,
+      "totalVotes": 39259,
       "candidates": [
        {
         "name": "Robert Mills",
         "party": "R",
-        "votes": 16305,
+        "votes": 22050,
         "winner": true
        },
        {
         "name": "Ryan Gatti",
         "party": "R",
-        "votes": 12882
-       },
-       {
-        "name": "Mattie Preston",
-        "party": "D",
-        "votes": 4976
+        "votes": 17209
        }
       ]
      },
@@ -258568,7 +258108,7 @@ export const stateLegResults: Record<
   "2023": {
    "house": {
     "source": "Louisiana SoS 2023 official results (per-district)",
-    "note": "October jungle primary (the round all voters cast in); unopposed seats are declared elected with no vote printed, so the total sits below statewide turnout",
+    "note": "Each seat's deciding round: the October all-party primary, or the November runoff where the seat went to one; unopposed seats are declared elected with no vote printed, so the total sits below statewide turnout",
     "districts": {
      "1": {
       "demVotes": 0,
@@ -258610,26 +258150,21 @@ export const stateLegResults: Record<
       ]
      },
      "4": {
-      "demVotes": 6983,
+      "demVotes": 7381,
       "repVotes": 0,
       "othVotes": 0,
-      "totalVotes": 6983,
+      "totalVotes": 7381,
       "candidates": [
        {
         "name": "Joy Walters",
         "party": "D",
-        "votes": 2377,
+        "votes": 3974,
         "winner": true
        },
        {
         "name": "Jasmine R. Green",
         "party": "D",
-        "votes": 2318
-       },
-       {
-        "name": "Lyndon B. Johnson",
-        "party": "D",
-        "votes": 2288
+        "votes": 3407
        }
       ]
      },
@@ -258716,27 +258251,22 @@ export const stateLegResults: Record<
       ]
      },
      "18": {
-      "demVotes": 2791,
-      "repVotes": 11956,
+      "demVotes": 0,
+      "repVotes": 11966,
       "othVotes": 0,
-      "totalVotes": 14747,
+      "totalVotes": 11966,
       "candidates": [
        {
         "name": "Jeremy S. LaCombe",
         "party": "R",
-        "votes": 6354,
+        "votes": 6635,
         "winner": true,
         "incumbent": true
        },
        {
         "name": "Tammi Fabre",
         "party": "R",
-        "votes": 5602
-       },
-       {
-        "name": "Shanda Paul",
-        "party": "D",
-        "votes": 2791
+        "votes": 5331
        }
       ]
      },
@@ -258780,56 +258310,41 @@ export const stateLegResults: Record<
       ]
      },
      "21": {
-      "demVotes": 10811,
+      "demVotes": 9140,
       "repVotes": 0,
       "othVotes": 0,
-      "totalVotes": 10811,
+      "totalVotes": 9140,
       "candidates": [
        {
         "name": "C. Travis Johnson",
         "party": "D",
-        "votes": 5279,
+        "votes": 4787,
         "winner": true,
         "incumbent": true
        },
        {
         "name": "James \"Jamie\" Davis, Jr.",
         "party": "D",
-        "votes": 4755
-       },
-       {
-        "name": "Clark White, Jr.",
-        "party": "D",
-        "votes": 777
+        "votes": 4353
        }
       ]
      },
      "23": {
-      "demVotes": 6749,
+      "demVotes": 4320,
       "repVotes": 0,
       "othVotes": 0,
-      "totalVotes": 6749,
+      "totalVotes": 4320,
       "candidates": [
-       {
-        "name": "Tammy M. Savoie",
-        "party": "D",
-        "votes": 2403
-       },
        {
         "name": "Shaun Mena",
         "party": "D",
-        "votes": 1928,
+        "votes": 2500,
         "winner": true
        },
        {
-        "name": "Pearl Ricks",
+        "name": "Tammy M. Savoie",
         "party": "D",
-        "votes": 1430
-       },
-       {
-        "name": "Bryan Jefferson",
-        "party": "D",
-        "votes": 988
+        "votes": 1820
        }
       ]
      },
@@ -259174,74 +258689,39 @@ export const stateLegResults: Record<
      },
      "53": {
       "demVotes": 0,
-      "repVotes": 7011,
+      "repVotes": 6143,
       "othVotes": 0,
-      "totalVotes": 7011,
+      "totalVotes": 6143,
       "candidates": [
        {
         "name": "Jessica Domangue",
         "party": "R",
-        "votes": 3001,
+        "votes": 3170,
         "winner": true
        },
        {
         "name": "Dirk Guidry",
         "party": "R",
-        "votes": 2552
-       },
-       {
-        "name": "Willis Trosclair, Jr.",
-        "party": "R",
-        "votes": 1458
+        "votes": 2973
        }
       ]
      },
      "57": {
-      "demVotes": 6792,
-      "repVotes": 1530,
-      "othVotes": 1573,
-      "totalVotes": 9895,
+      "demVotes": 4488,
+      "repVotes": 0,
+      "othVotes": 2398,
+      "totalVotes": 6886,
       "candidates": [
        {
         "name": "Sylvia Taylor",
         "party": "D",
-        "votes": 1722,
+        "votes": 4488,
         "winner": true
        },
        {
         "name": "Russell \"Russ\" Wise",
         "party": "O",
-        "votes": 1573
-       },
-       {
-        "name": "Shondrell Perrilloux",
-        "party": "R",
-        "votes": 1530
-       },
-       {
-        "name": "Shane Bailey",
-        "party": "D",
-        "votes": 1264
-       },
-       {
-        "name": "Albert \"Ali\" Burl III",
-        "party": "D",
-        "votes": 1211
-       },
-       {
-        "name": "Larry Sorapuru, Jr.",
-        "party": "D",
-        "votes": 990
-       },
-       {
-        "name": "Rodney Nicholas",
-        "party": "D",
-        "votes": 864
-       },
-       {
-        "name": "Michelle Sweeney",
-        "party": "D",
-        "votes": 741
+        "votes": 2398
        }
       ]
      },
@@ -259271,184 +258751,119 @@ export const stateLegResults: Record<
       ]
      },
      "63": {
-      "demVotes": 7206,
-      "repVotes": 2481,
+      "demVotes": 6176,
+      "repVotes": 0,
       "othVotes": 0,
-      "totalVotes": 9687,
+      "totalVotes": 6176,
       "candidates": [
        {
         "name": "Barbara West Carpenter",
         "party": "D",
-        "votes": 3977,
+        "votes": 3964,
         "winner": true,
         "incumbent": true
        },
        {
         "name": "Chauna Banks",
         "party": "D",
-        "votes": 3229
-       },
-       {
-        "name": "Christopher Lemoine",
-        "party": "R",
-        "votes": 2481
+        "votes": 2212
        }
       ]
      },
      "64": {
       "demVotes": 0,
-      "repVotes": 12186,
+      "repVotes": 7360,
       "othVotes": 0,
-      "totalVotes": 12186,
+      "totalVotes": 7360,
       "candidates": [
        {
         "name": "Kellee Hennessy Dickerson",
         "party": "R",
-        "votes": 6004,
+        "votes": 4436,
         "winner": true
        },
        {
         "name": "Kellie Alford",
         "party": "R",
-        "votes": 3609
-       },
-       {
-        "name": "\"Garry Frog\" Talbert",
-        "party": "R",
-        "votes": 2573
+        "votes": 2924
        }
       ]
      },
      "65": {
       "demVotes": 0,
-      "repVotes": 10736,
+      "repVotes": 7409,
       "othVotes": 0,
-      "totalVotes": 10736,
+      "totalVotes": 7409,
       "candidates": [
-       {
-        "name": "Brandon Ivey",
-        "party": "R",
-        "votes": 3449
-       },
        {
         "name": "Lauren Ventrella",
         "party": "R",
-        "votes": 2976,
+        "votes": 4202,
         "winner": true
        },
        {
-        "name": "Aaron Moak",
+        "name": "Brandon Ivey",
         "party": "R",
-        "votes": 1981
-       },
-       {
-        "name": "Stephen Whitlow",
-        "party": "R",
-        "votes": 1535
-       },
-       {
-        "name": "Jamie Pope",
-        "party": "R",
-        "votes": 795
+        "votes": 3207
        }
       ]
      },
      "66": {
       "demVotes": 0,
-      "repVotes": 11707,
+      "repVotes": 8086,
       "othVotes": 0,
-      "totalVotes": 11707,
+      "totalVotes": 8086,
       "candidates": [
        {
         "name": "Emily Chenevert",
         "party": "R",
-        "votes": 3749,
+        "votes": 4849,
         "winner": true
        },
        {
         "name": "\"Richie\" Edmonds",
         "party": "R",
-        "votes": 3196,
+        "votes": 3237,
         "incumbent": true
-       },
-       {
-        "name": "Hollis \"Bubbe\" Day",
-        "party": "R",
-        "votes": 2247
-       },
-       {
-        "name": "Drew Maranto",
-        "party": "R",
-        "votes": 1328
-       },
-       {
-        "name": "Monique Appeaning",
-        "party": "R",
-        "votes": 1187
        }
       ]
      },
      "68": {
-      "demVotes": 3989,
-      "repVotes": 7099,
-      "othVotes": 261,
-      "totalVotes": 11349,
+      "demVotes": 3625,
+      "repVotes": 4736,
+      "othVotes": 0,
+      "totalVotes": 8361,
       "candidates": [
        {
         "name": "Dixon McMakin",
         "party": "R",
-        "votes": 3606,
+        "votes": 4736,
         "winner": true
        },
        {
         "name": "Belinda Creel Davis",
         "party": "D",
-        "votes": 3526
-       },
-       {
-        "name": "Laura White \"Laurie\" Adams",
-        "party": "R",
-        "votes": 3493
-       },
-       {
-        "name": "Robert \"Max\" Grodner, Jr.",
-        "party": "D",
-        "votes": 463
-       },
-       {
-        "name": "Parry \"Matt\" Thomas",
-        "party": "O",
-        "votes": 261
+        "votes": 3625
        }
       ]
      },
      "70": {
-      "demVotes": 2775,
-      "repVotes": 7441,
+      "demVotes": 2421,
+      "repVotes": 4485,
       "othVotes": 0,
-      "totalVotes": 10216,
+      "totalVotes": 6906,
       "candidates": [
        {
         "name": "Barbara Reich Freiberg",
         "party": "R",
-        "votes": 3971,
+        "votes": 4485,
         "winner": true,
         "incumbent": true
        },
        {
         "name": "\"Steve\" Myers",
         "party": "D",
-        "votes": 2775
-       },
-       {
-        "name": "Jennie Seals",
-        "party": "R",
-        "votes": 2163
-       },
-       {
-        "name": "Brent Campanella",
-        "party": "R",
-        "votes": 1307
+        "votes": 2421
        }
       ]
      },
@@ -259522,49 +258937,39 @@ export const stateLegResults: Record<
      },
      "74": {
       "demVotes": 0,
-      "repVotes": 12541,
+      "repVotes": 8297,
       "othVotes": 0,
-      "totalVotes": 12541,
+      "totalVotes": 8297,
       "candidates": [
        {
         "name": "Peter Egan",
         "party": "R",
-        "votes": 5872,
+        "votes": 4480,
         "winner": true
        },
        {
         "name": "Buffie Singletary",
         "party": "R",
-        "votes": 3948
-       },
-       {
-        "name": "Louis \"Lou\" Dutel",
-        "party": "R",
-        "votes": 2721
+        "votes": 3817
        }
       ]
      },
      "75": {
-      "demVotes": 3211,
-      "repVotes": 8994,
+      "demVotes": 3491,
+      "repVotes": 8233,
       "othVotes": 0,
-      "totalVotes": 12205,
+      "totalVotes": 11724,
       "candidates": [
        {
         "name": "John Wyble",
         "party": "R",
-        "votes": 5801,
+        "votes": 8233,
         "winner": true
        },
        {
         "name": "Kelvin May",
         "party": "D",
-        "votes": 3211
-       },
-       {
-        "name": "Jacob \"Perry\" Talley",
-        "party": "R",
-        "votes": 3193
+        "votes": 3491
        }
       ]
      },
@@ -259697,55 +259102,40 @@ export const stateLegResults: Record<
      },
      "89": {
       "demVotes": 0,
-      "repVotes": 12699,
+      "repVotes": 9134,
       "othVotes": 0,
-      "totalVotes": 12699,
+      "totalVotes": 9134,
       "candidates": [
        {
         "name": "Kim Carver",
         "party": "R",
-        "votes": 5547,
+        "votes": 4921,
         "winner": true
        },
        {
         "name": "Joshua \"Josh\" Allison",
         "party": "R",
-        "votes": 3417
-       },
-       {
-        "name": "Scott Nowicki",
-        "party": "R",
-        "votes": 2021
-       },
-       {
-        "name": "Hugh Cassidy",
-        "party": "R",
-        "votes": 1714
+        "votes": 4213
        }
       ]
      },
      "90": {
       "demVotes": 0,
-      "repVotes": 8234,
-      "othVotes": 772,
-      "totalVotes": 9006,
+      "repVotes": 6035,
+      "othVotes": 0,
+      "totalVotes": 6035,
       "candidates": [
-       {
-        "name": "Mary DuBuisson",
-        "party": "R",
-        "votes": 4309,
-        "incumbent": true
-       },
        {
         "name": "Brian Glorioso",
         "party": "R",
-        "votes": 3925,
+        "votes": 3416,
         "winner": true
        },
        {
-        "name": "Heide Alejandro-Smith",
-        "party": "O",
-        "votes": 772
+        "name": "Mary DuBuisson",
+        "party": "R",
+        "votes": 2619,
+        "incumbent": true
        }
       ]
      },
@@ -259834,26 +259224,21 @@ export const stateLegResults: Record<
       ]
      },
      "103": {
-      "demVotes": 2192,
-      "repVotes": 7916,
+      "demVotes": 0,
+      "repVotes": 9468,
       "othVotes": 0,
-      "totalVotes": 10108,
+      "totalVotes": 9468,
       "candidates": [
        {
         "name": "\"Mike\" Bayham",
         "party": "R",
-        "votes": 4713,
+        "votes": 5834,
         "winner": true
        },
        {
         "name": "Richard \"Richie\" Lewis",
         "party": "R",
-        "votes": 3203
-       },
-       {
-        "name": "Stacy Riley, Sr.",
-        "party": "D",
-        "votes": 2192
+        "votes": 3634
        }
       ]
      },
@@ -259877,32 +259262,22 @@ export const stateLegResults: Record<
       ]
      },
      "105": {
-      "demVotes": 5067,
-      "repVotes": 4054,
+      "demVotes": 2561,
+      "repVotes": 3232,
       "othVotes": 0,
-      "totalVotes": 9121,
+      "totalVotes": 5793,
       "candidates": [
        {
         "name": "Jacob Braud",
         "party": "R",
-        "votes": 3686,
+        "votes": 3232,
         "winner": true
        },
        {
         "name": "Mack Cormier",
         "party": "D",
-        "votes": 2611,
+        "votes": 2561,
         "incumbent": true
-       },
-       {
-        "name": "Joanna Cappiello-Leopold",
-        "party": "D",
-        "votes": 2456
-       },
-       {
-        "name": "Donald \"Don\" Vallee",
-        "party": "R",
-        "votes": 368
        }
       ]
      }
@@ -259910,7 +259285,7 @@ export const stateLegResults: Record<
    },
    "senate": {
     "source": "Louisiana SoS 2023 official results (per-district)",
-    "note": "October jungle primary (the round all voters cast in); unopposed seats are declared elected with no vote printed, so the total sits below statewide turnout",
+    "note": "Each seat's deciding round: the October all-party primary, or the November runoff where the seat went to one; unopposed seats are declared elected with no vote printed, so the total sits below statewide turnout",
     "districts": {
      "1": {
       "demVotes": 0,
@@ -260094,25 +259469,20 @@ export const stateLegResults: Record<
      },
      "21": {
       "demVotes": 0,
-      "repVotes": 24698,
+      "repVotes": 16719,
       "othVotes": 0,
-      "totalVotes": 24698,
+      "totalVotes": 16719,
       "candidates": [
        {
         "name": "Robert Allain",
         "party": "R",
-        "votes": 10815,
+        "votes": 9864,
         "winner": true
        },
        {
         "name": "Henry \"Bo\" LaGrange",
         "party": "R",
-        "votes": 7745
-       },
-       {
-        "name": "Stephen Swiber",
-        "party": "R",
-        "votes": 6138
+        "votes": 6855
        }
       ]
      },
@@ -260297,31 +259667,21 @@ export const stateLegResults: Record<
       ]
      },
      "39": {
-      "demVotes": 14312,
-      "repVotes": 5034,
+      "demVotes": 18085,
+      "repVotes": 0,
       "othVotes": 0,
-      "totalVotes": 19346,
+      "totalVotes": 18085,
       "candidates": [
        {
         "name": "Samuel L. \"Sam\" Jenkins, Jr.",
         "party": "D",
-        "votes": 6526,
+        "votes": 11814,
         "winner": true
        },
        {
         "name": "Cedric B. Glover",
         "party": "D",
-        "votes": 5114
-       },
-       {
-        "name": "James F. \"Jim\" Slagle",
-        "party": "R",
-        "votes": 5034
-       },
-       {
-        "name": "Barbara M. Norton",
-        "party": "D",
-        "votes": 2672
+        "votes": 6271
        }
       ]
      }

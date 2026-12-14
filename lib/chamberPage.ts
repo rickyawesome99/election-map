@@ -110,12 +110,12 @@ export function buildChamberPage(office: RaceType): ChamberPageData {
       // every one-party seat a two-party race from its presidential vote.
       const gb = results2026Page().genericBallot;
       popularVote = {
-        raw: { margin: gb.y2026.raw, votes: pv.total, races: pv.races, prev: gb.y2024.raw },
+        raw: { margin: gb.y2026.raw, votes: pv.total, dem: pv.partyD, rep: pv.partyR, races: pv.races, prev: gb.y2024.raw },
         adjusted: { margin: gb.y2026.imputed, prev: gb.y2024.imputed, note: `${gb.y2026.seatsFilled} one-party seats given a two-party race` },
       };
     } else {
       // Every Senate and governor's race had both sides on the ballot, so there is nothing to adjust.
-      popularVote = { raw: { margin: margin(pv.partyD, pv.partyR), votes: pv.total, races: pv.races, prev: null }, adjusted: null };
+      popularVote = { raw: { margin: margin(pv.partyD, pv.partyR), votes: pv.total, dem: pv.partyD, rep: pv.partyR, races: pv.races, prev: null }, adjusted: null };
     }
   }
   const data: ChamberPageData = {

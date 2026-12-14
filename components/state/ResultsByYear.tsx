@@ -4,7 +4,7 @@ import { useEffect, useRef, useState, type ReactNode } from "react";
 import Link from "next/link";
 import { flipBackground } from "@/components/FlipStripes";
 import { LegislatureCard, tiltCard, untiltCard } from "@/components/post-election/StateRaceCards";
-import { getRaceColor } from "@/lib/colorScale";
+import { getRaceColor, getLeaderColor, LIGHT_RATING_FILLS } from "@/lib/colorScale";
 import { useTouchHover } from "@/lib/useTouchHover";
 import type { ResultsYear, YearCandidate, YearRaceCard } from "@/lib/stateResultsByYear";
 
@@ -24,14 +24,12 @@ const sideColor = (m: number) => (m > 0 ? "var(--party-rep)" : "var(--party-dem)
 /**
  * A race card's fill: the winner's party shaded by the margin, in the map's tilt / lean / likely /
  * safe buckets (the past-election pages' ballot tiles). The two lightest shades on each side take
- * dark text. An independent winner keeps the flat independent fill; an unopposed race reads as safe.
+ * dark text. An independent winner takes the grey independent scale; an unopposed race reads as safe.
  */
-const LIGHT_FILLS = new Set(["#8bafff", "#959bb3", "#cf8980", "#ff8b98"]);
+const LIGHT_FILLS = LIGHT_RATING_FILLS;
 function toneOf(winner: string | null, margin: number | null): { bg: string; light: boolean } | null {
   if (!winner) return null;
-  if (winner !== "R" && winner !== "D") return { bg: "var(--party-ind-fill)", light: false };
-  const size = margin == null ? 100 : Math.abs(margin);
-  const bg = getRaceColor(winner === "R" ? size : -size);
+  const bg = getLeaderColor(winner, margin == null ? 100 : margin);
   return { bg, light: LIGHT_FILLS.has(bg) };
 }
 const INK = "#1f2328";

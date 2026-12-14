@@ -62,7 +62,7 @@ export default function ClosestSection({ races }: { races: R26CloseRace[] }) {
       {rows.length > count && <MoreButton onClick={() => setCount((c) => c + STEP)}>Show {Math.min(STEP, rows.length - count)} more</MoreButton>}
       <Notes>
         <p><strong>Margin:</strong> the winner&rsquo;s lead over the nearest loser, in votes and in points of all votes cast. In a race that fills several seats (marked), it is the last winner&rsquo;s lead over the first candidate left out, and the points are of all votes cast for the seats together.</p>
-        <p><strong>Not called:</strong> the leader is shown; the count or a recount is still open. Louisiana&rsquo;s two House seats headed to a December runoff are left out, as are races with one candidate.</p>
+        <p><strong>Not called:</strong> the leader is shown; the count or a recount is still open. Races with one candidate are left out. A race decided in a runoff is listed on its runoff count.</p>
         <p><strong>Counts:</strong> U.S. Senate, governor and U.S. House from the saved results snapshot; Alaska&rsquo;s House seat is its final ranked-choice round. State legislative counts are official where a state publishes them and The Associated Press&rsquo;s elsewhere; none are certified until the map above says so. Each office lists its 60 narrowest races.</p>
       </Notes>
     </Reveal>

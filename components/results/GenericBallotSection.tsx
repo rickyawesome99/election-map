@@ -96,7 +96,7 @@ export default function GenericBallotSection({ national, states }: { national: R
       <Notes>
         <p><strong>Filling in a seat:</strong> a seat with no Democrat-versus-Republican race (unopposed, a same-party final, an independent in a party&rsquo;s place) is given its 2024 presidential margin plus the year&rsquo;s average gap between House and presidential margins on contested seats, at its state&rsquo;s median contested turnout. The method is on the <RowLink href="/analysis/generic-ballot">Generic Ballot vs Popular Vote</RowLink> page.</p>
         <p><strong>Margins</strong> are Republican minus Democrat in points of all votes cast. <strong>*</strong> marks a state whose district lines changed for 2026; the statewide figure is still comparable, since it sums every district.</p>
-        <p><strong>Louisiana</strong> counts the party split of its November electorate in both years; two of its 2026 seats go to a December runoff.</p>
+        <p><strong>Louisiana</strong> counts the party split of its November electorate in a seat decided that day. A seat that went to a December runoff (two in 2026) is counted on the runoff.</p>
       </Notes>
     </Reveal>
   );

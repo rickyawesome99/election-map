@@ -3,9 +3,9 @@
 import { useRouter } from "next/navigation";
 import { useCallback, useMemo, useState, type ReactNode } from "react";
 import LineTabs from "@/components/LineTabs";
-import PastElectionCountyMap, { bubbleColor, type CountyMapEntry } from "@/components/PastElectionCountyMap";
+import PastElectionCountyMap, { bubbleColor, type CountyMapEntry, type CountyThird } from "@/components/PastElectionCountyMap";
 import HouseDistrictCountyMap from "@/components/HouseDistrictCountyMap";
-import { fmtLean, getRaceColor, leanColor } from "@/lib/colorScale";
+import { fmtLean, getRaceColor, getIndColor, leanColor } from "@/lib/colorScale";
 import { startPendingNav } from "@/lib/navPending";
 import { useDesktopPointer } from "@/lib/useDesktopPointer";
 
@@ -29,7 +29,7 @@ type View = "results" | "bubbles" | "swing";
 export type PastMapCounty = {
   fips: string;
   name: string;
-  result: { demVotes: number; repVotes: number; totalVotes: number; demPct: number; repPct: number; margin: number };
+  result: { demVotes: number; repVotes: number; totalVotes: number; demPct: number; repPct: number; margin: number; third?: CountyThird; field?: CountyMapEntry["result"]["field"] };
   /** R-positive margin the last time this seat was up, in this county; null when not on file. */
   prevMargin: number | null;
 };
@@ -100,6 +100,14 @@ export default function PastElectionMapPanel({ stateAbbr, stateName, dem, rep, c
         {SWATCH_MARGINS.map((m) => <i key={m} className="block h-2 w-3.5" style={{ background: getRaceColor(m) }} />)}
       </span>
       <span className="text-[10px] font-bold leading-none" style={{ color: "var(--party-rep)" }}>R</span>
+      {(dem.party === "I" || rep.party === "I" || counties.some((c) => c.result.third)) && (
+        <>
+          <span className="ml-1.5 flex items-center gap-px" aria-hidden="true">
+            {[0.5, 3, 10, 20].map((m) => <i key={m} className="block h-2 w-3.5" style={{ background: getIndColor(m) }} />)}
+          </span>
+          <span className="text-[10px] font-bold leading-none" style={{ color: "var(--party-ind)" }}>I</span>
+        </>
+      )}
     </span>
   );
 

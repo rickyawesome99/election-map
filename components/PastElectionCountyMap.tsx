@@ -5,14 +5,14 @@ import { filterMapZoomEvent } from "@/lib/mapZoom";
 import { useState, useRef, useEffect, useCallback, useMemo } from "react";
 import { ComposableMap, Geographies, Geography, ZoomableGroup } from "react-simple-maps";
 import { fitStateProjection, type ProjectionConfig } from "@/lib/mapProjection";
-import { getRaceColor } from "@/lib/colorScale";
+import { getRaceColor, getIndColor, getLeaderColor } from "@/lib/colorScale";
 import { useMapTooltip } from "@/lib/useMapTooltip";
 import { useDesktopPointer } from "@/lib/useDesktopPointer";
 import PinnedMapCard, { PinnedCardClose, PinnedCardLink, pinFromEvent, type MapPin } from "@/components/maps/PinnedMapCard";
 import { useStaticJson } from "@/lib/useStaticJson";
 import { countyDisplayName } from "@/lib/countyName";
 import { isRealName } from "@/lib/personName";
-import CountyTooltip, { CountyCardClose, CountyCardLink, type CountyTooltipProps } from "@/components/CountyTooltip";
+import CountyTooltip, { CountyCardClose, CountyCardLink, type CountyTooltipFieldRow, type CountyTooltipProps } from "@/components/CountyTooltip";
 import { countyHref } from "@/lib/countyHref";
 
 // County choropleth of ONE past statewide election. Results arrive as props from the server
@@ -41,7 +41,26 @@ export type CountyMapResult = {
   /** This county's own pair in place of the map's demName/repName (a jungle round's top two):
    *  `margin` is rep less dem, and the county takes its leader's colour. */
   sides?: { dem: CountySide; rep: CountySide };
+  /** The best-placed candidate outside the two sides, carried only where they finished first or
+   *  second in the county. The fill and the card's margin are then first place less second place,
+   *  in the leader's colour; `margin` stays rep less dem (the swing and bubbles views read it). */
+  third?: CountyThird;
+  /** A first round with many candidates: the county card lists these (most votes first) in place of
+   *  the two sides, which are then party totals and still decide the fill and the margin. */
+  field?: CountyTooltipFieldRow[];
 };
+/** `tag` is the candidate's party letter as printed ("L", "G", "I"), drawn on the independent scale; "D" or "R" (a jungle round's second nominee) draws in that party's colour. */
+export type CountyThird = { name: string; tag: string; votes: number; pct: number };
+
+/** First place less second place among the county's two sides and its third candidate: who leads, by how many points of all votes. */
+export function countyStanding(r: CountyMapResult, demParty: "D" | "R" | "I", repParty: "D" | "R" | "I"): { party: "D" | "R" | "I"; letter: string; size: number } {
+  const d = r.sides?.dem.party ?? demParty, p = r.sides?.rep.party ?? repParty;
+  const field = [{ party: d, letter: d as string, pct: r.demPct }, { party: p, letter: p as string, pct: r.repPct }];
+  // A second Democrat or Republican (Louisiana's jungle round) keeps the party's colour; anyone else is on the independent scale.
+  if (r.third) field.push({ party: r.third.tag === "D" || r.third.tag === "R" ? r.third.tag : "I", letter: r.third.tag, pct: r.third.pct });
+  field.sort((a, b) => b.pct - a.pct);
+  return { party: field[0].party, letter: field[0].letter, size: field[0].pct - field[1].pct };
+}
 export type CountySide = { name: string; party: "D" | "R" | "I" };
 
 /** A county's fill: by margin on the D–R scale, or for a same-party contest (CA 2016/2018 Senate:
@@ -49,9 +68,13 @@ export type CountySide = { name: string; party: "D" | "R" | "I" };
  *  map never shows a win for a party that did not have it. */
 export function countyResultFill(r: CountyMapResult, demParty: "D" | "R" | "I", repParty: "D" | "R" | "I"): string {
   const d = r.sides?.dem.party ?? demParty, p = r.sides?.rep.party ?? repParty;
+  // A third candidate in the county's top two: first place less second, in the leader's colour.
+  if (r.third && !r.figure) { const s = countyStanding(r, demParty, repParty); return getLeaderColor(s.party, s.size); }
+  const size = Math.abs(r.margin), leader = r.margin > 0 ? p : d;
+  // An independent's county takes the grey independent scale, never the slot's red or blue.
+  if (leader === "I") return getIndColor(size);
   if (!r.sides && d !== p) return getRaceColor(r.margin);
-  const size = Math.abs(r.margin);
-  return getRaceColor((r.margin > 0 ? p : d) === "R" ? size : -size);
+  return getRaceColor(leader === "R" ? size : -size);
 }
 
 /** The county card's two sides: the county's own pair where it has one, else the map's. */
@@ -295,6 +318,8 @@ export default function PastElectionCountyMap({
       kind: "result", title,
       dem: { name: sd.dem.name, link: isRealName(sd.dem.name), state: stateAbbr, party: sd.dem.party, pct: result.demPct, votes: result.demVotes },
       rep: { name: sd.rep.name, link: isRealName(sd.rep.name), state: stateAbbr, party: sd.rep.party, pct: result.repPct, votes: result.repVotes },
+      ...(result.third ? { third: result.third, lead: countyStanding(result, demParty, repParty) } : {}),
+      ...(result.field ? { field: result.field } : {}),
       margin: result.margin, totalVotes: result.totalVotes, reporting: result.reporting, projectedMargin: result.projectedMargin, remaining: result.remaining, voteLead: result.net != null,
     };
   };

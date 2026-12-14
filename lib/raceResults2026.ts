@@ -53,8 +53,12 @@ export type RaceResult2026 = {
   flip: boolean;
   /** The share of the expected vote counted, 0–1 (the Results page's estimate when the files were saved). */
   countedShare: number;
-  /** Ranked-choice count (Alaska): with a party's candidates split, the headline margin is party against party. */
+  /** Ranked-choice ballot (Alaska). */
   rcv: boolean;
+  /** Set where a party ran several candidates and the race was won on first choices (Alaska): every Republican
+   *  less every Democrat, R-positive points of all votes. The result shown is the leader over the runner-up;
+   *  this is what TPL and the forecast's grade read. */
+  partyMargin: number | null;
   /** The two slots' votes, R-positive points of all votes: each party's bloc where it ran several candidates. */
   slotMargin: number | null;
   /** A slot party ran several candidates, so the county figures are that party's bloc, not one person's. */
@@ -68,12 +72,14 @@ export type RaceResult2026 = {
   /** When the snapshot was fetched (ms). */
   asOf: number;
   /** Whose count the row is: a state office's own file, AP's (the certified count where the feed stopped short), or the feed's. */
-  source: "official" | "ap" | "feed";
-  /** A later runoff's count, winner first (Louisiana's Dec 12 House runoffs); the votes above are the first round's. */
-  runoff?: { name: string; votes: number }[];
+  source: "official" | "ap" | "feed" | "runoff";
+  /** Set when the votes above are a runoff's (Louisiana's Dec 12 House runoffs): its date and the earlier round's leading candidates, most votes first. */
+  runoff?: { date: string; firstRound: { name: string; votes: number }[] };
 };
 
 const num = (v: string) => Number(v) || 0;
+/** The official 2026 files report Chugach and Copper River; the site's map still draws them as Valdez-Cordova. */
+const AK_FIPS_MERGE: Record<string, string> = { "02063": "02261", "02066": "02261" };
 const PLACEHOLDER = /^(Democratic|Republican) Candidate$/;
 const SUFFIX = new Set(["jr", "sr", "ii", "iii", "iv"]);
 const fold = (s: string) => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
@@ -136,6 +142,18 @@ function load(): Map<string, RaceResult2026> {
     });
   }
 
+  // Every candidate's count by county (data-entry/results-2026/counties.csv), for a county where
+  // someone outside the race's two slots finished first or second.
+  const fieldByCounty = new Map<string, { name: string; tag: string; votes: number }[]>();
+  for (const c of parseCsv(readFileSync(join(process.cwd(), "data-entry", "results-2026", "counties.csv"), "utf8"))) {
+    if (c.office !== "senate" && c.office !== "governor" && c.office !== "house") continue;
+    const votes = num(c.votes);
+    if (!c.county_fips || votes <= 0 || c.party_simple === "W") continue;
+    const key = `${c.office}|${c.race_id}|${c.county_fips}`;
+    if (!fieldByCounty.has(key)) fieldByCounty.set(key, []);
+    fieldByCounty.get(key)!.push({ name: c.candidate, tag: /^[A-Z]$/.test(c.party_simple) && c.party_simple !== "O" ? c.party_simple : "I", votes });
+  }
+
   const projections = projectedShares();
   const out = new Map<string, RaceResult2026>();
   for (const r of parseCsv(readFileSync(join(process.cwd(), "data-entry", "results_2026_seats.csv"), "utf8"))) {
@@ -178,9 +196,41 @@ function load(): Map<string, RaceResult2026> {
     // several candidates (Alaska, Louisiana), where the projected share was the party's, not one person's.
     const blocParties = new Set([...(bloc.dem ? [dParty] : []), ...(bloc.rep ? [rParty] : [])]);
     for (const c of candidates) if (r.contest.startsWith("same-party") || blocParties.has(c.party)) c.projectedPct = null;
+    // A county's third candidate: the best-placed one outside the two slots, kept where they beat at
+    // least one slot. Their count must fit inside the county's saved "other" votes, so a county the
+    // certified layer changed since the per-candidate file was written is left as it was.
+    const raceCounties = countiesByRace.get(`${office}|${r.race_id}`) ?? [];
+    // Alaska, a party's vote split and the race won on first choices: the seat row is the leader against the
+    // runner-up (tpl_margin keeps the party vote), so each borough reads the same two candidates, not the blocs.
+    const partyMargin = r.tpl_margin ? Number(r.tpl_margin) : null;
+    if (partyMargin != null) {
+      const merged = new Map<string, { dem: number; rep: number }>();
+      for (const [k, field] of fieldByCounty) {
+        const [o, id, fips] = k.split("|");
+        if (o !== office || id !== r.race_id) continue;
+        const site = AK_FIPS_MERGE[fips] ?? fips, m = merged.get(site) ?? { dem: 0, rep: 0 };
+        for (const x of field) { if (sameSurname(x.name, r.dem_name) && x.tag === dParty) m.dem += x.votes; else if (sameSurname(x.name, r.rep_name) && x.tag === rParty) m.rep += x.votes; }
+        merged.set(site, m);
+      }
+      for (const c of raceCounties) {
+        const own = merged.get(c.fips), res = c.result;
+        if (!own || own.dem + own.rep > res.totalVotes) continue;
+        Object.assign(res, { demVotes: own.dem, repVotes: own.rep, demPct: (own.dem / res.totalVotes) * 100, repPct: (own.rep / res.totalVotes) * 100, margin: ((own.rep - own.dem) / res.totalVotes) * 100 });
+      }
+    }
+    if (!r.contest.startsWith("same-party")) for (const c of raceCounties) {
+      const res = c.result;
+      const outsiders = (fieldByCounty.get(`${office}|${r.race_id}|${c.fips}`) ?? [])
+        .filter((x) => !sameSurname(x.name, r.dem_name) && !sameSurname(x.name, r.rep_name) && !(bloc.dem && x.tag === dParty) && !(bloc.rep && x.tag === rParty))
+        .sort((a, b) => b.votes - a.votes);
+      const top = outsiders[0];
+      if (!top || top.votes <= Math.min(res.demVotes, res.repVotes) || top.votes > res.totalVotes - res.demVotes - res.repVotes) continue;
+      res.third = { name: top.name, tag: top.tag, votes: top.votes, pct: (top.votes / res.totalVotes) * 100 };
+    }
     out.set(`${office}|${r.race_id}`, {
       office, raceId: r.race_id, stateAbbr: r.state, special: r.special === "1", contest: r.contest, total,
       rcv: r.state === "AK",
+      partyMargin,
       slotMargin: total > 0 ? ((num(r.rep_votes) - num(r.dem_votes)) / total) * 100 : null,
       candidates,
       others: { votes: othVotes, pct: total > 0 ? (othVotes / total) * 100 : 0 },
@@ -195,8 +245,8 @@ function load(): Map<string, RaceResult2026> {
       demParty: dParty, repParty: rParty,
       counties: countiesByRace.get(`${office}|${r.race_id}`) ?? [],
       asOf: Date.parse(r.fetched_at) || 0,
-      source: r.source === "official" || r.source === "ap" ? r.source : "feed",
-      runoff: r.runoff ? r.runoff.split(";").map((c) => /^(.*) \([^()]*\) (\d+)$/.exec(c.trim())).filter((m): m is RegExpExecArray => !!m).map((m) => ({ name: m[1], votes: Number(m[2]) })) : undefined,
+      source: r.source === "official" || r.source === "ap" || r.source === "runoff" ? r.source : "feed",
+      runoff: r.runoff ? { date: r.runoff, firstRound: (r.first_round ?? "").split(";").map((c) => /^(.*) \([^()]*\) (\d+)$/.exec(c.trim())).filter((m): m is RegExpExecArray => !!m).map((m) => ({ name: m[1], votes: Number(m[2]) })) } : undefined,
     });
   }
   cache = out;

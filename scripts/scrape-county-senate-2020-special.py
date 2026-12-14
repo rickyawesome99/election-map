@@ -21,6 +21,10 @@ Copy of scrape-county-senate-2020.py's exact parsing logic (unchanged - same wik
 gotchas apply); only STATE_NAMES/TITLE_OVERRIDES, OUT_CSV, and load_senate_year()'s
 type=="Special" filter (the mirror image of the regular script's filter) differ.
 
+Wikipedia's Georgia table is wrong in 43 counties (it sums 19,480 D / 40,628 R above the
+certified count), so after running this, run scripts/patch-county-senate-2020-special-ga.py,
+which puts the certified county figures back.
+
 Run from project root: python3 scripts/scrape-county-senate-2020-special.py
 """
 import csv, os, re, sys, time, unicodedata, urllib.parse, urllib.request

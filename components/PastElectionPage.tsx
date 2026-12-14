@@ -7,12 +7,14 @@ import { LedgerSectionHead, LedgerSubhead } from "@/components/LedgerSectionHead
 import { lastName } from "@/lib/personName";
 import PastElectionMapPanel from "@/components/PastElectionMapPanel";
 import PastCountyTable from "@/components/PastCountyTable";
+import RoundSwitch from "@/components/RoundSwitch";
+import PastElectionFirstRound from "@/components/PastElectionFirstRound";
 import PastPollsChart from "@/components/PastPollsChart";
 import PastElectionPrecinctMap from "@/components/PastElectionPrecinctMap";
 import precinctStatesJson from "@/data/precincts/states.json";
 import precinctCoverageJson from "@/data/precincts/coverage.json";
 import type { Office } from "@/components/precincts/types";
-import { fmtMargin, marginColor, fmtLean, leanColor, getRaceColor } from "@/lib/colorScale";
+import { fmtMargin, marginColor, fmtLean, leanColor, getRaceColor, getLeaderColor, LIGHT_RATING_FILLS } from "@/lib/colorScale";
 import type { BallotRace, PastElection, PastElectionCandidate } from "@/lib/pastElections";
 import { PAGE_CONTAINER } from "@/lib/pageLayout";
 import { SeatCrumbs } from "@/components/SeatBreadcrumb";
@@ -95,6 +97,9 @@ function CandidateRow({ c, e }: { c: PastElectionCandidate; e: PastElection }) {
       <div className="ml-1.5 h-16 w-[54px] overflow-hidden rounded" style={{ background: "var(--app-tab-bg)" }}>
         {c.photo ? (
           <Image src={c.photo} alt={c.name} width={108} height={128} className="h-full w-full object-cover object-top" />
+        ) : c.party === "D" || c.party === "R" ? (
+          // No photo on file: the party placeholder used on race pages (RaceDetailSections).
+          <Image src={`/candidates/placeholder-${c.party === "D" ? "democrat" : "republican"}.png`} alt={partyName(c.party)} width={108} height={128} className="h-full w-full object-contain p-1" />
         ) : (
           <div className="flex h-full w-full items-center justify-center text-base font-bold" style={{ color: "var(--app-text-very-muted)" }}>{c.party}</div>
         )}
@@ -169,6 +174,12 @@ export default function PastElectionPage({ election: e, forecast }: { election: 
     : e.statewide?.status === "check" ? "A few counties are missing from the returns on file, or they sit 1 to 3 points from the certified statewide share; the statewide votes shown are the sum of the counties on file."
     : "";
 
+  // A race decided in a runoff: the page below is the runoff, and a switch under the breadcrumb opens the round before it.
+  const shortDate = (iso: string) => { const [y, m, d] = iso.split("-").map(Number); return new Date(Date.UTC(y, m - 1, d)).toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric", timeZone: "UTC" }); };
+  const rounds = (body: ReactNode) => e.firstRound
+    ? <RoundSwitch runoffLabel={shortDate(e.decidedOn)} firstLabel={shortDate(e.firstRound.date)} mode={e.firstRound.mode} tplReads={e.partyMargin != null} runoff={body} first={<PastElectionFirstRound e={e} round={e.firstRound} />} />
+    : body;
+
   return (
     <div className="min-h-screen" style={{ background: "var(--app-bg)", color: "var(--app-text-primary)" }}>
       <div className={`${PAGE_CONTAINER} pt-3 pb-12`}>
@@ -177,7 +188,7 @@ export default function PastElectionPage({ election: e, forecast }: { election: 
           <SeatCrumbs
             crumbs={[
               ...(e.office !== "president" ? [{ label: e.stateName, href: `/states/${e.stateAbbr.toLowerCase()}` }] : []),
-              { label: e.seatLabel, href: e.seatHref },
+              { label: e.seatLabel, href: e.seatHref ?? undefined },
             ]}
           />
           <nav aria-label="Other elections for this seat" className="flex items-baseline gap-3 overflow-x-auto">
@@ -194,6 +205,17 @@ export default function PastElectionPage({ election: e, forecast }: { election: 
           </nav>
         </div>
 
+        {e.retired && (
+          <p className="mt-1.5 text-[12.5px]" style={{ color: "var(--app-text-muted)" }}>
+            <span className="mr-1.5 inline-block rounded px-1.5 py-0.5 align-[1px] text-[10px] font-bold uppercase leading-none tracking-wider" style={{ background: "var(--app-tab-bg)", color: "var(--app-text-muted)" }}>Eliminated</span>
+            {e.retired.lostSeat
+              ? `This district was eliminated after the ${e.retired.goneFrom - 2} Census.`
+              : `This district was eliminated in the ${e.retired.goneFrom} redraw.`}{" "}
+            <Link prefetch={false} href={`/states/${e.stateAbbr.toLowerCase()}#redistricting`} className="hover:underline" style={{ color: "var(--app-text-primary)" }}>Redistricting history →</Link>
+          </p>
+        )}
+
+        {rounds(<>
         {/* ── Share block ─────────────────────────────────────────────────── */}
         <section className="mt-2" style={{ borderTop: "2px solid var(--app-text-primary)", paddingTop: "1.25rem" }} aria-label="Result">
           <div className="grid gap-x-8 gap-y-6 md:grid-cols-[minmax(0,1.05fr)_minmax(0,1fr)]">
@@ -266,7 +288,7 @@ export default function PastElectionPage({ election: e, forecast }: { election: 
                   rep={{ name: e.rep.name, party: e.rep.party }}
                   counties={e.counties.map((c) => ({
                     fips: c.fips, name: c.name,
-                    result: { demVotes: c.result.demVotes, repVotes: c.result.repVotes, totalVotes: c.result.totalVotes, demPct: c.result.demPct, repPct: c.result.repPct, margin: c.result.margin },
+                    result: { demVotes: c.result.demVotes, repVotes: c.result.repVotes, totalVotes: c.result.totalVotes, demPct: c.result.demPct, repPct: c.result.repPct, margin: c.result.margin, ...(c.third ? { third: c.third } : {}) },
                     prevMargin: c.previous?.margin ?? null,
                   }))}
                   previous={e.previous ? { year: e.previous.year, isSpecial: e.previous.isSpecial } : null}
@@ -347,6 +369,7 @@ export default function PastElectionPage({ election: e, forecast }: { election: 
         <BallotSection e={e} />
 
         <p className="mt-3 text-[11px]" style={{ color: "var(--app-text-very-muted)" }}>Sources: {e.sources.join(" · ")}{countyNote && <> · {countyNote}</>}</p>
+        </>)}
       </div>
     </div>
   );
@@ -491,7 +514,7 @@ function ModelSection({ e }: { e: PastElection }) {
   );
   if (!m) {
     return (
-      <SectionShell label="TPL" right={tplLink}>
+      <SectionShell label="TPL" right={e.retired ? undefined : tplLink}>
         <p className="text-[12.5px]" style={muted}>No model row for this race.</p>
       </SectionShell>
     );
@@ -540,7 +563,7 @@ function ModelSection({ e }: { e: PastElection }) {
     <SectionShell label="TPL" right={tplLink}>
       <StatRow stats={[
         { label: "TPL expected", value: fmtLean(m.expected), color: leanColor(m.expected), title: "The model's margin before any candidate effect." },
-        { label: "Result vs expected", value: fmtLean(m.residual), color: leanColor(m.residual), title: "How far the result ran from the expectation." },
+        { label: e.partyMargin != null ? "Party vote vs expected" : "Result vs expected", value: fmtLean(m.residual), color: leanColor(m.residual), title: e.partyMargin != null ? `Measured from the first-choice party vote, ${fmtMargin(e.partyMargin)}: every Republican candidate less every Democratic one. TPL reads the party split, not the leader's margin over the runner-up.` : "How far the result ran from the expectation." },
         // Each candidate's WAR, opening this race on the WAR page.
         ...[winner, loser].map((c, i) => ({
           label: `${lastName(c.name)} WAR`, value: c.war != null ? signedWar(c.war) : "—", color: c.war != null ? warColor(c.war) : "var(--app-text-very-muted)",
@@ -589,11 +612,12 @@ function PollsSection({ e }: { e: PastElection }) {
     );
   }
   const avg = p.avgDemMargin, err = p.errorTowardDem;
+  const pollResult = e.pollsReadPartyVote && e.partyMargin != null ? e.partyMargin : e.margin;
   return (
     <SectionShell label="Polls" meta={`${p.polls.length} ending in the final ${p.windowDays} days · ${p.totalPolls} in the archive`}>
       <StatRow stats={[
         { label: "Poll average", value: fmtDemPositive(avg), color: dColor(avg), title: `Mean of ${p.polls.length} poll${p.polls.length === 1 ? "" : "s"} ending in the final ${p.windowDays} days${e.runoff ? ", before the November round" : ""}.` },
-        { label: e.runoff ? "Runoff result" : "Result", value: fmtMargin(e.margin), color: marginColor(e.margin), title: e.runoff ? "Not the race the polls asked about." : undefined },
+        { label: e.runoff ? "Runoff result" : e.pollsReadPartyVote ? "Party vote" : "Result", value: fmtMargin(pollResult), color: marginColor(pollResult), title: e.runoff ? "Not the race the polls asked about." : e.pollsReadPartyVote ? "The polls asked a two-candidate ranked-choice final round. The race was won on first choices, so none was counted: the party vote is the nearest read." : undefined },
         { label: "Polls missed by", value: err != null ? `${Math.abs(err).toFixed(1)} toward ${err >= 0 ? "D" : "R"}` : "—", color: err != null ? dColor(err) : "var(--app-text-very-muted)", title: err != null ? `The result ran ${Math.abs(err).toFixed(1)} points ${err >= 0 ? "more Democratic" : "more Republican"} than the average.` : "No error is scored against a runoff." },
       ]} />
       {e.runoff && <p className="mt-2 text-[11.5px]" style={veryMuted}>No error is scored against a runoff.</p>}
@@ -602,7 +626,7 @@ function PollsSection({ e }: { e: PastElection }) {
         electionDay={p.electionDay}
         windowDays={p.windowDays}
         avgDemMargin={avg}
-        result={e.runoff ? null : e.margin}
+        result={e.runoff ? null : pollResult}
         demName={lastName(e.dem.name)}
         repName={lastName(e.rep.name)}
         demColor={partyColor(e.dem.party)}
@@ -616,8 +640,8 @@ function PollsSection({ e }: { e: PastElection }) {
 
 /** A race's fill: the winner's party, shaded by margin (the map's buckets), with dark text on the light shades. */
 function ballotTone(r: BallotRace) {
-  const bg = getRaceColor(r.winnerParty === "R" ? r.margin : -r.margin);
-  return { bg, fg: ["#8bafff", "#959bb3", "#cf8980", "#ff8b98"].includes(bg) ? "#1f2328" : "#ffffff" };
+  const bg = getLeaderColor(r.winnerParty, r.margin);
+  return { bg, fg: LIGHT_RATING_FILLS.has(bg) ? "#1f2328" : "#ffffff" };
 }
 // An uncontested race (the winner took every two-party vote) reads as such, not "R+100.0".
 const ballotMargin = (r: BallotRace) => (r.margin >= 99.95 ? `${r.winnerParty} unopp.` : `${r.winnerParty}+${r.margin.toFixed(1)}`);

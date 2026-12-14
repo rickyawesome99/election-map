@@ -63,6 +63,7 @@ export default function ChamberPage({ office }: { office: RaceType }) {
             flips={data.flips}
             mark={{ at: 0.5, label: `${data.majority} for a majority` }}
             stats={stats}
+            votes={pv ? { dem: pv.raw.dem, rep: pv.raw.rep } : undefined}
           />
         </div>
       </div>

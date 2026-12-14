@@ -135,12 +135,19 @@ def main():
     race_rows, county_rows, log = [], [], []
     for race in sorted(races, key=lambda r: (r.state, r.seat_id, r.year, r.special)):
         tried, chosen = [], None
-        for name, fn in (("medsl", lambda: S.medsl(race)), ("ap", lambda: S.ap(race)), ("civicapi", lambda: S.civicapi(race)), ("la_sos", lambda: S.louisiana(race)), ("openelections", lambda: S.openelections(race)), ("wikipedia", lambda: S.wikipedia(race, office_sources[(race.state, race.office)]))):
+        patch = S.state_patch(race)
+        for name, fn in (("state", lambda: S.state_file(race)), ("medsl", lambda: S.medsl(race)), ("ap", lambda: S.ap(race)), ("civicapi", lambda: S.civicapi(race)), ("la_sos", lambda: S.louisiana(race)), ("in_sos", lambda: S.indiana(race)), ("vest", lambda: S.vest(race)), ("openelections", lambda: S.openelections(race)), ("wikipedia", lambda: S.wikipedia(race, office_sources[(race.state, race.office)]))):
             if name == "medsl" and (race.year % 2 or race.year > 2024):
                 continue
             found = fn()
             if not found:
                 tried.append(f"{name}: not found"); continue
+            # Counties this source lacks, read from the state's own returns (raw/state_files/*.patch.csv).
+            added = [f for f, cv in patch.items() if sum(found.counties.get(f, {}).values()) <= 0]
+            for f in added:
+                found.counties[f] = patch[f]
+            if added:
+                found.detail += f"; {len(added)} count{'y' if len(added) == 1 else 'ies'} added from the state's returns"
             counties, tot = tally(race, found)
             counties, tot, refused = turnout_guard(race, found, counties, tot, turnout.get((race.state, race.year)))
             verdict, wp = judge(race, tot)

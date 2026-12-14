@@ -43,7 +43,7 @@ FL,state_senate,21,21,,,civicAPI,2,0,19,0,,0.047
 GA,senate,1,1,,,Georgia Secretary of State,0,0,1,1,0.0,
 GA,governor,1,1,,,Georgia Secretary of State,0,0,1,1,0.0,
 GA,house,14,14,,,Georgia Secretary of State,0,0,14,14,0.0,
-GA,state_house,180,180,,,Georgia Secretary of State,0,3,180,180,0.0,8.861
+GA,state_house,180,180,,,Georgia Secretary of State/Georgia Secretary of State (2026-12-01 runoff),0,4,180,179,54.407,54.407
 GA,state_senate,56,56,,,Georgia Secretary of State,0,0,56,56,0.0,0.0
 HI,governor,1,1,,,Hawaii Office of Elections,0,0,1,1,0.0,
 HI,house,2,2,,,Hawaii Office of Elections,0,0,2,2,0.0,
@@ -77,7 +77,7 @@ KY,house,6,6,,,civicAPI,0,0,6,0,,
 KY,state_house,100,100,,,AP via NYT (unofficial)/civicAPI,0,94,50,0,,
 KY,state_senate,19,19,,,AP via NYT (unofficial)/civicAPI,0,19,8,0,,
 LA,senate,1,1,,,civicAPI,0,0,1,0,,
-LA,house,6,6,,,civicAPI,0,0,6,0,,
+LA,house,6,6,,,Louisiana Secretary of State (2026-12-12 runoff)/civicAPI,0,0,6,0,0.0,
 LA,state_house,1,1,,,AP via NYT (unofficial),0,1,0,0,,
 ME,senate,1,1,,,Maine Secretary of State,0,1,1,1,1.267,
 ME,governor,1,1,,,Maine Secretary of State,0,1,1,1,1.526,
@@ -105,7 +105,7 @@ MN,state_house,134,134,,,Minnesota Secretary of State,0,0,134,134,,0.093
 MN,state_senate,67,67,,,Minnesota Secretary of State,0,0,67,67,,0.081
 MS,senate,1,1,,,civicAPI,0,0,1,0,,
 MS,house,4,4,,,civicAPI,0,0,4,0,,
-MS,state_house,2,2,,,civicAPI,0,2,1,0,,0.0
+MS,state_house,2,2,,,Mississippi Secretary of State (2026-12-01 runoff),0,2,2,0,0.0,70.789
 MO,house,8,8,,,civicAPI,0,0,8,0,,
 MO,state_house,163,163,,,AP via NYT (unofficial)/civicAPI,0,163,0,0,,10.52
 MO,state_senate,17,17,,,AP via NYT (unofficial)/civicAPI,0,17,0,0,,0.332

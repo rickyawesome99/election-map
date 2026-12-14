@@ -354,3 +354,99 @@ consistent with gaps already accepted elsewhere in this project. National county
 President margin moved from -0.56 to -2.26 (two-party), now within 0.03 points of
 `pop_vote.csv`'s -2.23, down from a 1.67-point gap.
 
+
+## county_senate_special_results_2020.csv — Georgia special runoff (2026-12-13)
+
+Georgia's 159 rows (Warnock vs. Loeffler, January 5, 2021 runoff) were scraped from
+Wikipedia's "By county" table, which is wrong in 43 counties, all from Richmond to the end of
+the alphabet. The rows summed to 2,308,593 / 2,236,469 against the certified
+2,289,113 / 2,195,841 (D+1.6 instead of D+2.1); the scraper printed the mismatch and the file
+was kept anyway.
+
+Replaced with OpenElections' precinct file of the certified runoff
+(https://github.com/openelections/openelections-data-ga/blob/master/2021/20210105__ga__runoff.csv),
+summed by county: `scripts/patch-county-senate-2020-special-ga.py`. That file lacks Camden,
+Chattooga, Grady and Greene, which keep their Wikipedia rows. The state now sums exactly to the
+certified count, and the same OpenElections file matches the regular Ossoff–Perdue rows in
+county_senate_results_2020.csv in all 155 counties it has. 44 rows changed (43 vote counts and
+one total, Oconee). `countySenateData.ts` regenerated. Re-run the patch after any re-run of
+`scrape-county-senate-2020-special.py`.
+
+## Runoff audit (2026-12-13)
+
+User rule: a race decided in a runoff is counted on its runoff everywhere (the office's popular
+vote, the race's TPL entry, every results file). The round before it is kept only for the
+past-election pages of House, Senate and governor races (`data/firstRoundResults.json`, from
+`scripts/build-first-round-results.py`).
+
+Checked every runoff on file against the stored rows (state row, county file, by-district rows):
+
+- Already the runoff at all three levels: Senate GA 2020 regular and special, GA 2022, LA 2014,
+  LA 2016, MS 2018 special; governor LA 2015 and 2019. (The note above that GA 2022 Senate by
+  district is the November general is out of date: its 14 rows sum to the runoff.)
+- `governor_past_results.csv` LA 2019: Rispone 734,268 → 734,286 (transposed digits; Secretary of
+  State workbook and the county file both have 734,286). Total 1,508,744 → 1,508,784, shares to two
+  decimals. LA 2015 total 1,152,837 → 1,152,864 (candidate sum), shares to two decimals.
+- Louisiana House seats that went to a December runoff (LA-03 2012, LA-05 and LA-06 2014, LA-03 and
+  LA-04 2016, LA-05 2020): `house_past_results.csv` already held the runoff, but the popular vote
+  and TPL read the November party vote instead. Those six seats were taken out of
+  `la_house_november_party_vote.csv`, so they now read the runoff row.
+- Louisiana legislature 2019 (29 seats) and 2023 (20 seats): district rows held the October
+  primary. Replaced with the November runoff's finalists and votes
+  (`scripts/patch-louisiana-leg-runoffs.py`); `state_leg.csv` chamber rows now sum each seat's
+  deciding round.
+- 2026: LA-05 and LA-06 rows are the December 12 runoff (unofficial when read); Georgia HD-151 and
+  Mississippi HD-70 and HD-77 (specials) the December 1 runoffs (official).
+- Not changed: turnout still counts a runoff race at its first round (`turnout_first_round.csv`),
+  and GA 2022 Senate by county is 485 Republican votes short of the certified runoff.
+
+## county_house_results_2016.csv — Perry County, MS (2026-12-13)
+
+- MS-04 2016, Perry County (28111): the MIT Election Lab precinct file gives Steven Palazzo (R) 337
+  votes and Shawn O'Hara (Reform) 3,762, the two swapped. The county read D+14 in a district
+  Palazzo won by 37; the district's county sum was 3,425 Republican votes short of the certified
+  181,323 and 3,425 over on other votes (3,762 − 337). Corrected to Republican 3,762, other 482
+  (`scripts/patch-county-house-2016-ms-perry.py`), in `county_house_results_2016.csv`,
+  `house_district_county_results.csv` and `data/countyHouseData.ts`. The district now sums to the
+  certified total in all three columns. The row's status in the district file is still `close`.
+- Found while building third candidates by county (`county_third_candidates.csv`).
+
+## Ranked-choice races and Mississippi special affiliations (2026-12-14)
+
+User rules: (1) a result is the leader over the runner-up; TPL reads the party split. (2) Mississippi's two
+House specials: record the candidates' known parties.
+
+- **First choices added** to `data/firstRoundResults.json` (scripts/build-first-round-results.py) for nine
+  ranked-choice races: AK-01 2022/2024/2026, Alaska Senate 2022/2026, Alaska governor 2022/2026, ME-02 2018/2022.
+  Alaska 2022: MEDSL state precinct file; 2024: MEDSL House precinct file; 2026: data-entry/results-2026.
+  Alaska files absentee, early and questioned ballots by state House district: each district's are placed in
+  its boroughs candidate by candidate in proportion to the candidate's election-day vote there, so small
+  boroughs are estimates (against the site's 2022 governor borough file: Anchorage within 0.2%, the smallest
+  boroughs off by up to a few dozen votes). Maine: MEDSL precinct rows by county; candidate totals are the
+  certified first round (2018: Poliquin 134,184, Golden 132,013, Bond 16,552, Hoar 6,875; 2022: Golden 153,074,
+  Poliquin 141,260, Bond 21,655, write-ins 393), so county rows run about 0.4% short (overseas ballots).
+- **TPL party vote** (`data/rcvPartyVote.ts`): AK-01 2022 R+0.31, 2024 R+1.01; Alaska governor 2022 R+30.56;
+  ME-02 2018 R+0.75, 2022 D+3.73. Alaska Senate 2022 (R-vs-R final round) left same-party.
+- **2026 snapshot** (`data-entry/results_2026_seats.csv`): Alaska governor rep_votes 138,531 → 79,363 (Wilson
+  alone), margin −2.462 → −23.23; Alaska Senate rep_votes 138,129 → 132,022 (Sullivan alone), margin −2.238 →
+  −4.356. New column `tpl_margin` keeps −2.462 and −2.238. party_d_votes / party_r_votes unchanged. No other
+  row and no county row changed.
+- **Mississippi HD-70 and HD-77 specials** (`data-entry/results_2026_state_leg_runoffs.csv`, new `party`
+  column): Marcus A. Cheatham and James Lott III recorded as Democrats (Cheatham ran in Jackson's 2025
+  Democratic primary for Ward 2; Lott is listed as a Democratic alderman in Clinton), Melissa C. Sullivan as a
+  Republican (self-described). Christopher Dunn stays Independent (one source only). HD-70 is now a
+  Democrat-against-Democrat race won by a Democrat; HD-77 a Republican win over an independent.
+
+## Legislature runoff / ranked-choice audit (2026-12-14)
+
+User rule: legislature results are the runoff or the ranked-choice final round. Scanned every GA, LA, MS and
+AK file in `data-entry/state-leg-results/` and the 2026 rows of `data-entry/results-2026/races.csv` for a seat
+with three or more candidates and no majority.
+
+- Alaska 2022, 2024, 2026: final rounds already (eliminated candidates carry 0 in 2026). Georgia: none found.
+- **Louisiana 2015: 18 seats** (House 29, 32, 34, 40, 45, 51, 53, 63, 66, 69, 72, 99, 100, 103; Senate 7, 12,
+  36, 38) moved from the Oct 24 primary to the Nov 21 runoff (`la-sos-results/20151121.xlsx`). Chamber rows of
+  `state_leg.csv` re-summed: House R+8.3 → R+8.6, Senate R+23.5 → R+23.7.
+- Left on the primary, no runoff block in the workbook (runner-up withdrew, not checked against a second
+  source): Louisiana House 60 (2015), House 16 (2019).
+- Mississippi House 10 (2019): plurality win, no runoff in a regular legislative general.

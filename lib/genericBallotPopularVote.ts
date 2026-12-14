@@ -25,7 +25,8 @@ import { calculateStateTpl, effectiveEnvironment, envScaleFor, getEnvironmentMod
 //              party's column holds an independent or minor-party stand-in or a write-in.
 //              Louisiana 2016–2024 is counted on its November all-party primary: every
 //              Democratic candidate's votes against every Republican candidate's, per district
-//              (data/laHouseNovemberPartyVote.ts), on all three bases.
+//              (data/laHouseNovemberPartyVote.ts), on all three bases. A seat that went to a
+//              December runoff has no row there and is counted on the runoff (2026-12-13).
 //   imputed    the contested seats plus each dropped seat filled with the vote a D-vs-R
 //              contest there would have produced: the district's presidential margin (on the
 //              lines the race was run on) plus that year's average gap between the contested

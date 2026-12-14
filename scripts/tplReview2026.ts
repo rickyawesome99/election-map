@@ -83,7 +83,7 @@ const seats26: Seat26[] = parseCsv(read("data-entry/results_2026_seats.csv")).ma
   abbr: r.state,
   label: r.label,
   districtId: r.office === "house" ? String(parseInt(r.race_id, 10)) : undefined,
-  margin: Number(r.margin),
+  margin: Number(r.tpl_margin || r.margin),
   total: num(r.total_votes),
   eligible: r.contest === "contested" && r.dem_party === "D" && r.rep_party === "R" && num(r.total_votes) > 0 && num(r.dem_votes) > 0 && num(r.rep_votes) > 0,
   incumbent: r.rep_incumbent === "1" ? "R" : r.dem_incumbent === "1" ? "D" : "Open",

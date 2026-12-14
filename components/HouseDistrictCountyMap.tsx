@@ -11,7 +11,7 @@ import { useDesktopPointer } from "@/lib/useDesktopPointer";
 import PinnedMapCard, { PinnedCardClose, PinnedCardLink, pinFromEvent, type MapPin } from "@/components/maps/PinnedMapCard";
 import { useStaticJson } from "@/lib/useStaticJson";
 import { usePanZoom } from "@/lib/usePanZoom";
-import { BUBBLE_LAND, BUBBLE_LINE, bubbleColor, bubbleMaxNet, bubbleNetOf, bubbleMaxR, bubbleRadius, countyResultFill, countySides, type CountyMapEntry, type CountyMapResult } from "@/components/PastElectionCountyMap";
+import { BUBBLE_LAND, BUBBLE_LINE, bubbleColor, bubbleMaxNet, bubbleNetOf, bubbleMaxR, bubbleRadius, countyResultFill, countySides, countyStanding, type CountyMapEntry, type CountyMapResult } from "@/components/PastElectionCountyMap";
 import { isRealName } from "@/lib/personName";
 import CountyTooltip, { CountyCardClose, CountyCardLink, type CountyTooltipProps } from "@/components/CountyTooltip";
 import { countyDisplayName } from "@/lib/countyName";
@@ -199,6 +199,8 @@ export default function HouseDistrictCountyMap({
       kind: "result", title,
       dem: { name: sd.dem.name, link: isRealName(sd.dem.name), state: stateAbbr, party: sd.dem.party, pct: r.demPct, votes: r.demVotes },
       rep: { name: sd.rep.name, link: isRealName(sd.rep.name), state: stateAbbr, party: sd.rep.party, pct: r.repPct, votes: r.repVotes },
+      ...(r.third ? { third: r.third, lead: countyStanding(r, demParty, repParty) } : {}),
+      ...(r.field ? { field: r.field } : {}),
       margin: r.margin, totalVotes: r.totalVotes, reporting: r.reporting, projectedMargin: r.projectedMargin, remaining: r.remaining, voteLead: r.net != null,
     };
   };

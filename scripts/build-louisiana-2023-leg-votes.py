@@ -54,10 +54,23 @@ STATE_LEG_CSV = os.path.join(REPO, "data-entry", "state_leg.csv")
 LA_CSV = os.path.join(REPO, "data-entry", "louisiana_2023_legislature.csv")
 DISTRICTS_JSON = os.path.join(REPO, "data-entry", "state-leg-results", "LA-2023.json")
 
-ROUND = "primary"
-NOTE = ("October jungle primary (the round all voters cast in); unopposed seats are "
-        "declared elected with no vote printed, so the total sits below statewide turnout")
+NOTE = ("each seat's deciding round: the October jungle primary, or the November runoff where "
+        "the seat went to one (user decision 2026-12-13); unopposed seats are declared elected "
+        "with no vote printed, so the total sits below statewide turnout")
 SOURCE = "Louisiana SoS 2023 official results (per-district)"
+
+
+def decisive_rows():
+    """One row per contested seat: its runoff where it had one, else its primary. A race decided in
+    a runoff is counted on the runoff everywhere on the site (user decision 2026-12-13); the primary
+    rows of those seats stay in the input file."""
+    seats = {}
+    with open(LA_CSV, newline="", encoding="utf-8") as fh:
+        for r in csv.DictReader(fh):
+            key = (r["chamber"], r["district"])
+            if r["round"] == "runoff" or key not in seats:
+                seats[key] = r
+    return list(seats.values())
 
 
 def main():
@@ -73,15 +86,12 @@ def main():
         return
 
     agg = collections.defaultdict(collections.Counter)
-    with open(LA_CSV, newline="", encoding="utf-8") as fh:
-        for r in csv.DictReader(fh):
-            if r["round"] != ROUND:
-                continue
-            a = agg[r["chamber"]]
-            a["D"] += int(r["dem_votes"])
-            a["R"] += int(r["rep_votes"])
-            a["O"] += int(r["oth_votes"])
-            a["n"] += 1
+    for r in decisive_rows():
+        a = agg[r["chamber"]]
+        a["D"] += int(r["dem_votes"])
+        a["R"] += int(r["rep_votes"])
+        a["O"] += int(r["oth_votes"])
+        a["n"] += 1
 
     with open(STATE_LEG_CSV, newline="", encoding="utf-8") as fh:
         rows = list(csv.DictReader(fh))
@@ -119,19 +129,16 @@ def main():
 
 
 def write_districts():
-    """Emit the primary-round per-district rows as a Phase 3 state-leg-results file."""
+    """Emit each seat's deciding-round row as a Phase 3 state-leg-results file."""
     chambers = {}
-    with open(LA_CSV, newline="", encoding="utf-8") as fh:
-        for r in csv.DictReader(fh):
-            if r["round"] != ROUND:
-                continue
-            ch = chambers.setdefault(r["chamber"].lower(), {})
-            ch[r["district"]] = {
-                "demVotes": int(r["dem_votes"]),
-                "repVotes": int(r["rep_votes"]),
-                "othVotes": int(r["oth_votes"]),
-                "totalVotes": int(r["total_votes"]),
-            }
+    for r in decisive_rows():
+        ch = chambers.setdefault(r["chamber"].lower(), {})
+        ch[r["district"]] = {
+            "demVotes": int(r["dem_votes"]),
+            "repVotes": int(r["rep_votes"]),
+            "othVotes": int(r["oth_votes"]),
+            "totalVotes": int(r["total_votes"]),
+        }
 
     out = {
         chamber: {"source": SOURCE, "note": NOTE, "districts": districts}

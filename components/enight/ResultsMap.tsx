@@ -6,7 +6,7 @@ import { filterMapZoomEvent } from "@/lib/mapZoom";
 import Geographies from "@/components/maps/Geographies";
 import { FlipPatternDefs, flipFill } from "@/components/FlipStripes";
 import { useSiteTheme, type Theme } from "@/components/ForecastMap";
-import { getRaceColor } from "@/lib/colorScale";
+import { getRaceColor, getIndColor } from "@/lib/colorScale";
 import { settledParty } from "@/lib/resultsNeedle";
 import { isCongressionalDistrictGeoid } from "@/lib/congressionalDistricts";
 import { fmtInt, fmtMargin, marginSideColor, partyColor, fmtCall, callSideColor } from "@/lib/resultsFormat";
@@ -59,7 +59,9 @@ function fillFor(row: ResultsRow, mode: MapMode): string | null {
     return proj.currentMargin == null ? null : getRaceColor(proj.currentMargin > 0 ? 10 : -10);
   }
   const m = mode === "current" ? proj.currentMargin : proj.margin;
-  return m == null ? null : getRaceColor(m);
+  if (m == null) return null;
+  // An independent ahead takes the grey independent scale, not the slot's red or blue.
+  return (m > 0 ? prior.rep.party : prior.dem.party) === "I" ? getIndColor(m) : getRaceColor(m);
 }
 
 const isCalledFlip = (row: ResultsRow) => row.proj.locked && !!row.proj.winner && !!row.prior.seatParty && row.proj.winner !== row.prior.seatParty;

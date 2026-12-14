@@ -20,11 +20,6 @@ const partyColor = (p: RaceResult2026["candidates"][number]["party"]) => (p === 
  *  ("R+6.9"), or their surname when both lead candidates share a party (a top-two final). "EVEN" only
  *  on equal counts; null with one candidate or no count. */
 function leadMargin(r: RaceResult2026): { label: string; color: string } | null {
-  // Alaska's ranked-choice count pools a party's candidates, so its margin is the slots' blocs.
-  if (r.rcv && (r.bloc.dem || r.bloc.rep) && r.slotMargin != null && r.slotMargin !== 0) {
-    const p = r.slotMargin > 0 ? r.repParty : r.demParty;
-    return { label: `${p}+${Math.abs(r.slotMargin).toFixed(1)}`, color: partyColor(p) };
-  }
   const [a, b] = r.candidates;
   if (!a || !b || r.total <= 0) return null;
   const pts = ((a.votes - b.votes) / r.total) * 100;
@@ -58,9 +53,10 @@ export function ElectionResultFootnote({ r, house = false }: { r: RaceResult2026
     <p className="mt-3 text-[11px]" style={{ color: "var(--app-text-very-muted)" }}>
       {r.total <= 0
         ? "The only candidate on the ballot; the state prints no count for an unopposed race."
-        : <>Votes counted as of {fmtDate(r.asOf)}{house ? ", by the district's part of each county" : ", by county"}, from {r.source === "official" ? "the state election office's count." : r.source === "ap" ? "The Associated Press's count of the state's results." : <>the <a href="https://civicapi.org" className="underline underline-offset-2" target="_blank" rel="noreferrer">civicAPI</a> feed.</>}</>}
+        : <>Votes counted as of {fmtDate(r.asOf)}{house ? ", by the district's part of each county" : ", by county"}, from {r.source === "official" || r.source === "runoff" ? "the state election office's count." : r.source === "ap" ? "The Associated Press's count of the state's results." : <>the <a href="https://civicapi.org" className="underline underline-offset-2" target="_blank" rel="noreferrer">civicAPI</a> feed.</>}</>}
       {r.total > 0 ? blocNote : ""}
-      {r.runoff && r.runoff.length === 2 ? ` These are the November 3 all-party round's votes. ${r.runoff[0].name} won the December 12 runoff over ${r.runoff[1].name}, ${fmtInt(r.runoff[0].votes)} to ${fmtInt(r.runoff[1].votes)}.` : ""}
+      {r.partyMargin != null && r.partyMargin !== 0 ? ` The margin is the leader over the runner-up. Party against party, with every ${r.partyMargin > 0 ? "Democratic" : "Republican"} candidate counted against every ${r.partyMargin > 0 ? "Republican" : "Democratic"} one, the vote was ${r.partyMargin > 0 ? "R" : "D"}+${Math.abs(r.partyMargin).toFixed(1)}, which is the figure TPL reads.` : ""}
+      {r.runoff ? ` These are the December 12 runoff's votes${r.runoff.firstRound.length >= 2 ? `; ${r.runoff.firstRound[0].name} (${fmtInt(r.runoff.firstRound[0].votes)}) and ${r.runoff.firstRound[1].name} (${fmtInt(r.runoff.firstRound[1].votes)}) led the November 3 all-party round, which the full results page shows` : ""}.` : ""}
       {r.called && !resultCalled(r) ? ` The seat is called for the ${r.winnerParty === "R" ? "Republicans" : "Democrats"}; the race between the two finalists is not.` : ""}{" "}
       <Link href="/overview" className="underline underline-offset-2" prefetch={false}>All results</Link>.
     </p>
@@ -113,7 +109,7 @@ export function raceMapProps(
     rep: { name: r.repName, party: r.repParty },
     counties: r.counties.map((c) => ({
       fips: c.fips, name: c.name,
-      result: { demVotes: c.result.demVotes, repVotes: c.result.repVotes, totalVotes: c.result.totalVotes, demPct: c.result.demPct, repPct: c.result.repPct, margin: c.result.margin },
+      result: { demVotes: c.result.demVotes, repVotes: c.result.repVotes, totalVotes: c.result.totalVotes, demPct: c.result.demPct, repPct: c.result.repPct, margin: c.result.margin, ...(c.result.third ? { third: c.result.third } : {}) },
       prevMargin: baseline?.margins[c.fips] ?? null,
     })),
     previous: baseline?.previous ?? null,

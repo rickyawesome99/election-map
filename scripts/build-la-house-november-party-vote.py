@@ -10,6 +10,11 @@ party (or the December runoff). The adjusted House vote and the State TPL House 
 split of the November electorate instead (user decision 2026-11-24), so they read this file.
 A seat decided without an election (LA-04 2022, one candidate filed) has no row.
 
+A seat that went to a December runoff has no row either (user decision 2026-12-13: a race decided
+in a runoff is counted on its runoff, in the popular vote and in TPL). Those seats fall back to
+house_past_results.csv, which stores the runoff. The November round of each is kept for the past
+election pages by scripts/build-first-round-results.py.
+
 Writes data-entry/la_house_november_party_vote.csv and data/laHouseNovemberPartyVote.ts.
 Run from project root:  python3 scripts/build-la-house-november-party-vote.py
 """
@@ -19,6 +24,8 @@ import openpyxl
 ROOT = os.path.join(os.path.dirname(__file__), "..")
 CACHE = os.path.join(ROOT, "data-entry/la-sos-results")
 NOVEMBER = {2012: "20121106.xlsx", 2014: "20141104.xlsx", 2016: "20161108.xlsx", 2018: "20181106.xlsx", 2020: "20201103.xlsx", 2022: "20221108.xlsx", 2024: "../la_2024_official_results.xlsx"}
+# Decided in a December runoff: counted on the runoff, so left out of this file.
+RUNOFFS = {(2012, 3), (2014, 5), (2014, 6), (2016, 3), (2016, 4), (2020, 5)}
 PARTY_RE = re.compile(r"\(([A-Z/]+)\)\s*$")
 
 
@@ -45,6 +52,8 @@ def parse(path, year):
         d = sum(v for v, p in zip(votes, parties) if p == "DEM")
         g = sum(v for v, p in zip(votes, parties) if p == "REP")
         n = int(m.group(1))
+        if (year, n) in RUNOFFS:
+            continue
         out.append(dict(year=year, district_id=2200 + n, district_name=f"LA-{n:02d}", dem_votes=d, rep_votes=g, total_votes=sum(votes),
                         dem_candidates=parties.count("DEM"), rep_candidates=parties.count("REP"), other_candidates=len(parties) - parties.count("DEM") - parties.count("REP")))
     return out

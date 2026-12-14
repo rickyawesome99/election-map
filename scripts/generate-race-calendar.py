@@ -55,6 +55,9 @@ RUNOFF_GOVERNOR = {
     ("LA", 2019),  # Edwards def. Rispone, Nov 16 2019 runoff
 }
 RUNOFF_HOUSE = {
+    ("LA-03", 2012),  # Boustany def. Landry (both R), Dec 8 2012 runoff
+    ("LA-05", 2014),  # Abraham def. Mayo, Dec 6 2014 runoff
+    ("LA-06", 2014),  # Graves def. Edwards, Dec 6 2014 runoff
     ("LA-03", 2016),  # Higgins def. Angelle (both R), Dec 10 2016 runoff
     ("LA-04", 2016),  # Johnson def. Jones, Dec 10 2016 runoff
     ("LA-05", 2020),  # Letlow def. Harris (both R), Dec 5 2020 runoff

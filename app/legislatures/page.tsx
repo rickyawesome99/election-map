@@ -126,6 +126,7 @@ export default function LegislaturesPage() {
               total={res.seats}
               flips={{ toD: res.flipD, toR: res.flipR }}
               mark={{ at: 0.5, label: `half of ${res.seats.toLocaleString()}` }}
+              votes={res.rawVotes > 0 ? { dem: res.rawDem, rep: res.rawRep } : undefined}
               stats={[
                 flipsStat("Seat flips", res.flipD, res.flipR, res.gainI ? ` · ${res.gainI} to an independent` : null),
                 voteStat("Popular vote", res.rawVotes > 0 ? ((res.rawRep - res.rawDem) / res.rawVotes) * 100 : null, `${(res.rawVotes / 1e6).toFixed(1)} million votes`),

@@ -373,6 +373,37 @@ def main():
         filled[k[1]] += 1
     log(f"AP fill-in (unofficial): {sum(filled.values())} races: " + " ".join(f"{st} {n}" for st, n in sorted(filled.items())))
 
+    # Runoffs (user decision 2026-12-13: a race decided in a runoff is counted on its runoff). The
+    # race keeps its names, parties (unless the file's `party` column gives one) and incumbency from the first round; its votes, county rows and
+    # winner become the runoff's, from data-entry/results_2026_state_leg_runoffs.csv (state election
+    # offices' official runoff counts, entered by hand). The first round's precinct rows are dropped.
+    ran = defaultdict(list)
+    with (ENTRY / "results_2026_state_leg_runoffs.csv").open() as f:
+        for r in csv.DictReader(f):
+            ran[(r["office"], r["state"], r["seat"], int(r["special"]))].append(r)
+    for k, rows in ran.items():
+        if k not in chosen:
+            log(f"runoff {k}: race not in the build; skipped")
+            continue
+        race, src, meta, fetched = chosen[k]
+        unknown = {r["candidate"] for r in rows} - set(race.state)
+        if unknown:
+            raise SystemExit(f"runoff {k}: {sorted(unknown)} not among the first round's candidates {sorted(race.state)}")
+        first = dict(race.state)
+        race.state, race.county, race.precinct = defaultdict(int), defaultdict(int), defaultdict(int)
+        for r in rows:
+            race.state[r["candidate"]] += int(r["votes"])
+            race.county[(r["county_fips"], r["candidate"])] += int(r["votes"])
+            race.winner[r["candidate"]] = r["winner"]
+            # `party`: a known affiliation for a candidate the ballot lists without one (Mississippi's
+            # special elections print no party). User decision 2026-12-14, from each candidate's own
+            # record: Cheatham and Lott (HD-70) Democrats, Sullivan (HD-77) Republican.
+            if r.get("party"):
+                race.party[r["candidate"]] = r["party"]
+        src = {"kind": "direct", "source": f"{rows[0]['source']} ({rows[0]['runoff_date']} runoff)", "url": rows[0]["source_url"]}
+        chosen[k] = (race, src, meta, rows[0]["runoff_date"])
+        log(f"runoff {k}: {dict(race.state)} replaces the first round {first}")
+
     races, cands, counties = [], [], []
     precincts = defaultdict(list)
     tmpl = {}

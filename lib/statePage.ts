@@ -15,7 +15,7 @@ import { forecastRace, projectChamberPopularVote, type ForecastedRace } from "@/
 import { calculateStateModel, getTplFit, type YearAggregation } from "@/lib/tplCompute";
 import { redistrictingByState, type RedistrictEvent } from "@/lib/redistrictingCalendar";
 import { countyTplForState } from "@/lib/countyTpl";
-import { housePastElectionHrefs, pastElectionHref } from "@/lib/pastElections";
+import { housePastElectionHrefs, pastElectionHref, retiredHouseDistricts } from "@/lib/pastElections";
 import { currentChamberSeats, latestChamberSeats } from "@/lib/stateLegSeats";
 import { chamberSummary } from "@/lib/stateLegChamberSummary";
 import { fieldPersons, projectedNomineeShare, projectedSeats, type ProjectedSeat } from "@/lib/stateLegAtlas";
@@ -219,7 +219,7 @@ export type RedistrictingYear = {
   /** What was redrawn that year (congressional and legislative), from the redistricting calendar. */
   events: RedistrictEvent[];
   /** Each House district whose lines changed, with the editorial description and PVI before/after. */
-  districts: { id: string; name: string; href: string; description: string; pviOld: number | null; pviNew: number | null }[];
+  districts: { id: string; name: string; href: string; description: string; pviOld: number | null; pviNew: number | null; eliminated?: boolean }[];
 };
 
 export type StatePageData = {
@@ -444,7 +444,7 @@ function raceOutcome(office: RaceResult2026["office"], race: ForecastedRace): Ba
     incumbent: !!c.incumbent || known.some((k) => k!.incumbent && k!.name === c.name),
     photo: candidatePhoto(c.name, race.state) ?? candidatePhoto(known.find((k) => k!.party === c.party)?.name ?? "", race.state),
   });
-  // Alaska's ranked-choice count is party against party, as its race page reads it.
+  // Alaska: the slots' saved votes (the ranked-choice final round, or the leader over the runner-up).
   const margin = !l || r.total <= 0 ? null : r.rcv && r.slotMargin != null ? Math.abs(r.slotMargin) : ((w.votes - l.votes) / r.total) * 100;
   const party = (r.winnerParty ?? w.party) as BallotOutcome["party"];
   return {
@@ -752,6 +752,20 @@ export function buildStatePage(state: StateInfo): StatePageData {
       list.push({ id: geoid, name, href: nameOf.has(geoid) ? `/house/${name.toLowerCase()}` : "", description: e.description, pviOld: e.pviOld ?? null, pviNew: e.pviNew ?? null });
       byYear.set(e.year, list);
     }
+  }
+  // Districts the redraw did away with (CA-53, IL-18…): an entry in the year they disappeared,
+  // linking to their last election.
+  for (const d of retiredHouseDistricts(abbr)) {
+    if (d.goneFrom < 2016) continue;
+    const winner = d.lastWinner && d.lastWinnerParty && d.lastMargin != null
+      ? ` ${d.lastWinner} (${d.lastWinnerParty}) won its last race, in ${d.lastYear}, by ${d.lastMargin.toFixed(1)} points.`
+      : ` It was last on the ballot in ${d.lastYear}.`;
+    const why = d.lostSeat
+      ? `Eliminated: ${state.name} lost a House seat after the ${d.goneFrom - 2} census, so the ${d.goneFrom} map has no ${d.name}.`
+      : `Eliminated in the ${d.goneFrom} redraw.`;
+    const list = byYear.get(d.goneFrom) ?? [];
+    list.push({ id: d.geoid, name: d.name, href: d.lastHref ?? "", description: why + winner, pviOld: null, pviNew: null, eliminated: true });
+    byYear.set(d.goneFrom, list);
   }
   const calendarYears = Object.keys(redistrictingByState[abbr] ?? {}).map(Number).filter((y) => y >= 2016);
   const redistricting: RedistrictingYear[] = [...new Set([...byYear.keys(), ...calendarYears])]

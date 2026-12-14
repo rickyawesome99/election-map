@@ -49,7 +49,7 @@ export type SeatSplit = { dem: number; rep: number; oth: number };
 /** A national vote margin, R-positive points of all votes cast. */
 export type ChamberPopularVote = {
   /** Every candidate's votes under their own party label, summed over the races on the ballot. */
-  raw: { margin: number; votes: number; races: number; prev: number | null };
+  raw: { margin: number; votes: number; dem: number; rep: number; races: number; prev: number | null };
   /** The same vote made comparable seat to seat; null when no race needed adjusting. */
   adjusted: { margin: number; prev: number | null; note: string } | null;
 };

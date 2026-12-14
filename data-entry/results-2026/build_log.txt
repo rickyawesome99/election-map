@@ -1,4 +1,4 @@
-built 2026-12-13T22:29:48Z
+built 2026-12-14T04:44:30Z
 civicAPI: 5166 races from 5166 payloads; 0 skipped
 AL: 149 races from Alabama Secretary of State
 AZ: 70 races from Arizona Secretary of State
@@ -25,9 +25,14 @@ VT: 127 races from Vermont Secretary of State
 WA: 132 races from Washington Secretary of State
 WY: 82 races from Wyoming Secretary of State
 AP fill-in (unofficial): 794 races: AK 50 AR 1 CA 4 KS 75 KY 61 LA 1 MI 43 MO 12 NH 227 NV 27 NY 127 OH 105 OR 36 PA 1 TN 2 TX 15 WI 5 WV 2
+runoff ('state_house', 'GA', '151', 0): {'Mike Cheokas': 5035, 'Ethan Wolfe': 3918} replaces the first round {'Mike Cheokas': 9403, 'Ethan Wolfe': 8022, 'Travis Lockhart': 2212}
+runoff ('state_house', 'MS', '70', 1): {'Marcus A. Cheatham': 1156, 'James Lott III': 1088} replaces the first round {'Marcus A. Cheatham': 3427, 'James Lott III': 2432, 'Imelda A. Brown': 1823}
+runoff ('state_house', 'MS', '77', 1): {'Melissa C Sullivan': 2133, 'Christopher "Chris" Dunn': 1143} replaces the first round {'Melissa C Sullivan': 3364, 'Christopher "Chris" Dunn': 2758, 'Dianne McNair Gaddis': 1498, 'Craig T. Williams': 752}
+runoff ('house', 'LA', '5', 0): {'Patricia "Pat" Moore': 60718, 'Gabe Firment': 83499} replaces the first round {'Patricia "Pat" Moore': 40786, 'Gabe Firment': 39126, 'Misti Cordell': 33371, 'Michael Echols': 32905, 'Stewart Cathey, Jr.': 28168, 'Antonio Wilson': 27373, 'Dan McKay': 16051, 'Austin Magee': 7910, 'Oscar "Omar" Dantzler': 2233}
+runoff ('house', 'LA', '6', 0): {'Chauna Banks': 62091, 'Blake Miguez': 80132} replaces the first round {'Chauna Banks': 51004, 'Blake Miguez': 50376, 'Rick Edmonds': 49420, 'Lindsay Garcia': 33632, 'Stephen Wagley': 28239, 'Patrick "Pat" Forbes': 23869, 'Larry Davis': 11388, 'Monique Appeaning': 8139, 'Rufus Craig': 3478, 'Michael Mebruer': 3167}
 not on the ballot (unopposed, AP roster names only): 115
 coverage: 6262 of 6262 expected races have results
-direct vs civicAPI: 146 races differ by over 0.5%
+direct vs civicAPI: 147 races differ by over 0.5%
   ME-H-71 ME House District 71: direct 3,385 vs civicAPI 2 (+169150.0%)
   ME-H-66 ME House District 66: direct 3,370 vs civicAPI 4 (+84150.0%)
   ME-H-87 ME House District 87: direct 3,216 vs civicAPI 4 (+80300.0%)
@@ -59,6 +64,7 @@ direct vs civicAPI: 146 races differ by over 0.5%
   ME-S-28 ME Senate District 28: direct 17,819 vs civicAPI 293 (+5981.57%)
   ME-H-117 ME House District 117: direct 3,835 vs civicAPI 78 (+4816.667%)
   ME-H-14 ME House District 14: direct 4,653 vs civicAPI 98 (+4647.959%)
+  GA-H-151 GA House District 151: direct 8,953 vs civicAPI 19,637 (-54.407%)
   ME-H-74 ME House District 74: direct 4,884 vs civicAPI 3,472 (+40.668%)
   ME-H-48 ME House District 48: direct 5,711 vs civicAPI 4,514 (+26.518%)
   ME-H-119 ME House District 119: direct 5,741 vs civicAPI 7,680 (-25.247%)
@@ -67,8 +73,10 @@ direct vs civicAPI: 146 races differ by over 0.5%
   2502 MA-02: direct 239,754 vs civicAPI 198,782 (+20.612%)
   ME-S-26 ME Senate District 26: direct 21,289 vs civicAPI 17,891 (+18.993%)
   ME-H-45 ME House District 45: direct 4,651 vs civicAPI 3,940 (+18.046%)
-  ME-H-72 ME House District 72: direct 4,234 vs civicAPI 3,653 (+15.905%)
-vs AP state-leg snapshot (2026-11-12): 10 races differ by over 1%
+vs AP state-leg snapshot (2026-11-12): 13 races differ by over 1%
+  MS-H-70-SP: Mississippi Secretary of State (2026-12-01 runoff) 2,244 vs AP 7,682 (-70.789%)
+  MS-H-77-SP: Mississippi Secretary of State (2026-12-01 runoff) 3,276 vs AP 8,372 (-60.87%)
+  GA-H-151: Georgia Secretary of State (2026-12-01 runoff) 8,953 vs AP 19,637 (-54.407%)
   MO-H-146: civicAPI 15,570 vs AP 14,088 (+10.52%)
   GA-H-39: Georgia Secretary of State 19,717 vs AP 21,634 (-8.861%)
   GA-H-137: Georgia Secretary of State 17,292 vs AP 18,801 (-8.026%)

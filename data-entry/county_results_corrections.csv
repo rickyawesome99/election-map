@@ -51,3 +51,5 @@ county_senate_special_results_2020.csv,GA,13069,total,13129,13219,source total c
 county_senate_special_results_2020.csv,GA,13133,total,11247,10613,source total contradicts its percentages; votes sum to 10613
 county_senate_special_results_2024.csv,NE,31007,total,372,382,source total contradicts its percentages; votes sum to 382
 county_senate_special_results_2024.csv,NE,31155,total,4321,13321,source total contradicts its percentages; votes sum to 13321
+county_house_results_2016.csv,MS,28111,gop,337,3762,precinct file swapped Palazzo (R) and O'Hara (Reform) in Perry County; district now sums to the certified 181323
+county_house_results_2016.csv,MS,28111,oth,3907,482,same swap: other is O'Hara 337 + McCluskey 145

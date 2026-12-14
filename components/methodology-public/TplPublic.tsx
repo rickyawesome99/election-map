@@ -177,7 +177,7 @@ export function LegTplPublic() {
           { q: "Statewide races", a: "For U.S. Senate and governor, the district's own margin, with the incumbent and the money of the statewide race taken out, as for a county. A race without a Democrat against a Republican is filled in from the district's presidential vote." },
           { q: "U.S. House and legislative races", a: "Often only part of a district had a Democrat against a Republican. That part counts as voted; the rest is filled in from its own presidential vote. Both have the sitting member's advantage and the money gap taken out, race by race, for each race's share of the district's votes." },
           { q: "Popular local candidates", a: "A legislative or House result that runs far from the district's statewide results, like a long-serving member holding a seat their party usually loses, is turned down rather than taken at face value." },
-          { q: "Alaska", a: "Ranked-choice races count their final round, rebuilt from the state's ballot records." },
+          { q: "Alaska", a: "Ranked-choice races are shown on their final round, rebuilt from the state's ballot records. In federal and governor races the lean reads the first choices instead, every Republican candidate against every Democratic one, because the lean measures the party split." },
           { q: "Does it include 2026?", a: "Yes, for states whose 2026 results have been published precinct by precinct; others fill in as they certify." },
         ]} />
       </Chapter>

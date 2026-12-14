@@ -2,6 +2,7 @@ import "server-only";
 
 import countyPlaces from "@/data/countyPlaces.json";
 import countyAreaType from "@/data/countyAreaType.json";
+import countyNotes from "@/data/countyNotes.json";
 import { countyPresidentialData } from "@/data/countyPresidentialData";
 import { countyDemographics } from "@/data/countyDemographics";
 import { countyDisplayName } from "@/lib/countyName";
@@ -16,14 +17,17 @@ import { FIPS_TO_STATE } from "@/lib/fips";
  *
  * The geography comes from data/countyPlaces.json (scripts/build-county-places.py) and the county
  * type from data/countyAreaType.json; the vote figures are read from the presidential county
- * results here, so the text follows the data and is never stored. LEAD_OVERRIDES replaces the
- * first sentence where the rule reads wrong.
+ * results here, so the text follows the data and is never stored. Between the two sits an optional
+ * hand-written note (data-entry/county-notes/, `npm run county-notes`) on what the county is known for.
+ * LEAD_OVERRIDES replaces the first sentence where the rule reads wrong.
  */
 
 type Places = { places?: string[]; metro?: string; dir?: string; core?: boolean; self?: boolean; region?: string };
 
 const PLACES = countyPlaces as Record<string, Places>;
 const TYPE_OF = countyAreaType as Record<string, number>;
+/** The hand-written sentence on what the county is known for (scripts/build-county-notes.py). */
+const NOTES = countyNotes as Record<string, string>;
 const TYPE_WORDS = ["urban", "suburban", "exurban", "rural"] as const;
 
 /** A county holding its metro's main city, but not dense enough to be "urban", is named by size. */
@@ -137,9 +141,25 @@ function politics(fips: string): string {
   return `${text}.`;
 }
 
+/** The hand-written note. Where it opens by naming a city the first sentence has just listed
+ * ("Casper, an oil city."), the name is dropped: "An oil city." */
+function note(fips: string): string {
+  const text = NOTES[fips];
+  if (!text) return "";
+  for (const place of PLACES[fips]?.places ?? []) {
+    for (const sep of [", ", "; "]) {
+      if (text.startsWith(place + sep)) {
+        const rest = text.slice(place.length + sep.length);
+        return rest[0].toUpperCase() + rest.slice(1);
+      }
+    }
+  }
+  return text;
+}
+
 /** The description for one county, or null when the county is not on the site. */
 export function countyDescription(fips: string): string | null {
   const county = countyPresidentialData[fips];
   if (!county) return null;
-  return [lead(fips, county.countyName), politics(fips)].filter(Boolean).join(" ");
+  return [lead(fips, county.countyName), note(fips), politics(fips)].filter(Boolean).join(" ");
 }

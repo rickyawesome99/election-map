@@ -139,11 +139,23 @@ export const SOURCE_GROUPS: SourceGroup[] = [
         uses: [{ data: "ME-02 2018 final ranked-choice round by county", where: "scripts/fill-county-house-2018-me-cd2-rcv.py" }],
       },
       {
+        name: "OpenElections — Georgia January 5, 2021 runoff, precinct file", url: "https://github.com/openelections/openelections-data-ga/blob/master/2021/20210105__ga__runoff.csv", kind: "project",
+        uses: [{ data: "Georgia's 2020 special Senate runoff (Warnock–Loeffler) by county, 155 of 159 counties; the other four keep Wikipedia's rows", where: "scripts/patch-county-senate-2020-special-ga.py → data-entry/county_senate_special_results_2020.csv" }],
+        note: "Replaced Wikipedia's by-county table, which was wrong in 43 counties. The patched file sums to the certified statewide count.",
+      },
+      {
+        name: "Georgia and Mississippi Secretaries of State — December 1, 2026 runoffs", url: "https://results.sos.ga.gov/cdn/results/Georgia/export-12012026GeneralElectionRunoff.json", kind: "official",
+        uses: [{ data: "Georgia House District 151 by county; Mississippi House Districts 70 and 77 (special) by county, read from the counties' signed recapitulation sheets", where: "data-entry/results_2026_state_leg_runoffs.csv · scripts/results_2026/build.py" }],
+      },
+      {
         name: "Louisiana Secretary of State — official parish results", url: "https://voterportal.sos.la.gov/graphical", kind: "official",
         uses: [
           { data: "2024 House by parish (replaces MEDSL, which omits early voting)", where: "data-entry/la_2024_official_results.xlsx · scripts/patch-county-house-2024-la-official.py" },
           { data: "Runoff results by parish: Senate 2016, House 2016 and 2020, Governor 2019 and 2023 (supplied by hand)", where: "scripts/patch-county-*-la.py" },
           { data: "House November all-party primaries 2012–2024: every Democratic and every Republican candidate's votes by district", where: "data-entry/la-sos-results/ · scripts/build-la-house-november-party-vote.py → data/laHouseNovemberPartyVote.ts" },
+          { data: "First rounds of the races decided in a runoff, every candidate by parish: Senate 2014 and 2016, governor 2015 and 2019, House LA-03 2012, LA-05 and LA-06 2014, LA-03 and LA-04 2016, LA-05 2020, LA-05 and LA-06 2026", where: "data-entry/la-sos-results/ · scripts/build-first-round-results.py → data/firstRoundResults.json" },
+          { data: "December 12, 2026 House runoffs (LA-05, LA-06) by parish, unofficial when read 2026-12-13", where: "data-entry/results_2026_runoffs.csv, data-entry/results_2026_state_leg_runoffs.csv" },
+          { data: "Legislature 2019 and 2023: the November runoff's two finalists and their votes, 49 seats", where: "data-entry/la-sos-results/20191116.xlsx, 20231118.xlsx · scripts/patch-louisiana-leg-runoffs.py" },
         ],
         note: "The portal is a JavaScript app with no fetchable data; these figures were exported or transcribed by hand. The 2012, 2014 and 2015 workbooks also supply the parish returns of six statewide offices and the 2015 legislative elections.",
       },

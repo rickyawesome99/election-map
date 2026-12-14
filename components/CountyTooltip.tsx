@@ -1,5 +1,6 @@
+import { getIndColor } from "@/lib/colorScale";
 import Link from "next/link";
-import type { ReactNode, Ref } from "react";
+import { Fragment, type ReactNode, type Ref } from "react";
 import { lastName } from "@/lib/personName";
 import { inColor, inState } from "@/lib/resultsFormat";
 import CandidateLink from "@/components/CandidateLink";
@@ -37,12 +38,15 @@ type Party = "D" | "R" | "I";
  *  the candidate page (off for party words like "Democrat"). */
 export type CountyTooltipSide = { name: string; party: Party; pct: number; votes: number | null; link?: boolean; /** The race's state, for the candidate link (two candidates can share a name). */ state?: string; /** A short tag after the name, e.g. "Inc." (the forecast map's cards). */ note?: string; /** Marks the name with "*" (past results). */ incumbent?: boolean };
 
+/** One candidate of a multi-candidate round: `tag` is the party letter as printed ("D", "R", "L"); `party` picks the colour. */
+export type CountyTooltipFieldRow = { name: string; tag: string; party: Party; pct: number; votes: number };
+
 type Base = {
   title: string; subtitle?: string; boxRef?: Ref<HTMLDivElement>; className?: string;
   variant?: "tooltip" | "pinned" | "card" | "panel"; size?: "compact" | "wide" | "small"; aside?: ReactNode; footer?: ReactNode;
 };
 export type CountyTooltipProps = Base & (
-  | { kind: "result"; dem: CountyTooltipSide; rep: CountyTooltipSide; /** R-positive. */ margin: number; totalVotes: number | null; /** How much of the county is counted, e.g. "50% in" (the Results page); upper right. */ reporting?: string; /** The Results page's projected final margin, R-positive: shown beside a smaller counted margin. */ projectedMargin?: number; /** The Results page's vote still to count: votes left, the net votes they carry and the net votes counted so far, both R-positive. */ remaining?: { votes: number; net: number; current: number }; /** Headline the lead in votes ("R+5,209") instead of the margin: a bubbles map, whose circles are that lead. */ voteLead?: boolean }
+  | { kind: "result"; /** A first round with a field of candidates: these rows replace the two sides in the list (most votes first); the headline and bar stay the two sides, which are then party totals. */ field?: CountyTooltipFieldRow[]; dem: CountyTooltipSide; rep: CountyTooltipSide; /** R-positive. */ margin: number; totalVotes: number | null; /** How much of the county is counted, e.g. "50% in" (the Results page); upper right. */ reporting?: string; /** The Results page's projected final margin, R-positive: shown beside a smaller counted margin. */ projectedMargin?: number; /** The Results page's vote still to count: votes left, the net votes they carry and the net votes counted so far, both R-positive. */ remaining?: { votes: number; net: number; current: number }; /** Headline the lead in votes ("R+5,209") instead of the margin: a bubbles map, whose circles are that lead. */ voteLead?: boolean; /** A candidate outside the two sides who finished first or second here: gets a row of their own. */ third?: { name: string; tag: string; votes: number; pct: number }; /** With `third`: first place less second place, which the headline shows in place of `margin`. */ lead?: { party: Party; letter: string; size: number } }
   | { kind: "tpl"; /** R-positive; null when the county has none. */ tpl: number | null; votes: number | null }
   | { kind: "message"; /** A name headline gets its party letter after it, "(D)", so the party never rests on colour alone; `tag: false` for a headline that is not a person ("Uncontested"). */ headline?: { text: string; party: Party; tag?: boolean }; message?: string }
   /** One figure with its label (the turnout map, the TPL hub map): the value as the serif headline, the metric name under it, and an optional note with the numbers behind it. With no note the box shrinks to fit. */
@@ -56,6 +60,8 @@ const partyText = (p: Party) => (p === "R" ? "var(--party-rep)" : p === "I" ? "v
 const partyTag = (name: string, p: Party) => (/democrat|republican|independent/i.test(name) ? "" : `(${p})`);
 const partyFill = (p: Party) => (p === "R" ? "var(--party-rep-fill)" : p === "I" ? "var(--party-ind-fill)" : "var(--party-dem-fill)");
 const fmtInt = (n: number) => n.toLocaleString("en-US");
+/** A third candidate's colour: their party's when the tag is D or R, else the independent's. */
+const thirdParty = (tag: string): Party => (tag === "D" || tag === "R" ? tag : "I");
 
 // "24% in" in its counted color (0% grey, partial amber, 100% green with a check); other text as is.
 function ReportingText({ reporting }: { reporting: string }) {
@@ -74,7 +80,8 @@ function signed(margin: number, demParty: Party, repParty: Party, lean = false):
 }
 
 /** The headline of a result card: the margin, or with `voteLead` and both counts the lead in votes, party-signed the same way. */
-function resultFigure(p: { margin: number; voteLead?: boolean; dem: CountyTooltipSide; rep: CountyTooltipSide }): { text: string; color: string } {
+function resultFigure(p: { margin: number; voteLead?: boolean; dem: CountyTooltipSide; rep: CountyTooltipSide; lead?: { party: Party; letter: string; size: number } }): { text: string; color: string } {
+  if (p.lead && !p.voteLead) return p.lead.size === 0 ? { text: "EVEN", color: "var(--app-text-primary)" } : { text: `${p.lead.letter}+${p.lead.size.toFixed(1)}`, color: partyText(p.lead.party) };
   if (!p.voteLead || p.dem.votes == null || p.rep.votes == null) return signed(p.margin, p.dem.party, p.rep.party);
   const lead = p.rep.votes - p.dem.votes;
   if (lead === 0) return { text: "EVEN", color: "var(--app-text-primary)" };
@@ -82,9 +89,9 @@ function resultFigure(p: { margin: number; voteLead?: boolean; dem: CountyToolti
   return { text: `${party}+${fmtInt(Math.abs(lead))}`, color: partyText(party) };
 }
 
-function otherShare(dem: CountyTooltipSide, rep: CountyTooltipSide, totalVotes: number | null) {
-  const pct = Math.max(0, 100 - dem.pct - rep.pct);
-  const votes = totalVotes != null && dem.votes != null && rep.votes != null ? Math.max(0, totalVotes - dem.votes - rep.votes) : null;
+function otherShare(dem: CountyTooltipSide, rep: CountyTooltipSide, totalVotes: number | null, third?: { votes: number; pct: number }) {
+  const pct = Math.max(0, 100 - dem.pct - rep.pct - (third?.pct ?? 0));
+  const votes = totalVotes != null && dem.votes != null && rep.votes != null ? Math.max(0, totalVotes - dem.votes - rep.votes - (third?.votes ?? 0)) : null;
   return { pct, votes, show: pct >= 0.05 || (votes ?? 0) > 0 };
 }
 
@@ -149,7 +156,7 @@ export default function CountyTooltip(props: CountyTooltipProps) {
   } else {
     const { dem, rep, totalVotes } = props;
     const fig = resultFigure(props);
-    const other = otherShare(dem, rep, totalVotes);
+    const other = otherShare(dem, rep, totalVotes, props.third);
     // Projections (the forecast map) carry no vote counts, so the votes column drops out.
     const showVotes = dem.votes != null || rep.votes != null || totalVotes != null;
     const projected = props.projectedMargin != null ? signed(props.projectedMargin, dem.party, rep.party) : null;
@@ -206,15 +213,26 @@ export default function CountyTooltip(props: CountyTooltipProps) {
             </div>
             <div className={`${isCard ? "mt-1.5 h-1" : "mt-2 h-1.5"} flex overflow-hidden rounded-full`} style={{ background: "var(--app-tab-bg)" }}>
               <i style={{ width: `${dem.pct}%`, background: partyFill(dem.party) }} />
+              {props.third && <i style={{ width: `${props.third.pct}%`, background: thirdParty(props.third.tag) === "I" ? getIndColor(20) : partyFill(thirdParty(props.third.tag)), opacity: thirdParty(props.third.tag) === "I" ? 1 : 0.6 }} />}
               <i style={{ width: `${other.pct}%`, background: "var(--app-text-very-muted)", opacity: 0.45 }} />
               <i style={{ width: `${rep.pct}%`, background: partyFill(rep.party) }} />
             </div>
           </>
         )}
         <div className={`grid tabular-nums ${projected ? "mt-2.5 gap-1 text-[15px]" : isCard ? "mt-1.5 gap-px text-[11px]" : "mt-2 gap-[3px] text-[12px]"}`}>
-          {row(lastName(dem.name), dem.pct, dem.votes, partyText(dem.party), false, dem.note, dem.incumbent, partyTag(dem.name, dem.party))}
-          {row(lastName(rep.name), rep.pct, rep.votes, partyText(rep.party), false, rep.note, rep.incumbent, partyTag(rep.name, rep.party))}
-          {other.show && row("Other", other.pct, other.votes, "var(--app-text-very-muted)", true)}
+          {props.field ? (
+            <>
+              {props.field.map((c) => <div key={c.name}>{row(lastName(c.name), c.pct, c.votes, partyText(c.party), false, undefined, false, `(${c.tag})`)}</div>)}
+              {(() => { const pct = Math.max(0, 100 - props.field.reduce((a, c) => a + c.pct, 0)), votes = totalVotes != null ? Math.max(0, totalVotes - props.field.reduce((a, c) => a + c.votes, 0)) : null; return (pct >= 0.05 || (votes ?? 0) > 0) && row("Other", pct, votes, "var(--app-text-very-muted)", true); })()}
+            </>
+          ) : (
+            <>
+              {row(lastName(dem.name), dem.pct, dem.votes, partyText(dem.party), false, dem.note, dem.incumbent, partyTag(dem.name, dem.party))}
+              {row(lastName(rep.name), rep.pct, rep.votes, partyText(rep.party), false, rep.note, rep.incumbent, partyTag(rep.name, rep.party))}
+              {props.third && row(lastName(props.third.name), props.third.pct, props.third.votes, partyText(thirdParty(props.third.tag)), false, undefined, false, `(${props.third.tag})`)}
+              {other.show && row("Other", other.pct, other.votes, "var(--app-text-very-muted)", true)}
+            </>
+          )}
           {projected && dem.votes != null && rep.votes != null && (() => {
             // The lead in raw votes, party-signed like the margin.
             const lead = rep.votes - dem.votes;
@@ -335,10 +353,10 @@ function CountyPanel(props: CountyTooltipProps) {
   } else if (props.kind === "result") {
     const { dem, rep, totalVotes } = props;
     const fig = resultFigure(props);
-    const other = otherShare(dem, rep, totalVotes);
+    const other = otherShare(dem, rep, totalVotes, props.third);
     // Projections (the forecast map) carry no vote counts, so the votes column drops out.
     const showVotes = dem.votes != null || rep.votes != null || totalVotes != null;
-    const side = (s: CountyTooltipSide) => {
+    const side = (s: CountyTooltipSide, tag: string = s.party) => {
       const style = { fontFamily: "var(--font-serif)", fontSize: nameSize, fontWeight: 700, color: partyText(s.party) };
       // Compact panels sit beside other content, so they use the surname, like the tooltip.
       const shown = wide ? s.name : lastName(s.name);
@@ -348,7 +366,7 @@ function CountyPanel(props: CountyTooltipProps) {
             {s.link
               ? <CandidateLink name={s.name} state={s.state} className="truncate hover:underline" style={style}>{shown}{s.incumbent && "*"}</CandidateLink>
               : <span className="truncate" style={style}>{shown}{s.incumbent && "*"}</span>}
-            <span className="shrink-0 text-xs font-semibold" style={{ color: "var(--app-text-very-muted)" }}>({s.party}){s.note ? ` · ${s.note}` : ""}</span>
+            <span className="shrink-0 text-xs font-semibold" style={{ color: "var(--app-text-very-muted)" }}>({tag}){s.note ? ` · ${s.note}` : ""}</span>
           </span>
           <span className={`text-right font-bold tabular-nums ${small ? "text-xs" : "text-sm"}`} style={{ color: partyText(s.party) }}>{s.pct.toFixed(1)}%</span>
           {showVotes && <span className="text-right text-xs tabular-nums" style={{ color: "var(--app-text-very-muted)" }}>{s.votes != null ? fmtInt(s.votes) : "—"}</span>}
@@ -360,9 +378,9 @@ function CountyPanel(props: CountyTooltipProps) {
         className={`grid w-full items-baseline gap-x-3 ${wide ? "mt-1 gap-y-0.5" : small ? "gap-y-0 leading-tight" : "mt-1 gap-y-0.5 leading-tight"}`}
         style={{ gridTemplateColumns: showVotes ? "minmax(0,1fr) auto minmax(3.5rem,auto)" : "minmax(0,1fr) auto" }}
       >
-        {side(dem)}
-        {side(rep)}
-        {other.show && (
+        {props.field ? props.field.map((c) => <Fragment key={c.name}>{side({ name: c.name, party: c.party, pct: c.pct, votes: c.votes }, c.tag)}</Fragment>) : <>{side(dem)}{side(rep)}</>}
+        {!props.field && props.third && side({ name: props.third.name, party: thirdParty(props.third.tag), pct: props.third.pct, votes: props.third.votes }, props.third.tag)}
+        {!props.field && other.show && (
           <>
             <span className="text-sm" style={{ color: "var(--app-text-very-muted)" }}>Other</span>
             <span className="text-right text-sm tabular-nums" style={{ color: "var(--app-text-very-muted)" }}>{other.pct.toFixed(1)}%</span>

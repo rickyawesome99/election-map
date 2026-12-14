@@ -42,6 +42,7 @@ import { tplInputs2026, TPL_2026, type Tpl2026Race } from "@/lib/tpl2026Inputs";
 import { districtBallot, type DistrictBallotEntry } from "@/lib/districtBallot";
 import { statewideByCdEstimatedPct } from "@/data/statewideByCdEstimated";
 import { laHouseNovemberPartyVote, type LaNovemberPartyVote } from "@/data/laHouseNovemberPartyVote";
+import { rcvPartyVote, type RcvPartyVote } from "@/data/rcvPartyVote";
 import { countyHousePieces, houseSeatInfo } from "@/lib/houseRaceInfo";
 
 // ── Louisiana November party vote ────────────────────────────────────────────
@@ -52,11 +53,21 @@ import { countyHousePieces, houseSeatInfo } from "@/lib/houseRaceInfo";
 // District TPL score those seats on the party split instead: every Democratic candidate's November
 // votes against every Republican candidate's, as a share of the total (user decision 2026-11-24).
 // A seat where one party ran nobody is still imputed. WAR keeps the candidate-level rows.
+// A seat that went to a December runoff is the exception (user decision 2026-12-13): a race decided
+// in a runoff is scored on the runoff, so the file has no row for it and it reads pastResults.
 const LA_NOVEMBER = new Map(laHouseNovemberPartyVote.map((v) => [`${v.district}:${v.year}`, v]));
 export function laNovemberPartyVote(district: string | undefined, year: number): LaNovemberPartyVote | undefined {
   return district ? LA_NOVEMBER.get(`${district}:${year}`) : undefined;
 }
-const laNovemberMargin = (v: LaNovemberPartyVote) => ((v.rep - v.dem) / v.total) * 100;
+// Ranked-choice races (Alaska 2022 on, Maine's 2nd District), user rule 2026-12-14: the result shown is the
+// leader over the runner-up (the final round), but TPL reads the party split, so these races enter on their
+// first-choice party vote: every Republican less every Democrat (data/rcvPartyVote.ts). A final round between
+// two candidates of one party has no entry and is imputed like any same-party race.
+const RCV_PARTY = new Map(rcvPartyVote.map((v) => [`${v.office}:${v.seat}:${v.year}`, v]));
+export function rcvPartyVoteFor(office: "H" | "S" | "G", seat: string | undefined, year: number): RcvPartyVote | undefined {
+  return seat ? RCV_PARTY.get(`${office}:${seat}:${year}`) : undefined;
+}
+const laNovemberMargin = (v: { dem: number; rep: number; total: number }) => ((v.rep - v.dem) / v.total) * 100;
 const laNovemberEligibility = (v: LaNovemberPartyVote): RaceEligibility => (v.dem > 0 && v.rep > 0 ? "eligible" : v.dem > 0 ? "no-rep" : "no-dem");
 
 // ── Race stub type ────────────────────────────────────────────────────────────
@@ -460,6 +471,8 @@ export function getRawMargin(
   }
 
   if (race === "Governor") {
+    const rcv = rcvPartyVoteFor("G", stateAbbr, year);
+    if (rcv) return laNovemberMargin(rcv);
     const all = [
       ...governorData.filter((d) => d.id === stateAbbr),
       ...governorNoElection.filter((d) => d.abbr === stateAbbr),
@@ -472,7 +485,7 @@ export function getRawMargin(
   }
 
   if (district) {
-    const la = laNovemberPartyVote(district, year);
+    const la = laNovemberPartyVote(district, year) ?? rcvPartyVoteFor("H", district, year);
     if (la) return laNovemberMargin(la);
     const dist = houseData.find((r) => r.name === district);
     const e = (dist?.pastResults ?? []).find((r) => r.year === year);
@@ -603,7 +616,7 @@ export function generateRaceList(stateAbbr: string, stateName: string): RaceStub
     for (const r of dist.pastResults ?? []) {
       if (r.year >= TPL_FIRST_YEAR) {
         const la = laNovemberPartyVote(dist.name, r.year);
-        stubs.push({ ...makeStub(`House ${dist.name}`, "H", r.year, dist.name, incumbentFromResult(r), historicalMargins, `/house/${dist.name.toLowerCase()}`, la ? laNovemberEligibility(la) : classifyEligibility(r, stateAbbr), la ? undefined : whoOf(r), appointedFromResult(r)), totalVotes: la?.total ?? r.totalVotes });
+        stubs.push({ ...makeStub(`House ${dist.name}`, "H", r.year, dist.name, incumbentFromResult(r), historicalMargins, `/house/${dist.name.toLowerCase()}`, la ? laNovemberEligibility(la) : classifyEligibility(r, stateAbbr), la ? undefined : whoOf(r), appointedFromResult(r)), totalVotes: la?.total ?? rcvPartyVoteFor("H", dist.name, r.year)?.total ?? r.totalVotes });
       }
     }
   }
@@ -1118,7 +1131,8 @@ export function calculateDistrictModel(districtId: string): DistrictModelCalcula
     const la = laNovemberPartyVote(houseRace?.name, r.year);
     if ((la ? laNovemberEligibility(la) : classifyEligibility(r, stateAbbr)) !== "eligible") continue;
     const x = r as PastResult & { demCandidate?: string; repCandidate?: string; demParty?: string; repParty?: string };
-    houseResults.push({ year: r.year, margin: la ? laNovemberMargin(la) : r.repPct - r.demPct, incumbent: incumbentFromResult(r), who: { demCandidate: x.demCandidate, repCandidate: x.repCandidate, demParty: x.demParty, repParty: x.repParty } });
+    const rcv = rcvPartyVoteFor("H", houseRace?.name, r.year);
+    houseResults.push({ year: r.year, margin: la ? laNovemberMargin(la) : rcv ? laNovemberMargin(rcv) : r.repPct - r.demPct, incumbent: incumbentFromResult(r), who: { demCandidate: x.demCandidate, repCandidate: x.repCandidate, demParty: x.demParty, repParty: x.repParty } });
   }
   // 2026 was run on today's lines, so it needs no relocation (boundaryStripFor returns 0).
   for (const r of houseRace ? races2026(stateAbbr, "H") : []) {

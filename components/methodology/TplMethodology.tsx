@@ -65,7 +65,9 @@ function Eligibility() {
         ["no-dem / no-rep", "A major party absent — nobody, or a minor-party or unaligned independent stand-in (Osborn NE 2024, McMullin UT 2022)", "Imputed"],
         ["same-party", "Top-two or runoff between two candidates of one party", "Imputed"],
         ["fragmented", "Louisiana Senate or Governor jungle general decided without a runoff: the top candidate of each party understates split fields. Detected as D% + R% < 90 in LA", "Imputed"],
-        ["Louisiana House, 2012–2024", "The November all-party primary: every Democratic candidate's votes against every Republican candidate's, as a share of the total vote. A seat where one party ran nobody is no-dem / no-rep", "Used as is"],
+        ["Louisiana House, 2012–2024", "A seat decided in November: the all-party primary, every Democratic candidate's votes against every Republican candidate's, as a share of the total vote. A seat where one party ran nobody is no-dem / no-rep", "Used as is"],
+        ["Decided in a runoff", "Any office: the runoff is the result (Georgia Senate 2020 and 2022, Louisiana's December and November runoffs, Mississippi's 2018 special). A runoff between two candidates of one party is same-party", "Used as is, or imputed if same-party"],
+        ["Ranked choice", "Alaska 2022 on, Maine's 2nd District: the first choices, every Republican candidate less every Democratic candidate, as a share of all votes (data/rcvPartyVote.ts; 2026 from tpl_margin in the results snapshot). The site shows the final round, or the leader over the runner-up where the race was won on first choices. A final round between two candidates of one party (Alaska Senate 2022) is same-party", "Party vote used, or imputed if same-party"],
       ]} />
       <Defs items={[
         { term: "Aligned independents", def: <>Count as their party&rsquo;s nominee: {Object.entries(ALIGNED_INDEPENDENTS).map(([n, p]) => `${n} (${p})`).join(", ")}. Every other independent does not.</> },
@@ -255,7 +257,7 @@ export function StateTplMethodology() {
           { path: "lib/tpl2026Inputs.ts ← scripts/buildTplInputs2026.ts", role: "The 2026 rows, from the results CSVs, until 2026 is certified and merged into the historical files." },
           { path: "data/tplModelData.ts", role: "TPL_GLOBAL_CONSTANTS with calibration provenance." },
           { path: "data/raceEligibility.ts", role: "classifyEligibility, ALIGNED_INDEPENDENTS, the Louisiana jungle rule." },
-          { path: "data/laHouseNovemberPartyVote.ts", role: "Louisiana House November party totals by district, 2012–2024 (scripts/build-la-house-november-party-vote.py)." },
+          { path: "data/laHouseNovemberPartyVote.ts", role: "Louisiana House November party totals by district, 2012–2024, for the seats decided in November; a seat that went to a runoff has no row and is read from its runoff (scripts/build-la-house-november-party-vote.py)." },
           { path: "data/fundraisingData.ts ← data-entry/fundraising_2016_2026.csv", role: "Receipts behind the fundraising strip." },
           { path: "components/TplModelPage.tsx", role: "The ledger UI on the TPL tab." },
           { path: "docs/TPL_MODEL_SPEC.md", role: "Long-form design history." },

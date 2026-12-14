@@ -42,7 +42,7 @@ export function flipsStat(label: string, toD: number, toR: number, extra?: React
   };
 }
 
-function Total({ value, label, color, was, align }: { value: number; label: string; color: string; was: number | null; align: "left" | "right" }) {
+function Total({ value, label, color, was, votes, align }: { value: number; label: string; color: string; was: number | null; votes?: number; align: "left" | "right" }) {
   const delta = was == null ? null : Math.round(value) - Math.round(was);
   return (
     <div className={align === "right" ? "text-right" : undefined}>
@@ -53,11 +53,14 @@ function Total({ value, label, color, was, align }: { value: number; label: stri
           {delta === 0 ? "no change" : <b style={{ color: "var(--app-text-primary)" }}>{delta > 0 ? "+" : "−"}{n(Math.abs(delta))}</b>} · was {n(was)}
         </div>
       )}
+      {votes != null && votes > 0 && (
+        <div className="whitespace-nowrap text-[11px] font-semibold tabular-nums" style={{ color }}>{n(votes)} votes</div>
+      )}
     </div>
   );
 }
 
-export default function ChamberScoreboard({ status, kicker, note, after, before, total, flips, mark, stats }: {
+export default function ChamberScoreboard({ status, kicker, note, after, before, total, flips, mark, stats, votes }: {
   /** One serif line under the title: what the result means for control. */
   status: ReactNode;
   kicker: string;
@@ -71,6 +74,8 @@ export default function ChamberScoreboard({ status, kicker, note, after, before,
   /** The line on the bar: its position as a share of the seats, and what it marks. */
   mark: { at: number; label: string };
   stats: ScoreStat[];
+  /** Each party's popular vote over the races on the ballot, shown under its total. */
+  votes?: { dem: number; rep: number };
 }) {
   const share = (v: number) => `${Math.min(100, Math.max(0, (v / total) * 100))}%`;
   // Left to right: Democratic seats kept, seats gained (striped), independents, Republican gains (striped), seats kept.
@@ -97,7 +102,7 @@ export default function ChamberScoreboard({ status, kicker, note, after, before,
 
       {/* One row from sm up: the Democratic total, the bar, the Republican total. Phones put the bar under the two totals. */}
       <div className="mt-2.5 grid grid-cols-2 items-start gap-x-5 gap-y-2 sm:grid-cols-[auto_minmax(0,1fr)_auto] sm:gap-x-6">
-        <Total value={after.dem} label="Democrats" color={DEM} was={before?.dem ?? null} align="left" />
+        <Total value={after.dem} label="Democrats" color={DEM} was={before?.dem ?? null} votes={votes?.dem} align="left" />
         <div className="order-last col-span-2 sm:order-none sm:col-span-1 sm:pt-2">
           <div className="relative pt-2.5">
             {before && (
@@ -115,7 +120,7 @@ export default function ChamberScoreboard({ status, kicker, note, after, before,
             </span>
           </div>
         </div>
-        <Total value={after.rep} label="Republicans" color={REP} was={before?.rep ?? null} align="right" />
+        <Total value={after.rep} label="Republicans" color={REP} was={before?.rep ?? null} votes={votes?.rep} align="right" />
       </div>
 
       <dl className={`mt-4 grid grid-cols-2 gap-x-6 gap-y-3 sm:gap-x-8 ${stats.length >= 4 ? "sm:grid-cols-4" : "sm:grid-cols-3"}`}>

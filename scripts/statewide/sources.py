@@ -69,7 +69,20 @@ def matches(research: str, labels) -> set:
         return strict
     sur = surname(research)
     loose = {c for c in labels if sur and surname(c) == sur}
-    return loose if len(loose) == 1 else set()
+    if len(loose) == 1:
+        return loose
+    # A publisher's misspelling ("Rodriquez" for Rodriguez): one letter off in a surname of six or more.
+    near = {c for c in labels if len(sur) >= 6 and _one_off(sur, surname(c)) and tokens(c)[:1] == tokens(research)[:1]}
+    return near if len(near) == 1 and not loose else set()
+
+
+def _one_off(a: str, b: str) -> bool:
+    if a == b or abs(len(a) - len(b)) > 1:
+        return False
+    if len(a) == len(b):
+        return sum(x != y for x, y in zip(a, b)) == 1
+    s, l = (a, b) if len(a) < len(b) else (b, a)
+    return any(l[:i] + l[i + 1:] == s for i in range(len(l)))
 
 
 class Found:
@@ -317,9 +330,9 @@ def wikipedia(race: Race, office_sources: list[str]) -> Found | None:
             except Exception:  # noqa: BLE001
                 continue
             names = [c["name"] for c in cands]
-            if not any(same_person(race.winner, n) for n in names):
+            if not matches(race.winner, names):
                 continue
-            if race.runner_up and not any(same_person(race.runner_up, n) for n in names):
+            if race.runner_up and not (matches(race.runner_up, names) - matches(race.winner, names)):
                 continue
             counties, missing = {}, []
             for row in rows:
@@ -340,6 +353,8 @@ def wikipedia(race: Race, office_sources: list[str]) -> Found | None:
 # ── OpenElections (github.com/openelections), county or precinct CSVs per state ─────────────
 
 OE = RAW / "openelections"
+# Counties the volunteers' files abbreviate.
+OE_COUNTY_ALIAS = {("MO", "kansas city"): "Jackson", ("MO", "st. louis city"): "29510", ("MO", "st louis city"): "29510", ("MO", "st. louis"): "29189", ("MO", "st. louis county"): "29189", ("MO", "st louis"): "29189", ("NY", "genessee"): "Genesee", ("MS", "jeff davis"): "Jefferson Davis", ("AR", "st francis"): "St. Francis", ("MI", "gd. traverse"): "Grand Traverse"}
 OE_SKIP_PRECINCT = re.compile(r"^(TOTALS?|COUNTY TOTALS?|GRAND TOTALS?|STATE TOTALS?)$", re.I)
 
 
@@ -380,21 +395,36 @@ def _oe_file(state: str, branch: str, path: str) -> Path | None:
 
 
 @lru_cache(maxsize=None)
-def _oe_groups(state: str, date: str):
+def _oe_groups(state: str, date: str, per_county: bool = False):
     """{(office, district): [(fips, candidate, party, votes)]} for one state and election day."""
     tree = _oe_tree(state)
     if not tree:
         return {}, "no repository listing"
     stamp = date.replace("-", "")
+    # The volunteers add files for months after an election: a listing saved earlier is read again
+    # (once a day at most) when it has nothing for a recent election day.
+    import time
+    listing = OE / "_trees" / f"{state.lower()}.json"
+    if date >= "2025" and not any(p.split("/")[-1].startswith(stamp) for p in tree["paths"]) and time.time() - listing.stat().st_mtime > 86400:
+        listing.rename(listing.with_suffix(".old"))
+        tree = _oe_tree(state) or json.loads(listing.with_suffix(".old").read_text())
     paths = [p for p in tree["paths"] if p.split("/")[-1].startswith(stamp) and not re.search(r"primary", p.split("/")[-1]) or
              (p.split("/")[-1].startswith(stamp) and state == "LA")]
     if not paths:
         return {}, "no file for that day"
     stage = r"[a-z]+(?:_[a-z]+)*"   # "general", "special_general": single underscores, so a county name is not swallowed
     whole = [p for p in paths if re.search(rf"__{state.lower()}__{stage}__county\.csv$", p)] or [p for p in paths if re.search(rf"__{state.lower()}__{stage}__precinct\.csv$", p)]
-    # One statewide file, unless the day has a file per county (some of those are misnamed "general_adair").
-    if len(paths) > 5:
+    # One statewide file where there is one (its name has nothing between the stage and "precinct"/"county");
+    # otherwise the day's per-county files, some of which are misnamed "general_adair".
+    def county_part(p):
+        mid = re.sub(r"__(?:precinct|county)\.csv$", "", p.split("/")[-1].split(f"__{state.lower()}__", 1)[-1])
+        return re.sub(r"^(?:special_)?(?:general|runoff|special)(?:_runoff)?_{0,2}", "", mid)
+    whole = [p for p in whole if not county_part(p)]
+    if per_county:   # the second look: the per-county files, when a statewide file exists but lacks the office
+        if not whole:
+            return {}, "no per-county files beside a statewide one"
         whole = []
+        paths = [p for p in paths if county_part(p)]
     use = whole[:1] if whole else [p for p in paths if p.endswith("__precinct.csv") or p.endswith("__county.csv")]
     fmap = _fips_map().get(state, {})
     groups: dict = defaultdict(list)
@@ -412,7 +442,11 @@ def _oe_groups(state: str, date: str):
                 if OE_SKIP_PRECINCT.match(r.get("precinct", "")):
                     continue
                 county = r.get("county") or file_county or ""
-                fips = wp.resolve_fips(fmap, county) or wp.resolve_fips(fmap, re.sub(r"\s+(county|parish)$", "", county, flags=re.I))
+                county = OE_COUNTY_ALIAS.get((state, county.lower()), county)
+                # Arizona's canvass counts only qualified write-ins; the county files also carry the unqualified ones.
+                if state == "AZ" and re.fullmatch(r"write-ins?|not qualified", r.get("candidate", ""), re.I):
+                    continue
+                fips = county if re.fullmatch(r"\d{5}", county) else wp.resolve_fips(fmap, county) or wp.resolve_fips(fmap, re.sub(r"\s+(county|parish)$", "", county, flags=re.I))
                 if not fips:
                     unmatched.add(county); continue
                 try:
@@ -431,6 +465,9 @@ def openelections(race: Race) -> Found | None:
         return None
     groups, detail = _oe_groups(race.state, race.date)
     keys = pick_group(race, groups, lambda rows: {c for _, c, _, _ in rows})
+    if not keys:
+        groups, detail = _oe_groups(race.state, race.date, True)
+        keys = pick_group(race, groups, lambda rows: {c for _, c, _, _ in rows})
     if len(keys) > 1:
         keys = sorted(keys, key=lambda k: -office_overlap(race, k[0]))[:1]
     if not keys:
@@ -510,3 +547,184 @@ def louisiana(race: Race) -> Found | None:
         counties[fips][cand] += v
         parties.setdefault(cand, party)
     return Found("la_sos", f"Louisiana Secretary of State results workbook {race.date}, {keys[0][0]!r}", {k: dict(v) for k, v in counties.items()}, parties)
+
+
+# ── VEST precinct shapefiles (data-entry/precincts/raw/vest), summed by county ───────────────────
+# Every statewide contest is a set of columns named stage + year + office + party + first three
+# letters of the surname (G18SOSDGOR): G general, R runoff, S special. Fusion lines are already
+# folded into the candidate, which the MEDSL files do not do for New York.
+
+VEST = ROOT / "data-entry" / "precincts" / "raw" / "vest"
+VEST_COL = re.compile(r"^([GRS])(\d\d)([A-Z]{3})([A-Z])([A-Z]{3})$")
+
+
+@lru_cache(maxsize=None)
+def _vest(state: str, year: int):
+    import zipfile
+    import pyogrio
+    st = state.lower()
+    z = next((p for p in (VEST / str(year) / f"{st}_{year}.zip", VEST / str(year) / f"{st}.zip") if p.exists()), None)
+    if not z:
+        return None
+    shp = next((n for n in zipfile.ZipFile(z).namelist() if n.endswith(".shp")), None)
+    if not shp:
+        return None
+    df = pyogrio.read_dataframe(f"/vsizip/{z}/{shp}", read_geometry=False)
+    fmap = _fips_map().get(state, {})
+    sf = next(iter(fmap.values()))[:2] if fmap else ""
+    fips = None
+    for col in ("COUNTYFP20", "COUNTYFP", "COUNTYFP10", "COUNTYFIPS", "CNTYFIPS", "FIPS2", "FIPS", "CNTY_FIPS"):
+        if col in df.columns:
+            v = df[col].astype(str).str.replace(r"\.0$", "", regex=True).str.zfill(3).str[-3:]
+            if v.str.fullmatch(r"\d{3}").all():
+                fips = sf + v
+                break
+    if fips is None:
+        for col in ("COUNTY", "CNTY", "COUNTYNAME", "COUNTY_NAM", "NAME"):
+            if col in df.columns:
+                got = df[col].astype(str).map(lambda c: wp.resolve_fips(fmap, c) or wp.resolve_fips(fmap, re.sub(r"\s+County$", "", c, flags=re.I)))
+                if got.notna().mean() > 0.98:
+                    fips = got
+                    break
+    if fips is None:
+        return None
+    cols = [c for c in df.columns if VEST_COL.match(c)]
+    return df[cols].apply(lambda c: c.fillna(0).astype(float)).groupby(fips).sum()
+
+
+def vest(race: Race) -> Found | None:
+    # A January runoff sits in the file of the November election it settled.
+    by = None
+    for y in (race.year, race.year - 1) if race.date[:4] != str(race.year) or race.date[5:7] in ("01", "12") else (race.year,):
+        by = _vest(race.state, y)
+        if by is not None:
+            break
+    if by is None:
+        return None
+    stage = "G" if race.date == general_day(race.year) else "R" if race.date > general_day(race.year) else None
+    if race.special and stage == "G":
+        stages = ("S", "G")
+    else:
+        stages = (stage,) if stage else ()
+    contests: dict = defaultdict(list)
+    for c in by.columns:
+        m = VEST_COL.match(c)
+        if m.group(1) in stages:
+            contests[(m.group(1), m.group(2), m.group(3))].append((c, m.group(4), m.group(5)))
+    key3 = lambda name: re.sub(r"[^A-Z]", "", fold(surname(name)))[:3]
+    w3, r3 = key3(race.winner), key3(race.runner_up) if race.runner_up else None
+    hits = [k for k, cols in contests.items() if any(n == w3 for _, _, n in cols) and (not r3 or any(n == r3 for _, _, n in cols))]
+    if len(hits) != 1:
+        return None
+    counties: dict[str, dict[str, int]] = {}
+    parties = {}
+    label = {}
+    for c, party, n in contests[hits[0]]:
+        label[c] = race.winner if n == w3 else race.runner_up if r3 and n == r3 else c
+        parties[label[c]] = party
+    for fips, row in by.iterrows():
+        cv = defaultdict(int)
+        for c, lab in label.items():
+            cv[lab] += int(round(row[c]))
+        counties[fips] = dict(cv)
+    return Found("vest", f"VEST {race.state} precinct file, columns {hits[0][0]}{hits[0][1]}{hits[0][2]}*", counties, parties)
+
+
+# ── Indiana Election Division, all-office results (data-entry/precincts/raw/official/in) ────────────
+
+IN_DIR = ROOT / "data-entry" / "precincts" / "raw" / "official" / "in"
+
+
+@lru_cache(maxsize=None)
+def _indiana(year: int):
+    f = IN_DIR / f"All_{year}.csv"
+    if not f.exists():
+        return {}
+    fmap = _fips_map().get("IN", {})
+    rows: dict = defaultdict(lambda: defaultdict(lambda: defaultdict(lambda: defaultdict(int))))  # office -> fips -> cand -> level -> votes
+    party = {}
+    with open(f, newline="", encoding="utf-8-sig") as fh:
+        for r in csv.DictReader(fh):
+            r = {k.replace(" ", ""): v for k, v in r.items()}
+            if r.get("JurisdictionName") not in ("Statewide", "Indiana"):
+                continue
+            fips = wp.resolve_fips(fmap, r["ReportingCountyName"])
+            if not fips:
+                continue
+            cand = re.sub(r"\s*\(W/I\)\s*$", "", r["NameonBallot"])
+            rows[r["Office"]][fips][cand][r["DataEntryLevelName"]] += int(r["TotalVotes"] or 0)
+            party[cand] = r["PoliticalParty"]
+    groups = {}
+    for office, by in rows.items():
+        # A county reports one total or its precincts; where both are there the total is the count.
+        groups[(office, "")] = [(fips, cand, party[cand], lv.get("Locality", sum(v for k, v in lv.items() if k != "Locality")) if "Locality" in lv else sum(lv.values()))
+                                for fips, cs in by.items() for cand, lv in cs.items()]
+    return groups
+
+
+def indiana(race: Race) -> Found | None:
+    if race.state != "IN" or race.date != general_day(race.year):
+        return None
+    groups = _indiana(race.year)
+    keys = pick_group(race, groups, lambda rows: {c for _, c, _, _ in rows})
+    if len(keys) > 1:
+        keys = sorted(keys, key=lambda k: -office_overlap(race, k[0]))[:1]
+    if not keys:
+        return None
+    counties: dict[str, dict[str, int]] = defaultdict(lambda: defaultdict(int))
+    parties = {}
+    for fips, cand, party, v in groups[keys[0]]:
+        counties[fips][cand] += v
+        parties.setdefault(cand, party)
+    return Found("in_sos", f"Indiana Election Division all-office results {race.year}, {keys[0][0]!r}", {k: dict(v) for k, v in counties.items()}, parties)
+
+
+# ── A state election office's own returns, kept by hand in raw/state_files ───────────────────────
+# {ST}_{date}.csv (office, county, candidate, party, votes) is a whole election, one row per county and
+# candidate; scripts/project2012 reads the same files for 2012-2015. {ST}_{date}.patch.csv has the same
+# columns but only the counties another source lacks: build_results.py adds them to that source's rows.
+
+STATE_FILES = RAW / "state_files"
+
+
+def _state_rows(state: str, name: str):
+    f = STATE_FILES / name
+    if not f.exists():
+        return {}
+    fmap = _fips_map().get(state, {})
+    groups: dict = defaultdict(list)
+    with open(f, newline="", encoding="utf-8-sig") as fh:
+        for r in csv.DictReader(fh):
+            # a five-digit code is taken as it is (St. Louis County and City share a name the map cannot tell apart)
+            fips = r["county"] if re.fullmatch(r"\d{5}", r["county"]) else wp.resolve_fips(fmap, r["county"]) or wp.resolve_fips(fmap, re.sub(r"^St\.? ", "St. ", r["county"]))
+            if fips and r["candidate"] and not NOT_A_CANDIDATE.match(fold(r["candidate"])):
+                groups[(r["office"], "")].append((fips, r["candidate"], r["party"], int(float(r["votes"] or 0))))
+    return groups
+
+
+def _from_groups(race: Race, groups: dict):
+    keys = pick_group(race, groups, lambda rows: {c for _, c, _, _ in rows})
+    if len(keys) > 1:
+        keys = sorted(keys, key=lambda k: -office_overlap(race, k[0]))[:1]
+    if not keys:
+        return None, None
+    counties: dict[str, dict[str, int]] = defaultdict(lambda: defaultdict(int))
+    parties: dict[str, str] = {}
+    for fips, cand, party, v in groups[keys[0]]:
+        counties[fips][cand] += v
+        if party:
+            parties.setdefault(cand, party)
+    return keys[0][0], ({k: dict(v) for k, v in counties.items()}, parties)
+
+
+def state_file(race: Race) -> Found | None:
+    office, got = _from_groups(race, _state_rows(race.state, f"{race.state}_{race.date}.csv"))
+    if not got:
+        return None
+    return Found("state", f"State election office returns ({race.state}_{race.date}.csv), office {office!r}", got[0], got[1])
+
+
+def state_patch(race: Race) -> dict[str, dict[str, int]]:
+    """Counties to add to another source's rows for this race: {fips: {candidate: votes}}."""
+    _, got = _from_groups(race, _state_rows(race.state, f"{race.state}_{race.date}.patch.csv"))
+    return got[0] if got else {}

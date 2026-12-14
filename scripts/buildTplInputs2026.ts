@@ -44,7 +44,9 @@ let asOf = "";
 for (const r of rows) {
   if (r.fetched_at > asOf) asOf = r.fetched_at;
   const office = r.office === "senate" ? "S" : r.office === "governor" ? "G" : "H";
-  const total = num(r.total_votes), dem = num(r.dem_votes), rep = num(r.rep_votes);
+  // tpl_margin set (Alaska, a party's vote split among several candidates): the model reads party against
+  // party, every candidate of each party summed, where the result shown is the leader over the runner-up.
+  const total = num(r.total_votes), dem = num(r.tpl_margin ? r.party_d_votes : r.dem_votes), rep = num(r.tpl_margin ? r.party_r_votes : r.rep_votes);
   const demName = PLACEHOLDER.test(r.dem_name) ? "" : r.dem_name;
   const repName = PLACEHOLDER.test(r.rep_name) ? "" : r.rep_name;
   const demPct = total > 0 ? (dem / total) * 100 : 0, repPct = total > 0 ? (rep / total) * 100 : 0;

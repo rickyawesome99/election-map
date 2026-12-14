@@ -1,4 +1,8 @@
 import "server-only";
+import { readFileSync } from "fs";
+import { join } from "path";
+import { parseCsv } from "@/lib/turnout";
+import { firstRoundFor, type FirstRound } from "@/lib/firstRound";
 import {
   senateData, senateNoElection, senateHoldovers, governorData, governorNoElection, presPastResults, electionYear,
   houseData, housePastResults, houseDistrictInfo,
@@ -11,7 +15,7 @@ import { countySenateData, type CountyYearResult } from "@/data/countySenateData
 import { countyGovernorData } from "@/data/countyGovernorData";
 import { countyPresidentialData } from "@/data/countyPresidentialData";
 import { raceCalendar } from "@/data/raceCalendar";
-import { computeWarTable } from "@/lib/tplCompute";
+import { computeWarTable, rcvPartyVoteFor } from "@/lib/tplCompute";
 import { historicalRacePolls, historicalPresidentPolls, earlyPollsMatch, type HistoricalRacePoll } from "@/lib/racePollsHistory";
 import { candidatePhoto } from "@/lib/candidatePhotos";
 import type { PastRaceRow } from "@/lib/pastRaceTableTypes";
@@ -57,6 +61,9 @@ export type PastElectionCounty = {
   result: CountyYearResult;
   /** Same seat's previous election in this county, when the county data has it. */
   previous: CountyYearResult | null;
+  /** The best-placed candidate outside the two slots, where they finished first or second in the
+   *  county (data-entry/county_third_candidates.csv): the county map shades first place less second. */
+  third?: { name: string; tag: string; votes: number; pct: number };
   /** House only: the county is shared with another district on this year's map. */
   houseSplit?: boolean;
   /** House only: false when the Census county × district intersection has no piece to paint. */
@@ -117,8 +124,12 @@ export type PastElection = {
   /** "U.S. Senate" | "Governor" | "President" | "U.S. House", or a statewide office's own name. */
   officeLabel: string;
   seatId: string;
-  seatHref: string;
+  /** The seat's page; null for a House district that no longer exists (no page to link to). */
+  seatHref: string | null;
   seatLabel: string;
+  /** House districts eliminated at a redraw (CA-53, IL-18…): the last year it was elected and the
+   *  first election held without it. lostSeat: the state's seat count fell, so the number is gone. */
+  retired: { lastYear: number; goneFrom: number; lostSeat: boolean } | null;
   stateAbbr: string;
   stateName: string;
   year: number;
@@ -141,6 +152,13 @@ export type PastElection = {
   statewide: { source: string; status: "ok" | "check" | "no_county"; note: string; short: string } | null;
   /** True when the stored figures are the runoff (GA 2020/2022, LA 2016, MS 2018 special…). */
   runoff: boolean;
+  /** The round before the runoff (every candidate, by county and by district), when the race had one. */
+  firstRound: FirstRound | null;
+  /** Ranked-choice races where TPL reads the first-choice party vote instead of `margin`: every Republican
+   *  less every Democrat, R-positive points of all votes. The model block's residual is measured from it. */
+  partyMargin: number | null;
+  /** The polls block scores the polls against partyMargin (Alaska, won on first choices: no final round was counted). */
+  pollsReadPartyVote: boolean;
   /** Date of the decisive round, ISO. */
   decidedOn: string;
   /** "General election, November 8, 2022" / "Runoff, December 6, 2022" */
@@ -221,6 +239,38 @@ function houseSeats(): Seat[] {
     });
   }
   return out;
+}
+
+/** A House district with no seat page no longer exists: it was last elected in its final result's
+ *  year and gone from the next general. lostSeat when the state now has fewer districts than its number. */
+function retiredHouseSeat(seat: Seat): { lastYear: number; goneFrom: number; lostSeat: boolean } {
+  const lastYear = Math.max(...seat.results.map((r) => r.year));
+  const liveCount = houseData.filter((h) => h.state === seat.stateName).length;
+  return { lastYear, goneFrom: lastYear + (lastYear % 2 === 0 ? 2 : 1), lostSeat: (seat.district ?? 0) > liveCount };
+}
+
+export type RetiredHouseDistrict = {
+  geoid: string; name: string; lastYear: number; goneFrom: number; lostSeat: boolean;
+  /** Its last election's page, and who won it. */
+  lastHref: string | null; lastWinner: string | null; lastWinnerParty: "D" | "R" | "I" | null; lastMargin: number | null;
+};
+
+/** A state's House districts that no longer exist, for the redistricting history on its state page. */
+export function retiredHouseDistricts(abbr: string): RetiredHouseDistrict[] {
+  return [...seatsFor("house").values()]
+    .filter((s) => s.hasSeatPage === false && s.stateAbbr === abbr)
+    .map((s) => {
+      const r = retiredHouseSeat(s);
+      const last = s.results.filter((x) => x.year === r.lastYear).at(-1);
+      const demWon = last ? last.demPct > last.repPct : null;
+      return {
+        geoid: s.geoid!, name: s.seatId.toUpperCase(), ...r,
+        lastHref: pastElectionHref("house", s.seatId, r.lastYear) ?? null,
+        lastWinner: last ? (demWon ? last.demCandidate : last.repCandidate) ?? null : null,
+        lastWinnerParty: last ? (demWon ? last.demParty ?? "D" : last.repParty ?? "R") : null,
+        lastMargin: last ? Math.abs(last.demPct - last.repPct) : null,
+      };
+    });
 }
 
 // The state pages' stateName is what the seat label uses; forecastData's presidential rows only
@@ -328,7 +378,8 @@ function hasPage(r: PastResult): boolean {
 // like any other year. Left out until called: a race still to be decided (Louisiana's runoffs).
 //
 // Each candidate's share is their own count. Where a party ran several candidates (Alaska's top
-// four), the margin is the two parties' blocs, as the race page and the county rows read it.
+// four), the margin is still the leader over the runner-up; the party-against-party figure TPL reads
+// is the result's partyMargin.
 const results2026 = new WeakMap<PastResult, RaceResult2026>();
 const round2 = (v: number) => parseFloat(v.toFixed(2));
 
@@ -522,6 +573,8 @@ const DECIDED_ON: Record<string, { date: string; label: string }> = {
   "senate-NJ-2013-special": { date: "2013-10-16", label: "Special election" },
   "senate-MA-2013-special": { date: "2013-06-25", label: "Special election" },
   "house-LA-03-2012": { date: "2012-12-08", label: "Runoff" },
+  "house-LA-05-2026": { date: "2026-12-12", label: "Runoff" },
+  "house-LA-06-2026": { date: "2026-12-12", label: "Runoff" },
   "governor-WI-2012": { date: "2012-06-05", label: "Recall election" },
 };
 
@@ -553,6 +606,21 @@ function calendarRunoff(office: PastElectionOffice, stateAbbr: string, year: num
 
 function countySource(office: PastElectionOffice): Record<string, { state: string; countyName: string }> {
   return office === "senate" ? countySenateData : office === "governor" ? countyGovernorData : office === "president" ? countyPresidentialData : {};
+}
+
+// Third candidates by county (scripts/build-county-third-candidates.py and its Wikipedia pass):
+// office|year|special|state|district|fips -> the candidate.
+let thirdByCounty: Map<string, { name: string; tag: string; votes: number }> | null = null;
+function countyThird(office: PastElectionOffice, year: number, isSpecial: boolean, stateAbbr: string, district: number | null, fips: string, result: CountyYearResult): PastElectionCounty["third"] {
+  if (!thirdByCounty) {
+    thirdByCounty = new Map();
+    for (const r of parseCsv(readFileSync(join(process.cwd(), "data-entry", "county_third_candidates.csv"), "utf8")))
+      thirdByCounty.set(`${r.office}|${r.year}|${r.special}|${r.state}|${r.district}|${r.fips}`, { name: r.candidate, tag: r.party, votes: Number(r.votes) });
+  }
+  const t = thirdByCounty.get(`${office}|${year}|${isSpecial ? 1 : 0}|${stateAbbr}|${district ?? ""}|${fips}`);
+  // Checked again against the figures the page shows: the county files can be corrected after the file is built.
+  if (!t || result.totalVotes <= 0 || t.votes <= Math.min(result.demVotes, result.repVotes) || t.votes > result.totalVotes - result.demVotes - result.repVotes) return undefined;
+  return { ...t, pct: (t.votes / result.totalVotes) * 100 };
 }
 
 function houseCountyResult(r: { dem: number; gop: number; oth: number; total: number }): CountyYearResult {
@@ -652,8 +720,13 @@ export function getPastElection(office: PastElectionOffice, seatIdRaw: string, y
   const swOverride = sw && sw.date && sw.date !== generalDay
     ? { date: sw.date, label: sw.date > generalDay ? "Runoff" : seat.stateAbbr === "LA" ? "Jungle primary, decided outright" : "Decided in the primary" }
     : undefined;
-  const runoff = sw ? !!swOverride && swOverride.label === "Runoff" : calendarRunoff(office, seat.stateAbbr, year, isSpecial, seatName);
-  const override = sw ? swOverride : DECIDED_ON[office === "house" ? `house-${seatName}-${year}` : `${office}-${seat.stateAbbr}-${year}${isSpecial ? "-special" : ""}`];
+  const roundKey = office === "house" ? `house-${seatName}-${year}` : `${office}-${seat.stateAbbr}-${year}${isSpecial ? "-special" : ""}`;
+  const override = sw ? swOverride : DECIDED_ON[roundKey];
+  // The decisive-date table also covers the House runoffs the race calendar does not flag (2012, 2014, 2026).
+  const runoff = override?.label === "Runoff" || (!sw && calendarRunoff(office, seat.stateAbbr, year, isSpecial, seatName));
+  // A runoff's earlier round, or a ranked-choice race's first choices (`mode` on the entry).
+  const earlier = sw ? null : firstRoundFor(roundKey);
+  const firstRound = earlier && (runoff || earlier.mode) ? earlier : null;
   const decidedOn = override?.date ?? generalDay;
   const dateLabel = `${override?.label ?? "General election"}, ${formatLongDate(decidedOn)}`;
 
@@ -663,6 +736,12 @@ export function getPastElection(office: PastElectionOffice, seatIdRaw: string, y
   const winner: "dem" | "rep" = margin < 0 ? "dem" : "rep";
   const uncontested = (!r.demCandidate && r.demPct === 0) || (!r.repCandidate && r.repPct === 0);
 
+  // A ranked-choice race's first-choice party vote, where TPL reads it in place of the result shown
+  // (data/rcvPartyVote.ts; 2026: tpl_margin in the results snapshot).
+  const rcvVote = sw || office === "president" ? undefined : rcvPartyVoteFor(warOffice(office) as "S" | "G" | "H", office === "house" ? seatName : seat.stateAbbr, year);
+  const partyMargin = sw ? null : year === electionYear ? results2026.get(r)?.partyMargin ?? null : rcvVote ? parseFloat((((rcvVote.rep - rcvVote.dem) / rcvVote.total) * 100).toFixed(2)) : null;
+  // Alaska's polls ask the two-candidate final round. Won on first choices, there was none: the party vote is the nearest read.
+  const pollsReadPartyVote = partyMargin != null && firstRound?.mode === "majority";
   const rows = sw ? [] : warRows(office, seat.stateAbbr, year, isSpecial, seatName);
   const warFor = (name: string | undefined) => {
     if (!name) return null;
@@ -676,7 +755,7 @@ export function getPastElection(office: PastElectionOffice, seatIdRaw: string, y
     const w = anyRow.generic != null ? anyRow.genericWeight : 0;
     const baseline = w > 0 ? w * anyRow.generic! + (1 - w) * anyRow.leanBaseline : anyRow.leanBaseline;
     return {
-      expected: anyRow.expected, residual: margin - anyRow.expected,
+      expected: anyRow.expected, residual: (partyMargin ?? margin) - anyRow.expected,
       baseline, ballotWeight: w, ballotMargin: anyRow.generic, leanMargin: anyRow.leanBaseline,
       incumbency: anyRow.expected - anyRow.houseOthers - anyRow.ffStructuralPts - baseline,
       money: anyRow.ffStructuralPts, houseOthers: anyRow.houseOthers,
@@ -768,6 +847,12 @@ export function getPastElection(office: PastElectionOffice, seatIdRaw: string, y
       const prevCounty = previous ? countyResult(office, fips, previous.year, previous.isSpecial) : null;
       counties.push({ fips, name: c.countyName, result, previous: prevCounty });
     }
+  }
+  if (live) {
+    const liveThird = new Map(live.counties.flatMap((c) => (c.result.third ? [[c.fips, c.result.third] as const] : [])));
+    for (const c of counties) { const t = liveThird.get(c.fips); if (t) c.third = t; }
+  } else if (!sw) {
+    for (const c of counties) { const t = countyThird(office, year, isSpecial, seat.stateAbbr, office === "house" ? seat.district ?? 1 : null, c.fips, c.result); if (t) c.third = t; }
   }
   counties.sort((a, b) => b.result.totalVotes - a.result.totalVotes);
 
@@ -868,8 +953,10 @@ export function getPastElection(office: PastElectionOffice, seatIdRaw: string, y
     office,
     officeLabel,
     seatId: seat.seatId,
-    seatHref: office === "president" || sw || (office === "house" && seat.hasSeatPage === false) ? `/states/${seat.stateAbbr.toLowerCase()}` : `/${office}/${seat.seatId}`,
+    seatHref: office === "house" && seat.hasSeatPage === false ? null
+      : office === "president" || sw ? `/states/${seat.stateAbbr.toLowerCase()}` : `/${office}/${seat.seatId}`,
     seatLabel,
+    retired: office === "house" && seat.hasSeatPage === false ? retiredHouseSeat(seat) : null,
     stateAbbr: seat.stateAbbr,
     stateName: seat.stateName,
     year,
@@ -883,6 +970,7 @@ export function getPastElection(office: PastElectionOffice, seatIdRaw: string, y
     congressionalDistrictMethod,
     statewide: sw ? { source: sw.source, status: sw.status, note: sw.note, short: seat.statewide!.label } : null,
     runoff,
+    firstRound,
     decidedOn,
     dateLabel,
     dem: candidate("dem"),
@@ -903,7 +991,9 @@ export function getPastElection(office: PastElectionOffice, seatIdRaw: string, y
     countiesInState: office === "house" ? counties.length : stateCounties.length,
     model,
     warHref: `/war?race=${year}-${seat.stateAbbr}-${warOffice(office)}-${encodeURIComponent(warRaceLabel(office, isSpecial, seatName))}`,
-    polling: sw ? null : buildPolling(office, seat.stateAbbr, year, isSpecial, override && override.label !== "Runoff" ? decidedOn : generalDay, margin, runoff, seatName),
+    polling: sw ? null : buildPolling(office, seat.stateAbbr, year, isSpecial, override && override.label !== "Runoff" ? decidedOn : generalDay, pollsReadPartyVote ? partyMargin! : margin, runoff, seatName),
+    partyMargin,
+    pollsReadPartyVote,
     seatElections,
     ballot: stateBallot(seat.stateAbbr, year, `/${office}/${seat.seatId}/${year}`),
     sources,
@@ -916,7 +1006,7 @@ function partyLabelOf(label: string): string | undefined {
   return PARTY_LABEL[label] ?? label;
 }
 function statewideSourceLabel(source: string): string {
-  return source === "medsl" ? "MIT Election Lab precinct returns, summed by county" : source === "civicapi" ? "official counts via civicAPI" : source === "wikipedia" ? "state canvass via Wikipedia" : source === "openelections" ? "county returns via OpenElections" : source === "la_sos" ? "Louisiana Secretary of State" : source === "state" ? "state election board returns, summed by county" : source === "heda" ? "precinct returns from the Harvard Election Data Archive, summed by county" : source;
+  return source === "medsl" ? "MIT Election Lab precinct returns, summed by county" : source === "civicapi" ? "official counts via civicAPI" : source === "wikipedia" ? "state canvass via Wikipedia" : source === "openelections" ? "county returns via OpenElections" : source === "la_sos" ? "Louisiana Secretary of State" : source === "in_sos" ? "Indiana Election Division" : source === "vest" ? "Voting and Election Science Team precinct returns, summed by county" : source === "state_file" ? "state election office returns" : source === "state" ? "state election board returns, summed by county" : source === "heda" ? "precinct returns from the Harvard Election Data Archive, summed by county" : source;
 }
 
 // ── The state's ballot ────────────────────────────────────────────────────────

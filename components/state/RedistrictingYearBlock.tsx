@@ -92,6 +92,9 @@ export default function RedistrictingYearBlock({ stateAbbr, stateFips, year, las
                   ) : (
                     <span className="text-sm font-bold" style={{ color: "var(--app-text-primary)" }}>{d.name}</span>
                   )}
+                  {d.eliminated && (
+                    <span className="text-[10px] uppercase tracking-wider font-semibold" style={{ color: "var(--app-text-muted)" }}>Eliminated</span>
+                  )}
                   {d.pviNew != null && (
                     <span className="flex items-center gap-1.5">
                       <span className="text-[10px] uppercase tracking-wider font-semibold" style={{ color: "var(--app-text-very-muted)" }}>PVI</span>

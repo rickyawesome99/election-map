@@ -75,7 +75,8 @@ export function modelReview2026(): ModelReviewData {
     const office = r.office as MrOffice;
     const called = r.called === "1" && !!r.winner_party;
     asOf = Math.max(asOf, Date.parse(r.fetched_at) || 0);
-    const a = Number(r.margin);
+    // Graded party against party where the saved row keeps one (Alaska's split fields): that is what was forecast.
+    const a = Number(r.tpl_margin || r.margin);
     if (r.contest !== "contested") {
       uncontested += 1;
       const dem = r.contest.endsWith("-D");

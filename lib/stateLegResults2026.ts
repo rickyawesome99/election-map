@@ -174,7 +174,9 @@ function load(): Loaded {
     for (const c of leaders) winners[seatParty(c.party)] += 1;
 
     const feedPct = r.pct_reporting_feed === "" ? null : Number(r.pct_reporting_feed);
+    // A runoff's count is complete; AP's snapshot row is still the first round, so it says nothing about it.
     const counted = total <= 0 ? null
+      : / runoff\)$/.test(r.source) ? 1
       : apRow?.pctExpected ? Math.min(1, (apRow.pctExpected / 100) * (apRow.total > 0 ? total / apRow.total : 1))
       : feedPct && feedPct > 0 ? Math.min(1, feedPct / 100)
       : null;

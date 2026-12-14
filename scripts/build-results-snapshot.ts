@@ -51,7 +51,7 @@ const SEAT_COLUMNS = [
   "dem_votes", "rep_votes", "other_votes", "total_votes", "party_d_votes", "party_r_votes", "margin", "feed_pct_reporting", "counted_share",
   "called", "called_at", "winner_party", "winner_name", "flip",
   "forecast_margin", "forecast_rating", "projected_margin", "projected_sigma", "projected_total", "projection_tier",
-  "county_votes", "candidates", "last_updated", "fetched_at", "source", "runoff",
+  "county_votes", "candidates", "last_updated", "fetched_at", "source", "runoff", "first_round", "tpl_margin",
 ] as const;
 const COUNTY_COLUMNS = [
   "office", "race_id", "label", "state", "fips", "county", "region_type", "feed_pct_reporting",
@@ -215,14 +215,34 @@ function applyCertified(raw: FeedRace, cert: CertRace | undefined): { raw: FeedR
   return { raw: { ...raw, candidates, region_results: regions }, changed };
 }
 
-/** Louisiana's two House seats that went to the Dec 12 runoff. The row's votes stay the November round's party
- *  blocs (the site counts Louisiana's House vote as the November party vote); the runoff decides the names, the
- *  call and the winner, and its count goes in the `runoff` column (the race page's note reads it). Counts: Secretary of State, voterportal.sos.la.gov (unofficial when read 2026-12-13):
- *  LA-05 Firment 83,499, Moore 60,718; LA-06 Miguez 80,132, Banks 62,091. */
-const RUNOFFS: Record<string, { dem: string; rep: string; winner: "D" | "R"; winnerName: string; at: string; runoff: string }> = {
-  "house|2205": { dem: "Pat Moore", rep: "Gabe Firment", winner: "R", winnerName: "Gabe Firment", at: "2026-12-12", runoff: "Gabe Firment (Republican) 83499; Pat Moore (Democratic) 60718" },
-  "house|2206": { dem: "Chauna Banks", rep: "Blake Miguez", winner: "R", winnerName: "Blake Miguez", at: "2026-12-12", runoff: "Blake Miguez (Republican) 80132; Chauna Banks (Democratic) 62091" },
+/** Louisiana's two House seats that went to the Dec 12 runoff. A race decided in a runoff is counted on the
+ *  runoff everywhere (user decision 2026-12-13): the row's votes, candidates, parish rows, call and winner are the
+ *  runoff's, read from data-entry/results_2026_runoffs.csv (Secretary of State, voterportal.sos.la.gov, by parish;
+ *  unofficial when read 2026-12-13: LA-05 Firment 83,499, Moore 60,718; LA-06 Miguez 80,132, Banks 62,091).
+ *  The November all-party round's candidate list is kept in the `first_round` column, and the past-election page
+ *  shows that round in full (scripts/build-first-round-results.py). */
+const RUNOFFS: Record<string, { dem: string; rep: string; winner: "D" | "R"; at: string }> = {
+  "house|2205": { dem: "Pat Moore", rep: "Gabe Firment", winner: "R", at: "2026-12-12" },
+  "house|2206": { dem: "Chauna Banks", rep: "Blake Miguez", winner: "R", at: "2026-12-12" },
 };
+const RUNOFFS_FILE = join(process.cwd(), "data-entry", "results_2026_runoffs.csv");
+
+/** The live race rewritten as its runoff; `firstRound` is the earlier round's candidate list as the seats file prints it. */
+function asRunoff(key: string, live: LiveRace): { live: LiveRace; firstRound: string } | null {
+  const r = RUNOFFS[key];
+  if (!r) return null;
+  const [office, id] = key.split("|");
+  const rows = parseCsv(readFileSync(RUNOFFS_FILE, "utf8")).filter((x) => x.office === office && x.race_id === id);
+  if (!rows.length) throw new Error(`${key}: no runoff rows in ${RUNOFFS_FILE}`);
+  const counties = rows.map((x) => ({ fips: x.fips, name: x.county, pct: 100, type: "Parish", dem: Number(x.dem_votes), rep: Number(x.rep_votes), oth: 0, total: Number(x.dem_votes) + Number(x.rep_votes) }));
+  const dem = counties.reduce((a, c) => a + c.dem, 0), rep = counties.reduce((a, c) => a + c.rep, 0), total = dem + rep;
+  const cand = (name: string, party: string, votes: number, won: boolean) => ({ name, party, votes, percent: (votes / total) * 100, winner: won, incumbent: false });
+  const candidates = [cand(r.dem, "Democratic", dem, r.winner === "D"), cand(r.rep, "Republican", rep, r.winner === "R")].sort((a, b) => b.votes - a.votes);
+  return {
+    live: { ...live, percentReporting: 100, called: true, calledAt: r.at, winner: r.winner, dem, rep, oth: 0, total, candidates, counties },
+    firstRound: live.candidates.map((c) => `${c.name} (${c.party}) ${c.votes}`).join("; "),
+  };
+}
 
 /** Alaska ranked-choice races that went to a tabulation: the seat row carries the FINAL round (site rule), which
  *  the feed never sends (it stays on first choices). dem / rep are the slots' final-round votes; exhausted ballots
@@ -245,6 +265,7 @@ async function main() {
   const certified: Record<string, CertRace> = process.argv.includes("--no-certified") || !existsSync(CERTIFIED_FILE) ? {} : JSON.parse(readFileSync(CERTIFIED_FILE, "utf8")).races;
   const certifiedBy = new Map<string, CertRace["kind"]>();
 
+  const firstRounds = new Map<string, string>();
   // As the Results page: test payloads read as nothing in; the night fit is over every race at once.
   const pairs = all.map((prior) => {
     const fed = prior.civicId ? held.get(prior.civicId) ?? raw.get(prior.civicId) : undefined;
@@ -256,7 +277,9 @@ async function main() {
     // A held race keeps any call the feed has made since.
     const latest = prior.civicId && held.has(prior.civicId) ? normalizeRace(prior, raw.get(prior.civicId)!.raw as never) : null;
     if (live && latest?.called && !live.called) { live.called = true; live.calledAt = latest.calledAt; live.winner = latest.winner; }
-    return { prior, live: live?.testData ? null : live };
+    const ran = live && !live.testData ? asRunoff(key, live) : null;
+    if (ran) firstRounds.set(key, ran.firstRound);
+    return { prior, live: ran ? ran.live : live?.testData ? null : live };
   });
   const fit = fitNight(pairs.flatMap(({ prior, live }) => nightObservations(prior, live)));
 
@@ -284,10 +307,13 @@ async function main() {
     if (live?.candidates.some((c) => c.winner) === false && proj.locked) console.warn(`  ${prior.label}: called, but no candidate carries the winner flag`);
 
     const runoff = RUNOFFS[`${prior.office}|${prior.id}`];
-    if (runoff) {
+    if (runoff && live) {
       Object.assign(seats[seats.length - 1], {
-        dem_name: runoff.dem, rep_name: runoff.rep, dem_incumbent: 0, rep_incumbent: 0, called: 1, called_at: runoff.at, winner_party: runoff.winner, winner_name: runoff.winnerName,
-        flip: prior.seatParty && runoff.winner !== prior.seatParty ? 1 : 0, runoff: runoff.runoff,
+        dem_name: runoff.dem, rep_name: runoff.rep, dem_incumbent: 0, rep_incumbent: 0, called: 1, called_at: runoff.at, winner_party: runoff.winner,
+        winner_name: runoff.winner === "D" ? runoff.dem : runoff.rep, flip: prior.seatParty && runoff.winner !== prior.seatParty ? 1 : 0,
+        // The count is complete: the needle's turnout expectation was for November, not a December runoff.
+        counted_share: 1, projected_margin: round(marginOf(live.dem, live.rep, live.total)), projected_sigma: 0, projected_total: live.total,
+        source: "runoff", runoff: runoff.at, first_round: firstRounds.get(`${prior.office}|${prior.id}`) ?? "",
       });
     }
 
@@ -298,6 +324,23 @@ async function main() {
         dem_votes: final.dem, rep_votes: final.rep, other_votes: 0, total_votes: total, party_d_votes: final.dem, party_r_votes: final.rep,
         margin: round(marginOf(final.dem, final.rep, total)), candidates: final.candidates, source: "rcv_final",
       });
+    }
+
+    // Alaska, won on first choices with a party's vote split (user rule 2026-12-14): the row shows the leader
+    // against the runner-up, as any result does, and tpl_margin keeps party against party (every Republican
+    // less every Democrat, the party_*_votes columns) for the model and for grading the forecast.
+    // A race that went to a tabulation shows its final round (above); its party vote is not a D-vs-R read here.
+    if (prior.state === "AK" && !final && live && live.total > 0) {
+      const top = (label: string) => live.candidates.filter((c) => c.party.startsWith(label)).sort((a, b) => b.votes - a.votes)[0];
+      const d = top("Democrat"), r = top("Republican");
+      if (prior.dem.party === "D" && prior.rep.party === "R" && d && r && (d.votes < live.dem || r.votes < live.rep)) {
+        const lead = [...live.candidates].sort((a, b) => b.votes - a.votes).slice(0, 2);
+        if (!lead.includes(d) || !lead.includes(r)) console.warn(`  ${prior.label}: the two leaders are not one Democrat and one Republican; left as party blocs`);
+        else Object.assign(seats[seats.length - 1], {
+          dem_votes: d.votes, rep_votes: r.votes, other_votes: live.total - d.votes - r.votes, margin: round(marginOf(d.votes, r.votes, live.total)),
+          tpl_margin: round(marginOf(live.dem, live.rep, live.total)),
+        });
+      }
     }
 
     const base = { office: prior.office, race_id: prior.id, label: prior.label, state: prior.state };
