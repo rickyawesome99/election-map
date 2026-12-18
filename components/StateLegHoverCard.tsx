@@ -13,7 +13,9 @@ export function HoverBox({ boxRef, width = 228, pinned = false, children }: { bo
     <div
       ref={boxRef}
       className={pinned ? "rounded-lg" : "hidden md:block absolute z-20 pointer-events-none rounded-lg"}
-      style={{ width, padding: "10px 12px", background: "var(--app-panel)", border: "1px solid var(--app-border)", boxShadow: "0 4px 16px rgba(0,0,0,0.18)", color: "var(--app-text-primary)" }}
+      // Hover: the content's width, no more, with `width` as the most (a sentence wraps there).
+      // Pinned: the pinned card's fixed width.
+      style={{ ...(pinned ? { width } : { width: "max-content", minWidth: 140, maxWidth: width }), padding: "9px 11px", background: "var(--app-panel)", border: "1px solid var(--app-border)", boxShadow: "0 4px 16px rgba(0,0,0,0.18)", color: "var(--app-text-primary)" }}
     >
       {children}
     </div>
@@ -22,7 +24,8 @@ export function HoverBox({ boxRef, width = 228, pinned = false, children }: { bo
 
 /** The card's name; `aside` (a margin) sits in the top right, as on the Results page's county card. */
 export function HoverTitle({ children, aside }: { children: ReactNode; aside?: ReactNode }) {
-  const name = <div className="min-w-0 text-[10.5px] font-bold uppercase tracking-[0.07em]" style={{ textWrap: "balance" }}>{children}</div>;
+  // contain: the name wraps to the width the rows give the card rather than widening it.
+  const name = <div className="min-w-0 flex-1 text-[10.5px] font-bold uppercase tracking-[0.07em]" style={{ textWrap: "balance", contain: "inline-size" }}>{children}</div>;
   return aside
     ? <div className="mb-1.5 flex items-start justify-between gap-2">{name}<div className="shrink-0">{aside}</div></div>
     : <div className="mb-1.5">{name}</div>;

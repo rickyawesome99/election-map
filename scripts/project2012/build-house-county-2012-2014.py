@@ -14,7 +14,7 @@ set. A one-county district with no clean set takes its certified total.
   data-entry/house_district_county_results_2012_2014.csv   one row per district and county, certified slots
   data-entry/county_house_results_{2012,2014}.csv          one row per county, true party, 2016+ layout
 The district-by-county rows stay out of house_district_county_results.csv (read by the model) until Phase 3.
-Not built: Alaska (no borough returns); Columbia, Ouachita and Union AR in 2012 (PARTIAL).
+Not built: Alaska (no borough returns).
 
 Usage: OE_CACHE=/path python3 scripts/project2012/build-house-county-2012-2014.py --report [ST ...] | --write
 """
@@ -178,9 +178,10 @@ CD_COUNTIES = collections.defaultdict(set)
 AT_LARGE = {"AK", "DE", "MT", "ND", "SD", "VT", "WY"}
 COUNTY_CDS = collections.defaultdict(set)
 PRES_2012 = {}
-# Counties with no return in any source found: Columbia, Ouachita and Union are absent from the Arkansas results
-# system for every 2012 contest (together Jeffress 15,306, Cotton 18,476 by subtraction from the certified total).
-PARTIAL = {(2012, "AR", 4): {"05027", "05103", "05139"}}
+# Counties with no return in any source found (district kept, these counties flagged missing). Columbia, Ouachita and
+# Union, Arkansas 2012, absent from the state's results system, were found 2026-12-17 in the Secretary of State's
+# "Voices" 2012 report (p. 24) and added to house_county_2012_2014/ar_2012.csv; AR-04 now reconciles exactly.
+PARTIAL = {}
 
 
 def load_cd_counties():

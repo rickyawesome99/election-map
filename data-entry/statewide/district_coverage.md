@@ -240,9 +240,9 @@
 - wa-lieutenant-governor-2016: census blocks, 116th Congress; divided counties by 2016 GOV+USS+PRES
 - wa-lieutenant-governor-2020: census blocks, 116th Congress; divided counties by 2020 GOV+PRES
 - wa-secretary-of-state-2022-special: census blocks, 118th Congress; divided counties by 2022 USS
-- wi-attorney-general-2026: census blocks, 119th Congress; divided counties by 2024 USS+PRES
-- wi-secretary-of-state-2026: census blocks, 119th Congress; divided counties by 2024 USS+PRES
-- wi-treasurer-2026: census blocks, 119th Congress; divided counties by 2024 USS+PRES
+- wi-attorney-general-2026: census blocks, 119th Congress; divided counties by 2026 GOV
+- wi-secretary-of-state-2026: census blocks, 119th Congress; divided counties by 2026 GOV
+- wi-treasurer-2026: census blocks, 119th Congress; divided counties by 2026 GOV
 
 ## counties + precinct votes
 

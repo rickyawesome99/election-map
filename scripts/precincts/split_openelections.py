@@ -9,6 +9,7 @@ build_results_medsl.py can place them like any other year.
 
   python3 scripts/precincts/split_openelections.py MS 2019
   python3 scripts/precincts/split_openelections.py KY 2023
+  python3 scripts/precincts/split_openelections.py MS 2026   # U.S. Senate and House, transcribed from the counties' scanned recap sheets
   python3 scripts/precincts/split_openelections.py MI 2018 precinct oe   # second input beside MEDSL's: build with --variant oe --only SLDU
   python3 scripts/precincts/split_openelections.py NJ 2017 municipal   # town-level rows (no precinct file exists)
 """
@@ -148,6 +149,8 @@ def main() -> None:
             d["office"] = d["office"].str.replace(r" unexpired 2-year term$", "", regex=True)
         d["office"] = d["office"].map(lambda o: "USS_S" if o == "u.s. senate special" else OFFICE.get(o) if year > 2015 else office_code(o))
         d = d[d["office"].notna()]
+        if (st, year) == ("MS", 2026):  # no regular legislative election: the "State House" rows are the Nov 3 specials for districts 70 and 77
+            d = d[d["office"] != "SLDL"]
         ck = list(zip(d["county"].str.lower().str.strip(), d["office"], d["district"].str.strip().str.lstrip("0")))
         if p.name in extra:  # an extra county file adds only the contests the statewide file lacks for that county
             d = d[[k not in seen for k in ck]]

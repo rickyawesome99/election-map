@@ -93,7 +93,7 @@ export const SOURCE_GROUPS: SourceGroup[] = [
           { data: "House by county, 2022 (SD, TN, WV, WY) and 2024; New York House 2018", where: "scripts/fetch-openelections-house-*.py · fill-county-house-2018-ny-openelections.py" },
           { data: "Tennessee 2022 precinct returns", where: "data-entry/medsl/tn22_openelections_precinct.csv" },
           { data: "House by county, 2012 and 2014 (county files, and precinct files summed where a state has no county file); Missouri 2012 Senate and governor, with the Kansas City election board added to Jackson County", where: "scripts/project2012/build-house-county-2012-2014.py · build-county-senate-governor.py" },
-          { data: "County returns for the other statewide offices, 2012–2015 (152 of the 173 races with county rows)", where: "scripts/project2012/build-statewide-2012-2015.py → data-entry/statewide/statewide_county_results.csv" },
+          { data: "County returns for the other statewide offices, 2012–2015 (139 of the 225 races with county rows); Nebraska, Oklahoma and Oregon 2014 precinct returns on the site's precinct layer, for how a county divided between congressional districts split its Senate and governor vote", where: "scripts/project2012/build-statewide-2012-2015.py → data-entry/statewide/statewide_county_results.csv · build-precinct-layer-pieces.py → build-statewide-by-cd.py" },
         ],
         note: "Coverage has to be re-surveyed every cycle; a state's 2024 folder says nothing about its 2022 one.",
       },
@@ -108,8 +108,10 @@ export const SOURCE_GROUPS: SourceGroup[] = [
         uses: [
           { data: "House by county from the state's own canvass: Louisiana, North Carolina, Virginia, Maryland, Iowa; by town for Massachusetts, Connecticut, Maine 2014 and New Hampshire 2014; single states and districts gathered by hand (AL, UT, WV 2012, NY 2012, SD 2012, AR, IN-03 2014, WA-01 and WA-04 2012)", where: "scripts/project2012/convert-house-county-sources.py → data-entry/house_county_2012_2014/" },
           { data: "North Carolina State Board of Elections 2012 results file, for the state's ten Council of State offices by county", where: "data-entry/statewide/raw/state_files/ · scripts/project2012/build-statewide-2012-2015.py" },
+          { data: "Down-ballot statewide offices by county from the states' certified reports: Maryland State Board 2014 (attorney general, comptroller), Utah Lieutenant Governor's canvass 2012 and 2014, Idaho canvass 2014 (controller), Colorado 2012 (CU regent), Connecticut 2014 by town (four offices, fusion lines merged), South Dakota Secretary of State 2012 (PUC), Alabama Secretary of State 2012 (PSC president) and the 2014 certified canvass (eight offices), Massachusetts electionstats 2014 by town (Secretary of the Commonwealth). Each office's county sums equal the certified count", where: "data-entry/statewide/raw/state_sources/ · scripts/project2012/convert-statewide-official-2012-2015.py → raw/state_files/" },
+          { data: "Arkansas Secretary of State, “Voices” 2012 report p. 24: AR-04 2012 House in Columbia, Ouachita and Union counties, which the state's results system leaves out", where: "data-entry/house_county_2012_2014/ar_2012.csv" },
         ],
-        note: "Gaps that no source filled: Alaska in both years, and Columbia, Ouachita and Union counties, Arkansas, 2012.",
+        note: "Alaska 2012 and 2014 are built from precinct returns (see the Alaska Division of Elections entry).",
       },
       {
         name: "MIT Election Data and Science Lab — precinct-level returns", publisher: "Harvard Dataverse", url: "https://dataverse.harvard.edu/dataverse/medsl_election_returns", kind: "academic",
@@ -129,6 +131,7 @@ export const SOURCE_GROUPS: SourceGroup[] = [
         name: "Alaska Division of Elections — precinct results and Cast Vote Records", url: "https://www.elections.alaska.gov/election-results/", kind: "official",
         uses: [
           { data: "Every Alaska borough and census-area figure, 2016–2024: precincts assigned to boroughs, and ranked-choice rounds re-tabulated from the CVR for 2022 onward", where: "data-entry/README-ak-cvr-reconstructions.md" },
+          { data: "Alaska boroughs for 2008 (president) and 2012 (president, U.S. House; both precinct returns via the Harvard Election Data Archive) and 2014 (Senate, governor, U.S. House; OpenElections precinct file): precincts placed by name on the 2024 precinct list, district absentee, early and question ballots split by each borough's precinct share, as for 2016–2024", where: "scripts/project2012/build-alaska-boroughs.py → data-entry/alaska_boroughs_2008_2014.csv" },
           { data: "Final-round precinct results for every 2022 and 2024 ranked-choice contest (Senate, U.S. House, legislature), from the CVR exports (22GENR/rcv/CVR_Export.zip, 24GENR/CVR_Export_20241130154411.zip); the 2024 export predates certification and is scaled to the certified turnout", where: "scripts/precincts/build_alaska_rcv.py → public/precincts/results/AK/{2022,2024}.json" },
           { data: "The site's 2022 Senate row and borough rows and the 19 multi-round legislative races of 2022 and 2024, set to their final rounds (Senate from the official RCV report, 22GENR/US SEN.txt)", where: "scripts/precincts/correct_site_alaska_rcv.py" },
         ],

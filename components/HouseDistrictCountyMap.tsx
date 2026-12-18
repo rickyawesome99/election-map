@@ -16,6 +16,8 @@ import { isRealName } from "@/lib/personName";
 import CountyTooltip, { CountyCardClose, CountyCardLink, type CountyTooltipProps } from "@/components/CountyTooltip";
 import { countyDisplayName } from "@/lib/countyName";
 import { countyHref } from "@/lib/countyHref";
+import { useRouter } from "next/navigation";
+import { startPendingNav } from "@/lib/navPending";
 
 // County map of ONE House district on the map in force that year. Counties the district shares
 // with a neighbour are drawn split at the district line: the district's share is painted by its
@@ -171,8 +173,11 @@ export default function HouseDistrictCountyMap({
   const reportRef = useRef(onSelectedChange);
   useEffect(() => { reportRef.current = onSelectedChange; });
   // Read through a ref so the memoized pieces below need not redraw when the callback changes.
-  const openRef = useRef(onOpen);
-  useEffect(() => { openRef.current = onOpen; });
+  // "phone" maps (the race pages) follow the site rule on desktop: a click opens the county's page.
+  const router = useRouter();
+  const open = onOpen ?? (pinTapsProp === "phone" && desktopPointer ? (href: string) => { startPendingNav(href); router.push(href); } : undefined);
+  const openRef = useRef(open);
+  useEffect(() => { openRef.current = open; });
   useEffect(() => { reportRef.current?.(selectedFips); }, [selectedFips]);
   // A new focus request selects that county's district piece (set during render, as PastElectionCountyMap does).
   const [focusN, setFocusN] = useState<number | undefined>(undefined);

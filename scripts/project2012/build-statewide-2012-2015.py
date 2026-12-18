@@ -75,7 +75,7 @@ def extra_groups(state, date):
             for r in csv.DictReader(open(f, newline="", encoding="utf-8-sig", errors="replace")):
                 r = {(k or "").strip().lower(): (v or "").strip() for k, v in r.items()}
                 cand = r.get("candidate", "")
-                if not cand or S.NOT_A_CANDIDATE.match(S.fold(cand)):
+                if not cand or S.NOT_A_CANDIDATE.match(S.fold(cand)) or LOCAL_NOT_A_CANDIDATE.match(S.fold(cand)):
                     continue
                 if spec[1] == "town":
                     name = re.sub(r"^(n|s|e|w)\. ", lambda m: {"n": "north ", "s": "south ", "e": "east ", "w": "west "}[m.group(1)], r.get("town", "").lower())
@@ -85,13 +85,35 @@ def extra_groups(state, date):
                 if not fips:
                     continue
                 v = sum(num(r.get(c)) for c in ("election_day_votes", "advanced_votes", "absentee_by_mail_votes", "provisional_votes")) if spec[1] == "split" else num(r.get(spec[1] if spec[1] in ("votes", "total_votes") else "votes"))
-                groups[(r.get("office", ""), r.get("district", ""))].append((fips, cand, r.get("party", ""), v))
+                groups[(r.get("office", ""), clean_district(r.get("district", "")))].append((fips, cand, r.get("party", ""), v))
     _extra_cache[key] = groups
     return groups
 
 
+# Lines that are not candidates and that the shared pattern does not catch: Washington's "Times Blank Voted",
+# "Times Over Voted" and "Uncertified"; New York City's "BVS Subtotal" (blank, void and scattering).
+LOCAL_NOT_A_CANDIDATE = re.compile(r"^(TIMES (BLANK|OVER|UNDER) VOTED|UNCERTIFIED|BVS SUBTOTAL)$")
+# Rhode Island's file names no county: the precinct is "Barrington 0101", "Providence Limited".
+TOWN_FILES = {"RI"}
+_towns = {}
+
+
+def town_fips(state, precinct):
+    if state not in _towns:
+        _towns[state] = {S.fold(r["town"]): r["county_fips"] for r in csv.DictReader(open(ROOT / "data-entry" / "county_sg_2012_2015" / "new_england_towns.csv")) if r["state"] == state}
+    town = re.sub(r"\s+(\d+[A-Z]?|Limited|Presidential|Federal)$", "", precinct.strip(), flags=re.I)
+    return _towns[state].get(S.fold(town))
+
+
+def clean_district(d):
+    """A district label of "NA" or a stray NUL byte (Florida 2014) means none."""
+    d = (d or "").replace("\x00", "").strip()
+    return "" if d.upper() in ("NA", "N/A") else d
+
+
 COUNTY_ALIAS = {"St Francis": "St. Francis", "LaPort": "LaPorte", "Saint Joseph": "St. Joseph", "Gd. Traverse": "Grand Traverse", "Lewis & Clark": "Lewis and Clark",
-                "Bufaflo": "Buffalo", "Butet": "Butte", "Melletet": "Mellette", "Potetr": "Potter", "Shannon": "Oglala Lakota", "Galvestone": "Galveston"}
+                "Bufaflo": "Buffalo", "Butet": "Butte", "Melletet": "Mellette", "Potetr": "Potter", "Shannon": "Oglala Lakota", "Galvestone": "Galveston",
+                "St Clair": "St. Clair"}
 _set_cache = {}
 
 
@@ -116,6 +138,11 @@ def oe_file_sets(state, date):
     return [(kind, ps, tree["branch"]) for kind, ps in sets]
 
 
+# Files whose county labels are swapped: the TX 2014 county file files Ellis's returns under EL PASO and El Paso's under
+# ELLIS (its governor rows: "EL PASO" Abbott 23,604, Davis 7,963, Ellis County's certified count).
+FILE_COUNTY_SWAP = {"20141104__tx__general__county.csv": {"EL PASO": "Ellis", "ELLIS": "El Paso"}}
+
+
 def read_oe_set(state, kind, paths, branch):
     key = (state, tuple(paths))
     if key in _set_cache:
@@ -136,17 +163,69 @@ def read_oe_set(state, kind, paths, branch):
                 if S.OE_SKIP_PRECINCT.match(r.get("precinct", "")) or S.OE_SKIP_PRECINCT.match(r.get("county", "")):
                     continue
                 county = COUNTY_ALIAS.get(r.get("county") or "", r.get("county") or "") or file_county or ""
-                fips = S.wp.resolve_fips(fmap, county) or S.wp.resolve_fips(fmap, re.sub(r"\s+(county|parish)$", "", county, flags=re.I))
+                county = FILE_COUNTY_SWAP.get(p.split("/")[-1], {}).get(county.upper(), county)
+                if state in TOWN_FILES and not county:
+                    fips = town_fips(state, r.get("precinct", ""))
+                else:
+                    fips = S.wp.resolve_fips(fmap, county) or S.wp.resolve_fips(fmap, re.sub(r"\s+(county|parish)$", "", county, flags=re.I))
                 cand = r.get("candidate", "")
-                if not fips or not cand or S.NOT_A_CANDIDATE.match(S.fold(cand)):
+                if not fips or not cand or S.NOT_A_CANDIDATE.match(S.fold(cand)) or LOCAL_NOT_A_CANDIDATE.match(S.fold(cand)):
                     continue
                 try:
                     v = num(r["votes"]) if r.get("votes") not in (None, "") else num(r.get("total_votes")) if "total_votes" in r else 0
                 except ValueError:
                     continue
-                groups[(r.get("office", ""), r.get("district", ""))].append((fips, cand, r.get("party", ""), v))
+                groups[(r.get("office", ""), clean_district(r.get("district", "")))].append((fips, cand, r.get("party", ""), v))
     _set_cache[key] = groups
     return groups
+
+
+# ── Counties a file holds more than once ───────────────────────────────────────────────────────────────
+# Some files repeat a county's rows two or three times (Alabama 2014: Butler three times, Blount twice), which a
+# statewide count test only sees when the repeats are large. The file's own top-of-ticket race says which: a
+# county whose president, governor or U.S. Senate total is k times its certified total (within 3%) has every
+# figure divided by k; one that is off by another factor is left out (the race then reads as partial).
+REF_OFFICE = [("president", re.compile(r"^president")), ("governor", re.compile(r"^governor")),
+              ("senate", re.compile(r"^(u\.? ?s\.?|united states) senat(e|or)$"))]
+_cert = {}
+
+
+def certified_turnout(year):
+    """(kind, county fips) → certified total votes for that year's president, governor and U.S. Senate race."""
+    if year not in _cert:
+        out = {}
+        if year == 2012:
+            for r in csv.DictReader(open(ROOT / "data" / "county_presidential_results_2008_2024.csv", encoding="utf-8")):
+                if r["total_2012"]:
+                    out[("president", r["county_id"])] = int(float(r["total_2012"]))
+        for kind in ("governor", "senate"):
+            f = ROOT / "data-entry" / f"county_{kind}_results_{year}.csv"
+            if f.exists():
+                for r in csv.DictReader(open(f)):
+                    if r.get(f"total_{year}"):
+                        out[(kind, r["county_id"])] = int(float(r[f"total_{year}"]))
+        _cert[year] = out
+    return _cert[year]
+
+
+def county_factors(year, groups):
+    """County fips → k (its rows are in the file k times) or None (its total is off by some other factor)."""
+    cert = certified_turnout(year)
+    for kind, pat in REF_OFFICE:
+        tot = defaultdict(int)
+        for (office, _d), rows in groups.items():
+            if pat.match(office.strip().lower()):
+                for fips, _c, _p, v in rows:
+                    tot[fips] += v
+        pairs = {f: (v, cert[(kind, f)]) for f, v in tot.items() if cert.get((kind, f))}
+        if len(pairs) < 0.5 * max(1, len(tot)) or not pairs:
+            continue
+        out = {}
+        for f, (v, c) in pairs.items():
+            r = v / c
+            out[f] = next((k for k in (1, 2, 3, 4) if abs(r / k - 1) <= 0.03), None)
+        return out
+    return {}
 
 
 def found_from(race, groups, detail):
@@ -155,11 +234,21 @@ def found_from(race, groups, detail):
         keys = sorted(keys, key=lambda k: -S.office_overlap(race, k[0]))[:1]
     if not keys:
         return None
+    factor = county_factors(race.year, groups)
     counties, parties = defaultdict(lambda: defaultdict(int)), {}
     for fips, cand, party, v in groups[keys[0]]:
-        counties[fips][cand] += v
+        k = factor.get(fips, 1)
+        if k is None:
+            continue
+        counties[fips][cand] += v // k
         if party:
             parties.setdefault(cand, party)
+    fixed = sorted(f for f, k in factor.items() if k and k > 1 and f in counties)
+    dropped = sorted(f for f, k in factor.items() if k is None and any(x[0] == f for x in groups[keys[0]]))
+    if fixed:
+        detail += f"; {len(fixed)} counties repeated in the file and divided ({', '.join(fixed)})"
+    if dropped:
+        detail += f"; {len(dropped)} counties left out, their total off the certified turnout ({', '.join(dropped)})"
     return S.Found("openelections", f"OpenElections {race.state} {race.date}, office {keys[0][0]!r} ({detail})", {k: dict(v) for k, v in counties.items()}, parties)
 
 
@@ -191,7 +280,7 @@ def state_file_reading(race):
     groups = defaultdict(list)
     for r in csv.DictReader(open(f, newline="")):
         # a five-digit code is taken as it is (St. Louis County and City share a name the map cannot tell apart)
-        fips = r["county"] if re.fullmatch(r"\d{5}", r["county"]) else S.wp.resolve_fips(fmap, r["county"])
+        fips = r["county"] if re.fullmatch(r"\d{5}", r["county"]) else S.wp.resolve_fips(fmap, COUNTY_ALIAS.get(r["county"], r["county"]))
         if fips and not S.NOT_A_CANDIDATE.match(S.fold(r["candidate"])):
             groups[(r["office"], "")].append((fips, r["candidate"], r["party"], int(r["votes"])))
     found = found_from(race, groups, f.name)
@@ -238,17 +327,9 @@ def repeated(found, race, k):
 
 def openelections_extra(race):
     groups = extra_groups(race.state, race.date)
-    keys = S.pick_group(race, groups, lambda rows: {c for _, c, _, _ in rows})
-    if len(keys) > 1:
-        keys = sorted(keys, key=lambda k: -S.office_overlap(race, k[0]))[:1]
-    if not keys:
+    if not groups:
         return None
-    counties, parties = defaultdict(lambda: defaultdict(int)), {}
-    for fips, cand, party, v in groups[keys[0]]:
-        counties[fips][cand] += v
-        if party:
-            parties.setdefault(cand, party)
-    return S.Found("openelections", f"OpenElections {race.state} {race.date}, office {keys[0][0]!r} ({EXTRA[(race.state, race.date)][0]})", {k: dict(v) for k, v in counties.items()}, parties)
+    return found_from(race, groups, EXTRA[(race.state, race.date)][0])
 
 
 def main():

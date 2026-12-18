@@ -81,7 +81,7 @@ def main():
             continue
         code = next((c for pat, c in HEDA_CODE if re.search(pat, r["office"].lower())), None)
         own = ppieces.get((year, st, code)) if code and r["special"] == "0" and r["date"][5:7] == "11" and r["dem_party"] == "D" and r["rep_party"] == "R" else None
-        res, lost = bycd.estimate(cv, shares, ds, own)
+        res, lost = bycd.estimate(cv, shares, ds, own, lone=bycd.lone_party(sum(v[0] for v in cv.values()), sum(v[1] for v in cv.values())))
         method = "counties + precinct votes" if any(res[d][4] > 0 for d in ds) else "counties + top of ticket"
         if lost:
             print(f"  {rid}: counties with no piece table: {lost}")

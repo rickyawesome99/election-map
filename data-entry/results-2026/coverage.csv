@@ -205,10 +205,10 @@ WV,senate,1,1,,,civicAPI,0,0,1,0,,
 WV,house,2,2,,,civicAPI,0,0,2,0,,
 WV,state_house,100,100,,,AP via NYT (unofficial)/civicAPI,0,2,98,0,,0.0
 WV,state_senate,19,19,,,civicAPI,0,0,19,0,,0.0
-WI,governor,1,1,,,civicAPI,0,0,1,0,,
-WI,house,8,8,,,civicAPI,0,0,8,0,,
-WI,state_house,99,99,,,AP via NYT (unofficial)/civicAPI,0,99,13,0,,0.372
-WI,state_senate,17,17,,,AP via NYT (unofficial)/civicAPI,0,17,3,0,,0.128
+WI,governor,1,1,,,Wisconsin Elections Commission,0,0,1,1,0.187,
+WI,house,8,8,,,Wisconsin Elections Commission,0,1,8,8,2.437,
+WI,state_house,99,99,,,Wisconsin Elections Commission,0,86,99,99,0.617,0.0
+WI,state_senate,17,17,,,Wisconsin Elections Commission,0,14,17,17,0.63,0.0
 WY,senate,1,1,,,Wyoming Secretary of State,0,1,1,1,0.555,
 WY,governor,1,1,,,Wyoming Secretary of State,0,1,1,1,0.647,
 WY,house,1,1,,,Wyoming Secretary of State,0,1,1,1,0.563,

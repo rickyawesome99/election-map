@@ -17,6 +17,7 @@ where the file has them, otherwise build.py sums the counties).
     de_doe            DE               Department of Elections JSON: every contest by election district, vote types in columns
     ks_sos            KS               SoS precinct workbooks, one per office: a long sheet for 101 counties, a wide sheet for each of the four largest
     ct_sots           CT               SOTS report download: governor and district contests by polling place (CSV)
+    wi_wec            WI               Elections Commission ward-by-ward workbook: a sheet per contest, a line per reporting unit
     vt_sos            VT               SoS election-result-data.xml: every office by town (split towns by House district part)
 """
 import csv, io, json, re, zipfile
@@ -820,4 +821,55 @@ def de_doe(state="DE"):
     return out, unmatched
 
 
-ADAPTERS = {"de_doe": de_doe, "ks_sos": ks_sos, "md_sbe": md_sbe, "ma_sec": ma_sec, "ct_sots": ct_sots, "ri_boe": ri_boe, "nm_sos": nm_sos, "me_sos": me_sos, "vt_sos": vt_sos, "al_sos": al_sos, "results_export_counties": results_export_counties, "wy_sos": wy_sos, "clarity": clarity, "results_export": results_export, "enhanced_voting": enhanced_voting, "ncsbe": ncsbe, "mn_sos": mn_sos, "hi_oe": hi_oe}
+def wi_wec(state="WI"):
+    """Wisconsin Elections Commission "Ward by Ward Report" (raw/direct/WI.xlsx), the certified canvass:
+    one sheet per contest: title rows, a party row over a candidate row, then one line per reporting unit
+    ("Town of ADAMS Wards 1-3": one ward or several) with the county named on its first line only,
+    "County Totals:" lines between counties and "Office Totals:" at the foot. Absentee votes are inside
+    each reporting unit. The governor's column names the ticket: the first name is kept. SCATTERING and
+    registered write-ins are one write-in line. A sheet whose lines do not add to its office total is
+    reported as unmatched."""
+    import openpyxl
+    wb = openpyxl.load_workbook(RAW / "direct" / f"{state}.xlsx", read_only=True, data_only=True)
+    out, unmatched = [], set()
+    for ws in wb.worksheets[1:]:
+        grid = [list(r) for r in ws.iter_rows(values_only=True)]
+        head = next((i for i, r in enumerate(grid) if len(r) > 2 and r[2] == "Total Votes Cast"), None)
+        if head is None:   # the workbook ends in an empty sheet
+            continue
+        title = next(str(r[0]).strip() for r in reversed(grid[:head]) if r and r[0] and str(r[0]).strip())
+        if not classify(title):
+            continue
+        cols = []
+        for j, c in enumerate(grid[head + 1]):
+            if j > 2 and c and str(c).strip():
+                cand = re.sub(r"\s+", " ", str(c).split("\n")[0]).strip()
+                wi = cand.upper() == "SCATTERING" or "write-in" in cand.lower()
+                cols.append((j, "Write-in" if wi else tidy_name(cand), "" if wi else str(grid[head][j] or "").strip()))
+        county, total, foot, agg = "", defaultdict(int), None, defaultdict(int)
+        for r in grid[head + 2:]:
+            first = str(r[0] or "").strip()
+            if first == "Office Totals:" or str(r[1] or "").strip() == "Office Totals:":
+                foot = sum(num(r[j]) for j, _, _ in cols)
+                continue
+            if first.endswith("Totals:") or not r[1] or str(r[1]).strip().endswith("Totals:"):
+                continue
+            if first:
+                county = first
+            fips = county_fips(state, county)
+            if not fips:
+                unmatched.add(county)
+            unit = re.sub(r"\s+", " ", str(r[1])).strip()
+            for j, cand, party in cols:
+                agg[(fips, unit, cand, party)] += num(r[j])
+                total[title] += num(r[j])
+        if foot != total[title]:
+            unmatched.add(f"{title}: lines {total[title]} vs office total {foot}")
+        for (fips, unit, cand, party), votes in agg.items():
+            row = _row(state, title, "precinct", f"{fips}:{unit}", unit, cand, party, votes, fips)
+            if row:
+                out.append(row)
+    return out, unmatched
+
+
+ADAPTERS = {"wi_wec": wi_wec, "de_doe": de_doe, "ks_sos": ks_sos, "md_sbe": md_sbe, "ma_sec": ma_sec, "ct_sots": ct_sots, "ri_boe": ri_boe, "nm_sos": nm_sos, "me_sos": me_sos, "vt_sos": vt_sos, "al_sos": al_sos, "results_export_counties": results_export_counties, "wy_sos": wy_sos, "clarity": clarity, "results_export": results_export, "enhanced_voting": enhanced_voting, "ncsbe": ncsbe, "mn_sos": mn_sos, "hi_oe": hi_oe}

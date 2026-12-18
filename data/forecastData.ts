@@ -17603,8 +17603,8 @@ export const houseStatewideResults: Record<string, HouseStatewideResult[]> = {
     { "year": 2018, "race": "Governor", "demPct": 44.2, "repPct": 55.8, "demVotes": 103905, "repVotes": 131323, "totalVotes": 235228 },
     { "year": 2018, "race": "Senate", "demPct": 41.8, "repPct": 54.5, "demVotes": 98438, "repVotes": 128493, "totalVotes": 235619 },
     { "year": 2016, "race": "President", "demPct": 36.2, "repPct": 57.5, "demVotes": 100080, "repVotes": 158710, "totalVotes": 276187 },
-    { "year": 2014, "race": "Governor", "demPct": 42.3, "repPct": 54.1, "demVotes": 76851, "repVotes": 98475, "totalVotes": 181857 },
-    { "year": 2014, "race": "Senate", "demPct": 34.4, "repPct": 61.3, "demVotes": 62541, "repVotes": 111602, "totalVotes": 181945 },
+    { "year": 2014, "race": "Governor", "demPct": 42.1, "repPct": 54.1, "demVotes": 75822, "repVotes": 97557, "totalVotes": 180216 },
+    { "year": 2014, "race": "Senate", "demPct": 34.2, "repPct": 61.4, "demVotes": 61742, "repVotes": 110693, "totalVotes": 180321 },
     { "year": 2012, "race": "President", "demPct": 40.8, "repPct": 57.4, "demVotes": 107994, "repVotes": 152122, "totalVotes": 264884 },
     { "year": 2012, "race": "Senate", "demPct": 45, "repPct": 55, "demVotes": 118817, "repVotes": 145302, "totalVotes": 264160 }
   ],
@@ -17618,8 +17618,8 @@ export const houseStatewideResults: Record<string, HouseStatewideResult[]> = {
     { "year": 2018, "race": "Governor", "demPct": 50.5, "repPct": 49.5, "demVotes": 125462, "repVotes": 122732, "totalVotes": 248194 },
     { "year": 2018, "race": "Senate", "demPct": 48, "repPct": 48.7, "demVotes": 119219, "repVotes": 120903, "totalVotes": 248452 },
     { "year": 2016, "race": "President", "demPct": 46, "repPct": 48.2, "demVotes": 131056, "repVotes": 137432, "totalVotes": 285083 },
-    { "year": 2014, "race": "Governor", "demPct": 43.7, "repPct": 52.9, "demVotes": 75330, "repVotes": 91274, "totalVotes": 172497 },
-    { "year": 2014, "race": "Senate", "demPct": 38.7, "repPct": 58.5, "demVotes": 66573, "repVotes": 100593, "totalVotes": 171926 },
+    { "year": 2014, "race": "Governor", "demPct": 43.8, "repPct": 52.9, "demVotes": 76359, "repVotes": 92192, "totalVotes": 174137 },
+    { "year": 2014, "race": "Senate", "demPct": 38.8, "repPct": 58.5, "demVotes": 67372, "repVotes": 101502, "totalVotes": 173550 },
     { "year": 2012, "race": "President", "demPct": 45.8, "repPct": 52.8, "demVotes": 121971, "repVotes": 140880, "totalVotes": 266583 },
     { "year": 2012, "race": "Senate", "demPct": 49.8, "repPct": 50, "demVotes": 132456, "repVotes": 132795, "totalVotes": 265840 }
   ],
@@ -18768,9 +18768,9 @@ export const houseStatewideResults: Record<string, HouseStatewideResult[]> = {
     { "year": 2018, "race": "Governor", "demPct": 44.2, "repPct": 52.9, "demVotes": 112743, "repVotes": 134951, "totalVotes": 255174 },
     { "year": 2016, "race": "President", "demPct": 32.7, "repPct": 61.4, "demVotes": 101755, "repVotes": 191338, "totalVotes": 311499 },
     { "year": 2016, "race": "Senate", "demPct": 27.2, "repPct": 65.2, "demVotes": 84369, "repVotes": 202229, "totalVotes": 310269 },
-    { "year": 2014, "race": "Governor", "demPct": 38.4, "repPct": 58.6, "demVotes": 64220, "repVotes": 98068, "totalVotes": 167328 },
-    { "year": 2014, "race": "Senate", "demPct": 30.6, "repPct": 66.4, "demVotes": 51064, "repVotes": 110697, "totalVotes": 166722 },
-    { "year": 2014, "race": "Senate Special", "demPct": 29, "repPct": 68.1, "demVotes": 48196, "repVotes": 113275, "totalVotes": 166428 },
+    { "year": 2014, "race": "Governor", "demPct": 38.4, "repPct": 58.7, "demVotes": 63947, "repVotes": 97733, "totalVotes": 166637 },
+    { "year": 2014, "race": "Senate", "demPct": 30.7, "repPct": 66.4, "demVotes": 50911, "repVotes": 110216, "totalVotes": 166043 },
+    { "year": 2014, "race": "Senate Special", "demPct": 29, "repPct": 68, "demVotes": 48035, "repVotes": 112771, "totalVotes": 165737 },
     { "year": 2012, "race": "President", "demPct": 34.2, "repPct": 65.8, "demVotes": 98321, "repVotes": 188961, "totalVotes": 287282 }
   ],
   "4002": [
@@ -18783,9 +18783,9 @@ export const houseStatewideResults: Record<string, HouseStatewideResult[]> = {
     { "year": 2018, "race": "Governor", "demPct": 37.1, "repPct": 59.5, "demVotes": 80573, "repVotes": 129076, "totalVotes": 216906 },
     { "year": 2016, "race": "President", "demPct": 22.8, "repPct": 72.9, "demVotes": 62023, "repVotes": 198158, "totalVotes": 271848 },
     { "year": 2016, "race": "Senate", "demPct": 24.1, "repPct": 69.3, "demVotes": 64832, "repVotes": 186450, "totalVotes": 268865 },
-    { "year": 2014, "race": "Governor", "demPct": 43.1, "repPct": 53.3, "demVotes": 68640, "repVotes": 84963, "totalVotes": 159405 },
-    { "year": 2014, "race": "Senate", "demPct": 28.9, "repPct": 67.4, "demVotes": 45871, "repVotes": 106899, "totalVotes": 158686 },
-    { "year": 2014, "race": "Senate Special", "demPct": 30.3, "repPct": 65.7, "demVotes": 47751, "repVotes": 103722, "totalVotes": 157816 },
+    { "year": 2014, "race": "Governor", "demPct": 43.1, "repPct": 53.3, "demVotes": 68890, "repVotes": 85118, "totalVotes": 159843 },
+    { "year": 2014, "race": "Senate", "demPct": 28.9, "repPct": 67.4, "demVotes": 45984, "repVotes": 107165, "totalVotes": 159113 },
+    { "year": 2014, "race": "Senate Special", "demPct": 30.2, "repPct": 65.7, "demVotes": 47864, "repVotes": 104017, "totalVotes": 158251 },
     { "year": 2012, "race": "President", "demPct": 32.2, "repPct": 67.8, "demVotes": 81179, "repVotes": 170983, "totalVotes": 252162 }
   ],
   "4003": [
@@ -18798,9 +18798,9 @@ export const houseStatewideResults: Record<string, HouseStatewideResult[]> = {
     { "year": 2018, "race": "Governor", "demPct": 33.5, "repPct": 62.6, "demVotes": 79059, "repVotes": 147516, "totalVotes": 235815 },
     { "year": 2016, "race": "President", "demPct": 20.9, "repPct": 73.6, "demVotes": 61180, "repVotes": 216080, "totalVotes": 293420 },
     { "year": 2016, "race": "Senate", "demPct": 17.2, "repPct": 76.2, "demVotes": 50243, "repVotes": 223023, "totalVotes": 292846 },
-    { "year": 2014, "race": "Governor", "demPct": 35.7, "repPct": 61.1, "demVotes": 60750, "repVotes": 104174, "totalVotes": 170368 },
-    { "year": 2014, "race": "Senate", "demPct": 20.9, "repPct": 75.7, "demVotes": 35499, "repVotes": 128419, "totalVotes": 169675 },
-    { "year": 2014, "race": "Senate Special", "demPct": 21.3, "repPct": 75.7, "demVotes": 36235, "repVotes": 128557, "totalVotes": 169884 },
+    { "year": 2014, "race": "Governor", "demPct": 35.6, "repPct": 61.2, "demVotes": 60771, "repVotes": 104381, "totalVotes": 170693 },
+    { "year": 2014, "race": "Senate", "demPct": 20.9, "repPct": 75.7, "demVotes": 35529, "repVotes": 128738, "totalVotes": 169987 },
+    { "year": 2014, "race": "Senate Special", "demPct": 21.3, "repPct": 75.7, "demVotes": 36282, "repVotes": 128855, "totalVotes": 170203 },
     { "year": 2012, "race": "President", "demPct": 26.1, "repPct": 73.9, "demVotes": 70346, "repVotes": 199390, "totalVotes": 269736 }
   ],
   "4004": [
@@ -18813,9 +18813,9 @@ export const houseStatewideResults: Record<string, HouseStatewideResult[]> = {
     { "year": 2018, "race": "Governor", "demPct": 42.7, "repPct": 53.7, "demVotes": 102042, "repVotes": 128511, "totalVotes": 239207 },
     { "year": 2016, "race": "President", "demPct": 28.3, "repPct": 65.7, "demVotes": 83647, "repVotes": 194160, "totalVotes": 295424 },
     { "year": 2016, "race": "Senate", "demPct": 23.1, "repPct": 68, "demVotes": 68165, "repVotes": 200582, "totalVotes": 294833 },
-    { "year": 2014, "race": "Governor", "demPct": 43.2, "repPct": 53.5, "demVotes": 72252, "repVotes": 89619, "totalVotes": 167411 },
-    { "year": 2014, "race": "Senate", "demPct": 27.8, "repPct": 68.6, "demVotes": 46348, "repVotes": 114152, "totalVotes": 166506 },
-    { "year": 2014, "race": "Senate Special", "demPct": 29.3, "repPct": 67.4, "demVotes": 48837, "repVotes": 112365, "totalVotes": 166664 },
+    { "year": 2014, "race": "Governor", "demPct": 43.4, "repPct": 53.4, "demVotes": 72504, "repVotes": 89104, "totalVotes": 166989 },
+    { "year": 2014, "race": "Senate", "demPct": 28, "repPct": 68.3, "demVotes": 46553, "repVotes": 113478, "totalVotes": 166139 },
+    { "year": 2014, "race": "Senate Special", "demPct": 29.5, "repPct": 67.2, "demVotes": 49039, "repVotes": 111702, "totalVotes": 166293 },
     { "year": 2012, "race": "President", "demPct": 32.9, "repPct": 67.1, "demVotes": 86285, "repVotes": 176067, "totalVotes": 262352 }
   ],
   "4005": [
@@ -18828,9 +18828,9 @@ export const houseStatewideResults: Record<string, HouseStatewideResult[]> = {
     { "year": 2018, "race": "Governor", "demPct": 52.9, "repPct": 43.7, "demVotes": 126556, "repVotes": 104525, "totalVotes": 239283 },
     { "year": 2016, "race": "President", "demPct": 39.8, "repPct": 53.2, "demVotes": 111770, "repVotes": 149400, "totalVotes": 280801 },
     { "year": 2016, "race": "Senate", "demPct": 31.4, "repPct": 60, "demVotes": 88302, "repVotes": 168608, "totalVotes": 281234 },
-    { "year": 2014, "race": "Governor", "demPct": 45.1, "repPct": 52.1, "demVotes": 72377, "repVotes": 83473, "totalVotes": 160319 },
-    { "year": 2014, "race": "Senate", "demPct": 34.9, "repPct": 61.6, "demVotes": 55526, "repVotes": 97999, "totalVotes": 159144 },
-    { "year": 2014, "race": "Senate Special", "demPct": 35.5, "repPct": 61.9, "demVotes": 56904, "repVotes": 99083, "totalVotes": 160097 },
+    { "year": 2014, "race": "Governor", "demPct": 44.9, "repPct": 52.3, "demVotes": 72127, "repVotes": 83962, "totalVotes": 160669 },
+    { "year": 2014, "race": "Senate", "demPct": 34.7, "repPct": 61.8, "demVotes": 55330, "repVotes": 98569, "totalVotes": 159451 },
+    { "year": 2014, "race": "Senate Special", "demPct": 35.3, "repPct": 62.1, "demVotes": 56703, "repVotes": 99657, "totalVotes": 160407 },
     { "year": 2012, "race": "President", "demPct": 40.8, "repPct": 59.2, "demVotes": 107416, "repVotes": 155924, "totalVotes": 263340 }
   ],
   "4101": [
@@ -18843,8 +18843,8 @@ export const houseStatewideResults: Record<string, HouseStatewideResult[]> = {
     { "year": 2016, "race": "President", "demPct": 55, "repPct": 33.1, "demVotes": 219568, "repVotes": 132269, "totalVotes": 399267 },
     { "year": 2016, "race": "Senate", "demPct": 59.7, "repPct": 30.6, "demVotes": 232159, "repVotes": 119143, "totalVotes": 389181 },
     { "year": 2016, "race": "Governor Special", "demPct": 53.7, "repPct": 40.5, "demVotes": 207644, "repVotes": 156738, "totalVotes": 386829 },
-    { "year": 2014, "race": "Governor", "demPct": 51.1, "repPct": 43.1, "demVotes": 146124, "repVotes": 123006, "totalVotes": 285714 },
-    { "year": 2014, "race": "Senate", "demPct": 56.6, "repPct": 36.2, "demVotes": 160956, "repVotes": 102851, "totalVotes": 284392 },
+    { "year": 2014, "race": "Governor", "demPct": 51, "repPct": 42.9, "demVotes": 146006, "repVotes": 122973, "totalVotes": 286405 },
+    { "year": 2014, "race": "Senate", "demPct": 56.3, "repPct": 36.2, "demVotes": 160531, "repVotes": 103144, "totalVotes": 285125 },
     { "year": 2012, "race": "President", "demPct": 57.3, "repPct": 40, "demVotes": 201028, "repVotes": 140410, "totalVotes": 350913 }
   ],
   "4102": [
@@ -18857,8 +18857,8 @@ export const houseStatewideResults: Record<string, HouseStatewideResult[]> = {
     { "year": 2016, "race": "President", "demPct": 35.3, "repPct": 54.7, "demVotes": 138712, "repVotes": 215018, "totalVotes": 392919 },
     { "year": 2016, "race": "Senate", "demPct": 47.9, "repPct": 42.9, "demVotes": 184303, "repVotes": 164741, "totalVotes": 384448 },
     { "year": 2016, "race": "Governor Special", "demPct": 38.1, "repPct": 55.1, "demVotes": 146226, "repVotes": 211228, "totalVotes": 383374 },
-    { "year": 2014, "race": "Governor", "demPct": 38.6, "repPct": 56.8, "demVotes": 111536, "repVotes": 164358, "totalVotes": 289273 },
-    { "year": 2014, "race": "Senate", "demPct": 45.1, "repPct": 47.8, "demVotes": 128898, "repVotes": 136765, "totalVotes": 286057 },
+    { "year": 2014, "race": "Governor", "demPct": 38.3, "repPct": 56.6, "demVotes": 111330, "repVotes": 164262, "totalVotes": 290378 },
+    { "year": 2014, "race": "Senate", "demPct": 44.9, "repPct": 47.6, "demVotes": 128847, "repVotes": 136645, "totalVotes": 287125 },
     { "year": 2012, "race": "President", "demPct": 40.5, "repPct": 56.8, "demVotes": 139940, "repVotes": 196568, "totalVotes": 345846 }
   ],
   "4103": [
@@ -18871,8 +18871,8 @@ export const houseStatewideResults: Record<string, HouseStatewideResult[]> = {
     { "year": 2016, "race": "President", "demPct": 68.4, "repPct": 21.7, "demVotes": 282355, "repVotes": 89679, "totalVotes": 412774 },
     { "year": 2016, "race": "Senate", "demPct": 69.9, "repPct": 18.5, "demVotes": 279737, "repVotes": 74166, "totalVotes": 400166 },
     { "year": 2016, "race": "Governor Special", "demPct": 68.4, "repPct": 26.3, "demVotes": 271607, "repVotes": 104437, "totalVotes": 396881 },
-    { "year": 2014, "race": "Governor", "demPct": 65.4, "repPct": 26.8, "demVotes": 197448, "repVotes": 81022, "totalVotes": 301860 },
-    { "year": 2014, "race": "Senate", "demPct": 70.1, "repPct": 21.6, "demVotes": 212012, "repVotes": 65236, "totalVotes": 302265 },
+    { "year": 2014, "race": "Governor", "demPct": 66.1, "repPct": 27.1, "demVotes": 197657, "repVotes": 80984, "totalVotes": 299243 },
+    { "year": 2014, "race": "Senate", "demPct": 71.1, "repPct": 21.6, "demVotes": 213009, "repVotes": 64688, "totalVotes": 299532 },
     { "year": 2012, "race": "President", "demPct": 72, "repPct": 24.7, "demVotes": 267966, "repVotes": 91827, "totalVotes": 372071 }
   ],
   "4104": [
@@ -18885,8 +18885,8 @@ export const houseStatewideResults: Record<string, HouseStatewideResult[]> = {
     { "year": 2016, "race": "President", "demPct": 44.5, "repPct": 44.4, "demVotes": 180849, "repVotes": 180244, "totalVotes": 406232 },
     { "year": 2016, "race": "Senate", "demPct": 51.9, "repPct": 37.5, "demVotes": 205783, "repVotes": 148595, "totalVotes": 396617 },
     { "year": 2016, "race": "Governor Special", "demPct": 46.9, "repPct": 46.4, "demVotes": 185707, "repVotes": 183904, "totalVotes": 396220 },
-    { "year": 2014, "race": "Governor", "demPct": 48.9, "repPct": 45.3, "demVotes": 149206, "repVotes": 138326, "totalVotes": 305264 },
-    { "year": 2014, "race": "Senate", "demPct": 54.7, "repPct": 38.3, "demVotes": 166012, "repVotes": 116084, "totalVotes": 303439 },
+    { "year": 2014, "race": "Governor", "demPct": 48.7, "repPct": 45.1, "demVotes": 149489, "repVotes": 138338, "totalVotes": 307047 },
+    { "year": 2014, "race": "Senate", "demPct": 54.4, "repPct": 38, "demVotes": 166011, "repVotes": 116097, "totalVotes": 305261 },
     { "year": 2012, "race": "President", "demPct": 51.7, "repPct": 45, "demVotes": 188563, "repVotes": 163931, "totalVotes": 364523 }
   ],
   "4105": [
@@ -18899,8 +18899,8 @@ export const houseStatewideResults: Record<string, HouseStatewideResult[]> = {
     { "year": 2016, "race": "President", "demPct": 46.4, "repPct": 42.3, "demVotes": 180252, "repVotes": 164426, "totalVotes": 388840 },
     { "year": 2016, "race": "Senate", "demPct": 53.2, "repPct": 37.8, "demVotes": 202619, "repVotes": 143867, "totalVotes": 380810 },
     { "year": 2016, "race": "Governor Special", "demPct": 45.5, "repPct": 49.4, "demVotes": 173429, "repVotes": 188569, "totalVotes": 381485 },
-    { "year": 2014, "race": "Governor", "demPct": 44.8, "repPct": 49.3, "demVotes": 128916, "repVotes": 141829, "totalVotes": 287605 },
-    { "year": 2014, "race": "Senate", "demPct": 51.4, "repPct": 41.3, "demVotes": 146658, "repVotes": 117911, "totalVotes": 285465 },
+    { "year": 2014, "race": "Governor", "demPct": 44.9, "repPct": 49.5, "demVotes": 128748, "repVotes": 141985, "totalVotes": 286645 },
+    { "year": 2014, "race": "Senate", "demPct": 51.4, "repPct": 41.6, "demVotes": 146139, "repVotes": 118273, "totalVotes": 284576 },
     { "year": 2012, "race": "President", "demPct": 50.5, "repPct": 47.1, "demVotes": 172991, "repVotes": 161439, "totalVotes": 342654 }
   ],
   "4106": [
@@ -20514,7 +20514,7 @@ export const houseStatewideResults: Record<string, HouseStatewideResult[]> = {
     { "year": 2016, "race": "President", "demPct": 33.8, "repPct": 63, "demVotes": 103343, "repVotes": 192616, "totalVotes": 305900 },
     { "year": 2016, "race": "Senate", "demPct": 34.5, "repPct": 65.3, "demVotes": 103447, "repVotes": 196003, "totalVotes": 300116 },
     { "year": 2014, "race": "Governor", "demPct": 33.7, "repPct": 66.3, "demVotes": 51550, "repVotes": 101327, "totalVotes": 152877 },
-    { "year": 2014, "race": "Senate", "demPct": 0, "repPct": 98.2, "demVotes": 0, "repVotes": 105905, "totalVotes": 107794 },
+    { "year": 2014, "race": "Senate", "demPct": 0, "repPct": 97.8, "demVotes": 0, "repVotes": 105957, "totalVotes": 108356 },
     { "year": 2012, "race": "President", "demPct": 37.4, "repPct": 61.8, "demVotes": 111735, "repVotes": 184786, "totalVotes": 298942 }
   ],
   "0102": [
@@ -20527,7 +20527,7 @@ export const houseStatewideResults: Record<string, HouseStatewideResult[]> = {
     { "year": 2016, "race": "President", "demPct": 33, "repPct": 64.3, "demVotes": 95307, "repVotes": 185825, "totalVotes": 289220 },
     { "year": 2016, "race": "Senate", "demPct": 34.3, "repPct": 65.5, "demVotes": 97058, "repVotes": 185618, "totalVotes": 283339 },
     { "year": 2014, "race": "Governor", "demPct": 35.3, "repPct": 64.2, "demVotes": 59478, "repVotes": 108266, "totalVotes": 168550 },
-    { "year": 2014, "race": "Senate", "demPct": 0, "repPct": 100, "demVotes": 0, "repVotes": 117337, "totalVotes": 117337 },
+    { "year": 2014, "race": "Senate", "demPct": 0, "repPct": 97.7, "demVotes": 0, "repVotes": 116857, "totalVotes": 119594 },
     { "year": 2012, "race": "President", "demPct": 36.4, "repPct": 62.9, "demVotes": 105572, "repVotes": 182287, "totalVotes": 289888 }
   ],
   "0103": [
@@ -20540,7 +20540,7 @@ export const houseStatewideResults: Record<string, HouseStatewideResult[]> = {
     { "year": 2016, "race": "President", "demPct": 32, "repPct": 64.7, "demVotes": 92999, "repVotes": 188210, "totalVotes": 290731 },
     { "year": 2016, "race": "Senate", "demPct": 33.7, "repPct": 66.2, "demVotes": 96477, "repVotes": 189696, "totalVotes": 286617 },
     { "year": 2014, "race": "Governor", "demPct": 36.3, "repPct": 63.7, "demVotes": 57168, "repVotes": 100327, "totalVotes": 157495 },
-    { "year": 2014, "race": "Senate", "demPct": 0, "repPct": 100, "demVotes": 0, "repVotes": 107622, "totalVotes": 107622 },
+    { "year": 2014, "race": "Senate", "demPct": 0, "repPct": 97.4, "demVotes": 0, "repVotes": 107287, "totalVotes": 110118 },
     { "year": 2012, "race": "President", "demPct": 36.8, "repPct": 62.3, "demVotes": 103089, "repVotes": 174465, "totalVotes": 280075 }
   ],
   "0104": [
@@ -20553,7 +20553,7 @@ export const houseStatewideResults: Record<string, HouseStatewideResult[]> = {
     { "year": 2016, "race": "President", "demPct": 17.3, "repPct": 79.7, "demVotes": 50846, "repVotes": 234147, "totalVotes": 293678 },
     { "year": 2016, "race": "Senate", "demPct": 21, "repPct": 78.8, "demVotes": 60513, "repVotes": 226829, "totalVotes": 287765 },
     { "year": 2014, "race": "Governor", "demPct": 26.7, "repPct": 73.3, "demVotes": 46581, "repVotes": 127818, "totalVotes": 174399 },
-    { "year": 2014, "race": "Senate", "demPct": 0, "repPct": 100, "demVotes": 0, "repVotes": 134089, "totalVotes": 134089 },
+    { "year": 2014, "race": "Senate", "demPct": 0, "repPct": 98.3, "demVotes": 0, "repVotes": 134476, "totalVotes": 136807 },
     { "year": 2012, "race": "President", "demPct": 24, "repPct": 74.8, "demVotes": 65818, "repVotes": 205423, "totalVotes": 274535 }
   ],
   "0105": [
@@ -20579,7 +20579,7 @@ export const houseStatewideResults: Record<string, HouseStatewideResult[]> = {
     { "year": 2016, "race": "President", "demPct": 25.8, "repPct": 69.6, "demVotes": 86481, "repVotes": 233512, "totalVotes": 335672 },
     { "year": 2016, "race": "Senate", "demPct": 27, "repPct": 72.8, "demVotes": 89586, "repVotes": 241398, "totalVotes": 331607 },
     { "year": 2014, "race": "Governor", "demPct": 23.9, "repPct": 76.1, "demVotes": 42204, "repVotes": 134353, "totalVotes": 176557 },
-    { "year": 2014, "race": "Senate", "demPct": 0, "repPct": 100, "demVotes": 0, "repVotes": 146890, "totalVotes": 146890 },
+    { "year": 2014, "race": "Senate", "demPct": 0, "repPct": 96.5, "demVotes": 0, "repVotes": 142985, "totalVotes": 148110 },
     { "year": 2012, "race": "President", "demPct": 24.7, "repPct": 74.3, "demVotes": 77517, "repVotes": 233566, "totalVotes": 314225 }
   ],
   "0107": [
@@ -20592,7 +20592,7 @@ export const houseStatewideResults: Record<string, HouseStatewideResult[]> = {
     { "year": 2016, "race": "President", "demPct": 69.2, "repPct": 28.5, "demVotes": 203474, "repVotes": 83757, "totalVotes": 293883 },
     { "year": 2016, "race": "Senate", "demPct": 69.2, "repPct": 30.7, "demVotes": 200106, "repVotes": 88721, "totalVotes": 289138 },
     { "year": 2014, "race": "Governor", "demPct": 68.4, "repPct": 30.2, "demVotes": 121972, "repVotes": 53844, "totalVotes": 178247 },
-    { "year": 2014, "race": "Senate", "demPct": 0, "repPct": 58.3, "demVotes": 0, "repVotes": 55997, "totalVotes": 96014 },
+    { "year": 2014, "race": "Senate", "demPct": 0, "repPct": 95.8, "demVotes": 0, "repVotes": 60279, "totalVotes": 62896 },
     { "year": 2012, "race": "President", "demPct": 72.4, "repPct": 27.1, "demVotes": 228276, "repVotes": 85488, "totalVotes": 315341 }
   ],
   "0201": [

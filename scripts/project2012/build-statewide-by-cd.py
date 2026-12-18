@@ -102,11 +102,26 @@ def districts_of(shares):
     return out
 
 
-def estimate(counties, shares, districts, own=None):
+def lone_party(dem, rep):
+    """In a race with one major party on the ballot (no Democratic or no Republican vote statewide), the piece
+    column of that party's share (1 = Democratic, 2 = Republican); None in a two-party race."""
+    if dem > 0 and rep > 0:
+        return None
+    return 1 if dem > 0 else 2 if rep > 0 else None
+
+
+def estimate(counties, shares, districts, own=None, house=None, lone=None):
     """district -> [dem, rep, total, votes from divided counties split by the presidential vote, votes split by
-    the contest's own precinct vote]; counties with no piece table are reported."""
+    the contest's own precinct vote]; counties with no piece table are reported.
+
+    `lone` (from lone_party) marks a race with one major party on the ballot. Turnout in such a race follows that
+    party's voters: the other party's voters skip it (Jefferson County, Alabama, 2014 Senate, Sessions unopposed:
+    AL-07 cast 21% of the county's Senate vote and 45% of its presidential vote). So the size test compares the
+    running party's own split with its presidential split, and the other votes (write-ins) are split apart from
+    the candidate's, which keeps a district's total from falling below the candidate's votes."""
     out = {d: [0.0, 0.0, 0.0, 0.0, 0.0] for d in districts}
     lost = []
+    col = lone or 3
     for fips, v in counties.items():
         pieces = shares.get(fips)
         if not pieces:
@@ -115,22 +130,43 @@ def estimate(counties, shares, districts, own=None):
         mine = (own or {}).get(fips) if len(pieces) > 1 else None
         # The contest's own split is trusted only where it puts about as much of the county's vote in each
         # district as the fitted presidential pieces do: a larger gap means precincts filed under the wrong district.
+        # Pieces from the precinct layer are held to the county's certified House split instead, where the House race
+        # was contested in every district the county touches (Benton County, Oregon: House 85 / 15, the presidential
+        # pieces 78 / 22).
+        ref = [(q[0], q[col]) for q in pieces]
+        h = (house or {}).get(fips)
+        if h and set(h) == {q[0] for q in pieces} and not lone:
+            ref = list(h.items())
         if mine and {p[0] for p in mine} <= {p[0] for p in pieces} and all(
-                abs(dict((p[0], p[3]) for p in mine).get(q[0], 0.0) - q[3]) <= SIZE_GAP_MAX for q in pieces):
+                abs(dict((p[0], p[col]) for p in mine).get(d, 0.0) - size) <= SIZE_GAP_MAX for d, size in ref):
             pieces, slot = mine, 4
         else:
             slot = 3
         for d, sd, sr, stot in pieces:
             out[d][0] += v[0] * sd
             out[d][1] += v[1] * sr
-            out[d][2] += v[2] * stot
+            t = v[0] * sd + v[1] * sr + max(0.0, v[2] - v[0] - v[1]) * stot if lone else v[2] * stot
+            out[d][2] += t
             if len(pieces) > 1 or slot == 4:
-                out[d][slot] += v[2] * stot
+                out[d][slot] += t
     return out, lost
 
 
 KNOWN_MIN = 0.9
 SIZE_GAP_MAX = 0.05
+
+
+LAYER_KEYS = set()
+
+
+def load_house_split(year):
+    """county -> {district: share of the county's certified House vote}, for the year's House race."""
+    acc = collections.defaultdict(dict)
+    path = os.path.join(DE, "house_district_county_results_2012_2014.csv")
+    for r in csv.DictReader(open(path, encoding="utf-8")):
+        if int(r["year"]) == year and num(r["total"]) > 0:
+            acc[r["county_fips"]][int(r["district"])] = num(r["total"])
+    return {f: {d: v / sum(byd.values()) for d, v in byd.items()} for f, byd in acc.items()}
 
 
 def load_precinct_pieces():
@@ -142,6 +178,18 @@ def load_precinct_pieces():
     for r in csv.DictReader(open(path, encoding="utf-8")):
         if float(r["known"]) >= KNOWN_MIN:
             out[(int(r["year"]), r["state"], r["office"])][r["county_fips"]].append((int(r["district"]), num(r["dem"]), num(r["rep"]), num(r["total"])))
+    # The site's precinct layer (build-precinct-layer-pieces.py): NE, OK and OR 2014. It REPLACES the archive's pieces
+    # for those races: the archive files Sarpy County, Nebraska, wholly in the 2nd district and gives Oklahoma
+    # precincts district numbers off by one. Every layer row is placed, by House label or by location, so `known`
+    # is not a filter.
+    layer = os.path.join(SRC, "precinct_layer_pieces.csv")
+    if os.path.exists(layer):
+        from_layer = collections.defaultdict(lambda: collections.defaultdict(list))
+        for r in csv.DictReader(open(layer, encoding="utf-8")):
+            from_layer[(int(r["year"]), r["state"], r["office"])][r["county_fips"]].append((int(r["district"]), num(r["dem"]), num(r["rep"]), num(r["total"])))
+        for key, by_county in from_layer.items():
+            out[key] = by_county
+            LAYER_KEYS.add(key)
     done = {}
     for key, by_county in out.items():
         done[key] = {}
@@ -177,6 +225,7 @@ def main():
     races = county_races()
     pub = load_published()
     ppieces = load_precinct_pieces()
+    house_split = {y: load_house_split(y) for y in (2012, 2014)}
     errors_own = []
     header = None
     old = []
@@ -222,7 +271,9 @@ def main():
         code = "USS" if office == "S" else "GOV"
         own = ppieces.get((year, st, code))
         proxy = False
-        if office == "S" and special and st in ("OK", "SC") and year == 2014:  # the archive holds the regular race only
+        if office == "S" and special and (year, st, "USS_S") in ppieces:  # Oklahoma 2014: the special's own precinct vote
+            own = ppieces[(year, st, "USS_S")]
+        elif office == "S" and special and st in ("OK", "SC") and year == 2014:  # the archive holds the regular race only
             proxy = True
         elif office == "S" and special and st not in ("HI",):  # MA and NJ 2013: no precinct file
             own = None
@@ -230,8 +281,9 @@ def main():
             own = None
         est_top = None
         if counties:
-            est_top, _ = estimate(counties, shares, districts)
-            est, lost = estimate(counties, shares, districts, own)
+            lone = lone_party(want[0], want[1])
+            est_top, _ = estimate(counties, shares, districts, lone=lone)
+            est, lost = estimate(counties, shares, districts, own, house_split.get(year) if (year, st, code) in LAYER_KEYS or (year, st, "USS_S") in LAYER_KEYS and special else None, lone)
             if lost:
                 notes.append(f"{year} {st} {label}: counties with no piece table {lost[:5]}")
         p = pub.get((year, st, label)) or (pub.get((year, st, label.replace(" (Runoff)", ""))) if "Runoff" in label else None)
@@ -291,8 +343,10 @@ def main():
                 e = est[d]
                 if used_own:
                     what = "the regular Senate race's precinct vote that day" if proxy else "the contest's own precinct vote"
+                    src = ("OpenElections returns on the site's precinct layer" if (year, st, code) in LAYER_KEYS or ((year, st, "USS_S") in LAYER_KEYS and special)
+                           else "Harvard Election Data Archive")
                     emit(year, st, label, d, e[0], e[1], e[2], "counties + precinct votes", 100 * e[3] / e[2] if e[2] else 0,
-                         f"county results; divided counties split by {what} (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district")
+                         f"county results; divided counties split by {what} ({src}), the 2012 presidential vote where precincts name no district")
                 else:
                     emit(year, st, label, d, e[0], e[1], e[2], "counties + top of ticket", 100 * e[3] / e[2] if e[2] else 0, "county results; divided counties split by the 2012 presidential vote")
         else:

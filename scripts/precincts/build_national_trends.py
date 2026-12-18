@@ -100,10 +100,21 @@ def one_party_mask(st: str, year: int, office: str, rows: np.ndarray, districts:
     return out
 
 
+def certified_2026() -> set[str]:
+    """States in the hand-kept certification register (data/precincts/certified2026.ts)."""
+    global _CERTIFIED
+    if _CERTIFIED is None:
+        _CERTIFIED = set(re.findall(r"^  ([A-Z]{2}): \{", (ROOT / "data" / "precincts" / "certified2026.ts").read_text(), re.M))
+    return _CERTIFIED
+
+
+_CERTIFIED: set[str] | None = None
+
+
 def state_year(st: str, year: int, op: dict, weights: dict[str, float]) -> tuple[np.ndarray, np.ndarray] | None:
     """(blended margin, votes) per precinct; NaN margin where the precinct had no contested race."""
     f = PUB / "results" / st / f"{year}.json"
-    if not f.exists():
+    if not f.exists() or (year == 2026 and st not in certified_2026()):  # loaded but not certified (the page hides it too)
         return None
     res = json.loads(f.read_text())
     n = res["n"]

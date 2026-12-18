@@ -14,6 +14,8 @@ import { countyDisplayName } from "@/lib/countyName";
 import { isRealName } from "@/lib/personName";
 import CountyTooltip, { CountyCardClose, CountyCardLink, type CountyTooltipFieldRow, type CountyTooltipProps } from "@/components/CountyTooltip";
 import { countyHref } from "@/lib/countyHref";
+import { useRouter } from "next/navigation";
+import { startPendingNav } from "@/lib/navPending";
 
 // County choropleth of ONE past statewide election. Results arrive as props from the server
 // page (never imported here — the county data files are server-only), the geometry is the
@@ -194,6 +196,9 @@ export default function PastElectionCountyMap({
   // Resolved here so a server page can ask for it: no mouse to hover with means a tap pins the card.
   const desktopPointer = useDesktopPointer();
   const pinTaps = pinTapsProp === "phone" ? !desktopPointer : pinTapsProp;
+  // "phone" maps (the race pages) follow the site rule on desktop: a click opens the county's page.
+  const router = useRouter();
+  const open = useMemo(() => onOpen ?? (pinTapsProp === "phone" && desktopPointer ? (href: string) => { startPendingNav(href); router.push(href); } : undefined), [onOpen, pinTapsProp, desktopPointer, router]);
   // A new focus request from outside selects that county (set during render, not in an effect).
   // Starts unset, so a map remounted for another layer picks up the county already selected.
   const [focusN, setFocusN] = useState<number | undefined>(undefined);
@@ -275,7 +280,7 @@ export default function PastElectionCountyMap({
                     onMouseEnter={() => setHovered(county)}
                     onMouseLeave={() => setHovered(null)}
                     onClick={(e: React.MouseEvent) => {
-                      if (onOpen) { onOpen(countyHref(county.fips)); return; }
+                      if (open) { open(countyHref(county.fips)); return; }
                       const at = pinFromEvent(e);
                       setPin(isSelected || !at ? null : { fips, at });
                       setSelected(isSelected ? null : county);
@@ -304,7 +309,7 @@ export default function PastElectionCountyMap({
         </ZoomableGroup>
       </ComposableMap>
     );
-  }, [mapViewport, topo, autoProj, proj, mapKey, byFips, selected, fillFor, setSelected, mapStroke, bubbles, maxNet, demParty, repParty, onOpen]);
+  }, [mapViewport, topo, autoProj, proj, mapKey, byFips, selected, fillFor, setSelected, mapStroke, bubbles, maxNet, demParty, repParty, open]);
 
   // One description of a county, drawn as the hover popup and as the click panel.
   const card = (c: Hovered): CountyTooltipProps => {

@@ -485,18 +485,10 @@ governor,VT,,0,VT,Brian Judd,INDEPENDENT,I,2614,0.85,3,0,0,Vermont Secretary of 
 governor,VT,,0,VT,June Goodband,PEACE AND JUSTICE,O,1227,0.4,4,0,0,Vermont Secretary of State
 governor,VT,,0,VT,Dean Roy,FREEDOM AND UNITY,O,1137,0.37,5,0,0,Vermont Secretary of State
 governor,VT,,0,VT,Write-in,Nonpartisan,W,154,0.05,6,0,0,Vermont Secretary of State
-governor,WI,,0,WI,David Crowley,Democratic,D,1440994,53.99,1,1,0,civicAPI
-governor,WI,,0,WI,Tom Tiffany,Republican,R,1227676,46.0,2,0,0,civicAPI
-governor,WI,,0,WI,Write-in,Nonpartisan,W,143,0.01,3,0,0,civicAPI
-governor,WI,,0,WI,Jamie Jo Carothers,Write-In,W,1,0.0,4,0,0,civicAPI
-governor,WI,,0,WI,Ieshuh Griffin,Write-In,W,0,0.0,5,0,0,civicAPI
-governor,WI,,0,WI,David D. King,Write-In,W,0,0.0,6,0,0,civicAPI
-governor,WI,,0,WI,Chad Muellenberg,Write-In,W,0,0.0,7,0,0,civicAPI
-governor,WI,,0,WI,Mary Morgan,Write-In,W,0,0.0,8,0,0,civicAPI
-governor,WI,,0,WI,Mark Grimek,Write-In,W,0,0.0,9,0,0,civicAPI
-governor,WI,,0,WI,Brayden Donnelly,Write-In,W,0,0.0,10,0,0,civicAPI
-governor,WI,,0,WI,Christine Kirchmiller,Write-In,W,0,0.0,11,0,0,civicAPI
-governor,WI,,0,WI,Reese Woods / Daniel Wagner,Write-In,W,0,0.0,12,0,0,civicAPI
+governor,WI,,0,WI,David Crowley,DEM,D,1441175,53.9,1,1,0,Wisconsin Elections Commission
+governor,WI,,0,WI,Tom Tiffany,REP,R,1227984,45.93,2,0,0,Wisconsin Elections Commission
+governor,WI,,0,WI,Write-in,Nonpartisan,W,4444,0.17,3,0,0,Wisconsin Elections Commission
+governor,WI,,0,WI,Reese Wood,LIB,L,206,0.01,4,,,Wisconsin Elections Commission
 governor,WY,,0,WY,Eric Barlow,R,R,128496,68.12,1,1,0,Wyoming Secretary of State
 governor,WY,,0,WY,Rebecca Bextel,C,O,31444,16.67,2,0,0,Wyoming Secretary of State
 governor,WY,,0,WY,Kenneth Casner,D,D,27472,14.56,3,0,0,Wyoming Secretary of State
@@ -1922,30 +1914,35 @@ house,WA,9,0,5309,Write-in,Nonpartisan,W,1836,0.72,3,0,0,Washington Secretary of
 house,WA,10,0,5310,Marilyn Strickland,(Prefers Democratic Party),D,178607,64.02,1,1,0,Washington Secretary of State
 house,WA,10,0,5310,Chris D. Chung,(Prefers Republican Party),R,98656,35.37,2,0,0,Washington Secretary of State
 house,WA,10,0,5310,Write-in,Nonpartisan,W,1702,0.61,3,0,0,Washington Secretary of State
-house,WI,1,0,5501,Mitchell Berman,Democratic,D,158839,51.96,1,1,0,civicAPI
-house,WI,1,0,5501,Bryan Steil,Republican,R,146885,48.04,2,0,0,civicAPI
-house,WI,2,0,5502,Mark Pocan,Democratic,D,317125,100.0,1,1,0,civicAPI
-house,WI,3,0,5503,Rebecca Cooke,Democratic,D,172757,52.44,1,1,0,civicAPI
-house,WI,3,0,5503,Derrick Van Orden,Republican,R,150873,45.79,2,0,0,civicAPI
-house,WI,3,0,5503,Alexander Valiensi Kent,Independent,I,4035,1.22,3,0,0,civicAPI
-house,WI,3,0,5503,Rustin Provance,Independent,I,1799,0.55,4,0,0,civicAPI
-house,WI,3,0,5503,Write-in,Nonpartisan,W,0,0.0,5,0,0,civicAPI
-house,WI,4,0,5504,Gwen Moore,Democratic,D,211898,79.98,1,1,0,civicAPI
-house,WI,4,0,5504,Tim Rogers,Republican,R,46301,17.48,2,0,0,civicAPI
-house,WI,4,0,5504,Arthur Burks,Independent,I,6733,2.54,3,0,0,civicAPI
-house,WI,5,0,5505,Scott Fitzgerald,Republican,R,220992,59.05,1,1,0,civicAPI
-house,WI,5,0,5505,Andrew Beck,Democratic,D,153277,40.95,2,0,0,civicAPI
-house,WI,6,0,5506,Glenn Grothman,Republican,R,172138,52.78,1,1,0,civicAPI
-house,WI,6,0,5506,Brad Smith,Democratic,D,141346,43.34,2,0,0,civicAPI
-house,WI,6,0,5506,Elizabeth Anne Fitzgibbon,Nonpartisan,I,5282,1.62,3,0,0,civicAPI
-house,WI,6,0,5506,Mike Thurow,Nonpartisan,I,3879,1.19,4,0,0,civicAPI
-house,WI,6,0,5506,Matthew Arndt,Nonpartisan,I,3491,1.07,5,0,0,civicAPI
-house,WI,6,0,5506,Write-in,Nonpartisan,W,23,0.01,6,0,0,civicAPI
-house,WI,7,0,5507,Michael Alfonso,Republican,R,193911,56.9,1,1,0,civicAPI
-house,WI,7,0,5507,Fred Clark,Democratic,D,146869,43.09,2,0,0,civicAPI
-house,WI,7,0,5507,Write-in,Nonpartisan,W,24,0.01,3,0,0,civicAPI
-house,WI,8,0,5508,Tony Wied,Republican,R,177258,53.92,1,1,0,civicAPI
-house,WI,8,0,5508,Rick Crosson,Democratic,D,151471,46.08,2,0,0,civicAPI
+house,WI,1,0,5501,Mitchell Berman,DEM,D,158860,51.89,1,1,0,Wisconsin Elections Commission
+house,WI,1,0,5501,Bryan Steil,REP,R,146897,47.99,2,0,0,Wisconsin Elections Commission
+house,WI,1,0,5501,Write-in,,W,369,0.12,3,,,Wisconsin Elections Commission
+house,WI,2,0,5502,Mark Pocan,DEM,D,317156,97.63,1,1,0,Wisconsin Elections Commission
+house,WI,2,0,5502,Write-in,,W,7698,2.37,2,,,Wisconsin Elections Commission
+house,WI,3,0,5503,Rebecca Cooke,DEM,D,173080,52.39,1,1,0,Wisconsin Elections Commission
+house,WI,3,0,5503,Derrick Van Orden,REP,R,151211,45.77,2,0,0,Wisconsin Elections Commission
+house,WI,3,0,5503,Alexander Valiensi Kent,NP,I,4047,1.23,3,0,0,Wisconsin Elections Commission
+house,WI,3,0,5503,Rustin Provance,NP,I,1801,0.55,4,0,0,Wisconsin Elections Commission
+house,WI,3,0,5503,Write-in,Nonpartisan,W,227,0.07,5,0,0,Wisconsin Elections Commission
+house,WI,4,0,5504,Gwen Moore,DEM,D,211908,79.88,1,1,0,Wisconsin Elections Commission
+house,WI,4,0,5504,Tim Rogers,REP,R,46301,17.45,2,0,0,Wisconsin Elections Commission
+house,WI,4,0,5504,Arthur Burks,NP,I,6733,2.54,3,0,0,Wisconsin Elections Commission
+house,WI,4,0,5504,Write-in,,W,340,0.13,4,,,Wisconsin Elections Commission
+house,WI,5,0,5505,Scott Fitzgerald,REP,R,220999,59.0,1,1,0,Wisconsin Elections Commission
+house,WI,5,0,5505,Andrew Beck,DEM,D,153288,40.92,2,0,0,Wisconsin Elections Commission
+house,WI,5,0,5505,Write-in,,W,296,0.08,3,,,Wisconsin Elections Commission
+house,WI,6,0,5506,Glenn Grothman,REP,R,172232,52.76,1,1,0,Wisconsin Elections Commission
+house,WI,6,0,5506,Brad Smith,DEM,D,141399,43.32,2,0,0,Wisconsin Elections Commission
+house,WI,6,0,5506,Elizabeth Anne Fitzgibbon,NP,I,5286,1.62,3,0,0,Wisconsin Elections Commission
+house,WI,6,0,5506,Mike Thurow,NP,I,3881,1.19,4,0,0,Wisconsin Elections Commission
+house,WI,6,0,5506,Matthew Arndt,WGR,O,3494,1.07,5,0,0,Wisconsin Elections Commission
+house,WI,6,0,5506,Write-in,Nonpartisan,W,131,0.04,6,0,0,Wisconsin Elections Commission
+house,WI,7,0,5507,Michael Alfonso,REP,R,191846,56.29,1,1,0,Wisconsin Elections Commission
+house,WI,7,0,5507,Fred Clark,DEM,D,148645,43.62,2,0,0,Wisconsin Elections Commission
+house,WI,7,0,5507,Write-in,Nonpartisan,W,298,0.09,3,0,0,Wisconsin Elections Commission
+house,WI,8,0,5508,Tony Wied,REP,R,177291,54.08,1,1,0,Wisconsin Elections Commission
+house,WI,8,0,5508,Rick Crosson,DEM,D,150334,45.86,2,0,0,Wisconsin Elections Commission
+house,WI,8,0,5508,Write-in,,W,189,0.06,3,,,Wisconsin Elections Commission
 house,WV,1,0,5401,Carol Miller,Republican,R,119087,57.06,1,1,0,civicAPI
 house,WV,1,0,5401,Vince George,Democratic,D,82705,39.63,2,0,0,civicAPI
 house,WV,1,0,5401,Belinda Fox-Spencer,Constitution,O,6921,3.32,3,0,0,civicAPI
@@ -11644,215 +11641,302 @@ state_house,WA,49-P1,0,WA-H-49-P1,Write-in,Nonpartisan,W,166,0.28,3,0,0,Washingt
 state_house,WA,49-P2,0,WA-H-49-P2,Monica Jurado Stonier,(Prefers Democratic Party),D,42735,71.42,1,1,0,Washington Secretary of State
 state_house,WA,49-P2,0,WA-H-49-P2,Derek Thompson,(Prefers Republican Party),R,16938,28.31,2,0,0,Washington Secretary of State
 state_house,WA,49-P2,0,WA-H-49-P2,Write-in,Nonpartisan,W,161,0.27,3,0,0,Washington Secretary of State
-state_house,WI,1,0,WI-H-1,Joel Kitchens,Republican,R,18292,57.35,1,1,0,civicAPI
-state_house,WI,1,0,WI-H-1,Renee Paplham,Democratic,D,13603,42.65,2,0,0,civicAPI
-state_house,WI,2,0,WI-H-2,Shae Sortwell,Republican,R,16071,57.72,1,1,0,civicAPI
-state_house,WI,2,0,WI-H-2,Alicia Saunders,Democratic,D,11774,42.28,2,0,0,civicAPI
-state_house,WI,3,0,WI-H-3,Ron Tusler,Republican,R,16727,59.06,1,1,0,civicAPI
-state_house,WI,3,0,WI-H-3,Michael J. Goodwin,Democratic,D,11596,40.94,2,0,0,civicAPI
-state_house,WI,4,0,WI-H-4,David Steffen,Republican,R,17935,61.85,1,1,0,civicAPI
-state_house,WI,4,0,WI-H-4,Alexia Unertl,Democratic,D,11061,38.15,2,0,0,civicAPI
-state_house,WI,5,0,WI-H-5,Joy Goeben,Republican,R,14759,54.83,1,1,0,civicAPI
-state_house,WI,5,0,WI-H-5,Justin Schumacher,Democratic,D,11456,42.56,2,0,0,civicAPI
-state_house,WI,5,0,WI-H-5,David Schupbach,Green,G,702,2.61,3,0,0,civicAPI
-state_house,WI,6,0,WI-H-6,Elijah Behnke,Republican,R,15894,63.9,1,1,0,civicAPI
-state_house,WI,6,0,WI-H-6,Shirley Hinze,Democratic,D,8980,36.1,2,0,0,civicAPI
-state_house,WI,7,0,WI-H-7,Karen Kirsch,Democratic,D,14184,67.3,1,1,0,civicAPI
-state_house,WI,7,0,WI-H-7,Lee Whiting,Republican,R,6891,32.7,2,0,0,civicAPI
-state_house,WI,8,0,WI-H-8,Ismael Luna,Democratic,D,8039,85.83,1,1,0,civicAPI
-state_house,WI,8,0,WI-H-8,Angel Sanchez,Republican,R,1327,14.17,2,0,0,civicAPI
-state_house,WI,9,0,WI-H-9,Priscilla Prado,Democratic,D,10861,80.36,1,1,0,civicAPI
-state_house,WI,9,0,WI-H-9,Sam Guerrero,Republican,R,2654,19.64,2,0,0,civicAPI
-state_house,WI,10,0,WI-H-10,Darrin Madison,D,D,20566,89.39,1,1,0,AP via NYT (unofficial)
-state_house,WI,10,0,WI-H-10,Robert Longwell-Grice,GRN,G,2303,10.01,2,0,0,AP via NYT (unofficial)
-state_house,WI,10,0,WI-H-10,Total Write-ins,OTH,W,139,0.6,3,,,AP via NYT (unofficial)
-state_house,WI,11,0,WI-H-11,Sequanna Taylor,Democratic,D,15331,91.52,1,1,0,civicAPI
-state_house,WI,11,0,WI-H-11,Shandowlyon Reaves,Republican,R,1420,8.48,2,0,0,civicAPI
-state_house,WI,12,0,WI-H-12,Russell Goodwin,Democratic,D,0,0,1,1,0,civicAPI
-state_house,WI,13,0,WI-H-13,Amy Zimmerman,Democratic,D,21117,62.79,1,1,0,civicAPI
-state_house,WI,13,0,WI-H-13,Mike Morgan,Republican,R,12515,37.21,2,0,0,civicAPI
-state_house,WI,14,0,WI-H-14,Angelito Tenorio,Democratic,D,14060,62.69,1,1,0,civicAPI
-state_house,WI,14,0,WI-H-14,AmyRose Murphy,Republican,R,8367,37.31,2,0,0,civicAPI
-state_house,WI,15,0,WI-H-15,Adam Neylon,Republican,R,17074,54.88,1,1,0,civicAPI
-state_house,WI,15,0,WI-H-15,Stephen Tryon,Democratic,D,14036,45.12,2,0,0,civicAPI
-state_house,WI,16,0,WI-H-16,Kalan Haywood,Democratic,D,14774,93.41,1,1,0,civicAPI
-state_house,WI,16,0,WI-H-16,Alciro Deacon,Republican,R,1043,6.59,2,0,0,civicAPI
-state_house,WI,17,0,WI-H-17,Supreme Moore Omokunde,Democratic,D,19592,87.56,1,1,0,civicAPI
-state_house,WI,17,0,WI-H-17,Charlene Abughrin,Republican,R,2783,12.44,2,0,0,civicAPI
-state_house,WI,18,0,WI-H-18,Margaret Arney,Democratic,D,17410,87.02,1,1,0,civicAPI
-state_house,WI,18,0,WI-H-18,Joel Richmond,Republican,R,2598,12.98,2,0,0,civicAPI
-state_house,WI,19,0,WI-H-19,Ryan Clancy,Democratic,D,26030,87.11,1,1,0,civicAPI
-state_house,WI,19,0,WI-H-19,Yasmine B. Outlaw,Republican,R,3852,12.89,2,0,0,civicAPI
-state_house,WI,20,0,WI-H-20,Christine Sinicki,Democratic,D,17979,68.92,1,1,0,civicAPI
-state_house,WI,20,0,WI-H-20,Kyle Cleary,Republican,R,8106,31.08,2,0,0,civicAPI
-state_house,WI,21,0,WI-H-21,Dan J. Bukiewicz,Democratic,D,15942,62.5,1,1,0,civicAPI
-state_house,WI,21,0,WI-H-21,Dylan Pfaffenbach,Republican,R,9567,37.5,2,0,0,civicAPI
-state_house,WI,22,0,WI-H-22,Paul Melotik,Republican,R,17739,53.06,1,1,0,civicAPI
-state_house,WI,22,0,WI-H-22,Dana Glasstein,Democratic,D,15696,46.94,2,0,0,civicAPI
-state_house,WI,22,0,WI-H-22,Write-in,Nonpartisan,W,0,0.0,3,0,0,civicAPI
-state_house,WI,23,0,WI-H-23,Deb Andraca,Democratic,D,22387,68.57,1,1,0,civicAPI
-state_house,WI,23,0,WI-H-23,Aleaner Pabonnie,Republican,R,10263,31.43,2,0,0,civicAPI
-state_house,WI,23,0,WI-H-23,Write-in,Nonpartisan,W,0,0.0,3,0,0,civicAPI
-state_house,WI,24,0,WI-H-24,Dan Knodl,Republican,R,17687,54.05,1,1,0,civicAPI
-state_house,WI,24,0,WI-H-24,Matt Brown,Democratic,D,15036,45.95,2,0,0,civicAPI
-state_house,WI,25,0,WI-H-25,Paul Tittl,Republican,R,13268,54.97,1,1,0,civicAPI
-state_house,WI,25,0,WI-H-25,Chris Able,Democratic,D,10867,45.03,2,0,0,civicAPI
-state_house,WI,26,0,WI-H-26,Joe Sheehan,D,D,12937,57.93,1,1,0,AP via NYT (unofficial)
-state_house,WI,26,0,WI-H-26,John Belanger,R,R,9368,41.95,2,0,0,AP via NYT (unofficial)
-state_house,WI,26,0,WI-H-26,Total Write-ins,OTH,W,26,0.12,3,,,AP via NYT (unofficial)
-state_house,WI,27,0,WI-H-27,Lindee Brill,Republican,R,0,0,1,1,0,civicAPI
-state_house,WI,28,0,WI-H-28,Robin Kreibich,Republican,R,17609,63.15,1,1,0,civicAPI
-state_house,WI,28,0,WI-H-28,Robin Lillesve,Democratic,D,10274,36.85,2,0,0,civicAPI
-state_house,WI,29,0,WI-H-29,Treig Pronschinske,Republican,R,15887,60.8,1,1,0,civicAPI
-state_house,WI,29,0,WI-H-29,Chris Danou,Democratic,D,10243,39.2,2,0,0,civicAPI
-state_house,WI,30,0,WI-H-30,Kevin Knoke,Democratic,D,16336,52.95,1,1,0,civicAPI
-state_house,WI,30,0,WI-H-30,Shannon Zimmerman,Republican,R,14513,47.05,2,0,0,civicAPI
-state_house,WI,31,0,WI-H-31,Tyler August,Republican,R,15232,58.94,1,1,0,civicAPI
-state_house,WI,31,0,WI-H-31,John Perryman,Democratic,D,10613,41.06,2,0,0,civicAPI
-state_house,WI,32,0,WI-H-32,Amanda Nedweski,Republican,R,16364,61.51,1,1,0,civicAPI
-state_house,WI,32,0,WI-H-32,Greg Miller,Democratic,D,10239,38.49,2,0,0,civicAPI
-state_house,WI,33,0,WI-H-33,Steve Wicklund,Republican,R,17160,62.34,1,1,0,civicAPI
-state_house,WI,33,0,WI-H-33,Maria Elena Bisabarros,Democratic,D,10367,37.66,2,0,0,civicAPI
-state_house,WI,34,0,WI-H-34,Rob Swearingen,Republican,R,19083,59.22,1,1,0,civicAPI
-state_house,WI,34,0,WI-H-34,Merlin Van Buren,Democratic,D,13142,40.78,2,0,0,civicAPI
-state_house,WI,34,0,WI-H-34,Write-in,Nonpartisan,W,0,0.0,3,0,0,civicAPI
-state_house,WI,35,0,WI-H-35,Calvin Callahan,Republican,R,17863,63.31,1,1,0,civicAPI
-state_house,WI,35,0,WI-H-35,Elizabeth McCrank,Democratic,D,10354,36.69,2,0,0,civicAPI
-state_house,WI,35,0,WI-H-35,Write-in,Nonpartisan,W,0,0.0,3,0,0,civicAPI
-state_house,WI,36,0,WI-H-36,Jeffrey Mursau,Republican,R,18485,70.43,1,1,0,civicAPI
-state_house,WI,36,0,WI-H-36,Shena Chapman,Independent,I,7762,29.57,2,0,0,civicAPI
-state_house,WI,37,0,WI-H-37,Mark Born,Republican,R,14331,62.95,1,1,0,civicAPI
-state_house,WI,37,0,WI-H-37,LaToya Bates,Democratic,D,8435,37.05,2,0,0,civicAPI
-state_house,WI,38,0,WI-H-38,William Penterman,Republican,R,15482,62.04,1,1,0,civicAPI
-state_house,WI,38,0,WI-H-38,Terri Wenkman,Democratic,D,9474,37.96,2,0,0,civicAPI
-state_house,WI,39,0,WI-H-39,Alex Dallman,Republican,R,17484,66.3,1,1,0,civicAPI
-state_house,WI,39,0,WI-H-39,Michael Skivington,Democratic,D,8886,33.7,2,0,0,civicAPI
-state_house,WI,40,0,WI-H-40,Karen DeSanto,Democratic,D,15372,57.98,1,1,0,civicAPI
-state_house,WI,40,0,WI-H-40,Julie Helmer,Republican,R,11139,42.02,2,0,0,civicAPI
-state_house,WI,41,0,WI-H-41,Tony Kurtz,Republican,R,14728,59.83,1,1,0,civicAPI
-state_house,WI,41,0,WI-H-41,Zach Commons,Democratic,D,9888,40.17,2,0,0,civicAPI
-state_house,WI,42,0,WI-H-42,Maureen McCarville,Democratic,D,19180,61.97,1,1,0,civicAPI
-state_house,WI,42,0,WI-H-42,Keith F. Miller,Republican,R,11772,38.03,2,0,0,civicAPI
-state_house,WI,43,0,WI-H-43,Brienne Brown,Democratic,D,15461,58.77,1,1,0,civicAPI
-state_house,WI,43,0,WI-H-43,Paul McGraw,Republican,R,10848,41.23,2,0,0,civicAPI
-state_house,WI,44,0,WI-H-44,Ann Roe,Democratic,D,14786,61.79,1,1,0,civicAPI
-state_house,WI,44,0,WI-H-44,Ron Woodman,Republican,R,9144,38.21,2,0,0,civicAPI
-state_house,WI,45,0,WI-H-45,Clinton Anderson,Democratic,D,12831,60.79,1,1,0,civicAPI
-state_house,WI,45,0,WI-H-45,Jocelyn Jordan,Republican,R,8276,39.21,2,0,0,civicAPI
-state_house,WI,46,0,WI-H-46,Joan Fitzgerald,Democratic,D,17545,59.71,1,1,0,civicAPI
-state_house,WI,46,0,WI-H-46,John Donohue,Republican,R,11839,40.29,2,0,0,civicAPI
-state_house,WI,47,0,WI-H-47,Randy Udell,Democratic,D,25146,76.85,1,1,0,civicAPI
-state_house,WI,47,0,WI-H-47,Sandy Bakk,Republican,R,7577,23.15,2,0,0,civicAPI
-state_house,WI,48,0,WI-H-48,Andrew Hysell,Democratic,D,22012,73.65,1,1,0,civicAPI
-state_house,WI,48,0,WI-H-48,Mark Kjorlie,Republican,R,7875,26.35,2,0,0,civicAPI
-state_house,WI,49,0,WI-H-49,Travis Tranel,Republican,R,13392,56.8,1,1,0,civicAPI
-state_house,WI,49,0,WI-H-49,John Rindy,Democratic,D,10186,43.2,2,0,0,civicAPI
-state_house,WI,50,0,WI-H-50,Bill Oemichen,Democratic,D,18462,61.19,1,1,0,civicAPI
-state_house,WI,50,0,WI-H-50,Jon Aleckson,Republican,R,11709,38.81,2,0,0,civicAPI
-state_house,WI,51,0,WI-H-51,Ben Gruber,Democratic,D,14863,54.61,1,1,0,civicAPI
-state_house,WI,51,0,WI-H-51,Todd Novak,Republican,R,11907,43.75,2,0,0,civicAPI
-state_house,WI,51,0,WI-H-51,Nathan Tataje,American Solidarity,O,447,1.64,3,0,0,civicAPI
-state_house,WI,52,0,WI-H-52,Lee Snodgrass,Democratic,D,15878,63.6,1,1,0,civicAPI
-state_house,WI,52,0,WI-H-52,Reive Pullen,Republican,R,9086,36.4,2,0,0,civicAPI
-state_house,WI,53,0,WI-H-53,Becky Nichols,Democratic,D,13177,54.67,1,1,0,civicAPI
-state_house,WI,53,0,WI-H-53,David Daniels,Republican,R,9394,38.98,2,0,0,civicAPI
-state_house,WI,53,0,WI-H-53,Rachael Dowling,Independent,I,1530,6.35,3,0,0,civicAPI
-state_house,WI,54,0,WI-H-54,Lori Palmeri,Democratic,D,12294,60.69,1,1,0,civicAPI
-state_house,WI,54,0,WI-H-54,Tim Paterson,Republican,R,7964,39.31,2,0,0,civicAPI
-state_house,WI,55,0,WI-H-55,Nate Gustafson,Republican,R,16608,55.72,1,1,0,civicAPI
-state_house,WI,55,0,WI-H-55,Alex Corrigan,Democratic,D,13197,44.28,2,0,0,civicAPI
-state_house,WI,56,0,WI-H-56,Anthony Phillips,Republican,R,17183,59.82,1,1,0,civicAPI
-state_house,WI,56,0,WI-H-56,Grace Abitz,Democratic,D,11540,40.18,2,0,0,civicAPI
-state_house,WI,57,0,WI-H-57,Kevin Krentz,Republican,R,18148,65.8,1,1,0,civicAPI
-state_house,WI,57,0,WI-H-57,Joey Marschall,Democratic,D,9434,34.2,2,0,0,civicAPI
-state_house,WI,58,0,WI-H-58,Bernie Newman,Republican,R,19724,67.08,1,1,0,civicAPI
-state_house,WI,58,0,WI-H-58,Dennis D. Degenhardt,Democratic,D,9680,32.92,2,0,0,civicAPI
-state_house,WI,58,0,WI-H-58,Write-in,Nonpartisan,W,0,0.0,3,0,0,civicAPI
-state_house,WI,59,0,WI-H-59,Bradley Petersen,R,R,22205,72.55,1,1,0,AP via NYT (unofficial)
-state_house,WI,59,0,WI-H-59,Jack Holzman,D,D,8379,27.38,2,0,0,AP via NYT (unofficial)
-state_house,WI,59,0,WI-H-59,Total Write-ins,OTH,W,23,0.08,3,,,AP via NYT (unofficial)
-state_house,WI,60,0,WI-H-60,Marty Ryan,Republican,R,12091,56.6,1,1,0,civicAPI
-state_house,WI,60,0,WI-H-60,Tiffany Brault,Independent,I,9273,43.4,2,0,0,civicAPI
-state_house,WI,61,0,WI-H-61,Ben Brist,Democratic,D,15100,56.25,1,1,0,civicAPI
-state_house,WI,61,0,WI-H-61,Bob Donovan,Republican,R,11745,43.75,2,0,0,civicAPI
-state_house,WI,62,0,WI-H-62,Angelina Cruz,Democratic,D,13444,66.45,1,1,0,civicAPI
-state_house,WI,62,0,WI-H-62,Mike Bellagio,Republican,R,6789,33.55,2,0,0,civicAPI
-state_house,WI,63,0,WI-H-63,Robert Wittke,Republican,R,15635,53.49,1,1,0,civicAPI
-state_house,WI,63,0,WI-H-63,Eddie Phanichkul,Democratic,D,13594,46.51,2,0,0,civicAPI
-state_house,WI,64,0,WI-H-64,Tip McGuire,Democratic,D,13561,62.16,1,1,0,civicAPI
-state_house,WI,64,0,WI-H-64,Ed Hibsch,Republican,R,8255,37.84,2,0,0,civicAPI
-state_house,WI,65,0,WI-H-65,Ben DeSmidt,Democratic,D,13336,60.7,1,1,0,civicAPI
-state_house,WI,65,0,WI-H-65,Valerie Kretchmer,Republican,R,8636,39.3,2,0,0,civicAPI
-state_house,WI,66,0,WI-H-66,Greta Neubauer,Democratic,D,13985,59.92,1,1,0,civicAPI
-state_house,WI,66,0,WI-H-66,Gina Cefalu Paulick,Republican,R,9354,40.08,2,0,0,civicAPI
-state_house,WI,67,0,WI-H-67,David Armstrong,Republican,R,16587,63.42,1,1,0,civicAPI
-state_house,WI,67,0,WI-H-67,Indiana Thompson,Democratic,D,9566,36.58,2,0,0,civicAPI
-state_house,WI,68,0,WI-H-68,Rob Summerfield,Republican,R,19381,68.73,1,1,0,civicAPI
-state_house,WI,68,0,WI-H-68,Elisha King,Democratic,D,8818,31.27,2,0,0,civicAPI
-state_house,WI,69,0,WI-H-69,Karen Hurd,Republican,R,13880,67.33,1,1,0,civicAPI
-state_house,WI,69,0,WI-H-69,Roger Halls,Democratic,D,5689,27.6,2,0,0,civicAPI
-state_house,WI,69,0,WI-H-69,Josh Kelley,Independent,I,1045,5.07,3,0,0,civicAPI
-state_house,WI,70,0,WI-H-70,Nancy VanderMeer,Republican,R,13850,61.16,1,1,0,civicAPI
-state_house,WI,70,0,WI-H-70,Stephanie Stuve-Bodeen,Democratic,D,8794,38.84,2,0,0,civicAPI
-state_house,WI,71,0,WI-H-71,Vinnie Miresse,Democratic,D,17135,60.24,1,1,0,civicAPI
-state_house,WI,71,0,WI-H-71,Jeff Disher,Republican,R,11309,39.76,2,0,0,civicAPI
-state_house,WI,72,0,WI-H-72,Scott Krug,Republican,R,16343,60.18,1,1,0,civicAPI
-state_house,WI,72,0,WI-H-72,Christine Maltese,Democratic,D,10814,39.82,2,0,0,civicAPI
-state_house,WI,73,0,WI-H-73,Angela Stroud,Democratic,D,17146,64.46,1,1,0,civicAPI
-state_house,WI,73,0,WI-H-73,Frank Kostka,Republican,R,9455,35.54,2,0,0,civicAPI
-state_house,WI,74,0,WI-H-74,Chanz Green,Republican,R,17956,58.26,1,1,0,civicAPI
-state_house,WI,74,0,WI-H-74,Paul Johnson,Democratic,D,12864,41.74,2,0,0,civicAPI
-state_house,WI,75,0,WI-H-75,Duke Tucker,Republican,R,18486,63.26,1,1,0,civicAPI
-state_house,WI,75,0,WI-H-75,Keith Mogel,Democratic,D,10734,36.74,2,0,0,civicAPI
-state_house,WI,76,0,WI-H-76,Dina Nina Martinez-Rutherford,D,D,31585,92.21,1,1,0,AP via NYT (unofficial)
-state_house,WI,76,0,WI-H-76,Nina Chat,R,R,2497,7.29,2,0,0,AP via NYT (unofficial)
-state_house,WI,76,0,WI-H-76,Total Write-ins,OTH,W,170,0.5,3,,,AP via NYT (unofficial)
-state_house,WI,77,0,WI-H-77,Renuka Mayadev,Democratic,D,24232,89.54,1,1,0,civicAPI
-state_house,WI,77,0,WI-H-77,Jane McCormick,Republican,R,2830,10.46,2,0,0,civicAPI
-state_house,WI,78,0,WI-H-78,Shelia Stubbs,Democratic,D,26206,85.24,1,1,0,civicAPI
-state_house,WI,78,0,WI-H-78,Henry Johnson,Republican,R,4537,14.76,2,0,0,civicAPI
-state_house,WI,79,0,WI-H-79,Lisa Subeck,Democratic,D,29409,88.81,1,1,0,civicAPI
-state_house,WI,79,0,WI-H-79,John Fons,Republican,R,3704,11.19,2,0,0,civicAPI
-state_house,WI,80,0,WI-H-80,Mike Bare,Democratic,D,28840,78.76,1,1,0,civicAPI
-state_house,WI,80,0,WI-H-80,Simran Arora,Republican,R,7778,21.24,2,0,0,civicAPI
-state_house,WI,81,0,WI-H-81,Alex Joers,Democratic,D,25180,72.62,1,1,0,civicAPI
-state_house,WI,81,0,WI-H-81,Mark S. Maier,Republican,R,9494,27.38,2,0,0,civicAPI
-state_house,WI,82,0,WI-H-82,Bryson Reyes,Republican,R,12603,51.22,1,1,0,civicAPI
-state_house,WI,82,0,WI-H-82,Rico Camacho,Democratic,D,12002,48.78,2,0,0,civicAPI
-state_house,WI,83,0,WI-H-83,Dave Maxey,Republican,R,0,0,1,1,0,civicAPI
-state_house,WI,84,0,WI-H-84,Chuck Wichgers,Republican,R,0,0,1,1,0,civicAPI
-state_house,WI,85,0,WI-H-85,John Kroll,Democratic,D,12377,54.07,1,1,0,civicAPI
-state_house,WI,85,0,WI-H-85,Patrick Snyder,Republican,R,10512,45.93,2,0,0,civicAPI
-state_house,WI,86,0,WI-H-86,John Spiros,Republican,R,16760,61.53,1,1,0,civicAPI
-state_house,WI,86,0,WI-H-86,Andy Wuethrich,Democratic,D,10477,38.47,2,0,0,civicAPI
-state_house,WI,87,0,WI-H-87,Brent Jacobson,Republican,R,17269,61.14,1,1,0,civicAPI
-state_house,WI,87,0,WI-H-87,Bob Look,Democratic,D,10977,38.86,2,0,0,civicAPI
-state_house,WI,88,0,WI-H-88,Brandy Tollefson,Democratic,D,14593,54.33,1,1,0,civicAPI
-state_house,WI,88,0,WI-H-88,Ben Franklin,Republican,R,12267,45.67,2,0,0,civicAPI
-state_house,WI,89,0,WI-H-89,Ryan Spaude,Democratic,D,12608,56.47,1,1,0,civicAPI
-state_house,WI,89,0,WI-H-89,Bobby Lindsey,Republican,R,9717,43.53,2,0,0,civicAPI
-state_house,WI,90,0,WI-H-90,Amaad Rivera-Wagner,Democratic,D,11320,61.35,1,1,0,civicAPI
-state_house,WI,90,0,WI-H-90,Jessica Henderson,Republican,R,7133,38.65,2,0,0,civicAPI
-state_house,WI,91,0,WI-H-91,Jodi Emerson,Democratic,D,16495,59.54,1,1,0,civicAPI
-state_house,WI,91,0,WI-H-91,Bruce Stabenow,Republican,R,11210,40.46,2,0,0,civicAPI
-state_house,WI,92,0,WI-H-92,Jeremiah Fredrickson,Democratic,D,13870,53.4,1,1,0,civicAPI
-state_house,WI,92,0,WI-H-92,Clint Moses,Republican,R,12106,46.6,2,0,0,civicAPI
-state_house,WI,93,0,WI-H-93,Christian Phelps,Democratic,D,17627,61.68,1,1,0,civicAPI
-state_house,WI,93,0,WI-H-93,Michael Ayala,Republican,R,10953,38.32,2,0,0,civicAPI
-state_house,WI,94,0,WI-H-94,Steve Doyle,Democratic,D,16847,56.71,1,1,0,civicAPI
-state_house,WI,94,0,WI-H-94,Keith Purnell,Republican,R,12861,43.29,2,0,0,civicAPI
-state_house,WI,94,0,WI-H-94,Write-in,Nonpartisan,W,0,0.0,3,0,0,civicAPI
-state_house,WI,95,0,WI-H-95,Jill Billings,Democratic,D,14451,58.72,1,1,0,civicAPI
-state_house,WI,95,0,WI-H-95,Cedric Schnitzler,Republican,R,9677,39.32,2,0,0,civicAPI
-state_house,WI,95,0,WI-H-95,Paul Michael Weber,Independent,I,484,1.97,3,0,0,civicAPI
-state_house,WI,95,0,WI-H-95,Write-in,Nonpartisan,W,0,0.0,4,0,0,civicAPI
-state_house,WI,96,0,WI-H-96,Tara Johnson,Democratic,D,16250,60.93,1,1,0,civicAPI
-state_house,WI,96,0,WI-H-96,Jim Green,Republican,R,10418,39.07,2,0,0,civicAPI
-state_house,WI,96,0,WI-H-96,Write-in,Nonpartisan,W,0,0.0,3,0,0,civicAPI
-state_house,WI,97,0,WI-H-97,Cindi Duchow,Republican,R,0,0,1,1,0,civicAPI
-state_house,WI,98,0,WI-H-98,Jim Piwowarczyk,Republican,R,21681,67.13,1,1,0,civicAPI
-state_house,WI,98,0,WI-H-98,Matt Philibert,Democratic,D,10617,32.87,2,0,0,civicAPI
-state_house,WI,99,0,WI-H-99,Barbara Dittrich,Republican,R,0,0,1,1,0,civicAPI
+state_house,WI,1,0,WI-H-1,Joel Kitchens,REP,R,18292,57.32,1,1,0,Wisconsin Elections Commission
+state_house,WI,1,0,WI-H-1,Renee Paplham,DEM,D,13603,42.63,2,0,0,Wisconsin Elections Commission
+state_house,WI,1,0,WI-H-1,Write-in,,W,16,0.05,3,,,Wisconsin Elections Commission
+state_house,WI,2,0,WI-H-2,Shae Sortwell,REP,R,16071,57.69,1,1,0,Wisconsin Elections Commission
+state_house,WI,2,0,WI-H-2,Alicia Saunders,DEM,D,11777,42.27,2,0,0,Wisconsin Elections Commission
+state_house,WI,2,0,WI-H-2,Write-in,,W,11,0.04,3,,,Wisconsin Elections Commission
+state_house,WI,3,0,WI-H-3,Ron Tusler,REP,R,16727,59.01,1,1,0,Wisconsin Elections Commission
+state_house,WI,3,0,WI-H-3,Michael J. Goodwin,DEM,D,11596,40.91,2,0,0,Wisconsin Elections Commission
+state_house,WI,3,0,WI-H-3,Write-in,,W,24,0.08,3,,,Wisconsin Elections Commission
+state_house,WI,4,0,WI-H-4,David Steffen,REP,R,17942,61.82,1,1,0,Wisconsin Elections Commission
+state_house,WI,4,0,WI-H-4,Alexia Unertl,DEM,D,11062,38.12,2,0,0,Wisconsin Elections Commission
+state_house,WI,4,0,WI-H-4,Write-in,,W,17,0.06,3,,,Wisconsin Elections Commission
+state_house,WI,5,0,WI-H-5,Joy Goeben,REP,R,14760,54.82,1,1,0,Wisconsin Elections Commission
+state_house,WI,5,0,WI-H-5,Justin Schumacher,DEM,D,11456,42.55,2,0,0,Wisconsin Elections Commission
+state_house,WI,5,0,WI-H-5,David Schupbach,WGR,O,702,2.61,3,0,0,Wisconsin Elections Commission
+state_house,WI,5,0,WI-H-5,Write-in,,W,7,0.03,4,,,Wisconsin Elections Commission
+state_house,WI,6,0,WI-H-6,Elijah Behnke,REP,R,15894,63.85,1,1,0,Wisconsin Elections Commission
+state_house,WI,6,0,WI-H-6,Shirley Hinze,DEM,D,8981,36.08,2,0,0,Wisconsin Elections Commission
+state_house,WI,6,0,WI-H-6,Write-in,,W,17,0.07,3,,,Wisconsin Elections Commission
+state_house,WI,7,0,WI-H-7,Karen Kirsch,DEM,D,14184,67.23,1,1,0,Wisconsin Elections Commission
+state_house,WI,7,0,WI-H-7,Lee Whiting,REP,R,6891,32.66,2,0,0,Wisconsin Elections Commission
+state_house,WI,7,0,WI-H-7,Write-in,,W,23,0.11,3,,,Wisconsin Elections Commission
+state_house,WI,8,0,WI-H-8,Ismael Luna,DEM,D,8040,85.52,1,1,0,Wisconsin Elections Commission
+state_house,WI,8,0,WI-H-8,Angel Sanchez,REP,R,1327,14.12,2,0,0,Wisconsin Elections Commission
+state_house,WI,8,0,WI-H-8,Write-in,,W,34,0.36,3,,,Wisconsin Elections Commission
+state_house,WI,9,0,WI-H-9,Priscilla Prado,DEM,D,10863,80.24,1,1,0,Wisconsin Elections Commission
+state_house,WI,9,0,WI-H-9,Sam Guerrero,REP,R,2654,19.6,2,0,0,Wisconsin Elections Commission
+state_house,WI,9,0,WI-H-9,Write-in,,W,21,0.16,3,,,Wisconsin Elections Commission
+state_house,WI,10,0,WI-H-10,Darrin Madison,DEM,D,20566,89.39,1,1,0,Wisconsin Elections Commission
+state_house,WI,10,0,WI-H-10,Robert Longwell-Grice,WGR,O,2303,10.01,2,0,0,Wisconsin Elections Commission
+state_house,WI,10,0,WI-H-10,Write-in,,W,139,0.6,3,,,Wisconsin Elections Commission
+state_house,WI,11,0,WI-H-11,Sequanna Taylor,DEM,D,15331,91.35,1,1,0,Wisconsin Elections Commission
+state_house,WI,11,0,WI-H-11,Shandowlyon Reaves,REP,R,1420,8.46,2,0,0,Wisconsin Elections Commission
+state_house,WI,11,0,WI-H-11,Write-in,,W,31,0.18,3,,,Wisconsin Elections Commission
+state_house,WI,12,0,WI-H-12,Russell Goodwin,DEM,D,15575,98.16,1,1,0,Wisconsin Elections Commission
+state_house,WI,12,0,WI-H-12,Write-in,,W,292,1.84,2,,,Wisconsin Elections Commission
+state_house,WI,13,0,WI-H-13,Amy Zimmerman,DEM,D,21122,62.75,1,1,0,Wisconsin Elections Commission
+state_house,WI,13,0,WI-H-13,Mike Morgan,REP,R,12522,37.2,2,0,0,Wisconsin Elections Commission
+state_house,WI,13,0,WI-H-13,Write-in,,W,18,0.05,3,,,Wisconsin Elections Commission
+state_house,WI,14,0,WI-H-14,Angelito Tenorio,DEM,D,14060,62.63,1,1,0,Wisconsin Elections Commission
+state_house,WI,14,0,WI-H-14,AmyRose Murphy,REP,R,8367,37.27,2,0,0,Wisconsin Elections Commission
+state_house,WI,14,0,WI-H-14,Write-in,,W,22,0.1,3,,,Wisconsin Elections Commission
+state_house,WI,15,0,WI-H-15,Adam Neylon,REP,R,17075,54.84,1,1,0,Wisconsin Elections Commission
+state_house,WI,15,0,WI-H-15,Stephen Tryon,DEM,D,14037,45.09,2,0,0,Wisconsin Elections Commission
+state_house,WI,15,0,WI-H-15,Write-in,,W,22,0.07,3,,,Wisconsin Elections Commission
+state_house,WI,16,0,WI-H-16,Kalan Haywood,DEM,D,14774,93.16,1,1,0,Wisconsin Elections Commission
+state_house,WI,16,0,WI-H-16,Alciro Deacon,REP,R,1043,6.58,2,0,0,Wisconsin Elections Commission
+state_house,WI,16,0,WI-H-16,Write-in,,W,41,0.26,3,,,Wisconsin Elections Commission
+state_house,WI,17,0,WI-H-17,Supreme Moore Omokunde,DEM,D,19592,87.43,1,1,0,Wisconsin Elections Commission
+state_house,WI,17,0,WI-H-17,Charlene Abughrin,REP,R,2783,12.42,2,0,0,Wisconsin Elections Commission
+state_house,WI,17,0,WI-H-17,Write-in,,W,35,0.16,3,,,Wisconsin Elections Commission
+state_house,WI,18,0,WI-H-18,Margaret Arney,DEM,D,17411,86.91,1,1,0,Wisconsin Elections Commission
+state_house,WI,18,0,WI-H-18,Joel Richmond,REP,R,2598,12.97,2,0,0,Wisconsin Elections Commission
+state_house,WI,18,0,WI-H-18,Write-in,,W,24,0.12,3,,,Wisconsin Elections Commission
+state_house,WI,19,0,WI-H-19,Ryan Clancy,DEM,D,26034,86.95,1,1,0,Wisconsin Elections Commission
+state_house,WI,19,0,WI-H-19,Yasmine B. Outlaw,REP,R,3852,12.86,2,0,0,Wisconsin Elections Commission
+state_house,WI,19,0,WI-H-19,Write-in,,W,57,0.19,3,,,Wisconsin Elections Commission
+state_house,WI,20,0,WI-H-20,Christine Sinicki,DEM,D,17979,68.84,1,1,0,Wisconsin Elections Commission
+state_house,WI,20,0,WI-H-20,Kyle Cleary,REP,R,8106,31.04,2,0,0,Wisconsin Elections Commission
+state_house,WI,20,0,WI-H-20,Write-in,,W,31,0.12,3,,,Wisconsin Elections Commission
+state_house,WI,21,0,WI-H-21,Dan J. Bukiewicz,DEM,D,15944,62.43,1,1,0,Wisconsin Elections Commission
+state_house,WI,21,0,WI-H-21,Dylan Pfaffenbach,REP,R,9567,37.46,2,0,0,Wisconsin Elections Commission
+state_house,WI,21,0,WI-H-21,Write-in,,W,27,0.11,3,,,Wisconsin Elections Commission
+state_house,WI,22,0,WI-H-22,Paul Melotik,REP,R,17739,53.02,1,1,0,Wisconsin Elections Commission
+state_house,WI,22,0,WI-H-22,Dana Glasstein,DEM,D,15696,46.91,2,0,0,Wisconsin Elections Commission
+state_house,WI,22,0,WI-H-22,Write-in,Nonpartisan,W,22,0.07,3,0,0,Wisconsin Elections Commission
+state_house,WI,23,0,WI-H-23,Deb Andraca,DEM,D,22387,68.52,1,1,0,Wisconsin Elections Commission
+state_house,WI,23,0,WI-H-23,Aleaner Pabonnie,REP,R,10263,31.41,2,0,0,Wisconsin Elections Commission
+state_house,WI,23,0,WI-H-23,Write-in,Nonpartisan,W,21,0.06,3,0,0,Wisconsin Elections Commission
+state_house,WI,24,0,WI-H-24,Dan Knodl,REP,R,17687,54.0,1,1,0,Wisconsin Elections Commission
+state_house,WI,24,0,WI-H-24,Matt Brown,DEM,D,15036,45.91,2,0,0,Wisconsin Elections Commission
+state_house,WI,24,0,WI-H-24,Write-in,,W,29,0.09,3,,,Wisconsin Elections Commission
+state_house,WI,25,0,WI-H-25,Paul Tittl,REP,R,13269,54.96,1,1,0,Wisconsin Elections Commission
+state_house,WI,25,0,WI-H-25,Chris Able,DEM,D,10867,45.01,2,0,0,Wisconsin Elections Commission
+state_house,WI,25,0,WI-H-25,Write-in,,W,7,0.03,3,,,Wisconsin Elections Commission
+state_house,WI,26,0,WI-H-26,Joe Sheehan,DEM,D,12937,57.93,1,1,0,Wisconsin Elections Commission
+state_house,WI,26,0,WI-H-26,John Belanger,REP,R,9368,41.95,2,0,0,Wisconsin Elections Commission
+state_house,WI,26,0,WI-H-26,Write-in,,W,26,0.12,3,,,Wisconsin Elections Commission
+state_house,WI,27,0,WI-H-27,Lindee Brill,REP,R,22971,96.85,1,1,0,Wisconsin Elections Commission
+state_house,WI,27,0,WI-H-27,Write-in,,W,747,3.15,2,,,Wisconsin Elections Commission
+state_house,WI,28,0,WI-H-28,Robin Kreibich,REP,R,17609,63.12,1,1,0,Wisconsin Elections Commission
+state_house,WI,28,0,WI-H-28,Robin Lillesve,DEM,D,10276,36.83,2,0,0,Wisconsin Elections Commission
+state_house,WI,28,0,WI-H-28,Write-in,,W,14,0.05,3,,,Wisconsin Elections Commission
+state_house,WI,29,0,WI-H-29,Treig Pronschinske,REP,R,15888,60.63,1,1,0,Wisconsin Elections Commission
+state_house,WI,29,0,WI-H-29,Chris Danou,DEM,D,10246,39.1,2,0,0,Wisconsin Elections Commission
+state_house,WI,29,0,WI-H-29,Write-in,,W,72,0.27,3,,,Wisconsin Elections Commission
+state_house,WI,30,0,WI-H-30,Kevin Knoke,DEM,D,16337,52.9,1,1,0,Wisconsin Elections Commission
+state_house,WI,30,0,WI-H-30,Shannon Zimmerman,REP,R,14513,47.0,2,0,0,Wisconsin Elections Commission
+state_house,WI,30,0,WI-H-30,Write-in,,W,30,0.1,3,,,Wisconsin Elections Commission
+state_house,WI,31,0,WI-H-31,Tyler August,REP,R,15231,58.88,1,1,0,Wisconsin Elections Commission
+state_house,WI,31,0,WI-H-31,John Perryman,DEM,D,10614,41.03,2,0,0,Wisconsin Elections Commission
+state_house,WI,31,0,WI-H-31,Write-in,,W,24,0.09,3,,,Wisconsin Elections Commission
+state_house,WI,32,0,WI-H-32,Amanda Nedweski,REP,R,16365,61.49,1,1,0,Wisconsin Elections Commission
+state_house,WI,32,0,WI-H-32,Greg Miller,DEM,D,10238,38.47,2,0,0,Wisconsin Elections Commission
+state_house,WI,32,0,WI-H-32,Write-in,,W,11,0.04,3,,,Wisconsin Elections Commission
+state_house,WI,33,0,WI-H-33,Steve Wicklund,REP,R,17165,62.27,1,1,0,Wisconsin Elections Commission
+state_house,WI,33,0,WI-H-33,Maria Elena Bisabarros,DEM,D,10369,37.62,2,0,0,Wisconsin Elections Commission
+state_house,WI,33,0,WI-H-33,Write-in,,W,32,0.12,3,,,Wisconsin Elections Commission
+state_house,WI,34,0,WI-H-34,Rob Swearingen,REP,R,19116,59.2,1,1,0,Wisconsin Elections Commission
+state_house,WI,34,0,WI-H-34,Merlin Van Buren,DEM,D,13153,40.74,2,0,0,Wisconsin Elections Commission
+state_house,WI,34,0,WI-H-34,Write-in,Nonpartisan,W,20,0.06,3,0,0,Wisconsin Elections Commission
+state_house,WI,35,0,WI-H-35,Calvin Callahan,REP,R,17865,63.28,1,1,0,Wisconsin Elections Commission
+state_house,WI,35,0,WI-H-35,Elizabeth McCrank,DEM,D,10355,36.68,2,0,0,Wisconsin Elections Commission
+state_house,WI,35,0,WI-H-35,Write-in,Nonpartisan,W,12,0.04,3,0,0,Wisconsin Elections Commission
+state_house,WI,36,0,WI-H-36,Jeffrey Mursau,REP,R,18552,70.51,1,1,0,Wisconsin Elections Commission
+state_house,WI,36,0,WI-H-36,Shena Chapman,NP,I,7727,29.37,2,0,0,Wisconsin Elections Commission
+state_house,WI,36,0,WI-H-36,Write-in,,W,31,0.12,3,,,Wisconsin Elections Commission
+state_house,WI,37,0,WI-H-37,Mark Born,REP,R,14331,62.94,1,1,0,Wisconsin Elections Commission
+state_house,WI,37,0,WI-H-37,LaToya Bates,DEM,D,8435,37.04,2,0,0,Wisconsin Elections Commission
+state_house,WI,37,0,WI-H-37,Write-in,,W,4,0.02,3,,,Wisconsin Elections Commission
+state_house,WI,38,0,WI-H-38,William Penterman,REP,R,15484,62.0,1,1,0,Wisconsin Elections Commission
+state_house,WI,38,0,WI-H-38,Terri Wenkman,DEM,D,9477,37.95,2,0,0,Wisconsin Elections Commission
+state_house,WI,38,0,WI-H-38,Write-in,,W,14,0.06,3,,,Wisconsin Elections Commission
+state_house,WI,39,0,WI-H-39,Alex Dallman,REP,R,17484,66.25,1,1,0,Wisconsin Elections Commission
+state_house,WI,39,0,WI-H-39,Michael Skivington,DEM,D,8886,33.67,2,0,0,Wisconsin Elections Commission
+state_house,WI,39,0,WI-H-39,Write-in,,W,21,0.08,3,,,Wisconsin Elections Commission
+state_house,WI,40,0,WI-H-40,Karen DeSanto,DEM,D,15372,57.96,1,1,0,Wisconsin Elections Commission
+state_house,WI,40,0,WI-H-40,Julie Helmer,REP,R,11139,42.0,2,0,0,Wisconsin Elections Commission
+state_house,WI,40,0,WI-H-40,Write-in,,W,10,0.04,3,,,Wisconsin Elections Commission
+state_house,WI,41,0,WI-H-41,Tony Kurtz,REP,R,14753,59.82,1,1,0,Wisconsin Elections Commission
+state_house,WI,41,0,WI-H-41,Zach Commons,DEM,D,9903,40.15,2,0,0,Wisconsin Elections Commission
+state_house,WI,41,0,WI-H-41,Write-in,,W,7,0.03,3,,,Wisconsin Elections Commission
+state_house,WI,42,0,WI-H-42,Maureen McCarville,DEM,D,19182,61.94,1,1,0,Wisconsin Elections Commission
+state_house,WI,42,0,WI-H-42,Keith F. Miller,REP,R,11773,38.02,2,0,0,Wisconsin Elections Commission
+state_house,WI,42,0,WI-H-42,Write-in,,W,12,0.04,3,,,Wisconsin Elections Commission
+state_house,WI,43,0,WI-H-43,Brienne Brown,DEM,D,15462,58.71,1,1,0,Wisconsin Elections Commission
+state_house,WI,43,0,WI-H-43,Paul McGraw,REP,R,10848,41.19,2,0,0,Wisconsin Elections Commission
+state_house,WI,43,0,WI-H-43,Write-in,,W,28,0.11,3,,,Wisconsin Elections Commission
+state_house,WI,44,0,WI-H-44,Ann Roe,DEM,D,14786,61.73,1,1,0,Wisconsin Elections Commission
+state_house,WI,44,0,WI-H-44,Ron Woodman,REP,R,9144,38.17,2,0,0,Wisconsin Elections Commission
+state_house,WI,44,0,WI-H-44,Write-in,,W,23,0.1,3,,,Wisconsin Elections Commission
+state_house,WI,45,0,WI-H-45,Clinton Anderson,DEM,D,12833,60.73,1,1,0,Wisconsin Elections Commission
+state_house,WI,45,0,WI-H-45,Jocelyn Jordan,REP,R,8276,39.17,2,0,0,Wisconsin Elections Commission
+state_house,WI,45,0,WI-H-45,Write-in,,W,21,0.1,3,,,Wisconsin Elections Commission
+state_house,WI,46,0,WI-H-46,Joan Fitzgerald,DEM,D,17545,59.67,1,1,0,Wisconsin Elections Commission
+state_house,WI,46,0,WI-H-46,John Donohue,REP,R,11838,40.26,2,0,0,Wisconsin Elections Commission
+state_house,WI,46,0,WI-H-46,Write-in,,W,19,0.06,3,,,Wisconsin Elections Commission
+state_house,WI,47,0,WI-H-47,Randy Udell,DEM,D,25152,76.77,1,1,0,Wisconsin Elections Commission
+state_house,WI,47,0,WI-H-47,Sandy Bakk,REP,R,7577,23.13,2,0,0,Wisconsin Elections Commission
+state_house,WI,47,0,WI-H-47,Write-in,,W,32,0.1,3,,,Wisconsin Elections Commission
+state_house,WI,48,0,WI-H-48,Andrew Hysell,DEM,D,22009,73.59,1,1,0,Wisconsin Elections Commission
+state_house,WI,48,0,WI-H-48,Mark Kjorlie,REP,R,7875,26.33,2,0,0,Wisconsin Elections Commission
+state_house,WI,48,0,WI-H-48,Write-in,,W,24,0.08,3,,,Wisconsin Elections Commission
+state_house,WI,49,0,WI-H-49,Travis Tranel,REP,R,13404,56.78,1,1,0,Wisconsin Elections Commission
+state_house,WI,49,0,WI-H-49,John Rindy,DEM,D,10187,43.15,2,0,0,Wisconsin Elections Commission
+state_house,WI,49,0,WI-H-49,Write-in,,W,16,0.07,3,,,Wisconsin Elections Commission
+state_house,WI,50,0,WI-H-50,Bill Oemichen,DEM,D,18464,61.17,1,1,0,Wisconsin Elections Commission
+state_house,WI,50,0,WI-H-50,Jon Aleckson,REP,R,11709,38.79,2,0,0,Wisconsin Elections Commission
+state_house,WI,50,0,WI-H-50,Write-in,,W,12,0.04,3,,,Wisconsin Elections Commission
+state_house,WI,51,0,WI-H-51,Ben Gruber,DEM,D,14908,54.65,1,1,0,Wisconsin Elections Commission
+state_house,WI,51,0,WI-H-51,Todd Novak,REP,R,11907,43.65,2,0,0,Wisconsin Elections Commission
+state_house,WI,51,0,WI-H-51,Nathan Tataje,NP,I,449,1.65,3,0,0,Wisconsin Elections Commission
+state_house,WI,51,0,WI-H-51,Write-in,,W,14,0.05,4,,,Wisconsin Elections Commission
+state_house,WI,52,0,WI-H-52,Lee Snodgrass,DEM,D,15879,63.61,1,1,0,Wisconsin Elections Commission
+state_house,WI,52,0,WI-H-52,Reive Pullen,REP,R,9086,36.39,2,0,0,Wisconsin Elections Commission
+state_house,WI,52,0,WI-H-52,Write-in,,W,0,0.0,3,,,Wisconsin Elections Commission
+state_house,WI,53,0,WI-H-53,Becky Nichols,DEM,D,13177,54.65,1,1,0,Wisconsin Elections Commission
+state_house,WI,53,0,WI-H-53,David Daniels,REP,R,9394,38.96,2,0,0,Wisconsin Elections Commission
+state_house,WI,53,0,WI-H-53,Rachael Dowling,NP,I,1530,6.35,3,0,0,Wisconsin Elections Commission
+state_house,WI,53,0,WI-H-53,Write-in,,W,11,0.05,4,,,Wisconsin Elections Commission
+state_house,WI,54,0,WI-H-54,Lori Palmeri,DEM,D,12296,60.65,1,1,0,Wisconsin Elections Commission
+state_house,WI,54,0,WI-H-54,Tim Paterson,REP,R,7964,39.28,2,0,0,Wisconsin Elections Commission
+state_house,WI,54,0,WI-H-54,Write-in,,W,15,0.07,3,,,Wisconsin Elections Commission
+state_house,WI,55,0,WI-H-55,Nate Gustafson,REP,R,16608,55.7,1,1,0,Wisconsin Elections Commission
+state_house,WI,55,0,WI-H-55,Alex Corrigan,DEM,D,13197,44.26,2,0,0,Wisconsin Elections Commission
+state_house,WI,55,0,WI-H-55,Write-in,,W,14,0.05,3,,,Wisconsin Elections Commission
+state_house,WI,56,0,WI-H-56,Anthony Phillips,REP,R,17183,59.82,1,1,0,Wisconsin Elections Commission
+state_house,WI,56,0,WI-H-56,Grace Abitz,DEM,D,11541,40.18,2,0,0,Wisconsin Elections Commission
+state_house,WI,56,0,WI-H-56,Write-in,,W,2,0.01,3,,,Wisconsin Elections Commission
+state_house,WI,57,0,WI-H-57,Kevin Krentz,REP,R,18170,65.87,1,1,0,Wisconsin Elections Commission
+state_house,WI,57,0,WI-H-57,Joey Marschall,DEM,D,9401,34.08,2,0,0,Wisconsin Elections Commission
+state_house,WI,57,0,WI-H-57,Write-in,,W,14,0.05,3,,,Wisconsin Elections Commission
+state_house,WI,58,0,WI-H-58,Bernie Newman,REP,R,19724,67.04,1,1,0,Wisconsin Elections Commission
+state_house,WI,58,0,WI-H-58,Dennis D. Degenhardt,DEM,D,9680,32.9,2,0,0,Wisconsin Elections Commission
+state_house,WI,58,0,WI-H-58,Write-in,Nonpartisan,W,18,0.06,3,0,0,Wisconsin Elections Commission
+state_house,WI,59,0,WI-H-59,Bradley Petersen,REP,R,22205,72.55,1,1,0,Wisconsin Elections Commission
+state_house,WI,59,0,WI-H-59,Jack Holzman,DEM,D,8379,27.38,2,0,0,Wisconsin Elections Commission
+state_house,WI,59,0,WI-H-59,Write-in,Nonpartisan,W,23,0.08,3,0,0,Wisconsin Elections Commission
+state_house,WI,60,0,WI-H-60,Marty Ryan,REP,R,12091,56.57,1,1,0,Wisconsin Elections Commission
+state_house,WI,60,0,WI-H-60,Tiffany Brault,NP,I,9273,43.39,2,0,0,Wisconsin Elections Commission
+state_house,WI,60,0,WI-H-60,Write-in,,W,9,0.04,3,,,Wisconsin Elections Commission
+state_house,WI,61,0,WI-H-61,Ben Brist,DEM,D,15100,56.18,1,1,0,Wisconsin Elections Commission
+state_house,WI,61,0,WI-H-61,Bob Donovan,REP,R,11745,43.7,2,0,0,Wisconsin Elections Commission
+state_house,WI,61,0,WI-H-61,Write-in,,W,34,0.13,3,,,Wisconsin Elections Commission
+state_house,WI,62,0,WI-H-62,Angelina Cruz,DEM,D,13444,66.35,1,1,0,Wisconsin Elections Commission
+state_house,WI,62,0,WI-H-62,Mike Bellagio,REP,R,6789,33.5,2,0,0,Wisconsin Elections Commission
+state_house,WI,62,0,WI-H-62,Write-in,,W,30,0.15,3,,,Wisconsin Elections Commission
+state_house,WI,63,0,WI-H-63,Robert Wittke,REP,R,15636,53.46,1,1,0,Wisconsin Elections Commission
+state_house,WI,63,0,WI-H-63,Eddie Phanichkul,DEM,D,13595,46.48,2,0,0,Wisconsin Elections Commission
+state_house,WI,63,0,WI-H-63,Write-in,,W,18,0.06,3,,,Wisconsin Elections Commission
+state_house,WI,64,0,WI-H-64,Tip McGuire,DEM,D,13563,62.12,1,1,0,Wisconsin Elections Commission
+state_house,WI,64,0,WI-H-64,Ed Hibsch,REP,R,8256,37.82,2,0,0,Wisconsin Elections Commission
+state_house,WI,64,0,WI-H-64,Write-in,,W,13,0.06,3,,,Wisconsin Elections Commission
+state_house,WI,65,0,WI-H-65,Ben DeSmidt,DEM,D,13340,60.66,1,1,0,Wisconsin Elections Commission
+state_house,WI,65,0,WI-H-65,Valerie Kretchmer,REP,R,8636,39.27,2,0,0,Wisconsin Elections Commission
+state_house,WI,65,0,WI-H-65,Write-in,,W,16,0.07,3,,,Wisconsin Elections Commission
+state_house,WI,66,0,WI-H-66,Greta Neubauer,DEM,D,13995,59.88,1,1,0,Wisconsin Elections Commission
+state_house,WI,66,0,WI-H-66,Gina Cefalu Paulick,REP,R,9358,40.04,2,0,0,Wisconsin Elections Commission
+state_house,WI,66,0,WI-H-66,Write-in,,W,19,0.08,3,,,Wisconsin Elections Commission
+state_house,WI,67,0,WI-H-67,David Armstrong,REP,R,16587,63.38,1,1,0,Wisconsin Elections Commission
+state_house,WI,67,0,WI-H-67,Indiana Thompson,DEM,D,9566,36.55,2,0,0,Wisconsin Elections Commission
+state_house,WI,67,0,WI-H-67,Write-in,,W,19,0.07,3,,,Wisconsin Elections Commission
+state_house,WI,68,0,WI-H-68,Rob Summerfield,REP,R,19381,68.7,1,1,0,Wisconsin Elections Commission
+state_house,WI,68,0,WI-H-68,Elisha King,DEM,D,8818,31.26,2,0,0,Wisconsin Elections Commission
+state_house,WI,68,0,WI-H-68,Write-in,,W,11,0.04,3,,,Wisconsin Elections Commission
+state_house,WI,69,0,WI-H-69,Karen Hurd,REP,R,13880,67.27,1,1,0,Wisconsin Elections Commission
+state_house,WI,69,0,WI-H-69,Roger Halls,DEM,D,5684,27.55,2,0,0,Wisconsin Elections Commission
+state_house,WI,69,0,WI-H-69,Josh Kelley,NP,I,1065,5.16,3,0,0,Wisconsin Elections Commission
+state_house,WI,69,0,WI-H-69,Write-in,,W,5,0.02,4,,,Wisconsin Elections Commission
+state_house,WI,70,0,WI-H-70,Nancy VanderMeer,REP,R,13855,61.4,1,1,0,Wisconsin Elections Commission
+state_house,WI,70,0,WI-H-70,Stephanie Stuve-Bodeen,DEM,D,8700,38.56,2,0,0,Wisconsin Elections Commission
+state_house,WI,70,0,WI-H-70,Write-in,,W,9,0.04,3,,,Wisconsin Elections Commission
+state_house,WI,71,0,WI-H-71,Vinnie Miresse,DEM,D,17137,60.21,1,1,0,Wisconsin Elections Commission
+state_house,WI,71,0,WI-H-71,Jeff Disher,REP,R,11309,39.74,2,0,0,Wisconsin Elections Commission
+state_house,WI,71,0,WI-H-71,Write-in,,W,14,0.05,3,,,Wisconsin Elections Commission
+state_house,WI,72,0,WI-H-72,Scott Krug,REP,R,16343,60.29,1,1,0,Wisconsin Elections Commission
+state_house,WI,72,0,WI-H-72,Christine Maltese,DEM,D,10745,39.64,2,0,0,Wisconsin Elections Commission
+state_house,WI,72,0,WI-H-72,Write-in,,W,19,0.07,3,,,Wisconsin Elections Commission
+state_house,WI,73,0,WI-H-73,Angela Stroud,DEM,D,17147,64.4,1,1,0,Wisconsin Elections Commission
+state_house,WI,73,0,WI-H-73,Frank Kostka,REP,R,9456,35.52,2,0,0,Wisconsin Elections Commission
+state_house,WI,73,0,WI-H-73,Write-in,,W,22,0.08,3,,,Wisconsin Elections Commission
+state_house,WI,74,0,WI-H-74,Chanz Green,REP,R,17956,58.23,1,1,0,Wisconsin Elections Commission
+state_house,WI,74,0,WI-H-74,Paul Johnson,DEM,D,12865,41.72,2,0,0,Wisconsin Elections Commission
+state_house,WI,74,0,WI-H-74,Write-in,,W,15,0.05,3,,,Wisconsin Elections Commission
+state_house,WI,75,0,WI-H-75,Duke Tucker,REP,R,18476,63.27,1,1,0,Wisconsin Elections Commission
+state_house,WI,75,0,WI-H-75,Keith Mogel,DEM,D,10728,36.73,2,0,0,Wisconsin Elections Commission
+state_house,WI,75,0,WI-H-75,Write-in,,W,0,0.0,3,,,Wisconsin Elections Commission
+state_house,WI,76,0,WI-H-76,Dina Nina Martinez-Rutherford,DEM,D,31585,92.21,1,1,0,Wisconsin Elections Commission
+state_house,WI,76,0,WI-H-76,Nina Chat,REP,R,2497,7.29,2,0,0,Wisconsin Elections Commission
+state_house,WI,76,0,WI-H-76,Write-in,,W,170,0.5,3,,,Wisconsin Elections Commission
+state_house,WI,77,0,WI-H-77,Renuka Mayadev,DEM,D,24235,89.35,1,1,0,Wisconsin Elections Commission
+state_house,WI,77,0,WI-H-77,Jane McCormick,REP,R,2830,10.43,2,0,0,Wisconsin Elections Commission
+state_house,WI,77,0,WI-H-77,Write-in,,W,60,0.22,3,,,Wisconsin Elections Commission
+state_house,WI,78,0,WI-H-78,Shelia Stubbs,DEM,D,26209,85.09,1,1,0,Wisconsin Elections Commission
+state_house,WI,78,0,WI-H-78,Henry Johnson,REP,R,4537,14.73,2,0,0,Wisconsin Elections Commission
+state_house,WI,78,0,WI-H-78,Write-in,,W,54,0.18,3,,,Wisconsin Elections Commission
+state_house,WI,79,0,WI-H-79,Lisa Subeck,DEM,D,29414,88.69,1,1,0,Wisconsin Elections Commission
+state_house,WI,79,0,WI-H-79,John Fons,REP,R,3704,11.17,2,0,0,Wisconsin Elections Commission
+state_house,WI,79,0,WI-H-79,Write-in,,W,47,0.14,3,,,Wisconsin Elections Commission
+state_house,WI,80,0,WI-H-80,Mike Bare,DEM,D,28838,78.71,1,1,0,Wisconsin Elections Commission
+state_house,WI,80,0,WI-H-80,Simran Arora,REP,R,7778,21.23,2,0,0,Wisconsin Elections Commission
+state_house,WI,80,0,WI-H-80,Write-in,,W,21,0.06,3,,,Wisconsin Elections Commission
+state_house,WI,81,0,WI-H-81,Alex Joers,DEM,D,25182,72.57,1,1,0,Wisconsin Elections Commission
+state_house,WI,81,0,WI-H-81,Mark S. Maier,REP,R,9494,27.36,2,0,0,Wisconsin Elections Commission
+state_house,WI,81,0,WI-H-81,Write-in,,W,26,0.07,3,,,Wisconsin Elections Commission
+state_house,WI,82,0,WI-H-82,Bryson Reyes,REP,R,12603,51.15,1,1,0,Wisconsin Elections Commission
+state_house,WI,82,0,WI-H-82,Rico Camacho,DEM,D,12003,48.72,2,0,0,Wisconsin Elections Commission
+state_house,WI,82,0,WI-H-82,Write-in,,W,32,0.13,3,,,Wisconsin Elections Commission
+state_house,WI,83,0,WI-H-83,Dave Maxey,REP,R,22155,95.87,1,1,0,Wisconsin Elections Commission
+state_house,WI,83,0,WI-H-83,Write-in,,W,954,4.13,2,,,Wisconsin Elections Commission
+state_house,WI,84,0,WI-H-84,Chuck Wichgers,REP,R,24977,97.44,1,1,0,Wisconsin Elections Commission
+state_house,WI,84,0,WI-H-84,Write-in,,W,656,2.56,2,,,Wisconsin Elections Commission
+state_house,WI,85,0,WI-H-85,John Kroll,DEM,D,12378,54.02,1,1,0,Wisconsin Elections Commission
+state_house,WI,85,0,WI-H-85,Patrick Snyder,REP,R,10514,45.89,2,0,0,Wisconsin Elections Commission
+state_house,WI,85,0,WI-H-85,Write-in,,W,21,0.09,3,,,Wisconsin Elections Commission
+state_house,WI,86,0,WI-H-86,John Spiros,REP,R,16760,61.51,1,1,0,Wisconsin Elections Commission
+state_house,WI,86,0,WI-H-86,Andy Wuethrich,DEM,D,10478,38.45,2,0,0,Wisconsin Elections Commission
+state_house,WI,86,0,WI-H-86,Write-in,,W,10,0.04,3,,,Wisconsin Elections Commission
+state_house,WI,87,0,WI-H-87,Brent Jacobson,REP,R,17270,61.09,1,1,0,Wisconsin Elections Commission
+state_house,WI,87,0,WI-H-87,Bob Look,DEM,D,10977,38.83,2,0,0,Wisconsin Elections Commission
+state_house,WI,87,0,WI-H-87,Write-in,,W,22,0.08,3,,,Wisconsin Elections Commission
+state_house,WI,88,0,WI-H-88,Brandy Tollefson,DEM,D,14596,54.3,1,1,0,Wisconsin Elections Commission
+state_house,WI,88,0,WI-H-88,Ben Franklin,REP,R,12268,45.64,2,0,0,Wisconsin Elections Commission
+state_house,WI,88,0,WI-H-88,Write-in,,W,15,0.06,3,,,Wisconsin Elections Commission
+state_house,WI,89,0,WI-H-89,Ryan Spaude,DEM,D,12608,56.39,1,1,0,Wisconsin Elections Commission
+state_house,WI,89,0,WI-H-89,Bobby Lindsey,REP,R,9717,43.46,2,0,0,Wisconsin Elections Commission
+state_house,WI,89,0,WI-H-89,Write-in,,W,34,0.15,3,,,Wisconsin Elections Commission
+state_house,WI,90,0,WI-H-90,Amaad Rivera-Wagner,DEM,D,11320,61.29,1,1,0,Wisconsin Elections Commission
+state_house,WI,90,0,WI-H-90,Jessica Henderson,REP,R,7133,38.62,2,0,0,Wisconsin Elections Commission
+state_house,WI,90,0,WI-H-90,Write-in,,W,16,0.09,3,,,Wisconsin Elections Commission
+state_house,WI,91,0,WI-H-91,Jodi Emerson,DEM,D,16495,59.48,1,1,0,Wisconsin Elections Commission
+state_house,WI,91,0,WI-H-91,Bruce Stabenow,REP,R,11210,40.42,2,0,0,Wisconsin Elections Commission
+state_house,WI,91,0,WI-H-91,Write-in,,W,27,0.1,3,,,Wisconsin Elections Commission
+state_house,WI,92,0,WI-H-92,Jeremiah Fredrickson,DEM,D,13871,53.37,1,1,0,Wisconsin Elections Commission
+state_house,WI,92,0,WI-H-92,Clint Moses,REP,R,12106,46.58,2,0,0,Wisconsin Elections Commission
+state_house,WI,92,0,WI-H-92,Write-in,,W,12,0.05,3,,,Wisconsin Elections Commission
+state_house,WI,93,0,WI-H-93,Christian Phelps,DEM,D,17629,61.62,1,1,0,Wisconsin Elections Commission
+state_house,WI,93,0,WI-H-93,Michael Ayala,REP,R,10953,38.29,2,0,0,Wisconsin Elections Commission
+state_house,WI,93,0,WI-H-93,Write-in,,W,25,0.09,3,,,Wisconsin Elections Commission
+state_house,WI,94,0,WI-H-94,Steve Doyle,DEM,D,16848,56.71,1,1,0,Wisconsin Elections Commission
+state_house,WI,94,0,WI-H-94,Keith Purnell,REP,R,12862,43.29,2,0,0,Wisconsin Elections Commission
+state_house,WI,94,0,WI-H-94,Write-in,Nonpartisan,W,1,0.0,3,0,0,Wisconsin Elections Commission
+state_house,WI,95,0,WI-H-95,Jill Billings,DEM,D,14453,58.71,1,1,0,Wisconsin Elections Commission
+state_house,WI,95,0,WI-H-95,Cedric Schnitzler,REP,R,9677,39.31,2,0,0,Wisconsin Elections Commission
+state_house,WI,95,0,WI-H-95,Paul Michael Weber,NP,I,484,1.97,3,0,0,Wisconsin Elections Commission
+state_house,WI,95,0,WI-H-95,Write-in,Nonpartisan,W,5,0.02,4,0,0,Wisconsin Elections Commission
+state_house,WI,96,0,WI-H-96,Tara Johnson,DEM,D,16253,60.88,1,1,0,Wisconsin Elections Commission
+state_house,WI,96,0,WI-H-96,Jim Green,REP,R,10421,39.04,2,0,0,Wisconsin Elections Commission
+state_house,WI,96,0,WI-H-96,Write-in,Nonpartisan,W,22,0.08,3,0,0,Wisconsin Elections Commission
+state_house,WI,97,0,WI-H-97,Cindi Duchow,REP,R,24860,97.4,1,1,0,Wisconsin Elections Commission
+state_house,WI,97,0,WI-H-97,Write-in,,W,664,2.6,2,,,Wisconsin Elections Commission
+state_house,WI,98,0,WI-H-98,Jim Piwowarczyk,REP,R,21681,67.08,1,1,0,Wisconsin Elections Commission
+state_house,WI,98,0,WI-H-98,Matt Philibert,DEM,D,10617,32.85,2,0,0,Wisconsin Elections Commission
+state_house,WI,98,0,WI-H-98,Write-in,,W,22,0.07,3,,,Wisconsin Elections Commission
+state_house,WI,99,0,WI-H-99,Barbara Dittrich,REP,R,23899,96.95,1,1,0,Wisconsin Elections Commission
+state_house,WI,99,0,WI-H-99,Write-in,,W,752,3.05,2,,,Wisconsin Elections Commission
 state_house,WV,1,0,WV-H-1,Pat McGeehan,Republican,R,3675,70.78,1,1,0,civicAPI
 state_house,WV,1,0,WV-H-1,Quincy Wilson,Democratic,D,1517,29.22,2,0,0,civicAPI
 state_house,WV,2,0,WV-H-2,Tony Viola,Republican,R,2773,62.6,1,1,0,civicAPI
@@ -14773,41 +14857,56 @@ state_senate,WA,47,0,WA-S-47,Kristina Soltys,(Prefers Republican Party),R,20256,
 state_senate,WA,47,0,WA-S-47,Write-in,Nonpartisan,W,43,0.08,3,0,0,Washington Secretary of State
 state_senate,WA,48,0,WA-S-48,Vandana Slatter,(Prefers Democratic Party),D,36758,96.77,1,1,0,Washington Secretary of State
 state_senate,WA,48,0,WA-S-48,Write-in,Nonpartisan,W,1225,3.23,2,0,0,Washington Secretary of State
-state_senate,WI,1,0,WI-S-1,Nic Cravillion,Republican,R,49821,57.96,1,1,0,civicAPI
-state_senate,WI,1,0,WI-S-1,Mark Becker,Independent,I,36141,42.04,2,0,0,civicAPI
-state_senate,WI,3,0,WI-S-3,Tim Carpenter,Democratic,D,0,0,1,1,0,civicAPI
-state_senate,WI,5,0,WI-S-5,Robyn Vining,Democratic,D,50107,57.0,1,1,0,civicAPI
-state_senate,WI,5,0,WI-S-5,Mike Roberts,Republican,R,37794,43.0,2,0,0,civicAPI
-state_senate,WI,7,0,WI-S-7,Chris Larson,Democratic,D,59787,73.16,1,1,0,civicAPI
-state_senate,WI,7,0,WI-S-7,Mike Moeller,Republican,R,21936,26.84,2,0,0,civicAPI
-state_senate,WI,9,0,WI-S-9,Amy Binsfeld,R,R,41677,56.27,1,1,0,AP via NYT (unofficial)
-state_senate,WI,9,0,WI-S-9,Christian Ellis,IND,I,32228,43.51,2,0,0,AP via NYT (unofficial)
-state_senate,WI,9,0,WI-S-9,Total Write-ins,OTH,W,160,0.22,3,,,AP via NYT (unofficial)
-state_senate,WI,11,0,WI-S-11,Ellen Schutt,Republican,R,48761,60.72,1,1,0,civicAPI
-state_senate,WI,11,0,WI-S-11,Adam Duda,Democratic,D,31549,39.28,2,0,0,civicAPI
-state_senate,WI,13,0,WI-S-13,John Jagler,Republican,R,46762,63.1,1,1,0,civicAPI
-state_senate,WI,13,0,WI-S-13,Sasha Ripley,Democratic,D,27349,36.9,2,0,0,civicAPI
-state_senate,WI,15,0,WI-S-15,Mark Spreitzer,Democratic,D,41249,57.35,1,1,0,civicAPI
-state_senate,WI,15,0,WI-S-15,Scott Fleming,Republican,R,27304,37.96,2,0,0,civicAPI
-state_senate,WI,15,0,WI-S-15,Christopher Dean,Independent,I,3368,4.68,3,0,0,civicAPI
-state_senate,WI,17,0,WI-S-17,Jenna Jacobson,Democratic,D,43775,53.8,1,1,0,civicAPI
-state_senate,WI,17,0,WI-S-17,Howard Marklein,Republican,R,37593,46.2,2,0,0,civicAPI
-state_senate,WI,19,0,WI-S-19,Rachael Cabral-Guevara,Republican,R,51175,59.33,1,1,0,civicAPI
-state_senate,WI,19,0,WI-S-19,Emily Tseffos,Democratic,D,35081,40.67,2,0,0,civicAPI
-state_senate,WI,21,0,WI-S-21,Trevor Jung,Democratic,D,43325,56.66,1,1,0,civicAPI
-state_senate,WI,21,0,WI-S-21,Jim Croft,Republican,R,33145,43.34,2,0,0,civicAPI
-state_senate,WI,23,0,WI-S-23,Romaine Quinn,Republican,R,48648,65.09,1,1,0,civicAPI
-state_senate,WI,23,0,WI-S-23,Jeff Foster,Democratic,D,26087,34.91,2,0,0,civicAPI
-state_senate,WI,25,0,WI-S-25,Erik Severson,Republican,R,45820,52.84,1,1,0,civicAPI
-state_senate,WI,25,0,WI-S-25,Charly Ray,Democratic,D,40897,47.16,2,0,0,civicAPI
-state_senate,WI,27,0,WI-S-27,Dianne Hesselbein,Democratic,D,0,0,1,1,0,civicAPI
-state_senate,WI,27,0,WI-S-27,Nathan Kalmoe,Write-In,W,0,0,2,0,0,civicAPI
-state_senate,WI,29,0,WI-S-29,Cory Tomczyk,Republican,R,43989,55.96,1,1,0,civicAPI
-state_senate,WI,29,0,WI-S-29,Gillian Battino,Democratic,D,34618,44.04,2,0,0,civicAPI
-state_senate,WI,31,0,WI-S-31,Jeff Smith,Democratic,D,48231,58.44,1,1,0,civicAPI
-state_senate,WI,31,0,WI-S-31,Michele Magadance Skinner,Republican,R,34302,41.56,2,0,0,civicAPI
-state_senate,WI,33,0,WI-S-33,Chris Kapenga,Republican,R,65015,65.89,1,1,0,civicAPI
-state_senate,WI,33,0,WI-S-33,Mike Van Someren,Democratic,D,33657,34.11,2,0,0,civicAPI
+state_senate,WI,1,0,WI-S-1,Nic Cravillion,REP,R,49821,57.89,1,1,0,Wisconsin Elections Commission
+state_senate,WI,1,0,WI-S-1,Mark Becker,NP,I,36144,42.0,2,0,0,Wisconsin Elections Commission
+state_senate,WI,1,0,WI-S-1,Write-in,,W,93,0.11,3,,,Wisconsin Elections Commission
+state_senate,WI,3,0,WI-S-3,Tim Carpenter,DEM,D,36049,97.91,1,1,0,Wisconsin Elections Commission
+state_senate,WI,3,0,WI-S-3,Write-in,,W,770,2.09,2,,,Wisconsin Elections Commission
+state_senate,WI,5,0,WI-S-5,Robyn Vining,DEM,D,50113,56.97,1,1,0,Wisconsin Elections Commission
+state_senate,WI,5,0,WI-S-5,Mike Roberts,REP,R,37802,42.97,2,0,0,Wisconsin Elections Commission
+state_senate,WI,5,0,WI-S-5,Write-in,,W,55,0.06,3,,,Wisconsin Elections Commission
+state_senate,WI,7,0,WI-S-7,Chris Larson,DEM,D,59793,73.09,1,1,0,Wisconsin Elections Commission
+state_senate,WI,7,0,WI-S-7,Mike Moeller,REP,R,21936,26.81,2,0,0,Wisconsin Elections Commission
+state_senate,WI,7,0,WI-S-7,Write-in,,W,76,0.09,3,,,Wisconsin Elections Commission
+state_senate,WI,9,0,WI-S-9,Amy Binsfeld,REP,R,41677,56.27,1,1,0,Wisconsin Elections Commission
+state_senate,WI,9,0,WI-S-9,Christian Ellis,NP,I,32228,43.51,2,0,0,Wisconsin Elections Commission
+state_senate,WI,9,0,WI-S-9,Write-in,,W,160,0.22,3,,,Wisconsin Elections Commission
+state_senate,WI,11,0,WI-S-11,Ellen Schutt,REP,R,48765,60.68,1,1,0,Wisconsin Elections Commission
+state_senate,WI,11,0,WI-S-11,Adam Duda,DEM,D,31551,39.26,2,0,0,Wisconsin Elections Commission
+state_senate,WI,11,0,WI-S-11,Write-in,,W,48,0.06,3,,,Wisconsin Elections Commission
+state_senate,WI,13,0,WI-S-13,John Jagler,REP,R,46764,63.07,1,1,0,Wisconsin Elections Commission
+state_senate,WI,13,0,WI-S-13,Sasha Ripley,DEM,D,27352,36.89,2,0,0,Wisconsin Elections Commission
+state_senate,WI,13,0,WI-S-13,Write-in,,W,31,0.04,3,,,Wisconsin Elections Commission
+state_senate,WI,15,0,WI-S-15,Mark Spreitzer,DEM,D,41252,57.33,1,1,0,Wisconsin Elections Commission
+state_senate,WI,15,0,WI-S-15,Scott Fleming,REP,R,27305,37.94,2,0,0,Wisconsin Elections Commission
+state_senate,WI,15,0,WI-S-15,Christopher Dean,NP,I,3368,4.68,3,0,0,Wisconsin Elections Commission
+state_senate,WI,15,0,WI-S-15,Write-in,,W,36,0.05,4,,,Wisconsin Elections Commission
+state_senate,WI,17,0,WI-S-17,Jenna Jacobson,DEM,D,43793,53.76,1,1,0,Wisconsin Elections Commission
+state_senate,WI,17,0,WI-S-17,Howard Marklein,REP,R,37603,46.16,2,0,0,Wisconsin Elections Commission
+state_senate,WI,17,0,WI-S-17,Write-in,,W,61,0.07,3,,,Wisconsin Elections Commission
+state_senate,WI,19,0,WI-S-19,Rachael Cabral-Guevara,REP,R,51195,59.31,1,1,0,Wisconsin Elections Commission
+state_senate,WI,19,0,WI-S-19,Emily Tseffos,DEM,D,35089,40.65,2,0,0,Wisconsin Elections Commission
+state_senate,WI,19,0,WI-S-19,Write-in,,W,40,0.05,3,,,Wisconsin Elections Commission
+state_senate,WI,21,0,WI-S-21,Trevor Jung,DEM,D,43326,56.58,1,1,0,Wisconsin Elections Commission
+state_senate,WI,21,0,WI-S-21,Jim Croft,REP,R,33146,43.29,2,0,0,Wisconsin Elections Commission
+state_senate,WI,21,0,WI-S-21,Write-in,,W,96,0.13,3,,,Wisconsin Elections Commission
+state_senate,WI,23,0,WI-S-23,Romaine Quinn,REP,R,48631,65.06,1,1,0,Wisconsin Elections Commission
+state_senate,WI,23,0,WI-S-23,Jeff Foster,DEM,D,26083,34.9,2,0,0,Wisconsin Elections Commission
+state_senate,WI,23,0,WI-S-23,Write-in,,W,32,0.04,3,,,Wisconsin Elections Commission
+state_senate,WI,25,0,WI-S-25,Erik Severson,REP,R,45819,52.81,1,1,0,Wisconsin Elections Commission
+state_senate,WI,25,0,WI-S-25,Charly Ray,DEM,D,40902,47.14,2,0,0,Wisconsin Elections Commission
+state_senate,WI,25,0,WI-S-25,Write-in,,W,39,0.04,3,,,Wisconsin Elections Commission
+state_senate,WI,27,0,WI-S-27,Dianne Hesselbein,DEM,D,87907,97.93,1,1,0,Wisconsin Elections Commission
+state_senate,WI,27,0,WI-S-27,Write-in,,W,1861,2.07,2,,,Wisconsin Elections Commission
+state_senate,WI,29,0,WI-S-29,Cory Tomczyk,REP,R,43992,55.93,1,1,0,Wisconsin Elections Commission
+state_senate,WI,29,0,WI-S-29,Gillian Battino,DEM,D,34620,44.02,2,0,0,Wisconsin Elections Commission
+state_senate,WI,29,0,WI-S-29,Write-in,,W,39,0.05,3,,,Wisconsin Elections Commission
+state_senate,WI,31,0,WI-S-31,Jeff Smith,DEM,D,48232,58.37,1,1,0,Wisconsin Elections Commission
+state_senate,WI,31,0,WI-S-31,Michele Magadance Skinner,REP,R,34304,41.51,2,0,0,Wisconsin Elections Commission
+state_senate,WI,31,0,WI-S-31,Write-in,,W,95,0.11,3,,,Wisconsin Elections Commission
+state_senate,WI,33,0,WI-S-33,Chris Kapenga,REP,R,65011,65.85,1,1,0,Wisconsin Elections Commission
+state_senate,WI,33,0,WI-S-33,Mike Van Someren,DEM,D,33656,34.09,2,0,0,Wisconsin Elections Commission
+state_senate,WI,33,0,WI-S-33,Write-in,,W,64,0.06,3,,,Wisconsin Elections Commission
 state_senate,WV,1,0,WV-S-1,Laura Wakim Chapman,Republican,R,14590,53.28,1,1,0,civicAPI
 state_senate,WV,1,0,WV-S-1,Shawn Fluharty,Democratic,D,12793,46.72,2,0,0,civicAPI
 state_senate,WV,2,0,WV-S-2,Toby Heaney,Republican,R,15440,56.98,1,1,0,civicAPI

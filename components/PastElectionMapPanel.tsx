@@ -17,10 +17,10 @@ import { useDesktopPointer } from "@/lib/useDesktopPointer";
 //            presidential race), filled on the same rating scale.
 // The tabs sit over the map. On the past-election pages, as on the site's other maps, desktop
 // hovers a county for its card and a click opens the county's page; under the map is only the
-// view's note. With `race` (the 2026 race pages) the map is full width at a set height and keeps
-// its own click panel, which, like the hover card, shows the chosen view's figure. On a phone, in
-// both layouts, a tap pins the hover card itself (components/maps/PinnedMapCard), with a link to
-// the county.
+// view's note. With `race` (the 2026 race pages) the map is full width at a set height; a desktop
+// click there opens the county's page too (the map does it itself, via pinTaps "phone"). On a
+// phone, in both layouts, a tap pins the hover card itself (components/maps/PinnedMapCard), with a
+// link to the county.
 
 type Party = "D" | "R" | "I";
 type Side = { name: string; party: Party };

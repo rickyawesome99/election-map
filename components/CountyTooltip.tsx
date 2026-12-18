@@ -7,14 +7,14 @@ import CandidateLink from "@/components/CandidateLink";
 
 // The one county card for county maps: race-page and past-election county maps, House district
 // county maps, the state page's County TPL layer and the national Counties map. Variants:
-//   tooltip — the hover popup, a floating 228px box: the margin as a serif headline with the
-//             vote total beside it, a share bar, then candidate rows by last name, each
-//             name, votes, percent (the
+//   tooltip — the hover popup, sized to its content: the margin as a serif headline with the
+//             vote total on its baseline, a share bar, then candidate rows by last name, each name, votes,
+//             percent (the
 //             Results page puts its counted margin, with the projection under it, top right
 //             beside the name and % in bar; no share bar, larger candidate rows, and the net
 //             vote lead under them)
 //   pinned  — the tooltip itself, pinned where a phone's tap landed (components/maps/PinnedMapCard):
-//             the same box, with a close button (`aside`) and a button to the page (`footer`)
+//             the same box at the pinned card's fixed width (the hover tooltip sizes to its content), with a close button (`aside`) and a button to the page (`footer`)
 //   card    — the tooltip's layout with no box of its own, for a container the map supplies
 //             (the national map's floating selected box)
 //   panel   — the click/tap panel in the page under a map, built like the state page's selected
@@ -53,7 +53,9 @@ export type CountyTooltipProps = Base & (
   | { kind: "figure"; label: string; value: string | null; note?: string; /** The headline's color (default the primary text color). */ valueColor?: string }
 );
 
-const WIDTH = 228;
+const WIDTH = 214;
+/** The content-sized tooltip's bounds: past MAX_FIT a long candidate name truncates. */
+const MIN_FIT = 140, MAX_FIT = 300;
 
 const partyText = (p: Party) => (p === "R" ? "var(--party-rep)" : p === "I" ? "var(--party-ind)" : "var(--party-dem)");
 /** "(D)" after a candidate's name, so a colour-blind reader never depends on the colour; none for a party word standing in for a name ("Democrat"). */
@@ -104,8 +106,15 @@ export default function CountyTooltip(props: CountyTooltipProps) {
   // The card (the national map's floating selected box) is a step smaller than the hover tooltip.
   const isCard = variant === "card";
   const headline = isCard ? { ...headlineStyle, fontSize: 24 } : headlineStyle;
+  // The tooltip takes its content's width, no more: on a result the margin and vote total set the
+  // floor and a long candidate row pushes it wider (to MAX_FIT); a sentence (message, note) wraps
+  // at WIDTH. The county name wraps to whatever width that gives (contain: inline-size keeps it
+  // from widening the box). The Results page's layouts (projected, remaining) keep WIDTH: their
+  // reporting bar has no width of its own.
+  const fit = variant === "tooltip" && !(props.kind === "result" && (props.projectedMargin != null || props.remaining));
+  const fitMax = props.kind === "result" || props.kind === "tpl" ? MAX_FIT : WIDTH;
 
-  const nameText = <div className="min-w-0 text-[10.5px] font-bold uppercase tracking-[0.07em]" style={{ color: "var(--app-text-primary)", textWrap: "balance" }}>{title}</div>;
+  const nameText = <div className="min-w-0 flex-1 text-[10.5px] font-bold uppercase tracking-[0.07em]" style={{ color: "var(--app-text-primary)", textWrap: "balance", ...(fit ? { contain: "inline-size" } : {}) }}>{title}</div>;
   const name = aside ? <div className="flex items-start justify-between gap-2">{nameText}<div className="shrink-0">{aside}</div></div> : nameText;
   const sub = subtitle ? <div className="mt-px text-[10px]" style={{ color: "var(--app-text-very-muted)" }}>{subtitle}</div> : null;
   const votesFigure = (n: number) => <div className="text-[13px] font-bold tabular-nums" style={{ color: "var(--app-text-primary)" }}>{fmtInt(n)}</div>;
@@ -114,18 +123,16 @@ export default function CountyTooltip(props: CountyTooltipProps) {
   let body;
   if (props.kind === "tpl") {
     const fig = props.tpl == null ? null : signed(props.tpl, "D", "R", true);
-    // The Votes label shares the state/FIPS line and the number sits under it, beside the TPL
-    // figure, so the county name keeps its line to itself.
+    // As on a result: the vote total on the figure's baseline, its label lifted above it.
     body = (
       <>
-        <div className="grid items-baseline gap-x-3" style={{ gridTemplateColumns: "minmax(0,1fr) auto" }}>
-          <div style={{ gridColumn: "1 / -1" }}>{name}</div>
-          {sub ?? <div />}
-          <div className="text-right">{props.votes != null && votesLabel}</div>
+        {name}
+        {sub}
+        <div className="mt-0.5 flex items-baseline justify-between gap-5">
           {fig
-            ? <div className="mt-1 tabular-nums" style={{ ...headlineStyle, color: fig.color }}>{fig.text}</div>
-            : <div className="mt-1 text-[12px]" style={{ color: "var(--app-text-very-muted)" }}>TPL unavailable</div>}
-          <div className="self-start text-right" style={{ lineHeight: 1.15 }}>{props.votes != null && votesFigure(props.votes)}</div>
+            ? <div className="tabular-nums" style={{ ...headlineStyle, color: fig.color }}>{fig.text}</div>
+            : <div className="text-[12px]" style={{ color: "var(--app-text-very-muted)" }}>TPL unavailable</div>}
+          {props.votes != null && <div className="relative text-right"><div className="absolute bottom-full right-0">{votesLabel}</div>{votesFigure(props.votes)}</div>}
         </div>
         <div className={`mt-0.5 ${label}`} style={{ color: "var(--app-text-muted)" }}>County TPL · partisan lean</div>
       </>
@@ -206,12 +213,15 @@ export default function CountyTooltip(props: CountyTooltipProps) {
             {props.reporting && inPct == null ? <div className="flex items-start justify-between gap-2">{nameText}<div className={`shrink-0 ${label}`} style={{ color: "var(--app-text-primary)" }}>{props.reporting}</div></div> : name}
             {sub}
             {inPct != null && reportingStrip}
-            <div className="flex items-end justify-between gap-3">
-              <div className="mt-1 tabular-nums" style={{ ...headline, color: fig.color }}>{fig.text}</div>
+            {/* The margin with the vote total beside it. The total sits on the margin's baseline,
+                its label lifted above it out of the flow. */}
+            <div className="mt-0.5 flex items-baseline justify-between gap-5">
+              <div className="tabular-nums" style={{ ...headline, color: fig.color }}>{fig.text}</div>
               {/* A vote-lead headline is long (D+286,123), so the votes total gives way to it. */}
-              {totalVotes != null && !props.voteLead && <div className="pb-[3px] text-right">{votesLabel}{votesFigure(totalVotes)}</div>}
+              {totalVotes != null && !props.voteLead && <div className="relative text-right">{<div className="absolute bottom-full right-0">{votesLabel}</div>}{votesFigure(totalVotes)}</div>}
             </div>
-            <div className={`${isCard ? "mt-1.5 h-1" : "mt-2 h-1.5"} flex overflow-hidden rounded-full`} style={{ background: "var(--app-tab-bg)" }}>
+            {/* The share bar, under the margin. */}
+            <div className={`${isCard ? "mt-1 h-1" : "mt-1.5 h-1.5"} flex overflow-hidden rounded-full`} style={{ background: "var(--app-tab-bg)" }}>
               <i style={{ width: `${dem.pct}%`, background: partyFill(dem.party) }} />
               {props.third && <i style={{ width: `${props.third.pct}%`, background: thirdParty(props.third.tag) === "I" ? getIndColor(20) : partyFill(thirdParty(props.third.tag)), opacity: thirdParty(props.third.tag) === "I" ? 1 : 0.6 }} />}
               <i style={{ width: `${other.pct}%`, background: "var(--app-text-very-muted)", opacity: 0.45 }} />
@@ -219,7 +229,7 @@ export default function CountyTooltip(props: CountyTooltipProps) {
             </div>
           </>
         )}
-        <div className={`grid tabular-nums ${projected ? "mt-2.5 gap-1 text-[15px]" : isCard ? "mt-1.5 gap-px text-[11px]" : "mt-2 gap-[3px] text-[12px]"}`}>
+        <div className={`grid tabular-nums ${projected ? "mt-2.5 gap-1 text-[15px]" : isCard ? "mt-[3px] gap-px text-[11px]" : "mt-1 gap-[2px] text-[12px]"}`}>
           {props.field ? (
             <>
               {props.field.map((c) => <div key={c.name}>{row(lastName(c.name), c.pct, c.votes, partyText(c.party), false, undefined, false, `(${c.tag})`)}</div>)}
@@ -298,7 +308,7 @@ export default function CountyTooltip(props: CountyTooltipProps) {
     <div
       ref={boxRef}
       className={`${pinned ? "" : "pointer-events-none "}rounded-lg ${className}`}
-      style={{ ...(props.kind === "figure" && !props.note && !pinned ? { width: "max-content", minWidth: 140, maxWidth: WIDTH } : { width: WIDTH }), padding: "10px 12px", background: "var(--app-panel)", border: "1px solid var(--app-border)", boxShadow: "0 4px 16px rgba(0,0,0,0.18)", color: "var(--app-text-primary)" }}
+      style={{ ...(pinned ? { width: "100%" } : fit ? { width: "max-content", minWidth: MIN_FIT, maxWidth: fitMax } : { width: WIDTH }), padding: "9px 11px", background: "var(--app-panel)", border: "1px solid var(--app-border)", boxShadow: "0 4px 16px rgba(0,0,0,0.18)", color: "var(--app-text-primary)" }}
     >
       {body}
       {pinned && footer && <div className="mt-2">{footer}</div>}

@@ -94,8 +94,9 @@ function senateSeatHref(
   // Regular Senate classes recur every six years. This covers older county rows
   // that predate the history currently displayed on the corresponding seat page.
   const seatClass = year % 6 === 2 ? 1 : year % 6 === 4 ? 2 : 3;
-  return seats.find((seat) => seat.pastResults.some((result) => result.seatClass === seatClass))?.href
+  const classHref = seats.find((seat) => seat.pastResults.some((result) => result.seatClass === seatClass))?.href
     ?? `/senate/${stateAbbr.toLowerCase()}`;
+  return pastElectionHref("senate", classHref.split("/").pop() ?? "", year) ?? classHref;
 }
 
 // 3,100 county pages: rendered on first request and cached until the next deploy rather than
@@ -231,9 +232,11 @@ export default async function CountyPage({ params }: { params: Promise<{ id: str
             demVotes: votesKnown ? r!.demVotes : undefined,
             repVotes: votesKnown ? r!.repVotes : undefined,
             electionType: "House",
-            electionHref: districtId == null || !houseData.some((race) => race.name === districtId)
+            // The election's own page when it has one, even for a district that no longer exists.
+            electionHref: districtId == null
               ? undefined
-              : pastElectionHref("house", districtId.toLowerCase(), year) ?? `/house/${districtId.toLowerCase()}`,
+              : pastElectionHref("house", districtId.toLowerCase(), year)
+                ?? (houseData.some((race) => race.name === districtId) ? `/house/${districtId.toLowerCase()}` : undefined),
             note: r!.samePartyNote ?? (votesKnown ? undefined : "Uncontested race - no vote count is available for this county."),
             districtLabel: formatDistrictLabel(county.state, r!.districts),
           };
@@ -259,8 +262,8 @@ export default async function CountyPage({ params }: { params: Promise<{ id: str
       repParty: r.repParty,
       electionType: r.office === "governor" ? "Governor" : r.special ? "Senate Special" : "Senate",
       electionHref: r.office === "governor"
-        ? `/governor/${r.raceId.toLowerCase()}`
-        : `/senate/${r.raceId.toLowerCase().replace(/-2$/, "2")}`,
+        ? pastElectionHref("governor", r.raceId.toLowerCase(), 2026) ?? `/governor/${r.raceId.toLowerCase()}`
+        : pastElectionHref("senate", r.raceId.toLowerCase().replace(/-2$/, "2"), 2026) ?? `/senate/${r.raceId.toLowerCase().replace(/-2$/, "2")}`,
     }));
   const housePieces = races2026.filter((r) => r.office === "house").sort((a, b) => a.label.localeCompare(b.label, undefined, { numeric: true }));
   const house2026: DetailPastResult[] = [];
@@ -280,7 +283,9 @@ export default async function CountyPage({ params }: { params: Promise<{ id: str
           ? { demCandidate: sole.demName, repCandidate: sole.repName, demParty: sole.demParty, repParty: sole.repParty }
           : {}),
         electionType: "House",
-        electionHref: sole && houseData.some((race) => race.name === sole.label) ? `/house/${sole.label.toLowerCase()}` : undefined,
+        electionHref: sole
+          ? pastElectionHref("house", sole.label.toLowerCase(), 2026) ?? (houseData.some((race) => race.name === sole.label) ? `/house/${sole.label.toLowerCase()}` : undefined)
+          : undefined,
         districtLabel: joinLabels(housePieces.map((r) => r.label)),
         note: odd.length > 0
           ? `${joinLabels(odd.map((r) => r.label))} had ${odd.length === 1 ? "an " : ""}${odd.some((r) => r.contest.startsWith("uncontested")) ? "uncontested or single-party" : "single-party"} general election${odd.length === 1 ? "" : "s"}; the split counts every candidate by party.`

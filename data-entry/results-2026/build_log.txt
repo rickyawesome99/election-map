@@ -1,4 +1,4 @@
-built 2026-12-14T04:44:30Z
+built 2026-12-18T05:16:36Z
 civicAPI: 5166 races from 5166 payloads; 0 skipped
 AL: 149 races from Alabama Secretary of State
 AZ: 70 races from Arizona Secretary of State
@@ -23,8 +23,9 @@ SD: 75 races from South Dakota Secretary of State
 UT: 94 races from Utah Lieutenant Governor
 VT: 127 races from Vermont Secretary of State
 WA: 132 races from Washington Secretary of State
+WI: 125 races from Wisconsin Elections Commission
 WY: 82 races from Wyoming Secretary of State
-AP fill-in (unofficial): 794 races: AK 50 AR 1 CA 4 KS 75 KY 61 LA 1 MI 43 MO 12 NH 227 NV 27 NY 127 OH 105 OR 36 PA 1 TN 2 TX 15 WI 5 WV 2
+AP fill-in (unofficial): 789 races: AK 50 AR 1 CA 4 KS 75 KY 61 LA 1 MI 43 MO 12 NH 227 NV 27 NY 127 OH 105 OR 36 PA 1 TN 2 TX 15 WV 2
 runoff ('state_house', 'GA', '151', 0): {'Mike Cheokas': 5035, 'Ethan Wolfe': 3918} replaces the first round {'Mike Cheokas': 9403, 'Ethan Wolfe': 8022, 'Travis Lockhart': 2212}
 runoff ('state_house', 'MS', '70', 1): {'Marcus A. Cheatham': 1156, 'James Lott III': 1088} replaces the first round {'Marcus A. Cheatham': 3427, 'James Lott III': 2432, 'Imelda A. Brown': 1823}
 runoff ('state_house', 'MS', '77', 1): {'Melissa C Sullivan': 2133, 'Christopher "Chris" Dunn': 1143} replaces the first round {'Melissa C Sullivan': 3364, 'Christopher "Chris" Dunn': 2758, 'Dianne McNair Gaddis': 1498, 'Craig T. Williams': 752}
@@ -32,7 +33,7 @@ runoff ('house', 'LA', '5', 0): {'Patricia "Pat" Moore': 60718, 'Gabe Firment': 
 runoff ('house', 'LA', '6', 0): {'Chauna Banks': 62091, 'Blake Miguez': 80132} replaces the first round {'Chauna Banks': 51004, 'Blake Miguez': 50376, 'Rick Edmonds': 49420, 'Lindsay Garcia': 33632, 'Stephen Wagley': 28239, 'Patrick "Pat" Forbes': 23869, 'Larry Davis': 11388, 'Monique Appeaning': 8139, 'Rufus Craig': 3478, 'Michael Mebruer': 3167}
 not on the ballot (unopposed, AP roster names only): 115
 coverage: 6262 of 6262 expected races have results
-direct vs civicAPI: 147 races differ by over 0.5%
+direct vs civicAPI: 153 races differ by over 0.5%
   ME-H-71 ME House District 71: direct 3,385 vs civicAPI 2 (+169150.0%)
   ME-H-66 ME House District 66: direct 3,370 vs civicAPI 4 (+84150.0%)
   ME-H-87 ME House District 87: direct 3,216 vs civicAPI 4 (+80300.0%)

@@ -50,7 +50,7 @@ const SORT_OPTIONS: { key: SortKey; dir: 1 | -1; label: string }[] = [
   { key: "name", dir: 1, label: "A–Z" },
 ];
 
-export default function PastCountyTable({ rows, label, noun, dem, rep, prevYear, prevNote }: {
+export default function PastCountyTable({ rows, label, noun, dem, rep, prevYear, prevNote, unopposed = false }: {
   rows: PastCountyRow[];
   /** "Counties", "Boroughs", "Parishes". */
   label: string;
@@ -61,6 +61,9 @@ export default function PastCountyTable({ rows, label, noun, dem, rep, prevYear,
   prevYear: number | null;
   /** Marks the swing header (the district was redrawn): "*". */
   prevNote?: string;
+  /** One candidate on the ballot and no write-in or other vote counted: every row reads "Unopp.". Any race with
+   *  a second name or counted write-ins shows each row's margin, even a one-sided one. */
+  unopposed?: boolean;
 }) {
   const router = useRouter();
   const [query, setQuery] = useState("");
@@ -101,10 +104,10 @@ export default function PastCountyTable({ rows, label, noun, dem, rep, prevYear,
     );
   };
   const sortIndex = SORT_OPTIONS.findIndex((o) => o.key === sort.key && o.dir === sort.dir);
-  const chips: [Show, string][] = [["all", "All"], ...(prevYear != null && dem.party !== rep.party ? [["flips", `Flipped (${flipCount})`] as [Show, string]] : []), ["close", `Under ${CLOSE_PTS} pts`]];
+  const chips: [Show, string][] = [["all", "All"], ...(prevYear != null && dem.party !== rep.party ? [["flips", `Flipped (${flipCount})`] as [Show, string]] : []), ...(unopposed ? [] : [["close", `Under ${CLOSE_PTS} pts`] as [Show, string]])];
   const marginText = (r: PastCountyRow) => {
     const p = winnerParty(r.margin);
-    return { label: Math.abs(r.margin) >= 99.95 ? "Unopposed" : `${p}+${Math.abs(r.margin).toFixed(1)}`, color: PARTY_TEXT[p] };
+    return { label: unopposed ? "Unopp." : `${p}+${Math.abs(r.margin).toFixed(1)}`, color: PARTY_TEXT[p] };
   };
 
   return (
@@ -178,7 +181,7 @@ export default function PastCountyTable({ rows, label, noun, dem, rep, prevYear,
                   {r.split && <span className="shrink-0 text-[10px]" style={VERY_MUTED} title="Shared with another district; the row is this district's share">split</span>}
                   <span className="md:hidden">{flip}</span>
                 </span>
-                <span className="shrink-0 font-bold tabular-nums md:hidden" style={{ fontFamily: "var(--font-serif)", fontSize: 17, color: m.color }}>{m.label}</span>
+                <span className="shrink-0 font-bold tabular-nums md:hidden" style={{ fontFamily: "var(--font-serif)", fontSize: 17, color: m.color }} title={unopposed ? "Unopposed" : undefined}>{m.label}</span>
               </div>
               <div className="min-w-0">
                 <div className="md:hidden"><SplitBar row={bar} compact /></div>
@@ -193,7 +196,7 @@ export default function PastCountyTable({ rows, label, noun, dem, rep, prevYear,
               <span className="hidden text-right text-[13px] font-semibold tabular-nums md:block" style={{ color: PARTY_TEXT[rep.party] }}>{r.repVotes.toLocaleString()}</span>
               {/* Margin + flip (md+) */}
               <div className="hidden flex-col items-end gap-0.5 md:flex">
-                <span className="font-bold tabular-nums" style={{ fontFamily: "var(--font-serif)", fontSize: 18, color: m.color }}>{m.label}</span>
+                <span className="whitespace-nowrap font-bold tabular-nums" style={{ fontFamily: "var(--font-serif)", fontSize: 18, color: m.color }} title={unopposed ? "Unopposed" : undefined}>{m.label}</span>
                 {flip}
               </div>
               <span className="hidden text-right text-xs font-semibold tabular-nums md:block" style={{ color: leanColor(swing) }}>{swing == null ? "—" : fmtLean(swing)}</span>

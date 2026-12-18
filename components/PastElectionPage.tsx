@@ -322,6 +322,7 @@ export default function PastElectionPage({ election: e, forecast }: { election: 
               rep={{ name: lastName(e.rep.name), party: e.rep.party }}
               prevYear={e.previous?.year ?? null}
               prevNote={e.house?.linesChanged ? "*" : undefined}
+              unopposed={e.uncontested && !((e.otherVotes ?? 0) > 0)}
               rows={e.counties.map((c) => ({
                 fips: c.fips, name: c.name, href: countyHref(c.fips), split: !!c.houseSplit,
                 demVotes: c.result.demVotes, repVotes: c.result.repVotes, demPct: c.result.demPct, repPct: c.result.repPct,
@@ -343,6 +344,7 @@ export default function PastElectionPage({ election: e, forecast }: { election: 
               dem={{ name: lastName(e.dem.name), party: e.dem.party }}
               rep={{ name: lastName(e.rep.name), party: e.rep.party }}
               prevYear={e.congressionalDistricts.some((d) => d.previous) ? e.previous?.year ?? null : null}
+              unopposed={e.uncontested && !((e.otherVotes ?? 0) > 0)}
               rows={e.congressionalDistricts.map((d) => ({
                 fips: d.geoid, name: d.missingPct >= 0.5 ? `${d.name} †` : d.name, href: d.href ?? e.href, split: false,
                 demVotes: d.result.demVotes, repVotes: d.result.repVotes, demPct: d.result.demPct, repPct: d.result.repPct,

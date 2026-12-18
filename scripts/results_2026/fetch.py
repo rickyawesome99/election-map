@@ -18,7 +18,7 @@ from common import RAW, STATES, UA, sources
 
 CIVIC = "https://civicapi.org/api/v2"
 CIVIC_TYPES = {"US Senate", "Governor", "House of Representatives", "State House", "State Senate"}
-EXT = {"enhanced_voting": "json", "ncsbe": "zip", "mn_sos": "txt", "hi_oe": "txt", "wy_sos": "zip", "al_sos": "zip", "vt_sos": "xml", "md_sbe": "csv", "de_doe": "json"}
+EXT = {"enhanced_voting": "json", "ncsbe": "zip", "mn_sos": "txt", "hi_oe": "txt", "wy_sos": "zip", "al_sos": "zip", "vt_sos": "xml", "md_sbe": "csv", "de_doe": "json", "wi_wec": "xlsx"}
 # ResultsExport.aspx (MT; SD and OR run the same platform but their exports differ, see sources.csv): ASP.NET page whose export links are postbacks returning xlsx.
 EXPORT_TARGETS = {"MT": ["Statewide", "Legislative"]}
 

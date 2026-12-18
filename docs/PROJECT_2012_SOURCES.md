@@ -161,7 +161,7 @@ President 2012 by county was already on file. This phase adds Senate, governor a
 - Source is Algara & Amlani (D, R, total only; "other" is the remainder), extract in `data-entry/county_sg_2012_2015/`.
 - Replaced from other sources: Maine 2012 Senate, Kansas 2014 Senate, Wisconsin 2012 recall (Wikipedia county tables); Missouri 2012 (OpenElections, Kansas City added to Jackson).
 - Single rows corrected after a turnout cross-check between races: Oklahoma 2014 regular Senate had Beaver and Beckham swapped; Iowa 2014 governor, Union County, was half its real size.
-- Not built: Alaska 2014.
+- Not built: Alaska 2014 (built in Gap pass 2).
 
 ### House
 
@@ -509,4 +509,64 @@ Down-ballot statewide offices:
   down-ballot vote does not follow the presidential one.
 
 Checked and still missing: Columbia, Ouachita and Union counties, Arkansas, 2012 U.S. House (absent from the archive
-too); Alaska by borough; governor fundraising (FollowTheMoney).
+too); Alaska by borough; governor fundraising (FollowTheMoney). (Arkansas and Alaska: filled in Gap pass 2 below.)
+
+## Gap pass 2: state canvasses, Alaska boroughs, precinct-layer districts (2026-12-17)
+
+Run order (after the Gap pass's steps 1–2):
+1. `python3 scripts/project2012/convert-statewide-official-2012-2015.py` → `raw/state_files/` from the states' own
+   reports in `raw/state_sources/` (gitignored; URLs in the script's docstring). Every office is checked against the
+   researched canvass (each candidate within 0.1%) before it is written.
+2. `python3 scripts/project2012/build-precinct-layer-pieces.py` → `statewide_by_cd_2012_2015/precinct_layer_pieces.csv`.
+3. `python3 scripts/project2012/build-alaska-boroughs.py --write` (2008 president, 2012, 2014), then the four
+   `scripts/generate-county-{pres,house,senate,governor}-data.py`.
+4. The Gap pass's steps 3–5 (by-district, down-ballot, WAR chain).
+
+Down-ballot statewide offices:
+- State canvasses, all equal to the certified count: Maryland 2014 (2), Utah 2012 (3) and 2014 (1), Idaho 2014
+  controller, Colorado 2012 regent, Connecticut 2014 (4, by town, fusion lines merged), South Dakota 2012 PUC (2),
+  Alabama 2012 PSC president and 2014 (8, the certified canvass scan; rows the text layer garbles are transcribed in
+  `AL14_FIX`), Massachusetts 2014 Secretary of the Commonwealth (by town), Mississippi 2015 treasurer, agriculture
+  and insurance (the Dec 4 2015 recapitulation, with the cells the Feb 14 2016 Amended Official Tabulation changed:
+  Hinds, Simpson, Harrison, Holmes, Jefferson, Lee).
+- Builder fixes: OpenElections files that repeat a county 2–4 times are divided per county against the certified
+  top-of-ticket turnout (Alabama 2014); "Times Blank/Over Voted", "Uncertified" and "BVS Subtotal" rows are not
+  candidates (Washington, New York); Rhode Island town rows are mapped to counties; county aliases also apply to state
+  files (Shannon → Oglala Lakota, St Clair).
+- Found by the repeat guard: the OpenElections Texas 2014 county file has El Paso's and Ellis's labels swapped (its
+  "EL PASO" governor rows are Ellis County's certified count); `FILE_COUNTY_SWAP` swaps them back. Before this, the
+  site's five Texas 2014 down-ballot races put El Paso at about R+50 and TX-16 at about R+53 (now D+20 or so).
+  Delaware lieutenant governor 2012 also lost an inflated Sussex row (238k votes; the archive's 99k is right).
+- Oklahoma's seven "no county" races were never on the November ballot (unopposed, or settled in the primary); they
+  stay canvass-only by design.
+- Still "check": North Dakota PSC 2012 (Walsh: the file's top-of-ticket count there is off, so the county is left out).
+
+Senate and governor by congressional district: Nebraska, Oklahoma and Oregon 2014 (the last seven top-of-ticket
+races) now split divided counties by the OpenElections returns on the site's precinct layer. A split precinct is
+divided by its House vote, otherwise by its House label, otherwise by location (anchor point in the 2012 district);
+Nebraska uses location throughout because the layer labels put all of Sarpy County in the 2nd district. Layer pieces
+are gated against the county's certified House split, not the presidential one.
+
+House by county: Arkansas 2012 Columbia, Ouachita and Union counties from the Secretary of State's "Voices" 2012
+report (p. 24); AR-04 2012 now reconciles exactly.
+
+Alaska 2012 (president, U.S. House) and 2014 (Senate, governor, U.S. House) by borough, the 2016+ method: precincts
+placed by name on the 2024 precinct list (district consensus for ambiguous names; Anchorage districts and a dozen
+rural places by hand), district absentee/early/question ballots split by each borough's precinct share for the same
+office. About 30% of each race's vote is apportioned that way, so small boroughs in mixed districts can sit several
+points off (Petersburg 12 points between precinct-only and apportioned figures). Statewide sums equal the certified
+counts. Klukwan is placed in Hoonah-Angoon (the 2024 list files it under Haines).
+
+Alaska 2008 president by borough, added 2026-12-18 for the county presidential file only (2008 is tracked for
+president alone): same script and method, from the Harvard archive's AK_2008.tab (Dataverse file 2456565, tab
+export; the "original" download is a Stata file). The archive's sums equal the certified count (Obama 123,594,
+McCain 193,841, 326,197 cast). 2002-plan names the 2024 list lacks are placed in `PLACED_YEAR[2008]` (Fairview there
+is Fairview Loop in Mat-Su, not Anchorage's); 36% of the vote is apportioned from district rows. The rural Native
+boroughs read much more Republican than in 2012 (Bethel R+8 vs D+44); precinct-only margins show the same, so it
+is the returns (the Palin ticket), not the apportionment.
+
+## Fix: one-party races by district (2026-12-18)
+
+`estimate()` in scripts/project2012/build-statewide-by-cd.py split a divided county's total by its total share and the candidate's vote by that party's share. In a race with one major party on the ballot those two splits disagree: the other party's voters skip the race, so a district's estimated total could fall below the candidate's votes. The by-CD builder then raised the total to the candidate's vote (0 write-ins shown), and the down-ballot builder printed shares over 100% (NC attorney general 2012, NC-12 140%). The same race also failed the precinct size test (Jefferson County, AL Senate 2014: AL-07 cast 21% of the county's Senate vote but 45% of its presidential vote), so the race fell back to the presidential split.
+
+Now `lone_party()` marks such a race. Its size test compares the running party's own split with that party's presidential split, and the other votes are split apart from the candidate's (total = candidate + others). Rows that moved: AL Senate 2014 in house_statewide_results.csv (AL-07 total 96,014 → 62,896; the seven totals now add to the certified 818,090), and nine down-ballot races in statewide_district_results.csv (AL PSC 1 and 2, AL and SC treasurer 2014, AZ mine inspector and treasurer 2014, ID controller 2014, MS insurance 2015, NC attorney general 2012). No model input moved: WAR's district baseline leaves out uncontested statewide races. Rerun both builders, then `node data-entry/build.js`.

@@ -3,7 +3,7 @@
 // The model is lib/stateLegWar.ts; this file keeps its figures off the methodology routes' import graph.
 
 export const STATE_LEG_WAR_SUMMARY = {
- "built": "2026-12-09",
+ "built": "2026-12-18",
  "constants": {
   "INCUMBENCY_PTS": 2.3,
   "OTHERS_K": 3,
@@ -17,10 +17,10 @@ export const STATE_LEG_WAR_SUMMARY = {
   "RECENCY_DECAY": 0.8,
   "SAME_NAME_MAX_HOPS": 4
  },
- "rows": 50922,
- "races": 25461,
- "people": 32268,
- "oneRacePeople": 21926,
+ "rows": 50966,
+ "races": 25483,
+ "people": 32301,
+ "oneRacePeople": 21950,
  "byYear": [
   {
    "year": 2012,
@@ -51,12 +51,12 @@ export const STATE_LEG_WAR_SUMMARY = {
   },
   {
    "year": 2015,
-   "races": 116,
+   "races": 120,
    "ownYear": 0,
    "blend": 38,
-   "modelled": 78,
-   "residualSd": 19.11,
-   "medianAbsWar": 3.72
+   "modelled": 82,
+   "residualSd": 20.34,
+   "medianAbsWar": 4.32
   },
   {
    "year": 2016,
@@ -83,16 +83,16 @@ export const STATE_LEG_WAR_SUMMARY = {
    "blend": 0,
    "modelled": 430,
    "residualSd": 9.43,
-   "medianAbsWar": 2.05
+   "medianAbsWar": 2.04
   },
   {
    "year": 2019,
-   "races": 143,
+   "races": 149,
    "ownYear": 0,
    "blend": 111,
-   "modelled": 32,
-   "residualSd": 12.55,
-   "medianAbsWar": 2.31
+   "modelled": 38,
+   "residualSd": 12.32,
+   "medianAbsWar": 2.27
   },
   {
    "year": 2020,
@@ -119,16 +119,16 @@ export const STATE_LEG_WAR_SUMMARY = {
    "blend": 15,
    "modelled": 494,
    "residualSd": 7.36,
-   "medianAbsWar": 1.54
+   "medianAbsWar": 1.55
   },
   {
    "year": 2023,
-   "races": 175,
+   "races": 179,
    "ownYear": 0,
    "blend": 108,
-   "modelled": 67,
-   "residualSd": 8.25,
-   "medianAbsWar": 1.9
+   "modelled": 71,
+   "residualSd": 8.23,
+   "medianAbsWar": 1.95
   },
   {
    "year": 2024,
@@ -137,7 +137,7 @@ export const STATE_LEG_WAR_SUMMARY = {
    "blend": 0,
    "modelled": 494,
    "residualSd": 6.5,
-   "medianAbsWar": 1.48
+   "medianAbsWar": 1.49
   },
   {
    "year": 2025,
@@ -150,30 +150,30 @@ export const STATE_LEG_WAR_SUMMARY = {
   },
   {
    "year": 2026,
-   "races": 3480,
-   "ownYear": 1208,
+   "races": 3488,
+   "ownYear": 1490,
    "blend": 0,
-   "modelled": 2272,
-   "residualSd": 7.13,
-   "medianAbsWar": 1.56
+   "modelled": 1998,
+   "residualSd": 7.07,
+   "medianAbsWar": 1.54
   }
  ],
  "whyModelled": [
   {
    "note": "no precinct figure for the seat",
-   "n": 2543
+   "n": 2244
   },
   {
    "note": "nothing else on the seat's ballot that year",
-   "n": 1882
+   "n": 1886
   },
   {
    "note": "precinct sum of the seat's own race is off the certified result",
-   "n": 1125
+   "n": 1136
   },
   {
    "note": "presidential vote on the seat's precincts is off the site's figure for the seat",
-   "n": 977
+   "n": 1001
   },
   {
    "note": "no published figure for the seat (2012–2015)",
@@ -181,30 +181,30 @@ export const STATE_LEG_WAR_SUMMARY = {
   }
  ],
  "repeat": {
-  "n": 18654,
+  "n": 18665,
   "r": 0.62,
   "slope": 0.57
  },
  "sameSeat": {
   "neither": {
-   "n": 6228,
+   "n": 6233,
    "r": 0.3,
    "slope": 0.23
   },
   "rematch": {
-   "n": 1670,
-   "r": 0.78,
+   "n": 1669,
+   "r": 0.79,
    "slope": 0.8
   }
  },
  "attribution": {
   "newcomer": {
    "n": 1180,
-   "r": 0.14,
+   "r": 0.13,
    "slope": 0.12
   },
   "established": {
-   "n": 2613,
+   "n": 2614,
    "r": 0.61,
    "slope": 0.66
   }
@@ -215,31 +215,31 @@ export const STATE_LEG_WAR_SUMMARY = {
    "n": 396,
    "r": 0.11,
    "slope": 0.09,
-   "sdLeg": 7.75,
+   "sdLeg": 7.77,
    "sdFed": 6.8
   },
   {
    "label": "Legislature first, then a federal or statewide race",
-   "n": 293,
-   "r": 0.14,
+   "n": 292,
+   "r": 0.15,
    "slope": 0.11,
    "sdLeg": 7.66,
-   "sdFed": 6.01
+   "sdFed": 6.03
   },
   {
    "label": "Federal or statewide race first",
-   "n": 103,
+   "n": 104,
    "r": 0,
    "slope": 0,
-   "sdLeg": 7.82,
-   "sdFed": 8.55
+   "sdLeg": 7.85,
+   "sdFed": 8.51
   },
   {
    "label": "Federal race is for the U.S. House",
    "n": 327,
    "r": 0.07,
    "slope": 0.06,
-   "sdLeg": 7.25,
+   "sdLeg": 7.27,
    "sdFed": 6
   },
   {
@@ -248,14 +248,14 @@ export const STATE_LEG_WAR_SUMMARY = {
    "r": 0.19,
    "slope": 0.2,
    "sdLeg": 9.47,
-   "sdFed": 9.72
+   "sdFed": 9.73
   },
   {
    "label": "Two or more legislative races",
    "n": 179,
    "r": 0.15,
    "slope": 0.15,
-   "sdLeg": 7.04,
+   "sdLeg": 7.05,
    "sdFed": 6.93
   },
   {
@@ -263,7 +263,7 @@ export const STATE_LEG_WAR_SUMMARY = {
    "n": 377,
    "r": 0.11,
    "slope": 0.1,
-   "sdLeg": 6.21,
+   "sdLeg": 6.23,
    "sdFed": 5.55
   }
  ],
@@ -275,14 +275,14 @@ export const STATE_LEG_WAR_SUMMARY = {
    "P": 0
   },
   "federal": {
-   "rows": 7562,
-   "moved": 1294,
+   "rows": 7552,
+   "moved": 1304,
    "median": 0.02,
    "max": 3.72,
    "overOne": 18
   },
   "legislative": {
-   "rows": 50922,
+   "rows": 50966,
    "moved": 872,
    "median": 0.01,
    "max": 0.42,
@@ -307,11 +307,11 @@ export const STATE_LEG_WAR_SUMMARY = {
    "H",
    "O"
   ],
-  "modelled": 32.7,
+  "modelled": 32.69,
   "others": 0.8,
   "incSign": -1,
   "basis": "own-year",
-  "record": 31.32,
+  "record": 31.33,
   "effectN": 7,
   "replacementPts": 2.3,
   "opponentEffect": -0.24,
@@ -330,14 +330,14 @@ export const STATE_LEG_WAR_SUMMARY = {
    "generic": null,
    "genericWeight": 0,
    "offices": [],
-   "modelled": 50.88,
-   "others": 0.35,
+   "modelled": 50.78,
+   "others": 0.45,
    "incSign": -1,
    "basis": "modelled",
    "record": 0,
    "effectN": 1,
    "replacementPts": 2.3,
-   "opponentEffect": -29.74,
+   "opponentEffect": -29.75,
    "opponent": "Nachman C. Caller"
   },
   {
@@ -373,22 +373,22 @@ export const STATE_LEG_WAR_SUMMARY = {
    "race": "MS HD 2",
    "year": 2015,
    "actual": -51.52,
-   "expected": 36.15,
-   "vsOpp": 16.53,
-   "war": 68.06,
-   "generic": 60.11,
+   "expected": 36.07,
+   "vsOpp": 16.47,
+   "war": 67.99,
+   "generic": 60.06,
    "genericWeight": 0.04,
    "offices": [
     "G"
    ],
-   "modelled": 49.27,
-   "others": -11.25,
+   "modelled": 48.51,
+   "others": -10.6,
    "incSign": -1,
    "basis": "blend",
    "record": 0,
    "effectN": 1,
    "replacementPts": 2.3,
-   "opponentEffect": -21.92,
+   "opponentEffect": -21.9,
    "opponent": "Billy Miller"
   },
   {
@@ -429,8 +429,8 @@ export const STATE_LEG_WAR_SUMMARY = {
    "generic": null,
    "genericWeight": 0,
    "offices": [],
-   "modelled": 46.78,
-   "others": -19.45,
+   "modelled": 46.68,
+   "others": -19.34,
    "incSign": -1,
    "basis": "modelled",
    "record": 38.67,
@@ -451,8 +451,8 @@ export const STATE_LEG_WAR_SUMMARY = {
    "generic": null,
    "genericWeight": 0,
    "offices": [],
-   "modelled": -23.93,
-   "others": 7.28,
+   "modelled": -24.03,
+   "others": 7.38,
    "incSign": 1,
    "basis": "modelled",
    "record": 20.52,
@@ -493,21 +493,21 @@ export const STATE_LEG_WAR_SUMMARY = {
    "party": "R",
    "race": "NY HD 45",
    "year": 2026,
-   "actual": -23.58,
-   "expected": 41.15,
-   "vsOpp": 19.72,
-   "war": -43.3,
+   "actual": -24.15,
+   "expected": 40.85,
+   "vsOpp": 19.34,
+   "war": -43.48,
    "generic": null,
    "genericWeight": 0,
    "offices": [],
-   "modelled": 36.7,
-   "others": 2.16,
+   "modelled": 36.66,
+   "others": 1.89,
    "incSign": 1,
    "basis": "modelled",
    "record": -19.18,
    "effectN": 3,
    "replacementPts": 2.3,
-   "opponentEffect": 19.13,
+   "opponentEffect": 19.21,
    "opponent": "Joey Cohen-Saban"
   },
   {
@@ -526,7 +526,7 @@ export const STATE_LEG_WAR_SUMMARY = {
     "H",
     "O"
    ],
-   "modelled": 70.04,
+   "modelled": 70.05,
    "others": -7.87,
    "incSign": 1,
    "basis": "own-year",
@@ -537,25 +537,47 @@ export const STATE_LEG_WAR_SUMMARY = {
    "opponent": "Dennis Dugger"
   },
   {
+   "candidate": "Llewellyn \"Biscuit\" Smith",
+   "party": "R",
+   "race": "LA HD 32",
+   "year": 2015,
+   "actual": -10.43,
+   "expected": 61.16,
+   "vsOpp": 25.37,
+   "war": -35.8,
+   "generic": null,
+   "genericWeight": 0,
+   "offices": [],
+   "modelled": 57.29,
+   "others": 3.87,
+   "incSign": 0,
+   "basis": "modelled",
+   "record": 0,
+   "effectN": 1,
+   "replacementPts": 0,
+   "opponentEffect": 35.8,
+   "opponent": "Dorothy Sue Hill"
+  },
+  {
    "candidate": "Margitta Mazzocchi",
    "party": "R",
    "race": "WV HD 31",
    "year": 2026,
    "actual": 1.05,
-   "expected": 43.39,
-   "vsOpp": 34.35,
-   "war": -33.29,
+   "expected": 43.4,
+   "vsOpp": 34.36,
+   "war": -33.31,
    "generic": null,
    "genericWeight": 0,
    "offices": [],
-   "modelled": 53.9,
-   "others": -12.81,
+   "modelled": 53.86,
+   "others": -12.76,
    "incSign": 1,
    "basis": "modelled",
-   "record": -12.61,
+   "record": -12.65,
    "effectN": 2,
    "replacementPts": 2.3,
-   "opponentEffect": 6.74,
+   "opponentEffect": 6.73,
    "opponent": "George C. Barker"
   },
   {
@@ -585,31 +607,6 @@ export const STATE_LEG_WAR_SUMMARY = {
    "replacementPts": 0,
    "opponentEffect": 7.62,
    "opponent": "Wayne Bug Williamson"
-  },
-  {
-   "candidate": "Norma Kirk-McCormick",
-   "party": "R",
-   "race": "KY HD 93",
-   "year": 2018,
-   "actual": -22.08,
-   "expected": 43.94,
-   "vsOpp": 10.12,
-   "war": -32.2,
-   "generic": 56.17,
-   "genericWeight": 1,
-   "offices": [
-    "H",
-    "O"
-   ],
-   "modelled": 63.44,
-   "others": -9.93,
-   "incSign": -1,
-   "basis": "own-year",
-   "record": -18.56,
-   "effectN": 3,
-   "replacementPts": 0,
-   "opponentEffect": 33.82,
-   "opponent": "Chris Harris"
   }
  ]
 } as const;

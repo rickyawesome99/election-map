@@ -878,13 +878,13 @@ year,state,race,district_id,method,est_pct,source
 2014,AL,Governor,105,published,0.0,"Unattributed Google Sheet cited by Wikipedia ""2014 Alabama gubernatorial election"" by-congressional-district table https://docs.google.com/spreadsheets/d/1WuUVLyeJqY2r57vBttLsHMYTOm-5gV7fEeQBdld8N_0"
 2014,AL,Governor,106,published,0.0,"Unattributed Google Sheet cited by Wikipedia ""2014 Alabama gubernatorial election"" by-congressional-district table https://docs.google.com/spreadsheets/d/1WuUVLyeJqY2r57vBttLsHMYTOm-5gV7fEeQBdld8N_0"
 2014,AL,Governor,107,published,0.0,"Unattributed Google Sheet cited by Wikipedia ""2014 Alabama gubernatorial election"" by-congressional-district table https://docs.google.com/spreadsheets/d/1WuUVLyeJqY2r57vBttLsHMYTOm-5gV7fEeQBdld8N_0"
-2014,AL,Senate,101,counties + precinct votes,1.5,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
-2014,AL,Senate,102,counties + precinct votes,14.7,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
-2014,AL,Senate,103,counties + precinct votes,4.1,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
-2014,AL,Senate,104,counties + precinct votes,6.6,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2014,AL,Senate,101,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2014,AL,Senate,102,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2014,AL,Senate,103,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2014,AL,Senate,104,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
 2014,AL,Senate,105,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
-2014,AL,Senate,106,counties + precinct votes,43.0,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
-2014,AL,Senate,107,counties + precinct votes,76.1,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2014,AL,Senate,106,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
+2014,AL,Senate,107,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
 2014,AR,Governor,501,published,0.0,Wikipedia by-congressional-district table (percent only; table cites https://x.com/DrewSav/status/1945900276528923104) https://en.wikipedia.org/wiki/2014_Arkansas_gubernatorial_election (whole-number percentages; vote counts from the county-built total)
 2014,AR,Governor,502,published,0.0,Wikipedia by-congressional-district table (percent only; table cites https://x.com/DrewSav/status/1945900276528923104) https://en.wikipedia.org/wiki/2014_Arkansas_gubernatorial_election (whole-number percentages; vote counts from the county-built total)
 2014,AR,Governor,503,published,0.0,Wikipedia by-congressional-district table (percent only; table cites https://x.com/DrewSav/status/1945900276528923104) https://en.wikipedia.org/wiki/2014_Arkansas_gubernatorial_election (whole-number percentages; vote counts from the county-built total)
@@ -1194,12 +1194,12 @@ year,state,race,district_id,method,est_pct,source
 2014,NC,Senate,3711,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
 2014,NC,Senate,3712,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
 2014,NC,Senate,3713,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (Harvard Election Data Archive), the 2012 presidential vote where precincts name no district"
-2014,NE,Governor,3101,counties + top of ticket,9.5,county results; divided counties split by the 2012 presidential vote
-2014,NE,Governor,3102,counties + top of ticket,16.2,county results; divided counties split by the 2012 presidential vote
-2014,NE,Governor,3103,counties + top of ticket,2.3,county results; divided counties split by the 2012 presidential vote
-2014,NE,Senate,3101,counties + top of ticket,9.5,county results; divided counties split by the 2012 presidential vote
-2014,NE,Senate,3102,counties + top of ticket,16.3,county results; divided counties split by the 2012 presidential vote
-2014,NE,Senate,3103,counties + top of ticket,2.3,county results; divided counties split by the 2012 presidential vote
+2014,NE,Governor,3101,counties + precinct votes,0.3,"county results; divided counties split by the contest's own precinct vote (OpenElections returns on the site's precinct layer), the 2012 presidential vote where precincts name no district"
+2014,NE,Governor,3102,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (OpenElections returns on the site's precinct layer), the 2012 presidential vote where precincts name no district"
+2014,NE,Governor,3103,counties + precinct votes,2.3,"county results; divided counties split by the contest's own precinct vote (OpenElections returns on the site's precinct layer), the 2012 presidential vote where precincts name no district"
+2014,NE,Senate,3101,counties + precinct votes,0.3,"county results; divided counties split by the contest's own precinct vote (OpenElections returns on the site's precinct layer), the 2012 presidential vote where precincts name no district"
+2014,NE,Senate,3102,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (OpenElections returns on the site's precinct layer), the 2012 presidential vote where precincts name no district"
+2014,NE,Senate,3103,counties + precinct votes,2.3,"county results; divided counties split by the contest's own precinct vote (OpenElections returns on the site's precinct layer), the 2012 presidential vote where precincts name no district"
 2014,NH,Governor,3301,published,0.0,"DKE ""2012-20 results by CD"" workbook, NH tab https://docs.google.com/spreadsheets/d/17yr9mcAtuUdNjI9NEPYKxXsEldzzQ2ZaDwEAbnPRyS4"
 2014,NH,Governor,3302,published,0.0,"DKE ""2012-20 results by CD"" workbook, NH tab https://docs.google.com/spreadsheets/d/17yr9mcAtuUdNjI9NEPYKxXsEldzzQ2ZaDwEAbnPRyS4"
 2014,NH,Senate,3301,published,0.0,"DKE ""2012-20 results by CD"" workbook, NH tab https://docs.google.com/spreadsheets/d/17yr9mcAtuUdNjI9NEPYKxXsEldzzQ2ZaDwEAbnPRyS4"
@@ -1269,31 +1269,31 @@ year,state,race,district_id,method,est_pct,source
 2014,OH,Governor,3914,published,0.0,Wikipedia by-congressional-district table (percent only; table cites https://www.sos.state.oh.us/elections/election-results-and-data/#gref) https://en.wikipedia.org/wiki/2014_Ohio_gubernatorial_election (whole-number percentages; vote counts from the county-built total)
 2014,OH,Governor,3915,published,0.0,Wikipedia by-congressional-district table (percent only; table cites https://www.sos.state.oh.us/elections/election-results-and-data/#gref) https://en.wikipedia.org/wiki/2014_Ohio_gubernatorial_election (whole-number percentages; vote counts from the county-built total)
 2014,OH,Governor,3916,published,0.0,Wikipedia by-congressional-district table (percent only; table cites https://www.sos.state.oh.us/elections/election-results-and-data/#gref) https://en.wikipedia.org/wiki/2014_Ohio_gubernatorial_election (whole-number percentages; vote counts from the county-built total)
-2014,OK,Governor,4001,counties + top of ticket,3.4,county results; divided counties split by the 2012 presidential vote
-2014,OK,Governor,4002,counties + top of ticket,11.2,county results; divided counties split by the 2012 presidential vote
-2014,OK,Governor,4003,counties + top of ticket,21.8,county results; divided counties split by the 2012 presidential vote
-2014,OK,Governor,4004,counties + top of ticket,11.6,county results; divided counties split by the 2012 presidential vote
-2014,OK,Governor,4005,counties + top of ticket,87.9,county results; divided counties split by the 2012 presidential vote
-2014,OK,Senate,4001,counties + top of ticket,3.4,county results; divided counties split by the 2012 presidential vote
-2014,OK,Senate,4002,counties + top of ticket,11.2,county results; divided counties split by the 2012 presidential vote
-2014,OK,Senate,4003,counties + top of ticket,21.8,county results; divided counties split by the 2012 presidential vote
-2014,OK,Senate,4004,counties + top of ticket,11.6,county results; divided counties split by the 2012 presidential vote
-2014,OK,Senate,4005,counties + top of ticket,87.9,county results; divided counties split by the 2012 presidential vote
-2014,OK,Senate Special,4001,counties + top of ticket,3.4,county results; divided counties split by the 2012 presidential vote
-2014,OK,Senate Special,4002,counties + top of ticket,11.2,county results; divided counties split by the 2012 presidential vote
-2014,OK,Senate Special,4003,counties + top of ticket,21.8,county results; divided counties split by the 2012 presidential vote
-2014,OK,Senate Special,4004,counties + top of ticket,11.6,county results; divided counties split by the 2012 presidential vote
-2014,OK,Senate Special,4005,counties + top of ticket,87.9,county results; divided counties split by the 2012 presidential vote
-2014,OR,Governor,4101,counties + top of ticket,8.6,county results; divided counties split by the 2012 presidential vote
-2014,OR,Governor,4102,counties + top of ticket,6.7,county results; divided counties split by the 2012 presidential vote
-2014,OR,Governor,4103,counties + top of ticket,100.0,county results; divided counties split by the 2012 presidential vote
-2014,OR,Governor,4104,counties + top of ticket,14.2,county results; divided counties split by the 2012 presidential vote
-2014,OR,Governor,4105,counties + top of ticket,44.0,county results; divided counties split by the 2012 presidential vote
-2014,OR,Senate,4101,counties + top of ticket,8.6,county results; divided counties split by the 2012 presidential vote
-2014,OR,Senate,4102,counties + top of ticket,6.7,county results; divided counties split by the 2012 presidential vote
-2014,OR,Senate,4103,counties + top of ticket,100.0,county results; divided counties split by the 2012 presidential vote
-2014,OR,Senate,4104,counties + top of ticket,14.2,county results; divided counties split by the 2012 presidential vote
-2014,OR,Senate,4105,counties + top of ticket,44.1,county results; divided counties split by the 2012 presidential vote
+2014,OK,Governor,4001,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (OpenElections returns on the site's precinct layer), the 2012 presidential vote where precincts name no district"
+2014,OK,Governor,4002,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (OpenElections returns on the site's precinct layer), the 2012 presidential vote where precincts name no district"
+2014,OK,Governor,4003,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (OpenElections returns on the site's precinct layer), the 2012 presidential vote where precincts name no district"
+2014,OK,Governor,4004,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (OpenElections returns on the site's precinct layer), the 2012 presidential vote where precincts name no district"
+2014,OK,Governor,4005,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (OpenElections returns on the site's precinct layer), the 2012 presidential vote where precincts name no district"
+2014,OK,Senate,4001,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (OpenElections returns on the site's precinct layer), the 2012 presidential vote where precincts name no district"
+2014,OK,Senate,4002,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (OpenElections returns on the site's precinct layer), the 2012 presidential vote where precincts name no district"
+2014,OK,Senate,4003,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (OpenElections returns on the site's precinct layer), the 2012 presidential vote where precincts name no district"
+2014,OK,Senate,4004,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (OpenElections returns on the site's precinct layer), the 2012 presidential vote where precincts name no district"
+2014,OK,Senate,4005,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (OpenElections returns on the site's precinct layer), the 2012 presidential vote where precincts name no district"
+2014,OK,Senate Special,4001,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (OpenElections returns on the site's precinct layer), the 2012 presidential vote where precincts name no district"
+2014,OK,Senate Special,4002,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (OpenElections returns on the site's precinct layer), the 2012 presidential vote where precincts name no district"
+2014,OK,Senate Special,4003,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (OpenElections returns on the site's precinct layer), the 2012 presidential vote where precincts name no district"
+2014,OK,Senate Special,4004,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (OpenElections returns on the site's precinct layer), the 2012 presidential vote where precincts name no district"
+2014,OK,Senate Special,4005,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (OpenElections returns on the site's precinct layer), the 2012 presidential vote where precincts name no district"
+2014,OR,Governor,4101,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (OpenElections returns on the site's precinct layer), the 2012 presidential vote where precincts name no district"
+2014,OR,Governor,4102,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (OpenElections returns on the site's precinct layer), the 2012 presidential vote where precincts name no district"
+2014,OR,Governor,4103,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (OpenElections returns on the site's precinct layer), the 2012 presidential vote where precincts name no district"
+2014,OR,Governor,4104,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (OpenElections returns on the site's precinct layer), the 2012 presidential vote where precincts name no district"
+2014,OR,Governor,4105,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (OpenElections returns on the site's precinct layer), the 2012 presidential vote where precincts name no district"
+2014,OR,Senate,4101,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (OpenElections returns on the site's precinct layer), the 2012 presidential vote where precincts name no district"
+2014,OR,Senate,4102,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (OpenElections returns on the site's precinct layer), the 2012 presidential vote where precincts name no district"
+2014,OR,Senate,4103,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (OpenElections returns on the site's precinct layer), the 2012 presidential vote where precincts name no district"
+2014,OR,Senate,4104,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (OpenElections returns on the site's precinct layer), the 2012 presidential vote where precincts name no district"
+2014,OR,Senate,4105,counties + precinct votes,0.0,"county results; divided counties split by the contest's own precinct vote (OpenElections returns on the site's precinct layer), the 2012 presidential vote where precincts name no district"
 2014,PA,Governor,4201,published,0.0,DKE PA 2014 Governor by CD detail sheet (Summary tab) https://docs.google.com/spreadsheets/d/1uZaguN7v6w5rz9RoDeBQ6jTl6egtXEj4MObdJEGPuoo
 2014,PA,Governor,4202,published,0.0,DKE PA 2014 Governor by CD detail sheet (Summary tab) https://docs.google.com/spreadsheets/d/1uZaguN7v6w5rz9RoDeBQ6jTl6egtXEj4MObdJEGPuoo
 2014,PA,Governor,4203,published,0.0,DKE PA 2014 Governor by CD detail sheet (Summary tab) https://docs.google.com/spreadsheets/d/1uZaguN7v6w5rz9RoDeBQ6jTl6egtXEj4MObdJEGPuoo

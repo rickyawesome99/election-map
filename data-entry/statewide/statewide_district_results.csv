@@ -1,11 +1,11 @@
 race_id,state,year,district_id,district_name,dem_votes,rep_votes,total_votes,dem_pct,rep_pct,margin,est_pct,missing_pct,method
-al-attorney-general-2014,AL,2014,101,AL-01,56336,94869,151623,37.16,62.57,-25.41,1.7,0.0,counties + precinct votes
-al-attorney-general-2014,AL,2014,102,AL-02,68228,78026,149445,45.65,52.21,-6.56,0.0,12.2,counties + precinct votes
-al-attorney-general-2014,AL,2014,103,AL-03,64415,91474,157367,40.93,58.13,-17.19,0.0,0.0,counties + precinct votes
-al-attorney-general-2014,AL,2014,104,AL-04,55342,116095,173206,31.95,67.03,-35.08,0.0,0.0,counties + precinct votes
-al-attorney-general-2014,AL,2014,105,AL-05,59902,112115,172205,34.79,65.11,-30.32,0.0,0.0,counties + precinct votes
-al-attorney-general-2014,AL,2014,106,AL-06,48291,129977,179457,26.91,72.43,-45.52,0.0,0.0,counties + precinct votes
-al-attorney-general-2014,AL,2014,107,AL-07,123715,46618,170569,72.53,27.33,45.2,3.4,0.0,counties + precinct votes
+al-attorney-general-2014,AL,2014,101,AL-01,56351,94958,151566,37.18,62.65,-25.47,1.7,0.0,counties + precinct votes
+al-attorney-general-2014,AL,2014,102,AL-02,75856,90961,167131,45.39,54.42,-9.04,0.0,0.0,counties + precinct votes
+al-attorney-general-2014,AL,2014,103,AL-03,64284,91249,155876,41.24,58.54,-17.3,0.0,0.0,counties + precinct votes
+al-attorney-general-2014,AL,2014,104,AL-04,55342,116095,171739,32.22,67.6,-35.38,0.0,0.0,counties + precinct votes
+al-attorney-general-2014,AL,2014,105,AL-05,59902,112115,172506,34.72,64.99,-30.27,0.0,0.0,counties + precinct votes
+al-attorney-general-2014,AL,2014,106,AL-06,48291,129977,178585,27.04,72.78,-45.74,0.0,0.0,counties + precinct votes
+al-attorney-general-2014,AL,2014,107,AL-07,123745,46618,170498,72.58,27.34,45.24,3.4,0.0,counties + precinct votes
 al-attorney-general-2018,AL,2018,101,AL-01,93003,138912,232078,40.07,59.86,-19.78,1.5,0,counties + precinct votes
 al-attorney-general-2018,AL,2018,102,AL-02,86325,133760,220255,39.19,60.73,-21.54,21.5,0,counties + precinct votes
 al-attorney-general-2018,AL,2018,103,AL-03,84823,140233,225197,37.67,62.27,-24.61,9.8,0,counties + precinct votes
@@ -27,13 +27,13 @@ al-attorney-general-2026,AL,2026,104,AL-04,56266,156931,213359,26.37,73.55,-47.1
 al-attorney-general-2026,AL,2026,105,AL-05,121635,144645,266468,45.65,54.28,-8.64,85.0,0,counties + precinct votes
 al-attorney-general-2026,AL,2026,106,AL-06,102398,147805,250105,40.94,59.1,-18.16,93.3,0,counties + precinct votes
 al-attorney-general-2026,AL,2026,107,AL-07,178538,80185,259261,68.86,30.93,37.94,76.4,0,counties + precinct votes
-al-auditor-2014,AL,2014,101,AL-01,50938,96628,147837,34.46,65.36,-30.91,1.7,0.0,counties + precinct votes
-al-auditor-2014,AL,2014,102,AL-02,51538,90881,145489,35.42,62.47,-27.04,0.0,12.2,counties + precinct votes
-al-auditor-2014,AL,2014,103,AL-03,54163,98597,154181,35.13,63.95,-28.82,0.0,0.0,counties + precinct votes
-al-auditor-2014,AL,2014,104,AL-04,45352,119043,166044,27.31,71.69,-44.38,0.0,0.0,counties + precinct votes
-al-auditor-2014,AL,2014,105,AL-05,54803,112212,167096,32.8,67.15,-34.36,0.0,0.0,counties + precinct votes
-al-auditor-2014,AL,2014,106,AL-06,41612,133702,176344,23.6,75.82,-52.22,0.0,0.0,counties + precinct votes
-al-auditor-2014,AL,2014,107,AL-07,117672,49226,167174,70.39,29.45,40.94,3.3,0.0,counties + precinct votes
+al-auditor-2014,AL,2014,101,AL-01,51134,97158,148399,34.46,65.47,-31.01,1.7,0.0,counties + precinct votes
+al-auditor-2014,AL,2014,102,AL-02,56237,106397,162779,34.55,65.36,-30.81,0.0,0.0,counties + precinct votes
+al-auditor-2014,AL,2014,103,AL-03,54033,98384,152563,35.42,64.49,-29.07,0.0,0.0,counties + precinct votes
+al-auditor-2014,AL,2014,104,AL-04,45352,119043,164533,27.56,72.35,-44.79,0.0,0.0,counties + precinct votes
+al-auditor-2014,AL,2014,105,AL-05,54803,112212,167176,32.78,67.12,-34.34,0.0,0.0,counties + precinct votes
+al-auditor-2014,AL,2014,106,AL-06,41612,133702,175446,23.72,76.21,-52.49,0.0,0.0,counties + precinct votes
+al-auditor-2014,AL,2014,107,AL-07,117672,49226,167079,70.43,29.46,40.97,3.3,0.0,counties + precinct votes
 al-auditor-2018,AL,2018,101,AL-01,87882,141523,229609,38.27,61.64,-23.36,1.5,0,counties + precinct votes
 al-auditor-2018,AL,2018,102,AL-02,80587,136700,217469,37.06,62.86,-25.8,21.5,0,counties + precinct votes
 al-auditor-2018,AL,2018,103,AL-03,81124,141512,222797,36.41,63.52,-27.1,9.7,0,counties + precinct votes
@@ -55,6 +55,13 @@ al-auditor-2026,AL,2026,104,AL-04,54037,157846,212011,25.49,74.45,-48.96,71.6,0,
 al-auditor-2026,AL,2026,105,AL-05,120353,144019,264531,45.5,54.44,-8.95,85.0,0,counties + precinct votes
 al-auditor-2026,AL,2026,106,AL-06,100557,147634,247973,40.55,59.54,-18.98,93.3,0,counties + precinct votes
 al-auditor-2026,AL,2026,107,AL-07,177340,79943,257824,68.78,31.01,37.78,76.4,0,counties + precinct votes
+al-commissioner-of-agriculture-and-industries-2014,AL,2014,101,AL-01,48561,99849,148478,32.71,67.25,-34.54,1.7,0.0,counties + precinct votes
+al-commissioner-of-agriculture-and-industries-2014,AL,2014,102,AL-02,53004,110056,162614,32.59,67.68,-35.08,20.5,0.0,counties + precinct votes
+al-commissioner-of-agriculture-and-industries-2014,AL,2014,103,AL-03,51434,100080,151061,34.05,66.25,-32.2,9.6,0.0,counties + precinct votes
+al-commissioner-of-agriculture-and-industries-2014,AL,2014,104,AL-04,41843,121453,163259,25.63,74.39,-48.76,8.2,0.0,counties + precinct votes
+al-commissioner-of-agriculture-and-industries-2014,AL,2014,105,AL-05,50401,115719,166189,30.33,69.63,-39.3,6.3,0.0,counties + precinct votes
+al-commissioner-of-agriculture-and-industries-2014,AL,2014,106,AL-06,38189,136876,171742,22.24,79.7,-57.46,52.5,0.0,counties + precinct votes
+al-commissioner-of-agriculture-and-industries-2014,AL,2014,107,AL-07,116867,50395,172354,67.81,29.24,38.57,69.6,0.0,counties + precinct votes
 al-commissioner-of-agriculture-and-industries-2018,AL,2018,101,AL-01,0,149095,152702,0.0,97.64,-97.64,1.5,0,counties + precinct votes
 al-commissioner-of-agriculture-and-industries-2018,AL,2018,102,AL-02,0,143309,146463,0.0,97.85,-97.85,15.1,0,counties + precinct votes
 al-commissioner-of-agriculture-and-industries-2018,AL,2018,103,AL-03,0,148967,152574,0.0,97.64,-97.64,9.6,0,counties + precinct votes
@@ -76,13 +83,13 @@ al-commissioner-of-agriculture-and-industries-2026,AL,2026,104,AL-04,56775,15588
 al-commissioner-of-agriculture-and-industries-2026,AL,2026,105,AL-05,122576,141811,264507,46.34,53.61,-7.27,85.0,0,counties + precinct votes
 al-commissioner-of-agriculture-and-industries-2026,AL,2026,106,AL-06,103979,144351,248251,41.88,58.15,-16.26,93.2,0,counties + precinct votes
 al-commissioner-of-agriculture-and-industries-2026,AL,2026,107,AL-07,179887,77895,258141,69.69,30.18,39.51,76.3,0,counties + precinct votes
-al-lieutenant-governor-2014,AL,2014,101,AL-01,50108,100758,151085,33.17,66.69,-33.52,1.7,0.0,counties + precinct votes
-al-lieutenant-governor-2014,AL,2014,102,AL-02,50466,95306,148825,33.91,64.04,-30.13,0.0,12.2,counties + precinct votes
-al-lieutenant-governor-2014,AL,2014,103,AL-03,54696,101754,157855,34.65,64.46,-29.81,0.0,0.0,counties + precinct votes
-al-lieutenant-governor-2014,AL,2014,104,AL-04,51245,119712,172648,29.68,69.34,-39.66,0.0,0.0,counties + precinct votes
-al-lieutenant-governor-2014,AL,2014,105,AL-05,54472,117648,172203,31.63,68.32,-36.69,0.0,0.0,counties + precinct votes
-al-lieutenant-governor-2014,AL,2014,106,AL-06,42603,135682,179360,23.75,75.65,-51.9,0.0,0.0,counties + precinct votes
-al-lieutenant-governor-2014,AL,2014,107,AL-07,118603,51509,170381,69.61,30.23,39.38,3.4,0.0,counties + precinct votes
+al-lieutenant-governor-2014,AL,2014,101,AL-01,50123,101041,151218,33.15,66.82,-33.67,1.7,0.0,counties + precinct votes
+al-lieutenant-governor-2014,AL,2014,102,AL-02,56385,111044,167578,33.65,66.26,-32.62,0.0,0.0,counties + precinct votes
+al-lieutenant-governor-2014,AL,2014,103,AL-03,54576,101454,156206,34.94,64.95,-30.01,0.0,0.0,counties + precinct votes
+al-lieutenant-governor-2014,AL,2014,104,AL-04,51245,119712,171142,29.94,69.95,-40.01,0.0,0.0,counties + precinct votes
+al-lieutenant-governor-2014,AL,2014,105,AL-05,54472,117648,172341,31.61,68.26,-36.66,0.0,0.0,counties + precinct votes
+al-lieutenant-governor-2014,AL,2014,106,AL-06,42603,135682,178480,23.87,76.02,-52.15,0.0,0.0,counties + precinct votes
+al-lieutenant-governor-2014,AL,2014,107,AL-07,118603,51509,170278,69.65,30.25,39.4,3.4,0.0,counties + precinct votes
 al-lieutenant-governor-2018,AL,2018,101,AL-01,86590,144961,231718,37.37,62.56,-25.19,1.5,0,counties + precinct votes
 al-lieutenant-governor-2018,AL,2018,102,AL-02,79264,140608,220034,36.02,63.9,-27.88,21.5,0,counties + precinct votes
 al-lieutenant-governor-2018,AL,2018,103,AL-03,80686,144058,224855,35.88,64.07,-28.18,9.8,0,counties + precinct votes
@@ -104,6 +111,13 @@ al-lieutenant-governor-2026,AL,2026,104,AL-04,55926,157630,213806,26.16,73.73,-4
 al-lieutenant-governor-2026,AL,2026,105,AL-05,124059,142821,267179,46.43,53.46,-7.02,85.1,0,counties + precinct votes
 al-lieutenant-governor-2026,AL,2026,106,AL-06,105400,145071,250586,42.06,57.89,-15.83,93.3,0,counties + precinct votes
 al-lieutenant-governor-2026,AL,2026,107,AL-07,179753,79484,259650,69.23,30.61,38.62,76.4,0,counties + precinct votes
+al-public-service-commission-place-1-2014,AL,2014,101,AL-01,0,98506,100214,0.0,98.3,-98.3,1.8,0.0,counties + top of ticket
+al-public-service-commission-place-1-2014,AL,2014,102,AL-02,0,106276,108108,0.0,98.31,-98.31,16.5,0.0,counties + top of ticket
+al-public-service-commission-place-1-2014,AL,2014,103,AL-03,0,100019,101846,0.0,98.21,-98.21,10.5,0.0,counties + top of ticket
+al-public-service-commission-place-1-2014,AL,2014,104,AL-04,0,121542,123041,0.0,98.78,-98.78,9.9,0.0,counties + top of ticket
+al-public-service-commission-place-1-2014,AL,2014,105,AL-05,0,117733,120423,0.0,97.77,-97.77,6.2,0.0,counties + top of ticket
+al-public-service-commission-place-1-2014,AL,2014,106,AL-06,0,140522,143089,0.0,98.21,-98.21,60.7,0.0,counties + top of ticket
+al-public-service-commission-place-1-2014,AL,2014,107,AL-07,0,50700,53620,0.0,94.55,-94.55,63.1,0.0,counties + top of ticket
 al-public-service-commission-place-1-2018,AL,2018,101,AL-01,86767,141428,228328,38.0,61.94,-23.94,1.5,0,counties + precinct votes
 al-public-service-commission-place-1-2018,AL,2018,102,AL-02,79862,136091,216093,36.96,62.98,-26.02,21.5,0,counties + precinct votes
 al-public-service-commission-place-1-2018,AL,2018,103,AL-03,81097,140464,221675,36.58,63.36,-26.78,9.7,0,counties + precinct votes
@@ -125,6 +139,13 @@ al-public-service-commission-place-1-2026,AL,2026,104,AL-04,53515,158111,211813,
 al-public-service-commission-place-1-2026,AL,2026,105,AL-05,119365,143777,263304,45.33,54.6,-9.27,85.0,0,counties + precinct votes
 al-public-service-commission-place-1-2026,AL,2026,106,AL-06,101023,146590,247470,40.82,59.24,-18.41,93.2,0,counties + precinct votes
 al-public-service-commission-place-1-2026,AL,2026,107,AL-07,177733,79254,257492,69.02,30.78,38.25,76.4,0,counties + precinct votes
+al-public-service-commission-place-2-2014,AL,2014,101,AL-01,0,98741,100362,0.0,98.38,-98.38,1.9,0.0,counties + top of ticket
+al-public-service-commission-place-2-2014,AL,2014,102,AL-02,0,106477,108319,0.0,98.3,-98.3,16.5,0.0,counties + top of ticket
+al-public-service-commission-place-2-2014,AL,2014,103,AL-03,0,100091,101950,0.0,98.18,-98.18,10.5,0.0,counties + top of ticket
+al-public-service-commission-place-2-2014,AL,2014,104,AL-04,0,121244,122702,0.0,98.81,-98.81,10.1,0.0,counties + top of ticket
+al-public-service-commission-place-2-2014,AL,2014,105,AL-05,0,117360,120030,0.0,97.78,-97.78,6.3,0.0,counties + top of ticket
+al-public-service-commission-place-2-2014,AL,2014,106,AL-06,0,140765,143387,0.0,98.17,-98.17,60.6,0.0,counties + top of ticket
+al-public-service-commission-place-2-2014,AL,2014,107,AL-07,0,51279,54301,0.0,94.43,-94.43,62.7,0.0,counties + top of ticket
 al-public-service-commission-place-2-2018,AL,2018,101,AL-01,87105,141233,228520,38.12,61.8,-23.69,1.5,0,counties + precinct votes
 al-public-service-commission-place-2-2018,AL,2018,102,AL-02,80190,135817,216171,37.1,62.83,-25.73,21.5,0,counties + precinct votes
 al-public-service-commission-place-2-2018,AL,2018,103,AL-03,81689,139774,221591,36.86,63.08,-26.21,9.7,0,counties + precinct votes
@@ -146,6 +167,13 @@ al-public-service-commission-place-2-2026,AL,2026,104,AL-04,54839,156713,211723,
 al-public-service-commission-place-2-2026,AL,2026,105,AL-05,120835,142663,263666,45.83,54.11,-8.28,85.0,0,counties + precinct votes
 al-public-service-commission-place-2-2026,AL,2026,106,AL-06,102482,145160,247581,41.39,58.63,-17.24,93.2,0,counties + precinct votes
 al-public-service-commission-place-2-2026,AL,2026,107,AL-07,178340,78889,257701,69.2,30.61,38.59,76.4,0,counties + precinct votes
+al-public-service-commission-president-2012,AL,2012,101,AL-01,124805,160195,285719,43.68,56.07,-12.39,1.5,0.0,counties + top of ticket
+al-public-service-commission-president-2012,AL,2012,102,AL-02,120477,158760,280197,43.0,56.66,-13.66,21.2,0.0,counties + top of ticket
+al-public-service-commission-president-2012,AL,2012,103,AL-03,120655,147158,268664,44.91,54.77,-9.86,8.9,0.0,counties + top of ticket
+al-public-service-commission-president-2012,AL,2012,104,AL-04,94954,166298,263250,36.07,63.17,-27.1,10.0,0.0,counties + top of ticket
+al-public-service-commission-president-2012,AL,2012,105,AL-05,119793,163846,283902,42.2,57.71,-15.52,6.7,0.0,counties + top of ticket
+al-public-service-commission-president-2012,AL,2012,106,AL-06,88609,209336,304656,29.08,68.71,-39.63,60.8,0.0,counties + top of ticket
+al-public-service-commission-president-2012,AL,2012,107,AL-07,240030,72515,303933,78.97,23.86,55.12,71.6,0.0,counties + top of ticket
 al-public-service-commission-president-2016,AL,2016,101,AL-01,0,199493,204868,0.0,97.38,-97.38,1.1,0,counties + top of ticket
 al-public-service-commission-president-2016,AL,2016,102,AL-02,0,187744,190478,0.0,98.56,-98.56,14.5,0,counties + top of ticket
 al-public-service-commission-president-2016,AL,2016,103,AL-03,0,196798,197930,0.0,99.43,-99.43,7.8,0,counties + top of ticket
@@ -167,13 +195,13 @@ al-public-service-commission-president-2024,AL,2024,104,AL-04,0,268521,268304,0.
 al-public-service-commission-president-2024,AL,2024,105,AL-05,0,242701,249761,0.0,97.17,-97.17,2.9,0,counties + top of ticket
 al-public-service-commission-president-2024,AL,2024,106,AL-06,0,258154,240145,0.0,107.5,-107.5,29.0,0,counties + top of ticket
 al-public-service-commission-president-2024,AL,2024,107,AL-07,0,120623,156740,0.0,76.96,-76.96,79.5,0,counties + top of ticket
-al-secretary-of-state-2014,AL,2014,101,AL-01,49309,98814,148404,33.23,66.58,-33.36,1.7,0.0,counties + precinct votes
-al-secretary-of-state-2014,AL,2014,102,AL-02,49784,92975,145859,34.13,63.74,-29.61,0.0,12.2,counties + precinct votes
-al-secretary-of-state-2014,AL,2014,103,AL-03,52471,100793,154703,33.92,65.15,-31.24,0.0,0.0,counties + precinct votes
-al-secretary-of-state-2014,AL,2014,104,AL-04,42954,121677,166353,25.82,73.14,-47.32,0.0,0.0,counties + precinct votes
-al-secretary-of-state-2014,AL,2014,105,AL-05,51484,115931,167509,30.74,69.21,-38.47,0.0,0.0,counties + precinct votes
-al-secretary-of-state-2014,AL,2014,106,AL-06,38745,136611,176386,21.97,77.45,-55.48,0.0,0.0,counties + precinct votes
-al-secretary-of-state-2014,AL,2014,107,AL-07,117088,50438,167841,69.76,30.05,39.71,3.3,0.0,counties + precinct votes
+al-secretary-of-state-2014,AL,2014,101,AL-01,49313,98905,148336,33.24,66.68,-33.43,1.7,0.0,counties + precinct votes
+al-secretary-of-state-2014,AL,2014,102,AL-02,54132,108953,163269,33.16,66.73,-33.58,0.0,0.0,counties + precinct votes
+al-secretary-of-state-2014,AL,2014,103,AL-03,52357,100593,153155,34.19,65.68,-31.49,0.0,0.0,counties + precinct votes
+al-secretary-of-state-2014,AL,2014,104,AL-04,42954,121867,165034,26.03,73.84,-47.82,0.0,0.0,counties + precinct votes
+al-secretary-of-state-2014,AL,2014,105,AL-05,51484,115931,167595,30.72,69.17,-38.45,0.0,0.0,counties + precinct votes
+al-secretary-of-state-2014,AL,2014,106,AL-06,38745,136611,175506,22.08,77.84,-55.76,0.0,0.0,counties + precinct votes
+al-secretary-of-state-2014,AL,2014,107,AL-07,117388,50438,168047,69.85,30.01,39.84,3.3,0.0,counties + precinct votes
 al-secretary-of-state-2018,AL,2018,101,AL-01,86340,143276,229748,37.58,62.36,-24.78,1.5,0,counties + precinct votes
 al-secretary-of-state-2018,AL,2018,102,AL-02,78982,139013,218153,36.2,63.72,-27.52,21.5,0,counties + precinct votes
 al-secretary-of-state-2018,AL,2018,103,AL-03,80632,142765,223516,36.07,63.87,-27.8,9.8,0,counties + precinct votes
@@ -195,6 +223,13 @@ al-secretary-of-state-2026,AL,2026,104,AL-04,55545,156368,212066,26.19,73.74,-47
 al-secretary-of-state-2026,AL,2026,105,AL-05,122362,142182,264732,46.22,53.71,-7.49,85.0,0,counties + precinct votes
 al-secretary-of-state-2026,AL,2026,106,AL-06,103274,145498,248735,41.52,58.5,-16.98,93.3,0,counties + precinct votes
 al-secretary-of-state-2026,AL,2026,107,AL-07,178912,78881,258225,69.29,30.55,38.74,76.4,0,counties + precinct votes
+al-treasurer-2014,AL,2014,101,AL-01,0,100307,101935,0.0,98.4,-98.4,1.9,0.0,counties + top of ticket
+al-treasurer-2014,AL,2014,102,AL-02,0,109983,111789,0.0,98.38,-98.38,17.2,0.0,counties + top of ticket
+al-treasurer-2014,AL,2014,103,AL-03,0,101927,103807,0.0,98.19,-98.19,10.8,0.0,counties + top of ticket
+al-treasurer-2014,AL,2014,104,AL-04,0,122937,124455,0.0,98.78,-98.78,10.1,0.0,counties + top of ticket
+al-treasurer-2014,AL,2014,105,AL-05,0,119388,122183,0.0,97.71,-97.71,6.2,0.0,counties + top of ticket
+al-treasurer-2014,AL,2014,106,AL-06,0,142214,144830,0.0,98.19,-98.19,60.8,0.0,counties + top of ticket
+al-treasurer-2014,AL,2014,107,AL-07,0,52120,55101,0.0,94.59,-94.59,62.7,0.0,counties + top of ticket
 al-treasurer-2018,AL,2018,101,AL-01,0,149828,153508,0.0,97.6,-97.6,1.5,0,counties + precinct votes
 al-treasurer-2018,AL,2018,102,AL-02,0,143892,147131,0.0,97.8,-97.8,15.2,0,counties + precinct votes
 al-treasurer-2018,AL,2018,103,AL-03,0,149192,152573,0.0,97.78,-97.78,9.7,0,counties + precinct votes
@@ -388,15 +423,15 @@ az-secretary-of-state-2026,AZ,2026,406,AZ-06,192855,153034,351391,54.88,43.55,11
 az-secretary-of-state-2026,AZ,2026,407,AZ-07,145487,53687,203052,71.65,26.44,45.21,93.1,0,counties + precinct votes
 az-secretary-of-state-2026,AZ,2026,408,AZ-08,137822,135810,277543,49.66,48.93,0.72,100.0,0,counties + precinct votes
 az-secretary-of-state-2026,AZ,2026,409,AZ-09,120210,159315,283763,42.36,56.14,-13.78,98.2,0,counties + precinct votes
-az-state-mine-inspector-2014,AZ,2014,401,AZ-01,0,129353,126735,0.0,102.07,-102.07,50.8,0.0,counties + top of ticket
-az-state-mine-inspector-2014,AZ,2014,402,AZ-02,0,151519,145826,0.0,103.9,-103.9,81.5,0.0,counties + top of ticket
-az-state-mine-inspector-2014,AZ,2014,403,AZ-03,0,60712,80333,0.0,75.58,-75.58,92.9,0.0,counties + top of ticket
-az-state-mine-inspector-2014,AZ,2014,404,AZ-04,0,138772,130465,0.0,106.37,-106.37,97.9,0.0,counties + top of ticket
-az-state-mine-inspector-2014,AZ,2014,405,AZ-05,0,149566,127705,0.0,117.12,-117.12,100.0,0.0,counties + top of ticket
-az-state-mine-inspector-2014,AZ,2014,406,AZ-06,0,148954,136414,0.0,109.19,-109.19,100.0,0.0,counties + top of ticket
-az-state-mine-inspector-2014,AZ,2014,407,AZ-07,0,29827,61312,0.0,48.65,-48.65,100.0,0.0,counties + top of ticket
-az-state-mine-inspector-2014,AZ,2014,408,AZ-08,0,143378,126596,0.0,113.26,-113.26,100.0,0.0,counties + top of ticket
-az-state-mine-inspector-2014,AZ,2014,409,AZ-09,0,98428,115123,0.0,85.5,-85.5,100.0,0.0,counties + top of ticket
+az-state-mine-inspector-2014,AZ,2014,401,AZ-01,0,129353,129353,0.0,100.0,-100.0,51.8,0.0,counties + top of ticket
+az-state-mine-inspector-2014,AZ,2014,402,AZ-02,0,151519,151519,0.0,100.0,-100.0,82.2,0.0,counties + top of ticket
+az-state-mine-inspector-2014,AZ,2014,403,AZ-03,0,60712,60712,0.0,100.0,-100.0,90.7,0.0,counties + top of ticket
+az-state-mine-inspector-2014,AZ,2014,404,AZ-04,0,138772,138772,0.0,100.0,-100.0,98.1,0.0,counties + top of ticket
+az-state-mine-inspector-2014,AZ,2014,405,AZ-05,0,149566,149566,0.0,100.0,-100.0,100.0,0.0,counties + top of ticket
+az-state-mine-inspector-2014,AZ,2014,406,AZ-06,0,148954,148954,0.0,100.0,-100.0,100.0,0.0,counties + top of ticket
+az-state-mine-inspector-2014,AZ,2014,407,AZ-07,0,29827,29827,0.0,100.0,-100.0,100.0,0.0,counties + top of ticket
+az-state-mine-inspector-2014,AZ,2014,408,AZ-08,0,143378,143378,0.0,100.0,-100.0,100.0,0.0,counties + top of ticket
+az-state-mine-inspector-2014,AZ,2014,409,AZ-09,0,98428,98428,0.0,100.0,-100.0,100.0,0.0,counties + top of ticket
 az-state-mine-inspector-2018,AZ,2018,401,AZ-01,130279,128748,262381,49.65,49.07,0.58,50.9,0,counties + precinct votes
 az-state-mine-inspector-2018,AZ,2018,402,AZ-02,151333,136284,288048,52.54,47.31,5.22,84.6,0,counties + precinct votes
 az-state-mine-inspector-2018,AZ,2018,403,AZ-03,113665,61692,175612,64.73,35.13,29.6,92.5,0,counties + precinct votes
@@ -460,15 +495,15 @@ az-superintendent-of-public-instruction-2026,AZ,2026,406,AZ-06,187855,162009,349
 az-superintendent-of-public-instruction-2026,AZ,2026,407,AZ-07,144457,57753,202292,71.41,28.55,42.86,93.1,0,counties + precinct votes
 az-superintendent-of-public-instruction-2026,AZ,2026,408,AZ-08,129896,143937,273922,47.42,52.55,-5.13,100.0,0,counties + precinct votes
 az-superintendent-of-public-instruction-2026,AZ,2026,409,AZ-09,116319,164679,280981,41.4,58.61,-17.21,98.1,0,counties + precinct votes
-az-treasurer-2014,AZ,2014,401,AZ-01,0,130889,128341,0.0,101.99,-101.99,50.2,0.0,counties + top of ticket
-az-treasurer-2014,AZ,2014,402,AZ-02,0,151279,145599,0.0,103.9,-103.9,81.4,0.0,counties + top of ticket
-az-treasurer-2014,AZ,2014,403,AZ-03,0,61504,81246,0.0,75.7,-75.7,92.7,0.0,counties + top of ticket
-az-treasurer-2014,AZ,2014,404,AZ-04,0,140735,132271,0.0,106.4,-106.4,97.9,0.0,counties + top of ticket
-az-treasurer-2014,AZ,2014,405,AZ-05,0,151904,129701,0.0,117.12,-117.12,100.0,0.0,counties + top of ticket
-az-treasurer-2014,AZ,2014,406,AZ-06,0,151282,138546,0.0,109.19,-109.19,100.0,0.0,counties + top of ticket
-az-treasurer-2014,AZ,2014,407,AZ-07,0,30293,62271,0.0,48.65,-48.65,100.0,0.0,counties + top of ticket
-az-treasurer-2014,AZ,2014,408,AZ-08,0,145619,128575,0.0,113.26,-113.26,100.0,0.0,counties + top of ticket
-az-treasurer-2014,AZ,2014,409,AZ-09,0,99967,116922,0.0,85.5,-85.5,100.0,0.0,counties + top of ticket
+az-treasurer-2014,AZ,2014,401,AZ-01,0,130889,130889,0.0,100.0,-100.0,51.2,0.0,counties + top of ticket
+az-treasurer-2014,AZ,2014,402,AZ-02,0,151279,151279,0.0,100.0,-100.0,82.1,0.0,counties + top of ticket
+az-treasurer-2014,AZ,2014,403,AZ-03,0,61504,61504,0.0,100.0,-100.0,90.4,0.0,counties + top of ticket
+az-treasurer-2014,AZ,2014,404,AZ-04,0,140735,140735,0.0,100.0,-100.0,98.0,0.0,counties + top of ticket
+az-treasurer-2014,AZ,2014,405,AZ-05,0,151904,151904,0.0,100.0,-100.0,100.0,0.0,counties + top of ticket
+az-treasurer-2014,AZ,2014,406,AZ-06,0,151282,151282,0.0,100.0,-100.0,100.0,0.0,counties + top of ticket
+az-treasurer-2014,AZ,2014,407,AZ-07,0,30293,30293,0.0,100.0,-100.0,100.0,0.0,counties + top of ticket
+az-treasurer-2014,AZ,2014,408,AZ-08,0,145619,145619,0.0,100.0,-100.0,100.0,0.0,counties + top of ticket
+az-treasurer-2014,AZ,2014,409,AZ-09,0,99967,99967,0.0,100.0,-100.0,100.0,0.0,counties + top of ticket
 az-treasurer-2018,AZ,2018,401,AZ-01,126024,134621,263494,47.83,51.09,-3.26,51.0,0,counties + precinct votes
 az-treasurer-2018,AZ,2018,402,AZ-02,146476,143013,289839,50.54,49.34,1.19,84.6,0,counties + precinct votes
 az-treasurer-2018,AZ,2018,403,AZ-03,110187,66597,177015,62.25,37.62,24.63,92.5,0,counties + precinct votes
@@ -1786,6 +1821,13 @@ co-attorney-general-2026,CO,2026,805,CO-05,150541,158222,308633,48.78,51.27,-2.4
 co-attorney-general-2026,CO,2026,806,CO-06,188192,106586,294135,63.98,36.24,27.74,100.0,0,counties + top of ticket
 co-attorney-general-2026,CO,2026,807,CO-07,224062,151102,374935,59.76,40.3,19.46,72.8,0,counties + top of ticket
 co-attorney-general-2026,CO,2026,808,CO-08,161533,124997,286571,56.37,43.62,12.75,100.0,0,counties + top of ticket
+co-regent-of-the-university-of-colorado-2012,CO,2012,801,CO-01,215605,92798,330463,65.24,28.08,37.16,18.2,0.0,counties + top of ticket
+co-regent-of-the-university-of-colorado-2012,CO,2012,802,CO-02,203251,151530,390540,52.04,38.8,13.24,44.4,0.0,counties + top of ticket
+co-regent-of-the-university-of-colorado-2012,CO,2012,803,CO-03,138994,155341,321915,43.18,48.26,-5.08,4.4,0.0,counties + top of ticket
+co-regent-of-the-university-of-colorado-2012,CO,2012,804,CO-04,114692,181575,321783,35.64,56.43,-20.79,78.2,0.0,counties + top of ticket
+co-regent-of-the-university-of-colorado-2012,CO,2012,805,CO-05,106787,172335,304234,35.1,56.65,-21.55,1.4,0.0,counties + top of ticket
+co-regent-of-the-university-of-colorado-2012,CO,2012,806,CO-06,153367,146325,322955,47.49,45.31,2.18,100.0,0.0,counties + top of ticket
+co-regent-of-the-university-of-colorado-2012,CO,2012,807,CO-07,159468,123754,311397,51.21,39.74,11.47,100.0,0.0,counties + top of ticket
 co-regent-of-the-university-of-colorado-2016,CO,2016,801,CO-01,246181,115647,361831,68.04,31.96,36.08,100.0,0,counties + precinct votes
 co-regent-of-the-university-of-colorado-2016,CO,2016,802,CO-02,236667,191604,428257,55.26,44.74,10.52,43.4,0,counties + precinct votes
 co-regent-of-the-university-of-colorado-2016,CO,2016,803,CO-03,149060,190193,339271,43.94,56.06,-12.12,4.6,0,counties + precinct votes
@@ -1876,11 +1918,11 @@ co-treasurer-2026,CO,2026,805,CO-05,148815,149086,307210,48.44,48.53,-0.09,100.0
 co-treasurer-2026,CO,2026,806,CO-06,189187,98792,294915,64.15,33.5,30.65,100.0,0,counties + top of ticket
 co-treasurer-2026,CO,2026,807,CO-07,222465,140965,373103,59.63,37.78,21.84,72.8,0,counties + top of ticket
 co-treasurer-2026,CO,2026,808,CO-08,159446,117693,286010,55.75,41.15,14.6,100.0,0,counties + top of ticket
-ct-attorney-general-2014,CT,2014,901,CT-01,141770,72497,229527,61.77,31.59,30.18,100.0,0.0,counties + top of ticket
-ct-attorney-general-2014,CT,2014,902,CT-02,114916,88146,222160,51.73,39.68,12.05,27.6,0.0,counties + top of ticket
-ct-attorney-general-2014,CT,2014,903,CT-03,117997,70483,203760,57.91,34.59,23.32,100.0,0.0,counties + top of ticket
-ct-attorney-general-2014,CT,2014,904,CT-04,95728,85526,193176,49.55,44.27,5.28,100.0,0.0,counties + top of ticket
-ct-attorney-general-2014,CT,2014,905,CT-05,104983,90284,210112,49.97,42.97,7.0,100.0,0.0,counties + top of ticket
+ct-attorney-general-2014,CT,2014,901,CT-01,135314,76106,216177,62.59,35.21,27.39,100.0,0.0,counties + top of ticket
+ct-attorney-general-2014,CT,2014,902,CT-02,121397,93227,220798,54.98,42.22,12.76,27.2,0.0,counties + top of ticket
+ct-attorney-general-2014,CT,2014,903,CT-03,125205,74197,203836,61.42,36.4,25.02,100.0,0.0,counties + top of ticket
+ct-attorney-general-2014,CT,2014,904,CT-04,100627,89360,193178,52.09,46.26,5.83,100.0,0.0,counties + top of ticket
+ct-attorney-general-2014,CT,2014,905,CT-05,107682,94979,206466,52.15,46.0,6.15,100.0,0.0,counties + top of ticket
 ct-attorney-general-2018,CT,2018,901,CT-01,151544,116049,270859,55.95,42.84,13.1,100.0,0,counties + precinct votes
 ct-attorney-general-2018,CT,2018,902,CT-02,134666,148567,287190,46.89,51.73,-4.84,27.2,0,counties + precinct votes
 ct-attorney-general-2018,CT,2018,903,CT-03,145812,117869,266451,54.72,44.24,10.49,100.0,0,counties + precinct votes
@@ -1896,6 +1938,11 @@ ct-attorney-general-2026,CT,2026,902,CT-02,171070,114559,286109,59.79,40.04,19.7
 ct-attorney-general-2026,CT,2026,903,CT-03,161838,90140,251512,64.35,35.84,28.51,100.0,0,counties + top of ticket
 ct-attorney-general-2026,CT,2026,904,CT-04,156926,82802,239509,65.52,34.57,30.95,100.0,0,counties + top of ticket
 ct-attorney-general-2026,CT,2026,905,CT-05,145261,99873,246054,59.04,40.59,18.45,100.0,0,counties + top of ticket
+ct-comptroller-2014,CT,2014,901,CT-01,123013,83930,210054,58.56,39.96,18.61,11.3,0.0,counties + precinct votes
+ct-comptroller-2014,CT,2014,902,CT-02,109601,104589,218317,50.2,47.91,2.3,18.2,0.0,counties + precinct votes
+ct-comptroller-2014,CT,2014,903,CT-03,116185,81235,201828,57.57,40.25,17.32,100.0,0.0,counties + precinct votes
+ct-comptroller-2014,CT,2014,904,CT-04,89300,98841,191200,46.71,51.7,-4.99,100.0,0.0,counties + precinct votes
+ct-comptroller-2014,CT,2014,905,CT-05,100181,105157,208091,48.14,50.53,-2.39,73.0,0.0,counties + precinct votes
 ct-comptroller-2018,CT,2018,901,CT-01,160561,103785,269082,59.67,38.57,21.1,100.0,0,counties + precinct votes
 ct-comptroller-2018,CT,2018,902,CT-02,147295,131640,284953,51.69,46.2,5.49,27.1,0,counties + precinct votes
 ct-comptroller-2018,CT,2018,903,CT-03,151653,109671,265881,57.04,41.25,15.79,100.0,0,counties + precinct votes
@@ -1911,6 +1958,11 @@ ct-comptroller-2026,CT,2026,902,CT-02,171515,112795,284771,60.23,39.61,20.62,29.
 ct-comptroller-2026,CT,2026,903,CT-03,161501,89489,250399,64.5,35.74,28.76,100.0,0,counties + top of ticket
 ct-comptroller-2026,CT,2026,904,CT-04,152702,86268,239035,63.88,36.09,27.79,100.0,0,counties + top of ticket
 ct-comptroller-2026,CT,2026,905,CT-05,144234,100150,245123,58.84,40.86,17.98,100.0,0,counties + top of ticket
+ct-secretary-of-the-state-2014,CT,2014,901,CT-01,118694,90103,213393,55.62,42.22,13.4,11.3,0.0,counties + precinct votes
+ct-secretary-of-the-state-2014,CT,2014,902,CT-02,108553,109953,223698,48.53,49.15,-0.63,18.1,0.0,counties + precinct votes
+ct-secretary-of-the-state-2014,CT,2014,903,CT-03,113441,85533,205125,55.3,41.7,13.61,100.0,0.0,counties + precinct votes
+ct-secretary-of-the-state-2014,CT,2014,904,CT-04,94202,95363,193364,48.72,49.32,-0.6,100.0,0.0,counties + precinct votes
+ct-secretary-of-the-state-2014,CT,2014,905,CT-05,98653,108563,211516,46.64,51.33,-4.69,72.9,0.0,counties + precinct votes
 ct-secretary-of-the-state-2018,CT,2018,901,CT-01,163101,103982,271849,60.0,38.25,21.75,100.0,0,counties + precinct votes
 ct-secretary-of-the-state-2018,CT,2018,902,CT-02,151285,130186,287451,52.63,45.29,7.34,27.1,0,counties + precinct votes
 ct-secretary-of-the-state-2018,CT,2018,903,CT-03,155317,108101,267858,57.98,40.36,17.63,100.0,0,counties + precinct votes
@@ -1926,6 +1978,11 @@ ct-secretary-of-the-state-2026,CT,2026,902,CT-02,173188,111996,285659,60.63,39.2
 ct-secretary-of-the-state-2026,CT,2026,903,CT-03,161045,89635,250239,64.36,35.82,28.54,100.0,0,counties + top of ticket
 ct-secretary-of-the-state-2026,CT,2026,904,CT-04,157330,82246,239323,65.74,34.37,31.37,100.0,0,counties + top of ticket
 ct-secretary-of-the-state-2026,CT,2026,905,CT-05,145120,99483,245534,59.1,40.52,18.59,100.0,0,counties + top of ticket
+ct-treasurer-2014,CT,2014,901,CT-01,114360,99555,213945,53.45,46.53,6.92,11.3,0.0,counties + precinct votes
+ct-treasurer-2014,CT,2014,902,CT-02,109076,114928,223344,48.84,51.46,-2.62,18.2,0.0,counties + precinct votes
+ct-treasurer-2014,CT,2014,903,CT-03,116387,87185,205055,56.76,42.52,14.24,100.0,0.0,counties + precinct votes
+ct-treasurer-2014,CT,2014,904,CT-04,94083,99821,193956,48.51,51.47,-2.96,100.0,0.0,counties + precinct votes
+ct-treasurer-2014,CT,2014,905,CT-05,99276,112913,211403,46.96,53.41,-6.45,72.9,0.0,counties + precinct votes
 ct-treasurer-2018,CT,2018,901,CT-01,160804,105883,270027,59.55,39.21,20.34,100.0,0,counties + precinct votes
 ct-treasurer-2018,CT,2018,902,CT-02,147286,132727,284250,51.82,46.69,5.12,27.2,0,counties + precinct votes
 ct-treasurer-2018,CT,2018,903,CT-03,153592,108766,265146,57.93,41.02,16.91,100.0,0,counties + precinct votes
@@ -1953,7 +2010,7 @@ de-insurance-commissioner-2012,DE,2012,1001,DE-01,231912,139870,379553,61.1,36.8
 de-insurance-commissioner-2016,DE,2016,1001,DE-01,246428,169228,415656,59.29,40.71,18.57,0.0,0,statewide
 de-insurance-commissioner-2020,DE,2020,1001,DE-01,286743,195305,482048,59.48,40.52,18.97,0.0,0,statewide
 de-insurance-commissioner-2024,DE,2024,1001,DE-01,289336,204393,493729,58.6,41.4,17.2,0.0,0,statewide
-de-lieutenant-governor-2012,DE,2012,1001,DE-01,238959,143977,388141,61.56,37.09,24.47,0,0,statewide
+de-lieutenant-governor-2012,DE,2012,1001,DE-01,237466,143158,385788,61.55,37.11,24.45,0,0,statewide
 de-lieutenant-governor-2016,DE,2016,1001,DE-01,248141,169291,417432,59.44,40.56,18.89,0.0,0,statewide
 de-lieutenant-governor-2020,DE,2020,1001,DE-01,285638,197343,482981,59.14,40.86,18.28,0.0,0,statewide
 de-lieutenant-governor-2024,DE,2024,1001,DE-01,272828,221256,494084,55.22,44.78,10.44,0.0,0,statewide
@@ -1969,15 +2026,15 @@ fl-attorney-general-2014,FL,2014,1205,FL-05,104376,61335,169772,61.48,36.13,25.3
 fl-attorney-general-2014,FL,2014,1206,FL-06,90265,171502,270061,33.42,63.5,-30.08,0.0,0.0,counties + precinct votes
 fl-attorney-general-2014,FL,2014,1207,FL-07,92103,126345,226915,40.59,55.68,-15.09,0.0,0.0,counties + precinct votes
 fl-attorney-general-2014,FL,2014,1208,FL-08,94220,171439,275084,34.25,62.32,-28.07,0.0,0.0,counties + precinct votes
-fl-attorney-general-2014,FL,2014,1209,FL-09,75790,72590,152882,49.57,47.48,2.09,0.0,10.1,counties + precinct votes
-fl-attorney-general-2014,FL,2014,1210,FL-10,75811,114769,196918,38.5,58.28,-19.78,0.0,14.9,counties + precinct votes
+fl-attorney-general-2014,FL,2014,1209,FL-09,85440,82787,173233,49.32,47.79,1.53,0.0,0.0,counties + precinct votes
+fl-attorney-general-2014,FL,2014,1210,FL-10,89378,136604,233576,38.27,58.48,-20.22,0.0,0.0,counties + precinct votes
 fl-attorney-general-2014,FL,2014,1211,FL-11,86481,183892,278531,31.05,66.02,-34.97,33.7,0.0,counties + precinct votes
 fl-attorney-general-2014,FL,2014,1212,FL-12,91622,154551,253131,36.2,61.06,-24.86,36.9,0.0,counties + precinct votes
 fl-attorney-general-2014,FL,2014,1213,FL-13,111407,139005,259324,42.96,53.6,-10.64,100.0,0.0,counties + precinct votes
 fl-attorney-general-2014,FL,2014,1214,FL-14,110282,78943,203339,54.24,38.82,15.41,100.0,0.0,counties + precinct votes
-fl-attorney-general-2014,FL,2014,1215,FL-15,45512,71580,118451,38.42,60.43,-22.01,100.0,42.5,counties + precinct votes
+fl-attorney-general-2014,FL,2014,1215,FL-15,77226,129740,211532,36.51,61.33,-24.83,56.0,0.0,counties + precinct votes
 fl-attorney-general-2014,FL,2014,1216,FL-16,102217,163151,273674,37.35,59.62,-22.27,0.0,0.0,counties + precinct votes
-fl-attorney-general-2014,FL,2014,1217,FL-17,61725,123882,190374,32.42,65.07,-32.65,21.7,14.6,counties + precinct votes
+fl-attorney-general-2014,FL,2014,1217,FL-17,74308,150354,230683,32.21,65.18,-32.97,17.9,0.0,counties + precinct votes
 fl-attorney-general-2014,FL,2014,1218,FL-18,99861,143722,250015,39.94,57.49,-17.54,0.0,0.0,counties + precinct votes
 fl-attorney-general-2014,FL,2014,1219,FL-19,73884,165550,245401,30.11,67.46,-37.35,25.7,0.0,counties + precinct votes
 fl-attorney-general-2014,FL,2014,1220,FL-20,125345,31973,161077,77.82,19.85,57.97,70.0,0.0,counties + precinct votes
@@ -2079,15 +2136,15 @@ fl-chief-financial-officer-2014,FL,2014,1205,FL-05,103860,62573,166423,62.41,37.
 fl-chief-financial-officer-2014,FL,2014,1206,FL-06,91721,170041,261762,35.04,64.96,-29.92,0.0,0.0,counties + precinct votes
 fl-chief-financial-officer-2014,FL,2014,1207,FL-07,81832,137639,219471,37.29,62.71,-25.43,0.0,0.0,counties + precinct votes
 fl-chief-financial-officer-2014,FL,2014,1208,FL-08,92781,172251,265032,35.01,64.99,-29.99,0.0,0.0,counties + precinct votes
-fl-chief-financial-officer-2014,FL,2014,1209,FL-09,72843,74123,146966,49.56,50.44,-0.87,0.0,10.1,counties + precinct votes
-fl-chief-financial-officer-2014,FL,2014,1210,FL-10,68492,121681,190173,36.02,63.98,-27.97,0.0,14.9,counties + precinct votes
+fl-chief-financial-officer-2014,FL,2014,1209,FL-09,82716,84352,167068,49.51,50.49,-0.98,0.0,0.0,counties + precinct votes
+fl-chief-financial-officer-2014,FL,2014,1210,FL-10,82716,143678,226394,36.54,63.46,-26.93,0.0,0.0,counties + precinct votes
 fl-chief-financial-officer-2014,FL,2014,1211,FL-11,87786,183214,271356,32.35,67.52,-35.17,33.8,0.0,counties + precinct votes
 fl-chief-financial-officer-2014,FL,2014,1212,FL-12,83699,165959,244977,34.17,67.74,-33.58,36.5,0.0,counties + precinct votes
 fl-chief-financial-officer-2014,FL,2014,1213,FL-13,94672,153766,246027,38.48,62.5,-24.02,100.0,0.0,counties + precinct votes
 fl-chief-financial-officer-2014,FL,2014,1214,FL-14,98835,85275,196734,50.24,43.35,6.89,100.0,0.0,counties + precinct votes
-fl-chief-financial-officer-2014,FL,2014,1215,FL-15,41390,77166,115051,35.98,67.07,-31.1,100.0,42.5,counties + precinct votes
+fl-chief-financial-officer-2014,FL,2014,1215,FL-15,74020,136372,206887,35.78,65.92,-30.14,55.6,0.0,counties + precinct votes
 fl-chief-financial-officer-2014,FL,2014,1216,FL-16,98319,168311,266630,36.87,63.13,-26.25,0.0,0.0,counties + precinct votes
-fl-chief-financial-officer-2014,FL,2014,1217,FL-17,61454,124247,183673,33.46,67.65,-34.19,21.9,14.6,counties + precinct votes
+fl-chief-financial-officer-2014,FL,2014,1217,FL-17,74609,150909,223490,33.38,67.52,-34.14,18.0,0.0,counties + precinct votes
 fl-chief-financial-officer-2014,FL,2014,1218,FL-18,92415,152906,245321,37.67,62.33,-24.66,0.0,0.0,counties + precinct votes
 fl-chief-financial-officer-2014,FL,2014,1219,FL-19,71090,162813,233360,30.46,69.77,-39.31,26.4,0.0,counties + precinct votes
 fl-chief-financial-officer-2014,FL,2014,1220,FL-20,120445,34616,158505,75.99,21.84,54.15,70.0,0.0,counties + precinct votes
@@ -2189,15 +2246,15 @@ fl-commissioner-of-agriculture-2014,FL,2014,1205,FL-05,106208,60473,166946,63.62
 fl-commissioner-of-agriculture-2014,FL,2014,1206,FL-06,91027,170789,262186,34.72,65.14,-30.42,0.0,0.0,counties + precinct votes
 fl-commissioner-of-agriculture-2014,FL,2014,1207,FL-07,82153,138665,221271,37.13,62.67,-25.54,0.0,0.0,counties + precinct votes
 fl-commissioner-of-agriculture-2014,FL,2014,1208,FL-08,96664,171882,268921,35.95,63.92,-27.97,0.0,0.0,counties + precinct votes
-fl-commissioner-of-agriculture-2014,FL,2014,1209,FL-09,72552,77164,150006,48.37,51.44,-3.07,0.0,10.1,counties + precinct votes
-fl-commissioner-of-agriculture-2014,FL,2014,1210,FL-10,68867,123843,192867,35.71,64.21,-28.5,0.0,14.9,counties + precinct votes
+fl-commissioner-of-agriculture-2014,FL,2014,1209,FL-09,81745,88006,170041,48.07,51.76,-3.68,0.0,0.0,counties + precinct votes
+fl-commissioner-of-agriculture-2014,FL,2014,1210,FL-10,81080,147994,229231,35.37,64.56,-29.19,0.0,0.0,counties + precinct votes
 fl-commissioner-of-agriculture-2014,FL,2014,1211,FL-11,84763,187102,272591,31.1,68.64,-37.54,33.8,0.0,counties + precinct votes
 fl-commissioner-of-agriculture-2014,FL,2014,1212,FL-12,81691,170428,247519,33.0,68.85,-35.85,36.7,0.0,counties + precinct votes
 fl-commissioner-of-agriculture-2014,FL,2014,1213,FL-13,96452,157084,251458,38.36,62.47,-24.11,100.0,0.0,counties + precinct votes
 fl-commissioner-of-agriculture-2014,FL,2014,1214,FL-14,96537,87850,198416,48.65,44.28,4.38,100.0,0.0,counties + precinct votes
-fl-commissioner-of-agriculture-2014,FL,2014,1215,FL-15,39964,79553,115729,34.53,68.74,-34.21,100.0,42.5,counties + precinct votes
+fl-commissioner-of-agriculture-2014,FL,2014,1215,FL-15,66339,146095,208646,31.8,70.02,-38.23,55.5,0.0,counties + precinct votes
 fl-commissioner-of-agriculture-2014,FL,2014,1216,FL-16,97013,167425,264764,36.64,63.24,-26.59,0.0,0.0,counties + precinct votes
-fl-commissioner-of-agriculture-2014,FL,2014,1217,FL-17,59345,128361,185706,31.96,69.12,-37.16,21.8,14.6,counties + precinct votes
+fl-commissioner-of-agriculture-2014,FL,2014,1217,FL-17,69917,158016,225933,30.95,69.94,-38.99,17.9,0.0,counties + precinct votes
 fl-commissioner-of-agriculture-2014,FL,2014,1218,FL-18,98498,143736,242454,40.63,59.28,-18.66,0.0,0.0,counties + precinct votes
 fl-commissioner-of-agriculture-2014,FL,2014,1219,FL-19,75271,159831,234967,32.03,68.02,-35.99,25.7,0.0,counties + precinct votes
 fl-commissioner-of-agriculture-2014,FL,2014,1220,FL-20,122828,32435,157773,77.85,20.56,57.29,69.9,0.0,counties + precinct votes
@@ -2865,10 +2922,10 @@ ga-state-school-superintendent-2026,GA,2026,1311,GA-11,141148,188520,329676,42.8
 ga-state-school-superintendent-2026,GA,2026,1312,GA-12,129316,140348,269665,47.95,52.05,-4.09,3.8,0,counties + precinct votes
 ga-state-school-superintendent-2026,GA,2026,1313,GA-13,243137,66993,311084,78.16,21.54,56.62,87.6,0,counties + precinct votes
 ga-state-school-superintendent-2026,GA,2026,1314,GA-14,111267,175273,286538,38.83,61.17,-22.34,23.8,0,counties + precinct votes
-ia-attorney-general-2014,IA,2014,1901,IA-01,170821,113969,285035,59.93,39.98,19.95,0.0,0.0,counties + top of ticket
-ia-attorney-general-2014,IA,2014,1902,IA-02,154422,112723,267465,57.74,42.14,15.59,0.0,0.0,counties + top of ticket
-ia-attorney-general-2014,IA,2014,1903,IA-03,158680,118730,277868,57.11,42.73,14.38,0.0,0.0,counties + top of ticket
-ia-attorney-general-2014,IA,2014,1904,IA-04,132788,135624,268638,49.43,50.49,-1.06,0.0,0.0,counties + top of ticket
+ia-attorney-general-2014,IA,2014,1901,IA-01,170718,113864,284761,59.95,39.99,19.97,0.0,0.0,counties + top of ticket
+ia-attorney-general-2014,IA,2014,1902,IA-02,154316,112623,267185,57.76,42.15,15.6,0.0,0.0,counties + top of ticket
+ia-attorney-general-2014,IA,2014,1903,IA-03,160920,120484,281804,57.1,42.75,14.35,0.0,0.0,counties + top of ticket
+ia-attorney-general-2014,IA,2014,1904,IA-04,132650,135488,268286,49.44,50.5,-1.06,0.0,0.0,counties + top of ticket
 ia-attorney-general-2018,IA,2018,1901,IA-01,230726,63807,296287,77.87,21.54,56.34,0.0,0,counties + top of ticket
 ia-attorney-general-2018,IA,2018,1902,IA-02,210387,63203,275502,76.36,22.94,53.42,0.0,0,counties + top of ticket
 ia-attorney-general-2018,IA,2018,1903,IA-03,241455,72413,316517,76.29,22.88,53.41,0.0,0,counties + top of ticket
@@ -2881,10 +2938,10 @@ ia-attorney-general-2026,IA,2026,1901,IA-01,183005,158949,342291,53.46,46.44,7.0
 ia-attorney-general-2026,IA,2026,1902,IA-02,181636,161289,343249,52.92,46.99,5.93,0.0,0,counties + top of ticket
 ia-attorney-general-2026,IA,2026,1903,IA-03,193674,157911,352117,55.0,44.85,10.16,0.0,0,counties + top of ticket
 ia-attorney-general-2026,IA,2026,1904,IA-04,124862,179941,305099,40.93,58.98,-18.05,0.0,0,counties + top of ticket
-ia-auditor-of-state-2014,IA,2014,1901,IA-01,127162,146428,273940,46.42,53.45,-7.03,0.0,0.0,counties + top of ticket
-ia-auditor-of-state-2014,IA,2014,1902,IA-02,122833,136908,260081,47.23,52.64,-5.41,0.0,0.0,counties + top of ticket
-ia-auditor-of-state-2014,IA,2014,1903,IA-03,116357,152048,268935,43.27,56.54,-13.27,0.0,0.0,counties + top of ticket
-ia-auditor-of-state-2014,IA,2014,1904,IA-04,90173,168719,259149,34.8,65.11,-30.31,0.0,0.0,counties + top of ticket
+ia-auditor-of-state-2014,IA,2014,1901,IA-01,127047,146320,273640,46.43,53.47,-7.04,0.0,0.0,counties + top of ticket
+ia-auditor-of-state-2014,IA,2014,1902,IA-02,122726,136807,259801,47.24,52.66,-5.42,0.0,0.0,counties + top of ticket
+ia-auditor-of-state-2014,IA,2014,1903,IA-03,117758,154445,272657,43.19,56.64,-13.46,0.0,0.0,counties + top of ticket
+ia-auditor-of-state-2014,IA,2014,1904,IA-04,90052,168595,258824,34.79,65.14,-30.35,0.0,0.0,counties + top of ticket
 ia-auditor-of-state-2018,IA,2018,1901,IA-01,179939,139448,328240,54.82,42.48,12.34,0.0,0,counties + top of ticket
 ia-auditor-of-state-2018,IA,2018,1902,IA-02,166648,135190,310048,53.75,43.6,10.15,0.0,0,counties + top of ticket
 ia-auditor-of-state-2018,IA,2018,1903,IA-03,183436,157630,350551,52.33,44.97,7.36,0.0,0,counties + top of ticket
@@ -2897,10 +2954,10 @@ ia-auditor-of-state-2026,IA,2026,1901,IA-01,179872,160272,340453,52.83,47.08,5.7
 ia-auditor-of-state-2026,IA,2026,1902,IA-02,178024,163492,341832,52.08,47.83,4.25,0.0,0,counties + top of ticket
 ia-auditor-of-state-2026,IA,2026,1903,IA-03,188248,157115,345801,54.44,45.44,9.0,0.0,0,counties + top of ticket
 ia-auditor-of-state-2026,IA,2026,1904,IA-04,122554,179950,302783,40.48,59.43,-18.96,0.0,0,counties + top of ticket
-ia-secretary-of-agriculture-2014,IA,2014,1901,IA-01,102433,168006,280318,36.54,59.93,-23.39,0.0,0.0,counties + top of ticket
-ia-secretary-of-agriculture-2014,IA,2014,1902,IA-02,103687,150131,264428,39.21,56.78,-17.56,0.0,0.0,counties + top of ticket
-ia-secretary-of-agriculture-2014,IA,2014,1903,IA-03,96245,167497,274201,35.1,61.09,-25.99,0.0,0.0,counties + top of ticket
-ia-secretary-of-agriculture-2014,IA,2014,1904,IA-04,67844,190147,267283,25.38,71.14,-45.76,0.0,0.0,counties + top of ticket
+ia-secretary-of-agriculture-2014,IA,2014,1901,IA-01,102335,167900,279941,36.56,59.98,-23.42,0.0,0.0,counties + top of ticket
+ia-secretary-of-agriculture-2014,IA,2014,1902,IA-02,103572,150037,264052,39.22,56.82,-17.6,0.0,0.0,counties + top of ticket
+ia-secretary-of-agriculture-2014,IA,2014,1903,IA-03,97250,170291,277978,34.98,61.26,-26.28,0.0,0.0,counties + top of ticket
+ia-secretary-of-agriculture-2014,IA,2014,1904,IA-04,67712,190017,266837,25.38,71.21,-45.84,0.0,0.0,counties + top of ticket
 ia-secretary-of-agriculture-2018,IA,2018,1901,IA-01,160687,155705,327786,49.02,47.5,1.52,0.0,0,counties + top of ticket
 ia-secretary-of-agriculture-2018,IA,2018,1902,IA-02,154952,145625,309900,50.0,46.99,3.01,0.0,0,counties + top of ticket
 ia-secretary-of-agriculture-2018,IA,2018,1903,IA-03,172676,166001,349211,49.45,47.54,1.91,0.0,0,counties + top of ticket
@@ -2913,10 +2970,10 @@ ia-secretary-of-agriculture-2026,IA,2026,1901,IA-01,173372,168496,342139,50.67,4
 ia-secretary-of-agriculture-2026,IA,2026,1902,IA-02,164718,177533,342509,48.09,51.83,-3.74,0.0,0,counties + top of ticket
 ia-secretary-of-agriculture-2026,IA,2026,1903,IA-03,178925,165370,344676,51.91,47.98,3.93,0.0,0,counties + top of ticket
 ia-secretary-of-agriculture-2026,IA,2026,1904,IA-04,114245,191228,305707,37.37,62.55,-25.18,0.0,0,counties + top of ticket
-ia-secretary-of-state-2014,IA,2014,1901,IA-01,140759,130360,284173,49.53,45.87,3.66,0.0,0.0,counties + top of ticket
-ia-secretary-of-state-2014,IA,2014,1902,IA-02,129977,123149,266770,48.72,46.16,2.56,0.0,0.0,counties + top of ticket
-ia-secretary-of-state-2014,IA,2014,1903,IA-03,130871,130681,275758,47.46,47.39,0.07,0.0,0.0,counties + top of ticket
-ia-secretary-of-state-2014,IA,2014,1904,IA-04,107595,145085,265379,40.54,54.67,-14.13,0.0,0.0,counties + top of ticket
+ia-secretary-of-state-2014,IA,2014,1901,IA-01,140648,130251,283677,49.58,45.92,3.67,0.0,0.0,counties + top of ticket
+ia-secretary-of-state-2014,IA,2014,1902,IA-02,129866,123040,266282,48.77,46.21,2.56,0.0,0.0,counties + top of ticket
+ia-secretary-of-state-2014,IA,2014,1903,IA-03,132589,132680,279428,47.45,47.48,-0.03,0.0,0.0,counties + top of ticket
+ia-secretary-of-state-2014,IA,2014,1904,IA-04,107473,144963,264802,40.59,54.74,-14.16,0.0,0.0,counties + top of ticket
 ia-secretary-of-state-2018,IA,2018,1901,IA-01,151718,169672,330064,45.97,51.41,-5.44,0.0,0,counties + top of ticket
 ia-secretary-of-state-2018,IA,2018,1902,IA-02,150050,153919,311163,48.22,49.47,-1.24,0.0,0,counties + top of ticket
 ia-secretary-of-state-2018,IA,2018,1903,IA-03,169580,173866,352268,48.14,49.36,-1.22,0.0,0,counties + top of ticket
@@ -2929,10 +2986,10 @@ ia-secretary-of-state-2026,IA,2026,1901,IA-01,172653,170028,342972,50.34,49.57,0
 ia-secretary-of-state-2026,IA,2026,1902,IA-02,161997,182025,344309,47.05,52.87,-5.82,0.0,0,counties + top of ticket
 ia-secretary-of-state-2026,IA,2026,1903,IA-03,176204,172202,348804,50.52,49.37,1.15,0.0,0,counties + top of ticket
 ia-secretary-of-state-2026,IA,2026,1904,IA-04,117014,188267,305523,38.3,61.62,-23.32,0.0,0,counties + top of ticket
-ia-treasurer-of-state-2014,IA,2014,1901,IA-01,160868,110635,282381,56.97,39.18,17.79,0.0,0.0,counties + top of ticket
-ia-treasurer-of-state-2014,IA,2014,1902,IA-02,145250,110620,265781,54.65,41.62,13.03,0.0,0.0,counties + top of ticket
-ia-treasurer-of-state-2014,IA,2014,1903,IA-03,148239,118967,275887,53.73,43.12,10.61,0.0,0.0,counties + top of ticket
-ia-treasurer-of-state-2014,IA,2014,1904,IA-04,122585,136411,267141,45.89,51.06,-5.18,0.0,0.0,counties + top of ticket
+ia-treasurer-of-state-2014,IA,2014,1901,IA-01,160767,110529,282010,57.01,39.19,17.81,0.0,0.0,counties + top of ticket
+ia-treasurer-of-state-2014,IA,2014,1902,IA-02,145139,110514,265420,54.68,41.64,13.05,0.0,0.0,counties + top of ticket
+ia-treasurer-of-state-2014,IA,2014,1903,IA-03,150223,120807,279696,53.71,43.19,10.52,0.0,0.0,counties + top of ticket
+ia-treasurer-of-state-2014,IA,2014,1904,IA-04,122451,136276,266684,45.92,51.1,-5.18,0.0,0.0,counties + top of ticket
 ia-treasurer-of-state-2018,IA,2018,1901,IA-01,187708,131274,327854,57.25,40.04,17.21,0.0,0,counties + top of ticket
 ia-treasurer-of-state-2018,IA,2018,1902,IA-02,173201,129913,310470,55.79,41.84,13.94,0.0,0,counties + top of ticket
 ia-treasurer-of-state-2018,IA,2018,1903,IA-03,203701,138625,351124,58.01,39.48,18.53,0.0,0,counties + top of ticket
@@ -2953,6 +3010,8 @@ id-attorney-general-2022,ID,2022,1601,ID-01,95435,207120,311741,30.61,66.44,-35.
 id-attorney-general-2022,ID,2022,1602,ID-02,123970,160459,275243,45.04,58.3,-13.26,35.6,0,counties + top of ticket
 id-attorney-general-2026,ID,2026,1601,ID-01,129253,249206,378459,34.15,65.85,-31.7,28.8,0,counties + precinct votes
 id-attorney-general-2026,ID,2026,1602,ID-02,155290,173973,329263,47.16,52.84,-5.67,35.0,0,counties + precinct votes
+id-controller-2014,ID,2014,1601,ID-01,0,183799,183799,0.0,100.0,-100.0,30.6,0.0,counties + top of ticket
+id-controller-2014,ID,2014,1602,ID-02,0,158214,158214,0.0,100.0,-100.0,23.5,0.0,counties + top of ticket
 id-controller-2018,ID,2018,1601,ID-01,0,253215,253293,0.0,99.97,-99.97,28.6,0,counties + precinct votes
 id-controller-2018,ID,2018,1602,ID-02,0,211890,211812,0.0,100.04,-100.04,27.8,0,counties + precinct votes
 id-controller-2022,ID,2022,1601,ID-01,69632,225717,309417,22.5,72.95,-50.44,27.3,0,counties + top of ticket
@@ -3857,6 +3916,14 @@ ma-treasurer-and-receiver-general-2026,MA,2026,2506,MA-06,210437,123070,332226,6
 ma-treasurer-and-receiver-general-2026,MA,2026,2507,MA-07,177241,27408,207967,85.23,13.18,72.05,100.0,0,counties + top of ticket
 ma-treasurer-and-receiver-general-2026,MA,2026,2508,MA-08,193927,98803,292191,66.37,33.81,32.56,100.0,0,counties + top of ticket
 ma-treasurer-and-receiver-general-2026,MA,2026,2509,MA-09,207118,149735,357287,57.97,41.91,16.06,62.4,0,counties + top of ticket
+md-attorney-general-2014,MD,2014,2401,MD-01,80140,152236,242862,33.0,62.68,-29.69,0.0,0.0,counties + precinct votes
+md-attorney-general-2014,MD,2014,2402,MD-02,110978,77572,195998,56.62,39.58,17.04,7.8,0.0,counties + precinct votes
+md-attorney-general-2014,MD,2014,2403,MD-03,118620,88056,213854,55.47,41.18,14.29,17.7,0.0,counties + precinct votes
+md-attorney-general-2014,MD,2014,2404,MD-04,134515,50441,189308,71.06,26.64,44.41,0.0,0.0,counties + precinct votes
+md-attorney-general-2014,MD,2014,2405,MD-05,132078,83120,222555,59.35,37.35,22.0,0.0,0.0,counties + precinct votes
+md-attorney-general-2014,MD,2014,2406,MD-06,91331,89242,188974,48.33,47.22,1.11,19.6,0.0,counties + precinct votes
+md-attorney-general-2014,MD,2014,2407,MD-07,140333,54636,203549,68.94,26.84,42.1,40.4,0.0,counties + precinct votes
+md-attorney-general-2014,MD,2014,2408,MD-08,127851,86962,220169,58.07,39.5,18.57,18.1,0.0,counties + precinct votes
 md-attorney-general-2018,MD,2018,2401,MD-01,115012,184713,301698,38.12,61.22,-23.1,43.5,0,counties + precinct votes
 md-attorney-general-2018,MD,2018,2402,MD-02,171287,93218,262621,65.22,35.5,29.73,100.0,0,counties + precinct votes
 md-attorney-general-2018,MD,2018,2403,MD-03,201341,99278,301166,66.85,32.96,33.89,100.0,0,counties + precinct votes
@@ -3881,6 +3948,14 @@ md-attorney-general-2026,MD,2026,2405,MD-05,237996,90486,327791,72.61,27.6,45.0,
 md-attorney-general-2026,MD,2026,2406,MD-06,166592,110522,277453,60.04,39.83,20.21,28.5,0,counties + top of ticket
 md-attorney-general-2026,MD,2026,2407,MD-07,190749,32716,223759,85.25,14.62,70.63,100.0,0,counties + top of ticket
 md-attorney-general-2026,MD,2026,2408,MD-08,241545,46950,288722,83.66,16.26,67.4,100.0,0,counties + top of ticket
+md-comptroller-2014,MD,2014,2401,MD-01,116204,131569,248520,46.76,52.94,-6.18,0.0,0.0,counties + precinct votes
+md-comptroller-2014,MD,2014,2402,MD-02,130169,67966,197727,65.83,34.37,31.46,7.8,0.0,counties + precinct votes
+md-comptroller-2014,MD,2014,2403,MD-03,134769,80887,215403,62.57,37.55,25.01,17.7,0.0,counties + precinct votes
+md-comptroller-2014,MD,2014,2404,MD-04,143475,46560,190192,75.44,24.48,50.96,0.0,0.0,counties + precinct votes
+md-comptroller-2014,MD,2014,2405,MD-05,140705,83274,224725,62.61,37.06,25.56,0.0,0.0,counties + precinct votes
+md-comptroller-2014,MD,2014,2406,MD-06,103039,87251,191331,53.85,45.6,8.25,19.6,0.0,counties + precinct votes
+md-comptroller-2014,MD,2014,2407,MD-07,156293,48029,205305,76.13,23.39,52.73,40.3,0.0,counties + precinct votes
+md-comptroller-2014,MD,2014,2408,MD-08,136613,84573,220709,61.9,38.32,23.58,18.3,0.0,counties + precinct votes
 md-comptroller-2018,MD,2018,2401,MD-01,160922,132328,298036,53.99,44.4,9.59,43.3,0,counties + precinct votes
 md-comptroller-2018,MD,2018,2402,MD-02,195402,67178,258421,75.61,26.0,49.62,100.0,0,counties + precinct votes
 md-comptroller-2018,MD,2018,2403,MD-03,220009,76611,296853,74.11,25.81,48.31,100.0,0,counties + precinct votes
@@ -4116,7 +4191,7 @@ mo-attorney-general-2012,MO,2012,2904,MO-04,165765,138820,317832,52.15,43.68,8.4
 mo-attorney-general-2012,MO,2012,2905,MO-05,224614,96065,327095,68.67,29.37,39.3,89.5,0.0,counties + top of ticket
 mo-attorney-general-2012,MO,2012,2906,MO-06,163675,148693,329905,49.61,45.07,4.54,34.0,0.0,counties + top of ticket
 mo-attorney-general-2012,MO,2012,2907,MO-07,138233,166174,317632,43.52,52.32,-8.8,1.1,0.0,counties + top of ticket
-mo-attorney-general-2012,MO,2012,2908,MO-08,141359,143025,295243,47.88,48.44,-0.56,8.7,0.0,counties + top of ticket
+mo-attorney-general-2012,MO,2012,2908,MO-08,139340,141610,291655,47.78,48.55,-0.78,8.8,1.2,counties + top of ticket
 mo-attorney-general-2016,MO,2016,2901,MO-01,243336,71158,314447,77.39,22.63,54.76,59.3,0,counties + precinct votes
 mo-attorney-general-2016,MO,2016,2902,MO-02,169423,244228,413719,40.95,59.03,-18.08,100.0,0,counties + precinct votes
 mo-attorney-general-2016,MO,2016,2903,MO-03,123635,246869,370494,33.37,66.63,-33.26,51.6,0,counties + precinct votes
@@ -4148,7 +4223,7 @@ mo-auditor-2014,MO,2014,2904,MO-04,28189,124236,161826,17.42,76.77,-59.35,9.0,0.
 mo-auditor-2014,MO,2014,2905,MO-05,40751,75404,133270,30.58,56.58,-26.0,85.8,0.0,counties + top of ticket
 mo-auditor-2014,MO,2014,2906,MO-06,33376,123126,164422,20.3,74.88,-54.59,29.4,0.0,counties + top of ticket
 mo-auditor-2014,MO,2014,2907,MO-07,23426,124600,155318,15.08,80.22,-65.14,1.3,0.0,counties + top of ticket
-mo-auditor-2014,MO,2014,2908,MO-08,20838,114568,144738,14.4,79.16,-64.76,9.2,0.0,counties + top of ticket
+mo-auditor-2014,MO,2014,2908,MO-08,20630,113463,143293,14.4,79.18,-64.79,9.3,1.2,counties + top of ticket
 mo-auditor-2018,MO,2018,2901,MO-01,227143,38397,275085,82.57,13.96,68.61,58.7,0,counties + precinct votes
 mo-auditor-2018,MO,2018,2902,MO-02,202280,153848,371636,54.43,41.4,13.03,100.0,0,counties + precinct votes
 mo-auditor-2018,MO,2018,2903,MO-03,141466,159397,324072,43.65,49.19,-5.53,51.4,0,counties + precinct votes
@@ -4180,7 +4255,7 @@ mo-lieutenant-governor-2012,MO,2012,2904,MO-04,123553,176352,318813,38.75,55.32,
 mo-lieutenant-governor-2012,MO,2012,2905,MO-05,195086,117847,327744,59.52,35.96,23.57,89.5,0.0,counties + top of ticket
 mo-lieutenant-governor-2012,MO,2012,2906,MO-06,136047,178287,332381,40.93,53.64,-12.71,33.7,0.0,counties + top of ticket
 mo-lieutenant-governor-2012,MO,2012,2907,MO-07,104454,197823,319547,32.69,61.91,-29.22,1.1,0.0,counties + top of ticket
-mo-lieutenant-governor-2012,MO,2012,2908,MO-08,102917,181289,298393,34.49,60.76,-26.26,8.6,0.0,counties + top of ticket
+mo-lieutenant-governor-2012,MO,2012,2908,MO-08,101348,179457,294773,34.38,60.88,-26.5,8.7,1.2,counties + top of ticket
 mo-lieutenant-governor-2016,MO,2016,2901,MO-01,243323,58169,317292,76.69,18.33,58.35,59.2,0,counties + precinct votes
 mo-lieutenant-governor-2016,MO,2016,2902,MO-02,182904,217869,416497,43.91,52.31,-8.4,100.0,0,counties + precinct votes
 mo-lieutenant-governor-2016,MO,2016,2903,MO-03,136356,219413,373532,36.5,58.74,-22.24,51.6,0,counties + precinct votes
@@ -4212,7 +4287,7 @@ mo-secretary-of-state-2012,MO,2012,2904,MO-04,132135,168855,315330,41.9,53.55,-1
 mo-secretary-of-state-2012,MO,2012,2905,MO-05,207562,109562,326295,63.61,33.58,30.03,89.5,0.0,counties + top of ticket
 mo-secretary-of-state-2012,MO,2012,2906,MO-06,145761,167311,329130,44.29,50.83,-6.55,34.0,0.0,counties + top of ticket
 mo-secretary-of-state-2012,MO,2012,2907,MO-07,102055,203125,317675,32.13,63.94,-31.82,1.1,0.0,counties + top of ticket
-mo-secretary-of-state-2012,MO,2012,2908,MO-08,115377,167228,293918,39.25,56.9,-17.64,8.6,0.0,counties + top of ticket
+mo-secretary-of-state-2012,MO,2012,2908,MO-08,113762,165424,290346,39.18,56.97,-17.79,8.7,1.2,counties + top of ticket
 mo-secretary-of-state-2016,MO,2016,2901,MO-01,238744,67160,315971,75.56,21.26,54.3,59.1,0,counties + precinct votes
 mo-secretary-of-state-2016,MO,2016,2902,MO-02,163987,236896,414996,39.52,57.08,-17.57,100.0,0,counties + precinct votes
 mo-secretary-of-state-2016,MO,2016,2903,MO-03,116823,240874,373633,31.27,64.47,-33.2,51.6,0,counties + precinct votes
@@ -4244,7 +4319,7 @@ mo-treasurer-2012,MO,2012,2904,MO-04,138019,160011,313521,44.02,51.04,-7.01,8.9,
 mo-treasurer-2012,MO,2012,2905,MO-05,204334,108592,323812,63.1,33.54,29.57,89.5,0.0,counties + top of ticket
 mo-treasurer-2012,MO,2012,2906,MO-06,143212,166267,326813,43.82,50.88,-7.05,34.0,0.0,counties + top of ticket
 mo-treasurer-2012,MO,2012,2907,MO-07,110090,190086,314868,34.96,60.37,-25.41,1.1,0.0,counties + top of ticket
-mo-treasurer-2012,MO,2012,2908,MO-08,120430,159915,292330,41.2,54.7,-13.51,8.7,0.0,counties + top of ticket
+mo-treasurer-2012,MO,2012,2908,MO-08,118694,158263,288789,41.1,54.8,-13.7,8.8,1.2,counties + top of ticket
 mo-treasurer-2016,MO,2016,2901,MO-01,235987,65427,314606,75.01,20.8,54.21,59.2,0,counties + precinct votes
 mo-treasurer-2016,MO,2016,2902,MO-02,160068,237773,412515,38.8,57.64,-18.84,100.0,0,counties + precinct votes
 mo-treasurer-2016,MO,2016,2903,MO-03,117772,235692,368978,31.92,63.88,-31.96,51.5,0,counties + precinct votes
@@ -4269,8 +4344,8 @@ mo-treasurer-2024,MO,2024,2905,MO-05,190953,121507,327376,58.33,37.12,21.21,100.
 mo-treasurer-2024,MO,2024,2906,MO-06,107749,247161,371408,29.01,66.55,-37.54,18.1,0,counties + precinct votes
 mo-treasurer-2024,MO,2024,2907,MO-07,94868,259459,367682,25.8,70.57,-44.76,2.4,0,counties + precinct votes
 mo-treasurer-2024,MO,2024,2908,MO-08,78096,262396,355419,21.97,73.83,-51.85,22.9,0,counties + precinct votes
-ms-attorney-general-2015,MS,2015,2801,MS-01,95524,83646,179189,53.31,46.68,6.63,0.5,0.0,counties + top of ticket
-ms-attorney-general-2015,MS,2015,2802,MS-02,134849,51381,185334,72.76,27.72,45.04,31.4,0.0,counties + top of ticket
+ms-attorney-general-2015,MS,2015,2801,MS-01,95418,83523,178943,53.32,46.68,6.65,0.5,0.0,counties + top of ticket
+ms-attorney-general-2015,MS,2015,2802,MS-02,134844,51377,185325,72.76,27.72,45.04,31.4,0.0,counties + top of ticket
 ms-attorney-general-2015,MS,2015,2803,MS-03,102185,99883,203050,50.33,49.19,1.13,20.9,0.0,counties + top of ticket
 ms-attorney-general-2015,MS,2015,2804,MS-04,67581,87751,155299,43.52,56.5,-12.99,0.6,0.0,counties + top of ticket
 ms-attorney-general-2019,MS,2019,2801,MS-01,74549,144550,219060,34.03,65.99,-31.96,0.6,0,counties + top of ticket
@@ -4281,9 +4356,9 @@ ms-attorney-general-2023,MS,2023,2801,MS-01,65305,131443,196674,33.2,66.83,-33.6
 ms-attorney-general-2023,MS,2023,2802,MS-02,136092,84428,221563,61.42,38.11,23.32,30.9,0,counties + top of ticket
 ms-attorney-general-2023,MS,2023,2803,MS-03,85653,138824,223447,38.33,62.13,-23.8,23.4,0,counties + top of ticket
 ms-attorney-general-2023,MS,2023,2804,MS-04,52898,116175,169134,31.28,68.69,-37.41,10.3,0,counties + top of ticket
-ms-auditor-2015,MS,2015,2801,MS-01,50679,123904,176689,28.68,70.13,-41.44,0.5,0.0,counties + top of ticket
-ms-auditor-2015,MS,2015,2802,MS-02,96726,80957,182392,53.03,44.39,8.65,31.5,0.0,counties + top of ticket
-ms-auditor-2015,MS,2015,2803,MS-03,62861,139067,201605,31.18,68.98,-37.8,20.8,0.0,counties + top of ticket
+ms-auditor-2015,MS,2015,2801,MS-01,53548,120832,176450,30.35,68.48,-38.13,0.5,0.0,counties + top of ticket
+ms-auditor-2015,MS,2015,2802,MS-02,95614,82064,182383,52.42,45.0,7.43,31.5,0.0,counties + top of ticket
+ms-auditor-2015,MS,2015,2803,MS-03,65317,136611,201605,32.4,67.76,-35.36,20.8,0.0,counties + top of ticket
 ms-auditor-2015,MS,2015,2804,MS-04,37938,112965,154269,24.59,73.23,-48.63,0.6,0.0,counties + top of ticket
 ms-auditor-2019,MS,2019,2801,MS-01,0,171466,171204,0.0,100.15,-100.15,0.5,0,counties + top of ticket
 ms-auditor-2019,MS,2019,2802,MS-02,0,130769,138016,0.0,94.75,-94.75,30.9,0,counties + top of ticket
@@ -4293,10 +4368,10 @@ ms-auditor-2023,MS,2023,2801,MS-01,66896,129132,195955,34.14,65.9,-31.76,0.5,0,c
 ms-auditor-2023,MS,2023,2802,MS-02,132572,86657,221160,59.94,39.18,20.76,30.8,0,counties + top of ticket
 ms-auditor-2023,MS,2023,2803,MS-03,82923,142090,223082,37.17,63.69,-26.52,23.4,0,counties + top of ticket
 ms-auditor-2023,MS,2023,2804,MS-04,52027,116434,168534,30.87,69.09,-38.22,10.3,0,counties + top of ticket
-ms-commissioner-of-agriculture-and-commerce-2015,MS,2015,2801,MS-01,62920,122484,194529,32.34,62.96,-30.62,0.5,0.0,counties + top of ticket
-ms-commissioner-of-agriculture-and-commerce-2015,MS,2015,2802,MS-02,103096,77204,186861,55.17,41.32,13.86,30.6,0.0,counties + top of ticket
-ms-commissioner-of-agriculture-and-commerce-2015,MS,2015,2803,MS-03,63719,131993,201784,31.58,65.41,-33.84,20.8,0.0,counties + top of ticket
-ms-commissioner-of-agriculture-and-commerce-2015,MS,2015,2804,MS-04,37270,103850,144755,25.75,71.74,-45.99,0.6,7.5,counties + top of ticket
+ms-commissioner-of-agriculture-and-commerce-2015,MS,2015,2801,MS-01,58459,111851,174404,33.52,64.13,-30.61,0.5,0.0,counties + top of ticket
+ms-commissioner-of-agriculture-and-commerce-2015,MS,2015,2802,MS-02,99553,76090,182104,54.67,41.78,12.88,31.4,0.0,counties + top of ticket
+ms-commissioner-of-agriculture-and-commerce-2015,MS,2015,2803,MS-03,63719,137450,201747,31.58,68.13,-36.55,20.8,0.0,counties + top of ticket
+ms-commissioner-of-agriculture-and-commerce-2015,MS,2015,2804,MS-04,38853,111136,153830,25.26,72.25,-46.99,0.6,0.0,counties + top of ticket
 ms-commissioner-of-agriculture-and-commerce-2019,MS,2019,2801,MS-01,73428,142694,216076,33.98,66.04,-32.06,0.6,0,counties + top of ticket
 ms-commissioner-of-agriculture-and-commerce-2019,MS,2019,2802,MS-02,130948,79908,212358,61.66,37.63,24.03,32.9,0,counties + top of ticket
 ms-commissioner-of-agriculture-and-commerce-2019,MS,2019,2803,MS-03,93267,152377,244140,38.2,62.41,-24.21,23.3,0,counties + top of ticket
@@ -4305,10 +4380,10 @@ ms-commissioner-of-agriculture-and-commerce-2023,MS,2023,2801,MS-01,67333,128864
 ms-commissioner-of-agriculture-and-commerce-2023,MS,2023,2802,MS-02,136726,83300,221633,61.69,37.58,24.11,30.9,0,counties + top of ticket
 ms-commissioner-of-agriculture-and-commerce-2023,MS,2023,2803,MS-03,84257,140986,223645,37.67,63.04,-25.37,23.4,0,counties + top of ticket
 ms-commissioner-of-agriculture-and-commerce-2023,MS,2023,2804,MS-04,53856,114751,168662,31.93,68.04,-36.1,10.3,0,counties + top of ticket
-ms-commissioner-of-insurance-2015,MS,2015,2801,MS-01,0,166967,167153,0.0,99.89,-99.89,0.4,0.0,counties + top of ticket
-ms-commissioner-of-insurance-2015,MS,2015,2802,MS-02,0,131425,140795,0.0,93.34,-93.34,30.1,0.0,counties + top of ticket
-ms-commissioner-of-insurance-2015,MS,2015,2803,MS-03,0,171714,162450,0.0,105.7,-105.7,21.0,3.6,counties + top of ticket
-ms-commissioner-of-insurance-2015,MS,2015,2804,MS-04,0,127336,127972,0.0,99.5,-99.5,0.6,7.5,counties + top of ticket
+ms-commissioner-of-insurance-2015,MS,2015,2801,MS-01,0,149243,149243,0.0,100.0,-100.0,0.5,0.0,counties + top of ticket
+ms-commissioner-of-insurance-2015,MS,2015,2802,MS-02,0,128372,128372,0.0,100.0,-100.0,25.7,0.0,counties + top of ticket
+ms-commissioner-of-insurance-2015,MS,2015,2803,MS-03,0,178421,178421,0.0,100.0,-100.0,24.5,0.0,counties + top of ticket
+ms-commissioner-of-insurance-2015,MS,2015,2804,MS-04,0,135530,135530,0.0,100.0,-100.0,0.3,0.0,counties + top of ticket
 ms-commissioner-of-insurance-2019,MS,2019,2801,MS-01,66787,150225,216948,30.78,69.24,-38.46,0.6,0,counties + top of ticket
 ms-commissioner-of-insurance-2019,MS,2019,2802,MS-02,126053,85346,213343,59.08,40.0,19.08,32.8,0,counties + top of ticket
 ms-commissioner-of-insurance-2019,MS,2019,2803,MS-03,88720,157900,244680,36.26,64.53,-28.27,23.3,0,counties + top of ticket
@@ -4317,8 +4392,8 @@ ms-commissioner-of-insurance-2023,MS,2023,2801,MS-01,63391,132952,196245,32.3,67
 ms-commissioner-of-insurance-2023,MS,2023,2802,MS-02,132356,87189,221344,59.8,39.39,20.41,30.8,0,counties + top of ticket
 ms-commissioner-of-insurance-2023,MS,2023,2803,MS-03,81688,143483,223404,36.57,64.23,-27.66,23.4,0,counties + top of ticket
 ms-commissioner-of-insurance-2023,MS,2023,2804,MS-04,51779,116890,168735,30.69,69.27,-38.59,10.3,0,counties + top of ticket
-ms-lieutenant-governor-2015,MS,2015,2801,MS-01,54885,117088,177587,30.91,65.93,-35.03,0.5,0.0,counties + top of ticket
-ms-lieutenant-governor-2015,MS,2015,2802,MS-02,100104,75441,183900,54.43,41.02,13.41,31.4,0.0,counties + top of ticket
+ms-lieutenant-governor-2015,MS,2015,2801,MS-01,54828,116967,177338,30.92,65.96,-35.04,0.5,0.0,counties + top of ticket
+ms-lieutenant-governor-2015,MS,2015,2802,MS-02,100100,75437,183971,54.41,41.0,13.41,31.4,0.0,counties + top of ticket
 ms-lieutenant-governor-2015,MS,2015,2803,MS-03,65356,132455,202161,32.33,65.52,-33.19,20.9,0.0,counties + top of ticket
 ms-lieutenant-governor-2015,MS,2015,2804,MS-04,38653,108388,154570,25.01,70.12,-45.12,0.6,0.0,counties + top of ticket
 ms-lieutenant-governor-2019,MS,2019,2801,MS-01,73552,145171,218672,33.64,66.39,-32.75,0.6,0,counties + top of ticket
@@ -4341,10 +4416,10 @@ ms-secretary-of-state-2023,MS,2023,2801,MS-01,63999,132320,196231,32.61,67.43,-3
 ms-secretary-of-state-2023,MS,2023,2802,MS-02,132094,87531,221335,59.68,39.55,20.13,30.8,0,counties + top of ticket
 ms-secretary-of-state-2023,MS,2023,2803,MS-03,81868,143259,223437,36.64,64.12,-27.48,23.4,0,counties + top of ticket
 ms-secretary-of-state-2023,MS,2023,2804,MS-04,50106,118785,168959,29.66,70.3,-40.65,10.3,0,counties + top of ticket
-ms-treasurer-2015,MS,2015,2801,MS-01,28907,146668,182146,15.87,80.52,-64.65,0.4,0.0,counties + top of ticket
-ms-treasurer-2015,MS,2015,2802,MS-02,54170,101938,163364,33.16,62.4,-29.24,30.5,0.0,counties + top of ticket
-ms-treasurer-2015,MS,2015,2803,MS-03,33855,156770,184709,18.33,84.87,-66.55,20.6,0.0,counties + top of ticket
-ms-treasurer-2015,MS,2015,2804,MS-04,33702,113721,147618,22.83,77.04,-54.21,0.6,0.0,counties + top of ticket
+ms-treasurer-2015,MS,2015,2801,MS-01,27084,135409,162439,16.67,83.36,-66.69,0.5,0.0,counties + top of ticket
+ms-treasurer-2015,MS,2015,2802,MS-02,52323,101077,159342,32.84,63.43,-30.6,31.3,0.0,counties + top of ticket
+ms-treasurer-2015,MS,2015,2803,MS-03,33855,156770,184563,18.34,84.94,-66.6,20.6,0.0,counties + top of ticket
+ms-treasurer-2015,MS,2015,2804,MS-04,22616,123410,146200,15.47,84.41,-68.94,0.6,0.0,counties + top of ticket
 ms-treasurer-2019,MS,2019,2801,MS-01,67969,148871,216776,31.35,68.68,-37.32,0.6,0,counties + top of ticket
 ms-treasurer-2019,MS,2019,2802,MS-02,127165,83861,212900,59.73,39.39,20.34,32.8,0,counties + top of ticket
 ms-treasurer-2019,MS,2019,2803,MS-03,89405,157235,244775,36.53,64.24,-27.71,23.3,0,counties + top of ticket
@@ -4377,19 +4452,19 @@ mt-superintendent-of-public-instruction-2016,MT,2016,3001,MT-01,237590,253790,49
 mt-superintendent-of-public-instruction-2020,MT,2020,3001,MT-01,259886,310111,594199,43.74,52.19,-8.45,0.0,0,statewide
 mt-superintendent-of-public-instruction-2024,MT,2024,3001,MT-01,139724,172979,312698,44.68,55.32,-10.63,0.3,0,counties + top of ticket
 mt-superintendent-of-public-instruction-2024,MT,2024,3002,MT-02,99156,175381,274542,36.12,63.88,-27.76,0.7,0,counties + top of ticket
-nc-attorney-general-2012,NC,2012,3701,NC-01,301041,0,254693,118.2,0.0,118.2,78.6,0.0,counties + top of ticket
-nc-attorney-general-2012,NC,2012,3702,NC-02,178638,0,192463,92.82,0.0,92.82,80.5,0.0,counties + top of ticket
-nc-attorney-general-2012,NC,2012,3703,NC-03,179238,0,183452,97.7,0.0,97.7,61.3,0.0,counties + top of ticket
-nc-attorney-general-2012,NC,2012,3704,NC-04,306312,0,255639,119.82,0.0,119.82,100.0,0.0,counties + top of ticket
-nc-attorney-general-2012,NC,2012,3705,NC-05,199025,0,204366,97.39,0.0,97.39,67.9,0.0,counties + top of ticket
-nc-attorney-general-2012,NC,2012,3706,NC-06,204642,0,243512,84.04,0.0,84.04,70.7,0.0,counties + top of ticket
-nc-attorney-general-2012,NC,2012,3707,NC-07,193441,0,208481,92.79,0.0,92.79,36.5,0.0,counties + top of ticket
-nc-attorney-general-2012,NC,2012,3708,NC-08,181660,0,186105,97.61,0.0,97.61,70.3,0.0,counties + top of ticket
-nc-attorney-general-2012,NC,2012,3709,NC-09,197899,0,245496,80.61,0.0,80.61,100.0,0.0,counties + top of ticket
-nc-attorney-general-2012,NC,2012,3710,NC-10,193954,0,189713,102.24,0.0,102.24,41.0,0.0,counties + top of ticket
-nc-attorney-general-2012,NC,2012,3711,NC-11,182009,0,188023,96.8,0.0,96.8,18.5,0.0,counties + top of ticket
-nc-attorney-general-2012,NC,2012,3712,NC-12,297673,0,211728,140.59,0.0,140.59,100.0,0.0,counties + top of ticket
-nc-attorney-general-2012,NC,2012,3713,NC-13,213409,0,265270,80.45,0.0,80.45,100.0,0.0,counties + top of ticket
+nc-attorney-general-2012,NC,2012,3701,NC-01,301041,0,301041,100.0,0.0,100.0,81.9,0.0,counties + top of ticket
+nc-attorney-general-2012,NC,2012,3702,NC-02,178638,0,178638,100.0,0.0,100.0,79.0,0.0,counties + top of ticket
+nc-attorney-general-2012,NC,2012,3703,NC-03,179238,0,179238,100.0,0.0,100.0,60.4,0.0,counties + top of ticket
+nc-attorney-general-2012,NC,2012,3704,NC-04,306312,0,306312,100.0,0.0,100.0,100.0,0.0,counties + top of ticket
+nc-attorney-general-2012,NC,2012,3705,NC-05,199025,0,199025,100.0,0.0,100.0,67.1,0.0,counties + top of ticket
+nc-attorney-general-2012,NC,2012,3706,NC-06,204642,0,204642,100.0,0.0,100.0,65.2,0.0,counties + top of ticket
+nc-attorney-general-2012,NC,2012,3707,NC-07,193441,0,193441,100.0,0.0,100.0,31.5,0.0,counties + top of ticket
+nc-attorney-general-2012,NC,2012,3708,NC-08,181660,0,181660,100.0,0.0,100.0,69.6,0.0,counties + top of ticket
+nc-attorney-general-2012,NC,2012,3709,NC-09,197899,0,197899,100.0,0.0,100.0,100.0,0.0,counties + top of ticket
+nc-attorney-general-2012,NC,2012,3710,NC-10,193954,0,193954,100.0,0.0,100.0,42.3,0.0,counties + top of ticket
+nc-attorney-general-2012,NC,2012,3711,NC-11,182009,0,182009,100.0,0.0,100.0,15.8,0.0,counties + top of ticket
+nc-attorney-general-2012,NC,2012,3712,NC-12,297673,0,297673,100.0,0.0,100.0,100.0,0.0,counties + top of ticket
+nc-attorney-general-2012,NC,2012,3713,NC-13,213409,0,213409,100.0,0.0,100.0,100.0,0.0,counties + top of ticket
 nc-attorney-general-2016,NC,2016,3701,NC-01,243139,105934,348931,69.68,30.36,39.32,55.5,0,counties + precinct votes
 nc-attorney-general-2016,NC,2016,3702,NC-02,181599,209601,391297,46.41,53.57,-7.16,68.9,0,counties + precinct votes
 nc-attorney-general-2016,NC,2016,3703,NC-03,127808,190403,318274,40.16,59.82,-19.67,14.0,0,counties + precinct votes
@@ -4862,11 +4937,11 @@ nd-attorney-general-2014,ND,2014,3801,ND-01,63255,181678,245328,25.78,74.06,-48.
 nd-attorney-general-2018,ND,2018,3801,ND-01,102869,215633,319217,32.23,67.55,-35.33,0.0,0,statewide
 nd-attorney-general-2022,ND,2022,3801,ND-01,67609,166517,234702,28.81,70.95,-42.14,0.0,0,statewide
 nd-attorney-general-2026,ND,2026,3801,ND-01,83925,148603,233054,36.01,63.76,-27.75,0.0,0,statewide
-nd-auditor-2012,ND,2012,3801,ND-01,112802,188860,302178,37.33,62.5,-25.17,0,0,statewide
+nd-auditor-2012,ND,2012,3801,ND-01,112803,188859,302177,37.33,62.5,-25.17,0,0,statewide
 nd-auditor-2016,ND,2016,3801,ND-01,70818,236751,307569,23.03,76.97,-53.95,0.0,0,statewide
 nd-auditor-2020,ND,2020,3801,ND-01,111243,234293,346115,32.14,67.69,-35.55,0.0,0,statewide
 nd-auditor-2024,ND,2024,3801,ND-01,108962,241270,350993,31.04,68.74,-37.7,0.0,0,statewide
-nd-insurance-commissioner-2012,ND,2012,3801,ND-01,111100,192029,303614,36.59,63.25,-26.66,0,0,statewide
+nd-insurance-commissioner-2012,ND,2012,3801,ND-01,111099,192031,303613,36.59,63.25,-26.66,0,0,statewide
 nd-insurance-commissioner-2016,ND,2016,3801,ND-01,85696,206067,319405,26.83,64.52,-37.69,0.0,0,statewide
 nd-insurance-commissioner-2020,ND,2020,3801,ND-01,0,295095,301908,0.0,97.74,-97.74,0.0,0,statewide
 nd-insurance-commissioner-2024,ND,2024,3801,ND-01,0,302532,307946,0.0,98.24,-98.24,0.0,0,statewide
@@ -4874,7 +4949,7 @@ nd-public-service-commission-seat-1-2014-special,ND,2014,3801,ND-01,80319,156596
 nd-public-service-commission-seat-1-2016,ND,2016,3801,ND-01,72028,218961,317902,22.66,68.88,-46.22,0.0,0,statewide
 nd-public-service-commission-seat-1-2022,ND,2022,3801,ND-01,66196,165183,231690,28.57,71.29,-42.72,0.0,0,statewide
 nd-public-service-commission-seat-1-2026-special,ND,2026,3801,ND-01,87901,142278,230568,38.12,61.71,-23.58,0.0,0,statewide
-nd-public-service-commission-seat-2-2012,ND,2012,3801,ND-01,123978,164591,302100,41.04,54.48,-13.44,0,0,statewide
+nd-public-service-commission-seat-2-2012,ND,2012,3801,ND-01,121939,162319,297604,40.97,54.54,-13.57,0,0,statewide
 nd-public-service-commission-seat-2-2018,ND,2018,3801,ND-01,118122,190792,309564,38.16,61.63,-23.47,0.0,0,statewide
 nd-public-service-commission-seat-2-2024,ND,2024,3801,ND-01,104133,242962,347800,29.94,69.86,-39.92,0.0,0,statewide
 nd-public-service-commission-seat-3-2014,ND,2014,3801,ND-01,83557,154409,238336,35.06,64.79,-29.73,0,0,statewide
@@ -4890,7 +4965,7 @@ nd-tax-commissioner-2014,ND,2014,3801,ND-01,87516,135329,238427,36.71,56.76,-20.
 nd-tax-commissioner-2018,ND,2018,3801,ND-01,128806,183283,312773,41.18,58.6,-17.42,0.0,0,statewide
 nd-tax-commissioner-2022,ND,2022,3801,ND-01,0,191278,195090,0.0,98.05,-98.05,0.0,0,statewide
 nd-tax-commissioner-2026,ND,2026,3801,ND-01,82619,145806,228719,36.12,63.75,-27.63,0.0,0,statewide
-nd-treasurer-2012,ND,2012,3801,ND-01,101792,197044,299308,34.01,65.83,-31.82,0,0,statewide
+nd-treasurer-2012,ND,2012,3801,ND-01,101795,197041,299306,34.01,65.83,-31.82,0,0,statewide
 nd-treasurer-2016,ND,2016,3801,ND-01,95191,204733,324753,29.31,63.04,-33.73,0.0,0,statewide
 nd-treasurer-2020,ND,2020,3801,ND-01,117790,227583,346906,33.95,65.6,-31.65,0.0,0,statewide
 nd-treasurer-2024,ND,2024,3801,ND-01,0,303730,309682,0.0,98.08,-98.08,0.0,0,statewide
@@ -5069,10 +5144,10 @@ nv-secretary-of-state-2026,NV,2026,3201,NV-01,146387,85457,240346,60.91,35.56,25
 nv-secretary-of-state-2026,NV,2026,3202,NV-02,162179,148300,325330,49.85,45.58,4.27,10.4,0,counties + top of ticket
 nv-secretary-of-state-2026,NV,2026,3203,NV-03,163853,101837,275822,59.41,36.92,22.48,100.0,0,counties + top of ticket
 nv-secretary-of-state-2026,NV,2026,3204,NV-04,149832,91139,248526,60.29,36.67,23.62,90.5,0,counties + top of ticket
-nv-treasurer-2014,NV,2014,3201,NV-01,42126,32230,79503,52.99,40.54,12.45,0.0,0.0,counties + precinct votes
-nv-treasurer-2014,NV,2014,3202,NV-02,64181,100874,180503,35.56,55.88,-20.33,0.0,0.0,counties + precinct votes
-nv-treasurer-2014,NV,2014,3203,NV-03,58356,76581,142991,40.81,53.56,-12.75,0.0,0.0,counties + precinct votes
-nv-treasurer-2014,NV,2014,3204,NV-04,56367,63770,128890,43.73,49.48,-5.74,0.0,0.0,counties + precinct votes
+nv-treasurer-2014,NV,2014,3201,NV-01,42410,32375,79952,53.04,40.49,12.55,0.0,0.0,counties + precinct votes
+nv-treasurer-2014,NV,2014,3202,NV-02,65515,103478,184822,35.45,55.99,-20.54,0.0,0.0,counties + precinct votes
+nv-treasurer-2014,NV,2014,3203,NV-03,58750,76926,143799,40.86,53.5,-12.64,0.0,0.0,counties + precinct votes
+nv-treasurer-2014,NV,2014,3204,NV-04,56930,64428,130224,43.72,49.47,-5.76,0.0,0.0,counties + precinct votes
 nv-treasurer-2018,NV,2018,3201,NV-01,92387,51951,152621,60.53,34.04,26.49,100.0,0,counties + precinct votes
 nv-treasurer-2018,NV,2018,3202,NV-02,115211,156175,288565,39.93,54.12,-14.2,5.8,0,counties + precinct votes
 nv-treasurer-2018,NV,2018,3203,NV-03,136049,137829,287217,47.37,47.99,-0.62,100.0,0,counties + precinct votes
@@ -5085,33 +5160,33 @@ nv-treasurer-2026,NV,2026,3201,NV-01,142113,92300,239200,59.41,38.59,20.82,100.0
 nv-treasurer-2026,NV,2026,3202,NV-02,152637,164017,323863,47.13,50.64,-3.51,10.4,0,counties + top of ticket
 nv-treasurer-2026,NV,2026,3203,NV-03,159068,109992,274508,57.95,40.07,17.88,100.0,0,counties + top of ticket
 nv-treasurer-2026,NV,2026,3204,NV-04,145344,98089,247363,58.76,39.65,19.1,90.5,0,counties + top of ticket
-ny-attorney-general-2014,NY,2014,3601,NY-01,73419,83174,168028,43.69,49.5,-5.81,100.0,0.0,counties + top of ticket
-ny-attorney-general-2014,NY,2014,3602,NY-02,71071,74569,155563,45.69,47.93,-2.25,100.0,0.0,counties + top of ticket
-ny-attorney-general-2014,NY,2014,3603,NY-03,75485,82964,168031,44.92,49.37,-4.45,100.0,0.0,counties + top of ticket
-ny-attorney-general-2014,NY,2014,3604,NY-04,89949,77587,176725,50.9,43.9,7.0,100.0,0.0,counties + top of ticket
-ny-attorney-general-2014,NY,2014,3605,NY-05,75164,8969,91522,82.13,9.8,72.33,100.0,0.0,counties + top of ticket
-ny-attorney-general-2014,NY,2014,3606,NY-06,47190,23700,76124,61.99,31.13,30.86,100.0,0.0,counties + top of ticket
-ny-attorney-general-2014,NY,2014,3607,NY-07,62887,6608,76400,82.31,8.65,73.66,100.0,0.0,counties + top of ticket
-ny-attorney-general-2014,NY,2014,3608,NY-08,82698,8295,98102,84.3,8.46,75.84,100.0,0.0,counties + top of ticket
-ny-attorney-general-2014,NY,2014,3609,NY-09,80561,11057,99832,80.7,11.08,69.62,100.0,0.0,counties + top of ticket
-ny-attorney-general-2014,NY,2014,3610,NY-10,70685,21257,103048,68.59,20.63,47.97,100.0,0.0,counties + top of ticket
-ny-attorney-general-2014,NY,2014,3611,NY-11,53925,44506,106185,50.78,41.91,8.87,23.5,0.0,counties + top of ticket
-ny-attorney-general-2014,NY,2014,3612,NY-12,83104,22100,115113,72.19,19.2,52.99,100.0,0.0,counties + top of ticket
-ny-attorney-general-2014,NY,2014,3613,NY-13,87184,4196,98172,88.81,4.27,84.53,100.0,0.0,counties + top of ticket
-ny-attorney-general-2014,NY,2014,3614,NY-14,49931,13021,67695,73.76,19.23,54.52,100.0,0.0,counties + top of ticket
-ny-attorney-general-2014,NY,2014,3615,NY-15,59244,2286,67366,87.94,3.39,84.55,100.0,0.0,counties + top of ticket
-ny-attorney-general-2014,NY,2014,3616,NY-16,90378,39107,141145,64.03,27.71,36.33,100.0,0.0,counties + top of ticket
-ny-attorney-general-2014,NY,2014,3617,NY-17,94095,69191,175909,53.49,39.33,14.16,56.8,0.0,counties + top of ticket
-ny-attorney-general-2014,NY,2014,3618,NY-18,84586,83236,185189,45.68,44.95,0.73,35.6,0.0,counties + top of ticket
-ny-attorney-general-2014,NY,2014,3619,NY-19,89824,101375,208075,43.17,48.72,-5.55,28.5,0.0,counties + top of ticket
-ny-attorney-general-2014,NY,2014,3620,NY-20,102580,92002,212706,48.23,43.25,4.97,36.7,0.0,counties + top of ticket
-ny-attorney-general-2014,NY,2014,3621,NY-21,68370,94287,181107,37.75,52.06,-14.31,15.9,0.0,counties + top of ticket
-ny-attorney-general-2014,NY,2014,3622,NY-22,64070,95898,175779,36.45,54.56,-18.11,45.8,0.0,counties + top of ticket
-ny-attorney-general-2014,NY,2014,3623,NY-23,69900,102040,190202,36.75,53.65,-16.9,11.7,0.0,counties + top of ticket
-ny-attorney-general-2014,NY,2014,3624,NY-24,84183,102408,202983,41.47,50.45,-8.98,9.0,0.0,counties + top of ticket
-ny-attorney-general-2014,NY,2014,3625,NY-25,92119,90365,197408,46.66,45.78,0.89,100.0,0.0,counties + top of ticket
-ny-attorney-general-2014,NY,2014,3626,NY-26,97393,63616,180942,53.83,35.16,18.67,100.0,0.0,counties + top of ticket
-ny-attorney-general-2014,NY,2014,3627,NY-27,69961,121176,206670,33.85,58.63,-24.78,72.5,0.0,counties + top of ticket
+ny-attorney-general-2014,NY,2014,3601,NY-01,73419,83174,160056,45.87,51.97,-6.09,100.0,0.0,counties + top of ticket
+ny-attorney-general-2014,NY,2014,3602,NY-02,71071,74569,148767,47.77,50.12,-2.35,100.0,0.0,counties + top of ticket
+ny-attorney-general-2014,NY,2014,3603,NY-03,75485,82964,161057,46.87,51.51,-4.64,100.0,0.0,counties + top of ticket
+ny-attorney-general-2014,NY,2014,3604,NY-04,89949,77587,170466,52.77,45.51,7.25,100.0,0.0,counties + top of ticket
+ny-attorney-general-2014,NY,2014,3605,NY-05,75164,8969,87220,86.18,10.28,75.89,100.0,0.0,counties + top of ticket
+ny-attorney-general-2014,NY,2014,3606,NY-06,47190,23700,72374,65.2,32.75,32.46,100.0,0.0,counties + top of ticket
+ny-attorney-general-2014,NY,2014,3607,NY-07,62887,6608,72171,87.14,9.16,77.98,100.0,0.0,counties + top of ticket
+ny-attorney-general-2014,NY,2014,3608,NY-08,82698,8295,92375,89.52,8.98,80.54,100.0,0.0,counties + top of ticket
+ny-attorney-general-2014,NY,2014,3609,NY-09,80561,11057,93959,85.74,11.77,73.97,100.0,0.0,counties + top of ticket
+ny-attorney-general-2014,NY,2014,3610,NY-10,70685,21257,98261,71.94,21.63,50.3,100.0,0.0,counties + top of ticket
+ny-attorney-general-2014,NY,2014,3611,NY-11,53925,44506,101674,53.04,43.77,9.26,23.1,0.0,counties + top of ticket
+ny-attorney-general-2014,NY,2014,3612,NY-12,83104,22100,109940,75.59,20.1,55.49,100.0,0.0,counties + top of ticket
+ny-attorney-general-2014,NY,2014,3613,NY-13,87184,4196,93782,92.96,4.47,88.49,100.0,0.0,counties + top of ticket
+ny-attorney-general-2014,NY,2014,3614,NY-14,49931,13021,64253,77.71,20.27,57.44,100.0,0.0,counties + top of ticket
+ny-attorney-general-2014,NY,2014,3615,NY-15,59244,2286,63747,92.94,3.59,89.35,100.0,0.0,counties + top of ticket
+ny-attorney-general-2014,NY,2014,3616,NY-16,90378,39107,133029,67.94,29.4,38.54,100.0,0.0,counties + top of ticket
+ny-attorney-general-2014,NY,2014,3617,NY-17,94095,69191,165829,56.74,41.72,15.02,56.7,0.0,counties + top of ticket
+ny-attorney-general-2014,NY,2014,3618,NY-18,84586,83236,172744,48.97,48.18,0.78,36.4,0.0,counties + top of ticket
+ny-attorney-general-2014,NY,2014,3619,NY-19,89824,101375,197792,45.41,51.25,-5.84,28.6,0.0,counties + top of ticket
+ny-attorney-general-2014,NY,2014,3620,NY-20,102580,92002,202068,50.77,45.53,5.23,36.8,0.0,counties + top of ticket
+ny-attorney-general-2014,NY,2014,3621,NY-21,68370,94287,167742,40.76,56.21,-15.45,16.4,0.0,counties + top of ticket
+ny-attorney-general-2014,NY,2014,3622,NY-22,64070,95898,164976,38.84,58.13,-19.29,45.6,0.0,counties + top of ticket
+ny-attorney-general-2014,NY,2014,3623,NY-23,69900,102040,178212,39.22,57.26,-18.03,11.8,0.0,counties + top of ticket
+ny-attorney-general-2014,NY,2014,3624,NY-24,84183,102408,193101,43.6,53.03,-9.44,8.9,0.0,counties + top of ticket
+ny-attorney-general-2014,NY,2014,3625,NY-25,92119,90365,188581,48.85,47.92,0.93,100.0,0.0,counties + top of ticket
+ny-attorney-general-2014,NY,2014,3626,NY-26,97393,63616,168289,57.87,37.8,20.07,100.0,0.0,counties + top of ticket
+ny-attorney-general-2014,NY,2014,3627,NY-27,69961,121176,193071,36.24,62.76,-26.53,72.3,0.0,counties + top of ticket
 ny-attorney-general-2018,NY,2018,3601,NY-01,129925,129328,263990,49.22,48.99,0.23,100.0,0,counties + top of ticket
 ny-attorney-general-2018,NY,2018,3602,NY-02,119382,113996,237142,50.34,48.07,2.27,100.0,0,counties + top of ticket
 ny-attorney-general-2018,NY,2018,3603,NY-03,148203,111568,264393,56.05,42.2,13.86,100.0,0,counties + top of ticket
@@ -5191,6 +5266,33 @@ ny-attorney-general-2026,NY,2026,3623,NY-23,122489,179405,302243,40.53,59.36,-18
 ny-attorney-general-2026,NY,2026,3624,NY-24,113128,175771,289009,39.14,60.82,-21.68,41.1,0,counties + top of ticket
 ny-attorney-general-2026,NY,2026,3625,NY-25,175170,113061,288428,60.73,39.2,21.53,3.1,0,counties + top of ticket
 ny-attorney-general-2026,NY,2026,3626,NY-26,160288,99135,259457,61.78,38.21,23.57,100.0,0,counties + top of ticket
+ny-comptroller-2014,NY,2014,3601,NY-01,79724,76137,160225,49.76,47.52,2.24,100.0,0.0,counties + top of ticket
+ny-comptroller-2014,NY,2014,3602,NY-02,77585,67722,149126,52.03,45.41,6.61,100.0,0.0,counties + top of ticket
+ny-comptroller-2014,NY,2014,3603,NY-03,81875,75685,161462,50.71,46.87,3.83,100.0,0.0,counties + top of ticket
+ny-comptroller-2014,NY,2014,3604,NY-04,99811,69538,171380,58.24,40.58,17.66,100.0,0.0,counties + top of ticket
+ny-comptroller-2014,NY,2014,3605,NY-05,75856,8596,86900,87.29,9.89,77.4,100.0,0.0,counties + top of ticket
+ny-comptroller-2014,NY,2014,3606,NY-06,46872,23584,71979,65.12,32.77,32.35,100.0,0.0,counties + top of ticket
+ny-comptroller-2014,NY,2014,3607,NY-07,61571,6792,71555,86.05,9.49,76.56,100.0,0.0,counties + top of ticket
+ny-comptroller-2014,NY,2014,3608,NY-08,80880,8585,91642,88.26,9.37,78.89,100.0,0.0,counties + top of ticket
+ny-comptroller-2014,NY,2014,3609,NY-09,78750,11561,93202,84.49,12.4,72.09,100.0,0.0,counties + top of ticket
+ny-comptroller-2014,NY,2014,3610,NY-10,68941,21560,97029,71.05,22.22,48.83,100.0,0.0,counties + top of ticket
+ny-comptroller-2014,NY,2014,3611,NY-11,51604,46245,101094,51.05,45.74,5.3,23.0,0.0,counties + top of ticket
+ny-comptroller-2014,NY,2014,3612,NY-12,81235,21950,108585,74.81,20.21,54.6,100.0,0.0,counties + top of ticket
+ny-comptroller-2014,NY,2014,3613,NY-13,85305,4170,92575,92.15,4.5,87.64,100.0,0.0,counties + top of ticket
+ny-comptroller-2014,NY,2014,3614,NY-14,49647,13010,63836,77.77,20.38,57.39,100.0,0.0,counties + top of ticket
+ny-comptroller-2014,NY,2014,3615,NY-15,59023,2295,63213,93.37,3.63,89.74,100.0,0.0,counties + top of ticket
+ny-comptroller-2014,NY,2014,3616,NY-16,91690,37445,132509,69.2,28.26,40.94,100.0,0.0,counties + top of ticket
+ny-comptroller-2014,NY,2014,3617,NY-17,97573,64725,165318,59.02,39.15,19.87,56.8,0.0,counties + top of ticket
+ny-comptroller-2014,NY,2014,3618,NY-18,87891,78295,172052,51.08,45.51,5.58,36.4,0.0,counties + top of ticket
+ny-comptroller-2014,NY,2014,3619,NY-19,101772,86622,197775,51.46,43.8,7.66,28.6,0.0,counties + top of ticket
+ny-comptroller-2014,NY,2014,3620,NY-20,126868,69698,203991,62.19,34.17,28.03,36.6,0.0,counties + top of ticket
+ny-comptroller-2014,NY,2014,3621,NY-21,89270,71656,168135,53.09,42.62,10.48,16.3,0.0,counties + top of ticket
+ny-comptroller-2014,NY,2014,3622,NY-22,80472,76486,164219,49.0,46.58,2.43,45.4,0.0,counties + top of ticket
+ny-comptroller-2014,NY,2014,3623,NY-23,83204,87234,178159,46.7,48.96,-2.26,11.9,0.0,counties + top of ticket
+ny-comptroller-2014,NY,2014,3624,NY-24,98354,89145,194968,50.45,45.72,4.72,8.8,0.0,counties + top of ticket
+ny-comptroller-2014,NY,2014,3625,NY-25,102484,80231,189331,54.13,42.38,11.75,100.0,0.0,counties + top of ticket
+ny-comptroller-2014,NY,2014,3626,NY-26,112314,52283,169051,66.44,30.93,35.51,100.0,0.0,counties + top of ticket
+ny-comptroller-2014,NY,2014,3627,NY-27,82486,103393,194075,42.5,53.27,-10.77,72.4,0.0,counties + top of ticket
 ny-comptroller-2018,NY,2018,3601,NY-01,143509,118984,266529,53.84,44.64,9.2,100.0,0,counties + top of ticket
 ny-comptroller-2018,NY,2018,3602,NY-02,131509,104522,239309,54.95,43.68,11.28,100.0,0,counties + top of ticket
 ny-comptroller-2018,NY,2018,3603,NY-03,160750,102880,266459,60.33,38.61,21.72,100.0,0,counties + top of ticket
@@ -5934,30 +6036,32 @@ pa-treasurer-2024,PA,2024,4214,PA-14,129779,268044,408240,31.79,65.66,-33.87,52.
 pa-treasurer-2024,PA,2024,4215,PA-15,109953,269285,389156,28.25,69.2,-40.94,11.0,0,counties + precinct votes
 pa-treasurer-2024,PA,2024,4216,PA-16,145843,251824,408627,35.69,61.63,-25.94,2.5,0,counties + precinct votes
 pa-treasurer-2024,PA,2024,4217,PA-17,220049,215065,447018,49.23,48.11,1.11,79.1,0,counties + precinct votes
-ri-attorney-general-2014,RI,2014,4401,RI-01,88378,55832,144492,61.16,38.64,22.52,0.0,0.0,counties + precinct votes
-ri-attorney-general-2014,RI,2014,4402,RI-02,89564,78572,168434,53.17,46.65,6.53,0.0,0.0,counties + precinct votes
+ri-attorney-general-2014,RI,2014,4401,RI-01,88396,55846,144524,61.16,38.64,22.52,0.0,0.0,counties + precinct votes
+ri-attorney-general-2014,RI,2014,4402,RI-02,89581,78598,168477,53.17,46.65,6.52,0.0,0.0,counties + precinct votes
 ri-attorney-general-2018,RI,2018,4401,RI-01,131697,27118,160262,82.18,16.92,65.26,69.0,0,counties + precinct votes
 ri-attorney-general-2018,RI,2018,4402,RI-02,142653,38556,183419,77.77,21.02,56.75,38.8,0,counties + precinct votes
 ri-attorney-general-2022,RI,2022,4401,RI-01,101916,52854,154981,65.76,34.1,31.66,66.3,0,counties + precinct votes
 ri-attorney-general-2022,RI,2022,4402,RI-02,115150,82617,198016,58.15,41.72,16.43,36.5,0,counties + precinct votes
 ri-attorney-general-2026,RI,2026,4401,RI-01,113696,46630,160769,70.72,29.0,41.72,67.8,0,counties + top of ticket
 ri-attorney-general-2026,RI,2026,4402,RI-02,120506,71234,192209,62.7,37.06,25.63,37.8,0,counties + top of ticket
+ri-general-treasurer-2014,RI,2014,4401,RI-01,88160,56745,146274,60.27,38.79,21.48,69.4,0.0,counties + top of ticket
+ri-general-treasurer-2014,RI,2014,4402,RI-02,87737,74678,161634,54.28,46.2,8.08,37.6,0.0,counties + top of ticket
 ri-general-treasurer-2018,RI,2018,4401,RI-01,117589,51473,169301,69.46,30.4,39.05,68.4,0,counties + precinct votes
 ri-general-treasurer-2018,RI,2018,4402,RI-02,119986,76471,196757,60.98,38.87,22.12,38.6,0,counties + precinct votes
 ri-general-treasurer-2022,RI,2022,4401,RI-01,90951,62941,154157,59.0,40.83,18.17,66.4,0,counties + precinct votes
 ri-general-treasurer-2022,RI,2022,4402,RI-02,99824,96893,197007,50.67,49.18,1.49,36.5,0,counties + precinct votes
 ri-general-treasurer-2026,RI,2026,4401,RI-01,111561,47885,159916,69.76,29.94,39.82,67.8,0,counties + top of ticket
 ri-general-treasurer-2026,RI,2026,4402,RI-02,117536,73459,191244,61.46,38.41,23.05,37.8,0,counties + top of ticket
-ri-lieutenant-governor-2014,RI,2014,4401,RI-01,83902,44366,144200,58.18,30.77,27.42,0.0,0.0,counties + precinct votes
-ri-lieutenant-governor-2014,RI,2014,4402,RI-02,85138,60912,167185,50.92,36.43,14.49,0.0,0.0,counties + precinct votes
+ri-lieutenant-governor-2014,RI,2014,4401,RI-01,83921,44376,144232,58.18,30.77,27.42,0.0,0.0,counties + precinct votes
+ri-lieutenant-governor-2014,RI,2014,4402,RI-02,85153,60929,167225,50.92,36.44,14.49,0.0,0.0,counties + precinct votes
 ri-lieutenant-governor-2018,RI,2018,4401,RI-01,112623,41979,169521,66.44,24.76,41.67,68.7,0,counties + precinct votes
 ri-lieutenant-governor-2018,RI,2018,4402,RI-02,113905,64526,196631,57.93,32.82,25.11,38.8,0,counties + precinct votes
 ri-lieutenant-governor-2022,RI,2022,4401,RI-01,86857,59477,155143,55.99,38.34,17.65,66.4,0,counties + precinct votes
 ri-lieutenant-governor-2022,RI,2022,4402,RI-02,94052,92981,198339,47.42,46.88,0.54,36.5,0,counties + precinct votes
 ri-lieutenant-governor-2026,RI,2026,4401,RI-01,103710,57266,162543,63.8,35.23,28.57,67.8,0,counties + top of ticket
 ri-lieutenant-governor-2026,RI,2026,4402,RI-02,107916,86619,194036,55.62,44.64,10.98,37.8,0,counties + top of ticket
-ri-secretary-of-state-2014,RI,2014,4401,RI-01,92012,50422,142791,64.44,35.31,29.13,0.0,0.0,counties + precinct votes
-ri-secretary-of-state-2014,RI,2014,4402,RI-02,94846,71008,166267,57.04,42.71,14.34,0.0,0.0,counties + precinct votes
+ri-secretary-of-state-2014,RI,2014,4401,RI-01,92031,50435,142823,64.44,35.31,29.12,0.0,0.0,counties + precinct votes
+ri-secretary-of-state-2014,RI,2014,4402,RI-02,94863,71031,166307,57.04,42.71,14.33,0.0,0.0,counties + precinct votes
 ri-secretary-of-state-2018,RI,2018,4401,RI-01,123323,47530,169800,72.63,27.99,44.64,68.5,0,counties + top of ticket
 ri-secretary-of-state-2018,RI,2018,4402,RI-02,123953,71763,197309,62.82,36.37,26.45,38.8,0,counties + top of ticket
 ri-secretary-of-state-2022,RI,2022,4401,RI-01,98907,55048,154181,64.15,35.7,28.45,66.3,0,counties + precinct votes
@@ -6104,13 +6208,13 @@ sc-superintendent-of-education-2026,SC,2026,4504,SC-04,131495,149278,283205,46.4
 sc-superintendent-of-education-2026,SC,2026,4505,SC-05,133749,150575,286643,46.66,52.53,-5.87,16.7,0,counties + precinct votes
 sc-superintendent-of-education-2026,SC,2026,4506,SC-06,176938,81238,260747,67.86,31.16,36.7,82.6,0,counties + precinct votes
 sc-superintendent-of-education-2026,SC,2026,4507,SC-07,129631,171229,303133,42.76,56.49,-13.72,14.9,0,counties + precinct votes
-sc-treasurer-2014,SC,2014,4501,SC-01,0,134960,125634,0.0,107.42,-107.42,100.0,0.0,counties + top of ticket
-sc-treasurer-2014,SC,2014,4502,SC-02,0,148240,136133,0.0,108.89,-108.89,26.2,0.0,counties + top of ticket
-sc-treasurer-2014,SC,2014,4503,SC-03,0,131361,132942,0.0,98.81,-98.81,9.9,0.0,counties + top of ticket
-sc-treasurer-2014,SC,2014,4504,SC-04,0,135878,137218,0.0,99.02,-99.02,100.0,0.0,counties + top of ticket
-sc-treasurer-2014,SC,2014,4505,SC-05,0,124527,123267,0.0,101.02,-101.02,18.3,0.0,counties + top of ticket
-sc-treasurer-2014,SC,2014,4506,SC-06,0,67210,97499,0.0,68.93,-68.93,77.1,0.0,counties + top of ticket
-sc-treasurer-2014,SC,2014,4507,SC-07,0,115350,115652,0.0,99.74,-99.74,17.3,0.0,counties + top of ticket
+sc-treasurer-2014,SC,2014,4501,SC-01,0,134960,136801,0.0,98.65,-98.65,100.0,0.0,counties + top of ticket
+sc-treasurer-2014,SC,2014,4502,SC-02,0,148240,150583,0.0,98.44,-98.44,33.3,0.0,counties + top of ticket
+sc-treasurer-2014,SC,2014,4503,SC-03,0,131361,132453,0.0,99.18,-99.18,9.6,0.0,counties + top of ticket
+sc-treasurer-2014,SC,2014,4504,SC-04,0,135878,137294,0.0,98.97,-98.97,100.0,0.0,counties + top of ticket
+sc-treasurer-2014,SC,2014,4505,SC-05,0,124527,125781,0.0,99.0,-99.0,19.9,0.0,counties + top of ticket
+sc-treasurer-2014,SC,2014,4506,SC-06,0,67210,69095,0.0,97.27,-97.27,67.7,0.0,counties + top of ticket
+sc-treasurer-2014,SC,2014,4507,SC-07,0,115350,116338,0.0,99.15,-99.15,17.8,0.0,counties + top of ticket
 sc-treasurer-2018,SC,2018,4501,SC-01,122877,154588,282540,43.49,54.71,-11.22,100.0,0,counties + precinct votes
 sc-treasurer-2018,SC,2018,4502,SC-02,103283,148617,256209,40.31,58.01,-17.69,35.3,0,counties + precinct votes
 sc-treasurer-2018,SC,2018,4503,SC-03,67959,154112,225448,30.14,68.36,-38.21,10.7,0,counties + precinct votes
@@ -6144,7 +6248,7 @@ sd-commissioner-of-school-and-public-lands-2014,SD,2014,4601,SD-01,53174,174817,
 sd-commissioner-of-school-and-public-lands-2018,SD,2018,4601,SD-01,116588,193194,309782,37.64,62.36,-24.73,0.0,0,statewide
 sd-commissioner-of-school-and-public-lands-2022,SD,2022,4601,SD-01,107518,215742,323260,33.26,66.74,-33.48,0.0,0,statewide
 sd-commissioner-of-school-and-public-lands-2026,SD,2026,4601,SD-01,111022,179746,290768,38.18,61.82,-23.64,0.0,0,statewide
-sd-public-utilities-commission-seat-1-2012-special,SD,2012,4601,SD-01,106981,218128,325109,32.91,67.09,-34.19,0,0,statewide
+sd-public-utilities-commission-seat-1-2012-special,SD,2012,4601,SD-01,111448,226588,338036,32.97,67.03,-34.06,0,0,statewide
 sd-public-utilities-commission-seat-1-2016,SD,2016,4601,SD-01,87841,268927,356768,24.62,75.38,-50.76,0.0,0,statewide
 sd-public-utilities-commission-seat-1-2022,SD,2022,4601,SD-01,103384,227167,330551,31.28,68.72,-37.45,0.0,0,statewide
 sd-public-utilities-commission-seat-2-2012,SD,2012,4601,SD-01,140443,187383,347522,40.41,53.92,-13.51,0,0,statewide
@@ -6166,7 +6270,7 @@ tx-attorney-general-2014,TX,2014,4802,TX-02,51422,94745,150271,34.22,63.05,-28.8
 tx-attorney-general-2014,TX,2014,4803,TX-03,51805,109054,165325,31.34,65.96,-34.63,0.0,0.0,counties + precinct votes
 tx-attorney-general-2014,TX,2014,4804,TX-04,33329,104563,140928,23.65,74.2,-50.55,4.4,0.0,counties + precinct votes
 tx-attorney-general-2014,TX,2014,4805,TX-05,39577,83368,125916,31.43,66.21,-34.78,0.0,0.0,counties + precinct votes
-tx-attorney-general-2014,TX,2014,4806,TX-06,96674,94312,198326,48.74,47.55,1.19,0.0,0.0,counties + precinct votes
+tx-attorney-general-2014,TX,2014,4806,TX-06,58250,88893,151221,38.52,58.78,-20.26,0.0,0.0,counties + precinct votes
 tx-attorney-general-2014,TX,2014,4807,TX-07,53216,86705,143686,37.04,60.34,-23.31,0.0,0.0,counties + precinct votes
 tx-attorney-general-2014,TX,2014,4808,TX-08,30052,119607,153046,19.64,78.15,-58.52,0.0,0.0,counties + precinct votes
 tx-attorney-general-2014,TX,2014,4809,TX-09,73814,23077,99008,74.55,23.31,51.25,0.0,0.0,counties + precinct votes
@@ -6176,14 +6280,14 @@ tx-attorney-general-2014,TX,2014,4812,TX-12,48247,104956,158086,30.52,66.39,-35.
 tx-attorney-general-2014,TX,2014,4813,TX-13,20915,107061,130934,15.97,81.77,-65.79,0.0,0.0,counties + precinct votes
 tx-attorney-general-2014,TX,2014,4814,TX-14,55526,87348,146211,37.98,59.74,-21.76,0.0,0.0,counties + precinct votes
 tx-attorney-general-2014,TX,2014,4815,TX-15,46408,39162,89008,52.14,44.0,8.14,0.0,0.0,counties + precinct votes
-tx-attorney-general-2014,TX,2014,4816,TX-16,6763,22310,29070,23.26,76.75,-53.48,0.0,0.0,counties + precinct votes
+tx-attorney-general-2014,TX,2014,4816,TX-16,40963,27468,72103,56.81,38.1,18.72,0.0,0.0,counties + precinct votes
 tx-attorney-general-2014,TX,2014,4817,TX-17,46330,81595,132771,34.89,61.46,-26.56,0.0,0.0,counties + precinct votes
 tx-attorney-general-2014,TX,2014,4818,TX-18,78229,25544,106459,73.48,23.99,49.49,0.0,0.0,counties + precinct votes
 tx-attorney-general-2014,TX,2014,4819,TX-19,22777,91152,116867,19.49,78.0,-58.51,0.0,0.0,counties + precinct votes
 tx-attorney-general-2014,TX,2014,4820,TX-20,55862,43593,103908,53.76,41.95,11.81,0.0,0.0,counties + precinct votes
 tx-attorney-general-2014,TX,2014,4821,TX-21,77453,122017,209020,37.06,58.38,-21.32,5.3,0.0,counties + precinct votes
 tx-attorney-general-2014,TX,2014,4822,TX-22,50666,97572,151865,33.36,64.25,-30.89,0.0,0.0,counties + precinct votes
-tx-attorney-general-2014,TX,2014,4823,TX-23,43914,61825,110244,39.83,56.08,-16.25,0.0,0.0,counties + precinct votes
+tx-attorney-general-2014,TX,2014,4823,TX-23,48138,62086,114316,42.11,54.31,-12.2,0.0,0.0,counties + precinct votes
 tx-attorney-general-2014,TX,2014,4824,TX-24,50298,89828,144540,34.8,62.15,-27.35,0.0,0.0,counties + precinct votes
 tx-attorney-general-2014,TX,2014,4825,TX-25,66529,102658,177236,37.54,57.92,-20.38,7.7,0.0,counties + precinct votes
 tx-attorney-general-2014,TX,2014,4826,TX-26,45080,107912,158629,28.42,68.03,-39.61,0.0,0.0,counties + precinct votes
@@ -6314,7 +6418,7 @@ tx-commissioner-of-agriculture-2014,TX,2014,4802,TX-02,46599,95619,148099,31.46,
 tx-commissioner-of-agriculture-2014,TX,2014,4803,TX-03,47166,107990,162128,29.09,66.61,-37.52,0.0,0.0,counties + precinct votes
 tx-commissioner-of-agriculture-2014,TX,2014,4804,TX-04,32419,101606,139080,23.31,73.06,-49.75,4.4,0.0,counties + precinct votes
 tx-commissioner-of-agriculture-2014,TX,2014,4805,TX-05,37987,81595,124362,30.55,65.61,-35.07,0.0,0.0,counties + precinct votes
-tx-commissioner-of-agriculture-2014,TX,2014,4806,TX-06,94153,91300,195867,48.07,46.61,1.46,0.0,0.0,counties + precinct votes
+tx-commissioner-of-agriculture-2014,TX,2014,4806,TX-06,56826,86622,149531,38.0,57.93,-19.93,0.0,0.0,counties + precinct votes
 tx-commissioner-of-agriculture-2014,TX,2014,4807,TX-07,46292,89713,141288,32.76,63.5,-30.73,0.0,0.0,counties + precinct votes
 tx-commissioner-of-agriculture-2014,TX,2014,4808,TX-08,28128,118226,151956,18.51,77.8,-59.29,0.0,0.0,counties + precinct votes
 tx-commissioner-of-agriculture-2014,TX,2014,4809,TX-09,72661,23031,98462,73.8,23.39,50.41,0.0,0.0,counties + precinct votes
@@ -6324,14 +6428,14 @@ tx-commissioner-of-agriculture-2014,TX,2014,4812,TX-12,46469,102703,156319,29.73
 tx-commissioner-of-agriculture-2014,TX,2014,4813,TX-13,20454,104233,129523,15.79,80.47,-64.68,0.0,0.0,counties + precinct votes
 tx-commissioner-of-agriculture-2014,TX,2014,4814,TX-14,54558,84879,144625,37.72,58.69,-20.97,0.0,0.0,counties + precinct votes
 tx-commissioner-of-agriculture-2014,TX,2014,4815,TX-15,46005,37861,88206,52.16,42.92,9.23,0.0,0.0,counties + precinct votes
-tx-commissioner-of-agriculture-2014,TX,2014,4816,TX-16,6583,21720,28740,22.91,75.57,-52.67,0.0,0.0,counties + precinct votes
+tx-commissioner-of-agriculture-2014,TX,2014,4816,TX-16,39746,26173,71037,55.95,36.84,19.11,0.0,0.0,counties + precinct votes
 tx-commissioner-of-agriculture-2014,TX,2014,4817,TX-17,44265,80293,131130,33.76,61.23,-27.48,0.0,0.0,counties + precinct votes
 tx-commissioner-of-agriculture-2014,TX,2014,4818,TX-18,76212,25554,105354,72.34,24.26,48.08,0.0,0.0,counties + precinct votes
 tx-commissioner-of-agriculture-2014,TX,2014,4819,TX-19,22023,89272,115754,19.03,77.12,-58.1,0.0,0.0,counties + precinct votes
 tx-commissioner-of-agriculture-2014,TX,2014,4820,TX-20,54711,41925,102533,53.36,40.89,12.47,0.0,0.0,counties + precinct votes
 tx-commissioner-of-agriculture-2014,TX,2014,4821,TX-21,70755,120488,205198,34.48,58.72,-24.24,5.4,0.0,counties + precinct votes
 tx-commissioner-of-agriculture-2014,TX,2014,4822,TX-22,48232,96869,150332,32.08,64.44,-32.35,0.0,0.0,counties + precinct votes
-tx-commissioner-of-agriculture-2014,TX,2014,4823,TX-23,42671,59888,108566,39.3,55.16,-15.86,0.0,0.0,counties + precinct votes
+tx-commissioner-of-agriculture-2014,TX,2014,4823,TX-23,46835,60113,112605,41.59,53.38,-11.79,0.0,0.0,counties + precinct votes
 tx-commissioner-of-agriculture-2014,TX,2014,4824,TX-24,46488,89319,142393,32.65,62.73,-30.08,0.0,0.0,counties + precinct votes
 tx-commissioner-of-agriculture-2014,TX,2014,4825,TX-25,63506,100153,174969,36.3,57.24,-20.94,7.7,0.0,counties + precinct votes
 tx-commissioner-of-agriculture-2014,TX,2014,4826,TX-26,42068,105963,156621,26.86,67.66,-40.8,0.0,0.0,counties + precinct votes
@@ -6462,7 +6566,7 @@ tx-commissioner-of-the-general-land-office-2014,TX,2014,4802,TX-02,45731,98552,1
 tx-commissioner-of-the-general-land-office-2014,TX,2014,4803,TX-03,46079,111702,164156,28.07,68.05,-39.98,0.0,0.0,counties + precinct votes
 tx-commissioner-of-the-general-land-office-2014,TX,2014,4804,TX-04,30502,105618,140949,21.64,74.93,-53.29,4.4,0.0,counties + precinct votes
 tx-commissioner-of-the-general-land-office-2014,TX,2014,4805,TX-05,36655,84754,125681,29.17,67.44,-38.27,0.0,0.0,counties + precinct votes
-tx-commissioner-of-the-general-land-office-2014,TX,2014,4806,TX-06,94480,95983,199131,47.45,48.2,-0.75,0.0,0.0,counties + precinct votes
+tx-commissioner-of-the-general-land-office-2014,TX,2014,4806,TX-06,54929,90766,151140,36.34,60.05,-23.71,0.0,0.0,counties + precinct votes
 tx-commissioner-of-the-general-land-office-2014,TX,2014,4807,TX-07,45083,93425,143101,31.5,65.29,-33.78,0.0,0.0,counties + precinct votes
 tx-commissioner-of-the-general-land-office-2014,TX,2014,4808,TX-08,26861,120695,152846,17.57,78.97,-61.39,0.0,0.0,counties + precinct votes
 tx-commissioner-of-the-general-land-office-2014,TX,2014,4809,TX-09,72300,24246,99034,73.01,24.48,48.52,0.0,0.0,counties + precinct votes
@@ -6472,14 +6576,14 @@ tx-commissioner-of-the-general-land-office-2014,TX,2014,4812,TX-12,44095,107490,
 tx-commissioner-of-the-general-land-office-2014,TX,2014,4813,TX-13,18823,107156,130803,14.39,81.92,-67.53,0.0,0.0,counties + precinct votes
 tx-commissioner-of-the-general-land-office-2014,TX,2014,4814,TX-14,52839,88703,146225,36.14,60.66,-24.53,0.0,0.0,counties + precinct votes
 tx-commissioner-of-the-general-land-office-2014,TX,2014,4815,TX-15,43214,42588,89426,48.32,47.62,0.7,0.0,0.0,counties + precinct votes
-tx-commissioner-of-the-general-land-office-2014,TX,2014,4816,TX-16,6144,22693,29064,21.14,78.08,-56.94,0.0,0.0,counties + precinct votes
+tx-commissioner-of-the-general-land-office-2014,TX,2014,4816,TX-16,41344,27660,72916,56.7,37.93,18.77,0.0,0.0,counties + precinct votes
 tx-commissioner-of-the-general-land-office-2014,TX,2014,4817,TX-17,43396,83188,132463,32.76,62.8,-30.04,0.0,0.0,counties + precinct votes
 tx-commissioner-of-the-general-land-office-2014,TX,2014,4818,TX-18,75874,27011,105997,71.58,25.48,46.1,0.0,0.0,counties + precinct votes
 tx-commissioner-of-the-general-land-office-2014,TX,2014,4819,TX-19,20021,92605,116896,17.13,79.22,-62.09,0.0,0.0,counties + precinct votes
 tx-commissioner-of-the-general-land-office-2014,TX,2014,4820,TX-20,51996,46722,104030,49.98,44.91,5.07,0.0,0.0,counties + precinct votes
 tx-commissioner-of-the-general-land-office-2014,TX,2014,4821,TX-21,69421,127592,208505,33.29,61.19,-27.9,5.3,0.0,counties + precinct votes
 tx-commissioner-of-the-general-land-office-2014,TX,2014,4822,TX-22,47196,99531,151608,31.13,65.65,-34.52,0.0,0.0,counties + precinct votes
-tx-commissioner-of-the-general-land-office-2014,TX,2014,4823,TX-23,40648,65123,111201,36.55,58.56,-22.01,0.0,0.0,counties + precinct votes
+tx-commissioner-of-the-general-land-office-2014,TX,2014,4823,TX-23,44999,65373,115340,39.01,56.68,-17.66,0.0,0.0,counties + precinct votes
 tx-commissioner-of-the-general-land-office-2014,TX,2014,4824,TX-24,45238,92953,144141,31.38,64.49,-33.1,0.0,0.0,counties + precinct votes
 tx-commissioner-of-the-general-land-office-2014,TX,2014,4825,TX-25,61362,106123,176739,34.72,60.05,-25.33,7.7,0.0,counties + precinct votes
 tx-commissioner-of-the-general-land-office-2014,TX,2014,4826,TX-26,40881,109401,158060,25.86,69.21,-43.35,0.0,0.0,counties + precinct votes
@@ -6610,7 +6714,7 @@ tx-comptroller-of-public-accounts-2014,TX,2014,4802,TX-02,50712,93503,148831,34.
 tx-comptroller-of-public-accounts-2014,TX,2014,4803,TX-03,49506,107082,162721,30.42,65.81,-35.38,0.0,0.0,counties + precinct votes
 tx-comptroller-of-public-accounts-2014,TX,2014,4804,TX-04,32542,101621,139204,23.38,73.0,-49.62,4.4,0.0,counties + precinct votes
 tx-comptroller-of-public-accounts-2014,TX,2014,4805,TX-05,38829,81416,124550,31.18,65.37,-34.19,0.0,0.0,counties + precinct votes
-tx-comptroller-of-public-accounts-2014,TX,2014,4806,TX-06,95129,92109,196421,48.43,46.89,1.54,0.0,0.0,counties + precinct votes
+tx-comptroller-of-public-accounts-2014,TX,2014,4806,TX-06,57555,86826,149922,38.39,57.91,-19.52,0.0,0.0,counties + precinct votes
 tx-comptroller-of-public-accounts-2014,TX,2014,4807,TX-07,52013,86083,142293,36.55,60.5,-23.94,0.0,0.0,counties + precinct votes
 tx-comptroller-of-public-accounts-2014,TX,2014,4808,TX-08,29621,117922,152184,19.46,77.49,-58.02,0.0,0.0,counties + precinct votes
 tx-comptroller-of-public-accounts-2014,TX,2014,4809,TX-09,73940,22747,98888,74.77,23.0,51.77,0.0,0.0,counties + precinct votes
@@ -6620,14 +6724,14 @@ tx-comptroller-of-public-accounts-2014,TX,2014,4812,TX-12,47335,102865,156669,30
 tx-comptroller-of-public-accounts-2014,TX,2014,4813,TX-13,20325,104448,129487,15.7,80.66,-64.97,0.0,0.0,counties + precinct votes
 tx-comptroller-of-public-accounts-2014,TX,2014,4814,TX-14,55462,85108,145149,38.21,58.63,-20.42,0.0,0.0,counties + precinct votes
 tx-comptroller-of-public-accounts-2014,TX,2014,4815,TX-15,45713,38644,88215,51.82,43.81,8.01,0.0,0.0,counties + precinct votes
-tx-comptroller-of-public-accounts-2014,TX,2014,4816,TX-16,6588,21766,28741,22.92,75.73,-52.81,0.0,0.0,counties + precinct votes
+tx-comptroller-of-public-accounts-2014,TX,2014,4816,TX-16,39961,26795,71204,56.12,37.63,18.49,0.0,0.0,counties + precinct votes
 tx-comptroller-of-public-accounts-2014,TX,2014,4817,TX-17,45539,80168,131444,34.65,60.99,-26.35,0.0,0.0,counties + precinct votes
 tx-comptroller-of-public-accounts-2014,TX,2014,4818,TX-18,77885,24986,105637,73.73,23.65,50.08,0.0,0.0,counties + precinct votes
 tx-comptroller-of-public-accounts-2014,TX,2014,4819,TX-19,22027,89461,115753,19.03,77.29,-58.26,0.0,0.0,counties + precinct votes
 tx-comptroller-of-public-accounts-2014,TX,2014,4820,TX-20,55734,42107,102768,54.23,40.97,13.26,0.0,0.0,counties + precinct votes
 tx-comptroller-of-public-accounts-2014,TX,2014,4821,TX-21,75073,120788,207035,36.26,58.34,-22.08,5.4,0.0,counties + precinct votes
 tx-comptroller-of-public-accounts-2014,TX,2014,4822,TX-22,49747,97127,151109,32.92,64.28,-31.35,0.0,0.0,counties + precinct votes
-tx-comptroller-of-public-accounts-2014,TX,2014,4823,TX-23,43226,60193,108874,39.7,55.29,-15.58,0.0,0.0,counties + precinct votes
+tx-comptroller-of-public-accounts-2014,TX,2014,4823,TX-23,47427,60447,112910,42.0,53.54,-11.53,0.0,0.0,counties + precinct votes
 tx-comptroller-of-public-accounts-2014,TX,2014,4824,TX-24,48680,88520,142952,34.05,61.92,-27.87,0.0,0.0,counties + precinct votes
 tx-comptroller-of-public-accounts-2014,TX,2014,4825,TX-25,64941,101796,175886,36.92,57.88,-20.95,7.8,0.0,counties + precinct votes
 tx-comptroller-of-public-accounts-2014,TX,2014,4826,TX-26,43555,106089,157287,27.69,67.45,-39.76,0.0,0.0,counties + precinct votes
@@ -6758,7 +6862,7 @@ tx-lieutenant-governor-2014,TX,2014,4802,TX-02,53407,92307,150334,35.53,61.4,-25
 tx-lieutenant-governor-2014,TX,2014,4803,TX-03,53305,107056,165538,32.2,64.67,-32.47,0.0,0.0,counties + precinct votes
 tx-lieutenant-governor-2014,TX,2014,4804,TX-04,31241,106301,141600,22.06,75.07,-53.01,4.4,0.0,counties + precinct votes
 tx-lieutenant-governor-2014,TX,2014,4805,TX-05,39685,83121,126361,31.41,65.78,-34.37,0.0,0.0,counties + precinct votes
-tx-lieutenant-governor-2014,TX,2014,4806,TX-06,98959,93851,199588,49.58,47.02,2.56,0.0,0.0,counties + precinct votes
+tx-lieutenant-governor-2014,TX,2014,4806,TX-06,58883,88212,151852,38.78,58.09,-19.31,0.0,0.0,counties + precinct votes
 tx-lieutenant-governor-2014,TX,2014,4807,TX-07,56143,82885,143752,39.06,57.66,-18.6,0.0,0.0,counties + precinct votes
 tx-lieutenant-governor-2014,TX,2014,4808,TX-08,30561,118495,153730,19.88,77.08,-57.2,0.0,0.0,counties + precinct votes
 tx-lieutenant-governor-2014,TX,2014,4809,TX-09,74226,23020,99349,74.71,23.17,51.54,0.0,0.0,counties + precinct votes
@@ -6768,14 +6872,14 @@ tx-lieutenant-governor-2014,TX,2014,4812,TX-12,49607,103413,158811,31.24,65.12,-
 tx-lieutenant-governor-2014,TX,2014,4813,TX-13,18971,108840,131315,14.45,82.88,-68.44,0.0,0.0,counties + precinct votes
 tx-lieutenant-governor-2014,TX,2014,4814,TX-14,55486,86902,146528,37.87,59.31,-21.44,0.0,0.0,counties + precinct votes
 tx-lieutenant-governor-2014,TX,2014,4815,TX-15,49433,38288,90051,54.89,42.52,12.38,0.0,0.0,counties + precinct votes
-tx-lieutenant-governor-2014,TX,2014,4816,TX-16,6759,22244,29214,23.14,76.14,-53.01,0.0,0.0,counties + precinct votes
+tx-lieutenant-governor-2014,TX,2014,4816,TX-16,42449,27608,72830,58.29,37.91,20.38,0.0,0.0,counties + precinct votes
 tx-lieutenant-governor-2014,TX,2014,4817,TX-17,45652,82777,133459,34.21,62.02,-27.82,0.0,0.0,counties + precinct votes
 tx-lieutenant-governor-2014,TX,2014,4818,TX-18,78740,25145,106509,73.93,23.61,50.32,0.0,0.0,counties + precinct votes
 tx-lieutenant-governor-2014,TX,2014,4819,TX-19,20596,93140,117168,17.58,79.49,-61.91,0.0,0.0,counties + precinct votes
 tx-lieutenant-governor-2014,TX,2014,4820,TX-20,61465,41072,105058,58.51,39.09,19.41,0.0,0.0,counties + precinct votes
 tx-lieutenant-governor-2014,TX,2014,4821,TX-21,84043,118817,210642,39.9,56.41,-16.51,5.3,0.0,counties + precinct votes
 tx-lieutenant-governor-2014,TX,2014,4822,TX-22,52085,95527,152077,34.25,62.81,-28.57,0.0,0.0,counties + precinct votes
-tx-lieutenant-governor-2014,TX,2014,4823,TX-23,47190,60698,111301,42.4,54.53,-12.14,0.0,0.0,counties + precinct votes
+tx-lieutenant-governor-2014,TX,2014,4823,TX-23,51576,60973,115421,44.69,52.83,-8.14,0.0,0.0,counties + precinct votes
 tx-lieutenant-governor-2014,TX,2014,4824,TX-24,52167,88040,145146,35.94,60.66,-24.72,0.0,0.0,counties + precinct votes
 tx-lieutenant-governor-2014,TX,2014,4825,TX-25,68099,102344,178135,38.23,57.45,-19.22,7.7,0.0,counties + precinct votes
 tx-lieutenant-governor-2014,TX,2014,4826,TX-26,46218,106726,159317,29.01,66.99,-37.98,0.0,0.0,counties + precinct votes
@@ -7121,12 +7225,12 @@ tx-railroad-commission-seat-3-2012-special,TX,2012,4833,TX-33,24966,32931,83934,
 tx-railroad-commission-seat-3-2012-special,TX,2012,4834,TX-34,40414,57382,104843,38.55,54.73,-16.18,17.7,0.0,counties + top of ticket
 tx-railroad-commission-seat-3-2012-special,TX,2012,4835,TX-35,41165,59806,134512,30.6,44.46,-13.86,100.0,0.0,counties + top of ticket
 tx-railroad-commission-seat-3-2012-special,TX,2012,4836,TX-36,20282,170900,187784,10.8,91.01,-80.21,46.4,0.0,counties + top of ticket
-tx-railroad-commission-seat-3-2014,TX,2014,4801,TX-01,33145,109543,147314,22.5,74.36,-51.86,4.7,0.0,counties + top of ticket
+tx-railroad-commission-seat-3-2014,TX,2014,4801,TX-01,33144,109543,147314,22.5,74.36,-51.86,4.7,0.0,counties + top of ticket
 tx-railroad-commission-seat-3-2014,TX,2014,4802,TX-02,44248,94279,140653,31.46,67.03,-35.57,100.0,0.0,counties + top of ticket
 tx-railroad-commission-seat-3-2014,TX,2014,4803,TX-03,45761,101911,154983,29.53,65.76,-36.23,100.0,0.0,counties + top of ticket
 tx-railroad-commission-seat-3-2014,TX,2014,4804,TX-04,33064,107449,146606,22.55,73.29,-50.74,9.4,0.0,counties + top of ticket
 tx-railroad-commission-seat-3-2014,TX,2014,4805,TX-05,37672,81906,124212,30.33,65.94,-35.61,45.2,0.0,counties + top of ticket
-tx-railroad-commission-seat-3-2014,TX,2014,4806,TX-06,91924,92223,197583,46.52,46.68,-0.15,55.8,0.0,counties + top of ticket
+tx-railroad-commission-seat-3-2014,TX,2014,4806,TX-06,55849,87748,151035,36.98,58.1,-21.12,73.0,0.0,counties + top of ticket
 tx-railroad-commission-seat-3-2014,TX,2014,4807,TX-07,46117,86200,135094,34.14,63.81,-29.67,100.0,0.0,counties + top of ticket
 tx-railroad-commission-seat-3-2014,TX,2014,4808,TX-08,27572,118351,151025,18.26,78.37,-60.11,9.8,0.0,counties + top of ticket
 tx-railroad-commission-seat-3-2014,TX,2014,4809,TX-09,73542,24036,106753,68.89,22.52,46.37,100.0,0.0,counties + top of ticket
@@ -7134,16 +7238,16 @@ tx-railroad-commission-seat-3-2014,TX,2014,4810,TX-10,61296,98658,167780,36.53,5
 tx-railroad-commission-seat-3-2014,TX,2014,4811,TX-11,19174,101348,125931,15.23,80.48,-65.25,4.0,0.0,counties + top of ticket
 tx-railroad-commission-seat-3-2014,TX,2014,4812,TX-12,43780,101800,152388,28.73,66.8,-38.07,79.4,0.0,counties + top of ticket
 tx-railroad-commission-seat-3-2014,TX,2014,4813,TX-13,19780,103714,129281,15.3,80.22,-64.92,6.4,0.0,counties + top of ticket
-tx-railroad-commission-seat-3-2014,TX,2014,4814,TX-14,53960,84927,144219,37.42,58.89,-21.47,19.7,0.0,counties + top of ticket
+tx-railroad-commission-seat-3-2014,TX,2014,4814,TX-14,53960,84926,144219,37.42,58.89,-21.47,19.7,0.0,counties + top of ticket
 tx-railroad-commission-seat-3-2014,TX,2014,4815,TX-15,43416,37517,87301,49.73,42.97,6.76,88.0,0.0,counties + top of ticket
-tx-railroad-commission-seat-3-2014,TX,2014,4816,TX-16,6425,21765,28775,22.33,75.64,-53.31,100.0,0.0,counties + top of ticket
+tx-railroad-commission-seat-3-2014,TX,2014,4816,TX-16,38680,26018,71271,54.27,36.51,17.77,100.0,0.0,counties + top of ticket
 tx-railroad-commission-seat-3-2014,TX,2014,4817,TX-17,45904,80282,133063,34.5,60.33,-25.84,25.4,0.0,counties + top of ticket
 tx-railroad-commission-seat-3-2014,TX,2014,4818,TX-18,74849,27001,111180,67.32,24.29,43.04,100.0,0.0,counties + top of ticket
 tx-railroad-commission-seat-3-2014,TX,2014,4819,TX-19,20806,88824,115583,18.0,76.85,-58.85,1.0,0.0,counties + top of ticket
 tx-railroad-commission-seat-3-2014,TX,2014,4820,TX-20,56550,43268,107762,52.48,40.15,12.33,100.0,0.0,counties + top of ticket
 tx-railroad-commission-seat-3-2014,TX,2014,4821,TX-21,70148,117240,200157,35.05,58.57,-23.53,77.2,0.0,counties + top of ticket
 tx-railroad-commission-seat-3-2014,TX,2014,4822,TX-22,48775,97522,149591,32.61,65.19,-32.59,100.0,0.0,counties + top of ticket
-tx-railroad-commission-seat-3-2014,TX,2014,4823,TX-23,41792,56937,106217,39.35,53.6,-14.26,52.6,0.0,counties + top of ticket
+tx-railroad-commission-seat-3-2014,TX,2014,4823,TX-23,45613,57160,110269,41.37,51.84,-10.47,54.4,0.0,counties + top of ticket
 tx-railroad-commission-seat-3-2014,TX,2014,4824,TX-24,48858,89749,144301,33.86,62.2,-28.34,100.0,0.0,counties + top of ticket
 tx-railroad-commission-seat-3-2014,TX,2014,4825,TX-25,61549,99659,173379,35.5,57.48,-21.98,58.7,0.0,counties + top of ticket
 tx-railroad-commission-seat-3-2014,TX,2014,4826,TX-26,41277,104681,153767,26.84,68.08,-41.23,100.0,0.0,counties + top of ticket
@@ -7231,6 +7335,14 @@ tx-railroad-commission-seat-3-2026,TX,2026,4835,TX-35,135233,111242,252349,53.59
 tx-railroad-commission-seat-3-2026,TX,2026,4836,TX-36,120802,132139,257271,46.96,51.36,-4.41,64.8,0,counties + top of ticket
 tx-railroad-commission-seat-3-2026,TX,2026,4837,TX-37,256993,45339,301024,85.37,15.06,70.31,100.0,0,counties + top of ticket
 tx-railroad-commission-seat-3-2026,TX,2026,4838,TX-38,147875,139926,310934,47.56,45.0,2.56,100.0,0,counties + top of ticket
+ut-attorney-general-2012,UT,2012,4901,UT-01,69986,159961,242314,28.88,66.01,-37.13,28.5,0.0,counties + top of ticket
+ut-attorney-general-2012,UT,2012,4902,UT-02,84327,152741,247928,34.01,61.61,-27.59,55.6,0.0,counties + top of ticket
+ut-attorney-general-2012,UT,2012,4903,UT-03,60167,182081,255839,23.52,71.17,-47.65,88.3,0.0,counties + top of ticket
+ut-attorney-general-2012,UT,2012,4904,UT-04,80837,143709,240746,33.58,59.69,-26.12,100.0,0.0,counties + top of ticket
+ut-attorney-general-2014-special,UT,2014,4901,UT-01,28993,87424,131193,22.1,66.64,-44.54,28.7,0.0,counties + top of ticket
+ut-attorney-general-2014-special,UT,2014,4902,UT-02,45246,87056,145871,31.02,59.68,-28.66,55.3,0.0,counties + top of ticket
+ut-attorney-general-2014-special,UT,2014,4903,UT-03,31862,97643,143121,22.26,68.22,-45.96,85.2,0.0,counties + top of ticket
+ut-attorney-general-2014-special,UT,2014,4904,UT-04,45866,83152,143220,32.02,58.06,-26.03,100.0,0.0,counties + top of ticket
 ut-attorney-general-2016,UT,2016,4901,UT-01,58167,189029,273875,21.24,69.02,-47.78,36.8,0,counties + precinct votes
 ut-attorney-general-2016,UT,2016,4902,UT-02,80557,169217,276256,29.16,61.25,-32.09,55.4,0,counties + precinct votes
 ut-attorney-general-2016,UT,2016,4903,UT-03,58259,198131,281374,20.71,70.42,-49.71,88.1,0,counties + precinct votes
@@ -7243,6 +7355,10 @@ ut-attorney-general-2024,UT,2024,4901,UT-01,102360,209189,365281,28.02,57.27,-29
 ut-attorney-general-2024,UT,2024,4902,UT-02,105181,199416,353743,29.73,56.37,-26.64,47.9,0,counties + precinct votes
 ut-attorney-general-2024,UT,2024,4903,UT-03,100830,212365,366856,27.48,57.89,-30.4,81.4,0,counties + precinct votes
 ut-attorney-general-2024,UT,2024,4904,UT-04,92757,217115,363082,25.55,59.8,-34.25,96.5,0,counties + precinct votes
+ut-auditor-2012,UT,2012,4901,UT-01,60155,164810,238458,25.23,69.11,-43.89,28.6,0.0,counties + top of ticket
+ut-auditor-2012,UT,2012,4902,UT-02,83091,149695,243695,34.1,61.43,-27.33,55.6,0.0,counties + top of ticket
+ut-auditor-2012,UT,2012,4903,UT-03,60345,178417,251214,24.02,71.02,-47.0,88.3,0.0,counties + top of ticket
+ut-auditor-2012,UT,2012,4904,UT-04,80647,141451,235733,34.21,60.0,-25.79,100.0,0.0,counties + top of ticket
 ut-auditor-2016,UT,2016,4901,UT-01,71167,177259,266986,26.66,66.39,-39.74,37.0,0,counties + precinct votes
 ut-auditor-2016,UT,2016,4902,UT-02,93781,161349,271106,34.59,59.52,-24.92,55.4,0,counties + precinct votes
 ut-auditor-2016,UT,2016,4903,UT-03,71099,189564,275503,25.81,68.81,-43.0,88.1,0,counties + precinct votes
@@ -7255,6 +7371,10 @@ ut-auditor-2024,UT,2024,4901,UT-01,114727,224009,359626,31.9,62.29,-30.39,44.3,0
 ut-auditor-2024,UT,2024,4902,UT-02,116522,215102,349476,33.34,61.55,-28.21,47.8,0,counties + precinct votes
 ut-auditor-2024,UT,2024,4903,UT-03,112412,230897,359994,31.23,64.14,-32.91,81.3,0,counties + precinct votes
 ut-auditor-2024,UT,2024,4904,UT-04,102829,236151,357260,28.78,66.1,-37.32,96.5,0,counties + precinct votes
+ut-treasurer-2012,UT,2012,4901,UT-01,56582,169326,238257,23.75,71.07,-47.32,28.6,0.0,counties + top of ticket
+ut-treasurer-2012,UT,2012,4902,UT-02,79986,152338,243845,32.8,62.47,-29.67,55.6,0.0,counties + top of ticket
+ut-treasurer-2012,UT,2012,4903,UT-03,57474,181766,250904,22.91,72.44,-49.54,88.3,0.0,counties + top of ticket
+ut-treasurer-2012,UT,2012,4904,UT-04,76596,145631,236014,32.45,61.7,-29.25,100.0,0.0,counties + top of ticket
 ut-treasurer-2016,UT,2016,4901,UT-01,75157,170726,266203,28.23,64.13,-35.9,37.0,0,counties + precinct votes
 ut-treasurer-2016,UT,2016,4902,UT-02,95119,155660,269068,35.35,57.85,-22.5,55.2,0,counties + precinct votes
 ut-treasurer-2016,UT,2016,4903,UT-03,72557,182130,272749,26.6,66.78,-40.17,88.0,0,counties + precinct votes
@@ -7399,15 +7519,15 @@ vt-treasurer-2020,VT,2020,5001,VT-01,197255,114178,343841,57.37,33.21,24.16,0.0,
 vt-treasurer-2022,VT,2022,5001,VT-01,182572,95440,278342,65.59,34.29,31.3,0.0,0,statewide
 vt-treasurer-2024,VT,2024,5001,VT-01,211134,135763,347312,60.79,39.09,21.7,0.0,0,statewide
 vt-treasurer-2026,VT,2026,5001,VT-01,185802,92845,298280,62.29,31.13,31.16,0.0,0,statewide
-wa-attorney-general-2012,WA,2012,5301,WA-01,163827,158866,329851,49.67,48.16,1.5,100.0,0.0,counties + top of ticket
-wa-attorney-general-2012,WA,2012,5302,WA-02,168347,125348,295836,56.91,42.37,14.53,83.3,0.0,counties + top of ticket
+wa-attorney-general-2012,WA,2012,5301,WA-01,163827,158866,318275,51.47,49.91,1.56,100.0,0.0,counties + top of ticket
+wa-attorney-general-2012,WA,2012,5302,WA-02,168347,125348,295837,56.91,42.37,14.53,83.3,0.0,counties + top of ticket
 wa-attorney-general-2012,WA,2012,5303,WA-03,130977,150736,282235,46.41,53.41,-7.0,1.8,0.0,counties + top of ticket
 wa-attorney-general-2012,WA,2012,5304,WA-04,79331,146872,226624,35.01,64.81,-29.8,4.5,0.0,counties + top of ticket
-wa-attorney-general-2012,WA,2012,5305,WA-05,123326,172238,295486,41.74,58.29,-16.55,7.2,0.0,counties + top of ticket
-wa-attorney-general-2012,WA,2012,5306,WA-06,169733,140300,311422,54.5,45.05,9.45,36.2,0.0,counties + top of ticket
-wa-attorney-general-2012,WA,2012,5307,WA-07,272336,79841,395079,68.93,20.21,48.72,100.0,0.0,counties + top of ticket
-wa-attorney-general-2012,WA,2012,5308,WA-08,137571,164059,308301,44.62,53.21,-8.59,84.7,0.0,counties + top of ticket
-wa-attorney-general-2012,WA,2012,5309,WA-09,171481,95782,289314,59.27,33.11,26.16,100.0,0.0,counties + top of ticket
+wa-attorney-general-2012,WA,2012,5305,WA-05,123326,172238,295477,41.74,58.29,-16.55,7.2,0.0,counties + top of ticket
+wa-attorney-general-2012,WA,2012,5306,WA-06,169733,140300,311362,54.51,45.06,9.45,36.2,0.0,counties + top of ticket
+wa-attorney-general-2012,WA,2012,5307,WA-07,272336,79841,364884,74.64,21.88,52.76,100.0,0.0,counties + top of ticket
+wa-attorney-general-2012,WA,2012,5308,WA-08,137571,164059,292896,46.97,56.01,-9.04,83.9,0.0,counties + top of ticket
+wa-attorney-general-2012,WA,2012,5309,WA-09,171481,95782,266485,64.35,35.94,28.41,100.0,0.0,counties + top of ticket
 wa-attorney-general-2012,WA,2012,5310,WA-10,147514,126968,274575,53.72,46.24,7.48,100.0,0.0,counties + top of ticket
 wa-attorney-general-2016,WA,2016,5301,WA-01,211961,113344,325345,65.15,34.84,30.31,100.0,0,counties + precinct votes
 wa-attorney-general-2016,WA,2016,5302,WA-02,209936,97161,307049,68.37,31.64,36.73,83.8,0,counties + precinct votes
@@ -7439,15 +7559,15 @@ wa-attorney-general-2024,WA,2024,5307,WA-07,350099,62558,420273,83.3,14.89,68.42
 wa-attorney-general-2024,WA,2024,5308,WA-08,200526,215206,411305,48.75,52.32,-3.57,84.0,0,counties + precinct votes
 wa-attorney-general-2024,WA,2024,5309,WA-09,206182,101481,306003,67.38,33.16,34.22,100.0,0,counties + precinct votes
 wa-attorney-general-2024,WA,2024,5310,WA-10,192918,152698,345938,55.77,44.14,11.63,100.0,0,counties + precinct votes
-wa-auditor-2012,WA,2012,5301,WA-01,156091,158725,325640,47.93,48.74,-0.81,100.0,0.0,counties + top of ticket
+wa-auditor-2012,WA,2012,5301,WA-01,156091,158725,309556,50.42,51.28,-0.85,100.0,0.0,counties + top of ticket
 wa-auditor-2012,WA,2012,5302,WA-02,160132,126241,289187,55.37,43.65,11.72,83.2,0.0,counties + top of ticket
-wa-auditor-2012,WA,2012,5303,WA-03,129467,150552,280318,46.19,53.71,-7.52,1.8,0.0,counties + top of ticket
+wa-auditor-2012,WA,2012,5303,WA-03,129467,150552,280317,46.19,53.71,-7.52,1.8,0.0,counties + top of ticket
 wa-auditor-2012,WA,2012,5304,WA-04,81931,140424,222751,36.78,63.04,-26.26,4.5,0.0,counties + top of ticket
-wa-auditor-2012,WA,2012,5305,WA-05,122762,167840,290508,42.26,57.77,-15.52,7.2,0.0,counties + top of ticket
-wa-auditor-2012,WA,2012,5306,WA-06,162330,141499,305048,53.21,46.39,6.83,36.3,0.0,counties + top of ticket
-wa-auditor-2012,WA,2012,5307,WA-07,260326,78606,394483,65.99,19.93,46.07,100.0,0.0,counties + top of ticket
-wa-auditor-2012,WA,2012,5308,WA-08,132284,161065,305783,43.26,52.67,-9.41,85.0,0.0,counties + top of ticket
-wa-auditor-2012,WA,2012,5309,WA-09,164174,93942,289131,56.78,32.49,24.29,100.0,0.0,counties + top of ticket
+wa-auditor-2012,WA,2012,5305,WA-05,122762,167840,290500,42.26,57.78,-15.52,7.2,0.0,counties + top of ticket
+wa-auditor-2012,WA,2012,5306,WA-06,162330,141499,304972,53.23,46.4,6.83,36.3,0.0,counties + top of ticket
+wa-auditor-2012,WA,2012,5307,WA-07,260326,78606,352529,73.85,22.3,51.55,100.0,0.0,counties + top of ticket
+wa-auditor-2012,WA,2012,5308,WA-08,132284,161065,284379,46.52,56.64,-10.12,83.9,0.0,counties + top of ticket
+wa-auditor-2012,WA,2012,5309,WA-09,164174,93942,257412,63.78,36.49,27.28,100.0,0.0,counties + top of ticket
 wa-auditor-2012,WA,2012,5310,WA-10,143123,125243,268524,53.3,46.64,6.66,100.0,0.0,counties + top of ticket
 wa-auditor-2016,WA,2016,5301,WA-01,160663,171748,332434,48.33,51.66,-3.33,100.0,0,counties + precinct votes
 wa-auditor-2016,WA,2016,5302,WA-02,173329,139954,313267,55.33,44.68,10.65,83.6,0,counties + precinct votes
@@ -7479,15 +7599,15 @@ wa-auditor-2024,WA,2024,5307,WA-07,360041,55968,416315,86.48,13.44,73.04,100.0,0
 wa-auditor-2024,WA,2024,5308,WA-08,207226,200481,407933,50.8,49.15,1.65,84.0,0,counties + precinct votes
 wa-auditor-2024,WA,2024,5309,WA-09,212037,90792,303121,69.95,29.95,40.0,100.0,0,counties + precinct votes
 wa-auditor-2024,WA,2024,5310,WA-10,201422,142509,344274,58.51,41.39,17.11,100.0,0,counties + precinct votes
-wa-commissioner-of-public-lands-2012,WA,2012,5301,WA-01,173609,137431,327072,53.08,42.02,11.06,100.0,0.0,counties + top of ticket
+wa-commissioner-of-public-lands-2012,WA,2012,5301,WA-01,173609,137431,311883,55.66,44.06,11.6,100.0,0.0,counties + top of ticket
 wa-commissioner-of-public-lands-2012,WA,2012,5302,WA-02,177172,113605,291546,60.77,38.97,21.8,83.2,0.0,counties + top of ticket
 wa-commissioner-of-public-lands-2012,WA,2012,5303,WA-03,144032,136581,280985,51.26,48.61,2.65,1.8,0.0,counties + top of ticket
 wa-commissioner-of-public-lands-2012,WA,2012,5304,WA-04,87997,138755,227222,38.73,61.07,-22.34,4.4,0.0,counties + top of ticket
-wa-commissioner-of-public-lands-2012,WA,2012,5305,WA-05,145783,149853,295482,49.34,50.71,-1.38,7.2,0.0,counties + top of ticket
-wa-commissioner-of-public-lands-2012,WA,2012,5306,WA-06,180368,125723,306015,58.94,41.08,17.86,36.1,0.0,counties + top of ticket
-wa-commissioner-of-public-lands-2012,WA,2012,5307,WA-07,291815,63854,394669,73.94,16.18,57.76,100.0,0.0,counties + top of ticket
-wa-commissioner-of-public-lands-2012,WA,2012,5308,WA-08,148120,136840,306550,48.32,44.64,3.68,84.8,0.0,counties + top of ticket
-wa-commissioner-of-public-lands-2012,WA,2012,5309,WA-09,184021,75616,289107,63.65,26.16,37.5,100.0,0.0,counties + top of ticket
+wa-commissioner-of-public-lands-2012,WA,2012,5305,WA-05,145783,149853,295476,49.34,50.72,-1.38,7.2,0.0,counties + top of ticket
+wa-commissioner-of-public-lands-2012,WA,2012,5306,WA-06,180368,125723,305979,58.95,41.09,17.86,36.1,0.0,counties + top of ticket
+wa-commissioner-of-public-lands-2012,WA,2012,5307,WA-07,291815,63854,355052,82.19,17.98,64.2,100.0,0.0,counties + top of ticket
+wa-commissioner-of-public-lands-2012,WA,2012,5308,WA-08,148120,136840,286338,51.73,47.79,3.94,83.7,0.0,counties + top of ticket
+wa-commissioner-of-public-lands-2012,WA,2012,5309,WA-09,184021,75616,259155,71.01,29.18,41.83,100.0,0.0,counties + top of ticket
 wa-commissioner-of-public-lands-2012,WA,2012,5310,WA-10,159166,110153,269244,59.12,40.91,18.2,100.0,0.0,counties + top of ticket
 wa-commissioner-of-public-lands-2016,WA,2016,5301,WA-01,170875,164009,334884,51.03,48.97,2.05,100.0,0,counties + precinct votes
 wa-commissioner-of-public-lands-2016,WA,2016,5302,WA-02,176795,138380,315177,56.09,43.91,12.19,83.6,0,counties + precinct votes
@@ -7519,15 +7639,15 @@ wa-commissioner-of-public-lands-2024,WA,2024,5307,WA-07,329398,70555,417800,78.8
 wa-commissioner-of-public-lands-2024,WA,2024,5308,WA-08,188391,231164,408986,46.06,56.52,-10.46,84.0,0,counties + precinct votes
 wa-commissioner-of-public-lands-2024,WA,2024,5309,WA-09,193990,114454,304202,63.77,37.62,26.15,100.0,0,counties + precinct votes
 wa-commissioner-of-public-lands-2024,WA,2024,5310,WA-10,182505,161061,344223,53.02,46.79,6.23,100.0,0,counties + precinct votes
-wa-insurance-commissioner-2012,WA,2012,5301,WA-01,171192,138078,325451,52.6,42.43,10.17,100.0,0.0,counties + top of ticket
+wa-insurance-commissioner-2012,WA,2012,5301,WA-01,171192,138078,309503,55.31,44.61,10.7,100.0,0.0,counties + top of ticket
 wa-insurance-commissioner-2012,WA,2012,5302,WA-02,175568,112282,288785,60.8,38.88,21.91,83.3,0.0,counties + top of ticket
 wa-insurance-commissioner-2012,WA,2012,5303,WA-03,138126,138731,277382,49.8,50.01,-0.22,1.8,0.0,counties + top of ticket
 wa-insurance-commissioner-2012,WA,2012,5304,WA-04,90989,129630,221120,41.15,58.62,-17.48,4.4,0.0,counties + top of ticket
-wa-insurance-commissioner-2012,WA,2012,5305,WA-05,133465,155206,288511,46.26,53.8,-7.54,7.2,0.0,counties + top of ticket
-wa-insurance-commissioner-2012,WA,2012,5306,WA-06,179485,125279,304788,58.89,41.1,17.78,36.3,0.0,counties + top of ticket
-wa-insurance-commissioner-2012,WA,2012,5307,WA-07,285804,65537,394523,72.44,16.61,55.83,100.0,0.0,counties + top of ticket
-wa-insurance-commissioner-2012,WA,2012,5308,WA-08,145531,138368,305122,47.7,45.35,2.35,85.1,0.0,counties + top of ticket
-wa-insurance-commissioner-2012,WA,2012,5309,WA-09,180132,77970,289115,62.3,26.97,35.34,100.0,0.0,counties + top of ticket
+wa-insurance-commissioner-2012,WA,2012,5305,WA-05,133465,155206,288506,46.26,53.8,-7.54,7.2,0.0,counties + top of ticket
+wa-insurance-commissioner-2012,WA,2012,5306,WA-06,179485,125279,304751,58.9,41.11,17.79,36.3,0.0,counties + top of ticket
+wa-insurance-commissioner-2012,WA,2012,5307,WA-07,285804,65537,352924,80.98,18.57,62.41,100.0,0.0,counties + top of ticket
+wa-insurance-commissioner-2012,WA,2012,5308,WA-08,145531,138368,283899,51.26,48.74,2.52,84.0,0.0,counties + top of ticket
+wa-insurance-commissioner-2012,WA,2012,5309,WA-09,180132,77970,257664,69.91,30.26,39.65,100.0,0.0,counties + top of ticket
 wa-insurance-commissioner-2012,WA,2012,5310,WA-10,162263,107845,269947,60.11,39.95,20.16,100.0,0.0,counties + top of ticket
 wa-insurance-commissioner-2016,WA,2016,5301,WA-01,184713,144614,329339,56.09,43.91,12.18,100.0,0,counties + precinct votes
 wa-insurance-commissioner-2016,WA,2016,5302,WA-02,188445,121913,310345,60.72,39.28,21.44,83.6,0,counties + precinct votes
@@ -7559,15 +7679,15 @@ wa-insurance-commissioner-2024,WA,2024,5307,WA-07,348481,58627,411510,84.68,14.2
 wa-insurance-commissioner-2024,WA,2024,5308,WA-08,199273,206322,403363,49.4,51.15,-1.75,84.1,0,counties + precinct votes
 wa-insurance-commissioner-2024,WA,2024,5309,WA-09,205229,95105,299623,68.5,31.74,36.75,100.0,0,counties + precinct votes
 wa-insurance-commissioner-2024,WA,2024,5310,WA-10,192360,147441,340187,56.55,43.34,13.2,100.0,0,counties + precinct votes
-wa-lieutenant-governor-2012,WA,2012,5301,WA-01,157021,169086,330005,47.58,51.24,-3.66,100.0,0.0,counties + top of ticket
+wa-lieutenant-governor-2012,WA,2012,5301,WA-01,157021,169086,318032,49.37,53.17,-3.79,100.0,0.0,counties + top of ticket
 wa-lieutenant-governor-2012,WA,2012,5302,WA-02,168810,124727,296319,56.97,42.09,14.88,83.2,0.0,counties + top of ticket
 wa-lieutenant-governor-2012,WA,2012,5303,WA-03,139998,146172,286606,48.85,51.0,-2.15,1.8,0.0,counties + top of ticket
 wa-lieutenant-governor-2012,WA,2012,5304,WA-04,96590,130946,228095,42.35,57.41,-15.06,4.5,0.0,counties + top of ticket
-wa-lieutenant-governor-2012,WA,2012,5305,WA-05,135576,161605,297029,45.64,54.41,-8.76,7.2,0.0,counties + top of ticket
-wa-lieutenant-governor-2012,WA,2012,5306,WA-06,181588,131509,313631,57.9,41.93,15.97,36.1,0.0,counties + top of ticket
-wa-lieutenant-governor-2012,WA,2012,5307,WA-07,248333,91199,395072,62.86,23.08,39.77,100.0,0.0,counties + top of ticket
-wa-lieutenant-governor-2012,WA,2012,5308,WA-08,133102,174968,308821,43.1,56.66,-13.56,84.6,0.0,counties + top of ticket
-wa-lieutenant-governor-2012,WA,2012,5309,WA-09,156222,110451,289325,54.0,38.18,15.82,100.0,0.0,counties + top of ticket
+wa-lieutenant-governor-2012,WA,2012,5305,WA-05,135576,161605,297024,45.64,54.41,-8.76,7.2,0.0,counties + top of ticket
+wa-lieutenant-governor-2012,WA,2012,5306,WA-06,181588,131509,313572,57.91,41.94,15.97,36.1,0.0,counties + top of ticket
+wa-lieutenant-governor-2012,WA,2012,5307,WA-07,248333,91199,363841,68.25,25.07,43.19,100.0,0.0,counties + top of ticket
+wa-lieutenant-governor-2012,WA,2012,5308,WA-08,133102,174968,292887,45.44,59.74,-14.29,83.8,0.0,counties + top of ticket
+wa-lieutenant-governor-2012,WA,2012,5309,WA-09,156222,110451,265713,58.79,41.57,17.23,100.0,0.0,counties + top of ticket
 wa-lieutenant-governor-2012,WA,2012,5310,WA-10,157893,118549,276332,57.14,42.9,14.24,100.0,0.0,counties + top of ticket
 wa-lieutenant-governor-2016,WA,2016,5301,WA-01,181152,161587,340761,53.16,47.42,5.74,100.0,0,counties + top of ticket
 wa-lieutenant-governor-2016,WA,2016,5302,WA-02,184909,135395,321440,57.53,42.12,15.4,83.6,0,counties + top of ticket
@@ -7599,15 +7719,15 @@ wa-lieutenant-governor-2024,WA,2024,5307,WA-07,355358,61418,422842,84.04,14.53,6
 wa-lieutenant-governor-2024,WA,2024,5308,WA-08,202046,215084,413987,48.8,51.95,-3.15,84.0,0,counties + precinct votes
 wa-lieutenant-governor-2024,WA,2024,5309,WA-09,209279,99633,307874,67.98,32.36,35.61,100.0,0,counties + precinct votes
 wa-lieutenant-governor-2024,WA,2024,5310,WA-10,198272,149984,348633,56.87,43.02,13.85,100.0,0,counties + precinct votes
-wa-secretary-of-state-2012,WA,2012,5301,WA-01,151093,172562,328665,45.97,52.5,-6.53,100.0,0.0,counties + top of ticket
+wa-secretary-of-state-2012,WA,2012,5301,WA-01,151093,172562,315238,47.93,54.74,-6.81,100.0,0.0,counties + top of ticket
 wa-secretary-of-state-2012,WA,2012,5302,WA-02,155405,134865,294030,52.85,45.87,6.99,83.2,0.0,counties + top of ticket
 wa-secretary-of-state-2012,WA,2012,5303,WA-03,125165,159552,284716,43.96,56.04,-12.08,1.8,0.0,counties + top of ticket
-wa-secretary-of-state-2012,WA,2012,5304,WA-04,78457,146931,225768,34.75,65.08,-30.33,4.5,0.0,counties + top of ticket
-wa-secretary-of-state-2012,WA,2012,5305,WA-05,118320,176201,294439,40.18,59.84,-19.66,7.2,0.0,counties + top of ticket
-wa-secretary-of-state-2012,WA,2012,5306,WA-06,154873,152712,309845,49.98,49.29,0.7,36.1,0.0,counties + top of ticket
-wa-secretary-of-state-2012,WA,2012,5307,WA-07,251062,87981,394879,63.58,22.28,41.3,100.0,0.0,counties + top of ticket
-wa-secretary-of-state-2012,WA,2012,5308,WA-08,126337,178142,307270,41.12,57.98,-16.86,84.8,0.0,counties + top of ticket
-wa-secretary-of-state-2012,WA,2012,5309,WA-09,158072,105707,289221,54.65,36.55,18.11,100.0,0.0,counties + top of ticket
+wa-secretary-of-state-2012,WA,2012,5304,WA-04,78457,146931,225767,34.75,65.08,-30.33,4.5,0.0,counties + top of ticket
+wa-secretary-of-state-2012,WA,2012,5305,WA-05,118320,176201,294436,40.19,59.84,-19.66,7.2,0.0,counties + top of ticket
+wa-secretary-of-state-2012,WA,2012,5306,WA-06,154873,152712,309793,49.99,49.29,0.7,36.1,0.0,counties + top of ticket
+wa-secretary-of-state-2012,WA,2012,5307,WA-07,251062,87981,359857,69.77,24.45,45.32,100.0,0.0,counties + top of ticket
+wa-secretary-of-state-2012,WA,2012,5308,WA-08,126337,178142,289402,43.65,61.56,-17.9,83.9,0.0,counties + top of ticket
+wa-secretary-of-state-2012,WA,2012,5309,WA-09,158072,105707,262742,60.16,40.23,19.93,100.0,0.0,counties + top of ticket
 wa-secretary-of-state-2012,WA,2012,5310,WA-10,124084,150088,274700,45.17,54.64,-9.47,100.0,0.0,counties + top of ticket
 wa-secretary-of-state-2016,WA,2016,5301,WA-01,144658,197638,342328,42.26,57.73,-15.48,100.0,0,counties + precinct votes
 wa-secretary-of-state-2016,WA,2016,5302,WA-02,157099,164627,321705,48.83,51.17,-2.34,83.6,0,counties + precinct votes
@@ -7649,15 +7769,15 @@ wa-secretary-of-state-2024,WA,2024,5307,WA-07,371024,53506,421195,88.09,12.7,75.
 wa-secretary-of-state-2024,WA,2024,5308,WA-08,214238,195080,411976,52.0,47.35,4.65,84.0,0,counties + precinct votes
 wa-secretary-of-state-2024,WA,2024,5309,WA-09,218505,86798,306675,71.25,28.3,42.95,100.0,0,counties + precinct votes
 wa-secretary-of-state-2024,WA,2024,5310,WA-10,206081,139934,346408,59.49,40.4,19.1,100.0,0,counties + precinct votes
-wa-treasurer-2012,WA,2012,5301,WA-01,172808,140195,327441,52.78,42.82,9.96,100.0,0.0,counties + top of ticket
+wa-treasurer-2012,WA,2012,5301,WA-01,172808,140195,313032,55.2,44.79,10.42,100.0,0.0,counties + top of ticket
 wa-treasurer-2012,WA,2012,5302,WA-02,177015,114054,291989,60.62,39.06,21.56,83.2,0.0,counties + top of ticket
 wa-treasurer-2012,WA,2012,5303,WA-03,146016,136419,282773,51.64,48.24,3.39,1.8,0.0,counties + top of ticket
 wa-treasurer-2012,WA,2012,5304,WA-04,96922,126897,224322,43.21,56.57,-13.36,4.5,0.0,counties + top of ticket
-wa-treasurer-2012,WA,2012,5305,WA-05,140214,153034,293045,47.85,52.22,-4.37,7.2,0.0,counties + top of ticket
-wa-treasurer-2012,WA,2012,5306,WA-06,182675,125522,308197,59.27,40.73,18.54,36.1,0.0,counties + top of ticket
-wa-treasurer-2012,WA,2012,5307,WA-07,288800,66623,394710,73.17,16.88,56.29,100.0,0.0,counties + top of ticket
-wa-treasurer-2012,WA,2012,5308,WA-08,148106,139614,306642,48.3,45.53,2.77,84.9,0.0,counties + top of ticket
-wa-treasurer-2012,WA,2012,5309,WA-09,182067,79260,289183,62.96,27.41,35.55,100.0,0.0,counties + top of ticket
+wa-treasurer-2012,WA,2012,5305,WA-05,140214,153034,293042,47.85,52.22,-4.37,7.2,0.0,counties + top of ticket
+wa-treasurer-2012,WA,2012,5306,WA-06,182675,125522,308164,59.28,40.73,18.55,36.1,0.0,counties + top of ticket
+wa-treasurer-2012,WA,2012,5307,WA-07,288800,66623,357124,80.87,18.66,62.21,100.0,0.0,counties + top of ticket
+wa-treasurer-2012,WA,2012,5308,WA-08,148106,139614,287466,51.52,48.57,2.95,83.9,0.0,counties + top of ticket
+wa-treasurer-2012,WA,2012,5309,WA-09,182067,79260,260766,69.82,30.4,39.43,100.0,0.0,counties + top of ticket
 wa-treasurer-2012,WA,2012,5310,WA-10,160778,110532,271204,59.28,40.76,18.53,100.0,0.0,counties + top of ticket
 wa-treasurer-2016,WA,2016,5301,WA-01,129217,171122,300497,43.0,56.95,-13.95,100.0,0,counties + precinct votes
 wa-treasurer-2016,WA,2016,5302,WA-02,120198,159001,279056,43.07,56.98,-13.91,84.0,0,counties + precinct votes
@@ -7713,14 +7833,14 @@ wi-attorney-general-2022,WI,2022,5505,WI-05,144065,238952,383177,37.6,62.36,-24.
 wi-attorney-general-2022,WI,2022,5506,WI-06,140994,193984,335159,42.07,57.88,-15.81,28.1,0,counties + precinct votes
 wi-attorney-general-2022,WI,2022,5507,WI-07,136929,200467,337516,40.57,59.39,-18.83,9.8,0,counties + precinct votes
 wi-attorney-general-2022,WI,2022,5508,WI-08,141581,187086,328798,43.06,56.9,-13.84,7.1,0,counties + precinct votes
-wi-attorney-general-2026,WI,2026,5501,WI-01,162235,139278,305438,53.12,45.6,7.52,51.3,0,counties + top of ticket
-wi-attorney-general-2026,WI,2026,5502,WI-02,293551,96249,390102,75.25,24.67,50.58,11.5,0,counties + top of ticket
-wi-attorney-general-2026,WI,2026,5503,WI-03,172298,155082,327361,52.63,47.37,5.26,20.5,0,counties + top of ticket
-wi-attorney-general-2026,WI,2026,5504,WI-04,219137,49407,263763,83.08,18.73,64.35,100.0,0,counties + top of ticket
-wi-attorney-general-2026,WI,2026,5505,WI-05,156519,216166,374274,41.82,57.76,-15.94,12.9,0,counties + top of ticket
-wi-attorney-general-2026,WI,2026,5506,WI-06,148980,177363,326431,45.64,54.33,-8.69,28.1,0,counties + top of ticket
-wi-attorney-general-2026,WI,2026,5507,WI-07,145528,195904,341839,42.57,57.31,-14.74,9.6,0,counties + top of ticket
-wi-attorney-general-2026,WI,2026,5508,WI-08,153054,174939,328128,46.64,53.31,-6.67,7.2,0,counties + top of ticket
+wi-attorney-general-2026,WI,2026,5501,WI-01,163891,141121,305171,53.7,46.24,7.46,51.2,0,counties + top of ticket
+wi-attorney-general-2026,WI,2026,5502,WI-02,293463,96303,390060,75.24,24.69,50.55,11.5,0,counties + top of ticket
+wi-attorney-general-2026,WI,2026,5503,WI-03,172633,155264,328008,52.63,47.34,5.3,20.7,0,counties + top of ticket
+wi-attorney-general-2026,WI,2026,5504,WI-04,217422,47100,264832,82.1,17.78,64.31,100.0,0,counties + top of ticket
+wi-attorney-general-2026,WI,2026,5505,WI-05,156692,216734,373689,41.93,58.0,-16.07,12.7,0,counties + top of ticket
+wi-attorney-general-2026,WI,2026,5506,WI-06,148849,176963,325931,45.67,54.29,-8.63,28.0,0,counties + top of ticket
+wi-attorney-general-2026,WI,2026,5507,WI-07,145212,195800,341267,42.55,57.37,-14.82,9.5,0,counties + top of ticket
+wi-attorney-general-2026,WI,2026,5508,WI-08,153140,175103,328378,46.64,53.32,-6.69,7.3,0,counties + top of ticket
 wi-secretary-of-state-2014,WI,2014,5501,WI-01,122862,148013,280826,43.75,52.71,-8.96,0.0,0.0,counties + precinct votes
 wi-secretary-of-state-2014,WI,2014,5502,WI-02,219337,94697,326955,67.08,28.96,38.12,0.0,0.0,counties + precinct votes
 wi-secretary-of-state-2014,WI,2014,5503,WI-03,139649,119103,270106,51.7,44.09,7.61,5.2,0.0,counties + precinct votes
@@ -7745,14 +7865,14 @@ wi-secretary-of-state-2022,WI,2022,5505,WI-05,137780,232502,382340,36.04,60.81,-
 wi-secretary-of-state-2022,WI,2022,5506,WI-06,133812,188134,334306,40.03,56.28,-16.25,28.1,0,counties + precinct votes
 wi-secretary-of-state-2022,WI,2022,5507,WI-07,128887,196641,337167,38.23,58.32,-20.1,9.8,0,counties + precinct votes
 wi-secretary-of-state-2022,WI,2022,5508,WI-08,132266,183349,327756,40.36,55.94,-15.59,7.1,0,counties + precinct votes
-wi-secretary-of-state-2026,WI,2026,5501,WI-01,150740,138794,304424,49.52,45.59,3.92,51.2,0,counties + top of ticket
-wi-secretary-of-state-2026,WI,2026,5502,WI-02,274118,96491,387438,70.75,24.9,45.85,11.5,0,counties + top of ticket
-wi-secretary-of-state-2026,WI,2026,5503,WI-03,156193,156361,326071,47.9,47.95,-0.05,20.5,0,counties + top of ticket
-wi-secretary-of-state-2026,WI,2026,5504,WI-04,206747,48821,261622,79.03,18.66,60.36,100.0,0,counties + top of ticket
-wi-secretary-of-state-2026,WI,2026,5505,WI-05,142470,216776,372318,38.27,58.22,-19.96,12.9,0,counties + top of ticket
-wi-secretary-of-state-2026,WI,2026,5506,WI-06,136017,177421,324750,41.88,54.63,-12.75,28.2,0,counties + top of ticket
-wi-secretary-of-state-2026,WI,2026,5507,WI-07,132550,195941,340909,38.88,57.48,-18.59,9.6,0,counties + top of ticket
-wi-secretary-of-state-2026,WI,2026,5508,WI-08,138474,174726,326488,42.41,53.52,-11.1,7.2,0,counties + top of ticket
+wi-secretary-of-state-2026,WI,2026,5501,WI-01,152301,140615,304160,50.07,46.23,3.84,51.1,0,counties + top of ticket
+wi-secretary-of-state-2026,WI,2026,5502,WI-02,274037,96544,387397,70.74,24.92,45.82,11.5,0,counties + top of ticket
+wi-secretary-of-state-2026,WI,2026,5503,WI-03,156492,156546,326715,47.9,47.92,-0.02,20.7,0,counties + top of ticket
+wi-secretary-of-state-2026,WI,2026,5504,WI-04,205128,46541,262682,78.09,17.72,60.37,100.0,0,counties + top of ticket
+wi-secretary-of-state-2026,WI,2026,5505,WI-05,142632,217342,371738,38.37,58.47,-20.1,12.7,0,counties + top of ticket
+wi-secretary-of-state-2026,WI,2026,5506,WI-06,135900,177019,324252,41.91,54.59,-12.68,28.1,0,counties + top of ticket
+wi-secretary-of-state-2026,WI,2026,5507,WI-07,132269,195835,340340,38.86,57.54,-18.68,9.5,0,counties + top of ticket
+wi-secretary-of-state-2026,WI,2026,5508,WI-08,138550,174889,326736,42.4,53.53,-11.12,7.3,0,counties + top of ticket
 wi-treasurer-2014,WI,2014,5501,WI-01,108830,155028,278396,39.09,55.69,-16.59,0.0,0.0,counties + precinct votes
 wi-treasurer-2014,WI,2014,5502,WI-02,193499,102002,322041,60.09,31.67,28.41,0.0,0.0,counties + precinct votes
 wi-treasurer-2014,WI,2014,5503,WI-03,124562,121324,266277,46.78,45.56,1.22,5.2,0.0,counties + precinct votes
@@ -7777,14 +7897,14 @@ wi-treasurer-2022,WI,2022,5505,WI-05,132952,237910,378006,35.17,62.94,-27.77,12.
 wi-treasurer-2022,WI,2022,5506,WI-06,129813,192998,331349,39.18,58.25,-19.07,28.1,0,counties + precinct votes
 wi-treasurer-2022,WI,2022,5507,WI-07,127371,200035,335549,37.96,59.61,-21.66,9.8,0,counties + precinct votes
 wi-treasurer-2022,WI,2022,5508,WI-08,129185,188082,325571,39.68,57.77,-18.09,7.1,0,counties + precinct votes
-wi-treasurer-2026,WI,2026,5501,WI-01,153112,146520,302577,50.6,48.42,2.18,51.1,0,counties + top of ticket
-wi-treasurer-2026,WI,2026,5502,WI-02,279788,105825,385949,72.49,27.42,45.07,11.5,0,counties + top of ticket
-wi-treasurer-2026,WI,2026,5503,WI-03,159981,164384,324618,49.28,50.64,-1.36,20.5,0,counties + top of ticket
-wi-treasurer-2026,WI,2026,5504,WI-04,211503,52364,260640,81.15,20.09,61.06,100.0,0,counties + top of ticket
-wi-treasurer-2026,WI,2026,5505,WI-05,143906,225988,371048,38.78,60.91,-22.12,12.9,0,counties + top of ticket
-wi-treasurer-2026,WI,2026,5506,WI-06,137360,185477,323080,42.52,57.41,-14.89,28.2,0,counties + top of ticket
-wi-treasurer-2026,WI,2026,5507,WI-07,135118,204473,339834,39.76,60.17,-20.41,9.6,0,counties + top of ticket
-wi-treasurer-2026,WI,2026,5508,WI-08,141670,183383,325233,43.56,56.39,-12.83,7.2,0,counties + top of ticket
+wi-treasurer-2026,WI,2026,5501,WI-01,154707,148473,302314,51.17,49.11,2.06,51.1,0,counties + top of ticket
+wi-treasurer-2026,WI,2026,5502,WI-02,279706,105880,385908,72.48,27.44,45.04,11.5,0,counties + top of ticket
+wi-treasurer-2026,WI,2026,5503,WI-03,160284,164578,325259,49.28,50.6,-1.32,20.7,0,counties + top of ticket
+wi-treasurer-2026,WI,2026,5504,WI-04,209848,49920,261696,80.19,19.08,61.11,100.0,0,counties + top of ticket
+wi-treasurer-2026,WI,2026,5505,WI-05,144071,226588,370469,38.89,61.16,-22.27,12.7,0,counties + top of ticket
+wi-treasurer-2026,WI,2026,5506,WI-06,137241,185057,322585,42.54,57.37,-14.82,28.1,0,counties + top of ticket
+wi-treasurer-2026,WI,2026,5507,WI-07,134832,204363,339267,39.74,60.24,-20.49,9.5,0,counties + top of ticket
+wi-treasurer-2026,WI,2026,5508,WI-08,141749,183555,325481,43.55,56.39,-12.84,7.3,0,counties + top of ticket
 wv-attorney-general-2012,WV,2012,5401,WV-01,103230,114356,217586,47.44,52.56,-5.11,0.0,0.0,counties + top of ticket
 wv-attorney-general-2012,WV,2012,5402,WV-02,104885,121104,225989,46.41,53.59,-7.18,0.0,0.0,counties + top of ticket
 wv-attorney-general-2012,WV,2012,5403,WV-03,105715,94394,200109,52.83,47.17,5.66,0.0,0.0,counties + top of ticket

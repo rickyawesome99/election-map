@@ -3596,91 +3596,91 @@ year,state,district,county_fips,county_name,dem,gop,oth,total,source
 2026,WA,9,53033,King,192103,59705,1836,253644,Washington Secretary of State
 2026,WA,10,53053,Pierce,97819,59118,703,157640,Washington Secretary of State
 2026,WA,10,53067,Thurston,80788,39538,999,121325,Washington Secretary of State
-2026,WI,1,55059,Kenosha,34843,32156,0,66999,civicAPI
-2026,WI,1,55079,Milwaukee,35843,29226,0,65069,civicAPI
-2026,WI,1,55101,Racine,40727,41443,0,82170,civicAPI
-2026,WI,1,55105,Rock,29622,20267,0,49889,civicAPI
-2026,WI,1,55127,Walworth,17804,23793,0,41597,civicAPI
-2026,WI,2,55025,Dane,262297,0,0,262297,civicAPI
-2026,WI,2,55045,Green,11335,0,0,11335,civicAPI
-2026,WI,2,55049,Iowa,8424,0,0,8424,civicAPI
-2026,WI,2,55065,Lafayette,4394,0,0,4394,civicAPI
-2026,WI,2,55105,Rock,11909,0,0,11909,civicAPI
-2026,WI,2,55111,Sauk,18766,0,0,18766,civicAPI
-2026,WI,3,55001,Adams,3994,5999,236,10229,civicAPI
-2026,WI,3,55011,Buffalo,2490,3683,127,6300,civicAPI
-2026,WI,3,55017,Chippewa,8245,8017,272,16534,civicAPI
-2026,WI,3,55023,Crawford,3562,3353,137,7052,civicAPI
-2026,WI,3,55033,Dunn,9485,9944,351,19780,civicAPI
-2026,WI,3,55035,Eau Claire,31706,18489,754,50949,civicAPI
-2026,WI,3,55043,Grant,9446,10045,397,19888,civicAPI
-2026,WI,3,55053,Jackson,3515,3720,155,7390,civicAPI
-2026,WI,3,55057,Juneau,3251,4502,131,7884,civicAPI
-2026,WI,3,55063,La Crosse,35259,21117,945,57321,civicAPI
-2026,WI,3,55081,Monroe,6722,8495,346,15563,civicAPI
-2026,WI,3,55091,Pepin,1348,1976,55,3379,civicAPI
-2026,WI,3,55093,Pierce,9302,10039,447,19788,civicAPI
-2026,WI,3,55097,Portage,19520,14365,519,34404,civicAPI
-2026,WI,3,55103,Richland,3435,3362,115,6912,civicAPI
-2026,WI,3,55111,Sauk,703,1027,38,1768,civicAPI
-2026,WI,3,55121,Trempealeau,5655,6495,233,12383,civicAPI
-2026,WI,3,55123,Vernon,6635,5906,231,12772,civicAPI
-2026,WI,3,55141,Wood,8484,10339,345,19168,civicAPI
-2026,WI,4,55079,Milwaukee,211898,46301,6733,264932,civicAPI
-2026,WI,5,55027,Dodge,6075,12805,0,18880,civicAPI
-2026,WI,5,55055,Jefferson,17221,20677,0,37898,civicAPI
-2026,WI,5,55079,Milwaukee,14206,10054,0,24260,civicAPI
-2026,WI,5,55127,Walworth,1612,2793,0,4405,civicAPI
-2026,WI,5,55131,Washington,23164,47356,0,70520,civicAPI
-2026,WI,5,55133,Waukesha,90999,127307,0,218306,civicAPI
-2026,WI,6,55015,Calumet,905,1828,121,2854,civicAPI
-2026,WI,6,55021,Columbia,13577,12373,1031,26981,civicAPI
-2026,WI,6,55027,Dodge,6881,10365,638,17884,civicAPI
-2026,WI,6,55039,Fond du Lac,15908,26322,1639,43869,civicAPI
-2026,WI,6,55047,Green Lake,2716,5343,278,8337,civicAPI
-2026,WI,6,55071,Manitowoc,13549,19467,1303,34319,civicAPI
-2026,WI,6,55077,Marquette,2651,4553,307,7511,civicAPI
-2026,WI,6,55089,Ozaukee,23353,25810,1690,50853,civicAPI
-2026,WI,6,55117,Sheboygan,22268,27422,2084,51774,civicAPI
-2026,WI,6,55137,Waushara,3678,7004,381,11063,civicAPI
-2026,WI,6,55139,Winnebago,35860,31651,3203,70714,civicAPI
-2026,WI,7,55003,Ashland,3996,2760,0,6756,civicAPI
-2026,WI,7,55005,Barron,7885,12246,0,20131,civicAPI
-2026,WI,7,55007,Bayfield,5885,3664,0,9549,civicAPI
-2026,WI,7,55013,Burnett,3250,5323,0,8573,civicAPI
-2026,WI,7,55017,Chippewa,5024,8448,0,13472,civicAPI
-2026,WI,7,55019,Clark,4210,7384,0,11594,civicAPI
-2026,WI,7,55031,Douglas,11470,7744,0,19214,civicAPI
-2026,WI,7,55037,Florence,712,1715,0,2427,civicAPI
-2026,WI,7,55041,Forest,1528,2493,0,4021,civicAPI
-2026,WI,7,55051,Iron,1307,1858,0,3165,civicAPI
-2026,WI,7,55053,Jackson,306,613,0,919,civicAPI
-2026,WI,7,55057,Juneau,952,1866,0,2818,civicAPI
-2026,WI,7,55067,Langlade,3192,5570,0,8762,civicAPI
-2026,WI,7,55069,Lincoln,5527,7460,0,12987,civicAPI
-2026,WI,7,55073,Marathon,26381,34468,0,60849,civicAPI
-2026,WI,7,55081,Monroe,695,1353,0,2048,civicAPI
-2026,WI,7,55085,Oneida,9062,10891,24,19977,civicAPI
-2026,WI,7,55095,Polk,7873,13078,0,20951,civicAPI
-2026,WI,7,55099,Price,2735,4172,0,6907,civicAPI
-2026,WI,7,55107,Rusk,2303,4118,0,6421,civicAPI
-2026,WI,7,55113,Sawyer,4175,4930,0,9105,civicAPI
-2026,WI,7,55109,St. Croix,21090,25964,0,47054,civicAPI
-2026,WI,7,55119,Taylor,2477,5787,0,8264,civicAPI
-2026,WI,7,55125,Vilas,5338,7703,0,13041,civicAPI
-2026,WI,7,55129,Washburn,3506,5256,0,8762,civicAPI
-2026,WI,7,55141,Wood,5990,7047,0,13037,civicAPI
-2026,WI,8,55009,Brown,57821,55507,0,113328,civicAPI
-2026,WI,8,55015,Calumet,9940,12486,0,22426,civicAPI
-2026,WI,8,55029,Door,9267,8198,0,17465,civicAPI
-2026,WI,8,55061,Kewaunee,3454,6186,0,9640,civicAPI
-2026,WI,8,55075,Marinette,7213,11703,0,18916,civicAPI
-2026,WI,8,55078,Menominee,928,245,0,1173,civicAPI
-2026,WI,8,55083,Oconto,5832,12937,0,18769,civicAPI
-2026,WI,8,55087,Outagamie,42297,42941,0,85238,civicAPI
-2026,WI,8,55115,Shawano,6004,11322,0,17326,civicAPI
-2026,WI,8,55135,Waupaca,8214,14679,0,22893,civicAPI
-2026,WI,8,55139,Winnebago,501,1054,0,1555,civicAPI
+2026,WI,1,55059,Kenosha,34847,32158,73,67078,Wisconsin Elections Commission
+2026,WI,1,55079,Milwaukee,35845,29226,76,65147,Wisconsin Elections Commission
+2026,WI,1,55101,Racine,40736,41449,100,82285,Wisconsin Elections Commission
+2026,WI,1,55105,Rock,29622,20267,65,49954,Wisconsin Elections Commission
+2026,WI,1,55127,Walworth,17810,23797,55,41662,Wisconsin Elections Commission
+2026,WI,2,55025,Dane,262324,0,5813,268137,Wisconsin Elections Commission
+2026,WI,2,55045,Green,11334,0,751,12085,Wisconsin Elections Commission
+2026,WI,2,55049,Iowa,8424,0,441,8865,Wisconsin Elections Commission
+2026,WI,2,55065,Lafayette,4394,0,0,4394,Wisconsin Elections Commission
+2026,WI,2,55105,Rock,11911,0,693,12604,Wisconsin Elections Commission
+2026,WI,2,55111,Sauk,18769,0,0,18769,Wisconsin Elections Commission
+2026,WI,3,55001,Adams,4008,6022,242,10272,Wisconsin Elections Commission
+2026,WI,3,55011,Buffalo,2490,3683,171,6344,Wisconsin Elections Commission
+2026,WI,3,55017,Chippewa,8245,8016,277,16538,Wisconsin Elections Commission
+2026,WI,3,55023,Crawford,3564,3361,150,7075,Wisconsin Elections Commission
+2026,WI,3,55033,Dunn,9486,9944,351,19781,Wisconsin Elections Commission
+2026,WI,3,55035,Eau Claire,31708,18490,825,51023,Wisconsin Elections Commission
+2026,WI,3,55043,Grant,9448,10046,396,19890,Wisconsin Elections Commission
+2026,WI,3,55053,Jackson,3517,3720,155,7392,Wisconsin Elections Commission
+2026,WI,3,55057,Juneau,3245,4502,148,7895,Wisconsin Elections Commission
+2026,WI,3,55063,La Crosse,35266,21118,946,57330,Wisconsin Elections Commission
+2026,WI,3,55081,Monroe,6728,8498,361,15587,Wisconsin Elections Commission
+2026,WI,3,55091,Pepin,1348,1976,55,3379,Wisconsin Elections Commission
+2026,WI,3,55093,Pierce,9304,10038,457,19799,Wisconsin Elections Commission
+2026,WI,3,55097,Portage,19522,14365,540,34427,Wisconsin Elections Commission
+2026,WI,3,55103,Richland,3435,3362,117,6914,Wisconsin Elections Commission
+2026,WI,3,55111,Sauk,703,1027,38,1768,Wisconsin Elections Commission
+2026,WI,3,55121,Trempealeau,5644,6496,243,12383,Wisconsin Elections Commission
+2026,WI,3,55123,Vernon,6935,6208,246,13389,Wisconsin Elections Commission
+2026,WI,3,55141,Wood,8484,10339,357,19180,Wisconsin Elections Commission
+2026,WI,4,55079,Milwaukee,211908,46301,7073,265282,Wisconsin Elections Commission
+2026,WI,5,55027,Dodge,6078,12807,0,18885,Wisconsin Elections Commission
+2026,WI,5,55055,Jefferson,17221,20676,36,37933,Wisconsin Elections Commission
+2026,WI,5,55079,Milwaukee,14206,10054,26,24286,Wisconsin Elections Commission
+2026,WI,5,55127,Walworth,1611,2793,2,4406,Wisconsin Elections Commission
+2026,WI,5,55131,Washington,23166,47352,61,70579,Wisconsin Elections Commission
+2026,WI,5,55133,Waukesha,91006,127317,171,218494,Wisconsin Elections Commission
+2026,WI,6,55015,Calumet,907,1828,121,2856,Wisconsin Elections Commission
+2026,WI,6,55021,Columbia,13581,12373,1035,26989,Wisconsin Elections Commission
+2026,WI,6,55027,Dodge,6881,10365,638,17884,Wisconsin Elections Commission
+2026,WI,6,55039,Fond du Lac,15909,26322,1647,43878,Wisconsin Elections Commission
+2026,WI,6,55047,Green Lake,2716,5343,279,8338,Wisconsin Elections Commission
+2026,WI,6,55071,Manitowoc,13549,19468,1313,34330,Wisconsin Elections Commission
+2026,WI,6,55077,Marquette,2651,4553,314,7518,Wisconsin Elections Commission
+2026,WI,6,55089,Ozaukee,23353,25810,1690,50853,Wisconsin Elections Commission
+2026,WI,6,55117,Sheboygan,22311,27515,2133,51959,Wisconsin Elections Commission
+2026,WI,6,55137,Waushara,3679,7004,383,11066,Wisconsin Elections Commission
+2026,WI,6,55139,Winnebago,35862,31651,3239,70752,Wisconsin Elections Commission
+2026,WI,7,55003,Ashland,4000,2761,12,6773,Wisconsin Elections Commission
+2026,WI,7,55005,Barron,7884,12246,25,20155,Wisconsin Elections Commission
+2026,WI,7,55007,Bayfield,5884,3664,10,9558,Wisconsin Elections Commission
+2026,WI,7,55013,Burnett,3250,5323,0,8573,Wisconsin Elections Commission
+2026,WI,7,55017,Chippewa,5022,8449,9,13480,Wisconsin Elections Commission
+2026,WI,7,55019,Clark,4110,7384,8,11502,Wisconsin Elections Commission
+2026,WI,7,55031,Douglas,11471,7744,19,19234,Wisconsin Elections Commission
+2026,WI,7,55037,Florence,712,1715,0,2427,Wisconsin Elections Commission
+2026,WI,7,55041,Forest,1528,2483,0,4011,Wisconsin Elections Commission
+2026,WI,7,55051,Iron,1307,1858,1,3166,Wisconsin Elections Commission
+2026,WI,7,55053,Jackson,306,613,0,919,Wisconsin Elections Commission
+2026,WI,7,55057,Juneau,952,1863,2,2817,Wisconsin Elections Commission
+2026,WI,7,55067,Langlade,3194,5571,0,8765,Wisconsin Elections Commission
+2026,WI,7,55069,Lincoln,5527,7460,12,12999,Wisconsin Elections Commission
+2026,WI,7,55073,Marathon,27686,32384,91,60161,Wisconsin Elections Commission
+2026,WI,7,55081,Monroe,695,1353,2,2050,Wisconsin Elections Commission
+2026,WI,7,55085,Oneida,9073,10924,23,20020,Wisconsin Elections Commission
+2026,WI,7,55095,Polk,8431,13078,0,21509,Wisconsin Elections Commission
+2026,WI,7,55099,Price,2731,4172,0,6903,Wisconsin Elections Commission
+2026,WI,7,55107,Rusk,2303,4118,7,6428,Wisconsin Elections Commission
+2026,WI,7,55113,Sawyer,4175,4930,9,9114,Wisconsin Elections Commission
+2026,WI,7,55109,St. Croix,21092,25964,43,47099,Wisconsin Elections Commission
+2026,WI,7,55119,Taylor,2477,5783,0,8260,Wisconsin Elections Commission
+2026,WI,7,55125,Vilas,5338,7703,11,13052,Wisconsin Elections Commission
+2026,WI,7,55129,Washburn,3507,5256,6,8769,Wisconsin Elections Commission
+2026,WI,7,55141,Wood,5990,7047,8,13045,Wisconsin Elections Commission
+2026,WI,8,55009,Brown,57826,55509,94,113429,Wisconsin Elections Commission
+2026,WI,8,55015,Calumet,9940,12486,13,22439,Wisconsin Elections Commission
+2026,WI,8,55029,Door,9267,8198,12,17477,Wisconsin Elections Commission
+2026,WI,8,55061,Kewaunee,3454,6186,4,9644,Wisconsin Elections Commission
+2026,WI,8,55075,Marinette,5990,11703,16,17709,Wisconsin Elections Commission
+2026,WI,8,55078,Menominee,928,245,0,1173,Wisconsin Elections Commission
+2026,WI,8,55083,Oconto,5833,12944,17,18794,Wisconsin Elections Commission
+2026,WI,8,55087,Outagamie,42300,42942,0,85242,Wisconsin Elections Commission
+2026,WI,8,55115,Shawano,6005,11323,11,17339,Wisconsin Elections Commission
+2026,WI,8,55135,Waupaca,8290,14701,22,23013,Wisconsin Elections Commission
+2026,WI,8,55139,Winnebago,501,1054,0,1555,Wisconsin Elections Commission
 2026,WV,1,54005,Boone,1746,2831,156,4733,civicAPI
 2026,WV,1,54007,Braxton,1048,1951,97,3096,civicAPI
 2026,WV,1,54011,Cabell,10917,10861,538,22316,civicAPI

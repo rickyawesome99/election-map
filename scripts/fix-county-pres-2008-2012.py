@@ -30,7 +30,8 @@ Rule, per state and year:
               column's convention; small slices of KC lie in Clay, Platte and Cass). MT 2008: McCone and
               Madison swapped back, Broadwater from MEDSL (the old 365/756/1,149 is a third of its 2012
               and 2016 turnout; the FEC state sum carries the same figure).
-  Alaska has no borough returns for these years and stays blank.
+  Alaska has no borough returns and is left as it is: 2008 and 2012 are filled from precinct returns by
+  scripts/project2012/build-alaska-boroughs.py.
 
 Remaining known gaps vs certified (votes no county was credited with): 2012 ID total -0.7%, KS -0.4%,
 ME -0.5% (UOCAVA and statewide write-ins), 2008 PA total -0.3%.

@@ -160,6 +160,18 @@ export const CERTIFIED_2026: Record<string, Certification> = {
     source: "https://sos.tn.gov/elections/results",
     note: "No report of the state certification was found: Nov 23 is the day county certifications were due, and the Secretary of State has posted the Results by Precinct workbook read here on Dec 13. U.S. Senate, U.S. House and the legislature; the governor's race is canvassed by the General Assembly in January and is not in the file. Early and absentee votes are under the voter's own precinct.",
   },
+  MS: {
+    date: "2026-11-30",
+    body: "Secretary of State",
+    source: "https://www.sos.ms.gov/Content/documents/Elections/results/Statewide%20Recapitulation%20Report2026.pdf",
+    note: "The Secretary of State's statewide recapitulation is headed official results and names no certification day; Nov 30 is the day the file was made. The state posts no precinct file, only each county's scanned recap sheets. Read Dec 17 from the OpenElections transcription of those sheets: U.S. Senate and U.S. House, all 82 counties, every candidate's total equal to the state's.",
+  },
+  WV: {
+    date: "2026-12-03",
+    body: "County boards of canvassers; Secretary of State",
+    source: "https://results.enr.clarityelections.com/WV/127496/",
+    note: "No notice of the state certification was found: Dec 3 is the day county certifications were due, and the Secretary of State's results site is headed Official Results (last updated Dec 14). Read Dec 17 from its county files, all 55: U.S. Senate, U.S. House, State Senate and House of Delegates, absentee and early votes inside each precinct. All four offices equal the totals already held.",
+  },
   OK: {
     date: "2026-11-10",
     body: "State Election Board",
@@ -173,7 +185,7 @@ export const CERTIFIED_2026: Record<string, Certification> = {
     note: "The board has posted its Official Certification of vote totals; the document is undated, and Nov 23 is the statutory day. Read Dec 13 from the county recap sheets the board posts, 115 of 120 counties: Breathitt and Rowan are not posted, Lee's is a county summary, Magoffin's holds only a city election and Robertson's is the May primary. Calloway, Marshall, Kenton and Knox report fewer, combined precincts than the map has. Mail-in and early votes are under the voter's own precinct.",
   },
   // Certified, no 2026 precinct rows loaded yet.
-  FL: { date: "2026-11-17", body: "Elections Canvassing Commission", source: "https://flaccb.org/news/general-election-results-certified", note: "The state's precinct file for the general is not posted yet." },
+  FL: { date: "2026-11-17", body: "Elections Canvassing Commission", source: "https://flaccb.org/news/general-election-results-certified", note: "The state's combined precinct file is not posted yet, so this is read county by county (Dec 18) from the Supervisors of Elections' own results sites: 65 of 67 counties, U.S. Senate (special), governor, U.S. House and the Legislature. Osceola and Pinellas are missing (their sites refuse automated requests). Orange redrew its precincts and ten small counties name precincts by polling place, so those are spread county-wide as estimates. Martin withholds cells under 30 votes. Miami-Dade has no precinct figures for U.S. House District 27 (recount). County sums are within about 500 votes per party of the certified statewide totals for the counties read." },
   AK: { date: "2026-11-23", body: "Division of Elections", source: "https://www.adn.com/politics/2026/11/23/division-of-elections-certifies-alaska-election-results/" },
   NV: {
     date: "2026-11-24",
@@ -182,7 +194,7 @@ export const CERTIFIED_2026: Record<string, Certification> = {
     note: "The Secretary of State's own page gives the date; no news report of the canvass was found.",
   },
   CO: { date: "2026-11-27", body: "Secretary of State", source: "https://www.coloradosos.gov/pubs/newsRoom/pressReleases/2026/PR20261127GeneralCertified.html" },
-  WI: { date: "2026-11-30", body: "Elections Commission chair", source: "https://www.wmtv15news.com/2026/11/30/wisconsin-elections-commission-certifies-november-election/", note: "The commission's site refuses automated requests, so the ward file has to be downloaded by hand." },
+  WI: { date: "2026-11-30", body: "Elections Commission chair", source: "https://www.wmtv15news.com/2026/11/30/wisconsin-elections-commission-certifies-november-election/", note: "Read Dec 17 from the commission's Ward by Ward Report, a workbook made Nov 30: governor, U.S. House and the Legislature by reporting unit (one ward or several), absentee votes inside each. Every sheet adds to its printed office total. No U.S. Senate race." },
   PA: { date: "2026-12-08", body: "Secretary of the Commonwealth", source: "https://pa.gov/agencies/dos/newsroom/secretary-certifies-2026-general-election-results-" },
   VA: { date: "2026-12-07", body: "State Board of Elections", source: "https://www.wdbj7.com/2026/12/07/virginia-board-elections-certifies-2026-midterm-election-results/", note: "Recount petitions are due Dec 17. U.S. Senate and U.S. House, read Dec 13 from the Department of Elections statewide precinct file, marked official Dec 7; absentee and early votes are under the voter's own precinct." },
   OR: { date: "2026-12-10", body: "Secretary of State", source: "https://apps.oregon.gov/oregon-newsroom/OR/SOS/Posts/Post/secretary-read-certifies-2026-general-election-verifying-record-turnout" },
@@ -205,4 +217,4 @@ export const SHOWN_EARLY_2026: Record<string, { since: string; note: string }> =
 export const shows2026 = (abbr: string): boolean => Boolean(CERTIFIED_2026[abbr] || SHOWN_EARLY_2026[abbr]);
 
 /** As-of date for the list above. */
-export const CERTIFIED_2026_AS_OF = "2026-12-13";
+export const CERTIFIED_2026_AS_OF = "2026-12-18";

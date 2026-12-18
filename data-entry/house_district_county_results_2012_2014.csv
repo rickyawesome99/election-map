@@ -1,4 +1,33 @@
 year,state,district,county_fips,county_name,dem,gop,oth,total,source,status,geometry,split,file_set
+2012,AK,1,02013,Aleutians East,106,390,30,526,aggregate,exact,yes,no,precinct (borough crosswalk)
+2012,AK,1,02016,Aleutians West,382,699,92,1173,aggregate,exact,yes,no,precinct (borough crosswalk)
+2012,AK,1,02020,Anchorage,39029,73951,7801,120781,aggregate,exact,yes,no,precinct (borough crosswalk)
+2012,AK,1,02050,Bethel,1175,3288,214,4677,aggregate,exact,yes,no,precinct (borough crosswalk)
+2012,AK,1,02060,Bristol Bay,75,287,25,387,aggregate,exact,yes,no,precinct (borough crosswalk)
+2012,AK,1,02068,Denali,337,465,88,890,aggregate,exact,yes,no,precinct (borough crosswalk)
+2012,AK,1,02070,Dillingham,421,1090,82,1593,aggregate,exact,yes,no,precinct (borough crosswalk)
+2012,AK,1,02090,Fairbanks North Star,10450,24526,3868,38844,aggregate,exact,yes,no,precinct (borough crosswalk)
+2012,AK,1,02100,Haines,432,734,106,1272,aggregate,exact,yes,no,precinct (borough crosswalk)
+2012,AK,1,02105,Hoonah-Angoon,452,684,84,1220,aggregate,exact,yes,no,precinct (borough crosswalk)
+2012,AK,1,02110,Juneau,6561,7596,1253,15410,aggregate,exact,yes,no,precinct (borough crosswalk)
+2012,AK,1,02122,Kenai Peninsula,6195,16833,2162,25190,aggregate,exact,yes,no,precinct (borough crosswalk)
+2012,AK,1,02130,Ketchikan Gateway,1457,3790,475,5722,aggregate,exact,yes,no,precinct (borough crosswalk)
+2012,AK,1,02150,Kodiak Island,1353,3384,388,5125,aggregate,exact,yes,no,precinct (borough crosswalk)
+2012,AK,1,02158,Kusilvak,507,1598,85,2190,aggregate,exact,yes,no,precinct (borough crosswalk)
+2012,AK,1,02164,Lake and Peninsula,82,285,21,388,aggregate,exact,yes,no,precinct (borough crosswalk)
+2012,AK,1,02170,Matanuska-Susitna,6923,27360,2900,37183,aggregate,exact,yes,no,precinct (borough crosswalk)
+2012,AK,1,02180,Nome,786,2536,159,3481,aggregate,exact,yes,no,precinct (borough crosswalk)
+2012,AK,1,02185,North Slope,470,1551,121,2142,aggregate,exact,yes,no,precinct (borough crosswalk)
+2012,AK,1,02188,Northwest Arctic,404,1428,79,1911,aggregate,exact,yes,no,precinct (borough crosswalk)
+2012,AK,1,02195,Petersburg,597,928,137,1662,aggregate,exact,yes,no,precinct (borough crosswalk)
+2012,AK,1,02198,Prince of Wales-Hyder,638,1584,193,2415,aggregate,exact,yes,no,precinct (borough crosswalk)
+2012,AK,1,02220,Sitka,1452,2446,315,4213,aggregate,exact,yes,no,precinct (borough crosswalk)
+2012,AK,1,02230,Skagway,270,257,63,590,aggregate,exact,yes,no,precinct (borough crosswalk)
+2012,AK,1,02240,Southeast Fairbanks,476,2184,280,2940,aggregate,exact,yes,no,precinct (borough crosswalk)
+2012,AK,1,02261,Valdez-Cordova,1001,2803,333,4137,aggregate,exact,yes,no,precinct (borough crosswalk)
+2012,AK,1,02275,Wrangell,213,816,76,1105,aggregate,exact,yes,no,precinct (borough crosswalk)
+2012,AK,1,02282,Yakutat,98,185,18,301,aggregate,exact,yes,no,precinct (borough crosswalk)
+2012,AK,1,02290,Yukon-Koyukuk,585,1618,133,2336,aggregate,exact,yes,no,precinct (borough crosswalk)
 2012,AL,1,01003,Baldwin,0,69161,1075,70236,canvass,exact,yes,no,state file
 2012,AL,1,01025,Clarke,0,3158,35,3193,canvass,exact,yes,yes,state file
 2012,AL,1,01053,Escambia,0,9660,120,9780,canvass,exact,yes,no,state file
@@ -121,39 +150,39 @@ year,state,district,county_fips,county_name,dem,gop,oth,total,source,status,geom
 2012,AR,3,05129,Searcy,24,172,8,204,openelections-precinct,exact,yes,yes,precinct
 2012,AR,3,05131,Sebastian,4868,28415,3312,36595,openelections-precinct,exact,yes,yes,precinct
 2012,AR,3,05143,Washington,15107,45935,5856,66898,openelections-precinct,exact,yes,no,precinct
-2012,AR,4,05027,Columbia,0,0,0,0,canvass,missing,yes,no,
-2012,AR,4,05103,Ouachita,0,0,0,0,canvass,missing,yes,no,
-2012,AR,4,05139,Union,0,0,0,0,canvass,missing,yes,no,
-2012,AR,4,05003,Ashley,4089,3537,151,7777,canvass,close,yes,no,state file
-2012,AR,4,05011,Bradley,1649,1840,81,3570,canvass,close,yes,no,state file
-2012,AR,4,05013,Calhoun,984,1115,43,2142,canvass,close,yes,no,state file
-2012,AR,4,05019,Clark,3727,4285,243,8255,canvass,close,yes,no,state file
-2012,AR,4,05025,Cleveland,965,2154,82,3201,canvass,close,yes,no,state file
-2012,AR,4,05033,Crawford,1206,4265,184,5655,canvass,close,yes,yes,state file
-2012,AR,4,05039,Dallas,1408,1514,82,3004,canvass,close,yes,no,state file
-2012,AR,4,05043,Drew,2863,3489,180,6532,canvass,close,yes,no,state file
-2012,AR,4,05047,Franklin,1559,4748,158,6465,canvass,close,yes,no,state file
-2012,AR,4,05051,Garland,11767,26379,1890,40036,canvass,close,yes,no,state file
-2012,AR,4,05053,Grant,1752,4476,200,6428,canvass,close,yes,no,state file
-2012,AR,4,05057,Hempstead,2608,3673,366,6647,canvass,close,yes,no,state file
-2012,AR,4,05059,Hot Spring,3727,6883,479,11089,canvass,close,yes,no,state file
-2012,AR,4,05061,Howard,1433,2359,517,4309,canvass,close,yes,no,state file
-2012,AR,4,05069,Jefferson,15768,9454,731,25953,canvass,close,yes,yes,state file
-2012,AR,4,05071,Johnson,2461,5251,294,8006,canvass,close,yes,no,state file
-2012,AR,4,05073,Lafayette,1165,1501,97,2763,canvass,close,yes,no,state file
-2012,AR,4,05081,Little River,2088,2443,277,4808,canvass,close,yes,no,state file
-2012,AR,4,05083,Logan,1800,5324,170,7294,canvass,close,yes,no,state file
-2012,AR,4,05087,Madison,1906,4398,213,6517,canvass,close,yes,no,state file
-2012,AR,4,05091,Miller,5037,9149,584,14770,canvass,close,yes,no,state file
-2012,AR,4,05097,Montgomery,865,2368,135,3368,canvass,close,yes,no,state file
-2012,AR,4,05099,Nevada,1363,1810,134,3307,canvass,close,yes,no,state file
-2012,AR,4,05101,Newton,743,1108,126,1977,canvass,close,yes,yes,state file
-2012,AR,4,05109,Pike,978,2652,106,3736,canvass,close,yes,no,state file
-2012,AR,4,05113,Polk,1510,5832,279,7621,canvass,close,yes,no,state file
-2012,AR,4,05127,Scott,698,2758,158,3614,canvass,close,yes,no,state file
-2012,AR,4,05131,Sebastian,926,4079,132,5137,canvass,close,yes,yes,state file
-2012,AR,4,05133,Sevier,1404,2318,491,4213,canvass,close,yes,no,state file
-2012,AR,4,05149,Yell,1258,4511,153,5922,canvass,close,yes,no,state file
+2012,AR,4,05027,Columbia,3399,5116,362,8877,canvass,exact,yes,no,state file
+2012,AR,4,05103,Ouachita,5306,4425,213,9944,canvass,exact,yes,no,state file
+2012,AR,4,05139,Union,6601,8935,480,16016,canvass,exact,yes,no,state file
+2012,AR,4,05003,Ashley,4089,3537,151,7777,canvass,exact,yes,no,state file
+2012,AR,4,05011,Bradley,1649,1840,81,3570,canvass,exact,yes,no,state file
+2012,AR,4,05013,Calhoun,984,1115,43,2142,canvass,exact,yes,no,state file
+2012,AR,4,05019,Clark,3727,4285,243,8255,canvass,exact,yes,no,state file
+2012,AR,4,05025,Cleveland,965,2154,82,3201,canvass,exact,yes,no,state file
+2012,AR,4,05033,Crawford,1206,4265,184,5655,canvass,exact,yes,yes,state file
+2012,AR,4,05039,Dallas,1408,1514,82,3004,canvass,exact,yes,no,state file
+2012,AR,4,05043,Drew,2863,3489,180,6532,canvass,exact,yes,no,state file
+2012,AR,4,05047,Franklin,1559,4748,158,6465,canvass,exact,yes,no,state file
+2012,AR,4,05051,Garland,11767,26379,1890,40036,canvass,exact,yes,no,state file
+2012,AR,4,05053,Grant,1752,4476,200,6428,canvass,exact,yes,no,state file
+2012,AR,4,05057,Hempstead,2608,3673,366,6647,canvass,exact,yes,no,state file
+2012,AR,4,05059,Hot Spring,3727,6883,479,11089,canvass,exact,yes,no,state file
+2012,AR,4,05061,Howard,1433,2359,517,4309,canvass,exact,yes,no,state file
+2012,AR,4,05069,Jefferson,15768,9454,731,25953,canvass,exact,yes,yes,state file
+2012,AR,4,05071,Johnson,2461,5251,294,8006,canvass,exact,yes,no,state file
+2012,AR,4,05073,Lafayette,1165,1501,97,2763,canvass,exact,yes,no,state file
+2012,AR,4,05081,Little River,2088,2443,277,4808,canvass,exact,yes,no,state file
+2012,AR,4,05083,Logan,1800,5324,170,7294,canvass,exact,yes,no,state file
+2012,AR,4,05087,Madison,1906,4398,213,6517,canvass,exact,yes,no,state file
+2012,AR,4,05091,Miller,5037,9149,584,14770,canvass,exact,yes,no,state file
+2012,AR,4,05097,Montgomery,865,2368,135,3368,canvass,exact,yes,no,state file
+2012,AR,4,05099,Nevada,1363,1810,134,3307,canvass,exact,yes,no,state file
+2012,AR,4,05101,Newton,743,1108,126,1977,canvass,exact,yes,yes,state file
+2012,AR,4,05109,Pike,978,2652,106,3736,canvass,exact,yes,no,state file
+2012,AR,4,05113,Polk,1510,5832,279,7621,canvass,exact,yes,no,state file
+2012,AR,4,05127,Scott,698,2758,158,3614,canvass,exact,yes,no,state file
+2012,AR,4,05131,Sebastian,926,4079,132,5137,canvass,exact,yes,yes,state file
+2012,AR,4,05133,Sevier,1404,2318,491,4213,canvass,exact,yes,no,state file
+2012,AR,4,05149,Yell,1258,4511,153,5922,canvass,exact,yes,no,state file
 2012,AZ,1,04001,Apache,17456,6612,1253,25321,openelections,exact,yes,no,county
 2012,AZ,1,04005,Coconino,28627,18405,3237,50269,openelections,exact,yes,no,county
 2012,AZ,1,04007,Gila,4330,2943,766,8039,openelections,exact,yes,yes,county
@@ -3767,6 +3796,35 @@ year,state,district,county_fips,county_name,dem,gop,oth,total,source,status,geom
 2012,WY,1,56041,Uinta,1512,6077,672,8261,openelections-precinct,exact,yes,no,per-county precinct
 2012,WY,1,56043,Washakie,613,2995,248,3856,openelections-precinct,exact,yes,no,per-county precinct
 2012,WY,1,56045,Weston,360,2670,272,3302,openelections-precinct,exact,yes,no,per-county precinct
+2014,AK,1,02013,Aleutians East,172,401,32,605,aggregate,exact,yes,no,precinct (borough crosswalk)
+2014,AK,1,02016,Aleutians West,502,606,85,1193,aggregate,exact,yes,no,precinct (borough crosswalk)
+2014,AK,1,02020,Anchorage,53746,54851,7903,116500,aggregate,exact,yes,no,precinct (borough crosswalk)
+2014,AK,1,02050,Bethel,1977,2746,308,5031,aggregate,exact,yes,no,precinct (borough crosswalk)
+2014,AK,1,02060,Bristol Bay,139,246,28,413,aggregate,exact,yes,no,precinct (borough crosswalk)
+2014,AK,1,02068,Denali,364,484,98,946,aggregate,exact,yes,no,precinct (borough crosswalk)
+2014,AK,1,02070,Dillingham,794,976,96,1866,aggregate,exact,yes,no,precinct (borough crosswalk)
+2014,AK,1,02090,Fairbanks North Star,12885,17577,3667,34129,aggregate,exact,yes,no,precinct (borough crosswalk)
+2014,AK,1,02100,Haines,833,594,84,1511,aggregate,exact,yes,no,precinct (borough crosswalk)
+2014,AK,1,02105,Hoonah-Angoon,593,580,100,1273,aggregate,exact,yes,no,precinct (borough crosswalk)
+2014,AK,1,02110,Juneau,8449,5740,1052,15241,aggregate,exact,yes,no,precinct (borough crosswalk)
+2014,AK,1,02122,Kenai Peninsula,8061,14110,2356,24527,aggregate,exact,yes,no,precinct (borough crosswalk)
+2014,AK,1,02130,Ketchikan Gateway,1789,3022,450,5261,aggregate,exact,yes,no,precinct (borough crosswalk)
+2014,AK,1,02150,Kodiak Island,2011,2201,286,4498,aggregate,exact,yes,no,precinct (borough crosswalk)
+2014,AK,1,02158,Kusilvak,685,1447,89,2221,aggregate,exact,yes,no,precinct (borough crosswalk)
+2014,AK,1,02164,Lake and Peninsula,164,282,30,476,aggregate,exact,yes,no,precinct (borough crosswalk)
+2014,AK,1,02170,Matanuska-Susitna,11583,21683,3876,37142,aggregate,exact,yes,no,precinct (borough crosswalk)
+2014,AK,1,02180,Nome,1130,2010,170,3310,aggregate,exact,yes,no,precinct (borough crosswalk)
+2014,AK,1,02185,North Slope,693,1411,136,2240,aggregate,exact,yes,no,precinct (borough crosswalk)
+2014,AK,1,02188,Northwest Arctic,657,1320,107,2084,aggregate,exact,yes,no,precinct (borough crosswalk)
+2014,AK,1,02195,Petersburg,532,766,148,1446,aggregate,exact,yes,no,precinct (borough crosswalk)
+2014,AK,1,02198,Prince of Wales-Hyder,840,1352,208,2400,aggregate,exact,yes,no,precinct (borough crosswalk)
+2014,AK,1,02220,Sitka,1972,1777,280,4029,aggregate,exact,yes,no,precinct (borough crosswalk)
+2014,AK,1,02230,Skagway,320,220,60,600,aggregate,exact,yes,no,precinct (borough crosswalk)
+2014,AK,1,02240,Southeast Fairbanks,689,1906,309,2904,aggregate,exact,yes,no,precinct (borough crosswalk)
+2014,AK,1,02261,Valdez-Cordova,1589,2029,315,3933,aggregate,exact,yes,no,precinct (borough crosswalk)
+2014,AK,1,02275,Wrangell,259,671,80,1010,aggregate,exact,yes,no,precinct (borough crosswalk)
+2014,AK,1,02282,Yakutat,168,161,25,354,aggregate,exact,yes,no,precinct (borough crosswalk)
+2014,AK,1,02290,Yukon-Koyukuk,1006,1403,189,2598,aggregate,exact,yes,no,precinct (borough crosswalk)
 2014,AL,1,01003,Baldwin,7291,38685,89,46065,canvass,exact,yes,no,state file
 2014,AL,1,01025,Clarke,820,2128,2,2950,canvass,exact,yes,yes,state file
 2014,AL,1,01053,Escambia,2578,6396,6,8980,canvass,exact,yes,no,state file
