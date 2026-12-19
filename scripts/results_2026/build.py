@@ -165,6 +165,94 @@ def ap_race(key, r):
     return race
 
 
+# ---------------------------------------------------------------- certified counts (federal + governor)
+
+# civicAPI stopped on 2026-11-28, before most states certified. data-entry/results_2026_certified.json
+# (scripts/build-results-certified.py) holds AP's certified count for every Senate, governor and House race
+# not read from a state file. User rule, 2026-12-18: the state-certified count comes first, and the county
+# rows must add up to it. So a race still on civicAPI takes the certified count here, by the same merge
+# rule as scripts/build-results-snapshot.ts certify(): AP's named candidates replace the feed's counts, AP's
+# write-in total replaces the feed's write-ins when AP has one, anything else the feed lists stays; AP's
+# county rows replace the feed's when AP has them (they add up to the race per candidate). The certified
+# file is the previous run's: run this build again after build-results-certified.py.
+CERT_FILE = ENTRY / "results_2026_certified.json"
+CERT_OFFICES = ("senate", "governor", "house")
+
+
+def _nk(name):
+    """name_key with typographic quotes made plain: AP prints O’Donnell, the feed O'Donnell."""
+    return name_key(re.sub(r"[’‘`]", "'", name))
+
+
+def certified_race(key, cert, cur):
+    feed_wi = {c for c in cur.state if is_write_in(c)}
+    ap_wi = sum(c["votes"] for c in cert["candidates"] if c["write_in"])
+    new = Race(key)
+    new.vote_for, new.contests = cur.vote_for, cur.contests
+    new.winner, new.incumbent = dict(cur.winner), dict(cur.incumbent)
+    names = {}   # certified name → the feed's spelling
+    for c, v in cur.state.items():
+        if ap_wi and c in feed_wi:
+            continue
+        new.state[c] = v
+        new.party[c] = cur.party.get(c, "")
+    used = set()
+    for c in cert["candidates"]:
+        if c["write_in"]:
+            continue
+        p = party_simple(c["party"], c["name"])
+        named = [f for f in new.state if f not in used and f not in feed_wi and _nk(f) == _nk(c["name"])]
+        hit = next((f for f in named if party_simple(new.party.get(f), f) == p), None) or (named[0] if len(named) == 1 else None)
+        if hit is None:
+            hit = c["name"]
+            new.party[hit] = c["party"]
+        used.add(hit)
+        names[c["name"]] = hit
+        new.state[hit] = c["votes"]
+    if ap_wi:
+        new.state["Write-in"] = ap_wi
+        new.party["Write-in"] = "Nonpartisan"
+    if cert.get("counties"):
+        kept = {c for c in new.state if c not in used and c != "Write-in"}   # feed-only candidates keep their county rows
+        for (f, c), v in cur.county.items():
+            if c in kept:
+                new.county[(f, c)] += v
+        for f, cc in cert["counties"].items():
+            new.county_name[f] = cc.get("name", "")
+            for c in cc["candidates"]:
+                n = "Write-in" if c["write_in"] else names.get(c["name"], c["name"])
+                if c["write_in"] and not ap_wi:
+                    continue
+                new.county[(f, n)] += c["votes"]
+    else:
+        new.county = defaultdict(int, cur.county)
+        new.county_name = dict(cur.county_name)
+    return new
+
+
+def apply_certified(chosen, ros):
+    if not CERT_FILE.exists():
+        log("certified counts: no results_2026_certified.json; federal and governor rows stay on the feed")
+        return
+    cert_all = json.loads(CERT_FILE.read_text())
+    src = {"kind": "certified", "source": "AP certified count (via NYT)", "url": "https://www.nytimes.com/interactive/2026/11/03/us/elections/results.html"}
+    n = moved = 0
+    for k, (race, s, meta, fetched) in list(chosen.items()):
+        if k[0] not in CERT_OFFICES or s.get("kind") != "civicapi" or k not in ros:
+            continue
+        cert = cert_all["races"].get(f"{k[0]}|{ros[k]['race_id']}")
+        if not cert or cert.get("kind") != "ap" or not cert.get("candidates"):
+            continue
+        new = certified_race(k, cert, race)
+        before, after = sum(race.state.values()), sum(new.state.values())
+        if dict(new.state) == dict(race.state) and dict(new.county) == dict(race.county):
+            continue
+        chosen[k] = (new, {**src, "url": cert.get("url") or src["url"]}, meta, cert_all.get("built", ""))
+        n += 1
+        moved += after - before
+    log(f"certified counts: {n} federal/governor races moved off the frozen civicAPI count ({moved:+,} votes)")
+
+
 # ---------------------------------------------------------------- candidates across sources
 
 def match_names(direct, civic):
@@ -343,6 +431,8 @@ def main():
             chosen[k] = (race, s, civ_meta.get(k), fetched)
             n += 1
         log(f"{st}: {n} races from {s['source']}")
+
+    apply_certified(chosen, ros)
 
     # AP fill-in (user's call, 2026-11-12): a state-leg race no official source has (AK, DE, MA,
     # NH, VT), or one the official feed has at 0 votes while AP has a count (KY, MI), takes AP's

@@ -1,9 +1,11 @@
 import { LedgerSectionHead } from "@/components/LedgerSectionHead";
 import { Fig, StandfirstHeader } from "@/components/StandfirstHeader";
 import SpecialsTable, { type SpecialRow } from "@/components/specials/SpecialsTable";
-import { pastElectionHref } from "@/lib/pastElections";
+import { specialPastElectionHref } from "@/lib/pastElections";
 import { statewideHref } from "@/lib/statewideRaces";
-import { OFFICE_LABEL, allSpecials, formatSpecialDate, specialHref, specialLead, type SpecialOffice } from "@/lib/specialElections";
+import { OFFICE_LABEL, allSpecials, formatSpecialDate, specialHref, specialLead, specialSeatHref, type SpecialOffice } from "@/lib/specialElections";
+
+const withHash = (href: string | null) => (href ? `${href}#electoral-history` : undefined);
 
 export const metadata = {
   title: "Special Elections, 2012–2026",
@@ -22,9 +24,13 @@ export default function SpecialsPage() {
       return {
         id: s.id,
         // A special held in the regular files opens its full past-election page (map, counties, districts).
-        href: (!s.concurrent_regular && (s.office === "senate" || s.office === "governor") ? pastElectionHref(s.office, s.seat, Number((s.first_round_date ?? s.date).slice(0, 4))) : undefined)
+        // The race's own page: the full past-election page (House, Senate, governor, statewide), or for a
+        // legislative special its district's Electoral History. The date opens this list's summary page.
+        href: specialPastElectionHref(s)
           ?? (s.office === "statewide" ? statewideHref(s.seat, Number(s.date.slice(0, 4))) : undefined)
+          ?? (s.office === "state-house" || s.office === "state-senate" ? withHash(specialSeatHref(s)) : undefined)
           ?? specialHref(s),
+        detailsHref: specialHref(s),
         date: s.date,
         dateLabel: formatSpecialDate(s.date),
         office: s.office,

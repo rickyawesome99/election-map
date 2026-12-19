@@ -1,0 +1,17 @@
+year,state,district,county_fips,county_name,dem,gop,oth,total,note
+2016,NJ,1,34005,Burlington,6000,4009,4303,14312,NJ Division of Elections certified results PDF (2016-official-general-results-house-of-representatives.pdf)
+2016,NJ,1,34007,Camden,130159,69503,6409,206071,same
+2016,NJ,1,34015,Gloucester,47072,38876,3440,89388,same
+2022,NY,19,36007,Broome,32906,34789,29,67724,NYS Board of Elections 2022CongressResults.xlsx sheet 19th CD (D+WFP / R+C lines; oth = scattering)
+2022,NY,19,36017,Chenango,5747,10948,12,16707,same
+2022,NY,19,36021,Columbia,16118,13428,7,29553,same
+2022,NY,19,36023,Cortland,7232,8775,8,16015,same
+2022,NY,19,36025,Delaware,7011,11440,2,18453,same
+2022,NY,19,36039,Greene,7693,12261,5,19959,same
+2022,NY,19,36077,Otsego,5812,6850,5,12667,same
+2022,NY,19,36105,Sullivan,9767,14529,5,24301,same
+2022,NY,19,36107,Tioga,6957,11893,5,18855,same
+2022,NY,19,36109,Tompkins,25933,9200,14,35147,same
+2022,NY,19,36111,Ulster,16333,11891,13,28237,same
+2022,TX,11,48329,Midland,0,40223,0,40223,"Texas SOS county-by-county canvass (Reports/47009). Probably a state data-entry error: 40,223 is Midland's total turnout, more than its governor vote, and the TLC precinct file gives 34,476; kept because the certified total (151,066, also the Clerk's) is built on it"
+2022,TX,11,48319,Mason,0,1717,0,1717,Texas SOS county-by-county canvass (Reports/47009)

@@ -2,6 +2,8 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { LedgerSectionHead } from "@/components/LedgerSectionHead";
 import { StandfirstHeader } from "@/components/StandfirstHeader";
+import { specialPastElectionHref } from "@/lib/pastElections";
+import { statewideHref } from "@/lib/statewideRaces";
 import { OFFICE_LABEL, formatSpecialDate, specialById, specialField, specialLead, specialSeatHref, specialsForSeat } from "@/lib/specialElections";
 
 export const dynamicParams = true;
@@ -35,6 +37,7 @@ export default async function SpecialPage({ params }: Props) {
   const total = s.total_votes || listed;
   const other = total - listed;
   const seatHref = specialSeatHref(s);
+  const fullHref = specialPastElectionHref(s) ?? (s.office === "statewide" ? statewideHref(s.seat, Number(s.date.slice(0, 4))) : undefined);
   const siblings = specialsForSeat(s.office, s.state, s.seat).filter((x) => x.id !== s.id);
   const winner = field.find((c) => c.winner) ?? field[0];
   const headline = winner
@@ -134,6 +137,7 @@ export default async function SpecialPage({ params }: Props) {
           <LedgerSectionHead label="About this election" />
           <dl>
             <Info label="Seat">{seatHref ? <Link prefetch={false} href={seatHref} className="underline underline-offset-2">{s.seat_label}</Link> : s.seat_label}</Info>
+            {fullHref && <Info label="Full results"><Link prefetch={false} href={fullHref} className="underline underline-offset-2">Map, counties and the seat&apos;s other elections</Link></Info>}
             <Info label="Decided">{formatSpecialDate(s.date)}{s.first_round_date ? `; first round ${formatSpecialDate(s.first_round_date)}` : ""}</Info>
             {s.vacated_by && <Info label="Vacancy">{s.vacated_by}{s.reason ? `. ${s.reason}` : ""}</Info>}
             {s.first_round && <Info label="First round">{s.first_round}</Info>}

@@ -41,6 +41,9 @@ YEARS = [2016, 2018, 2020, 2022, 2024]
 # Per-district-by-county sources produced by the sibling fetchers, keyed by the source name the
 # output CSV records. Highest priority first.
 OFFICIAL_SOURCES = {
+    # a state's certified canvass by district and county, entered by hand where every other source was short or
+    # wrong (results audit 2026-12-18: NJ-01 2016, NY-19 2022, TX-11 2022); each district equals its certified total
+    "canvass": "data-entry/house_district_county_canvass.csv",
     # districts rebuilt from precinct returns, each equal to its certified total (scripts/precincts/correct_site_house_counties.py)
     "precinct": "data-entry/house_district_county_precinct.csv",
     "maine-rcv": "data-entry/house_district_county_maine_rcv.csv",
@@ -49,7 +52,7 @@ OFFICIAL_SOURCES = {
     "openelections": "data-entry/house_district_county_openelections.csv",
     "wikipedia": "data-entry/house_district_county_wikipedia.csv",
 }
-OFFICIAL_PRIORITY = ["precinct", "maine-rcv", "indiana", "louisiana", "openelections", "wikipedia"]
+OFFICIAL_PRIORITY = ["canvass", "precinct", "maine-rcv", "indiana", "louisiana", "openelections", "wikipedia"]
 # General elections actually DECIDED by ranked-choice rounds (the certified total is the final
 # round). By-county rows for these must be the final round too — a source that only has the
 # first round is labelled `first-round`, never passed off as the result. ME-01 and ME-02 2020

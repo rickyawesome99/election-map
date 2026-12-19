@@ -1,4 +1,4 @@
-built 2026-12-18T05:16:36Z
+built 2026-12-19T03:20:45Z
 civicAPI: 5166 races from 5166 payloads; 0 skipped
 AL: 149 races from Alabama Secretary of State
 AZ: 70 races from Arizona Secretary of State
@@ -25,6 +25,7 @@ VT: 127 races from Vermont Secretary of State
 WA: 132 races from Washington Secretary of State
 WI: 125 races from Wisconsin Elections Commission
 WY: 82 races from Wyoming Secretary of State
+certified counts: 233 federal/governor races moved off the frozen civicAPI count (+906,370 votes)
 AP fill-in (unofficial): 789 races: AK 50 AR 1 CA 4 KS 75 KY 61 LA 1 MI 43 MO 12 NH 227 NV 27 NY 127 OH 105 OR 36 PA 1 TN 2 TX 15 WV 2
 runoff ('state_house', 'GA', '151', 0): {'Mike Cheokas': 5035, 'Ethan Wolfe': 3918} replaces the first round {'Mike Cheokas': 9403, 'Ethan Wolfe': 8022, 'Travis Lockhart': 2212}
 runoff ('state_house', 'MS', '70', 1): {'Marcus A. Cheatham': 1156, 'James Lott III': 1088} replaces the first round {'Marcus A. Cheatham': 3427, 'James Lott III': 2432, 'Imelda A. Brown': 1823}

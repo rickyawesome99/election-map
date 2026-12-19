@@ -31,17 +31,17 @@
 - al-public-service-commission-president-2024: census blocks, 119th Congress; divided counties by 2024 PRES
 - al-secretary-of-state-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS
 - al-treasurer-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS
-- ar-attorney-general-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS (1 counties by 2020 USS+PRES)
+- ar-attorney-general-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS
 - ar-attorney-general-2026: census blocks, 119th Congress; divided counties by 2026 GOV+USS
-- ar-auditor-of-state-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS (1 counties by 2020 USS+PRES)
+- ar-auditor-of-state-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS
 - ar-auditor-of-state-2026: census blocks, 119th Congress; divided counties by 2026 GOV+USS
-- ar-commissioner-of-state-lands-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS (1 counties by 2020 USS+PRES)
+- ar-commissioner-of-state-lands-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS
 - ar-commissioner-of-state-lands-2026: census blocks, 119th Congress; divided counties by 2026 GOV+USS
-- ar-lieutenant-governor-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS (1 counties by 2020 USS+PRES)
+- ar-lieutenant-governor-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS
 - ar-lieutenant-governor-2026: census blocks, 119th Congress; divided counties by 2026 GOV+USS
-- ar-secretary-of-state-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS (1 counties by 2020 USS+PRES)
+- ar-secretary-of-state-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS
 - ar-secretary-of-state-2026: census blocks, 119th Congress; divided counties by 2026 GOV+USS
-- ar-treasurer-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS (1 counties by 2020 USS+PRES)
+- ar-treasurer-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS
 - ar-treasurer-2026: census blocks, 119th Congress; divided counties by 2026 GOV+USS
 - az-attorney-general-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS
 - az-secretary-of-state-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS
@@ -63,9 +63,9 @@
 - ct-comptroller-2026: census blocks, 119th Congress; divided counties by 2026 GOV
 - ct-secretary-of-the-state-2026: census blocks, 119th Congress; divided counties by 2026 GOV
 - ct-treasurer-2026: census blocks, 119th Congress; divided counties by 2026 GOV
-- fl-attorney-general-2026: census blocks, 2026 lines (state block file); divided counties by 2024 USS+PRES
-- fl-chief-financial-officer-2026: census blocks, 2026 lines (state block file); divided counties by 2024 USS+PRES
-- fl-commissioner-of-agriculture-2026: census blocks, 2026 lines (state block file); divided counties by 2024 USS+PRES
+- fl-attorney-general-2026: census blocks, 2026 lines (state block file); divided counties by 2026 GOV+USS
+- fl-chief-financial-officer-2026: census blocks, 2026 lines (state block file); divided counties by 2026 GOV+USS
+- fl-commissioner-of-agriculture-2026: census blocks, 2026 lines (state block file); divided counties by 2026 GOV+USS
 - ga-public-service-commission-district-2-2025-special: census blocks, 119th Congress; divided counties by 2024 PRES
 - ga-public-service-commission-district-3-2018: census blocks, 116th Congress; divided counties by 2018 GOV
 - ga-public-service-commission-district-3-2025-special: census blocks, 119th Congress; divided counties by 2024 PRES
@@ -88,12 +88,12 @@
 - ia-treasurer-of-state-2018: census blocks, 116th Congress; divided counties by 2018 GOV
 - ia-treasurer-of-state-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS
 - ia-treasurer-of-state-2026: census blocks, 119th Congress; divided counties by 2026 GOV+USS
-- id-attorney-general-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS (1 counties by 2020 USS+PRES)
-- id-controller-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS (1 counties by 2020 USS+PRES)
-- id-lieutenant-governor-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS (1 counties by 2020 USS+PRES)
-- id-secretary-of-state-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS (1 counties by 2020 USS+PRES)
-- id-superintendent-of-public-instruction-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS (1 counties by 2020 USS+PRES)
-- id-treasurer-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS (1 counties by 2020 USS+PRES)
+- id-attorney-general-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS
+- id-controller-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS
+- id-lieutenant-governor-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS
+- id-secretary-of-state-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS
+- id-superintendent-of-public-instruction-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS
+- id-treasurer-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS
 - il-attorney-general-2026: census blocks, 119th Congress; divided counties by 2024 PRES
 - il-comptroller-2026: census blocks, 119th Congress; divided counties by 2024 PRES
 - il-secretary-of-state-2026: census blocks, 119th Congress; divided counties by 2024 PRES

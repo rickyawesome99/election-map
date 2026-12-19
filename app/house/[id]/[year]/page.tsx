@@ -1,7 +1,7 @@
 import { notFound } from "next/navigation";
 import PastElectionPage from "@/components/PastElectionPage";
 import FinalForecastSections, { hasFinalForecast } from "@/components/FinalForecastSections";
-import { getPastElection, listPastElections } from "@/lib/pastElections";
+import { getPastElectionBySegment, listPastElections } from "@/lib/pastElections";
 
 // One page per past U.S. House election, nested under its district: the URL that seat pages,
 // candidate pages, state pages and county pages link to for a specific past result.
@@ -14,7 +14,7 @@ export async function generateStaticParams() {
 
 export async function generateMetadata({ params }: { params: Promise<{ id: string; year: string }> }) {
   const { id, year } = await params;
-  const e = getPastElection("house", id, parseInt(year, 10));
+  const e = getPastElectionBySegment("house", id, year);
   if (!e) return { title: "Election Not Found" };
   const winner = e.winner === "dem" ? e.dem : e.rep;
   const loser = e.winner === "dem" ? e.rep : e.dem;
@@ -26,10 +26,10 @@ export async function generateMetadata({ params }: { params: Promise<{ id: strin
 
 export default async function Page({ params }: { params: Promise<{ id: string; year: string }> }) {
   const { id, year } = await params;
-  const e = getPastElection("house", id, parseInt(year, 10));
+  const e = getPastElectionBySegment("house", id, year);
   if (!e) notFound();
   // 2026: the race's final forecast, archived here from the seat page.
-  const forecast = hasFinalForecast("house", e.seatId, e.year)
+  const forecast = /^\d{4}$/.test(year) && hasFinalForecast("house", e.seatId, e.year)
     ? <FinalForecastSections office="house" seatId={e.seatId} sectionClassName="mt-6" pollsLabel="Polls in the forecast" />
     : undefined;
   return <PastElectionPage election={e} forecast={forecast} />;

@@ -1,10 +1,10 @@
 "use client";
 
-import type { ReactNode } from "react";
+import type { CSSProperties, ReactNode } from "react";
 import { filterMapZoomEvent } from "@/lib/mapZoom";
 import { useState, useRef, useEffect, useCallback, useMemo } from "react";
 import { ComposableMap, Geographies, Geography, ZoomableGroup } from "react-simple-maps";
-import { fitStateProjection, type ProjectionConfig } from "@/lib/mapProjection";
+import { fitStateProjection, stateAspect, type ProjectionConfig } from "@/lib/mapProjection";
 import { getRaceColor, getIndColor, getLeaderColor } from "@/lib/colorScale";
 import { useMapTooltip } from "@/lib/useMapTooltip";
 import { useDesktopPointer } from "@/lib/useDesktopPointer";
@@ -94,6 +94,13 @@ export const BUBBLE_LINE = "var(--app-border)";
 export const bubbleNetOf = (r: CountyMapResult | null | undefined) => r?.remaining?.net ?? r?.net ?? 0;
 export const bubbleMaxNet = (counties: CountyMapEntry[]) => Math.max(0, ...counties.map((c) => Math.abs(bubbleNetOf(c.result))));
 /** Largest circle's radius for a map of this size. */
+/** The shortest a phone map gets, however wide the state. */
+export const PHONE_MIN_HEIGHT = 100;
+/** The tallest a phone map gets. */
+export const PHONE_MAX_HEIGHT = 300;
+/** The past pages' map height on desktop, fixed so it doesn't change with the left column. */
+export const DESKTOP_MAP_HEIGHT = 341;
+
 export const bubbleMaxR = (width: number, height: number) => Math.max(12, Math.min(30, Math.min(width, height) * 0.085));
 export function bubbleRadius(net: number, maxNet: number, maxR: number): number {
   if (maxNet <= 0 || net === 0) return 0;
@@ -164,9 +171,8 @@ export default function PastElectionCountyMap({
   reservePanel?: boolean;
   /** The click panel's layout: "wide" where the map has the page's full width (race pages). */
   panelSize?: "compact" | "wide" | "small";
-  /** Desktop only: fill a parent of fixed height (a flex column) instead of setting it. The map
-   *  takes `height` when there's room and gives up space down to 180px when the selected
-   *  county's panel needs it, so opening a panel never makes the column taller. */
+  /** The past pages' map: `height` on desktop whatever the page beside it holds; on phones only
+   *  as tall as the shape needs at the width, up to PHONE_MAX_HEIGHT. */
   fill?: boolean;
   /** Draw each county's remaining net votes as a circle over plain land (the Results page). */
   bubbles?: boolean;
@@ -238,6 +244,10 @@ export default function PastElectionCountyMap({
     return () => ro.disconnect();
   }, [measure]);
 
+  // Phones, `fill` maps (the past pages): only as tall as the state needs at this width, up to
+  // PHONE_MAX_HEIGHT, so a wide state leaves no blank band above and below. Desktop keeps `height`.
+  const aspect = fill ? stateAspect(stateAbbr) : null;
+  const phoneHeight = aspect && mapViewport ? Math.min(height, PHONE_MAX_HEIGHT, Math.max(PHONE_MIN_HEIGHT, Math.ceil(mapViewport.width * aspect))) : null;
   const autoProj = useMemo<ProjectionConfig | null>(() => (mapViewport ? fitStateProjection(stateAbbr, mapViewport.width, mapViewport.height) : null), [stateAbbr, mapViewport]);
   const proj = STATE_PROJ[stateAbbr] ?? DEFAULT_PROJ;
   const mapStroke = bubbles ? BUBBLE_LINE : "var(--app-bg)";
@@ -317,7 +327,7 @@ export default function PastElectionCountyMap({
     // The current figures, not those saved when the county was clicked: the map's layer may have changed since.
     const result = byFips.get(c.fips) ?? null;
     if (!result) return { kind: "message", title, message: "No county result on file." };
-    if (result.figure) return { kind: "figure", title, label: result.figure.label, value: result.figure.value, valueColor: result.figure.color };
+    if (result.figure) return { kind: "figure", title, label: result.figure.label, value: result.figure.value, valueColor: result.figure.color, votes: result.totalVotes };
     const sd = countySides(result, { name: demName, party: demParty }, { name: repName, party: repParty });
     return {
       kind: "result", title,
@@ -330,8 +340,8 @@ export default function PastElectionCountyMap({
   };
 
   return (
-    <div className={fill ? "md:flex md:h-full md:flex-col" : undefined}>
-      <div ref={containerRef} data-map-pin="" className={`relative${fill ? " md:min-h-[180px] md:shrink" : ""}`} style={{ height, background: "var(--app-bg)" }} onMouseMove={onTooltipMove}>
+    <div>
+      <div ref={containerRef} data-map-pin="" className={`relative${fill ? " h-[var(--map-h-sm)] md:h-[var(--map-h)]" : ""}`} style={fill ? { "--map-h": `${height}px`, "--map-h-sm": `${phoneHeight ?? Math.min(height, PHONE_MAX_HEIGHT)}px`, background: "var(--app-bg)" } as CSSProperties : { height, background: "var(--app-bg)" }} onMouseMove={onTooltipMove}>
         {hovered && <CountyTooltip {...card(hovered)} boxRef={tooltipRef} className="absolute z-20 hidden md:block" />}
         {pinTaps && selected && pin?.fips === selected.fips && (
           <PinnedMapCard pin={pin.at} label={selected.name}>

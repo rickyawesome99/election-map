@@ -37,6 +37,8 @@ export type PastRaceRow = {
   flipped?: boolean;
   totalVotes: number | null;
   uncontested: boolean;
+  /** Printed "Unopposed": no opponent and no counted write-in or other vote. */
+  unopposed: boolean;
 };
 
 export type PastRaceTable = { office: MapOffice; year: number; rows: PastRaceRow[] };

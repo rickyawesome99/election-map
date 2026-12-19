@@ -1,4 +1,4 @@
-import { specialResultRows } from "@/lib/specialElections";
+import { specialById, specialResultRows } from "@/lib/specialElections";
 import Link from "next/link";
 import { houseData, houseDistrictInfo, houseStatewideResults, presPastResults, senateData, senateNoElection, senateHoldovers, electionYear } from "@/data/forecastData";
 import { candidatePageHref } from "@/lib/candidatePages";
@@ -23,7 +23,7 @@ import VoteHistoryTabbedSection from "@/components/VoteHistoryTabbedSection";
 import { forecastRace, forecastsFor, raceCard, projectRaceResults, projectedCountyMapEntries } from "@/lib/final2026";
 import { senateCandidatesByYear, specialSenateCandidatesByYear } from "@/data/senateCandidatesByYear";
 import { governorCandidatesByYear } from "@/data/governorCandidatesByYear";
-import { pastElectionHref, seatResults, seatSwingBaseline } from "@/lib/pastElections";
+import { pastElectionHref, seatResults, seatSwingBaseline, specialPastElectionHref } from "@/lib/pastElections";
 import { PAGE_CONTAINER } from "@/lib/pageLayout";
 import FinalForecastSections from "@/components/FinalForecastSections";
 import { StatePill, OfficePill, HeldPill, PILL } from "@/components/RaceHeroPills";
@@ -161,7 +161,8 @@ export default async function HousePage({ params }: { params: Promise<{ id: stri
   });
   // Special elections for the seat sit in the same list, after the regular election of their year
   // when both were on the same ballot (lib/specialElections.ts).
-  const specialRows = specialResultRows("house", stateAbbr, race.name);
+  const specialRows = specialResultRows("house", stateAbbr, race.name)
+    .map((r) => ({ ...r, electionHref: specialPastElectionHref(specialById(r.electionHref.replace(/^\/specials\//, ""))!) ?? r.electionHref }));
   const pastResultsWithDiff = [
     ...regularResultsWithDiff.map((r) => ({ ...r, sortKey: `${r.year}-11-99` })),
     ...specialRows.map((r) => ({ ...r, sortKey: r.date })),

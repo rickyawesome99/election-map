@@ -50,7 +50,7 @@ export type CountyTooltipProps = Base & (
   | { kind: "tpl"; /** R-positive; null when the county has none. */ tpl: number | null; votes: number | null }
   | { kind: "message"; /** A name headline gets its party letter after it, "(D)", so the party never rests on colour alone; `tag: false` for a headline that is not a person ("Uncontested"). */ headline?: { text: string; party: Party; tag?: boolean }; message?: string }
   /** One figure with its label (the turnout map, the TPL hub map): the value as the serif headline, the metric name under it, and an optional note with the numbers behind it. With no note the box shrinks to fit. */
-  | { kind: "figure"; label: string; value: string | null; note?: string; /** The headline's color (default the primary text color). */ valueColor?: string }
+  | { kind: "figure"; label: string; value: string | null; note?: string; /** The headline's color (default the primary text color). */ valueColor?: string; /** The county's vote total, in a Votes row under the label (the past pages' Swing view). */ votes?: number | null }
 );
 
 const WIDTH = 214;
@@ -146,6 +146,7 @@ export default function CountyTooltip(props: CountyTooltipProps) {
           ? <div className="mt-1 tabular-nums" style={{ ...headline, color: props.valueColor ?? "var(--app-text-primary)" }}>{props.value}</div>
           : <div className="mt-1 text-[12px]" style={{ color: "var(--app-text-very-muted)" }}>No count</div>}
         <div className={`mt-0.5 ${label}`} style={{ color: "var(--app-text-muted)" }}>{props.label}</div>
+        {props.votes != null && <div className="mt-1 flex items-baseline gap-2 tabular-nums">{votesLabel}{votesFigure(props.votes)}</div>}
         {props.note && <div className="mt-1.5 text-[11.5px] leading-snug tabular-nums" style={{ color: "var(--app-text-muted)" }}>{props.note}</div>}
       </>
     );
@@ -217,7 +218,7 @@ export default function CountyTooltip(props: CountyTooltipProps) {
                 its label lifted above it out of the flow. */}
             <div className="mt-0.5 flex items-baseline justify-between gap-5">
               <div className="tabular-nums" style={{ ...headline, color: fig.color }}>{fig.text}</div>
-              {/* A vote-lead headline is long (D+286,123), so the votes total gives way to it. */}
+              {/* A vote-lead headline is long (D+286,123): the bubbles maps' total is a row under the candidates instead. */}
               {totalVotes != null && !props.voteLead && <div className="relative text-right">{<div className="absolute bottom-full right-0">{votesLabel}</div>}{votesFigure(totalVotes)}</div>}
             </div>
             {/* The share bar, under the margin. */}
@@ -242,6 +243,13 @@ export default function CountyTooltip(props: CountyTooltipProps) {
               {props.third && row(lastName(props.third.name), props.third.pct, props.third.votes, partyText(thirdParty(props.third.tag)), false, undefined, false, `(${props.third.tag})`)}
               {other.show && row("Other", other.pct, other.votes, "var(--app-text-very-muted)", true)}
             </>
+          )}
+          {/* The bubbles maps: the vote total, which the vote-lead headline has no room beside. It sits in
+              the candidates' votes column: the rows' grid with an empty percent cell. */}
+          {props.voteLead && totalVotes != null && !projected && (
+            <div className={`grid items-baseline ${isCard ? "gap-x-2" : "gap-x-2.5"}`} style={{ gridTemplateColumns: "minmax(0,1fr) auto auto" }}>
+              {votesLabel}{votesFigure(totalVotes)}<span className="min-w-[3.7em]" aria-hidden="true" />
+            </div>
           )}
           {projected && dem.votes != null && rep.votes != null && (() => {
             // The lead in raw votes, party-signed like the margin.

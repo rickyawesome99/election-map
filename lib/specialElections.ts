@@ -1,5 +1,8 @@
 import "server-only";
 import raw from "@/data/specialElections.json";
+import specialDistricts from "@/data/generated/special-districts.json";
+import { districtPath } from "@/lib/stateLegAtlas";
+import type { Chamber } from "@/data/stateLegDistricts";
 
 // Every special election the site tracks, November 2012 to the present, all offices. Built by
 // scripts/specials/build_master.py (data-entry/specials/special_elections.csv is the readable copy).
@@ -110,6 +113,9 @@ export function specialSeatHref(s: SpecialElection): string | null {
   if (s.office === "house") return `/house/${s.seat.toLowerCase()}`;
   if (s.office === "senate") return `/senate/${s.seat.toLowerCase()}`;
   if (s.office === "governor") return `/governor/${s.seat.toLowerCase()}`;
+  // A legislative special: the district page it is listed on (scripts/buildStateLegAtlasSlices.ts resolves the seat).
+  const d = (specialDistricts as Record<string, { chamber: string; key: string }>)[s.id];
+  if (d) return districtPath(s.state.toLowerCase(), d.chamber as Chamber, d.key);
   return null;
 }
 

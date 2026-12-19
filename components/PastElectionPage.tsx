@@ -60,7 +60,9 @@ function headline(e: PastElection): string {
     if (w.incumbent) return `${lastName(w.name)} holds ${e.stateName} by ${pts} points`;
     return `${lastName(w.name)} carries ${e.stateName} by ${pts} points`;
   }
-  if (e.uncontested) return `${lastName(w.name)} wins unopposed`;
+  if (e.unopposed) return `${lastName(w.name)} wins unopposed`;
+  // No opponent on the ballot, but write-ins were counted: the winner's share, as there is no runner-up to name.
+  if (e.uncontested) return `${lastName(w.name)} ${w.incumbent && !w.appointed ? "re-elected" : "wins"} with ${w.pct.toFixed(1)}% of the vote`;
   if (w.incumbent && !w.appointed) return `${lastName(w.name)} re-elected over ${lastName(l.name)} by ${pts} points`;
   if (l.incumbent) return `${lastName(w.name)} unseats ${lastName(l.name)} by ${pts} points`;
   if (e.previous && e.previous.winnerParty !== w.party) return `${lastName(w.name)} flips the seat by ${pts} points`;
@@ -107,8 +109,9 @@ function CandidateRow({ c, e }: { c: PastElectionCandidate; e: PastElection }) {
       <div className="ml-3 min-w-0">
         {/* A long name wraps rather than truncating; the badge follows its last word. */}
         <div className="min-w-0 text-[17px] font-semibold leading-tight" style={{ color: "var(--app-text-primary)" }}>
-          {hasName ? <CandidateLink name={c.name} state={e.stateAbbr} className="hover:underline">{c.name}</CandidateLink> : c.name}
-          {isWinner && !e.uncontested && (
+          {hasName && c.href ? <Link prefetch={false} href={c.href} className="hover:underline">{c.name}</Link>
+            : hasName && c.href === undefined ? <CandidateLink name={c.name} state={e.stateAbbr} className="hover:underline">{c.name}</CandidateLink> : c.name}
+          {isWinner && !e.unopposed && (
             <span className="ml-2 inline-block whitespace-nowrap rounded px-1.5 py-0.5 align-[2px] text-[10.5px] font-bold uppercase leading-none tracking-wider" style={{ background: `color-mix(in srgb, ${color} 18%, transparent)`, color }}>Winner</span>
           )}
         </div>
@@ -193,7 +196,7 @@ export default function PastElectionPage({ election: e, forecast }: { election: 
           />
           <nav aria-label="Other elections for this seat" className="flex items-baseline gap-3 overflow-x-auto">
             <span className="text-[11px]" style={{ color: "var(--app-text-very-muted)" }}>This seat</span>
-            {seatEls.map((s) => s.year === e.year ? (
+            {seatEls.map((s) => s.href === e.href ? (
               <span key={s.href} className="tabular-nums" style={{ fontFamily: "var(--font-serif)", fontSize: "1.25rem", fontWeight: 700, borderBottom: "2px solid var(--app-text-primary)", color: "var(--app-text-primary)" }} aria-current="page">
                 {s.year}{s.isSpecial ? "*" : ""}
               </span>
@@ -246,8 +249,8 @@ export default function PastElectionPage({ election: e, forecast }: { election: 
               <div className="mt-3 grid grid-cols-3 gap-3">
                 <div style={{ borderTop: "1px solid var(--app-border)", paddingTop: 6 }}>
                   <div className="text-[10.5px] font-bold uppercase tracking-wider" style={{ color: "var(--app-text-muted)" }}>Margin</div>
-                  <div className="tabular-nums" style={{ fontFamily: "var(--font-serif)", fontSize: "1.25rem", fontWeight: 700, color: marginColor(e.margin) }}>{fmtMargin(e.margin)}</div>
-                  <div className="text-[11px] tabular-nums" style={{ color: "var(--app-text-muted)" }}>{e.voteMargin != null ? `${fmtInt(Math.abs(e.voteMargin))} votes` : ""}</div>
+                  <div className="tabular-nums" style={{ fontFamily: "var(--font-serif)", fontSize: "1.25rem", fontWeight: 700, color: marginColor(e.margin) }}>{e.unopposed ? "Unopposed" : fmtMargin(e.margin)}</div>
+                  <div className="text-[11px] tabular-nums" style={{ color: "var(--app-text-muted)" }}>{e.voteMargin != null && !e.unopposed ? `${fmtInt(Math.abs(e.voteMargin))} votes` : ""}</div>
                 </div>
                 <div style={{ borderTop: "1px solid var(--app-border)", paddingTop: 6 }}>
                   <div className="text-[10.5px] font-bold uppercase tracking-wider" style={{ color: "var(--app-text-muted)" }}>Swing</div>
@@ -262,13 +265,9 @@ export default function PastElectionPage({ election: e, forecast }: { election: 
               </div>
             </div>
 
-            {/* On desktop the map column adds no height of its own: it fills the row the left
-                column sets, so opening a county's panel shrinks the map a little instead of
-                pushing the rule below down. */}
-            {/* At least the full 300px map plus its tabs and county line (116px), so a short left
-                column moves the rule below down rather than shrinking the map. */}
-            <div className="min-w-0 md:relative md:min-h-[420px]">
-              <div className="md:absolute md:inset-0">
+            {/* The map keeps one height on desktop (DESKTOP_MAP_HEIGHT) whatever the left column holds. */}
+            <div className="min-w-0">
+              <div>
               {precinctShell ? (
                 <PastElectionPrecinctMap
                   shell={precinctShell.shell}
@@ -322,7 +321,7 @@ export default function PastElectionPage({ election: e, forecast }: { election: 
               rep={{ name: lastName(e.rep.name), party: e.rep.party }}
               prevYear={e.previous?.year ?? null}
               prevNote={e.house?.linesChanged ? "*" : undefined}
-              unopposed={e.uncontested && !((e.otherVotes ?? 0) > 0)}
+              unopposed={e.unopposed}
               rows={e.counties.map((c) => ({
                 fips: c.fips, name: c.name, href: countyHref(c.fips), split: !!c.houseSplit,
                 demVotes: c.result.demVotes, repVotes: c.result.repVotes, demPct: c.result.demPct, repPct: c.result.repPct,
@@ -344,7 +343,7 @@ export default function PastElectionPage({ election: e, forecast }: { election: 
               dem={{ name: lastName(e.dem.name), party: e.dem.party }}
               rep={{ name: lastName(e.rep.name), party: e.rep.party }}
               prevYear={e.congressionalDistricts.some((d) => d.previous) ? e.previous?.year ?? null : null}
-              unopposed={e.uncontested && !((e.otherVotes ?? 0) > 0)}
+              unopposed={e.unopposed}
               rows={e.congressionalDistricts.map((d) => ({
                 fips: d.geoid, name: d.missingPct >= 0.5 ? `${d.name} †` : d.name, href: d.href ?? e.href, split: false,
                 demVotes: d.result.demVotes, repVotes: d.result.repVotes, demPct: d.result.demPct, repPct: d.result.repPct,

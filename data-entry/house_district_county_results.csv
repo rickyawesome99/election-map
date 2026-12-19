@@ -293,7 +293,7 @@ year,state,district,county_fips,county_name,dem,gop,oth,total,source,status,geom
 2016,CA,23,06029,Kern,54072,137257,0,191329,aggregate,exact,yes,yes
 2016,CA,23,06037,Los Angeles,11881,15729,0,27610,aggregate,exact,yes,yes
 2016,CA,23,06107,Tulare,8515,14130,0,22645,aggregate,exact,yes,yes
-2016,CA,24,06079,San Luis Obispo,64718,68710,0,133428,precinct,exact,yes,yes
+2016,CA,24,06079,San Luis Obispo,64718,68710,0,133428,precinct,exact,yes,no
 2016,CA,24,06083,Santa Barbara,98887,74423,0,173310,precinct,exact,yes,no
 2016,CA,24,06111,Ventura,2429,1647,0,4076,precinct,exact,yes,yes
 2016,CA,25,06037,Los Angeles,99962,108545,0,208507,aggregate,exact,yes,yes
@@ -1901,20 +1901,20 @@ year,state,district,county_fips,county_name,dem,gop,oth,total,source,status,geom
 2016,MS,3,28129,Smith,1405,5836,265,7506,aggregate,exact,yes,no
 2016,MS,3,28147,Walthall,2317,4093,229,6639,aggregate,exact,yes,no
 2016,MS,3,28157,Wilkinson,2334,1555,156,4045,aggregate,exact,yes,no
-2016,MS,4,28023,Clarke,505,458,37,1000,aggregate,close,yes,yes
-2016,MS,4,28035,Forrest,10402,14943,2353,27698,aggregate,close,yes,no
-2016,MS,4,28039,George,996,8213,511,9720,aggregate,close,yes,no
-2016,MS,4,28041,Greene,829,3801,659,5289,aggregate,close,yes,no
-2016,MS,4,28045,Hancock,4000,11932,1264,17196,aggregate,close,yes,no
-2016,MS,4,28047,Harrison,21796,35463,4826,62085,aggregate,close,yes,no
-2016,MS,4,28059,Jackson,14392,30831,3523,48746,aggregate,close,yes,no
-2016,MS,4,28067,Jones,7124,19108,1791,28023,aggregate,close,yes,no
-2016,MS,4,28073,Lamar,4910,17753,1750,24413,aggregate,close,yes,no
-2016,MS,4,28091,Marion,3326,7758,479,11563,aggregate,close,yes,no
-2016,MS,4,28109,Pearl River,3426,16613,1248,21287,aggregate,close,yes,no
-2016,MS,4,28111,Perry,1102,3762,482,5346,aggregate,close,yes,no
-2016,MS,4,28131,Stone,1559,4848,528,6935,aggregate,close,yes,no
-2016,MS,4,28153,Wayne,3138,5840,500,9478,aggregate,close,yes,no
+2016,MS,4,28023,Clarke,505,458,37,1000,aggregate,exact,yes,yes
+2016,MS,4,28035,Forrest,10402,14943,2353,27698,aggregate,exact,yes,no
+2016,MS,4,28039,George,996,8213,511,9720,aggregate,exact,yes,no
+2016,MS,4,28041,Greene,829,3801,659,5289,aggregate,exact,yes,no
+2016,MS,4,28045,Hancock,4000,11932,1264,17196,aggregate,exact,yes,no
+2016,MS,4,28047,Harrison,21796,35463,4826,62085,aggregate,exact,yes,no
+2016,MS,4,28059,Jackson,14392,30831,3523,48746,aggregate,exact,yes,no
+2016,MS,4,28067,Jones,7124,19108,1791,28023,aggregate,exact,yes,no
+2016,MS,4,28073,Lamar,4910,17753,1750,24413,aggregate,exact,yes,no
+2016,MS,4,28091,Marion,3326,7758,479,11563,aggregate,exact,yes,no
+2016,MS,4,28109,Pearl River,3426,16613,1248,21287,aggregate,exact,yes,no
+2016,MS,4,28111,Perry,1102,3762,482,5346,aggregate,exact,yes,no
+2016,MS,4,28131,Stone,1559,4848,528,6935,aggregate,exact,yes,no
+2016,MS,4,28153,Wayne,3138,5840,500,9478,aggregate,exact,yes,no
 2016,MT,1,30001,Beaverhead,1424,3417,161,5002,aggregate,exact,yes,no
 2016,MT,1,30003,Big Horn,2393,1851,121,4365,aggregate,exact,yes,no
 2016,MT,1,30005,Blaine,1476,1241,58,2775,aggregate,exact,yes,no
@@ -2247,9 +2247,9 @@ year,state,district,county_fips,county_name,dem,gop,oth,total,source,status,geom
 2016,NH,2,33013,Merrimack,37315,31855,3468,72638,precinct,exact,yes,yes
 2016,NH,2,33015,Rockingham,13217,18250,1599,33066,precinct,exact,yes,yes
 2016,NH,2,33019,Sullivan,10627,10036,1044,21707,precinct,exact,yes,no
-2016,NJ,1,34005,Burlington,6000,0,4303,10303,aggregate,unverified,yes,yes
-2016,NJ,1,34007,Camden,128278,68202,6409,202889,aggregate,unverified,yes,yes
-2016,NJ,1,34015,Gloucester,47072,38876,3440,89388,aggregate,unverified,yes,yes
+2016,NJ,1,34005,Burlington,6000,4009,4303,14312,canvass,exact,yes,yes
+2016,NJ,1,34007,Camden,130159,69503,6409,206071,canvass,exact,yes,yes
+2016,NJ,1,34015,Gloucester,47072,38876,3440,89388,canvass,exact,yes,yes
 2016,NJ,2,34001,Atlantic,45898,59858,3974,109730,aggregate,exact,yes,no
 2016,NJ,2,34005,Burlington,233,720,27,980,aggregate,exact,yes,yes
 2016,NJ,2,34007,Camden,1723,2990,126,4839,aggregate,exact,yes,yes
@@ -3338,16 +3338,16 @@ year,state,district,county_fips,county_name,dem,gop,oth,total,source,status,geom
 2016,TX,36,48361,Orange,2349,26412,0,28761,openelections,exact,yes,no
 2016,TX,36,48373,Polk,1592,15397,0,16989,openelections,exact,yes,no
 2016,TX,36,48457,Tyler,534,6910,0,7444,openelections,exact,yes,no
-2016,UT,1,49003,Box Elder,2914,15300,1393,19607,openelections,unverified,yes,no
-2016,UT,1,49005,Cache,1790,31977,12641,46408,openelections,unverified,yes,no
-2016,UT,1,49009,Daggett,95,310,50,455,openelections,unverified,yes,no
-2016,UT,1,49011,Davis,18707,57066,6296,82069,openelections,unverified,yes,yes
-2016,UT,1,49013,Duchesne,713,5755,415,6883,openelections,unverified,yes,no
-2016,UT,1,49029,Morgan,816,4037,300,5153,openelections,unverified,yes,no
-2016,UT,1,49033,Rich,130,932,48,1110,openelections,unverified,yes,no
-2016,UT,1,49043,Summit,10529,8562,1137,20228,openelections,unverified,yes,no
-2016,UT,1,49047,Uintah,1397,10362,853,12612,openelections,unverified,yes,no
-2016,UT,1,49057,Weber,27861,49030,7069,83960,openelections,unverified,yes,no
+2016,UT,1,49003,Box Elder,5383,13419,1393,20195,precinct,exact,yes,no
+2016,UT,1,49005,Cache,9980,24878,12641,47499,precinct,exact,yes,no
+2016,UT,1,49009,Daggett,120,298,50,468,precinct,exact,yes,no
+2016,UT,1,49011,Davis,22395,55827,6296,84518,precinct,exact,yes,yes
+2016,UT,1,49013,Duchesne,1912,4765,415,7092,precinct,exact,yes,no
+2016,UT,1,49029,Morgan,1434,3576,300,5310,precinct,exact,yes,no
+2016,UT,1,49033,Rich,314,782,48,1144,precinct,exact,yes,no
+2016,UT,1,49043,Summit,5642,14066,1137,20845,precinct,exact,yes,no
+2016,UT,1,49047,Uintah,3475,8664,853,12992,precinct,exact,yes,no
+2016,UT,1,49057,Weber,22725,56650,7069,86444,precinct,exact,yes,no
 2016,UT,2,49001,Beaver,320,2020,112,2452,aggregate,close,yes,no
 2016,UT,2,49011,Davis,13198,40209,2084,55491,aggregate,close,yes,yes
 2016,UT,2,49017,Garfield,386,1829,74,2289,aggregate,close,yes,no
@@ -6149,28 +6149,31 @@ year,state,district,county_fips,county_name,dem,gop,oth,total,source,status,geom
 2018,NY,19,36095,Schoharie,4605,7241,421,12267,aggregate,exact,yes,no
 2018,NY,19,36105,Sullivan,12068,12269,333,24670,aggregate,exact,yes,no
 2018,NY,19,36111,Ulster,48072,29020,1633,78725,aggregate,exact,yes,no
-2018,NY,20,36001,Albany,80833,32326,70,113229,remainder,unverified,yes,no
-2018,NY,20,36057,Montgomery,5918,4536,0,10454,remainder,unverified,yes,yes
-2018,NY,20,36083,Rensselaer,20739,10091,14,30844,remainder,unverified,yes,yes
-2018,NY,20,36093,Schenectady,34588,19145,30,53763,remainder,unverified,yes,no
-2018,NY,21,36019,Clinton,13311,13232,261,26804,aggregate,unverified,yes,no
-2018,NY,21,36031,Essex,7250,7089,173,14512,aggregate,unverified,yes,no
-2018,NY,21,36033,Franklin,6841,7273,142,14256,aggregate,unverified,yes,no
-2018,NY,21,36035,Fulton,5564,11293,150,17007,aggregate,unverified,yes,no
-2018,NY,21,36041,Hamilton,918,1833,25,2776,aggregate,unverified,yes,no
-2018,NY,21,36045,Jefferson,234,312,156,702,aggregate,unverified,yes,no
-2018,NY,21,36049,Lewis,2361,5928,210,8499,aggregate,unverified,yes,no
-2018,NY,21,36089,St. Lawrence,15002,17842,684,33528,aggregate,unverified,yes,no
-2018,NY,21,36113,Warren,12385,13283,373,26041,aggregate,unverified,yes,no
-2018,NY,21,36115,Washington,8411,11892,277,20580,aggregate,unverified,yes,no
-2018,NY,22,36007,Broome,40780,31545,113,72438,aggregate,unverified,yes,yes
-2018,NY,22,36017,Chenango,7455,9282,26,16763,aggregate,unverified,yes,no
-2018,NY,22,36023,Cortland,9246,7378,15,16639,aggregate,unverified,yes,no
-2018,NY,22,36043,Herkimer,8451,10362,10,18823,aggregate,unverified,yes,yes
-2018,NY,22,36053,Madison,12809,13296,23,26128,aggregate,unverified,yes,no
-2018,NY,22,36065,Oneida,41115,39192,0,80307,aggregate,unverified,yes,no
-2018,NY,22,36075,Oswego,11540,19176,4,30720,aggregate,unverified,yes,yes
-2018,NY,22,36107,Tioga,2089,2599,5,4693,aggregate,unverified,yes,yes
+2018,NY,20,36001,Albany,80833,32326,0,113159,precinct,exact,yes,no
+2018,NY,20,36057,Montgomery,5918,4536,0,10454,precinct,exact,yes,yes
+2018,NY,20,36083,Rensselaer,20739,10091,0,30830,precinct,exact,yes,yes
+2018,NY,20,36091,Saratoga,34733,22960,0,57693,precinct,exact,yes,yes
+2018,NY,20,36093,Schenectady,34588,19145,0,53733,precinct,exact,yes,no
+2018,NY,21,36019,Clinton,13311,13232,0,26543,precinct,exact,yes,no
+2018,NY,21,36031,Essex,7250,7089,0,14339,precinct,exact,yes,no
+2018,NY,21,36033,Franklin,6841,7273,0,14114,precinct,exact,yes,no
+2018,NY,21,36035,Fulton,5564,11293,0,16857,precinct,exact,yes,no
+2018,NY,21,36041,Hamilton,918,1833,0,2751,precinct,exact,yes,no
+2018,NY,21,36043,Herkimer,1061,2329,0,3390,precinct,exact,yes,yes
+2018,NY,21,36045,Jefferson,10809,18810,0,29619,precinct,exact,yes,no
+2018,NY,21,36049,Lewis,2566,6338,0,8904,precinct,exact,yes,no
+2018,NY,21,36089,St. Lawrence,15002,17842,0,32844,precinct,exact,yes,no
+2018,NY,21,36091,Saratoga,15588,20737,0,36325,precinct,exact,yes,yes
+2018,NY,21,36113,Warren,12470,13313,0,25783,precinct,exact,yes,no
+2018,NY,21,36115,Washington,8411,11892,0,20303,precinct,exact,yes,no
+2018,NY,22,36007,Broome,40780,31545,113,72438,precinct,exact,yes,yes
+2018,NY,22,36017,Chenango,7455,9282,26,16763,precinct,exact,yes,no
+2018,NY,22,36023,Cortland,9246,7378,15,16639,precinct,exact,yes,no
+2018,NY,22,36043,Herkimer,8451,10362,10,18823,precinct,exact,yes,yes
+2018,NY,22,36053,Madison,12809,13296,23,26128,precinct,exact,yes,no
+2018,NY,22,36065,Oneida,41115,39192,61,80368,precinct,exact,yes,no
+2018,NY,22,36075,Oswego,5770,9588,2,15360,precinct,exact,yes,yes
+2018,NY,22,36107,Tioga,2089,2599,5,4693,precinct,exact,yes,yes
 2018,NY,23,36003,Allegany,4585,10340,0,14925,aggregate,exact,yes,no
 2018,NY,23,36009,Cattaraugus,8782,15145,6,23933,aggregate,exact,yes,no
 2018,NY,23,36013,Chautauqua,17872,25536,0,43408,aggregate,exact,yes,no
@@ -13606,16 +13609,17 @@ year,state,district,county_fips,county_name,dem,gop,oth,total,source,status,geom
 2022,NY,18,36027,Dutchess,50270,45854,39,96163,aggregate,exact,yes,yes
 2022,NY,18,36071,Orange,55886,65538,84,121508,aggregate,exact,yes,no
 2022,NY,18,36111,Ulster,29089,20261,0,49350,aggregate,exact,yes,yes
-2022,NY,19,36007,Broome,32906,34789,29,67724,aggregate,unverified,yes,no
-2022,NY,19,36017,Chenango,4950,10312,14,15276,aggregate,unverified,yes,no
-2022,NY,19,36021,Columbia,16100,13423,7,29530,aggregate,unverified,yes,no
-2022,NY,19,36023,Cortland,7232,8775,8,16015,aggregate,unverified,yes,no
-2022,NY,19,36025,Delaware,7010,11439,2,18451,aggregate,unverified,yes,no
-2022,NY,19,36039,Greene,7693,12261,5,19959,aggregate,unverified,yes,no
-2022,NY,19,36077,Otsego,4350,6319,5,10674,aggregate,unverified,yes,yes
-2022,NY,19,36105,Sullivan,9767,14529,5,24301,aggregate,unverified,yes,no
-2022,NY,19,36107,Tioga,6957,11892,5,18854,aggregate,unverified,yes,no
-2022,NY,19,36109,Tompkins,25933,9200,14,35147,aggregate,unverified,yes,no
+2022,NY,19,36007,Broome,32906,34789,29,67724,canvass,exact,yes,no
+2022,NY,19,36017,Chenango,5747,10948,12,16707,canvass,exact,yes,no
+2022,NY,19,36021,Columbia,16118,13428,7,29553,canvass,exact,yes,no
+2022,NY,19,36023,Cortland,7232,8775,8,16015,canvass,exact,yes,no
+2022,NY,19,36025,Delaware,7011,11440,2,18453,canvass,exact,yes,no
+2022,NY,19,36039,Greene,7693,12261,5,19959,canvass,exact,yes,no
+2022,NY,19,36077,Otsego,5812,6850,5,12667,canvass,exact,yes,yes
+2022,NY,19,36105,Sullivan,9767,14529,5,24301,canvass,exact,yes,no
+2022,NY,19,36107,Tioga,6957,11893,5,18855,canvass,exact,yes,no
+2022,NY,19,36109,Tompkins,25933,9200,14,35147,canvass,exact,yes,no
+2022,NY,19,36111,Ulster,16333,11891,13,28237,canvass,exact,yes,yes
 2022,NY,20,36001,Albany,71621,44475,83,116179,aggregate,exact,yes,no
 2022,NY,20,36083,Rensselaer,10481,7056,7,17544,aggregate,exact,yes,yes
 2022,NY,20,36091,Saratoga,49585,53825,21,103431,aggregate,exact,yes,no
@@ -14285,26 +14289,26 @@ year,state,district,county_fips,county_name,dem,gop,oth,total,source,status,geom
 2022,TX,10,48473,Waller,4739,11487,334,16560,aggregate,exact,yes,no
 2022,TX,10,48477,Washington,2469,11129,234,13832,aggregate,exact,yes,no
 2022,TX,10,48491,Williamson,9509,7372,513,17394,aggregate,exact,yes,yes
-2022,TX,11,48027,Bell,0,18509,0,18509,aggregate,unverified,yes,yes
-2022,TX,11,48049,Brown,0,11158,0,11158,aggregate,unverified,yes,no
-2022,TX,11,48081,Coke,0,1296,0,1296,aggregate,unverified,yes,no
-2022,TX,11,48083,Coleman,0,2910,0,2910,aggregate,unverified,yes,no
-2022,TX,11,48095,Concho,0,845,0,845,aggregate,unverified,yes,no
-2022,TX,11,48135,Ector,0,19146,0,19146,aggregate,unverified,yes,no
-2022,TX,11,48173,Glasscock,0,537,0,537,aggregate,unverified,yes,no
-2022,TX,11,48235,Irion,0,628,0,628,aggregate,unverified,yes,no
-2022,TX,11,48267,Kimble,0,1667,0,1667,aggregate,unverified,yes,no
-2022,TX,11,48281,Lampasas,0,6831,0,6831,aggregate,unverified,yes,no
-2022,TX,11,48299,Llano,0,9407,0,9407,aggregate,unverified,yes,no
-2022,TX,11,48307,McCulloch,0,2250,0,2250,aggregate,unverified,yes,no
-2022,TX,11,48319,Mason,0,1716,0,1716,aggregate,unverified,yes,no
-2022,TX,11,48327,Menard,0,653,0,653,aggregate,unverified,yes,no
-2022,TX,11,48329,Midland,0,34476,0,34476,aggregate,unverified,yes,no
-2022,TX,11,48333,Mills,0,1877,0,1877,aggregate,unverified,yes,no
-2022,TX,11,48399,Runnels,0,2906,0,2906,aggregate,unverified,yes,no
-2022,TX,11,48411,San Saba,0,1881,0,1881,aggregate,unverified,yes,no
-2022,TX,11,48431,Sterling,0,417,0,417,aggregate,unverified,yes,no
-2022,TX,11,48451,Tom Green,0,26208,0,26208,aggregate,unverified,yes,no
+2022,TX,11,48027,Bell,0,18509,0,18509,aggregate,exact,yes,yes
+2022,TX,11,48049,Brown,0,11158,0,11158,aggregate,exact,yes,no
+2022,TX,11,48081,Coke,0,1296,0,1296,aggregate,exact,yes,no
+2022,TX,11,48083,Coleman,0,2910,0,2910,aggregate,exact,yes,no
+2022,TX,11,48095,Concho,0,845,0,845,aggregate,exact,yes,no
+2022,TX,11,48135,Ector,0,19146,0,19146,aggregate,exact,yes,no
+2022,TX,11,48173,Glasscock,0,537,0,537,aggregate,exact,yes,no
+2022,TX,11,48235,Irion,0,628,0,628,aggregate,exact,yes,no
+2022,TX,11,48267,Kimble,0,1667,0,1667,aggregate,exact,yes,no
+2022,TX,11,48281,Lampasas,0,6831,0,6831,aggregate,exact,yes,no
+2022,TX,11,48299,Llano,0,9407,0,9407,aggregate,exact,yes,no
+2022,TX,11,48307,McCulloch,0,2250,0,2250,aggregate,exact,yes,no
+2022,TX,11,48319,Mason,0,1717,0,1717,aggregate,exact,yes,no
+2022,TX,11,48327,Menard,0,653,0,653,aggregate,exact,yes,no
+2022,TX,11,48329,Midland,0,40223,0,40223,aggregate,exact,yes,no
+2022,TX,11,48333,Mills,0,1877,0,1877,aggregate,exact,yes,no
+2022,TX,11,48399,Runnels,0,2906,0,2906,aggregate,exact,yes,no
+2022,TX,11,48411,San Saba,0,1881,0,1881,aggregate,exact,yes,no
+2022,TX,11,48431,Sterling,0,417,0,417,aggregate,exact,yes,no
+2022,TX,11,48451,Tom Green,0,26208,0,26208,aggregate,exact,yes,no
 2022,TX,12,48367,Parker,6813,40852,0,47665,aggregate,exact,yes,yes
 2022,TX,12,48439,Tarrant,78213,112101,0,190314,aggregate,exact,yes,yes
 2022,TX,13,48009,Archer,352,3479,0,3831,aggregate,exact,yes,no

@@ -33,7 +33,9 @@ LOCKED = ROOT / "data-entry" / "house_district_county_results_locked2026.csv"
 TARGETS = [(2016, "NH", "1"), (2016, "NH", "2"), (2016, "MO", "5"), (2022, "IL", "3"), (2022, "IL", "4"), (2022, "IL", "6"),
            # added after the --survey of every district off its certified total: the ones the precinct returns rebuild exactly
            (2016, "CA", "24"), (2024, "NJ", "3"), (2024, "NJ", "5"), (2024, "NJ", "7"), (2024, "NJ", "8"), (2024, "NJ", "9"), (2024, "NJ", "10"),
-           (2024, "NJ", "12"), (2024, "NY", "25")]
+           (2024, "NJ", "12"), (2024, "NY", "25"),
+           # 2026-12-18 results audit: county rows far off the certified total, precinct returns rebuild them exactly
+           (2016, "UT", "1"), (2018, "NY", "20"), (2018, "NY", "21"), (2018, "NY", "22")]
 TOL = 0.001
 
 

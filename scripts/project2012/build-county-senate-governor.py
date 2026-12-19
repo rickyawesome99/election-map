@@ -99,10 +99,22 @@ def main():
     # Single county rows the source has wrong, found by comparing each county's turnout across races.
     #   Oklahoma 2014 Senate (regular): Beaver and Beckham carry each other's figures.
     #   Iowa 2014 governor, Union County: the source has 2,083 votes against 4,279 for Senate the same day; the
-    #     Secretary of State precinct file (OpenElections) gives Hatch 1,120, Branstad 2,776 of 4,124.
+    #     Secretary of State precinct file (OpenElections) gave Hatch 1,120, Branstad 2,776 of 4,124, which put the
+    #     counties 551 / 1,379 over the certified statewide total. The 2026-12-18 audit read the official county canvass
+    #     (sos.iowa.gov govcanvsummary.pdf): Hatch 569, Branstad 1,397 of 2,098 (under/over included). That canvass
+    #     appears to leave out Union's absentee ballots (3 against ~2,100 in other contests), but it is what the
+    #     certified statewide figure contains, and with it the counties add up to it exactly.
+    #   Vermont 2012 Senate (2026-12-18 audit, against the town results in the state election archive): Chittenden
+    #     Sanders 55,615 is 55,115; Caledonia MacGovern 4,158 is 3,858. Washington Sanders 21,502 includes 705 Moretown
+    #     votes the certified statewide total (207,848) leaves out; 20,797 here so the counties add up to it.
     ok = races[("S", 2014, "OK", False)]
     ok["40007"], ok["40009"] = ok["40009"], ok["40007"]
-    races[("G", 2014, "IA", False)]["19175"] = [1120, 2776, 4124]
+    races[("G", 2014, "IA", False)]["19175"] = [569, 1397, 2098]
+    vt = races[("S", 2012, "VT", False)]
+    if vt:
+        vt["50007"] = [55115, vt["50007"][1], vt["50007"][2] - 500]
+        vt["50005"] = [vt["50005"][0], 3858, vt["50005"][2] - 300]
+        vt["50023"] = [20797, vt["50023"][1], vt["50023"][2] - 705]
 
     problems = []
     for key, spec in PATCHES.items():

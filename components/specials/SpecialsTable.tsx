@@ -6,7 +6,10 @@ import { useMemo, useState } from "react";
 // The filterable list on /specials. Rows arrive ready to print from the server page.
 export type SpecialRow = {
   id: string;
+  /** The race's page: its full past-election page, or a legislative district's Electoral History. */
   href: string;
+  /** This list's summary page for the race (/specials/[id]): vacancy, first round, why it does or does not count toward TPL. */
+  detailsHref: string;
   date: string;      // ISO
   dateLabel: string;
   office: string;    // key
@@ -85,7 +88,9 @@ export default function SpecialsTable({ rows, offices, states, years }: { rows: 
           <tbody>
             {filtered.slice(0, shown).map((r) => (
               <tr key={r.id} style={{ borderBottom: "1px solid var(--app-border)" }}>
-                <td className="whitespace-nowrap py-2 pr-3 tabular-nums" style={{ color: "var(--app-text-muted)" }}>{r.dateLabel}</td>
+                <td className="whitespace-nowrap py-2 pr-3 tabular-nums" style={{ color: "var(--app-text-muted)" }}>
+                  <Link prefetch={false} href={r.detailsHref} className="underline-offset-2 hover:underline" title="Summary: vacancy, first round, TPL">{r.dateLabel}</Link>
+                </td>
                 <td className="whitespace-nowrap py-2 pr-3">{r.officeLabel}</td>
                 <td className="py-2 pr-3">
                   <Link prefetch={false} href={r.href} className="font-semibold underline-offset-2 hover:underline">{r.seat}</Link>

@@ -11,17 +11,20 @@ export type SearchEntry = {
 };
 
 /** A state legislative candidate in /api/search-index-legislators: name, slug, state, party, where, latest year, sitting (1/0). */
-export type LegislatorSearchRow = [string, string, string, string, string, number, number];
+/** [name, slug, abbr, party, where, latest year, sitting 1/0, statewide 1 (a down-ballot statewide candidate: where = the office)] */
+export type LegislatorSearchRow = [string, string, string, string, string, number, number] | [string, string, string, string, string, number, number, 1];
 
 const STATE_NAME: Record<string, string> = { AL: "Alabama", AK: "Alaska", AZ: "Arizona", AR: "Arkansas", CA: "California", CO: "Colorado", CT: "Connecticut", DE: "Delaware", FL: "Florida", GA: "Georgia", HI: "Hawaii", ID: "Idaho", IL: "Illinois", IN: "Indiana", IA: "Iowa", KS: "Kansas", KY: "Kentucky", LA: "Louisiana", ME: "Maine", MD: "Maryland", MA: "Massachusetts", MI: "Michigan", MN: "Minnesota", MS: "Mississippi", MO: "Missouri", MT: "Montana", NE: "Nebraska", NV: "Nevada", NH: "New Hampshire", NJ: "New Jersey", NM: "New Mexico", NY: "New York", NC: "North Carolina", ND: "North Dakota", OH: "Ohio", OK: "Oklahoma", OR: "Oregon", PA: "Pennsylvania", RI: "Rhode Island", SC: "South Carolina", SD: "South Dakota", TN: "Tennessee", TX: "Texas", UT: "Utah", VT: "Vermont", VA: "Virginia", WA: "Washington", WV: "West Virginia", WI: "Wisconsin", WY: "Wyoming" };
 
 export function expandLegislatorRows(rows: LegislatorSearchRow[]): SearchEntry[] {
-  return rows.map(([name, slug, abbr, party, where, year, sitting]) => ({
+  return rows.map(([name, slug, abbr, party, where, year, sitting, statewide]) => ({
     kind: "candidate", label: name, year: year || undefined,
-    sublabel: `${sitting ? "State legislator" : "State legislative candidate"} · ${party} · ${STATE_NAME[abbr] ?? abbr} ${where}`,
+    sublabel: statewide
+      ? `${sitting ? where : `${where} candidate`} · ${party} · ${STATE_NAME[abbr] ?? abbr}`
+      : `${sitting ? "State legislator" : "State legislative candidate"} · ${party} · ${STATE_NAME[abbr] ?? abbr} ${where}`,
     href: `/candidates/${slug}`,
     terms: "",
-    normTerms: normalize(`${name} ${abbr} ${STATE_NAME[abbr] ?? ""} ${where} legislature`),
+    normTerms: normalize(`${name} ${abbr} ${STATE_NAME[abbr] ?? ""} ${where} ${statewide ? "statewide" : "legislature"}`),
   }));
 }
 

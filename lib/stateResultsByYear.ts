@@ -7,7 +7,7 @@ import { readResultsSnapshot } from "@/lib/resultsSnapshot";
 import { readStateLegSnapshot } from "@/lib/stateLegResultsSnapshot";
 import { partyVotes } from "@/lib/resultsNeedle";
 import type { Party } from "@/lib/resultsTypes";
-import { pastElectionHref } from "@/lib/pastElections";
+import { pastElectionHref, specialPastElectionHref } from "@/lib/pastElections";
 import { heldOnElectionDay, specialHref, specialLead, specialsIn, type SpecialElection } from "@/lib/specialElections";
 import { statewideRacesIn, statewideYears, statewideHref, type StatewideSeat, type StatewideRace } from "@/lib/statewideRaces";
 
@@ -183,7 +183,7 @@ function fromSpecial(s: SpecialElection): YearRaceCard {
     key: `special-${s.id}`,
     office: s.office === "governor" ? "governor" : "senate",
     label: s.office === "governor" ? "Governor special" : "Senate special",
-    href: specialHref(s),
+    href: specialPastElectionHref(s) ?? specialHref(s),
     margin: lead.pts != null ? s.margin ?? null : null,
     winner,
     winnerSlot: winner === "D" ? "dem" : "rep",

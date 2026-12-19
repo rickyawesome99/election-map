@@ -5,7 +5,8 @@
 // Tiles, names and results are the same public/precincts files the Precincts tab reads, fetched by
 // the browser; the precinct file's party sides are labelled with this race's candidates.
 
-import { useEffect, useState, type ReactNode } from "react";
+import { useEffect, useState, type CSSProperties, type ReactNode } from "react";
+import { DESKTOP_MAP_HEIGHT } from "@/components/PastElectionCountyMap";
 import dynamic from "next/dynamic";
 import CountyTooltip, { type CountyTooltipProps } from "@/components/CountyTooltip";
 import { useDarkMode } from "@/lib/useDarkMode";
@@ -22,7 +23,7 @@ type Props = {
   repName: string;
   height: number;
   caption?: ReactNode;
-  /** Desktop only: fill a parent of fixed height instead of setting it (as PastElectionCountyMap). */
+  /** The past pages' map: `height` on phones, DESKTOP_MAP_HEIGHT on desktop (as PastElectionCountyMap). */
   fill?: boolean;
 };
 
@@ -56,8 +57,8 @@ export default function PastElectionPrecinctMap({ shell, year, office, demName, 
   const fullShell: StateShell = { ...shell, years: {} };
 
   return (
-    <div className={fill ? "md:flex md:h-full md:flex-col" : undefined}>
-      <div className={`relative${fill ? " md:min-h-[180px] md:flex-1" : ""}`} style={{ height: fill ? undefined : height, minHeight: height }}>
+    <div>
+      <div className={`relative${fill ? " h-[var(--map-h-sm)] md:h-[var(--map-h)]" : ""}`} style={fill ? { "--map-h": `${DESKTOP_MAP_HEIGHT}px`, "--map-h-sm": `${height}px` } as CSSProperties : { height }}>
         <div className="absolute inset-0">
           <PrecinctMap
             key={`${shell.abbr}-${darkMode ? "dark" : "light"}`}

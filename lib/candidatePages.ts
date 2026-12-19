@@ -3,11 +3,14 @@ import fs from "node:fs";
 import { join } from "node:path";
 import { gunzipSync } from "node:zlib";
 import { candidateSlug } from "@/lib/candidateSlug";
+import { statesData } from "@/data/statesData";
 import type { CandidatePagePayload, CandidatePageShard } from "@/lib/candidatePagePayload";
 
 // Each payload's WAR rows carry the opponent's WAR in the same race (oppWar), and its current races
 // their 2026 result where one is on file (historyResults2026, legRaces[].result2026): lib/candidatePageBuild.ts.
 // A page without a federal record carries WAR rows from its own state's races only.
+// Down-ballot statewide candidates (attorney general, secretary of state…) ride on the same shards:
+// joined to a federal or legislative page, or on a page of their own in their state's shard.
 // WAR rows also carry the terms of the race's calculation (base, moneyPts, record…) for the page's WAR breakdown.
 // Reads the candidate pages precomputed by scripts/buildCandidatePages.ts (npm run candidate-pages,
 // part of the prebuild / predev chain) from data/generated/candidate-pages/. One shard per state for
@@ -68,7 +71,14 @@ export function candidatePageHref(name: string | null | undefined, state?: strin
   if (!slug) return null;
   if (getCandidatePagePayload(slug)) return `/candidates/${slug}`;
   const alias = candidateSlugAlias(slug);
-  return alias ? `/candidates/${alias}` : null;
+  if (alias) return `/candidates/${alias}`;
+  // A state legislative or down-ballot statewide candidate's page carries the state: "tim-lamb-nd".
+  const abbr = state ? (state.length === 2 ? state.toUpperCase() : statesData.find((s) => s.name === state)?.abbr) : undefined;
+  if (!abbr) return null;
+  const stSlug = `${candidateSlug(name)}-${abbr.toLowerCase()}`;
+  if (stSlug !== slug && getCandidatePagePayload(stSlug)) return `/candidates/${stSlug}`;
+  const stAlias = candidateSlugAlias(stSlug);
+  return stAlias ? `/candidates/${stAlias}` : null;
 }
 
 /** A party code's text color, for "Democrat" / "Republican" labels. */

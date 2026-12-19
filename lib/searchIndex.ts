@@ -16,6 +16,8 @@ import { stateLegDistricts, UNICAMERAL_STATES } from "@/data/stateLegDistricts";
 import { statesData } from "@/data/statesData";
 import { districtPath, shortDistrictName } from "@/lib/stateLegAtlas";
 import { getAllStateLegCandidatePages } from "@/lib/stateLegCandidateIndex";
+import { statewideOwnPeople } from "@/lib/statewideCandidatePages";
+import { holderTitle } from "@/lib/statewideCandidateIndex";
 import type { LegislatorSearchRow } from "@/lib/searchQuery";
 
 import type { SearchEntry } from "@/lib/searchQuery";
@@ -178,5 +180,11 @@ export const legislatorSearchRows: LegislatorSearchRow[] = getAllStateLegCandida
     const latest = p.races[0];
     const seat = p.positionChamber && p.positionDistrict ? { chamber: p.positionChamber, district: p.positionDistrict } : latest ? { chamber: latest.chamber, district: latest.district } : null;
     const where = seat ? `${UNICAMERAL_STATES.has(p.abbr) ? "Legislature" : seat.chamber === "house" ? "State House" : "State Senate"} ${shortDistrictName(seat.chamber, seat.district)}` : "";
-    return [p.name, p.slug, p.abbr, p.party, where, latest?.year ?? 0, p.position ? 1 : 0];
-  });
+    return [p.name, p.slug, p.abbr, p.party, where, latest?.year ?? 0, p.position ? 1 : 0] as LegislatorSearchRow;
+  })
+  // Down-ballot statewide candidates with no federal or legislative page ride along in the same
+  // lazy index: where = the office held, else the latest office run for.
+  .concat(statewideOwnPeople().map((p): LegislatorSearchRow => [
+    p.name, p.ownSlug, p.abbr, p.party === "I" ? p.partyLabel ?? "I" : p.party,
+    p.position ? p.position.split(" · ")[0] : holderTitle(p.races[0].office), p.races[0].year, p.position ? 1 : 0, 1,
+  ]));

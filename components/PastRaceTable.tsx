@@ -75,7 +75,7 @@ function matches(row: PastRaceRow, q: string): boolean {
 function marginText(row: PastRaceRow): { label: string; color: string } {
   const winner = winnerOf(row);
   const color = PARTY_TEXT[winner.party];
-  if (row.uncontested) return { label: "Unopposed", color };
+  if (row.unopposed) return { label: "Unopposed", color };
   return { label: `${winner.party}+${Math.abs(row.margin).toFixed(1)}`, color };
 }
 

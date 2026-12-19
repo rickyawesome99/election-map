@@ -42,6 +42,39 @@ const TPL_ROOT = join(process.cwd(), "public", "state-leg-tpl");
 let tplFiles = 0, tplBytes = 0;
 const PRES_YEARS = ["2016", "2020", "2024"] as const;
 
+// A special's seat as the master list spells it, resolved to a district on today's roster (the district page
+// it is listed on). By name first, as the regular results are: "HI9" is HI09, "Suffolk 9" is 9th Suffolk,
+// and a seat position or subdistrict ("30b" in Washington, "9A" in North Dakota) is its district. A district
+// whose name is gone from today's map goes to its successor (SPECIAL_SEAT_SUCCESSOR).
+const ORDINAL_SUFFIX = (n: number) => (n % 100 >= 11 && n % 100 <= 13 ? "th" : ["th", "st", "nd", "rd"][n % 10] ?? "th");
+// Successors chosen 2026-12-18. Massachusetts Senate: the current district covering most of the old one's area
+// (old TIGER map public/state-leg-districts-historical/senate/MA-2020.json against today's), each also the
+// district the special's winner holds now. New Hampshire's Belknap 9 was a floterial with no polygon of its own:
+// it sat over Laconia, whose members (the special's winner among them) moved to Belknap 5 in 2022.
+/** Every legislative special's district page (id -> chamber + roster key), for the /specials pages: data/generated/special-districts.json. */
+const specialDistricts: Record<string, { chamber: string; key: string }> = {};
+const SPECIAL_SEAT_SUCCESSOR: Record<string, string> = {
+  "MA_senate:secondhampdenhampshire": "hampdenhampshire", // 61% of its area
+  "MA_senate:firstsuffolkmiddlesex": "thirdsuffolk", // 93%
+  "MA_senate:plymouthnorfolk": "firstplymouthnorfolk", // 100%
+  "MA_senate:plymouthbristol2": "secondplymouthnorfolk", // 67%
+  "NH_house:be9": "be5",
+};
+function specialDistrictKey(abbr: string, chamber: string, seat: string, roster: Set<string>): string {
+  const k = normalizeDistrictKey(seat);
+  const depad = (s: string) => s.replace(/(^|[a-z])0+(\d)/g, "$1$2");
+  const byDepad = new Map([...roster].map((r) => [depad(r), r]));
+  const ordinal = seat.match(/^(.*?)\s+(\d+)$/);
+  const tries = [
+    k,
+    byDepad.get(depad(k)),
+    /^\d+[ab]$/.test(k) ? k.slice(0, -1) : undefined,
+    ordinal ? normalizeDistrictKey(`${ordinal[2]}${ORDINAL_SUFFIX(Number(ordinal[2]))} ${ordinal[1]}`) : undefined,
+    SPECIAL_SEAT_SUCCESSOR[`${abbr}_${chamber}:${k}`],
+  ];
+  return tries.find((x): x is string => !!x && roster.has(x)) ?? k;
+}
+
 function presVote(v: { demPct: number; repPct: number; margin: number; totalVotes?: number | null; estimated?: boolean } | undefined): AtlasPresVote | undefined {
   if (!v) return undefined;
   const out: AtlasPresVote = { demPct: v.demPct, repPct: v.repPct, margin: v.margin, totalVotes: v.totalVotes ?? null };
@@ -61,9 +94,10 @@ function buildChamber(abbr: string, chamber: Chamber): AtlasChamber | null {
   const resultsByYear = stateLegResults[abbr] ?? {};
   type SpecialRow = { id: string; office: string; state: string; seat: string; date: string; round: string; total_votes?: number; candidates?: unknown[] };
   const chamberSpecials = new Map<string, SpecialRow[]>();
+  const rosterKeys = new Set(roster.map((d) => normalizeDistrictKey(d.number)));
   for (const sp of specialElections as SpecialRow[]) {
     if (sp.state !== abbr || sp.office !== `state-${chamber}`) continue;
-    const k = normalizeDistrictKey(sp.seat);
+    const k = specialDistrictKey(abbr, chamber, sp.seat, rosterKeys);
     chamberSpecials.set(k, [...(chamberSpecials.get(k) ?? []), sp]);
   }
   const candidates2026 = stateLegCandidates2026[abbr]?.[chamber];
@@ -158,6 +192,7 @@ function buildChamber(abbr: string, chamber: Chamber): AtlasChamber | null {
         const sum = (p: string) => cands.filter((c) => c.party === p).reduce((t, c) => t + (c.votes ?? 0), 0);
         const total = sp.total_votes ?? 0;
         const noCount = !total;
+        specialDistricts[sp.id] = { chamber, key };
         return {
           demVotes: noCount ? null : sum("D"), repVotes: noCount ? null : sum("R"), othVotes: noCount ? null : Math.max(0, total - sum("D") - sum("R")),
           totalVotes: noCount ? null : total,
@@ -253,6 +288,8 @@ for (const abbr of abbrs) {
   }
 }
 if (unmatchedRaces2026().length) console.warn(`2026 results: ${unmatchedRaces2026().length} races matched no district: ${unmatchedRaces2026().join(", ")}`);
+writeFileSync(join(process.cwd(), "data", "generated", "special-districts.json"), JSON.stringify(specialDistricts));
+console.log(`wrote ${Object.keys(specialDistricts).length} special-election district links to data/generated/special-districts.json`);
 console.log(`wrote ${files} chamber slices to public/state-leg-atlas/ (${(bytes / 1e6).toFixed(1)} MB total, ${(bytes / files / 1e3).toFixed(0)} KB average)`);
 // The methodology tabs' worked example (Pennsylvania House 151), imported statically by them so their pages need
 // no file read (a read of public/ at render would have Vercel ship that folder with the function).

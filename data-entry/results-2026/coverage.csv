@@ -4,9 +4,9 @@ AL,governor,1,1,,,Alabama Secretary of State,0,0,1,1,0.353,
 AL,house,7,7,,,Alabama Secretary of State,0,1,7,7,1.124,
 AL,state_house,105,105,,,Alabama Secretary of State,0,36,105,105,0.681,0.0
 AL,state_senate,35,35,,,Alabama Secretary of State,0,16,35,35,0.608,0.088
-AK,senate,1,1,,,civicAPI,0,0,1,0,,
-AK,governor,1,1,,,civicAPI,0,0,1,0,,
-AK,house,1,1,,,civicAPI,0,0,1,0,,
+AK,senate,1,1,,,AP certified count (via NYT),0,0,1,0,,
+AK,governor,1,1,,,AP certified count (via NYT),0,0,1,0,,
+AK,house,1,1,,,AP certified count (via NYT),0,1,1,0,,
 AK,state_house,40,40,,,AP via NYT (unofficial),0,40,0,0,,
 AK,state_senate,10,10,,,AP via NYT (unofficial),0,10,0,0,,
 AZ,governor,1,1,,,Arizona Secretary of State,0,0,1,1,0.0,
@@ -18,13 +18,13 @@ AR,governor,1,1,,,civicAPI,0,0,1,0,,
 AR,house,4,4,,,civicAPI,0,0,4,0,,
 AR,state_house,101,101,,,AP via NYT (unofficial)/civicAPI,0,1,100,0,,0.0
 AR,state_senate,18,18,,,civicAPI,0,0,18,0,,0.0
-CA,governor,1,1,,,civicAPI,0,0,1,0,,
-CA,house,52,52,,,civicAPI,0,0,52,0,,
+CA,governor,1,1,,,AP certified count (via NYT),0,0,1,0,,
+CA,house,52,52,,,AP certified count (via NYT)/civicAPI,0,0,52,0,,
 CA,state_house,80,80,,,AP via NYT (unofficial)/civicAPI,0,3,77,0,,0.409
 CA,state_senate,20,20,,,AP via NYT (unofficial)/civicAPI,0,1,19,0,,0.372
-CO,senate,1,1,,,civicAPI,0,0,1,0,,
+CO,senate,1,1,,,AP certified count (via NYT),0,0,1,0,,
 CO,governor,1,1,,,civicAPI,0,0,1,0,,
-CO,house,8,8,,,civicAPI,0,0,8,0,,
+CO,house,8,8,,,AP certified count (via NYT)/civicAPI,0,0,8,0,,
 CO,state_house,65,65,,,civicAPI,0,0,65,0,,0.098
 CO,state_senate,21,21,,,civicAPI,0,0,21,0,,0.0
 CT,governor,1,1,,,Connecticut Secretary of the State,0,0,1,1,0.001,
@@ -35,9 +35,9 @@ DE,senate,1,1,,,Delaware Department of Elections,0,0,1,1,0.0,
 DE,house,1,1,,,Delaware Department of Elections,0,0,1,1,0.0,
 DE,state_house,41,41,,,Delaware Department of Elections,0,0,41,41,,0.022
 DE,state_senate,11,11,,,Delaware Department of Elections,0,0,11,11,,0.0
-FL,senate,1,1,,,civicAPI,0,0,1,0,,
-FL,governor,1,1,,,civicAPI,0,0,1,0,,
-FL,house,28,28,,,civicAPI,0,1,28,0,,
+FL,senate,1,1,,,AP certified count (via NYT),0,0,1,0,,
+FL,governor,1,1,,,AP certified count (via NYT),0,0,1,0,,
+FL,house,28,28,,,AP certified count (via NYT)/civicAPI,0,1,28,0,,
 FL,state_house,120,120,,,civicAPI,28,1,91,0,,0.614
 FL,state_senate,21,21,,,civicAPI,2,0,19,0,,0.047
 GA,senate,1,1,,,Georgia Secretary of State,0,0,1,1,0.0,
@@ -54,12 +54,12 @@ ID,governor,1,1,,,Idaho Secretary of State,0,0,1,1,0.0,
 ID,house,2,2,,,Idaho Secretary of State,0,0,2,2,0.0,
 ID,state_house,70,70,,,Idaho Secretary of State,0,0,70,70,0.0,0.0
 ID,state_senate,35,35,,,Idaho Secretary of State,0,0,35,35,0.0,0.0
-IL,senate,1,1,,,civicAPI,0,0,1,0,,
-IL,governor,1,1,,,civicAPI,0,0,1,0,,
-IL,house,17,17,,,civicAPI,0,0,17,0,,
+IL,senate,1,1,,,AP certified count (via NYT),0,0,1,0,,
+IL,governor,1,1,,,AP certified count (via NYT),0,0,1,0,,
+IL,house,17,17,,,AP certified count (via NYT)/civicAPI,0,0,17,0,,
 IL,state_house,118,118,,,civicAPI,0,97,29,0,,0.0
 IL,state_senate,39,39,,,civicAPI,0,32,14,0,,0.011
-IN,house,9,9,,,civicAPI,0,1,9,0,,
+IN,house,9,9,,,AP certified count (via NYT)/civicAPI,0,0,9,0,,
 IN,state_house,100,100,,,civicAPI,0,5,97,0,,0.0
 IN,state_senate,25,25,,,civicAPI,0,1,25,0,,0.014
 IA,senate,1,1,,,Iowa Secretary of State,0,0,1,1,0.0,
@@ -72,8 +72,8 @@ KS,governor,1,1,,,Kansas Secretary of State,0,1,1,1,1.713,
 KS,house,4,4,,,Kansas Secretary of State,0,4,4,4,1.955,
 KS,state_house,125,125,,,AP via NYT (unofficial)/civicAPI,0,112,13,0,,0.408
 KS,state_senate,2,2,,,AP via NYT (unofficial)/civicAPI,0,2,0,0,,
-KY,senate,1,1,,,civicAPI,0,0,1,0,,
-KY,house,6,6,,,civicAPI,0,0,6,0,,
+KY,senate,1,1,,,AP certified count (via NYT),0,0,1,0,,
+KY,house,6,6,,,AP certified count (via NYT),0,0,6,0,,
 KY,state_house,100,100,,,AP via NYT (unofficial)/civicAPI,0,94,50,0,,
 KY,state_senate,19,19,,,AP via NYT (unofficial)/civicAPI,0,19,8,0,,
 LA,senate,1,1,,,civicAPI,0,0,1,0,,
@@ -93,9 +93,9 @@ MA,governor,1,1,,,Massachusetts Secretary of the Commonwealth,0,0,1,1,0.092,
 MA,house,9,9,,,Massachusetts Secretary of the Commonwealth,0,4,9,9,20.652,
 MA,state_house,160,160,,,Massachusetts Secretary of the Commonwealth,0,0,160,160,,0.0
 MA,state_senate,40,40,,,Massachusetts Secretary of the Commonwealth,0,0,40,40,,0.0
-MI,senate,1,1,,,civicAPI,0,0,1,0,,
-MI,governor,1,1,,,civicAPI,0,0,1,0,,
-MI,house,13,13,,,civicAPI,0,0,13,0,,
+MI,senate,1,1,,,AP certified count (via NYT),0,0,1,0,,
+MI,governor,1,1,,,AP certified count (via NYT),0,0,1,0,,
+MI,house,13,13,,,AP certified count (via NYT),0,0,13,0,,
 MI,state_house,110,110,,,AP via NYT (unofficial)/civicAPI,0,74,67,0,,0.765
 MI,state_senate,38,38,,,AP via NYT (unofficial)/civicAPI,0,28,31,0,,0.415
 MN,senate,1,1,,,Minnesota Secretary of State,0,0,1,1,0.0,
@@ -106,7 +106,7 @@ MN,state_senate,67,67,,,Minnesota Secretary of State,0,0,67,67,,0.081
 MS,senate,1,1,,,civicAPI,0,0,1,0,,
 MS,house,4,4,,,civicAPI,0,0,4,0,,
 MS,state_house,2,2,,,Mississippi Secretary of State (2026-12-01 runoff),0,2,2,0,0.0,70.789
-MO,house,8,8,,,civicAPI,0,0,8,0,,
+MO,house,8,8,,,AP certified count (via NYT),0,0,8,0,,
 MO,state_house,163,163,,,AP via NYT (unofficial)/civicAPI,0,163,0,0,,10.52
 MO,state_senate,17,17,,,AP via NYT (unofficial)/civicAPI,0,17,0,0,,0.332
 MT,senate,1,1,,,Montana Secretary of State,0,0,1,0,0.0,
@@ -117,24 +117,24 @@ NE,senate,1,1,,,Nebraska Secretary of State,0,0,1,1,0.0,
 NE,governor,1,1,,,Nebraska Secretary of State,0,0,1,1,0.0,
 NE,house,3,3,,,Nebraska Secretary of State,0,0,3,3,0.0,
 NE,state_senate,25,25,,,Nebraska Secretary of State,0,0,25,25,0.0,0.0
-NV,governor,1,1,,,civicAPI,0,0,1,0,,
-NV,house,4,4,,,civicAPI,0,0,4,0,,
+NV,governor,1,1,,,AP certified count (via NYT),0,0,1,0,,
+NV,house,4,4,,,AP certified count (via NYT),0,0,4,0,,
 NV,state_house,42,42,,,AP via NYT (unofficial)/civicAPI,0,31,21,0,,0.488
 NV,state_senate,11,11,,,AP via NYT (unofficial)/civicAPI,0,8,5,0,,0.39
-NH,senate,1,1,,,civicAPI,0,0,1,0,,
-NH,governor,1,1,,,civicAPI,0,0,1,0,,
-NH,house,2,2,,,civicAPI,0,0,2,0,,
+NH,senate,1,1,,,AP certified count (via NYT),0,0,1,0,,
+NH,governor,1,1,,,AP certified count (via NYT),0,0,1,0,,
+NH,house,2,2,,,AP certified count (via NYT),0,0,2,0,,
 NH,state_house,203,203,,,AP via NYT (unofficial),0,203,0,0,,
 NH,state_senate,24,24,,,AP via NYT (unofficial),0,24,0,0,,
-NJ,senate,1,1,,,civicAPI,0,0,1,0,,
-NJ,house,12,12,,,civicAPI,0,0,12,0,,
+NJ,senate,1,1,,,AP certified count (via NYT),0,0,1,0,,
+NJ,house,12,12,,,AP certified count (via NYT),0,1,12,0,,
 NM,senate,1,1,,,New Mexico Secretary of State,0,0,1,1,0.0,
 NM,governor,1,1,,,New Mexico Secretary of State,0,0,1,1,0.0,
 NM,house,3,3,,,New Mexico Secretary of State,0,0,3,3,0.001,
 NM,state_house,70,70,,,New Mexico Secretary of State,0,0,70,70,0.0,0.0
 NM,state_senate,1,1,,,New Mexico Secretary of State,0,0,1,1,0.0,0.0
-NY,governor,1,1,,,civicAPI,0,0,1,0,,
-NY,house,26,26,,,civicAPI,0,0,26,0,,
+NY,governor,1,1,,,AP certified count (via NYT),0,0,1,0,,
+NY,house,26,26,,,AP certified count (via NYT),0,0,26,0,,
 NY,state_house,150,150,,,AP via NYT (unofficial)/civicAPI,0,88,62,0,,0.447
 NY,state_senate,63,63,,,AP via NYT (unofficial)/civicAPI,0,39,24,0,,0.381
 NC,senate,1,1,,,North Carolina State Board of Elections,0,0,1,1,0.0,
@@ -144,23 +144,23 @@ NC,state_senate,50,50,,,North Carolina State Board of Elections,0,0,50,50,0.021,
 ND,house,1,1,,,civicAPI,0,0,1,0,,
 ND,state_house,27,27,,,civicAPI,0,0,27,0,,0.0
 ND,state_senate,24,24,,,civicAPI,0,0,24,0,,0.0
-OH,senate,1,1,,,civicAPI,0,0,1,0,,
-OH,governor,1,1,,,civicAPI,0,0,1,0,,
-OH,house,15,15,,,civicAPI,0,0,15,0,,
+OH,senate,1,1,,,AP certified count (via NYT),0,0,1,0,,
+OH,governor,1,1,,,AP certified count (via NYT),0,0,1,0,,
+OH,house,15,15,,,AP certified count (via NYT),0,0,15,0,,
 OH,state_house,99,99,,,AP via NYT (unofficial)/civicAPI,0,89,10,0,,4.151
 OH,state_senate,17,17,,,AP via NYT (unofficial)/civicAPI,0,16,1,0,,
-OK,senate,1,1,,,civicAPI,0,1,1,0,,
-OK,governor,1,1,,,civicAPI,0,1,1,0,,
-OK,house,5,5,,,civicAPI,0,1,5,0,,
+OK,senate,1,1,,,AP certified count (via NYT),0,0,1,0,,
+OK,governor,1,1,,,AP certified count (via NYT),0,0,1,0,,
+OK,house,5,5,,,AP certified count (via NYT)/civicAPI,0,0,5,0,,
 OK,state_house,101,101,,,civicAPI,46,55,0,0,,0.0
 OK,state_senate,25,25,,,civicAPI,10,15,0,0,,0.0
-OR,senate,1,1,,,civicAPI,0,0,1,0,,
-OR,governor,1,1,,,civicAPI,0,0,1,0,,
-OR,house,6,6,,,civicAPI,0,0,6,0,,
+OR,senate,1,1,,,AP certified count (via NYT),0,0,1,0,,
+OR,governor,1,1,,,AP certified count (via NYT),0,0,1,0,,
+OR,house,6,6,,,AP certified count (via NYT),0,0,6,0,,
 OR,state_house,60,60,,,AP via NYT (unofficial)/civicAPI,0,30,30,0,,0.468
 OR,state_senate,15,15,,,AP via NYT (unofficial)/civicAPI,0,6,9,0,,0.418
-PA,governor,1,1,,,civicAPI,0,0,1,0,,
-PA,house,17,17,,,civicAPI,0,0,17,0,,
+PA,governor,1,1,,,AP certified count (via NYT),0,0,1,0,,
+PA,house,17,17,,,AP certified count (via NYT)/civicAPI,0,0,17,0,,
 PA,state_house,203,203,,,AP via NYT (unofficial)/civicAPI,0,1,202,0,,0.057
 PA,state_senate,25,25,,,civicAPI,0,0,25,0,,0.002
 RI,senate,1,1,,,Rhode Island Board of Elections,0,0,1,1,0.0,
@@ -178,14 +178,14 @@ SD,governor,1,1,,,South Dakota Secretary of State,0,0,1,1,0.0,
 SD,house,1,1,,,South Dakota Secretary of State,0,0,1,1,0.0,
 SD,state_house,37,37,,,South Dakota Secretary of State,0,1,37,37,3.36,0.0
 SD,state_senate,35,35,,,South Dakota Secretary of State,0,0,35,35,0.0,0.0
-TN,senate,1,1,,,civicAPI,0,0,1,0,,
-TN,governor,1,1,,,civicAPI,0,0,1,0,,
-TN,house,9,9,,,civicAPI,0,0,9,0,,
+TN,senate,1,1,,,AP certified count (via NYT),0,0,1,0,,
+TN,governor,1,1,,,AP certified count (via NYT),0,0,1,0,,
+TN,house,9,9,,,AP certified count (via NYT),0,0,9,0,,
 TN,state_house,99,99,,,AP via NYT (unofficial)/civicAPI,0,99,34,0,,0.367
 TN,state_senate,17,17,,,AP via NYT (unofficial)/civicAPI,0,17,9,0,,0.138
-TX,senate,1,1,,,civicAPI,0,0,1,0,,
-TX,governor,1,1,,,civicAPI,0,0,1,0,,
-TX,house,38,38,,,civicAPI,0,0,38,0,,
+TX,senate,1,1,,,AP certified count (via NYT),0,0,1,0,,
+TX,governor,1,1,,,AP certified count (via NYT),0,0,1,0,,
+TX,house,38,38,,,AP certified count (via NYT)/civicAPI,0,0,38,0,,
 TX,state_house,151,151,,,AP via NYT (unofficial)/civicAPI,0,13,138,0,,0.458
 TX,state_senate,17,17,,,AP via NYT (unofficial)/civicAPI,0,2,15,0,,0.364
 UT,house,4,4,,,Utah Lieutenant Governor,0,0,4,0,0.03,
@@ -195,8 +195,8 @@ VT,governor,1,1,,,Vermont Secretary of State,0,0,1,1,0.079,
 VT,house,1,1,,,Vermont Secretary of State,0,0,1,1,0.054,
 VT,state_house,109,109,,,Vermont Secretary of State,0,1,109,109,,1.333
 VT,state_senate,16,16,,,Vermont Secretary of State,0,0,16,16,,0.504
-VA,senate,1,1,,,civicAPI,0,0,1,0,,
-VA,house,11,11,,,civicAPI,0,0,11,0,,
+VA,senate,1,1,,,AP certified count (via NYT),0,0,1,0,,
+VA,house,11,11,,,AP certified count (via NYT)/civicAPI,0,0,11,0,,
 VA,state_house,1,1,,,civicAPI,0,0,1,0,,0.0
 WA,house,10,10,,,Washington Secretary of State,0,0,10,10,0.418,
 WA,state_house,98,98,,,Washington Secretary of State,0,10,98,98,1.572,0.065

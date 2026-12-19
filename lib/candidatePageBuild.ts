@@ -9,7 +9,9 @@ import { projectDistrict } from "@/lib/final2026"; // the 2026 projection as pub
 import { fieldPersons } from "@/lib/stateLegAtlas";
 import { stateLegDistricts } from "@/data/stateLegDistricts";
 import type { LegProjection, RaceMoney } from "@/components/candidates/StateLegRaceRow";
-import type { CandidatePagePayload, CandidateResult2026 } from "@/lib/candidatePagePayload";
+import type { CandidatePagePayload, CandidateResult2026, StatewideRecord } from "@/lib/candidatePagePayload";
+import type { StatewidePerson } from "@/lib/statewideCandidateIndex";
+import { statewideMatches } from "@/lib/statewideCandidatePages";
 import { raceResult2026 } from "@/lib/raceResults2026";
 import { districtResults2026 } from "@/lib/stateLegResults2026";
 import { legWarForRace } from "@/lib/stateLegWar";
@@ -145,11 +147,64 @@ function legWar(leg: StateLegCandidatePage, race: StateLegRace): LegWarSlim | un
   };
 }
 
+// ── Down-ballot statewide races ──────────────────────────────────────────────
+// Each person in lib/statewideCandidateIndex.ts joins the federal or state legislative page of the
+// same name in the same state (any spelling on file); a person with neither gets a page of their own.
+type StatewideJoin = { bySlug: Map<string, StatewidePerson[]>; pageSlug: Map<string, string>; own: StatewidePerson[] };
+let statewideJoin: StatewideJoin | null = null;
+function joinStatewide(): StatewideJoin {
+  if (statewideJoin) return statewideJoin;
+  const bySlug = new Map<string, StatewidePerson[]>(), pageSlug = new Map<string, string>(), own: StatewidePerson[] = [];
+  for (const { person: p, federal: fed, leg } of statewideMatches()) {
+    let slugs: string[];
+    if (fed || leg) {
+      const r = resolveCandidate(fed?.slug ?? leg!.slug);
+      slugs = [...new Set([fed?.slug ?? r.federal?.slug, leg?.slug ?? r.leg?.slug].filter((x): x is string => !!x))];
+    } else {
+      slugs = [p.ownSlug];
+      own.push(p);
+    }
+    pageSlug.set(p.key, slugs[0]);
+    for (const s of slugs) bySlug.set(s, [...(bySlug.get(s) ?? []), p]);
+  }
+  return (statewideJoin = { bySlug, pageSlug, own });
+}
+
+/** Every spelling of a statewide candidate, state-qualified ("daniel-mckee-ri"), → the page it
+ *  lands on (alias slug → page slug), for the redirect list. */
+export function statewideSlugAliases(): Record<string, string> {
+  const { pageSlug } = joinStatewide();
+  const out: Record<string, string> = {};
+  for (const { person: p } of statewideMatches()) {
+    const page = pageSlug.get(p.key);
+    if (!page) continue;
+    for (const n of p.spellings) { const a = `${candidateSlug(n)}-${p.abbr.toLowerCase()}`; if (a !== page) out[a] = page; }
+  }
+  return out;
+}
+
+function statewideRecord(slug: string): StatewideRecord | null {
+  const { bySlug, pageSlug } = joinStatewide();
+  const people = bySlug.get(slug);
+  if (!people?.length) return null;
+  const head = people[0];
+  const races = people.flatMap((p) => p.races).sort((a, b) => b.year - a.year || a.office.localeCompare(b.office))
+    .map((r) => { const oppSlug = r.opponent ? pageSlug.get(r.opponent.key) : undefined; return oppSlug ? { ...r, oppSlug } : r; });
+  return {
+    name: head.name, slug: pageSlug.get(head.key) ?? head.ownSlug, abbr: head.abbr, stateName: head.stateName, party: head.party,
+    ...(head.partyLabel ? { partyLabel: head.partyLabel } : {}),
+    ...(people.find((p) => p.position) ? { position: people.find((p) => p.position)!.position, positionHref: people.find((p) => p.position)!.positionHref } : {}),
+    races,
+  };
+}
+
 export function buildCandidatePayload(slug: string): CandidatePagePayload | null {
   const { federal, leg } = resolveCandidate(slug);
-  if (!federal && !leg) return null;
+  const statewide = statewideRecord(slug);
+  if (!federal && !leg) return statewide ? { federal: null, leg: null, legRaces: [], historyHrefs: [], war: [], statewide } : null;
   const name = federal?.name ?? leg!.name;
   return {
+    ...(statewide ? { statewide } : {}),
     federal,
     leg,
     legRaces: (leg?.races ?? []).map((race) => { const n = legName(leg!, race); const war = legWar(leg!, race); return { projection: legProjection(race, n), money: legMoney(race, n), result2026: legResult2026(leg!, race), ...(war ? { war } : {}) }; }),
@@ -170,5 +225,7 @@ export function allCandidateSlugs(): { slug: string; shard: string }[] {
   const out: { slug: string; shard: string }[] = [];
   for (const slug of getAllCandidateSlugs()) out.push({ slug, shard: "federal" });
   for (const p of getAllStateLegCandidatePages()) out.push({ slug: p.slug, shard: p.abbr });
+  // Down-ballot statewide candidates with no other record: their own page, in their state's file.
+  for (const p of joinStatewide().own) out.push({ slug: p.ownSlug, shard: p.abbr });
   return out;
 }

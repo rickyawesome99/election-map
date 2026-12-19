@@ -483,6 +483,8 @@ export default function AtlasDistrictDetail({
 
       {/* Electoral history */}
       <Reveal>
+        {/* The /specials list links a legislative special here. */}
+        <div id="electoral-history" style={{ scrollMarginTop: 72 }} />
         <LedgerSectionHead label="Electoral history" meta={`${district.results.length} general election${district.results.length === 1 ? "" : "s"}${district.specials?.length ? ` and ${district.specials.length} special election${district.specials.length === 1 ? "" : "s"}` : ""} for this district number`} />
         {district.results.length + (district.specials?.length ?? 0) === 0 ? (
           <p className="text-sm" style={{ color: "var(--app-text-muted)" }}>No results on file.</p>

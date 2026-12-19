@@ -139,11 +139,21 @@ function load(): Loaded {
     }
     seat.races.push(race);
   }
-  // Incumbency is not in the research file: a candidate who won this seat's previous election on
-  // file is the incumbent. An appointee, or anyone elected before 2016, is not marked.
+  // Incumbency: data-entry/statewide/statewide_incumbents.csv (scripts/statewide/build_incumbents.py)
+  // names the officeholder going into every race, the slot they ran in if they ran, and whether
+  // they held the office by election or by appointment. A race the file lacks (one added since it
+  // was built) falls back to the old rule: the winner of the seat's previous election on file.
+  const marks = new Map(readCsv("statewide_incumbents.csv").map((r) => [r.race_id, r]));
   for (const seat of seats.values()) {
     seat.races.sort((a, b) => a.year - b.year);
     seat.races.forEach((race, i) => {
+      const mark = marks.get(race.raceId);
+      if (mark) {
+        const appointed = mark.how === "appointed" || undefined;
+        if (mark.incumbent_slot === "dem") { race.result.demIncumbent = true; race.result.demAppointed = appointed; }
+        if (mark.incumbent_slot === "rep") { race.result.repIncumbent = true; race.result.repAppointed = appointed; }
+        return;
+      }
       const prev = seat.races[i - 1];
       if (!prev) return;
       const prevWinner = (prev.result.margin ?? 0) < 0 ? prev.result.demCandidate : prev.result.repCandidate;

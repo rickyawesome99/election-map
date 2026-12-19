@@ -182,12 +182,21 @@ def results_2026(st: str) -> None:
         d.loc[leg, "seat"] = [name.get((o, x), x) for o, x in zip(d.loc[leg, "office"], d.loc[leg, "seat"])]
     if st == "WA":
         d["precinct_name"] = washington_names(d)
-    write(st, 2026, pd.DataFrame({
+    keep = None
+    if st == "GA":  # House 151 went to a Dec 1 runoff, which has no precinct figures: the map keeps the November vote (user, 2026-12-18)
+        keep = pd.read_csv(RAW / "official" / "ga" / "hd151_november_2026.csv", dtype=str, na_filter=False)
+        d = d[~((d["office"] == "state_house") & (d["seat"] == "151"))]
+        office = office[d.index]
+    out = pd.DataFrame({
         "county": d["county_fips"].str.zfill(5), "jurisdiction": d["county_name"].str.upper(), "precinct": d["precinct_name"].str.strip().where(d["precinct_name"].str.strip() != "", d["precinct_id"]),
         "office": office[d.index], "district": [re.sub(r"-P\d+$", "", x) if o in ("house", "state_house", "state_senate") else "" for x, o in zip(d["seat"], d["office"])],
         "candidate": d["candidate"].str.upper().str.strip(), "party": d["party_simple"].map({"D": "DEMOCRAT", "R": "REPUBLICAN", "I": "INDEPENDENT", "L": "LIBERTARIAN", "G": "GREEN"}).fillna(d["party_simple"]),
         "writein": d["candidate"].str.contains("write", case=False), "mode": "TOTAL", "votes": d["votes"],
-    }))
+    })
+    if keep is not None:
+        keep["writein"] = keep["writein"] == "True"
+        out = pd.concat([out, keep[COLS]], ignore_index=True)
+    write(st, 2026, out)
 
 
 PARTY_WORD = {"D": "DEMOCRAT", "DEM": "DEMOCRAT", "R": "REPUBLICAN", "REP": "REPUBLICAN", "L": "LIBERTARIAN", "LIB": "LIBERTARIAN",

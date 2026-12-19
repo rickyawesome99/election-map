@@ -3,7 +3,7 @@
 import { useRouter } from "next/navigation";
 import { useCallback, useMemo, useState, type ReactNode } from "react";
 import LineTabs from "@/components/LineTabs";
-import PastElectionCountyMap, { bubbleColor, type CountyMapEntry, type CountyThird } from "@/components/PastElectionCountyMap";
+import PastElectionCountyMap, { DESKTOP_MAP_HEIGHT, bubbleColor, type CountyMapEntry, type CountyThird } from "@/components/PastElectionCountyMap";
 import HouseDistrictCountyMap from "@/components/HouseDistrictCountyMap";
 import { fmtLean, getRaceColor, getIndColor, leanColor } from "@/lib/colorScale";
 import { startPendingNav } from "@/lib/navPending";
@@ -125,7 +125,7 @@ export default function PastElectionMapPanel({ stateAbbr, stateName, dem, rep, c
     </div>
   );
   const strip = (
-    <div className="mt-1.5 min-h-[36px] pt-2">
+    <div className={`md:mt-1 md:min-h-[17px]${note ? " mt-1.5 pt-2 md:pt-0" : ""}`}>
       {note && <p className="text-[11px]" style={veryMuted}>{note}</p>}
     </div>
   );
@@ -145,12 +145,11 @@ export default function PastElectionMapPanel({ stateAbbr, stateName, dem, rep, c
     );
   }
 
-  const common = { counties: entries, demName: dem.name, repName: rep.name, demParty: dem.party, repParty: rep.party, height: 300, caption: strip, panelSize: "small" as const, fill: true, bubbles: shown === "bubbles", panel: false, pinTaps: "phone" as const, onOpen: desktop ? openPage : undefined };
-  // On desktop the map fills what is left of the column under the tabs (the column's height is set by the page).
+  const common = { counties: entries, demName: dem.name, repName: rep.name, demParty: dem.party, repParty: rep.party, height: DESKTOP_MAP_HEIGHT, caption: strip, panelSize: "small" as const, fill: true, bubbles: shown === "bubbles", panel: false, pinTaps: "phone" as const, onOpen: desktop ? openPage : undefined };
   return (
-    <div className="md:flex md:h-full md:flex-col">
+    <div>
       {tabRow}
-      <div className="md:min-h-0 md:flex-1">
+      <div>
         {house ? (
           <HouseDistrictCountyMap {...common} piecesUrl={house.piecesUrl} district={house.district} districtLabel={house.label} stateAbbr={stateAbbr} />
         ) : (

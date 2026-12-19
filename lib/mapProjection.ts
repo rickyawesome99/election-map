@@ -101,3 +101,16 @@ export function fitStateProjection(
   const center: [number, number] = [inverted[0], inverted[1]];
   return { center, scale };
 }
+
+/** The state's height over its width on the Mercator map fitStateProjection draws, so a phone map
+ *  can be as tall as the state needs (Tennessee is wide and short) instead of a fixed height.
+ *  fitStateProjection pads by the same fraction on each axis, so a box `width` wide needs
+ *  `width × aspect` of height for the state to fill it edge to edge. */
+export function stateAspect(stateAbbr: string): number | null {
+  const bbox = STATE_BBOX[stateAbbr];
+  if (!bbox) return null;
+  const [west, south, east, north] = bbox;
+  const p = geoMercator().scale(1).translate([0, 0]);
+  const [x0, y0] = p([west, north])!, [x1, y1] = p([east, south])!;
+  return Math.abs(y1 - y0) / Math.max(1e-9, Math.abs(x1 - x0));
+}

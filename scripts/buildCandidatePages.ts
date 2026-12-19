@@ -10,7 +10,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { gzipSync } from "node:zlib";
-import { allCandidateSlugs, buildCandidatePayload } from "@/lib/candidatePageBuild";
+import { allCandidateSlugs, buildCandidatePayload, statewideSlugAliases } from "@/lib/candidatePageBuild";
 import type { CandidatePageShard } from "@/lib/candidatePagePayload";
 import { getStateLegCandidateSlugAliases } from "@/lib/stateLegCandidateIndex";
 import { SAME_PERSON, SAME_PERSON_IN_STATE } from "@/lib/candidateSlug";
@@ -47,6 +47,9 @@ const aliases = Object.fromEntries(Object.entries(getStateLegCandidateSlugAliase
 const slugOf = (n: string) => n.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 for (const [alias, name] of [...Object.entries(SAME_PERSON), ...Object.entries(SAME_PERSON_IN_STATE).map(([k, v]) => [k.slice(3), v])])
   if (shards.get("federal")?.[slugOf(name)] && !shards.get("federal")?.[slugOf(alias)]) aliases[slugOf(alias)] = slugOf(name);
+// Other spellings of a down-ballot statewide candidate ("timothy-lamb-nd", "daniel-mckee-ri").
+for (const [alias, slug] of Object.entries(statewideSlugAliases()))
+  if (!aliases[alias] && (shards.get(slug.slice(-2).toUpperCase())?.[slug] || shards.get("federal")?.[slug]) && !shards.get(alias.slice(-2).toUpperCase())?.[alias] && !shards.get("federal")?.[alias]) aliases[alias] = slug;
 fs.writeFileSync(path.join(DIR, "aliases.json.gz"), gzipSync(JSON.stringify(aliases), { level: 9 }));
 console.log(`Candidate slug aliases: ${Object.keys(aliases).length}`);
 const biggest = [...shards].map(([n, s]) => [n, JSON.stringify(s).length] as const).sort((a, b) => b[1] - a[1])[0];

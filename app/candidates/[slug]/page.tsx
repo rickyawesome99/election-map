@@ -16,7 +16,7 @@ import { WAR_BAD, WAR_GOOD, careerWar } from "@/components/tpl/format";
 import type { StateLegRace } from "@/lib/stateLegCandidateIndex";
 import { StateLegCurrentRow } from "@/components/candidates/StateLegRaceRow";
 import { CandidateRaceRow, RaceMetric, type Contestant } from "@/components/candidates/CandidateRaceRow";
-import type { CandidateResult2026, CandidateWarRow } from "@/lib/candidatePagePayload";
+import type { CandidateResult2026, CandidateWarRow, StatewideRecord } from "@/lib/candidatePagePayload";
 import type { LegWarSlim } from "@/components/tpl/types";
 import { statesData } from "@/data/statesData";
 import { candidateSlugAlias, getCandidatePagePayload } from "@/lib/candidatePages";
@@ -41,8 +41,8 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const page = getCandidatePagePayload(slug);
   if (!page) return { title: "Candidate Not Found" };
   const { federal, leg } = page;
-  const name = federal?.name ?? leg!.name;
-  const canonical = federal ? `/candidates/${federal.slug}` : `/candidates/${leg!.slug}`;
+  const name = federal?.name ?? leg?.name ?? page.statewide!.name;
+  const canonical = `/candidates/${federal?.slug ?? leg?.slug ?? page.statewide!.slug}`;
   return { title: `${name} — Candidate Profile`, alternates: { canonical } };
 }
 
@@ -130,16 +130,24 @@ export default async function CandidatePage({
     notFound();
   }
   const { federal, leg } = page;
+  // Down-ballot statewide races (attorney general, secretary of state…); a person with no federal or
+  // legislative record has a page from these alone.
+  const sw: StatewideRecord | null = page.statewide ?? null;
+  const swRaces = sw?.races ?? [];
 
-  // The federal record leads the profile where there is one; the state legislative record fills in.
+  // The federal record leads the profile where there is one; the state legislative record fills in,
+  // then the statewide one.
   const legParty: "D" | "R" | "I" = leg?.party === "D" || leg?.party === "R" ? leg.party : "I";
-  const candidate = federal ?? {
-    name: leg!.name, slug: leg!.slug, party: legParty, tab: "house" as const, state: leg!.stateName,
-    currentPosition: leg!.position, currentRace: undefined, history: [],
-  };
+  const candidate = federal ?? (leg ? {
+    name: leg.name, slug: leg.slug, party: legParty, tab: "house" as const, state: leg.stateName,
+    currentPosition: leg.position, currentRace: undefined, history: [],
+  } : {
+    name: sw!.name, slug: sw!.slug, party: sw!.party, tab: "house" as const, state: sw!.stateName,
+    currentPosition: sw!.position, currentRace: undefined, history: [],
+  });
   // The photo registry is keyed by name and holds federal and governor candidates only, so a
   // legislator with no federal record who shares a name ("elizabeth-warren-ca") is someone else.
-  const photo = federal ? candidatePhoto(candidate.name, candidate.state) : candidatePhotosBySlug[leg!.slug] ?? null;
+  const photo = federal ? candidatePhoto(candidate.name, candidate.state) : candidatePhotosBySlug[leg?.slug ?? sw!.slug] ?? null;
   const accent = partyAccent(candidate.party);
   const subtle = partySubtle(candidate.party);
 
@@ -154,14 +162,15 @@ export default async function CandidatePage({
   // A past Senate or Governor row opens that election's own page; everything else opens the seat page.
   const historyHref = (entry: CandidateHistoryEntry) => page.historyHrefs[candidate.history.indexOf(entry)] ?? entry.racePath;
 
-  const backHref = candidate.currentRace?.racePath ?? (federal ? (candidate.tab === "president" ? "/analysis/popular-vote" : `/${candidate.tab}`) : legPositionHref ?? "/legislatures");
+  const backHref = candidate.currentRace?.racePath ?? (federal ? (candidate.tab === "president" ? "/analysis/popular-vote" : `/${candidate.tab}`) : leg ? legPositionHref ?? "/legislatures" : swRaces[0]?.href ?? "/");
   const raceTypeSuffix = candidate.tab === "house" ? " House" : candidate.tab === "senate" ? " Senate" : candidate.tab === "governor" ? " Governor" : " President";
   const backLabel =
     candidate.currentRace
       ? candidate.currentRace.raceName + raceTypeSuffix
       : federal
         ? candidate.tab === "house" ? "House Races" : candidate.tab === "senate" ? "Senate Races" : candidate.tab === "governor" ? "Governor Races" : "Popular Vote"
-        : (legCurrent[0] ?? legPast[0]) ? `${leg!.stateName} ${(legCurrent[0] ?? legPast[0]).chamberLabel}` : "State Legislatures";
+        : (legCurrent[0] ?? legPast[0]) ? `${leg!.stateName} ${(legCurrent[0] ?? legPast[0]).chamberLabel}`
+        : !leg && swRaces[0] ? `${swRaces[0].stateName} ${swRaces[0].office}` : "State Legislatures";
 
   const currentEntries = candidate.history.filter(h => h.isCurrent);
   const pastEntries = candidate.history.filter(h => !h.isCurrent);
@@ -177,19 +186,24 @@ export default async function CandidatePage({
   const results2026 = [...decidedEntries.map((e) => fedResult(e)!), ...legDecided.map((r) => legResult(r)!)];
 
   // The record counts every decided race, 2026 included once it is called.
-  const wins = pastEntries.filter(wonEntry).length + (leg?.wins ?? 0) + results2026.filter((r) => r.won === true).length;
-  const losses = (pastEntries.length - pastEntries.filter(wonEntry).length) + (leg?.losses ?? 0) + results2026.filter((r) => r.won === false).length;
+  const swWins = swRaces.filter((r) => r.won).length;
+  const wins = pastEntries.filter(wonEntry).length + (leg?.wins ?? 0) + results2026.filter((r) => r.won === true).length + swWins;
+  const losses = (pastEntries.length - pastEntries.filter(wonEntry).length) + (leg?.losses ?? 0) + results2026.filter((r) => r.won === false).length + (swRaces.length - swWins);
 
-  const positionLabel = candidate.currentPosition ? candidate.currentPosition.split(" · ")[0] : leg?.position ? leg.position.split(" · ")[0] : null;
+  // A statewide office held today names the position ahead of a legislative seat won no later.
+  const swHeldYear = sw?.position ? swRaces.find((r) => r.href === sw.positionHref)?.year ?? 0 : 0;
+  const legLastYear = Math.max(0, ...(leg?.races ?? []).map((r) => r.year));
+  const swPosition = !federal?.currentPosition && sw?.position && (!leg?.position || swHeldYear >= legLastYear) ? sw.position : null;
+  const positionLabel = federal?.currentPosition ? federal.currentPosition.split(" · ")[0] : swPosition ? swPosition.split(" · ")[0] : leg?.position ? leg.position.split(" · ")[0] : null;
   // A state legislator's seat is named next to the title and links to the district.
-  const positionDetail = !federal?.currentPosition && leg?.position ? leg.position.split(" · ")[1] : null;
+  const positionDetail = !federal?.currentPosition && !swPosition && leg?.position ? leg.position.split(" · ")[1] : null;
 
   // One timeline: federal and state legislative races interleaved, newest first.
   type Item = { year: number; order: number; node: React.ReactNode };
   const legProjections = new Map(legPending.map((r) => [r, legRace(r)?.projection ?? null]));
   const hasCurrent = !!currentRacePending || otherCurrentEntries.length > 0 || legPending.length > 0;
-  const totalPast = pastEntries.length + legPast.length + results2026.length;
-  const onFile = `${totalPast} ${results2026.length > 0 ? "" : "prior "}race${totalPast === 1 ? "" : "s"} on file`;
+  const totalPast = pastEntries.length + legPast.length + results2026.length + swRaces.length;
+  const onFile = `${totalPast} ${results2026.length > 0 || swRaces.some((r) => r.year === 2026) ? "" : "prior "}race${totalPast === 1 ? "" : "s"} on file`;
 
   // Wins Above Replacement, the same numbers as the WAR tab's candidate record (/war).
   const war: CandidateWarRow[] = page.war;
@@ -234,13 +248,16 @@ export default async function CandidatePage({
 
               {positionLabel && (
                 <p className="mt-2 text-[15px]" style={{ fontFamily: "var(--font-serif)", color: "var(--app-text-muted)" }}>
-                  {positionDetail && legPositionHref ? <Link prefetch={false} href={legPositionHref} className="hover:underline">{positionLabel} &middot; {positionDetail}</Link> : positionLabel}
+                  {positionDetail && legPositionHref ? <Link prefetch={false} href={legPositionHref} className="hover:underline">{positionLabel} &middot; {positionDetail}</Link>
+                    : swPosition && sw?.positionHref ? <Link prefetch={false} href={sw.positionHref} className="hover:underline">{positionLabel}</Link>
+                    : positionLabel}
                 </p>
               )}
 
               <div className="flex items-center gap-1.5 flex-wrap mt-3">
                 <span className="text-xs font-semibold px-2.5 py-0.5 rounded-full" style={{ background: subtle, color: accent }}>
-                  {leg && !federal && leg.party === "O" && legCurrent[0]?.partyLabel ? legCurrent[0].partyLabel.replace(/ Party$/, "") : partyLabel(candidate.party)}
+                  {leg && !federal && leg.party === "O" && legCurrent[0]?.partyLabel ? legCurrent[0].partyLabel.replace(/ Party$/, "")
+                    : !leg && !federal && sw?.party === "I" && sw.partyLabel ? sw.partyLabel : partyLabel(candidate.party)}
                 </span>
                 {candidate.state && (() => {
                   const st = statesData.find((s) => s.name === candidate.state);
@@ -270,7 +287,7 @@ export default async function CandidatePage({
                 <span style={{ color: WAR_BAD }}>{losses}L</span>
               </div>
               <div className="mt-1.5 text-[11px]" style={{ color: "var(--app-text-very-muted)" }}>
-                {leg && legPast.length > 0
+                {leg && legPast.length > 0 && totalPast === legPast.length
                   ? <>{legPast.length} state legislative general{legPast.length === 1 ? "" : "s"} on file{legPast.some((r) => r.winner == null) ? ", some without a marked winner" : ""}</>
                   : onFile}
               </div>
@@ -389,6 +406,7 @@ export default async function CandidatePage({
                 ...legDecided.map((race, i): Item => ({ year: race.year, order: 1, node: renderLeg(race, i, legResult(race)) })),
                 ...pastEntries.map((entry, i): Item => ({ year: entry.year, order: 0, node: renderFederal(entry, i) })),
                 ...legPast.map((race, i): Item => ({ year: race.year, order: 1, node: renderLeg(race, i) })),
+                ...swRaces.map((race, i): Item => ({ year: race.year, order: 2, node: renderStatewide(race, i) })),
               ] as Item[]).sort((a, b) => b.year - a.year || a.order - b.order).map((item, i, all) => (
                 <div key={i} className="vh-in" style={{ animationDelay: `${Math.min(i, 8) * 60}ms`, borderBottom: i < all.length - 1 ? "1px solid var(--app-border)" : "none" }}>{item.node}</div>
               ))
@@ -398,6 +416,30 @@ export default async function CandidatePage({
       </main>
     </div>
   );
+
+  // A down-ballot statewide race (attorney general, secretary of state…): the two candidates on file.
+  function renderStatewide(race: StatewideRecord["races"][number], i: number) {
+    const contestants: Contestant[] = [
+      { name: candidate.name, party: race.party, partyTag: race.party === "I" ? race.partyLabel ?? "I" : race.party, self: true, incumbent: race.incumbent, won: race.won, votes: race.votes, pct: race.pct },
+    ];
+    const o = race.opponent;
+    if (o) contestants.push({
+      name: o.name, party: o.party, partyTag: o.party === "I" ? o.partyLabel ?? "I" : o.party, href: race.oppSlug ? `/candidates/${race.oppSlug}` : undefined,
+      incumbent: o.incumbent, won: o.won, votes: o.votes, pct: o.pct,
+    });
+    const badge = "text-[10px] font-semibold px-1.5 py-0.5 rounded shrink-0";
+    return (
+      <CandidateRaceRow key={`sw-${i}`} year={race.year} won={race.won} href={race.href}
+        title={`${race.stateName} ${race.office}${race.seat && !/^Seat \d/.test(race.seat) ? ` · ${race.seat}` : ""}`}
+        badges={<>
+          {race.special && <span className={badge} style={{ background: "var(--app-tab-bg)", color: "var(--app-text-muted)" }}>Special election</span>}
+          {race.unopposed && <span className={badge} style={{ background: "var(--app-tab-bg)", color: "var(--app-text-muted)" }}>Unopposed</span>}
+        </>}
+        contestants={contestants.sort(byVotes)} demShare={race.demShare} margin={race.margin}>
+        {race.noCount && <div className="mt-2 text-xs italic" style={{ color: "var(--app-text-muted)" }}>Declared elected without a vote: the state printed no count for this race.</div>}
+      </CandidateRaceRow>
+    );
+  }
 
   // `result` = the 2026 count for a race decided this cycle, in place of the entry's own figures.
   function renderFederal(entry: CandidateHistoryEntry, i: number, result: CandidateResult2026 | null = null) {

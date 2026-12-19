@@ -981,7 +981,7 @@ export const senateNoElection: NoElectionEntry[] = [
     "pastResults": [
       { "year": 2024, "demPct": 52.06, "repPct": 34.64, "demCandidate": "Angus King", "demParty": "I", "repCandidate": "Demi Kouzounas", "demVotes": 427331, "repVotes": 284338, "totalVotes": 820782, "margin": -17.42, "seat": 1, "seatClass": 1, "demIncumbent": true },
       { "year": 2018, "demPct": 54.31, "repPct": 35.23, "demCandidate": "Angus King", "demParty": "I", "repCandidate": "Eric Brakey", "demVotes": 344575, "repVotes": 223502, "totalVotes": 634345, "margin": -19.08, "seat": 1, "seatClass": 1, "demIncumbent": true },
-      { "year": 2012, "demPct": 52.89, "repPct": 30.75, "demCandidate": "Angus King", "demParty": "I", "repCandidate": "Charlie Summers", "demVotes": 370580, "repVotes": 215399, "totalVotes": 678879, "margin": -22.14, "seat": 1, "seatClass": 1 }
+      { "year": 2012, "demPct": 52.89, "repPct": 30.75, "demCandidate": "Angus King", "demParty": "I", "repCandidate": "Charlie Summers", "demVotes": 370580, "repVotes": 215399, "totalVotes": 700599, "margin": -22.14, "seat": 1, "seatClass": 1 }
     ]
   },
   {
@@ -1562,7 +1562,7 @@ export const senateHoldovers: NoElectionEntry[] = [
     "raceDesc": "Democrat Chuck Schumer has held this seat since 1999, when he unseated Republican Al D'Amato, and has led Senate Democrats since 2017. He won his fifth term in 2022. The seat is next up in 2028.",
     "pastResults": [
       { "year": 2022, "demPct": 56.74, "repPct": 42.73, "demCandidate": "Chuck Schumer", "repCandidate": "Joe Pinion", "demVotes": 3320561, "repVotes": 2501151, "totalVotes": 5852707, "margin": -14, "seat": 2, "seatClass": 3, "demIncumbent": true },
-      { "year": 2016, "demPct": 70.6, "repPct": 27.17, "demCandidate": "Chuck Schumer", "repCandidate": "Wendy Long", "demVotes": 5221967, "repVotes": 2009380, "totalVotes": 7231347, "margin": -43.43, "seat": 2, "seatClass": 3, "demIncumbent": true }
+      { "year": 2016, "demPct": 70.6, "repPct": 27.17, "demCandidate": "Chuck Schumer", "repCandidate": "Wendy Long", "demVotes": 5221945, "repVotes": 2009355, "totalVotes": 7396305, "margin": -43.43, "seat": 2, "seatClass": 3, "demIncumbent": true }
     ]
   },
   {
@@ -1936,7 +1936,7 @@ export const governorData: RaceForecast[] = [
     "seatHolder": "Josh Green",
     "seatParty": "D",
     "pastResults": [
-      { "year": 2022, "demPct": 63.21, "repPct": 36.79, "demCandidate": "Josh Green", "repCandidate": "Duke Aiona", "demVotes": 259901, "repVotes": 151258, "totalVotes": 413262, "margin": -26.42, "electionType": "Regular" },
+      { "year": 2022, "demPct": 63.16, "repPct": 36.84, "demCandidate": "Josh Green", "repCandidate": "Duke Aiona", "demVotes": 261025, "repVotes": 152237, "totalVotes": 413262, "margin": -26.32, "electionType": "Regular" },
       { "year": 2018, "demPct": 62.67, "repPct": 33.7, "demCandidate": "David Ige", "repCandidate": "Andria Tupola", "demVotes": 244934, "repVotes": 131719, "totalVotes": 390843, "margin": -28.97, "electionType": "Regular", "demIncumbent": true },
       { "year": 2014, "demPct": 49.45, "repPct": 37.08, "demCandidate": "David Ige", "repCandidate": "Duke Aiona", "demVotes": 181106, "repVotes": 135775, "totalVotes": 366210, "margin": -12.37, "electionType": "Regular" }
     ]
@@ -2193,7 +2193,7 @@ export const governorData: RaceForecast[] = [
     "seatParty": "D",
     "pastResults": [
       { "year": 2022, "demPct": 51.97, "repPct": 45.59, "demCandidate": "Michelle Lujan Grisham", "repCandidate": "Mark Ronchetti", "demVotes": 370168, "repVotes": 324701, "totalVotes": 712251, "margin": -6.38, "electionType": "Regular", "demIncumbent": true },
-      { "year": 2018, "demPct": 57.2, "repPct": 42.8, "demCandidate": "Michelle Lujan Grisham", "repCandidate": "Steve Pearce", "demVotes": 398368, "repVotes": 298091, "totalVotes": 696451, "margin": -14.4, "electionType": "Regular" },
+      { "year": 2018, "demPct": 57.2, "repPct": 42.8, "demCandidate": "Michelle Lujan Grisham", "repCandidate": "Steve Pearce", "demVotes": 398368, "repVotes": 298091, "totalVotes": 696459, "margin": -14.4, "electionType": "Regular" },
       { "year": 2014, "demPct": 42.78, "repPct": 57.22, "demCandidate": "Gary King", "repCandidate": "Susana Martinez", "demVotes": 219362, "repVotes": 293443, "totalVotes": 512808, "margin": 14.44, "electionType": "Regular", "repIncumbent": true }
     ]
   },
@@ -2583,7 +2583,7 @@ export const governorNoElection: NoElectionEntry[] = [
     "termLength": 4,
     "raceDesc": "Republican Mike Kehoe, the former lieutenant governor, took office in 2025 after winning with 59% of the vote. In 2025 he signed the mid-decade congressional map that targeted Kansas City's Democratic seat. The seat is next up in 2028.",
     "pastResults": [
-      { "year": 2024, "demPct": 38.68, "repPct": 59.12, "demCandidate": "Crystal Quade", "repCandidate": "Mike Kehoe", "demVotes": 1141152, "repVotes": 1746317, "totalVotes": 2952110, "margin": 20.44, "electionType": "Regular" },
+      { "year": 2024, "demPct": 38.72, "repPct": 59.14, "demCandidate": "Crystal Quade", "repCandidate": "Mike Kehoe", "demVotes": 1146173, "repVotes": 1750802, "totalVotes": 2960266, "margin": 20.42, "electionType": "Regular" },
       { "year": 2020, "demPct": 40.69, "repPct": 57.11, "demCandidate": "Nicole Galloway", "repCandidate": "Mike Parson", "demVotes": 1225771, "repVotes": 1720202, "totalVotes": 3012221, "margin": 16.42, "electionType": "Regular", "repIncumbent": true },
       { "year": 2016, "demPct": 45.57, "repPct": 51.14, "demCandidate": "Chris Koster", "repCandidate": "Eric Greitens", "demVotes": 1277360, "repVotes": 1433397, "totalVotes": 2802963, "margin": 5.57, "electionType": "Regular" },
       { "year": 2012, "demPct": 54.77, "repPct": 42.53, "demCandidate": "Jay Nixon", "repCandidate": "Dave Spence", "demVotes": 1494056, "repVotes": 1160265, "totalVotes": 2727883, "margin": -12.24, "electionType": "Regular", "demIncumbent": true }
@@ -9934,7 +9934,7 @@ export const houseData: RaceForecast[] = [
       { "year": 2024, "demPct": 31.54, "repPct": 68.46, "demCandidate": "Tamie Wilson", "repCandidate": "Jim Jordan", "demVotes": 125905, "repVotes": 273297, "totalVotes": 399202, "margin": 36.92, "repIncumbent": true },
       { "year": 2022, "demPct": 30.81, "repPct": 69.19, "demCandidate": "Tamie Wilson", "repCandidate": "Jim Jordan", "demVotes": 89383, "repVotes": 200773, "totalVotes": 290156, "margin": 38.38, "repIncumbent": true },
       { "year": 2020, "demPct": 29.31, "repPct": 67.85, "demCandidate": "Shannon Freshour", "repCandidate": "Jim Jordan", "demVotes": 101897, "repVotes": 235875, "totalVotes": 347626, "margin": 38.54, "repIncumbent": true },
-      { "year": 2018, "demPct": 38.72, "repPct": 65.26, "demCandidate": "Janet Garrett", "repCandidate": "Jim Jordan", "demVotes": 99655, "repVotes": 167993, "totalVotes": 257405, "margin": 26.54, "repIncumbent": true },
+      { "year": 2018, "demPct": 34.74, "repPct": 65.26, "demCandidate": "Janet Garrett", "repCandidate": "Jim Jordan", "demVotes": 89412, "repVotes": 167993, "totalVotes": 257405, "margin": 30.52, "repIncumbent": true },
       { "year": 2016, "demPct": 32.01, "repPct": 67.99, "demCandidate": "Janet Garrett", "repCandidate": "Jim Jordan", "demVotes": 98981, "repVotes": 210227, "totalVotes": 309208, "margin": 35.98, "repIncumbent": true },
       { "year": 2014, "demPct": 32.33, "repPct": 67.67, "demCandidate": "Janet Garrett", "repCandidate": "Jim Jordan", "demVotes": 60165, "repVotes": 125907, "totalVotes": 186072, "margin": 35.34, "repIncumbent": true },
       { "year": 2012, "demPct": 36.49, "repPct": 58.35, "demCandidate": "Jim Slone", "repCandidate": "Jim Jordan", "demVotes": 114214, "repVotes": 182643, "totalVotes": 312998, "margin": 21.86, "repIncumbent": true }
@@ -15064,7 +15064,7 @@ export const presPastResults: Record<string, PresResult[]> = {
     { "stateAbbr": "OR", "electoralVotes": 7, "year": 2012, "demPct": 54.24, "repPct": 42.15, "margin": -12.09, "demVotes": 970488, "repVotes": 754175, "voteMargin": -216313, "totalVotes": 1789270, "demCandidate": "Barack Obama", "repCandidate": "Mitt Romney", "demIncumbent": true }
   ],
   "PA": [
-    { "stateAbbr": "PA", "electoralVotes": 19, "year": 2024, "demPct": 48.66, "repPct": 50.37, "margin": 1.71, "demVotes": 3423042, "repVotes": 3543308, "voteMargin": 120266, "totalVotes": 7058732, "demCandidate": "Kamala Harris", "repCandidate": "Donald Trump" },
+    { "stateAbbr": "PA", "electoralVotes": 19, "year": 2024, "demPct": 48.49, "repPct": 50.2, "margin": 1.71, "demVotes": 3423042, "repVotes": 3543308, "voteMargin": 120266, "totalVotes": 7058732, "demCandidate": "Kamala Harris", "repCandidate": "Donald Trump" },
     { "stateAbbr": "PA", "electoralVotes": 20, "year": 2020, "demPct": 49.85, "repPct": 48.69, "margin": -1.16, "demVotes": 3458229, "repVotes": 3377674, "voteMargin": -80555, "totalVotes": 6936976, "demCandidate": "Joe Biden", "repCandidate": "Donald Trump", "repIncumbent": true },
     { "stateAbbr": "PA", "electoralVotes": 20, "year": 2016, "demPct": 47.46, "repPct": 48.18, "margin": 0.72, "demVotes": 2926441, "repVotes": 2970733, "voteMargin": 44292, "totalVotes": 6165478, "demCandidate": "Hillary Clinton", "repCandidate": "Donald Trump" },
     { "stateAbbr": "PA", "electoralVotes": 20, "year": 2012, "demPct": 51.97, "repPct": 46.59, "margin": -5.38, "demVotes": 2990274, "repVotes": 2680434, "voteMargin": -309840, "totalVotes": 5753670, "demCandidate": "Barack Obama", "repCandidate": "Mitt Romney", "demIncumbent": true }
@@ -16580,7 +16580,7 @@ export const houseStatewideResults: Record<string, HouseStatewideResult[]> = {
     { "year": 2018, "race": "Governor", "demPct": 50.9, "repPct": 47, "demVotes": 182955, "repVotes": 168915, "totalVotes": 359309 },
     { "year": 2016, "race": "President", "demPct": 44.5, "repPct": 48, "demVotes": 178936, "repVotes": 192958, "totalVotes": 402161 },
     { "year": 2016, "race": "Senate", "demPct": 37.5, "repPct": 58, "demVotes": 148217, "repVotes": 229415, "totalVotes": 395714 },
-    { "year": 2014, "race": "Governor", "demPct": 38.8, "repPct": 56.5, "demVotes": 110149, "repVotes": 160595, "totalVotes": 284213 },
+    { "year": 2014, "race": "Governor", "demPct": 39, "repPct": 56.9, "demVotes": 110149, "repVotes": 160595, "totalVotes": 282187 },
     { "year": 2014, "race": "Senate", "demPct": 43.8, "repPct": 52.1, "demVotes": 124601, "repVotes": 148174, "totalVotes": 284276 },
     { "year": 2012, "race": "President", "demPct": 51.4, "repPct": 47.2, "demVotes": 203622, "repVotes": 186645, "totalVotes": 395808 }
   ],

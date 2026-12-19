@@ -3,6 +3,7 @@ import { SITE_URL } from "@/lib/siteUrl";
 import { countyPresidentialData } from "@/data/countyPresidentialData";
 import { getAllCandidateSlugs } from "@/lib/candidateIndex";
 import { getAllStateLegCandidateSlugs } from "@/lib/stateLegCandidateIndex";
+import { statewideOwnPeople } from "@/lib/statewideCandidatePages";
 // Each dynamic route's own page list, so the sitemap cannot drift from what the site builds.
 import { generateStaticParams as housePages } from "@/app/house/[id]/page";
 import { generateStaticParams as senatePages } from "@/app/senate/[id]/page";
@@ -81,6 +82,8 @@ export default async function sitemap({ id }: { id: number | string | Promise<nu
   paths.push("/sources");
   // Built on request rather than ahead of time, but every one of them is a real page.
   for (const slug of getAllCandidateSlugs()) paths.push(`/candidates/${slug}`);
+  // Down-ballot statewide candidates with no federal or legislative page (lib/statewideCandidatePages.ts).
+  for (const p of statewideOwnPeople()) paths.push(`/candidates/${p.ownSlug}`);
   for (const fips of Object.keys(countyPresidentialData)) paths.push(countyHref(fips));
 
   return [...new Set(paths)].map((path) => ({ url: `${SITE_URL}${path}` }));

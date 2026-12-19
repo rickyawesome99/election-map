@@ -2,7 +2,8 @@ import "server-only";
 import { readFileSync } from "fs";
 import { join } from "path";
 import { parseCsv } from "@/lib/turnout";
-import { firstRoundFor, type FirstRound } from "@/lib/firstRound";
+import { firstRoundFor, type FirstRound, type FirstRoundParty } from "@/lib/firstRound";
+import { allSpecials, specialField, specialResultRows, heldOnElectionDay, type SpecialElection } from "@/lib/specialElections";
 import {
   senateData, senateNoElection, senateHoldovers, governorData, governorNoElection, presPastResults, electionYear,
   houseData, housePastResults, houseDistrictInfo,
@@ -18,6 +19,7 @@ import { raceCalendar } from "@/data/raceCalendar";
 import { computeWarTable, rcvPartyVoteFor } from "@/lib/tplCompute";
 import { historicalRacePolls, historicalPresidentPolls, earlyPollsMatch, type HistoricalRacePoll } from "@/lib/racePollsHistory";
 import { candidatePhoto } from "@/lib/candidatePhotos";
+import { candidatePageHref } from "@/lib/candidatePages";
 import type { PastRaceRow } from "@/lib/pastRaceTableTypes";
 import { countyPresidentialData as countyNames } from "@/data/countyPresidentialData";
 import { raceResult2026, type RaceResult2026 } from "@/lib/raceResults2026";
@@ -53,6 +55,9 @@ export type PastElectionCandidate = {
   photo: string | null;
   /** Signed toward this candidate; null when the WAR table has no row for them. */
   war: number | null;
+  /** The candidate page, where the name links somewhere other than its bare slug (statewide races:
+   *  most of these people have a page under "{name}-{st}"); null = no page, plain text. */
+  href?: string | null;
 };
 
 export type PastElectionCounty = {
@@ -172,7 +177,11 @@ export type PastElection = {
   margin: number;
   voteMargin: number | null;
   winner: "dem" | "rep";
+  /** No opponent on the ballot (no D or no R candidate): no swing, no head-to-head. */
   uncontested: boolean;
+  /** Shown as "Unopposed": no opponent AND no write-in or other vote counted (the winner holds every vote).
+   *  An uncontested race with counted write-ins shows its margin instead (user rule 2026-12-18). */
+  unopposed: boolean;
   previous: { year: number; margin: number; totalVotes: number | null; winnerName: string; winnerParty: Party; isSpecial: boolean } | null;
   /** Swing from the previous same-seat election, R-positive (positive = moved toward R). */
   swing: number | null;
@@ -201,7 +210,7 @@ export type BallotRace = {
   winnerParty: Party;
   /** The winner's margin, points, always positive. */
   margin: number;
-  /** The seat changed party (never across a House redraw). */
+  /** The seat's previous winner was the other party (House: same-numbered district, across a redraw). */
   flip: boolean;
   /** This page's own race. */
   self: boolean;
@@ -437,6 +446,8 @@ export function listPastElections(office: PastElectionOffice): { id: string; yea
   for (const seat of seatsFor(office).values()) {
     for (const r of seat.results) if (hasPage(r)) out.push({ id: seat.seatId, year: String(r.year) });
   }
+  // Specials outside the regular files: /house/ga-06/2017-special.
+  for (const p of specialPagesFor(office)) out.push({ id: p.seat.seatId, year: p.segment });
   return out;
 }
 
@@ -503,6 +514,13 @@ export function statePastElectionHrefs(office: PastElectionOffice, stateAbbr: st
 
 /** One row per past-election page for an office and year — the /historical races table. The
  * result picked per seat is the one its page shows (getPastElection's first match for the year). */
+/** No opponent on the ballot: one side has no candidate and no vote. */
+const noOpponent = (r: PastResult) => (!r.demCandidate && r.demPct === 0) || (!r.repCandidate && r.repPct === 0);
+/** "Unopposed" as the pages print it: no opponent and no write-in or other vote counted, i.e. the winner holds every
+ *  vote (shares are of all votes; a race with no printed count is stored at 100). With write-ins counted the race
+ *  shows a margin (user rule 2026-12-18). */
+const shownUnopposed = (r: PastResult) => noOpponent(r) && Math.max(r.demPct, r.repPct) >= 99.95;
+
 export function pastRaceTableRows(office: PastElectionOffice, year: number): PastRaceRow[] {
   const out: PastRaceRow[] = [];
   for (const seat of seatsFor(office).values()) {
@@ -527,7 +545,8 @@ export function pastRaceTableRows(office: PastElectionOffice, year: number): Pas
       prevWinnerParty: prev && prevMargin != null ? (prevMargin < 0 ? prev.demParty ?? "D" : prev.repParty ?? "R") : null,
       flipped: office === "statewide" ? false : seatFlipped(office, office === "house" ? seat.geoid ?? seat.seatId : seat.stateAbbr, r, seat.results),
       totalVotes: r.totalVotes ?? null,
-      uncontested: (!r.demCandidate && r.demPct === 0) || (!r.repCandidate && r.repPct === 0),
+      uncontested: noOpponent(r),
+      unopposed: shownUnopposed(r),
     });
   }
   return out;
@@ -734,7 +753,7 @@ export function getPastElection(office: PastElectionOffice, seatIdRaw: string, y
   const repParty: Party = r.repParty ?? "R";
   const margin = r.margin ?? parseFloat((r.repPct - r.demPct).toFixed(2));
   const winner: "dem" | "rep" = margin < 0 ? "dem" : "rep";
-  const uncontested = (!r.demCandidate && r.demPct === 0) || (!r.repCandidate && r.repPct === 0);
+  const uncontested = noOpponent(r);
 
   // A ranked-choice race's first-choice party vote, where TPL reads it in place of the result shown
   // (data/rcvPartyVote.ts; 2026: tpl_margin in the results snapshot).
@@ -896,11 +915,7 @@ export function getPastElection(office: PastElectionOffice, seatIdRaw: string, y
     congressionalDistricts.sort((a, b) => a.geoid.localeCompare(b.geoid));
   }
 
-  const seatElections = seat.results.filter(hasPage).map((x) => ({
-    year: x.year,
-    href: `/${office}/${seat.seatId}/${x.year}`,
-    isSpecial: isSpecialType(x.electionType),
-  }));
+  const seatElections = seatElectionsOf(office, seat);
 
   const officeLabel = sw ? seat.statewide!.office : office === "senate" ? "U.S. Senate" : office === "governor" ? "Governor" : office === "president" ? "President" : "U.S. House";
   const atLarge = office === "house" && houseData.filter((h) => h.state === seat.stateName).length === 1 && (seat.district ?? 1) === 1;
@@ -933,6 +948,7 @@ export function getPastElection(office: PastElectionOffice, seatIdRaw: string, y
       partyLabel: sw ? partyLabelOf(side === "dem" ? sw.demPartyLabel : sw.repPartyLabel) : undefined,
       photo: candidatePhoto(name, seat.stateAbbr),
       war: warFor(name),
+      ...(sw ? { href: candidatePageHref(name, seat.stateAbbr) } : {}),
     };
   };
 
@@ -984,6 +1000,7 @@ export function getPastElection(office: PastElectionOffice, seatIdRaw: string, y
       : demVotes != null && repVotes != null ? repVotes - demVotes : null,
     winner,
     uncontested,
+    unopposed: shownUnopposed(r),
     previous,
     swing: previous ? parseFloat((margin - previous.margin).toFixed(2)) : null,
     turnoutChangePct: previous?.totalVotes && totalVotes ? parseFloat((((totalVotes - previous.totalVotes) / previous.totalVotes) * 100).toFixed(1)) : null,
@@ -997,6 +1014,216 @@ export function getPastElection(office: PastElectionOffice, seatIdRaw: string, y
     seatElections,
     ballot: stateBallot(seat.stateAbbr, year, `/${office}/${seat.seatId}/${year}`),
     sources,
+  };
+}
+
+// ── Specials outside the regular files ────────────────────────────────────────
+// Every U.S. House special, and a Senate or governor special whose seat had its regular election in the
+// same year (California 2022 and 2024), comes from the specials list (lib/specialElections.ts), not the
+// regular result files. Each gets a page of its own at /{office}/{seat}/{year}-special, laid out like
+// any other past election. The seat's results list is left alone, so the vote history, the
+// /historical tables, the state ballots and TPL never see these rows. No TPL or polls block: the model
+// does not price these races, and the polls archive holds the seat's November race, not the special.
+
+const SPECIAL_SEGMENT = "-special";
+
+type SpecialPage = { special: SpecialElection; seat: Seat; year: number; segment: string; href: string; date: string };
+
+let specialPages: Map<PastElectionOffice, SpecialPage[]> | null = null;
+function specialPagesFor(office: PastElectionOffice): SpecialPage[] {
+  if (!specialPages) {
+    specialPages = new Map();
+    for (const s of allSpecials()) {
+      if (s.office !== "house" && s.office !== "senate" && s.office !== "governor") continue;
+      const seat = seatsFor(s.office).get(s.seat.toLowerCase());
+      if (!seat) continue;
+      const year = Number((s.first_round_date ?? s.date).slice(0, 4));
+      // A Senate or governor special already in the regular files keeps its page there (/senate/ma2/2013).
+      if (s.office !== "house" && seat.results.some((r) => r.year === year && isSpecialType(r.electionType))) continue;
+      const list = specialPages.get(s.office) ?? [];
+      const taken = list.filter((p) => p.seat === seat && p.year === year).length;
+      const segment = `${year}${SPECIAL_SEGMENT}${taken ? `-${taken + 1}` : ""}`;
+      list.push({ special: s, seat, year, segment, href: `/${s.office}/${seat.seatId}/${segment}`, date: s.date });
+      specialPages.set(s.office, list);
+    }
+  }
+  return specialPages.get(office) ?? [];
+}
+
+/** The full results page of a special: its own page for the ones built here, the regular files' page for the rest. */
+export function specialPastElectionHref(s: SpecialElection): string | undefined {
+  if (s.office !== "house" && s.office !== "senate" && s.office !== "governor") return undefined;
+  const own = specialPagesFor(s.office).find((p) => p.special.id === s.id);
+  if (own) return own.href;
+  return pastElectionHref(s.office, s.seat, Number((s.first_round_date ?? s.date).slice(0, 4)));
+}
+
+/** A seat's elections with a page, regular and special, in date order: the strip at the top of every page. */
+function seatElectionsOf(office: PastElectionOffice, seat: Seat): PastElection["seatElections"] {
+  const regular = seat.results.filter(hasPage).map((x) => {
+    const isSpecial = isSpecialType(x.electionType);
+    const key = office === "house" ? `house-${seat.seatId.toUpperCase()}-${x.year}` : `${office}-${seat.stateAbbr}-${x.year}${isSpecial ? "-special" : ""}`;
+    return { year: x.year, href: `/${office}/${seat.seatId}/${x.year}`, isSpecial, date: DECIDED_ON[key]?.date ?? generalElectionDate(x.year) };
+  });
+  const specials = specialPagesFor(office).filter((p) => p.seat === seat).map((p) => ({ year: p.year, href: p.href, isSpecial: true, date: p.date }));
+  return [...regular, ...specials].sort((a, b) => a.date.localeCompare(b.date)).map(({ year, href, isSpecial }) => ({ year, href, isSpecial }));
+}
+
+/** The URL's year segment: "2017" (the regular files) or "2017-special" (a special built here). */
+export function getPastElectionBySegment(office: PastElectionOffice, seatId: string, segment: string): PastElection | null {
+  if (/^\d{4}$/.test(segment)) return getPastElection(office, seatId, Number(segment));
+  const page = specialPagesFor(office).find((p) => p.seat.seatId === seatId.toLowerCase() && p.segment === segment);
+  return page ? specialPastElection(office, page) : null;
+}
+
+function normCounty(name: string): string {
+  return name.toLowerCase().replace(/\b(county|parish|borough|census area|city and borough|municipality)\b/g, "")
+    .replace(/\bst\.?\s/g, "saint ").replace(/\bste\.?\s/g, "sainte ").replace(/[^a-z]/g, "");
+}
+
+/** The last even year whose November general came before `date`: the House map a special was held on. */
+function lastGeneralBefore(date: string): number {
+  let y = Number(date.slice(0, 4));
+  if (y % 2 === 1) y -= 1;
+  while (generalElectionDate(y) >= date) y -= 2;
+  return y;
+}
+
+const FR_PARTY: Record<string, FirstRoundParty> = { D: "D", R: "R", L: "L", G: "G", I: "I" };
+
+/** "Jon Ossoff (D) 92,673; Karen Handel (R) 38,071; …" → the first round, every candidate (no counties). */
+function specialFirstRound(office: "senate" | "governor" | "house", s: SpecialElection): FirstRound | null {
+  if (s.round !== "runoff" || !s.first_round || !s.first_round_date) return null;
+  const candidates = s.first_round.split(";").flatMap((part) => {
+    const m = part.trim().match(/^(.*?)\s*\(([^)]*)\)\s*([\d,]+)$/);
+    return m ? [{ name: m[1].trim(), party: FR_PARTY[m[2].trim().charAt(0)] ?? "O", votes: Number(m[3].replace(/,/g, "")) }] : [];
+  }).sort((a, b) => b.votes - a.votes);
+  if (candidates.length < 2) return null;
+  return {
+    office, state: s.state, year: Number(s.first_round_date.slice(0, 4)), date: s.first_round_date, label: "Special election",
+    runoffDate: s.date, source: s.source ?? "Wikipedia", candidates, total: candidates.reduce((t, c) => t + c.votes, 0), counties: [],
+  };
+}
+
+function specialPastElection(office: PastElectionOffice, page: SpecialPage): PastElection {
+  const { special: s, seat, year } = page;
+  const fieldRow = specialResultRows(s.office, s.state, s.seat, { includeTracked: true }).find((r) => r.date === s.date)!;
+  const total = s.total_votes ?? null;
+  const demVotes = fieldRow.demVotes ?? null, repVotes = fieldRow.repVotes ?? null;
+  const demPct = fieldRow.demPct, repPct = fieldRow.repPct;
+  const margin = parseFloat((repPct - demPct).toFixed(2));
+  const demParty = (fieldRow.demParty ?? "D") as Party, repParty = (fieldRow.repParty ?? "R") as Party;
+  const winner: "dem" | "rep" = margin < 0 ? "dem" : "rep";
+  const otherVotes = total != null && demVotes != null && repVotes != null ? Math.max(0, total - demVotes - repVotes) : null;
+  const pseudo: PastResult = { year, demPct, repPct, demCandidate: fieldRow.demCandidate, repCandidate: fieldRow.repCandidate };
+
+  // The seat's last regular election before the special.
+  // Measured from the first round: a November first round with a December runoff follows the previous November, not that one.
+  const startedOn = s.first_round_date ?? s.date;
+  const prevResult = [...seat.results].filter((x) => generalElectionDate(x.year) < startedOn)
+    .sort((a, b) => b.year - a.year)[0] ?? null;
+  const previous = prevResult ? (() => {
+    const pm = prevResult.margin ?? (prevResult.repPct - prevResult.demPct);
+    const dem = pm < 0;
+    return {
+      year: prevResult.year, margin: pm, totalVotes: prevResult.totalVotes ?? null,
+      winnerName: (dem ? prevResult.demCandidate : prevResult.repCandidate) ?? (dem ? "Democrat" : "Republican"),
+      winnerParty: (dem ? prevResult.demParty ?? "D" : prevResult.repParty ?? "R") as Party,
+      isSpecial: isSpecialType(prevResult.electionType),
+    };
+  })() : null;
+
+  // Counties: the race's by-county table (data-entry/specials/special_county_results.csv), names matched to FIPS.
+  // A city and a county can share a name (Baltimore, Richmond, Fairfax): an independent city's FIPS is 500 and up.
+  const cityKey = (n: string) => normCounty(n.replace(/\s+city$/i, ""));
+  const byName = new Map<string, { fips: string; name: string }[]>();
+  for (const [fips, c] of Object.entries(countyNames)) {
+    if (c.state !== seat.stateAbbr) continue;
+    const k = cityKey(c.countyName);
+    byName.set(k, [...(byName.get(k) ?? []), { fips, name: c.countyName }]);
+  }
+  const countyFor = (n: string) => {
+    const hits = byName.get(cityKey(n)) ?? [];
+    if (hits.length <= 1) return hits[0];
+    const city = /\scity$/i.test(n) && !/^(charles|james) city$/i.test(n);
+    return hits.find((h) => (Number(h.fips.slice(2)) >= 500) === city);
+  };
+  const counties: PastElectionCounty[] = [];
+  let house: HouseMapInfo | null = null;
+  const dnum = seat.district ?? 1;
+  const mapElection = lastGeneralBefore(startedOn);
+  const mapRows = office === "house" ? (houseDistrictCountyRows(mapElection, seat.stateAbbr, dnum).length ? houseDistrictCountyRows(mapElection, seat.stateAbbr, dnum) : houseDistrictCountyRows(year, seat.stateAbbr, dnum)) : [];
+  const prevRows = office === "house" && previous ? houseDistrictCountyRows(previous.year, seat.stateAbbr, dnum) : [];
+  for (const [name, dem, rep, tot] of s.counties ?? []) {
+    const hit = countyFor(name);
+    if (!hit) continue;
+    const result = houseCountyResult({ dem, gop: rep, oth: Math.max(0, tot - dem - rep), total: tot });
+    const geo = mapRows.find((r) => r.fips === hit.fips);
+    const prevRow = prevRows.find((r) => r.fips === hit.fips);
+    const prevCounty = office === "house" ? (prevRow ? houseCountyResult(prevRow) : null) : previous ? countyResult(office, hit.fips, previous.year, previous.isSpecial) : null;
+    counties.push({ fips: hit.fips, name: hit.name, result, previous: prevCounty, ...(office === "house" ? { houseSplit: geo?.split ?? false, hasGeometry: geo?.hasGeometry ?? true } : {}) });
+  }
+  counties.sort((a, b) => b.result.totalVotes - a.result.totalVotes);
+  if (office === "house") {
+    const mapYear = houseMapYear(mapElection);
+    house = {
+      piecesUrl: `/house-county-pieces/${mapYear}/${seat.stateAbbr}.json`, district: dnum, mapYear,
+      // Held on the lines of the seat's last regular election, so the swing column compares like with like.
+      linesChanged: false, gaps: [], splitCounties: counties.filter((c) => c.houseSplit).length,
+      source: counties.length ? "wikipedia" : null, status: counties.length ? (Math.abs(counties.reduce((t, c) => t + c.result.totalVotes, 0) - (total ?? 0)) <= 0.005 * (total ?? 0) ? "exact" : "close") : null,
+    };
+  }
+
+  const firstRound = office === "senate" || office === "governor" || office === "house" ? specialFirstRound(office, s) : null;
+  const runoff = s.round === "runoff";
+  const candidate = (side: "dem" | "rep"): PastElectionCandidate => {
+    const name = side === "dem" ? fieldRow.demCandidate : fieldRow.repCandidate;
+    const party = side === "dem" ? demParty : repParty;
+    const field = specialField(s).find((c) => c.name === name);
+    return {
+      name: name ?? (party === "D" ? "Democratic candidate" : party === "R" ? "Republican candidate" : "Independent candidate"),
+      party, pct: side === "dem" ? demPct : repPct, votes: side === "dem" ? demVotes : repVotes,
+      incumbent: !!field?.incumbent, appointed: false,
+      partyLabel: party === "I" && field?.label ? field.label : undefined,
+      photo: candidatePhoto(name, seat.stateAbbr), war: null,
+    };
+  };
+  const officeLabel = office === "senate" ? "U.S. Senate" : office === "governor" ? "Governor" : "U.S. House";
+  const atLarge = office === "house" && houseData.filter((h) => h.state === seat.stateName).length === 1 && dnum === 1;
+  const seatLabel = office === "senate" ? `${seat.stateName} Senate · Seat ${seat.seat}`
+    : office === "governor" ? `${seat.stateName} Governor`
+    : atLarge ? `${seat.stateName} At-Large` : `${seat.stateName}'s ${ordinal(dnum)} District`;
+  const vacancy = [s.vacated_by ? `Vacated by ${s.vacated_by}` : null, s.reason ?? null].filter(Boolean).join(": ");
+
+  return {
+    office, officeLabel, seatId: seat.seatId,
+    seatHref: office === "house" && seat.hasSeatPage === false ? null : `/${office}/${seat.seatId}`,
+    seatLabel,
+    retired: office === "house" && seat.hasSeatPage === false ? retiredHouseSeat(seat) : null,
+    stateAbbr: seat.stateAbbr, stateName: seat.stateName, year, href: page.href, isSpecial: true,
+    seatClass: null, electoralVotes: null, districtResults: [], house,
+    congressionalDistricts: [], congressionalDistrictMethod: null, statewide: null,
+    runoff, firstRound, partyMargin: null, pollsReadPartyVote: false,
+    decidedOn: s.date,
+    dateLabel: `${runoff ? "Runoff" : "Special election"}, ${formatLongDate(s.date)}`,
+    dem: candidate("dem"), rep: candidate("rep"),
+    otherVotes, otherPct: otherVotes != null && total ? parseFloat(((otherVotes / total) * 100).toFixed(2)) : null,
+    totalVotes: total, margin,
+    voteMargin: demVotes != null && repVotes != null ? repVotes - demVotes : null,
+    winner, uncontested: noOpponent(pseudo), unopposed: shownUnopposed(pseudo),
+    previous,
+    swing: previous && !noOpponent(pseudo) ? parseFloat((margin - previous.margin).toFixed(2)) : null,
+    turnoutChangePct: previous?.totalVotes && total ? parseFloat((((total - previous.totalVotes) / previous.totalVotes) * 100).toFixed(1)) : null,
+    counties, countiesInState: office === "house" ? counties.length : Object.values(countyNames).filter((c) => c.state === seat.stateAbbr).length,
+    model: null, warHref: "/war", polling: null,
+    seatElections: seatElectionsOf(office, seat),
+    // The rest of the ballot only when the special was on the state's regular election day.
+    ballot: heldOnElectionDay(s) ? stateBallot(seat.stateAbbr, year, page.href) : { statewide: [], house: [] },
+    sources: [
+      `Result: ${s.source ?? "Wikipedia"}${s.note ? ` (${s.note})` : ""}`,
+      ...(counties.length ? ["Counties: the race's certified by-county table via Wikipedia"] : []),
+      ...(vacancy ? [vacancy] : []),
+    ],
   };
 }
 
@@ -1026,7 +1253,10 @@ function stateBallot(stateAbbr: string, year: number, selfHref: string): StateBa
       const prev = [...seat.results].filter((x) => x.year < year).sort((a, b) => b.year - a.year)[0];
       const prevM = prev ? prev.margin ?? prev.repPct - prev.demPct : null;
       const prevParty = prev && prevM != null ? (prevM < 0 ? prev.demParty ?? "D" : prev.repParty ?? "R") : null;
-      const redrawn = office === "house" && (seat.geoid ? houseDistrictInfo[seat.geoid] ?? [] : []).some((b) => b.year === year);
+      // Flip = the seat's previous winner (same-numbered district for the House, redrawn or not) was
+      // the other party; hold otherwise. No previous result: the PRIOR_HOLDER rule in seatFlipped.
+      const flip = prevParty ? prevParty !== party
+        : office !== "statewide" && seatFlipped(office, office === "house" ? seat.geoid ?? seat.seatId : seat.stateAbbr, r, seat.results);
       const href = `/${office}/${seat.seatId}/${year}`;
       out.push({
         href,
@@ -1036,7 +1266,7 @@ function stateBallot(stateAbbr: string, year: number, selfHref: string): StateBa
         winner: (demWon ? r.demCandidate : r.repCandidate) ?? "",
         winnerParty: party,
         margin: Math.abs(m),
-        flip: !!prevParty && prevParty !== party && !redrawn,
+        flip,
         self: href === selfHref,
       });
     }

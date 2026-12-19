@@ -11,6 +11,7 @@ import type { StateLegCandidatePage } from "@/lib/stateLegCandidateIndex";
 import type { WarSlim } from "@/lib/modelSlices";
 import type { LegWarSlim } from "@/components/tpl/types";
 import type { LegProjection, RaceMoney } from "@/components/candidates/StateLegRaceRow";
+import type { StatewideCandidateRace, StatewideParty } from "@/lib/statewideCandidateIndex";
 
 /** A candidate's WAR row with the opponent's WAR in the same race (null when the opponent has no scored row). */
 export type CandidateWarRow = WarSlim & { oppWar?: number | null };
@@ -43,6 +44,23 @@ export type CandidatePagePayload = {
   historyResults2026?: (CandidateResult2026 | null)[];
   /** Wins Above Replacement rows, the same numbers as /war. */
   war: CandidateWarRow[];
+  /** Down-ballot statewide races (attorney general, secretary of state…: lib/statewideCandidateIndex.ts),
+   *  newest first; absent when there are none. A person with no federal or legislative record has a
+   *  page from this alone. */
+  statewide?: StatewideRecord | null;
+};
+
+export type StatewideRecord = {
+  name: string;
+  slug: string;
+  abbr: string;
+  stateName: string;
+  party: StatewideParty;
+  partyLabel?: string;
+  position?: string;
+  positionHref?: string;
+  /** Each race with its opponent's candidate page, where there is one. */
+  races: (StatewideCandidateRace & { oppSlug?: string })[];
 };
 
 /** `Record<slug, payload>` per shard: one file per state (state legislative slugs end in the

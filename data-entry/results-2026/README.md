@@ -30,6 +30,17 @@ races: AK 50, DE 52, MA 200, NH 227, VT 125 (no official source read), KY 61 and
 0, also flagged `official_count_zero`), AR HD-8 special, LA HD-92 special. Replace them as each
 state's own file is read. An official count with votes always wins.
 
+**Certified counts for Senate, governor and House (2026-12-18).** civicAPI stopped on 2026-11-28,
+before most states certified, so its federal and governor counts were frozen short (New York's House
+seats by up to 11%, Ohio's governor by 56,000 votes). User rule: the state-certified count comes first,
+and the county rows must add up to it. A Senate, governor or House race still on civicAPI therefore
+takes AP's certified count from `../results_2026_certified.json` (`scripts/build-results-certified.py`),
+by the snapshot's merge rule: AP's named candidates replace the feed's counts, AP's write-in total
+replaces the feed's write-ins when AP has one, and AP's county rows replace the feed's.
+`source_kind` = `certified`, source "AP certified count (via NYT)". The first run moved 233 races
+(+906,370 votes) and changed no leader. Run order: `fetch.py` → `build.py` →
+`build-results-certified.py` → `build.py` again, since the certified file is read from the previous run.
+
 | Adapter | States | Levels |
 |---|---|---|
 | `enhanced_voting` | AZ, GA, ID, WA (UT: county only) | state, county, precinct. WA: King County's precincts are empty in the export and come from the county's final precinct report (`fetch_wa_king`, `raw/direct/WA_king.csv`) |

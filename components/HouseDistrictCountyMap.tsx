@@ -1,6 +1,6 @@
 "use client";
 
-import type { ReactNode } from "react";
+import type { CSSProperties, ReactNode } from "react";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { geoMercator, geoPath } from "d3-geo";
 import { feature, mesh } from "topojson-client";
@@ -11,7 +11,7 @@ import { useDesktopPointer } from "@/lib/useDesktopPointer";
 import PinnedMapCard, { PinnedCardClose, PinnedCardLink, pinFromEvent, type MapPin } from "@/components/maps/PinnedMapCard";
 import { useStaticJson } from "@/lib/useStaticJson";
 import { usePanZoom } from "@/lib/usePanZoom";
-import { BUBBLE_LAND, BUBBLE_LINE, bubbleColor, bubbleMaxNet, bubbleNetOf, bubbleMaxR, bubbleRadius, countyResultFill, countySides, countyStanding, type CountyMapEntry, type CountyMapResult } from "@/components/PastElectionCountyMap";
+import { BUBBLE_LAND, BUBBLE_LINE, bubbleColor, bubbleMaxNet, bubbleNetOf, bubbleMaxR, bubbleRadius, countyResultFill, PHONE_MAX_HEIGHT, PHONE_MIN_HEIGHT, countySides, countyStanding, type CountyMapEntry, type CountyMapResult } from "@/components/PastElectionCountyMap";
 import { isRealName } from "@/lib/personName";
 import CountyTooltip, { CountyCardClose, CountyCardLink, type CountyTooltipProps } from "@/components/CountyTooltip";
 import { countyDisplayName } from "@/lib/countyName";
@@ -72,9 +72,8 @@ export default function HouseDistrictCountyMap({
   caption?: ReactNode;
   /** The click panel's layout: "wide" where the map has the page's full width (race pages). */
   panelSize?: "compact" | "wide" | "small";
-  /** Desktop only: fill a parent of fixed height (a flex column) instead of setting it. The map
-   *  takes `height` when there's room and gives up space down to 180px when the selected
-   *  county's panel needs it, so opening a panel never makes the column taller. */
+  /** The past pages' map: `height` on desktop whatever the page beside it holds; on phones only
+   *  as tall as the district's counties need at the width, up to PHONE_MAX_HEIGHT. */
   fill?: boolean;
   /** Draw each county's remaining net votes as a circle over plain land (the Results page). */
   bubbles?: boolean;
@@ -114,6 +113,20 @@ export default function HouseDistrictCountyMap({
     ro.observe(el);
     return () => ro.disconnect();
   }, []);
+
+  // Phones, `fill` maps (the past pages): only as tall as the district's counties need at this
+  // width, up to PHONE_MAX_HEIGHT, so a wide district leaves no blank band. Desktop keeps `height`.
+  const aspect = useMemo(() => {
+    if (!fill || !topo) return null;
+    const pieces = feature(topo, topo.objects.pieces).features as PieceFeature[];
+    const touched = new Set(pieces.filter((p) => p.properties.d === district).map((p) => p.properties.c));
+    const shown = pieces.filter((p) => touched.has(p.properties.c));
+    if (shown.length === 0) return null;
+    const fc = { type: "FeatureCollection" as const, features: shown };
+    const [[x0, y0], [x1, y1]] = geoPath(geoMercator().rotate(stateAbbr === "AK" ? [154, 0] : [0, 0]).fitSize([1000, 1000], fc)).bounds(fc);
+    return (y1 - y0) / Math.max(1e-9, x1 - x0);
+  }, [fill, topo, district, stateAbbr]);
+  const phoneHeight = aspect ? Math.min(height, PHONE_MAX_HEIGHT, Math.max(PHONE_MIN_HEIGHT, Math.ceil((size.width - 12) * aspect + 12))) : null;
 
   const scene = useMemo(() => {
     if (!topo) return null;
@@ -198,7 +211,7 @@ export default function HouseDistrictCountyMap({
     // The current figures, not those saved when the piece was clicked: the map's layer may have changed since.
     const r = byFips.get(h.fips) ?? null;
     if (!r) return { kind: "message", title, message: "No result on file for this county's share of the district." };
-    if (r.figure) return { kind: "figure", title, label: r.figure.label, value: r.figure.value, valueColor: r.figure.color };
+    if (r.figure) return { kind: "figure", title, label: r.figure.label, value: r.figure.value, valueColor: r.figure.color, votes: r.totalVotes };
     const sd = countySides(r, { name: demName, party: demParty }, { name: repName, party: repParty });
     return {
       kind: "result", title,
@@ -272,8 +285,8 @@ export default function HouseDistrictCountyMap({
   const selectedD = selected?.inDistrict ? scene?.mine.find(({ p }) => p.properties.c === selected.fips)?.d : undefined;
 
   return (
-    <div className={fill ? "md:flex md:h-full md:flex-col" : undefined}>
-      <div ref={containerRef} data-map-pin="" className={`relative${fill ? " md:min-h-[180px] md:shrink" : ""}`} style={{ height, background: "var(--app-bg)" }} onMouseMove={onMouseMove}>
+    <div>
+      <div ref={containerRef} data-map-pin="" className={`relative${fill ? " h-[var(--map-h-sm)] md:h-[var(--map-h)]" : ""}`} style={fill ? { "--map-h": `${height}px`, "--map-h-sm": `${phoneHeight ?? Math.min(height, PHONE_MAX_HEIGHT)}px`, background: "var(--app-bg)" } as CSSProperties : { height, background: "var(--app-bg)" }} onMouseMove={onMouseMove}>
         {hovered && <CountyTooltip {...card(hovered)} boxRef={tooltipRef} className="absolute z-20 hidden md:block" />}
         {pinTaps && selected && pin && (
           <PinnedMapCard pin={pin} label={selected.name}>
