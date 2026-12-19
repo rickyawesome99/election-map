@@ -7,7 +7,8 @@ import DemographicsStrip from "@/components/DemographicsStrip";
 import AtlasOutlook from "./AtlasOutlook";
 import StateLegTplSection from "@/components/tpl/StateLegTplSection";
 import { AtlasCandidatesSection, AtlasFundraisingSection, AtlasResultSection, CandidateLink, PARTY_COLOR, result2026Meta } from "./AtlasCandidates";
-import { AtlasOverlayMap, AtlasTransitionMaps } from "./AtlasEraMaps";
+import { AtlasOverlayMap } from "./AtlasEraMaps";
+import AtlasRedistrictingHistory from "./AtlasRedistrictingHistory";
 import AtlasPrecinctMap from "./AtlasPrecinctMap";
 import type { Chamber } from "@/data/stateLegDistricts";
 import type { AtlasDistrict, AtlasEra, AtlasMoney, AtlasPresVote, AtlasResult, AtlasSpecial } from "@/lib/stateLegAtlas";
@@ -267,6 +268,7 @@ export default function AtlasDistrictDetail({
   const up = district.nextElection === electionYear || district.incumbents.some((i) => (i.nextElection ?? district.nextElection) === electionYear);
   const currentEra = eras.find((e) => e.key === "current");
   const latestRedraw = district.redistricting.at(-1);
+  const redrawCount = district.redistricting.filter((e) => !e.unchanged).length;
   const counties = latestRedraw?.counties ?? [];
   const presRows = (["2016", "2020", "2024"] as const).map((y) => {
     const thenEra = district.presByEra.find((e) => e.years.includes(Number(y))) ?? (Number(y) >= 2024 ? district.presByEra.find((e) => e.era === "current") : undefined);
@@ -506,7 +508,7 @@ export default function AtlasDistrictDetail({
 
       {/* Redistricting */}
       <Reveal>
-        <LedgerSectionHead label="Redistricting history" meta={district.redistricting.length ? `${district.redistricting.length} map change${district.redistricting.length === 1 ? "" : "s"} since 2016` : undefined} />
+        <LedgerSectionHead label="Redistricting history" meta={redrawCount ? `${redrawCount} map change${redrawCount === 1 ? "" : "s"} since 2016` : undefined} />
         {district.overlay && district.components?.length ? (
           <div className="mb-5">
             <p className="text-sm mb-3" style={{ color: "var(--app-text-primary)", maxWidth: "72ch" }}>
@@ -518,20 +520,7 @@ export default function AtlasDistrictDetail({
         {district.redistricting.length === 0 ? (
           <p className="text-sm" style={{ color: "var(--app-text-muted)" }}>{district.overlay ? "No redistricting record: overlay districts have no polygon in the boundary files." : "Lines unchanged across the years on file."}</p>
         ) : (
-          <div className="flex flex-col gap-7">
-            {[...district.redistricting].reverse().map((e, i) => (
-              <div key={e.toEra} className="vh-in vh-hover text-sm" style={{ animationDelay: `${enter(i)}ms` }}>
-                <div className="flex flex-wrap items-baseline gap-2 mb-1">
-                  <span className="font-semibold">{eraLabel(eras, e.fromEra)} <span className="vh-lean" data-dir="r">→</span> {eraLabel(eras, e.toEra)}</span>
-                  <span className="text-xs" style={{ color: "var(--app-text-very-muted)" }}>kept {e.retainedPopPct.toFixed(0)}% of its population</span>
-                </div>
-                <p style={{ color: "var(--app-text-primary)", maxWidth: "72ch" }}>{e.text}</p>
-                <div className="mt-3">
-                  <AtlasTransitionMaps abbr={abbr} chamber={chamber} districtKey={district.key} entry={e} eras={eras} />
-                </div>
-              </div>
-            ))}
-          </div>
+          <AtlasRedistrictingHistory abbr={abbr} chamber={chamber} districtKey={district.key} entries={district.redistricting} eras={eras} />
         )}
       </Reveal>
       <p className="text-xs" style={{ color: "var(--app-text-very-muted)" }}>

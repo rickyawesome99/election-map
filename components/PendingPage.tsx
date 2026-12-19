@@ -416,7 +416,7 @@ function StateSkeleton() {
   );
 }
 
-function CandidateSkeleton() {
+export function CandidateSkeleton() {
   return (
     <div style={{ background: "linear-gradient(to bottom, color-mix(in srgb, var(--app-text-muted) 8%, var(--app-bg)), var(--app-bg) 40%)" }}>
       <div className="mx-auto max-w-[960px] px-4 py-4 sm:px-6">

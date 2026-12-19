@@ -88,6 +88,14 @@ export function fmtMargin(v: number | null): string {
   return `${v > 0 ? "R" : "D"}+${Math.abs(v).toFixed(1)}`;
 }
 
+/** fmtMargin in whole points, for a margin shown as a headline pair (a redraw's old → new lines).
+ *  The exact sign still names the leader, so a 0.3-point lead reads "R+0". */
+export function fmtMarginWhole(v: number | null): string {
+  if (v == null) return "—";
+  if (v === 0) return "EVEN";
+  return `${v > 0 ? "R" : "D"}+${Math.round(Math.abs(v))}`;
+}
+
 export function marginColor(v: number | null): string {
   if (v == null) return "var(--app-text-very-muted)";
   if (v === 0) return "var(--app-text-primary)";

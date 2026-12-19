@@ -83,7 +83,7 @@ def district_label(abbr, chamber, code):
 
 
 def compose(abbr, chamber, new_code, rec, from_label, to_label):
-    """One or two sentences, geography first, then the presidential shift as a number."""
+    """One or two sentences of geography; the presidential pair is added by the .mjs builder."""
     lab = lambda c: district_label(abbr, chamber, c)
     same = next((c for c in rec["contributors"] if c["key"] == new_code), None)
     others = [c for c in rec["contributors"] if c["key"] != new_code]
@@ -121,9 +121,9 @@ def compose(abbr, chamber, new_code, rec, from_label, to_label):
                 parts.append(f"Entirely in {names[0]} County.")
             else:
                 parts.append("Spans " + ", ".join(names[:4]) + (f" and {len(names) - 4} more counties" if len(names) > 4 else " counties") + ".")
-    if not unchanged and rec.get("pres2020Old") is not None and rec.get("pres2020New") is not None:
-        fmt = lambda m: ("R+" if m > 0 else "D+" if m < 0 else "Even ") + (f"{abs(m):.1f}" if m != 0 else "")
-        parts.append(f"2020 presidential margin {fmt(rec['pres2020Old'])} on the {from_label} lines → {fmt(rec['pres2020New'])} on the {to_label} lines.")
+    # The presidential shift is not written here: scripts/build-state-leg-redistricting.mjs adds the
+    # pair (the last presidential election before the new map, on both sets of lines) and the page
+    # shows it in the redistricting bar.
     return " ".join(parts)
 
 

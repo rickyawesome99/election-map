@@ -6,15 +6,11 @@ import type { RedistrictingYear } from "@/lib/statePage";
 import { REDISTRICT_LABEL } from "@/lib/redistrictingCalendar";
 import RedistrictingMaps from "./RedistrictingMaps";
 import MarginKey from "@/components/MarginKey";
+import { fmtMarginWhole } from "@/lib/colorScale";
 
-function pviLabel(pvi: number): string {
-  if (pvi === 0) return "EVEN";
-  return `${pvi > 0 ? "R" : "D"}+${Math.abs(pvi)}`;
-}
-
-function PviBadge({ pvi }: { pvi: number }) {
-  const isR = pvi > 0;
-  const isEven = pvi === 0;
+function MarginBadge({ margin }: { margin: number }) {
+  const isR = margin > 0;
+  const isEven = margin === 0;
   return (
     <span
       className="text-[11px] font-bold px-1.5 py-0.5 rounded whitespace-nowrap tabular-nums"
@@ -23,14 +19,15 @@ function PviBadge({ pvi }: { pvi: number }) {
         color: isEven ? "var(--app-text-muted)" : isR ? "var(--party-rep)" : "var(--party-dem)",
       }}
     >
-      {pviLabel(pvi)}
+      {fmtMarginWhole(margin)}
     </span>
   );
 }
 
 /**
  * One redraw: the year, what the calendar says was redrawn, the before/after maps, and each
- * district's account of how its lines moved. Clicking a district on either map marks its card
+ * district's account of how its lines moved, with the last presidential election before the map
+ * counted on the old lines and on the new ones. Clicking a district on either map marks its card
  * and brings it into view; clicking the card marks it on the maps.
  */
 export default function RedistrictingYearBlock({ stateAbbr, stateFips, year, last = false }: { stateAbbr: string; stateFips: string; year: RedistrictingYear; last?: boolean }) {
@@ -62,12 +59,13 @@ export default function RedistrictingYearBlock({ stateAbbr, stateFips, year, las
         stateAbbr={stateAbbr}
         stateFips={stateFips}
         year={year.year}
+        presYear={year.presYear}
         districts={year.districts}
         selectedId={selectedId}
         onSelect={(id) => { fromMap.current = true; setSelectedId(id); }}
       />
       <div className="mt-2 flex flex-wrap items-start justify-between gap-x-4 gap-y-1 text-[11px]" style={{ color: "var(--app-text-very-muted)" }}>
-        <span>Districts coloured by PVI on each map; grey has no figure on that side. Click a district to find its account below.</span>
+        <span>Districts colored by {year.presYear != null ? `${year.presYear} ` : ""}presidential margin. Click a district to find its account below.</span>
         <MarginKey className="mt-0.5" />
       </div>
 
@@ -95,16 +93,16 @@ export default function RedistrictingYearBlock({ stateAbbr, stateFips, year, las
                   {d.eliminated && (
                     <span className="text-[10px] uppercase tracking-wider font-semibold" style={{ color: "var(--app-text-muted)" }}>Eliminated</span>
                   )}
-                  {d.pviNew != null && (
+                  {d.marginNew != null && (
                     <span className="flex items-center gap-1.5">
-                      <span className="text-[10px] uppercase tracking-wider font-semibold" style={{ color: "var(--app-text-very-muted)" }}>PVI</span>
-                      {d.pviOld != null && (
+                      {year.presYear != null && <span className="text-[10px] uppercase tracking-wider font-semibold" style={{ color: "var(--app-text-very-muted)" }}>{year.presYear} pres.</span>}
+                      {d.marginOld != null && (
                         <>
-                          <PviBadge pvi={d.pviOld} />
+                          <MarginBadge margin={d.marginOld} />
                           <span className="text-[10px]" style={{ color: "var(--app-text-very-muted)" }}>→</span>
                         </>
                       )}
-                      <PviBadge pvi={d.pviNew} />
+                      <MarginBadge margin={d.marginNew} />
                     </span>
                   )}
                 </div>

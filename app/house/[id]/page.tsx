@@ -5,6 +5,7 @@ import { candidatePageHref } from "@/lib/candidatePages";
 import { getStatewideMargin, getNationalMargin } from "@/lib/statewideMargins";
 import { statewideRacesInDistrict, statewideHref } from "@/lib/statewideRaces";
 import { pviHistory } from "@/lib/pviHistory";
+import redrawPresMargins from "@/data/redrawPresMargins.json";
 import { getRatingColors } from "@/lib/colorScale";
 import RaceHero from "@/components/RaceHero";
 import { notFound } from "next/navigation";
@@ -224,6 +225,7 @@ export default async function HousePage({ params }: { params: Promise<{ id: stri
 
   const PVI_DISPLAY_YEARS = [2026, 2024, 2022, 2020, 2018, 2016] as const;
   const districtPviByYear = pviHistory[race.id] ?? {};
+  const redrawMargins = redrawPresMargins as Record<string, Record<string, { pres: number; old: number | null; new: number }>>;
   const boundaryByYear = new Map((houseDistrictInfo[race.id] ?? []).map(e => [e.year, e]));
   const boundaryEntries = PVI_DISPLAY_YEARS
     .filter(year => districtPviByYear[year] != null || boundaryByYear.has(year))
@@ -234,8 +236,9 @@ export default async function HousePage({ params }: { params: Promise<{ id: stri
         year,
         pvi,
         description: boundary?.description,
-        pviOld: boundary?.pviOld,
-        pviNew: pvi ?? boundary?.pviNew,
+        // The previous presidential election on the old lines and on the new ones
+        // (scripts/build-redraw-pres-margins.ts).
+        redraw: boundary ? redrawMargins[race.id]?.[String(year)] : undefined,
         boundaryChanged: !!boundary,
       };
     });

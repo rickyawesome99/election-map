@@ -9,6 +9,7 @@ Downballot's public Google Sheets (linked from https://www.the-downballot.com/p/
 | pres_by_cd_2016_lines.csv | 2016 election (FL/VA/NC redrawn) | 2008, 2012, 2016 | 1VfkHtzBTP5gf4jAu8tcVQgsBJ1IDvXEHjuMqYlOgYbA |
 | pres_by_cd_2018_lines.csv | 2018 election (PA redrawn) | 2008, 2012, 2016, 2020 | 1zLNAuRqPauss00HDz4XbTH2HqsCzMe0pR8QmD1K8jk8 |
 | pres_by_cd_2020_lines.csv | 2020 election (NC redrawn) | 2008, 2012, 2016, 2020 | 1XbUXnI9OyfAuhP5P3vWtMuGc5UJlrhXbzZo3AwMuHtk |
+| pres_by_cd_2024_lines.csv | 2024 election (AL/GA/LA/NC/NY redrawn) | 2020, 2024 | 1ng1i_Dm_RMDnEvauH44pgE6JCUsapcuu8F2pCfeLWFo (gid 1491069057, the vote-totals tab) |
 
 Columns: map, district (AL-01 style; at-large = 01), pres_year, dem_pct, rep_pct (percent of total vote,
 as the Results sheet gives them), margin (rep − dem, R-positive), dem_votes, rep_votes (from the Vote
@@ -20,3 +21,10 @@ mean absolute difference of 0.18 points over 435 districts, worst 1.6 (MO-05).
 
 Not yet wired into anything. Intended use: district leans on the 2012-cycle lines for scoring 2018 and
 2020 House races in scripts/forwardBacktest.ts (see memory note project_backtest_2018_expansion).
+
+`pres_by_cd_2024_lines.csv` was added 2026-12-19. Its percentages and margin are computed here from the
+sheet's vote counts (two decimals), since the sheet's own results tab rounds to whole percent.
+
+Used by: `scripts/build-redraw-pres-margins.ts` (`npm run redraw-margins`) → `data/redrawPresMargins.json`,
+the old-lines → new-lines presidential margins in the House page's Redistricting History. Florida's 2016
+lines have no 2012 result in any of these workbooks, so Florida's 2016 redraw has no pair.

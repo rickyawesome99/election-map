@@ -1,0 +1,848 @@
+{
+ "meta": {
+  "dra": "MI_2020_VD_tabblock.vtd.datasets.geojson",
+  "source": "scripts/build-state-leg-pres-redraw-extra.py"
+ },
+ "senate": {
+  "2022": {
+   "1": {
+    "2024": {
+     "demPct": 64.0,
+     "demVotes": 69826,
+     "margin": -30.0,
+     "othVotes": 2199,
+     "repPct": 34.0,
+     "repVotes": 37027,
+     "totalVotes": 109052
+    }
+   },
+   "10": {
+    "2024": {
+     "demPct": 60.2,
+     "demVotes": 77012,
+     "margin": -22.6,
+     "othVotes": 2807,
+     "repPct": 37.6,
+     "repVotes": 48057,
+     "totalVotes": 127876
+    }
+   },
+   "11": {
+    "2024": {
+     "demPct": 48.2,
+     "demVotes": 70854,
+     "margin": 2.1,
+     "othVotes": 2209,
+     "repPct": 50.3,
+     "repVotes": 73930,
+     "totalVotes": 146993
+    }
+   },
+   "12": {
+    "2024": {
+     "demPct": 45.6,
+     "demVotes": 74261,
+     "margin": 7.4,
+     "othVotes": 2268,
+     "repPct": 53.0,
+     "repVotes": 86148,
+     "totalVotes": 162677
+    }
+   },
+   "13": {
+    "2024": {
+     "demPct": 53.9,
+     "demVotes": 91576,
+     "margin": -10.1,
+     "othVotes": 3871,
+     "repPct": 43.8,
+     "repVotes": 74449,
+     "totalVotes": 169896
+    }
+   },
+   "14": {
+    "2024": {
+     "demPct": 53.7,
+     "demVotes": 83345,
+     "margin": -9.1,
+     "othVotes": 2623,
+     "repPct": 44.6,
+     "repVotes": 69105,
+     "totalVotes": 155073
+    }
+   },
+   "15": {
+    "2024": {
+     "demPct": 70.2,
+     "demVotes": 109832,
+     "margin": -43.2,
+     "othVotes": 4287,
+     "repPct": 27.0,
+     "repVotes": 42245,
+     "totalVotes": 156364
+    }
+   },
+   "16": {
+    "2024": {
+     "demPct": 34.3,
+     "demVotes": 52932,
+     "margin": 30.0,
+     "othVotes": 2173,
+     "repPct": 64.3,
+     "repVotes": 99204,
+     "totalVotes": 154309
+    }
+   },
+   "17": {
+    "2024": {
+     "demPct": 34.3,
+     "demVotes": 47511,
+     "margin": 30.0,
+     "othVotes": 1978,
+     "repPct": 64.3,
+     "repVotes": 89093,
+     "totalVotes": 138582
+    }
+   },
+   "18": {
+    "2024": {
+     "demPct": 37.4,
+     "demVotes": 57492,
+     "margin": 23.7,
+     "othVotes": 2254,
+     "repPct": 61.1,
+     "repVotes": 93970,
+     "totalVotes": 153716
+    }
+   },
+   "19": {
+    "2024": {
+     "demPct": 57.7,
+     "demVotes": 87376,
+     "margin": -17.1,
+     "othVotes": 2576,
+     "repPct": 40.6,
+     "repVotes": 61424,
+     "totalVotes": 151376
+    }
+   },
+   "2": {
+    "2024": {
+     "demPct": 51.0,
+     "demVotes": 47913,
+     "margin": -16.2,
+     "othVotes": 13327,
+     "repPct": 34.8,
+     "repVotes": 32629,
+     "totalVotes": 93869
+    }
+   },
+   "20": {
+    "2024": {
+     "demPct": 41.0,
+     "demVotes": 60917,
+     "margin": 16.6,
+     "othVotes": 2092,
+     "repPct": 57.6,
+     "repVotes": 85502,
+     "totalVotes": 148511
+    }
+   },
+   "21": {
+    "2024": {
+     "demPct": 55.3,
+     "demVotes": 80729,
+     "margin": -12.5,
+     "othVotes": 2639,
+     "repPct": 42.8,
+     "repVotes": 62490,
+     "totalVotes": 145858
+    }
+   },
+   "22": {
+    "2024": {
+     "demPct": 37.3,
+     "demVotes": 65546,
+     "margin": 24.0,
+     "othVotes": 2305,
+     "repPct": 61.3,
+     "repVotes": 107662,
+     "totalVotes": 175513
+    }
+   },
+   "23": {
+    "2024": {
+     "demPct": 41.8,
+     "demVotes": 70866,
+     "margin": 14.9,
+     "othVotes": 2411,
+     "repPct": 56.7,
+     "repVotes": 96144,
+     "totalVotes": 169421
+    }
+   },
+   "24": {
+    "2024": {
+     "demPct": 34.2,
+     "demVotes": 59039,
+     "margin": 30.2,
+     "othVotes": 2374,
+     "repPct": 64.4,
+     "repVotes": 111011,
+     "totalVotes": 172424
+    }
+   },
+   "25": {
+    "2024": {
+     "demPct": 30.6,
+     "demVotes": 47546,
+     "margin": 37.4,
+     "othVotes": 2151,
+     "repPct": 68.0,
+     "repVotes": 105552,
+     "totalVotes": 155249
+    }
+   },
+   "26": {
+    "2024": {
+     "demPct": 35.7,
+     "demVotes": 55726,
+     "margin": 27.3,
+     "othVotes": 2083,
+     "repPct": 63.0,
+     "repVotes": 98496,
+     "totalVotes": 156305
+    }
+   },
+   "27": {
+    "2024": {
+     "demPct": 58.5,
+     "demVotes": 78262,
+     "margin": -18.5,
+     "othVotes": 2113,
+     "repPct": 40.0,
+     "repVotes": 53472,
+     "totalVotes": 133847
+    }
+   },
+   "28": {
+    "2024": {
+     "demPct": 53.8,
+     "demVotes": 79447,
+     "margin": -9.3,
+     "othVotes": 2567,
+     "repPct": 44.5,
+     "repVotes": 65639,
+     "totalVotes": 147653
+    }
+   },
+   "29": {
+    "2024": {
+     "demPct": 62.1,
+     "demVotes": 79602,
+     "margin": -26.0,
+     "othVotes": 2290,
+     "repPct": 36.1,
+     "repVotes": 46327,
+     "totalVotes": 128219
+    }
+   },
+   "3": {
+    "2024": {
+     "demPct": 70.0,
+     "demVotes": 79166,
+     "margin": -43.6,
+     "othVotes": 3993,
+     "repPct": 26.4,
+     "repVotes": 29862,
+     "totalVotes": 113021
+    }
+   },
+   "30": {
+    "2024": {
+     "demPct": 51.3,
+     "demVotes": 81911,
+     "margin": -4.3,
+     "othVotes": 2773,
+     "repPct": 47.0,
+     "repVotes": 75085,
+     "totalVotes": 159769
+    }
+   },
+   "31": {
+    "2024": {
+     "demPct": 40.0,
+     "demVotes": 65539,
+     "margin": 18.5,
+     "othVotes": 2503,
+     "repPct": 58.5,
+     "repVotes": 95974,
+     "totalVotes": 164016
+    }
+   },
+   "32": {
+    "2024": {
+     "demPct": 45.8,
+     "demVotes": 68069,
+     "margin": 6.9,
+     "othVotes": 2207,
+     "repPct": 52.7,
+     "repVotes": 78344,
+     "totalVotes": 148620
+    }
+   },
+   "33": {
+    "2024": {
+     "demPct": 31.9,
+     "demVotes": 48526,
+     "margin": 34.7,
+     "othVotes": 2238,
+     "repPct": 66.6,
+     "repVotes": 101380,
+     "totalVotes": 152144
+    }
+   },
+   "34": {
+    "2024": {
+     "demPct": 33.7,
+     "demVotes": 49050,
+     "margin": 31.1,
+     "othVotes": 2145,
+     "repPct": 64.8,
+     "repVotes": 94225,
+     "totalVotes": 145420
+    }
+   },
+   "35": {
+    "2024": {
+     "demPct": 49.7,
+     "demVotes": 74387,
+     "margin": -0.8,
+     "othVotes": 2077,
+     "repPct": 48.9,
+     "repVotes": 73212,
+     "totalVotes": 149676
+    }
+   },
+   "36": {
+    "2024": {
+     "demPct": 30.9,
+     "demVotes": 52642,
+     "margin": 36.8,
+     "othVotes": 2323,
+     "repPct": 67.7,
+     "repVotes": 115433,
+     "totalVotes": 170398
+    }
+   },
+   "37": {
+    "2024": {
+     "demPct": 43.8,
+     "demVotes": 76277,
+     "margin": 10.8,
+     "othVotes": 2666,
+     "repPct": 54.6,
+     "repVotes": 95062,
+     "totalVotes": 174005
+    }
+   },
+   "38": {
+    "2024": {
+     "demPct": 40.0,
+     "demVotes": 61034,
+     "margin": 18.5,
+     "othVotes": 2277,
+     "repPct": 58.5,
+     "repVotes": 89424,
+     "totalVotes": 152735
+    }
+   },
+   "4": {
+    "2024": {
+     "demPct": 48.7,
+     "demVotes": 75466,
+     "margin": 0.9,
+     "othVotes": 2676,
+     "repPct": 49.6,
+     "repVotes": 76787,
+     "totalVotes": 154929
+    }
+   },
+   "5": {
+    "2024": {
+     "demPct": 55.6,
+     "demVotes": 79131,
+     "margin": -14.6,
+     "othVotes": 4797,
+     "repPct": 41.0,
+     "repVotes": 58312,
+     "totalVotes": 142240
+    }
+   },
+   "6": {
+    "2024": {
+     "demPct": 67.1,
+     "demVotes": 94350,
+     "margin": -36.3,
+     "othVotes": 2942,
+     "repPct": 30.8,
+     "repVotes": 43390,
+     "totalVotes": 140682
+    }
+   },
+   "7": {
+    "2024": {
+     "demPct": 70.7,
+     "demVotes": 99606,
+     "margin": -43.4,
+     "othVotes": 2815,
+     "repPct": 27.3,
+     "repVotes": 38529,
+     "totalVotes": 140950
+    }
+   },
+   "8": {
+    "2024": {
+     "demPct": 75.3,
+     "demVotes": 114905,
+     "margin": -52.2,
+     "othVotes": 2505,
+     "repPct": 23.1,
+     "repVotes": 35171,
+     "totalVotes": 152581
+    }
+   },
+   "9": {
+    "2024": {
+     "demPct": 46.1,
+     "demVotes": 68769,
+     "margin": 5.3,
+     "othVotes": 3759,
+     "repPct": 51.4,
+     "repVotes": 76580,
+     "totalVotes": 149108
+    }
+   }
+  },
+  "current": {
+   "1": {
+    "2024": {
+     "demPct": 74.5,
+     "demVotes": 72973,
+     "margin": -51.1,
+     "othVotes": 2029,
+     "repPct": 23.4,
+     "repVotes": 22969,
+     "totalVotes": 97971
+    }
+   },
+   "10": {
+    "2024": {
+     "demPct": 64.1,
+     "demVotes": 99325,
+     "margin": -30.6,
+     "othVotes": 3643,
+     "repPct": 33.5,
+     "repVotes": 51940,
+     "totalVotes": 154908
+    }
+   },
+   "11": {
+    "2024": {
+     "demPct": 50.5,
+     "demVotes": 70132,
+     "margin": -3.1,
+     "othVotes": 2838,
+     "repPct": 47.4,
+     "repVotes": 65779,
+     "totalVotes": 138749
+    }
+   },
+   "12": {
+    "2024": {
+     "demPct": 45.6,
+     "demVotes": 74199,
+     "margin": 7.4,
+     "othVotes": 2267,
+     "repPct": 53.0,
+     "repVotes": 86121,
+     "totalVotes": 162587
+    }
+   },
+   "13": {
+    "2024": {
+     "demPct": 48.3,
+     "demVotes": 78195,
+     "margin": 1.6,
+     "othVotes": 2855,
+     "repPct": 49.9,
+     "repVotes": 80758,
+     "totalVotes": 161808
+    }
+   },
+   "14": {
+    "2024": {
+     "demPct": 53.7,
+     "demVotes": 83283,
+     "margin": -9.1,
+     "othVotes": 2621,
+     "repPct": 44.6,
+     "repVotes": 69091,
+     "totalVotes": 154995
+    }
+   },
+   "15": {
+    "2024": {
+     "demPct": 70.2,
+     "demVotes": 109894,
+     "margin": -43.2,
+     "othVotes": 4288,
+     "repPct": 27.0,
+     "repVotes": 42257,
+     "totalVotes": 156439
+    }
+   },
+   "16": {
+    "2024": {
+     "demPct": 34.3,
+     "demVotes": 52928,
+     "margin": 30.0,
+     "othVotes": 2173,
+     "repPct": 64.3,
+     "repVotes": 99200,
+     "totalVotes": 154301
+    }
+   },
+   "17": {
+    "2024": {
+     "demPct": 34.3,
+     "demVotes": 47497,
+     "margin": 30.0,
+     "othVotes": 1978,
+     "repPct": 64.3,
+     "repVotes": 89078,
+     "totalVotes": 138553
+    }
+   },
+   "18": {
+    "2024": {
+     "demPct": 37.4,
+     "demVotes": 57492,
+     "margin": 23.7,
+     "othVotes": 2254,
+     "repPct": 61.1,
+     "repVotes": 93970,
+     "totalVotes": 153716
+    }
+   },
+   "19": {
+    "2024": {
+     "demPct": 57.7,
+     "demVotes": 87380,
+     "margin": -17.1,
+     "othVotes": 2576,
+     "repPct": 40.6,
+     "repVotes": 61428,
+     "totalVotes": 151384
+    }
+   },
+   "2": {
+    "2024": {
+     "demPct": 42.3,
+     "demVotes": 47176,
+     "margin": 3.2,
+     "othVotes": 13642,
+     "repPct": 45.5,
+     "repVotes": 50728,
+     "totalVotes": 111546
+    }
+   },
+   "20": {
+    "2024": {
+     "demPct": 41.0,
+     "demVotes": 60935,
+     "margin": 16.6,
+     "othVotes": 2093,
+     "repPct": 57.6,
+     "repVotes": 85528,
+     "totalVotes": 148556
+    }
+   },
+   "21": {
+    "2024": {
+     "demPct": 55.3,
+     "demVotes": 80719,
+     "margin": -12.5,
+     "othVotes": 2639,
+     "repPct": 42.8,
+     "repVotes": 62484,
+     "totalVotes": 145842
+    }
+   },
+   "22": {
+    "2024": {
+     "demPct": 37.3,
+     "demVotes": 65546,
+     "margin": 24.0,
+     "othVotes": 2305,
+     "repPct": 61.3,
+     "repVotes": 107664,
+     "totalVotes": 175515
+    }
+   },
+   "23": {
+    "2024": {
+     "demPct": 37.7,
+     "demVotes": 66053,
+     "margin": 23.2,
+     "othVotes": 2511,
+     "repPct": 60.9,
+     "repVotes": 106584,
+     "totalVotes": 175148
+    }
+   },
+   "24": {
+    "2024": {
+     "demPct": 35.6,
+     "demVotes": 59212,
+     "margin": 27.4,
+     "othVotes": 2246,
+     "repPct": 63.0,
+     "repVotes": 104684,
+     "totalVotes": 166142
+    }
+   },
+   "25": {
+    "2024": {
+     "demPct": 30.6,
+     "demVotes": 47536,
+     "margin": 37.4,
+     "othVotes": 2151,
+     "repPct": 68.0,
+     "repVotes": 105520,
+     "totalVotes": 155207
+    }
+   },
+   "26": {
+    "2024": {
+     "demPct": 35.6,
+     "demVotes": 55729,
+     "margin": 27.4,
+     "othVotes": 2082,
+     "repPct": 63.0,
+     "repVotes": 98523,
+     "totalVotes": 156334
+    }
+   },
+   "27": {
+    "2024": {
+     "demPct": 58.5,
+     "demVotes": 78279,
+     "margin": -18.5,
+     "othVotes": 2113,
+     "repPct": 40.0,
+     "repVotes": 53487,
+     "totalVotes": 133879
+    }
+   },
+   "28": {
+    "2024": {
+     "demPct": 53.8,
+     "demVotes": 79457,
+     "margin": -9.3,
+     "othVotes": 2567,
+     "repPct": 44.5,
+     "repVotes": 65645,
+     "totalVotes": 147669
+    }
+   },
+   "29": {
+    "2024": {
+     "demPct": 62.1,
+     "demVotes": 79595,
+     "margin": -26.0,
+     "othVotes": 2290,
+     "repPct": 36.1,
+     "repVotes": 46314,
+     "totalVotes": 128199
+    }
+   },
+   "3": {
+    "2024": {
+     "demPct": 87.1,
+     "demVotes": 86979,
+     "margin": -77.0,
+     "othVotes": 2753,
+     "repPct": 10.1,
+     "repVotes": 10126,
+     "totalVotes": 99858
+    }
+   },
+   "30": {
+    "2024": {
+     "demPct": 51.3,
+     "demVotes": 81920,
+     "margin": -4.3,
+     "othVotes": 2773,
+     "repPct": 47.0,
+     "repVotes": 75093,
+     "totalVotes": 159786
+    }
+   },
+   "31": {
+    "2024": {
+     "demPct": 40.0,
+     "demVotes": 65530,
+     "margin": 18.5,
+     "othVotes": 2503,
+     "repPct": 58.5,
+     "repVotes": 95961,
+     "totalVotes": 163994
+    }
+   },
+   "32": {
+    "2024": {
+     "demPct": 45.8,
+     "demVotes": 68072,
+     "margin": 6.9,
+     "othVotes": 2207,
+     "repPct": 52.7,
+     "repVotes": 78350,
+     "totalVotes": 148629
+    }
+   },
+   "33": {
+    "2024": {
+     "demPct": 31.9,
+     "demVotes": 48523,
+     "margin": 34.7,
+     "othVotes": 2238,
+     "repPct": 66.6,
+     "repVotes": 101379,
+     "totalVotes": 152140
+    }
+   },
+   "34": {
+    "2024": {
+     "demPct": 33.7,
+     "demVotes": 49049,
+     "margin": 31.1,
+     "othVotes": 2145,
+     "repPct": 64.8,
+     "repVotes": 94224,
+     "totalVotes": 145418
+    }
+   },
+   "35": {
+    "2024": {
+     "demPct": 49.7,
+     "demVotes": 74382,
+     "margin": -0.8,
+     "othVotes": 2077,
+     "repPct": 48.9,
+     "repVotes": 73209,
+     "totalVotes": 149668
+    }
+   },
+   "36": {
+    "2024": {
+     "demPct": 30.9,
+     "demVotes": 52642,
+     "margin": 36.8,
+     "othVotes": 2323,
+     "repPct": 67.7,
+     "repVotes": 115433,
+     "totalVotes": 170398
+    }
+   },
+   "37": {
+    "2024": {
+     "demPct": 43.8,
+     "demVotes": 76277,
+     "margin": 10.8,
+     "othVotes": 2666,
+     "repPct": 54.6,
+     "repVotes": 95062,
+     "totalVotes": 174005
+    }
+   },
+   "38": {
+    "2024": {
+     "demPct": 40.0,
+     "demVotes": 61034,
+     "margin": 18.5,
+     "othVotes": 2277,
+     "repPct": 58.5,
+     "repVotes": 89424,
+     "totalVotes": 152735
+    }
+   },
+   "4": {
+    "2024": {
+     "demPct": 49.2,
+     "demVotes": 73777,
+     "margin": -0.1,
+     "othVotes": 2669,
+     "repPct": 49.1,
+     "repVotes": 73630,
+     "totalVotes": 150076
+    }
+   },
+   "5": {
+    "2024": {
+     "demPct": 55.8,
+     "demVotes": 84153,
+     "margin": -14.9,
+     "othVotes": 5000,
+     "repPct": 40.9,
+     "repVotes": 61608,
+     "totalVotes": 150761
+    }
+   },
+   "6": {
+    "2024": {
+     "demPct": 87.9,
+     "demVotes": 105423,
+     "margin": -77.4,
+     "othVotes": 1962,
+     "repPct": 10.5,
+     "repVotes": 12550,
+     "totalVotes": 119935
+    }
+   },
+   "7": {
+    "2024": {
+     "demPct": 67.2,
+     "demVotes": 97951,
+     "margin": -36.4,
+     "othVotes": 2893,
+     "repPct": 30.8,
+     "repVotes": 44986,
+     "totalVotes": 145830
+    }
+   },
+   "8": {
+    "2024": {
+     "demPct": 54.6,
+     "demVotes": 89905,
+     "margin": -11.6,
+     "othVotes": 3915,
+     "repPct": 43.0,
+     "repVotes": 70782,
+     "totalVotes": 164602
+    }
+   },
+   "9": {
+    "2024": {
+     "demPct": 46.2,
+     "demVotes": 67286,
+     "margin": 5.1,
+     "othVotes": 3731,
+     "repPct": 51.3,
+     "repVotes": 74777,
+     "totalVotes": 145794
+    }
+   }
+  }
+ }
+}

@@ -1,6 +1,15 @@
 import type { NextConfig } from "next";
 import { FIPS_TO_STATE } from "./lib/fips";
 
+// Link-preview bots and search engines, by user agent. They get the server-built candidate page
+// (its <title> and Open Graph tags name the candidate); everyone else gets the static shell, which
+// draws the page in the browser without waiting on a server. Apple's iMessage preview fetcher sends
+// "facebookexternalhit" + "Twitterbot". A visitor this misses still gets a working page; only a link
+// preview made from it reads "Candidate Profile" without the name. Note: headless Chrome (our e2e
+// runs) is deliberately not matched.
+const PREVIEW_BOT_UA =
+  ".*([Bb]ot\\b|[Bb]ot/|[Cc]rawler|[Ss]pider|facebookexternalhit|Facebot|WhatsApp|Slack|Discord|Telegram|Embedly|Iframely|Cardyb|Mastodon|Pinterest|Google-|Mediapartners|Snapchat|Viber|Skype|LinkedIn|vkShare|Tumblr|Flipboard|redditbot|Applebot|bingbot|YandexBot|DuckDuckBot|Baiduspider|Bytespider|ia_archiver).*";
+
 const nextConfig: NextConfig = {
   // The candidate route reads one generated shard per state by a computed name, which file tracing
   // cannot follow on its own; list the directory so Vercel ships it with that function.
@@ -26,6 +35,18 @@ const nextConfig: NextConfig = {
   },
   // Older TPL URLs: the /model/states/ prefix (state pages now sit at /model/oh) and the
   // path-only sub-tabs. The two that carry a query (/model/state, /model/district) are pages.
+  async rewrites() {
+    return {
+      beforeFiles: [
+        // People get the static candidate shell; preview bots and search engines the server route.
+        // Slugs only (letters, digits, hyphens): candidate photos share the folder (/candidates/name.jpg)
+        // and must reach the public file, not the shell.
+        { source: "/candidates/:slug([a-z0-9-]+)", missing: [{ type: "header", key: "user-agent", value: PREVIEW_BOT_UA }], destination: "/candidate-shell" },
+      ],
+      afterFiles: [],
+      fallback: [],
+    };
+  },
   async redirects() {
     // The bare domain and the legacy `/?tab=...` links, resolved at the edge: a page at `/` that
     // read the query would run a server function (cold start and all) for every visit to the root.

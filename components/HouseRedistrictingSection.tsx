@@ -7,10 +7,11 @@ import type { Topology, GeometryCollection } from "topojson-specification";
 import type { Feature, FeatureCollection, Geometry } from "geojson";
 import { loadTopo } from "@/lib/useTopology";
 import { normalizeGeographyWinding, type WindableGeography } from "@/lib/geoWinding";
+import { RedrawFootnote, RedrawMapLabel, RedrawYearTabs } from "@/components/RedrawYearTabs";
 
 /**
  * The House page's Redistricting History: a tab per map that moved the district's lines,
- * labelled with its PVI change, and the selected map's description and before/after mini-maps, laid out like the
+ * labelled with the presidential margin on the old and new lines, and the selected map's description and before/after mini-maps, laid out like the
  * Legislative Atlas's redistricting history (components/atlas/AtlasEraMaps.tsx). Both panels share
  * one extent, fitted to the old and new district together, so the eye can move straight across.
  *
@@ -24,8 +25,9 @@ export type HouseBoundaryEntry = {
   year: number;
   pvi?: number;
   description?: string;
-  pviOld?: number;
-  pviNew?: number;
+  /** The presidential election before the redraw (`pres`), counted on the old lines and on the
+   *  new ones; R-positive percent of total. `old` is null for a district number new to the map. */
+  redraw?: { pres: number; old: number | null; new: number };
   boundaryChanged?: boolean;
 };
 
@@ -203,9 +205,8 @@ function pviLabel(pvi: number): string {
 function pviColor(pvi: number): string {
   return pvi === 0 ? "var(--app-text-primary)" : pvi > 0 ? "var(--party-rep)" : "var(--party-dem)";
 }
-const REDRAW_ACCENT = "#b45309";
 
-const isUnchanged = (e: HouseBoundaryEntry) => /\bunchanged\b/i.test(e.description ?? "");
+const isUnchanged = (e: HouseBoundaryEntry) => /\bunchanged\b|\bleft as they were\b/i.test(e.description ?? "");
 
 export default function HouseRedistrictingSection({ raceId, stateAbbr, label, entries }: {
   raceId: string;
@@ -220,7 +221,7 @@ export default function HouseRedistrictingSection({ raceId, stateAbbr, label, en
   const redraws = entries.filter((e) => e.boundaryChanged && !isUnchanged(e)).reverse();
   const [selected, setSelected] = useState<number | null>(() => redraws.at(-1)?.year ?? null);
   const current = entries[0];
-  const currentPvi = current ? current.pvi ?? current.pviNew : undefined;
+  const currentPvi = current?.pvi;
   if (redraws.length === 0) {
     return (
       <p className="text-sm" style={{ color: "var(--app-text-muted)" }}>
@@ -232,46 +233,16 @@ export default function HouseRedistrictingSection({ raceId, stateAbbr, label, en
   const e = redraws.find((r) => r.year === selected) ?? redraws.at(-1)!;
   return (
     <div>
-      <div className="flex flex-wrap gap-x-10" style={{ borderBottom: "1px solid var(--app-border)" }} role="tablist" aria-label="Redistricting by year">
-        {redraws.map((row) => {
-          const pviNew = row.pvi ?? row.pviNew;
-          const isSel = row.year === e.year;
-          // The underline spans the tab's own text, not the row.
-          const cellStyle = { borderBottom: `2px solid ${isSel ? "var(--app-text-primary)" : "transparent"}`, marginBottom: -1 };
-          return (
-            <button key={row.year} type="button" role="tab" aria-selected={isSel}
-              onClick={() => setSelected(row.year)}
-              className="ix-press flex flex-col items-start gap-1 py-2.5 text-left cursor-pointer" style={cellStyle}>
-              <span className="text-[11px] font-semibold uppercase tracking-wider" style={{ color: isSel ? "var(--app-text-primary)" : "var(--app-text-muted)" }}>
-                {row.year}
-              </span>
-              <span className="flex items-baseline gap-1.5 whitespace-nowrap font-bold leading-tight tabular-nums" style={{ fontFamily: "var(--font-serif)" }}>
-                {row.pviOld != null && (
-                  <>
-                    <span className="text-lg" style={{ color: pviColor(row.pviOld), opacity: 0.75 }}>{pviLabel(row.pviOld)}</span>
-                    <span className="text-sm" style={{ color: "var(--app-text-very-muted)" }}>→</span>
-                  </>
-                )}
-                <span className="text-2xl" style={{ color: pviNew == null ? "var(--app-text-very-muted)" : pviColor(pviNew) }}>{pviNew == null ? "—" : pviLabel(pviNew)}</span>
-              </span>
-            </button>
-          );
-        })}
-      </div>
+      <RedrawYearTabs tabs={redraws.map((r) => ({ year: r.year, old: r.redraw?.old ?? null, new: r.redraw?.new ?? null }))} selected={e.year} onSelect={setSelected} />
 
       <div className="mt-4">
-        <div className="mb-2 text-[11px] font-semibold uppercase tracking-wider" style={{ color: e.year > FIRST_MAP_YEAR ? REDRAW_ACCENT : "var(--app-text-muted)" }}>
-          {e.year} map
-        </div>
+        <RedrawMapLabel year={e.year} muted={e.year <= FIRST_MAP_YEAR} />
         {e.description && <p className="text-sm mb-3" style={{ lineHeight: 1.55, color: "var(--app-text-primary)", textWrap: "pretty" }}>{e.description}</p>}
         {/* 2016 has no earlier boundary file, so no before/after to draw. */}
         {e.year > FIRST_MAP_YEAR && <TransitionMaps key={e.year} raceId={raceId} stateAbbr={stateAbbr} label={label} year={e.year} unchanged={false} />}
       </div>
 
-      <p className="mt-4 text-[11px]" style={{ color: "var(--app-text-very-muted)" }}>
-        {redraws.length > 1 && "Pick a year to see that map. "}
-        PVI on the old lines → the new lines. Each cycle&apos;s PVI is scored on that cycle&apos;s pair of presidential elections, so it moves a point or so even when the lines don&apos;t; the change is not by itself what the redraw did.
-      </p>
+      <RedrawFootnote year={e.year} presYear={e.redraw?.pres ?? null} several={redraws.length > 1} />
     </div>
   );
 }

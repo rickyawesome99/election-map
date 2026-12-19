@@ -1,5 +1,6 @@
 import "server-only";
 
+import redrawPresMargins from "@/data/redrawPresMargins.json";
 import type { State as StateInfo } from "@/data/statesData";
 import {
   senateData, senateNoElection, senateHoldovers, governorData, governorNoElection, houseData, housePastResults,
@@ -218,8 +219,11 @@ export type RedistrictingYear = {
   year: number;
   /** What was redrawn that year (congressional and legislative), from the redistricting calendar. */
   events: RedistrictEvent[];
-  /** Each House district whose lines changed, with the editorial description and PVI before/after. */
-  districts: { id: string; name: string; href: string; description: string; pviOld: number | null; pviNew: number | null; eliminated?: boolean }[];
+  /** The presidential election the redraw is scored on: the last one before the new map. */
+  presYear: number | null;
+  /** Each House district in the redraw, with the editorial description and that election's margin
+   *  on the old lines and on the new ones (R-positive; scripts/build-redraw-pres-margins.ts). */
+  districts: { id: string; name: string; href: string; description: string; marginOld: number | null; marginNew: number | null; eliminated?: boolean }[];
 };
 
 export type StatePageData = {
@@ -742,6 +746,8 @@ export function buildStatePage(state: StateInfo): StatePageData {
   // ── Redistricting history: every House redraw, by year, with each district's own account ──
   const nameOf = new Map(houseData.filter((r) => r.state === state.name).map((r) => [r.id, r.name]));
   const byYear = new Map<number, RedistrictingYear["districts"]>();
+  const redrawMargins = redrawPresMargins as Record<string, Record<string, { pres: number; old: number | null; new: number }>>;
+  const presYearOf = new Map<number, number>();
   for (const [geoid, entries] of Object.entries(houseDistrictInfo)) {
     if (!stateFips || !geoid.startsWith(stateFips)) continue;
     const num = geoid.slice(2);
@@ -749,7 +755,9 @@ export function buildStatePage(state: StateInfo): StatePageData {
     for (const e of entries) {
       if (e.year < 2016) continue;
       const list = byYear.get(e.year) ?? [];
-      list.push({ id: geoid, name, href: nameOf.has(geoid) ? `/house/${name.toLowerCase()}` : "", description: e.description, pviOld: e.pviOld ?? null, pviNew: e.pviNew ?? null });
+      const m = redrawMargins[geoid]?.[String(e.year)];
+      if (m) presYearOf.set(e.year, m.pres);
+      list.push({ id: geoid, name, href: nameOf.has(geoid) ? `/house/${name.toLowerCase()}` : "", description: e.description, marginOld: m?.old ?? null, marginNew: m?.new ?? null });
       byYear.set(e.year, list);
     }
   }
@@ -764,7 +772,7 @@ export function buildStatePage(state: StateInfo): StatePageData {
       ? `Eliminated: ${state.name} lost a House seat after the ${d.goneFrom - 2} census, so the ${d.goneFrom} map has no ${d.name}.`
       : `Eliminated in the ${d.goneFrom} redraw.`;
     const list = byYear.get(d.goneFrom) ?? [];
-    list.push({ id: d.geoid, name: d.name, href: d.lastHref ?? "", description: why + winner, pviOld: null, pviNew: null, eliminated: true });
+    list.push({ id: d.geoid, name: d.name, href: d.lastHref ?? "", description: why + winner, marginOld: null, marginNew: null, eliminated: true });
     byYear.set(d.goneFrom, list);
   }
   const calendarYears = Object.keys(redistrictingByState[abbr] ?? {}).map(Number).filter((y) => y >= 2016);
@@ -773,6 +781,7 @@ export function buildStatePage(state: StateInfo): StatePageData {
     .map((year) => ({
       year,
       events: redistrictingByState[abbr]?.[year] ?? [],
+      presYear: presYearOf.get(year) ?? null,
       districts: (byYear.get(year) ?? []).sort((a, b) => a.name.localeCompare(b.name, undefined, { numeric: true })),
     }));
   const housePast = Object.fromEntries(Object.entries(housePastResults).filter(([geoid]) => stateFips && geoid.startsWith(stateFips)));
