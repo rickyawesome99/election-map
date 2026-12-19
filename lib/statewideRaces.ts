@@ -55,8 +55,10 @@ export type StatewideSeat = {
   races: StatewideRace[];
 };
 
-function readCsv(name: string): Record<string, string>[] {
-  const text = readFileSync(join(process.cwd(), "data-entry", "statewide", name), "utf8");
+// Callers pass a literal join(process.cwd(), ...) path: a path built from a file name here makes
+// Vercel's file tracer take the whole folder (data-entry/statewide/raw is gigabytes locally).
+function readCsv(file: string): Record<string, string>[] {
+  const text = readFileSync(file, "utf8");
   const lines = text.split(/\r?\n/).filter((l) => l.length > 0);
   const header = splitCsvLine(lines[0]);
   return lines.slice(1).map((l) => { const c = splitCsvLine(l); return Object.fromEntries(header.map((h, i) => [h, c[i] ?? ""])); });
@@ -113,7 +115,7 @@ function load(): Loaded {
   if (cache) return cache;
   const stateName = new Map(statesData.map((s) => [s.abbr, s.name]));
   const seats = new Map<string, StatewideSeat>();
-  for (const r of readCsv("statewide_races.csv")) {
+  for (const r of readCsv(join(process.cwd(), "data-entry", "statewide", "statewide_races.csv"))) {
     let demPct = Number(r.dem_pct || 0), repPct = Number(r.rep_pct || 0);
     // One candidate and no vote held (the office was filled without an election): the winner reads as unopposed, not 0%.
     if (demPct === 0 && repPct === 0) { if (r.winner_slot === "dem") demPct = 100; else repPct = 100; }
@@ -143,7 +145,7 @@ function load(): Loaded {
   // names the officeholder going into every race, the slot they ran in if they ran, and whether
   // they held the office by election or by appointment. A race the file lacks (one added since it
   // was built) falls back to the old rule: the winner of the seat's previous election on file.
-  const marks = new Map(readCsv("statewide_incumbents.csv").map((r) => [r.race_id, r]));
+  const marks = new Map(readCsv(join(process.cwd(), "data-entry", "statewide", "statewide_incumbents.csv")).map((r) => [r.race_id, r]));
   for (const seat of seats.values()) {
     seat.races.sort((a, b) => a.year - b.year);
     seat.races.forEach((race, i) => {
@@ -162,7 +164,7 @@ function load(): Loaded {
     });
   }
   const counties = new Map<string, Map<string, CountyYearResult>>();
-  for (const r of readCsv("statewide_county_results.csv")) {
+  for (const r of readCsv(join(process.cwd(), "data-entry", "statewide", "statewide_county_results.csv"))) {
     const total = Number(r.total_votes), dem = Number(r.dem_votes), rep = Number(r.rep_votes);
     if (!(total > 0)) continue;
     const demPct = parseFloat(((dem / total) * 100).toFixed(2)), repPct = parseFloat(((rep / total) * 100).toFixed(2));
@@ -232,7 +234,7 @@ let districtCache: DistrictIndex | null = null;
 function loadDistricts(): DistrictIndex {
   if (districtCache) return districtCache;
   const byRace = new Map<string, StatewideDistrictRow[]>(), byDistrict = new Map<string, StatewideDistrictRow[]>();
-  for (const r of readCsv("statewide_district_results.csv")) {
+  for (const r of readCsv(join(process.cwd(), "data-entry", "statewide", "statewide_district_results.csv"))) {
     const total = Number(r.total_votes);
     if (!(total > 0)) continue;
     const demPct = Number(r.dem_pct), repPct = Number(r.rep_pct);
@@ -300,7 +302,7 @@ export function topTicketDistricts(office: "president" | "governor" | "senate", 
         ...(built.get(`${r.year}|${r.state_abbr}|${r.race}|${r.district_id}`) ?? { method: "published" as const, estPct: 0 }),
       });
     }
-    for (const r of readCsv("gov_senate_district_results_2026.csv")) {
+    for (const r of readCsv(join(process.cwd(), "data-entry", "statewide", "gov_senate_district_results_2026.csv"))) {
       const total = Number(r.total_votes), demPct = Number(r.dem_pct), repPct = Number(r.rep_pct);
       if (!(total > 0)) continue;
       const off = r.race_id.startsWith("governor") ? "governor" : "senate";

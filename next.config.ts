@@ -42,6 +42,8 @@ const nextConfig: NextConfig = {
         // Slugs only (letters, digits, hyphens): candidate photos share the folder (/candidates/name.jpg)
         // and must reach the public file, not the shell.
         { source: "/candidates/:slug([a-z0-9-]+)", missing: [{ type: "header", key: "user-agent", value: PREVIEW_BOT_UA }], destination: "/candidate-shell" },
+        // Same for county pages (FIPS codes only: the county list and anything else under a state stay put).
+        { source: "/states/:id/counties/:fips(\\d{5})", missing: [{ type: "header", key: "user-agent", value: PREVIEW_BOT_UA }], destination: "/county-shell" },
       ],
       afterFiles: [],
       fallback: [],

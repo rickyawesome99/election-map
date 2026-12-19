@@ -1,13 +1,12 @@
-import { calculateCountyModel, calculateStateTpl, getMedianStateTpl } from "@/lib/tplCompute";
-import { countyTplForState } from "@/lib/countyTpl";
-import { countyPresidentialData } from "@/data/countyPresidentialData";
 import { fmtLean } from "@/lib/colorScale";
+import type { CountyCompareData } from "@/lib/countyPagePayload";
 
 /**
  * "How X compares": the county's TPL beside its state's and the median state's, as three serif
  * figures, then a strip placing it among every county in the state — the state's counties as
  * faint dots, the state and median state as rules, and the gap from the state to this county
- * shaded. Server component (reads the TPL model directly).
+ * shaded. Layout only: the figures come precomputed (lib/countyPageBuild.ts), so it draws in the
+ * browser as well as on the server.
  */
 
 const partyColor = (m: number) => (Math.abs(m) < 0.05 ? "var(--party-ind)" : m > 0 ? "var(--party-rep)" : "var(--party-dem)");
@@ -42,31 +41,21 @@ const STRIP_H = 64; // px — the dot band; the axis labels sit under it
 
 export default function CountyCompareCard({
   fips,
-  stateAbbr,
+  data,
   stateName,
   name,
   areaLabel,
 }: {
   fips: string;
-  stateAbbr: string;
+  data: CountyCompareData;
   stateName: string;
   /** The county's bare name ("Millard"). */
   name: string;
   /** County / Parish / Borough. */
   areaLabel: string;
 }) {
-  const calc = calculateCountyModel(fips);
-  if (!calc || calc.races.every((r) => r.NM == null)) return null;
-
-  const countyTpl = calc.tpl;
-  const stateTpl = calculateStateTpl(stateAbbr, stateName);
-  const nationalTpl = getMedianStateTpl();
-
-  const peers = Object.entries(countyTplForState(stateAbbr))
-    .filter((e): e is [string, number] => e[1] != null)
-    .map(([f, tpl]) => ({ fips: f, tpl, name: countyPresidentialData[f]?.countyName ?? f }))
-    .sort((a, b) => a.tpl - b.tpl)
-    .map((p, i) => ({ ...p, jitter: jitterAt(i) }));
+  const { countyTpl, stateTpl, nationalTpl } = data;
+  const peers = data.peers.map((p, i) => ({ ...p, jitter: jitterAt(i) }));
   const n = peers.length;
   // Rank on the county's own side: most Republican for an R-leaning county, most Democratic for a D one.
   const rank = 1 + peers.filter((p) => (countyTpl >= 0 ? p.tpl > countyTpl : p.tpl < countyTpl)).length;

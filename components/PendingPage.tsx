@@ -462,7 +462,7 @@ function ResultCard() {
   );
 }
 
-function CountySkeleton() {
+export function CountySkeleton() {
   return (
     <>
       <div style={{ background: "color-mix(in srgb, var(--app-text-muted) 9%, var(--app-bg))" }}>

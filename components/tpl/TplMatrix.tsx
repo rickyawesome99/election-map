@@ -11,7 +11,9 @@ import type { YearAggregation } from "./types";
 // an office label selects which races the table beneath shows, and a chip above the grid
 // names it (MatrixStatus, placed in the section heading); the selected cells get a faint outline. Clicking the same thing again shows all races. Years
 // with no race are left out, so a state without off-year elections shows only its even cycles.
-// Phones get short office names, 'YY years and bare numbers (the tint carries the party).
+// Phones get short office names, 'YY years and bare numbers (the tint carries the party). A phone
+// column is never narrower than PHONE_COL: past that the grid scrolls sideways with the office
+// labels pinned (odd-year states carry up to fifteen columns, which squeezed figures into each other).
 
 export type MatrixSelection = { year: number | "all"; type: string | "all" };
 export type MatrixOffice = { key: string; label: string; short?: string };
@@ -54,6 +56,11 @@ export function MatrixStatus({ selection, offices, onSelect }: { selection: Matr
 }
 
 const HIT = "block w-full rounded transition-colors hover:bg-[var(--app-tab-bg)]";
+/** Narrowest phone column, border spacing included: room for a four-character figure like 60.3. */
+const PHONE_COL = 36;
+const PHONE_LABEL = 46;
+/** Pinned office-label cell on phones: page background, and a 3px shadow over the gap beside it. */
+const PIN = "sticky left-0 z-[1] bg-[var(--app-bg)] shadow-[3px_0_0_var(--app-bg)] sm:static sm:shadow-none";
 
 export function TplMatrix({ years: allYears, offices, cellFor, selection, onSelect }: {
   years: YearAggregation[];
@@ -75,15 +82,15 @@ export function TplMatrix({ years: allYears, offices, cellFor, selection, onSele
   const dense = years.length > 7;
 
   return (
-    <div>
-      <table className="w-full table-fixed tabular-nums" style={{ borderCollapse: "separate", borderSpacing: 3 }}>
+    <div className="overflow-x-auto sm:overflow-visible">
+      <table className="w-full min-w-[var(--mx-min)] table-fixed tabular-nums sm:min-w-0" style={{ borderCollapse: "separate", borderSpacing: 3, "--mx-min": `${PHONE_LABEL + 3 + years.length * PHONE_COL}px` } as React.CSSProperties}>
         <colgroup>
           <col className="w-[46px] sm:w-[104px]" />
           {years.map((y) => <col key={y.year} />)}
         </colgroup>
         <tbody>
           <tr>
-            <td />
+            <td className={PIN} />
             {years.map((y) => { const total = y.WRS + (y.env ?? 0); return (
                 <td key={y.year} className="pb-1.5 text-center align-bottom">
                   <button type="button" onClick={() => pick({ year: y.year, type: "all" })} title={`${y.year}: every race that year. Margin ${fmt1(total)} before the year's environment is removed`}
@@ -100,7 +107,7 @@ export function TplMatrix({ years: allYears, offices, cellFor, selection, onSele
           </tr>
           {offices.map((o) => (
             <tr key={o.key}>
-              <td className="h-[30px] text-left sm:h-[48px] lg:h-[60px]">
+              <td className={`h-[30px] text-left sm:h-[48px] lg:h-[60px] ${PIN}`}>
                 <button type="button" onClick={() => pick({ year: "all", type: o.key })} title={`All ${o.label} races`}
                   className={`${HIT} h-full px-1 text-left text-[11.5px] font-semibold sm:px-1.5 sm:text-[12.5px]`} style={{ color: "var(--app-text-primary)" }}>
                   <span className="sm:hidden">{o.short ?? o.label}</span><span className="hidden sm:inline">{o.label}</span>
