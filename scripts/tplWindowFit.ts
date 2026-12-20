@@ -14,7 +14,8 @@ const ROW_DISCOUNT = process.env.TPL_ROW_DISCOUNT !== "off";
 import { TPL_GLOBAL_CONSTANTS as G, FORECAST_CONSTANTS as F, TPL_FIT_WINDOW_YEARS } from "@/data/tplModelData";
 import { statesData } from "@/data/statesData";
 
-export const TYPES = ["P", "G", "S", "H", "L"] as const;
+// X = the state model's "Statewide offices" row (lib/statewideTplRow.ts): in the blend, never in the fit.
+export const TYPES = ["P", "G", "S", "H", "L", "X"] as const;
 export const ANCHOR = 2026;
 
 export interface PanelRow {
@@ -35,6 +36,8 @@ export interface PanelRow {
   repParty?: string;
   ffGapPct: number | null; // (R$ − D$)/(R$ + D$) × 100, where both receipts known
   turnoutWeight: number; // House rows: total votes relative to the state-year mean (1 otherwise)
+  strip?: number; // Statewide offices row: its incumbency strip, already worked out per cycle (lib/statewideTplRow.ts)
+  rowWeight?: number; // Statewide offices row: n / (n + STATEWIDE_ROW_K), the share of its office weight it carries
 }
 
 export interface Theta {
@@ -134,6 +137,8 @@ for (const { abbr, name } of statesData) {
         ? ((r.ffDetail.rep - r.ffDetail.dem) / (r.ffDetail.rep + r.ffDetail.dem)) * 100
         : null,
       turnoutWeight: r.turnoutWeight ?? 1,
+      strip: r.statewideRaces ? r.incumbencyPts ?? 0 : undefined,
+      rowWeight: r.statewideRaces ? r.statewideRaces.length / (r.statewideRaces.length + G.STATEWIDE_ROW_K) : undefined,
     });
   }
   const firstRaw = (t: string, y: number) => races.find((r) => r.raceType === t && r.year === y)?.rawMargin ?? null;
@@ -165,7 +170,8 @@ export interface Fit { E: Record<number, number>; beta: Record<string, number>; 
 export const envOf = (fit: Fit, type: string, year: number): number | null => (fit.E[year] == null ? null : fit.E[year] + (fit.d[`${type}${year}`] ?? 0));
 
 export function fitWindow(t: Theta, maxYear: number): Fit {
-  const all = panel.filter((r) => !r.imputed && r.value != null && r.year <= maxYear);
+  // The Statewide offices row is not in the fit (getTplFit reads the race list, which has no such rows).
+  const all = panel.filter((r) => !r.imputed && r.value != null && r.year <= maxYear && r.type !== "X");
   const fitFirst = t.fitWindowYears != null ? maxYear + 1 - t.fitWindowYears : -Infinity;
   const src = all.filter((r) => r.year >= fitFirst);
   const typeCount: Record<string, number> = {};
@@ -274,13 +280,13 @@ export function stateTpl(t: Theta, fit: Fit, abbr: string, maxYear: number): num
         // An imputed row is a presidential margin, so it carries the presidential office's environment.
         const nm = r.imputed
           ? r.value! - beta * (fit.E[envYear] ?? 0) - (fit.d[`P${envYear}`] ?? 0)
-          : r.value! + incPts(fit.inc, r.type, r.incumbent, r.incumbentAppointed) + ffPts(t, r.ffGapPct) - beta * (fit.E[year] ?? 0) - (fit.d[`${r.type}${year}`] ?? 0);
+          : r.value! + (r.strip ?? 0) + incPts(fit.inc, r.type, r.incumbent, r.incumbentAppointed) + ffPts(t, r.ffGapPct) - beta * (fit.E[year] ?? 0) - (fit.d[`${r.type}${year}`] ?? 0);
         const resid = lean != null ? nm - lean : 0;
         const huber = type === "H" ? 1 : Math.abs(resid) <= t.huberC ? 1 : t.huberC / Math.abs(resid);
         // House and State Legislature rows are shares of the state's vote (turnout-weighted, an
         // imputed one at its full share); the other offices' imputed rows enter at impW.
         const share = type === "H" || type === "L" ? r.turnoutWeight : 1;
-        const w = (r.imputed ? (type === "H" ? t.impWHouse : type === "L" ? IMPUTED_LEG_ROW_WEIGHT : t.impW) : 1) * huber * share;
+        const w = (r.imputed ? (type === "H" ? t.impWHouse : type === "L" ? IMPUTED_LEG_ROW_WEIGHT : t.impW) : 1) * huber * share * (r.rowWeight ?? 1);
         num += w * nm; den += w; full += share;
       }
       if (den > 0) {
@@ -295,6 +301,7 @@ export function stateTpl(t: Theta, fit: Fit, abbr: string, maxYear: number): num
     if (present.length === 0) continue;
     const tw = typeWFor(t, year);
     const coverage = present.reduce((a, x) => a + (tw[x] ?? 0) * typeFactor[x], 0);
+    if (!(coverage > 0)) continue;
     const wrs = present.reduce((a, x) => a + (((tw[x] ?? 0) * typeFactor[x]) / coverage) * typeNMs[x]!, 0);
     yearAggs.push({ year, wrs, coverage });
   }

@@ -117,3 +117,5 @@ export function raceMapProps(
     noSwing: decidedContest(r) || r.demParty === r.repParty,
   };
 }
+
+export { default as ElectionResultSplit } from "@/components/ElectionResultSplit";

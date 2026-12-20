@@ -10,8 +10,9 @@ on each set of lines the Census Bureau publishes by block:
        TX  Texas Legislative Council PLANC2333 block file
        FL  Office of Economic and Demographic Research EOGPCRP2026 block file
        CA  Statewide Database AB 604 (Proposition 50) block file
-       AL OH  no block file found: each block goes to the district of public/congressional-districts-2026.json
+       AL OH TN LA UT  no block file found: each block goes to the district of public/congressional-districts-2026.json
               holding its interior point (a simplified drawing, so blocks on a line can land on the wrong side)
+       NC  the same, but only for blocks in or out of NC-01 and NC-03 (the only districts the 2025 redraw moved)
 
 Each 2020 block sits in one district (the Census file) and one precinct (raw/crosswalk/{ST}_block_pid.parquet,
 row-aligned with raw/locale/{ST}.parquet, which carries the block ids and populations). A precinct's share
@@ -71,7 +72,10 @@ STATE_2026 = {
     "FL": ("https://edr.state.fl.us/Content/redistricting/2026redistricting/EOGPCRP2026.txt", "fl_EOGPCRP2026.txt"),
     "CA": ("https://statewidedatabase.org/pub/data/d25/AB604.zip", "ca_ab604.zip"),
 }
-DRAWN_2026 = ("AL", "OH", "TN", "LA")
+DRAWN_2026 = ("AL", "OH", "TN", "LA", "NC", "UT")
+# NC's 2025 redraw moved only NC-01 and NC-03: every other block keeps its exact cd119 district, so the
+# simplified drawing decides only blocks on either side of those two.
+DRAWN_CHANGED_ONLY = {"NC": {"01", "03"}}
 
 
 def blocks_2026(st: str) -> dict[str, str]:
@@ -88,7 +92,10 @@ def blocks_2026(st: str) -> dict[str, str]:
     blocks = pd.read_parquet(PRE / "raw" / "locale" / f"{st}.parquet", columns=["geoid", "lat", "lon"])
     pts = gpd.GeoDataFrame(blocks[["geoid"]], geometry=gpd.points_from_xy(blocks["lon"], blocks["lat"]), crs=4326)
     dist = gpd.read_file(ROOT / "public" / "congressional-districts-2026.json").set_crs(4326, allow_override=True)
-    dist = dist[dist["STATEFP"] == FIPS[st]][["CD119FP", "geometry"]].copy()
+    dist = dist[dist["STATEFP"] == FIPS[st]].copy()
+    # Some spliced-in states (UT) carry only GEOID, not CD119FP.
+    dist["CD119FP"] = dist["CD119FP"].fillna(dist["GEOID"].astype(str).str[-2:])
+    dist = dist[["CD119FP", "geometry"]]
     dist["geometry"] = dist.geometry.make_valid()
     j = gpd.sjoin(pts, dist, how="left", predicate="within")
     j = j[~j.index.duplicated()]
@@ -96,7 +103,12 @@ def blocks_2026(st: str) -> dict[str, str]:
     if miss.any():
         near = gpd.sjoin_nearest(pts[miss].to_crs(5070), dist.to_crs(5070), how="left")
         j.loc[miss, "CD119FP"] = near[~near.index.duplicated()]["CD119FP"].values
-    return dict(zip(j["geoid"], j["CD119FP"].astype(str).str.zfill(2)))
+    drawn = dict(zip(j["geoid"], j["CD119FP"].astype(str).str.zfill(2)))
+    changed = DRAWN_CHANGED_ONLY.get(st)
+    if changed:
+        exact = block_districts(st, 119)
+        return {g: d if d in changed or exact.get(g) in changed else exact.get(g, d) for g, d in drawn.items()}
+    return drawn
 
 
 def block_districts(st: str, era: int) -> dict[str, str]:

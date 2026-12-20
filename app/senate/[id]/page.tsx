@@ -10,7 +10,7 @@ import { candidatePhoto } from "@/lib/candidatePhotos";
 import { AboutRaceCard, incumbentFact, StateDemographicsSubsection, CandidatesLedgerSection, CurrentIncumbentLedgerRow, LedgerSectionHead, PastElectionResultsSection, type DetailPastResult } from "@/components/RaceDetailSections";
 import PastElectionCountyMap from "@/components/PastElectionCountyMap";
 import ProjectedVoteSection, { ProjectedVoteFootnote, withProjectedVotes } from "@/components/ProjectedVoteSection";
-import ElectionResultSection, { ElectionResultFootnote, electionResultMeta, raceMapProps } from "@/components/ElectionResultSection";
+import ElectionResultSection, { ElectionResultFootnote, ElectionResultSplit, electionResultMeta, raceMapProps } from "@/components/ElectionResultSection";
 import PastElectionMapPanel from "@/components/PastElectionMapPanel";
 import { raceResult2026 } from "@/lib/raceResults2026";
 import SeatVoteHistoryChart from "@/components/SeatVoteHistoryChart";
@@ -362,14 +362,17 @@ export default async function SenatePage({ params }: { params: Promise<{ id: str
           <section>
             {result ? (<>
               <LedgerSectionHead label="2026 Election" meta={electionResultMeta(result)} right={resultsHref2026 ? <Link prefetch={false} href={resultsHref2026} className="text-[12px] font-semibold hover:underline" style={{ color: "var(--app-text-primary)" }}>Full results →</Link> : undefined} />
-              <ElectionResultSection
-                r={result}
-                state={race.state}
-                dem={{ photo: demPhoto, incumbent: race.candidates?.dem.incumbent }}
-                rep={{ photo: repPhoto, incumbent: race.candidates?.rep.incumbent }}
-              />
               {result.counties.length > 0 ? (
-                <div className="mt-4">
+                <ElectionResultSplit
+                  rows={(
+                    <ElectionResultSection
+                      r={result}
+                      state={race.state}
+                      dem={{ photo: demPhoto, incumbent: race.candidates?.dem.incumbent }}
+                      rep={{ photo: repPhoto, incumbent: race.candidates?.rep.incumbent }}
+                    />
+                  )}
+                  map={(
                   <PastElectionMapPanel
                     {...raceMapProps(result, seatSwingBaseline("senate", id, 2026))}
                     stateAbbr={abbr}
@@ -378,8 +381,17 @@ export default async function SenatePage({ params }: { params: Promise<{ id: str
                     areaPlural={abbr === "LA" ? "parishes" : abbr === "AK" ? "boroughs" : "counties"}
                     race={{ height: 380, footnote: <ElectionResultFootnote r={result} /> }}
                   />
-                </div>
-              ) : <ElectionResultFootnote r={result} />}
+                  )}
+                />
+              ) : (<>
+                <ElectionResultSection
+                  r={result}
+                  state={race.state}
+                  dem={{ photo: demPhoto, incumbent: race.candidates?.dem.incumbent }}
+                  rep={{ photo: repPhoto, incumbent: race.candidates?.rep.incumbent }}
+                />
+                <ElectionResultFootnote r={result} />
+              </>)}
             </>) : (<>
             <LedgerSectionHead label={countyProjection ? "Projected Result" : "Candidates"} meta={countyProjection ? `${countyProjection.votes.toLocaleString()} estimated votes` : undefined} />
             {race.candidates ? (() => {

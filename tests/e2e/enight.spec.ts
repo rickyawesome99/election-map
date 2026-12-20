@@ -165,7 +165,9 @@ test("the map's Swing tab colors counties by swing vs Pres '24 and its cards giv
       const tip = page.locator(".pointer-events-none.rounded-lg", { hasText: "Swing vs Pres '24" });
       await expect(tip).toBeVisible();
       await expect(tip).toContainText(/[DR]\+\d/);
-      await expect(tip).not.toContainText("Votes");
+      // The swing card, not the counted one: no candidate rows with their shares. (Since v4.06 a swing
+      // card also gives the county's vote total in a Votes row, as the past pages' Swing view does.)
+      await expect(tip).not.toContainText("%");
     }
     await county.dispatchEvent("click");
     const panel = detail.locator("[data-county-card='panel']", { hasText: "Swing vs Pres '24" });

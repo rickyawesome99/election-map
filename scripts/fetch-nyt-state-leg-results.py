@@ -10,6 +10,7 @@ race is unopposed or has no votes). `decisive_margin` is unsigned: top two candi
 single-seat race, last winner over first loser in a multi-member one. `winners` are AP's calls (the
 feed's outcome.won), which come seat by seat: a multi-member race can have one seat called and the
 other not. `leaders` are the top vote-getters for the seats still uncalled.
+`certified` is AP's flag that the count is the state's certified one (added 2026-12-19).
 `in_party_control` is the feed's flag for a race that counts toward the chamber: a special for a
 seat also on the regular ballot (TX HD-93) does not. NYT's seat_number is not a stable key (VT
 "526", MN "501"). Nebraska's ballot has no parties, so its candidates take theirs from
@@ -29,7 +30,7 @@ ENTRY = Path(__file__).resolve().parent.parent / "data-entry"
 OUT = ENTRY / "results_2026_state_leg.csv"
 OUT_CHAMBERS = ENTRY / "results_2026_state_leg_chambers.csv"
 FIELDS_CHAMBERS = ["state", "chamber", "total", "up", "called", "not_up_dem", "not_up_rep", "not_up_oth", "seats_dem", "seats_rep", "seats_oth"]
-FIELDS = ["state", "chamber", "seat", "race_type", "seats", "uncontested", "status", "pct_expected", "total_votes", "dem_votes", "rep_votes", "other_votes", "margin", "decisive_margin", "winner_party", "winners", "leaders", "incumbents", "in_party_control", "candidates", "nyt_id", "updated_at", "fetched_at"]
+FIELDS = ["state", "chamber", "seat", "race_type", "seats", "uncontested", "status", "pct_expected", "total_votes", "dem_votes", "rep_votes", "other_votes", "margin", "decisive_margin", "winner_party", "winners", "leaders", "incumbents", "in_party_control", "candidates", "certified", "nyt_id", "updated_at", "fetched_at"]
 
 def get(slug, tries=3):
     for i in range(tries):
@@ -92,6 +93,7 @@ def row(race, fetched_at, ne_party):
         "leaders": "; ".join(f"{c['name']} ({c['party']})" for c in leaders), "in_party_control": int(bool(race.get("in_party_control"))),
         "incumbents": "; ".join(f"{c['name']} ({c['party']})" for c in cands if c["incumbent"]),
         "candidates": "; ".join(f"{c['name']} ({c['party']}) {c['votes']}" for c in cands),
+        "certified": int(bool(race.get("certified"))),
         "nyt_id": race["nyt_id"], "updated_at": race.get("updated_at") or "", "fetched_at": fetched_at,
     }
 

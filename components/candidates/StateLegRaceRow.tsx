@@ -12,7 +12,7 @@ export const fmtLegMargin = (v: number | null | undefined) => (v == null ? "—"
 
 export function partyWord(party: string, label?: string): string {
   if (label) return label.replace(/ Party$/, "");
-  return party === "D" ? "Democrat" : party === "R" ? "Republican" : "Other";
+  return party === "D" ? "Democrat" : party === "R" ? "Republican" : "Independent";
 }
 
 function Pill({ children, party }: { children: React.ReactNode; party: string }) {

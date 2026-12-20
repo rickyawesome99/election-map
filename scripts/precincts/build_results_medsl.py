@@ -59,13 +59,14 @@ NO_SHAPES = {2022, 2023, 2025, 2026}
 # 2012 president by name, only where no source with shapes carries it (build_results_older.py covers the rest).
 PRES_BY_NAME = {(s_, 2012) for s_ in ("AK", "DC", "MA", "MT", "ND", "PA", "SD", "VT", "WY")}
 SLOT = {"PRES", "USS", "USSS", "GOV", "USH"}
-# Command-line switches: --variant oe reads {ST}.oe.parquet (OpenElections, for contests MEDSL lacks); --only SLDU,SLDL limits the offices written.
+# Command-line switches: --variant oe reads {ST}.oe.parquet (OpenElections, for contests MEDSL lacks); --variant official reads
+# {ST}.official.parquet (a state's own file, split_official.py: the 2012–2015 legislature gaps); --only SLDU,SLDL limits the offices written.
 VARIANT = ""
 ONLY: set[str] = set()
 # Where the per-state input was not written by split_medsl.py: what the rows really are.
 SRC = {**{(s_, 2012): "heda-2012" for s_ in ("AK", "DC", "MA", "VT")}, **{(s_, 2026): "official-2026" for s_ in ("AL", "AR", "AZ", "CT", "DE", "FL", "GA", "HI", "IA", "ID", "IN", "KS", "KY", "LA", "MA", "MD", "ME", "MN", "NC", "ND", "NE", "NM", "OH", "OK", "RI", "SC", "SD", "TN", "UT", "VA", "VT", "WA", "WI", "WV", "WY")}, ("MS", 2019): "openelections-2019", ("MS", 2023): "openelections-2023", ("MS", 2026): "openelections-2026", ("KY", 2023): "openelections-2023", ("NJ", 2017): "openelections-2017-municipal",
        ("NJ", 2019): "nj-doe-2019-municipal", ("NJ", 2021): "nj-doe-2021-municipal", ("NJ", 2023): "nj-doe-2023-municipal", ("NJ", 2025): "nj-doe-2025-municipal",
-       ("VA", 2021): "va-elections-2021", ("VA", 2023): "va-elections-2023", ("VA", 2025): "va-elections-2025", ("LA", 2019): "la-sos-2019", ("LA", 2023): "la-sos-2023"}
+       ("VA", 2021): "va-elections-2021", ("VA", 2023): "va-elections-2023", ("VA", 2025): "va-elections-2025", ("LA", 2015): "la-sos-2015", ("LA", 2019): "la-sos-2019", ("LA", 2023): "la-sos-2023"}
 # The second input of a --variant mix build, where it is not OpenElections.
 SECOND = {("NM", 2020): "nm-sos-2020", ("NY", 2018): "openelections-2018+ny-boe-county-2018", ("NY", 2016): "openelections-2016+ny-boe-county-2016"}
 # Differences from the site's totals that have a known cause (shown on /audit/precincts).
@@ -436,6 +437,17 @@ def relabel_districts(df: pd.DataFrame, st: str, year: int) -> pd.DataFrame:
                 toks = ["ESSEX", "ORLEANS"] if toks[0] in ("ESSEX", "ORLEANS") else toks
             return " ".join(toks)
         df.loc[leg, "district"] = [vt(d, o) for d, o in zip(df.loc[leg, "district"], df.loc[leg, "office"])]
+        # A numbered sub-district the site holds as one ("BENNINGTON 2 1" and "2 2" are the site's Bennington-2).
+        site = set(district_truth(st, year, "SLDL"))
+        def merged(d: str) -> str:
+            toks = d.split()
+            if district_key(d) in site or len(toks) < 3 or not (toks[-1].isdigit() and toks[-2].isdigit()):
+                return d
+            shorter = " ".join(toks[:-1])
+            return shorter if district_key(shorter) in site else d
+        sl = df["office"] == "SLDL"
+        if site:
+            df.loc[sl, "district"] = [merged(d) for d in df.loc[sl, "district"]]
     if st == "NH":  # House districts are numbered within a county: Belknap 1 is "BE1"
         m = (df["office"] == "SLDL") & df["district"].str.fullmatch(r"\d+") & df["county"].isin(NH_COUNTY)
         df.loc[m, "district"] = df.loc[m, "county"].map(NH_COUNTY) + df.loc[m, "district"]
@@ -469,7 +481,9 @@ def relabel_districts(df: pd.DataFrame, st: str, year: int) -> pd.DataFrame:
         sn = {c: surname(c) for c in cands}
         # Filed under the wrong chamber: nobody here is the site's candidate for this seat, they are all the other chamber's.
         strays = [c for c in cands if sn[c] not in here and sn[c] in there]
-        if strays and (not here or all(sn[c] not in here for c in cands if cands[c] > 0.02 * sum(cands.values())) or len(strays) < len(cands)):
+        # Where the site names nobody for this seat, every candidate must be the other chamber's (one shared surname is
+        # not enough: NV 2012 Senate 9's St. Martin against Assembly 9's Martin).
+        if strays and ((len(strays) == len(cands)) if not here else (all(sn[c] not in here for c in cands if cands[c] > 0.02 * sum(cands.values())) or len(strays) < len(cands))):
             for c in strays:
                 move[(office, district, c)] = other[office]
         # A second contest in the district: in a seat where the site lists one candidate a side, and that candidate's
@@ -583,7 +597,9 @@ def fill_from_certified(df: pd.DataFrame, ctruth: dict, st: str, year: int) -> p
 # otherwise the district's major-party rows are replaced by countywide lines. Either way the votes are split between
 # the district's counties in proportion to the source's own vote there, and counted as an estimate.
 # A district with no source rows at all cannot be placed and is left out.
-DISTRICT_CERTIFIED = {("UT", 2016, "SLDU"), ("UT", 2016, "USH"), ("OR", 2020, "SLDU"), ("OR", 2020, "SLDL"), ("ID", 2020, "SLDL"), ("MI", 2022, "SLDL"),
+DISTRICT_CERTIFIED = {  # Rhode Island's 2014 results file leaves out two unopposed seats (Senate 16, House 52) (2026-12-19).
+                      ("RI", 2014, "SLDU"), ("RI", 2014, "SLDL"),
+                      ("UT", 2016, "SLDU"), ("UT", 2016, "USH"), ("OR", 2020, "SLDU"), ("OR", 2020, "SLDL"), ("ID", 2020, "SLDL"), ("MI", 2022, "SLDL"),
                       ("TX", 2016, "USH"), ("TX", 2016, "SLDU"), ("TX", 2016, "SLDL"),
                       # MEDSL's Arkansas 2022 file drops unopposed winners (House 8, 45, 97, 39's Republican), some
                       # candidates (House 73's Democrat, 22's Republican) and files House 98's Democrat under 5 (2026-11-26).
@@ -592,7 +608,34 @@ DISTRICT_CERTIFIED = {("UT", 2016, "SLDU"), ("UT", 2016, "USH"), ("OR", 2020, "S
                       ("VT", 2022, "SLDU"),
                       # Found by the 2026-11-27 seat scan (precinct seat totals against the site's certified seat results):
                       # Vermont 2020 Senate's county seats ran 20–40% off.
-                      ("VT", 2020, "SLDU")}
+                      ("VT", 2020, "SLDU"),
+                      # New Mexico's ElectionStats archive for 2012 is short of the certified count (president: 762,581
+                      # against the certified 783,758, 15k of the gap Democratic); some counties (McKinley, San Juan) lack
+                      # most election-day votes. The site's district totals follow the canvass (2026-12-19).
+                      ("NM", 2012, "SLDU"), ("NM", 2012, "SLDL"),
+                      # The Secretary of State's 2012 precinct file has no Sedgwick County rows for the House: districts
+                      # 93-98, 100, 103 and 105 (all in Sedgwick) are absent and 99 and 101 lack their Sedgwick part.
+                      ("KS", 2012, "SLDL"),
+                      # The Secretary of State's 2012 results site has no Columbia, Ouachita or Union County rows
+                      # (Senate 27 and House 6 have no rows at all; others lack those counties).
+                      ("AR", 2012, "SLDU"), ("AR", 2012, "SLDL"),
+                      # 2014 (election 1834): contested races only, and no Ashley, Boone, Ouachita or Union County rows.
+                      ("AR", 2014, "SLDU"), ("AR", 2014, "SLDL")}
+
+# State-years whose district map differs from 2024's, where a district's county split comes from the 2012 presidential
+# vote on that year's lines (data-entry/state-leg-pres-2012-by-era/{ST}.counties.json, era key): it places a district
+# with no source rows, and a shortfall goes to the counties furthest below their expected share.
+ERA_COUNTY_SPLIT = {("KS", 2012): "2020", ("AR", 2012): "2020", ("AR", 2014): "2020", ("RI", 2014): "2020"}
+
+
+def counties_era(st: str, office: str, dk: str, era: str) -> pd.Series:
+    """County → 2012 presidential votes cast in that district on the era's lines."""
+    d = json.loads((ROOT / "data-entry" / "state-leg-pres-2012-by-era" / f"{st}.counties.json").read_text())
+    rows = d["house" if office == "SLDL" else "senate"].get(era, {})
+    for k, v in rows.items():
+        if district_key(k) == dk:
+            return pd.Series({c: x[2] for c, x in v.items()}, dtype=float)
+    return pd.Series(dtype=float)
 
 
 # State-years on the same district map as 2024, where a district with no source rows can borrow its county split from 2024.
@@ -651,12 +694,21 @@ def fill_from_district_truth(df: pd.DataFrame, st: str, year: int) -> pd.DataFra
             counties = counties[counties.index != ""]
             if counties.sum() <= 0 and (st, year) in SAME_MAP_AS_2024:
                 counties = counties_2024(st, office, dk)  # no rows at all: where the district's 2024 vote was cast (same map)
+            era = ERA_COUNTY_SPLIT.get((st, year))
+            expected = counties_era(st, office, dk, era) if era else pd.Series(dtype=float)
+            if counties.sum() <= 0 and expected.sum() > 0:
+                counties = expected
             if counties.sum() <= 0:
                 n_none += 1
                 continue
             share = counties / counties.sum()
             gap = [t[i] - g[i] for i in (0, 1)]
             top_up = min(gap) >= 0
+            if top_up and expected.sum() > 0:
+                # the shortfall belongs to the counties the source is missing: each county's room below its expected share
+                room = (expected / expected.sum() * (t[0] + t[1]) - counties.reindex(expected.index).fillna(0)).clip(lower=0)
+                if room.sum() > 0:
+                    share = room / room.sum()
             if top_up:
                 amounts, n_top = gap, n_top + 1
             else:
@@ -1457,7 +1509,7 @@ def build_state(st: str, year: int, truth: dict) -> str:
         pweight = None if top is None else np.vstack([top[:, 0], top[:, 1], np.clip(vweight - top[:, 0] - top[:, 1], 0, None)]).astype(float)
     if ONLY:
         wanted = [o for o in wanted if o in ONLY]
-    src_label = f"heda-{year}" if VARIANT == "heda" else f"openelections-{year}" if VARIANT == "oe" else f"medsl-{year}+{SECOND.get((st, year), f'openelections-{year}')}" if VARIANT == "mix" else SRC.get((st, year), f"medsl-{year}" if year >= 2016 else f"openelections-{year}")
+    src_label = f"heda-{year}" if VARIANT == "heda" else f"{st.lower()}-official-{year}" if VARIANT == "official" else f"openelections-{year}" if VARIANT == "oe" else f"medsl-{year}+{SECOND.get((st, year), f'openelections-{year}')}" if VARIANT == "mix" else SRC.get((st, year), f"medsl-{year}" if year >= 2016 else f"openelections-{year}")
     nold = len(old)
     comp = slot_table(df)
     mk2oid, stats, use_county, multi = match(df, comp, old, vcounty, vsig, st)

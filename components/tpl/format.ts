@@ -45,9 +45,10 @@ export function partyColor(party: string | undefined): string {
 export const WAR_GOOD = "#22c55e";
 export const WAR_BAD = "#ef4444";
 
-export const RACE_TYPE_LABELS: Record<RaceType, string> = { P: "President", S: "Senate", G: "Governor", H: "House", L: "State Leg" };
+export const RACE_TYPE_LABELS: Record<RaceType, string> = { P: "President", S: "Senate", G: "Governor", H: "House", L: "State Leg", X: "Statewide offices" };
 export const MATRIX_ROWS: { key: RaceType; label: string; short: string }[] = [
   { key: "P", label: "President", short: "Pres." }, { key: "H", label: "House", short: "House" }, { key: "S", label: "Senate", short: "Sen." }, { key: "L", label: "State Leg.", short: "Leg." }, { key: "G", label: "Governor", short: "Gov." },
+  { key: "X", label: "Statewide", short: "State." },
 ];
 export const OFFICE_LABELS: Record<WarOffice, string> = { P: "President", S: "Senate", G: "Governor", H: "House" };
 

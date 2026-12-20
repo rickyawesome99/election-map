@@ -785,7 +785,37 @@ def ks_sos(state="KS"):
             r = _row(state, contest, "state", "", state, name, party, v, "")
             if r:
                 out.append(r)
+    out += ks_vote_totals(state, {(r.office, r.seat, r.special) for r in out if r.office.startswith("state_")})
     return out, unmatched
+
+
+def ks_vote_totals(state, have):
+    """The Kansas Secretary of State's certified Official Vote Totals (raw/direct/KS/official-vote-totals.pdf),
+    for the legislative contests no precinct workbook covers: the Kansas House and the Senate specials
+    (24, 25). Toplines only. pdftotext -layout prints a contest line ("Kansas House of Representatives 2",
+    "Kansas Senate 25"), then one line per candidate: "D-Avery Rowland   2,783   34.21%"."""
+    import subprocess
+    pdf = RAW / "direct" / state / "official-vote-totals.pdf"
+    if not pdf.exists():
+        return []
+    text = subprocess.run(["pdftotext", "-layout", str(pdf), "-"], capture_output=True, text=True, check=True).stdout
+    party_of = {"D": "Democratic", "R": "Republican", "L": "Libertarian"}
+    out, contest = [], None
+    for line in text.splitlines():
+        m = re.match(r"^(Kansas House of Representatives|Kansas Senate) (\d+)\s*$", line.strip())
+        if m:
+            # The Senate was not up in 2026: its two contests are specials for unexpired terms.
+            contest = f"Kansas House of Representatives {m.group(2)}" if m.group(1).endswith("Representatives") else f"State Senate {m.group(2)} (Unexpired Term)"
+            continue
+        if re.match(r"^\S", line) and not line.startswith(" "):
+            contest = None                       # any other contest, or a page header, ends the block
+            continue
+        m = re.match(r"^\s+(?:([A-Z])-)?(.+?)\s{2,}([\d,]+)\s+[\d.]+%\s*$", line)
+        if contest and m:
+            r = _row(state, contest, "state", "", state, m.group(2).strip(), party_of.get(m.group(1) or "", m.group(1) or ""), num(m.group(3)), "")
+            if r and (r.office, r.seat, r.special) not in have:
+                out.append(r)
+    return out
 
 
 def de_doe(state="DE"):

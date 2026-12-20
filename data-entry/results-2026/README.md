@@ -30,6 +30,21 @@ races: AK 50, DE 52, MA 200, NH 227, VT 125 (no official source read), KY 61 and
 0, also flagged `official_count_zero`), AR HD-8 special, LA HD-92 special. Replace them as each
 state's own file is read. An official count with votes always wins.
 
+**Certified counts for legislatures (2026-12-19).** `../results_2026_state_leg.csv` now records AP's
+`certified` flag (scripts/fetch-nyt-state-leg-results.py). Once AP marks a race certified, AP carries
+the state's certified count: in Ohio, AP's legislative counts equal the Secretary of State's official
+canvass for every candidate in all 105 races compared. So:
+  - An AP fill-in whose race AP has certified is `source_kind` = `certified`, source "AP certified
+    count (via NYT)", flag `ap_certified` (in place of `unofficial_ap`). On 2026-12-19: 714 of 789
+    fill-ins. Kansas's 75 were `ap` (AP had not certified Kansas); the same day the Kansas
+    adapter began reading the Secretary of State's certified Official Vote Totals PDF for the Kansas
+    House and the Senate specials, so every Kansas legislative race is now `direct` (toplines only).
+  - A legislative race still on civicAPI (which stopped on 2026-11-28, before certification) whose
+    count differs from AP's certified one takes AP's count, with civicAPI's county rows scaled per
+    candidate to add up to it: source "AP certified count (via NYT); county rows scaled from
+    civicAPI", flags `ap_certified` and `county_scaled`. 532 races on 2026-12-19.
+  - Left on civicAPI: unopposed seats AP doesn't count (no certified figure from AP), and IL.
+
 **Certified counts for Senate, governor and House (2026-12-18).** civicAPI stopped on 2026-11-28,
 before most states certified, so its federal and governor counts were frozen short (New York's House
 seats by up to 11%, Ohio's governor by 56,000 votes). User rule: the state-certified count comes first,
@@ -108,6 +123,8 @@ In the AP-filled chambers, unopposed races that AP doesn't count are at 0 votes,
   - `precincts_incomplete`: precinct rows cover under 99% of the vote.
   - `differs_from_civicapi`
   - `unofficial_ap`: counts are AP's, not an official source's.
+  - `ap_certified`: counts are AP's after AP marked the race certified (the state's certified count).
+  - `county_scaled`: county rows are civicAPI's, scaled per candidate to the certified count.
   - `official_count_zero`: the official feed had the race at 0, so AP's counts were used.
   - `ap_no_count`: an unopposed race in an AP-filled chamber that AP didn't count.
 

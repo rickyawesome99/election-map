@@ -266,6 +266,24 @@ export function resolveSiteSeats(abbr: string, chamber: Chamber, codes: Map<stri
 
 type Parts = Map<number, { key: string; share: number }[]>;
 
+export type RowOptions = {
+  /** Place every precinct whole in its county (public/precincts/index/{ST}.json); keys are county FIPS. For the
+   * County TPL Legislature row test (lib/countyLegRows.ts). Ignores the roster, labels and seat-exact placement. */
+  byCounty?: boolean;
+  /** Only these offices. */
+  offices?: DistrictOffice[];
+};
+
+/** Each precinct of the 2024 layer → its county, whole. */
+function countyParts(abbr: string): { parts: Parts; keys: Set<string> } | null {
+  const path = join(process.cwd(), "public", "precincts", "index", `${abbr}.json`);
+  if (!existsSync(path)) return null;
+  const idx = JSON.parse(readFileSync(path, "utf8")) as { county: number[]; counties: [string, string][] };
+  const parts: Parts = new Map();
+  idx.county.forEach((c, i) => { const f = idx.counties[c]?.[0]; if (f) parts.set(i, [{ key: f, share: 1 }]); });
+  return { parts, keys: new Set(idx.counties.map((c) => c[0])) };
+}
+
 function populationParts(abbr: string, chamber: Chamber, byGeoid: Map<string, string>, keys: Set<string>): Parts | null {
   const path = join(process.cwd(), "data-entry", "precincts", "district-shares", `${abbr}-${chamber}.json`);
   if (!existsSync(path)) return null;
@@ -314,15 +332,17 @@ const round2 = (x: number) => Math.round(x * 100) / 100;
  * Every race row for every district of a chamber, keyed by normalized atlas district key, newest year
  * first. NH floterials sum their component districts.
  */
-export function districtRaceRows(abbr: string, chamber: Chamber, roster: RosterEntry[]): Map<string, DistrictRaceRow[]> {
+export function districtRaceRows(abbr: string, chamber: Chamber, roster: RosterEntry[], opts: RowOptions = {}): Map<string, DistrictRaceRow[]> {
   const out = new Map<string, DistrictRaceRow[]>();
   const dir = join(process.cwd(), "public", "precincts", "results", abbr);
   if (!existsSync(dir)) return out;
   coverage ??= JSON.parse(readFileSync(join(process.cwd(), "data", "precincts", "coverage.json"), "utf8")) as Coverage;
-  const keys = new Set(roster.filter((d) => !d.overlay).map((d) => normalizeDistrictKey(d.number)));
+  const counties = opts.byCounty ? countyParts(abbr) : null;
+  if (opts.byCounty && !counties) return out;
+  const keys = counties ? counties.keys : new Set(roster.filter((d) => !d.overlay).map((d) => normalizeDistrictKey(d.number)));
   const byGeoid = new Map(roster.filter((d) => d.geoid).map((d) => [d.geoid!, normalizeDistrictKey(d.number)]));
   const legOffice = chamber === "house" ? "SLDL" : "SLDU";
-  const popParts = populationParts(abbr, chamber, byGeoid, keys);
+  const popParts = counties ? counties.parts : populationParts(abbr, chamber, byGeoid, keys);
   const years = readdirSync(dir).map((f) => f.match(/^(\d{4})\.json$/)?.[1]).filter((y): y is string => !!y).sort().reverse();
   const presYears = years.filter((y) => SHOWN.has(coverage!.states[abbr]?.years[y]?.PRES?.status ?? ""));
   const nearestPres = (y: number) => [...presYears].sort((a, b) => Math.abs(Number(a) - y) - Math.abs(Number(b) - y) || Number(b) - Number(a))[0];
@@ -331,7 +351,7 @@ export function districtRaceRows(abbr: string, chamber: Chamber, roster: RosterE
     const cov = coverage.states[abbr]?.years[year] ?? {};
     const file = precinctFile(abbr, year);
     if (!file) continue;
-    const labelled = year === "2026" && (file.districts[legOffice]?.length ?? 0) > 0 && cov[legOffice]?.status === "reconciled";
+    const labelled = !counties && year === "2026" && (file.districts[legOffice]?.length ?? 0) > 0 && cov[legOffice]?.status === "reconciled";
     let parts: Parts | null = popParts;
     if (labelled) {
       parts = labelParts(file, legOffice, keys);
@@ -345,6 +365,7 @@ export function districtRaceRows(abbr: string, chamber: Chamber, roster: RosterE
 
     const offices: [DistrictOffice, string][] = [["PRES", "PRES"], ["USS", "USS"], ["USSS", "USSS"], ["GOV", "GOV"], ["USH", "USH"], ["L", legOffice]];
     for (const [office, fileOffice] of offices) {
+      if (opts.offices && !opts.offices.includes(office)) continue;
       const votes = file.offices[fileOffice];
       const cell = cov[fileOffice];
       if (!votes || !SHOWN.has(cell?.status ?? "")) continue;
@@ -451,7 +472,7 @@ export function districtRaceRows(abbr: string, chamber: Chamber, roster: RosterE
       for (const [i, code, d, r, o] of file.split?.[fileOffice] ?? []) splitRows.set(i, [...(splitRows.get(i) ?? []), [code, d, r, o]]);
       /** A file seat code → today's district key: directly, or through the site's key for the seat ("BN2" → "2nd Barnstable"). */
       const rosterKeyOf = (code: string) => toKey(code, keys) ?? (siteKeyByCode.get(code) ? toKey(siteKeyByCode.get(code)!, keys) : null);
-      let seatExact = office === "L" && !labelled && labels.length > 0 && !(year in (stateLegHistoricalMaps[abbr]?.[chamber] ?? {}));
+      let seatExact = !counties && office === "L" && !labelled && labels.length > 0 && !(year in (stateLegHistoricalMaps[abbr]?.[chamber] ?? {}));
       if (seatExact) {
         let placed = 0, all = 0;
         votes.forEach(([d, r, o], i) => {

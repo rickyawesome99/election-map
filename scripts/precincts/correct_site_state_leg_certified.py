@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Correct four state-legislative district results on the site against the certified canvass.
+"""Correct five state-legislative district results on the site against the certified canvass.
 
 Found by the precinct reconciliation (/audit/precincts) and written only after each figure was read
 from the state's official canvass AND a second source, and equals the precinct sum:
@@ -40,6 +40,13 @@ FIXES = {
     ("MT", 2020, "house", "19"): {"demVotes": 0, "repVotes": 4288, "othVotes": 762, "totalVotes": 5050, "uncontested": True, "candidates": [
         {"name": "Wendy McKamey", "party": "R", "votes": 4288, "incumbent": True, "winner": True},
         {"name": "George Anthony Schultz", "party": "O", "votes": 762}]},
+    # Vermont House Franklin-5, 2012: the site's (Klarner) row had Republican Albert Pearce as a Democrat. The Secretary of
+    # State's election archive (vtelectionarchive.sec.state.vt.us, State Representative 2012) and OpenElections both list
+    # him as Republican; the site has him Republican in 2014 and 2016. Votes unchanged. Found by the 2012 precinct build.
+    ("VT", 2012, "house", "Franklin-5"): {"demVotes": 1360, "repVotes": 3459, "othVotes": 0, "totalVotes": 4819, "candidates": [
+        {"name": "Albert Pearce", "party": "R", "votes": 1881, "incumbent": True, "winner": True},
+        {"name": "Steve Beyor", "party": "R", "votes": 1578, "winner": True},
+        {"name": "Bob Irish", "party": "D", "votes": 1360}]},
     ("MT", 2020, "house", "84"): {"demVotes": 3256, "repVotes": 2819, "othVotes": 0, "totalVotes": 6075, "candidates": [
         {"name": "Mary Ann Dunwell", "party": "D", "votes": 3256, "incumbent": True, "winner": True},
         {"name": "Charlie Hull", "party": "R", "votes": 2819}]},

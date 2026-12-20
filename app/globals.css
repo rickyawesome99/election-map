@@ -676,3 +676,23 @@ html.dark .ix-rail-btn:hover:not(:disabled) { filter: brightness(1.25); }
 @keyframes seatbar-open { from { clip-path: inset(0 50% 0 50%); } to { clip-path: inset(0 0 0 0); } }
 .seatbar-open { animation: seatbar-open 900ms cubic-bezier(0.22, 1, 0.36, 1) both; }
 @media (prefers-reduced-motion: reduce) { .seatbar-open { animation: none; } }
+
+/* /analysis/top-performance (components/TopStatewideExplorer.tsx): a new state's panels slide in
+   from the side the reader is heading toward, its name rises in, and the arrows lean on hover.
+   "from"-only frames with backwards fill, so nothing (a transform over the maps) outlives them. */
+@keyframes tp-from-right { from { opacity: 0; transform: translateX(32px); } }
+@keyframes tp-from-left { from { opacity: 0; transform: translateX(-32px); } }
+@keyframes tp-name { from { opacity: 0; transform: translateY(0.35em); } }
+.tp-next { animation: tp-from-right 460ms cubic-bezier(0.22, 1, 0.36, 1) backwards; }
+.tp-prev { animation: tp-from-left 460ms cubic-bezier(0.22, 1, 0.36, 1) backwards; }
+.tp-name { animation: tp-name 380ms cubic-bezier(0.22, 1, 0.36, 1) backwards; }
+.tp-arrow { transition: transform 140ms ease, background-color 160ms ease, color 160ms ease, border-color 160ms ease; -webkit-tap-highlight-color: transparent; }
+.tp-arrow:hover { background: color-mix(in srgb, var(--app-text-primary) 8%, var(--app-tab-bg)); color: var(--app-text-primary); border-color: var(--app-text-muted); }
+.tp-arrow:active { transform: scale(0.94); }
+.tp-arrow svg { transition: transform 200ms cubic-bezier(0.34, 1.4, 0.64, 1); }
+.tp-arrow[data-dir="prev"]:hover svg { transform: translateX(-3px); }
+.tp-arrow[data-dir="next"]:hover svg { transform: translateX(3px); }
+@media (prefers-reduced-motion: reduce) {
+  .tp-next, .tp-prev, .tp-name { animation: none; }
+  .tp-arrow, .tp-arrow svg { transition: none; }
+}

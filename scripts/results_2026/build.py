@@ -55,7 +55,8 @@ def roster():
                 "race_id": f"{r['state']}-{'H' if office == 'state_house' else 'S'}-{seat}" + ("-SP" if special else ""),
                 "label": f"{r['state']} {'House' if office == 'state_house' else 'Senate'} {r['seat']}" + (" (special)" if special else ""),
                 "ap_total": r["total_votes"], "ap_seats": int(r["seats"] or 1), "uncontested": r["uncontested"] == "1",
-                "ap_candidates": r["candidates"], "ap_winners": r["winners"], "ap_fetched": r["fetched_at"]}
+                "ap_candidates": r["candidates"], "ap_winners": r["winners"], "ap_fetched": r["fetched_at"],
+                "ap_certified": r.get("certified") == "1"}
     return out
 
 
@@ -136,6 +137,12 @@ def assemble(rows):
 # ---------------------------------------------------------------- AP fill-in
 
 AP_SRC = {"kind": "ap", "source": "AP via NYT (unofficial)", "url": "https://static01.nyt.com/elections-assets/pages/data/2026-11-03/"}
+# The same fill once AP marks the race certified (results_2026_state_leg.csv `certified`, 2026-12-19): AP
+# then carries the state's certified count, as the federal certified layer below takes it.
+AP_CERT_SRC = {"kind": "certified", "source": "AP certified count (via NYT)", "url": "https://static01.nyt.com/elections-assets/pages/data/2026-11-03/", "ap_cert": True}
+# A legislative race civicAPI has (it stopped on 2026-11-28, before certification) whose count differs from
+# AP's certified one: AP's count, with the feed's county rows scaled per candidate to add up to it.
+AP_CERT_SCALED_SRC = {**AP_CERT_SRC, "source": "AP certified count (via NYT); county rows scaled from civicAPI"}
 
 
 # Races where the official feed's count is known to be wrong and AP's is right, as {key: the feed's
@@ -149,6 +156,31 @@ FEED_STALE = {
     ("state_senate", "TN", "13", 0): 88370,
     ("state_house", "OH", "44", 0): 55481,
 }
+
+
+def scale_to(rows, target):
+    """{key: votes} scaled to sum to `target`, largest remainder, so the parts add up exactly."""
+    have = sum(rows.values())
+    if have <= 0:
+        return {}
+    raw = {k: v * target / have for k, v in rows.items()}
+    out = {k: int(v) for k, v in raw.items()}
+    for k in sorted(raw, key=lambda k: raw[k] - out[k], reverse=True)[: target - sum(out.values())]:
+        out[k] += 1
+    return out
+
+
+def certified_leg_race(key, r, cur):
+    """AP's certified count for a legislative race the feed has: AP's candidates under the feed's spellings,
+    and each candidate's feed county rows scaled to AP's count (a candidate the feed lacks gets none)."""
+    race = rename(ap_race(key, r), match_names(ap_race(key, r), cur), cur)
+    race.incumbent = {c: v for c, v in cur.incumbent.items() if c in race.state}
+    race.county_name = dict(cur.county_name)
+    for c, v in race.state.items():
+        rows = {f: n for (f, cc), n in cur.county.items() if cc == c}
+        for f, n in scale_to(rows, v).items():
+            race.county[(f, c)] = n
+    return race
 
 
 def ap_race(key, r):
@@ -340,8 +372,10 @@ def race_row(key, race, meta, src, civic, ros, fetched):
     ap_total = int(ros["ap_total"]) if ros and ros.get("ap_total") else ""
     county_sum = sum(race.county.values())
     flags = []
-    if src["kind"] == "ap":
-        flags.append("unofficial_ap")
+    if src["kind"] == "ap" or src.get("ap_cert"):
+        flags.append("unofficial_ap" if src["kind"] == "ap" else "ap_certified")
+        if src is AP_CERT_SCALED_SRC:
+            flags.append("county_scaled")
         if (meta or {}).get("ap_reason") == "replaced zero official count":
             flags.append("official_count_zero")
         if (meta or {}).get("ap_reason") == "replaced stale official count":
@@ -459,9 +493,24 @@ def main():
         if stale:   # the feed's spelling of each name is kept, so candidate pages still join
             race = rename(race, match_names(race, cur[0]), cur[0])
         reason = "replaced stale official count" if stale else "replaced zero official count" if cur else "no official source"
-        chosen[k] = (race, AP_SRC, {"ap_reason": reason}, r.get("ap_fetched", ""))
-        filled[k[1]] += 1
-    log(f"AP fill-in (unofficial): {sum(filled.values())} races: " + " ".join(f"{st} {n}" for st, n in sorted(filled.items())))
+        chosen[k] = (race, AP_CERT_SRC if r.get("ap_certified") else AP_SRC, {"ap_reason": reason}, r.get("ap_fetched", ""))
+        filled[(k[1], bool(r.get("ap_certified")))] += 1
+    # Certified counts for legislative races still on civicAPI (user rule 2026-12-18: the state-certified
+    # total comes first; breakdowns are fixed to add up to it). Checked 2026-12-19: in Ohio AP's certified
+    # legislative counts equal the Secretary of State's official canvass for all 105 races compared.
+    moved = defaultdict(int)
+    for k, (race, s, meta, fetched) in list(chosen.items()):
+        r = ros.get(k)
+        if s.get("kind") != "civicapi" or not k[0].startswith("state_") or not r or not r.get("ap_certified"):
+            continue
+        ap_total = sum(ap_race(k, r).state.values())
+        if ap_total <= 0 or ap_total == sum(race.state.values()):
+            continue
+        chosen[k] = (certified_leg_race(k, r, race), AP_CERT_SCALED_SRC, meta, r.get("ap_fetched", ""))
+        moved[k[1]] += 1
+    log(f"certified legislative counts over civicAPI: {sum(moved.values())} races: " + " ".join(f"{st} {n}" for st, n in sorted(moved.items())))
+    log(f"AP fill-in: {sum(filled.values())} races, certified: " + " ".join(f"{st} {n}" for (st, c), n in sorted(filled.items()) if c)
+        + "; still unofficial: " + " ".join(f"{st} {n}" for (st, c), n in sorted(filled.items()) if not c))
 
     # Runoffs (user decision 2026-12-13: a race decided in a runoff is counted on its runoff). The
     # race keeps its names, parties (unless the file's `party` column gives one) and incumbency from the first round; its votes, county rows and

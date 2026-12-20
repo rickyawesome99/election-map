@@ -145,7 +145,7 @@ function SelectedDistrictPanel({
                 <div key={i} className="flex items-baseline justify-between gap-2">
                   <span className="min-w-0 truncate" style={{ color: PARTY_COLOR[c.party] }}>
                     {c.name}
-                    <span className="ml-1 font-bold">({c.party})</span>
+                    <span className="ml-1 font-bold">({c.party === "O" ? "I" : c.party})</span>
                   </span>
                   <span className="shrink-0 tabular-nums" style={{ color: PARTY_COLOR[c.party] }}>
                     {c.votes == null ? "—" : c.votes.toLocaleString()}
@@ -177,7 +177,7 @@ function SelectedDistrictPanel({
             {incumbents.map((inc, i) => (
               <div key={i} className="flex items-baseline gap-1.5">
                 <span className="min-w-0 truncate font-semibold" style={{ color: "var(--app-text-primary)" }}>{inc.name}</span>
-                <span className="shrink-0 font-bold" style={{ color: PARTY_COLOR[inc.party] }}>({inc.party})</span>
+                <span className="shrink-0 font-bold" style={{ color: PARTY_COLOR[inc.party] }}>({inc.party === "O" ? "I" : inc.party})</span>
                 {inc.lastElection != null && (
                   <span className="ml-auto shrink-0 tabular-nums" style={{ color: "var(--app-text-very-muted)" }}>{inc.lastElection}</span>
                 )}

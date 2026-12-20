@@ -19,14 +19,19 @@ const files = existsSync(SRC_DIR) ? readdirSync(SRC_DIR).filter((f) => /^[A-Z]{2
 
 // The roster, for the overlay districts that have no polygon of their own: New Hampshire's 39 House
 // floterials sit on listed base districts (`components`), so their presidential vote on the
-// current map is the sum of those districts' votes. Nothing in the boundary files can place them
-// on a superseded map, so only the current era is recombined.
+// current map is the sum of those districts' votes. The 2012 map's 43 floterials (elections 2012-2020,
+// era "2020") are recombined the same way from data-entry/state-leg-district-structure/nh_house_2012.json
+// (Census RDO floterial table + RSA 662:5 as amended 2012). No other superseded map has overlays.
 const rosterSrc = readFileSync("data/stateLegDistricts.ts", "utf8");
 const rosterBody = rosterSrc.slice(rosterSrc.indexOf("{", rosterSrc.indexOf("export const stateLegDistricts")));
 const roster = JSON.parse(rosterBody.slice(0, rosterBody.lastIndexOf("}") + 1));
 
-function recombineOverlays(abbr, chamber, era) {
-  const districts = roster[abbr]?.[chamber] ?? [];
+const NH_2012 = JSON.parse(readFileSync("data-entry/state-leg-district-structure/nh_house_2012.json", "utf8"));
+const ERA_OVERLAYS = {
+  "NH|house|2020": Object.entries(NH_2012.floterials).map(([number, f]) => ({ number, overlay: true, components: f.components })),
+};
+
+function recombineOverlays(abbr, chamber, era, districts = roster[abbr]?.[chamber] ?? []) {
   let n = 0;
   for (const d of districts) {
     if (!d.overlay || !d.components?.length || era[d.number]) continue;
@@ -58,6 +63,10 @@ for (const file of files) {
   for (const chamber of ["house", "senate"]) {
     if (!parsed[chamber]) continue;
     if (parsed[chamber].current) overlays += recombineOverlays(abbr, chamber, parsed[chamber].current);
+    for (const [key, block] of Object.entries(parsed[chamber])) {
+      const list = ERA_OVERLAYS[`${abbr}|${chamber}|${key}`];
+      if (list) overlays += recombineOverlays(abbr, chamber, block, list);
+    }
     out[chamber] = parsed[chamber];
     for (const block of Object.values(parsed[chamber])) {
       eras += 1;

@@ -36,6 +36,17 @@ RESULTS_DIR = os.path.join(REPO, "data-entry", "state-leg-results")
 
 # (state_name, year, chamber) -> {abbr, source, note, why}
 CORRECTIONS = {
+    ("Vermont", 2012, "House"): {
+        "abbr": "VT",
+        "source": "Klarner SLERS 1967-2022",
+        "note": "Franklin-5: Albert Pearce (R) corrected from D (2026-12-19)",
+        "why": (
+            "The row and the district rows are both Klarner and summed exactly (D 231,296, R 119,632) before the "
+            "Franklin-5 fix in correct_site_state_leg_certified.py: Albert Pearce's 1,881 votes were filed as "
+            "Democratic. The Secretary of State's archive and OpenElections both list him as Republican. Moving "
+            "them gives D 229,415, R 121,513; other and the total are unchanged."
+        ),
+    },
     ("Washington", 2024, "House"): {
         "abbr": "WA",
         "source": "MEDSL Precinct-Level Returns 2024 by Individual State",

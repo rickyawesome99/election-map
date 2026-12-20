@@ -197,6 +197,7 @@ def fetch_me(s, manifest):
 # Kansas posts one precinct-level workbook per office (sos.ks.gov/elections/election-results.html). The Kansas House
 # workbook was not up on Dec 13; it is taken when it appears.
 KS_BASE = "https://sos.ks.gov/elections/26elec/2026-General-Election-{}-Precinct-Level-Results.xlsx"
+KS_TOTALS = "https://sos.ks.gov/elections/26elec/2026-General-Election-Official-Vote-Totals.pdf"
 KS_WORKBOOKS = {"senate.xlsx": ("United-States-Senate", True), "house.xlsx": ("United-States-House-of-Representatives", True), "governor.xlsx": ("Governor", True),
                 "state_house.xlsx": ("Kansas-House-of-Representatives", False)}
 
@@ -214,7 +215,14 @@ def fetch_ks(s, manifest):
         (dest / name).write_bytes(body)
         size += len(body)
         n += 1
-    print(f"  KS {s['source']}: {n} workbooks, {size:,} bytes")
+    # The certified Official Vote Totals (all offices, toplines): the Kansas House and the two Senate specials
+    # have no precinct workbook (checked 2026-12-19), so ks_sos reads their totals from this.
+    body = get(KS_TOTALS)
+    if body.startswith(b"%PDF"):
+        (dest / "official-vote-totals.pdf").write_bytes(body)
+        size += len(body)
+        n += 1
+    print(f"  KS {s['source']}: {n} files, {size:,} bytes")
     stamp(manifest, "direct/KS", s["url"], size)
 
 

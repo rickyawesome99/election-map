@@ -12,12 +12,14 @@ import { A, Chapter, KeyFigures, Label, Margin, Num, QA, SeeIt, ShareBars, Simpl
 // components/methodology/TplMethodology.tsx, reading the same live fit. Update alongside it when the
 // lean's STRUCTURE changes (which races count, what is stripped, how races are weighted).
 
-const TYPE_NAME = { P: "President", H: "U.S. House", S: "Senate", L: "State legislature", G: "Governor" } as const;
+const TYPE_NAME = { P: "President", H: "U.S. House", S: "Senate", L: "State legislature", G: "Governor", X: "Other statewide offices" } as const;
 
 function WeightCharts() {
-  const types = (["P", "H", "S", "L", "G"] as const).map((t) => ({ label: TYPE_NAME[t], value: G.RACE_TYPE_WEIGHTS[t] })).sort((a, b) => b.value - a.value);
-  const midTotal = (["H", "S", "L", "G"] as const).reduce((a, t) => a + G.RACE_TYPE_WEIGHTS_MIDTERM[t], 0);
-  const mid = (["H", "L", "S", "G"] as const).map((t) => ({ label: TYPE_NAME[t], value: G.RACE_TYPE_WEIGHTS_MIDTERM[t] / midTotal })).sort((a, b) => b.value - a.value);
+  // Shares when every office is on the ballot; the other statewide offices at their full weight (a state with many such races).
+  const presTotal = (["P", "H", "S", "L", "G", "X"] as const).reduce((a, t) => a + G.RACE_TYPE_WEIGHTS[t], 0);
+  const types = (["P", "H", "S", "L", "G", "X"] as const).map((t) => ({ label: TYPE_NAME[t], value: G.RACE_TYPE_WEIGHTS[t] / presTotal })).sort((a, b) => b.value - a.value);
+  const midTotal = (["H", "S", "L", "G", "X"] as const).reduce((a, t) => a + G.RACE_TYPE_WEIGHTS_MIDTERM[t], 0);
+  const mid = (["H", "L", "S", "G", "X"] as const).map((t) => ({ label: TYPE_NAME[t], value: G.RACE_TYPE_WEIGHTS_MIDTERM[t] / midTotal })).sort((a, b) => b.value - a.value);
   const years = [...G.YEARS].sort((a, b) => b - a).filter((y) => y % 2 === 0);
   const top = G.YEAR_WEIGHTS[years[0]];
   return (
@@ -61,11 +63,11 @@ export function StateTplPublic() {
         intro="A single election result says as much about that year's candidates and national mood as it does about the state. TPL uses many results at once and takes those things out.">
         <Steps items={[
           { title: `Collect every race since ${G.YEARS[0]}`, figure: fit.rowsUsed.toLocaleString(), figureLabel: "races in the fit",
-            body: <>President, Senate, governor, U.S. House and the state legislature, including odd-year elections. A race counts only if a real Republican faced a real Democrat. A special election counts only when it was held with a regular November election; one held at another time of year, such as Alabama&rsquo;s December 2017 Senate race, is shown on the site but left out. Where one party had no candidate, the race is filled in from the area&rsquo;s presidential vote instead of being counted as a 100-point blowout. A state legislative seat with no contest, or not on the ballot that year, is filled in the same way and then moved by how far that chamber&rsquo;s contested seats ran from their own presidential vote, so each chamber is measured with every seat counted.</> },
+            body: <>President, Senate, governor, U.S. House and the state legislature, including odd-year elections. A race counts only if a real Republican faced a real Democrat. A special election counts only when it was held with a regular November election; one held at another time of year, such as Alabama&rsquo;s December 2017 Senate race, is shown on the site but left out. Where one party had no candidate, the race is filled in from the area&rsquo;s presidential vote instead of being counted as a 100-point blowout. A state legislative seat with no contest, or not on the ballot that year, is filled in the same way and then moved by how far that chamber&rsquo;s contested seats ran from their own presidential vote, so each chamber is measured with every seat counted. A state&rsquo;s other statewide offices, such as attorney general, secretary of state and treasurer, are counted too: the races of one year are averaged into a single reading, which counts for more the more races are behind it.</> },
           { title: "Take out what isn't about the place",
             body: <>Each result has three things removed: the national mood that year (one number for the whole country), the advantage of an incumbent on the ballot, and any unusual fundraising gap. What&rsquo;s left is how the place itself voted. A year that favored neither party is defined as one where the national vote for the U.S. House would be tied if every seat had a candidate from both parties.</> },
           { title: "Average across offices and years",
-            body: <>In a presidential year the presidential race counts most, because every voter sees the same two candidates. A midterm has no such race, so the U.S. House and the state legislature, where every part of the state votes, carry most of that year. Recent years count more than older ones, and each year back counts {Math.round((G.YEAR_WEIGHTS[2024] / G.YEAR_WEIGHTS[2025]) * 100)}% as much as the year after it.</> },
+            body: <>In a presidential year the presidential race counts most, because every voter sees the same two candidates. A midterm has no such race, so the U.S. House and the state legislature, where every part of the state votes, carry most of that year, together with the state&rsquo;s other statewide offices where it elects them. Recent years count more than older ones, and each year back counts {Math.round((G.YEAR_WEIGHTS[2024] / G.YEAR_WEIGHTS[2025]) * 100)}% as much as the year after it.</> },
           { title: "Turn down the outliers",
             body: <>A candidate who runs far from the state&rsquo;s usual result, like Joe Manchin in West Virginia or Phil Scott in Vermont, would otherwise drag the lean. Their races count for less, so the lean describes the state rather than one politician. Their personal strength shows up in <A href="/methodology/war">WAR</A> instead.</> },
         ]} />
@@ -137,7 +139,7 @@ export function CountyTplPublic() {
   return (
     <>
       <Chapter id="overview" kicker="True Partisan Lean · Counties" title="The same lean, county by county"
-        intro="County TPL runs the state recipe on each county's share of the same statewide races: president, Senate and governor, plus the county's House vote. Because the code is shared, a change to the state model changes every county with it. It appears on each county page and does not feed the forecast directly.">
+        intro="County TPL runs the state recipe on each county's share of the same races: president, Senate, governor and the down-ballot statewide offices, plus the county's House and state legislative vote. Because the code is shared, a change to the state model changes every county with it. It appears on each county page and does not feed the forecast directly.">
         <KeyFigures items={[
           { value: <Margin v={franklin} />, label: "Franklin County, Ohio (Columbus)" },
           { value: <Margin v={ohio} />, label: "Ohio as a whole" },
@@ -148,7 +150,9 @@ export function CountyTplPublic() {
         <QA items={[
           { q: "Statewide races", a: "The same race in every county, so the incumbent and the money are the state race's. Only the margin is the county's own." },
           { q: "House races", a: "A county often sits in more than one district, so its House vote mixes several races. Each race's incumbent advantage and money gap are taken out for its share of the county's votes, and a year where one party ran no one in the county is filled in from its presidential vote." },
-          { q: "Outliers", a: "A county far from its state's lean is not an outlier; it's just a different place. Only a House year that runs far from the county's own statewide results is turned down, since a popular local member can carry a county their party usually loses." },
+          { q: "State legislative races", a: "Since December 20, 2026, as in the state lean: every state House and Senate seat in the county, from the precinct results, as one row a year. A seat's incumbent advantage and money gap are taken out for its share of the county's votes; a seat where one party ran no one is estimated from its presidential vote plus how far the state's contested seats ran from theirs that year." },
+          { q: "Other statewide offices", a: "Since December 20, 2026, as in the state lean: the year's races for attorney general, secretary of state, treasurer and the like, each at the county's own margin with the incumbent's advantage taken out, averaged into one row. In a test, these two rows brought the county leans closer to how each county actually voted in the other races that year; predicting later years, the legislative row helped a little and the statewide row cost a little." },
+          { q: "Outliers", a: "A county far from its state's lean is not an outlier; it's just a different place. Only a House or state legislative year that runs far from the county's own statewide results is turned down, since a popular local member can carry a county their party usually loses." },
           { q: "Does it include 2026?", a: "Yes, since November 25, on the votes counted so far in each county. Two counties whose 2026 votes are not yet published by county have no 2026 figures." },
           { q: "Missing places", a: "Alaska reports no county results, so it has no county leans." },
         ]} />

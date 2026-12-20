@@ -27,11 +27,20 @@ data-entry/precincts/raw/medsl/{year}/by_state/{ST}.parquet (columns as in split
   OH 2026             county boards' official canvass exports, one file per county (ohio_2026); no statewide file yet
   LA 2019 2023        Secretary of State results service, one JSON per race and parish (fetch_louisiana.py)
 
+  2012–2015 legislature gaps (docs/LEG_2012_2015_SOURCES.md), written as {ST}.official.parquet and built with
+  build_results_medsl.py {year} {ST} --variant official --only SLDU,SLDL (the third-party inputs stay as they are):
+  OK 2014             the same State Election Board precinct export as 2026, downloaded by hand → raw/official/ok/2014/
+  GA 2014             Secretary of State precinct zip (sos.ga.gov historical results, downloaded by hand): one Clarity
+                      detail.xml per county → raw/official/ga/2014/ (georgia_clarity)
+  AZ 2012 2014        Secretary of State county result files (apps.azsos.gov/results/{year}/general/, downloaded by
+                      hand) → raw/official/az/{year}/; five vendor layouts (arizona_counties)
+
   python3 scripts/precincts/split_official.py VA 2023
 """
 from __future__ import annotations
 
 import csv
+import json
 import re
 import sys
 from pathlib import Path
@@ -43,10 +52,10 @@ RAW = ROOT / "data-entry" / "precincts" / "raw"
 COLS = ["county", "jurisdiction", "precinct", "office", "district", "candidate", "party", "writein", "mode", "votes"]
 
 
-def write(st: str, year: int, df: pd.DataFrame, append: bool = False) -> None:
+def write(st: str, year: int, df: pd.DataFrame, append: bool = False, variant: str = "") -> None:
     dest = RAW / "medsl" / str(year) / "by_state"
     dest.mkdir(parents=True, exist_ok=True)
-    path = dest / f"{st}.parquet"
+    path = dest / (f"{st}.{variant}.parquet" if variant else f"{st}.parquet")
     df = df[COLS].copy()
     df["votes"] = pd.to_numeric(df["votes"], errors="coerce").fillna(0).round().astype("int64")
     df["writein"] = df["writein"].astype(bool)
@@ -533,6 +542,2239 @@ def wisconsin_2026() -> None:
     print("WI 2026", len(df), df.groupby("office")["votes"].sum().to_dict(), df["party"].value_counts().to_dict())
     print("sheets whose rows do not add to the office total:", bad or "none")
     write("WI", 2026, df)
+
+
+def county_fips(st: str) -> dict[str, str]:
+    """County name (letters only, lower case, without "county") → FIPS, from data/county_template.csv."""
+    out = {}
+    with open(ROOT / "data" / "county_template.csv", newline="") as fh:
+        for r in csv.DictReader(fh):
+            if r["state"] == st:
+                out[re.sub(r"[^a-z]", "", r["county_name"].lower().replace(" county", ""))] = r["county_id"].zfill(5)
+    return out
+
+
+def legislature_only(df: pd.DataFrame) -> pd.DataFrame:
+    return df[df["office"].isin(["SLDU", "SLDL"])].copy()
+
+
+def oklahoma_2014(year: int = 2014) -> None:
+    """State Election Board precinct export for 2014-11-04 (the layout oklahoma_2026 reads) → raw/official/ok/2014/
+    20141104_PrecinctResults.csv; for 2012, 12gen_prec_csv.zip (ok.gov via Wayback) → raw/official/ok/2012/
+    ok_results_prec.csv, the same columns with the precinct in "precinct_code". Legislature only. An unexpired-term race counts only for a seat with no regular
+    race that year (Senate 5 in 2014), as the site's results do."""
+    name = "20141104_PrecinctResults.csv" if year == 2014 else "ok_results_prec.csv"
+    d = pd.read_csv(RAW / "official" / "ok" / str(year) / name, dtype=str, na_filter=False, index_col=False)
+    d.columns = [c.strip() for c in d.columns]
+    if "precinct" not in d.columns:
+        d["precinct"] = d["precinct_code"]
+    races = {re.sub(r"\s+", " ", r).strip() for r in d["race_description"]}
+    rows = []
+    for pct, race, cand, party, votes in zip(d["precinct"], d["race_description"], d["cand_name"], d["cand_party"], d["cand_tot_votes"]):
+        race = re.sub(r"\s+", " ", race).strip()
+        m = re.fullmatch(r"FOR STATE (SENATOR|REPRESENTATIVE) DISTRICT (\d+)( \(UNEXPIRED TERM\))?", race)
+        if not m or (m.group(3) and race.replace(" (UNEXPIRED TERM)", "") in races):
+            continue
+        pct = pct.strip().zfill(6)
+        rows.append((f"40{2 * int(pct[:2]) - 1:03d}", f"COUNTY {pct[:2]}", pct, "SLDU" if m.group(1) == "SENATOR" else "SLDL", m.group(2).lstrip("0"),
+                     re.sub(r"\s+", " ", cand).strip().upper(), PARTY_WORD.get(party.strip(), party.strip()), False, "TOTAL", votes))
+    df = pd.DataFrame(rows, columns=COLS)
+    print("OK", year, len(df), df.assign(v=pd.to_numeric(df["votes"])).groupby("office")["v"].sum().to_dict())
+    write("OK", year, df, variant="official")
+
+
+def georgia_clarity(year: int) -> None:
+    """Secretary of State historical precinct zip (sos.ga.gov/page/historical-elections-results; for 2014
+    november_4_2014_-_general_election.zip, downloaded by hand, unzipped in place) → raw/official/ga/{year}/
+    */detail/xml/{County}_*-detailxml.zip, one Clarity detail.xml per county. Every vote type (election day,
+    absentee by mail, advance in person, provisional) is reported by precinct, so they are summed. The party is
+    the letter after the name ("TOMMIE A. WILLIAMS (I)R", "JOHN DOE (D)"); "(I)" marks the incumbent."""
+    import xml.etree.ElementTree as ET
+    import zipfile
+    fips = county_fips("GA")
+    rows = []
+    files = sorted((RAW / "official" / "ga" / str(year)).glob("*/detail/xml/*-detailxml.zip"))
+    for path in files:
+        root = ET.fromstring(zipfile.ZipFile(path).read("detail.xml"))
+        county = root.findtext("Region").strip()
+        for c in root.iter("Contest"):
+            m = re.fullmatch(r"State (Senator|Representative), District (\d+)", re.sub(r"\s+", " ", c.get("text")).strip())
+            if not m:
+                continue
+            office = "SLDU" if m.group(1) == "Senator" else "SLDL"
+            for ch in c.iter("Choice"):
+                text = re.sub(r"\s+", " ", ch.get("text")).strip().upper().replace("(I)", " ").strip()
+                pm = re.search(r"\s*\(?(IND|LIB|DEM|REP|[DRLIGC])\)?$", text)
+                party, cand = (pm.group(1), text[:pm.start()].strip()) if pm else ("", text)
+                for vt in ch.iter("VoteType"):
+                    for pr in vt.iter("Precinct"):
+                        rows.append((fips[re.sub(r"[^a-z]", "", county.lower())], county.upper(), re.sub(r"\s+", " ", pr.get("name")).strip().upper(), office, m.group(2),
+                                     cand, PARTY_WORD.get(party, party), "WRITE" in cand, "TOTAL", int(pr.get("votes") or 0)))
+    df = pd.DataFrame(rows, columns=COLS).groupby(COLS[:-1], as_index=False)["votes"].sum()
+    print("GA", year, len(files), "counties", len(df), df.groupby(["office", "party"])["votes"].sum().to_dict())
+    write("GA", year, df, variant="official")
+
+
+AZ_PARTY = {"REP": "REPUBLICAN", "DEM": "DEMOCRAT", "LBT": "LIBERTARIAN", "LIB": "LIBERTARIAN", "GRN": "GREEN", "AEL": "AMERICANS ELECT"}
+
+
+def _az_contest(title: str):
+    """An Arizona contest title → (office, district) for the legislature, else None. "STATE REP. - DIST. 10 (ELECT 2)",
+    "State Senator Dst 20", "STATE REPRESENTATIVE - DISTRICT NO. 1", "State Senator Dist. 4"."""
+    t = re.sub(r"\s+", " ", title).strip().upper()
+    m = re.match(r"STATE (SEN|REP)[A-Z.]*\s*[-–]?\s*(?:DIST(?:RICT)?\.?|DST\.?)\s*(?:NO\.?)?\s*(\d+)\b", t)
+    if not m or "UNEXPIRED" in t:
+        return None
+    return ("SLDU" if m.group(1) == "SEN" else "SLDL", str(int(m.group(2))))
+
+
+def _az_name_party(cand: str) -> tuple[str, str]:
+    """Maricopa writes "REP - YEE, KIMBERLY"; other layouts carry the party elsewhere or not at all."""
+    m = re.match(r"^([A-Z]{3}) - (.*)$", cand.strip().upper())
+    return (m.group(2).strip(), AZ_PARTY.get(m.group(1), m.group(1))) if m else (cand.strip().upper(), "")
+
+
+def arizona_counties(year: int) -> None:
+    """Secretary of State county result files (apps.azsos.gov/results/{year}/general/, downloaded by hand) →
+    raw/official/az/{year}/. Layouts (the "File Formats for County Results" note beside them, plus two it omits):
+      Diebold / Premier CSV (most counties): precinct id, precinct, race id, race, candidate id, candidate, count;
+        ids 999996–999999 are statistics, precinct 999999 the county total. No party: left blank, the builder
+        takes it from the site's own results by surname.
+      Maricopa (Sequoia export; 2012 comma-, 2014 tab-separated): PRECINCT_NAME, CANDIDATE_FULL_NAME ("REP - NAME"),
+        CONTEST_FULL_NAME, TOTAL.
+      ES&S fixed width (Cochise, Graham; Pinal 2014): contest(4) candidate(3) precinct(4), then a block of 6-digit
+        counts whose first is the total (its width differs by file: found as the leading digits common to the
+        file), then party(3) district type(3) district(4) title(56) candidate(38) precinct name(30).
+      Santa Cruz 2014: one row per precinct, contest, candidate and vote type (Polling, Early, Provisional), summed.
+      Yavapai 2014 (Unisyn): RecordType 1 rows, vote types E P C A summed (sum = the certified county total)."""
+    fips = county_fips("AZ")
+    rows: list[tuple] = []
+
+    def add(county: str, precinct: str, title: str, cand: str, party: str, votes) -> None:
+        oc = _az_contest(title)
+        if not oc:
+            return
+        name, p2 = _az_name_party(cand)
+        if not name or re.sub(r"[^A-Z]", "", name) in ("OVERVOTE", "UNDERVOTE", "OVERVOTES", "UNDERVOTES", "TOTALVOTES", "TIMESCOUNTED", "REGISTEREDVOTERS", "BLANKVOTES") \
+                or name.startswith("NUMBER OF"):
+            return
+        rows.append((fips[re.sub(r"[^a-z]", "", county.lower())], county.upper(), re.sub(r"\s+", " ", precinct).strip().upper(), oc[0], oc[1],
+                     name, party or p2, "WRITE" in name, "TOTAL", int(float(votes or 0))))
+
+    for path in sorted((RAW / "official" / "az" / str(year)).iterdir()):
+        if path.name.startswith(("!", ".")):
+            continue
+        county = re.sub(r"(?<=[a-z])(?=[A-Z])", " ", path.stem)  # "LaPaz" → "La Paz"
+        text = path.read_bytes().decode("latin-1")
+        lines = [ln for ln in text.splitlines() if ln.strip()]
+        first = lines[0]
+        if first.startswith("PRECINCT_NAME"):
+            sep = "\t" if "\t" in first else ","
+            for r in csv.DictReader(lines, delimiter=sep):
+                add(county, r["PRECINCT_NAME"], r["CONTEST_FULL_NAME"], r["CANDIDATE_FULL_NAME"], "", r["TOTAL"])
+        elif first.startswith("#"):
+            for r in csv.reader(ln for ln in lines if not ln.startswith("#")):
+                if r[0] == "1":
+                    add(county, r[2], r[6], r[7], AZ_PARTY.get((r[8] or "").split(" ")[0][:3].upper(), ""), r[10])
+        elif first.startswith('""') or first.startswith('"",'):
+            for r in csv.reader(lines):
+                if len(r) < 23 or not r[13].strip().lstrip("-").isdigit() or int(r[13]) >= 999990:
+                    continue
+                add(county, r[2], r[5], r[14], AZ_PARTY.get(r[17].strip().upper(), ""), r[22])
+        elif re.match(r"^\d{15}", first):
+            lead = [len(re.match(r"\d*", ln).group(0)) for ln in lines]
+            width = max(set(lead), key=lead.count)
+            for ln in lines:
+                if len(ln) < width + 104:
+                    continue
+                cnt, rest = ln[11:width], ln[width:]
+                title, cand, pname = rest[10:66], rest[66:104], rest[104:134]
+                if not _az_contest(title) or not cnt[:6].isdigit():
+                    continue
+                add(county, pname, title, cand, AZ_PARTY.get(rest[0:3].strip(), ""), int(cnt[:6]))
+        else:
+            for r in csv.reader(lines, skipinitialspace=True):
+                if len(r) < 7 or r[0].strip() == "999999" or not r[4].strip().isdigit() or int(r[4]) >= 999990:
+                    continue
+                add(county, r[1], r[3], r[5], "", r[6])
+    df = pd.DataFrame(rows, columns=COLS).groupby(COLS[:-1], as_index=False)["votes"].sum()
+    print("AZ", year, len(df), df.groupby(["county", "office"])["votes"].sum().unstack().to_string())
+    write("AZ", year, df, variant="official")
+
+
+def kansas_2012() -> None:
+    """Secretary of State 2012 general, Kansas House and Senate by precinct (sos.ks.gov/elections/12elec/
+    2012_general_ks_{house,senate}_official_results.xlsx) → raw/official/ks/2012/. The first sheet is one long table
+    (COUNTY, PRECINCT, RACE, DISTRICT, FIRST/MIDDLE/LAST, PARTY, VOTES; the CANDIDATE column is a formula), with a
+    few counties' ADVANCE / PROVISIONAL lines as their own precincts. Johnson, Sedgwick and Shawnee have sheets of
+    their own: Johnson wide (a district header over vote/percent column pairs, candidate names over up to two rows
+    with "(R)"/"(D)", one row per precinct, "-" for a precinct outside the district), Sedgwick and Shawnee in
+    blocks (district header, candidate surnames, party row, precincts, TOTALS). Block headers that are wrong in the
+    file are set by the block's order (Sedgwick Senate: 16, 25, 26, …, 31, 32; Shawnee Senate: 18, 19, 20). The
+    Sedgwick House sheet stops at district 92."""
+    import openpyxl
+    fips = county_fips("KS")
+    rows: list[tuple] = []
+    party_word = {"R": "REPUBLICAN", "D": "DEMOCRAT", "L": "LIBERTARIAN"}
+    fixed = {("senate", "SEDGWICK"): ["16", "25", "26", "27", "28", "29", "30", "31", "32"], ("senate", "SHAWNEE"): ["18", "19", "20"]}
+    for chamber, office in (("house", "SLDL"), ("senate", "SLDU")):
+        wb = openpyxl.load_workbook(RAW / "official" / "ks" / "2012" / f"ks_2012_general_ks_{chamber}_official_results.xlsx", read_only=True, data_only=False)
+        sheets = wb.sheetnames
+        for r in list(wb[sheets[0]].iter_rows(values_only=True))[1:]:
+            if not r[0] or r[3] is None or r[10] is None:
+                continue
+            name = " ".join(str(x).strip() for x in (r[5], r[6], r[7], r[8]) if x and str(x).strip())
+            rows.append((fips[re.sub(r"[^a-z]", "", str(r[0]).lower())], str(r[0]).upper(), str(r[1]).strip().upper(), office, str(int(r[3])),
+                         name.upper(), str(r[9] or "").upper().replace("DEMOCRATIC", "DEMOCRAT"), False, "TOTAL", r[10]))
+        for sheet in sheets[1:]:
+            county = re.match(r"[A-Z]+", sheet).group(0)
+            grid = [list(r) for r in wb[sheet].iter_rows(values_only=True)]
+            if county == "JOHNSON":
+                hdr = grid[0]
+                dist = ""
+                cols = []
+                for j in range(1, len(hdr)):
+                    if hdr[j] and re.search(r"\d+", str(hdr[j])):
+                        dist = re.search(r"(\d+)", str(hdr[j])).group(1)
+                    name = " ".join(str(grid[k][j]).strip() for k in (1, 2) if grid[k][j])
+                    if dist and name:
+                        pm = re.search(r"\(([RDL])\)", name)
+                        cols.append((j, dist, re.sub(r"\s*\([A-Z]+\)", "", name).strip().upper(), party_word.get(pm.group(1), "") if pm else ""))
+                for r in grid[5:]:
+                    pname = str(r[0] or "").strip()
+                    if pname.upper() == "TOTAL":  # the precincts end here; a roll-up by city and totals again follow
+                        break
+                    if not pname or pname.upper() == "JURISDICTION WIDE":
+                        continue
+                    for j, dist, name, party in cols:
+                        v = r[j] if j < len(r) else None
+                        if isinstance(v, (int, float)):
+                            rows.append((fips["johnson"], "JOHNSON", pname.upper(), office, dist, name, party, False, "TOTAL", v))
+            else:
+                order = iter(fixed.get((chamber, county), []))
+                i = 0
+                while i < len(grid):
+                    r = grid[i]
+                    if r[1] and isinstance(r[1], str) and not r[1].startswith("=") and i + 1 < len(grid) and grid[i + 1][1] and str(grid[i + 1][1]).isupper() and str(grid[i + 1][1]) in ("REPUBLICAN", "DEMOCRATIC", "LIBERTARIAN"):
+                        if (chamber, county) in fixed:
+                            dist = next(order)
+                        else:
+                            dist = str(int(re.search(r"(\d+)", str(r[0])).group(1)))
+                        cands = [(j, str(r[j]).strip().upper(), str(grid[i + 1][j]).upper().replace("DEMOCRATIC", "DEMOCRAT")) for j in range(1, len(r)) if r[j]]
+                        i += 2
+                        while i < len(grid) and not (grid[i][0] and str(grid[i][0]).upper().startswith("TOTAL")):
+                            g = grid[i]
+                            if g[0] and not (g[1] and isinstance(g[1], str) and i + 1 < len(grid) and grid[i + 1][1] in ("REPUBLICAN", "DEMOCRATIC", "LIBERTARIAN")):
+                                for j, name, party in cands:
+                                    if j < len(g) and isinstance(g[j], (int, float)):
+                                        rows.append((fips[county.lower()], county, str(g[0]).strip().upper(), office, dist, name, party, False, "TOTAL", g[j]))
+                            elif g[0]:
+                                break
+                            i += 1
+                        continue
+                    i += 1
+    df = pd.DataFrame(rows, columns=COLS).groupby(COLS[:-1], as_index=False)["votes"].sum()
+    print("KS 2012", len(df), df.groupby(["office", "party"])["votes"].sum().to_dict())
+    write("KS", 2012, df, variant="official")
+
+
+MD_COUNTIES = ["Allegany", "Anne Arundel", "Baltimore City", "Baltimore County", "Calvert", "Caroline", "Carroll", "Cecil", "Charles",
+               "Dorchester", "Frederick", "Garrett", "Harford", "Howard", "Kent", "Montgomery", "Prince George's", "Queen Anne's",
+               "St. Mary's", "Somerset", "Talbot", "Washington", "Wicomico", "Worcester"]
+
+
+def maryland_2014() -> None:
+    """State Board of Elections 2014 general (elections.maryland.gov/elections/archive/2014/election_data/) →
+    raw/official/md/2014/. All_By_Precinct_2014_General.csv holds election-night votes only, by county code
+    (01–24, the Board's order), election district and precinct ("03-00", as MEDSL writes later years). Early,
+    absentee, provisional and second-absentee votes are only in {County}_County_2014_General.csv, per candidate
+    and office district: they enter as one "COUNTY FLOATING" line per county, which the builder spreads over the
+    district's precincts. House of Delegates sub-districts keep their letter ("001C")."""
+    fips = {}
+    with open(ROOT / "data" / "county_template.csv", newline="") as fh:
+        for r in csv.DictReader(fh):
+            if r["state"] == "MD":
+                fips[r["county_name"].replace(" County", "") if r["county_name"] != "Baltimore County" else "Baltimore County"] = r["county_id"].zfill(5)
+    fips["Baltimore City"] = "24510"
+    fips.setdefault("Baltimore County", "24005")
+    def code(name: str) -> str:
+        key = {"Baltimore County": "Baltimore County"}.get(name, name)
+        hit = fips.get(key) or next(v for k, v in fips.items() if re.sub(r"[^a-z]", "", k.lower()) == re.sub(r"[^a-z]", "", key.lower()))
+        return hit
+    def office_of(name: str):
+        return {"House of Delegates": "SLDL", "State Senator": "SLDU"}.get(name.strip())
+    def dist_of(x: str) -> str:
+        m = re.fullmatch(r"0*(\d+)([A-Z]?)", x.strip())
+        return f"{int(m.group(1)):03d}{m.group(2)}" if m else x.strip()
+    base = RAW / "official" / "md" / "2014"
+    rows: list[tuple] = []
+    d = pd.read_csv(base / "All_By_Precinct_2014_General.csv", dtype=str, na_filter=False, encoding="latin-1")
+    for c, ed, ep, cand, party, off, dist, wi, v in zip(d["County"], d["Election District"], d["Election Precinct"], d["Candidate Name"], d["Party"],
+                                                     d["Office Name"], d["Office District"], d["Write-In?"], d["Election Night Votes"]):
+        o = office_of(off)
+        if not o:
+            continue
+        name = MD_COUNTIES[int(c) - 1]
+        rows.append((code(name), name.upper(), f"{int(ed):02d}-{int(ep):02d}", o, dist_of(dist), cand.strip().upper(), party.strip().upper(), wi.strip() == "Y", "ELECTION DAY", v or 0))
+    for name in MD_COUNTIES:
+        f = base / (re.sub(r"[ ']", "_", name).replace("Prince_George_s", "Prince_Georges").replace("Queen_Anne_s", "Queen_Annes").replace("St._Mary_s", "St._Marys").replace("Baltimore_County", "Baltimore") + "_County_2014_General.csv")
+        if name == "Baltimore City":
+            f = base / "Baltimore_City_County_2014_General.csv"
+        c = pd.read_csv(f, dtype=str, na_filter=False, encoding="latin-1")
+        for cand, party, off, dist, wi, *v in zip(c["Candidate Name"], c["Party"], c["Office Name"], c["Office District"], c["Write-In?"],
+                                                   c["Early Votes"], c["Absentees Votes"], c["Provisional Votes"], c["2nd Absentees Votes"]):
+            o = office_of(off)
+            if not o:
+                continue
+            for mode, x in zip(("EARLY", "ABSENTEE", "PROVISIONAL", "ABSENTEE 2"), v):
+                if x and x != "0":
+                    rows.append((code(name), name.upper(), "COUNTY FLOATING", o, dist_of(dist), cand.strip().upper(), party.strip().upper(), wi.strip() == "Y", mode, x))
+    party = {"DEM": "DEMOCRAT", "REP": "REPUBLICAN", "LIB": "LIBERTARIAN", "GRN": "GREEN"}
+    df = pd.DataFrame(rows, columns=COLS)
+    df["votes"] = df["votes"].map(lambda x: x if str(x).strip().isdigit() else 0)  # "#NULL#" in a few precinct cells
+    df["party"] = df["party"].map(lambda p: party.get(p, p))
+    print("MD 2014", len(df), df.assign(v=pd.to_numeric(df["votes"])).groupby(["office", "mode"])["v"].sum().to_dict())
+    write("MD", 2014, df, variant="official")
+
+
+# Candidates whose surname the builder cannot place by party from the site's results (shared with another
+# candidate in the state, or a third party sharing a major-party surname); parties from the 2012 canvass.
+NV_PARTY = {(2012, "JUSTIN JONES"): "DEMOCRAT", (2012, "MARI NAKASHIMA ST. MARTIN"): "REPUBLICAN",
+            (2012, "JONATHAN J. HANSEN"): "INDEPENDENT AMERICAN"}
+
+
+def nevada(year: int) -> None:
+    """Secretary of State precinct-level results CSV (nvsos.gov "Precinct-Level Results", 2012 document 3660, 2014
+    document 3651; the live site refuses scripts, the Wayback copies are used) → raw/official/nv/{year}/precinct.csv.
+    Columns Jurisdiction, Precinct, Contest, Selection, Votes after three note lines. A precinct whose turnout in a
+    race is 1–9 shows "*" (Nevada law): read as 0, so sums fall a little short of the canvass. No party: the
+    builder takes it from the site's results by surname."""
+    fips = county_fips("NV")
+    d = pd.read_csv(RAW / "official" / "nv" / str(year) / "precinct.csv", skiprows=3, dtype=str, na_filter=False, encoding="latin-1")
+    rows = []
+    for j, pct, contest, sel, v in zip(d["Jurisdiction"], d["Precinct"], d["Contest"], d["Selection"], d["Votes"]):
+        m = re.fullmatch(r"State (Senate|Assembly), District\s+(\d+)", re.sub(r"\s+", " ", contest).strip())
+        if not m:
+            continue
+        name = re.sub(r"\s+", " ", sel).strip().upper()
+        if "," in name:
+            last, first = [x.strip() for x in name.split(",", 1)]
+            name = f"{first} {last}"
+        rows.append((fips[re.sub(r"[^a-z]", "", j.lower())], j.upper(), pct.strip().upper(), "SLDU" if m.group(1) == "Senate" else "SLDL", m.group(2),
+                     name, NV_PARTY.get((year, name), ""), False, "TOTAL", 0 if v.strip() in ("*", "") else v))
+    df = pd.DataFrame(rows, columns=COLS)
+    print("NV", year, len(df), df.assign(v=pd.to_numeric(df["votes"])).groupby("office")["v"].sum().to_dict(), "masked", int((d["Votes"].str.strip() == "*").sum()))
+    write("NV", year, df, variant="official")
+
+
+def new_mexico(year: int) -> None:
+    """Secretary of State ElectionStats archive (nm.elstats.civera.com, bulk download_search.csv for the 2012
+    elections) → raw/official/nm/2012/2012_all.csv. One row per candidate, division and vote channel (Regular,
+    Absentee, Early - Absentee); channels are summed. Precinct divisions only (the county rows repeat them);
+    the primary and the "Total Votes/Ballots Cast" rows are left out. "*" (masked small count) reads as 0."""
+    fips = county_fips("NM")
+    fips.setdefault("donaana", next(v for k, v in fips.items() if k.startswith("do")))
+    d = pd.read_csv(RAW / "official" / "nm" / str(year) / f"{year}_all.csv", dtype=str, na_filter=False, low_memory=False)
+    # A few precinct rows carry no county; the same division id has one in other contests.
+    known = d[d["hierarchy_division_name_1"] != ""].drop_duplicates("division_id").set_index("division_id")["hierarchy_division_name_1"]
+    blank = d["hierarchy_division_name_1"] == ""
+    d.loc[blank, "hierarchy_division_name_1"] = d.loc[blank, "division_id"].map(known).fillna("")
+    d = d[(d["election_type"] == "General") & (d["division_type"] == "Precinct")
+          & d["office_name"].isin(["State Senate", "State Representative"]) & ~d["candidate_name"].str.startswith("Total ")]
+    rows = []
+    for o, dist, cand, party, county, pct, v in zip(d["office_name"], d["district_name"], d["candidate_name"], d["candidate_party_name"],
+                                                     d["hierarchy_division_name_1"], d["division_name"], d["votes"]):
+        rows.append((fips[re.sub(r"[^a-z]", "", county.lower())], county.upper(), pct.strip().zfill(3), "SLDU" if o == "State Senate" else "SLDL",
+                     dist, re.sub(r"\s+", " ", cand).strip().upper(), party.upper(), False, "TOTAL", 0 if v.strip() in ("*", "") else v))
+    df = pd.DataFrame(rows, columns=COLS)
+    df = df.assign(votes=pd.to_numeric(df["votes"])).groupby(COLS[:-1], as_index=False)["votes"].sum()
+    print("NM", year, len(df), df.groupby("office")["votes"].sum().to_dict())
+    write("NM", year, df, variant="official")
+
+
+def west_virginia_2012(year: int = 2012) -> None:
+    """Secretary of State results archive, one CSV per county (apps.sos.wv.gov/elections/results/readfile.aspx?eid=13
+    &countyId=1..55&format=csv) → raw/official/wv/2012/c{n}.csv. One row per candidate and precinct, absentee and
+    early votes inside the precinct rows. House of Delegates districts elect up to seven members; every candidate
+    is a row. 2014: eid=21, saved as raw/official/wv/2014/wv2014_c{n}.csv, same columns."""
+    import glob
+    fips = county_fips("WV")
+    party = {"D": "DEMOCRAT", "R": "REPUBLICAN", "M": "MOUNTAIN", "C": "CONSTITUTION", "L": "LIBERTARIAN"}
+    rows = []
+    for f in sorted(glob.glob(str(RAW / "official" / "wv" / str(year) / "*c*.csv"))):
+        d = pd.read_csv(f, dtype=str, na_filter=False)
+        d = d[d["OfficeDescription"].isin(["House of Delegates", "State Senate"])]
+        for c, pct, name, pc, pn, o, dist, v in zip(d["CountyName"], d["Precinct"], d["Name"], d["PartyCode"], d["PartyName"],
+                                                    d["OfficeDescription"], d["District"], d["Votes"]):
+            rows.append((fips[re.sub(r"[^a-z]", "", c.lower())], c.upper(), pct.strip().upper(), "SLDU" if o == "State Senate" else "SLDL", dist,
+                         re.sub(r"\s+", " ", name).strip().upper(), party.get(pc, pn.upper()), False, "TOTAL", int(v or 0)))
+    df = pd.DataFrame(rows, columns=COLS)
+    print("WV", year, len(df), df.groupby("office")["votes"].sum().to_dict())
+    write("WV", year, df, variant="official")
+
+
+def iowa_2014() -> None:
+    """Secretary of State county result workbooks (sos.iowa.gov/elections/results/xls/2014/general/{County}.xlsx; the
+    live site refuses scripts, Wayback 2015-04 copies) → raw/official/ia/2014/{County}.xlsx. One wide sheet:
+    RaceTitle, CandidateName, PoliticalPartyName, then "{County}-{Precinct} Absentee|Polling|Total" per precinct and
+    a county total last. Contests "State Senator Dist. 15", "State Rep. Dist. 30". The Total columns are read; a
+    write-in row has a blank party."""
+    import glob
+    fips = county_fips("IA")
+    pw = {"Republican Party": "REPUBLICAN", "Democratic Party": "DEMOCRAT", "Libertarian Party": "LIBERTARIAN"}
+    rows = []
+    files = sorted(glob.glob(str(RAW / "official" / "ia" / "2014" / "*.xlsx")))
+    for f in files:
+        county = Path(f).stem.replace("_", " ")
+        if county.lower() == "statewide":
+            continue
+        g = pd.read_excel(f, sheet_name=0, header=None, dtype=str).fillna("")
+        head = [str(x).strip() for x in g.iloc[0].tolist()]
+        cols = [(j, re.sub(r"\s+Total$", "", h)) for j, h in enumerate(head) if h.endswith(" Total") and "-" in h]
+        for i in range(1, len(g)):
+            row = [str(x).strip() for x in g.iloc[i].tolist()]
+            m = re.fullmatch(r"State (Senator|Rep\.) Dist\. (\d+)", re.sub(r"\s+", " ", row[0]))
+            if not m:
+                continue
+            cand = re.sub(r"\s+", " ", row[1]).upper()
+            wi = cand.startswith("WRITE") or not row[2]
+            for j, pct in cols:
+                v = int(float(row[j] or 0))
+                rows.append((fips[re.sub(r"[^a-z]", "", county.lower())], county.upper(), pct.split("-", 1)[1].strip().upper(),
+                             "SLDU" if m.group(1) == "Senator" else "SLDL", m.group(2), "WRITE-IN" if wi else cand,
+                             "" if wi else pw.get(row[2], row[2].upper()), wi, "TOTAL", v))
+    df = pd.DataFrame(rows, columns=COLS)
+    print("IA 2014", len(files), "files", len(df), df.groupby("office")["votes"].sum().to_dict())
+    write("IA", 2014, df, variant="official")
+
+
+def alabama_2014() -> None:
+    """Secretary of State 2014 general precinct files (sos.alabama.gov/sites/default/files/election-data/2017-06/
+    2014General-precinctLevel.zip) → raw/official/al/2014/, one file per county in three layouts:
+    - "2014-General-{County}.xlsx" (and Jefferson's .xls): Contest Title, Party, Candidate, then one column per precinct
+      plus ABSENTEE and PROVISIONAL columns (Jefferson adds a registered-voters column, skipped);
+    - "{County} 2014 General Precinct.xlsx" (and Bibb, Blount): contest names on row 1 over their candidates'
+      columns, "Name (D)" on row 2 (party letter ignored: some are wrong), a row per precinct down to ABSENTEE and PROVISIONAL, then total rows (not read);
+    - Chambers.csv, Winston.csv: ES&S long export, votes in the "Registered Voters" column.
+    Over and under votes are left out; write-ins kept as write-ins."""
+    import glob
+    fips = county_fips("AL")
+    folder = RAW / "official" / "al" / "2014"
+    party_word = {"D": "DEMOCRAT", "DEM": "DEMOCRAT", "R": "REPUBLICAN", "REP": "REPUBLICAN", "L": "LIBERTARIAN", "LIB": "LIBERTARIAN"}
+    rows = []
+
+    def contest(t: str):
+        t = re.sub(r"\s+", " ", str(t)).strip()
+        m = re.match(r"STATE (REPRESENTATIVE|SENATOR)\b.*?(\d+)$", t, re.I) or re.match(r"State (Rep|Sen)\.?\s*(?:Dist\.?)?\s*(\d+)", t, re.I)
+        if not m:
+            return None
+        return ("SLDU" if m.group(1).upper().startswith("SEN") else "SLDL"), str(int(m.group(2)))
+
+    def add(county, pct, oc, name, party, v):
+        name = re.sub(r"\s+", " ", str(name)).strip()
+        if re.fullmatch(r"(?i)(over|under) ?votes?", name) or v in ("", "nan", None):
+            return
+        try:
+            n = int(float(v))
+        except ValueError:
+            return
+        wi = bool(re.match(r"(?i)write[- ]?in", name))
+        name = {"WADSORTH": "WADSWORTH", "AIBNSWORTH": "AINSWORTH"}.get(name.upper(), name)  # county-file typos (Walker, DeKalb)
+        rows.append((fips[re.sub(r"[^a-z]", "", county.lower())], county.upper(), re.sub(r"\s+", " ", str(pct)).strip().upper(), oc[0], oc[1],
+                     "WRITE-IN" if wi else name.upper(), "" if wi else party_word.get(str(party).strip().upper(), str(party).strip().upper()), wi, "TOTAL", n))
+
+    for f in sorted(glob.glob(str(folder / "*.xls*"))):
+        name = Path(f).name
+        county = re.sub(r"^2014-General-|\s*2014 General Precinct$", "", Path(f).stem)
+        g = pd.read_excel(f, header=None, dtype=str)
+        if str(g.iat[0, 0]).strip() == "Contest Title":
+            heads = [str(x) for x in g.iloc[0]]
+            first = 4 if "Registered" in heads[3] else 3
+            for _, r in g.iloc[1:].iterrows():
+                oc = contest(r[0])
+                if oc:
+                    for j in range(first, len(heads)):
+                        add(county, heads[j], oc, r[2], r[1], str(r[j]))
+        else:  # contest names over candidate columns
+            cur, cols = None, []
+            for j in range(1, g.shape[1]):
+                if str(g.iat[0, j]) not in ("nan", ""):
+                    cur = contest(g.iat[0, j])
+                if cur and str(g.iat[1, j]) not in ("nan", ""):
+                    m = re.match(r"(.*?)\s*\(\s*([A-Z]+)\s*\)\s*$", str(g.iat[1, j]))
+                    # the "(D)"/"(R)" letters in these files are not reliable (Elmore lists Holmes, a Republican, as D):
+                    # the party is left blank and taken from the site's results by surname
+                    cols.append((j, cur, m.group(1) if m else g.iat[1, j], ""))
+            for i in range(2, len(g)):
+                pct = str(g.iat[i, 0])
+                if re.search(r"(?i)calculated|reported|total", pct):
+                    break
+                if pct in ("nan", ""):
+                    continue
+                for j, oc, cand, pt in cols:
+                    add(county, pct, oc, cand, pt, str(g.iat[i, j]))
+        del name
+    for f in sorted(glob.glob(str(folder / "*.csv"))):
+        d = pd.read_csv(f, dtype=str, na_filter=False, encoding="latin-1")
+        for county, t, cand, pt, pct, v in zip(d["County"], d["Contest Title"], d["Candidate Name"], d["Party Code"], d["Precinct Name"], d["Registered Voters"]):
+            oc = contest(t)
+            if oc:
+                add(county, pct, oc, cand, pt, v)
+    df = pd.DataFrame(rows, columns=COLS)
+    print("AL 2014", len(df), df.groupby("office")["votes"].sum().to_dict(), "counties", df["county"].nunique())
+    write("AL", 2014, df, variant="official")
+
+
+def south_carolina_2012(year: int = 2012) -> None:
+    """State Election Commission election-night archive, Clarity detail XML per county (enr-scvotes.org/SC/{County}/
+    {id}/{version}/reports/detailxml.zip, ids 42514–42559) → raw/official/sc/2012/{County}/detail.xml. Absentee,
+    emergency, failsafe and provisional ballots are county pseudo-precincts (spread in the county by the builder).
+    A candidate on two party lines has a Choice per line; the party is the Choice's party attribute.
+    2014: no county detail file is archived and the live site refuses scripts, so the statewide detail XML
+    (SC/53424/149816/reports/detailxml.zip via Wayback) → raw/official/sc/2014/ gives county totals, entered as
+    COUNTY FLOATING lines (vote types summed)."""
+    import xml.etree.ElementTree as ET
+    fips = county_fips("SC")
+    party = {"DEM": "DEMOCRAT", "REP": "REPUBLICAN", "LIB": "LIBERTARIAN", "GRN": "GREEN", "CON": "CONSTITUTION", "WFM": "WORKING FAMILIES",
+             "IND": "INDEPENDENCE", "UNC": "INDEPENDENT", "PET": "PETITION", "AMR": "AMERICAN", "UST": "UNITED CITIZENS", "UNI": "UNITED CITIZENS"}
+    rows = []
+    if year == 2014:
+        import zipfile
+        root = ET.fromstring(zipfile.ZipFile(RAW / "official" / "sc" / "2014" / "sw_53424_149816_detailxml.zip").read("detail.xml"))
+        for c in root.iter("Contest"):
+            m = re.fullmatch(r"State (Senate|House of Representatives),? District (\d+)", re.sub(r"\s+", " ", c.get("text")).strip())
+            if not m:
+                continue
+            for ch in c.iter("Choice"):
+                cand = re.sub(r"\s+", " ", ch.get("text")).strip().upper()
+                wi = cand.startswith("WRITE")
+                for co in ch.iter("County"):
+                    county = co.get("name").strip()
+                    rows.append((fips[re.sub(r"[^a-z]", "", county.lower())], county.upper(), "COUNTY FLOATING",
+                                 "SLDU" if m.group(1) == "Senate" else "SLDL", m.group(2), cand, "" if wi else party.get(ch.get("party") or "", ch.get("party") or ""),
+                                 wi, "TOTAL", int(co.get("votes") or 0)))
+        df = pd.DataFrame(rows, columns=COLS).groupby(COLS[:-1], as_index=False)["votes"].sum()
+        print("SC 2014 (county)", len(df), df.groupby("office")["votes"].sum().to_dict(), df.groupby("office")["district"].nunique().to_dict())
+        write("SC", 2014, df, variant="official")
+        return
+    files = sorted((RAW / "official" / "sc" / "2012").glob("*/detail.xml"))
+    for path in files:
+        root = ET.parse(path).getroot()
+        county = root.findtext("Region").strip()
+        for c in root.iter("Contest"):
+            m = re.fullmatch(r"State (Senate|House of Representatives) District (\d+)", re.sub(r"\s+", " ", c.get("text")).strip())
+            if not m:
+                continue
+            for ch in c.iter("Choice"):
+                cand = re.sub(r"\s+", " ", ch.get("text")).strip().upper()
+                wi = cand.startswith("WRITE")
+                for pr in ch.iter("Precinct"):
+                    rows.append((fips[re.sub(r"[^a-z]", "", county.lower())], county.upper(), re.sub(r"\s+", " ", pr.get("name")).strip().upper(),
+                                 "SLDU" if m.group(1) == "Senate" else "SLDL", m.group(2), cand, "" if wi else party.get(ch.get("party") or "", ch.get("party") or ""),
+                                 wi, "TOTAL", int(pr.get("votes") or 0)))
+    df = pd.DataFrame(rows, columns=COLS).groupby(COLS[:-1], as_index=False)["votes"].sum()
+    print("SC 2012", len(files), "counties", len(df), df.groupby("office")["votes"].sum().to_dict())
+    write("SC", 2012, df, variant="official")
+
+
+WA_ONE_LD = {"ADAMS": "9", "CHELAN": "12", "KITTITAS": "13", "SAN JUAN": "40"}  # counties whose titles carry no district number
+
+
+def _wa_contest(title: str, county: str):
+    """A Washington 2014 county contest title → (office, district) for the legislature, else None. Each county
+    words it its own way ("Legislative District 9 State Representative Pos. No. 1", "STATE REP 16 DST. POS 1",
+    "21st DIST REP POS 2", "Tenth Legislative District - State Representative, Position 1", "State Representative")."""
+    t = re.sub(r"\s+", " ", str(title).replace("\xa0", " ")).strip()
+    if re.search(r"(?i)court|judge|initiative|advisory|proposition|commissioner|congress|united states|u\.? ?s\.? rep|levy|school"
+                 r"|resolution|\bbill\b|joint res|\bu\.?\s*s\.?\s*senator|federal", t):  # 2012: measures and the US Senate race
+        return None
+    if re.search(r"(?i)\bsenat", t):
+        office = "SLDU"
+    elif re.search(r"(?i)\brep(\.|\b|resentative)", t):
+        office = "SLDL"
+    else:
+        return None
+    t = re.sub(r"(?i)^tenth\b", "10th", t)
+    m = (re.search(r"(?i)(?:legislative|leg\.?) dist(?:rict)?\.?\s*(?:no\.?)?\s*#?(\d+)", t) or re.search(r"(?i)\b(?:dist(?:rict)?|dst)\.?\s*(?:no\.?)?\s*#?(\d+)", t)
+         or re.search(r"(?i)\b(\d+)(?:st|nd|rd|th)?\s+(?:legislative|leg\b|dist|dst)", t) or re.search(r"(?i)\bstate rep\.? (\d+)\b", t)
+         or re.search(r"(?i)\b(\d+)(?:st|nd|rd|th)\b", t))
+    if m:
+        return office, str(int(m.group(1)))
+    return (office, WA_ONE_LD[county]) if county in WA_ONE_LD else (office, "")
+
+
+def washington(year: int) -> None:
+    """Secretary of State 2014 general data zip (sos.wa.gov/sites/default/files/2023-05/2014-general-data.zip →
+    Precinct_Results/2014Gen by-precinct data (by county).zip) → raw/official/wa/2014/Precinct_Results/: 38 county
+    XLSX files in four layouts (columns Votes / total_votes / TOTAL) and King's ecanvass CSV (SumOfCount by
+    CounterType, which is the candidate's name on vote rows). All-mail state: one count per precinct. House
+    Positions 1 and 2 are separate contests under one district. Party is left to the builder where a file has none.
+    2012 (sos.wa.gov/sites/default/files/2022-05/2012-general-data2.zip, "{County} 2012Gen prec results,RV,cast.xlsx"
+    plus "King 2012general-ecanvass.txt", tab-separated) adds a fifth layout; a title with no district number takes
+    the row's Leg_dist."""
+    import glob
+    fips = county_fips("WA")
+    folder = RAW / "official" / "wa" / str(year) / "Precinct_Results"
+    pw = {"DEM": "DEMOCRAT", "REP": "REPUBLICAN", "LIB": "LIBERTARIAN", "GRN": "GREEN", "IND": "INDEPENDENT"}
+    junk = re.compile(r"(?i)^(rejected write-?ins?|over ?votes?|under ?votes?|times (blank|over) voted|times counted|registered voters|total.*)$")
+    rows = []
+
+    def add(county, pct, oc, cand, party, v):
+        cand = re.sub(r"\s+", " ", str(cand)).strip()
+        if not cand or cand == "nan" or junk.match(cand):
+            return
+        try:
+            n = int(float(v))
+        except (TypeError, ValueError):
+            return
+        pm = re.match(r"([A-Z]{1,3}) - (.+)", cand)  # Snohomish: "NP - ELIZABETH SCOTT"
+        if pm:
+            party, cand = pm.group(1), pm.group(2)
+        wi = bool(re.match(r"(?i)(unresolved )?write[- ]?in", cand))
+        party = str(party).strip().upper()
+        rows.append((fips[re.sub(r"[^a-z]", "", county.lower())], county.upper(), re.sub(r"\s+", " ", str(pct)).strip().upper(), oc[0], oc[1],
+                     "WRITE-IN" if wi else cand.upper(), "" if wi else pw.get(party[:3], ""), wi, "TOTAL", n))
+
+    for f in sorted(glob.glob(str(folder / "*.xlsx"))):
+        county = (re.match(r"2014 General (.*) prec results", Path(f).name) or re.match(r"(.*) 2012Gen prec results", Path(f).name)).group(1).upper()
+        d = pd.read_excel(f, sheet_name=0, dtype=str)
+        cols = {c.lower(): c for c in d.columns}
+        if "contest title" in cols:
+            t, c, pc, v, pt = cols["contest title"], cols["candidate name"], cols["precinct name"], cols["votes"], cols["pty cd"]
+        elif "contest_title" in cols:
+            t, c, pc, v, pt = cols["contest_title"], cols["candidate_name"], cols["precinct_name"], cols["total_votes"], cols["party_code"]
+        else:
+            t, c, pc, v, pt = cols["contest_full_name"], cols["candidate_full_name"], cols["precinct_name"], cols["total"], None
+        ld = cols.get("leg_dist")
+        memo = {}
+        for i, title in enumerate(d[t]):
+            oc = memo.setdefault(title, _wa_contest(title, county))
+            if oc and not oc[1] and ld and str(d.iat[i, d.columns.get_loc(ld)]).strip() not in ("", "nan"):
+                oc = (oc[0], str(int(float(d.iat[i, d.columns.get_loc(ld)]))))
+            if oc:
+                add(county, d.iat[i, d.columns.get_loc(pc)], oc, d.iat[i, d.columns.get_loc(c)], d.iat[i, d.columns.get_loc(pt)] if pt else "", d.iat[i, d.columns.get_loc(v)])
+    k = (pd.read_csv(folder / "King 2014general-ecanvass.csv", dtype=str, na_filter=False) if year == 2014 else
+         pd.read_csv(folder / "King 2012general-ecanvass.txt", sep="\t", dtype=str, na_filter=False))
+    for pct, race, leg, party, ct, v in zip(k["Precinct"], k["Race"], k["LEG"], k["Party"], k["CounterType"], k["SumOfCount"]):
+        oc = _wa_contest(race, "KING")
+        if oc:
+            add("KING", pct, (oc[0], oc[1] or leg), ct, party, v)
+    df = pd.DataFrame(rows, columns=COLS).groupby(COLS[:-1], as_index=False)["votes"].sum()
+    print("WA", year, df["county"].nunique(), "counties", df.groupby("office")["votes"].sum().to_dict(), "no district", int((df["district"] == "").sum()))
+    write("WA", year, df, variant="official")
+
+
+def virginia_civera(year: int) -> None:
+    """Department of Elections historical archive (historical.elections.virginia.gov, ElectionStats bulk
+    download_search.csv for 2013) → raw/official/va/2013/2013_all.csv. House of Delegates ("State Representative"),
+    November general. Rows by precinct (including each locality's central absentee and provisional precincts) and
+    by locality; where a locality's precinct rows fall short of its locality total for a candidate, the difference
+    enters as a COUNTY FLOATING line (spread in the locality by the builder)."""
+    # Localities: "X County" or "X City"; the template names both "Fairfax" etc., so the city takes the code ≥ 510.
+    # Bedford City (51515) became part of Bedford County in 2013; the precinct layer has the county only.
+    by_name: dict[str, list[str]] = {}
+    with open(ROOT / "data" / "county_template.csv", newline="") as fh:
+        for r in csv.DictReader(fh):
+            if r["state"] == "VA":
+                by_name.setdefault(re.sub(r"[^a-z]", "", r["county_name"].lower()), []).append(r["county_id"].zfill(5))
+
+    def locality(l: str) -> str:
+        m = re.fullmatch(r"(.*?) (County|City)", l.strip(), re.I)
+        base, kind = (m.group(1), m.group(2).lower()) if m else (l, "county")
+        if kind == "county" and re.sub(r"[^a-z]", "", l.lower()) in by_name:  # Charles City County, James City County
+            base = l[: -len(" County")] if l.lower().endswith(" county") else l
+        codes = by_name.get(re.sub(r"[^a-z]", "", base.lower()), [])
+        if base.lower() == "bedford":
+            return "51019"
+        pick = [c for c in codes if (int(c[2:]) >= 510) == (kind == "city")] or codes
+        return pick[0]
+    pw = {"Democratic": "DEMOCRAT", "Republican": "REPUBLICAN", "Libertarian": "LIBERTARIAN", "Independent Green": "INDEPENDENT GREEN", "Independent": "INDEPENDENT"}
+    # 2015 adds the State Senate (same file, office "State Senate").
+    offices = {"State Representative": "SLDL", "State Senate": "SLDU"}
+    d = pd.read_csv(RAW / "official" / "va" / str(year) / f"{year}_all.csv", dtype=str, na_filter=False, low_memory=False)
+    d = d[d["office_name"].isin(offices) & (d["election_type"] == "General Election") & d["election_date"].str.startswith(f"{year}-11")
+          & ~d["candidate_name"].str.startswith("Total ")].copy()
+    d["v"] = pd.to_numeric(d["votes"], errors="coerce").fillna(0).astype("int64")
+    d["loc"] = d["hierarchy_division_name_1"].where(d["division_type"] == "Precinct", d["division_name"])
+    key = ["loc", "office_name", "district_name", "candidate_name", "candidate_party_name"]
+    pct = d[d["division_type"] == "Precinct"]
+    loc = d[d["division_type"] == "Locality"].groupby(key)["v"].sum()
+    short = (loc - pct.groupby(key)["v"].sum().reindex(loc.index).fillna(0)).clip(lower=0)
+    rows = []
+    for k, v in pct.groupby(key + ["division_name"])["v"].sum().items():
+        rows.append((*k, int(v)))
+    for k, v in short.items():
+        if v > 0:
+            rows.append((*k, "COUNTY FLOATING", int(v)))
+    out = []
+    for l, off, dist, cand, party, pname, v in rows:
+        wi = bool(re.match(r"(?i)write", cand))
+        out.append((locality(l), l.upper(), re.sub(r"\s+", " ", pname).strip().upper(), offices[off], dist,
+                    "WRITE-IN" if wi else re.sub(r"\s+", " ", cand).strip().upper(), "" if wi else pw.get(party, party.upper()), wi, "TOTAL", v))
+    df = pd.DataFrame(out, columns=COLS)
+    print("VA", year, len(df), int(df["votes"].sum()), "floating", int(short.sum()), df.groupby("office")["district"].nunique().to_dict())
+    write("VA", year, df, variant="official")
+
+
+def iowa_2012() -> None:
+    """Secretary of State county canvass summaries (sos.iowa.gov/elections/results/xls/2012/general/{County}.xls;
+    the live site refuses scripts, Wayback `2020id_` copies) → raw/official/ia/2012/{County}.xls. One block per
+    contest down the sheet, repeated on each page: a title row ("State Senator \nDistrict 10"), a header row ("Precinct" in the first column on the first page, blank on continuation pages) with one
+    "Name\nParty" column per candidate, then per precinct Election Day, Absentee and Total rows (the precinct name
+    on the first); the block's last group, with no name, is the county total and is skipped. Total rows are read."""
+    import glob
+    fips = county_fips("IA")
+    rows = []
+    files = sorted(glob.glob(str(RAW / "official" / "ia" / "2012" / "*.xls")))
+    for f in files:
+        county = Path(f).stem
+        g = pd.read_excel(f, sheet_name=0, header=None, dtype=str).fillna("")
+        oc, cands, pct = None, [], ""
+        for i in range(len(g)):
+            row = [str(x).strip() for x in g.iloc[i].tolist()]
+            if not row[2] and "Total" in row[3:]:  # a contest's title row (it carries a "\n\n\nTotal" cell, stripped here)
+                m = next((re.match(r"State (Senator|Representative)\s*District\s*(\d+)", re.sub(r"\s+", " ", x)) for x in row
+                          if re.match(r"State (Senator|Representative)\s*District", re.sub(r"\s+", " ", x))), None)
+                oc = ("SLDU" if m.group(1) == "Senator" else "SLDL", str(int(m.group(2)))) if m else None
+                cands, pct = [], ""
+                continue
+            if oc is None:
+                continue
+            # the candidates' header: "Precinct" in the first column, or (on a continuation page) blank there
+            if row[0] == "Precinct" or (not row[0] and not row[2] and any(x and not re.fullmatch(r"[\d,.]+", x) for x in row)):
+                cands = []
+                for j, x in enumerate(row):
+                    if j > 0 and x and not re.match(r"(?i)(under|over) votes|total", x.strip()):
+                        parts = [p.strip() for p in x.split("\n") if p.strip()]
+                        cands.append((j, parts[0], parts[-1] if len(parts) > 1 else ""))
+                continue
+            kind = row[2]
+            if kind == "Election Day":
+                pct = row[0]
+            elif kind == "Total" and pct and cands:
+                for j, name, party in cands:
+                    v = row[j]
+                    if v:
+                        wi = name.lower().startswith("write")
+                        rows.append((fips[re.sub(r"[^a-z]", "", county.lower())], county.upper(), pct.upper(), oc[0], oc[1],
+                                     "WRITE-IN" if wi else name.upper(), "" if wi else PARTY_WORD.get(party[:1], party.upper()), wi, "TOTAL", int(float(v))))
+                pct = ""
+    df = pd.DataFrame(rows, columns=COLS)
+    print("IA 2012", len(files), "files", df["county"].nunique(), "counties", df.groupby("office")["votes"].sum().to_dict())
+    write("IA", 2012, df, variant="official")
+
+
+def maine(year: int) -> None:
+    """Secretary of State tabulations by town (maine.gov/sos …/2012sr.xls, …/2012statesenate.xls,
+    …/statesenatorgen.xlsx for 2014) → raw/official/me/{year}/house.xls, senate.xls[x]. One block per district: a
+    header row of candidate names ("Martin, John L."; % columns between), their residences, their parties, then
+    one row per town (DIST, county code, TOWN, votes). A district's "STATE UOCAVA" line (overseas ballots) has no
+    county and is put in the county of the district's largest town."""
+    import glob
+    rows = []
+    for f in sorted(glob.glob(str(RAW / "official" / "me" / str(year) / "*.xls*"))):
+        office = "SLDU" if Path(f).stem == "senate" else "SLDL"
+        g = pd.read_excel(f, sheet_name=0, header=None, dtype=str).fillna("")
+        cands, block = [], []
+
+        def flush():
+            if not block:
+                return
+            big = max((r for r in block if r[0]), key=lambda r: r[-1], default=None)
+            for r in block:
+                c = r[0] or (big[0] if big else "")
+                rows.append((c, *r[1:]))
+            block.clear()
+
+        for i in range(len(g)):
+            row = [str(x).strip() for x in g.iloc[i].tolist()]
+            if re.fullmatch(r"\d+", row[0]) and cands:
+                town = row[2]
+                county = ME_COUNTY.get(row[1], "")  # county code → FIPS (defined further down)
+                for j, name, party in cands:
+                    v = row[j].replace(",", "")
+                    if re.fullmatch(r"\d+(\.0+)?", v):
+                        block.append((county, row[1], town.upper(), office, row[0], name.upper(), party, False, "TOTAL", int(float(v))))
+                continue
+            names = [(j, x) for j, x in enumerate(row) if j >= 3 and x and not re.match(r"(?i)%|blank|tbc|total", x) and not re.fullmatch(r"[\d.,]+", x)]
+            if names and "," in names[0][1] and i + 2 < len(g):
+                flush()
+                party_row = [str(x).strip() for x in g.iloc[i + 2].tolist()]
+                cands = [(j, re.sub(r"\s+", " ", x), PARTY_WORD.get(party_row[j][:1].upper(), party_row[j].upper()) if party_row[j] else "") for j, x in names]
+        flush()
+    df = pd.DataFrame(rows, columns=COLS)
+    print("ME", year, len(df), df.groupby("office")["votes"].sum().to_dict(), "no county", int((df["county"] == "").sum()))
+    write("ME", year, df, variant="official")
+
+
+NH_CODE = {"BELKNAP": "BE", "CARROLL": "CA", "CHESHIRE": "CH", "COOS": "CO", "GRAFTON": "GR", "HILLSBOROUGH": "HI", "MERRIMACK": "ME",
+           "ROCKINGHAM": "RO", "STRAFFORD": "ST", "SULLIVAN": "SU"}
+
+
+def new_hampshire(year: int) -> None:
+    """Secretary of State results by town/ward (sos.nh.gov/media/…/house-{county}.xls and state-senate-district*.xls;
+    the live site refuses scripts, Wayback copies of the 2012 results page's links) → raw/official/nh/{year}/.
+    House files: per district a "District No. 9 (4)" row (any text ending in "N (seats)", floterials "FL"; the files
+    have typos) naming its candidates, a "Recount" column after a recounted candidate or a "Recount" row under a
+    town (the recounted figures are used) ("Worsman, r"; a second row with a
+    blank first cell continues the list), then one row per town or ward and a Totals row. District keys follow the
+    site (county code + number: BE9). Senate files: a "State Senate District N" row, a candidate row ("Debi Warner,
+    r"), then towns. Party is the letter after the last comma (r, d, lib, und = undeclared)."""
+    import glob
+    idx = json.loads((ROOT / "public" / "precincts" / "index" / "NH.json").read_text())
+    town_county = {}
+    for n, c in zip(idx["names"], idx["county"]):
+        town_county.setdefault(re.sub(r"[^a-z]", "", re.split(r" Ward", n)[0].lower()), idx["counties"][c][0])
+    code_fips = {code: county_fips("NH")[name.lower()] for name, code in NH_CODE.items()}
+    pw = {"r": "REPUBLICAN", "d": "DEMOCRAT", "lib": "LIBERTARIAN", "l": "LIBERTARIAN", "und": "INDEPENDENT", "i": "INDEPENDENT", "ind": "INDEPENDENT", "c": "CONSTITUTION",
+          "d&r": "DEMOCRAT"}  # 2014 SD5 David Pierce, on both lines (a Democrat)
+    rows = []
+
+    def cand(x: str):
+        x = re.sub(r"\s+", " ", x).strip()
+        if re.match(r"(?i)scatter", x):
+            return "SCATTER", "", True
+        m = re.match(r"(.*),\s*([A-Za-z&]+)\.?$", x)
+        if m and m.group(2).lower() in pw:
+            return m.group(1).strip(" ,").upper(), pw[m.group(2).lower()], False
+        return x.upper(), "", False
+
+    def recount(cs):
+        """A "Recount" column after a candidate holds the recounted figure, which is the one used."""
+        out = []
+        for c in cs:
+            if c[1] == "RECOUNT" and out:
+                out[-1] = (c[0], *out[-1][1:])
+            elif c[1] != "RECOUNT":
+                out.append(c)
+        return out
+
+    for f in sorted(glob.glob(str(RAW / "official" / "nh" / str(year) / "*.xls*"))):
+        g = pd.read_excel(f, sheet_name=0, header=None, dtype=str).fillna("")
+        house = Path(f).name.startswith("house-")
+        county_code = NH_CODE[Path(f).stem.split("-")[1].upper()] if house else None
+        district, cands, last, pending = None, [], None, ""
+        for i in range(len(g)):
+            row = [str(x).strip() for x in g.iloc[i].tolist()]
+            head = re.search(r"(\d+)\s*\(\d+\)\s*(?:F\w*)?\.?$", row[0]) if house else next((re.match(r"(?i)State Senate Dist\w*\.?\s*(\d+)", x) for x in row if re.match(r"(?i)State Senate Dist\w*\.?\s*\d+", x)), None)
+            if head:
+                district = (county_code + head.group(1)) if house else head.group(1)
+                cands = recount([(j, *cand(x)) for j, x in enumerate(row) if j >= 1 and x and not re.match(r"(?i)State Senate", x)])
+                continue
+            if district is None:
+                continue
+            if any(re.search(r"[A-Za-z]", x) for x in row[1:]) and not any(re.fullmatch(r"[\d,.]+", x) for x in row[1:] if x):
+                cands = recount([(j, *cand(x)) for j, x in enumerate(row) if j >= 1 and x])  # a further candidate row
+                pending = row[0]  # 2014 Rockingham 18: the town is named on the candidate row, its votes on the next
+                continue
+            if not row[0] and pending and any(re.fullmatch(r"[\d,.]+", x) for x in row[1:] if x):
+                row[0] = pending
+            pending = ""
+            if not row[0] or re.match(r"(?i)totals?$", row[0]):
+                continue
+            town = re.sub(r"\s*\(tie\)", "", row[0]).strip()
+            # a recount row (or the Ballot Law Commission's ruling after it) replaces the town row above it
+            if re.match(r"(?i)recount$|ballot law commission", town) and last:
+                del rows[last[0]:last[1]]
+                town = last[2]
+            start = len(rows)
+            county = code_fips[county_code] if house else town_county.get(re.sub(r"[^a-z]", "", re.split(r" Ward", town)[0].lower()), "")
+            for j, name, party, wi in cands:
+                v = row[j].replace(",", "") if j < len(row) else ""
+                if re.fullmatch(r"\d+(\.0+)?", v):
+                    rows.append([county, town.upper(), town.upper(), "SLDL" if house else "SLDU", district, name, party, wi, "TOTAL", int(float(v))])
+            last = (start, len(rows), town)
+    df = pd.DataFrame(rows, columns=COLS)
+    # a Senate row for a place the precinct index does not name (unincorporated grants): the district's main county
+    blank = df["county"] == ""
+    if blank.any():
+        main = df[~blank].groupby(["office", "district"])["county"].agg(lambda c: c.value_counts().index[0])
+        df.loc[blank, "county"] = [main.get((o, d), "") for o, d in zip(df.loc[blank, "office"], df.loc[blank, "district"])]
+    print("NH", year, len(df), df.groupby("office")["votes"].sum().to_dict(), "districts", df.groupby("office")["district"].nunique().to_dict())
+    write("NH", year, df, variant="official")
+
+
+def connecticut(year: int) -> None:
+    """Secretary of the State's election history archive (electionhistory.ct.gov, ElectionStats bulk
+    download_search.csv for the year) → raw/official/ct/{year}_all.csv. Results by town (City/Town rows, one per
+    district part of a town); a town reported only by polling place for a district (East Haddam, Senate 33 in 2012)
+    uses those rows. A cross-endorsed candidate has a row per party line (Democratic + Working Families); the lines
+    are summed under the major party's line, as the certified candidate total counts them. Town → county from the
+    town names of the 2016 precinct file (geography only)."""
+    d = pd.read_csv(RAW / "official" / "ct" / f"{year}_all.csv", dtype=str, na_filter=False)
+    d = d[d["office_name"].isin(["State Senator", "State Representative"]) & (d["election_type"] == "General") & ~d["candidate_name"].str.startswith("Total ")].copy()
+    d["town"] = d["hierarchy_division_name_1"].where(d["hierarchy_division_name_1"] != "", d["division_name"])
+    towns_ct = set(zip(d.loc[d["division_type"] == "City/Town", "office_name"], d.loc[d["division_type"] == "City/Town", "district_name"], d.loc[d["division_type"] == "City/Town", "town"]))
+    has_town_row = pd.Series([k in towns_ct for k in zip(d["office_name"], d["district_name"], d["town"])], index=d.index)
+    d = d[(d["division_type"] == "City/Town") | ((d["division_type"] == "Polling Place") & ~has_town_row)]
+    d["v"] = pd.to_numeric(d["votes"], errors="coerce").fillna(0).astype("int64")
+    m = pd.read_parquet(RAW / "medsl" / "2016" / "by_state" / "CT.parquet", columns=["county", "jurisdiction"]).drop_duplicates()
+    town_county = {re.sub(r"[^a-z]", "", j.lower()): c for c, j in zip(m["county"], m["jurisdiction"])}
+    town_county.setdefault("newmilford", "09005")  # Litchfield; not named in the 2016 file
+    major = {}
+    for cand, party in zip(d["candidate_name"], d["candidate_party_name"]):
+        if party in ("Democratic", "Republican"):
+            major.setdefault(cand, party)
+    pw = {"Democratic": "DEMOCRAT", "Republican": "REPUBLICAN", "Working Families": "WORKING FAMILIES", "Green": "GREEN", "Libertarian": "LIBERTARIAN",
+          "Independent": "INDEPENDENT", "Petitioning Candidate": "PETITION"}
+    rows = []
+    for (o, dist, town, pct, cand), v in d.groupby(["office_name", "district_name", "town", "division_name", "candidate_name"])["v"].sum().items():
+        party = major.get(cand) or d.loc[d["candidate_name"] == cand, "candidate_party_name"].iloc[0]
+        wi = party == "Write In"
+        rows.append((town_county.get(re.sub(r"[^a-z]", "", town.lower()), ""), town.upper(), pct.upper(), "SLDU" if o == "State Senator" else "SLDL",
+                     dist, "WRITE-IN" if wi else re.sub(r"\s+", " ", cand).strip().upper(), "" if wi else pw.get(party, party.upper()), wi, "TOTAL", int(v)))
+    df = pd.DataFrame(rows, columns=COLS)
+    print("CT", year, len(df), df.groupby("office")["votes"].sum().to_dict(), "no county", sorted(set(df.loc[df["county"] == "", "jurisdiction"]))[:5])
+    write("CT", year, df, variant="official")
+
+
+def new_jersey(year: int) -> None:
+    """Division of Elections official results by municipality, one text PDF per legislative district
+    (nj.gov/state/elections/assets/pdf/election-results/2013/2013-general-election-results-GenAssembly-StateSenate-
+    district{NN}.pdf; 2015/2015-GenAssembly-gen-elect-results-{n}-ld-municipality.pdf) → raw/official/nj/{year}/.
+    Read with pdftotext -layout. Each page: the district title, a header of candidate names and parties set in
+    columns under "STATE SENATE" and/or "GENERAL ASSEMBLY", then county names in capitals, each followed by its
+    municipalities' rows and a COUNTY TOTAL. A data row's numbers are taken in column order; a header word goes to
+    the nearest column, a column to the chamber heading nearer its centre. Assembly districts elect two members."""
+    import glob
+    import subprocess
+    fips = county_fips("NJ")
+    party_words = {"Democratic": "DEMOCRAT", "Republican": "REPUBLICAN"}
+    # chamber by surname against the site's own results (the column layout is not reliable for that)
+    site = json.loads((ROOT / "data-entry" / "state-leg-results" / f"NJ-{year}.json").read_text())
+    surnames = {ch: {d: {re.sub(r"[^a-z]", "", c["name"].split()[-1].lower()) for c in v["candidates"]} for d, v in site.get(key, {}).get("districts", {}).items()}
+                for ch, key in (("SLDU", "senate"), ("SLDL", "house"))}
+    rows = []
+
+    def ckey(t: str) -> str:  # "MONMOUTH COUNTY" or "MONMOUTH" → county key
+        return re.sub(r"[^a-z]", "", re.sub(r"(?i)\s+county\s*$", "", re.sub(r"(?i)\(cont'?d\)", "", t).strip()).lower())
+
+    def is_county(t: str) -> bool:  # a county heading: capitals ("OCEAN", "MONMOUTH COUNTY", "OCEAN (cont'd)")
+        bare = re.sub(r"(?i)\(cont'?d\)", "", t).strip()
+        return bool(bare) and bare.isupper() and ckey(t) in fips
+
+    for f in sorted(glob.glob(str(RAW / "official" / "nj" / str(year) / "*.pdf"))):
+        text = subprocess.run(["pdftotext", "-layout", f, "-"], capture_output=True, text=True, check=True).stdout
+        for page in text.split("\f"):
+            lines = page.split("\n")
+            dm = next((re.search(r"(\d+)(?:st|nd|rd|th) Legislative District", ln) for ln in lines if re.search(r"Legislative District", ln)), None)
+            if not dm:
+                continue
+            district = dm.group(1)
+            first = next((i for i, ln in enumerate(lines) if ln.strip() and is_county(ln)), None)
+            if first is None:
+                continue
+            data = []
+            for i in range(first, len(lines)):
+                m = re.match(r"^\s*(.*?[A-Za-z.)])\s{2,}((?:[\d,]+\s*)+)$", lines[i])
+                if m:
+                    toks = [(t.start() + m.start(2), t.end() + m.start(2), int(t.group().replace(",", ""))) for t in re.finditer(r"[\d,]+", m.group(2))]
+                    data.append((i, m.group(1).strip(), toks))
+            if not data:
+                continue
+            n = max(len(t) for _, _, t in data)
+            centers = [sum((t[k][0] + t[k][1]) / 2 for _, _, t in data if len(t) == n) / sum(1 for _, _, t in data if len(t) == n) for k in range(n)]
+            heads = {}
+            for ln in lines[:first]:
+                for h in ("STATE SENATE", "GENERAL ASSEMBLY"):
+                    k = ln.find(h)
+                    if k >= 0:
+                        heads[h] = k + len(h) / 2
+            # header phrases (runs of text split by 2+ spaces) are grouped into n columns at the n-1 widest gaps
+            # between their centres, then matched to the number columns in order
+            phrases = []
+            for li, ln in enumerate(lines[:first]):
+                if re.search(r"Legislative District|Part of|STATE SENATE|GENERAL ASSEMBLY|Count(y|ies)\b", ln):
+                    continue
+                for w in re.finditer(r"\S+(?: \S+)*", ln):
+                    phrases.append(((w.start() + w.end()) / 2, li, w.group()))
+            phrases.sort()
+            gaps = sorted(range(1, len(phrases)), key=lambda i: phrases[i][0] - phrases[i - 1][0], reverse=True)[: n - 1]
+            cuts = [0] + sorted(gaps) + [len(phrases)]
+            words: list[list[str]] = []
+            hcenters = []
+            for a, b in zip(cuts, cuts[1:]):
+                grp = sorted(phrases[a:b], key=lambda x: (x[1], x[0]))
+                words.append(" ".join(g[2] for g in grp).split())
+                hcenters.append(sum(g[0] for g in grp) / max(1, len(grp)))
+            if len(words) != n:
+                print("  NJ header columns", len(words), "!= number columns", n, Path(f).name)
+                continue
+            centers = hcenters
+            cands = []
+            for k in range(n):
+                party = next((party_words[w] for w in words[k] if w in party_words), "")
+                name = " ".join(w for w in words[k] if w not in party_words)
+                toks = [re.sub(r"[^a-z]", "", w.lower()) for w in name.split()]
+                hit = [ch for ch in ("SLDU", "SLDL") if any(t in surnames[ch].get(district, set()) for t in toks)]
+                office = "SLDL"
+                if "STATE SENATE" not in heads:
+                    office = "SLDL"  # 2015: Assembly only
+                elif len(hit) == 1:
+                    office = hit[0]
+                elif "STATE SENATE" in heads and ("GENERAL ASSEMBLY" not in heads or abs(centers[k] - heads["STATE SENATE"]) < abs(centers[k] - heads["GENERAL ASSEMBLY"])):
+                    office = "SLDU"
+                cands.append((office, name.upper(), party))
+            county = ""
+            for i, ln in enumerate(lines[first:], start=first):
+                t = ln.strip()
+                if t and is_county(t):
+                    county = fips[ckey(t)]
+            for i, muni, toks in data:
+                if re.match(r"(?i)(county|district) total", muni) or len(toks) != n:
+                    continue
+                county = next((fips[ckey(lines[j])] for j in range(i, first - 1, -1) if is_county(lines[j])), "")
+                for (office, name, party), (_a, _b, v) in zip(cands, toks):
+                    rows.append((county, muni.upper(), muni.upper(), office, district, name, party, False, "TOTAL", v))
+    df = pd.DataFrame(rows, columns=COLS).groupby(COLS[:-1], as_index=False)["votes"].sum()
+    print("NJ", year, len(df), df.groupby("office")["votes"].sum().to_dict(), "districts", df.groupby("office")["district"].nunique().to_dict(), "no county", int((df["county"] == "").sum()))
+    write("NJ", year, df, variant="official")
+
+
+def illinois_by_county(year: int) -> None:
+    """State Board of Elections vote totals by county (elections.il.gov DownloadVoteTotals.aspx → GE2012Cty.txt
+    tab-separated, GE2014Cty.txt comma-separated) → raw/official/il/. No precinct file exists statewide (Chicago's
+    are behind a script-only site), so each district's county figures enter as one COUNTY FLOATING line per
+    candidate, spread in the county by the builder. Offices "21ST SENATE", "105TH REPRESENTATIVE"."""
+    fips = county_fips("IL")
+    path = RAW / "official" / "il" / f"GE{year}Cty.txt"
+    d = pd.read_csv(path, sep="\t" if year == 2012 else ",", dtype=str, na_filter=False, encoding="latin-1")
+    pw = {"DEM": "DEMOCRAT", "REP": "REPUBLICAN", "GRN": "GREEN", "LIB": "LIBERTARIAN", "IND": "INDEPENDENT", "CON": "CONSTITUTION"}
+    rows = []
+    for office, county, first, last, party, v in zip(d["OfficeName"], d["County"], d["CanFirstName"], d["CanLastName"], d["PartyAbbrev"], d["Votes"]):
+        m = re.fullmatch(r"(\d+)(?:ST|ND|RD|TH) (SENATE|REPRESENTATIVE)", office.strip())
+        if not m:
+            continue
+        name = re.sub(r"\s+", " ", f"{first} {last}").strip().upper()
+        wi = not name or "WRITE" in name
+        rows.append((fips[re.sub(r"[^a-z]", "", county.lower())], county.upper(), "COUNTY FLOATING", "SLDU" if m.group(2) == "SENATE" else "SLDL", m.group(1),
+                     "WRITE-IN" if wi else name, "" if wi else pw.get(party, party), wi, "TOTAL", int(v or 0)))
+    df = pd.DataFrame(rows, columns=COLS).groupby(COLS[:-1], as_index=False)["votes"].sum()
+    print("IL", year, len(df), df.groupby("office")["votes"].sum().to_dict(), "districts", df.groupby("office")["district"].nunique().to_dict())
+    write("IL", year, df, variant="official")
+
+
+def indiana_by_county(year: int) -> None:
+    """Election Division historical results by county (indianavoters.in.gov/ENRHistorical/ExportElectionsToCSV?year=
+    {year}&electionType=General&county={County}…) → raw/official/in/{year}/{COUNTY}.csv: County, Office, Candidate,
+    Party, District ("District 3"), Votes. No statewide precinct file: each district's county figure enters as a
+    COUNTY FLOATING line, spread in the county by the builder. A row with an unquoted comma in the name has the
+    extra field folded back into the candidate."""
+    import glob
+    fips = county_fips("IN")
+    pw = {"Democratic": "DEMOCRAT", "Republican": "REPUBLICAN", "Libertarian": "LIBERTARIAN", "Independent": "INDEPENDENT"}
+    rows = []
+    for f in sorted(glob.glob(str(RAW / "official" / "in" / str(year) / "*.csv"))):
+        with open(f, newline="", encoding="latin-1") as fh:
+            r = list(csv.reader(fh))
+        for x in r[1:]:
+            if len(x) < 6:
+                continue
+            if len(x) > 6:
+                x = [x[0], x[1], ",".join(x[2:len(x) - 3]), *x[-3:]]
+            county, office, cand, party, dist, v = [y.strip() for y in x]
+            if office not in ("State Senator", "State Representative"):
+                continue
+            m = re.search(r"(\d+)", dist)
+            wi = party.startswith("W/I")
+            rows.append((fips[re.sub(r"[^a-z]", "", county.lower())], county.upper(), "COUNTY FLOATING", "SLDU" if office == "State Senator" else "SLDL", str(int(m.group(1))),
+                         "WRITE-IN" if wi else re.sub(r"\s+", " ", cand).upper(), "" if wi else pw.get(party, party.upper()), wi, "TOTAL", int(v or 0)))
+    df = pd.DataFrame(rows, columns=COLS).groupby(COLS[:-1], as_index=False)["votes"].sum()
+    print("IN", year, len(df), df.groupby("office")["votes"].sum().to_dict(), "districts", df.groupby("office")["district"].nunique().to_dict(), "counties", df["county"].nunique())
+    write("IN", year, df, variant="official")
+
+
+UT_PARTY = {"R": "REPUBLICAN", "REP": "REPUBLICAN", "D": "DEMOCRAT", "DEM": "DEMOCRAT", "L": "LIBERTARIAN", "LIB": "LIBERTARIAN",
+            "C": "CONSTITUTION", "CON": "CONSTITUTION", "G": "GREEN", "GRN": "GREEN", "IAP": "INDEPENDENT AMERICAN", "U": "UNAFFILIATED", "UNA": "UNAFFILIATED"}
+
+
+def utah_by_county(year: int) -> None:
+    """Lieutenant Governor canvass by county (elections.utah.gov c12.xls / c14.xlsx) → raw/official/ut/. Sheets
+    "Multi-County Senate", "Single-County Senate", "Multi-County House", "Single-County House": row 0 names the
+    contest ("State Senate 13") over its first candidate column, row 1 the candidates "Name (R)", then one row per
+    county (blank where the county is outside the district) until TOTAL. Salt Lake County's own statement of votes
+    cast (slc_{date}-general-sovc.xlsx, one sheet per contest, rows precinct × vote type) replaces the county line
+    with precincts when its district sum agrees with the canvass within 1%; elsewhere each county figure is a COUNTY
+    FLOATING line spread in the county by the builder."""
+    fips = county_fips("UT")
+    src = RAW / "official" / "ut" / ("c12.xls" if year == 2012 else "c14.xlsx")
+    rows = []
+    for sheet, office in (("Multi-County Senate", "SLDU"), ("Single-County Senate", "SLDU"), ("Multi-County House", "SLDL"), ("Single-County House", "SLDL")):
+        d = pd.read_excel(src, sheet_name=sheet, header=None, dtype=str)
+        dist = None
+        for c in range(4, d.shape[1]):
+            h = str(d.iat[0, c]) if pd.notna(d.iat[0, c]) else ""
+            m = re.search(r"State (?:Senate|House) (\d+)", h)
+            if m:
+                dist = m.group(1)
+            cand = d.iat[1, c]
+            if dist is None or pd.isna(cand):
+                continue
+            cand = re.sub(r"\s+", " ", str(cand)).strip()
+            pm = re.search(r"\(([^)]*)\)\s*$", cand)
+            ptag = pm.group(1).strip() if pm else ""
+            name = re.sub(r"\s*\([^)]*\)\s*$", "", cand).upper()
+            wi = "write" in ptag.lower()
+            for r in range(2, d.shape[0]):
+                cn = str(d.iat[r, 0]).strip()
+                if cn.upper() in ("TOTAL", "OFFICE SUM", "PERCENTAGES", "PERCENTAGE") or cn == "nan":
+                    break
+                v = d.iat[r, c]
+                if pd.isna(v) or str(v).strip() in ("", "\\"):
+                    continue
+                rows.append((fips[re.sub(r"[^a-z]", "", cn.lower())], cn.upper(), "COUNTY FLOATING", office, dist,
+                             "WRITE-IN" if wi else name, "" if wi else UT_PARTY.get(ptag.upper(), ptag.upper()), wi, "TOTAL", int(float(v))))
+    df = pd.DataFrame(rows, columns=COLS)
+    # Salt Lake County precincts
+    sovc = RAW / "official" / "ut" / ("slc_2012-11-06-general-sovc.xlsx" if year == 2012 else "slc_2014-11-04-general-sovc.xlsx")
+    x = pd.ExcelFile(sovc)
+    slc = []
+    for sh in x.sheet_names:
+        m = re.fullmatch(r"STATE (SENATOR|REP) DIST #(\d+)", sh.strip().upper())
+        if not m:
+            continue
+        office, dist = ("SLDU" if m.group(1) == "SENATOR" else "SLDL"), m.group(2)
+        d = pd.read_excel(x, sheet_name=sh, header=None, dtype=str)
+        hr = next(i for i in range(d.shape[0]) if str(d.iat[i, 1]).strip() == "Precinct")
+        cands = [(c, re.sub(r"\s+", " ", str(d.iat[hr, c])).strip()) for c in range(6, d.shape[1]) if pd.notna(d.iat[hr, c])]
+        part = []
+        for r in range(hr + 1, d.shape[0]):
+            pre, typ = str(d.iat[r, 1]).strip(), str(d.iat[r, 2]).strip()
+            if pre in ("nan", "") or pre.upper().startswith("ELECTION TOTAL") or typ.upper() == "TOTAL":
+                continue
+            for c, cand in cands:
+                v = d.iat[r, c]
+                if pd.isna(v):
+                    continue
+                pm = re.search(r"\(([^)]*)\)\s*$", cand)
+                ptag = pm.group(1).strip() if pm else ""
+                wi = "WRITE" in cand.upper()
+                part.append(("49035", "SALT LAKE", pre, office, dist, "WRITE-IN" if wi else re.sub(r"\s*\([^)]*\)\s*$", "", cand).upper(),
+                             "" if wi else UT_PARTY.get(ptag.upper(), ptag.upper()), wi, "TOTAL", int(float(v))))
+        p = pd.DataFrame(part, columns=COLS)
+        base = df[(df.county == "49035") & (df.office == office) & (df.district == dist)]
+        if len(p) and base["votes"].sum() and abs(p["votes"].sum() - base["votes"].sum()) <= 0.01 * base["votes"].sum():
+            df = df.drop(base.index)
+            slc.append(p)
+        else:
+            print("  SLC kept as county line:", office, dist, p["votes"].sum(), base["votes"].sum())
+    if slc:
+        df = pd.concat([df, *slc], ignore_index=True)
+    df = df.groupby(COLS[:-1], as_index=False)["votes"].sum()
+    print("UT", year, len(df), df.groupby("office")["votes"].sum().to_dict(), "districts", df.groupby("office")["district"].nunique().to_dict(), "SLC contests", len(slc))
+    write("UT", year, df, variant="official")
+
+
+def mississippi_2015() -> None:
+    """Secretary of State 2015 Official Statewide Recapitulation (sos.ms.gov, "2015 General Election Official
+    Statewide Recapitulation.pdf") → raw/official/ms/2015/recap.pdf, read with pdftotext -layout. Each page carries
+    11 counties in alphabetical order (their names set sideways in the header; the page's group is found from any
+    one of them), then contests "State Senate 01-District 01" / "State House Of Rep 45-District 45" with one line per
+    candidate: name, party, one figure or X per county. County figures enter as COUNTY FLOATING lines. The 82 county
+    precinct recaps are faxed scans, so there is no precinct file."""
+    import subprocess
+    fips = county_fips("MS")
+    names = sorted(fips)  # letters-only keys sort the same as the printed names
+    pdf = RAW / "official" / "ms" / "2015" / "recap.pdf"
+    txt = pdf.with_suffix(".txt")
+    if not txt.exists():
+        subprocess.run(["pdftotext", "-layout", str(pdf), str(txt)], check=True)
+    parties = "Republican|Democrat|Independent|Libertarian|Reform|Constitution|Green|Nonpartisan"
+    rows, carry = [], {}
+    for page in txt.read_text().split("\f"):
+        lines = page.split("\n")
+        group = None
+        for ln in lines:
+            k = re.sub(r"[^a-z]", "", ln.lower())
+            if ln.strip() and k in fips:
+                group = names.index(k) // 11
+                break
+        if group is None:
+            continue
+        cols = names[group * 11:(group + 1) * 11]
+        office, dist = carry.pop(group, (None, None))  # a title at the foot of this group's previous page
+        seen = False
+        for ln in lines:
+            m = re.match(r"^\s{5,}(State Senate|State House Of Rep) (\d+)-District", ln)
+            if m:
+                office, dist = ("SLDU" if m.group(1) == "State Senate" else "SLDL"), str(int(m.group(2)))
+                seen = False
+                continue
+            if re.match(r"^\s{5,}\S.*-", ln):
+                office, seen = None, False
+                continue
+            m = re.match(rf"^(\S.*?)\s{{2,}}({parties})\s+((?:(?:X|\d+)\s*)+)$", ln.rstrip())
+            if not m or office is None:
+                continue
+            vals = m.group(3).split()
+            if len(cols) < 11 and len(vals) == len(cols) + 1:
+                vals = vals[:-1]  # the last page adds a statewide total column
+            if len(vals) != len(cols):
+                raise ValueError(f"MS 2015: {len(vals)} figures for {len(cols)} counties: {ln}")
+            seen = True
+            for k, v in zip(cols, vals):
+                if v != "X":
+                    rows.append((fips[k], k.upper(), "COUNTY FLOATING", office, dist, re.sub(r"\s+", " ", m.group(1)).upper(),
+                                 {"Democrat": "DEMOCRAT"}.get(m.group(2), m.group(2).upper()), False, "TOTAL", int(v)))
+        if office:
+            carry[group] = (office, dist)  # the contest may run on (its title, or its last candidates, on the next page)
+    df = pd.DataFrame(rows, columns=COLS).groupby(COLS[:-1], as_index=False)["votes"].sum()
+    print("MS 2015", len(df), df.groupby("office")["votes"].sum().to_dict(), "districts", df.groupby("office")["district"].nunique().to_dict(), "counties", df["county"].nunique())
+    write("MS", 2015, df, variant="official")
+
+
+def pennsylvania(year: int) -> None:
+    """Department of State returns (electionreturns.pa.gov) → raw/official/pa/2012/:
+    county.csv — POST api/Reports/GenerateReport {ElectionID 27, ElectionsubType G, OfficeIds [12, 13],
+      ExportType C, ReportType C}: county × district × party, no candidate names, "14,208" figures;
+    senate.json / house.json — api/ElectionReturn/GetOfficeData?officeId=12|13&methodName=GetOfficeDetails&
+      electionid=27&electiontype=G&isactive=0: the names, joined on district + party;
+    philadelphia.csv — the City Commissioners' 2012_GENERAL.csv (files7.philadelphiavotes.com), ward × division
+      × vote type, which replaces Philadelphia's county line where its district sum agrees within 1%.
+    Elsewhere each county figure is a COUNTY FLOATING line. 2014: ElectionID 41; the City Commissioners' 2014 file
+    is refused (403) and not on Wayback, so Philadelphia is county level too. A cross-filed (R/D) line leaves party blank for the
+    builder's surname fill."""
+    base = RAW / "official" / "pa" / str(year)
+    fips = county_fips("PA")
+    abbr = {"Republican": "REP", "Democratic": "DEM", "Republican / Democratic": "R/D", "Independent": "IND",
+            "Libertarian": "LIB", "Constitution": "CST", "YORK LIBERTARIAN PARTY": "YLP", "Green": "GRN"}
+    full = {"REP": "REPUBLICAN", "DEM": "DEMOCRAT", "IND": "INDEPENDENT", "LIB": "LIBERTARIAN", "CST": "CONSTITUTION", "YLP": "LIBERTARIAN", "GRN": "GREEN", "R/D": ""}
+    names = {}
+    for f, office in (("senate.json", "SLDU"), ("house.json", "SLDL")):
+        d = json.loads(base.joinpath(f).read_text())
+        d = json.loads(d) if isinstance(d, str) else d
+        for blk in next(iter(d["Election"].values())):
+            for v in blk.values():
+                dist = re.match(r"(\d+)", v[0]["District"]).group(1)
+                for c in v[0]["Candidates"]:
+                    last, _, first = c["CandidateName"].strip().partition(",")
+                    names[(office, dist, c["PartyName"])] = re.sub(r"\s+", " ", f"{first.strip()} {last.strip()}").upper()
+    rows = []
+    with open(base / "county.csv", newline="") as fh:
+        for r in csv.DictReader(fh):
+            office = "SLDU" if r["Office Name"].startswith("Senator") else "SLDL"
+            dist = re.match(r"(\d+)", r["District Name"]).group(1)
+            pa = abbr.get(r["Party Name"])
+            if (office, dist, pa) not in names:  # a one-off party label ("Families 4 Brentley" = F4B): the district's only other line
+                pa = next(k[2] for k in names if k[:2] == (office, dist) and k[2] not in set(abbr.values()))
+            rows.append((fips[re.sub(r"[^a-z]", "", r["County Name"].lower())], r["County Name"].upper(), "COUNTY FLOATING", office, dist,
+                         names[(office, dist, pa)], full.get(pa, "OTHER"), False, "TOTAL", int(r["Votes"].replace(",", "") or 0)))
+    df = pd.DataFrame(rows, columns=COLS)
+    if not (base / "philadelphia.csv").exists():
+        df = df.groupby(COLS[:-1], as_index=False)["votes"].sum()
+        print("PA", year, len(df), df.groupby("office")["votes"].sum().to_dict(), "districts", df.groupby("office")["district"].nunique().to_dict())
+        write("PA", year, df, variant="official")
+        return
+    ph = pd.read_csv(base / "philadelphia.csv", dtype=str, na_filter=False)
+    ph = ph[ph["OFFICE"].str.contains(r"GENERAL ASSEMBLY|STATE SENATOR|SENATOR IN THE GENERAL", regex=True)]
+    # The 2024 layer names a division "PHILADELPHIA W 1 P 1-:-10" (its id tail); the same text lets the builder match it.
+    anchor = json.loads((ROOT / "data-entry" / "precincts" / "anchors" / "PA.json").read_text())["precincts"]
+    tail = {g.split("-:-")[1]: g.split("-:-", 1)[1] for g in (str(a.get("geoid") or "") for a in anchor.values()) if g.startswith("PHILADELPHIA-:-")}
+    part = []
+    for w, dv, off, nm, pty, v in zip(ph.WARD, ph.DIVISION, ph.OFFICE, ph.NAME, ph.PARTY, ph.VOTES):
+        m = re.search(r"(\d+)(?:ST|ND|RD|TH) DISTRICT", off)
+        office = "SLDU" if "SENAT" in off else "SLDL"
+        wi = "WRITE" in nm.upper()
+        pn = f"PHILADELPHIA W {int(w)} P {int(dv)}"
+        part.append(("42101", "PHILADELPHIA", tail.get(pn, pn), office, m.group(1),
+                     "WRITE-IN" if wi else re.sub(r"\s+", " ", nm).upper(), "" if wi else {"DEMOCRATIC": "DEMOCRAT"}.get(pty.upper(), pty.upper()), wi, "TOTAL", int(v or 0)))
+    ph = pd.DataFrame(part, columns=COLS)
+    keep, used = [], 0
+    for (office, dist), p in ph.groupby(["office", "district"]):
+        b = df[(df.county == "42101") & (df.office == office) & (df.district == dist)]
+        pv = p.loc[~p.writein, "votes"].sum()
+        if len(b) and abs(pv - b["votes"].sum()) <= 0.01 * b["votes"].sum():
+            df = df.drop(b.index)
+            keep.append(p)
+        else:
+            print("  Philadelphia kept as county line:", office, dist, pv, b["votes"].sum())
+    df = pd.concat([df, *keep], ignore_index=True).groupby(COLS[:-1], as_index=False)["votes"].sum()
+    print("PA", year, len(df), df.groupby("office")["votes"].sum().to_dict(), "districts", df.groupby("office")["district"].nunique().to_dict(), "Philadelphia contests", len(keep))
+    write("PA", year, df, variant="official")
+
+
+def kentucky_by_county(year: int) -> None:
+    """State Board of Elections official results by county (elect.ky.gov 2012genresults.pdf, "2014 General
+    Election Results.pdf") → raw/official/ky/{year}.pdf, read with pdftotext -layout. A block per district:
+    "1st Representative District" / "3rd Senatorial District", a line of first names and a line of SURNAMES over
+    the vote columns, county lines, "Total Votes". Names go to the column whose right edge is nearest. The PDF
+    carries no party: the builder fills it by surname from the site's results. Each county figure is a COUNTY
+    FLOATING line; there is no statewide precinct file."""
+    import subprocess
+    fips = county_fips("KY")
+    pdf = RAW / "official" / "ky" / f"{year}.pdf"
+    txt = pdf.with_suffix(".txt")
+    if not txt.exists():
+        subprocess.run(["pdftotext", "-layout", str(pdf), str(txt)], check=True)
+    lines = txt.read_text().replace("\f", "\n").split("\n")
+    num = re.compile(r"\d[\d,]*")
+    rows = []
+    i = 0
+    while i < len(lines):
+        m = re.search(r"(\d+)(?:st|nd|rd|th) (Representative|Senatorial) District", lines[i])
+        if not m:
+            i += 1
+            continue
+        office, dist = ("SLDU" if m.group(2) == "Senatorial" else "SLDL"), m.group(1)
+        j = i + 1
+        head = []
+        while j < len(lines) and not re.match(r"^\s*[A-Z][A-Za-z. ]+?\s{2,}\d", lines[j]):
+            if lines[j].strip():
+                head.append(lines[j])
+            j += 1
+        body = []
+        while j < len(lines) and lines[j].strip() and not lines[j].strip().startswith("Total Votes"):
+            body.append(lines[j])
+            j += 1
+        if not body:
+            i = j
+            continue
+        edges = [x.end() for x in num.finditer(body[0])]
+        cand = [[] for _ in edges]
+        for h in head[-2:]:
+            for t in re.finditer(r"\S+(?: \S+)*", h):
+                k = min(range(len(edges)), key=lambda e: abs(edges[e] - t.end()))
+                cand[k].append(t.group(0))
+        cand = [re.sub(r"\s+", " ", " ".join(c)).upper() for c in cand]
+        for ln in body:
+            cm = re.match(r"^\s*(.+?)\s{2,}(\d.*)$", ln)
+            vals = [int(v.replace(",", "")) for v in num.findall(cm.group(2))]
+            if len(vals) != len(cand):
+                raise ValueError(f"KY {year} {office} {dist}: {ln}")
+            cn = cm.group(1).strip()
+            for c, v in zip(cand, vals):
+                wi = "WRITE" in c
+                rows.append((fips[re.sub(r"[^a-z]", "", cn.lower())], cn.upper(), "COUNTY FLOATING", office, dist, "WRITE-IN" if wi else c, "", wi, "TOTAL", v))
+        i = j
+    df = pd.DataFrame(rows, columns=COLS).groupby(COLS[:-1], as_index=False)["votes"].sum()
+    print("KY", year, len(df), df.groupby("office")["votes"].sum().to_dict(), "districts", df.groupby("office")["district"].nunique().to_dict(), "counties", df["county"].nunique())
+    write("KY", year, df, variant="official")
+
+
+def nebraska_by_county(year: int) -> None:
+    """Secretary of State official canvass (sos.nebraska.gov 2012-general-canvass.pdf, 2014-General-Canvass-
+    Recount-Final.pdf) → raw/official/ne/{year}.pdf, read with pdftotext -layout. Section "Member of the
+    Legislature": blocks "District N", a header of candidate names (a long name may wrap onto a line above), then
+    "County  figure figure" lines and a TOTAL. 2012 sets two blocks side by side: each page is cut at the column
+    where its right-hand "District" titles start. The ballot is nonpartisan; the builder fills party by surname
+    from the site's results (known affiliation). Each county figure is a COUNTY FLOATING line."""
+    import subprocess
+    fips = county_fips("NE")
+    pdf = RAW / "official" / "ne" / f"{year}.pdf"
+    txt = pdf.with_suffix(".txt")
+    if not txt.exists():
+        subprocess.run(["pdftotext", "-layout", str(pdf), str(txt)], check=True)
+    text = txt.read_text()
+    a = [m.start() for m in re.finditer(r"(?m)^\s*Member of the Legislature\s*$", text)][-1]
+    b = re.search(r"(?m)^\s*(Public Service Commissioner|Member of the State Board of Education)\s*$", text[a:])
+    sec = text[a:a + b.start()] if b else text[a:]
+    streams = []
+    for page in sec.split("\f"):
+        lines = page.split("\n")
+        cuts = [m.start() for ln in lines for m in re.finditer(r"District \d+", ln) if m.start() > 30]
+        if cuts:
+            c = min(cuts)
+            streams.append([ln[:c] for ln in lines])
+            streams.append([ln[c:] for ln in lines])
+        else:
+            streams.append(lines)
+    num = r"\d[\d,]*"
+    rows = []
+    for lines in streams:
+        dist, head = None, []
+        for ln in lines:
+            m = re.match(r"^\s*District (\d+)\b", ln)
+            if m:
+                dist, head, cand = m.group(1), [], None
+                continue
+            if dist is None or not ln.strip():
+                continue
+            dm = re.match(rf"^\s*([A-Za-z][A-Za-z. ]*?)\s+((?:{num}\s*)+)$", ln.rstrip())
+            if dm:
+                if head:
+                    toks = [t for t in re.finditer(r"\S+(?: \S+)*", head[-1]) if t.group(0) != "County"]
+                    cand = [[t.group(0)] for t in toks]
+                    for h in head[:-1]:
+                        for t in re.finditer(r"\S+(?: \S+)*", h):
+                            k = min(range(len(toks)), key=lambda e: abs(toks[e].end() - t.end()))
+                            cand[k].insert(0, t.group(0))
+                    cand = [re.sub(r"\s+", " ", " ".join(c)).upper() for c in cand]
+                    head = []
+                cn = dm.group(1).strip()
+                if cn.upper() == "TOTAL" or cand is None:
+                    continue
+                vals = [int(v.replace(",", "")) for v in re.findall(num, dm.group(2))]
+                if len(vals) != len(cand):
+                    raise ValueError(f"NE {year} LD{dist}: {cand} {ln}")
+                for c, v in zip(cand, vals):
+                    wi = "WRITE" in c or "SCATTER" in c
+                    rows.append((fips[re.sub(r"[^a-z]", "", cn.lower())], cn.upper(), "COUNTY FLOATING", "SLDU", dist, "WRITE-IN" if wi else c, "", wi, "TOTAL", v))
+            elif not re.search(r"Page \d+", ln):
+                head.append(ln)
+    df = pd.DataFrame(rows, columns=COLS).groupby(COLS[:-1], as_index=False)["votes"].sum()
+    print("NE", year, len(df), df["votes"].sum(), "districts", df["district"].nunique(), "counties", df["county"].nunique())
+    write("NE", year, df, variant="official")
+
+
+OR_PARTY = {"D": "DEMOCRAT", "R": "REPUBLICAN", "L": "LIBERTARIAN", "C": "CONSTITUTION", "PG": "PACIFIC GREEN", "P": "PROGRESSIVE",
+            "I": "INDEPENDENT", "WF": "WORKING FAMILIES", "NAV": "NONAFFILIATED", "AE": "AMERICANS ELECT"}
+
+
+def oregon_by_county(year: int) -> None:
+    """Secretary of State official abstract of votes (sos.oregon.gov; State Archives records 6873690 for 2012,
+    6873735 for 2014) → raw/official/or/{year}.pdf, read with pdftotext -layout. Under a "State Senator" /
+    "State Representative" heading, blocks "12th District": a line of surnames ("**Krieger" = elected; "Misc"
+    last), a line "County  Wayne (R) …", one line per county, "Total". A fusion tag "(D,WF)" counts for its
+    first party; Misc is write-in. Each county figure is a COUNTY FLOATING line; the county precinct abstracts
+    are mostly scanned images."""
+    import subprocess
+    fips = county_fips("OR")
+    pdf = RAW / "official" / "or" / f"{year}.pdf"
+    txt = pdf.with_suffix(".txt")
+    if not txt.exists():
+        subprocess.run(["pdftotext", "-layout", str(pdf), str(txt)], check=True)
+    num = r"\d[\d,]*"
+    rows, office, dist, sur, cand = [], None, None, None, None
+    for ln in txt.read_text().replace("\f", "\n").split("\n"):
+        t = ln.strip()
+        if t in ("State Senator", "State Representative"):
+            office = "SLDU" if t == "State Senator" else "SLDL"
+            continue
+        if re.match(r"^(Judge|Representative in Congress|US |United States|Governor|Secretary|State Treasurer|Attorney General|Commissioner|Superintendent|Measure|District Attorney)", t):
+            office = None
+            continue
+        if office is None:
+            continue
+        m = re.match(r"^(\d+)(?:st|nd|rd|th) District\b", t)
+        if m:
+            dist, sur, cand = (None if "Position" in t else m.group(1)), None, None
+            continue
+        if dist is None or not t:
+            continue
+        if t.startswith("County"):
+            parts = re.findall(r"(.+?)\s*\(([A-Z,]+)\)", t[len("County"):])
+            if len(sur) - 1 != len(parts):  # two surnames set one space apart
+                one = []
+                for w in " ".join(sur[:-1]).split():
+                    if one and re.fullmatch(r"(?i)jr\.?|sr\.?|i+|iv", w):
+                        one[-1] += " " + w
+                    else:
+                        one.append(w)
+                sur = one + ["MISC"]
+            cand = [(f"{p[0].strip()} {s_.lstrip('*')}".upper(), OR_PARTY.get(p[1].split(",")[0], p[1])) for s_, p in zip(sur, parts)] + [("WRITE-IN", "")]
+            if len(cand) != len(sur):
+                raise ValueError(f"OR {year} {office} {dist}: {sur} {t}")
+            continue
+        dm = re.match(rf"^([A-Za-z][A-Za-z. ]*?)\s+((?:{num}\s*)+)$", t)
+        if dm and cand:
+            cn = dm.group(1).strip()
+            if cn == "Total":
+                continue
+            vals = [int(v.replace(",", "")) for v in re.findall(num, dm.group(2))]
+            if len(vals) != len(cand):
+                raise ValueError(f"OR {year} {office} {dist}: {ln}")
+            for (c, pty), v in zip(cand, vals):
+                rows.append((fips[re.sub(r"[^a-z]", "", cn.lower())], cn.upper(), "COUNTY FLOATING", office, dist, c, pty, c == "WRITE-IN", "TOTAL", v))
+        elif sur is None and not re.search(r"\d", t):
+            sur = re.split(r"\s{2,}", t)
+            if sur[-1].lower().startswith("misc"):
+                sur = sur[:-1]
+            sur = sur + ["MISC"]
+    df = pd.DataFrame(rows, columns=COLS).groupby(COLS[:-1], as_index=False)["votes"].sum()
+    print("OR", year, len(df), df.groupby("office")["votes"].sum().to_dict(), "districts", df.groupby("office")["district"].nunique().to_dict(), "counties", df["county"].nunique())
+    write("OR", year, df, variant="official")
+
+
+def new_york_by_county(year: int) -> None:
+    """State Board of Elections certified returns by county (elections.ny.gov): 2012 senate.pdf / assembly.pdf
+    (read with pdftotext -layout), 2014 senate.xlsx / assembly.xlsx → raw/official/ny/{year}/. Per district: a
+    line of first names, a line "County  surname … Blank Void Scattering Subtotal Total", a line of party
+    labels (one column per ballot line: fusion candidates appear once per party), then "Part of Suffolk" rows and
+    a RECAP. Fusion lines are summed under the candidate's major party (as in the site's results); Scattering is
+    write-in; Blank and Void are dropped. Each county figure is a COUNTY FLOATING line."""
+    import subprocess
+    fips = county_fips("NY")
+    base = RAW / "official" / "ny" / str(year)
+    blocks = []  # (office, district, [names], [parties], [(county, [values])])
+
+    def cells_text(path: Path) -> list[list[str]]:
+        txt = path.with_suffix(".txt")
+        if not txt.exists():
+            subprocess.run(["pdftotext", "-layout", str(path), str(txt)], check=True)
+        return [re.split(r"\s{2,}", ln.strip()) if ln.strip() else [] for ln in txt.read_text().replace("\f", "\n").split("\n")]
+
+    def cells_xlsx(path: Path) -> list[list[str]]:
+        d = pd.read_excel(path, header=None, dtype=str)
+        out = []
+        for r in d.itertuples(index=False):
+            v = ["" if pd.isna(x) else str(x).strip() for x in r]
+            while v and not v[-1]:
+                v.pop()
+            out.append(v)  # keeps column positions: an empty vote cell is 0
+        return out
+
+    for f, office in (("senate", "SLDU"), ("assembly", "SLDL")):
+        lines = cells_text(base / f"{f}.pdf") if year == 2012 else cells_xlsx(base / f"{f}.xlsx")
+        i = 0
+        while i < len(lines):
+            m = re.match(r"^(\d+)(?:st|nd|rd|th)\s+(?:SENATE|ASSEMBLY) DISTRICT", " ".join(lines[i]))
+            if not m:
+                i += 1
+                continue
+            dist = m.group(1)
+            j = i + 1
+            while j < len(lines) and (len(lines[j]) < 2 or lines[j][0] != "County"):  # a stray lone "County" line
+                j += 1
+            first = [x for x in lines[j - 1] if x not in ("", "BVS")]
+            sur = [x for x in lines[j][1:] if x]
+            party = [x for x in lines[j + 1] if x]
+            n = len(party)
+            if sur[n:n + 3] != ["Blank", "Void", "Scattering"]:
+                raise ValueError(f"NY {year} {office} {dist}: {sur} {party}")
+            first = first if len(first) == n else [""] * n
+            names = [re.sub(r"\s+", " ", f"{a} {b}").strip().upper() for a, b in zip(first, sur[:n])]
+            rows_ = []
+            k = j + 2
+            while k < len(lines) and not (lines[k] and lines[k][0] == "RECAP"):
+                c = lines[k]
+                if c and c[0] and c[0] != "Total" and re.search(r"\d", " ".join(c[1:])):
+                    vals = [int(float(v.replace(",", "") or 0)) for v in c[1:]]
+                    rows_.append((c[0], vals))
+                k += 1
+            blocks.append((office, dist, names, party, rows_))
+            i = k
+    major = {"DEM": "DEMOCRAT", "REP": "REPUBLICAN"}
+    rows = []
+    for office, dist, names, party, rows_ in blocks:
+        n = len(names)
+        main = {}
+        for nm, pty in zip(names, party):
+            if pty in major:
+                main.setdefault(nm, major[pty])
+        for county, vals in rows_:
+            if len(vals) != n + 5:
+                raise ValueError(f"NY {year} {office} {dist}: {county} {vals}")
+            cn = re.sub(r"^Part of\s+", "", county).rstrip("*").strip()
+            fp = fips[re.sub(r"[^a-z]", "", cn.lower())]
+            for nm, pty, v in zip(names, party, vals[:n]):
+                rows.append((fp, cn.upper(), "COUNTY FLOATING", office, dist, nm, main.get(nm, pty), False, "TOTAL", v))
+            rows.append((fp, cn.upper(), "COUNTY FLOATING", office, dist, "WRITE-IN", "", True, "TOTAL", vals[n + 2]))
+    df = pd.DataFrame(rows, columns=COLS).groupby(COLS[:-1], as_index=False)["votes"].sum()
+    print("NY", year, len(df), df.groupby("office")["votes"].sum().to_dict(), "districts", df.groupby("office")["district"].nunique().to_dict(), "counties", df["county"].nunique())
+    write("NY", year, df, variant="official")
+
+
+def colorado(year: int) -> None:
+    """Secretary of State precinct-level results (sos.state.co.us/pubs/elections/Results/{year}/
+    2012GeneralPrecinctLevelResults.xlsx, 2014GeneralPrecinctResults.xlsx; the live files are gone, Wayback copies)
+    → raw/official/co/{year}.xlsx. Long form: County, Precinct (10 digits: CD, SD, HD, county, then the county's
+    3-digit precinct number, which the 2024 layer names), Office ("State Senate - District 19", "State
+    Representative - District 1"), Candidate, Party ("Democratic Party"), Candidate Votes. A county "Provisional"
+    row enters as COUNTY FLOATING."""
+    fips = county_fips("CO")
+    d = pd.read_excel(RAW / "official" / "co" / f"{year}.xlsx", dtype=str).fillna("")
+    d = d[d["Office/Issue/Judgeship"].str.match(r"State (Senate|Representative) - District \d+")]
+    rows = []
+    for cn, pc, off, cand, pty, v in zip(d["County"], d["Precinct"], d["Office/Issue/Judgeship"], d["Candidate"], d["Party"], d["Candidate Votes"]):
+        m = re.match(r"State (Senate|Representative) - District (\d+)", off)
+        pc = pc.strip()
+        prec = pc[-3:] if re.fullmatch(r"\d{10}", pc) else "COUNTY FLOATING"
+        wi = "write" in cand.lower()
+        party = re.sub(r"\s*Party$", "", pty.strip()).upper()
+        rows.append((fips[re.sub(r"[^a-z]", "", cn.lower())], cn.upper(), prec, "SLDU" if m.group(1) == "Senate" else "SLDL", m.group(2),
+                     "WRITE-IN" if wi else re.sub(r"\s+", " ", cand).strip().upper(), "" if wi else {"DEMOCRATIC": "DEMOCRAT"}.get(party, party), wi, "TOTAL", int(float(v or 0))))
+    df = pd.DataFrame(rows, columns=COLS).groupby(COLS[:-1], as_index=False)["votes"].sum()
+    print("CO", year, len(df), df.groupby("office")["votes"].sum().to_dict(), "districts", df.groupby("office")["district"].nunique().to_dict(), "floating", (df.precinct == "COUNTY FLOATING").sum())
+    write("CO", year, df, variant="official")
+
+
+def florida_dos(year: int) -> None:
+    """Division of Elections precinct-level results (dos.fl.gov/media/697204/precinctlevelelectionresults2012gen.zip,
+    …/697201/…2014gen.zip) → raw/official/fl/{year}/ one tab-separated txt per county, no header: county code, county
+    name, election no., date, name, precinct id, precinct name, 4 registration counts, contest ("State
+    Representative"), district (" District 20"), contest code, candidate (or WriteinVotes/OverVotes/UnderVotes),
+    party, voter id, candidate no., votes. The precinct id is the number the 2024 layer names; absentee/early/
+    provisional pseudo-precincts are spread in their county by the builder. Unopposed races are not on the ballot."""
+    import glob
+    fips = county_fips("FL")
+    rows = []
+    for f in sorted(glob.glob(str(RAW / "official" / "fl" / str(year) / "*.txt"))):
+        with open(f, encoding="latin-1") as fh:
+            for ln in fh:
+                x = ln.rstrip("\r\n").split("\t")
+                contest = x[11].strip().title() if len(x) >= 19 else ""
+                pm = re.fullmatch(r"(House|Senate) (\d+)", contest)  # Polk 2014 names its contests "House 39", "Senate 14"
+                if pm:
+                    contest, x[12] = ("State Senator" if pm.group(1) == "Senate" else "State Representative"), pm.group(2)
+                if contest not in ("State Senator", "State Representative"):
+                    continue
+                cand = x[14].strip()
+                if cand.replace(" ", "").lower() in ("overvotes", "undervotes", "timesovervoted", "timesblankvoted"):
+                    continue
+                wi = cand.replace(" ", "").lower() == "writeinvotes"
+                party = x[15].strip()
+                rows.append((fips[re.sub(r"[^a-z]", "", x[1].lower())], x[1].strip().upper(), x[5].strip(), "SLDU" if contest == "State Senator" else "SLDL",
+                             re.search(r"(\d+)", x[12]).group(1), "WRITE-IN" if wi else re.sub(r"\s+", " ", cand).upper(),
+                             "" if wi else {"DEM": "DEMOCRAT", "REP": "REPUBLICAN", "NPA": "INDEPENDENT", "LPF": "LIBERTARIAN", "GRE": "GREEN"}.get(party, party), wi, "TOTAL", int(x[18] or 0)))
+    df = pd.DataFrame(rows, columns=COLS).groupby(COLS[:-1], as_index=False)["votes"].sum()
+    print("FL", year, len(df), df.groupby("office")["votes"].sum().to_dict(), "districts", df.groupby("office")["district"].nunique().to_dict(), "counties", df["county"].nunique())
+    write("FL", year, df, variant="official")
+
+
+def hawaii(year: int) -> None:
+    """Office of Elections media file (files.hawaii.gov/elections/files/results/{year}/general/media.txt) →
+    raw/official/hi/{year}_media.txt. One row per precinct ("01-01" = House district - precinct, the 2024 layer's
+    naming), contest ("State Senator, Dist 4"), choice ("(D) SOLOMON, Malama", party code), and absentee + early +
+    election-day votes. County from the 2011 House district (1–7 Hawaii, 8–13 Maui, 14–16 Kauai, 17–51 Honolulu).
+    Seats decided at the primary are not on the general ballot."""
+    d = pd.read_csv(RAW / "official" / "hi" / f"{year}_media.txt", dtype=str).fillna("")
+    d = d[d["Contest_title"].str.match(r"State (Senator|Representative), Dist")]
+    county = lambda hd: "15001" if hd <= 7 else "15009" if hd <= 13 else "15007" if hd <= 16 else "15003"  # noqa: E731
+    cname = {"15001": "HAWAII", "15009": "MAUI", "15007": "KAUAI", "15003": "HONOLULU"}
+    rows = []
+    for r in d.itertuples(index=False):
+        m = re.match(r"State (Senator|Representative), Dist\w*\.?\s*(\d+)", r.Contest_title)
+        c = county(int(r.Precinct_Name.split("-")[0]))
+        name = re.sub(r"^\([A-Z]+\)\s*", "", r.Candidate_name).strip()
+        last, _, first = name.partition(",")
+        v = sum(int(x or 0) for x in (r.Absentee_votes, r.Early_votes, r.Election_Votes))
+        rows.append((c, cname[c], r.Precinct_Name, "SLDU" if m.group(1) == "Senator" else "SLDL", m.group(2), f"{first.strip()} {last.strip()}".strip().upper(),
+                     {"DEM": "DEMOCRAT", "REP": "REPUBLICAN", "GRE": "GREEN", "LIB": "LIBERTARIAN"}.get(r.Choice_party, r.Choice_party), False, "TOTAL", v))
+    df = pd.DataFrame(rows, columns=COLS).groupby(COLS[:-1], as_index=False)["votes"].sum()
+    print("HI", year, len(df), df.groupby("office")["votes"].sum().to_dict(), "districts", df.groupby("office")["district"].nunique().to_dict())
+    write("HI", year, df, variant="official")
+
+
+def delaware(year: int) -> None:
+    """Department of Elections "Statewide Results By Election District" (elections.delaware.gov/elections/
+    resultsarchive/elect12/elect12_general/data/stwres.txt; elect14/elect14_General/…) → raw/official/de/
+    {year}_stwres.txt. Semicolon text in blocks: the contest ("STATE SENATOR DISTRICT 1;"), a row of candidates
+    ("MCDOWELL H", three columns each), their parties, an MC;ABS;TOTAL row, then "ED-RD;Total;mc;abs;total;…" rows
+    and an "RD Tot" row. A Senate district comes as one block per representative district. The 2024 layer names
+    the same unit RD-ED; the county is the 2024 layer's for that ED, else the county most of its RD lies in. State note:
+    2012 SD 19 votes shown for Bodenweiser are Pettyjohn's (he replaced him on the ballot)."""
+    from collections import Counter
+    anchor = json.loads((ROOT / "data-entry" / "precincts" / "anchors" / "DE.json").read_text())["precincts"]
+    ed = {str(a["name"]): str(a["county"]) for a in anchor.values()}
+    rdc = {}
+    for nm, c in ed.items():
+        rdc.setdefault(nm.split("-")[0], Counter())[c] += 1
+    cname = {"10001": "KENT", "10003": "NEW CASTLE", "10005": "SUSSEX"}
+    pw = {"DEMOCRATIC": "DEMOCRAT", "REPUBLICAN": "REPUBLICAN", "LIBERTARIN": "LIBERTARIAN", "LIBERTARIAN": "LIBERTARIAN", "IND OF DEL": "INDEPENDENT PARTY OF DELAWARE",
+          "GREEN": "GREEN", "WORKING FAM": "WORKING FAMILIES", "NON PARTISAN": "NONPARTISAN"}
+    lines = [[c.strip() for c in ln.split(";")] for ln in (RAW / "official" / "de" / f"{year}_stwres.txt").read_text(encoding="latin-1").splitlines()]
+    rows = []
+    i = 0
+    while i < len(lines):
+        m = re.fullmatch(r"STATE (SENATOR|REPRESENTATIVE) DISTRICT (\d+)", lines[i][0])
+        if not m:
+            i += 1
+            continue
+        office, dist = ("SLDU" if m.group(1) == "SENATOR" else "SLDL"), m.group(2)
+        h = next(k for k in range(i + 1, i + 6) if lines[k][0] == "District")
+        cands = [(k, lines[h][k]) for k in range(2, len(lines[h])) if lines[h][k]]
+        party = lines[h + 1]
+        k = h + 3
+        while k < len(lines) and re.fullmatch(r"\d+-\d+", lines[k][0]):
+            e_, r_ = lines[k][0].split("-")
+            pre = f"{int(r_):02d}-{int(e_):02d}"  # the 2024 layer names it RD-ED
+            c = ed.get(pre) or rdc[f"{int(r_):02d}"].most_common(1)[0][0]
+            for col, nm in cands:
+                if nm.upper() in ("BLANK", "WRITE-IN", "WRITE IN"):
+                    continue
+                v = lines[k][col + 2].replace(" ", "")
+                pt = party[col].strip().upper() if col < len(party) else ""
+                if year == 2012 and office == "SLDU" and dist == "19" and nm.upper().startswith("BODENWEISER"):
+                    nm = "PETTYJOHN B"
+                rows.append((c, cname[c], pre, office, dist, re.sub(r"\s+", " ", nm).upper(), pw.get(pt, pt), False, "TOTAL", int(v or 0)))
+            k += 1
+        i = k
+    df = pd.DataFrame(rows, columns=COLS).groupby(COLS[:-1], as_index=False)["votes"].sum()
+    print("DE", year, len(df), df.groupby("office")["votes"].sum().to_dict(), "districts", df.groupby("office")["district"].nunique().to_dict())
+    write("DE", year, df, variant="official")
+
+
+def _ak_county(rows: list[tuple]) -> list[tuple]:
+    """Alaska precincts carry no borough. The precinct's name ("01-446 Aurora") as in the 2024 layer, else its
+    3-digit number (renumbered with each plan, so second); a district's absentee/early/question lines and anything unmatched
+    take the borough most of that district's matched votes are in."""
+    from collections import Counter, defaultdict
+    anchor = json.loads((ROOT / "data-entry" / "precincts" / "anchors" / "AK.json").read_text())["precincts"]
+    by_no, by_name = {}, {}
+    for a in anchor.values():
+        m = re.match(r"\d+-(\d+)\s+(.*)", str(a["name"]))
+        if m:
+            by_no[m.group(1)] = str(a["county"])
+            by_name[re.sub(r"[^a-z]", "", m.group(2).lower())] = str(a["county"])
+    hd = defaultdict(Counter)
+    got = []
+    for r in rows:
+        m = re.match(r"(\d+)-(\d+)\s+(.*)", r[2])
+        c = (by_name.get(re.sub(r"[^a-z]", "", m.group(3).lower())) or by_no.get(m.group(2))) if m else None  # numbers change with each plan
+        got.append(c)
+        if c and m:
+            hd[int(m.group(1))][c] += r[-1]
+    out = []
+    for r, c in zip(rows, got):
+        if c is None:
+            m = re.match(r"(?:District )?(\d+)", r[2])
+            c = hd[int(m.group(1))].most_common(1)[0][0]
+        out.append((c, "", *r[2:]))
+    return out
+
+
+def alaska_2014() -> None:
+    """Division of Elections precinct results (elections.alaska.gov/results/14GENR/data/results-precinct.txt) →
+    raw/official/ak/2014_results-precinct.txt: "precinct", "contest" ("SENATE DISTRICT A", "HOUSE DISTRICT 1 "),
+    "candidate/statistic", party, "Total", votes. Statistic rows dropped. Each House district has "District N -
+    Absentee / Early Voting / Question" lines, spread by the builder in their borough."""
+    rows = []
+    with open(RAW / "official" / "ak" / "2014_results-precinct.txt", encoding="latin-1") as fh:
+        for ln in fh:
+            # not csv.reader: one name carries a stray backslash-quote ("Talerico, David M. \\"")
+            x = re.match(r'^"(.*?)"\s*,"(.*?)"\s*,"(.*)"\s*,"(\w*)"\s*,"\w+"\s*,(\d+)', ln)
+            if not x:
+                continue
+            pre, contest, cand, party, v = (g.strip() for g in x.groups())
+            cand = cand.replace("\\", "").replace('"', "").strip()
+            m = re.fullmatch(r"(SENATE|HOUSE) DISTRICT (\w+)", contest)
+            if not m or cand.startswith(("Number of", "Registered", "Times ")):
+                continue
+            wi = "write" in cand.lower()
+            last, _, first = cand.partition(",")
+            rows.append(("", "", pre, "SLDU" if m.group(1) == "SENATE" else "SLDL", m.group(2), "WRITE-IN" if wi else f"{first.strip()} {last.strip()}".strip().upper(),
+                         "" if wi else {"DEM": "DEMOCRAT", "REP": "REPUBLICAN", "LIB": "LIBERTARIAN", "NA": "NONPARTISAN", "NP": "NONPARTISAN"}.get(party, party), wi, "TOTAL", int(v or 0)))
+    df = pd.DataFrame(_ak_county(rows), columns=COLS).groupby(COLS[:-1], as_index=False)["votes"].sum()
+    print("AK 2014", len(df), df.groupby("office")["votes"].sum().to_dict(), "districts", df.groupby("office")["district"].nunique().to_dict(), "boroughs", df["county"].nunique())
+    write("AK", 2014, df, variant="official")
+
+
+def north_carolina(year: int) -> None:
+    """State Board of Elections precinct results (dl.ncsbe.gov/ENRS/2012_11_06/results_pct_20121106.zip,
+    …/2014_11_04/results_pct_20141104.zip) → raw/official/nc/{year}.zip. 2012 quoted CSV (county, precinct
+    "01_PATTERSON", contest, choice, party, …, total votes); 2014 tab-separated (County, Precinct "064", Contest
+    Name, Choice, Choice Party, …, Total Votes). Contests "NC STATE SENATE DISTRICT 24", "NC HOUSE OF
+    REPRESENTATIVES DISTRICT 001". The precinct code (before "_") is the 2024 layer's name; ABSENTEE / ONE STOP /
+    PROVISIONAL / TRANSFER / CURBSIDE pools are spread in the county by the builder."""
+    import io
+    import zipfile
+    fips = county_fips("NC")
+    z = zipfile.ZipFile(RAW / "official" / "nc" / f"{year}.zip")
+    raw = z.read(z.namelist()[0]).decode("latin-1")
+    d = pd.read_csv(io.StringIO(raw), sep="," if year == 2012 else "\t", dtype=str, na_filter=False)
+    d.columns = [c.strip().lower() for c in d.columns]
+    cn, pc, ct, ch, pt, tv = (("county", "precinct", "contest", "choice", "party", "total votes") if year == 2012 else
+                              ("county", "precinct", "contest name", "choice", "choice party", "total votes"))
+    d = d[d[ct].str.match(r"NC (STATE SENATE|HOUSE OF REPRESENTATIVES) DISTRICT \d+")]
+    rows = []
+    for c, p_, con, cand, party, v in zip(d[cn], d[pc], d[ct], d[ch], d[pt], d[tv]):
+        m = re.match(r"NC (STATE SENATE|HOUSE OF REPRESENTATIVES) DISTRICT (\d+)", con)
+        wi = "write" in cand.lower()
+        rows.append((fips[re.sub(r"[^a-z]", "", c.lower())], c.upper(), p_.split("_")[0].strip(), "SLDU" if m.group(1) == "STATE SENATE" else "SLDL", str(int(m.group(2))),
+                     "WRITE-IN" if wi else re.sub(r"\s+", " ", cand).strip().upper(), "" if wi else {"DEM": "DEMOCRAT", "REP": "REPUBLICAN", "LIB": "LIBERTARIAN", "UNA": "UNAFFILIATED"}.get(party.strip(), party.strip()),
+                     wi, "TOTAL", int(float(v or 0))))
+    df = pd.DataFrame(rows, columns=COLS).groupby(COLS[:-1], as_index=False)["votes"].sum()
+    print("NC", year, len(df), df.groupby("office")["votes"].sum().to_dict(), "districts", df.groupby("office")["district"].nunique().to_dict())
+    write("NC", year, df, variant="official")
+
+
+def minnesota_official(year: int) -> None:
+    """Secretary of State official precinct results (sos.state.mn.us/media/1450/2012mngeneralelectionresults_
+    official_postrecounts.xlsx — canvass of Nov 27 2012 with the Dec 4 recounts of SD 20 and HD 8B; …/media/1448/
+    2014-general-federal-state-results-by-precinct-official.xlsx; Wayback copies, the live site sits behind a
+    captcha) → raw/official/mn/{year}.xlsx, sheet "Results": one row per precinct (PCTNAME is the 2024 layer's name),
+    MNSENDIST / MNLEGDIST ("10B"), votes by party column MNSEN|MNLEG + IP / R / DFL / WI. There are no names: the R
+    and DFL lines take the name in the site's results; IP is "INDEPENDENCE CANDIDATE". No Senate race in 2014."""
+    fips = county_fips("MN")
+    site = json.loads((ROOT / "data-entry" / "state-leg-results" / f"MN-{year}.json").read_text())
+    def nm(ch: str, dist: str, p: str) -> str:
+        for c in (site.get(ch, {}).get("districts", {}).get(dist, {}).get("candidates") or []):
+            if c.get("party") == p:
+                return c["name"].upper()
+        return {"R": "REPUBLICAN CANDIDATE", "D": "DFL CANDIDATE"}[p]
+    d = pd.read_excel(RAW / "official" / "mn" / f"{year}.xlsx", sheet_name="Results", dtype=str).fillna("")
+    rows = []
+    for r in d.to_dict("records"):
+        if not r["COUNTYNAME"]:
+            continue  # the TOTALS row
+        c = fips[re.sub(r"[^a-z]", "", r["COUNTYNAME"].lower())]
+        for pre, office, ch, dcol in (("MNSEN", "SLDU", "senate", "MNSENDIST"), ("MNLEG", "SLDL", "house", "MNLEGDIST")):
+            if f"{pre}TOTAL" not in r or not r[dcol]:
+                continue
+            dist = r[dcol].strip().lstrip("0")
+            for col, party in (("IP", "INDEPENDENCE"), ("R", "REPUBLICAN"), ("DFL", "DEMOCRAT"), ("WI", "")):
+                v = int(float(r.get(pre + col) or 0))
+                if not v:
+                    continue
+                name = "WRITE-IN" if col == "WI" else "INDEPENDENCE CANDIDATE" if col == "IP" else nm(ch, dist, "R" if col == "R" else "D")
+                rows.append((c, r["COUNTYNAME"].upper(), r["PCTNAME"].strip(), office, dist, name, party, col == "WI", "TOTAL", v))
+    df = pd.DataFrame(rows, columns=COLS).groupby(COLS[:-1], as_index=False)["votes"].sum()
+    print("MN", year, len(df), df.groupby("office")["votes"].sum().to_dict(), "districts", df.groupby("office")["district"].nunique().to_dict())
+    write("MN", year, df, variant="official")
+
+
+def michigan(year: int) -> None:
+    """Bureau of Elections precinct results (miboecfr.nictusa.com/cfr/presults/{year}GEN.zip; Wayback copies, the live
+    host sits behind a script challenge) → raw/official/mi/{year}/: tab-separated {yy}vote.txt (year, type, office,
+    district "00100", status, candidate id, county code, city code, ward, precinct, label, votes), {yy}name.txt
+    (office, district, status, candidate id → last, first, middle, party), {yy}city.txt, county.txt. Office 7 =
+    State Senator, 8 = State Representative. Precincts are named as in the 2024 layer: "Holland City Ward 4,
+    Precinct 009" / "Detroit City Precinct 001"; absentee counting boards (precinct ≥ 900, "AVCB") are spread in
+    the county by the builder. No Senate race in 2012."""
+    base = RAW / "official" / "mi" / str(year)
+    fips = county_fips("MI")
+    rd = lambda f: [ln.rstrip("\r\n").split("\t") for ln in open(base / f, encoding="latin-1") if ln.strip()]  # noqa: E731
+    county = {r[0].strip(): r[1].strip() for r in rd("county.txt")}
+    city = {(r[2].strip(), r[3].strip()): r[4].strip() for r in rd(f"{year}city.txt")}
+    names = {}
+    for r in rd(f"{year}name.txt"):
+        if r[2].strip() in ("7", "8"):
+            names[(r[2].strip(), r[3].strip(), r[4].strip(), r[5].strip())] = (re.sub(r"\s+", " ", f"{r[7]} {r[8]} {r[6]}").strip().upper(), r[9].strip())
+    pw = {"DEM": "DEMOCRAT", "REP": "REPUBLICAN", "LIB": "LIBERTARIAN", "GRN": "GREEN", "UST": "US TAXPAYERS", "NLP": "NATURAL LAW", "NPA": "NO PARTY AFFILIATION"}
+    rows = []
+    for r in rd(f"{year}vote.txt"):
+        office = r[2].strip()
+        if office not in ("7", "8"):
+            continue
+        nm, party = names.get((office, r[3].strip(), r[4].strip(), r[5].strip()), ("", ""))
+        cty = county[r[6].strip()]
+        town = city.get((r[6].strip(), r[7].strip()), "").title()
+        ward, pct = r[8].strip().lstrip("0"), int(r[9] or 0)
+        if pct >= 900:
+            prec = f"{town} AVCB {pct}"
+        else:
+            prec = f"{town} Ward {ward}, Precinct {pct:03d}" if ward else f"{town} Precinct {pct:03d}"
+        wi = not nm
+        ck = re.sub(r"[^a-z]", "", cty.lower())
+        rows.append((fips[{"gdtraverse": "grandtraverse"}.get(ck, ck)], town.upper(), prec, "SLDU" if office == "7" else "SLDL", str(int(r[3][:3])),
+                     "WRITE-IN" if wi else nm, "" if wi else pw.get(party, party), wi, "TOTAL", int(r[11] or 0)))
+    df = pd.DataFrame(rows, columns=COLS).groupby(COLS[:-1], as_index=False)["votes"].sum()
+    print("MI", year, len(df), df.groupby("office")["votes"].sum().to_dict(), "districts", df.groupby("office")["district"].nunique().to_dict(), "unnamed", df.writein.sum())
+    write("MI", year, df, variant="official")
+
+
+def ohio_2014() -> None:
+    """Secretary of State 2014 general, precinct by precinct (sos.state.oh.us/SOS/Upload/elections/2014/general/
+    precinct.xlsx; Wayback copy, the live file refuses scripts) → raw/official/oh/2014/precinct.xlsx. Row 0 names
+    the contest over its first column ("State Senate - District 01", "State House of Representatives - District
+    05"), row 1 County, Precinct Code, Precinct Name, …, then "Name (R)" per candidate, row 2 a Total, then one row
+    per precinct. The file has no precinct-level write-ins."""
+    import openpyxl
+    fips = county_fips("OH")
+    wb = openpyxl.load_workbook(RAW / "official" / "oh" / "2014" / "precinct.xlsx", read_only=True, data_only=True)
+    grid = wb[wb.sheetnames[0]].iter_rows(values_only=True)
+    contests, heads = next(grid), next(grid)
+    cols, cur = [], None
+    for j in range(7, len(heads)):
+        if contests[j]:
+            cur = re.sub(r"\s+", " ", str(contests[j])).strip()
+        m = re.match(r"State (Senate|House of Representatives) - District (\d+)", cur or "")
+        if m and heads[j]:
+            cols.append((j, "SLDU" if m.group(1) == "Senate" else "SLDL", str(int(m.group(2))), str(heads[j]).strip()))
+    rows = []
+    for r in grid:
+        if not r[0] or r[0] == "Total" or not r[2]:
+            continue
+        for j, office, dist, head in cols:
+            v = r[j]
+            if not v:
+                continue
+            pm = re.search(r"\(([A-Z]+)\)\s*$", head)
+            party = {"R": "REPUBLICAN", "D": "DEMOCRAT", "L": "LIBERTARIAN", "G": "GREEN", "C": "CONSTITUTION"}.get(pm.group(1), "") if pm else ""
+            rows.append((fips[re.sub(r"[^a-z]", "", str(r[0]).lower())], str(r[0]).upper(), str(r[2]).strip().upper(), office, dist,
+                         re.sub(r"\s*\([A-Z]+\)\s*$", "", head).upper(), party, False, "TOTAL", int(v)))
+    df = pd.DataFrame(rows, columns=COLS).groupby(COLS[:-1], as_index=False)["votes"].sum()
+    print("OH 2014", len(df), df.groupby("office")["votes"].sum().to_dict(), "districts", df.groupby("office")["district"].nunique().to_dict())
+    write("OH", 2014, df, variant="official")
+
+
+def tennessee(year: int) -> None:
+    """Secretary of State precinct totals (share.tn.gov/sos/election/results/2012-11/November2012.xlsx, Wayback copy;
+    sos-tn-gov-files.s3.amazonaws.com/20141104_PrecinctTotals.xlsx) → raw/official/tn/{year}.xlsx. One row per
+    precinct × contest with ten candidate slots. 2012: District column, OFFICENAME "Tennessee Senate District",
+    names ". Dennis Powers - (R)", Tally{n}. 2014: OFFICENAME "Tennessee House of Representatives District 12",
+    RNAME{n}, PARTY{n} spelled out, PVTALLY{n}. Precinct names are the 2024 layer's."""
+    fips = county_fips("TN")
+    d = pd.read_excel(RAW / "official" / "tn" / f"{year}.xlsx", dtype=str).fillna("")
+    d = d[d["OFFICENAME"].str.match(r"Tennessee (Senate|House of Representatives) District")]
+    pw = {"R": "REPUBLICAN", "D": "DEMOCRAT", "I": "INDEPENDENT", "G": "GREEN", "C": "CONSTITUTION", "L": "LIBERTARIAN",
+          "REPUBLICAN": "REPUBLICAN", "DEMOCRATIC": "DEMOCRAT", "INDEPENDENT": "INDEPENDENT", "GREEN": "GREEN", "CONSTITUTION": "CONSTITUTION"}
+    rows = []
+    for r in d.to_dict("records"):
+        office = "SLDU" if "Senate" in r["OFFICENAME"] else "SLDL"
+        dist = r["District"] if year == 2012 else re.search(r"(\d+)\s*$", r["OFFICENAME"]).group(1)
+        dist = str(int(float(dist)))
+        for k in range(1, 11):
+            if year == 2012:
+                raw, v = r.get(f"BName{k}", ""), r.get(f"Tally{k}", "")
+                pm = re.search(r"-\s*\(([A-Z]+)\)\s*$", raw)
+                party = pm.group(1) if pm else ""
+                name = re.sub(r"\s*-\s*\([A-Z]+\)\s*$", "", raw).lstrip(". ").strip()
+            else:
+                name, party, v = r.get(f"RNAME{k}", "").strip(), r.get(f"PARTY{k}", "").strip().upper(), r.get(f"PVTALLY{k}", "")
+            if not name:
+                continue
+            wi = "write" in name.lower()
+            rows.append((fips[re.sub(r"[^a-z]", "", r["COUNTY"].lower())], r["COUNTY"].upper(), r["PRECINCT"].strip(), office, dist,
+                         "WRITE-IN" if wi else re.sub(r"\s+", " ", name).upper(), "" if wi else pw.get(party, party), wi, "TOTAL", int(float(v or 0))))
+    df = pd.DataFrame(rows, columns=COLS).groupby(COLS[:-1], as_index=False)["votes"].sum()
+    print("TN", year, len(df), df.groupby("office")["votes"].sum().to_dict(), "districts", df.groupby("office")["district"].nunique().to_dict())
+    write("TN", year, df, variant="official")
+
+
+def rhode_island(year: int) -> None:
+    """Board of Elections results files (www.ri.gov/election/results/{year}/general_election/data/rigen{year}l.zip,
+    the long layout) → raw/official/ri/rigen{year}l.asc, fixed width: contest 1-4, candidate 5-7, precinct 8-11,
+    total votes 12-17, election-day and mail 18-29, party 48-50, district type 51-53 (SEN / REP), district 54-57,
+    contest title, candidate 114-151, precinct name 152-181 ("Providence 2801"). The 4-digit precinct is the 2024
+    layer's name; its county comes from the layer, else from the town."""
+    anchor = json.loads((ROOT / "data-entry" / "precincts" / "anchors" / "RI.json").read_text())["precincts"]
+    by_code, by_town = {}, {}
+    for a in anchor.values():
+        by_code[str(a["name"])] = str(a["county"])
+        by_town[re.sub(r"[^a-z]", "", str(a["geoid"]).rsplit(" ", 1)[0].lower())] = str(a["county"])
+    cname = {"44001": "BRISTOL", "44003": "KENT", "44005": "NEWPORT", "44007": "PROVIDENCE", "44009": "WASHINGTON"}
+    rows = []
+    for ln in open(RAW / "official" / "ri" / f"rigen{year}l.asc", encoding="latin-1"):
+        kind = ln[50:53]
+        if kind not in ("SEN", "REP"):
+            continue
+        pc, party, dist, cand, pname = ln[7:11], ln[47:50].strip(), str(int(ln[53:57])), ln[113:151].strip(), ln[151:181].strip()
+        if not re.search(r"GENERAL ASSEMBLY", ln[57:113]):
+            continue
+        c = by_code.get(pc) or by_town[re.sub(r"[^a-z]", "", pname.rsplit(" ", 1)[0].lower())]
+        wi = "WRITE" in cand.upper()
+        rows.append((c, cname[c], pc, "SLDU" if kind == "SEN" else "SLDL", dist, "WRITE-IN" if wi else re.sub(r"\s+", " ", cand).upper(),
+                     "" if wi else {"DEM": "DEMOCRAT", "REP": "REPUBLICAN", "IND": "INDEPENDENT", "MOD": "MODERATE", "LIB": "LIBERTARIAN"}.get(party, party), wi, "TOTAL", int(ln[11:17])))
+    df = pd.DataFrame(rows, columns=COLS).groupby(COLS[:-1], as_index=False)["votes"].sum()
+    print("RI", year, len(df), df.groupby("office")["votes"].sum().to_dict(), "districts", df.groupby("office")["district"].nunique().to_dict())
+    write("RI", year, df, variant="official")
+
+
+def wyoming(year: int) -> None:
+    """Secretary of State county precinct-by-precinct workbooks (sos.wyo.gov/Elections/Docs/{year}/Results/General/
+    2012_Wyoming_General_Results.zip, 2014_Wyoming_General_Election_Results.zip) → raw/official/wy/{year}/
+    {year}_{County}_County_General_PbP.xlsx (the _TBC files hold only ballots cast). Row 0 names the contest
+    ("Senate District 4") over its first column, row 1 the candidates ("Tony \\nRoss (R)"), then Write-Ins, Over
+    Votes, Under Votes; one row per polling place ending in its precinct code ("… Park 1-1", the 2024 layer's
+    "01-01"), and a Total row."""
+    import glob
+    fips = county_fips("WY")
+    rows = []
+    for f in sorted(glob.glob(str(RAW / "official" / "wy" / str(year) / "*_County_General_PbP.xlsx"))):
+        cname = re.match(rf"{year}_(.+)_County_General_PbP", Path(f).stem).group(1).replace("_", " ")
+        d = pd.read_excel(f, sheet_name=0, header=None, dtype=str)
+        cols, cur = [], None
+        for j in range(1, d.shape[1]):
+            h = d.iat[0, j]
+            if isinstance(h, str) and h.strip():
+                m = re.match(r"(Senate|House)\s+District\s+(\d+)", h.strip())  # Sublette: "House  District 20"
+                cur = (("SLDU" if m.group(1) == "Senate" else "SLDL"), str(int(m.group(2)))) if m else None
+            c = d.iat[1, j]
+            if cur and isinstance(c, str) and c.strip() and not re.match(r"(?i)(over|under)\s*votes", c.strip()):
+                cols.append((j, *cur, re.sub(r"\s+", " ", c).strip()))
+        for r in range(2, d.shape[0]):
+            place = str(d.iat[r, 0]).strip()
+            if place in ("nan", "") or place.lower().startswith("total"):
+                continue
+            pm = re.search(r"(\d+)-(\d+)\s*$", place)
+            prec = f"{int(pm.group(1)):02d}-{int(pm.group(2)):02d}" if pm else place
+            for j, office, dist, cand in cols:
+                v = str(d.iat[r, j]).strip().replace(",", "")
+                if not re.fullmatch(r"\d+(\.0)?", v):
+                    continue
+                wi = cand.lower().startswith("write")
+                pt = re.search(r"\(([A-Z]+)\)\s*$", cand)
+                rows.append((fips[re.sub(r"[^a-z]", "", cname.lower())], cname.upper(), prec, office, dist,
+                             "WRITE-IN" if wi else re.sub(r"\s*\([A-Z]+\)\s*$", "", cand).upper(),
+                             "" if wi or not pt else {"R": "REPUBLICAN", "D": "DEMOCRAT", "L": "LIBERTARIAN", "C": "CONSTITUTION", "I": "INDEPENDENT", "CP": "COUNTRY"}.get(pt.group(1), pt.group(1)),
+                             wi, "TOTAL", int(float(v))))
+    df = pd.DataFrame(rows, columns=COLS).groupby(COLS[:-1], as_index=False)["votes"].sum()
+    print("WY", year, len(df), df.groupby("office")["votes"].sum().to_dict(), "districts", df.groupby("office")["district"].nunique().to_dict(), "counties", df.county.nunique())
+    write("WY", year, df, variant="official")
+
+
+def wisconsin(year: int) -> None:
+    """Government Accountability Board ward-by-ward canvass (elections.wi.gov/sites/default/files/Ward%20by%20Ward_
+    11.6.12.xls; …/11.4.2014%20Election%20Results%20-%20all%20offices%20w%20x%20w%20report.xlsx; Wayback copies, the
+    live site sits behind a bot check) → raw/official/wi/{year}/ward_by_ward.xls[x]. One contest a sheet: title
+    ("ASSEMBLY - DISTRICT 1", "STATE SENATE - DISTRICT 2") in column 0 near the top, a party row and a candidate
+    row (last SCATTERING), then rows county (first row of each county only), reporting unit ("TOWN OF EATON Wards
+    1-2", read by the builder's ward matcher), Total Votes Cast, votes. County/Office Totals rows dropped."""
+    import glob
+    fips = county_fips("WI")
+    f = glob.glob(str(RAW / "official" / "wi" / str(year) / "ward_by_ward.xls*"))[0]
+    x = pd.ExcelFile(f)
+    rows = []
+    for sh in x.sheet_names:
+        d = pd.read_excel(x, sheet_name=sh, header=None, dtype=str)
+        title = next(((i, str(d.iat[i, 0]).strip()) for i in range(min(15, d.shape[0])) if re.match(r"(ASSEMBLY|STATE SENATE) [-–] DISTRICT \d+", str(d.iat[i, 0]).strip())), None)
+        if not title:
+            continue
+        ti, t = title
+        m = re.match(r"(ASSEMBLY|STATE SENATE) [-–] DISTRICT (\d+)", t)
+        office, dist = ("SLDU" if m.group(1) == "STATE SENATE" else "SLDL"), m.group(2)
+        if (year, office, dist) == (2012, "SLDU", "33"):
+            continue  # the special-election primary for Zipperer's seat (Farrow v. Kapenga, both R), not a regular race
+        hi = next((i for i in range(ti + 1, min(ti + 12, d.shape[0])) if any(str(v).strip() == "Total Votes Cast" for v in d.iloc[i])), None)
+        if hi is None:
+            print("  WI: no header row on", sh, t)
+            continue
+        cands = [(j, str(d.iat[hi + 1, j]).strip(), str(d.iat[hi, j]).strip()) for j in range(3, d.shape[1]) if pd.notna(d.iat[hi + 1, j]) and str(d.iat[hi + 1, j]).strip()]
+        county = None
+        for r in range(hi + 2, d.shape[0]):
+            c0, unit = d.iat[r, 0], d.iat[r, 1]
+            if pd.notna(c0) and str(c0).strip() and "Totals" not in str(c0):
+                county = str(c0).strip()
+            if pd.isna(unit) or not str(unit).strip() or "Totals" in str(c0) or "Totals" in str(unit):
+                continue
+            for j, cand, party in cands:
+                v = d.iat[r, j]
+                if pd.isna(v) or not str(v).strip():
+                    continue
+                wi = cand.upper() == "SCATTERING"
+                rows.append((fips[re.sub(r"[^a-z]", "", county.lower())], county.upper(), re.sub(r"\s+", " ", str(unit)).strip().upper(), office, dist,
+                             "WRITE-IN" if wi else re.sub(r"\s+", " ", cand).upper(), "" if wi else {"REP": "REPUBLICAN", "DEM": "DEMOCRAT", "IND": "INDEPENDENT", "LIB": "LIBERTARIAN", "WGR": "GREEN", "CON": "CONSTITUTION"}.get(party.upper(), party.upper()),
+                             wi, "TOTAL", int(float(v))))
+    df = pd.DataFrame(rows, columns=COLS).groupby(COLS[:-1], as_index=False)["votes"].sum()
+    print("WI", year, len(df), df.groupby("office")["votes"].sum().to_dict(), "districts", df.groupby("office")["district"].nunique().to_dict())
+    write("WI", year, df, variant="official")
+
+
+def missouri_by_county(year: int) -> None:
+    """Secretary of State official returns by county (sos.mo.gov/CMSImages/ElectionResultsStatistics/
+    OfficialResults11-6-12.pdf, …11-4-14.pdf; Wayback copies, the live site blocks scripts) → raw/official/mo/
+    {year}.pdf, read with pdftotext -layout. Blocks "State Senator - District 3" / "State Representative - District
+    1": a header of party and candidate names wrapped over several lines, one line per county ("St. Louis City",
+    and Kansas City, its own election authority), a Total line; the last figure is the row total. Candidates are
+    put in column order by where their surname sits in the header, from the site's results (which give party).
+    Kansas City goes to whichever of Jackson / Clay / Platte / Cass the district otherwise has (Jackson if none).
+    Each county figure is a COUNTY FLOATING line; there is no statewide precinct file."""
+    import subprocess
+    fips = county_fips("MO")
+    fips["stlouiscity"], fips["stlouis"] = "29510", "29189"
+    site = json.loads((ROOT / "data-entry" / "state-leg-results" / f"MO-{year}.json").read_text())
+    pdf = RAW / "official" / "mo" / f"{year}.pdf"
+    txt = pdf.with_suffix(".txt")
+    if not txt.exists():
+        subprocess.run(["pdftotext", "-layout", str(pdf), str(txt)], check=True)
+    lines = txt.read_text().replace("\f", "\n").split("\n")
+    num = r"\d[\d,]*"
+    rows, bad = [], []
+    i = 0
+    while i < len(lines):
+        m = re.match(r"^\s*State (Senator|Representative) - District (\d+)\b", lines[i])
+        if not m:
+            i += 1
+            continue
+        office, ch, dist = ("SLDU", "senate", m.group(2)) if m.group(1) == "Senator" else ("SLDL", "house", m.group(2))
+        head, body = [], []
+        j = i + 1
+        while j < len(lines) and not re.match(rf"^\s*[A-Z][A-Za-z. ]+?\s{{2,}}{num}(\s|$)", lines[j]):
+            head.append(lines[j])
+            j += 1
+        while j < len(lines) and re.match(rf"^\s*[A-Z][A-Za-z. ]+?\s{{2,}}{num}(\s|$)", lines[j]):
+            body.append(lines[j])
+            j += 1
+        i = j
+        cands = site.get(ch, {}).get("districts", {}).get(dist, {}).get("candidates") or []
+        htxt = "\n".join(head).upper()
+        pos = []
+        for c in cands:
+            sur = re.sub(r",? (JR|SR|II|III|IV)\.?$", "", c["name"].upper()).split()[-1]
+            best = None
+            for part in dict.fromkeys([sur, sur.split("-")[-1]]):  # "Chappelle-" / "Nadal" wrap over two lines
+                for hl in head:
+                    k = hl.upper().find(part)
+                    if k >= 0:
+                        best = k + len(part) if best is None else min(best, k + len(part))
+                if best is not None:
+                    break
+            pos.append((best, c))
+        found = sorted([(p_, c) for p_, c in pos if p_ is not None], key=lambda t: t[0])
+        data = [(re.match(r"^\s*(.+?)\s{2,}", ln).group(1).strip(), [int(v.replace(",", "")) for v in re.findall(num, ln[re.match(r"^\s*(.+?)\s{2,}", ln).end():])]) for ln in body]
+        data = [(cn, v) for cn, v in data if cn != "Total"]
+        if not data:
+            continue
+        ncol = len(data[0][1]) - 1
+        if ncol != len(found):
+            # a candidate the site leaves out (a minor party, a write-in): place every name by the column edges of
+            # the first county line, and name the leftover columns from the header words above them
+            ln0 = body[0]
+            edges = [mm.end() for mm in re.finditer(num, ln0[re.match(r"^\s*(.+?)\s{2,}", ln0).end():])]
+            off = re.match(r"^\s*(.+?)\s{2,}", ln0).end()
+            edges = [e + off for e in edges][:ncol]
+            slots: list = [None] * ncol
+            for p_, c in found:
+                k = min(range(ncol), key=lambda e: abs(edges[e] - p_))
+                if slots[k] is None:
+                    slots[k] = c
+            for k in range(ncol):
+                if slots[k] is None:
+                    words = [t.group(0) for hl in head for t in re.finditer(r"\S+(?: \S+)*", hl)
+                             if min(range(ncol), key=lambda e: abs(edges[e] - t.end())) == k and abs(edges[k] - t.end()) < 14]
+                    words = [w for w in words if not re.search(r"(?i)total|official|secretary|returns|general election|\d", w)]
+                    slots[k] = {"name": " ".join(words) or f"CANDIDATE {k + 1}", "party": "O"}
+            found = [(None, c) for c in slots]
+            bad.append((office, dist, ncol, [c["name"] for _, c in found]))
+        cset = {re.sub(r"[^a-z]", "", cn.lower()) for cn, _ in data}
+        kc = next((k for k in ("jackson", "clay", "platte", "cass") if k in cset), "jackson")
+        for cn, vals in data:
+            k = re.sub(r"[^a-z]", "", cn.lower())
+            k = kc if k == "kansascity" else k
+            for (_, c), v in zip(found, vals[:ncol]):
+                rows.append((fips[k], cn.upper(), "COUNTY FLOATING", office, dist, c["name"].upper(),
+                             {"D": "DEMOCRAT", "R": "REPUBLICAN", "L": "LIBERTARIAN"}.get(c.get("party"), "OTHER"), False, "TOTAL", v))
+    for b in bad:
+        print("  MO", year, "a column the site does not name:", b)
+    df = pd.DataFrame(rows, columns=COLS).groupby(COLS[:-1], as_index=False)["votes"].sum()
+    print("MO", year, len(df), df.groupby("office")["votes"].sum().to_dict(), "districts", df.groupby("office")["district"].nunique().to_dict())
+    write("MO", year, df, variant="official")
+
+
+def _ak_sovc(pdf: Path) -> list[tuple]:
+    """One Alaska 2012 statement-of-votes PDF → (precinct, contest, candidate, votes) rows. Read from pdftotext -bbox
+    word boxes: candidate headers are set sideways (a column's words share an x, read bottom to top); every contest
+    group runs "Reg. Voters", "Total Votes", candidates, "Write-In Votes", and the contest titles sit above the groups
+    in the same left-to-right order; a figure belongs to the column whose x is nearest."""
+    import html
+    import subprocess
+    out = subprocess.run(["pdftotext", "-bbox", str(pdf), "-"], capture_output=True, text=True, check=True).stdout
+    rows = []
+    for page in out.split("<page ")[1:]:
+        words = [(float(a), float(b), float(c), float(d), html.unescape(t)) for a, b, c, d, t in
+                 re.findall(r'<word xMin="([\d.]+)" yMin="([\d.]+)" xMax="([\d.]+)" yMax="([\d.]+)">([^<]*)</word>', page)]
+        side = [w for w in words if 6.5 <= (w[2] - w[0]) <= 8.0 and (w[3] - w[1]) > 1.15 * (w[2] - w[0])]  # sideways: one line-height wide
+        flat = [w for w in words if w not in side]
+        cols: dict[int, list] = {}
+        for w in side:
+            cols.setdefault(round(w[0]), []).append(w)
+        heads = sorted((x, " ".join(t[4] for t in sorted(ws, key=lambda t: -t[3]))) for x, ws in cols.items())
+        # merge columns a point or two apart
+        merged = []
+        for x, t in heads:
+            if merged and x - merged[-1][0] < 3:
+                merged[-1] = (merged[-1][0], merged[-1][1] + " " + t)
+            else:
+                merged.append((x, t))
+        heads = merged
+        if not heads:
+            continue
+        top = min(w[1] for w in side)
+        lines: dict[int, list] = {}
+        for w in flat:
+            lines.setdefault(round(w[1]), []).append(w)
+        titles = []
+        for y, ws in sorted(lines.items()):
+            if y >= top - 15:  # a short header word ("M.", "Jr.") set level sits just above the data
+                continue
+            ws = sorted(ws)
+            # titles: runs of upper-case words separated by a gap
+            run, last = [], None
+            for w in ws:
+                if last is not None and w[0] - last > 20:
+                    titles.append((run[0][0], " ".join(r[4] for r in run)))
+                    run = []
+                run.append(w)
+                last = w[2]
+            if run:
+                titles.append((run[0][0], " ".join(r[4] for r in run)))
+        titles = sorted(t for t in titles if re.fullmatch(r"[A-Z0-9 .,()'-]{4,}", t[1]) and not re.search(r"(?i)state of alaska|november|official|general election|results", t[1]))
+        groups, gi = [], -1
+        for x, t in heads:
+            if t.startswith("Reg. Voters") or t == "Reg. Voters":
+                if not groups or groups[-1][1] or len(groups[-1][2]) > 0:
+                    groups.append([x, None, []])
+            if groups:
+                groups[-1][2].append((x, t))
+        for g, (tx, tt) in zip(groups, titles):
+            g[1] = tt
+        colmap = [(x, g[1], t) for g in groups for x, t in g[2]]
+        for y, ws in sorted(lines.items()):
+            if y <= top:
+                continue
+            ws = sorted(ws)
+            first_x = min(x for x, _, _ in colmap) if colmap else 0
+            name = " ".join(w[4] for w in ws if w[2] < first_x - 5)
+            if not re.match(r"^(\d{2}-\d{3} |District \d+ - )", name):
+                continue
+            for w in ws:
+                if w[2] < first_x - 5 or not re.fullmatch(r"[\d,]+", w[4]):
+                    continue
+                cx = (w[0] + w[2]) / 2
+                x, contest, head = min(colmap, key=lambda c: abs(c[0] - cx))
+                if contest and re.match(r"(SENATE|HOUSE) DISTRICT", contest) and head not in ("Reg. Voters", "Total Votes", "Cards Cast", "% Turnout"):
+                    rows.append((name, contest, head, int(w[4].replace(",", ""))))
+    return rows
+
+
+def alaska_2012() -> None:
+    """Division of Elections 2012 general statements of votes cast, one PDF per House district (elections.alaska.gov/
+    results/12GENR/data/sovc/hd{1..40}.pdf) and the official recounts that replace two races (SOVC-HD34-Recount.pdf,
+    Senate-J-sovc-Official.pdf) → raw/official/ak/2012/. No precinct text file exists for 2012. Rows are precincts
+    ("01-135 Chena Lakes") and each district's Absentee / Question / Early Voting lines; headers "Coghill, John B.
+    Jr. (REP)". Boroughs as for 2014 (_ak_county)."""
+    base = RAW / "official" / "ak" / "2012"
+    got = []
+    for n in range(1, 41):
+        for pre, contest, head, v in _ak_sovc(base / f"hd{n}.pdf"):
+            if contest in ("HOUSE DISTRICT 34", "SENATE DISTRICT J"):
+                continue
+            got.append((pre, contest, head, v))
+    for f in ("12GENR_SOVC-HD34-Recount.pdf", "12GENR_Senate-J-sovc-Official.pdf"):
+        want = "HOUSE DISTRICT 34" if "HD34" in f else "SENATE DISTRICT J"
+        got += [r for r in _ak_sovc(base / f) if r[1] == want]
+    rows = []
+    for pre, contest, head, v in got:
+        m = re.fullmatch(r"(SENATE|HOUSE) DISTRICT (\w+)", contest)
+        pm = re.search(r"\(([A-Z]+)\)\s*$", head)
+        wi = "write" in head.lower()
+        name = re.sub(r"\s*\([A-Z]+\)\s*$", "", head)
+        last, _, first = name.partition(",")
+        rows.append(("", "", pre, "SLDU" if m.group(1) == "SENATE" else "SLDL", m.group(2), "WRITE-IN" if wi else f"{first.strip()} {last.strip()}".strip().upper(),
+                     "" if wi or not pm else {"DEM": "DEMOCRAT", "REP": "REPUBLICAN", "LIB": "LIBERTARIAN", "NA": "NONPARTISAN", "NP": "NONPARTISAN"}.get(pm.group(1), pm.group(1)), wi, "TOTAL", v))
+    df = pd.DataFrame(_ak_county(rows), columns=COLS).groupby(COLS[:-1], as_index=False)["votes"].sum()
+    print("AK 2012", len(df), df.groupby("office")["votes"].sum().to_dict(), "districts", df.groupby("office")["district"].nunique().to_dict(), "boroughs", df["county"].nunique())
+    write("AK", 2012, df, variant="official")
+
+
+def ohio_2012() -> None:
+    """Secretary of State 2012 general, statewide by precinct (ohiosos.gov/globalassets/elections/2012/gen/
+    2012statewidebyprecinct.xlsx; the live site refuses scripts, the Wayback copy is used) → raw/official/oh/2012/.
+    Sheet "General Assembly": row 1 names the contest over its first candidate column, row 2 the candidates
+    ("Cliff Hite (R)"), then a statewide Total and Percentage row and one row per precinct. Absentee and provisional
+    ballots are inside the precinct rows. An unexpired-term race counts only for a seat with no regular race."""
+    import openpyxl
+    fips = county_fips("OH")
+    wb = openpyxl.load_workbook(RAW / "official" / "oh" / "2012" / "2012statewidebyprecinct.xlsx", read_only=True, data_only=True)
+    grid = wb["General Assembly"].iter_rows(values_only=True)
+    contests, heads = next(grid), next(grid)
+    cols = []
+    cur = None
+    for j in range(8, len(heads)):
+        if contests[j]:
+            cur = re.sub(r"\s+", " ", str(contests[j])).strip()
+        if cur and heads[j]:
+            cols.append((j, cur, str(heads[j]).strip()))
+    regular = {re.match(r"State (Senator|Representative) - District (\d+)", c).groups() for _, c, _ in cols if "Unexpired" not in c and re.match(r"State (Senator|Representative) - District (\d+)", c)}
+    rows = []
+    for r in grid:
+        if not r[0] or r[0] in ("Total", "Percentage") or not r[1]:
+            continue
+        for j, contest, head in cols:
+            m = re.match(r"State (Senator|Representative) - District (\d+)", contest)
+            if not m or ("Unexpired" in contest and m.groups() in regular):
+                continue
+            v = r[j]
+            if not v:
+                continue
+            pm = re.search(r"\((R|D|L|G|C|WI|[A-Z]+)\)\s*$", head)
+            party = {"R": "REPUBLICAN", "D": "DEMOCRAT", "L": "LIBERTARIAN", "G": "GREEN", "C": "CONSTITUTION"}.get(pm.group(1), "") if pm else ""
+            rows.append((fips[re.sub(r"[^a-z]", "", str(r[0]).lower())], str(r[0]).upper(), str(r[1]).strip().upper(), "SLDU" if m.group(1) == "Senator" else "SLDL",
+                         str(int(m.group(2))), re.sub(r"\s*\([A-Z]+\)\s*$", "", head).upper(), party, bool(pm and pm.group(1) == "WI"), "TOTAL", v))
+    df = pd.DataFrame(rows, columns=COLS)
+    print("OH 2012", len(df), df.assign(v=pd.to_numeric(df["votes"])).groupby(["office", "party"])["v"].sum().to_dict())
+    write("OH", 2012, df, variant="official")
 
 
 def west_virginia_2026() -> None:
@@ -1433,10 +3675,96 @@ def main() -> None:
         virginia(year)
     elif year == 2026:
         results_2026(st)
+    elif st == "VA" and year in (2013, 2015):
+        virginia_civera(year)
     elif st == "VA":
         virginia(year)
     elif (st, year) == ("KS", 2022):
         kansas_house_2022()
+    elif st == "OK" and year in (2012, 2014):
+        oklahoma_2014(year)
+    elif st == "GA" and year in (2012, 2014):
+        georgia_clarity(year)
+    elif (st, year) in (("AZ", 2012), ("AZ", 2014)):
+        arizona_counties(year)
+    elif (st, year) == ("KS", 2012):
+        kansas_2012()
+    elif (st, year) == ("MD", 2014):
+        maryland_2014()
+    elif (st, year) in (("NV", 2012), ("NV", 2014)):
+        nevada(year)
+    elif st == "MO" and year in (2012, 2014):
+        missouri_by_county(year)
+    elif st == "WI" and year in (2012, 2014):
+        wisconsin(year)
+    elif st == "WY" and year in (2012, 2014):
+        wyoming(year)
+    elif st == "RI" and year in (2012, 2014):
+        rhode_island(year)
+    elif st == "TN" and year in (2012, 2014):
+        tennessee(year)
+    elif (st, year) == ("OH", 2014):
+        ohio_2014()
+    elif st == "MI" and year in (2012, 2014):
+        michigan(year)
+    elif st == "MN" and year in (2012, 2014):
+        minnesota_official(year)
+    elif st == "NC" and year in (2012, 2014):
+        north_carolina(year)
+    elif (st, year) == ("AK", 2012):
+        alaska_2012()
+    elif (st, year) == ("AK", 2014):
+        alaska_2014()
+    elif st == "DE" and year in (2012, 2014):
+        delaware(year)
+    elif st == "HI" and year in (2012, 2014):
+        hawaii(year)
+    elif st == "FL" and year in (2012, 2014):
+        florida_dos(year)
+    elif st == "CO" and year in (2012, 2014):
+        colorado(year)
+    elif st == "NY" and year in (2012, 2014):
+        new_york_by_county(year)
+    elif st == "OR" and year in (2012, 2014):
+        oregon_by_county(year)
+    elif st == "NE" and year in (2012, 2014):
+        nebraska_by_county(year)
+    elif st == "KY" and year in (2012, 2014):
+        kentucky_by_county(year)
+    elif st == "PA" and year in (2012, 2014):
+        pennsylvania(year)
+    elif (st, year) == ("MS", 2015):
+        mississippi_2015()
+    elif st == "UT" and year in (2012, 2014):
+        utah_by_county(year)
+    elif st == "IN" and year in (2012, 2014):
+        indiana_by_county(year)
+    elif st == "IL" and year in (2012, 2014):
+        illinois_by_county(year)
+    elif st == "NJ" and year in (2013, 2015):
+        new_jersey(year)
+    elif st == "CT" and year in (2012, 2014):
+        connecticut(year)
+    elif st == "NH" and year in (2012, 2014):
+        new_hampshire(year)
+    elif st == "ME" and year in (2012, 2014):
+        maine(year)
+    elif (st, year) == ("IA", 2012):
+        iowa_2012()
+    elif st == "WA" and year in (2012, 2014):
+        washington(year)
+    elif st == "SC" and year in (2012, 2014):
+        south_carolina_2012(year)
+    elif (st, year) == ("AL", 2014):
+        alabama_2014()
+    elif (st, year) == ("IA", 2014):
+        iowa_2014()
+    elif st == "WV" and year in (2012, 2014):
+        west_virginia_2012(year)
+    elif st == "NM" and year in (2012, 2014):
+        new_mexico(year)
+    elif (st, year) == ("OH", 2012):
+        ohio_2012()
     else:
         sys.exit(f"no adapter for {st} {year}")
 

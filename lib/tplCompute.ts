@@ -45,6 +45,8 @@ import { statewideByCdEstimatedPct } from "@/data/statewideByCdEstimated";
 import { laHouseNovemberPartyVote, type LaNovemberPartyVote } from "@/data/laHouseNovemberPartyVote";
 import { rcvPartyVote, type RcvPartyVote } from "@/data/rcvPartyVote";
 import { countyHousePieces, houseSeatInfo } from "@/lib/houseRaceInfo";
+import { statewideTplRows, type StatewideTplRace } from "@/lib/statewideTplRow";
+import { countyTplRowData, type CountyTplRowData } from "@/lib/countyTplRows";
 
 // ── Louisiana November party vote ────────────────────────────────────────────
 // Through 2024 Louisiana's November House election was an all-party primary. The results file
@@ -76,7 +78,8 @@ const laNovemberEligibility = (v: LaNovemberPartyVote): RaceEligibility => (v.de
 export interface RaceStub {
   race: string;
   district?: string;
-  raceType: "P" | "S" | "G" | "H" | "L";
+  /** X = the state model's "Statewide offices" row (lib/statewideTplRow.ts): the year's down-ballot statewide races as one row. */
+  raceType: "P" | "S" | "G" | "H" | "L" | "X";
   detailHref?: string;
   year: number;
   eligibility: RaceEligibility;
@@ -96,6 +99,8 @@ export interface RaceStub {
   presetImputation?: { margin: number; year: number; desc: string; totalVotes?: number };
   /** The State Legislature row's makeup: seats counted as contested, and seats estimated (unopposed; not up). */
   legPools?: { contested: number; unopposed: number; notUp: number };
+  /** The Statewide offices row's races: each one's margin and incumbency strip; the row is their average. */
+  statewideRaces?: StatewideTplRace[];
 }
 
 // ── Computed race types ───────────────────────────────────────────────────────
@@ -374,6 +379,9 @@ export function houseYearFactor(houseNM: number | null, houseAnchor: number | nu
   return resid <= G.HUBER_C ? 1 : G.HUBER_C / resid;
 }
 
+// X (the Statewide offices row): the state and county models (county since 2026-12-20).
+const AGG_TYPES = ["P", "G", "S", "H", "L", "X"];
+
 /** checkedTypes: the offices whose whole year gets the outlier check against houseAnchor ("H" everywhere;
  * the legislative-district model, lib/stateLegTpl.ts, also checks its legislature years). */
 export function aggregateYears(races: ComputedRace[], houseAnchor?: number | null, checkedTypes: readonly string[] = ["H"]): { yearAggregations: YearAggregation[]; tpl: number } {
@@ -382,7 +390,7 @@ export function aggregateYears(races: ComputedRace[], houseAnchor?: number | nul
     const yearRaces = races.filter((race) => race.year === year && race.NM != null);
     const typeNMs: Record<string, number | null> = {};
     const typeDiscount: Record<string, number> = {};
-    for (const type of ["P", "G", "S", "H", "L"]) {
+    for (const type of AGG_TYPES) {
       const typeRaces = yearRaces.filter((race) => race.raceType === type);
       const typeWeight = typeRaces.reduce((sum, race) => sum + race.aggWeight, 0);
       typeNMs[type] = typeWeight > 0
@@ -396,7 +404,7 @@ export function aggregateYears(races: ComputedRace[], houseAnchor?: number | nul
       const full = typeRaces.reduce((sum, race) => sum + (race.turnoutWeight ?? 1), 0);
       typeDiscount[type] = full > 0 ? Math.min(1, typeWeight / full) : 1;
     }
-    const racesPresent = ["P", "G", "S", "H", "L"].filter((t) => typeNMs[t] != null);
+    const racesPresent = AGG_TYPES.filter((t) => typeNMs[t] != null);
     const typeFactors: Record<string, number> = {};
     for (const type of racesPresent) typeFactors[type] = checked.has(type) ? houseYearFactor(typeNMs[type], houseAnchor) : ROW_DISCOUNT_AS_TYPE_FACTOR ? typeDiscount[type] : 1;
     const W = raceTypeWeightsFor(year);
@@ -913,6 +921,10 @@ export function getTplFit(): TplFit {
 
 // ── calculateStateModel ───────────────────────────────────────────────────────
 
+export const STATEWIDE_ROW_NAME = "Statewide offices";
+// TPL_STATEWIDE_ROW=off leaves the row out, for the harnesses and for before/after comparisons.
+const STATEWIDE_ROW = process.env.TPL_STATEWIDE_ROW !== "off";
+
 export function calculateStateModel(stateAbbr: string, stateName: string): StateModelCalculation {
   const fit = getTplFit();
   const stubs = generateRaceList(stateAbbr, stateName);
@@ -993,6 +1005,31 @@ export function calculateStateModel(stateAbbr: string, stateName: string): State
     for (const r of rows) {
       r.turnoutWeight = meanVotes > 0 && (r.turnoutWeight ?? 0) > 0 ? r.turnoutWeight! / meanVotes : 1;
       r.aggWeight *= r.turnoutWeight;
+    }
+  }
+
+  // The Statewide offices row: the year's down-ballot statewide races (attorney general, secretary
+  // of state, treasurer…) averaged into one row with incumbency removed (lib/statewideTplRow.ts).
+  // It carries no fundraising strip (no receipts on file for these offices), gets the same outlier
+  // factor against the state's fitted lean as any statewide row, and its share of the office weight
+  // grows with the number of races behind it. With one row per state-year, aggWeight below is what
+  // aggregateYears turns into the office's factor for the year. The rows are added here and not in
+  // generateRaceList, so the environment fit and the models built on the race list never see them.
+  if (STATEWIDE_ROW) {
+    const stateLean = fit.lean[stateAbbr];
+    for (const row of statewideTplRows(stateAbbr)) {
+      const envPts = -(fit.E[row.year] ?? 0);
+      const NM = row.margin + row.incumbencyPts + envPts;
+      const residual = stateLean != null ? Math.abs(NM - stateLean) : 0;
+      const huberW = residual <= G.HUBER_C ? 1 : G.HUBER_C / residual;
+      races.push({
+        race: STATEWIDE_ROW_NAME, raceType: "X", year: row.year, eligibility: "eligible", incumbent: "-",
+        detailHref: `/states/${statesData.find((s) => s.abbr === stateAbbr)?.id ?? stateAbbr.toLowerCase()}`,
+        historicalMargins: [], statewideRaces: row.races,
+        rawMargin: row.margin, adjustedMargin: row.margin, incumbencyPts: row.incumbencyPts, FF_pts: 0, ffDetail: null,
+        imputed: false, imputedSourceYear: null, imputedSourceDesc: null, minValidYear: 0,
+        envPts, aggWeight: huberW * row.rowWeight, NM, inAggregation: row.year in G.YEAR_WEIGHTS,
+      });
     }
   }
 
@@ -1333,6 +1370,44 @@ function countyHouseTerms(fips: string, stateAbbr: string, year: number): { incu
   return { incumbencyPts, FF_pts };
 }
 
+/**
+ * County TPL's State Legislature and Statewide offices rows (adopted 2026-12-20, parity with State TPL): one row of
+ * each per county-year, precomputed by scripts/buildCountyTplRows.ts from lib/countyLegRows.ts (which reads the
+ * precinct returns, so it stays out of every bundle) and served by lib/countyTplRows.ts. The rows carry no
+ * environment; it comes off here with the current fit. TPL_COUNTY_EXTRA=off leaves them out (harness before/after);
+ * a harness can supply its own rows with setCountyTplRowSource (scripts/countyTplValidation.ts).
+ */
+const COUNTY_EXTRA_ROWS = process.env.TPL_COUNTY_EXTRA !== "off";
+type CountyTplRowSource = (fips: string, stateAbbr: string) => CountyTplRowData[];
+let countyRowSource: CountyTplRowSource | null = null;
+export function setCountyTplRowSource(fn: CountyTplRowSource | null): void { countyRowSource = fn; }
+
+/** A county Statewide offices row's races: the state row's (label, candidates, incumbency) at the county's margin. */
+function countyStatewideRaces(d: CountyTplRowData, stateAbbr: string): StatewideTplRace[] {
+  const state = statewideTplRows(stateAbbr).find((r) => r.year === d.year);
+  const byId = new Map((state?.races ?? []).map((r) => [r.raceId, r]));
+  return (d.races ?? []).flatMap(([id, margin]) => { const r = byId.get(id); return r ? [{ ...r, margin }] : []; });
+}
+
+export function countyRowToComputed(d: CountyTplRowData, stateAbbr: string): ComputedRace {
+  const fit = getTplFit();
+  const envPts = -d.env.reduce((a, [y, share]) => a + share * (fit.E[y] ?? 0), 0);
+  const leg = d.type === "L";
+  const estimated = leg ? 1 - (d.contested ?? 1) : 0;
+  return {
+    // No link: a county row is the county's own aggregate (as its House row), not the state's race.
+    race: leg ? "State Legislature" : STATEWIDE_ROW_NAME, raceType: d.type, year: d.year, eligibility: "eligible", incumbent: "-",
+    historicalMargins: [], ...(d.races ? { statewideRaces: countyStatewideRaces(d, stateAbbr) } : {}),
+    rawMargin: d.raw, adjustedMargin: d.raw, incumbencyPts: d.inc, FF_pts: d.ff, ffDetail: null,
+    // Not "imputed": the unopposed part is estimated inside the row, at the row's full weight (as State TPL's row).
+    imputed: false, imputedSourceYear: null,
+    imputedSourceDesc: estimated >= 0.005 ? `${Math.round(estimated * 100)}% of the vote in unopposed seats, estimated as their presidential margin plus the gap the state's contested seats ran from theirs` : null,
+    minValidYear: 0, envPts, aggWeight: d.weight, NM: d.raw + d.inc + d.ff + envPts, inAggregation: d.year in G.YEAR_WEIGHTS,
+  };
+}
+/** The office types checked against a county's statewide lean (pass to leanAsOf with countyHouseAnchor). */
+export const COUNTY_CHECKED_TYPES = ["H", "L"] as const;
+
 export function calculateCountyModel(fips: string): StateModelCalculation | null {
   const county = countyPresidentialData[fips];
   if (!county) return null;
@@ -1387,16 +1462,19 @@ export function calculateCountyModel(fips: string): StateModelCalculation | null
     }
   }
 
+  const extra = countyRowSource ? countyRowSource(fips, stateAbbr) : COUNTY_EXTRA_ROWS ? countyTplRowData(fips) : [];
+  races.push(...extra.filter((d) => d.year >= TPL_FIRST_YEAR).map((d) => countyRowToComputed(d, stateAbbr)));
+
   // Two passes: the county's lean from its statewide rows alone anchors the House years' Huber
   // check (see the County TPL note above); a county with no statewide rows keeps them unchecked.
-  const { yearAggregations, tpl } = aggregateYears(races, countyHouseAnchor(races));
+  const { yearAggregations, tpl } = aggregateYears(races, countyHouseAnchor(races), COUNTY_CHECKED_TYPES);
   return { races, yearAggregations, tpl };
 }
 
 /** The lean a county's House years are checked against: its President, Senate and Governor rows
  * aggregated alone (null with no statewide rows). Also the houseAnchor to pass leanAsOf for a county. */
 export function countyHouseAnchor(races: ComputedRace[]): number | null {
-  const statewide = races.filter((race) => race.raceType !== "H" && race.NM != null);
+  const statewide = races.filter((race) => (race.raceType === "P" || race.raceType === "S" || race.raceType === "G") && race.NM != null);
   return statewide.length > 0 ? aggregateYears(statewide).tpl : null;
 }
 
@@ -2588,7 +2666,8 @@ function districtOwnYearFromSite(districtId: string, year: number, stateStrip: (
 function stateOwnYearGeneric(stateAbbr: string, stateRaces: ComputedRace[], year: number, exclude: ComputedRace, leanPlusE: number): OwnYearGeneric {
   // A row's margin with incumbency and money removed and the environment left in.
   const own = (r: ComputedRace) => r.adjustedMargin! + (r.incumbencyPts ?? 0) + (r.FF_pts ?? 0);
-  const rows = stateRaces.filter((r) => r.year === year && r !== exclude && r.adjustedMargin != null && r.NM != null);
+  // The Statewide offices row belongs to State TPL only; WAR's own-year vote is the offices it always was.
+  const rows = stateRaces.filter((r) => r.year === year && r !== exclude && r.raceType !== "X" && r.adjustedMargin != null && r.NM != null);
   let gapNum = 0, gapDen = 0;
   for (const r of rows) {
     if (r.raceType !== "H" || r.imputed) continue;
@@ -2700,7 +2779,7 @@ function buildWarPending(): WarPending[] {
       if ((r.raceType === "S" || r.raceType === "G") && !r.imputed && r.eligibility === "eligible" && r.rawMargin != null && r.race !== "Senate Special") stateStrips.set(`${abbr}|${r.year}|${r.raceType}`, (r.incumbencyPts ?? 0) + (r.FF_pts ?? 0));
     }
     for (const r of stateRaces) {
-      if (r.raceType === "L" || r.raceType === "H" || r.year > WAR_STATEWIDE_LAST_YEAR || r.year < WAR_FIRST_YEAR || r.rawMargin == null) continue;
+      if (r.raceType === "L" || r.raceType === "H" || r.raceType === "X" || r.year > WAR_STATEWIDE_LAST_YEAR || r.year < WAR_FIRST_YEAR || r.rawMargin == null) continue;
       const E = fit.E[r.year] ?? 0;
       const office = r.raceType as WarRow["office"];
       // The state's own vote that year without this race, blended toward the modelled baseline

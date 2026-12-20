@@ -60,13 +60,15 @@
 
 import fs from "node:fs";
 import path from "node:path";
-import { calculateStateModel, getTplFit, houseYearFactor, type ComputedRace } from "@/lib/tplCompute";
+import { calculateStateModel, getTplFit, houseYearFactor, raceTypeWeightsFor, leanAsOf, type ComputedRace } from "@/lib/tplCompute";
 import { TPL_GLOBAL_CONSTANTS as G } from "@/data/tplModelData";
 import { statesData } from "@/data/statesData";
 
 type Maybe = number | null;
 
 const TYPES = ["P", "G", "S", "H", "L"] as const;
+// The offices aggregateYears blends: the five above plus the state model's Statewide offices row (2026-12-19).
+const AGG_TYPES = [...TYPES, "X"] as const;
 
 // ── small stats helpers ──────────────────────────────────────────────────────
 
@@ -113,7 +115,7 @@ function aggregate(
   for (const year of years) {
     const typeNMs: Partial<Record<string, number>> = {};
     const discount: Record<string, number> = {};
-    for (const t of TYPES) {
+    for (const t of AGG_TYPES) {
       const pairs = races
         .filter((r) => r.year === year && r.raceType === t)
         .map((r) => [value(r), r.aggWeight, r.turnoutWeight ?? 1] as const)
@@ -124,13 +126,16 @@ function aggregate(
       const full = pairs.reduce((a, [, , s]) => a + s, 0);
       discount[t] = full > 0 && process.env.TPL_ROW_DISCOUNT !== "off" ? Math.min(1, wsum / full) : 1;
     }
-    const present = TYPES.filter((t) => typeNMs[t] != null);
+    const present = AGG_TYPES.filter((t) => typeNMs[t] != null);
     if (present.length === 0) continue;
     const factor = (t: string) => (t === "H" ? houseYearFactor(typeNMs.H ?? null, houseAnchor) : discount[t] ?? 1);
-    const totalW = present.reduce((s, t) => s + (G.RACE_TYPE_WEIGHTS[t] ?? 0) * factor(t), 0);
+    // The year's own weight set, as aggregateYears uses (presidential years one set, every other year another).
+    const W = raceTypeWeightsFor(year);
+    const totalW = present.reduce((s, t) => s + (W[t] ?? 0) * factor(t), 0);
+    if (!(totalW > 0)) continue;
     yearSignals.push({
       year,
-      wrs: present.reduce((s, t) => s + (((G.RACE_TYPE_WEIGHTS[t] ?? 0) * factor(t)) / totalW) * typeNMs[t]!, 0),
+      wrs: present.reduce((s, t) => s + (((W[t] ?? 0) * factor(t)) / totalW) * typeNMs[t]!, 0),
       coverage: totalW,
     });
   }
@@ -178,10 +183,15 @@ function buildRows(): StateRow[] {
 // ── default mode: holdout + ablation vs baselines ────────────────────────────
 
 const EXPECTED: Record<string, Record<string, number>> = {
-  // reference values (HUBER_C 15, 2026-11-20, measured in-harness): target → predictor → MAE
-  p24: { nmHold: 2.19, adjHold: 2.18, rawHold: 2.48, pres2020: 1.93 },
-  s24: { nmHold: 4.99, adjHold: 4.84, rawHold: 4.84, pres2020: 4.95 },
-  h24: { nmHold: 3.38, adjHold: 2.52, rawHold: 2.62, pres2020: 2.79 },
+  // reference values, measured in-harness: target → predictor → MAE.
+  // Re-baselined 2026-12-19 with the Statewide offices row in the model. Until then this file blended
+  // every year with the presidential weight set and had no such row, so it had stopped mirroring
+  // aggregateYears (which has used a separate midterm set since 2026-11-19); the mirror check in
+  // runHoldout now fails the run if that happens again. Before the row, on the corrected mirror:
+  // p24 2.27 · s24 5.06 · h24 3.45 (2026-11-20 references: 2.19 · 4.99 · 3.38).
+  p24: { nmHold: 2.34, adjHold: 2.32, rawHold: 2.63, pres2020: 1.93 },
+  s24: { nmHold: 5.03, adjHold: 4.96, rawHold: 4.98, pres2020: 4.95 },
+  h24: { nmHold: 3.48, adjHold: 2.69, rawHold: 2.80, pres2020: 2.82 },
 };
 
 function runHoldout(): void {
@@ -198,6 +208,17 @@ function runHoldout(): void {
     ["h24", "2024 House avg (adjusted)"],
   ];
   let pass = true;
+  // Mirror check: this file's aggregation on the model's own NMs must be the model's lean as of 2022.
+  {
+    let worst = 0;
+    for (const r of rows) {
+      const live = leanAsOf(r.races, 2022, getTplFit().lean[r.abbr] ?? null);
+      if (live != null && r.nmHold != null) worst = Math.max(worst, Math.abs(live - r.nmHold));
+    }
+    const ok = worst < 1e-9;
+    if (!ok) pass = false;
+    console.log(`mirror check: aggregate() vs the model's leanAsOf(2022), largest difference ${worst.toExponential(1)} ${ok ? "OK" : "MISMATCH — aggregate() no longer mirrors aggregateYears"}`);
+  }
   const emitted: { target: string; predictor: string; n: number; mae: number; r: number; shift: number }[] = [];
   for (const [tKey, tLabel] of targets) {
     console.log(`\n${tLabel}`);

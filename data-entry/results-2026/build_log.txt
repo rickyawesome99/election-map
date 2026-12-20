@@ -1,4 +1,4 @@
-built 2026-12-19T03:20:45Z
+built 2026-12-20T00:34:56Z
 civicAPI: 5166 races from 5166 payloads; 0 skipped
 AL: 149 races from Alabama Secretary of State
 AZ: 70 races from Arizona Secretary of State
@@ -8,7 +8,7 @@ GA: 252 races from Georgia Secretary of State
 HI: 40 races from Hawaii Office of Elections
 ID: 109 races from Idaho Secretary of State
 IA: 131 races from Iowa Secretary of State
-KS: 6 races from Kansas Secretary of State
+KS: 133 races from Kansas Secretary of State
 ME: 190 races from Maine Secretary of State
 MD: 127 races from Maryland State Board of Elections
 MA: 211 races from Massachusetts Secretary of the Commonwealth
@@ -26,7 +26,8 @@ WA: 132 races from Washington Secretary of State
 WI: 125 races from Wisconsin Elections Commission
 WY: 82 races from Wyoming Secretary of State
 certified counts: 233 federal/governor races moved off the frozen civicAPI count (+906,370 votes)
-AP fill-in (unofficial): 789 races: AK 50 AR 1 CA 4 KS 75 KY 61 LA 1 MI 43 MO 12 NH 227 NV 27 NY 127 OH 105 OR 36 PA 1 TN 2 TX 15 WV 2
+certified legislative counts over civicAPI: 532 races: CA 41 CO 2 FL 59 IN 1 MI 105 MO 114 NV 10 NY 25 OH 2 OR 27 PA 8 TN 68 TX 69 WV 1
+AP fill-in: 715 races, certified: AK 50 AR 1 CA 4 KY 61 LA 1 MI 43 MO 12 NH 227 NV 27 NY 127 OH 105 OR 36 PA 1 TN 2 TX 15 WV 3; still unofficial: 
 runoff ('state_house', 'GA', '151', 0): {'Mike Cheokas': 5035, 'Ethan Wolfe': 3918} replaces the first round {'Mike Cheokas': 9403, 'Ethan Wolfe': 8022, 'Travis Lockhart': 2212}
 runoff ('state_house', 'MS', '70', 1): {'Marcus A. Cheatham': 1156, 'James Lott III': 1088} replaces the first round {'Marcus A. Cheatham': 3427, 'James Lott III': 2432, 'Imelda A. Brown': 1823}
 runoff ('state_house', 'MS', '77', 1): {'Melissa C Sullivan': 2133, 'Christopher "Chris" Dunn': 1143} replaces the first round {'Melissa C Sullivan': 3364, 'Christopher "Chris" Dunn': 2758, 'Dianne McNair Gaddis': 1498, 'Craig T. Williams': 752}
@@ -34,7 +35,7 @@ runoff ('house', 'LA', '5', 0): {'Patricia "Pat" Moore': 60718, 'Gabe Firment': 
 runoff ('house', 'LA', '6', 0): {'Chauna Banks': 62091, 'Blake Miguez': 80132} replaces the first round {'Chauna Banks': 51004, 'Blake Miguez': 50376, 'Rick Edmonds': 49420, 'Lindsay Garcia': 33632, 'Stephen Wagley': 28239, 'Patrick "Pat" Forbes': 23869, 'Larry Davis': 11388, 'Monique Appeaning': 8139, 'Rufus Craig': 3478, 'Michael Mebruer': 3167}
 not on the ballot (unopposed, AP roster names only): 115
 coverage: 6262 of 6262 expected races have results
-direct vs civicAPI: 153 races differ by over 0.5%
+direct vs civicAPI: 241 races differ by over 0.5%
   ME-H-71 ME House District 71: direct 3,385 vs civicAPI 2 (+169150.0%)
   ME-H-66 ME House District 66: direct 3,370 vs civicAPI 4 (+84150.0%)
   ME-H-87 ME House District 87: direct 3,216 vs civicAPI 4 (+80300.0%)
@@ -75,17 +76,20 @@ direct vs civicAPI: 153 races differ by over 0.5%
   2502 MA-02: direct 239,754 vs civicAPI 198,782 (+20.612%)
   ME-S-26 ME Senate District 26: direct 21,289 vs civicAPI 17,891 (+18.993%)
   ME-H-45 ME House District 45: direct 4,651 vs civicAPI 3,940 (+18.046%)
-vs AP state-leg snapshot (2026-11-12): 13 races differ by over 1%
+vs AP state-leg snapshot (2026-11-12): 16 races differ by over 1%
   MS-H-70-SP: Mississippi Secretary of State (2026-12-01 runoff) 2,244 vs AP 7,682 (-70.789%)
   MS-H-77-SP: Mississippi Secretary of State (2026-12-01 runoff) 3,276 vs AP 8,372 (-60.87%)
   GA-H-151: Georgia Secretary of State (2026-12-01 runoff) 8,953 vs AP 19,637 (-54.407%)
-  MO-H-146: civicAPI 15,570 vs AP 14,088 (+10.52%)
   GA-H-39: Georgia Secretary of State 19,717 vs AP 21,634 (-8.861%)
   GA-H-137: Georgia Secretary of State 17,292 vs AP 18,801 (-8.026%)
   UT-H-57: Utah Lieutenant Governor 9,230 vs AP 8,854 (+4.247%)
-  OH-H-82: civicAPI 46,542 vs AP 44,687 (+4.151%)
   GA-H-180: Georgia Secretary of State 16,287 vs AP 16,932 (-3.809%)
-  OH-H-87: civicAPI 44,310 vs AP 43,510 (+1.839%)
-  MO-H-9: civicAPI 12,320 vs AP 12,151 (+1.391%)
+  KS-H-73: Kansas Secretary of State 9,092 vs AP 8,880 (+2.387%)
+  KS-H-4: Kansas Secretary of State 7,719 vs AP 7,591 (+1.686%)
+  KS-H-66: Kansas Secretary of State 4,642 vs AP 4,571 (+1.553%)
+  KS-H-11: Kansas Secretary of State 6,602 vs AP 6,502 (+1.538%)
+  KS-H-59: Kansas Secretary of State 8,780 vs AP 8,657 (+1.421%)
+  KS-H-69: Kansas Secretary of State 8,179 vs AP 8,070 (+1.351%)
   VT-H-chittenden21: Vermont Secretary of State 4,442 vs AP 4,502 (-1.333%)
+  KS-H-71: Kansas Secretary of State 9,643 vs AP 9,543 (+1.048%)
   AZ-H-6: Arizona Secretary of State 104,886 vs AP 103,837 (+1.01%)

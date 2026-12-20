@@ -62,6 +62,10 @@ def main() -> None:
             "district": use["district_name"].str.upper(), "candidate": use["candidate_name"].str.upper().str.strip(), "party": use["candidate_party_name"].str.upper().str.strip(),
             "writein": use["candidate_name"].str.contains(r"write.?in", case=False, regex=True), "mode": "TOTAL", "votes": use["votes"]}))
     out = pd.concat(frames, ignore_index=True)
+    # Before 2016 the archive records a Progressive/Democratic fusion nominee as "Progressive" only (2016 on it says
+    # "Progressive/Democratic"); left blank, the builder takes the party from the site's results by surname.
+    if year < 2016:
+        out.loc[out["party"] == "PROGRESSIVE", "party"] = ""
     out.to_parquet(RAW / "medsl" / str(year) / "by_state" / "VT.oe.parquet", index=False)
     print("VT", year, len(out), out.groupby("office")["votes"].sum().to_dict(), "districts", out.groupby("office")["district"].nunique().to_dict(), "no county:", sorted(set(out.loc[out["county"] == "", "jurisdiction"]))[:8])
 

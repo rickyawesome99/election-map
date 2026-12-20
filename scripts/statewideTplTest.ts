@@ -30,7 +30,8 @@ import path from "node:path";
 import { panel, fitWindow, stateTpl, LIVE, TYPES, ANCHOR, incPts, ffPts, typeWFor, mean, median, type Theta, type Fit, type PanelRow } from "./tplWindowFit";
 import { IMPUTED_LEG_ROW_WEIGHT } from "@/lib/tplCompute";
 import { statesData } from "@/data/statesData";
-import { FORECAST_CONSTANTS as F } from "@/data/tplModelData";
+import { FORECAST_CONSTANTS as F, TPL_GLOBAL_CONSTANTS as GC } from "@/data/tplModelData";
+const F_ROW_K = GC.STATEWIDE_ROW_K;
 
 const argv = process.argv.slice(2);
 const argOf = (flag: string) => { const i = argv.indexOf(flag); return i >= 0 ? argv[i + 1] : undefined; };
@@ -39,7 +40,15 @@ const SPECIALS = argv.includes("--specials");
 const FLAT_INC = argv.includes("--flat-incumbency"); // one down-ballot incumbency figure for every year (the first version of this test)
 const YEARS = (argOf("--years") ?? "2016,2018,2020,2022,2024,2026").split(",").map(Number);
 const ROW_DISCOUNT = process.env.TPL_ROW_DISCOUNT !== "off";
-const T: Theta = LIVE;
+// The row has been in the live model since 2026-12-19, so the panel now carries it and LIVE its
+// weights. This harness builds the row itself, so both are taken out here: "today" below means the
+// model WITHOUT the row, and `adopted` is the live model's leans as tplWindowFit computes them,
+// kept to check the harness's version of the adopted row against.
+const adopted: Record<string, number | null> = (() => { const fit = fitWindow(LIVE, 2026); return Object.fromEntries(statesData.map((s) => [s.abbr, stateTpl(LIVE, fit, s.abbr, 2026)])); })();
+const ADOPTED_W = { wPres: LIVE.typeW.X ?? 0, wMid: LIVE.typeWMid?.X ?? 0 };
+for (let i = panel.length - 1; i >= 0; i -= 1) if (panel[i].type === "X") panel.splice(i, 1);
+const withoutX = (w: Record<string, number>) => Object.fromEntries(Object.entries(w).filter(([k]) => k !== "X"));
+const T: Theta = { ...LIVE, typeW: withoutX(LIVE.typeW), typeWMid: LIVE.typeWMid ? withoutX(LIVE.typeWMid) : undefined };
 
 // ── down-ballot races ────────────────────────────────────────────────────────
 function parseCsv(text: string): Record<string, string>[] {
@@ -115,6 +124,84 @@ function xInc(year: number, which: "elected" | "appointed" = "elected"): number 
   xIncCache.set(key, v);
   return v;
 }
+// --inc-mode: how the down-ballot incumbency figure is estimated (test, 2026-12-19). "median" is the adopted one
+// (lib/statewideTplRow.ts); "ols" was the first version.
+const ADOPTED_INC_MODE = "median";
+//   ols       least squares within state-year (a state with incumbents of both parties counts double)
+//   median    median over incumbent races of (incumbent's margin − mean of the open seats beside it), per cycle
+//   oneparty  ols, on state-years whose incumbents are all of one party
+//   state:K   median figure, blended with the state-year's own incumbent-versus-open gap at h / (h + K),
+//             h = incumbents × open seats ÷ (incumbents + open seats)
+const INC_MODE = argOf("--inc-mode") ?? ADOPTED_INC_MODE;
+const pairGaps = (rs: XRace[]): number[] => {
+  const open = rs.filter((r) => r.incSign === 0).map((r) => r.margin);
+  if (!open.length) return [];
+  return rs.filter((r) => r.incSign !== 0 && !r.appointed).map((r) => r.incSign * (r.margin - mean(open)));
+};
+const medianIncCache = new Map<number, number>();
+function medianInc(year: number): number {
+  const c = cycleOf(year);
+  if (medianIncCache.has(c)) return medianIncCache.get(c)!;
+  const own: number[] = [], upTo: number[] = [];
+  for (const [k, rs] of xByStateYear) { const cy = cycleOf(Number(k.split(":")[1])); if (cy > c) continue; const g = pairGaps(rs); upTo.push(...g); if (cy === c) own.push(...g); }
+  const v = upTo.length ? ((own.length ? own.length * median(own) : 0) + INC_SHRINK_N * median(upTo)) / (own.length + INC_SHRINK_N) : 0;
+  medianIncCache.set(c, v);
+  return v;
+}
+const onePartyCache = new Map<number, number>();
+function onePartyInc(year: number): number {
+  const c = cycleOf(year);
+  if (onePartyCache.has(c)) return onePartyCache.get(c)!;
+  const est = (inCycle: (x: number) => boolean) => {
+    let num = 0, den = 0, n = 0;
+    for (const [k, rs] of xByStateYear) {
+      if (!inCycle(cycleOf(Number(k.split(":")[1])))) continue;
+      const use = rs.filter((r) => !(r.incSign && r.appointed));
+      if (use.length < 2 || new Set(use.filter((r) => r.incSign).map((r) => r.incSign)).size > 1) continue;
+      const mi = mean(use.map((r) => r.incSign)), mm = mean(use.map((r) => r.margin));
+      for (const r of use) { num += (r.incSign - mi) * (r.margin - mm); den += (r.incSign - mi) ** 2; if (r.incSign) n += 1; }
+    }
+    return { v: den > 0 ? num / den : 0, n };
+  };
+  const own = est((x) => x === c), upTo = est((x) => x <= c);
+  const v = (own.n * own.v + INC_SHRINK_N * upTo.v) / (own.n + INC_SHRINK_N);
+  onePartyCache.set(c, v);
+  return v;
+}
+/** The incumbency figure a state-year's races are stripped with. */
+//   pooled:K  median figure plus the state's own average distance from it over ALL its years up to maxYear
+//             (incumbent's gap − that cycle's figure), shrunk n / (n + K) on the state's n incumbent races
+//   ratio:K   median figure × the state's own ratio to it (Σ gaps ÷ Σ cycle figures), shrunk toward 1 the same way
+const statePoolCache = new Map<string, { n: number; diff: number; ratio: number }>();
+function statePool(abbr: string, maxYear: number): { n: number; diff: number; ratio: number } {
+  const key = `${abbr}:${maxYear}`;
+  if (statePoolCache.has(key)) return statePoolCache.get(key)!;
+  let n = 0, sumGap = 0, sumNat = 0;
+  for (const y of xYearsOf[abbr] ?? []) {
+    if (y > maxYear) continue;
+    for (const g of pairGaps(xByStateYear.get(`${abbr}:${y}`) ?? [])) { n += 1; sumGap += g; sumNat += medianInc(y); }
+  }
+  const v = { n, diff: n ? (sumGap - sumNat) / n : 0, ratio: sumNat > 0 ? sumGap / sumNat : 1 };
+  statePoolCache.set(key, v);
+  return v;
+}
+function incFor(abbr: string, year: number, maxYear = 2026): number {
+  if (INC_MODE === "ols") return xInc(year);
+  if (INC_MODE === "oneparty") return onePartyInc(year);
+  const nat = medianInc(year);
+  if (INC_MODE === "median") return nat;
+  if (INC_MODE.startsWith("pooled") || INC_MODE.startsWith("ratio")) {
+    const K = Number(INC_MODE.split(":")[1] ?? 5), sp = statePool(abbr, maxYear), w = sp.n / (sp.n + K);
+    return INC_MODE.startsWith("pooled") ? nat + w * sp.diff : nat * (1 + w * (Math.max(0, sp.ratio) - 1));
+  }
+  const K = Number(INC_MODE.split(":")[1] ?? 2);
+  const rs = xByStateYear.get(`${abbr}:${year}`) ?? [];
+  const g = pairGaps(rs);
+  if (!g.length) return nat;
+  const nOpen = rs.filter((r) => r.incSign === 0).length, h = (g.length * nOpen) / (g.length + nOpen);
+  const w = h / (h + K);
+  return w * mean(g) + (1 - w) * nat;
+}
 const flaggedByYear = (y: number) => xRaces.filter((r) => r.year === y && r.incSign).length;
 
 // ── configuration ────────────────────────────────────────────────────────────
@@ -163,8 +250,7 @@ function fitFor(cfg: Cfg, maxYear: number): Fit {
 function xAdj(cfg: Cfg, abbr: string, year: number, maxYear: number): { n: number; adj: number } | null {
   const rs = xByStateYear.get(`${abbr}:${year}`);
   if (!rs) return null;
-  void maxYear;
-  const inc = xInc(year);
+  const inc = incFor(abbr, year, maxYear);
   const vals = rs.map((r) => r.margin - incUnits(r) * inc);
   return { n: rs.length, adj: cfg.agg === "median" ? median(vals) : mean(vals) };
 }
@@ -324,11 +410,155 @@ console.log(`  appointed incumbents, all years: ${incEstimate(() => true, "appoi
   for (const Y of [...YEARS.map((y) => y - 1), 2026]) { const fit = fitFor(BASE, Y); for (const { abbr } of statesData) { const a = stateTplX(BASE, fit, abbr, Y), b = stateTpl(T, fit, abbr, Y); if (a != null && b != null) worst = Math.max(worst, Math.abs(a - b)); } }
   console.log(`check: roles off vs tplWindowFit stateTpl, largest difference ${worst.toExponential(1)} ${worst < 1e-9 ? "OK" : "MISMATCH"}`);
   if (worst >= 1e-9) process.exit(1);
+  // The adopted row (role A at the live weights, outlier-discounted like any statewide row) must be what the live model computes.
+  const cfg: Cfg = { ...BASE, ...ADOPTED_W, k: F_ROW_K, gap: "huber", gapC: T.huberC };
+  const fit = fitFor(cfg, 2026);
+  let off = 0;
+  for (const { abbr } of statesData) { const a = stateTplX(cfg, fit, abbr, 2026), b = adopted[abbr]; if (a != null && b != null) off = Math.max(off, Math.abs(a - b)); }
+  console.log(`check: adopted row here vs the live model's, largest difference ${off.toExponential(1)} ${off < 1e-9 ? "OK" : "MISMATCH"}`);
+  if (off >= 1e-9 && INC_MODE === ADOPTED_INC_MODE) process.exit(1);
+  if (INC_MODE !== "ols") console.log(`incumbency mode ${INC_MODE}: by cycle ${[2012, 2014, 2016, 2018, 2020, 2022, 2024, 2026].map((y) => `${y} ${(INC_MODE === "oneparty" ? onePartyInc(y) : medianInc(y)).toFixed(1)}`).join("  ")} · Georgia 2014 stripped at ${incFor("GA", 2014).toFixed(1)}, 2012 at ${incFor("GA", 2012).toFixed(1)}, 2026 at ${incFor("GA", 2026).toFixed(1)}${INC_MODE.includes(":") && !INC_MODE.startsWith("state") ? ` · state pools (n, own − national, ratio): ${["GA", "IA", "IL", "ID", "TX", "OH", "VT", "ND", "AL"].map((a) => { const sp = statePool(a, 2026); return `${a} ${sp.n} ${sp.diff.toFixed(1)} ${sp.ratio.toFixed(2)}`; }).join(" · ")}` : ""}`);
+}
+
+// ── --same-year: is the down-ballot row a good reading of the state's vote in ITS OWN year? ──
+// The forward test above asks whether next year's elections are predicted better. This one asks the
+// measurement question: within one state and year, every office is a noisy reading of the same
+// neutral value. (1) How noisy is each office, judged by how far it sits from the others? (2) Hold
+// one office out, blend the rest with the model's weights, with and without the down-ballot row:
+// which blend lands closer to the office held out?
+if (argv.includes("--same-year")) {
+  const fit = fitFor(BASE, 2026);
+  const ALLY = [...new Set([...panel.map((r) => r.year), ...xRaces.map((r) => r.year)])].filter((y) => y >= 2012 && y <= 2026).sort();
+  interface Read { abbr: string; year: number; v: Record<string, number>; n: number }
+  const reads: Read[] = [];
+  for (const Y of ALLY) {
+    const raw: { office: string; abbr: string; v: number; n?: number }[] = [];
+    for (const { abbr } of statesData) {
+      const lean = fit.lean[abbr];
+      if (lean == null) continue;
+      const rows = (rowsOf[abbr] ?? []).filter((r) => r.year === Y && r.value != null);
+      const stripped = (r: PanelRow) => r.value! + incPts(fit.inc, r.type, r.incumbent, r.incumbentAppointed) + ffPts(T, r.ffGapPct);
+      for (const type of ["P", "S", "G"]) {
+        const ok = rows.filter((r) => r.type === type && !r.imputed && r.eligibility === "eligible");
+        if (ok.length) raw.push({ office: type, abbr, v: mean(ok.map(stripped)) - lean });
+      }
+      for (const type of ["H", "L"]) {
+        const tr = rows.filter((r) => r.type === type);
+        const ok = tr.filter((r) => !r.imputed && r.eligibility === "eligible");
+        const share = (xs: PanelRow[]) => xs.reduce((a, r) => a + r.turnoutWeight, 0);
+        if (ok.length && share(ok) >= 0.5 * share(tr)) raw.push({ office: type, abbr, v: ok.reduce((a, r) => a + r.turnoutWeight * stripped(r), 0) / share(ok) - lean });
+      }
+      const x = xAdj(BASE, abbr, Y, 2026);
+      if (x) raw.push({ office: "X", abbr, v: x.adj - lean, n: x.n });
+    }
+    const byState = new Map<string, Read>();
+    for (const office of OFFICES) {
+      const ps = raw.filter((p) => p.office === office);
+      if (!ps.length) continue;
+      const env = ps.length >= 8 ? median(ps.map((p) => p.v)) : (fit.E[Y] ?? 0) + (fit.d[`${office}${Y}`] ?? 0);
+      for (const p of ps) {
+        if (!byState.has(p.abbr)) byState.set(p.abbr, { abbr: p.abbr, year: Y, v: {}, n: 0 });
+        const rd = byState.get(p.abbr)!;
+        rd.v[office] = p.v - env + 0; // the state's lean is left out of v: v = reading − lean, so offices compare directly
+        if (office === "X") rd.n = p.n ?? 0;
+      }
+    }
+    reads.push(...byState.values());
+  }
+  const withX = reads.filter((r) => r.v.X != null);
+  console.log(`\n══ Same-year test ══  state-years ${reads.length}, with a down-ballot row ${withX.length}`);
+
+  // 1. Noise of each office. If offices err independently, mean (a − b)² = noise²(a) + noise²(b); solve over all pairs.
+  const bucket = (r: Read) => (r.n >= 4 ? "X4" : r.n >= 2 ? "X2" : "X1");
+  const KS = ["P", "S", "G", "H", "L", "X1", "X2", "X4"];
+  const KL: Record<string, string> = { P: "President", S: "Senate", G: "Governor", H: "House", L: "Legislature", X1: "Down-ballot, 1 race", X2: "Down-ballot, 2–3 races", X4: "Down-ballot, 4+ races" };
+  const val = (r: Read, k: string) => (k[0] === "X" ? (r.v.X != null && bucket(r) === k ? r.v.X : undefined) : r.v[k]);
+  const solve = (clip: number) => {
+    const D: Record<string, { ms: number; n: number }> = {};
+    for (let i = 0; i < KS.length; i += 1) for (let j = i + 1; j < KS.length; j += 1) {
+      const ds: number[] = [];
+      for (const r of reads) { const a = val(r, KS[i]), b = val(r, KS[j]); if (a != null && b != null) ds.push(Math.max(-clip, Math.min(clip, a - b))); }
+      if (ds.length >= 12) D[`${KS[i]}|${KS[j]}`] = { ms: mean(ds.map((d) => d * d)), n: ds.length };
+    }
+    const s: Record<string, number> = Object.fromEntries(KS.map((k) => [k, 10]));
+    for (let it = 0; it < 500; it += 1) for (const k of KS) {
+      let num = 0, den = 0;
+      for (const [key, d] of Object.entries(D)) { const [a, b] = key.split("|"); if (a !== k && b !== k) continue; const o = a === k ? b : a; num += d.n * (d.ms - s[o]); den += d.n; }
+      if (den > 0) s[k] = Math.max(0, num / den);
+    }
+    return { s, D };
+  };
+  const plain = solve(Infinity), clipped = solve(20);
+  console.log(`\n── 1. How noisy each office is as a reading of the state's vote that year (pts, one standard deviation) ──`);
+  console.log(`${"".padEnd(26)} all gaps   gaps capped at 20   state-years`);
+  for (const k of KS) console.log(`${KL[k].padEnd(26)} ${Math.sqrt(plain.s[k]).toFixed(1).padStart(8)} ${Math.sqrt(clipped.s[k]).toFixed(1).padStart(19)} ${String(reads.filter((r) => val(r, k) != null).length).padStart(13)}`);
+  console.log(`\nmean size of the gap between two offices in the same state and year (n):`);
+  const KP = ["P", "S", "G", "H", "L", "X"];
+  console.log(`${"".padEnd(12)} ${KP.map((k) => LABEL[k].slice(0, 9).padStart(13)).join("")}`);
+  for (const a of KP) console.log(`${LABEL[a].padEnd(12)} ${KP.map((b) => { if (a === b) return "—".padStart(13); const ds = reads.filter((r) => r.v[a] != null && r.v[b] != null).map((r) => Math.abs(r.v[a] - r.v[b])); return ds.length ? `${mean(ds).toFixed(1)} (${ds.length})`.padStart(13) : "".padStart(13); }).join("")}`);
+
+  // 2. Hold one office out; blend the others with the model's weights, with and without the down-ballot row.
+  const blend = (r: Read, out: string, w: number, k: number, hub: boolean): number | null => {
+    const tw = typeWFor(T, r.year);
+    let num = 0, den = 0;
+    for (const o of ["P", "S", "G", "H", "L"]) {
+      if (o === out || r.v[o] == null) continue;
+      const wt = (tw[o] ?? 0) * (o === "H" ? 1 : huberOf(r.v[o], T.huberC));
+      num += wt * r.v[o]; den += wt;
+    }
+    if (w > 0 && out !== "X" && r.v.X != null) { const wt = w * (r.n / (r.n + k)) * (hub ? huberOf(r.v.X, T.huberC) : 1); num += wt * r.v.X; den += wt; }
+    return den > 0 ? num / den : null;
+  };
+  const heldOut = (w: number, k: number, hub: boolean, pick: (r: Read) => boolean) => {
+    const per: Record<string, number[]> = {}, base0: Record<string, number[]> = {};
+    for (const r of withX) {
+      if (!pick(r)) continue;
+      for (const o of ["P", "S", "G", "H", "L"]) {
+        if (r.v[o] == null) continue;
+        const a = blend(r, o, 0, k, hub), b = blend(r, o, w, k, hub);
+        if (a == null || b == null) continue;
+        (base0[o] ??= []).push(Math.abs(r.v[o] - a)); (per[o] ??= []).push(Math.abs(r.v[o] - b));
+      }
+    }
+    return { per, base0 };
+  };
+  const WS2 = [0.05, 0.1, 0.15, 0.2, 0.3, 0.4, 0.6, 1];
+  const sameYear: Record<string, unknown> = {};
+  for (const [title, pick] of [["all years", () => true], ["presidential years", (r: Read) => r.year % 4 === 0], ["midterm and odd years", (r: Read) => r.year % 4 !== 0]] as [string, (r: Read) => boolean][]) {
+    const b0 = heldOut(0, 2, false, pick).base0;
+    const os = ["P", "S", "G", "H", "L"].filter((o) => (b0[o]?.length ?? 0) >= 8);
+    console.log(`\n── 2. Office held out, the rest blended: mean gap to the held-out office · ${title} ──`);
+    console.log(`${"".padEnd(34)} ${os.map((o) => `${LABEL[o].slice(0, 6)} (${b0[o].length})`.padStart(12)).join("")}       index`);
+    console.log(`${"no down-ballot row".padEnd(34)} ${os.map((o) => mean(b0[o]).toFixed(2).padStart(12)).join("")}      100.00`);
+    const rowsOut: Record<string, unknown>[] = [];
+    for (const hub of [false, true]) for (const w of WS2) {
+      const h = heldOut(w, 2, hub, pick);
+      const idx = 100 * mean(os.map((o) => mean(h.per[o]) / mean(b0[o])));
+      console.log(`${`row at ${w}${hub ? ", outlier-discounted" : ""}`.padEnd(34)} ${os.map((o) => mean(h.per[o]).toFixed(2).padStart(12)).join("")} ${idx.toFixed(2).padStart(11)}`);
+      rowsOut.push({ w, hub, idx, ...Object.fromEntries(os.map((o) => [o, mean(h.per[o])])) });
+    }
+    sameYear[title] = { base: Object.fromEntries(os.map((o) => [o, mean(b0[o])])), rows: rowsOut };
+  }
+  // The same, by how many races the row has (row at 0.2, all years).
+  console.log(`\n── by number of races in the row (row at 0.2): index, 100 = no row ──`);
+  for (const [lab, pick] of [["1 race", (r: Read) => r.n === 1], ["2–3 races", (r: Read) => r.n >= 2 && r.n <= 3], ["4+ races", (r: Read) => r.n >= 4]] as [string, (r: Read) => boolean][]) {
+    const h = heldOut(0.2, 2, false, pick);
+    const os = ["P", "S", "G", "H", "L"].filter((o) => (h.base0[o]?.length ?? 0) >= 8);
+    console.log(`${lab.padEnd(12)} ${os.map((o) => `${LABEL[o].slice(0, 4)} ${(100 * mean(h.per[o]) / mean(h.base0[o])).toFixed(1)} (${h.base0[o].length})`).join("  ")}`);
+  }
+  if (OUT) fs.writeFileSync(OUT, JSON.stringify({ noise: Object.fromEntries(KS.map((k) => [k, { all: Math.sqrt(plain.s[k]), capped: Math.sqrt(clipped.s[k]) }])), sameYear }, null, 2));
+  process.exit(0);
 }
 
 console.log(`\n── Today's model: mean leftover by office and year (n) ──`);
 for (const o of OFFICES) console.log(`${LABEL[o].padEnd(12)} ${YEARS.map((y) => { const v = base.filter((l) => l.office === o && l.year === y); return v.length ? `${y} ${mean(v.map((l) => Math.abs(l.lo))).toFixed(2)} (${v.length})` : `${y}   —      `; }).join("  ")}  all ${maeOf(base, o).toFixed(2)}`);
 
+// --adopted-only: score the adopted weights under the chosen --inc-mode and stop.
+if (argv.includes("--adopted-only")) {
+  const cfg: Cfg = { ...BASE, ...ADOPTED_W, k: F_ROW_K, gap: "huber", gapC: T.huberC };
+  console.log(`${HEAD}\n${line("today (no down-ballot)", base)}\n${line(`adopted weights, incumbency ${INC_MODE}`, evaluate(cfg))}`);
+  process.exit(0);
+}
 interface Run { label: string; cfg: Cfg; los: Lo[]; idx: number }
 const run = (label: string, patch: Partial<Cfg>): Run => { const cfg = { ...BASE, ...patch }; const los = evaluate(cfg); return { label, cfg, los, idx: index(los) }; };
 const best = (rs: Run[]) => rs.reduce((a, b) => (b.idx < a.idx ? b : a));

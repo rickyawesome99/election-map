@@ -31,6 +31,7 @@ import type { GenericBallotPopularVote } from "@/lib/genericBallotPopularVote";
 import type { PriorsSlice, ResultsOffice } from "@/lib/resultsTypes";
 import type { DistrictProjection as PrecinctDistrictProjection } from "@/lib/precinctDistrict/project";
 import { SEAT_HOLDOVERS, TOTAL_SEATS_BY_TYPE } from "@/lib/forecastTypes";
+import { housePiece2026, districtHouse2024 } from "@/lib/housePieces2026";
 
 export { SEAT_HOLDOVERS, TOTAL_SEATS_BY_TYPE };
 export type { ForecastFields, ForecastedRace, ChamberSimulation };
@@ -296,7 +297,34 @@ export function genericBallotPopularVote(): GenericBallotPopularVote {
 export function resultsPriors(office: ResultsOffice): PriorsSlice {
   const p = priors()[office];
   if (!p) throw new Error(`No frozen 2026 priors for ${office}`);
-  return p;
+  return office === "house" ? (housePriorsCounted ??= countedHouseBaselines(p)) : p;
+}
+
+let housePriorsCounted: PriorsSlice | null = null;
+const r2 = (v: number) => Math.round(v * 100) / 100;
+/** Past-result baselines are not forecast, so the frozen House priors take the counted 2024 figures where
+ *  they once held estimates (lib/housePieces2026.ts, built 2026-12-19): a split county's 2024 presidential
+ *  margin, a redrawn split county's 2024 House margin, and a redrawn district's 2024 House margin. Pieces
+ *  whose count is itself approximate keep the frozen estimate. Forecast fields are untouched. */
+function countedHouseBaselines(p: PriorsSlice): PriorsSlice {
+  return {
+    ...p,
+    races: p.races.map((race) => {
+      const seat = race.seatSwingBase?.estimated ? districtHouse2024(race.label) : null;
+      return {
+        ...race,
+        ...(seat && !seat.approx ? { seatSwingBase: { margin: r2(seat.margin), estimated: false } } : {}),
+        counties: race.counties.map((c) => {
+          const piece = c.share < 0.999 ? housePiece2026(race.label, c.fips) : undefined;
+          if (!piece || piece.approx) return c;
+          const out = { ...c };
+          if (c.pres24Est) { out.pres24 = r2(piece.pres); delete out.pres24Est; }
+          if (c.pastMargin == null && piece.house != null) out.pastMargin = r2(piece.house);
+          return out;
+        }),
+      };
+    }),
+  };
 }
 
 /** A precinct district page's 2026 outlook (lib/precinctDistrict/project.ts projectDistrict). */

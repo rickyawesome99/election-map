@@ -6,6 +6,8 @@ type VoteHistoryTab = {
   key: string;
   label: string;
   content: ReactNode;
+  /** Runs its full length even when the section has a fixed height (the other tabs keep it). */
+  fullHeight?: boolean;
 };
 
 export default function VoteHistoryTabbedSection({
@@ -59,6 +61,8 @@ export default function VoteHistoryTabbedSection({
   }, []);
 
   if (!activeTab) return null;
+  // The active tab's own choice: a fullHeight tab drops the section's fixed height.
+  if (activeTab.fullHeight) { height = undefined; maxHeight = undefined; }
 
   if (variant === "plain") {
     return (

@@ -1,7 +1,7 @@
 import "server-only";
 
 import { countyPresidentialData } from "@/lib/locked2026CountyData";
-import { calculateCountyModel, countyHouseAnchor, leanAsOf } from "@/lib/tplCompute";
+import { calculateCountyModel, COUNTY_CHECKED_TYPES, countyHouseAnchor, leanAsOf } from "@/lib/tplCompute";
 import { ABBR_TO_FIPS } from "@/lib/fips";
 
 /** County TPL for every county of one state (fips → TPL, or null where the model has no
@@ -28,7 +28,7 @@ export function countyTplShiftForState(stateAbbr: string, sinceYear: number): Re
   for (const fips of Object.keys(countyPresidentialData)) {
     if (!fips.startsWith(prefix)) continue;
     const calc = calculateCountyModel(fips);
-    const then = calc ? leanAsOf(calc.races, sinceYear, countyHouseAnchor(calc.races)) : null;
+    const then = calc ? leanAsOf(calc.races, sinceYear, countyHouseAnchor(calc.races), COUNTY_CHECKED_TYPES) : null;
     const later = calc?.races.some((r) => r.year > sinceYear && r.inAggregation && r.NM != null) ?? false;
     out[fips] = calc && then != null && later ? calc.tpl - then : null;
   }

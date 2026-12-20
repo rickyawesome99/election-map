@@ -18,6 +18,7 @@ supplies 2019). Unopposed seats are not on the ballot and do not appear. Respons
 are cached in data-entry/precincts/raw/official/la/{date}/. Output is the per-state file the MEDSL
 builder reads: data-entry/precincts/raw/medsl/{year}/by_state/LA.parquet.
 
+  python3 scripts/precincts/fetch_louisiana.py 2015   legislature only is built from it (build ... --only SLDU,SLDL)
   python3 scripts/precincts/fetch_louisiana.py 2019
   python3 scripts/precincts/fetch_louisiana.py 2023
   python3 scripts/precincts/fetch_louisiana.py 2026   U.S. Senate and U.S. House, November 3 general (Level 140, 145)
@@ -36,7 +37,7 @@ import pandas as pd
 ROOT = Path(__file__).resolve().parents[2]
 RAW = ROOT / "data-entry" / "precincts" / "raw"
 BASE = "https://voterportal.sos.la.gov/ElectionResults/ElectionResults/Data?blob="
-DATES = {2019: ("20191012", "20191116"), 2023: ("20231014", "20231118"), 2026: ("20261103", None)}
+DATES = {2015: ("20151024", "20151121"), 2019: ("20191012", "20191116"), 2023: ("20231014", "20231118"), 2026: ("20261103", None)}
 LEVEL = {"100": "GOV", "200": "SLDU", "205": "SLDL"}
 # 2026: the November 3 general for U.S. Senate and U.S. House, held under closed party primaries for the first time.
 # Districts 5 and 6 went on to a December 12 runoff; November is what is kept, as for the legislature.
@@ -136,7 +137,9 @@ def main() -> None:
         # The October primary is what the site holds for every legislative seat, runoff or not (all 49 seats that
         # went to a runoff in 2019 and 2023 match its primary totals), so the primary is kept; a seat that
         # somehow only appears in November falls back to that.
-        use = primary.get(key) or runoff[key]
+        # 2015 is the other way round: the site's seat rows are the November runoff where one was held (runoff
+        # rule: the runoff is the entry), so the runoff is kept there.
+        use = (runoff.get(key) or primary[key]) if year == 2015 else (primary.get(key) or runoff[key])
         stage[key] = "runoff" if key in runoff else "primary"
         for pp, precinct, cand, party, votes in use:
             rows.append((f"22{2 * int(pp) - 1:03d}", f"PARISH {pp}", precinct, key[0], key[1], cand.upper(), PARTY.get(party, party), False, "TOTAL", votes))

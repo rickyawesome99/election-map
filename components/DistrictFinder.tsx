@@ -40,7 +40,7 @@ const LABEL = "text-[10px] font-semibold uppercase tracking-[0.06em]";
 const KICKER = "text-[10.5px] font-bold uppercase tracking-[0.07em]";
 const SERIF = { fontFamily: "var(--font-serif)", fontWeight: 700 } as const;
 const partyColor = (p: SeatParty | null) => (p === "D" ? "var(--party-dem)" : p === "R" ? "var(--party-rep)" : "var(--party-ind)");
-const partyWord = (p: SeatParty | null) => (p === "D" ? "Democrat" : p === "R" ? "Republican" : p === "I" ? "Independent" : p === "O" ? "Other party" : "");
+const partyWord = (p: SeatParty | null) => (p === "D" ? "Democrat" : p === "R" ? "Republican" : p === "I" ? "Independent" : p === "O" ? "Independent" : "");
 
 const LAYERS: { key: FinderLayer; label: string; short: string }[] = [
   { key: "cd", label: "Congressional", short: "Congress" },

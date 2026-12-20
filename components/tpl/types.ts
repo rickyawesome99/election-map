@@ -3,11 +3,13 @@
 // nothing here reaches the browser bundle.
 
 import type { YearAggregation } from "@/lib/tplCompute";
+import type { StatewideTplRace } from "@/lib/statewideTplRow";
 
 /** Which way a place has been moving (lib/leanTrend.ts): its 2020→24 presidential shift (`from` → `to`) beyond the national environment's (`env`), R-positive. Shown beside TPL, never inside it. */
 export type LeanTrend = { last: number; prior: number | null; from: number; to: number; env: number };
 
-export type RaceType = "P" | "S" | "G" | "H" | "L";
+/** X = State TPL's "Statewide offices" row: the year's down-ballot statewide races as one row. */
+export type RaceType = "P" | "S" | "G" | "H" | "L" | "X";
 export type WarOffice = "P" | "S" | "G" | "H";
 
 /** One race in a state's or district's pipeline, with the two nominees' WAR and result link joined on. */
@@ -47,6 +49,8 @@ export type TplRace = {
   pastHref?: string;
   /** State Legislature row: seats counted on their votes, and seats estimated (unopposed; not up). */
   legPools?: { contested: number; unopposed: number; notUp: number };
+  /** Statewide offices row: the races it averages, each with its margin and incumbency strip. */
+  statewideRaces?: StatewideTplRace[];
   demWar: number | null;
   repWar: number | null;
 };

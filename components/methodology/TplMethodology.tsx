@@ -11,10 +11,11 @@ import {
   getTplFit, calculateStateModel, calculateDistrictModel, calculateCountyModel, getMedianStateTpl, incumbentAdvantage,
   FF_K, FF_MAX, IMPUTED_RACE_WEIGHT, IMPUTED_HOUSE_ROW_WEIGHT, IMPUTED_LEG_ROW_WEIGHT, LEG_NOT_UP_MODE, LEG_NOT_UP_SLOPE_K, LEG_UNOPPOSED_MODE, type ComputedRace, type YearAggregation,
 } from "@/lib/tplCompute";
+import { statewideIncumbencyByCycle } from "@/lib/statewideTplRow";
 import { Block, Code, Constants, DataTable, Defs, FilesAndCommands, Formula, Ledger, M, N, P, Section, pct, signed, type ConstantRow, type LedgerLine } from "./kit";
 import { countyHref } from "@/lib/countyHref";
 
-const TYPE_NAME: Record<string, string> = { P: "President", S: "Senate", H: "House", L: "State Legislature", G: "Governor" };
+const TYPE_NAME: Record<string, string> = { P: "President", S: "Senate", H: "House", L: "State Legislature", G: "Governor", X: "Statewide offices" };
 const link = (href: string, text: ReactNode) => <Link href={href} className="underline underline-offset-2">{text}</Link>;
 
 // Every TPL_GLOBAL_CONSTANTS key and where it is documented (tab#section). `satisfies` makes the
@@ -22,6 +23,7 @@ const link = (href: string, text: ReactNode) => <Link href={href} className="und
 const DOCUMENTED_IN = {
   RACE_TYPE_WEIGHTS: "state-tpl#aggregation", RACE_TYPE_WEIGHTS_MIDTERM: "state-tpl#aggregation", YEAR_WEIGHTS: "state-tpl#aggregation", YEARS: "state-tpl#aggregation",
   HUBER_C: "state-tpl#fit", FIT_ITERATIONS: "state-tpl#fit", SPARSE_YEAR_K: "state-tpl#fit",
+  STATEWIDE_ROW_K: "state-tpl#statewide-offices", STATEWIDE_INC_SHRINK_N: "state-tpl#statewide-offices",
   BS_WEIGHT_K: "district-tpl#boundary",
 } satisfies Record<keyof typeof G, string>;
 
@@ -86,7 +88,12 @@ export function StateTplMethodology() {
   const models = statesData.map((s) => ({ ...s, calc: calculateStateModel(s.abbr, s.name) }));
   const allRaces = models.flatMap((m) => m.calc.races.filter((r) => r.inAggregation && r.NM != null));
   const imputedN = allRaces.filter((r) => r.imputed).length;
-  const downweighted = allRaces.filter((r) => !r.imputed && r.raceType !== "H" && r.aggWeight < 0.999).length;
+  const downweighted = allRaces.filter((r) => !r.imputed && r.raceType !== "H" && r.raceType !== "X" && r.aggWeight < 0.999).length;
+  const swRows = allRaces.filter((r) => r.raceType === "X");
+  const swRaces = swRows.reduce((a, r) => a + (r.statewideRaces?.length ?? 0), 0);
+  const swStates = new Set(models.filter((m) => m.calc.races.some((r) => r.raceType === "X")).map((m) => m.abbr)).size;
+  const ga = models.find((m) => m.abbr === "GA")!;
+  const gaRow = ga.calc.races.find((r) => r.raceType === "X" && r.year === 2026);
   const houseYearsDown = models.flatMap((m) => m.calc.yearAggregations).filter((a) => (a.typeFactors?.H ?? 1) < 0.999).length;
   const oh = models.find((m) => m.abbr === "OH")!;
   const exRace = oh.calc.races.find((r) => r.race === "Senate" && r.year === 2022) ?? oh.calc.races.find((r) => r.raceType === "S")!;
@@ -95,7 +102,7 @@ export function StateTplMethodology() {
   return (
     <>
       <Section id="overview" kicker="State TPL · True Partisan Lean" title="A state's lean in a neutral year"
-        lede={<>State TPL is the margin a generic Republican against a generic Democrat would produce in a neutral national year: the year in which the national U.S. House vote, with every seat contested, is tied. It is a baseline, not a forecast. It is built from every eligible race from {G.YEARS[0]} to {G.YEARS.at(-1)} (President, Senate, Governor, House and State Legislature, odd years included) by stripping three additive distortions from each and averaging across offices and years. 2026 is in on the counts as they stand, which are not certified. The {link("/analysis/internal-methodology/forecast", "2026 forecast")} started from the lean as it stood before the election. Live ledgers: {link("/model", "TPL tab")}.</>}>
+        lede={<>State TPL is the margin a generic Republican against a generic Democrat would produce in a neutral national year: the year in which the national U.S. House vote, with every seat contested, is tied. It is a baseline, not a forecast. It is built from every eligible race from {G.YEARS[0]} to {G.YEARS.at(-1)} (President, Senate, Governor, House, State Legislature and, since 2026-12-19, the state&rsquo;s other statewide offices; odd years included) by stripping three additive distortions from each and averaging across offices and years. 2026 is in on the counts as they stand, which are not certified. The {link("/analysis/internal-methodology/forecast", "2026 forecast")} started from the lean as it stood before the election. Live ledgers: {link("/model", "TPL tab")}.</>}>
         <Formula lines={[
           "margin(state, race, year) = lean + E(year) + incumbency + fundraising + residual",
           "NM   = Adjusted margin + incumbency strip + fundraising strip − E(year)      each strip additive, applied once",
@@ -117,6 +124,7 @@ export function StateTplMethodology() {
           { term: "Eligible race", def: "Adjusted = Raw, untouched." },
           { term: "Ineligible race (⊘)", def: <>Adjusted is imputed from the seat&rsquo;s nearest presidential result: district-level for a House seat (restricted to the boundary vintage the race was run on), statewide otherwise. Imputed rows skip the incumbency and fundraising strips, strip the environment of the SOURCE presidential year, and enter aggregation at weight <N>{IMPUTED_RACE_WEIGHT}</N> (which also scales the office&rsquo;s weight that year: Steps 5–6). An imputed House row instead keeps weight <N>{IMPUTED_HOUSE_ROW_WEIGHT}</N> × the source presidential year&rsquo;s turnout share: it is that district&rsquo;s share of the state&rsquo;s House vote, and halving it would drop half the district out of the state&rsquo;s sum.</> },
           { term: "State Legislature", def: <>One row per year over every chamber on the ballot that year, built district by district (<Link href="/analysis/internal-methodology/state-leg" className="underline underline-offset-2">Legislative atlas</Link>) so that it measures the whole chamber with every seat filled. The <em>contested seats</em>, where both major parties drew votes, enter on their own votes as a share of their full total. Every other seat is an estimate: its presidential margin on the map it was run on (the presidential year nearest the race) plus the gap the contested seats ran from theirs that year (<a href="#not-up" className="underline underline-offset-2">below</a>), weighted by that presidential vote scaled to the chamber&apos;s legislative-to-presidential turnout ratio. That covers the <em>unopposed seats</em> (uncontested, one-party or uncounted districts, and a district on the year&apos;s map with no results row whose seat was up: MEDSL&apos;s 2024 files and Louisiana&apos;s omit unprinted unopposed races) and a staggered chamber&apos;s seats <em>not up</em>, whose class can differ from the one on the ballot by several points in lean. The row carries the year&apos;s own environment. Until 2026-11-19 the unopposed seats were a second row (⊘) at the presidential margin alone, stripping that presidential year&apos;s environment; that row survives only where a chamber has no gap to use (fewer than five contested seats in either chamber). Before 2026-10-10 the entry was the raw chamber aggregate, which counted a printed unopposed race as a 100–0 result and so overstated the dominant party in every state that prints them. A year counts once every chamber that WAS on the ballot is sourced (staggered senates sit out some years; Nebraska is unicameral).</> },
+          { term: "Statewide offices", def: <>One row per state and year for the tracked down-ballot statewide races (attorney general, secretary of state, treasurer, commissions and the like): every race of that year with a Democrat and a Republican, incumbency removed, the races averaged. A state with no such race that year has no row. The row is in the blend but not in the fit, and only State TPL has it. Details: <a href="#statewide-offices" className="underline underline-offset-2">below</a>.</> },
           { term: "Senate specials", def: "A state with a regular and a special Senate race in one year carries both rows; both feed that year's Senate mean." },
           { term: "Special elections", def: <>A special election counts only when it was held on the state&rsquo;s regular November election day in a year the state elected its U.S. House members or its legislature (a runoff race is judged by its first round), and the same seat&rsquo;s regular election was not on the same ballot. So the Senate specials of 2014, 2018, 2020, 2022, 2024 and 2026 and Oregon&rsquo;s 2016 governor special are rows; Massachusetts and New Jersey 2013 and Alabama 2017 are not, and neither are the two California Senate specials held beside the seat&rsquo;s regular election. No U.S. House special qualifies: every one held in November shared the ballot with its seat&rsquo;s regular election. A legislative special for a seat not otherwise up joins its chamber&rsquo;s contested seats in that year&rsquo;s State Legislature row and leaves the seats-not-up estimate (<Code>LEG_SPECIALS_IN_TPL</Code>), unless the chamber held no regular election that year or the year is the first on a new map. The rule is <Code>scripts/specials/rule.py</Code>; every special and its status is listed on <Link href="/specials" className="underline underline-offset-2">Special Elections</Link>.</> },
         ]} />
@@ -175,6 +183,7 @@ export function StateTplMethodology() {
           `aggWeight    = (imputed ? ${IMPUTED_RACE_WEIGHT} : 1) × min(1, HUBER_C / |NM − fitted lean|)         statewide rows (P, S, G, Leg)`,
           `aggWeight    = (imputed ? ${IMPUTED_HOUSE_ROW_WEIGHT} : 1) × total votes / mean House turnout that year     House rows — no row-level Huber; an imputed district keeps its share`,
           `aggWeight    = (imputed ? ${IMPUTED_LEG_ROW_WEIGHT} : 1) × Huber × row turnout / mean row turnout that year   State Legislature — one whole-chamber row; a second (unopposed, no gap available) shares the L weight on its electorate`,
+          `aggWeight    = Huber × n / (n + ${G.STATEWIDE_ROW_K})         Statewide offices — one row averaging the year's n down-ballot statewide races`,
           "type NM      = aggWeight-weighted mean of the type's NMs that year",
           "House factor = min(1, HUBER_C / |House NM − fitted lean|)      one Huber check on the whole House year, applied to its type weight",
           "type factor  = Σ aggWeight / Σ turnout share (1 per row outside House and Legislature)      P, S, G, Leg: the rows' own discounts, applied to the type weight",
@@ -184,8 +193,8 @@ export function StateTplMethodology() {
           "TPL          = Σ normalized year weight × WRS",
         ]} note="A row's weight only acts against other rows of its office in the same year, and a state-year nearly always has one presidential, one Senate, one governor and one legislature row. So the Huber factor and the imputed discount are also applied to the office's weight in the year (the type factor): an outlier such as Scott in Vermont, or a Senate race imputed from the presidential vote, counts less against the other offices that year and, through coverage, against other years. Until 2026-11-19 they were not, and on a lone row both cancelled. Coverage is what stops a sparse odd year (one governor race) from dominating through redistribution. A year with no races drops out and the rest renormalize. House rows are turnout-weighted because the districts sum to the state: each district's result is a share of the state's House vote, and a packed D+60 seat is not an outlier. Row-level Huber on House rows handed every packed-map state's House aggregate to the party with more middling seats (Georgia 2024: R+10 against a turnout-weighted R+2 and a presidential NM of R+0.3), so the outlier check is applied once to the whole House year instead. An imputed House row is weighted by the turnout of the presidential result it borrows, not by its own depressed turnout." />
         <Block label="Race-type weights" meta="one set for presidential years, one for every other year">
-          <DataTable align="lrr" maxWidth="max-w-lg" head={["Office", "Presidential year", "Midterm or odd year"]} rows={(["P", "H", "L", "S", "G"] as const).map((t) => [TYPE_NAME[t], G.RACE_TYPE_WEIGHTS[t].toFixed(2), t === "P" ? "—" : G.RACE_TYPE_WEIGHTS_MIDTERM[t].toFixed(2)])}
-            caption={<>Presidential set: calibrated (tplCalibrate), the knee of the presidential-weight curve; P .70 was proposed twice and declined, and the 2026 result took back the gain it promised. Midterm set (2026-11-19, a decision): a midterm is a down-ballot-only election, so its offices are weighed on their own terms. The set sums to the 0.40 the same offices carry in a presidential year, so a midterm year still counts 0.4 of a presidential one. Inside it the House and the State Legislature, each a whole-state vote with every seat filled, take more, and the two single-candidate statewide offices less. Over six holdout rounds the change is inside the noise (3.90 → 3.87), and no midterm set tested moved the score by more than 0.05.</>} />
+          <DataTable align="lrr" maxWidth="max-w-lg" head={["Office", "Presidential year", "Midterm or odd year"]} rows={(["P", "H", "L", "S", "G", "X"] as const).map((t) => [TYPE_NAME[t], G.RACE_TYPE_WEIGHTS[t].toFixed(2), t === "P" ? "—" : G.RACE_TYPE_WEIGHTS_MIDTERM[t].toFixed(2)])}
+            caption={<>Statewide offices (2026-12-19) is added to each set, not carved out of the others, and exists in State TPL only: see <a href="#statewide-offices" className="underline underline-offset-2">below</a>. The figures that follow describe the other five. Presidential set: calibrated (tplCalibrate), the knee of the presidential-weight curve; P .70 was proposed twice and declined, and the 2026 result took back the gain it promised. Midterm set (2026-11-19, a decision): a midterm is a down-ballot-only election, so its offices are weighed on their own terms. The set sums to the 0.40 the same offices carry in a presidential year, so a midterm year still counts 0.4 of a presidential one. Inside it the House and the State Legislature, each a whole-state vote with every seat filled, take more, and the two single-candidate statewide offices less. Over six holdout rounds the change is inside the noise (3.90 → 3.87), and no midterm set tested moved the score by more than 0.05.</>} />
         </Block>
         <Block label="Year weights" meta="recency only, before coverage">
           <DataTable align={"l" + "r".repeat(G.YEARS.length)} maxWidth="max-w-4xl" head={["", ...G.YEARS]} rows={[["weight", ...G.YEARS.map((y) => G.YEAR_WEIGHTS[y].toFixed(3))]]}
@@ -198,6 +207,51 @@ export function StateTplMethodology() {
           { name: "LEG_NOT_UP_MODE", value: LEG_NOT_UP_MODE, basis: "calibrated", meaning: "How a staggered chamber's not-up seats are estimated: off (left out), flat (presidential margin + the contested seats' mean gap) or slope (the gap fitted on presidential lean).", source: <>Hidden-seat-class test, <a href="#not-up" className="underline underline-offset-2">below</a>.</> },
           { name: "LEG_UNOPPOSED_MODE", value: LEG_UNOPPOSED_MODE, basis: "decision", meaning: "How unopposed legislative seats enter: gap (presidential margin plus the contested seats' gap, in the chamber row, as the not-up seats do) or pres (presidential margin alone, as a separate row).", source: "User decision 2026-11-19, for consistency with the seats not up. Conditional test unchanged within 0.03; E(2026) D+9.5 → D+10.8 because the fit now sees whole chambers." },
           { name: "LEG_NOT_UP_SLOPE_K", value: LEG_NOT_UP_SLOPE_K, basis: "calibrated", meaning: "Shrinkage of the gap's slope: b × n / (n + k) on n contested seats, so a chamber with few contested races leans on the flat gap.", source: "Same test: k 5–10 best; k 0 and k ≥ 50 slightly worse." },
+        ]} />
+      </Section>
+
+      <Section id="statewide-offices" kicker="Step 5b · since 2026-12-19" title="The Statewide offices row"
+        lede={<>A state&rsquo;s down-ballot statewide races are low-profile contests decided mostly on party, and each is one more reading of how the whole state voted that year. They enter State TPL as one row per state and year, as the State Legislature does. {swRows.length} rows in {swStates} states, averaging {swRaces} races. Since 2026-12-20 County TPL has the same row at each county&rsquo;s own margins ({link("/analysis/internal-methodology/county-tpl", "County TPL")}); District TPL, the legislative-district model, the environment fit and WAR do not use it.</>}>
+        <Formula lines={[
+          "race margin   = R% − D% of the full total vote        a race without both a Democrat and a Republican, or a special election, is left out",
+          "race NM       = margin + incumbency strip − E(year)     elected incumbent: the cycle's down-ballot figure · appointed incumbent: APPOINTED_INCUMBENCY_SHARE of it · no fundraising strip",
+          "row NM        = mean of the year's race NMs",
+          `row weight    = Huber vs the state's fitted lean × n / (n + ${G.STATEWIDE_ROW_K})      on n races`,
+          `office weight = ${G.RACE_TYPE_WEIGHTS.X} in a presidential year, ${G.RACE_TYPE_WEIGHTS_MIDTERM.X} in any other, × row weight`,
+        ]} note="The lean stays one number. A state whose down-ballot races run steadily more Democratic or more Republican than its presidential vote is not given a separate down-ballot lean (user decision 2026-12-19): that gap is part of what the single lean averages." />
+        <Block label="Down-ballot incumbency" meta="estimated from the races, per election cycle">
+          <DataTable align={"l" + "r".repeat(statewideIncumbencyByCycle().length)} maxWidth="max-w-3xl" head={["Cycle", ...statewideIncumbencyByCycle().map((c) => c.cycle)]} rows={[["points", ...statewideIncumbencyByCycle().map((c) => c.pts.toFixed(1))]]}
+            caption="The median, over elected incumbents, of how much better the incumbent's party did than the average open seat of the same state and year. A median because the advantage varies a great deal: most incumbents run a few points ahead and a few run 25 or more, and a least-squares fit (the first version) let those few set the figure, 11.5 for 2014 against a median of 8.8. It is still one national figure per cycle, so it over-strips a state whose incumbents carry little personal vote (Georgia 2014: its incumbents ran 1 to 6 points ahead of its one open seat) and under-strips one where they carry a lot. Using each state-year's own gap was tested and did not score better, because that gap usually rests on one open seat. A cycle is an even year and the odd year after it. Each cycle's figure is shrunk toward the figure of every cycle up to it and uses nothing later, so an old row does not move when a new year is added. Who held each office going into each race was researched for all 900 races on file (data-entry/statewide/statewide_incumbents.csv). Appointed incumbents measured 0.4 points over 42 races, which is why they are stripped like an open seat." />
+        </Block>
+        {gaRow && (
+          <Block label="Georgia 2026" meta={`${gaRow.statewideRaces?.length ?? 0} races`}>
+            <DataTable align="llrrr" maxWidth="max-w-3xl" head={["Office", "Incumbent", "Result", "Strip", "Without incumbent"]}
+              rows={[
+                ...(gaRow.statewideRaces ?? []).map((x) => [x.label, x.incumbent === "Open" ? "open" : `${x.incumbent}${x.appointed ? " (appointed)" : ""}`, <M key="m" v={x.margin} />, x.incumbencyPts ? signed(x.incumbencyPts) : "—", <M key="n" v={x.margin + x.incumbencyPts} />]),
+                ["Row (average)", "", <M key="m" v={gaRow.rawMargin} />, signed(gaRow.incumbencyPts ?? 0), <M key="n" v={(gaRow.rawMargin ?? 0) + (gaRow.incumbencyPts ?? 0)} />],
+              ]}
+              caption={`The row enters 2026 at weight ${gaRow.aggWeight.toFixed(2)}, with the year's environment still to be removed.`} />
+          </Block>
+        )}
+        <Block label="Why it was added" meta="scripts/statewideTplTest.ts">
+          <DataTable align="lrrr" maxWidth="max-w-2xl" head={["Test", "Without the row", "With it", "Index"]} rows={[
+            ["Next year, environment given: Senate", "5.66", "5.58", ""],
+            ["Next year, environment given: governor", "9.68", "9.58", ""],
+            ["Next year, environment given: president", "3.69", "3.78", ""],
+            ["Next year, all five offices", "", "", "99.8"],
+            ["Same year, one office held out: midterm and odd years", "", "", "92.1"],
+            ["Same year, one office held out: presidential years", "", "", "98.0"],
+          ]}
+            caption="Mean miss in points; index 100 = the model without the row. The lean as of the year before predicts the next year about as well either way (the row beats the old model in 73% of state resamples, which is not a clear win). The case for the row is the second test: within one state and year, blend every office but one at the model's weights and see how close the blend lands to the office held out. With the row in the blend it lands about 8% closer in midterm and odd years, where there is no presidential race to anchor the year, and 2% closer in presidential years. In presidential years the House, legislature and governor readings improve and the presidential one gets worse (4.46 to about 4.6), which is why the presidential-year weight is the smaller. The row sits closest to the State Legislature (average gap 4.0 points) and farthest from President (7.1)." />
+        </Block>
+        <Constants rows={[
+          { name: "RACE_TYPE_WEIGHTS.X · _MIDTERM.X", value: `${G.RACE_TYPE_WEIGHTS.X} · ${G.RACE_TYPE_WEIGHTS_MIDTERM.X}`, basis: "calibrated", meaning: "The row's office weight in a presidential year and in any other year, before the row weight.", source: "Next-year test flat from 0.05 to 0.20 in either set; same-year test best near 0.15–0.20 outside presidential years." },
+          { name: "STATEWIDE_ROW_K", value: G.STATEWIDE_ROW_K, basis: "calibrated", meaning: "Row weight n / (n + k): one race 0.33, three 0.60, nine 0.82.", source: "k 0–8 all within 0.15 on the index; 2 best. A single race is mixed in the same-year test, two or more help." },
+          { name: "STATEWIDE_INC_SHRINK_N", value: G.STATEWIDE_INC_SHRINK_N, basis: "designed", meaning: "A cycle's incumbency figure is weighted n / (n + this) against the figure of every cycle up to it, on n incumbent races.", source: "Not tuned." },
+        ]} />
+        <Defs items={[
+          { term: "Tested and not adopted", def: "Using the row as the yardstick for that year's outlier checks on the other offices (index 99.3, but it moved Vermont 3.9 points and Wyoming 2.4 on thin evidence); adding the races to the environment fit (100.1, no gain); the median of the races in place of the mean (99.9); removing each state's own average down-ballot gap before the row enters (100.0, and against the single-lean decision)." },
+          { term: "Effect on adoption", def: "Median state moves 0.12 points; the largest are Vermont 0.99 and Wyoming 0.94 toward Republicans, Louisiana 0.67, and Alabama 0.39 and Indiana 0.37 toward Democrats. Six states have no such races and do not move. The environment fit and every district, county and legislative-district lean's own rows are unchanged." },
         ]} />
       </Section>
 
@@ -383,11 +437,11 @@ export function CountyTplMethodology() {
   return (
     <>
       <Section id="overview" kicker="County TPL" title="The state pipeline, measured in one county"
-        lede={<>County TPL takes the same statewide races the {link("/analysis/internal-methodology/state-tpl", "State TPL")} uses and reads them at county granularity. Every formula, strip and weight is the shared code path, so a change to the state model changes every county with it. It appears on each county page (Historical → a county) and feeds no forecast.</>}>
+        lede={<>County TPL takes the same rows the {link("/analysis/internal-methodology/state-tpl", "State TPL")} uses (President, Senate, Governor, House, State Legislature and Statewide offices, the last two since 2026-12-20) and reads them at county granularity. Every formula, strip and weight is the shared code path, so a change to the state model changes every county with it. It appears on each county page (Historical → a county) and feeds no forecast.</>}>
         <Formula lines={[
           "NM         = county Adjusted margin + incumbency strip + fundraising strip − E(year)",
           "anchor     = the State TPL aggregation over the county's President, Senate and Governor rows",
-          "County TPL = the State TPL aggregation over all the county's rows, each House year × min(1, HUBER_C / |House NM − anchor|)",
+          "County TPL = the State TPL aggregation over all the county's rows, each House and State Legislature year × min(1, HUBER_C / |NM − anchor|)",
         ]} />
       </Section>
 
@@ -395,14 +449,16 @@ export function CountyTplMethodology() {
         <Defs items={[
           { term: "President, Senate, Governor", def: "Genuinely the same statewide race, so the incumbent, the appointed flag and the candidates' receipts are inherited from the state's race list. Only the margin is the county's own." },
           { term: "House", def: "A county's House figure is a same-year aggregate across every district touching it. Since 2026-11-27 each contested district's piece takes out that race's incumbency (the House district TPL's fixed value) and fundraising strip, weighted by the piece's share of the county's House vote (data-entry/house_district_county_results*.csv; COUNTY_HOUSE_STRIPS); before, a House row carried no terms. On the county test (scripts/countyTplValidation.ts) the mean leftover fell from 3.55 to 3.45. A year counts as ineligible — and is imputed like any other — when one party drew no votes in the county (an unopposed race); a county split between a contested and an unopposed district stays eligible, since the aggregate has no per-district breakdown." },
-          { term: "State Legislature", def: "Not included — no county-level legislature results." },
+          { term: "State Legislature", def: "Since 2026-12-20 (user decision: parity with State TPL), one row per county and year from the precinct returns, both chambers together as the state's row pools them: each precinct of the 2024 layer placed whole in its county. The part of the county in seats with a Democrat and a Republican counts at its own margin, less each contributing seat's incumbency (the legislative figure, 2.3 pts) and money term, in proportion to its share of the county's vote (State TPL's row takes none off; at county level one or two seats can make the whole row, and taking them off tested better). The part in unopposed seats is estimated as State TPL estimates an unopposed seat: that part's presidential margin plus the gap the state's contested seats in the chamber ran from theirs that year (chamber-margins.json; a chamber with fewer than five contested seats has no gap, and the part keeps its presidential margin and that year's environment). Seats not up in a staggered senate are left out: the House covers the county. Full weight; the year is Huber-checked against the county's statewide lean as a House year is. Built ahead of time by scripts/buildCountyTplRows.ts (prebuild) into data/generated/county-tpl-rows.json, since no server bundle may carry the precinct files. Before, County TPL had no legislature row." },
+          { term: "Statewide offices", def: "Since 2026-12-20, State TPL's Statewide offices row read at county level: each of the year's Democrat-v-Republican down-ballot races at the county's own margin (data-entry/statewide/statewide_county_results.csv), less the race's incumbency strip from the state row, averaged; weight n / (n + STATEWIDE_ROW_K) on the races the county has. Not Huber-checked, like the county's other statewide rows." },
+          { term: "Test of the two rows", def: "scripts/countyTplValidation.ts, mean |leftover| by county / vote-weighted. Forward (lean from earlier years predicting each later President, Senate and Governor race, one environment per state race): before 3.773 / 4.547; with the legislature row 3.732 / 4.519; with both 3.752 / 4.579. Same-year (one office held out, predicted from the year's other rows): before 4.259 / 5.009; legislature 3.825 / 4.266; both 3.550 / 3.918. The statewide row costs a little forward and gains a lot within the year, the same split State TPL's row showed; adopted on the same grounds. County leans move a median 0.43 points (90th percentile 1.29)." },
           { term: "Imputation", def: `An ineligible race (statewide, or an unopposed House year) is imputed from the COUNTY'S nearest presidential result, at weight ${IMPUTED_RACE_WEIGHT}, stripping the source year's environment.` },
           { term: "Huber: House years only, against the county's own lean", def: `No statewide row is Huber-weighted: a county sitting far from its STATE's lean is not an outlier, it is a county. Each House year is checked as a whole instead, as in the state model, but against the county's own statewide lean (its President, Senate and Governor rows aggregated alone): the year's House weight × min(1, ${G.HUBER_C} / |House NM − that lean|). A county's House vote carries its local candidates — Cuellar won Zapata County, TX by D+34 in 2024 as Trump carried it by R+22 — and before House rows carried candidate terms that gap entered at full weight; the check stays as a guard for what the terms do not explain. A county with no statewide rows keeps its House years unchecked.` },
           { term: "Environment", def: "The national E(year), the same everywhere. No state or county elasticity." },
           { term: "2026", def: "In County TPL from 2026-11-25, through the same overlay as the state model (npm run tpl-inputs-2026 → data/generated/tpl-inputs-2026.json, `counties`). The county rows come from the official-results county files (data-entry/results-2026/), party sums on the counts as they stand; the county data files themselves still stop at 2025. A county the source has no row for gets no 2026 row (Le Flore OK and St. Joseph IN on 2026-11-25). Alaska's Chugach and Copper River census areas are summed into Valdez-Cordova, the unit the county data uses. A statewide race the state model imputes (an independent in the Democratic slot: Idaho, Montana, Nebraska, South Dakota Senate) is imputed here from the county's presidential vote." },
           { term: "House, 2026", def: "2026 has each county's vote by district, so its House row sums only the districts the state model counts as a Democrat-against-Republican race. Same-party finals, unopposed seats and AK-01 (a nonpartisan runner-up) are left out of the sum; a county with no other piece is imputed, with the class of its largest piece. CA-06 counts Kevin Kiley, on the ballot with no party, as its Republican, as the state model does. Earlier years keep the whole-county sum." },
           { term: "Senate specials", def: "Special-election results live in a separate bucket of the county Senate data, so a regular and a special in one year each read their own margin." },
-          { term: "No data", def: "Alaska (no county equivalents report results) and Kalawao County, HI have no rows; the county page says so rather than showing a fabricated EVEN." },
+          { term: "No data", def: "Alaska (no county equivalents report results) has no rows; the county page says so rather than showing a fabricated EVEN. Kalawao County, HI has no presidential or statewide results of its own; since 2026-12-20 its one legislative precinct (Kalaupapa) gives it a State Legislature row, which is most of its TPL." },
           { term: "Baseline for comparison", def: <>There is no national TPL; the county page compares against the median state TPL (<M v={getMedianStateTpl()} />).</> },
         ]} />
       </Section>
@@ -423,10 +479,15 @@ export function CountyTplMethodology() {
 
       <Section id="files" kicker="Reference" title="Code and commands">
         <FilesAndCommands files={[
-          { path: "lib/tplCompute.ts", role: "calculateCountyModel, generateCountyRaceList, getCountyHistoricalMargins." },
+          { path: "lib/tplCompute.ts", role: "calculateCountyModel, generateCountyRaceList, getCountyHistoricalMargins, countyRowToComputed." },
+          { path: "lib/countyLegRows.ts", role: "The State Legislature and Statewide offices rows from the precinct returns and the statewide county results (build time only)." },
+          { path: "lib/countyTplRows.ts", role: "Serves data/generated/county-tpl-rows.json to the model." },
           { path: "data/county{Presidential,Senate,Governor,House}Data.ts", role: "County margins, keyed by 5-digit FIPS." },
           { path: "components/CountyTplCard.tsx", role: "The ledger on each county page." },
-        ]} commands={[{ cmd: "npx tsx --conditions=react-server scripts/countyTplValidation.ts [--house-strips | --no-house-strips]", does: "County TPL's conditional test (since 2026-11-27): every county's statewide race margins from TPL built on earlier years, one environment per state race." }]} />
+        ]} commands={[
+          { cmd: "npm run county-tpl-rows", does: "Rebuild data/generated/county-tpl-rows.json (prebuild / predev; --check compares with a fresh build). Run after the precinct returns, the statewide county results or the state-leg results change." },
+          { cmd: "npx tsx --conditions=react-server scripts/countyTplValidation.ts [--house-strips | --no-house-strips] [--none | --no-leg | --no-statewide | --no-strips] [--same-year]", does: "County TPL's tests: forward (every county's statewide race margins from TPL built on earlier years, one environment per state race) or same-year (one office held out); the flags drop the 2026-12-20 rows for a before/after." },
+        ]} />
       </Section>
     </>
   );

@@ -13,7 +13,7 @@ import { candidatePhoto } from "@/lib/candidatePhotos";
 import HouseDistrictCountyMap from "@/components/HouseDistrictCountyMap";
 import HouseRedistrictingSection from "@/components/HouseRedistrictingSection";
 import ProjectedVoteSection, { withProjectedVotes } from "@/components/ProjectedVoteSection";
-import ElectionResultSection, { ElectionResultFootnote, electionResultMeta, raceMapProps } from "@/components/ElectionResultSection";
+import ElectionResultSection, { ElectionResultFootnote, ElectionResultSplit, electionResultMeta, raceMapProps } from "@/components/ElectionResultSection";
 import PastElectionMapPanel from "@/components/PastElectionMapPanel";
 import { raceResult2026 } from "@/lib/raceResults2026";
 import DemographicsStrip from "@/components/DemographicsStrip";
@@ -151,11 +151,20 @@ export default async function HousePage({ params }: { params: Promise<{ id: stri
     ? (race.polyDem + race.kalshiDem) / 2
     : (race.polyDem ?? race.kalshiDem ?? null);
 
+  // The map each election was held on: a new plan with every Census (2002, 2012, 2022) and with each
+  // mid-decade redraw in houseDistrictInfo that moved this district's lines ("left unchanged" ones
+  // don't). Rows on a map older than today's are labelled with it, as the legislature pages do.
+  const planStarts = [...new Set([2002, 2012, 2022, ...(houseDistrictInfo[race.id] ?? []).filter((e) => !/\bunchanged\b/i.test(e.description)).map((e) => e.year)])].sort((a, b) => a - b);
+  const planOf = (year: number) => planStarts.filter((y) => y <= year).pop() ?? planStarts[0];
+  const currentPlan = planOf(electionYear);
+  const mapLabelFor = (year: number) => (planOf(year) < currentPlan ? `${planOf(year)} map` : undefined);
+
   // Newest first, 2026 included once called.
   const regularResultsWithDiff = (seatResults("house", race.name)?.reverse() ?? race.pastResults ?? []).map((res) => {
     const nationalMargin = getNationalMargin("House", res.year);
     return {
       ...res,
+      mapLabel: mapLabelFor(res.year),
       nationalDiff: nationalMargin != null ? (res.repPct - res.demPct) - nationalMargin : null,
       electionHref: pastElectionHref("house", race.name.toLowerCase(), res.year),
     };
@@ -163,7 +172,7 @@ export default async function HousePage({ params }: { params: Promise<{ id: stri
   // Special elections for the seat sit in the same list, after the regular election of their year
   // when both were on the same ballot (lib/specialElections.ts).
   const specialRows = specialResultRows("house", stateAbbr, race.name)
-    .map((r) => ({ ...r, electionHref: specialPastElectionHref(specialById(r.electionHref.replace(/^\/specials\//, ""))!) ?? r.electionHref }));
+    .map((r) => ({ ...r, mapLabel: mapLabelFor(r.year), electionHref: specialPastElectionHref(specialById(r.electionHref.replace(/^\/specials\//, ""))!) ?? r.electionHref }));
   const pastResultsWithDiff = [
     ...regularResultsWithDiff.map((r) => ({ ...r, sortKey: `${r.year}-11-99` })),
     ...specialRows.map((r) => ({ ...r, sortKey: r.date })),
@@ -310,14 +319,17 @@ export default async function HousePage({ params }: { params: Promise<{ id: stri
           <section>
             {result ? (<>
               <LedgerSectionHead label="2026 Election" meta={electionResultMeta(result)} right={resultsHref2026 ? <Link prefetch={false} href={resultsHref2026} className="text-[12px] font-semibold hover:underline" style={{ color: "var(--app-text-primary)" }}>Full results →</Link> : undefined} />
-              <ElectionResultSection
-                r={result}
-                state={race.state}
-                dem={{ photo: demPhoto, incumbent: race.candidates?.dem.incumbent }}
-                rep={{ photo: repPhoto, incumbent: race.candidates?.rep.incumbent }}
-              />
               {result.counties.length > 0 ? (
-                <div className="mt-4">
+                <ElectionResultSplit
+                  rows={(
+                    <ElectionResultSection
+                      r={result}
+                      state={race.state}
+                      dem={{ photo: demPhoto, incumbent: race.candidates?.dem.incumbent }}
+                      rep={{ photo: repPhoto, incumbent: race.candidates?.rep.incumbent }}
+                    />
+                  )}
+                  map={(
                   <PastElectionMapPanel
                     {...raceMapProps(result, seatSwingBaseline("house", race.name, 2026), { piecesUrl: `/house-county-pieces/${electionYear}/${stateAbbr}.json`, district: districtNum === "AL" ? 1 : parseInt(districtNum, 10), label: race.name })}
                     stateAbbr={stateAbbr}
@@ -326,8 +338,17 @@ export default async function HousePage({ params }: { params: Promise<{ id: stri
                     areaPlural={stateAbbr === "LA" ? "parishes" : stateAbbr === "AK" ? "boroughs" : "counties"}
                     race={{ height: 380, footnote: <ElectionResultFootnote r={result} house /> }}
                   />
-                </div>
-              ) : <ElectionResultFootnote r={result} house />}
+                  )}
+                />
+              ) : (<>
+                <ElectionResultSection
+                  r={result}
+                  state={race.state}
+                  dem={{ photo: demPhoto, incumbent: race.candidates?.dem.incumbent }}
+                  rep={{ photo: repPhoto, incumbent: race.candidates?.rep.incumbent }}
+                />
+                <ElectionResultFootnote r={result} house />
+              </>)}
             </>) : (<>
             <LedgerSectionHead label={countyProjection ? "Projected Result" : "Candidates"} meta={countyProjection ? `${countyProjection.votes.toLocaleString()} estimated votes` : undefined} />
             {(() => {
@@ -386,6 +407,7 @@ export default async function HousePage({ params }: { params: Promise<{ id: stri
                 {
                   key: "race-results",
                   label: "Race Results",
+                  fullHeight: true,
                   content: (
                     <PastElectionResultsSection
                       results={pastResultsWithDiff}

@@ -24,6 +24,7 @@ import {
   calculateStateModel,
   calculateDistrictModel,
   calculateCountyModel,
+  COUNTY_CHECKED_TYPES,
   countyHouseAnchor,
   computeWarTable,
   getTplFit,
@@ -132,7 +133,7 @@ export function toTplRace(stateAbbr: string, r: ComputedRace, presNames?: { dem?
   // District presidential rows carry no nominee names; the state's row for that year does.
   const dem = r.demCandidate ?? presNames?.dem;
   const rep = r.repCandidate ?? presNames?.rep;
-  const office = r.raceType === "L" ? null : r.raceType;
+  const office = r.raceType === "L" || r.raceType === "X" ? null : r.raceType;
   return {
     race: r.race, raceType: r.raceType, year: r.year, eligibility: r.eligibility, incumbent: r.incumbent,
     demCandidate: dem, repCandidate: rep, demParty: r.demParty, repParty: r.repParty,
@@ -140,7 +141,7 @@ export function toTplRace(stateAbbr: string, r: ComputedRace, presNames?: { dem?
     ffDetail: r.ffDetail, envPts: r.envPts, BS_pts: r.BS_pts ?? null, boundaryShift: r.boundaryShift ?? null,
     NM: r.NM, preEnv: r.NM == null ? null : r.NM + envOf(r.year), envCarry: r.imputed && r.envPts != null ? r.envPts + envOf(r.year) : 0, aggWeight: r.aggWeight, inAggregation: r.inAggregation,
     imputed: r.imputed, imputedSourceYear: r.imputedSourceYear, imputedSourceDesc: r.imputedSourceDesc, minValidYear: r.minValidYear,
-    detailHref: r.detailHref, pastHref: pastHrefOf(stateAbbr, r), legPools: r.legPools,
+    detailHref: r.detailHref, pastHref: pastHrefOf(stateAbbr, r), legPools: r.legPools, statewideRaces: r.statewideRaces,
     // Presidential WAR is a statewide number, so a district's presidential row shows the nominees without it.
     demWar: office && r.demCandidate ? warFor(stateAbbr, office, r.race, r.year, r.demCandidate) : null,
     repWar: office && r.repCandidate ? warFor(stateAbbr, office, r.race, r.year, r.repCandidate) : null,
@@ -161,7 +162,7 @@ const since = (now: number, then: number | null) => (then == null ? null : now -
 // the same state sizes and an uncontested race's thin turnout cannot shrink a state. The offices
 // are then combined with the year's office weights, redistributed among the offices present,
 // and the years weighted by recency × coverage, exactly as a state's are.
-const OFFICES = ["P", "H", "S", "L", "G"];
+const OFFICES = ["P", "H", "S", "L", "G", "X"];
 function stateSize(abbr: string, year: number): number {
   const rows = (presPastResults[abbr] ?? []).filter((r) => (r.totalVotes ?? 0) > 0);
   const nearest = rows.sort((a, b) => Math.abs(a.year - year) - Math.abs(b.year - year) || b.year - a.year)[0];
@@ -264,12 +265,12 @@ function districtsOf(abbr: string): StatePageData["districts"] {
 }
 
 /** TPL as it stood after each weighted year under today's model, oldest first. Pass the state's fitted lean for a state. */
-export function tplOverTime(calc: { races: Parameters<typeof leanAsOf>[0]; yearAggregations: YearAggregation[] }, houseAnchor?: number | null): TplAsOf[] {
+export function tplOverTime(calc: { races: Parameters<typeof leanAsOf>[0]; yearAggregations: YearAggregation[] }, houseAnchor?: number | null, checkedTypes?: readonly string[]): TplAsOf[] {
   return calc.yearAggregations
     .filter((y) => y.finalWeight > 0)
     .sort((a, b) => a.year - b.year)
     .flatMap((y) => {
-      const asOf = leanAsOf(calc.races, y.year, houseAnchor);
+      const asOf = leanAsOf(calc.races, y.year, houseAnchor, checkedTypes);
       return asOf == null ? [] : [{ year: y.year, tpl: asOf, wrs: y.WRS, weight: y.finalWeight }];
     });
 }
@@ -349,7 +350,7 @@ export function countyModelSlice(fips: string, name: string): CountyPageData | n
     E: getTplFit().E, incumbentAdvantage: incumbentAdvantage(),
     races, yearAggregations: withEnv(calc.yearAggregations),
     // As a state's: today's rows and environment, with the House check held at today's anchor.
-    tplOverTime: tplOverTime(calc, countyHouseAnchor(calc.races)),
+    tplOverTime: tplOverTime(calc, countyHouseAnchor(calc.races), COUNTY_CHECKED_TYPES),
   };
 }
 

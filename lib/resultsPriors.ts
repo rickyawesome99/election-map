@@ -21,6 +21,7 @@ import { parseCsv } from "@/lib/turnout";
 import { raceHref } from "@/lib/raceLinks";
 import { candidatePhoto } from "@/lib/candidatePhotos";
 import { house2024Baselines } from "@/lib/resultsSnapshot";
+import { housePiece2026 } from "@/lib/housePieces2026";
 import type { CountyArea, PastRaceResult, PriorsSlice, RacePrior, ResultsOffice } from "@/lib/resultsTypes";
 
 // The election-night priors: every 2026 race's forecast, nominees, poll-closing time, civicAPI id
@@ -158,7 +159,9 @@ function house2024(): NonNullable<typeof house2024Cache> {
 /** The same place's 2024 House margin. Where the 2026 shares came from the 2024 pieces the lines held, so
  *  it is the district's own piece. On redrawn lines it is the whole county's House vote, so only for a
  *  county the district now holds entire; a piece of a county split on new lines has no 2024 count. */
-function houseBaseline(fips: string, raceId: string, share: number): number | null {
+function houseBaseline(fips: string, raceId: string, share: number, label: string): number | null {
+  const counted = share < 0.999 && shareBasis(fips, raceId) !== "pieces2024" ? housePiece2026(label, fips) : undefined;
+  if (counted && !counted.approx && counted.house != null) return r2(counted.house);
   const pieces = house2024().get(fips);
   if (!pieces) return null;
   if (shareBasis(fips, raceId) === "pieces2024") {
@@ -169,12 +172,20 @@ function houseBaseline(fips: string, raceId: string, share: number): number | nu
   return contestedMargin(pieces.reduce((a, p) => ({ demVotes: a.demVotes + p.demVotes, repVotes: a.repVotes + p.repVotes, othVotes: a.othVotes + p.othVotes, totalVotes: a.totalVotes + p.totalVotes }), { demVotes: 0, repVotes: 0, othVotes: 0, totalVotes: 0 }));
 }
 
-/** The 2024 presidential margin in each of a House district's counties. A whole county is its count. No
- *  count exists for a piece of a split county, so a piece is estimated: the county's margin, plus the
- *  piece's 2024 House deviation from its county where there is one, then one shift across the district's
- *  pieces so the district adds up to its actual 2024 presidential margin. A district inside one county
- *  therefore reads exactly. */
-function housePres24(raceId: string, counties: ProjectedCounty[]): Map<string, { margin: number; estimated: boolean }> {
+/** The 2024 presidential margin in each of a House district's counties. A whole county is its count. A
+ *  piece of a split county is counted from precincts (lib/housePieces2026.ts), estimated only where that
+ *  count is approximate. With no piece count, the old estimate: the county's margin, plus the piece's 2024
+ *  House deviation from its county where there is one, then one shift across the district's pieces so the
+ *  district adds up to its actual 2024 presidential margin. */
+function housePres24(raceId: string, label: string, counties: ProjectedCounty[]): Map<string, { margin: number; estimated: boolean }> {
+  const formula = housePres24Formula(raceId, counties);
+  return new Map([...formula].map(([fips, v]) => {
+    const p = v.estimated ? housePiece2026(label, fips) : undefined;
+    return [fips, p && !p.approx ? { margin: r2(p.pres), estimated: false } : v];
+  }));
+}
+
+function housePres24Formula(raceId: string, counties: ProjectedCounty[]): Map<string, { margin: number; estimated: boolean }> {
   const rows = counties.flatMap((c) => {
     const p = countyPresidentialData[c.fips]?.years[2024];
     if (!p) return [];
@@ -205,7 +216,7 @@ function otherSenateElection(state: string, seatYear: number, seatSpecial: boole
 function swingBaselines(office: ResultsOffice, race: RaceForecast, state: string, counties: ProjectedCounty[]) {
   const last = office === "house" ? null : [...(race.pastResults ?? [])].sort((a, b) => b.year - a.year || (a.electionType === "Special" ? 1 : -1))[0];
   const special = last?.electionType === "Special";
-  const pres = office === "house" ? housePres24(race.id, counties) : null;
+  const pres = office === "house" ? housePres24(race.id, race.name, counties) : null;
   const other = office === "senate" && last ? otherSenateElection(state, last.year, special) : null;
   const otherTally = (fips: string): Tally | undefined => {
     if (!other) return undefined;
@@ -225,7 +236,7 @@ function swingBaselines(office: ResultsOffice, race: RaceForecast, state: string
       const tally = seatTally(c.fips), otherRow = otherTally(c.fips);
       const pres24 = pres ? pres.get(c.fips) : { margin: countyPresidentialData[c.fips]?.years[2024]?.margin, estimated: false };
       return [c.fips, {
-        pastMargin: office === "house" ? houseBaseline(c.fips, race.id, c.share) : tally ? contestedMargin(tally) : null,
+        pastMargin: office === "house" ? houseBaseline(c.fips, race.id, c.share, race.name) : tally ? contestedMargin(tally) : null,
         ...(other ? { otherSenateMargin: otherRow ? contestedMargin(otherRow) : null } : {}),
         pres24: pres24?.margin ?? null,
         ...(pres24?.estimated ? { pres24Est: true } : {}),

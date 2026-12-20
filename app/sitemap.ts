@@ -28,7 +28,7 @@ import { YEAR_PAGE_YEARS } from "@/lib/yearPageTypes";
 const STATIC = [
   "/overview", "/years", "/results", "/enight", "/forecast", "/house", "/senate", "/governor", "/historical", "/model", "/war",
   "/analysis", "/analysis/calendar", "/analysis/delegation", "/analysis/forecasts", "/analysis/markets", "/analysis/model-review",
-  "/analysis/generic-ballot", "/analysis/polling-misses", "/analysis/pollsters", "/analysis/popular-vote", "/analysis/turnout",
+  "/analysis/generic-ballot", "/analysis/polling-misses", "/analysis/pollsters", "/analysis/popular-vote", "/analysis/top-performance", "/analysis/turnout",
   "/district-finder", "/about",
 ];
 

@@ -8,6 +8,7 @@ import AtlasOutlook from "./AtlasOutlook";
 import StateLegTplSection from "@/components/tpl/StateLegTplSection";
 import { AtlasCandidatesSection, AtlasFundraisingSection, AtlasResultSection, CandidateLink, PARTY_COLOR, result2026Meta } from "./AtlasCandidates";
 import { AtlasOverlayMap } from "./AtlasEraMaps";
+import ElectionResultSplit from "@/components/ElectionResultSplit";
 import AtlasRedistrictingHistory from "./AtlasRedistrictingHistory";
 import AtlasPrecinctMap from "./AtlasPrecinctMap";
 import type { Chamber } from "@/data/stateLegDistricts";
@@ -91,15 +92,15 @@ function ResultLine({ name, party, color, pct, votes, incumbent, winner, post, r
       <div className="flex min-w-0 flex-1 flex-wrap items-baseline gap-x-1.5 gap-y-0.5">
         <span className="text-sm font-semibold min-w-0" style={{ color }}>
           {typeof name === "string" && abbr ? <CandidateLink name={name} abbr={abbr} color={color} weight={600} /> : name}
-          {party && <> ({party})</>}
+          {party && <> ({party === "O" ? "I" : party})</>}
         </span>
         {incumbent && <span className="text-[10px] font-semibold shrink-0 px-1 py-0.5 rounded" style={{ background: SUBTLE[party] ?? SUBTLE.O, color }}>Inc.</span>}
         {post && <span className="text-[10px] font-semibold uppercase tracking-wider shrink-0" style={{ color: "var(--app-text-very-muted)" }}>{post}</span>}
         {winner && <WinnerCheck color={color} />}
         {raised}
       </div>
-      <span className="text-sm font-bold tabular-nums w-14 text-right shrink-0" style={{ color }}>{pct}</span>
       <span className="text-xs tabular-nums w-16 text-right shrink-0" style={{ color: "var(--app-text-primary)" }}>{votes === undefined ? "" : votes == null ? "—" : votes.toLocaleString("en-US")}</span>
+      <span className="text-sm font-bold tabular-nums w-14 text-right shrink-0" style={{ color }}>{pct}</span>
     </div>
   );
 }
@@ -145,7 +146,7 @@ function ElectoralHistory({ results: regular, specials = [], eras, abbr, chamber
                   </span>
                 )}
                 {oldMap && (
-                  <span className="text-xs whitespace-nowrap shrink-0" style={{ color: "var(--app-text-muted)" }} title="Held on superseded lines: see Redistricting history">
+                  <span className="text-[11px] font-semibold whitespace-nowrap shrink-0 rounded px-1.5 py-0.5" style={{ background: "var(--app-tab-bg)", color: "var(--app-text-muted)" }} title="Held on superseded lines: see Redistricting history">
                     {eraLabel(eras, r.era).replace(/^./, (c) => c.toUpperCase())}
                   </span>
                 )}
@@ -446,8 +447,7 @@ export default function AtlasDistrictDetail({
       {district.result2026 && (
         <Reveal>
           <LedgerSectionHead label={`${electionYear} Election`} meta={result2026Meta(district.result2026)} />
-          <AtlasResultSection district={district} abbr={abbr} />
-          <div className="mt-4">{districtMap}</div>
+          <ElectionResultSplit rows={<AtlasResultSection district={district} abbr={abbr} />} map={districtMap} />
         </Reveal>
       )}
       {district.candidates2026 && (

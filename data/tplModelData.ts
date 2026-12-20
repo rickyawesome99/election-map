@@ -87,8 +87,23 @@ export const TPL_GLOBAL_CONSTANTS = {
   // Legislature (each a whole-state vote with every seat filled) take more and the two
   // single-candidate statewide offices less. Six-round holdout, β = 1: 3.90 → 3.87, i.e. within
   // noise; no midterm set tested moved the score by more than 0.05 either way.
-  RACE_TYPE_WEIGHTS: { P: 0.60, S: 0.10, H: 0.20, L: 0.07, G: 0.03 } as Record<string, number>,
-  RACE_TYPE_WEIGHTS_MIDTERM: { P: 0, S: 0.04, H: 0.25, L: 0.10, G: 0.01 } as Record<string, number>,
+  // X is the "Statewide offices" row (lib/statewideTplRow.ts, 2026-12-19): a state's down-ballot
+  // statewide races of the year, averaged into one row. It is ADDED to each set, not carved out of
+  // the other offices, so a year with the row covers more and counts for a little more, as a year
+  // with a Senate race does. It exists only in the state model; the district and county models
+  // have no X rows, so the weight is inert there. Chosen on scripts/statewideTplTest.ts: next-year
+  // prediction is flat from 0.05 to 0.20 in either set; the same-year test (an office held out, the
+  // rest blended) is best near 0.15–0.20 outside presidential years and, in presidential years,
+  // trades a worse presidential reading for better House, legislature and governor ones, so the
+  // presidential-year weight is kept the smaller of the two.
+  RACE_TYPE_WEIGHTS: { P: 0.60, S: 0.10, H: 0.20, L: 0.07, G: 0.03, X: 0.10 } as Record<string, number>,
+  RACE_TYPE_WEIGHTS_MIDTERM: { P: 0, S: 0.04, H: 0.25, L: 0.10, G: 0.01, X: 0.15 } as Record<string, number>,
+  // The Statewide offices row carries n / (n + STATEWIDE_ROW_K) of its office weight on n races:
+  // one race 0.33, three 0.60, six 0.75, nine 0.82. Tested 0–8: flat (index 99.75–99.90), 2 best.
+  STATEWIDE_ROW_K: 2,
+  // Down-ballot incumbency is estimated per election cycle and shrunk toward the figure of every
+  // cycle up to it, n / (n + STATEWIDE_INC_SHRINK_N) on the cycle's incumbent races (designed, not tuned).
+  STATEWIDE_INC_SHRINK_N: 20,
   YEAR_WEIGHTS: Object.fromEntries(
     TPL_YEARS.map((y) => [y, YEAR_DECAY ** (ANCHOR_YEAR - y)])
   ) as Record<number, number>,

@@ -1,0 +1,1192 @@
+{
+ "_comment": "NH House floterial districts on the 2012 map (elections 2012-2020): the base districts each overlays and the seats it elects. Components: Census Bureau RDO nh-2012-floterials.csv; seats and towns: RSA 662:5 as amended 2012 ch. 9 (Wayback 2021-03-30). Built 2026-12-19; the 43 floterials' towns equal their components' towns exactly; 161 base + 43 floterial = 204 districts, 349 + 51 = 400 seats.",
+ "_sources": {
+  "floterialComponents": "https://www2.census.gov/programs-surveys/decennial/rdo/mapping-files/2012/2012-state-legislative-bef/nh-2012-floterials.csv",
+  "seats": "http://web.archive.org/web/20210330143508id_/http://www.gencourt.state.nh.us/rsa/html/LXIII/662/662-5.htm"
+ },
+ "_totals": {
+  "districts": 204,
+  "seats": 400,
+  "base": 161,
+  "floterial": 43
+ },
+ "floterials": {
+  "BE8": {
+   "name": "Belknap 8",
+   "seats": 1,
+   "components": [
+    "BE5",
+    "BE7"
+   ]
+  },
+  "BE9": {
+   "name": "Belknap 9",
+   "seats": 1,
+   "components": [
+    "BE3",
+    "BE6"
+   ]
+  },
+  "CA7": {
+   "name": "Carroll 7",
+   "seats": 1,
+   "components": [
+    "CA1",
+    "CA2",
+    "CA3"
+   ]
+  },
+  "CA8": {
+   "name": "Carroll 8",
+   "seats": 1,
+   "components": [
+    "CA4",
+    "CA5"
+   ]
+  },
+  "CH14": {
+   "name": "Cheshire 14",
+   "seats": 1,
+   "components": [
+    "CH9",
+    "CH11"
+   ]
+  },
+  "CH15": {
+   "name": "Cheshire 15",
+   "seats": 1,
+   "components": [
+    "CH10",
+    "CH12",
+    "CH13"
+   ]
+  },
+  "CH16": {
+   "name": "Cheshire 16",
+   "seats": 2,
+   "components": [
+    "CH4",
+    "CH5",
+    "CH6",
+    "CH7",
+    "CH8"
+   ]
+  },
+  "CO7": {
+   "name": "Coos 7",
+   "seats": 1,
+   "components": [
+    "CO2",
+    "CO4",
+    "CO5"
+   ]
+  },
+  "GR14": {
+   "name": "Grafton 14",
+   "seats": 1,
+   "components": [
+    "GR1",
+    "GR2"
+   ]
+  },
+  "GR15": {
+   "name": "Grafton 15",
+   "seats": 1,
+   "components": [
+    "GR3",
+    "GR4"
+   ]
+  },
+  "GR16": {
+   "name": "Grafton 16",
+   "seats": 1,
+   "components": [
+    "GR6",
+    "GR11"
+   ]
+  },
+  "GR17": {
+   "name": "Grafton 17",
+   "seats": 1,
+   "components": [
+    "GR9",
+    "GR10"
+   ]
+  },
+  "HI38": {
+   "name": "Hillsborough 38",
+   "seats": 2,
+   "components": [
+    "HI1",
+    "HI3",
+    "HI4"
+   ]
+  },
+  "HI39": {
+   "name": "Hillsborough 39",
+   "seats": 1,
+   "components": [
+    "HI2",
+    "HI6"
+   ]
+  },
+  "HI40": {
+   "name": "Hillsborough 40",
+   "seats": 1,
+   "components": [
+    "HI5",
+    "HI23",
+    "HI27"
+   ]
+  },
+  "HI41": {
+   "name": "Hillsborough 41",
+   "seats": 1,
+   "components": [
+    "HI7",
+    "HI22"
+   ]
+  },
+  "HI42": {
+   "name": "Hillsborough 42",
+   "seats": 2,
+   "components": [
+    "HI8",
+    "HI9",
+    "HI10"
+   ]
+  },
+  "HI43": {
+   "name": "Hillsborough 43",
+   "seats": 3,
+   "components": [
+    "HI11",
+    "HI12",
+    "HI13",
+    "HI14"
+   ]
+  },
+  "HI44": {
+   "name": "Hillsborough 44",
+   "seats": 2,
+   "components": [
+    "HI15",
+    "HI16",
+    "HI20"
+   ]
+  },
+  "HI45": {
+   "name": "Hillsborough 45",
+   "seats": 2,
+   "components": [
+    "HI17",
+    "HI18",
+    "HI19"
+   ]
+  },
+  "ME25": {
+   "name": "Merrimack 25",
+   "seats": 1,
+   "components": [
+    "ME1",
+    "ME7"
+   ]
+  },
+  "ME26": {
+   "name": "Merrimack 26",
+   "seats": 1,
+   "components": [
+    "ME3",
+    "ME8",
+    "ME9"
+   ]
+  },
+  "ME27": {
+   "name": "Merrimack 27",
+   "seats": 2,
+   "components": [
+    "ME11",
+    "ME12",
+    "ME13",
+    "ME14",
+    "ME15",
+    "ME16"
+   ]
+  },
+  "ME28": {
+   "name": "Merrimack 28",
+   "seats": 1,
+   "components": [
+    "ME17",
+    "ME18",
+    "ME19"
+   ]
+  },
+  "ME29": {
+   "name": "Merrimack 29",
+   "seats": 1,
+   "components": [
+    "ME21",
+    "ME22"
+   ]
+  },
+  "RO30": {
+   "name": "Rockingham 30",
+   "seats": 1,
+   "components": [
+    "RO25",
+    "RO26",
+    "RO28",
+    "RO29"
+   ]
+  },
+  "RO31": {
+   "name": "Rockingham 31",
+   "seats": 1,
+   "components": [
+    "RO22",
+    "RO23",
+    "RO27"
+   ]
+  },
+  "RO32": {
+   "name": "Rockingham 32",
+   "seats": 1,
+   "components": [
+    "RO1",
+    "RO2"
+   ]
+  },
+  "RO33": {
+   "name": "Rockingham 33",
+   "seats": 1,
+   "components": [
+    "RO10",
+    "RO11",
+    "RO12"
+   ]
+  },
+  "RO34": {
+   "name": "Rockingham 34",
+   "seats": 1,
+   "components": [
+    "RO13",
+    "RO14"
+   ]
+  },
+  "RO35": {
+   "name": "Rockingham 35",
+   "seats": 1,
+   "components": [
+    "RO15",
+    "RO16"
+   ]
+  },
+  "RO36": {
+   "name": "Rockingham 36",
+   "seats": 1,
+   "components": [
+    "RO17",
+    "RO18",
+    "RO19"
+   ]
+  },
+  "RO37": {
+   "name": "Rockingham 37",
+   "seats": 1,
+   "components": [
+    "RO20",
+    "RO21"
+   ]
+  },
+  "ST19": {
+   "name": "Strafford 19",
+   "seats": 1,
+   "components": [
+    "ST13",
+    "ST14"
+   ]
+  },
+  "ST20": {
+   "name": "Strafford 20",
+   "seats": 1,
+   "components": [
+    "ST15",
+    "ST16"
+   ]
+  },
+  "ST21": {
+   "name": "Strafford 21",
+   "seats": 1,
+   "components": [
+    "ST17",
+    "ST18"
+   ]
+  },
+  "ST22": {
+   "name": "Strafford 22",
+   "seats": 1,
+   "components": [
+    "ST7",
+    "ST8"
+   ]
+  },
+  "ST23": {
+   "name": "Strafford 23",
+   "seats": 1,
+   "components": [
+    "ST9",
+    "ST10"
+   ]
+  },
+  "ST24": {
+   "name": "Strafford 24",
+   "seats": 1,
+   "components": [
+    "ST11",
+    "ST12"
+   ]
+  },
+  "ST25": {
+   "name": "Strafford 25",
+   "seats": 1,
+   "components": [
+    "ST4",
+    "ST5"
+   ]
+  },
+  "SU9": {
+   "name": "Sullivan 9",
+   "seats": 1,
+   "components": [
+    "SU1",
+    "SU2",
+    "SU6"
+   ]
+  },
+  "SU10": {
+   "name": "Sullivan 10",
+   "seats": 1,
+   "components": [
+    "SU3",
+    "SU4",
+    "SU5"
+   ]
+  },
+  "SU11": {
+   "name": "Sullivan 11",
+   "seats": 1,
+   "components": [
+    "SU7",
+    "SU8"
+   ]
+  }
+ },
+ "base": {
+  "BE1": {
+   "name": "Belknap 1",
+   "seats": 1,
+   "towns": "Center Harbor; New Hampton"
+  },
+  "BE2": {
+   "name": "Belknap 2",
+   "seats": 4,
+   "towns": "Gilford; Meredith"
+  },
+  "BE3": {
+   "name": "Belknap 3",
+   "seats": 4,
+   "towns": "Laconia Wards 1, 2, 3, 4, 5, and 6"
+  },
+  "BE4": {
+   "name": "Belknap 4",
+   "seats": 2,
+   "towns": "Sanbornton; Tilton"
+  },
+  "BE5": {
+   "name": "Belknap 5",
+   "seats": 2,
+   "towns": "Alton; Gilmanton"
+  },
+  "BE6": {
+   "name": "Belknap 6",
+   "seats": 2,
+   "towns": "Belmont"
+  },
+  "BE7": {
+   "name": "Belknap 7",
+   "seats": 1,
+   "towns": "Barnstead"
+  },
+  "CA1": {
+   "name": "Carroll 1",
+   "seats": 1,
+   "towns": "Bartlett; Hart's Location; Jackson"
+  },
+  "CA2": {
+   "name": "Carroll 2",
+   "seats": 3,
+   "towns": "Chatham; Conway; Eaton; Hale's Location"
+  },
+  "CA3": {
+   "name": "Carroll 3",
+   "seats": 2,
+   "towns": "Albany; Freedom; Madison; Tamworth"
+  },
+  "CA4": {
+   "name": "Carroll 4",
+   "seats": 2,
+   "towns": "Moultonborough; Sandwich; Tuftonboro"
+  },
+  "CA5": {
+   "name": "Carroll 5",
+   "seats": 3,
+   "towns": "Brookfield; Effingham; Ossipee; Wakefield"
+  },
+  "CA6": {
+   "name": "Carroll 6",
+   "seats": 2,
+   "towns": "Wolfeboro"
+  },
+  "CH1": {
+   "name": "Cheshire 1",
+   "seats": 4,
+   "towns": "Chesterfield; Hinsdale; Walpole; Westmoreland"
+  },
+  "CH2": {
+   "name": "Cheshire 2",
+   "seats": 1,
+   "towns": "Alstead; Marlow; Surry"
+  },
+  "CH3": {
+   "name": "Cheshire 3",
+   "seats": 1,
+   "towns": "Gilsum; Nelson; Stoddard; Sullivan"
+  },
+  "CH4": {
+   "name": "Cheshire 4",
+   "seats": 1,
+   "towns": "Keene Ward 1"
+  },
+  "CH5": {
+   "name": "Cheshire 5",
+   "seats": 1,
+   "towns": "Keene Ward 2"
+  },
+  "CH6": {
+   "name": "Cheshire 6",
+   "seats": 1,
+   "towns": "Keene Ward 3"
+  },
+  "CH7": {
+   "name": "Cheshire 7",
+   "seats": 1,
+   "towns": "Keene Ward 4"
+  },
+  "CH8": {
+   "name": "Cheshire 8",
+   "seats": 1,
+   "towns": "Keene Ward 5"
+  },
+  "CH9": {
+   "name": "Cheshire 9",
+   "seats": 2,
+   "towns": "Dublin; Harrisville; Jaffrey; Roxbury"
+  },
+  "CH10": {
+   "name": "Cheshire 10",
+   "seats": 1,
+   "towns": "Marlborough; Troy"
+  },
+  "CH11": {
+   "name": "Cheshire 11",
+   "seats": 2,
+   "towns": "Fitzwilliam; Rindge"
+  },
+  "CH12": {
+   "name": "Cheshire 12",
+   "seats": 2,
+   "towns": "Richmond; Swanzey"
+  },
+  "CH13": {
+   "name": "Cheshire 13",
+   "seats": 1,
+   "towns": "Winchester"
+  },
+  "CO1": {
+   "name": "Coos 1",
+   "seats": 2,
+   "towns": "Atkinson __ampersand__ Gilmanton Academy Grant; Cambridge; Clarksville; Colebrook; Columbia; Dix's Grant; Dixville; Errol; Erving's Location; Millsfield; Odell; Pittsburg; Second College Grant; Stewartstown; Stratford; Wentworth's Location"
+  },
+  "CO2": {
+   "name": "Coos 2",
+   "seats": 1,
+   "towns": "Dummer; Milan; Northumberland; Stark"
+  },
+  "CO3": {
+   "name": "Coos 3",
+   "seats": 3,
+   "towns": "Berlin"
+  },
+  "CO4": {
+   "name": "Coos 4",
+   "seats": 1,
+   "towns": "Lancaster; Dalton; Kilkenny"
+  },
+  "CO5": {
+   "name": "Coos 5",
+   "seats": 1,
+   "towns": "Carroll; Jefferson; Randolph; Whitefield"
+  },
+  "CO6": {
+   "name": "Coos 6",
+   "seats": 1,
+   "towns": "Bean's Grant; Bean's Purchase; Chandler's Purchase; Crawford's Purchase; Cutt's Grant; Gorham; Green's Grant; Hadley's Purchase; Low and Burbank's Grant; Martin's Location; Pinkham's Grant; Sargent's Purchase; Shelburne; Success; Thompson and Meserve's Purchase"
+  },
+  "GR1": {
+   "name": "Grafton 1",
+   "seats": 2,
+   "towns": "Bethlehem; Littleton"
+  },
+  "GR2": {
+   "name": "Grafton 2",
+   "seats": 1,
+   "towns": "Franconia; Lyman; Lisbon; Monroe; Sugar Hill"
+  },
+  "GR3": {
+   "name": "Grafton 3",
+   "seats": 1,
+   "towns": "Bath; Benton; Easton; Landaff; Orford; Piermont; Warren"
+  },
+  "GR4": {
+   "name": "Grafton 4",
+   "seats": 1,
+   "towns": "Haverhill"
+  },
+  "GR5": {
+   "name": "Grafton 5",
+   "seats": 1,
+   "towns": "Lincoln; Livermore; Waterville Valley; Woodstock"
+  },
+  "GR6": {
+   "name": "Grafton 6",
+   "seats": 1,
+   "towns": "Ellsworth; Groton; Orange; Rumney; Thornton"
+  },
+  "GR7": {
+   "name": "Grafton 7",
+   "seats": 1,
+   "towns": "Campton"
+  },
+  "GR8": {
+   "name": "Grafton 8",
+   "seats": 3,
+   "towns": "Hebron; Holderness; Plymouth"
+  },
+  "GR9": {
+   "name": "Grafton 9",
+   "seats": 2,
+   "towns": "Alexandria; Ashland; Bridgewater; Bristol; Grafton"
+  },
+  "GR10": {
+   "name": "Grafton 10",
+   "seats": 1,
+   "towns": "Enfield"
+  },
+  "GR11": {
+   "name": "Grafton 11",
+   "seats": 1,
+   "towns": "Canaan; Dorchester; Wentworth"
+  },
+  "GR12": {
+   "name": "Grafton 12",
+   "seats": 4,
+   "towns": "Hanover; Lyme"
+  },
+  "GR13": {
+   "name": "Grafton 13",
+   "seats": 4,
+   "towns": "Lebanon Ward 1; Lebanon Ward 2; Lebanon Ward 3"
+  },
+  "HI1": {
+   "name": "Hillsborough 1",
+   "seats": 2,
+   "towns": "Antrim; Hillsborough; Windsor"
+  },
+  "HI2": {
+   "name": "Hillsborough 2",
+   "seats": 3,
+   "towns": "Deering; Weare"
+  },
+  "HI3": {
+   "name": "Hillsborough 3",
+   "seats": 1,
+   "towns": "Bennington; Greenfield; Hancock"
+  },
+  "HI4": {
+   "name": "Hillsborough 4",
+   "seats": 2,
+   "towns": "Francestown; Greenville; Lyndeborough; Wilton"
+  },
+  "HI5": {
+   "name": "Hillsborough 5",
+   "seats": 2,
+   "towns": "Mont Vernon; New Boston"
+  },
+  "HI6": {
+   "name": "Hillsborough 6",
+   "seats": 5,
+   "towns": "Goffstown"
+  },
+  "HI7": {
+   "name": "Hillsborough 7",
+   "seats": 6,
+   "towns": "Bedford"
+  },
+  "HI8": {
+   "name": "Hillsborough 8",
+   "seats": 2,
+   "towns": "Manchester Ward 1"
+  },
+  "HI9": {
+   "name": "Hillsborough 9",
+   "seats": 2,
+   "towns": "Manchester Ward 2"
+  },
+  "HI10": {
+   "name": "Hillsborough 10",
+   "seats": 2,
+   "towns": "Manchester Ward 3"
+  },
+  "HI11": {
+   "name": "Hillsborough 11",
+   "seats": 2,
+   "towns": "Manchester Ward 4"
+  },
+  "HI12": {
+   "name": "Hillsborough 12",
+   "seats": 2,
+   "towns": "Manchester Ward 5"
+  },
+  "HI13": {
+   "name": "Hillsborough 13",
+   "seats": 2,
+   "towns": "Manchester Ward 6"
+  },
+  "HI14": {
+   "name": "Hillsborough 14",
+   "seats": 2,
+   "towns": "Manchester Ward 7"
+  },
+  "HI15": {
+   "name": "Hillsborough 15",
+   "seats": 2,
+   "towns": "Manchester Ward 8"
+  },
+  "HI16": {
+   "name": "Hillsborough 16",
+   "seats": 2,
+   "towns": "Manchester Ward 9"
+  },
+  "HI17": {
+   "name": "Hillsborough 17",
+   "seats": 2,
+   "towns": "Manchester Ward 10"
+  },
+  "HI18": {
+   "name": "Hillsborough 18",
+   "seats": 2,
+   "towns": "Manchester Ward 11"
+  },
+  "HI19": {
+   "name": "Hillsborough 19",
+   "seats": 2,
+   "towns": "Manchester Ward 12"
+  },
+  "HI20": {
+   "name": "Hillsborough 20",
+   "seats": 2,
+   "towns": "Litchfield"
+  },
+  "HI21": {
+   "name": "Hillsborough 21",
+   "seats": 8,
+   "towns": "Merrimack"
+  },
+  "HI22": {
+   "name": "Hillsborough 22",
+   "seats": 3,
+   "towns": "Amherst"
+  },
+  "HI23": {
+   "name": "Hillsborough 23",
+   "seats": 4,
+   "towns": "Milford"
+  },
+  "HI24": {
+   "name": "Hillsborough 24",
+   "seats": 2,
+   "towns": "Peterborough"
+  },
+  "HI25": {
+   "name": "Hillsborough 25",
+   "seats": 2,
+   "towns": "New Ipswich; Sharon; Temple"
+  },
+  "HI26": {
+   "name": "Hillsborough 26",
+   "seats": 2,
+   "towns": "Brookline; Mason"
+  },
+  "HI27": {
+   "name": "Hillsborough 27",
+   "seats": 2,
+   "towns": "Hollis"
+  },
+  "HI28": {
+   "name": "Hillsborough 28",
+   "seats": 3,
+   "towns": "Nashua Ward 1"
+  },
+  "HI29": {
+   "name": "Hillsborough 29",
+   "seats": 3,
+   "towns": "Nashua Ward 2"
+  },
+  "HI30": {
+   "name": "Hillsborough 30",
+   "seats": 3,
+   "towns": "Nashua Ward 3"
+  },
+  "HI31": {
+   "name": "Hillsborough 31",
+   "seats": 3,
+   "towns": "Nashua Ward 4"
+  },
+  "HI32": {
+   "name": "Hillsborough 32",
+   "seats": 3,
+   "towns": "Nashua Ward 5"
+  },
+  "HI33": {
+   "name": "Hillsborough 33",
+   "seats": 3,
+   "towns": "Nashua Ward 6"
+  },
+  "HI34": {
+   "name": "Hillsborough 34",
+   "seats": 3,
+   "towns": "Nashua Ward 7"
+  },
+  "HI35": {
+   "name": "Hillsborough 35",
+   "seats": 3,
+   "towns": "Nashua Ward 8"
+  },
+  "HI36": {
+   "name": "Hillsborough 36",
+   "seats": 3,
+   "towns": "Nashua Ward 9"
+  },
+  "HI37": {
+   "name": "Hillsborough 37",
+   "seats": 11,
+   "towns": "Hudson; Pelham"
+  },
+  "ME1": {
+   "name": "Merrimack 1",
+   "seats": 1,
+   "towns": "Andover; Danbury; Salisbury"
+  },
+  "ME2": {
+   "name": "Merrimack 2",
+   "seats": 2,
+   "towns": "Franklin Wards 1 and 2; Hill"
+  },
+  "ME3": {
+   "name": "Merrimack 3",
+   "seats": 2,
+   "towns": "Franklin Ward 3; Northfield"
+  },
+  "ME4": {
+   "name": "Merrimack 4",
+   "seats": 1,
+   "towns": "Sutton; Wilmot"
+  },
+  "ME5": {
+   "name": "Merrimack 5",
+   "seats": 2,
+   "towns": "New London; Newbury"
+  },
+  "ME6": {
+   "name": "Merrimack 6",
+   "seats": 2,
+   "towns": "Bradford; Henniker"
+  },
+  "ME7": {
+   "name": "Merrimack 7",
+   "seats": 1,
+   "towns": "Warner; Webster"
+  },
+  "ME8": {
+   "name": "Merrimack 8",
+   "seats": 1,
+   "towns": "Boscawen"
+  },
+  "ME9": {
+   "name": "Merrimack 9",
+   "seats": 2,
+   "towns": "Canterbury; Loudon"
+  },
+  "ME10": {
+   "name": "Merrimack 10",
+   "seats": 3,
+   "towns": "Concord Ward 5; Hopkinton"
+  },
+  "ME11": {
+   "name": "Merrimack 11",
+   "seats": 1,
+   "towns": "Concord Ward 1"
+  },
+  "ME12": {
+   "name": "Merrimack 12",
+   "seats": 1,
+   "towns": "Concord Ward 2"
+  },
+  "ME13": {
+   "name": "Merrimack 13",
+   "seats": 1,
+   "towns": "Concord Ward 3"
+  },
+  "ME14": {
+   "name": "Merrimack 14",
+   "seats": 1,
+   "towns": "Concord Ward 4"
+  },
+  "ME15": {
+   "name": "Merrimack 15",
+   "seats": 1,
+   "towns": "Concord Ward 6"
+  },
+  "ME16": {
+   "name": "Merrimack 16",
+   "seats": 1,
+   "towns": "Concord Ward 7"
+  },
+  "ME17": {
+   "name": "Merrimack 17",
+   "seats": 1,
+   "towns": "Concord Ward 8"
+  },
+  "ME18": {
+   "name": "Merrimack 18",
+   "seats": 1,
+   "towns": "Concord Ward 9"
+  },
+  "ME19": {
+   "name": "Merrimack 19",
+   "seats": 1,
+   "towns": "Concord Ward 10"
+  },
+  "ME20": {
+   "name": "Merrimack 20",
+   "seats": 3,
+   "towns": "Chichester; Pembroke"
+  },
+  "ME21": {
+   "name": "Merrimack 21",
+   "seats": 2,
+   "towns": "Epsom; Pittsfield"
+  },
+  "ME22": {
+   "name": "Merrimack 22",
+   "seats": 1,
+   "towns": "Allenstown"
+  },
+  "ME23": {
+   "name": "Merrimack 23",
+   "seats": 3,
+   "towns": "Bow; Dunbarton"
+  },
+  "ME24": {
+   "name": "Merrimack 24",
+   "seats": 4,
+   "towns": "Hooksett"
+  },
+  "RO1": {
+   "name": "Rockingham 1",
+   "seats": 1,
+   "towns": "Northwood"
+  },
+  "RO2": {
+   "name": "Rockingham 2",
+   "seats": 3,
+   "towns": "Candia; Deerfield; Nottingham"
+  },
+  "RO3": {
+   "name": "Rockingham 3",
+   "seats": 3,
+   "towns": "Raymond"
+  },
+  "RO4": {
+   "name": "Rockingham 4",
+   "seats": 5,
+   "towns": "Auburn; Chester; Sandown"
+  },
+  "RO5": {
+   "name": "Rockingham 5",
+   "seats": 7,
+   "towns": "Londonderry"
+  },
+  "RO6": {
+   "name": "Rockingham 6",
+   "seats": 10,
+   "towns": "Derry"
+  },
+  "RO7": {
+   "name": "Rockingham 7",
+   "seats": 4,
+   "towns": "Windham"
+  },
+  "RO8": {
+   "name": "Rockingham 8",
+   "seats": 9,
+   "towns": "Salem"
+  },
+  "RO9": {
+   "name": "Rockingham 9",
+   "seats": 2,
+   "towns": "Epping"
+  },
+  "RO10": {
+   "name": "Rockingham 10",
+   "seats": 1,
+   "towns": "Fremont"
+  },
+  "RO11": {
+   "name": "Rockingham 11",
+   "seats": 1,
+   "towns": "Brentwood"
+  },
+  "RO12": {
+   "name": "Rockingham 12",
+   "seats": 1,
+   "towns": "Danville"
+  },
+  "RO13": {
+   "name": "Rockingham 13",
+   "seats": 4,
+   "towns": "Hampstead; Kingston"
+  },
+  "RO14": {
+   "name": "Rockingham 14",
+   "seats": 4,
+   "towns": "Atkinson; Plaistow"
+  },
+  "RO15": {
+   "name": "Rockingham 15",
+   "seats": 1,
+   "towns": "Newton"
+  },
+  "RO16": {
+   "name": "Rockingham 16",
+   "seats": 1,
+   "towns": "East Kingston; Kensington; South Hampton"
+  },
+  "RO17": {
+   "name": "Rockingham 17",
+   "seats": 3,
+   "towns": "Newfields; Newmarket"
+  },
+  "RO18": {
+   "name": "Rockingham 18",
+   "seats": 4,
+   "towns": "Exeter"
+  },
+  "RO19": {
+   "name": "Rockingham 19",
+   "seats": 2,
+   "towns": "Stratham"
+  },
+  "RO20": {
+   "name": "Rockingham 20",
+   "seats": 3,
+   "towns": "Hampton Falls; Seabrook"
+  },
+  "RO21": {
+   "name": "Rockingham 21",
+   "seats": 4,
+   "towns": "Hampton"
+  },
+  "RO22": {
+   "name": "Rockingham 22",
+   "seats": 1,
+   "towns": "North Hampton"
+  },
+  "RO23": {
+   "name": "Rockingham 23",
+   "seats": 1,
+   "towns": "Greenland; Newington"
+  },
+  "RO24": {
+   "name": "Rockingham 24",
+   "seats": 2,
+   "towns": "New Castle; Rye"
+  },
+  "RO25": {
+   "name": "Rockingham 25",
+   "seats": 1,
+   "towns": "Portsmouth Ward 1"
+  },
+  "RO26": {
+   "name": "Rockingham 26",
+   "seats": 1,
+   "towns": "Portsmouth Ward 2"
+  },
+  "RO27": {
+   "name": "Rockingham 27",
+   "seats": 1,
+   "towns": "Portsmouth Ward 3"
+  },
+  "RO28": {
+   "name": "Rockingham 28",
+   "seats": 1,
+   "towns": "Portsmouth Ward 4"
+  },
+  "RO29": {
+   "name": "Rockingham 29",
+   "seats": 1,
+   "towns": "Portsmouth Ward 5"
+  },
+  "ST1": {
+   "name": "Strafford 1",
+   "seats": 2,
+   "towns": "Middleton; Milton"
+  },
+  "ST2": {
+   "name": "Strafford 2",
+   "seats": 2,
+   "towns": "Farmington"
+  },
+  "ST3": {
+   "name": "Strafford 3",
+   "seats": 2,
+   "towns": "New Durham; Strafford"
+  },
+  "ST4": {
+   "name": "Strafford 4",
+   "seats": 2,
+   "towns": "Barrington"
+  },
+  "ST5": {
+   "name": "Strafford 5",
+   "seats": 1,
+   "towns": "Lee"
+  },
+  "ST6": {
+   "name": "Strafford 6",
+   "seats": 5,
+   "towns": "Durham; Madbury"
+  },
+  "ST7": {
+   "name": "Strafford 7",
+   "seats": 1,
+   "towns": "Rochester Ward 1"
+  },
+  "ST8": {
+   "name": "Strafford 8",
+   "seats": 1,
+   "towns": "Rochester Ward 6"
+  },
+  "ST9": {
+   "name": "Strafford 9",
+   "seats": 1,
+   "towns": "Rochester Ward 2"
+  },
+  "ST10": {
+   "name": "Strafford 10",
+   "seats": 1,
+   "towns": "Rochester Ward 3"
+  },
+  "ST11": {
+   "name": "Strafford 11",
+   "seats": 1,
+   "towns": "Rochester Ward 4"
+  },
+  "ST12": {
+   "name": "Strafford 12",
+   "seats": 1,
+   "towns": "Rochester Ward 5"
+  },
+  "ST13": {
+   "name": "Strafford 13",
+   "seats": 1,
+   "towns": "Dover Ward 1"
+  },
+  "ST14": {
+   "name": "Strafford 14",
+   "seats": 1,
+   "towns": "Dover Ward 2"
+  },
+  "ST15": {
+   "name": "Strafford 15",
+   "seats": 1,
+   "towns": "Dover Ward 3"
+  },
+  "ST16": {
+   "name": "Strafford 16",
+   "seats": 1,
+   "towns": "Dover Ward 4"
+  },
+  "ST17": {
+   "name": "Strafford 17",
+   "seats": 3,
+   "towns": "Dover Ward 5; Dover Ward 6; Somersworth Ward 2"
+  },
+  "ST18": {
+   "name": "Strafford 18",
+   "seats": 3,
+   "towns": "Rollinsford; Somersworth Ward 1; Somersworth Ward 3; Somersworth Ward 4; Somersworth Ward 5"
+  },
+  "SU1": {
+   "name": "Sullivan 1",
+   "seats": 2,
+   "towns": "Cornish; Grantham; Plainfield; Springfield"
+  },
+  "SU2": {
+   "name": "Sullivan 2",
+   "seats": 1,
+   "towns": "Croydon; Sunapee"
+  },
+  "SU3": {
+   "name": "Sullivan 3",
+   "seats": 1,
+   "towns": "Claremont Ward 1"
+  },
+  "SU4": {
+   "name": "Sullivan 4",
+   "seats": 1,
+   "towns": "Claremont Ward 2"
+  },
+  "SU5": {
+   "name": "Sullivan 5",
+   "seats": 1,
+   "towns": "Claremont Ward 3"
+  },
+  "SU6": {
+   "name": "Sullivan 6",
+   "seats": 2,
+   "towns": "Newport; Unity"
+  },
+  "SU7": {
+   "name": "Sullivan 7",
+   "seats": 1,
+   "towns": "Acworth; Goshen; Langdon; Lempster; Washington"
+  },
+  "SU8": {
+   "name": "Sullivan 8",
+   "seats": 1,
+   "towns": "Charlestown"
+  }
+ }
+}

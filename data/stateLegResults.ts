@@ -734362,14 +734362,14 @@ export const stateLegResults: Record<
       ]
      },
      "Franklin-5": {
-      "demVotes": 3241,
-      "repVotes": 1578,
+      "demVotes": 1360,
+      "repVotes": 3459,
       "othVotes": 0,
       "totalVotes": 4819,
       "candidates": [
        {
         "name": "Albert Pearce",
-        "party": "D",
+        "party": "R",
         "votes": 1881,
         "incumbent": true,
         "winner": true

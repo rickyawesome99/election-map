@@ -26,7 +26,7 @@ import { MapLegend } from "./TplMaps";
 // the result ledger, the District TPL section (its own matrix and table for the selected
 // district), and the state's County TPL map.
 
-const TYPE_ORDER: Record<string, number> = { P: 0, G: 1, S: 2, H: 3, L: 4 };
+const TYPE_ORDER: Record<string, number> = { P: 0, G: 1, S: 2, H: 3, L: 4, X: 5 };
 
 /** Keeps the last loaded value so a selection change never renders an empty section. */
 
@@ -120,7 +120,7 @@ export function TplStatePage({ data, initialDistrict }: { data: StatePageData; i
               <Link href="/analysis/internal-methodology/state-tpl" className="hidden whitespace-nowrap hover:underline sm:inline" prefetch={false}>How State TPL works <ArrowOut /></Link>
             </div>
           </div>
-          <div className="pb-3 pt-5">
+          <div className="pb-1 pt-5">
             {/* Two rows from sm up: name | TPL figure on the bottom edge, then the Centered line
                 under the figure. Stacked in source order on phones. */}
             <div className="grid grid-cols-1 gap-x-8 sm:grid-cols-[minmax(0,1fr)_auto] sm:items-end">
@@ -132,7 +132,7 @@ export function TplStatePage({ data, initialDistrict }: { data: StatePageData; i
               <div className="mt-1 self-baseline text-xs sm:col-start-2 sm:row-start-2 sm:mt-2 sm:text-right" style={{ color: "var(--app-text-muted)" }}>Centered <M v={centered} digits={1} bold /> vs. 50-State Median</div>
             </div>
             {/* The page's facts as one compact line: small labels beside their figures. */}
-            <dl className="mt-5 flex flex-wrap items-baseline gap-x-8 gap-y-2 text-sm">
+            <dl className="mt-2 flex flex-wrap items-baseline gap-x-8 gap-y-2 text-sm">
               <Fact label="Trend 2020→24" title={`${data.name}'s 2020 to 2024 presidential shift beyond the national environment's${data.trend?.prior != null ? ` (2016 to 2020: ${fmt1(data.trend.prior)})` : ""}. Click for the calculation. A companion to TPL, not part of it.`}>
                 {data.trend ? <button type="button" onClick={() => setTrendOpen(true)} className="underline decoration-dotted underline-offset-4"><Fig><M v={data.trend.last} digits={1} bold /></Fig></button> : <span style={VERY_MUTED}>—</span>}
               </Fact>
@@ -147,7 +147,7 @@ export function TplStatePage({ data, initialDistrict }: { data: StatePageData; i
       </div>
 
       <main className={`${PAGE_CONTAINER} pb-14`}>
-        <div className="flex items-center gap-4 overflow-x-auto py-1 text-xs font-semibold" style={{ color: "var(--app-text-muted)" }}>
+        <div className="flex items-center gap-4 overflow-x-auto pt-1 text-xs font-semibold" style={{ color: "var(--app-text-muted)" }}>
           <button type="button" onClick={() => setGlossary((v) => !v)} className="shrink-0 font-medium hover:underline" aria-expanded={glossary}>Glossary {glossary ? "▴" : "▾"}</button>
         </div>
         {glossary && (
@@ -161,7 +161,7 @@ export function TplStatePage({ data, initialDistrict }: { data: StatePageData; i
           </dl>
         )}
 
-        <section id="matrix" className="mt-5 scroll-mt-24">
+        <section id="matrix" className="mt-2 scroll-mt-24">
           <LedgerSectionHead label="State TPL · neutralized margins by year and office" meta={<MatrixStatus selection={sel} offices={MATRIX_ROWS} onSelect={setSel} />} />
           <TplMatrix
             years={years}

@@ -86,7 +86,7 @@ function BoxLegend({ items }: { items: { label: string; bg: string }[] }) {
 }
 
 const PARTY_TEXT: Record<string, string> = { D: "var(--party-dem)", R: "var(--party-rep)", I: "var(--party-ind)", O: "var(--app-text-secondary)" };
-const PARTY_NAME: Record<string, string> = { D: "Democrat", R: "Republican", I: "Independent", O: "Other" };
+const PARTY_NAME: Record<string, string> = { D: "Democrat", R: "Republican", I: "Independent", O: "Independent" };
 const fmtMargin = (m: number) => (m === 0 ? "Even" : `${m > 0 ? "R" : "D"}+${Math.abs(m).toFixed(1)}`);
 const marginColor = (m: number) => (m > 0 ? "var(--party-rep)" : "var(--party-dem)");
 const NOT_A_CANDIDATE = /write.?in|scatter|blank|void|under.?vote|over.?vote|none of/i;
@@ -165,7 +165,7 @@ function boxTip(d: AtlasDistrict, mode: ColorMode, year: number | null, election
     const field = d.candidates2026?.candidates ?? [];
     if (!pr || pr.contest === "not-up") return { heading, lines: [{ label: `Not on the ${electionYear} ballot`, value: d.nextElection ? `next ${d.nextElection}` : undefined }] };
     const lines: BoxTipLine[] = field.length
-      ? field.map((c) => ({ label: c.name, color: PARTY_TEXT[c.party], sub: [c.post === "Special" ? "special" : c.post ? `pos. ${c.post}` : "", c.incumbent ? "inc." : "", c.writeIn ? "write-in" : ""].filter(Boolean).join(" · ") || undefined, value: c.party === "O" ? (c.partyLabel ?? "Other").replace(/ Party$/, "") : c.party }))
+      ? field.map((c) => ({ label: c.name, color: PARTY_TEXT[c.party], sub: [c.post === "Special" ? "special" : c.post ? `pos. ${c.post}` : "", c.incumbent ? "inc." : "", c.writeIn ? "write-in" : ""].filter(Boolean).join(" · ") || undefined, value: c.party === "O" ? (c.partyLabel ?? "Independent").replace(/ Party$/, "") : c.party }))
       : [{ label: "No candidates listed yet" }];
     const flip = projectedFlip(d);
     if (flip) lines.push({ label: "Projected flip", value: `${flip.from} → ${flip.to}`, color: PARTY_TEXT[flip.to] });

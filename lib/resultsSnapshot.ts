@@ -5,6 +5,7 @@ import { classifyEligibility } from "@/data/raceEligibility";
 import { parseCsv } from "@/lib/turnout";
 import type { PostElectionRow } from "@/lib/postElectionTypes";
 import type { Party } from "@/lib/resultsTypes";
+import { districtHouse2024 } from "@/lib/housePieces2026";
 
 // The saved results behind the post-election analysis (/overview): data-entry/results_2026_seats.csv, written by
 // hand-run `npm run results-snapshot` (scripts/build-results-snapshot.ts). Read at build; nothing
@@ -21,11 +22,12 @@ export function slotCandidate(cell: string) {
   return m ? { name: m[1], party: m[2] } : { name: cell || undefined, party: undefined };
 }
 
-/** Each district's 2024 House margin to swing from, by label. A seat whose lines moved for 2026 has
- *  no real number, so it is estimated: the 2024 margin less the district number's change in 2024
- *  presidential margin between the maps (the shift boundaryStripFor applies in lib/tplCompute.ts), or
- *  with no D vs R race in 2024, the presidential margin on the new lines alone. A seat on unmoved
- *  lines with no such race has nothing to compare. */
+/** Each district's 2024 House margin to swing from, by label. A seat whose lines moved for 2026 takes
+ *  the 2024 House vote cast inside its new lines, counted from precincts (lib/housePieces2026.ts), when
+ *  every 2024 race there was D vs R and the lines are an official block file. Otherwise it is estimated:
+ *  the 2024 margin less the district number's change in 2024 presidential margin between the maps (the
+ *  shift boundaryStripFor applies in lib/tplCompute.ts), or with no D vs R race in 2024, the presidential
+ *  margin on the new lines alone. A seat on unmoved lines with no such race has nothing to compare. */
 export function house2024Baselines(): Map<string, NonNullable<PostElectionRow["housePrev"]>> {
   const redrawn = new Set(parseCsv(readFileSync(join(process.cwd(), "data-entry", "house_redistrict.csv"), "utf8")).filter((r) => r.new_26 === "Yes").map((r) => r.district_name));
   const presOld = new Map(parseCsv(readFileSync(join(process.cwd(), "data-entry", "pres_by_boundary_vintage.csv"), "utf8")).filter((r) => r.boundary_year === "2024" && r.pres_year === "2024").map((r) => [r.district_name, { margin: num(r.margin), total: num(r.total_votes) }]));
@@ -38,7 +40,10 @@ export function house2024Baselines(): Map<string, NonNullable<PostElectionRow["h
     const onNew = presNew.get(r.district_name), onOld = presOld.get(r.district_name);
     // The same presidential total on both maps means the lines stayed: the redraw flag covers all 14 of
     // NC's seats, but only NC-01 and NC-03 changed. The margin can't tell: TX-15 moved and barely shifted.
-    if (redrawn.has(r.district_name) && onNew && onOld && onNew.total !== onOld.total) out.set(r.district_name, { margin: contested ? num(r.margin) - (onOld.margin - onNew.margin) : onNew.margin, estimated: true });
+    if (redrawn.has(r.district_name) && onNew && onOld && onNew.total !== onOld.total) {
+      const counted = districtHouse2024(r.district_name);
+      out.set(r.district_name, counted && !counted.approx ? { margin: counted.margin, estimated: false } : { margin: contested ? num(r.margin) - (onOld.margin - onNew.margin) : onNew.margin, estimated: true });
+    }
     else if (contested) out.set(r.district_name, { margin: num(r.margin), estimated: false });
   }
   return out;

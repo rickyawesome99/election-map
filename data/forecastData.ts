@@ -3452,7 +3452,7 @@ export const houseData: RaceForecast[] = [
       { "year": 2020, "demPct": 55.16, "repPct": 44.84, "demCandidate": "Josh Harder", "repCandidate": "Ted Howze", "demVotes": 166865, "repVotes": 135629, "totalVotes": 302494, "margin": -10.32, "demIncumbent": true },
       { "year": 2018, "demPct": 52.25, "repPct": 47.75, "demCandidate": "Josh Harder", "repCandidate": "Jeff Denham", "demVotes": 115945, "repVotes": 105955, "totalVotes": 221900, "margin": -4.5, "repIncumbent": true },
       { "year": 2016, "demPct": 48.3, "repPct": 51.7, "demCandidate": "Michael Eggman", "repCandidate": "Jeff Denham", "demVotes": 116470, "repVotes": 124671, "totalVotes": 241141, "margin": 3.4, "repIncumbent": true },
-      { "year": 2014, "demPct": 43.85, "repPct": 56.15, "demCandidate": "Michael Eggman", "repCandidate": "Jeff Denham", "demVotes": 55123, "repVotes": 70582, "totalVotes": 125705, "margin": 12.3 },
+      { "year": 2014, "demPct": 43.85, "repPct": 56.15, "demCandidate": "Michael Eggman", "repCandidate": "Jeff Denham", "demVotes": 55123, "repVotes": 70582, "totalVotes": 125705, "margin": 12.3, "repIncumbent": true },
       { "year": 2012, "demPct": 47.29, "repPct": 52.71, "demCandidate": "Jose Hernandez", "repCandidate": "Jeff Denham", "demVotes": 98934, "repVotes": 110265, "totalVotes": 209199, "margin": 5.42, "repIncumbent": true }
     ]
   },
@@ -4364,7 +4364,7 @@ export const houseData: RaceForecast[] = [
       { "year": 2020, "demPct": 48.94, "repPct": 51.06, "demCandidate": "Harley Rouda", "repCandidate": "Michelle Steel", "demVotes": 193362, "repVotes": 201738, "totalVotes": 395100, "margin": 2.12, "demIncumbent": true },
       { "year": 2018, "demPct": 53.55, "repPct": 46.45, "demCandidate": "Harley Rouda", "repCandidate": "Dana Rohrabacher", "demVotes": 157837, "repVotes": 136899, "totalVotes": 294736, "margin": -7.1, "repIncumbent": true },
       { "year": 2016, "demPct": 41.68, "repPct": 58.32, "demCandidate": "Suzanne Savary", "repCandidate": "Dana Rohrabacher", "demVotes": 127715, "repVotes": 178701, "totalVotes": 306416, "margin": 16.64, "repIncumbent": true },
-      { "year": 2014, "demPct": 35.88, "repPct": 64.12, "demCandidate": "Suzanne Savary", "repCandidate": "Dana Rohrabacher", "demVotes": 62713, "repVotes": 112082, "totalVotes": 174795, "margin": 28.24 },
+      { "year": 2014, "demPct": 35.88, "repPct": 64.12, "demCandidate": "Suzanne Savary", "repCandidate": "Dana Rohrabacher", "demVotes": 62713, "repVotes": 112082, "totalVotes": 174795, "margin": 28.24, "repIncumbent": true },
       { "year": 2012, "demPct": 39.02, "repPct": 60.98, "demCandidate": "Ron Varasteh", "repCandidate": "Dana Rohrabacher", "demVotes": 113358, "repVotes": 177144, "totalVotes": 290502, "margin": 21.96, "repIncumbent": true }
     ]
   },
@@ -4551,7 +4551,7 @@ export const houseData: RaceForecast[] = [
     "seatHolder": "Lauren Boebert",
     "seatParty": "R",
     "pastResults": [
-      { "year": 2024, "demPct": 42.04, "repPct": 53.64, "demCandidate": "Trisha Calvarese", "repCandidate": "Lauren Boebert", "demVotes": 188249, "repVotes": 240213, "totalVotes": 447807, "margin": 11.6 },
+      { "year": 2024, "demPct": 42.04, "repPct": 53.64, "demCandidate": "Trisha Calvarese", "repCandidate": "Lauren Boebert", "demVotes": 188249, "repVotes": 240213, "totalVotes": 447807, "margin": 11.6, "repIncumbent": true },
       { "year": 2022, "demPct": 36.56, "repPct": 60.94, "demCandidate": "Ike McCorkle", "repCandidate": "Ken Buck", "demVotes": 129619, "repVotes": 216024, "totalVotes": 354513, "margin": 24.38, "repIncumbent": true },
       { "year": 2020, "demPct": 36.61, "repPct": 60.11, "demCandidate": "Ike McCorkle", "repCandidate": "Ken Buck", "demVotes": 173945, "repVotes": 285606, "totalVotes": 475107, "margin": 23.5, "repIncumbent": true },
       { "year": 2018, "demPct": 39.38, "repPct": 60.61, "demCandidate": "Karen McCormick", "repCandidate": "Ken Buck", "demVotes": 145544, "repVotes": 224038, "totalVotes": 369621, "margin": 21.23, "repIncumbent": true },
@@ -4791,7 +4791,7 @@ export const houseData: RaceForecast[] = [
       { "year": 2020, "demPct": 57.63, "repPct": 40.22, "demCandidate": "Lisa Blunt Rochester", "repCandidate": "Lee Murphy", "demVotes": 281382, "repVotes": 196392, "totalVotes": 488270, "margin": -17.41, "demIncumbent": true },
       { "year": 2018, "demPct": 64.26, "repPct": 35.44, "demCandidate": "Lisa Blunt Rochester", "repCandidate": "Scott Walker", "demVotes": 227353, "repVotes": 125384, "totalVotes": 353814, "margin": -28.82, "demIncumbent": true },
       { "year": 2016, "demPct": 55.53, "repPct": 40.96, "demCandidate": "Lisa Blunt Rochester", "repCandidate": "Hans Reigle", "demVotes": 233554, "repVotes": 172301, "totalVotes": 420617, "margin": -14.57 },
-      { "year": 2014, "demPct": 59.26, "repPct": 36.76, "demCandidate": "John Carney", "repCandidate": "Rose Izzo", "demVotes": 137251, "repVotes": 85146, "totalVotes": 231617, "margin": -22.5 },
+      { "year": 2014, "demPct": 59.26, "repPct": 36.76, "demCandidate": "John Carney", "repCandidate": "Rose Izzo", "demVotes": 137251, "repVotes": 85146, "totalVotes": 231617, "margin": -22.5, "demIncumbent": true },
       { "year": 2012, "demPct": 64.41, "repPct": 33.44, "demCandidate": "John Carney", "repCandidate": "Thomas H Kovach", "demVotes": 249933, "repVotes": 129757, "totalVotes": 388059, "margin": -30.97, "demIncumbent": true }
     ]
   },
@@ -5054,7 +5054,7 @@ export const houseData: RaceForecast[] = [
       { "year": 2022, "demPct": 35.41, "repPct": 63.07, "demCandidate": "Shante Munns", "repCandidate": "Daniel Webster", "demVotes": 115647, "repVotes": 205995, "totalVotes": 326609, "margin": 27.66, "repIncumbent": true },
       { "year": 2020, "demPct": 33.28, "repPct": 66.72, "demCandidate": "Dana Marie Cottrell", "repCandidate": "Daniel Webster", "demVotes": 158094, "repVotes": 316979, "totalVotes": 475073, "margin": 33.44, "repIncumbent": true },
       { "year": 2018, "demPct": 34.84, "repPct": 65.14, "demCandidate": "Dana Cottrell", "repCandidate": "Daniel Webster", "demVotes": 128053, "repVotes": 239395, "totalVotes": 367506, "margin": 30.3, "repIncumbent": true },
-      { "year": 2016, "demPct": 31.6, "repPct": 65.37, "demCandidate": "Dave Koller", "repCandidate": "Daniel Webster", "demVotes": 124713, "repVotes": 258016, "totalVotes": 394719, "margin": 33.77 },
+      { "year": 2016, "demPct": 31.6, "repPct": 65.37, "demCandidate": "Dave Koller", "repCandidate": "Daniel Webster", "demVotes": 124713, "repVotes": 258016, "totalVotes": 394719, "margin": 33.77, "repIncumbent": true },
       { "year": 2014, "demPct": 33.34, "repPct": 66.66, "demCandidate": "Dave Koller", "repCandidate": "Richard B Nugent", "demVotes": 90786, "repVotes": 181508, "totalVotes": 272294, "margin": 33.32, "repIncumbent": true },
       { "year": 2012, "demPct": 35.52, "repPct": 64.48, "demCandidate": "H David Werder", "repCandidate": "Richard B Nugent", "demVotes": 120303, "repVotes": 218360, "totalVotes": 338663, "margin": 28.96, "repIncumbent": true }
     ]
@@ -5294,7 +5294,7 @@ export const houseData: RaceForecast[] = [
       { "year": 2022, "demPct": 36.5, "repPct": 63.5, "demCandidate": "Corinna Balderramos Robinson", "repCandidate": "Brian Mast", "demVotes": 119891, "repVotes": 208614, "totalVotes": 328505, "margin": 27, "repIncumbent": true },
       { "year": 2020, "demPct": 59.02, "repPct": 39.1, "demCandidate": "Lois Frankel", "repCandidate": "Laura Loomer", "demVotes": 237925, "repVotes": 157612, "totalVotes": 403093, "margin": -19.92, "demIncumbent": true },
       { "year": 2018, "demPct": 100, "repPct": 0, "demCandidate": "Lois Frankel", "demVotes": 0, "repVotes": 0, "totalVotes": 0, "margin": -100, "demIncumbent": true },
-      { "year": 2016, "demPct": 62.71, "repPct": 35.14, "demCandidate": "Lois Frankel", "repCandidate": "Paul Spain", "demVotes": 210606, "repVotes": 118038, "totalVotes": 335861, "margin": -27.57 },
+      { "year": 2016, "demPct": 62.71, "repPct": 35.14, "demCandidate": "Lois Frankel", "repCandidate": "Paul Spain", "demVotes": 210606, "repVotes": 118038, "totalVotes": 335861, "margin": -27.57, "demIncumbent": true },
       { "year": 2014, "demPct": 99.63, "repPct": 0, "demCandidate": "Theodore Deutch", "demVotes": 153395, "repVotes": 0, "totalVotes": 153970, "margin": -99.63, "demIncumbent": true },
       { "year": 2012, "demPct": 77.8, "repPct": 13.28, "demCandidate": "Theodore Deutch", "repCandidate": "Mike Trout", "repParty": "I", "demVotes": 221263, "repVotes": 37776, "totalVotes": 284400, "margin": -64.52, "demIncumbent": true }
     ]
@@ -5318,7 +5318,7 @@ export const houseData: RaceForecast[] = [
       { "year": 2022, "demPct": 55.11, "repPct": 44.89, "demCandidate": "Lois Frankel", "repCandidate": "Dan Franzese", "demVotes": 150010, "repVotes": 122194, "totalVotes": 272204, "margin": -10.22, "demIncumbent": true },
       { "year": 2020, "demPct": 58.6, "repPct": 41.4, "demCandidate": "Theodore Deutch", "repCandidate": "Jim Pruden", "demVotes": 235764, "repVotes": 166553, "totalVotes": 402317, "margin": -17.2, "demIncumbent": true },
       { "year": 2018, "demPct": 62.02, "repPct": 37.98, "demCandidate": "Theodore Deutch", "repCandidate": "Nicolas Kimaz", "demVotes": 184634, "repVotes": 113049, "totalVotes": 297683, "margin": -24.04, "demIncumbent": true },
-      { "year": 2016, "demPct": 58.94, "repPct": 41.06, "demCandidate": "Theodore Deutch", "repCandidate": "Andrea Leigh McGee", "demVotes": 199113, "repVotes": 138737, "totalVotes": 337850, "margin": -17.88 },
+      { "year": 2016, "demPct": 58.94, "repPct": 41.06, "demCandidate": "Theodore Deutch", "repCandidate": "Andrea Leigh McGee", "demVotes": 199113, "repVotes": 138737, "totalVotes": 337850, "margin": -17.88, "demIncumbent": true },
       { "year": 2014, "demPct": 58.03, "repPct": 41.97, "demCandidate": "Lois Frankel", "repCandidate": "Paul Spain", "demVotes": 125404, "repVotes": 90685, "totalVotes": 216096, "margin": -16.06, "demIncumbent": true },
       { "year": 2012, "demPct": 54.63, "repPct": 45.37, "demCandidate": "Lois Frankel", "repCandidate": "Adam Hasner", "demVotes": 171021, "repVotes": 142050, "totalVotes": 313071, "margin": -9.26 }
     ]
@@ -5621,7 +5621,7 @@ export const houseData: RaceForecast[] = [
     "seatHolder": "Richard McCormick",
     "seatParty": "R",
     "pastResults": [
-      { "year": 2024, "demPct": 35.15, "repPct": 64.85, "demCandidate": "Bob Christian", "repCandidate": "Richard McCormick", "demVotes": 149535, "repVotes": 275907, "totalVotes": 425442, "margin": 29.7 },
+      { "year": 2024, "demPct": 35.15, "repPct": 64.85, "demCandidate": "Bob Christian", "repCandidate": "Richard McCormick", "demVotes": 149535, "repVotes": 275907, "totalVotes": 425442, "margin": 29.7, "repIncumbent": true },
       { "year": 2022, "demPct": 61.05, "repPct": 38.95, "demCandidate": "Lucy McBath", "repCandidate": "Mark Gonsalves", "demVotes": 143063, "repVotes": 91262, "totalVotes": 234325, "margin": -22.1, "demIncumbent": true },
       { "year": 2020, "demPct": 51.39, "repPct": 48.61, "demCandidate": "Carolyn Bourdeaux", "repCandidate": "Rich McCormick", "demVotes": 190900, "repVotes": 180564, "totalVotes": 371464, "margin": -2.78 },
       { "year": 2018, "demPct": 49.93, "repPct": 50.07, "demCandidate": "Carolyn Bourdeaux", "repCandidate": "Rob Woodall", "demVotes": 140011, "repVotes": 140430, "totalVotes": 280441, "margin": 0.14, "repIncumbent": true },
@@ -8286,7 +8286,7 @@ export const houseData: RaceForecast[] = [
     "seatParty": "R",
     "pastResults": [
       { "year": 2024, "demPct": 34.01, "repPct": 65.99, "demCandidate": "John Driscoll", "repCandidate": "Troy Downing", "demVotes": 93713, "repVotes": 181832, "totalVotes": 275545, "margin": 31.98 },
-      { "year": 2022, "demPct": 20.16, "repPct": 56.56, "demCandidate": "Penny Ronning", "repCandidate": "Matthew Rosendale", "demVotes": 43480, "repVotes": 121979, "totalVotes": 215672, "margin": 36.4 }
+      { "year": 2022, "demPct": 20.16, "repPct": 56.56, "demCandidate": "Penny Ronning", "repCandidate": "Matthew Rosendale", "demVotes": 43480, "repVotes": 121979, "totalVotes": 215672, "margin": 36.4, "repIncumbent": true }
     ]
   },
   {
@@ -9289,7 +9289,7 @@ export const houseData: RaceForecast[] = [
     "seatParty": "D",
     "pastResults": [
       { "year": 2024, "demPct": 57.17, "repPct": 42.83, "demCandidate": "Patrick Ryan", "repCandidate": "Alison Esposito", "demVotes": 207106, "repVotes": 155129, "totalVotes": 362235, "margin": -14.34, "demIncumbent": true },
-      { "year": 2022, "demPct": 50.64, "repPct": 49.3, "demCandidate": "Patrick Ryan", "repCandidate": "Colin Schmitt", "demVotes": 135245, "repVotes": 131653, "totalVotes": 267053, "margin": -1.34 },
+      { "year": 2022, "demPct": 50.64, "repPct": 49.3, "demCandidate": "Patrick Ryan", "repCandidate": "Colin Schmitt", "demVotes": 135245, "repVotes": 131653, "totalVotes": 267053, "margin": -1.34, "demIncumbent": true },
       { "year": 2020, "demPct": 55.83, "repPct": 43.23, "demCandidate": "Sean Patrick Maloney", "repCandidate": "Chele Farley", "demVotes": 187444, "repVotes": 145145, "totalVotes": 335753, "margin": -12.6, "demIncumbent": true },
       { "year": 2018, "demPct": 55.47, "repPct": 44.53, "demCandidate": "Sean Patrick Maloney", "repCandidate": "James O'Donnell", "demVotes": 139564, "repVotes": 112035, "totalVotes": 251599, "margin": -10.94, "demIncumbent": true },
       { "year": 2016, "demPct": 55.61, "repPct": 44.39, "demCandidate": "Sean Patrick Maloney", "repCandidate": "Phil Oliva", "demVotes": 162060, "repVotes": 129369, "totalVotes": 291429, "margin": -11.22, "demIncumbent": true },
@@ -9532,7 +9532,7 @@ export const houseData: RaceForecast[] = [
       { "year": 2022, "demPct": 64.68, "repPct": 35.32, "demCandidate": "Deborah Ross", "repCandidate": "Christine Villaverde", "demVotes": 190714, "repVotes": 104155, "totalVotes": 294869, "margin": -29.36, "demIncumbent": true },
       { "year": 2020, "demPct": 62.96, "repPct": 34.83, "demCandidate": "Deborah Ross", "repCandidate": "Alan Swain", "demVotes": 311887, "repVotes": 172544, "totalVotes": 495345, "margin": -28.13 },
       { "year": 2018, "demPct": 45.82, "repPct": 51.27, "demCandidate": "Linda Coleman", "repCandidate": "George Holding", "demVotes": 151977, "repVotes": 170072, "totalVotes": 331704, "margin": 5.45, "repIncumbent": true },
-      { "year": 2016, "demPct": 43.29, "repPct": 56.71, "demCandidate": "John McNeil", "repCandidate": "George Holding", "demVotes": 169082, "repVotes": 221485, "totalVotes": 390567, "margin": 13.42 },
+      { "year": 2016, "demPct": 43.29, "repPct": 56.71, "demCandidate": "John McNeil", "repCandidate": "George Holding", "demVotes": 169082, "repVotes": 221485, "totalVotes": 390567, "margin": 13.42, "repIncumbent": true },
       { "year": 2014, "demPct": 41.17, "repPct": 58.83, "demCandidate": "Clay Aiken", "repCandidate": "Renee L Ellmers", "demVotes": 85479, "repVotes": 122128, "totalVotes": 207607, "margin": 17.66, "repIncumbent": true },
       { "year": 2012, "demPct": 41.42, "repPct": 55.9, "demCandidate": "Steve Wilkins", "repCandidate": "Renee L Ellmers", "demVotes": 128973, "repVotes": 174066, "totalVotes": 311397, "margin": 14.48, "repIncumbent": true }
     ]
@@ -18300,7 +18300,7 @@ export const houseStatewideResults: Record<string, HouseStatewideResult[]> = {
   ],
   "3625": [
     { "year": 2024, "race": "President", "demPct": 58.7, "repPct": 40.2, "demVotes": 220540, "repVotes": 151196, "totalVotes": 375956 },
-    { "year": 2024, "race": "Senate", "demPct": 61.3, "repPct": 38.2, "demVotes": 161075, "repVotes": 100539, "totalVotes": 262918 },
+    { "year": 2024, "race": "Senate", "demPct": 59.7, "repPct": 39.8, "demVotes": 219140, "repVotes": 146070, "totalVotes": 367101 },
     { "year": 2022, "race": "Governor", "demPct": 53.2, "repPct": 46.6, "demVotes": 150273, "repVotes": 131783, "totalVotes": 282617 },
     { "year": 2022, "race": "Senate", "demPct": 56.2, "repPct": 43.3, "demVotes": 158260, "repVotes": 121889, "totalVotes": 281750 },
     { "year": 2020, "race": "President", "demPct": 59.9, "repPct": 37.6, "demVotes": 218504, "repVotes": 137342, "totalVotes": 364947 },
@@ -22401,7 +22401,7 @@ export const stateLegData: Record<string, StateLegEntry[]> = {
     { "year": 2016, "type": "Senate", "freq": 2, "demSeats": 21, "repSeats": 7, "othSeats": 2, "totalSeats": 30, "demSeatsWon": 23, "repSeatsWon": 7, "othSeatsWon": 0, "seatsUp": 30, "demPct": 68.4, "repPct": 26.6, "othPct": 5, "demVotes": 483282, "repVotes": 188047, "othVotes": 35305, "totalVotes": 706634, "source": "Klarner SLERS 1967-2022; Chittenden from the Vermont election archive" },
     { "year": 2014, "type": "House", "freq": 2, "demSeats": 85, "repSeats": 53, "othSeats": 12, "totalSeats": 150, "demSeatsWon": 85, "repSeatsWon": 53, "othSeatsWon": 12, "seatsUp": 150, "demPct": 55.7, "repPct": 37.4, "othPct": 6.9, "demVotes": 142102, "repVotes": 95572, "othVotes": 17527, "totalVotes": 255201, "source": "Klarner SLERS 1967-2022" },
     { "year": 2014, "type": "Senate", "freq": 2, "demSeats": 19, "repSeats": 9, "othSeats": 2, "totalSeats": 30, "demSeatsWon": 19, "repSeatsWon": 9, "othSeatsWon": 2, "seatsUp": 30, "demPct": 65.2, "repPct": 28.6, "othPct": 6.2, "demVotes": 296294, "repVotes": 129840, "othVotes": 28088, "totalVotes": 454222, "source": "Klarner SLERS 1967-2022" },
-    { "year": 2012, "type": "House", "freq": 2, "demSeats": 96, "repSeats": 45, "othSeats": 9, "totalSeats": 150, "demSeatsWon": 96, "repSeatsWon": 45, "othSeatsWon": 9, "seatsUp": 150, "demPct": 61.5, "repPct": 31.8, "othPct": 6.6, "demVotes": 231296, "repVotes": 119632, "othVotes": 24941, "totalVotes": 375869, "source": "Klarner SLERS 1967-2022" },
+    { "year": 2012, "type": "House", "freq": 2, "demSeats": 96, "repSeats": 45, "othSeats": 9, "totalSeats": 150, "demSeatsWon": 96, "repSeatsWon": 45, "othSeatsWon": 9, "seatsUp": 150, "demPct": 61, "repPct": 32.3, "othPct": 6.6, "demVotes": 229415, "repVotes": 121513, "othVotes": 24941, "totalVotes": 375869, "note": "Franklin-5: Albert Pearce (R) corrected from D (2026-12-19)", "source": "Klarner SLERS 1967-2022" },
     { "year": 2012, "type": "Senate", "freq": 2, "demSeats": 21, "repSeats": 7, "othSeats": 2, "totalSeats": 30, "demSeatsWon": 21, "repSeatsWon": 7, "othSeatsWon": 2, "seatsUp": 30, "demPct": 69.4, "repPct": 19.9, "othPct": 10.7, "demVotes": 461571, "repVotes": 132702, "othVotes": 70981, "totalVotes": 665254, "source": "Klarner SLERS 1967-2022" }
   ],
   "Virginia": [

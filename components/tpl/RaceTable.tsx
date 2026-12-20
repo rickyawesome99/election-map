@@ -66,7 +66,8 @@ export function RaceTable({ races, state, variant, showYear, onRow, onFormula, e
             const loser = rWon ? { name: r.demCandidate, party: r.demParty ?? "D" } : { name: r.repCandidate, party: r.repParty ?? "R" };
             const label = r.raceType === "H" ? r.race.replace(/^House /, "")
               : r.race === "State Legislature (unopposed seats)" ? "Legislature Unopposed"
-              : r.race === "State Legislature" ? "Legislature" : r.race;
+              : r.race === "State Legislature" ? "Legislature"
+              : r.statewideRaces ? `Statewide offices (${r.statewideRaces.length})` : r.race;
             const href = r.pastHref ?? r.detailHref;
             const num = (v: number | null, cls = "") => <td className={`${TD_R} ${cls}`} style={{ color: v ? "var(--app-text-primary)" : "var(--app-text-very-muted)" }}>{v ? signed(v) : "—"}</td>;
             return (

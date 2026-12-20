@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useEffect, type ReactNode } from "react";
 import { ELIGIBILITY_LABELS } from "@/data/raceEligibility";
 import { fmt2, marginBg, marginColor, RACE_TYPE_LABELS, signed } from "./format";
@@ -87,15 +88,16 @@ export const FORMULA_PANELS: Record<FormulaKey, FormulaPanel> = {
   WT: {
     title: "Weight (WT)",
     lede: "How much a race counts when the year's races are averaged. Most count 1. A race that sits far from the state's usual result counts less, and House districts count by how many people voted in them.",
-    equation: "President, Senate, Governor, Legislature\n  WT = outlier factor\nHouse district\n  WT = its votes ÷ average district's votes\n\noutlier factor   (gap = NM + ENV − state's lean)\n  1          gap within 15 pts\n  15 ÷ gap   gap larger than that",
+    equation: "President, Senate, Governor, Legislature\n  WT = outlier factor\nHouse district\n  WT = its votes ÷ average district's votes\nStatewide offices\n  WT = outlier factor × races ÷ (races + 2)\n\noutlier factor   (gap = NM + ENV − state's lean)\n  1          gap within 15 pts\n  15 ÷ gap   gap larger than that",
     example: "30 pts from the state's lean → 15 ÷ 30 = 0.50",
     points: [
       { label: "Outliers", text: "A candidate who runs far from the state's usual result (Manchin, Scott, Hogan) would otherwise drag the lean. Their race counts less, smoothly and never down to zero, so the lean describes the state rather than one politician." },
       { label: "House", text: "No outlier factor on a single district: a lopsided district is still part of the state. Districts count by votes cast, so together they add up to the state's real House vote. The outlier check is made once, on the state's whole House result for the year." },
       { label: "Legislature", text: "One row for the whole chamber, with every seat filled in, so its weight is just the outlier factor." },
+      { label: "Statewide offices", text: "State TPL only. One row for the year's other statewide races (attorney general, secretary of state, treasurer and the like), averaged. A single race says little, so the row counts for more the more races are behind it: one race 0.33, three 0.60, nine 0.82." },
       { label: "Imputed ⊘", text: "A Senate or governor race filled in from the presidential vote counts half, times its outlier factor. An uncontested House district keeps its full share, using its presidential turnout." },
       { label: "What it changes", text: "How races of the same office are averaged that year, and how much that office counts against the others. A lone race at 0.50 makes its office count half as much that year." },
-      { label: "Office shares", text: "A separate step. In a presidential year: President 60%, House 20%, Senate 10%, Legislature 7%, Governor 3%. In any other year: House 25, Legislature 10, Senate 4, Governor 1, scaled up to fill the year." },
+      { label: "Office shares", text: "A separate step. In a presidential year: President 60, House 20, Senate 10, Legislature 7, Governor 3, and in State TPL Statewide offices 10. In any other year: House 25, Legislature 10, Senate 4, Governor 1, and Statewide offices 15. The offices on the ballot are scaled up to fill the year." },
       { label: "District TPL", text: "Every row counts 1. A district has one House race and one presidential result a year, so there is nothing to weigh them against." },
     ],
     note: "The state's lean used for the outlier check is fitted together with every year's national environment, so an outlier race can't move that either.",
@@ -128,7 +130,7 @@ export const GLOSSARY: { abbr: string; term: string; desc: string }[] = [
   { abbr: "Trend", term: "Trend", desc: "A place's presidential shift between the last two presidential elections, minus the change in the national environment over the same years. The environment is the one TPL removes, fitted with every state counting equally, so it is not the national popular vote. Shown beside TPL and never part of it: TPL says where a place stands, the trend which way it has been moving." },
   { abbr: "⊘", term: "Imputed Race", desc: "An ineligible race (missing major-party nominee or same-party general): the margin is replaced by the seat's nearest presidential result, moved into the race year's environment. A Senate or governor row carries half weight." },
   { abbr: "WAR", term: "Wins Above Replacement", desc: "How far a candidate's actual margin ran ahead of what a replacement-level nominee of their party would have managed against the same opponent, in points." },
-  { abbr: "P G S H L", term: "Race Type Codes", desc: "P = President, G = Governor, S = U.S. Senate, H = U.S. House, L = State Legislature." },
+  { abbr: "P G S H L", term: "Race Type Codes", desc: "P = President, G = Governor, S = U.S. Senate, H = U.S. House, L = State Legislature. State TPL also has a Statewide offices row: the year's other statewide races, averaged." },
 ];
 
 function ModalShell({ onClose, label, maxW = "max-w-lg", children }: { onClose: () => void; label: string; maxW?: string; children: ReactNode }) {
@@ -280,7 +282,11 @@ export function RaceCalcModal({ race, E, incumbentAdvantage, onClose, onFormula,
   const r = race;
   // A county page's House row: every district race in the county added together.
   const countyHouse = r.raceType === "H" && r.race === "House";
-  const outcome = r.raceType === "P" || countyHouse ? "—"
+  // A county page's State Legislature row (since 2026-12-20): both chambers' seats in the county together.
+  const countyLeg = r.raceType === "L" && !r.legPools;
+  const sw = r.statewideRaces;
+  const swInc = sw ? Math.max(0, ...sw.map((x) => Math.abs(x.incumbencyPts))) : 0;
+  const outcome = r.raceType === "P" || countyHouse || countyLeg || sw ? "—"
     : r.incumbent === "R" && r.rawMargin != null ? (r.rawMargin > 0 ? "R won" : "R lost")
     : r.incumbent === "D" && r.rawMargin != null ? (r.rawMargin < 0 ? "D won" : "D lost")
     : r.incumbent;
@@ -293,10 +299,10 @@ export function RaceCalcModal({ race, E, incumbentAdvantage, onClose, onFormula,
     </td>
   );
   const rows: { head: ReactNode; detail: string; value: ReactNode }[] = [
-    { head: head("Raw margin"), detail: r.legPools ? legPoolsText(r.legPools) : countyHouse ? "Republican share − Democratic share of the county's House vote, all its districts together" : "repPct − demPct, live from site data", value: <b style={{ color: marginColor(r.rawMargin) }}>{fmt2(r.rawMargin)}</b> },
+    { head: head("Raw margin"), detail: sw ? `Average of the year's ${sw.length} other statewide race${sw.length === 1 ? "" : "s"} with a Democrat and a Republican (listed below)` : r.legPools ? legPoolsText(r.legPools) : countyLeg ? `The county's State House and State Senate vote together: seats with a Democrat and a Republican as cast${r.imputedSourceDesc ? `; ${r.imputedSourceDesc}` : ""}` : countyHouse ? "Republican share − Democratic share of the county's House vote, all its districts together" : "repPct − demPct, live from site data", value: <b style={{ color: marginColor(r.rawMargin) }}>{fmt2(r.rawMargin)}</b> },
     { head: head("Adjusted", undefined, r.imputed ? onAdjusted : undefined), detail: r.imputed ? `⊘ ${ELIGIBILITY_LABELS[r.eligibility as keyof typeof ELIGIBILITY_LABELS] ?? "Ineligible race"} — imputed from ${r.imputedSourceDesc} (${r.imputedSourceYear})${r.envCarry ? `, moved ${signed(r.envCarry)} into ${r.year}'s environment` : ""}` : "Unchanged — eligible race (both major parties on the ballot)", value: <b style={{ color: marginColor(adjusted) }}>{fmt2(adjusted)}</b> },
-    { head: head("Incumbency", "IF"), detail: r.imputed ? "Imputed row — no incumbency to strip" : r.incumbent === "R" || r.incumbent === "D" ? `${r.incumbent} incumbent — ${(incumbentAdvantage[r.raceType] ?? 0).toFixed(1)} pts stripped toward ${r.incumbent === "R" ? "D" : "R"}` : r.raceType === "P" ? "President — national approval effects live in E(y)" : r.raceType === "L" ? "Chamber aggregate — no single incumbent" : countyHouse ? "Every district race in the county added together — no single incumbent" : "Open seat — no adjustment", value: <b style={{ color: r.incumbencyPts ? marginColor(r.incumbencyPts) : "var(--app-text-very-muted)" }}>{r.incumbencyPts ? signed(r.incumbencyPts) : "—"}</b> },
-    { head: head("Fundraising", "FF"), detail: r.ffDetail ? `R $${(r.ffDetail.rep / 1e6).toFixed(2)}M vs D $${(r.ffDetail.dem / 1e6).toFixed(2)}M raised` : countyHouse ? "Every district race in the county added together — no single pair of candidates" : "No receipts data (President, imputed, or unavailable)", value: <b style={{ color: r.FF_pts ? marginColor(r.FF_pts) : "var(--app-text-very-muted)" }}>{r.FF_pts ? signed(r.FF_pts) : "—"}</b> },
+    { head: head("Incumbency", "IF"), detail: sw ? (swInc > 0 ? `Each race's elected incumbent removed at ${swInc.toFixed(1)} pts, the figure for these offices in this election cycle (an appointed incumbent at none), then averaged` : "No elected incumbent ran in these races") : r.imputed ? "Imputed row — no incumbency to strip" : r.incumbent === "R" || r.incumbent === "D" ? `${r.incumbent} incumbent — ${(incumbentAdvantage[r.raceType] ?? 0).toFixed(1)} pts stripped toward ${r.incumbent === "R" ? "D" : "R"}` : r.raceType === "P" ? "President — national approval effects live in E(y)" : countyLeg ? (r.incumbencyPts ? "Each contested seat's incumbent removed at the state-legislative figure, in proportion to the seat's share of the county's vote" : "No incumbent in the county's contested seats") : r.raceType === "L" ? "Chamber aggregate — no single incumbent" : countyHouse ? "Every district race in the county added together — no single incumbent" : "Open seat — no adjustment", value: <b style={{ color: r.incumbencyPts ? marginColor(r.incumbencyPts) : "var(--app-text-very-muted)" }}>{r.incumbencyPts ? signed(r.incumbencyPts) : "—"}</b> },
+    { head: head("Fundraising", "FF"), detail: sw ? "No receipts on file for these offices" : countyLeg ? "Each contested seat's money term, in proportion to its share of the county's vote" : r.ffDetail ? `R $${(r.ffDetail.rep / 1e6).toFixed(2)}M vs D $${(r.ffDetail.dem / 1e6).toFixed(2)}M raised` : countyHouse ? "Every district race in the county added together — no single pair of candidates" : "No receipts data (President, imputed, or unavailable)", value: <b style={{ color: r.FF_pts ? marginColor(r.FF_pts) : "var(--app-text-very-muted)" }}>{r.FF_pts ? signed(r.FF_pts) : "—"}</b> },
     ...(r.BS_pts != null && r.raceType === "H" ? [{ head: head("Boundary shift", "BS" as FormulaKey), detail: `Run on earlier lines that leaned ${fmt2(r.boundaryShift)} relative to today's · weight ${r.aggWeight.toFixed(2)}`, value: <b style={{ color: r.BS_pts ? marginColor(r.BS_pts) : "var(--app-text-very-muted)" }}>{r.BS_pts ? signed(r.BS_pts) : "—"}</b> }] : []),
   ];
   return (
@@ -338,6 +344,30 @@ export function RaceCalcModal({ race, E, incumbentAdvantage, onClose, onFormula,
             </tbody>
           </table>
         </div>
+        {sw && (
+          <div className="overflow-x-auto">
+            <table className="mt-4 w-full text-xs">
+              <thead>
+                <tr style={{ borderBottom: "1px solid var(--app-border)" }}>
+                  {["Office", "Incumbent", "Result", "Incumbency", "Without incumbent"].map((h, i) => (
+                    <th key={h} className={`${cell} text-[10px] font-semibold uppercase tracking-wide ${i >= 2 ? "text-right" : "text-left"}`} style={{ color: "var(--app-text-muted)" }}>{h}</th>
+                  ))}
+                </tr>
+              </thead>
+              <tbody>
+                {sw.map((x) => (
+                  <tr key={x.raceId} style={{ borderBottom: "1px solid var(--app-border)" }}>
+                    <td className={`${cell} font-semibold`}><Link href={x.href} prefetch={false} className="underline decoration-dotted underline-offset-4 hover:decoration-solid" style={{ color: "var(--app-text-primary)", textDecorationColor: "var(--app-border)" }}>{x.label}</Link></td>
+                    <td className={cell} style={{ color: "var(--app-text-muted)" }}>{x.incumbent === "Open" ? "Open seat" : `${x.incumbent} · ${x.incumbent === "R" ? x.repCandidate : x.demCandidate}${x.appointed ? " (appointed)" : ""}`}</td>
+                    <td className={`${cell} text-right font-semibold tabular-nums`} style={{ color: marginColor(x.margin) }}>{fmt2(x.margin)}</td>
+                    <td className={`${cell} text-right tabular-nums`} style={{ color: x.incumbencyPts ? "var(--app-text-primary)" : "var(--app-text-very-muted)" }}>{x.incumbencyPts ? signed(x.incumbencyPts) : "—"}</td>
+                    <td className={`${cell} text-right font-semibold tabular-nums`} style={{ color: marginColor(x.margin + x.incumbencyPts) }}>{fmt2(x.margin + x.incumbencyPts)}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        )}
         <p className="mt-3 text-[11px] leading-relaxed" style={{ color: "var(--app-text-muted)" }}>
           {r.year}&apos;s national environment, <button type="button" onClick={() => onFormula("ENV")} className="underline decoration-dotted underline-offset-2">E({r.year})</button> = <b style={{ color: marginColor(e) }}>{fmt2(e)}</b>, is still in this margin. It is removed once, from the year&apos;s total, in the result table.
         </p>

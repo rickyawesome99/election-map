@@ -22,7 +22,7 @@ import type { StateLegDistrictResult } from "@/data/stateLegResults";
 import type { StateLegPres2024, MapViewMode } from "@/data/stateLegPres2024";
 
 const COUNTIES_URL = "/us-counties.json";
-const PARTY_LABEL: Record<string, string> = { D: "Democratic", R: "Republican", I: "Independent", O: "Other" };
+const PARTY_LABEL: Record<string, string> = { D: "Democratic", R: "Republican", I: "Independent", O: "Independent" };
 const partyColor = (p: string) => `var(--party-${p === "D" ? "dem" : p === "R" ? "rep" : "ind"})`;
 
 type CountyGeometry = {
@@ -465,7 +465,7 @@ export default function StateLegDistrictMap({
                 key={i}
                 label={inc.name}
                 labelColor="var(--app-text-primary)"
-                value={<span title={PARTY_LABEL[inc.party]}>{inc.party}</span>}
+                value={<span title={PARTY_LABEL[inc.party]}>{inc.party === "O" ? "I" : inc.party}</span>}
                 valueColor={partyColor(inc.party)}
                 // Per-incumbent lastElection override (currently WV Senate only, where the
                 // district's 2 seats stagger independently) shown inline instead of the shared
