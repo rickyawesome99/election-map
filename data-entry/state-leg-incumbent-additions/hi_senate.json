@@ -1,0 +1,13 @@
+{
+  "_comment": "Sitting members the Open States /people dump is missing; see nd_house.json for the rules.",
+  "_source": "Ballotpedia, Hawaii State Senate District 18, as recorded in data-entry/state-leg-specials-2026.csv",
+  "districts": {
+    "18": [
+      {
+        "name": "Danielle Bass",
+        "party": "Democratic",
+        "note": "Appointed August 2026 to the seat of Michelle Kidani (D), who retired June 30, 2026."
+      }
+    ]
+  }
+}

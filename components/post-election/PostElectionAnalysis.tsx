@@ -85,7 +85,7 @@ export default function PostElectionAnalysis({ rows, legislature, year, years, h
   const boxes = useMemo(() => {
     const list = [...states.entries()].map(([st, stateList]) => {
       const name = stateList[0]?.prior.stateName ?? stateNames?.[st] ?? st;
-      if (!hasHouse) return { st, name, margin: stateList.find((r) => r.prior.office === "governor")?.proj.currentMargin ?? null };
+      if (!hasHouse) return { st, name, margin: (() => { const g = stateList.find((r) => r.prior.office === "governor"); return g?.second?.lead ?? g?.proj.currentMargin ?? null; })() };
       const pv = housePopularVote(stateList.filter((r) => r.prior.office === "house")).margin;
       const prev = housePvPrev[st];
       const margin = pv == null ? null : measure === "lean" ? (nationalPv == null ? null : pv - nationalPv) : measure === "swing" ? (prev == null ? null : pv - prev) : pv;

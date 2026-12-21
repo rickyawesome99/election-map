@@ -83,6 +83,9 @@ export default function PastElectionMapPanel({ stateAbbr, stateName, dem, rep, c
 
   const tabs: View[] = canSwing ? ["results", "bubbles", "swing"] : ["results", "bubbles"];
   const partyTextVar = (p: "D" | "R" | "I") => (p === "R" ? "var(--party-rep)" : p === "I" ? "var(--party-ind)" : "var(--party-dem)");
+  // With the Independent scale beside it, the key's swatches narrow so the row still fits its column.
+  const hasInd = dem.party === "I" || rep.party === "I" || counties.some((c) => c.result.third);
+  const swatch = hasInd ? "w-2" : "w-3.5";
   const key = shown === "bubbles" ? (
     <span className="flex shrink-0 items-center gap-1.5 text-[10.5px] tabular-nums" style={muted}>
       <span className="flex items-center gap-1">
@@ -97,13 +100,13 @@ export default function PastElectionMapPanel({ stateAbbr, stateName, dem, rep, c
     <span className="flex shrink-0 items-center gap-1">
       <span className="text-[10px] font-bold leading-none" style={{ color: "var(--party-dem)" }}>D</span>
       <span className="flex items-center gap-px" aria-hidden="true">
-        {SWATCH_MARGINS.map((m) => <i key={m} className="block h-2 w-3.5" style={{ background: getRaceColor(m) }} />)}
+        {SWATCH_MARGINS.map((m) => <i key={m} className={`block h-2 ${swatch}`} style={{ background: getRaceColor(m) }} />)}
       </span>
       <span className="text-[10px] font-bold leading-none" style={{ color: "var(--party-rep)" }}>R</span>
-      {(dem.party === "I" || rep.party === "I" || counties.some((c) => c.result.third)) && (
+      {hasInd && (
         <>
           <span className="ml-1.5 flex items-center gap-px" aria-hidden="true">
-            {[0.5, 3, 10, 20].map((m) => <i key={m} className="block h-2 w-3.5" style={{ background: getIndColor(m) }} />)}
+            {[0.5, 3, 10, 20].map((m) => <i key={m} className={`block h-2 ${swatch}`} style={{ background: getIndColor(m) }} />)}
           </span>
           <span className="text-[10px] font-bold leading-none" style={{ color: "var(--party-ind)" }}>I</span>
         </>
@@ -119,7 +122,7 @@ export default function PastElectionMapPanel({ stateAbbr, stateName, dem, rep, c
 
   // Over the map: the view tabs and the colour key. Under it: the view's note.
   const tabRow = (
-    <div className="mb-2 flex items-center justify-between gap-3">
+    <div className="mb-2 flex flex-wrap items-center justify-between gap-x-3 gap-y-1.5">
       <LineTabs label={`Map of ${areaPlural}`} options={tabs.map((v) => [v, v === "results" ? "Results" : v === "bubbles" ? "Bubbles" : "Swing"])} value={shown} onChange={setView} />
       {key}
     </div>

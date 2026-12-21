@@ -789,7 +789,7 @@ export default function LegislativeAtlas({
         // Keyed on the district, so stepping to the next one plays its entrance again.
         <div key={selected?.key ?? "loading"} className="vh-tab-in">
           {selected && eras ? (
-            <AtlasDistrictDetail abbr={abbr} chamber={chamber} district={selected} eras={eras} electionYear={electionYear} selector={navSelector} locatorMap={navMap} chamberLabel={chamberLabel} onBack={backToExplorer} stateName={stateName} precinctResults={precinctResults} />
+            <AtlasDistrictDetail abbr={abbr} chamber={chamber} district={selected} eras={eras} electionYear={electionYear} selector={navSelector} locatorMap={navMap} chamberLabel={chamberLabel} onBack={backToExplorer} stateName={stateName} precinctResults={precinctResults} termYears={calendar?.termYears ?? null} />
           ) : (
             <p className="text-sm" style={{ color: "var(--app-text-muted)" }}>{failed ? "The district data for this chamber could not be loaded." : "Loading district…"}</p>
           )}

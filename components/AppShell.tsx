@@ -6,7 +6,7 @@ import AppHeader from "./AppHeader";
 import SubNavBar, { NavTabs } from "./SubNavBar";
 import PendingPage from "./PendingPage";
 import { refreshSafariChrome, syncThemeColor, useDarkMode } from "@/lib/useDarkMode";
-import { navRendered, startPendingNav, setPendingNav, usePendingNav } from "@/lib/navPending";
+import { navRendered, startPendingNav, setPendingNav, usePendingNav, watchNav } from "@/lib/navPending";
 
 export default function AppShell() {
   const pathname = usePathname();
@@ -30,6 +30,11 @@ export default function AppShell() {
       const a = (e.target as Element | null)?.closest?.("a[href]");
       if (!(a instanceof HTMLAnchorElement) || (a.target && a.target !== "_self") || a.hasAttribute("download")) return;
       const url = new URL(a.href, window.location.href);
+      // A switch between two views of one page (the Senate seat toggle) keeps the page on screen.
+      if (a.hasAttribute("data-no-placeholder")) {
+        if (url.pathname !== window.location.pathname) watchNav(url.href);
+        return;
+      }
       startPendingNav(url.href);
     };
     // Back or Forward: wherever it lands, the click before it is no longer where the reader is going.

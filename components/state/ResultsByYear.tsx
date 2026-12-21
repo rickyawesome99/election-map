@@ -60,10 +60,10 @@ function RaceCard({ card, blended, index }: { card: YearRaceCard; blended: numbe
   const on = (c: string) => (fill ? ink : c);
   const winnerIsDem = card.winnerSlot ? card.winnerSlot === "dem" : card.winner != null && card.dem?.party === card.winner;
   const first = winnerIsDem ? card.dem : card.rep ?? card.dem;
-  const second = first === card.dem ? card.rep : card.dem;
+  const second = card.second ?? (first === card.dem ? card.rep : card.dem);
   const compare = card.office === "house"
     ? card.swing && { label: "Swing", value: card.swing.value, star: card.swing.estimated, title: card.swing.estimated ? "From an estimate of the district's previous margin on these lines" : "Change from the district's previous margin" }
-    : card.margin != null && blended != null ? { label: "Vs. blended", value: card.margin - blended, star: false, title: "This race's margin minus the year's blended popular vote" } : null;
+    : card.margin != null && blended != null ? { label: "Vs. blended", value: (card.partyMargin ?? card.margin) - blended, star: false, title: "This race's Democrat–Republican margin minus the year's blended popular vote" } : null;
   const body = (
     <div className="flex flex-col pb-1">
       <div className="flex items-center justify-between gap-2">

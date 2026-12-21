@@ -1,4 +1,5 @@
 import "server-only";
+import { raceResult2026, secondOutside } from "@/lib/raceResults2026";
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import { classifyEligibility } from "@/data/raceEligibility";
@@ -86,6 +87,7 @@ export function readResultsSnapshot(): ResultsSnapshot {
   const rows = raw.map((r): PostElectionRow => {
     asOf = Math.max(asOf, Date.parse(r.fetched_at) || 0);
     const dem = num(r.dem_votes), rep = num(r.rep_votes), oth = num(r.other_votes), total = num(r.total_votes);
+    const second = r.office === "president" ? null : secondOutside(raceResult2026(r.office as "senate" | "governor" | "house", r.race_id));
     return {
       prior: {
         office: r.office as PostElectionRow["prior"]["office"], id: r.race_id, label: r.label, state: r.state, stateName: r.state_name, special: r.special === "1", seatParty: party(r.seat_party),
@@ -99,6 +101,7 @@ export function readResultsSnapshot(): ResultsSnapshot {
         currentMargin: total > 0 ? ((rep - dem) / total) * 100 : null,
         margin: num(r.projected_margin), countedShare: num(r.counted_share), projectedTotal: num(r.projected_total),
       },
+      ...(second ? { second: { name: second.name, party: second.party, pct: second.pct, lead: second.lead } } : {}),
       housePrev: r.office === "house" && r.contest === "contested" && r.dem_party === "D" && r.rep_party === "R" ? house24.get(r.label) ?? null : null,
     };
   });

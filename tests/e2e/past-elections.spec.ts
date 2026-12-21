@@ -71,3 +71,18 @@ test("seat page ledger rows link to the election pages", async ({ page }) => {
   const details = page.getByRole("link", { name: "2022 election details" });
   await expect(details).toHaveAttribute("href", "/senate/pa2/2022");
 });
+
+test("the Senate seat cards switch between a state's two seats", async ({ page }) => {
+  await page.goto("/senate/sd");
+  const seats = page.getByRole("navigation", { name: "South Dakota Senate seats" });
+  await expect(seats.getByRole("link", { name: /Seat 1/ })).toHaveAttribute("aria-current", "page");
+  await page.evaluate(() => window.scrollTo(0, 120));
+  await seats.getByRole("link", { name: /Seat 2/ }).click();
+  await expect(page).toHaveURL(/\/senate\/sd2$/);
+  await expect(seats.getByRole("link", { name: /Seat 2/ })).toHaveAttribute("aria-current", "page");
+  expect(await page.evaluate(() => window.scrollY)).toBe(120);
+  await expect(page.getByLabel("Choose a state's Senate seats").first()).toHaveValue("SD");
+  await page.goBack();
+  await expect(page).toHaveURL(/\/senate\/sd$/);
+  await expect(seats.getByRole("link", { name: /Seat 1/ })).toHaveAttribute("aria-current", "page");
+});

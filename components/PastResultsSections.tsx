@@ -2,6 +2,7 @@ import Link from "next/link";
 import type { ReactNode } from "react";
 import CandidateLink from "@/components/CandidateLink";
 import { partyAccent } from "@/components/FundraisingLedger";
+import { rowLead, swingMargin, type RowRunnerUp } from "@/lib/rowMargin";
 
 // The race and county pages' "About" box and Past Race Results list, apart from
 // components/RaceDetailSections.tsx (which re-exports them) because that file also holds the
@@ -27,6 +28,10 @@ export type DetailPastResult = {
   repParty?: "D" | "R" | "I";
   demVotes?: number;
   repVotes?: number;
+  totalVotes?: number;
+  margin?: number;
+  /** Who finished second, where that is neither candidate above: the margin is the lead over them, and they get a line. */
+  runnerUp?: RowRunnerUp;
   demIncumbent?: boolean;
   repIncumbent?: boolean;
   electionType?: string;
@@ -199,7 +204,7 @@ export function PastElectionResultsSection({
           const demAccent = partyAccent(demParty);
           const repAccent = partyAccent(repParty);
           const winnerParty = res.demPct > res.repPct ? demParty : repParty;
-          const margin = Math.abs(res.demPct - res.repPct).toFixed(1);
+          const margin = rowLead(res).toFixed(1);
           const total = res.demPct + res.repPct;
           const dWidth = total > 0 ? (res.demPct / total) * 100 : 50;
           const demName = res.demCandidate ?? "Democratic Candidate";
@@ -211,7 +216,7 @@ export function PastElectionResultsSection({
                   ? (() => {
                       const prevRow = rows.find(r => r.year === res.year - swingCycleYears && !r.placeholder && !r.electionType?.toLowerCase().includes("special"));
                       return prevRow != null
-                        ? parseFloat(((prevRow.demPct - prevRow.repPct) - (res.demPct - res.repPct)).toFixed(1))
+                        ? parseFloat((swingMargin(res) - swingMargin(prevRow)).toFixed(1))
                         : null;
                     })()
                   : null))
@@ -274,7 +279,7 @@ export function PastElectionResultsSection({
             const demFirst = isPlaceholder || res.demPct >= res.repPct;
             return (
               <div
-                key={`${res.year}-${res.demCandidate ?? ""}-${res.repCandidate ?? ""}`}
+                key={`${res.year}-${res.electionType ?? ""}-${res.demCandidate ?? ""}-${res.repCandidate ?? ""}`}
                 className={isPlaceholder ? "" : "vh-row"}
                 style={{ opacity: isPlaceholder ? 0.45 : 1, padding: idx === 0 ? "0.15rem 0 0.5rem" : "0.5rem 0", borderBottom: isLastRow ? "none" : "1px solid var(--app-border)", animationDelay: `${enterMs}ms` }}
               >
@@ -288,7 +293,7 @@ export function PastElectionResultsSection({
                     {!isPlaceholder && res.districtLabel && (
                       <span className="min-w-0 max-w-full whitespace-normal break-words rounded px-1.5 py-0.5 text-[11px] font-semibold" style={{ background: "var(--app-tab-bg)", color: "var(--app-text-muted)" }}>{res.districtLabel}</span>
                     )}
-                    {!isPlaceholder && swingVal != null && tag("Swing", swingVal === 0 ? "Even" : `${swingVal > 0 ? "R" : "D"}+${Math.abs(swingVal).toFixed(1)}`, swingVal === 0 ? "var(--app-text-muted)" : swingVal > 0 ? "var(--party-rep)" : "var(--party-dem)", "Change in margin from the previous election")}
+                    {!isPlaceholder && swingVal != null && tag("Swing", swingVal === 0 ? "Even" : `${swingVal > 0 ? "R" : "D"}+${Math.abs(swingVal).toFixed(1)}`, swingVal === 0 ? "var(--app-text-muted)" : swingVal > 0 ? "var(--party-rep)" : "var(--party-dem)", res.runnerUp ? "Change in the Democrat–Republican margin from the previous election" : "Change in margin from the previous election")}
                     {!isPlaceholder && res.mapLabel && (
                       <span className="text-[11px] font-semibold whitespace-nowrap shrink-0 rounded px-1.5 py-0.5" style={{ background: "var(--app-tab-bg)", color: "var(--app-text-muted)" }} title="Held on superseded lines: see Redistricting history">{res.mapLabel}</span>
                     )}
@@ -304,7 +309,17 @@ export function PastElectionResultsSection({
                     <span className="vh-margin tabular-nums whitespace-nowrap shrink-0" style={{ fontFamily: "var(--font-serif)", fontSize: "1.375rem", fontWeight: 700, color: partyAccent(winnerParty) }}>{winnerParty}+{margin}</span>
                   )}
                 </div>
-                {demFirst ? <>{line("dem")}{line("rep")}</> : <>{line("rep")}{line("dem")}</>}
+                {line(demFirst ? "dem" : "rep")}
+                {res.runnerUp && (
+                  <div className="flex items-baseline gap-2 py-[3px]">
+                    <span className="min-w-0 flex-1 text-sm font-semibold" style={{ color: partyAccent(res.runnerUp.party) }}>
+                      <CandidateLink name={res.runnerUp.name} state={state} className="hover:underline">{res.runnerUp.name}</CandidateLink> ({res.runnerUp.party})
+                    </span>
+                    <span className="text-xs tabular-nums w-16 text-right shrink-0" style={{ color: "var(--app-text-primary)" }}>{res.runnerUp.votes.toLocaleString("en-US")}</span>
+                    <span className="text-sm font-bold tabular-nums w-14 text-right shrink-0" style={{ color: partyAccent(res.runnerUp.party) }}>{res.runnerUp.pct.toFixed(1)}%</span>
+                  </div>
+                )}
+                {(!res.runnerUp || (demFirst ? res.repCandidate : res.demCandidate)) && line(demFirst ? "rep" : "dem")}
                 {!isPlaceholder && res.note && (
                   <div className="mt-1.5 text-[11px] leading-snug rounded px-2 py-1" style={{ background: "var(--app-tab-bg)", color: "var(--app-text-muted)" }}>{res.note}</div>
                 )}
@@ -314,7 +329,7 @@ export function PastElectionResultsSection({
 
           return (
             <div
-              key={`${res.year}-${res.demCandidate ?? ""}-${res.repCandidate ?? ""}`}
+              key={`${res.year}-${res.electionType ?? ""}-${res.demCandidate ?? ""}-${res.repCandidate ?? ""}`}
               className={`${isLedger ? "" : "rounded-lg p-2.5"} ${isPlaceholder ? "" : isLedger ? "vh-row" : "vh-row vh-row-boxed"}`}
               style={
                 isLedger

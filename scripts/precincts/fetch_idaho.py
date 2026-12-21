@@ -31,7 +31,7 @@ ROOT = Path(__file__).resolve().parents[2]
 RAW = ROOT / "data-entry" / "precincts" / "raw"
 BASE = "https://canvass.sos.idaho.gov"
 UA = {"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) Chrome/120 Safari/537.36"}
-OFFICES = [(5, "SLDU"), (569, "SLDL"), (570, "SLDL")]
+OFFICES = [(5, "SLDU"), (569, "SLDL"), (570, "SLDL"), (1, "PRES"), (2, "USS"), (3, "USH"), (4, "GOV")]  # 2–4 added 2026-12-20
 PARTY = {"Democratic": "DEMOCRAT", "Republican": "REPUBLICAN", "Libertarian": "LIBERTARIAN", "Constitution": "CONSTITUTION", "Independent": "INDEPENDENT"}
 
 
@@ -52,7 +52,9 @@ def contests(year: int, oid: int, folder: Path) -> list[tuple[str, str]]:
         tds = [re.sub(r"<[^>]+>|\s+", " ", x).strip() for x in re.findall(r"<td[^>]*>(.*?)</td>", m.group(2), re.S)]
         if len(tds) >= 3 and tds[0] == "General Election":
             d = re.search(r"(\d+)", tds[2])
-            if d:
+            if oid in (1, 2, 4):  # statewide
+                out.append((m.group(1), ""))
+            elif d:
                 out.append((m.group(1), str(int(d.group(1)))))
     return out
 

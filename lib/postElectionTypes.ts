@@ -41,6 +41,9 @@ export type PostElectionRow = {
   };
   live: Pick<LiveRace, "dem" | "rep" | "oth" | "total"> | null;
   proj: Pick<RaceProjection, "locked" | "winner" | "currentMargin" | "margin" | "countedShare" | "projectedTotal">;
+  /** Who finished second where that is neither `dem` nor `rep`, and the leader's lead over them (points of all votes,
+   *  R-positive): the margin a card prints. Swing and comparisons keep proj.currentMargin, Republican less Democrat. */
+  second?: { name: string; party: "D" | "R" | "I"; pct: number; lead: number };
   /** House: the district's margin two years before (R-positive) the card's swing is measured from;
    *  `estimated` when its lines moved since. Null when either year has no D vs R race to compare. */
   housePrev: { margin: number; estimated: boolean } | null;

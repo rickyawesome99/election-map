@@ -88,3 +88,20 @@ test("race pages show the counted county map", async ({ page }) => {
   await boundaries.scrollIntoViewIfNeeded();
   await expect(boundaries.getByRole("img", { name: /lines · OH-12/ }).first()).toBeVisible({ timeout: 20_000 });
 });
+
+// The Turnout section sits right above the race history on every race page (components/RaceTurnoutGraph.tsx).
+for (const [url, graph, history] of [
+  ["/senate/ga2", "Georgia Senate votes cast by year", "Vote History"],
+  ["/governor/ky", "Kentucky governor votes cast by year", "Vote History"],
+  ["/house/oh-01", "OH-01 votes cast by year", "Vote History"],
+  ["/states/oh/legislature/house/31", /votes cast by year/, "Electoral history"],
+] as const) {
+  test(`${url} graphs its own turnout right above its past results`, async ({ page }) => {
+    await page.goto(url);
+    const svg = page.getByRole("img", { name: graph });
+    await expect(svg).toBeVisible({ timeout: 30_000 });
+    const section = page.locator("section", { has: svg }).last();
+    await expect(section.getByRole("heading", { name: "Turnout", exact: true })).toBeVisible();
+    await expect(section.locator("xpath=following-sibling::*[1]").getByRole("heading", { level: 2, name: history })).toBeVisible();
+  });
+}

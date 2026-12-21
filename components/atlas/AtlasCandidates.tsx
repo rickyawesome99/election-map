@@ -156,7 +156,7 @@ const fmtPct = (pct: number) => (pct === 0 || pct === 100 ? String(pct) : pct.to
 /** The leader's margin over the runner-up in points of all votes, named for the leader: their party
  *  ("R+6.9"), or their surname when the top two share one. "EVEN" only on equal counts; null with
  *  one candidate, no count, or a race for several seats. */
-function leadMargin(r: AtlasRace2026): { label: string; color: string } | null {
+export function leadMargin(r: AtlasRace2026): { label: string; color: string } | null {
   const [a, b] = r.candidates;
   if (r.seats !== 1 || !a || !b || r.total <= 0 || a.votes == null || b.votes == null) return null;
   if (a.votes === b.votes) return { label: "EVEN", color: "var(--app-text-primary)" };

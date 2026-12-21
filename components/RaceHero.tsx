@@ -1,13 +1,5 @@
-import type { ReactNode } from "react";
-import { fmtLean, formatProjectedMargin, leanColor, projectedMarginColor } from "@/lib/colorScale";
-import { PAGE_CONTAINER, heroTint } from "@/lib/pageLayout";
-
-/**
- * The header of a race page (House, Senate, Governor). Pill row with the race switcher at its
- * right end (under the title on a phone); the title; under it, one small line of the model's checks — projected margin, polling average, markets, TPL. House pages add the district
- * locator map at the far end of the title line. The projected margin also tints the header's
- * background.
- */
+// Helpers for the race pages' headers (components/SeatHeader.tsx, ForecastLine.tsx). Kept free of
+// heavier imports: the county page's client component uses titleSize too.
 
 /** The leader's win chance, rounded the way the Forecast Calculation card rounds it (">99%" from 99.5%). */
 export function winChanceLabel(probabilityD: number): { text: string; party: "D" | "R" } {
@@ -26,82 +18,4 @@ const TITLE_MAX = "clamp(2.25rem, 6.5vw, 4.75rem)";
 export function titleSize(fit?: { chars: number; emPerChar: number; reservePx: number }): string {
   if (!fit) return TITLE_MAX;
   return `clamp(2rem, min(6.5vw, calc((min(100vw, 896px) - ${48 + fit.reservePx}px) / ${(fit.chars * fit.emPerChar).toFixed(1)})), 4.75rem)`;
-}
-
-const partyColor = (p: "D" | "R") => (p === "D" ? "var(--party-dem)" : "var(--party-rep)");
-
-function Stat({ label, children }: { label: string; children: ReactNode }) {
-  return (
-    <span className="whitespace-nowrap">
-      {label} {children}
-    </span>
-  );
-}
-
-export default function RaceHero({
-  pills, nav, map, title, fitTitle, projectedMargin, pollMargin, marketDemProb, tpl, mapBesideTitle, introBelow,
-}: {
-  pills: ReactNode;
-  nav?: ReactNode;
-  /** The locator map; House only (Senate and Governor headers go without). */
-  map?: ReactNode;
-  title: ReactNode;
-  /** Size a long statewide title to fit one line: its character count, the office's width per character, and the px of any controls set inside it (seat arrows). */
-  fitTitle?: { chars: number; emPerChar: number; reservePx: number };
-  projectedMargin: number;
-  pollMargin: number | null;
-  marketDemProb: number | null;
-  /** The district's or state's TPL (R-positive), the Model's starting point. */
-  tpl: number;
-  /** Put the map at the right end of the title line (short House titles) instead of beside the matchup. */
-  mapBesideTitle?: boolean;
-  /** The page opens with text that reads as part of the header (House: the incumbent and district blurb), so less space under it. */
-  introBelow?: boolean;
-}) {
-  const mkt = marketDemProb == null ? null : winChanceLabel(marketDemProb);
-  const b = (color: string, text: string) => <b className="font-bold tabular-nums" style={{ color }}>{text}</b>;
-  return (
-    <div
-      style={{
-        background: heroTint(projectedMarginColor(projectedMargin)),
-      }}
-    >
-      <div className={`${PAGE_CONTAINER} pt-6 ${introBelow ? "pb-[21px]" : "pb-8"}`}>
-        <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-2">
-          <div className="flex items-center gap-2 flex-wrap">{pills}</div>
-          {nav && <div className="hidden sm:block">{nav}</div>}
-        </div>
-
-        {/* House: the map at the right, its top on the title's cap line; the title and the checks under it stay together on the left. */}
-        <div className={mapBesideTitle ? "mt-2 flex items-start justify-between gap-4" : "mt-2"}>
-        <div className="min-w-0">
-        <h1
-          className="min-w-0"
-          style={{ fontFamily: "var(--font-serif)", fontSize: titleSize(fitTitle), fontWeight: 700, lineHeight: 0.95, letterSpacing: "-0.02em", textWrap: "balance", color: "var(--app-text-primary)" }}
-        >
-          {title}
-        </h1>
-        {/* On a phone the switcher sits under the title instead of wrapping under the pills. */}
-        {nav && <div className="mt-3 sm:hidden">{nav}</div>}
-
-        {/* Under the title: the locator map, with the model's checks beside it. The
-            projected margin itself leads the Forecast Calculation section below. */}
-        <div className="mt-4 flex items-center gap-4 sm:gap-5">
-          {map && !mapBesideTitle && <div className="w-16 sm:w-24 shrink-0">{map}</div>}
-          <div className="min-w-0">
-            <div className="flex flex-wrap gap-x-5 gap-y-1 text-[13px]" style={{ color: "var(--app-text-muted)" }}>
-              <Stat label="Proj.">{b(projectedMarginColor(projectedMargin), formatProjectedMargin(projectedMargin))}</Stat>
-              <Stat label="Polls">{pollMargin == null ? b("var(--app-text-very-muted)", "—") : b(leanColor(pollMargin), fmtLean(pollMargin))}</Stat>
-              <Stat label="Markets">{mkt ? b(partyColor(mkt.party), mkt.text) : b("var(--app-text-very-muted)", "—")}</Stat>
-              <Stat label="TPL">{b(leanColor(tpl), fmtLean(tpl))}</Stat>
-            </div>
-          </div>
-        </div>
-        </div>
-        {/* With the page's intro text right under the header, the map hangs into it (beside the short incumbent line) instead of pushing it down. */}
-        {map && mapBesideTitle && <div className="w-28 sm:w-44 shrink-0" style={{ marginTop: `calc(${TITLE_MAX} * 0.124 - 2px)`, marginBottom: introBelow ? "-3rem" : undefined }}>{map}</div>}
-        </div>
-      </div>
-    </div>
-  );
 }

@@ -17,6 +17,7 @@ export default function VoteHistoryTabbedSection({
   height,
   maxHeight,
   variant = "panel",
+  title = "Vote History",
 }: {
   tabs: VoteHistoryTab[];
   className?: string;
@@ -24,6 +25,7 @@ export default function VoteHistoryTabbedSection({
   height?: string;
   maxHeight?: string;
   variant?: "panel" | "plain";
+  title?: string;
 }) {
   const availableTabs = tabs.filter((tab) => tab.content != null);
   const [activeKey, setActiveKey] = useState(() => {
@@ -74,7 +76,7 @@ export default function VoteHistoryTabbedSection({
       >
         <div className="mb-3 flex shrink-0 flex-col items-start gap-3">
           <h2 className="text-[11px] uppercase tracking-wider font-bold" style={{ color: "var(--app-text-muted)" }}>
-            Vote History
+            {title}
           </h2>
           {availableTabs.length > 1 && (
             <div ref={tabRowRef} role="tablist" className="relative flex items-end gap-4 w-full" style={{ borderBottom: "1px solid var(--app-border)" }}>
@@ -127,7 +129,7 @@ export default function VoteHistoryTabbedSection({
     >
       <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
         <h2 className="text-[10px] uppercase tracking-wider font-semibold" style={{ color: "var(--app-text-muted)" }}>
-          Vote History
+          {title}
         </h2>
         {availableTabs.length > 1 && (
           <div className="flex rounded-md p-0.5" style={{ background: "var(--app-tab-bg)", border: "1px solid var(--app-border)" }}>

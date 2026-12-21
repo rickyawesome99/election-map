@@ -32,6 +32,21 @@ function parseCsv(text) {
   return body.map((r) => Object.fromEntries(head.map((h, i) => [h, (r[i] ?? "").trim()])));
 }
 
+/**
+ * Members who have left the seat a special fills, by "MS|house|70" -> surname: vacancy notes that
+ * give it as done ("William Brown (D) died June 8, 2026", not "is resigning effective Nov 3").
+ * Takes in the specials held beside a regular race, whose seats are just as empty.
+ */
+export function departedMembers2026() {
+  if (!existsSync(FILE)) return {};
+  const out = {};
+  for (const r of parseCsv(readFileSync(FILE, "utf8"))) {
+    const m = r.vacancy.match(/^(.+?) \([A-Z]\) (?:died|resigned|retired)\b/);
+    if (m && !r.seat_of) out[`${r.state}|${r.chamber}|${r.district}`] = m[1].split(" ").pop().toLowerCase();
+  }
+  return out;
+}
+
 /** Specials that put a seat on the 2026 ballot it would not otherwise be on. */
 export function specials2026() {
   if (!existsSync(FILE)) return [];

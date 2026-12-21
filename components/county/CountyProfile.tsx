@@ -6,7 +6,8 @@ import CountyTplCard from "@/components/CountyTplCard";
 import CountyCompareCard from "@/components/CountyCompareCard";
 import CountyTurnoutGraph from "@/components/CountyTurnoutGraph";
 import DemographicsStrip from "@/components/DemographicsStrip";
-import { AboutRaceCard, PastElectionResultsSection } from "@/components/PastResultsSections";
+import VoteHistoryTabbedSection from "@/components/VoteHistoryTabbedSection";
+import { AboutRaceCard, PastElectionResultsSection, type DetailPastResult } from "@/components/PastResultsSections";
 import { LedgerSectionHead, LedgerSubhead } from "@/components/LedgerSectionHead";
 import { PAGE_CONTAINER, heroTint } from "@/lib/pageLayout";
 import { StatePill, PILL } from "@/components/RaceHeroPills";
@@ -29,7 +30,7 @@ import type { CountyPagePayload } from "@/lib/countyPagePayload";
 //    AND app/states/[id]/counties/[fips]/page.tsx (bots). Change both.
 
 export function CountyProfile({ page }: { page: CountyPagePayload }) {
-  const { fips, stateAbbr, stateName, countyName, areaLabel, results, tpl, trendLast, facts, description, demographics, turnout, compare, tplSlice } = page;
+  const { fips, stateAbbr, stateName, countyName, areaLabel, results, tpl, trendLast, facts, description, demographics, turnout, compare, tplSlice, stateOffices } = page;
   const rating = tpl != null ? marginToRating(tpl) : null;
   const ratingColors = rating ? getRatingColors(rating) : null;
   const heroIsD = tpl != null && tpl <= 0;
@@ -38,6 +39,21 @@ export function CountyProfile({ page }: { page: CountyPagePayload }) {
     <span className="whitespace-nowrap" title={title}>{label} {value}</span>
   );
   const bold = (color: string, text: string) => <b className="font-bold tabular-nums" style={{ color }}>{text}</b>;
+
+  // Every race runs long, so each list scrolls in a fixed height like the House pages' vote history.
+  const raceList = (rows: DetailPastResult[], state?: string) => (
+    <div className="county-spread-fade" style={{ maxHeight: 560, overflowY: "auto", overflowX: "hidden", paddingRight: 6 }}>
+      <PastElectionResultsSection
+        results={rows}
+        state={state}
+        fallbackYears={[2024, 2020, 2016, 2012, 2008]}
+        showElectionType
+        showSpecialBadgeForSpecialElections
+        cardStyle="ledger"
+        bare
+      />
+    </div>
+  );
 
   return (
     <div className="min-h-screen" style={{ background: "var(--app-bg)", color: "var(--app-text-primary)" }}>
@@ -122,26 +138,27 @@ export function CountyProfile({ page }: { page: CountyPagePayload }) {
             </section>
           )}
 
-          <section>
-            <LedgerSectionHead label="Past Race Results" />
-            {results.length > 0 ? (
-              // Every race since 2008 runs long, so the list scrolls in a fixed height like the House pages' vote history.
-              <div className="county-spread-fade" style={{ maxHeight: 560, overflowY: "auto", overflowX: "hidden", paddingRight: 6 }}>
-              <PastElectionResultsSection
-                results={results}
-                fallbackYears={[2024, 2020, 2016, 2012, 2008]}
-                showElectionType
-                showSpecialBadgeForSpecialElections
-                cardStyle="ledger"
-                bare
-              />
-              </div>
-            ) : (
-              <p className="text-sm" style={{ color: "var(--app-text-very-muted)" }}>
-                No historical election results available for this {areaLabel.toLowerCase()}.
-              </p>
-            )}
-          </section>
+          <VoteHistoryTabbedSection
+            variant="plain"
+            title="Past Race Results"
+            defaultTabKey="race-results"
+            tabs={[
+              {
+                key: "race-results",
+                label: "Race Results",
+                content: results.length > 0 ? raceList(results) : (
+                  <p className="text-sm" style={{ color: "var(--app-text-very-muted)" }}>
+                    No historical election results available for this {areaLabel.toLowerCase()}.
+                  </p>
+                ),
+              },
+              ...(stateOffices.length > 0 ? [{
+                key: "state-offices",
+                label: "State Offices",
+                content: raceList(stateOffices, stateAbbr),
+              }] : []),
+            ]}
+          />
 
           <CountyTplCard data={tplSlice} countyLabel={`${countyName} ${areaLabel}`} />
         </div>

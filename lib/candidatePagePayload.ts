@@ -22,8 +22,10 @@ export type CandidateResult2026 = {
   contestants: { name: string; party: string; partyTag: string; votes: number | null; pct: number | null; winner: boolean; self: boolean; incumbent?: boolean; slug?: string }[];
   /** Democratic share of the two-party vote, 0–100; null without a count. */
   demShare: number | null;
-  /** R-positive, in points of all votes; null without a count. */
+  /** First place less second, R-positive, in points of all votes; null without a count. */
   margin: number | null;
+  /** The bar's two sides where second place went to neither nominee (`demShare` is then the left one's share). */
+  barParties?: [string, string];
   called: boolean;
   /** Whether this candidate won; null until the race is called. */
   won: boolean | null;

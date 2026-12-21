@@ -35,7 +35,7 @@
 
 import { readFileSync, writeFileSync, readdirSync, existsSync } from "fs";
 import { electionYears, termYears, nextElectionOverrides as regularOverrides } from "../data-entry/state-leg-election-years.mjs";
-import { specials2026 } from "../data-entry/state-leg-specials-2026.mjs";
+import { specials2026, departedMembers2026 } from "../data-entry/state-leg-specials-2026.mjs";
 
 // Special elections on the November 2026 ballot put a seat up that its regular cycle would not:
 // the whole district (a single-member seat), or one member's seat in a multi-member district.
@@ -46,6 +46,10 @@ for (const sp of SPECIALS) {
   if (sp.seat_of) personNextOverrides[`${sp.state}|${sp.chamber}|${sp.district}|${sp.seat_of}`] = 2026;
   else nextElectionOverrides[`${sp.state}|${sp.chamber}|${sp.district}`] = 2026;
 }
+
+// Open States can keep a member who has died or resigned on its list: those named in the specials
+// file are taken off here by surname. A successor who took the seat goes in INCUMBENT_ADDITIONS_DIR.
+const departedSurname = departedMembers2026();
 
 const INCUMBENTS_DIR = "data-entry/state-leg-incumbents";
 const PARTY_OVERRIDES_DIR = "data-entry/state-leg-party-overrides";
@@ -280,7 +284,12 @@ function main() {
       // MD House, ID House, WV Senate). Group by district rather than overwrite.
       const peopleByDistrictNumber = {};
       for (const p of people) {
-        const key = normalizeDistrictKey(extractPeopleCode(abbr, chamber, p.current_role.district));
+        const code = extractPeopleCode(abbr, chamber, p.current_role.district);
+        const key = normalizeDistrictKey(code);
+        if (departedSurname[`${abbr}|${chamber}|${code}`] === p.name.split(" ").pop().toLowerCase()) {
+          console.log(`${abbr} ${chamber} ${code}: ${p.name} has left the seat (special-elections file), dropped`);
+          continue;
+        }
         (peopleByDistrictNumber[key] ??= []).push(p);
       }
 

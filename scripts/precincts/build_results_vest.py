@@ -84,6 +84,84 @@ def anchor_blocks(st: str, pts: gpd.GeoDataFrame) -> pd.Series:
     return pid
 
 
+# The precinct shapes of 2012 and 2014 where VEST has none (2026-12-20): the MGGG state files. Only the shapes, the
+# precinct names and the top-of-ticket counts (to match and to weight) are used; the votes placed are the state's own.
+# These three states redrew and renumbered precincts in 2022, so placing 2012 votes on the 2024 precinct of the same
+# name put them in the wrong place (Delaware: correlation with the 2016 president 0.83 by name, 0.96 by shape).
+MGGG_SHAPES = {("DE", 2012): "DE_precincts.zip", ("DE", 2014): "DE_precincts.zip", ("MN", 2012): "MN12.zip", ("MN", 2014): "MN14.zip",
+               ("WI", 2012): "WI_2011_wards.zip", ("WI", 2014): "WI_2011_wards.zip"}
+
+
+# 2012-2015 contests placed on the 2016 precinct shapes (2026-12-20): no shapes of the year itself, but 2016 is the same
+# redistricting decade, so the precinct names still mean the same ground; the 2024 layer's often do not.
+# Not here, tested and left by name on the 2024 layer: Vermont (a little worse), North Dakota 2014 (worse), DC (no difference).
+_ON_2016 = {
+    2012: "AK AL AR AZ CO CT GA HI IA ID IL IN KY LA MA MD ME MI MO MS MT NC ND NE NH NJ NM NV NY OH OK OR PA RI SC SD TN UT VA WA WV WY",
+    2013: "NJ VA",
+    2014: "AK AL AR AZ CO CT FL GA HI IA ID IL IN KS KY LA MA MD ME MI MO MS MT NC NE NH NJ NM NV NY OH OK OR PA RI SC SD TN UT VA WA WV WY",
+    2015: "KY LA MS NJ VA",
+}
+SHAPES_2016: set[tuple[str, int]] = {(s_, y_) for y_, sts_ in _ON_2016.items() for s_ in sts_.split()}
+# Offices of an adopted state-year that still go by name onto the 2024 layer, because the 2016 shapes scored worse.
+NOT_ON_2016: dict[tuple[str, int], set[str]] = {("ND", 2012): {"SLDU", "SLDL"}}
+
+
+# How Ohio's two big abbreviating counties write their towns: the 2012 files and VEST's 2016 names disagree on which.
+_FRANKLIN_OH = {"COLS": "COLUMBUS", "DUB": "DUBLIN", "GAH": "GAHANNA", "HILL": "HILLIARD", "UA": "UPPER ARLINGTON", "WORTH": "WORTHINGTON"}
+_MONTGOMERY_OH = {"BROOKVILLE": "BRK", "BUTLER": "BT", "CLAYTON": "CTN", "CLAY": "CLA", "CENTERVILLE": "CV", "DAYTON": "DAY", "ENGLEWOOD": "ENG",
+                  "FARMERSVILLE": "FA", "GERMANTOWN": "GTN", "GERMAN": "GER", "HARRISON": "HAR", "HUBER HEIGHTS": "HUB", "JACKSON": "JAK", "JEFFERSON": "JEF",
+                  "KETTERING": "KT", "MIAMISBURG": "MBG", "MIAMI": "MIA", "MORAINE": "MOR", "OAKWOOD": "OAK", "PERRY": "PER", "PHILLIPSBURG": "PH",
+                  "RIVERSIDE": "RV", "TROTWOOD": "TR", "UNION": "UN", "VANDALIA": "VD", "W CARROLLTON": "WCR", "WEST CARROLLTON": "WCR", "WASHINGTON": "WS"}
+
+
+def _ohio_2012(county: str, name: str) -> str:
+    m = re.fullmatch(r"(.+?)(?: TWP)?[ -]+(?:(\d+)-?)?([A-Z]{1,2})", str(name).upper().strip())
+    if not m or county not in ("049", "113"):
+        return ""
+    town, ward, part = m.groups()
+    if county == "049":
+        return f"{_FRANKLIN_OH.get(town, town)} {ward.zfill(2)}-{part}" if ward else f"{town}-{part}"
+    return f"{_MONTGOMERY_OH.get(town, town)} {ward}-{part}" if ward else f"{_MONTGOMERY_OH.get(town, town)}-{part}"
+
+
+def names_2016(old: gpd.GeoDataFrame, st: str) -> gpd.GeoDataFrame:
+    """An extra name column in the wording the state's own 2012-2015 files use, where VEST's differs."""
+    num = lambda x: re.sub(r"^0+(?=.)", "", str(x))  # noqa: E731
+    if st == "RI":
+        old["OFFNAME"] = old["VTDST20"].astype(str).str[-4:]  # municipality + precinct, "1501"
+    elif st == "MI":
+        old["OFFNAME"] = [f"{m} Ward {num(w)}, Precinct {num(p).zfill(3)}" if num(w) != "0" else f"{m} Precinct {num(p).zfill(3)}" for m, w, p in zip(old["MCD"], old["WARD"], old["PRECINCT"])]
+    elif st == "AR":  # Washington County's own file: "FAY 27", "SPR 23"
+        old["OFFNAME"] = old["PRECINCT"].astype(str).str.replace("Fayetteville", "FAY").str.replace("Springdale", "SPR")
+    elif st == "MA":  # "DENNIS" + "PCT 4", "WARD 4 PCT 5"
+        old["OFFNAME"] = [f"{t} {f'WARD {w} ' if w else ''}PCT {p}" for t, w, p in zip(old["TOWN"], old["WARD"], old["PRECINCT"])]
+    elif st == "OH":
+        old["OFFNAME"] = [_ohio_2012(c, n) for c, n in zip(old["COUNTYFP"], old["NAME"])]
+    elif st == "AZ":
+        old["OFFNAME"] = [f"{num(re.sub(r'[^0-9]', '', str(n)) or '0')} {p}" for n, p in zip(old["PCTNUM"], old["PRECINCTNA"])]
+    return old
+
+
+def mggg_as_vest(old: gpd.GeoDataFrame, st: str, year: int) -> gpd.GeoDataFrame:
+    """The MGGG file with only its names and that year's top-of-ticket columns, under VEST's column names."""
+    yy = f"{year % 100:02d}"
+    out = old[["geometry"]].copy()
+    if st == "DE":  # "ED-RD"; the official file is read as RD-ED
+        out["NAME"] = ["-".join(reversed(str(x).split("-"))) for x in old["EDRD_2012"]]
+    elif st == "MN":
+        out["NAME"] = old["PCTNAME"].astype(str)
+    else:  # "ROCK CREEK - T 1", "Franklin - C 15 A"
+        part = old["NAME"].astype(str).str.extract(r"^(.*?) - ([CTV]) (\d+)\s*([A-Z]?)")
+        out["CNTY_FIPS"], out["MCD_NAME"], out["CTV"] = old["GEOID10"].str[:5], part[0], part[1]
+        out["WARDID"] = part[2] + part[3]
+    for off, code, wi in (("PRES", "PRE", "PRE"), ("SEN", "USS", "USS"), ("GOV", "GOV", "GOV")):
+        for letter, tag, wtag in (("D", "DDEM", "DEM"), ("R", "RREP", "REP")):
+            src = f"{wi}{wtag}{yy}" if st == "WI" else f"{off}{yy}{letter}"
+            if src in old.columns and (st, year, code) != ("WI", 2014, "USS"):  # Wisconsin's 2014 "USS" is the state Senate
+                out[f"G{yy}{code}{tag}"] = old[src]
+    return out
+
+
 def vest_layer(st: str, year: int) -> str | None:
     # KY and NJ 2020 report on coarse units (county groups, municipalities); VEST also publishes its own
     # estimates on 2020 VTDs for them, which are a far finer starting point.
@@ -91,6 +169,8 @@ def vest_layer(st: str, year: int) -> str | None:
     z = est if est.exists() else RAW / "vest" / str(year) / f"{st.lower()}_{year}.zip"
     if not z.exists():
         z = RAW / "vest" / str(year) / f"{st.lower()}.zip"  # some 2016 files carry no year in the name
+    if not z.exists() and (st, year) in MGGG_SHAPES:
+        z = RAW / "mggg" / MGGG_SHAPES[(st, year)]
     if not z.exists():
         return None
     with zipfile.ZipFile(z) as zf:
@@ -132,10 +212,15 @@ def largest_remainder(x: np.ndarray, total: int) -> np.ndarray:
 
 def load_old(st: str, year: int) -> gpd.GeoDataFrame | None:
     """That year's precincts (VEST), cleaned, in the working CRS, with a running id "oid"."""
-    layer = vest_layer(st, year)
+    from_2016 = (st, year) in SHAPES_2016
+    layer = vest_layer(st, 2016 if from_2016 else year)
     if not layer:
         return None
     old = gpd.read_file(layer, engine="pyogrio")
+    if from_2016:
+        old = names_2016(old, st)
+    if "/mggg/" in layer:
+        old = mggg_as_vest(old, st, year)
     old = old[~old.geometry.isna() & ~old.geometry.is_empty].reset_index(drop=True)
     bad = ~old.geometry.is_valid
     if bad.any():

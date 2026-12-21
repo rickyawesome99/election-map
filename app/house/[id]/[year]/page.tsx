@@ -17,7 +17,7 @@ export async function generateMetadata({ params }: { params: Promise<{ id: strin
   const e = getPastElectionBySegment("house", id, year);
   if (!e) return { title: "Election Not Found" };
   const winner = e.winner === "dem" ? e.dem : e.rep;
-  const loser = e.winner === "dem" ? e.rep : e.dem;
+  const loser = e.runnerUp ?? (e.winner === "dem" ? e.rep : e.dem);
   return {
     title: `${e.stateName} ${e.officeLabel} ${e.year}${e.isSpecial ? " Special" : ""}: ${winner.name} defeats ${loser.name}`,
     description: `${e.year} ${e.stateName} ${e.officeLabel} election results: ${winner.name} ${winner.pct.toFixed(1)}%, ${loser.name} ${loser.pct.toFixed(1)}%. County map, TPL expected margin, WAR and polling error.`,

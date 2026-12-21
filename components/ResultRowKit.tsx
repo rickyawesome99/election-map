@@ -9,7 +9,9 @@ import type { ReactNode } from "react";
  */
 
 // Never "Even": margin <= 0 is D, as everywhere on the site.
-export const partyVar = (p: "D" | "R") => (p === "D" ? "var(--party-dem)" : "var(--party-rep)");
+type RowParty = "D" | "R" | "I";
+export const partyVar = (p: RowParty) => (p === "D" ? "var(--party-dem)" : p === "I" ? "var(--party-ind)" : "var(--party-rep)");
+const partyFillVar = (p: RowParty) => (p === "D" ? "var(--party-dem-fill)" : p === "I" ? "var(--party-ind-fill)" : "var(--party-rep-fill)");
 export const FIG = { fontFamily: "var(--font-serif)", fontWeight: 700, letterSpacing: "-0.01em", lineHeight: 1 } as const;
 
 /**
@@ -80,7 +82,7 @@ export function RowEyebrow({ children }: { children: ReactNode }) {
   return <span className="truncate text-[10.5px] font-bold uppercase tracking-wider" style={{ color: "var(--app-text-muted)" }}>{children}</span>;
 }
 
-export function RowMargin({ party, value, caption }: { party: "D" | "R" | null; value: string; caption?: string }) {
+export function RowMargin({ party, value, caption }: { party: RowParty | null; value: string; caption?: string }) {
   return (
     <span className="inline-grid justify-items-end gap-1">
       <span className="vh-margin inline-block whitespace-nowrap tabular-nums" style={{ ...FIG, fontSize: "1.3rem", color: party ? partyVar(party) : "var(--app-text-very-muted)" }}>{value}</span>
@@ -94,9 +96,10 @@ export function RowMargin({ party, value, caption }: { party: "D" | "R" | null; 
  * the right, with a split bar under both. `split` is the Democratic share of the bar (0–100);
  * `tick` marks a threshold on it (a chamber's majority line). `mid` and `other` put a third
  * group (a chamber's independent and third-party seats) centered between them and grey on the bar
- * between the two sides.
+ * between the two sides. `parties` colours the bar where the sides are not Democrat and Republican
+ * (the runner-up was a third-party candidate, or of the winner's own party).
  */
-export function HeadToHead({ dem, rep, mid, split, other = 0, tick }: { dem: ReactNode; rep: ReactNode; mid?: ReactNode; split: number | null; other?: number; tick?: number | null }) {
+export function HeadToHead({ dem, rep, mid, split, other = 0, tick, parties = ["D", "R"] }: { dem: ReactNode; rep: ReactNode; mid?: ReactNode; split: number | null; other?: number; tick?: number | null; parties?: [RowParty, RowParty] }) {
   const d = split == null ? null : Math.max(0, Math.min(100, split));
   const o = d == null ? 0 : Math.max(0, Math.min(100 - d, other));
   return (
@@ -116,9 +119,9 @@ export function HeadToHead({ dem, rep, mid, split, other = 0, tick }: { dem: Rea
       {d != null ? (
         <div className="relative">
           <div className="flex h-1.5 gap-[2px] overflow-hidden rounded-full">
-            <i className="vh-bar-d block h-full" style={{ width: `${d}%`, background: "var(--party-dem-fill)" }} />
+            <i className="vh-bar-d block h-full" style={{ width: `${d}%`, background: partyFillVar(parties[0]) }} />
             {o > 0 && <i className="vh-bar-d block h-full" style={{ width: `${o}%`, background: "var(--party-ind-fill)", transformOrigin: "center" }} />}
-            <i className="vh-bar-r block h-full" style={{ width: `${100 - d - o}%`, background: "var(--party-rep-fill)" }} />
+            <i className="vh-bar-r block h-full" style={{ width: `${100 - d - o}%`, background: partyFillVar(parties[1]) }} />
           </div>
           {tick != null && <span className="absolute -top-1 -bottom-1 w-[2px]" style={{ left: `calc(${tick}% - 1px)`, background: "var(--app-text-primary)" }} aria-hidden />}
         </div>
@@ -130,7 +133,7 @@ export function HeadToHead({ dem, rep, mid, split, other = 0, tick }: { dem: Rea
 }
 
 /** One side's figures: a headline (a share or a seat count) over the smaller detail beneath it. */
-export function Side({ party, top, headline, detail, align = "left" }: { party: "D" | "R"; top?: ReactNode; headline: ReactNode; detail?: ReactNode; align?: "left" | "right" }) {
+export function Side({ party, top, headline, detail, align = "left" }: { party: RowParty; top?: ReactNode; headline: ReactNode; detail?: ReactNode; align?: "left" | "right" }) {
   return (
     <div className={`grid min-w-0 gap-0.5 ${align === "right" ? "justify-items-end" : ""}`}>
       {top && <span className="max-w-full truncate text-sm font-semibold" style={{ color: partyVar(party) }}>{top}</span>}

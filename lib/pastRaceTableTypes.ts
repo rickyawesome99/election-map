@@ -28,6 +28,9 @@ export type PastRaceRow = {
   rep: PastRaceCandidate;
   /** R − D, so positive = Republican won. */
   margin: number;
+  /** Who finished second where that is neither side above, and the winner's lead over them (R-positive): what the row prints. */
+  runnerUp?: PastRaceCandidate;
+  lead?: number;
   /** The same seat's previous election, for the swing column. */
   prevMargin: number | null;
   prevYear: number | null;

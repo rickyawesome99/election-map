@@ -66,6 +66,31 @@ def fetch_district(year: int, n: int, folder: Path) -> list[Path]:
     return out
 
 
+STATEWIDE = [(r"^President", "PRES"), (r"^United States Senator", "USS"), (r"^Representative in Congress", "USH"), (r"^Governor", "GOV")]
+
+
+def fetch_statewide(year: int, folder: Path) -> None:
+    """The president, U.S. Senate, U.S. House and governor races on district 1's page: each "Precinct" export covers
+    the whole state, a sheet per county → {office}.xlsx (ush.xlsx as before). Added 2026-12-20."""
+    if all((folder / f"{o.lower()}.xlsx").exists() for _p, o in STATEWIDE) or (folder / "statewide.done").exists():
+        return
+    url = f"{BASE}/resultsSW.aspx?type=LEGALL&map=DIST&cty=01&name=" + urllib.parse.quote("Legislative District 1") + f"&eid={EID[year]}"
+    op = opener()
+    html = op.open(url, timeout=120).read().decode("utf-8", "ignore")
+    form = dict(re.findall(r'<input type="hidden" name="([^"]+)" id="[^"]*" value="([^"]*)"', html))
+    for m in re.finditer(r'name="(ctl00\$MainContent\$rptRace\$ctl\d+\$ctl\d+)" type="button" class="export-button" value="Precinct" raceid="(\d+)"', html):
+        texts = [t.strip() for t in re.findall(r">([^<>]{3,120})<", html[max(0, m.start() - 4000):m.start()]) if t.strip()]
+        title = next((texts[i - 1] for i in range(len(texts) - 1, 0, -1) if texts[i].startswith("Vote For")), "")
+        office = next((o for pat, o in STATEWIDE if re.match(pat, title)), None)
+        f = folder / f"{(office or '').lower()}.xlsx"
+        if office and not f.exists():
+            body = urllib.parse.urlencode({**form, "__EVENTTARGET": m.group(1)}).encode()
+            f.write_bytes(op.open(url, body, timeout=120).read())
+            print("  ", title, "→", f.name)
+            time.sleep(0.7)
+    (folder / "statewide.done").write_text("")
+
+
 def main() -> None:
     year = int(sys.argv[1])
     folder = RAW / "official" / "nd" / str(year)
@@ -106,6 +131,31 @@ def main() -> None:
                         wi = cand.lower().startswith("write")
                         rows.append((fips[re.sub(r"[^a-z]", "", sheet.lower())], sheet.upper(), pct.upper(), office, str(n),
                                      "WRITE-IN" if wi else cand.upper(), "" if wi else party.get((str(n), cand.upper()), ""), wi, "TOTAL", int(float(v))))
+    # U.S. House (at large): the "Precinct" export of race "Representative in Congress" on any district page covers the
+    # whole state, a sheet per county → ush.xlsx (2014: race 7821, 2026-12-20). No party: the builder takes the site's.
+    # President, U.S. Senate and governor the same way (fetch_statewide, 2026-12-20).
+    fetch_statewide(year, folder)
+    for pat, office in STATEWIDE:
+        f = folder / f"{office.lower()}.xlsx"
+        if not f.exists() or f.read_bytes()[:2] != b"PK":
+            continue
+        for sheet, g in pd.read_excel(f, sheet_name=None, header=None, dtype=str).items():
+            g = g.fillna("")
+            hi = next((i for i in range(len(g)) if g.iat[i, 1].strip() == "Precinct"), None)
+            if hi is None or not re.match(pat, g.iat[hi, 0].strip()):
+                continue
+            cands = [(j, re.sub(r"\s+", " ", g.iat[hi, j]).strip()) for j in range(2, g.shape[1]) if g.iat[hi, j].strip()]
+            for i in range(hi + 1, len(g)):
+                pct = g.iat[i, 1].strip()
+                if not pct or re.match(r"(?i)total", pct) or re.match(r"(?i)total", g.iat[i, 0].strip()):
+                    continue
+                for j, cand in cands:
+                    v = g.iat[i, j].strip()
+                    if v:
+                        wi = cand.lower().startswith("write")
+                        lead = re.split(r"\s+(?:&|AND)\s+", cand.upper())[0]  # a ticket ("OBAMA AND BIDEN") is its first name
+                        rows.append((fips[re.sub(r"[^a-z]", "", sheet.lower())], sheet.upper(), pct.upper(), office, "1" if office == "USH" else "",
+                                     "WRITE-IN" if wi else lead, "", wi, "TOTAL", int(float(v))))
     df = pd.DataFrame(rows, columns=["county", "jurisdiction", "precinct", "office", "district", "candidate", "party", "writein", "mode", "votes"])
     df = df.groupby(list(df.columns[:-1]), as_index=False)["votes"].sum()
     dest = RAW / "medsl" / str(year) / "by_state"

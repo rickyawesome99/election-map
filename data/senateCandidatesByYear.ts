@@ -2,7 +2,7 @@
 // Source: data-entry/senate_past_results.csv
 
 export const senateCandidatesByYear: Record<string, Record<number, { dem: string; rep: string }>> = {
-  AK: { 2014: { dem: "Mark Begich", rep: "Dan Sullivan" }, 2016: { dem: "Ray Metcalfe", rep: "Lisa Murkowski" }, 2020: { dem: "Al Gross", rep: "Dan Sullivan" }, 2022: { dem: "Patricia Chesbro", rep: "Lisa Murkowski" } },
+  AK: { 2014: { dem: "Mark Begich", rep: "Dan Sullivan" }, 2016: { dem: "Ray Metcalfe", rep: "Lisa Murkowski" }, 2020: { dem: "Al Gross", rep: "Dan Sullivan" }, 2022: { dem: "Kelly Tshibaka (R)", rep: "Lisa Murkowski" } },
   AL: { 2014: { dem: "", rep: "Jeff Sessions" }, 2016: { dem: "Ron Crumpton", rep: "Richard Shelby" }, 2020: { dem: "Doug Jones", rep: "Tommy Tuberville" }, 2022: { dem: "Will Boyd", rep: "Katie Britt" } },
   AR: { 2014: { dem: "Mark Pryor", rep: "Tom Cotton" }, 2016: { dem: "Conner Eldridge", rep: "John Boozman" }, 2020: { dem: "Ricky Dale Harrington Jr. (I)", rep: "Tom Cotton" }, 2022: { dem: "Natalie James", rep: "John Boozman" } },
   AZ: { 2012: { dem: "Richard Carmona", rep: "Jeff Flake" }, 2016: { dem: "Ann Kirkpatrick", rep: "John McCain" }, 2018: { dem: "Kyrsten Sinema", rep: "Martha McSally" }, 2022: { dem: "Mark Kelly", rep: "Blake Masters" }, 2024: { dem: "Ruben Gallego", rep: "Kari Lake" } },
@@ -55,12 +55,15 @@ export const senateCandidatesByYear: Record<string, Record<number, { dem: string
 };
 
 export const specialSenateCandidatesByYear: Record<string, Record<number, { dem: string; rep: string }>> = {
+  AL: { 2017: { dem: "Doug Jones", rep: "Roy Moore" } },
   AZ: { 2020: { dem: "Mark Kelly", rep: "Martha McSally" } },
   GA: { 2020: { dem: "Raphael Warnock", rep: "Kelly Loeffler" } },
   HI: { 2014: { dem: "Brian Schatz", rep: "Cam Cavasso" } },
+  MA: { 2013: { dem: "Ed Markey", rep: "Gabriel Gomez" } },
   MN: { 2018: { dem: "Tina Smith", rep: "Karin Housley" } },
   MS: { 2018: { dem: "Mike Espy", rep: "Cindy Hyde-Smith" } },
   NE: { 2024: { dem: "Preston Love Jr.", rep: "Pete Ricketts" } },
+  NJ: { 2013: { dem: "Cory Booker", rep: "Steve Lonegan" } },
   OK: { 2014: { dem: "Connie Johnson", rep: "James Lankford" }, 2022: { dem: "Kendra Horn", rep: "Markwayne Mullin" } },
   SC: { 2014: { dem: "Joyce Dickerson", rep: "Tim Scott" } },
 };

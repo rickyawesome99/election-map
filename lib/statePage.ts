@@ -1,4 +1,5 @@
 import "server-only";
+import { outsideRunnerUpOf } from "@/data/outsideRunnerUps";
 
 import redrawPresMargins from "@/data/redrawPresMargins.json";
 import type { State as StateInfo } from "@/data/statesData";
@@ -23,7 +24,7 @@ import { fieldPersons, projectedNomineeShare, projectedSeats, type ProjectedSeat
 import { ABBR_TO_FIPS } from "@/lib/fips";
 import { getRaceColor, getRatingColors, marginToRating } from "@/lib/colorScale";
 import { candidatePhoto } from "@/lib/candidatePhotos";
-import { raceResult2026, type RaceResult2026 } from "@/lib/raceResults2026";
+import { raceResult2026, secondOutside, type RaceResult2026 } from "@/lib/raceResults2026";
 import { districtResults2026 } from "@/lib/stateLegResults2026";
 import type { CountyMapEntry } from "@/components/PastElectionCountyMap";
 import type { StatewideHistoryEntry } from "@/components/StatewideVoteHistoryPanel";
@@ -439,7 +440,7 @@ function raceOutcome(office: RaceResult2026["office"], race: ForecastedRace): Ba
   // The two slots (Alaska's RCV final round, Louisiana's finalists), else the top two by votes.
   const slots = r.candidates.filter((c) => c.slot);
   const pair = (slots.length >= 1 ? slots : r.candidates).slice().sort((a, b) => Number(b.winner) - Number(a.winner) || b.votes - a.votes);
-  const [w, l] = pair;
+  const w = pair[0], l = r.rcv ? pair[1] : r.candidates.find((c) => c.slot == null && c.name === secondOutside(r)?.name) ?? pair[1];
   if (!w) return null;
   const known = [race.candidates?.dem, race.candidates?.rep].filter(Boolean);
   const cand = (c: typeof w): BallotCandidate => ({
@@ -680,6 +681,7 @@ export function buildStatePage(state: StateInfo): StatePageData {
       href: pastElectionHref("senate", (res.seat === 2 ? `${abbr}2` : abbr).toLowerCase(), res.year) ?? `/senate/${(res.seat === 2 ? `${abbr}2` : abbr).toLowerCase()}`,
       demPct: res.demPct, repPct: res.repPct, demVotes: res.demVotes, repVotes: res.repVotes,
       demCandidate: res.demCandidate, repCandidate: res.repCandidate, demIncumbent: res.demIncumbent, repIncumbent: res.repIncumbent,
+      runnerUp: isSpecialElection(res.electionType) ? undefined : outsideRunnerUpOf("senate", abbr, res),
       countyLayer: isSpecialElection(res.electionType) ? null : layerKeyFor("senate", res.year),
     })),
     ...(govPageId ? govPast.map((res) => ({

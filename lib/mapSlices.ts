@@ -28,10 +28,12 @@ import { withAtLargeAlias } from "@/lib/congressionalDistricts";
 import { statePastElectionHrefs } from "@/lib/pastElections";
 import { seatFlipped } from "@/lib/seatFlips";
 import { lastName } from "@/lib/personName";
+import { outsideRunnerUpOf } from "@/data/outsideRunnerUps";
+import { signedLead } from "@/lib/rowMargin";
 import {
   MAP_LEVELS, MAP_OFFICES, yearsForLevel,
   controlLevelFor,
-  type MapLevel, type MapOffice, type MapSlice, type NormalizedResult, type SliceEntry, type SliceNames,
+  type MapLevel, type MapOffice, type MapSlice, type NormalizedResult, type SliceEntry, type SliceNames, type SliceRunnerUp,
 } from "@/lib/mapSliceTypes";
 export { MAP_LEVELS, MAP_OFFICES, yearsForLevel };
 export type { MapLevel, MapOffice, MapSlice, NormalizedResult, SliceEntry };
@@ -247,7 +249,13 @@ const OFFICE_RACE_NAME: Record<Exclude<MapOffice, "house">, string> = { presiden
 
 // ── District level ───────────────────────────────────────────────────────────
 
-type GeoResult = { label: string; stateAbbr: string; stateName: string; result: NormalizedResult | null; nameKey?: string };
+type GeoResult = { label: string; stateAbbr: string; stateName: string; result: NormalizedResult | null; nameKey?: string; runnerUp?: SliceRunnerUp };
+
+/** Who finished second in a race where that is not its listed Democrat or Republican (data/outsideRunnerUps.ts). */
+function sliceRunnerUp(office: MapOffice, place: string, r: { year: number; demPct: number; repPct: number; demVotes?: number; repVotes?: number; totalVotes?: number }): SliceRunnerUp | undefined {
+  const second = outsideRunnerUpOf(office, place, r);
+  return second && { name: second.name, tag: second.partyLabel?.[0] ?? second.party, votes: second.votes, pct: second.pct, lead: signedLead({ ...r, runnerUp: second }) };
+}
 
 function buildDistrictResults(office: MapOffice, year: number, specialOnly = false): Map<string, GeoResult> {
   const map = new Map<string, GeoResult>();
@@ -258,7 +266,8 @@ function buildDistrictResults(office: MapOffice, year: number, specialOnly = fal
       const r = results.find((pr) => pr.year === year);
       let result = r ? normalizeVotesResult(r.demPct, r.repPct, r.demVotes, r.repVotes, r.totalVotes) : null;
       if (result && r) result = applyHouseSamePartyResult(result, r);
-      map.set(id, { label: `${stateInfo.abbr}-${id.slice(-2)}`, stateAbbr: stateInfo.abbr, stateName: stateInfo.name, result, nameKey: r ? id : undefined });
+      const label = `${stateInfo.abbr}-${id.slice(-2)}`;
+      map.set(id, { label, stateAbbr: stateInfo.abbr, stateName: stateInfo.name, result, nameKey: r ? id : undefined, runnerUp: r && sliceRunnerUp(office, label, r) });
     }
   } else {
     const raceName = OFFICE_RACE_NAME[office];
@@ -317,7 +326,9 @@ function buildStateResults(office: MapOffice, year: number, specialOnly = false)
       // Fold each district's own repParty/demParty BEFORE summing (see trueHouseVotes).
       ? combineVotesResults(stateHouseMatches(fips, name, year).map((m) => ({ ...m, ...trueHouseVotes(m) })))
       : computeStatewideResult(office, year, abbr, specialOnly);
-    map.set(fips, { label: name, stateAbbr: abbr, stateName: name, result });
+    // The special-only results stand for another race, so they never take the regular race's runner-up.
+    const runnerUp = result && office !== "house" && !specialOnly ? sliceRunnerUp(office, abbr, { year, ...result }) : undefined;
+    map.set(fips, { label: name, stateAbbr: abbr, stateName: name, result, runnerUp });
   }
   return map;
 }
@@ -501,6 +512,7 @@ export function buildMapSlice(level: MapLevel, office: MapOffice, year: number):
         // House race data, regardless of the office being viewed; else the state page.
         moreInfoHref: houseDistrictNames.has(gr.label.toLowerCase()) ? `/house/${gr.label.toLowerCase()}` : `/states/${gr.stateAbbr.toLowerCase()}`,
         ...(gr.nameKey ? { nameKey: gr.nameKey } : {}),
+        ...(gr.runnerUp ? { runnerUp: gr.runnerUp } : {}),
         ...(gr.result && flips.has(geoid) ? { flipped: flips.get(geoid) } : {}),
         ...(office === "house" && NOT_SEATED.has(`${geoid}:${year}`) ? { notSeated: true } : {}),
       };
@@ -524,6 +536,7 @@ export function buildMapSlice(level: MapLevel, office: MapOffice, year: number):
       moreInfoHref: hrefs.regular ?? `/states/${gr.stateAbbr.toLowerCase()}`,
       // The House state view sums every district, so it reads "Democrats" / "Republicans".
       ...(office !== "house" ? { nameKey: gr.stateAbbr } : {}),
+      ...(gr.runnerUp ? { runnerUp: gr.runnerUp } : {}),
       ...(controlLevelFor(office) === "state" ? statewideFlips(office, year, gr.stateAbbr) : {}),
     };
   }

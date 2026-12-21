@@ -31,6 +31,7 @@ or the ballot is nonpartisan (Nebraska) it is taken from the site's own district
 """
 from __future__ import annotations
 
+import csv
 import json
 import re
 import sys
@@ -57,7 +58,7 @@ DISTRICT_OFFICES = ["USH", "SLDU", "SLDL"]
 # statewide offices come from MEDSL too.
 NO_SHAPES = {2022, 2023, 2025, 2026}
 # 2012 president by name, only where no source with shapes carries it (build_results_older.py covers the rest).
-PRES_BY_NAME = {(s_, 2012) for s_ in ("AK", "DC", "MA", "MT", "ND", "PA", "SD", "VT", "WY")}
+PRES_BY_NAME = {(s_, 2012) for s_ in ("AK", "DC", "LA", "MA", "MT", "ND", "NJ", "PA", "SD", "VT", "WY", "VA", "AZ", "GA", "NV", "SC", "WA", "AL", "MD", "OH", "OK", "RI", "NC", "TN", "HI", "NM", "CO", "WV", "MI", "IA", "ID", "ME", "NH", "AR", "DE", "MN", "WI", "FL", "KS")}  # LA: the SOS results service (fetch_louisiana.py 2012); NJ: municipal PDFs (split_official.py)
 SLOT = {"PRES", "USS", "USSS", "GOV", "USH"}
 # Command-line switches: --variant oe reads {ST}.oe.parquet (OpenElections, for contests MEDSL lacks); --variant official reads
 # {ST}.official.parquet (a state's own file, split_official.py: the 2012–2015 legislature gaps); --only SLDU,SLDL limits the offices written.
@@ -84,7 +85,7 @@ META = re.compile(r"^(UNDER ?VOTES?|OVER ?VOTES?|OVER|UNDER|BLANKS?(?:[ /-].*)?|
                   r"TIMES COUNTED|TURNOUT|NO VOTE|.*- (UNDER|OVER)VOTES)$")
 SCATTER = re.compile(r"^(ALL OTHERS?|SCATTER.*|WRITE[- ]?INS?.*|\[WRITE-IN\]|NONE OF THESE CANDIDATES|OTHERS?|MISC.*|UNQUALIFIED WRITE.*|UNRESOLVED WRITE.*)$")
 # Countywide lines that are not a place.
-PSEUDO = re.compile(r"ABSENT|PROVISION|EARLY|MAIL|UOCAVA|FEDERAL|CENTRAL|COUNTYWIDE|MILITARY|OVERSEAS|TRANSFER|CURBSIDE|ONE.?STOP|ADVANCE|FAILSAFE|EMERGENCY|LIMITED|\bAV\b|\bVBM\b|HAND COUNT|SUPPLEMENT")
+PSEUDO = re.compile(r"COUNTY FLOATING|ABSENT|PROVISION|EARLY|MAIL|UOCAVA|FEDERAL|CENTRAL|COUNTYWIDE|MILITARY|OVERSEAS|TRANSFER|CURBSIDE|ONE.?STOP|ADVANCE|FAILSAFE|EMERGENCY|LIMITED|\bAV\b|\bVBM\b|HAND COUNT|SUPPLEMENT")
 IND = {"INDEPENDENT", "NONPARTISAN", "UNENROLLED", "NONE", "NO PARTY", "UNAFFILIATED", "NO PARTY AFFILIATION", "NPA", "NON-PARTISAN", "IND", "NA", "NO PARTY PREFERENCE"}
 SUFFIX = {"JR", "SR", "II", "III", "IV", "MD", "PHD", "ESQ"}
 
@@ -173,16 +174,21 @@ def norm_district(d: str) -> str:
     return re.sub(r"^0+(?=\d)", "", d) if re.fullmatch(r"\d+", d) else d
 
 
+# (office, district, "D"/"R") → surname of the candidate the site's past results put in that slot (filled by site_parties).
+# A contest with no candidate of the slot's party takes that person rather than the runner-up (Louisiana's open
+# primaries: LA-2 2014 had two Democrats and the independent David Brooks, whom the site carries on the R side).
+SITE_SLOT: dict[tuple[str, str, str], str] = {}
+
+
 def site_parties(st: str, year: int) -> dict[tuple[str, str, str], str]:
     """(office, district or '*', surname) → D / R / I from the site's own district results."""
     out: dict[tuple[str, str, str], str] = {}
     amb: set[tuple[str, str, str]] = set()
+    SITE_SLOT.clear()
     if st == "NE":
-        return nebraska_parties()
+        return nebraska_parties(year)
     path = ROOT / "data-entry" / "state-leg-results" / f"{st}-{year}.json"
-    if not path.exists():
-        return out
-    j = json.loads(path.read_text())
+    j = json.loads(path.read_text()) if path.exists() else {}  # no legislative race that year: federal parties still apply
     for chamber, office in (("senate", "SLDU"), ("house", "SLDL")):
         for dk, v in ((j.get(chamber) or {}).get("districts") or {}).items():
             for c in v.get("candidates", []):
@@ -191,12 +197,38 @@ def site_parties(st: str, year: int) -> dict[tuple[str, str, str], str]:
                     if k in out and out[k] != party:
                         amb.add(k)
                     out[k] = party
+    # U.S. House, U.S. Senate and governor: the site's past results name both slot candidates, a "(L)" / "(I)" tag
+    # marking one who is not of the slot's party (2026-12-20, for official files that print no party: Nevada, Arizona).
+    import csv as _csv
+    for fname, office in (("house_past_results.csv", "USH"), ("senate_past_results.csv", "USS"), ("governor_past_results.csv", "GOV"), ("president_past_results.csv", "PRES")):
+        fp = ROOT / "data-entry" / fname
+        if not fp.exists():
+            continue
+        with open(fp, newline="") as fh:
+            for r in _csv.DictReader(fh):
+                if r.get("state_abbr") != st or str(r.get("year")) != str(year) or (r.get("type") or "Regular") not in ("", "Regular", "General"):
+                    continue
+                dist = norm_district(r["district_name"].split("-")[-1]) if office == "USH" else ""
+                if office == "USH" and not dist.isdigit():
+                    dist = "1"
+                for slot, col in (("D", "dem_candidate"), ("R", "rep_candidate")):
+                    name = (r.get(col) or "").strip()
+                    if not name:
+                        continue
+                    tag = re.search(r"\(([A-Z])\)\s*$", name)
+                    party = slot if not tag else {"D": "D", "R": "R"}.get(tag.group(1), "I")
+                    name = re.sub(r"\s*\([A-Z]\)\s*$", "", name)
+                    SITE_SLOT[(office, dist, slot)] = surname(name)
+                    for k in ((office, dist, surname(name)), (office, dist, person_key(name)), (office, "*", surname(name))):
+                        if k in out and out[k] != party:
+                            amb.add(k)
+                        out[k] = party
     for k in amb:  # two candidates of different parties share the surname (in the district, or statewide): no answer
         out.pop(k, None)
     return out
 
 
-def nebraska_parties() -> dict[tuple[str, str, str], str]:
+def nebraska_parties(year: int | None = None) -> dict[tuple[str, str, str], str]:
     """Nebraska's ballot is nonpartisan and the site's 2016-2020 district files carry no party. Every
     affiliation the site does hold (the 2018 research files, the 2022-2026 rosters) is pooled by surname."""
     import csv
@@ -218,7 +250,24 @@ def nebraska_parties() -> dict[tuple[str, str, str], str]:
                 for c in v.get("candidates", []):
                     if c.get("party") in ("D", "R"):
                         seen[surname(c.get("name", ""))].add(c["party"])
-    return {("SLDU", "*", k): next(iter(v)) for k, v in seen.items() if len(v) == 1 and k}
+    out = {("SLDU", "*", k): next(iter(v)) for k, v in seen.items() if len(v) == 1 and k}
+    # The year's own district file, where it names a party (2012 and 2014 do, from nebraska_2012_2014_legislature.csv;
+    # added 2026-12-20): that seat's candidates take it ahead of the pooled surname.
+    path = de / "state-leg-results" / f"NE-{year}.json"
+    if year and path.exists():
+        dd = ((json.loads(path.read_text()).get("senate") or {}).get("districts") or {})
+        # A file that names no D or R at all (2016, 2020: every candidate "O") holds no party: the pooled surname
+        # stands. Where it does name parties, its "O" is a real other (Ernie Chambers 2012).
+        if not any(c.get("party") in ("D", "R") for v in dd.values() for c in v.get("candidates", [])):
+            dd = {}
+        for dk, v in dd.items():
+            for c in v.get("candidates", []):
+                if not c.get("party"):
+                    continue
+                letter = {"D": "D", "R": "R"}.get(c.get("party"), "I")
+                for k in (("SLDU", norm_district(dk), surname(c.get("name", ""))), ("SLDU", norm_district(dk), person_key(c.get("name", "")))):
+                    out[k] = letter
+    return out
 
 
 def vest_tags(old: gpd.GeoDataFrame, year: int) -> dict[str, dict[str, str]]:
@@ -508,7 +557,12 @@ def relabel_districts(df: pd.DataFrame, st: str, year: int) -> pd.DataFrame:
 
 def county_pieces(df: pd.DataFrame, ctruth: dict) -> dict[tuple[str, str, str], list[int]]:
     """(office, district key, county) → [Dem, Rep] in a source frame, for the offices the certified table covers."""
-    s_ = df[df["office"].isin({k[0] for k in ctruth}) & df["letter"].isin(["D", "R"])]
+    s_ = df[df["office"].isin({k[0] for k in ctruth})]
+    # single-winner offices compare by slot: a Green or Libertarian holds the empty side (Arkansas 3rd, 2012) (2026-12-20)
+    if s_["office"].isin(SLOT).any():
+        side = slot_table(s_).map({0: "D", 1: "R", 2: ""})
+        s_ = s_.assign(letter=s_["letter"].where(~s_["office"].isin(SLOT), side))
+    s_ = s_[s_["letter"].isin(["D", "R"])]
     out_: dict[tuple[str, str, str], list[int]] = defaultdict(lambda: [0, 0])
     for (o, d, c, l), v in s_.groupby(["office", "district", "county", "letter"])["votes"].sum().items():
         out_[(o, district_key(d), c)][0 if l == "D" else 1] += int(v)
@@ -599,6 +653,9 @@ def fill_from_certified(df: pd.DataFrame, ctruth: dict, st: str, year: int) -> p
 # A district with no source rows at all cannot be placed and is left out.
 DISTRICT_CERTIFIED = {  # Rhode Island's 2014 results file leaves out two unopposed seats (Senate 16, House 52) (2026-12-19).
                       ("RI", 2014, "SLDU"), ("RI", 2014, "SLDL"),
+                      # Kansas 2014 House: only Sedgwick's precincts are published; the other districts come from the SOS
+                      # district totals, by county on the 2012-2020 lines (2026-12-20).
+                      ("KS", 2014, "SLDL"),
                       ("UT", 2016, "SLDU"), ("UT", 2016, "USH"), ("OR", 2020, "SLDU"), ("OR", 2020, "SLDL"), ("ID", 2020, "SLDL"), ("MI", 2022, "SLDL"),
                       ("TX", 2016, "USH"), ("TX", 2016, "SLDU"), ("TX", 2016, "SLDL"),
                       # MEDSL's Arkansas 2022 file drops unopposed winners (House 8, 45, 97, 39's Republican), some
@@ -612,7 +669,7 @@ DISTRICT_CERTIFIED = {  # Rhode Island's 2014 results file leaves out two unoppo
                       # New Mexico's ElectionStats archive for 2012 is short of the certified count (president: 762,581
                       # against the certified 783,758, 15k of the gap Democratic); some counties (McKinley, San Juan) lack
                       # most election-day votes. The site's district totals follow the canvass (2026-12-19).
-                      ("NM", 2012, "SLDU"), ("NM", 2012, "SLDL"),
+                      ("NM", 2012, "SLDU"), ("NM", 2012, "SLDL"), ("NM", 2012, "USH"),
                       # The Secretary of State's 2012 precinct file has no Sedgwick County rows for the House: districts
                       # 93-98, 100, 103 and 105 (all in Sedgwick) are absent and 99 and 101 lack their Sedgwick part.
                       ("KS", 2012, "SLDL"),
@@ -622,10 +679,14 @@ DISTRICT_CERTIFIED = {  # Rhode Island's 2014 results file leaves out two unoppo
                       # 2014 (election 1834): contested races only, and no Ashley, Boone, Ouachita or Union County rows.
                       ("AR", 2014, "SLDU"), ("AR", 2014, "SLDL")}
 
+# Districts whose certified total is itself wrong, so the precinct rows are not topped up to it.
+# Kansas 2012 House 13: the state counted Wilson County twice (split_official.kansas_2012).
+CERTIFIED_TOO_HIGH = {("KS", 2012, "SLDL", "13")}
+
 # State-years whose district map differs from 2024's, where a district's county split comes from the 2012 presidential
 # vote on that year's lines (data-entry/state-leg-pres-2012-by-era/{ST}.counties.json, era key): it places a district
 # with no source rows, and a shortfall goes to the counties furthest below their expected share.
-ERA_COUNTY_SPLIT = {("KS", 2012): "2020", ("AR", 2012): "2020", ("AR", 2014): "2020", ("RI", 2014): "2020"}
+ERA_COUNTY_SPLIT = {("KS", 2012): "2020", ("KS", 2014): "2020", ("AR", 2012): "2020", ("AR", 2014): "2020", ("RI", 2014): "2020"}
 
 
 def counties_era(st: str, office: str, dk: str, era: str) -> pd.Series:
@@ -685,7 +746,7 @@ def fill_from_district_truth(df: pd.DataFrame, st: str, year: int) -> pd.DataFra
         for (d, l, c, lt, pt), v in sub.groupby(["_dk", "_side", "candidate", "letter", "party"])["votes"].sum().sort_values().items():
             lead[(d, l)], lead_letter[(d, l)], lead_party[(d, l)] = c, lt, pt
         for dk, t in truth.items():
-            if t[0] + t[1] == 0:
+            if t[0] + t[1] == 0 or (st, year, office, dk) in CERTIFIED_TOO_HIGH:
                 continue
             g = [side_tot.get((dk, "D"), 0), side_tot.get((dk, "R"), 0)]
             if abs(g[0] - t[0]) + abs(g[1] - t[1]) <= 0.01 * (t[0] + t[1]):
@@ -847,12 +908,25 @@ def site_by_county(st: str, year: int) -> dict[tuple[str, str, str], list[int]]:
                 for r in csv.DictReader(f):
                     if r["state"] == st and r.get("special", "") in ("", "0", "False", "false") and B._num(r.get(f"total_{year}", "")):
                         out[(office, "", r["county_id"].zfill(5))] = [B._num(r.get(f"dem_{year}", "")), B._num(r.get(f"gop_{year}", ""))]
+    pres = de / "county_pres_2008_2012_medsl.csv"  # president by county, 2008 and 2012 (read 2026-12-20)
+    if year in (2008, 2012) and pres.exists():
+        acc: dict[str, list[int]] = defaultdict(lambda: [0, 0])
+        with open(pres, newline="") as f:
+            for r in csv.DictReader(f):
+                if r["state_po"] == st and r["year"] == str(year) and r["party"] in ("democrat", "republican"):
+                    acc[str(r["fips"]).zfill(5)][0 if r["party"] == "democrat" else 1] += int(float(r["candidatevotes"] or 0))
+        for fips, v in acc.items():
+            out[("PRES", "", fips)] = v
     cert = B.house_certified()
     rows: dict[str, list] = defaultdict(list)
-    with open(de / "house_district_county_results.csv", newline="") as f:
-        for r in csv.DictReader(f):
-            if r["state"] == st and r["year"] == str(year):
-                rows[r["district"]].append(r)
+    # 2012 and 2014 rows sit in their own file (the 114th Congress map; Project 2012 Phase 2)
+    for fn in ("house_district_county_results.csv", "house_district_county_results_2012_2014.csv"):
+        if not (de / fn).exists():
+            continue
+        with open(de / fn, newline="") as f:
+            for r in csv.DictReader(f):
+                if r["state"] == st and r["year"] == str(year):
+                    rows[r["district"]].append(r)
     for d, rs in rows.items():
         c = cert.get((year, st, d))
         sd, sr = sum(B._num(r["dem"]) for r in rs), sum(B._num(r["gop"]) for r in rs)
@@ -874,7 +948,12 @@ def certified_all(st: str, year: int) -> dict[tuple[str, str, str], list[int]]:
 
 
 # State-years where the site's own certified county figures are used to fill counties the precinct source lacks.
-USE_SITE_COUNTIES = {("KY", 2023), ("MI", 2022), ("KY", 2016), ("FL", 2018), ("SC", 2018), ("TX", 2016), ("NJ", 2018)}
+USE_SITE_COUNTIES = {("KY", 2023), ("MI", 2022), ("KY", 2016), ("FL", 2018), ("SC", 2018), ("TX", 2016), ("NJ", 2018),
+                     ("AR", 2012),  # 2012: the results site has no Columbia, Ouachita or Union rows (U.S. House, 2026-12-20)
+                     ("AR", 2014),  # 2014: no Ashley, Boone, Ouachita or Union rows (governor, U.S. House and Senate, 2026-12-20)
+                     ("AL", 2012),  # 2012: Bullock, Butler, Hale and Wilcox published no precinct results (U.S. House, 2026-12-20)
+                     ("NM", 2012),  # 2012: the ElectionStats archive's president rows are about 4% short of the certified count (2026-12-20)
+                     ("WA", 2012)}  # 2012: the state's precinct file has no Grant, Pend Oreille, Wahkiakum or Whitman rows (president, 2026-12-20)
 
 
 def state_certified(st: str, year: int) -> dict[tuple[str, str, str], list[int]]:
@@ -890,6 +969,50 @@ def state_certified(st: str, year: int) -> dict[tuple[str, str, str], list[int]]
     return {}
 
 
+def missouri_cities(df: pd.DataFrame) -> pd.DataFrame:
+    """Missouri 2012 and 2014 (2026-12-20): the source files St. Louis city under St. Louis County and gives the Kansas
+    City board's lines no county, so the city's votes were spread over the county's suburbs and Kansas City's over the
+    state. The city is 29510. The Kansas City board covers the city's part of Jackson County; its merged precincts
+    ("W2 P2,1,3,17,18") take the 2016 precinct holding most of the same ward and precinct numbers, and its one
+    absentee line is shared over the city's precincts by the candidate's own vote there."""
+    ref = gpd.read_file(V.vest_layer("MO", 2016), engine="pyogrio", ignore_geometry=True)
+    holds: dict[tuple[int, int], str] = {}
+    for c, n in zip(ref["COUNTYFP"], ref["NAME"]):
+        if c == "095" and str(n).startswith("KC "):
+            for q in re.findall(r"\d{3,4}", n):
+                holds[(int(q[:-2]), int(q[-2:]))] = n.upper()
+    df = df.copy()
+    stl, kc = df["jurisdiction"] == "ST. LOUIS CITY", df["jurisdiction"] == "KANSAS CITY"
+
+    def city(x: str) -> str:
+        m = re.fullmatch(r"W\s*0*(\d+)\s*P\s*0*(\d+)", x)
+        return f"STL {m[1]}-{m[2]}" if m else x
+
+    def board(x: str) -> str:
+        m = re.match(r"W\s*(\d+)\s*(?:P\s*)?(.*)", x)
+        hit = [holds[k] for k in ((int(m[1]), int(q)) for q in re.findall(r"\d+", m[2])) if k in holds] if m else []
+        return max(sorted(set(hit)), key=hit.count) if hit else x
+    df.loc[stl, "precinct"] = df.loc[stl, "precinct"].map(city)
+    df.loc[kc, "precinct"] = df.loc[kc, "precinct"].map(board)
+    df.loc[stl, "county"], df.loc[kc, "county"] = "29510", "29095"
+    df.loc[stl | kc, "jurisdiction"] = ""
+    mail = kc & ~df["precinct"].str.startswith("KC ")
+    if mail.any():
+        ck = ["office", "district", "candidate"]
+        here = df[kc & ~mail]
+        base = {k: g for k, g in here.groupby(ck, dropna=False)}
+        extra, done = [], []
+        for i, r in df[mail].iterrows():
+            g = base.get(tuple(r[c] for c in ck))
+            if g is None or g["votes"].sum() == 0 or not r["votes"]:
+                continue
+            w = g["votes"].to_numpy(dtype=float)
+            extra.append(g.assign(votes=V.largest_remainder(w / w.sum() * int(r["votes"]), int(r["votes"]))))
+            done.append(i)
+        df = pd.concat([df.drop(index=done), *extra], ignore_index=True)
+    return df
+
+
 def load_one(st: str, year: int, tags: dict[str, dict[str, str]] | None = None, statewide: dict[str, dict] | None = None) -> pd.DataFrame | None:
     path = RAW / "medsl" / str(year) / "by_state" / (f"{st}.{VARIANT}.parquet" if VARIANT else f"{st}.parquet")
     if not path.exists():
@@ -902,6 +1025,8 @@ def load_one(st: str, year: int, tags: dict[str, dict[str, str]] | None = None, 
     df["county"] = df["county"].where(ok, "")
     for c in ("jurisdiction", "precinct"):
         df[c] = df[c].astype(str).str.upper().str.strip()
+    if st == "MO" and year in (2012, 2014) and not VARIANT:
+        df = missouri_cities(df)
     df = df[~df["candidate"].map(lambda c, memo={}: memo.setdefault(c, bool(META.match(c))))].copy()
     df["district"] = df["district"].map(norm_district)
     df = relabel_districts(df, st, year)
@@ -1023,6 +1148,8 @@ def load_one(st: str, year: int, tags: dict[str, dict[str, str]] | None = None, 
         if st == "NE" and office == "SLDU":
             major = looked if looked in ("D", "R") else None
             by = {"I": 1}
+        if exact == "I" and office in SLOT and major is None:
+            by = {"I": 1}  # the site holds this third-party candidate in a slot (Kennedy, Green, Arkansas 3rd 2012): independent rank
         letters[(office, district, cand)] = major or (looked if "?" in by and looked else None) or ("I" if "I" in by or "?" in by else "M")
     df["letter"] = [("W" if s else letters.get((o, d, c), "M")) for s, o, d, c in zip(df["scatter"], df["office"], df["district"], df["candidate"])]
     df["mk"] = df.groupby(["county", "jurisdiction", "precinct"], sort=False).ngroup()
@@ -1052,17 +1179,32 @@ def slot_table(df: pd.DataFrame) -> pd.Series:
                 same = [h for h in heads if surname(h) == surname(c)]
                 bare_c = len(fc.split()) == 1
                 bare_h = len(same) == 1 and len(re.sub(r"[^A-Z ]", "", fold(same[0])).split()) == 1
-                hit = same[0] if len(same) == 1 and (bare_c or bare_h) else None
+                # one major-party nominee per contest: the same surname under D or R is the same person however the
+                # counties spell the rest ("R. W. ALLEN", "RICK ALLEN", Georgia 2014) (2026-12-20)
+                hit = same[0] if len(same) == 1 and (bare_c or bare_h or letter_ in ("D", "R")) else None
             if hit:
                 canon[(office_, district_, letter_, c)] = hit
             else:
                 heads.append(c)
     person = pd.Series([f"{person_key(canon.get((o, d, l, c), c))}~{l}" if l != "W" else c for o, d, c, l in zip(s["office"], s["district"], s["candidate"], s["letter"])], index=s.index)
     tot = s.assign(person=person).groupby(["office", "district", "person", "letter"])["votes"].sum().reset_index()
+    namemap = {(o, d_, p): c for o, d_, p, c in zip(s["office"], s["district"], person, s["candidate"])}
     pick: dict[tuple[str, str, str], int] = {}
     for (office, district), g in tot.groupby(["office", "district"]):
         cands = [(f"{c}|{l}|" + ("" if office == "USH" else c.split("~")[0][:3]), l, int(v)) for c, l, v in zip(g["person"], g["letter"], g["votes"])]
         d, r = B.slot_columns(cands)  # the King / Sanders rule reads the last three letters of the tag
+        for side, letter_ in ((0, "D"), (1, "R")):
+            want = SITE_SLOT.get((office, district, letter_))
+            # a stray named write-in of the slot's party (Washington 4th 2014: six votes for the 5th district's Democrat,
+            # in a Republican-v-Republican race) does not hold the slot against the site's candidate (2026-12-20)
+            total_ = sum(v for _c, _l, v in cands)
+            if want and not any(l == letter_ and v >= 0.01 * total_ for _c, l, v in cands):
+                named_ = sorted(((c, l, v) for c, l, v in cands if l not in ("O", "W") and surname(namemap.get((office, district, c.split("|")[0]), "")) == want), key=lambda t: -t[2])
+                if named_:
+                    if side == 0:
+                        d = named_[0][0]
+                    else:
+                        r = named_[0][0]
         if d:
             pick[(office, district, d.split("|")[0])] = 0
         if r:
@@ -1116,10 +1258,45 @@ def ward_list(text: str) -> list[int]:
     return out
 
 
+def _wisconsin_units_2011(prec: pd.DataFrame, old: gpd.GeoDataFrame) -> dict[int, np.ndarray]:
+    """The 2011 wards (2012 and 2014), where some wards carry a letter ("15A"). A number alone is that ward, or all
+    of its lettered parts; also reads "WD 1&2", "WDS 3,4", "WARD07" and "WARD" alone (the municipality's one unit)."""
+    wards: dict[tuple[str, str, str], dict[int, dict[str, int]]] = defaultdict(lambda: defaultdict(dict))
+    for i, (c, m, t, wd) in enumerate(zip(old["CNTY_FIPS"], old["MCD_NAME"], old["CTV"], old["WARDID"])):
+        d = re.fullmatch(r"(\d+)([A-Z]?)", str(wd))
+        wards[(str(c), key(m), str(t))][int(d.group(1))][d.group(2)] = i
+    out: dict[int, np.ndarray] = {}
+    for mk, county, name in zip(prec.index, prec["county"], prec["precinct"]):
+        m = re.match(r"^(CITY|TOWN|VILLAGE) OF (.+?),? W(?:AR)?DS?[,\s-]*(?:WD\s*)?(\d.*)?$", name)
+        town = wards.get((county, key(m.group(2)), m.group(1)[0])) if m else None
+        if m and not town:  # a town that became a village after the wards were drawn (Summit, Bloomfield)
+            alt = [wards[k] for t in "CTV" if (k := (county, key(m.group(2)), t)) in wards]
+            town = alt[0] if len(alt) == 1 else None
+        if not town:
+            continue
+        hits: set[int] = set()
+        if not m.group(3):
+            hits = {i for w in town.values() for i in w.values()}
+        text = re.sub(r"\d+[A-Z]?(?:-\d+[A-Z]?){2,}", lambda x: x.group().replace("-", ","), m.group(3) or "")  # "5-6-9-12" is a list
+        for a, la, b, lb in re.findall(r"(\d+)\s*([A-Z]\b)?(?:\s*-\s*(\d+)\s*([A-Z]\b)?)?", text):
+            if b and int(a) < int(b) < int(a) + 200 and not la:
+                span = [(n_, "") for n_ in range(int(a), int(b))] + [(int(b), lb)]
+            else:
+                span = [(int(a), la)] + ([(int(b), lb)] if b else [])
+            for n_, letter in span:
+                w = town.get(n_, {})
+                hits |= {w[letter]} if letter in w else set(w.values()) if not letter else set()
+        if hits:
+            out[mk] = np.array(sorted(hits))
+    return out
+
+
 def wisconsin_units(prec: pd.DataFrame, old: gpd.GeoDataFrame) -> dict[int, np.ndarray]:
     """Wisconsin reports by "reporting unit" (one or several wards); the shapes are single wards."""
     if not {"CNTY_FIPS", "MCD_NAME", "CTV", "WARDID"} <= set(old.columns):
         return {}
+    if old["WARDID"].astype(str).str.fullmatch(r"\d+[A-Z]?").all() and "NAME" not in old.columns and "GEOID" not in old.columns and any(c.startswith(("G12", "G14")) for c in old.columns):
+        return _wisconsin_units_2011(prec, old)
     wards: dict[tuple[str, str, str, int], int] = {}
     for i, (c, m, t, wd) in enumerate(zip(old["CNTY_FIPS"], old["MCD_NAME"], old["CTV"], old["WARDID"])):
         d = re.match(r"\d+", str(wd))
@@ -1137,9 +1314,90 @@ def wisconsin_units(prec: pd.DataFrame, old: gpd.GeoDataFrame) -> dict[int, np.n
     return out
 
 
-def match(df: pd.DataFrame, comp: pd.Series, old: gpd.GeoDataFrame, vcounty: pd.Series, vsig: dict[str, np.ndarray], st: str = "") -> tuple[np.ndarray, dict[str, int], bool, dict[int, tuple[np.ndarray, bool]]]:
+def _name_forms(x: str) -> dict[str, str]:
+    """The ways one precinct's name may be written: its code, its words, its number, its parent precinct."""
+    x = re.sub(r"\s+", " ", re.sub(r"\([^)]*\)", " ", str(x).upper().replace("PRECINCT", " "))).strip()
+    x = re.sub(r"^(SO|NO)\.? (?=[A-Z]{3})", lambda d: "SOUTH " if d.group(1) == "SO" else "NORTH ", x)
+    code = re.match(r"([A-Z]{0,3}\d+[A-Z]?(?:-\d*[A-Z]*\d*[A-Z]?)?)\b", x)
+    c = "-".join(q.lstrip("0") for q in code.group(1).strip("-").split("-")) if code else ""
+    words = re.sub(r"[^A-Z]", "", re.sub(r"\b\d+[A-Z]?\b", " ", x))
+    tail = re.search(r"(\d+)\D*$", x)
+    letter = re.fullmatch(r"(\d+)([A-F])", c)
+    seq = re.sub(r"^\d+[A-Z]?(?:-\d+[A-Z]?)?\s+(?:-\s*)?", "", x)
+    return {"full": re.sub(r"[^A-Z0-9]", "", x), "code": c, "seq": re.sub(r"[^A-Z0-9]", "", seq) if re.search(r"[A-Z]{3}", seq) else "",
+            "words": words if len(words) > 3 else "", "tail": tail.group(1).lstrip("0") if tail else "", "tail3": tail.group(1)[-3:].lstrip("0") if tail and len(tail.group(1)) > 3 else "",
+            "hundreds": tail.group(1)[:-2].lstrip("0") if tail and len(tail.group(1)) >= 5 and tail.group(1).endswith("00") else "",
+            "lettered": str(int(letter.group(1)) * 100 + ord(letter.group(2)) - 64) if letter else "",
+            "parent": re.sub(r"(?<=\d)[A-Z]$|(?<=\d[A-Z])\d$|(?<=\d)-\d$", "", c) if c else ""}
+
+
+def county_names(prec: pd.DataFrame, old: gpd.GeoDataFrame, vc: np.ndarray, out: np.ndarray, multi: dict, src: np.ndarray, ref: np.ndarray) -> int:
+    """2012-2015 lines on the 2016 shapes that the statewide name rules left over, county by county (2026-12-20): each
+    county has its own way of writing a precinct ("001 HARBINS A" for "HARBINS A", "100200" for "1002"). Of the pairs
+    of name forms, the one that places most votes is taken, provided the paired precincts look like themselves four
+    years later: `src` and `ref` are (D, R) votes, and across the pairs either the margin or the size must correlate.
+    A renumbered county fails that and stays spread over the county. Returns the number of lines placed."""
+    cols = [c for c in old.columns if c not in ("geometry", "oid") and old[c].dtype == object and not re.match(r"^[GRSPC]\d\d[A-Z]{3}", c.upper())]
+    vol, rv = src.sum(axis=1), ref.sum(axis=1)
+    mar = lambda a: (a[:, 0] - a[:, 1]) / np.maximum(a.sum(axis=1), 1)  # noqa: E731
+    ms, mr = mar(src.astype(float)), mar(ref.astype(float))
+    placed = 0
+    pseudo = np.array([bool(PSEUDO.search(fold(x))) or not str(x).strip() for x in prec["precinct"]])
+    sforms = [_name_forms(x) for x in prec["precinct"]]
+    pc = prec["county"].to_numpy()
+    # whose 2016 votes are nearly one per ballot: a coarse reality check, not a fingerprint
+    for cty in sorted(set(pc)):
+        vi = np.flatnonzero(vc == cty)
+        if not len(vi):
+            continue
+        hforms = {c: {int(i): _name_forms(old[c].iat[i]) for i in vi} for c in cols}
+        for _ in range(6):
+            left = [m for m in np.flatnonzero((out < 0) & (pc == cty)) if not pseudo[m] and vol[m] > 0]
+            if not left:
+                break
+            taken = set(out[out >= 0].tolist())
+            best: tuple[float, list] = (0.0, [])
+            for sf in ("full", "seq", "words", "code", "tail", "hundreds", "lettered", "tail3", "parent"):
+                sk: dict[str, list[int]] = defaultdict(list)
+                for m in left:
+                    if sforms[m][sf]:
+                        sk[sforms[m][sf]].append(m)
+                for c in cols:
+                    for hf in ("full", "seq", "words", "code", "tail", "tail3", "parent"):
+                        hk: dict[str, list[int]] = defaultdict(list)
+                        for i in vi:
+                            k = hforms[c][int(i)][hf]
+                            if k:
+                                hk[k].append(int(i))
+                        many = sf == "parent" and hf in ("full", "code", "tail")  # "1-2A" and "1-2B" are both in "1-2"
+                        pairs = [(m, hk[k][0]) for k, g in sk.items() if len(hk.get(k, [])) == 1 and (many or (len(g) == 1 and hk[k][0] not in taken)) for m in g]
+                        got = float(sum(vol[m] for m, _v in pairs))
+                        if got <= best[0]:
+                            continue
+                        a, b = np.array([m for m, _ in pairs]), np.array([v for _, v in pairs])
+                        strong = sf in ("full", "seq", "words") and hf in ("full", "seq", "words")
+                        ok = rv[b] > 0
+                        if ok.sum() >= 6:
+                            corr = lambda x, y: float(np.corrcoef(x, y)[0, 1]) if x.std() > 0 and y.std() > 0 else 0.0  # noqa: E731
+                            cm, cs = corr(ms[a[ok]], mr[b[ok]]), corr(np.log(vol[a[ok]] + 1), np.log(rv[b[ok]] + 1))
+                            if max(cm, 0 if many else cs) < (0.3 if strong else 0.6):
+                                continue
+                        elif not strong and not many and len(pairs) < 0.7 * max(len(left), len([i for i in vi if int(i) not in taken])):
+                            continue
+                        best = (got, pairs)
+            if not best[1]:
+                break
+            for m, v in best[1]:
+                out[m] = v
+                multi.pop(int(m), None)
+            placed += len(best[1])
+    return placed
+
+
+def match(df: pd.DataFrame, comp: pd.Series, old: gpd.GeoDataFrame, vcounty: pd.Series, vsig: dict[str, np.ndarray], st: str = "", ref2016: np.ndarray | None = None) -> tuple[np.ndarray, dict[str, int], bool, dict[int, tuple[np.ndarray, bool]]]:
     """MEDSL precinct (mk) → VEST precinct (oid) or -1; plus mk → (several oids, exact?) for one-to-many cases."""
     prec = df.drop_duplicates("mk").set_index("mk")[["county", "jurisdiction", "precinct"]].sort_index()
+    prec.loc[prec["precinct"].str.fullmatch(r"COUNTY (?:FLOATING|TOTAL)|COUNTYWIDE.*"), "precinct"] = ""  # county lines never pair by name
     nm = len(prec)
     use_county = prec["county"].isin(set(vcounty)).mean() > 0.8
     mcounty = prec["county"].to_numpy() if use_county else np.array([""] * nm)
@@ -1159,8 +1417,11 @@ def match(df: pd.DataFrame, comp: pd.Series, old: gpd.GeoDataFrame, vcounty: pd.
     stats = {"fingerprint": 0, "name": 0, "fuzzy": 0, "near": 0, "units": 0, "place": 0}
     multi: dict[int, tuple[np.ndarray, bool]] = {}
     if st == "WI":
+        shared = "WARDID" in old.columns and old.shape[1] < 15 and vsig != {} and any(c.startswith(("G12", "G14")) for c in old.columns)
         for mk, oids in wisconsin_units(prec, old).items():
-            free = oids[~taken[oids]]
+            # 2012 holds two elections (the June recall and November) whose units group the wards differently, so a ward
+            # may belong to one unit of each (2026-12-20)
+            free = oids if shared else oids[~taken[oids]]
             if len(free) == 1 and len(oids) == 1:
                 out[mk] = free[0]
                 taken[free[0]] = True
@@ -1329,10 +1590,16 @@ def match(df: pd.DataFrame, comp: pd.Series, old: gpd.GeoDataFrame, vcounty: pd.
         u = np.array(sorted(set(oids)))
         if 2 <= len(u) < 0.6 * size.get(cty, 1) or (len(u) == 1 and size.get(cty, 1) > 3):
             by_cty[cty].append((words, u))
+    own_name: dict[str, frozenset[str]] = {}
+    if ref2016 is not None:
+        with open(ROOT / "data" / "county_template.csv", newline="") as fh:
+            own_name = {r_["county_id"].zfill(5): tokens(re.sub(r"(?i) (county|parish)$", "", r_["county_name"]))[0] for r_ in csv.DictReader(fh)}
     for m in np.flatnonzero(out < 0):
         if m in multi:
             continue
         wj, wp = mtok["jurisdiction"][m][0], mtok["precinct"][m][0]
+        if ref2016 is not None and wj and wj == own_name.get(mcounty[m]):
+            wj = frozenset()  # the county's own name is no town: Peoria County's rural lines are not the city of Peoria's (2026-12-20)
         best, tie = None, False
         for words, u in by_cty.get(mcounty[m], []):
             if words == wj or words <= wp or (wj and words <= (wj | wp) and words & wj):
@@ -1343,6 +1610,35 @@ def match(df: pd.DataFrame, comp: pd.Series, old: gpd.GeoDataFrame, vcounty: pd.
         if best is not None and not tie:
             multi[int(m)] = (best[1], False)
             stats["place"] += 1
+    if ref2016 is not None and use_county:
+        top = next((o for o in ("PRES", "GOV", "USS", "USH") if (df["office"] == o).any()), None)
+        src = np.zeros((nm, 2))
+        c = comp[df.index]
+        for j in (0, 1):
+            g = df[(df["office"] == top) & (c == j)].groupby("mk")["votes"].sum()
+            src[g.index.to_numpy(), j] = g.to_numpy()
+        # A place match must fit: the lines sent to a town (with those its precincts hold by name) may not bring more than
+        # twice the votes the town's size explains (Columbus 2012: 335 lines onto four precincts called "Columbus City").
+        vol, big = src.sum(axis=1), ref2016.sum(axis=1).astype(float)
+        cv, cw = defaultdict(float), defaultdict(float)
+        for m in range(nm):
+            cv[mcounty[m]] += vol[m]
+        for i in range(len(old)):
+            cw[vc[i]] += big[i]
+        held = np.zeros(len(old))
+        np.add.at(held, out[out >= 0], vol[out >= 0])
+        groups: dict[tuple, list[int]] = defaultdict(list)
+        for m, (oids, exact) in multi.items():
+            if not exact:
+                groups[tuple(int(i) for i in oids)].append(m)
+        for oids, ms in groups.items():
+            c = mcounty[ms[0]]
+            room = 2 * big[list(oids)].sum() * (cv[c] / cw[c] if cw[c] else 0.0) - held[list(oids)].sum()
+            if vol[ms].sum() > max(room, 100):
+                for m in ms:
+                    multi.pop(m)
+                stats["place"] -= len(ms)
+        stats["county"] = county_names(prec, old, vc, out, multi, src, ref2016)
     return out, stats, use_county, multi
 
 
@@ -1415,7 +1711,8 @@ def geo_districts(st: str, year: int, office: str, old, by_name: bool) -> np.nda
     """Each source precinct's district key on that year's map (legislature or U.S. House), or None (no usable map)."""
     if office == "USH":
         # Congressional maps by election year: 115th (2016), 116th (2018; 2020 as revised, "pre2022"), 118th, 119th.
-        name = {2016: "2016", 2018: "2018", 2020: "pre2022", 2022: "2022", 2024: "2024", 2026: "2026"}.get(year)
+        # 2012 and 2014 share the 114th Congress map (2026-12-20).
+        name = {2012: "2012", 2014: "2012", 2016: "2016", 2018: "2018", 2020: "pre2022", 2022: "2022", 2024: "2024", 2026: "2026"}.get(year)
         path = ROOT / "public" / f"congressional-districts-{name}.json" if name else None
         if not path or not path.exists():
             return None
@@ -1473,12 +1770,62 @@ def party_weights_2024(st: str, n: int) -> np.ndarray | None:
         return None
     return np.array(top, dtype=float).T
 
+def share_with_blank_neighbours(arr, dvotes, dv3, old, vc, vweight, pweight, geo) -> int:
+    """Precincts divided between the election and the shapes' year (2012-2015 on the 2016 shapes, 2026-12-20): the old
+    precinct's line finds one of the parts, the other is blank. A blank precinct takes its part of a touching precinct
+    of the same county (and seat) when that one holds clearly more votes than its own size explains: at least half of what
+    the blank one is short of. Each side is divided by the two precincts' own D and R votes in the shapes' year."""
+    geoms = old.geometry.make_valid().to_crs(5070) if old.crs is not None else old.geometry.make_valid()
+    tree = geoms.sindex
+    pw = pweight if pweight is not None else np.vstack([vweight] * 3).astype(float)
+    county_votes: dict[str, float] = defaultdict(float)
+    county_weight: dict[str, float] = defaultdict(float)
+    tot = arr.sum(axis=0)
+    for i, c in enumerate(vc):
+        if geo is None or tot[i] > 0:  # a seat that was not up casts no votes: its size is no part of the rate
+            county_votes[c] += tot[i]
+            county_weight[c] += vweight[i]
+    done, near = 0, {}
+    for _ in range(4):
+        moved = 0
+        for b in sorted(np.flatnonzero((tot < 0.5) & (vweight > 0)), key=lambda i: -vweight[i]):
+            rate = county_votes[vc[b]] / county_weight[vc[b]] if county_weight[vc[b]] else 0.0
+            need = vweight[b] * rate
+            if need < 1:
+                continue
+            if b not in near:
+                near[b] = [int(i) for i in tree.query(geoms.iloc[b].buffer(25), predicate="intersects") if i != b and vc[i] == vc[b]]
+            cands = [(tot[d] - vweight[d] * rate, d) for d in near[b] if tot[d] >= 1 and (geo is None or geo[d] == geo[b])]
+            if not cands:
+                continue
+            extra, d = max(cands)
+            if extra < 0.5 * need:
+                continue
+            for c in range(3):
+                both = pw[c][b] + pw[c][d]
+                f = pw[c][b] / both if both > 0 else vweight[b] / (vweight[b] + vweight[d])
+                arr[c, b] += arr[c, d] * f
+                arr[c, d] *= 1 - f
+                for a3 in dv3.values():
+                    a3[c, b] += a3[c, d] * f
+                    a3[c, d] *= 1 - f
+            for dname, a3 in dv3.items():
+                dvotes[dname][b], dvotes[dname][d] = a3[:, b].sum(), a3[:, d].sum()
+            tot[b], tot[d] = arr[:, b].sum(), arr[:, d].sum()
+            moved += 1
+        done += moved
+        if not moved:
+            break
+    return done
+
+
 def build_state(st: str, year: int, truth: dict) -> str:
     have = (RAW / "medsl" / str(year) / "by_state" / (f"{st}.{VARIANT}.parquet" if VARIANT not in ("", "mix") else f"{st}.parquet")).exists()
     if st == "CA":
         return "CA: built by build_results_swdb.py (results with that election's own precinct shapes)"
+    ref2016 = None  # that precinct's 2016 (D, R), when an earlier year is placed on the 2016 shapes
     # No shapes for that year (2022 on), or none for this state (Kentucky 2018, New Jersey 2019): by name onto the 2024 precincts.
-    if year in NO_SHAPES or V.vest_layer(st, year) is None:
+    if year in NO_SHAPES or (V.vest_layer(st, year) is None and (st, year) not in V.SHAPES_2016):
         af = anchor_frame(st) if have else None
         if af is None:
             return f"{st}: missing inputs"
@@ -1502,17 +1849,32 @@ def build_state(st: str, year: int, truth: dict) -> str:
             return f"{st}: no blocks"
         rows, cols_idx, w, split, first, n = xw
         vcounty = county_of(old, st)
-        vsig, vweight = vest_signature(old, year)
+        on_2016 = (st, year) in V.SHAPES_2016
+        vsig, vweight = vest_signature(old, 2016 if on_2016 else year)
         wanted = DISTRICT_OFFICES
+        if (st, year) in PRES_BY_NAME and (VARIANT == "official" or on_2016):
+            wanted = ["PRES"] + wanted  # the 2012 president from the state's own file, on that year's shapes (2026-12-20)
+        if (st, year) in V.MGGG_SHAPES or on_2016 or (VARIANT == "official" and (st, year) == ("FL", 2012)):  # Florida 2012: the Division of Elections' own Senate count, on VEST's 2012 shapes
+            wanted = ["USS", "USSS", "GOV"] + wanted
         by_name = False
         top = next((vsig[o] for o in ("PRES", "USS", "GOV", "USS_S") if o in vsig), None)
         pweight = None if top is None else np.vstack([top[:, 0], top[:, 1], np.clip(vweight - top[:, 0] - top[:, 1], 0, None)]).astype(float)
+        if on_2016:
+            ref2016 = top[:, :2]
+            vsig = {}  # another election's votes: a weight for spreading, never a fingerprint to match on
     if ONLY:
         wanted = [o for o in wanted if o in ONLY]
     src_label = f"heda-{year}" if VARIANT == "heda" else f"{st.lower()}-official-{year}" if VARIANT == "official" else f"openelections-{year}" if VARIANT == "oe" else f"medsl-{year}+{SECOND.get((st, year), f'openelections-{year}')}" if VARIANT == "mix" else SRC.get((st, year), f"medsl-{year}" if year >= 2016 else f"openelections-{year}")
     nold = len(old)
     comp = slot_table(df)
-    mk2oid, stats, use_county, multi = match(df, comp, old, vcounty, vsig, st)
+    # A county-level line ("COUNTY FLOATING", a certified county total) is not a place: it must not pair with a precinct
+    # by name nor stay inside a town named like its county (2026-12-20: Illinois, Missouri, New York and South Carolina
+    # county figures had been kept inside the town or precinct that shares the county's name).
+    flo = df["precinct"].str.fullmatch(r"COUNTY (?:FLOATING|TOTAL)|COUNTYWIDE.*")
+    if flo.any():
+        df.loc[flo, "jurisdiction"] = ""
+        df["mk"] = df.groupby(["county", "jurisdiction", "precinct"], sort=False).ngroup()
+    mk2oid, stats, use_county, multi = match(df, comp, old, vcounty, vsig, st, ref2016)
     df["oid"] = mk2oid[df["mk"].to_numpy()]
     df["comp"] = comp
     vc = vcounty.to_numpy() if use_county else np.array([""] * nold)
@@ -1610,6 +1972,16 @@ def build_state(st: str, year: int, truth: dict) -> str:
         has_multi = u["mk"].isin(multi.keys())
         geo = geo_districts(st, year, office, old, by_name)
         geo_keys = set(geo) if geo is not None else set()
+        # Which precincts this contest's own lines reached. A county may write its precincts one way for one contest and
+        # another way for the next (Wichita 2014), and a precinct matched only by another contest's lines still needs its
+        # share of this one's unmatched votes (2026-12-20: whole towns were blank). 2012-2015 only, so that later years
+        # rebuild as they were; for a district office only where the map says which seat each precinct is in.
+        reached = matched_oids
+        if year <= 2015 and (office not in DISTRICT_OFFICES or (geo is not None and not by_name)):
+            reached = np.zeros(nold, dtype=bool)
+            reached[m["oid"].to_numpy()] = True
+            for mk_ in set(u.loc[has_multi, "mk"]):
+                reached[multi[mk_][0]] = True
 
         def in_seat(target: np.ndarray, district: str) -> np.ndarray:
             """The targets inside the seat as drawn that year (all of them where the map cannot say)."""
@@ -1623,7 +1995,14 @@ def build_state(st: str, year: int, truth: dict) -> str:
         # One line, several shapes: a Wisconsin reporting unit (exact), or a line that names a town (local).
         for (mk, district), g in u[has_multi].groupby(["mk", "district"]):
             target, exact = multi[mk]
-            if not exact and district in known_mask:
+            if not exact and year <= 2015 and (office not in DISTRICT_OFFICES or (geo is not None and not by_name and seat_key(district) in geo_keys)):
+                # the town's precincts that a line of their own already filled are not where its other lines belong
+                target = in_seat(target, district)
+                own = known_mask.get(district)
+                rest = target[~own[target]] if own is not None else target
+                if len(rest) and vweight[rest].sum() > 0:
+                    target = rest
+            elif not exact and district in known_mask:
                 inside = target[known_mask[district][target]]
                 if len(inside):
                     target = inside
@@ -1640,17 +2019,19 @@ def build_state(st: str, year: int, truth: dict) -> str:
         for (county, juris, district, pseudo), g in u[~has_multi].groupby(["county", "jurisdiction", "district", "pseudo"]):
             pool = by_county.get(county, np.arange(nold))
             known = pool[known_mask[district][pool]] if district in known_mask else pool[:0]
-            free = pool[~matched_oids[pool]]
+            free = pool[~reached[pool]]
             local = juris_oids.get((county, juris))
             if pseudo and local is not None and len(known):
                 inside = known[np.isin(known, local)]
                 if len(inside):
                     known = inside
+            if year <= 2015 and pseudo and len(known) and vweight[known].sum() < 0.5 * vweight[pool].sum() and geo is None:
+                known = pool  # a county total or absentee line where few precincts were matched belongs to the whole county
             if geo is not None and seat_key(district) in geo_keys:
                 # Keep the spread inside the seat as drawn that year: the seat's own precincts in the county,
                 # preferring those no line matched; else its known ones; else the seat statewide.
                 seat_pool = pool[geo[pool] == seat_key(district)]
-                seat_free = seat_pool[~matched_oids[seat_pool]]
+                seat_free = seat_pool[~reached[seat_pool]]
                 seat_known = seat_pool[known_mask[district][seat_pool]] if district in known_mask else seat_pool[:0]
                 target = seat_free if (not pseudo and len(seat_free)) else seat_known if len(seat_known) else seat_pool
                 if not len(target):
@@ -1661,6 +2042,10 @@ def build_state(st: str, year: int, truth: dict) -> str:
                 if not len(target):
                     target = known if len(known) else (pool if len(pool) else np.arange(nold))
             spread(target, g, district)
+        if year <= 2015 and not by_name and (office not in DISTRICT_OFFICES or geo is not None):
+            nsplit = share_with_blank_neighbours(arr, dvotes, dv3, old, vc, vweight, pweight, geo if office in DISTRICT_OFFICES else None)
+            if nsplit:
+                print(f"  {st} {year} {office}: {nsplit} blank precincts take their part of a neighbour that holds both precincts' votes")
         parts = []
         for c in range(3):
             acc = np.zeros(n)
@@ -1670,7 +2055,7 @@ def build_state(st: str, year: int, truth: dict) -> str:
         allv, splitv = np.zeros(n), np.zeros(n)
         np.add.at(allv, cols_idx, tot_old[rows] * w)
         np.add.at(splitv, cols_idx, np.where(split, tot_old[rows] * w, 0))
-        if not len(vsig) and len(rows) == n and bool((w == 1).all()):  # no refit here: the estimated part is what was spread rather than matched
+        if by_name and not len(vsig) and len(rows) == n and bool((w == 1).all()):  # no refit here: the estimated part is what was spread rather than matched
             splitv = spread_tot.copy()
         # District label of each 2024 precinct: the district that contributes most of its votes.
         names = sorted(dvotes)
@@ -1707,7 +2092,7 @@ def build_state(st: str, year: int, truth: dict) -> str:
         est[office] = [int(round(100 * s / a)) if a > 0 else 0 for s, a in zip(splitv, allv)]
         total = float(o["votes"].sum())
         sums[office] = {"d": int(parts[0].sum()), "r": int(parts[1].sum()), "o": int(parts[2].sum()), "precincts_with_votes": int(((parts[0] + parts[1] + parts[2]) > 0).sum()),
-                        "src": src_label + ("" if by_name else f"+vest-{year}"), "basis": "slot" if office in SLOT else "party",
+                        "src": src_label + ("" if by_name else f"+{'mggg' if (st, year) in V.MGGG_SHAPES else 'vest'}-{2016 if (st, year) in V.SHAPES_2016 else year}"), "basis": "slot" if office in SLOT else "party",
                         "matched": round((float(m["votes"].sum()) + exact_votes) / total, 4) if total else 0.0, "local": round(local_votes / total, 4) if total else 0.0, "est": round(float(splitv.sum() / allv.sum()), 4) if allv.sum() else 0.0}
         notes.append(f"{office} {sums[office]['matched']:.0%}+{sums[office]['local']:.0%}")
 
@@ -1747,6 +2132,9 @@ def build_state(st: str, year: int, truth: dict) -> str:
 def main() -> None:
     global VARIANT, ONLY
     args = sys.argv[1:]
+    if "--shapes-2016" in args:  # try a state on the 2016 shapes; the adopted ones are in V.SHAPES_2016
+        args.remove("--shapes-2016")
+        V.SHAPES_2016.update((s.upper(), int(args[0])) for s in args[1:] if len(s) == 2)
     for flag in ("--variant", "--only"):
         if flag in args:
             i = args.index(flag)
@@ -1762,6 +2150,15 @@ def main() -> None:
     for st in states:
         try:
             print(build_state(st, year, truth), flush=True)
+            named = V.NOT_ON_2016.get((st, year), set()) & (ONLY or set(DISTRICT_OFFICES))
+            if named and (st, year) in V.SHAPES_2016:  # these offices again, by name onto the 2024 layer
+                keep, ONLY = ONLY, named
+                V.SHAPES_2016.discard((st, year))
+                try:
+                    print(build_state(st, year, truth), flush=True)
+                finally:
+                    ONLY = keep
+                    V.SHAPES_2016.add((st, year))
         except Exception as e:  # keep going; one state's quirk should not stop the run
             import traceback
             print(f"{st}: FAILED {type(e).__name__}: {str(e)[:300]} @ {traceback.extract_tb(e.__traceback__)[-1].lineno}", flush=True)

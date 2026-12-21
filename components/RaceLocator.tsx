@@ -3,9 +3,10 @@
 import { useEffect, useMemo, useState } from "react";
 import { useRouter } from "next/navigation";
 import { feature, merge } from "topojson-client";
-import { geoMercator, geoPath, type GeoPermissibleObjects } from "d3-geo";
+import { geoPath, type GeoPermissibleObjects } from "d3-geo";
 import type { Topology, GeometryCollection } from "topojson-specification";
 import type { Feature, FeatureCollection, Geometry } from "geojson";
+import { stateMercator } from "@/lib/mapProjection";
 import { loadTopo } from "@/lib/useTopology";
 import { startPendingNav } from "@/lib/navPending";
 import { normalizeGeographyWinding, type WindableGeography } from "@/lib/geoWinding";
@@ -101,17 +102,17 @@ export function RaceRail({ items, current, label }: { items: RailItem[]; current
   );
 }
 
-function useFrame(shapes: StateShapes | undefined) {
+function useFrame(shapes: StateShapes | undefined, stateAbbr: string) {
   return useMemo(() => {
     if (!shapes) return null;
     const fc = { type: "FeatureCollection", features: shapes.districts } as GeoPermissibleObjects;
-    const proj = geoMercator().fitExtent([[6, 6], [LW - 6, LH - 6]], fc);
+    const proj = stateMercator(stateAbbr).fitExtent([[6, 6], [LW - 6, LH - 6]], fc);
     const path = geoPath(proj);
     // Crop the frame to the state itself, so a wide state (Nebraska, Tennessee) doesn't carry
     // empty bands above and below it.
     const [[x0, y0], [x1, y1]] = path.bounds(fc);
     return { path, viewBox: `${x0 - 4} ${y0 - 4} ${x1 - x0 + 8} ${y1 - y0 + 8}` };
-  }, [shapes]);
+  }, [shapes, stateAbbr]);
 }
 
 const Placeholder = () => <div className="w-full aspect-[4/3] rounded" style={{ background: "var(--app-tab-bg)" }} />;
@@ -120,7 +121,7 @@ const Placeholder = () => <div className="w-full aspect-[4/3] rounded" style={{ 
 export function DistrictLocatorMap({ stateAbbr, districts, current, note }: { stateAbbr: string; districts: SwitcherDistrict[]; current: string; note: string }) {
   const go = useGo(current);
   const shapes = useShapes(stateAbbr);
-  const geo = useFrame(shapes);
+  const geo = useFrame(shapes, stateAbbr);
   const [hover, setHover] = useState<string | null>(null);
   const byGeoid = useMemo(() => new Map(districts.map((d) => [d.geoid, d])), [districts]);
   if (shapes === undefined) return <Placeholder />;
@@ -168,10 +169,10 @@ type MiniFrame = { viewBox: string; outline: string; districts: Map<string, { d:
 const miniFrames = new WeakMap<NonNullable<StateShapes>, MiniFrame>();
 
 // One projection per state for every row's mini locator, so a 52-row list projects once.
-function miniFrame(shapes: NonNullable<StateShapes>): MiniFrame {
+function miniFrame(shapes: NonNullable<StateShapes>, stateAbbr: string): MiniFrame {
   let f = miniFrames.get(shapes);
   if (!f) {
-    const proj = geoMercator().fitExtent([[2, 2], [98, 98]], shapes.outline as GeoPermissibleObjects);
+    const proj = stateMercator(stateAbbr).fitExtent([[2, 2], [98, 98]], shapes.outline as GeoPermissibleObjects);
     const path = geoPath(proj);
     const [[x0, y0], [x1, y1]] = path.bounds(shapes.outline as GeoPermissibleObjects);
     const districts = new Map<string, { d: string; tiny: boolean; cx: number; cy: number }>();
@@ -190,7 +191,7 @@ function miniFrame(shapes: NonNullable<StateShapes>): MiniFrame {
 export function MiniDistrictLocator({ stateAbbr, geoid, fill, size = 36 }: { stateAbbr: string; geoid: string; fill: string; size?: number }) {
   const shapes = useShapes(stateAbbr);
   if (!shapes) return <span className="block shrink-0" style={{ width: size, height: size }} />;
-  const f = miniFrame(shapes);
+  const f = miniFrame(shapes, stateAbbr);
   const d = f.districts.get(geoid);
   return (
     <svg viewBox={f.viewBox} width={size} height={size} className="block shrink-0" aria-hidden="true">
@@ -204,7 +205,7 @@ export function MiniDistrictLocator({ stateAbbr, geoid, fill, size = 36 }: { sta
 /** The state's outline in one fill (its race's rating color) — the statewide pages' locator. */
 export function StateLocatorMap({ stateAbbr, fill, label }: { stateAbbr: string; fill: string; label: string }) {
   const shapes = useShapes(stateAbbr);
-  const geo = useFrame(shapes);
+  const geo = useFrame(shapes, stateAbbr);
   if (shapes === undefined) return <Placeholder />;
   if (!shapes || !geo) return null;
   return (

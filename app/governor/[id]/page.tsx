@@ -1,13 +1,14 @@
+import { swingMargin } from "@/lib/rowMargin";
 import Link from "next/link";
-import { candidatePageHref } from "@/lib/candidatePages";
 import { governorData, governorNoElection, NoElectionEntry, electionYear, type PastResult } from "@/data/forecastData";
-import { getRatingColors } from "@/lib/colorScale";
-import RaceHero from "@/components/RaceHero";
+import { projectedMarginColor } from "@/lib/colorScale";
+import ForecastLine from "@/components/ForecastLine";
+import SeatHeader, { lastElection } from "@/components/SeatHeader";
 import { RaceRail, type RailItem } from "@/components/RaceLocator";
 import { getNationalMargin } from "@/lib/statewideMargins";
 import { notFound } from "next/navigation";
 import { candidatePhoto } from "@/lib/candidatePhotos";
-import { AboutRaceCard, incumbentFact, StateDemographicsSubsection, CandidatesLedgerSection, CurrentIncumbentLedgerRow, LedgerSectionHead, PastElectionResultsSection, type DetailPastResult } from "@/components/RaceDetailSections";
+import { AboutRaceCard, StateDemographicsSubsection, CandidatesLedgerSection, LedgerSectionHead, PastElectionResultsSection, type DetailPastResult } from "@/components/RaceDetailSections";
 import PastElectionCountyMap from "@/components/PastElectionCountyMap";
 import ProjectedVoteSection, { ProjectedVoteFootnote, withProjectedVotes } from "@/components/ProjectedVoteSection";
 import ElectionResultSection, { ElectionResultFootnote, ElectionResultSplit, electionResultMeta, raceMapProps } from "@/components/ElectionResultSection";
@@ -15,11 +16,11 @@ import PastElectionMapPanel from "@/components/PastElectionMapPanel";
 import { raceResult2026 } from "@/lib/raceResults2026";
 import SeatVoteHistoryChart from "@/components/SeatVoteHistoryChart";
 import VoteHistoryTabbedSection from "@/components/VoteHistoryTabbedSection";
+import RaceTurnoutGraph from "@/components/RaceTurnoutGraph";
 import { forecastRace, raceCard, projectRaceResults, projectedCountyMapEntries } from "@/lib/final2026";
-import { pastElectionHref, seatResults, seatSwingBaseline } from "@/lib/pastElections";
-import { PAGE_CONTAINER, heroTint } from "@/lib/pageLayout";
+import { pastElectionHref, raceTurnout, seatResults, seatSwingBaseline } from "@/lib/pastElections";
+import { PAGE_CONTAINER } from "@/lib/pageLayout";
 import FinalForecastSections from "@/components/FinalForecastSections";
-import { StatePill, OfficePill, HeldPill, PILL } from "@/components/RaceHeroPills";
 
 
 // abbr is the state's two letters; each row links to its /governor/[id]/[year] page when one exists.
@@ -29,7 +30,7 @@ function enrichGovResults(pastResults: PastResult[] | undefined, abbr: string): 
   return sorted.map((res, i) => {
     const nationalMargin = getNationalMargin("Governor", res.year);
     const swing = i > 0
-      ? parseFloat(((sorted[i - 1].demPct - sorted[i - 1].repPct) - (res.demPct - res.repPct)).toFixed(1))
+      ? parseFloat((swingMargin(res) - swingMargin(sorted[i - 1])).toFixed(1))
       : null;
     return {
       ...res,
@@ -66,62 +67,41 @@ function partyAccent(party: "D" | "R" | "I") {
 }
 
 function NoElectionPage({ entry }: { entry: NoElectionEntry }) {
-  const termStarted = entry.termLength ? String(entry.nextElection - entry.termLength) : "TBD";
   const enrichedPastResults = enrichGovResults(entry.pastResults, entry.abbr);
-  const accentColor = partyAccent(entry.party);
 
   return (
     <div className="min-h-screen" style={{ background: "var(--app-bg)", color: "var(--app-text-primary)" }}>
 
-      {/* Hero */}
-      <div
-        style={{
-          background: heroTint(accentColor),
-          minHeight: "300px",
+      <SeatHeader
+        office="governor"
+        state={entry.state}
+        abbr={entry.abbr}
+        tint={partyAccent(entry.party)}
+        rail={<StateRail abbr={entry.abbr} />}
+        demographics={<StateDemographicsSubsection abbr={entry.abbr} />}
+        info={{
+          incumbent: entry.incumbent,
+          party: entry.party,
+          photo: candidatePhoto(entry.incumbent, entry.state),
+          last: lastElection(entry.pastResults),
+          nextElection: entry.nextElection,
+          extra: termFact(entry.termLength),
         }}
-      >
-        <div className={`${PAGE_CONTAINER} pt-6 pb-8 sm:pb-10`}>
-
-          <div className="flex flex-row items-start justify-between gap-4 sm:gap-6">
-            <div className="min-w-0">
-              <div className="flex items-center gap-2 flex-wrap">
-                <StatePill name={entry.state} abbr={entry.abbr} />
-                <OfficePill office="governor" />
-                <HeldPill party={entry.party} />
-              </div>
-              <h1
-                className="mt-2"
-                style={{ fontFamily: "var(--font-serif)", fontSize: "clamp(2.25rem, 6.5vw, 4.75rem)", fontWeight: 700, lineHeight: 0.95, letterSpacing: "-0.02em", textWrap: "balance", color: "var(--app-text-primary)" }}
-              >
-                {entry.state} Governor
-              </h1>
-              <div className="mt-3 text-sm" style={{ color: "var(--app-text-muted)" }}>Gubernatorial Office · No Election This Cycle</div>
-              <div className="mt-4 text-sm" style={{ color: "var(--app-text-muted)" }}>
-                Not on the ballot in {electionYear} — next election scheduled for <strong style={{ color: "var(--app-text-primary)" }}>{entry.nextElection}</strong>.
-              </div>
-            </div>
-
-            <CurrentIncumbentLedgerRow incumbentName={entry.incumbent} state={entry.state} party={entry.party} photo={candidatePhoto(entry.incumbent, entry.state)} compact />
-          </div>
-        </div>
-      </div>
+      />
 
       <main className={`${PAGE_CONTAINER} pb-10`}>
         <div className="flex flex-col gap-8">
           <section>
-            <LedgerSectionHead label="About this Seat" />
             <AboutRaceCard
               bare
               title="About this Seat"
               description={entry.raceDesc ?? `[Placeholder — overview of the ${entry.state} governorship, its powers, the incumbent's background, key issues, and political context to be filled in.]`}
-              items={[
-                incumbentFact(entry.incumbent, entry.party, candidatePageHref(entry.incumbent, entry.state)),
-                { label: "Elected", value: termStarted },
-                { label: "Next Election", value: String(entry.nextElection) },
-              ]}
-            >
-              <StateDemographicsSubsection abbr={entry.abbr} />
-            </AboutRaceCard>
+              items={[]}
+            />
+          </section>
+
+          <section className="empty:hidden">
+            <RaceTurnoutGraph data={raceTurnout("governor", entry.abbr, enrichedPastResults)} name={`${entry.state} governor`} />
           </section>
 
           <section>
@@ -158,10 +138,19 @@ function NoElectionPage({ entry }: { entry: NoElectionEntry }) {
   );
 }
 
-/** Every 2026 governor's race, alphabetical, for the header's race switcher. */
-const GOVERNOR_RAIL: RailItem[] = governorData
-  .map((r) => ({ value: r.id.toLowerCase(), label: r.name, href: `/governor/${r.id.toLowerCase()}` }))
+/** Every state, alphabetical, for the header's state switcher. */
+const GOVERNOR_RAIL: RailItem[] = [
+  ...governorData.map((r) => ({ abbr: r.id, label: r.name })),
+  ...governorNoElection.map((e) => ({ abbr: e.abbr, label: e.state })),
+]
+  .map(({ abbr, label }) => ({ value: abbr.toUpperCase(), label, href: `/governor/${abbr.toLowerCase()}` }))
   .sort((a, b) => a.label.localeCompare(b.label));
+
+function StateRail({ abbr }: { abbr: string }) {
+  return <RaceRail items={GOVERNOR_RAIL} current={abbr.toUpperCase()} label="Choose a state's governor" />;
+}
+
+const termFact = (years: number | undefined) => (years == null ? null : { label: "Term length", value: `${years} years` });
 
 export default async function GovernorPage({ params }: { params: Promise<{ id: string }> }) {
   const { id } = await params;
@@ -190,13 +179,12 @@ export default async function GovernorPage({ params }: { params: Promise<{ id: s
   // The race's permanent results page (lib/pastElections.ts), once it is called.
   const resultsHref2026 = pastElectionHref("governor", id, 2026);
   const forecastRating = forecast.rating; // Safe for a decided (same-party or uncontested) race, whatever the margin
-  const { bg, text } = getRatingColors(forecastRating);
   // Headline shares are the projected vote's (shares of all votes, others set aside), except in a
   // same-party contest, where the projection makes no split between the two nominees.
   const useProjectedShares = countyProjection != null && !countyProjection.contest.startsWith("same-party");
   const demVoteShare = useProjectedShares ? countyProjection.shares.dem : parseFloat(((100 - projectedMargin) / 2).toFixed(1));
   const repVoteShare = useProjectedShares ? countyProjection.shares.rep : parseFloat(((100 + projectedMargin) / 2).toFixed(1));
-  const currentGovernorName = race.seatHolder ?? incumbent?.name ?? "TBD";
+  const currentGovernorName = race.seatHolder ?? incumbent?.name ?? null;
   const currentGovernorParty = incumbent?.party ?? race.seatParty ?? null;
   const enrichedPastResults = enrichGovResults(seatResults("governor", race.id) ?? race.pastResults, race.id); // 2026 included once called
 
@@ -208,23 +196,21 @@ export default async function GovernorPage({ params }: { params: Promise<{ id: s
   return (
     <div className="min-h-screen" style={{ background: "var(--app-bg)", color: "var(--app-text-primary)" }}>
 
-      <RaceHero
-        pills={<>
-          <StatePill name={race.name} abbr={id} />
-          <OfficePill office="governor" />
-          <span className={PILL} style={{ background: bg, color: text }}>
-            {forecastRating}
-          </span>
-          <HeldPill party={currentGovernorParty} />
-        </>}
-        nav={<RaceRail items={GOVERNOR_RAIL} current={race.id.toLowerCase()} label="Choose a governor's race" />}
-        fitTitle={{ chars: `${race.name} Governor`.length, emPerChar: 0.62, reservePx: 0 }}
-        title={<>{race.name} Governor</>}
-        projectedMargin={projectedMargin}
-        pollMargin={pollMargin}
-        marketDemProb={marketDemProb}
-        tpl={stateTpl}
-        introBelow
+      <SeatHeader
+        office="governor"
+        state={race.name}
+        abbr={race.id}
+        tint={projectedMarginColor(projectedMargin)}
+        rail={<StateRail abbr={race.id} />}
+        demographics={<StateDemographicsSubsection abbr={race.id} />}
+        info={{
+          incumbent: currentGovernorName,
+          party: currentGovernorParty,
+          photo: currentGovernorName ? candidatePhoto(currentGovernorName, race.state) : null,
+          last: lastElection(seatResults("governor", race.id) ?? race.pastResults, result),
+          nextElection: race.termLength ? Number(electionYear) + race.termLength : null,
+          extra: termFact(race.termLength),
+        }}
       />
 
       <main className={`${PAGE_CONTAINER} pb-10`}>
@@ -234,13 +220,9 @@ export default async function GovernorPage({ params }: { params: Promise<{ id: s
               bare
               title="About this Race"
               description={race.raceDesc ?? "[Placeholder — overview of this gubernatorial race, the powers of the office, key issues, and political context to be filled in.]"}
-              items={[
-                incumbentFact(currentGovernorName, currentGovernorParty, candidatePageHref(currentGovernorName, race.state)),
-                { label: "Term Length", value: "4 years" },
-              ]}
-            >
-              <StateDemographicsSubsection abbr={id} />
-            </AboutRaceCard>
+              items={[]}
+            />
+            <ForecastLine year={Number(electionYear)} rating={forecastRating} projectedMargin={projectedMargin} pollMargin={pollMargin} marketDemProb={marketDemProb} tpl={stateTpl} />
           </section>
 
           <section>
@@ -314,6 +296,10 @@ export default async function GovernorPage({ params }: { params: Promise<{ id: s
 
           {/* The final forecast lives on the race's 2026 results page once it has one; until then, here. */}
           {!resultsHref2026 && <FinalForecastSections office="governor" seatId={race.id} />}
+
+          <section className="empty:hidden">
+            <RaceTurnoutGraph data={raceTurnout("governor", race.id, enrichedPastResults)} name={`${race.name} governor`} />
+          </section>
 
           <section>
             <VoteHistoryTabbedSection

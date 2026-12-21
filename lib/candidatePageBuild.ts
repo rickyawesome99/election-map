@@ -12,7 +12,7 @@ import type { LegProjection, RaceMoney } from "@/components/candidates/StateLegR
 import type { CandidatePagePayload, CandidateResult2026, StatewideRecord } from "@/lib/candidatePagePayload";
 import type { StatewidePerson } from "@/lib/statewideCandidateIndex";
 import { statewideMatches } from "@/lib/statewideCandidatePages";
-import { raceResult2026 } from "@/lib/raceResults2026";
+import { raceResult2026, secondOutside } from "@/lib/raceResults2026";
 import { districtResults2026 } from "@/lib/stateLegResults2026";
 import { legWarForRace } from "@/lib/stateLegWar";
 import type { LegWarSlim } from "@/components/tpl/types";
@@ -84,14 +84,20 @@ function federalResult2026(entry: CandidateHistoryEntry, name: string, opponentS
   const me = res.candidates.find((c) => c.slot === entry.side);
   if (!me || surnameOf(me.name) !== surnameOf(name)) return null;
   const dem = res.candidates.find((c) => c.slot === "dem"), rep = res.candidates.find((c) => c.slot === "rep");
+  const second = res.rcv ? null : secondOutside(res), first = res.candidates[0];
   return {
     contestants: res.candidates.map((c) => ({
       name: c === me ? name : c.name, party: c.party, partyTag: c.party === "I" && c.partyLabel ? c.partyLabel : c.party, votes: c.votes, pct: c.pct,
       winner: res.called && c.winner, self: c === me, incumbent: c === me ? entry.incumbent : undefined,
       slug: c !== me && c.slot && opponentSlug ? opponentSlug : undefined,
     })),
-    demShare: twoParty(dem?.votes ?? 0, rep?.votes ?? 0),
-    margin: res.slotMargin ?? (rep && dem ? rep.pct - dem.pct : null),
+    // The bar is the winner against the runner-up, whoever that was.
+    ...(second
+      ? first.slot === "rep"
+        ? { demShare: twoParty(second.votes, first.votes), barParties: [second.party, first.party] as [string, string] }
+        : { demShare: twoParty(first.votes, second.votes), barParties: [first.party, second.party] as [string, string] }
+      : { demShare: twoParty(dem?.votes ?? 0, rep?.votes ?? 0) }),
+    margin: second?.lead ?? res.slotMargin ?? (rep && dem ? rep.pct - dem.pct : null),
     called: res.called, won: res.called ? me.winner : null, counted: res.countedShare,
   };
 }

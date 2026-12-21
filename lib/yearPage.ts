@@ -94,19 +94,19 @@ function pastRaces(office: RaceOffice, year: number): Race[] {
     return {
       office, state: r.stateAbbr, stateName: r.stateName, label: r.label, geoid, special: r.special,
       winner: vacant ? null : asParty(winnerSide.party), winnerName: winnerSide.name, flipped: !vacant && !!r.flipped,
-      margin: r.unopposed ? null : r.margin, href: r.href, uncontested: r.unopposed, vacant,
+      margin: r.unopposed ? null : r.lead ?? r.margin, href: r.href, uncontested: r.unopposed, vacant,
     };
   });
 }
 
 function snapshotRaces(office: RaceOffice): Race[] {
-  return snapshot().rows.filter((r) => r.prior.office === office).map(({ prior, proj, live }): Race => {
+  return snapshot().rows.filter((r) => r.prior.office === office).map(({ prior, proj, live, second }): Race => {
     const winner = proj.locked && proj.winner ? asParty(proj.winner) : null;
     const winnerSide = winner == null ? null : prior.dem.party === prior.rep.party ? ((proj.currentMargin ?? 0) > 0 ? prior.rep : prior.dem) : prior.rep.party === winner ? prior.rep : prior.dem;
     return {
       office, state: prior.state, stateName: prior.stateName, label: office === "house" ? prior.label : prior.stateName, geoid: office === "house" ? prior.id : undefined, special: prior.special,
       winner, winnerName: winnerSide?.name ?? null, flipped: !!winner && !!prior.seatParty && winner !== prior.seatParty,
-      margin: live && live.total > 0 ? proj.currentMargin : null, href: raceHref(office as Exclude<RaceOffice, "president">, { name: prior.label, id: prior.id }),
+      margin: live && live.total > 0 ? second?.lead ?? proj.currentMargin : null, href: raceHref(office as Exclude<RaceOffice, "president">, { name: prior.label, id: prior.id }),
       // Printed "Unopposed" only with no write-in or other vote counted; counted write-ins show the margin.
       uncontested: prior.forecast.contest.startsWith("uncontested") && !(live && live.total > 0 && proj.currentMargin != null && Math.abs(proj.currentMargin) < 99.95),
     };

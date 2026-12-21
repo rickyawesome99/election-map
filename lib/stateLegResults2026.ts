@@ -5,6 +5,7 @@ import { parseCsv } from "@/lib/turnout";
 import { stateLegDistricts, UNICAMERAL_STATES, type Chamber, type StateLegDistrict } from "@/data/stateLegDistricts";
 import { stateLegCandidates2026 } from "@/data/stateLegCandidates2026";
 import type { StateLegChamberResults, StateLegDistrictResult } from "@/data/stateLegResults";
+import { vacatedParties } from "@/lib/stateLegSpecials2026";
 import { chamberMarginYear, type ChamberMarginYear } from "@/lib/stateLegChamberMargin";
 import { personKey, type AtlasChamberResults2026, type AtlasRace2026, type AtlasResult2026, type AtlasResultCandidate2026, type PartySeats } from "@/lib/stateLegAtlas";
 
@@ -196,6 +197,7 @@ function load(): Loaded {
 
   const byChamber = new Map<string, Map<string, AtlasResult2026>>();
   const blocks = new Map<string, StateLegChamberResults>();
+  const vacant = vacatedParties();
   for (const [ck, g] of grouped) {
     const [abbr, chamber] = ck.split("|") as [string, Chamber];
     const roster = stateLegDistricts[abbr]?.[chamber] ?? [];
@@ -224,7 +226,9 @@ function load(): Loaded {
       // take the major party their own 2026 listing carries, as on the /legislatures board.
       const fieldParty = new Map<string, string>();
       for (const x of stateLegCandidates2026[abbr]?.[chamber]?.[key]?.candidates ?? []) if (x.party === "D" || x.party === "R") fieldParty.set(personKey(x.name), x.party);
-      const held = members ? members.reduce((acc, i) => { acc[seatParty(i.party === "D" || i.party === "R" ? i.party : fieldParty.get(personKey(i.name)) ?? i.party)] += 1; return acc; }, zero()) : null;
+      const vacated = incs.length === 0 && seats === 1 ? vacant.get(`${abbr}-${chamber}-${key}`) : undefined;
+      // An empty seat is held against the party of the member who left it.
+      const held = vacated ? { ...zero(), [vacated]: 1 } : members ? members.reduce((acc, i) => { acc[seatParty(i.party === "D" || i.party === "R" ? i.party : fieldParty.get(personKey(i.name)) ?? i.party)] += 1; return acc; }, zero()) : null;
       const gains = zero();
       if (held) for (const p of ["D", "R", "I"] as const) gains[p] = Math.max(0, winners[p] - held[p]);
       const one = (s: PartySeats) => (["D", "R", "I"] as const).filter((p) => s[p] > 0);

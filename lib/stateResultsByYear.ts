@@ -29,6 +29,10 @@ export type YearRaceCard = {
   href: string | null;
   /** R-positive margin over all votes; null with no votes counted (an unopposed race). */
   margin: number | null;
+  /** Republican less Democrat, where the margin above is the lead over someone else (`second`): what the comparisons read. */
+  partyMargin?: number;
+  /** Who finished second where that is neither slot. */
+  second?: YearCandidate;
   winner: Party | null;
   /** Which slot won, where the parties cannot say (two candidates of one party). */
   winnerSlot?: "dem" | "rep";
@@ -72,18 +76,19 @@ function fromStatewide(seat: StatewideSeat, race: StatewideRace): YearRaceCard {
   const winner = partyOf(r, margin);
   const before = seat.races.filter((x) => x.year < race.year).sort((a, b) => b.year - a.year)[0];
   const contested = !!r.demCandidate && !!r.repCandidate;
+  // An unopposed race with no votes on file has no margin or share to show.
+  const voted = contested || !!r.totalVotes;
   return {
     key: `statewide-${race.raceId}`,
     office: "statewide",
     label: `${seat.label}${race.special ? " special" : ""}`,
     href: statewideHref(seat.seatId, race.year),
-    // An unopposed race with no votes on file has no margin to show.
-    margin: contested || r.totalVotes ? margin : null,
+    margin: voted ? margin : null,
     winner,
     winnerSlot: margin < 0 ? "dem" : "rep",
     flip: !!before && partyOf(before.result, before.result.margin ?? 0) !== winner,
-    dem: r.demCandidate ? { name: r.demCandidate, party: r.demParty ?? "D", pct: r.demPct, incumbent: !!r.demIncumbent } : null,
-    rep: r.repCandidate ? { name: r.repCandidate, party: r.repParty ?? "R", pct: r.repPct, incumbent: !!r.repIncumbent } : null,
+    dem: r.demCandidate ? { name: r.demCandidate, party: r.demParty ?? "D", pct: voted ? r.demPct : null, incumbent: !!r.demIncumbent } : null,
+    rep: r.repCandidate ? { name: r.repCandidate, party: r.repParty ?? "R", pct: voted ? r.repPct : null, incumbent: !!r.repIncumbent } : null,
     swing: null,
   };
 }
@@ -97,7 +102,7 @@ function href2026(row: PostElectionRow): string | null {
 }
 
 function fromRow(row: PostElectionRow, href: string | null): YearRaceCard {
-  const { prior, live, proj, housePrev } = row;
+  const { prior, live, proj, housePrev, second } = row;
   const office = prior.office;
   const counted = !!live && live.total > 0;
   const pct = (v: number) => (counted ? (v / live!.total) * 100 : null);
@@ -109,7 +114,8 @@ function fromRow(row: PostElectionRow, href: string | null): YearRaceCard {
     office,
     label: office === "house" ? prior.label : office === "senate" ? (prior.special ? "Senate special" : "Senate") : office === "president" ? "President" : "Governor",
     href,
-    margin,
+    margin: counted && second ? second.lead : margin,
+    ...(counted && second && margin != null ? { partyMargin: margin, second: { name: second.name, party: second.party, pct: second.pct, incumbent: false } } : {}),
     winner,
     flip: !!winner && !!prior.seatParty && winner !== prior.seatParty,
     dem: cand(prior.dem, live?.dem ?? 0),

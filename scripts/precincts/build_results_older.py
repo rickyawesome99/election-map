@@ -99,7 +99,8 @@ def place(st: str, year: int, old: gpd.GeoDataFrame, contests: dict[str, dict], 
         tot_old = comp.sum(axis=1)
         allv, splitv = np.zeros(n), np.zeros(n)
         np.add.at(allv, cols_idx, tot_old[rows] * w)
-        np.add.at(splitv, cols_idx, np.where(split, tot_old[rows] * w, 0))
+        est_rows = np.asarray(c["est_rows"], dtype=bool)[rows] if c.get("est_rows") is not None else np.zeros(len(rows), dtype=bool)
+        np.add.at(splitv, cols_idx, np.where(split | est_rows, tot_old[rows] * w, 0))
         doc["offices"][office] = [[int(a), int(b), int(c_)] for a, b, c_ in zip(*parts)]
         doc.setdefault("est", {})[office] = [100 if a > 0 else 0 for a in allv] if est_all else [int(round(100 * s / a)) if a > 0 else 0 for s, a in zip(splitv, allv)]
         doc.setdefault("basis", {})[office] = c.get("basis", "slot")
@@ -195,6 +196,7 @@ def tlc(year: int, truth: dict) -> str:
     data = data[data["oid"] >= 0]
     contests: dict[str, dict] = {}
     explained = {}
+    notes_tx: dict = {}
     leg = json.loads((ROOT / "data-entry" / "state-leg-results" / f"TX-{year}.json").read_text())
     held = {"USH": sum(1 for (y, st, _d) in B.house_certified() if y == year and st == "TX"), "SLDU": len(leg["senate"]["districts"]), "SLDL": len(leg["house"]["districts"])}
     for pat, office in TLC_OFFICE:
@@ -220,12 +222,83 @@ def tlc(year: int, truth: dict) -> str:
                 better = per.to_numpy() > top[per.index.to_numpy()]
                 dist[per.index.to_numpy()[better]] = d
                 top[per.index.to_numpy()[better]] = per.to_numpy()[better]
-        contests[office] = {"comp": comp, "basis": "party" if office in ("SLDU", "SLDL") else "slot", "dist": dist if office in ("USH", "SLDU", "SLDL") else None}
-        absent = held.get(office, 0) - sub["dist"].nunique()
+        est_rows = np.zeros(len(old), dtype=bool)
+        filled = 0
+        if office in ("USH", "SLDU", "SLDL"):
+            filled = tlc_fill(year, office, old, data, set(sub["dist"]), comp, dist, est_rows)
+        contests[office] = {"comp": comp, "basis": "party" if office in ("SLDU", "SLDL") else "slot", "dist": dist if office in ("USH", "SLDU", "SLDL") else None, "est_rows": est_rows}
+        absent = held.get(office, 0) - sub["dist"].nunique() - filled
+        if filled:
+            notes_tx[("TX", office)] = (f"The Texas Legislative Council's file leaves out races without both a Democrat and a Republican: {filled} of {held[office]} districts "
+                                        "come from the Secretary of State's county figures, spread over each county's part of the district by the party's "
+                                        f"{'president' if year == 2012 else 'governor'} vote (estimates). The other districts are the Council's precinct counts.")
         if absent > 0:
             explained[("TX", office)] = f"The Texas Legislative Council's file leaves out races with one major-party candidate: {absent} of {held[office]} districts have no precinct votes here. Every district in the file matches the certified count."
-    line = place("TX", year, old, contests, f"tlc-{year}", truth, drop_src="dra-2012", explained=explained)
+    line = place("TX", year, old, contests, f"tlc-{year}", truth, drop_src="dra-2012", explained=explained, notes=notes_tx)
     return f"{line}  votes on no shape {int(lost)}"
+
+
+# Races the Council's file leaves out (no Democrat or no Republican on the ballot), filled 2026-12-20 from the Secretary
+# of State's county figures (fetch_texas_sos.py → raw/official/tx/{year}_county_races.csv). Each county's figure for a
+# district goes to that county's voting districts inside the district: the Council's own district where it has one,
+# else the district map the voting district's interior point falls in (the maps agree with the Council's assignment on
+# 99.3–99.7% of voting districts). Within a county piece, a Democrat's votes follow the voting district's Democratic
+# vote for president (2012) or governor (2014), a Republican's the Republican vote, anyone else's the total.
+TLC_MAPS = {("SLDL", 2012): ("public/state-leg-districts-historical/house/TX-2012.json", "DISTRICT"),
+            ("SLDL", 2014): ("public/state-leg-districts-historical/house/TX-2020.json", "DISTRICT"),
+            ("SLDU", 2012): ("public/state-leg-districts-historical/senate/TX-2020.json", "DISTRICT"),
+            ("SLDU", 2014): ("public/state-leg-districts-historical/senate/TX-2020.json", "DISTRICT"),
+            ("USH", 2012): ("public/congressional-districts-2012.json", "CD114FP"),
+            ("USH", 2014): ("public/congressional-districts-2012.json", "CD114FP")}
+
+
+def tlc_fill(year: int, office: str, old: gpd.GeoDataFrame, data: pd.DataFrame, have: set, comp: np.ndarray, dist: np.ndarray, est_rows: np.ndarray) -> int:
+    src = ROOT / "data-entry" / "precincts" / "raw" / "official" / "tx" / f"{year}_county_races.csv"
+    if not src.exists():
+        return 0
+    sos = pd.read_csv(src, dtype={"district": str})
+    sos = sos[(sos["office"] == office) & ~sos["district"].isin(have) & (sos["party"] != "W-I")]
+    if sos.empty:
+        return 0
+    path, col = TLC_MAPS[(office, year)]
+    maps = gpd.read_file(ROOT / path)
+    maps = (maps if maps.crs else maps.set_crs(4326))
+    if "STATEFP" in maps.columns:
+        maps = maps[maps["STATEFP"].astype(str) == "48"]
+    pts = gpd.GeoDataFrame(geometry=old.geometry.to_crs(3083).representative_point(), crs=3083).to_crs(maps.crs)
+    j = gpd.sjoin(pts, maps[[col, "geometry"]], how="left", predicate="within")
+    geo = j[~j.index.duplicated()][col].reindex(range(len(old))).fillna("").astype(str).str.lstrip("0").to_numpy()
+    top = "President" if year == 2012 else "Governor"
+    t = data[data["Office"] == top]
+    wd, wr, wt = (np.zeros(len(old)) for _ in range(3))
+    np.add.at(wd, t.loc[t["Party"] == "D", "oid"].to_numpy(), t.loc[t["Party"] == "D", "v"].to_numpy())
+    np.add.at(wr, t.loc[t["Party"] == "R", "oid"].to_numpy(), t.loc[t["Party"] == "R", "v"].to_numpy())
+    np.add.at(wt, t["oid"].to_numpy(), t["v"].to_numpy())
+    cfips = {re.sub(r"[^A-Z]", "", c.upper()): int(f) for c, f in zip(data["County"], data["FIPS"])}
+    vcounty = np.full(len(old), -1)
+    vcounty[data["oid"].to_numpy()] = data["FIPS"].astype(int).to_numpy()  # every voting district has a president / governor row
+    known = dist != ""
+    unplaced = 0
+    for (d, county), g in sos.groupby(["district", "county"]):
+        f = cfips.get(re.sub(r"[^A-Z]", "", county.upper()))
+        inc = (vcounty == f) if f is not None else np.zeros(len(old), dtype=bool)
+        m = inc & (((dist == d)) | (~known & (geo == d)))
+        if not m.any():
+            m = inc & (geo == d)
+        if not m.any():
+            unplaced += int(g["votes"].sum())
+            m = inc
+        if not m.any():
+            continue
+        for party, v in zip(g["party"], g["votes"]):
+            k, wv = (0, wd) if party == "DEM" else (1, wr) if party == "REP" else (2, wt)
+            ww = wv[m] if wv[m].sum() > 0 else (wt[m] if wt[m].sum() > 0 else np.ones(m.sum()))
+            comp[np.flatnonzero(m), k] += v * ww / ww.sum()
+        est_rows[m] = True
+        dist[m & ~known] = d
+    if unplaced:
+        print(f"  TX {year} {office}: {unplaced} votes in county pieces with no voting district inside the district map (spread over the county)")
+    return sos["district"].nunique()
 
 
 # ---- MGGG state shapefiles ------------------------------------------------------------------------------------

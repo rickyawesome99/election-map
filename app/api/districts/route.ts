@@ -8,7 +8,7 @@ import { findRepresentingDistricts } from "@/lib/districtLookup";
 import type { Chamber, StateLegDistrict } from "@/data/stateLegDistricts";
 import { censusJson, tidyCensusAddress } from "@/lib/censusGeocoder";
 import { candidatePhoto } from "@/lib/candidatePhotos";
-import { raceResult2026, type RaceResult2026 } from "@/lib/raceResults2026";
+import { raceResult2026, secondOutside, type RaceResult2026 } from "@/lib/raceResults2026";
 import coverageJson from "@/data/precincts/coverage.json";
 import { shows2026 } from "@/data/precincts/certified2026";
 
@@ -150,7 +150,9 @@ function election2026(r: RaceResult2026, abbr: string): SeatElection {
   // The two slots (Alaska's RCV final round, Louisiana's finalists) decide the margin, as on the state page.
   const slots = r.candidates.filter((c) => c.slot);
   const [w, l] = (slots.length >= 1 ? slots : r.candidates).slice().sort((a, b) => Number(b.winner) - Number(a.winner) || b.votes - a.votes);
-  const margin = !w || !l || r.total <= 0 ? null : r.rcv && r.slotMargin != null ? Math.abs(r.slotMargin) : ((w.votes - l.votes) / r.total) * 100;
+  // Where another candidate finished second, the lead over them.
+  const second = r.rcv ? null : secondOutside(r);
+  const margin = second ? Math.abs(second.lead) : !w || !l || r.total <= 0 ? null : r.rcv && r.slotMargin != null ? Math.abs(r.slotMargin) : ((w.votes - l.votes) / r.total) * 100;
   const party = toParty(r.winnerParty ?? w?.party);
   const listed = r.candidates.slice(0, MAX_LISTED);
   const listedPct = listed.reduce((sum, c) => sum + c.pct, 0);
@@ -164,7 +166,7 @@ function election2026(r: RaceResult2026, abbr: string): SeatElection {
     party: w ? party : null,
     called: r.called,
     flip: r.seatParty ? r.seatParty !== party : r.flip,
-    unopposed: !l,
+    unopposed: !l && !second,
     seats: 1,
   };
 }

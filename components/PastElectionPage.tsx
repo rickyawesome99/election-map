@@ -53,8 +53,8 @@ function fmtDemPositive(v: number): string {
 
 function headline(e: PastElection): string {
   const w = e.winner === "dem" ? e.dem : e.rep;
-  const l = e.winner === "dem" ? e.rep : e.dem;
-  const pts = Math.abs(e.margin).toFixed(1);
+  const l = e.runnerUp ?? (e.winner === "dem" ? e.rep : e.dem);
+  const pts = (e.runnerUp?.lead ?? Math.abs(e.margin)).toFixed(1);
   if (e.office === "president") {
     if (e.previous && e.previous.winnerParty !== w.party) return `${lastName(w.name)} flips ${e.stateName} by ${pts} points`;
     if (w.incumbent) return `${lastName(w.name)} holds ${e.stateName} by ${pts} points`;
@@ -62,7 +62,7 @@ function headline(e: PastElection): string {
   }
   if (e.unopposed) return `${lastName(w.name)} wins unopposed`;
   // No opponent on the ballot, but write-ins were counted: the winner's share, as there is no runner-up to name.
-  if (e.uncontested) return `${lastName(w.name)} ${w.incumbent && !w.appointed ? "re-elected" : "wins"} with ${w.pct.toFixed(1)}% of the vote`;
+  if (e.uncontested && !e.runnerUp) return `${lastName(w.name)} ${w.incumbent && !w.appointed ? "re-elected" : "wins"} with ${w.pct.toFixed(1)}% of the vote`;
   if (w.incumbent && !w.appointed) return `${lastName(w.name)} re-elected over ${lastName(l.name)} by ${pts} points`;
   if (l.incumbent) return `${lastName(w.name)} unseats ${lastName(l.name)} by ${pts} points`;
   if (e.previous && e.previous.winnerParty !== w.party) return `${lastName(w.name)} flips the seat by ${pts} points`;
@@ -73,7 +73,7 @@ function headline(e: PastElection): string {
 function subhead(e: PastElection): string {
   const parts: string[] = [];
   const w = e.winner === "dem" ? e.dem : e.rep;
-  const l = e.winner === "dem" ? e.rep : e.dem;
+  const l = e.runnerUp ?? (e.winner === "dem" ? e.rep : e.dem);
   if (e.office === "president") {
     if (e.electoralVotes != null) parts.push(`${e.electoralVotes} electoral vote${e.electoralVotes === 1 ? "" : "s"}${e.districtResults.length ? " statewide" : ""}.`);
     if (e.previous) parts.push(`${e.previous.winnerName} (${e.previous.winnerParty}) carried the state by ${Math.abs(e.previous.margin).toFixed(1)} in ${e.previous.year}.`);
@@ -232,7 +232,9 @@ export default function PastElectionPage({ election: e, forecast }: { election: 
               {/* No share bar: its height went to the candidate cards, so the block stays as tall. */}
               <div className="mt-[14px]">
                 <CandidateRow c={e.winner === "dem" ? e.dem : e.rep} e={e} />
-                <CandidateRow c={e.winner === "dem" ? e.rep : e.dem} e={e} />
+                {e.runnerUp && <CandidateRow c={e.runnerUp} e={e} />}
+                {/* An uncontested seat's empty side is left out once the runner-up has a row. */}
+                {!(e.runnerUp && e.uncontested) && <CandidateRow c={e.winner === "dem" ? e.rep : e.dem} e={e} />}
                 {e.otherVotes != null && e.otherVotes > 0 && (
                   <div className="grid items-center py-2" style={{ gridTemplateColumns: "4px 60px minmax(0,1fr) auto" }}>
                     <span className="h-6 rounded-sm" style={{ background: "var(--party-ind-fill)", opacity: 0.6 }} />
@@ -249,13 +251,13 @@ export default function PastElectionPage({ election: e, forecast }: { election: 
               <div className="mt-3 grid grid-cols-3 gap-3">
                 <div style={{ borderTop: "1px solid var(--app-border)", paddingTop: 6 }}>
                   <div className="text-[10.5px] font-bold uppercase tracking-wider" style={{ color: "var(--app-text-muted)" }}>Margin</div>
-                  <div className="tabular-nums" style={{ fontFamily: "var(--font-serif)", fontSize: "1.25rem", fontWeight: 700, color: marginColor(e.margin) }}>{e.unopposed ? "Unopposed" : fmtMargin(e.margin)}</div>
-                  <div className="text-[11px] tabular-nums" style={{ color: "var(--app-text-muted)" }}>{e.voteMargin != null && !e.unopposed ? `${fmtInt(Math.abs(e.voteMargin))} votes` : ""}</div>
+                  <div className="tabular-nums" style={{ fontFamily: "var(--font-serif)", fontSize: "1.25rem", fontWeight: 700, color: marginColor(e.margin) }}>{e.unopposed ? "Unopposed" : e.runnerUp ? `${(e.winner === "dem" ? e.dem : e.rep).party}+${e.runnerUp.lead.toFixed(1)}` : fmtMargin(e.margin)}</div>
+                  <div className="text-[11px] tabular-nums" style={{ color: "var(--app-text-muted)" }}>{e.runnerUp ? `${fmtInt(e.runnerUp.voteLead)} votes` : e.voteMargin != null && !e.unopposed ? `${fmtInt(Math.abs(e.voteMargin))} votes` : ""}</div>
                 </div>
                 <div style={{ borderTop: "1px solid var(--app-border)", paddingTop: 6 }}>
                   <div className="text-[10.5px] font-bold uppercase tracking-wider" style={{ color: "var(--app-text-muted)" }}>Swing</div>
                   <div className="tabular-nums" style={{ fontFamily: "var(--font-serif)", fontSize: "1.25rem", fontWeight: 700, color: e.swing != null ? leanColor(e.swing) : "var(--app-text-very-muted)" }}>{e.swing != null ? fmtLean(e.swing) : "—"}</div>
-                  <div className="text-[11px] tabular-nums" style={{ color: "var(--app-text-muted)" }}>{e.previous ? `from ${fmtMargin(e.previous.margin)} in ${e.previous.year}${e.house?.linesChanged ? ", old lines" : ""}` : "no prior result on file"}</div>
+                  <div className="text-[11px] tabular-nums" style={{ color: "var(--app-text-muted)" }}>{e.previous ? `${e.runnerUp ? "D vs. R, " : ""}from ${fmtMargin(e.previous.margin)} in ${e.previous.year}${e.house?.linesChanged ? ", old lines" : ""}` : "no prior result on file"}</div>
                 </div>
                 <div style={{ borderTop: "1px solid var(--app-border)", paddingTop: 6 }}>
                   <div className="text-[10.5px] font-bold uppercase tracking-wider" style={{ color: "var(--app-text-muted)" }}>Ballots</div>

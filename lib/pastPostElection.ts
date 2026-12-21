@@ -1,4 +1,5 @@
 import "server-only";
+import { outsideRunnerUp } from "@/data/outsideRunnerUps";
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import { classifyEligibility } from "@/data/raceEligibility";
@@ -60,6 +61,7 @@ function row(office: PostElectionRow["prior"]["office"], id: string, label: stri
   const dem = num(r.dem_votes), rep = num(r.rep_votes), total = Math.max(num(r.total_votes), dem + rep);
   const margin = num(r.margin);
   const winner = winnerOf(r, s);
+  const ru = special || !total ? null : outsideRunnerUp(office, office === "house" ? label : state, num(r.year));
   return {
     prior: {
       office, id, label, state, stateName, special, seatParty: prev?.party ?? null,
@@ -69,6 +71,7 @@ function row(office: PostElectionRow["prior"]["office"], id: string, label: stri
     },
     live: total > 0 ? { dem, rep, oth: total - dem - rep, total } : null,
     proj: { locked: true, winner, currentMargin: total > 0 ? ((rep - dem) / total) * 100 : margin, margin, countedShare: 1, projectedTotal: total },
+    ...(ru ? { second: { name: ru.name, party: ru.party, pct: (ru.votes / total) * 100, lead: ((margin > 0 ? 1 : -1) * (Math.max(dem, rep) - ru.votes) * 100) / total } } : {}),
     housePrev,
     past: { href, prev: prev ? { year: prev.year, margin: prev.margin } : null },
   };

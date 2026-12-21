@@ -57,6 +57,10 @@ const STATE_BBOX: Record<string, [number, number, number, number]> = {
 export type ProjectionConfig = { center: [number, number]; scale: number };
 
 
+/** A Mercator projection for one state's own shapes. Alaska's Aleutians cross the 180° line, so
+ *  unrotated the state spans the whole world and fits as a speck: it is turned to face the reader. */
+export const stateMercator = (stateAbbr: string) => geoMercator().rotate(stateAbbr.toUpperCase() === "AK" ? [154, 0] : [0, 0]);
+
 /** Height ÷ width of the state's bounding box on a Mercator map, for sizing a box to the state. */
 export function stateMercatorAspect(stateAbbr: string): number | null {
   const bbox = STATE_BBOX[stateAbbr];

@@ -16,7 +16,8 @@ test("the chamber atlas opens a district from its address and from the switcher"
   // Electoral history carries named candidates and the lines each race ran on.
   await expect(page.getByText("Brigid Kelly").first()).toBeVisible();
   await expect(page.getByText("2012 map").first()).toBeVisible();
-  // Redistricting history describes the 2022 rebuild.
+  // Redistricting history opens on the latest map; the 2022 tab describes that year's rebuild.
+  await page.getByRole("tablist", { name: "Redistricting by year" }).getByRole("tab", { name: /^2022/ }).click();
   await expect(page.getByText(/none of its population was in the 2012 HD-31/)).toBeVisible();
 
   // The switcher (select + locator map) steps to another district: hash and detail follow.
@@ -75,9 +76,9 @@ test("the state page's legislature section links into the atlas and Nebraska has
 
 test("the 2026 outlook and the State Legislatures board agree on a chamber", async ({ page }) => {
   await page.goto("/states/oh/legislature/house/31");
-  // The chamber header carries the 2026 status; the district hero its projected margin, beside the
+  // The district header carries the 2026 forecast line above the election; the projected margin sits below, beside the
   // switcher's locator map.
-  await expect(page.getByText("Up in 2026").first()).toBeVisible();
+  await expect(page.getByText("2026 forecast").first()).toBeVisible();
   await expect(page.getByText("= Projected margin")).toBeVisible();
   await expect(page.getByRole("img", { name: "Map of House districts" })).toBeVisible();
 

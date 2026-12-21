@@ -14,6 +14,7 @@ import { WarRaceBreakdown } from "@/components/tpl/WarRaceBreakdown";
 import { WAR_BAD, WAR_GOOD, careerWar } from "@/components/tpl/format";
 import type { StateLegRace } from "@/lib/stateLegCandidateIndex";
 import { StateLegCurrentRow } from "@/components/candidates/StateLegRaceRow";
+import { signedLead } from "@/lib/rowMargin";
 import { CandidateRaceRow, RaceMetric, type Contestant } from "@/components/candidates/CandidateRaceRow";
 import type { CandidatePagePayload, CandidateResult2026, CandidateWarRow, StatewideRecord } from "@/lib/candidatePagePayload";
 import type { LegWarSlim } from "@/components/tpl/types";
@@ -441,7 +442,13 @@ export function CandidateProfile({ page }: { page: CandidatePagePayload }) {
       name: entry.oppName, party: entry.oppParty, partyTag: entry.oppParty, href: entry.oppSlug ? `/candidates/${entry.oppSlug}` : undefined, won: !won,
       votes: mine ? entry.repVotes : entry.demVotes, pct: mine ? entry.repPct : entry.demPct, note: evNote(oppEv),
     });
-    const two = entry.demPct + entry.repPct;
+    // Second place went to neither nominee on file: that candidate gets a line, and the bar and the margin are first against second.
+    const second = entry.runnerUp;
+    if (second) contestants.push({ name: second.name, party: second.party, partyTag: second.partyLabel ?? second.party, won: false, votes: second.votes, pct: second.pct });
+    const demWon = entry.demPct > entry.repPct;
+    const leftPct = second && !demWon ? second.pct : entry.demPct, rightPct = second && demWon ? second.pct : entry.repPct;
+    const two = leftPct + rightPct;
+    const pastBar: [string, string] | undefined = second && (demWon ? ["D", second.party] : [second.party, "R"]);
     const entryWar = warRowsFor(war, entry);
     const title = `${entry.raceName} · ${raceTypeLabel(entry.raceType)}`;
     // A single-seat race opens its step-by-step WAR calculation, the WAR tab's, when the row is clicked.
@@ -453,7 +460,8 @@ export function CandidateProfile({ page }: { page: CandidatePagePayload }) {
       <CandidateRaceRow key={`${result ? "now" : "past"}-${i}`} expandable={!!calc} year={entry.year} title={title} href={historyHref(entry)} won={won}
         marginCaption={result ? countCaption(result) : undefined}
         contestants={result ? resultContestants(result) : contestants.sort(byVotes)}
-        demShare={result ? result.demShare : two > 0 ? (entry.demPct / two) * 100 : null} margin={result ? result.margin : entry.repPct - entry.demPct}>
+        demShare={result ? result.demShare : two > 0 ? (leftPct / two) * 100 : null} barParties={result ? result.barParties : pastBar}
+        margin={result ? result.margin : second ? signedLead({ ...entry, totalVotes: (second.votes / second.pct) * 100 }) : entry.repPct - entry.demPct}>
         {entryWar.length === 1 && (() => {
           const w = entryWar[0];
           return (

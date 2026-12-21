@@ -6,17 +6,21 @@ import { LedgerSectionHead, LedgerSubhead } from "@/components/LedgerSectionHead
 import DemographicsStrip from "@/components/DemographicsStrip";
 import AtlasOutlook from "./AtlasOutlook";
 import StateLegTplSection from "@/components/tpl/StateLegTplSection";
-import { AtlasCandidatesSection, AtlasFundraisingSection, AtlasResultSection, CandidateLink, PARTY_COLOR, result2026Meta } from "./AtlasCandidates";
+import { AtlasCandidatesSection, AtlasFundraisingSection, AtlasResultSection, CandidateLink, PARTY_COLOR, leadMargin, result2026Meta } from "./AtlasCandidates";
 import { AtlasOverlayMap } from "./AtlasEraMaps";
 import ElectionResultSplit from "@/components/ElectionResultSplit";
 import AtlasRedistrictingHistory from "./AtlasRedistrictingHistory";
 import AtlasPrecinctMap from "./AtlasPrecinctMap";
+import RaceTurnoutGraph from "@/components/RaceTurnoutGraph";
+import { stateLegTurnout } from "@/lib/raceTurnoutTypes";
 import type { Chamber } from "@/data/stateLegDistricts";
 import type { AtlasDistrict, AtlasEra, AtlasMoney, AtlasPresVote, AtlasResult, AtlasSpecial } from "@/lib/stateLegAtlas";
 import { resultMargin } from "@/lib/stateLegAtlas";
 import { formatReceipts } from "@/components/FundraisingLedger";
-import { getRatingColors, projectedMarginColor, fmtLean, leanColor } from "@/lib/colorScale";
+import { projectedMarginColor, fmtLean, leanColor } from "@/lib/colorScale";
 import { PILL } from "@/components/RaceHeroPills";
+import { SeatFact, SeatHolder } from "@/components/SeatSummary";
+import { StatLine } from "@/components/ForecastLine";
 import { useRevealOnce } from "@/lib/useRevealOnce";
 
 // The race pages' stagger: 55 ms a row, capped so a long list doesn't trail.
@@ -40,20 +44,50 @@ function fmtMargin(v: number | null | undefined): string {
   return `${v > 0 ? "R" : "D"}+${Math.abs(v).toFixed(1)}`;
 }
 
-const PILL_TONE = {
-  muted: { background: "var(--app-tab-bg)", color: "var(--app-text-muted)" },
-  primary: { background: "var(--app-text-primary)", color: "var(--app-bg)" },
-  D: { background: "var(--party-dem-fill)", color: "#fff" },
-  R: { background: "var(--party-rep-fill)", color: "#fff" },
-  I: { background: "var(--party-ind-fill)", color: "#fff" },
-};
+function Pill({ children }: { children: React.ReactNode }) {
+  return <span className={`inline-block ${PILL}`} style={{ background: "var(--app-tab-bg)", color: "var(--app-text-muted)" }}>{children}</span>;
+}
 
-function Pill({ children, tone = "muted" }: { children: React.ReactNode; tone?: keyof typeof PILL_TONE }) {
-  return (
-    <span className={`inline-block ${PILL}`} style={PILL_TONE[tone]}>
-      {children}
-    </span>
-  );
+/** The latest election, for the facts under the incumbent: each winner, with the margin where one seat was up.
+ *  The 2026 count uses the 2026 Election section's own margin, so the two always agree. */
+function latestElection(district: AtlasDistrict): { label: string; winners: { name: string; party: string }[]; margin: { label: string; color: string } | null } | null {
+  const res = district.result2026;
+  if (res) {
+    const won = res.races.flatMap((r) => r.candidates.filter((c) => c.winner));
+    // Not called yet: the leader of a single-seat race, named as such.
+    const winners = won.length ? won : res.seats === 1 && res.races[0]?.total > 0 ? res.races[0].candidates.slice(0, 1) : [];
+    if (winners.length) {
+      const only = res.races.length === 1 && res.races[0].seats === 1 ? res.races[0] : null;
+      const special = res.races.every((r) => r.special) ? " special" : "";
+      const lead = only ? leadMargin(only) : null;
+      const margin = !only ? null : only.candidates.length === 1 ? { label: "unopposed", color: PARTY_COLOR[winners[0].party] }
+        // Two finalists of one party: leadMargin names the leader, who is already named here.
+        : lead && only.candidates[0].party === only.candidates[1]?.party ? { ...lead, label: lead.label.replace(/^.*(?=\+)/, "") } : lead;
+      return { label: `2026${special} ${won.length ? "winner" : "leader"}${winners.length > 1 ? "s" : ""}`, winners, margin };
+    }
+  }
+  const r = [...district.results].filter((x) => x.year < 2026).sort((a, b) => b.year - a.year)[0];
+  if (!r) return null;
+  const ranked = [...(r.candidates ?? [])].sort((a, b) => (b.votes ?? 0) - (a.votes ?? 0));
+  const winners = ranked.filter((c) => c.winner);
+  if (!winners.length) return null;
+  const [a, b] = ranked;
+  const margin = winners.length > 1 ? null
+    : r.uncontested || !b ? { label: "unopposed", color: PARTY_COLOR[winners[0].party] }
+    : r.totalVotes && a.votes != null && b.votes != null ? { label: `${a.party === b.party ? "" : a.party === "O" ? "I" : a.party}+${(((a.votes - b.votes) / r.totalVotes) * 100).toFixed(1)}`, color: PARTY_COLOR[a.party] }
+    : null;
+  return { label: `${r.year} winner${winners.length > 1 ? "s" : ""}`, winners, margin };
+}
+
+/** When a seat is next up. One on this year's ballot was filled in November: a regular race starts a full
+ *  term, a special only finishes the one begun at the last regular election. Null where the term isn't known. */
+function nextUp(last: number | null, next: number | null, special: boolean, electionYear: number, termYears: number | null, abbr: string, chamber: Chamber): number | null {
+  if (next !== electionYear) return next;
+  if (termYears == null) return null;
+  // Illinois senators' terms run 2 or 4 years by a rotation the roster doesn't record.
+  if (abbr.toUpperCase() === "IL" && chamber === "senate") return null;
+  if (!special) return electionYear + termYears;
+  return last != null && last + termYears > electionYear ? last + termYears : null;
 }
 
 // Chambers whose multi-member districts elect each seat as its own race (Washington's Position 1/2,
@@ -248,6 +282,7 @@ export default function AtlasDistrictDetail({
   onBack,
   stateName,
   precinctResults = false,
+  termYears = null,
 }: {
   abbr: string;
   chamber: Chamber;
@@ -264,6 +299,8 @@ export default function AtlasDistrictDetail({
   stateName?: string;
   /** An election-year precinct return is on file for this chamber (colours the district map). */
   precinctResults?: boolean;
+  /** The chamber's regular term length. */
+  termYears?: number | null;
 }) {
   const hasMoney = (district.money ?? []).some((m) => m.year !== electionYear);
   const up = district.nextElection === electionYear || district.incumbents.some((i) => (i.nextElection ?? district.nextElection) === electionYear);
@@ -277,7 +314,7 @@ export default function AtlasDistrictDetail({
   });
 
   const pr = district.projection;
-  const rating = pr?.contest === "contested" && pr.rating ? getRatingColors(pr.rating) : null;
+  const rating = pr?.contest === "contested" ? pr.rating ?? null : null;
   const headline = !pr || pr.contest === "not-up" ? null
     : pr.contest === "uncontested-D" ? { label: "Projected", value: "Safe D", color: "var(--party-dem)" }
     : pr.contest === "uncontested-R" ? { label: "Projected", value: "Safe R", color: "var(--party-rep)" }
@@ -289,20 +326,15 @@ export default function AtlasDistrictDetail({
     : pr.contest === "other" && pr.pI === 1 ? { label: "Projected", value: "Independent", color: "var(--party-ind)" }
     : pr.contest === "split" && pr.guaranteed ? { label: "Projected · decided by the field", value: `${pr.guaranteed.dem} D · ${pr.guaranteed.rep} R`, color: "var(--app-text-primary)" }
     : null;
-  const parties = new Set(district.incumbents.map((i) => i.party));
-  const heldBy = district.incumbents.length === 0 ? "Vacant" : parties.size === 1 ? `${[...parties][0] === "D" ? "Dem" : [...parties][0] === "R" ? "GOP" : "Ind."} held` : "Split delegation";
-  // One-party seats take that party's color, like the chamber's "Democratic-held" pill up top.
-  const heldParty = district.incumbents.length > 0 && parties.size === 1 ? ({ D: "D", R: "R", I: "I" } as const)[[...parties][0] as "D" | "R" | "I"] ?? null : null;
-  const lastResult = [...district.results].sort((x, y) => y.year - x.year).find((r) => resultMargin(r) != null);
-  const lastMargin = lastResult ? resultMargin(lastResult) : null;
   const pres24 = district.presCurrent["2024"]?.margin ?? null;
   const muted = "var(--app-text-very-muted)";
-  // The About row: who holds the seat, whether they're leaving, and the map it sits on.
   const incs = district.incumbents;
   const joinNodes = (nodes: React.ReactNode[]) => nodes.map((n, i) => <span key={i}>{i > 0 && ", "}{n}</span>);
   const uniq = (xs: (number | null | undefined)[]) => [...new Set(xs.filter((x): x is number => x != null))];
-  const elected = uniq(incs.map((i) => i.lastElection ?? district.lastElection));
-  const nextElections = uniq(incs.length ? incs.map((i) => i.nextElection ?? district.nextElection) : [district.nextElection]);
+  const special = !!district.candidates2026?.special;
+  const nextElections = uniq((incs.length ? incs : [{ lastElection: null, nextElection: null }])
+    .map((i) => nextUp(i.lastElection ?? district.lastElection, i.nextElection ?? district.nextElection, special, electionYear, termYears, abbr, chamber))).sort((a, b) => a - b);
+  const latest = latestElection(district);
   // How many members the district elects: the sourced count where there is one (NH House), else the
   // most seen among today's incumbents and the 2026 ballot (a vacancy can hide one in either).
   const posts = new Set((district.candidates2026?.candidates ?? []).map((c) => c.post).filter((x): x is string => !!x && x !== "Special"));
@@ -319,11 +351,10 @@ export default function AtlasDistrictDetail({
     : byPost ? `One vote in each of the ${Math.max(posts.size, members)} post races`
     : staggered ? "One vote; one seat is up at a time"
     : `Vote for up to ${members}; the top ${members} win`;
+  // What doesn't fit a large figure: how the seat elects, who is leaving, the counties.
   const aboutItems: { label: string; value: React.ReactNode }[] = [
     ...(districtType ? [{ label: "Type", value: districtType }] : []),
     ...(votingRule ? [{ label: "Voting", value: votingRule }] : []),
-    ...(elected.length ? [{ label: "Elected", value: elected.join(", ") }] : []),
-    ...(nextElections.length ? [{ label: "Next Election", value: nextElections.join(", ") }] : []),
     ...(district.outgoing2026?.length ? [{ label: "Incumbent not running", value: joinNodes(district.outgoing2026.map((o) => (
       <Fragment key={o.name}>
         {(incs.length !== 1 || incs[0].name !== o.name) && <><CandidateLink name={o.name} abbr={abbr} color={PARTY_COLOR[o.party] ?? "var(--app-text-primary)"} weight={700} />{o.party === "D" || o.party === "R" ? ` (${o.party})` : ""}{o.post ? ` (seat ${o.post})` : ""}{o.reason ? " · " : ""}</>}
@@ -331,24 +362,13 @@ export default function AtlasDistrictDetail({
       </Fragment>
     ))) }] : []),
     ...(counties.length ? [{ label: counties.length === 1 ? "County" : "Counties", value: counties.map((c) => `${c.county}${counties.length > 1 && c.popPct < 99 ? ` (${c.popPct.toFixed(0)}%)` : ""}`).join(", ") }] : []),
-    // The year the current map was first used; the commission, enactment date and prior maps are left out.
-    ...(currentEra?.years.length ? [{ label: "Map", value: `${currentEra.years[0]}` }] : []),
   ];
-  // The header's one line of checks, like a House page's Proj. · Polls · Markets · TPL.
+  // The line above the election, like a House page's: the frozen 2026 projection where the seat was up, then its lean.
   const stats = [
-    // The district's TPL (the District TPL section below, lib/stateLegTpl.ts), then the frozen 2026 projection.
-    ...(district.tpl != null ? [{ label: "TPL", value: fmtLean(district.tpl), color: leanColor(district.tpl) }] : []),
     ...(headline ? [{ label: "Proj.", value: headline.value, color: headline.color }] : []),
+    // The district's TPL (the District TPL section below, lib/stateLegTpl.ts).
+    ...(district.tpl != null ? [{ label: "TPL", value: fmtLean(district.tpl), color: leanColor(district.tpl) }] : []),
     { label: "2024 Pres.", value: fmtMargin(pres24), color: pres24 == null ? muted : marginText(pres24) },
-    (() => {
-      // A race an independent won: their margin over the runner-up, not the two-party one.
-      const top = [...(lastResult?.candidates ?? [])].filter((c) => c.votes != null).sort((a, b) => (b.votes ?? 0) - (a.votes ?? 0));
-      if (lastResult?.totalVotes && top[0]?.party === "O" && top.length > 1) {
-        const m = (((top[0].votes ?? 0) - (top[1].votes ?? 0)) / lastResult.totalVotes) * 100;
-        return { label: `${lastResult.year} Result`, value: `I+${m.toFixed(1)}`, color: "var(--party-ind)" };
-      }
-      return { label: lastResult ? `${lastResult.year} Result` : "Last Result", value: lastResult?.uncontested && lastMargin != null ? `Unopposed ${lastMargin > 0 ? "R" : "D"}` : fmtMargin(lastMargin), color: lastMargin == null ? muted : marginText(lastMargin) };
-    })(),
   ];
 
   // The district on the precinct layer, below the race like a House page's county map: inside the
@@ -376,12 +396,13 @@ export default function AtlasDistrictDetail({
       previous={swingBase ? { year: swingBase.year, oldLines: swingBase.era !== "current" } : null}
     />
   );
+  const turnout = stateLegTurnout(district, abbr, chamber, eras, electionYear);
   const mapInRace = !!district.result2026 || !!district.candidates2026;
 
   return (
     <div className="flex flex-col gap-8">
-      {/* Header — the House race pages' hero: pills with the district selector at their end, the
-          title with the locator map at its right, one small line of checks under the title. */}
+      {/* Header — set like the House race pages: the chamber pill with the district selector at the row's
+          end, the title with the locator map at its right, demographics, who holds the seat and its facts. */}
       <div>
         <div className="vh-in flex flex-wrap items-center justify-between gap-x-4 gap-y-2">
           <div className="flex items-center gap-2 flex-wrap">
@@ -390,11 +411,6 @@ export default function AtlasDistrictDetail({
                 {abbr} {chamberLabel}
               </button>
             )}
-            {rating && <span className={PILL} style={{ background: rating.bg, color: rating.text }}>{pr!.rating}</span>}
-            {up ? <Pill tone="primary">Up in {electionYear}</Pill> : district.nextElection ? <Pill>Next election {district.nextElection}</Pill> : null}
-            {up && district.candidates2026?.special && <Pill>Special</Pill>}
-            {heldBy && <Pill tone={heldParty ?? "muted"}>{heldBy}</Pill>}
-            {district.seats != null && district.seats > 1 && <Pill>{district.seats} seats</Pill>}
           </div>
           {selector && <div className="hidden w-full max-w-sm sm:block">{selector}</div>}
         </div>
@@ -404,44 +420,52 @@ export default function AtlasDistrictDetail({
               {district.label}
             </h2>
             {selector && <div className="mt-3 sm:hidden">{selector}</div>}
-            <div className="mt-4 flex flex-wrap gap-x-5 gap-y-1 text-[13px]" style={{ color: "var(--app-text-muted)" }}>
-              {stats.map((st) => (
-                <span key={st.label} className="whitespace-nowrap">{st.label} <b className="font-bold tabular-nums" style={{ color: st.color }}>{st.value}</b></span>
+          </div>
+          {locatorMap && <div className="vh-in w-24 shrink-0 sm:-mb-6 sm:w-44 [&_svg]:max-h-20 sm:[&_svg]:max-h-28" style={{ animationDelay: "110ms" }}>{locatorMap}</div>}
+        </div>
+
+        <div className="vh-in" style={{ animationDelay: "110ms" }}>
+          <LedgerSubhead rule={false} label="Demographics" meta={district.demographics ? "ACS 2020–24 5-year estimates." : undefined} />
+          {district.demographics ? (
+            <DemographicsStrip {...district.demographics} layout="grid" />
+          ) : (
+            <p className="text-sm" style={{ color: "var(--app-text-muted)" }}>No demographic data.</p>
+          )}
+        </div>
+
+        <div className="vh-in mt-7" style={{ animationDelay: "160ms" }}>
+          {incs.length === 0 ? <SeatHolder name="Vacant" party={null} /> : (
+            <div className="flex flex-wrap gap-x-9 gap-y-3">
+              {incs.map((inc) => (
+                <SeatHolder key={inc.name} small={incs.length > 1} party={inc.party === "O" ? "I" : inc.party} name={<CandidateLink name={inc.name} abbr={abbr} color="var(--app-text-primary)" weight={700} />} />
               ))}
             </div>
-            {/* The House page's opening fact: "Name (R)" in the party's serif colour under a small label. */}
-            <dl className="mt-6">
-              <dt className="text-[10.5px] font-bold uppercase tracking-wider" style={{ color: "var(--app-text-muted)" }}>{incs.length > 1 ? "Incumbents" : "Incumbent"}</dt>
-              <dd style={{ fontFamily: "var(--font-serif)", fontSize: "1.15rem", fontWeight: 700 }}>
-                {incs.length === 0 ? <span style={{ color: "var(--app-text-muted)" }}>Vacant</span> : joinNodes(incs.map((inc) => {
-                  const color = PARTY_COLOR[inc.party] ?? "var(--app-text-primary)";
-                  return <span key={inc.name} style={{ color }}><CandidateLink name={inc.name} abbr={abbr} color={color} weight={700} /> ({inc.party})</span>;
-                }))}
-              </dd>
-            </dl>
+          )}
+          <div className="mt-4 flex flex-wrap gap-x-10 gap-y-3">
+            {latest && (
+              <SeatFact label={latest.label}>
+                {latest.winners.map((w, i) => (
+                  <Fragment key={w.name}>{i > 0 && ", "}<span style={latest.winners.length > 1 ? { color: PARTY_COLOR[w.party] } : undefined}>{w.name}</span></Fragment>
+                ))}
+                {latest.margin && <> <span className="whitespace-nowrap" style={{ color: latest.margin.color }}>{latest.margin.label}</span></>}
+              </SeatFact>
+            )}
+            {nextElections.length > 0 && <SeatFact label="Next election">{nextElections.join(", ")}</SeatFact>}
+            {/* The year the current map was first used; the commission, enactment date and prior maps are left out. */}
+            {currentEra?.years.length ? <SeatFact label="Map since">{currentEra.years[0]}</SeatFact> : null}
           </div>
-          {locatorMap && <div className="vh-in w-28 shrink-0 sm:w-44" style={{ animationDelay: "110ms" }}>{locatorMap}</div>}
+          {aboutItems.length > 0 && (
+            <div className="mt-4 flex flex-wrap gap-x-6 gap-y-1.5">
+              {aboutItems.map((it) => (
+                <div key={it.label} className="text-[13px]" style={{ color: "var(--app-text-muted)" }}>
+                  {it.label} <span className="font-semibold" style={{ color: "var(--app-text-primary)" }}>{it.value}</span>
+                </div>
+              ))}
+            </div>
+          )}
+          <StatLine label={headline ? `${electionYear} forecast` : "District lean"} rating={rating} stats={stats} />
         </div>
       </div>
-
-      {/* About — the House district page's format: the facts row, then a Demographics subsection
-          with the big-figure grid strip. */}
-      <Reveal>
-        <LedgerSectionHead label="About this District" />
-        <div className="flex flex-wrap gap-x-6 gap-y-1.5">
-          {aboutItems.map((it) => (
-            <div key={it.label} className="text-xs" style={{ color: "var(--app-text-muted)" }}>
-              {it.label} <span className="font-bold" style={{ color: "var(--app-text-primary)" }}>{it.value}</span>
-            </div>
-          ))}
-        </div>
-        <LedgerSubhead rule={false} label="Demographics" meta={district.demographics ? "ACS 2020–24 5-year estimates." : undefined} top={aboutItems.length ? "mt-7" : "mt-0"} />
-        {district.demographics ? (
-          <DemographicsStrip {...district.demographics} layout="grid" />
-        ) : (
-          <p className="text-sm" style={{ color: "var(--app-text-muted)" }}>No demographic data.</p>
-        )}
-      </Reveal>
 
       {/* The counted election takes the place of the projected vote; a district with no result on file keeps the projection. */}
       {district.result2026 && (
@@ -482,6 +506,13 @@ export default function AtlasDistrictDetail({
         <LedgerSectionHead label="Presidential results by boundary" />
         <PresByBoundary rows={[...presRows].reverse()} eras={eras} />
       </Reveal>
+
+      {/* Turnout: every regular election under this district number, 2026 included. */}
+      {turnout.some((t) => t.votes != null) && (
+        <Reveal>
+          <RaceTurnoutGraph data={turnout} name={district.label} />
+        </Reveal>
+      )}
 
       {/* Electoral history */}
       <Reveal>

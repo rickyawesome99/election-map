@@ -26,6 +26,8 @@ export type CountyPagePayload = {
   areaLabel: string;
   /** Past Race Results, newest first, each with its swing from the same race type's previous row. */
   results: DetailPastResult[];
+  /** The county's result in each tracked state office below governor, newest first; empty where the state has none on file. */
+  stateOffices: DetailPastResult[];
   /** County TPL; null when the model has no countywide rows (Kalawao, DC). */
   tpl: number | null;
   /** The 2020→24 presidential shift net of the environment; null without the three years. */

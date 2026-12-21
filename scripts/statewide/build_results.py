@@ -136,7 +136,12 @@ def main():
     for race in sorted(races, key=lambda r: (r.state, r.seat_id, r.year, r.special)):
         tried, chosen = [], None
         patch = S.state_patch(race)
+        # Nobody voted in these (the winner was unopposed and off the ballot), so a source can only match someone else of the
+        # same surname: OpenElections once gave Dana Murphy (OK Corporation Commission 2016) the Senate Libertarian's votes.
+        no_vote = "no vote was held" in (race.note or "").lower()
         for name, fn in (("state", lambda: S.state_file(race)), ("medsl", lambda: S.medsl(race)), ("ap", lambda: S.ap(race)), ("civicapi", lambda: S.civicapi(race)), ("la_sos", lambda: S.louisiana(race)), ("in_sos", lambda: S.indiana(race)), ("vest", lambda: S.vest(race)), ("openelections", lambda: S.openelections(race)), ("wikipedia", lambda: S.wikipedia(race, office_sources[(race.state, race.office)]))):
+            if no_vote:
+                tried.append("no vote was held"); break
             if name == "medsl" and (race.year % 2 or race.year > 2024):
                 continue
             found = fn()
@@ -185,7 +190,7 @@ def main():
         else:
             wpct, rpct = race.winner_pct, race.runner_up_pct
             row.update(dem_votes="", rep_votes="", total_votes="", dem_pct=pick(d, wpct, rpct) or 0 if wpct is not None else "", rep_pct=pick(r, wpct, rpct) or 0 if wpct is not None else "",
-                       counties=0, source="research", status="no_county", source_detail="shares from data/statewideOffices.json; no county source matched")
+                       counties=0, source="research", status="no_county", source_detail="no vote was held or no count is on file" if no_vote else "shares from data/statewideOffices.json; no county source matched")
         row["note"] = race.note
         race_rows.append(row)
         log.append((race, row["status"], row["source"], tried))

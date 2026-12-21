@@ -258,6 +258,16 @@ export function raceResult2026(office: RaceResult2026["office"], raceId: string)
   return load().get(`${office}|${raceId}`) ?? null;
 }
 
+/** The candidate who finished second where that is neither of the race's two slots (a third party, or
+ *  Louisiana's second Democrat), with the leader's lead over them in points of all votes, R-positive
+ *  by the leader's slot. Null where the slots finished first and second. */
+export function secondOutside(res: RaceResult2026 | null | undefined): { name: string; party: ResultParty; partyLabel?: string; votes: number; pct: number; lead: number } | null {
+  if (!res || res.total <= 0) return null;
+  const [first, second] = res.candidates;
+  if (!first || first.slot == null || !second || second.slot != null) return null;
+  return { name: second.name, party: second.party, partyLabel: second.partyLabel, votes: second.votes, pct: second.pct, lead: ((first.slot === "rep" ? 1 : -1) * (first.votes - second.votes) * 100) / res.total };
+}
+
 /** One 2026 race's count in one county, for the county page's Past Race Results. */
 export type CountyRace2026 = {
   office: RaceResult2026["office"];

@@ -22,8 +22,11 @@ import { candidatePhoto } from "@/lib/candidatePhotos";
 import { candidatePageHref } from "@/lib/candidatePages";
 import type { PastRaceRow } from "@/lib/pastRaceTableTypes";
 import { countyPresidentialData as countyNames } from "@/data/countyPresidentialData";
-import { raceResult2026, type RaceResult2026 } from "@/lib/raceResults2026";
+import { outsideRunnerUp } from "@/data/outsideRunnerUps";
+import { raceResult2026, secondOutside, type RaceResult2026 } from "@/lib/raceResults2026";
+import { rowLead, rowMargin, signedLead, type RowRunnerUp } from "@/lib/rowMargin";
 import { racePolls } from "@/data/racePolls";
+import type { RaceTurnoutYear } from "@/lib/raceTurnoutTypes";
 import { statewideSeats, statewideCounties, statewideDistricts, topTicketDistricts, statewideRacesIn, type StatewideSeat, type StatewideRace } from "@/lib/statewideRaces";
 
 // One page per past election, nested under its seat: /senate/pa2/2022, /governor/pa/2022,
@@ -170,6 +173,10 @@ export type PastElection = {
   dateLabel: string;
   dem: PastElectionCandidate;
   rep: PastElectionCandidate;
+  /** Who finished second, where that is neither `dem` nor `rep` (data/outsideRunnerUps.ts, and the 2026
+   *  count). `lead` and `voteLead` are the winner's over them, what the page prints as the margin; `margin` stays
+   *  Republican less Democrat, which swing, TPL and the polls read. Their votes are not in `otherVotes`. */
+  runnerUp: (PastElectionCandidate & { lead: number; voteLead: number }) | null;
   otherVotes: number | null;
   otherPct: number | null;
   totalVotes: number | null;
@@ -469,10 +476,13 @@ export function pastElectionSearchEntries(office: PastElectionOffice) {
 
 /** A seat's results oldest first, the called 2026 result included (the seat pages' Vote History),
  * or undefined for a seat not on file. */
-export function seatResults(office: PastElectionOffice, seatId: string): PastResult[] | undefined {
+export function seatResults(office: PastElectionOffice, seatId: string): (PastResult & { runnerUp?: RowRunnerUp })[] | undefined {
   const seat = seatsFor(office).get(seatId.toLowerCase());
   // The 2026 row carries the forecast's "Regular" label, which older rows leave blank; the list prints any label.
-  return seat?.results.map((r) => (/^regular$/i.test(r.electionType ?? "") ? { ...r, electionType: undefined } : r));
+  return seat?.results.map((r) => {
+    const runnerUp = runnerUpOf(office, seat, r), regular = /^regular$/i.test(r.electionType ?? "");
+    return regular || runnerUp ? { ...r, ...(regular ? { electionType: undefined } : {}), ...(runnerUp ? { runnerUp } : {}) } : r;
+  });
 }
 
 /** The page's URL when it exists, else undefined — link sites call this instead of guessing. */
@@ -528,6 +538,7 @@ export function pastRaceTableRows(office: PastElectionOffice, year: number): Pas
     if (!r || !hasPage(r)) continue;
     const margin = r.margin ?? parseFloat((r.repPct - r.demPct).toFixed(2));
     const prev = [...seat.results].filter((x) => x.year < year).sort((a, b) => b.year - a.year)[0] ?? null;
+    const runnerUp = runnerUpOf(office, seat, r);
     const prevMargin = prev ? (prev.margin ?? parseFloat((prev.repPct - prev.demPct).toFixed(2))) : null;
     out.push({
       href: `/${office}/${seat.seatId}/${year}`,
@@ -540,12 +551,13 @@ export function pastRaceTableRows(office: PastElectionOffice, year: number): Pas
       dem: { name: r.demCandidate ?? null, party: r.demParty ?? "D", pct: r.demPct, incumbent: !!r.demIncumbent },
       rep: { name: r.repCandidate ?? null, party: r.repParty ?? "R", pct: r.repPct, incumbent: !!r.repIncumbent },
       margin,
+      ...(runnerUp ? { runnerUp: { name: runnerUp.name, party: runnerUp.party, pct: runnerUp.pct, incumbent: false }, lead: signedLead({ ...r, runnerUp }) } : {}),
       prevMargin,
       prevYear: prev?.year ?? null,
       prevWinnerParty: prev && prevMargin != null ? (prevMargin < 0 ? prev.demParty ?? "D" : prev.repParty ?? "R") : null,
       flipped: office === "statewide" ? false : seatFlipped(office, office === "house" ? seat.geoid ?? seat.seatId : seat.stateAbbr, r, seat.results),
       totalVotes: r.totalVotes ?? null,
-      uncontested: noOpponent(r),
+      uncontested: noOpponent(r) && !runnerUp,
       unopposed: shownUnopposed(r),
     });
   }
@@ -619,6 +631,25 @@ function calendarRunoff(office: PastElectionOffice, stateAbbr: string, year: num
   return raceCalendar.some((r) => r.kind === kind && r.state === stateAbbr && r.year === year
     && (kind !== "H" || r.seat === seatName)
     && (r.raceClass === "Special") === isSpecial && r.runoff);
+}
+
+/** The Turnout section of the Senate, governor and House seat pages: the votes in each election of the
+ *  seat's Vote History, oldest first. A race decided in a runoff counts the runoff, as everywhere. */
+export function raceTurnout(office: "senate" | "governor" | "house", seatId: string, results: PastResult[]): RaceTurnoutYear[] {
+  const place = seatId.toUpperCase().replace(office === "senate" ? /-?2$/ : /$^/, "");
+  const word = office === "senate" ? "U.S. Senate" : office === "governor" ? "Governor" : "U.S. House";
+  return [...results].sort((a, b) => a.year - b.year).map((r) => {
+    const special = isSpecialType(r.electionType);
+    const key = `${office}-${place}-${r.year}${special ? "-special" : ""}`;
+    const votes = r.totalVotes || (r.demVotes ?? 0) + (r.repVotes ?? 0);
+    return {
+      year: r.year,
+      votes: votes > 0 ? votes : null,
+      race: `${word}${special ? " special" : ""}`,
+      unopposed: noOpponent(r) || undefined,
+      runoff: DECIDED_ON[key]?.label === "Runoff" || calendarRunoff(office, place.slice(0, 2), r.year, special, office === "house" ? place : undefined) || undefined,
+    };
+  });
 }
 
 // ── Assembly ──────────────────────────────────────────────────────────────────
@@ -751,9 +782,10 @@ export function getPastElection(office: PastElectionOffice, seatIdRaw: string, y
 
   const demParty: Party = r.demParty ?? "D";
   const repParty: Party = r.repParty ?? "R";
-  const margin = r.margin ?? parseFloat((r.repPct - r.demPct).toFixed(2));
+  const margin = exactMargin(r);
   const winner: "dem" | "rep" = margin < 0 ? "dem" : "rep";
   const uncontested = noOpponent(r);
+  const second = runnerUpOf(office, seat, r);
 
   // A ranked-choice race's first-choice party vote, where TPL reads it in place of the result shown
   // (data/rcvPartyVote.ts; 2026: tpl_margin in the results snapshot).
@@ -790,7 +822,7 @@ export function getPastElection(office: PastElectionOffice, seatIdRaw: string, y
 
   const prevResult = [...seat.results].filter((x) => x.year < year).sort((a, b) => b.year - a.year)[0] ?? null;
   const previous = prevResult ? (() => {
-    const pm = prevResult.margin ?? (prevResult.repPct - prevResult.demPct);
+    const pm = exactMargin(prevResult);
     const pWinnerDem = pm < 0;
     return {
       year: prevResult.year,
@@ -991,8 +1023,13 @@ export function getPastElection(office: PastElectionOffice, seatIdRaw: string, y
     dateLabel,
     dem: candidate("dem"),
     rep: candidate("rep"),
-    otherVotes,
-    otherPct,
+    runnerUp: !second ? null : {
+      name: second.name, party: second.party, pct: second.pct, votes: second.votes, incumbent: false, appointed: false,
+      partyLabel: second.partyLabel, photo: candidatePhoto(second.name, seat.stateAbbr), war: null,
+      lead: rowLead({ ...r, runnerUp: second }), voteLead: Math.max(r.demVotes ?? 0, r.repVotes ?? 0) - second.votes,
+    },
+    otherVotes: second && otherVotes != null ? Math.max(0, otherVotes - second.votes) : otherVotes,
+    otherPct: second && otherPct != null ? Math.max(0, round2(otherPct - second.pct)) : otherPct,
     totalVotes,
     margin,
     // A bloc margin (2026 Alaska) is the parties' votes, not the two named candidates'.
@@ -1123,7 +1160,7 @@ function specialPastElection(office: PastElectionOffice, page: SpecialPage): Pas
   const prevResult = [...seat.results].filter((x) => generalElectionDate(x.year) < startedOn)
     .sort((a, b) => b.year - a.year)[0] ?? null;
   const previous = prevResult ? (() => {
-    const pm = prevResult.margin ?? (prevResult.repPct - prevResult.demPct);
+    const pm = exactMargin(prevResult);
     const dem = pm < 0;
     return {
       year: prevResult.year, margin: pm, totalVotes: prevResult.totalVotes ?? null,
@@ -1206,7 +1243,7 @@ function specialPastElection(office: PastElectionOffice, page: SpecialPage): Pas
     runoff, firstRound, partyMargin: null, pollsReadPartyVote: false,
     decidedOn: s.date,
     dateLabel: `${runoff ? "Runoff" : "Special election"}, ${formatLongDate(s.date)}`,
-    dem: candidate("dem"), rep: candidate("rep"),
+    dem: candidate("dem"), rep: candidate("rep"), runnerUp: null,
     otherVotes, otherPct: otherVotes != null && total ? parseFloat(((otherVotes / total) * 100).toFixed(2)) : null,
     totalVotes: total, margin,
     voteMargin: demVotes != null && repVotes != null ? repVotes - demVotes : null,
@@ -1236,6 +1273,24 @@ function statewideSourceLabel(source: string): string {
   return source === "medsl" ? "MIT Election Lab precinct returns, summed by county" : source === "civicapi" ? "official counts via civicAPI" : source === "wikipedia" ? "state canvass via Wikipedia" : source === "openelections" ? "county returns via OpenElections" : source === "la_sos" ? "Louisiana Secretary of State" : source === "in_sos" ? "Indiana Election Division" : source === "vest" ? "Voting and Election Science Team precinct returns, summed by county" : source === "state_file" ? "state election office returns" : source === "state" ? "state election board returns, summed by county" : source === "heda" ? "precinct returns from the Harvard Election Data Archive, summed by county" : source;
 }
 
+/** The row's stored margin, from its votes where they say the same: a stored 7.45 prints 7.5 when the votes give 7.445. */
+function exactMargin(r: PastResult): number {
+  const stored = r.margin ?? r.repPct - r.demPct, votes = rowMargin(r);
+  return Math.abs(votes - stored) < 0.05 ? votes : stored;
+}
+
+/** Who finished second in a race, where that is neither the row's listed Democrat nor its Republican. */
+function runnerUpOf(office: PastElectionOffice, seat: Seat, r: PastResult): RowRunnerUp | undefined {
+  const live = results2026.get(r);
+  if (live) {
+    const s = secondOutside(live);
+    return s ? { name: s.name, party: s.party, partyLabel: s.partyLabel, votes: s.votes, pct: s.pct } : undefined;
+  }
+  if (!r.totalVotes || isSpecialType(r.electionType)) return undefined;
+  const past = outsideRunnerUp(office, office === "house" ? seat.seatId.toUpperCase() : seat.stateAbbr, r.year);
+  return past ? { ...past, pct: (past.votes / r.totalVotes) * 100 } : undefined;
+}
+
 // ── The state's ballot ────────────────────────────────────────────────────────
 
 /** Every race with a page on the state's ballot in `year`: President, Senate (regular and
@@ -1247,7 +1302,8 @@ function stateBallot(stateAbbr: string, year: number, selfHref: string): StateBa
       if (seat.stateAbbr !== stateAbbr) continue;
       const r = seat.results.find((x) => x.year === year);
       if (!r || !hasPage(r)) continue;
-      const m = r.margin ?? r.repPct - r.demPct;
+      const ballotSecond = runnerUpOf(office, seat, r);
+      const m = exactMargin(r);
       const demWon = m < 0;
       const party = (demWon ? r.demParty ?? "D" : r.repParty ?? "R") as Party;
       const prev = [...seat.results].filter((x) => x.year < year).sort((a, b) => b.year - a.year)[0];
@@ -1265,7 +1321,7 @@ function stateBallot(stateAbbr: string, year: number, selfHref: string): StateBa
         district: office === "house" ? seat.district ?? 1 : null,
         winner: (demWon ? r.demCandidate : r.repCandidate) ?? "",
         winnerParty: party,
-        margin: Math.abs(m),
+        margin: ballotSecond ? rowLead({ ...r, runnerUp: ballotSecond }) : Math.abs(m),
         flip,
         self: href === selfHref,
       });

@@ -15,6 +15,7 @@ import { countyTplForState } from "@/lib/countyTpl";
 import { countyLeanTrend } from "@/lib/leanTrend";
 import { pastElectionHref } from "@/lib/pastElections";
 import { countyTurnoutHistory } from "@/lib/countyTurnout";
+import { statewideCounties, statewideHref, statewideSeats } from "@/lib/statewideRaces";
 import { countyModelSlice } from "@/lib/modelSlices";
 import type { DetailPastResult } from "@/components/PastResultsSections";
 import type { CountyCompareData, CountyPagePayload } from "@/lib/countyPagePayload";
@@ -95,6 +96,41 @@ function senateSeatHref(
   const classHref = seats.find((seat) => seat.pastResults.some((result) => result.seatClass === seatClass))?.href
     ?? `/senate/${stateAbbr.toLowerCase()}`;
   return pastElectionHref("senate", classHref.split("/").pop() ?? "", year) ?? classHref;
+}
+
+/** The county's own result in every tracked state office below governor (attorney general, secretary
+ *  of state…), newest first, then in ballot order. A race with one candidate is left out, as on the
+ *  House pages' State Offices tab. */
+function stateOfficeResults(fips: string, stateAbbr: string): DetailPastResult[] {
+  return statewideSeats()
+    .filter((seat) => seat.stateAbbr === stateAbbr)
+    .sort((a, b) => a.order - b.order || a.label.localeCompare(b.label, "en", { numeric: true }))
+    .flatMap((seat) => seat.races.flatMap((race): DetailPastResult[] => {
+      const r = race.result;
+      const county = statewideCounties(race.raceId).get(fips);
+      if (!county || !r.demCandidate || !r.repCandidate) return [];
+      // Swing against the seat's previous regular election, when both were a Democrat against a Republican.
+      const prev = race.special ? undefined : seat.races.filter((x) => !x.special && x.year < race.year).sort((a, b) => b.year - a.year)[0];
+      const twoParty = (x: typeof race) => !!x.result.demCandidate && !!x.result.repCandidate && !x.result.demParty && !x.result.repParty;
+      const before = prev && twoParty(prev) && twoParty(race) ? statewideCounties(prev.raceId).get(fips) : undefined;
+      return [{
+        year: race.year,
+        demPct: county.demPct,
+        repPct: county.repPct,
+        demVotes: county.demVotes,
+        repVotes: county.repVotes,
+        demCandidate: r.demCandidate,
+        repCandidate: r.repCandidate,
+        demParty: r.demParty,
+        repParty: r.repParty,
+        demIncumbent: r.demIncumbent,
+        repIncumbent: r.repIncumbent,
+        electionType: `${seat.label}${race.special ? " Special" : ""}`,
+        electionHref: statewideHref(seat.seatId, race.year),
+        swing: before ? parseFloat((county.margin - before.margin).toFixed(1)) : null,
+      }];
+    }))
+    .sort((a, b) => b.year - a.year);
 }
 
 /** "How X compares": the county's TPL, its state's, the median state's and every county in the state. */
@@ -355,7 +391,7 @@ export function buildCountyPayload(fips: string): CountyPagePayload | null {
 
   return {
     fips, stateAbbr: county.state, stateName, countyName: county.countyName, areaLabel,
-    results, tpl, trendLast: trend ? trend.last : null, facts,
+    results, stateOffices: stateOfficeResults(fips, county.state), tpl, trendLast: trend ? trend.last : null, facts,
     description: countyDescription(fips) ?? null,
     demographics: demographics ?? null,
     turnout,

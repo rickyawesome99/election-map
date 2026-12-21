@@ -53,6 +53,8 @@ type Selection = {
   moreInfoHref: string | null;
   /** This area's race in MapSlice.names; null where it has no single race. */
   nameKey: string | null;
+  /** Who finished second, where that is not one of the result's two sides. */
+  runnerUp?: MapSlice["entries"][string]["runnerUp"];
   /** Control view: the shown race changed party hands / its winner was never seated. */
   flipped?: boolean;
   notSeated?: boolean;
@@ -244,20 +246,20 @@ const GeoLayer = memo(function GeoLayer({
           const gr = entries[key];
           result = gr ? resultOf(key) : null;
           hasElection = gr ? hasElectionInState(raceType, year, gr.stateAbbr ?? "", specialOnly) : false;
-          sel = gr ? { key, title: gr.label ?? key, subtitle: gr.stateName ?? "", hasElection, result, moreInfoHref: gr.moreInfoHref ?? null, nameKey: gr.nameKey ?? null, flipped: !!gr.flipped, notSeated: !!gr.notSeated } : null;
+          sel = gr ? { key, title: gr.label ?? key, subtitle: gr.stateName ?? "", hasElection, result, moreInfoHref: gr.moreInfoHref ?? null, nameKey: gr.nameKey ?? null, runnerUp: gr.runnerUp, flipped: !!gr.flipped, notSeated: !!gr.notSeated } : null;
         } else {
           key = String((geo as GeoFeature).id ?? "").padStart(2, "0");
           const gr = entries[key];
           result = gr ? resultOf(key) : null;
           hasElection = gr ? hasElectionInState(raceType, year, gr.stateAbbr ?? "", specialOnly) : false;
           const href = specialOnly ? (gr?.specialMoreInfoHref ?? gr?.moreInfoHref) : gr?.moreInfoHref;
-          sel = gr ? { key, title: gr.stateName ?? key, subtitle: "", hasElection, result, moreInfoHref: href ?? null, nameKey: gr.nameKey ?? null, flipped: !!(specialOnly ? gr.specialFlipped : gr.flipped) } : null;
+          sel = gr ? { key, title: gr.stateName ?? key, subtitle: "", hasElection, result, moreInfoHref: href ?? null, nameKey: gr.nameKey ?? null, runnerUp: specialOnly ? undefined : gr.runnerUp, flipped: !!(specialOnly ? gr.specialFlipped : gr.flipped) } : null;
         }
         const isSelected = selectedKey === key;
         const clickable = result !== null;
         const controlColor = result && (result.margin > 0 ? CONTROL_R : CONTROL_D);
         const fill = !result ? (hasElection ? t.mapUnfilled : t.noElection)
-          : !control ? getRaceColor(result.margin)
+          : !control ? getRaceColor(sel?.runnerUp?.lead ?? result.margin)
           : sel?.notSeated ? t.mapUnfilled
           : sel?.flipped ? flipFill(controlColor!) : controlColor!;
         return (
@@ -441,6 +443,7 @@ export default function NationalCountyMap({ theme: t }: { theme: Theme }) {
       ...base, kind: "result",
       dem: { name: demName, party: demParty, pct: r.demPct, votes: r.demVotes, incumbent: names?.[2] === 0, note: r.margin > 0 ? undefined : winnerNote },
       rep: { name: repName, party: repParty, pct: r.repPct, votes: r.repVotes, incumbent: names?.[2] === 1, note: r.margin > 0 ? winnerNote : undefined },
+      ...(sel.runnerUp ? { third: sel.runnerUp, lead: { party: r.margin > 0 ? repParty : demParty, letter: r.margin > 0 ? repParty : demParty, size: Math.abs(sel.runnerUp.lead) } } : {}),
       margin: r.margin, totalVotes: r.totalVotes,
     };
   };

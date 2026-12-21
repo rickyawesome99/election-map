@@ -1,11 +1,9 @@
 import Link from "next/link";
-// The pill row above a race page's title: state · office · rating · who holds the seat.
-// The rating pill and any special-election badge are passed in by the page.
+// The pill row above a race page's title: state · office.
 
-const NEUTRAL = { background: "var(--app-tab-bg)", color: "var(--app-text-muted)" } as const;
 // State and office pills are links, so they read in the primary text color.
 const LINK_PILL = { background: "var(--app-tab-bg)", color: "var(--app-text-primary)" } as const;
-/** Every pill in the row shares this size: the page's rating pill and special badge use it too. */
+/** Every pill shares this size: the forecast line's rating pill uses it too. */
 export const PILL = "text-xs font-bold px-2.5 py-1 rounded-full shrink-0";
 
 const OFFICE = {
@@ -28,26 +26,6 @@ export function OfficePill({ office }: { office: keyof typeof OFFICE }) {
   return (
     <Link prefetch={false} href={o.href} aria-label={`${o.label} forecast`} className={`${PILL} ix-lift hover:underline`} style={LINK_PILL}>
       {o.label}
-    </Link>
-  );
-}
-
-/** Who holds the seat going in, in the party color. null = no holder on file (shown as an open seat). */
-export function HeldPill({ party }: { party: "D" | "R" | "I" | null }) {
-  const label = party === "R" ? "Republican-held" : party === "D" ? "Democratic-held" : party === "I" ? "Independent-held" : "Open Seat";
-  const bg = party === "R" ? "var(--party-rep)" : party === "D" ? "var(--party-dem)" : party === "I" ? "var(--party-ind)" : null;
-  return <span className={PILL} style={bg ? { background: bg, color: "#fff" } : NEUTRAL}>{label}</span>;
-}
-
-export type SeatNavLink = { href: string; label: string };
-
-/** Which of the state's two Senate seats this page is ("Seat 1" / "Seat 2"). A link to the other
- *  seat's page when it has one; otherwise a plain label. */
-export function SeatPill({ seat, other }: { seat: 1 | 2; other: SeatNavLink | null }) {
-  if (!other) return <span className={PILL} style={NEUTRAL}>Seat {seat}</span>;
-  return (
-    <Link prefetch={false} href={other.href} title={`Go to ${other.label}`} aria-label={`Seat ${seat}. Go to ${other.label}`} className={`${PILL} ix-lift hover:underline`} style={LINK_PILL}>
-      Seat {seat}
     </Link>
   );
 }

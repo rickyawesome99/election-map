@@ -11,6 +11,7 @@ data-entry/precincts/raw/official/ma/{year}/. Output: raw/medsl/{year}/by_state/
 For the 2012–2015 legislature gaps (docs/LEG_2012_2015_SOURCES.md):
   python3 scripts/precincts/fetch_massachusetts.py 2012          (House and Senate)
   python3 scripts/precincts/fetch_massachusetts.py 2014 senate
+  python3 scripts/precincts/fetch_massachusetts.py 2012 ushouse   (U.S. House; "ussenate" for the U.S. Senate)
   python3 scripts/precincts/build_results_medsl.py 2012 MA --variant official --only SLDU,SLDL
 """
 from __future__ import annotations
@@ -30,7 +31,7 @@ ROOT = Path(__file__).resolve().parents[2]
 RAW = ROOT / "data-entry" / "precincts" / "raw"
 BASE = "https://electionstats.state.ma.us"
 UA = {"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) Chrome/120 Safari/537.36"}
-OFFICES = {"house": (8, "SLDL"), "senate": (9, "SLDU")}
+OFFICES = {"house": (8, "SLDL"), "senate": (9, "SLDU"), "ushouse": (5, "USH"), "ussenate": (6, "USS"), "president": (1, "PRES"), "governor": (3, "GOV")}  # federal added 2026-12-20
 PARTY = {"Democratic": "DEMOCRAT", "Republican": "REPUBLICAN", "Libertarian": "LIBERTARIAN", "Green-Rainbow": "GREEN", "Unenrolled": "INDEPENDENT"}
 
 
@@ -71,6 +72,10 @@ def main() -> None:
     for chamber in which:
         oid, office = OFFICES[chamber]
         for eid, district in elections(year, oid, folder):
+            if office == "USH":
+                district = str(int(re.search(r"\d+", district).group(0)))
+            elif office in ("USS", "PRES", "GOV"):
+                district = ""
             text = get(f"{BASE}/elections/download/{eid}/precincts_include:1/", folder / f"{eid}.csv")
             grid = list(csv.reader(io.StringIO(text)))
             head, parties = grid[0], grid[1]
@@ -83,13 +88,14 @@ def main() -> None:
                 precinct = f"Ward {ward} Pct {pct}" if ward and ward != "-" else f"Pct {pct}"
                 for j, name, party in cands:
                     v = int(r[j].replace(",", "") or 0)
-                    rows.append((town_county.get(town.upper(), ""), town.upper(), precinct.upper(), office, district, name.upper(),
+                    nm = re.split(r"\s+(?:and|&)\s+", name)[0] if office in ("PRES", "GOV") else name  # a ticket is its first name
+                    rows.append((town_county.get(town.upper(), ""), town.upper(), precinct.upper(), office, district, nm.upper(),
                                  PARTY.get(party, party.upper()), name == "All Others", "TOTAL", v))
     df = pd.DataFrame(rows, columns=["county", "jurisdiction", "precinct", "office", "district", "candidate", "party", "writein", "mode", "votes"])
     dest = RAW / "medsl" / str(year) / "by_state"
     dest.mkdir(parents=True, exist_ok=True)
     out = dest / "MA.official.parquet"
-    if out.exists() and len(which) < 2:  # keep the other chamber's rows from an earlier run
+    if out.exists() and len(which) < len(OFFICES):  # keep the other offices' rows from an earlier run
         old = pd.read_parquet(out)
         df = pd.concat([old[~old["office"].isin(set(df["office"]))], df], ignore_index=True)
     df.to_parquet(out, index=False)

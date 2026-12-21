@@ -1,6 +1,8 @@
 import { senateNoElection, senateHoldovers, governorNoElection, electionYear, presPastResults, type NoElectionEntry } from "@/data/forecastData";
 import { forecastsFor, type ForecastedRace } from "@/lib/final2026";
 import { popVoteData } from "@/data/popVoteData";
+import { outsideRunnerUpOf } from "@/data/outsideRunnerUps";
+import type { RowRunnerUp } from "@/lib/rowMargin";
 import { candidateSlug, canonicalCandidateName } from "./candidateSlug";
 
 // ── Types ─────────────────────────────────────────────────────────────────────
@@ -25,6 +27,8 @@ export type CandidateHistoryEntry = {
   repEV?: number;
   incumbent: boolean;
   isCurrent: boolean;
+  /** Who finished second, where that is neither major-party nominee on file. */
+  runnerUp?: RowRunnerUp;
 };
 
 export type CandidatePage = {
@@ -70,6 +74,7 @@ type RawEntry = {
   repEV?: number;
   incumbent: boolean;
   isCurrent: boolean;
+  runnerUp?: RowRunnerUp;
   currentPosition?: string;
   probability?: number;
   rating?: string;
@@ -168,6 +173,7 @@ function collectFromRaces(races: ForecastedRace[], racePathPrefix: string): RawE
 
     // Past results
     for (const res of race.pastResults ?? []) {
+      const runnerUp = outsideRunnerUpOf(race.raceType, race.raceType === "house" ? race.name : race.id.slice(0, 2), res);
       if (isValidName(res.demCandidate)) {
         entries.push({
           name: res.demCandidate,
@@ -185,6 +191,7 @@ function collectFromRaces(races: ForecastedRace[], racePathPrefix: string): RawE
           repVotes: res.repVotes,
           incumbent: res.demIncumbent ?? false,
           isCurrent: false,
+          runnerUp,
           opponentParty: res.repParty ?? "R",
           opponentName: isValidName(res.repCandidate) ? res.repCandidate : undefined,
         });
@@ -206,6 +213,7 @@ function collectFromRaces(races: ForecastedRace[], racePathPrefix: string): RawE
           repVotes: res.repVotes,
           incumbent: res.repIncumbent ?? false,
           isCurrent: false,
+          runnerUp,
           opponentParty: res.demParty ?? "D",
           opponentName: isValidName(res.demCandidate) ? res.demCandidate : undefined,
         });
@@ -237,6 +245,7 @@ function collectFromNoElection(
 
     // Past results
     for (const res of entry.pastResults ?? []) {
+      const runnerUp = outsideRunnerUpOf(raceType, entry.abbr, res);
       if (isValidName(res.demCandidate)) {
         entries.push({
           name: res.demCandidate,
@@ -254,6 +263,7 @@ function collectFromNoElection(
           repVotes: res.repVotes,
           incumbent: res.demIncumbent ?? false,
           isCurrent: false,
+          runnerUp,
           opponentParty: res.repParty ?? "R",
           opponentName: isValidName(res.repCandidate) ? res.repCandidate : undefined,
         });
@@ -275,6 +285,7 @@ function collectFromNoElection(
           repVotes: res.repVotes,
           incumbent: res.repIncumbent ?? false,
           isCurrent: false,
+          runnerUp,
           opponentParty: res.demParty ?? "D",
           opponentName: isValidName(res.demCandidate) ? res.demCandidate : undefined,
         });
@@ -496,6 +507,7 @@ function buildIndex(): Map<string, CandidatePage> {
       repEV: e.repEV,
       incumbent: e.incumbent,
       isCurrent: e.isCurrent,
+      ...(e.runnerUp ? { runnerUp: e.runnerUp } : {}),
     }));
 
     // currentPosition: prefer explicit incumbent flag from 2026 race, fall back to no-election lookup

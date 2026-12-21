@@ -13,6 +13,8 @@ export type NormalizedResult = {
   demIsRep?: boolean;
 };
 
+export type SliceRunnerUp = { name: string; tag: string; votes: number; pct: number; lead: number };
+
 export type SliceEntry = {
   result: NormalizedResult | null;
   special?: NormalizedResult | null;
@@ -31,6 +33,9 @@ export type SliceEntry = {
   flipped?: boolean;
   /** The same for `special`. */
   specialFlipped?: boolean;
+  /** The race's runner-up where that is not one of `result`'s two sides, with the winner's lead over them
+   * (R-positive): the map colours by it and the hover card headlines it. `result.margin` stays R minus D. */
+  runnerUp?: SliceRunnerUp;
   /** The winner never took the seat (an uncertified race), so Control leaves the area unfilled. */
   notSeated?: boolean;
 };

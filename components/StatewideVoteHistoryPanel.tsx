@@ -4,6 +4,7 @@ import Link from "next/link";
 import StateVoteHistoryChart from "./StateVoteHistoryChart";
 import VoteHistoryTabbedSection from "./VoteHistoryTabbedSection";
 import CandidateLink from "./CandidateLink";
+import { rowLead, type RowRunnerUp } from "@/lib/rowMargin";
 import { HeadToHead, ResultRowFrame, RowEyebrow, RowMargin, RowYear, Side } from "./ResultRowKit";
 
 export type StatewideHistoryEntry = {
@@ -20,6 +21,8 @@ export type StatewideHistoryEntry = {
   repCandidate?: string;
   demIncumbent?: boolean;
   repIncumbent?: boolean;
+  /** Who finished second, where that is not the listed Democrat or Republican: takes the losing side's place in the row. */
+  runnerUp?: RowRunnerUp;
 };
 
 type ChartResult = { year: number; race: string; demPct: number; repPct: number; label?: string };
@@ -76,12 +79,17 @@ export function ResultCard({ entry, state }: { entry: StatewideHistoryEntry; /**
 /** The same result as one head-to-head row (the state page's results list; ResultRowKit). */
 export function ResultRow({ entry, state, delay }: { entry: StatewideHistoryEntry; state?: string; delay?: number }) {
   const winner = entry.demPct > entry.repPct ? "D" : "R";
-  const two = entry.demPct + entry.repPct;
-  const side = (party: "D" | "R") => {
-    const dem = party === "D";
-    const candidate = dem ? entry.demCandidate : entry.repCandidate;
-    const votes = dem ? entry.demVotes : entry.repVotes;
-    const incumbent = dem ? entry.demIncumbent : entry.repIncumbent;
+  const second = entry.runnerUp;
+  const sideOf = (slot: "D" | "R") => {
+    const dem = slot === "D";
+    if (second && slot !== winner) return { candidate: second.name, votes: second.votes, pct: second.pct, incumbent: false, party: second.party, tag: second.partyLabel ?? second.party, linked: false };
+    return { candidate: dem ? entry.demCandidate : entry.repCandidate, votes: dem ? entry.demVotes : entry.repVotes, pct: dem ? entry.demPct : entry.repPct, incumbent: dem ? entry.demIncumbent : entry.repIncumbent, party: slot, tag: slot as string, linked: true };
+  };
+  const left = sideOf("D"), right = sideOf("R");
+  const two = left.pct + right.pct;
+  const side = (slot: "D" | "R") => {
+    const dem = slot === "D";
+    const { candidate, votes, pct, incumbent, party, tag, linked } = dem ? left : right;
     // The incumbent mark: a party-colored asterisk after the Democrat's name and before the
     // Republican's, on the side facing the other candidate.
     return (
@@ -91,13 +99,13 @@ export function ResultRow({ entry, state, delay }: { entry: StatewideHistoryEntr
         top={
           <span className="inline-flex max-w-full items-center gap-1.5" title={incumbent ? `${candidate ?? ""} (incumbent)` : undefined}>
             {incumbent && !dem && <span className="shrink-0 self-start font-bold leading-none -mr-1" style={{ color: "var(--party-rep)" }} aria-label="incumbent">*</span>}
-            <span className="min-w-0 truncate">{candidate ? <CandidateLink name={candidate} state={state} className="relative pointer-events-auto hover:underline" /> : (dem ? "Democrat" : "Republican")}</span>
+            <span className="min-w-0 truncate">{candidate && linked ? <CandidateLink name={candidate} state={state} className="relative pointer-events-auto hover:underline" /> : candidate ?? (dem ? "Democrat" : "Republican")}</span>
             {incumbent && dem && <span className="shrink-0 self-start font-bold leading-none -ml-1" style={{ color: "var(--party-dem)" }} aria-label="incumbent">*</span>}
             {/* The party letter, so the party never rests on the colour alone. */}
-            {candidate && <span className="shrink-0 text-[11px] font-semibold" style={{ color: "var(--app-text-very-muted)" }}>({party})</span>}
+            {candidate && <span className="shrink-0 text-[11px] font-semibold" style={{ color: "var(--app-text-very-muted)" }}>({tag})</span>}
           </span>
         }
-        headline={`${(dem ? entry.demPct : entry.repPct).toFixed(1)}%`}
+        headline={`${pct.toFixed(1)}%`}
         detail={votes?.toLocaleString() ?? "—"}
       />
     );
@@ -107,8 +115,8 @@ export function ResultRow({ entry, state, delay }: { entry: StatewideHistoryEntr
       delay={delay}
       link={entry.href && <Link prefetch={false} href={entry.href} aria-label={`${entry.year} ${entry.label} results`} className="absolute inset-0" />}
       left={<RowYear year={entry.year}><RowEyebrow>{entry.label}</RowEyebrow></RowYear>}
-      middle={<HeadToHead dem={side("D")} rep={side("R")} split={two > 0 ? (entry.demPct / two) * 100 : null} />}
-      margin={<RowMargin party={winner} value={`${winner}+${Math.abs(entry.demPct - entry.repPct).toFixed(1)}`} />}
+      middle={<HeadToHead dem={side("D")} rep={side("R")} split={two > 0 ? (left.pct / two) * 100 : null} parties={[left.party, right.party]} />}
+      margin={<RowMargin party={winner} value={`${winner}+${(second ? rowLead(entry) : Math.abs(entry.demPct - entry.repPct)).toFixed(1)}`} />}
     />
   );
 }

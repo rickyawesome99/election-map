@@ -1,6 +1,6 @@
 # Statewide races by congressional district: coverage
 
-668 tracked races, 5948 district rows. counties + precinct votes: 317, counties + top of ticket: 223, statewide: 117, official: 7, none: 4.
+668 tracked races, 5943 district rows. counties + precinct votes: 317, counties + top of ticket: 222, statewide: 117, official: 7, none: 5.
 
 - `official`: a by-district count published by the state (Texas Legislative Council, 2022 and 2024).
 - `statewide`: a one-district state; the district is the state.
@@ -16,6 +16,7 @@
 - la-commissioner-of-agriculture-and-forestry-2023: no county results for this race (statewide_races.csv status no_county)
 - la-commissioner-of-insurance-2023: no county results for this race (statewide_races.csv status no_county)
 - ok-auditor-and-inspector-2026: no county results for this race (statewide_races.csv status no_county)
+- ok-corporation-commission-seat-1-2016: no county results for this race (statewide_races.csv status no_county)
 - ok-insurance-commissioner-2022: no county results for this race (statewide_races.csv status no_county)
 
 ## counties + top of ticket
@@ -200,7 +201,6 @@
 - ok-attorney-general-2026: census blocks, 119th Congress; divided counties by 2026 GOV+USS
 - ok-auditor-and-inspector-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS
 - ok-commissioner-of-labor-2026: census blocks, 119th Congress; divided counties by 2026 GOV+USS
-- ok-corporation-commission-seat-1-2016: census blocks, 116th Congress; divided counties by 2016 USS+PRES
 - ok-corporation-commission-seat-2-2024: census blocks, 119th Congress; divided counties by 2024 PRES
 - ok-corporation-commission-seat-3-2026: census blocks, 119th Congress; divided counties by 2026 GOV+USS
 - ok-insurance-commissioner-2026: census blocks, 119th Congress; divided counties by 2026 GOV+USS

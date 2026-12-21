@@ -5,6 +5,8 @@ import { filterMapZoomEvent } from "@/lib/mapZoom";
 import { fitStateProjection, type ProjectionConfig } from "@/lib/mapProjection";
 import { ComposableMap, Geographies, Geography, ZoomableGroup } from "react-simple-maps";
 import { getRaceColor } from "@/lib/colorScale";
+import { outsideRunnerUpOf } from "@/data/outsideRunnerUps";
+import { signedLead } from "@/lib/rowMargin";
 import type { RaceForecast, PastResult } from "@/data/forecastData";
 import { useDarkMode, usePageBg } from "@/lib/useDarkMode";
 import { useMapTooltip } from "@/lib/useMapTooltip";
@@ -94,13 +96,20 @@ function normalizeDistrictGeography(geo: DistrictGeo): DistrictGeo {
 
 const TIP_WIDTH = 190;
 
+/** Who finished second where that is not the listed Democrat or Republican, and the winner's lead over second place (R-positive). */
+function standing(name: string, result: PastResult) {
+  const second = outsideRunnerUpOf("house", name, result);
+  return { second, margin: second ? signedLead({ ...result, runnerUp: second }) : result.repPct - result.demPct };
+}
+
 /** A district's hover card: name, margin, the two candidates' shares and votes. Pinned by a press
  *  that doesn't open the race (a phone's tap), the same card takes a close button (`aside`) and a
  *  link to the race (`footer`). */
 function DistrictCard({ hovered, year, boxRef, aside, footer }: { hovered: HoveredDistrict; year: number; boxRef?: React.Ref<HTMLDivElement>; aside?: React.ReactNode; footer?: React.ReactNode }) {
   const pinned = !!(aside || footer);
   const { district, result } = hovered;
-  const margin = result.repPct - result.demPct;
+  const { second, margin } = standing(district.name, result);
+  const secondColor = second && (second.party === "D" ? "var(--party-dem)" : second.party === "R" ? "var(--party-rep)" : "var(--party-ind)");
   const marginLabel = margin <= 0 ? `D+${Math.abs(margin).toFixed(1)}` : `R+${margin.toFixed(1)}`;
   const marginColor = margin <= 0 ? "var(--party-dem)" : "var(--party-rep)";
   const hasVotes = result.demVotes != null && result.repVotes != null;
@@ -137,6 +146,12 @@ function DistrictCard({ hovered, year, boxRef, aside, footer }: { hovered: Hover
                 {result.repCandidate} (R){result.repIncumbent ? <span style={{ opacity: 0.7 }}> (inc)</span> : null}
               </span>
               <span className="font-semibold shrink-0" style={{ color: "var(--party-rep)", fontSize: 11 }}>{result.repPct.toFixed(1)}%</span>
+            </div>
+          )}
+          {second && (
+            <div className="flex justify-between items-baseline">
+              <span className="truncate mr-1" style={{ color: secondColor, fontSize: 11 }}>{second.name} ({second.partyLabel ?? second.party})</span>
+              <span className="font-semibold shrink-0" style={{ color: secondColor, fontSize: 11 }}>{second.pct.toFixed(1)}%</span>
             </div>
           )}
         </div>
@@ -286,7 +301,7 @@ export default function HousePastMap({
                   const geoId = geo.properties?.GEOID as string | undefined;
                   if (!isCongressionalDistrictGeoid(geoId, stateFips)) return null;
                   const entry = geoId ? resultByGeoid.get(geoId) : undefined;
-                  const margin = entry ? entry.result.repPct - entry.result.demPct : 0;
+                  const margin = entry ? standing(entry.district.name, entry.result).margin : 0;
                   const fill = entry ? getRaceColor(margin) : "var(--app-tab-bg)";
                   const isSelected = selected?.geoid === entry?.geoid;
                   return (

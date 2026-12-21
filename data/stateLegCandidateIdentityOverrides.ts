@@ -139,4 +139,6 @@ export const STATE_LEG_IDENTITY_SPLIT: IdentityRuling[] = [
 
 // The name a merged person's page shows, when the most-used spelling is not the right one:
 // [state, spelling exactly as the data carries it, why]. Beats the sitting member's roster spelling.
-export const STATE_LEG_DISPLAY_NAME: [abbr: string, spelling: string, note: string][] = [];
+export const STATE_LEG_DISPLAY_NAME: [abbr: string, spelling: string, note: string][] = [
+  ["LA", "Joe Stagni", "his newest filing prints the nickname in quotes and no first name"],
+];

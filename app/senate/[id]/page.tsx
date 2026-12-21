@@ -1,13 +1,14 @@
+import { swingMargin } from "@/lib/rowMargin";
 import Link from "next/link";
-import { candidatePageHref } from "@/lib/candidatePages";
 import { senateData, senateNoElection, senateHoldovers, electionYear, type PastResult } from "@/data/forecastData";
-import { getRatingColors } from "@/lib/colorScale";
-import RaceHero, { titleSize } from "@/components/RaceHero";
+import { projectedMarginColor } from "@/lib/colorScale";
+import ForecastLine from "@/components/ForecastLine";
+import SeatHeader, { lastElection, type SeatCard } from "@/components/SeatHeader";
 import { RaceRail, type RailItem } from "@/components/RaceLocator";
 import { getNationalMargin } from "@/lib/statewideMargins";
 import { notFound } from "next/navigation";
 import { candidatePhoto } from "@/lib/candidatePhotos";
-import { AboutRaceCard, incumbentFact, StateDemographicsSubsection, CandidatesLedgerSection, CurrentIncumbentLedgerRow, LedgerSectionHead, PastElectionResultsSection, type DetailPastResult } from "@/components/RaceDetailSections";
+import { AboutRaceCard, StateDemographicsSubsection, CandidatesLedgerSection, LedgerSectionHead, PastElectionResultsSection, type DetailPastResult } from "@/components/RaceDetailSections";
 import PastElectionCountyMap from "@/components/PastElectionCountyMap";
 import ProjectedVoteSection, { ProjectedVoteFootnote, withProjectedVotes } from "@/components/ProjectedVoteSection";
 import ElectionResultSection, { ElectionResultFootnote, ElectionResultSplit, electionResultMeta, raceMapProps } from "@/components/ElectionResultSection";
@@ -15,11 +16,11 @@ import PastElectionMapPanel from "@/components/PastElectionMapPanel";
 import { raceResult2026 } from "@/lib/raceResults2026";
 import SeatVoteHistoryChart from "@/components/SeatVoteHistoryChart";
 import VoteHistoryTabbedSection from "@/components/VoteHistoryTabbedSection";
+import RaceTurnoutGraph from "@/components/RaceTurnoutGraph";
 import { forecastRace, raceCard, projectRaceResults, projectedCountyMapEntries } from "@/lib/final2026";
-import { pastElectionHref, seatResults, seatSwingBaseline } from "@/lib/pastElections";
-import { PAGE_CONTAINER, heroTint } from "@/lib/pageLayout";
+import { pastElectionHref, raceTurnout, seatResults, seatSwingBaseline } from "@/lib/pastElections";
+import { PAGE_CONTAINER } from "@/lib/pageLayout";
 import FinalForecastSections from "@/components/FinalForecastSections";
-import { StatePill, OfficePill, HeldPill, SeatPill, PILL, type SeatNavLink } from "@/components/RaceHeroPills";
 
 
 // seatUrlId is the seat's URL id ("pa" / "pa2"); each row links to its /senate/[id]/[year] page when one exists.
@@ -40,7 +41,7 @@ function enrichSenateResults(pastResults: PastResult[] | undefined, seatUrlId: s
   return sorted.map((res, i) => {
     const nationalMargin = getNationalMargin("Senate", res.year);
     const swing = i > 0
-      ? parseFloat(((sorted[i - 1].demPct - sorted[i - 1].repPct) - (res.demPct - res.repPct)).toFixed(1))
+      ? parseFloat((swingMargin(res) - swingMargin(sorted[i - 1])).toFixed(1))
       : null;
     return {
       ...res,
@@ -55,32 +56,57 @@ function isSpecialElection(electionType?: string) {
   return (electionType ?? "").toLowerCase().includes("special");
 }
 
-function SpecialBadge() {
-  return (
-    <span className={`${PILL} whitespace-nowrap`} style={{ background: "var(--app-tab-bg)", color: "var(--app-text-primary)" }}>
-      Special
-    </span>
-  );
-}
-
 function senateUrlId(id: string): string {
   return id.toLowerCase().replace(/-2$/, "2");
 }
 
-/** Every 2026 Senate race, alphabetical, for the header's race switcher. */
-const SENATE_RAIL: RailItem[] = senateData
-  .map((r) => ({ value: senateUrlId(r.id), label: `${r.name}${isSpecialElection(r.electionType) ? " (special)" : ""}`, href: `/senate/${senateUrlId(r.id)}` }))
-  .sort((a, b) => a.label.localeCompare(b.label));
+/** Every state, alphabetical, for the header's state switcher: opens the seat up in the current
+ *  cycle, or Seat 1 when neither is. Both of a state's seat pages show the same list. */
+const SENATE_RAIL: RailItem[] = [
+  ...senateData.map((r) => ({ value: r.id.replace(/-2$/, ""), label: `${r.name}${isSpecialElection(r.electionType) ? " (special)" : ""}`, href: `/senate/${senateUrlId(r.id)}` })),
+  ...senateNoElection
+    .filter((e) => !senateData.some((r) => r.id.replace(/-2$/, "") === e.abbr))
+    .map((e) => ({ value: e.abbr, label: e.state, href: `/senate/${e.abbr.toLowerCase()}` })),
+].sort((a, b) => a.label.localeCompare(b.label));
 
-/** Which seat this page is, and the state's other Senate seat page (seat 1 ↔ seat 2) for the seat
- *  pill. `other` is null when that seat has no page (a state with only one seat on file). */
-function otherSenateSeat(id: string): { seat: 1 | 2; other: SeatNavLink | null } {
-  const lc = id.toLowerCase();
-  const seat2 = /2$/.test(lc);
-  const otherId = seat2 ? lc.slice(0, -1) : `${lc}2`;
-  const exists = senateData.some((r) => senateUrlId(r.id) === otherId)
-    || (seat2 ? senateNoElection.some((e) => e.abbr.toLowerCase() === otherId) : senateHoldovers.some((e) => `${e.abbr.toLowerCase()}2` === otherId));
-  return { seat: seat2 ? 2 : 1, other: exists ? { href: `/senate/${otherId}`, label: seat2 ? "Seat 1" : "Seat 2" } : null };
+function StateRail({ abbr }: { abbr: string }) {
+  return <RaceRail items={SENATE_RAIL} current={abbr} label="Choose a state's Senate seats" />;
+}
+
+const classFact = (n: number | undefined): SeatCard["extra"] => (n == null ? null : { label: "Seat class", value: `Class ${n}` });
+
+/** The state's two seats for the header's switch. */
+function seatCards(abbr: string): SeatCard[] {
+  const lc = abbr.toLowerCase();
+  return ([1, 2] as const).flatMap((seat): SeatCard[] => {
+    const id = seat === 2 ? `${lc}2` : lc;
+    const href = `/senate/${id}`;
+    const race = senateData.find((r) => senateUrlId(r.id) === id);
+    if (race) {
+      const listed = race.candidates ? [race.candidates.dem, race.candidates.rep].find((c) => c.incumbent) : undefined;
+      const incumbent = race.seatHolder ?? listed?.name ?? null;
+      const special = isSpecialElection(race.electionType);
+      // A 2026 special filled the last two years of a term; a regular race started a six-year one.
+      const nextElection = Number(electionYear) + (special ? 2 : 6);
+      return [{
+        seat, href, extra: classFact(race.seatClass), incumbent, party: listed?.party ?? race.seatParty ?? null,
+        photo: incumbent ? candidatePhoto(incumbent, race.state) : null,
+        last: lastElection(seatResults("senate", id) ?? race.pastResults, raceResult2026("senate", race.id)), nextElection,
+      }];
+    }
+    const idle = (seat === 2 ? senateHoldovers : senateNoElection).find((e) => e.abbr === abbr);
+    if (!idle) return [];
+    const latest = [...(idle.pastResults ?? [])].sort((a, b) => b.year - a.year)[0];
+    return [{
+      seat, href, extra: classFact(latest?.seatClass), incumbent: idle.incumbent, party: incumbentOwnParty(idle.incumbent, idle.party, idle.pastResults),
+      photo: candidatePhoto(idle.incumbent, idle.state), last: lastElection(idle.pastResults), nextElection: idle.nextElection,
+    }];
+  });
+}
+
+function SenateHeader({ state, abbr, tint, seat }: { state: string; abbr: string; tint: string; seat: 1 | 2 }) {
+  const cards = seatCards(abbr);
+  return <SeatHeader office="senate" state={state} abbr={abbr} tint={tint} rail={<StateRail abbr={abbr} />} demographics={<StateDemographicsSubsection abbr={abbr} />} info={cards.find((c) => c.seat === seat)} tabs={{ cards, current: seat }} />;
 }
 
 export async function generateStaticParams() {
@@ -117,11 +143,9 @@ function partyAccent(party: "D" | "R" | "I") {
 function NoElectionPage({
   state,
   abbr,
-  incumbent,
   party,
   nextElection,
   termLength,
-  heldParty,
   raceDesc,
   pastResults,
   pageId,
@@ -129,71 +153,35 @@ function NoElectionPage({
   pageId: string;
   state: string;
   abbr: string;
-  incumbent: string;
   party: "D" | "R" | "I";
   nextElection: number;
   termLength?: number;
-  // The incumbent's own label (King and Sanders are I here; `party` keeps their D caucus alignment).
-  heldParty: "D" | "R" | "I";
   raceDesc?: string;
   pastResults?: DetailPastResult[];
 }) {
   const termYears = termLength ?? 6;
-  const termStarted = String(nextElection - termYears);
-  const accentColor = partyAccent(party);
 
   return (
     <div className="min-h-screen" style={{ background: "var(--app-bg)", color: "var(--app-text-primary)" }}>
 
-      {/* Hero */}
-      <div
-        style={{
-          background: heroTint(accentColor),
-          minHeight: "300px",
-        }}
-      >
-        <div className={`${PAGE_CONTAINER} pt-6 pb-8 sm:pb-10`}>
-
-          {/* Laid out like an active race's header: title at the same size, then the incumbent where
-              the matchup would be. */}
-          <div className="flex items-center gap-2 flex-wrap">
-            <StatePill name={state} abbr={abbr} />
-            <OfficePill office="senate" />
-            <HeldPill party={heldParty} />
-            <SeatPill {...otherSenateSeat(pageId)} />
-          </div>
-          <h1
-            className="mt-2"
-            style={{ fontFamily: "var(--font-serif)", fontSize: titleSize({ chars: `${state} U.S. Senate`.length, emPerChar: 0.58, reservePx: 0 }), fontWeight: 700, lineHeight: 0.95, letterSpacing: "-0.02em", textWrap: "balance", color: "var(--app-text-primary)" }}
-          >
-            {state} U.S. Senate
-          </h1>
-          <div className="mt-5">
-            <CurrentIncumbentLedgerRow incumbentName={incumbent} state={state} party={party} photo={candidatePhoto(incumbent, state)} />
-          </div>
-          <div className="mt-4 text-sm" style={{ color: "var(--app-text-muted)" }}>
-            Not on the ballot in November {electionYear} — next election scheduled for <strong style={{ color: "var(--app-text-primary)" }}>{nextElection}</strong>.
-          </div>
-        </div>
-      </div>
+      <SenateHeader state={state} abbr={abbr} tint={partyAccent(party)} seat={/2$/.test(pageId) ? 2 : 1} />
 
       <main className={`${PAGE_CONTAINER} pb-10`}>
         <div className="flex flex-col gap-8">
           <section>
-            <LedgerSectionHead label="About this Seat" />
             <AboutRaceCard
               bare
               title="About this Seat"
               description={raceDesc ?? "[Placeholder — overview of this seat, its history, the incumbent's background, key issues, and political context to be filled in.]"}
-              items={[
-                incumbentFact(incumbent, party, candidatePageHref(incumbent, state)),
-                { label: "Elected", value: termStarted },
-                { label: "Next Election", value: String(nextElection) },
-              ]}
-            >
-              <StateDemographicsSubsection abbr={abbr} />
-            </AboutRaceCard>
+              items={[]}
+            />
           </section>
+
+          {pastResults && pastResults.length > 0 && (
+            <section className="empty:hidden">
+              <RaceTurnoutGraph data={raceTurnout("senate", pageId, pastResults)} name={`${state} Senate`} />
+            </section>
+          )}
 
           {pastResults && pastResults.length > 0 && (
             <section>
@@ -252,13 +240,11 @@ export default async function SenatePage({ params }: { params: Promise<{ id: str
           pageId={id}
           state={holdover.state}
           abbr={holdover.abbr}
-          incumbent={holdover.incumbent}
           party={holdover.party}
           nextElection={holdover.nextElection}
           termLength={holdover.termLength}
-          heldParty={incumbentOwnParty(holdover.incumbent, holdover.party, holdover.pastResults)}
           raceDesc={holdover.raceDesc}
-          pastResults={enrichSenateResults(holdover.pastResults, `${holdover.abbr.toLowerCase()}2`)}
+          pastResults={enrichSenateResults(seatResults("senate", `${holdover.abbr.toLowerCase()}2`) ?? holdover.pastResults, `${holdover.abbr.toLowerCase()}2`)}
         />
       );
     }
@@ -271,13 +257,11 @@ export default async function SenatePage({ params }: { params: Promise<{ id: str
           pageId={id}
           state={noEl.state}
           abbr={noEl.abbr}
-          incumbent={noEl.incumbent}
           party={noEl.party}
           nextElection={noEl.nextElection}
           termLength={noEl.termLength}
-          heldParty={incumbentOwnParty(noEl.incumbent, noEl.party, noEl.pastResults)}
           raceDesc={noEl.raceDesc}
-          pastResults={enrichSenateResults(noEl.pastResults, noEl.abbr.toLowerCase())}
+          pastResults={enrichSenateResults(seatResults("senate", noEl.abbr.toLowerCase()) ?? noEl.pastResults, noEl.abbr.toLowerCase())}
         />
       );
     }
@@ -287,9 +271,6 @@ export default async function SenatePage({ params }: { params: Promise<{ id: str
 
   const demPhoto = race.candidates ? candidatePhoto(race.candidates.dem.name, race.state) : null;
   const repPhoto = race.candidates ? candidatePhoto(race.candidates.rep.name, race.state) : null;
-  const incumbent = race.candidates
-    ? [race.candidates.dem, race.candidates.rep].find((c) => c.incumbent) ?? null
-    : null;
   // Every forecast number on this page is the final 2026 forecast, frozen (lib/final2026.ts).
   const card = raceCard("senate", race.id);
   const stateTpl = card.tpl;
@@ -303,16 +284,12 @@ export default async function SenatePage({ params }: { params: Promise<{ id: str
   // The race's permanent results page (lib/pastElections.ts), once it is called.
   const resultsHref2026 = pastElectionHref("senate", id, 2026);
   const forecastRating = forecast.rating; // Safe for a decided (same-party or uncontested) race, whatever the margin
-  const { bg, text } = getRatingColors(forecastRating);
   // Headline shares are the projected vote's (shares of all votes, others set aside), except in a
   // same-party contest, where the projection makes no split between the two nominees.
   const useProjectedShares = countyProjection != null && !countyProjection.contest.startsWith("same-party");
   const demVoteShare = useProjectedShares ? countyProjection.shares.dem : parseFloat(((100 - projectedMargin) / 2).toFixed(1));
   const repVoteShare = useProjectedShares ? countyProjection.shares.rep : parseFloat(((100 + projectedMargin) / 2).toFixed(1));
-  const currentSenatorName = race.seatHolder ?? incumbent?.name ?? "TBD";
-  const currentSenatorParty = incumbent?.party ?? race.seatParty ?? null;
   const enrichedPastResults = enrichSenateResults(seatResults("senate", senateUrlId(race.id)) ?? race.pastResults, senateUrlId(race.id)); // 2026 included once called
-  const seatNav = otherSenateSeat(id);
 
   // Prediction-market win probability (Dem share) — averages Polymarket/Kalshi when both exist.
   const marketDemProb = race.polyDem != null && race.kalshiDem != null
@@ -322,26 +299,7 @@ export default async function SenatePage({ params }: { params: Promise<{ id: str
   return (
     <div className="min-h-screen" style={{ background: "var(--app-bg)", color: "var(--app-text-primary)" }}>
 
-      <RaceHero
-        pills={<>
-          <StatePill name={race.name} abbr={abbr} />
-          <OfficePill office="senate" />
-          <span className={PILL} style={{ background: bg, color: text }}>
-            {forecastRating}
-          </span>
-          {isSpecialElection(race.electionType) && <SpecialBadge />}
-          <HeldPill party={currentSenatorParty} />
-          <SeatPill {...seatNav} />
-        </>}
-        nav={<RaceRail items={SENATE_RAIL} current={senateUrlId(race.id)} label="Choose a Senate race" />}
-        fitTitle={{ chars: `${race.name} U.S. Senate`.length, emPerChar: 0.58, reservePx: 0 }}
-        title={<>{race.name} U.S. Senate</>}
-        projectedMargin={projectedMargin}
-        pollMargin={pollMargin}
-        marketDemProb={marketDemProb}
-        tpl={stateTpl}
-        introBelow
-      />
+      <SenateHeader state={race.name} abbr={abbr} tint={projectedMarginColor(projectedMargin)} seat={isSeat2Url ? 2 : 1} />
 
       <main className={`${PAGE_CONTAINER} pb-10`}>
         <div className="flex flex-col gap-8">
@@ -350,13 +308,9 @@ export default async function SenatePage({ params }: { params: Promise<{ id: str
               bare
               title="About this Race"
               description={race.raceDesc ?? "[Placeholder — overview of this Senate seat, its history, key issues, and political context to be filled in.]"}
-              items={[
-                incumbentFact(currentSenatorName, currentSenatorParty, candidatePageHref(currentSenatorName, race.state)),
-                { label: "Seat Class", value: race.seatClass ? `Class ${race.seatClass}` : "TBD" },
-              ]}
-            >
-              <StateDemographicsSubsection abbr={abbr} />
-            </AboutRaceCard>
+              items={[]}
+            />
+            <ForecastLine year={Number(electionYear)} rating={forecastRating} projectedMargin={projectedMargin} pollMargin={pollMargin} marketDemProb={marketDemProb} tpl={stateTpl} />
           </section>
 
           <section>
@@ -430,6 +384,12 @@ export default async function SenatePage({ params }: { params: Promise<{ id: str
 
           {/* The final forecast lives on the race's 2026 results page once it has one; until then, here. */}
           {!resultsHref2026 && <FinalForecastSections office="senate" seatId={senateUrlId(race.id)} />}
+
+          {enrichedPastResults.length > 0 && (
+            <section className="empty:hidden">
+              <RaceTurnoutGraph data={raceTurnout("senate", id, enrichedPastResults)} name={`${race.name} Senate`} />
+            </section>
+          )}
 
           {enrichedPastResults.length > 0 && (
             <section>

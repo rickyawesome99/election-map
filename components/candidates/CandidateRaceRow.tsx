@@ -57,14 +57,15 @@ export function ContestantLines({ rows }: { rows: Contestant[] }) {
   );
 }
 
-/** The two-party bar, Democrats from the left; the halves meet in the middle as the row comes into view. */
-export function SplitBar({ demShare }: { demShare: number | null }) {
+/** The two-party bar, Democrats from the left (`parties` where the runner-up was someone else); the halves meet in the middle as the row comes into view. */
+const barFill = (p: string) => (p === "D" ? "var(--party-dem-fill)" : p === "R" ? "var(--party-rep-fill)" : "var(--party-ind-fill)");
+export function SplitBar({ demShare, parties = ["D", "R"] }: { demShare: number | null; parties?: [string, string] }) {
   if (demShare == null) return <span className="my-[2px] block h-[2px]" style={{ background: "repeating-linear-gradient(90deg, var(--app-border) 0 6px, transparent 6px 10px)" }} />;
   const d = Math.max(0, Math.min(100, demShare));
   return (
     <div className="flex h-1.5 gap-[2px] overflow-hidden rounded-full">
-      <i className="vh-bar-d block h-full" style={{ width: `${d}%`, background: "var(--party-dem-fill)" }} />
-      <i className="vh-bar-r block h-full" style={{ width: `${100 - d}%`, background: "var(--party-rep-fill)" }} />
+      <i className="vh-bar-d block h-full" style={{ width: `${d}%`, background: barFill(parties[0]) }} />
+      <i className="vh-bar-r block h-full" style={{ width: `${100 - d}%`, background: barFill(parties[1]) }} />
     </div>
   );
 }
@@ -107,7 +108,7 @@ export function RaceMetric({ label, title, children }: { label: string; title?: 
  * the race) sit under the bar. Phones put the year and the margin on one line and the rest below.
  */
 export function CandidateRaceRow({
-  year, title, href, badges, won, status, contestants, demShare, margin, marginLabel, marginCaption, children, expandable = false,
+  year, title, href, badges, won, status, contestants, demShare, barParties, margin, marginLabel, marginCaption, children, expandable = false,
 }: {
   year: number;
   title: string;
@@ -118,6 +119,7 @@ export function CandidateRaceRow({
   status?: React.ReactNode;
   contestants: Contestant[];
   demShare: number | null;
+  barParties?: [string, string];
   margin: number | null;
   marginLabel?: string;
   /** Small caption under the margin ("forecast"). */
@@ -145,7 +147,7 @@ export function CandidateRaceRow({
       {expandable && <Chevron className="absolute bottom-[1.6rem] right-1 sm:hidden" />}
       <div className="col-span-2 col-start-1 row-start-2 min-w-0 sm:col-span-1 sm:col-start-2 sm:row-start-1">
         <ContestantLines rows={contestants} />
-        <div className="mt-2.5"><SplitBar demShare={demShare} /></div>
+        <div className="mt-2.5"><SplitBar demShare={demShare} parties={barParties} /></div>
         {children}
       </div>
     </div>

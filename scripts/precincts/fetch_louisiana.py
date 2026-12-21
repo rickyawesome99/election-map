@@ -18,6 +18,8 @@ supplies 2019). Unopposed seats are not on the ballot and do not appear. Respons
 are cached in data-entry/precincts/raw/official/la/{date}/. Output is the per-state file the MEDSL
 builder reads: data-entry/precincts/raw/medsl/{year}/by_state/LA.parquet.
 
+  python3 scripts/precincts/fetch_louisiana.py 2012   president, U.S. House (LA.official.parquet; runoff kept where held)
+  python3 scripts/precincts/fetch_louisiana.py 2014   U.S. Senate, U.S. House (same)
   python3 scripts/precincts/fetch_louisiana.py 2015   legislature only is built from it (build ... --only SLDU,SLDL)
   python3 scripts/precincts/fetch_louisiana.py 2019
   python3 scripts/precincts/fetch_louisiana.py 2023
@@ -37,11 +39,15 @@ import pandas as pd
 ROOT = Path(__file__).resolve().parents[2]
 RAW = ROOT / "data-entry" / "precincts" / "raw"
 BASE = "https://voterportal.sos.la.gov/ElectionResults/ElectionResults/Data?blob="
-DATES = {2015: ("20151024", "20151121"), 2019: ("20191012", "20191116"), 2023: ("20231014", "20231118"), 2026: ("20261103", None)}
+DATES = {2012: ("20121106", "20121208"), 2014: ("20141104", "20141206"), 2015: ("20151024", "20151121"), 2019: ("20191012", "20191116"), 2023: ("20231014", "20231118"), 2026: ("20261103", None)}
 LEVEL = {"100": "GOV", "200": "SLDU", "205": "SLDL"}
 # 2026: the November 3 general for U.S. Senate and U.S. House, held under closed party primaries for the first time.
 # Districts 5 and 6 went on to a December 12 runoff; November is what is kept, as for the legislature.
 LEVEL_FEDERAL = {"140": "USS", "145": "USH"}
+# 2012 and 2014: the November open primary and the December runoff for president (2012), U.S. Senate (2014) and
+# U.S. House. The site holds the runoff where one was held (LA-3 2012; Senate, LA-5 and LA-6 2014), so the runoff is
+# kept, as for 2015. Written as LA.official.parquet (build_results_medsl.py --variant official).
+LEVEL_FEDERAL_OLD = {"010": "PRES", "140": "USS", "145": "USH"}
 PARTY = {"REP": "REPUBLICAN", "DEM": "DEMOCRAT", "IND": "INDEPENDENT", "NOPTY": "INDEPENDENT", "LBT": "LIBERTARIAN", "GRN": "GREEN"}
 
 
@@ -130,7 +136,8 @@ def map_names(df: pd.DataFrame) -> pd.Series:
 
 def main() -> None:
     year = int(sys.argv[1])
-    primary, runoff = (election(d, LEVEL_FEDERAL if year == 2026 else LEVEL) for d in DATES[year])
+    level = LEVEL_FEDERAL if year == 2026 else LEVEL_FEDERAL_OLD if year in (2012, 2014) else LEVEL
+    primary, runoff = (election(d, level) for d in DATES[year])
     rows = []
     stage = {}
     for key in sorted(set(primary) | set(runoff)):
@@ -139,13 +146,14 @@ def main() -> None:
         # somehow only appears in November falls back to that.
         # 2015 is the other way round: the site's seat rows are the November runoff where one was held (runoff
         # rule: the runoff is the entry), so the runoff is kept there.
-        use = (runoff.get(key) or primary[key]) if year == 2015 else (primary.get(key) or runoff[key])
+        use = (runoff.get(key) or primary[key]) if year in (2012, 2014, 2015) else (primary.get(key) or runoff[key])
         stage[key] = "runoff" if key in runoff else "primary"
         for pp, precinct, cand, party, votes in use:
             rows.append((f"22{2 * int(pp) - 1:03d}", f"PARISH {pp}", precinct, key[0], key[1], cand.upper(), PARTY.get(party, party), False, "TOTAL", votes))
     df = pd.DataFrame(rows, columns=["county", "jurisdiction", "precinct", "office", "district", "candidate", "party", "writein", "mode", "votes"])
-    if year == 2026:
+    if year in (2012, 2014, 2026):
         df["precinct"] = map_names(df)
+    if year == 2026:
         # Several Democrats and several Republicans ran in each House district in November. The site holds
         # Louisiana's House vote as each party's November total, so a party with more than one candidate
         # is one line here ("DEMOCRATIC CANDIDATES (3)"); other parties' candidates stay as they are.
@@ -157,7 +165,7 @@ def main() -> None:
         df = df.groupby([c for c in df.columns if c != "votes"], as_index=False, sort=False)["votes"].sum()
     dest = RAW / "medsl" / str(year) / "by_state"
     dest.mkdir(parents=True, exist_ok=True)
-    df.to_parquet(dest / "LA.parquet", index=False)
+    df.to_parquet(dest / ("LA.official.parquet" if year in (2012, 2014) else "LA.parquet"), index=False)
     n_run = sum(1 for v in stage.values() if v == "runoff")
     print(f"LA {year}: {len(df)} rows, {df['office'].value_counts().to_dict()}, seats {len(stage)} ({n_run} also went to a runoff)")
 

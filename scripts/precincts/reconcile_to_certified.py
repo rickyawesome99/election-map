@@ -51,6 +51,7 @@ SCALE_BAND = 0.10        # a side within 10% of its certified figure is scaled
 HALF_BAND = (0.45, 0.55)  # a county counted twice
 SWAP_TOL = 0.02
 TRUST_TOL = 0.001        # county rows must add up to the certified row this closely
+NO_COUNTY_CHECK = {"AK"}  # Alaska reports by House district; its borough rows are the site's own estimate
 MIN_GAP = 5              # county pieces off by fewer votes on both sides are left as they are
 
 
@@ -164,8 +165,13 @@ def reconcile(st: str, year: int, write: bool, cert: dict, docs: dict, log: list
         rows = d["offices"][office]
         tot = cert[(st, year, office)]
         have = (sum(x[0] for x in rows if x), sum(x[1] for x in rows if x))
-        if all(abs(have[i] - tot[i]) <= max(MIN_GAP, 0) for i in (0, 1)):
-            continue
+        county_split = all(abs(have[i] - tot[i]) <= max(MIN_GAP, 0) for i in (0, 1))
+        if county_split:
+            # The state adds up, but do the counties? In 2012-2015 votes can sit in a neighbouring county (2026-12-20).
+            crows = county_rows(st, year, office) if 2012 <= year <= 2015 and st not in NO_COUNTY_CHECK else {}
+            if not any(abs(a - t) > max(200, 0.01 * t) for f, v in crows.items() if groups.get(f)
+                       for a, t in zip((side_sums(rows, groups[f], 0), side_sums(rows, groups[f], 1)), v)):
+                continue
         if any(tot[i] == 0 and have[i] > 0 for i in (0, 1)):
             log.append(f"{st} {year} {office}: the certified row has no candidate in one party slot (an independent counted elsewhere); skipped")
             continue
@@ -245,7 +251,9 @@ def reconcile(st: str, year: int, write: bool, cert: dict, docs: dict, log: list
                     est[i] = 100
             kinds[f"spread ({ref})"].append(county)
         after = (sum(x[0] for x in rows if x), sum(x[1] for x in rows if x))
-        if kinds and sum(abs(after[i] - tot[i]) for i in (0, 1)) > sum(abs(have[i] - tot[i]) for i in (0, 1)):
+        # fixing a county split may cost the few votes by which the county rows miss the certified row
+        slack = 0.0005 * sum(tot) if county_split else 0
+        if kinds and sum(abs(after[i] - tot[i]) for i in (0, 1)) > slack + sum(abs(have[i] - tot[i]) for i in (0, 1)):
             rows[:], est[:] = saved
             log.append(f"{st} {year} {office}: matching the county rows would move the sum away from the certified row "
                        f"({after[0]:,}/{after[1]:,} vs {tot[0]:,}/{tot[1]:,}); left as it was")

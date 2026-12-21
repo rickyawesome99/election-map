@@ -3596,12 +3596,7 @@ export const stateLegDistricts: Record<string, Partial<Record<Chamber, StateLegD
         "number": "8",
         "label": "State House District 8",
         "geoid": "05008",
-        "incumbents": [
-          {
-            "name": "Austin McCollum",
-            "party": "R"
-          }
-        ],
+        "incumbents": null,
         "lastElection": 2024,
         "nextElection": 2026,
         "margin": null,
@@ -5174,12 +5169,7 @@ export const stateLegDistricts: Record<string, Partial<Record<Chamber, StateLegD
         "number": "1",
         "label": "State Senate District 1",
         "geoid": "05001",
-        "incumbents": [
-          {
-            "name": "Ben Gilmore",
-            "party": "R"
-          }
-        ],
+        "incumbents": null,
         "lastElection": 2024,
         "nextElection": 2026,
         "margin": null,
@@ -22800,7 +22790,7 @@ export const stateLegDistricts: Record<string, Partial<Record<Chamber, StateLegD
         "geoid": "15018",
         "incumbents": [
           {
-            "name": "Michelle Kidani",
+            "name": "Danielle Bass",
             "party": "D"
           }
         ],
@@ -39111,12 +39101,7 @@ export const stateLegDistricts: Record<string, Partial<Record<Chamber, StateLegD
         "number": "92",
         "label": "State House District 92",
         "geoid": "22092",
-        "incumbents": [
-          {
-            "name": "Joe Stagni",
-            "party": "R"
-          }
-        ],
+        "incumbents": null,
         "lastElection": 2023,
         "nextElection": 2026,
         "margin": null,
@@ -59312,12 +59297,7 @@ export const stateLegDistricts: Record<string, Partial<Record<Chamber, StateLegD
         "number": "70",
         "label": "State House District 70",
         "geoid": "28070",
-        "incumbents": [
-          {
-            "name": "Bo Brown",
-            "party": "D"
-          }
-        ],
+        "incumbents": null,
         "lastElection": 2023,
         "nextElection": 2026,
         "margin": null,
@@ -59431,12 +59411,7 @@ export const stateLegDistricts: Record<string, Partial<Record<Chamber, StateLegD
         "number": "77",
         "label": "State House District 77",
         "geoid": "28077",
-        "incumbents": [
-          {
-            "name": "Price Wallace",
-            "party": "R"
-          }
-        ],
+        "incumbents": null,
         "lastElection": 2023,
         "nextElection": 2026,
         "margin": null,
@@ -97239,12 +97214,7 @@ export const stateLegDistricts: Record<string, Partial<Record<Chamber, StateLegD
         "number": "15",
         "label": "State Senate District 15",
         "geoid": "45015",
-        "incumbents": [
-          {
-            "name": "Wes Climer",
-            "party": "R"
-          }
-        ],
+        "incumbents": null,
         "lastElection": 2024,
         "nextElection": 2026,
         "margin": null,
@@ -102963,12 +102933,7 @@ export const stateLegDistricts: Record<string, Partial<Record<Chamber, StateLegD
         "number": "93",
         "label": "State House District 93",
         "geoid": "48093",
-        "incumbents": [
-          {
-            "name": "Nate Schatzline",
-            "party": "R"
-          }
-        ],
+        "incumbents": null,
         "lastElection": 2024,
         "nextElection": 2026,
         "margin": null,
@@ -104303,12 +104268,7 @@ export const stateLegDistricts: Record<string, Partial<Record<Chamber, StateLegD
         "number": "22",
         "label": "State Senate District 22",
         "geoid": "48022",
-        "incumbents": [
-          {
-            "name": "Brian Birdwell",
-            "party": "R"
-          }
-        ],
+        "incumbents": null,
         "lastElection": 2022,
         "nextElection": 2026,
         "margin": null,
@@ -106564,12 +106524,7 @@ export const stateLegDistricts: Record<string, Partial<Record<Chamber, StateLegD
         "number": "20",
         "label": "State House District 20",
         "geoid": "51020",
-        "incumbents": [
-          {
-            "name": "Michelle Maldonado",
-            "party": "D"
-          }
-        ],
+        "incumbents": null,
         "lastElection": 2025,
         "nextElection": 2026,
         "margin": null,

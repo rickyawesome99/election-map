@@ -49,7 +49,7 @@ export function sortStateRows<R extends PostElectionRow>(rows: R[]): R[] {
 }
 
 function RaceCard({ row, popularVote, year, onSelect, index }: { row: PostElectionRow; popularVote: number | null; year: number; onSelect: (r: PostElectionRow) => void; index: number }) {
-  const { prior, proj, live, housePrev, past } = row;
+  const { prior, proj, live, housePrev, past, second } = row;
   const hasVotes = !!live && live.total > 0;
   const office = prior.office === "house" ? "House" : prior.office === "senate" ? `Senate${prior.special ? " special" : ""}` : prior.office === "president" ? "President" : "Governor";
   const name = prior.office === "house" ? prior.label : office;
@@ -64,8 +64,9 @@ function RaceCard({ row, popularVote, year, onSelect, index }: { row: PostElecti
   const on = (c: string) => (fill ? "#ffffff" : c);
   const soft = fill ? { color: "rgba(255,255,255,0.82)" } : null;
   const counted = hasVotes ? Math.min(100, proj.countedShare * 100) : 0;
-  const current = fmtCall(proj.currentMargin, prior);
-  const projected = fmtCall(proj.margin, prior);
+  const current = fmtCall(second?.lead ?? proj.currentMargin, prior);
+  // The projection is Democrat against Republican. With every vote in it is the result itself, so it takes the same lead.
+  const projected = fmtCall(second && counted >= 99.95 ? second.lead : proj.margin, prior);
   // The figure over the projection, in margin terms: a House seat's swing from 2024, or how far a
   // statewide race ran ahead of the state's House popular vote.
   const isHouse = prior.office === "house";

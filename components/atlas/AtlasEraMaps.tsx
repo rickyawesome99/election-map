@@ -2,9 +2,10 @@
 
 import { useEffect, useMemo, useState } from "react";
 import { feature } from "topojson-client";
-import { geoMercator, geoPath, type GeoPermissibleObjects } from "d3-geo";
+import { geoPath, type GeoPermissibleObjects } from "d3-geo";
 import type { Topology, GeometryCollection } from "topojson-specification";
 import type { Feature, FeatureCollection, Geometry } from "geojson";
+import { stateMercator } from "@/lib/mapProjection";
 import { loadTopo } from "@/lib/useTopology";
 import { normalizeGeographyWinding, type WindableGeography } from "@/lib/geoWinding";
 import { extractDistrictCode } from "@/lib/stateLegBoundaryCode";
@@ -87,6 +88,7 @@ export function lookup(fe: EraFeatures | null | undefined, abbr: string, chamber
 const W = 320, H = 260, PAD = 14;
 
 function Panel({
+  abbr,
   all,
   fit,
   fills,
@@ -96,6 +98,7 @@ function Panel({
   caption,
   sub,
 }: {
+  abbr: string;
   all: DistrictFeature[];
   fit: DistrictFeature[];
   /** Feature → fill opacity (0–1). */
@@ -107,14 +110,14 @@ function Panel({
   sub?: string;
 }) {
   const { path, visible } = useMemo(() => {
-    const proj = geoMercator().fitExtent([[PAD, PAD], [W - PAD, H - PAD]], { type: "FeatureCollection", features: fit } as GeoPermissibleObjects);
+    const proj = stateMercator(abbr).fitExtent([[PAD, PAD], [W - PAD, H - PAD]], { type: "FeatureCollection", features: fit } as GeoPermissibleObjects);
     const path = geoPath(proj);
     const visible = all.filter((f) => {
       const [[x0, y0], [x1, y1]] = path.bounds(f);
       return x1 >= 0 && x0 <= W && y1 >= 0 && y0 <= H;
     });
     return { path, visible };
-  }, [all, fit]);
+  }, [abbr, all, fit]);
 
   return (
     <figure className="m-0 min-w-0">
@@ -188,6 +191,7 @@ export function AtlasTransitionMaps({ abbr, chamber, districtKey, entry, eras }:
     <div>
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
         <Panel
+          abbr={abbr}
           all={from.all}
           fit={fit}
           fills={contributors.map((c) => ({ f: c.f, opacity: 0.12 + 0.5 * (c.popPct / maxPct) }))}
@@ -198,6 +202,7 @@ export function AtlasTransitionMaps({ abbr, chamber, districtKey, entry, eras }:
           sub={oldF ? `dashed = the old ${name}` : `no ${name} on this map`}
         />
         <Panel
+          abbr={abbr}
           all={to.all}
           fit={fit}
           fills={[{ f: newF, opacity: 0.45 }]}
@@ -226,6 +231,7 @@ export function AtlasOverlayMap({ abbr, chamber, districtKey, components, seats 
   return (
     <div className="max-w-md">
       <Panel
+        abbr={abbr}
         all={cur.all}
         fit={parts.map((p) => p.f)}
         fills={parts.map((p) => ({ f: p.f, opacity: 0.4 }))}
@@ -260,9 +266,9 @@ export function LocatorMap({ abbr, chamber, keys, selectedKey, onSelect, fills }
   const [hover, setHover] = useState<string | null>(null);
   const geo = useMemo(() => {
     if (!cur) return null;
-    const proj = geoMercator().fitExtent([[6, 6], [LW - 6, LH - 6]], { type: "FeatureCollection", features: cur.all } as GeoPermissibleObjects);
+    const proj = stateMercator(abbr).fitExtent([[6, 6], [LW - 6, LH - 6]], { type: "FeatureCollection", features: cur.all } as GeoPermissibleObjects);
     return geoPath(proj);
-  }, [cur]);
+  }, [cur, abbr]);
   if (cur === undefined) return <div className="w-full rounded" style={{ aspectRatio: `${LW} / ${LH}`, background: "var(--app-tab-bg)" }} />;
   if (!cur || !geo) return null;
   const sel = lookup(cur, abbr, chamber, selectedKey);
@@ -304,9 +310,9 @@ export function ChamberThumbnail({ abbr, chamber, fills }: { abbr: string; chamb
   const { cur, byFeature } = useKeyedCurrent(abbr, chamber, keys);
   const geo = useMemo(() => {
     if (!cur) return null;
-    const proj = geoMercator().fitExtent([[4, 4], [LW - 4, LH - 4]], { type: "FeatureCollection", features: cur.all } as GeoPermissibleObjects);
+    const proj = stateMercator(abbr).fitExtent([[4, 4], [LW - 4, LH - 4]], { type: "FeatureCollection", features: cur.all } as GeoPermissibleObjects);
     return geoPath(proj);
-  }, [cur]);
+  }, [cur, abbr]);
   if (cur === undefined || !cur || !geo) return <div className="w-full rounded" style={{ aspectRatio: `${LW} / ${LH}`, background: "var(--app-tab-bg)" }} />;
   return (
     <svg viewBox={`0 0 ${LW} ${LH}`} className="w-full h-auto block" role="img" aria-label={`${chamber === "house" ? "House" : "Senate"} districts by party`}>

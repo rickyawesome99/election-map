@@ -50,6 +50,12 @@ function winnerOf(row: PastRaceRow) {
   return row.margin < 0 ? row.dem : row.rep;
 }
 
+/** The margin the row prints: the lead over whoever finished second (R-positive). Swing keeps `margin`, Republican less Democrat. */
+const leadOf = (row: PastRaceRow) => row.lead ?? row.margin;
+
+/** The bar's two sides: the winner against whoever finished second. */
+const barSides = (row: PastRaceRow) => (!row.runnerUp ? row : row.margin < 0 ? { dem: row.dem, rep: row.runnerUp, margin: row.margin } : { dem: row.runnerUp, rep: row.rep, margin: row.margin });
+
 /** Change in margin since the seat's previous election; none across a House redraw, where the
  * previous result belongs to a different map. */
 function swingOf(row: PastRaceRow): number | null {
@@ -67,7 +73,7 @@ function isFlip(row: PastRaceRow): boolean {
 
 function matches(row: PastRaceRow, q: string): boolean {
   if (!q) return true;
-  const hay = [row.label, row.stateName, row.stateAbbr, row.dem.name ?? "", row.rep.name ?? "", row.special ? "special" : ""].join(" ").toLowerCase();
+  const hay = [row.label, row.stateName, row.stateAbbr, row.dem.name ?? "", row.rep.name ?? "", row.runnerUp?.name ?? "", row.special ? "special" : ""].join(" ").toLowerCase();
   return q.split(/\s+/).every((term) => hay.includes(term));
 }
 
@@ -76,7 +82,7 @@ function marginText(row: PastRaceRow): { label: string; color: string } {
   const winner = winnerOf(row);
   const color = PARTY_TEXT[winner.party];
   if (row.unopposed) return { label: "Unopposed", color };
-  return { label: `${winner.party}+${Math.abs(row.margin).toFixed(1)}`, color };
+  return { label: `${winner.party}+${Math.abs(leadOf(row)).toFixed(1)}`, color };
 }
 
 function FlipTag({ row }: { row: PastRaceRow }) {
@@ -147,7 +153,7 @@ export default memo(function PastRaceTable({ office, year }: { office: MapOffice
   const sorted = useMemo(() => {
     if (!rows) return [];
     const list = rows.filter((r) => matches(r, q)
-      && (show === "all" || (show === "flips" ? isFlip(r) : !r.uncontested && Math.abs(r.margin) < CLOSE_PTS)));
+      && (show === "all" || (show === "flips" ? isFlip(r) : !r.uncontested && Math.abs(leadOf(r)) < CLOSE_PTS)));
     const dir = sort.dir;
     const nullsLast = (av: number | null, bv: number | null) => {
       if (av == null && bv == null) return 0;
@@ -162,7 +168,7 @@ export default memo(function PastRaceTable({ office, year }: { office: MapOffice
           return (byState !== 0 ? byState : (a.district ?? 0) - (b.district ?? 0)) * dir;
         }
         // "Margin" orders by closeness: closest first, flipped to the biggest blowouts first.
-        case "margin": return (Math.abs(a.margin) - Math.abs(b.margin)) * dir;
+        case "margin": return (Math.abs(leadOf(a)) - Math.abs(leadOf(b))) * dir;
         case "swing": return nullsLast(swingOf(a), swingOf(b));
         case "votes": return nullsLast(a.totalVotes, b.totalVotes);
       }
@@ -293,8 +299,8 @@ export default memo(function PastRaceTable({ office, year }: { office: MapOffice
                     <span className="shrink-0 font-bold tabular-nums md:hidden" style={{ fontFamily: "var(--font-serif)", fontSize: 17, color: margin.color }}>{margin.label}</span>
                   </div>
 
-                  <div className="md:hidden"><SplitBar row={row} compact /></div>
-                  <div className="hidden md:block"><SplitBar row={row} compact={false} /></div>
+                  <div className="md:hidden"><SplitBar row={barSides(row)} compact /></div>
+                  <div className="hidden md:block"><SplitBar row={barSides(row)} compact={false} /></div>
 
                   {/* Margin + flip (md+) */}
                   <div className="hidden flex-col items-end gap-0.5 md:flex">

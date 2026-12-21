@@ -30,6 +30,13 @@ test("a person gets the shell, which draws the county and names the tab", async 
   await expect(page.getByRole("heading", { level: 1, name })).toBeVisible();
 });
 
+test("the State Offices tab lists the county's down-ballot statewide races", async ({ page }) => {
+  await page.goto("/states/oh/counties/39049");
+  await page.getByRole("tab", { name: "State Offices" }).click();
+  await expect(page.getByText("Atty. General").first()).toBeVisible();
+  await expect(page.locator('a[href="/statewide/oh-attorney-general/2022"]')).toBeVisible();
+});
+
 test("a county under the wrong state goes to its own address", async ({ page }) => {
   await page.goto("/states/pa/counties/39049");
   await expect(page).toHaveURL(/\/states\/oh\/counties\/39049$/);

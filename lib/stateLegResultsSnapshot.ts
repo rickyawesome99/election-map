@@ -1,4 +1,5 @@
 import "server-only";
+import { vacatedParties } from "@/lib/stateLegSpecials2026";
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import { stateLegComposition } from "@/data/stateLegComposition";
@@ -65,16 +66,8 @@ function findDistrict(state: string, chamber: Chamber, seat: string): StateLegDi
   return list.find((d) => d.number === number);
 }
 
-/** The party of the member who left a seat a special is filling, from the specials file's vacancy note. */
-function specialPriors(): Map<string, Bucket> {
-  const rows = parseCsv(readFileSync(join(process.cwd(), "data-entry", "state-leg-specials-2026.csv"), "utf8"));
-  const m = new Map<string, Bucket>();
-  for (const r of rows) {
-    const party = r.vacancy.match(/\(([DRI])\)/)?.[1];
-    if (party) m.set(`${r.state}-${r.chamber}-${r.district}`, bucket(party));
-  }
-  return m;
-}
+/** The party of the member who left a seat a special is filling. */
+const specialPriors = (): Map<string, Bucket> => new Map([...vacatedParties()].map(([k, party]) => [k, bucket(party)]));
 
 /** Nebraska isn't in the feed's party tally: its seats not up are from our incumbents. */
 function nebraskaNotUp(): LegSeats {
