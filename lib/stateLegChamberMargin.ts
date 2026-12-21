@@ -1,6 +1,6 @@
 import "server-only";
 
-import { stateLegResults } from "@/lib/locked2026StateLegResults";
+import { stateLegResults } from "@/data/stateLegResults";
 import { stateLegPresByEra, type PresByEraVote } from "@/data/stateLegPresByEra";
 import { stateLegPres2024 } from "@/data/stateLegPres2024";
 import { stateLegHistoricalMaps } from "@/data/stateLegHistoricalMaps";
@@ -13,8 +13,9 @@ import specialElections from "@/data/specialElections.json";
 /**
  * Special elections that count toward TPL (user rule 2026-12-14, scripts/specials/rule.py): held on the state's
  * regular November election day, for a seat that was not otherwise on that ballot. Such a seat joins its
- * chamber-year's contested pool with its own votes and leaves the not-up pool. Only the pools behind the TPL's
- * State Legislature row change: the chamber's raw and adjusted votes still describe the regular election.
+ * chamber-year's contested pool with its own votes and leaves the not-up pool. The chamber's raw and
+ * adjusted votes count an Election Day special too (user rule 2026-12-21): those votes sit in the district results
+ * themselves (scripts/add-state-leg-same-day-specials.py), and a seat found there is not added again here.
  * Left out: a special in a year its chamber held no regular election (one or two seats cannot stand for a
  * chamber), and one held in the first election year of a new map (it was run on the old lines).
  */

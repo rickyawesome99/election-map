@@ -209,7 +209,7 @@ state's or county's own files (`split_official.py ST YEAR`, then `build_results_
 | KS USH 2012 | precinct | `_kansas_us_house_2012` (main sheet + Johnson, Sedgwick, Shawnee sheets) |
 | LA USH 2012, 2014; USS 2014; **PRES 2012** | precinct (~60%; Early Voting is a parish line) | fetch_louisiana.py 2012 / 2014: SOS results service, the December runoff kept where held (LA-3 2012; Senate, LA-5, LA-6 2014) → LA.official.parquet. President 2012 replaces the DRA estimate (PRES_BY_NAME) |
 | NJ USH, USS 2012, 2014; **PRES 2012** | municipality | `new_jersey_federal`: nj.gov municipal PDFs (House by district, Senate and president by county). Rotated headers are not read: the column whose total matches the certified D / R figure (within 1%) is that candidate. "Federal Overseas" lines skipped. President 2012 replaces the DRA estimate |
-| MS USH 2012, 2014; USS 2014 | county | `mississippi_certified`: SOS certification PDFs ("Total Votes Reported by County"), exact to the site. The precinct recaps (county Recaps/{County}.pdf, 1,327 pages, saved in raw/official/ms/{year}/recaps/) are faxed scans: precinct level needs OCR |
+| MS USH 2012, 2014; USS 2014 | precinct since 12-21 | see "Mississippi recap sheets" at the end; county totals from `mississippi_certified` (SOS "Total Votes Reported by County") |
 
 Left: **TX USH 2012 and 2014** ("explained"): the Legislative Council file leaves out the one district a year with
 no Democrat (TX-03 2012, TX-04 2014); the other 35 match.
@@ -498,3 +498,52 @@ All 2012-2015 cells built by `build_results_medsl.py` were rebuilt; 455 of 455 s
   after any Vermont rebuild.
 - **Left:** Alaska (the site's borough rows are estimates), and 0.2-0.7% in RI 2012/2014 (Bristol/Kent), ME 2012
   (Franklin) and VA 2012 president (Falls Church), where the county rows do not sum closely enough to the certified total.
+
+## Mississippi recap sheets (2026-12-21)
+
+Every Mississippi cell of 2012 (PRES, USS, USH), 2014 (USS, USH) and 2015 (GOV, SLDU, SLDL) now comes from the counties' own Official Recapitulation sheets, which are scans and faxes with no text. They replace Dave's 2012 president, OpenElections' 2012 Senate and 2015 governor, and county-level House, Senate and legislature cells.
+
+Run order: `read_ms_recaps.py YEAR --write` → `split_official.py MS YEAR` → `build_results_medsl.py YEAR MS --variant official --only OFFICES` → `check_counties.py`, `check_blanks.py`, `check_placement.py` with MS. The OCR readings are kept in `raw/official/ms/ocr/` (`ocr_pdf.swift`), so no scan has to be read again.
+
+- **Held to the certified county total.** Democrats, Republicans and the top two of each contest are solved cell by cell until the row equals the state's certified figure. Statewide sums are exact in all three years.
+- **A right total is not proof.** Two misread cells can cancel out, and a "blank" filled from the remainder can hide a misreading. `read_ms_recaps.py` therefore compares with OpenElections' separate transcription; every conflict left on 2026-12-21 for a major candidate was looked at on the sheet. Figures and titles read by eye are in `scripts/precincts/ms_recap_fixes.json`.
+- **OpenElections' errors found:** parties swapped in Harrison 2012 (all offices), Clay, Covington and Lafayette 2015 (governor); Scott 2014 House candidates shifted.
+- **Not from the sheets:** Hinds 2012 and Choctaw, Madison, Tunica 2014 use their own forms; they rest on OpenElections' figures, which equal the certified totals.
+- **Sheet and state disagree:** Clarke 2014 (Harper and Cochran 2 votes more on the sheet: taken off the largest precinct) and Simpson 2015 Senate 35 (sheet 6,621, certified 5,585: certified votes in the sheet's proportions).
+- **Minor candidates** are checked by row total only; what does not add up is on the county line, and small misreadings between precincts can remain.
+- 2015 sheets: Internet Archive copies of sos.ms.gov (the site refuses downloads).
+- **Fixed on the way:** `mississippi_2015` had Jefferson and Jefferson Davis swapped for the 2015 legislature (the state prints "Jeff Davis" first).
+
+Placement: matched by name 84% (2012), 90% (2014), 91% (2015). Correlation with 2016 president: 2012 PRES .974→.986, USS .978→.981; 2015 GOV .971→.980. The House, 2014 Senate and legislature cells correlate less than the old ones because those were county totals spread by 2016 votes.
+
+## The last third-party cells (2026-12-21)
+
+37 of the 41 cells that were still on OpenElections, Harvard or Dave's Redistricting are replaced, two of them (Illinois 2012) only in part. Supersedes the "Kept" lists above.
+
+| State | Cells | Source / reader |
+|---|---|---|
+| IL 2014 | GOV, USS | State Board "Precinct Downloads by Jurisdiction", `illinois_precincts` |
+| IL 2012 | PRES, USH (Cook County only) | Chicago Board of Elections and Cook County Clerk, `illinois_2012.py`; see below |
+| KS 2014 | GOV, USH, USS | SOS precinct workbooks + four counties' own reports |
+| MO 2012, 2014 | 2012 PRES, GOV, USH, USS; 2014 USH | SOS precinct extracts |
+| NE 2012, 2014 | 2012 PRES, USS; 2014 GOV, USH, USS | SOS county workbooks |
+| PA 2012, 2014 | 2012 PRES, USS; 2014 GOV, USH | Department of State precinct returns |
+| SC 2014 | GOV, USS | `official_precincts_2012_2014.py` |
+| UT 2012 | PRES | county canvasses, `utah_2012_president.py` |
+| NY 2012, 2014 | 2012 PRES, USS; 2014 GOV | county canvasses, `new_york_2012_2014.py` |
+| KY 2012 | PRES | clerks' recap sheets, `kentucky_2012_president.py`, `ky_2012_scans.json` |
+| OR 2012, 2014 | 2012 PRES, USH; 2014 GOV, USS | clerks' certified abstracts at the State Archives, `oregon_2012_2014.py`, `ocr_tiles.py` |
+| ND 2012 | PRES, GOV, USH, USS | state export; OpenElections supplies the precinct code only, where all 8 vote counts agree (421 of 426), `north_dakota_2012.py` |
+| CT 2012 | PRES | SOTS town results, `connecticut_2012_president.py` (the split inside a town is modelled) |
+
+**Transcriptions as labels.** Where a state publishes only county figures, an existing transcription supplies precinct names, and its numbers are used only where the county's own document shows them; the rest of the certified total stays on the county line. Many of those county documents were read from the copies in OpenElections' source archive.
+
+- **Kentucky 2012:** 90% of votes read by precinct. Codes renumbered before the 2016 map are dropped to county level (`still_there()`), leaving 76.5%. County level only: Ballard, Franklin, Graves, Green, Lincoln, Trigg, Whitley.
+- **Oregon:** read by precinct: president 100%, House 99.5%, governor 99.8%, 2014 Senate 99.0%. A county is accepted when the transcription equals the certified total and three quarters of its figures stand on that contest's pages, or when the sheet was compared by eye (`EYE`). Figures corrected from the sheet are in `SHEET`. Grant 2014 is county totals only.
+- **Illinois 2012:** the State Board has no 2012 precinct files (its page says so). Cook County, 38% of the vote, is official: all 152 contests, legislature included, equal the certified county votes. The other 101 counties are still Harvard's. Readable canvasses are held for 21 of them and confirm nearly every precinct in most. Not found: DuPage, Lake, Will and others; Kendall's site refuses downloads.
+- **Harvard's Illinois slips, repaired in `illinois_2012.py`:** East St. Louis entered twice; St. Clair's Romney column repeating Obama's; Fulton's House columns mislabelled; Macon's Romney column shifted by a row; Crawford and Cumberland House rows on the wrong precincts; some 20 single-figure typos, each fixed only where the correction makes the county exact and fits the other contest. Lines missing or impossible (186) are estimated from the other contest.
+
+**Kept (4 cells): Indiana 2012** PRES (Dave's) and GOV, USH, USS (OpenElections). The state publishes county totals and documents were found for only 33 of 92 counties, so replacing would lose precinct detail.
+
+**Builder rule: votes piled on a few precincts.** Unmatched lines used to go to the precincts no other line had reached, however few. Detroit's 69,000 absentee votes of 2012 stood on one precinct, 44,000 of Pima County's likewise, and Multnomah's spilled into Clackamas. Now (2012-2015 only) when they exceed 2.5 times what those precincts could cast they go to the county's precincts that are short of votes, and town lines to the whole town. About 65 cells in AZ CO FL GA IA ID LA MD MI MT NE NM NY OH OK PA TN WA were rebuilt; each was kept only if it scored no worse against the 2016 president. ND 2012 state House scored worse and was put back: restore it after any rebuild of that cell. Leftovers are multi-member seats (NH, VT, WV) and a few precincts whose size really changed.
+

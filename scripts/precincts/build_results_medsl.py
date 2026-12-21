@@ -58,7 +58,7 @@ DISTRICT_OFFICES = ["USH", "SLDU", "SLDL"]
 # statewide offices come from MEDSL too.
 NO_SHAPES = {2022, 2023, 2025, 2026}
 # 2012 president by name, only where no source with shapes carries it (build_results_older.py covers the rest).
-PRES_BY_NAME = {(s_, 2012) for s_ in ("AK", "DC", "LA", "MA", "MT", "ND", "NJ", "PA", "SD", "VT", "WY", "VA", "AZ", "GA", "NV", "SC", "WA", "AL", "MD", "OH", "OK", "RI", "NC", "TN", "HI", "NM", "CO", "WV", "MI", "IA", "ID", "ME", "NH", "AR", "DE", "MN", "WI", "FL", "KS")}  # LA: the SOS results service (fetch_louisiana.py 2012); NJ: municipal PDFs (split_official.py)
+PRES_BY_NAME = {(s_, 2012) for s_ in ("AK", "DC", "LA", "MA", "MT", "ND", "NJ", "PA", "SD", "VT", "WY", "VA", "AZ", "GA", "NV", "SC", "WA", "AL", "MD", "OH", "OK", "RI", "NC", "TN", "HI", "NM", "CO", "WV", "MI", "IA", "ID", "ME", "NH", "AR", "DE", "MN", "WI", "FL", "KS", "MS", "MO", "NE", "NY", "UT", "OR", "KY", "CT", "IL")}  # LA: the SOS results service (fetch_louisiana.py 2012); NJ: municipal PDFs (split_official.py)
 SLOT = {"PRES", "USS", "USSS", "GOV", "USH"}
 # Command-line switches: --variant oe reads {ST}.oe.parquet (OpenElections, for contests MEDSL lacks); --variant official reads
 # {ST}.official.parquet (a state's own file, split_official.py: the 2012–2015 legislature gaps); --only SLDU,SLDL limits the offices written.
@@ -915,6 +915,14 @@ def site_by_county(st: str, year: int) -> dict[tuple[str, str, str], list[int]]:
             for r in csv.DictReader(f):
                 if r["state_po"] == st and r["year"] == str(year) and r["party"] in ("democrat", "republican"):
                     acc[str(r["fips"]).zfill(5)][0 if r["party"] == "democrat" else 1] += int(float(r["candidatevotes"] or 0))
+        if year == 2012 and st in ("NY", "CT"):  # that file has the major-party line only; these are the canvass totals with the fusion lines (read 2026-12-21)
+            from split_official import county_fips
+            names = {re.sub("[^a-z]", "", k.lower()): v for k, v in county_fips(st).items()}
+            with open(de / "county_pres_2012_wikipedia_ny_ct.csv", newline="") as f:
+                for r in csv.DictReader(f):
+                    k = names.get(re.sub("[^a-z]", "", r["county_name"].lower()))
+                    if r["state"] == st and k:
+                        acc[k] = [B._num(r["dem"]), B._num(r["gop"])]
         for fips, v in acc.items():
             out[("PRES", "", fips)] = v
     cert = B.house_certified()
@@ -1025,7 +1033,7 @@ def load_one(st: str, year: int, tags: dict[str, dict[str, str]] | None = None, 
     df["county"] = df["county"].where(ok, "")
     for c in ("jurisdiction", "precinct"):
         df[c] = df[c].astype(str).str.upper().str.strip()
-    if st == "MO" and year in (2012, 2014) and not VARIANT:
+    if st == "MO" and year in (2012, 2014) and VARIANT in ("", "official"):
         df = missouri_cities(df)
     df = df[~df["candidate"].map(lambda c, memo={}: memo.setdefault(c, bool(META.match(c))))].copy()
     df["district"] = df["district"].map(norm_district)
@@ -1865,6 +1873,8 @@ def build_state(st: str, year: int, truth: dict) -> str:
     if ONLY:
         wanted = [o for o in wanted if o in ONLY]
     src_label = f"heda-{year}" if VARIANT == "heda" else f"{st.lower()}-official-{year}" if VARIANT == "official" else f"openelections-{year}" if VARIANT == "oe" else f"medsl-{year}+{SECOND.get((st, year), f'openelections-{year}')}" if VARIANT == "mix" else SRC.get((st, year), f"medsl-{year}" if year >= 2016 else f"openelections-{year}")
+    if (st, year) == ("IL", 2012) and VARIANT == "official" and ONLY and set(ONLY) <= {"PRES", "USH"}:
+        src_label = "il-cook-official-2012+heda-2012"  # Cook County from its two election offices, the other counties Harvard's (illinois_2012.py)
     nold = len(old)
     comp = slot_table(df)
     # A county-level line ("COUNTY FLOATING", a certified county total) is not a place: it must not pair with a precinct
@@ -2000,7 +2010,7 @@ def build_state(st: str, year: int, truth: dict) -> str:
                 target = in_seat(target, district)
                 own = known_mask.get(district)
                 rest = target[~own[target]] if own is not None else target
-                if len(rest) and vweight[rest].sum() > 0:
+                if len(rest) and vweight[rest].sum() * 2.5 >= g["votes"].sum() + arr[:, rest].sum():  # (Detroit 2012: 69,000 absentee votes, one unfilled precinct)
                     target = rest
             elif not exact and district in known_mask:
                 inside = target[known_mask[district][target]]
@@ -2020,6 +2030,22 @@ def build_state(st: str, year: int, truth: dict) -> str:
             pool = by_county.get(county, np.arange(nold))
             known = pool[known_mask[district][pool]] if district in known_mask else pool[:0]
             free = pool[~reached[pool]]
+            seat = pool[geo[pool] == seat_key(district)] if geo is not None and seat_key(district) in geo_keys else pool
+            if year <= 2015 and not pseudo and len(seat) and vweight[seat[~reached[seat]]].sum() * 2.5 < g["votes"].sum() + arr[:, seat[~reached[seat]]].sum():
+                # More votes than the unfilled precincts could have cast (Multnomah 2014: 132 precincts, 116 on the later map): they
+                # belong to the precincts that took theirs in, the ones short of the votes the later map would lead one to expect.
+                pseudo = True
+                if pweight is not None and (office not in DISTRICT_OFFICES or len(seat) < len(pool)):
+                    byc = g.groupby("comp")["votes"].sum()
+                    for c, v in byc.items():
+                        want = pweight[int(c)][seat] + 1e-9
+                        short = np.maximum(want * (arr[int(c), seat].sum() + v) / want.sum() - arr[int(c), seat], 0)
+                        wt = (short if short.sum() > 0 else want) / (short if short.sum() > 0 else want).sum()
+                        arr[c, seat] += v * wt
+                        dv3.setdefault(district, np.zeros((3, nold)))[c, seat] += v * wt
+                        dvotes.setdefault(district, np.zeros(nold))[seat] += v * wt
+                        spread_tot[seat] += v * wt
+                    continue
             local = juris_oids.get((county, juris))
             if pseudo and local is not None and len(known):
                 inside = known[np.isin(known, local)]
@@ -2033,6 +2059,8 @@ def build_state(st: str, year: int, truth: dict) -> str:
                 seat_pool = pool[geo[pool] == seat_key(district)]
                 seat_free = seat_pool[~reached[seat_pool]]
                 seat_known = seat_pool[known_mask[district][seat_pool]] if district in known_mask else seat_pool[:0]
+                if year <= 2015 and pseudo and vweight[seat_known].sum() < 0.5 * vweight[seat_pool].sum():
+                    seat_known = seat_pool  # a county figure belongs to the whole seat there, not to the few precincts with a line of their own (Otero, New Mexico 2012)
                 target = seat_free if (not pseudo and len(seat_free)) else seat_known if len(seat_known) else seat_pool
                 if not len(target):
                     everywhere = np.flatnonzero(geo == seat_key(district))

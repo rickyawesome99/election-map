@@ -1,7 +1,7 @@
 {
  "house": {
   "source": "MEDSL State Precinct-Level Returns 2024",
-  "note": "only 105 of 120 districts appear; states that declare unopposed candidates elected print no vote count",
+  "note": "15 seats decided without a November vote, winners from Wikipedia's 2024 article (scripts/add-state-leg-unopposed-2024.py).",
   "districts": {
    "1": {
     "demVotes": 30466,
@@ -407,6 +407,23 @@
      }
     ]
    },
+   "21": {
+    "demVotes": null,
+    "repVotes": null,
+    "othVotes": null,
+    "totalVotes": null,
+    "noCount": true,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Yvonne Hayes Hinson",
+      "party": "D",
+      "votes": null,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
    "22": {
     "demVotes": 43812,
     "repVotes": 56989,
@@ -792,6 +809,23 @@
      }
     ]
    },
+   "41": {
+    "demVotes": null,
+    "repVotes": null,
+    "othVotes": null,
+    "totalVotes": null,
+    "noCount": true,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Bruce Antone",
+      "party": "D",
+      "votes": null,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
    "42": {
     "demVotes": 58055,
     "repVotes": 40571,
@@ -829,6 +863,23 @@
       "name": "Joseph \"Joe\" Melendez",
       "party": "R",
       "votes": 26413
+     }
+    ]
+   },
+   "44": {
+    "demVotes": null,
+    "repVotes": null,
+    "othVotes": null,
+    "totalVotes": null,
+    "noCount": true,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Rita Harris",
+      "party": "D",
+      "votes": null,
+      "incumbent": true,
+      "winner": true
      }
     ]
    },
@@ -1712,6 +1763,23 @@
      }
     ]
    },
+   "88": {
+    "demVotes": null,
+    "repVotes": null,
+    "othVotes": null,
+    "totalVotes": null,
+    "noCount": true,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Jervonte Edmonds",
+      "party": "D",
+      "votes": null,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
    "89": {
     "demVotes": 26755,
     "repVotes": 25421,
@@ -1769,6 +1837,23 @@
      }
     ]
    },
+   "92": {
+    "demVotes": null,
+    "repVotes": null,
+    "othVotes": null,
+    "totalVotes": null,
+    "noCount": true,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Kelly Skidmore",
+      "party": "D",
+      "votes": null,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
    "93": {
     "demVotes": 45605,
     "repVotes": 45953,
@@ -1808,6 +1893,90 @@
      }
     ]
    },
+   "95": {
+    "demVotes": null,
+    "repVotes": null,
+    "othVotes": null,
+    "totalVotes": null,
+    "noCount": true,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Christine Hunschofsky",
+      "party": "D",
+      "votes": null,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "96": {
+    "demVotes": null,
+    "repVotes": null,
+    "othVotes": null,
+    "totalVotes": null,
+    "noCount": true,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Dan Daley",
+      "party": "D",
+      "votes": null,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "97": {
+    "demVotes": null,
+    "repVotes": null,
+    "othVotes": null,
+    "totalVotes": null,
+    "noCount": true,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Lisa Dunkley",
+      "party": "D",
+      "votes": null,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "98": {
+    "demVotes": null,
+    "repVotes": null,
+    "othVotes": null,
+    "totalVotes": null,
+    "noCount": true,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Mitch Rosenwald",
+      "party": "D",
+      "votes": null,
+      "winner": true
+     }
+    ]
+   },
+   "99": {
+    "demVotes": null,
+    "repVotes": null,
+    "othVotes": null,
+    "totalVotes": null,
+    "noCount": true,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Daryl Campbell",
+      "party": "D",
+      "votes": null,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
    "100": {
     "demVotes": 40502,
     "repVotes": 54597,
@@ -1825,6 +1994,23 @@
       "name": "James \"Jim\" Brenner",
       "party": "D",
       "votes": 40502
+     }
+    ]
+   },
+   "101": {
+    "demVotes": null,
+    "repVotes": null,
+    "othVotes": null,
+    "totalVotes": null,
+    "noCount": true,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Hillary Cassel",
+      "party": "D",
+      "votes": null,
+      "incumbent": true,
+      "winner": true
      }
     ]
    },
@@ -1865,6 +2051,23 @@
       "name": "George Navarini",
       "party": "R",
       "votes": 41837
+     }
+    ]
+   },
+   "104": {
+    "demVotes": null,
+    "repVotes": null,
+    "othVotes": null,
+    "totalVotes": null,
+    "noCount": true,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Felicia Robinson",
+      "party": "D",
+      "votes": null,
+      "incumbent": true,
+      "winner": true
      }
     ]
    },
@@ -1910,6 +2113,56 @@
       "name": "Mo Saunders Scott",
       "party": "O",
       "votes": 1271
+     }
+    ]
+   },
+   "107": {
+    "demVotes": null,
+    "repVotes": null,
+    "othVotes": null,
+    "totalVotes": null,
+    "noCount": true,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Wallace Aristide",
+      "party": "D",
+      "votes": null,
+      "winner": true
+     }
+    ]
+   },
+   "108": {
+    "demVotes": null,
+    "repVotes": null,
+    "othVotes": null,
+    "totalVotes": null,
+    "noCount": true,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Dotie Joseph",
+      "party": "D",
+      "votes": null,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "109": {
+    "demVotes": null,
+    "repVotes": null,
+    "othVotes": null,
+    "totalVotes": null,
+    "noCount": true,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Ashley Gantt",
+      "party": "D",
+      "votes": null,
+      "incumbent": true,
+      "winner": true
      }
     ]
    },
@@ -2272,6 +2525,39 @@
      }
     ]
    },
+   "15": {
+    "demVotes": null,
+    "repVotes": null,
+    "othVotes": null,
+    "totalVotes": null,
+    "noCount": true,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Geraldine Thompson",
+      "party": "D",
+      "votes": null,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "17": {
+    "demVotes": null,
+    "repVotes": null,
+    "othVotes": null,
+    "totalVotes": null,
+    "noCount": true,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Carlos Guillermo Smith",
+      "party": "D",
+      "votes": null,
+      "winner": true
+     }
+    ]
+   },
    "19": {
     "demVotes": 126487,
     "repVotes": 184731,
@@ -2494,6 +2780,7 @@
      }
     ]
    }
-  }
+  },
+  "note": "2 seats decided without a November vote, winners from Wikipedia's 2024 article (scripts/add-state-leg-unopposed-2024.py)."
  }
 }

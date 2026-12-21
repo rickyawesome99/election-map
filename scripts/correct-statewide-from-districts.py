@@ -119,7 +119,7 @@ CORRECTIONS = {
     },
     ("North Dakota", 2024, "Senate"): {
         "abbr": "ND",
-        "source": "MEDSL State Precinct-Level Returns 2024; SD2 from RDH 2024 precinct results",
+        "source": "MEDSL State Precinct-Level Returns 2024; SD2 from RDH 2024 precinct results (SD9 and 15 specials too)",
         "note": "",
         "why": "SD2 was half the RDH precinct sum for both parties (635/3,145 vs 1,154/6,615).",
     },

@@ -8,6 +8,7 @@ import { seatsUpIn } from "@/lib/stateLegUpcoming";
 import { ELECTION_YEAR as electionYear } from "@/lib/electionYear";
 import { isUnassignedResultKey } from "@/lib/stateLegDistrictKey";
 import { fmtMargin } from "@/lib/colorScale";
+import { noCountWinner } from "@/lib/useStateLegResults";
 
 /** Seats by projected winner, plus seats not on the ballot held by their sitting member. */
 export type ProjectedSeats = { D: number; R: number; I: number; O: number; none: number };
@@ -93,10 +94,12 @@ export default function DistrictCountBar({
           continue;
         }
         const winner = resultWinner(result);
-        // A district with no published count contributes to neither the seat tally nor the vote
-        // total — counting its nulls as zeros would drag the chamber margin toward even.
+        // A seat filled without a published count goes to its winner in the seat tally but adds
+        // nothing to the vote total: its nulls as zeros would drag the chamber margin toward even.
         if (!winner) {
-          noCount++;
+          const held = noCountWinner(result);
+          if (held) won[held]++;
+          else noCount++;
           continue;
         }
         won[winner]++;

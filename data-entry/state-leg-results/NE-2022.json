@@ -281,6 +281,26 @@
     "othVotes": 0,
     "totalVotes": 27985
    },
+   "31": {
+    "demVotes": 7306,
+    "repVotes": 8076,
+    "othVotes": 0,
+    "totalVotes": 15382,
+    "candidates": [
+     {
+      "name": "Kathleen Kauth",
+      "party": "R",
+      "votes": 8076,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Tim Royers",
+      "party": "D",
+      "votes": 7306
+     }
+    ]
+   },
    "32": {
     "demVotes": 0,
     "repVotes": 11253,

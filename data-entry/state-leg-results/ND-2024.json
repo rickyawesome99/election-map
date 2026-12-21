@@ -92,6 +92,42 @@
         ],
         "uncontested": true
       },
+      "9": {
+        "demVotes": 5334,
+        "repVotes": 4083,
+        "othVotes": 4,
+        "totalVotes": 9421,
+        "candidates": [
+          {
+            "name": "Jayme Davis",
+            "party": "D",
+            "votes": 3032,
+            "incumbent": true,
+            "winner": true
+          },
+          {
+            "name": "Collette Brown",
+            "party": "D",
+            "votes": 2302,
+            "winner": true
+          },
+          {
+            "name": "David Brien",
+            "party": "R",
+            "votes": 2266
+          },
+          {
+            "name": "Robert Graywater",
+            "party": "R",
+            "votes": 1817
+          },
+          {
+            "name": "Write-In",
+            "party": "O",
+            "votes": 4
+          }
+        ]
+      },
       "10": {
         "demVotes": 2873,
         "repVotes": 6186,
@@ -186,6 +222,34 @@
             "name": "Write-In",
             "party": "O",
             "votes": 123
+          }
+        ]
+      },
+      "15": {
+        "demVotes": 0,
+        "repVotes": 10066,
+        "othVotes": 93,
+        "totalVotes": 10159,
+        "uncontested": true,
+        "candidates": [
+          {
+            "name": "Kathy Frelich",
+            "party": "R",
+            "votes": 5712,
+            "incumbent": true,
+            "winner": true
+          },
+          {
+            "name": "Donna Henderson",
+            "party": "R",
+            "votes": 4354,
+            "incumbent": true,
+            "winner": true
+          },
+          {
+            "name": "Write-In",
+            "party": "O",
+            "votes": 93
           }
         ]
       },
@@ -318,6 +382,31 @@
             "name": "Write-In",
             "party": "O",
             "votes": 103
+          }
+        ]
+      },
+      "23": {
+        "demVotes": 735,
+        "repVotes": 3892,
+        "othVotes": 22,
+        "totalVotes": 4649,
+        "candidates": [
+          {
+            "name": "Dennis Nehring",
+            "party": "R",
+            "votes": 3892,
+            "incumbent": true,
+            "winner": true
+          },
+          {
+            "name": "Mark Casler",
+            "party": "D",
+            "votes": 735
+          },
+          {
+            "name": "Write-In",
+            "party": "O",
+            "votes": 22
           }
         ]
       },
@@ -835,6 +924,31 @@
         ],
         "uncontested": true
       },
+      "9": {
+        "demVotes": 3395,
+        "repVotes": 2134,
+        "othVotes": 5,
+        "totalVotes": 5534,
+        "candidates": [
+          {
+            "name": "Richard Marcellais",
+            "party": "D",
+            "votes": 3395,
+            "winner": true
+          },
+          {
+            "name": "Judy Estenson",
+            "party": "R",
+            "votes": 2134,
+            "incumbent": true
+          },
+          {
+            "name": "Write-In",
+            "party": "O",
+            "votes": 5
+          }
+        ]
+      },
       "10": {
         "demVotes": 3064,
         "repVotes": 2955,
@@ -907,6 +1021,27 @@
             "name": "Write-In",
             "party": "O",
             "votes": 60
+          }
+        ]
+      },
+      "15": {
+        "demVotes": 0,
+        "repVotes": 6777,
+        "othVotes": 104,
+        "totalVotes": 6881,
+        "uncontested": true,
+        "candidates": [
+          {
+            "name": "Kent Weston",
+            "party": "R",
+            "votes": 6777,
+            "incumbent": true,
+            "winner": true
+          },
+          {
+            "name": "Write-In",
+            "party": "O",
+            "votes": 104
           }
         ]
       },

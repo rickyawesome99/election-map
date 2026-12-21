@@ -37,5 +37,5 @@ def tpl_status(state, date, first_round_date="", concurrent_regular=False, offic
     if day not in days:
         return False, "Not held on the regular November election day"
     if concurrent_regular:
-        return False, "Same seat's regular election was on the same ballot and counts instead"
+        return False, "Already counted with the chamber's regular results for that day"
     return True, "Held with the regular November election"

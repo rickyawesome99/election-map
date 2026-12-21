@@ -145,6 +145,16 @@ function ResultLine({ name, party, color, pct, votes, incumbent, winner, post, r
  * (votes descending, as the source lists them) with share, votes and the cycle's money, and a foot
  * with the money gap and, for an election on superseded lines, the map it was held on.
  */
+const winnerVotes = (r: AtlasResult) => (r.candidates ?? []).find((c) => c.winner)?.votes ?? null;
+/** The regular rows without an Election Day special's own votes: the chamber's results count that race too
+ *  (user rule 2026-12-21), and the special's row already shows it. */
+function withoutSpecialCopies(results: AtlasResult[], specials: AtlasSpecial[] = []): AtlasResult[] {
+  return results.filter((r) => {
+    const v = winnerVotes(r);
+    return v == null || !specials.some((sp) => sp.year === r.year && winnerVotes(sp) === v);
+  });
+}
+
 function ElectoralHistory({ results: regular, specials = [], eras, abbr, chamber, money }: { results: AtlasResult[]; specials?: AtlasSpecial[]; eras: AtlasEra[]; abbr: string; chamber: Chamber; money: AtlasMoney[] }) {
   // Special elections sit among the regular ones by date; a special on a general-election day follows that year's regular row.
   const results: (AtlasResult & Partial<Pick<AtlasSpecial, "special">>)[] = [
@@ -303,6 +313,7 @@ export default function AtlasDistrictDetail({
   termYears?: number | null;
 }) {
   const hasMoney = (district.money ?? []).some((m) => m.year !== electionYear);
+  const regularRaces = withoutSpecialCopies(district.results, district.specials);
   const up = district.nextElection === electionYear || district.incumbents.some((i) => (i.nextElection ?? district.nextElection) === electionYear);
   const currentEra = eras.find((e) => e.key === "current");
   const latestRedraw = district.redistricting.at(-1);
@@ -518,12 +529,12 @@ export default function AtlasDistrictDetail({
       <Reveal>
         {/* The /specials list links a legislative special here. */}
         <div id="electoral-history" style={{ scrollMarginTop: 72 }} />
-        <LedgerSectionHead label="Electoral history" meta={`${district.results.length} general election${district.results.length === 1 ? "" : "s"}${district.specials?.length ? ` and ${district.specials.length} special election${district.specials.length === 1 ? "" : "s"}` : ""} for this district number`} />
+        <LedgerSectionHead label="Electoral history" meta={`${regularRaces.length} general election${regularRaces.length === 1 ? "" : "s"}${district.specials?.length ? ` and ${district.specials.length} special election${district.specials.length === 1 ? "" : "s"}` : ""} for this district number`} />
         {district.results.length + (district.specials?.length ?? 0) === 0 ? (
           <p className="text-sm" style={{ color: "var(--app-text-muted)" }}>No results on file.</p>
         ) : (
           <div>
-            <ElectoralHistory results={district.results} specials={district.specials} eras={eras} abbr={abbr} chamber={chamber} money={hasMoney ? district.money ?? [] : []} />
+            <ElectoralHistory results={regularRaces} specials={district.specials} eras={eras} abbr={abbr} chamber={chamber} money={hasMoney ? district.money ?? [] : []} />
             {district.results.some((r) => r.era !== "current") && (
               <p className="mt-2 text-xs" style={{ color: "var(--app-text-very-muted)" }}>
                 Rows on a superseded map are the race held under this district number on those lines, which may cover different ground than today&rsquo;s district. See Redistricting history.

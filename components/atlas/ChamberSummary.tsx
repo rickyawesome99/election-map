@@ -97,7 +97,7 @@ function StatusPill({ o }: { o: ChamberOutcome | null }) {
   );
 }
 
-/** One cycle's vote margin: adjusted in party colour beside raw in grey, each captioned below. */
+/** One cycle's vote margin: raw in grey, then adjusted in party colour, each captioned below. */
 function MarginPair({ title, adjusted, raw, children }: { title: string; adjusted: number | null | undefined; raw: number | null | undefined; children?: ReactNode }) {
   const fig = (m: number | null | undefined, caption: string, colored: boolean) => (
     <span className="inline-grid gap-1">
@@ -111,8 +111,8 @@ function MarginPair({ title, adjusted, raw, children }: { title: string; adjuste
     <div className="min-w-0">
       <Mini color={MUTED}>{title}</Mini>
       <div className="mt-2 flex items-start gap-7">
-        {fig(adjusted, "Adjusted", true)}
         {fig(raw, "Raw", false)}
+        {fig(adjusted, "Adjusted", true)}
       </div>
       {children}
     </div>
@@ -146,7 +146,7 @@ function TintCard({ tint, delay = 60, children }: { tint: string | null; delay?:
  *  (up this year · contested · map first used), the 2026 results card (seats won or led, the seats
  *  that changed hands) beside the counted vote margin. A chamber with no result on file shows the
  *  2026 projection card instead (seats, one bar of the change, control odds, projected margin).
- *  Margins are adjusted and raw. */
+ *  Margins are raw, then adjusted. */
 export default function ChamberSummary({ s, electionYear }: { s: ChamberSummaryData; electionYear: number }) {
   const { seats, totalSeats, projection, margin, popularVote, upcoming, fieldStats, mapInfo, calendar, currentEra, results2026 } = s;
   const total = totalSeats ?? seats?.total ?? null;

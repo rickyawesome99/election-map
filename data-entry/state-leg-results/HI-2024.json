@@ -1,8 +1,41 @@
 {
  "house": {
   "source": "MEDSL State Precinct-Level Returns 2024",
-  "note": "only 35 of 51 districts appear; states that declare unopposed candidates elected print no vote count",
+  "note": "16 seats decided without a November vote, winners from Wikipedia's 2024 article (scripts/add-state-leg-unopposed-2024.py).",
   "districts": {
+   "1": {
+    "demVotes": null,
+    "repVotes": null,
+    "othVotes": null,
+    "totalVotes": null,
+    "noCount": true,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Mark Nakashima",
+      "party": "D",
+      "votes": null,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "2": {
+    "demVotes": null,
+    "repVotes": null,
+    "othVotes": null,
+    "totalVotes": null,
+    "noCount": true,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Sue Lee Loy",
+      "party": "D",
+      "votes": null,
+      "winner": true
+     }
+    ]
+   },
    "3": {
     "demVotes": 5821,
     "repVotes": 2793,
@@ -130,6 +163,40 @@
       "name": "Monique Cobbadams Perreira",
       "party": "R",
       "votes": 3822
+     }
+    ]
+   },
+   "9": {
+    "demVotes": null,
+    "repVotes": null,
+    "othVotes": null,
+    "totalVotes": null,
+    "noCount": true,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Justin Woodson",
+      "party": "D",
+      "votes": null,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "10": {
+    "demVotes": null,
+    "repVotes": null,
+    "othVotes": null,
+    "totalVotes": null,
+    "noCount": true,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Tyson Miyake",
+      "party": "D",
+      "votes": null,
+      "incumbent": true,
+      "winner": true
      }
     ]
    },
@@ -277,6 +344,40 @@
      }
     ]
    },
+   "18": {
+    "demVotes": null,
+    "repVotes": null,
+    "othVotes": null,
+    "totalVotes": null,
+    "noCount": true,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Gene Ward",
+      "party": "R",
+      "votes": null,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "19": {
+    "demVotes": null,
+    "repVotes": null,
+    "othVotes": null,
+    "totalVotes": null,
+    "noCount": true,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Mark Hashem",
+      "party": "D",
+      "votes": null,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
    "20": {
     "demVotes": 7556,
     "repVotes": 3362,
@@ -336,6 +437,22 @@
      }
     ]
    },
+   "23": {
+    "demVotes": null,
+    "repVotes": null,
+    "othVotes": null,
+    "totalVotes": null,
+    "noCount": true,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Ikaika Olds",
+      "party": "D",
+      "votes": null,
+      "winner": true
+     }
+    ]
+   },
    "24": {
     "demVotes": 5973,
     "repVotes": 2862,
@@ -356,6 +473,39 @@
      }
     ]
    },
+   "25": {
+    "demVotes": null,
+    "repVotes": null,
+    "othVotes": null,
+    "totalVotes": null,
+    "noCount": true,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Kim Coco Iwamoto",
+      "party": "D",
+      "votes": null,
+      "winner": true
+     }
+    ]
+   },
+   "26": {
+    "demVotes": null,
+    "repVotes": null,
+    "othVotes": null,
+    "totalVotes": null,
+    "noCount": true,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Della Au Belatti",
+      "party": "D",
+      "votes": null,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
    "27": {
     "demVotes": 7928,
     "repVotes": 3501,
@@ -373,6 +523,23 @@
       "name": "Margaret U Lim",
       "party": "R",
       "votes": 3501
+     }
+    ]
+   },
+   "28": {
+    "demVotes": null,
+    "repVotes": null,
+    "othVotes": null,
+    "totalVotes": null,
+    "noCount": true,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Daniel Holt",
+      "party": "D",
+      "votes": null,
+      "incumbent": true,
+      "winner": true
      }
     ]
    },
@@ -454,6 +621,23 @@
      }
     ]
    },
+   "33": {
+    "demVotes": null,
+    "repVotes": null,
+    "othVotes": null,
+    "totalVotes": null,
+    "noCount": true,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Sam Satoru Kong",
+      "party": "D",
+      "votes": null,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
    "34": {
     "demVotes": 6840,
     "repVotes": 3161,
@@ -471,6 +655,40 @@
       "name": "Gaius Dupio",
       "party": "R",
       "votes": 3161
+     }
+    ]
+   },
+   "35": {
+    "demVotes": null,
+    "repVotes": null,
+    "othVotes": null,
+    "totalVotes": null,
+    "noCount": true,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Cory Chun",
+      "party": "D",
+      "votes": null,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "36": {
+    "demVotes": null,
+    "repVotes": null,
+    "othVotes": null,
+    "totalVotes": null,
+    "noCount": true,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Rachele Lamosao",
+      "party": "D",
+      "votes": null,
+      "incumbent": true,
+      "winner": true
      }
     ]
    },
@@ -598,6 +816,40 @@
      }
     ]
    },
+   "43": {
+    "demVotes": null,
+    "repVotes": null,
+    "othVotes": null,
+    "totalVotes": null,
+    "noCount": true,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Kanani Souza",
+      "party": "R",
+      "votes": null,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "44": {
+    "demVotes": null,
+    "repVotes": null,
+    "othVotes": null,
+    "totalVotes": null,
+    "noCount": true,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Darius Kila",
+      "party": "D",
+      "votes": null,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
    "45": {
     "demVotes": 2914,
     "repVotes": 3123,
@@ -715,12 +967,46 @@
       "votes": 4206
      }
     ]
+   },
+   "51": {
+    "demVotes": null,
+    "repVotes": null,
+    "othVotes": null,
+    "totalVotes": null,
+    "noCount": true,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Lisa Marten",
+      "party": "D",
+      "votes": null,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
    }
   }
  },
  "senate": {
   "source": "MEDSL State Precinct-Level Returns 2024",
   "districts": {
+   "1": {
+    "demVotes": null,
+    "repVotes": null,
+    "othVotes": null,
+    "totalVotes": null,
+    "noCount": true,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Lorraine Inouye",
+      "party": "D",
+      "votes": null,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
    "3": {
     "demVotes": 13112,
     "repVotes": 6273,
@@ -738,6 +1024,23 @@
       "name": "Kurt \"Sulli\" Sullivan",
       "party": "R",
       "votes": 6273
+     }
+    ]
+   },
+   "4": {
+    "demVotes": null,
+    "repVotes": null,
+    "othVotes": null,
+    "totalVotes": null,
+    "noCount": true,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Tim Richards",
+      "party": "D",
+      "votes": null,
+      "incumbent": true,
+      "winner": true
      }
     ]
    },
@@ -841,6 +1144,23 @@
      }
     ]
    },
+   "19": {
+    "demVotes": null,
+    "repVotes": null,
+    "othVotes": null,
+    "totalVotes": null,
+    "noCount": true,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Henry J. C. Aquino",
+      "party": "D",
+      "votes": null,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
    "22": {
     "demVotes": 5725,
     "repVotes": 6859,
@@ -879,7 +1199,25 @@
       "votes": 9495
      }
     ]
+   },
+   "24": {
+    "demVotes": null,
+    "repVotes": null,
+    "othVotes": null,
+    "totalVotes": null,
+    "noCount": true,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Jarrett Keohokalole",
+      "party": "D",
+      "votes": null,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
    }
-  }
+  },
+  "note": "4 seats decided without a November vote, winners from Wikipedia's 2024 article (scripts/add-state-leg-unopposed-2024.py)."
  }
 }

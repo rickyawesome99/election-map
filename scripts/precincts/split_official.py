@@ -1372,41 +1372,23 @@ def south_carolina_2012(year: int = 2012) -> None:
     {id}/{version}/reports/detailxml.zip, ids 42514–42559) → raw/official/sc/2012/{County}/detail.xml. Absentee,
     emergency, failsafe and provisional ballots are county pseudo-precincts (spread in the county by the builder).
     A candidate on two party lines has a Choice per line; the party is the Choice's party attribute.
-    2014: no county detail file is archived and the live site refuses scripts, so the statewide detail XML
-    (SC/53424/149816/reports/detailxml.zip via Wayback) → raw/official/sc/2014/ gives county totals, entered as
-    COUNTY FLOATING lines (vote types summed)."""
+    2014 (2026-12-21): the same per-county files, ids 53425–53470 → raw/official/sc/2014/{County}.zip (the site answers a client that names
+    itself; an unnamed one gets 403)."""
     import xml.etree.ElementTree as ET
     fips = county_fips("SC")
     party = {"DEM": "DEMOCRAT", "REP": "REPUBLICAN", "LIB": "LIBERTARIAN", "GRN": "GREEN", "CON": "CONSTITUTION", "WFM": "WORKING FAMILIES",
              "IND": "INDEPENDENCE", "UNC": "INDEPENDENT", "PET": "PETITION", "AMR": "AMERICAN", "UST": "UNITED CITIZENS", "UNI": "UNITED CITIZENS"}
     rows = []
+    import zipfile
     if year == 2014:
-        import zipfile
-        root = ET.fromstring(zipfile.ZipFile(RAW / "official" / "sc" / "2014" / "sw_53424_149816_detailxml.zip").read("detail.xml"))
-        for c in root.iter("Contest"):
-            m = re.fullmatch(r"State (Senate|House of Representatives),? District (\d+)", re.sub(r"\s+", " ", c.get("text")).strip())
-            fed = None if m else statewide_contest(c.get("text"), specials=True)
-            if not m and not fed:
-                continue
-            for ch in c.iter("Choice"):
-                cand = re.sub(r"\s+", " ", ch.get("text")).strip().upper()
-                wi = cand.startswith("WRITE")
-                for co in ch.iter("County"):
-                    county = co.get("name").strip()
-                    rows.append((fips[re.sub(r"[^a-z]", "", county.lower())], county.upper(), "COUNTY FLOATING",
-                                 fed[0] if fed else "SLDU" if m.group(1) == "Senate" else "SLDL", fed[1] if fed else m.group(2), cand, "" if wi else party.get(ch.get("party") or "", ch.get("party") or ""),
-                                 wi, "TOTAL", int(co.get("votes") or 0)))
-        df = pd.DataFrame(rows, columns=COLS).groupby(COLS[:-1], as_index=False)["votes"].sum()
-        print("SC 2014 (county)", len(df), df.groupby("office")["votes"].sum().to_dict(), df.groupby("office")["district"].nunique().to_dict())
-        write("SC", 2014, df, variant="official")
-        return
-    files = sorted((RAW / "official" / "sc" / "2012").glob("*/detail.xml"))
-    for path in files:
-        root = ET.parse(path).getroot()
+        roots = [ET.fromstring(zipfile.ZipFile(z).read("detail.xml")) for z in sorted((RAW / "official" / "sc" / "2014").glob("[A-Z]*.zip"))]
+    else:
+        roots = [ET.parse(z).getroot() for z in sorted((RAW / "official" / "sc" / "2012").glob("*/detail.xml"))]
+    for root in roots:
         county = root.findtext("Region").strip()
         for c in root.iter("Contest"):
-            m = re.fullmatch(r"State (Senate|House of Representatives) District (\d+)", re.sub(r"\s+", " ", c.get("text")).strip())
-            fed = None if m else statewide_contest(c.get("text"))
+            m = re.fullmatch(r"State (Senate|House of Representatives) District (\d+)", re.sub(r"\s+", " ", c.get("text")).strip().replace(", District", " District"))
+            fed = None if m else statewide_contest(c.get("text"), specials=True)
             if not m and not fed:
                 continue
             for ch in c.iter("Choice"):
@@ -1417,8 +1399,8 @@ def south_carolina_2012(year: int = 2012) -> None:
                                  fed[0] if fed else "SLDU" if m.group(1) == "Senate" else "SLDL", fed[1] if fed else m.group(2), cand, "" if wi else party.get(ch.get("party") or "", ch.get("party") or ""),
                                  wi, "TOTAL", int(pr.get("votes") or 0)))
     df = pd.DataFrame(rows, columns=COLS).groupby(COLS[:-1], as_index=False)["votes"].sum()
-    print("SC 2012", len(files), "counties", len(df), df.groupby("office")["votes"].sum().to_dict())
-    write("SC", 2012, df, variant="official")
+    print("SC", year, len(roots), "counties", len(df), df.groupby("office")["votes"].sum().to_dict())
+    write("SC", year, df, variant="official")
 
 
 WA_ONE_LD = {"ADAMS": "9", "CHELAN": "12", "KITTITAS": "13", "SAN JUAN": "40"}  # counties whose titles carry no district number
@@ -2337,12 +2319,25 @@ def new_jersey_federal(year: int) -> None:
     write("NJ", year, df, variant="official")
 
 
+def mississippi_recaps(year: int, df: pd.DataFrame) -> pd.DataFrame:
+    """The counties' precinct recapitulations, read from the scans (read_ms_recaps.py YEAR --write; 2026-12-21),
+    in place of the county lines of every contest they hold."""
+    df.to_parquet(RAW / "official" / "ms" / str(year) / "county_lines.parquet", index=False)  # what read_ms_recaps.py checks against
+    recaps = RAW / "official" / "ms" / str(year) / "recaps.csv"
+    if not recaps.exists():
+        return df
+    with open(recaps, newline="") as fh:
+        got = [(r["county"], "", r["precinct"].upper(), r["office"], r["district"], r["candidate"], r["party"], False, "TOTAL", int(r["votes"])) for r in csv.DictReader(fh)]
+    pr = pd.DataFrame(got, columns=COLS)
+    have = set(zip(pr["county"], pr["office"], pr["district"]))
+    return pd.concat([pr, df[[k not in have for k in zip(df["county"], df["office"], df["district"])]]], ignore_index=True)
+
+
 def mississippi_certified(year: int) -> None:
     """2012 and 2014 U.S. House and 2014 U.S. Senate by county, from the Secretary of State's certification PDFs
     ("Total Votes Reported by County", sos.ms.gov/elections/electionresults_aspx/elections_results_{year}_certified.aspx)
-    in raw/official/ms/{year}/certified/. The precinct recaps the state also posts (county Recaps/{County}.pdf, kept in
-    raw/official/ms/{year}/recaps/) are faxed scans with no text, so these are county lines ("COUNTY FLOATING"), as
-    for the 2015 legislature. A county split between House districts appears once in each district's file."""
+    in raw/official/ms/{year}/certified/. These are county lines ("COUNTY FLOATING"); the precincts come from the recaps the
+    state also posts (county Recaps/{County}.pdf, faxed scans in raw/official/ms/{year}/recaps/), see mississippi_recaps. A county split between House districts appears once in each district's file."""
     import glob
     import subprocess
     fips = county_fips("MS")
@@ -2378,7 +2373,8 @@ def mississippi_certified(year: int) -> None:
             rows.append((county, "", "COUNTY FLOATING", office, dist, m.group(2).strip().upper(), party, False, "TOTAL", int(m.group(4).replace(",", ""))))
     df = pd.DataFrame(rows, columns=COLS)
     if year == 2012:
-        df = df[df["office"] == "USH"]  # 2012 Senate is already a precinct file (reconciled); keep that
+        df = df[df["office"] == "USH"]
+    df = mississippi_recaps(year, df)
     print("MS", year, len(df), df.groupby(["office", "district", "party"])["votes"].sum().to_dict(), "counties", df["county"].nunique())
     write("MS", year, df, variant="official")
 
@@ -2415,11 +2411,11 @@ def mississippi_2015() -> None:
     Statewide Recapitulation.pdf") → raw/official/ms/2015/recap.pdf, read with pdftotext -layout. Each page carries
     11 counties in alphabetical order (their names set sideways in the header; the page's group is found from any
     one of them), then contests "State Senate 01-District 01" / "State House Of Rep 45-District 45" with one line per
-    candidate: name, party, one figure or X per county. County figures enter as COUNTY FLOATING lines. The 82 county
-    precinct recaps are faxed scans, so there is no precinct file."""
+    candidate: name, party, one figure or X per county. County figures enter as COUNTY FLOATING lines, replaced by
+    the precincts of the 82 county recaps where those scans could be read (mississippi_recaps)."""
     import subprocess
     fips = county_fips("MS")
-    names = sorted(fips)  # letters-only keys sort the same as the printed names
+    names = sorted(fips, key=lambda k: "jeffdavis" if k == "jeffersondavis" else k)  # printed "Jeff Davis", before Jefferson (they were swapped until 2026-12-21)
     pdf = RAW / "official" / "ms" / "2015" / "recap.pdf"
     txt = pdf.with_suffix(".txt")
     if not txt.exists():
@@ -2464,6 +2460,7 @@ def mississippi_2015() -> None:
         if office:
             carry[group] = (office, dist)  # the contest may run on (its title, or its last candidates, on the next page)
     df = pd.DataFrame(rows, columns=COLS).groupby(COLS[:-1], as_index=False)["votes"].sum()
+    df = mississippi_recaps(2015, df)
     print("MS 2015", len(df), df.groupby("office")["votes"].sum().to_dict(), "districts", df.groupby("office")["district"].nunique().to_dict(), "counties", df["county"].nunique())
     write("MS", 2015, df, variant="official")
 
@@ -4545,6 +4542,10 @@ def main() -> None:
     st, year = sys.argv[1].upper(), int(sys.argv[2])
     if (st, year) == ("ME", 2018):
         maine_cd2_2018()
+        return
+    if (st, year) in (("PA", 2012), ("PA", 2014), ("IL", 2014), ("MO", 2012), ("MO", 2014), ("KS", 2014), ("NE", 2012), ("NE", 2014)):
+        import official_precincts_2012_2014 as op  # the states' own precinct files (2026-12-21); the county-level readers below remain for reference
+        {"PA": op.pennsylvania_precincts, "IL": op.illinois_precincts, "MO": op.missouri_precincts, "KS": op.kansas_precincts, "NE": op.nebraska_precincts}[st](year)
         return
     if (st, year) == ("ND", 2026):
         north_dakota_2026()

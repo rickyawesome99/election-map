@@ -14,7 +14,7 @@ import PinnedMapCard, { PinnedCardClose, PinnedCardLink, pinFromEvent, type MapP
 import { HOVER_LABEL, HoverBox, HoverFoot, HoverNote, HoverRow, HoverRows, HoverFigure, HoverTitle, HoverTotal } from "@/components/StateLegHoverCard";
 import { districtDisplayLabel, indexByNormalizedKey, lookupByDistrictCode } from "@/lib/stateLegDistrictKey";
 import { extractDistrictCode } from "@/lib/stateLegBoundaryCode";
-import { districtResultMargin } from "@/lib/useStateLegResults";
+import { districtResultMargin, noCountWinner } from "@/lib/useStateLegResults";
 import { isDistrictUp, seatsUpIn } from "@/lib/stateLegUpcoming";
 import type { Chamber, StateLegDistrict } from "@/data/stateLegDistricts";
 import type { ChamberMapInfo } from "@/data/stateLegMapInfo";
@@ -250,8 +250,10 @@ export default function StateLegDistrictMap({
       const result = resultFor(districtNumber);
       if (!result) return hasResults ? (darkMode ? NO_DATA_FILL.dark : NO_DATA_FILL.light) : districtFill;
       const margin = districtResultMargin(result);
-      // A seat filled with no count published is not a 0–0 tie; it gets its own fill rather than
-      // the dead centre of the margin scale.
+      // A seat filled with no count published is not a 0–0 tie: it takes its winner's solid party
+      // colour, or its own fill where the source names no winner.
+      const held = noCountWinner(result);
+      if (held) return held === "D" ? "var(--party-dem)" : held === "R" ? "var(--party-rep)" : "var(--party-ind)";
       if (margin == null) return darkMode ? NO_COUNT_FILL.dark : NO_COUNT_FILL.light;
       return getRaceColor(margin);
     }
@@ -420,7 +422,14 @@ export default function StateLegDistrictMap({
         ) : isResultsView ? (
           result ? (
             margin == null ? (
-              <HoverNote>Seat filled, no vote count published</HoverNote>
+              <>
+                {candidates.length > 0 && (
+                  <HoverRows>
+                    {candidates.map((c, i) => <HoverRow key={i} label={c.name} value={c.winner ? "won" : ""} color={partyColor(c.party)} party={c.party} />)}
+                  </HoverRows>
+                )}
+                <HoverNote>{result.uncontested ? "Unopposed, no count published" : "Seat filled, no vote count published"}</HoverNote>
+              </>
             ) : (
               <>
                 <HoverRows>
@@ -640,7 +649,7 @@ export default function StateLegDistrictMap({
           </div>
         ))}
         <div
-          className={`flex items-center gap-1${isResultsView && Object.values(results ?? {}).some((r) => r.totalVotes == null) ? "" : " invisible"}`}
+          className={`flex items-center gap-1${isResultsView && Object.values(results ?? {}).some((r) => r.totalVotes == null && !noCountWinner(r)) ? "" : " invisible"}`}
         >
           <span className="h-2 w-2 shrink-0 rounded-full" style={{ background: darkMode ? NO_COUNT_FILL.dark : NO_COUNT_FILL.light }} />
           <span className="whitespace-nowrap text-[9px] font-medium" style={{ color: "var(--app-text-muted)" }}>No count published</span>

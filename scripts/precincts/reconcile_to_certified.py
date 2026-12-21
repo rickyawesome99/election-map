@@ -240,6 +240,8 @@ def reconcile(st: str, year: int, write: bool, cert: dict, docs: dict, log: list
                 continue
             # spread the certified figure by a complete reference contest
             w, ref = reference(st, year, office, county, members, docs, cert)
+            if w is None and all(t == 0 or (x is not None and abs(x - 1) <= 0.20) for x, t in zip(f, (td, tr))):
+                w, ref = [[(rows[i] or [0, 0, 0])[j] for i in members] for j in range(3)], "its own precincts"
             if w is None:
                 w, ref = [[1] * len(members)] * 3, "equal shares"
             for j, t in ((0, td), (1, tr)):

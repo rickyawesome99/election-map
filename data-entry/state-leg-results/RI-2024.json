@@ -935,6 +935,22 @@
      }
     ]
    },
+   "54": {
+    "demVotes": 5325,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 5325,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "William W O'Brien",
+      "party": "D",
+      "votes": 5325,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
    "55": {
     "demVotes": 5771,
     "repVotes": 0,
@@ -1229,6 +1245,22 @@
     ],
     "uncontested": true
    },
+   "72": {
+    "demVotes": 5862,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 5862,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Terri-Denise Cortvriend",
+      "party": "D",
+      "votes": 5862,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
    "73": {
     "demVotes": 4005,
     "repVotes": 0,
@@ -1278,26 +1310,15 @@
     "uncontested": true
    },
    "Statewide": {
-    "demVotes": 11187,
+    "demVotes": 0,
     "repVotes": 0,
     "othVotes": 10473,
-    "totalVotes": 21660,
+    "totalVotes": 10473,
     "candidates": [
      {
       "name": "Write-In",
       "party": "O",
       "votes": 10473
-     },
-     {
-      "name": "Terri-Denise Cortvriend",
-      "party": "D",
-      "votes": 5862,
-      "winner": true
-     },
-     {
-      "name": "William W O'Brien",
-      "party": "D",
-      "votes": 5325
      }
     ]
    }

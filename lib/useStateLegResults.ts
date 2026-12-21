@@ -60,6 +60,19 @@ export function useStateLegResults(stateAbbr: string, enabled: boolean) {
 }
 
 /**
+ * Who took a seat that was filled without a published count (an unopposed candidate declared elected, or a
+ * general canceled once a primary settled it): the party of its marked winners, null when none is marked, the
+ * winners are of different parties, or the seat has a count.
+ */
+export function noCountWinner(result: { totalVotes: number | null; candidates?: { party: string; winner?: boolean }[] } | undefined): "D" | "R" | "O" | null {
+  if (!result || result.totalVotes != null) return null;
+  const parties = new Set((result.candidates ?? []).filter((c) => c.winner).map((c) => c.party));
+  if (parties.size !== 1) return null;
+  const p = [...parties][0];
+  return p === "D" || p === "R" ? p : "O";
+}
+
+/**
  * A district's two-party-plus-other margin, + = R and - = D, matching lib/colorScale.ts.
  *
  * NULL where the district has no published count. Oklahoma, Florida, Texas and Hawaii declare an

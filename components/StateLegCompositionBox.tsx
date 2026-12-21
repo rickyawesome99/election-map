@@ -10,6 +10,12 @@ import { FIG, HeadToHead, partyVar, ResultRowFrame, RowEyebrow, RowMargin, RowNe
 type CompositionEntry = StateLegEntry | HouseDelegationEntry;
 /** Verified size of the chamber on screen, and the seats a veto override takes in it. */
 type MajorityInfo = { totalSeats?: number; supermajoritySeats?: number };
+/** The vote margin's size, from the votes where they are on file: the stored percentages are rounded to a
+ *  tenth, and their difference can print a tenth off the chamber header's margin. */
+function voteMargin(e: CompositionEntry): number | null {
+  if ("totalVotes" in e && e.totalVotes && e.demVotes != null && e.repVotes != null) return (Math.abs(e.repVotes - e.demVotes) / e.totalVotes) * 100;
+  return e.demPct != null && e.repPct != null ? Math.abs(e.demPct - e.repPct) : null;
+}
 type CompositionTab = "us-house" | "state-house" | "state-senate" | "state-legislature";
 
 // The veto-override threshold is carried for the chamber's current size. A past cycle is held to
@@ -167,7 +173,7 @@ function EntryCard({
   const othPct = "othPct" in entry ? entry.othPct : undefined;
   const othVotes = "othVotes" in entry ? entry.othVotes : undefined;
   const winner = hasVoteData ? (entry.demPct! > entry.repPct! ? "D" : "R") : null;
-  const margin = hasVoteData ? Math.abs(entry.demPct! - entry.repPct!).toFixed(1) : null;
+  const margin = hasVoteData ? voteMargin(entry)!.toFixed(1) : null;
   // Selecting a year is what puts it on the map — there is no separate year control — so a
   // selectable card is a real button, with a left rail and an "on map" tag when it's the
   // year being drawn.
@@ -328,7 +334,7 @@ function EntryRow({ entry, majorityInfo, net = null, seatsUp = null, newMap = fa
   const hasSeats = entry.demSeats != null && entry.repSeats != null;
   const hasVoteData = entry.demPct != null && entry.repPct != null;
   const winner = hasVoteData ? (entry.demPct! > entry.repPct! ? "D" : "R") : null;
-  const margin = hasVoteData ? Math.abs(entry.demPct! - entry.repPct!).toFixed(1) : null;
+  const margin = hasVoteData ? voteMargin(entry)!.toFixed(1) : null;
   const chamberSize = ("totalSeats" in entry ? entry.totalSeats : undefined) ?? majorityInfo?.totalSeats;
   const status = hasSeats && majorityInfo && chamberSize
     ? majorityStatus(entry.demSeats!, entry.repSeats!, Math.floor(chamberSize / 2) + 1, supermajorityFor(chamberSize, majorityInfo))

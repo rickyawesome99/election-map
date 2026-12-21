@@ -114906,7 +114906,7 @@ export const stateLegResults: Record<
   "2024": {
    "house": {
     "source": "MEDSL State Precinct-Level Returns 2024",
-    "note": "only 105 of 120 districts appear; states that declare unopposed candidates elected print no vote count",
+    "note": "15 seats decided without a November vote, winners from Wikipedia's 2024 article (scripts/add-state-leg-unopposed-2024.py).",
     "districts": {
      "1": {
       "demVotes": 30466,
@@ -115312,6 +115312,23 @@ export const stateLegResults: Record<
        }
       ]
      },
+     "21": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Yvonne Hayes Hinson",
+        "party": "D",
+        "votes": null,
+        "incumbent": true,
+        "winner": true
+       }
+      ]
+     },
      "22": {
       "demVotes": 43812,
       "repVotes": 56989,
@@ -115697,6 +115714,23 @@ export const stateLegResults: Record<
        }
       ]
      },
+     "41": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Bruce Antone",
+        "party": "D",
+        "votes": null,
+        "incumbent": true,
+        "winner": true
+       }
+      ]
+     },
      "42": {
       "demVotes": 58055,
       "repVotes": 40571,
@@ -115734,6 +115768,23 @@ export const stateLegResults: Record<
         "name": "Joseph \"Joe\" Melendez",
         "party": "R",
         "votes": 26413
+       }
+      ]
+     },
+     "44": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Rita Harris",
+        "party": "D",
+        "votes": null,
+        "incumbent": true,
+        "winner": true
        }
       ]
      },
@@ -116617,6 +116668,23 @@ export const stateLegResults: Record<
        }
       ]
      },
+     "88": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Jervonte Edmonds",
+        "party": "D",
+        "votes": null,
+        "incumbent": true,
+        "winner": true
+       }
+      ]
+     },
      "89": {
       "demVotes": 26755,
       "repVotes": 25421,
@@ -116674,6 +116742,23 @@ export const stateLegResults: Record<
        }
       ]
      },
+     "92": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Kelly Skidmore",
+        "party": "D",
+        "votes": null,
+        "incumbent": true,
+        "winner": true
+       }
+      ]
+     },
      "93": {
       "demVotes": 45605,
       "repVotes": 45953,
@@ -116713,6 +116798,90 @@ export const stateLegResults: Record<
        }
       ]
      },
+     "95": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Christine Hunschofsky",
+        "party": "D",
+        "votes": null,
+        "incumbent": true,
+        "winner": true
+       }
+      ]
+     },
+     "96": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Dan Daley",
+        "party": "D",
+        "votes": null,
+        "incumbent": true,
+        "winner": true
+       }
+      ]
+     },
+     "97": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Lisa Dunkley",
+        "party": "D",
+        "votes": null,
+        "incumbent": true,
+        "winner": true
+       }
+      ]
+     },
+     "98": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Mitch Rosenwald",
+        "party": "D",
+        "votes": null,
+        "winner": true
+       }
+      ]
+     },
+     "99": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Daryl Campbell",
+        "party": "D",
+        "votes": null,
+        "incumbent": true,
+        "winner": true
+       }
+      ]
+     },
      "100": {
       "demVotes": 40502,
       "repVotes": 54597,
@@ -116730,6 +116899,23 @@ export const stateLegResults: Record<
         "name": "James \"Jim\" Brenner",
         "party": "D",
         "votes": 40502
+       }
+      ]
+     },
+     "101": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Hillary Cassel",
+        "party": "D",
+        "votes": null,
+        "incumbent": true,
+        "winner": true
        }
       ]
      },
@@ -116770,6 +116956,23 @@ export const stateLegResults: Record<
         "name": "George Navarini",
         "party": "R",
         "votes": 41837
+       }
+      ]
+     },
+     "104": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Felicia Robinson",
+        "party": "D",
+        "votes": null,
+        "incumbent": true,
+        "winner": true
        }
       ]
      },
@@ -116815,6 +117018,56 @@ export const stateLegResults: Record<
         "name": "Mo Saunders Scott",
         "party": "O",
         "votes": 1271
+       }
+      ]
+     },
+     "107": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Wallace Aristide",
+        "party": "D",
+        "votes": null,
+        "winner": true
+       }
+      ]
+     },
+     "108": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Dotie Joseph",
+        "party": "D",
+        "votes": null,
+        "incumbent": true,
+        "winner": true
+       }
+      ]
+     },
+     "109": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Ashley Gantt",
+        "party": "D",
+        "votes": null,
+        "incumbent": true,
+        "winner": true
        }
       ]
      },
@@ -117177,6 +117430,39 @@ export const stateLegResults: Record<
        }
       ]
      },
+     "15": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Geraldine Thompson",
+        "party": "D",
+        "votes": null,
+        "incumbent": true,
+        "winner": true
+       }
+      ]
+     },
+     "17": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Carlos Guillermo Smith",
+        "party": "D",
+        "votes": null,
+        "winner": true
+       }
+      ]
+     },
      "19": {
       "demVotes": 126487,
       "repVotes": 184731,
@@ -117399,7 +117685,8 @@ export const stateLegResults: Record<
        }
       ]
      }
-    }
+    },
+    "note": "2 seats decided without a November vote, winners from Wikipedia's 2024 article (scripts/add-state-leg-unopposed-2024.py)."
    }
   }
  },
@@ -153836,8 +154123,41 @@ export const stateLegResults: Record<
   "2024": {
    "house": {
     "source": "MEDSL State Precinct-Level Returns 2024",
-    "note": "only 35 of 51 districts appear; states that declare unopposed candidates elected print no vote count",
+    "note": "16 seats decided without a November vote, winners from Wikipedia's 2024 article (scripts/add-state-leg-unopposed-2024.py).",
     "districts": {
+     "1": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Mark Nakashima",
+        "party": "D",
+        "votes": null,
+        "incumbent": true,
+        "winner": true
+       }
+      ]
+     },
+     "2": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Sue Lee Loy",
+        "party": "D",
+        "votes": null,
+        "winner": true
+       }
+      ]
+     },
      "3": {
       "demVotes": 5821,
       "repVotes": 2793,
@@ -153965,6 +154285,40 @@ export const stateLegResults: Record<
         "name": "Monique Cobbadams Perreira",
         "party": "R",
         "votes": 3822
+       }
+      ]
+     },
+     "9": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Justin Woodson",
+        "party": "D",
+        "votes": null,
+        "incumbent": true,
+        "winner": true
+       }
+      ]
+     },
+     "10": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Tyson Miyake",
+        "party": "D",
+        "votes": null,
+        "incumbent": true,
+        "winner": true
        }
       ]
      },
@@ -154112,6 +154466,40 @@ export const stateLegResults: Record<
        }
       ]
      },
+     "18": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Gene Ward",
+        "party": "R",
+        "votes": null,
+        "incumbent": true,
+        "winner": true
+       }
+      ]
+     },
+     "19": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Mark Hashem",
+        "party": "D",
+        "votes": null,
+        "incumbent": true,
+        "winner": true
+       }
+      ]
+     },
      "20": {
       "demVotes": 7556,
       "repVotes": 3362,
@@ -154171,6 +154559,22 @@ export const stateLegResults: Record<
        }
       ]
      },
+     "23": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Ikaika Olds",
+        "party": "D",
+        "votes": null,
+        "winner": true
+       }
+      ]
+     },
      "24": {
       "demVotes": 5973,
       "repVotes": 2862,
@@ -154191,6 +154595,39 @@ export const stateLegResults: Record<
        }
       ]
      },
+     "25": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Kim Coco Iwamoto",
+        "party": "D",
+        "votes": null,
+        "winner": true
+       }
+      ]
+     },
+     "26": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Della Au Belatti",
+        "party": "D",
+        "votes": null,
+        "incumbent": true,
+        "winner": true
+       }
+      ]
+     },
      "27": {
       "demVotes": 7928,
       "repVotes": 3501,
@@ -154208,6 +154645,23 @@ export const stateLegResults: Record<
         "name": "Margaret U Lim",
         "party": "R",
         "votes": 3501
+       }
+      ]
+     },
+     "28": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Daniel Holt",
+        "party": "D",
+        "votes": null,
+        "incumbent": true,
+        "winner": true
        }
       ]
      },
@@ -154289,6 +154743,23 @@ export const stateLegResults: Record<
        }
       ]
      },
+     "33": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Sam Satoru Kong",
+        "party": "D",
+        "votes": null,
+        "incumbent": true,
+        "winner": true
+       }
+      ]
+     },
      "34": {
       "demVotes": 6840,
       "repVotes": 3161,
@@ -154306,6 +154777,40 @@ export const stateLegResults: Record<
         "name": "Gaius Dupio",
         "party": "R",
         "votes": 3161
+       }
+      ]
+     },
+     "35": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Cory Chun",
+        "party": "D",
+        "votes": null,
+        "incumbent": true,
+        "winner": true
+       }
+      ]
+     },
+     "36": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Rachele Lamosao",
+        "party": "D",
+        "votes": null,
+        "incumbent": true,
+        "winner": true
        }
       ]
      },
@@ -154433,6 +154938,40 @@ export const stateLegResults: Record<
        }
       ]
      },
+     "43": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Kanani Souza",
+        "party": "R",
+        "votes": null,
+        "incumbent": true,
+        "winner": true
+       }
+      ]
+     },
+     "44": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Darius Kila",
+        "party": "D",
+        "votes": null,
+        "incumbent": true,
+        "winner": true
+       }
+      ]
+     },
      "45": {
       "demVotes": 2914,
       "repVotes": 3123,
@@ -154550,12 +155089,46 @@ export const stateLegResults: Record<
         "votes": 4206
        }
       ]
+     },
+     "51": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Lisa Marten",
+        "party": "D",
+        "votes": null,
+        "incumbent": true,
+        "winner": true
+       }
+      ]
      }
     }
    },
    "senate": {
     "source": "MEDSL State Precinct-Level Returns 2024",
     "districts": {
+     "1": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Lorraine Inouye",
+        "party": "D",
+        "votes": null,
+        "incumbent": true,
+        "winner": true
+       }
+      ]
+     },
      "3": {
       "demVotes": 13112,
       "repVotes": 6273,
@@ -154573,6 +155146,23 @@ export const stateLegResults: Record<
         "name": "Kurt \"Sulli\" Sullivan",
         "party": "R",
         "votes": 6273
+       }
+      ]
+     },
+     "4": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Tim Richards",
+        "party": "D",
+        "votes": null,
+        "incumbent": true,
+        "winner": true
        }
       ]
      },
@@ -154676,6 +155266,23 @@ export const stateLegResults: Record<
        }
       ]
      },
+     "19": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Henry J. C. Aquino",
+        "party": "D",
+        "votes": null,
+        "incumbent": true,
+        "winner": true
+       }
+      ]
+     },
      "22": {
       "demVotes": 5725,
       "repVotes": 6859,
@@ -154714,8 +155321,26 @@ export const stateLegResults: Record<
         "votes": 9495
        }
       ]
+     },
+     "24": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Jarrett Keohokalole",
+        "party": "D",
+        "votes": null,
+        "incumbent": true,
+        "winner": true
+       }
+      ]
      }
-    }
+    },
+    "note": "4 seats decided without a November vote, winners from Wikipedia's 2024 article (scripts/add-state-leg-unopposed-2024.py)."
    }
   }
  },
@@ -439727,6 +440352,42 @@ export const stateLegResults: Record<
       ],
       "uncontested": true
      },
+     "9": {
+      "demVotes": 5334,
+      "repVotes": 4083,
+      "othVotes": 4,
+      "totalVotes": 9421,
+      "candidates": [
+       {
+        "name": "Jayme Davis",
+        "party": "D",
+        "votes": 3032,
+        "incumbent": true,
+        "winner": true
+       },
+       {
+        "name": "Collette Brown",
+        "party": "D",
+        "votes": 2302,
+        "winner": true
+       },
+       {
+        "name": "David Brien",
+        "party": "R",
+        "votes": 2266
+       },
+       {
+        "name": "Robert Graywater",
+        "party": "R",
+        "votes": 1817
+       },
+       {
+        "name": "Write-In",
+        "party": "O",
+        "votes": 4
+       }
+      ]
+     },
      "10": {
       "demVotes": 2873,
       "repVotes": 6186,
@@ -439821,6 +440482,34 @@ export const stateLegResults: Record<
         "name": "Write-In",
         "party": "O",
         "votes": 123
+       }
+      ]
+     },
+     "15": {
+      "demVotes": 0,
+      "repVotes": 10066,
+      "othVotes": 93,
+      "totalVotes": 10159,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Kathy Frelich",
+        "party": "R",
+        "votes": 5712,
+        "incumbent": true,
+        "winner": true
+       },
+       {
+        "name": "Donna Henderson",
+        "party": "R",
+        "votes": 4354,
+        "incumbent": true,
+        "winner": true
+       },
+       {
+        "name": "Write-In",
+        "party": "O",
+        "votes": 93
        }
       ]
      },
@@ -439953,6 +440642,31 @@ export const stateLegResults: Record<
         "name": "Write-In",
         "party": "O",
         "votes": 103
+       }
+      ]
+     },
+     "23": {
+      "demVotes": 735,
+      "repVotes": 3892,
+      "othVotes": 22,
+      "totalVotes": 4649,
+      "candidates": [
+       {
+        "name": "Dennis Nehring",
+        "party": "R",
+        "votes": 3892,
+        "incumbent": true,
+        "winner": true
+       },
+       {
+        "name": "Mark Casler",
+        "party": "D",
+        "votes": 735
+       },
+       {
+        "name": "Write-In",
+        "party": "O",
+        "votes": 22
        }
       ]
      },
@@ -440470,6 +441184,31 @@ export const stateLegResults: Record<
       ],
       "uncontested": true
      },
+     "9": {
+      "demVotes": 3395,
+      "repVotes": 2134,
+      "othVotes": 5,
+      "totalVotes": 5534,
+      "candidates": [
+       {
+        "name": "Richard Marcellais",
+        "party": "D",
+        "votes": 3395,
+        "winner": true
+       },
+       {
+        "name": "Judy Estenson",
+        "party": "R",
+        "votes": 2134,
+        "incumbent": true
+       },
+       {
+        "name": "Write-In",
+        "party": "O",
+        "votes": 5
+       }
+      ]
+     },
      "10": {
       "demVotes": 3064,
       "repVotes": 2955,
@@ -440542,6 +441281,27 @@ export const stateLegResults: Record<
         "name": "Write-In",
         "party": "O",
         "votes": 60
+       }
+      ]
+     },
+     "15": {
+      "demVotes": 0,
+      "repVotes": 6777,
+      "othVotes": 104,
+      "totalVotes": 6881,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Kent Weston",
+        "party": "R",
+        "votes": 6777,
+        "incumbent": true,
+        "winner": true
+       },
+       {
+        "name": "Write-In",
+        "party": "O",
+        "votes": 104
        }
       ]
      },
@@ -443513,6 +444273,26 @@ export const stateLegResults: Record<
       "repVotes": 20679,
       "othVotes": 0,
       "totalVotes": 27985
+     },
+     "31": {
+      "demVotes": 7306,
+      "repVotes": 8076,
+      "othVotes": 0,
+      "totalVotes": 15382,
+      "candidates": [
+       {
+        "name": "Kathleen Kauth",
+        "party": "R",
+        "votes": 8076,
+        "incumbent": true,
+        "winner": true
+       },
+       {
+        "name": "Tim Royers",
+        "party": "D",
+        "votes": 7306
+       }
+      ]
      },
      "32": {
       "demVotes": 0,
@@ -581473,7 +582253,7 @@ export const stateLegResults: Record<
   "2024": {
    "house": {
     "source": "MEDSL State Precinct-Level Returns 2024",
-    "note": "only 32 of 101 districts appear; states that declare unopposed candidates elected print no vote count",
+    "note": "69 seats decided without a November vote, winners from Wikipedia's 2024 article (scripts/add-state-leg-unopposed-2024.py).",
     "districts": {
      "1": {
       "demVotes": 0,
@@ -581492,6 +582272,40 @@ export const stateLegResults: Record<
         "name": "Victoria Lawhorn",
         "party": "O",
         "votes": 1903
+       }
+      ]
+     },
+     "2": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Jim Olsen",
+        "party": "R",
+        "votes": null,
+        "incumbent": true,
+        "winner": true
+       }
+      ]
+     },
+     "3": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Rick West",
+        "party": "R",
+        "votes": null,
+        "incumbent": true,
+        "winner": true
        }
       ]
      },
@@ -581515,6 +582329,125 @@ export const stateLegResults: Record<
        }
       ]
      },
+     "5": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Josh West",
+        "party": "R",
+        "votes": null,
+        "incumbent": true,
+        "winner": true
+       }
+      ]
+     },
+     "6": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Rusty Cornwell",
+        "party": "R",
+        "votes": null,
+        "incumbent": true,
+        "winner": true
+       }
+      ]
+     },
+     "7": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Steve Bashore",
+        "party": "R",
+        "votes": null,
+        "incumbent": true,
+        "winner": true
+       }
+      ]
+     },
+     "8": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Tom Gann",
+        "party": "R",
+        "votes": null,
+        "incumbent": true,
+        "winner": true
+       }
+      ]
+     },
+     "9": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Mark Lepak",
+        "party": "R",
+        "votes": null,
+        "incumbent": true,
+        "winner": true
+       }
+      ]
+     },
+     "10": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Judd Strom",
+        "party": "R",
+        "votes": null,
+        "incumbent": true,
+        "winner": true
+       }
+      ]
+     },
+     "11": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "John Kane",
+        "party": "R",
+        "votes": null,
+        "incumbent": true,
+        "winner": true
+       }
+      ]
+     },
      "12": {
       "demVotes": 4288,
       "repVotes": 16180,
@@ -581531,6 +582464,56 @@ export const stateLegResults: Record<
         "name": "Crystal Lagrone",
         "party": "D",
         "votes": 4288
+       }
+      ]
+     },
+     "13": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Neil Hays",
+        "party": "R",
+        "votes": null,
+        "incumbent": true,
+        "winner": true
+       }
+      ]
+     },
+     "14": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Chris Sneed",
+        "party": "R",
+        "votes": null,
+        "incumbent": true,
+        "winner": true
+       }
+      ]
+     },
+     "15": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Tim Turner",
+        "party": "R",
+        "votes": null,
+        "winner": true
        }
       ]
      },
@@ -581554,6 +582537,57 @@ export const stateLegResults: Record<
        }
       ]
      },
+     "17": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Jim Grego",
+        "party": "R",
+        "votes": null,
+        "incumbent": true,
+        "winner": true
+       }
+      ]
+     },
+     "18": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "David Smith",
+        "party": "R",
+        "votes": null,
+        "incumbent": true,
+        "winner": true
+       }
+      ]
+     },
+     "19": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Justin Humphrey",
+        "party": "R",
+        "votes": null,
+        "incumbent": true,
+        "winner": true
+       }
+      ]
+     },
      "20": {
       "demVotes": 4536,
       "repVotes": 14174,
@@ -581570,6 +582604,89 @@ export const stateLegResults: Record<
         "name": "Mitchell Jacob",
         "party": "D",
         "votes": 4536
+       }
+      ]
+     },
+     "21": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Cody Maynard",
+        "party": "R",
+        "votes": null,
+        "incumbent": true,
+        "winner": true
+       }
+      ]
+     },
+     "22": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Ryan Eaves",
+        "party": "R",
+        "votes": null,
+        "winner": true
+       }
+      ]
+     },
+     "23": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Derrick Hildebrant",
+        "party": "R",
+        "votes": null,
+        "winner": true
+       }
+      ]
+     },
+     "24": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Chris Banning",
+        "party": "R",
+        "votes": null,
+        "incumbent": true,
+        "winner": true
+       }
+      ]
+     },
+     "25": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Ronny Johns",
+        "party": "R",
+        "votes": null,
+        "incumbent": true,
+        "winner": true
        }
       ]
      },
@@ -581593,6 +582710,123 @@ export const stateLegResults: Record<
        }
       ]
      },
+     "27": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Danny Sterling",
+        "party": "R",
+        "votes": null,
+        "incumbent": true,
+        "winner": true
+       }
+      ]
+     },
+     "28": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Danny Williams",
+        "party": "R",
+        "votes": null,
+        "incumbent": true,
+        "winner": true
+       }
+      ]
+     },
+     "29": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Kyle Hilbert",
+        "party": "R",
+        "votes": null,
+        "incumbent": true,
+        "winner": true
+       }
+      ]
+     },
+     "30": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Mark Lawson",
+        "party": "R",
+        "votes": null,
+        "incumbent": true,
+        "winner": true
+       }
+      ]
+     },
+     "31": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Collin Duel",
+        "party": "R",
+        "votes": null,
+        "incumbent": true,
+        "winner": true
+       }
+      ]
+     },
+     "32": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Jim Shaw",
+        "party": "R",
+        "votes": null,
+        "winner": true
+       }
+      ]
+     },
+     "33": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Molly Jenkins",
+        "party": "R",
+        "votes": null,
+        "winner": true
+       }
+      ]
+     },
      "34": {
       "demVotes": 6150,
       "repVotes": 4354,
@@ -581610,6 +582844,40 @@ export const stateLegResults: Record<
         "name": "Andrew Muchmore",
         "party": "R",
         "votes": 4354
+       }
+      ]
+     },
+     "35": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Ty Burns",
+        "party": "R",
+        "votes": null,
+        "incumbent": true,
+        "winner": true
+       }
+      ]
+     },
+     "36": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "John George",
+        "party": "R",
+        "votes": null,
+        "incumbent": true,
+        "winner": true
        }
       ]
      },
@@ -581672,6 +582940,23 @@ export const stateLegResults: Record<
        }
       ]
      },
+     "40": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Chad Caldwell",
+        "party": "R",
+        "votes": null,
+        "incumbent": true,
+        "winner": true
+       }
+      ]
+     },
      "41": {
       "demVotes": 6610,
       "repVotes": 14327,
@@ -581688,6 +582973,23 @@ export const stateLegResults: Record<
         "name": "Mike Bockus",
         "party": "D",
         "votes": 6610
+       }
+      ]
+     },
+     "42": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Cynthia Roe",
+        "party": "R",
+        "votes": null,
+        "incumbent": true,
+        "winner": true
        }
       ]
      },
@@ -581708,6 +583010,23 @@ export const stateLegResults: Record<
         "name": "Cassie Kinet",
         "party": "O",
         "votes": 4777
+       }
+      ]
+     },
+     "44": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Jared Deck",
+        "party": "D",
+        "votes": null,
+        "incumbent": true,
+        "winner": true
        }
       ]
      },
@@ -581753,6 +583072,258 @@ export const stateLegResults: Record<
         "name": "Alexander W Torvi",
         "party": "R",
         "votes": 9004
+       }
+      ]
+     },
+     "47": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Brian Hill",
+        "party": "R",
+        "votes": null,
+        "incumbent": true,
+        "winner": true
+       }
+      ]
+     },
+     "48": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Tammy Townley",
+        "party": "R",
+        "votes": null,
+        "incumbent": true,
+        "winner": true
+       }
+      ]
+     },
+     "49": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Josh Cantrell",
+        "party": "R",
+        "votes": null,
+        "incumbent": true,
+        "winner": true
+       }
+      ]
+     },
+     "50": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Stacy Adams",
+        "party": "R",
+        "votes": null,
+        "winner": true
+       }
+      ]
+     },
+     "51": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Brad Boles",
+        "party": "R",
+        "votes": null,
+        "incumbent": true,
+        "winner": true
+       }
+      ]
+     },
+     "52": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Gerrid Kendrix",
+        "party": "R",
+        "votes": null,
+        "incumbent": true,
+        "winner": true
+       }
+      ]
+     },
+     "53": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Jason Blair",
+        "party": "R",
+        "votes": null,
+        "winner": true
+       }
+      ]
+     },
+     "54": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Kevin West",
+        "party": "R",
+        "votes": null,
+        "incumbent": true,
+        "winner": true
+       }
+      ]
+     },
+     "55": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Nick Archer",
+        "party": "R",
+        "votes": null,
+        "incumbent": true,
+        "winner": true
+       }
+      ]
+     },
+     "56": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Dick Lowe",
+        "party": "R",
+        "votes": null,
+        "incumbent": true,
+        "winner": true
+       }
+      ]
+     },
+     "57": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Anthony Moore",
+        "party": "R",
+        "votes": null,
+        "incumbent": true,
+        "winner": true
+       }
+      ]
+     },
+     "58": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Carl Newton",
+        "party": "R",
+        "votes": null,
+        "incumbent": true,
+        "winner": true
+       }
+      ]
+     },
+     "59": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Mike Dobrinski",
+        "party": "R",
+        "votes": null,
+        "incumbent": true,
+        "winner": true
+       }
+      ]
+     },
+     "60": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Mike Kelley",
+        "party": "R",
+        "votes": null,
+        "winner": true
+       }
+      ]
+     },
+     "61": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Kenton Patzkowsky",
+        "party": "R",
+        "votes": null,
+        "incumbent": true,
+        "winner": true
        }
       ]
      },
@@ -581816,6 +583387,23 @@ export const stateLegResults: Record<
        }
       ]
      },
+     "65": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Toni Hasenbeck",
+        "party": "R",
+        "votes": null,
+        "incumbent": true,
+        "winner": true
+       }
+      ]
+     },
      "66": {
       "demVotes": 0,
       "repVotes": 12728,
@@ -581833,6 +583421,55 @@ export const stateLegResults: Record<
         "name": "Kenneth Blevins",
         "party": "O",
         "votes": 3923
+       }
+      ]
+     },
+     "67": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Rob Hall",
+        "party": "R",
+        "votes": null,
+        "winner": true
+       }
+      ]
+     },
+     "68": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Mike Lay",
+        "party": "R",
+        "votes": null,
+        "winner": true
+       }
+      ]
+     },
+     "69": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Mark Tedford",
+        "party": "R",
+        "votes": null,
+        "incumbent": true,
+        "winner": true
        }
       ]
      },
@@ -581856,6 +583493,55 @@ export const stateLegResults: Record<
        }
       ]
      },
+     "71": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Amanda Swope",
+        "party": "D",
+        "votes": null,
+        "incumbent": true,
+        "winner": true
+       }
+      ]
+     },
+     "72": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Michelle McCane",
+        "party": "D",
+        "votes": null,
+        "winner": true
+       }
+      ]
+     },
+     "73": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Ron Stewart",
+        "party": "D",
+        "votes": null,
+        "winner": true
+       }
+      ]
+     },
      "74": {
       "demVotes": 0,
       "repVotes": 13531,
@@ -581876,6 +583562,74 @@ export const stateLegResults: Record<
        }
       ]
      },
+     "75": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "T. J. Marti",
+        "party": "R",
+        "votes": null,
+        "incumbent": true,
+        "winner": true
+       }
+      ]
+     },
+     "76": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Ross Ford",
+        "party": "R",
+        "votes": null,
+        "incumbent": true,
+        "winner": true
+       }
+      ]
+     },
+     "77": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "John Waldron",
+        "party": "D",
+        "votes": null,
+        "incumbent": true,
+        "winner": true
+       }
+      ]
+     },
+     "78": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Meloyde Blancett",
+        "party": "D",
+        "votes": null,
+        "incumbent": true,
+        "winner": true
+       }
+      ]
+     },
      "79": {
       "demVotes": 7227,
       "repVotes": 6015,
@@ -581893,6 +583647,57 @@ export const stateLegResults: Record<
         "name": "Paul Hassink",
         "party": "R",
         "votes": 6015
+       }
+      ]
+     },
+     "80": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Stan May",
+        "party": "R",
+        "votes": null,
+        "incumbent": true,
+        "winner": true
+       }
+      ]
+     },
+     "81": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Mike Osburn",
+        "party": "R",
+        "votes": null,
+        "incumbent": true,
+        "winner": true
+       }
+      ]
+     },
+     "82": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Nicole Miller",
+        "party": "R",
+        "votes": null,
+        "incumbent": true,
+        "winner": true
        }
       ]
      },
@@ -582015,6 +583820,23 @@ export const stateLegResults: Record<
        }
       ]
      },
+     "89": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Arturo Alonso",
+        "party": "D",
+        "votes": null,
+        "incumbent": true,
+        "winner": true
+       }
+      ]
+     },
      "90": {
       "demVotes": 3551,
       "repVotes": 6980,
@@ -582031,6 +583853,57 @@ export const stateLegResults: Record<
         "name": "Nana Abram Dankwa",
         "party": "D",
         "votes": 3551
+       }
+      ]
+     },
+     "91": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Chris Kannady",
+        "party": "R",
+        "votes": null,
+        "incumbent": true,
+        "winner": true
+       }
+      ]
+     },
+     "92": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Forrest Bennett",
+        "party": "D",
+        "votes": null,
+        "incumbent": true,
+        "winner": true
+       }
+      ]
+     },
+     "93": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Mickey Dollens",
+        "party": "D",
+        "votes": null,
+        "incumbent": true,
+        "winner": true
        }
       ]
      },
@@ -582074,6 +583947,40 @@ export const stateLegResults: Record<
        }
       ]
      },
+     "96": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Preston Stinson",
+        "party": "R",
+        "votes": null,
+        "incumbent": true,
+        "winner": true
+       }
+      ]
+     },
+     "97": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Jason Lowe",
+        "party": "D",
+        "votes": null,
+        "incumbent": true,
+        "winner": true
+       }
+      ]
+     },
      "98": {
       "demVotes": 5435,
       "repVotes": 10871,
@@ -582090,6 +583997,23 @@ export const stateLegResults: Record<
         "name": "Cathy Smythe",
         "party": "D",
         "votes": 5435
+       }
+      ]
+     },
+     "99": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Ajay Pittman",
+        "party": "D",
+        "votes": null,
+        "incumbent": true,
+        "winner": true
        }
       ]
      },
@@ -582112,12 +584036,46 @@ export const stateLegResults: Record<
         "votes": 7529
        }
       ]
+     },
+     "101": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Robert Manger",
+        "party": "R",
+        "votes": null,
+        "incumbent": true,
+        "winner": true
+       }
+      ]
      }
     }
    },
    "senate": {
     "source": "MEDSL State Precinct-Level Returns 2024",
     "districts": {
+     "1": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Micheal Bergstrom",
+        "party": "R",
+        "votes": null,
+        "incumbent": true,
+        "winner": true
+       }
+      ]
+     },
      "3": {
       "demVotes": 0,
       "repVotes": 28812,
@@ -582134,6 +584092,23 @@ export const stateLegResults: Record<
         "name": "Margaret Cook",
         "party": "O",
         "votes": 7785
+       }
+      ]
+     },
+     "5": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "George Burns",
+        "party": "R",
+        "votes": null,
+        "incumbent": true,
+        "winner": true
        }
       ]
      },
@@ -582157,6 +584132,54 @@ export const stateLegResults: Record<
        }
       ]
      },
+     "9": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Avery Frix",
+        "party": "R",
+        "votes": null,
+        "winner": true
+       }
+      ]
+     },
+     "11": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Regina Goodwin",
+        "party": "D",
+        "votes": null,
+        "winner": true
+       }
+      ]
+     },
+     "13": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Jonathan Wingard",
+        "party": "R",
+        "votes": null,
+        "winner": true
+       }
+      ]
+     },
      "15": {
       "demVotes": 15378,
       "repVotes": 24806,
@@ -582173,6 +584196,40 @@ export const stateLegResults: Record<
         "name": "Elizabeth Foreman",
         "party": "D",
         "votes": 15378
+       }
+      ]
+     },
+     "17": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Shane Jett",
+        "party": "R",
+        "votes": null,
+        "incumbent": true,
+        "winner": true
+       }
+      ]
+     },
+     "19": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Roland Pederson",
+        "party": "R",
+        "votes": null,
+        "incumbent": true,
+        "winner": true
        }
       ]
      },
@@ -582195,6 +584252,23 @@ export const stateLegResults: Record<
        }
       ]
      },
+     "23": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Lonnie Paxton",
+        "party": "R",
+        "votes": null,
+        "incumbent": true,
+        "winner": true
+       }
+      ]
+     },
      "25": {
       "demVotes": 12605,
       "repVotes": 25787,
@@ -582211,6 +584285,56 @@ export const stateLegResults: Record<
         "name": "Karen Ann Gaddis",
         "party": "D",
         "votes": 12605
+       }
+      ]
+     },
+     "27": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Casey Murdock",
+        "party": "R",
+        "votes": null,
+        "incumbent": true,
+        "winner": true
+       }
+      ]
+     },
+     "29": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Julie Daniels",
+        "party": "R",
+        "votes": null,
+        "incumbent": true,
+        "winner": true
+       }
+      ]
+     },
+     "31": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Spencer Kern",
+        "party": "R",
+        "votes": null,
+        "winner": true
        }
       ]
      },
@@ -582292,6 +584416,23 @@ export const stateLegResults: Record<
        }
       ]
      },
+     "41": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Adam Pugh",
+        "party": "R",
+        "votes": null,
+        "incumbent": true,
+        "winner": true
+       }
+      ]
+     },
      "43": {
       "demVotes": 7282,
       "repVotes": 30049,
@@ -582308,6 +584449,23 @@ export const stateLegResults: Record<
         "name": "Sam Graefe",
         "party": "D",
         "votes": 7282
+       }
+      ]
+     },
+     "45": {
+      "demVotes": null,
+      "repVotes": null,
+      "othVotes": null,
+      "totalVotes": null,
+      "noCount": true,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Paul Rosino",
+        "party": "R",
+        "votes": null,
+        "incumbent": true,
+        "winner": true
        }
       ]
      },
@@ -582355,7 +584513,7 @@ export const stateLegResults: Record<
       ]
      }
     },
-    "note": "2026-11-14: 1 district(s) corrected from the RDH 2024 precinct file (was: MEDSL State Precinct-Level Returns 2024). SD46 had no district row: MEDSL's rows for it are doubled (25,444/14,456), so it was dropped; RDH has D 12,722, R 7,228, I 1,107."
+    "note": "13 seats decided without a November vote, winners from Wikipedia's 2024 article (scripts/add-state-leg-unopposed-2024.py). 2026-11-14: 1 district(s) corrected from the RDH 2024 precinct file (was: MEDSL State Precinct-Level Returns 2024). SD46 had no district row: MEDSL's rows for it are doubled (25,444/14,456), so it was dropped; RDH has D 12,722, R 7,228, I 1,107."
    }
   }
  },
@@ -635811,6 +637969,22 @@ export const stateLegResults: Record<
        }
       ]
      },
+     "54": {
+      "demVotes": 5325,
+      "repVotes": 0,
+      "othVotes": 0,
+      "totalVotes": 5325,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "William W O'Brien",
+        "party": "D",
+        "votes": 5325,
+        "incumbent": true,
+        "winner": true
+       }
+      ]
+     },
      "55": {
       "demVotes": 5771,
       "repVotes": 0,
@@ -636105,6 +638279,22 @@ export const stateLegResults: Record<
       ],
       "uncontested": true
      },
+     "72": {
+      "demVotes": 5862,
+      "repVotes": 0,
+      "othVotes": 0,
+      "totalVotes": 5862,
+      "uncontested": true,
+      "candidates": [
+       {
+        "name": "Terri-Denise Cortvriend",
+        "party": "D",
+        "votes": 5862,
+        "incumbent": true,
+        "winner": true
+       }
+      ]
+     },
      "73": {
       "demVotes": 4005,
       "repVotes": 0,
@@ -636154,26 +638344,15 @@ export const stateLegResults: Record<
       "uncontested": true
      },
      "Statewide": {
-      "demVotes": 11187,
+      "demVotes": 0,
       "repVotes": 0,
       "othVotes": 10473,
-      "totalVotes": 21660,
+      "totalVotes": 10473,
       "candidates": [
        {
         "name": "Write-In",
         "party": "O",
         "votes": 10473
-       },
-       {
-        "name": "Terri-Denise Cortvriend",
-        "party": "D",
-        "votes": 5862,
-        "winner": true
-       },
-       {
-        "name": "William W O'Brien",
-        "party": "D",
-        "votes": 5325
        }
       ]
      }
@@ -702655,6 +704834,25 @@ export const stateLegResults: Record<
         "name": "Lee",
         "party": "D",
         "votes": 29269
+       }
+      ]
+     },
+     "56": {
+      "demVotes": 25733,
+      "repVotes": 56195,
+      "othVotes": 0,
+      "totalVotes": 81928,
+      "candidates": [
+       {
+        "name": "Pat Curry",
+        "party": "R",
+        "votes": 56195,
+        "winner": true
+       },
+       {
+        "name": "Erin Shank",
+        "party": "D",
+        "votes": 25733
        }
       ]
      },

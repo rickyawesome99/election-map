@@ -1263,7 +1263,7 @@ export const stateLegCalendar: Record<string, Partial<Record<Chamber, StateLegCa
     "2018": 13,
     "2020": 14,
     "2022": 25,
-    "2024": 8
+    "2024": 12
    },
    "eras": [
     {

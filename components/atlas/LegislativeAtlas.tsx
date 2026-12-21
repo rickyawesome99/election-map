@@ -11,7 +11,7 @@ import { LocatorMap } from "./AtlasEraMaps";
 import { useStaticJson } from "@/lib/useStaticJson";
 import { useRevealOnce } from "@/lib/useRevealOnce";
 import { SlidingPills } from "@/components/state/StateMotion";
-import { useStateLegResults } from "@/lib/useStateLegResults";
+import { noCountWinner, useStateLegResults } from "@/lib/useStateLegResults";
 import { atlasSliceUrl, contest2026, projectedSeatWinners, districtSlug, districtTitle, keyFromHash, resultMargin, shortDistrictName, type AtlasChamber, type AtlasDistrict, type AtlasEra, type AtlasResult2026 } from "@/lib/stateLegAtlas";
 import { summarizeUpcoming } from "@/lib/stateLegUpcoming";
 import { candidateSlug } from "@/lib/candidateSlug";
@@ -226,7 +226,7 @@ function boxTip(d: AtlasDistrict, mode: ColorMode, year: number | null, election
     heading: `${heading} · ${r.year}`,
     lines,
     total: m == null ? undefined : { label: r.uncontested ? "Unopposed" : "Margin", value: fmtMargin(m), color: marginColor(m) },
-    note: r.noCount ? "No vote count published" : r.era !== "current" ? "Held on the district's earlier lines" : undefined,
+    note: r.noCount ? (r.uncontested ? "Unopposed, no count published" : "No vote count published") : r.era !== "current" ? "Held on the district's earlier lines" : undefined,
   };
 }
 
@@ -493,7 +493,8 @@ export default function LegislativeAtlas({
           // The race held under this district number in the chosen year, on that year's lines.
           const r = d.results.find((x) => x.year === activeYear);
           const m = r ? resultMargin(r) : null;
-          if (r?.uncontested && r.noCount) { fill = r.demVotes === 0 || r.repVotes ? PARTY_FILL.R : PARTY_FILL.D; darkText = false; }
+          const held = noCountWinner(r);
+          if (held) { fill = PARTY_FILL[held]; darkText = false; }
           else if (m != null) { fill = getRaceColor(m); darkText = Math.abs(m) < 10; }
         }
         const inc = d.incumbents.map((i) => `${i.name} (${i.party})`).join(", ") || "vacant";
@@ -573,7 +574,8 @@ export default function LegislativeAtlas({
         } else {
           const r = d.results.find((x) => x.year === activeYear);
           const m = r ? resultMargin(r) : null;
-          if (r?.uncontested && r.noCount) score = fill === PARTY_FILL.R ? 200 : -200;
+          const held = noCountWinner(r);
+          if (held) score = held === "R" ? 200 : held === "D" ? -200 : 0;
           else if (m != null) score = m;
         }
         out.push({ ...box, id: `${d.key}#${i}`, label, fill, darkText, flip, score, order: di * 100 + i });
