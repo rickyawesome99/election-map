@@ -47,7 +47,7 @@ type Base = {
 };
 export type CountyTooltipProps = Base & (
   | { kind: "result"; /** A first round with a field of candidates: these rows replace the two sides in the list (most votes first); the headline and bar stay the two sides, which are then party totals. */ field?: CountyTooltipFieldRow[]; dem: CountyTooltipSide; rep: CountyTooltipSide; /** R-positive. */ margin: number; totalVotes: number | null; /** How much of the county is counted, e.g. "50% in" (the Results page); upper right. */ reporting?: string; /** The Results page's projected final margin, R-positive: shown beside a smaller counted margin. */ projectedMargin?: number; /** The Results page's vote still to count: votes left, the net votes they carry and the net votes counted so far, both R-positive. */ remaining?: { votes: number; net: number; current: number }; /** Headline the lead in votes ("R+5,209") instead of the margin: a bubbles map, whose circles are that lead. */ voteLead?: boolean; /** A candidate outside the two sides who finished first or second here: gets a row of their own. */ third?: { name: string; tag: string; votes: number; pct: number }; /** With `third`: first place less second place, which the headline shows in place of `margin`. */ lead?: { party: Party; letter: string; size: number } }
-  | { kind: "tpl"; /** R-positive; null when the county has none. */ tpl: number | null; votes: number | null }
+  | { kind: "tpl"; /** R-positive; null when the county has none. */ tpl: number | null; votes: number | null; /** The line under the figure (default "County TPL · partisan lean"). */ tplLabel?: string }
   | { kind: "message"; /** A name headline gets its party letter after it, "(D)", so the party never rests on colour alone; `tag: false` for a headline that is not a person ("Uncontested"). */ headline?: { text: string; party: Party; tag?: boolean }; message?: string }
   /** One figure with its label (the turnout map, the TPL hub map): the value as the serif headline, the metric name under it, and an optional note with the numbers behind it. With no note the box shrinks to fit. */
   | { kind: "figure"; label: string; value: string | null; note?: string; /** The headline's color (default the primary text color). */ valueColor?: string; /** The county's vote total, in a Votes row under the label (the past pages' Swing view). */ votes?: number | null }
@@ -134,7 +134,7 @@ export default function CountyTooltip(props: CountyTooltipProps) {
             : <div className="text-[12px]" style={{ color: "var(--app-text-very-muted)" }}>TPL unavailable</div>}
           {props.votes != null && <div className="relative text-right"><div className="absolute bottom-full right-0">{votesLabel}</div>{votesFigure(props.votes)}</div>}
         </div>
-        <div className={`mt-0.5 ${label}`} style={{ color: "var(--app-text-muted)" }}>County TPL · partisan lean</div>
+        <div className={`mt-0.5 ${label}`} style={{ color: "var(--app-text-muted)" }}>{props.tplLabel ?? "County TPL · partisan lean"}</div>
       </>
     );
   } else if (props.kind === "figure") {

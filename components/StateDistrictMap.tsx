@@ -4,9 +4,10 @@ import { useState, useRef, useEffect, useCallback } from "react";
 import { filterMapZoomEvent } from "@/lib/mapZoom";
 import { fitStateProjection, type ProjectionConfig } from "@/lib/mapProjection";
 import { ComposableMap, Geographies, Geography, ZoomableGroup } from "react-simple-maps";
-import { getRaceColor, getRatingColors } from "@/lib/colorScale";
-import type {  } from "@/data/forecastData";
+import { getRaceColor } from "@/lib/colorScale";
 import type { ForecastedRace } from "@/lib/forecast";
+import type { HouseMapEntry, HouseMapSide } from "@/lib/statePage";
+import CountyTooltip, { type CountyTooltipProps } from "@/components/CountyTooltip";
 import { useDarkMode, usePageBg } from "@/lib/useDarkMode";
 import { useMapTooltip } from "@/lib/useMapTooltip";
 import PinnedMapCard, { PinnedCardClose, PinnedCardLink, pinFromEvent, type MapPin } from "@/components/maps/PinnedMapCard";
@@ -43,69 +44,32 @@ const STATE_PROJ: Record<string, [number, number, number]> = {
   WI: [-89.8, 44.6, 4200],  WY: [-107.5, 43.0, 4800],
 };
 
-const TIP_WIDTH = 190;
+const TIP_WIDTH = 228;
 
-/** A district's hover card: name, rating, projected margin and the two candidates' shares. Pinned
- *  by a tap on a phone, the same card takes a close button (`aside`) and a link (`footer`). */
-function DistrictCard({ race: hovered, boxRef, aside, footer }: { race: ForecastedRace; boxRef?: React.Ref<HTMLDivElement>; aside?: React.ReactNode; footer?: React.ReactNode }) {
-  const pinned = !!(aside || footer);
-  const demPct = Math.max(0, Math.min(100, 50 - hovered.margin / 2));
-  const repPct = Math.max(0, Math.min(100, 50 + hovered.margin / 2));
-  const marginAbs = Math.abs(hovered.margin);
-  const marginLabel = hovered.margin <= 0 ? `D+${marginAbs.toFixed(1)}` : `R+${marginAbs.toFixed(1)}`;
-  const marginColor = hovered.margin <= 0 ? "var(--party-dem)" : "var(--party-rep)";
-  const { bg: badgeColor, text: badgeText } = getRatingColors(hovered.rating);
-  return (
-    <div ref={boxRef}
-      className={pinned ? "rounded-lg" : "hidden md:block absolute z-20 pointer-events-none rounded-lg backdrop-blur-sm"}
-      style={{
-        width: TIP_WIDTH,
-        padding: "6px 8px",
-        background: "var(--app-panel)",
-        border: "1px solid var(--app-border)",
-        color: "var(--app-text-primary)",
-        boxShadow: "0 4px 16px rgba(0,0,0,0.3)",
-      }}
-    >
-      <div className="flex items-center justify-between gap-1 mb-1.5">
-        <div className="flex items-center gap-1">
-          <span className="font-bold text-xs">{hovered.name}</span>
-          <span
-            className="font-semibold px-1 py-0.5 rounded"
-            style={{ background: badgeColor, color: badgeText, whiteSpace: "nowrap", fontSize: 10 }}
-          >
-            {hovered.rating}
-          </span>
-        </div>
-        <span className="font-bold shrink-0" style={{ fontSize: 15, color: marginColor }}>
-          {marginLabel}
-        </span>
-        {aside}
-      </div>
-      {hovered.candidates ? (
-        <div className="mb-1.5">
-          <div className="flex justify-between items-baseline">
-            <span className="truncate mr-1" style={{ color: "var(--party-dem)", fontSize: 11 }}>{hovered.candidates.dem.name} ({hovered.candidates.dem.party ?? "D"}){hovered.candidates.dem.incumbent && <span style={{ opacity: 0.7 }}> (inc)</span>}</span>
-            <span className="font-semibold shrink-0" style={{ color: "var(--party-dem)", fontSize: 11 }}>{demPct.toFixed(1)}%</span>
-          </div>
-          <div className="flex justify-between items-baseline">
-            <span className="truncate mr-1" style={{ color: "var(--party-rep)", fontSize: 11 }}>{hovered.candidates.rep.name} ({hovered.candidates.rep.party ?? "R"}){hovered.candidates.rep.incumbent && <span style={{ opacity: 0.7 }}> (inc)</span>}</span>
-            <span className="font-semibold shrink-0" style={{ color: "var(--party-rep)", fontSize: 11 }}>{repPct.toFixed(1)}%</span>
-          </div>
-        </div>
-      ) : (
-        <div className="flex gap-2 mb-1.5">
-          <span className="font-semibold" style={{ color: "var(--party-dem)", fontSize: 11 }}>D {demPct.toFixed(1)}%</span>
-          <span className="font-semibold" style={{ color: "var(--party-rep)", fontSize: 11 }}>R {repPct.toFixed(1)}%</span>
-        </div>
-      )}
-      <div className="flex rounded-full overflow-hidden" style={{ height: 3 }}>
-        <div style={{ width: `${demPct}%`, background: "var(--party-dem-fill)" }} />
-        <div style={{ width: `${repPct}%`, background: "var(--party-rep-fill)" }} />
-      </div>
-      {footer && <div className="mt-2">{footer}</div>}
-    </div>
-  );
+export type StateDistrictMapMode = "results" | "tpl";
+
+/** The district's fill: the 2026 count's margin (the leader over the runner-up) or its District TPL. */
+function districtFill(entry: HouseMapEntry | undefined, mode: StateDistrictMapMode): string {
+  if (mode === "tpl") return entry?.tpl != null ? getRaceColor(entry.tpl) : "var(--app-tab-bg)";
+  const r = entry?.result;
+  if (!r) return "var(--app-tab-bg)";
+  if (r.kind === "unopposed") return r.party === "I" ? "var(--party-ind-fill)" : getRaceColor(r.party === "R" ? 100 : -100);
+  return getRaceColor(r.lead ?? r.margin);
+}
+
+/** A district as the site's map card (components/CountyTooltip.tsx, as on the Counties layer). */
+function districtCard(race: ForecastedRace, entry: HouseMapEntry | undefined, mode: StateDistrictMapMode): CountyTooltipProps {
+  const title = race.name;
+  const r = entry?.result;
+  if (mode === "tpl") return { kind: "tpl", title, tpl: entry?.tpl ?? null, votes: r?.kind === "count" ? r.total : null, tplLabel: "District TPL · partisan lean" };
+  if (!r) return { kind: "message", title, message: "No 2026 count on file" };
+  if (r.kind === "unopposed") return { kind: "message", title, headline: { text: r.name, party: r.party }, message: "Unopposed" };
+  const side = (x: HouseMapSide) => ({ name: x.name, party: x.party, pct: x.pct, votes: x.votes, note: x.incumbent ? "Inc." : undefined });
+  const leader = r.lead != null ? (r.lead > 0 ? r.rep.party : r.dem.party) : null;
+  return {
+    kind: "result", title, margin: r.margin, totalVotes: r.total, dem: side(r.dem), rep: side(r.rep),
+    ...(r.third && r.lead != null && leader ? { third: r.third, lead: { party: leader, letter: leader, size: Math.abs(r.lead) } } : {}),
+  };
 }
 
 export default function StateDistrictMap({
@@ -115,7 +79,12 @@ export default function StateDistrictMap({
   selected,
   onSelect,
   pinTaps = false,
+  cards,
+  mode,
 }: {
+  /** Race id -> the district's 2026 count and District TPL. */
+  cards: Record<string, HouseMapEntry>;
+  mode: StateDistrictMapMode;
   /** True on a phone: a tap pins the hover card where it landed, with a close button and a link to the race. */
   pinTaps?: boolean;
   houseRaces: ForecastedRace[];
@@ -183,11 +152,12 @@ export default function StateDistrictMap({
         onMouseMove={tip.onMouseMove}
       >
         {/* Hover tooltip */}
-        {hovered && <DistrictCard race={hovered} boxRef={tip.tooltipRef} />}
+        {hovered && <CountyTooltip {...districtCard(hovered, cards[hovered.id], mode)} boxRef={tip.tooltipRef} className="absolute z-20 hidden md:block" />}
         {/* Phones: the same card, pinned where the tap landed */}
         {pinTaps && selected && pin?.id === selected.id && (
           <PinnedMapCard pin={pin.at} width={TIP_WIDTH} label={selected.name}>
-            <DistrictCard race={selected} aside={<PinnedCardClose onClick={() => onSelect(null)} />} footer={<PinnedCardLink href={`/house/${selected.name.toLowerCase()}`}>Go to {selected.name}</PinnedCardLink>} />
+            <CountyTooltip {...districtCard(selected, cards[selected.id], mode)} variant="pinned" aside={<PinnedCardClose onClick={() => onSelect(null)} />}
+              footer={<PinnedCardLink href={`/house/${selected.name.toLowerCase()}`}>Go to {selected.name}</PinnedCardLink>} />
           </PinnedMapCard>
         )}
 
@@ -205,7 +175,7 @@ export default function StateDistrictMap({
                 const geoId = geo.properties?.GEOID as string | undefined;
                 const race = geoId ? raceById.get(geoId) : undefined;
                 if (!race) return null;
-                const fill = getRaceColor(race.margin);
+                const fill = districtFill(cards[race.id], mode);
                 const isSelected = selected?.id === race.id;
                 return (
                   <Geography

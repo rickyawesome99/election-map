@@ -32,6 +32,7 @@
 // two seats is counted whole in that one.
 import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
+import { houseRaceContested } from "../lib/houseRaceSides";
 
 export const CONTESTED_MIN_SHARE = 0.05;
 export const LEG_MIN_CONTESTED = 3;
@@ -46,7 +47,7 @@ type PrecinctFile = { n: number; offices: Record<string, (number[] | null)[]>; d
 type Office = [number, number];
 /** [filled margin, share of the seat's turnout inside contested districts] */
 type Filled = [number, number];
-export interface SeatBallot { P?: Office; S?: Office; G?: Office; H?: Filled; O?: Filled; L?: [number, number, number, number]; pres?: Record<string, Office> }
+export interface SeatBallot { P?: Office; S?: Office; G?: Office; H?: Filled; O?: Filled; L?: [number, number, number, number]; pres?: Record<string, Office>; src?: "native"; n?: number; split?: number; fb?: SeatBallot }
 
 const ROOT = join(process.cwd(), "public", "precincts", "results");
 const coverage = JSON.parse(readFileSync(join(process.cwd(), "data", "precincts", "coverage.json"), "utf8")) as { states: Record<string, { years: Record<string, Record<string, { matched?: number }>> }> };
@@ -69,12 +70,15 @@ const bump = <K>(m: Map<K, Triple>, k: K, v: Triple) => add(m.get(k) ?? m.set(k,
 
 /** A districted office (U.S. House, or a legislative chamber) as a per-precinct filled margin: which
  *  precincts sit in a contested district, and the gap contested precincts ran from their presidential vote. */
-function filler(file: PrecinctFile, office: string, pres: Triple[], minContested: number): { contested: (i: number) => boolean; gap: number; rows: (number[] | null)[] } | null {
+function filler(file: PrecinctFile, office: string, pres: Triple[], minContested: number, st: string, year: number): { contested: (i: number) => boolean; gap: number; rows: (number[] | null)[] } | null {
   const rows = file.offices[office], labels = file.districts?.[office];
   if (!rows || !labels) return null;
   const seat = new Map<string, Triple>();
   for (let i = 0; i < file.n; i += 1) if (labels[i] && rows[i]) bump(seat, labels[i]!, triple(rows[i]));
-  const contestedSeats = new Set([...seat].filter(([, [d, r]]) => d + r > 0 && Math.min(d, r) / (d + r) >= CONTESTED_MIN_SHARE).map(([k]) => k));
+  // The U.S. House by party, not by slot: the precinct file's D and R columns hold a race's top two whatever their
+  // party, so a race with no Democrat (WI-8 2022) is contested only if the site's race row says it had both.
+  const contestedSeats = new Set([...seat].filter(([k, [d, r]]) => d + r > 0 && Math.min(d, r) / (d + r) >= CONTESTED_MIN_SHARE
+    && (office !== "USH" || houseRaceContested(st, year, k) !== false)).map(([k]) => k));
   if (contestedSeats.size < minContested) return null;
   const contested = (i: number) => !!labels[i] && contestedSeats.has(labels[i]!) && total(triple(rows[i])) > 0 && total(pres[i]) > 0;
   const own: Triple = [0, 0, 0], ref: Triple = [0, 0, 0];
@@ -118,10 +122,10 @@ function build(st: string, year: number, office: string, other: string | null): 
     const rows = load(st, refYear)?.offices.PRES;
     if (rows && rows.length === n) for (let i = 0; i < n; i += 1) add(pres[i], triple(rows[i]));
   }
-  const fills: ["H" | "O", ReturnType<typeof filler>][] = [["H", filler(file, "USH", pres, 1)]];
+  const fills: ["H" | "O", ReturnType<typeof filler>][] = [["H", filler(file, "USH", pres, 1, st, year)]];
   if (other) {
     const matched = matchedShare(st, year, other);
-    if (matched == null || matched >= LEG_MIN_MATCHED) fills.push(["O", filler(file, other, pres, LEG_MIN_CONTESTED)]);
+    if (matched == null || matched >= LEG_MIN_MATCHED) fills.push(["O", filler(file, other, pres, LEG_MIN_CONTESTED, st, year)]);
   }
   for (const [field, f] of fills) {
     if (!f) continue;
@@ -142,6 +146,26 @@ function build(st: string, year: number, office: string, other: string | null): 
   return out;
 }
 
+// NATIVE SEATS. Where scripts/precincts/build_native_seat_ballot.py summed the seat from that year's own
+// precincts (data/precincts/state-leg-ballot-native.json, tracked), its P, S, G, H, O and L replace the sums above,
+// which a 2024 precinct that took in two old seats' precincts mixes; the sums above stay as `fb`, the
+// fallback lib/stateLegWar.ts uses when the native figure fails its check, and `pres` (the presidential
+// votes of other years, which only the 2024-lines file holds) stays on the seat.
+const NATIVE_PATH = join(process.cwd(), "data", "precincts", "state-leg-ballot-native.json");
+const native = existsSync(NATIVE_PATH) ? (JSON.parse(readFileSync(NATIVE_PATH, "utf8")) as { seats: Record<string, Record<string, Record<string, Record<string, SeatBallot>>>> }).seats : {};
+function withNative(st: string, year: number, chamber: string, lines: Record<string, SeatBallot> | null): Record<string, SeatBallot> | null {
+  const nat = native[String(year)]?.[st]?.[chamber];
+  if (!nat) return lines;
+  const out: Record<string, SeatBallot> = {};
+  for (const [code, b] of Object.entries(lines ?? {})) out[code] = b;
+  for (const [code, b] of Object.entries(nat)) {
+    const fb = out[code];
+    out[code] = { ...b, src: "native", ...(fb?.pres ? { pres: fb.pres } : {}), ...(fb ? { fb: { ...fb, pres: undefined } } : {}) };
+  }
+  return out;
+}
+let nativeSeats = 0;
+
 const states = readdirSync(ROOT).filter((d) => /^[A-Z]{2}$/.test(d)).sort();
 const seats: Record<string, Record<string, Record<string, Record<string, SeatBallot>>>> = {};
 const counts: Record<number, number> = {};
@@ -150,7 +174,8 @@ for (const year of YEARS) {
   for (const st of states) {
     for (const [chamber, office] of Object.entries(CHAMBERS)) {
       const other = office === "SLDL" ? "SLDU" : "SLDL";
-      const r = build(st, year, office, load(st, year)?.offices[other] ? other : null);
+      const r = withNative(st, year, chamber, build(st, year, office, load(st, year)?.offices[other] ? other : null));
+      nativeSeats += Object.values(r ?? {}).filter((b) => b.src === "native").length;
       if (!r || Object.keys(r).length === 0) continue;
       (((seats[year] ??= {})[st] ??= {})[chamber]) = r;
       counts[year] += Object.keys(r).length;
@@ -160,4 +185,5 @@ for (const year of YEARS) {
 const outDir = join(process.cwd(), "data", "generated");
 mkdirSync(outDir, { recursive: true });
 writeFileSync(join(outDir, "state-leg-ballot.json"), JSON.stringify({ built: new Date().toISOString().slice(0, 10), contestedMinShare: CONTESTED_MIN_SHARE, legMinContested: LEG_MIN_CONTESTED, legMinMatched: LEG_MIN_MATCHED, seats }));
+console.log(`State-leg ballot: ${nativeSeats} seat-years from their own year's precincts`);
 console.log(`State-leg ballot: ${YEARS.map((y) => `${y} ${counts[y]}`).join(" · ")} seats → data/generated/state-leg-ballot.json`);

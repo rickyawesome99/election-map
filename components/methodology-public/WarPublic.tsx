@@ -74,7 +74,7 @@ export default function WarPublic() {
           { q: "Which races are scored?", a: "General elections for a single seat between one Democrat and one Republican. Districts that elect several members at once, and races with only one major party on the ballot, are not scored." },
           { q: "Is it combined with WAR in federal races?", a: "Yes: WAR is one number whatever the office, and a candidate's career WAR adds every scored race. When a legislator runs for Senate, governor or Congress, their legislative record counts toward what is expected of them, but at a discount, because running ahead in a legislative seat only partly carries over: about a third of it into a statewide race and very little into a U.S. House race." },
           { q: "What about two candidates with the same name?", a: "A record belongs to a person, not a name. Two people with one name in one state are kept apart when they appear on the same year's ballot in different seats, or when one is a Democrat and the other a Republican in distant parts of the state." },
-          { q: "How reliable is it?", a: "Less than the federal scores. Most legislative candidates have a single scored race, districts are small, and older precinct results are placed approximately. A long record is worth much more than one race." },
+          { q: "How reliable is it?", a: "Less than the federal scores. Most legislative candidates have a single scored race and districts are small. A seat's vote is read from the precincts the state reported that year where the files allow, and from older precinct results placed approximately where they do not. A long record is worth much more than one race." },
         ]} />
       </Chapter>
 

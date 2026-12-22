@@ -1,6 +1,7 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
 import { CandidatesLedgerSection } from "@/components/RaceDetailSections";
+import { FlipBadge } from "@/components/FlipBadge";
 import type { RaceResult2026 } from "@/lib/raceResults2026";
 
 // A 2026 race's counted result (lib/raceResults2026.ts): the race pages' section that held the
@@ -40,6 +41,7 @@ export function electionResultMeta(r: RaceResult2026): ReactNode {
       {fmtInt(r.total)} votes
       {lead && <> · <span className="font-semibold" style={{ color: lead.color }}>{lead.label}</span></>}
       {parts.map((t) => ` · ${t}`).join("")}
+      {r.flip && r.winnerParty && <FlipBadge from={r.seatParty} to={r.winnerParty} />}
     </>
   );
 }

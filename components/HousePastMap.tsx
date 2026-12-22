@@ -6,7 +6,8 @@ import { fitStateProjection, type ProjectionConfig } from "@/lib/mapProjection";
 import { ComposableMap, Geographies, Geography, ZoomableGroup } from "react-simple-maps";
 import { getRaceColor } from "@/lib/colorScale";
 import { outsideRunnerUpOf } from "@/data/outsideRunnerUps";
-import { signedLead } from "@/lib/rowMargin";
+import { rowMargin, signedLead } from "@/lib/rowMargin";
+import CountyTooltip, { type CountyTooltipProps } from "@/components/CountyTooltip";
 import type { RaceForecast, PastResult } from "@/data/forecastData";
 import { useDarkMode, usePageBg } from "@/lib/useDarkMode";
 import { useMapTooltip } from "@/lib/useMapTooltip";
@@ -94,7 +95,7 @@ function normalizeDistrictGeography(geo: DistrictGeo): DistrictGeo {
   return geo;
 }
 
-const TIP_WIDTH = 190;
+const TIP_WIDTH = 228;
 
 /** Who finished second where that is not the listed Democrat or Republican, and the winner's lead over second place (R-positive). */
 function standing(name: string, result: PastResult) {
@@ -102,78 +103,20 @@ function standing(name: string, result: PastResult) {
   return { second, margin: second ? signedLead({ ...result, runnerUp: second }) : result.repPct - result.demPct };
 }
 
-/** A district's hover card: name, margin, the two candidates' shares and votes. Pinned by a press
- *  that doesn't open the race (a phone's tap), the same card takes a close button (`aside`) and a
- *  link to the race (`footer`). */
-function DistrictCard({ hovered, year, boxRef, aside, footer }: { hovered: HoveredDistrict; year: number; boxRef?: React.Ref<HTMLDivElement>; aside?: React.ReactNode; footer?: React.ReactNode }) {
-  const pinned = !!(aside || footer);
-  const { district, result } = hovered;
+/** A district as the site's map card (components/CountyTooltip.tsx, as on the Counties layer): the
+ *  margin, the two candidates, and an outside runner-up with the winner's lead over them. */
+function districtCard({ district, result }: HoveredDistrict): CountyTooltipProps {
   const { second, margin } = standing(district.name, result);
-  const secondColor = second && (second.party === "D" ? "var(--party-dem)" : second.party === "R" ? "var(--party-rep)" : "var(--party-ind)");
-  const marginLabel = margin <= 0 ? `D+${Math.abs(margin).toFixed(1)}` : `R+${margin.toFixed(1)}`;
-  const marginColor = margin <= 0 ? "var(--party-dem)" : "var(--party-rep)";
-  const hasVotes = result.demVotes != null && result.repVotes != null;
-  return (
-    <div ref={boxRef}
-      className={pinned ? "rounded-lg" : "hidden md:block absolute z-20 pointer-events-none rounded-lg"}
-      style={{
-        width: TIP_WIDTH,
-        padding: "6px 8px",
-        background: "var(--app-panel)",
-        border: "1px solid var(--app-border)",
-        color: "var(--app-text-primary)",
-        boxShadow: "0 4px 16px rgba(0,0,0,0.3)",
-      }}
-    >
-      <div className="flex items-center justify-between gap-1 mb-1.5">
-        <span className="font-bold text-xs">{district.name}{pinned && <span className="ml-1.5 font-semibold" style={{ color: "var(--app-text-very-muted)" }}>{year}</span>}</span>
-        <span className="font-bold shrink-0" style={{ fontSize: 14, color: marginColor }}>{marginLabel}</span>
-        {aside}
-      </div>
-      {result.demCandidate || result.repCandidate ? (
-        <div className="mb-1.5">
-          {result.demCandidate && (
-            <div className="flex justify-between items-baseline">
-              <span className="truncate mr-1" style={{ color: "var(--party-dem)", fontSize: 11 }}>
-                {result.demCandidate} (D){result.demIncumbent ? <span style={{ opacity: 0.7 }}> (inc)</span> : null}
-              </span>
-              <span className="font-semibold shrink-0" style={{ color: "var(--party-dem)", fontSize: 11 }}>{result.demPct.toFixed(1)}%</span>
-            </div>
-          )}
-          {result.repCandidate && (
-            <div className="flex justify-between items-baseline">
-              <span className="truncate mr-1" style={{ color: "var(--party-rep)", fontSize: 11 }}>
-                {result.repCandidate} (R){result.repIncumbent ? <span style={{ opacity: 0.7 }}> (inc)</span> : null}
-              </span>
-              <span className="font-semibold shrink-0" style={{ color: "var(--party-rep)", fontSize: 11 }}>{result.repPct.toFixed(1)}%</span>
-            </div>
-          )}
-          {second && (
-            <div className="flex justify-between items-baseline">
-              <span className="truncate mr-1" style={{ color: secondColor, fontSize: 11 }}>{second.name} ({second.partyLabel ?? second.party})</span>
-              <span className="font-semibold shrink-0" style={{ color: secondColor, fontSize: 11 }}>{second.pct.toFixed(1)}%</span>
-            </div>
-          )}
-        </div>
-      ) : (
-        <div className="flex gap-2 mb-1.5">
-          <span className="font-semibold" style={{ color: "var(--party-dem)", fontSize: 11 }}>D {result.demPct.toFixed(1)}%</span>
-          <span className="font-semibold" style={{ color: "var(--party-rep)", fontSize: 11 }}>R {result.repPct.toFixed(1)}%</span>
-        </div>
-      )}
-      <div className="flex rounded-full overflow-hidden mb-1.5" style={{ height: 3 }}>
-        <div style={{ width: `${result.demPct}%`, background: "#1b408c" }} />
-        <div style={{ width: `${result.repPct}%`, background: "#be1c29" }} />
-      </div>
-      {hasVotes && (
-        <div className="flex justify-between text-[10px] tabular-nums" style={{ color: "var(--app-text-very-muted)" }}>
-          <span>{result.demVotes!.toLocaleString()}</span>
-          <span>{result.repVotes!.toLocaleString()}</span>
-        </div>
-      )}
-      {footer && <div className="mt-2">{footer}</div>}
-    </div>
-  );
+  const demParty = result.demParty ?? "D", repParty = result.repParty ?? "R";
+  const side = (name: string | undefined, party: "D" | "R" | "I", word: string, pct: number, votes: number | undefined, inc: boolean | undefined) =>
+    ({ name: name ?? word, party, pct, votes: votes ?? null, note: name && inc ? "Inc." : undefined });
+  const leader = margin > 0 ? repParty : demParty;
+  return {
+    kind: "result", title: district.name, margin: rowMargin(result), totalVotes: result.totalVotes ?? null,
+    dem: side(result.demCandidate, demParty, "Democrat", result.demPct, result.demVotes, result.demIncumbent),
+    rep: side(result.repCandidate, repParty, "Republican", result.repPct, result.repVotes, result.repIncumbent),
+    ...(second ? { third: { name: second.name, tag: second.party === "I" ? (second.partyLabel?.[0] ?? "I") : second.party, votes: second.votes, pct: second.pct }, lead: { party: leader, letter: leader, size: Math.abs(margin) } } : {}),
+  };
 }
 
 export default function HousePastMap({
@@ -271,13 +214,13 @@ export default function HousePastMap({
         onMouseMove={tip.onMouseMove}
       >
         {/* Hover tooltip */}
-        {hovered && <DistrictCard hovered={hovered} year={selectedYear} boxRef={tip.tooltipRef} />}
+        {hovered && <CountyTooltip {...districtCard(hovered)} boxRef={tip.tooltipRef} className="absolute z-20 hidden md:block" />}
         {/* A press that doesn't open the race (phones): the same card, pinned where it landed */}
         {selected && (() => {
           const href = pastHrefs[`${selected.district.id}:${selectedYear}`];
           return (
             <PinnedMapCard pin={selected.at} width={TIP_WIDTH} label={selected.district.name}>
-              <DistrictCard hovered={selected} year={selectedYear} aside={<PinnedCardClose onClick={() => setSelected(null)} />}
+              <CountyTooltip {...districtCard(selected)} subtitle={String(selectedYear)} variant="pinned" aside={<PinnedCardClose onClick={() => setSelected(null)} />}
                 footer={href ? <PinnedCardLink href={href}>Go to {selectedYear} race</PinnedCardLink> : undefined} />
             </PinnedMapCard>
           );

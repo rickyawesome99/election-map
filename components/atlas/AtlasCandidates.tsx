@@ -1,5 +1,6 @@
 "use client";
 import Link from "next/link";
+import { FlipBadge } from "@/components/FlipBadge";
 
 import Image from "next/image";
 import type { AtlasDistrict, AtlasRace2026, AtlasResult2026, AtlasResultCandidate2026 } from "@/lib/stateLegAtlas";
@@ -184,9 +185,10 @@ function raceMeta(r: AtlasRace2026): React.ReactNode {
 
 /** The 2026 Election section head's meta: the race's own line, or the district's total where it held several races. */
 export function result2026Meta(res: AtlasResult2026): React.ReactNode {
-  if (res.races.length === 1) return raceMeta(res.races[0]);
   const total = res.races.reduce((s, r) => s + r.total, 0);
-  return `${total > 0 ? `${fmtInt(total)} votes · ` : ""}${res.races.length} races`;
+  const line = res.races.length === 1 ? raceMeta(res.races[0]) : `${total > 0 ? `${fmtInt(total)} votes · ` : ""}${res.races.length} races`;
+  if (!res.flip) return line;
+  return <>{line}<FlipBadge from={res.flip.from} to={res.flip.to} /></>;
 }
 
 /** A counted share against the projected one: ▲ over, ▼ under, in points. */

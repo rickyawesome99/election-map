@@ -69,6 +69,7 @@ export type RosterEntry = { number: string; geoid?: string; overlay?: boolean; c
 
 const SHOWN = new Set(["reconciled", "explained"]);
 import { MAX_MISSING } from "./stateLegDistrictRowsConstants";
+import { bothSidesFilled, dataEntryCsv, houseRaceRows, num, slotParty, type SlotRow } from "./houseRaceSides";
 export { MAX_MISSING };
 
 /** Which round a file holds where it is not the November general, or how its votes were counted. */
@@ -94,61 +95,24 @@ const FIRST_CHOICE_CDS = new Set(["ME-2018-02", "ME-2022-02", "ME-2024-02"]);
 
 // ── the site's race rows: who sat in each slot ────────────────────────────────────────────────────
 
-function parseCsv(text: string): Record<string, string>[] {
-  const rows: string[][] = [];
-  let row: string[] = [], cell = "", q = false;
-  for (let i = 0; i < text.length; i++) {
-    const c = text[i];
-    if (q) {
-      if (c === '"' && text[i + 1] === '"') { cell += '"'; i++; }
-      else if (c === '"') q = false;
-      else cell += c;
-    } else if (c === '"') q = true;
-    else if (c === ",") { row.push(cell); cell = ""; }
-    else if (c === "\n" || c === "\r") {
-      if (c === "\r" && text[i + 1] === "\n") i++;
-      row.push(cell); cell = "";
-      if (row.length > 1 || row[0] !== "") rows.push(row);
-      row = [];
-    } else cell += c;
-  }
-  if (cell !== "" || row.length) { row.push(cell); rows.push(row); }
-  const [head, ...body] = rows;
-  return body.map((r) => Object.fromEntries(head.map((h, i) => [h, r[i] ?? ""])));
-}
-const csv = (name: string) => parseCsv(readFileSync(join(process.cwd(), "data-entry", name), "utf8"));
-const num = (s: string | undefined) => Number(String(s ?? "").replace(/,/g, "")) || 0;
+const csv = dataEntryCsv;
 
-/** A slot's party from a race row's candidate cell: blank = nobody, "Name (I)" = that tag, else the slot's own party. */
-function slotParty(name: string | undefined, own: "D" | "R"): string | null {
-  const n = (name ?? "").trim();
-  if (!n) return null;
-  const tag = n.match(/\(([A-Z]{1,3})\)\s*$/);
-  return tag ? tag[1] : own;
-}
-
-type SlotRow = { d: string | null; r: string | null; dVotes: number; rVotes: number };
 let raceRows: { statewide: Map<string, SlotRow[]>; house: Map<string, SlotRow> } | null = null;
 
 /** statewide: "ST-YEAR-OFFICE" → candidate rows; house: "ST-YEAR-NN" → row. */
 function loadRaceRows() {
   if (raceRows) return raceRows;
   const statewide = new Map<string, SlotRow[]>();
-  const house = new Map<string, SlotRow>();
+  const house = new Map<string, SlotRow>(houseRaceRows());
   const push = (k: string, v: SlotRow) => statewide.set(k, [...(statewide.get(k) ?? []), v]);
   for (const r of csv("senate_past_results.csv"))
     push(`${r.state_abbr}-${r.year}-${r.type === "Special" ? "USSS" : "USS"}`, { d: slotParty(r.dem_candidate, "D"), r: slotParty(r.rep_candidate, "R"), dVotes: num(r.dem_votes), rVotes: num(r.rep_votes) });
   for (const r of csv("governor_past_results.csv"))
     push(`${r.state_abbr}-${r.year}-GOV`, { d: slotParty(r.dem_candidate, "D"), r: slotParty(r.rep_candidate, "R"), dVotes: num(r.dem_votes), rVotes: num(r.rep_votes) });
-  for (const r of csv("house_past_results.csv")) {
-    const cd = r.district_name.split("-")[1];
-    house.set(`${r.state_abbr}-${r.year}-${cd}`, { d: slotParty(r.dem_candidate, "D"), r: slotParty(r.rep_candidate, "R"), dVotes: num(r.dem_votes), rVotes: num(r.rep_votes) });
-  }
   for (const r of csv("results_2026_seats.csv")) {
     const d = r.dem_name ? (r.dem_party || "D") : null, rp = r.rep_name ? (r.rep_party || "R") : null;
     const row = { d, r: rp, dVotes: num(r.dem_votes), rVotes: num(r.rep_votes) };
-    if (r.office === "house") house.set(`${r.state}-2026-${r.label.split("-")[1]}`, row);
-    else push(`${r.state}-2026-${r.office === "senate" ? (r.special === "1" ? "USSS" : "USS") : "GOV"}`, row);
+    if (r.office !== "house") push(`${r.state}-2026-${r.office === "senate" ? (r.special === "1" ? "USSS" : "USS") : "GOV"}`, row);
   }
   raceRows = { statewide, house };
   return raceRows;
@@ -198,12 +162,6 @@ function toKey(code: string, keys: Set<string>): string | null {
 
 /** classifyEligibility's write-in-scale rule (data/raceEligibility.ts): a side under 5% while the other clears 90%,
  * or under 2% whatever the other does, is no ballot nominee. Shares in percent of the two sides plus others. */
-const writeInScale = (own: number, other: number) => own < 5 && (other >= 90 || own < 2);
-function bothSidesFilled(d: number, r: number, total: number): boolean {
-  if (d <= 0 || r <= 0 || total <= 0) return false;
-  const dp = (d / total) * 100, rp = (r / total) * 100;
-  return !writeInScale(dp, rp) && !writeInScale(rp, dp);
-}
 
 const ORDINAL: Record<string, string> = { first: "1", second: "2", third: "3", fourth: "4", fifth: "5", sixth: "6", seventh: "7", eighth: "8", ninth: "9", tenth: "10", eleventh: "11", twelfth: "12", thirteenth: "13", fourteenth: "14", fifteenth: "15", sixteenth: "16", seventeenth: "17", eighteenth: "18", nineteenth: "19" };
 /** A seat name as a comparison key: "SECOND BARNSTABLE DISTRICT" = "2nd Barnstable", "009, POSITION 1" = "9", "Bennington-2-1" = "BENNINGTON 2 1". */

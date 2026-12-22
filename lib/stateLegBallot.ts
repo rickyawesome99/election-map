@@ -21,6 +21,13 @@ export interface SeatBallot {
   /** The seat's own race as summed from precincts: [margin, total, D, R]. A check, never a baseline. */
   L?: [number, number, number, number];
   pres?: Record<string, SeatOffice>;
+  /** "native": summed from that year's own precincts (scripts/precincts/build_native_seat_ballot.py); absent: from the 2024-lines file. */
+  src?: "native";
+  /** Reporting units in a native seat, and the share of its votes from units shared with another seat. */
+  n?: number;
+  split?: number;
+  /** On a native seat: the 2024-lines sums, used when the native figure fails its check. */
+  fb?: SeatBallot;
 }
 type File = { built: string; seats: Record<string, Record<string, Record<string, Record<string, SeatBallot>>>> };
 

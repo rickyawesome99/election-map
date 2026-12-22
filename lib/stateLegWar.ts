@@ -32,8 +32,11 @@ import { shortDistrictName } from "@/lib/stateLegAtlas";
  *
  * THE SEAT'S OWN VOTE. Everything the seat's voters cast a ballot for that year except the race
  * itself: President, the regular Senate race, governor, the U.S. House and the OTHER chamber of the
- * legislature, summed from precincts on the lines the race was RUN on (lib/stateLegBallot.ts,
- * scripts/buildStateLegBallot.ts), at the year's office weights with the other chamber on the
+ * legislature, summed from THAT YEAR'S OWN precincts, the units the state reported the race in
+ * (scripts/precincts/build_native_seat_ballot.py; a unit shared by two seats is divided by its own
+ * legislative vote), else from the precinct file fitted onto 2024 precincts on the lines the race was
+ * run on (lib/stateLegBallot.ts, scripts/buildStateLegBallot.ts): the fitted sums mix in a neighbouring
+ * seat wherever a 2024 precinct took in old precincts of two seats. At the year's office weights with the other chamber on the
  * legislature's weight. Senate and governor margins carry the incumbency and money strips of the
  * state's race; the House and other-chamber figures are filled where uncontested (presidential
  * margin + that office's contested gap in the state).
@@ -55,7 +58,8 @@ import { shortDistrictName } from "@/lib/stateLegAtlas";
  *     presidential result for the seat on that map, where the site has one;
  *   · an office whose precinct total is under OFFICE_MIN_SHARE of the largest statewide office's
  *     is incomplete there and left out.
- * A seat that fails the first two keeps the modelled baseline alone.
+ * A native seat takes the first check only (the second reads the 2024-lines precincts); when it fails, the
+ * 2024-lines sums are tried under both. A seat that fails keeps the modelled baseline alone.
  *
  * THE CHAMBER'S OTHER RACES. A seat's ballot holds one race for its chamber, so the chamber's own
  * vote enters through the state's other seats: how far each ran from ITS baseline that year, which
@@ -86,6 +90,8 @@ export const LEG_WAR = {
   OTHERS_K: 3,
   CHECK_SEAT_PTS: 3,
   CHECK_PRES_PTS: 2,
+  /** Share of a native seat's vote that may come from units shared with another seat before it is blended. */
+  NATIVE_SPLIT_FREE: 0.1,
   OFFICE_MIN_SHARE: 0.8,
   MIN_SIDE_SHARE: 0.05,
   RECORD_LAMBDA: 0.5,
@@ -391,24 +397,40 @@ function buildPending(): Pending[] {
             if (site12 != null) modelled = w12 * (site12 - E(2012)) + (1 - w12) * (modelSrc.margin - E(2016)) + E(year);
           }
 
-          let generic: number | null = null, weight = 0, offices: string[] = [], note = "";
           // The nearest presidential year's figure on the race's lines: 2012 for a 2012 or 2013 race, 2016 for 2014 and 2015.
           const check = site12 != null && (year <= 2013 || !pres) ? { year: 2012, margin: site12 } : pres;
-          if (!ballot?.L) note = "no precinct figure for the seat";
-          else if (Math.abs(ballot.L[0] - actual) > LEG_WAR.CHECK_SEAT_PTS) note = "precinct sum of the seat's own race is off the certified result";
-          else if (check && (!ballot.pres?.[String(check.year)] || Math.abs(ballot.pres[String(check.year)][0] - check.margin) > LEG_WAR.CHECK_PRES_PTS)) note = "presidential vote on the seat's precincts is off the site's figure for the seat";
-          else {
-            const top = Math.max(ballot.P?.[1] ?? 0, ballot.S?.[1] ?? 0, ballot.G?.[1] ?? 0);
-            const complete = (o?: [number, number]) => !!o && o[1] >= LEG_WAR.OFFICE_MIN_SHARE * top;
-            const parts: [string, number, number][] = []; // label, weight, margin
-            if (year % 4 === 0 && complete(ballot.P)) parts.push(["P", W.P ?? 0, ballot.P![0]]);
-            for (const t of ["S", "G"] as const) { const strip = strips.get(`${year}|${t}`); if (complete(ballot[t]) && strip != null) parts.push([t, W[t] ?? 0, ballot[t]![0] + strip]); }
-            if (ballot.H) parts.push(["H", W.H ?? 0, ballot.H[0]]);
-            if (ballot.O) parts.push(["O", W.L ?? 0, ballot.O[0]]);
-            const sum = parts.reduce((s, p) => s + p[1], 0);
-            if (sum > 0) { generic = parts.reduce((s, p) => s + p[1] * p[2], 0) / sum; weight = Math.min(1, sum / (W.H || 1)); offices = parts.map((p) => p[0]); }
-            else note = "nothing else on the seat's ballot that year";
-          }
+          // A seat summed from its own year's precincts (src "native") is tried first; the 2024-lines sums
+          // (`fb`) only when it fails. The presidential check reads the 2024-lines precincts (`pres`), so it
+          // tests those sums only: a native seat's precincts are the ones the state reported the race in, and
+          // its own race against the certified result is the check that they are the seat.
+          const evaluate = (b: SeatBallot | null) => {
+            let generic: number | null = null, weight = 0, offices: string[] = [], note = "";
+            if (!b?.L) note = "no precinct figure for the seat";
+            else if (Math.abs(b.L[0] - actual) > LEG_WAR.CHECK_SEAT_PTS) note = "precinct sum of the seat's own race is off the certified result";
+            else if (b.src !== "native" && check && (!b.pres?.[String(check.year)] || Math.abs(b.pres[String(check.year)][0] - check.margin) > LEG_WAR.CHECK_PRES_PTS)) note = "presidential vote on the seat's precincts is off the site's figure for the seat";
+            else {
+              const top = Math.max(b.P?.[1] ?? 0, b.S?.[1] ?? 0, b.G?.[1] ?? 0);
+              const complete = (o?: [number, number]) => !!o && o[1] >= LEG_WAR.OFFICE_MIN_SHARE * top;
+              const parts: [string, number, number][] = []; // label, weight, margin
+              if (year % 4 === 0 && complete(b.P)) parts.push(["P", W.P ?? 0, b.P![0]]);
+              for (const t of ["S", "G"] as const) { const strip = strips.get(`${year}|${t}`); if (complete(b[t]) && strip != null) parts.push([t, W[t] ?? 0, b[t]![0] + strip]); }
+              if (b.H) parts.push(["H", W.H ?? 0, b.H[0]]);
+              if (b.O) parts.push(["O", W.L ?? 0, b.O[0]]);
+              const sum = parts.reduce((s, p) => s + p[1], 0);
+              // A native seat's units shared with another seat are divided by their legislative vote, an estimate:
+              // past NATIVE_SPLIT_FREE of the seat's vote, that share goes to the modelled baseline.
+              const shared = b.src === "native" && (b.split ?? 0) > LEG_WAR.NATIVE_SPLIT_FREE ? b.split! : 0;
+              if (sum > 0) { generic = parts.reduce((s, p) => s + p[1] * p[2], 0) / sum; weight = Math.min(1, sum / (W.H || 1), 1 - shared); offices = parts.map((p) => p[0]); }
+              else note = "nothing else on the seat's ballot that year";
+            }
+            return { generic, weight, offices, note };
+          };
+          let ev = evaluate(ballot);
+          // The 2024-lines sums replace the native figure when it fails, or when they pass both checks and hold more
+          // of the ballot (a native file whose statewide rows do not share the legislative rows' units).
+          if (ballot?.fb) { const alt = evaluate({ ...ballot.fb, pres: ballot.pres }); if (alt.generic != null && (ev.generic == null || alt.weight > ev.weight + 1e-9)) ev = alt; }
+          const { generic, offices, note } = ev;
+          let { weight } = ev;
           let base: number, basis: LegWarBasis;
           if (generic != null && (weight >= 1 || modelled == null)) { base = generic; basis = "own-year"; weight = 1; }
           else if (generic != null) { base = weight * generic + (1 - weight) * modelled!; basis = "blend"; }

@@ -14,7 +14,7 @@ import { stateLegCalendar } from "@/data/stateLegCalendar";
 import { stateLegHistoricalMaps } from "@/data/stateLegHistoricalMaps";
 import { countyPresidentialData } from "@/data/countyPresidentialData";
 import { forecastRace, projectChamberPopularVote, type ForecastedRace } from "@/lib/final2026";
-import { calculateStateModel, getTplFit, type YearAggregation } from "@/lib/tplCompute";
+import { calculateDistrictTpl, calculateStateModel, getTplFit, type YearAggregation } from "@/lib/tplCompute";
 import { redistrictingByState, type RedistrictEvent } from "@/lib/redistrictingCalendar";
 import { countyTplForState } from "@/lib/countyTpl";
 import { housePastElectionHrefs, pastElectionHref, retiredHouseDistricts } from "@/lib/pastElections";
@@ -26,6 +26,8 @@ import { getRaceColor, getRatingColors, marginToRating } from "@/lib/colorScale"
 import { candidatePhoto } from "@/lib/candidatePhotos";
 import { raceResult2026, secondOutside, type RaceResult2026 } from "@/lib/raceResults2026";
 import { districtResults2026 } from "@/lib/stateLegResults2026";
+import { electionShading, tplShading, type ChamberShading } from "@/lib/stateLegShading";
+import stateLegDistrictTpl from "@/data/generated/state-leg-district-tpl.json";
 import type { CountyMapEntry } from "@/components/PastElectionCountyMap";
 import type { StatewideHistoryEntry } from "@/components/StatewideVoteHistoryPanel";
 import { stateLeanTrend } from "@/lib/leanTrend";
@@ -120,6 +122,19 @@ export type HouseRow = {
   result: BallotOutcome | null;
 };
 
+/** One side of a House district's 2026 count, as the map's hover card draws it. */
+export type HouseMapSide = { name: string; party: "D" | "R" | "I"; pct: number; votes: number; incumbent: boolean };
+/** A House district on the state page's U.S. House map: its 2026 count and its District TPL (R-positive). */
+export type HouseMapEntry = {
+  tpl: number | null;
+  /** `margin`: the two sides' margin, R-positive by side (the leader over the runner-up, since an outside
+   *  runner-up takes the side its slot left empty). `third`/`lead`: an outside runner-up beside both slots. */
+  result:
+    | { kind: "count"; dem: HouseMapSide; rep: HouseMapSide; margin: number; total: number; third?: { name: string; tag: string; votes: number; pct: number }; lead?: number }
+    | { kind: "unopposed"; name: string; party: "D" | "R" | "I" }
+    | null;
+};
+
 /** The 2026 projection's shading for a chamber's districts, computed here so the map never needs the model. */
 export type CustomShading = {
   fill: Record<string, string>;
@@ -139,6 +154,9 @@ export type ChamberMapData = {
   historicalMaps: Record<string, number>;
   eras: { firstYear: number; lastYear: number | null; electionYears: number[]; source?: string }[];
   custom: CustomShading;
+  /** The 2026 count's shading and District TPL's, as the chamber pages draw them (lib/stateLegShading.ts). */
+  election: ChamberShading | null;
+  tpl: ChamberShading | null;
   /** Per-district 2026 projection, for the selected-district card. */
   projByKey: Record<string, {
     margin: number | null; rating: string | null; pD: number | null; contest: string;
@@ -240,6 +258,8 @@ export type StatePageData = {
   house: { rows: HouseRow[]; demProj: number; repProj: number; demWon: number; repWon: number; open: number };
   chambers: ChamberBlock[];
   houseRaces: ForecastedRace[];
+  /** Race id -> the U.S. House map's 2026 count and District TPL. */
+  houseMap: Record<string, HouseMapEntry>;
   housePastResults: Record<string, PastResult[]>;
   /** `${geoid}:${year}` -> that House race's past-election page. */
   housePastHrefs: Record<string, string>;
@@ -415,6 +435,14 @@ function chamberBlock(state: StateInfo, chamber: Chamber, unicameral: boolean): 
       historicalMaps: stateLegHistoricalMaps[state.abbr]?.[chamber] ?? {},
       eras: (calendar?.eras ?? []).map((e) => ({ firstYear: e.firstYear, lastYear: e.lastYear, electionYears: e.electionYears, source: e.source })),
       custom: chamberShading(s, label),
+      election: (() => {
+        const res = districtResults2026(state.abbr, chamber);
+        return res.size ? electionShading(s.roster.map((d) => ({ key: d.number, result2026: res.get(d.number), nextElection: d.nextElection ?? null })), electionYear) : null;
+      })(),
+      tpl: (() => {
+        const idx = (stateLegDistrictTpl as unknown as Record<string, Record<string, [number, number | null]>>)[`${state.abbr}_${chamber}`];
+        return idx ? tplShading(s.roster.map((d) => ({ key: d.number, tpl: idx[d.number]?.[0] ?? null, pres2024: idx[d.number]?.[1] ?? null }))) : null;
+      })(),
       projByKey,
     },
   };
@@ -434,6 +462,29 @@ function ballotCandidates(race: ForecastedRace): Pick<BallotRace, "dem" | "rep">
 }
 
 /** The race's 2026 count as winner + runner-up, held or flipped (see BallotOutcome). */
+/** A House district's 2026 count for the map card: the two slots, an outside runner-up filling an empty slot
+ *  or, beside two filled slots, its own row with the leader's lead over it. */
+function houseMapResult(raceId: string): HouseMapEntry["result"] {
+  const r = raceResult2026("house", raceId);
+  if (!r) return null;
+  const side = (c: RaceResult2026["candidates"][number]): HouseMapSide => ({ name: c.name, party: c.party, pct: c.pct, votes: c.votes, incumbent: !!c.incumbent });
+  const dem = r.candidates.find((c) => c.slot === "dem");
+  const rep = r.candidates.find((c) => c.slot === "rep");
+  const out = secondOutside(r);
+  const outside = out ? r.candidates.find((c) => c.slot == null && c.name === out.name) : undefined;
+  const d = dem ?? (rep ? outside : undefined), p = rep ?? (dem ? outside : undefined);
+  if (r.total <= 0 || !d || !p) {
+    const w = r.candidates[0];
+    return w ? { kind: "unopposed", name: w.name, party: w.party } : null;
+  }
+  const margin = ((p.votes - d.votes) / r.total) * 100;
+  const both = !!dem && !!rep;
+  return {
+    kind: "count", dem: side(d), rep: side(p), margin, total: r.total,
+    ...(both && out && outside ? { third: { name: out.name, tag: out.party === "I" ? (out.partyLabel?.[0] ?? "I") : out.party, votes: out.votes, pct: out.pct }, lead: out.lead } : {}),
+  };
+}
+
 function raceOutcome(office: RaceResult2026["office"], race: ForecastedRace): BallotOutcome | null {
   const r = raceResult2026(office, race.id);
   if (!r) return null;
@@ -807,6 +858,10 @@ export function buildStatePage(state: StateInfo): StatePageData {
     },
     chambers,
     houseRaces,
+    houseMap: Object.fromEntries(houseRaces.map((race) => {
+      const tpl = calculateDistrictTpl(race.id);
+      return [race.id, { tpl: Number.isFinite(tpl) ? tpl : null, result: houseMapResult(race.id) }];
+    })),
     housePastResults: housePast,
     housePastHrefs: stateFips ? housePastElectionHrefs(stateFips) : {},
     results: {

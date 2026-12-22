@@ -39,6 +39,13 @@ import { indexByNormalizedKey, lookupByDistrictCode, normalizeDistrictKey } from
 const OUT_ROOT = join(process.cwd(), "public", "state-leg-atlas");
 // One file per district for the TPL section, fetched when the district view opens (lib/stateLegTplPage.ts).
 const TPL_ROOT = join(process.cwd(), "public", "state-leg-tpl");
+/** "CO_house" -> district key -> [District TPL, 2024 President margin], both R-positive, one decimal. */
+const tplIndex: Record<string, Record<string, [number, number | null]>> = {};
+function tplIndexEntry(districts: AtlasDistrict[]): Record<string, [number, number | null]> {
+  const r1 = (v: number) => Math.round(v * 10) / 10;
+  const p = (d: AtlasDistrict) => d.presCurrent["2024"]?.margin;
+  return Object.fromEntries(districts.filter((d) => d.tpl != null).map((d) => [d.key, [r1(d.tpl!), p(d) != null ? r1(p(d)!) : null]]));
+}
 let tplFiles = 0, tplBytes = 0;
 const PRES_YEARS = ["2016", "2020", "2024"] as const;
 
@@ -279,6 +286,7 @@ for (const abbr of abbrs) {
   for (const chamber of chambers) {
     const slice = buildChamber(abbr, chamber);
     if (!slice) continue;
+    tplIndex[`${abbr}_${chamber}`] = tplIndexEntry(slice.districts);
     const dir = join(OUT_ROOT, chamber);
     mkdirSync(dir, { recursive: true });
     const text = JSON.stringify(slice);
@@ -289,6 +297,9 @@ for (const abbr of abbrs) {
 }
 if (unmatchedRaces2026().length) console.warn(`2026 results: ${unmatchedRaces2026().length} races matched no district: ${unmatchedRaces2026().join(", ")}`);
 writeFileSync(join(process.cwd(), "data", "generated", "special-districts.json"), JSON.stringify(specialDistricts));
+// The state page's legislature map (TPL chip) reads every chamber's District TPL from this small
+// index, imported statically, so its function never ships public/state-leg-atlas/.
+writeFileSync(join(process.cwd(), "data", "generated", "state-leg-district-tpl.json"), JSON.stringify(tplIndex));
 console.log(`wrote ${Object.keys(specialDistricts).length} special-election district links to data/generated/special-districts.json`);
 console.log(`wrote ${files} chamber slices to public/state-leg-atlas/ (${(bytes / 1e6).toFixed(1)} MB total, ${(bytes / files / 1e3).toFixed(0)} KB average)`);
 // The methodology tabs' worked example (Pennsylvania House 151), imported statically by them so their pages need

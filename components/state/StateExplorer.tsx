@@ -79,6 +79,8 @@ export default function StateExplorer({ data, electionYear }: { data: StatePageD
   ];
   const [layer, setLayerState] = useState<MapLayer | "counties">(layers[0]?.id ?? "house");
   const [year, setYear] = useState<number>(electionYear);
+  // The district layers' TPL chip: District TPL on today's lines in place of a year's results.
+  const [tplView, setTplView] = useState(false);
   const [selectedHouse, setSelectedHouse] = useState<ForecastedRace | null>(null);
   // On desktop a House district or county click on the map opens its page (hover already shows
   // the details); on a phone a tap pins that same hover card to the map, with a link to the page.
@@ -107,6 +109,7 @@ export default function StateExplorer({ data, electionYear }: { data: StatePageD
   const show = useCallback((next: MapLayer | "counties", nextYear: number = electionYear) => {
     setLayerState(next);
     setYear(nextYear);
+    setTplView(false);
     setSelectedHouse(null);
     setSelectedLegKey(null);
   }, [electionYear]);
@@ -121,6 +124,15 @@ export default function StateExplorer({ data, electionYear }: { data: StatePageD
 
   const legChamber = layer === "counties" ? null : chamberOfLayer(layer);
   const legData = legChamber ? chamberData[legChamber] : undefined;
+  // On today's lines (the count, TPL) a desktop click opens the district's page, as on the House layer;
+  // a past year's click selects the district for the result panel under the map.
+  const mapSelectLeg = (key: string | null) => {
+    const d = key && legChamber && !legPastYear && desktop ? legData?.roster.find((r) => r.number === key) : undefined;
+    if (d && legChamber && legData?.election) openPage(chamberDistrictHref(state.id, legChamber, d.number));
+    else setSelectedLegKey(key);
+  };
+  const hasLayerTpl = layer === "house" || !!legData?.tpl;
+  const layerTpl = tplView && hasLayerTpl && layer !== "counties";
   const legDistrict = legData && selectedLegKey ? legData.roster.find((d) => d.number === selectedLegKey) ?? null : null;
   const legProj = legData && selectedLegKey ? legData.projByKey[selectedLegKey] : undefined;
   // A past year's chip: the panel shows that election in the selected district, on the lines it
@@ -234,6 +246,8 @@ export default function StateExplorer({ data, electionYear }: { data: StatePageD
           layer={layer}
           year={activeYear}
           houseRaces={houseRaces}
+          houseMap={data.houseMap}
+          tpl={layerTpl}
           housePastResults={housePastResults}
           housePastHrefs={housePastHrefs}
           chambers={chamberData}
@@ -241,14 +255,14 @@ export default function StateExplorer({ data, electionYear }: { data: StatePageD
           onSelectHouse={mapSelectHouse}
           onOpenHouse={desktop ? openPage : undefined}
           selectedLegKey={selectedLegKey}
-          onSelectLeg={setSelectedLegKey}
+          onSelectLeg={mapSelectLeg}
           legPinHref={desktop ? undefined : legPinHref}
         />
         )}
         </div>
         {/* The margin key, D to R, for every map coloured by margin (the upcoming legislature map is
             coloured by seat holder, which its hover card names). */}
-        {!(layer !== "counties" && chamberOfLayer(layer) && activeYear === electionYear) && <div className="mt-1 flex justify-end"><MarginKey /></div>}
+        {!(legData && activeYear === electionYear && !layerTpl && !legData.election) && <div className="mt-1 flex justify-end"><MarginKey /></div>}
 
         {/* What the map shows, under it: the layer, then that layer's own choices. */}
         <div className="mt-3 flex flex-wrap items-center justify-center gap-x-3 gap-y-2" style={{ color: "var(--app-text-muted)" }}>
@@ -268,9 +282,16 @@ export default function StateExplorer({ data, electionYear }: { data: StatePageD
               <SlidingPills
                 bare
                 label="Year"
-                options={[{ key: String(electionYear), label: `${electionYear} projection` }, ...years.map((y) => ({ key: String(y), label: String(y) }))]}
-                value={String(activeYear)}
-                onChange={(k) => { setYear(Number(k)); setSelectedHouse(null); setSelectedLegKey(null); }}
+                options={[
+                  ...(hasLayerTpl ? [{ key: TPL_LAYER, label: "TPL" }] : []),
+                  { key: String(electionYear), label: layer === "house" || legData?.election ? String(electionYear) : `${electionYear} projection` },
+                  ...years.map((y) => ({ key: String(y), label: String(y) })),
+                ]}
+                value={layerTpl ? TPL_LAYER : String(activeYear)}
+                onChange={(k) => {
+                  if (k === TPL_LAYER) { setTplView(true); setYear(electionYear); } else { setTplView(false); setYear(Number(k)); }
+                  setSelectedHouse(null); setSelectedLegKey(null);
+                }}
               />
             )}
           </div>
@@ -342,7 +363,7 @@ export default function StateExplorer({ data, electionYear }: { data: StatePageD
             </div>
           );
         })()}
-        {legChamber && !legPastYear && legDistrict && (
+        {legChamber && !legPastYear && !legData?.election && legDistrict && (
           <div className="mt-3 pt-3" style={{ borderTop: "1px solid var(--app-border)" }}>
             <div className="flex items-start justify-between gap-4">
               <div className="min-w-0 flex-1">

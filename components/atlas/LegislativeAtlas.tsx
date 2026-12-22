@@ -12,11 +12,12 @@ import { useStaticJson } from "@/lib/useStaticJson";
 import { useRevealOnce } from "@/lib/useRevealOnce";
 import { SlidingPills } from "@/components/state/StateMotion";
 import { noCountWinner, useStateLegResults } from "@/lib/useStateLegResults";
-import { atlasSliceUrl, contest2026, projectedSeatWinners, districtSlug, districtTitle, keyFromHash, resultMargin, shortDistrictName, type AtlasChamber, type AtlasDistrict, type AtlasEra, type AtlasResult2026 } from "@/lib/stateLegAtlas";
+import { atlasSliceUrl, contest2026, projectedSeatWinners, districtSlug, districtTitle, keyFromHash, resultMargin, shortDistrictName, type AtlasChamber, type AtlasDistrict, type AtlasEra } from "@/lib/stateLegAtlas";
 import { summarizeUpcoming } from "@/lib/stateLegUpcoming";
 import { candidateSlug } from "@/lib/candidateSlug";
 import { fmtLean, getRaceColor, getIndColor, getRatingColors, LIGHT_RATING_FILLS } from "@/lib/colorScale";
 import { flipBackground, flipFill } from "@/components/FlipStripes";
+import { FLIPPED_LEGEND, electionShade, electionShading, seatParties, tplShading } from "@/lib/stateLegShading";
 import type { Chamber, StateLegDistrict } from "@/data/stateLegDistricts";
 import type { ChamberMapInfo } from "@/data/stateLegMapInfo";
 import type { StateLegCalendar } from "@/data/stateLegCalendar";
@@ -115,29 +116,6 @@ function projectedFlip(d: AtlasDistrict): { from: "D" | "R" | "I"; to: "D" | "R"
   return to && to !== from ? { from, to } : null;
 }
 const FLIP_LEGEND = { label: "Projected flip", bg: flipBackground("#6e7781") };
-const FLIPPED_LEGEND = { label: "Flipped", bg: flipBackground("#6e7781") };
-
-/** The parties holding a district's seats after the count, one entry per seat (D, then I, then R). */
-function seatParties(res: AtlasResult2026): ("D" | "R" | "I")[] {
-  return [...Array(res.winners.D).fill("D"), ...Array(res.winners.I).fill("I"), ...Array(res.winners.R).fill("R")];
-}
-
-/**
- * How a district reads in the 2026 results view. A Democrat against a Republican is shaded by the
- * margin; a seat with one major party, an independent winner or no printed count takes the winner's
- * solid colour; a multi-member district that split is purple. `score` orders the seat strip D to R.
- */
-function electionShade(res: AtlasResult2026 | undefined): { fill: string; darkText: boolean; score: number; kind: "margin" | "solid" | "split" | "none" } {
-  if (!res) return { fill: NO_DATA, darkText: true, score: NaN, kind: "none" };
-  const parties = [...new Set(seatParties(res))];
-  if (parties.length === 0) return { fill: NO_DATA, darkText: true, score: NaN, kind: "none" };
-  if (parties.length > 1) return { fill: SPLIT_FILL, darkText: false, score: 0, kind: "split" };
-  const p = parties[0];
-  const m = res.margin;
-  // The margin colours the seat only when it names the party that won it.
-  if (p !== "I" && m != null && res.dem > 0 && res.rep > 0 && (m > 0 ? "R" : "D") === p) return { fill: getRaceColor(m), darkText: Math.abs(m) < 10, score: m, kind: "margin" };
-  return { fill: PARTY_FILL[p], darkText: false, score: p === "D" ? -200 : p === "R" ? 200 : 0, kind: "solid" };
-}
 
 /** The box grid's hover card for one district under the current color mode. */
 function boxTip(d: AtlasDistrict, mode: ColorMode, year: number | null, electionYear: number): BoxTip {
@@ -649,52 +627,8 @@ export default function LegislativeAtlas({
     return s ? { D: s.dem, R: s.rep, I: s.oth, O: 0, none: s.none } : null;
   }, [mode, districts, data]);
   const customShading = useMemo(() => {
-    if (mode === "election") {
-      const fill: Record<string, string> = {};
-      const tip: Record<string, { label: string; value: string; color?: string; party?: string }[]> = {};
-      const flipColors: string[] = [];
-      // The margin sits top right of the hover card, as on the other result cards.
-      const headline: Record<string, { value: string; color?: string }> = {};
-      for (const d of districts) {
-        const res = d.result2026;
-        if (!res) { tip[d.key] = [{ label: "Not on the ballot", value: d.nextElection ? `next ${d.nextElection}` : "" }]; continue; }
-        const sh = electionShade(res);
-        const lines: { label: string; value: string; color?: string; party?: string }[] = [];
-        // The leading candidates, up to four, then the margin or the seats.
-        for (const r of res.races) for (const c of r.candidates.slice(0, Math.max(2, r.seats + 1))) {
-          if (lines.length >= 4) break;
-          lines.push({ label: `${c.name}${c.winner ? " ✓" : ""}`, value: c.pct != null ? `${c.pct.toFixed(1)}%` : c.party === "O" ? "I" : c.party, color: PARTY_TEXT[c.party], party: c.pct != null ? c.party : undefined });
-        }
-        if (sh.kind === "split") lines.push({ label: "Seats", value: `${res.winners.D} D · ${res.winners.R} R${res.winners.I ? ` · ${res.winners.I} I` : ""}` });
-        else if (res.margin != null && res.dem > 0 && res.rep > 0) headline[d.key] = { value: fmtMargin(res.margin), color: res.margin === 0 ? undefined : marginColor(res.margin) };
-        else if (res.total <= 0) lines.push({ label: "No count printed", value: "" });
-        const counted = res.races.length === 1 ? res.races[0].counted : null;
-        if (counted != null && counted > 0 && counted < 0.995) lines.push({ label: "Counted", value: `about ${Math.round(counted * 100)}%` });
-        if (!res.called) lines.push({ label: "Not yet called", value: "" });
-        if (sh.kind !== "none") fill[d.key] = sh.fill;
-        if (res.flip && fill[d.key]) {
-          flipColors.push(fill[d.key]);
-          fill[d.key] = flipFill(fill[d.key]);
-        }
-        tip[d.key] = lines;
-      }
-      const legend = [...["Safe D", "Likely D", "Lean D", "Tilt D", "Tilt R", "Lean R", "Likely R", "Safe R"].map((label) => ({ label, bg: getRatingColors(label).bg })), FLIPPED_LEGEND];
-      return { fill, tip, legend, flipColors, headline, hideLastElected: true, note: `${electionYear} results as counted: shaded by the winner's (or leader's) margin; solid party colour = one major party on the ballot or no count printed; stripes = the seat changed hands.` };
-    }
-    if (mode === "tpl") {
-      const fill: Record<string, string> = {};
-      const tip: Record<string, { label: string; value: string; color?: string; party?: string }[]> = {};
-      const headline: Record<string, { value: string; color?: string }> = {};
-      for (const d of districts) {
-        if (d.tpl == null) { tip[d.key] = [{ label: "No TPL for this district", value: "" }]; continue; }
-        fill[d.key] = getRaceColor(d.tpl);
-        headline[d.key] = { value: fmtLean(d.tpl), color: marginColor(d.tpl) };
-        const p = d.presCurrent["2024"]?.margin;
-        tip[d.key] = [{ label: "District TPL", value: fmtLean(d.tpl), color: marginColor(d.tpl) }, ...(p != null ? [{ label: "2024 President", value: fmtMargin(p), color: marginColor(p) }] : [])];
-      }
-      const legend = ["Safe D", "Likely D", "Lean D", "Tilt D", "Tilt R", "Lean R", "Likely R", "Safe R"].map((label) => ({ label, bg: getRatingColors(label).bg }));
-      return { fill, tip, legend, flipColors: [], headline, note: "District TPL: each district's partisan baseline from every race 2016–2026 on today's lines, with the national environment, incumbency and money taken out." };
-    }
+    if (mode === "election") return electionShading(districts, electionYear);
+    if (mode === "tpl") return tplShading(districts.map((d) => ({ key: d.key, tpl: d.tpl, pres2024: d.presCurrent["2024"]?.margin ?? null })));
     if (mode !== "projection") return null;
     const fill: Record<string, string> = {};
     const tip: Record<string, { label: string; value: string; color?: string; party?: string }[]> = {};

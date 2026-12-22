@@ -4,7 +4,7 @@ import { useMemo } from "react";
 import type { PastResult } from "@/data/forecastData";
 import type { Chamber } from "@/data/stateLegDistricts";
 import type { ForecastedRace } from "@/lib/forecast";
-import type { ChamberMapData } from "@/lib/statePage";
+import type { ChamberMapData, HouseMapEntry } from "@/lib/statePage";
 import { useStateLegResults } from "@/lib/useStateLegResults";
 import StateDistrictMap from "@/components/StateDistrictMap";
 import HousePastMap from "@/components/HousePastMap";
@@ -29,8 +29,9 @@ export function layerYears(layer: MapLayer, housePastResults: Record<string, Pas
 
 /**
  * The ballot section's one map. Three layers (U.S. House and the two chambers) and one year
- * control: the election-year chip is the projection, any other chip is that year's results on
- * the lines it ran on. The parent owns layer, year and selection so the ballot rows and the
+ * control: the election-year chip is that year's count (a chamber with none on file keeps the
+ * projection) and TPL is District TPL, both on today's lines. Any other chip is that year's
+ * results on the lines it ran on. The parent owns layer, year and selection so the ballot rows and the
  * results cards can drive the map too.
  */
 export default function StateLayerMap({
@@ -41,6 +42,8 @@ export default function StateLayerMap({
   layer,
   year,
   houseRaces,
+  houseMap,
+  tpl = false,
   housePastResults,
   housePastHrefs,
   chambers,
@@ -58,6 +61,10 @@ export default function StateLayerMap({
   layer: MapLayer;
   year: number;
   houseRaces: ForecastedRace[];
+  /** Race id -> the 2026 count and District TPL the U.S. House map draws. */
+  houseMap: Record<string, HouseMapEntry>;
+  /** The layer shows District TPL instead of a year's results. */
+  tpl?: boolean;
   housePastResults: Record<string, PastResult[]>;
   housePastHrefs: Record<string, string>;
   chambers: Partial<Record<Chamber, ChamberMapData>>;
@@ -72,7 +79,7 @@ export default function StateLayerMap({
 }) {
   const chamber = chamberOfLayer(layer);
   const data = chamber ? chambers[chamber] : undefined;
-  const isPast = year !== electionYear;
+  const isPast = !tpl && year !== electionYear;
   const { data: resultsData, loading: resultsLoading } = useStateLegResults(stateAbbr, !!chamber && isPast);
 
   const chamberResults = chamber && isPast ? resultsData?.[String(year)]?.[chamber] ?? null : null;
@@ -105,7 +112,8 @@ export default function StateLayerMap({
         resultsSource={chamberResults?.source ?? null}
         resultsLoading={resultsLoading}
         viewMode={isPast ? "results" : "seats"}
-        custom={isPast ? null : data.custom}
+        // The election year draws the count (the projection before one is on file); TPL its own shading.
+        custom={isPast ? null : tpl ? data.tpl : data.election ?? data.custom}
         upcomingYear={electionYear}
         selectedKey={selectedLegKey}
         onSelect={onSelectLeg}
@@ -116,10 +124,12 @@ export default function StateLayerMap({
     );
   }
 
-  if (!isPast) {
+  if (tpl || !isPast) {
     return (
       <StateDistrictMap
         houseRaces={houseRaces}
+        cards={houseMap}
+        mode={tpl ? "tpl" : "results"}
         stateAbbr={stateAbbr}
         stateName={stateName}
         selected={selectedHouse}
