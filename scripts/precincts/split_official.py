@@ -2720,7 +2720,7 @@ OR_PARTY = {"D": "DEMOCRAT", "R": "REPUBLICAN", "L": "LIBERTARIAN", "C": "CONSTI
             "I": "INDEPENDENT", "WF": "WORKING FAMILIES", "NAV": "NONAFFILIATED", "AE": "AMERICANS ELECT"}
 
 
-def oregon_by_county(year: int) -> None:
+def oregon_by_county(year: int, save: bool = True):
     """Secretary of State official abstract of votes (sos.oregon.gov; State Archives records 6873690 for 2012,
     6873735 for 2014) → raw/official/or/{year}.pdf, read with pdftotext -layout. Under a "State Senator" /
     "State Representative" heading, blocks "12th District": a line of surnames ("**Krieger" = elected; "Misc"
@@ -2784,11 +2784,14 @@ def oregon_by_county(year: int) -> None:
                 sur = sur[:-1]
             sur = sur + ["MISC"]
     df = pd.DataFrame(rows, columns=COLS).groupby(COLS[:-1], as_index=False)["votes"].sum()
-    print("OR", year, len(df), df.groupby("office")["votes"].sum().to_dict(), "districts", df.groupby("office")["district"].nunique().to_dict(), "counties", df["county"].nunique())
-    write("OR", year, df, variant="official")
+    if save:
+        print("OR", year, len(df), df.groupby("office")["votes"].sum().to_dict(), "districts", df.groupby("office")["district"].nunique().to_dict(), "counties", df["county"].nunique())
+    if save:
+        write("OR", year, df, variant="official")
+    return df
 
 
-def new_york_by_county(year: int) -> None:
+def new_york_by_county(year: int, save: bool = True):
     """State Board of Elections certified returns by county (elections.ny.gov): 2012 senate.pdf / assembly.pdf
     (read with pdftotext -layout), 2014 senate.xlsx / assembly.xlsx → raw/official/ny/{year}/. Per district: a
     line of first names, a line "County  surname … Blank Void Scattering Subtotal Total", a line of party
@@ -2867,8 +2870,11 @@ def new_york_by_county(year: int) -> None:
                 rows.append((fp, cn.upper(), "COUNTY FLOATING", office, dist, nm, main.get(nm, pty), False, "TOTAL", v))
             rows.append((fp, cn.upper(), "COUNTY FLOATING", office, dist, "WRITE-IN", "", True, "TOTAL", vals[n + 2]))
     df = pd.DataFrame(rows, columns=COLS).groupby(COLS[:-1], as_index=False)["votes"].sum()
-    print("NY", year, len(df), df.groupby("office")["votes"].sum().to_dict(), "districts", df.groupby("office")["district"].nunique().to_dict(), "counties", df["county"].nunique())
-    write("NY", year, df, variant="official")
+    if save:
+        print("NY", year, len(df), df.groupby("office")["votes"].sum().to_dict(), "districts", df.groupby("office")["district"].nunique().to_dict(), "counties", df["county"].nunique())
+    if save:
+        write("NY", year, df, variant="official")
+    return df
 
 
 def colorado(year: int) -> None:

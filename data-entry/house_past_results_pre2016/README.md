@@ -31,3 +31,6 @@ Update 2026-12-07 (Project 2012): these rows are now merged into data-entry/hous
 scripts/project2012/merge-statewide-totals.py, which respells names to the site's, stores the three Louisiana
 runoffs and corrects 37 incumbent flags. This file stays as the untouched MIT-derived source; the backtest
 still reads it.
+
+Update 2026-12-21: the MIT totals for New York, Massachusetts, Maine, Hawaii and Wyoming include blank and void ballots. Both years' totals and
+percentages for those five states were corrected here and in the main file by scripts/project2012/fix-house-blank-ballots.py.

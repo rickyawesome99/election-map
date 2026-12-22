@@ -41,7 +41,6 @@ import { getChamberMargins, legislatureRowPool, unopposedPresPool, type NotUpMod
 import type { ChamberMarginYear } from "@/lib/stateLegChamberMargin";
 import { tplInputs2026, TPL_2026, type Tpl2026Race } from "@/lib/tpl2026Inputs";
 import { districtBallot, type DistrictBallotEntry } from "@/lib/districtBallot";
-import { statewideByCdEstimatedPct } from "@/data/statewideByCdEstimated";
 import { laHouseNovemberPartyVote, type LaNovemberPartyVote } from "@/data/laHouseNovemberPartyVote";
 import { rcvPartyVote, type RcvPartyVote } from "@/data/rcvPartyVote";
 import { countyHousePieces, houseSeatInfo } from "@/lib/houseRaceInfo";
@@ -2637,32 +2636,6 @@ function houseMaxValidYear(district: string | undefined, year: number): number {
   return later.length > 0 ? Math.min(...later) : Number.POSITIVE_INFINITY;
 }
 
-/** Before this year there are no precinct results, so a district's own vote comes from the site's statewide-by-district rows. */
-export const WAR_DISTRICT_BALLOT_FIRST_YEAR = 2016;
-/** A 2012–2015 statewide-by-district row estimated from county returns for more than this share of the district is left out. */
-export const WAR_DISTRICT_ESTIMATED_MAX_PCT = 25;
-// 2012 and 2014 (Project 2012). No precinct file reaches these years, so the district's own vote is
-// read from the site's results by congressional district on that year's lines (published figures,
-// data-entry/statewide_by_cd_2012_2015): President, Senate and governor, each at its office weight,
-// Senate and governor with the state race's incumbency and money removed as above. There is no
-// legislature figure, so the weight rule does the rest unchanged: a presidential year is whole, a
-// midterm district is at most (S + G) ÷ L of the way to its own vote and otherwise on the modelled
-// baseline. The precinct checks do not apply (nothing is summed from precincts).
-function districtOwnYearFromSite(districtId: string, year: number, stateStrip: (type: "S" | "G") => number | undefined): OwnYearGeneric {
-  const none: OwnYearGeneric = { margin: null, weight: 0, offices: [], houseFilled: 0, houseDropped: 0 };
-  const rows = (houseStatewideResults[districtId.padStart(4, "0")] ?? []).filter((e) => e.year === year);
-  const W = raceTypeWeightsFor(year);
-  const parts: [string, number][] = [];
-  for (const [t, label] of [["P", "President"], ["S", "Senate"], ["G", "Governor"]] as const) {
-    const e = rows.find((x) => x.race === label);
-    if (!e || (statewideByCdEstimatedPct[`${year}|${label}|${parseInt(districtId, 10)}`] ?? 0) > WAR_DISTRICT_ESTIMATED_MAX_PCT) continue;
-    const strip = t === "P" ? 0 : stateStrip(t);
-    if (strip != null) parts.push([t, e.repPct - e.demPct + strip]);
-  }
-  const weightSum = parts.reduce((sum, [t]) => sum + (W[t] ?? 0), 0);
-  if (weightSum <= 0) return none;
-  return { margin: parts.reduce((sum, [t, v]) => sum + (W[t] ?? 0) * v, 0) / weightSum, weight: Math.min(1, weightSum / W.L), offices: parts.map(([t]) => t), houseFilled: 0, houseDropped: 0 };
-}
 function stateOwnYearGeneric(stateAbbr: string, stateRaces: ComputedRace[], year: number, exclude: ComputedRace, leanPlusE: number): OwnYearGeneric {
   // A row's margin with incumbency and money removed and the environment left in.
   const own = (r: ComputedRace) => r.adjustedMargin! + (r.incumbencyPts ?? 0) + (r.FF_pts ?? 0);
@@ -2847,10 +2820,10 @@ function buildWarPending(): WarPending[] {
       // The district's own vote that year without the House race, on the lines it was run on.
       const leanCore = calc.tpl + trend + shift + beta * (fit.E[r.year] ?? 0);
       const districtNumber = parseInt(r.race.split("-").pop() ?? "", 10);
-      const sitePres = nearestPresidentialLean(calc.stateAbbr, r.district, r.year, houseMinValidYear(r.district, r.year), houseMaxValidYear(r.district, r.year));
+      // A race before 2016 is checked against the 2012 presidential vote: FL, NC and VA voted on redrawn lines in 2016.
+      const sitePres = nearestPresidentialLean(calc.stateAbbr, r.district, r.year, houseMinValidYear(r.district, r.year), r.year < 2016 ? 2016 : houseMaxValidYear(r.district, r.year));
       const strip = (t: "S" | "G") => stateStrips.get(`${calc.stateAbbr}|${r.year}|${t}`);
-      const own = r.year < WAR_DISTRICT_BALLOT_FIRST_YEAR ? districtOwnYearFromSite(districtId, r.year, strip)
-        : districtOwnYearGeneric(Number.isFinite(districtNumber) ? districtBallot("run", r.year, calc.stateAbbr, districtNumber) : null, r.year, r.rawMargin, sitePres, strip);
+      const own = districtOwnYearGeneric(Number.isFinite(districtNumber) ? districtBallot("run", r.year, calc.stateAbbr, districtNumber) : null, r.year, r.rawMargin, sitePres, strip);
       const ownBase = (own.margin == null ? leanCore : own.weight * own.margin + (1 - own.weight) * leanCore) + incPts;
       const ownNote = own.margin == null ? undefined
         : own.weight < 1 ? `vs the district's ${r.year} vote (${Math.round(own.weight * 100)}%) and its lean (${Math.round((1 - own.weight) * 100)}%)`

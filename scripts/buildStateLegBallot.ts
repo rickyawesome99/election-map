@@ -22,7 +22,7 @@
 //   L         The seat's own race as summed from precincts: [margin, total, D, R]. Not part of the
 //             baseline: it is the check that these precincts really are the seat (against the
 //             certified result) and the key that matches a precinct seat code to the site's seat.
-//   pres      The 2016 / 2020 / 2024 presidential vote on the same precincts: the second check,
+//   pres      The 2012 / 2016 / 2020 / 2024 presidential vote on the same precincts: the second check,
 //             against the site's presidential result on that map.
 //
 // A seat is CONTESTED when both major parties have at least CONTESTED_MIN_SHARE of its two-party
@@ -36,8 +36,8 @@ import { join } from "node:path";
 export const CONTESTED_MIN_SHARE = 0.05;
 export const LEG_MIN_CONTESTED = 3;
 export const LEG_MIN_MATCHED = 0.6;
-const YEARS = [2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026];
-const PRES_REFERENCE: Record<number, number[]> = { 2016: [2016], 2017: [2016], 2018: [2016, 2020], 2019: [2020], 2020: [2020], 2021: [2020], 2022: [2020, 2024], 2023: [2024], 2024: [2024], 2025: [2024], 2026: [2024] };
+const YEARS = [2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026];
+const PRES_REFERENCE: Record<number, number[]> = { 2012: [2012], 2013: [2012], 2014: [2012, 2016], 2015: [2016], 2016: [2016], 2017: [2016], 2018: [2016, 2020], 2019: [2020], 2020: [2020], 2021: [2020], 2022: [2020, 2024], 2023: [2024], 2024: [2024], 2025: [2024], 2026: [2024] };
 const CHAMBERS = { house: "SLDL", senate: "SLDU" } as const;
 
 type Triple = [number, number, number];
@@ -104,7 +104,7 @@ function build(st: string, year: number, office: string, other: string | null): 
     for (let i = 0; i < n; i += 1) if (labels[i] && rows[i]) bump(sums, labels[i]!, triple(rows[i]));
     for (const [k, t] of sums) if (total(t) > 0) entry(k).L = [round(margin(t)), total(t), t[0], t[1]];
   }
-  for (const presYear of [2016, 2020, 2024]) {
+  for (const presYear of [2012, 2016, 2020, 2024]) {
     const rows = load(st, presYear)?.offices.PRES;
     if (!rows || rows.length !== n) continue;
     const sums = new Map<string, Triple>();

@@ -26,6 +26,22 @@ export interface MethodologyChange {
 
 export const METHODOLOGY_CHANGELOG: MethodologyChange[] = [
   {
+    date: "2026-12-21",
+    models: ["state-tpl", "district-tpl", "county-tpl", "war"],
+    kind: "data",
+    title: "U.S. House totals of 2012 and 2014 no longer count blank ballots in New York, Massachusetts, Maine, Hawaii and Wyoming",
+    detail: "The MIT Election Lab file behind the 2012 and 2014 House results counts blank and void ballots in these five states' totals, which shrank every margin. All 82 district-years now use votes cast for candidates, write-ins included, as 2016 on already does: New York from the State Board of Elections returns (Total less Blank and Void), Massachusetts from the state canvass, Maine from the Secretary of State's town tabulations, Hawaii from the Office of Elections media file, Wyoming from the county workbooks. No candidate's votes change. New York's 2014 county rows and Honolulu's 2012 row, which carried the blanks as other votes, are corrected too. scripts/project2012/fix-house-blank-ballots.py.",
+    effect: "NY-15 2012 goes from D+83.0 to D+94.4 and, with the Republican under 3%, now counts as uncontested, so it is not scored. TPL moves at most 0.01 points for a state, 0.06 for a district and 0.01 for a county. 48 WAR rows move over a point and 3 over 5 (largest: Charles Rangel 2012, -12.8 to -3.7), all in New York and Massachusetts; Maine, Hawaii and Wyoming add six more, none over 1.5 (HI-02 2012 D+58.3 to D+61.1). 2012 House races wholly on their own district's vote: 357 of 382 to 366 of 381, as those districts now pass the check against the certified margin.",
+  },
+  {
+    date: "2026-12-21",
+    models: ["war"],
+    kind: "change",
+    title: "WAR for 2012–2015 reads precinct results, like every later year",
+    detail: "User request, now that the 2012–2015 precinct files are complete. A House or legislative race of those years is graded against its own district's vote summed from precincts on that year's lines, legislature and U.S. House included, with the same office weights and the same checks as 2016 on. This replaces the published by-district figures, which had no legislature figure for House races and no other-chamber figure for legislative ones. A district that fails a check goes to the modelled baseline, as in later years; keeping the published figures as a fallback was tested and scored the same. House races before 2016 are checked against the 2012 presidential vote, because FL, NC and VA voted on redrawn lines in 2016. scripts/buildDistrictBallot.ts and scripts/buildStateLegBallot.ts now start in 2012; districtOwnYearFromSite and data/statewideByCdEstimated.ts are gone.",
+    effect: "2014 races wholly on their own vote: House 0 → 269 of 352, legislature 65 → 2,323 of 2,755. 2012 loses a few to the checks: House 382 → 357 of 382, legislature 2,473 → 2,372 of 2,999. Median WAR move: House 0.2 (2012) and 0.8 (2014), legislature 0.7 and 2.0; 1,193 legislative and 39 House rows of 2014 move over 5 points. No Expected value from 2016 on moves, and no TPL. Same seat with neither candidate repeating (lower is better): House 0.23 → 0.23, legislature 0.30 → 0.28. A candidate's score against their next race: House 0.56 → 0.52, legislature 0.62 → 0.58.",
+  },
+  {
     date: "2026-12-21", models: ["state-tpl"], kind: "data",
     title: "Election Day special elections count in a chamber's raw and adjusted vote",
     detail: "User rule: a legislative election held on Election Day with the regular races counts toward the chamber's raw vote margin, special or not. 39 of the November specials with a chamber election on file were already in the district results; the seven with votes that were not are added (North Dakota 2024: House 9, 15, 23 and Senate 9, 15; Texas House 56, 2024; Nebraska 31, 2022; scripts/add-state-leg-same-day-specials.py). Specials on other dates stay out, and a seat filled with no vote held adds nothing.",

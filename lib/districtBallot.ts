@@ -22,7 +22,7 @@ export interface DistrictBallotEntry {
   /** Share of the district's turnout sitting in contested legislative seats. */
   legContested?: number;
   chambers?: number;
-  /** The 2016 / 2020 / 2024 presidential vote summed on these lines, by year. */
+  /** The 2012 / 2016 / 2020 / 2024 presidential vote summed on these lines, by year. */
   pres?: Record<string, BallotOffice>;
 }
 type Lines = Record<string, Record<string, Record<string, DistrictBallotEntry>>>;

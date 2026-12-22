@@ -189,6 +189,7 @@ Corrections these produced (all in the builder, with the reason beside each):
 Reference rows corrected in `house_past_results.csv` (and the pre-2016 file):
 - IN-03 2014: Stutzman 102,889, not 97,892. The state's county returns and its own total agree; the old figure gave the Libertarian an impossible share in Allen County.
 - CT-02 2012: total 299,960, not 298,960.
+- New York, Massachusetts, Maine, Hawaii and Wyoming, 2012 and 2014, all 82 district-years (2026-12-21): the MIT totals counted blank and void ballots; `scripts/project2012/fix-house-blank-ballots.py --write` replaces them with votes for candidates and corrects New York's 2014 county rows and Honolulu's 2012 row for HI-01. Run it again after the county builder or the totals merge, then `node data-entry/build.js` and `python3 scripts/generate-county-house-data.py`.
 - MS-03 2012: Luke Pannell was the Reform nominee; tagged (I), not (R), so the race is not read as two Republicans.
 
 Conventions:
@@ -341,7 +342,11 @@ State TPL median 0.09, largest 0.27. District TPL median 0.15, largest 0.63. Cou
 
 Floors: `WAR_FIRST_YEAR` (lib/tplCompute.ts), `LEG_WAR_FIRST_YEAR` (lib/stateLegWar.ts), `CANDIDATE_INDEX_FIRST_YEAR` (lib/stateLegCandidateIndex.ts) are 2012. Each reads an environment variable of the same name; `=2016` restores the old tables.
 
-### Baselines without precincts
+### Superseded 2026-12-21: 2012–2015 now use precincts
+
+House and legislative WAR for 2012–2015 use the same precinct baseline and checks as 2016 on (`scripts/buildDistrictBallot.ts` and `scripts/buildStateLegBallot.ts` start in 2012). The table below is the method used from 2026-12-08 to 2026-12-21. Of its data, only the 2012 presidential figures are still read (`stateLegBallot2012` P2012, `stateLegPres2012ByEra`); `data/statewideByCdEstimated.ts`, its script and `districtOwnYearFromSite` were removed. After a precinct file for these years changes: `npm run district-ballot`, `npm run state-leg-ballot`, then the run order below.
+
+### Baselines without precincts (old method)
 
 | Table | 2012–2015 baseline | Data |
 |---|---|---|
@@ -389,9 +394,8 @@ Floors: `WAR_FIRST_YEAR` (lib/tplCompute.ts), `LEG_WAR_FIRST_YEAR` (lib/stateLeg
 ## Precinct results for 2012–2015 (started 2026-12-08)
 
 Scope set by the user: 2012 president first, then any other 2012–2015 race whose precinct data is readily
-available. Everything is placed on the 2024 precinct layer like the later years. No model reads these years:
-`scripts/buildStateLegBallot.ts` and `scripts/buildDistrictBallot.ts` keep their own 2016+ year lists, so
-legislative WAR for 2012–2015 still uses the Daily Kos figures.
+available. Everything is placed on the 2024 precinct layer like the later years. House and legislative WAR read
+these years since 2026-12-21.
 
 | Source | What | Command |
 |---|---|---|
@@ -471,8 +475,7 @@ Run order:
    (contest × county × district) and `precinct_county_totals.csv` (contest × county). Needs the raw archive files.
 2. `python3 scripts/project2012/convert-statewide-state-files.py` → `data-entry/statewide/raw/state_files/` for
    Missouri 2012/2014 and Kansas 2014 (from the OpenElections precinct files; gitignored like the rest of `raw/`).
-3. `python3 scripts/project2012/build-statewide-by-cd.py --report | --write`, `node data-entry/build.js`,
-   `python3 scripts/project2012/build-statewide-by-cd-estimated.py`.
+3. `python3 scripts/project2012/build-statewide-by-cd.py --report | --write`, `node data-entry/build.js`.
 4. `python3 scripts/project2012/build-statewide-2012-2015.py --write`, then `build-statewide-districts-2012-2015.py --write`.
 5. The WAR chain of Phase 8 ("Run order after a change").
 

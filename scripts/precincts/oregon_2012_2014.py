@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Oregon president and U.S. House 2012, governor and U.S. Senate 2014, by precinct → {year}/OR.official.parquet (those offices replaced).
+"""Oregon president, U.S. House and legislature 2012, governor, U.S. Senate, U.S. House and legislature 2014, by precinct → {year}/OR.official.parquet (those offices replaced).
 
   python3 scripts/precincts/oregon_2012_2014.py 2012|2014
 
@@ -10,6 +10,7 @@ sheets read by eye). The other contests: a precinct of OpenElections' transcript
 together (`trace`). The rest of each county's certified total goes on a COUNTY FLOATING line.
 """
 import collections
+import difflib
 import glob
 import json
 import os
@@ -23,7 +24,7 @@ import build_results_medsl as B
 import new_york_2012_2014 as N
 from canvass_table import free, solve
 from doc_rows import rows
-from split_official import COLS, county_fips
+from split_official import COLS, county_fips, oregon_by_county
 
 Y = int(sys.argv[1])
 RAW = "data-entry/precincts/raw/"
@@ -36,11 +37,22 @@ SCANS = json.loads((Path(__file__).parent / "or_2012_scans.json").read_text())
 
 
 # sheets compared with the transcription by eye, precinct by precinct (Clackamas: 401-520 of each contest); where a figure differs the sheet's stands
-EYE = {(2012, "USH"): {"coos", "wheeler", "yamhill"}, (2014, "GOV"): {"clackamas", "clatsop", "wheeler", "klamath", "lane", "union", "polk"}, (2014, "USS"): {"clackamas", "clatsop", "polk", "wheeler", "lake", "jackson", "yamhill"}}
+EYE = {(2012, "USH"): {"coos", "wheeler", "yamhill"}, (2014, "GOV"): {"clackamas", "clatsop", "wheeler", "klamath", "lane", "union", "polk", "grant"}, (2014, "USS"): {"clackamas", "clatsop", "polk", "wheeler", "lake", "jackson", "yamhill", "grant"}}
 SHEET = {(2014, "GOV", "klamath", "DEM"): {43: 160}, (2014, "USS", "jackson", "DEM"): {115: 342}, (2014, "USS", "jackson", "REP"): {115: 285},
          # Yamhill: the transcription adds Jason Conger's and Gordon Smith's write-ins to Monica Wehby
          (2014, "USS", "yamhill", "REP"): dict(zip((1, 2, 3, 4, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 26, 27, 28),
                                                    (880, 1081, 1378, 978, 542, 1149, 723, 1003, 1055, 583, 575, 461, 572, 1169, 632, 741, 722, 679, 536, 136, 341)))}
+
+
+# by_district: figures corrected from the clerk's sheet, and contests compared with it by eye
+FIX = {(2014, "SLDU", "jackson", "3", "REP"): {73: 718}, (2014, "SLDU", "jackson", "3", "PAC"): {73: 26},  # amended abstract of 2014-12-04; transcribed as 7174
+       (2014, "USH", "crook", "2", "REP"): {9: 107},  # the sheet prints "1"; the state certified 106 more votes than the sheet adds up to
+       (2014, "USH", "jackson", "2", "REP"): {94: 1139}, (2014, "SLDL", "linn", "11", "REP"): {73: 418}, (2012, "SLDU", "jackson", "1", "REP"): {109: 503}, (2012, "SLDU", "jackson", "1", "DEM"): {109: 216},
+       (2012, "SLDU", "coos", "1", "REP"): {18: 179}, (2012, "SLDU", "coos", "1", "DEM"): {18: 82}, (2012, "SLDL", "coos", "1", "REP"): {18: 192}, (2012, "SLDL", "coos", "1", "DEM"): {18: 75}}
+EYE2 = {(2014, "USH", "clatsop", "1"), (2014, "SLDU", "clatsop", "16"), (2014, "SLDL", "clatsop", "32"), (2014, "USH", "multnomah", "3"), (2014, "USH", "polk", "5"),
+        (2014, "SLDU", "polk", "10"), (2014, "SLDL", "douglas", "2"), (2014, "USH", "deschutes", "2"), (2014, "USH", "clackamas", "5"), (2014, "SLDU", "clackamas", "20"), (2014, "SLDL", "clackamas", "51"),
+        (2012, "SLDL", "clackamas", "39"), (2012, "SLDL", "wheeler", "59"), (2014, "SLDL", "wheeler", "59"), (2014, "SLDL", "lake", "60"), (2014, "USH", "grant", "2"), (2014, "SLDL", "grant", "60"),
+        (2012, "SLDU", "coos", "1"), (2012, "SLDL", "coos", "1"), (2012, "SLDU", "jackson", "1"), (2014, "USH", "jackson", "2"), (2014, "USH", "wasco", "2"), (2014, "SLDU", "hoodriver", "26"), (2014, "SLDU", "tillamook", "16")}
 
 
 def number(c, name):
@@ -48,8 +60,10 @@ def number(c, name):
     return int(n[-1 if c in LAST else 0]) if n else None
 
 
-def read(f, ocr):
+def read(f, ocr, leg=False):
     j = f"{O}{ocr}/{os.path.basename(f)}.jsonl"
+    if leg:  # the House and legislature pages, enlarged in parts
+        return [(f"leg {r[0]}", *r[1:]) for r in N.ocr_rows(j[:-5] + "leg")] if os.path.exists(j[:-5] + "leg") else []
     if os.path.exists(j):
         R = N.ocr_rows(j)
         for d in ("200", "420", "tiles"):  # the same pages read at other resolutions, or enlarged in parts: cells one read loses, another often has
@@ -169,8 +183,177 @@ def whole(o, f, g, site):
     return any(off == o and c == f for off, _, c in site)
 
 
+def surname(n):
+    if "," in str(n) and not re.search(r",\s*(JR|SR|II|III)\b", str(n).upper()):  # "WALDEN, GREG"
+        n = str(n).split(",")[0]
+    n = re.sub(r"\(.*?\)|[^A-Z\- ]", "", re.sub(r"\(.*?\)", "", str(n).upper()))
+    w = [x for x in n.split() if x not in ("JR", "SR", "II", "III")]
+    return w[-1] if w else ""
+
+
+def close(a, b):
+    return a == b or difflib.SequenceMatcher(None, a, b).ratio() >= .75
+
+
+def heading(l):
+    """the contest a line names: "State Representative, 9th District", "HOUSE DISTRICT 05", "Representative in Congress, 2nd District\""""
+    u = re.sub(r"\b[IL]ST\b", "1ST", l.upper())
+    if not re.search(r"REPRES|SENAT|CONGRES|HOUSE DIST", u) or re.search(r"JUDGE|TRANSIT", u):
+        return None
+    m = re.search(r"\b(\d{1,2}) ?(?:ST|ND|RD|TH|[A-Z]T[HR])\b", u) or re.search(r"DISTR?\w*\.? *0*(\d{1,2})\b", u)
+    if not m:
+        return None
+    return ("USH" if re.search(r"\bU\.?[S5]\b|CONGRES|UNITED", u) else "SLDU" if "SENAT" in u else "SLDL"), str(int(m[1]))
+
+
+def pages_of(R):
+    """(office, district) -> pages: where it is named, and the next page, where its table may run on"""
+    at, last = collections.defaultdict(set), None
+    byp = {}
+    for r in R:
+        byp.setdefault(r[0], []).append(heading(r[1]))
+    for p, h in byp.items():
+        h = [x for x in h if x]
+        for x in h + ([last] if last else []):
+            at[x].add(p)
+        last = h[-1] if h else last
+    return at
+
+
+def report(R, o, dist, names):
+    """a precinct report ("0001 01", then each contest with a line a candidate) that the transcription left out: precinct -> {candidate: votes}"""
+    P, p, on = {}, None, False
+    for r in R:
+        l = r[1].strip()
+        m = re.fullmatch(r"(\d{4}) 0*(\d+)", l)
+        if m:
+            p, on = m[1], False
+        elif heading(l):
+            on = heading(l) == (o, dist)
+        elif re.match(r"(?i)(secretary|governor|county|state treas|measure|judge|united states|attorney|commiss)", l):
+            on = False
+        elif on and p:
+            m = re.search(r"\. +(\d[\d,]*)(?: +\d*\.\d\d)?$", l)
+            k = next((k for k, s in names.items() if s in l.upper().replace(".", " ").split("(")[0].split()), ("WRITE-IN", "") if l.startswith("WRITE") else None)
+            if m and k:
+                P.setdefault(p, {})[k] = int(m[1].replace(",", ""))
+    return P
+
+
+def by_district(o, oe, docs, add, county):
+    """2014 House and the legislature. The state's abstract gives every county's votes in every district: the transcription takes its office,
+    district, party and candidate names from there (by surname), and each district's precincts are looked up on that contest's own pages"""
+    A = oregon_by_county(Y, save=False)
+    A = A.assign(sur=A.candidate.map(surname), district=A.district.astype(str))
+    X = oe[oe.office.isin([o] + (["SLDU", "SLDL"] if o in ("SLDU", "SLDL") else [])) & ~oe.precinct.str.contains(r"(?i)\btotals?\b")].copy()
+    X["district"] = X.district.astype(str)
+    X["wi"] = X.candidate.str.upper().str.contains("WRITE|MISC") | X.candidate.eq("")
+    mu = json.loads((Path(__file__).parent / "or_2014_multnomah.json").read_text()) if Y == 2014 else {}
+    done = all_ = 0
+    AT = {}
+    for (f, dist), T in A[A.office == o].groupby(["county", "district"]):
+        c = county[f]
+        t = {(r.candidate, r.party): int(r.votes) for r in T.itertuples()}
+        P = {}  # precinct -> {candidate: votes}
+        if c == "multnomah" and f"{o} {dist}" in mu:
+            z = mu[f"{o} {dist}"]
+            nm = [next(k for k in t if close(surname(k[0]), surname(n))) for n, _ in z["candidates"]]
+            P = {p: dict(zip(nm, v)) for p, v in z["precincts"].items()}
+            ok, how = set(P), "read from the sheet"
+        else:
+            g = X[X.county == f]
+            names = {k: surname(k[0]) for k in t if k[0] != "WRITE-IN"}
+            def pick(h):
+                return {n: k for n in h[~h.wi].candidate.unique() for k, s in names.items() if close(surname(n), s)}
+            for off, d in [(o, dist)] + sorted(set(zip(g.office, g.district)) - {(o, dist)}):  # its own label first, then a wrong one
+                h = g[(g.office == off) & (g.district == d)]
+                m = pick(h)
+                if len(set(m.values())) == len(names) and m:
+                    break
+            else:
+                h, m = g[:0], {}
+            for r in h.itertuples():
+                k = ("WRITE-IN", "") if r.wi else m.get(r.candidate)
+                if k in t:
+                    P.setdefault(r.precinct, {}).setdefault(k, 0)
+                    P[r.precinct][k] += int(r.votes)
+            for (y, off, cc, d, party), fix in FIX.items():
+                if (y, off, cc, d) == (Y, o, c, dist):
+                    k = next(k for k in t if k[1].startswith(party))
+                    for p, v in fix.items():
+                        q = next((x for x in P if number(c, x) == p), str(p))
+                        P.setdefault(q, {})[k] = v
+            own = False
+            if not P:
+                for _, R, _ in docs[c]:
+                    if not own:
+                        P = report(R, o, dist, names)
+                        own = bool(P) and all(sum(v.get(k, 0) for v in P.values()) == z for k, z in t.items())
+                P = P if own else {}
+            P = {p: v for p, v in P.items() if sum(v.values())}
+            sur = {k: s for k, s in names.items()}
+            rx = re.compile("|".join(sorted(re.escape(s) for s in sur.values())) or "$^")
+            rowsets, seen, seq = [], set(), []
+            for i, (_, R, _) in enumerate(docs[c]):
+                if (c, i) not in AT:
+                    AT[c, i] = pages_of(R)
+                pages = {r[0] for r in R if rx.search(r[1].upper())} | AT[c, i].get((o, dist), set())
+                # a page that shows the names, and the pages that carry the table on
+                for r in R:
+                    if r[0] in pages:
+                        n = {x[1] for x in r[2]}
+                        rowsets.append(n)
+                        seen |= n
+                seq += [([k for k, s in sur.items() if s in r[1].upper()], {x[1] for x in r[2]}, r[0]) for r in R]
+            ok = set()
+            pos = collections.defaultdict(list)
+            for i, (ks, n, _) in enumerate(seq):
+                for k in ks:
+                    for z in n | (seq[i + 1][1] if not n and i + 1 < len(seq) else set()):
+                        pos[k, z].append(i)
+            for p, v in P.items():
+                big = [z for k, z in v.items() if k[0] != "WRITE-IN" and z]
+                top = sorted(v.values(), reverse=True)[:2]
+                need = [(k, z) for k, z in v.items() if k[0] != "WRITE-IN" and z]
+                if not big:
+                    ok.add(p)
+                elif any(all(z in n for z in big) and (len(big) > 1 or (number(c, p) in n or top[1:] and top[1] in n)) for n in rowsets):
+                    ok.add(p)
+                elif len(need) > 1 and any(all(any(abs(i - j) <= 14 for j in pos.get(q, ())) for q in need[1:]) for i in pos.get(need[0], ())):
+                    ok.add(p)
+                elif len(need) == 1 and need[0][1] >= 100 and pos.get(need[0]):
+                    ok.add(p)
+            how = "traced"
+            if own:
+                ok = set(P)
+            if len(ok) < len(P):
+                s = {k: sum(v.get(k, 0) for v in P.values()) for k in t}
+                exact_ = all(s[k] == z for k, z in t.items() if k[1] in ("DEMOCRAT", "REPUBLICAN"))
+                big = [z for v in P.values() for z in sorted((q for k, q in v.items() if k[0] != "WRITE-IN"), reverse=True)[:2] if z >= 20]
+                part = sum(z in seen for z in big) / max(1, len(big))
+                if (exact_ and part >= .75) or (Y, o, c, dist) in EYE2:
+                    how = f"county sum exact, {part:.0%} of the figures on the contest pages" if (Y, o, c, dist) not in EYE2 else "by eye"
+                    ok = set(P)
+                else:
+                    how = f"traced {len(ok)} of {len(P)}; county sum {'exact' if exact_ else 'off'}, {part:.0%} on the pages"
+        got = collections.Counter()
+        for p in P:
+            if p in ok:
+                add(f, o, dist, p, [(k[0], k[1], v) for k, v in P[p].items()])
+                got.update(P[p])
+        left = {k: z - got[k] for k, z in t.items()}
+        two = lambda q: sum(z for k, z in q.items() if k[1] in ("DEMOCRAT", "REPUBLICAN"))
+        all_ += two(t); done += two(got)
+        over = {k[0]: v for k, v in left.items() if v < 0}
+        if two(left) or over:
+            print(f"{o:4} {dist:>2} {c:11} {two(got) / max(1, two(t)):6.1%} of {two(t):6}  {how}" + (f"  OVER {over}" if over else ""))
+        add(f, o, dist, "COUNTY FLOATING", [(k[0], k[1], max(0, v)) for k, v in left.items()])
+    print(o, "traced", f"{done / all_:.2%}")
+
+
 def main():
     oe = pd.read_parquet(f"{RAW}medsl/{Y}/by_state/OR.parquet")
+    oe["precinct"] = oe.precinct.str.replace(r"(?<=\d)O\b", "0", regex=True)  # Union's "Prec 1O"
     site = B.site_by_county("OR", Y)
     county = {v: k for k, v in FIPS.items()}
     from_oe = oe[oe.office == ("USH" if Y == 2012 else "GOV")]
@@ -289,6 +472,10 @@ def main():
                     if len(q):  # under the nominee's own name: the builder reads a line that names no candidate as "other"
                         n = q.groupby("candidate").votes.sum().idxmax()
                     add(f, o, dist, "COUNTY FLOATING", ((n, party, max(0, z)),))
+    for c in docs:
+        docs[c] += [(f, R, True) for f in dict.fromkeys(x[0] for x in docs[c]) if (R := read(f, f"ocr{Y}", True))]
+    for o in ("SLDU", "SLDL") if Y == 2012 else ("USH", "SLDU", "SLDL"):
+        by_district(o, oe, docs, add, county)
     P = f"{RAW}medsl/{Y}/by_state/OR.official.parquet"
     new = pd.DataFrame(out)[COLS]
     for (o, dist, party), g in new[new.party.isin(["DEMOCRAT", "REPUBLICAN"])].groupby(["office", "district", "party"]):  # one spelling per nominee ("MONICE WEBHY")

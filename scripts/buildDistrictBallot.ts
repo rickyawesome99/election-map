@@ -4,7 +4,7 @@
 //
 // Reads the precinct results (public/precincts/results/{ST}/{year}.json: one [D, R, other] triple
 // per precinct and office, on each state's 2024 precinct layer) and sums them to congressional
-// districts, for the even years 2016 on. Two sets of lines:
+// districts, for the even years 2012 on. Two sets of lines:
 //
 //   run   the House districts of THAT year (each precinct's `districts.USH` in that year's file),
 //         so the figures sit on the turf the year's House race was run on. House WAR reads these.
@@ -40,8 +40,9 @@ export const LEG_CONTESTED_MIN_SHARE = 0.05;
 export const LEG_MIN_CONTESTED = 3;
 /** A legislative chamber is used only where at least this share of its votes was matched to a real precinct. */
 export const LEG_MIN_MATCHED = 0.6;
-const YEARS = [2016, 2018, 2020, 2022, 2024, 2026];
-const PRES_REFERENCE: Record<number, number[]> = { 2016: [2016], 2018: [2016, 2020], 2020: [2020], 2022: [2020, 2024], 2024: [2024], 2026: [2024] };
+const YEARS = [2012, 2014, 2016, 2018, 2020, 2022, 2024, 2026];
+const PRES_REFERENCE: Record<number, number[]> = { 2012: [2012], 2014: [2012, 2016], 2016: [2016], 2018: [2016, 2020], 2020: [2020], 2022: [2020, 2024], 2024: [2024], 2026: [2024] };
+const PRES_YEARS = [2012, 2016, 2020, 2024];
 const NOW_LINES_YEAR = 2024;
 
 type Triple = [number, number, number];
@@ -49,7 +50,7 @@ type PrecinctFile = { n: number; offices: Record<string, (number[] | null)[]>; d
 /** [margin, total votes] */
 type Office = [number, number];
 export interface DistrictBallotEntry { P?: Office; S?: Office; G?: Office; H?: Office; L?: number; legContested?: number; chambers?: number;
-  /** The 2016, 2020 and 2024 presidential vote summed on these lines: checked against the site's own
+  /** The 2012, 2016, 2020 and 2024 presidential vote summed on these lines: checked against the site's own
    *  district presidential results to confirm the precincts really are this district. */
   pres?: Record<string, Office> }
 
@@ -73,11 +74,11 @@ const add = (a: Triple, b: Triple) => { a[0] += b[0]; a[1] += b[1]; a[2] += b[2]
 const total = (t: Triple) => t[0] + t[1] + t[2];
 const margin = (t: Triple) => ((t[1] - t[0]) / total(t)) * 100;
 const round = (x: number, d = 2) => Math.round(x * 10 ** d) / 10 ** d;
-/** "04" → "4"; an at-large seat ("AL", "00", "0") → "1". */
+/** "04" → "4"; "CD8" (Indiana 2012) → "8"; an at-large seat ("AL", "00", "0") → "1". */
 const districtKey = (k: string | null | undefined): string | null => {
   if (!k) return null;
   if (k === "AL" || /^0+$/.test(k)) return "1";
-  const n = parseInt(k, 10);
+  const n = parseInt(k.replace(/^CD/, ""), 10);
   return Number.isFinite(n) ? String(n) : null;
 };
 
@@ -99,7 +100,7 @@ function build(st: string, year: number, cd: (string | null)[]): Record<string, 
     for (const [k, t] of sums) if (total(t) > 0) entry(k)[field] = [round(margin(t)), total(t)];
   }
 
-  for (const presYear of [2016, 2020, 2024]) {
+  for (const presYear of PRES_YEARS) {
     const rows = load(st, presYear)?.offices.PRES;
     if (!rows) continue;
     const sums = new Map<string, Triple>();
