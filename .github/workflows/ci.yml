@@ -52,8 +52,9 @@ jobs:
           cache: pip
           cache-dependency-path: .github/workflows/ci.yml
 
-      # The precinct check reads the standard's Parquet files; the versions match the Mac that builds the standard.
-      - run: pip install pyarrow==11.0.0 numpy==1.24.3
+      # The precinct check reads the standard's Parquet files. Not the Mac's pyarrow 11: its Linux build
+      # crashed on the runner (exit 139, 2026-12-23). 17.0.0 with numpy 1.26 (and 2.x) gives 0 differences on the Mac too.
+      - run: pip install pyarrow==17.0.0 numpy==1.26.4
 
       - name: Standard records match the files they replaced
         run: npm run standard:verify-ts
