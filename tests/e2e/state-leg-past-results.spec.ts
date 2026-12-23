@@ -48,6 +48,6 @@ test("a chamber with no published count shows it as such rather than as a tie", 
   await page.getByRole("tab", { name: "Past results" }).click();
   await page.getByLabel("Election year").selectOption("2022");
   await expect(page.getByRole("heading", { name: "2022 State House Results" })).toBeVisible();
-  await expect(page.getByText("No vote count published").first()).toBeVisible();
-  await expect(page.getByText("No count", { exact: false }).first()).toBeVisible();
+  await expect(page.getByText("no count published").locator("visible=true").first()).toBeVisible();
+  await expect(page.getByText("No count", { exact: false }).locator("visible=true").first()).toBeVisible();
 });

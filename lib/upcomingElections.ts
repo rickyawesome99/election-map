@@ -1,4 +1,4 @@
-import { electionYear, governorData, houseData, senateData, type RaceForecast } from "@/data/forecastData";
+import { electionYear, governorData, houseData, senateData, type RaceForecast } from "@/lib/raceData";
 import { forecastsFor } from "@/lib/final2026";
 import { raceCalendarYears, type RaceClass, type RaceKind } from "@/data/raceCalendar";
 

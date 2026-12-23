@@ -92,13 +92,13 @@ export default function StateLegResultsAuditPage() {
         <section>
           <SectionHeading n={4} title="President by map era — 2016 / 2020 / 2024 on every chamber's lines">
             One row per chamber and map era in{" "}
-            <code style={{ color: "var(--app-text-secondary)" }}>data/stateLegPresByEra.ts</code>: Dave&rsquo;s
+            <code style={{ color: "var(--app-text-secondary)" }}>lib/stateLegPresByEra.ts</code>: Dave&rsquo;s
             Redistricting&rsquo;s 2020-VTD presidential returns area-apportioned onto that era&rsquo;s district polygons.
             The D and R diff columns are the era&rsquo;s district sum against the certified statewide result; every VTD is
             allocated in full, so a non-zero diff is DRA&rsquo;s own statewide shortfall, not votes the overlay lost.
             The holdout columns exist only for the current map: the overlay&rsquo;s 2024 margin per district against the
             precinct-exact figure in{" "}
-            <code style={{ color: "var(--app-text-secondary)" }}>data/stateLegPres2024.ts</code>, estimated districts
+            <code style={{ color: "var(--app-text-secondary)" }}>lib/stateLegPres2024.ts</code>, estimated districts
             excluded. That is the method&rsquo;s measured error for the state and the superseded eras inherit it; a state
             whose 2024 file came from the same DRA overlay reads 0.00 by construction. &ldquo;Split %&rdquo; is the median
             share of a district&rsquo;s presidential vote that came through VTDs its lines cut.

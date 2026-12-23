@@ -24,7 +24,7 @@
 import fs from "fs";
 import path from "path";
 import { stateLegDistricts, type Chamber } from "../data/stateLegDistricts";
-import { stateLegResults } from "../data/stateLegResults";
+import { stateLegResults } from "@/lib/stateLegResults";
 import { districtRaceRows, voteMargin } from "../lib/stateLegDistrictRows";
 import { legDistrictModel } from "../lib/stateLegTpl";
 import { STATE_LEG_FORECAST_CONSTANTS as LC } from "../lib/stateLegForecast";

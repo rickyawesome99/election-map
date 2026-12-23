@@ -1,5 +1,5 @@
 // Shared shapes for the precinct-district analysis pages (/analysis/districts/[slug]).
-// Everything here mirrors what scripts/build-precinct-district.py writes to
+// Everything here mirrors what scripts/build-precinct-district.py (removed 2026-12-23, in git history) writes to
 // data/precinct-districts/<slug>/ — one folder per district, nothing district-specific in code.
 
 // Known keys: "pres" | "gov" | "ussen" | "ushouse" | "sthouse" | "stsen"; any other statewide office a
@@ -30,9 +30,10 @@ export interface RaceVotes {
 export interface PrecinctYear {
   id: string;                        // precinct name as the county prints it, e.g. "CUY FALLS 2-A"
   sub: string;                       // subdivision id (township / city / village)
-  reg: number;                       // registered voters
-  ballots: number;                   // ballots cast
+  reg: number;                       // voting-age population (2020 Census); the turnout denominator
+  ballots: number;                   // votes cast in the precinct's largest race that year
   races: Record<OfficeKey, RaceVotes>;
+  estimated?: boolean;               // the precinct was drawn differently that year, so part of this row is an estimate
 }
 
 export interface YearResults {
@@ -83,6 +84,12 @@ export interface DistrictConfig {
   blurb: string;
   stateLegDistrictId?: string | null;
   subdivisions: Subdivision[];
+  /** The county the district's precincts are in (5-digit code), for finding them on the state's precinct list. */
+  countyFips?: string;
+  /** The district's precincts by the name the county prints, each with its township, city or village. */
+  precincts?: { id: string; sub: string }[];
+  /** Who ran, by year and office (and by district where the footprint voted in several). */
+  candidates?: Record<string, Record<OfficeKey, Pick<OfficeMeta, "d" | "r" | "dIncumbent" | "rIncumbent"> & { districts?: Record<string, Pick<OfficeMeta, "d" | "r" | "dIncumbent" | "rIncumbent">> }>>;
   offices: Record<OfficeKey, Pick<OfficeMeta, "label" | "short" | "level">>;
   eras: BoundaryEra[];
   years: number[];

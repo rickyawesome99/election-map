@@ -76,7 +76,7 @@ export default function PrecinctPanel({
       {active && (
         <div className="grid grid-cols-3 gap-2 py-2.5" style={{ borderBottom: "1px solid var(--app-border)" }}>
           <Stat label={`${activeYear} ballots`} value={fmtInt(active.ballots)} />
-          <Stat label="Registered" value={fmtInt(active.reg)} />
+          <Stat label="Voting-age pop." value={fmtInt(active.reg)} />
           <Stat label="Turnout" value={active.reg > 0 ? fmtPct1((active.ballots / active.reg) * 100) : "—"} />
         </div>
       )}

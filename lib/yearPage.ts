@@ -1,4 +1,5 @@
 import "server-only";
+import { pastFileRows } from "@/lib/standard/records";
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import { popVoteData, presIncParty } from "@/data/popVoteData";
@@ -320,7 +321,7 @@ function president(year: number, env: YearEnvironment): YearOfficeSummary | null
   const races = racesFor("president", year);
   if (!races.length) return null;
   // Electoral votes by row: a state's, and Maine's and Nebraska's districts on rows of their own.
-  const rows = parseCsv(readFileSync(join(process.cwd(), "data-entry", "president_past_results.csv"), "utf8"));
+  const rows = pastFileRows("president");
   const evOf = (y: number): { ev: Tally; byState: Map<string, { dem: number; rep: number }> } | null => {
     const ev = { dem: 0, rep: 0, oth: 0 }, byState = new Map<string, { dem: number; rep: number }>();
     for (const r of rows) {

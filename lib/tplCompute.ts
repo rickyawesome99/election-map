@@ -13,7 +13,7 @@ import {
   stateLegData,
   houseData,
   type PastResult,
-} from "@/data/forecastData";
+} from "@/lib/raceData";
 import { statesData } from "@/data/statesData";
 import { candidateOffices, type CandidateOfficeRecord } from "@/data/candidateOffices";
 import { SAME_PERSON, SAME_PERSON_IN_STATE } from "@/lib/candidateSlug";
@@ -21,15 +21,15 @@ import { TPL_GLOBAL_CONSTANTS as G, FORECAST_CONSTANTS as F, TPL_NEUTRAL_ANCHOR,
 import { districtPres2012 } from "@/data/districtPres2012";
 import { nationalEnvironmentHistory } from "@/data/nationalEnvironmentHistory";
 import { fundraisingData, fundraisingSources, fundraisingDetails, type RaceFinanceDetail } from "@/data/fundraisingData";
-import { districtPresidentialData } from "@/data/districtPresidentialData";
-import { presByBoundaryVintage, boundaryVintageForHouseYear } from "@/data/presByBoundaryVintage";
-// The corrected historical data. The 2026 forecast read the rows as they stood at its lock
-// (lib/locked2026HousePast.ts, lib/locked2026CountyData.ts); that forecast is now a set of frozen
-// files (lib/final2026.ts), so the model reads the corrected rows from 2026-11-19 on.
-import { countyPresidentialData } from "@/data/countyPresidentialData";
-import { countySenateData } from "@/data/countySenateData";
-import { countyGovernorData } from "@/data/countyGovernorData";
-import { countyHouseData, type CountyYearResult } from "@/data/countyHouseData";
+import { districtPresidentialData } from "@/lib/districtPresidentialData";
+import { presByBoundaryVintage, boundaryVintageForHouseYear } from "@/lib/presByBoundaryVintage";
+// The corrected historical data. The 2026 forecast read the rows as they stood at its lock; that
+// forecast is stored (data/forecast-2026/, lib/final2026.ts), and the at-lock copies were removed
+// on 2026-12-23, so every model module reads the corrected rows.
+import { countyPresidentialData } from "@/lib/countyPresidentialData";
+import { countySenateData } from "@/lib/countySenateData";
+import { countyGovernorData } from "@/lib/countyGovernorData";
+import { countyHouseData, type CountyYearResult } from "@/lib/countyHouseData";
 import { computeGenericBallotAverage, genericBallotSeries } from "@/lib/genericBallotAverage";
 import { getRacePollAverage, pollAgingShift, pollWeight, racePollKey, type RacePollAverage, allocateUndecided } from "@/lib/racePollAverage";
 import { computeHouseEffects, type HouseEffects } from "@/lib/pollsterHouseEffects";
@@ -1220,7 +1220,7 @@ export function calculateDistrictModel(districtId: string): DistrictModelCalcula
 //   parent state's race list — but raw margins and the presidential result used for
 //   imputation are the county's own, so County TPL updates whenever county data changes.
 // - House: county data is a same-year aggregate across every district touching the county
-//   (see data/countyHouseData.ts). Since 2026-11-27 each contested district's piece takes out
+//   (see lib/countyHouseData.ts). Since 2026-11-27 each contested district's piece takes out
 //   its own race's incumbency and money, weighted by the piece's share of the county's House
 //   vote (countyHouseTerms, COUNTY_HOUSE_STRIPS); before, a House row carried no terms. A year is
 //   ineligible (imputed) only when one party drew no votes in the county (countyHouseEligibility).

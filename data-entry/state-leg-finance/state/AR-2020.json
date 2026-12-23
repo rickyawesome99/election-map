@@ -27,7 +27,7 @@
   "3": [
    {
     "name": "Faulkner, Larry D , SR.",
-    "candidate": "Larry D. Faulkner Sr.",
+    "candidate": "Larry Faulkner",
     "party": "Democratic",
     "incumbent": false,
     "contributions": 0,
@@ -37,7 +37,7 @@
   "4": [
    {
     "name": "Vaught, DeAnn",
-    "candidate": "Deann Vaught",
+    "candidate": "DeAnn Vaught",
     "party": "Republican",
     "incumbent": true,
     "contributions": 33250.83,
@@ -65,7 +65,7 @@
   "6": [
    {
     "name": "Shepherd, Matthew Joseph",
-    "candidate": "Matthew J. Shepherd",
+    "candidate": "Matthew Shepherd",
     "party": "Republican",
     "incumbent": true,
     "contributions": 86369.33,
@@ -83,7 +83,7 @@
    },
    {
     "name": "CALLOWAY, GEORGE, JR.",
-    "candidate": "George Calloway Jr.",
+    "candidate": "George Calloway",
     "party": "Democratic",
     "incumbent": false,
     "contributions": 6844.6,
@@ -93,7 +93,7 @@
   "8": [
    {
     "name": "Wardlaw, Jeffrey",
-    "candidate": "Jeffrey R. Wardlaw",
+    "candidate": "Jeff Wardlaw",
     "party": "Republican",
     "incumbent": true,
     "contributions": 72262.55,
@@ -139,7 +139,7 @@
   "11": [
    {
     "name": "MCELROY, MARK D",
-    "candidate": "Mark D. McElroy",
+    "candidate": "Mark McElroy",
     "party": "Republican",
     "incumbent": false,
     "contributions": 15750,
@@ -185,7 +185,7 @@
    },
    {
     "name": "Lynch, Roger D",
-    "candidate": "Roger Dale Lynch",
+    "candidate": "Roger Lynch",
     "party": "Republican",
     "incumbent": true,
     "contributions": 52040.74,
@@ -393,7 +393,7 @@
   "34": [
    {
     "name": "Springer, Joy C.",
-    "candidate": "Joy C. Springer",
+    "candidate": "Joy Springer",
     "party": "Democratic",
     "incumbent": false,
     "contributions": null,
@@ -479,7 +479,7 @@
   "41": [
    {
     "name": "COTTON, JANNIE MARIE",
-    "candidate": "Jannie M. Cotton",
+    "candidate": "Jannie Cotton",
     "party": "Democratic",
     "incumbent": false,
     "contributions": 37454.02,
@@ -507,7 +507,7 @@
   "43": [
    {
     "name": "Evans, Brian Stephen",
-    "candidate": "Brian S. Evans",
+    "candidate": "Brian Evans",
     "party": "Republican",
     "incumbent": true,
     "contributions": 24150,
@@ -577,7 +577,7 @@
   "50": [
    {
     "name": "Nicks, Milton, JR.",
-    "candidate": "Milton Nicks Jr.",
+    "candidate": "Milton Nicks",
     "party": "Democratic",
     "incumbent": true,
     "contributions": 14450,
@@ -777,7 +777,7 @@
   "68": [
    {
     "name": "Hassell, Lisa",
-    "candidate": "Lisa L. Hassell",
+    "candidate": "Lisa Hassell",
     "party": "Democratic",
     "incumbent": false,
     "contributions": 12705.25,
@@ -825,7 +825,7 @@
   "72": [
    {
     "name": "Phillips, James Brian",
-    "candidate": "James B. Phillips",
+    "candidate": "James Phillips",
     "party": "Republican",
     "incumbent": false,
     "contributions": 9540,
@@ -845,7 +845,7 @@
   "74": [
    {
     "name": "Eubanks, Jon",
-    "candidate": "Jon S. Eubanks",
+    "candidate": "Jon Eubanks",
     "party": "Republican",
     "incumbent": true,
     "contributions": 125406.69,
@@ -921,7 +921,7 @@
   "82": [
    {
     "name": "Berry, Mark H",
-    "candidate": "Mark H. Berry",
+    "candidate": "Mark Berry",
     "party": "Republican",
     "incumbent": false,
     "contributions": 80825,
@@ -969,7 +969,7 @@
   "86": [
    {
     "name": "La Tour, John Stevens",
-    "candidate": "John S. Latour",
+    "candidate": "John Latour",
     "party": "Republican",
     "incumbent": false,
     "contributions": 23969.36,
@@ -1097,7 +1097,7 @@
    },
    {
     "name": "Carr, John P",
-    "candidate": "John P. Carr",
+    "candidate": "John Carr",
     "party": "Republican",
     "incumbent": false,
     "contributions": 43481,
@@ -1117,7 +1117,7 @@
   "96": [
    {
     "name": "Bryant, Joshua Paul",
-    "candidate": "Joshua Bryant",
+    "candidate": "Josh Bryant",
     "party": "Republican",
     "incumbent": false,
     "contributions": 48770.71,
@@ -1129,14 +1129,6 @@
     "party": "Democratic",
     "incumbent": false,
     "contributions": 32158.19,
-    "expenditures": null
-   },
-   {
-    "name": "Bryant, Jill",
-    "candidate": "Jill Bryant",
-    "party": "Republican",
-    "incumbent": false,
-    "contributions": 0,
     "expenditures": null
    }
   ],
@@ -1193,7 +1185,7 @@
   "1": [
    {
     "name": "Francis, Ronetta J",
-    "candidate": "Ronetta J. Francis",
+    "candidate": "Ronetta Francis",
     "party": "Democratic",
     "incumbent": false,
     "contributions": 116288.22,
@@ -1239,7 +1231,7 @@
   "11": [
    {
     "name": "Hickey, Milton Jimmy , JR.",
-    "candidate": "Jimmy Hickey Jr.",
+    "candidate": "Jimmy Hickey",
     "party": "Republican",
     "incumbent": true,
     "contributions": 70979.12,
@@ -1325,7 +1317,7 @@
   "26": [
    {
     "name": "Cheatham, Eddie",
-    "candidate": "Eddie L. Cheatham",
+    "candidate": "Eddie Cheatham",
     "party": "Democratic",
     "incumbent": true,
     "contributions": 117209,

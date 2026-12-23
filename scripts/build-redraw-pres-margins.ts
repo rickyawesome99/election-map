@@ -34,8 +34,8 @@
 import { readFileSync, writeFileSync } from "fs";
 import { join } from "path";
 import { houseDistrictInfo } from "@/data/forecastData";
-import { presByBoundaryVintage } from "@/data/presByBoundaryVintage";
-import { districtPresidentialData } from "@/data/districtPresidentialData";
+import { presByBoundaryVintage } from "@/lib/presByBoundaryVintage";
+import { districtPresidentialData } from "@/lib/districtPresidentialData";
 import { ABBR_TO_FIPS } from "@/lib/fips";
 
 const PRES_FOR_REDRAW: Record<number, number> = { 2016: 2012, 2018: 2016, 2020: 2016, 2022: 2020, 2024: 2020, 2026: 2024 };

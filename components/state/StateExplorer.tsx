@@ -123,6 +123,7 @@ export default function StateExplorer({ data, electionYear }: { data: StatePageD
   };
 
   const legChamber = layer === "counties" ? null : chamberOfLayer(layer);
+  const legPastYear = !!legChamber && activeYear !== electionYear;
   const legData = legChamber ? chamberData[legChamber] : undefined;
   // On today's lines (the count, TPL) a desktop click opens the district's page, as on the House layer;
   // a past year's click selects the district for the result panel under the map.
@@ -137,7 +138,6 @@ export default function StateExplorer({ data, electionYear }: { data: StatePageD
   const legProj = legData && selectedLegKey ? legData.projByKey[selectedLegKey] : undefined;
   // A past year's chip: the panel shows that election in the selected district, on the lines it
   // ran on. Same per-state file and cache the map already fetched, so no second request.
-  const legPastYear = !!legChamber && activeYear !== electionYear;
   const { data: legResultsData, loading: legResultsLoading } = useStateLegResults(state.abbr, legPastYear);
   const legPastIndex = useMemo(() => {
     const districts = legPastYear && legChamber ? legResultsData?.[String(activeYear)]?.[legChamber]?.districts : undefined;

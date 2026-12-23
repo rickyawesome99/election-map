@@ -27,6 +27,7 @@ Output: data/countyPlaces.json
   npm run county-places
 """
 import io
+import csv
 import json
 import math
 import re
@@ -121,12 +122,9 @@ def region(lat, lon, box):
 
 
 def site_counties():
-    pat = re.compile(r'^\s*"(\d{5})": \{ state: "([A-Z]{2})", countyName: "([^"]+)"')
     out = {}
-    for line in (ROOT / "data" / "countyPresidentialData.ts").read_text().splitlines():
-        m = pat.match(line)
-        if m:
-            out[m.group(1)] = (m.group(2), m.group(3))
+    for r in csv.DictReader((ROOT / "data" / "standard" / "places" / "counties.csv").open(encoding="utf-8")):  # the standard county list
+        out[r["county_id"]] = (r["state"], r["name"])
     return out
 
 

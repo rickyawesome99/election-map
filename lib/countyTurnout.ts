@@ -2,10 +2,10 @@ import "server-only";
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import { parseCsv } from "@/lib/turnout";
-import { countyPresidentialData } from "@/data/countyPresidentialData";
-import { countySenateData } from "@/data/countySenateData";
-import { countyGovernorData } from "@/data/countyGovernorData";
-import { countyHouseData } from "@/data/countyHouseData";
+import { countyPresidentialData } from "@/lib/countyPresidentialData";
+import { countySenateData } from "@/lib/countySenateData";
+import { countyGovernorData } from "@/lib/countyGovernorData";
+import { countyHouseData } from "@/lib/countyHouseData";
 import { countyRaces2026 } from "@/lib/raceResults2026";
 import type { CountyTurnoutYear, TurnoutRace } from "@/lib/countyTurnoutTypes";
 
@@ -49,7 +49,7 @@ function cvapFor(fips: string, year: number): { cvap: number; release: number } 
 }
 
 // The graph starts in 2016 by choice (the user's call, 2026-11-28), though 2008/2012 votes and CVAP
-// are on file and correct since scripts/fix-county-pres-2008-2012.py.
+// are on file and correct since scripts/fix-county-pres-2008-2012.py (removed 2026-12-23, in git history).
 const FIRST_YEAR = 2016;
 
 export function countyTurnoutHistory(fips: string): CountyTurnoutYear[] {

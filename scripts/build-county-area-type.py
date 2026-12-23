@@ -16,6 +16,7 @@ Output: data/countyAreaType.json  { fips: 0 urban | 1 suburban | 2 exurban | 3 r
 
   npm run county-area-type      (after scripts/precincts/build_locale.py)
 """
+import csv
 import json
 import re
 import sys
@@ -33,8 +34,7 @@ FIPS_ALIAS = {"02063": "02261", "02066": "02261"}
 
 
 def site_counties():
-    pat = re.compile(r'^\s*"(\d{5})": \{ state: "([A-Z]{2})"')
-    return {m.group(1) for m in map(pat.match, (ROOT / "data" / "countyPresidentialData.ts").read_text().splitlines()) if m}
+    return {r["county_id"] for r in csv.DictReader((ROOT / "data" / "standard" / "places" / "counties.csv").open(encoding="utf-8"))}  # the standard county list
 
 
 def main():

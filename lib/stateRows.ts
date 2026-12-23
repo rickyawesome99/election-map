@@ -4,7 +4,7 @@ import "server-only";
 // the forecastData tables it reads stay on the server; the page passes the rows as props.
 
 import { statesData } from "@/data/statesData";
-import { governorNoElection, senateCurrent, pres2024, statePvi, houseDelegationHistory, stateLegData } from "@/data/forecastData";
+import { governorNoElection, senateCurrent, pres2024, statePvi, houseDelegationHistory, stateLegData } from "@/lib/raceData";
 import { forecastsFor, type ForecastedRace } from "@/lib/final2026";
 import type { StateRow } from "@/components/StatesOverviewMap";
 

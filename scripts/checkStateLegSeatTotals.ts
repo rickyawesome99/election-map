@@ -8,7 +8,7 @@
  */
 import { readFileSync, existsSync } from "fs";
 import { join } from "path";
-import { stateLegResults } from "../data/stateLegResults";
+import { stateLegResults } from "@/lib/stateLegResults";
 import { resolveSiteSeats } from "../lib/stateLegDistrictRows";
 type F = { offices: Record<string, [number, number, number][]>; districts: Record<string, string[]>; split?: Record<string, [number, string, number, number, number][]> };
 const cov = JSON.parse(readFileSync("data/precincts/coverage.json", "utf8")).states;

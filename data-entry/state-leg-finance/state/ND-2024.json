@@ -15,7 +15,7 @@
    },
    {
     "name": "Dhuyvetter, Betty",
-    "candidate": "Betty L Dhuyvetter",
+    "candidate": "Betty Dhuyvetter",
     "party": "Democratic",
     "incumbent": false,
     "contributions": 0,
@@ -67,10 +67,44 @@
    },
    {
     "name": "Olson, SuAnn",
-    "candidate": "Suann Carol Olson",
+    "candidate": "SuAnn Olson",
     "party": "Republican",
     "incumbent": true,
     "contributions": 6045.73,
+    "expenditures": null
+   }
+  ],
+  "9": [
+   {
+    "name": "Brien, David Doc",
+    "candidate": "David Brien",
+    "party": "Republican",
+    "incumbent": false,
+    "contributions": 4848.48,
+    "expenditures": null
+   },
+   {
+    "name": "Brown, Collette",
+    "candidate": "Collette Brown",
+    "party": "Democratic",
+    "incumbent": false,
+    "contributions": 180,
+    "expenditures": null
+   },
+   {
+    "name": "Davis, Jayme",
+    "candidate": "Jayme Davis",
+    "party": "Democratic",
+    "incumbent": true,
+    "contributions": 5050,
+    "expenditures": null
+   },
+   {
+    "name": "Graywater, Robert",
+    "candidate": "Robert Graywater",
+    "party": "Republican",
+    "incumbent": false,
+    "contributions": 4548.24,
     "expenditures": null
    }
   ],
@@ -149,6 +183,24 @@
     "party": "Republican",
     "incumbent": true,
     "contributions": 34200,
+    "expenditures": null
+   }
+  ],
+  "15": [
+   {
+    "name": "Frelich, Kathy",
+    "candidate": "Kathy Frelich",
+    "party": "Republican",
+    "incumbent": true,
+    "contributions": 3548.48,
+    "expenditures": null
+   },
+   {
+    "name": "Henderson, Donna",
+    "candidate": "Donna Henderson",
+    "party": "Republican",
+    "incumbent": true,
+    "contributions": 3299.57,
     "expenditures": null
    }
   ],
@@ -231,7 +283,7 @@
    },
    {
     "name": "HAGERT, JARED",
-    "candidate": "Jared Curtis Hagert",
+    "candidate": "Jared Hagert",
     "party": "Republican",
     "incumbent": true,
     "contributions": 11700,
@@ -249,7 +301,7 @@
    },
    {
     "name": "Pyle, Brandy",
-    "candidate": "Brandy L Pyle",
+    "candidate": "Brandy Pyle",
     "party": "Republican",
     "incumbent": true,
     "contributions": 19533.16,
@@ -264,6 +316,24 @@
     "expenditures": null
    }
   ],
+  "23": [
+   {
+    "name": "Casler, Mark",
+    "candidate": "Mark Casler",
+    "party": "Democratic",
+    "incumbent": false,
+    "contributions": 1740,
+    "expenditures": null
+   },
+   {
+    "name": "Nehring, Dennis",
+    "candidate": "Dennis Nehring",
+    "party": "Republican",
+    "incumbent": true,
+    "contributions": 1000,
+    "expenditures": null
+   }
+  ],
   "24": [
    {
     "name": "Farnham, Nancy",
@@ -275,7 +345,7 @@
    },
    {
     "name": "Johnston Sr, Daniel",
-    "candidate": "Daniel Johnston",
+    "candidate": "Dan Johnston",
     "party": "Republican",
     "incumbent": false,
     "contributions": 15804.49,
@@ -363,7 +433,7 @@
   "32": [
    {
     "name": "Heinert, Patrick",
-    "candidate": "Pat D Heinert",
+    "candidate": "Pat Heinert",
     "party": "Republican",
     "incumbent": true,
     "contributions": 23041,
@@ -389,7 +459,7 @@
   "34": [
    {
     "name": "Porter, Todd",
-    "candidate": "Todd Kenneth Porter",
+    "candidate": "Todd Porter",
     "party": "Republican",
     "incumbent": true,
     "contributions": 33408.48,
@@ -467,7 +537,7 @@
    },
    {
     "name": "Ruby, Matthew",
-    "candidate": "Matthew Ruby",
+    "candidate": "Matt Ruby",
     "party": "Republican",
     "incumbent": true,
     "contributions": 13950,
@@ -485,7 +555,7 @@
    },
    {
     "name": "Hagen, Carol",
-    "candidate": "Carol L Hagen",
+    "candidate": "Carol Hagen",
     "party": "Democratic",
     "incumbent": false,
     "contributions": 13557.99,
@@ -511,7 +581,7 @@
   "44": [
    {
     "name": "Foss, Austin",
-    "candidate": "Austin James Foss",
+    "candidate": "Austin Foss",
     "party": "Democratic",
     "incumbent": false,
     "contributions": 9860.93,
@@ -571,7 +641,7 @@
    },
    {
     "name": "Deville, Lisa",
-    "candidate": "Lisa Finley-Deville",
+    "candidate": "Lisa Finley-DeVille",
     "party": "Democratic",
     "incumbent": false,
     "contributions": 13399.24,
@@ -621,7 +691,7 @@
   "6": [
    {
     "name": "Thomas, Paul",
-    "candidate": "Paul John Thomas",
+    "candidate": "Paul Thomas",
     "party": "Republican",
     "incumbent": false,
     "contributions": 39208.48,
@@ -639,17 +709,35 @@
   "8": [
    {
     "name": "Magrum, Jeffery",
-    "candidate": "Jeffery J Magrum",
+    "candidate": "Jeffery Magrum",
     "party": "Republican",
     "incumbent": true,
     "contributions": 3545,
     "expenditures": null
    }
   ],
+  "9": [
+   {
+    "name": "Estenson, Judy",
+    "candidate": "Judy Estenson",
+    "party": "Republican",
+    "incumbent": true,
+    "contributions": 37247.02,
+    "expenditures": null
+   },
+   {
+    "name": "Marcellais, Richard",
+    "candidate": "Richard Marcellais",
+    "party": "Democratic",
+    "incumbent": false,
+    "contributions": 3000,
+    "expenditures": null
+   }
+  ],
   "10": [
    {
     "name": "Braunberger, Ryan",
-    "candidate": "Ryan G Braunberger",
+    "candidate": "Ryan Braunberger",
     "party": "Democratic",
     "incumbent": true,
     "contributions": 16073.66,
@@ -700,10 +788,20 @@
     "expenditures": null
    }
   ],
+  "15": [
+   {
+    "name": "Weston, Kent",
+    "candidate": "Kent Weston",
+    "party": "Republican",
+    "incumbent": true,
+    "contributions": 10409.22,
+    "expenditures": null
+   }
+  ],
   "16": [
    {
     "name": "Clemens, David",
-    "candidate": "David A Clemens",
+    "candidate": "David Clemens",
     "party": "Republican",
     "incumbent": true,
     "contributions": 15298.48,
@@ -739,7 +837,7 @@
   "20": [
    {
     "name": "Lemm, Randy",
-    "candidate": "Randy D Lemm",
+    "candidate": "Randy Lemm",
     "party": "Republican",
     "incumbent": true,
     "contributions": 14450,
@@ -757,7 +855,7 @@
   "22": [
    {
     "name": "Weber, Mark",
-    "candidate": "Mark F Weber",
+    "candidate": "Mark Weber",
     "party": "Republican",
     "incumbent": true,
     "contributions": 11831.81,
@@ -803,7 +901,7 @@
    },
    {
     "name": "Schlosser, Richard",
-    "candidate": "Richard F Schlosser",
+    "candidate": "Richard Schlosser",
     "party": "Democratic",
     "incumbent": false,
     "contributions": 2267.21,
@@ -859,7 +957,7 @@
   "36": [
    {
     "name": "van Oosting, Desiree",
-    "candidate": "Desiree van Oosting",
+    "candidate": "Desiree Van Oosting",
     "party": "Republican",
     "incumbent": false,
     "contributions": 3298.48,
@@ -907,7 +1005,7 @@
   "44": [
    {
     "name": "Boschee, Joshua",
-    "candidate": "Joshua A Boschee",
+    "candidate": "Josh Boschee",
     "party": "Democratic",
     "incumbent": false,
     "contributions": 26792.26,

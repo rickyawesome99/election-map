@@ -1,6 +1,7 @@
 import "server-only";
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
+import { statewideRaceRows } from "@/lib/standard/statewide";
 import { TPL_GLOBAL_CONSTANTS as G, FORECAST_CONSTANTS as F, TPL_FIRST_YEAR } from "@/data/tplModelData";
 
 // ── The "Statewide offices" row of State TPL ─────────────────────────────────
@@ -85,7 +86,7 @@ let cache: { rows: Map<string, StatewideTplRow>; incumbency: Record<number, numb
 function load() {
   if (cache) return cache;
   // Literal paths: Vercel's file tracing follows join(process.cwd(), ...) only when it is spelled out.
-  const races = parseCsv(readFileSync(join(process.cwd(), "data-entry", "statewide", "statewide_races.csv"), "utf8"));
+  const races = statewideRaceRows(); // from data/standard/, in the columns of statewide_races.csv
   const marks = new Map(parseCsv(readFileSync(join(process.cwd(), "data-entry", "statewide", "statewide_incumbents.csv"), "utf8")).map((r) => [r.race_id, r]));
   const loaded: Loaded[] = [];
   for (const r of races) {

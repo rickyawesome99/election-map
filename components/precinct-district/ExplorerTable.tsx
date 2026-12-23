@@ -191,7 +191,7 @@ export default function ExplorerTable<R extends TableRow>({
                 >
                   <td className="whitespace-nowrap px-3 py-2 font-medium" style={{ ...sticky, background: bg, color: "var(--app-text-primary)", borderBottom: "1px solid var(--app-border)" }}>
                     {nameOf(r)}
-                    {r.estimated && <span title="Estimated on today's precinct lines from 2016–2022 precincts by 2020 block population" className="ml-1 text-[10px]" style={{ color: "var(--app-text-very-muted)" }}>≈</span>}
+                    {r.estimated && <span title="Estimate: the precinct was drawn differently that year" className="ml-1 text-[10px]" style={{ color: "var(--app-text-very-muted)" }}>≈</span>}
                   </td>
                   {showSub && (
                     <td className="hidden whitespace-nowrap px-3 py-2 md:table-cell" style={{ color: "var(--app-text-muted)", borderBottom: "1px solid var(--app-border)" }}>

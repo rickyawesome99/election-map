@@ -1,5 +1,5 @@
 import { redirect } from "next/navigation";
-import { districtPresidentialData } from "@/data/districtPresidentialData";
+import { districtPresidentialData } from "@/lib/districtPresidentialData";
 import { statesData } from "@/data/statesData";
 
 // The old District sub-tab URL (/model/district?modelDistrict=3909) forwards to that district

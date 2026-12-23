@@ -1,0 +1,10863 @@
+{
+ "note": "The final 2026 forecast as flat tables, cut from the frozen documents and the archive made at the lock by scripts/standard/forecast-2026.ts. A record: never regenerate from the model. Each document's sha256 is the hash of the file it rebuilds to, written in its text form.",
+ "lockedAt": "2026-11-03T13:30:00.000Z",
+ "frozenAt": "2026-11-19T05:31:57.036Z",
+ "commit": "dcd6c4d96194fcd10fcd988c5fc8090be9af4fbe",
+ "documents": {
+  "races.json": {
+   "name": "races",
+   "tables": [
+    {
+     "name": "races_level",
+     "pattern": "{}",
+     "keys": [
+      "race_type"
+     ],
+     "fields": [
+      {
+       "col": "_",
+       "path": [],
+       "kind": "map",
+       "always": true
+      }
+     ],
+     "implied": true
+    },
+    {
+     "name": "races",
+     "pattern": "{}{}",
+     "keys": [
+      "race_type",
+      "race"
+     ],
+     "fields": [
+      {
+       "col": "margin",
+       "path": [
+        "margin"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "sigma",
+       "path": [
+        "sigma"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "probability",
+       "path": [
+        "probability"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "interval80",
+       "path": [
+        "interval80"
+       ],
+       "kind": "nums"
+      },
+      {
+       "col": "rating",
+       "path": [
+        "rating"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "office",
+       "path": [
+        "office"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "state_abbr",
+       "path": [
+        "stateAbbr"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "beta",
+       "path": [
+        "beta"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "model",
+       "path": [
+        "model"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "poll_margin",
+       "path": [
+        "pollMargin"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "poll_weight",
+       "path": [
+        "pollWeight"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "poll_count",
+       "path": [
+        "pollCount"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "poll_shade",
+       "path": [
+        "pollShade"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "contest",
+       "path": [
+        "contest"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "three_way",
+       "path": [
+        "threeWay"
+       ],
+       "kind": "bool"
+      }
+     ]
+    }
+   ],
+   "sha256": "ac828ebe6a13a498540c3397ee302208936e4b3dcaad71b13d29aa01201710a7",
+   "text": "compact"
+  },
+  "race-cards.json": {
+   "name": "race_cards",
+   "tables": [
+    {
+     "name": "race_cards_level",
+     "pattern": "{}",
+     "keys": [
+      "race_type"
+     ],
+     "fields": [
+      {
+       "col": "_",
+       "path": [],
+       "kind": "map",
+       "always": true
+      }
+     ],
+     "implied": true
+    },
+    {
+     "name": "race_cards",
+     "pattern": "{}{}",
+     "keys": [
+      "race_type",
+      "race"
+     ],
+     "fields": [
+      {
+       "col": "tpl",
+       "path": [
+        "tpl"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "incumbent_pts",
+       "path": [
+        "incumbentPts"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "base_incumbent_pts",
+       "path": [
+        "baseIncumbentPts"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "fundraising",
+       "path": [
+        "fundraising"
+       ],
+       "kind": "record"
+      },
+      {
+       "col": "fundraising.dem",
+       "path": [
+        "fundraising",
+        "dem"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "fundraising.rep",
+       "path": [
+        "fundraising",
+        "rep"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "fundraising_source",
+       "path": [
+        "fundraisingSource"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "finance_detail",
+       "path": [
+        "financeDetail"
+       ],
+       "kind": "record"
+      },
+      {
+       "col": "finance_detail.ie_through",
+       "path": [
+        "financeDetail",
+        "ieThrough"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "finance_detail.dem",
+       "path": [
+        "financeDetail",
+        "dem"
+       ],
+       "kind": "record"
+      },
+      {
+       "col": "finance_detail.dem.cash_on_hand",
+       "path": [
+        "financeDetail",
+        "dem",
+        "cashOnHand"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "finance_detail.dem.spent",
+       "path": [
+        "financeDetail",
+        "dem",
+        "spent"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "finance_detail.dem.small_dollar_share",
+       "path": [
+        "financeDetail",
+        "dem",
+        "smallDollarShare"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "finance_detail.dem.ie_for",
+       "path": [
+        "financeDetail",
+        "dem",
+        "ieFor"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "finance_detail.dem.ie_against",
+       "path": [
+        "financeDetail",
+        "dem",
+        "ieAgainst"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "finance_detail.dem.coverage_end",
+       "path": [
+        "financeDetail",
+        "dem",
+        "coverageEnd"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "finance_detail.rep",
+       "path": [
+        "financeDetail",
+        "rep"
+       ],
+       "kind": "record"
+      },
+      {
+       "col": "finance_detail.rep.cash_on_hand",
+       "path": [
+        "financeDetail",
+        "rep",
+        "cashOnHand"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "finance_detail.rep.spent",
+       "path": [
+        "financeDetail",
+        "rep",
+        "spent"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "finance_detail.rep.small_dollar_share",
+       "path": [
+        "financeDetail",
+        "rep",
+        "smallDollarShare"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "finance_detail.rep.ie_for",
+       "path": [
+        "financeDetail",
+        "rep",
+        "ieFor"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "finance_detail.rep.ie_against",
+       "path": [
+        "financeDetail",
+        "rep",
+        "ieAgainst"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "finance_detail.rep.coverage_end",
+       "path": [
+        "financeDetail",
+        "rep",
+        "coverageEnd"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "money_term",
+       "path": [
+        "moneyTerm"
+       ],
+       "kind": "record",
+       "always": true
+      },
+      {
+       "col": "money_term.pts",
+       "path": [
+        "moneyTerm",
+        "pts"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "money_term.known",
+       "path": [
+        "moneyTerm",
+        "known"
+       ],
+       "kind": "bool"
+      },
+      {
+       "col": "money_term.gap_pct",
+       "path": [
+        "moneyTerm",
+        "gapPct"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "money_term.structural_gap_pct",
+       "path": [
+        "moneyTerm",
+        "structuralGapPct"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "money_term.residual_gap_pct",
+       "path": [
+        "moneyTerm",
+        "residualGapPct"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "gb",
+       "path": [
+        "gb"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "polling",
+       "path": [
+        "polling"
+       ],
+       "kind": "record",
+       "always": true
+      },
+      {
+       "col": "polling.avg",
+       "path": [
+        "polling",
+        "avg"
+       ],
+       "kind": "record"
+      },
+      {
+       "col": "polling.avg.diff",
+       "path": [
+        "polling",
+        "avg",
+        "diff"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "polling.avg.aging",
+       "path": [
+        "polling",
+        "avg",
+        "aging"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "polling.avg.house",
+       "path": [
+        "polling",
+        "avg",
+        "house"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "polling.avg.undecided",
+       "path": [
+        "polling",
+        "avg",
+        "undecided"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "polling.avg.dem",
+       "path": [
+        "polling",
+        "avg",
+        "dem"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "polling.avg.rep",
+       "path": [
+        "polling",
+        "avg",
+        "rep"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "polling.avg.n_eff",
+       "path": [
+        "polling",
+        "avg",
+        "nEff"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "polling.avg.n",
+       "path": [
+        "polling",
+        "avg",
+        "n"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "polling.avg.polls",
+       "path": [
+        "polling",
+        "avg",
+        "polls"
+       ],
+       "kind": "list"
+      },
+      {
+       "col": "polling.weight",
+       "path": [
+        "polling",
+        "weight"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "polling.key",
+       "path": [
+        "polling",
+        "key"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "polling.shade",
+       "path": [
+        "polling",
+        "shade"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "projected_margin",
+       "path": [
+        "projectedMargin"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "quality",
+       "path": [
+        "quality"
+       ],
+       "kind": "record",
+       "always": true
+      },
+      {
+       "col": "quality.pts",
+       "path": [
+        "quality",
+        "pts"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "quality.dem",
+       "path": [
+        "quality",
+        "dem"
+       ],
+       "kind": "record"
+      },
+      {
+       "col": "quality.dem.effect",
+       "path": [
+        "quality",
+        "dem",
+        "effect"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "quality.dem.n",
+       "path": [
+        "quality",
+        "dem",
+        "n"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "quality.dem.w",
+       "path": [
+        "quality",
+        "dem",
+        "w"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "quality.dem.latest_year",
+       "path": [
+        "quality",
+        "dem",
+        "latestYear"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "quality.dem.latest_office",
+       "path": [
+        "quality",
+        "dem",
+        "latestOffice"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "quality.dem.prior",
+       "path": [
+        "quality",
+        "dem",
+        "prior"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "quality.dem.name",
+       "path": [
+        "quality",
+        "dem",
+        "name"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "quality.rep",
+       "path": [
+        "quality",
+        "rep"
+       ],
+       "kind": "record"
+      },
+      {
+       "col": "quality.rep.effect",
+       "path": [
+        "quality",
+        "rep",
+        "effect"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "quality.rep.n",
+       "path": [
+        "quality",
+        "rep",
+        "n"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "quality.rep.w",
+       "path": [
+        "quality",
+        "rep",
+        "w"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "quality.rep.latest_year",
+       "path": [
+        "quality",
+        "rep",
+        "latestYear"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "quality.rep.latest_office",
+       "path": [
+        "quality",
+        "rep",
+        "latestOffice"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "quality.rep.prior",
+       "path": [
+        "quality",
+        "rep",
+        "prior"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "quality.rep.name",
+       "path": [
+        "quality",
+        "rep",
+        "name"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "quality.dem_prior",
+       "path": [
+        "quality",
+        "demPrior"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "quality.rep_prior",
+       "path": [
+        "quality",
+        "repPrior"
+       ],
+       "kind": "num"
+      }
+     ]
+    },
+    {
+     "name": "race_polls",
+     "pattern": "{}{}.polling.avg.polls[]",
+     "keys": [
+      "race_type",
+      "race",
+      "n"
+     ],
+     "fields": [
+      {
+       "col": "pollster",
+       "path": [
+        "pollster"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "partisan",
+       "path": [
+        "partisan"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "start_date",
+       "path": [
+        "startDate"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "end_date",
+       "path": [
+        "endDate"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "sample",
+       "path": [
+        "sample"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "population",
+       "path": [
+        "population"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "dem",
+       "path": [
+        "dem"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "rep",
+       "path": [
+        "rep"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "diff",
+       "path": [
+        "diff"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "age_days",
+       "path": [
+        "ageDays"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "recency",
+       "path": [
+        "recency"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "weight",
+       "path": [
+        "weight"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "shift",
+       "path": [
+        "shift"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "house",
+       "path": [
+        "house"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "undecided",
+       "path": [
+        "undecided"
+       ],
+       "kind": "num"
+      }
+     ]
+    }
+   ],
+   "sha256": "0cc19fdbaa06ffce77f2cb73158b2d001cea57d6c0842030b675892f34f33d14",
+   "text": "compact"
+  },
+  "chambers.json": {
+   "name": "chambers",
+   "tables": [
+    {
+     "name": "chambers",
+     "pattern": "{}",
+     "keys": [
+      "chamber"
+     ],
+     "fields": [
+      {
+       "col": "race_type",
+       "path": [
+        "raceType"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "sims",
+       "path": [
+        "sims"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "mean_dem",
+       "path": [
+        "meanDem"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "lo80",
+       "path": [
+        "lo80"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "hi80",
+       "path": [
+        "hi80"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "p_dem_control",
+       "path": [
+        "pDemControl"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "control_threshold",
+       "path": [
+        "controlThreshold"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "histogram",
+       "path": [
+        "histogram"
+       ],
+       "kind": "map",
+       "always": true
+      }
+     ]
+    },
+    {
+     "name": "chambers_histogram",
+     "pattern": "{}.histogram{}",
+     "keys": [
+      "chamber",
+      "dem_seats"
+     ],
+     "scalar": true,
+     "fields": [
+      {
+       "col": "value",
+       "path": [],
+       "kind": "num"
+      }
+     ]
+    }
+   ],
+   "sha256": "abbd7b394e0ea2a7e6413bb59e6140356f9e163d3fd8954555ab7f442fbe9688",
+   "text": "compact"
+  },
+  "national.json": {
+   "name": "national",
+   "tables": [
+    {
+     "name": "national",
+     "pattern": "",
+     "keys": [],
+     "fields": [
+      {
+       "col": "environment",
+       "path": [
+        "environment"
+       ],
+       "kind": "record",
+       "always": true
+      },
+      {
+       "col": "environment.gb",
+       "path": [
+        "environment",
+        "gb"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "environment.pv_hat",
+       "path": [
+        "environment",
+        "pvHat"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "environment.e_hat",
+       "path": [
+        "environment",
+        "eHat"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "environment.sigma_e",
+       "path": [
+        "environment",
+        "sigmaE"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "environment.sigma_ehouse",
+       "path": [
+        "environment",
+        "sigmaEHouse"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "environment.days_to_election",
+       "path": [
+        "environment",
+        "daysToElection"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "environment.horizon",
+       "path": [
+        "environment",
+        "horizon"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "sigma",
+       "path": [
+        "sigma"
+       ],
+       "kind": "record",
+       "always": true
+      },
+      {
+       "col": "sigma.h",
+       "path": [
+        "sigma",
+        "H"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "sigma.s",
+       "path": [
+        "sigma",
+        "S"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "sigma.g",
+       "path": [
+        "sigma",
+        "G"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "incumbent_advantage",
+       "path": [
+        "incumbentAdvantage"
+       ],
+       "kind": "record",
+       "always": true
+      },
+      {
+       "col": "incumbent_advantage.h",
+       "path": [
+        "incumbentAdvantage",
+        "H"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "incumbent_advantage.s",
+       "path": [
+        "incumbentAdvantage",
+        "S"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "incumbent_advantage.g",
+       "path": [
+        "incumbentAdvantage",
+        "G"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "state_leg_money",
+       "path": [
+        "stateLegMoney"
+       ],
+       "kind": "record",
+       "always": true
+      },
+      {
+       "col": "state_leg_money.k",
+       "path": [
+        "stateLegMoney",
+        "K"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "state_leg_money.cap",
+       "path": [
+        "stateLegMoney",
+        "CAP"
+       ],
+       "kind": "num"
+      }
+     ]
+    }
+   ],
+   "sha256": "7e8507c66dd40015e50be5f7d568f2d92eb84a8159076774e2af6d7a83d524cc",
+   "text": "compact"
+  },
+  "outlook.json": {
+   "name": "outlook",
+   "tables": [
+    {
+     "name": "outlook",
+     "pattern": "",
+     "keys": [],
+     "fields": [
+      {
+       "col": "election_year",
+       "path": [
+        "electionYear"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "generic_ballot",
+       "path": [
+        "genericBallot"
+       ],
+       "kind": "record",
+       "always": true
+      },
+      {
+       "col": "generic_ballot.diff",
+       "path": [
+        "genericBallot",
+        "diff"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "generic_ballot.dem",
+       "path": [
+        "genericBallot",
+        "dem"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "generic_ballot.rep",
+       "path": [
+        "genericBallot",
+        "rep"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "approval",
+       "path": [
+        "approval"
+       ],
+       "kind": "record",
+       "always": true
+      },
+      {
+       "col": "approval.diff",
+       "path": [
+        "approval",
+        "diff"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "approval.approve",
+       "path": [
+        "approval",
+        "approve"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "approval.disapprove",
+       "path": [
+        "approval",
+        "disapprove"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "seats",
+       "path": [
+        "seats"
+       ],
+       "kind": "record",
+       "always": true
+      },
+      {
+       "col": "seats.house",
+       "path": [
+        "seats",
+        "house"
+       ],
+       "kind": "record",
+       "always": true
+      },
+      {
+       "col": "seats.house.dem",
+       "path": [
+        "seats",
+        "house",
+        "dem"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "seats.house.rep",
+       "path": [
+        "seats",
+        "house",
+        "rep"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "seats.senate",
+       "path": [
+        "seats",
+        "senate"
+       ],
+       "kind": "record",
+       "always": true
+      },
+      {
+       "col": "seats.senate.dem",
+       "path": [
+        "seats",
+        "senate",
+        "dem"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "seats.senate.rep",
+       "path": [
+        "seats",
+        "senate",
+        "rep"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "seats.governor",
+       "path": [
+        "seats",
+        "governor"
+       ],
+       "kind": "record",
+       "always": true
+      },
+      {
+       "col": "seats.governor.dem",
+       "path": [
+        "seats",
+        "governor",
+        "dem"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "seats.governor.rep",
+       "path": [
+        "seats",
+        "governor",
+        "rep"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "total_seats",
+       "path": [
+        "totalSeats"
+       ],
+       "kind": "record",
+       "always": true
+      },
+      {
+       "col": "total_seats.senate",
+       "path": [
+        "totalSeats",
+        "senate"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "total_seats.governor",
+       "path": [
+        "totalSeats",
+        "governor"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "total_seats.house",
+       "path": [
+        "totalSeats",
+        "house"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "sims",
+       "path": [
+        "sims"
+       ],
+       "kind": "map",
+       "always": true
+      },
+      {
+       "col": "other_forecasts",
+       "path": [
+        "otherForecasts"
+       ],
+       "kind": "record",
+       "always": true
+      },
+      {
+       "col": "other_forecasts.rows",
+       "path": [
+        "otherForecasts",
+        "rows"
+       ],
+       "kind": "list",
+       "always": true
+      },
+      {
+       "col": "other_forecasts.forecasts_read",
+       "path": [
+        "otherForecasts",
+        "forecastsRead"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "other_forecasts.market_read",
+       "path": [
+        "otherForecasts",
+        "marketRead"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "updated",
+       "path": [
+        "updated"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "as_of",
+       "path": [
+        "asOf"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "polling_card",
+       "path": [
+        "pollingCard"
+       ],
+       "kind": "record",
+       "always": true
+      },
+      {
+       "col": "polling_card.generic_ballot",
+       "path": [
+        "pollingCard",
+        "genericBallot"
+       ],
+       "kind": "record",
+       "always": true
+      },
+      {
+       "col": "polling_card.generic_ballot.polls",
+       "path": [
+        "pollingCard",
+        "genericBallot",
+        "polls"
+       ],
+       "kind": "list",
+       "always": true
+      },
+      {
+       "col": "polling_card.generic_ballot.average",
+       "path": [
+        "pollingCard",
+        "genericBallot",
+        "average"
+       ],
+       "kind": "record",
+       "always": true
+      },
+      {
+       "col": "polling_card.generic_ballot.average.diff",
+       "path": [
+        "pollingCard",
+        "genericBallot",
+        "average",
+        "diff"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "polling_card.generic_ballot.average.a",
+       "path": [
+        "pollingCard",
+        "genericBallot",
+        "average",
+        "a"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "polling_card.generic_ballot.average.b",
+       "path": [
+        "pollingCard",
+        "genericBallot",
+        "average",
+        "b"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "polling_card.generic_ballot.average.included_keys",
+       "path": [
+        "pollingCard",
+        "genericBallot",
+        "average",
+        "includedKeys"
+       ],
+       "kind": "list",
+       "always": true
+      },
+      {
+       "col": "polling_card.generic_ballot.trend",
+       "path": [
+        "pollingCard",
+        "genericBallot",
+        "trend"
+       ],
+       "kind": "list",
+       "always": true
+      },
+      {
+       "col": "polling_card.approval",
+       "path": [
+        "pollingCard",
+        "approval"
+       ],
+       "kind": "record",
+       "always": true
+      },
+      {
+       "col": "polling_card.approval.polls",
+       "path": [
+        "pollingCard",
+        "approval",
+        "polls"
+       ],
+       "kind": "list",
+       "always": true
+      },
+      {
+       "col": "polling_card.approval.average",
+       "path": [
+        "pollingCard",
+        "approval",
+        "average"
+       ],
+       "kind": "record",
+       "always": true
+      },
+      {
+       "col": "polling_card.approval.average.diff",
+       "path": [
+        "pollingCard",
+        "approval",
+        "average",
+        "diff"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "polling_card.approval.average.a",
+       "path": [
+        "pollingCard",
+        "approval",
+        "average",
+        "a"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "polling_card.approval.average.b",
+       "path": [
+        "pollingCard",
+        "approval",
+        "average",
+        "b"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "polling_card.approval.average.included_keys",
+       "path": [
+        "pollingCard",
+        "approval",
+        "average",
+        "includedKeys"
+       ],
+       "kind": "list",
+       "always": true
+      },
+      {
+       "col": "polling_card.approval.trend",
+       "path": [
+        "pollingCard",
+        "approval",
+        "trend"
+       ],
+       "kind": "list",
+       "always": true
+      },
+      {
+       "col": "trend",
+       "path": [
+        "trend"
+       ],
+       "kind": "list",
+       "always": true
+      }
+     ]
+    },
+    {
+     "name": "outlook_sims",
+     "pattern": ".sims{}",
+     "keys": [
+      "chamber"
+     ],
+     "fields": [
+      {
+       "col": "race_type",
+       "path": [
+        "raceType"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "sims",
+       "path": [
+        "sims"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "mean_dem",
+       "path": [
+        "meanDem"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "lo80",
+       "path": [
+        "lo80"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "hi80",
+       "path": [
+        "hi80"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "p_dem_control",
+       "path": [
+        "pDemControl"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "control_threshold",
+       "path": [
+        "controlThreshold"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "histogram",
+       "path": [
+        "histogram"
+       ],
+       "kind": "map",
+       "always": true
+      }
+     ]
+    },
+    {
+     "name": "outlook_sims_histogram",
+     "pattern": ".sims{}.histogram{}",
+     "keys": [
+      "chamber",
+      "dem_seats"
+     ],
+     "scalar": true,
+     "fields": [
+      {
+       "col": "value",
+       "path": [],
+       "kind": "num"
+      }
+     ]
+    },
+    {
+     "name": "outlook_other_forecasts_rows",
+     "pattern": ".otherForecasts.rows[]",
+     "keys": [
+      "n"
+     ],
+     "fields": [
+      {
+       "col": "id",
+       "path": [
+        "id"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "name",
+       "path": [
+        "name"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "short",
+       "path": [
+        "short"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "kind",
+       "path": [
+        "kind"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "href",
+       "path": [
+        "href"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "cells",
+       "path": [
+        "cells"
+       ],
+       "kind": "record",
+       "always": true
+      },
+      {
+       "col": "cells.house",
+       "path": [
+        "cells",
+        "house"
+       ],
+       "kind": "record",
+       "always": true
+      },
+      {
+       "col": "cells.house.dem",
+       "path": [
+        "cells",
+        "house",
+        "dem"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "cells.house.rep",
+       "path": [
+        "cells",
+        "house",
+        "rep"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "cells.house.tossups",
+       "path": [
+        "cells",
+        "house",
+        "tossups"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "cells.house.p_dem",
+       "path": [
+        "cells",
+        "house",
+        "pDem"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "cells.senate",
+       "path": [
+        "cells",
+        "senate"
+       ],
+       "kind": "record",
+       "always": true
+      },
+      {
+       "col": "cells.senate.dem",
+       "path": [
+        "cells",
+        "senate",
+        "dem"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "cells.senate.rep",
+       "path": [
+        "cells",
+        "senate",
+        "rep"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "cells.senate.tossups",
+       "path": [
+        "cells",
+        "senate",
+        "tossups"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "cells.senate.p_dem",
+       "path": [
+        "cells",
+        "senate",
+        "pDem"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "cells.governor",
+       "path": [
+        "cells",
+        "governor"
+       ],
+       "kind": "record",
+       "always": true
+      },
+      {
+       "col": "cells.governor.dem",
+       "path": [
+        "cells",
+        "governor",
+        "dem"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "cells.governor.rep",
+       "path": [
+        "cells",
+        "governor",
+        "rep"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "cells.governor.tossups",
+       "path": [
+        "cells",
+        "governor",
+        "tossups"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "cells.governor.p_dem",
+       "path": [
+        "cells",
+        "governor",
+        "pDem"
+       ],
+       "kind": "num"
+      }
+     ]
+    },
+    {
+     "name": "outlook_polling_card_generic_ballot_polls",
+     "pattern": ".pollingCard.genericBallot.polls[]",
+     "keys": [
+      "n"
+     ],
+     "fields": [
+      {
+       "col": "pollster",
+       "path": [
+        "pollster"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "start_date",
+       "path": [
+        "startDate"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "end_date",
+       "path": [
+        "endDate"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "sample",
+       "path": [
+        "sample"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "population",
+       "path": [
+        "population"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "a",
+       "path": [
+        "a"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "b",
+       "path": [
+        "b"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "diff",
+       "path": [
+        "diff"
+       ],
+       "kind": "num"
+      }
+     ]
+    },
+    {
+     "name": "outlook_polling_card_generic_ballot_average_included_keys",
+     "pattern": ".pollingCard.genericBallot.average.includedKeys[]",
+     "keys": [
+      "n"
+     ],
+     "scalar": true,
+     "fields": [
+      {
+       "col": "value",
+       "path": [],
+       "kind": "str"
+      }
+     ]
+    },
+    {
+     "name": "outlook_polling_card_generic_ballot_trend",
+     "pattern": ".pollingCard.genericBallot.trend[]",
+     "keys": [
+      "n"
+     ],
+     "fields": [
+      {
+       "col": "x",
+       "path": [
+        "x"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "a",
+       "path": [
+        "a"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "b",
+       "path": [
+        "b"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "diff",
+       "path": [
+        "diff"
+       ],
+       "kind": "num"
+      }
+     ]
+    },
+    {
+     "name": "outlook_polling_card_approval_polls",
+     "pattern": ".pollingCard.approval.polls[]",
+     "keys": [
+      "n"
+     ],
+     "fields": [
+      {
+       "col": "pollster",
+       "path": [
+        "pollster"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "start_date",
+       "path": [
+        "startDate"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "end_date",
+       "path": [
+        "endDate"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "sample",
+       "path": [
+        "sample"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "population",
+       "path": [
+        "population"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "a",
+       "path": [
+        "a"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "b",
+       "path": [
+        "b"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "diff",
+       "path": [
+        "diff"
+       ],
+       "kind": "num"
+      }
+     ]
+    },
+    {
+     "name": "outlook_polling_card_approval_average_included_keys",
+     "pattern": ".pollingCard.approval.average.includedKeys[]",
+     "keys": [
+      "n"
+     ],
+     "scalar": true,
+     "fields": [
+      {
+       "col": "value",
+       "path": [],
+       "kind": "str"
+      }
+     ]
+    },
+    {
+     "name": "outlook_polling_card_approval_trend",
+     "pattern": ".pollingCard.approval.trend[]",
+     "keys": [
+      "n"
+     ],
+     "fields": [
+      {
+       "col": "x",
+       "path": [
+        "x"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "a",
+       "path": [
+        "a"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "b",
+       "path": [
+        "b"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "diff",
+       "path": [
+        "diff"
+       ],
+       "kind": "num"
+      }
+     ]
+    },
+    {
+     "name": "outlook_trend",
+     "pattern": ".trend[]",
+     "keys": [
+      "n"
+     ],
+     "fields": [
+      {
+       "col": "date",
+       "path": [
+        "date"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "house",
+       "path": [
+        "house"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "senate",
+       "path": [
+        "senate"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "governors",
+       "path": [
+        "governors"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "seats",
+       "path": [
+        "seats"
+       ],
+       "kind": "record",
+       "always": true
+      },
+      {
+       "col": "seats.house",
+       "path": [
+        "seats",
+        "house"
+       ],
+       "kind": "record",
+       "always": true
+      },
+      {
+       "col": "seats.house.mean",
+       "path": [
+        "seats",
+        "house",
+        "mean"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "seats.house.lo80",
+       "path": [
+        "seats",
+        "house",
+        "lo80"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "seats.house.hi80",
+       "path": [
+        "seats",
+        "house",
+        "hi80"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "seats.senate",
+       "path": [
+        "seats",
+        "senate"
+       ],
+       "kind": "record",
+       "always": true
+      },
+      {
+       "col": "seats.senate.mean",
+       "path": [
+        "seats",
+        "senate",
+        "mean"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "seats.senate.lo80",
+       "path": [
+        "seats",
+        "senate",
+        "lo80"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "seats.senate.hi80",
+       "path": [
+        "seats",
+        "senate",
+        "hi80"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "seats.governor",
+       "path": [
+        "seats",
+        "governor"
+       ],
+       "kind": "record",
+       "always": true
+      },
+      {
+       "col": "seats.governor.mean",
+       "path": [
+        "seats",
+        "governor",
+        "mean"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "seats.governor.lo80",
+       "path": [
+        "seats",
+        "governor",
+        "lo80"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "seats.governor.hi80",
+       "path": [
+        "seats",
+        "governor",
+        "hi80"
+       ],
+       "kind": "num"
+      }
+     ]
+    }
+   ],
+   "sha256": "a6de3aeb667931401a8030c734ee120ae5fedbaf5d3e6dc74bc191bebda4fcd0",
+   "text": "compact"
+  },
+  "history.json": {
+   "name": "history",
+   "tables": [
+    {
+     "name": "history",
+     "pattern": "",
+     "keys": [],
+     "fields": [
+      {
+       "col": "generated_at",
+       "path": [
+        "generatedAt"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "days",
+       "path": [
+        "days"
+       ],
+       "kind": "list",
+       "always": true
+      },
+      {
+       "col": "races",
+       "path": [
+        "races"
+       ],
+       "kind": "map",
+       "always": true
+      }
+     ]
+    },
+    {
+     "name": "history_days",
+     "pattern": ".days[]",
+     "keys": [
+      "n"
+     ],
+     "fields": [
+      {
+       "col": "date",
+       "path": [
+        "date"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "gb",
+       "path": [
+        "gb"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "chambers",
+       "path": [
+        "chambers"
+       ],
+       "kind": "record",
+       "always": true
+      },
+      {
+       "col": "chambers.house",
+       "path": [
+        "chambers",
+        "house"
+       ],
+       "kind": "record",
+       "always": true
+      },
+      {
+       "col": "chambers.house.mean_dem",
+       "path": [
+        "chambers",
+        "house",
+        "meanDem"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "chambers.house.lo80",
+       "path": [
+        "chambers",
+        "house",
+        "lo80"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "chambers.house.hi80",
+       "path": [
+        "chambers",
+        "house",
+        "hi80"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "chambers.house.p_dem_control",
+       "path": [
+        "chambers",
+        "house",
+        "pDemControl"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "chambers.senate",
+       "path": [
+        "chambers",
+        "senate"
+       ],
+       "kind": "record",
+       "always": true
+      },
+      {
+       "col": "chambers.senate.mean_dem",
+       "path": [
+        "chambers",
+        "senate",
+        "meanDem"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "chambers.senate.lo80",
+       "path": [
+        "chambers",
+        "senate",
+        "lo80"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "chambers.senate.hi80",
+       "path": [
+        "chambers",
+        "senate",
+        "hi80"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "chambers.senate.p_dem_control",
+       "path": [
+        "chambers",
+        "senate",
+        "pDemControl"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "chambers.governor",
+       "path": [
+        "chambers",
+        "governor"
+       ],
+       "kind": "record",
+       "always": true
+      },
+      {
+       "col": "chambers.governor.mean_dem",
+       "path": [
+        "chambers",
+        "governor",
+        "meanDem"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "chambers.governor.lo80",
+       "path": [
+        "chambers",
+        "governor",
+        "lo80"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "chambers.governor.hi80",
+       "path": [
+        "chambers",
+        "governor",
+        "hi80"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "chambers.governor.p_dem_control",
+       "path": [
+        "chambers",
+        "governor",
+        "pDemControl"
+       ],
+       "kind": "num"
+      }
+     ]
+    },
+    {
+     "name": "history_races",
+     "pattern": ".races{}",
+     "keys": [
+      "race"
+     ],
+     "fields": [
+      {
+       "col": "m",
+       "path": [
+        "m"
+       ],
+       "kind": "nums"
+      },
+      {
+       "col": "p",
+       "path": [
+        "p"
+       ],
+       "kind": "nums"
+      }
+     ]
+    }
+   ],
+   "sha256": "4a59996089216eda6a558ab22d9b5ba896400d2726e242c3b255f62493fafe3e",
+   "text": "compact"
+  },
+  "projections.json": {
+   "name": "projections",
+   "tables": [
+    {
+     "name": "projections_summary",
+     "pattern": "",
+     "keys": [],
+     "fields": [
+      {
+       "col": "races",
+       "path": [
+        "races"
+       ],
+       "kind": "map",
+       "always": true
+      },
+      {
+       "col": "implied_generic_ballot",
+       "path": [
+        "impliedGenericBallot"
+       ],
+       "kind": "record",
+       "always": true
+      },
+      {
+       "col": "implied_generic_ballot.offices",
+       "path": [
+        "impliedGenericBallot",
+        "offices"
+       ],
+       "kind": "list",
+       "always": true
+      },
+      {
+       "col": "implied_generic_ballot.house",
+       "path": [
+        "impliedGenericBallot",
+        "house"
+       ],
+       "kind": "record",
+       "always": true
+      },
+      {
+       "col": "implied_generic_ballot.house.all",
+       "path": [
+        "impliedGenericBallot",
+        "house",
+        "all"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "implied_generic_ballot.house.contested_only",
+       "path": [
+        "impliedGenericBallot",
+        "house",
+        "contestedOnly"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "implied_generic_ballot.house.contested_equal_weight",
+       "path": [
+        "impliedGenericBallot",
+        "house",
+        "contestedEqualWeight"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "implied_generic_ballot.house.contested_races",
+       "path": [
+        "impliedGenericBallot",
+        "house",
+        "contestedRaces"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "implied_generic_ballot.house.decided_races",
+       "path": [
+        "impliedGenericBallot",
+        "house",
+        "decidedRaces"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "implied_generic_ballot.house.decided_net_votes",
+       "path": [
+        "impliedGenericBallot",
+        "house",
+        "decidedNetVotes"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "implied_generic_ballot.polling",
+       "path": [
+        "impliedGenericBallot",
+        "polling"
+       ],
+       "kind": "record",
+       "always": true
+      },
+      {
+       "col": "implied_generic_ballot.polling.gb",
+       "path": [
+        "impliedGenericBallot",
+        "polling",
+        "gb"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "implied_generic_ballot.polling.pv_hat",
+       "path": [
+        "impliedGenericBallot",
+        "polling",
+        "pvHat"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "implied_generic_ballot.polling.e_hat",
+       "path": [
+        "impliedGenericBallot",
+        "polling",
+        "eHat"
+       ],
+       "kind": "num"
+      }
+     ]
+    },
+    {
+     "name": "projections_races",
+     "pattern": ".races{}",
+     "keys": [
+      "race_type"
+     ],
+     "fields": [
+      {
+       "col": "_",
+       "path": [],
+       "kind": "map",
+       "always": true
+      }
+     ],
+     "implied": true
+    },
+    {
+     "name": "projections",
+     "pattern": ".races{}{}",
+     "keys": [
+      "race_type",
+      "race"
+     ],
+     "fields": [
+      {
+       "col": "office",
+       "path": [
+        "office"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "race_id",
+       "path": [
+        "raceId"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "label",
+       "path": [
+        "label"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "contest",
+       "path": [
+        "contest"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "margin",
+       "path": [
+        "margin"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "shift",
+       "path": [
+        "shift"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "votes",
+       "path": [
+        "votes"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "dem_votes",
+       "path": [
+        "demVotes"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "rep_votes",
+       "path": [
+        "repVotes"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "oth_votes",
+       "path": [
+        "othVotes"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "dem_name",
+       "path": [
+        "demName"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "rep_name",
+       "path": [
+        "repName"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "dem_party",
+       "path": [
+        "demParty"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "rep_party",
+       "path": [
+        "repParty"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "shares",
+       "path": [
+        "shares"
+       ],
+       "kind": "record",
+       "always": true
+      },
+      {
+       "col": "shares.rep",
+       "path": [
+        "shares",
+        "rep"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "shares.dem",
+       "path": [
+        "shares",
+        "dem"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "shares.oth",
+       "path": [
+        "shares",
+        "oth"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "interval80",
+       "path": [
+        "interval80"
+       ],
+       "kind": "nums"
+      },
+      {
+       "col": "turnout",
+       "path": [
+        "turnout"
+       ],
+       "kind": "record",
+       "always": true
+      },
+      {
+       "col": "turnout.low",
+       "path": [
+        "turnout",
+        "low"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "turnout.high",
+       "path": [
+        "turnout",
+        "high"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "turnout.cvap",
+       "path": [
+        "turnout",
+        "cvap"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "turnout.rate",
+       "path": [
+        "turnout",
+        "rate"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "turnout.prior",
+       "path": [
+        "turnout",
+        "prior"
+       ],
+       "kind": "record"
+      },
+      {
+       "col": "turnout.prior.year",
+       "path": [
+        "turnout",
+        "prior",
+        "year"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "turnout.prior.votes",
+       "path": [
+        "turnout",
+        "prior",
+        "votes"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "counties",
+       "path": [
+        "counties"
+       ],
+       "kind": "list",
+       "always": true
+      }
+     ]
+    },
+    {
+     "name": "projection_counties",
+     "pattern": ".races{}{}.counties[]",
+     "keys": [
+      "race_type",
+      "race",
+      "n"
+     ],
+     "fields": [
+      {
+       "col": "fips",
+       "path": [
+        "fips"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "name",
+       "path": [
+        "name"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "share",
+       "path": [
+        "share"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "votes",
+       "path": [
+        "votes"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "lean",
+       "path": [
+        "lean"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "lean_basis",
+       "path": [
+        "leanBasis"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "tpl",
+       "path": [
+        "tpl"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "piece_deviation",
+       "path": [
+        "pieceDeviation"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "dem_votes",
+       "path": [
+        "demVotes"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "rep_votes",
+       "path": [
+        "repVotes"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "oth_votes",
+       "path": [
+        "othVotes"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "dem_pct",
+       "path": [
+        "demPct"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "rep_pct",
+       "path": [
+        "repPct"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "margin",
+       "path": [
+        "margin"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "benchmark",
+       "path": [
+        "benchmark"
+       ],
+       "kind": "num"
+      }
+     ]
+    },
+    {
+     "name": "projections_implied_generic_ballot",
+     "pattern": ".impliedGenericBallot.offices[]",
+     "keys": [
+      "n"
+     ],
+     "fields": [
+      {
+       "col": "office",
+       "path": [
+        "office"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "races",
+       "path": [
+        "races"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "votes",
+       "path": [
+        "votes"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "dem_votes",
+       "path": [
+        "demVotes"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "rep_votes",
+       "path": [
+        "repVotes"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "dem_pct",
+       "path": [
+        "demPct"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "rep_pct",
+       "path": [
+        "repPct"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "margin",
+       "path": [
+        "margin"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "two_party_margin",
+       "path": [
+        "twoPartyMargin"
+       ],
+       "kind": "num"
+      }
+     ]
+    }
+   ],
+   "sha256": "bf7f7d0440e0b343c9e95272df36d744ed57ae7636ce54154536c728f9c17cda",
+   "text": "compact"
+  },
+  "turnout.json": {
+   "name": "turnout",
+   "tables": [
+    {
+     "name": "turnout",
+     "pattern": "",
+     "keys": [],
+     "fields": [
+      {
+       "col": "project_all",
+       "path": [
+        "projectAll"
+       ],
+       "kind": "list",
+       "always": true
+      },
+      {
+       "col": "national",
+       "path": [
+        "national"
+       ],
+       "kind": "record",
+       "always": true
+      },
+      {
+       "col": "national.house_votes",
+       "path": [
+        "national",
+        "houseVotes"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "national.low",
+       "path": [
+        "national",
+        "low"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "national.high",
+       "path": [
+        "national",
+        "high"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "national.cvap",
+       "path": [
+        "national",
+        "cvap"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "national.rate",
+       "path": [
+        "national",
+        "rate"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "national.basis",
+       "path": [
+        "national",
+        "basis"
+       ],
+       "kind": "list",
+       "always": true
+      },
+      {
+       "col": "states",
+       "path": [
+        "states"
+       ],
+       "kind": "list",
+       "always": true
+      },
+      {
+       "col": "state_slices",
+       "path": [
+        "stateSlices"
+       ],
+       "kind": "map",
+       "always": true
+      },
+      {
+       "col": "county_slice",
+       "path": [
+        "countySlice"
+       ],
+       "kind": "record",
+       "always": true
+      },
+      {
+       "col": "county_slice.entries",
+       "path": [
+        "countySlice",
+        "entries"
+       ],
+       "kind": "map",
+       "always": true
+      },
+      {
+       "col": "levels",
+       "path": [
+        "levels"
+       ],
+       "kind": "map",
+       "always": true
+      }
+     ]
+    },
+    {
+     "name": "turnout_races",
+     "pattern": ".projectAll[]",
+     "keys": [
+      "n"
+     ],
+     "fields": [
+      {
+       "col": "id",
+       "path": [
+        "id"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "office",
+       "path": [
+        "office"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "state",
+       "path": [
+        "state"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "label",
+       "path": [
+        "label"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "special",
+       "path": [
+        "special"
+       ],
+       "kind": "bool"
+      },
+      {
+       "col": "votes",
+       "path": [
+        "votes"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "low",
+       "path": [
+        "low"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "high",
+       "path": [
+        "high"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "cvap",
+       "path": [
+        "cvap"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "rate",
+       "path": [
+        "rate"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "prior",
+       "path": [
+        "prior"
+       ],
+       "kind": "record"
+      },
+      {
+       "col": "prior.year",
+       "path": [
+        "prior",
+        "year"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "prior.votes",
+       "path": [
+        "prior",
+        "votes"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "pres2024",
+       "path": [
+        "pres2024"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "counties",
+       "path": [
+        "counties"
+       ],
+       "kind": "list",
+       "always": true
+      }
+     ]
+    },
+    {
+     "name": "turnout_race_counties",
+     "pattern": ".projectAll[].counties[]",
+     "keys": [
+      "n",
+      "n2"
+     ],
+     "fields": [
+      {
+       "col": "fips",
+       "path": [
+        "fips"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "name",
+       "path": [
+        "name"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "pres2024",
+       "path": [
+        "pres2024"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "midterm_ratio",
+       "path": [
+        "midtermRatio"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "office_factor",
+       "path": [
+        "officeFactor"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "share",
+       "path": [
+        "share"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "votes",
+       "path": [
+        "votes"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "low",
+       "path": [
+        "low"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "high",
+       "path": [
+        "high"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "cvap",
+       "path": [
+        "cvap"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "rate",
+       "path": [
+        "rate"
+       ],
+       "kind": "num"
+      }
+     ]
+    },
+    {
+     "name": "turnout_national_basis",
+     "pattern": ".national.basis[]",
+     "keys": [
+      "n"
+     ],
+     "fields": [
+      {
+       "col": "year",
+       "path": [
+        "year"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "house_votes",
+       "path": [
+        "houseVotes"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "top_votes",
+       "path": [
+        "topVotes"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "cvap",
+       "path": [
+        "cvap"
+       ],
+       "kind": "num"
+      }
+     ]
+    },
+    {
+     "name": "turnout_states",
+     "pattern": ".states[]",
+     "keys": [
+      "n"
+     ],
+     "scalar": true,
+     "fields": [
+      {
+       "col": "value",
+       "path": [],
+       "kind": "str"
+      }
+     ]
+    },
+    {
+     "name": "turnout_state_slices",
+     "pattern": ".stateSlices{}",
+     "keys": [
+      "slice_state"
+     ],
+     "fields": [
+      {
+       "col": "state",
+       "path": [
+        "state"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "races",
+       "path": [
+        "races"
+       ],
+       "kind": "list",
+       "always": true
+      }
+     ]
+    },
+    {
+     "name": "turnout_state_slices_races",
+     "pattern": ".stateSlices{}.races[]",
+     "keys": [
+      "slice_state",
+      "n"
+     ],
+     "fields": [
+      {
+       "col": "id",
+       "path": [
+        "id"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "office",
+       "path": [
+        "office"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "state",
+       "path": [
+        "state"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "label",
+       "path": [
+        "label"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "special",
+       "path": [
+        "special"
+       ],
+       "kind": "bool"
+      },
+      {
+       "col": "votes",
+       "path": [
+        "votes"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "low",
+       "path": [
+        "low"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "high",
+       "path": [
+        "high"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "cvap",
+       "path": [
+        "cvap"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "rate",
+       "path": [
+        "rate"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "prior",
+       "path": [
+        "prior"
+       ],
+       "kind": "record"
+      },
+      {
+       "col": "prior.year",
+       "path": [
+        "prior",
+        "year"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "prior.votes",
+       "path": [
+        "prior",
+        "votes"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "pres2024",
+       "path": [
+        "pres2024"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "counties",
+       "path": [
+        "counties"
+       ],
+       "kind": "list",
+       "always": true
+      }
+     ]
+    },
+    {
+     "name": "turnout_state_slices_races_counties",
+     "pattern": ".stateSlices{}.races[].counties[]",
+     "keys": [
+      "slice_state",
+      "n",
+      "n2"
+     ],
+     "fields": [
+      {
+       "col": "fips",
+       "path": [
+        "fips"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "name",
+       "path": [
+        "name"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "pres2024",
+       "path": [
+        "pres2024"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "midterm_ratio",
+       "path": [
+        "midtermRatio"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "office_factor",
+       "path": [
+        "officeFactor"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "share",
+       "path": [
+        "share"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "votes",
+       "path": [
+        "votes"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "low",
+       "path": [
+        "low"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "high",
+       "path": [
+        "high"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "cvap",
+       "path": [
+        "cvap"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "rate",
+       "path": [
+        "rate"
+       ],
+       "kind": "num"
+      }
+     ]
+    },
+    {
+     "name": "turnout_counties",
+     "pattern": ".countySlice.entries{}",
+     "keys": [
+      "county"
+     ],
+     "fields": [
+      {
+       "col": "name",
+       "path": [
+        "name"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "state",
+       "path": [
+        "state"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "cvap",
+       "path": [
+        "cvap"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "votes",
+       "path": [
+        "votes"
+       ],
+       "kind": "record",
+       "always": true
+      },
+      {
+       "col": "votes.senate",
+       "path": [
+        "votes",
+        "senate"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "votes.governor",
+       "path": [
+        "votes",
+        "governor"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "votes.house",
+       "path": [
+        "votes",
+        "house"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "low",
+       "path": [
+        "low"
+       ],
+       "kind": "record",
+       "always": true
+      },
+      {
+       "col": "low.senate",
+       "path": [
+        "low",
+        "senate"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "low.governor",
+       "path": [
+        "low",
+        "governor"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "low.house",
+       "path": [
+        "low",
+        "house"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "high",
+       "path": [
+        "high"
+       ],
+       "kind": "record",
+       "always": true
+      },
+      {
+       "col": "high.senate",
+       "path": [
+        "high",
+        "senate"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "high.governor",
+       "path": [
+        "high",
+        "governor"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "high.house",
+       "path": [
+        "high",
+        "house"
+       ],
+       "kind": "num"
+      }
+     ]
+    },
+    {
+     "name": "turnout_levels",
+     "pattern": ".levels{}",
+     "keys": [
+      "level_state"
+     ],
+     "fields": [
+      {
+       "col": "state",
+       "path": [
+        "state"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "cvap",
+       "path": [
+        "cvap"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "rate",
+       "path": [
+        "rate"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "rate_by",
+       "path": [
+        "rateBy"
+       ],
+       "kind": "map",
+       "always": true
+      },
+      {
+       "col": "ticket_factor",
+       "path": [
+        "ticketFactor"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "competitiveness",
+       "path": [
+        "competitiveness"
+       ],
+       "kind": "map",
+       "always": true
+      },
+      {
+       "col": "votes",
+       "path": [
+        "votes"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "low",
+       "path": [
+        "low"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "high",
+       "path": [
+        "high"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "office_factor",
+       "path": [
+        "officeFactor"
+       ],
+       "kind": "record",
+       "always": true
+      },
+      {
+       "col": "office_factor.senate",
+       "path": [
+        "officeFactor",
+        "senate"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "office_factor.governor",
+       "path": [
+        "officeFactor",
+        "governor"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "house_dropoff",
+       "path": [
+        "houseDropoff"
+       ],
+       "kind": "num"
+      }
+     ]
+    },
+    {
+     "name": "turnout_levels_rate_by",
+     "pattern": ".levels{}.rateBy{}",
+     "keys": [
+      "level_state",
+      "year"
+     ],
+     "scalar": true,
+     "fields": [
+      {
+       "col": "value",
+       "path": [],
+       "kind": "num"
+      }
+     ]
+    },
+    {
+     "name": "turnout_levels_competitiveness",
+     "pattern": ".levels{}.competitiveness{}",
+     "keys": [
+      "level_state",
+      "year"
+     ],
+     "fields": [
+      {
+       "col": "factor",
+       "path": [
+        "factor"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "basis_margin",
+       "path": [
+        "basisMargin"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "target_margin",
+       "path": [
+        "targetMargin"
+       ],
+       "kind": "num"
+      }
+     ]
+    }
+   ],
+   "sha256": "ba89fbf6b479cb1ce492e7790ae81955ac0a5d545b8a816fecdf3ef6e002d0d1",
+   "text": "compact"
+  },
+  "state-leg-chambers.json": {
+   "name": "state_leg_chambers",
+   "tables": [
+    {
+     "name": "state_leg_chambers",
+     "pattern": "{}",
+     "keys": [
+      "chamber_key"
+     ],
+     "fields": [
+      {
+       "col": "chamber",
+       "path": [
+        "chamber"
+       ],
+       "kind": "record"
+      },
+      {
+       "col": "chamber.abbr",
+       "path": [
+        "chamber",
+        "abbr"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "chamber.chamber",
+       "path": [
+        "chamber",
+        "chamber"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "chamber.year",
+       "path": [
+        "chamber",
+        "year"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "chamber.total_seats",
+       "path": [
+        "chamber",
+        "totalSeats"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "chamber.seats_up",
+       "path": [
+        "chamber",
+        "seatsUp"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "chamber.holdover",
+       "path": [
+        "chamber",
+        "holdover"
+       ],
+       "kind": "record"
+      },
+      {
+       "col": "chamber.holdover.dem",
+       "path": [
+        "chamber",
+        "holdover",
+        "dem"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "chamber.holdover.rep",
+       "path": [
+        "chamber",
+        "holdover",
+        "rep"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "chamber.holdover.oth",
+       "path": [
+        "chamber",
+        "holdover",
+        "oth"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "chamber.decided",
+       "path": [
+        "chamber",
+        "decided"
+       ],
+       "kind": "record"
+      },
+      {
+       "col": "chamber.decided.dem",
+       "path": [
+        "chamber",
+        "decided",
+        "dem"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "chamber.decided.rep",
+       "path": [
+        "chamber",
+        "decided",
+        "rep"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "chamber.decided.oth",
+       "path": [
+        "chamber",
+        "decided",
+        "oth"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "chamber.expected_dem",
+       "path": [
+        "chamber",
+        "expectedDem"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "chamber.expected_rep",
+       "path": [
+        "chamber",
+        "expectedRep"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "chamber.expected_oth",
+       "path": [
+        "chamber",
+        "expectedOth"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "chamber.favored",
+       "path": [
+        "chamber",
+        "favored"
+       ],
+       "kind": "record"
+      },
+      {
+       "col": "chamber.favored.dem",
+       "path": [
+        "chamber",
+        "favored",
+        "dem"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "chamber.favored.rep",
+       "path": [
+        "chamber",
+        "favored",
+        "rep"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "chamber.favored.oth",
+       "path": [
+        "chamber",
+        "favored",
+        "oth"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "chamber.favored.none",
+       "path": [
+        "chamber",
+        "favored",
+        "none"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "chamber.lo80",
+       "path": [
+        "chamber",
+        "lo80"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "chamber.hi80",
+       "path": [
+        "chamber",
+        "hi80"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "chamber.majority",
+       "path": [
+        "chamber",
+        "majority"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "chamber.supermajority",
+       "path": [
+        "chamber",
+        "supermajority"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "chamber.p_dem_control",
+       "path": [
+        "chamber",
+        "pDemControl"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "chamber.p_rep_control",
+       "path": [
+        "chamber",
+        "pRepControl"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "chamber.p_dem_super",
+       "path": [
+        "chamber",
+        "pDemSuper"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "chamber.p_rep_super",
+       "path": [
+        "chamber",
+        "pRepSuper"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "chamber.outcomes",
+       "path": [
+        "chamber",
+        "outcomes"
+       ],
+       "kind": "record"
+      },
+      {
+       "col": "chamber.outcomes.d_super",
+       "path": [
+        "chamber",
+        "outcomes",
+        "dSuper"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "chamber.outcomes.d_maj",
+       "path": [
+        "chamber",
+        "outcomes",
+        "dMaj"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "chamber.outcomes.tie",
+       "path": [
+        "chamber",
+        "outcomes",
+        "tie"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "chamber.outcomes.none",
+       "path": [
+        "chamber",
+        "outcomes",
+        "none"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "chamber.outcomes.r_maj",
+       "path": [
+        "chamber",
+        "outcomes",
+        "rMaj"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "chamber.outcomes.r_super",
+       "path": [
+        "chamber",
+        "outcomes",
+        "rSuper"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "chamber.unprojected",
+       "path": [
+        "chamber",
+        "unprojected"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "chamber.sims",
+       "path": [
+        "chamber",
+        "sims"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "popular_vote",
+       "path": [
+        "popularVote"
+       ],
+       "kind": "record"
+      },
+      {
+       "col": "popular_vote.abbr",
+       "path": [
+        "popularVote",
+        "abbr"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "popular_vote.chamber",
+       "path": [
+        "popularVote",
+        "chamber"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "popular_vote.year",
+       "path": [
+        "popularVote",
+        "year"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "popular_vote.level",
+       "path": [
+        "popularVote",
+        "level"
+       ],
+       "kind": "record"
+      },
+      {
+       "col": "popular_vote.level.votes",
+       "path": [
+        "popularVote",
+        "level",
+        "votes"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "popular_vote.level.low",
+       "path": [
+        "popularVote",
+        "level",
+        "low"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "popular_vote.level.high",
+       "path": [
+        "popularVote",
+        "level",
+        "high"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "popular_vote.chamber_factor",
+       "path": [
+        "popularVote",
+        "chamberFactor"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "popular_vote.chamber_mean_factor",
+       "path": [
+        "popularVote",
+        "chamberMeanFactor"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "popular_vote.prints_unopposed",
+       "path": [
+        "popularVote",
+        "printsUnopposed"
+       ],
+       "kind": "bool"
+      },
+      {
+       "col": "popular_vote.other_shares",
+       "path": [
+        "popularVote",
+        "otherShares"
+       ],
+       "kind": "record"
+      },
+      {
+       "col": "popular_vote.other_shares.contested_with_o",
+       "path": [
+        "popularVote",
+        "otherShares",
+        "contestedWithO"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "popular_vote.other_shares.contested_no_o",
+       "path": [
+        "popularVote",
+        "otherShares",
+        "contestedNoO"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "popular_vote.other_shares.one_party_with_o",
+       "path": [
+        "popularVote",
+        "otherShares",
+        "onePartyWithO"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "popular_vote.other_shares.races",
+       "path": [
+        "popularVote",
+        "otherShares",
+        "races"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "popular_vote.raw",
+       "path": [
+        "popularVote",
+        "raw"
+       ],
+       "kind": "record"
+      },
+      {
+       "col": "popular_vote.raw.votes",
+       "path": [
+        "popularVote",
+        "raw",
+        "votes"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "popular_vote.raw.dem",
+       "path": [
+        "popularVote",
+        "raw",
+        "dem"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "popular_vote.raw.rep",
+       "path": [
+        "popularVote",
+        "raw",
+        "rep"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "popular_vote.raw.oth",
+       "path": [
+        "popularVote",
+        "raw",
+        "oth"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "popular_vote.raw.margin",
+       "path": [
+        "popularVote",
+        "raw",
+        "margin"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "popular_vote.raw.districts",
+       "path": [
+        "popularVote",
+        "raw",
+        "districts"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "popular_vote.raw.uncounted",
+       "path": [
+        "popularVote",
+        "raw",
+        "uncounted"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "popular_vote.adjusted",
+       "path": [
+        "popularVote",
+        "adjusted"
+       ],
+       "kind": "record"
+      },
+      {
+       "col": "popular_vote.adjusted.votes",
+       "path": [
+        "popularVote",
+        "adjusted",
+        "votes"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "popular_vote.adjusted.dem",
+       "path": [
+        "popularVote",
+        "adjusted",
+        "dem"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "popular_vote.adjusted.rep",
+       "path": [
+        "popularVote",
+        "adjusted",
+        "rep"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "popular_vote.adjusted.oth",
+       "path": [
+        "popularVote",
+        "adjusted",
+        "oth"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "popular_vote.adjusted.margin",
+       "path": [
+        "popularVote",
+        "adjusted",
+        "margin"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "popular_vote.adjusted.districts",
+       "path": [
+        "popularVote",
+        "adjusted",
+        "districts"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "popular_vote.adjusted.imputed",
+       "path": [
+        "popularVote",
+        "adjusted",
+        "imputed"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "popular_vote.adjusted.skipped",
+       "path": [
+        "popularVote",
+        "adjusted",
+        "skipped"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "popular_vote.low",
+       "path": [
+        "popularVote",
+        "low"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "popular_vote.high",
+       "path": [
+        "popularVote",
+        "high"
+       ],
+       "kind": "num"
+      }
+     ]
+    }
+   ],
+   "sha256": "4429eb240b2f46df387b074ec9ffcdb8122bc3def7951214d45a7f771f156ef5",
+   "text": "compact"
+  },
+  "state-leg-districts.json": {
+   "name": "state_leg_district_file",
+   "tables": [
+    {
+     "name": "state_leg_district_file",
+     "pattern": "",
+     "keys": [],
+     "fields": [
+      {
+       "col": "chambers",
+       "path": [
+        "chambers"
+       ],
+       "kind": "map",
+       "always": true
+      },
+      {
+       "col": "lone_districts",
+       "path": [
+        "loneDistricts"
+       ],
+       "kind": "map",
+       "always": true
+      }
+     ]
+    },
+    {
+     "name": "state_leg_district_sets",
+     "pattern": ".chambers{}",
+     "keys": [
+      "chamber_key"
+     ],
+     "fields": [
+      {
+       "col": "chamber",
+       "path": [
+        "chamber"
+       ],
+       "kind": "list"
+      },
+      {
+       "col": "popular_vote",
+       "path": [
+        "popularVote"
+       ],
+       "kind": "list"
+      }
+     ]
+    },
+    {
+     "name": "state_leg_districts",
+     "pattern": ".chambers{}.chamber[]",
+     "keys": [
+      "chamber_key",
+      "n"
+     ],
+     "fields": [
+      {
+       "col": "key",
+       "path": [
+        "key"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "label",
+       "path": [
+        "label"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "rows",
+       "path": [
+        "rows"
+       ],
+       "kind": "list",
+       "always": true
+      },
+      {
+       "col": "lean",
+       "path": [
+        "lean"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "beta",
+       "path": [
+        "beta"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "env_pts",
+       "path": [
+        "envPts"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "inc_sign",
+       "path": [
+        "incSign"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "inc_pts",
+       "path": [
+        "incPts"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "money",
+       "path": [
+        "money"
+       ],
+       "kind": "record"
+      },
+      {
+       "col": "money.gap_pct",
+       "path": [
+        "money",
+        "gapPct"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "money.structural_gap_pct",
+       "path": [
+        "money",
+        "structuralGapPct"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "money.residual_gap_pct",
+       "path": [
+        "money",
+        "residualGapPct"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "money.scale",
+       "path": [
+        "money",
+        "scale"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "money.pts",
+       "path": [
+        "money",
+        "pts"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "margin",
+       "path": [
+        "margin"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "sigma",
+       "path": [
+        "sigma"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "p_d",
+       "path": [
+        "pD"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "rating",
+       "path": [
+        "rating"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "contest",
+       "path": [
+        "contest"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "seats",
+       "path": [
+        "seats"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "guaranteed",
+       "path": [
+        "guaranteed"
+       ],
+       "kind": "record",
+       "always": true
+      },
+      {
+       "col": "guaranteed.dem",
+       "path": [
+        "guaranteed",
+        "dem"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "guaranteed.rep",
+       "path": [
+        "guaranteed",
+        "rep"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "contested_seats",
+       "path": [
+        "contestedSeats"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "candidates2026",
+       "path": [
+        "candidates2026"
+       ],
+       "kind": "record"
+      },
+      {
+       "col": "candidates2026.candidates",
+       "path": [
+        "candidates2026",
+        "candidates"
+       ],
+       "kind": "list"
+      },
+      {
+       "col": "candidates2026.special",
+       "path": [
+        "candidates2026",
+        "special"
+       ],
+       "kind": "record"
+      },
+      {
+       "col": "candidates2026.special.term_ends",
+       "path": [
+        "candidates2026",
+        "special",
+        "termEnds"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "candidates2026.special.vacancy",
+       "path": [
+        "candidates2026",
+        "special",
+        "vacancy"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "candidates2026.seats",
+       "path": [
+        "candidates2026",
+        "seats"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "indep",
+       "path": [
+        "indep"
+       ],
+       "kind": "record"
+      },
+      {
+       "col": "indep.name",
+       "path": [
+        "indep",
+        "name"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "indep.party_label",
+       "path": [
+        "indep",
+        "partyLabel"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "indep.slot",
+       "path": [
+        "indep",
+        "slot"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "indep.opponent",
+       "path": [
+        "indep",
+        "opponent"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "indep.basis",
+       "path": [
+        "indep",
+        "basis"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "indep.endorsed_by",
+       "path": [
+        "indep",
+        "endorsedBy"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "indep.note",
+       "path": [
+        "indep",
+        "note"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "indep.record",
+       "path": [
+        "indep",
+        "record"
+       ],
+       "kind": "list"
+      },
+      {
+       "col": "indep.personal",
+       "path": [
+        "indep",
+        "personal"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "indep.advantage",
+       "path": [
+        "indep",
+        "advantage"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "indep.same_electorate",
+       "path": [
+        "indep",
+        "sameElectorate"
+       ],
+       "kind": "bool"
+      },
+      {
+       "col": "indep.seats",
+       "path": [
+        "indep",
+        "seats"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "p_i",
+       "path": [
+        "pI"
+       ],
+       "kind": "num"
+      }
+     ]
+    },
+    {
+     "name": "state_leg_district_buildup",
+     "pattern": ".chambers{}.chamber[].rows[]",
+     "keys": [
+      "chamber_key",
+      "n",
+      "n2"
+     ],
+     "fields": [
+      {
+       "col": "year",
+       "path": [
+        "year"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "kind",
+       "path": [
+        "kind"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "label",
+       "path": [
+        "label"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "era",
+       "path": [
+        "era"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "raw",
+       "path": [
+        "raw"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "relocated",
+       "path": [
+        "relocated"
+       ],
+       "kind": "bool"
+      },
+      {
+       "col": "coverage",
+       "path": [
+        "coverage"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "pres_delta",
+       "path": [
+        "presDelta"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "inc_sign",
+       "path": [
+        "incSign"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "inc_pts",
+       "path": [
+        "incPts"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "env_pts",
+       "path": [
+        "envPts"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "money_pts",
+       "path": [
+        "moneyPts"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "gap_pts",
+       "path": [
+        "gapPts"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "nm",
+       "path": [
+        "NM"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "huber",
+       "path": [
+        "huber"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "weight",
+       "path": [
+        "weight"
+       ],
+       "kind": "num"
+      }
+     ]
+    },
+    {
+     "name": "state_leg_district_candidates",
+     "pattern": ".chambers{}.chamber[].candidates2026.candidates[]",
+     "keys": [
+      "chamber_key",
+      "n",
+      "n2"
+     ],
+     "fields": [
+      {
+       "col": "incumbent",
+       "path": [
+        "incumbent"
+       ],
+       "kind": "bool"
+      },
+      {
+       "col": "name",
+       "path": [
+        "name"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "party",
+       "path": [
+        "party"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "party_label",
+       "path": [
+        "partyLabel"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "special",
+       "path": [
+        "special"
+       ],
+       "kind": "bool"
+      },
+      {
+       "col": "write_in",
+       "path": [
+        "writeIn"
+       ],
+       "kind": "bool"
+      },
+      {
+       "col": "canceled_general",
+       "path": [
+        "canceledGeneral"
+       ],
+       "kind": "bool"
+      },
+      {
+       "col": "post",
+       "path": [
+        "post"
+       ],
+       "kind": "str"
+      }
+     ],
+     "orders": [
+      [
+       "incumbent",
+       "name",
+       "party"
+      ],
+      [
+       "name",
+       "party",
+       "party_label"
+      ],
+      [
+       "name",
+       "party"
+      ],
+      [
+       "incumbent",
+       "name",
+       "party",
+       "party_label"
+      ],
+      [
+       "name",
+       "party",
+       "special"
+      ],
+      [
+       "name",
+       "party",
+       "party_label",
+       "write_in"
+      ],
+      [
+       "name",
+       "party",
+       "write_in"
+      ],
+      [
+       "name",
+       "party",
+       "incumbent",
+       "special"
+      ],
+      [
+       "canceled_general",
+       "incumbent",
+       "name",
+       "party"
+      ],
+      [
+       "canceled_general",
+       "name",
+       "party"
+      ],
+      [
+       "name",
+       "party",
+       "party_label",
+       "special"
+      ],
+      [
+       "name",
+       "party",
+       "post"
+      ],
+      [
+       "incumbent",
+       "name",
+       "party",
+       "post"
+      ],
+      [
+       "name",
+       "party",
+       "party_label",
+       "post"
+      ],
+      [
+       "incumbent",
+       "name",
+       "party",
+       "party_label",
+       "write_in"
+      ],
+      [
+       "name",
+       "party",
+       "incumbent",
+       "special",
+       "post"
+      ],
+      [
+       "name",
+       "party",
+       "party_label",
+       "special",
+       "post"
+      ],
+      [
+       "name",
+       "party",
+       "special",
+       "post"
+      ]
+     ]
+    },
+    {
+     "name": "state_leg_district_independent_record",
+     "pattern": ".chambers{}.chamber[].indep.record[]",
+     "keys": [
+      "chamber_key",
+      "n",
+      "n2"
+     ],
+     "fields": [
+      {
+       "col": "year",
+       "path": [
+        "year"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "opponent_party",
+       "path": [
+        "opponentParty"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "share",
+       "path": [
+        "share"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "advantage",
+       "path": [
+        "advantage"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "expected",
+       "path": [
+        "expected"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "residual",
+       "path": [
+        "residual"
+       ],
+       "kind": "num"
+      }
+     ]
+    },
+    {
+     "name": "state_leg_popular_vote_districts",
+     "pattern": ".chambers{}.popularVote[]",
+     "keys": [
+      "chamber_key",
+      "n"
+     ],
+     "fields": [
+      {
+       "col": "key",
+       "path": [
+        "key"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "label",
+       "path": [
+        "label"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "seats",
+       "path": [
+        "seats"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "contest",
+       "path": [
+        "contest"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "factor",
+       "path": [
+        "factor"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "factor_basis",
+       "path": [
+        "factorBasis"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "pres_share",
+       "path": [
+        "presShare"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "votes",
+       "path": [
+        "votes"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "dem",
+       "path": [
+        "dem"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "rep",
+       "path": [
+        "rep"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "oth",
+       "path": [
+        "oth"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "margin",
+       "path": [
+        "margin"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "counted",
+       "path": [
+        "counted"
+       ],
+       "kind": "bool"
+      },
+      {
+       "col": "adjusted",
+       "path": [
+        "adjusted"
+       ],
+       "kind": "record",
+       "always": true
+      },
+      {
+       "col": "adjusted.votes",
+       "path": [
+        "adjusted",
+        "votes"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "adjusted.dem",
+       "path": [
+        "adjusted",
+        "dem"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "adjusted.rep",
+       "path": [
+        "adjusted",
+        "rep"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "adjusted.oth",
+       "path": [
+        "adjusted",
+        "oth"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "adjusted.margin",
+       "path": [
+        "adjusted",
+        "margin"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "imputed",
+       "path": [
+        "imputed"
+       ],
+       "kind": "bool"
+      },
+      {
+       "col": "other_share",
+       "path": [
+        "otherShare"
+       ],
+       "kind": "num"
+      }
+     ]
+    },
+    {
+     "name": "state_leg_lone_districts",
+     "pattern": ".loneDistricts{}",
+     "keys": [
+      "district_key"
+     ],
+     "fields": [
+      {
+       "col": "key",
+       "path": [
+        "key"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "label",
+       "path": [
+        "label"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "rows",
+       "path": [
+        "rows"
+       ],
+       "kind": "list",
+       "always": true
+      },
+      {
+       "col": "lean",
+       "path": [
+        "lean"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "beta",
+       "path": [
+        "beta"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "env_pts",
+       "path": [
+        "envPts"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "inc_sign",
+       "path": [
+        "incSign"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "inc_pts",
+       "path": [
+        "incPts"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "money",
+       "path": [
+        "money"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "margin",
+       "path": [
+        "margin"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "sigma",
+       "path": [
+        "sigma"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "p_d",
+       "path": [
+        "pD"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "rating",
+       "path": [
+        "rating"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "contest",
+       "path": [
+        "contest"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "seats",
+       "path": [
+        "seats"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "guaranteed",
+       "path": [
+        "guaranteed"
+       ],
+       "kind": "record",
+       "always": true
+      },
+      {
+       "col": "guaranteed.dem",
+       "path": [
+        "guaranteed",
+        "dem"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "guaranteed.rep",
+       "path": [
+        "guaranteed",
+        "rep"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "contested_seats",
+       "path": [
+        "contestedSeats"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "candidates2026",
+       "path": [
+        "candidates2026"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "indep",
+       "path": [
+        "indep"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "p_i",
+       "path": [
+        "pI"
+       ],
+       "kind": "num"
+      }
+     ]
+    },
+    {
+     "name": "state_leg_lone_district_buildup",
+     "pattern": ".loneDistricts{}.rows[]",
+     "keys": [
+      "district_key",
+      "n"
+     ],
+     "fields": [
+      {
+       "col": "year",
+       "path": [
+        "year"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "kind",
+       "path": [
+        "kind"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "label",
+       "path": [
+        "label"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "era",
+       "path": [
+        "era"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "raw",
+       "path": [
+        "raw"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "relocated",
+       "path": [
+        "relocated"
+       ],
+       "kind": "bool"
+      },
+      {
+       "col": "coverage",
+       "path": [
+        "coverage"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "pres_delta",
+       "path": [
+        "presDelta"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "inc_sign",
+       "path": [
+        "incSign"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "inc_pts",
+       "path": [
+        "incPts"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "env_pts",
+       "path": [
+        "envPts"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "money_pts",
+       "path": [
+        "moneyPts"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "gap_pts",
+       "path": [
+        "gapPts"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "nm",
+       "path": [
+        "NM"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "huber",
+       "path": [
+        "huber"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "weight",
+       "path": [
+        "weight"
+       ],
+       "kind": "num"
+      }
+     ]
+    }
+   ],
+   "sha256": "e29ed1ca24287a73885a65fc21cb7dd8f55e027946aa55349324b15352760c8a",
+   "text": "compact"
+  },
+  "generic-ballot.json": {
+   "name": "generic_ballot",
+   "tables": [
+    {
+     "name": "generic_ballot",
+     "pattern": "",
+     "keys": [],
+     "fields": [
+      {
+       "col": "years",
+       "path": [
+        "years"
+       ],
+       "kind": "list",
+       "always": true
+      },
+      {
+       "col": "miss",
+       "path": [
+        "miss"
+       ],
+       "kind": "record",
+       "always": true
+      },
+      {
+       "col": "miss.raw",
+       "path": [
+        "miss",
+        "raw"
+       ],
+       "kind": "record",
+       "always": true
+      },
+      {
+       "col": "miss.raw.mean",
+       "path": [
+        "miss",
+        "raw",
+        "mean"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "miss.raw.sd",
+       "path": [
+        "miss",
+        "raw",
+        "sd"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "miss.raw.values",
+       "path": [
+        "miss",
+        "raw",
+        "values"
+       ],
+       "kind": "list",
+       "always": true
+      },
+      {
+       "col": "miss.contested",
+       "path": [
+        "miss",
+        "contested"
+       ],
+       "kind": "record",
+       "always": true
+      },
+      {
+       "col": "miss.contested.mean",
+       "path": [
+        "miss",
+        "contested",
+        "mean"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "miss.contested.sd",
+       "path": [
+        "miss",
+        "contested",
+        "sd"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "miss.contested.values",
+       "path": [
+        "miss",
+        "contested",
+        "values"
+       ],
+       "kind": "list",
+       "always": true
+      },
+      {
+       "col": "miss.imputed",
+       "path": [
+        "miss",
+        "imputed"
+       ],
+       "kind": "record",
+       "always": true
+      },
+      {
+       "col": "miss.imputed.mean",
+       "path": [
+        "miss",
+        "imputed",
+        "mean"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "miss.imputed.sd",
+       "path": [
+        "miss",
+        "imputed",
+        "sd"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "miss.imputed.values",
+       "path": [
+        "miss",
+        "imputed",
+        "values"
+       ],
+       "kind": "list",
+       "always": true
+      },
+      {
+       "col": "now",
+       "path": [
+        "now"
+       ],
+       "kind": "record",
+       "always": true
+      },
+      {
+       "col": "now.gb",
+       "path": [
+        "now",
+        "gb"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "now.gb_through",
+       "path": [
+        "now",
+        "gbThrough"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "now.mean_miss_raw",
+       "path": [
+        "now",
+        "meanMissRaw"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "now.shrink",
+       "path": [
+        "now",
+        "shrink"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "now.pv_hat",
+       "path": [
+        "now",
+        "pvHat"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "now.c",
+       "path": [
+        "now",
+        "c"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "now.s",
+       "path": [
+        "now",
+        "s"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "now.pv0",
+       "path": [
+        "now",
+        "pv0"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "now.e_hat",
+       "path": [
+        "now",
+        "eHat"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "now.house_scale",
+       "path": [
+        "now",
+        "houseScale"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "now.house_pts",
+       "path": [
+        "now",
+        "housePts"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "now.sigma_ehouse",
+       "path": [
+        "now",
+        "sigmaEHouse"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "now.sum_all",
+       "path": [
+        "now",
+        "sumAll"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "now.sum_contested",
+       "path": [
+        "now",
+        "sumContested"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "now.contested_seats",
+       "path": [
+        "now",
+        "contestedSeats"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "now.unopposed_d",
+       "path": [
+        "now",
+        "unopposedD"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "now.unopposed_r",
+       "path": [
+        "now",
+        "unopposedR"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "now.translation",
+       "path": [
+        "now",
+        "translation"
+       ],
+       "kind": "record",
+       "always": true
+      },
+      {
+       "col": "now.translation.raw",
+       "path": [
+        "now",
+        "translation",
+        "raw"
+       ],
+       "kind": "record",
+       "always": true
+      },
+      {
+       "col": "now.translation.raw.mid",
+       "path": [
+        "now",
+        "translation",
+        "raw",
+        "mid"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "now.translation.raw.lo",
+       "path": [
+        "now",
+        "translation",
+        "raw",
+        "lo"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "now.translation.raw.hi",
+       "path": [
+        "now",
+        "translation",
+        "raw",
+        "hi"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "now.translation.contested",
+       "path": [
+        "now",
+        "translation",
+        "contested"
+       ],
+       "kind": "record",
+       "always": true
+      },
+      {
+       "col": "now.translation.contested.mid",
+       "path": [
+        "now",
+        "translation",
+        "contested",
+        "mid"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "now.translation.contested.lo",
+       "path": [
+        "now",
+        "translation",
+        "contested",
+        "lo"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "now.translation.contested.hi",
+       "path": [
+        "now",
+        "translation",
+        "contested",
+        "hi"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "now.translation.imputed",
+       "path": [
+        "now",
+        "translation",
+        "imputed"
+       ],
+       "kind": "record",
+       "always": true
+      },
+      {
+       "col": "now.translation.imputed.mid",
+       "path": [
+        "now",
+        "translation",
+        "imputed",
+        "mid"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "now.translation.imputed.lo",
+       "path": [
+        "now",
+        "translation",
+        "imputed",
+        "lo"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "now.translation.imputed.hi",
+       "path": [
+        "now",
+        "translation",
+        "imputed",
+        "hi"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "now.states",
+       "path": [
+        "now",
+        "states"
+       ],
+       "kind": "list",
+       "always": true
+      }
+     ]
+    },
+    {
+     "name": "generic_ballot_years",
+     "pattern": ".years[]",
+     "keys": [
+      "n"
+     ],
+     "fields": [
+      {
+       "col": "year",
+       "path": [
+        "year"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "gb_mid_sept",
+       "path": [
+        "gbMidSept"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "gb_final",
+       "path": [
+        "gbFinal"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "raw",
+       "path": [
+        "raw"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "contested",
+       "path": [
+        "contested"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "imputed",
+       "path": [
+        "imputed"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "seats",
+       "path": [
+        "seats"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "kinds",
+       "path": [
+        "kinds"
+       ],
+       "kind": "map",
+       "always": true
+      },
+      {
+       "col": "offset",
+       "path": [
+        "offset"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "imputed_seats",
+       "path": [
+        "imputedSeats"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "states",
+       "path": [
+        "states"
+       ],
+       "kind": "list",
+       "always": true
+      }
+     ]
+    },
+    {
+     "name": "generic_ballot_years_kinds",
+     "pattern": ".years[].kinds{}",
+     "keys": [
+      "n",
+      "kind"
+     ],
+     "scalar": true,
+     "fields": [
+      {
+       "col": "value",
+       "path": [],
+       "kind": "num"
+      }
+     ]
+    },
+    {
+     "name": "generic_ballot_years_states",
+     "pattern": ".years[].states[]",
+     "keys": [
+      "n",
+      "n2"
+     ],
+     "fields": [
+      {
+       "col": "abbr",
+       "path": [
+        "abbr"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "state",
+       "path": [
+        "state"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "seats",
+       "path": [
+        "seats"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "contested_seats",
+       "path": [
+        "contestedSeats"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "raw",
+       "path": [
+        "raw"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "contested",
+       "path": [
+        "contested"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "imputed",
+       "path": [
+        "imputed"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "dropped",
+       "path": [
+        "dropped"
+       ],
+       "kind": "list",
+       "always": true
+      }
+     ]
+    },
+    {
+     "name": "generic_ballot_years_states_dropped",
+     "pattern": ".years[].states[].dropped[]",
+     "keys": [
+      "n",
+      "n2",
+      "n3"
+     ],
+     "fields": [
+      {
+       "col": "code",
+       "path": [
+        "code"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "kind",
+       "path": [
+        "kind"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "votes",
+       "path": [
+        "votes"
+       ],
+       "kind": "num"
+      }
+     ]
+    },
+    {
+     "name": "generic_ballot_miss_raw_values",
+     "pattern": ".miss.raw.values[]",
+     "keys": [
+      "n"
+     ],
+     "fields": [
+      {
+       "col": "year",
+       "path": [
+        "year"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "miss",
+       "path": [
+        "miss"
+       ],
+       "kind": "num"
+      }
+     ]
+    },
+    {
+     "name": "generic_ballot_miss_contested_values",
+     "pattern": ".miss.contested.values[]",
+     "keys": [
+      "n"
+     ],
+     "fields": [
+      {
+       "col": "year",
+       "path": [
+        "year"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "miss",
+       "path": [
+        "miss"
+       ],
+       "kind": "num"
+      }
+     ]
+    },
+    {
+     "name": "generic_ballot_miss_imputed_values",
+     "pattern": ".miss.imputed.values[]",
+     "keys": [
+      "n"
+     ],
+     "fields": [
+      {
+       "col": "year",
+       "path": [
+        "year"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "miss",
+       "path": [
+        "miss"
+       ],
+       "kind": "num"
+      }
+     ]
+    },
+    {
+     "name": "generic_ballot_now_states",
+     "pattern": ".now.states[]",
+     "keys": [
+      "n"
+     ],
+     "fields": [
+      {
+       "col": "abbr",
+       "path": [
+        "abbr"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "state",
+       "path": [
+        "state"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "seats",
+       "path": [
+        "seats"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "contested_seats",
+       "path": [
+        "contestedSeats"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "raw",
+       "path": [
+        "raw"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "contested",
+       "path": [
+        "contested"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "beta",
+       "path": [
+        "beta"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "lean_plus_env",
+       "path": [
+        "leanPlusEnv"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "dropped",
+       "path": [
+        "dropped"
+       ],
+       "kind": "list",
+       "always": true
+      }
+     ]
+    },
+    {
+     "name": "generic_ballot_now_states_dropped",
+     "pattern": ".now.states[].dropped[]",
+     "keys": [
+      "n",
+      "n2"
+     ],
+     "fields": [
+      {
+       "col": "code",
+       "path": [
+        "code"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "kind",
+       "path": [
+        "kind"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "votes",
+       "path": [
+        "votes"
+       ],
+       "kind": "num"
+      }
+     ]
+    }
+   ],
+   "sha256": "63e8036e0b5dd576b5d86803af3616ca2cbf6646e0b62b04aa3db2753e762a34",
+   "text": "compact"
+  },
+  "results-priors.json": {
+   "name": "night_priors",
+   "tables": [
+    {
+     "name": "night_priors",
+     "pattern": "{}",
+     "keys": [
+      "results_office"
+     ],
+     "fields": [
+      {
+       "col": "office",
+       "path": [
+        "office"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "built_at",
+       "path": [
+        "builtAt"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "races",
+       "path": [
+        "races"
+       ],
+       "kind": "list",
+       "always": true
+      }
+     ]
+    },
+    {
+     "name": "night_prior_races",
+     "pattern": "{}.races[]",
+     "keys": [
+      "results_office",
+      "n"
+     ],
+     "fields": [
+      {
+       "col": "office",
+       "path": [
+        "office"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "id",
+       "path": [
+        "id"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "civic_id",
+       "path": [
+        "civicId"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "label",
+       "path": [
+        "label"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "state",
+       "path": [
+        "state"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "state_name",
+       "path": [
+        "stateName"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "href",
+       "path": [
+        "href"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "dem",
+       "path": [
+        "dem"
+       ],
+       "kind": "record",
+       "always": true
+      },
+      {
+       "col": "dem.name",
+       "path": [
+        "dem",
+        "name"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "dem.party",
+       "path": [
+        "dem",
+        "party"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "dem.incumbent",
+       "path": [
+        "dem",
+        "incumbent"
+       ],
+       "kind": "bool"
+      },
+      {
+       "col": "dem.photo",
+       "path": [
+        "dem",
+        "photo"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "rep",
+       "path": [
+        "rep"
+       ],
+       "kind": "record",
+       "always": true
+      },
+      {
+       "col": "rep.name",
+       "path": [
+        "rep",
+        "name"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "rep.party",
+       "path": [
+        "rep",
+        "party"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "rep.incumbent",
+       "path": [
+        "rep",
+        "incumbent"
+       ],
+       "kind": "bool"
+      },
+      {
+       "col": "rep.photo",
+       "path": [
+        "rep",
+        "photo"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "seat_party",
+       "path": [
+        "seatParty"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "seat_holder",
+       "path": [
+        "seatHolder"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "special",
+       "path": [
+        "special"
+       ],
+       "kind": "bool"
+      },
+      {
+       "col": "rcv",
+       "path": [
+        "rcv"
+       ],
+       "kind": "bool"
+      },
+      {
+       "col": "jungle",
+       "path": [
+        "jungle"
+       ],
+       "kind": "bool"
+      },
+      {
+       "col": "tpl",
+       "path": [
+        "tpl"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "beta",
+       "path": [
+        "beta"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "forecast",
+       "path": [
+        "forecast"
+       ],
+       "kind": "record",
+       "always": true
+      },
+      {
+       "col": "forecast.margin",
+       "path": [
+        "forecast",
+        "margin"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "forecast.sigma",
+       "path": [
+        "forecast",
+        "sigma"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "forecast.probability",
+       "path": [
+        "forecast",
+        "probability"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "forecast.rating",
+       "path": [
+        "forecast",
+        "rating"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "forecast.contest",
+       "path": [
+        "forecast",
+        "contest"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "forecast.interval80",
+       "path": [
+        "forecast",
+        "interval80"
+       ],
+       "kind": "nums"
+      },
+      {
+       "col": "polls_close",
+       "path": [
+        "pollsClose"
+       ],
+       "kind": "record",
+       "always": true
+      },
+      {
+       "col": "polls_close.first",
+       "path": [
+        "pollsClose",
+        "first"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "polls_close.last",
+       "path": [
+        "pollsClose",
+        "last"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "polls_close.note",
+       "path": [
+        "pollsClose",
+        "note"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "votes",
+       "path": [
+        "votes"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "late",
+       "path": [
+        "late"
+       ],
+       "kind": "record",
+       "always": true
+      },
+      {
+       "col": "late.hold",
+       "path": [
+        "late",
+        "hold"
+       ],
+       "kind": "record",
+       "always": true
+      },
+      {
+       "col": "late.hold.pct",
+       "path": [
+        "late",
+        "hold",
+        "pct"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "late.hold.total",
+       "path": [
+        "late",
+        "hold",
+        "total"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "late.lean_total",
+       "path": [
+        "late",
+        "leanTotal"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "late.lean_net_r",
+       "path": [
+        "late",
+        "leanNetR"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "counties",
+       "path": [
+        "counties"
+       ],
+       "kind": "list",
+       "always": true
+      },
+      {
+       "col": "past",
+       "path": [
+        "past"
+       ],
+       "kind": "list",
+       "always": true
+      },
+      {
+       "col": "seat_swing_base",
+       "path": [
+        "seatSwingBase"
+       ],
+       "kind": "record"
+      },
+      {
+       "col": "seat_swing_base.margin",
+       "path": [
+        "seatSwingBase",
+        "margin"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "seat_swing_base.estimated",
+       "path": [
+        "seatSwingBase",
+        "estimated"
+       ],
+       "kind": "bool"
+      },
+      {
+       "col": "swing_base",
+       "path": [
+        "swingBase"
+       ],
+       "kind": "record",
+       "always": true
+      },
+      {
+       "col": "swing_base.year",
+       "path": [
+        "swingBase",
+        "year"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "swing_base.special",
+       "path": [
+        "swingBase",
+        "special"
+       ],
+       "kind": "bool"
+      },
+      {
+       "col": "other_senate_base",
+       "path": [
+        "otherSenateBase"
+       ],
+       "kind": "record"
+      },
+      {
+       "col": "other_senate_base.year",
+       "path": [
+        "otherSenateBase",
+        "year"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "other_senate_base.special",
+       "path": [
+        "otherSenateBase",
+        "special"
+       ],
+       "kind": "bool"
+      }
+     ]
+    },
+    {
+     "name": "night_prior_counties",
+     "pattern": "{}.races[].counties[]",
+     "keys": [
+      "results_office",
+      "n",
+      "n2"
+     ],
+     "fields": [
+      {
+       "col": "fips",
+       "path": [
+        "fips"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "name",
+       "path": [
+        "name"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "share",
+       "path": [
+        "share"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "votes",
+       "path": [
+        "votes"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "margin",
+       "path": [
+        "margin"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "hold",
+       "path": [
+        "hold"
+       ],
+       "kind": "record"
+      },
+      {
+       "col": "hold.pct",
+       "path": [
+        "hold",
+        "pct"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "hold.total",
+       "path": [
+        "hold",
+        "total"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "other",
+       "path": [
+        "other"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "tpl",
+       "path": [
+        "tpl"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "benchmark",
+       "path": [
+        "benchmark"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "nonwhite",
+       "path": [
+        "nonwhite"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "college",
+       "path": [
+        "college"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "lean",
+       "path": [
+        "lean"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "area",
+       "path": [
+        "area"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "past_margin",
+       "path": [
+        "pastMargin"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "other_senate_margin",
+       "path": [
+        "otherSenateMargin"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "pres24",
+       "path": [
+        "pres24"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "pres24_est",
+       "path": [
+        "pres24Est"
+       ],
+       "kind": "bool"
+      }
+     ]
+    },
+    {
+     "name": "night_prior_past",
+     "pattern": "{}.races[].past[]",
+     "keys": [
+      "results_office",
+      "n",
+      "n2"
+     ],
+     "fields": [
+      {
+       "col": "year",
+       "path": [
+        "year"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "office",
+       "path": [
+        "office"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "dem",
+       "path": [
+        "dem"
+       ],
+       "kind": "record",
+       "always": true
+      },
+      {
+       "col": "dem.name",
+       "path": [
+        "dem",
+        "name"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "dem.party",
+       "path": [
+        "dem",
+        "party"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "rep",
+       "path": [
+        "rep"
+       ],
+       "kind": "record",
+       "always": true
+      },
+      {
+       "col": "rep.name",
+       "path": [
+        "rep",
+        "name"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "rep.party",
+       "path": [
+        "rep",
+        "party"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "margin",
+       "path": [
+        "margin"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "special",
+       "path": [
+        "special"
+       ],
+       "kind": "bool"
+      },
+      {
+       "col": "old_lines",
+       "path": [
+        "oldLines"
+       ],
+       "kind": "bool"
+      },
+      {
+       "col": "href",
+       "path": [
+        "href"
+       ],
+       "kind": "str"
+      }
+     ]
+    }
+   ],
+   "sha256": "9f2ea5f510d27a4be1d61a25f0d9086e09f3a1d08d70615723ce0d3baf584e67",
+   "text": "compact"
+  },
+  "precinct-districts.json": {
+   "name": "precinct_districts",
+   "tables": [
+    {
+     "name": "precinct_districts",
+     "pattern": "{}",
+     "keys": [
+      "district"
+     ],
+     "fields": [
+      {
+       "col": "as_of",
+       "path": [
+        "asOf"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "state_abbr",
+       "path": [
+        "stateAbbr"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "beta",
+       "path": [
+        "beta"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "e_hat",
+       "path": [
+        "eHat"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "sigma_e",
+       "path": [
+        "sigmaE"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "rows",
+       "path": [
+        "rows"
+       ],
+       "kind": "list",
+       "always": true
+      },
+      {
+       "col": "years",
+       "path": [
+        "years"
+       ],
+       "kind": "list",
+       "always": true
+      },
+      {
+       "col": "lean",
+       "path": [
+        "lean"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "env_pts",
+       "path": [
+        "envPts"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "seat_rows",
+       "path": [
+        "seatRows"
+       ],
+       "kind": "record",
+       "always": true
+      },
+      {
+       "col": "seat_rows.type_weight",
+       "path": [
+        "seatRows",
+        "typeWeight"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "seat_rows.boost",
+       "path": [
+        "seatRows",
+        "boost"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "seat_rows.latest_year",
+       "path": [
+        "seatRows",
+        "latestYear"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "money",
+       "path": [
+        "money"
+       ],
+       "kind": "record",
+       "always": true
+      },
+      {
+       "col": "money.d_receipts",
+       "path": [
+        "money",
+        "dReceipts"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "money.r_receipts",
+       "path": [
+        "money",
+        "rReceipts"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "money.gap_pct",
+       "path": [
+        "money",
+        "gapPct"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "money.scale",
+       "path": [
+        "money",
+        "scale"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "money.inc_sign",
+       "path": [
+        "money",
+        "incSign"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "money.pres_margin",
+       "path": [
+        "money",
+        "presMargin"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "money.structural_gap_pct",
+       "path": [
+        "money",
+        "structuralGapPct"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "money.residual_gap_pct",
+       "path": [
+        "money",
+        "residualGapPct"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "money.pts",
+       "path": [
+        "money",
+        "pts"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "money.through",
+       "path": [
+        "money",
+        "through"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "money.next_report",
+       "path": [
+        "money",
+        "nextReport"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "money.calibration",
+       "path": [
+        "money",
+        "calibration"
+       ],
+       "kind": "record",
+       "always": true
+      },
+      {
+       "col": "money.calibration.state",
+       "path": [
+        "money",
+        "calibration",
+        "state"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "money.calibration.chamber",
+       "path": [
+        "money",
+        "calibration",
+        "chamber"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "money.calibration.fit_year",
+       "path": [
+        "money",
+        "calibration",
+        "fitYear"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "money.calibration.n",
+       "path": [
+        "money",
+        "calibration",
+        "n"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "money.calibration.source",
+       "path": [
+        "money",
+        "calibration",
+        "source"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "money.calibration.structural",
+       "path": [
+        "money",
+        "calibration",
+        "structural"
+       ],
+       "kind": "record",
+       "always": true
+      },
+      {
+       "col": "money.calibration.structural.intercept",
+       "path": [
+        "money",
+        "calibration",
+        "structural",
+        "intercept"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "money.calibration.structural.inc_sign",
+       "path": [
+        "money",
+        "calibration",
+        "structural",
+        "incSign"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "money.calibration.structural.pres",
+       "path": [
+        "money",
+        "calibration",
+        "structural",
+        "pres"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "money.calibration.k",
+       "path": [
+        "money",
+        "calibration",
+        "K"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "money.calibration.k_ols",
+       "path": [
+        "money",
+        "calibration",
+        "kOls"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "money.calibration.k_se",
+       "path": [
+        "money",
+        "calibration",
+        "kSe"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "money.calibration.cap",
+       "path": [
+        "money",
+        "calibration",
+        "CAP"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "money.calibration.rmse",
+       "path": [
+        "money",
+        "calibration",
+        "rmse"
+       ],
+       "kind": "record",
+       "always": true
+      },
+      {
+       "col": "money.calibration.rmse.no_money",
+       "path": [
+        "money",
+        "calibration",
+        "rmse",
+        "noMoney"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "money.calibration.rmse.with_money",
+       "path": [
+        "money",
+        "calibration",
+        "rmse",
+        "withMoney"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "money.calibration.loo_grid",
+       "path": [
+        "money",
+        "calibration",
+        "looGrid"
+       ],
+       "kind": "list",
+       "always": true
+      },
+      {
+       "col": "money.calibration.fitted",
+       "path": [
+        "money",
+        "calibration",
+        "fitted"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "margin",
+       "path": [
+        "margin"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "sigma",
+       "path": [
+        "sigma"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "p_d",
+       "path": [
+        "pD"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "interval80",
+       "path": [
+        "interval80"
+       ],
+       "kind": "nums"
+      },
+      {
+       "col": "baseline",
+       "path": [
+        "baseline"
+       ],
+       "kind": "record",
+       "always": true
+      },
+      {
+       "col": "baseline.year",
+       "path": [
+        "baseline",
+        "year"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "baseline.sthouse",
+       "path": [
+        "baseline",
+        "sthouse"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "baseline.top",
+       "path": [
+        "baseline",
+        "top"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "baseline.top_office",
+       "path": [
+        "baseline",
+        "topOffice"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "baseline.blend",
+       "path": [
+        "baseline",
+        "blend"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "shift",
+       "path": [
+        "shift"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "turnout",
+       "path": [
+        "turnout"
+       ],
+       "kind": "record",
+       "always": true
+      },
+      {
+       "col": "turnout.ballots",
+       "path": [
+        "turnout",
+        "ballots"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "turnout.rate",
+       "path": [
+        "turnout",
+        "rate"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "turnout.d",
+       "path": [
+        "turnout",
+        "d"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "turnout.r",
+       "path": [
+        "turnout",
+        "r"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "turnout.margin",
+       "path": [
+        "turnout",
+        "margin"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "turnout.votes_to_flip",
+       "path": [
+        "turnout",
+        "votesToFlip"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "turnout.trailing",
+       "path": [
+        "turnout",
+        "trailing"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "turnout.basis_years",
+       "path": [
+        "turnout",
+        "basisYears"
+       ],
+       "kind": "nums"
+      },
+      {
+       "col": "turnout.range",
+       "path": [
+        "turnout",
+        "range"
+       ],
+       "kind": "list",
+       "always": true
+      },
+      {
+       "col": "turnout.pres_year",
+       "path": [
+        "turnout",
+        "presYear"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "turnout.pres_ballots",
+       "path": [
+        "turnout",
+        "presBallots"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "precincts",
+       "path": [
+        "precincts"
+       ],
+       "kind": "list",
+       "always": true
+      },
+      {
+       "col": "constants",
+       "path": [
+        "constants"
+       ],
+       "kind": "record",
+       "always": true
+      },
+      {
+       "col": "constants.baseline_pres_weight",
+       "path": [
+        "constants",
+        "BASELINE_PRES_WEIGHT"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "constants.precinct_tpl_decay",
+       "path": [
+        "constants",
+        "PRECINCT_TPL_DECAY"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "constants.margin_clamp",
+       "path": [
+        "constants",
+        "MARGIN_CLAMP"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "constants.huber_c",
+       "path": [
+        "constants",
+        "HUBER_C"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "constants.seat_sigma",
+       "path": [
+        "constants",
+        "SEAT_SIGMA"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "constants.state_shock",
+       "path": [
+        "constants",
+        "STATE_SHOCK"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "constants.incumbency_pts",
+       "path": [
+        "constants",
+        "incumbencyPts"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "constants.money_k",
+       "path": [
+        "constants",
+        "MONEY_K"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "constants.money_cap",
+       "path": [
+        "constants",
+        "MONEY_CAP"
+       ],
+       "kind": "num"
+      }
+     ]
+    },
+    {
+     "name": "precinct_districts_rows",
+     "pattern": "{}.rows[]",
+     "keys": [
+      "district",
+      "n"
+     ],
+     "fields": [
+      {
+       "col": "year",
+       "path": [
+        "year"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "office",
+       "path": [
+        "office"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "label",
+       "path": [
+        "label"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "race_type",
+       "path": [
+        "raceType"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "candidates",
+       "path": [
+        "candidates"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "raw",
+       "path": [
+        "raw"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "incumbent",
+       "path": [
+        "incumbent"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "inc_pts",
+       "path": [
+        "incPts"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "env_pts",
+       "path": [
+        "envPts"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "money_pts",
+       "path": [
+        "moneyPts"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "nm",
+       "path": [
+        "NM"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "huber",
+       "path": [
+        "huber"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "weight",
+       "path": [
+        "weight"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "included",
+       "path": [
+        "included"
+       ],
+       "kind": "bool"
+      },
+      {
+       "col": "reason",
+       "path": [
+        "reason"
+       ],
+       "kind": "str"
+      }
+     ]
+    },
+    {
+     "name": "precinct_districts_years",
+     "pattern": "{}.years[]",
+     "keys": [
+      "district",
+      "n"
+     ],
+     "fields": [
+      {
+       "col": "year",
+       "path": [
+        "year"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "recency",
+       "path": [
+        "recency"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "coverage",
+       "path": [
+        "coverage"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "weight",
+       "path": [
+        "weight"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "nm",
+       "path": [
+        "NM"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "types",
+       "path": [
+        "types"
+       ],
+       "kind": "list",
+       "always": true
+      }
+     ]
+    },
+    {
+     "name": "precinct_districts_years_types",
+     "pattern": "{}.years[].types[]",
+     "keys": [
+      "district",
+      "n",
+      "n2"
+     ],
+     "scalar": true,
+     "fields": [
+      {
+       "col": "value",
+       "path": [],
+       "kind": "str"
+      }
+     ]
+    },
+    {
+     "name": "precinct_districts_money_calibration_loo_grid",
+     "pattern": "{}.money.calibration.looGrid[]",
+     "keys": [
+      "district",
+      "n"
+     ],
+     "fields": [
+      {
+       "col": "k",
+       "path": [
+        "k"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "loo_mae",
+       "path": [
+        "looMae"
+       ],
+       "kind": "num"
+      }
+     ]
+    },
+    {
+     "name": "precinct_districts_turnout_range",
+     "pattern": "{}.turnout.range[]",
+     "keys": [
+      "district",
+      "n"
+     ],
+     "fields": [
+      {
+       "col": "year",
+       "path": [
+        "year"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "ballots",
+       "path": [
+        "ballots"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "rate",
+       "path": [
+        "rate"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "d",
+       "path": [
+        "d"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "r",
+       "path": [
+        "r"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "votes_to_flip",
+       "path": [
+        "votesToFlip"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "trailing",
+       "path": [
+        "trailing"
+       ],
+       "kind": "str"
+      }
+     ]
+    },
+    {
+     "name": "precinct_districts_precincts",
+     "pattern": "{}.precincts[]",
+     "keys": [
+      "district",
+      "n"
+     ],
+     "fields": [
+      {
+       "col": "id",
+       "path": [
+        "id"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "sub",
+       "path": [
+        "sub"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "reg",
+       "path": [
+        "reg"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "base",
+       "path": [
+        "base"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "rel_lean",
+       "path": [
+        "relLean"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "projected",
+       "path": [
+        "projected"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "ballots",
+       "path": [
+        "ballots"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "ballots_by_year",
+       "path": [
+        "ballotsByYear"
+       ],
+       "kind": "map",
+       "always": true
+      },
+      {
+       "col": "two_party_rate",
+       "path": [
+        "twoPartyRate"
+       ],
+       "kind": "num"
+      }
+     ]
+    },
+    {
+     "name": "precinct_districts_precincts_ballots_by_year",
+     "pattern": "{}.precincts[].ballotsByYear{}",
+     "keys": [
+      "district",
+      "n",
+      "year"
+     ],
+     "scalar": true,
+     "fields": [
+      {
+       "col": "value",
+       "path": [],
+       "kind": "num"
+      }
+     ]
+    }
+   ],
+   "sha256": "df86634a9808e738bda5909aba7e34eeb6110be926b3e30c75f55ad202767211",
+   "text": "compact"
+  },
+  "archive/races.json": {
+   "name": "archive_races",
+   "tables": [
+    {
+     "name": "archive_races",
+     "pattern": "{}",
+     "keys": [
+      "race_key"
+     ],
+     "fields": [
+      {
+       "col": "office",
+       "path": [
+        "office"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "id",
+       "path": [
+        "id"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "name",
+       "path": [
+        "name"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "state",
+       "path": [
+        "state"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "election_type",
+       "path": [
+        "electionType"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "contest",
+       "path": [
+        "contest"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "three_way",
+       "path": [
+        "threeWay"
+       ],
+       "kind": "bool"
+      },
+      {
+       "col": "seat_party",
+       "path": [
+        "seatParty"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "seat_holder",
+       "path": [
+        "seatHolder"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "dem",
+       "path": [
+        "dem"
+       ],
+       "kind": "record",
+       "always": true
+      },
+      {
+       "col": "dem.name",
+       "path": [
+        "dem",
+        "name"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "dem.party",
+       "path": [
+        "dem",
+        "party"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "rep",
+       "path": [
+        "rep"
+       ],
+       "kind": "record",
+       "always": true
+      },
+      {
+       "col": "rep.name",
+       "path": [
+        "rep",
+        "name"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "rep.party",
+       "path": [
+        "rep",
+        "party"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "forecast",
+       "path": [
+        "forecast"
+       ],
+       "kind": "record",
+       "always": true
+      },
+      {
+       "col": "forecast.margin",
+       "path": [
+        "forecast",
+        "margin"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "forecast.interval80",
+       "path": [
+        "forecast",
+        "interval80"
+       ],
+       "kind": "nums"
+      },
+      {
+       "col": "forecast.sigma",
+       "path": [
+        "forecast",
+        "sigma"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "forecast.p_dem",
+       "path": [
+        "forecast",
+        "pDem"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "forecast.rating",
+       "path": [
+        "forecast",
+        "rating"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "forecast.model",
+       "path": [
+        "forecast",
+        "model"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "forecast.poll_margin",
+       "path": [
+        "forecast",
+        "pollMargin"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "forecast.poll_weight",
+       "path": [
+        "forecast",
+        "pollWeight"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "forecast.poll_count",
+       "path": [
+        "forecast",
+        "pollCount"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "forecast.poll_shade",
+       "path": [
+        "forecast",
+        "pollShade"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "projected",
+       "path": [
+        "projected"
+       ],
+       "kind": "record",
+       "always": true
+      },
+      {
+       "col": "projected.label",
+       "path": [
+        "projected",
+        "label"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "projected.votes",
+       "path": [
+        "projected",
+        "votes"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "projected.dem_votes",
+       "path": [
+        "projected",
+        "demVotes"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "projected.rep_votes",
+       "path": [
+        "projected",
+        "repVotes"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "projected.oth_votes",
+       "path": [
+        "projected",
+        "othVotes"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "projected.shares",
+       "path": [
+        "projected",
+        "shares"
+       ],
+       "kind": "record",
+       "always": true
+      },
+      {
+       "col": "projected.shares.rep",
+       "path": [
+        "projected",
+        "shares",
+        "rep"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "projected.shares.dem",
+       "path": [
+        "projected",
+        "shares",
+        "dem"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "projected.shares.oth",
+       "path": [
+        "projected",
+        "shares",
+        "oth"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "projected.shift",
+       "path": [
+        "projected",
+        "shift"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "projected.turnout",
+       "path": [
+        "projected",
+        "turnout"
+       ],
+       "kind": "record",
+       "always": true
+      },
+      {
+       "col": "projected.turnout.low",
+       "path": [
+        "projected",
+        "turnout",
+        "low"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "projected.turnout.high",
+       "path": [
+        "projected",
+        "turnout",
+        "high"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "projected.turnout.cvap",
+       "path": [
+        "projected",
+        "turnout",
+        "cvap"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "projected.turnout.rate",
+       "path": [
+        "projected",
+        "turnout",
+        "rate"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "projected.turnout.prior",
+       "path": [
+        "projected",
+        "turnout",
+        "prior"
+       ],
+       "kind": "record"
+      },
+      {
+       "col": "projected.turnout.prior.year",
+       "path": [
+        "projected",
+        "turnout",
+        "prior",
+        "year"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "projected.turnout.prior.votes",
+       "path": [
+        "projected",
+        "turnout",
+        "prior",
+        "votes"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "projected.counties",
+       "path": [
+        "projected",
+        "counties"
+       ],
+       "kind": "num"
+      }
+     ]
+    }
+   ],
+   "sha256": "0b5bf9f37d32aba764f5efed0be498a968e32a4bfd2f6c6d99c7c56d5e7ffa14",
+   "text": "lines"
+  },
+  "archive/counties-governor.json": {
+   "name": "archive_counties_governor",
+   "tables": [
+    {
+     "name": "archive_counties_governor_level",
+     "pattern": "{}",
+     "keys": [
+      "race"
+     ],
+     "fields": [
+      {
+       "col": "_",
+       "path": [],
+       "kind": "list",
+       "always": true
+      }
+     ],
+     "implied": true
+    },
+    {
+     "name": "archive_counties_governor",
+     "pattern": "{}[]",
+     "keys": [
+      "race",
+      "n"
+     ],
+     "fields": [
+      {
+       "col": "fips",
+       "path": [
+        "fips"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "name",
+       "path": [
+        "name"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "share",
+       "path": [
+        "share"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "votes",
+       "path": [
+        "votes"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "lean",
+       "path": [
+        "lean"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "lean_basis",
+       "path": [
+        "leanBasis"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "tpl",
+       "path": [
+        "tpl"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "dem_votes",
+       "path": [
+        "demVotes"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "rep_votes",
+       "path": [
+        "repVotes"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "oth_votes",
+       "path": [
+        "othVotes"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "dem_pct",
+       "path": [
+        "demPct"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "rep_pct",
+       "path": [
+        "repPct"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "margin",
+       "path": [
+        "margin"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "benchmark",
+       "path": [
+        "benchmark"
+       ],
+       "kind": "num"
+      }
+     ]
+    }
+   ],
+   "sha256": "edca3d18eb262bf874016e950585f4dc34530b75614ae0c703efb142431e455e",
+   "text": "lines"
+  },
+  "archive/counties-senate.json": {
+   "name": "archive_counties_senate",
+   "tables": [
+    {
+     "name": "archive_counties_senate_level",
+     "pattern": "{}",
+     "keys": [
+      "race"
+     ],
+     "fields": [
+      {
+       "col": "_",
+       "path": [],
+       "kind": "list",
+       "always": true
+      }
+     ],
+     "implied": true
+    },
+    {
+     "name": "archive_counties_senate",
+     "pattern": "{}[]",
+     "keys": [
+      "race",
+      "n"
+     ],
+     "fields": [
+      {
+       "col": "fips",
+       "path": [
+        "fips"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "name",
+       "path": [
+        "name"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "share",
+       "path": [
+        "share"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "votes",
+       "path": [
+        "votes"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "lean",
+       "path": [
+        "lean"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "lean_basis",
+       "path": [
+        "leanBasis"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "tpl",
+       "path": [
+        "tpl"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "dem_votes",
+       "path": [
+        "demVotes"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "rep_votes",
+       "path": [
+        "repVotes"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "oth_votes",
+       "path": [
+        "othVotes"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "dem_pct",
+       "path": [
+        "demPct"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "rep_pct",
+       "path": [
+        "repPct"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "margin",
+       "path": [
+        "margin"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "benchmark",
+       "path": [
+        "benchmark"
+       ],
+       "kind": "num"
+      }
+     ]
+    }
+   ],
+   "sha256": "723f853d861b472ba79d4f139711486ef08201b5c4511b39d57536eb9a950594",
+   "text": "lines"
+  },
+  "archive/counties-house.json": {
+   "name": "archive_counties_house",
+   "tables": [
+    {
+     "name": "archive_counties_house_level",
+     "pattern": "{}",
+     "keys": [
+      "race"
+     ],
+     "fields": [
+      {
+       "col": "_",
+       "path": [],
+       "kind": "list",
+       "always": true
+      }
+     ],
+     "implied": true
+    },
+    {
+     "name": "archive_counties_house",
+     "pattern": "{}[]",
+     "keys": [
+      "race",
+      "n"
+     ],
+     "fields": [
+      {
+       "col": "fips",
+       "path": [
+        "fips"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "name",
+       "path": [
+        "name"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "share",
+       "path": [
+        "share"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "votes",
+       "path": [
+        "votes"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "lean",
+       "path": [
+        "lean"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "lean_basis",
+       "path": [
+        "leanBasis"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "tpl",
+       "path": [
+        "tpl"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "piece_deviation",
+       "path": [
+        "pieceDeviation"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "dem_votes",
+       "path": [
+        "demVotes"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "rep_votes",
+       "path": [
+        "repVotes"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "oth_votes",
+       "path": [
+        "othVotes"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "dem_pct",
+       "path": [
+        "demPct"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "rep_pct",
+       "path": [
+        "repPct"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "margin",
+       "path": [
+        "margin"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "benchmark",
+       "path": [
+        "benchmark"
+       ],
+       "kind": "num"
+      }
+     ]
+    }
+   ],
+   "sha256": "e01f45f0efb9d7a3142b7975569d9399111c772aed8d222eb93d75b9f2352d52",
+   "text": "lines"
+  },
+  "archive/tpl-fit-locked.json": {
+   "name": "locked_tpl_fit",
+   "tables": [
+    {
+     "name": "locked_tpl_fit",
+     "pattern": "",
+     "keys": [],
+     "fields": [
+      {
+       "col": "note",
+       "path": [
+        "note"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "fit",
+       "path": [
+        "fit"
+       ],
+       "kind": "record",
+       "always": true
+      },
+      {
+       "col": "fit.e",
+       "path": [
+        "fit",
+        "E"
+       ],
+       "kind": "map",
+       "always": true
+      },
+      {
+       "col": "fit.beta",
+       "path": [
+        "fit",
+        "beta"
+       ],
+       "kind": "map",
+       "always": true
+      },
+      {
+       "col": "fit.lean",
+       "path": [
+        "fit",
+        "lean"
+       ],
+       "kind": "map",
+       "always": true
+      },
+      {
+       "col": "fit.incumbency",
+       "path": [
+        "fit",
+        "incumbency"
+       ],
+       "kind": "record",
+       "always": true
+      },
+      {
+       "col": "fit.incumbency.h",
+       "path": [
+        "fit",
+        "incumbency",
+        "H"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "fit.incumbency.s",
+       "path": [
+        "fit",
+        "incumbency",
+        "S"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "fit.incumbency.g",
+       "path": [
+        "fit",
+        "incumbency",
+        "G"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "fit.incumbency_n",
+       "path": [
+        "fit",
+        "incumbencyN"
+       ],
+       "kind": "record",
+       "always": true
+      },
+      {
+       "col": "fit.incumbency_n.h",
+       "path": [
+        "fit",
+        "incumbencyN",
+        "H"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "fit.incumbency_n.s",
+       "path": [
+        "fit",
+        "incumbencyN",
+        "S"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "fit.incumbency_n.g",
+       "path": [
+        "fit",
+        "incumbencyN",
+        "G"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "fit.years",
+       "path": [
+        "fit",
+        "years"
+       ],
+       "kind": "list",
+       "always": true
+      },
+      {
+       "col": "fit.rows_used",
+       "path": [
+        "fit",
+        "rowsUsed"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "environment_model",
+       "path": [
+        "environmentModel"
+       ],
+       "kind": "record",
+       "always": true
+      },
+      {
+       "col": "environment_model.c",
+       "path": [
+        "environmentModel",
+        "c"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "environment_model.s",
+       "path": [
+        "environmentModel",
+        "s"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "environment_model.pv0",
+       "path": [
+        "environmentModel",
+        "pv0"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "environment_model.mean_miss",
+       "path": [
+        "environmentModel",
+        "meanMiss"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "environment_model.sd_miss",
+       "path": [
+        "environmentModel",
+        "sdMiss"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "environment_model.sd_drift",
+       "path": [
+        "environmentModel",
+        "sdDrift"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "environment_model.years",
+       "path": [
+        "environmentModel",
+        "years"
+       ],
+       "kind": "list",
+       "always": true
+      },
+      {
+       "col": "median_state_tpl",
+       "path": [
+        "medianStateTpl"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "state_tpl",
+       "path": [
+        "stateTpl"
+       ],
+       "kind": "map",
+       "always": true
+      },
+      {
+       "col": "district_tpl",
+       "path": [
+        "districtTpl"
+       ],
+       "kind": "map",
+       "always": true
+      }
+     ]
+    },
+    {
+     "name": "locked_tpl_fit_fit_e",
+     "pattern": ".fit.E{}",
+     "keys": [
+      "year"
+     ],
+     "scalar": true,
+     "fields": [
+      {
+       "col": "value",
+       "path": [],
+       "kind": "num"
+      }
+     ]
+    },
+    {
+     "name": "locked_tpl_fit_fit_beta",
+     "pattern": ".fit.beta{}",
+     "keys": [
+      "state"
+     ],
+     "fields": [
+      {
+       "col": "raw",
+       "path": [
+        "raw"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "shrunk",
+       "path": [
+        "shrunk"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "n",
+       "path": [
+        "n"
+       ],
+       "kind": "num"
+      }
+     ]
+    },
+    {
+     "name": "locked_tpl_fit_fit_lean",
+     "pattern": ".fit.lean{}",
+     "keys": [
+      "state"
+     ],
+     "scalar": true,
+     "fields": [
+      {
+       "col": "value",
+       "path": [],
+       "kind": "num"
+      }
+     ]
+    },
+    {
+     "name": "locked_tpl_fit_fit_years",
+     "pattern": ".fit.years[]",
+     "keys": [
+      "n"
+     ],
+     "scalar": true,
+     "fields": [
+      {
+       "col": "value",
+       "path": [],
+       "kind": "num"
+      }
+     ]
+    },
+    {
+     "name": "locked_tpl_fit_environment_model_years",
+     "pattern": ".environmentModel.years[]",
+     "keys": [
+      "n"
+     ],
+     "scalar": true,
+     "fields": [
+      {
+       "col": "value",
+       "path": [],
+       "kind": "num"
+      }
+     ]
+    },
+    {
+     "name": "locked_tpl_fit_state_tpl",
+     "pattern": ".stateTpl{}",
+     "keys": [
+      "state"
+     ],
+     "scalar": true,
+     "fields": [
+      {
+       "col": "value",
+       "path": [],
+       "kind": "num"
+      }
+     ]
+    },
+    {
+     "name": "locked_tpl_fit_district_tpl",
+     "pattern": ".districtTpl{}",
+     "keys": [
+      "district"
+     ],
+     "scalar": true,
+     "fields": [
+      {
+       "col": "value",
+       "path": [],
+       "kind": "num"
+      }
+     ]
+    }
+   ],
+   "sha256": "2ce59952728886705ada47eba46b3b3d405ec8c4eb8dc4914a899fe6d8843281",
+   "text": "indent1"
+  },
+  "state-leg-archive/chambers.json": {
+   "name": "state_leg_archive_chambers",
+   "tables": [
+    {
+     "name": "state_leg_archive_chambers",
+     "pattern": "{}",
+     "keys": [
+      "chamber_key"
+     ],
+     "fields": [
+      {
+       "col": "total_seats",
+       "path": [
+        "totalSeats"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "seats_up",
+       "path": [
+        "seatsUp"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "holdover",
+       "path": [
+        "holdover"
+       ],
+       "kind": "record",
+       "always": true
+      },
+      {
+       "col": "holdover.dem",
+       "path": [
+        "holdover",
+        "dem"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "holdover.rep",
+       "path": [
+        "holdover",
+        "rep"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "holdover.oth",
+       "path": [
+        "holdover",
+        "oth"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "decided",
+       "path": [
+        "decided"
+       ],
+       "kind": "record",
+       "always": true
+      },
+      {
+       "col": "decided.dem",
+       "path": [
+        "decided",
+        "dem"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "decided.rep",
+       "path": [
+        "decided",
+        "rep"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "decided.oth",
+       "path": [
+        "decided",
+        "oth"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "favored",
+       "path": [
+        "favored"
+       ],
+       "kind": "record",
+       "always": true
+      },
+      {
+       "col": "favored.dem",
+       "path": [
+        "favored",
+        "dem"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "favored.rep",
+       "path": [
+        "favored",
+        "rep"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "favored.oth",
+       "path": [
+        "favored",
+        "oth"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "favored.none",
+       "path": [
+        "favored",
+        "none"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "expected",
+       "path": [
+        "expected"
+       ],
+       "kind": "record",
+       "always": true
+      },
+      {
+       "col": "expected.dem",
+       "path": [
+        "expected",
+        "dem"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "expected.rep",
+       "path": [
+        "expected",
+        "rep"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "expected.oth",
+       "path": [
+        "expected",
+        "oth"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "lo80",
+       "path": [
+        "lo80"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "hi80",
+       "path": [
+        "hi80"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "majority",
+       "path": [
+        "majority"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "supermajority",
+       "path": [
+        "supermajority"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "p_dem_control",
+       "path": [
+        "pDemControl"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "p_rep_control",
+       "path": [
+        "pRepControl"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "p_dem_super",
+       "path": [
+        "pDemSuper"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "p_rep_super",
+       "path": [
+        "pRepSuper"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "outcomes",
+       "path": [
+        "outcomes"
+       ],
+       "kind": "record",
+       "always": true
+      },
+      {
+       "col": "outcomes.d_super",
+       "path": [
+        "outcomes",
+        "dSuper"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "outcomes.d_maj",
+       "path": [
+        "outcomes",
+        "dMaj"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "outcomes.tie",
+       "path": [
+        "outcomes",
+        "tie"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "outcomes.none",
+       "path": [
+        "outcomes",
+        "none"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "outcomes.r_maj",
+       "path": [
+        "outcomes",
+        "rMaj"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "outcomes.r_super",
+       "path": [
+        "outcomes",
+        "rSuper"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "unprojected",
+       "path": [
+        "unprojected"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "popular_vote",
+       "path": [
+        "popularVote"
+       ],
+       "kind": "record"
+      },
+      {
+       "col": "popular_vote.level",
+       "path": [
+        "popularVote",
+        "level"
+       ],
+       "kind": "record"
+      },
+      {
+       "col": "popular_vote.level.votes",
+       "path": [
+        "popularVote",
+        "level",
+        "votes"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "popular_vote.level.low",
+       "path": [
+        "popularVote",
+        "level",
+        "low"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "popular_vote.level.high",
+       "path": [
+        "popularVote",
+        "level",
+        "high"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "popular_vote.chamber_factor",
+       "path": [
+        "popularVote",
+        "chamberFactor"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "popular_vote.prints_unopposed",
+       "path": [
+        "popularVote",
+        "printsUnopposed"
+       ],
+       "kind": "bool"
+      },
+      {
+       "col": "popular_vote.raw",
+       "path": [
+        "popularVote",
+        "raw"
+       ],
+       "kind": "record"
+      },
+      {
+       "col": "popular_vote.raw.votes",
+       "path": [
+        "popularVote",
+        "raw",
+        "votes"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "popular_vote.raw.dem",
+       "path": [
+        "popularVote",
+        "raw",
+        "dem"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "popular_vote.raw.rep",
+       "path": [
+        "popularVote",
+        "raw",
+        "rep"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "popular_vote.raw.oth",
+       "path": [
+        "popularVote",
+        "raw",
+        "oth"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "popular_vote.raw.margin",
+       "path": [
+        "popularVote",
+        "raw",
+        "margin"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "popular_vote.raw.districts",
+       "path": [
+        "popularVote",
+        "raw",
+        "districts"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "popular_vote.raw.uncounted",
+       "path": [
+        "popularVote",
+        "raw",
+        "uncounted"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "popular_vote.adjusted",
+       "path": [
+        "popularVote",
+        "adjusted"
+       ],
+       "kind": "record"
+      },
+      {
+       "col": "popular_vote.adjusted.votes",
+       "path": [
+        "popularVote",
+        "adjusted",
+        "votes"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "popular_vote.adjusted.dem",
+       "path": [
+        "popularVote",
+        "adjusted",
+        "dem"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "popular_vote.adjusted.rep",
+       "path": [
+        "popularVote",
+        "adjusted",
+        "rep"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "popular_vote.adjusted.oth",
+       "path": [
+        "popularVote",
+        "adjusted",
+        "oth"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "popular_vote.adjusted.margin",
+       "path": [
+        "popularVote",
+        "adjusted",
+        "margin"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "popular_vote.adjusted.districts",
+       "path": [
+        "popularVote",
+        "adjusted",
+        "districts"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "popular_vote.adjusted.imputed",
+       "path": [
+        "popularVote",
+        "adjusted",
+        "imputed"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "popular_vote.adjusted.skipped",
+       "path": [
+        "popularVote",
+        "adjusted",
+        "skipped"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "popular_vote.low",
+       "path": [
+        "popularVote",
+        "low"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "popular_vote.high",
+       "path": [
+        "popularVote",
+        "high"
+       ],
+       "kind": "num"
+      }
+     ]
+    }
+   ],
+   "sha256": "16022666b72586ab9e7dd3ce88db33ef07476275afd4099c8f3e4d9917d207b6",
+   "text": "lines"
+  },
+  "state-leg-archive/districts.json": {
+   "name": "state_leg_archive_districts",
+   "tables": [
+    {
+     "name": "state_leg_archive_districts",
+     "pattern": "{}",
+     "keys": [
+      "district_key"
+     ],
+     "fields": [
+      {
+       "col": "label",
+       "path": [
+        "label"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "contest",
+       "path": [
+        "contest"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "seats",
+       "path": [
+        "seats"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "guaranteed",
+       "path": [
+        "guaranteed"
+       ],
+       "kind": "record",
+       "always": true
+      },
+      {
+       "col": "guaranteed.dem",
+       "path": [
+        "guaranteed",
+        "dem"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "guaranteed.rep",
+       "path": [
+        "guaranteed",
+        "rep"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "contested_seats",
+       "path": [
+        "contestedSeats"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "field",
+       "path": [
+        "field"
+       ],
+       "kind": "list",
+       "always": true
+      },
+      {
+       "col": "special",
+       "path": [
+        "special"
+       ],
+       "kind": "record"
+      },
+      {
+       "col": "special.term_ends",
+       "path": [
+        "special",
+        "termEnds"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "special.vacancy",
+       "path": [
+        "special",
+        "vacancy"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "lean",
+       "path": [
+        "lean"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "beta",
+       "path": [
+        "beta"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "env_pts",
+       "path": [
+        "envPts"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "inc_sign",
+       "path": [
+        "incSign"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "inc_pts",
+       "path": [
+        "incPts"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "money_pts",
+       "path": [
+        "moneyPts"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "margin",
+       "path": [
+        "margin"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "sigma",
+       "path": [
+        "sigma"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "p_d",
+       "path": [
+        "pD"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "p_i",
+       "path": [
+        "pI"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "rating",
+       "path": [
+        "rating"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "indep",
+       "path": [
+        "indep"
+       ],
+       "kind": "record"
+      },
+      {
+       "col": "indep.name",
+       "path": [
+        "indep",
+        "name"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "indep.party_label",
+       "path": [
+        "indep",
+        "partyLabel"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "indep.slot",
+       "path": [
+        "indep",
+        "slot"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "indep.opponent",
+       "path": [
+        "indep",
+        "opponent"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "indep.basis",
+       "path": [
+        "indep",
+        "basis"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "indep.endorsed_by",
+       "path": [
+        "indep",
+        "endorsedBy"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "indep.personal",
+       "path": [
+        "indep",
+        "personal"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "indep.advantage",
+       "path": [
+        "indep",
+        "advantage"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "indep.seats",
+       "path": [
+        "indep",
+        "seats"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "votes",
+       "path": [
+        "votes"
+       ],
+       "kind": "record"
+      },
+      {
+       "col": "votes.votes",
+       "path": [
+        "votes",
+        "votes"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "votes.dem",
+       "path": [
+        "votes",
+        "dem"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "votes.rep",
+       "path": [
+        "votes",
+        "rep"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "votes.oth",
+       "path": [
+        "votes",
+        "oth"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "votes.margin",
+       "path": [
+        "votes",
+        "margin"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "votes.counted",
+       "path": [
+        "votes",
+        "counted"
+       ],
+       "kind": "bool"
+      },
+      {
+       "col": "votes.adjusted",
+       "path": [
+        "votes",
+        "adjusted"
+       ],
+       "kind": "record"
+      },
+      {
+       "col": "votes.adjusted.votes",
+       "path": [
+        "votes",
+        "adjusted",
+        "votes"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "votes.adjusted.dem",
+       "path": [
+        "votes",
+        "adjusted",
+        "dem"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "votes.adjusted.rep",
+       "path": [
+        "votes",
+        "adjusted",
+        "rep"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "votes.adjusted.oth",
+       "path": [
+        "votes",
+        "adjusted",
+        "oth"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "votes.adjusted.margin",
+       "path": [
+        "votes",
+        "adjusted",
+        "margin"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "votes.imputed",
+       "path": [
+        "votes",
+        "imputed"
+       ],
+       "kind": "bool"
+      }
+     ]
+    },
+    {
+     "name": "state_leg_archive_districts_field",
+     "pattern": "{}.field[]",
+     "keys": [
+      "district_key",
+      "n"
+     ],
+     "fields": [
+      {
+       "col": "name",
+       "path": [
+        "name"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "party",
+       "path": [
+        "party"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "party_label",
+       "path": [
+        "partyLabel"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "incumbent",
+       "path": [
+        "incumbent"
+       ],
+       "kind": "bool"
+      },
+      {
+       "col": "write_in",
+       "path": [
+        "writeIn"
+       ],
+       "kind": "bool"
+      },
+      {
+       "col": "canceled_general",
+       "path": [
+        "canceledGeneral"
+       ],
+       "kind": "bool"
+      },
+      {
+       "col": "post",
+       "path": [
+        "post"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "special",
+       "path": [
+        "special"
+       ],
+       "kind": "bool"
+      }
+     ]
+    }
+   ],
+   "sha256": "b22fc175ce1eb5de5dfe76465a9d6eb090a24ca2e36a31dec37aba34633eb001",
+   "text": "lines"
+  },
+  "state-leg-archive/buildup.json": {
+   "name": "state_leg_archive_buildup",
+   "tables": [
+    {
+     "name": "state_leg_archive_buildup_level",
+     "pattern": "{}",
+     "keys": [
+      "district_key"
+     ],
+     "fields": [
+      {
+       "col": "_",
+       "path": [],
+       "kind": "list",
+       "always": true
+      }
+     ],
+     "implied": true
+    },
+    {
+     "name": "state_leg_archive_buildup",
+     "pattern": "{}[]",
+     "keys": [
+      "district_key",
+      "n"
+     ],
+     "fields": [
+      {
+       "col": "_",
+       "path": [],
+       "kind": "tuple",
+       "always": true
+      },
+      {
+       "col": "year",
+       "path": [
+        "year"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "kind",
+       "path": [
+        "kind"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "era",
+       "path": [
+        "era"
+       ],
+       "kind": "str"
+      },
+      {
+       "col": "raw",
+       "path": [
+        "raw"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "relocated",
+       "path": [
+        "relocated"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "coverage",
+       "path": [
+        "coverage"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "pres_delta",
+       "path": [
+        "presDelta"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "inc_pts",
+       "path": [
+        "incPts"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "env_pts",
+       "path": [
+        "envPts"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "money_pts",
+       "path": [
+        "moneyPts"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "gap_pts",
+       "path": [
+        "gapPts"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "nm",
+       "path": [
+        "NM"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "huber",
+       "path": [
+        "huber"
+       ],
+       "kind": "num"
+      },
+      {
+       "col": "weight",
+       "path": [
+        "weight"
+       ],
+       "kind": "num"
+      }
+     ]
+    }
+   ],
+   "sha256": "052deab9175892136b1070df34796913db2e42ed087556ed7e6c8d270b1ef17c",
+   "text": "lines"
+  }
+ },
+ "record": {
+  "record/frozen-manifest.json": {
+   "bytes": 2172,
+   "sha256": "d2d8318a8d85c2e349f27e451573ce177205a78b827e936caf2c3865c9dc1abe"
+  },
+  "record/archive-manifest.json": {
+   "bytes": 2084,
+   "sha256": "9787004e3ae01b681c9d5f40b7a178d99ccf010cc87c481804f5e1461b2c18fb"
+  },
+  "record/state-leg-archive-manifest.json": {
+   "bytes": 2015,
+   "sha256": "214bc181ec26ef182b1993de480ec6067338045c2bb52b4c3cbbe54d74f4f67e"
+  },
+  "record/methodology/internal-county-tpl.txt": {
+   "bytes": 9844,
+   "sha256": "9b351e8b3085dee5cbe9f4ed93a8f5f895646b2b91252e79162dcacc7182ace9"
+  },
+  "record/methodology/internal-district-tpl.txt": {
+   "bytes": 10826,
+   "sha256": "d0c95abf621e3778c5be85b9a162504390c79cd47fd3cbadd490756e85b5cb3d"
+  },
+  "record/methodology/internal-forecast.txt": {
+   "bytes": 145628,
+   "sha256": "bda22c0afda162172732f13df6be82e5ce1211c12861d947dab379240669ca4a"
+  },
+  "record/methodology/internal-state-tpl.txt": {
+   "bytes": 30028,
+   "sha256": "a567b75266d6f7c51e8fd08ea1a1b6f12eb63d82b010e596ff01599e7a237789"
+  },
+  "record/methodology/internal-turnout.txt": {
+   "bytes": 61594,
+   "sha256": "1bd67b37d96b00bcfa43ed476c103283b29d8b26e38aad79f20d0d018313fbb5"
+  },
+  "record/methodology/internal-war.txt": {
+   "bytes": 22520,
+   "sha256": "363e98b0058d6bbbfdfee57710e3c6d2ce8983d377ad3c69ea2e4af5b7e125db"
+  },
+  "record/methodology/public-county-tpl.txt": {
+   "bytes": 1375,
+   "sha256": "cf76abe5a648a05c53db0924278312d3ec5ca61adf46f74d31ada3405c37a727"
+  },
+  "record/methodology/public-district-tpl.txt": {
+   "bytes": 1732,
+   "sha256": "e98c0272ed78850fa391a16adf29a526a61b4218e710b540c8aa7c1fb405ed13"
+  },
+  "record/methodology/public-forecast.txt": {
+   "bytes": 10530,
+   "sha256": "49ed1ac3b8a4bf407c764d61766f23064863ad1080caf8ef87a63f529022a32f"
+  },
+  "record/methodology/public-state-tpl.txt": {
+   "bytes": 3422,
+   "sha256": "41f865a22a9c159821de8624aea3675d2c18085c613a0c837b95f929a493f680"
+  },
+  "record/methodology/public-turnout.txt": {
+   "bytes": 5121,
+   "sha256": "10854e8ca312fb4c5ab8e4e98058f70141f14194b77ff2db57acc7d14400235b"
+  },
+  "record/methodology/public-war.txt": {
+   "bytes": 3449,
+   "sha256": "bbd0f3f1df2eb8cac59c91d4a514e0d4b78f8716b12b0db0bb7ca4802eee1616"
+  },
+  "record/state-leg-methodology/internal.txt": {
+   "bytes": 115719,
+   "sha256": "e130a422ff938a3cfa625da14585997759c5e48a40a49bb34c3564f6d14a22e9"
+  },
+  "record/state-leg-methodology/public.txt": {
+   "bytes": 2872,
+   "sha256": "4c5ed053ae087928202265687d59f225fb9b1f3e2858bf6c2b26e6bf96269d5f"
+  }
+ },
+ "files": {
+  "races.csv": {
+   "bytes": 93757,
+   "sha256": "bb30c2479a13d089803b0559152a07966ff1529bab16934bf65416290a63af62"
+  },
+  "race_cards.csv": {
+   "bytes": 227058,
+   "sha256": "7c92a21db277fe855a28421d74a7bd8d640c34adaeb7441858ab51a861181fc8"
+  },
+  "race_polls.csv": {
+   "bytes": 161382,
+   "sha256": "65a72316aa444e61b39c49d94f57c99239f3cc7bd64112ab54f02483f50fc93f"
+  },
+  "chambers.csv": {
+   "bytes": 208,
+   "sha256": "d722a5506cfade68d21720867f16ed230ac8021c8cbcf98c4b7d7a37b2fa48b3"
+  },
+  "chambers_histogram.csv": {
+   "bytes": 3623,
+   "sha256": "d0ba154e67b9f0a4125240a2cb7a8577d094256f29d18b427bc80dc1c0fd6ac3"
+  },
+  "national.csv": {
+   "bytes": 450,
+   "sha256": "f46127c39b1ab730c2c30c7109aa4e36a61e3eb6717564bf2460413e682235f7"
+  },
+  "outlook.csv": {
+   "bytes": 709,
+   "sha256": "403d0704ebbcdb93bd6fa0aad9ad5cf0ee1a4fd9a18222ec5d3b6eed6df80e67"
+  },
+  "outlook_sims.csv": {
+   "bytes": 208,
+   "sha256": "d722a5506cfade68d21720867f16ed230ac8021c8cbcf98c4b7d7a37b2fa48b3"
+  },
+  "outlook_sims_histogram.csv": {
+   "bytes": 3623,
+   "sha256": "d0ba154e67b9f0a4125240a2cb7a8577d094256f29d18b427bc80dc1c0fd6ac3"
+  },
+  "outlook_other_forecasts_rows.csv": {
+   "bytes": 603,
+   "sha256": "b6835cab025b150a070ac5e46eb501b949c42f47efbc543e0a40f3104a3bf803"
+  },
+  "outlook_polling_card_generic_ballot_polls.csv": {
+   "bytes": 15251,
+   "sha256": "dedcd8a4beb0e8a752db36a9ee74a46f728302b3528c0b6cc628c0473fdb0c6f"
+  },
+  "outlook_polling_card_generic_ballot_average_included_keys.csv": {
+   "bytes": 1098,
+   "sha256": "29efc4d4b00f3bbd422812c5824ebb9086c2ffbf5383506cb393fe268f232ab2"
+  },
+  "outlook_polling_card_generic_ballot_trend.csv": {
+   "bytes": 9720,
+   "sha256": "3f568b07c5b02f4c217b790705ed7d2fe3dee45e60a54162cd73d2d801470767"
+  },
+  "outlook_polling_card_approval_polls.csv": {
+   "bytes": 20979,
+   "sha256": "2dc9a88377077bd4a301730f6fddce276fd0b8e0ce1c332212c94b95cc566a54"
+  },
+  "outlook_polling_card_approval_average_included_keys.csv": {
+   "bytes": 1127,
+   "sha256": "d9bddfe2e65b6c665e69c55e4b9fdb19855fea5da4b02953a5fae1747bd8d454"
+  },
+  "outlook_polling_card_approval_trend.csv": {
+   "bytes": 9773,
+   "sha256": "f975de8af247c62a0c8edf40c6bcc9d0d2535e114981076d41684674c3a3dcaf"
+  },
+  "outlook_trend.csv": {
+   "bytes": 19887,
+   "sha256": "b0e0296faf35ab7ec1d6c35e02b4ca12a9ed52535bb9ec6c0170b5636615e812"
+  },
+  "history.csv": {
+   "bytes": 38,
+   "sha256": "461e352cabf8f95069bf527a02ae7144e6d05ce260880f8dd906b0282fe3e054"
+  },
+  "history_days.csv": {
+   "bytes": 21477,
+   "sha256": "e184a4a2b0643d669a89bff2c190ad9e6a55330f518c59d067cf309b3fbffd52"
+  },
+  "history_races.csv": {
+   "bytes": 1666701,
+   "sha256": "6db3f12c851466e3630ec277046047105a78e2497f82a057f2a8d257bb0dcf1e"
+  },
+  "projections_summary.csv": {
+   "bytes": 417,
+   "sha256": "d106aa2df3719836860d763f15183617461fbf381eedc8eedff1208c01605e62"
+  },
+  "projections.csv": {
+   "bytes": 112836,
+   "sha256": "14a444ae978b8200b75577ddbe56b44bb5583cd6b1ed15d761bd79eecaac6592"
+  },
+  "projection_counties.csv": {
+   "bytes": 817942,
+   "sha256": "965da165324f204e0af2e34bd9f61a1a75e19bd49c6ff33f43432ca6fb26bd33"
+  },
+  "projections_implied_generic_ballot.csv": {
+   "bytes": 321,
+   "sha256": "05c0bfdf3ba735daa678a3244c67ce669c65abb9f0700a986f448c814a851813"
+  },
+  "turnout.csv": {
+   "bytes": 121,
+   "sha256": "323b3749628c6ab44abaf17936d3ea0d57c23650ae48227e78d1018d7d68493d"
+  },
+  "turnout_races.csv": {
+   "bytes": 39976,
+   "sha256": "3a05b7756929caff970f16b7fd4d39667a288c973b2b4199f2572e62d669ba7d"
+  },
+  "turnout_race_counties.csv": {
+   "bytes": 547602,
+   "sha256": "eb489101744765b2d935abc31eb5e247afe53ac82d26733121f4217f98c67ea5"
+  },
+  "turnout_national_basis.csv": {
+   "bytes": 108,
+   "sha256": "799d3ad73fa2211104206d63e37dc4725f2da7aeb9c255b295b543ec85efefdb"
+  },
+  "turnout_states.csv": {
+   "bytes": 298,
+   "sha256": "01675e59e7415cb6a0deadfedde7042a0c21f18e59673377872cb6dc24eb2db3"
+  },
+  "turnout_state_slices.csv": {
+   "bytes": 318,
+   "sha256": "0556627de123bf4bba179074102790ff75a3fd54f856ff03b4d361627319c91d"
+  },
+  "turnout_state_slices_races.csv": {
+   "bytes": 40761,
+   "sha256": "034270b973a3e418b9d072be99b688867310480050435b8b5481bb80d00a4c37"
+  },
+  "turnout_state_slices_races_counties.csv": {
+   "bytes": 562519,
+   "sha256": "96699eab8fcec04a9a1b7ea2bb30cd49f588eb71a09d5d5524c500dbfea16380"
+  },
+  "turnout_counties.csv": {
+   "bytes": 205756,
+   "sha256": "cd857a0b23716afc164d217fd578412c40f38dc421c3de4947dc6df4b55a8766"
+  },
+  "turnout_levels.csv": {
+   "bytes": 6502,
+   "sha256": "6310883e6a8cb84f2d11dd38b1de224212c551407a043c12f16d6c74c140cd0c"
+  },
+  "turnout_levels_rate_by.csv": {
+   "bytes": 2658,
+   "sha256": "676838c44ea8912dc612d6a4c70beed1d26ff34f5c050930d4ece81071dc6982"
+  },
+  "turnout_levels_competitiveness.csv": {
+   "bytes": 4673,
+   "sha256": "552b1fc727b9e5aab2b23b3f44ec37b268df1b92c5847879da66ec32d1d731dc"
+  },
+  "state_leg_chambers.csv": {
+   "bytes": 54152,
+   "sha256": "d52e0b01c836184440df3623279799b47d2d0e65e79aae9a08921502e5c7e7e6"
+  },
+  "state_leg_district_file.csv": {
+   "bytes": 2,
+   "sha256": "75a11da44c802486bc6f65640aa48a730f0f684c5c07a42ba3cd1735eb3fb070"
+  },
+  "state_leg_district_sets.csv": {
+   "bytes": 1418,
+   "sha256": "b538835f987e34fd171a9e1243e5ae0b55578e480c0fb57a00f648a7e7dab05f"
+  },
+  "state_leg_districts.csv": {
+   "bytes": 1623164,
+   "sha256": "606695b5691f91e49a1faef7986da4750b64f06fccf5ba5e96e241409c7748cd"
+  },
+  "state_leg_district_buildup.csv": {
+   "bytes": 5728352,
+   "sha256": "95831267ec3c149d76206cb94bd3eccf905ac1ec4693e46579d5554e9679c11b"
+  },
+  "state_leg_district_candidates.csv": {
+   "bytes": 492459,
+   "sha256": "813fdae9ac25efef886fe4a2db058f47fbc0aaacad3a2084bbd3f75647b30d18"
+  },
+  "state_leg_district_independent_record.csv": {
+   "bytes": 1221,
+   "sha256": "1a7f861966eb177874c70029673afec3ae9d3f760f494f879deb16e26c37d0fe"
+  },
+  "state_leg_popular_vote_districts.csv": {
+   "bytes": 1767800,
+   "sha256": "4b69080c2ba9631756ac8babaf4aa43ed4ba21738374dbd5184604e3335a2ec2"
+  },
+  "state_leg_lone_districts.csv": {
+   "bytes": 38732,
+   "sha256": "e8ab75f5c216b0101155f680deaf1adeef6e3ea29878b4d2a94fcc44941580bd"
+  },
+  "state_leg_lone_district_buildup.csv": {
+   "bytes": 149360,
+   "sha256": "64ed3e74148560fbc9e178397602424e1b8480af4fd8f0e0c375f9f3ba739b97"
+  },
+  "generic_ballot.csv": {
+   "bytes": 736,
+   "sha256": "b39370dee1386983a06ef8c8dc8dd94682d0e29a115242695eb7a215fd63a2d2"
+  },
+  "generic_ballot_years.csv": {
+   "bytes": 283,
+   "sha256": "865e4fa5f55d1697062360d337a5130f98c1bd533ab5612282a1e579c329cbfa"
+  },
+  "generic_ballot_years_kinds.csv": {
+   "bytes": 348,
+   "sha256": "8ce5972eedfec4ee7576d07b766e4a75a39f6f8edb8cdd49b03cb8693057bb53"
+  },
+  "generic_ballot_years_states.csv": {
+   "bytes": 9199,
+   "sha256": "a15505af150dc1cb97849ae1e4adcded77396b0edafc1cc83590e3d14978ec3d"
+  },
+  "generic_ballot_years_states_dropped.csv": {
+   "bytes": 4172,
+   "sha256": "fdebd298232db17db83c9e0a7b8da564f4c34e574bcbc9d475e10934b16d648c"
+  },
+  "generic_ballot_miss_raw_values.csv": {
+   "bytes": 66,
+   "sha256": "f8d2b78de8a3b44be7e45c995588e59fb3d99793ef15d6085500348f307a07e6"
+  },
+  "generic_ballot_miss_contested_values.csv": {
+   "bytes": 67,
+   "sha256": "9e194c26bc77cbb7452f6d5cf5192e4f2632c1c800c95ce47fc1910b1a22ac0b"
+  },
+  "generic_ballot_miss_imputed_values.csv": {
+   "bytes": 68,
+   "sha256": "dfea16893a253958a1a23cc8099ff4fea4467b2902702a7671f2716a98d3fc2c"
+  },
+  "generic_ballot_now_states.csv": {
+   "bytes": 2721,
+   "sha256": "69aea5c4e4699a1f9d1fc6d692850fe9c070122338560d368c2e543378ccca77"
+  },
+  "generic_ballot_now_states_dropped.csv": {
+   "bytes": 469,
+   "sha256": "f1281d4ab31637612706617ba8b165971db81745b17cacbf68db420eda6b7d22"
+  },
+  "night_priors.csv": {
+   "bytes": 150,
+   "sha256": "203ead3ec765464dbdd906ccacf7c3c2473dfe22a388751ad3356468a0d58a86"
+  },
+  "night_prior_races.csv": {
+   "bytes": 201369,
+   "sha256": "d9e11ff124da2e2ce74e3dcc3a835930d7ca2cbd4b563dd6ce7c02d0205b6445"
+  },
+  "night_prior_counties.csv": {
+   "bytes": 926285,
+   "sha256": "099e1326078745a10540c62fa2c37eb0641fc825e5ea8a686b0807dee292fc1d"
+  },
+  "night_prior_past.csv": {
+   "bytes": 130745,
+   "sha256": "57c2334ef2f7dbb41e5d42f2d7ce7f5d05ea9fc372280a2deadec080b837e9a4"
+  },
+  "precinct_districts.csv": {
+   "bytes": 2131,
+   "sha256": "29225055e4742dc192816869df382af6ce20679ba2e05b32139beb9c254d0a38"
+  },
+  "precinct_districts_rows.csv": {
+   "bytes": 3390,
+   "sha256": "9b8fe32bab21e2745d3f2b2dba1440ffa4bfe2a81ead3615e8dc4f1d25d8085c"
+  },
+  "precinct_districts_years.csv": {
+   "bytes": 412,
+   "sha256": "fd9231773fa3ddfcb580f24e6d02ef8f18a57de778c8d02a5751f5567831fbc7"
+  },
+  "precinct_districts_years_types.csv": {
+   "bytes": 200,
+   "sha256": "c3b03ce1795e9a41fc95205d46e114062555ea19df21fa83ffbaa3af14699c4d"
+  },
+  "precinct_districts_money_calibration_loo_grid.csv": {
+   "bytes": 170,
+   "sha256": "fc3f9a99e11c44472d6ba997a024385a62738102e847715a0a2f0516f83e7294"
+  },
+  "precinct_districts_turnout_range.csv": {
+   "bytes": 175,
+   "sha256": "3f8abedd4d602f28256e5715e14dddb9a4ad09bd8eb5d7f86fe9be107ca3098f"
+  },
+  "precinct_districts_precincts.csv": {
+   "bytes": 11567,
+   "sha256": "0f80b13af56cf52e2ff327ab90f590e5f3b67a87d465d57bcfb23147c0bc2f28"
+  },
+  "precinct_districts_precincts_ballots_by_year.csv": {
+   "bytes": 5910,
+   "sha256": "572ca8816ce563a66ee002e2bb7187949e2409d57acda9f4ce287f427d82facd"
+  },
+  "archive_races.csv": {
+   "bytes": 134410,
+   "sha256": "8acfc433e22655692b007f5b7b0281a6dd445d5148e013cfd7885148fcd3b29e"
+  },
+  "archive_counties_governor.csv": {
+   "bytes": 191543,
+   "sha256": "ce5f41bb08e430124c315b4899a10e7c8f576dd195bd6ce5dae221b52f5c095a"
+  },
+  "archive_counties_senate.csv": {
+   "bytes": 219174,
+   "sha256": "6db48086e05a7e7d253716b50d9f268ef4da430fa3f337705d7a15f834370f25"
+  },
+  "archive_counties_house.csv": {
+   "bytes": 343523,
+   "sha256": "4057b2020d3b5abb3a9d5fc0911dcab6ee171fbf05c022517e399f5bb1cb3aee"
+  },
+  "locked_tpl_fit.csv": {
+   "bytes": 660,
+   "sha256": "75b4c1fbe963a6b9a8d88c270926520a32f1aeaaf2cf0b2fd4a37ba8a021281c"
+  },
+  "locked_tpl_fit_fit_e.csv": {
+   "bytes": 251,
+   "sha256": "4303db2474323c5fdc2c8900b9363b32ada9fed3347b5f9a9ba3f291f05f68cc"
+  },
+  "locked_tpl_fit_fit_beta.csv": {
+   "bytes": 2200,
+   "sha256": "5d7912d7deba60b610deddba86d9be596465f07084c002688d847f991293727b"
+  },
+  "locked_tpl_fit_fit_lean.csv": {
+   "bytes": 1116,
+   "sha256": "6f6d44428066bbb118094d7940a42bb80aee2271c80f34411b539d6263568d1f"
+  },
+  "locked_tpl_fit_fit_years.csv": {
+   "bytes": 78,
+   "sha256": "446b9bfd525aceda12f7bf206ff5cf5ec7c472a74c3690e49271cf23c53eb8b3"
+  },
+  "locked_tpl_fit_environment_model_years.csv": {
+   "bytes": 43,
+   "sha256": "0ba55d475fe05f957c0505caa1cf09c7689bf25085342d86af7aef32a41d7a7b"
+  },
+  "locked_tpl_fit_state_tpl.csv": {
+   "bytes": 563,
+   "sha256": "99def89eac3ff906b8cc4a716ed90f9d71f089b15a357952e7ba9514624943ac"
+  },
+  "locked_tpl_fit_district_tpl.csv": {
+   "bytes": 6189,
+   "sha256": "dbd97ce20071831f6719288c2e9bd70aef31519b98a813d9168c64dae171ab78"
+  },
+  "state_leg_archive_chambers.csv": {
+   "bytes": 34949,
+   "sha256": "a9c76b33242fa484ce53f51fea9ac14014f33b4cfac7bc04cf65bc3e95740839"
+  },
+  "state_leg_archive_districts.csv": {
+   "bytes": 1834648,
+   "sha256": "bd565720c2f5d101823ed3831acf8ef571651c0806e356d6d0a3be6c8b3d8567"
+  },
+  "state_leg_archive_districts_field.csv": {
+   "bytes": 477021,
+   "sha256": "62b31b6d982f13db29909e4843822d9872d0b99b4d5cd1d74d80e9e2ca15a1f2"
+  },
+  "state_leg_archive_buildup.csv": {
+   "bytes": 2283442,
+   "sha256": "c4d092e76100c97d4f1c55bd9682d639f3ba665dcde4462999f47b7ba3fa7c58"
+  },
+  "race_ids.csv": {
+   "bytes": 19921,
+   "sha256": "e45150577d1a233e0043cf2926e8ba2e842ed30fe1c0e5e0308ffc61afa1857c"
+  }
+ }
+}

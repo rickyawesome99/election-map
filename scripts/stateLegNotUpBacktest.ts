@@ -19,8 +19,8 @@
 
 import fs from "node:fs";
 import path from "node:path";
-import { stateLegResults } from "@/data/stateLegResults";
-import { stateLegPresByEra } from "@/data/stateLegPresByEra";
+import { stateLegResults } from "@/lib/stateLegResults";
+import { stateLegPresByEra } from "@/lib/stateLegPresByEra";
 import { stateLegHistoricalMaps } from "@/data/stateLegHistoricalMaps";
 import { stateLegCalendar } from "@/data/stateLegCalendar";
 import { indexByNormalizedKey, isUnassignedResultKey, lookupByDistrictCode } from "@/lib/stateLegDistrictKey";

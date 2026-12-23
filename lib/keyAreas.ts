@@ -2,7 +2,7 @@ import "server-only";
 
 import keyAreaDefs from "@/data/stateKeyAreas.json";
 import countyAreaType from "@/data/countyAreaType.json";
-import { countyPresidentialData } from "@/data/countyPresidentialData";
+import { countyPresidentialData } from "@/lib/countyPresidentialData";
 import { countyDisplayName } from "@/lib/countyName";
 import { countyTplShiftForState } from "@/lib/countyTpl";
 

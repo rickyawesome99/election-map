@@ -1,11 +1,11 @@
 import "server-only";
-import { countyPresidentialData } from "@/data/countyPresidentialData";
-import { countySenateData } from "@/data/countySenateData";
+import { countyPresidentialData } from "@/lib/countyPresidentialData";
+import { countySenateData } from "@/lib/countySenateData";
 import { senateCandidatesByYear, specialSenateCandidatesByYear } from "@/data/senateCandidatesByYear";
-import { countyGovernorData } from "@/data/countyGovernorData";
+import { countyGovernorData } from "@/lib/countyGovernorData";
 import { governorCandidatesByYear } from "@/data/governorCandidatesByYear";
-import { countyHouseData } from "@/data/countyHouseData";
-import { houseData, senateData, senateNoElection, senateHoldovers } from "@/data/forecastData";
+import { countyHouseData } from "@/lib/countyHouseData";
+import { houseData, senateData, senateNoElection, senateHoldovers } from "@/lib/raceData";
 import { countyDemographics } from "@/data/countyDemographics";
 import { countyRaces2026 } from "@/lib/raceResults2026";
 import { FIPS_TO_STATE } from "@/lib/fips";
@@ -18,6 +18,7 @@ import { countyTurnoutHistory } from "@/lib/countyTurnout";
 import { statewideCounties, statewideHref, statewideSeats } from "@/lib/statewideRaces";
 import { countyModelSlice } from "@/lib/modelSlices";
 import type { DetailPastResult } from "@/components/PastResultsSections";
+import { shownCandidate } from "@/lib/standard/names";
 import type { CountyCompareData, CountyPagePayload } from "@/lib/countyPagePayload";
 
 // The heavy side of the county pages: every figure a county page shows, computed per county. Two
@@ -50,7 +51,7 @@ export function getAreaLabel(abbr: string): string {
 }
 
 // A county's House number is the SUM of every congressional district touching it (see
-// data/countyHouseData.ts), and which district(s) those are can change year to year via
+// lib/countyHouseData.ts), and which district(s) those are can change year to year via
 // redistricting - so this is computed per year, not once for the county as a whole.
 function formatDistrictLabel(stateAbbr: string, districts: number[]): string | undefined {
   if (districts.length === 0) return undefined;
@@ -157,6 +158,11 @@ export function buildCountyPayload(fips: string): CountyPagePayload | null {
   if (!county) return null;
   const stateName = FIPS_TO_STATE[fips.slice(0, 2)]?.name ?? county.state;
   const areaLabel = getAreaLabel(county.state);
+  // Each person under their standard name (lib/standard/names.ts); the row keeps the spelling on file for its link.
+  const shown = (r: DetailPastResult): DetailPastResult => {
+    const d = shownCandidate(r.demCandidate, county.state), rp = shownCandidate(r.repCandidate, county.state);
+    return d === r.demCandidate && rp === r.repCandidate ? r : { ...r, ...(d !== r.demCandidate ? { demShown: d } : {}), ...(rp !== r.repCandidate ? { repShown: rp } : {}) };
+  };
 
 
   const presidentResults: DetailPastResult[] = YEARS
@@ -341,7 +347,7 @@ export function buildCountyPayload(fips: string): CountyPagePayload | null {
       .filter((r) => r.electionType === res.electionType && r.year < res.year)
       .sort((a, b) => b.year - a.year)[0];
     const swing = prev ? parseFloat(((prev.demPct - prev.repPct) - (res.demPct - res.repPct)).toFixed(1)) : null;
-    return { ...res, swing };
+    return { ...shown(res), swing };
   });
 
   // TPL aggregation covers 2016–2026 incl. odd years (a county's 2026 rows come from the overlay, lib/tpl2026Inputs.ts) (see G.YEARS / G.YEAR_WEIGHTS in
@@ -391,7 +397,7 @@ export function buildCountyPayload(fips: string): CountyPagePayload | null {
 
   return {
     fips, stateAbbr: county.state, stateName, countyName: county.countyName, areaLabel,
-    results, stateOffices: stateOfficeResults(fips, county.state), tpl, trendLast: trend ? trend.last : null, facts,
+    results, stateOffices: stateOfficeResults(fips, county.state).map(shown), tpl, trendLast: trend ? trend.last : null, facts,
     description: countyDescription(fips) ?? null,
     demographics: demographics ?? null,
     turnout,

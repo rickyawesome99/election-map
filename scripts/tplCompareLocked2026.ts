@@ -1,5 +1,5 @@
 // What the live TPL moved from the model as locked before the 2026 election
-// (data/forecast-final-2026/tpl-fit-locked.json): E by year, the neutral point, incumbency, every
+// (the locked_tpl_fit tables of data/forecast-2026/): E by year, the neutral point, incumbency, every
 // state's and district's lean against its locked value.
 //
 //   npx tsx --conditions=react-server scripts/tplCompareLocked2026.ts out.json
@@ -10,9 +10,10 @@
 import fs from "node:fs";
 import { getTplFit, calculateStateModel, calculateDistrictModel, getMedianStateTpl, incumbentAdvantage } from "@/lib/tplCompute";
 import { statesData } from "@/data/statesData";
-import { districtPresidentialData } from "@/data/districtPresidentialData";
-import { presPastResults } from "@/data/forecastData";
-const locked = JSON.parse(fs.readFileSync("data/forecast-final-2026/tpl-fit-locked.json", "utf8"));
+import { lockedTplFit2026 } from "@/lib/lockedTplFit2026";
+import { districtPresidentialData } from "@/lib/districtPresidentialData";
+import { presPastResults } from "@/lib/raceData";
+const locked = lockedTplFit2026();
 const fit = getTplFit();
 const f = (x: number) => (x >= 0 ? "R+" : "D+") + Math.abs(x).toFixed(1);
 console.log("E:", fit.years.map((y) => `${y} ${f(fit.E[y])}`).join("  "));

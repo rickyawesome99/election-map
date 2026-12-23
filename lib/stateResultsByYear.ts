@@ -87,8 +87,8 @@ function fromStatewide(seat: StatewideSeat, race: StatewideRace): YearRaceCard {
     winner,
     winnerSlot: margin < 0 ? "dem" : "rep",
     flip: !!before && partyOf(before.result, before.result.margin ?? 0) !== winner,
-    dem: r.demCandidate ? { name: r.demCandidate, party: r.demParty ?? "D", pct: voted ? r.demPct : null, incumbent: !!r.demIncumbent } : null,
-    rep: r.repCandidate ? { name: r.repCandidate, party: r.repParty ?? "R", pct: voted ? r.repPct : null, incumbent: !!r.repIncumbent } : null,
+    dem: r.demCandidate ? { name: r.demShown ?? r.demCandidate, party: r.demParty ?? "D", pct: voted ? r.demPct : null, incumbent: !!r.demIncumbent } : null,
+    rep: r.repCandidate ? { name: r.repShown ?? r.repCandidate, party: r.repParty ?? "R", pct: voted ? r.repPct : null, incumbent: !!r.repIncumbent } : null,
     swing: null,
   };
 }
@@ -148,8 +148,8 @@ function fromHistory(e: StatewideHistoryEntry, all: StatewideHistoryEntry[]): Ye
     margin,
     winner,
     flip: prevMargin != null && (prevMargin > 0 ? "R" : "D") !== winner,
-    dem: e.demCandidate ? { name: e.demCandidate, party: "D", pct: e.demPct, incumbent: !!e.demIncumbent } : null,
-    rep: e.repCandidate ? { name: e.repCandidate, party: "R", pct: e.repPct, incumbent: !!e.repIncumbent } : null,
+    dem: e.demCandidate ? { name: e.demShown ?? e.demCandidate, party: "D", pct: e.demPct, incumbent: !!e.demIncumbent } : null,
+    rep: e.repCandidate ? { name: e.repShown ?? e.repCandidate, party: "R", pct: e.repPct, incumbent: !!e.repIncumbent } : null,
     swing: null,
   };
 }

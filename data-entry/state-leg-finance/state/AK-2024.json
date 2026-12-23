@@ -7,7 +7,7 @@
   "1": [
    {
     "name": "Jeremy T. Bynum",
-    "candidate": "Jeremy T Bynum",
+    "candidate": "Jeremy Bynum",
     "party": "Republican",
     "incumbent": false,
     "contributions": 103086.05,
@@ -15,7 +15,7 @@
    },
    {
     "name": "Agnes C. Moran",
-    "candidate": "Agnes C Moran",
+    "candidate": "Agnes Moran",
     "party": "Other",
     "incumbent": false,
     "contributions": 41514.9,
@@ -23,7 +23,7 @@
    },
    {
     "name": "Grant EchoHawk",
-    "candidate": "Grant Echohawk",
+    "candidate": "Grant EchoHawk",
     "party": "Other",
     "incumbent": false,
     "contributions": 23434,
@@ -43,7 +43,7 @@
   "3": [
    {
     "name": "Andrea \"Andi\" Story",
-    "candidate": "Andrea \"Andi\" Story",
+    "candidate": "Andi Story",
     "party": "Democratic",
     "incumbent": true,
     "contributions": 13644.63,
@@ -63,7 +63,7 @@
   "5": [
    {
     "name": "Louise Stutes",
-    "candidate": "Louise B Stutes",
+    "candidate": "Louise Stutes",
     "party": "Republican",
     "incumbent": true,
     "contributions": 39363.84,
@@ -81,7 +81,7 @@
   "6": [
    {
     "name": "Sarah L. Vance",
-    "candidate": "Sarah L Vance",
+    "candidate": "Sarah Vance",
     "party": "Republican",
     "incumbent": true,
     "contributions": 61372,
@@ -99,7 +99,7 @@
   "7": [
    {
     "name": "Justin Ruffridge",
-    "candidate": "Justin M Ruffridge",
+    "candidate": "Justin Ruffridge",
     "party": "Republican",
     "incumbent": true,
     "contributions": 55305,
@@ -107,7 +107,7 @@
    },
    {
     "name": "Ronald D Gillham",
-    "candidate": "Ronald D \"Ron\" Gillham",
+    "candidate": "Ron Gillham",
     "party": "Republican",
     "incumbent": true,
     "contributions": 15603.46,
@@ -153,7 +153,7 @@
   "10": [
    {
     "name": "Charles \"Chuck\" Kopp ",
-    "candidate": "Charles M \"Chuck\" Kopp",
+    "candidate": "Chuck Kopp",
     "party": "Republican",
     "incumbent": false,
     "contributions": 81328.13,
@@ -163,7 +163,7 @@
   "11": [
    {
     "name": "Walter Featherly",
-    "candidate": "Walter T Featherly",
+    "candidate": "Walter Featherly",
     "party": "Other",
     "incumbent": true,
     "contributions": 184751.76,
@@ -181,7 +181,7 @@
   "12": [
    {
     "name": "Joseph Crisafi-Lurtsema",
-    "candidate": "Joseph M \"Joe\" Lurtsema",
+    "candidate": "Joe Lurtsema",
     "party": "Republican",
     "incumbent": false,
     "contributions": 16852,
@@ -191,7 +191,7 @@
   "13": [
    {
     "name": "Andrew Louis Josephson",
-    "candidate": "Andrew L \"Andy\" Josephson",
+    "candidate": "Andy Josephson",
     "party": "Democratic",
     "incumbent": true,
     "contributions": 151649.65,
@@ -209,7 +209,7 @@
   "14": [
    {
     "name": "Alyse S. Galvin",
-    "candidate": "Alyse S Galvin",
+    "candidate": "Alyse Galvin",
     "party": "Other",
     "incumbent": true,
     "contributions": 141172.04,
@@ -265,7 +265,7 @@
   "19": [
    {
     "name": "Genevieve Mina",
-    "candidate": "Genevieve G Mina",
+    "candidate": "Genevieve Mina",
     "party": "Democratic",
     "incumbent": true,
     "contributions": 47218.25,
@@ -275,7 +275,7 @@
   "20": [
    {
     "name": "Andrew T. Gray",
-    "candidate": "Andrew T Gray",
+    "candidate": "Andrew Gray",
     "party": "Democratic",
     "incumbent": true,
     "contributions": 32228.92,
@@ -285,7 +285,7 @@
   "21": [
    {
     "name": "Donna C Mears",
-    "candidate": "Donna C Mears",
+    "candidate": "Donna Mears",
     "party": "Democratic",
     "incumbent": true,
     "contributions": 71745.54,
@@ -303,7 +303,7 @@
   "22": [
    {
     "name": "Ted J. Eischeid",
-    "candidate": "Ted J Eischeid",
+    "candidate": "Ted Eischeid",
     "party": "Democratic",
     "incumbent": false,
     "contributions": 157503.63,
@@ -311,7 +311,7 @@
    },
    {
     "name": "Stanley Wright",
-    "candidate": "Stanley A Wright",
+    "candidate": "Stanley Wright",
     "party": "Republican",
     "incumbent": true,
     "contributions": 51824.8,
@@ -341,7 +341,7 @@
   "25": [
    {
     "name": "DeLena M Johnson",
-    "candidate": "Delena M Johnson",
+    "candidate": "DeLena Johnson",
     "party": "Republican",
     "incumbent": true,
     "contributions": 10455,
@@ -359,7 +359,7 @@
    },
    {
     "name": "Jubilee Underwood",
-    "candidate": "Jubilee L Underwood",
+    "candidate": "Jubilee Underwood",
     "party": "Republican",
     "incumbent": false,
     "contributions": 54971,
@@ -405,7 +405,7 @@
   "30": [
    {
     "name": "Doyle Holmes",
-    "candidate": "Doyle E Holmes",
+    "candidate": "Doyle Holmes",
     "party": "Republican",
     "incumbent": false,
     "contributions": 27684.87,
@@ -415,7 +415,7 @@
   "31": [
    {
     "name": "Maxine Dibert",
-    "candidate": "Maxine L Dibert",
+    "candidate": "Maxine Dibert",
     "party": "Democratic",
     "incumbent": true,
     "contributions": 171823.8,
@@ -433,10 +433,20 @@
    },
    {
     "name": "Gary K. Damron",
-    "candidate": "Gary K Damron",
+    "candidate": "Gary Damron",
     "party": "Democratic",
     "incumbent": false,
     "contributions": 1485.96,
+    "expenditures": null
+   }
+  ],
+  "33": [
+   {
+    "name": "Mike Prax",
+    "candidate": "Mike Prax",
+    "party": "Republican",
+    "incumbent": true,
+    "contributions": 5150,
     "expenditures": null
    }
   ],
@@ -453,7 +463,7 @@
   "35": [
    {
     "name": "Ashley Carrick",
-    "candidate": "Ashley E Carrick",
+    "candidate": "Ashley Carrick",
     "party": "Democratic",
     "incumbent": true,
     "contributions": 45490.42,
@@ -461,7 +471,7 @@
    },
    {
     "name": "Ruben A. McNeill Jr.",
-    "candidate": "Ruben A Jr. McNeill",
+    "candidate": "Ruben McNeill",
     "party": "Republican",
     "incumbent": false,
     "contributions": 11216.4,
@@ -471,7 +481,7 @@
   "36": [
    {
     "name": "Rebecca (Becky) Schwanke",
-    "candidate": "Rebecca A Schwanke",
+    "candidate": "Becky Schwanke",
     "party": "Republican",
     "incumbent": false,
     "contributions": 44048.65,
@@ -487,7 +497,7 @@
    },
    {
     "name": "Brandon P. Kowalski \"Putuuqti\"",
-    "candidate": "Brandon P \"Putuuqti\" Kowalski",
+    "candidate": "Putuuqti Kowalski",
     "party": "Democratic",
     "incumbent": false,
     "contributions": 38665.37,
@@ -513,7 +523,7 @@
    },
    {
     "name": "Darren Morgan Deacon",
-    "candidate": "Darren M Deacon",
+    "candidate": "Darren Deacon",
     "party": "Other",
     "incumbent": false,
     "contributions": 1050,
@@ -523,7 +533,7 @@
   "38": [
    {
     "name": "CJ McCormick",
-    "candidate": "Cj McCormick",
+    "candidate": "CJ McCormick",
     "party": "Democratic",
     "incumbent": true,
     "contributions": 45072.85,
@@ -539,7 +549,7 @@
    },
    {
     "name": "Nellie Darlene Jimmie",
-    "candidate": "Nellie D \"Unangik\" Jimmie",
+    "candidate": "Nellie Jimmie",
     "party": "Democratic",
     "incumbent": false,
     "contributions": 13485,
@@ -549,7 +559,7 @@
   "39": [
    {
     "name": "Neal Winston Foster",
-    "candidate": "Neal W Foster",
+    "candidate": "Neal Foster",
     "party": "Democratic",
     "incumbent": true,
     "contributions": 39335.19,
@@ -567,7 +577,7 @@
   "40": [
    {
     "name": "Saima Chase",
-    "candidate": "Saima \"Ikrik\" Chase",
+    "candidate": "Saima Chase",
     "party": "Democratic",
     "incumbent": false,
     "contributions": 18352.2,
@@ -583,7 +593,7 @@
    },
    {
     "name": "Robyn Niayuq Burke",
-    "candidate": "Robyn \"Niayuq\" Burke",
+    "candidate": "Robyn Burke",
     "party": "Democratic",
     "incumbent": false,
     "contributions": 85599.53,
@@ -595,7 +605,7 @@
   "F": [
    {
     "name": "James Kaufman",
-    "candidate": "James D Kaufman",
+    "candidate": "James Kaufman",
     "party": "Republican",
     "incumbent": true,
     "contributions": 118662.49,
@@ -615,7 +625,7 @@
   "P": [
    {
     "name": "Leslie Hajdukovich",
-    "candidate": "Leslie W Hajdukovich",
+    "candidate": "Leslie Hajdukovich",
     "party": "Republican",
     "incumbent": false,
     "contributions": 225431.22,
@@ -643,7 +653,7 @@
   "N": [
    {
     "name": "David S. Wilson",
-    "candidate": "David S Wilson",
+    "candidate": "David Wilson",
     "party": "Republican",
     "incumbent": true,
     "contributions": 47738.51,
@@ -659,7 +669,7 @@
    },
    {
     "name": "Robert D Yundt II",
-    "candidate": "Robert Yundt",
+    "candidate": "Rob Yundt",
     "party": "Republican",
     "incumbent": false,
     "contributions": 75992,
@@ -687,7 +697,7 @@
   "L": [
    {
     "name": "Kelly R. Merrick",
-    "candidate": "Kelly R Merrick",
+    "candidate": "Kelly Merrick",
     "party": "Republican",
     "incumbent": true,
     "contributions": 208566.89,
@@ -703,7 +713,7 @@
    },
    {
     "name": "Jared David Goecker",
-    "candidate": "Jared D Goecker",
+    "candidate": "Jared Goecker",
     "party": "Republican",
     "incumbent": false,
     "contributions": 132155.09,
@@ -739,7 +749,7 @@
    },
    {
     "name": "Jesse J Bjorkman",
-    "candidate": "Jesse J Bjorkman",
+    "candidate": "Jesse Bjorkman",
     "party": "Republican",
     "incumbent": true,
     "contributions": 163662.56,
@@ -749,7 +759,7 @@
   "T": [
    {
     "name": "Donald \"Donny\" C. Olson",
-    "candidate": "Donald C \"Donny\" Olson",
+    "candidate": "Donny C. Olson",
     "party": "Democratic",
     "incumbent": true,
     "contributions": 15450,

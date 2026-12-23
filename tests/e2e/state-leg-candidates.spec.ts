@@ -12,7 +12,7 @@ test("a state legislator's page lists their generals and links back to the distr
   await expect(page.getByText("2012 map").first()).toBeVisible();
   // Opponents link to their own pages.
   await page.getByRole("link", { name: "Rita Darrow" }).click();
-  await expect(page).toHaveURL(/\/candidates\/rita-darrow-oh$/);
+  await expect(page).toHaveURL(/\/candidates\/rita-darrow$/);
   await expect(page.getByText("Lost").first()).toBeVisible();
 });
 
@@ -26,9 +26,10 @@ test("a 2026 candidate's race is a row of the electoral history with its result,
   await expect(page.getByText(/\d+W.\d+L/).first()).toBeVisible();
   await expect(page.getByRole("link", { name: "Mike Kahoe" })).toBeVisible();
 
-  // "Adam Miller" (2024, MEDSL) and "Adam C. Miller" (Klarner) are one person.
-  await page.goto("/candidates/adam-miller-oh");
-  await expect(page.getByRole("heading", { name: "Adam C. Miller" })).toBeVisible();
+  // "Adam Miller" (2024, MEDSL) and "Adam C. Miller" (Klarner) are one person, under the standard name, at the id.
+  await page.goto("/candidates/adam-c-miller-oh");
+  await expect(page).toHaveURL(/\/candidates\/adam-miller$/);
+  await expect(page.getByRole("heading", { name: "Adam Miller" })).toBeVisible();
 });
 
 test("a state legislator who ran for federal office has one merged page, reachable from both slugs", async ({ page }) => {
@@ -47,10 +48,10 @@ test("the atlas links candidates to their pages and search finds a legislator", 
   const results = page.getByRole("listbox", { name: "Search results" });
   await search.fill("Brigid Kelly");
   // The legislator index is a second, ~3 MB fetch that starts at the third character.
-  await expect(results.getByRole("option").first()).toHaveAttribute("href", "/candidates/brigid-kelly-oh", { timeout: 20_000 });
+  await expect(results.getByRole("option").first()).toHaveAttribute("href", "/candidates/brigid-kelly", { timeout: 20_000 });
   await search.fill("");
 
   await page.getByRole("link", { name: "Brigid Kelly" }).first().click();
-  await expect(page).toHaveURL(/\/candidates\/brigid-kelly-oh$/);
+  await expect(page).toHaveURL(/\/candidates\/brigid-kelly$/);
   await expect(page.getByText("3W–0L")).toBeVisible();
 });

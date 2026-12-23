@@ -16,6 +16,8 @@ type HouseResultInput = {
   nationalDiff?: number | null;
   demCandidate?: string;
   repCandidate?: string;
+  demShown?: string;
+  repShown?: string;
   electionHref?: string;
 };
 
@@ -27,17 +29,19 @@ type StatewideResultInput = {
   nationalDiff?: number | null;
   demCandidate?: string;
   repCandidate?: string;
+  demShown?: string;
+  repShown?: string;
   raceHref?: string;
 };
 
-const toPoint = (r: { year: number; demPct: number; repPct: number; nationalDiff?: number | null; demCandidate?: string; repCandidate?: string }, special: boolean, href?: string): HistoryPoint => ({
+const toPoint = (r: { year: number; demPct: number; repPct: number; nationalDiff?: number | null; demCandidate?: string; repCandidate?: string; demShown?: string; repShown?: string }, special: boolean, href?: string): HistoryPoint => ({
   year: r.year,
   margin: Math.round((r.repPct - r.demPct) * 10) / 10,
   natDiff: r.nationalDiff != null ? Math.round(r.nationalDiff * 10) / 10 : null,
   demPct: r.demPct,
   repPct: r.repPct,
-  demName: r.demCandidate,
-  repName: r.repCandidate,
+  demName: r.demShown ?? r.demCandidate,
+  repName: r.repShown ?? r.repCandidate,
   special,
   href,
 });

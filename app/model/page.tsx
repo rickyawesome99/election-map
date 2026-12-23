@@ -1,4 +1,4 @@
-import { presPastResults } from "@/data/forecastData";
+import { presPastResults } from "@/lib/raceData";
 import { TplHub } from "@/components/tpl/TplHub";
 import { TplGeoProvider } from "@/components/tpl/TplGeo";
 import { HeaderMethodLink } from "@/components/tpl/HeaderMethodLink";

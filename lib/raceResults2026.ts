@@ -2,13 +2,16 @@ import "server-only";
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import { parseCsv } from "@/lib/turnout";
+import { forecast2026Document } from "@/lib/standard/forecast2026";
+import { results2026CountyFileRows } from "@/lib/standard/countyFiles";
 import type { CountyMapEntry } from "@/components/PastElectionCountyMap";
+import { results2026SeatRows } from "@/lib/results2026Seats";
 
 // ── 2026 results for the race pages ───────────────────────────────────────────
 // The saved post-election results (data-entry/results_2026_seats.csv + results_2026_counties.csv,
 // written by the hand-run `npm run results-snapshot`, see lib/resultsSnapshot.ts), shaped for a
 // race page's results section (headed 2026 Election). Nothing here touches the live feed: a page shows what the
-// files hold. The forecast these replaced is archived in data/forecast-final-2026/.
+// files hold. The forecast these replaced is archived in data/forecast-2026/ (the archive_ tables).
 //
 // The CSVs' dem_/rep_ columns are SLOTS and, where a party runs several candidates (Alaska's top
 // four, Louisiana's open primary), the slot carries the party's whole bloc. A candidate row here
@@ -30,7 +33,7 @@ export type ResultCandidate = {
   winner: boolean;
   /** Which of the race's two slots the candidate holds; null for a candidate outside them. */
   slot: "dem" | "rep" | null;
-  /** The final forecast's projected share for this person (data/forecast-final-2026/), when they were a projected nominee. */
+  /** The final forecast's projected share for this person (data/forecast-2026/archive_races.csv), when they were a projected nominee. */
   projectedPct: number | null;
   /** The seat's sitting member, as the results file flags the slot (dem_/rep_incumbent); false outside the slots. */
   incumbent?: boolean;
@@ -110,7 +113,7 @@ type ArchivedRace = { office: string; id: string; dem: { name: string } | null; 
 
 /** The archived final projection's share per nominee, by office|id. */
 function projectedShares(): Map<string, { name: string; pct: number }[]> {
-  const races = JSON.parse(readFileSync(join(process.cwd(), "data", "forecast-final-2026", "races.json"), "utf8")) as Record<string, ArchivedRace>;
+  const races = forecast2026Document<Record<string, ArchivedRace>>("archive/races.json");
   const out = new Map<string, { name: string; pct: number }[]>();
   for (const r of Object.values(races)) {
     if (!r.projected) continue;
@@ -145,7 +148,7 @@ function load(): Map<string, RaceResult2026> {
   // Every candidate's count by county (data-entry/results-2026/counties.csv), for a county where
   // someone outside the race's two slots finished first or second.
   const fieldByCounty = new Map<string, { name: string; tag: string; votes: number }[]>();
-  for (const c of parseCsv(readFileSync(join(process.cwd(), "data-entry", "results-2026", "counties.csv"), "utf8"))) {
+  for (const c of results2026CountyFileRows()) {
     if (c.office !== "senate" && c.office !== "governor" && c.office !== "house") continue;
     const votes = num(c.votes);
     if (!c.county_fips || votes <= 0 || c.party_simple === "W") continue;
@@ -156,7 +159,7 @@ function load(): Map<string, RaceResult2026> {
 
   const projections = projectedShares();
   const out = new Map<string, RaceResult2026>();
-  for (const r of parseCsv(readFileSync(join(process.cwd(), "data-entry", "results_2026_seats.csv"), "utf8"))) {
+  for (const r of results2026SeatRows()) {
     const office = r.office as RaceResult2026["office"];
     const total = num(r.total_votes);
     const pool = parseCandidates(r.candidates);
@@ -295,7 +298,7 @@ let countyCache: Map<string, CountyRace2026[]> | null = null;
 export function countyRaces2026(fips: string): CountyRace2026[] {
   if (!countyCache) {
     const races = load();
-    const seats = new Map(parseCsv(readFileSync(join(process.cwd(), "data-entry", "results_2026_seats.csv"), "utf8")).map((r) => [`${r.office}|${r.race_id}`, r]));
+    const seats = new Map(results2026SeatRows().map((r) => [`${r.office}|${r.race_id}`, r]));
     countyCache = new Map();
     for (const c of parseCsv(readFileSync(join(process.cwd(), "data-entry", "results_2026_counties.csv"), "utf8"))) {
       const key = `${c.office}|${c.race_id}`;

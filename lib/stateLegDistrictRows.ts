@@ -1,4 +1,5 @@
 import "server-only";
+import { pastFileRows } from "@/lib/standard/records";
 /**
  * Every race a state-legislative district voted in, on TODAY's lines, 2016–2026: President, U.S. Senate
  * (and a same-day special), Governor, U.S. House and the chamber's own legislative race, summed from the
@@ -24,7 +25,7 @@ import { existsSync, readdirSync, readFileSync } from "fs";
 import { join } from "path";
 import type { Chamber } from "../data/stateLegDistricts";
 import { indexByNormalizedKey, lookupByDistrictCode, normalizeDistrictKey } from "./stateLegDistrictKey";
-import { stateLegResults } from "../data/stateLegResults";
+import { stateLegResults } from "@/lib/stateLegResults";
 import { stateLegHistoricalMaps } from "../data/stateLegHistoricalMaps";
 
 export type DistrictOffice = "PRES" | "USS" | "USSS" | "GOV" | "USH" | "L";
@@ -69,7 +70,8 @@ export type RosterEntry = { number: string; geoid?: string; overlay?: boolean; c
 
 const SHOWN = new Set(["reconciled", "explained"]);
 import { MAX_MISSING } from "./stateLegDistrictRowsConstants";
-import { bothSidesFilled, dataEntryCsv, houseRaceRows, num, slotParty, type SlotRow } from "./houseRaceSides";
+import { bothSidesFilled, houseRaceRows, num, slotParty, type SlotRow } from "./houseRaceSides";
+import { results2026SeatRows } from "@/lib/results2026Seats";
 export { MAX_MISSING };
 
 /** Which round a file holds where it is not the November general, or how its votes were counted. */
@@ -95,7 +97,6 @@ const FIRST_CHOICE_CDS = new Set(["ME-2018-02", "ME-2022-02", "ME-2024-02"]);
 
 // ── the site's race rows: who sat in each slot ────────────────────────────────────────────────────
 
-const csv = dataEntryCsv;
 
 let raceRows: { statewide: Map<string, SlotRow[]>; house: Map<string, SlotRow> } | null = null;
 
@@ -105,11 +106,11 @@ function loadRaceRows() {
   const statewide = new Map<string, SlotRow[]>();
   const house = new Map<string, SlotRow>(houseRaceRows());
   const push = (k: string, v: SlotRow) => statewide.set(k, [...(statewide.get(k) ?? []), v]);
-  for (const r of csv("senate_past_results.csv"))
+  for (const r of pastFileRows("senate"))
     push(`${r.state_abbr}-${r.year}-${r.type === "Special" ? "USSS" : "USS"}`, { d: slotParty(r.dem_candidate, "D"), r: slotParty(r.rep_candidate, "R"), dVotes: num(r.dem_votes), rVotes: num(r.rep_votes) });
-  for (const r of csv("governor_past_results.csv"))
+  for (const r of pastFileRows("governor"))
     push(`${r.state_abbr}-${r.year}-GOV`, { d: slotParty(r.dem_candidate, "D"), r: slotParty(r.rep_candidate, "R"), dVotes: num(r.dem_votes), rVotes: num(r.rep_votes) });
-  for (const r of csv("results_2026_seats.csv")) {
+  for (const r of results2026SeatRows()) {
     const d = r.dem_name ? (r.dem_party || "D") : null, rp = r.rep_name ? (r.rep_party || "R") : null;
     const row = { d, r: rp, dVotes: num(r.dem_votes), rVotes: num(r.rep_votes) };
     if (r.office !== "house") push(`${r.state}-2026-${r.office === "senate" ? (r.special === "1" ? "USSS" : "USS") : "GOV"}`, row);

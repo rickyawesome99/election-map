@@ -2,9 +2,13 @@ import "server-only";
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import type { PastResult } from "@/data/forecastData";
-import type { CountyYearResult } from "@/data/countySenateData";
+import type { CountyYearResult } from "@/lib/countySenateData";
 import { statesData } from "@/data/statesData";
 import { splitCsvLine } from "@/lib/racePollsHistory";
+import { statewideRaceRows } from "@/lib/standard/statewide";
+import { statewideCountyFileRows } from "@/lib/standard/countyFiles";
+import { govSenate2026DistrictFileRows, houseStatewideFileRows, statewideDistrictFileRows } from "@/lib/standard/districtFiles";
+import { shownCandidate } from "@/lib/standard/names";
 
 // "Statewide races": the tracked down-ballot statewide offices (attorney general, secretary of
 // state, separately elected lieutenant governors, single-seat commission contests…), 2012–2026 (2012–2015 added by scripts/project2012/).
@@ -115,7 +119,8 @@ function load(): Loaded {
   if (cache) return cache;
   const stateName = new Map(statesData.map((s) => [s.abbr, s.name]));
   const seats = new Map<string, StatewideSeat>();
-  for (const r of readCsv(join(process.cwd(), "data-entry", "statewide", "statewide_races.csv"))) {
+  // The races come from data/standard/ in the columns of statewide_races.csv (lib/standard/statewide.ts).
+  for (const r of statewideRaceRows()) {
     let demPct = Number(r.dem_pct || 0), repPct = Number(r.rep_pct || 0);
     // One candidate and no vote held (the office was filled without an election): the winner reads as unopposed, not 0%.
     if (demPct === 0 && repPct === 0) { if (r.winner_slot === "dem") demPct = 100; else repPct = 100; }
@@ -123,6 +128,8 @@ function load(): Loaded {
     const result: PastResult = {
       year: Number(r.year), demPct, repPct, margin: parseFloat((repPct - demPct).toFixed(2)),
       demCandidate: r.dem_candidate || undefined, repCandidate: r.rep_candidate || undefined,
+      ...(shownCandidate(r.dem_candidate, r.state) !== r.dem_candidate ? { demShown: shownCandidate(r.dem_candidate, r.state) } : {}),
+      ...(shownCandidate(r.rep_candidate, r.state) !== r.rep_candidate ? { repShown: shownCandidate(r.rep_candidate, r.state) } : {}),
       demParty: r.dem_candidate && r.dem_party !== "D" ? party(r.dem_party) : undefined,
       repParty: r.rep_candidate && r.rep_party !== "R" ? party(r.rep_party) : undefined,
       demVotes: num(r.dem_votes), repVotes: num(r.rep_votes), totalVotes: num(r.total_votes),
@@ -164,7 +171,7 @@ function load(): Loaded {
     });
   }
   const counties = new Map<string, Map<string, CountyYearResult>>();
-  for (const r of readCsv(join(process.cwd(), "data-entry", "statewide", "statewide_county_results.csv"))) {
+  for (const r of statewideCountyFileRows()) {
     const total = Number(r.total_votes), dem = Number(r.dem_votes), rep = Number(r.rep_votes);
     if (!(total > 0)) continue;
     const demPct = parseFloat(((dem / total) * 100).toFixed(2)), repPct = parseFloat(((rep / total) * 100).toFixed(2));
@@ -200,7 +207,7 @@ export const statewideYears = (stateAbbr: string): number[] =>
 export const statewideHref = (seatId: string, year: number) => `/statewide/${seatId}/${year}`;
 
 // ── By congressional district ─────────────────────────────────────────────────────────────────
-// data-entry/statewide/statewide_district_results.csv (scripts/statewide/build_district_results.py):
+// The standard's by-district rows (statewideDistrictFileRows; built by scripts/statewide/build_district_results.py):
 // every race on the House lines in use at that election. Whole counties are exact; a county divided
 // between districts is split with the office's own precinct votes where a precinct file holds them,
 // otherwise as the top of the ticket split. A one-district state has one row, the statewide result.
@@ -234,7 +241,7 @@ let districtCache: DistrictIndex | null = null;
 function loadDistricts(): DistrictIndex {
   if (districtCache) return districtCache;
   const byRace = new Map<string, StatewideDistrictRow[]>(), byDistrict = new Map<string, StatewideDistrictRow[]>();
-  for (const r of readCsv(join(process.cwd(), "data-entry", "statewide", "statewide_district_results.csv"))) {
+  for (const r of statewideDistrictFileRows()) {
     const total = Number(r.total_votes);
     if (!(total > 0)) continue;
     const demPct = Number(r.dem_pct), repPct = Number(r.rep_pct);
@@ -279,19 +286,9 @@ export function topTicketDistricts(office: "president" | "governor" | "senate", 
     const sets = new Map<string, StatewideDistrictRow[]>();
     const add = (key: string, row: StatewideDistrictRow) => { const a = sets.get(key); if (a) a.push(row); else sets.set(key, [row]); };
     const num = (v: string) => Number((v ?? "").replace(/,/g, ""));
-    const text = readFileSync(join(process.cwd(), "data-entry", "house_statewide_results.csv"), "utf8").split(/\r?\n/).filter((l) => l.length > 0);
-    // 2012–2015 rows are not all published figures: how each was built is in a file beside them
-    // (scripts/project2012/build-statewide-by-cd.py), keyed year|state|race|district id.
-    const built = new Map<string, { method: StatewideDistrictRow["method"]; estPct: number }>();
-    const methodLines = readFileSync(join(process.cwd(), "data-entry", "statewide_by_cd_2012_2015", "methods.csv"), "utf8").split(/\r?\n/).filter((l) => l.length > 0);
-    for (const line of methodLines.slice(1)) {
-      const c = splitCsvLine(line);
-      built.set(`${c[0]}|${c[1]}|${c[2]}|${c[3]}`, { method: c[4] as StatewideDistrictRow["method"], estPct: Number(c[5]) || 0 });
-    }
-    const header = splitCsvLine(text[0]);
-    for (const line of text.slice(1)) {
-      const c = splitCsvLine(line);
-      const r = Object.fromEntries(header.map((h, i) => [h, c[i] ?? ""]));
+    // 2012–2015 rows are not all published figures: a row built here (scripts/project2012/build-statewide-by-cd.py)
+    // carries how it was built (method, est_pct).
+    for (const r of houseStatewideFileRows()) {
       const off = /^President/.test(r.race) ? "president" : /^Governor/.test(r.race) ? "governor" : /^Senate/.test(r.race) ? "senate" : null;
       const total = num(r.total_votes), demPct = Number(r.dem_pct), repPct = Number(r.rep_pct);
       if (!off || !(total > 0) || !Number.isFinite(demPct) || !Number.isFinite(repPct)) continue;
@@ -299,10 +296,10 @@ export function topTicketDistricts(office: "president" | "governor" | "senate", 
         raceId: `${r.race}-${r.state_abbr}-${r.year}`, geoid: r.district_id.padStart(4, "0"), name: r.district_name, year: Number(r.year),
         demVotes: num(r.dem_votes), repVotes: num(r.rep_votes), totalVotes: total, demPct, repPct,
         margin: parseFloat((repPct - demPct).toFixed(2)), missingPct: 0,
-        ...(built.get(`${r.year}|${r.state_abbr}|${r.race}|${r.district_id}`) ?? { method: "published" as const, estPct: 0 }),
+        ...(r.method !== undefined ? { method: r.method as StatewideDistrictRow["method"], estPct: Number(r.est_pct) || 0 } : { method: "published" as const, estPct: 0 }),
       });
     }
-    for (const r of readCsv(join(process.cwd(), "data-entry", "statewide", "gov_senate_district_results_2026.csv"))) {
+    for (const r of govSenate2026DistrictFileRows()) {
       const total = Number(r.total_votes), demPct = Number(r.dem_pct), repPct = Number(r.rep_pct);
       if (!(total > 0)) continue;
       const off = r.race_id.startsWith("governor") ? "governor" : "senate";

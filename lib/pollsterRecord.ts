@@ -4,7 +4,7 @@ import { POLLSTER_RATING_META as META, pollsterRatings, type PollsterRating } fr
 import { racePolls } from "@/data/racePolls";
 import { racePollSources } from "@/data/racePollSources";
 import { genericBallotPolls } from "@/data/genericBallotPolls";
-import { electionYear, governorData, houseData, senateData } from "@/data/forecastData";
+import { electionYear, governorData, houseData, senateData } from "@/lib/raceData";
 import { statesData } from "@/data/statesData";
 import { racePollKey } from "@/lib/racePollAverage";
 import { pastElectionHref, pastElectionSearchEntries, type PastElectionOffice } from "@/lib/pastElections";

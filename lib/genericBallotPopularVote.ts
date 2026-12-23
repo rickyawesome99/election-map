@@ -1,16 +1,15 @@
 import "server-only";
-import { readFileSync } from "node:fs";
-import { join } from "node:path";
-import { houseData } from "@/data/forecastData";
+import { pastFileRows } from "@/lib/standard/records";
+import { houseData } from "@/lib/raceData";
 import { laHouseNovemberPartyVote } from "@/data/laHouseNovemberPartyVote";
 import { genericBallotPolls } from "@/data/genericBallotPolls";
 import { nationalEnvironmentHistory } from "@/data/nationalEnvironmentHistory";
-import { presByBoundaryVintage, boundaryVintageForHouseYear, PRES_YEARS_FOR_VINTAGE } from "@/data/presByBoundaryVintage";
+import { presByBoundaryVintage, boundaryVintageForHouseYear, PRES_YEARS_FOR_VINTAGE } from "@/lib/presByBoundaryVintage";
 import { statesData } from "@/data/statesData";
 import { FORECAST_CONSTANTS as F } from "@/data/tplModelData";
 import { impliedGenericBallot, projectRaceResults } from "@/lib/countyProjection";
-import { splitCsvLine } from "@/lib/racePollsHistory";
 import { calculateStateTpl, effectiveEnvironment, envScaleFor, getEnvironmentModel, getNationalEnvironment, getTplFit } from "@/lib/tplCompute";
+import { downballotFileRows } from "@/lib/standard/districtFiles";
 
 // /analysis/generic-ballot: how the generic-ballot poll average relates to the House popular
 // vote, on three bases, nationally and by state, 2016–2024 — and the same chain run forward
@@ -33,7 +32,7 @@ import { calculateStateTpl, effectiveEnvironment, envScaleFor, getEnvironmentMod
 //              seats' House margins and their presidential margins, at the median total vote
 //              of the state's contested seats.
 // All margins here are SHARE OF THE TOTAL VOTE, (R − D) ÷ total, R-positive — the basis the
-// presidential margins in data/presByBoundaryVintage.ts and the official House popular vote are
+// presidential margins in lib/presByBoundaryVintage.ts and the official House popular vote are
 // on, so the seat gap compares like with like (until 2026-11-20 the House side was two-party and
 // the national result was rescaled to total afterwards).
 
@@ -116,12 +115,9 @@ export type GenericBallotPopularVote = {
 type Row = { id: string; code: string; abbr: string; year: number; demName: string; repName: string; dem: number; rep: number; total: number };
 
 function readRows(): Row[] {
-  const text = readFileSync(join(process.cwd(), "data-entry", "house_past_results.csv"), "utf8");
-  const lines = text.split("\n").slice(1).filter((l) => l.trim());
   const laNovember = new Map(laHouseNovemberPartyVote.map((v) => [`${v.district}:${v.year}`, v]));
-  return lines.map((l) => {
-    const c = splitCsvLine(l);
-    const row = { id: c[0], code: c[1], abbr: c[2], year: Number(c[4]), demName: c[5] ?? "", repName: c[6] ?? "", dem: Number(c[11]) || 0, rep: Number(c[12]) || 0, total: Number(c[14]) || 0 };
+  return pastFileRows("house").map((c) => {
+    const row = { id: c.district_id, code: c.district_name, abbr: c.state_abbr, year: Number(c.year), demName: c.dem_candidate, repName: c.rep_candidate, dem: Number(c.dem_votes) || 0, rep: Number(c.rep_votes) || 0, total: Number(c.total_votes) || 0 };
     // Louisiana's November election was an all-party primary through 2024, and the results file
     // keeps one candidate per party (or the December runoff). Count the party split of the
     // November electorate instead; a party with no candidate leaves its side empty (unopposed).
@@ -172,11 +168,7 @@ let early2012: Map<string, number> | null = null;
 function presMargin2012Lines(code: string): number | null {
   if (!early2012) {
     early2012 = new Map();
-    const text = readFileSync(join(process.cwd(), "data-entry", "pres_by_cd_downballot", "pres_by_cd_2012_lines.csv"), "utf8");
-    for (const l of text.split("\n").slice(1)) {
-      const c = l.trim().split(",");
-      if (c.length >= 6 && c[2] === "2012") early2012.set(c[1], Number(c[4]) - Number(c[3]));
-    }
+    for (const r of downballotFileRows("2012")) if (r.pres_year === "2012") early2012.set(r.district, Number(r.rep_pct) - Number(r.dem_pct));
   }
   return early2012.get(code.replace(/-AL$/, "-01")) ?? null;
 }

@@ -1,0 +1,26 @@
+old_key,race_id,round,date,label,runoff_date,mode,source
+senate-GA-2020,2020-GA-senate,general,2020-11-03,General election,2021-01-05,,MIT Election Data and Science Lab precinct returns
+senate-GA-2020-special,2020-GA-senate-special,general,2020-11-03,Special general election,2021-01-05,,MIT Election Data and Science Lab precinct returns
+senate-GA-2022,2022-GA-senate,general,2022-11-08,General election,2022-12-06,,MIT Election Data and Science Lab precinct returns
+senate-MS-2018-special,2018-MS-senate-special,general,2018-11-06,Special general election,2018-11-27,,MIT Election Data and Science Lab precinct returns
+senate-LA-2016,2016-LA-senate,primary,2016-11-08,All-party primary,2016-12-10,,Louisiana Secretary of State
+senate-LA-2014,2014-LA-senate,primary,2014-11-04,All-party primary,2014-12-06,,Louisiana Secretary of State
+governor-LA-2019,2019-LA-governor,primary,2019-10-12,All-party primary,2019-11-16,,Louisiana Secretary of State
+governor-LA-2015,2015-LA-governor,primary,2015-10-24,All-party primary,2015-11-21,,Louisiana Secretary of State
+house-LA-03-2012,2012-LA-house-3,primary,2012-11-06,All-party primary,2012-12-08,,Louisiana Secretary of State
+house-LA-05-2014,2014-LA-house-5,primary,2014-11-04,All-party primary,2014-12-06,,Louisiana Secretary of State
+house-LA-06-2014,2014-LA-house-6,primary,2014-11-04,All-party primary,2014-12-06,,Louisiana Secretary of State
+house-LA-03-2016,2016-LA-house-3,primary,2016-11-08,All-party primary,2016-12-10,,Louisiana Secretary of State
+house-LA-04-2016,2016-LA-house-4,primary,2016-11-08,All-party primary,2016-12-10,,Louisiana Secretary of State
+house-LA-05-2020,2020-LA-house-5,primary,2020-11-03,All-party primary,2020-12-05,,Louisiana Secretary of State
+house-LA-05-2026,2026-LA-house-5,primary,2026-11-03,All-party primary,2026-12-12,,Louisiana Secretary of State
+house-LA-06-2026,2026-LA-house-6,primary,2026-11-03,All-party primary,2026-12-12,,Louisiana Secretary of State
+house-AK-01-2022,2022-AK-house-1,rcv_first,2022-11-08,First choices,,rcv,MIT Election Data and Science Lab precinct returns (state election office counts)
+senate-AK-2022,2022-AK-senate,rcv_first,2022-11-08,First choices,,rcv,MIT Election Data and Science Lab precinct returns (state election office counts)
+governor-AK-2022,2022-AK-governor,rcv_first,2022-11-08,First choices,,majority,MIT Election Data and Science Lab precinct returns (state election office counts)
+house-AK-01-2024,2024-AK-house-1,rcv_first,2024-11-05,First choices,,rcv,MIT Election Data and Science Lab precinct returns (state election office counts)
+house-AK-01-2026,2026-AK-house-1,rcv_first,2026-11-03,First choices,,rcv,Alaska Division of Elections count as saved on the site (data-entry/results-2026)
+senate-AK-2026,2026-AK-senate,rcv_first,2026-11-03,First choices,,majority,Alaska Division of Elections count as saved on the site (data-entry/results-2026)
+governor-AK-2026,2026-AK-governor,rcv_first,2026-11-03,First choices,,majority,Alaska Division of Elections count as saved on the site (data-entry/results-2026)
+house-ME-02-2018,2018-ME-house-2,rcv_first,2018-11-06,First choices,,rcv,MIT Election Data and Science Lab precinct returns (state election office counts); candidate totals as certified by the Maine Secretary of State
+house-ME-02-2022,2022-ME-house-2,rcv_first,2022-11-08,First choices,,rcv,MIT Election Data and Science Lab precinct returns (state election office counts); candidate totals as certified by the Maine Secretary of State

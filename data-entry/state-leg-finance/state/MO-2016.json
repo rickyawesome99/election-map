@@ -77,7 +77,7 @@
   "12": [
    {
     "name": "CITIZENS FOR KENNETH W WILSON",
-    "candidate": "Kenneth W. Wilson",
+    "candidate": "Ken Wilson",
     "party": "Republican",
     "incumbent": true,
     "contributions": 41442.82,
@@ -171,7 +171,7 @@
   "20": [
    {
     "name": "BILL KIDD FOR STATE REPRESENTATIVE",
-    "candidate": "Bill E. Kidd",
+    "candidate": "Bill Kidd",
     "party": "Republican",
     "incumbent": true,
     "contributions": 126419.99,
@@ -199,7 +199,7 @@
   "22": [
    {
     "name": "FRIENDS TO ELECT BRANDON ELLINGTON",
-    "candidate": "Brandon R. Ellington",
+    "candidate": "Brandon Ellington",
     "party": "Democratic",
     "incumbent": true,
     "contributions": 31138.25,
@@ -209,7 +209,7 @@
   "23": [
    {
     "name": "FRIENDS TO ELECT RANDY D DUNN",
-    "candidate": "Randy D. Dunn",
+    "candidate": "Randy Dunn",
     "party": "Democratic",
     "incumbent": true,
     "contributions": 37453.45,
@@ -347,7 +347,7 @@
   "38": [
    {
     "name": "CITIZENS TO ELECT TJ BERRY",
-    "candidate": "Tj Berry",
+    "candidate": "TJ Berry",
     "party": "Republican",
     "incumbent": true,
     "contributions": 105566,
@@ -365,7 +365,7 @@
   "39": [
    {
     "name": "FRIENDS OF JOE DON MCGAUGH",
-    "candidate": "Joe Don McGaugh",
+    "candidate": "Joe McGaugh",
     "party": "Republican",
     "incumbent": true,
     "contributions": 61725,
@@ -479,7 +479,7 @@
   "51": [
    {
     "name": "COMMITTEE TO ELECT DEAN DOHRMAN STATE REPRESENTATIVE",
-    "candidate": "Dean A. Dohrman",
+    "candidate": "Dean Dohrman",
     "party": "Republican",
     "incumbent": true,
     "contributions": 30449,
@@ -535,7 +535,7 @@
    },
    {
     "name": "COMMITTEE TO ELECT WILLIAM A GRIMES",
-    "candidate": "William A. Grimes",
+    "candidate": "William Grimes",
     "party": "Democratic",
     "incumbent": false,
     "contributions": 9574.23,
@@ -605,7 +605,7 @@
   "66": [
    {
     "name": "JOHN A SAXTON",
-    "candidate": "John A. Saxton",
+    "candidate": "John Saxton",
     "party": "Republican",
     "incumbent": false,
     "contributions": null,
@@ -791,7 +791,7 @@
    },
    {
     "name": "COMMITTEE TO ELECT ROBERT J CRUMP",
-    "candidate": "Robert J. Crump",
+    "candidate": "Robert Crump",
     "party": "Republican",
     "incumbent": false,
     "contributions": 300,
@@ -925,7 +925,7 @@
   "94": [
    {
     "name": "CITIZENS FOR VICKI LORENZ ENGLUND",
-    "candidate": "Vicki Lorenz Englund",
+    "candidate": "Vicki Englund",
     "party": "Democratic",
     "incumbent": false,
     "contributions": 154407.93,
@@ -953,7 +953,7 @@
   "97": [
    {
     "name": "TRACY SCOTT",
-    "candidate": "Tracy J. Scott",
+    "candidate": "Tracy Scott",
     "party": "Other",
     "incumbent": false,
     "contributions": null,
@@ -981,7 +981,7 @@
    },
    {
     "name": "WILLIAM H (BILL) PINKSTON",
-    "candidate": "William H. Pinkston",
+    "candidate": "William Pinkston",
     "party": "Democratic",
     "incumbent": false,
     "contributions": null,
@@ -1047,7 +1047,7 @@
    },
    {
     "name": "COMMITTEE TO ELECT BRIAN D STIENS",
-    "candidate": "Brian D. Stiens",
+    "candidate": "Brian Stiens",
     "party": "Democratic",
     "incumbent": false,
     "contributions": 20579,
@@ -1075,7 +1075,7 @@
    },
    {
     "name": "ELLEN J SKILJAN",
-    "candidate": "Ellen J. Skiljan",
+    "candidate": "Ellen Skiljan",
     "party": "Other",
     "incumbent": false,
     "contributions": null,
@@ -1305,7 +1305,7 @@
   "133": [
    {
     "name": "FRIENDS OF CURTIS TRENT",
-    "candidate": "Curtis D. Trent",
+    "candidate": "Curtis Trent",
     "party": "Republican",
     "incumbent": false,
     "contributions": 54020.04,
@@ -1403,7 +1403,7 @@
   "142": [
    {
     "name": "CAMPAIGN TO ELECT BOBBY JOHNSTON",
-    "candidate": "Bobby Johnston Jr.",
+    "candidate": "Bobby Johnston",
     "party": "Democratic",
     "incumbent": false,
     "contributions": 100,
@@ -1584,6 +1584,16 @@
     "expenditures": null
    }
   ],
+  "161": [
+   {
+    "name": "ELECT BILL WHITE",
+    "candidate": "Bill White",
+    "party": "Republican",
+    "incumbent": true,
+    "contributions": 28970,
+    "expenditures": null
+   }
+  ],
   "162": [
    {
     "name": "MISSOURI FOR CHARLIE DAVIS",
@@ -1627,7 +1637,7 @@
   "3": [
    {
     "name": "EDWARD R WEISSLER",
-    "candidate": "Edward R. Weissler",
+    "candidate": "Edward Weissler",
     "party": "Other",
     "incumbent": false,
     "contributions": null,
@@ -1645,7 +1655,7 @@
    },
    {
     "name": "STEPHEN O (STEVE) SCHAPER",
-    "candidate": "Stephen O. Schaper",
+    "candidate": "Stephen Schaper",
     "party": "Other",
     "incumbent": false,
     "contributions": null,

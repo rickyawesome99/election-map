@@ -19,7 +19,7 @@
 
 import fs from "fs";
 import path from "path";
-import { stateLegPres2024 } from "@/data/stateLegPres2024";
+import { stateLegPres2024 } from "@/lib/stateLegPres2024";
 
 const ST = (process.argv[2] ?? "").toUpperCase();
 if (!ST) throw new Error("usage: fitStateLegMoney.ts <STATE>");

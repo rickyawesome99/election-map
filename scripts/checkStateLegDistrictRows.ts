@@ -9,7 +9,7 @@
 import { readFileSync } from "fs";
 import { join } from "path";
 import { stateLegDistricts, type Chamber } from "../data/stateLegDistricts";
-import { stateLegPresByEra } from "../data/stateLegPresByEra";
+import { stateLegPresByEra } from "@/lib/stateLegPresByEra";
 import { districtRaceRows, voteMargin } from "../lib/stateLegDistrictRows";
 import { normalizeDistrictKey } from "../lib/stateLegDistrictKey";
 

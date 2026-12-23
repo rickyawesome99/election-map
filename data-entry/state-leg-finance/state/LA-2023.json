@@ -7,20 +7,36 @@
   "1": [
    {
     "name": "Robert \"Bob\" Stanford Owen",
-    "candidate": "Robert \"Bob\" Owen",
+    "candidate": "Bob Owen",
     "party": "Republican",
     "incumbent": false,
     "contributions": 375541.54,
+    "expenditures": null
+   },
+   {
+    "name": "Raymond E. \"Ray\" Garofalo, Jr.",
+    "candidate": "Ray Garofalo",
+    "party": "Republican",
+    "incumbent": false,
+    "contributions": 73648.82,
     "expenditures": null
    }
   ],
   "2": [
    {
     "name": "Edward Price",
-    "candidate": "Edward \"Ed\" Price",
+    "candidate": "Ed Price",
     "party": "Democratic",
     "incumbent": true,
     "contributions": 310227.33,
+    "expenditures": null
+   },
+   {
+    "name": "Chris Delpit",
+    "candidate": "Chris Delpit",
+    "party": "Republican",
+    "incumbent": false,
+    "contributions": 250,
     "expenditures": null
    }
   ],
@@ -32,12 +48,20 @@
     "incumbent": false,
     "contributions": 18250,
     "expenditures": null
+   },
+   {
+    "name": "Rick Edmonds",
+    "candidate": "Rick Edmonds",
+    "party": "Republican",
+    "incumbent": false,
+    "contributions": 551301.13,
+    "expenditures": null
    }
   ],
   "8": [
    {
     "name": "Timothy \"Timmy\" P. Kerner, Jr.",
-    "candidate": "Timothy Kerner, Jr.",
+    "candidate": "Tim Kerner",
     "party": "Republican",
     "incumbent": false,
     "contributions": 332225.18,
@@ -55,7 +79,7 @@
   "9": [
    {
     "name": "J. Cameron Henry",
-    "candidate": "J. Cameron Henry, Jr.",
+    "candidate": "Cameron Henry",
     "party": "Republican",
     "incumbent": true,
     "contributions": 946499.88,
@@ -72,8 +96,16 @@
   ],
   "12": [
    {
+    "name": "Beth Mizell",
+    "candidate": "Beth Mizell",
+    "party": "Republican",
+    "incumbent": true,
+    "contributions": 280368.08,
+    "expenditures": null
+   },
+   {
     "name": "Gloria W. Kates",
-    "candidate": "Gloria W. Kates",
+    "candidate": "Gloria Kates",
     "party": "Democratic",
     "incumbent": false,
     "contributions": 11640.13,
@@ -93,7 +125,7 @@
   "19": [
    {
     "name": "Gregory Miller",
-    "candidate": "Gregory A. Miller",
+    "candidate": "Greg Miller",
     "party": "Republican",
     "incumbent": false,
     "contributions": 389736.98,
@@ -110,8 +142,16 @@
   ],
   "20": [
    {
+    "name": "David Carskadon",
+    "candidate": "Dave Carskadon",
+    "party": "Republican",
+    "incumbent": false,
+    "contributions": 2609.82,
+    "expenditures": null
+   },
+   {
     "name": "Michael Fesi Sr",
-    "candidate": "Michael \"Big Mike\" Fesi",
+    "candidate": "Mike Fési",
     "party": "Republican",
     "incumbent": true,
     "contributions": 486288.85,
@@ -129,7 +169,7 @@
    },
    {
     "name": "Henry LaGrange",
-    "candidate": "Henry \"Bo\" LaGrange",
+    "candidate": "Bo LaGrange",
     "party": "Republican",
     "incumbent": false,
     "contributions": 104495.7,
@@ -163,7 +203,7 @@
    },
    {
     "name": "Phanat Xanamane",
-    "candidate": "Phanat \"PX\" Xanamane",
+    "candidate": "PX Xanamane",
     "party": "Democratic",
     "incumbent": false,
     "contributions": 21301.87,
@@ -171,7 +211,7 @@
    },
    {
     "name": "Melinda Mitchell",
-    "candidate": "Melinda Narcisse \"Mel\" Mitchell",
+    "candidate": "Mel Narcisse Mitchell",
     "party": "Democratic",
     "incumbent": false,
     "contributions": 4841.93,
@@ -189,7 +229,7 @@
    },
    {
     "name": "Joshua Cathedralle Lewis",
-    "candidate": "Joshua \"Josh\" Lewis",
+    "candidate": "Josh Lewis",
     "party": "Democratic",
     "incumbent": false,
     "contributions": 900,
@@ -204,12 +244,20 @@
     "incumbent": false,
     "contributions": 609042.96,
     "expenditures": null
+   },
+   {
+    "name": "\"Mike\" John McConathy",
+    "candidate": "Mike McConathy",
+    "party": "Republican",
+    "incumbent": false,
+    "contributions": 423477.88,
+    "expenditures": null
    }
   ],
   "33": [
    {
     "name": "Stewart Cathey",
-    "candidate": "Stewart Cathey, Jr.",
+    "candidate": "Stewart Cathey",
     "party": "Republican",
     "incumbent": true,
     "contributions": 678152.84,
@@ -217,7 +265,7 @@
    },
    {
     "name": "Harvey E. Ned White III",
-    "candidate": "Harvey \"Ned\" White",
+    "candidate": "Ned White",
     "party": "Republican",
     "incumbent": false,
     "contributions": 578385.16,
@@ -235,7 +283,7 @@
    },
    {
     "name": "James Smith",
-    "candidate": "James \"Joeboy\" Smith",
+    "candidate": "Joeboy Smith",
     "party": "Republican",
     "incumbent": false,
     "contributions": 132640.15,
@@ -250,12 +298,28 @@
     "incumbent": true,
     "contributions": 508430.93,
     "expenditures": null
+   },
+   {
+    "name": "Jesse Adam Bass",
+    "candidate": "Adam Bass",
+    "party": "Republican",
+    "incumbent": false,
+    "contributions": 228175,
+    "expenditures": null
    }
   ],
   "37": [
    {
+    "name": "William E. \"Bill\" Wheat",
+    "candidate": "Bill Wheat",
+    "party": "Republican",
+    "incumbent": false,
+    "contributions": 401684.27,
+    "expenditures": null
+   },
+   {
     "name": "Ivan Scioneaux",
-    "candidate": "Ivan M. Scioneaux, Jr.",
+    "candidate": "Ivan Scioneaux",
     "party": "Other",
     "incumbent": false,
     "contributions": 3863.7,
@@ -273,7 +337,7 @@
    },
    {
     "name": "Thomas Alexander Pressly IV",
-    "candidate": "Thomas A. Pressly",
+    "candidate": "Thomas Pressly",
     "party": "Republican",
     "incumbent": false,
     "contributions": 794984.67,
@@ -291,7 +355,7 @@
   "39": [
    {
     "name": "Sam L. Jenkins, Jr.",
-    "candidate": "Samuel L. \"Sam\" Jenkins, Jr.",
+    "candidate": "Sam Jenkins",
     "party": "Democratic",
     "incumbent": false,
     "contributions": 278705.71,
@@ -299,7 +363,7 @@
    },
    {
     "name": "Cedric B. Glover",
-    "candidate": "Cedric B. Glover",
+    "candidate": "Cedric Glover",
     "party": "Democratic",
     "incumbent": false,
     "contributions": 127595.4,
@@ -307,7 +371,7 @@
    },
    {
     "name": "Jim Slagle",
-    "candidate": "James F. \"Jim\" Slagle",
+    "candidate": "Jim Slagle",
     "party": "Republican",
     "incumbent": false,
     "contributions": 600,
@@ -379,7 +443,7 @@
    },
    {
     "name": "Jasmine Green",
-    "candidate": "Jasmine R. Green",
+    "candidate": "Jasmine Green",
     "party": "Democratic",
     "incumbent": false,
     "contributions": 22914.96,
@@ -397,7 +461,7 @@
    },
    {
     "name": "Robert Darrow",
-    "candidate": "Robert \"Bobby\" Darrow",
+    "candidate": "Bobby Darrow",
     "party": "Democratic",
     "incumbent": false,
     "contributions": 20026.23,
@@ -412,6 +476,42 @@
     "expenditures": null
    }
   ],
+  "7": [
+   {
+    "name": "Lawrence A. (Larry) Bagley",
+    "candidate": "Larry Bagley",
+    "party": "Republican",
+    "incumbent": false,
+    "contributions": 527088.23,
+    "expenditures": null
+   },
+   {
+    "name": "Tim Pruitt",
+    "candidate": "Tim Pruitt",
+    "party": "Republican",
+    "incumbent": false,
+    "contributions": 12742.69,
+    "expenditures": null
+   }
+  ],
+  "9": [
+   {
+    "name": "Dodie Horton",
+    "candidate": "Dodie Horton",
+    "party": "Republican",
+    "incumbent": false,
+    "contributions": 310015.94,
+    "expenditures": null
+   },
+   {
+    "name": "Christopher Turner",
+    "candidate": "Chris Turner",
+    "party": "Republican",
+    "incumbent": false,
+    "contributions": 234795.43,
+    "expenditures": null
+   }
+  ],
   "15": [
    {
     "name": "Foy Bryan Gadberry",
@@ -423,7 +523,7 @@
    },
    {
     "name": "Randall Scott \"Scotty\" Robinson",
-    "candidate": "Randall \"Scotty\" Robinson",
+    "candidate": "Scotty Robinson",
     "party": "Republican",
     "incumbent": false,
     "contributions": 20030,
@@ -433,7 +533,7 @@
   "18": [
    {
     "name": "Jeremy LaCombe",
-    "candidate": "Jeremy S. LaCombe",
+    "candidate": "Jeremy LaCombe",
     "party": "Republican",
     "incumbent": true,
     "contributions": 888370.21,
@@ -464,6 +564,14 @@
     "incumbent": false,
     "contributions": 127914.05,
     "expenditures": null
+   },
+   {
+    "name": "Ashley Norm Davis Jr.",
+    "candidate": "Norm Davis",
+    "party": "Other",
+    "incumbent": false,
+    "contributions": 500,
+    "expenditures": null
    }
   ],
   "20": [
@@ -487,7 +595,7 @@
   "21": [
    {
     "name": "C. Travis Johnson",
-    "candidate": "C. Travis Johnson",
+    "candidate": "Travis Johnson",
     "party": "Democratic",
     "incumbent": true,
     "contributions": 174202.11,
@@ -495,7 +603,7 @@
    },
    {
     "name": "James Davis Jr",
-    "candidate": "James \"Jamie\" Davis, Jr.",
+    "candidate": "Jamie Davis",
     "party": "Democratic",
     "incumbent": false,
     "contributions": 35533.57,
@@ -513,7 +621,7 @@
   "23": [
    {
     "name": "Tammy Marie Savoie",
-    "candidate": "Tammy M. Savoie",
+    "candidate": "Tammy Savoie",
     "party": "Democratic",
     "incumbent": false,
     "contributions": 37526.59,
@@ -565,7 +673,7 @@
   "25": [
    {
     "name": "Jason Dewitt",
-    "candidate": "Jason Dewitt",
+    "candidate": "Jason DeWitt",
     "party": "Republican",
     "incumbent": false,
     "contributions": 255695.3,
@@ -573,7 +681,7 @@
    },
    {
     "name": "Trish Leleux",
-    "candidate": "Patricia \"Trish\" Leleux",
+    "candidate": "Trish Leleux",
     "party": "Republican",
     "incumbent": false,
     "contributions": 129819.55,
@@ -609,7 +717,7 @@
    },
    {
     "name": "Ramondo Ramos",
-    "candidate": "Ramondo \"Ramram\" Ramos",
+    "candidate": "Ramram Ramos",
     "party": "Democratic",
     "incumbent": false,
     "contributions": 2084.63,
@@ -619,7 +727,7 @@
   "30": [
    {
     "name": "Charles Owen",
-    "candidate": "Charles A. Owen",
+    "candidate": "Chuck Owen",
     "party": "Republican",
     "incumbent": true,
     "contributions": 183611.85,
@@ -629,7 +737,7 @@
   "31": [
    {
     "name": "Jonathan Goudeau",
-    "candidate": "Jonathan Goudeau I",
+    "candidate": "Jonathan Goudeau",
     "party": "Republican",
     "incumbent": false,
     "contributions": 399060.93,
@@ -647,7 +755,7 @@
   "34": [
    {
     "name": "Wilford Carter",
-    "candidate": "Wilford Carter, Sr.",
+    "candidate": "Wilford Carter",
     "party": "Democratic",
     "incumbent": true,
     "contributions": 80255.11,
@@ -655,7 +763,7 @@
    },
    {
     "name": "Kevin Dale Guidry",
-    "candidate": "Kevin D. Guidry",
+    "candidate": "Kevin Guidry",
     "party": "Democratic",
     "incumbent": false,
     "contributions": 49700,
@@ -663,7 +771,7 @@
    },
    {
     "name": "Franklin Lewis, Sr.",
-    "candidate": "Franklin D. Lewis, Sr.",
+    "candidate": "Franklin Lewis",
     "party": "Democratic",
     "incumbent": false,
     "contributions": 3101.19,
@@ -681,7 +789,7 @@
    },
    {
     "name": "McKinley James Jr.",
-    "candidate": "Mckinley James, Jr.",
+    "candidate": "Mckinley James",
     "party": "Democratic",
     "incumbent": false,
     "contributions": 5795.85,
@@ -717,7 +825,7 @@
    },
    {
     "name": "DOUGLAS LACOMBE",
-    "candidate": "Douglas J. \"Doug\" LaCombe",
+    "candidate": "Doug LaCombe",
     "party": "Republican",
     "incumbent": false,
     "contributions": 29695.96,
@@ -725,6 +833,14 @@
    }
   ],
   "43": [
+   {
+    "name": "Joshua P. Carlson",
+    "candidate": "Josh Carlson",
+    "party": "Republican",
+    "incumbent": false,
+    "contributions": 151821.65,
+    "expenditures": null
+   },
    {
     "name": "Ludwig Gelobter",
     "candidate": "Ludwig Gelobter",
@@ -737,7 +853,7 @@
   "44": [
    {
     "name": "Patrick Lewis",
-    "candidate": "Patrick \"Pat\" Lewis",
+    "candidate": "Pat Lewis",
     "party": "Democratic",
     "incumbent": false,
     "contributions": 38045.64,
@@ -745,7 +861,7 @@
    },
    {
     "name": "Ravis Martinez",
-    "candidate": "Ravis K. Martinez",
+    "candidate": "Ravis Martinez",
     "party": "Democratic",
     "incumbent": false,
     "contributions": 16759,
@@ -771,7 +887,7 @@
    },
    {
     "name": "Paul Scott LeBleu",
-    "candidate": "Paul \"Scott\" LeBleu",
+    "candidate": "Scott LeBleu",
     "party": "Democratic",
     "incumbent": false,
     "contributions": 18184.09,
@@ -787,6 +903,14 @@
    }
   ],
   "48": [
+   {
+    "name": "Gerald (Beau) Beaullieu, IV",
+    "candidate": "Beau Beaullieu",
+    "party": "Republican",
+    "incumbent": true,
+    "contributions": 374847.02,
+    "expenditures": null
+   },
    {
     "name": "David B Levy",
     "candidate": "David Levy",
@@ -807,7 +931,7 @@
    },
    {
     "name": "Sanders \"Sandy\" Derise",
-    "candidate": "Sanders \"Sandy\" Derise",
+    "candidate": "Sandy Derise",
     "party": "Republican",
     "incumbent": false,
     "contributions": 82828.93,
@@ -825,7 +949,7 @@
   "50": [
    {
     "name": "Vincent J. St. Blanc III",
-    "candidate": "Vincent St. Blanc III",
+    "candidate": "Vincent St. Blanc",
     "party": "Republican",
     "incumbent": true,
     "contributions": 214062.5,
@@ -833,7 +957,7 @@
    },
    {
     "name": "Gloria Robertson",
-    "candidate": "Gloria R. Robertson",
+    "candidate": "Gloria Robertson",
     "party": "Democratic",
     "incumbent": false,
     "contributions": 1180,
@@ -893,7 +1017,7 @@
    },
    {
     "name": "Albert (Ali) Burl, III",
-    "candidate": "Albert \"Ali\" Burl III",
+    "candidate": "Ali Burl",
     "party": "Democratic",
     "incumbent": false,
     "contributions": 8250,
@@ -917,7 +1041,7 @@
    },
    {
     "name": "Russell E. Wise",
-    "candidate": "Russell \"Russ\" Wise",
+    "candidate": "Russ Wise",
     "party": "Other",
     "incumbent": false,
     "contributions": 17723.08,
@@ -927,7 +1051,7 @@
   "62": [
    {
     "name": "Roy Daryl Adams",
-    "candidate": "Roy Daryl Adams",
+    "candidate": "Roy Adams",
     "party": "Democratic",
     "incumbent": true,
     "contributions": 77492.67,
@@ -953,7 +1077,7 @@
    },
    {
     "name": "Barbara West Carpenter",
-    "candidate": "Barbara West Carpenter",
+    "candidate": "Barbara Carpenter",
     "party": "Democratic",
     "incumbent": true,
     "contributions": 134332.12,
@@ -1038,6 +1162,14 @@
     "expenditures": null
    },
    {
+    "name": "RICHIE EDMONDS",
+    "candidate": "Richie Edmonds",
+    "party": "Republican",
+    "incumbent": true,
+    "contributions": 168480.21,
+    "expenditures": null
+   },
+   {
     "name": "Anjanita Monique Appeaning",
     "candidate": "Monique Appeaning",
     "party": "Republican",
@@ -1073,7 +1205,7 @@
    },
    {
     "name": "Belinda Creel Davis",
-    "candidate": "Belinda Creel Davis",
+    "candidate": "Belinda Davis",
     "party": "Democratic",
     "incumbent": false,
     "contributions": 120532.72,
@@ -1091,7 +1223,7 @@
   "70": [
    {
     "name": "Barbara Reich Freiberg",
-    "candidate": "Barbara Reich Freiberg",
+    "candidate": "Barbara Freiberg",
     "party": "Republican",
     "incumbent": true,
     "contributions": 295772,
@@ -1116,6 +1248,14 @@
   ],
   "71": [
    {
+    "name": "James \"Jim\" Norred",
+    "candidate": "Jim Norred",
+    "party": "Republican",
+    "incumbent": false,
+    "contributions": 41796.72,
+    "expenditures": null
+   },
+   {
     "name": "Walley Avara",
     "candidate": "Walley Avara",
     "party": "Republican",
@@ -1125,7 +1265,7 @@
    },
    {
     "name": "Roger Wilder",
-    "candidate": "Roger Wilder III",
+    "candidate": "Roger Wilder",
     "party": "Republican",
     "incumbent": false,
     "contributions": 120255,
@@ -1135,7 +1275,7 @@
   "72": [
    {
     "name": "Roderick Matthews",
-    "candidate": "Roderick \"Devon\" Matthews",
+    "candidate": "Devon Matthews",
     "party": "Democratic",
     "incumbent": false,
     "contributions": 2850,
@@ -1145,7 +1285,7 @@
   "73": [
    {
     "name": "Braville J LeBlanc",
-    "candidate": "Braville J. LeBlanc",
+    "candidate": "Braville LeBlanc",
     "party": "Republican",
     "incumbent": false,
     "contributions": 103679.18,
@@ -1161,7 +1301,7 @@
    },
    {
     "name": "Kimberly Coates",
-    "candidate": "Kimberly Landry Coates",
+    "candidate": "Kim Coates",
     "party": "Republican",
     "incumbent": false,
     "contributions": 120800.59,
@@ -1231,7 +1371,7 @@
    },
    {
     "name": "Stephanie Hunter Berault",
-    "candidate": "Stephanie Hunter Berault",
+    "candidate": "Stephanie Berault",
     "party": "Republican",
     "incumbent": false,
     "contributions": 127184.27,
@@ -1249,7 +1389,7 @@
    },
    {
     "name": "Jeffrey F. Wiley",
-    "candidate": "Jeffrey F. \"Jeff\" Wiley",
+    "candidate": "Jeff Wiley",
     "party": "Republican",
     "incumbent": false,
     "contributions": 150526.98,
@@ -1259,7 +1399,7 @@
   "83": [
    {
     "name": "Kyle Green, Jr.",
-    "candidate": "Kyle M. Green, Jr.",
+    "candidate": "Kyle Green",
     "party": "Democratic",
     "incumbent": true,
     "contributions": 148252.12,
@@ -1277,7 +1417,7 @@
   "85": [
    {
     "name": "Vincent E. Cox III",
-    "candidate": "Vincent E. Cox III",
+    "candidate": "Vincent Cox",
     "party": "Republican",
     "incumbent": false,
     "contributions": 118950,
@@ -1303,7 +1443,7 @@
   "87": [
    {
     "name": "Rodney Lyons Sr.",
-    "candidate": "Rodney Lyons, Sr.",
+    "candidate": "Rodney Lyons",
     "party": "Democratic",
     "incumbent": true,
     "contributions": 139974.5,
@@ -1311,7 +1451,7 @@
    },
    {
     "name": "Trent Mackey Jr.",
-    "candidate": "Trent Mackey, Jr.",
+    "candidate": "Trent Mackey",
     "party": "Democratic",
     "incumbent": false,
     "contributions": 4075,
@@ -1337,7 +1477,7 @@
    },
    {
     "name": "Donald Schexnaydre",
-    "candidate": "Donald \"Don\" Schexnaydre",
+    "candidate": "Don Schexnaydre",
     "party": "Republican",
     "incumbent": false,
     "contributions": 20733.64,
@@ -1347,7 +1487,7 @@
   "89": [
    {
     "name": "Joshua Allison",
-    "candidate": "Joshua \"Josh\" Allison",
+    "candidate": "Josh Allison",
     "party": "Republican",
     "incumbent": false,
     "contributions": 216555.09,
@@ -1415,7 +1555,7 @@
    },
    {
     "name": "Edward Carlson",
-    "candidate": "Edward \"Ed\" Carlson",
+    "candidate": "Ed Carlson",
     "party": "Democratic",
     "incumbent": false,
     "contributions": 7223.44,
@@ -1433,10 +1573,18 @@
   "92": [
    {
     "name": "Michael Sigur",
-    "candidate": "Michael \"Mike\" Sigur",
+    "candidate": "Mike Sigur",
     "party": "Republican",
     "incumbent": false,
     "contributions": 177345.65,
+    "expenditures": null
+   },
+   {
+    "name": "Joe Stagni",
+    "candidate": "Joe Stagni",
+    "party": "Republican",
+    "incumbent": false,
+    "contributions": 561594.97,
     "expenditures": null
    }
   ],
@@ -1451,7 +1599,7 @@
    },
    {
     "name": "Charles E Marsala",
-    "candidate": "Charles E. Marsala",
+    "candidate": "Charles Marsala",
     "party": "Republican",
     "incumbent": false,
     "contributions": 1045.6,
@@ -1479,10 +1627,18 @@
   "103": [
    {
     "name": "Richard Lewis",
-    "candidate": "Richard \"Richie\" Lewis",
+    "candidate": "Richie Lewis",
     "party": "Republican",
     "incumbent": false,
     "contributions": 77385,
+    "expenditures": null
+   },
+   {
+    "name": "Michael Bayham",
+    "candidate": "Mike Bayham",
+    "party": "Republican",
+    "incumbent": false,
+    "contributions": 207886.14,
     "expenditures": null
    },
    {
@@ -1495,6 +1651,14 @@
    }
   ],
   "104": [
+   {
+    "name": "Jack Jay Galle'",
+    "candidate": "Jay Gallé",
+    "party": "Republican",
+    "incumbent": false,
+    "contributions": 101060.6,
+    "expenditures": null
+   },
    {
     "name": "John G. Raymond",
     "candidate": "John Raymond",

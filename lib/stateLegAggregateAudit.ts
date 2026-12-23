@@ -1,6 +1,6 @@
 import { statesData } from "@/data/statesData";
 import { stateLegData, type StateLegEntry } from "@/data/forecastData";
-import { stateLegResults } from "@/data/stateLegResults";
+import { stateLegResults } from "@/lib/stateLegResults";
 import { UNICAMERAL_STATES, type Chamber } from "@/data/stateLegDistricts";
 
 /**

@@ -1,6 +1,6 @@
 import { swingMargin } from "@/lib/rowMargin";
 import Link from "next/link";
-import { senateData, senateNoElection, senateHoldovers, electionYear, type PastResult } from "@/data/forecastData";
+import { senateData, senateNoElection, senateHoldovers, electionYear, type PastResult } from "@/lib/raceData";
 import { projectedMarginColor } from "@/lib/colorScale";
 import ForecastLine from "@/components/ForecastLine";
 import SeatHeader, { lastElection, type SeatCard } from "@/components/SeatHeader";
@@ -279,7 +279,7 @@ export default async function SenatePage({ params }: { params: Promise<{ id: str
   const projectedMargin = card.projectedMargin;
   const forecast = forecastRace(race);
   const countyProjection = projectRaceResults("senate", race.id);
-  // The counted result, which the race page shows in place of the projection (archived in data/forecast-final-2026/).
+  // The counted result, which the race page shows in place of the projection (archived in data/forecast-2026/).
   const result = raceResult2026("senate", race.id);
   // The race's permanent results page (lib/pastElections.ts), once it is called.
   const resultsHref2026 = pastElectionHref("senate", id, 2026);

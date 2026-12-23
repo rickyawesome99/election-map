@@ -164,7 +164,7 @@ export default function TargetList({ list, rName, districtName }: { list: Target
   // Two downloads: the full district in Priority order (whatever is on screen), and the custom
   // list — exactly the precincts and order shown after the filters and sort.
   function downloadCsv(which: "all" | "filtered") {
-    const head = ["Rank", "Precinct", "Area", "Rating", "Precinct TPL", `${year} President`, `${year} State House`, "Category", "Registered", "Avg margin", "2026 est. ballots", "Split-ticket votes", "Turnout votes", "Net votes"];
+    const head = ["Rank", "Precinct", "Area", "Rating", "Precinct TPL", `${year} President`, `${year} State House`, "Category", "Voting-age population", "Avg margin", "2026 est. ballots", "Split-ticket votes", "Turnout votes", "Net votes"];
     const m = (v: number | null) => (v == null ? "" : v.toFixed(1));
     const n = (v: number | null) => (v == null ? "" : String(Math.round(v)));
     const q = (s: string) => `"${s.replace(/"/g, '""')}"`;
@@ -380,7 +380,7 @@ export default function TargetList({ list, rName, districtName }: { list: Target
                 <div>
                   {kv(`${String(year).slice(2)} St. House`, <M v={r.sthouse} />)}
                   {kv("Turnout votes", <span style={{ color: r.turnoutVotes != null && r.turnoutVotes < 0 ? "var(--app-text-very-muted)" : undefined }}>{signedVotes(r.turnoutVotes == null ? null : Math.round(r.turnoutVotes))}</span>)}
-                  {kv("Registered", fmtInt(r.reg))}
+                  {kv("Voting-age pop.", fmtInt(r.reg))}
                 </div>
               </div>
             </div>

@@ -14,6 +14,26 @@
     "expenditures": 89610.22
    }
   ],
+  "2": [
+   {
+    "name": "OLSEN, JIM",
+    "candidate": "Jim Olsen",
+    "party": "Republican",
+    "incumbent": true,
+    "contributions": 38195,
+    "expenditures": 38245.92
+   }
+  ],
+  "3": [
+   {
+    "name": "WEST, RICK LYLE",
+    "candidate": "Rick West",
+    "party": "Republican",
+    "incumbent": true,
+    "contributions": 4187.75,
+    "expenditures": 6588.18
+   }
+  ],
   "4": [
    {
     "name": "CULVER, BOB ED",
@@ -30,6 +50,76 @@
     "incumbent": false,
     "contributions": 24690.06,
     "expenditures": 21390.06
+   }
+  ],
+  "5": [
+   {
+    "name": "WEST, JOSH",
+    "candidate": "Josh West",
+    "party": "Republican",
+    "incumbent": true,
+    "contributions": 226614.02,
+    "expenditures": 99399.91
+   }
+  ],
+  "6": [
+   {
+    "name": "CORNWELL, RUSTY",
+    "candidate": "Rusty Cornwell",
+    "party": "Republican",
+    "incumbent": true,
+    "contributions": 57177.58,
+    "expenditures": 52281.13
+   }
+  ],
+  "7": [
+   {
+    "name": "BASHORE, STEVE",
+    "candidate": "Steve Bashore",
+    "party": "Republican",
+    "incumbent": true,
+    "contributions": 197310.34,
+    "expenditures": 117380.99
+   }
+  ],
+  "8": [
+   {
+    "name": "GANN, TOM",
+    "candidate": "Tom Gann",
+    "party": "Republican",
+    "incumbent": true,
+    "contributions": 5498.719999999999,
+    "expenditures": 5785.08
+   }
+  ],
+  "9": [
+   {
+    "name": "LEPAK, MARK PAUL",
+    "candidate": "Mark Lepak",
+    "party": "Republican",
+    "incumbent": true,
+    "contributions": 71475.59,
+    "expenditures": 40845.34
+   }
+  ],
+  "10": [
+   {
+    "name": "STROM, JUDD",
+    "candidate": "Judd Strom",
+    "party": "Republican",
+    "incumbent": true,
+    "contributions": 122332.7,
+    "expenditures": 47337.55
+   }
+  ],
+  "11": [
+   {
+    "name": "KANE, JOHN B",
+    "candidate": "John Kane",
+    "party": "Republican",
+    "incumbent": true,
+    "contributions": 134990.19,
+    "expenditures": 38262.09
    }
   ],
   "12": [
@@ -50,6 +140,36 @@
     "expenditures": 3409
    }
   ],
+  "13": [
+   {
+    "name": "HAYS, WILLIAM",
+    "candidate": "Neil Hays",
+    "party": "Republican",
+    "incumbent": true,
+    "contributions": 112749.35,
+    "expenditures": 94849.31
+   }
+  ],
+  "14": [
+   {
+    "name": "SNEED, CHRIS",
+    "candidate": "Chris Sneed",
+    "party": "Republican",
+    "incumbent": true,
+    "contributions": 82073.15,
+    "expenditures": 63130.53
+   }
+  ],
+  "15": [
+   {
+    "name": "TURNER, TIMOTHY WAYNE",
+    "candidate": "Tim Turner",
+    "party": "Republican",
+    "incumbent": false,
+    "contributions": 117501.66,
+    "expenditures": 97537.1
+   }
+  ],
   "16": [
    {
     "name": "FETGATTER, DAVID SCOTT",
@@ -58,6 +178,36 @@
     "incumbent": true,
     "contributions": 58334.69,
     "expenditures": 34991.07
+   }
+  ],
+  "17": [
+   {
+    "name": "GREGO, JAMES",
+    "candidate": "Jim Grego",
+    "party": "Republican",
+    "incumbent": true,
+    "contributions": 25950.13,
+    "expenditures": 17309.06
+   }
+  ],
+  "18": [
+   {
+    "name": "SMITH, DAVID",
+    "candidate": "David Smith",
+    "party": "Republican",
+    "incumbent": true,
+    "contributions": 31332.9,
+    "expenditures": 16085.89
+   }
+  ],
+  "19": [
+   {
+    "name": "HUMPHREY, JUSTIN",
+    "candidate": "Justin Humphrey",
+    "party": "Republican",
+    "incumbent": true,
+    "contributions": 12715.65,
+    "expenditures": 8299.39
    }
   ],
   "20": [
@@ -78,6 +228,56 @@
     "expenditures": 100821.23
    }
   ],
+  "21": [
+   {
+    "name": "MAYNARD, CODY",
+    "candidate": "Cody Maynard",
+    "party": "Republican",
+    "incumbent": true,
+    "contributions": 64130.64,
+    "expenditures": 8566.26
+   }
+  ],
+  "22": [
+   {
+    "name": "EAVES, RYAN",
+    "candidate": "Ryan Eaves",
+    "party": "Republican",
+    "incumbent": false,
+    "contributions": 142211,
+    "expenditures": 170489.12
+   }
+  ],
+  "23": [
+   {
+    "name": "HILDEBRANT, DERRICK",
+    "candidate": "Derrick Hildebrant",
+    "party": "Republican",
+    "incumbent": false,
+    "contributions": 17956.26,
+    "expenditures": 19461.99
+   }
+  ],
+  "24": [
+   {
+    "name": "BANNING, CHRIS LEE",
+    "candidate": "Chris Banning",
+    "party": "Republican",
+    "incumbent": true,
+    "contributions": 13500.54,
+    "expenditures": 115975.28
+   }
+  ],
+  "25": [
+   {
+    "name": "JOHNS, RONNY W",
+    "candidate": "Ronny Johns",
+    "party": "Republican",
+    "incumbent": true,
+    "contributions": 97418.71,
+    "expenditures": 92734.74
+   }
+  ],
   "26": [
    {
     "name": "KECK, KERRI",
@@ -96,6 +296,76 @@
     "expenditures": 115358.68
    }
   ],
+  "27": [
+   {
+    "name": "STERLING, DANNY",
+    "candidate": "Danny Sterling",
+    "party": "Republican",
+    "incumbent": true,
+    "contributions": 77375.06,
+    "expenditures": 59035.38
+   }
+  ],
+  "28": [
+   {
+    "name": "WILLIAMS, DANIEL J",
+    "candidate": "Danny Williams",
+    "party": "Republican",
+    "incumbent": true,
+    "contributions": 89820.39,
+    "expenditures": 74271.56
+   }
+  ],
+  "29": [
+   {
+    "name": "HILBERT, KYLE",
+    "candidate": "Kyle Hilbert",
+    "party": "Republican",
+    "incumbent": true,
+    "contributions": 519865.33999999997,
+    "expenditures": 299234.46
+   }
+  ],
+  "30": [
+   {
+    "name": "LAWSON, MARK",
+    "candidate": "Mark Lawson",
+    "party": "Republican",
+    "incumbent": true,
+    "contributions": 165460.50999999998,
+    "expenditures": 86755.24
+   }
+  ],
+  "31": [
+   {
+    "name": "DUEL, COLLIN",
+    "candidate": "Collin Duel",
+    "party": "Republican",
+    "incumbent": true,
+    "contributions": 75331.31999999999,
+    "expenditures": 25513.56
+   }
+  ],
+  "32": [
+   {
+    "name": "SHAW, JIM",
+    "candidate": "Jim Shaw",
+    "party": "Republican",
+    "incumbent": false,
+    "contributions": 57931.46,
+    "expenditures": 453364.81
+   }
+  ],
+  "33": [
+   {
+    "name": "JENKINS, MOLLY GAILE",
+    "candidate": "Molly Jenkins",
+    "party": "Republican",
+    "incumbent": false,
+    "contributions": 26549.12,
+    "expenditures": 22612.72
+   }
+  ],
   "34": [
    {
     "name": "MUCHMORE, ANDREW",
@@ -112,6 +382,26 @@
     "incumbent": true,
     "contributions": 182815.96,
     "expenditures": 151897.81
+   }
+  ],
+  "35": [
+   {
+    "name": "BURNS, TY D",
+    "candidate": "Ty Burns",
+    "party": "Republican",
+    "incumbent": true,
+    "contributions": 62820.15,
+    "expenditures": 37633.67
+   }
+  ],
+  "36": [
+   {
+    "name": "GEORGE, JOHN",
+    "candidate": "John George",
+    "party": "Republican",
+    "incumbent": true,
+    "contributions": 94473.21999999999,
+    "expenditures": 45827.04
    }
   ],
   "37": [
@@ -160,6 +450,16 @@
     "expenditures": 175704.1
    }
   ],
+  "40": [
+   {
+    "name": "CALDWELL, CHAD",
+    "candidate": "Chad Caldwell",
+    "party": "Republican",
+    "incumbent": true,
+    "contributions": 29791.72,
+    "expenditures": 31913.88
+   }
+  ],
   "41": [
    {
     "name": "BOCKUS, MIKE",
@@ -178,14 +478,34 @@
     "expenditures": 85260.83
    }
   ],
+  "42": [
+   {
+    "name": "ROE, CINDY JO",
+    "candidate": "Cindy Roe",
+    "party": "Republican",
+    "incumbent": true,
+    "contributions": 86072.24,
+    "expenditures": 60893.28
+   }
+  ],
   "43": [
    {
     "name": "STEAGALL, JAY W",
-    "candidate": "Jay W Steagall",
+    "candidate": "Jay Steagall",
     "party": "Republican",
     "incumbent": true,
     "contributions": 92351.34,
     "expenditures": 77163.72
+   }
+  ],
+  "44": [
+   {
+    "name": "DECK, JARED",
+    "candidate": "Jared Deck",
+    "party": "Democratic",
+    "incumbent": true,
+    "contributions": 44175.59,
+    "expenditures": 41612.37
    }
   ],
   "45": [
@@ -225,11 +545,161 @@
    },
    {
     "name": "TORVI, ALEXANDER W",
-    "candidate": "Alexander W Torvi",
+    "candidate": "Alexander Torvi",
     "party": "Republican",
     "incumbent": false,
     "contributions": 43688.85,
     "expenditures": 81217.6
+   }
+  ],
+  "47": [
+   {
+    "name": "HILL, SAMUEL \"BRIAN\"",
+    "candidate": "Brian Hill",
+    "party": "Republican",
+    "incumbent": true,
+    "contributions": 71381.63,
+    "expenditures": 67389.14
+   }
+  ],
+  "48": [
+   {
+    "name": "TOWNLEY, TAMMY",
+    "candidate": "Tammy Townley",
+    "party": "Republican",
+    "incumbent": true,
+    "contributions": 107650.66,
+    "expenditures": 84059.16
+   }
+  ],
+  "49": [
+   {
+    "name": "CANTRELL, JOSHUA",
+    "candidate": "Josh Cantrell",
+    "party": "Republican",
+    "incumbent": true,
+    "contributions": 53152.58,
+    "expenditures": 44023.66
+   }
+  ],
+  "50": [
+   {
+    "name": "ADAMS, STACY JO",
+    "candidate": "Stacy Adams",
+    "party": "Republican",
+    "incumbent": false,
+    "contributions": 45835.26,
+    "expenditures": 52953.77
+   }
+  ],
+  "51": [
+   {
+    "name": "BOLES, BRAD",
+    "candidate": "Brad Boles",
+    "party": "Republican",
+    "incumbent": true,
+    "contributions": 198334.13,
+    "expenditures": 88386.76
+   }
+  ],
+  "52": [
+   {
+    "name": "KENDRIX, GERRID",
+    "candidate": "Gerrid Kendrix",
+    "party": "Republican",
+    "incumbent": true,
+    "contributions": 75693.78,
+    "expenditures": 36395.17
+   }
+  ],
+  "53": [
+   {
+    "name": "BLAIR, JASON",
+    "candidate": "Jason Blair",
+    "party": "Republican",
+    "incumbent": false,
+    "contributions": 85160.84999999999,
+    "expenditures": 90974.52
+   }
+  ],
+  "54": [
+   {
+    "name": "WEST, KEVIN",
+    "candidate": "Kevin West",
+    "party": "Republican",
+    "incumbent": true,
+    "contributions": 31545.37,
+    "expenditures": 7645.23
+   }
+  ],
+  "55": [
+   {
+    "name": "ARCHER, NICK",
+    "candidate": "Nick Archer",
+    "party": "Republican",
+    "incumbent": true,
+    "contributions": 113843.34,
+    "expenditures": 97580.35
+   }
+  ],
+  "56": [
+   {
+    "name": "LOWE, DICK",
+    "candidate": "Dick Lowe",
+    "party": "Republican",
+    "incumbent": true,
+    "contributions": 74509.45,
+    "expenditures": 17596.23
+   }
+  ],
+  "57": [
+   {
+    "name": "MOORE, ANTHONY S",
+    "candidate": "Anthony Moore",
+    "party": "Republican",
+    "incumbent": true,
+    "contributions": 243982.68,
+    "expenditures": 215155.64
+   }
+  ],
+  "58": [
+   {
+    "name": "NEWTON, CARL",
+    "candidate": "Carl Newton",
+    "party": "Republican",
+    "incumbent": true,
+    "contributions": 124081.36,
+    "expenditures": 76253.53
+   }
+  ],
+  "59": [
+   {
+    "name": "DOBRINSKI, MIKE",
+    "candidate": "Mike Dobrinski",
+    "party": "Republican",
+    "incumbent": true,
+    "contributions": 99854.4,
+    "expenditures": 62802.83
+   }
+  ],
+  "60": [
+   {
+    "name": "KELLEY, MICHAEL DEAN",
+    "candidate": "Mike Kelley",
+    "party": "Republican",
+    "incumbent": false,
+    "contributions": 146906.94,
+    "expenditures": 94791.67
+   }
+  ],
+  "61": [
+   {
+    "name": "PATZKOWSKY, KENTON",
+    "candidate": "Kenton Patzkowsky",
+    "party": "Republican",
+    "incumbent": true,
+    "contributions": 46717.25,
+    "expenditures": 979.06
    }
   ],
   "62": [
@@ -278,6 +748,16 @@
     "expenditures": 109367.47
    }
   ],
+  "65": [
+   {
+    "name": "HASENBECK, TONI",
+    "candidate": "Toni Hasenbeck",
+    "party": "Republican",
+    "incumbent": true,
+    "contributions": 25100.66,
+    "expenditures": 33336.03
+   }
+  ],
   "66": [
    {
     "name": "STAIRES, DONALD CLAY",
@@ -286,6 +766,36 @@
     "incumbent": true,
     "contributions": 53962.4,
     "expenditures": 47679.58
+   }
+  ],
+  "67": [
+   {
+    "name": "HALL, ROB",
+    "candidate": "Rob Hall",
+    "party": "Republican",
+    "incumbent": false,
+    "contributions": 51077.170000000006,
+    "expenditures": 61560.34
+   }
+  ],
+  "68": [
+   {
+    "name": "LAY, MIKE",
+    "candidate": "Mike Lay",
+    "party": "Republican",
+    "incumbent": false,
+    "contributions": 84667.31,
+    "expenditures": 118203.04
+   }
+  ],
+  "69": [
+   {
+    "name": "TEDFORD, MARK",
+    "candidate": "Mark Tedford",
+    "party": "Republican",
+    "incumbent": true,
+    "contributions": 87343.51,
+    "expenditures": 211502.66
    }
   ],
   "70": [
@@ -299,11 +809,41 @@
    },
    {
     "name": "SCHREIBER, SUZANNE",
-    "candidate": "Suzanne E Schreiber",
+    "candidate": "Suzanne Schreiber",
     "party": "Democratic",
     "incumbent": true,
     "contributions": 391667.57,
     "expenditures": 367536.33
+   }
+  ],
+  "71": [
+   {
+    "name": "SWOPE, AMANDA",
+    "candidate": "Amanda Swope",
+    "party": "Democratic",
+    "incumbent": true,
+    "contributions": 23708.49,
+    "expenditures": 23708.49
+   }
+  ],
+  "72": [
+   {
+    "name": "MCCANE, MICHELLE",
+    "candidate": "Michelle McCane",
+    "party": "Democratic",
+    "incumbent": false,
+    "contributions": 52679.39,
+    "expenditures": 48520.43
+   }
+  ],
+  "73": [
+   {
+    "name": "STEWART, RONALD, JR",
+    "candidate": "Ron Stewart",
+    "party": "Democratic",
+    "incumbent": false,
+    "contributions": 72969.90999999999,
+    "expenditures": 68207.4
    }
   ],
   "74": [
@@ -314,6 +854,46 @@
     "incumbent": true,
     "contributions": 78172.24,
     "expenditures": 29174.05
+   }
+  ],
+  "75": [
+   {
+    "name": "MARTI, T.J.",
+    "candidate": "T.J. Marti",
+    "party": "Republican",
+    "incumbent": true,
+    "contributions": 65401,
+    "expenditures": 24788.93
+   }
+  ],
+  "76": [
+   {
+    "name": "FORD, ROSS N",
+    "candidate": "Ross Ford",
+    "party": "Republican",
+    "incumbent": true,
+    "contributions": 90535.89,
+    "expenditures": 33775.55
+   }
+  ],
+  "77": [
+   {
+    "name": "WALDRON, JOHN CHARLES",
+    "candidate": "John Waldron",
+    "party": "Democratic",
+    "incumbent": true,
+    "contributions": 112794.82,
+    "expenditures": 64392.14
+   }
+  ],
+  "78": [
+   {
+    "name": "BLANCETT, MELOYDE",
+    "candidate": "Meloyde Blancett",
+    "party": "Democratic",
+    "incumbent": true,
+    "contributions": 52390.939999999995,
+    "expenditures": 25387.4
    }
   ],
   "79": [
@@ -332,6 +912,36 @@
     "incumbent": true,
     "contributions": 256917.52,
     "expenditures": 247404.56
+   }
+  ],
+  "80": [
+   {
+    "name": "MAY, STAN JOSEPH",
+    "candidate": "Stan May",
+    "party": "Republican",
+    "incumbent": true,
+    "contributions": 41782.91,
+    "expenditures": 26084.57
+   }
+  ],
+  "81": [
+   {
+    "name": "OSBURN, MIKE",
+    "candidate": "Mike Osburn",
+    "party": "Republican",
+    "incumbent": true,
+    "contributions": 119201.15,
+    "expenditures": 65045.73
+   }
+  ],
+  "82": [
+   {
+    "name": "MILLER, NICOLE",
+    "candidate": "Nicole Miller",
+    "party": "Republican",
+    "incumbent": true,
+    "contributions": 169930.58,
+    "expenditures": 63314.26
    }
   ],
   "83": [
@@ -373,7 +983,7 @@
   "85": [
    {
     "name": "HOOTEN, DAVID",
-    "candidate": "David B Hooten",
+    "candidate": "David Hooten",
     "party": "Republican",
     "incumbent": false,
     "contributions": 45564.46,
@@ -442,6 +1052,16 @@
     "expenditures": 112333.8
    }
   ],
+  "89": [
+   {
+    "name": "ALONSO, ARTURO",
+    "candidate": "Arturo Alonso",
+    "party": "Democratic",
+    "incumbent": true,
+    "contributions": 30134.54,
+    "expenditures": 23754.13
+   }
+  ],
   "90": [
    {
     "name": "DANKWA, NANA ABRAM",
@@ -458,6 +1078,36 @@
     "incumbent": false,
     "contributions": 138095.05,
     "expenditures": 120525.47
+   }
+  ],
+  "91": [
+   {
+    "name": "KANNADY, CHRIS",
+    "candidate": "Chris Kannady",
+    "party": "Republican",
+    "incumbent": true,
+    "contributions": 479002.76,
+    "expenditures": 207944.94
+   }
+  ],
+  "92": [
+   {
+    "name": "BENNETT, FORREST",
+    "candidate": "Forrest Bennett",
+    "party": "Democratic",
+    "incumbent": true,
+    "contributions": 39872.77,
+    "expenditures": 39872.77
+   }
+  ],
+  "93": [
+   {
+    "name": "DOLLENS, MICKEY",
+    "candidate": "Mickey Dollens",
+    "party": "Democratic",
+    "incumbent": true,
+    "contributions": 26494.35,
+    "expenditures": 30308.5
    }
   ],
   "94": [
@@ -496,6 +1146,16 @@
     "expenditures": 86071.61
    }
   ],
+  "96": [
+   {
+    "name": "STINSON, PRESTON",
+    "candidate": "Preston Stinson",
+    "party": "Republican",
+    "incumbent": true,
+    "contributions": 168400.7,
+    "expenditures": 159328.02
+   }
+  ],
   "98": [
    {
     "name": "SMYTHE, CATHY",
@@ -514,10 +1174,20 @@
     "expenditures": 31122.86
    }
   ],
+  "99": [
+   {
+    "name": "PITTMAN, AJAY",
+    "candidate": "Ajay Pittman",
+    "party": "Democratic",
+    "incumbent": true,
+    "contributions": 58577.53,
+    "expenditures": 58577.53
+   }
+  ],
   "100": [
    {
     "name": "GILMORE, WESUI CHAUNTÉ",
-    "candidate": "Chaunte Gilmore",
+    "candidate": "Chaunté Gilmore",
     "party": "Democratic",
     "incumbent": false,
     "contributions": 132931.03,
@@ -531,9 +1201,29 @@
     "contributions": 104497.29,
     "expenditures": 88056.4
    }
+  ],
+  "101": [
+   {
+    "name": "MANGER, ROBERT",
+    "candidate": "Robert Manger",
+    "party": "Republican",
+    "incumbent": true,
+    "contributions": 132842.68000000002,
+    "expenditures": 101479.1
+   }
   ]
  },
  "senate": {
+  "1": [
+   {
+    "name": "BERGSTROM, MICHEAL",
+    "candidate": "Micheal Bergstrom",
+    "party": "Republican",
+    "incumbent": true,
+    "contributions": 154622.14,
+    "expenditures": 119684.14
+   }
+  ],
   "3": [
    {
     "name": "COOK, MARGARET",
@@ -552,10 +1242,20 @@
     "expenditures": 183372.67
    }
   ],
+  "5": [
+   {
+    "name": "BURNS, GEORGE H",
+    "candidate": "George Burns",
+    "party": "Republican",
+    "incumbent": true,
+    "contributions": 39992.75,
+    "expenditures": 144132.36
+   }
+  ],
   "7": [
    {
     "name": "DONATHAN, JERRY",
-    "candidate": "Jerry L Donathan",
+    "candidate": "Jerry Donathan",
     "party": "Democratic",
     "incumbent": false,
     "contributions": 17565.8,
@@ -563,11 +1263,41 @@
    },
    {
     "name": "HAMILTON, WARREN",
-    "candidate": "Warren D Hamilton",
+    "candidate": "Warren Hamilton",
     "party": "Republican",
     "incumbent": true,
     "contributions": 72023.55,
     "expenditures": 84747.64
+   }
+  ],
+  "9": [
+   {
+    "name": "FRIX, AVERY",
+    "candidate": "Avery Frix",
+    "party": "Republican",
+    "incumbent": false,
+    "contributions": 162871,
+    "expenditures": 213185.46
+   }
+  ],
+  "11": [
+   {
+    "name": "GOODWIN, REGINA",
+    "candidate": "Regina Goodwin",
+    "party": "Democratic",
+    "incumbent": false,
+    "contributions": 78060.3,
+    "expenditures": 50162.38
+   }
+  ],
+  "13": [
+   {
+    "name": "WINGARD, JONATHAN",
+    "candidate": "Jonathan Wingard",
+    "party": "Republican",
+    "incumbent": false,
+    "contributions": 47539.51,
+    "expenditures": 24556.82
    }
   ],
   "15": [
@@ -588,6 +1318,26 @@
     "expenditures": 194585.89
    }
   ],
+  "17": [
+   {
+    "name": "JETT, SHANE DAVID",
+    "candidate": "Shane Jett",
+    "party": "Republican",
+    "incumbent": true,
+    "contributions": 86083.21,
+    "expenditures": 129307.94
+   }
+  ],
+  "19": [
+   {
+    "name": "PEDERSON, ROLAND",
+    "candidate": "Roland Pederson",
+    "party": "Republican",
+    "incumbent": true,
+    "contributions": 57619.26,
+    "expenditures": 19352.98
+   }
+  ],
   "21": [
    {
     "name": "FUXA, ROBIN",
@@ -606,10 +1356,20 @@
     "expenditures": 297923.25
    }
   ],
+  "23": [
+   {
+    "name": "PAXTON, LONNIE J",
+    "candidate": "Lonnie Paxton",
+    "party": "Republican",
+    "incumbent": true,
+    "contributions": 382420.29,
+    "expenditures": 264411.85
+   }
+  ],
   "25": [
    {
     "name": "GADDIS, KAREN",
-    "candidate": "Karen Ann Gaddis",
+    "candidate": "Karen Gaddis",
     "party": "Democratic",
     "incumbent": false,
     "contributions": 34151.63,
@@ -622,6 +1382,36 @@
     "incumbent": false,
     "contributions": 219940.04,
     "expenditures": 287656.59
+   }
+  ],
+  "27": [
+   {
+    "name": "MURDOCK, CASEY",
+    "candidate": "Casey Murdock",
+    "party": "Republican",
+    "incumbent": true,
+    "contributions": 257746.58,
+    "expenditures": 245777.19
+   }
+  ],
+  "29": [
+   {
+    "name": "DANIELS, JULIE",
+    "candidate": "Julie Daniels",
+    "party": "Republican",
+    "incumbent": true,
+    "contributions": 327153.32,
+    "expenditures": 287864.95
+   }
+  ],
+  "31": [
+   {
+    "name": "KERN, SPENCER",
+    "candidate": "Spencer Kern",
+    "party": "Republican",
+    "incumbent": false,
+    "contributions": 81424.24,
+    "expenditures": 90977.52
    }
   ],
   "33": [
@@ -688,6 +1478,16 @@
     "expenditures": 164655.69
    }
   ],
+  "41": [
+   {
+    "name": "PUGH, ADAM",
+    "candidate": "Adam Pugh",
+    "party": "Republican",
+    "incumbent": true,
+    "contributions": 171213.45,
+    "expenditures": 26566.15
+   }
+  ],
   "43": [
    {
     "name": "GRAEFE, SAM",
@@ -706,6 +1506,16 @@
     "expenditures": 100336.22
    }
   ],
+  "45": [
+   {
+    "name": "ROSINO, PAUL",
+    "candidate": "Paul Rosino",
+    "party": "Republican",
+    "incumbent": true,
+    "contributions": 343884.56,
+    "expenditures": 178202.27
+   }
+  ],
   "47": [
    {
     "name": "BREWER, ERIN",
@@ -717,7 +1527,7 @@
    },
    {
     "name": "HINES, KELLY EARL",
-    "candidate": "Kelly E Hines",
+    "candidate": "Kelly Hines",
     "party": "Republican",
     "incumbent": false,
     "contributions": 323836.12999999995,

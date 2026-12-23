@@ -13,7 +13,7 @@
 //   npx tsx scripts/resultsNeedleBacktest.ts --emit     # write data/resultsNeedleCalibration.ts
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
-import { countyPresidentialData } from "../data/countyPresidentialData";
+import { countyPresidentialData } from "../lib/countyPresidentialData";
 import { normalizeRace } from "../lib/resultsFeed";
 import { DEFAULT_PARAMS, nightObservations, normalCdf, projectRace, type NeedleParams } from "../lib/resultsNeedle";
 import { DEFAULT_NIGHT_PARAMS, fitNight } from "../lib/resultsNight";

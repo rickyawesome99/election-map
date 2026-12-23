@@ -34,6 +34,10 @@ export type CandidateResult2026 = {
 };
 
 export type CandidatePagePayload = {
+  /** The page's address: the person's id on the standard's list (data/standard/candidates.csv). Every other
+   *  slug that reaches this page redirects to it. Absent only where the person has no id, or another
+   *  page already answers at that id. Set by scripts/buildCandidatePages.ts. */
+  address?: string;
   federal: CandidatePage | null;
   leg: StateLegCandidatePage | null;
   /** Aligned with leg.races: the 2026 projection (current races only), the fundraising line and the race's WAR. */

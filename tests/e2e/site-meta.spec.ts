@@ -16,7 +16,7 @@ test("the sitemap lists race, past-election, candidate and county pages, and no 
   const paths = [...xml.matchAll(/<loc>([^<]*)<\/loc>/g)].map((m) => new URL(m[1]).pathname);
   expect(paths.length).toBeGreaterThan(9000);
   const legXml = await (await request.get("/sitemap/1.xml")).text();
-  expect(legXml).toContain("/candidates/bill-roemer-oh");
+  expect(legXml).toContain("/candidates/bill-roemer</loc>"); // the address is the person's id, without the state
   for (const p of ["/about", "/senate/ga", "/senate/me2", "/house/oh-09", "/governor/oh", "/house/oh-09/2024", "/president/pa/2024", "/sources"]) expect(paths).toContain(p);
   expect(paths.some((p) => p.startsWith("/candidates/"))).toBe(true);
   expect(paths).toContain("/states/oh/counties/39049");

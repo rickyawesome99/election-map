@@ -39,14 +39,14 @@ export default function PrecinctMethodology() {
   return (
     <>
       <Section id="scope" kicker="Precinct districts" title="One page per district, one folder per district"
-        lede={<>A precinct-district page (<Link href={`/analysis/districts/${ex.slug}`} className="underline underline-offset-2">{ex.data.config.shortName}</Link> is the first) shows a state legislative district precinct by precinct: results and swings since 2016, demographics, targeting metrics and a 2026 outlook. Nothing about a district lives in code; it is all read from <Code>data/precinct-districts/&lt;slug&gt;/</Code>, which <Code>scripts/build-precinct-district.py</Code> writes from the county&apos;s precinct CSVs, one precinct geography per boundary era, and a demographics layer.</>}>
+        lede={<>A precinct-district page (<Link href={`/analysis/districts/${ex.slug}`} className="underline underline-offset-2">{ex.data.config.shortName}</Link> is the first) shows a state legislative district precinct by precinct: results and swings since 2016, demographics, targeting metrics and a 2026 outlook. Nothing about a district lives in code; it is all read from <Code>data/precinct-districts/&lt;slug&gt;/</Code>, which <Code>scripts/build-precinct-district.py (removed 2026-12-23, in git history)</Code> writes from the county&apos;s precinct CSVs, one precinct geography per boundary era, and a demographics layer.</>}>
         <Block label="Files">
           <FilesAndCommands
             files={[
-              { path: "data-entry/precinct-districts/<slug>/district.json", role: "hand-authored: name, subdivisions, boundary eras, CSV column mapping per year, candidates, 2026 status, sources" },
-              { path: "data-entry/precinct-districts/<slug>/<year>.csv", role: "one row per precinct per election year, as compiled from the county canvass" },
-              { path: "data/precinct-districts/<slug>/results.json", role: "long-format results: year → offices (labels, candidates, districts) + precinct rows {id, sub, reg, ballots, races}" },
-              { path: "data/precinct-districts/<slug>/crosswalk.json", role: "older era → current era population weights, per-precinct coverage, composition of each current precinct" },
+              { path: "data/precinct-districts/<slug>/district.json", role: "the district's own file: name, townships and cities, its precincts by name with the township or city of each, candidates by year, 2026 status, sources" },
+              { path: "public/precincts/results/<ST>/<year>.json", role: "the site's general precinct results (output of data/standard/), every year on the 2024 lines: the page's votes" },
+              { path: "public/precincts/demographics/<ST>.json", role: "2020 Census voting-age population by precinct: the turnout denominator" },
+              { path: "lib/precinctDistrict/fromPrecincts.ts", role: "builds the page's precinct rows {id, sub, reg, ballots, races} from those files" },
               { path: "data/precinct-districts/<slug>/demographics.json", role: "current-era precinct → 2020 Census / ACS fields" },
               { path: "data/precinct-districts/<slug>/finance.json", role: "hand-entered from the state filings: the 2026 nominees' receipts (as of a report date) and past nominees' receipts by office and year; optional — without it there is no money term" },
               { path: "data-entry/state-leg-finance/<ST>-house-<years>.csv", role: "every nominee's cycle receipts for the state's House races (Transparency USA), the calibration input" },
@@ -55,31 +55,23 @@ export default function PrecinctMethodology() {
               { path: "lib/precinctDistrict/{aggregate,explorer,project}.ts", role: "sums and margins · explorer rows, swing, targeting · 2026 outlook" },
             ]}
             commands={[
-              { cmd: "python3 scripts/build-precinct-district.py <slug>", does: "rebuilds the results, crosswalk, demographics and geometry for one district (needs CENSUS_API_KEY once, for block populations)" },
+              { cmd: "npm run standard:precinct-files -- --check", does: "confirms the general precinct files are what data/standard/ gives" },
               { cmd: "npx tsx scripts/fitStateLegMoney.ts <ST>", does: "refits the state's money calibration from its receipts file and legislative results" },
             ]}
           />
         </Block>
       </Section>
 
-      <Section id="eras" kicker="Boundaries" title="Precinct eras and the crosswalk"
-        lede="Counties redraw precincts, and the new precincts often keep the old names. A page therefore treats each set of lines as an era, and shows older years on today's lines by carrying each old precinct's votes across in proportion to the 2020 population it shares with each current precinct.">
+      <Section id="eras" kicker="Boundaries" title="Precinct lines and what is estimated"
+        lede="Since 2026-12-22 a district page reads the site's general precinct results, the same files the precinct map reads. Those hold every year on the 2024 precinct lines, so a page has one set of lines and no crosswalk of its own.">
         <Block label="Method">
-          <P>Every 2020 census block in the county (TIGER/Line PL geometry; P1 total population from the 2020 Census API) is assigned to the old-era precinct and the current-era precinct its representative point falls in. An old precinct&apos;s weight toward a current precinct is the population they share divided by the old precinct&apos;s whole population, so population that now lies outside the district is dropped rather than redistributed; a precinct with no populated block falls back to area shares. Weights that land in a neighbouring township or city are folded back into same-subdivision targets, because precincts nest inside municipalities and a border block is placement noise — which also keeps every subdivision total exact on both universes. Votes, ballots and registration all move by the same weights, and every value built this way carries a ≈ mark on the page.</P>
-          {examples.map(({ slug, data }) => {
-            const cur = data.config.eras.find((e) => e.current)!;
-            return Object.entries(data.crosswalk.eras).map(([eraId, x]) => (
-              <DataTable key={`${slug}-${eraId}`} head={["District", "From", "To", "Old precincts", "≥95% into one current precinct", "Area fallback", "Outside current lines"]} align="lllrrrr"
-                rows={[[data.config.shortName, data.config.eras.find((e) => e.id === eraId)?.label ?? eraId, cur.label, x.summary.oldPrecincts, x.summary.oldMappingMostlyToOne, x.summary.areaFallback, x.excluded.map((e) => e.precinct).join(", ") || "none"]]}
-                caption="Read live from crosswalk.json. Same-name overlap is not used anywhere: in Summit County only 3 of 85 current precincts share more than 95% of their area with the 2022 precinct of the same name." />
-            ));
-          })}
+          <P>The district&apos;s own file lists its precincts by the name the county prints, each with its township, city or village. The page finds them on the state&apos;s precinct list and reads each year&apos;s three sums (Democratic, Republican, other) per office. Where the county drew a year&apos;s precincts differently, the general precinct pipeline has already moved that year&apos;s votes onto the 2024 lines by shared 2020 Census block population, so a 2016 to 2022 precinct figure is an estimate and the 2024 figure is the county&apos;s own. A precinct split between two House districts counts only the part that voted in this district for the State House race.</P>
+          <P>Turnout is votes cast in the precinct&apos;s largest race that year divided by its voting-age population (2020 Census). The general precinct files carry no registration or ballots-cast counts. The 2026 turnout estimate in the outlook was locked before this change and was built from registered voters and ballots cast in the county canvass.</P>
         </Block>
         <Block label="What is exact and what is estimated">
           <Defs items={[
-            { term: "Exact", def: "Any single year on its own lines; every township / city / village total in every year; the district total of any year on its own lines." },
-            { term: "Estimated (≈)", def: "A pre-current-era precinct value shown on today's lines, and anything derived from it: cross-era precinct swings, midterm drop-off, presidential trend, and the older rows of the precinct panel." },
-            { term: "Left out", def: "Old precincts whose 2020 population sits mostly outside the current district (coverage < 0.5). They remain under original lines and in the exact subdivision totals of their own year." },
+            { term: "Exact", def: "The 2024 precinct figures, and the district total of 2024." },
+            { term: "Estimated", def: "A 2016 to 2022 precinct value, which was reported on older precinct lines, and anything derived from it: precinct swings across the redraw, midterm drop-off, presidential trend, and the township and city totals of those years." },
           ]} />
         </Block>
       </Section>

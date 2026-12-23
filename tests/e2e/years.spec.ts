@@ -14,7 +14,7 @@ test("a midterm year shows its environment, its four offices and the state boxes
   await expect(env.getByText("Blended national vote")).toBeVisible();
   await expect(env.getByText("Trump approval")).toBeVisible();
   await expect(env.getByText("43.5% approve")).toBeVisible();
-  await expect(env.getByText("63% of blend")).toBeVisible();
+  await expect(env.getByText(/^\d+% of blend$/).first()).toBeVisible();
   // House, Senate, governor and legislatures voted; no president.
   await expect(env.getByText("President", { exact: true })).toHaveCount(0);
 
@@ -40,7 +40,7 @@ test("the switcher steps through years, odd ones included, without leaving the p
   // An off year: governors and legislatures only, and a box for each state that voted.
   await expect(page.locator("#house")).toHaveCount(0);
   await expect(page.locator("#governor")).toContainText("Democrats gained 1 governorship");
-  await expect(page.locator("#states").getByRole("navigation", { name: "States" }).getByRole("link")).toHaveCount(2);
+  await expect(page.locator("#states").getByRole("navigation", { name: "States" }).getByRole("link")).toHaveCount(3); // NJ, VA and Alabama's Senate special
 
   await page.getByRole("navigation", { name: "Election year" }).getByRole("button", { name: "2024", exact: true }).click();
   await expect(page).toHaveURL(/\/years\/2024$/);

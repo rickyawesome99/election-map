@@ -34,10 +34,14 @@ jobs:
       - name: Lint
         run: npm run lint
 
-      # The 2026 forecast is frozen: pages read data/forecast-final-2026/frozen/ (lib/final2026.ts),
+      # The 2026 forecast is frozen: pages read data/forecast-2026/ (lib/final2026.ts),
       # never the live model, so the model can change freely. Fail only if the frozen files changed.
       - name: Frozen 2026 forecast
         run: npm run check-final-2026
+
+      # data/standard/ is build output: fail if it was changed any way other than an accepted build.
+      - name: Standard folder matches its seal
+        run: npm run standard:check
 
       - name: Build
         run: npm run build

@@ -5,6 +5,7 @@ import { StandfirstHeader } from "@/components/StandfirstHeader";
 import { specialPastElectionHref } from "@/lib/pastElections";
 import { statewideHref } from "@/lib/statewideRaces";
 import { OFFICE_LABEL, formatSpecialDate, specialById, specialField, specialLead, specialSeatHref, specialsForSeat } from "@/lib/specialElections";
+import { shownCandidate } from "@/lib/standard/names";
 
 export const dynamicParams = true;
 
@@ -68,7 +69,7 @@ export default async function SpecialPage({ params }: Props) {
                 <tbody>
                   {field.map((c) => (
                     <tr key={`${c.name}-${c.party}`} style={{ borderBottom: "1px solid var(--app-border)" }}>
-                      <td className="py-2 pr-3" style={{ fontWeight: c.winner ? 700 : 400 }}>{c.name}{c.incumbent ? " (incumbent)" : ""}{c.winner ? " ✓" : ""}</td>
+                      <td className="py-2 pr-3" style={{ fontWeight: c.winner ? 700 : 400 }}>{shownCandidate(c.name, s.state)}{c.incumbent ? " (incumbent)" : ""}{c.winner ? " ✓" : ""}</td>
                       <td className="py-2 pr-3 font-semibold" style={{ color: PARTY_COLOR[c.party] }}>{c.label && c.party === "O" ? c.label : PARTY_NAME[c.party]}</td>
                       <td className="py-2 pr-3 text-right tabular-nums">{c.votes != null ? c.votes.toLocaleString() : "—"}</td>
                       <td className="py-2 text-right tabular-nums">{c.votes != null && total ? `${((100 * c.votes) / total).toFixed(1)}%` : "—"}</td>

@@ -1,6 +1,6 @@
 import "server-only";
 
-import { countyPresidentialData } from "@/lib/locked2026CountyData";
+import { countyPresidentialData } from "@/lib/countyPresidentialData";
 import { calculateCountyModel, COUNTY_CHECKED_TYPES, countyHouseAnchor, leanAsOf } from "@/lib/tplCompute";
 import { ABBR_TO_FIPS } from "@/lib/fips";
 

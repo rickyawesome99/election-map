@@ -11,12 +11,13 @@ import "server-only";
 // app/api/model/.
 
 import { statesData } from "@/data/statesData";
-import { districtPresidentialData } from "@/data/districtPresidentialData";
-import { countyPresidentialData } from "@/data/countyPresidentialData";
-import { countyHouseData } from "@/data/countyHouseData";
+import { districtPresidentialData } from "@/lib/districtPresidentialData";
+import { countyPresidentialData } from "@/lib/countyPresidentialData";
+import { countyHouseData } from "@/lib/countyHouseData";
 import { countyTplForState } from "@/lib/countyTpl";
 import { countyDisplayName } from "@/lib/countyName";
-import { presPastResults } from "@/data/forecastData";
+import { presPastResults } from "@/lib/raceData";
+import { shownCandidate } from "@/lib/standard/names";
 import { TPL_GLOBAL_CONSTANTS as G } from "@/data/tplModelData";
 import { stateLeanTrend, districtLeanTrend } from "@/lib/leanTrend";
 import { pastElectionHref, type PastElectionOffice } from "@/lib/pastElections";
@@ -136,7 +137,7 @@ export function toTplRace(stateAbbr: string, r: ComputedRace, presNames?: { dem?
   const office = r.raceType === "L" || r.raceType === "X" ? null : r.raceType;
   return {
     race: r.race, raceType: r.raceType, year: r.year, eligibility: r.eligibility, incumbent: r.incumbent,
-    demCandidate: dem, repCandidate: rep, demParty: r.demParty, repParty: r.repParty,
+    demCandidate: shownCandidate(dem, stateAbbr), repCandidate: shownCandidate(rep, stateAbbr), demParty: r.demParty, repParty: r.repParty,
     rawMargin: r.rawMargin, adjustedMargin: r.adjustedMargin, incumbencyPts: r.incumbencyPts, FF_pts: r.FF_pts,
     ffDetail: r.ffDetail, envPts: r.envPts, BS_pts: r.BS_pts ?? null, boundaryShift: r.boundaryShift ?? null,
     NM: r.NM, preEnv: r.NM == null ? null : r.NM + envOf(r.year), envCarry: r.imputed && r.envPts != null ? r.envPts + envOf(r.year) : 0, aggWeight: r.aggWeight, inAggregation: r.inAggregation,

@@ -16,7 +16,7 @@
  * model); --none drops both, --no-leg / --no-statewide one, --no-strips the legislature seats' terms. --same-year holds
  * one office of a year out and predicts it from that year's other rows (as scripts/statewideTplTest.ts --same-year).
  */
-import { countyPresidentialData } from "../data/countyPresidentialData";
+import { countyPresidentialData } from "../lib/countyPresidentialData";
 import { aggregateYears, calculateCountyModel, COUNTY_CHECKED_TYPES, countyHouseAnchor, leanAsOf, setCountyHouseStrips, setCountyTplRowSource } from "../lib/tplCompute";
 import { countyTplRowsBuilt, setCountyExtraOptions } from "../lib/countyLegRows";
 

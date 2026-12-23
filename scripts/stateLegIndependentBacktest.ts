@@ -12,7 +12,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { projectDistrict, independentRecord, independentAdvantage, personKey, STATE_LEG_FORECAST_CONSTANTS as C } from "@/lib/stateLegForecast";
-import { stateLegResults } from "@/data/stateLegResults";
+import { stateLegResults } from "@/lib/stateLegResults";
 import { stateLegDistricts, type Chamber } from "@/data/stateLegDistricts";
 import { getTplFit } from "@/lib/tplCompute";
 

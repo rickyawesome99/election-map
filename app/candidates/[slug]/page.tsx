@@ -25,7 +25,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   if (!page) return { title: "Candidate Not Found" };
   const { federal, leg } = page;
   const name = federal?.name ?? leg?.name ?? page.statewide!.name;
-  const canonical = `/candidates/${federal?.slug ?? leg?.slug ?? page.statewide!.slug}`;
+  const canonical = `/candidates/${page.address ?? federal?.slug ?? leg?.slug ?? page.statewide!.slug}`;
   return { title: `${name} — Candidate Profile`, alternates: { canonical } };
 }
 
@@ -38,5 +38,7 @@ export default async function CandidatePage({ params }: { params: Promise<{ slug
     if (alias) permanentRedirect(`/candidates/${alias}`);
     notFound();
   }
+  // The page's address is the person's id; the name's own slug still arrives here and moves on to it.
+  if (page.address && page.address !== slug) permanentRedirect(`/candidates/${page.address}`);
   return <CandidateProfile page={page} />;
 }

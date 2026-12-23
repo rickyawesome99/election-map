@@ -22,10 +22,15 @@ export default function DataNotes({ data }: { data: PrecinctDistrictData }) {
               <span key={e.id}>{i > 0 ? " " : ""}<b style={{ color: "var(--app-text-primary)" }}>{e.label}</b>: {e.precincts} precincts ({e.years.join(", ")}).</span>
             ))}
           </p>
+          {older.length === 0 && cur && (
+            <p className="mt-2">
+              Every year is shown on {cur.label}. The results come from {crosswalk.blocks || "the site's precinct results"}. A precinct that was drawn differently in an older year carries a ≈ mark for that year: its figure is an estimate, not a count. Turnout is votes cast in the precinct&apos;s largest race that year divided by its voting-age population in the 2020 Census.
+            </p>
+          )}
           {older.length > 0 && cur && (
             <>
               <p className="mt-2">
-                Older years are shown on {cur.label} by default. Each older precinct&apos;s votes, ballots and registration are spread over today&apos;s precincts in proportion to the 2020 population it shares with each ({crosswalk.blocks}); values built that way carry a ≈ mark. Township and city totals are never estimated.
+                Older years are shown on {cur.label} by default. Each older precinct&apos;s votes and ballots are spread over today&apos;s precincts in proportion to the 2020 population it shares with each ({crosswalk.blocks}); values built that way carry a ≈ mark. Township and city totals are never estimated.
               </p>
               {older.map((e) => {
                 const x = crosswalk.eras[e.id];

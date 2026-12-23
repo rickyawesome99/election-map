@@ -24,10 +24,11 @@ import fs from "node:fs";
 import path from "node:path";
 import { parseCsv } from "@/lib/turnout";
 import { statesData } from "@/data/statesData";
-import { districtPresidentialData } from "@/data/districtPresidentialData";
+import { districtPresidentialData } from "@/lib/districtPresidentialData";
 import { classifyEligibility } from "@/data/raceEligibility";
 import { chamberMargins2026 } from "@/lib/stateLegResults2026";
 import type { Tpl2026Inputs, Tpl2026Race } from "@/lib/tpl2026Inputs";
+import { results2026SeatRows } from "@/lib/results2026Seats";
 
 const read = (p: string) => fs.readFileSync(path.join(process.cwd(), p), "utf8");
 const num = (v: string | undefined) => Number(String(v ?? "").replace(/,/g, "")) || 0;
@@ -38,7 +39,7 @@ const appointedSenators = new Set(
     .filter((r) => r.next_election === "2026" && /\*$/.test(r.incumbent ?? ""))
     .map((r) => `${r.state_abbr}|${r.type === "Special" ? "Special" : "Regular"}`),
 );
-const rows = parseCsv(read("data-entry/results_2026_seats.csv"));
+const rows = results2026SeatRows();
 const races: Tpl2026Race[] = [];
 let asOf = "";
 for (const r of rows) {
@@ -114,7 +115,7 @@ const housePv = { raw: pct(rawD, rawR, rawT), contested: pct(cD, cR, cT), impute
 // `npm run results-2026`), party sums per county. A county the source has no row for (Le Flore
 // OK, St. Joseph IN on 2026-11-25) is simply absent and gets no 2026 row.
 //
-// House: a county's row is the sum of its district pieces, as data/countyHouseData.ts is for
+// House: a county's row is the sum of its district pieces, as lib/countyHouseData.ts is for
 // other years, but 2026 has the per-district breakdown, so only districts the state model counts
 // as a D-vs-R race ("eligible" above) are summed. A same-party final, an unopposed seat or an
 // independent in a major-party slot (AK-01: a nonpartisan runner-up, with the Democrat at 8%)

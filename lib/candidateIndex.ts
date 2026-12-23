@@ -1,4 +1,4 @@
-import { senateNoElection, senateHoldovers, governorNoElection, electionYear, presPastResults, type NoElectionEntry } from "@/data/forecastData";
+import { senateNoElection, senateHoldovers, governorNoElection, electionYear, presPastResults, type NoElectionEntry } from "@/lib/raceData";
 import { forecastsFor, type ForecastedRace } from "@/lib/final2026";
 import { popVoteData } from "@/data/popVoteData";
 import { outsideRunnerUpOf } from "@/data/outsideRunnerUps";
@@ -34,6 +34,8 @@ export type CandidateHistoryEntry = {
 export type CandidatePage = {
   name: string;
   slug: string;
+  /** The name the photo registry files the person under, where the page prints another (their standard name). */
+  photoName?: string;
   party: "D" | "R" | "I";
   tab: "house" | "senate" | "governor" | "president";
   state: string;

@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { statesData } from "@/data/statesData";
-import { OFFICE_LABELS, WAR_BAD, WAR_GOOD, candidateSlug, districtHref, fmt1, marginColor, stateHref } from "./format";
+import { OFFICE_LABELS, WAR_BAD, WAR_GOOD, candidateAddressSlug, districtHref, fmt1, marginColor, stateHref } from "./format";
 import type { LegWarSlim, WarSlim } from "./types";
 import { WarChip } from "./ui";
 
@@ -90,7 +90,7 @@ export function WarRaceBreakdown({ row, opp, ownPage = false }: { row: WarSlim |
           How {row.candidate}&rsquo;s {row.year} WAR is built
         </div>
         <div className="flex flex-wrap gap-x-4 gap-y-1 text-xs" style={{ color: "var(--app-text-muted)" }}>
-          {!ownPage && !leg && <Link href={`/candidates/${candidateSlug(row.candidate, row.state)}`} prefetch={false} className="hover:underline">Candidate page &rsaquo;</Link>}
+          {!ownPage && !leg && <Link href={`/candidates/${candidateAddressSlug(row.candidate, row.state)}`} prefetch={false} className="hover:underline">Candidate page &rsaquo;</Link>}
           {fed?.pastHref && <Link href={fed.pastHref} prefetch={false} className="hover:underline">{row.year} {OFFICE_LABELS[fed.office]} results &rsaquo;</Link>}
           <Link href={placeHref} prefetch={false} className="hover:underline">{leg ? `${place} ›` : <>{row.office === "H" ? place : row.state} TPL &rsaquo;</>}</Link>
         </div>

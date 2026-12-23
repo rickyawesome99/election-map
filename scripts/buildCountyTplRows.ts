@@ -10,7 +10,7 @@
 
 import fs from "node:fs";
 import path from "node:path";
-import { countyPresidentialData } from "@/data/countyPresidentialData";
+import { countyPresidentialData } from "@/lib/countyPresidentialData";
 import { countyTplRowsBuilt } from "@/lib/countyLegRows";
 import type { CountyTplRowData, CountyTplRowsFile } from "@/lib/countyTplRows";
 

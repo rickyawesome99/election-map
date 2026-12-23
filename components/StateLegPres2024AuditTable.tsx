@@ -2,10 +2,10 @@
 
 import { useMemo, useState } from "react";
 import { statesData } from "@/data/statesData";
-import { stateLegPres2024, type StateLegPres2024 } from "@/data/stateLegPres2024";
+import type { StateLegPres2024ChamberSum } from "@/lib/stateLegPres2024Types";
 import type { Chamber } from "@/data/stateLegDistricts";
 import { UNICAMERAL_STATES } from "@/lib/unicameral";
-import { presPastResults } from "@/data/forecastData";
+import type { PresResult } from "@/data/forecastData";
 import { fmtMargin, marginColor } from "@/lib/colorScale";
 
 type Row = {
@@ -30,43 +30,20 @@ type Row = {
 
 const CHAMBER_LABEL: Record<Chamber, string> = { house: "House", senate: "Senate" };
 
-function aggregateChamber(districts: Record<string, StateLegPres2024> | undefined) {
-  if (!districts) return null;
-  const values = Object.values(districts);
-  if (values.length === 0) return null;
-  let demVotes = 0;
-  let repVotes = 0;
-  let totalVotes = 0;
-  let counted = 0;
-  for (const d of values) {
-    if (d.demVotes == null || d.repVotes == null || d.totalVotes == null) continue;
-    demVotes += d.demVotes;
-    repVotes += d.repVotes;
-    totalVotes += d.totalVotes;
-    counted += 1;
-  }
-  if (counted === 0) return null;
-  const demPct = (demVotes / totalVotes) * 100;
-  const repPct = (repVotes / totalVotes) * 100;
-  return {
-    districtCount: values.length,
-    demVotes,
-    repVotes,
-    totalVotes,
-    margin: repPct - demPct,
-  };
-}
+type ChamberSums = Record<string, Partial<Record<Chamber, StateLegPres2024ChamberSum>>>;
 
-function buildRows(): Row[] {
+/** `official`: each state's certified 2024 presidential result; `sums`: each chamber's districts added together.
+ *  Both are handed in by the page (read on the server). */
+function buildRows(officialByState: Record<string, PresResult | undefined>, sums: ChamberSums): Row[] {
   const rows: Row[] = [];
   for (const state of statesData) {
     if (state.abbr === "DC") continue;
     const isUnicameral = UNICAMERAL_STATES.has(state.abbr);
     const chambers: Chamber[] = isUnicameral ? ["senate"] : ["house", "senate"];
-    const official = presPastResults[state.abbr]?.find((r) => r.year === 2024);
+    const official = officialByState[state.abbr];
 
     for (const chamber of chambers) {
-      const agg = aggregateChamber(stateLegPres2024[state.abbr]?.[chamber]);
+      const agg = sums[state.abbr]?.[chamber] ?? null;
       const offDemVotes = official?.demVotes ?? null;
       const offRepVotes = official?.repVotes ?? null;
       const offTotalVotes = official?.totalVotes ?? null;
@@ -125,8 +102,8 @@ function diffColor(v: number | null, warnAt: number, badAt: number): string {
   return "var(--app-text-primary)";
 }
 
-export default function StateLegPres2024AuditTable() {
-  const allRows = useMemo(() => buildRows(), []);
+export default function StateLegPres2024AuditTable({ official, sums }: { official: Record<string, PresResult | undefined>; sums: ChamberSums }) {
+  const allRows = useMemo(() => buildRows(official, sums), [official, sums]);
   const [sortKey, setSortKey] = useState<SortKey>("marginDiff");
   const [sortDir, setSortDir] = useState<1 | -1>(-1);
   const [onlyGaps, setOnlyGaps] = useState(false);

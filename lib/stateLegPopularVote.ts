@@ -1,10 +1,10 @@
 import "server-only";
 
 import { electionYear } from "@/data/forecastData";
-import { type StateLegDistrictResult } from "@/data/stateLegResults";
-import { stateLegResults } from "@/lib/locked2026StateLegResults";
-import { stateLegPresByEra } from "@/data/stateLegPresByEra";
-import { stateLegPres2024 } from "@/data/stateLegPres2024";
+import { type StateLegDistrictResult } from "@/lib/stateLegResultTypes";
+import { stateLegResults } from "@/lib/stateLegResults";
+import { stateLegPresByEra } from "@/lib/stateLegPresByEra";
+import { stateLegPres2024 } from "@/lib/stateLegPres2024";
 import { stateLegHistoricalMaps } from "@/data/stateLegHistoricalMaps";
 import { stateLegDistricts, type Chamber, type StateLegDistrict } from "@/data/stateLegDistricts";
 import { stateLegCalendar } from "@/data/stateLegCalendar";

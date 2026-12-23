@@ -57,7 +57,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
    "2": {
     "candidates": [
      {
-      "name": "Kenny Karl Skaflestad",
+      "name": "Kenny Skaflestad",
       "party": "R"
      },
      {
@@ -172,7 +172,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Charles Kopp",
+      "name": "Chuck Kopp",
       "party": "R"
      }
     ]
@@ -497,7 +497,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Glenn Prax",
+      "name": "Mike Prax",
       "party": "R"
      },
      {
@@ -658,7 +658,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Catherine Giessel",
+      "name": "Cathy Giessel",
       "party": "R"
      },
      {
@@ -689,7 +689,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Loki Tobin",
+      "name": "Löki Tobin",
       "party": "D"
      }
     ]
@@ -1098,7 +1098,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "B. Craig Lipscomb",
+      "name": "Craig Lipscomb",
       "party": "R"
      }
     ]
@@ -1509,7 +1509,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Christopher J. England",
+      "name": "Chris England",
       "party": "D"
      },
      {
@@ -1522,7 +1522,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Artis J. McCampbell",
+      "name": "Artis McCampbell",
       "party": "D"
      }
     ]
@@ -1574,7 +1574,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Patrice McClammy",
+      "name": "Penni McClammy",
       "party": "D"
      }
     ]
@@ -1777,7 +1777,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Adline C. Clarke",
+      "name": "Adline Clarke",
       "party": "D"
      }
     ]
@@ -1786,7 +1786,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Napoleon Bracy Jr.",
+      "name": "Napoleon Bracy",
       "party": "D"
      }
     ]
@@ -2042,7 +2042,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "J.T. Waggoner",
+      "name": "J. T. Waggoner",
       "party": "R"
      }
     ]
@@ -2113,7 +2113,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Robert Stewart",
+      "name": "Rob Stewart",
       "party": "D"
      },
      {
@@ -2188,7 +2188,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Clyde Chambliss Jr.",
+      "name": "Clyde Chambliss",
       "party": "R"
      }
     ]
@@ -2381,7 +2381,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
    "14": {
     "candidates": [
      {
-      "name": "Timothy Heron Jr.",
+      "name": "Timothy Heron",
       "party": "D"
      },
      {
@@ -2443,7 +2443,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Steven Unger",
+      "name": "Steve Unger",
       "party": "R"
      }
     ]
@@ -2612,7 +2612,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "party": "D"
      },
      {
-      "name": "Robert Thorne Jr.",
+      "name": "Robert Thorne",
       "party": "R"
      }
     ]
@@ -3057,7 +3057,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Joy C. Springer",
+      "name": "Joy Springer",
       "party": "D"
      },
      {
@@ -3343,7 +3343,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Ronald Caldwell",
+      "name": "Ron Caldwell",
       "party": "R"
      }
     ]
@@ -3458,7 +3458,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Joshua Bryant",
+      "name": "Josh Bryant",
       "party": "R"
      }
     ]
@@ -3579,7 +3579,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Aaron Marquez",
+      "name": "Aaron Márquez",
       "party": "D"
      }
     ],
@@ -3617,7 +3617,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Walter Blackman",
+      "name": "Walt Blackman",
       "party": "R"
      },
      {
@@ -3645,7 +3645,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "party": "D"
      },
      {
-      "name": "Donald Hawker",
+      "name": "Don Hawker",
       "party": "R"
      }
     ],
@@ -3818,7 +3818,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "party": "D"
      },
      {
-      "name": "Hollace Lyon",
+      "name": "Holly Lyon",
       "party": "D"
      },
      {
@@ -3842,7 +3842,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Christopher Mathis",
+      "name": "Chris Mathis",
       "party": "D"
      },
      {
@@ -3933,7 +3933,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Michele Pena",
+      "name": "Michele Peña",
       "party": "R"
      },
      {
@@ -4216,7 +4216,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "David Farnsworth",
+      "name": "Dave Farnsworth",
       "party": "R"
      },
      {
@@ -4230,7 +4230,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Catherine H. Miranda",
+      "name": "Catherine Miranda",
       "party": "D"
      },
      {
@@ -4242,7 +4242,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
    "12": {
     "candidates": [
      {
-      "name": "Patricia Contreras",
+      "name": "Patty Contreras",
       "party": "D"
      },
      {
@@ -4347,7 +4347,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
    "20": {
     "candidates": [
      {
-      "name": "Alma Hernandez",
+      "name": "Alma Hernández",
       "party": "D"
      }
     ]
@@ -4760,7 +4760,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "party": "D"
      },
      {
-      "name": "David G. Johnson",
+      "name": "David Johnson",
       "party": "R"
      }
     ]
@@ -4972,7 +4972,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "party": "D"
      },
      {
-      "name": "Rickey Hayes II",
+      "name": "Rickey Hayes",
       "party": "R"
      }
     ]
@@ -5149,7 +5149,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Mark Gonzalez",
+      "name": "Mark González",
       "party": "D"
      },
      {
@@ -5254,11 +5254,11 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Jose Solache",
+      "name": "José Solache",
       "party": "D"
      },
      {
-      "name": "Paul Irving Jones",
+      "name": "Paul Jones",
       "party": "R"
      }
     ]
@@ -5285,7 +5285,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "party": "D"
      },
      {
-      "name": "Raul Ortiz Jr.",
+      "name": "Raul Ortiz",
       "party": "R"
      }
     ]
@@ -5297,7 +5297,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "party": "D"
      },
      {
-      "name": "Lydia A. Gutiérrez",
+      "name": "Lydia Gutiérrez",
       "party": "R"
      }
     ]
@@ -5458,7 +5458,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Christopher Ward",
+      "name": "Chris Ward",
       "party": "D"
      },
      {
@@ -5564,7 +5564,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "party": "R"
      },
      {
-      "name": "William Brown Jr.",
+      "name": "William Brown",
       "party": "O",
       "partyLabel": "Libertarian Party"
      }
@@ -6048,7 +6048,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Kenneth DeGraaf",
+      "name": "Ken DeGraaf",
       "party": "R"
      }
     ]
@@ -6205,7 +6205,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Lorena Garcia",
+      "name": "Lorena García",
       "party": "D"
      }
     ]
@@ -6313,7 +6313,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Robert Marshall",
+      "name": "Bob Marshall",
       "party": "D"
      },
      {
@@ -6330,7 +6330,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Anthony Hartsook",
+      "name": "Tony Hartsook",
       "party": "R"
      },
      {
@@ -6458,7 +6458,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Andrew Boesenecker",
+      "name": "Andy Boesenecker",
       "party": "D"
      },
      {
@@ -6575,7 +6575,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Matthew Martinez",
+      "name": "Matt Martinez",
       "party": "D"
      },
      {
@@ -6615,7 +6615,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Lori Sander",
+      "name": "Lori Garcia Sander",
       "party": "R"
      }
     ]
@@ -6697,7 +6697,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Thomas Exum Sr.",
+      "name": "Thomas Exum",
       "party": "D"
      },
      {
@@ -6764,7 +6764,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "special": true
      },
      {
-      "name": "Frederick Alfred Jr.",
+      "name": "Frederick Alfred",
       "party": "R",
       "special": true
      }
@@ -6914,7 +6914,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Rodney Pelton",
+      "name": "Rod Pelton",
       "party": "R"
      },
      {
@@ -6937,7 +6937,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Matthew Ritter",
+      "name": "Matt Ritter",
       "party": "D"
      }
     ]
@@ -6968,7 +6968,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Julio Concepcion",
+      "name": "Julio Concepción",
       "party": "D"
      }
     ]
@@ -6985,7 +6985,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "James B. Sánchez",
+      "name": "Jimmy Sánchez",
       "party": "D"
      },
      {
@@ -6998,7 +6998,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Joshua Malik Hall",
+      "name": "Joshua Hall",
       "party": "D"
      },
      {
@@ -7156,7 +7156,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Melissa E. Osborne",
+      "name": "Melissa Osborne",
       "party": "D"
      }
     ]
@@ -7308,7 +7308,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Iris Sanchez",
+      "name": "Iris Sánchez",
       "party": "D"
      },
      {
@@ -7321,7 +7321,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "David DeFronzo",
+      "name": "Dave DeFronzo",
       "party": "D"
      },
      {
@@ -7330,7 +7330,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "David DeFronzo",
+      "name": "Dave DeFronzo",
       "party": "D",
       "partyLabel": "Democratic Party, Working Families Party"
      }
@@ -8051,12 +8051,12 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "William Buckbee",
+      "name": "Billy Buckbee",
       "party": "R"
      },
      {
       "incumbent": true,
-      "name": "William Buckbee",
+      "name": "Billy Buckbee",
       "party": "R",
       "partyLabel": "Republican Party, Independent Party of Connecticut"
      }
@@ -8102,12 +8102,12 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
    "71": {
     "candidates": [
      {
-      "name": "Stephen Ferrucci III",
+      "name": "Stephen Ferrucci",
       "party": "D"
      },
      {
       "incumbent": true,
-      "name": "William Pizzuto",
+      "name": "Bill Pizzuto",
       "party": "R"
      }
     ]
@@ -8131,16 +8131,16 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Ronald Napoli Jr.",
+      "name": "Ron Napoli",
       "party": "D"
      },
      {
-      "name": "Terence Lott Sr.",
+      "name": "Terence Lott",
       "party": "R"
      },
      {
       "incumbent": true,
-      "name": "Ronald Napoli Jr.",
+      "name": "Ron Napoli",
       "party": "D",
       "partyLabel": "Democratic Party, Working Families Party, Independent Party of Connecticut"
      }
@@ -8154,7 +8154,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "party": "D"
      },
      {
-      "name": "Ollie Gray III",
+      "name": "Ollie Gray",
       "party": "R"
      },
      {
@@ -8164,7 +8164,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "partyLabel": "Democratic Party, Working Families Party"
      },
      {
-      "name": "Domenic Davino Jr.",
+      "name": "Domenic Davino",
       "party": "O",
       "partyLabel": "Independent",
       "writeIn": true
@@ -8200,7 +8200,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
    "77": {
     "candidates": [
      {
-      "name": "DeWayne Wynn Jr.",
+      "name": "DeWayne Wynn",
       "party": "D"
      },
      {
@@ -8209,7 +8209,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "party": "R"
      },
      {
-      "name": "DeWayne Wynn Jr.",
+      "name": "DeWayne Wynn",
       "party": "D",
       "partyLabel": "Democratic Party, Working Families Party"
      }
@@ -8269,7 +8269,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Christopher Poulos",
+      "name": "Chris Poulos",
       "party": "D"
      },
      {
@@ -8278,7 +8278,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Christopher Poulos",
+      "name": "Chris Poulos",
       "party": "D",
       "partyLabel": "Democratic Party, Independent Party of Connecticut"
      }
@@ -8353,7 +8353,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Dave Yaccarino Sr.",
+      "name": "Dave Yaccarino",
       "party": "R"
      },
      {
@@ -8367,7 +8367,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Joshua Elliott",
+      "name": "Josh Elliott",
       "party": "D"
      },
      {
@@ -8376,7 +8376,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Joshua Elliott",
+      "name": "Josh Elliott",
       "party": "D",
       "partyLabel": "Democratic Party, Working Families Party"
      }
@@ -8470,7 +8470,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Roland J. Lemar",
+      "name": "Roland Lemar",
       "party": "D"
      }
     ]
@@ -8514,12 +8514,12 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Joseph Zullo",
+      "name": "Joe Zullo",
       "party": "R"
      },
      {
       "incumbent": true,
-      "name": "Joseph Zullo",
+      "name": "Joe Zullo",
       "party": "R",
       "partyLabel": "Republican Party, Independent Party of Connecticut"
      },
@@ -8534,7 +8534,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Kai Juanna Belton",
+      "name": "Kai Belton",
       "party": "D"
      },
      {
@@ -8813,7 +8813,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "William Heffernan III",
+      "name": "Bill Heffernan",
       "party": "D"
      },
      {
@@ -8844,7 +8844,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "party": "D"
      },
      {
-      "name": "Raymond Collins III",
+      "name": "Raymond Collins",
       "party": "R"
      },
      {
@@ -8949,12 +8949,12 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "David Rutigliano",
+      "name": "Dave Rutigliano",
       "party": "R"
      },
      {
       "incumbent": true,
-      "name": "David Rutigliano",
+      "name": "Dave Rutigliano",
       "party": "R",
       "partyLabel": "Republican Party, Independent Party of Connecticut"
      }
@@ -8997,7 +8997,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Fred Gee Jr.",
+      "name": "Fred Gee",
       "party": "D"
      }
     ]
@@ -9030,7 +9030,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Steven Stafstrom",
+      "name": "Steve Stafstrom",
       "party": "D"
      }
     ]
@@ -9085,7 +9085,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Cristin Vahey",
+      "name": "Cristin McCarthy Vahey",
       "party": "D"
      },
      {
@@ -9094,7 +9094,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Cristin Vahey",
+      "name": "Cristin McCarthy Vahey",
       "party": "D",
       "partyLabel": "Democratic Party, Working Families Party"
      },
@@ -9188,7 +9188,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Kenneth Gucker",
+      "name": "Ken Gucker",
       "party": "D"
      },
      {
@@ -9197,7 +9197,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Kenneth Gucker",
+      "name": "Ken Gucker",
       "party": "D",
       "partyLabel": "Democratic Party, Working Families Party, Independent Party of Connecticut"
      }
@@ -9500,7 +9500,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
    "7": {
     "candidates": [
      {
-      "name": "David William Kiner",
+      "name": "David Kiner",
       "party": "D"
      },
      {
@@ -9515,7 +9515,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "partyLabel": "Republican Party, Independent Party of Connecticut"
      },
      {
-      "name": "David William Kiner",
+      "name": "David Kiner",
       "party": "D",
       "partyLabel": "Democratic Party, Working Families Party"
      }
@@ -9544,16 +9544,16 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Matthew L. Lesser",
+      "name": "Matt Lesser",
       "party": "D"
      },
      {
-      "name": "Grant W. Polomsky",
+      "name": "Grant Polomsky",
       "party": "R"
      },
      {
       "incumbent": true,
-      "name": "Matthew L. Lesser",
+      "name": "Matt Lesser",
       "party": "D",
       "partyLabel": "Democratic Party, Working Families Party"
      },
@@ -9675,12 +9675,12 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Robert C. Sampson",
+      "name": "Rob Sampson",
       "party": "R"
      },
      {
       "incumbent": true,
-      "name": "Robert C. Sampson",
+      "name": "Rob Sampson",
       "party": "R",
       "partyLabel": "Republican Party, Independent Party of Connecticut"
      }
@@ -9733,7 +9733,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Catherine Osten",
+      "name": "Cathy Osten",
       "party": "D"
      },
      {
@@ -9742,7 +9742,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Catherine Osten",
+      "name": "Cathy Osten",
       "party": "D",
       "partyLabel": "Democratic Party, Working Families Party, Independent Party of Connecticut"
      }
@@ -9881,7 +9881,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Patricia Miller",
+      "name": "Pat Miller",
       "party": "D"
      }
     ]
@@ -9930,12 +9930,12 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Stephen Harding, Jr.",
+      "name": "Stephen Harding",
       "party": "R"
      },
      {
       "incumbent": true,
-      "name": "Stephen Harding, Jr.",
+      "name": "Stephen Harding",
       "party": "R",
       "partyLabel": "Republican Party, Independent Party of Connecticut"
      }
@@ -9994,12 +9994,12 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Paul Cicarella, Jr.",
+      "name": "Paul Cicarella",
       "party": "R"
      },
      {
       "incumbent": true,
-      "name": "Paul Cicarella, Jr.",
+      "name": "Paul Cicarella",
       "party": "R",
       "partyLabel": "Republican Party, Independent Party of Connecticut"
      },
@@ -10185,7 +10185,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Jeffrey Spiegelman",
+      "name": "Jeff Spiegelman",
       "party": "R"
      }
     ]
@@ -10268,7 +10268,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Kimberly Williams",
+      "name": "Kim Williams",
       "party": "D"
      },
      {
@@ -10307,7 +10307,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Michael Smith",
+      "name": "Mike Smith",
       "party": "R"
      }
     ]
@@ -10324,7 +10324,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Edward S. Osienski",
+      "name": "Ed Osienski",
       "party": "D"
      },
      {
@@ -10376,7 +10376,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "William Bush",
+      "name": "Bill Bush",
       "party": "D"
      }
     ]
@@ -10407,7 +10407,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Kerri Evelyn Harris",
+      "name": "Kerri Harris",
       "party": "D"
      }
     ]
@@ -10432,7 +10432,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Lyndon Dean Yearick",
+      "name": "Lyndon Yearick",
       "party": "R"
      }
     ]
@@ -10490,7 +10490,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Daniel Short",
+      "name": "Danny Short",
       "party": "R"
      }
     ]
@@ -10499,7 +10499,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Timothy Dukes",
+      "name": "Tim Dukes",
       "party": "R"
      }
     ]
@@ -10706,7 +10706,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "T. Patterson Maney",
+      "name": "Patterson Maney",
       "party": "R"
      }
     ]
@@ -10741,7 +10741,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      {
       "canceledGeneral": true,
       "incumbent": true,
-      "name": "Jason Shoaf*",
+      "name": "Jason Shoaf",
       "party": "R"
      }
     ]
@@ -10751,7 +10751,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      {
       "canceledGeneral": true,
       "incumbent": true,
-      "name": "Gallop Franklin*",
+      "name": "Gallop Franklin",
       "party": "D"
      }
     ]
@@ -10792,7 +10792,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      {
       "canceledGeneral": true,
       "incumbent": true,
-      "name": "Sam Garrison*",
+      "name": "Sam Garrison",
       "party": "R"
      }
     ]
@@ -10828,7 +10828,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      {
       "canceledGeneral": true,
       "incumbent": true,
-      "name": "Kimberly Daniels",
+      "name": "Kim Daniels",
       "party": "D"
      },
      {
@@ -10863,7 +10863,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      {
       "canceledGeneral": true,
       "incumbent": true,
-      "name": "Kiyan Michael*",
+      "name": "Kiyan Michael",
       "party": "R"
      }
     ]
@@ -11119,7 +11119,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Robert Brackett",
+      "name": "Robbie Brackett",
       "party": "R"
      }
     ]
@@ -11157,7 +11157,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "party": "D"
      },
      {
-      "name": "Robert Allen Prater",
+      "name": "Robert Prater",
       "party": "R"
      }
     ]
@@ -11205,7 +11205,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      {
       "canceledGeneral": true,
       "incumbent": true,
-      "name": "Bruce Antone*",
+      "name": "Bruce Antone",
       "party": "D"
      }
     ]
@@ -11239,7 +11239,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      {
       "canceledGeneral": true,
       "incumbent": true,
-      "name": "Jennifer Harris*",
+      "name": "Jennifer Harris",
       "party": "D"
      }
     ]
@@ -11437,7 +11437,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Kimberly Berfield",
+      "name": "Kim Berfield",
       "party": "R"
      }
     ]
@@ -11591,7 +11591,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
    "70": {
     "candidates": [
      {
-      "name": "Luther Keith Wilkins",
+      "name": "Luther Wilkins",
       "party": "D"
      },
      {
@@ -11712,7 +11712,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      {
       "canceledGeneral": true,
       "incumbent": true,
-      "name": "Mike Giallombardo*",
+      "name": "Mike Giallombardo",
       "party": "R"
      }
     ]
@@ -11931,7 +11931,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      {
       "canceledGeneral": true,
       "incumbent": true,
-      "name": "Christine Hunschofsky*",
+      "name": "Christine Hunschofsky",
       "party": "D"
      }
     ]
@@ -11941,7 +11941,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      {
       "canceledGeneral": true,
       "incumbent": true,
-      "name": "Dan Daley*",
+      "name": "Dan Daley",
       "party": "D"
      }
     ]
@@ -11951,7 +11951,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      {
       "canceledGeneral": true,
       "incumbent": true,
-      "name": "Lisa Dunkley*",
+      "name": "Lisa Dunkley",
       "party": "D"
      }
     ]
@@ -11976,7 +11976,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      {
       "canceledGeneral": true,
       "incumbent": true,
-      "name": "Daryl Campbell*",
+      "name": "Daryl Campbell",
       "party": "D"
      }
     ]
@@ -12036,7 +12036,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      {
       "canceledGeneral": true,
       "incumbent": true,
-      "name": "Felicia Simone Robinson*",
+      "name": "Felicia Robinson",
       "party": "D"
      }
     ]
@@ -12046,7 +12046,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      {
       "canceledGeneral": true,
       "incumbent": true,
-      "name": "Marie Woodson*",
+      "name": "Marie Woodson",
       "party": "D"
      }
     ]
@@ -12069,7 +12069,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      {
       "canceledGeneral": true,
       "incumbent": true,
-      "name": "Wallace Aristide*",
+      "name": "Wallace Aristide",
       "party": "D"
      }
     ]
@@ -12090,7 +12090,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "canceledGeneral": true,
-      "name": "James Bush III",
+      "name": "James Bush",
       "party": "D"
      },
      {
@@ -12115,7 +12115,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      {
       "canceledGeneral": true,
       "incumbent": true,
-      "name": "Tom Fabricio*",
+      "name": "Tom Fabricio",
       "party": "R"
      }
     ]
@@ -12125,7 +12125,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      {
       "canceledGeneral": true,
       "incumbent": true,
-      "name": "David Borrero*",
+      "name": "David Borrero",
       "party": "R"
      }
     ]
@@ -12135,7 +12135,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      {
       "canceledGeneral": true,
       "incumbent": true,
-      "name": "Alex Rizo*",
+      "name": "Alex Rizo",
       "party": "R"
      }
     ]
@@ -12163,7 +12163,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      {
       "canceledGeneral": true,
       "incumbent": true,
-      "name": "Demi Busatta Cabrera*",
+      "name": "Demi Busatta Cabrera",
       "party": "R"
      }
     ]
@@ -12237,7 +12237,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      {
       "canceledGeneral": true,
       "incumbent": true,
-      "name": "Jim Mooney*",
+      "name": "Jim Mooney",
       "party": "R"
      }
     ]
@@ -12262,7 +12262,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      {
       "canceledGeneral": true,
       "incumbent": true,
-      "name": "Clay Yarborough*",
+      "name": "Clay Yarborough",
       "party": "R"
      }
     ]
@@ -12586,7 +12586,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
    "4": {
     "candidates": [
      {
-      "name": "Quentin Postell Jr.",
+      "name": "Quentin Postell",
       "party": "D"
      },
      {
@@ -12698,7 +12698,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
    "13": {
     "candidates": [
      {
-      "name": "Vincent Mendes III",
+      "name": "Vincent Mendes",
       "party": "D"
      },
      {
@@ -12750,7 +12750,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
    "17": {
     "candidates": [
      {
-      "name": "Ke’Andra Foggie",
+      "name": "Ke'Andra Foggie",
       "party": "D"
      },
      {
@@ -12802,7 +12802,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
    "21": {
     "candidates": [
      {
-      "name": "Anthony Aragues Jr.",
+      "name": "Anthony Aragues",
       "party": "D"
      },
      {
@@ -12815,7 +12815,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
    "22": {
     "candidates": [
      {
-      "name": "James Shade",
+      "name": "JL Shade",
       "party": "D"
      },
      {
@@ -12880,7 +12880,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
    "27": {
     "candidates": [
      {
-      "name": "Joseph Kirkland IV",
+      "name": "Joseph Kirkland",
       "party": "D"
      },
      {
@@ -13153,7 +13153,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Charles Martin Jr.",
+      "name": "Chuck Martin",
       "party": "R"
      }
     ]
@@ -13403,7 +13403,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Justin Howard",
+      "name": "Jutt Howard",
       "party": "R"
      }
     ]
@@ -13434,7 +13434,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Robert Flournoy Jr.",
+      "name": "Robert Flournoy",
       "party": "D"
      }
     ]
@@ -13443,7 +13443,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Eric Bell II",
+      "name": "Eric Bell",
       "party": "D"
      }
     ]
@@ -13658,7 +13658,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Dar'shun Kendrick",
+      "name": "Dar'Shun Kendrick",
       "party": "D"
      },
      {
@@ -13792,7 +13792,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Samuel Park",
+      "name": "Sam Park",
       "party": "D"
      },
      {
@@ -13964,7 +13964,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "party": "D"
      },
      {
-      "name": "Mack Guest IV",
+      "name": "Mack Guest",
       "party": "R"
      }
     ]
@@ -14193,7 +14193,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "party": "D"
      },
      {
-      "name": "Edward Kvietkus Jr.",
+      "name": "Edward Kvietkus",
       "party": "R"
      }
     ]
@@ -14285,7 +14285,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Noel Williams Jr.",
+      "name": "Noel Williams",
       "party": "R"
      }
     ]
@@ -14416,7 +14416,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Jon G. Burns",
+      "name": "Jon Burns",
       "party": "R"
      }
     ]
@@ -14476,7 +14476,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
    "165": {
     "candidates": [
      {
-      "name": "MiQuan A. Green",
+      "name": "MiQuan Green",
       "party": "D"
      }
     ]
@@ -14497,7 +14497,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
    "167": {
     "candidates": [
      {
-      "name": "Nathaniel Hicks Jr.",
+      "name": "Nathaniel Hicks",
       "party": "D"
      },
      {
@@ -14551,7 +14551,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Charles Cannon",
+      "name": "Chas Cannon",
       "party": "R"
      }
     ]
@@ -14917,7 +14917,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Ricky Williams",
+      "name": "Rick Williams",
       "party": "R"
      }
     ]
@@ -14926,7 +14926,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "David Lucas Sr.",
+      "name": "David Lucas",
       "party": "D"
      },
      {
@@ -15065,7 +15065,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Rashaun Kemp",
+      "name": "RaShaun Kemp",
       "party": "D"
      },
      {
@@ -15082,7 +15082,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "party": "D"
      },
      {
-      "name": "John Franklin Guest, Jr.",
+      "name": "John Franklin Guest",
       "party": "R"
      }
     ]
@@ -15310,7 +15310,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Susan Lee Loy",
+      "name": "Sue Lee Loy",
       "party": "D"
      },
      {
@@ -15350,7 +15350,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Jeanne Kapela",
+      "name": "Jeanné Kapela",
       "party": "D"
      },
      {
@@ -15583,7 +15583,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      {
       "canceledGeneral": true,
       "incumbent": true,
-      "name": "Andrew Takuya Garrett",
+      "name": "Andrew Garrett",
       "party": "D"
      }
     ]
@@ -15715,7 +15715,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
    "32": {
     "candidates": [
      {
-      "name": "Micah Pookela Kim Aiu",
+      "name": "Micah Pookela Aiu",
       "party": "D"
      },
      {
@@ -15743,7 +15743,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "party": "D"
      },
      {
-      "name": "Gaius Dupio II",
+      "name": "Gaius Dupio",
       "party": "R"
      }
     ]
@@ -15951,7 +15951,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Michael Lee",
+      "name": "Mike Lee",
       "party": "D"
      },
      {
@@ -16012,7 +16012,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      {
       "canceledGeneral": true,
       "incumbent": true,
-      "name": "Ronald Kouchi",
+      "name": "Ron Kouchi",
       "party": "D"
      }
     ]
@@ -16035,7 +16035,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      {
       "canceledGeneral": true,
       "incumbent": true,
-      "name": "Les Ihara Jr.",
+      "name": "Les Ihara",
       "party": "D"
      },
      {
@@ -16213,7 +16213,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Robert Henderson",
+      "name": "Bob Henderson",
       "party": "R"
      }
     ]
@@ -16820,7 +16820,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Joshua Meggers",
+      "name": "Josh Meggers",
       "party": "R"
      }
     ]
@@ -16918,7 +16918,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Jerome Amos Jr.",
+      "name": "Jerome Amos",
       "party": "D"
      }
     ]
@@ -16970,7 +16970,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Steven Bradley",
+      "name": "Steve Bradley",
       "party": "R"
      }
     ]
@@ -17130,7 +17130,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Daniel Gosa",
+      "name": "Dan Gosa",
       "party": "D"
      },
      {
@@ -17173,7 +17173,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Thomas Gerhold",
+      "name": "Tom Gerhold",
       "party": "R"
      }
     ]
@@ -17191,7 +17191,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "David Jacoby",
+      "name": "Dave Jacoby",
       "party": "D"
      }
     ]
@@ -17351,7 +17351,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Matthew Rinker",
+      "name": "Matt Rinker",
       "party": "R"
      }
     ]
@@ -17392,7 +17392,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "K. Lynn Evans",
+      "name": "Lynn Evans",
       "party": "R"
      }
     ]
@@ -17978,7 +17978,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
    "13": {
     "candidates": [
      {
-      "name": "Clifford Hohman",
+      "name": "Cliff Hohman",
       "party": "D",
       "post": "A"
      },
@@ -18070,7 +18070,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Annie Haws",
+      "name": "Annie Henderson Haws",
       "party": "D",
       "post": "B"
      },
@@ -18086,7 +18086,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "John L. Gannon",
+      "name": "John Gannon",
       "party": "D",
       "post": "A"
      },
@@ -18351,7 +18351,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Douglas T. Pickett",
+      "name": "Doug Pickett",
       "party": "R",
       "post": "A"
      },
@@ -18373,7 +18373,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Richard Cheatum",
+      "name": "Rick Cheatum",
       "party": "R",
       "post": "A"
      },
@@ -18400,7 +18400,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Dustin W. Manwaring",
+      "name": "Dustin Manwaring",
       "party": "R",
       "post": "A"
      },
@@ -18735,7 +18735,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "C. Scott Grow",
+      "name": "Scott Grow",
       "party": "R"
      },
      {
@@ -18867,7 +18867,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
    "25": {
     "candidates": [
      {
-      "name": "W. Lane Startin",
+      "name": "Lane Startin",
       "party": "D"
      },
      {
@@ -18980,7 +18980,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "David Lent",
+      "name": "Dave Lent",
       "party": "R"
      }
     ]
@@ -19019,7 +19019,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Aaron Ortiz",
+      "name": "Aarón Ortíz",
       "party": "D"
      }
     ]
@@ -19028,7 +19028,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Elizabeth Hernandez",
+      "name": "Lisa Hernandez",
       "party": "D"
      },
      {
@@ -19077,7 +19077,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Emanuel Welch",
+      "name": "Chris Welch",
       "party": "D"
      }
     ]
@@ -19112,7 +19112,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Ann M. Williams",
+      "name": "Ann Williams",
       "party": "D"
      }
     ]
@@ -19172,7 +19172,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Jennifer Gong-Gershowitz",
+      "name": "Jen Gong-Gershowitz",
       "party": "D"
      },
      {
@@ -19202,7 +19202,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "party": "D"
      },
      {
-      "name": "John Zimmers",
+      "name": "JZ Zimmers",
       "party": "R"
      }
     ]
@@ -19242,7 +19242,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Edgar Gonzalez Jr.",
+      "name": "Edgar González",
       "party": "D"
      }
     ]
@@ -19260,7 +19260,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Curtis Tarver II",
+      "name": "Curtis Tarver",
       "party": "D"
      },
      {
@@ -19291,7 +19291,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Robert Rita",
+      "name": "Bob Rita",
       "party": "D"
      }
     ]
@@ -19315,7 +19315,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "William Davis",
+      "name": "Will Davis",
       "party": "D"
      }
     ]
@@ -19324,7 +19324,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Michael Crawford",
+      "name": "Mike Crawford",
       "party": "D"
      }
     ]
@@ -19472,7 +19472,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Martha Deuter",
+      "name": "Marti Deuter",
       "party": "D"
      },
      {
@@ -19561,7 +19561,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Martin McLaughlin",
+      "name": "Marty McLaughlin",
       "party": "R"
      }
     ]
@@ -19644,7 +19644,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Daniel Didech",
+      "name": "Dan Didech",
       "party": "D"
      }
     ]
@@ -19675,7 +19675,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Laura Dias",
+      "name": "Laura Faver Dias",
       "party": "D"
      }
     ]
@@ -19684,7 +19684,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Steven Reick",
+      "name": "Steve Reick",
       "party": "R"
      }
     ]
@@ -19732,7 +19732,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Maurice West II",
+      "name": "Maurice West",
       "party": "D"
      }
     ]
@@ -19784,7 +19784,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Daniel Swanson",
+      "name": "Dan Swanson",
       "party": "R"
      }
     ]
@@ -19867,7 +19867,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Camille Y. Lilly",
+      "name": "Camille Lilly",
       "party": "D"
      },
      {
@@ -19949,7 +19949,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Dagmara Avelar",
+      "name": "Dee Avelar",
       "party": "D"
      },
      {
@@ -19962,7 +19962,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Lawrence Walsh, Jr.",
+      "name": "Larry Walsh",
       "party": "D"
      }
     ]
@@ -19998,7 +19998,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "John M. Cabello",
+      "name": "John Cabello",
       "party": "R"
      }
     ]
@@ -20174,7 +20174,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Wayne Arthur Rosenthal",
+      "name": "Wayne Rosenthal",
       "party": "R"
      }
     ]
@@ -20183,7 +20183,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Charles E. Meier",
+      "name": "Charlie Meier",
       "party": "R"
      }
     ]
@@ -20227,7 +20227,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Jay C. Hoffman",
+      "name": "Jay Hoffman",
       "party": "D"
      }
     ]
@@ -20235,7 +20235,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
    "114": {
     "candidates": [
      {
-      "name": "George McClellan Jr.",
+      "name": "George McClellan",
       "party": "D"
      },
      {
@@ -20275,7 +20275,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
    "118": {
     "candidates": [
      {
-      "name": "Homer Markel",
+      "name": "Chip Markel",
       "party": "D"
      },
      {
@@ -20410,11 +20410,11 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Elgie R. Sims, Jr.",
+      "name": "Elgie Sims",
       "party": "D"
      },
      {
-      "name": "Frederick L. Walls",
+      "name": "Frederick Walls",
       "party": "R"
      }
     ]
@@ -20435,7 +20435,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Graciela Guzman",
+      "name": "Graciela Guzmán",
       "party": "D"
      }
     ]
@@ -20457,7 +20457,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Suzanne Glowiak Hilton",
+      "name": "Suzy Glowiak Hilton",
       "party": "D"
      },
      {
@@ -20568,7 +20568,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Michael Halpin",
+      "name": "Mike Halpin",
       "party": "D"
      },
      {
@@ -20756,7 +20756,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Earl Harris, Jr.",
+      "name": "Earl Harris",
       "party": "D"
      }
     ]
@@ -20853,7 +20853,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Charles Moseley",
+      "name": "Chuck Moseley",
       "party": "D"
      },
      {
@@ -20870,7 +20870,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Michael J. Aylesworth",
+      "name": "Mike Aylesworth",
       "party": "R"
      }
     ]
@@ -20993,7 +20993,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Timothy Wesco",
+      "name": "Tim Wesco",
       "party": "R"
      }
     ]
@@ -21080,7 +21080,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Jeffrey Thompson",
+      "name": "Jeff Thompson",
       "party": "R"
      }
     ]
@@ -21144,7 +21144,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "John Prescott",
+      "name": "JD Prescott",
       "party": "R"
      }
     ]
@@ -21164,7 +21164,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
    "35": {
     "candidates": [
      {
-      "name": "Philip Gift",
+      "name": "Phil Gift",
       "party": "D"
      },
      {
@@ -21221,7 +21221,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Daniel Lopez",
+      "name": "Danny Lopez",
       "party": "R"
      }
     ]
@@ -21234,7 +21234,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Gregory Steuerwald",
+      "name": "Greg Steuerwald",
       "party": "R"
      }
     ]
@@ -21306,7 +21306,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
    "46": {
     "candidates": [
      {
-      "name": "James Pittsford III",
+      "name": "James Pittsford",
       "party": "D"
      },
      {
@@ -21547,7 +21547,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Christopher May",
+      "name": "Chris May",
       "party": "R"
      },
      {
@@ -21639,7 +21639,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "party": "D"
      },
      {
-      "name": "James McClure Jr.",
+      "name": "James McClure",
       "party": "R"
      }
     ]
@@ -21664,7 +21664,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Jennifer Meltzer",
+      "name": "Jenny Meltzer",
       "party": "R"
      }
     ]
@@ -21744,7 +21744,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Matthew Lehman",
+      "name": "Matt Lehman",
       "party": "R"
      }
     ]
@@ -21788,7 +21788,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Christopher Judy",
+      "name": "Chris Judy",
       "party": "R"
      }
     ]
@@ -21814,7 +21814,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "David Heine",
+      "name": "Dave Heine",
       "party": "R"
      }
     ]
@@ -21823,7 +21823,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Edward DeLaney",
+      "name": "Ed DeLaney",
       "party": "D"
      },
      {
@@ -21889,7 +21889,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Robert Behning",
+      "name": "Bob Behning",
       "party": "R"
      }
     ]
@@ -21898,7 +21898,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Renee Pack",
+      "name": "Reneé Pack",
       "party": "D"
      }
     ]
@@ -21929,7 +21929,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "John L. Bartlett",
+      "name": "John Bartlett",
       "party": "D"
      }
     ]
@@ -22002,7 +22002,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Rodney Pol Jr.",
+      "name": "Rodney Pol",
       "party": "D"
      },
      {
@@ -22105,7 +22105,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Ronnie Alting",
+      "name": "Ron Alting",
       "party": "R"
      }
     ]
@@ -22356,7 +22356,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
    "5": {
     "candidates": [
      {
-      "name": "Henry L. Johns",
+      "name": "Henry Johns",
       "party": "D"
      },
      {
@@ -22612,7 +22612,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Sean Tarwater Sr.",
+      "name": "Sean Tarwater",
       "party": "R"
      }
     ]
@@ -22745,7 +22745,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Timothy Johnson",
+      "name": "Tim Johnson",
       "party": "R"
      }
     ]
@@ -22771,7 +22771,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "David Buehler",
+      "name": "Dave Buehler",
       "party": "R"
      }
     ]
@@ -23042,7 +23042,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Lewis Bloom",
+      "name": "Bill Bloom",
       "party": "R"
      }
     ]
@@ -23090,7 +23090,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Nathan Butler",
+      "name": "Nate Butler",
       "party": "R"
      }
     ]
@@ -23128,7 +23128,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Steven Howe",
+      "name": "Steve Howe",
       "party": "R"
      }
     ]
@@ -23149,7 +23149,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
    "73": {
     "candidates": [
      {
-      "name": "Bobby Robertson Jr.",
+      "name": "Bobby Robertson",
       "party": "D"
      },
      {
@@ -23307,7 +23307,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Steven Brunk",
+      "name": "Steve Brunk",
       "party": "R"
      }
     ]
@@ -23592,7 +23592,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Troy L. Waymaster",
+      "name": "Troy Waymaster",
       "party": "R"
      }
     ]
@@ -23618,7 +23618,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Barbara Wasinger",
+      "name": "Barb Wasinger",
       "party": "R"
      }
     ]
@@ -23762,7 +23762,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Martin Long",
+      "name": "Marty Long",
       "party": "R"
      }
     ]
@@ -23828,7 +23828,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Kimberly Holloway",
+      "name": "Kim Holloway",
       "party": "R"
      }
     ]
@@ -23850,7 +23850,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "D. Wade Williams",
+      "name": "Wade Williams",
       "party": "R"
      }
     ]
@@ -23859,7 +23859,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Mary Imes",
+      "name": "Mary Beth Imes",
       "party": "R"
      }
     ]
@@ -23934,7 +23934,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Jim Gooch Jr.",
+      "name": "Jim Gooch",
       "party": "R"
      }
     ]
@@ -24160,7 +24160,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Jason Michael Nemes",
+      "name": "Jason Nemes",
       "party": "R"
      }
     ]
@@ -24304,7 +24304,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Alan Gentry",
+      "name": "Al Gentry",
       "party": "D"
      },
      {
@@ -24378,7 +24378,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "James A. Tipton",
+      "name": "James Tipton",
       "party": "R"
      }
     ]
@@ -24413,7 +24413,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Daniel Fister",
+      "name": "Dan Fister",
       "party": "R"
      }
     ]
@@ -24504,7 +24504,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Kimberly Moser",
+      "name": "Kim Moser",
       "party": "R"
      }
     ]
@@ -24517,7 +24517,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Stephanie A. Dietz",
+      "name": "Stephanie Dietz",
       "party": "R"
      }
     ]
@@ -24539,7 +24539,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Matthew Lehman",
+      "name": "Matt Lehman",
       "party": "D"
      },
      {
@@ -24599,7 +24599,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Matthew Koch",
+      "name": "Matt Koch",
       "party": "R"
      }
     ]
@@ -24636,7 +24636,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "party": "R"
      },
      {
-      "name": "Geoff M. Young",
+      "name": "Geoff Young",
       "party": "O",
       "partyLabel": "Kentucky Party"
      }
@@ -24659,7 +24659,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "George A. Brown Jr.",
+      "name": "George Brown",
       "party": "D"
      },
      {
@@ -24725,7 +24725,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Joshua Branscum",
+      "name": "Josh Branscum",
       "party": "R"
      }
     ]
@@ -24774,7 +24774,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "party": "R"
      },
      {
-      "name": "L. Scott Miller",
+      "name": "Scott Miller",
       "party": "O",
       "partyLabel": "Independent"
      }
@@ -24970,7 +24970,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Matthew Deneen",
+      "name": "Matt Deneen",
       "party": "R"
      }
     ]
@@ -25036,7 +25036,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Donald Douglas",
+      "name": "Don Douglas",
       "party": "R"
      }
     ]
@@ -25146,7 +25146,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "special": true
      },
      {
-      "name": "Michael Sigur",
+      "name": "Mike Sigur",
       "party": "R",
       "special": true
      }
@@ -25186,7 +25186,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Carlos Gonzalez",
+      "name": "Carlos González",
       "party": "D"
      }
     ]
@@ -25204,7 +25204,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Jeffrey Roy",
+      "name": "Jeff Roy",
       "party": "D"
      }
     ]
@@ -25222,7 +25222,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Bill MacGregor",
+      "name": "Billy MacGregor",
       "party": "D"
      },
      {
@@ -25245,7 +25245,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Christopher Hendricks",
+      "name": "Chris Hendricks",
       "party": "D"
      }
     ]
@@ -25326,7 +25326,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Thomas Walsh",
+      "name": "Tom Walsh",
       "party": "D"
      }
     ]
@@ -25335,7 +25335,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Angelo Puppolo Jr.",
+      "name": "Angelo Puppolo",
       "party": "D"
      }
     ]
@@ -25362,7 +25362,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Kathleen LaNatra",
+      "name": "Kathy LaNatra",
       "party": "D"
      },
      {
@@ -25423,7 +25423,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Joshua Tarsky",
+      "name": "Josh Tarsky",
       "party": "D"
      }
     ]
@@ -25432,7 +25432,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Daniel Hunt",
+      "name": "Dan Hunt",
       "party": "D"
      }
     ]
@@ -25495,7 +25495,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "James O'Day",
+      "name": "Jim O'Day",
       "party": "D"
      }
     ]
@@ -25508,7 +25508,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "party": "D"
      },
      {
-      "name": "Ronald Heiseler III",
+      "name": "Ronald Heiseler",
       "party": "R"
      }
     ]
@@ -25582,7 +25582,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Daniel M. Donahue",
+      "name": "Dan Donahue",
       "party": "D"
      }
     ]
@@ -25647,7 +25647,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Michael Moran",
+      "name": "Mike Moran",
       "party": "D"
      }
     ]
@@ -25660,7 +25660,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Joseph McKenna",
+      "name": "Joe McKenna",
       "party": "R"
      }
     ]
@@ -25669,7 +25669,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "David Allen Robertson",
+      "name": "Dave Robertson",
       "party": "D"
      }
     ]
@@ -25678,7 +25678,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Jeffrey Turco",
+      "name": "Jeff Turco",
       "party": "D"
      }
     ]
@@ -25709,7 +25709,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "John Barrett III",
+      "name": "John Barrett",
       "party": "D"
      }
     ]
@@ -25718,7 +25718,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Michael Chaisson",
+      "name": "Mike Chaisson",
       "party": "R"
      }
     ]
@@ -25835,7 +25835,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Kenneth Gordon",
+      "name": "Ken Gordon",
       "party": "D"
      }
     ]
@@ -25866,7 +25866,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "David Rogers",
+      "name": "Dave Rogers",
       "party": "D"
      }
     ]
@@ -25901,7 +25901,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Joseph McGonagle Jr.",
+      "name": "Joe McGonagle",
       "party": "D"
      }
     ]
@@ -25910,7 +25910,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Steven Owens",
+      "name": "Steve Owens",
       "party": "D"
      }
     ]
@@ -25937,7 +25937,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "James Hawkins",
+      "name": "Jim Hawkins",
       "party": "D"
      },
      {
@@ -25974,7 +25974,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Brian Michael Ashe",
+      "name": "Brian Ashe",
       "party": "D"
      },
      {
@@ -25996,7 +25996,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "James Arciero",
+      "name": "Jim Arciero",
       "party": "D"
      }
     ]
@@ -26031,7 +26031,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Daniel Joseph Ryan",
+      "name": "Danny Ryan",
       "party": "D"
      }
     ]
@@ -26043,7 +26043,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "party": "D"
      },
      {
-      "name": "John Reilly Jr.",
+      "name": "John Reilly",
       "party": "O",
       "partyLabel": "Unenrolled"
      }
@@ -26053,7 +26053,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Richard Haggerty",
+      "name": "Rich Haggerty",
       "party": "D"
      }
     ]
@@ -26062,7 +26062,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Michael Day",
+      "name": "Mike Day",
       "party": "D"
      },
      {
@@ -26083,7 +26083,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Steven Ultrino",
+      "name": "Steve Ultrino",
       "party": "D"
      }
     ]
@@ -26100,7 +26100,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Paul Donato Sr.",
+      "name": "Paul Donato",
       "party": "D"
      },
      {
@@ -26135,7 +26135,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "David Vieira",
+      "name": "Dave Vieira",
       "party": "R"
      }
     ]
@@ -26179,7 +26179,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Nicholas Boldyga",
+      "name": "Nick Boldyga",
       "party": "R"
      },
      {
@@ -26211,7 +26211,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Ronald Mariano",
+      "name": "Ron Mariano",
       "party": "D"
      }
     ]
@@ -26238,7 +26238,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Michael Kushmerek",
+      "name": "Mike Kushmerek",
       "party": "D"
      }
     ]
@@ -26296,7 +26296,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "James Murphy",
+      "name": "Jamie Murphy",
       "party": "D"
      }
     ]
@@ -26305,7 +26305,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Patrick Joseph Kearney",
+      "name": "Patrick Kearney",
       "party": "D"
      }
     ]
@@ -26341,7 +26341,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Steven Xiarhos",
+      "name": "Steve Xiarhos",
       "party": "R"
      }
     ]
@@ -26381,7 +26381,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Patricia Duffy",
+      "name": "Pat Duffy",
       "party": "D"
      },
      {
@@ -26435,7 +26435,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Christopher Worrell",
+      "name": "Chris Worrell",
       "party": "D"
      }
     ]
@@ -26444,7 +26444,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Donald Berthiaume Jr.",
+      "name": "Donnie Berthiaume",
       "party": "R"
      }
     ]
@@ -26475,7 +26475,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Michael Finn",
+      "name": "Mike Finn",
       "party": "D"
      }
     ]
@@ -26505,7 +26505,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Kenneth Sweezey",
+      "name": "Ken Sweezey",
       "party": "R"
      }
     ]
@@ -26527,7 +26527,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "John J. Marsi Jr.",
+      "name": "John Marsi",
       "party": "R"
      }
     ]
@@ -26567,7 +26567,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Jack Patrick Lewis",
+      "name": "Jack Lewis",
       "party": "D"
      }
     ]
@@ -26576,7 +26576,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Richard Wells Jr.",
+      "name": "Richard Wells",
       "party": "D"
      }
     ]
@@ -26665,7 +26665,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Edward Philips",
+      "name": "Ted Philips",
       "party": "D"
      }
     ]
@@ -26696,7 +26696,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Michael Soter",
+      "name": "Mike Soter",
       "party": "R"
      }
     ]
@@ -26739,7 +26739,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Thomas Stanley",
+      "name": "Tom Stanley",
       "party": "D"
      }
     ]
@@ -26783,7 +26783,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "David Muradian Jr.",
+      "name": "Dave Muradian",
       "party": "R"
      }
     ]
@@ -26821,7 +26821,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Julian Andre Cyr",
+      "name": "Julian Cyr",
       "party": "D"
      }
     ]
@@ -26877,7 +26877,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "party": "R"
      },
      {
-      "name": "Joseph Espinola III",
+      "name": "Joseph Espinola",
       "party": "O",
       "partyLabel": "Unenrolled"
      }
@@ -26923,7 +26923,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Adam Gomez",
+      "name": "Adam Gómez",
       "party": "D"
      }
     ]
@@ -26941,7 +26941,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Jacob Oliveira",
+      "name": "Jake Oliveira",
       "party": "D"
      }
     ]
@@ -26977,7 +26977,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "James Eldridge",
+      "name": "Jamie Eldridge",
       "party": "D"
      },
      {
@@ -27021,7 +27021,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "William Driscoll Jr.",
+      "name": "Bill Driscoll",
       "party": "D"
      }
     ]
@@ -27095,7 +27095,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Michael Brady",
+      "name": "Mike Brady",
       "party": "D"
      }
     ]
@@ -27122,11 +27122,11 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "William Brownsberger",
+      "name": "Will Brownsberger",
       "party": "D"
      },
      {
-      "name": "Brandon Charles Wood",
+      "name": "Brandon Wood",
       "party": "O",
       "partyLabel": "Unenrolled"
      }
@@ -27194,7 +27194,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "John J. Cronin",
+      "name": "John Cronin",
       "party": "D"
      },
      {
@@ -27310,7 +27310,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Robin L. Grammer, Jr.",
+      "name": "Robin Grammer",
       "party": "R"
      },
      {
@@ -27362,7 +27362,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "N. Scott Phillips",
+      "name": "Scott Phillips",
       "party": "D"
      },
      {
@@ -27593,7 +27593,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Marvin Holmes, Jr.",
+      "name": "Marvin Holmes",
       "party": "D"
      },
      {
@@ -27692,7 +27692,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Edith J. Patterson",
+      "name": "Edith Patterson",
       "party": "D"
      },
      {
@@ -27745,7 +27745,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "J. Sandy Bartlett",
+      "name": "Sandy Bartlett",
       "party": "D"
      },
      {
@@ -27766,7 +27766,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "party": "R"
      },
      {
-      "name": "Marcus Snipes Jr.",
+      "name": "Marcus Snipes",
       "party": "R"
      }
     ],
@@ -27947,7 +27947,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Terri L. Hill",
+      "name": "Terri Hill",
       "party": "D"
      },
      {
@@ -27990,7 +27990,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Jason C. Buckel",
+      "name": "Jason Buckel",
       "party": "R"
      }
     ]
@@ -28025,7 +28025,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Jeffrie Long Jr.",
+      "name": "Jeffrie Long",
       "party": "D"
      },
      {
@@ -28166,7 +28166,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Stuart Schmidt Jr.",
+      "name": "Stuart Schmidt",
       "party": "R"
      }
     ]
@@ -28193,7 +28193,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Steve C. Johnson",
+      "name": "Steve Johnson",
       "party": "D"
      },
      {
@@ -28222,7 +28222,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "party": "D"
      },
      {
-      "name": "Michael Eckels Jr.",
+      "name": "Michael Eckels",
       "party": "D"
      },
      {
@@ -28271,7 +28271,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Christopher T. Adams",
+      "name": "Chris Adams",
       "party": "R"
      },
      {
@@ -28289,7 +28289,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "party": "D"
      },
      {
-      "name": "C. L. Marshall III",
+      "name": "C. L. Marshall",
       "party": "R"
      }
     ]
@@ -28323,7 +28323,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "party": "D"
      },
      {
-      "name": "Charles Murphy III",
+      "name": "Charles Murphy",
       "party": "R"
      }
     ]
@@ -28357,7 +28357,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Regina T. Boyce",
+      "name": "Regina Boyce",
       "party": "D"
      },
      {
@@ -28422,7 +28422,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "party": "D"
      },
      {
-      "name": "Fred Price Jr.",
+      "name": "Fred Price",
       "party": "R"
      }
     ],
@@ -28440,7 +28440,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
    "7A": {
     "candidates": [
      {
-      "name": "Lydia Xinzhen Brown",
+      "name": "Lydia Brown",
       "party": "D"
      },
      {
@@ -28633,7 +28633,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Benjamin Brooks",
+      "name": "Ben Brooks",
       "party": "D"
      }
     ]
@@ -28722,7 +28722,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Benjamin Kramer",
+      "name": "Ben Kramer",
       "party": "D"
      }
     ]
@@ -28796,7 +28796,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "C. Anthony Muse",
+      "name": "Anthony Muse",
       "party": "D"
      }
     ]
@@ -28805,7 +28805,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Kevin M. Harris",
+      "name": "Kevin Harris",
       "party": "D"
      },
      {
@@ -28863,7 +28863,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
    "32": {
     "candidates": [
      {
-      "name": "Mark S. Chang",
+      "name": "Mark Chang",
       "party": "D"
      },
      {
@@ -28919,7 +28919,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Stephen Hershey Jr.",
+      "name": "Steve Hershey",
       "party": "R"
      }
     ]
@@ -29005,7 +29005,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Charles E. Sydnor III",
+      "name": "Charles Sydnor",
       "party": "D"
      }
     ]
@@ -29023,7 +29023,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "William Ferguson IV",
+      "name": "Bill Ferguson",
       "party": "D"
      },
      {
@@ -29077,7 +29077,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "party": "D"
      },
      {
-      "name": "Susan Y. Bernard",
+      "name": "Sue Bernard",
       "party": "R"
      }
     ]
@@ -29086,7 +29086,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Timothy Guerrette",
+      "name": "Timmy Guerrette",
       "party": "R"
      }
     ]
@@ -29119,7 +29119,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
    "7": {
     "candidates": [
      {
-      "name": "Matthew J. Rush",
+      "name": "Matthew Rush",
       "party": "D"
      },
      {
@@ -29158,7 +29158,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "William Tuell",
+      "name": "Will Tuell",
       "party": "R"
      }
     ]
@@ -29179,7 +29179,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
    "12": {
     "candidates": [
      {
-      "name": "Thomas Hart Jr.",
+      "name": "Thomas Hart",
       "party": "R"
      },
      {
@@ -29192,12 +29192,12 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
    "13": {
     "candidates": [
      {
-      "name": "Michael Cunningham II",
+      "name": "Michael Cunningham",
       "party": "D"
      },
      {
       "incumbent": true,
-      "name": "Russell White",
+      "name": "Russ White",
       "party": "R"
      }
     ]
@@ -29246,7 +29246,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Steven Bishop",
+      "name": "Steve Bishop",
       "party": "R"
      }
     ]
@@ -29254,7 +29254,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
    "18": {
     "candidates": [
      {
-      "name": "Jonathan C. Goble",
+      "name": "Jonathan Goble",
       "party": "D"
      },
      {
@@ -29272,7 +29272,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Richard Campbell",
+      "name": "Dick Campbell",
       "party": "R"
      }
     ]
@@ -29355,7 +29355,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "James Dill",
+      "name": "Jim Dill",
       "party": "D"
      },
      {
@@ -29406,12 +29406,12 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
    "30": {
     "candidates": [
      {
-      "name": "John Contreni Jr.",
+      "name": "John Contreni",
       "party": "D"
      },
      {
       "incumbent": true,
-      "name": "James White",
+      "name": "Jim White",
       "party": "R"
      }
     ]
@@ -29444,7 +29444,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Kenneth Fredette",
+      "name": "Ken Fredette",
       "party": "R"
      }
     ]
@@ -29469,7 +29469,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "James Thorne",
+      "name": "Jim Thorne",
       "party": "R"
      }
     ]
@@ -29477,12 +29477,12 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
    "36": {
     "candidates": [
      {
-      "name": "Clifton Foster III",
+      "name": "Clifton Foster",
       "party": "D"
      },
      {
       "incumbent": true,
-      "name": "Kimberly Haggan",
+      "name": "Kim Haggan",
       "party": "R"
      }
     ]
@@ -29508,7 +29508,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Benjamin Hymes",
+      "name": "Ben Hymes",
       "party": "R"
      }
     ]
@@ -29529,7 +29529,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "D. Michael Ray",
+      "name": "Mike Ray",
       "party": "D"
      },
      {
@@ -29578,7 +29578,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
    "44": {
     "candidates": [
      {
-      "name": "Ray Thombs Jr.",
+      "name": "Ray Thombs",
       "party": "R"
      },
      {
@@ -29595,7 +29595,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "party": "R"
      },
      {
-      "name": "Clinton Collamore Sr.",
+      "name": "Clinton Collamore",
       "party": "O",
       "partyLabel": "Independent"
      }
@@ -29622,7 +29622,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "party": "D"
      },
      {
-      "name": "Chester Grover III",
+      "name": "Chester Grover",
       "party": "R"
      }
     ]
@@ -29659,7 +29659,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "party": "D"
      },
      {
-      "name": "Jedediah Rice II",
+      "name": "Jedediah Rice",
       "party": "R"
      }
     ]
@@ -29723,7 +29723,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "party": "D"
      },
      {
-      "name": "Charles Hippler IV",
+      "name": "Charles Hippler",
       "party": "R"
      }
     ]
@@ -29757,7 +29757,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
    "58": {
     "candidates": [
      {
-      "name": "Dexter Bridges Jr.",
+      "name": "Dexter Bridges",
       "party": "R"
      },
      {
@@ -29784,7 +29784,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "William Bridgeo",
+      "name": "Bill Bridgeo",
       "party": "D"
      },
      {
@@ -29861,7 +29861,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
    "66": {
     "candidates": [
      {
-      "name": "Michael D. Perkins",
+      "name": "Michael Perkins",
       "party": "R"
      }
     ]
@@ -29922,7 +29922,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "John Ducharme",
+      "name": "Jack Ducharme",
       "party": "R"
      }
     ]
@@ -29947,7 +29947,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Michael Soboleski",
+      "name": "Mike Soboleski",
       "party": "R"
      }
     ]
@@ -29967,7 +29967,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
    "75": {
     "candidates": [
      {
-      "name": "H. Scott Landry Jr.",
+      "name": "Scott Landry",
       "party": "D"
      },
      {
@@ -29992,7 +29992,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
    "77": {
     "candidates": [
      {
-      "name": "Arlie Hetrick Jr.",
+      "name": "Arlie Hetrick",
       "party": "D"
      },
      {
@@ -30010,7 +30010,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Rachel Ann Henderson",
+      "name": "Rachel Henderson",
       "party": "R"
      }
     ]
@@ -30023,7 +30023,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Michael Lance",
+      "name": "Mike Lance",
       "party": "R"
      }
     ]
@@ -30031,7 +30031,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
    "80": {
     "candidates": [
      {
-      "name": "Ernest Fitts IV",
+      "name": "Ernest Fitts",
       "party": "R"
      },
      {
@@ -30112,7 +30112,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Rolf Olsen Jr.",
+      "name": "Rolf Olsen",
       "party": "R"
      }
     ]
@@ -30167,7 +30167,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
    "91": {
     "candidates": [
      {
-      "name": "Jeffrey Timberlake",
+      "name": "Jeff Timberlake",
       "party": "R"
      }
     ]
@@ -30176,7 +30176,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Stephen Wood",
+      "name": "Steve Wood",
       "party": "R"
      },
      {
@@ -30303,7 +30303,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "party": "D"
      },
      {
-      "name": "Henry Lawrence III",
+      "name": "Henry Lawrence",
       "party": "R"
      }
     ]
@@ -30452,7 +30452,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Samuel Zager",
+      "name": "Sam Zager",
       "party": "D"
      }
     ]
@@ -30461,7 +30461,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Matthew Moonen",
+      "name": "Matt Moonen",
       "party": "D"
      }
     ]
@@ -30511,7 +30511,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Matthew Beck",
+      "name": "Matt Beck",
       "party": "D"
      }
     ]
@@ -30536,7 +30536,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "party": "R"
      },
      {
-      "name": "Mary Shannon Lindstrom",
+      "name": "Mary Lindstrom",
       "party": "O",
       "partyLabel": "Independent"
      }
@@ -30555,7 +30555,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Andrew Gattine",
+      "name": "Drew Gattine",
       "party": "D"
      },
      {
@@ -30577,7 +30577,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Suzanne Salisbury",
+      "name": "Sue Salisbury",
       "party": "D"
      },
      {
@@ -30806,7 +30806,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Walter Runte Jr.",
+      "name": "Walter Runte",
       "party": "D"
      },
      {
@@ -30932,7 +30932,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "party": "D"
      },
      {
-      "name": "Elizabeth Caruso",
+      "name": "Liz Caruso",
       "party": "R"
      }
     ]
@@ -30971,7 +30971,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "party": "D"
      },
      {
-      "name": "Leo C. Kenney",
+      "name": "Leo Kenney",
       "party": "R"
      }
     ]
@@ -30997,7 +30997,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "David G. Haggan",
+      "name": "David Haggan",
       "party": "R"
      }
     ]
@@ -31087,7 +31087,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "party": "D"
      },
      {
-      "name": "Richard Mason",
+      "name": "Rick Mason",
       "party": "R"
      }
     ]
@@ -31112,11 +31112,11 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Joseph E. Martin",
+      "name": "Joe Martin",
       "party": "R"
      },
      {
-      "name": "David A. Duguay",
+      "name": "David Duguay",
       "party": "O",
       "partyLabel": "Independent"
      }
@@ -31155,7 +31155,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "party": "D"
      },
      {
-      "name": "Kimberly Pomerleau",
+      "name": "Kim Pomerleau",
       "party": "R"
      }
     ]
@@ -31195,11 +31195,11 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Timothy Nangle",
+      "name": "Tim Nangle",
       "party": "D"
      },
      {
-      "name": "Kenneth J. Cianchette",
+      "name": "Kenneth Cianchette",
       "party": "R"
      }
     ]
@@ -31242,7 +31242,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "party": "D"
      },
      {
-      "name": "M. Thad Moody",
+      "name": "Thad Moody",
       "party": "R"
      }
     ]
@@ -31282,7 +31282,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Matthew Harrington",
+      "name": "Matt Harrington",
       "party": "R"
      }
     ]
@@ -31290,7 +31290,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
    "34": {
     "candidates": [
      {
-      "name": "Daniel Sayre",
+      "name": "Dan Sayre",
       "party": "D"
      },
      {
@@ -31306,7 +31306,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "party": "D"
      },
      {
-      "name": "Julie N. Rakic",
+      "name": "Julie Rakic",
       "party": "R"
      }
     ]
@@ -31348,7 +31348,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "party": "D"
      },
      {
-      "name": "Gus H. Tarraf",
+      "name": "Gus Tarraf",
       "party": "R"
      }
     ]
@@ -31475,7 +31475,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Kimberly L. Edwards",
+      "name": "Kimberly Edwards",
       "party": "D"
      },
      {
@@ -31492,7 +31492,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "party": "D"
      },
      {
-      "name": "Mark T. Foster",
+      "name": "Mark Foster",
       "party": "R"
      }
     ]
@@ -31509,7 +31509,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "party": "R"
      },
      {
-      "name": "N. Jefferey Sparling",
+      "name": "Jefferey Sparling",
       "party": "O",
       "partyLabel": "Green Party"
      }
@@ -31586,7 +31586,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "party": "D"
      },
      {
-      "name": "S. Dave Sullivan",
+      "name": "Dave Sullivan",
       "party": "R"
      }
     ]
@@ -31707,7 +31707,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "James DeSana",
+      "name": "Jim DeSana",
       "party": "R"
      }
     ]
@@ -31720,7 +31720,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "William Bruck",
+      "name": "Will Bruck",
       "party": "R"
      }
     ]
@@ -31741,7 +31741,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Jimmie Wilson Jr.",
+      "name": "Jimmie Wilson",
       "party": "D"
      },
      {
@@ -31776,7 +31776,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
    "34": {
     "candidates": [
      {
-      "name": "John E. Dahlgren",
+      "name": "John Dahlgren",
       "party": "D"
      },
      {
@@ -31912,7 +31912,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Rachelle M. Smit",
+      "name": "Rachelle Smit",
       "party": "R"
      }
     ]
@@ -32034,7 +32034,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Mike R. Harris",
+      "name": "Mike Harris",
       "party": "R"
      }
     ]
@@ -32098,7 +32098,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Thomas Kuhn",
+      "name": "Tom Kuhn",
       "party": "R"
      }
     ]
@@ -32136,7 +32136,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Joseph Aragona",
+      "name": "Joe Aragona",
       "party": "R"
      }
     ]
@@ -32187,7 +32187,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Joseph Pavlov",
+      "name": "Joe Pavlov",
       "party": "R"
      }
     ]
@@ -32609,7 +32609,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Bill G. Schuette",
+      "name": "Bill Schuette",
       "party": "R"
      }
     ]
@@ -32622,7 +32622,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Timothy Beson",
+      "name": "Timmy Beson",
       "party": "R"
      }
     ]
@@ -32647,7 +32647,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Gregory Alexander",
+      "name": "Greg Alexander",
       "party": "R"
      }
     ]
@@ -32800,7 +32800,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "party": "D"
      },
      {
-      "name": "Larry Johnson Jr.",
+      "name": "Larry Johnson",
       "party": "R"
      }
     ]
@@ -32826,7 +32826,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Gregory Markkanen",
+      "name": "Greg Markkanen",
       "party": "R"
      }
     ]
@@ -32869,7 +32869,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "party": "D"
      },
      {
-      "name": "Mark Ashley Price",
+      "name": "Mark Price",
       "party": "R"
      },
      {
@@ -33058,7 +33058,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Joseph Bellino",
+      "name": "Joe Bellino",
       "party": "R"
      }
     ]
@@ -33162,7 +33162,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "party": "D"
      },
      {
-      "name": "Douglas Wozniak",
+      "name": "Doug Wozniak",
       "party": "R"
      }
     ]
@@ -33186,7 +33186,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "party": "D"
      },
      {
-      "name": "Matthew Bierlein",
+      "name": "Matt Bierlein",
       "party": "R"
      }
     ]
@@ -33351,7 +33351,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "party": "D"
      },
      {
-      "name": "David Prestin",
+      "name": "Dave Prestin",
       "party": "R"
      },
      {
@@ -33736,7 +33736,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Patricia Mueller",
+      "name": "Patty Mueller",
       "party": "R"
      }
     ]
@@ -33853,7 +33853,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "James Gordon",
+      "name": "Jimmy Gordon",
       "party": "R"
      }
     ]
@@ -34020,7 +34020,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "party": "D"
      },
      {
-      "name": "Jessica L. Johnson",
+      "name": "Jessica Johnson",
       "party": "R"
      }
     ]
@@ -34042,7 +34042,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Xp Lee",
+      "name": "XP Lee",
       "party": "D"
      },
      {
@@ -34414,7 +34414,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Lucille Rehm",
+      "name": "Lucy Rehm",
       "party": "D"
      },
      {
@@ -34500,7 +34500,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Michael Howard",
+      "name": "Mike Howard",
       "party": "D"
      },
      {
@@ -34922,7 +34922,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
    "6A": {
     "candidates": [
      {
-      "name": "Samuel Patrick Grigsby",
+      "name": "Samuel Grigsby",
       "party": "D"
      },
      {
@@ -34979,7 +34979,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "party": "D"
      },
      {
-      "name": "Allan Kehr II",
+      "name": "Allan Kehr",
       "party": "R"
      }
     ]
@@ -34988,7 +34988,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Alicia Kozlowski",
+      "name": "Liish Kozlowski",
       "party": "D"
      },
      {
@@ -35050,7 +35050,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "party": "R"
      },
      {
-      "name": "Calvin Larson Jr.",
+      "name": "Calvin Larson",
       "party": "O",
       "partyLabel": "Unaffiliated"
      }
@@ -35115,7 +35115,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Robert Farnsworth",
+      "name": "Rob Farnsworth",
       "party": "R"
      }
     ]
@@ -35286,7 +35286,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "party": "D"
      },
      {
-      "name": "Steven Jacob",
+      "name": "Steve Jacob",
       "party": "R"
      }
     ]
@@ -35399,7 +35399,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Michael Holmstrom Jr.",
+      "name": "Mike Holmstrom",
       "party": "R"
      }
     ]
@@ -35925,7 +35925,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "party": "D"
      },
      {
-      "name": "P. Jeremy Mosley",
+      "name": "Jeremy Mosley",
       "party": "R"
      }
     ]
@@ -36074,7 +36074,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Kenneth Jamison",
+      "name": "Ken Jamison",
       "party": "D"
      }
     ]
@@ -36330,7 +36330,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Martin Jacobs",
+      "name": "Marty Jacobs",
       "party": "D"
      },
      {
@@ -36439,7 +36439,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "David T. Smith",
+      "name": "David Smith",
       "party": "D"
      }
     ]
@@ -36546,7 +36546,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "William Irwin",
+      "name": "Bill Irwin",
       "party": "R"
      }
     ]
@@ -36756,7 +36756,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "party": "D"
      },
      {
-      "name": "Joy Denise Dabney",
+      "name": "Joy Dabney",
       "party": "O",
       "partyLabel": "Libertarian Party"
      }
@@ -36827,7 +36827,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "party": "D"
      },
      {
-      "name": "Michael J. Hebron Sr.",
+      "name": "Michael Hebron",
       "party": "R"
      }
     ]
@@ -36848,7 +36848,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
    "81": {
     "candidates": [
      {
-      "name": "James P. Lappe",
+      "name": "James Lappe",
       "party": "D"
      }
     ]
@@ -36866,7 +36866,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Raymond Reed",
+      "name": "Ray Reed",
       "party": "D"
      },
      {
@@ -36893,7 +36893,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Yolonda Fountain Henderson",
+      "name": "Yolonda Fountain-Henderson",
       "party": "D"
      },
      {
@@ -37160,7 +37160,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
    "106": {
     "candidates": [
      {
-      "name": "Jewel Kelly, Jr.",
+      "name": "Jewel Kelly",
       "party": "D"
      },
      {
@@ -37448,7 +37448,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Christopher Warwick",
+      "name": "Chris Warwick",
       "party": "R"
      },
      {
@@ -37708,7 +37708,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "David A. Dolan",
+      "name": "David Dolan",
       "party": "R"
      }
     ]
@@ -37742,7 +37742,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Steven Jordan",
+      "name": "Steve Jordan",
       "party": "R"
      }
     ]
@@ -37916,7 +37916,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
    "6": {
     "candidates": [
      {
-      "name": "J. Don Salcedo",
+      "name": "Don Salcedo",
       "party": "D"
      },
      {
@@ -38233,7 +38233,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Steven Kelly",
+      "name": "Steve Kelly",
       "party": "R"
      }
     ]
@@ -38338,7 +38338,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
    "18": {
     "candidates": [
      {
-      "name": "Bruce Gillespie",
+      "name": "Butch Gillespie",
       "party": "R"
      }
     ]
@@ -39117,7 +39117,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "party": "D"
      },
      {
-      "name": "John Looney Sr.",
+      "name": "John Looney",
       "party": "R"
      }
     ]
@@ -39632,7 +39632,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "party": "D"
      },
      {
-      "name": "David Bedey",
+      "name": "Dave Bedey",
       "party": "R"
      }
     ]
@@ -39720,7 +39720,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "James Dixon",
+      "name": "Jimmy Dixon",
       "party": "R"
      }
     ]
@@ -39728,7 +39728,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
    "5": {
     "candidates": [
      {
-      "name": "Sam Davis III",
+      "name": "Sam Davis",
       "party": "D"
      },
      {
@@ -39784,7 +39784,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Timothy Reeder",
+      "name": "Tim Reeder",
       "party": "R"
      }
     ]
@@ -39859,7 +39859,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Phillip Shepard",
+      "name": "Phil Shepard",
       "party": "R"
      }
     ]
@@ -39872,7 +39872,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Carson Smith Jr.",
+      "name": "Carson Smith",
       "party": "R"
      }
     ]
@@ -39911,7 +39911,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Charles Miller",
+      "name": "Charlie Miller",
       "party": "R"
      }
     ]
@@ -39977,12 +39977,12 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
    "25": {
     "candidates": [
      {
-      "name": "Lorenza M. Wilkins",
+      "name": "Lorenza Wilkins",
       "party": "D"
      },
      {
       "incumbent": true,
-      "name": "Allen Chesser II",
+      "name": "Allen Chesser",
       "party": "R"
      },
      {
@@ -40009,7 +40009,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Rodney D. Pierce",
+      "name": "Rodney Pierce",
       "party": "D"
      },
      {
@@ -40021,7 +40021,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
    "28": {
     "candidates": [
      {
-      "name": "D. Matthew Bailey",
+      "name": "Matthew Bailey",
       "party": "D"
      },
      {
@@ -40106,7 +40106,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
    "35": {
     "candidates": [
      {
-      "name": "Evonne S. Hopkins",
+      "name": "Evonne Hopkins",
       "party": "D"
      },
      {
@@ -40146,7 +40146,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Abraham P. Jones",
+      "name": "Abe Jones",
       "party": "D"
      }
     ]
@@ -40326,12 +40326,12 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
    "53": {
     "candidates": [
      {
-      "name": "Kevin G. Thurman",
+      "name": "Kevin Thurman",
       "party": "D"
      },
      {
       "incumbent": true,
-      "name": "Howard Penny Jr.",
+      "name": "Howard Penny",
       "party": "R"
      },
      {
@@ -40353,7 +40353,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
    "55": {
     "candidates": [
      {
-      "name": "John J. Kirkpatrick IV",
+      "name": "John Kirkpatrick",
       "party": "D"
      },
      {
@@ -40424,7 +40424,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Mary Harrison",
+      "name": "Pricey Harrison",
       "party": "D"
      }
     ]
@@ -40437,7 +40437,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "John M. Blust",
+      "name": "John Blust",
       "party": "R"
      }
     ]
@@ -40597,7 +40597,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Donny C. Lambeth",
+      "name": "Donny Lambeth",
       "party": "R"
      }
     ]
@@ -40704,7 +40704,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Jeffrey McNeely",
+      "name": "Jeff McNeely",
       "party": "R"
      }
     ]
@@ -40804,7 +40804,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Terry Brown Jr.",
+      "name": "Terry Brown",
       "party": "D"
      }
     ]
@@ -40939,7 +40939,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "party": "D"
      },
      {
-      "name": "Trina V. Boyd",
+      "name": "Trina Boyd",
       "party": "R"
      }
     ]
@@ -41051,7 +41051,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "J. Eric Ager",
+      "name": "Eric Ager",
       "party": "D"
      }
     ]
@@ -41105,7 +41105,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
    "119": {
     "candidates": [
      {
-      "name": "Mark R. Burrows",
+      "name": "Mark Burrows",
       "party": "D"
      },
      {
@@ -41138,7 +41138,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Jerry R. Tillett",
+      "name": "Jerry Tillett",
       "party": "R"
      }
     ]
@@ -41177,7 +41177,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Eldon Sharpe Newton III",
+      "name": "Eldon Sharpe Newton",
       "party": "R"
      }
     ]
@@ -41229,7 +41229,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "William Rabon",
+      "name": "Bill Rabon",
       "party": "R"
      },
      {
@@ -41510,7 +41510,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
    "29": {
     "candidates": [
      {
-      "name": "Judy H. Little",
+      "name": "Judy Little",
       "party": "D"
      },
      {
@@ -41523,12 +41523,12 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
    "30": {
     "candidates": [
      {
-      "name": "Pamela D. McAfee",
+      "name": "Pamela McAfee",
       "party": "D"
      },
      {
       "incumbent": true,
-      "name": "Steven Jarvis",
+      "name": "Steve Jarvis",
       "party": "R"
      }
     ]
@@ -41740,7 +41740,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
    "47": {
     "candidates": [
      {
-      "name": "Frank Patton Hughes III",
+      "name": "Frank Patton Hughes",
       "party": "D"
      },
      {
@@ -41753,12 +41753,12 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
    "48": {
     "candidates": [
      {
-      "name": "Doyle Brown Jr.",
+      "name": "Doyle Brown",
       "party": "D"
      },
      {
       "incumbent": true,
-      "name": "Timothy Moffitt",
+      "name": "Tim Moffitt",
       "party": "R"
      }
     ]
@@ -41983,7 +41983,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "David Monson",
+      "name": "Dave Monson",
       "party": "R"
      }
     ],
@@ -42497,7 +42497,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Donald Schaible",
+      "name": "Don Schaible",
       "party": "R"
      }
     ]
@@ -42580,7 +42580,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Ronald Sorvaag",
+      "name": "Ron Sorvaag",
       "party": "R"
      }
     ]
@@ -42618,7 +42618,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "R. Brad von Gillern",
+      "name": "Brad von Gillern",
       "party": "R"
      },
      {
@@ -42751,7 +42751,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "George Dungan III",
+      "name": "George Dungan",
       "party": "D"
      },
      {
@@ -42866,7 +42866,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Michael Jacobson",
+      "name": "Mike Jacobson",
       "party": "R"
      },
      {
@@ -42949,7 +42949,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
    "BE3": {
     "candidates": [
      {
-      "name": "William Lawrence Jr.",
+      "name": "William Lawrence",
       "party": "D"
      },
      {
@@ -42965,7 +42965,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "party": "D"
      },
      {
-      "name": "Kevin Nugent Jr.",
+      "name": "Kevin Nugent",
       "party": "R"
      }
     ]
@@ -43012,7 +43012,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "David Nagel",
+      "name": "Dave Nagel",
       "party": "D"
      },
      {
@@ -43309,7 +43309,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Denis Murphy II",
+      "name": "Denis Murphy",
       "party": "R"
      }
     ]
@@ -43356,7 +43356,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Nicholas Germana",
+      "name": "Nick Germana",
       "party": "D"
      },
      {
@@ -43481,7 +43481,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Cathryn A. Harvey",
+      "name": "Cathryn Harvey",
       "party": "D"
      },
      {
@@ -43520,12 +43520,12 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "James Gruber",
+      "name": "Jim Gruber",
       "party": "D"
      },
      {
       "incumbent": true,
-      "name": "Richard Nalevanko",
+      "name": "Rich Nalevanko",
       "party": "R"
      }
     ]
@@ -43595,7 +43595,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Peter Morency",
+      "name": "Pete Morency",
       "party": "R"
      },
      {
@@ -43681,7 +43681,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
    "GR11": {
     "candidates": [
      {
-      "name": "Roger Larochelle Jr.",
+      "name": "Roger Larochelle",
       "party": "D"
      },
      {
@@ -43699,7 +43699,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Russell Muirhead",
+      "name": "Russ Muirhead",
       "party": "D"
      },
      {
@@ -43753,7 +43753,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Thomas Cormen",
+      "name": "Tom Cormen",
       "party": "D"
      }
     ]
@@ -43814,7 +43814,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Marie Louise Bjelobrk",
+      "name": "Marie Bjelobrk",
       "party": "R"
      },
      {
@@ -43841,7 +43841,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Janet Marie Lucas",
+      "name": "Janet Lucas",
       "party": "D"
      },
      {
@@ -43988,7 +43988,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Louis Juris",
+      "name": "Lou Juris",
       "party": "D"
      },
      {
@@ -44037,7 +44037,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Sanjeev K. Manohar",
+      "name": "Sanjeev Manohar",
       "party": "D"
      },
      {
@@ -44077,7 +44077,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Jeffrey Tenczar",
+      "name": "Jeff Tenczar",
       "party": "R"
      },
      {
@@ -44100,7 +44100,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Martin Jack",
+      "name": "Marty Jack",
       "party": "D"
      },
      {
@@ -44124,7 +44124,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "William Darby",
+      "name": "Will Darby",
       "party": "D"
      },
      {
@@ -44291,7 +44291,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Richard Lascelles",
+      "name": "Rich Lascelles",
       "party": "R"
      },
      {
@@ -44328,7 +44328,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
    "HI16": {
     "candidates": [
      {
-      "name": "Benjamin Baroody",
+      "name": "Ben Baroody",
       "party": "D"
      },
      {
@@ -44376,7 +44376,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Steven Kesselring",
+      "name": "Steve Kesselring",
       "party": "R"
      }
     ],
@@ -44420,7 +44420,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "party": "D"
      },
      {
-      "name": "Jeffrey Kerr",
+      "name": "Jeff Kerr",
       "party": "D"
      },
      {
@@ -44482,7 +44482,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Pierre Dupont",
+      "name": "Pierre DuPont",
       "party": "R"
      },
      {
@@ -44500,7 +44500,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "party": "D"
      },
      {
-      "name": "Jeffrey Goley",
+      "name": "Jeff Goley",
       "party": "D"
      },
      {
@@ -44662,12 +44662,12 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "party": "D"
      },
      {
-      "name": "Marie B. Morgan",
+      "name": "Marie Morgan",
       "party": "D"
      },
      {
       "incumbent": true,
-      "name": "Joe Alexander Jr.",
+      "name": "Joe Alexander",
       "party": "R"
      },
      {
@@ -44690,7 +44690,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
    "HI30": {
     "candidates": [
      {
-      "name": "W. Gordon Allen",
+      "name": "Gordon Allen",
       "party": "D"
      },
      {
@@ -44785,12 +44785,12 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Daniel LeClerc",
+      "name": "Dan LeClerc",
       "party": "D"
      },
      {
       "incumbent": true,
-      "name": "Daniel Veilleux",
+      "name": "Dan Veilleux",
       "party": "D"
      },
      {
@@ -44848,7 +44848,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "John W. Suiter",
+      "name": "John Suiter",
       "party": "R"
      }
     ],
@@ -44862,7 +44862,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "party": "D"
      },
      {
-      "name": "Michael Thornton",
+      "name": "Mike Thornton",
       "party": "R"
      },
      {
@@ -44900,7 +44900,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "party": "D"
      },
      {
-      "name": "Thomas Katsiantonis",
+      "name": "Tommy Katsiantonis",
       "party": "D"
      },
      {
@@ -44958,7 +44958,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Lily M. Foss",
+      "name": "Lily Foss",
       "party": "D"
      },
      {
@@ -45134,7 +45134,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Thomas Walsh",
+      "name": "Tom Walsh",
       "party": "R"
      },
      {
@@ -45277,7 +45277,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Gregory Hill",
+      "name": "Greg Hill",
       "party": "R"
      }
     ]
@@ -45451,7 +45451,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Michael Moffett",
+      "name": "Mike Moffett",
       "party": "R"
      }
     ],
@@ -45502,7 +45502,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Gregory Sargent",
+      "name": "Greg Sargent",
       "party": "D"
      },
      {
@@ -45598,7 +45598,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "James Guzofski",
+      "name": "Jim Guzofski",
       "party": "R"
      },
      {
@@ -45722,7 +45722,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Charles Foote",
+      "name": "Charlie Foote",
       "party": "R"
      },
      {
@@ -45902,7 +45902,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Robert J. Lynn",
+      "name": "Bob Lynn",
       "party": "R"
      },
      {
@@ -45975,7 +45975,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "James Spillane",
+      "name": "Jim Spillane",
       "party": "R"
      },
      {
@@ -45993,17 +45993,17 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Robert Harb",
+      "name": "Bob Harb",
       "party": "R"
      },
      {
       "incumbent": true,
-      "name": "Charles Melvin Sr.",
+      "name": "Charlie Melvin",
       "party": "R"
      },
      {
       "incumbent": true,
-      "name": "James Summers",
+      "name": "Jim Summers",
       "party": "R"
      }
     ],
@@ -46107,7 +46107,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Susan Vandecasteele",
+      "name": "Sue Vandecasteele",
       "party": "R"
      },
      {
@@ -46180,7 +46180,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "party": "R"
      },
      {
-      "name": "Richard Wickson Jr.",
+      "name": "Richard Wickson",
       "party": "R"
      }
     ],
@@ -46301,7 +46301,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "J D Bernardy",
+      "name": "J.D. Bernardy",
       "party": "R"
      }
     ]
@@ -46628,7 +46628,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Michael Harrington",
+      "name": "Mike Harrington",
       "party": "R"
      }
     ]
@@ -46649,7 +46649,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Samuel Farrington",
+      "name": "Sam Farrington",
       "party": "R"
      },
      {
@@ -47005,7 +47005,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Timothy Lang Sr.",
+      "name": "Tim Lang",
       "party": "R"
      }
     ]
@@ -47040,7 +47040,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Suzanne Prentiss",
+      "name": "Sue Prentiss",
       "party": "D"
      },
      {
@@ -47272,7 +47272,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "William Gannon",
+      "name": "Bill Gannon",
       "party": "R"
      }
     ]
@@ -47285,7 +47285,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "party": "D"
      },
      {
-      "name": "Louis Gargiulo",
+      "name": "Lou Gargiulo",
       "party": "R"
      }
     ]
@@ -47298,7 +47298,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Rodney Montoya",
+      "name": "Rod Montoya",
       "party": "R"
      }
     ]
@@ -47307,7 +47307,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "P. Mark Duncan",
+      "name": "Mark Duncan",
       "party": "R"
      }
     ]
@@ -47354,7 +47354,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
    "7": {
     "candidates": [
      {
-      "name": "Rickie Gonzales II",
+      "name": "Rickie Gonzales",
       "party": "D"
      },
      {
@@ -47381,7 +47381,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Patricia Lundstrom",
+      "name": "Patty Lundstrom",
       "party": "D"
      }
     ]
@@ -47390,7 +47390,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "G. Andres Romero",
+      "name": "Andrés Romero",
       "party": "D"
      },
      {
@@ -47425,7 +47425,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Patricia Roybal Caballero",
+      "name": "Pat Roybal Caballero",
       "party": "D"
      }
     ]
@@ -47434,7 +47434,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Miguel Garcia",
+      "name": "Miguel García",
       "party": "D"
      },
      {
@@ -47447,7 +47447,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Dayan Hochman-Vigil",
+      "name": "Day Hochman-Vigil",
       "party": "D"
      }
     ]
@@ -47505,7 +47505,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Debra Sariñana",
+      "name": "Debbie Sariñana",
       "party": "D"
      },
      {
@@ -47545,7 +47545,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Elizabeth Thomson",
+      "name": "Liz Thomson",
       "party": "D"
      }
     ]
@@ -47567,7 +47567,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Eleanor Chavez",
+      "name": "Eleanor Chávez",
       "party": "D"
      },
      {
@@ -47769,7 +47769,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Christine Chandler",
+      "name": "Chris Chandler",
       "party": "D"
      }
     ]
@@ -47818,7 +47818,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Tara Lujan",
+      "name": "Tara Luján",
       "party": "D"
      },
      {
@@ -47866,7 +47866,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Doreen Y. Gallegos",
+      "name": "Doreen Gallegos",
       "party": "D"
      }
     ]
@@ -47888,7 +47888,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Jonathan Henry",
+      "name": "Jon Henry",
       "party": "R"
      }
     ]
@@ -47949,7 +47949,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Joshua Hernandez",
+      "name": "Josh Hernandez",
       "party": "R"
      }
     ]
@@ -47958,7 +47958,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Randall Pettigrew",
+      "name": "Randy Pettigrew",
       "party": "R"
      }
     ]
@@ -48103,7 +48103,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "party": "D"
      },
      {
-      "name": "Joseph P. Silvestri",
+      "name": "Joseph Silvestri",
       "party": "R"
      }
     ]
@@ -48208,7 +48208,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Max Carter II",
+      "name": "Max Carter",
       "party": "D"
      },
      {
@@ -48375,7 +48375,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "party": "D"
      },
      {
-      "name": "Michael Ginsburg",
+      "name": "Mike Ginsburg",
       "party": "R"
      }
     ]
@@ -48505,7 +48505,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Gregory Hafen",
+      "name": "Greg Hafen",
       "party": "R"
      }
     ]
@@ -48628,7 +48628,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Fabian Donate",
+      "name": "Fabian Doñate",
       "party": "D"
      }
     ]
@@ -48732,7 +48732,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Thomas Schiavoni",
+      "name": "Tommy John Schiavoni",
       "party": "D"
      },
      {
@@ -48741,7 +48741,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Thomas Schiavoni",
+      "name": "Tommy John Schiavoni",
       "party": "D",
       "partyLabel": "Democratic Party, Working Families Party"
      },
@@ -48784,12 +48784,12 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Joseph DeStefano",
+      "name": "Joe DeStefano",
       "party": "R"
      },
      {
       "incumbent": true,
-      "name": "Joseph DeStefano",
+      "name": "Joe DeStefano",
       "party": "R",
       "partyLabel": "Republican Party, Conservative Party"
      },
@@ -48841,7 +48841,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Philip Ramos",
+      "name": "Phil Ramos",
       "party": "D"
      },
      {
@@ -48850,7 +48850,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Philip Ramos",
+      "name": "Phil Ramos",
       "party": "D",
       "partyLabel": "Democratic Party, Working Families Party"
      },
@@ -48891,12 +48891,12 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Michael Fitzpatrick",
+      "name": "Mike Fitzpatrick",
       "party": "R"
      },
      {
       "incumbent": true,
-      "name": "Michael Fitzpatrick",
+      "name": "Mike Fitzpatrick",
       "party": "R",
       "partyLabel": "Republican Party, Conservative Party"
      }
@@ -48964,7 +48964,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "party": "D"
      },
      {
-      "name": "David Weber Jr.",
+      "name": "David Weber",
       "party": "R"
      },
      {
@@ -48973,7 +48973,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "partyLabel": "Democratic Party, Working Families Party"
      },
      {
-      "name": "David Weber Jr.",
+      "name": "David Weber",
       "party": "R",
       "partyLabel": "Republican Party, Conservative Party"
      }
@@ -49099,12 +49099,12 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Edward Ra",
+      "name": "Ed Ra",
       "party": "R"
      },
      {
       "incumbent": true,
-      "name": "Edward Ra",
+      "name": "Ed Ra",
       "party": "R",
       "partyLabel": "Republican Party, Conservative Party"
      }
@@ -49178,7 +49178,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "party": "D"
      },
      {
-      "name": "Thomas Sullivan",
+      "name": "Thomas P. Sullivan",
       "party": "R"
      },
      {
@@ -49187,7 +49187,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "partyLabel": "Democratic Party, Community First Party"
      },
      {
-      "name": "Thomas Sullivan",
+      "name": "Thomas P. Sullivan",
       "party": "R",
       "partyLabel": "Republican Party, Conservative Party, We The People Party"
      }
@@ -49224,7 +49224,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Edward Braunstein",
+      "name": "Ed Braunstein",
       "party": "D"
      },
      {
@@ -49317,7 +49317,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
    "32": {
     "candidates": [
      {
-      "name": "Nathaniel Hezekiah III",
+      "name": "Nathaniel Hezekiah",
       "party": "D"
      },
      {
@@ -49408,7 +49408,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "party": "D"
      },
      {
-      "name": "Ruben Cruz II",
+      "name": "Ruben Cruz",
       "party": "R"
      },
      {
@@ -49417,7 +49417,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "partyLabel": "Democratic Party, Working Families Party"
      },
      {
-      "name": "Ruben Cruz II",
+      "name": "Ruben Cruz",
       "party": "R",
       "partyLabel": "Republican Party, Queens United Party"
      }
@@ -49499,7 +49499,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Brian A. Cunningham",
+      "name": "Brian Cunningham",
       "party": "D"
      },
      {
@@ -49508,7 +49508,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Brian A. Cunningham",
+      "name": "Brian Cunningham",
       "party": "D",
       "partyLabel": "Democratic Party, Working Families Party"
      }
@@ -49518,7 +49518,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Robert C. Carroll",
+      "name": "Robert Carroll",
       "party": "D"
      },
      {
@@ -49527,7 +49527,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Robert C. Carroll",
+      "name": "Robert Carroll",
       "party": "D",
       "partyLabel": "Democratic Party, Working Families Party"
      },
@@ -49834,12 +49834,12 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Michael Reilly",
+      "name": "Mike Reilly",
       "party": "R"
      },
      {
       "incumbent": true,
-      "name": "Michael Reilly",
+      "name": "Mike Reilly",
       "party": "R",
       "partyLabel": "Republican Party, Conservative Party"
      }
@@ -49853,12 +49853,12 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Samuel Pirozzolo",
+      "name": "Sam Pirozzolo",
       "party": "R"
      },
      {
       "incumbent": true,
-      "name": "Samuel Pirozzolo",
+      "name": "Sam Pirozzolo",
       "party": "R",
       "partyLabel": "Republican Party, Conservative Party"
      }
@@ -49872,12 +49872,12 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Michael Tannousis",
+      "name": "Mike Tannousis",
       "party": "R"
      },
      {
       "incumbent": true,
-      "name": "Michael Tannousis",
+      "name": "Mike Tannousis",
       "party": "R",
       "partyLabel": "Republican Party, Conservative Party"
      }
@@ -49957,12 +49957,12 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Alfred Taylor",
+      "name": "Al Taylor",
       "party": "D"
      },
      {
       "incumbent": true,
-      "name": "Alfred Taylor",
+      "name": "Al Taylor",
       "party": "D",
       "partyLabel": "Democratic Party, Working Families Party"
      }
@@ -50089,7 +50089,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "party": "D"
      },
      {
-      "name": "Emmanuel Findlay Jr.",
+      "name": "Emmanuel Findlay",
       "party": "O",
       "partyLabel": "Conservative Party"
      }
@@ -50099,7 +50099,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "John Zaccaro Jr.",
+      "name": "John Zaccaro",
       "party": "D"
      },
      {
@@ -50174,12 +50174,12 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Emerita Torres",
+      "name": "Emérita Torres",
       "party": "D"
      },
      {
       "incumbent": true,
-      "name": "Emerita Torres",
+      "name": "Emérita Torres",
       "party": "D",
       "partyLabel": "Democratic Party, Working Families Party"
      }
@@ -50247,7 +50247,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "J. Gary Pretlow",
+      "name": "Gary Pretlow",
       "party": "D"
      }
     ]
@@ -50268,12 +50268,12 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Steven Otis",
+      "name": "Steve Otis",
       "party": "D"
      },
      {
       "incumbent": true,
-      "name": "Steven Otis",
+      "name": "Steve Otis",
       "party": "D",
       "partyLabel": "Democratic Party, Working Families Party"
      }
@@ -50283,7 +50283,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Maryjane Shimsky",
+      "name": "MaryJane Shimsky",
       "party": "D"
      },
      {
@@ -50292,7 +50292,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Maryjane Shimsky",
+      "name": "MaryJane Shimsky",
       "party": "D",
       "partyLabel": "Democratic Party, Working Families Party"
      },
@@ -50329,12 +50329,12 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Matthew Slater",
+      "name": "Matt Slater",
       "party": "R"
      },
      {
       "incumbent": true,
-      "name": "Matthew Slater",
+      "name": "Matt Slater",
       "party": "R",
       "partyLabel": "Republican Party, Conservative Party"
      }
@@ -50368,7 +50368,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Patrick Carroll",
+      "name": "Pat Carroll",
       "party": "D"
      },
      {
@@ -50377,7 +50377,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Patrick Carroll",
+      "name": "Pat Carroll",
       "party": "D",
       "partyLabel": "Democratic Party, Working Families Party"
      },
@@ -50425,7 +50425,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Christopher Eachus",
+      "name": "Chris Eachus",
       "party": "D"
      },
      {
@@ -50434,7 +50434,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Christopher Eachus",
+      "name": "Chris Eachus",
       "party": "D",
       "partyLabel": "Working Families Party, Democratic Party"
      },
@@ -50482,7 +50482,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "party": "D"
      },
      {
-      "name": "Marcus Molinaro",
+      "name": "Marc Molinaro",
       "party": "R"
      }
     ]
@@ -50534,12 +50534,12 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Anil Beephan Jr.",
+      "name": "Anil Beephan",
       "party": "R"
      },
      {
       "incumbent": true,
-      "name": "Anil Beephan Jr.",
+      "name": "Anil Beephan",
       "party": "R",
       "partyLabel": "Republican Party, Conservative Party"
      }
@@ -50571,12 +50571,12 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Scott H. Bendett",
+      "name": "Scott Bendett",
       "party": "R"
      },
      {
       "incumbent": true,
-      "name": "Scott H. Bendett",
+      "name": "Scott Bendett",
       "party": "R",
       "partyLabel": "Republican Party, Conservative Party"
      },
@@ -50591,11 +50591,11 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "John T. McDonald III",
+      "name": "John McDonald",
       "party": "D"
      },
      {
-      "name": "Joseph Adamo III",
+      "name": "Joseph Adamo",
       "party": "R"
      }
     ]
@@ -50718,12 +50718,12 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Matthew Simpson",
+      "name": "Matt Simpson",
       "party": "R"
      },
      {
       "incumbent": true,
-      "name": "Matthew Simpson",
+      "name": "Matt Simpson",
       "party": "R",
       "partyLabel": "Republican Party, Conservative Party"
      },
@@ -50915,12 +50915,12 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Christopher Friend",
+      "name": "Chris Friend",
       "party": "R"
      },
      {
       "incumbent": true,
-      "name": "Christopher Friend",
+      "name": "Chris Friend",
       "party": "R",
       "partyLabel": "Conservative Party, Republican Party"
      },
@@ -50954,12 +50954,12 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "John Lemondes Jr.",
+      "name": "John Lemondes",
       "party": "R"
      },
      {
       "incumbent": true,
-      "name": "John Lemondes Jr.",
+      "name": "John Lemondes",
       "party": "R",
       "partyLabel": "Republican Party, Conservative Party"
      },
@@ -50978,7 +50978,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "party": "D"
      },
      {
-      "name": "Timothy R. Kelly",
+      "name": "Timothy Kelly",
       "party": "R"
      },
      {
@@ -50988,7 +50988,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "partyLabel": "Working Families Party, Democratic Party"
      },
      {
-      "name": "Timothy R. Kelly",
+      "name": "Timothy Kelly",
       "party": "R",
       "partyLabel": "Republican Party, Conservative Party"
      }
@@ -51083,12 +51083,12 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Philip Palmesano",
+      "name": "Phil Palmesano",
       "party": "R"
      },
      {
       "incumbent": true,
-      "name": "Philip Palmesano",
+      "name": "Phil Palmesano",
       "party": "R",
       "partyLabel": "Republican Party, Conservative Party"
      }
@@ -51102,12 +51102,12 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Andrea K. Bailey",
+      "name": "Andrea Bailey",
       "party": "R"
      },
      {
       "incumbent": true,
-      "name": "Andrea K. Bailey",
+      "name": "Andrea Bailey",
       "party": "R",
       "partyLabel": "Republican Party, Conservative Party"
      }
@@ -51141,7 +51141,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Jennifer Lunsford",
+      "name": "Jen Lunsford",
       "party": "D"
      },
      {
@@ -51150,7 +51150,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Jennifer Lunsford",
+      "name": "Jen Lunsford",
       "party": "D",
       "partyLabel": "Working Families Party, Democratic Party"
      },
@@ -51241,12 +51241,12 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Stephen Hawley",
+      "name": "Steve Hawley",
       "party": "R"
      },
      {
       "incumbent": true,
-      "name": "Stephen Hawley",
+      "name": "Steve Hawley",
       "party": "R",
       "partyLabel": "Republican Party, Conservative Party"
      }
@@ -51256,7 +51256,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "William Conrad",
+      "name": "Bill Conrad",
       "party": "D"
      },
      {
@@ -51265,7 +51265,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "William Conrad",
+      "name": "Bill Conrad",
       "party": "D",
       "partyLabel": "Working Families Party, Democratic Party"
      }
@@ -51283,7 +51283,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Patrick Burke",
+      "name": "Pat Burke",
       "party": "D"
      },
      {
@@ -51292,7 +51292,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Patrick Burke",
+      "name": "Pat Burke",
       "party": "D",
       "partyLabel": "Democratic Party, Working Families Party"
      },
@@ -51311,12 +51311,12 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Patrick Chludzinski",
+      "name": "Pat Chludzinski",
       "party": "R"
      },
      {
       "incumbent": true,
-      "name": "Patrick Chludzinski",
+      "name": "Pat Chludzinski",
       "party": "R",
       "partyLabel": "Republican Party, Conservative Party"
      },
@@ -51390,12 +51390,12 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "David DiPietro",
+      "name": "Dave DiPietro",
       "party": "R"
      },
      {
       "incumbent": true,
-      "name": "David DiPietro",
+      "name": "Dave DiPietro",
       "party": "R",
       "partyLabel": "Republican Party, Conservative Party"
      }
@@ -51472,12 +51472,12 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Anthony Palumbo",
+      "name": "Tony Palumbo",
       "party": "R"
      },
      {
       "incumbent": true,
-      "name": "Anthony Palumbo",
+      "name": "Tony Palumbo",
       "party": "R",
       "partyLabel": "Republican Party, Conservative Party"
      },
@@ -51558,12 +51558,12 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Steven Rhoads",
+      "name": "Steve Rhoads",
       "party": "R"
      },
      {
       "incumbent": true,
-      "name": "Steven Rhoads",
+      "name": "Steve Rhoads",
       "party": "R",
       "partyLabel": "Republican Party, Conservative Party"
      }
@@ -51650,12 +51650,12 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "James Sanders Jr.",
+      "name": "James Sanders",
       "party": "D"
      },
      {
       "incumbent": true,
-      "name": "James Sanders Jr.",
+      "name": "James Sanders",
       "party": "D",
       "partyLabel": "Democratic Party, Working Families Party"
      }
@@ -51686,7 +51686,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "party": "D"
      },
      {
-      "name": "Han Khon To",
+      "name": "Han-Khon To",
       "party": "R"
      }
     ]
@@ -51721,7 +51721,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Joseph Addabbo",
+      "name": "Joe Addabbo",
       "party": "D"
      },
      {
@@ -51966,12 +51966,12 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Jose M. Serrano",
+      "name": "Jose Serrano",
       "party": "D"
      },
      {
       "incumbent": true,
-      "name": "Jose M. Serrano",
+      "name": "Jose Serrano",
       "party": "D",
       "partyLabel": "Democratic Party, Working Families Party"
      }
@@ -52020,12 +52020,12 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "J. Gustavo Rivera",
+      "name": "Gustavo Rivera",
       "party": "D"
      },
      {
       "incumbent": true,
-      "name": "J. Gustavo Rivera",
+      "name": "Gustavo Rivera",
       "party": "D",
       "partyLabel": "Democratic Party, Working Families Party"
      }
@@ -52035,12 +52035,12 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Nathalia Fernandez",
+      "name": "Nathalia Fernández",
       "party": "D"
      },
      {
       "incumbent": true,
-      "name": "Nathalia Fernandez",
+      "name": "Nathalia Fernández",
       "party": "D",
       "partyLabel": "Democratic Party, Working Families Party"
      },
@@ -52092,7 +52092,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "party": "D"
      },
      {
-      "name": "Thomas Fix Jr.",
+      "name": "Thomas Fix",
       "party": "R"
      },
      {
@@ -52111,12 +52111,12 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "William Weber Jr.",
+      "name": "Bill Weber",
       "party": "R"
      },
      {
       "incumbent": true,
-      "name": "William Weber Jr.",
+      "name": "Bill Weber",
       "party": "R",
       "partyLabel": "Republican Party, Conservative Party"
      },
@@ -52135,12 +52135,12 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Robert Rolison",
+      "name": "Rob Rolison",
       "party": "R"
      },
      {
       "incumbent": true,
-      "name": "Robert Rolison",
+      "name": "Rob Rolison",
       "party": "R",
       "partyLabel": "Republican Party, Conservative Party"
      },
@@ -52155,7 +52155,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Peter Harckham",
+      "name": "Pete Harckham",
       "party": "D"
      },
      {
@@ -52164,7 +52164,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Peter Harckham",
+      "name": "Pete Harckham",
       "party": "D",
       "partyLabel": "Democratic Party, Working Families Party"
      },
@@ -52231,12 +52231,12 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Jacob Ashby",
+      "name": "Jake Ashby",
       "party": "R"
      },
      {
       "incumbent": true,
-      "name": "Jacob Ashby",
+      "name": "Jake Ashby",
       "party": "R",
       "partyLabel": "Republican Party, Conservative Party"
      },
@@ -52255,12 +52255,12 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "James Tedisco",
+      "name": "Jim Tedisco",
       "party": "R"
      },
      {
       "incumbent": true,
-      "name": "James Tedisco",
+      "name": "Jim Tedisco",
       "party": "R",
       "partyLabel": "Republican Party, Conservative Party, Vote Affordable Party"
      },
@@ -52299,7 +52299,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Patricia Fahy",
+      "name": "Pat Fahy",
       "party": "D"
      },
      {
@@ -52308,7 +52308,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Patricia Fahy",
+      "name": "Pat Fahy",
       "party": "D",
       "partyLabel": "Democratic Party, Working Families Party"
      },
@@ -52390,7 +52390,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Christopher Ryan",
+      "name": "Chris Ryan",
       "party": "D"
      },
      {
@@ -52399,7 +52399,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Christopher Ryan",
+      "name": "Chris Ryan",
       "party": "D",
       "partyLabel": "Democratic Party, Working Families Party"
      },
@@ -52417,7 +52417,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "party": "D"
      },
      {
-      "name": "Christopher Tague",
+      "name": "Chris Tague",
       "party": "R"
      },
      {
@@ -52426,7 +52426,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "partyLabel": "Democratic Party, Working Families Party"
      },
      {
-      "name": "Christopher Tague",
+      "name": "Chris Tague",
       "party": "R",
       "partyLabel": "Republican Party, Conservative Party"
      }
@@ -52464,12 +52464,12 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Joseph Griffo",
+      "name": "Joe Griffo",
       "party": "R"
      },
      {
       "incumbent": true,
-      "name": "Joseph Griffo",
+      "name": "Joe Griffo",
       "party": "R",
       "partyLabel": "Republican Party, Conservative Party"
      },
@@ -52488,12 +52488,12 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Pamela Helming",
+      "name": "Pam Helming",
       "party": "R"
      },
      {
       "incumbent": true,
-      "name": "Pamela Helming",
+      "name": "Pam Helming",
       "party": "R",
       "partyLabel": "Republican Party, Conservative Party"
      }
@@ -52579,12 +52579,12 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Thomas O'Mara",
+      "name": "Tom O'Mara",
       "party": "R"
      },
      {
       "incumbent": true,
-      "name": "Thomas O'Mara",
+      "name": "Tom O'Mara",
       "party": "R",
       "partyLabel": "Republican Party, Conservative Party"
      }
@@ -52623,11 +52623,11 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
    "61": {
     "candidates": [
      {
-      "name": "Jonathan Rivera",
+      "name": "Jon Rivera",
       "party": "D"
      },
      {
-      "name": "Jonathan Rivera",
+      "name": "Jon Rivera",
       "party": "D",
       "partyLabel": "Democratic Party, Working Families Party"
      }
@@ -52641,12 +52641,12 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Robert Ortt",
+      "name": "Rob Ortt",
       "party": "R"
      },
      {
       "incumbent": true,
-      "name": "Robert Ortt",
+      "name": "Rob Ortt",
       "party": "R",
       "partyLabel": "Republican Party, Conservative Party"
      },
@@ -52693,7 +52693,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "party": "D"
      },
      {
-      "name": "Joel A. Greff",
+      "name": "Joel Greff",
       "party": "R"
      }
     ]
@@ -52974,7 +52974,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "party": "D"
      },
      {
-      "name": "Julie A. Belich",
+      "name": "Julie Belich",
       "party": "R"
      }
     ]
@@ -53005,7 +53005,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "party": "D"
      },
      {
-      "name": "Tom Brinkman Jr.",
+      "name": "Tom Brinkman",
       "party": "R"
      }
     ]
@@ -53065,7 +53065,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
    "31": {
     "candidates": [
      {
-      "name": "J. Noah Spinner",
+      "name": "Noah Spinner",
       "party": "D"
      },
      {
@@ -53082,7 +53082,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Jack K. Daniels",
+      "name": "Jack Daniels",
       "party": "R"
      }
     ]
@@ -53095,7 +53095,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "party": "D"
      },
      {
-      "name": "Napoleon Rodgers Jr.",
+      "name": "Napoleon Rodgers",
       "party": "R"
      }
     ]
@@ -53160,7 +53160,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Desiree Tims",
+      "name": "Desireè Tims",
       "party": "D"
      }
     ]
@@ -53212,7 +53212,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Elgin Rogers Jr.",
+      "name": "Elgin Rogers",
       "party": "D"
      },
      {
@@ -53242,11 +53242,11 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
    "44": {
     "candidates": [
      {
-      "name": "David J. Fournier",
+      "name": "David Fournier",
       "party": "D"
      },
      {
-      "name": "Edward L. Schimmel",
+      "name": "Edward Schimmel",
       "party": "R"
      },
      {
@@ -53333,7 +53333,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Matthew Kishman",
+      "name": "Matt Kishman",
       "party": "R"
      }
     ]
@@ -53396,11 +53396,11 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "C. Michelle Teska",
+      "name": "Michelle Teska",
       "party": "R"
      },
      {
-      "name": "Philip L. Pirdy",
+      "name": "Philip Pirdy",
       "party": "O",
       "partyLabel": "Libertarian Party"
      }
@@ -53451,7 +53451,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
    "59": {
     "candidates": [
      {
-      "name": "Wayne Penny Jr.",
+      "name": "Wayne Penny",
       "party": "D"
      },
      {
@@ -53708,7 +53708,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
    "78": {
     "candidates": [
      {
-      "name": "Jeffrey R. Givan",
+      "name": "Jeffrey Givan",
       "party": "D"
      },
      {
@@ -53832,7 +53832,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "party": "D"
      },
      {
-      "name": "Jeffrey McClain",
+      "name": "Jeff McClain",
       "party": "R"
      },
      {
@@ -53960,7 +53960,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
    "96": {
     "candidates": [
      {
-      "name": "Charrie L. Foglio",
+      "name": "Charrie Foglio",
       "party": "D"
      },
      {
@@ -54100,7 +54100,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "party": "D"
      },
      {
-      "name": "Gayle L. Manning",
+      "name": "Gayle Manning",
       "party": "R"
      }
     ]
@@ -54112,7 +54112,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "party": "D"
      },
      {
-      "name": "Joseph Healy",
+      "name": "Joe Healy",
       "party": "R"
      }
     ]
@@ -54171,7 +54171,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "William DeMora",
+      "name": "Bill DeMora",
       "party": "D"
      },
      {
@@ -54785,7 +54785,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Denise Hader",
+      "name": "Denise Crosswhite Hader",
       "party": "R"
      }
     ]
@@ -54795,7 +54795,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      {
       "canceledGeneral": true,
       "incumbent": true,
-      "name": "Cynthia Roe",
+      "name": "Cindy Roe",
       "party": "R"
      },
      {
@@ -55833,7 +55833,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      {
       "canceledGeneral": true,
       "incumbent": true,
-      "name": "Mark Harold Mann",
+      "name": "Mark Mann",
       "party": "D"
      }
     ]
@@ -56306,7 +56306,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "party": "D"
      },
      {
-      "name": "G. Mark Norman",
+      "name": "Mark Norman",
       "party": "R"
      },
      {
@@ -56782,7 +56782,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "E. Werner Reschke",
+      "name": "Werner Reschke",
       "party": "R"
      }
     ]
@@ -57107,7 +57107,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "party": "D"
      },
      {
-      "name": "Jeffrey Helfrich",
+      "name": "Jeff Helfrich",
       "party": "R"
      },
      {
@@ -57125,7 +57125,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Patrick Harkins",
+      "name": "Pat Harkins",
       "party": "D"
      }
     ]
@@ -57134,17 +57134,17 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Robert Merski",
+      "name": "Bob Merski",
       "party": "D"
      },
      {
       "incumbent": true,
-      "name": "Robert Merski",
+      "name": "Bob Merski",
       "party": "R"
      },
      {
       "incumbent": true,
-      "name": "Robert Merski",
+      "name": "Bob Merski",
       "party": "D",
       "partyLabel": "Democratic Party, Republican Party"
      }
@@ -57311,7 +57311,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Joshua Kail",
+      "name": "Josh Kail",
       "party": "R"
      }
     ]
@@ -57320,7 +57320,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Robert Matzie",
+      "name": "Rob Matzie",
       "party": "D"
      },
      {
@@ -57442,7 +57442,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Daniel Deasy Jr.",
+      "name": "Dan Deasy",
       "party": "D"
      }
     ]
@@ -57468,7 +57468,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "party": "D"
      },
      {
-      "name": "Sean Patrick Duffy",
+      "name": "Sean Duffy",
       "party": "R"
      }
     ]
@@ -57625,7 +57625,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Jennifer Mazzocco",
+      "name": "Jen Mazzocco",
       "party": "D"
      }
     ]
@@ -57702,7 +57702,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Timothy O'Neal",
+      "name": "Tim O'Neal",
       "party": "R"
      }
     ]
@@ -57754,7 +57754,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Steven Malagari",
+      "name": "Steve Malagari",
       "party": "D"
      },
      {
@@ -57867,7 +57867,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "James Struzzi II",
+      "name": "Jim Struzzi",
       "party": "R"
      }
     ]
@@ -57893,7 +57893,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "R. Lee James",
+      "name": "Lee James",
       "party": "R"
      }
     ]
@@ -57932,7 +57932,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Martin Causer",
+      "name": "Marty Causer",
       "party": "R"
      }
     ]
@@ -57963,7 +57963,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Matthew Bradford",
+      "name": "Matt Bradford",
       "party": "D"
      }
     ]
@@ -58042,7 +58042,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "H. Scott Conklin",
+      "name": "Scott Conklin",
       "party": "D"
      },
      {
@@ -58094,7 +58094,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Richard Irvin",
+      "name": "Rich Irvin",
       "party": "R"
      }
     ]
@@ -58285,7 +58285,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Steven Mentzer",
+      "name": "Steve Mentzer",
       "party": "R"
      }
     ]
@@ -58315,7 +58315,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "David H. Zimmerman",
+      "name": "Dave Zimmerman",
       "party": "R"
      }
     ]
@@ -58350,7 +58350,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Russell Diamond",
+      "name": "Russ Diamond",
       "party": "R"
      }
     ]
@@ -58394,7 +58394,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Thomas Mehaffie",
+      "name": "Tom Mehaffie",
       "party": "R"
      }
     ]
@@ -58472,7 +58472,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "party": "D"
      },
      {
-      "name": "Joseph Sabia Jr.",
+      "name": "Joseph Sabia",
       "party": "R"
      }
     ]
@@ -58520,7 +58520,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Dane Watro Jr.",
+      "name": "Dane Watro",
       "party": "R"
      }
     ]
@@ -58542,7 +58542,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "James Haddock",
+      "name": "Jim Haddock",
       "party": "D"
      },
      {
@@ -58658,7 +58658,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Manuel Guzman",
+      "name": "Manny Guzman",
       "party": "D"
      }
     ]
@@ -58714,7 +58714,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Michael Schlossberg",
+      "name": "Mike Schlossberg",
       "party": "D"
      },
      {
@@ -58736,7 +58736,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Peter Schweyer",
+      "name": "Pete Schweyer",
       "party": "D"
      },
      {
@@ -58762,7 +58762,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Robert Freeman",
+      "name": "Bob Freeman",
       "party": "D"
      },
      {
@@ -58844,7 +58844,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Joseph Hogan",
+      "name": "Joe Hogan",
       "party": "R"
      }
     ]
@@ -58898,7 +58898,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Joseph Ciresi",
+      "name": "Joe Ciresi",
       "party": "D"
      },
      {
@@ -58941,7 +58941,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Joseph Webster",
+      "name": "Joe Webster",
       "party": "D"
      },
      {
@@ -58954,7 +58954,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Melissa Cerrato",
+      "name": "Missy Cerrato",
       "party": "D"
      },
      {
@@ -59016,11 +59016,11 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Christopher Pielli",
+      "name": "Chris Pielli",
       "party": "D"
      },
      {
-      "name": "Kris R. Vollrath",
+      "name": "Kris Vollrath",
       "party": "R"
      }
     ]
@@ -59090,7 +59090,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "David Delloso",
+      "name": "Dave Delloso",
       "party": "D"
      },
      {
@@ -59184,7 +59184,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
    "170": {
     "candidates": [
      {
-      "name": "Rob Gurtcheff II",
+      "name": "Rob Gurtcheff",
       "party": "D"
      },
      {
@@ -59220,7 +59220,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Patrick Gallagher",
+      "name": "Pat Gallagher",
       "party": "D"
      },
      {
@@ -59264,7 +59264,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Joseph Hohenstein",
+      "name": "Joe Hohenstein",
       "party": "D"
      },
      {
@@ -59299,7 +59299,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Jose Giral",
+      "name": "José Giral",
       "party": "D"
      }
     ]
@@ -59317,7 +59317,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Benjamin Waxman",
+      "name": "Ben Waxman",
       "party": "D"
      }
     ]
@@ -59330,7 +59330,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Zachary Mako",
+      "name": "Zach Mako",
       "party": "R"
      }
     ]
@@ -59401,7 +59401,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "G. Roni Green",
+      "name": "Roni Green",
       "party": "D"
      }
     ]
@@ -59497,7 +59497,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Barbara Gleim",
+      "name": "Barb Gleim",
       "party": "R"
      }
     ]
@@ -59578,7 +59578,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Anthony Williams",
+      "name": "Tony Williams",
       "party": "D"
      }
     ]
@@ -59591,7 +59591,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "party": "D"
      },
      {
-      "name": "Gregory Bankos Jr.",
+      "name": "Gregory Bankos",
       "party": "R"
      }
     ]
@@ -59604,7 +59604,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "party": "D"
      },
      {
-      "name": "Robert Costello III",
+      "name": "Robert Costello",
       "party": "R"
      }
     ]
@@ -59665,7 +59665,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Martin Flynn",
+      "name": "Marty Flynn",
       "party": "D"
      },
      {
@@ -59686,7 +59686,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "party": "R"
      },
      {
-      "name": "Michael Schonewolf Jr.",
+      "name": "Michael Schonewolf",
       "party": "O",
       "partyLabel": "Green Party"
      }
@@ -59696,7 +59696,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Timothy Kearney",
+      "name": "Tim Kearney",
       "party": "D"
      },
      {
@@ -59739,7 +59739,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Patrick Stefano",
+      "name": "Pat Stefano",
       "party": "R"
      }
     ]
@@ -59875,7 +59875,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Christopher Blazejewski",
+      "name": "Chris Blazejewski",
       "party": "D"
      }
     ]
@@ -60056,7 +60056,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "party": "D"
      },
      {
-      "name": "Patrick Maloney Jr.",
+      "name": "Patrick Maloney",
       "party": "O",
       "partyLabel": "Independent"
      }
@@ -60117,7 +60117,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Thomas Noret",
+      "name": "Tom Noret",
       "party": "D"
      }
     ]
@@ -60126,7 +60126,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Earl Read III",
+      "name": "Earl Read",
       "party": "D"
      }
     ]
@@ -60181,7 +60181,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
    "32": {
     "candidates": [
      {
-      "name": "Robert E. Craven Jr.",
+      "name": "Robert Craven Jr.",
       "party": "D"
      }
     ]
@@ -60234,7 +60234,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Samuel Azzinaro",
+      "name": "Sam Azzinaro",
       "party": "D"
      },
      {
@@ -60269,7 +60269,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Michael Chippendale",
+      "name": "Mike Chippendale",
       "party": "R"
      }
     ]
@@ -60281,7 +60281,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "party": "D"
      },
      {
-      "name": "Michael Riley",
+      "name": "Michael J. Riley",
       "party": "R"
      }
     ]
@@ -60294,7 +60294,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Richard Fascia",
+      "name": "Dick Fascia",
       "party": "R"
      }
     ]
@@ -60303,7 +60303,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Deborah Fellela",
+      "name": "Deb Fellela",
       "party": "D"
      }
     ]
@@ -60312,7 +60312,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Gregory Costantino",
+      "name": "Greg Costantino",
       "party": "D"
      },
      {
@@ -60384,7 +60384,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Robert Phillips",
+      "name": "Bob Phillips",
       "party": "D"
      }
     ]
@@ -60415,7 +60415,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "William O'Brien",
+      "name": "Bill O'Brien",
       "party": "D"
      }
     ]
@@ -60496,7 +60496,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Katherine Kazarian",
+      "name": "Katie Kazarian",
       "party": "D"
      }
     ]
@@ -60581,7 +60581,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Terri-Denise Cortvriend",
+      "name": "Terridenise Cortvriend",
       "party": "D"
      }
     ]
@@ -60722,7 +60722,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Louis DiPalma",
+      "name": "Lou DiPalma",
       "party": "D"
      }
     ]
@@ -60780,7 +60780,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "party": "R"
      },
      {
-      "name": "John Douglas Barr II",
+      "name": "John Barr",
       "party": "O",
       "partyLabel": "Independent"
      },
@@ -60795,7 +60795,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Robert Britto",
+      "name": "Bob Britto",
       "party": "D"
      }
     ]
@@ -60894,7 +60894,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Peter Appollonio Jr.",
+      "name": "Pete Appollonio",
       "party": "D"
      }
     ]
@@ -60912,7 +60912,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Matthew LaMountain",
+      "name": "Matt LaMountain",
       "party": "D"
      }
     ]
@@ -60921,7 +60921,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Pamela Lauria",
+      "name": "Pam Lauria",
       "party": "D"
      }
     ]
@@ -60974,7 +60974,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "V. Susan Sosnowski",
+      "name": "Sue Sosnowski",
       "party": "D"
      }
     ]
@@ -61164,7 +61164,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
    "13": {
     "candidates": [
      {
-      "name": "C. Rauch Wise",
+      "name": "Rauch Wise",
       "party": "D"
      },
      {
@@ -61475,7 +61475,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Robert Harris",
+      "name": "Rob Harris",
       "party": "R"
      }
     ]
@@ -61613,7 +61613,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
    "47": {
     "candidates": [
      {
-      "name": "Justin N. Bennett",
+      "name": "Justin Bennett",
       "party": "D"
      },
      {
@@ -61662,7 +61662,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "J. David Weeks",
+      "name": "David Weeks",
       "party": "D"
      }
     ]
@@ -61735,7 +61735,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
    "58": {
     "candidates": [
      {
-      "name": "Sha Ron Jones",
+      "name": "Sha-Ron Jones",
       "party": "D"
      },
      {
@@ -61854,7 +61854,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "G. Murrell Smith Jr.",
+      "name": "Murrell Smith",
       "party": "R"
      }
     ]
@@ -61929,7 +61929,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Christopher Hart",
+      "name": "Chris Hart",
       "party": "D"
      },
      {
@@ -62035,7 +62035,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Charles Hartz",
+      "name": "Charlie Hartz",
       "party": "R"
      }
     ]
@@ -62044,7 +62044,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "William Clyburn Sr.",
+      "name": "Bill Clyburn",
       "party": "D"
      },
      {
@@ -62082,7 +62082,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
    "85": {
     "candidates": [
      {
-      "name": "Steven Asbill Jr.",
+      "name": "Steven Asbill",
       "party": "D"
      },
      {
@@ -62182,7 +62182,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Jerry Govan Jr.",
+      "name": "Jerry Govan",
       "party": "D"
      },
      {
@@ -62332,7 +62332,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Kevin J. Hardee",
+      "name": "Kevin Hardee",
       "party": "R"
      }
     ]
@@ -62457,7 +62457,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
    "116": {
     "candidates": [
      {
-      "name": "Clay N. Middleton",
+      "name": "Clay Middleton",
       "party": "D"
      },
      {
@@ -62602,7 +62602,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Nicholas Fosness",
+      "name": "Nick Fosness",
       "party": "R"
      },
      {
@@ -63059,7 +63059,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Elizabeth May",
+      "name": "Liz May",
       "party": "R"
      },
      {
@@ -63088,7 +63088,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
    "29": {
     "candidates": [
      {
-      "name": "Gary L. Cammack",
+      "name": "Gary Cammack",
       "party": "R"
      },
      {
@@ -63310,7 +63310,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Ernie Otten Jr.",
+      "name": "Ernie Otten",
       "party": "R"
      }
     ]
@@ -63398,7 +63398,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Larry P. Zikmund",
+      "name": "Larry Zikmund",
       "party": "R"
      }
     ]
@@ -63554,7 +63554,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "J. Sam Marty",
+      "name": "Sam Marty",
       "party": "R"
      }
     ]
@@ -63713,7 +63713,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Rebecca Alexander",
+      "name": "Becky Alexander",
       "party": "R"
      }
     ]
@@ -63865,7 +63865,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Tom Stinnett",
+      "name": "Tommy Stinnett",
       "party": "R"
      },
      {
@@ -64047,7 +64047,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Richard Scarbrough",
+      "name": "Rick Scarbrough",
       "party": "R"
      }
     ]
@@ -64137,7 +64137,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
    "41": {
     "candidates": [
      {
-      "name": "R. Jason Goodman",
+      "name": "Jason Goodman",
       "party": "D"
      },
      {
@@ -64845,7 +64845,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "J. Adam Lowe",
+      "name": "Adam Lowe",
       "party": "R"
      }
     ]
@@ -65158,7 +65158,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Brian E. Harrison",
+      "name": "Brian Harrison",
       "party": "R"
      }
     ]
@@ -65409,7 +65409,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Jeffrey Barry",
+      "name": "Jeff Barry",
       "party": "R"
      }
     ]
@@ -65496,7 +65496,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Sergio Munoz Jr.",
+      "name": "Sergio Muñoz",
       "party": "D"
      }
     ]
@@ -65504,7 +65504,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
    "37": {
     "candidates": [
      {
-      "name": "Oziel Ochoa Jr.",
+      "name": "Oziel Ochoa",
       "party": "D"
      },
      {
@@ -65518,7 +65518,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Erin Gamez",
+      "name": "Erin Gámez",
       "party": "D"
      },
      {
@@ -65667,7 +65667,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "party": "D"
      },
      {
-      "name": "Howard Olsen IV",
+      "name": "Howard Olsen",
       "party": "R"
      }
     ]
@@ -65706,7 +65706,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Wesley Virdell",
+      "name": "Wes Virdell",
       "party": "R"
      }
     ]
@@ -65841,7 +65841,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
    "63": {
     "candidates": [
      {
-      "name": "H. Denise Wooten",
+      "name": "Denise Wooten",
       "party": "D"
      },
      {
@@ -65933,7 +65933,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Mihaela Plesa",
+      "name": "Mihaela Pleșa",
       "party": "D"
      },
      {
@@ -65984,7 +65984,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Eddie Morales Jr.",
+      "name": "Eddie Morales",
       "party": "D"
      },
      {
@@ -65997,7 +65997,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Mary Gonzalez",
+      "name": "Mary González",
       "party": "D"
      }
     ]
@@ -66019,7 +66019,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Vincent Perez",
+      "name": "Vince Perez",
       "party": "D"
      },
      {
@@ -66032,7 +66032,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Joseph Moody",
+      "name": "Joe Moody",
       "party": "D"
      }
     ]
@@ -66182,7 +66182,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Ramon Romero Jr.",
+      "name": "Ramon Romero",
       "party": "D"
      }
     ]
@@ -66321,7 +66321,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Ana-Maria Ramos",
+      "name": "Ana-Maria Rodriguez Ramos",
       "party": "D"
      },
      {
@@ -66334,7 +66334,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Rafael Anchia",
+      "name": "Rafael Anchía",
       "party": "D"
      },
      {
@@ -66347,7 +66347,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Jessica Gonzalez",
+      "name": "Jessica González",
       "party": "D"
      }
     ]
@@ -66457,7 +66457,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "John W. Bryant",
+      "name": "John Bryant",
       "party": "D"
      },
      {
@@ -66521,7 +66521,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Elizabeth Campos",
+      "name": "Liz Campos",
       "party": "D"
      },
      {
@@ -66700,7 +66700,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Mano Deayala",
+      "name": "Mano DeAyala",
       "party": "R"
      }
     ]
@@ -66734,7 +66734,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "John Bucy III",
+      "name": "John Bucy",
       "party": "D"
      },
      {
@@ -66812,7 +66812,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Harold Dutton Jr.",
+      "name": "Harold Dutton",
       "party": "D"
      },
      {
@@ -66864,7 +66864,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Lauren Ashley Simmons",
+      "name": "Lauren Simmons",
       "party": "D"
      },
      {
@@ -67078,12 +67078,12 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
    "24": {
     "candidates": [
      {
-      "name": "Joe P. Herrera",
+      "name": "Joe Herrera",
       "party": "D"
      },
      {
       "incumbent": true,
-      "name": "Peter P. Flores",
+      "name": "Pete Flores",
       "party": "R"
      }
     ]
@@ -67140,7 +67140,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Thomas Peterson",
+      "name": "Tom Peterson",
       "party": "R"
      },
      {
@@ -67207,7 +67207,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Robert Bishop",
+      "name": "Rob Bishop",
       "party": "R"
      },
      {
@@ -67382,7 +67382,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Raymond Ward",
+      "name": "Ray Ward",
       "party": "R"
      }
     ]
@@ -67443,7 +67443,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Grant Amjad Miller",
+      "name": "Grant Miller",
       "party": "D"
      },
      {
@@ -67699,7 +67699,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Steven Eliason",
+      "name": "Steve Eliason",
       "party": "R"
      }
     ]
@@ -67902,7 +67902,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "David Shallenberger",
+      "name": "Dave Shallenberger",
       "party": "R"
      }
     ]
@@ -68012,7 +68012,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "party": "R"
      },
      {
-      "name": "Russell Hatch",
+      "name": "Russ Hatch",
       "party": "O",
       "partyLabel": "Constitution Party"
      }
@@ -68021,7 +68021,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
    "67": {
     "candidates": [
      {
-      "name": "Carl Adam Ingwell",
+      "name": "Carl Ingwell",
       "party": "D"
      },
      {
@@ -68034,7 +68034,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Scott H. Chew",
+      "name": "Scott Chew",
       "party": "R"
      },
      {
@@ -68065,7 +68065,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Carl R. Albrecht",
+      "name": "Carl Albrecht",
       "party": "R"
      },
      {
@@ -68215,15 +68215,15 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Jennifer Plumb",
+      "name": "Jen Plumb",
       "party": "D"
      },
      {
-      "name": "Thaddeus A. Evans",
+      "name": "Thaddeus Evans",
       "party": "R"
      },
      {
-      "name": "J. Lowry Snow",
+      "name": "Lowry Snow",
       "party": "O",
       "partyLabel": "Utah Forward Party"
      }
@@ -68263,7 +68263,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "party": "D"
      },
      {
-      "name": "Ryan L. Mahoney",
+      "name": "Ryan Mahoney",
       "party": "R"
      },
      {
@@ -68285,7 +68285,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
    "18": {
     "candidates": [
      {
-      "name": "A. Dane Anderson",
+      "name": "Dane Anderson",
       "party": "D"
      },
      {
@@ -68311,7 +68311,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Ronald Winterton",
+      "name": "Ron Winterton",
       "party": "R"
      },
      {
@@ -68355,7 +68355,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
    "28": {
     "candidates": [
      {
-      "name": "Richard S. Robillard",
+      "name": "Richard Robillard",
       "party": "D"
      },
      {
@@ -68509,7 +68509,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Timothy Corcoran II",
+      "name": "Timothy Corcoran",
       "party": "D"
      },
      {
@@ -68532,7 +68532,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "party": "D"
      },
      {
-      "name": "Victor Harwood Jr.",
+      "name": "Victor Harwood",
       "party": "R"
      }
     ]
@@ -68600,7 +68600,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Debra Powers",
+      "name": "Debbie Powers",
       "party": "R"
      }
     ]
@@ -68613,7 +68613,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Michael Southworth",
+      "name": "Mike Southworth",
       "party": "R"
      }
     ]
@@ -68657,7 +68657,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Deborah Cordz Dolgin",
+      "name": "Debbie Dolgin",
       "party": "R"
      },
      {
@@ -68958,7 +68958,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "party": "R"
      },
      {
-      "name": "Lynn U. Smith",
+      "name": "Lynn Smith",
       "party": "R"
      }
     ],
@@ -69074,7 +69074,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
    "Chittenden-Franklin": {
     "candidates": [
      {
-      "name": "Henry Bonges III",
+      "name": "Henry Bonges",
       "party": "D"
      },
      {
@@ -69088,7 +69088,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Anthony Micklus",
+      "name": "Tony Micklus",
       "party": "R"
      }
     ],
@@ -69156,7 +69156,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Eileen Dickinson",
+      "name": "Lynn Dickinson",
       "party": "R"
      }
     ]
@@ -69186,12 +69186,12 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Thomas Oliver",
+      "name": "Tom Oliver",
       "party": "R"
      },
      {
       "incumbent": true,
-      "name": "Matthew Walker",
+      "name": "Matt Walker",
       "party": "R"
      }
     ],
@@ -69299,7 +69299,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Michael Morgan",
+      "name": "Mike Morgan",
       "party": "R"
      },
      {
@@ -69323,7 +69323,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Daniel Noyes",
+      "name": "Dan Noyes",
       "party": "D"
      },
      {
@@ -69368,7 +69368,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "David Yacovone",
+      "name": "Dave Yacovone",
       "party": "D"
      },
      {
@@ -69390,7 +69390,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Michael Tagliavia",
+      "name": "Mike Tagliavia",
       "party": "R"
      }
     ]
@@ -69476,7 +69476,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Woodman Page",
+      "name": "Woody Page",
       "party": "R"
      }
     ]
@@ -69546,7 +69546,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "William Canfield",
+      "name": "Bill Canfield",
       "party": "R"
      }
     ]
@@ -69568,7 +69568,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "David Bosch",
+      "name": "Dave Bosch",
       "party": "R"
      },
      {
@@ -69612,7 +69612,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "party": "D"
      },
      {
-      "name": "Cynthia Laskevich",
+      "name": "Cindy Laskevich",
       "party": "R"
      }
     ]
@@ -69953,11 +69953,11 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Christopher Morrow",
+      "name": "Chris Morrow",
       "party": "D"
      },
      {
-      "name": "E. Stuart Coleman",
+      "name": "Stuart Coleman",
       "party": "R"
      }
     ]
@@ -70119,7 +70119,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Thomas Charlton",
+      "name": "Tom Charlton",
       "party": "R"
      }
     ]
@@ -70158,7 +70158,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Robert Plunkett",
+      "name": "Rob Plunkett",
       "party": "D"
      },
      {
@@ -70234,7 +70234,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Virginia Lyons",
+      "name": "Ginny Lyons",
       "party": "D"
      },
      {
@@ -70294,7 +70294,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Robert Norris",
+      "name": "Bob Norris",
       "party": "R"
      }
     ],
@@ -70308,7 +70308,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Patrick Brennan",
+      "name": "Pat Brennan",
       "party": "R"
      }
     ]
@@ -70350,17 +70350,17 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "John Morley, III",
+      "name": "John Morley",
       "party": "D"
      },
      {
       "incumbent": true,
-      "name": "John Morley, III",
+      "name": "John Morley",
       "party": "R"
      },
      {
       "incumbent": true,
-      "name": "John Morley, III",
+      "name": "John Morley",
       "party": "D",
       "partyLabel": "Republican Party, Democratic Party"
      }
@@ -70375,7 +70375,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "David Weeks",
+      "name": "Dave Weeks",
       "party": "D"
      },
      {
@@ -70390,7 +70390,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "David Weeks",
+      "name": "Dave Weeks",
       "party": "R"
      },
      {
@@ -70406,7 +70406,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "David Weeks",
+      "name": "Dave Weeks",
       "party": "D",
       "partyLabel": "Republican Party, Democratic Party"
      },
@@ -70588,7 +70588,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "post": "1"
      },
      {
-      "name": "Luc Jasmin III",
+      "name": "Luc Jasmin",
       "party": "D",
       "post": "2"
      },
@@ -70937,7 +70937,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "David Stuebe",
+      "name": "Dave Stuebe",
       "party": "R",
       "post": "2"
      }
@@ -71851,7 +71851,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Deborah Krishnadasan",
+      "name": "Deb Krishnadasan",
       "party": "D"
      },
      {
@@ -72191,7 +72191,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Darrin Madison Jr.",
+      "name": "Darrin Madison",
       "party": "D"
      },
      {
@@ -72372,7 +72372,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Daniel Knodl",
+      "name": "Dan Knodl",
       "party": "R"
      }
     ]
@@ -72519,7 +72519,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Jeffrey Mursau",
+      "name": "Jeff Mursau",
       "party": "R"
      },
      {
@@ -72550,7 +72550,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "William Penterman",
+      "name": "Will Penterman",
       "party": "R"
      }
     ]
@@ -72853,7 +72853,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Robert Donovan",
+      "name": "Bob Donovan",
       "party": "R"
      }
     ]
@@ -72879,7 +72879,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Robert Wittke",
+      "name": "Bob Wittke",
       "party": "R"
      }
     ]
@@ -72931,7 +72931,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "David Armstrong",
+      "name": "Dave Armstrong",
       "party": "R"
      }
     ]
@@ -73160,7 +73160,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Patrick Snyder",
+      "name": "Pat Snyder",
       "party": "R"
      }
     ]
@@ -73199,7 +73199,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Benjamin Franklin",
+      "name": "Ben Franklin",
       "party": "R"
      }
     ]
@@ -73656,7 +73656,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Charles Sheedy",
+      "name": "Chuck Sheedy",
       "party": "R"
      }
     ]
@@ -73836,7 +73836,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
    "21": {
     "candidates": [
      {
-      "name": "Michael Mosteller II",
+      "name": "Michael Mosteller",
       "party": "D"
      },
      {
@@ -73905,7 +73905,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "party": "D"
      },
      {
-      "name": "Gordon Ramey II",
+      "name": "Gordon Ramey",
       "party": "R"
      }
     ]
@@ -74024,7 +74024,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "S. David Green",
+      "name": "David Green",
       "party": "R"
      }
     ]
@@ -74080,7 +74080,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Roy G. Cooper",
+      "name": "Roy Cooper",
       "party": "R"
      }
     ]
@@ -74115,7 +74115,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Christopher Toney",
+      "name": "Chris Toney",
       "party": "R"
      }
     ]
@@ -74173,7 +74173,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Denny Canterbury Jr.",
+      "name": "Denny Canterbury",
       "party": "R"
      }
     ]
@@ -74193,7 +74193,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
    "49": {
     "candidates": [
      {
-      "name": "Byron Tucker Jr.",
+      "name": "Byron Tucker",
       "party": "D"
      },
      {
@@ -74338,7 +74338,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
    "59": {
     "candidates": [
      {
-      "name": "Howard Claytor III",
+      "name": "Howard Claytor",
       "party": "D"
      },
      {
@@ -74629,7 +74629,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "David McCormick",
+      "name": "Dave McCormick",
       "party": "R"
      }
     ]
@@ -74651,7 +74651,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "D.R. Jennings",
+      "name": "D. R. Jennings",
       "party": "R"
      },
      {
@@ -74693,7 +74693,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Gary G. Howell",
+      "name": "Gary Howell",
       "party": "R"
      }
     ]
@@ -74723,7 +74723,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "party": "R"
      },
      {
-      "name": "Walter Long Sr.",
+      "name": "Walter Long",
       "party": "O",
       "partyLabel": "Constitution Party"
      }
@@ -74762,7 +74762,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Michael Hite",
+      "name": "Mike Hite",
       "party": "R"
      }
     ]
@@ -74771,7 +74771,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Michael Hornby",
+      "name": "Mike Hornby",
       "party": "R"
      },
      {
@@ -74802,7 +74802,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Charles Horst Sr.",
+      "name": "Chuck Horst",
       "party": "R"
      },
      {
@@ -74837,7 +74837,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "S. Chris Anders",
+      "name": "Chris Anders",
       "party": "R"
      }
     ]
@@ -74876,7 +74876,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "William Ridenour",
+      "name": "Bill Ridenour",
       "party": "R"
      }
     ]
@@ -74977,7 +74977,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "Mark R. Maynard",
+      "name": "Mark Maynard",
       "party": "R"
      }
     ]
@@ -75007,7 +75007,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "party": "D"
      },
      {
-      "name": "Lance V. Wheeler",
+      "name": "Lance Wheeler",
       "party": "R"
      }
     ]
@@ -75046,7 +75046,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
      },
      {
       "incumbent": true,
-      "name": "William Hamilton",
+      "name": "Bill Hamilton",
       "party": "R"
      }
     ]
@@ -75712,7 +75712,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Christopher Knapp",
+      "name": "Chris Knapp",
       "party": "R"
      }
     ]
@@ -75721,7 +75721,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
     "candidates": [
      {
       "incumbent": true,
-      "name": "Lloyd Charles Larsen",
+      "name": "Lloyd Larsen",
       "party": "R"
      },
      {
@@ -75891,7 +75891,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "party": "D"
      },
      {
-      "name": "Robert Davis",
+      "name": "Bob Davis",
       "party": "R"
      },
      {
@@ -75931,7 +75931,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
    "19": {
     "candidates": [
      {
-      "name": "R.J. Kost",
+      "name": "R. J. Kost",
       "party": "R"
      }
     ]

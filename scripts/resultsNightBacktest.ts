@@ -24,7 +24,7 @@
 import { existsSync, readFileSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
-import { countyPresidentialData } from "../data/countyPresidentialData";
+import { countyPresidentialData } from "../lib/countyPresidentialData";
 import { parseCsv } from "../lib/turnout";
 import { countyLoadings } from "../lib/resultsNightLoadings";
 import { DEFAULT_PARAMS, nightObservations, projectRace, tallyChamber, type NeedleParams } from "../lib/resultsNeedle";

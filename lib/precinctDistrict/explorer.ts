@@ -58,6 +58,11 @@ export function needsCrosswalk(config: DistrictConfig, year: number): boolean {
   return eraOfYear(config, year).id !== currentEra(config).id;
 }
 
+/** True when some of a year's precinct rows are estimates (the precinct was drawn differently then). */
+export function hasEstimates(data: PrecinctDistrictData, year: number): boolean {
+  return !!data.results.years[String(year)]?.precincts.some((p) => p.estimated);
+}
+
 /**
  * Precinct rows for a year. On the current universe an older era is carried onto today's
  * precincts through the crosswalk (estimates); on the original universe rows are exact.

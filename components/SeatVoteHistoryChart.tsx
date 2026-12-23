@@ -21,8 +21,8 @@ export default function SeatVoteHistoryChart({
       natDiff: r.nationalDiff != null ? Math.round(r.nationalDiff * 10) / 10 : null,
       demPct: r.demPct,
       repPct: r.repPct,
-      demName: r.demCandidate,
-      repName: r.repCandidate,
+      demName: r.demShown ?? r.demCandidate,
+      repName: r.repShown ?? r.repCandidate,
       special: /special/i.test(r.electionType ?? ""),
       href: r.electionHref,
     }));

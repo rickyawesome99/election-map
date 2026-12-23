@@ -1,6 +1,6 @@
-import { presPastResults } from "@/data/forecastData";
-import { stateLegPresByEra } from "@/data/stateLegPresByEra";
-import { stateLegPres2024 } from "@/data/stateLegPres2024";
+import { presPastResults } from "@/lib/raceData";
+import { stateLegPresByEra } from "@/lib/stateLegPresByEra";
+import { stateLegPres2024 } from "@/lib/stateLegPres2024";
 import { stateLegHistoricalMaps } from "@/data/stateLegHistoricalMaps";
 import type { Chamber } from "@/data/stateLegDistricts";
 
@@ -14,7 +14,7 @@ import type { Chamber } from "@/data/stateLegDistricts";
  *      statewide figure differs from the certified one (a few states are a handful of precincts
  *      short), not that the overlay lost votes.
  *   2. For the CURRENT map only, the overlay's 2024 margin per district against the precinct-exact
- *      figure in data/stateLegPres2024.ts. That is the one cell with an independent answer, so it
+ *      figure in lib/stateLegPres2024.ts. That is the one cell with an independent answer, so it
  *      measures the method's error for the state; the superseded eras inherit it. Districts whose
  *      2024 figure is itself an estimate are excluded, and a state whose pres2024 file came from
  *      the same DRA overlay reads 0.00 by construction.

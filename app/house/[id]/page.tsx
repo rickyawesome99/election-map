@@ -1,6 +1,6 @@
 import { specialById, specialResultRows } from "@/lib/specialElections";
 import Link from "next/link";
-import { houseData, houseDistrictInfo, houseStatewideResults, presPastResults, senateData, senateNoElection, senateHoldovers, electionYear } from "@/data/forecastData";
+import { houseData, houseDistrictInfo, houseStatewideResults, presPastResults, senateData, senateNoElection, senateHoldovers, electionYear } from "@/lib/raceData";
 import { getStatewideMargin, getNationalMargin } from "@/lib/statewideMargins";
 import { statewideRacesInDistrict, statewideHref } from "@/lib/statewideRaces";
 import { pviHistory } from "@/lib/pviHistory";
@@ -34,6 +34,7 @@ import StateTplTrendSection from "@/components/state/StateTplTrendSection";
 import { calculateDistrictModel, getTplFit } from "@/lib/tplCompute";
 import { tplOverTime } from "@/lib/modelSlices";
 import { districtLeanTrend } from "@/lib/leanTrend";
+import { shownCandidate } from "@/lib/standard/names";
 
 
 function statewideRaceHref(stateAbbr: string, raceName: string, year: number): string | undefined {
@@ -132,7 +133,7 @@ export default async function HousePage({ params }: { params: Promise<{ id: stri
   const projectedMargin = card.projectedMargin;
   const forecast = forecastRace(race);
   const countyProjection = projectRaceResults("house", race.id);
-  // The counted result, which the race page shows in place of the projection (archived in data/forecast-final-2026/).
+  // The counted result, which the race page shows in place of the projection (archived in data/forecast-2026/).
   const result = raceResult2026("house", race.id);
   // The race's permanent results page (lib/pastElections.ts), once it is called.
   const resultsHref2026 = pastElectionHref("house", race.name, 2026);
@@ -206,6 +207,8 @@ export default async function HousePage({ params }: { params: Promise<{ id: stri
       raceHref: statewideRaceHref(stateAbbr, res.race, res.year),
       demCandidate: candidates.dem,
       repCandidate: candidates.rep,
+      demShown: shownCandidate(candidates.dem, stateAbbr),
+      repShown: shownCandidate(candidates.rep, stateAbbr),
       stateDiff: stateDistrictCount > 1 && statewideMargin != null && res.year >= (multiDistrictSince[stateAbbr] ?? 0) ? districtMargin + statewideMargin : null,
       nationalDiff: nationalMargin != null ? -districtMargin - nationalMargin : null,
       swing,
@@ -222,6 +225,8 @@ export default async function HousePage({ params }: { params: Promise<{ id: stri
       raceHref: statewideHref(seat.seatId, sw.year),
       demCandidate: sw.result.demCandidate,
       repCandidate: sw.result.repCandidate,
+      demShown: shownCandidate(sw.result.demCandidate, stateAbbr),
+      repShown: shownCandidate(sw.result.repCandidate, stateAbbr),
       demLabel: sw.result.demParty ?? "D",
       repLabel: sw.result.repParty ?? "R",
       demPct: row.demPct,

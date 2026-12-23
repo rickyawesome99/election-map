@@ -52,6 +52,9 @@ def main():
     with open(OUT, "w", newline="") as f:
         w = csv.writer(f, lineterminator="\n"); w.writerow(["path", "bytes", "sha256"]); w.writerows(rows)
     print(f"{len(rows)} files, {sum(b for _, b, _ in rows) / 1e9:.1f} GB -> {OUT}")
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import seal
+    seal.write()  # raw_files.csv sits in data/standard/, so the folder's seal is renewed with it
 
 if __name__ == "__main__":
     main()

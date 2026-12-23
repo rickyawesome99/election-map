@@ -4,14 +4,14 @@ import Link from "next/link";
 import { Fragment, useState, useCallback, useMemo, useSyncExternalStore } from "react";
 import StateLegDistrictMap from "./StateLegDistrictMap";
 import StateLegDistrictTable, { districtRowCount } from "./StateLegDistrictTable";
-import { candidateSlug } from "@/lib/candidateSlug";
+import { candidateAddressSlug } from "@/lib/candidateSlug";
 import StateLegCompositionBox from "./StateLegCompositionBox";
 import type { Chamber, StateLegDistrict } from "@/data/stateLegDistricts";
 import type { StateLegEntry } from "@/data/forecastData";
 import type { ChamberMapInfo } from "@/data/stateLegMapInfo";
 import type { StateLegCalendar } from "@/data/stateLegCalendar";
-import type { StateLegDistrictResult } from "@/data/stateLegResults";
-import type { StateLegPres2024, MapViewMode } from "@/data/stateLegPres2024";
+import type { StateLegDistrictResult } from "@/lib/stateLegResultTypes";
+import type { StateLegPres2024, MapViewMode } from "@/lib/stateLegPres2024Types";
 import { summarizeUpcoming, seatsUpIn } from "@/lib/stateLegUpcoming";
 
 /** "#senate" / "#house" in the URL, or null for anything else. */
@@ -144,7 +144,7 @@ function SelectedDistrictPanel({
               {namedCandidates.map((c, i) => (
                 <div key={i} className="flex items-baseline justify-between gap-2">
                   <span className="min-w-0 truncate" style={{ color: PARTY_COLOR[c.party] }}>
-                    {c.name}
+                    {c.shown ?? c.name}
                     <span className="ml-1 font-bold">({c.party === "O" ? "I" : c.party})</span>
                   </span>
                   <span className="shrink-0 tabular-nums" style={{ color: PARTY_COLOR[c.party] }}>
@@ -812,7 +812,7 @@ export default function StateLegSection({
           resultsYear={activeYear}
           resultsLoading={resultsLoading}
           atlasHref={(key) => districtPath(stateAbbr, activeChamber, key)}
-          candidateHref={(name) => `/candidates/${candidateSlug(name)}-${stateAbbr.toLowerCase()}`}
+          candidateHref={(name) => `/candidates/${candidateAddressSlug(name, null, stateAbbr)}`}
           viewMode={viewMode}
           selectedKey={selectedKey}
           onSelect={setSelectedKey}

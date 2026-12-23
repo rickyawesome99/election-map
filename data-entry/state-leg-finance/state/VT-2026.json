@@ -171,7 +171,7 @@
    },
    {
     "name": "NOYES, DANIEL",
-    "candidate": "Daniel Noyes",
+    "candidate": "Dan Noyes",
     "party": "Democratic",
     "incumbent": true,
     "contributions": 1945,
@@ -281,7 +281,7 @@
    },
    {
     "name": "SMITH, LYNN",
-    "candidate": "Lynn U. Smith",
+    "candidate": "Lynn Smith",
     "party": "Republican",
     "incumbent": false,
     "contributions": 737.5,
@@ -455,7 +455,7 @@
   "Chittenden-Franklin": [
    {
     "name": "BONGES, HENRY A",
-    "candidate": "Henry Bonges III",
+    "candidate": "Henry Bonges",
     "party": "Democratic",
     "incumbent": false,
     "contributions": 3963.22,
@@ -479,7 +479,7 @@
    },
    {
     "name": "MICKLUS, ANTHONY WAYNE",
-    "candidate": "Anthony Micklus",
+    "candidate": "Tony Micklus",
     "party": "Republican",
     "incumbent": true,
     "contributions": 7690,
@@ -523,7 +523,7 @@
   "Rutland-2": [
    {
     "name": "BOSCH, DAVID A.",
-    "candidate": "David Bosch",
+    "candidate": "Dave Bosch",
     "party": "Republican",
     "incumbent": true,
     "contributions": 2520,
@@ -591,7 +591,7 @@
    },
    {
     "name": "OLIVER, THOMAS",
-    "candidate": "Thomas Oliver",
+    "candidate": "Tom Oliver",
     "party": "Republican",
     "incumbent": true,
     "contributions": 4900,
@@ -599,7 +599,7 @@
    },
    {
     "name": "WALKER, MATTHEW EDWIN",
-    "candidate": "Matthew Walker",
+    "candidate": "Matt Walker",
     "party": "Republican",
     "incumbent": true,
     "contributions": 0,
@@ -630,6 +630,14 @@
     "incumbent": false,
     "contributions": 13362.5,
     "expenditures": 11455.66
+   },
+   {
+    "name": "WASZAZAK, EDWARD",
+    "candidate": "Teddy Waszazak",
+    "party": "Democratic",
+    "incumbent": true,
+    "contributions": 4924,
+    "expenditures": 613.61
    }
   ],
   "Caledonia-Essex": [
@@ -651,7 +659,7 @@
    },
    {
     "name": "DOLGIN, DEBORAH CORDZ",
-    "candidate": "Deborah Cordz Dolgin",
+    "candidate": "Debbie Dolgin",
     "party": "Republican",
     "incumbent": true,
     "contributions": 9366.83,
@@ -757,7 +765,7 @@
    },
    {
     "name": "YACOVONE, DAVID WARREN",
-    "candidate": "David Yacovone",
+    "candidate": "Dave Yacovone",
     "party": "Democratic",
     "incumbent": true,
     "contributions": 5664,
@@ -777,7 +785,7 @@
   "Rutland-10": [
    {
     "name": "CANFIELD, WILLIAM PAUL",
-    "candidate": "William Canfield",
+    "candidate": "Bill Canfield",
     "party": "Republican",
     "incumbent": true,
     "contributions": 2535,
@@ -815,7 +823,7 @@
   "Windsor-Windham": [
    {
     "name": "CHARLTON, THOMAS",
-    "candidate": "Thomas Charlton",
+    "candidate": "Tom Charlton",
     "party": "Republican",
     "incumbent": true,
     "contributions": 10688,
@@ -830,10 +838,44 @@
     "expenditures": 6340.66
    }
   ],
+  "Bennington-4": [
+   {
+    "name": "CLAYTON, ALFORD EDWIN",
+    "candidate": "Al Clayton",
+    "party": "Republican",
+    "incumbent": false,
+    "contributions": 4364.8,
+    "expenditures": 2608
+   },
+   {
+    "name": "FERNANDEZ, MICHAEL",
+    "candidate": "Michael Fernandez",
+    "party": "Other",
+    "incumbent": false,
+    "contributions": 2398.47,
+    "expenditures": 1213.62
+   },
+   {
+    "name": "HUNTER, ROBERT ALAN",
+    "candidate": "Rob Hunter",
+    "party": "Democratic",
+    "incumbent": true,
+    "contributions": 1960,
+    "expenditures": 1316.48
+   },
+   {
+    "name": "WEST, THOMAS",
+    "candidate": "Thomas West",
+    "party": "Democratic",
+    "incumbent": false,
+    "contributions": 8467.5,
+    "expenditures": 6371.61
+   }
+  ],
   "Windham-Windsor-Bennington": [
    {
     "name": "COLEMAN, E. STUART",
-    "candidate": "E. Stuart Coleman",
+    "candidate": "Stuart Coleman",
     "party": "Republican",
     "incumbent": false,
     "contributions": 16805.95,
@@ -841,7 +883,7 @@
    },
    {
     "name": "MORROW, CHRIS",
-    "candidate": "Christopher Morrow",
+    "candidate": "Chris Morrow",
     "party": "Democratic",
     "incumbent": true,
     "contributions": 13060.66,
@@ -877,7 +919,7 @@
    },
    {
     "name": "CORCORAN, TIMOTHY R",
-    "candidate": "Timothy Corcoran II",
+    "candidate": "Timothy Corcoran",
     "party": "Democratic",
     "incumbent": true,
     "contributions": 0,
@@ -975,7 +1017,7 @@
   "Franklin-2": [
    {
     "name": "DICKINSON, EILEEN",
-    "candidate": "Eileen Dickinson",
+    "candidate": "Lynn Dickinson",
     "party": "Republican",
     "incumbent": true,
     "contributions": 5230,
@@ -1099,7 +1141,7 @@
    },
    {
     "name": "HARWOOD, VICTOR KYRLE",
-    "candidate": "Victor Harwood Jr.",
+    "candidate": "Victor Harwood",
     "party": "Republican",
     "incumbent": false,
     "contributions": 0,
@@ -1166,32 +1208,6 @@
     "incumbent": true,
     "contributions": 4103.11,
     "expenditures": 2884.72
-   }
-  ],
-  "Bennington-4": [
-   {
-    "name": "FERNANDEZ, MICHAEL",
-    "candidate": "Michael Fernandez",
-    "party": "Other",
-    "incumbent": false,
-    "contributions": 2398.47,
-    "expenditures": 1213.62
-   },
-   {
-    "name": "HUNTER, ROBERT ALAN",
-    "candidate": "Rob Hunter",
-    "party": "Democratic",
-    "incumbent": true,
-    "contributions": 1960,
-    "expenditures": 1316.48
-   },
-   {
-    "name": "WEST, THOMAS",
-    "candidate": "Thomas West",
-    "party": "Democratic",
-    "incumbent": false,
-    "contributions": 8467.5,
-    "expenditures": 6371.61
    }
   ],
   "Windsor-Orange-2": [
@@ -1269,7 +1285,7 @@
    },
    {
     "name": "SOUTHWORTH, MICHAEL JAMES",
-    "candidate": "Michael Southworth",
+    "candidate": "Mike Southworth",
     "party": "Republican",
     "incumbent": true,
     "contributions": 1851,
@@ -1395,7 +1411,7 @@
    },
    {
     "name": "MORGAN, MICHAEL RONALD",
-    "candidate": "Michael Morgan",
+    "candidate": "Mike Morgan",
     "party": "Republican",
     "incumbent": true,
     "contributions": 31076.35,
@@ -1643,7 +1659,7 @@
   "Rutland-6": [
    {
     "name": "LASKEVICH, CYNTHIA R",
-    "candidate": "Cynthia Laskevich",
+    "candidate": "Cindy Laskevich",
     "party": "Republican",
     "incumbent": false,
     "contributions": 3690,
@@ -1847,7 +1863,7 @@
   "Orleans-2": [
    {
     "name": "PAGE, WOODMAN",
-    "candidate": "Woodman Page",
+    "candidate": "Woody Page",
     "party": "Republican",
     "incumbent": true,
     "contributions": 2550,
@@ -1883,7 +1899,7 @@
   "Caledonia-1": [
    {
     "name": "POWERS, DEBRA LYNN",
-    "candidate": "Debra Powers",
+    "candidate": "Debbie Powers",
     "party": "Republican",
     "incumbent": true,
     "contributions": 13860,
@@ -1957,7 +1973,7 @@
   "Orange-1": [
    {
     "name": "TAGLIAVIA, MICHAEL",
-    "candidate": "Michael Tagliavia",
+    "candidate": "Mike Tagliavia",
     "party": "Republican",
     "incumbent": true,
     "contributions": 7621.9,
@@ -2141,7 +2157,7 @@
    },
    {
     "name": "NORRIS, ROBERT WAYNE",
-    "candidate": "Robert Norris",
+    "candidate": "Bob Norris",
     "party": "Republican",
     "incumbent": true,
     "contributions": 11723.02,
@@ -2167,7 +2183,7 @@
    },
    {
     "name": "PLUNKETT, ROBERT FRANCIS",
-    "candidate": "Robert Plunkett",
+    "candidate": "Rob Plunkett",
     "party": "Democratic",
     "incumbent": true,
     "contributions": 21077.5,
@@ -2193,7 +2209,7 @@
   "Grand Isle": [
    {
     "name": "BRENNAN, PATRICK MICHAEL",
-    "candidate": "Patrick Brennan",
+    "candidate": "Pat Brennan",
     "party": "Republican",
     "incumbent": true,
     "contributions": 71115.6,
@@ -2285,7 +2301,7 @@
    },
    {
     "name": "LYONS, VIRGINIA",
-    "candidate": "Virginia Lyons",
+    "candidate": "Ginny Lyons",
     "party": "Democratic",
     "incumbent": true,
     "contributions": 5962.19,
@@ -2319,7 +2335,7 @@
    },
    {
     "name": "WEEKS, DAVID HART",
-    "candidate": "David Weeks",
+    "candidate": "Dave Weeks",
     "party": "Democratic",
     "incumbent": true,
     "contributions": 13476.82,
@@ -2507,7 +2523,7 @@
   "Orleans": [
    {
     "name": "MORLEY III, JOHN S.",
-    "candidate": "John Morley, III",
+    "candidate": "John Morley",
     "party": "Democratic",
     "incumbent": true,
     "contributions": 10274,

@@ -2,7 +2,7 @@
 // published figure for the same district (data/stateLegBallot2012.ts), wherever both exist. A chamber-year whose
 // districts disagree widely is on different lines in the two sources.
 //   npx tsx scripts/project2012/check-leg-pres-2012.ts
-import { stateLegPres2012ByEra } from "@/data/stateLegPres2012ByEra";
+import { stateLegPres2012ByEra } from "@/lib/stateLegPres2012ByEra";
 import { stateLegBallot2012 } from "@/data/stateLegBallot2012";
 import { stateLegHistoricalMaps } from "@/data/stateLegHistoricalMaps";
 import { indexByNormalizedKey, lookupByDistrictCode } from "@/lib/stateLegDistrictKey";

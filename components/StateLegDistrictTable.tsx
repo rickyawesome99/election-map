@@ -3,8 +3,8 @@ import Link from "next/link";
 
 import { Children, cloneElement, isValidElement, useMemo, useRef, useEffect, useState, type CSSProperties, type ReactElement } from "react";
 import type { Chamber, StateLegDistrict } from "@/data/stateLegDistricts";
-import type { StateLegDistrictResult } from "@/data/stateLegResults";
-import type { StateLegPres2024, MapViewMode } from "@/data/stateLegPres2024";
+import type { StateLegDistrictResult } from "@/lib/stateLegResultTypes";
+import type { StateLegPres2024, MapViewMode } from "@/lib/stateLegPres2024Types";
 import { districtResultMargin, noCountWinner } from "@/lib/useStateLegResults";
 import { isUnassignedResultKey } from "@/lib/stateLegDistrictKey";
 import { fmtMargin } from "@/lib/colorScale";
@@ -242,7 +242,7 @@ export default function StateLegDistrictTable({
                     {margin == null ? (
                       <td colSpan={4} className="py-2 pr-2 md:py-3 md:pr-3 text-right italic" style={{ color: "var(--app-text-very-muted)" }}>
                         {noCountWinner(result) && result.candidates!.filter((c) => c.winner).map((c) => (
-                          <span key={c.name} className="mr-2 not-italic font-semibold" style={{ color: PARTY_COLOR[c.party] }}>{c.name} ({c.party === "O" ? "I" : c.party})</span>
+                          <span key={c.name} className="mr-2 not-italic font-semibold" style={{ color: PARTY_COLOR[c.party] }}>{c.shown ?? c.name} ({c.party === "O" ? "I" : c.party})</span>
                         ))}
                         {result.uncontested ? "Unopposed, no count published" : "No vote count published"}
                       </td>

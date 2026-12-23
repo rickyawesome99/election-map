@@ -1,11 +1,10 @@
 import "server-only";
-import { readFileSync } from "node:fs";
-import { join } from "node:path";
+import { housePieceFileRows } from "@/lib/standard/countyFiles";
 
 // U.S. House results by (district, county), 2016–2024 — data-entry/house_district_county_results.csv,
 // built by scripts/build-house-district-county-results.py — plus 2012 and 2014 from
 // data-entry/house_district_county_results_2012_2014.csv (scripts/project2012/build-house-county-2012-2014.py;
-// a separate file so the model inputs that read the first one do not change). Unlike data/countyHouseData.ts (a county's
+// a separate file so the model inputs that read the first one do not change). Unlike lib/countyHouseData.ts (a county's
 // SUM across every district touching it, for the county pages) a split county has one row per
 // district here. Read with fs on the server so none of its ~20k rows reach the browser.
 
@@ -48,21 +47,12 @@ function load(): YearIndex {
   if (cache) return cache;
   const rows = new Map<string, HouseDistrictCountyRow[]>();
   const gaps = new Map<string, HouseDistrictCountyGap[]>();
-  // Literal paths: Vercel's file tracing needs them.
-  for (const text of [
-    readFileSync(join(process.cwd(), "data-entry", "house_district_county_results.csv"), "utf8"),
-    readFileSync(join(process.cwd(), "data-entry", "house_district_county_results_2012_2014.csv"), "utf8"),
-  ]) {
-  const lines = text.split(/\r?\n/).filter((l) => l.length > 0);
-  const header = lines[0].split(",");
-  const col = (n: string) => header.indexOf(n);
-  const iYear = col("year"), iState = col("state"), iDistrict = col("district"), iFips = col("county_fips"),
-    iName = col("county_name"), iDem = col("dem"), iGop = col("gop"), iOth = col("oth"), iTotal = col("total"),
-    iSource = col("source"), iStatus = col("status"), iGeom = col("geometry"), iSplit = col("split");
-  for (let i = 1; i < lines.length; i++) {
-    // County names never contain commas in this file (they come from the presidential CSV's
-    // county_name column), so a plain split is safe.
-    const c = lines[i].split(",");
+  // Read from data/standard/county/ (lib/standard/countyFiles.ts), 2016-2024 then 2012-2014.
+  const iYear = "year", iState = "state", iDistrict = "district", iFips = "county_fips",
+    iName = "county_name", iDem = "dem", iGop = "gop", iOth = "oth", iTotal = "total",
+    iSource = "source", iStatus = "status", iGeom = "geometry", iSplit = "split";
+  for (const fileRows of [housePieceFileRows("house_pieces"), housePieceFileRows("house_pieces_2012_2014")]) {
+  for (const c of fileRows) {
     const year = c[iYear], state = c[iState], district = c[iDistrict];
     if (c[iStatus] === "missing") {
       // Which district(s) the county belongs to is unknown when the split failed, so the gap is

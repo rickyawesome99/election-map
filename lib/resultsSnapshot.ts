@@ -1,4 +1,5 @@
 import "server-only";
+import { pastFileRows } from "@/lib/standard/records";
 import { raceResult2026, secondOutside } from "@/lib/raceResults2026";
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
@@ -7,6 +8,8 @@ import { parseCsv } from "@/lib/turnout";
 import type { PostElectionRow } from "@/lib/postElectionTypes";
 import type { Party } from "@/lib/resultsTypes";
 import { districtHouse2024 } from "@/lib/housePieces2026";
+import { pres2026LinesFileRows, presByVintageFileRows } from "@/lib/standard/districtFiles";
+import { results2026SeatRows } from "@/lib/results2026Seats";
 
 // The saved results behind the post-election analysis (/overview): data-entry/results_2026_seats.csv, written by
 // hand-run `npm run results-snapshot` (scripts/build-results-snapshot.ts). Read at build; nothing
@@ -31,10 +34,10 @@ export function slotCandidate(cell: string) {
  *  margin on the new lines alone. A seat on unmoved lines with no such race has nothing to compare. */
 export function house2024Baselines(): Map<string, NonNullable<PostElectionRow["housePrev"]>> {
   const redrawn = new Set(parseCsv(readFileSync(join(process.cwd(), "data-entry", "house_redistrict.csv"), "utf8")).filter((r) => r.new_26 === "Yes").map((r) => r.district_name));
-  const presOld = new Map(parseCsv(readFileSync(join(process.cwd(), "data-entry", "pres_by_boundary_vintage.csv"), "utf8")).filter((r) => r.boundary_year === "2024" && r.pres_year === "2024").map((r) => [r.district_name, { margin: num(r.margin), total: num(r.total_votes) }]));
-  const presNew = new Map(parseCsv(readFileSync(join(process.cwd(), "data-entry", "house_pres_2026_dist.csv"), "utf8")).map((r) => [r.code, { margin: ((num(r.pres24_rep) - num(r.pres24_dem)) / num(r.pres24_total)) * 100, total: num(r.pres24_total) }]));
+  const presOld = new Map(presByVintageFileRows().filter((r) => r.boundary_year === "2024" && r.pres_year === "2024").map((r) => [r.district_name, { margin: num(r.margin), total: num(r.total_votes) }]));
+  const presNew = new Map(pres2026LinesFileRows().map((r) => [r.code, { margin: ((num(r.pres24_rep) - num(r.pres24_dem)) / num(r.pres24_total)) * 100, total: num(r.pres24_total) }]));
   const out = new Map<string, NonNullable<PostElectionRow["housePrev"]>>();
-  for (const r of parseCsv(readFileSync(join(process.cwd(), "data-entry", "house_past_results.csv"), "utf8"))) {
+  for (const r of pastFileRows("house")) {
     if (r.year !== "2024") continue;
     const dem = slotCandidate(r.dem_candidate), rep = slotCandidate(r.rep_candidate);
     const contested = classifyEligibility({ demPct: num(r.dem_pct), repPct: num(r.rep_pct), demCandidate: dem.name, repCandidate: rep.name, demParty: dem.party, repParty: rep.party }, r.state_abbr) === "eligible";
@@ -56,7 +59,7 @@ export function house2024Baselines(): Map<string, NonNullable<PostElectionRow["h
  *  party, as partyVotes does. */
 function houseVotesByState(year: number) {
   const votes = new Map<string, { dem: number; rep: number; total: number }>();
-  for (const r of parseCsv(readFileSync(join(process.cwd(), "data-entry", "house_past_results.csv"), "utf8"))) {
+  for (const r of pastFileRows("house")) {
     if (r.year !== String(year)) continue;
     const v = votes.get(r.state_abbr) ?? { dem: 0, rep: 0, total: 0 };
     v.total += num(r.total_votes);
@@ -82,7 +85,7 @@ export function houseNationalPopularVote(year: number): number | null {
 
 export function readResultsSnapshot(): ResultsSnapshot {
   const house24 = house2024Baselines();
-  const raw = parseCsv(readFileSync(join(process.cwd(), "data-entry", "results_2026_seats.csv"), "utf8"));
+  const raw = results2026SeatRows();
   let asOf = 0;
   const rows = raw.map((r): PostElectionRow => {
     asOf = Math.max(asOf, Date.parse(r.fetched_at) || 0);

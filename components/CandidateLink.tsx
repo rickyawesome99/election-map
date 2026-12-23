@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { candidateSlug } from "@/lib/candidateSlug";
+import { candidateAddressSlug } from "@/lib/candidateSlug";
 
 export default function CandidateLink({
   name,
@@ -17,7 +17,7 @@ export default function CandidateLink({
   onClick?: React.MouseEventHandler<HTMLAnchorElement>;
   children?: React.ReactNode;
 }) {
-  const href = `/candidates/${candidateSlug(name, state)}`;
+  const href = `/candidates/${candidateAddressSlug(name, state)}`;
 
   return (
     <Link prefetch={false} href={href} className={className} style={style} onClick={onClick}>

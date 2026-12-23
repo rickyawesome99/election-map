@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import type { StateLegChamberResults } from "@/data/stateLegResults";
+import type { StateLegChamberResults } from "@/lib/stateLegResultTypes";
 import type { Chamber } from "@/data/stateLegDistricts";
 
 /** One state's whole history: election year -> chamber -> that chamber's district results. */
@@ -30,7 +30,7 @@ function load(stateAbbr: string): Promise<StateLegResultsByYear> {
 
 /**
  * Past per-district legislative results for one state, fetched from the static file written by
- * scripts/split-state-leg-results.mjs.
+ * scripts/split-state-leg-results.mjs (removed 2026-12-23, in git history).
  *
  * Deliberately NOT imported: data/stateLegResults.ts holds every state's districts for every year
  * (~3.6 MB) and would land in the bundle of every state legislature page. `enabled` keeps even the

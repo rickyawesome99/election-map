@@ -6,7 +6,7 @@ import type { RaceResult2026 } from "@/lib/raceResults2026";
 
 // A 2026 race's counted result (lib/raceResults2026.ts): the race pages' section that held the
 // projected vote before the election. Same rows and map; the numbers are the saved post-election
-// counts. The projection it replaced is archived in data/forecast-final-2026/.
+// counts. The projection it replaced is archived in data/forecast-2026/.
 
 const fmtInt = (n: number) => n.toLocaleString("en-US");
 const fmtDate = (ms: number) => new Date(ms).toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric", timeZone: "America/New_York" });

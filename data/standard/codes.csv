@@ -1,0 +1,327 @@
+kind,code,state,label,note
+mode,absentee,,Absentee or mail,
+mode,early,,Early in person,
+mode,election_day,,Election day,
+mode,provisional,,Provisional,
+mode,total,,All votes,
+office,agriculture_commissioner,,Agriculture Commissioner,statewide office
+office,attorney_general,,Attorney General,statewide office
+office,auditor,,Auditor,statewide office
+office,board_of_education,,State Board of Education,statewide office
+office,chief_financial_officer,,Chief Financial Officer,statewide office
+office,clerk_of_the_supreme_court,,Clerk of the Supreme Court,statewide office
+office,comptroller,,Comptroller,statewide office
+office,governor,,Governor,
+office,house,,U.S. House,
+office,insurance_commissioner,,Insurance Commissioner,statewide office
+office,labor_commissioner,,Labor Commissioner,statewide office
+office,land_commissioner,,Land Commissioner,statewide office
+office,lieutenant_governor,,Lieutenant Governor,statewide office
+office,president,,President,
+office,public_service_commission,,Public Service Commission,statewide office
+office,railroad_commission,,Railroad Commission,statewide office
+office,secretary_of_state,,Secretary of State,statewide office
+office,senate,,U.S. Senate,
+office,state_house,,State House,
+office,state_mine_inspector,,State Mine Inspector,statewide office
+office,state_senate,,State Senate,
+office,superintendent,,Superintendent of Public Instruction,statewide office
+office,tax_commissioner,,Tax Commissioner,statewide office
+office,treasurer,,Treasurer,statewide office
+office,university_regent,,University Regent,statewide office
+office_name,agriculture_commissioner,AL,Commissioner of Agriculture and Industries,
+office_name,agriculture_commissioner,FL,Commissioner of Agriculture,
+office_name,agriculture_commissioner,GA,Commissioner of Agriculture,
+office_name,agriculture_commissioner,IA,Secretary of Agriculture,
+office_name,agriculture_commissioner,KY,Commissioner of Agriculture,
+office_name,agriculture_commissioner,LA,Commissioner of Agriculture and Forestry,
+office_name,agriculture_commissioner,MS,Commissioner of Agriculture and Commerce,
+office_name,agriculture_commissioner,NC,Commissioner of Agriculture,
+office_name,agriculture_commissioner,ND,Agriculture Commissioner,
+office_name,agriculture_commissioner,SC,Commissioner of Agriculture,
+office_name,agriculture_commissioner,TX,Commissioner of Agriculture,
+office_name,agriculture_commissioner,WV,Commissioner of Agriculture,
+office_name,attorney_general,AL,Attorney General,
+office_name,attorney_general,AR,Attorney General,
+office_name,attorney_general,AZ,Attorney General,
+office_name,attorney_general,CA,Attorney General,
+office_name,attorney_general,CO,Attorney General,
+office_name,attorney_general,CT,Attorney General,
+office_name,attorney_general,DE,Attorney General,
+office_name,attorney_general,FL,Attorney General,
+office_name,attorney_general,GA,Attorney General,
+office_name,attorney_general,IA,Attorney General,
+office_name,attorney_general,ID,Attorney General,
+office_name,attorney_general,IL,Attorney General,
+office_name,attorney_general,IN,Attorney General,
+office_name,attorney_general,KS,Attorney General,
+office_name,attorney_general,KY,Attorney General,
+office_name,attorney_general,LA,Attorney General,
+office_name,attorney_general,MA,Attorney General,
+office_name,attorney_general,MD,Attorney General,
+office_name,attorney_general,MI,Attorney General,
+office_name,attorney_general,MN,Attorney General,
+office_name,attorney_general,MO,Attorney General,
+office_name,attorney_general,MS,Attorney General,
+office_name,attorney_general,MT,Attorney General,
+office_name,attorney_general,NC,Attorney General,
+office_name,attorney_general,ND,Attorney General,
+office_name,attorney_general,NE,Attorney General,
+office_name,attorney_general,NM,Attorney General,
+office_name,attorney_general,NV,Attorney General,
+office_name,attorney_general,NY,Attorney General,
+office_name,attorney_general,OH,Attorney General,
+office_name,attorney_general,OK,Attorney General,
+office_name,attorney_general,OR,Attorney General,
+office_name,attorney_general,PA,Attorney General,
+office_name,attorney_general,RI,Attorney General,
+office_name,attorney_general,SC,Attorney General,
+office_name,attorney_general,SD,Attorney General,
+office_name,attorney_general,TX,Attorney General,
+office_name,attorney_general,UT,Attorney General,
+office_name,attorney_general,VA,Attorney General,
+office_name,attorney_general,VT,Attorney General,
+office_name,attorney_general,WA,Attorney General,
+office_name,attorney_general,WI,Attorney General,
+office_name,attorney_general,WV,Attorney General,
+office_name,auditor,AL,State Auditor,
+office_name,auditor,AR,Auditor of State,
+office_name,auditor,DE,Auditor of Accounts,
+office_name,auditor,IA,Auditor of State,
+office_name,auditor,IN,Auditor of State (State Comptroller),
+office_name,auditor,KY,Auditor of Public Accounts,
+office_name,auditor,MA,Auditor,
+office_name,auditor,MN,State Auditor,
+office_name,auditor,MO,State Auditor,
+office_name,auditor,MS,State Auditor,
+office_name,auditor,MT,State Auditor (Commissioner of Securities and Insurance),
+office_name,auditor,NC,State Auditor,
+office_name,auditor,ND,State Auditor,
+office_name,auditor,NE,Auditor of Public Accounts,
+office_name,auditor,NM,State Auditor,
+office_name,auditor,OH,Auditor of State,
+office_name,auditor,OK,State Auditor and Inspector,
+office_name,auditor,PA,Auditor General,
+office_name,auditor,SD,State Auditor,
+office_name,auditor,UT,State Auditor,
+office_name,auditor,VT,Auditor of Accounts,
+office_name,auditor,WA,Auditor,
+office_name,auditor,WV,Auditor,
+office_name,auditor,WY,Auditor,
+office_name,board_of_education,CO,State Board of Education (at-large seat),
+office_name,chief_financial_officer,FL,Chief Financial Officer,
+office_name,clerk_of_the_supreme_court,MT,Clerk of the Supreme Court,
+office_name,comptroller,CA,State Controller,
+office_name,comptroller,CT,State Comptroller,
+office_name,comptroller,ID,State Controller,
+office_name,comptroller,IL,Comptroller,
+office_name,comptroller,MD,Comptroller,
+office_name,comptroller,NV,State Controller,
+office_name,comptroller,NY,State Comptroller,
+office_name,comptroller,SC,Comptroller General,
+office_name,comptroller,TX,Comptroller of Public Accounts,
+office_name,insurance_commissioner,CA,Insurance Commissioner,
+office_name,insurance_commissioner,DE,Insurance Commissioner,
+office_name,insurance_commissioner,GA,Commissioner of Insurance,
+office_name,insurance_commissioner,KS,Commissioner of Insurance,
+office_name,insurance_commissioner,LA,Commissioner of Insurance,
+office_name,insurance_commissioner,MS,Commissioner of Insurance,
+office_name,insurance_commissioner,NC,Commissioner of Insurance,
+office_name,insurance_commissioner,ND,Insurance Commissioner,
+office_name,insurance_commissioner,OK,Insurance Commissioner,
+office_name,insurance_commissioner,WA,Insurance Commissioner,
+office_name,labor_commissioner,GA,Commissioner of Labor,
+office_name,labor_commissioner,NC,Commissioner of Labor,
+office_name,labor_commissioner,OK,Commissioner of Labor,
+office_name,land_commissioner,AR,Commissioner of State Lands,
+office_name,land_commissioner,NM,Commissioner of Public Lands,
+office_name,land_commissioner,SD,Commissioner of School and Public Lands,
+office_name,land_commissioner,TX,Commissioner of the General Land Office,
+office_name,land_commissioner,WA,Commissioner of Public Lands,
+office_name,lieutenant_governor,AL,Lieutenant Governor,
+office_name,lieutenant_governor,AR,Lieutenant Governor,
+office_name,lieutenant_governor,CA,Lieutenant Governor,
+office_name,lieutenant_governor,DE,Lieutenant Governor,
+office_name,lieutenant_governor,GA,Lieutenant Governor,
+office_name,lieutenant_governor,ID,Lieutenant Governor,
+office_name,lieutenant_governor,LA,Lieutenant Governor,
+office_name,lieutenant_governor,MO,Lieutenant Governor,
+office_name,lieutenant_governor,MS,Lieutenant Governor,
+office_name,lieutenant_governor,NC,Lieutenant Governor,
+office_name,lieutenant_governor,NV,Lieutenant Governor,
+office_name,lieutenant_governor,OK,Lieutenant Governor,
+office_name,lieutenant_governor,RI,Lieutenant Governor,
+office_name,lieutenant_governor,TX,Lieutenant Governor,
+office_name,lieutenant_governor,VA,Lieutenant Governor,
+office_name,lieutenant_governor,VT,Lieutenant Governor,
+office_name,lieutenant_governor,WA,Lieutenant Governor,
+office_name,public_service_commission,AL,Public Service Commission,
+office_name,public_service_commission,GA,Public Service Commission,
+office_name,public_service_commission,ND,Public Service Commission,
+office_name,public_service_commission,OK,Corporation Commission,
+office_name,public_service_commission,SD,Public Utilities Commission,
+office_name,railroad_commission,TX,Railroad Commission,
+office_name,secretary_of_state,AL,Secretary of State,
+office_name,secretary_of_state,AR,Secretary of State,
+office_name,secretary_of_state,AZ,Secretary of State,
+office_name,secretary_of_state,CA,Secretary of State,
+office_name,secretary_of_state,CO,Secretary of State,
+office_name,secretary_of_state,CT,Secretary of the State,
+office_name,secretary_of_state,GA,Secretary of State,
+office_name,secretary_of_state,IA,Secretary of State,
+office_name,secretary_of_state,ID,Secretary of State,
+office_name,secretary_of_state,IL,Secretary of State,
+office_name,secretary_of_state,IN,Secretary of State,
+office_name,secretary_of_state,KS,Secretary of State,
+office_name,secretary_of_state,KY,Secretary of State,
+office_name,secretary_of_state,LA,Secretary of State,
+office_name,secretary_of_state,MA,Secretary of the Commonwealth,
+office_name,secretary_of_state,MI,Secretary of State,
+office_name,secretary_of_state,MN,Secretary of State,
+office_name,secretary_of_state,MO,Secretary of State,
+office_name,secretary_of_state,MS,Secretary of State,
+office_name,secretary_of_state,MT,Secretary of State,
+office_name,secretary_of_state,NC,Secretary of State,
+office_name,secretary_of_state,ND,Secretary of State,
+office_name,secretary_of_state,NE,Secretary of State,
+office_name,secretary_of_state,NM,Secretary of State,
+office_name,secretary_of_state,NV,Secretary of State,
+office_name,secretary_of_state,OH,Secretary of State,
+office_name,secretary_of_state,OR,Secretary of State,
+office_name,secretary_of_state,RI,Secretary of State,
+office_name,secretary_of_state,SC,Secretary of State,
+office_name,secretary_of_state,SD,Secretary of State,
+office_name,secretary_of_state,VT,Secretary of State,
+office_name,secretary_of_state,WA,Secretary of State,
+office_name,secretary_of_state,WI,Secretary of State,
+office_name,secretary_of_state,WV,Secretary of State,
+office_name,secretary_of_state,WY,Secretary of State,
+office_name,state_mine_inspector,AZ,State Mine Inspector,
+office_name,state_senate,NE,Legislature,"one chamber, nonpartisan ballot"
+office_name,superintendent,AZ,Superintendent of Public Instruction,
+office_name,superintendent,GA,State School Superintendent,
+office_name,superintendent,ID,Superintendent of Public Instruction,
+office_name,superintendent,IN,Superintendent of Public Instruction,
+office_name,superintendent,MT,Superintendent of Public Instruction,
+office_name,superintendent,NC,Superintendent of Public Instruction,
+office_name,superintendent,OK,Superintendent of Public Instruction,
+office_name,superintendent,SC,Superintendent of Education,
+office_name,superintendent,WY,Superintendent of Public Instruction,
+office_name,tax_commissioner,ND,Tax Commissioner,
+office_name,treasurer,AL,State Treasurer,
+office_name,treasurer,AR,State Treasurer,
+office_name,treasurer,AZ,State Treasurer,
+office_name,treasurer,CA,State Treasurer,
+office_name,treasurer,CO,State Treasurer,
+office_name,treasurer,CT,State Treasurer,
+office_name,treasurer,DE,State Treasurer,
+office_name,treasurer,IA,Treasurer of State,
+office_name,treasurer,ID,State Treasurer,
+office_name,treasurer,IL,Treasurer,
+office_name,treasurer,IN,Treasurer of State,
+office_name,treasurer,KS,State Treasurer,
+office_name,treasurer,KY,State Treasurer,
+office_name,treasurer,LA,State Treasurer,
+office_name,treasurer,MA,Treasurer and Receiver-General,
+office_name,treasurer,MO,State Treasurer,
+office_name,treasurer,MS,State Treasurer,
+office_name,treasurer,NC,State Treasurer,
+office_name,treasurer,ND,State Treasurer,
+office_name,treasurer,NE,State Treasurer,
+office_name,treasurer,NM,State Treasurer,
+office_name,treasurer,NV,State Treasurer,
+office_name,treasurer,OH,Treasurer of State,
+office_name,treasurer,OK,State Treasurer,
+office_name,treasurer,OR,State Treasurer,
+office_name,treasurer,PA,State Treasurer,
+office_name,treasurer,RI,General Treasurer,
+office_name,treasurer,SC,State Treasurer,
+office_name,treasurer,SD,State Treasurer,
+office_name,treasurer,UT,State Treasurer,
+office_name,treasurer,VT,State Treasurer,
+office_name,treasurer,WA,Treasurer,
+office_name,treasurer,WI,Treasurer,
+office_name,treasurer,WV,Treasurer,
+office_name,treasurer,WY,Treasurer,
+office_name,university_regent,CO,Regent of the University of Colorado (at-large seat),
+party,D,,Democratic,
+party,G,,Green,
+party,I,,Independent,no party
+party,L,,Libertarian,
+party,O,,Other,any other party; the party as printed is in party_label
+party,R,,Republican,
+party,W,,Write-in,a write-in line or a named write-in candidate; never a side
+round,general,,General election,
+round,primary,,Primary,
+round,question,,Recall question (yes/no),
+round,rcv_final,,"Ranked choice, final round",
+round,rcv_first,,"Ranked choice, first round",
+round,replacement,,Recall replacement contest,
+round,runoff,,Runoff,
+slot,D,,Democratic side,
+slot,O,,neither side,
+slot,R,,Republican side,
+source_kind,compiled,,Compiled by a third party,rank 4
+source_kind,county_official,,"County, official",rank 2
+source_kind,press,,Press or encyclopedia,rank 5
+source_kind,state_certified,,"State, certified",rank 1
+source_kind,state_unofficial,,"State, unofficial",rank 3
+state,AK,,Alaska,FIPS 02
+state,AL,,Alabama,FIPS 01
+state,AR,,Arkansas,FIPS 05
+state,AZ,,Arizona,FIPS 04
+state,CA,,California,FIPS 06
+state,CO,,Colorado,FIPS 08
+state,CT,,Connecticut,FIPS 09
+state,DC,,District of Columbia,FIPS 11
+state,DE,,Delaware,FIPS 10
+state,FL,,Florida,FIPS 12
+state,GA,,Georgia,FIPS 13
+state,HI,,Hawaii,FIPS 15
+state,IA,,Iowa,FIPS 19
+state,ID,,Idaho,FIPS 16
+state,IL,,Illinois,FIPS 17
+state,IN,,Indiana,FIPS 18
+state,KS,,Kansas,FIPS 20
+state,KY,,Kentucky,FIPS 21
+state,LA,,Louisiana,FIPS 22
+state,MA,,Massachusetts,FIPS 25
+state,MD,,Maryland,FIPS 24
+state,ME,,Maine,FIPS 23
+state,MI,,Michigan,FIPS 26
+state,MN,,Minnesota,FIPS 27
+state,MO,,Missouri,FIPS 29
+state,MS,,Mississippi,FIPS 28
+state,MT,,Montana,FIPS 30
+state,NC,,North Carolina,FIPS 37
+state,ND,,North Dakota,FIPS 38
+state,NE,,Nebraska,FIPS 31
+state,NH,,New Hampshire,FIPS 33
+state,NJ,,New Jersey,FIPS 34
+state,NM,,New Mexico,FIPS 35
+state,NV,,Nevada,FIPS 32
+state,NY,,New York,FIPS 36
+state,OH,,Ohio,FIPS 39
+state,OK,,Oklahoma,FIPS 40
+state,OR,,Oregon,FIPS 41
+state,PA,,Pennsylvania,FIPS 42
+state,RI,,Rhode Island,FIPS 44
+state,SC,,South Carolina,FIPS 45
+state,SD,,South Dakota,FIPS 46
+state,TN,,Tennessee,FIPS 47
+state,TX,,Texas,FIPS 48
+state,US,,United States,national rows in aggregates
+state,UT,,Utah,FIPS 49
+state,VA,,Virginia,FIPS 51
+state,VT,,Vermont,FIPS 50
+state,WA,,Washington,FIPS 53
+state,WI,,Wisconsin,FIPS 55
+state,WV,,West Virginia,FIPS 54
+state,WY,,Wyoming,FIPS 56
+status,contested,,Contested,
+status,no_count,,Filled without a published count,
+status,uncontested,,One candidate,
+type,recall,,Recall,
+type,regular,,Regular election,
+type,retention,,Retention vote,
+type,special,,Special election,

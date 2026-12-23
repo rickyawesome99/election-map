@@ -55,7 +55,24 @@ export function candidateSlugAlias(slug: string): string | null {
   return aliases[slug] ?? null;
 }
 
-export function getCandidatePagePayload(slug: string): CandidatePagePayload | null {
+let addresses: { byId: Record<string, string>; bySlug: Record<string, string> } | null = null;
+function addressTable() {
+  if (!addresses) {
+    try {
+      addresses = JSON.parse(gunzipSync(fs.readFileSync(join(DIR, "addresses.json.gz"))).toString("utf8")) as { byId: Record<string, string>; bySlug: Record<string, string> };
+    } catch {
+      addresses = { byId: {}, bySlug: {} };
+    }
+  }
+  return addresses;
+}
+
+/** The address of the page a slug reaches: the person's id on the standard's list, else the slug itself. */
+export function candidateAddress(slug: string): string {
+  return addressTable().bySlug[slug] ?? slug;
+}
+
+function bySlug(slug: string): CandidatePagePayload | null {
   const m = /-([a-z]{2})$/.exec(slug);
   if (m) {
     const hit = shard(m[1].toUpperCase())?.[slug];
@@ -64,19 +81,25 @@ export function getCandidatePagePayload(slug: string): CandidatePagePayload | nu
   return shard("federal")?.[slug] ?? null;
 }
 
+/** The page at an address: a person's id, or the slug the page is built under (which redirects to the id). */
+export function getCandidatePagePayload(slug: string): CandidatePagePayload | null {
+  const built = addressTable().byId[slug];
+  return (built ? bySlug(built) : null) ?? bySlug(slug);
+}
+
 /** The candidate page for a person named on a race page, or null when there is none (no dead links). */
 export function candidatePageHref(name: string | null | undefined, state?: string | null): string | null {
   if (!name) return null;
   const slug = candidateSlug(name, state);
   if (!slug) return null;
-  if (getCandidatePagePayload(slug)) return `/candidates/${slug}`;
+  if (getCandidatePagePayload(slug)) return `/candidates/${candidateAddress(slug)}`;
   const alias = candidateSlugAlias(slug);
   if (alias) return `/candidates/${alias}`;
   // A state legislative or down-ballot statewide candidate's page carries the state: "tim-lamb-nd".
   const abbr = state ? (state.length === 2 ? state.toUpperCase() : statesData.find((s) => s.name === state)?.abbr) : undefined;
   if (!abbr) return null;
   const stSlug = `${candidateSlug(name)}-${abbr.toLowerCase()}`;
-  if (stSlug !== slug && getCandidatePagePayload(stSlug)) return `/candidates/${stSlug}`;
+  if (stSlug !== slug && getCandidatePagePayload(stSlug)) return `/candidates/${candidateAddress(stSlug)}`;
   const stAlias = candidateSlugAlias(stSlug);
   return stAlias ? `/candidates/${stAlias}` : null;
 }

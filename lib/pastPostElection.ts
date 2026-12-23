@@ -1,4 +1,5 @@
 import "server-only";
+import { pastFileRows } from "@/lib/standard/records";
 import { outsideRunnerUp } from "@/data/outsideRunnerUps";
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
@@ -8,6 +9,7 @@ import { houseNationalPopularVote, houseStatePopularVote, slotCandidate } from "
 import { parseCsv } from "@/lib/turnout";
 import type { LegChamberResult, LegSeats, PostElectionRow } from "@/lib/postElectionTypes";
 import type { Party } from "@/lib/resultsTypes";
+import { presByVintageFileRows } from "@/lib/standard/districtFiles";
 
 // A past year of the post-election analysis (/overview/[year]), in the 2026 page's shapes, from the historical results
 // files the past-election pages are built on: data-entry/{house,senate,governor,president}_past_results.csv
@@ -94,7 +96,7 @@ function href(office: PastElectionOffice, ids: string[], year: number): string |
  *  latest election the file has on both), or with no D vs R race before, the presidential margin on
  *  the new lines alone. */
 function houseBaselines(year: number, house: Record<string, string>[]): Map<string, NonNullable<PostElectionRow["housePrev"]>> {
-  const vintage = read(join(process.cwd(), "data-entry", "pres_by_boundary_vintage.csv"));
+  const vintage = presByVintageFileRows();
   const presYears = (boundary: number) => new Set(vintage.filter((r) => num(r.boundary_year) === boundary).map((r) => num(r.pres_year)));
   const onBoth = [...presYears(year)].filter((p) => presYears(year - 2).has(p));
   const presYear = onBoth.length ? Math.max(...onBoth) : null;
@@ -167,7 +169,7 @@ function legislature(year: number, abbrOf: Map<string, string>, governors: Recor
 
 export function readPastPostElection(year: number): PastPostElection {
   // The House file names the 50 states plainly (the presidential one has "Nebraska AL").
-  const house = read(join(process.cwd(), "data-entry", "house_past_results.csv"));
+  const house = pastFileRows("house");
   const stateName = new Map(house.map((r) => [r.state_abbr, r.state_name]));
   const abbrOf = new Map([...stateName].map(([abbr, name]) => [name, abbr]));
   const rows: PostElectionRow[] = [];
@@ -183,7 +185,7 @@ export function readPastPostElection(year: number): PastPostElection {
       href("house", [r.district_name.toLowerCase(), r.district_name.replace(/-01$/, "-AL").toLowerCase()], year), housePrev));
   }
 
-  const senate = read(join(process.cwd(), "data-entry", "senate_past_results.csv"));
+  const senate = pastFileRows("senate");
   for (const r of senate) {
     if (num(r.year) !== year || !stateName.has(r.state_abbr)) continue;
     const special = r.type === "Special";
@@ -192,13 +194,13 @@ export function readPastPostElection(year: number): PastPostElection {
     rows.push(row("senate", `${abbr}${special ? "-S" : ""}`, abbr, abbr, stateName.get(abbr)!, special, r, previous(senate.filter((x) => x.state_abbr === abbr && x.class === r.class), year), href("senate", ids, year)));
   }
 
-  const governors = read(join(process.cwd(), "data-entry", "governor_past_results.csv"));
+  const governors = pastFileRows("governor");
   for (const r of governors) {
     if (num(r.year) !== year || !stateName.has(r.state_abbr)) continue;
     rows.push(row("governor", r.state_abbr, r.state_abbr, r.state_abbr, stateName.get(r.state_abbr)!, false, r, previous(governors.filter((x) => x.state_abbr === r.state_abbr), year), href("governor", [r.state_abbr.toLowerCase()], year)));
   }
 
-  const president = read(join(process.cwd(), "data-entry", "president_past_results.csv"));
+  const president = pastFileRows("president");
   for (const r of president) {
     if (num(r.year) !== year || !stateName.has(r.state_abbr)) continue;
     rows.push(row("president", r.state_abbr, r.state_abbr, r.state_abbr, stateName.get(r.state_abbr)!, false, r, previous(president.filter((x) => x.state_abbr === r.state_abbr), year), href("president", [r.state_abbr.toLowerCase()], year)));

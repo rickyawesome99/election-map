@@ -17,7 +17,7 @@
   "2": [
    {
     "name": "Earl Lynn Harris, Jr.",
-    "candidate": "Earl Harris, Jr.",
+    "candidate": "Earl Harris",
     "party": "Democratic",
     "incumbent": true,
     "contributions": 33161.17,
@@ -129,7 +129,7 @@
   "10": [
    {
     "name": "Charles Alva Moseley",
-    "candidate": "Charles Moseley",
+    "candidate": "Chuck Moseley",
     "party": "Democratic",
     "incumbent": true,
     "contributions": 61840.29,
@@ -147,7 +147,7 @@
   "11": [
    {
     "name": "Michael Jerome Aylesworth",
-    "candidate": "Michael J. Aylesworth",
+    "candidate": "Mike Aylesworth",
     "party": "Republican",
     "incumbent": true,
     "contributions": 16475,
@@ -301,7 +301,7 @@
   "21": [
    {
     "name": "Timothy Wesco",
-    "candidate": "Timothy Wesco",
+    "candidate": "Tim Wesco",
     "party": "Republican",
     "incumbent": true,
     "contributions": 38158.76,
@@ -403,7 +403,7 @@
   "28": [
    {
     "name": "JEFFREY ALLEN THOMPSON",
-    "candidate": "Jeffrey Thompson",
+    "candidate": "Jeff Thompson",
     "party": "Republican",
     "incumbent": true,
     "contributions": 361724.22,
@@ -477,7 +477,7 @@
   "33": [
    {
     "name": "John Dale Prescott",
-    "candidate": "John Prescott",
+    "candidate": "JD Prescott",
     "party": "Republican",
     "incumbent": true,
     "contributions": 31605,
@@ -513,7 +513,7 @@
    },
    {
     "name": "Philip G Gift",
-    "candidate": "Philip Gift",
+    "candidate": "Phil Gift",
     "party": "Democratic",
     "incumbent": false,
     "contributions": 7721.19,
@@ -569,7 +569,7 @@
   "39": [
    {
     "name": "Daniel Orlando Lopez",
-    "candidate": "Daniel Lopez",
+    "candidate": "Danny Lopez",
     "party": "Republican",
     "incumbent": true,
     "contributions": 416870.44,
@@ -587,7 +587,7 @@
   "40": [
    {
     "name": "Gregory Earl Steuerwald",
-    "candidate": "Gregory Steuerwald",
+    "candidate": "Greg Steuerwald",
     "party": "Republican",
     "incumbent": true,
     "contributions": 397156.07,
@@ -703,7 +703,7 @@
    },
    {
     "name": "James H Pittsford III",
-    "candidate": "James Pittsford III",
+    "candidate": "James Pittsford",
     "party": "Democratic",
     "incumbent": false,
     "contributions": 38001.44,
@@ -1005,7 +1005,7 @@
   "65": [
    {
     "name": "Christopher David May",
-    "candidate": "Christopher May",
+    "candidate": "Chris May",
     "party": "Republican",
     "incumbent": true,
     "contributions": 38255,
@@ -1113,7 +1113,7 @@
    },
    {
     "name": "James Ronald McClure Jr.",
-    "candidate": "James McClure Jr.",
+    "candidate": "James McClure",
     "party": "Republican",
     "incumbent": false,
     "contributions": 4578.95,
@@ -1141,7 +1141,7 @@
   "73": [
    {
     "name": "Jennifer Meltzer",
-    "candidate": "Jennifer Meltzer",
+    "candidate": "Jenny Meltzer",
     "party": "Republican",
     "incumbent": true,
     "contributions": 45565.49,
@@ -1157,6 +1157,14 @@
    }
   ],
   "74": [
+   {
+    "name": "Stephen Russel Bartels",
+    "candidate": "Steve Bartels",
+    "party": "Republican",
+    "incumbent": true,
+    "contributions": 96653,
+    "expenditures": null
+   },
    {
     "name": "Lena Marie Goffinet",
     "candidate": "Lena Goffinet",
@@ -1225,7 +1233,7 @@
   "79": [
    {
     "name": "Matthew Scott Lehman",
-    "candidate": "Matthew Lehman",
+    "candidate": "Matt Lehman",
     "party": "Republican",
     "incumbent": true,
     "contributions": 203036.6,
@@ -1281,7 +1289,7 @@
   "83": [
    {
     "name": "Christopher Nathan Judy",
-    "candidate": "Christopher Judy",
+    "candidate": "Chris Judy",
     "party": "Republican",
     "incumbent": true,
     "contributions": 53600,
@@ -1317,7 +1325,7 @@
   "85": [
    {
     "name": "Dave Allen Heine",
-    "candidate": "David Heine",
+    "candidate": "Dave Heine",
     "party": "Republican",
     "incumbent": true,
     "contributions": 77250,
@@ -1335,7 +1343,7 @@
   "86": [
    {
     "name": "Edward O DeLaney",
-    "candidate": "Edward DeLaney",
+    "candidate": "Ed DeLaney",
     "party": "Democratic",
     "incumbent": true,
     "contributions": 79580.62,
@@ -1399,7 +1407,7 @@
   "91": [
    {
     "name": "ROBERT BEHNING",
-    "candidate": "Robert Behning",
+    "candidate": "Bob Behning",
     "party": "Republican",
     "incumbent": true,
     "contributions": 51850,
@@ -1445,7 +1453,7 @@
   "95": [
    {
     "name": "John L Bartlett",
-    "candidate": "John L. Bartlett",
+    "candidate": "John Bartlett",
     "party": "Democratic",
     "incumbent": true,
     "contributions": 52493.21,
@@ -1515,7 +1523,7 @@
   "4": [
    {
     "name": "Rodney Pol",
-    "candidate": "Rodney Pol Jr.",
+    "candidate": "Rodney Pol",
     "party": "Democratic",
     "incumbent": true,
     "contributions": 237776.05,
@@ -1659,7 +1667,7 @@
   "22": [
    {
     "name": "Ronnie J. Alting",
-    "candidate": "Ronnie Alting",
+    "candidate": "Ron Alting",
     "party": "Republican",
     "incumbent": true,
     "contributions": 618924.19,
@@ -1830,6 +1838,14 @@
   ],
   "43": [
    {
+    "name": "RANDALL MAXWELL",
+    "candidate": "Randy Maxwell",
+    "party": "Republican",
+    "incumbent": true,
+    "contributions": 88384.58,
+    "expenditures": null
+   },
+   {
     "name": "Byron Edward Holland",
     "candidate": "Byron Holland",
     "party": "Democratic",
@@ -1891,6 +1907,14 @@
     "party": "Republican",
     "incumbent": true,
     "contributions": 53081.35,
+    "expenditures": null
+   },
+   {
+    "name": "Bradley Earl Hochgesang",
+    "candidate": "Brad Hochgesang",
+    "party": "Democratic",
+    "incumbent": false,
+    "contributions": 82712.38,
     "expenditures": null
    }
   ],

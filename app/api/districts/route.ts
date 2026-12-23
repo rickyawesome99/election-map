@@ -2,7 +2,7 @@ import { atlasSliceUrl, districtPath, type AtlasChamber, type AtlasDistrict } fr
 import { NextRequest, NextResponse } from "next/server";
 import { unstable_cache } from "next/cache";
 import { statesData } from "@/data/statesData";
-import { houseData, electionYear, senateData, senateNoElection, senateHoldovers, governorData, governorNoElection, type PastResult } from "@/data/forecastData";
+import { houseData, electionYear, senateData, senateNoElection, senateHoldovers, governorData, governorNoElection, type PastResult } from "@/lib/raceData";
 import { officeholders } from "@/data/officeholders";
 import { findRepresentingDistricts } from "@/lib/districtLookup";
 import type { Chamber, StateLegDistrict } from "@/data/stateLegDistricts";
@@ -173,11 +173,11 @@ function election2026(r: RaceResult2026, abbr: string): SeatElection {
 
 /** A statewide seat's last election from the forecast files' past results (two slots, D and R). */
 function electionFromPast(r: PastResult, abbr: string): SeatElection {
-  const one = (name: string | undefined, party: SeatParty, votes: number | undefined, share: number, incumbent: boolean | undefined): SeatCandidate | null =>
-    name || share > 0 ? { name: name ?? (party === "D" ? "Democrat" : party === "R" ? "Republican" : "Independent"), party, votes: votes ?? null, pct: share, winner: false, incumbent: !!incumbent, photo: candidatePhoto(name, abbr) } : null;
+  const one = (name: string | undefined, party: SeatParty, votes: number | undefined, share: number, incumbent: boolean | undefined, shown?: string): SeatCandidate | null =>
+    name || share > 0 ? { name: shown ?? name ?? (party === "D" ? "Democrat" : party === "R" ? "Republican" : "Independent"), party, votes: votes ?? null, pct: share, winner: false, incumbent: !!incumbent, photo: candidatePhoto(name, abbr) } : null;
   const pair = [
-    one(r.demCandidate, toParty(r.demParty ?? "D"), r.demVotes, r.demPct, r.demIncumbent),
-    one(r.repCandidate, toParty(r.repParty ?? "R"), r.repVotes, r.repPct, r.repIncumbent),
+    one(r.demCandidate, toParty(r.demParty ?? "D"), r.demVotes, r.demPct, r.demIncumbent, r.demShown),
+    one(r.repCandidate, toParty(r.repParty ?? "R"), r.repVotes, r.repPct, r.repIncumbent, r.repShown),
   ].filter((c): c is SeatCandidate => !!c).sort((a, b) => (b.pct ?? 0) - (a.pct ?? 0));
   if (pair[0]) pair[0].winner = true;
   const unopposed = pair.length < 2 || !(pair[1].pct! > 0);

@@ -1,5 +1,5 @@
 import ForecastMap from "@/components/ForecastMap";
-import { electionYear, governorNoElection, senateNoElection } from "@/data/forecastData";
+import { electionYear, governorNoElection, senateNoElection } from "@/lib/raceData";
 import { forecastSummariesFor, outlookData } from "@/lib/final2026";
 import { OutlookHero, OutlookSections } from "@/components/ForecastOutlook";
 

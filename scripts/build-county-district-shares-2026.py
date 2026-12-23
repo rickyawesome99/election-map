@@ -39,8 +39,9 @@ CVAP_VARS = ["B05003_008E", "B05003_012E", "B05003_019E", "B05003_023E"]
 
 def pieces_at_lock():
     """The district-by-county rows as they stood when the 2026 forecast was locked. Fifteen districts were repaired
-    afterwards (scripts/precincts/correct_site_house_counties.py) and this file is an input of the locked model, so a
-    rerun must read what it read then: today's rows with those districts put back from the at-lock copy."""
+    afterwards (scripts/precincts/correct_site_house_counties.py) and this file was an input of the locked model, so a
+    rerun read what it read then. The at-lock copy was removed on 2026-12-23 (the forecast is stored in
+    data/forecast-2026/), so a rerun now reads today's rows and its output is no longer the locked model's input."""
     rows = list(csv.DictReader(open(PIECES)))
     locked_path = os.path.join(ROOT, "data-entry/house_district_county_results_locked2026.csv")
     if not os.path.exists(locked_path):

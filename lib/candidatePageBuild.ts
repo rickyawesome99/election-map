@@ -17,6 +17,7 @@ import { districtResults2026 } from "@/lib/stateLegResults2026";
 import { legWarForRace } from "@/lib/stateLegWar";
 import type { LegWarSlim } from "@/components/tpl/types";
 import { candidateSlug } from "@/lib/candidateSlug";
+import { sharedCandidateName, shownCandidate, shownNameForAddress } from "@/lib/standard/names";
 
 // The heavy side of the candidate pages: joins the federal and state legislative records and
 // computes the per-race figures, for scripts/buildCandidatePages.ts. Only that script imports
@@ -27,9 +28,11 @@ import { candidateSlug } from "@/lib/candidateSlug";
 export function resolveCandidate(slug: string): { federal: ReturnType<typeof getCandidatePage>; leg: StateLegCandidatePage | null } {
   const federal = getCandidatePage(slug);
   let leg = getStateLegCandidatePage(slug);
-  if (federal && !leg) leg = findStateLegCandidate(federal.name, federal.state);
+  // The two records are joined on name and state, so not where the standard's list holds two people of
+  // that name in the state (U.S. Rep. Mike Johnson and the Louisiana state representative).
+  if (federal && !leg && !sharedCandidateName(federal.name, federal.state)) leg = findStateLegCandidate(federal.name, federal.state);
   let fed = federal;
-  if (leg && !fed) {
+  if (leg && !fed && !sharedCandidateName(leg.name, leg.abbr)) {
     const f = getCandidatePage(candidateSlug(leg.name, leg.abbr));
     if (f && f.state === leg.stateName) fed = f;
   }
@@ -204,7 +207,53 @@ function statewideRecord(slug: string): StatewideRecord | null {
   };
 }
 
+/** The payload with every person under their standard name (lib/standard/names.ts). Runs last, on what the page
+ *  draws: every join above reads the source spellings. The photo registry is keyed by the name on file, so a federal
+ *  page whose name changes carries that name as `photoName`. */
+function withShownNames(p: CandidatePagePayload): CandidatePagePayload {
+  const contestants = (r: CandidateResult2026 | null | undefined, st: string, self: string) =>
+    r ? { ...r, contestants: r.contestants.map((c) => ({ ...c, name: c.self ? self : shownCandidate(c.name, st) })) } : r;
+  let federal = p.federal;
+  if (federal) {
+    const name = shownNameForAddress(federal.slug) ?? shownCandidate(federal.name, federal.state);
+    const stateOf = (raceId: string) => raceId.slice(0, 2);
+    federal = {
+      ...federal, name, ...(name !== federal.name ? { photoName: federal.name } : {}),
+      ...(federal.currentRace?.opponent ? { currentRace: { ...federal.currentRace, opponent: { ...federal.currentRace.opponent, name: shownCandidate(federal.currentRace.opponent.name, stateOf(federal.currentRace.id)) } } } : {}),
+      history: federal.history.map((h) => (h.oppName ? { ...h, oppName: shownCandidate(h.oppName, stateOf(h.raceId)) } : h)),
+    };
+  }
+  let leg = p.leg;
+  if (leg) {
+    const abbr = leg.abbr;
+    leg = {
+      ...leg, name: shownNameForAddress(leg.slug) ?? shownCandidate(leg.name, abbr),
+      races: leg.races.map((r) => ({ ...r, others: r.others.map((o) => ({ ...o, name: shownCandidate(o.name, r.abbr) })) })),
+    };
+  }
+  const name = federal?.name ?? leg?.name ?? "";
+  const statewide = p.statewide ? {
+    ...p.statewide, name: federal || leg ? name : shownNameForAddress(p.statewide.slug) ?? shownCandidate(p.statewide.name, p.statewide.abbr),
+    races: p.statewide.races.map((r) => (r.opponent ? { ...r, opponent: { ...r.opponent, name: shownCandidate(r.opponent.name, r.abbr) } } : r)),
+  } : p.statewide;
+  return {
+    ...p, federal, leg, ...(p.statewide !== undefined ? { statewide } : {}),
+    legRaces: p.legRaces.map((x, i) => ({
+      ...x,
+      ...(x.result2026 ? { result2026: contestants(x.result2026, p.leg!.races[i].abbr, name) } : {}),
+      ...(x.war ? { war: { ...x.war, candidate: name, opp: x.war.opp ? { ...x.war.opp, candidate: shownCandidate(x.war.opp.candidate, x.war.state) } : null } } : {}),
+    })),
+    ...(p.historyResults2026 ? { historyResults2026: p.historyResults2026.map((r, i) => contestants(r, p.federal!.history[i].raceId.slice(0, 2), name) ?? null) } : {}),
+    war: p.war.map((r) => ({ ...r, candidate: name })),
+  };
+}
+
 export function buildCandidatePayload(slug: string): CandidatePagePayload | null {
+  const p = buildCandidatePayloadAsFiled(slug);
+  return p && withShownNames(p);
+}
+
+function buildCandidatePayloadAsFiled(slug: string): CandidatePagePayload | null {
   const { federal, leg } = resolveCandidate(slug);
   const statewide = statewideRecord(slug);
   if (!federal && !leg) return statewide ? { federal: null, leg: null, legRaces: [], historyHrefs: [], war: [], statewide } : null;

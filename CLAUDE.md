@@ -1,12 +1,15 @@
 # Election map
 
-## Data standard (in progress, started 2026-12-22)
+## Data standard (structure finished 2026-12-23)
 
-Results data is being moved into one format. Read `docs/data-standard.md` before touching results data.
+Election results are held in one format. Read `docs/data-standard.md` before touching results data.
 
-- `data/standard/` is build output. Never edit a file in it by hand, and never write to it from a script other than the standard build.
-- Hand edits go only in `data/edits/`.
-- Until phase 7 is done: no data corrections, no new data, no audits. Note anything found and make it afterwards through the new route.
-- A phase's old files are removed only after its values and pages match the baseline and the user has approved the listed differences.
-- The 2026 forecast is frozen: never recompute it. Phase 6 only changes how it is stored.
-- Work each phase on its own branch (`data-standard/phase-N`).
+- `data/standard/` is build output and is sealed. Never edit a file in it by hand, and never write to it from a script other than the standard build. `npm run standard:check` (run before every build and in CI) fails if the folder differs from its seal.
+- Every change takes one route: change a source file, an adapter, or a file in `data/edits/`; run `npm run standard:build`; read the report; accept with `npm run standard:build -- --accept --note "..."`. Hand edits go only in `data/edits/`.
+- A correction is a row in `data/edits/corrections.csv` with its old value, source and evidence. Do not write scripts that edit data files in place.
+- New results come from official sources (state or county election offices), through an adapter.
+- The 2026 forecast is frozen: never recompute it. It is stored in `data/forecast-2026/` and guarded by `npm run check-final-2026`.
+- New specials, new or changed results and corrections each have a route: the table under "Routes for new and changed results" in `docs/data-standard.md`. Corrections take `level` total, county, district or precinct.
+- Names: one set, the standard's (`data/standard/candidates.csv`). Loaders hand out standard names; hand-kept candidate lists are put on them with `python3 scripts/standard/apply-names.py --write` (rerun after refreshing such a list or changing a standard name, then `node data-entry/build.js` for the seat lists). Do not add a new name map: add the spelling to `data/edits/candidate_names.csv`. Rename a person with `scripts/standard/rename-candidate.py`, never by hand. A candidate page's address is the person's id; build links with `candidateAddressSlug` or `candidatePageHref`, never `candidateSlug` (a key, not an address); the frozen forecast's names are converted as read (`lib/standard/forecast2026.ts`), its files never. See "Names" in `docs/data-standard.md`.
+- The old in-place edit scripts are gone (git history keeps them). Do not bring that pattern back.
+- Still open, listed in `docs/data-standard.md`: "After phase 7" (parts of the plan not built, among them: source ranking not applied) and "Noted for later" (data items left unchanged). Read both before adding data.

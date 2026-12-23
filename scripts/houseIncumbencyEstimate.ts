@@ -3,7 +3,7 @@
 //   npx tsx --conditions=react-server scripts/houseIncumbencyEstimate.ts
 
 import { calculateDistrictModel, presInterpWeights } from "@/lib/tplCompute";
-import { districtPresidentialData } from "@/data/districtPresidentialData";
+import { districtPresidentialData } from "@/lib/districtPresidentialData";
 // House incumbency, estimated at district level: (margin + money strip, relocated to today's lines,
 // environment removed) − the district's presidential margin interpolated to that year, regressed on
 // the incumbent's sign with a separate intercept per year (and optionally a slope on lean per year).

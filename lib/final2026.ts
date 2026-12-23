@@ -1,21 +1,20 @@
-// ── The final 2026 forecast, read from its frozen files ──────────────────────────────────────────
-// Every page that shows the 2026 forecast reads it from here: data/forecast-final-2026/frozen/,
-// written once from the locked model by scripts/freezeFinal2026.ts. Nothing in this module runs the
-// model, so the live model (lib/tplCompute.ts, lib/forecast.ts, lib/stateLegForecast.ts,
-// lib/countyProjection.ts, lib/turnoutModel.ts …) can change — a new TPL year, a new forecast —
-// without moving a single published 2026 number. `npm run check-final-2026` guards the files.
+// ── The final 2026 forecast, read from its frozen record ─────────────────────────────────────────
+// Every page that shows the 2026 forecast reads it from here: data/forecast-2026/, the flat tables the
+// forecast frozen from the locked model on 2026-11-19 is kept in (lib/standard/forecast2026.ts rebuilds
+// each frozen document from them, value for value). Nothing in this module runs the model, so the live
+// model (lib/tplCompute.ts, lib/forecast.ts, lib/stateLegForecast.ts, lib/countyProjection.ts,
+// lib/turnoutModel.ts …) can change — a new TPL year, a new forecast — without moving a single
+// published 2026 number. `npm run check-final-2026` guards the tables.
 //
 // The functions keep the live modules' names and shapes, so a page switches by changing its import.
-// Race records (names, nominees, past results) still come from data/forecastData.ts; only the
+// Race records (names, nominees, past results) still come from lib/raceData.ts; only the
 // forecast fields are frozen.
 //
-// Server-only. File paths are spelled out with literals at each read (Vercel file tracing, see
-// lib/turnout.ts): never route them through a helper that takes the path.
+// Server-only.
 
 import "server-only";
-import fs from "node:fs";
-import { join } from "node:path";
-import { senateData, governorData, houseData, type RaceForecast, type RaceType } from "@/data/forecastData";
+import { forecast2026Document } from "@/lib/standard/forecast2026";
+import { senateData, governorData, houseData, type RaceForecast, type RaceType } from "@/lib/raceData";
 import type { StateLegDistrict, Chamber } from "@/data/stateLegDistricts";
 import type { ForecastFields, ForecastedRace, ChamberSimulation, SeatTotals } from "@/lib/forecast";
 import type { ForecastSummary } from "@/lib/forecastTypes";
@@ -73,31 +72,31 @@ type StateLegDistricts = {
 };
 
 let racesFile: Record<RaceType, Record<string, ForecastFields>> | null = null;
-const races = (): NonNullable<typeof racesFile> => (racesFile ??= JSON.parse(fs.readFileSync(join(process.cwd(), "data", "forecast-final-2026", "frozen", "races.json"), "utf8")));
+const races = (): NonNullable<typeof racesFile> => (racesFile ??= forecast2026Document("races.json"));
 let cardsFile: Record<RaceType, Record<string, RaceCard>> | null = null;
-const cards = (): NonNullable<typeof cardsFile> => (cardsFile ??= JSON.parse(fs.readFileSync(join(process.cwd(), "data", "forecast-final-2026", "frozen", "race-cards.json"), "utf8")));
+const cards = (): NonNullable<typeof cardsFile> => (cardsFile ??= forecast2026Document("race-cards.json"));
 let chambersFile: Record<RaceType, ChamberSimulation> | null = null;
-const chambersSims = (): NonNullable<typeof chambersFile> => (chambersFile ??= JSON.parse(fs.readFileSync(join(process.cwd(), "data", "forecast-final-2026", "frozen", "chambers.json"), "utf8")));
+const chambersSims = (): NonNullable<typeof chambersFile> => (chambersFile ??= forecast2026Document("chambers.json"));
 let outlookFile: OutlookData | null = null;
-const outlook = (): NonNullable<typeof outlookFile> => (outlookFile ??= JSON.parse(fs.readFileSync(join(process.cwd(), "data", "forecast-final-2026", "frozen", "outlook.json"), "utf8")));
+const outlook = (): NonNullable<typeof outlookFile> => (outlookFile ??= forecast2026Document("outlook.json"));
 let historyFile: ForecastHistory | null = null;
-const history = (): NonNullable<typeof historyFile> => (historyFile ??= JSON.parse(fs.readFileSync(join(process.cwd(), "data", "forecast-final-2026", "frozen", "history.json"), "utf8")));
+const history = (): NonNullable<typeof historyFile> => (historyFile ??= forecast2026Document("history.json"));
 let nationalFile: National | null = null;
-const national = (): NonNullable<typeof nationalFile> => (nationalFile ??= JSON.parse(fs.readFileSync(join(process.cwd(), "data", "forecast-final-2026", "frozen", "national.json"), "utf8")));
+const national = (): NonNullable<typeof nationalFile> => (nationalFile ??= forecast2026Document("national.json"));
 let projectionsFile: { races: Record<RaceType, Record<string, ProjectedRaceResult | null>>; impliedGenericBallot: ImpliedGenericBallot } | null = null;
-const projections = (): NonNullable<typeof projectionsFile> => (projectionsFile ??= JSON.parse(fs.readFileSync(join(process.cwd(), "data", "forecast-final-2026", "frozen", "projections.json"), "utf8")));
+const projections = (): NonNullable<typeof projectionsFile> => (projectionsFile ??= forecast2026Document("projections.json"));
 let turnoutFile: Turnout | null = null;
-const turnout = (): NonNullable<typeof turnoutFile> => (turnoutFile ??= JSON.parse(fs.readFileSync(join(process.cwd(), "data", "forecast-final-2026", "frozen", "turnout.json"), "utf8")));
+const turnout = (): NonNullable<typeof turnoutFile> => (turnoutFile ??= forecast2026Document("turnout.json"));
 let stateLegSummaryFile: StateLegSummary | null = null;
-const stateLegSummary = (): NonNullable<typeof stateLegSummaryFile> => (stateLegSummaryFile ??= JSON.parse(fs.readFileSync(join(process.cwd(), "data", "forecast-final-2026", "frozen", "state-leg-chambers.json"), "utf8")));
+const stateLegSummary = (): NonNullable<typeof stateLegSummaryFile> => (stateLegSummaryFile ??= forecast2026Document("state-leg-chambers.json"));
 let stateLegDistrictsFile: StateLegDistricts | null = null;
-const stateLegDistrictsData = (): NonNullable<typeof stateLegDistrictsFile> => (stateLegDistrictsFile ??= JSON.parse(fs.readFileSync(join(process.cwd(), "data", "forecast-final-2026", "frozen", "state-leg-districts.json"), "utf8")));
+const stateLegDistrictsData = (): NonNullable<typeof stateLegDistrictsFile> => (stateLegDistrictsFile ??= forecast2026Document("state-leg-districts.json"));
 let genericBallotFile: GenericBallotPopularVote | null = null;
-const genericBallot = (): NonNullable<typeof genericBallotFile> => (genericBallotFile ??= JSON.parse(fs.readFileSync(join(process.cwd(), "data", "forecast-final-2026", "frozen", "generic-ballot.json"), "utf8")));
+const genericBallot = (): NonNullable<typeof genericBallotFile> => (genericBallotFile ??= forecast2026Document("generic-ballot.json"));
 let priorsFile: Record<ResultsOffice, PriorsSlice> | null = null;
-const priors = (): NonNullable<typeof priorsFile> => (priorsFile ??= JSON.parse(fs.readFileSync(join(process.cwd(), "data", "forecast-final-2026", "frozen", "results-priors.json"), "utf8")));
+const priors = (): NonNullable<typeof priorsFile> => (priorsFile ??= forecast2026Document("results-priors.json"));
 let precinctFile: Record<string, PrecinctDistrictProjection | null> | null = null;
-const precinct = (): NonNullable<typeof precinctFile> => (precinctFile ??= JSON.parse(fs.readFileSync(join(process.cwd(), "data", "forecast-final-2026", "frozen", "precinct-districts.json"), "utf8")));
+const precinct = (): NonNullable<typeof precinctFile> => (precinctFile ??= forecast2026Document("precinct-districts.json"));
 
 // ── races ───────────────────────────────────────────────────────────────────────────────────────
 
