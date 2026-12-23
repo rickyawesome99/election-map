@@ -339,7 +339,7 @@ Not in the as-reported layer: votes that reached the site as columns on a shapef
 - The file-level `src` list in a precinct file is cumulative and goes stale (PA 2012 still lists three sources it no longer uses); the per-office `src` in `data/precincts/coverage.json` is the reliable one.
 - No builder can write to another folder; a rebuild is known to drift from the stored values in places (Vermont's legislature).
 
-## Phase 5 (done 2026-12-23 on `data-standard/phase-5`; old modules removed)
+## Phase 5 (done 2026-12-23; old modules removed)
 
 Inventory (2026-12-22): 28 file families hold a statewide or national race by congressional or state-legislative district. Congressional, with votes: `data-entry/house_statewide_results.csv` (the main one, patched in place by six scripts), `house_pres_2026_dist.csv`, `statewide/statewide_district_results.csv`, `statewide/gov_senate_district_results_2026.csv`, `pres_by_boundary_vintage.csv` (built from the others), `pres_by_cd_downballot/` (five files), `pres_on_old_lines_precinct.csv`, `pres_2012_fl_2016_lines.csv`, the district rows of `data/firstRoundResults.json`. Congressional, margins only or generated: `data/districtPresidentialData.ts`, `data/presByBoundaryVintage.ts`, `data/districtPres2012.ts` (an estimate), `data/redrawPresMargins.json`, `data/generated/district-ballot.json` (from precincts), `forecastData.ts` `houseStatewideResults` (a copy), `house_2024_pieces_2026_lines.csv`, `statewide_by_cd_2012_2015/`. State legislative: `state-leg-pres2024/` and `data/stateLegPres2024.ts`, `state-leg-pres-by-era/` and `data/stateLegPresByEra.ts`, `state-leg-pres-2012-by-era/`, `state-leg-ballot-2012-2015.json`, `state-leg-pres-redraw-extra/`, `data/generated/state-leg-ballot.json` and `data/precincts/state-leg-ballot-native.json` (from precincts), `public/state-leg-atlas/`, `public/state-leg-tpl/`, `data/stateLegRedistricting.ts`.
 
@@ -398,7 +398,7 @@ Old modules removed on 2026-12-23 after the user's approval: `data/districtPresi
 
 Checked after the removal: `standard:verify-ts` 44 sections, 0 differ (the six tables against their fingerprints); typecheck clean; production build passes; page comparison `phase5b` on a fresh production server, 12,697 pages, 0 changed against `phase5`.
 
-## Phase 6 (done 2026-12-23 on `data-standard/phase-6`; old folders and locked inputs removed)
+## Phase 6 (done 2026-12-23; old folders and locked inputs removed)
 
 The 2026 forecast is a record, so nothing is recomputed: the files it was frozen as are cut into flat tables, and the tables must rebuild those files byte for byte.
 
@@ -427,7 +427,7 @@ Removed with the user's approval (2026-12-23): `data/forecast-final-2026/` and `
 `data-entry/results_2026_seats.csv` and `results_2026_counties.csv` are results files that `npm run results-snapshot` rewrites; their forecast columns repeat the stored forecast (506 of 506 margins equal). They are not forecast storage, so no `night.csv` was made; they belong with the results side in phase 7.
 
 
-## Phase 7 (done 2026-12-23 on `data-standard/phase-7`)
+## Phase 7 (done 2026-12-23)
 
 - **Corrections list:** `data/edits/corrections.csv` holds 2,211 rows, written once by a converter (`corrections-from-old-route.py`, removed with the old route. It was never committed, so git does not hold it; a copy rebuilt from the session record is in the untracked `.standard-work/removed-one-offs/`). Every fix of the old route whose old value is still known has a row: the 54 rows of the correction log nothing read; county figures (856) and legislative candidate totals compared between the copies kept "as at the 2026 lock" (from git) and the standard today; the ten Texas 2024 U.S. House totals (30 rows); 170 district-by-county U.S. House figures. Lines added to or taken out of a result are rows too (`old` or `new` = `absent`): 328 at-lock legislative lines no longer in the result (Alaska's final rounds, replaced slates) and 24 added since. The build finds all 2,211 on file, applies none and sets none aside.
 - **Not written:** 49 at-lock lines that only repeat a candidate (the old copy listed the person twice), and 23 where the district is several races today or the line had no votes.
@@ -449,9 +449,13 @@ Removed with the user's approval (2026-12-23): `data/forecast-final-2026/` and `
 
 A review of phases 0 to 7 against the plan. Nothing below changes a figure by itself; each is a decision or a piece of work that has not been done.
 
-### Before the work is merged
+### Merged (2026-12-23)
 
-- Phases 1 to 7 are uncommitted on `data-standard/phase-7`. Phase 0 is the only part in git.
+- Phase 0 was committed on 2026-12-22; phases 1 to 7 as v4.15 and the built-record cache as v4.16 (see "The built-record cache"), merged into `main` on 2026-12-23 (`fbd807e3f`) and deployed to production from it. The `data-standard/phase-*` branches are deleted; work goes on `main`, the branch Vercel deploys to production.
+- The first Vercel build of v4.15 (a preview) stopped at the 45-minute build limit; v4.16's preview built in 10 m 47 s.
+
+### Checks done before the merge
+
 - The Playwright suite (a CI step) was run again on 2026-12-23 after the name and address changes, against the dev server (`--workers=1`): 244 of 248 in the full run, and the four that failed pass when run again alone (three lost their connection when the dev server restarted itself on its memory limit; `top-performance.spec.ts` waited 5 seconds for a layer that loads on first use and now waits 20). The five tests that failed on the last commit were out of date, not bugs, and are updated: the forecast card and the polls table moved to the race's 2026 results page (`/senate/oh2/2026`, `/senate/nh/2026`); Oklahoma's line now reads "Unopposed, no count published"; the 2018 blend weights changed with the statewide-offices row; 2017 has three state boxes (New Jersey, Virginia and Alabama's Senate special). Six more tests expected the old addresses (`bill-roemer-oh`) or a source spelling ("Adam C. Miller") and now expect the id and the standard name.
 - Generators outside `prebuild` were rerun on 2026-12-23: state-leg money (see "Names"); key areas (output unchanged); `scripts/project2012/build-pres-2012-on-current-lines.py --write` (one figure moved: Wisconsin 8, 4.04 to 3.36, from source files updated on 12-18 and 12-20, before this work). County descriptions are written at render and store nothing.
 - CI checks the seal and the forecast. It does not run `standard:verify-ts`, `standard:verify-past-files`, `standard:precinct-files -- --check` or `standard:state-leg-files -- --check`, so a browser file that no longer matches the standard would pass.
