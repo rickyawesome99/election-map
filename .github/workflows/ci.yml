@@ -43,6 +43,30 @@ jobs:
       - name: Standard folder matches its seal
         run: npm run standard:check
 
+      # The standard's own checks (docs/data-standard.md): the records lib/standard/ builds against the
+      # frozen copies of the files they replaced, and the browser files (precinct results, state-leg
+      # results) against what the standard gives. Each fails on any difference.
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: .github/workflows/ci.yml
+
+      # The precinct check reads the standard's Parquet files; the versions match the Mac that builds the standard.
+      - run: pip install pyarrow==11.0.0 numpy==1.24.3
+
+      - name: Standard records match the files they replaced
+        run: npm run standard:verify-ts
+
+      - name: Standard past-results files match
+        run: npm run standard:verify-past-files
+
+      - name: Precinct browser files match the standard
+        run: npm run standard:precinct-files -- --check
+
+      - name: State-leg browser files match the standard
+        run: npm run standard:state-leg-files -- --check
+
       - name: Build
         run: npm run build
         env:
