@@ -1,13 +1,17 @@
 import "server-only";
+import { readFileSync } from "node:fs";
+import { join } from "node:path";
 import type { PastResult, PresResult } from "@/data/forecastData";
 import type { StateLegChamberResults, StateLegDistrictResult } from "@/lib/stateLegResultTypes";
 import { FILED_NAMES, shownName, STANDARD_YEARS, standardRaces, standardTotals, raceAliasRows, carriedFigureRows, chamberYearRows, codeRows, type Row } from "./tables";
+import { fromSnapshot } from "./snapshot";
 
 // Race results in the shapes the site's pages were written against, built from data/standard/.
 // scripts/standard/verify-records.ts checks every record here against the older data modules, so
 // a loader can move over to this file without a page changing.
 //
 // Reads only ./tables (literal file paths), so a route using this ships just the CSV files it needs.
+// A production build reads the finished records from data/generated/standard-cache/ (./snapshot.ts).
 
 type Index = {
   race: Map<string, Row>;
@@ -84,6 +88,17 @@ type FederalLists = { senate: Map<string, PastResult[]>; governor: Map<string, P
 let federal: FederalLists | null = null;
 function federalLists(): FederalLists {
   if (federal) return federal;
+  const plain = fromSnapshot(
+    "federal-past-results",
+    () => readFileSync(join(process.cwd(), "data", "generated", "standard-cache", "federal-past-results.json"), "utf8"),
+    () => {
+      const f = buildFederalLists();
+      return { senate: Object.fromEntries(f.senate), governor: Object.fromEntries(f.governor), house: Object.fromEntries(f.house) };
+    },
+  );
+  return (federal = { senate: new Map(Object.entries(plain.senate)), governor: new Map(Object.entries(plain.governor)), house: new Map(Object.entries(plain.house)) });
+}
+function buildFederalLists(): FederalLists {
   const ix = load();
   const out: FederalLists = { senate: new Map(), governor: new Map(), house: new Map() };
   // The races a past-results list holds are the ones the older files held: those with a "past results key".
@@ -106,7 +121,7 @@ function federalLists(): FederalLists {
     list.push(rec);
   }
   for (const lists of Object.values(out)) for (const list of lists.values()) list.sort((a, b) => b.year - a.year);
-  return (federal = out);
+  return out;
 }
 
 /** A Senate seat's past results, newest first. `seat` (1 or 2) is the site's own label for the seat and is copied onto each row. */
@@ -121,7 +136,13 @@ export const housePastResultsFor = (state: string, district: number): PastResult
 let pres: Record<string, PresResult[]> | null = null;
 /** Presidential results by state ("ME-01" for a district's elector), newest first. */
 export function presidentialPastResults(): Record<string, PresResult[]> {
-  if (pres) return pres;
+  return (pres ??= fromSnapshot(
+    "presidential-past-results",
+    () => readFileSync(join(process.cwd(), "data", "generated", "standard-cache", "presidential-past-results.json"), "utf8"),
+    buildPresidentialPastResults,
+  ));
+}
+function buildPresidentialPastResults(): Record<string, PresResult[]> {
   const ix = load();
   const out: Record<string, PresResult[]> = {};
   for (const [old, rid] of ix.alias.get("past results key") ?? []) {
@@ -140,7 +161,7 @@ export function presidentialPastResults(): Record<string, PresResult[]> {
     (out[stateAbbr] ??= []).push(row);
   }
   for (const list of Object.values(out)) list.sort((a, b) => b.year - a.year);
-  return (pres = Object.fromEntries(Object.keys(out).sort().map((k) => [k, out[k]])));
+  return Object.fromEntries(Object.keys(out).sort().map((k) => [k, out[k]]));
 }
 
 // ── State legislatures ───────────────────────────────────────────────────────
@@ -152,7 +173,13 @@ let leg: LegResults | null = null;
 
 /** Legislative results as state -> year -> chamber -> districts, the shape of the older results module. */
 export function legislativeResults(): LegResults {
-  if (leg) return leg;
+  return (leg ??= fromSnapshot(
+    "legislative-results",
+    () => readFileSync(join(process.cwd(), "data", "generated", "standard-cache", "legislative-results.json"), "utf8"),
+    buildLegislativeResults,
+  ));
+}
+function buildLegislativeResults(): LegResults {
   const ix = load();
   // district key -> its races (one, or one per numbered seat)
   const byDistrict = new Map<string, string[]>();
@@ -220,7 +247,7 @@ export function legislativeResults(): LegResults {
     if (cy?.note) res.note = cy.note;
     ((out[abbr] ??= {})[year] ??= {})[chamber] = res;
   }
-  return (leg = out);
+  return out;
 }
 
 /** The map (its first election year) a chamber's results for a year were held on, or null for today's map. */
@@ -245,6 +272,15 @@ const text = (n: number | undefined): string => (n == null ? "" : String(n));
 export function pastFileRows(office: PastFileOffice): Row[] {
   const done = pastFiles.get(office);
   if (done) return done;
+  const all = fromSnapshot(
+    "past-file-rows",
+    () => readFileSync(join(process.cwd(), "data", "generated", "standard-cache", "past-file-rows.json"), "utf8"),
+    () => Object.fromEntries((["house", "senate", "governor", "president"] as const).map((o) => [o, buildPastFileRows(o)])) as Record<PastFileOffice, Row[]>,
+  );
+  for (const o of Object.keys(all) as PastFileOffice[]) pastFiles.set(o, all[o]);
+  return pastFiles.get(office) ?? [];
+}
+function buildPastFileRows(office: PastFileOffice): Row[] {
   const ix = load();
   const states = new Map(codeRows().filter((c) => c.kind === "state").map((c) => [c.code, c]));
   const out: { key: number; row: Row }[] = [];
@@ -281,6 +317,5 @@ export function pastFileRows(office: PastFileOffice): Row[] {
     for (const r of rows) { const list = classes.get(r.state_abbr) ?? []; if (!list.includes(r.class)) classes.set(r.state_abbr, [...list, r.class].sort()); }
     for (const r of rows) r.seat = String(classes.get(r.state_abbr)!.indexOf(r.class) + 1);
   }
-  pastFiles.set(office, rows);
   return rows;
 }

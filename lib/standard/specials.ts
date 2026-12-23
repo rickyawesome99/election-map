@@ -5,6 +5,7 @@ import type { SpecialCandidate, SpecialElection, SpecialOffice } from "@/lib/spe
 import { specialCountyFileRows } from "./countyFiles";
 import { shownCandidate } from "./names";
 import { FILED_NAMES, shownName, parseCsv, raceAliasRows, specialDetailRows, standardRaces, standardTotals, STANDARD_YEARS, type Row } from "./tables";
+import { fromSnapshot } from "./snapshot";
 
 // The special-election list in the shape lib/specialElections.ts hands out, built from
 // data/standard/: races/special_details.csv for what the list says about each special, totals for
@@ -23,7 +24,9 @@ const NAME_FIELDS = new Set(["dem_candidate", "rep_candidate", "winner", "vacate
 
 let cache: SpecialElection[] | null = null;
 export function standardSpecials(): SpecialElection[] {
-  if (cache) return cache;
+  return (cache ??= fromSnapshot("specials", () => readFileSync(join(process.cwd(), "data", "generated", "standard-cache", "specials.json"), "utf8"), buildStandardSpecials));
+}
+function buildStandardSpecials(): SpecialElection[] {
   const listCands = new Map<string, Row[]>();
   for (const c of rows(readFileSync(join(process.cwd(), "data", "standard", "races", "special_list_candidates.csv"), "utf8"))) (listCands.get(c.special_id) ?? listCands.set(c.special_id, []).get(c.special_id)!).push(c);
   const listCounties = new Map<string, [string, number, number, number][]>();
@@ -68,5 +71,5 @@ export function standardSpecials(): SpecialElection[] {
     if (counties) e.counties = counties;
     out.push([Number(d.position), e]);
   }
-  return (cache = out.sort((a, b) => a[0] - b[0]).map(([, e]) => e));
+  return out.sort((a, b) => a[0] - b[0]).map(([, e]) => e);
 }

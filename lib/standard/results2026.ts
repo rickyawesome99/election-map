@@ -1,5 +1,8 @@
 import "server-only";
+import { readFileSync } from "node:fs";
+import { join } from "node:path";
 import { shownName, carriedFigureRows, results2026FileRows, sourceDetailRows, standardRaces, standardTotals, type Row } from "./tables";
+import { fromSnapshot } from "./snapshot";
 
 // The 2026 official results as rows of data-entry/results-2026/races.csv and candidates.csv,
 // built from data/standard/: races and totals for seats, votes, parties, winners; races/
@@ -12,7 +15,9 @@ type Built = { races: Row[]; candidates: Row[] };
 let cache: Built | null = null;
 
 function build(): Built {
-  if (cache) return cache;
+  return (cache ??= fromSnapshot("results-2026-rows", () => readFileSync(join(process.cwd(), "data", "generated", "standard-cache", "results-2026-rows.json"), "utf8"), buildRows));
+}
+function buildRows(): Built {
   const race = new Map(standardRaces(2026).map((r) => [r.race_id, r]));
   const rows = new Map<string, Row[]>();
   for (const t of standardTotals(2026)) {
@@ -62,7 +67,7 @@ function build(): Built {
       });
     }
   }
-  return (cache = { races, candidates });
+  return { races, candidates };
 }
 
 export const results2026RaceRows = (): Row[] => build().races;

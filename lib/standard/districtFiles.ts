@@ -1,7 +1,10 @@
 import "server-only";
+import { readFileSync } from "node:fs";
+import { join } from "node:path";
 import { FIPS_TO_STATE } from "@/lib/fips";
 import { districtCarriedRows, districtColumns, districtFamily, districtFileRows, districtFormatRows } from "./districtTables";
 import { raceAliasRows, type Row } from "./tables";
+import { fromSnapshot } from "./snapshot";
 
 // By-district results as rows of the by-district files the site read before the standard, built from
 // data/standard/district/: each function hands a loader the rows it read from data-entry/, in the same
@@ -142,7 +145,8 @@ function house(place: string): { state: string; num: number; id: string; name: s
 }
 const str = (v: number | null) => (v === null ? "" : String(v));
 const cache = new Map<string, Row[]>();
-const once = (name: string, build: () => Row[]): Row[] => cache.get(name) ?? cache.set(name, build()).get(name)!;
+/** Built once per process; a production build reads it from data/generated/standard-cache/district-file-{name}.json (./snapshot.ts). */
+const once = (name: string, read: () => string, build: () => Row[]): Row[] => cache.get(name) ?? cache.set(name, fromSnapshot(`district-file-${name}`, read, build)).get(name)!;
 
 /** The pair of printed shares and the margin of one cell, in the file's own text. */
 function shareColumns(store: string, c: DistrictCell): { dem_pct: string; rep_pct: string; margin: string } {
@@ -163,7 +167,7 @@ function raceLabel(race: string, round: string): string {
  * than published also has method, est_pct and method_source (statewide_by_cd_2012_2015/methods.csv).
  */
 export function houseStatewideFileRows(): Row[] {
-  return once("house_statewide", () => districtCells("house_statewide").map((c) => {
+  return once("house_statewide", () => readFileSync(join(process.cwd(), "data", "generated", "standard-cache", "district-file-house_statewide.json"), "utf8"), () => districtCells("house_statewide").map((c) => {
     const S = "house_statewide", h = house(c.place);
     const row: Row = {
       district_id: h.id, district_name: districtCarried(S, c, "district_name") ?? h.name, state_abbr: h.state, state_name: STATE_NAME.get(h.state) ?? "",
@@ -178,7 +182,7 @@ export function houseStatewideFileRows(): Row[] {
 
 /** President 2016, 2020 and 2024 on the 2026 lines, as rows of house_pres_2026_dist.csv (one per district). */
 export function pres2026LinesFileRows(): Row[] {
-  return once("pres_2026_lines", () => {
+  return once("pres_2026_lines", () => readFileSync(join(process.cwd(), "data", "generated", "standard-cache", "district-file-pres_2026_lines.json"), "utf8"), () => {
     const S = "pres_2026_lines", rows = new Map<string, Row>();
     for (const c of districtCells(S)) {
       const h = house(c.place), yy = c.race.slice(2, 4);
@@ -204,7 +208,7 @@ function officeRows(store: "statewide_offices" | "gov_senate_2026", oldId: (race
 }
 /** The down-ballot statewide offices by congressional district, as rows of statewide/statewide_district_results.csv. */
 export function statewideDistrictFileRows(): Row[] {
-  return once("statewide_offices", () => {
+  return once("statewide_offices", () => readFileSync(join(process.cwd(), "data", "generated", "standard-cache", "district-file-statewide_offices.json"), "utf8"), () => {
     const old = new Map<string, string>();
     for (const a of raceAliasRows()) if (a.kind === "statewide race id") old.set(a.race_id, a.old_id);
     return officeRows("statewide_offices", (race) => old.get(race) ?? "");
@@ -212,7 +216,7 @@ export function statewideDistrictFileRows(): Row[] {
 }
 /** Governor and Senate 2026 by congressional district, as rows of statewide/gov_senate_district_results_2026.csv. */
 export function govSenate2026DistrictFileRows(): Row[] {
-  return once("gov_senate_2026", () => officeRows("gov_senate_2026", (race) => {
+  return once("gov_senate_2026", () => readFileSync(join(process.cwd(), "data", "generated", "standard-cache", "district-file-gov_senate_2026.json"), "utf8"), () => officeRows("gov_senate_2026", (race) => {
     const [year, state, office, kind] = race.split("-");
     return `${office}${kind === "special" ? "-special" : ""}-${state}-${year}`;
   }));
@@ -220,7 +224,7 @@ export function govSenate2026DistrictFileRows(): Row[] {
 
 /** President on each House map, as rows of pres_by_boundary_vintage.csv. */
 export function presByVintageFileRows(): Row[] {
-  return once("pres_by_vintage", () => districtStores().filter((s) => s.startsWith("pres_by_vintage_")).sort().flatMap((store) => districtCells(store).map((c) => {
+  return once("pres_by_vintage", () => readFileSync(join(process.cwd(), "data", "generated", "standard-cache", "district-file-pres_by_vintage.json"), "utf8"), () => districtStores().filter((s) => s.startsWith("pres_by_vintage_")).sort().flatMap((store) => districtCells(store).map((c) => {
     const h = house(c.place);
     return {
       boundary_year: store.slice(-4), district_id: h.id, district_name: districtCarried(store, c, "district_name") ?? h.name, pres_year: c.race.slice(0, 4), ...shareColumns(store, c),
@@ -232,14 +236,14 @@ export function presByVintageFileRows(): Row[] {
 /** The Downballot's president by district on one House map ("2012", "2016", "2018", "2020", "2024"), as rows of pres_by_cd_downballot/pres_by_cd_{map}_lines.csv; "fl_2016" = pres_2012_fl_2016_lines.csv. */
 export function downballotFileRows(lines: "2012" | "2016" | "2018" | "2020" | "2024" | "fl_2016"): Row[] {
   const store = lines === "fl_2016" ? "pres_2012_fl_2016" : `downballot_${lines}`;
-  return once(store, () => districtCells(store).map((c) => ({
+  return once(store, () => (store === "downballot_2012" ? readFileSync(join(process.cwd(), "data", "generated", "standard-cache", "district-file-downballot_2012.json"), "utf8") : store === "downballot_2016" ? readFileSync(join(process.cwd(), "data", "generated", "standard-cache", "district-file-downballot_2016.json"), "utf8") : store === "downballot_2018" ? readFileSync(join(process.cwd(), "data", "generated", "standard-cache", "district-file-downballot_2018.json"), "utf8") : store === "downballot_2020" ? readFileSync(join(process.cwd(), "data", "generated", "standard-cache", "district-file-downballot_2020.json"), "utf8") : store === "downballot_2024" ? readFileSync(join(process.cwd(), "data", "generated", "standard-cache", "district-file-downballot_2024.json"), "utf8") : readFileSync(join(process.cwd(), "data", "generated", "standard-cache", "district-file-pres_2012_fl_2016.json"), "utf8")), () => districtCells(store).map((c) => ({
     map: districtCarried(store, c, "map") ?? store.slice(-4), district: house(c.place).name, pres_year: c.race.slice(0, 4), ...shareColumns(store, c), dem_votes: str(c.d), rep_votes: str(c.r),
   })));
 }
 
 /** President on older lines from precinct joins, as rows of pres_on_old_lines_precinct.csv. */
 export function presOldLinesFileRows(): Row[] {
-  return once("pres_old_lines", () => districtCells("pres_old_lines").map((c) => {
+  return once("pres_old_lines", () => readFileSync(join(process.cwd(), "data", "generated", "standard-cache", "district-file-pres_old_lines.json"), "utf8"), () => districtCells("pres_old_lines").map((c) => {
     const S = "pres_old_lines", h = house(c.place);
     return {
       state: h.state, boundary_year: districtCarried(S, c, "boundary_year") ?? c.map, pres_year: c.race.slice(0, 4), district_name: h.name,
@@ -271,11 +275,12 @@ function inOrder<T>(entries: Map<string, T>): Record<string, T> {
   return Object.fromEntries([...entries].sort(([x], [y]) => (x < y ? -1 : x > y ? 1 : 0)));
 }
 const docs = new Map<string, unknown>();
-const docOnce = <T>(name: string, build: () => T): T => (docs.has(name) ? (docs.get(name) as T) : (docs.set(name, build()), docs.get(name) as T));
+/** Built once per process; a production build reads it from data/generated/standard-cache/district-doc-{name}.json (./snapshot.ts). */
+const docOnce = <T>(name: string, read: () => string, build: () => T): T => (docs.has(name) ? (docs.get(name) as T) : (docs.set(name, fromSnapshot(`district-doc-${name}`, read, build)), docs.get(name) as T));
 
 /** President 2024 on today's legislative lines: state -> chamber -> district, as data-entry/state-leg-pres2024/{ST}.json. */
 export function legPres2024Docs(): Record<string, Partial<Record<LegChamberKey, Record<string, LegPresVote>>>> {
-  return docOnce("leg_pres2024", () => {
+  return docOnce("leg_pres2024", () => readFileSync(join(process.cwd(), "data", "generated", "standard-cache", "district-doc-leg_pres2024.json"), "utf8"), () => {
     const S = "leg_pres2024", found = new Map<string, Map<string, LegPresVote>>();
     for (const c of districtCells(S)) {
       const p = legPlace(c.place), v = legVote(S, c, false);
@@ -313,11 +318,11 @@ function eraDistrict(store: string, c: DistrictCell, at: LegPresEraDistrict | un
   return d;
 }
 /** President 2016, 2020 and 2024 on every legislative map: state -> chamber -> era -> district, as data-entry/state-leg-pres-by-era/{ST}.json. */
-export const legPresByEraDocs = (): EraDocs<LegPresEraDistrict> => docOnce("leg_pres_era", () => eraDocs<LegPresEraDistrict>("leg_pres_era", eraDistrict));
+export const legPresByEraDocs = (): EraDocs<LegPresEraDistrict> => docOnce("leg_pres_era", () => readFileSync(join(process.cwd(), "data", "generated", "standard-cache", "district-doc-leg_pres_era.json"), "utf8"), () => eraDocs<LegPresEraDistrict>("leg_pres_era", eraDistrict));
 /** Cells the by-era files lack, as data-entry/state-leg-pres-redraw-extra/{ST}.json. */
-export const legPresRedrawExtraDocs = (): EraDocs<LegPresEraDistrict> => docOnce("leg_pres_redraw_extra", () => eraDocs<LegPresEraDistrict>("leg_pres_redraw_extra", eraDistrict));
+export const legPresRedrawExtraDocs = (): EraDocs<LegPresEraDistrict> => docOnce("leg_pres_redraw_extra", () => readFileSync(join(process.cwd(), "data", "generated", "standard-cache", "district-doc-leg_pres_redraw_extra.json"), "utf8"), () => eraDocs<LegPresEraDistrict>("leg_pres_redraw_extra", eraDistrict));
 /** President 2012 on the legislative lines of 2012 to 2015, as data-entry/state-leg-pres-2012-by-era/{ST}.json. */
-export const legPres2012ByEraDocs = (): EraDocs<LegPresVote> => docOnce("leg_pres2012_era", () => eraDocs<LegPresVote>("leg_pres2012_era", (store, c) => {
+export const legPres2012ByEraDocs = (): EraDocs<LegPresVote> => docOnce("leg_pres2012_era", () => readFileSync(join(process.cwd(), "data", "generated", "standard-cache", "district-doc-leg_pres2012_era.json"), "utf8"), () => eraDocs<LegPresVote>("leg_pres2012_era", (store, c) => {
   const v = legVote(store, c, true), split = districtCarried(store, c, "splitPct");
   if (split !== undefined) v.splitPct = Number(split);
   return v;

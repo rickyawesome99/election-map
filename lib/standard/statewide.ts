@@ -1,5 +1,8 @@
 import "server-only";
+import { readFileSync } from "node:fs";
+import { join } from "node:path";
 import { shownName, carriedFigureRows, raceAliasRows, sourceDetailRows, standardRaces, standardTotals, statewideFileRows, STANDARD_YEARS, type Row } from "./tables";
+import { fromSnapshot } from "./snapshot";
 
 // The tracked statewide offices as rows of data-entry/statewide/statewide_races.csv, built from
 // data/standard/: races and totals for the date, candidates and votes; races/statewide_file.csv
@@ -9,7 +12,9 @@ import { shownName, carriedFigureRows, raceAliasRows, sourceDetailRows, standard
 
 let cache: Row[] | null = null;
 export function statewideRaceRows(): Row[] {
-  if (cache) return cache;
+  return (cache ??= fromSnapshot("statewide-race-rows", () => readFileSync(join(process.cwd(), "data", "generated", "standard-cache", "statewide-race-rows.json"), "utf8"), buildStatewideRaceRows));
+}
+function buildStatewideRaceRows(): Row[] {
   const alias = new Map<string, string>();
   for (const a of raceAliasRows()) if (a.kind === "statewide race id") alias.set(a.old_id, a.race_id);
   const wanted = new Set(alias.values());
@@ -56,5 +61,5 @@ export function statewideRaceRows(): Row[] {
     }
     out.push(rec);
   }
-  return (cache = out);
+  return out;
 }

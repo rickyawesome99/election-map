@@ -113,6 +113,15 @@ One results row = one candidate's votes in one place in one round of one race.
 
 Adapters -> pick source -> apply corrections -> checks -> review report -> the user accepts -> `data/standard/` and a line in `changes.csv`. Until accepted, the build sits in `.standard-work/`.
 
+### The built-record cache (added 2026-12-23)
+
+`data/generated/standard-cache/` holds what the builders in `lib/standard/` return for the sealed standard, as JSON (`npm run standard-cache`, in the prebuild after `standard:check`). It is build output, never a source: it is gitignored, rewritten on every build, and never edited; a change to results still takes the one route above. Why: `next build` loads each route's modules again in every worker, and rebuilding these records from the tables on each load made page generation 2.2× slower (the Vercel build of 2026-12-23 ran 44 minutes and hit the 45-minute limit). With the cache it is faster than before the standard.
+
+- Read only in a production build or server (`lib/standard/snapshot.ts`); `next dev`, tsx scripts and the standard's checks always build from `data/standard/`.
+- `next.config.ts` deletes the folder when its fingerprint (the seal, `lib/standard/*.ts`, the script) does not match, so a stale copy is never read.
+- It is kept out of every serverless function (`outputFileTracingExcludes`): it would add ~77 MB to each. A function without it builds the records as before.
+- A new builder wrapped with `fromSnapshot` must also be called in `scripts/buildStandardCache.ts`; the script fails when a read and the files written do not match.
+
 ## Phases
 
 | | Phase | Passes when |

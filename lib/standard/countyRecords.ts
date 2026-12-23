@@ -1,6 +1,9 @@
 import "server-only";
+import { readFileSync } from "node:fs";
+import { join } from "node:path";
 import { countyCarriedRows, countyColumns, countyFileRows, houseCountyNoteRows, housePieceRows } from "./countyTables";
 import { countyRows } from "./tables";
+import { fromSnapshot } from "./snapshot";
 
 // County results in the shapes the pages were written against (the four county data modules),
 // built from data/standard/county/. Votes are summed from the rows; shares and margins are worked
@@ -94,7 +97,13 @@ function filed(store: string, race: string, round: string, place: string, s: Sid
 type Built = { president: Record<string, CountyEntry>; senate: Record<string, SenateCountyEntry>; governor: Record<string, CountyEntry> };
 let built: Built | null = null;
 function partySumModules(): Built {
-  if (built) return built;
+  return (built ??= fromSnapshot(
+    "county-party-results",
+    () => readFileSync(join(process.cwd(), "data", "generated", "standard-cache", "county-party-results.json"), "utf8"),
+    buildPartySumModules,
+  ));
+}
+function buildPartySumModules(): Built {
   const list = countyList(), c = countyCarried();
   const acc: Record<"president" | "senate" | "governor", Map<string, { state: string; years: Record<number, CountyYearResult>; specialYears: Record<number, CountyYearResult>; nameFrom: [string, string, string, string] }>> = { president: new Map(), senate: new Map(), governor: new Map() };
   for (const f of countyFileRows()) {
@@ -126,7 +135,7 @@ function partySumModules(): Built {
     }
     return out;
   };
-  return (built = { president: finish("president", false), senate: finish<SenateCountyEntry>("senate", true), governor: finish("governor", false) });
+  return { president: finish("president", false), senate: finish<SenateCountyEntry>("senate", true), governor: finish("governor", false) };
 }
 
 export const countyPresidentialResults = (): Record<string, CountyEntry> => partySumModules().president;
@@ -136,7 +145,13 @@ export const countyGovernorResults = (): Record<string, CountyEntry> => partySum
 // ── U.S. House: each county is the sum of the districts touching it ──────────
 let house: Record<string, HouseCountyEntry> | null = null;
 export function countyHouseResults(): Record<string, HouseCountyEntry> {
-  if (house) return house;
+  return (house ??= fromSnapshot(
+    "county-house-results",
+    () => readFileSync(join(process.cwd(), "data", "generated", "standard-cache", "county-house-results.json"), "utf8"),
+    buildCountyHouseResults,
+  ));
+}
+function buildCountyHouseResults(): Record<string, HouseCountyEntry> {
   const list = countyList(), c = countyCarried();
   type Acc = { sides: Sides; districts: Set<number> };
   const byYear = new Map<string, Map<string, Acc>>();
@@ -181,7 +196,7 @@ export function countyHouseResults(): Record<string, HouseCountyEntry> {
       e.years[Number(year)] = row;
     }
   }
-  house = {};
-  for (const place of [...out.keys()].sort()) house[place] = out.get(place)!;
-  return house;
+  const sorted: Record<string, HouseCountyEntry> = {};
+  for (const place of [...out.keys()].sort()) sorted[place] = out.get(place)!;
+  return sorted;
 }

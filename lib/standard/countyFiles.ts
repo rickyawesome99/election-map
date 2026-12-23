@@ -1,14 +1,18 @@
 import "server-only";
+import { readFileSync } from "node:fs";
+import { join } from "node:path";
 import { countyCarried, countySums } from "./countyRecords";
 import { countyCarriedRows, countyColumns, countyFileRows, housePieceRows } from "./countyTables";
 import { shownName, countyRows, raceAliasRows, results2026FileRows, sourceDetailRows, specialDetailRows, standardTotals, statewideFileRows, type Row } from "./tables";
+import { fromSnapshot } from "./snapshot";
 
 // County results as rows of the county files the site reads while it runs, built from
 // data/standard/county/: each function hands a loader the rows it read from data-entry/, in the
 // same columns. `npm run standard:verify-ts` compares them with those files.
 
 const cache = new Map<string, Row[]>();
-const once = (name: string, build: () => Row[]): Row[] => cache.get(name) ?? cache.set(name, build()).get(name)!;
+/** Built once per process; a production build reads it from data/generated/standard-cache/county-file-{name}.json (./snapshot.ts). */
+const once = (name: string, read: () => string, build: () => Row[]): Row[] => cache.get(name) ?? cache.set(name, fromSnapshot(`county-file-${name}`, read, build)).get(name)!;
 
 function filedSides(store: string, race: string, round: string, place: string): { dem: number; rep: number; oth: number; total: number } {
   const s = countySums(Number(race.slice(0, 4))).get(`${race}|${round}`)?.get(place);
@@ -25,7 +29,7 @@ function filedSides(store: string, race: string, round: string, place: string): 
  * ("house_pieces_2026"). In 2026 the two census areas Valdez-Cordova was divided into are one row, under Valdez-Cordova.
  */
 export function housePieceFileRows(store: "house_pieces" | "house_pieces_2012_2014" | "house_pieces_2026"): Row[] {
-  return once(store, () => {
+  return once(store, () => (store === "house_pieces" ? readFileSync(join(process.cwd(), "data", "generated", "standard-cache", "county-file-house_pieces.json"), "utf8") : store === "house_pieces_2012_2014" ? readFileSync(join(process.cwd(), "data", "generated", "standard-cache", "county-file-house_pieces_2012_2014.json"), "utf8") : readFileSync(join(process.cwd(), "data", "generated", "standard-cache", "county-file-house_pieces_2026.json"), "utf8")), () => {
     const out: Row[] = [], seen = new Set<string>();
     for (const p of housePieceRows()) {
       if (p.store !== store) continue;
@@ -45,7 +49,7 @@ export function housePieceFileRows(store: "house_pieces" | "house_pieces_2012_20
 
 /** The statewide offices by county, as rows of statewide/statewide_county_results.csv. */
 export function statewideCountyFileRows(): Row[] {
-  return once("statewide", () => {
+  return once("statewide", () => readFileSync(join(process.cwd(), "data", "generated", "standard-cache", "county-file-statewide.json"), "utf8"), () => {
     const old = new Map<string, string>();
     for (const a of raceAliasRows()) if (a.kind === "statewide race id") old.set(a.race_id, a.old_id);
     const out: Row[] = [];
@@ -70,7 +74,7 @@ export function statewideCountyFileRows(): Row[] {
 
 /** Named third candidates by county, as rows of county_third_candidates.csv. */
 export function thirdCandidateFileRows(): Row[] {
-  return once("third", () => {
+  return once("third", () => readFileSync(join(process.cwd(), "data", "generated", "standard-cache", "county-file-third.json"), "utf8"), () => {
     const out: Row[] = [];
     for (const r of countyCarriedRows()) {
       if (r.store !== "third_candidates") continue;
@@ -89,7 +93,7 @@ export function thirdCandidateFileRows(): Row[] {
 
 /** Every candidate's 2026 count by county, as rows of results-2026/counties.csv (its share column is not rebuilt). */
 export function results2026CountyFileRows(): Row[] {
-  return once("2026", () => {
+  return once("2026", () => readFileSync(join(process.cwd(), "data", "generated", "standard-cache", "county-file-2026.json"), "utf8"), () => {
     const file = new Map(results2026FileRows().map((f) => [f.standard_race_id, f]));
     const source = new Map<string, string>();
     for (const s of sourceDetailRows()) if (s.race_id.startsWith("2026-")) source.set(s.race_id, s.source_as_written);
@@ -130,7 +134,7 @@ export function results2026CountyFileRows(): Row[] {
  * list's id: special_id, county (the name), dem_votes, rep_votes, other_votes, total_votes.
  */
 export function specialCountyFileRows(): Row[] {
-  return once("special_list", () => {
+  return once("special_list", () => readFileSync(join(process.cwd(), "data", "generated", "standard-cache", "county-file-special_list.json"), "utf8"), () => {
     const names = new Map(countyRows().map((c) => [c.county_id, c.name]));
     const special = new Map<string, string[]>();
     for (const d of specialDetailRows()) if (d.race_id) (special.get(d.race_id) ?? special.set(d.race_id, []).get(d.race_id)!).push(d.special_id);
