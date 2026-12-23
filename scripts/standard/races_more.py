@@ -1,0 +1,499 @@
+"""Races and certified totals (phase 2), the other three sources:
+
+- `results_2026`: the 2026 official-results tables (data-entry/results-2026/races.csv, candidates.csv)
+- `statewide`:    the tracked statewide offices (data-entry/statewide/statewide_races.csv)
+- `specials`:     the special-election list (data-entry/specials/special_elections.csv and its county rows)
+
+Each returns races, totals, aliases, problems, and each has a round trip that rebuilds the
+figures its source file holds from the standard rows.
+"""
+import collections
+import csv
+import json
+import os
+import re
+
+import ids as I
+from races import NON_CANDIDATE, SOURCE_TODAY, election_day
+
+PARTY_ROW = {"D": "Democratic candidates", "R": "Republican candidates", "O": "Other candidates"}
+NH_COUNTY = {"belknap": "BE", "carroll": "CA", "cheshire": "CH", "coos": "CO", "grafton": "GR", "hillsborough": "HI",
+             "merrimack": "ME", "rockingham": "RO", "strafford": "ST", "sullivan": "SU"}
+ORDINALS = {"first": "1st", "second": "2nd", "third": "3rd", "fourth": "4th", "fifth": "5th", "sixth": "6th", "seventh": "7th", "eighth": "8th", "ninth": "9th", "tenth": "10th"}
+
+
+def _int(v):
+    return int(float(v)) if v not in ("", None) else 0
+
+
+def _alnum(s):
+    s = re.sub(r"\b(first|second|third|fourth|fifth|sixth|seventh|eighth|ninth|tenth)\b", lambda m: ORDINALS[m.group(1)], str(s).lower())
+    return re.sub(r"[^a-z0-9]", "", s)
+
+
+class Seats:
+    """A source's spelling of a legislative seat -> the district number on the districts list."""
+
+    def __init__(self, district_rows):
+        self.index = collections.defaultdict(dict)
+        # Maps in use at the end come first, so a number reused across maps reads as today's.
+        for r in sorted(district_rows, key=lambda r: (r["last_year"] != "", r["last_year"]), reverse=False):
+            if r["office"] not in ("state_house", "state_senate"):
+                continue
+            ix = self.index[(r["state"], r["office"])]
+            for form in (_alnum(r["number"]), _alnum(re.sub(r"\band\b|&", "", r["number"].replace("_", " "), flags=re.I))):
+                ix.setdefault(form, r["number"])
+
+    def find(self, state, office, seat):
+        """(district number, post) or None."""
+        ix = self.index[(state, office)]
+        a = _alnum(seat)
+        forms = [a, a.replace("district", ""), a.replace("and", ""), a.replace("senatorialdistrict", ""), a.replace("senatorial", "").replace("district", "")]
+        if state == "NH":
+            m = re.fullmatch(r"([a-z]+?)(?:district)?(\d+)", a)
+            if m and m.group(1) in NH_COUNTY:
+                forms.append(_alnum(NH_COUNTY[m.group(1)] + m.group(2)))
+        for f in forms:
+            if f in ix:
+                return ix[f], ""
+        m = re.fullmatch(r"(\d+)([A-Za-z])", str(seat)) or re.fullmatch(r"(\d+)-P(\d+)", str(seat))
+        if m and m.group(1) in ix:  # Idaho's seat A/B, Washington's position 1/2
+            return ix[m.group(1)], m.group(2)
+        return None
+
+
+# ── 2026 ─────────────────────────────────────────────────────────────────────
+KIND_SOURCE = {"direct": "state_election_office", "civicapi": "civicapi", "certified": "ap_certified", "roster": "ap_roster"}
+PARTY_26 = {"D": ("D", ""), "R": ("R", ""), "L": ("L", ""), "G": ("G", ""), "I": ("I", "")}
+
+
+# Columns of the 2026 results file that describe its own pipeline (labels, feed state, checks):
+# carried as they are until the 2026 results are rebuilt from raw.
+FILE_2026_COLS = ["office", "state", "seat", "special", "race_id", "label", "contest", "candidates_n", "dem_candidate", "rep_candidate", "leader", "leader_party", "called_winner", "called_party", "pct_reporting_feed",
+                  "county_rows", "precinct_rows", "precinct_vote_share", "check_civicapi_total", "check_civicapi_diff_pct", "check_ap_total", "check_ap_diff_pct"]
+
+
+def results_2026(root, names, seats, fips_state, file_rows=None):
+    races, totals, aliases, problems, details = [], [], [], [], []
+    file_rows = [] if file_rows is None else file_rows
+    base = os.path.join(root, "data-entry", "results-2026")
+    cands = collections.defaultdict(list)
+    for c in csv.DictReader(open(os.path.join(base, "candidates.csv"), encoding="utf-8")):
+        cands[(c["office"], c["race_id"])].append(c)
+    skipped = 0
+    for r in csv.DictReader(open(os.path.join(base, "races.csv"), encoding="utf-8")):
+        office, st = r["office"], r["state"]
+        kind = "special" if r["special"] == "1" else "regular"
+        district, post = "", ""
+        if office == "house":
+            district = str(int(r["seat"]))
+        elif office in ("state_house", "state_senate"):
+            hit = seats.find(st, office, r["seat"])
+            if not hit:
+                problems.append(f"2026 {st} {office} seat {r['seat']!r} is not on the districts list")
+                hit = (r["seat"], "")
+            district, post = hit
+        rid = I.race_id(2026, st, office, district or None, post=post or None, kind=kind)
+        total = _int(r["total_votes"])
+        source = KIND_SOURCE[r["source_kind"]]
+        rows, listed = [], 0
+        if r["contest"] == "not_on_ballot":
+            # A seat won without a general election (Florida, Oklahoma, Hawaii leave an unopposed
+            # candidate off the ballot): the file has the winner's name and no candidate rows.
+            skipped += 1
+            for part in r["called_winner"].split("; "):
+                m = re.match(r"^(.*?)\s*\(([^)]*)\)$", part.strip())
+                name, p = (m.group(1), m.group(2)) if m else (part.strip(), r["called_party"])
+                party = p if p in ("D", "R") else "O"
+                cid = names.resolve(name, st, 2026, rid)
+                rows.append([rid, "general", cid, names.name.get(cid, name), name, party, "" if party != "O" else p, party, "", "", 1, source])
+        for c in cands.get((office, r["race_id"]), []):
+            ps = c["party_simple"]
+            person = ps != "W" and not NON_CANDIDATE.search(c["candidate"].strip())  # a named write-in is a line, not a page
+            cid = names.resolve(c["candidate"], st, 2026, rid) if person else ""
+            party, _ = PARTY_26.get(ps, ("O", ""))
+            label = c["party"] if c["party"] not in ("D", "R") or ps not in ("D", "R") else ""  # the party as the source prints it
+            v = _int(c["votes"])
+            rows.append([rid, "general", cid, names.name.get(cid, c["candidate"]), c["candidate"], "W" if ps == "W" else party, label, party if party in "DR" else "O",
+                         v if total else "", 1 if c["incumbent"] == "1" else "", 1 if c["called_winner"] == "1" else "", source])
+            listed += v
+        note = ""
+        if total:
+            if total > listed:
+                rows.append([rid, "general", "", "Other candidates", "", "O", "", "O", total - listed, "", "", source])
+            elif listed > total:
+                problems.append(f"{rid}: candidates {listed} exceed the file's total {total}")
+                note = f"the 2026 results file gives a total of {total}, {listed - total} fewer than its candidates"
+                total = listed
+        status = "no_count" if not total else "uncontested" if r["contest"] == "uncontested" else "contested"
+        seats_n = max(_int(r["vote_for"]), 1)
+        if r["flags"]:
+            note = "; ".join(x for x in (note, "flags in the 2026 results file: " + r["flags"]) if x)
+        races.append([rid, 2026, "2026-11-03", st, office, district, post, seats_n, kind, "general", total or "", status, 1 if r["source_kind"] == "certified" else "", note])
+        totals += rows
+        aliases.append([f'results2026-{office}-{r["race_id"]}', rid, "2026 results key"])
+        details.append([rid, r["source"], r["source_url"], r["fetched_at"], r["source_kind"], r["flags"], ""])
+        file_rows.append([rid] + [r[c] for c in FILE_2026_COLS])
+        if office in ("senate", "governor"):
+            aliases.append([f'{office}-{st}-2026' + ("-special" if kind == "special" else ""), rid, "past results key"])
+        elif office == "house":
+            aliases.append([f'house-{st}-{int(r["seat"]):02d}-2026', rid, "past results key"])
+    return races, totals, aliases, problems, skipped, details
+
+
+SOURCE_DETAIL_COLS = ["race_id", "source_as_written", "url", "retrieved", "status_in_file", "flags", "note"]
+
+
+def roundtrip_2026(root, races, totals, aliases):
+    by_old = {a[0]: a[1] for a in aliases}
+    rows = collections.defaultdict(list)
+    for t in totals:
+        rows[t[0]].append(t)
+    race = {r[0]: r for r in races}
+    diffs, n = [], 0
+    file_rows = collections.Counter((c["office"], c["race_id"]) for c in csv.DictReader(open(os.path.join(root, "data-entry", "results-2026", "candidates.csv"), encoding="utf-8")))
+    for r in csv.DictReader(open(os.path.join(root, "data-entry", "results-2026", "races.csv"), encoding="utf-8")):
+        n += 1
+        rid = by_old.get(f'results2026-{r["office"]}-{r["race_id"]}')
+        if not rid:
+            diffs.append(f'{r["office"]} {r["race_id"]}: no race id')
+            continue
+        got = [t for t in rows[rid] if t[1] == "general"]
+        d, rp, tot = (sum(t[8] or 0 for t in got if t[7] == s) for s in "DR"), None, sum(t[8] or 0 for t in got)
+        d, rp = list(d)
+        want = (_int(r["dem_votes"]), _int(r["rep_votes"]), _int(r["total_votes"]))
+        if (d, rp, tot) != want and "fewer than its candidates" not in race[rid][13]:
+            diffs.append(f"{rid}: file D {want[0]} R {want[1]} total {want[2]}; standard D {d} R {rp} total {tot}")
+        named = sum(1 for t in got if t[4])
+        if r["contest"] == "not_on_ballot":
+            if "; ".join(t[4] for t in got) != re.sub(r"\s*\([^)]*\)", "", r["called_winner"]):
+                diffs.append(f"{rid}: winners without a general differ from the file's")
+        elif file_rows[(r["office"], r["race_id"])] != named:
+            diffs.append(f"{rid}: {file_rows[(r['office'], r['race_id'])]} candidate rows in the file, {named} in the standard")
+    return n, diffs
+
+
+# ── statewide offices ────────────────────────────────────────────────────────
+SW_SOURCE = {"state": "state_election_office", "medsl": "medsl", "ap": "ap", "openelections": "openelections", "vest": "vest", "wikipedia": "wikipedia",
+             "heda": "heda", "civicapi": "civicapi", "in_sos": "in_sos", "la_sos": "la_sos", "research": "site_research"}
+PARTY_CODES = set("DRILG")
+
+
+def _round_for(state, date, year):
+    """The file gives a date, not a round: Election Day is the general; Louisiana's October
+    vote is its all-party primary; anything later than Election Day is a runoff."""
+    day = election_day(int(year))
+    if not date or date == day:
+        return "general"
+    if date > day or (state == "LA" and date[5:7] == "11"):
+        return "runoff"
+    return "primary"
+
+
+def _sw_office(name):
+    return I.office_code(re.sub(r"\s*\(abolished[^)]*\)", "", name))
+
+
+def _sw_post(seat):
+    return re.sub(r"\s*\(.*?\)", "", seat).strip()
+
+
+SW_FILE_COLS = ["race_id", "seat_id", "office", "office_slug", "seat", "dem_party", "dem_party_label", "rep_party", "rep_party_label", "counties", "source"]
+
+
+def statewide(root, names, carried=None, as_written=None):
+    carried = [] if carried is None else carried
+    as_written = [] if as_written is None else as_written
+    races, totals, aliases, problems, details = [], [], [], [], []
+    for r in csv.DictReader(open(os.path.join(root, "data-entry", "statewide", "statewide_races.csv"), encoding="utf-8")):
+        st, year = r["state"], int(r["year"])
+        office, post = _sw_office(r["office"]), _sw_post(r["seat"])
+        kind = "special" if r["special"] == "1" else "regular"
+        rid = I.race_id(year, st, office, post or None, kind=kind)
+        rnd = _round_for(st, r["date"], year)
+        source = SW_SOURCE[r["source"]]
+        dem, rep = _int(r["dem_votes"]), _int(r["rep_votes"])
+        counted = r["total_votes"] not in ("", "0")
+        total = _int(r["total_votes"])
+        note = ""
+        if counted and dem + rep > total:
+            problems.append(f"{rid}: candidates exceed the file's total by {dem + rep - total}")
+            note = f"the statewide file gives a total of {total}, {dem + rep - total} fewer than its two candidates"
+            total = dem + rep
+        for slot, key, votes in (("D", "dem", dem), ("R", "rep", rep)):
+            nm = r[f"{key}_candidate"]
+            if not nm and not votes:
+                continue
+            cid = names.resolve(nm, st, year, rid) if nm else ""
+            lab, raw = r[f"{key}_party_label"], r[f"{key}_party"]
+            party = lab if lab in PARTY_CODES else raw if raw in PARTY_CODES else ("O" if nm else slot)
+            totals.append([rid, rnd, cid, names.name.get(cid, nm or PARTY_ROW[slot]), nm, party, lab if lab not in PARTY_CODES else "", slot,
+                           votes if counted else "", "", 1 if r["winner_slot"] == key else "", source])
+        if counted and total - dem - rep > 0:
+            totals.append([rid, rnd, "", "Other candidates", "", "O", "", "O", total - dem - rep, "", "", source])
+        status = "no_count" if not counted else "contested" if r["dem_candidate"] and r["rep_candidate"] else "uncontested"
+        races.append([rid, year, r["date"], st, office, "", post, 1, kind, rnd, total if counted else "", status, "", note])
+        aliases.append([r["race_id"], rid, "statewide race id"])
+        details.append([rid, r["source_detail"], "", "", r["status"], "", r["note"]])
+        as_written.append([rid] + [r[c] for c in SW_FILE_COLS])
+        if counted:
+            dp, rp = round(100 * dem / total, 2), round(100 * rep / total, 2)
+            for field, have, calc in (("dem_pct", r["dem_pct"], dp), ("rep_pct", r["rep_pct"], rp)):
+                if have != "" and float(have) != calc:
+                    carried.append([rid, field, float(have), calc])
+    return races, totals, aliases, problems, details
+
+
+def roundtrip_statewide(root, races, totals, aliases):
+    by_old = {a[0]: a[1] for a in aliases}
+    rows = collections.defaultdict(list)
+    for t in totals:
+        rows[t[0]].append(t)
+    race = {r[0]: r for r in races}
+    diffs, n = [], 0
+    for r in csv.DictReader(open(os.path.join(root, "data-entry", "statewide", "statewide_races.csv"), encoding="utf-8")):
+        n += 1
+        rid = by_old.get(r["race_id"])
+        got = [t for t in rows.get(rid, []) if t[1] == race[rid][9]] if rid else []
+        if not rid:
+            diffs.append(f'{r["race_id"]}: no race id')
+            continue
+        have = tuple(sum(t[8] or 0 for t in got if t[7] == s) for s in "DR") + (sum(t[8] or 0 for t in got),)
+        want = (_int(r["dem_votes"]), _int(r["rep_votes"]), _int(r["total_votes"]))
+        if r["total_votes"] in ("", "0"):
+            want = (0, 0, 0)
+        names_have = tuple(next((t[4] for t in got if t[7] == s and t[4]), "") for s in "DR")
+        win = next((("dem", "rep")["DR".index(t[7])] for t in got if t[10]), "")
+        if have != want and "fewer than its two candidates" not in race[rid][13]:
+            diffs.append(f'{r["race_id"]}: file D/R/total {want}; standard {have}')
+        if names_have != (r["dem_candidate"], r["rep_candidate"]) or win != r["winner_slot"]:
+            diffs.append(f'{r["race_id"]}: candidates or winner differ')
+    return n, diffs
+
+
+# ── special elections ────────────────────────────────────────────────────────
+SP_OFFICE = {"house": "house", "senate": "senate", "governor": "governor", "state-house": "state_house", "state-senate": "state_senate"}
+SP_ROUND = {"general": "general", "runoff": "runoff", "primary-decided": "primary", "rcv-final": "rcv_final"}
+SP_SOURCE = {"Wikipedia": "wikipedia", "Ballotpedia": "ballotpedia"}
+DETAIL_COLS = ["race_id", "special_id", "seat_label", "vacated_by", "reason", "concurrent_regular", "tracked_before", "tpl", "tpl_used", "tpl_reason",
+               "first_round", "first_round_date", "counties", "source_url", "note",
+               "office_in_list", "seat_in_list", "round_in_list", "source_in_list", "dem_candidate", "rep_candidate", "dem_votes", "rep_votes", "total_votes", "margin", "winner", "winner_party", "date_in_list", "position", "names_candidates"]
+
+
+LIST_CAND_COLS = ["special_id", "race_id", "position", "name", "party", "label", "votes", "winner", "incumbent"]
+LIST_COUNTY_COLS = ["special_id", "race_id", "county", "dem_votes", "rep_votes", "total_votes"]
+
+
+SP_INT = ("dem_votes", "rep_votes", "total_votes", "concurrent_regular", "tracked_before", "tpl", "tpl_used")
+
+
+def special_list(root):
+    """The special-election list as scripts/specials/build_master.py writes it
+    (data-entry/specials/special_elections.csv, with its county rows beside it): one entry per
+    special, numbers as numbers, empty cells left out. A special added to that file is a race here."""
+    base = os.path.join(root, "data-entry", "specials")
+    counties = collections.defaultdict(list)
+    cp = os.path.join(base, "special_county_results.csv")
+    if os.path.exists(cp):
+        for c in csv.DictReader(open(cp, encoding="utf-8")):
+            counties[c["special_id"]].append([c["county"], int(c["dem_votes"]), int(c["rep_votes"]), int(c["total_votes"])])
+    out = []
+    for r in csv.DictReader(open(os.path.join(base, "special_elections.csv"), encoding="utf-8")):
+        o = dict(r)
+        for k in SP_INT:
+            if o[k] != "":
+                o[k] = int(o[k])
+        if o["margin"] != "":
+            o["margin"] = float(o["margin"])
+        o["candidates"] = json.loads(o["candidates"]) if o["candidates"] else []
+        o["counties"] = counties.get(r["id"], [])
+        out.append({k: v for k, v in o.items() if v not in ("", [], None)})
+    return out
+
+
+def specials(root, names, seats, have_races, have_totals, statewide_alias, list_cands=None, list_counties=None):
+    """Specials already carried by another file (Senate and governor past results, the statewide
+    offices, the 2026 tables) keep that race and gain this list's id as an alias; the rest become
+    races here. `have_races` is changed in place where a race turns out to be a special."""
+    races, totals, aliases, problems, details, same = [], [], [], [], [], []
+    list_cands = [] if list_cands is None else list_cands
+    list_counties = [] if list_counties is None else list_counties
+    existing = {r[0]: r for r in have_races}
+    rows_of = collections.defaultdict(list)
+    for t in have_totals:
+        rows_of[t[0]].append(t)
+    used = collections.Counter()
+    data = special_list(root)
+    place = {e["id"]: i + 1 for i, e in enumerate(data)}  # the list's own order
+    for e in sorted(data, key=lambda e: (e["date"], e["id"])):
+        st, year = e["state"], int(e["date"][:4])
+        dem, rep, total = e["dem_votes"] or 0, e["rep_votes"] or 0, e["total_votes"] or 0
+        rnd = SP_ROUND[e["round"]]
+        district, post, rid, add_round = "", "", None, False
+
+        def slots(target):
+            got = [t for t in rows_of[target] if t[1] == existing[target][9]]
+            return sum(t[8] or 0 for t in got if t[7] == "D"), sum(t[8] or 0 for t in got if t[7] == "R"), sum(t[8] or 0 for t in got)
+
+        if e["office"] == "statewide":
+            # "ok-corporation-commission-seat-3" + year: the statewide file's own race id.
+            target = statewide_alias.get(f'{e["seat"]}-{year}-special') or statewide_alias.get(f'{e["seat"]}-{year}')
+            if not target:
+                problems.append(f'{e["id"]}: no statewide race for this special')
+                continue
+            rid = target
+        else:
+            office = SP_OFFICE[e["office"]]
+            if office == "house":
+                district = str(int(e["seat"].split("-")[1]))
+            elif office in ("state_house", "state_senate"):
+                hit = seats.find(st, office, e["seat"])
+                if not hit:
+                    hit = (e["seat"], "")  # a district of an earlier map, written as the source has it
+                district, post = hit[0], ""
+            base = I.race_id(year, st, office, district or None, kind="special")
+            regular = I.race_id(year, st, office, district or None)
+            if rnd == "runoff" and e["date"][5:7] in ("01", "02"):
+                # A January runoff belongs to the November election of the year before.
+                early = I.race_id(year - 1, st, office, district or None, kind="special")
+                if early in existing:
+                    base, year = early, year - 1
+            if base in existing and used[base] == 0 and (existing[base][2] == e["date"] or total == 0 or slots(base)[:2] == (dem, rep)):
+                rid = base  # the same race on another file (figures compared below)
+            elif base in existing and used[base] == 0 and rnd == "runoff" and e["date"] > existing[base][2]:
+                rid, add_round = base, True  # the other file holds the first round; this is its runoff
+            elif e["concurrent_regular"] and regular in existing and total and slots(regular)[:2] == (dem, rep) and office in ("state_house", "state_senate"):
+                # The legislative results already hold this Election Day special as the district's row.
+                rid = regular
+                if existing[regular][8] == "regular":
+                    existing[regular][8] = "special"
+            used[base] += 1
+            if rid is None:
+                rid = base if used[base] == 1 and base not in existing else f"{base}-{used[base] + (1 if base in existing and used[base] == 1 else 0)}"
+                while rid in existing or any(r[0] == rid for r in races[-4:]):
+                    used[base] += 1
+                    rid = f"{base}-{used[base]}"
+        if rid in existing and not existing[rid][2]:
+            existing[rid][2] = e["date"]  # the other file carries no date for this special
+        aliases.append([e["id"], rid, "special election id"])
+        details.append([rid, e["id"], e.get("seat_label", ""), e.get("vacated_by", ""), e.get("reason", ""), e["concurrent_regular"], e["tracked_before"], e["tpl"], e["tpl_used"],
+                        e.get("tpl_reason", ""), e.get("first_round", "") or "", e.get("first_round_date", "") or "", e.get("counties", "") if not isinstance(e.get("counties"), (list, dict)) else len(e["counties"]),
+                        e.get("source_url", ""), e.get("note", ""),
+                        e["office"], e["seat"], e["round"], e["source"], e.get("dem_candidate", ""), e.get("rep_candidate", ""), e["dem_votes"], e["rep_votes"], e["total_votes"],
+                        "" if e.get("margin") is None else e["margin"], e.get("winner", ""), e.get("winner_party", ""), e["date"], place[e["id"]], 1 if e.get("candidates") is not None else ""])
+        for c in e.get("counties") or []:
+            list_counties.append([e["id"], rid] + list(c))
+        if rid in existing and not (e["office"] != "statewide" and add_round):
+            # The list's own candidate lines for a race another file holds: kept beside it, not merged.
+            for i, c in enumerate(e.get("candidates") or []):
+                list_cands.append([e["id"], rid, i + 1, c["name"], c["party"], c.get("label", ""), "" if c.get("votes") is None else c["votes"], 1 if c.get("winner") else "", 1 if c.get("incumbent") else ""])
+            if total and slots(rid) != (dem, rep, total):
+                same.append(f'{e["id"]} = {rid}: the special list has D {dem} R {rep} total {total}; the race has D/R/total {slots(rid)}')
+            continue
+        source = SP_SOURCE.get(e["source"], SOURCE_TODAY)
+        rows, listed, note = [], 0, ""
+        cs = e.get("candidates") or []
+        if cs:
+            for c in cs:
+                cid = names.resolve(c["name"], st, year, rid)
+                party = c["party"] if c["party"] in "DR" else "O"
+                slot = "D" if c["name"] == e.get("dem_candidate") else "R" if c["name"] == e.get("rep_candidate") else "O"
+                rows.append([rid, rnd, cid, names.name.get(cid, c["name"]), c["name"], party, c.get("label", ""), slot, ("" if c.get("votes") is None else c["votes"]) if total else "", 1 if c.get("incumbent") else "", 1 if c.get("winner") else "", source])
+                listed += c.get("votes") or 0
+        else:
+            for slot, nm, v in (("D", e.get("dem_candidate"), dem), ("R", e.get("rep_candidate"), rep)):
+                if nm or v:
+                    cid = names.resolve(nm, st, year, rid) if nm else ""
+                    rows.append([rid, rnd, cid, names.name.get(cid, nm or PARTY_ROW[slot]), nm or "", slot, "", slot, v if total else "", "", 1 if nm and nm == e.get("winner") else "", source])
+                    listed += v
+        if total:
+            for slot, want in (("D", dem), ("R", rep)):
+                gap = want - sum(x[8] or 0 for x in rows if x[7] == slot)
+                if gap > 0:  # party votes with no named candidate in the slot
+                    rows.append([rid, rnd, "", PARTY_ROW[slot], "", slot, "", slot, gap, "", "", source])
+                    listed += gap
+            if total > listed:
+                rows.append([rid, rnd, "", "Other candidates", "", "O", "", "O", total - listed, "", "", source])
+            elif listed > total:
+                problems.append(f"{rid}: candidates {listed} exceed the list's total {total}")
+                note = f"the special-election list gives a total of {total}, {listed - total} fewer than its candidates"
+                total = listed
+        named = sum(1 for x in rows if x[4])
+        status = "no_count" if not total else "contested" if named > 1 or (dem and rep) else "uncontested"
+        if rid in existing:  # a runoff added to a race another file began
+            old = existing[rid]
+            old[2], old[9], old[10], old[11] = e["date"], "runoff", total or "", status
+            old[13] = "; ".join(x for x in (old[13], note, "first round from the 2026 results file, runoff from the special-election list") if x)
+            rows_of[rid] = rows_of[rid] + rows
+            totals += rows
+            continue
+        new = [rid, year, e["date"], st, office, I.district_number(district) if district else "", post, 1, "special", rnd, total or "", status, "", note]
+        races.append(new)
+        existing[rid] = new
+        rows_of[rid] = rows
+        totals += rows
+    return races, totals, aliases, problems, details, same
+
+
+def roundtrip_specials(root, races, totals, aliases):
+    by_old = {a[0]: a[1] for a in aliases if a[2] == "special election id"}
+    rows = collections.defaultdict(list)
+    for t in totals:
+        rows[t[0]].append(t)
+    race = {r[0]: r for r in races}
+    diffs, n = [], 0
+    for e in special_list(root):
+        n += 1
+        rid = by_old.get(e["id"])
+        if not rid:
+            diffs.append(f'{e["id"]}: no race id')
+            continue
+        if e["total_votes"] and not race[rid][2] == e["date"] and race[rid][8] == "special" and race[rid][4] in ("house", "state_house", "state_senate"):
+            diffs.append(f'{e["id"]}: date {e["date"]} but the race has {race[rid][2]}')
+    return n, diffs
+
+
+# ── aggregates ───────────────────────────────────────────────────────────────
+AGG_COLS = ["year", "state", "office", "party", "votes", "seats_won", "races", "races_contested"]
+
+
+def aggregates(races, totals, carried=()):
+    """State and national sums by office, from the deciding round of every regular race and of
+    every special held on the regular November election day (specials on other days are left out).
+    A presidential row for one congressional district is left out: its votes are in the state's."""
+    race = {}
+    on_file = {(c[0], c[1]): c[2] for c in carried}
+    for r in races:
+        if r[4] == "president" and r[5]:
+            continue  # Maine's and Nebraska's district electors are inside their state's row
+        if r[8] == "regular" or (r[8] == "special" and r[2] == election_day(int(r[1]))):
+            race[r[0]] = r
+    votes, seats, count = collections.Counter(), collections.Counter(), collections.Counter()
+    for r in race.values():
+        for st in (r[3], "US"):
+            count[(r[1], st, r[4], "n")] += 1
+            count[(r[1], st, r[4], "c")] += 1 if r[11] == "contested" else 0
+    for t in totals:
+        r = race.get(t[0])
+        if not r or t[1] != r[9]:
+            continue
+        for st in (r[3], "US"):
+            votes[(r[1], st, r[4], t[7])] += t[8] or 0
+            seats[(r[1], st, r[4], t[7])] += 1 if t[10] else 0
+    # A party sum on file that the rows do not add up to is the one that counts (carried_figures.csv).
+    for (rid, field), v in on_file.items():
+        r = race.get(rid)
+        if r and field in ("dem_votes", "rep_votes"):
+            s_ = "D" if field == "dem_votes" else "R"
+            have = sum((t[8] or 0) for t in totals if t[0] == rid and t[1] == r[9] and t[7] == s_)
+            for st in (r[3], "US"):
+                votes[(r[1], st, r[4], s_)] += v - have
+                votes[(r[1], st, r[4], "O")] -= v - have
+    out = []
+    for (year, st, office, kind), n in sorted(count.items()):
+        if kind != "n":
+            continue
+        for party in "DRO":
+            k = (year, st, office, party)
+            out.append([year, st, office, party, votes[k], seats[k], n, count[(year, st, office, "c")]])
+    return out

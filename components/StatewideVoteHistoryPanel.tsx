@@ -19,6 +19,9 @@ export type StatewideHistoryEntry = {
   repVotes?: number;
   demCandidate?: string;
   repCandidate?: string;
+  /** The standard name to print where the source spelling above differs (lib/standard/names.ts). */
+  demShown?: string;
+  repShown?: string;
   demIncumbent?: boolean;
   repIncumbent?: boolean;
   /** Who finished second, where that is not the listed Democrat or Republican: takes the losing side's place in the row. */
@@ -58,7 +61,7 @@ export function ResultCard({ entry, state }: { entry: StatewideHistoryEntry; /**
           const dem = party === "D";
           const pct = dem ? entry.demPct : entry.repPct;
           const votes = dem ? entry.demVotes : entry.repVotes;
-          const candidate = dem ? entry.demCandidate : entry.repCandidate;
+          const candidate = dem ? entry.demShown ?? entry.demCandidate : entry.repShown ?? entry.repCandidate;
           return (
             <div key={party} className="flex items-baseline gap-2 mb-0.5">
               <span className="min-w-0 flex-1 truncate text-sm font-semibold" style={{ color: dem ? "var(--party-dem)" : "var(--party-rep)" }}>
@@ -83,7 +86,7 @@ export function ResultRow({ entry, state, delay }: { entry: StatewideHistoryEntr
   const sideOf = (slot: "D" | "R") => {
     const dem = slot === "D";
     if (second && slot !== winner) return { candidate: second.name, votes: second.votes, pct: second.pct, incumbent: false, party: second.party, tag: second.partyLabel ?? second.party, linked: false };
-    return { candidate: dem ? entry.demCandidate : entry.repCandidate, votes: dem ? entry.demVotes : entry.repVotes, pct: dem ? entry.demPct : entry.repPct, incumbent: dem ? entry.demIncumbent : entry.repIncumbent, party: slot, tag: slot as string, linked: true };
+    return { candidate: dem ? entry.demShown ?? entry.demCandidate : entry.repShown ?? entry.repCandidate, votes: dem ? entry.demVotes : entry.repVotes, pct: dem ? entry.demPct : entry.repPct, incumbent: dem ? entry.demIncumbent : entry.repIncumbent, party: slot, tag: slot as string, linked: true };
   };
   const left = sideOf("D"), right = sideOf("R");
   const two = left.pct + right.pct;

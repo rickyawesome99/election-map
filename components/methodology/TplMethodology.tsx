@@ -4,8 +4,8 @@ import { TPL_NEUTRAL_ANCHOR, TPL_FIT_FIRST_YEAR, TPL_FIT_WINDOW_YEARS, TPL_GLOBA
 import { TPL_VALIDATION } from "@/data/tplValidation";
 import { STATE_LEG_NOT_UP_VALIDATION } from "@/data/stateLegNotUpValidation";
 import { statesData } from "@/data/statesData";
-import { districtPresidentialData } from "@/data/districtPresidentialData";
-import { houseData } from "@/data/forecastData";
+import { districtPresidentialData } from "@/lib/districtPresidentialData";
+import { houseData } from "@/lib/raceData";
 import { ALIGNED_INDEPENDENTS } from "@/data/raceEligibility";
 import {
   getTplFit, calculateStateModel, calculateDistrictModel, calculateCountyModel, getMedianStateTpl, incumbentAdvantage,
@@ -371,7 +371,7 @@ export function DistrictTplMethodology() {
           { term: "Environment", def: "The national E(year), the same in every district. There is no state or district elasticity (removed 2026-11-19)." },
           { term: "No row weights", def: "A district-year holds one presidential row and at most one House row, and the year's value is a mean within each office before the offices are blended, so a weight on a single row cancels. Until 2026-11-19 the code computed an outlier (Huber) factor and a boundary weight per row and this page described them as active; they never reached the number. Applied as described they scored worse on 2026 (4.56 against 4.50), so they were removed, not repaired." },
           { term: "Appointed incumbents", def: "Not distinguished at district level; a House incumbent always gets the full strip." },
-          { term: "Presidential data", def: <>2016, 2020 and 2024 presidential votes re-aggregated to the 2026 boundaries (<Code>data/districtPresidentialData.ts</Code>), full-total-vote basis. Verified on the new maps of all ten redrawn states.</> },
+          { term: "Presidential data", def: <>2016, 2020 and 2024 presidential votes re-aggregated to the 2026 boundaries (<Code>lib/districtPresidentialData.ts</Code>), full-total-vote basis. Verified on the new maps of all ten redrawn states.</> },
           { term: "2012 president", def: <>An estimate (<Code>data/districtPres2012.ts</Code>): no precinct file covers 2012, so the 2016 margin on today&rsquo;s lines is moved by the 2012 to 2016 swing of the district&rsquo;s counties, each county piece weighted by its share of the district and its 2016 vote. A one-district state takes its statewide result. Run where the answer is known, the same method gave 2016 from 2020 with a mean error of 1.3 points (median 0.7, worst 11.8 in CA-52) and 2020 from 2024 with 1.1 (median 0.5); the large misses are districts inside one big, divided county (Los Angeles, San Diego, Harris, Cook). The row carries about 2% of a 2026 row&rsquo;s weight.</> },
         ]} />
       </Section>
@@ -386,7 +386,7 @@ export function DistrictTplMethodology() {
         <P>What transfers is performance relative to the presidential baseline, not the margin: &ldquo;ran a point behind the top of the ticket&rdquo; carries over, &ldquo;won by 15&rdquo; does not. The uniform shift assumes that relative performance is constant across the district&rsquo;s territory, which is weakest exactly where the shift is largest. The weight below expresses that, but it acts only in the {link("/analysis/internal-methodology/war", "candidate table")}, where each relocated race is a row of its own. It does not change District TPL: the House row is the only one of its office in its year, so its weight cancels.</P>
         <DataTable align="rr" maxWidth="max-w-xs" head={["|shift| (pts)", "Weight"]} rows={[0, 2, 5, 10, 20, 32].map((s) => [s, (1 / (1 + (s / K) ** 2)).toFixed(2)])} />
         <Constants rows={[{ name: "BS_WEIGHT_K", value: K, basis: "designed", meaning: "Shift (pts) at which a relocated race counts half in the candidate table. No effect on District TPL.", source: "Designed. Tested on the 2026 House results as a District TPL weight (K 3 to 40): every setting scored worse than no weight." }]} />
-        <Defs items={[{ term: "Old-lines presidential data", def: <><Code>data/presByBoundaryVintage.ts</Code>, per map and presidential year. Two cells had no published source and were built from precinct returns: 2020 president on North Carolina&rsquo;s 2018 map, and 2024 president on the 2022 maps of AL / GA / LA / NC / NY. A neighbour missing on the old map drops out and the rest renormalize.</> }]} />
+        <Defs items={[{ term: "Old-lines presidential data", def: <><Code>lib/presByBoundaryVintage.ts</Code>, per map and presidential year. Two cells had no published source and were built from precinct returns: 2020 president on North Carolina&rsquo;s 2018 map, and 2024 president on the 2022 maps of AL / GA / LA / NC / NY. A neighbour missing on the old map drops out and the rest renormalize.</> }]} />
       </Section>
 
       <Section id="strips" kicker="Shared with State TPL" title="Strips and constants">
@@ -414,8 +414,8 @@ export function DistrictTplMethodology() {
       <Section id="files" kicker="Reference" title="Code and commands">
         <FilesAndCommands files={[
           { path: "lib/tplCompute.ts", role: "calculateDistrictModel, boundaryStripFor, presInterpWeights." },
-          { path: "data/districtPresidentialData.ts", role: "President by district on 2026 lines." },
-          { path: "data/presByBoundaryVintage.ts", role: "President by district on each earlier map." },
+          { path: "lib/districtPresidentialData.ts", role: "President by district on 2026 lines." },
+          { path: "lib/presByBoundaryVintage.ts", role: "President by district on each earlier map." },
           { path: "lib/redistrictingCalendar.ts · houseDistrictInfo", role: "Which map each House year was run on." },
         ]} commands={[
           { cmd: "npx tsx scripts/forwardBacktest.ts --env struct --emit", does: "The House rows of the forward backtest are the working check on District TPL." },

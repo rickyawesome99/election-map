@@ -7,12 +7,12 @@ import {
   senateData, senateNoElection, senateHoldovers, governorData, governorNoElection, houseData, housePastResults,
   senateCurrent, presPastResults, houseDelegationHistory, stateLegData, houseDistrictInfo, electionYear,
   type PresResult, type PastResult, type HouseDelegationEntry, type StateLegEntry,
-} from "@/data/forecastData";
+} from "@/lib/raceData";
 import { UNICAMERAL_STATES, type Chamber, type StateLegDistrict } from "@/data/stateLegDistricts";
 import { stateLegMapInfo, type ChamberMapInfo } from "@/data/stateLegMapInfo";
 import { stateLegCalendar } from "@/data/stateLegCalendar";
 import { stateLegHistoricalMaps } from "@/data/stateLegHistoricalMaps";
-import { countyPresidentialData } from "@/data/countyPresidentialData";
+import { countyPresidentialData } from "@/lib/countyPresidentialData";
 import { forecastRace, projectChamberPopularVote, type ForecastedRace } from "@/lib/final2026";
 import { calculateDistrictTpl, calculateStateModel, getTplFit, type YearAggregation } from "@/lib/tplCompute";
 import { redistrictingByState, type RedistrictEvent } from "@/lib/redistrictingCalendar";
@@ -530,11 +530,12 @@ function otherStatewideOffices(abbr: string): (BallotRace | BallotHoldover)[] {
     const res = last.result;
     const demWon = (res.margin ?? 0) < 0;
     const slot = (side: "dem" | "rep") => {
-      const name = side === "dem" ? res.demCandidate : res.repCandidate;
-      if (!name) return null;
+      const filed = side === "dem" ? res.demCandidate : res.repCandidate;
+      if (!filed) return null;
+      const name = (side === "dem" ? res.demShown : res.repShown) ?? filed;
       const label = side === "dem" ? last.demPartyLabel : last.repPartyLabel;
       const party: "D" | "R" | "I" = (side === "dem" ? res.demParty : res.repParty) ?? (side === "dem" ? "D" : "R");
-      const cand: BallotCandidate = { name, party, incumbent: !!(side === "dem" ? res.demIncumbent : res.repIncumbent), photo: candidatePhoto(name, abbr) };
+      const cand: BallotCandidate = { name, party, incumbent: !!(side === "dem" ? res.demIncumbent : res.repIncumbent), photo: candidatePhoto(filed, abbr) };
       return { cand, partyName: party === "I" ? PARTY_NAMES[label] ?? label : undefined };
     };
     const winner = slot(demWon ? "dem" : "rep"), loser = slot(demWon ? "rep" : "dem");
@@ -731,7 +732,7 @@ export function buildStatePage(state: StateInfo): StatePageData {
       label: isSpecialElection(res.electionType) ? "Senate Special" : "Senate",
       href: pastElectionHref("senate", (res.seat === 2 ? `${abbr}2` : abbr).toLowerCase(), res.year) ?? `/senate/${(res.seat === 2 ? `${abbr}2` : abbr).toLowerCase()}`,
       demPct: res.demPct, repPct: res.repPct, demVotes: res.demVotes, repVotes: res.repVotes,
-      demCandidate: res.demCandidate, repCandidate: res.repCandidate, demIncumbent: res.demIncumbent, repIncumbent: res.repIncumbent,
+      demCandidate: res.demCandidate, repCandidate: res.repCandidate, demShown: res.demShown, repShown: res.repShown, demIncumbent: res.demIncumbent, repIncumbent: res.repIncumbent,
       runnerUp: isSpecialElection(res.electionType) ? undefined : outsideRunnerUpOf("senate", abbr, res),
       countyLayer: isSpecialElection(res.electionType) ? null : layerKeyFor("senate", res.year),
     })),
@@ -742,7 +743,7 @@ export function buildStatePage(state: StateInfo): StatePageData {
       label: "Governor",
       href: pastElectionHref("governor", govPageId, res.year) ?? `/governor/${govPageId}`,
       demPct: res.demPct, repPct: res.repPct, demVotes: res.demVotes, repVotes: res.repVotes,
-      demCandidate: res.demCandidate, repCandidate: res.repCandidate, demIncumbent: res.demIncumbent, repIncumbent: res.repIncumbent,
+      demCandidate: res.demCandidate, repCandidate: res.repCandidate, demShown: res.demShown, repShown: res.repShown, demIncumbent: res.demIncumbent, repIncumbent: res.repIncumbent,
       countyLayer: layerKeyFor("governor", res.year),
     })) : []),
   ];

@@ -15,7 +15,7 @@ import type { DistrictProjection } from "@/lib/precinctDistrict/project";
 import { currentEra, eraOfYear, marginOf, pctD, subdivisionName as subName, topOfTicket } from "@/lib/precinctDistrict/aggregate";
 import {
   MARGIN_LEGEND, NET_VOTE_BINS, PRIORITY_CATEGORIES, fmtNetVotes, netVotesColor, netVotesLegend, PRIORITY_CATEGORY_BY_KEY, TARGET_METRICS, TARGET_METRIC_BY_KEY, defaultBaseline, divergingColor, fmtInt, fmtMargin, fmtPct1,
-  marginColorVar, needsCrosswalk, officeCandidates, officeLabel, officeLabelFull, officeShort, officesOf, precinctRows, rowsFor,
+  marginColorVar, hasEstimates, needsCrosswalk, officeCandidates, officeLabel, officeLabelFull, officeShort, officesOf, precinctRows, rowsFor,
   sequentialColor, sequentialStops, subdivisionRows, swingByUnit, targetingRows, targetingContext,
   type ExplorerRow, type Level, type Mode, type TargetMetricKey, type Universe,
 } from "@/lib/precinctDistrict/explorer";
@@ -506,8 +506,8 @@ export default function PrecinctExplorer({ data, projection }: { data: PrecinctD
     const mcol = (v: number | null) => (v == null ? "var(--app-text-very-muted)" : v > 0 ? "var(--party-rep)" : v < 0 ? "var(--party-dem)" : "var(--app-text-muted)");
     if (mode === "results") {
       if (showTurnout) {
-        cols.push({ key: "ballots", label: "Ballots", group: "Turnout", sortValue: (r) => r.ballots, render: (r) => num(r.ballots, (x) => fmtInt(x)) });
-        cols.push({ key: "reg", label: "Reg.", group: "Turnout", sortValue: (r) => r.reg, render: (r) => num(r.reg, (x) => fmtInt(x)), hideOnMobile: true });
+        cols.push({ key: "ballots", label: "Votes", group: "Turnout", sortValue: (r) => r.ballots, render: (r) => num(r.ballots, (x) => fmtInt(x)) });
+        cols.push({ key: "reg", label: "VAP", group: "Turnout", sortValue: (r) => r.reg, render: (r) => num(r.reg, (x) => fmtInt(x)), hideOnMobile: true });
         cols.push({ key: "turnout", label: "Turnout", group: "Turnout", sortValue: (r) => (r.reg > 0 ? (r.ballots / r.reg) * 100 : null), render: (r) => num(r.reg > 0 ? (r.ballots / r.reg) * 100 : null, fmtPct1), hideOnMobile: true });
       }
       offices.forEach((o, i) => {
@@ -596,9 +596,13 @@ export default function PrecinctExplorer({ data, projection }: { data: PrecinctD
   const nameOf = useCallback((r: ExplorerRow) => (level === "subdivision" ? subName(config, r.id) : r.id), [level, config]);
   const subNameOf = useCallback((r: ExplorerRow) => subName(config, r.sub), [config]);
 
-  const universeNote = needsCrosswalk(config, year) || (compare && needsCrosswalk(config, compare.year))
+  // A district with one set of lines has no second view to switch to; its older years come already on today's lines.
+  const twoUniverses = config.eras.length > 1 && (needsCrosswalk(config, year) || !!(compare && needsCrosswalk(config, compare.year)));
+  const universeNote = twoUniverses
     ? (effUniverse === "current" ? `Older years shown on ${cur.label}, estimated by 2020 block population (≈)` : `Showing ${eraOfYear(config, year).label} exactly as counted`)
-    : null;
+    : hasEstimates(data, year) || (compare && hasEstimates(data, compare.year))
+      ? `≈ = the precinct was drawn differently that year; its figure is an estimate on ${cur.label}`
+      : null;
 
   // "2022 State Rep"-style options grouped by year, for the year+race dropdowns.
   const yearOfficeOptions = (ys: number[]) => ys.map((y) => {
@@ -635,7 +639,7 @@ export default function PrecinctExplorer({ data, projection }: { data: PrecinctD
           <Segmented value={level} onChange={(v) => { setLevel(v); setSelected(null); }} options={[{ id: "precinct", label: "Precinct" }, { id: "subdivision", label: "Township", title: "Townships, cities and villages" }]} />
           <Segmented value={renderer} onChange={setRenderer} options={[{ id: "svg", label: "Map" }, { id: "street", label: "Streets" }]} />
           {/* Below lg the lines toggle joins the view toggles here instead of taking its own row. */}
-          {universeNote && !universeLocked && <div className="lg:hidden">{linesToggle}</div>}
+          {twoUniverses && !universeLocked && <div className="lg:hidden">{linesToggle}</div>}
         </div>
       </div>
 
@@ -701,7 +705,7 @@ export default function PrecinctExplorer({ data, projection }: { data: PrecinctD
             </label>
           </>
         )}
-        {universeNote && !universeLocked && <div className="ml-auto hidden items-center gap-2 lg:flex">{linesToggle}</div>}
+        {twoUniverses && !universeLocked && <div className="ml-auto hidden items-center gap-2 lg:flex">{linesToggle}</div>}
       </div>
 
       {/* Readout */}

@@ -34,6 +34,16 @@
     "expenditures": null
    }
   ],
+  "4": [
+   {
+    "name": "JIMMY DIXON FOR HD 4",
+    "candidate": "Jimmy Dixon",
+    "party": "Republican",
+    "incumbent": true,
+    "contributions": 238535.96,
+    "expenditures": null
+   }
+  ],
   "5": [
    {
     "name": "COMMITTEE TO ELECT BILL WARD",
@@ -81,6 +91,14 @@
    }
   ],
   "9": [
+   {
+    "name": "COMMITTEE FOR DR TIM REEDER",
+    "candidate": "Tim Reeder",
+    "party": "Republican",
+    "incumbent": true,
+    "contributions": 683540.3,
+    "expenditures": null
+   },
    {
     "name": "CLAIRE KEMPNER FOR NC",
     "candidate": "Claire Kempner",
@@ -133,7 +151,7 @@
   "15": [
    {
     "name": "PHIL SHEPARD NC HOUSE",
-    "candidate": "Phillip Shepard",
+    "candidate": "Phil Shepard",
     "party": "Republican",
     "incumbent": true,
     "contributions": 23551,
@@ -151,7 +169,7 @@
   "16": [
    {
     "name": "CARSON SMITH FOR NC HOUSE",
-    "candidate": "Carson Smith Jr.",
+    "candidate": "Carson Smith",
     "party": "Republican",
     "incumbent": true,
     "contributions": 56151,
@@ -189,7 +207,7 @@
   "19": [
    {
     "name": "COMMITTEE TO ELECT CHARLES W. MILLER NC HOUSE",
-    "candidate": "Charles Miller",
+    "candidate": "Charlie Miller",
     "party": "Republican",
     "incumbent": true,
     "contributions": 259618.99,
@@ -263,7 +281,7 @@
   "25": [
    {
     "name": "ALLEN CHESSER FOR NC HOUSE",
-    "candidate": "Allen Chesser II",
+    "candidate": "Allen Chesser",
     "party": "Republican",
     "incumbent": true,
     "contributions": 451975.26,
@@ -271,7 +289,7 @@
    },
    {
     "name": "COMMITTEE TO ELECT LORENZA WILKINS",
-    "candidate": "Lorenza M. Wilkins",
+    "candidate": "Lorenza Wilkins",
     "party": "Democratic",
     "incumbent": false,
     "contributions": 242648.44,
@@ -299,7 +317,7 @@
   "27": [
    {
     "name": "COMMITTEE TO ELECT RODNEY D. PIERCE",
-    "candidate": "Rodney D. Pierce",
+    "candidate": "Rodney Pierce",
     "party": "Democratic",
     "incumbent": true,
     "contributions": 315252.12,
@@ -411,7 +429,7 @@
    },
    {
     "name": "HOPKINS FOR HOUSE",
-    "candidate": "Evonne S. Hopkins",
+    "candidate": "Evonne Hopkins",
     "party": "Democratic",
     "incumbent": false,
     "contributions": 877860.02,
@@ -443,6 +461,16 @@
     "party": "Republican",
     "incumbent": true,
     "contributions": 810384.59,
+    "expenditures": null
+   }
+  ],
+  "38": [
+   {
+    "name": "ABE JONES FOR NC HOUSE",
+    "candidate": "Abe Jones",
+    "party": "Democratic",
+    "incumbent": true,
+    "contributions": 1655,
     "expenditures": null
    }
   ],
@@ -588,6 +616,16 @@
     "expenditures": null
    }
   ],
+  "50": [
+   {
+    "name": "VOTE RENEE / RENEE PRICE CAMPAIGN",
+    "candidate": "Renée Price",
+    "party": "Democratic",
+    "incumbent": true,
+    "contributions": 39522.24,
+    "expenditures": null
+   }
+  ],
   "51": [
    {
     "name": "COMMITTEE TO ELECT APRIL MONTGOMERY",
@@ -627,7 +665,7 @@
   "53": [
    {
     "name": "PENNY FOR NC HOUSE",
-    "candidate": "Howard Penny Jr.",
+    "candidate": "Howard Penny",
     "party": "Republican",
     "incumbent": true,
     "contributions": 82681.73,
@@ -651,6 +689,14 @@
     "party": "Republican",
     "incumbent": false,
     "contributions": 79970.51,
+    "expenditures": null
+   },
+   {
+    "name": "COMMITTEE TO ELECT JOHN KIRKPATRICK",
+    "candidate": "John Kirkpatrick",
+    "party": "Democratic",
+    "incumbent": false,
+    "contributions": 11724.78,
     "expenditures": null
    }
   ],
@@ -707,7 +753,7 @@
   "61": [
    {
     "name": "HARRISON FOR HOUSE (MARY PRICE TAYLOR)",
-    "candidate": "Mary Harrison",
+    "candidate": "Pricey Harrison",
     "party": "Democratic",
     "incumbent": true,
     "contributions": 30710,
@@ -725,7 +771,7 @@
    },
    {
     "name": "BLUST FOR NC HOUSE",
-    "candidate": "John M. Blust",
+    "candidate": "John Blust",
     "party": "Republican",
     "incumbent": true,
     "contributions": 545268.78,
@@ -909,7 +955,7 @@
    },
    {
     "name": "COMM TO ELECT DONNY LAMBETH",
-    "candidate": "Donny C. Lambeth",
+    "candidate": "Donny Lambeth",
     "party": "Republican",
     "incumbent": true,
     "contributions": 282626,
@@ -1011,7 +1057,7 @@
   "84": [
    {
     "name": "COMMITTEE TO ELECT MCNEELY FOR N.C. HOUSE",
-    "candidate": "Jeffrey McNeely",
+    "candidate": "Jeff McNeely",
     "party": "Republican",
     "incumbent": true,
     "contributions": 207951,
@@ -1123,7 +1169,7 @@
   "92": [
    {
     "name": "TERRY BROWN FOR NORTH CAROLINA",
-    "candidate": "Terry Brown Jr.",
+    "candidate": "Terry Brown",
     "party": "Democratic",
     "incumbent": true,
     "contributions": 69605.13,
@@ -1249,7 +1295,7 @@
   "104": [
    {
     "name": "TRINA BOYD FOR DISTRICT 104",
-    "candidate": "Trina V. Boyd",
+    "candidate": "Trina Boyd",
     "party": "Republican",
     "incumbent": false,
     "contributions": 1371.15,
@@ -1381,7 +1427,7 @@
   "114": [
    {
     "name": "ELECT ERIC AGER",
-    "candidate": "J. Eric Ager",
+    "candidate": "Eric Ager",
     "party": "Democratic",
     "incumbent": true,
     "contributions": 40905.26,
@@ -1429,7 +1475,7 @@
   "119": [
    {
     "name": "MARK BURROWS FOR NC HOUSE 119",
-    "candidate": "Mark R. Burrows",
+    "candidate": "Mark Burrows",
     "party": "Democratic",
     "incumbent": false,
     "contributions": 264416.61,
@@ -1467,7 +1513,7 @@
   "1": [
    {
     "name": "TILLETT FOR SENATE",
-    "candidate": "Jerry R. Tillett",
+    "candidate": "Jerry Tillett",
     "party": "Republican",
     "incumbent": true,
     "contributions": 187426.86,
@@ -1529,7 +1575,7 @@
    },
    {
     "name": "NEWTON FOR SENATE",
-    "candidate": "Eldon Sharpe Newton III",
+    "candidate": "Eldon Sharpe Newton",
     "party": "Republican",
     "incumbent": true,
     "contributions": 16300,
@@ -1585,7 +1631,7 @@
   "8": [
    {
     "name": "RABON FOR SENATE",
-    "candidate": "William Rabon",
+    "candidate": "Bill Rabon",
     "party": "Republican",
     "incumbent": true,
     "contributions": 518188.7,
@@ -2067,10 +2113,20 @@
    },
    {
     "name": "FRANK HUGHES FOR NC SENATE",
-    "candidate": "Frank Patton Hughes III",
+    "candidate": "Frank Patton Hughes",
     "party": "Democratic",
     "incumbent": false,
     "contributions": 13893.37,
+    "expenditures": null
+   }
+  ],
+  "48": [
+   {
+    "name": "COMM TO ELECT TIM MOFFITT",
+    "candidate": "Tim Moffitt",
+    "party": "Republican",
+    "incumbent": true,
+    "contributions": 177405.13,
     "expenditures": null
    }
   ],

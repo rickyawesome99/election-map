@@ -4,7 +4,7 @@
 
 import { writeFileSync } from "fs";
 import { join } from "path";
-import { countyPresidentialData } from "@/data/countyPresidentialData";
+import { countyPresidentialData } from "@/lib/countyPresidentialData";
 import { statesData } from "@/data/statesData";
 import { calculateCountyModel, calculateStateTpl } from "@/lib/tplCompute";
 

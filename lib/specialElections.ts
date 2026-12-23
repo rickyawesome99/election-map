@@ -1,8 +1,9 @@
 import "server-only";
-import raw from "@/data/specialElections.json";
+import { standardSpecials } from "@/lib/standard/specials";
 import specialDistricts from "@/data/generated/special-districts.json";
 import { districtPath } from "@/lib/stateLegAtlas";
 import type { Chamber } from "@/data/stateLegDistricts";
+import { shownCandidate } from "@/lib/standard/names";
 
 // Every special election the site tracks, November 2012 to the present, all offices. Built by
 // scripts/specials/build_master.py (data-entry/specials/special_elections.csv is the readable copy).
@@ -47,7 +48,8 @@ export type SpecialElection = {
   counties?: [string, number, number, number][];
 };
 
-const ALL = raw as SpecialElection[];
+// The list is built from data/standard/ (lib/standard/specials.ts).
+const ALL = standardSpecials();
 
 export const OFFICE_LABEL: Record<SpecialOffice, string> = {
   house: "U.S. House",
@@ -154,6 +156,8 @@ export function specialResultRows(office: SpecialOffice, state: string, seat: st
         repPct: rep?.votes != null ? parseFloat(((100 * rep.votes) / total).toFixed(2)) : 0,
         demCandidate: dem?.name,
         repCandidate: rep?.name,
+        ...(dem && shownCandidate(dem.name, s.state) !== dem.name ? { demShown: shownCandidate(dem.name, s.state) } : {}),
+        ...(rep && shownCandidate(rep.name, s.state) !== rep.name ? { repShown: shownCandidate(rep.name, s.state) } : {}),
         demParty: dem ? slotParty(dem.party) : undefined,
         repParty: rep ? slotParty(rep.party) : undefined,
         demVotes: dem?.votes,

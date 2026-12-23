@@ -3,8 +3,8 @@
 //   npx tsx --conditions=react-server scripts/project2012/tpl-snapshot.ts /path/out.json [--leg]
 import { writeFileSync } from "fs";
 import { statesData } from "@/data/statesData";
-import { houseData } from "@/data/forecastData";
-import { countyPresidentialData } from "@/data/countyPresidentialData";
+import { houseData } from "@/lib/raceData";
+import { countyPresidentialData } from "@/lib/countyPresidentialData";
 import { stateLegDistricts, type Chamber } from "@/data/stateLegDistricts";
 import { districtRaceRows } from "@/lib/stateLegDistrictRows";
 import { legDistrictModel } from "@/lib/stateLegTpl";

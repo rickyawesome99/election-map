@@ -14,7 +14,7 @@ import { SlidingPills } from "@/components/state/StateMotion";
 import { noCountWinner, useStateLegResults } from "@/lib/useStateLegResults";
 import { atlasSliceUrl, contest2026, projectedSeatWinners, districtSlug, districtTitle, keyFromHash, resultMargin, shortDistrictName, type AtlasChamber, type AtlasDistrict, type AtlasEra } from "@/lib/stateLegAtlas";
 import { summarizeUpcoming } from "@/lib/stateLegUpcoming";
-import { candidateSlug } from "@/lib/candidateSlug";
+import { candidateAddressSlug } from "@/lib/candidateSlug";
 import { fmtLean, getRaceColor, getIndColor, getRatingColors, LIGHT_RATING_FILLS } from "@/lib/colorScale";
 import { flipBackground, flipFill } from "@/components/FlipStripes";
 import { FLIPPED_LEGEND, electionShade, electionShading, seatParties, tplShading } from "@/lib/stateLegShading";
@@ -22,8 +22,8 @@ import type { Chamber, StateLegDistrict } from "@/data/stateLegDistricts";
 import type { ChamberMapInfo } from "@/data/stateLegMapInfo";
 import type { StateLegCalendar } from "@/data/stateLegCalendar";
 import type { StateLegEntry } from "@/data/forecastData";
-import type { StateLegPres2024, MapViewMode } from "@/data/stateLegPres2024";
-import type { StateLegDistrictResult } from "@/data/stateLegResults";
+import type { StateLegPres2024, MapViewMode } from "@/lib/stateLegPres2024Types";
+import type { StateLegDistrictResult } from "@/lib/stateLegResultTypes";
 
 type ColorMode = "election" | "projection" | "seats" | "president" | "tpl" | "results";
 type Filter = "all" | "up" | "competitive" | "open" | "unopposed";
@@ -194,7 +194,7 @@ function boxTip(d: AtlasDistrict, mode: ColorMode, year: number | null, election
   if (!r) return { heading, lines: [{ label: `No ${year ?? ""} race for this district`.replace("  ", " ") }] };
   const cands = (r.candidates ?? []).filter((c) => (c.votes == null || c.votes > 0) && !NOT_A_CANDIDATE.test(c.name));
   const lines: BoxTipLine[] = cands.length
-    ? cands.map((c) => ({ label: c.name, color: PARTY_TEXT[c.party], party: c.party, sub: [c.winner ? "won" : "", c.incumbent ? "inc." : ""].filter(Boolean).join(" · ") || undefined, value: c.votes == null ? "—" : c.votes.toLocaleString() }))
+    ? cands.map((c) => ({ label: c.shown ?? c.name, color: PARTY_TEXT[c.party], party: c.party, sub: [c.winner ? "won" : "", c.incumbent ? "inc." : ""].filter(Boolean).join(" · ") || undefined, value: c.votes == null ? "—" : c.votes.toLocaleString() }))
     : [
         { label: "Democratic", value: (r.demVotes ?? 0).toLocaleString(), color: "var(--party-dem)" },
         { label: "Republican", value: (r.repVotes ?? 0).toLocaleString(), color: "var(--party-rep)" },
@@ -890,7 +890,7 @@ export default function LegislativeAtlas({
               resultsLoading={resultsLoading}
               atlasHref={(key) => `${basePath}/${districtSlug(key)}`}
               onAtlasOpen={select}
-              candidateHref={(name) => `/candidates/${candidateSlug(name)}-${abbr.toLowerCase()}`}
+              candidateHref={(name) => `/candidates/${candidateAddressSlug(name, null, abbr)}`}
               viewMode={mapMode}
               selectedKey={null}
               onSelect={select}

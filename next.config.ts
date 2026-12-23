@@ -1,5 +1,13 @@
 import type { NextConfig } from "next";
 import { FIPS_TO_STATE } from "./lib/fips";
+import { dropStaleStandardCache } from "./scripts/standard/cacheFingerprint";
+
+// The built-record cache (lib/standard/snapshot.ts) is read only when it matches the seal and the code
+// in this tree: a `next build` run without the prebuild (or after a standard:build) drops an old copy
+// and builds the records from data/standard/ instead.
+if (dropStaleStandardCache(process.cwd()) === "removed") {
+  console.warn("data/generated/standard-cache/ did not match data/standard/ or lib/standard/ and was removed: run `npm run standard-cache` (the prebuild does) to make builds fast again.");
+}
 
 // Link-preview bots and search engines, by user agent. They get the server-built candidate page
 // (its <title> and Open Graph tags name the candidate); everyone else gets the static shell, which
@@ -22,6 +30,10 @@ const nextConfig: NextConfig = {
   // their functions (Vercel's 250 MB limit; the methodology function reached 466 MB on 2026-11-27 when a tab
   // imported a module that reads precinct files by computed path). Those folders are served as static files.
   outputFileTracingExcludes: {
+    // The built-record cache (lib/standard/snapshot.ts) speeds up prerendering, which reads it on the build
+    // machine. It stays out of every function: it would add ~77 MB to each (the legislature district page
+    // would pass the 250 MB limit), and a function without it builds the records from data/standard/ as before.
+    "**": ["./data/generated/standard-cache/**"],
     "/analysis/internal-methodology/[[...model]]": ["./public/precincts/**", "./public/state-leg-tpl/**", "./public/state-leg-atlas/**", "./data-entry/precincts/**"],
     "/methodology/[[...model]]": ["./public/precincts/**", "./public/state-leg-tpl/**", "./public/state-leg-atlas/**", "./data-entry/precincts/**"],
   },

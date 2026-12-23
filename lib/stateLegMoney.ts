@@ -1,11 +1,13 @@
 import "server-only";
 
 import { stateLegFinance, type StateLegFinanceCandidate } from "@/data/stateLegFinance";
-import { stateLegResults } from "@/lib/locked2026StateLegResults";
+import { stateLegResults } from "@/lib/stateLegResults";
 import { stateLegCandidates2026 } from "@/data/stateLegCandidates2026";
 import { electionYear } from "@/data/forecastData";
 import type { Chamber } from "@/data/stateLegDistricts";
-import { indexByNormalizedKey, lookupByDistrictCode } from "@/lib/stateLegDistrictKey";
+import { indexByNormalizedKey, lookupByDistrictCode, normalizeDistrictKey } from "@/lib/stateLegDistrictKey";
+import { firstRoundCandidates } from "@/lib/stateLegFirstRound";
+import { candidateSpellings, shownCandidate } from "@/lib/standard/names";
 
 /**
  * The money behind a state legislative race: each general-election candidate's cycle contributions
@@ -68,20 +70,26 @@ export function nameKeys(name: string): { full: string; loose: string; squash: s
 
 type Target = { name: string; party: "D" | "R" | "O"; incumbent: boolean };
 
-function match(targets: Target[], records: StateLegFinanceCandidate[]): { pairs: Map<number, number>; unmatched: StateLegFinanceCandidate[] } {
-  const tk = targets.map((t) => nameKeys(t.name));
-  const rk = records.map((r) => nameKeys(r.name));
+function match(targets: Target[], records: StateLegFinanceCandidate[], abbr: string): { pairs: Map<number, number>; unmatched: StateLegFinanceCandidate[] } {
+  // A candidate is compared under every spelling the standard holds for the person (lib/standard/names.ts), and a
+  // filing as written and under its standard name, so a filing meets its candidate however either is spelled.
+  const std = (n: string) => shownCandidate(n, abbr);
   const pairs = new Map<number, number>();
   const used = new Set<number>();
   // A state-portal record the assign step already matched carries the atlas name it matched.
   targets.forEach((t, i) => {
-    const hits = records.map((r, j) => j).filter((j) => !used.has(j) && records[j].candidate === t.name);
+    const hits = records.map((r, j) => j).filter((j) => !used.has(j) && records[j].candidate != null && (records[j].candidate === t.name || std(records[j].candidate!) === std(t.name)));
     if (hits.length === 1) { pairs.set(i, hits[0]); used.add(hits[0]); }
   });
-  const tryKey = (k: keyof ReturnType<typeof nameKeys>, sameParty: boolean) => {
+  type Keys = ReturnType<typeof nameKeys>;
+  const tk: Keys[][] = targets.map((t) => candidateSpellings(t.name, abbr).map(nameKeys));
+  const rk: Keys[][] = records.map((r) => [...new Set([r.name, std(r.name)])].map(nameKeys));
+  const tryKey = (k: keyof Keys, sameParty: boolean) => {
     targets.forEach((t, i) => {
-      if (pairs.has(i) || !tk[i][k]) return;
-      const hits = records.map((r, j) => j).filter((j) => !used.has(j) && rk[j][k] === tk[i][k] && (!sameParty || records[j].party === t.party || records[j].party === "O" || t.party === "O"));
+      if (pairs.has(i)) return;
+      const mine = new Set(tk[i].map((x) => x[k]).filter(Boolean));
+      if (!mine.size) return;
+      const hits = records.map((r, j) => j).filter((j) => !used.has(j) && rk[j].some((x) => mine.has(x[k])) && (!sameParty || records[j].party === t.party || records[j].party === "O" || t.party === "O"));
       if (hits.length === 1) { pairs.set(i, hits[0]); used.add(hits[0]); }
     });
   };
@@ -104,7 +112,14 @@ function targetsFor(abbr: string, chamber: Chamber, key: string, year: number): 
   const block = stateLegResults[abbr]?.[String(year)]?.[chamber];
   if (!block) return null;
   const row = lookupByDistrictCode(indexByNormalizedKey(block.districts), abbr, chamber, key);
-  return row?.candidates ? row.candidates.filter((c) => c.votes == null || c.votes > 0).map((c) => ({ name: c.name, party: c.party, incumbent: !!c.incumbent })) : null;
+  if (!row?.candidates) return null;
+  const targets: Target[] = row.candidates.filter((c) => c.votes == null || c.votes > 0).map((c) => ({ name: c.name, party: c.party, incumbent: !!c.incumbent }));
+  // Candidates out before the round the result holds (lib/stateLegFirstRound.ts): their filings count for the district.
+  const want = normalizeDistrictKey(key);
+  for (const c of firstRoundCandidates(abbr, year, chamber)) {
+    if (normalizeDistrictKey(c.district) === want && !targets.some((t) => t.name === c.name)) targets.push({ name: c.name, party: c.party, incumbent: c.incumbent });
+  }
+  return targets;
 }
 
 export function stateLegMoney(abbr: string, chamber: Chamber, key: string, year: number): StateLegMoney | null {
@@ -114,7 +129,7 @@ export function stateLegMoney(abbr: string, chamber: Chamber, key: string, year:
   const district = fin ? lookupByDistrictCode(indexByNormalizedKey(fin), abbr, chamber, key) : undefined;
   if (!district) { _cache.set(cacheKey, null); return null; }
   const targets = targetsFor(abbr, chamber, key, year) ?? [];
-  const { pairs, unmatched } = match(targets, district.candidates);
+  const { pairs, unmatched } = match(targets, district.candidates, abbr);
   const candidates: StateLegMoneyCandidate[] = targets.map((t, i) => {
     const j = pairs.get(i);
     const r = j == null ? null : district.candidates[j];

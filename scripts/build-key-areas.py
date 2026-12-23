@@ -3,10 +3,11 @@
 -> data/stateKeyAreas.json (what lib/keyAreas.ts reads: state -> [{key, name, kind, fips, why}]).
 
 Refuses to write unless every county the site carries for a state sits in exactly one area.
-The county list is read from data/countyPresidentialData.ts, the same keys the state page uses.
+The county list is read from data/standard/places/counties.csv, the same counties the state page uses.
 
 Run:  npm run key-areas
 """
+import csv
 import json
 import re
 import sys
@@ -20,11 +21,8 @@ KINDS = {"urban-core", "suburbs", "exurbs", "metro", "small-metros", "rural", "r
 
 def site_counties():
     by_state = {}
-    pat = re.compile(r'^\s*"(\d{5})": \{ state: "([A-Z]{2})", countyName: "([^"]*)"')
-    for line in (ROOT / "data" / "countyPresidentialData.ts").read_text().splitlines():
-        m = pat.match(line)
-        if m:
-            by_state.setdefault(m.group(2), {})[m.group(1)] = m.group(3)
+    for r in csv.DictReader((ROOT / "data" / "standard" / "places" / "counties.csv").open(encoding="utf-8")):
+        by_state.setdefault(r["state"], {})[r["county_id"]] = r["name"]
     return by_state
 
 

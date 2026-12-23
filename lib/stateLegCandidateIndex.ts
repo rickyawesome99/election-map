@@ -3,7 +3,7 @@ import { stateLegOldMapLabel } from "@/lib/stateLegMapLabel";
 
 import { electionYear } from "@/data/forecastData";
 import { statesData } from "@/data/statesData";
-import { stateLegResults } from "@/data/stateLegResults";
+import { stateLegResults } from "@/lib/stateLegResults";
 import { stateLegHistoricalMaps } from "@/data/stateLegHistoricalMaps";
 import { stateLegDistricts, UNICAMERAL_STATES, type Chamber, type StateLegDistrict } from "@/data/stateLegDistricts";
 import { stateLegCandidates2026 } from "@/data/stateLegCandidates2026";
@@ -15,6 +15,7 @@ import { join } from "node:path";
 import { STATE_LEG_DISPLAY_NAME, STATE_LEG_IDENTITY_MERGE, STATE_LEG_IDENTITY_SPLIT } from "@/data/stateLegCandidateIdentityOverrides";
 import { indexByNormalizedKey, lookupByDistrictCode, normalizeDistrictKey } from "./stateLegDistrictKey";
 import { nameConflict, parseName, type ParsedName } from "./stateLegCandidateIdentity";
+import { candidateIdFor, candidateSpellings, standardNameOfId } from "@/lib/standard/names";
 
 /**
  * One page per person who stood in a state legislative general election 2012–2026 (or sits in a
@@ -80,6 +81,8 @@ export type StateLegRace = {
 export type StateLegCandidatePage = {
   name: string;
   slug: string;
+  /** The person's id on the standard's list (data/standard/candidates.csv), where they are on it. */
+  id?: string;
   /** Most recent party. */
   party: StateLegParty;
   abbr: string;
@@ -122,6 +125,8 @@ function positionTitle(abbr: string, chamber: Chamber): string {
 
 type Person = {
   abbr: string;
+  /** The standard's id (data/standard/candidates.csv); absent for a name the standard does not hold. */
+  id?: string;
   spellings: Map<string, number>; // spelling → count
   races: StateLegRace[];
   seats: Set<string>; // `${chamber}:${district}`
@@ -254,8 +259,9 @@ function mergeSpellings(people: Map<string, Person>): Map<string, string> {
   for (const [key, p] of people) for (const sp of p.spellings.keys()) keyOfSpelling.set(`${p.abbr}|${sp}`, key);
   for (const [abbr, x, y] of STATE_LEG_IDENTITY_MERGE) {
     const a = keyOfSpelling.get(`${abbr}|${x}`), b = keyOfSpelling.get(`${abbr}|${y}`);
-    if (!a || !b) throw new Error(`stateLegCandidateIdentityOverrides: no ${abbr} candidate spelled "${!a ? x : y}"`);
-    if (a !== b) edges.push({ a, b, tier: 0 });
+    // The standard's list (data/edits/candidate_rulings.csv) already carries these rulings; a spelling it replaced is gone.
+    if (!a || !b) continue;
+    if (a !== b && !(people.get(a)!.id && people.get(b)!.id)) edges.push({ a, b, tier: 0 });
   }
 
   for (const keys of bySurname.values()) {
@@ -263,6 +269,8 @@ function mergeSpellings(people: Map<string, Person>): Map<string, string> {
     const links = seatLinks(people.get(keys[0])!.abbr);
     for (let i = 0; i < keys.length; i += 1) for (let j = i + 1; j < keys.length; j += 1) {
       const a = keys[i], b = keys[j], pa = people.get(a)!, pb = people.get(b)!;
+      // Two people the standard lists apart stay apart; the rules below only place a name it does not hold.
+      if (pa.id && pb.id) continue;
       const why = block(a, b);
       // Only pairs whose first names agree are worth listing; "John Smith" vs "Mary Smith" is noise.
       if (why) {
@@ -311,7 +319,7 @@ function mergeSpellings(people: Map<string, Person>): Map<string, string> {
   // Fold each group into its root: the sitting member's spelling, else the most-used one.
   const canonicalOf = new Map<string, string>();
   for (const group of members.values()) {
-    const weight = (k: string) => [...people.get(k)!.spellings.values()].reduce((a, b) => a + b, 0) + (people.get(k)!.position ? 100 : 0);
+    const weight = (k: string) => [...people.get(k)!.spellings.values()].reduce((a, b) => a + b, 0) + (people.get(k)!.position ? 100 : 0) + (people.get(k)!.id ? 1e6 : 0);
     const root = [...group].sort((a, b) => weight(b) - weight(a))[0];
     const rp = people.get(root)!;
     for (const k of group) {
@@ -337,10 +345,24 @@ function buildIndex() {
   const people = new Map<string, Person>(); // `${abbr}:${slug}` → person
   const bySlug = new Map<string, string>();  // every slug (any spelling) → canonical person key
 
-  const getPerson = (abbr: string, name: string): Person => {
-    const key = `${abbr}:${candidateSlug(name)}`;
+  // One person per id on the standard's list (a results row carries it; any other name is looked up in its state).
+  // The key, and so the page address, comes from the person's standard name; two people in a state with one
+  // standard name are told apart by their ids.
+  const keyOfId = new Map<string, string>();
+  const getPerson = (abbr: string, name: string, givenId?: string): Person => {
+    const id = givenId ?? candidateIdFor(name, abbr) ?? undefined;
+    let key = `${abbr}:${candidateSlug(name)}`;
+    if (id) {
+      const known = keyOfId.get(`${abbr}|${id}`);
+      if (known) key = known;
+      else {
+        key = `${abbr}:${candidateSlug(standardNameOfId(id) ?? name)}`;
+        if (people.has(key) && people.get(key)!.id !== id) key = `${abbr}:${id}`;
+        keyOfId.set(`${abbr}|${id}`, key);
+      }
+    } else if (people.get(key)?.id) key = `${abbr}:${candidateSlug(name)}-unlisted`;
     let p = people.get(key);
-    if (!p) { p = { abbr, spellings: new Map(), races: [], seats: new Set(), eraSeats: new Set(), years: new Set(), parties: new Set() }; people.set(key, p); }
+    if (!p) { p = { abbr, id, spellings: new Map(), races: [], seats: new Set(), eraSeats: new Set(), years: new Set(), parties: new Set() }; people.set(key, p); }
     p.spellings.set(name, (p.spellings.get(name) ?? 0) + 1);
     return p;
   };
@@ -376,7 +398,7 @@ function buildIndex() {
           const real = r.candidates.filter((c) => isRealCandidateName(c.name));
           const margin = resultMargin(r);
           for (const c of real) {
-            const person = getPerson(abbr, c.name);
+            const person = getPerson(abbr, c.name, c.id);
             person.seats.add(`${chamber}:${d.number}`);
             person.eraSeats.add(`${chamber}|${era}|${normalizeDistrictKey(d.number)}`);
             person.years.add(year);
@@ -453,27 +475,35 @@ function buildIndex() {
     // The displayed name: the sitting member's roster spelling, else the most-used one.
     const rosterName = p.position ? spellings.find((s) => stateLegDistricts[p.abbr]?.[p.position!.chamber]?.some((d) => d.number === p.position!.district && (d.incumbents ?? []).some((i) => i.name === s))) : undefined;
     // A hand-chosen display name beats the roster's, which beats the most-used spelling.
-    const name = spellings.find((sp) => DISPLAY_NAMES.has(`${p.abbr}|${sp}`)) ?? rosterName ?? spellings[0];
+    // A person on the standard's list goes by their standard name, and answers to every spelling it holds for them.
+    const stdName = p.id ? standardNameOfId(p.id) : null;
+    if (stdName) for (const sp of candidateSpellings(stdName, p.abbr)) if (!spellings.includes(sp)) spellings.push(sp);
+    const name = stdName ?? spellings.find((sp) => DISPLAY_NAMES.has(`${p.abbr}|${sp}`)) ?? rosterName ?? spellings[0];
     const slug = keyToSlug(key);
     const races = p.races.sort((a, b) => b.year - a.year || a.chamber.localeCompare(b.chamber) || a.district.localeCompare(b.district));
     const past = races.filter((r) => !r.isCurrent);
     const party = races[0]?.party ?? "O";
     pages.set(slug, {
-      name, slug, party, abbr: p.abbr, stateId: state.id, stateName: state.name,
+      name, slug, ...(p.id ? { id: p.id } : {}), party, abbr: p.abbr, stateId: state.id, stateName: state.name,
       position: p.position?.label, positionHref: p.position ? districtPath(state.id, p.position.chamber, p.position.district) : undefined,
       positionChamber: p.position?.chamber, positionDistrict: p.position?.district,
       outgoing2026: p.outgoing ? { ...p.outgoing, districtShort: shortDistrictName(p.outgoing.chamber, p.outgoing.district), href: districtPath(state.id, p.outgoing.chamber, p.outgoing.district) } : undefined,
       races, wins: past.filter((r) => r.winner === true).length, losses: past.filter((r) => r.winner === false).length, spellings,
     });
     bySlug.set(slug, slug);
-    for (const s of spellings) {
-      bySlug.set(stateLegCandidateSlug(s, p.abbr), slug);
+  }
+  // Every other spelling's address leads to the page; an address that is someone's own page stays theirs, and the
+  // first person to claim a spelling keeps it.
+  for (const [slug, page] of pages) {
+    for (const s of page.spellings) {
+      const alias = stateLegCandidateSlug(s, page.abbr);
+      if (!pages.has(alias) && !bySlug.has(alias)) bySlug.set(alias, slug);
       // The accent-free form too: candidateSlug turns "Guzmán" into "guzm-n", which no one types.
       const plain = s.normalize("NFKD").replace(/[\u0300-\u036f]/g, "");
-      if (plain !== s && !bySlug.has(stateLegCandidateSlug(plain, p.abbr))) bySlug.set(stateLegCandidateSlug(plain, p.abbr), slug);
+      if (plain !== s && !pages.has(stateLegCandidateSlug(plain, page.abbr)) && !bySlug.has(stateLegCandidateSlug(plain, page.abbr))) bySlug.set(stateLegCandidateSlug(plain, page.abbr), slug);
     }
   }
-  for (const [alias, root] of canonicalOf) bySlug.set(keyToSlug(alias), keyToSlug(root));
+  for (const [alias, root] of canonicalOf) if (!pages.has(keyToSlug(alias))) bySlug.set(keyToSlug(alias), keyToSlug(root));
 
   return { pages, bySlug };
 }

@@ -1,7 +1,7 @@
 /**
  * Runs the legislative-district TPL (lib/stateLegTpl.ts) over every chamber and prints sanity figures:
  * timing, how TPL sits against the district's 2024 presidential margin and against the frozen 2026 lean
- * (data/forecast-final-2026 via the atlas slices), and the districts furthest from both.
+ * (data/forecast-2026 via the atlas slices), and the districts furthest from both.
  *
  *   npx tsx --conditions=react-server scripts/checkStateLegTpl.ts [ST …]
  */

@@ -1,22 +1,22 @@
 import "server-only";
+import { pastFileRows } from "@/lib/standard/records";
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
-import { governorData, senateData, presPastResults, type RaceForecast } from "@/data/forecastData";
-import { houseData } from "@/lib/locked2026HousePast"; // House past results as at the 2026 lock
+import { governorData, houseData, senateData, presPastResults, type RaceForecast } from "@/lib/raceData";
 
-import { districtPresidentialData } from "@/data/districtPresidentialData";
-import { boundaryVintageForHouseYear, presByBoundaryVintage, PRES_YEARS_FOR_VINTAGE } from "@/data/presByBoundaryVintage";
+import { districtPresidentialData } from "@/lib/districtPresidentialData";
+import { boundaryVintageForHouseYear, presByBoundaryVintage, PRES_YEARS_FOR_VINTAGE } from "@/lib/presByBoundaryVintage";
 import { pastElectionHref } from "@/lib/pastElections";
 import { statesData } from "@/data/statesData";
 import { forecastRace } from "@/lib/forecast";
 import { projectRaceResults, shareBasis, type ProjectedCounty } from "@/lib/countyProjection";
-import { countyGovernorData } from "@/data/countyGovernorData";
-import { countyPresidentialData } from "@/data/countyPresidentialData";
-import { countySenateData } from "@/data/countySenateData";
+import { countyGovernorData } from "@/lib/countyGovernorData";
+import { countyPresidentialData } from "@/lib/countyPresidentialData";
+import { countySenateData } from "@/lib/countySenateData";
 import { ABBR_TO_FIPS } from "@/lib/fips";
 import { calculateDistrictTpl, getTplFit } from "@/lib/tplCompute";
 import { countyLoadings } from "@/lib/resultsNightLoadings";
-import { houseDistrictCountyRowsAtLock } from "@/lib/locked2026HouseDistrictCounty";
+import { housePieceFileRows } from "@/lib/standard/countyFiles";
 import { parseCsv } from "@/lib/turnout";
 import { raceHref } from "@/lib/raceLinks";
 import { candidatePhoto } from "@/lib/candidatePhotos";
@@ -147,7 +147,7 @@ let house2024Cache: Map<string, (Tally & { district: string })[]> | null = null;
 function house2024(): NonNullable<typeof house2024Cache> {
   if (house2024Cache) return house2024Cache;
   house2024Cache = new Map();
-  for (const r of houseDistrictCountyRowsAtLock()) { // rows as at the 2026 lock
+  for (const r of housePieceFileRows("house_pieces")) {
     if (r.year !== "2024" || r.status === "missing" || !ABBR_TO_FIPS[r.state]) continue;
     const pieces = house2024Cache.get(r.county_fips) ?? [];
     pieces.push({ district: ABBR_TO_FIPS[r.state] + r.district.padStart(2, "0"), demVotes: Number(r.dem || 0), repVotes: Number(r.gop || 0), othVotes: Number(r.oth || 0), totalVotes: Number(r.total || 0) });
@@ -200,7 +200,7 @@ function housePres24Formula(raceId: string, counties: ProjectedCounty[]): Map<st
 
 type SenateRow = { state_abbr: string; year: string; class: string; type: string };
 let senateRowsCache: SenateRow[] | null = null;
-const senateRows = () => (senateRowsCache ??= parseCsv(readFileSync(join(process.cwd(), "data-entry", "senate_past_results.csv"), "utf8")) as SenateRow[]);
+const senateRows = () => (senateRowsCache ??= pastFileRows("senate") as SenateRow[]);
 
 /** The state's last Senate election, if it was for the seat other than this race's. The seat is told apart by
  *  its class, found from the seat's own last election; the other seat counts from that same year on. */

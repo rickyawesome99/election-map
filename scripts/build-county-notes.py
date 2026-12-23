@@ -15,6 +15,7 @@ Output: data/countyNotes.json  { fips: note }
 
   npm run county-notes
 """
+import csv
 import json
 import re
 import sys
@@ -27,12 +28,9 @@ MAX_LEN = 130
 
 
 def site_counties():
-    pat = re.compile(r'^\s*"(\d{5})": \{ state: "([A-Z]{2})", countyName: "([^"]+)"')
     by_key = {}
-    for line in (ROOT / "data" / "countyPresidentialData.ts").read_text().splitlines():
-        m = pat.match(line)
-        if m:
-            by_key.setdefault((m.group(2), m.group(3)), []).append(m.group(1))
+    for r in csv.DictReader((ROOT / "data" / "standard" / "places" / "counties.csv").open(encoding="utf-8")):  # the standard county list
+        by_key.setdefault((r["state"], r["name"]), []).append(r["county_id"])
     out = {}
     for (st, name), fips in by_key.items():
         if len(fips) == 1:

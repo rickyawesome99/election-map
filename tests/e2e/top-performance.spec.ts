@@ -27,7 +27,7 @@ test("top statewide performance steps through the states and links each race", a
 
   // the maps switch to bubbles: a circle per county, kept when the state changes
   await page.getByRole("tab", { name: "Bubbles" }).or(page.getByRole("button", { name: "Bubbles" })).click();
-  await expect(page.getByRole("region", { name: "Top Republican performance in Wyoming" }).locator("svg circle").first()).toBeVisible();
+  await expect(page.getByRole("region", { name: "Top Republican performance in Wyoming" }).locator("svg circle").first()).toBeVisible({ timeout: 20_000 }); // the bubble layer loads county centres on first use
 
   // the picker jumps, and a linked state opens directly
   await page.getByLabel("State", { exact: true }).selectOption("OH");

@@ -58,7 +58,7 @@ test("analysis index links to the pollster ratings", async ({ page }) => {
 
 test("race polls table shows the house-effect adjustment", async ({ page }) => {
   // the Grade column came off race pages in v2.79: grades are not a weight, so they live on Pollster Ratings
-  await page.goto("/senate/nh");
+  await page.goto("/senate/nh/2026"); // the final forecast and its polls sit on the 2026 results page
   // The table shows each poll's margin and its house-effect-adjusted margin ("Adjusted"; "Adj." in
   // the compact phone table).
   const adjusted = /^(Adjusted|Adj\.)$/i;

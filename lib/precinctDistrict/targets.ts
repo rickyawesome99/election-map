@@ -94,7 +94,7 @@ export function targetList(data: PrecinctDistrictData, projection: DistrictProje
       pres,
       tpl: pr?.projected ?? null,
       relLean: pr?.relLean ?? null,
-      reg: pr?.reg ?? p?.reg ?? 0,
+      reg: p?.reg ?? 0,   // voting-age population; the frozen projection's own figure (pr.reg) is registered voters
       ballots: t.ballots,
       ballots2026: pr?.ballots ?? null,
       dropBallots: t.dropoff != null ? Math.max(0, t.ballots * t.dropoff / 100) : null,

@@ -1,5 +1,7 @@
 import { readFileSync } from "fs";
+import { pastFileRows } from "@/lib/standard/records";
 import { join } from "path";
+import { results2026SeatRows } from "@/lib/results2026Seats";
 
 // Who sat in each slot of a U.S. House race, from the site's own race rows (data-entry/house_past_results.csv,
 // results_2026_seats.csv). The precinct files hold a House race by SLOT: its top two in the D and R columns whatever
@@ -56,11 +58,11 @@ let house: Map<string, SlotRow> | null = null;
 export function houseRaceRows(): Map<string, SlotRow> {
   if (house) return house;
   house = new Map();
-  for (const r of dataEntryCsv("house_past_results.csv")) {
+  for (const r of pastFileRows("house")) {
     const cd = r.district_name.split("-")[1];
     house.set(`${r.state_abbr}-${r.year}-${cd}`, { d: slotParty(r.dem_candidate, "D"), r: slotParty(r.rep_candidate, "R"), dVotes: num(r.dem_votes), rVotes: num(r.rep_votes) });
   }
-  for (const r of dataEntryCsv("results_2026_seats.csv")) {
+  for (const r of results2026SeatRows()) {
     if (r.office !== "house") continue;
     house.set(`${r.state}-2026-${r.label.split("-")[1]}`, { d: r.dem_name ? (r.dem_party || "D") : null, r: r.rep_name ? (r.rep_party || "R") : null, dVotes: num(r.dem_votes), rVotes: num(r.rep_votes) });
   }

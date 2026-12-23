@@ -3,8 +3,8 @@ import { TPL_VALIDATION } from "@/data/tplValidation";
 import { STATE_LEG_TPL_VALIDATION } from "@/data/stateLegTplValidation";
 import LEG_EXAMPLE from "@/data/stateLegTplExample.json";
 import { statesData } from "@/data/statesData";
-import { districtPresidentialData } from "@/data/districtPresidentialData";
-import { houseData } from "@/data/forecastData";
+import { districtPresidentialData } from "@/lib/districtPresidentialData";
+import { houseData } from "@/lib/raceData";
 import { calculateStateModel, calculateDistrictModel, calculateCountyModel, getMedianStateTpl, getTplFit } from "@/lib/tplCompute";
 import { A, Chapter, KeyFigures, Label, Margin, Num, QA, SeeIt, ShareBars, SimpleTable, Steps } from "./kit";
 

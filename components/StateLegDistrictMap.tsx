@@ -18,8 +18,8 @@ import { districtResultMargin, noCountWinner } from "@/lib/useStateLegResults";
 import { isDistrictUp, seatsUpIn } from "@/lib/stateLegUpcoming";
 import type { Chamber, StateLegDistrict } from "@/data/stateLegDistricts";
 import type { ChamberMapInfo } from "@/data/stateLegMapInfo";
-import type { StateLegDistrictResult } from "@/data/stateLegResults";
-import type { StateLegPres2024, MapViewMode } from "@/data/stateLegPres2024";
+import type { StateLegDistrictResult } from "@/lib/stateLegResultTypes";
+import type { StateLegPres2024, MapViewMode } from "@/lib/stateLegPres2024Types";
 
 const COUNTIES_URL = "/us-counties.json";
 const PARTY_LABEL: Record<string, string> = { D: "Democratic", R: "Republican", I: "Independent", O: "Independent" };
@@ -425,7 +425,7 @@ export default function StateLegDistrictMap({
               <>
                 {candidates.length > 0 && (
                   <HoverRows>
-                    {candidates.map((c, i) => <HoverRow key={i} label={c.name} value={c.winner ? "won" : ""} color={partyColor(c.party)} party={c.party} />)}
+                    {candidates.map((c, i) => <HoverRow key={i} label={c.shown ?? c.name} value={c.winner ? "won" : ""} color={partyColor(c.party)} party={c.party} />)}
                   </HoverRows>
                 )}
                 <HoverNote>{result.uncontested ? "Unopposed, no count published" : "Seat filled, no vote count published"}</HoverNote>
@@ -435,7 +435,7 @@ export default function StateLegDistrictMap({
                 <HoverRows>
                   {candidates.length > 0 ? (
                     candidates.map((c, i) => (
-                      <HoverRow key={i} label={c.name} value={c.votes == null ? "—" : c.votes.toLocaleString()} color={partyColor(c.party)} party={c.party} />
+                      <HoverRow key={i} label={c.shown ?? c.name} value={c.votes == null ? "—" : c.votes.toLocaleString()} color={partyColor(c.party)} party={c.party} />
                     ))
                   ) : (
                     <>

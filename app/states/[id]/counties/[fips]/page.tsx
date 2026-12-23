@@ -1,5 +1,5 @@
 import { notFound, permanentRedirect } from "next/navigation";
-import { countyPresidentialData } from "@/data/countyPresidentialData";
+import { countyPresidentialData } from "@/lib/countyPresidentialData";
 import { FIPS_TO_STATE } from "@/lib/fips";
 import { countyHref } from "@/lib/countyHref";
 import { buildCountyPayload, getAreaLabel } from "@/lib/countyPageBuild";

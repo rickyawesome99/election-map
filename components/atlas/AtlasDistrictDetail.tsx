@@ -50,7 +50,7 @@ function Pill({ children }: { children: React.ReactNode }) {
 
 /** The latest election, for the facts under the incumbent: each winner, with the margin where one seat was up.
  *  The 2026 count uses the 2026 Election section's own margin, so the two always agree. */
-function latestElection(district: AtlasDistrict): { label: string; winners: { name: string; party: string }[]; margin: { label: string; color: string } | null } | null {
+function latestElection(district: AtlasDistrict): { label: string; winners: { name: string; party: string; shown?: string }[]; margin: { label: string; color: string } | null } | null {
   const res = district.result2026;
   if (res) {
     const won = res.races.flatMap((r) => r.candidates.filter((c) => c.winner));
@@ -209,7 +209,7 @@ function ElectoralHistory({ results: regular, specials = [], eras, abbr, chamber
                 </span>
               ) : null;
               const post = c.post ? (abbr.toUpperCase() === "ID" ? `Seat ${c.post}` : POST_CHAMBERS.has(`${abbr.toUpperCase()}-${chamber}`) ? `Pos. ${c.post}` : `Post ${c.post}`) : undefined;
-              return <ResultLine key={`${c.name}-${j}`} name={c.name} abbr={abbr} party={c.party} color={color} pct={r.noCount ? "" : pct(c.votes)} votes={r.noCount ? undefined : c.votes} incumbent={c.incumbent} winner={c.winner} post={post} raised={raised} />;
+              return <ResultLine key={`${c.name}-${j}`} name={c.shown ?? c.name} abbr={abbr} party={c.party} color={color} pct={r.noCount ? "" : pct(c.votes)} votes={r.noCount ? undefined : c.votes} incumbent={c.incumbent} winner={c.winner} post={post} raised={raised} />;
             }) : r.noCount ? (
               <p className="text-sm py-[3px]" style={{ color: "var(--app-text-muted)" }}>Candidates not on file</p>
             ) : (
@@ -456,7 +456,7 @@ export default function AtlasDistrictDetail({
             {latest && (
               <SeatFact label={latest.label}>
                 {latest.winners.map((w, i) => (
-                  <Fragment key={w.name}>{i > 0 && ", "}<span style={latest.winners.length > 1 ? { color: PARTY_COLOR[w.party] } : undefined}>{w.name}</span></Fragment>
+                  <Fragment key={w.name}>{i > 0 && ", "}<span style={latest.winners.length > 1 ? { color: PARTY_COLOR[w.party] } : undefined}>{w.shown ?? w.name}</span></Fragment>
                 ))}
                 {latest.margin && <> <span className="whitespace-nowrap" style={{ color: latest.margin.color }}>{latest.margin.label}</span></>}
               </SeatFact>

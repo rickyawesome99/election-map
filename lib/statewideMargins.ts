@@ -1,4 +1,4 @@
-import { presPastResults, senateData, senateHoldovers, senateNoElection, governorData, governorNoElection } from "@/data/forecastData";
+import { presPastResults, senateData, senateHoldovers, senateNoElection, governorData, governorNoElection } from "@/lib/raceData";
 import { popVoteData } from "@/data/popVoteData";
 
 // Returns signed R-D margin (positive = R wins) for the given state, year, and race.

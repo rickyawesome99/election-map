@@ -1,6 +1,6 @@
 // Full-page screenshots of every 2026 race page as served by the dev server, so the pages' layout
 // before results replaced the projections stays on record (the numbers themselves are in
-// data/forecast-final-2026/). Writes data-entry/page-archive-2026/<office>/<slug>.jpg (gitignored).
+// data/forecast-2026/). Writes data-entry/page-archive-2026/<office>/<slug>.jpg (gitignored).
 //
 // Run:  node scripts/archive-race-page-shots.mjs [--only senate/ga,house/oh-09] [--width 1280]
 // Needs the dev server on :3000 (BASE_URL to override). Skips files that already exist.
@@ -12,7 +12,8 @@ const arg = (k) => { const i = process.argv.indexOf(k); return i > 0 ? process.a
 const base = process.env.BASE_URL ?? "http://localhost:3000";
 const width = Number(arg("--width") ?? 1280);
 const out = join(process.cwd(), "data-entry", "page-archive-2026");
-const races = Object.keys(JSON.parse(readFileSync(join(process.cwd(), "data", "forecast-final-2026", "races.json"), "utf8")));
+// the race keys ("senate/ak", "house/oh-09"): the first column of the archived races, none of which needs quoting
+const races = readFileSync(join(process.cwd(), "data", "forecast-2026", "archive_races.csv"), "utf8").split("\n").slice(1).filter(Boolean).map((line) => line.slice(0, line.indexOf(",")));
 const only = arg("--only");
 const list = only ? only.split(",") : races;
 const pages = [...(only ? [] : ["/senate", "/governor", "/house"].map((p) => ({ route: p, file: `hubs/${p.slice(1)}.jpg` }))), ...list.map((k) => ({ route: `/${k}`, file: `${k}.jpg` }))];

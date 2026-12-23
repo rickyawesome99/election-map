@@ -4,7 +4,7 @@
 
 import type { Chamber, Incumbent } from "@/data/stateLegDistricts";
 import type { Demographics } from "@/data/demographics";
-import type { StateLegDistrictResult } from "@/data/stateLegResults";
+import type { StateLegDistrictResult } from "@/lib/stateLegResultTypes";
 import type { StateLegRedistrictingEntry } from "@/data/stateLegRedistricting";
 import type { StateLegCandidate2026, StateLegDistrictCandidates2026 } from "@/data/stateLegCandidates2026";
 import type { StateLegOutgoing2026 } from "@/data/stateLegOutgoing2026";

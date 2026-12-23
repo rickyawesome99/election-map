@@ -479,33 +479,8 @@ for (const [fips, abbr, stateName, n, base] of STATE_INFO) {
 
 // ── House Statewide Results (presidential vote by district) ───────────────────
 
-const houseStatewideRows = parseCSVOptional("house_statewide_results.csv");
-const houseStatewideResults = {};
-for (const row of houseStatewideRows) {
-  if (!row.district_id) continue;
-  const key = String(parseInt(row.district_id)).padStart(4, "0");
-  const demPct = num(row.dem_pct);
-  const repPct = num(row.rep_pct);
-  const year = int2(row.year, 0);
-  if (!year || (!demPct && !repPct)) continue;
-  const entry = { year, race: (row.race || "").trim(), demPct, repPct };
-  const dv = parseInt((row.dem_votes || "").replace(/,/g, ""));
-  const rv = parseInt((row.rep_votes || "").replace(/,/g, ""));
-  const tv = parseInt((row.total_votes || "").replace(/,/g, ""));
-  if (!isNaN(dv)) entry.demVotes = dv;
-  if (!isNaN(rv)) entry.repVotes = rv;
-  if (!isNaN(tv)) entry.totalVotes = tv;
-  (houseStatewideResults[key] = houseStatewideResults[key] || []).push(entry);
-}
-const STATEWIDE_RACE_ORDER = { "President": 0, "Governor": 1, "Senate": 2, "Senate Special": 2 };
-for (const key of Object.keys(houseStatewideResults)) {
-  houseStatewideResults[key].sort((a, b) => {
-    if (b.year !== a.year) return b.year - a.year;
-    const ao = STATEWIDE_RACE_ORDER[a.race] ?? 3;
-    const bo = STATEWIDE_RACE_ORDER[b.race] ?? 3;
-    return ao - bo;
-  });
-}
+// The rows of house_statewide_results.csv are in data/standard/district/ (store house_statewide) since 2026-12-23:
+// lib/raceData.ts builds houseStatewideResults from them. Only the type is written here.
 
 // ── House District PVI ────────────────────────────────────────────────────────
 
@@ -820,6 +795,8 @@ function j(v, depth) {
   return '[\n' + v.map(i => pad1 + j(i, depth + 1)).join(',\n') + '\n' + pad + ']';
 }
 
+const bare = (list) => list.map(({ pastResults, ...rest }) => rest);
+
 const output = `// ⚠️  AUTO-GENERATED — do not edit by hand.
 // Edit your Google Sheets, export CSVs to data-entry/, then run:
 //   node data-entry/build.js
@@ -839,6 +816,9 @@ export type PastResult = {
   repPct: number;
   demCandidate?: string;
   repCandidate?: string;
+  /** A name to print in place of the one above; unset now that every name is the standard's (2026-12-23). */
+  demShown?: string;
+  repShown?: string;
   demParty?: "D" | "R" | "I";
   repParty?: "D" | "R" | "I";
   demVotes?: number;
@@ -887,21 +867,29 @@ export type NoElectionEntry = {
   pastResults?: PastResult[];
 };
 
-export const senateData: RaceForecast[] = ${j(senateData)};
+/**
+ * An entry as this file stores it: without past results. Results are read from data/standard/;
+ * lib/raceData.ts hands out these same lists with each entry's pastResults filled in. Server code
+ * imports the lists from there.
+ */
+export type Bare<T> = Omit<T, "pastResults">;
 
-export const senateNoElection: NoElectionEntry[] = ${j(senateNoElection)};
+export const senateData: Bare<RaceForecast>[] = ${j(bare(senateData))};
 
-export const senateHoldovers: NoElectionEntry[] = ${j(senateHoldovers)};
+export const senateNoElection: Bare<NoElectionEntry>[] = ${j(bare(senateNoElection))};
+
+export const senateHoldovers: Bare<NoElectionEntry>[] = ${j(bare(senateHoldovers))};
 
 export const senateCurrent: Record<string, ["D" | "R" | "I", "D" | "R" | "I"]> = ${j(senateCurrent)};
 
-export const governorData: RaceForecast[] = ${j(governorData)};
+export const governorData: Bare<RaceForecast>[] = ${j(bare(governorData))};
 
-export const governorNoElection: NoElectionEntry[] = ${j(governorNoElection)};
+export const governorNoElection: Bare<NoElectionEntry>[] = ${j(bare(governorNoElection))};
 
-export const houseData: RaceForecast[] = ${j(houseData)};
+export const houseData: Bare<RaceForecast>[] = ${j(bare(houseData))};
 
-export const housePastResults: Record<string, PastResult[]> = ${j(housePastResults)};
+/** House districts that no longer exist, by their old id. Their results are read from data/standard/ (lib/raceData.ts). */
+export const formerHouseDistricts: string[] = ${j(Object.keys(housePastResults))};
 
 export type BoundaryHistoryEntry = {
   year: number;
@@ -935,8 +923,6 @@ export type PresResult = {
   repAppointed?: boolean;
 };
 
-export const presPastResults: Record<string, PresResult[]> = ${j(presPastResults)};
-
 export const pres2024: Record<string, number> = ${j(pres2024)};
 
 export type HouseDelegationEntry = {
@@ -963,8 +949,6 @@ export type HouseStatewideResult = {
   repVotes?: number;
   totalVotes?: number;
 };
-
-export const houseStatewideResults: Record<string, HouseStatewideResult[]> = ${j(houseStatewideResults)};
 
 export const electionYear: number = ${ELECTION_YEAR};
 
@@ -1002,7 +986,10 @@ export type StateLegEntry = {
 export const stateLegData: Record<string, StateLegEntry[]> = ${j(stateLegData)};
 `;
 
-const outPath = path.join(DATA_DIR, "forecastData.ts");
+// Past results are not written into the output (data standard, phase 2): the site reads them
+// from data/standard/. The past-results CSVs are still parsed above for the fields derived from them.
+// FORECAST_DATA_OUT writes somewhere else, to compare with the file in place before replacing it.
+const outPath = process.env.FORECAST_DATA_OUT || path.join(DATA_DIR, "forecastData.ts");
 fs.writeFileSync(outPath, output);
 
 console.log(`\n✓ Senate races:      ${senateData.length}`);
@@ -1012,7 +999,6 @@ console.log(`✓ Governor holdouts: ${governorNoElection.length}`);
 console.log(`✓ House districts:   ${houseData.length}`);
 console.log(`✓ Pres 2024 states:  ${Object.keys(pres2024).length}`);
 console.log(`✓ House del history: ${Object.keys(houseDelegationHistory).length} states`);
-console.log(`✓ House statewide:   ${Object.keys(houseStatewideResults).length} districts`);
 console.log(`✓ District PVI:      ${Object.keys(houseDistrictPvi).length} districts`);
 console.log(`✓ State PVI:         ${Object.keys(statePvi).length} states`);
 console.log(`✓ State leg data:    ${Object.keys(stateLegData).length} states`);

@@ -2,7 +2,7 @@
 // it runs the forecast comparison and reads every race's market price.
 
 import type { OutlookData } from "@/components/ForecastOutlook";
-import { governorData, houseData, senateData, type RaceType } from "@/data/forecastData";
+import { governorData, houseData, senateData, type RaceType } from "@/lib/raceData";
 import { externalForecasts, EXTERNAL_FORECASTS_READ } from "@/data/externalForecasts";
 import { comparisonFor } from "@/lib/forecastComparison";
 import { POLYMARKET_2026_READ } from "@/lib/marketBoard";

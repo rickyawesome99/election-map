@@ -26,7 +26,7 @@ import { stateLevelVotes, type StateLevel } from "@/lib/turnoutModel";
 import { statewideRaces } from "@/lib/turnout";
 import { getTplFit } from "@/lib/tplCompute";
 import { stateLegDistricts, UNICAMERAL_STATES, type Chamber } from "@/data/stateLegDistricts";
-import { stateLegResults } from "@/data/stateLegResults";
+import { stateLegResults } from "@/lib/stateLegResults";
 import { stateLegHistoricalMaps } from "@/data/stateLegHistoricalMaps";
 import { stateLegCalendar } from "@/data/stateLegCalendar";
 import { indexByNormalizedKey, isUnassignedResultKey, lookupByDistrictCode } from "@/lib/stateLegDistrictKey";

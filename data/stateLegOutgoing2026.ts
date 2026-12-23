@@ -89,7 +89,7 @@ export const stateLegOutgoing2026: Record<string, Partial<Record<Chamber, Record
    ],
    "Q": [
     {
-     "name": "Robert Myers Jr.",
+     "name": "Robert Myers",
      "party": "R",
      "category": "retiring",
      "reason": "retiring"
@@ -307,7 +307,7 @@ export const stateLegOutgoing2026: Record<string, Partial<Record<Chamber, Record
    ],
    "46": [
     {
-     "name": "Jon S. Eubanks",
+     "name": "Jon Eubanks",
      "party": "R",
      "category": "term-limited",
      "reason": "term-limited"
@@ -441,7 +441,7 @@ export const stateLegOutgoing2026: Record<string, Partial<Record<Chamber, Record
   "house": {
    "3": [
     {
-     "name": "Alexander Kolodin",
+     "name": "Alex Kolodin",
      "party": "R",
      "category": "running for other office",
      "reason": "retiring to run for secretary of state"
@@ -513,7 +513,7 @@ export const stateLegOutgoing2026: Record<string, Partial<Record<Chamber, Record
    ],
    "20": [
     {
-     "name": "Alma Hernandez",
+     "name": "Alma Hernández",
      "party": "D",
      "category": "term-limited",
      "reason": "term-limited and is retiring to run for state senate"
@@ -907,7 +907,7 @@ export const stateLegOutgoing2026: Record<string, Partial<Record<Chamber, Record
    ],
    "31": [
     {
-     "name": "Jacqueline Phillips",
+     "name": "Jacque Phillips",
      "party": "D",
      "category": "not running",
      "reason": "lost her primary bid for re-election"
@@ -1183,7 +1183,7 @@ export const stateLegOutgoing2026: Record<string, Partial<Record<Chamber, Record
    ],
    "33": [
     {
-     "name": "Charles Postles Jr.",
+     "name": "Charles Postles",
      "party": "R",
      "category": "retiring",
      "reason": "retiring"
@@ -1191,7 +1191,7 @@ export const stateLegOutgoing2026: Record<string, Partial<Record<Chamber, Record
    ],
    "38": [
     {
-     "name": "Ronald E. Gray",
+     "name": "Ron Gray",
      "party": "R",
      "category": "retiring",
      "reason": "retiring"
@@ -1199,7 +1199,7 @@ export const stateLegOutgoing2026: Record<string, Partial<Record<Chamber, Record
    ],
    "41": [
     {
-     "name": "Richard G. Collins",
+     "name": "Rich Collins",
      "party": "R",
      "category": "retiring",
      "reason": "retiring"
@@ -1209,7 +1209,7 @@ export const stateLegOutgoing2026: Record<string, Partial<Record<Chamber, Record
   "senate": {
    "8": [
     {
-     "name": "David Sokola",
+     "name": "Dave Sokola",
      "party": "D",
      "category": "retiring",
      "reason": "retiring"
@@ -1217,7 +1217,7 @@ export const stateLegOutgoing2026: Record<string, Partial<Record<Chamber, Record
    ],
    "15": [
     {
-     "name": "David G. Lawson",
+     "name": "Dave Lawson",
      "party": "R",
      "category": "retiring",
      "reason": "retiring"
@@ -1293,7 +1293,7 @@ export const stateLegOutgoing2026: Record<string, Partial<Record<Chamber, Record
    ],
    "38": [
     {
-     "name": "David Smith",
+     "name": "Dave Smith",
      "party": "R",
      "category": "term-limited",
      "reason": "term limited"
@@ -1349,7 +1349,7 @@ export const stateLegOutgoing2026: Record<string, Partial<Record<Chamber, Record
    ],
    "64": [
     {
-     "name": "Susan Valdes",
+     "name": "Susan Valdés",
      "party": "R",
      "category": "term-limited",
      "reason": "term limited"
@@ -1413,7 +1413,7 @@ export const stateLegOutgoing2026: Record<string, Partial<Record<Chamber, Record
    ],
    "102": [
     {
-     "name": "Michael Gottlieb",
+     "name": "Mike Gottlieb",
      "party": "D",
      "category": "retiring",
      "reason": "retiring"
@@ -1439,7 +1439,7 @@ export const stateLegOutgoing2026: Record<string, Partial<Record<Chamber, Record
   "senate": {
    "8": [
     {
-     "name": "Tom Wright",
+     "name": "Tommy Wright",
      "party": "R",
      "category": "not running",
      "reason": ""
@@ -1523,7 +1523,7 @@ export const stateLegOutgoing2026: Record<string, Partial<Record<Chamber, Record
    ],
    "62": [
     {
-     "name": "Tanya F. Miller",
+     "name": "Tanya Miller",
      "party": "D",
      "category": "running for other office",
      "reason": "retiring to run for Attorney General"
@@ -1755,7 +1755,7 @@ export const stateLegOutgoing2026: Record<string, Partial<Record<Chamber, Record
   "senate": {
    "10": [
     {
-     "name": "Les Ihara Jr.",
+     "name": "Les Ihara",
      "party": "D",
      "category": "lost primary",
      "reason": "lost renomination to Jackson Sayama"
@@ -2222,7 +2222,7 @@ export const stateLegOutgoing2026: Record<string, Partial<Record<Chamber, Record
    ],
    "27": [
     {
-     "name": "Mark L. Walker",
+     "name": "Mark Walker",
      "party": "D",
      "category": "retiring",
      "reason": "retiring"
@@ -2250,7 +2250,7 @@ export const stateLegOutgoing2026: Record<string, Partial<Record<Chamber, Record
   "house": {
    "9": [
     {
-     "name": "Patricia Boy",
+     "name": "Pat Boy",
      "party": "D",
      "category": "resigned",
      "reason": "resigned her seat early in October 2025"
@@ -2258,7 +2258,7 @@ export const stateLegOutgoing2026: Record<string, Partial<Record<Chamber, Record
    ],
    "30": [
     {
-     "name": "Michael Karickhoff",
+     "name": "Mike Karickhoff",
      "party": "R",
      "category": "retiring",
      "reason": "retired"
@@ -2314,7 +2314,7 @@ export const stateLegOutgoing2026: Record<string, Partial<Record<Chamber, Record
    ],
    "72": [
     {
-     "name": "Edward Clere",
+     "name": "Ed Clere",
      "party": "O",
      "category": "running for other office",
      "reason": "retired to run for mayor of New Albany in 2027"
@@ -2372,7 +2372,7 @@ export const stateLegOutgoing2026: Record<string, Partial<Record<Chamber, Record
    ],
    "29": [
     {
-     "name": "J. D. Ford",
+     "name": "J.D. Ford",
      "party": "D",
      "category": "running for other office",
      "reason": "retired to run for Indiana's 5th congressional district"
@@ -2504,7 +2504,7 @@ export const stateLegOutgoing2026: Record<string, Partial<Record<Chamber, Record
    ],
    "100": [
     {
-     "name": "Daniel Hawkins",
+     "name": "Dan Hawkins",
      "party": "R",
      "category": "running for other office",
      "reason": "retiring to run for Kansas Insurance Commissioner"
@@ -2698,7 +2698,7 @@ export const stateLegOutgoing2026: Record<string, Partial<Record<Chamber, Record
    ],
    "1st Worcester": [
     {
-     "name": "Kimberly Ferguson",
+     "name": "Kim Ferguson",
      "party": "R",
      "category": "retiring",
      "reason": "retiring"
@@ -2706,7 +2706,7 @@ export const stateLegOutgoing2026: Record<string, Partial<Record<Chamber, Record
    ],
    "20th Middlesex": [
     {
-     "name": "Bradley Jones Jr.",
+     "name": "Bradley Jones",
      "party": "R",
      "category": "retiring",
      "reason": "retiring"
@@ -2722,7 +2722,7 @@ export const stateLegOutgoing2026: Record<string, Partial<Record<Chamber, Record
    ],
    "2nd Worcester": [
     {
-     "name": "Jonathan Zlotnik",
+     "name": "Jon Zlotnik",
      "party": "D",
      "category": "retiring",
      "reason": "retiring"
@@ -2754,7 +2754,7 @@ export const stateLegOutgoing2026: Record<string, Partial<Record<Chamber, Record
    ],
    "5th Essex": [
     {
-     "name": "Ann-Margaret Ferrante",
+     "name": "Ann Ferrante",
      "party": "D",
      "category": "resigned",
      "reason": "died January 19, 2026. A special election was held on March 31, 2026"
@@ -2770,7 +2770,7 @@ export const stateLegOutgoing2026: Record<string, Partial<Record<Chamber, Record
    ],
    "6th Norfolk": [
     {
-     "name": "William C. Galvin",
+     "name": "Bill Galvin",
      "party": "D",
      "category": "retiring",
      "reason": "retiring"
@@ -2796,7 +2796,7 @@ export const stateLegOutgoing2026: Record<string, Partial<Record<Chamber, Record
    ],
    "Second Middlesex": [
     {
-     "name": "Patricia D. Jehlen",
+     "name": "Pat Jehlen",
      "party": "O",
      "category": "retiring",
      "reason": "retiring"
@@ -2816,7 +2816,7 @@ export const stateLegOutgoing2026: Record<string, Partial<Record<Chamber, Record
    ],
    "5": [
     {
-     "name": "Christopher Eric Bouchat",
+     "name": "Christopher Bouchat",
      "party": "R",
      "category": "retiring",
      "reason": "retiring"
@@ -2824,7 +2824,7 @@ export const stateLegOutgoing2026: Record<string, Partial<Record<Chamber, Record
    ],
    "10": [
     {
-     "name": "Adrienne A. Jones",
+     "name": "Adrienne Jones",
      "party": "D",
      "category": "retiring",
      "reason": "retiring"
@@ -2832,7 +2832,7 @@ export const stateLegOutgoing2026: Record<string, Partial<Record<Chamber, Record
    ],
    "13": [
     {
-     "name": "Jennifer R. Terrasa",
+     "name": "Jen Terrasa",
      "party": "D",
      "category": "running for other office",
      "reason": "retiring to run for clerk of the Howard County Circuit Court"
@@ -2840,7 +2840,7 @@ export const stateLegOutgoing2026: Record<string, Partial<Record<Chamber, Record
    ],
    "14": [
     {
-     "name": "Pamela E. Queen",
+     "name": "Pam Queen",
      "party": "D",
      "category": "retiring",
      "reason": "retiring"
@@ -2862,7 +2862,7 @@ export const stateLegOutgoing2026: Record<string, Partial<Record<Chamber, Record
      "reason": "retiring"
     },
     {
-     "name": "Nicole A. Williams",
+     "name": "Nicole Williams",
      "party": "D",
      "category": "retiring",
      "reason": "retiring"
@@ -2878,7 +2878,7 @@ export const stateLegOutgoing2026: Record<string, Partial<Record<Chamber, Record
    ],
    "24": [
     {
-     "name": "Tiffany T. Alston",
+     "name": "Tiffany Alston",
      "party": "D",
      "category": "running for other office",
      "reason": "retiring to run for run for state senate in District 24"
@@ -2886,7 +2886,7 @@ export const stateLegOutgoing2026: Record<string, Partial<Record<Chamber, Record
    ],
    "28": [
     {
-     "name": "C. T. Wilson",
+     "name": "C.T. Wilson",
      "party": "D",
      "category": "running for other office",
      "reason": "retiring to run for state senate in District 28"
@@ -2902,7 +2902,7 @@ export const stateLegOutgoing2026: Record<string, Partial<Record<Chamber, Record
    ],
    "32": [
     {
-     "name": "Mark S. Chang",
+     "name": "Mark Chang",
      "party": "D",
      "category": "running for other office",
      "reason": "retiring to run for state senate in District 32"
@@ -2910,7 +2910,7 @@ export const stateLegOutgoing2026: Record<string, Partial<Record<Chamber, Record
    ],
    "40": [
     {
-     "name": "Frank M. Conaway Jr.",
+     "name": "Frank Conaway",
      "party": "D",
      "category": "lost primary",
      "reason": "lost renomination to Tiffany Welch and incumbents Marlon Amprey and Melissa Wells"
@@ -2926,7 +2926,7 @@ export const stateLegOutgoing2026: Record<string, Partial<Record<Chamber, Record
    ],
    "45": [
     {
-     "name": "Stephanie M. Smith",
+     "name": "Stephanie Smith",
      "party": "D",
      "category": "lost primary",
      "reason": "lost renomination to Chanel Branch and incumbents Jackie Addison and Caylin Young"
@@ -2942,7 +2942,7 @@ export const stateLegOutgoing2026: Record<string, Partial<Record<Chamber, Record
    ],
    "29B": [
     {
-     "name": "Brian M. Crosby",
+     "name": "Brian Crosby",
      "party": "D",
      "category": "retiring",
      "reason": "retiring"
@@ -2982,7 +2982,7 @@ export const stateLegOutgoing2026: Record<string, Partial<Record<Chamber, Record
    ],
    "42C": [
     {
-     "name": "Joshua Stonko",
+     "name": "Josh Stonko",
      "party": "R",
      "category": "retiring",
      "reason": "retiring"
@@ -2992,7 +2992,7 @@ export const stateLegOutgoing2026: Record<string, Partial<Record<Chamber, Record
   "senate": {
    "24": [
     {
-     "name": "Joanne C. Benson",
+     "name": "Joanne Benson",
      "party": "D",
      "category": "retiring",
      "reason": "retiring"
@@ -3016,7 +3016,7 @@ export const stateLegOutgoing2026: Record<string, Partial<Record<Chamber, Record
    ],
    "32": [
     {
-     "name": "Pamela Beidle",
+     "name": "Pam Beidle",
      "party": "D",
      "category": "retiring",
      "reason": "retiring"
@@ -3024,7 +3024,7 @@ export const stateLegOutgoing2026: Record<string, Partial<Record<Chamber, Record
    ],
    "39": [
     {
-     "name": "Nancy J. King",
+     "name": "Nancy King",
      "party": "D",
      "category": "lost primary",
      "reason": "lost renomination to Amar Mukunda"
@@ -3068,7 +3068,7 @@ export const stateLegOutgoing2026: Record<string, Partial<Record<Chamber, Record
    ],
    "5": [
     {
-     "name": "Joseph F. Underwood",
+     "name": "Joseph Underwood",
      "party": "R",
      "category": "retiring",
      "reason": "retiring"
@@ -3108,7 +3108,7 @@ export const stateLegOutgoing2026: Record<string, Partial<Record<Chamber, Record
    ],
    "31": [
     {
-     "name": "Chad R. Perkins",
+     "name": "Chad Perkins",
      "party": "R",
      "category": "retiring",
      "reason": "retiring"
@@ -3116,7 +3116,7 @@ export const stateLegOutgoing2026: Record<string, Partial<Record<Chamber, Record
    ],
    "32": [
     {
-     "name": "Steven D. Foster",
+     "name": "Steven Foster",
      "party": "R",
      "category": "term-limited",
      "reason": "term-limited"
@@ -3140,7 +3140,7 @@ export const stateLegOutgoing2026: Record<string, Partial<Record<Chamber, Record
    ],
    "41": [
     {
-     "name": "Victoria Doudera",
+     "name": "Vicki Doudera",
      "party": "D",
      "category": "term-limited",
      "reason": "term-limited"
@@ -3188,7 +3188,7 @@ export const stateLegOutgoing2026: Record<string, Partial<Record<Chamber, Record
    ],
    "55": [
     {
-     "name": "Daniel Shagoury",
+     "name": "Dan Shagoury",
      "party": "D",
      "category": "retiring",
      "reason": "retiring"
@@ -3196,7 +3196,7 @@ export const stateLegOutgoing2026: Record<string, Partial<Record<Chamber, Record
    ],
    "59": [
     {
-     "name": "David Rollins",
+     "name": "Dave Rollins",
      "party": "D",
      "category": "retiring",
      "reason": "retiring"
@@ -3204,7 +3204,7 @@ export const stateLegOutgoing2026: Record<string, Partial<Record<Chamber, Record
    ],
    "66": [
     {
-     "name": "Robert Nutting",
+     "name": "Bob Nutting",
      "party": "R",
      "category": "retiring",
      "reason": "retiring"
@@ -3220,7 +3220,7 @@ export const stateLegOutgoing2026: Record<string, Partial<Record<Chamber, Record
    ],
    "72": [
     {
-     "name": "Elizabeth Caruso",
+     "name": "Liz Caruso",
      "party": "R",
      "category": "retiring",
      "reason": "retiring"
@@ -3228,7 +3228,7 @@ export const stateLegOutgoing2026: Record<string, Partial<Record<Chamber, Record
    ],
    "74": [
     {
-     "name": "Randall Hall",
+     "name": "Randy Hall",
      "party": "R",
      "category": "term-limited",
      "reason": "term-limited"
@@ -3252,7 +3252,7 @@ export const stateLegOutgoing2026: Record<string, Partial<Record<Chamber, Record
    ],
    "82": [
     {
-     "name": "Nathan Wadsworth",
+     "name": "Nate Wadsworth",
      "party": "R",
      "category": "retiring",
      "reason": "retiring"
@@ -3260,7 +3260,7 @@ export const stateLegOutgoing2026: Record<string, Partial<Record<Chamber, Record
    ],
    "85": [
     {
-     "name": "Kimberly Pomerleau",
+     "name": "Kim Pomerleau",
      "party": "R",
      "category": "running for other office",
      "reason": "retiring to run for Maine Senate"
@@ -3276,7 +3276,7 @@ export const stateLegOutgoing2026: Record<string, Partial<Record<Chamber, Record
    ],
    "91": [
     {
-     "name": "Joshua Morris",
+     "name": "Josh Morris",
      "party": "R",
      "category": "term-limited",
      "reason": "term-limited"
@@ -3316,7 +3316,7 @@ export const stateLegOutgoing2026: Record<string, Partial<Record<Chamber, Record
    ],
    "103": [
     {
-     "name": "Arthur L. Bell",
+     "name": "Arthur Bell",
      "party": "D",
      "category": "retiring",
      "reason": "retiring"
@@ -3372,7 +3372,7 @@ export const stateLegOutgoing2026: Record<string, Partial<Record<Chamber, Record
    ],
    "135": [
     {
-     "name": "Daniel Sayre",
+     "name": "Dan Sayre",
      "party": "D",
      "category": "running for other office",
      "reason": "retiring to run for Maine Senate"
@@ -3420,7 +3420,7 @@ export const stateLegOutgoing2026: Record<string, Partial<Record<Chamber, Record
    ],
    "145": [
     {
-     "name": "Robert Foley",
+     "name": "Bob Foley",
      "party": "R",
      "category": "retiring",
      "reason": "retiring"
@@ -3446,7 +3446,7 @@ export const stateLegOutgoing2026: Record<string, Partial<Record<Chamber, Record
   "senate": {
    "1": [
     {
-     "name": "Susan Y. Bernard",
+     "name": "Sue Bernard",
      "party": "R",
      "category": "running for other office",
      "reason": "retiring to run for the Maine House of Representatives"
@@ -3502,7 +3502,7 @@ export const stateLegOutgoing2026: Record<string, Partial<Record<Chamber, Record
    ],
    "15": [
     {
-     "name": "Richard Bradstreet",
+     "name": "Dick Bradstreet",
      "party": "R",
      "category": "retiring",
      "reason": "retiring"
@@ -3534,7 +3534,7 @@ export const stateLegOutgoing2026: Record<string, Partial<Record<Chamber, Record
    ],
    "22": [
     {
-     "name": "James Libby",
+     "name": "Jim Libby",
      "party": "R",
      "category": "retiring",
      "reason": "retiring"
@@ -3738,7 +3738,7 @@ export const stateLegOutgoing2026: Record<string, Partial<Record<Chamber, Record
    ],
    "97": [
     {
-     "name": "Matthew Bierlein",
+     "name": "Matt Bierlein",
      "party": "R",
      "category": "running for other office",
      "reason": "retiring to run for the state senate"
@@ -3754,7 +3754,7 @@ export const stateLegOutgoing2026: Record<string, Partial<Record<Chamber, Record
    ],
    "108": [
     {
-     "name": "David Prestin",
+     "name": "Dave Prestin",
      "party": "R",
      "category": "running for other office",
      "reason": "retiring to run for the state senate"
@@ -4238,7 +4238,7 @@ export const stateLegOutgoing2026: Record<string, Partial<Record<Chamber, Record
    ],
    "30": [
     {
-     "name": "Jonathan Patterson",
+     "name": "Jon Patterson",
      "party": "R",
      "category": "term-limited",
      "reason": "term-limited"
@@ -4612,7 +4612,7 @@ export const stateLegOutgoing2026: Record<string, Partial<Record<Chamber, Record
    ],
    "21": [
     {
-     "name": "Edward Buttrey",
+     "name": "Ed Buttrey",
      "party": "R",
      "category": "term-limited",
      "reason": "term-limited"
@@ -4652,7 +4652,7 @@ export const stateLegOutgoing2026: Record<string, Partial<Record<Chamber, Record
    ],
    "86": [
     {
-     "name": "David Bedey",
+     "name": "Dave Bedey",
      "party": "R",
      "category": "term-limited",
      "reason": "term-limited"
@@ -4710,7 +4710,7 @@ export const stateLegOutgoing2026: Record<string, Partial<Record<Chamber, Record
    ],
    "9": [
     {
-     "name": "Bruce Gillespie",
+     "name": "Butch Gillespie",
      "party": "R",
      "category": "term-limited",
      "reason": "term-limited"
@@ -4750,7 +4750,7 @@ export const stateLegOutgoing2026: Record<string, Partial<Record<Chamber, Record
    ],
    "18": [
     {
-     "name": "Kenneth Bogner",
+     "name": "Ken Bogner",
      "party": "R",
      "category": "term-limited",
      "reason": "term-limited"
@@ -4810,7 +4810,7 @@ export const stateLegOutgoing2026: Record<string, Partial<Record<Chamber, Record
    ],
    "20": [
     {
-     "name": "Ted Davis Jr.",
+     "name": "Ted Davis",
      "party": "R",
      "category": "retiring",
      "reason": "retiring"
@@ -4952,7 +4952,7 @@ export const stateLegOutgoing2026: Record<string, Partial<Record<Chamber, Record
   "senate": {
    "2": [
     {
-     "name": "Robert Clements",
+     "name": "Rob Clements",
      "party": "R",
      "category": "term-limited",
      "reason": "term-limited"
@@ -5088,7 +5088,7 @@ export const stateLegOutgoing2026: Record<string, Partial<Record<Chamber, Record
    ],
    "41": [
     {
-     "name": "Susan K. Herrera",
+     "name": "Susan Herrera",
      "party": "D",
      "category": "retiring",
      "reason": "retiring"
@@ -5104,7 +5104,7 @@ export const stateLegOutgoing2026: Record<string, Partial<Record<Chamber, Record
    ],
    "59": [
     {
-     "name": "Mark B. Murphy",
+     "name": "Mark Murphy",
      "party": "R",
      "category": "retiring",
      "reason": "retiring"
@@ -5112,7 +5112,7 @@ export const stateLegOutgoing2026: Record<string, Partial<Record<Chamber, Record
    ],
    "63": [
     {
-     "name": "Martin R. Zamora",
+     "name": "Martin Zamora",
      "party": "R",
      "category": "retiring",
      "reason": "is retiring"
@@ -5164,7 +5164,7 @@ export const stateLegOutgoing2026: Record<string, Partial<Record<Chamber, Record
    ],
    "40": [
     {
-     "name": "P. K. O'Neill",
+     "name": "P.K. O'Neill",
      "party": "R",
      "category": "retiring",
      "reason": "retiring"
@@ -5200,7 +5200,7 @@ export const stateLegOutgoing2026: Record<string, Partial<Record<Chamber, Record
    ],
    "14": [
     {
-     "name": "David McDonough",
+     "name": "Dave McDonough",
      "party": "R",
      "category": "retiring",
      "reason": "retiring"
@@ -5216,7 +5216,7 @@ export const stateLegOutgoing2026: Record<string, Partial<Record<Chamber, Record
    ],
    "16": [
     {
-     "name": "Daniel Norber",
+     "name": "Danny Norber",
      "party": "R",
      "category": "retiring",
      "reason": "retiring"
@@ -5240,7 +5240,7 @@ export const stateLegOutgoing2026: Record<string, Partial<Record<Chamber, Record
    ],
    "32": [
     {
-     "name": "Vivian E. Cook",
+     "name": "Vivian Cook",
      "party": "D",
      "category": "retiring",
      "reason": "retiring"
@@ -5296,7 +5296,7 @@ export const stateLegOutgoing2026: Record<string, Partial<Record<Chamber, Record
    ],
    "66": [
     {
-     "name": "Deborah J. Glick",
+     "name": "Deborah Glick",
      "party": "D",
      "category": "retiring",
      "reason": "retiring"
@@ -5368,7 +5368,7 @@ export const stateLegOutgoing2026: Record<string, Partial<Record<Chamber, Record
    ],
    "120": [
     {
-     "name": "William A. Barclay",
+     "name": "Will Barclay",
      "party": "R",
      "category": "retiring",
      "reason": "retiring"
@@ -5424,7 +5424,7 @@ export const stateLegOutgoing2026: Record<string, Partial<Record<Chamber, Record
    ],
    "149": [
     {
-     "name": "Jonathan Rivera",
+     "name": "Jon Rivera",
      "party": "D",
      "category": "running for other office",
      "reason": "running for State Senate"
@@ -5458,7 +5458,7 @@ export const stateLegOutgoing2026: Record<string, Partial<Record<Chamber, Record
    ],
    "27": [
     {
-     "name": "Brian P. Kavanagh",
+     "name": "Brian Kavanagh",
      "party": "D",
      "category": "retiring",
      "reason": "retiring"
@@ -6278,7 +6278,7 @@ export const stateLegOutgoing2026: Record<string, Partial<Record<Chamber, Record
    ],
    "17": [
     {
-     "name": "William Shorma",
+     "name": "Bill Shorma",
      "party": "R",
      "category": "retiring",
      "reason": "retiring"
@@ -6534,7 +6534,7 @@ export const stateLegOutgoing2026: Record<string, Partial<Record<Chamber, Record
    ],
    "3": [
     {
-     "name": "Cecil Bell Jr.",
+     "name": "Cecil Bell",
      "party": "R",
      "category": "lost primary",
      "reason": "lost renomination to Kristen Plaisance"
@@ -6566,7 +6566,7 @@ export const stateLegOutgoing2026: Record<string, Partial<Record<Chamber, Record
    ],
    "41": [
     {
-     "name": "Robert Guerra",
+     "name": "Bobby Guerra",
      "party": "D",
      "category": "retiring",
      "reason": "retiring"
@@ -6890,7 +6890,7 @@ export const stateLegOutgoing2026: Record<string, Partial<Record<Chamber, Record
    ],
    "Caledonia-3": [
     {
-     "name": "Martha Feltus",
+     "name": "Marty Feltus",
      "party": "R",
      "category": "retiring",
      "reason": "retiring"
@@ -7006,7 +7006,7 @@ export const stateLegOutgoing2026: Record<string, Partial<Record<Chamber, Record
    ],
    "Orange-3": [
     {
-     "name": "Joshua Dobrovich",
+     "name": "Josh Dobrovich",
      "party": "R",
      "category": "retiring",
      "reason": "retiring"
@@ -7014,7 +7014,7 @@ export const stateLegOutgoing2026: Record<string, Partial<Record<Chamber, Record
    ],
    "Orange-Caledonia": [
     {
-     "name": "Joseph Parsons",
+     "name": "Joe Parsons",
      "party": "R",
      "category": "retiring",
      "reason": "retiring"
@@ -7138,7 +7138,7 @@ export const stateLegOutgoing2026: Record<string, Partial<Record<Chamber, Record
   "senate": {
    "Chittenden Central": [
     {
-     "name": "Philip Baruth",
+     "name": "Phil Baruth",
      "party": "D",
      "category": "retiring",
      "reason": "retiring"
@@ -7368,7 +7368,7 @@ export const stateLegOutgoing2026: Record<string, Partial<Record<Chamber, Record
    ],
    "57": [
     {
-     "name": "Kevin David Petersen",
+     "name": "Kevin Petersen",
      "party": "R",
      "category": "retiring",
      "reason": "retiring"
@@ -7384,7 +7384,7 @@ export const stateLegOutgoing2026: Record<string, Partial<Record<Chamber, Record
    ],
    "59": [
     {
-     "name": "Robert Brooks",
+     "name": "Rob Brooks",
      "party": "R",
      "category": "retiring",
      "reason": "retiring"
@@ -7392,7 +7392,7 @@ export const stateLegOutgoing2026: Record<string, Partial<Record<Chamber, Record
    ],
    "60": [
     {
-     "name": "Jerry L. O'Connor",
+     "name": "Jerry O'Connor",
      "party": "R",
      "category": "retiring",
      "reason": "retiring"
@@ -7434,7 +7434,7 @@ export const stateLegOutgoing2026: Record<string, Partial<Record<Chamber, Record
    ],
    "11": [
     {
-     "name": "Stephen Nass",
+     "name": "Steve Nass",
      "party": "R",
      "category": "retiring",
      "reason": "retiring"
@@ -7486,7 +7486,7 @@ export const stateLegOutgoing2026: Record<string, Partial<Record<Chamber, Record
    ],
    "6": [
     {
-     "name": "Jeffrey Stephens",
+     "name": "Jeff Stephens",
      "party": "R",
      "category": "lost primary",
      "reason": "lost renomination to Don Dewitt"
@@ -7598,7 +7598,7 @@ export const stateLegOutgoing2026: Record<string, Partial<Record<Chamber, Record
    ],
    "48": [
     {
-     "name": "Gregory Watt",
+     "name": "Greg Watt",
      "party": "R",
      "category": "lost primary",
      "reason": "lost renomination to Mackenzie Holdren"
@@ -7606,7 +7606,7 @@ export const stateLegOutgoing2026: Record<string, Partial<Record<Chamber, Record
    ],
    "49": [
     {
-     "name": "Stanley Adkins",
+     "name": "Stan Adkins",
      "party": "R",
      "category": "lost primary",
      "reason": "lost renomination to Newt McCutcheon"
@@ -7622,7 +7622,7 @@ export const stateLegOutgoing2026: Record<string, Partial<Record<Chamber, Record
    ],
    "67": [
     {
-     "name": "Elias Coop-Gonzalez",
+     "name": "Elías Coop-González",
      "party": "R",
      "category": "retiring",
      "reason": "retiring to serve in the military"
@@ -7904,7 +7904,7 @@ export const stateLegOutgoing2026: Record<string, Partial<Record<Chamber, Record
    ],
    "49": [
     {
-     "name": "Robert Wharff",
+     "name": "Bob Wharff",
      "party": "R",
      "category": "lost primary",
      "reason": "lost renomination to David Walton"
@@ -7962,7 +7962,7 @@ export const stateLegOutgoing2026: Record<string, Partial<Record<Chamber, Record
    ],
    "11": [
     {
-     "name": "Larry S. Hicks",
+     "name": "Larry Hicks",
      "party": "R",
      "category": "retiring",
      "reason": "retiring"

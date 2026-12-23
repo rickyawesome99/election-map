@@ -90,23 +90,13 @@
  },
  "eras": [
   {
-   "id": "2016-2022",
-   "label": "2016\u20132022 lines",
+   "id": "2024",
+   "label": "2024 lines",
    "years": [
     2016,
     2018,
     2020,
-    2022
-   ],
-   "current": false,
-   "precincts": 97,
-   "geography": "/precinct-districts/oh-hd-31/precincts-2016-2022.geojson",
-   "geographySubdivisions": "/precinct-districts/oh-hd-31/subdivisions-2016-2022.geojson"
-  },
-  {
-   "id": "2024",
-   "label": "2024 lines",
-   "years": [
+    2022,
     2024
    ],
    "current": true,
@@ -213,29 +203,596 @@
  },
  "sources": [
   {
-   "label": "Precinct results 2016\u20132024",
-   "text": "Summit County Board of Elections official precinct canvass, compiled by hand into the hd31_<year>.csv files."
-  },
-  {
-   "label": "Precinct boundaries 2016\u20132022",
-   "text": "Ohio VTD shapefile (2020 vintage); the four elections share one precinct geography."
+   "label": "Precinct results 2016–2024",
+   "text": "The site's precinct results for Ohio (public/precincts/results/OH), the same files the precinct map reads. Every year is held on the 2024 precinct lines; a year whose precincts were drawn differently is an estimate there."
   },
   {
    "label": "Precinct boundaries 2024",
    "text": "Redistricting Data Hub 2024 general election SLDL precinct layer (oh_2024_gen_sldl_prec)."
   },
   {
-   "label": "Demographics",
-   "text": "2020 Census DHC (age), CVAP 2024 release (race/ethnicity) and ACS 2020\u201324 block groups (income, education), aggregated from census blocks to 2024 precincts."
+   "label": "Voting-age population",
+   "text": "2020 Census (DHC), block counts summed to the 2024 precincts. Turnout on this page is votes cast in the precinct's largest race divided by this figure."
   },
   {
-   "label": "Crosswalk",
-   "text": "TIGER/Line 2020 PL census blocks for Summit County with 2020 population, assigned to a 2016\u20132022 precinct and a 2024 precinct by block location."
+   "label": "Demographics",
+   "text": "2020 Census DHC (age), CVAP 2024 release (race/ethnicity) and ACS 2020–24 block groups (income, education), aggregated from census blocks to 2024 precincts."
   }
  ],
  "crosswalk": {
-  "method": "block-population",
-  "blocks": "2020 Census blocks (TIGER/Line PL geometry, P1 total population) for Summit County"
+  "method": "general precinct files",
+  "blocks": "the site's precinct results, which hold every year on the 2024 precinct lines (2020 Census block population where a precinct was redrawn)"
  },
- "generated": "2026-09-24"
+ "generated": "2026-12-22",
+ "precincts": [
+  {
+   "id": "BARBERTON 1-A",
+   "sub": "barberton"
+  },
+  {
+   "id": "BARBERTON 1-B",
+   "sub": "barberton"
+  },
+  {
+   "id": "BARBERTON 1-C",
+   "sub": "barberton"
+  },
+  {
+   "id": "BARBERTON 2-A",
+   "sub": "barberton"
+  },
+  {
+   "id": "BARBERTON 2-B",
+   "sub": "barberton"
+  },
+  {
+   "id": "BARBERTON 2-C",
+   "sub": "barberton"
+  },
+  {
+   "id": "BARBERTON 3-A",
+   "sub": "barberton"
+  },
+  {
+   "id": "BARBERTON 3-B",
+   "sub": "barberton"
+  },
+  {
+   "id": "BARBERTON 3-C",
+   "sub": "barberton"
+  },
+  {
+   "id": "BARBERTON 4-A",
+   "sub": "barberton"
+  },
+  {
+   "id": "BARBERTON 4-B",
+   "sub": "barberton"
+  },
+  {
+   "id": "BARBERTON 5-A",
+   "sub": "barberton"
+  },
+  {
+   "id": "BARBERTON 5-B",
+   "sub": "barberton"
+  },
+  {
+   "id": "BARBERTON 6-A",
+   "sub": "barberton"
+  },
+  {
+   "id": "BARBERTON 6-B",
+   "sub": "barberton"
+  },
+  {
+   "id": "BATH TWP A",
+   "sub": "bath"
+  },
+  {
+   "id": "BATH TWP B",
+   "sub": "bath"
+  },
+  {
+   "id": "BATH TWP C",
+   "sub": "bath"
+  },
+  {
+   "id": "BATH TWP D",
+   "sub": "bath"
+  },
+  {
+   "id": "BATH TWP E",
+   "sub": "bath"
+  },
+  {
+   "id": "BATH TWP F",
+   "sub": "bath"
+  },
+  {
+   "id": "BATH TWP G",
+   "sub": "bath"
+  },
+  {
+   "id": "BATH TWP H",
+   "sub": "bath"
+  },
+  {
+   "id": "BOSTON HTS VILL",
+   "sub": "boston_heights"
+  },
+  {
+   "id": "BOSTON TWP",
+   "sub": "boston_twp"
+  },
+  {
+   "id": "COPLEY TWP A",
+   "sub": "copley"
+  },
+  {
+   "id": "COPLEY TWP B",
+   "sub": "copley"
+  },
+  {
+   "id": "COPLEY TWP C",
+   "sub": "copley"
+  },
+  {
+   "id": "COPLEY TWP D",
+   "sub": "copley"
+  },
+  {
+   "id": "COPLEY TWP E",
+   "sub": "copley"
+  },
+  {
+   "id": "COPLEY TWP F",
+   "sub": "copley"
+  },
+  {
+   "id": "COPLEY TWP G",
+   "sub": "copley"
+  },
+  {
+   "id": "COPLEY TWP H",
+   "sub": "copley"
+  },
+  {
+   "id": "COPLEY TWP I",
+   "sub": "copley"
+  },
+  {
+   "id": "COPLEY TWP J",
+   "sub": "copley"
+  },
+  {
+   "id": "COPLEY TWP K",
+   "sub": "copley"
+  },
+  {
+   "id": "COPLEY TWP L",
+   "sub": "copley"
+  },
+  {
+   "id": "CUY FALLS 1-A",
+   "sub": "cuyahoga_falls"
+  },
+  {
+   "id": "CUY FALLS 1-B",
+   "sub": "cuyahoga_falls"
+  },
+  {
+   "id": "CUY FALLS 1-C",
+   "sub": "cuyahoga_falls"
+  },
+  {
+   "id": "CUY FALLS 1-D",
+   "sub": "cuyahoga_falls"
+  },
+  {
+   "id": "CUY FALLS 2-A",
+   "sub": "cuyahoga_falls"
+  },
+  {
+   "id": "CUY FALLS 2-B",
+   "sub": "cuyahoga_falls"
+  },
+  {
+   "id": "CUY FALLS 2-C",
+   "sub": "cuyahoga_falls"
+  },
+  {
+   "id": "CUY FALLS 2-D",
+   "sub": "cuyahoga_falls"
+  },
+  {
+   "id": "CUY FALLS 3-A",
+   "sub": "cuyahoga_falls"
+  },
+  {
+   "id": "CUY FALLS 3-B",
+   "sub": "cuyahoga_falls"
+  },
+  {
+   "id": "CUY FALLS 3-C",
+   "sub": "cuyahoga_falls"
+  },
+  {
+   "id": "CUY FALLS 3-D",
+   "sub": "cuyahoga_falls"
+  },
+  {
+   "id": "CUY FALLS 3-E",
+   "sub": "cuyahoga_falls"
+  },
+  {
+   "id": "CUY FALLS 4-A",
+   "sub": "cuyahoga_falls"
+  },
+  {
+   "id": "CUY FALLS 4-B",
+   "sub": "cuyahoga_falls"
+  },
+  {
+   "id": "CUY FALLS 4-C",
+   "sub": "cuyahoga_falls"
+  },
+  {
+   "id": "CUY FALLS 4-D",
+   "sub": "cuyahoga_falls"
+  },
+  {
+   "id": "CUY FALLS 5-A",
+   "sub": "cuyahoga_falls"
+  },
+  {
+   "id": "CUY FALLS 5-B",
+   "sub": "cuyahoga_falls"
+  },
+  {
+   "id": "CUY FALLS 5-C",
+   "sub": "cuyahoga_falls"
+  },
+  {
+   "id": "CUY FALLS 5-D",
+   "sub": "cuyahoga_falls"
+  },
+  {
+   "id": "CUY FALLS 6-A",
+   "sub": "cuyahoga_falls"
+  },
+  {
+   "id": "CUY FALLS 6-B",
+   "sub": "cuyahoga_falls"
+  },
+  {
+   "id": "CUY FALLS 6-C",
+   "sub": "cuyahoga_falls"
+  },
+  {
+   "id": "CUY FALLS 6-D",
+   "sub": "cuyahoga_falls"
+  },
+  {
+   "id": "CUY FALLS 7-A",
+   "sub": "cuyahoga_falls"
+  },
+  {
+   "id": "CUY FALLS 7-B",
+   "sub": "cuyahoga_falls"
+  },
+  {
+   "id": "CUY FALLS 7-C",
+   "sub": "cuyahoga_falls"
+  },
+  {
+   "id": "CUY FALLS 7-D",
+   "sub": "cuyahoga_falls"
+  },
+  {
+   "id": "CUY FALLS 8-A",
+   "sub": "cuyahoga_falls"
+  },
+  {
+   "id": "CUY FALLS 8-B",
+   "sub": "cuyahoga_falls"
+  },
+  {
+   "id": "CUY FALLS 8-C",
+   "sub": "cuyahoga_falls"
+  },
+  {
+   "id": "CUY FALLS 8-D",
+   "sub": "cuyahoga_falls"
+  },
+  {
+   "id": "CUY FALLS 8-E",
+   "sub": "cuyahoga_falls"
+  },
+  {
+   "id": "NORTON 1-A",
+   "sub": "norton"
+  },
+  {
+   "id": "NORTON 1-B",
+   "sub": "norton"
+  },
+  {
+   "id": "NORTON 2-A",
+   "sub": "norton"
+  },
+  {
+   "id": "NORTON 2-B",
+   "sub": "norton"
+  },
+  {
+   "id": "NORTON 3-A",
+   "sub": "norton"
+  },
+  {
+   "id": "NORTON 3-B",
+   "sub": "norton"
+  },
+  {
+   "id": "NORTON 4-A",
+   "sub": "norton"
+  },
+  {
+   "id": "NORTON 4-B",
+   "sub": "norton"
+  },
+  {
+   "id": "PENINSULA VILL",
+   "sub": "peninsula"
+  },
+  {
+   "id": "RICHFIELD TWP Y",
+   "sub": "richfield_township"
+  },
+  {
+   "id": "RICHFIELD TWP Z",
+   "sub": "richfield_township"
+  },
+  {
+   "id": "RICHFIELD VILL A",
+   "sub": "richfield_village"
+  },
+  {
+   "id": "RICHFIELD VILL B",
+   "sub": "richfield_village"
+  },
+  {
+   "id": "RICHFIELD VILL C",
+   "sub": "richfield_village"
+  }
+ ],
+ "candidates": {
+  "2016": {
+   "pres": {
+    "d": "Hillary Clinton",
+    "r": "Donald Trump"
+   },
+   "ussen": {
+    "d": "Ted Strickland",
+    "r": "Rob Portman",
+    "rIncumbent": true
+   },
+   "ushouse": {
+    "districts": {
+     "CD-11": {
+      "d": "Marcia Fudge",
+      "dIncumbent": true
+     },
+     "CD-13": {
+      "d": "Tim Ryan",
+      "dIncumbent": true
+     },
+     "CD-14": {
+      "r": "David Joyce",
+      "rIncumbent": true
+     },
+     "CD-16": {
+      "r": "Jim Renacci",
+      "rIncumbent": true
+     }
+    }
+   },
+   "sthouse": {
+    "districts": {
+     "HD-34": {
+      "d": "Emilia Sykes"
+     },
+     "HD-35": {},
+     "HD-36": {
+      "r": "Anthony DeVitis",
+      "rIncumbent": true
+     },
+     "HD-37": {
+      "r": "Kristina Roegner",
+      "rIncumbent": true
+     },
+     "HD-38": {
+      "r": "Marilyn Slaby",
+      "rIncumbent": true
+     }
+    }
+   }
+  },
+  "2018": {
+   "gov": {
+    "d": "Richard Cordray",
+    "r": "Mike DeWine"
+   },
+   "ussen": {
+    "d": "Sherrod Brown",
+    "r": "Jim Renacci",
+    "dIncumbent": true
+   },
+   "ushouse": {
+    "districts": {
+     "CD-11": {
+      "d": "Marcia Fudge",
+      "dIncumbent": true
+     },
+     "CD-13": {
+      "d": "Tim Ryan",
+      "dIncumbent": true
+     },
+     "CD-14": {
+      "d": "Betsy Rader",
+      "r": "David Joyce",
+      "rIncumbent": true
+     },
+     "CD-16": {
+      "d": "Susan Moran Palmer",
+      "r": "Anthony Gonzalez"
+     }
+    }
+   },
+   "sthouse": {
+    "districts": {
+     "HD-34": {
+      "d": "Emilia Sykes",
+      "dIncumbent": true
+     },
+     "HD-35": {
+      "d": "Tavia Galonski",
+      "dIncumbent": true
+     },
+     "HD-36": {
+      "r": "Anthony DeVitis",
+      "rIncumbent": true
+     },
+     "HD-37": {
+      "d": "Casey Weinstein"
+     },
+     "HD-38": {
+      "r": "Bill Roemer"
+     }
+    }
+   }
+  },
+  "2020": {
+   "pres": {
+    "d": "Joe Biden",
+    "r": "Donald Trump",
+    "rIncumbent": true
+   },
+   "ushouse": {
+    "districts": {
+     "CD-11": {
+      "d": "Marcia Fudge",
+      "dIncumbent": true
+     },
+     "CD-13": {
+      "d": "Tim Ryan",
+      "r": "Christina Hagan",
+      "dIncumbent": true
+     },
+     "CD-14": {
+      "r": "David Joyce",
+      "rIncumbent": true
+     },
+     "CD-16": {
+      "r": "Anthony Gonzalez",
+      "rIncumbent": true
+     }
+    }
+   },
+   "sthouse": {
+    "districts": {
+     "HD-34": {
+      "d": "Emilia Sykes",
+      "dIncumbent": true
+     },
+     "HD-35": {
+      "d": "Tavia Galonski",
+      "dIncumbent": true
+     },
+     "HD-36": {},
+     "HD-37": {
+      "d": "Casey Weinstein",
+      "dIncumbent": true
+     },
+     "HD-38": {
+      "r": "Bill Roemer",
+      "rIncumbent": true
+     }
+    }
+   }
+  },
+  "2022": {
+   "gov": {
+    "d": "Nan Whaley",
+    "r": "Mike DeWine",
+    "rIncumbent": true
+   },
+   "ussen": {
+    "d": "Tim Ryan",
+    "r": "J.D. Vance"
+   },
+   "ushouse": {
+    "d": "Emilia Sykes",
+    "r": "Madison Gesiotto Gilbert",
+    "districts": {
+     "CD-13": {
+      "d": "Emilia Sykes",
+      "r": "Madison Gesiotto Gilbert"
+     }
+    }
+   },
+   "sthouse": {
+    "districts": {
+     "HD-31": {
+      "r": "Bill Roemer",
+      "rIncumbent": true
+     },
+     "HD-32": {
+      "r": "Bob Young",
+      "rIncumbent": true
+     },
+     "HD-34": {
+      "d": "Casey Weinstein",
+      "dIncumbent": true
+     }
+    }
+   }
+  },
+  "2024": {
+   "pres": {
+    "d": "Kamala Harris",
+    "r": "Donald Trump"
+   },
+   "ussen": {
+    "d": "Sherrod Brown",
+    "r": "Bernie Moreno",
+    "dIncumbent": true
+   },
+   "ushouse": {
+    "d": "Emilia Sykes",
+    "r": "Kevin Coughlin",
+    "dIncumbent": true,
+    "districts": {
+     "CD-13": {
+      "d": "Emilia Sykes",
+      "r": "Kevin Coughlin",
+      "dIncumbent": true
+     }
+    }
+   },
+   "sthouse": {
+    "d": "A.J. Harris",
+    "r": "Bill Roemer",
+    "rIncumbent": true,
+    "districts": {
+     "HD-31": {
+      "d": "A.J. Harris",
+      "r": "Bill Roemer",
+      "rIncumbent": true
+     }
+    }
+   }
+  }
+ },
+ "countyFips": "39153"
 }

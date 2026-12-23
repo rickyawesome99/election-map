@@ -11,10 +11,10 @@ import "server-only";
 // Everything below was lifted verbatim from NationalCountyMap.tsx — the same-party
 // handling, special-election toggle rules and aggregate folding are unchanged.
 
-import { countyPresidentialData, type CountyYearResult } from "@/data/countyPresidentialData";
-import { countySenateData } from "@/data/countySenateData";
-import { countyGovernorData } from "@/data/countyGovernorData";
-import { countyHouseData } from "@/data/countyHouseData";
+import { countyPresidentialData, type CountyYearResult } from "@/lib/countyPresidentialData";
+import { countySenateData } from "@/lib/countySenateData";
+import { countyGovernorData } from "@/lib/countyGovernorData";
+import { countyHouseData } from "@/lib/countyHouseData";
 import {
   houseData, housePastResults, houseStatewideResults,
   senateData, senateNoElection, senateHoldovers,
@@ -22,7 +22,7 @@ import {
   presPastResults,
   type PastResult,
   type HouseStatewideResult,
-} from "@/data/forecastData";
+} from "@/lib/raceData";
 import { FIPS_TO_STATE } from "@/lib/fips";
 import { withAtLargeAlias } from "@/lib/congressionalDistricts";
 import { statePastElectionHrefs } from "@/lib/pastElections";

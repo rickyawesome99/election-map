@@ -68,6 +68,8 @@ export default function CandidateShell() {
       (found) => {
         if (!live) return;
         if (found.kind === "redirect") { router.replace(`/candidates/${found.to}`); return; }
+        // The page's address is the person's id: a link built from the name lands here and moves on to it.
+        if (found.kind === "page" && found.payload.address && found.payload.address !== slug) { router.replace(`/candidates/${found.payload.address}`); return; }
         setState({ slug, found });
       },
       () => live && setState({ slug, found: null, error: true }),

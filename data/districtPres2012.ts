@@ -435,7 +435,7 @@ export const districtPres2012: Record<string, DistrictPres2012> = {
   "5505": { margin: 29.94, method: "county swing" },
   "5506": { margin: 7.7, method: "county swing" },
   "5507": { margin: 3.08, method: "county swing" },
-  "5508": { margin: 4.04, method: "county swing" },
+  "5508": { margin: 3.36, method: "county swing" },
   "5401": { margin: 27.71, method: "county swing" },
   "5402": { margin: 25.85, method: "county swing" },
   "5601": { margin: 40.82, method: "statewide result" },

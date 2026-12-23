@@ -133,7 +133,7 @@ export function CandidateProfile({ page }: { page: CandidatePagePayload }) {
   });
   // The photo registry is keyed by name and holds federal and governor candidates only, so a
   // legislator with no federal record who shares a name ("elizabeth-warren-ca") is someone else.
-  const photo = federal ? candidatePhoto(candidate.name, candidate.state) : candidatePhotosBySlug[leg?.slug ?? sw!.slug] ?? null;
+  const photo = federal ? candidatePhoto(federal.photoName ?? candidate.name, candidate.state) : candidatePhotosBySlug[leg?.slug ?? sw!.slug] ?? null;
   const accent = partyAccent(candidate.party);
   const subtle = partySubtle(candidate.party);
 

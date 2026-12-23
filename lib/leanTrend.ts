@@ -1,7 +1,7 @@
 import "server-only";
-import { presPastResults } from "@/data/forecastData";
-import { districtPresidentialData } from "@/data/districtPresidentialData";
-import { countyPresidentialData } from "@/data/countyPresidentialData";
+import { presPastResults } from "@/lib/raceData";
+import { districtPresidentialData } from "@/lib/districtPresidentialData";
+import { countyPresidentialData } from "@/lib/countyPresidentialData";
 import { getTplFit } from "@/lib/tplCompute";
 
 // Trend: which way a place has been moving, published BESIDE its True Partisan Lean and never
@@ -46,7 +46,7 @@ export function stateLeanTrend(abbr: string): LeanTrend | null {
   return trendOf({ 2016: of(2016), 2020: of(2020), 2024: of(2024) });
 }
 
-/** `districtId` as data/districtPresidentialData.ts keys it ("3714"); zero-padded ids are accepted. */
+/** `districtId` as lib/districtPresidentialData.ts keys it ("3714"); zero-padded ids are accepted. */
 export function districtLeanTrend(districtId: string): LeanTrend | null {
   const d = districtPresidentialData[parseInt(districtId, 10).toString()];
   if (!d) return null;

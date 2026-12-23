@@ -3,7 +3,7 @@ import "server-only";
 import countyPlaces from "@/data/countyPlaces.json";
 import countyAreaType from "@/data/countyAreaType.json";
 import countyNotes from "@/data/countyNotes.json";
-import { countyPresidentialData } from "@/data/countyPresidentialData";
+import { countyPresidentialData } from "@/lib/countyPresidentialData";
 import { countyDemographics } from "@/data/countyDemographics";
 import { countyDisplayName } from "@/lib/countyName";
 import { FIPS_TO_STATE } from "@/lib/fips";

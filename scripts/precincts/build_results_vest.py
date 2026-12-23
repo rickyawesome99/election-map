@@ -262,6 +262,9 @@ def build_state(st: str, year: int, truth: dict) -> str:
     if xw is None:
         return f"{st}: missing inputs"
     rows, cols_idx, w, split, first, n = xw
+    import crosswalk_log  # the record of how the votes are moved: read-only
+    xlog = crosswalk_log.Log(st, year, "build_results_vest")
+    xlog.lines(rows, cols_idx, w, split, first, n, len(old), identity=False, shape_source=str(vest_layer(st, 2016 if (st, year) in SHAPES_2016 else year)).split("/raw/")[-1])
 
     yy = f"{year % 100:02d}"
     cs = contests([c for c in old.columns if c not in ("geometry", "oid")], yy)
@@ -292,6 +295,9 @@ def build_state(st: str, year: int, truth: dict) -> str:
         np.add.at(splitv, cols_idx, np.where(split, tot_old[rows] * w, 0))
         offices[office] = [[int(a), int(b), int(c)] for a, b, c in zip(*parts)]
         est[office] = [int(round(100 * s / a)) if a > 0 else 0 for s, a in zip(splitv, allv)]
+        xlog.begin(office)
+        xlog.shape_votes([d_old, r_old, o_old], {"d": dcol, "r": rcol, "all": [c for c, _ in cols], "stage": stage})
+        xlog.save(office, parts, f"vest-{year}", basis="slot")
         sums[office] = {"d": int(parts[0].sum()), "r": int(parts[1].sum()), "o": int(parts[2].sum()), "precincts_with_votes": int(((parts[0] + parts[1] + parts[2]) > 0).sum()),
                         "src": f"vest-{year}", "basis": "slot", "est": round(float(splitv.sum() / allv.sum()), 4) if allv.sum() else 0.0, **({"stage": "runoff"} if stage == "runoff" else {})}
         notes.append(f"{office}{'(runoff)' if stage == 'runoff' else ''} est {sums[office]['est']:.0%}")

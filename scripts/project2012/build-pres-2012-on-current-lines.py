@@ -21,7 +21,7 @@ lines, against the precinct-built figures.
 Writes data-entry/pres_2012_on_current_lines.csv and data/districtPres2012.ts.
 Usage: python3 scripts/project2012/build-pres-2012-on-current-lines.py [--test] [--write]
 """
-import csv, json, re, statistics, sys
+import csv, statistics, sys
 from collections import defaultdict
 from pathlib import Path
 
@@ -38,11 +38,18 @@ def counties():
 
 
 def districts():
-    """district id -> {state, 16, 20, 24} margins on today's lines, read from the TS data file."""
+    """district id -> {state, 16, 20, 24} margins on today's lines, from data-entry/house_pres_2026_dist.csv
+    (shares of the total vote at two decimals, as the site's table has them)."""
+    import csv
     out = {}
-    for m in re.finditer(r'^\s*"(\d+)": (\{.*\}),?\s*$', (ROOT / "data" / "districtPresidentialData.ts").read_text(), re.M):
-        o = json.loads(re.sub(r"(\w+):", r'"\1":', m.group(2)))
-        out[m.group(1)] = {"state": o["state"], "code": o["code"], 2016: o["pres16RepPct"] - o["pres16DemPct"], 2020: o["pres20RepPct"] - o["pres20DemPct"], 2024: o["pres24RepPct"] - o["pres24DemPct"], "t16": o["pres16Total"]}
+    pct = lambda v, t: round(v / t * 100, 2) if t else 0.0
+    with open(ROOT / "data-entry" / "house_pres_2026_dist.csv", newline="") as f:
+        for r in csv.DictReader(f):
+            o = {"state": r["state"], "code": r["code"], "t16": int(r["pres16_total"])}
+            for yy in ("16", "20", "24"):
+                d, rep, t = int(r[f"pres{yy}_dem"]), int(r[f"pres{yy}_rep"]), int(r[f"pres{yy}_total"])
+                o[2000 + int(yy)] = pct(rep, t) - pct(d, t)
+            out[str(r["district_id"])] = o
     return out
 
 

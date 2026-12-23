@@ -2,11 +2,13 @@ import "server-only";
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import { parseCsv } from "@/lib/turnout";
+import { results2026CandidateRows, results2026RaceRows } from "@/lib/standard/results2026";
 import { stateLegDistricts, UNICAMERAL_STATES, type Chamber, type StateLegDistrict } from "@/data/stateLegDistricts";
 import { stateLegCandidates2026 } from "@/data/stateLegCandidates2026";
-import type { StateLegChamberResults, StateLegDistrictResult } from "@/data/stateLegResults";
+import type { StateLegChamberResults, StateLegDistrictResult } from "@/lib/stateLegResultTypes";
 import { vacatedParties } from "@/lib/stateLegSpecials2026";
 import { chamberMarginYear, type ChamberMarginYear } from "@/lib/stateLegChamberMargin";
+import { candidateSpellings, shownCandidate } from "@/lib/standard/names";
 import { personKey, type AtlasChamberResults2026, type AtlasRace2026, type AtlasResult2026, type AtlasResultCandidate2026, type PartySeats } from "@/lib/stateLegAtlas";
 
 // ── 2026 state-legislative results for the legislature pages ──────────────────
@@ -90,9 +92,10 @@ function load(): Loaded {
   if (cache) return cache;
   // Every path is spelled out in literals: a path built from a variable makes Next's file tracing
   // pull the whole repo into each server function (Vercel's 250 MB limit).
-  const races = parseCsv(readFileSync(join(process.cwd(), "data-entry", "results-2026", "races.csv"), "utf8")).filter((r) => r.office === "state_house" || r.office === "state_senate");
+  // Races and candidates come from data/standard/ in the columns of the 2026 results files (lib/standard/results2026.ts).
+  const races = results2026RaceRows().filter((r) => r.office === "state_house" || r.office === "state_senate");
   const candRows = new Map<string, Record<string, string>[]>();
-  for (const c of parseCsv(readFileSync(join(process.cwd(), "data-entry", "results-2026", "candidates.csv"), "utf8"))) {
+  for (const c of results2026CandidateRows()) {
     if (c.office !== "state_house" && c.office !== "state_senate") continue;
     if (!candRows.has(c.race_id)) candRows.set(c.race_id, []);
     candRows.get(c.race_id)!.push(c);
@@ -162,7 +165,16 @@ function load(): Loaded {
     // for several seats can be called for some of them; it is called once all are.
     const apRow = apFor(r.race_id);
     if (!named.some((c) => c.flagged) && apRow?.status === "called" && apRow.winners.length) {
-      const hits = apRow.winners.map((w) => named.find((c) => !c.flagged && personKey(c.name) === personKey(w)) ?? named.find((c) => !c.flagged && personKey(c.name).split(" ").pop() === personKey(w).split(" ").pop()));
+      // AP writes its own spelling; the candidates carry the standard's name, so try every spelling on file.
+      // Hyphens and apostrophes come and go between sources ("Fluker Reid", "O'Neal"/"Oneal").
+      const key = (n: string) => personKey(n.replace(/['’]/g, "").replace(/-/g, " "));
+      const keysOf = (n: string) => new Set([n, ...candidateSpellings(n, r.state)].map(key));
+      const last = (k: string) => k.split(" ").pop();
+      const hits = apRow.winners.map((w) => {
+        const wk = key(w), ws = key(shownCandidate(w, r.state));
+        return named.find((c) => !c.flagged && (keysOf(c.name).has(wk) || key(c.name) === ws))
+          ?? named.find((c) => !c.flagged && [...keysOf(c.name)].some((k) => last(k) === last(wk)));
+      });
       if (hits.every(Boolean)) for (const h of hits) h!.flagged = true;
     }
     const won = named.filter((c) => c.flagged);

@@ -31,8 +31,6 @@ import "server-only";
  *   same-year — before 4.259 / 5.009, Legislature 3.825 / 4.266, both 3.550 / 3.918.
  * The same split State TPL's row showed; adopted on the same-year gain, as there.
  */
-import { readFileSync } from "node:fs";
-import { join } from "node:path";
 import type { Chamber } from "../data/stateLegDistricts";
 import { TPL_GLOBAL_CONSTANTS as G, TPL_FIRST_YEAR } from "../data/tplModelData";
 import { LEG_NOT_UP_SLOPE_K } from "./tplCompute";
@@ -41,6 +39,7 @@ import { getChamberMargins } from "./chamberMargins";
 import { legDistrictModel } from "./stateLegTpl";
 import { districtRaceRows, voteMargin } from "./stateLegDistrictRows";
 import { statewideTplRows } from "./statewideTplRow";
+import { statewideCountyFileRows } from "./standard/countyFiles";
 
 export type CountyExtraOptions = {
   leg?: boolean;
@@ -121,18 +120,12 @@ type CountyVotes = { d: number; r: number; t: number };
 let countyStatewide: Map<string, Map<string, CountyVotes>> | null = null;  // raceId → fips → votes
 function statewideCounty() {
   if (countyStatewide) return countyStatewide;
-  // Literal path (Vercel's file tracing follows join(process.cwd(), ...) only when it is spelled out).
-  const text = readFileSync(join(process.cwd(), "data-entry", "statewide", "statewide_county_results.csv"), "utf8");
-  const lines = text.split(/\r?\n/).filter(Boolean);
-  const h = lines[0].split(",");
-  const ix = (k: string) => h.indexOf(k);
-  const [iR, iF, iD, iRep, iT] = [ix("race_id"), ix("county_fips"), ix("dem_votes"), ix("rep_votes"), ix("total_votes")];
+  // Read from data/standard/county/ (lib/standard/countyFiles.ts).
   const out = new Map<string, Map<string, CountyVotes>>();
-  for (const line of lines.slice(1)) {
-    const f = line.split(",");
-    const m = out.get(f[iR]) ?? new Map<string, CountyVotes>();
-    m.set(f[iF].padStart(5, "0"), { d: Number(f[iD]) || 0, r: Number(f[iRep]) || 0, t: Number(f[iT]) || 0 });
-    out.set(f[iR], m);
+  for (const f of statewideCountyFileRows()) {
+    const m = out.get(f.race_id) ?? new Map<string, CountyVotes>();
+    m.set(f.county_fips.padStart(5, "0"), { d: Number(f.dem_votes) || 0, r: Number(f.rep_votes) || 0, t: Number(f.total_votes) || 0 });
+    out.set(f.race_id, m);
   }
   countyStatewide = out;
   return out;

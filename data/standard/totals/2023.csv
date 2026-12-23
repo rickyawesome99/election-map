@@ -1,0 +1,1217 @@
+race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,incumbent,winner,source
+2023-CT-state_house-100-special,general,kai-belton,Kai Belton,Kai Juanna Belton,D,,D,1716,,1,ballotpedia
+2023-CT-state_house-100-special,general,deborah-kleckowski,Deborah Kleckowski,Deborah Kleckowski,R,,R,776,,,ballotpedia
+2023-CT-state_house-148-special,general,anabel-figueroa,Anabel Figueroa,Anabel Figueroa,D,,D,584,,1,ballotpedia
+2023-CT-state_house-148-special,general,olga-anastos,Olga Anastos,Olga Anastos,R,,R,373,,,ballotpedia
+2023-CT-state_house-6-special,general,jimmy-sanchez,Jimmy Sánchez,James B. Sánchez,D,,D,440,,1,ballotpedia
+2023-CT-state_house-6-special,general,jason-diaz,Jason Diaz,Jason Diaz,O,Independent,O,210,,,ballotpedia
+2023-DE-state_house-37-special,general,valerie-jones-giltner,Valerie Jones Giltner,Valerie Jones Giltner,R,,R,1805,,1,ballotpedia
+2023-DE-state_house-37-special,general,jane-hovington,Jane Hovington,Jane Hovington,D,,D,1068,,,ballotpedia
+2023-DE-state_house-37-special,general,independent-randolph,Independent Randolph,John Randolph (Independent),O,Write-in,O,4,,,ballotpedia
+2023-FL-state_house-118-special,general,mike-redondo,Mike Redondo,Mike Redondo,R,,R,4540,,1,ballotpedia
+2023-FL-state_house-118-special,general,johnny-gonzalo-farias,Johnny Gonzalo Farias,Johnny Farias,D,,D,4000,,,ballotpedia
+2023-FL-state_house-118-special,general,francisco-de-la-paz,Francisco De La Paz,Francisco De La Paz,O,No Party Affiliation,O,226,,,ballotpedia
+2023-FL-state_house-24-special,general,ryan-chamberlin,Ryan Chamberlin,Ryan Chamberlin,R,,R,6685,,1,ballotpedia
+2023-FL-state_house-24-special,general,r-fox,R. Fox,Robert Fox (R),O,Write-in,O,883,,,ballotpedia
+2023-FL-state_house-24-special,general,,Other candidates,,O,,O,1886,,,ballotpedia
+2023-GA-state_house-119-special,runoff,holt-persinger,Holt Persinger,Holt Persinger,R,,R,1400,,1,ballotpedia
+2023-GA-state_house-119-special,runoff,charles-chase,Charles Chase,Charles Chase III,R,,O,963,,,ballotpedia
+2023-GA-state_house-172-special,general,chas-cannon,Chas Cannon,Charles Cannon,R,,R,3428,,1,ballotpedia
+2023-GA-state_house-68-special,runoff,derrick-jackson,Derrick Jackson,Derrick Jackson,D,,D,918,,1,ballotpedia
+2023-GA-state_house-68-special,runoff,mark-baker,Mark Baker,Mark Baker,D,,O,903,,,ballotpedia
+2023-GA-state_house-7-special,runoff,johnny-chastain,Johnny Chastain,Johnny Chastain,R,,R,4565,,1,ballotpedia
+2023-GA-state_house-7-special,runoff,sheree-ralston,Sheree Ralston,Sheree Ralston,R,,O,4085,,,ballotpedia
+2023-GA-state_house-75-special,general,eric-bell,Eric Bell,Eric Bell II,D,,D,2222,,1,ballotpedia
+2023-GA-state_house-75-special,general,herman-andrews,Herman Andrews,Herman Andrews,D,,O,975,,,ballotpedia
+2023-GA-state_house-75-special,general,della-ashley,Della Ashley,Della Ashley,R,,R,410,,,ballotpedia
+2023-GA-state_senate-11-special,general,sam-watson,Sam Watson,Sam Watson,R,,R,10099,,1,ballotpedia
+2023-GA-state_senate-11-special,general,mary-weaver-anderson,Mary Weaver-Anderson,Mary Weaver-Anderson,D,,D,3048,,,ballotpedia
+2023-GA-state_senate-11-special,general,john-monds,John Monds,John Monds,O,L,O,135,,,ballotpedia
+2023-KY-agriculture_commissioner,general,sierra-enlow,Sierra Enlow,Sierra Enlow,D,,D,522521,,,state_election_office
+2023-KY-agriculture_commissioner,general,jonathan-shell,Jonathan Shell,Jonathan Shell,R,,R,763468,,1,state_election_office
+2023-KY-attorney_general,general,pamela-stevenson,Pamela Stevenson,Pamela Stevenson,D,,D,544748,,,state_election_office
+2023-KY-attorney_general,general,russell-coleman,Russell Coleman,Russell Coleman,R,,R,752692,,1,state_election_office
+2023-KY-auditor,general,kim-reeder,Kim Reeder,Kim Reeder,D,,D,505924,,,state_election_office
+2023-KY-auditor,general,allison-ball,Allison Ball,Allison Ball,R,,R,783217,,1,state_election_office
+2023-KY-governor,general,andy-beshear,Andy Beshear,Andy Beshear,D,,D,694482,1,1,site_files_2026-12
+2023-KY-governor,general,daniel-cameron,Daniel Cameron,Daniel Cameron,R,,R,627457,,,site_files_2026-12
+2023-KY-governor,general,,Other candidates,,O,,O,128,,,site_files_2026-12
+2023-KY-secretary_of_state,general,buddy-wheatley,Buddy Wheatley,Buddy Wheatley,D,,D,510090,,,state_election_office
+2023-KY-secretary_of_state,general,michael-adams,Michael Adams,Michael Adams,R,,R,785237,,1,state_election_office
+2023-KY-secretary_of_state,general,,Other candidates,,O,,O,518,,,state_election_office
+2023-KY-state_house-93-special,general,adrielle-camuel,Adrielle Camuel,Adrielle Camuel,D,,D,7924,,1,ballotpedia
+2023-KY-state_house-93-special,general,kyle-whalen,Kyle Whalen,Kyle Whalen,R,,R,5841,,,ballotpedia
+2023-KY-state_senate-19-special,general,cassie-armstrong,Cassie Armstrong,Cassie Chambers Armstrong,D,,D,8139,,1,ballotpedia
+2023-KY-state_senate-19-special,general,misty-glin,Misty Glin,Misty Glin,R,,R,2418,,,ballotpedia
+2023-KY-state_senate-19-special,general,,Other candidates,,O,,O,14,,,ballotpedia
+2023-KY-state_senate-28-special,general,greg-elkins,Greg Elkins,Greg Elkins,R,,R,7899,,1,ballotpedia
+2023-KY-state_senate-28-special,general,robert-sainte,Robert Sainte,Robert Sainte,D,,D,4968,,,ballotpedia
+2023-KY-state_senate-28-special,general,richard-henderson,Richard Henderson,Richard Henderson,O,Independent,O,3001,,,ballotpedia
+2023-KY-treasurer,general,michael-bowman,Michael Bowman,Michael Bowman,D,,D,549461,,,state_election_office
+2023-KY-treasurer,general,mark-metcalf,Mark Metcalf,Mark Metcalf,R,,R,735522,,1,state_election_office
+2023-KY-treasurer,general,,Other candidates,,O,,O,155,,,state_election_office
+2023-LA-agriculture_commissioner,primary,mike-strain,Mike Strain,Mike Strain,R,,R,,,1,site_research
+2023-LA-attorney_general,runoff,lindsey-cheek,Lindsey Cheek,Lindsey Cheek,D,,D,225050,,,la_sos
+2023-LA-attorney_general,runoff,liz-murrill,Liz Murrill,Liz Murrill,R,,R,444544,,1,la_sos
+2023-LA-governor,general,shawn-wilson,Shawn Wilson,Shawn Wilson,D,,D,275525,,,site_files_2026-12
+2023-LA-governor,general,jeff-landry,Jeff Landry,Jeff Landry,R,,R,547827,,1,site_files_2026-12
+2023-LA-governor,general,,Other candidates,,O,,O,239152,,,site_files_2026-12
+2023-LA-insurance_commissioner,primary,tim-temple,Tim Temple,Tim Temple,R,,R,,,1,site_research
+2023-LA-lieutenant_governor,primary,willie-jones,Willie Jones,Willie Jones,D,,D,211988,,,la_sos
+2023-LA-lieutenant_governor,primary,billy-nungesser,Billy Nungesser,Billy Nungesser,R,,R,678531,,1,la_sos
+2023-LA-lieutenant_governor,primary,,Other candidates,,O,,O,145075,,,la_sos
+2023-LA-secretary_of_state,runoff,gwen-collins-greenup,Gwen Collins-Greenup,Gwen Collins-Greenup,D,,D,221739,,,la_sos
+2023-LA-secretary_of_state,runoff,nancy-landry,Nancy Landry,Nancy Landry,R,,R,446494,,1,la_sos
+2023-LA-state_house-1,general,danny-mccormick,Danny McCormick,Danny McCormick,R,,R,6184,1,1,la_sos
+2023-LA-state_house-1,general,randall-liles,Randall Liles,Randall Liles,R,,R,3134,,,la_sos
+2023-LA-state_house-103,general,mike-bayham,Mike Bayham,"""Mike"" Bayham",R,,R,5834,,1,la_sos
+2023-LA-state_house-103,general,richie-lewis,Richie Lewis,"Richard ""Richie"" Lewis",R,,R,3634,,,la_sos
+2023-LA-state_house-104,general,jay-galle,Jay Gallé,"""Jay"" Gallé",R,,R,6260,,1,la_sos
+2023-LA-state_house-104,general,john-raymond,John Raymond,John Raymond,R,,R,3468,,,la_sos
+2023-LA-state_house-105,general,jacob-braud,Jacob Braud,Jacob Braud,R,,R,3232,,1,la_sos
+2023-LA-state_house-105,general,mack-cormier,Mack Cormier,Mack Cormier,D,,D,2561,1,,la_sos
+2023-LA-state_house-15,general,foy-gadberry,Foy Gadberry,Foy Gadberry,R,,R,5340,1,1,la_sos
+2023-LA-state_house-15,general,scotty-robinson,Scotty Robinson,"Randall ""Scotty"" Robinson",R,,R,4457,,,la_sos
+2023-LA-state_house-18,general,jeremy-lacombe,Jeremy LaCombe,Jeremy S. LaCombe,R,,R,6635,1,1,la_sos
+2023-LA-state_house-18,general,tammi-fabre,Tammi Fabre,Tammi Fabre,R,,R,5331,,,la_sos
+2023-LA-state_house-19,general,francis-thompson,Francis Thompson,Francis Thompson,R,,R,8622,,1,la_sos
+2023-LA-state_house-19,general,norm-davis,Norm Davis,"""Norm"" Davis",O,,O,2442,,,la_sos
+2023-LA-state_house-2,general,steven-jackson,Steven Jackson,Steven Jackson,D,,D,2666,,1,la_sos
+2023-LA-state_house-2,general,terence-vinson,Terence Vinson,Terence Vinson,D,,D,2506,,,la_sos
+2023-LA-state_house-20,general,neil-riser,Neil Riser,Neil Riser,R,,R,7732,1,1,la_sos
+2023-LA-state_house-20,general,kevin-bates,Kevin Bates,Kevin Bates,R,,R,5788,,,la_sos
+2023-LA-state_house-21,general,travis-johnson-la,Travis Johnson,C. Travis Johnson,D,,D,4787,1,1,la_sos
+2023-LA-state_house-21,general,jamie-davis,Jamie Davis,"James ""Jamie"" Davis, Jr.",D,,D,4353,,,la_sos
+2023-LA-state_house-23,general,shaun-mena,Shaun Mena,Shaun Mena,D,,D,2500,,1,la_sos
+2023-LA-state_house-23,general,tammy-savoie,Tammy Savoie,Tammy M. Savoie,D,,D,1820,,,la_sos
+2023-LA-state_house-24,general,rodney-schamerhorn,Rodney Schamerhorn,Rodney Schamerhorn,R,,R,5678,1,1,la_sos
+2023-LA-state_house-24,general,clarence-beebe,Clarence Beebe,Clarence Beebe,R,,R,3747,,,la_sos
+2023-LA-state_house-25,general,jason-dewitt,Jason DeWitt,Jason Dewitt,R,,R,7130,,1,la_sos
+2023-LA-state_house-25,general,trish-leleux,Trish Leleux,"Patricia ""Trish"" Leleux",R,,R,4948,,,la_sos
+2023-LA-state_house-26,general,ed-iii,Ed III,"""Ed"" Larvadain III",D,,D,4224,1,1,la_sos
+2023-LA-state_house-26,general,sandra-franklin,Sandra Franklin,Sandra Franklin,D,,D,1388,,,la_sos
+2023-LA-state_house-26,general,reddex-washington,Reddex Washington,Reddex Washington,D,,D,1256,,,la_sos
+2023-LA-state_house-28,general,daryl-deshotel,Daryl Deshotel,Daryl Deshotel,R,,R,8480,1,1,la_sos
+2023-LA-state_house-28,general,ramram-ramos,Ramram Ramos,"Ramondo ""Ramram"" Ramos",D,,D,1929,,,la_sos
+2023-LA-state_house-30,general,chuck-owen,Chuck Owen,Charles A. Owen,R,,R,5545,1,1,la_sos
+2023-LA-state_house-30,general,bj-jones,BJ Jones,"William ""BJ"" Jones",O,,O,967,,,la_sos
+2023-LA-state_house-31,general,troy-hebert,Troy Hebert,Troy Hebert,R,,R,6389,,1,la_sos
+2023-LA-state_house-31,general,jonathan-goudeau,Jonathan Goudeau,Jonathan Goudeau I,R,,R,4128,,,la_sos
+2023-LA-state_house-34,general,wilford-carter,Wilford Carter,"Wilford Carter, Sr.",D,,D,4599,1,1,la_sos
+2023-LA-state_house-34,general,kevin-guidry,Kevin Guidry,Kevin D. Guidry,D,,D,2211,,,la_sos
+2023-LA-state_house-34,general,franklin-lewis,Franklin Lewis,"Franklin D. Lewis, Sr.",D,,D,581,,,la_sos
+2023-LA-state_house-39,general,julie-emerson,Julie Emerson,Julie Emerson,R,,R,6441,1,1,la_sos
+2023-LA-state_house-39,general,mckinley-james,Mckinley James,"Mckinley James, Jr.",D,,D,2543,,,la_sos
+2023-LA-state_house-4,general,joy-walters,Joy Walters,Joy Walters,D,,D,3974,,1,la_sos
+2023-LA-state_house-4,general,jasmine-green,Jasmine Green,Jasmine R. Green,D,,D,3407,,,la_sos
+2023-LA-state_house-40,general,dustin-miller,Dustin Miller,Dustin Miller,D,,D,8853,1,1,la_sos
+2023-LA-state_house-40,general,allen-guillory,Allen Guillory,Allen Guillory,D,,D,2034,,,la_sos
+2023-LA-state_house-42,general,chance-henry,Chance Henry,Chance Henry,R,,R,6601,1,1,la_sos
+2023-LA-state_house-42,general,doug-lacombe,Doug LaCombe,"Douglas J. ""Doug"" LaCombe",R,,R,4071,,,la_sos
+2023-LA-state_house-43,general,josh-carlson,Josh Carlson,"""Josh"" Carlson",R,,R,9342,,1,la_sos
+2023-LA-state_house-43,general,ludwig-gelobter,Ludwig Gelobter,Ludwig Gelobter,D,,D,1770,,,la_sos
+2023-LA-state_house-44,general,tehmi-chassion,Tehmi Chassion,Tehmi Chassion,D,,D,4098,,1,la_sos
+2023-LA-state_house-44,general,pat-lewis,Pat Lewis,"Patrick ""Pat"" Lewis",D,,D,3104,,,la_sos
+2023-LA-state_house-44,general,ravis-martinez,Ravis Martinez,Ravis K. Martinez,D,,D,737,,,la_sos
+2023-LA-state_house-45,general,brach-myers,Brach Myers,Brach Myers,R,,R,7856,,1,la_sos
+2023-LA-state_house-45,general,scott-lebleu,Scott LeBleu,"Paul ""Scott"" LeBleu",D,,D,2859,,,la_sos
+2023-LA-state_house-45,general,jupiter-leblanc,Jupiter Leblanc,Jupiter Leblanc,O,,O,497,,,la_sos
+2023-LA-state_house-48,general,beau-beaullieu,Beau Beaullieu,"""Beau"" Beaullieu",R,,R,10681,1,1,la_sos
+2023-LA-state_house-48,general,david-levy,David Levy,David Levy,D,,D,1877,,,la_sos
+2023-LA-state_house-49,general,jacob-landry,Jacob Landry,Jacob Landry,R,,R,7433,,1,la_sos
+2023-LA-state_house-49,general,sandy-derise,Sandy Derise,"Sanders ""Sandy"" Derise",R,,R,2331,,,la_sos
+2023-LA-state_house-49,general,david-eaton,David Eaton,David Eaton,R,,R,1857,,,la_sos
+2023-LA-state_house-50,general,vincent-st-blanc,Vincent St. Blanc,Vincent St. Blanc III,R,,R,7206,1,1,la_sos
+2023-LA-state_house-50,general,gloria-robertson,Gloria Robertson,Gloria R. Robertson,D,,D,2808,,,la_sos
+2023-LA-state_house-53,general,jessica-domangue,Jessica Domangue,Jessica Domangue,R,,R,3170,,1,la_sos
+2023-LA-state_house-53,general,dirk-guidry,Dirk Guidry,Dirk Guidry,R,,R,2973,,,la_sos
+2023-LA-state_house-57,general,sylvia-taylor,Sylvia Taylor,Sylvia Taylor,D,,D,4488,,1,la_sos
+2023-LA-state_house-57,general,russ-wise,Russ Wise,"Russell ""Russ"" Wise",O,,O,2398,,,la_sos
+2023-LA-state_house-6,general,michael-melerine,Michael Melerine,Michael Melerine,R,,R,7174,,1,la_sos
+2023-LA-state_house-6,general,bobby-darrow,Bobby Darrow,"Robert ""Bobby"" Darrow",D,,D,2968,,,la_sos
+2023-LA-state_house-6,general,evan-mcmichael,Evan McMichael,Evan McMichael,O,,O,395,,,la_sos
+2023-LA-state_house-62,general,roy-adams,Roy Adams,Roy Daryl Adams,D,,D,5522,1,1,la_sos
+2023-LA-state_house-62,general,dadrius-lanus,Dadrius Lanus,Dadrius Lanus,D,,D,3106,,,la_sos
+2023-LA-state_house-62,general,daniel-banguel,Daniel Banguel,Daniel Banguel,D,,D,2209,,,la_sos
+2023-LA-state_house-63,general,barbara-carpenter-la,Barbara Carpenter,Barbara West Carpenter,D,,D,3964,1,1,la_sos
+2023-LA-state_house-63,general,chauna-banks,Chauna Banks,Chauna Banks,D,,D,2212,,,la_sos
+2023-LA-state_house-64,general,kellee-hennessy-dickerson,Kellee Hennessy Dickerson,Kellee Hennessy Dickerson,R,,R,4436,,1,la_sos
+2023-LA-state_house-64,general,kellie-alford,Kellie Alford,Kellie Alford,R,,R,2924,,,la_sos
+2023-LA-state_house-65,general,lauren-ventrella,Lauren Ventrella,Lauren Ventrella,R,,R,4202,,1,la_sos
+2023-LA-state_house-65,general,brandon-ivey,Brandon Ivey,Brandon Ivey,R,,R,3207,,,la_sos
+2023-LA-state_house-66,general,emily-chenevert,Emily Chenevert,Emily Chenevert,R,,R,4849,,1,la_sos
+2023-LA-state_house-66,general,richie-edmonds,Richie Edmonds,"""Richie"" Edmonds",R,,R,3237,1,,la_sos
+2023-LA-state_house-68,general,dixon-mcmakin,Dixon McMakin,Dixon McMakin,R,,R,4736,,1,la_sos
+2023-LA-state_house-68,general,belinda-davis,Belinda Davis,Belinda Creel Davis,D,,D,3625,,,la_sos
+2023-LA-state_house-7,general,larry-bagley,Larry Bagley,"""Larry"" Bagley",R,,R,7524,,1,la_sos
+2023-LA-state_house-7,general,tim-pruitt,Tim Pruitt,"""Tim"" Pruitt",R,,R,4761,,,la_sos
+2023-LA-state_house-70,general,barbara-freiberg,Barbara Freiberg,Barbara Reich Freiberg,R,,R,4485,1,1,la_sos
+2023-LA-state_house-70,general,steve-myers-la,Steve Myers,"""Steve"" Myers",D,,D,2421,,,la_sos
+2023-LA-state_house-71,general,roger-wilder,Roger Wilder,Roger Wilder III,R,,R,5252,,1,la_sos
+2023-LA-state_house-71,general,jim-norred,Jim Norred,"""Jim"" Norred",R,,R,2929,,,la_sos
+2023-LA-state_house-71,general,walley-avara,Walley Avara,Walley Avara,R,,R,1043,,,la_sos
+2023-LA-state_house-72,general,robby-carter,Robby Carter,"""Robby"" Carter",D,,D,6788,1,1,la_sos
+2023-LA-state_house-72,general,devon-matthews,Devon Matthews,"Roderick ""Devon"" Matthews",D,,D,3261,,,la_sos
+2023-LA-state_house-73,general,kim-coates,Kim Coates,Kimberly Landry Coates,R,,R,6244,,1,la_sos
+2023-LA-state_house-73,general,braville-leblanc,Braville LeBlanc,Braville J. LeBlanc,R,,R,4247,,,la_sos
+2023-LA-state_house-73,general,michael-chatellier,Michael Chatellier,Michael Chatellier,R,,R,1101,,,la_sos
+2023-LA-state_house-74,general,peter-egan,Peter Egan,Peter Egan,R,,R,4480,,1,la_sos
+2023-LA-state_house-74,general,buffie-singletary,Buffie Singletary,Buffie Singletary,R,,R,3817,,,la_sos
+2023-LA-state_house-75,general,john-wyble,John Wyble,John Wyble,R,,R,8233,,1,la_sos
+2023-LA-state_house-75,general,kelvin-may,Kelvin May,Kelvin May,D,,D,3491,,,la_sos
+2023-LA-state_house-76,general,stephanie-berault,Stephanie Berault,Stephanie Hunter Berault,R,,R,6674,,1,la_sos
+2023-LA-state_house-76,general,shawn-jones-la,Shawn Jones,Shawn Jones,R,,R,1731,,,la_sos
+2023-LA-state_house-81,general,jeff-wiley,Jeff Wiley,"Jeffrey F. ""Jeff"" Wiley",R,,R,6569,,1,la_sos
+2023-LA-state_house-81,general,jason-amato,Jason Amato,Jason Amato,R,,R,5276,,,la_sos
+2023-LA-state_house-83,general,kyle-green,Kyle Green,"Kyle M. Green, Jr.",D,,D,4959,1,1,la_sos
+2023-LA-state_house-83,general,reginald-jasmin,Reginald Jasmin,Reginald Jasmin,R,,R,2064,,,la_sos
+2023-LA-state_house-85,general,vincent-cox,Vincent Cox,Vincent E. Cox III,R,,R,4061,,1,la_sos
+2023-LA-state_house-85,general,andrea-manuel,Andrea Manuel,Andrea Manuel,D,,D,2080,,,la_sos
+2023-LA-state_house-85,general,andrew-bennett-la,Andrew Bennett,Andrew Bennett,O,,O,409,,,la_sos
+2023-LA-state_house-87,general,rodney-lyons,Rodney Lyons,"Rodney Lyons, Sr.",D,,D,4317,1,1,la_sos
+2023-LA-state_house-87,general,trent-mackey,Trent Mackey,"Trent Mackey, Jr.",D,,D,1824,,,la_sos
+2023-LA-state_house-88,general,kathy-edmonston,Kathy Edmonston,Kathy Edmonston,R,,R,5933,1,1,la_sos
+2023-LA-state_house-88,general,don-schexnaydre,Don Schexnaydre,"Donald ""Don"" Schexnaydre",R,,R,2269,,,la_sos
+2023-LA-state_house-88,general,willie-robinson,Willie Robinson,Willie Robinson,R,,R,1098,,,la_sos
+2023-LA-state_house-89,general,kim-carver,Kim Carver,Kim Carver,R,,R,4921,,1,la_sos
+2023-LA-state_house-89,general,josh-allison,Josh Allison,"Joshua ""Josh"" Allison",R,,R,4213,,,la_sos
+2023-LA-state_house-9,general,dodie-horton,Dodie Horton,"""Dodie"" Horton",R,,R,4392,,1,la_sos
+2023-LA-state_house-9,general,chris-turner-la,Chris Turner,"""Chris"" Turner",R,,R,2919,,,la_sos
+2023-LA-state_house-90,general,brian-glorioso,Brian Glorioso,Brian Glorioso,R,,R,3416,,1,la_sos
+2023-LA-state_house-90,general,mary-dubuisson,Mary DuBuisson,Mary DuBuisson,R,,R,2619,1,,la_sos
+2023-LA-state_house-91,general,mandie-landry,Mandie Landry,Mandie Landry,D,,D,5342,1,1,la_sos
+2023-LA-state_house-91,general,madison-o-malley,Madison O'Malley,Madison O'Malley,D,,D,2100,,,la_sos
+2023-LA-state_house-91,general,ed-carlson,Ed Carlson,"Edward ""Ed"" Carlson",D,,D,710,,,la_sos
+2023-LA-state_house-92,general,joe-stagni,Joe Stagni,"""Joe"" Stagni",R,,R,4486,,1,la_sos
+2023-LA-state_house-92,general,mike-sigur,Mike Sigur,"Michael ""Mike"" Sigur",R,,R,1949,,,la_sos
+2023-LA-state_house-93-special,general,alonzo-knox,Alonzo Knox,Alonzo Knox,D,,D,1718,,1,ballotpedia
+2023-LA-state_house-93-special,general,sibil-fox-richardson,Sibil Fox Richardson,Sibil Fox Richardson,D,,O,1443,,,ballotpedia
+2023-LA-state_house-94,general,stephanie-hilferty,Stephanie Hilferty,Stephanie Hilferty,R,,R,9157,1,1,la_sos
+2023-LA-state_house-94,general,charles-marsala,Charles Marsala,Charles E. Marsala,R,,R,1308,,,la_sos
+2023-LA-state_house-95,general,shane-mack,Shane Mack,Shane Mack,R,,R,5798,1,1,la_sos
+2023-LA-state_house-95,general,aaron-ellis,Aaron Ellis,Aaron Ellis,R,,R,3946,,,la_sos
+2023-LA-state_senate-1,general,bob-owen,Bob Owen,"Robert ""Bob"" Owen",R,,R,14614,,1,la_sos
+2023-LA-state_senate-1,general,ray-garofalo,Ray Garofalo,"""Ray"" Garofalo",R,,R,9508,,,la_sos
+2023-LA-state_senate-12,general,beth-mizell,Beth Mizell,"""Beth"" Mizell",R,,R,24003,1,1,la_sos
+2023-LA-state_senate-12,general,britt-gondolfi,Britt Gondolfi,"Brittany ""Britt"" Gondolfi",D,,D,3842,,,la_sos
+2023-LA-state_senate-12,general,gloria-kates,Gloria Kates,Gloria W. Kates,D,,D,2838,,,la_sos
+2023-LA-state_senate-13,general,valarie-hodges,Valarie Hodges,Valarie Hodges,R,,R,17920,,1,la_sos
+2023-LA-state_senate-13,general,buddy-jr,Buddy Jr.,"""Buddy"" Mincey, Jr.",R,,R,9699,,,la_sos
+2023-LA-state_senate-19,general,greg-miller-la,Greg Miller,Gregory A. Miller,R,,R,19416,,1,la_sos
+2023-LA-state_senate-19,general,marilyn-bellock,Marilyn Bellock,Marilyn Bellock,D,,D,8791,,,la_sos
+2023-LA-state_senate-2,general,ed-price,Ed Price,"Edward ""Ed"" Price",D,,D,21018,1,1,la_sos
+2023-LA-state_senate-2,general,chris-delpit,Chris Delpit,"""Chris"" Delpit",R,,R,9865,,,la_sos
+2023-LA-state_senate-20,general,mike-fesi,Mike Fési,"Michael ""Big Mike"" Fesi",R,,R,21361,1,1,la_sos
+2023-LA-state_senate-20,general,dave-carskadon,Dave Carskadon,"""Dave"" Carskadon",R,,R,3017,,,la_sos
+2023-LA-state_senate-21,general,robert-allain,Robert Allain,Robert Allain,R,,R,9864,,1,la_sos
+2023-LA-state_senate-21,general,bo-lagrange,Bo LaGrange,"Henry ""Bo"" LaGrange",R,,R,6855,,,la_sos
+2023-LA-state_senate-22,general,blake-miguez,Blake Miguez,Blake Miguez,R,,R,19559,,1,la_sos
+2023-LA-state_senate-22,general,hugh-andre,Hugh Andre,Hugh Andre,R,,R,6608,,,la_sos
+2023-LA-state_senate-22,general,mel-narcisse-mitchell,Mel Narcisse Mitchell,"Melinda Narcisse ""Mel"" Mitchell",D,,D,3701,,,la_sos
+2023-LA-state_senate-22,general,px-xanamane,PX Xanamane,"Phanat ""PX"" Xanamane",D,,D,1794,,,la_sos
+2023-LA-state_senate-22,general,dexter-lathan,Dexter Lathan,Dexter T. Lathan,O,,O,299,,,la_sos
+2023-LA-state_senate-25,general,mark-abraham,Mark Abraham,Mark Abraham,R,,R,21937,1,1,la_sos
+2023-LA-state_senate-25,general,josh-lewis,Josh Lewis,"Joshua ""Josh"" Lewis",D,,D,5250,,,la_sos
+2023-LA-state_senate-31,general,alan-seabaugh,Alan Seabaugh,Alan Seabaugh,R,,R,16982,,1,la_sos
+2023-LA-state_senate-31,general,mike-mcconathy,Mike McConathy,"""Mike"" McConathy",R,,R,14355,,,la_sos
+2023-LA-state_senate-33,general,stewart-cathey,Stewart Cathey,"Stewart Cathey, Jr.",R,,R,15397,1,1,la_sos
+2023-LA-state_senate-33,general,ned-white,Ned White,"Harvey ""Ned"" White",R,,R,13711,,,la_sos
+2023-LA-state_senate-34,general,katrina-jackson,Katrina Jackson,Katrina Jackson,D,,D,15872,,1,la_sos
+2023-LA-state_senate-34,general,joeboy-smith,Joeboy Smith,"James ""Joeboy"" Smith",R,,R,6451,,,la_sos
+2023-LA-state_senate-36,general,adam-bass,Adam Bass,"""Adam"" Bass",R,,R,14097,,1,la_sos
+2023-LA-state_senate-36,general,robert-mills-la,Robert Mills,Robert Mills,R,,R,8624,1,,la_sos
+2023-LA-state_senate-37,general,bill-wheat,Bill Wheat,"""Bill"" Wheat",R,,R,14516,,1,la_sos
+2023-LA-state_senate-37,general,randy-bush,Randy Bush,Randy Bush,R,,R,6112,,,la_sos
+2023-LA-state_senate-37,general,ivan-scioneaux,Ivan Scioneaux,"Ivan M. Scioneaux, Jr.",O,,O,3197,,,la_sos
+2023-LA-state_senate-38,general,thomas-pressly,Thomas Pressly,Thomas A. Pressly,R,,R,15101,,1,la_sos
+2023-LA-state_senate-38,general,john-milkovich,John Milkovich,John Milkovich,R,,R,6934,,,la_sos
+2023-LA-state_senate-38,general,chase-jennings,Chase Jennings,Chase Jennings,R,,R,4857,,,la_sos
+2023-LA-state_senate-39,general,sam-jenkins,Sam Jenkins,"Samuel L. ""Sam"" Jenkins, Jr.",D,,D,11814,,1,la_sos
+2023-LA-state_senate-39,general,cedric-glover,Cedric Glover,Cedric B. Glover,D,,D,6271,,,la_sos
+2023-LA-state_senate-6,general,rick-edmonds,Rick Edmonds,"""Rick"" Edmonds",R,,R,18247,,1,la_sos
+2023-LA-state_senate-6,general,barry-ivey,Barry Ivey,Barry Ivey,R,,R,11407,,,la_sos
+2023-LA-state_senate-8,general,patrick-connick,Patrick Connick,Patrick Connick,R,,R,12263,,1,la_sos
+2023-LA-state_senate-8,general,tim-kerner,Tim Kerner,"Timothy Kerner, Jr.",R,,R,11161,,,la_sos
+2023-LA-state_senate-9,general,cameron-henry,Cameron Henry,"J. Cameron Henry, Jr.",R,,R,19046,1,1,la_sos
+2023-LA-state_senate-9,general,mary-anne-mushatt,Mary Anne Mushatt,Mary Anne Mushatt,D,,D,8201,,,la_sos
+2023-LA-treasurer,runoff,dustin-granger,Dustin Granger,Dustin Granger,D,,D,231002,,,la_sos
+2023-LA-treasurer,runoff,john-fleming,John Fleming,John Fleming,R,,R,437763,,1,la_sos
+2023-MA-state_house-Suffolk_10-special,general,billy-macgregor,Billy MacGregor,Bill MacGregor,D,,D,2579,,1,ballotpedia
+2023-MA-state_house-Suffolk_10-special,general,d-orthman,D. Orthman,Robert Orthman (D),O,Write-in,O,99,,,ballotpedia
+2023-MA-state_house-Suffolk_10-special,general,,Other candidates,,O,,O,93,,,ballotpedia
+2023-MA-state_house-Suffolk_9-special,general,john-moran,John Moran,John Moran,D,,D,1356,,1,ballotpedia
+2023-MA-state_house-Suffolk_9-special,general,,Other candidates,,O,,O,32,,,ballotpedia
+2023-MA-state_senate-Worcester_and_Hampshire-special,general,peter-durant,Peter Durant,Peter Durant,R,,R,12646,,1,ballotpedia
+2023-MA-state_senate-Worcester_and_Hampshire-special,general,jon-zlotnik,Jon Zlotnik,Jonathan Zlotnik,D,,D,10546,,,ballotpedia
+2023-MA-state_senate-Worcester_and_Hampshire-special,general,,Other candidates,,O,,O,30,,,ballotpedia
+2023-ME-state_house-45-special,general,abden-simmons,Abden Simmons,Abden Simmons,R,,R,1438,,1,ballotpedia
+2023-ME-state_house-45-special,general,wendy-pieh,Wendy Pieh,Wendy Pieh,D,,D,1317,,,ballotpedia
+2023-ME-state_house-50-special,general,david-sinclair,David Sinclair,David Sinclair,D,,D,2188,,1,ballotpedia
+2023-MN-state_house-52B-special,general,bianca-ward-virnig,Bianca Ward Virnig,Bianca Ward Virnig,D,,D,3853,,1,ballotpedia
+2023-MN-state_house-52B-special,general,cynthia-lonnquist,Cynthia Lonnquist,Cynthia Lonnquist,R,,R,2705,,,ballotpedia
+2023-MN-state_house-52B-special,general,charles-kuchlenz,Charles Kuchlenz,Charles Kuchlenz,O,L,O,59,,,ballotpedia
+2023-MN-state_house-52B-special,general,,Other candidates,,O,,O,1,,,ballotpedia
+2023-MS-agriculture_commissioner,general,robert-bradford,Robert Bradford,Robert Bradford,D,,D,342172,,,openelections
+2023-MS-agriculture_commissioner,general,andy-gipson,Andy Gipson,Andy Gipson,R,,R,467901,,1,openelections
+2023-MS-attorney_general,general,greta-kemp-martin,Greta Kemp Martin,Greta Kemp Martin,D,,D,339948,,,openelections
+2023-MS-attorney_general,general,lynn-fitch,Lynn Fitch,Lynn Fitch,R,,R,470870,,1,openelections
+2023-MS-auditor,general,larry-bradford,Larry Bradford,Larry Bradford,D,,D,334418,,,openelections
+2023-MS-auditor,general,shad-white,Shad White,Shad White,R,,R,474313,,1,openelections
+2023-MS-governor,general,brandon-presley,Brandon Presley,Brandon Presley,D,,D,391614,,,site_files_2026-12
+2023-MS-governor,general,tate-reeves,Tate Reeves,Tate Reeves,R,,R,418233,1,1,site_files_2026-12
+2023-MS-governor,general,,Other candidates,,O,,O,11168,,,site_files_2026-12
+2023-MS-insurance_commissioner,general,bruce-burton,Bruce Burton,Bruce Burton,D,,D,329214,,,openelections
+2023-MS-insurance_commissioner,general,mike-chaney,Mike Chaney,Mike Chaney,R,,R,480514,,1,openelections
+2023-MS-lieutenant_governor,general,ryan-grover,Ryan Grover,Ryan Grover,D,,D,317347,,,openelections
+2023-MS-lieutenant_governor,general,delbert-hosemann,Delbert Hosemann,Delbert Hosemann,R,,R,490956,,1,openelections
+2023-MS-secretary_of_state,general,ty-pinkins,Ty Pinkins,Ty Pinkins,D,,D,328067,,,openelections
+2023-MS-secretary_of_state,general,michael-watson-ms,Michael Watson,Michael Watson,R,,R,481895,,1,openelections
+2023-MS-state_house-1,general,bubba-e-carpenter,Bubba E. Carpenter,"Lester E. ""Bubba"" Carpenter",R,,R,6044,1,1,ms_sos
+2023-MS-state_house-10,general,josh-hawkins,Josh Hawkins,Josh Hawkins,R,,R,7205,,1,ms_sos
+2023-MS-state_house-100,general,ken-morgan,Ken Morgan,Ken Morgan,R,,R,5994,1,1,ms_sos
+2023-MS-state_house-101,general,kent-mccarty,Kent McCarty,Kent McCarty,R,,R,5718,1,1,ms_sos
+2023-MS-state_house-102,general,missy-mcgee,Missy McGee,Missy Warren McGee,R,,R,3992,,1,ms_sos
+2023-MS-state_house-103,general,percy-watson,Percy Watson,Percy W. Watson,D,,D,4865,1,1,ms_sos
+2023-MS-state_house-104,general,larry-byrd,Larry Byrd,Larry Byrd,R,,R,5511,1,1,ms_sos
+2023-MS-state_house-105,general,elliot-burch,Elliot Burch,Elliot Burch,R,,R,5471,,1,ms_sos
+2023-MS-state_house-105,general,matthew-daves,Matthew Daves,Matthew A. Daves,D,,D,1121,,,ms_sos
+2023-MS-state_house-106,general,jansen-owen,Jansen Owen,Jansen Owen,R,,R,4202,1,1,ms_sos
+2023-MS-state_house-107,general,steve-lott,Steve Lott,Ronald Steven 'Steve' Lott,R,,R,5196,,1,ms_sos
+2023-MS-state_house-108,general,stacey-hobgood-wilkes,Stacey Hobgood-Wilkes,Stacey Hobgood Wilkes,R,,R,4224,,1,ms_sos
+2023-MS-state_house-109,general,manly-barton,Manly Barton,Manly Barton,R,,R,4831,1,1,ms_sos
+2023-MS-state_house-11,general,lataisha-jackson,Lataisha Jackson,Lataisha M. Jackson,D,,D,6078,1,1,ms_sos
+2023-MS-state_house-110,general,jeramey-anderson,Jeramey Anderson,Jeramey Anderson,D,,D,3559,1,1,ms_sos
+2023-MS-state_house-111,general,jimmy-fondren,Jimmy Fondren,Jimmy Fondren,R,,R,4554,,1,ms_sos
+2023-MS-state_house-112,general,john-o-read,John O. Read,John O. Read,R,,R,3987,1,1,ms_sos
+2023-MS-state_house-113,general,hank-zuber,Hank Zuber,Henry 'Hank' B. Zuber III,R,,R,4645,1,1,ms_sos
+2023-MS-state_house-114,general,jeff-guice,Jeff Guice,Jeffrey S. 'Jeff' Guice,R,,R,3222,1,1,ms_sos
+2023-MS-state_house-114,general,casey-whitehead,Casey Whitehead,Casey Whitehead,O,,O,703,,,ms_sos
+2023-MS-state_house-115,general,zack-grady,Zack Grady,Zachary Grady,R,,R,2348,,1,ms_sos
+2023-MS-state_house-116,general,casey-eure,Casey Eure,Casey Eure,R,,R,4437,1,1,ms_sos
+2023-MS-state_house-117,general,kevin-felsher,Kevin Felsher,Kevin W. Felsher,R,,R,3751,1,1,ms_sos
+2023-MS-state_house-118,general,greg-haney,Greg Haney,Greg Haney,R,,R,4709,1,1,ms_sos
+2023-MS-state_house-119,general,jeffery-hulum,Jeffery Hulum,Jeffery Hulum III,D,,D,3790,,1,ms_sos
+2023-MS-state_house-12,general,clay-deweese,Clay Deweese,Clay Deweese,R,,R,2800,1,1,ms_sos
+2023-MS-state_house-12,general,donna-niewiaroski,Donna Niewiaroski,Donna Niewiaroski,D,,D,1698,,,ms_sos
+2023-MS-state_house-120,general,richard-bennett-ms,Richard Bennett,Richard Bennett,R,,R,4171,1,1,ms_sos
+2023-MS-state_house-120,general,cameron-roberson,Cameron Roberson,Cameron Roberson,O,,O,1040,,,ms_sos
+2023-MS-state_house-121,general,carolyn-crawford,Carolyn Crawford,Carolyn Crawford,R,,R,4126,1,1,ms_sos
+2023-MS-state_house-121,general,john-dedeaux,John DeDeaux,John W. DeDeaux,D,,D,2426,,,ms_sos
+2023-MS-state_house-122,general,brent-anderson,Brent Anderson,Brent David Anderson,R,,R,3625,1,1,ms_sos
+2023-MS-state_house-122,general,brice-phillips,Brice Phillips,Brice L. Phillips,O,,O,977,,,ms_sos
+2023-MS-state_house-13,general,steve-massengill,Steve Massengill,Steve Massengill,R,,R,6555,1,1,ms_sos
+2023-MS-state_house-14,general,sam-creekmore,Sam Creekmore,Sam J. Creekmore IV,R,,R,6097,1,1,ms_sos
+2023-MS-state_house-15,general,beth-waldo,Beth Waldo,Beth Luther Waldo,R,,R,6010,,1,ms_sos
+2023-MS-state_house-16,general,rickey-thompson,Rickey Thompson,Rickey W. Thompson,D,,D,5201,1,1,ms_sos
+2023-MS-state_house-17,general,shane-aguirre,Shane Aguirre,Shane Aguirre,R,,R,5395,1,1,ms_sos
+2023-MS-state_house-18,general,jerry-turner,Jerry Turner,Jerry R. Turner,R,,R,6168,1,1,ms_sos
+2023-MS-state_house-19,general,randy-boyd,Randy Boyd,Randy P. Boyd,R,,R,6390,1,1,ms_sos
+2023-MS-state_house-2,general,brad-mattox,Brad Mattox,Brad Mattox,R,,R,4590,,1,ms_sos
+2023-MS-state_house-20,general,rodney-hall,Rodney Hall,Rodney Hall,R,,R,3165,,1,ms_sos
+2023-MS-state_house-21,general,donnie-bell,Donnie Bell,Donnie Bell,R,,R,6649,1,1,ms_sos
+2023-MS-state_house-22,general,jon-lancaster,Jon Lancaster,Jon Lancaster,R,,R,5972,1,1,ms_sos
+2023-MS-state_house-23,general,andy-stepp,Andy Stepp,Andrew 'Andy' Stepp,R,,R,5829,,1,ms_sos
+2023-MS-state_house-23,general,danny-lampley,Danny Lampley,Danny Lampley,D,,D,1283,,,ms_sos
+2023-MS-state_house-23,general,andy-clark-ms,Andy Clark,Andy Clark,O,,O,994,,,ms_sos
+2023-MS-state_house-23-special,runoff,perry-van-bailey,Perry Van Bailey,Perry Van Bailey,O,Nonpartisan,O,1195,,1,ballotpedia
+2023-MS-state_house-23-special,runoff,andy-stepp,Andy Stepp,Andrew Stepp,O,Nonpartisan,O,1188,,,ballotpedia
+2023-MS-state_house-24,general,jeffery-hale,Jeffery Hale,Jeffery S. Hale,R,,R,4064,1,1,ms_sos
+2023-MS-state_house-24,general,david-olds,David Olds,David G. Olds,D,,D,1971,,,ms_sos
+2023-MS-state_house-25,general,dan-eubanks,Dan Eubanks,Dan Eubanks,R,,R,3745,1,1,ms_sos
+2023-MS-state_house-26,general,orlando-paden,Orlando Paden,Orlando W. Paden,D,,D,4116,1,1,ms_sos
+2023-MS-state_house-27,general,kenji-holloway,Kenji Holloway,Kenji L. Holloway,D,,D,6538,,1,ms_sos
+2023-MS-state_house-28,general,doc-harris-jr,Doc Harris Jr.,W. I. 'Doc' Harris Jr.,R,,R,5983,,1,ms_sos
+2023-MS-state_house-29,general,robert-sanders,Robert Sanders,Robert L. Sanders,D,,D,5641,,1,ms_sos
+2023-MS-state_house-3,general,william-arnold,William Arnold,William Tracy Arnold,R,,R,5055,1,1,ms_sos
+2023-MS-state_house-3,general,jimmy-wayne-russell,Jimmy Wayne Russell,Jimmy Wayne Russell,D,,D,1249,,,ms_sos
+2023-MS-state_house-30,general,tracey-rosebud,Tracey Rosebud,Tracey T. Rosebud,D,,D,6350,1,1,ms_sos
+2023-MS-state_house-31,general,otis-anthony,Otis Anthony,Otis L. Anthony II,D,,D,5449,1,1,ms_sos
+2023-MS-state_house-32,general,solomon-osborne,Solomon Osborne,Solomon Curtis Osborne,D,,D,4930,1,1,ms_sos
+2023-MS-state_house-33,general,jim-estrada,Jim Estrada,Jim Estrada,R,,R,3756,,1,ms_sos
+2023-MS-state_house-34,general,kevin-horan,Kevin Horan,Kevin Horan,R,,R,7753,1,1,ms_sos
+2023-MS-state_house-35,general,joey-hood,Joey Hood,Joey Hood,R,,R,6707,1,1,ms_sos
+2023-MS-state_house-36,general,karl-gibbs,Karl Gibbs,Karl Malinski Gibbs,D,,D,7570,1,1,ms_sos
+2023-MS-state_house-37,general,andy-boyd,Andy Boyd,Andy Boyd,R,,R,6942,,1,ms_sos
+2023-MS-state_house-38,general,cheikh-taylor,Cheikh Taylor,Cheikh A. Taylor,D,,D,5520,1,1,ms_sos
+2023-MS-state_house-39,general,dana-mclean,Dana McLean,Dana Underwood McLean,R,,R,5805,,1,ms_sos
+2023-MS-state_house-4,general,jody-f-steverson,Jody F. Steverson,Joseph F. 'Jody' Steverson,R,,R,5124,1,1,ms_sos
+2023-MS-state_house-4,general,donald-merle-scott,Donald Merle Scott,Donald Merle Scott,O,,O,676,,,ms_sos
+2023-MS-state_house-40,general,hester-jackson-mccray,Hester Jackson-McCray,Hester Jackson-McCray,D,,D,1810,1,1,ms_sos
+2023-MS-state_house-40,general,jacob-hisaw,Jacob Hisaw,Jacob Hisaw,R,,R,944,,,ms_sos
+2023-MS-state_house-41,general,kabir-karriem,Kabir Karriem,Kabir Karriem,D,,D,4748,1,1,ms_sos
+2023-MS-state_house-41,general,claude-simpson,Claude Simpson,Claude Simpson,O,,O,1247,,,ms_sos
+2023-MS-state_house-42,general,carl-mickens,Carl Mickens,Carl L. Mickens,D,,D,7006,1,1,ms_sos
+2023-MS-state_house-42,general,shantell-stevens,Shantell Stevens,Shantell Stevens,O,,O,915,,,ms_sos
+2023-MS-state_house-43,general,rob-b-roberson,Rob B. Roberson,Loyd B. 'Rob' Roberson II,R,,R,4590,1,1,ms_sos
+2023-MS-state_house-44,general,scott-bounds,Scott Bounds,C. Scott Bounds,R,,R,4967,,1,ms_sos
+2023-MS-state_house-44,general,phillip-pope,Phillip Pope,Phillip E. Pope,O,,O,568,,,ms_sos
+2023-MS-state_house-45,general,keith-jackson,Keith Jackson,Keith Jackson,D,,D,3723,,1,ms_sos
+2023-MS-state_house-45,general,michael-cassidy,Michael Cassidy,Michael Cassidy,R,,R,2515,,,ms_sos
+2023-MS-state_house-45,general,trent-rickles,Trent Rickles,Trent Rickles,O,,O,457,,,ms_sos
+2023-MS-state_house-46,general,karl-oliver,Karl Oliver,Karl Oliver,R,,R,6628,1,1,ms_sos
+2023-MS-state_house-47,general,bryant-clark,Bryant Clark,Bryant W. Clark,D,,D,5773,1,1,ms_sos
+2023-MS-state_house-48,general,jason-white-ms,Jason White,Jason White,R,,R,6530,1,1,ms_sos
+2023-MS-state_house-49,general,willie-bailey,Willie Bailey,Willie L. Bailey,D,,D,3859,1,1,ms_sos
+2023-MS-state_house-49,general,stacey-smith,Stacey Smith,Stacey Smith,O,,O,694,,,ms_sos
+2023-MS-state_house-5,general,john-faulkner,John Faulkner,John Faulkner,D,,D,4886,1,1,ms_sos
+2023-MS-state_house-50,general,john-hines,John Hines,John W. Hines,D,,D,5019,1,1,ms_sos
+2023-MS-state_house-51,general,timaka-james-jones,Timaka James-Jones,Timaka James-Jones,D,,D,7085,,1,ms_sos
+2023-MS-state_house-52,general,bill-kinkade,Bill Kinkade,Bill Kinkade,R,,R,3148,1,1,ms_sos
+2023-MS-state_house-52,general,dianne-black,Dianne Black,Dianne D. Black,D,,D,2040,,,ms_sos
+2023-MS-state_house-53,general,vince-mangold,Vince Mangold,Vince Mangold,R,,R,6162,1,1,ms_sos
+2023-MS-state_house-54,general,kevin-ford-ms,Kevin Ford,Kevin Kilgore Ford,R,,R,6771,1,1,ms_sos
+2023-MS-state_house-55,general,oscar-denton,Oscar Denton,Oscar Denton,D,,D,5692,1,1,ms_sos
+2023-MS-state_house-56,general,clay-mansell,Clay Mansell,Clay Mansell,R,,R,5348,,1,ms_sos
+2023-MS-state_house-56,general,sharon-moman,Sharon Moman,Sharon Moman,D,,D,2808,,,ms_sos
+2023-MS-state_house-57,general,lawrence-blackmon,Lawrence Blackmon,Lawrence Blackmon,D,,D,6503,,1,ms_sos
+2023-MS-state_house-58,general,jonathan-mcmillan,Jonathan McMillan,Jonathan McMillan,R,,R,8688,,1,ms_sos
+2023-MS-state_house-59,general,brent-powell,Brent Powell,Brent Powell,R,,R,6474,1,1,ms_sos
+2023-MS-state_house-6,general,justin-keen,Justin Keen,Justin Keen,R,,R,2789,,1,ms_sos
+2023-MS-state_house-6,general,michael-chandler,Michael Chandler,Michael Chandler,D,,D,1856,,,ms_sos
+2023-MS-state_house-6,general,amos-thompson,Amos Thompson,Amos A. Thompson,O,,O,106,,,ms_sos
+2023-MS-state_house-60,general,fred-shanks,Fred Shanks,Fred Shanks,R,,R,6628,1,1,ms_sos
+2023-MS-state_house-61,general,gene-newman,Gene Newman,Gene Newman,R,,R,4593,1,1,ms_sos
+2023-MS-state_house-62,general,lance-varner,Lance Varner,Lance Varner,R,,R,6023,,1,ms_sos
+2023-MS-state_house-63,general,stephanie-foster,Stephanie Foster,Stephanie McKenzie Foster,D,,D,7880,,1,ms_sos
+2023-MS-state_house-64,general,shanda-yates,Shanda Yates,Shanda M. Yates,O,,O,4575,1,1,ms_sos
+2023-MS-state_house-64,general,amile-wilson,Amile Wilson,Amile Wilson,R,,R,2783,,,ms_sos
+2023-MS-state_house-65,general,chris-bell,Chris Bell,Christopher M. Bell,D,,D,6617,1,1,ms_sos
+2023-MS-state_house-66,general,fabian-nelson,Fabian Nelson,Fabian Nelson,D,,D,6333,,1,ms_sos
+2023-MS-state_house-67,general,earle-banks,Earle Banks,Earle S. Banks,D,,D,5941,1,1,ms_sos
+2023-MS-state_house-68,general,zakiya-summers,Zakiya Summers,Zakiya Summers,D,,D,3678,1,1,ms_sos
+2023-MS-state_house-69,general,tamarra-grace-butler-washington,Tamarra Grace Butler-Washington,Tamarra Grace Butler-Washington,D,,D,4892,,1,ms_sos
+2023-MS-state_house-7,general,kimberly-remak,Kimberly Remak,Kimberly Remak,R,,R,2905,,1,ms_sos
+2023-MS-state_house-7,general,gail-baptist-lyons,Gail Baptist Lyons,Gail Baptist Lyons,D,,D,1930,,,ms_sos
+2023-MS-state_house-70,general,bo-brown,Bo Brown,William R. 'Bo' Brown,D,,D,6490,1,1,ms_sos
+2023-MS-state_house-71,general,ronnie-crudup,Ronnie Crudup,Ronnie Crudup Jr.,D,,D,5368,1,1,ms_sos
+2023-MS-state_house-72,general,justis-gibbs,Justis Gibbs,Justis Gibbs,D,,D,6121,,1,ms_sos
+2023-MS-state_house-73,general,jill-ford,Jill Ford,Jill Ford,R,,R,8408,1,1,ms_sos
+2023-MS-state_house-74,general,lee-yancey,Lee Yancey,Lee Yancey,R,,R,7326,1,1,ms_sos
+2023-MS-state_house-75,general,celeste-hurst,Celeste Hurst,Celeste Hurst,R,,R,5547,,1,ms_sos
+2023-MS-state_house-75,general,ryshonda-harper-beechem,Ryshonda Harper Beechem,Ryshonda Harper Beechem,O,,O,2010,,,ms_sos
+2023-MS-state_house-76,general,greg-holloway,Greg Holloway,Gregory L. Holloway,D,,D,5684,1,1,ms_sos
+2023-MS-state_house-76,general,rickey-gene-smylie,Rickey Gene Smylie,Rickey Gene Smylie,R,,R,1983,,,ms_sos
+2023-MS-state_house-77,general,price-wallace,Price Wallace,Price Wallace,R,,R,6393,1,1,ms_sos
+2023-MS-state_house-78,general,randy-rushing,Randy Rushing,Randal 'Randy' Rushing,R,,R,5795,1,1,ms_sos
+2023-MS-state_house-79,general,mark-tullos,Mark Tullos,Mark K. Tullos,R,,R,7105,1,1,ms_sos
+2023-MS-state_house-8,general,trey-lamar,Trey Lamar,Trey Lamar,R,,R,6074,1,1,ms_sos
+2023-MS-state_house-80,general,omeria-scott,Omeria Scott,Omeria Scott,D,,D,6228,1,1,ms_sos
+2023-MS-state_house-81,general,steve-horne,Steve Horne,Stephen A. 'Steve' Horne,R,,R,5678,1,1,ms_sos
+2023-MS-state_house-82,general,charles-young-ms,Charles Young,Charles L. Young Jr.,D,,D,3554,1,1,ms_sos
+2023-MS-state_house-83,general,billy-calvert,Billy Calvert,Billy Adam Calvert,R,,R,6436,1,1,ms_sos
+2023-MS-state_house-84,general,troy-smith,Troy Smith,Troy Smith,R,,R,7584,1,1,ms_sos
+2023-MS-state_house-85,general,jeffery-harness,Jeffery Harness,Jeffery Harness,D,,D,5968,1,1,ms_sos
+2023-MS-state_house-85,general,michael-longenecker,Michael Longenecker,Michael Longenecker,O,,O,1497,,,ms_sos
+2023-MS-state_house-86,general,shane-barnett,Shane Barnett,Shane Barnett,R,,R,5743,1,1,ms_sos
+2023-MS-state_house-86,general,annita-bonner,Annita Bonner,Annita Bonner,D,,D,3042,,,ms_sos
+2023-MS-state_house-87,general,bubba-tubb,Bubba Tubb,Joseph 'Bubba' Tubb,R,,R,6164,,1,ms_sos
+2023-MS-state_house-88,general,chuck-blackwell,Chuck Blackwell,Charles 'Chuck' Blackwell,R,,R,7935,,1,ms_sos
+2023-MS-state_house-89,general,donnie-scoggin,Donnie Scoggin,Donnie Scoggin,R,,R,6331,1,1,ms_sos
+2023-MS-state_house-9,general,cedric-burnett,Cedric Burnett,Cedric Burnett,D,,D,4534,1,1,ms_sos
+2023-MS-state_house-9,general,randy-denton,Randy Denton,Randy Denton,R,,R,1834,,,ms_sos
+2023-MS-state_house-90,general,noah-sanford,Noah Sanford,Noah Sanford,R,,R,6553,1,1,ms_sos
+2023-MS-state_house-91,general,bob-evans-ms,Bob Evans,Bob Evans,D,,D,5696,1,1,ms_sos
+2023-MS-state_house-91,general,steve-moreman,Steve Moreman,Steve Moreman,R,,R,2924,,,ms_sos
+2023-MS-state_house-92,general,becky-currie,Becky Currie,Becky Currie,R,,R,7793,1,1,ms_sos
+2023-MS-state_house-93,general,timmy-ladner,Timmy Ladner,Timmy Ladner,R,,R,5182,1,1,ms_sos
+2023-MS-state_house-94,general,robert-johnson-ms,Robert Johnson,Robert L. Johnson III,D,,D,6178,1,1,ms_sos
+2023-MS-state_house-95,general,jay-mcknight,Jay McKnight,Jay McKnight,R,,R,5495,1,1,ms_sos
+2023-MS-state_house-96,general,angela-cockerham,Angela Cockerham,Angela Cockerham,O,,O,6248,1,1,ms_sos
+2023-MS-state_house-97,general,sam-mims,Sam Mims,Sam C. Mims V,R,,R,6003,1,1,ms_sos
+2023-MS-state_house-98,general,daryl-porter,Daryl Porter,Daryl L. Porter Jr.,D,,D,6235,1,1,ms_sos
+2023-MS-state_house-99,general,bill-pigott,Bill Pigott,Bill Pigott,R,,R,5745,1,1,ms_sos
+2023-MS-state_house-99,general,ttodd-fortenberry,Ttodd Fortenberry,Gregory Todd 'Ttodd' Fortenberry,O,,O,1075,,,ms_sos
+2023-MS-state_senate-1,general,michael-mclendon,Michael McLendon,Michael W. McLendon,R,,R,9633,1,1,ms_sos
+2023-MS-state_senate-10,general,neil-whaley,Neil Whaley,Neil S. Whaley,R,,R,10525,1,1,ms_sos
+2023-MS-state_senate-10,general,andre-deberry,Andre Deberry,Andre R. DeBerry,D,,D,6786,,,ms_sos
+2023-MS-state_senate-11,general,reginald-jackson,Reginald Jackson,Reginald D. Jackson,D,,D,9066,1,1,ms_sos
+2023-MS-state_senate-12,general,derrick-simmons,Derrick Simmons,Derrick T. Simmons,D,,D,10774,1,1,ms_sos
+2023-MS-state_senate-13,general,sarita-simmons,Sarita Simmons,Sarita M. Simmons,D,,D,11481,1,1,ms_sos
+2023-MS-state_senate-14,general,lydia-chassaniol,Lydia Chassaniol,Lydia Chassaniol,R,,R,14351,,1,ms_sos
+2023-MS-state_senate-15,general,bart-williams,Bart Williams,Bart Williams,R,,R,12011,,1,ms_sos
+2023-MS-state_senate-16,general,angela-turner-ford,Angela Turner-Ford,Angela Turner Ford,D,,D,14253,,1,ms_sos
+2023-MS-state_senate-17,general,chuck-younger,Chuck Younger,Chuck Younger,R,,R,13441,1,1,ms_sos
+2023-MS-state_senate-18,general,jenifer-branning,Jenifer Branning,Jenifer Branning,R,,R,12794,1,1,ms_sos
+2023-MS-state_senate-19,general,kevin-blackwell,Kevin Blackwell,Kevin Blackwell,R,,R,7866,1,1,ms_sos
+2023-MS-state_senate-19,general,sandy-kerr,Sandy Kerr,Sandy S. Kerr,D,,D,4104,,,ms_sos
+2023-MS-state_senate-2,general,david-parker-ms,David Parker,David L. Parker,R,,R,6169,1,1,ms_sos
+2023-MS-state_senate-2,general,pam-mckelvy-hamner,Pam McKelvy Hamner,Pam McKelvy Hamner,D,,D,4727,,,ms_sos
+2023-MS-state_senate-20,general,josh-harkins,Josh Harkins,Josh Harkins,R,,R,14672,1,1,ms_sos
+2023-MS-state_senate-21,general,bradford-blackmon,Bradford Blackmon,Bradford J. Blackmon,D,,D,15666,1,1,ms_sos
+2023-MS-state_senate-22,general,joseph-thomas-ms,Joseph Thomas,Joseph C. Thomas Sr.,D,,D,9534,1,1,ms_sos
+2023-MS-state_senate-22,general,chastity-may-magyar,Chastity May Magyar,Chastity May Magyar,R,,R,7024,,,ms_sos
+2023-MS-state_senate-23,general,briggs-hopson,Briggs Hopson,Briggs Hopson,R,,R,13990,1,1,ms_sos
+2023-MS-state_senate-24,general,david-jordan,David Jordan,David Jordan,D,,D,8930,1,1,ms_sos
+2023-MS-state_senate-24,general,marty-evans,Marty Evans,Marty Evans Jr.,R,,R,5539,,,ms_sos
+2023-MS-state_senate-24,general,curressia-brown,Curressia Brown,Curressia M. Brown,O,,O,1797,,,ms_sos
+2023-MS-state_senate-25,general,walter-michel,Walter Michel,Walter Michel,R,,R,16036,1,1,ms_sos
+2023-MS-state_senate-26,general,john-horhn,John Horhn,John Horhn,D,,D,16287,1,1,ms_sos
+2023-MS-state_senate-27,general,hillman-frazier,Hillman Frazier,Hillman Terome Frazier,D,,D,15493,,1,ms_sos
+2023-MS-state_senate-28,general,sollie-norwood,Sollie Norwood,Sollie B. Norwood,D,,D,12787,1,1,ms_sos
+2023-MS-state_senate-29,general,david-blount,David Blount,David Blount,D,,D,12786,1,1,ms_sos
+2023-MS-state_senate-29,general,michael-carson,Michael Carson,Michael Carson,R,,R,3656,,,ms_sos
+2023-MS-state_senate-3,general,kathy-chism,Kathy Chism,Kathy Leath Chism,R,,R,13786,1,1,ms_sos
+2023-MS-state_senate-30,general,dean-kirby,Dean Kirby,Dean Kirby,R,,R,10781,1,1,ms_sos
+2023-MS-state_senate-31,general,tyler-mccaughn,Tyler McCaughn,Tyler McCaughn,R,,R,12995,1,1,ms_sos
+2023-MS-state_senate-32,general,rod-hickman,Rod Hickman,Rod Hickman,D,,D,12200,,1,ms_sos
+2023-MS-state_senate-33,general,jeff-tate,Jeff Tate,Jeff Tate,R,,R,14207,1,1,ms_sos
+2023-MS-state_senate-34,general,juan-barnett,Juan Barnett,Juan R. Barnett,D,,D,14100,1,1,ms_sos
+2023-MS-state_senate-35,general,andy-berry,Andy Berry,Andy Berry,R,,R,13696,,1,ms_sos
+2023-MS-state_senate-36,general,brian-rhodes-ms,Brian Rhodes,Brian Rhodes,R,,R,15601,,1,ms_sos
+2023-MS-state_senate-37,general,albert-butler,Albert Butler,Albert Butler,D,,D,16264,1,1,ms_sos
+2023-MS-state_senate-38,general,gary-brumfield,Gary Brumfield,Gary Brumfield,D,,D,9350,,1,ms_sos
+2023-MS-state_senate-39,general,jason-barrett-ms,Jason Barrett,Jason T. Barrett,R,,R,17059,,1,ms_sos
+2023-MS-state_senate-4,general,rita-parks,Rita Parks,Rita Potts Parks,R,,R,10436,,1,ms_sos
+2023-MS-state_senate-4,general,jon-newcomb,Jon Newcomb,Jon Newcomb,O,,O,3178,,,ms_sos
+2023-MS-state_senate-40,general,angela-hill,Angela Hill,Angela Burks Hill,R,,R,9701,,1,ms_sos
+2023-MS-state_senate-40,general,thomas-lehr,Thomas Lehr,Thomas Lehr,D,,D,2304,,,ms_sos
+2023-MS-state_senate-41,general,joey-fillingane,Joey Fillingane,Joey Fillingane,R,,R,15467,1,1,ms_sos
+2023-MS-state_senate-42,general,robin-robinson,Robin Robinson,Robin Robinson,R,,R,15861,,1,ms_sos
+2023-MS-state_senate-43,general,dennis-debar,Dennis DeBar,Dennis DeBar Jr.,R,,R,12810,1,1,ms_sos
+2023-MS-state_senate-44,general,john-polk,John Polk,John A. Polk,R,,R,12594,1,1,ms_sos
+2023-MS-state_senate-45,general,chris-johnson-ms,Chris Johnson,Chris Johnson,R,,R,12349,1,1,ms_sos
+2023-MS-state_senate-46,general,philman-ladner,Philman Ladner,Philman A. Ladner,R,,R,11225,,1,ms_sos
+2023-MS-state_senate-47,general,mike-m-seymour,Mike M. Seymour,Joseph M. 'Mike' Seymour,R,,R,10679,1,1,ms_sos
+2023-MS-state_senate-47,general,tony-uram,Tony Uram,George 'Tony' Uram,O,,O,1726,,,ms_sos
+2023-MS-state_senate-48,general,mike-thompson-ms,Mike Thompson,Mike Thompson,R,,R,8206,1,1,ms_sos
+2023-MS-state_senate-48,general,matthew-adams-ms,Matthew Adams,Matthew Adams,O,,O,3335,,,ms_sos
+2023-MS-state_senate-49,general,joel-carter,Joel Carter,Joel R. Carter Jr.,R,,R,7926,1,1,ms_sos
+2023-MS-state_senate-49,general,glen-lewis,Glen Lewis,Glen A. Lewis,O,,O,3411,,,ms_sos
+2023-MS-state_senate-5,general,daniel-sparks,Daniel Sparks,Daniel H. Sparks,R,,R,14803,1,1,ms_sos
+2023-MS-state_senate-50,general,scott-delano,Scott DeLano,Scott Delano,R,,R,7615,,1,ms_sos
+2023-MS-state_senate-51,general,jeremy-england,Jeremy England,Jeremy England,R,,R,7946,1,1,ms_sos
+2023-MS-state_senate-51,general,lynn-bowker,Lynn Bowker,Lynn M. Bowker,O,,O,1446,,,ms_sos
+2023-MS-state_senate-51,general,artis-burney,Artis Burney,Artis R. Burney,O,,O,1077,,,ms_sos
+2023-MS-state_senate-52,general,brice-wiggins,Brice Wiggins,Brice Wiggins,R,,R,8874,1,1,ms_sos
+2023-MS-state_senate-6,general,chad-mcmahan,Chad McMahan,Chad McMahan,R,,R,13806,1,1,ms_sos
+2023-MS-state_senate-7,general,hob-bryan,Hob Bryan,Hob Bryan,D,,D,8860,1,1,ms_sos
+2023-MS-state_senate-7,general,robert-mitchell-ms,Robert Mitchell,Robert A. Mitchell,R,,R,6997,,,ms_sos
+2023-MS-state_senate-7,general,lesley-smith-ms,Lesley Smith,Lesley Smith,O,,O,284,,,ms_sos
+2023-MS-state_senate-8,general,ben-suber,Ben Suber,Benjamin A. Suber,R,,R,15753,1,1,ms_sos
+2023-MS-state_senate-9,general,nicole-boyd,Nicole Boyd,Nicole Akins Boyd,R,,R,12634,,1,ms_sos
+2023-MS-treasurer,general,addie-lee-green,Addie Lee Green,Addie Lee Green,D,,D,337008,,,openelections
+2023-MS-treasurer,general,david-mcrae,David McRae,David McRae,R,,R,472705,,1,openelections
+2023-NH-state_house-GR16-special,general,david-fracht,David Fracht,David Fracht,D,,D,495,,1,ballotpedia
+2023-NH-state_house-GR16-special,general,john-keane,John Keane,John Keane,R,,R,194,,,ballotpedia
+2023-NH-state_house-HI3-special,general,marc-plamondon,Marc Plamondon,Marc Plamondon,D,,D,151,,1,ballotpedia
+2023-NH-state_house-HI3-special,general,david-narkunas,David Narkunas,David Narkunas,R,,R,60,,,ballotpedia
+2023-NH-state_house-HI3-special-2,general,paige-beauchemin,Paige Beauchemin,Paige Beauchemin,D,,D,409,,1,ballotpedia
+2023-NH-state_house-HI3-special-2,general,david-narkunas,David Narkunas,David Narkunas,R,,R,265,,,ballotpedia
+2023-NH-state_house-RO1-special,general,hal-rafter,Hal Rafter,Hal Rafter,D,,D,1571,,1,ballotpedia
+2023-NH-state_house-RO1-special,general,jim-guzofski,Jim Guzofski,James Guzofski,R,,R,1240,,,ballotpedia
+2023-NH-state_house-ST8-special,general,chuck-grassie,Chuck Grassie,Chuck Grassie,D,,D,568,,1,ballotpedia
+2023-NH-state_house-ST8-special,general,david-walker-nh,David Walker,David Walker,R,,R,451,,,ballotpedia
+2023-NJ-state_house-1,general,erik-simonsen,Erik Simonsen,Erik Simonsen,R,,R,27976,1,1,nj_doe
+2023-NJ-state_house-1,general,antwan-mcclellan,Antwan McClellan,Antwan McClellan,R,,R,27603,1,1,nj_doe
+2023-NJ-state_house-1,general,damita-white-morris,Damita White-Morris,Damita White-Morris,D,,D,16257,,,nj_doe
+2023-NJ-state_house-1,general,eddie-bonner,Eddie Bonner,Eddie L. Bonner,D,,D,16228,,,nj_doe
+2023-NJ-state_house-10,general,greg-mcguckin,Greg McGuckin,Gregory P. McGuckin,R,,R,34805,1,1,nj_doe
+2023-NJ-state_house-10,general,paul-kanitra,Paul Kanitra,Paul Kanitra,R,,R,34098,,1,nj_doe
+2023-NJ-state_house-10,general,emma-mammano,Emma Mammano,Emma Mammano,D,,D,18529,,,nj_doe
+2023-NJ-state_house-10,general,john-lamacchia,John LaMacchia,John LaMacchia,D,,D,17958,,,nj_doe
+2023-NJ-state_house-11,general,margie-donlon,Margie Donlon,Margie Donlon,D,,D,32005,,1,nj_doe
+2023-NJ-state_house-11,general,luanne-peterpaul,Luanne Peterpaul,Luanne Peterpaul,D,,D,31636,,1,nj_doe
+2023-NJ-state_house-11,general,marilyn-piperno,Marilyn Piperno,Marilyn Piperno,R,,R,24230,1,,nj_doe
+2023-NJ-state_house-11,general,kimberly-eulner,Kimberly Eulner,Kimberly Eulner,R,,R,24025,1,,nj_doe
+2023-NJ-state_house-12,general,rob-clifton-nj,Rob Clifton,Robert D. Clifton,R,,R,28200,1,1,nj_doe
+2023-NJ-state_house-12,general,alex-sauickie,Alex Sauickie,Alex Sauickie,R,,R,27061,1,1,nj_doe
+2023-NJ-state_house-12,general,paul-sarti,Paul Sarti,Paul Sarti,D,,D,16767,,,nj_doe
+2023-NJ-state_house-12,general,raya-arbiol,Raya Arbiol,Raya Arbiol,D,,D,16164,,,nj_doe
+2023-NJ-state_house-13,general,vicky-flynn,Vicky Flynn,Vicky Flynn,R,,R,30744,1,1,nj_doe
+2023-NJ-state_house-13,general,gerard-scharfenberger,Gerard Scharfenberger,Gerard P. Scharfenberger,R,,R,30474,1,1,nj_doe
+2023-NJ-state_house-13,general,danielle-mastropiero,Danielle Mastropiero,Danielle Mastropiero,D,,D,22440,,,nj_doe
+2023-NJ-state_house-13,general,paul-eschelbach,Paul Eschelbach,Paul Eschelbach,D,,D,21655,,,nj_doe
+2023-NJ-state_house-13,general,john-morrison-nj,John Morrison,John Morrison,O,,O,1241,,,nj_doe
+2023-NJ-state_house-14,general,wayne-deangelo,Wayne DeAngelo,Wayne P. DeAngelo,D,,D,32843,1,1,nj_doe
+2023-NJ-state_house-14,general,tennille-mccoy,Tennille McCoy,Tennille McCoy,D,,D,31181,,1,nj_doe
+2023-NJ-state_house-14,general,adam-elias,Adam Elias,Adam Elias,R,,R,22223,,,nj_doe
+2023-NJ-state_house-14,general,skye-gilmartin,Skye Gilmartin,Skye Gilmartin,R,,R,22174,,,nj_doe
+2023-NJ-state_house-15,general,anthony-verrelli,Anthony Verrelli,Anthony S. Verrelli,D,,D,27669,1,1,nj_doe
+2023-NJ-state_house-15,general,verlina-reynolds-jackson,Verlina Reynolds-Jackson,Verlina Reynolds-Jackson,D,,D,27322,1,1,nj_doe
+2023-NJ-state_house-15,general,michel-hurtado,Michel Hurtado,Michel F. Hurtado,R,,R,10371,,,nj_doe
+2023-NJ-state_house-16,general,roy-freiman,Roy Freiman,Roy Freiman,D,,D,34188,1,1,nj_doe
+2023-NJ-state_house-16,general,mitchelle-drulis,Mitchelle Drulis,Mitchelle Drulis,D,,D,33642,,1,nj_doe
+2023-NJ-state_house-16,general,grace-zhang,Grace Zhang,Grace Zhang,R,,R,26558,,,nj_doe
+2023-NJ-state_house-16,general,ross-traphagen,Ross Traphagen,Ross Traphagen,R,,R,26293,,,nj_doe
+2023-NJ-state_house-17,general,kevin-egan,Kevin Egan,Kevin Egan,D,,D,20159,,1,nj_doe
+2023-NJ-state_house-17,general,joe-danielsen,Joe Danielsen,Joseph Danielsen,D,,D,20064,1,1,nj_doe
+2023-NJ-state_house-17,general,susan-hucko,Susan Hucko,Susan Hucko,R,,R,7771,,,nj_doe
+2023-NJ-state_house-17,general,dhimant-patel,Dhimant Patel,Dhimant G. Patel,R,,R,7473,,,nj_doe
+2023-NJ-state_house-18,general,robert-karabinchak,Robert Karabinchak,Robert Karabinchak,D,,D,23362,1,1,nj_doe
+2023-NJ-state_house-18,general,sterley-stanley,Sterley Stanley,Sterley Stanley,D,,D,23236,1,1,nj_doe
+2023-NJ-state_house-18,general,teresa-hutchison,Teresa Hutchison,Teresa Hutchison,R,,R,13861,,,nj_doe
+2023-NJ-state_house-18,general,joseph-wolak,Joseph Wolak,Joseph Wolak,R,,R,13619,,,nj_doe
+2023-NJ-state_house-19,general,craig-coughlin,Craig Coughlin,Craig J. Coughlin,D,,D,18808,1,1,nj_doe
+2023-NJ-state_house-19,general,yvonne-lopez,Yvonne Lopez,Yvonne Lopez,D,,D,18254,1,1,nj_doe
+2023-NJ-state_house-19,general,marilyn-colon,Marilyn Colon,Marilyn Colon,R,,R,11496,,,nj_doe
+2023-NJ-state_house-19,general,sam-raval,Sam Raval,Sam Raval,R,,R,10740,,,nj_doe
+2023-NJ-state_house-19,general,david-diez,David Diez,David Diez,O,,O,619,,,nj_doe
+2023-NJ-state_house-2,general,don-guardian,Don Guardian,Don Guardian,R,,R,26675,1,1,nj_doe
+2023-NJ-state_house-2,general,claire-swift,Claire Swift,Claire Swift,R,,R,25460,1,1,nj_doe
+2023-NJ-state_house-2,general,lisa-bender,Lisa Bender,"Elizabeth ""Lisa"" Bender",D,,D,20547,,,nj_doe
+2023-NJ-state_house-2,general,alphonso-harrell,Alphonso Harrell,Alphonso Harrell,D,,D,19835,,,nj_doe
+2023-NJ-state_house-20,general,annette-quijano,Annette Quijano,Annette Quijano,D,,D,12280,1,1,nj_doe
+2023-NJ-state_house-20,general,reginald-atkins,Reginald Atkins,Reginald Atkins,D,,D,12104,1,1,nj_doe
+2023-NJ-state_house-20,general,ramon-hernandez,Ramon Hernandez,Ramon Hernandez,R,,R,4380,,,nj_doe
+2023-NJ-state_house-21,general,nancy-munoz,Nancy Muñoz,Nancy Muñoz,R,,R,33146,1,1,nj_doe
+2023-NJ-state_house-21,general,michele-matsikoudis,Michele Matsikoudis,Michele Matsikoudis,R,,R,32607,1,1,nj_doe
+2023-NJ-state_house-21,general,elizabeth-graner,Elizabeth Graner,Elizabeth A. Graner,D,,D,30643,,,nj_doe
+2023-NJ-state_house-21,general,chris-weber,Chris Weber,Chris Weber,D,,D,30615,,,nj_doe
+2023-NJ-state_house-22,general,linda-carter,Linda Carter,Linda Carter,D,,D,23710,1,1,nj_doe
+2023-NJ-state_house-22,general,jim-kennedy-nj,Jim Kennedy,James Kennedy,D,,D,23123,1,1,nj_doe
+2023-NJ-state_house-22,general,lisa-fabrizio,Lisa Fabrizio,Lisa Fabrizio,R,,R,12272,,,nj_doe
+2023-NJ-state_house-22,general,patricia-quattrocchi,Patricia Quattrocchi,Patricia Quattrocchi,R,,R,12087,,,nj_doe
+2023-NJ-state_house-23,general,john-dimaio,John DiMaio,John DiMaio,R,,R,31122,1,1,nj_doe
+2023-NJ-state_house-23,general,erik-peterson,Erik Peterson,Erik Peterson,R,,R,30366,1,1,nj_doe
+2023-NJ-state_house-23,general,tyler-powell,Tyler Powell,Tyler Powell,D,,D,22118,,,nj_doe
+2023-NJ-state_house-23,general,guy-citron,Guy Citron,Guy Citron,D,,D,21981,,,nj_doe
+2023-NJ-state_house-24,general,dawn-fantasia,Dawn Fantasia,Dawn Fantasia,R,,R,31994,,1,nj_doe
+2023-NJ-state_house-24,general,mike-inganamort,Mike Inganamort,Mike Inganamort,R,,R,31174,,1,nj_doe
+2023-NJ-state_house-24,general,alicia-sharm,Alicia Sharm,Alicia Sharm,D,,D,18722,,,nj_doe
+2023-NJ-state_house-24,general,veronica-fernandez,Veronica Fernandez,Veronica Fernandez,O,,O,7184,,,nj_doe
+2023-NJ-state_house-25,general,aura-dunn,Aura Dunn,Aura K. Dunn,R,,R,26717,1,1,nj_doe
+2023-NJ-state_house-25,general,christian-barranco,Christian Barranco,Christian E. Barranco,R,,R,25988,1,1,nj_doe
+2023-NJ-state_house-25,general,jonathan-torres,Jonathan Torres,Jonathan Torres,D,,D,24420,,,nj_doe
+2023-NJ-state_house-25,general,diane-salvatore,Diane Salvatore,Diane Salvatore,D,,D,24055,,,nj_doe
+2023-NJ-state_house-26,general,jay-webber,Jay Webber,Jay Webber,R,,R,28146,1,1,nj_doe
+2023-NJ-state_house-26,general,brian-bergen,Brian Bergen,Brian Bergen,R,,R,27831,1,1,nj_doe
+2023-NJ-state_house-26,general,john-van-achen,John Van Achen,John Van Achen,D,,D,21263,,,nj_doe
+2023-NJ-state_house-26,general,walter-mielarczyk,Walter Mielarczyk,Walter Mielarczyk,D,,D,20962,,,nj_doe
+2023-NJ-state_house-27,general,rosaura-bagolie,Rosaura Bagolie,Rosaura Bagolie,D,,D,27303,,1,nj_doe
+2023-NJ-state_house-27,general,alixon-collazos-gill,Alixon Collazos-Gill,Alixon Collazos-Gill,D,,D,27245,,1,nj_doe
+2023-NJ-state_house-27,general,irene-devita,Irene Devita,Irene DeVita,R,,R,11916,,,nj_doe
+2023-NJ-state_house-27,general,michael-mecca,Michael Mecca,Michael Mecca Jr.,R,,R,11732,,,nj_doe
+2023-NJ-state_house-28,general,cleopatra-tucker,Cleopatra Tucker,Cleopatra G. Tucker,D,,D,19094,1,1,nj_doe
+2023-NJ-state_house-28,general,garnet-hall,Garnet Hall,Garnet Hall,D,,D,18637,,1,nj_doe
+2023-NJ-state_house-28,general,joy-freeman,Joy Freeman,Joy Freeman,R,,R,1902,,,nj_doe
+2023-NJ-state_house-28,general,willie-jetti,Willie Jetti,Willie S. Jetti,R,,R,1600,,,nj_doe
+2023-NJ-state_house-29,general,eliana-pintor-marin,Eliana Pintor Marin,Eliana Pintor Marin,D,,D,7488,1,1,nj_doe
+2023-NJ-state_house-29,general,shanique-speight,Shanique Speight,Shanique Speight,D,,D,7409,1,1,nj_doe
+2023-NJ-state_house-29,general,orlando-mendez,Orlando Mendez,Orlando Mendez,R,,R,1419,,,nj_doe
+2023-NJ-state_house-29,general,noble-milton,Noble Milton,Noble Milton,R,,R,1308,,,nj_doe
+2023-NJ-state_house-3,general,heather-simmons,Heather Simmons,Heather Simmons,D,,D,30861,,1,nj_doe
+2023-NJ-state_house-3,general,dave-bailey,Dave Bailey,Dave Bailey Jr.,D,,D,30737,,1,nj_doe
+2023-NJ-state_house-3,general,bethanne-mccarthy-patrick,Bethanne McCarthy Patrick,Bethanne McCarthy Patrick,R,,R,29522,1,,nj_doe
+2023-NJ-state_house-3,general,tom-tedesco,Tom Tedesco,Tom Tedesco,R,,R,29480,,,nj_doe
+2023-NJ-state_house-30,general,sean-kean,Sean Kean,Sean T. Kean,R,,R,37450,1,1,nj_doe
+2023-NJ-state_house-30,general,avi-schnall,Avi Schnall,Avi Schnall,D,,D,29482,,1,nj_doe
+2023-NJ-state_house-30,general,edward-thomson,Edward Thomson,Edward H. Thomson,R,,R,18076,1,,nj_doe
+2023-NJ-state_house-30,general,salvatore-frascino,Salvatore Frascino,Salvatore Frascino,D,,D,8868,,,nj_doe
+2023-NJ-state_house-31,general,barbara-mccann-stamato,Barbara McCann Stamato,Barbara McCann Stamato,D,,D,13003,,1,nj_doe
+2023-NJ-state_house-31,general,will-sampson,Will Sampson,William Sampson,D,,D,12883,1,1,nj_doe
+2023-NJ-state_house-31,general,sydney-ferreira,Sydney Ferreira,Sydney J. Ferreira,R,,R,4237,,,nj_doe
+2023-NJ-state_house-31,general,angelique-diaz,Angelique Diaz,Angelique M. Diaz,R,,R,4153,,,nj_doe
+2023-NJ-state_house-31,general,mary-jane-desmond,Mary Jane Desmond,Mary Jane Desmond,O,,O,1724,,,nj_doe
+2023-NJ-state_house-31,general,noemi-velazquez,Noemi Velazquez,Noemi Velazquez,O,,O,1443,,,nj_doe
+2023-NJ-state_house-32,general,jessica-ramirez,Jessica Ramirez,Jessica Ramirez,D,,D,15197,,1,nj_doe
+2023-NJ-state_house-32,general,john-allen-nj,John Allen,John Allen,D,,D,14391,,1,nj_doe
+2023-NJ-state_house-32,general,robert-ramos,Robert Ramos,Robert Ramos,R,,R,3665,,,nj_doe
+2023-NJ-state_house-33,general,gabe-rodriguez,Gabe Rodriguez,Gabe Rodriguez,D,,D,25384,,1,nj_doe
+2023-NJ-state_house-33,general,julio-marenco,Julio Marenco,Julio Marenco,D,,D,24956,,1,nj_doe
+2023-NJ-state_house-33,general,lea-sherman,Lea Sherman,Lea Sherman,O,,O,1121,,,nj_doe
+2023-NJ-state_house-34,general,mike-venezia,Mike Venezia,Michael Venezia,D,,D,18400,,1,nj_doe
+2023-NJ-state_house-34,general,carmen-morales,Carmen Morales,Carmen Morales,D,,D,18173,,1,nj_doe
+2023-NJ-state_house-34,general,james-mcguire,James McGuire,James McGuire,R,,R,5597,,,nj_doe
+2023-NJ-state_house-34,general,clenard-childress,Clenard Childress,Clenard H. Childress Jr.,R,,R,5241,,,nj_doe
+2023-NJ-state_house-35,general,benjie-wimberly,Benjie Wimberly,Benjie E. Wimberly,D,,D,12320,1,1,nj_doe
+2023-NJ-state_house-35,general,shavonda-sumter,Shavonda Sumter,Shavonda Sumter,D,,D,12214,1,1,nj_doe
+2023-NJ-state_house-36,general,clinton-calabrese,Clinton Calabrese,Clinton Calabrese,D,,D,18228,1,1,nj_doe
+2023-NJ-state_house-36,general,gary-schaer,Gary Schaer,Gary S. Schaer,D,,D,18072,1,1,nj_doe
+2023-NJ-state_house-36,general,craig-auriemma,Craig Auriemma,Craig Auriemma,R,,R,11761,,,nj_doe
+2023-NJ-state_house-36,general,joseph-viso,Joseph Viso,Joseph Viso Jr.,R,,R,11546,,,nj_doe
+2023-NJ-state_house-37,general,ellen-park,Ellen Park,Ellen J. Park,D,,D,26942,1,1,nj_doe
+2023-NJ-state_house-37,general,shama-haider,Shama Haider,Shama A. Haider,D,,D,25943,1,1,nj_doe
+2023-NJ-state_house-37,general,robert-bedoya,Robert Bedoya,Robert Bedoya,R,,R,10673,,,nj_doe
+2023-NJ-state_house-37,general,katherine-lebovics,Katherine Lebovics,Katherine Lebovics,R,,R,10526,,,nj_doe
+2023-NJ-state_house-38,general,lisa-swain,Lisa Swain,Lisa Swain,D,,D,27717,1,1,nj_doe
+2023-NJ-state_house-38,general,chris-tully,Chris Tully,Chris Tully,D,,D,27304,1,1,nj_doe
+2023-NJ-state_house-38,general,gail-horton,Gail Horton,Gail Horton,R,,R,21517,,,nj_doe
+2023-NJ-state_house-38,general,barry-wilkes,Barry Wilkes,Barry Wilkes,R,,R,21490,,,nj_doe
+2023-NJ-state_house-39,general,bob-auth,Bob Auth,Robert Auth,R,,R,33061,1,1,nj_doe
+2023-NJ-state_house-39,general,john-azzariti,John Azzariti,John V. Azzariti,R,,R,32340,,1,nj_doe
+2023-NJ-state_house-39,general,john-vitale,John Vitale,John Vitale,D,,D,29046,,,nj_doe
+2023-NJ-state_house-39,general,damon-englese,Damon Englese,Damon Englese,D,,D,28183,,,nj_doe
+2023-NJ-state_house-4,general,dan-hutchison,Dan Hutchison,Dan Hutchison,D,,D,30116,,1,nj_doe
+2023-NJ-state_house-4,general,cody-miller,Cody Miller,Cody D. Miller,D,,D,29770,,1,nj_doe
+2023-NJ-state_house-4,general,amanda-esposito,Amanda Esposito,Amanda Esposito,R,,R,26653,,,nj_doe
+2023-NJ-state_house-4,general,matthew-walker,Matthew Walker,Matthew P. Walker,R,,R,25881,,,nj_doe
+2023-NJ-state_house-4,general,maureen-dukes-penrose,Maureen Dukes Penrose,Maureen Dukes Penrose,O,,O,1145,,,nj_doe
+2023-NJ-state_house-40,general,chris-dephillips,Chris DePhillips,Christopher P. DePhillips,R,,R,28601,1,1,nj_doe
+2023-NJ-state_house-40,general,al-barlas,Al Barlas,Al Barlas,R,,R,27638,,1,nj_doe
+2023-NJ-state_house-40,general,jennifer-marrinan,Jennifer Marrinan,Jennifer Marrinan,D,,D,23202,,,nj_doe
+2023-NJ-state_house-40,general,giovanna-irizarry,Giovanna Irizarry,Giovanna Irizarry,D,,D,22952,,,nj_doe
+2023-NJ-state_house-5,general,bill-spearman,Bill Spearman,William W. Spearman,D,,D,25994,1,1,nj_doe
+2023-NJ-state_house-5,general,bill-moen,Bill Moen,William F. Moen Jr.,D,,D,25757,1,1,nj_doe
+2023-NJ-state_house-5,general,joe-miller-nj,Joe Miller,Joe Miller,R,,R,11386,,,nj_doe
+2023-NJ-state_house-5,general,yalinda-pagan,Yalinda Pagan,Yalinda Pagan,R,,R,11048,,,nj_doe
+2023-NJ-state_house-6,general,lou-greenwald,Lou Greenwald,Louis D. Greenwald,D,,D,34717,1,1,nj_doe
+2023-NJ-state_house-6,general,pamela-lampitt,Pamela Lampitt,Pamela R. Lampitt,D,,D,34185,1,1,nj_doe
+2023-NJ-state_house-6,general,danielle-barry,Danielle Barry,Danielle M. Barry,R,,R,15067,,,nj_doe
+2023-NJ-state_house-6,general,brian-mcrory,Brian McRory,Brian McRory,R,,R,14945,,,nj_doe
+2023-NJ-state_house-7,general,herb-conaway,Herb Conaway,Herbert C. Conaway Jr.,D,,D,32608,1,1,nj_doe
+2023-NJ-state_house-7,general,carol-murphy,Carol Murphy,Carol Murphy,D,,D,31936,1,1,nj_doe
+2023-NJ-state_house-7,general,doug-dillon,Doug Dillon,Douglas Dillon,R,,R,16368,,,nj_doe
+2023-NJ-state_house-7,general,eileen-bleistine,Eileen Bleistine,Eileen Bleistine,R,,R,16350,,,nj_doe
+2023-NJ-state_house-8,general,michael-torrissi,Michael Torrissi,Michael Torrissi Jr.,R,,R,27881,1,1,nj_doe
+2023-NJ-state_house-8,general,andrea-katz,Andrea Katz,Andrea Katz,D,,D,27636,,1,nj_doe
+2023-NJ-state_house-8,general,anthony-angelozzi,Anthony Angelozzi,Anthony Angelozzi,D,,D,27438,,,nj_doe
+2023-NJ-state_house-8,general,brandon-umba,Brandon Umba,Brandon Umba,R,,R,27384,1,,nj_doe
+2023-NJ-state_house-9,general,brian-rumpf,Brian Rumpf,Brian E. Rumpf,R,,R,37559,1,1,nj_doe
+2023-NJ-state_house-9,general,greg-myhre,Greg Myhre,Greg Myhre,R,,R,36342,,1,nj_doe
+2023-NJ-state_house-9,general,sarah-collins,Sarah Collins,Sarah Collins,D,,D,18374,,,nj_doe
+2023-NJ-state_house-9,general,joseph-atura,Joseph Atura,Joseph Atura,D,,D,17205,,,nj_doe
+2023-NJ-state_house-9,general,barry-bendar,Barry Bendar,Barry Bendar,O,,O,979,,,nj_doe
+2023-NJ-state_senate-1,general,mike-testa,Mike Testa,Michael Testa,R,,R,29186,1,1,wikipedia
+2023-NJ-state_senate-1,general,charles-laspata,Charles LaSpata,Charles R. LaSpata,D,,D,15972,,,wikipedia
+2023-NJ-state_senate-10,general,jim-holzapfel,Jim Holzapfel,Jim Holzapfel,R,,R,35788,1,1,wikipedia
+2023-NJ-state_senate-10,general,jeff-horn,Jeff Horn,Jeff J. Horn,D,,D,17981,,,wikipedia
+2023-NJ-state_senate-11,general,vin-gopal,Vin Gopal,Vin Gopal,D,,D,34350,1,1,wikipedia
+2023-NJ-state_senate-11,general,steve-dnistrian,Steve Dnistrian,Steve Dnistrian,R,,R,22172,,,wikipedia
+2023-NJ-state_senate-11,general,karen-zaletel,Karen Zaletel,Karen Zaletel,O,,O,439,,,wikipedia
+2023-NJ-state_senate-12,general,owen-henry,Owen Henry,Owen Henry,R,,R,28038,,1,wikipedia
+2023-NJ-state_senate-12,general,brandon-rose,Brandon Rose,Brandon A. Rose,D,,D,16265,,,wikipedia
+2023-NJ-state_senate-12,general,nina-jochnowitz,Nina Jochnowitz,Nina Jochnowitz,O,,O,806,,,wikipedia
+2023-NJ-state_senate-13,general,declan-o-scanlon,Declan O'Scanlon,Declan O'Scanlon,R,,R,31750,1,1,wikipedia
+2023-NJ-state_senate-13,general,lucille-lo-sapio,Lucille Lo Sapio,Lucille Lo Sapio,D,,D,22236,,,wikipedia
+2023-NJ-state_senate-14,general,linda-greenstein,Linda Greenstein,Linda R. Greenstein,D,,D,33020,1,1,wikipedia
+2023-NJ-state_senate-14,general,pat-johnson,Pat Johnson,"Patricia ""Pat"" Johnson",R,,R,22225,,,wikipedia
+2023-NJ-state_senate-15,general,shirley-turner,Shirley Turner,Shirley K. Turner,D,,D,27760,1,1,wikipedia
+2023-NJ-state_senate-15,general,roger-locandro,Roger Locandro,Roger R. Locandro,R,,R,10173,,,wikipedia
+2023-NJ-state_senate-16,general,andrew-zwicker,Andrew Zwicker,Andrew Zwicker,D,,D,34693,1,1,wikipedia
+2023-NJ-state_senate-16,general,michael-pappas,Michael Pappas,Michael Pappas,R,,R,25839,,,wikipedia
+2023-NJ-state_senate-16,general,richard-byrne,Richard Byrne,Richard J. Byrne,O,,O,922,,,wikipedia
+2023-NJ-state_senate-17,general,bob-smith-nj,Bob Smith,Bob Smith,D,,D,20643,1,1,wikipedia
+2023-NJ-state_senate-17,general,william-mikita,William Mikita,William P. Mikita Jr.,R,,R,7718,,,wikipedia
+2023-NJ-state_senate-18,general,patrick-diegnan,Patrick Diegnan,Patrick J. Diegnan Jr.,D,,D,24294,1,1,wikipedia
+2023-NJ-state_senate-18,general,neal-shah,Neal Shah,Neal Shah,R,,R,13661,,,wikipedia
+2023-NJ-state_senate-19,general,joe-vitale,Joe Vitale,Joseph F. Vitale,D,,D,19571,1,1,wikipedia
+2023-NJ-state_senate-19,general,maria-garcia,Maria Garcia,Maria Garcia,R,,R,11392,,,wikipedia
+2023-NJ-state_senate-2,general,vince-polistina,Vince Polistina,Vince Polistina,R,,R,24516,1,1,wikipedia
+2023-NJ-state_senate-2,general,caren-fitzpatrick,Caren Fitzpatrick,Caren Fitzpatrick,D,,D,21045,,,wikipedia
+2023-NJ-state_senate-2,general,shawn-peck,Shawn Peck,Shawn Peck,O,,O,1415,,,wikipedia
+2023-NJ-state_senate-20,general,joe-cryan,Joe Cryan,Joseph Cryan,D,,D,12473,1,1,wikipedia
+2023-NJ-state_senate-20,general,carmen-bucco,Carmen Bucco,Carmen Bucco,R,,R,4224,,,wikipedia
+2023-NJ-state_senate-21,general,jon-bramnick,Jon Bramnick,Jon Bramnick,R,,R,34435,1,1,wikipedia
+2023-NJ-state_senate-21,general,matt-marino,Matt Marino,Matt Marino,D,,D,29948,,,wikipedia
+2023-NJ-state_senate-22,general,nick-scutari,Nick Scutari,Nicholas P. Scutari,D,,D,23876,1,1,wikipedia
+2023-NJ-state_senate-22,general,william-michelson,William Michelson,William H. Michelson,R,,R,12189,,,wikipedia
+2023-NJ-state_senate-23,general,doug-steinhardt,Doug Steinhardt,Douglas Steinhardt,R,,R,31066,1,1,wikipedia
+2023-NJ-state_senate-23,general,denise-king,Denise King,Denise King,D,,D,22790,,,wikipedia
+2023-NJ-state_senate-24,general,parker-space,Parker Space,Parker Space,R,,R,33604,,1,wikipedia
+2023-NJ-state_senate-24,general,edmund-khanoo,Edmund Khanoo,Edmund Khanoo,D,,D,18821,,,wikipedia
+2023-NJ-state_senate-25,general,tony-bucco,Tony Bucco,Anthony M. Bucco,R,,R,27250,1,1,wikipedia
+2023-NJ-state_senate-25,general,christine-clarke,Christine Clarke,Christine Clarke,D,,D,24491,,,wikipedia
+2023-NJ-state_senate-26,general,joe-pennacchio,Joe Pennacchio,Joseph Pennacchio,R,,R,28313,1,1,wikipedia
+2023-NJ-state_senate-26,general,joan-waks,Joan Waks,Joan Waks,D,,D,21571,,,wikipedia
+2023-NJ-state_senate-27,general,john-mckeon,John McKeon,John F. McKeon,D,,D,28499,,1,wikipedia
+2023-NJ-state_senate-27,general,michael-byrne,Michael Byrne,Michael D. Byrne,R,,R,11566,,,wikipedia
+2023-NJ-state_senate-28,general,renee-burgess,Renee Burgess,Renee C. Burgess,D,,D,19638,1,1,wikipedia
+2023-NJ-state_senate-29,general,teresa-ruiz-nj,Teresa Ruiz,M. Teresa Ruiz,D,,D,7766,1,1,wikipedia
+2023-NJ-state_senate-29,general,maritza-mathews,Maritza Mathews,Maritza Mathews,R,,R,1351,,,wikipedia
+2023-NJ-state_senate-29,general,pablo-olivera,Pablo Olivera,Pablo Olivera,O,,O,181,,,wikipedia
+2023-NJ-state_senate-3,general,john-burzichelli,John Burzichelli,John J. Burzichelli,D,,D,32382,,1,wikipedia
+2023-NJ-state_senate-3,general,edward-durr,Edward Durr,Edward Durr,R,,R,28018,1,,wikipedia
+2023-NJ-state_senate-30,general,bob-singer,Bob Singer,Robert W. Singer,R,,R,37998,1,1,wikipedia
+2023-NJ-state_senate-30,general,stephen-dobbins,Stephen Dobbins,Stephen Dobbins,D,,D,9123,,,wikipedia
+2023-NJ-state_senate-31,general,angela-mcknight,Angela McKnight,Angela V. McKnight,D,,D,14421,,1,wikipedia
+2023-NJ-state_senate-31,general,luis-soto,Luis Soto,Luis Soto,R,,R,4593,,,wikipedia
+2023-NJ-state_senate-32,general,raj-mukherji,Raj Mukherji,Raj Mukherji,D,,D,15175,,1,wikipedia
+2023-NJ-state_senate-32,general,ilyas-mohammed,Ilyas Mohammed,Ilyas Mohammed,R,,R,3083,,,wikipedia
+2023-NJ-state_senate-33,general,brian-stack,Brian Stack,Brian P. Stack,D,,D,27262,,1,wikipedia
+2023-NJ-state_senate-33,general,joanne-kuniansky,Joanne Kuniansky,Joanne Kuniansky,O,,O,821,,,wikipedia
+2023-NJ-state_senate-34,general,britnee-timberlake,Britnee Timberlake,Britnee N. Timberlake,D,,D,18677,,1,wikipedia
+2023-NJ-state_senate-34,general,joseph-belnome,Joseph Belnome,Joseph Belnome,R,,R,5875,,,wikipedia
+2023-NJ-state_senate-35,general,nelida-pou,Nelida Pou,Nelida Pou,D,,D,11950,1,1,wikipedia
+2023-NJ-state_senate-35,general,christopher-faustino,Christopher Faustino,Christopher Faustino,R,,R,5365,,,wikipedia
+2023-NJ-state_senate-36,general,paul-sarlo,Paul Sarlo,Paul A. Sarlo,D,,D,18885,1,1,wikipedia
+2023-NJ-state_senate-36,general,chris-auriemma,Chris Auriemma,Chris Auriemma,R,,R,11744,,,wikipedia
+2023-NJ-state_senate-37,general,gordon-johnson,Gordon Johnson,Gordon M. Johnson,D,,D,27466,1,1,wikipedia
+2023-NJ-state_senate-37,general,dierdre-paul,Dierdre Paul,Dierdre G. Paul,R,,R,10610,,,wikipedia
+2023-NJ-state_senate-38,general,joe-lagana,Joe Lagana,Joseph A. Lagana,D,,D,28447,1,1,wikipedia
+2023-NJ-state_senate-38,general,micheline-attieh,Micheline Attieh,Micheline B. Attieh,R,,R,21361,,,wikipedia
+2023-NJ-state_senate-39,general,holly-schepisi,Holly Schepisi,Holly Schepisi,R,,R,34448,1,1,wikipedia
+2023-NJ-state_senate-39,general,jodi-murphy,Jodi Murphy,Jodi A. Murphy,D,,D,28264,,,wikipedia
+2023-NJ-state_senate-4,general,paul-moriarty-nj,Paul Moriarty,Paul D. Moriarty,D,,D,30728,,1,wikipedia
+2023-NJ-state_senate-4,general,christopher-del-borrello,Christopher Del Borrello,Christopher W. Del Borrello,R,,R,25010,,,wikipedia
+2023-NJ-state_senate-4,general,giuseppe-costanzo,Giuseppe Costanzo,Giuseppe Costanzo,O,,O,1712,,,wikipedia
+2023-NJ-state_senate-40,general,kristin-corrado,Kristin Corrado,Kristin M. Corrado,R,,R,29349,1,1,wikipedia
+2023-NJ-state_senate-40,general,jennifer-ehrentraut,Jennifer Ehrentraut,Jennifer Ehrentraut,D,,D,22821,,,wikipedia
+2023-NJ-state_senate-5,general,nilsa-cruz-perez,Nilsa Cruz-Perez,Nilsa Cruz-Perez,D,,D,25799,1,1,wikipedia
+2023-NJ-state_senate-5,general,clyde-cook,Clyde Cook,Clyde E. Cook,R,,R,11245,,,wikipedia
+2023-NJ-state_senate-5,general,mohammad-kabir,Mohammad Kabir,Mohammad Kabir,O,,O,530,,,wikipedia
+2023-NJ-state_senate-6,general,jim-beach,Jim Beach,James Beach,D,,D,34911,1,1,wikipedia
+2023-NJ-state_senate-6,general,mark-doogan,Mark Doogan,Mark Doogan,R,,R,14947,,,wikipedia
+2023-NJ-state_senate-7,general,troy-singleton,Troy Singleton,Troy Singleton,D,,D,33711,1,1,wikipedia
+2023-NJ-state_senate-7,general,james-fazzone,James Fazzone,James A. Fazzone,R,,R,16060,,,wikipedia
+2023-NJ-state_senate-8,general,latham-tiver,Latham Tiver,Latham Tiver,R,,R,28394,,1,wikipedia
+2023-NJ-state_senate-8,general,gaye-burton,Gaye Burton,Gaye Burton,D,,D,27236,,,wikipedia
+2023-NJ-state_senate-9,general,carmen-amato,Carmen Amato,Carmen F. Amato Jr.,R,,R,38124,,1,wikipedia
+2023-NJ-state_senate-9,general,gabriel-franco,Gabriel Franco,Gabriel Franco,D,,D,17986,,,wikipedia
+2023-NY-state_house-27-special,general,sam-berger,Sam Berger,Sam Berger,D,,D,2555,,1,ballotpedia
+2023-NY-state_house-27-special,general,david-hirsch,David Hirsch,David Hirsch,R,,R,2057,,,ballotpedia
+2023-NY-state_house-27-special,general,,Other candidates,,O,,O,12,,,ballotpedia
+2023-OK-state_senate-32-special,general,dusty-deevers,Dusty Deevers,Dusty Deevers,R,,R,3105,,1,ballotpedia
+2023-OK-state_senate-32-special,general,larry-bush,Larry Bush,Larry Bush,D,,D,2491,,,ballotpedia
+2023-PA-state_house-108-special,general,michael-stender,Michael Stender,Michael Stender,R,,R,6600,,1,ballotpedia
+2023-PA-state_house-108-special,general,trevor-finn,Trevor Finn,Trevor Finn,D,,D,4318,,,ballotpedia
+2023-PA-state_house-108-special,general,elijah-scretching,Elijah Scretching,Elijah Scretching,O,L,O,393,,,ballotpedia
+2023-PA-state_house-163-special,general,heather-boyd,Heather Boyd,Heather Boyd,D,,D,9415,,1,ballotpedia
+2023-PA-state_house-163-special,general,katie-ford,Katie Ford,Katie Ford,R,,R,6040,,,ballotpedia
+2023-PA-state_house-163-special,general,alfe-goodwin,Alfe Goodwin,Alfe Goodwin,O,L,O,194,,,ballotpedia
+2023-PA-state_house-21-special,general,lindsay-powell,Lindsay Powell,Lindsay Powell,D,,D,7318,,1,ballotpedia
+2023-PA-state_house-21-special,general,erin-connolly-autenreith,Erin Connolly Autenreith,Erin Connolly Autenreith,R,,R,3848,,,ballotpedia
+2023-PA-state_house-32-special,general,joe-mcandrew,Joe McAndrew,Joe McAndrew,D,,D,9604,,1,ballotpedia
+2023-PA-state_house-32-special,general,clay-walker,Clay Walker,Clay Walker,R,,R,3195,,,ballotpedia
+2023-PA-state_house-34-special,general,abigail-salisbury,Abigail Salisbury,Abigail Salisbury,D,,D,10282,,1,ballotpedia
+2023-PA-state_house-34-special,general,robert-pagane,Robert Pagane,Robert Pagane,R,,R,1416,,,ballotpedia
+2023-PA-state_house-35-special,general,matthew-gergely,Matthew Gergely,Matthew Gergely,D,,D,6792,,1,ballotpedia
+2023-PA-state_house-35-special,general,donald-nevills,Donald Nevills,Donald Nevills,R,,R,2302,,,ballotpedia
+2023-PA-state_senate-27-special,general,lynda-culver,Lynda Culver,Lynda Schlegel Culver,R,,R,25002,,1,ballotpedia
+2023-PA-state_senate-27-special,general,patricia-lea-lawton,Patricia Lea Lawton,Patricia Lawton,D,,D,11395,,,ballotpedia
+2023-RI-house-1-special,general,gabe-amo,Gabe Amo,Gabe Amo,D,Democratic,D,43290,,1,wikipedia
+2023-RI-house-1-special,general,gerry-leonard,Gerry Leonard,Gerry Leonard Jr.,R,Republican,R,23393,,,wikipedia
+2023-RI-house-1-special,general,,Other candidates,,O,,O,193,,,wikipedia
+2023-RI-state_senate-1-special,general,jake-bissaillon,Jake Bissaillon,Jake Bissaillon,D,,D,904,,1,ballotpedia
+2023-RI-state_senate-1-special,general,niyoka-powell,Niyoka Powell,Niyoka Powell,R,,R,179,,,ballotpedia
+2023-RI-state_senate-1-special,general,,Other candidates,,O,,O,9,,,ballotpedia
+2023-SC-state_senate-42-special,general,deon-tedder,Deon Tedder,Deon Tedder,D,,D,10565,,1,ballotpedia
+2023-SC-state_senate-42-special,general,rosa-kay,Rosa Kay,Rosa Kay,R,,R,2322,,,ballotpedia
+2023-SC-state_senate-42-special,general,,Other candidates,,O,,O,46,,,ballotpedia
+2023-TN-state_house-3-special,general,timothy-hill,Timothy Hill,Timothy Hill,R,,R,2655,1,1,ballotpedia
+2023-TN-state_house-3-special,general,lori-love,Lori Love,Lori Love,D,,D,909,,,ballotpedia
+2023-TN-state_house-51-special,general,aftyn-behn,Aftyn Behn,Aftyn Behn,D,,D,10654,,1,ballotpedia
+2023-TN-state_house-51-special,general,david-hooven,David Hooven,David Hooven,R,,R,3030,,,ballotpedia
+2023-TN-state_house-51-special,general,annabelle-lee,Annabelle Lee,Annabelle Lee,O,Independent,O,408,,,ballotpedia
+2023-TN-state_house-52-special,general,justin-jones-tn,Justin Jones,Justin Jones,D,,D,5226,1,1,ballotpedia
+2023-TN-state_house-52-special,general,laura-nelson,Laura Nelson,Laura Nelson,R,,R,1494,,,ballotpedia
+2023-TN-state_house-86-special,general,justin-pearson-tn,Justin Pearson,Justin Pearson,D,,D,443,,1,ballotpedia
+2023-TN-state_house-86-special-2,general,justin-pearson-tn,Justin Pearson,Justin Pearson,D,,D,2439,1,1,ballotpedia
+2023-TN-state_house-86-special-2,general,jeff-johnston-tn,Jeff Johnston,Jeff Johnston,O,Independent,O,157,,,ballotpedia
+2023-TX-state_house-2-special,general,brent-money,Brent Money,Brent Money,R,,R,9011,,1,ballotpedia
+2023-TX-state_house-2-special,general,jill-dutton,Jill Dutton,Jill Dutton,R,,O,7156,,1,ballotpedia
+2023-TX-state_house-2-special,general,heath-hyde,Heath Hyde,Heath Hyde,R,,O,6081,,,ballotpedia
+2023-TX-state_house-2-special,general,kristen-washington,Kristen Washington,Kristen Washington,D,,D,3170,,,ballotpedia
+2023-TX-state_house-2-special,general,doug-roszhart,Doug Roszhart,Doug Roszhart,R,,O,2221,,,ballotpedia
+2023-TX-state_house-2-special,general,krista-schild,Krista Schild,Krista Schild,R,,O,721,,,ballotpedia
+2023-UT-house-2-special,general,celeste-maloy,Celeste Maloy,Celeste Maloy,R,Republican,R,89866,,1,wikipedia
+2023-UT-house-2-special,general,kathleen-riebe,Kathleen Riebe,Kathleen Riebe,D,Democratic,D,52949,,,wikipedia
+2023-UT-house-2-special,general,bradley-green,Bradley Green,Bradley Green,O,Libertarian,O,4528,,,wikipedia
+2023-UT-house-2-special,general,cassie-easley,Cassie Easley,Cassie Easley,O,Constitution,O,3678,,,wikipedia
+2023-UT-house-2-special,general,january-walker,January Walker,January Walker,O,United Utah,O,2856,,,wikipedia
+2023-UT-house-2-special,general,perry-myers,Perry Myers,Perry Myers,O,Independent politician,O,2276,,,wikipedia
+2023-UT-house-2-special,general,joe-buchman,Joe Buchman,Joseph Buchman,O,Independent politician,O,1281,,,wikipedia
+2023-UT-house-2-special,general,,Other candidates,,O,,O,39,,,wikipedia
+2023-VA-house-4-special,general,jennifer-mcclellan,Jennifer McClellan,Jennifer McClellan,D,Democratic,D,82040,,1,wikipedia
+2023-VA-house-4-special,general,leon-benjamin,Leon Benjamin,Leon Benjamin,R,Republican,R,28083,,,wikipedia
+2023-VA-house-4-special,general,,Other candidates,,O,,O,129,,,wikipedia
+2023-VA-state_house-1,general,patrick-hope,Patrick Hope,Patrick Hope,D,,D,24483,1,1,wikipedia
+2023-VA-state_house-1,general,,Write-in,Write-in,O,,O,1142,,,wikipedia
+2023-VA-state_house-10,general,dan-helmer,Dan Helmer,Dan Helmer,D,,D,15569,1,1,wikipedia
+2023-VA-state_house-10,general,james-thomas-va,James Thomas,James Thomas,R,,R,10547,,,wikipedia
+2023-VA-state_house-10,general,,Write-in,Write-in,O,,O,76,,,wikipedia
+2023-VA-state_house-100,general,rob-bloxom,Rob Bloxom,Robert Bloxom Jr.,R,,R,15685,1,1,wikipedia
+2023-VA-state_house-100,general,charlena-jones,Charlena Jones,Charlena Jones,D,,D,10581,,,wikipedia
+2023-VA-state_house-100,general,,Write-in,Write-in,O,,O,34,,,wikipedia
+2023-VA-state_house-11,general,david-bulova,David Bulova,David Bulova,D,,D,15863,1,1,wikipedia
+2023-VA-state_house-11,general,almira-mohammed,Almira Mohammed,Almira Mohammed,R,,R,6530,,,wikipedia
+2023-VA-state_house-11,general,,Write-in,Write-in,O,,O,73,,,wikipedia
+2023-VA-state_house-12,general,holly-seibold,Holly Seibold,Holly Seibold,D,,D,18550,1,1,wikipedia
+2023-VA-state_house-12,general,,Write-in,Write-in,O,,O,1519,,,wikipedia
+2023-VA-state_house-13,general,marcus-simon,Marcus Simon,Marcus Simon,D,,D,16778,1,1,wikipedia
+2023-VA-state_house-13,general,dave-crance,Dave Crance,Dave Crance,O,,O,4323,,,wikipedia
+2023-VA-state_house-13,general,,Write-in,Write-in,O,,O,265,,,wikipedia
+2023-VA-state_house-14,general,vivian-watts,Vivian Watts,Vivian Watts,D,,D,13870,1,1,wikipedia
+2023-VA-state_house-14,general,curtis-wells,Curtis Wells,Curtis Wells,R,,R,6056,,,wikipedia
+2023-VA-state_house-14,general,,Write-in,Write-in,O,,O,56,,,wikipedia
+2023-VA-state_house-15,general,laura-jane-cohen,Laura Jane Cohen,Laura Jane Cohen,D,,D,19394,,1,wikipedia
+2023-VA-state_house-15,general,marcus-evans-va,Marcus Evans,Marcus Evans,R,,R,11880,,,wikipedia
+2023-VA-state_house-15,general,,Write-in,Write-in,O,,O,81,,,wikipedia
+2023-VA-state_house-16,general,paul-krizek,Paul Krizek,Paul Krizek,D,,D,16985,1,1,wikipedia
+2023-VA-state_house-16,general,,Write-in,Write-in,O,,O,1760,,,wikipedia
+2023-VA-state_house-17,general,mark-sickles,Mark Sickles,Mark Sickles,D,,D,17931,1,1,wikipedia
+2023-VA-state_house-17,general,,Write-in,Write-in,O,,O,1521,,,wikipedia
+2023-VA-state_house-18,general,kathy-tran,Kathy Tran,Kathy Tran,D,,D,15973,1,1,wikipedia
+2023-VA-state_house-18,general,ed-mcgovern,Ed McGovern,Ed McGovern,R,,R,8293,,,wikipedia
+2023-VA-state_house-18,general,,Write-in,Write-in,O,,O,90,,,wikipedia
+2023-VA-state_house-19,general,rozia-henson,Rozia Henson,Rozia Henson,D,,D,9937,,1,wikipedia
+2023-VA-state_house-19,general,,Write-in,Write-in,O,,O,962,,,wikipedia
+2023-VA-state_house-2,general,adele-mcclure,Adele McClure,Adele McClure,D,,D,17409,,1,wikipedia
+2023-VA-state_house-2,general,,Write-in,Write-in,O,,O,859,,,wikipedia
+2023-VA-state_house-20,general,michelle-maldonado,Michelle Maldonado,Michelle Maldonado,D,,D,9740,1,1,wikipedia
+2023-VA-state_house-20,general,sharon-ashurst,Sharon Ashurst,Sharon E. Ashurst,R,,R,7422,,,wikipedia
+2023-VA-state_house-20,general,,Write-in,Write-in,O,,O,45,,,wikipedia
+2023-VA-state_house-21,general,josh-thomas,Josh Thomas,Josh Thomas,D,,D,13926,,1,wikipedia
+2023-VA-state_house-21,general,john-stirrup,John Stirrup,John Stirrup,R,,R,12951,,,wikipedia
+2023-VA-state_house-21,general,,Write-in,Write-in,O,,O,50,,,wikipedia
+2023-VA-state_house-22,general,ian-lovejoy,Ian Lovejoy,Ian Lovejoy,R,,R,16032,,1,wikipedia
+2023-VA-state_house-22,general,travis-nembhard,Travis Nembhard,Travis Nembhard,D,,D,14616,,,wikipedia
+2023-VA-state_house-22,general,,Write-in,Write-in,O,,O,70,,,wikipedia
+2023-VA-state_house-23,general,candi-king,Candi King,Candi King,D,,D,10155,1,1,wikipedia
+2023-VA-state_house-23,general,james-tully,James Tully,James Tully,R,,R,4733,,,wikipedia
+2023-VA-state_house-23,general,,Write-in,Write-in,O,,O,57,,,wikipedia
+2023-VA-state_house-24,general,luke-torian,Luke Torian,Luke Torian,D,,D,14614,1,1,wikipedia
+2023-VA-state_house-24,general,,Write-in,Write-in,O,,O,1475,,,wikipedia
+2023-VA-state_house-24-special,general,ellen-mclaughlin,Ellen McLaughlin,Ellen McLaughlin,R,,R,6425,,1,ballotpedia
+2023-VA-state_house-24-special,general,jade-harris,Jade Harris,Jade Harris,D,,D,3842,,,ballotpedia
+2023-VA-state_house-24-special,general,,Other candidates,,O,,O,20,,,ballotpedia
+2023-VA-state_house-25,general,briana-sewell,Briana Sewell,Briana Sewell,D,,D,13404,1,1,wikipedia
+2023-VA-state_house-25,general,john-gray-va,John Gray,John S. Gray,R,,R,8263,,,wikipedia
+2023-VA-state_house-25,general,,Write-in,Write-in,O,,O,106,,,wikipedia
+2023-VA-state_house-26,general,kannan-srinivasan,Kannan Srinivasan,Kannan Srinivasan,D,,D,13119,,1,wikipedia
+2023-VA-state_house-26,general,rafi-khaja,Rafi Khaja,Rafi Khaja,R,,R,8362,,,wikipedia
+2023-VA-state_house-26,general,,Write-in,Write-in,O,,O,66,,,wikipedia
+2023-VA-state_house-27,general,atoosa-reaser,Atoosa Reaser,Atoosa Reaser,D,,D,13191,,1,wikipedia
+2023-VA-state_house-27,general,chris-harnisch,Chris Harnisch,Chris Harnisch,R,,R,9758,,,wikipedia
+2023-VA-state_house-27,general,,Write-in,Write-in,O,,O,139,,,wikipedia
+2023-VA-state_house-28,general,david-reid,David Reid,David Reid,D,,D,17583,1,1,wikipedia
+2023-VA-state_house-28,general,paul-lott,Paul Lott,Paul Lott,R,,R,11048,,,wikipedia
+2023-VA-state_house-28,general,,Write-in,Write-in,O,,O,110,,,wikipedia
+2023-VA-state_house-29,general,marty-martinez,Marty Martinez,Marty Martinez,D,,D,18125,,1,wikipedia
+2023-VA-state_house-29,general,jonathan-mark-rogers,Jonathan Mark Rogers,Jonathan Mark Rogers,R,,R,13362,,,wikipedia
+2023-VA-state_house-29,general,,Write-in,Write-in,O,,O,91,,,wikipedia
+2023-VA-state_house-3,general,alfonso-lopez,Alfonso Lopez,Alfonso Lopez,D,,D,17416,1,1,wikipedia
+2023-VA-state_house-3,general,mike-webb,Mike Webb,Mike Webb,O,,O,3651,,,wikipedia
+2023-VA-state_house-3,general,,Write-in,Write-in,O,,O,260,,,wikipedia
+2023-VA-state_house-30,general,geary-higgins,Geary Higgins,Geary Higgins,R,,R,20741,,1,wikipedia
+2023-VA-state_house-30,general,robert-banse,Robert Banse,Robert Banse,D,,D,18238,,,wikipedia
+2023-VA-state_house-30,general,,Write-in,Write-in,O,,O,66,,,wikipedia
+2023-VA-state_house-31,general,delores-oates,Delores Oates,Delores Riley Oates,R,,R,16745,,1,wikipedia
+2023-VA-state_house-31,general,steven-foreman,Steven Foreman,Steven Foreman,D,,D,9745,,,wikipedia
+2023-VA-state_house-31,general,grace-elizabeth-morrison,Grace Elizabeth Morrison,Grace Elizabeth Morrison,O,,O,1252,,,wikipedia
+2023-VA-state_house-31,general,,Write-in,Write-in,O,,O,61,,,wikipedia
+2023-VA-state_house-32,general,bill-wiley,Bill Wiley,Bill Wiley,R,,R,13320,1,1,wikipedia
+2023-VA-state_house-32,general,mady-rodriguez,Mady Rodriguez,Mady Rodriguez,D,,D,8533,,,wikipedia
+2023-VA-state_house-32,general,,Write-in,Write-in,O,,O,44,,,wikipedia
+2023-VA-state_house-33,general,todd-gilbert,Todd Gilbert,Todd Gilbert,R,,R,21554,1,1,wikipedia
+2023-VA-state_house-33,general,bob-smith-va,Bob Smith,Bob Smith,D,,D,6139,,,wikipedia
+2023-VA-state_house-33,general,,Write-in,Write-in,O,,O,44,,,wikipedia
+2023-VA-state_house-34,general,tony-wilt,Tony Wilt,Tony Wilt,R,,R,10368,1,1,wikipedia
+2023-VA-state_house-34,general,esther-nizer,Esther Nizer,Esther Nizer,D,,D,7846,,,wikipedia
+2023-VA-state_house-34,general,,Write-in,Write-in,O,,O,17,,,wikipedia
+2023-VA-state_house-35,general,chris-runion,Chris Runion,Chris Runion,R,,R,22104,1,1,wikipedia
+2023-VA-state_house-35,general,,Write-in,Write-in,O,,O,826,,,wikipedia
+2023-VA-state_house-35-special,general,holly-seibold,Holly Seibold,Holly Seibold,D,,D,7679,,1,ballotpedia
+2023-VA-state_house-35-special,general,monique-baroudi,Monique Baroudi,Monique Baroudi,R,,R,3653,,,ballotpedia
+2023-VA-state_house-35-special,general,,Other candidates,,O,,O,11,,,ballotpedia
+2023-VA-state_house-36,general,ellen-campbell,Ellen Campbell,Ellen Campbell,R,,R,14154,1,1,wikipedia
+2023-VA-state_house-36,general,randall-wolf,Randall Wolf,Randall Wolf,D,,D,9383,,,wikipedia
+2023-VA-state_house-36,general,,Write-in,Write-in,O,,O,19,,,wikipedia
+2023-VA-state_house-37,general,terry-austin,Terry Austin,Terry Austin,R,,R,18707,1,1,wikipedia
+2023-VA-state_house-37,general,stephanie-clark,Stephanie Clark,Stephanie Clark,D,,D,8259,,,wikipedia
+2023-VA-state_house-37,general,,Write-in,Write-in,O,,O,90,,,wikipedia
+2023-VA-state_house-38,general,sam-rasoul,Sam Rasoul,Sam Rasoul,D,,D,12632,1,1,wikipedia
+2023-VA-state_house-38,general,,Write-in,Write-in,O,,O,1127,,,wikipedia
+2023-VA-state_house-39,general,will-davis-va,Will Davis,Will Davis,R,,R,19077,,1,wikipedia
+2023-VA-state_house-39,general,,Write-in,Write-in,O,,O,944,,,wikipedia
+2023-VA-state_house-4,general,charniele-herring,Charniele Herring,Charniele Herring,D,,D,10843,1,1,wikipedia
+2023-VA-state_house-4,general,,Write-in,Write-in,O,,O,794,,,wikipedia
+2023-VA-state_house-40,general,joe-mcnamara,Joe McNamara,Joe McNamara,R,,R,15889,1,1,wikipedia
+2023-VA-state_house-40,general,misty-dawn-vickers,Misty Dawn Vickers,Misty Dawn Vickers,D,,D,10667,,,wikipedia
+2023-VA-state_house-40,general,,Write-in,Write-in,O,,O,56,,,wikipedia
+2023-VA-state_house-41,general,chris-obenshain,Chris Obenshain,Chris Obenshain,R,,R,12529,,1,wikipedia
+2023-VA-state_house-41,general,lily-franklin,Lily Franklin,Lily Franklin,D,,D,12346,,,wikipedia
+2023-VA-state_house-41,general,,Write-in,Write-in,O,,O,29,,,wikipedia
+2023-VA-state_house-42,general,jason-ballard,Jason Ballard,Jason Ballard,R,,R,18743,1,1,wikipedia
+2023-VA-state_house-42,general,,Write-in,Write-in,O,,O,1525,,,wikipedia
+2023-VA-state_house-43,general,will-morefield,Will Morefield,Will Morefield,R,,R,19016,1,1,wikipedia
+2023-VA-state_house-43,general,dave-ratliff,Dave Ratliff,Dave Ratliff,O,,O,3211,,,wikipedia
+2023-VA-state_house-43,general,,Write-in,Write-in,O,,O,83,,,wikipedia
+2023-VA-state_house-44,general,israel-o-quinn,Israel O'Quinn,Israel O'Quinn,R,,R,19367,1,1,wikipedia
+2023-VA-state_house-44,general,,Write-in,Write-in,O,,O,719,,,wikipedia
+2023-VA-state_house-45,general,terry-kilgore,Terry Kilgore,Terry Kilgore,R,,R,14815,1,1,wikipedia
+2023-VA-state_house-45,general,,Write-in,Write-in,O,,O,353,,,wikipedia
+2023-VA-state_house-46,general,jed-arnold,Jed Arnold,Jed Arnold,R,,R,19351,1,1,wikipedia
+2023-VA-state_house-46,general,,Write-in,Write-in,O,,O,943,,,wikipedia
+2023-VA-state_house-47,general,wren-williams,Wren Williams,Wren Williams,R,,R,17268,1,1,wikipedia
+2023-VA-state_house-47,general,patty-quesenberry,Patty Quesenberry,Patty Quesenberry,D,,D,5149,,,wikipedia
+2023-VA-state_house-47,general,jacob-frogel,Jacob Frogel,Jacob Frogel,O,,O,617,,,wikipedia
+2023-VA-state_house-47,general,,Write-in,Write-in,O,,O,115,,,wikipedia
+2023-VA-state_house-48,general,les-adams,Les Adams,Les Adams,R,,R,17891,1,1,wikipedia
+2023-VA-state_house-48,general,,Write-in,Write-in,O,,O,582,,,wikipedia
+2023-VA-state_house-49,general,danny-marshall,Danny Marshall,Danny Marshall,R,,R,12434,1,1,wikipedia
+2023-VA-state_house-49,general,,Write-in,Write-in,O,,O,909,,,wikipedia
+2023-VA-state_house-5,general,elizabeth-bennett-parker,Elizabeth Bennett-Parker,Elizabeth Bennett-Parker,D,,D,22359,1,1,wikipedia
+2023-VA-state_house-5,general,,Write-in,Write-in,O,,O,2111,,,wikipedia
+2023-VA-state_house-50,general,tommy-wright-va,Tommy Wright,Tommy Wright,R,,R,15580,1,1,wikipedia
+2023-VA-state_house-50,general,josh-blakely,Josh Blakely,Josh Blakely,D,,D,8012,,,wikipedia
+2023-VA-state_house-50,general,,Write-in,Write-in,O,,O,38,,,wikipedia
+2023-VA-state_house-51,general,eric-zehr,Eric Zehr,Eric Zehr,R,,R,18934,,1,wikipedia
+2023-VA-state_house-51,general,kimberly-moran,Kimberly Moran,Kimberly Moran,D,,D,5545,,,wikipedia
+2023-VA-state_house-51,general,matt-fariss,Matt Fariss,Matt Fariss,O,,O,1574,1,,wikipedia
+2023-VA-state_house-51,general,,Write-in,Write-in,O,,O,39,,,wikipedia
+2023-VA-state_house-52,general,wendell-walker,Wendell Walker,Wendell Walker,R,,R,10574,1,1,wikipedia
+2023-VA-state_house-52,general,jennifer-woofter,Jennifer Woofter,Jennifer Woofter,D,,D,8825,,,wikipedia
+2023-VA-state_house-52,general,,Write-in,Write-in,O,,O,18,,,wikipedia
+2023-VA-state_house-53,general,tim-griffin-va,Tim Griffin,Tim Griffin,R,,R,20843,,1,wikipedia
+2023-VA-state_house-53,general,sam-soghor,Sam Soghor,Sam Soghor,D,,D,8586,,,wikipedia
+2023-VA-state_house-53,general,,Write-in,Write-in,O,,O,111,,,wikipedia
+2023-VA-state_house-54,general,katrina-callsen,Katrina Callsen,Katrina Callsen,D,,D,19852,,1,wikipedia
+2023-VA-state_house-54,general,,Write-in,Write-in,O,,O,628,,,wikipedia
+2023-VA-state_house-55,general,amy-laufer,Amy Laufer,Amy Laufer,D,,D,22183,,1,wikipedia
+2023-VA-state_house-55,general,steve-harvey,Steve Harvey,Steve Harvey,R,,R,13915,,,wikipedia
+2023-VA-state_house-55,general,,Write-in,Write-in,O,,O,45,,,wikipedia
+2023-VA-state_house-56,general,tom-garrett,Tom Garrett,Tom Garrett,R,,R,20968,,1,wikipedia
+2023-VA-state_house-56,general,,Write-in,Write-in,O,,O,2451,,,wikipedia
+2023-VA-state_house-57,general,david-owen-va,David Owen,David Owen,R,,R,18198,,1,wikipedia
+2023-VA-state_house-57,general,susanna-gibson,Susanna Gibson,Susanna Gibson,D,,D,17483,,,wikipedia
+2023-VA-state_house-57,general,,Write-in,Write-in,O,,O,165,,,wikipedia
+2023-VA-state_house-58,general,rod-willett,Rod Willett,Rodney Willett,D,,D,18367,1,1,wikipedia
+2023-VA-state_house-58,general,riley-shaia,Riley Shaia,Riley Shaia,R,,R,15317,,,wikipedia
+2023-VA-state_house-58,general,,Write-in,Write-in,O,,O,35,,,wikipedia
+2023-VA-state_house-59,general,buddy-fowler,Buddy Fowler,Buddy Fowler,R,,R,18529,1,1,wikipedia
+2023-VA-state_house-59,general,rachel-levy,Rachel Levy,Rachel Levy,D,,D,13275,,,wikipedia
+2023-VA-state_house-59,general,,Write-in,Write-in,O,,O,59,,,wikipedia
+2023-VA-state_house-6,general,rip-sullivan,Rip Sullivan,Rip Sullivan,D,,D,20144,1,1,wikipedia
+2023-VA-state_house-6,general,kristin-hoffman-va,Kristin Hoffman,Kristin Hoffman,R,,R,12303,,,wikipedia
+2023-VA-state_house-6,general,,Write-in,Write-in,O,,O,81,,,wikipedia
+2023-VA-state_house-6-special,general,jed-arnold,Jed Arnold,Jed Arnold,R,,R,1706,,1,ballotpedia
+2023-VA-state_house-6-special,general,,Other candidates,,O,,O,409,,,ballotpedia
+2023-VA-state_house-60,general,scott-wyatt,Scott Wyatt,Scott Wyatt,R,,R,24395,1,1,wikipedia
+2023-VA-state_house-60,general,keith-braxton,Keith Braxton,Keith Braxton,D,,D,11735,,,wikipedia
+2023-VA-state_house-60,general,,Write-in,Write-in,O,,O,66,,,wikipedia
+2023-VA-state_house-61,general,mike-webert,Mike Webert,Michael Webert,R,,R,20612,1,1,wikipedia
+2023-VA-state_house-61,general,larry-jackson-va,Larry Jackson,Larry Jackson,D,,D,10952,,,wikipedia
+2023-VA-state_house-61,general,,Write-in,Write-in,O,,O,33,,,wikipedia
+2023-VA-state_house-62,general,nick-freitas,Nick Freitas,Nick Freitas,R,,R,16402,1,1,wikipedia
+2023-VA-state_house-62,general,sara-ratcliffe,Sara Ratcliffe,Sara Ratcliffe,D,,D,10169,,,wikipedia
+2023-VA-state_house-62,general,,Write-in,Write-in,O,,O,33,,,wikipedia
+2023-VA-state_house-63,general,phil-scott-va,Phil Scott,Philip Scott,R,,R,21645,1,1,wikipedia
+2023-VA-state_house-63,general,,Write-in,Write-in,O,,O,4258,,,wikipedia
+2023-VA-state_house-64,general,paul-milde,Paul Milde,Paul Milde,R,,R,15326,,1,wikipedia
+2023-VA-state_house-64,general,leonard-lacey,Leonard Lacey,Leonard Lacey,D,,D,12778,,,wikipedia
+2023-VA-state_house-64,general,,Write-in,Write-in,O,,O,108,,,wikipedia
+2023-VA-state_house-65,general,josh-cole,Josh Cole,Joshua Cole,D,,D,15406,,1,wikipedia
+2023-VA-state_house-65,general,lee-peters,Lee Peters,Lee Peters III,R,,R,13656,,,wikipedia
+2023-VA-state_house-65,general,,Write-in,Write-in,O,,O,92,,,wikipedia
+2023-VA-state_house-66,general,bobby-orrock,Bobby Orrock,Bobby Orrock,R,,R,13592,1,1,wikipedia
+2023-VA-state_house-66,general,mark-lux,Mark Lux,Mark Lux,D,,D,10786,,,wikipedia
+2023-VA-state_house-66,general,,Write-in,Write-in,O,,O,65,,,wikipedia
+2023-VA-state_house-67,general,hillary-pugh-kent,Hillary Pugh Kent,Hillary Pugh Kent,R,,R,19303,,1,wikipedia
+2023-VA-state_house-67,general,john-quincy-smith,John Quincy Smith,John Quincy Smith,D,,D,9854,,,wikipedia
+2023-VA-state_house-67,general,richard-kenski,Richard Kenski,Richard Kenski,O,,O,629,,,wikipedia
+2023-VA-state_house-67,general,,Write-in,Write-in,O,,O,14,,,wikipedia
+2023-VA-state_house-68,general,keith-hodges,Keith Hodges,Keith Hodges,R,,R,27516,1,1,wikipedia
+2023-VA-state_house-68,general,,Write-in,Write-in,O,,O,913,,,wikipedia
+2023-VA-state_house-69,general,chad-green,Chad Green,Chad Green,R,,R,23189,,1,wikipedia
+2023-VA-state_house-69,general,,Write-in,Write-in,O,,O,2218,,,wikipedia
+2023-VA-state_house-7,general,karen-keys-gamarra,Karen Keys-Gamarra,Karen Keys-Gamarra,D,,D,22705,,1,wikipedia
+2023-VA-state_house-7,general,luellen-maskeny,Luellen Maskeny,Luellen Maskeny,R,,R,8199,,,wikipedia
+2023-VA-state_house-7,general,,Write-in,Write-in,O,,O,89,,,wikipedia
+2023-VA-state_house-70,general,shelly-simonds,Shelly Simonds,Shelly Simonds,D,,D,13836,1,1,wikipedia
+2023-VA-state_house-70,general,matt-waters,Matt Waters,Matt Waters,R,,R,9664,,,wikipedia
+2023-VA-state_house-70,general,michael-bartley,Michael Bartley,Michael Bartley,O,,O,674,,,wikipedia
+2023-VA-state_house-70,general,,Write-in,Write-in,O,,O,50,,,wikipedia
+2023-VA-state_house-71,general,amanda-batten,Amanda Batten,Amanda Batten,R,,R,18152,1,1,wikipedia
+2023-VA-state_house-71,general,jessica-anderson,Jessica Anderson,Jessica Anderson,D,,D,17485,,,wikipedia
+2023-VA-state_house-71,general,,Write-in,Write-in,O,,O,22,,,wikipedia
+2023-VA-state_house-72,general,lee-ware,Lee Ware,Lee Ware,R,,R,22684,1,1,wikipedia
+2023-VA-state_house-72,general,bilal-zoulfikar-raychouni,Bilal Zoulfikar Raychouni,Bilal Zoulfikar Raychouni,D,,D,10585,,,wikipedia
+2023-VA-state_house-72,general,,Write-in,Write-in,O,,O,64,,,wikipedia
+2023-VA-state_house-73,general,mark-earley,Mark Earley,Mark Earley Jr.,R,,R,19435,,1,wikipedia
+2023-VA-state_house-73,general,herb-walke,Herb Walke,Herb Walke,D,,D,16216,,,wikipedia
+2023-VA-state_house-73,general,,Write-in,Write-in,O,,O,67,,,wikipedia
+2023-VA-state_house-74,general,mike-cherry,Mike Cherry,Mike Cherry,R,,R,19418,1,1,wikipedia
+2023-VA-state_house-74,general,,Write-in,Write-in,O,,O,2867,,,wikipedia
+2023-VA-state_house-75,general,carrie-coyner,Carrie Coyner,Carrie Coyner,R,,R,11042,1,1,wikipedia
+2023-VA-state_house-75,general,stephen-miller-pitts,Stephen Miller-Pitts,Stephen Miller-Pitts Jr.,D,,D,9831,,,wikipedia
+2023-VA-state_house-75,general,,Write-in,Write-in,O,,O,57,,,wikipedia
+2023-VA-state_house-76,general,debra-gardner,Debra Gardner,Debra Gardner,D,,D,14541,,1,wikipedia
+2023-VA-state_house-76,general,duc-truong,Duc Truong,Duc Truong,R,,R,8185,,,wikipedia
+2023-VA-state_house-76,general,,Write-in,Write-in,O,,O,110,,,wikipedia
+2023-VA-state_house-77,general,mike-jones-va,Mike Jones,Michael Jones,D,,D,18587,,1,wikipedia
+2023-VA-state_house-77,general,,Write-in,Write-in,O,,O,1826,,,wikipedia
+2023-VA-state_house-78,general,betsy-carr,Betsy Carr,Betsy Carr,D,,D,27269,1,1,wikipedia
+2023-VA-state_house-78,general,,Write-in,Write-in,O,,O,1680,,,wikipedia
+2023-VA-state_house-79,general,rae-cousins,Rae Cousins,Rae Cousins,D,,D,20225,,1,wikipedia
+2023-VA-state_house-79,general,,Write-in,Write-in,O,,O,516,,,wikipedia
+2023-VA-state_house-8,general,irene-shin,Irene Shin,Irene Shin,D,,D,14851,1,1,wikipedia
+2023-VA-state_house-8,general,max-fisher,Max Fisher,Max Fisher,R,,R,7023,,,wikipedia
+2023-VA-state_house-8,general,,Write-in,Write-in,O,,O,79,,,wikipedia
+2023-VA-state_house-80,general,destiny-levere-bolling,Destiny LeVere Bolling,Destiny Levere Bolling,D,,D,20570,,1,wikipedia
+2023-VA-state_house-80,general,,Write-in,Write-in,O,,O,1088,,,wikipedia
+2023-VA-state_house-81,general,delores-mcquinn,Delores McQuinn,Delores McQuinn,D,,D,18355,1,1,wikipedia
+2023-VA-state_house-81,general,,Write-in,Write-in,O,,O,1157,,,wikipedia
+2023-VA-state_house-82,general,kim-taylor-va,Kim Taylor,Kim Taylor,R,,R,14286,1,1,wikipedia
+2023-VA-state_house-82,general,kim-adams,Kim Adams,Kimberly Pope Adams,D,,D,14208,,,wikipedia
+2023-VA-state_house-82,general,,Write-in,Write-in,O,,O,48,,,wikipedia
+2023-VA-state_house-83,general,otto-wachsmann,Otto Wachsmann,Otto Wachsmann,R,,R,18811,1,1,wikipedia
+2023-VA-state_house-83,general,mary-person,Mary Person,Mary Person,D,,D,13361,,,wikipedia
+2023-VA-state_house-83,general,,Write-in,Write-in,O,,O,44,,,wikipedia
+2023-VA-state_house-84,general,nadarius-clark,Nadarius Clark,Nadarius Clark,D,,D,15899,,1,wikipedia
+2023-VA-state_house-84,general,michael-dillender,Michael Dillender,Michael Dillender,R,,R,14046,,,wikipedia
+2023-VA-state_house-84,general,,Write-in,Write-in,O,,O,58,,,wikipedia
+2023-VA-state_house-85,general,cia-price,Cia Price,Cia Price,D,,D,12335,1,1,wikipedia
+2023-VA-state_house-85,general,,Write-in,Write-in,O,,O,1438,,,wikipedia
+2023-VA-state_house-86,general,a-c-cordoza,A.C. Cordoza,A.C. Cordoza,R,,R,14362,1,1,wikipedia
+2023-VA-state_house-86,general,jarris-taylor,Jarris Taylor,Jarris Taylor Jr.,D,,D,11083,,,wikipedia
+2023-VA-state_house-86,general,,Write-in,Write-in,O,,O,44,,,wikipedia
+2023-VA-state_house-87,general,jeion-ward,Jeion Ward,Jeion Ward,D,,D,14847,1,1,wikipedia
+2023-VA-state_house-87,general,john-chapman-va,John Chapman,John Chapman,R,,R,4234,,,wikipedia
+2023-VA-state_house-87,general,,Write-in,Write-in,O,,O,89,,,wikipedia
+2023-VA-state_house-88,general,don-scott,Don Scott,Don Scott,D,,D,12240,1,1,wikipedia
+2023-VA-state_house-88,general,jim-wright-va,Jim Wright,Jim Wright,R,,R,6145,,,wikipedia
+2023-VA-state_house-88,general,,Write-in,Write-in,O,,O,66,,,wikipedia
+2023-VA-state_house-89,general,baxter-ennis,Baxter Ennis,Baxter Ennis,R,,R,14739,,1,wikipedia
+2023-VA-state_house-89,general,karen-lynette-jenkins,Karen Lynette Jenkins,Karen Lynette Jenkins,D,,D,14218,,,wikipedia
+2023-VA-state_house-89,general,,Write-in,Write-in,O,,O,77,,,wikipedia
+2023-VA-state_house-9,general,karrie-delaney,Karrie Delaney,Karrie Delaney,D,,D,14226,1,1,wikipedia
+2023-VA-state_house-9,general,nhan-huynh,Nhan Huynh,Nhan Huynh,R,,R,8989,,,wikipedia
+2023-VA-state_house-9,general,,Write-in,Write-in,O,,O,65,,,wikipedia
+2023-VA-state_house-90,general,jay-leftwich,Jay Leftwich,Jay Leftwich,R,,R,17131,1,1,wikipedia
+2023-VA-state_house-90,general,jeremy-rodden,Jeremy Rodden,Jeremy Rodden,D,,D,10000,,,wikipedia
+2023-VA-state_house-90,general,,Write-in,Write-in,O,,O,56,,,wikipedia
+2023-VA-state_house-91,general,cliff-hayes,Cliff Hayes,Cliff Hayes Jr.,D,,D,13310,1,1,wikipedia
+2023-VA-state_house-91,general,elijah-colon,Elijah Colon,Elijah Colon,R,,R,5547,,,wikipedia
+2023-VA-state_house-91,general,,Write-in,Write-in,O,,O,60,,,wikipedia
+2023-VA-state_house-92,general,bonita-anthony,Bonita Anthony,Bonita Anthony,D,,D,11807,,1,wikipedia
+2023-VA-state_house-92,general,michael-durig,Michael Durig,Michael Durig,R,,R,3313,,,wikipedia
+2023-VA-state_house-92,general,,Write-in,Write-in,O,,O,54,,,wikipedia
+2023-VA-state_house-93,general,jackie-glass,Jackie Glass,Jackie Glass,D,,D,12460,1,1,wikipedia
+2023-VA-state_house-93,general,john-sitka,John Sitka,John Sitka III,R,,R,3911,,,wikipedia
+2023-VA-state_house-93,general,,Write-in,Write-in,O,,O,40,,,wikipedia
+2023-VA-state_house-94,general,phil-hernandez,Phil Hernandez,Phil Hernandez,D,,D,8187,,1,wikipedia
+2023-VA-state_house-94,general,andy-pittman,Andy Pittman,Andrew Pittman,R,,R,6481,,,wikipedia
+2023-VA-state_house-94,general,,Write-in,Write-in,O,,O,28,,,wikipedia
+2023-VA-state_house-95,general,alex-askew,Alex Askew,Alex Askew,D,,D,12637,,1,wikipedia
+2023-VA-state_house-95,general,,Write-in,Write-in,O,,O,1599,,,wikipedia
+2023-VA-state_house-96,general,kelly-convirs-fowler,Kelly Convirs-Fowler,Kelly Convirs-Fowler,D,,D,11723,1,1,wikipedia
+2023-VA-state_house-96,general,mike-karslake,Mike Karslake,Mike Karslake,R,,R,8749,,,wikipedia
+2023-VA-state_house-96,general,nicholas-olenik,Nicholas Olenik,Nicholas Olenik,O,,O,734,,,wikipedia
+2023-VA-state_house-96,general,,Write-in,Write-in,O,,O,43,,,wikipedia
+2023-VA-state_house-97,general,michael-feggans,Michael Feggans,Michael Feggans,D,,D,12734,,1,wikipedia
+2023-VA-state_house-97,general,karen-greenhalgh,Karen Greenhalgh,Karen Greenhalgh,R,,R,11555,1,,wikipedia
+2023-VA-state_house-97,general,,Write-in,Write-in,O,,O,28,,,wikipedia
+2023-VA-state_house-98,general,barry-knight,Barry Knight,Barry Knight,R,,R,17426,1,1,wikipedia
+2023-VA-state_house-98,general,,Write-in,Write-in,O,,O,2063,,,wikipedia
+2023-VA-state_house-99,general,anne-ferrell-tata,Anne Ferrell Tata,Anne Ferrell Tata,R,,R,15126,1,1,wikipedia
+2023-VA-state_house-99,general,cat-porterfield,Cat Porterfield,Cat Porterfield,D,,D,11253,,,wikipedia
+2023-VA-state_house-99,general,,Write-in,Write-in,O,,O,30,,,wikipedia
+2023-VA-state_senate-1,general,timmy-french,Timmy French,Timmy French,R,,R,37453,,1,wikipedia
+2023-VA-state_senate-1,general,emily-scott,Emily Scott,Emily Scott,D,,D,21334,,,wikipedia
+2023-VA-state_senate-1,general,,Write-in,Write-in,O,,O,5535,,,wikipedia
+2023-VA-state_senate-10,general,john-mcguire,John McGuire,John McGuire,R,,R,59013,,1,wikipedia
+2023-VA-state_senate-10,general,,Write-in,Write-in,O,,O,5721,,,wikipedia
+2023-VA-state_senate-11,general,creigh-deeds,Creigh Deeds,Creigh Deeds,D,,D,48676,1,1,wikipedia
+2023-VA-state_senate-11,general,philip-hamilton,Philip Hamilton,Philip Hamilton,R,,R,25416,,,wikipedia
+2023-VA-state_senate-11,general,,Write-in,Write-in,O,,O,100,,,wikipedia
+2023-VA-state_senate-12,general,glen-sturtevant,Glen Sturtevant,Glen Sturtevant,R,,R,44597,,1,wikipedia
+2023-VA-state_senate-12,general,natan-mckenzie,Natan McKenzie,Natan McKenzie,D,,D,36689,,,wikipedia
+2023-VA-state_senate-12,general,,Write-in,Write-in,O,,O,213,,,wikipedia
+2023-VA-state_senate-13,general,lashrecse-aird,Lashrecse Aird,Lashrecse Aird,D,,D,35470,,1,wikipedia
+2023-VA-state_senate-13,general,eric-ditri,Eric Ditri,Eric Ditri,R,,R,23725,,,wikipedia
+2023-VA-state_senate-13,general,,Write-in,Write-in,O,,O,98,,,wikipedia
+2023-VA-state_senate-14,general,lamont-bagby,Lamont Bagby,Lamont Bagby,D,,D,61127,1,1,wikipedia
+2023-VA-state_senate-14,general,,Write-in,Write-in,O,,O,2989,,,wikipedia
+2023-VA-state_senate-15,general,ghazala-hashmi,Ghazala Hashmi,Ghazala Hashmi,D,,D,33253,1,1,wikipedia
+2023-VA-state_senate-15,general,hayden-fisher,Hayden Fisher,Hayden Fisher,R,,R,20042,,,wikipedia
+2023-VA-state_senate-15,general,,Write-in,Write-in,O,,O,202,,,wikipedia
+2023-VA-state_senate-16,general,schuyler-vanvalkenburg,Schuyler VanValkenburg,Schuyler VanValkenburg,D,,D,44803,,1,wikipedia
+2023-VA-state_senate-16,general,siobhan-dunnavant,Siobhan Dunnavant,Siobhan Dunnavant,R,,R,37000,1,,wikipedia
+2023-VA-state_senate-16,general,,Write-in,Write-in,O,,O,157,,,wikipedia
+2023-VA-state_senate-17,general,emily-brewer,Emily Brewer,Emily Brewer,R,,R,39752,,1,wikipedia
+2023-VA-state_senate-17,general,clint-jenkins,Clint Jenkins,Clint Jenkins,D,,D,36083,,,wikipedia
+2023-VA-state_senate-17,general,,Write-in,Write-in,O,,O,216,,,wikipedia
+2023-VA-state_senate-18,general,louise-lucas,Louise Lucas,Louise Lucas,D,,D,28668,1,1,wikipedia
+2023-VA-state_senate-18,general,tony-goodwin,Tony Goodwin,Tony Goodwin,R,,R,19828,,,wikipedia
+2023-VA-state_senate-18,general,,Write-in,Write-in,O,,O,203,,,wikipedia
+2023-VA-state_senate-19,general,christie-craig-va,Christie Craig,Christie Craig,R,,R,35186,,1,wikipedia
+2023-VA-state_senate-19,general,myra-payne,Myra Payne,Myra Payne,D,,D,25201,,,wikipedia
+2023-VA-state_senate-19,general,,Write-in,Write-in,O,,O,160,,,wikipedia
+2023-VA-state_senate-2,general,mark-obenshain,Mark Obenshain,Mark Obenshain,R,,R,39770,1,1,wikipedia
+2023-VA-state_senate-2,general,kathy-beery,Kathy Beery,Kathy Beery,D,,D,16398,,,wikipedia
+2023-VA-state_senate-2,general,joshua-huffman,Joshua Huffman,Joshua Huffman,O,,O,1108,,,wikipedia
+2023-VA-state_senate-2,general,,Write-in,Write-in,O,,O,60,,,wikipedia
+2023-VA-state_senate-20,general,bill-desteph,Bill DeSteph,Bill DeSteph,R,,R,36545,1,1,wikipedia
+2023-VA-state_senate-20,general,victoria-luevanos,Victoria Luevanos,Victoria Luevanos,D,,D,27560,,,wikipedia
+2023-VA-state_senate-20,general,,Write-in,Write-in,O,,O,126,,,wikipedia
+2023-VA-state_senate-21,general,angelia-graves,Angelia Graves,Angelia Williams Graves,D,,D,28071,,1,wikipedia
+2023-VA-state_senate-21,general,giovanni-dolmo,Giovanni Dolmo,Giovanni Dolmo,O,,O,7913,,,wikipedia
+2023-VA-state_senate-21,general,,Write-in,Write-in,O,,O,454,,,wikipedia
+2023-VA-state_senate-22,general,aaron-rouse,Aaron Rouse,Aaron Rouse,D,,D,29999,1,1,wikipedia
+2023-VA-state_senate-22,general,kevin-adams,Kevin Adams,Kevin Adams,R,,R,24368,,,wikipedia
+2023-VA-state_senate-22,general,,Write-in,Write-in,O,,O,74,,,wikipedia
+2023-VA-state_senate-23,general,mamie-locke,Mamie Locke,Mamie Locke,D,,D,35132,1,1,wikipedia
+2023-VA-state_senate-23,general,,Write-in,Write-in,O,,O,4021,,,wikipedia
+2023-VA-state_senate-24,general,danny-diggs,Danny Diggs,Danny Diggs,R,,R,33952,,1,wikipedia
+2023-VA-state_senate-24,general,monty-mason,Monty Mason,Monty Mason,D,,D,33227,1,,wikipedia
+2023-VA-state_senate-24,general,,Write-in,Write-in,O,,O,143,,,wikipedia
+2023-VA-state_senate-25,general,richard-stuart-va,Richard Stuart,Richard Stuart,R,,R,42650,1,1,wikipedia
+2023-VA-state_senate-25,general,jolicia-ward,Jolicia Ward,Jolicia Ward,D,,D,26287,,,wikipedia
+2023-VA-state_senate-25,general,,Write-in,Write-in,O,,O,93,,,wikipedia
+2023-VA-state_senate-26,general,ryan-mcdougle,Ryan McDougle,Ryan McDougle,R,,R,57026,1,1,wikipedia
+2023-VA-state_senate-26,general,pam-garner,Pam Garner,Pam Garner,D,,D,34684,,,wikipedia
+2023-VA-state_senate-26,general,,Write-in,Write-in,O,,O,74,,,wikipedia
+2023-VA-state_senate-27,general,tara-durant,Tara Durant,Tara Durant,R,,R,34180,,1,wikipedia
+2023-VA-state_senate-27,general,joel-griffin,Joel Griffin,Joel Griffin,D,,D,32927,,,wikipedia
+2023-VA-state_senate-27,general,monica-gary,Monica Gary,Monica Gary,O,,O,3282,,,wikipedia
+2023-VA-state_senate-27,general,,Write-in,Write-in,O,,O,653,,,wikipedia
+2023-VA-state_senate-28,general,bryce-reeves,Bryce Reeves,Bryce Reeves,R,,R,44737,1,1,wikipedia
+2023-VA-state_senate-28,general,jason-ford,Jason Ford,Jason Ford,D,,D,24412,,,wikipedia
+2023-VA-state_senate-28,general,elizabeth-melson,Elizabeth Melson,Elizabeth Melson,O,,O,2305,,,wikipedia
+2023-VA-state_senate-28,general,,Write-in,Write-in,O,,O,105,,,wikipedia
+2023-VA-state_senate-29,general,jeremy-mcpike,Jeremy McPike,Jeremy McPike,D,,D,29641,1,1,wikipedia
+2023-VA-state_senate-29,general,nikki-baldwin,Nikki Baldwin,Nikki Baldwin,R,,R,22872,,,wikipedia
+2023-VA-state_senate-29,general,,Write-in,Write-in,O,,O,189,,,wikipedia
+2023-VA-state_senate-3,general,chris-head,Chris Head,Chris Head,R,,R,41381,,1,wikipedia
+2023-VA-state_senate-3,general,jade-harris,Jade Harris,Jade Harris,D,,D,21353,,,wikipedia
+2023-VA-state_senate-3,general,,Write-in,Write-in,O,,O,83,,,wikipedia
+2023-VA-state_senate-30,general,danica-roem,Danica Roem,Danica Roem,D,,D,30499,,1,wikipedia
+2023-VA-state_senate-30,general,bill-woolf,Bill Woolf,Bill Woolf,R,,R,28240,,,wikipedia
+2023-VA-state_senate-30,general,,Write-in,Write-in,O,,O,183,,,wikipedia
+2023-VA-state_senate-31,general,russet-perry,Russet Perry,Russet Perry,D,,D,46821,,1,wikipedia
+2023-VA-state_senate-31,general,juan-pablo-segura,Juan Pablo Segura,Juan Pablo Segura,R,,R,41755,,,wikipedia
+2023-VA-state_senate-31,general,,Write-in,Write-in,O,,O,196,,,wikipedia
+2023-VA-state_senate-32,general,suhas-subramanyam,Suhas Subramanyam,Suhas Subramanyam,D,,D,36590,,1,wikipedia
+2023-VA-state_senate-32,general,greg-moulthrop,Greg Moulthrop,Greg Moulthrop,R,,R,23541,,,wikipedia
+2023-VA-state_senate-32,general,,Write-in,Write-in,O,,O,300,,,wikipedia
+2023-VA-state_senate-33,general,jennifer-carroll-foy,Jennifer Carroll Foy,Jennifer Carroll Foy,D,,D,35003,,1,wikipedia
+2023-VA-state_senate-33,general,mike-van-meter,Mike Van Meter,Michael Van Meter,R,,R,20525,,,wikipedia
+2023-VA-state_senate-33,general,,Write-in,Write-in,O,,O,169,,,wikipedia
+2023-VA-state_senate-34,general,scott-surovell,Scott Surovell,Scott Surovell,D,,D,38140,1,1,wikipedia
+2023-VA-state_senate-34,general,mark-springman,Mark Springman,Mark Springman,R,,R,16389,,,wikipedia
+2023-VA-state_senate-34,general,,Write-in,Write-in,O,,O,149,,,wikipedia
+2023-VA-state_senate-35,general,dave-marsden,Dave Marsden,Dave Marsden,D,,D,39441,1,1,wikipedia
+2023-VA-state_senate-35,general,mark-vafiades,Mark Vafiades,Mark Vafiades,R,,R,18677,,,wikipedia
+2023-VA-state_senate-35,general,,Write-in,Write-in,O,,O,198,,,wikipedia
+2023-VA-state_senate-36,general,stella-pekarsky,Stella Pekarsky,Stella Pekarsky,D,,D,36802,,1,wikipedia
+2023-VA-state_senate-36,general,julie-perry,Julie Perry,Julie Perry,R,,R,23458,,,wikipedia
+2023-VA-state_senate-36,general,,Write-in,Write-in,O,,O,223,,,wikipedia
+2023-VA-state_senate-37,general,saddam-salim,Saddam Salim,Saddam Azlan Salim,D,,D,40947,,1,wikipedia
+2023-VA-state_senate-37,general,ken-reid,Ken Reid,Ken Reid,R,,R,18427,,,wikipedia
+2023-VA-state_senate-37,general,,Write-in,Write-in,O,,O,238,,,wikipedia
+2023-VA-state_senate-38,general,jennifer-boysko,Jennifer Boysko,Jennifer Boysko,D,,D,47623,1,1,wikipedia
+2023-VA-state_senate-38,general,matthew-lang,Matthew Lang,Matthew Lang,R,,R,21742,,,wikipedia
+2023-VA-state_senate-38,general,,Write-in,Write-in,O,,O,200,,,wikipedia
+2023-VA-state_senate-39,general,adam-ebbin,Adam Ebbin,Adam Ebbin,D,,D,40675,1,1,wikipedia
+2023-VA-state_senate-39,general,sophia-moshasha,Sophia Moshasha,Sophia Moshasha,R,,R,11100,,,wikipedia
+2023-VA-state_senate-39,general,,Write-in,Write-in,O,,O,171,,,wikipedia
+2023-VA-state_senate-4,general,dave-suetterlein,Dave Suetterlein,Dave Suetterlein,R,,R,32127,1,1,wikipedia
+2023-VA-state_senate-4,general,trish-white-boyd,Trish White-Boyd,Trish White-Boyd,D,,D,28108,,,wikipedia
+2023-VA-state_senate-4,general,,Write-in,Write-in,O,,O,126,,,wikipedia
+2023-VA-state_senate-40,general,barbara-favola,Barbara Favola,Barbara Favola,D,,D,48055,1,1,wikipedia
+2023-VA-state_senate-40,general,david-henshaw,David Henshaw,David Henshaw,R,,R,11149,,,wikipedia
+2023-VA-state_senate-40,general,,Write-in,Write-in,O,,O,182,,,wikipedia
+2023-VA-state_senate-5,general,travis-hackworth,Travis Hackworth,Travis Hackworth,R,,R,36528,1,1,wikipedia
+2023-VA-state_senate-5,general,robert-beckman,Robert Beckman,Robert Beckman,D,,D,18092,,,wikipedia
+2023-VA-state_senate-5,general,,Write-in,Write-in,O,,O,80,,,wikipedia
+2023-VA-state_senate-6,general,todd-pillion,Todd Pillion,Todd Pillion,R,,R,43641,1,1,wikipedia
+2023-VA-state_senate-6,general,,Write-in,Write-in,O,,O,1302,,,wikipedia
+2023-VA-state_senate-7,general,bill-stanley,Bill Stanley,Bill Stanley,R,,R,43158,1,1,wikipedia
+2023-VA-state_senate-7,general,renie-gates,Renie Gates,"Deborah ""Renie"" Gates",D,,D,13794,,,wikipedia
+2023-VA-state_senate-7,general,,Write-in,Write-in,O,,O,55,,,wikipedia
+2023-VA-state_senate-7-special,general,aaron-rouse,Aaron Rouse,Aaron Rouse,D,,D,19923,1,1,ballotpedia
+2023-VA-state_senate-7-special,general,kevin-adams,Kevin Adams,Kevin Adams,R,,R,19227,,,ballotpedia
+2023-VA-state_senate-7-special,general,,Other candidates,,O,,O,34,,,ballotpedia
+2023-VA-state_senate-8,general,mark-peake,Mark Peake,Mark Peake,R,,R,41754,1,1,wikipedia
+2023-VA-state_senate-8,general,donna-st-clair,Donna St. Clair,Donna St. Clair,D,,D,17744,,,wikipedia
+2023-VA-state_senate-8,general,,Write-in,Write-in,O,,O,68,,,wikipedia
+2023-VA-state_senate-9,general,frank-ruff,Frank Ruff,Frank Ruff,R,,R,41877,1,1,wikipedia
+2023-VA-state_senate-9,general,,Write-in,Write-in,O,,O,3354,,,wikipedia
+2023-VA-state_senate-9-special,general,lamont-bagby,Lamont Bagby,Lamont Bagby,D,,D,13552,,1,ballotpedia
+2023-VA-state_senate-9-special,general,stephen-imholt,Stephen Imholt,Steve Imholt,R,,R,1495,,,ballotpedia
+2023-WI-state_house-24-special,general,paul-melotik,Paul Melotik,Paul Melotik,R,,R,6455,,1,ballotpedia
+2023-WI-state_house-24-special,general,bob-tatterson,Bob Tatterson,Bob Tatterson,D,,D,5568,,,ballotpedia
+2023-WI-state_house-24-special,general,,Other candidates,,O,,O,3,,,ballotpedia
+2023-WI-state_senate-8-special,general,dan-knodl,Dan Knodl,Daniel Knodl,R,,R,38492,,1,ballotpedia
+2023-WI-state_senate-8-special,general,jodi-habush-sinykin,Jodi Habush Sinykin,Jodi Habush Sinykin,D,,D,37200,,,ballotpedia
+2023-WI-state_senate-8-special,general,,Other candidates,,O,,O,59,,,ballotpedia

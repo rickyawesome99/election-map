@@ -1,0 +1,731 @@
+race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,incumbent,winner,source
+2017-AL-senate-special,general,doug-jones,Doug Jones,Doug Jones,D,,D,673896,,1,site_files_2026-12
+2017-AL-senate-special,general,roy-moore,Roy Moore,Roy Moore,R,,R,651972,,,site_files_2026-12
+2017-AL-senate-special,general,,Other candidates,,O,,O,22852,,,site_files_2026-12
+2017-AL-state_house-67-special,general,prince-chestnut,Prince Chestnut,Prince Chestnut,D,,D,2898,,1,ballotpedia
+2017-AL-state_house-67-special,general,toby-gorden,Toby Gorden,Toby Gorden,O,Independent,O,156,,,ballotpedia
+2017-AL-state_house-67-special,general,,Other candidates,,O,,O,2,,,ballotpedia
+2017-CA-house-34-special,runoff,jimmy-gomez,Jimmy Gomez,Jimmy Gomez,D,Democratic,D,25569,,1,wikipedia
+2017-CA-house-34-special,runoff,robert-lee-ahn,Robert Lee Ahn,Robert Lee Ahn,D,Democratic,O,17610,,,wikipedia
+2017-CA-state_house-51-special,general,wendy-carrillo,Wendy Carrillo,Wendy Carrillo,D,,D,11100,,1,ballotpedia
+2017-CA-state_house-51-special,general,luis-lopez-ca,Luis Lopez,Luis Lopez,D,,O,9631,,,ballotpedia
+2017-CT-state_house-115-special,general,dorinda-borer,Dorinda Borer,Dorinda Keenan Borer,D,,D,1973,,1,ballotpedia
+2017-CT-state_house-115-special,general,edward-granfield,Edward Granfield,Edward Granfield,R,,R,1093,,,ballotpedia
+2017-CT-state_house-68-special,general,joe-polletta,Joe Polletta,Joe Polletta,R,,R,2444,,1,ballotpedia
+2017-CT-state_house-68-special,general,louis-esposito,Louis Esposito,Louis Esposito,D,,D,686,,,ballotpedia
+2017-CT-state_house-7-special,general,joshua-hall,Joshua Hall,Joshua Malik Hall,O,Working Families,O,625,,1,ballotpedia
+2017-CT-state_house-7-special,general,rickey-pinckney,Rickey Pinckney,Rickey Pinckney Sr.,D,,D,512,,,ballotpedia
+2017-CT-state_house-7-special,general,kenneth-green,Kenneth Green,Kenneth P. Green,O,Independent,O,367,,,ballotpedia
+2017-CT-state_house-7-special,general,giselle-jacobs,Giselle Jacobs,Giselle Gigi Jacobs,O,Write-in,O,17,,,ballotpedia
+2017-CT-state_senate-2-special,general,doug-mccrory,Doug McCrory,Douglas McCrory,D,,D,7034,,1,ballotpedia
+2017-CT-state_senate-2-special,general,michael-mcdonald-ct,Michael McDonald,Michael McDonald,R,,R,2401,,,ballotpedia
+2017-CT-state_senate-2-special,general,,Write-in,Write-in,O,Other,O,368,,,ballotpedia
+2017-CT-state_senate-32-special,general,eric-berthel,Eric Berthel,Eric C. Berthel,R,,R,10160,,1,ballotpedia
+2017-CT-state_senate-32-special,general,greg-cava,Greg Cava,Greg Cava,D,,D,8348,,,ballotpedia
+2017-CT-state_senate-32-special,general,dan-lynch,Dan Lynch,Dan Lynch,O,Unaffiliated,O,365,,,ballotpedia
+2017-DE-state_senate-10-special,general,stephanie-hansen,Stephanie Hansen,Stephanie Hansen,D,,D,7315,,1,ballotpedia
+2017-DE-state_senate-10-special,general,john-marino,John Marino,John Marino,R,,R,5127,,,ballotpedia
+2017-DE-state_senate-10-special,general,joseph-lanzendorfer,Joseph Lanzendorfer,Joseph Lanzendorfer,O,Libertarian,O,139,,,ballotpedia
+2017-FL-state_house-116-special,general,daniel-perez,Daniel Perez,Daniel Anthony Perez,R,,R,8800,,1,ballotpedia
+2017-FL-state_house-116-special,general,gabriela-mayaudon,Gabriela Mayaudon,Gabriela Mayaudon,D,,D,4581,,,ballotpedia
+2017-FL-state_house-44-special,general,robert-olszewski,Robert Olszewski,Bobby Olszewski,R,,R,6937,,1,ballotpedia
+2017-FL-state_house-44-special,general,eddy-dominguez,Eddy Dominguez,Eddy Dominguez,D,,D,5529,,,ballotpedia
+2017-FL-state_house-58-special,general,lawrence-mcclure,Lawrence McClure,Lawrence McClure,R,,R,7593,,1,ballotpedia
+2017-FL-state_house-58-special,general,jose-vazquez,Jose Vazquez,Jose Vazquez,D,,D,4715,,,ballotpedia
+2017-FL-state_house-58-special,general,ahmad-hussam-saadaldin,Ahmad Hussam Saadaldin,Ahmad Hussam Saadaldin,O,Independent,O,1190,,,ballotpedia
+2017-FL-state_house-58-special,general,bryan-zemina,Bryan Zemina,Bryan Zemina,O,Libertarian,O,443,,,ballotpedia
+2017-FL-state_senate-40-special,general,annette-taddeo,Annette Taddeo,Annette Taddeo,D,,D,22656,,1,ballotpedia
+2017-FL-state_senate-40-special,general,jose-felix-diaz,Jose Felix Diaz,Jose Felix Diaz,R,,R,20987,,,ballotpedia
+2017-FL-state_senate-40-special,general,christian-schlaerth,Christian Schlaerth,Christian Schlaerth,O,Independent,O,820,,,ballotpedia
+2017-GA-house-6-special,runoff,karen-handel,Karen Handel,Karen Handel,R,Republican,R,134799,,1,wikipedia
+2017-GA-house-6-special,runoff,jon-ossoff,Jon Ossoff,Jon Ossoff,D,Democratic,D,125517,,,wikipedia
+2017-GA-state_house-117-special,general,deborah-gonzalez,Deborah Gonzalez,Deborah Gonzalez,D,,D,3999,,1,ballotpedia
+2017-GA-state_house-117-special,general,houston-gaines,Houston Gaines,Houston Gaines,R,,R,3525,,,ballotpedia
+2017-GA-state_house-119-special,general,jonathan-wallace,Jonathan Wallace,Jonathan Wallace,D,,D,4486,,1,ballotpedia
+2017-GA-state_house-119-special,general,lawton-lord,Lawton Lord,Lawton Lord,R,,R,1573,,,ballotpedia
+2017-GA-state_house-119-special,general,marcus-wiedower,Marcus Wiedower,Marcus A. Wiedower,R,,O,1368,,,ballotpedia
+2017-GA-state_house-119-special,general,steven-strickland,Steven Strickland,Steven Strickland,R,,O,484,,,ballotpedia
+2017-GA-state_house-26-special,general,marc-morris,Marc Morris,Marc Morris,R,,R,1915,,1,ballotpedia
+2017-GA-state_house-26-special,general,steve-smith-ga,Steve Smith,Steve Smith,D,,D,680,,,ballotpedia
+2017-GA-state_house-26-special,general,tina-trent,Tina Trent,Tina Trent,R,,O,609,,,ballotpedia
+2017-GA-state_house-4-special,general,kasey-carpenter,Kasey Carpenter,Kasey Carpenter,R,,R,1928,,1,ballotpedia
+2017-GA-state_house-4-special,general,eddie-caldwell,Eddie Caldwell,Eddie Caldwell,R,,O,704,,,ballotpedia
+2017-GA-state_house-4-special,general,peter-pociask,Peter Pociask,Peter Pociask,D,,D,516,,,ballotpedia
+2017-GA-state_house-4-special,general,beau-patton,Beau Patton,Beau Patton,R,,O,426,,,ballotpedia
+2017-GA-state_house-60-special,runoff,kim-schofield,Kim Schofield,Kim Schofield,D,,D,2229,,1,ballotpedia
+2017-GA-state_house-60-special,runoff,de-andre-pickett,De'Andre Pickett,De'Andre S. Pickett,D,,O,1995,,,ballotpedia
+2017-GA-state_house-89-special,runoff,bee-nguyen,Bee Nguyen,Bee Nguyen,D,,D,4586,,1,ballotpedia
+2017-GA-state_house-89-special,runoff,sachin-varghese,Sachin Varghese,Sachin Varghese,D,,O,4159,,,ballotpedia
+2017-GA-state_senate-32-special,runoff,kay-kirkpatrick,Kay Kirkpatrick,Kay Kirkpatrick,R,,R,18619,,1,ballotpedia
+2017-GA-state_senate-32-special,runoff,christine-triebsch,Christine Triebsch,Christine Triebsch,D,,D,14057,,,ballotpedia
+2017-GA-state_senate-39-special,runoff,nikema-williams,Nikema Williams,Nikema Williams,D,,D,11522,,1,ballotpedia
+2017-GA-state_senate-39-special,runoff,linda-pritchett,Linda Pritchett,Linda Pritchett,D,,O,11047,,,ballotpedia
+2017-GA-state_senate-6-special,runoff,jen-jordan,Jen Jordan,Jen Jordan,D,,D,10688,,1,ballotpedia
+2017-GA-state_senate-6-special,runoff,jaha-howard,Jaha Howard,Jaha Howard,D,,O,6028,,,ballotpedia
+2017-IA-state_house-22-special,general,jon-jacobsen,Jon Jacobsen,Jon Jacobsen,R,,R,1070,,1,ballotpedia
+2017-IA-state_house-22-special,general,carol-forristall,Carol Forristall,Carol Forristall,O,Independent,O,804,,,ballotpedia
+2017-IA-state_house-22-special,general,ray-stevens,Ray Stevens,Ray Stevens,O,Write-in,O,450,,,ballotpedia
+2017-IA-state_house-22-special,general,bryan-holder,Bryan Holder,Bryan Holder,O,Libertarian,O,98,,,ballotpedia
+2017-IA-state_house-82-special,general,phil-miller,Phil Miller,Phil Miller,D,,D,4062,,1,ballotpedia
+2017-IA-state_house-82-special,general,travis-harris,Travis Harris,Travis Harris,R,,R,3356,,,ballotpedia
+2017-IA-state_house-82-special,general,joshua-miller-ia,Joshua Miller,Joshua Miller,O,Libertarian,O,72,,,ballotpedia
+2017-IA-state_house-82-special,general,edward-hee,Edward Hee,Edward T. Hee III,O,Constitution Party,O,60,,,ballotpedia
+2017-IA-state_house-89-special,general,monica-kurth,Monica Kurth,Monica Hosch Kurth,D,,D,2081,,1,ballotpedia
+2017-IA-state_house-89-special,general,mike-gonzales,Mike Gonzales,Mike Gonzales,R,,R,784,,,ballotpedia
+2017-IA-state_house-89-special,general,,Other candidates,,O,,O,9,,,ballotpedia
+2017-IA-state_senate-3-special,general,jim-carlin,Jim Carlin,Jim Carlin,R,,R,3707,,1,ballotpedia
+2017-IA-state_senate-3-special,general,todd-wendt,Todd Wendt,Todd Wendt,D,,D,3083,,,ballotpedia
+2017-IA-state_senate-3-special,general,,Scattering,Scattering,O,Other,O,11,,,ballotpedia
+2017-IA-state_senate-3-special,general,,Overvote,Overvote,O,Other,O,2,,,ballotpedia
+2017-IA-state_senate-3-special,general,,Undervote,Undervote,O,Other,O,2,,,ballotpedia
+2017-KS-house-4-special,general,ron-estes,Ron Estes,Ron Estes,R,Republican,R,64044,,1,wikipedia
+2017-KS-house-4-special,general,james-thompson,James Thompson,James Thompson,D,Democratic,D,56435,,,wikipedia
+2017-KS-house-4-special,general,chris-rockhold,Chris Rockhold,Chris Rockhold,O,Libertarian,O,2115,,,wikipedia
+2017-LA-state_house-42-special,general,john-stefanski,John Stefanski,John Stefanski,R,,R,3594,,1,ballotpedia
+2017-LA-state_house-42-special,general,jay-suire,Jay Suire,Jay Suire,R,,O,3037,,,ballotpedia
+2017-LA-state_house-58-special,general,ken-brass,Ken Brass,Ken Brass,D,,D,3997,,1,ballotpedia
+2017-LA-state_house-58-special,general,miguel-aubert,Miguel Aubert,Miguel Aubert,D,,O,1624,,,ballotpedia
+2017-LA-state_house-58-special,general,alsie-dunbar,Alsie Dunbar,Alsie Dunbar,D,,O,1041,,,ballotpedia
+2017-LA-state_house-58-special,general,adrienne-ricard-conish,Adrienne Ricard Conish,Adrienne Ricard Conish,D,,O,404,,,ballotpedia
+2017-LA-state_house-77-special,general,rob-maness,Rob Maness,Rob Maness (advanced to general election),R,,R,3126,,1,ballotpedia
+2017-LA-state_house-77-special,general,mark-wright-la,Mark Wright,Mark Wright (advanced to general election),R,,O,2125,,1,ballotpedia
+2017-LA-state_house-77-special,general,lisa-condrey-ward,Lisa Condrey Ward,Lisa Condrey Ward,O,No party,O,1785,,,ballotpedia
+2017-LA-state_house-77-special,general,casey-revere,Casey Revere,Casey Revere,R,,O,1494,,,ballotpedia
+2017-LA-state_house-8-special,runoff,raymond-crews,Raymond Crews,Raymond Crews,R,,R,3845,,1,ballotpedia
+2017-LA-state_house-8-special,runoff,robbie-gatti,Robbie Gatti,Robbie Gatti Jr.,R,,O,2150,,,ballotpedia
+2017-LA-state_house-92-special,general,joe-stagni,Joe Stagni,Joe Stagni,R,,R,1775,,1,ballotpedia
+2017-LA-state_house-92-special,general,gisela-chevalier,Gisela Chevalier,Gisela Chevalier,R,,O,320,,,ballotpedia
+2017-LA-state_house-92-special,general,chuck-toney,Chuck Toney,Chuck Toney,D,,D,312,,,ballotpedia
+2017-LA-state_senate-2-special,general,warren-harang,Warren Harang,Warren Harang III (advanced to general),D,,D,4001,,1,ballotpedia
+2017-LA-state_senate-2-special,general,ed-price,Ed Price,"Edward ""Ed"" Price (advanced to general)",D,,O,3334,,1,ballotpedia
+2017-LA-state_senate-2-special,general,elton-aubert,Elton Aubert,Elton M. Aubert,D,,O,2283,,,ballotpedia
+2017-LA-state_senate-2-special,general,wayne-brigalia,Wayne Brigalia,Wayne Brigalia,R,,R,1051,,,ballotpedia
+2017-LA-state_senate-2-special,general,ali-burl,Ali Burl,"Albert ""Ali"" Burl III",D,,O,957,,,ballotpedia
+2017-LA-state_senate-2-special,general,patrick-lawless,Patrick Lawless,Patrick Lawless,D,,O,699,,,ballotpedia
+2017-LA-state_senate-2-special,general,edmond-jordan,Edmond Jordan,Edmond Jordan,D,,O,675,,,ballotpedia
+2017-LA-state_senate-2-special,general,jerry-jones,Jerry Jones,Jerry Jones,D,,O,640,,,ballotpedia
+2017-LA-state_senate-2-special,general,jamie-roussell,Jamie Roussell,Jamie Roussell,D,,O,489,,,ballotpedia
+2017-LA-state_senate-2-special,general,shannon-comery,Shannon Comery,"Shannon Comery, Sr.",D,,O,436,,,ballotpedia
+2017-LA-state_senate-2-special,general,thomas-lyons-la,Thomas Lyons,Thomas L. Lyons,O,Nonpartisan,O,374,,,ballotpedia
+2017-LA-state_senate-2-special,general,chris-delpit,Chris Delpit,Chris Delpit,D,,O,84,,,ballotpedia
+2017-LA-state_senate-2-special,general,willie-massey-farve,Willie Massey-Farve,Willie Massey-Farve,O,Nonpartisan,O,54,,,ballotpedia
+2017-LA-treasurer-special,runoff,derrick-edwards,Derrick Edwards,Derrick Edwards,D,,D,165271,,,la_sos
+2017-LA-treasurer-special,runoff,john-schroder,John Schroder,John Schroder,R,,R,208144,,1,la_sos
+2017-MA-state_house-1st_Berkshire-special,general,john-barrett,John Barrett,John Barrett III,D,,D,4976,,1,ballotpedia
+2017-MA-state_house-1st_Berkshire-special,general,christine-canning,Christine Canning,Christine Canning,R,,R,1479,,,ballotpedia
+2017-MA-state_house-1st_Berkshire-special,general,all-others,All Others,All others,O,Other,O,243,,,ballotpedia
+2017-MA-state_house-1st_Berkshire-special,general,,Blank votes,Blank votes,O,Other,O,81,,,ballotpedia
+2017-MA-state_house-3rd_Essex-special,general,andy-vargas,Andy Vargas,Andy Vargas,D,,D,3891,,1,ballotpedia
+2017-MA-state_house-3rd_Essex-special,general,shaun-toohey,Shaun Toohey,Shaun P. Toohey,R,,R,3403,,,ballotpedia
+2017-MA-state_house-3rd_Essex-special,general,,Blank votes,Blank votes,O,Other,O,49,,,ballotpedia
+2017-MA-state_house-3rd_Essex-special,general,all-others,All Others,All others,O,Other,O,24,,,ballotpedia
+2017-MA-state_senate-Bristol_and_Norfolk-special,general,paul-feeney,Paul Feeney,Paul Feeney,D,,D,6985,,1,ballotpedia
+2017-MA-state_senate-Bristol_and_Norfolk-special,general,jacob-ventura,Jacob Ventura,Jacob Ventura,R,,R,6406,,,ballotpedia
+2017-MA-state_senate-Bristol_and_Norfolk-special,general,joe-shortsleeve,Joe Shortsleeve,Joe Shortsleeve,O,Independent,O,1355,,,ballotpedia
+2017-MA-state_senate-Bristol_and_Norfolk-special,general,all-others,All Others,All Others,O,Other,O,17,,,ballotpedia
+2017-MA-state_senate-Bristol_and_Norfolk-special,general,,Blank Votes,Blank Votes,O,Other,O,9,,,ballotpedia
+2017-MA-state_senate-Fourth_Middlesex-special,general,cindy-friedman,Cindy Friedman,Cindy Friedman,D,,D,7874,,1,ballotpedia
+2017-MA-state_senate-Fourth_Middlesex-special,general,ian-jackson,Ian Jackson,Ian Jackson,O,Green-Rainbow,O,832,,,ballotpedia
+2017-MA-state_senate-Worcester_and_Middlesex-special,general,dean-tran,Dean Tran,Dean Tran,R,,R,7290,,1,ballotpedia
+2017-MA-state_senate-Worcester_and_Middlesex-special,general,susan-chalifoux-zephir,Susan Chalifoux Zephir,Susan A. Chalifoux Zephir,D,,D,6614,,,ballotpedia
+2017-MA-state_senate-Worcester_and_Middlesex-special,general,claire-freda,Claire Freda,Claire M. Freda,O,Unenrolled,O,1554,,,ballotpedia
+2017-MA-state_senate-Worcester_and_Middlesex-special,general,charlene-dicalogero,Charlene Dicalogero,Charlene R. DiCalogero,O,Green-Rainbow,O,201,,,ballotpedia
+2017-MA-state_senate-Worcester_and_Middlesex-special,general,,Blank Votes,Blank Votes,O,Other,O,28,,,ballotpedia
+2017-MA-state_senate-Worcester_and_Middlesex-special,general,all-others,All Others,All Others,O,Other,O,6,,,ballotpedia
+2017-ME-state_house-56-special,general,rick-mason,Rick Mason,Richard Mason,R,,R,1180,,1,ballotpedia
+2017-ME-state_house-56-special,general,scott-gaiason,Scott Gaiason,Scott Gaiason,D,,D,868,,,ballotpedia
+2017-ME-state_house-56-special,general,,Blank votes,Blank votes,O,Other,O,28,,,ballotpedia
+2017-MI-state_house-1-special,general,tenisha-yancey,Tenisha Yancey,Tenisha Yancey,D,,D,7266,,1,ballotpedia
+2017-MI-state_house-1-special,general,mark-corcoran,Mark Corcoran,Mark Corcoran,R,,R,2551,,,ballotpedia
+2017-MI-state_house-1-special,general,gregory-creswell,Gregory Creswell,Gregory Creswell,O,Libertarian,O,334,,,ballotpedia
+2017-MI-state_house-1-special,general,,William Phillips (write-in),William Phillips (write-in),D,,O,1,,,ballotpedia
+2017-MI-state_house-109-special,general,sara-cambensy,Sara Cambensy,Sara Cambensy,D,,D,11721,,1,ballotpedia
+2017-MI-state_house-109-special,general,rich-rossway,Rich Rossway,Rich Rossway,R,,R,8690,,,ballotpedia
+2017-MI-state_house-109-special,general,wade-roberts,Wade Roberts,Wade Roberts,O,Green,O,276,,,ballotpedia
+2017-MN-state_house-32B-special,general,anne-neu,Anne Neu,Anne Neu,R,,R,3789,,1,ballotpedia
+2017-MN-state_house-32B-special,general,laurie-warner,Laurie Warner,Laurie Warner,D,,D,3327,,,ballotpedia
+2017-MN-state_house-32B-special,general,,Write-in,Write-in,O,Other,O,3,,,ballotpedia
+2017-MO-state_house-151-special,general,herman-morse,Herman Morse,Herman Morse,R,,R,1557,,1,ballotpedia
+2017-MO-state_house-151-special,general,curtis-clark,Curtis Clark,Curtis Clark,D,,D,602,,,ballotpedia
+2017-MO-state_house-151-special,general,rick-vandeven,Rick Vandeven,Rick Vandeven,O,Libertarian,O,51,,,ballotpedia
+2017-MO-state_house-23-special,general,barbara-washington,Barbara Washington,Barbara Anne Washington,D,,D,1796,,1,ballotpedia
+2017-MO-state_house-23-special,general,david-martin-mo,David Martin,David Martin,R,,R,186,,,ballotpedia
+2017-MO-state_house-23-special,general,daniel-trott,Daniel Trott,Daniel Trott,O,Green,O,39,,,ballotpedia
+2017-MO-state_house-23-special,general,,Jeff Francis (write-in),Jeff Francis (write-in),O,Other,O,21,,,ballotpedia
+2017-MO-state_house-50-special,general,sara-walsh,Sara Walsh,Sara Walsh,R,,R,3741,,1,ballotpedia
+2017-MO-state_house-50-special,general,michela-skelton,Michela Skelton,Michela Skelton,D,,D,3439,,,ballotpedia
+2017-MO-state_senate-28-special,general,sandy-crawford,Sandy Crawford,Sandy Crawford,R,,R,9771,,1,ballotpedia
+2017-MO-state_senate-28-special,general,albert-skalicky,Albert Skalicky,Albert J. Skalicky,D,,D,4539,,,ballotpedia
+2017-MO-state_senate-8-special,general,mike-cierpiot,Mike Cierpiot,Mike Cierpiot,R,,R,12852,,1,ballotpedia
+2017-MO-state_senate-8-special,general,hillary-shields,Hillary Shields,Hillary Shields,D,,D,10872,,,ballotpedia
+2017-MO-state_senate-8-special,general,jacob-turk,Jacob Turk,Jacob Turk,O,Independent,O,1806,,,ballotpedia
+2017-MS-state_house-102-special,runoff,missy-mcgee,Missy McGee,Missy Warren McGee,O,Nonpartisan,O,2110,,1,ballotpedia
+2017-MS-state_house-102-special,runoff,kathryn-rehner,Kathryn Rehner,Kathryn Rehner,O,Nonpartisan,O,1000,,,ballotpedia
+2017-MS-state_house-108-special,general,stacey-hobgood-wilkes,Stacey Hobgood-Wilkes,Stacey Hobgood Wilkes,O,Nonpartisan,O,1383,,1,ballotpedia
+2017-MS-state_house-108-special,general,tavish-cordero-kelly,Tavish Cordero Kelly,Tavish Cordero Kelly,O,Nonpartisan,O,815,,,ballotpedia
+2017-MS-state_house-108-special,general,jerry-frazier,Jerry Frazier,Jerry Frazier,O,Nonpartisan,O,536,,,ballotpedia
+2017-MS-state_house-38-special,general,cheikh-taylor,Cheikh Taylor,Cheikh Taylor,O,Nonpartisan,O,2762,,1,ballotpedia
+2017-MS-state_house-38-special,general,lisa-wynn,Lisa Wynn,Lisa Wynn,O,Nonpartisan,O,1241,,,ballotpedia
+2017-MS-state_house-38-special,general,narissa-bradford,Narissa Bradford,Narissa Bradford,O,Nonpartisan,O,595,,,ballotpedia
+2017-MS-state_house-54-special,runoff,kevin-ford-ms,Kevin Ford,Kevin Ford,O,Nonpartisan,O,1434,,1,ballotpedia
+2017-MS-state_house-54-special,runoff,randy-easterling,Randy Easterling,Randy Easterling,O,Nonpartisan,O,961,,,ballotpedia
+2017-MS-state_senate-10-special,runoff,neil-whaley,Neil Whaley,Neil Whaley,O,Nonpartisan,O,3591,,1,ballotpedia
+2017-MS-state_senate-10-special,runoff,sharon-gipson,Sharon Gipson,Sharon Gipson,O,Nonpartisan,O,2964,,,ballotpedia
+2017-MS-state_senate-49-special,general,joel-carter,Joel Carter,Joel Carter,O,Nonpartisan,O,1986,,1,ballotpedia
+2017-MS-state_senate-49-special,general,dan-carr,Dan Carr,Dan Carr,O,Nonpartisan,O,1004,,,ballotpedia
+2017-MS-state_senate-49-special,general,ron-meyers,Ron Meyers,Ron Meyers,O,Nonpartisan,O,778,,,ballotpedia
+2017-MT-house-1-special,general,greg-gianforte,Greg Gianforte,Greg Gianforte,R,Republican,R,190520,,1,wikipedia
+2017-MT-house-1-special,general,rob-quist,Rob Quist,Rob Quist,D,Democratic,D,169214,,,wikipedia
+2017-MT-house-1-special,general,mark-wicks,Mark Wicks,Mark Wicks,O,Libertarian,O,21682,,,wikipedia
+2017-NH-state_house-BE9-special,general,charlie-st-clair,Charlie St. Clair,Charlie St. Clair,D,,D,1268,,1,ballotpedia
+2017-NH-state_house-BE9-special,general,steven-whalley,Steven Whalley,Steven Whalley,R,,R,1010,,,ballotpedia
+2017-NH-state_house-CA6-special,general,edith-desmarais,Edith Desmarais,Edith DesMarais,D,,D,811,,1,ballotpedia
+2017-NH-state_house-CA6-special,general,matthew-plache,Matthew Plache,Matthew Plache,R,,R,755,,,ballotpedia
+2017-NH-state_house-GR9-special,general,vincent-paul-migliore,Vincent Paul Migliore,Vincent Migliore,R,,R,613,,1,ballotpedia
+2017-NH-state_house-GR9-special,general,joshua-adjutant,Joshua Adjutant,Joshua Adjutant,D,,D,562,,,ballotpedia
+2017-NH-state_house-GR9-special,general,john-babiarz,John Babiarz,John J. Babiarz,O,Libertarian,O,28,,,ballotpedia
+2017-NH-state_house-HI15-special,general,erika-connors,Erika Connors,Erika Connors,D,,D,1218,,1,ballotpedia
+2017-NH-state_house-HI15-special,general,albert-macarthur,Albert MacArthur,Albert MacArthur Jr.,R,,R,1195,,,ballotpedia
+2017-NH-state_house-HI44-special,general,mark-mclean,Mark McLean,Mark McLean,R,,R,657,,1,ballotpedia
+2017-NH-state_house-HI44-special,general,james-morin,James Morin,James R. Morin,D,,D,536,,,ballotpedia
+2017-NH-state_house-ME18-special,general,kris-schultz,Kris Schultz,Kris Schultz,D,,D,284,,1,ballotpedia
+2017-NH-state_house-ME18-special,general,michael-feeley,Michael Feeley,Michael P. Feeley,R,,R,82,,,ballotpedia
+2017-NH-state_house-RO4-special,general,kari-lerner-nh,Kari Lerner,Kari Lerner,D,,D,901,,1,ballotpedia
+2017-NH-state_house-RO4-special,general,james-headd,James Headd,James Headd,R,,R,862,,,ballotpedia
+2017-NH-state_house-RO4-special,general,james-jarvis,James Jarvis,James Jarvis,O,Libertarian,O,41,,,ballotpedia
+2017-NH-state_house-ST13-special,general,casey-conley,Casey Conley,Casey Conley,D,,D,319,,1,ballotpedia
+2017-NH-state_house-ST13-special,general,guy-eaton,Guy Eaton,Guy J. Eaton,R,,R,59,,,ballotpedia
+2017-NH-state_house-ST13-special,general,brian-shields,Brian Shields,Brian Shields,O,Libertarian,O,31,,,ballotpedia
+2017-NH-state_house-SU1-special,general,brian-sullivan,Brian Sullivan,Brian Sullivan,D,,D,1297,,1,ballotpedia
+2017-NH-state_house-SU1-special,general,margaret-drye,Margaret Drye,Margaret Drye,R,,R,671,,,ballotpedia
+2017-NH-state_senate-16-special,general,kevin-cavanaugh,Kevin Cavanaugh,Kevin Cavanaugh,D,,D,4751,,1,ballotpedia
+2017-NH-state_senate-16-special,general,david-boutin,David Boutin,David Boutin,R,,R,3817,,,ballotpedia
+2017-NH-state_senate-16-special,general,jason-dubrow,Jason Dubrow,Jason Dubrow,O,Libertarian,O,109,,,ballotpedia
+2017-NJ-governor,general,phil-murphy,Phil Murphy,Phil Murphy,D,,D,1203110,,1,site_files_2026-12
+2017-NJ-governor,general,kim-guadagno,Kim Guadagno,Kim Guadagno,R,,R,899583,,,site_files_2026-12
+2017-NJ-governor,general,,Other candidates,,O,,O,44649,,,site_files_2026-12
+2017-NJ-state_house-1,general,bob-andrzejczak,Bob Andrzejczak,Bob Andrzejczak,D,,D,32554,1,1,klarner_slers
+2017-NJ-state_house-1,general,bruce-land,Bruce Land,R. Bruce Land,D,,D,30938,1,1,klarner_slers
+2017-NJ-state_house-1,general,jim-sauro,Jim Sauro,James R. Sauro,R,,R,20445,,,klarner_slers
+2017-NJ-state_house-1,general,robert-campbell,Robert Campbell,Robert G. Campbell,R,,R,20250,,,klarner_slers
+2017-NJ-state_house-10,general,dave-wolfe,Dave Wolfe,Dave Wolfe,R,,R,39265,1,1,klarner_slers
+2017-NJ-state_house-10,general,greg-mcguckin,Greg McGuckin,Gregory P. McGuckin,R,,R,37896,1,1,klarner_slers
+2017-NJ-state_house-10,general,michael-cooke,Michael Cooke,Michael B. Cooke,D,,D,23417,,,klarner_slers
+2017-NJ-state_house-10,general,raymond-baker,Raymond Baker,Raymond Baker,D,,D,23174,,,klarner_slers
+2017-NJ-state_house-11,general,joann-downey,Joann Downey,Joann Downey,D,,D,31347,1,1,klarner_slers
+2017-NJ-state_house-11,general,eric-houghtaling,Eric Houghtaling,Eric Houghtaling,D,,D,31012,1,1,klarner_slers
+2017-NJ-state_house-11,general,robert-acerra,Robert Acerra,Robert Acerra,R,,R,25672,,,klarner_slers
+2017-NJ-state_house-11,general,michael-whelan,Michael Whelan,Michael Whelan,R,,R,25320,,,klarner_slers
+2017-NJ-state_house-12,general,ronald-dancer,Ronald Dancer,Ronald S. Dancer,R,,R,30348,1,1,klarner_slers
+2017-NJ-state_house-12,general,rob-clifton-nj,Rob Clifton,Robert D. Clifton,R,,R,29610,1,1,klarner_slers
+2017-NJ-state_house-12,general,gene-davis-nj,Gene Davis,Gene Davis,D,,D,21441,,,klarner_slers
+2017-NJ-state_house-12,general,nirav-patel,Nirav Patel,Nirav Patel,D,,D,20397,,,klarner_slers
+2017-NJ-state_house-13,general,amy-handlin,Amy Handlin,Amy Handlin,R,,R,35990,1,1,klarner_slers
+2017-NJ-state_house-13,general,serena-dimaso,Serena Dimaso,Serena Dimaso,R,,R,34214,,1,klarner_slers
+2017-NJ-state_house-13,general,tom-giaimo,Tom Giaimo,Tom Giaimo,D,,D,27212,,,klarner_slers
+2017-NJ-state_house-13,general,mariel-didato,Mariel Didato,Mariel Didato,D,,D,26640,,,klarner_slers
+2017-NJ-state_house-14,general,wayne-deangelo,Wayne DeAngelo,Wayne P. Deangelo,D,,D,35596,1,1,klarner_slers
+2017-NJ-state_house-14,general,daniel-benson,Daniel Benson,Daniel R. Benson,D,,D,35088,1,1,klarner_slers
+2017-NJ-state_house-14,general,kristian-stout,Kristian Stout,Kristian Stout,R,,R,24725,,,klarner_slers
+2017-NJ-state_house-14,general,steven-uccio,Steven Uccio,Steven Uccio,R,,R,23106,,,klarner_slers
+2017-NJ-state_house-15,general,reed-gusciora,Reed Gusciora,Reed Gusciora,D,,D,35481,1,1,klarner_slers
+2017-NJ-state_house-15,general,elizabeth-maher-muoio,Elizabeth Maher Muoio,Elizabeth Maher Muoio,D,,D,34937,1,1,klarner_slers
+2017-NJ-state_house-15,general,emily-rich,Emily Rich,Emily Rich,R,,R,13077,,,klarner_slers
+2017-NJ-state_house-15,general,rimma-yakobovich,Rimma Yakobovich,Rimma Yakobovich,R,,R,12428,,,klarner_slers
+2017-NJ-state_house-16,general,andrew-zwicker,Andrew Zwicker,Andrew Zwicker,D,,D,34233,1,1,klarner_slers
+2017-NJ-state_house-16,general,roy-freiman,Roy Freiman,Roy Freiman,D,,D,32714,,1,klarner_slers
+2017-NJ-state_house-16,general,donna-simon,Donna Simon,Donna M. Simon,R,,R,29674,,,klarner_slers
+2017-NJ-state_house-16,general,mark-caliguire,Mark Caliguire,Mark Caliguire,R,,R,29041,,,klarner_slers
+2017-NJ-state_house-17,general,joseph-egan,Joseph Egan,Joseph V. Egan,D,,D,29149,1,1,klarner_slers
+2017-NJ-state_house-17,general,joe-danielsen,Joe Danielsen,Joe Danielsen,D,,D,28425,1,1,klarner_slers
+2017-NJ-state_house-17,general,robert-quinn,Robert Quinn,Robert A. Quinn,R,,R,11317,,,klarner_slers
+2017-NJ-state_house-17,general,nadine-wilkins,Nadine Wilkins,Nadine Wilkins,R,,R,11131,,,klarner_slers
+2017-NJ-state_house-18,general,nancy-pinkin,Nancy Pinkin,Nancy J. Pinkin,D,,D,30301,1,1,klarner_slers
+2017-NJ-state_house-18,general,robert-karabinchak,Robert Karabinchak,Robert J. Karabinchak,D,,D,29376,,1,klarner_slers
+2017-NJ-state_house-18,general,april-bengivenga,April Bengivenga,April Bengivenga,R,,R,17559,,,klarner_slers
+2017-NJ-state_house-18,general,zhiyu-hu,Zhiyu Hu,Zhiyu Hu,R,,R,16484,,,klarner_slers
+2017-NJ-state_house-19,general,craig-coughlin,Craig Coughlin,Craig J. Coughlin,D,,D,25708,1,1,klarner_slers
+2017-NJ-state_house-19,general,yvonne-lopez,Yvonne Lopez,Yvonne Lopez,D,,D,24830,,1,klarner_slers
+2017-NJ-state_house-19,general,deepak-malhotra,Deepak Malhotra,Deepak Malhotra,R,,R,10709,,,klarner_slers
+2017-NJ-state_house-19,general,amarjit-riar,Amarjit Riar,Amarjit K. Riar,R,,R,9436,,,klarner_slers
+2017-NJ-state_house-2,general,vince-mazzeo,Vince Mazzeo,Vince Mazzeo,D,,D,27601,1,1,klarner_slers
+2017-NJ-state_house-2,general,john-armato,John Armato,John Armato,D,,D,25683,,1,klarner_slers
+2017-NJ-state_house-2,general,vince-sera,Vince Sera,Vince Sera,R,,R,20814,,,klarner_slers
+2017-NJ-state_house-2,general,brenda-taube,Brenda Taube,Brenda Taube,R,,R,20611,,,klarner_slers
+2017-NJ-state_house-20,general,annette-quijano,Annette Quijano,Annette Quijano,D,,D,24221,1,1,klarner_slers
+2017-NJ-state_house-20,general,jamel-holley,Jamel Holley,Jamel C. Holley,D,,D,23790,1,1,klarner_slers
+2017-NJ-state_house-20,general,joseph-aubourg,Joseph Aubourg,Joseph G. Aubourg,R,,R,5361,,,klarner_slers
+2017-NJ-state_house-21,general,jon-bramnick,Jon Bramnick,Jon Bramnick,R,,R,35283,1,1,klarner_slers
+2017-NJ-state_house-21,general,nancy-munoz,Nancy Muñoz,Nancy F. Munoz,R,,R,34273,1,1,klarner_slers
+2017-NJ-state_house-21,general,lacey-rzeszowski,Lacey Rzeszowski,Lacey Rzeszowski,D,,D,32719,,,klarner_slers
+2017-NJ-state_house-21,general,bruce-bergen,Bruce Bergen,Bruce H. Bergen,D,,D,31248,,,klarner_slers
+2017-NJ-state_house-22,general,jim-kennedy-nj,Jim Kennedy,James J. Kennedy,D,,D,27763,1,1,klarner_slers
+2017-NJ-state_house-22,general,gerald-green,Gerald Green,Gerald Green,D,,D,27284,1,1,klarner_slers
+2017-NJ-state_house-22,general,richard-fortunato,Richard Fortunato,Richard S. Fortunato,R,,R,14631,,,klarner_slers
+2017-NJ-state_house-22,general,john-quattrocchi,John Quattrocchi,John Quattrocchi,R,,R,13682,,,klarner_slers
+2017-NJ-state_house-23,general,john-dimaio,John DiMaio,John Dimaio,R,,R,33880,1,1,klarner_slers
+2017-NJ-state_house-23,general,erik-peterson,Erik Peterson,Erik Peterson,R,,R,32233,1,1,klarner_slers
+2017-NJ-state_house-23,general,laura-shaw,Laura Shaw,Laura Shaw,D,,D,24386,,,klarner_slers
+2017-NJ-state_house-23,general,charles-boddy,Charles Boddy,Charles Boddy,D,,D,21690,,,klarner_slers
+2017-NJ-state_house-23,general,tyler-gran,Tyler Gran,Tyler J. Gran,O,,O,1921,,,klarner_slers
+2017-NJ-state_house-23,general,michael-estrada,Michael Estrada,Michael Estrada,O,,O,1256,,,klarner_slers
+2017-NJ-state_house-24,general,parker-space,Parker Space,F. Parker Space,R,,R,33873,1,1,klarner_slers
+2017-NJ-state_house-24,general,harold-wirths,Harold Wirths,Harold J. Wirths,R,,R,30820,,1,klarner_slers
+2017-NJ-state_house-24,general,kate-matteson,Kate Matteson,Kate Matteson,D,,D,22456,,,klarner_slers
+2017-NJ-state_house-24,general,gina-trish,Gina Trish,Gina Trish,D,,D,20200,,,klarner_slers
+2017-NJ-state_house-24,general,aaron-hyndman,Aaron Hyndman,Aaron Hyndman,O,,O,1568,,,klarner_slers
+2017-NJ-state_house-24,general,kenny-collins,Kenny Collins,Kenny Collins,O,,O,1518,,,klarner_slers
+2017-NJ-state_house-25,general,michael-carroll,Michael Carroll,Michael Patrick Carroll,R,,R,30323,1,1,klarner_slers
+2017-NJ-state_house-25,general,tony-bucco,Tony Bucco,Anthony M. Bucco,R,,R,30278,1,1,klarner_slers
+2017-NJ-state_house-25,general,thomas-moran,Thomas Moran,Thomas Moran,D,,D,27848,,,klarner_slers
+2017-NJ-state_house-25,general,richard-corcoran-nj,Richard Corcoran,Richard Corcoran,D,,D,27386,,,klarner_slers
+2017-NJ-state_house-26,general,jay-webber,Jay Webber,Jay Webber,R,,R,31810,1,1,klarner_slers
+2017-NJ-state_house-26,general,bettylou-decroce,Bettylou Decroce,Bettylou Decroce,R,,R,31766,1,1,klarner_slers
+2017-NJ-state_house-26,general,joseph-raich,Joseph Raich,Joseph R. Raich,D,,D,24732,,,klarner_slers
+2017-NJ-state_house-26,general,william-edge,William Edge,E. William Edge,D,,D,24362,,,klarner_slers
+2017-NJ-state_house-27,general,john-mckeon,John McKeon,John F. McKeon,D,,D,39742,1,1,klarner_slers
+2017-NJ-state_house-27,general,mila-jasey,Mila Jasey,Mila M. Jasey,D,,D,38311,1,1,klarner_slers
+2017-NJ-state_house-27,general,ronald-derose,Ronald Derose,Ronald Derose,R,,R,20625,,,klarner_slers
+2017-NJ-state_house-27,general,angelo-tedesco,Angelo Tedesco,Angelo Tedesco Jr.,R,,R,20451,,,klarner_slers
+2017-NJ-state_house-28,general,ralph-caputo,Ralph Caputo,Ralph R. Caputo,D,,D,30084,1,1,klarner_slers
+2017-NJ-state_house-28,general,cleopatra-tucker,Cleopatra Tucker,Cleopatra G. Tucker,D,,D,29643,1,1,klarner_slers
+2017-NJ-state_house-28,general,veronica-branch,Veronica Branch,Veronica Branch,R,,R,4839,,,klarner_slers
+2017-NJ-state_house-28,general,james-boydston,James Boydston,James Boydston,R,,R,4672,,,klarner_slers
+2017-NJ-state_house-29,general,eliana-pintor-marin,Eliana Pintor Marin,Eliana Pintor-Marin,D,,D,19088,1,1,klarner_slers
+2017-NJ-state_house-29,general,shanique-speight,Shanique Speight,Shanique Speight,D,,D,18308,,1,klarner_slers
+2017-NJ-state_house-29,general,charles-hood,Charles Hood,Charles G. Hood,R,,R,2622,,,klarner_slers
+2017-NJ-state_house-29,general,jeannette-veras,Jeannette Veras,Jeannette Veras,R,,R,2574,,,klarner_slers
+2017-NJ-state_house-3,general,john-burzichelli,John Burzichelli,John J. Burzichelli,D,,D,31853,1,1,klarner_slers
+2017-NJ-state_house-3,general,adam-taliaferro,Adam Taliaferro,Adam Taliaferro,D,,D,30733,1,1,klarner_slers
+2017-NJ-state_house-3,general,philip-donohue,Philip Donohue,Philip J. Donohue,R,,R,21758,,,klarner_slers
+2017-NJ-state_house-3,general,linwood-donelson,Linwood Donelson,Linwood H. Donelson III,R,,R,20181,,,klarner_slers
+2017-NJ-state_house-30,general,sean-kean,Sean Kean,Sean T. Kean,R,,R,33672,1,1,klarner_slers
+2017-NJ-state_house-30,general,edward-thomson,Edward Thomson,Edward H. Thomson III,R,,R,30680,,1,klarner_slers
+2017-NJ-state_house-30,general,kevin-scott,Kevin Scott,Kevin Scott,D,,D,18737,,,klarner_slers
+2017-NJ-state_house-30,general,eliot-arlo-colon,Eliot Arlo Colon,Eliot Arlo Colon,D,,D,18160,,,klarner_slers
+2017-NJ-state_house-31,general,angela-mcknight,Angela McKnight,Angela V. McKnight,D,,D,23616,1,1,klarner_slers
+2017-NJ-state_house-31,general,nicholas-chiaravalloti,Nicholas Chiaravalloti,Nicholas Chiaravalloti,D,,D,22823,1,1,klarner_slers
+2017-NJ-state_house-31,general,michael-alonso,Michael Alonso,Michael J. Alonso,R,,R,4994,,,klarner_slers
+2017-NJ-state_house-31,general,lauren-digiaro,Lauren Digiaro,Lauren Digiaro,R,,R,4766,,,klarner_slers
+2017-NJ-state_house-32,general,vincent-prieto,Vincent Prieto,Vincent Prieto,D,,D,23633,1,1,klarner_slers
+2017-NJ-state_house-32,general,angelica-jimenez,Angelica Jimenez,Angelica M. Jimenez,D,,D,23063,1,1,klarner_slers
+2017-NJ-state_house-32,general,ann-corletta,Ann Corletta,Ann M. Corletta,R,,R,5512,,,klarner_slers
+2017-NJ-state_house-32,general,bartholomew-talamini,Bartholomew Talamini,Bartholomew J. Talamini,R,,R,5434,,,klarner_slers
+2017-NJ-state_house-33,general,annette-chaparro,Annette Chaparro,Annette Chaparro,D,,D,32988,1,1,klarner_slers
+2017-NJ-state_house-33,general,raj-mukherji,Raj Mukherji,Raj Mukherji,D,,D,31997,1,1,klarner_slers
+2017-NJ-state_house-33,general,holly-lucyk,Holly Lucyk,Holly Lucyk,R,,R,5697,,,klarner_slers
+2017-NJ-state_house-34,general,sheila-oliver,Sheila Oliver,Sheila Oliver,D,,D,34340,1,1,klarner_slers
+2017-NJ-state_house-34,general,thomas-giblin,Thomas Giblin,Thomas P. Giblin,D,,D,32751,1,1,klarner_slers
+2017-NJ-state_house-34,general,nicholas-surgent,Nicholas Surgent,Nicholas G. Surgent,R,,R,6637,,,klarner_slers
+2017-NJ-state_house-34,general,tafari-anderson,Tafari Anderson,Tafari Anderson,R,,R,6110,,,klarner_slers
+2017-NJ-state_house-35,general,benjie-wimberly,Benjie Wimberly,Benjie E. Wimberly,D,,D,21406,1,1,klarner_slers
+2017-NJ-state_house-35,general,shavonda-sumter,Shavonda Sumter,Shavonda E. Sumter,D,,D,21275,1,1,klarner_slers
+2017-NJ-state_house-35,general,ibrahim-mahmoud,Ibrahim Mahmoud,Ibrahim Mahmoud,R,,R,5435,,,klarner_slers
+2017-NJ-state_house-35,general,nihad-younes,Nihad Younes,Nihad Younes,R,,R,5366,,,klarner_slers
+2017-NJ-state_house-36,general,gary-schaer,Gary Schaer,Gary Schaer,D,,D,22527,1,1,klarner_slers
+2017-NJ-state_house-36,general,marlene-caride,Marlene Caride,Marlene Caride,D,,D,22419,1,1,klarner_slers
+2017-NJ-state_house-36,general,paul-passamano,Paul Passamano,Paul Passamano Jr.,R,,R,13245,,,klarner_slers
+2017-NJ-state_house-36,general,marc-marsi,Marc Marsi,Marc Marsi,R,,R,12372,,,klarner_slers
+2017-NJ-state_house-37,general,valerie-vainieri-huttle,Valerie Vainieri Huttle,Valerie Vainieri Huttle,D,,D,31855,1,1,klarner_slers
+2017-NJ-state_house-37,general,gordon-johnson,Gordon Johnson,Gordon M. Johnson,D,,D,31798,1,1,klarner_slers
+2017-NJ-state_house-37,general,gino-tessaro,Gino Tessaro,Gino P. Tessaro,R,,R,10610,,,klarner_slers
+2017-NJ-state_house-37,general,angela-hendricks,Angela Hendricks,Angela Hendricks,R,,R,10576,,,klarner_slers
+2017-NJ-state_house-38,general,joe-lagana,Joe Lagana,Joseph A. Lagana,D,,D,30800,1,1,klarner_slers
+2017-NJ-state_house-38,general,tim-eustace,Tim Eustace,Tim Eustace,D,,D,30727,1,1,klarner_slers
+2017-NJ-state_house-38,general,william-leonard-nj,William Leonard,William Leonard,R,,R,21541,,,klarner_slers
+2017-NJ-state_house-38,general,christopher-wolf,Christopher Wolf,Christopher B. Wolf,R,,R,21525,,,klarner_slers
+2017-NJ-state_house-39,general,holly-schepisi,Holly Schepisi,Holly Schepisi,R,,R,34158,1,1,klarner_slers
+2017-NJ-state_house-39,general,bob-auth,Bob Auth,Robert Auth,R,,R,32739,1,1,klarner_slers
+2017-NJ-state_house-39,general,jannie-chung,Jannie Chung,Jannie Chung,D,,D,29126,,,klarner_slers
+2017-NJ-state_house-39,general,annie-hausmann,Annie Hausmann,Annie Hausmann,D,,D,28862,,,klarner_slers
+2017-NJ-state_house-4,general,paul-moriarty-nj,Paul Moriarty,Paul D. Moriarty,D,,D,32892,1,1,klarner_slers
+2017-NJ-state_house-4,general,gabriela-mosquera,Gabriela Mosquera,Gabriela M. Mosquera,D,,D,31800,1,1,klarner_slers
+2017-NJ-state_house-4,general,patricia-jeffersonkline,Patricia Jeffersonkline,Patricia Jeffersonkline,R,,R,18386,,,klarner_slers
+2017-NJ-state_house-4,general,eduardo-maldonado,Eduardo Maldonado,Eduardo J. Maldonado,R,,R,17761,,,klarner_slers
+2017-NJ-state_house-40,general,kevin-rooney,Kevin Rooney,Kevin J. Rooney,R,,R,31170,,1,klarner_slers
+2017-NJ-state_house-40,general,chris-dephillips,Chris DePhillips,Christopher P. Dephillips,R,,R,30610,,1,klarner_slers
+2017-NJ-state_house-40,general,christine-ordway,Christine Ordway,Christine Ordway,D,,D,27092,,,klarner_slers
+2017-NJ-state_house-40,general,paul-vagianos,Paul Vagianos,Paul Vagianos,D,,D,26737,,,klarner_slers
+2017-NJ-state_house-5,general,patricia-egan-jones,Patricia Egan Jones,Patricia Egan Jones,D,,D,29282,1,1,klarner_slers
+2017-NJ-state_house-5,general,arthur-barclay,Arthur Barclay,Arthur Barclay,D,,D,27544,1,1,klarner_slers
+2017-NJ-state_house-5,general,teresa-gordon,Teresa Gordon,Teresa L. Gordon,R,,R,14181,,,klarner_slers
+2017-NJ-state_house-5,general,kevin-ehret,Kevin Ehret,Kevin Ehret,R,,R,13625,,,klarner_slers
+2017-NJ-state_house-6,general,lou-greenwald,Lou Greenwald,Louis D. Greenwald,D,,D,41767,1,1,klarner_slers
+2017-NJ-state_house-6,general,pamela-lampitt,Pamela Lampitt,Pamela R. Lampitt,D,,D,40291,1,1,klarner_slers
+2017-NJ-state_house-6,general,david-moy,David Moy,David C. Moy,R,,R,16811,,,klarner_slers
+2017-NJ-state_house-6,general,winston-extavour,Winston Extavour,Winston Extavour,R,,R,16335,,,klarner_slers
+2017-NJ-state_house-7,general,herb-conaway,Herb Conaway,Herb Conaway,D,,D,39879,1,1,klarner_slers
+2017-NJ-state_house-7,general,carol-murphy,Carol Murphy,Carol Murphy,D,,D,38819,,1,klarner_slers
+2017-NJ-state_house-7,general,octavia-scott,Octavia Scott,Octavia Scott,R,,R,20941,,,klarner_slers
+2017-NJ-state_house-7,general,robert-thibault,Robert Thibault,Robert Thibault,R,,R,20726,,,klarner_slers
+2017-NJ-state_house-8,general,joe-howarth,Joe Howarth,Joe Howarth,R,,R,28841,1,1,klarner_slers
+2017-NJ-state_house-8,general,ryan-peters,Ryan Peters,Ryan Peters,R,,R,28671,,1,klarner_slers
+2017-NJ-state_house-8,general,joanne-schwartz,Joanne Schwartz,Joanne Schwartz,D,,D,28321,,,klarner_slers
+2017-NJ-state_house-8,general,maryann-merlino,Maryann Merlino,Maryann Merlino,D,,D,28196,,,klarner_slers
+2017-NJ-state_house-9,general,brian-rumpf,Brian Rumpf,Brian E. Rumpf,R,,R,40158,1,1,klarner_slers
+2017-NJ-state_house-9,general,dianne-gove,Dianne Gove,Dianne C. Gove,R,,R,39523,1,1,klarner_slers
+2017-NJ-state_house-9,general,jill-dobrowansky,Jill Dobrowansky,Jill Dobrowansky,D,,D,23534,,,klarner_slers
+2017-NJ-state_house-9,general,ryan-young,Ryan Young,Ryan Young,D,,D,22721,,,klarner_slers
+2017-NJ-state_senate-1,general,jeff-van-drew,Jeff Van Drew,Jeff van Drew,D,,D,35464,1,1,klarner_slers
+2017-NJ-state_senate-1,general,mary-gruccio,Mary Gruccio,Mary Gruccio,R,,R,18589,,,klarner_slers
+2017-NJ-state_senate-10,general,jim-holzapfel,Jim Holzapfel,Jim Holzapfel,R,,R,39555,1,1,klarner_slers
+2017-NJ-state_senate-10,general,emma-mammano,Emma Mammano,Emma L. Mammano,D,,D,23707,,,klarner_slers
+2017-NJ-state_senate-11,general,vin-gopal,Vin Gopal,Vin Gopal,D,,D,31308,,1,klarner_slers
+2017-NJ-state_senate-11,general,jennifer-beck,Jennifer Beck,Jennifer Beck,R,,R,27150,1,,klarner_slers
+2017-NJ-state_senate-12,general,samuel-thompson,Samuel Thompson,Samuel D. Thompson,R,,R,30013,1,1,klarner_slers
+2017-NJ-state_senate-12,general,david-lande,David Lande,David H. Lande,D,,D,21888,,,klarner_slers
+2017-NJ-state_senate-13,general,declan-o-scanlon,Declan O'Scanlon,Declan Oscanlon,R,,R,34976,,1,klarner_slers
+2017-NJ-state_senate-13,general,sean-byrnes,Sean Byrnes,Sean F. Byrnes,D,,D,28493,,,klarner_slers
+2017-NJ-state_senate-14,general,linda-greenstein,Linda Greenstein,Linda R. Greenstein,D,,D,34474,1,1,klarner_slers
+2017-NJ-state_senate-14,general,ileana-schirmer,Ileana Schirmer,Ileana Schirmer,R,,R,26548,,,klarner_slers
+2017-NJ-state_senate-15,general,shirley-turner,Shirley Turner,Shirley K. Turner,D,,D,36624,1,1,klarner_slers
+2017-NJ-state_senate-15,general,lee-newton,Lee Newton,Lee Eric Newton,R,,R,12839,,,klarner_slers
+2017-NJ-state_senate-16,general,christopher-bateman,Christopher Bateman,Christopher Bateman,R,,R,32229,1,1,klarner_slers
+2017-NJ-state_senate-16,general,laurie-poppe,Laurie Poppe,Laurie Poppe,D,,D,31655,,,klarner_slers
+2017-NJ-state_senate-17,general,bob-smith-nj,Bob Smith,Bob Smith,D,,D,29816,1,1,klarner_slers
+2017-NJ-state_senate-17,general,daryl-kipnis,Daryl Kipnis,Daryl J. Kipnis,R,,R,11921,,,klarner_slers
+2017-NJ-state_senate-18,general,patrick-diegnan,Patrick Diegnan,Patrick J. Diegnan Jr.,D,,D,32175,,1,klarner_slers
+2017-NJ-state_senate-18,general,lewis-glogower,Lewis Glogower,Lewis Glogower,R,,R,16860,,,klarner_slers
+2017-NJ-state_senate-19,general,joe-vitale,Joe Vitale,Joseph F. Vitale,D,,D,27681,1,1,klarner_slers
+2017-NJ-state_senate-2,general,chris-brown-nj,Chris Brown,Chris Brown,R,,R,26950,,1,klarner_slers
+2017-NJ-state_senate-2,general,colin-bell,Colin Bell,Colin Bell,D,,D,23406,,,klarner_slers
+2017-NJ-state_senate-20,general,joe-cryan,Joe Cryan,Joseph P. Cryan,D,,D,25772,,1,klarner_slers
+2017-NJ-state_senate-20,general,ashraf-hanna,Ashraf Hanna,Ashraf Hanna,R,,R,5023,,,klarner_slers
+2017-NJ-state_senate-21,general,thomas-kean,Thomas Kean,Thomas H. Kean Jr.,R,,R,37579,1,1,klarner_slers
+2017-NJ-state_senate-21,general,jill-lazare,Jill Lazare,Jill Lazare,D,,D,31123,,,klarner_slers
+2017-NJ-state_senate-22,general,nick-scutari,Nick Scutari,Nicholas P. Scutari,D,,D,29563,1,1,klarner_slers
+2017-NJ-state_senate-22,general,joseph-bonilla,Joseph Bonilla,Joseph A. Bonilla,R,,R,14362,,,klarner_slers
+2017-NJ-state_senate-23,general,michael-doherty,Michael Doherty,Michael J. Doherty,R,,R,35676,1,1,klarner_slers
+2017-NJ-state_senate-23,general,christine-luichen,Christine Luichen,Christine Luichen,D,,D,24730,,,klarner_slers
+2017-NJ-state_senate-24,general,steven-oroho,Steven Oroho,Steven V. Oroho,R,,R,35641,1,1,klarner_slers
+2017-NJ-state_senate-24,general,jennifer-hamilton,Jennifer Hamilton,Jennifer Hamilton,D,,D,22760,,,klarner_slers
+2017-NJ-state_senate-25,general,anthony-bucco,Anthony Bucco,Anthony R. Bucco,R,,R,30659,1,1,klarner_slers
+2017-NJ-state_senate-25,general,lisa-bhimani,Lisa Bhimani,Lisa Bhimani,D,,D,28131,,,klarner_slers
+2017-NJ-state_senate-26,general,joe-pennacchio,Joe Pennacchio,Joe Pennacchio,R,,R,32269,1,1,klarner_slers
+2017-NJ-state_senate-26,general,elliot-isibor,Elliot Isibor,Elliot Isibor,D,,D,24867,,,klarner_slers
+2017-NJ-state_senate-27,general,richard-codey,Richard Codey,Richard Codey,D,,D,43066,1,1,klarner_slers
+2017-NJ-state_senate-27,general,pasquale-capozzoli,Pasquale Capozzoli,Pasquale Capozzoli,R,,R,18720,,,klarner_slers
+2017-NJ-state_senate-28,general,ronald-rice,Ronald Rice,Ronald L. Rice,D,,D,31774,1,1,klarner_slers
+2017-NJ-state_senate-29,general,teresa-ruiz-nj,Teresa Ruiz,M. Teresa Ruiz,D,,D,20506,1,1,klarner_slers
+2017-NJ-state_senate-29,general,maria-lopez,Maria Lopez,Maria E. Lopez,R,,R,2547,,,klarner_slers
+2017-NJ-state_senate-3,general,steve-sweeney-nj,Steve Sweeney,Steve Sweeney,D,,D,31822,1,1,klarner_slers
+2017-NJ-state_senate-3,general,fran-grenier,Fran Grenier,Fran Grenier,R,,R,22336,,,klarner_slers
+2017-NJ-state_senate-30,general,bob-singer,Bob Singer,Robert W. Singer,R,,R,30735,1,1,klarner_slers
+2017-NJ-state_senate-30,general,amy-cores,Amy Cores,Amy Sara Cores,D,,D,20343,,,klarner_slers
+2017-NJ-state_senate-31,general,sandra-cunningham,Sandra Cunningham,Sandra B. Cunningham,D,,D,25437,1,1,klarner_slers
+2017-NJ-state_senate-31,general,herminio-mendoza,Herminio Mendoza,Herminio Mendoza,R,,R,4874,,,klarner_slers
+2017-NJ-state_senate-32,general,nicholas-sacco,Nicholas Sacco,Nicholas J. Sacco,D,,D,23736,1,1,klarner_slers
+2017-NJ-state_senate-32,general,paul-castelli,Paul Castelli,Paul Castelli,R,,R,5842,,,klarner_slers
+2017-NJ-state_senate-33,general,brian-stack,Brian Stack,Brian P. Stack,D,,D,36594,1,1,klarner_slers
+2017-NJ-state_senate-33,general,beth-hamburger,Beth Hamburger,Beth Hamburger,R,,R,4887,,,klarner_slers
+2017-NJ-state_senate-34,general,nia-gill,Nia Gill,Nia H. Gill,D,,D,34565,1,1,klarner_slers
+2017-NJ-state_senate-34,general,mahir-saleh,Mahir Saleh,Mahir Saleh,R,,R,6136,,,klarner_slers
+2017-NJ-state_senate-35,general,nelida-pou,Nelida Pou,Nelida Pou,D,,D,21425,1,1,klarner_slers
+2017-NJ-state_senate-35,general,marwan-sholakh,Marwan Sholakh,Marwan Sholakh,R,,R,5698,,,klarner_slers
+2017-NJ-state_senate-36,general,paul-sarlo,Paul Sarlo,Paul A. Sarlo,D,,D,24044,1,1,klarner_slers
+2017-NJ-state_senate-36,general,jeanine-ferrara,Jeanine Ferrara,Jeanine Ferrara,R,,R,12482,,,klarner_slers
+2017-NJ-state_senate-37,general,loretta-weinberg,Loretta Weinberg,Loretta Weinberg,D,,D,33017,1,1,klarner_slers
+2017-NJ-state_senate-37,general,modesto-romero,Modesto Romero,Modesto Romero,R,,R,10788,,,klarner_slers
+2017-NJ-state_senate-38,general,bob-gordon,Bob Gordon,Bob Gordon,D,,D,30881,1,1,klarner_slers
+2017-NJ-state_senate-38,general,kelly-langschultz,Kelly Langschultz,Kelly Langschultz,R,,R,23238,,,klarner_slers
+2017-NJ-state_senate-39,general,gerald-cardinale,Gerald Cardinale,Gerald Cardinale,R,,R,33752,1,1,klarner_slers
+2017-NJ-state_senate-39,general,linda-schwager,Linda Schwager,Linda H. Schwager,D,,D,29631,,,klarner_slers
+2017-NJ-state_senate-4,general,fred-madden,Fred Madden,Fred H. Madden,D,,D,38790,1,1,klarner_slers
+2017-NJ-state_senate-40,general,kristin-corrado,Kristin Corrado,Kristin M. Corrado,R,,R,33495,,1,klarner_slers
+2017-NJ-state_senate-40,general,thomas-duch,Thomas Duch,Thomas Duch,D,,D,26060,,,klarner_slers
+2017-NJ-state_senate-5,general,nilsa-cruz-perez,Nilsa Cruz-Perez,Nilsa Cruz-Perez,D,,D,29031,1,1,klarner_slers
+2017-NJ-state_senate-5,general,keith-walker,Keith Walker,Keith Walker,R,,R,14463,,,klarner_slers
+2017-NJ-state_senate-6,general,jim-beach,Jim Beach,James Beach,D,,D,41376,1,1,klarner_slers
+2017-NJ-state_senate-6,general,robert-shapiro,Robert Shapiro,Robert Shapiro,R,,R,18249,,,klarner_slers
+2017-NJ-state_senate-7,general,troy-singleton,Troy Singleton,Troy Singleton,D,,D,40685,,1,klarner_slers
+2017-NJ-state_senate-7,general,john-browne,John Browne,John Browne,R,,R,21229,,,klarner_slers
+2017-NJ-state_senate-8,general,dawn-marie-addiego,Dawn Marie Addiego,Dawn Marie Addiego,R,,R,30795,1,1,klarner_slers
+2017-NJ-state_senate-8,general,george-youngkin,George Youngkin,George B. Youngkin,D,,D,28158,,,klarner_slers
+2017-NJ-state_senate-9,general,christopher-connors,Christopher Connors,Christopher J. Connors,R,,R,41438,1,1,klarner_slers
+2017-NJ-state_senate-9,general,brian-corley-white,Brian Corley White,Brian Corley White,D,,D,22717,,,klarner_slers
+2017-NY-state_house-9-special,general,christine-pellegrino,Christine Pellegrino,Christine Pellegrino,D,,D,5324,,1,ballotpedia
+2017-NY-state_house-9-special,general,thomas-gargiulo,Thomas Gargiulo,Thomas Gargiulo,R,,R,3181,,,ballotpedia
+2017-NY-state_house-9-special,general,thomas-gargiulo,Thomas Gargiulo,Thomas Gargiulo,O,Conservative,R,867,,,ballotpedia
+2017-NY-state_house-9-special,general,christine-pellegrino,Christine Pellegrino,Christine Pellegrino,O,Working Families,D,513,,,ballotpedia
+2017-NY-state_house-9-special,general,thomas-gargiulo,Thomas Gargiulo,Thomas Gargiulo,O,Independence,R,292,,,ballotpedia
+2017-NY-state_house-9-special,general,,Scattering,Scattering,O,Scattering,O,14,,,ballotpedia
+2017-NY-state_house-9-special,general,,Blank,Blank,O,Blank,O,5,,,ballotpedia
+2017-NY-state_house-9-special,general,,Void,Void,O,Void,O,4,,,ballotpedia
+2017-NY-state_senate-26-special,general,brian-kavanagh,Brian Kavanagh,Brian Kavanagh,D,,D,17782,,1,ballotpedia
+2017-NY-state_senate-26-special,general,unrecorded,Unrecorded,Unrecorded,O,Other,O,5079,,,ballotpedia
+2017-NY-state_senate-26-special,general,analicia-alexander,Analicia Alexander,Analicia Alexander,R,,R,4072,,,ballotpedia
+2017-NY-state_senate-26-special,general,brian-kavanagh,Brian Kavanagh,Brian Kavanagh,O,Working Families,D,2090,,,ballotpedia
+2017-NY-state_senate-26-special,general,,Write-ins,Write-ins,O,Other,O,143,,,ballotpedia
+2017-NY-state_senate-30-special,general,brian-benjamin,Brian Benjamin,Brian Benjamin,D,,D,8106,,1,ballotpedia
+2017-NY-state_senate-30-special,general,,Scattering,Scattering,O,Scattering,O,309,,,ballotpedia
+2017-NY-state_senate-30-special,general,dawn-simmons,Dawn Simmons,Dawn Simmons,R,,R,287,,,ballotpedia
+2017-NY-state_senate-30-special,general,ruben-vargas,Ruben Vargas,Ruben D. Vargas,O,Reform,O,190,,,ballotpedia
+2017-NY-state_senate-30-special,general,,Blank,Blank,O,Blank,O,46,,,ballotpedia
+2017-NY-state_senate-30-special,general,,Void,Void,O,Void,O,,,,ballotpedia
+2017-OK-state_house-28-special,general,zack-taylor,Zack Taylor,Zack Taylor,R,,R,1221,,1,ballotpedia
+2017-OK-state_house-28-special,general,steve-barnes,Steve Barnes,Steve Barnes,D,,D,1165,,,ballotpedia
+2017-OK-state_house-28-special,general,cody-presley,Cody Presley,Cody Presley,O,Libertarian,O,33,,,ballotpedia
+2017-OK-state_house-46-special,general,jacob-rosecrants,Jacob Rosecrants,Jacob Rosecrants,D,,D,3179,,1,ballotpedia
+2017-OK-state_house-46-special,general,darin-chambers,Darin Chambers,Darin Chambers,R,,R,2082,,,ballotpedia
+2017-OK-state_house-75-special,general,karen-gaddis,Karen Gaddis,Karen Gaddis,D,,D,1073,,1,ballotpedia
+2017-OK-state_house-75-special,general,tressa-nunley,Tressa Nunley,Tressa Nunley,R,,R,977,,,ballotpedia
+2017-OK-state_house-76-special,general,ross-ford,Ross Ford,Ross Ford,R,,R,1544,,1,ballotpedia
+2017-OK-state_house-76-special,general,chris-vanlandingham,Chris Vanlandingham,Chris Vanlandingham,D,,D,716,,,ballotpedia
+2017-OK-state_senate-37-special,general,allison-ikley-freeman,Allison Ikley-Freeman,Allison Ikley-Freeman,D,,D,2234,,1,ballotpedia
+2017-OK-state_senate-37-special,general,brian-o-hara,Brian O'Hara,Brian O'Hara,R,,R,2205,,,ballotpedia
+2017-OK-state_senate-44-special,general,michael-brooks-ok,Michael Brooks,Michael Brooks,D,,D,1975,,1,ballotpedia
+2017-OK-state_senate-44-special,general,joe-griffin,Joe Griffin,Joe Griffin,R,,R,1644,,,ballotpedia
+2017-OK-state_senate-45-special,general,paul-rosino,Paul Rosino,Paul Rosino,R,,R,2817,,1,ballotpedia
+2017-OK-state_senate-45-special,general,steven-vincent,Steven Vincent,Steven Vincent,D,,D,2145,,,ballotpedia
+2017-PA-state_house-133-special,general,jeanne-mcneill,Jeanne McNeill,Jeanne McNeill,D,,D,2302,,1,ballotpedia
+2017-PA-state_house-133-special,general,david-molony,David Molony,David Molony,R,,R,992,,,ballotpedia
+2017-PA-state_house-133-special,general,samantha-dorney,Samantha Dorney,Samantha Dorney,O,Libertarian,O,120,,,ballotpedia
+2017-PA-state_house-197-special,general,,Emilio Vazquez (Write-in),Emilio Vazquez (Write-in),D,,D,1972,,1,ballotpedia
+2017-PA-state_house-197-special,general,,Cheri Honkala (Write-in),Cheri Honkala (Write-in),O,Green,O,286,,,ballotpedia
+2017-PA-state_house-197-special,general,,Write-in (Scattered),Write-in (Scattered),O,Write-in,O,235,,,ballotpedia
+2017-PA-state_house-197-special,general,lucinda-little,Lucinda Little,Lucinda Little,R,,R,201,,,ballotpedia
+2017-RI-state_senate-13-special,general,dawn-euer,Dawn Euer,Dawn Euer,D,,D,2217,,1,ballotpedia
+2017-RI-state_senate-13-special,general,michael-warren-smith,Michael Warren Smith,Michael Smith,R,,R,1309,,,ballotpedia
+2017-RI-state_senate-13-special,general,kimberly-ripoli,Kimberly Ripoli,Kimberly Ripoli,O,Independent,O,74,,,ballotpedia
+2017-RI-state_senate-13-special,general,gregory-larson,Gregory Larson,Gregory Larson,O,Green,O,18,,,ballotpedia
+2017-SC-house-5-special,general,ralph-norman,Ralph Norman,Ralph Norman,R,Republican,R,45076,,1,wikipedia
+2017-SC-house-5-special,general,archie-parnell,Archie Parnell,Archie Parnell,D,Democratic,D,42341,,,wikipedia
+2017-SC-house-5-special,general,josh-thornton,Josh Thornton,Josh Thornton,O,American,O,319,,,wikipedia
+2017-SC-house-5-special,general,victor-kocher,Victor Kocher,Victor Kocher,O,Libertarian,O,273,,,wikipedia
+2017-SC-house-5-special,general,david-kulma,David Kulma,David Kulma,O,Green,O,242,,,wikipedia
+2017-SC-house-5-special,general,,Write-in,Write-in,O,Write-in candidate,O,65,,,wikipedia
+2017-SC-state_house-113-special,general,marvin-pendarvis,Marvin Pendarvis,Marvin Pendarvis,D,,D,1463,,1,ballotpedia
+2017-SC-state_house-113-special,general,theron-sandy,Theron Sandy,Theron Sandy II,R,,R,343,,,ballotpedia
+2017-SC-state_house-113-special,general,,Write-ins,Write-ins,O,Other,O,2,,,ballotpedia
+2017-SC-state_house-31-special,general,rosalyn-henderson-myers,Rosalyn Henderson-Myers,Rosalyn Henderson Myers,D,,D,1099,,1,ballotpedia
+2017-SC-state_house-31-special,general,michael-fowler,Michael Fowler,Michael Fowler,R,,R,109,,,ballotpedia
+2017-SC-state_house-48-special,general,bruce-bryant-sc,Bruce Bryant,Bruce Bryant,R,,R,4452,,1,ballotpedia
+2017-SC-state_house-48-special,general,bebs-barron-chorak,Bebs Barron Chorak,Bebs Barron Chorak,D,,D,2881,,,ballotpedia
+2017-SC-state_house-70-special,general,wendy-brawley,Wendy Brawley,Wendy Brawley,D,,D,2522,,1,ballotpedia
+2017-SC-state_house-70-special,general,bill-strickland,Bill Strickland,Bill Strickland,R,,R,705,,,ballotpedia
+2017-SC-state_house-84-special,general,ronnie-young,Ronnie Young,Ronnie Young,R,,R,1482,,1,ballotpedia
+2017-SC-state_house-84-special,general,jennifer-lariscey,Jennifer Lariscey,Jennifer Lariscey,D,,D,959,,,ballotpedia
+2017-SC-state_house-84-special,general,lance-weaver,Lance Weaver,S. Lance Weaver,O,Constitution,O,90,,,ballotpedia
+2017-SC-state_house-84-special,general,,Other candidates,,O,,O,1,,,ballotpedia
+2017-SC-state_senate-3-special,general,richard-cash,Richard Cash,Richard Cash,R,,R,3035,,1,ballotpedia
+2017-SC-state_senate-3-special,general,,Other candidates,,O,,O,680,,,ballotpedia
+2017-TN-state_house-95-special,general,kevin-vaughan,Kevin Vaughan,Kevin Vaughan,R,,R,3099,,1,ballotpedia
+2017-TN-state_house-95-special,general,julie-byrd-ashworth,Julie Byrd Ashworth,Julie Byrd Ashworth,D,,D,1737,,,ballotpedia
+2017-TN-state_house-95-special,general,robert-schutt,Robert Schutt,Robert Schutt,O,Independent,O,144,,,ballotpedia
+2017-TN-state_house-95-special,general,jim-tomasik,Jim Tomasik,Jim Tomasik,O,Independent,O,25,,,ballotpedia
+2017-TN-state_senate-17-special,general,mark-pody,Mark Pody,Mark Pody,R,,R,5995,,1,ballotpedia
+2017-TN-state_senate-17-special,general,mary-alice-carfi,Mary Alice Carfi,Mary Alice Carfi,D,,D,5688,,,ballotpedia
+2017-UT-house-3-special,general,john-curtis,John Curtis,John Curtis,R,Republican,R,85751,,1,wikipedia
+2017-UT-house-3-special,general,kathie-allen,Kathie Allen,Kathie Allen,D,Democratic,D,37801,,,wikipedia
+2017-UT-house-3-special,general,jim-bennett,Jim Bennett,Jim Bennett,O,United Utah,O,13747,,,wikipedia
+2017-UT-house-3-special,general,sean-whalen-ut,Sean Whalen,Sean Whalen,O,Independent politician,O,4554,,,wikipedia
+2017-UT-house-3-special,general,joe-buchman,Joe Buchman,Joe Buchman,O,Libertarian,O,3644,,,wikipedia
+2017-UT-house-3-special,general,jason-christensen,Jason Christensen,Jason Christensen,O,Independent American,O,2286,,,wikipedia
+2017-UT-house-3-special,general,brendan-phillips,Brendan Phillips,Brendan Phillips,O,Write-in,O,8,,,wikipedia
+2017-UT-house-3-special,general,russell-paul-roesler,Russell Paul Roesler,Russell Paul Roesler,O,Write-in,O,5,,,wikipedia
+2017-VA-attorney_general,general,mark-herring,Mark Herring,Mark Herring,D,,D,1385390,,1,vest
+2017-VA-attorney_general,general,john-adams-va,John Adams,John Adams,R,,R,1209540,,,vest
+2017-VA-attorney_general,general,,Other candidates,,O,,O,2614,,,vest
+2017-VA-governor,general,ralph-northam,Ralph Northam,Ralph Northam,D,,D,1409175,,1,site_files_2026-12
+2017-VA-governor,general,ed-gillespie,Ed Gillespie,Ed Gillespie,R,,R,1175731,,,site_files_2026-12
+2017-VA-governor,general,,Other candidates,,O,,O,29522,,,site_files_2026-12
+2017-VA-lieutenant_governor,general,justin-fairfax,Justin Fairfax,Justin Fairfax,D,,D,1368412,,1,vest
+2017-VA-lieutenant_governor,general,jill-vogel,Jill Vogel,Jill Vogel,R,,R,1224520,,,vest
+2017-VA-lieutenant_governor,general,,Other candidates,,O,,O,2606,,,vest
+2017-VA-state_house-1,general,terry-kilgore,Terry Kilgore,Terry G. Kilgore,R,,R,14848,1,1,klarner_slers
+2017-VA-state_house-1,general,alicia-kallen,Alicia Kallen,Alicia D. Kallen,D,,D,4639,,,klarner_slers
+2017-VA-state_house-10,general,wendy-gooditis,Wendy Gooditis,Wendy W. Gooditis,D,,D,15161,,1,klarner_slers
+2017-VA-state_house-10,general,randy-minchew,Randy Minchew,J. Randall Minchew,R,,R,14025,1,,klarner_slers
+2017-VA-state_house-100,general,rob-bloxom,Rob Bloxom,Robert S. Bloxom Jr.,R,,R,11720,1,1,klarner_slers
+2017-VA-state_house-100,general,willie-randall,Willie Randall,Willie C. Randall,D,,D,10720,,,klarner_slers
+2017-VA-state_house-11,general,s-rasoul,S. Rasoul,S. Rasoul,D,,D,15667,1,1,klarner_slers
+2017-VA-state_house-12,general,chris-hurst,Chris Hurst,Chris L. Hurst,D,,D,12495,,1,klarner_slers
+2017-VA-state_house-12,general,joseph-yost,Joseph Yost,Joseph R. Yost,R,,R,10458,1,,klarner_slers
+2017-VA-state_house-13,general,danica-roem,Danica Roem,Danica A. Roem,D,,D,12077,,1,klarner_slers
+2017-VA-state_house-13,general,robert-marshall-va,Robert Marshall,Robert G. Marshall,R,,R,10318,1,,klarner_slers
+2017-VA-state_house-14,general,d-w-marshall,D. W. Marshall,D. W. Marshall III,R,,R,15505,1,1,klarner_slers
+2017-VA-state_house-15,general,todd-gilbert,Todd Gilbert,C. Todd Gilbert,R,,R,19284,1,1,klarner_slers
+2017-VA-state_house-16,general,les-adams,Les Adams,Les R. Adams,R,,R,16513,1,1,klarner_slers
+2017-VA-state_house-17,general,chris-head,Chris Head,Christopher T. Head,R,,R,15997,1,1,klarner_slers
+2017-VA-state_house-17,general,djuna-osborne,Djuna Osborne,Djuna L. Osborne,D,,D,10378,,,klarner_slers
+2017-VA-state_house-18,general,mike-webert,Mike Webert,Michael J. Webert,R,,R,16686,1,1,klarner_slers
+2017-VA-state_house-18,general,tristan-shields,Tristan Shields,Tristan D. Shields,D,,D,9486,,,klarner_slers
+2017-VA-state_house-19,general,terry-austin,Terry Austin,Terry L. Austin,R,,R,20966,1,1,klarner_slers
+2017-VA-state_house-2,general,jennifer-carroll-foy,Jennifer Carroll Foy,Jennifer D. Carroll Foy,D,,D,13366,,1,klarner_slers
+2017-VA-state_house-2,general,mike-makee,Mike Makee,Mike D. Makee,R,,R,7803,,,klarner_slers
+2017-VA-state_house-20,general,richard-bell,Richard Bell,Richard P. Bell,R,,R,14344,1,1,klarner_slers
+2017-VA-state_house-20,general,michele-dixon-edwards,Michele Dixon Edwards,Michele Dixon Edwards,D,,D,11197,,,klarner_slers
+2017-VA-state_house-21,general,kelly-convirs-fowler,Kelly Convirs-Fowler,Kelly K. Convirs-Fowler,D,,D,12540,,1,klarner_slers
+2017-VA-state_house-21,general,ron-villanueva,Ron Villanueva,Ron A. Villanueva,R,,R,11309,1,,klarner_slers
+2017-VA-state_house-22,general,kathy-byron,Kathy Byron,Kathy J. Byron,R,,R,19014,1,1,klarner_slers
+2017-VA-state_house-23,general,scott-garrett-va,Scott Garrett,T. Scott Garrett,R,,R,17370,1,1,klarner_slers
+2017-VA-state_house-23,general,natalie-short,Natalie Short,Natalie A. Short,D,,D,9050,,,klarner_slers
+2017-VA-state_house-24,general,ben-cline,Ben Cline,Ben L. Cline,R,,R,17351,1,1,klarner_slers
+2017-VA-state_house-24,general,john-winfrey,John Winfrey,John C. Winfrey,O,,O,6683,,,klarner_slers
+2017-VA-state_house-25,general,steven-landes,Steven Landes,R. Steven Landes,R,,R,17688,1,1,klarner_slers
+2017-VA-state_house-25,general,angela-lynn,Angela Lynn,Angela M. Lynn,D,,D,12783,,,klarner_slers
+2017-VA-state_house-26,general,tony-o-wilt,Tony O. Wilt,Tony O. Wilt,R,,R,11106,1,1,klarner_slers
+2017-VA-state_house-26,general,brent-finnegan,Brent Finnegan,Brent M. Finnegan,D,,D,9234,,,klarner_slers
+2017-VA-state_house-27,general,roxann-robinson,Roxann Robinson,Roxann L. Robinson,R,,R,14461,1,1,klarner_slers
+2017-VA-state_house-27,general,larry-barnett,Larry Barnett,Larry V. Barnett,D,,D,14333,,,klarner_slers
+2017-VA-state_house-28,general,robert-thomas-va,Robert Thomas,Robert M. Thomas Jr.,R,,R,11842,,1,klarner_slers
+2017-VA-state_house-28,general,josh-cole,Josh Cole,Joshua G. Cole,D,,D,11760,,,klarner_slers
+2017-VA-state_house-29,general,christopher-collins,Christopher Collins,Christopher E. Collins,R,,R,15139,1,1,klarner_slers
+2017-VA-state_house-29,general,casey-turben,Casey Turben,Casey S. Turben,D,,D,8390,,,klarner_slers
+2017-VA-state_house-3,general,james-morefield,James Morefield,James W. Morefield,R,,R,13572,1,1,klarner_slers
+2017-VA-state_house-3,general,w-c-bunch,W. C. Bunch,W. C. Bunch Jr.,D,,D,3759,,,klarner_slers
+2017-VA-state_house-30,general,nick-freitas,Nick Freitas,Nick J. Freitas,R,,R,15355,1,1,klarner_slers
+2017-VA-state_house-30,general,samuel-hixon,Samuel Hixon,Samuel Ben Hixon,D,,D,9333,,,klarner_slers
+2017-VA-state_house-31,general,liz-guzman,Liz Guzmán,Elizabeth R. Guzman,D,,D,15466,,1,klarner_slers
+2017-VA-state_house-31,general,scott-lingamfelter,Scott Lingamfelter,L. Scott Lingamfelter,R,,R,12658,1,,klarner_slers
+2017-VA-state_house-32,general,david-reid,David Reid,David A. Reid,D,,D,17865,,1,klarner_slers
+2017-VA-state_house-32,general,thomas-greason,Thomas Greason,Thomas A. Greason,R,,R,12653,1,,klarner_slers
+2017-VA-state_house-33,general,dave-larock,Dave Larock,Dave A. Larock,R,,R,16723,1,1,klarner_slers
+2017-VA-state_house-33,general,tia-walbridge,Tia Walbridge,Tia L. Walbridge,D,,D,13770,,,klarner_slers
+2017-VA-state_house-34,general,kathleen-murphy,Kathleen Murphy,Kathleen J. Murphy,D,,D,20522,1,1,klarner_slers
+2017-VA-state_house-34,general,cheryl-buford,Cheryl Buford,Cheryl A. Buford,R,,R,13146,,,klarner_slers
+2017-VA-state_house-35,general,mark-keam,Mark Keam,Mark L. Keam,D,,D,22596,1,1,klarner_slers
+2017-VA-state_house-36,general,kenneth-plum,Kenneth Plum,Kenneth R. Plum,D,,D,24149,1,1,klarner_slers
+2017-VA-state_house-37,general,david-bulova,David Bulova,David L. Bulova,D,,D,18877,1,1,klarner_slers
+2017-VA-state_house-38,general,kaye-kory,Kaye Kory,L. Kaye Kory,D,,D,16023,1,1,klarner_slers
+2017-VA-state_house-38,general,paul-haring,Paul Haring,Paul B. Haring,R,,R,5723,,,klarner_slers
+2017-VA-state_house-39,general,vivian-watts,Vivian Watts,Vivian E. Watts,D,,D,21407,1,1,klarner_slers
+2017-VA-state_house-4,general,todd-pillion,Todd Pillion,Todd E. Pillion,R,,R,15282,1,1,klarner_slers
+2017-VA-state_house-40,general,timothy-hugo,Timothy Hugo,Timothy D. Hugo,R,,R,15110,1,1,klarner_slers
+2017-VA-state_house-40,general,donte-tanner,Donte Tanner,Donte T. Tanner,D,,D,15004,,,klarner_slers
+2017-VA-state_house-41,general,eileen-filler-corn,Eileen Filler-Corn,Eileen Filler-Corn,D,,D,22985,1,1,klarner_slers
+2017-VA-state_house-42,general,kathy-tran,Kathy Tran,Kathy K. L. Tran,D,,D,18761,,1,klarner_slers
+2017-VA-state_house-42,general,lolita-mancheno-smoak,Lolita Mancheno-Smoak,Lolita I. Mancheno-Smoak,R,,R,11967,,,klarner_slers
+2017-VA-state_house-43,general,mark-sickles,Mark Sickles,Mark D. Sickles,D,,D,22094,1,1,klarner_slers
+2017-VA-state_house-44,general,paul-krizek,Paul Krizek,Paul E. Krizek,D,,D,18243,1,1,klarner_slers
+2017-VA-state_house-45,general,mark-levine,Mark Levine,Mark H. Levine,D,,D,31417,1,1,klarner_slers
+2017-VA-state_house-46,general,charniele-herring,Charniele Herring,Charniele L. Herring,D,,D,18947,1,1,klarner_slers
+2017-VA-state_house-47,general,patrick-hope,Patrick Hope,Patrick A. Hope,D,,D,29706,1,1,klarner_slers
+2017-VA-state_house-48,general,r-c-sullivan,R. C. Sullivan,R. C. Sullivan Jr.,D,,D,27670,1,1,klarner_slers
+2017-VA-state_house-49,general,alfonso-lopez,Alfonso Lopez,Alfonso H. Lopez,D,,D,19308,1,1,klarner_slers
+2017-VA-state_house-49,general,adam-roosevelt,Adam Roosevelt,Adam Roosevelt,R,,R,4391,,,klarner_slers
+2017-VA-state_house-5,general,israel-o-quinn,Israel O'Quinn,Israel D. Oquinn,R,,R,18402,1,1,klarner_slers
+2017-VA-state_house-50,general,lee-carter,Lee Carter,Lee J. Carter,D,,D,11366,,1,klarner_slers
+2017-VA-state_house-50,general,jackson-hunter-miller,Jackson Hunter Miller,Jackson Hunter Miller,R,,R,9518,1,,klarner_slers
+2017-VA-state_house-51,general,hala-ayala,Hala Ayala,Hala S. Ayala,D,,D,15244,,1,klarner_slers
+2017-VA-state_house-51,general,richard-anderson,Richard Anderson,Richard L. Anderson,R,,R,13476,1,,klarner_slers
+2017-VA-state_house-52,general,luke-torian,Luke Torian,Luke E. Torian,D,,D,14830,1,1,klarner_slers
+2017-VA-state_house-53,general,marcus-simon,Marcus Simon,Marcus B. Simon,D,,D,19235,1,1,klarner_slers
+2017-VA-state_house-53,general,mike-casey,Mike Casey,Mike S. Casey,O,,O,6362,,,klarner_slers
+2017-VA-state_house-54,general,bobby-orrock,Bobby Orrock,Robert D. Orrock,R,,R,13782,1,1,klarner_slers
+2017-VA-state_house-54,general,al-durante,Al Durante,Al Durante,D,,D,9982,,,klarner_slers
+2017-VA-state_house-55,general,h-f-fowler,H. F. Fowler,H. F. Fowler Jr.,R,,R,18087,1,1,klarner_slers
+2017-VA-state_house-55,general,morgan-goodman,Morgan Goodman,Morgan K. Goodman,D,,D,12056,,,klarner_slers
+2017-VA-state_house-56,general,john-mcguire,John McGuire,John J. McGuire III,R,,R,18792,,1,klarner_slers
+2017-VA-state_house-56,general,melissa-dart,Melissa Dart,Melissa M. Dart,D,,D,12761,,,klarner_slers
+2017-VA-state_house-57,general,david-toscano,David Toscano,David J. Toscano,D,,D,25419,1,1,klarner_slers
+2017-VA-state_house-58,general,robert-bell-va,Robert Bell,Robert B. Bell III,R,,R,18652,1,1,klarner_slers
+2017-VA-state_house-58,general,kellen-squire,Kellen Squire,Kellen J. Squire,D,,D,11797,,,klarner_slers
+2017-VA-state_house-59,general,matthew-fariss,Matthew Fariss,C. Matthew Fariss,R,,R,15758,1,1,klarner_slers
+2017-VA-state_house-59,general,tracy-carver,Tracy Carver,Tracy L. Carver,D,,D,8773,,,klarner_slers
+2017-VA-state_house-6,general,jeffrey-campbell,Jeffrey Campbell,Jeffrey L. Campbell,R,,R,16795,1,1,klarner_slers
+2017-VA-state_house-6,general,kenneth-browning,Kenneth Browning,Kenneth D. Browning,O,,O,3695,,,klarner_slers
+2017-VA-state_house-60,general,james-edmunds,James Edmunds,James E. Edmunds II,R,,R,13330,1,1,klarner_slers
+2017-VA-state_house-60,general,jamaal-johnston,Jamaal Johnston,Jamaal M. Johnston,D,,D,8177,,,klarner_slers
+2017-VA-state_house-61,general,tommy-wright-va,Tommy Wright,Thomas C. Wright Jr.,R,,R,17507,1,1,klarner_slers
+2017-VA-state_house-62,general,riley-edward-ingram,Riley Edward Ingram,Riley Edward Ingram,R,,R,12163,1,1,klarner_slers
+2017-VA-state_house-62,general,sheila-bynum-coleman,Sheila Bynum-Coleman,Sheila Bynum-Coleman,D,,D,11344,,,klarner_slers
+2017-VA-state_house-63,general,lashrecse-aird,Lashrecse Aird,Lashrecse D. Aird,D,,D,15623,1,1,klarner_slers
+2017-VA-state_house-64,general,emily-brewer,Emily Brewer,Emily M. Brewer,R,,R,19223,,1,klarner_slers
+2017-VA-state_house-64,general,rebecca-colaw,Rebecca Colaw,Rebecca S. Colaw,D,,D,11551,,,klarner_slers
+2017-VA-state_house-65,general,lee-ware,Lee Ware,R. Lee Ware Jr.,R,,R,22394,1,1,klarner_slers
+2017-VA-state_house-65,general,francis-stevens,Francis Stevens,Francis M. Stevens,D,,D,12530,,,klarner_slers
+2017-VA-state_house-66,general,kirkland-cox,Kirkland Cox,M. Kirkland Cox,R,,R,18572,1,1,klarner_slers
+2017-VA-state_house-66,general,katie-sponsler,Katie Sponsler,Katie A. Sponsler,D,,D,10656,,,klarner_slers
+2017-VA-state_house-67,general,karrie-delaney,Karrie Delaney,Karrie K. Delaney,D,,D,17036,,1,klarner_slers
+2017-VA-state_house-67,general,james-lemunyon,James Lemunyon,James M. Lemunyon,R,,R,12365,1,,klarner_slers
+2017-VA-state_house-68,general,dawn-marie-adams,Dawn Marie Adams,Dawn M. Adams,D,,D,19761,,1,klarner_slers
+2017-VA-state_house-68,general,g-m-loupassi,G. M. Loupassi,G. M. Loupassi,R,,R,19425,1,,klarner_slers
+2017-VA-state_house-69,general,betsy-carr,Betsy Carr,Betsy B. Carr,D,,D,19775,1,1,klarner_slers
+2017-VA-state_house-69,general,jacob-crocker,Jacob Crocker,Jacob A. Crocker,O,,O,1931,,,klarner_slers
+2017-VA-state_house-69,general,montigue-magruder,Montigue Magruder,Montigue T. Magruder,O,,O,1062,,,klarner_slers
+2017-VA-state_house-7,general,larry-rush,Larry Rush,Larry N. Rush,R,,R,17560,1,1,klarner_slers
+2017-VA-state_house-7,general,flourette-ketner,Flourette Ketner,Flourette M. Ketner,D,,D,8878,,,klarner_slers
+2017-VA-state_house-70,general,delores-mcquinn,Delores McQuinn,Delores L. McQuinn,D,,D,20391,1,1,klarner_slers
+2017-VA-state_house-71,general,jeff-michael-bourne,Jeff Michael Bourne,Jeff M. Bourne,D,,D,24287,,1,klarner_slers
+2017-VA-state_house-71-special,general,jeff-michael-bourne,Jeff Michael Bourne,Jeff Bourne,D,,D,3708,,1,ballotpedia
+2017-VA-state_house-71-special,general,john-barclay,John Barclay,John Barclay,O,Libertarian,O,273,,,ballotpedia
+2017-VA-state_house-71-special,general,regie-ford,Regie Ford,Regie Ford,O,Independent,O,135,,,ballotpedia
+2017-VA-state_house-71-special,general,,Other candidates,,O,,O,8,,,ballotpedia
+2017-VA-state_house-72,general,schuyler-vanvalkenburg,Schuyler VanValkenburg,Schuyler T. Vanvalkenburg,D,,D,16655,,1,klarner_slers
+2017-VA-state_house-72,general,edward-whitlock,Edward Whitlock,Edward S. Whitlock III,R,,R,14869,,,klarner_slers
+2017-VA-state_house-73,general,debra-rodman,Debra Rodman,Debra H. Rodman,D,,D,14697,,1,klarner_slers
+2017-VA-state_house-73,general,john-obannon,John Obannon,John M. Obannon III,R,,R,13803,1,,klarner_slers
+2017-VA-state_house-74,general,lamont-bagby,Lamont Bagby,Lamont Bagby,D,,D,20041,1,1,klarner_slers
+2017-VA-state_house-74,general,preston-brown,Preston Brown,Preston T. Brown,O,,O,6146,,,klarner_slers
+2017-VA-state_house-75,general,roslyn-tyler,Roslyn Tyler,Roslyn C. Tyler,D,,D,16245,1,1,klarner_slers
+2017-VA-state_house-76,general,chris-jones-va,Chris Jones,S. Chris Jones,R,,R,22736,1,1,klarner_slers
+2017-VA-state_house-77,general,c-e-hayes,C. E. Hayes,C. E. Hayes Jr.,D,,D,16483,,1,klarner_slers
+2017-VA-state_house-77,general,jeff-staples,Jeff Staples,Jeff B. Staples,O,,O,3362,,,klarner_slers
+2017-VA-state_house-78,general,j-a-leftwich,J. A. Leftwich,J. A. Leftwich Jr.,R,,R,20768,1,1,klarner_slers
+2017-VA-state_house-79,general,steve-heretick,Steve Heretick,Steve E. Heretick,D,,D,12864,1,1,klarner_slers
+2017-VA-state_house-8,general,gregory-habeeb,Gregory Habeeb,Gregory D. Habeeb,R,,R,18311,1,1,klarner_slers
+2017-VA-state_house-8,general,steve-mcbride,Steve McBride,Steve G. McBride,D,,D,10294,,,klarner_slers
+2017-VA-state_house-80,general,matthew-james,Matthew James,Matthew James,D,,D,20292,1,1,klarner_slers
+2017-VA-state_house-81,general,barry-knight,Barry Knight,Barry D. Knight,R,,R,13162,1,1,klarner_slers
+2017-VA-state_house-81,general,kimberly-anne-tucker,Kimberly Anne Tucker,Kimberly Anne Tucker,D,,D,9127,,,klarner_slers
+2017-VA-state_house-82,general,jason-miyares,Jason Miyares,Jason S. Miyares,R,,R,16048,1,1,klarner_slers
+2017-VA-state_house-82,general,leigh-anne-bowling,Leigh Anne Bowling,Leigh Anne Bowling,D,,D,11174,,,klarner_slers
+2017-VA-state_house-83,general,chris-stolle,Chris Stolle,Chris P. Stolle,R,,R,13173,1,1,klarner_slers
+2017-VA-state_house-83,general,david-rose-carmack,David Rose-Carmack,David E. Rose-Carmack,D,,D,10077,,,klarner_slers
+2017-VA-state_house-84,general,glenn-davis,Glenn Davis,Glenn R. Davis Jr.,R,,R,10835,1,1,klarner_slers
+2017-VA-state_house-84,general,veronica-coleman,Veronica Coleman,Veronica R. Coleman,D,,D,10093,,,klarner_slers
+2017-VA-state_house-85,general,cheryl-turpin,Cheryl Turpin,Cheryl B. Turpin,D,,D,11843,,1,klarner_slers
+2017-VA-state_house-85,general,n-d-holcomb,N. D. Holcomb,N. D. Holcomb III,R,,R,11454,,,klarner_slers
+2017-VA-state_house-85-special,general,rocky-holcomb,Rocky Holcomb,Rocky Holcomb,R,,R,3301,,1,ballotpedia
+2017-VA-state_house-85-special,general,cheryl-turpin,Cheryl Turpin,Cheryl Turpin,D,,D,2939,,,ballotpedia
+2017-VA-state_house-85-special,general,,Write-in,Write-in,O,Other,O,7,,,ballotpedia
+2017-VA-state_house-86,general,jennifer-boysko,Jennifer Boysko,Jennifer B. Boysko,D,,D,16865,1,1,klarner_slers
+2017-VA-state_house-86,general,linda-schulz,Linda Schulz,Linda C. Schulz,R,,R,7707,,,klarner_slers
+2017-VA-state_house-87,general,john-bell-va,John Bell,John J. Bell,D,,D,18234,1,1,klarner_slers
+2017-VA-state_house-87,general,subba-kolla,Subba Kolla,Subba R. Kolla,R,,R,11236,,,klarner_slers
+2017-VA-state_house-88,general,mark-cole,Mark Cole,Mark L. Cole,R,,R,14022,1,1,klarner_slers
+2017-VA-state_house-88,general,steve-aycock,Steve Aycock,Steve R. Aycock,D,,D,9918,,,klarner_slers
+2017-VA-state_house-88,general,amanda-blalock,Amanda Blalock,Amanda M. Blalock,O,,O,2373,,,klarner_slers
+2017-VA-state_house-88,general,gerald-anderson,Gerald Anderson,Gerald L. Anderson,O,,O,255,,,klarner_slers
+2017-VA-state_house-89,general,jerrauld-corey-jones,Jerrauld Corey Jones,Jerrauld C. Jones,D,,D,16541,,1,klarner_slers
+2017-VA-state_house-89,general,terry-hurst,Terry Hurst,Terry Richard Hurst,O,,O,2944,,,klarner_slers
+2017-VA-state_house-9,general,charles-poindexter,Charles Poindexter,Charles D. Poindexter,R,,R,16413,1,1,klarner_slers
+2017-VA-state_house-9,general,stephanie-cook,Stephanie Cook,Stephanie C. Cook,D,,D,6916,,,klarner_slers
+2017-VA-state_house-90,general,joseph-lindsey,Joseph Lindsey,Joseph C. Lindsey,D,,D,15996,1,1,klarner_slers
+2017-VA-state_house-91,general,gordon-helsel,Gordon Helsel,Gordon C. Helsel Jr.,R,,R,13877,1,1,klarner_slers
+2017-VA-state_house-91,general,michael-wade,Michael Wade,Michael B. Wade,D,,D,10764,,,klarner_slers
+2017-VA-state_house-92,general,jeion-ward,Jeion Ward,Jeion A. Ward,D,,D,18873,1,1,klarner_slers
+2017-VA-state_house-93,general,michael-paul-mullin,Michael Paul Mullin,Michael P. Mullin,D,,D,15988,,1,klarner_slers
+2017-VA-state_house-93,general,heather-cordasco,Heather Cordasco,Heather L. Cordasco,R,,R,10625,,,klarner_slers
+2017-VA-state_house-94,general,david-yancey,David Yancey,David E. Yancey,R,,R,11601,1,1,klarner_slers
+2017-VA-state_house-94,general,shelly-simonds,Shelly Simonds,Shelly A. Simonds,D,,D,11591,,,klarner_slers
+2017-VA-state_house-95,general,marcia-price,Marcia Price,Marcia S. Price,D,,D,15766,1,1,klarner_slers
+2017-VA-state_house-96,general,brenda-pogge,Brenda Pogge,Brenda L. Pogge,R,,R,19841,1,1,klarner_slers
+2017-VA-state_house-96,general,kelly-delucia,Kelly Delucia,Kelly A. Delucia,D,,D,14947,,,klarner_slers
+2017-VA-state_house-97,general,christopher-peace,Christopher Peace,Christopher K. Peace,R,,R,24363,1,1,klarner_slers
+2017-VA-state_house-97,general,cori-johnson,Cori Johnson,Cori E. Johnson,D,,D,9319,,,klarner_slers
+2017-VA-state_house-98,general,keith-hodges,Keith Hodges,M. Keith Hodges,R,,R,18561,1,1,klarner_slers
+2017-VA-state_house-98,general,sheila-crowley,Sheila Crowley,Sheila Crowley,D,,D,9945,,,klarner_slers
+2017-VA-state_house-99,general,margaret-bevans-ransone,Margaret Bevans Ransone,Margaret Bevans Ransone,R,,R,16548,1,1,klarner_slers
+2017-VA-state_house-99,general,francis-edwards,Francis Edwards,Francis Nicholas Edwards,D,,D,10043,,,klarner_slers
+2017-VA-state_senate-22-special,general,mark-peake,Mark Peake,Mark Peake,R,,R,13713,,1,ballotpedia
+2017-VA-state_senate-22-special,general,ryant-washington,Ryant Washington,Ryant Washington,D,,D,10226,,,ballotpedia
+2017-VA-state_senate-22-special,general,joe-hines,Joe Hines,Joe Hines,O,Independent,O,1884,,,ballotpedia
+2017-VA-state_senate-22-special,general,,Write-in,Write-in,O,Other,O,19,,,ballotpedia
+2017-VA-state_senate-9-special,general,jennifer-mcclellan,Jennifer McClellan,Jennifer McClellan,D,,D,7849,,1,ballotpedia
+2017-VA-state_senate-9-special,general,corey-maurice-fauconier,Corey Maurice Fauconier,Corey Maurice Fauconier,O,Libertarian,O,692,,,ballotpedia
+2017-VA-state_senate-9-special,general,,Write-in,Write-in,O,Other,O,55,,,ballotpedia
+2017-WA-state_house-31-special,general,morgan-irwin,Morgan Irwin,Morgan Irwin,R,,R,16711,,1,ballotpedia
+2017-WA-state_house-31-special,general,nate-lowry,Nate Lowry,Nate Lowry,D,,D,12309,,,ballotpedia
+2017-WA-state_house-48-special,general,vandana-slatter,Vandana Slatter,Vandana Slatter,D,,D,22334,,1,ballotpedia
+2017-WA-state_house-48-special,general,ciaran-dougherty,Ciaran Dougherty,Ciaran Dougherty,O,Libertarian,O,7812,,,ballotpedia
+2017-WA-state_house-7-special,general,jacquelin-maycumber,Jacquelin Maycumber,Jacquelin Maycumber,R,,R,25039,,1,ballotpedia
+2017-WA-state_house-7-special,general,susan-swanson,Susan Swanson,Susan Swanson,D,,D,12122,,,ballotpedia
+2017-WA-state_senate-31-special,general,phil-fortunato,Phil Fortunato,Phil Fortunato,R,,R,16893,,1,ballotpedia
+2017-WA-state_senate-31-special,general,michelle-rylands,Michelle Rylands,Michelle Rylands,D,,D,12574,,,ballotpedia
+2017-WA-state_senate-37-special,general,rebecca-saldana,Rebecca Saldaña,Rebecca Saldaña,D,,D,29811,,1,ballotpedia
+2017-WA-state_senate-48-special,general,patty-kuderer,Patty Kuderer,Patricia Kuderer,D,,D,21212,,1,ballotpedia
+2017-WA-state_senate-48-special,general,michelle-darnell,Michelle Darnell,Michelle Darnell,O,Libertarian,O,9553,,,ballotpedia
+2017-WA-state_senate-7-special,general,shelly-short,Shelly Short,Shelly Short,R,,R,25444,,1,ballotpedia
+2017-WA-state_senate-7-special,general,karen-hardy,Karen Hardy,Karen Hardy,D,,D,11814,,,ballotpedia

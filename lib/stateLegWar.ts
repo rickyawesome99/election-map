@@ -1,11 +1,11 @@
 import "server-only";
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
-import { stateLegResults } from "@/data/stateLegResults";
+import { stateLegResults } from "@/lib/stateLegResults";
 import { stateLegDistricts, UNICAMERAL_STATES, type Chamber } from "@/data/stateLegDistricts";
 import { stateLegHistoricalMaps } from "@/data/stateLegHistoricalMaps";
-import { stateLegPresByEra } from "@/data/stateLegPresByEra";
-import { stateLegPres2012ByEra } from "@/data/stateLegPres2012ByEra";
+import { stateLegPresByEra } from "@/lib/stateLegPresByEra";
+import { stateLegPres2012ByEra } from "@/lib/stateLegPres2012ByEra";
 import { stateLegBallot2012, type LegBallot2012 } from "@/data/stateLegBallot2012";
 import { statesData } from "@/data/statesData";
 import { allocateByRecord, calculateStateModel, computeWarTable, crossRecordStart, getTplFit, raceTypeWeightsFor, recencyDecayFor, warCandidateKey, WAR_CROSS_K, type EffectRace } from "@/lib/tplCompute";
@@ -47,7 +47,7 @@ import { shortDistrictName } from "@/lib/stateLegAtlas";
  * only a governor's race or the other chamber beside it leans on the modelled baseline.
  *
  * THE MODELLED BASELINE. The presidential margin on the lines the race was run on (nearest
- * presidential year, data/stateLegPresByEra.ts; 2012 and 2016 interpolated for a 2012–2015 race) moved
+ * presidential year, lib/stateLegPresByEra.ts; 2012 and 2016 interpolated for a 2012–2015 race) moved
  * from that year's national environment to the race's own (getTplFit().E). Used for the 1 − w share, and alone where the seat has no usable
  * precinct figure.
  *
@@ -315,7 +315,7 @@ function sitePres(abbr: string, chamber: Chamber, key: string, year: number): { 
 
 const pres2012Index = new Map<string, { published: Record<string, LegBallot2012>; overlay: Record<string, [number, number]> }>();
 /** The 2012 presidential margin on the lines the seat's 2012–2015 elections were run on: the published result by
- *  legislative district (data/stateLegBallot2012.ts), else the overlay (data/stateLegPres2012ByEra.ts). */
+ *  legislative district (data/stateLegBallot2012.ts), else the overlay (lib/stateLegPres2012ByEra.ts). */
 function sitePres2012(abbr: string, chamber: Chamber, key: string, year: number): number | null {
   const ck = `${abbr}|${chamber}|${year}`;
   if (!pres2012Index.has(ck)) pres2012Index.set(ck, {

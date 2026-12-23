@@ -1,7 +1,8 @@
 import type { MetadataRoute } from "next";
 import { SITE_URL } from "@/lib/siteUrl";
-import { countyPresidentialData } from "@/data/countyPresidentialData";
+import { countyPresidentialData } from "@/lib/countyPresidentialData";
 import { getAllCandidateSlugs } from "@/lib/candidateIndex";
+import { candidateAddress } from "@/lib/candidatePages";
 import { getAllStateLegCandidateSlugs } from "@/lib/stateLegCandidateIndex";
 import { statewideOwnPeople } from "@/lib/statewideCandidatePages";
 // Each dynamic route's own page list, so the sitemap cannot drift from what the site builds.
@@ -50,7 +51,7 @@ export default async function sitemap({ id }: { id: number | string | Promise<nu
   const n = Number((await id) ?? 0);
   if (n > 0) {
     const slugs = getAllStateLegCandidateSlugs().sort().slice((n - 1) * SITEMAP_CHUNK, n * SITEMAP_CHUNK);
-    return slugs.map((slug) => ({ url: `${SITE_URL}/candidates/${slug}` }));
+    return [...new Set(slugs.map(candidateAddress))].map((slug) => ({ url: `${SITE_URL}/candidates/${slug}` }));
   }
   const paths: string[] = [...STATIC];
   for (const year of YEAR_PAGE_YEARS.slice(1)) paths.push(`/years/${year}`);
@@ -81,9 +82,9 @@ export default async function sitemap({ id }: { id: number | string | Promise<nu
   for (const m of methodologyPages()) paths.push(m.model.length ? `/methodology/${m.model[0]}` : "/methodology");
   paths.push("/sources");
   // Built on request rather than ahead of time, but every one of them is a real page.
-  for (const slug of getAllCandidateSlugs()) paths.push(`/candidates/${slug}`);
+  for (const slug of getAllCandidateSlugs()) paths.push(`/candidates/${candidateAddress(slug)}`);
   // Down-ballot statewide candidates with no federal or legislative page (lib/statewideCandidatePages.ts).
-  for (const p of statewideOwnPeople()) paths.push(`/candidates/${p.ownSlug}`);
+  for (const p of statewideOwnPeople()) paths.push(`/candidates/${candidateAddress(p.ownSlug)}`);
   for (const fips of Object.keys(countyPresidentialData)) paths.push(countyHref(fips));
 
   return [...new Set(paths)].map((path) => ({ url: `${SITE_URL}${path}` }));

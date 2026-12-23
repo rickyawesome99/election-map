@@ -1,12 +1,11 @@
 import "server-only";
-import { governorData, senateData, type RaceForecast } from "@/data/forecastData";
-import { houseData } from "@/lib/locked2026HousePast"; // House past results as at the 2026 lock
+import { governorData, houseData, senateData, type RaceForecast } from "@/lib/raceData";
 
-import { countyPresidentialData } from "@/lib/locked2026CountyData";
+import { countyPresidentialData } from "@/lib/countyPresidentialData";
 import { contestOf, forecastRace, type Contest } from "@/lib/forecast";
 import { calculateCountyModel, getNationalEnvironment } from "@/lib/tplCompute";
 import { countyDistrictShares2026, projectAll } from "@/lib/turnoutModel";
-import { houseDistrictCountyRowsAtLock } from "@/lib/locked2026HouseDistrictCounty";
+import { housePieceFileRows } from "@/lib/standard/countyFiles";
 import { ABBR_TO_FIPS } from "@/lib/fips";
 import type { CountyMapEntry } from "@/components/PastElectionCountyMap";
 
@@ -105,7 +104,7 @@ function countyLean(fips: string): { lean: number; basis: ProjectedCounty["leanB
 let pieceDeviationCache: Map<string, number> | null = null;
 function pieceDeviations(): Map<string, number> {
   if (pieceDeviationCache) return pieceDeviationCache;
-  const rows = houseDistrictCountyRowsAtLock().filter((r) => r.year === "2024" && r.status !== "missing"); // rows as at the 2026 lock
+  const rows = housePieceFileRows("house_pieces").filter((r) => r.year === "2024" && r.status !== "missing");
   const byCounty = new Map<string, { district: string; dem: number; gop: number; total: number }[]>();
   for (const r of rows) {
     const fips = ABBR_TO_FIPS[r.state];

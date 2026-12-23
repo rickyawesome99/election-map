@@ -3,8 +3,8 @@
 //   npx tsx --conditions=react-server scripts/project2012/model-snapshot.ts /path/out.json
 import { writeFileSync } from "fs";
 import { statesData } from "@/data/statesData";
-import { houseData } from "@/data/forecastData";
-import { countyPresidentialData } from "@/data/countyPresidentialData";
+import { houseData } from "@/lib/raceData";
+import { countyPresidentialData } from "@/lib/countyPresidentialData";
 import { calculateStateModel, calculateDistrictTpl, calculateCountyModel, computeWarTable } from "@/lib/tplCompute";
 import { computeLegWarTable } from "@/lib/stateLegWar";
 const out: Record<string, unknown> = {};

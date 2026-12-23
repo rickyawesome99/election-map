@@ -1,13 +1,12 @@
 import "server-only";
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
-import { houseDistrictCountyRowsAtLock } from "@/lib/locked2026HouseDistrictCounty";
-import { countyPresidentialData } from "@/lib/locked2026CountyData";
-import { countySenateData } from "@/lib/locked2026CountyData";
-import { countyGovernorData } from "@/lib/locked2026CountyData";
-import { countyHouseData } from "@/data/countyHouseData";
-import { senateData, governorData } from "@/data/forecastData";
-import { houseData } from "@/lib/locked2026HousePast"; // House past results as at the 2026 lock
+import { housePieceFileRows } from "@/lib/standard/countyFiles";
+import { countyPresidentialData } from "@/lib/countyPresidentialData";
+import { countySenateData } from "@/lib/countySenateData";
+import { countyGovernorData } from "@/lib/countyGovernorData";
+import { countyHouseData } from "@/lib/countyHouseData";
+import { senateData, governorData, houseData } from "@/lib/raceData";
 
 import { forecastSummariesFor } from "@/lib/forecast";
 import { FIPS_TO_STATE } from "@/lib/fips";
@@ -196,8 +195,7 @@ export function countyDistrictShares2026(): CountyShare[] {
 /** Shares for a past year from the district-by-county results file (a county piece's share of the
  *  county's House votes); used by the backtest. Counties whose pieces recorded no votes are split evenly. */
 export function countyDistrictSharesFor(year: number): CountyShare[] {
-  // The rows as they stood at the 2026 lock (six districts were repaired afterwards; see lib/locked2026HouseDistrictCounty.ts).
-  const rows = houseDistrictCountyRowsAtLock().filter((r) => Number(r.year) === year && r.status !== "missing");
+  const rows = housePieceFileRows("house_pieces").filter((r) => Number(r.year) === year && r.status !== "missing");
   const byCounty = new Map<string, { district: string; total: number }[]>();
   for (const r of rows) {
     const st = STATE_FIPS_BY_ABBR[r.state];

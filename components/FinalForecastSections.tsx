@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { senateData, houseData, governorData, electionYear } from "@/data/forecastData";
+import { senateData, houseData, governorData, electionYear } from "@/lib/raceData";
 import { alignedParty } from "@/data/raceEligibility";
 import { forecastRace, raceCard, getRaceForecastHistory } from "@/lib/final2026";
 import { ForecastCalculationCard, FundraisingLedgerSection, LedgerSectionHead, LedgerSubhead, RacePollsSection } from "@/components/RaceDetailSections";

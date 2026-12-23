@@ -2,8 +2,8 @@
 
 import { useMemo } from "react";
 import type { StateLegDistrict } from "@/data/stateLegDistricts";
-import type { StateLegDistrictResult } from "@/data/stateLegResults";
-import type { StateLegPres2024, MapViewMode } from "@/data/stateLegPres2024";
+import type { StateLegDistrictResult } from "@/lib/stateLegResultTypes";
+import type { StateLegPres2024, MapViewMode } from "@/lib/stateLegPres2024Types";
 import { seatsUpIn } from "@/lib/stateLegUpcoming";
 import { ELECTION_YEAR as electionYear } from "@/lib/electionYear";
 import { isUnassignedResultKey } from "@/lib/stateLegDistrictKey";

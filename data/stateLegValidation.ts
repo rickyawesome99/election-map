@@ -2,35 +2,35 @@
 // Holdout of the state legislative district projection: each district's lean from years before Y, projected into Y
 // with the fitted environment and the race's actual incumbent; scored on contested districts on today's lines.
 export const STATE_LEG_VALIDATION = {
-  "generatedAt": "2026-11-03",
+  "generatedAt": "2026-12-23",
   "rows": [
     {
       "year": 2022,
       "n": 2651,
-      "bias": -0.21,
-      "mae": 5.63,
-      "maeAfterIncumbency": 5.19,
-      "incumbencyPts": 3.31,
-      "incumbentRaces": 1647,
-      "sigma": 7.09,
-      "sigmaRobust": 5.92,
-      "stateShock": 3.23,
-      "sigmaWithin": 6.31,
+      "bias": -1.83,
+      "mae": 5.74,
+      "maeAfterIncumbency": 5.26,
+      "incumbencyPts": 3.45,
+      "incumbentRaces": 1646,
+      "sigma": 7.15,
+      "sigmaRobust": 6.06,
+      "stateShock": 3.34,
+      "sigmaWithin": 6.32,
       "chambers": 65
     },
     {
       "year": 2024,
-      "n": 3347,
-      "bias": 0.41,
-      "mae": 4.76,
-      "maeAfterIncumbency": 4.67,
-      "incumbencyPts": 1.34,
-      "incumbentRaces": 2276,
-      "sigma": 6.75,
-      "sigmaRobust": 4.98,
-      "stateShock": 3.53,
-      "sigmaWithin": 5.76,
-      "chambers": 75
+      "n": 3352,
+      "bias": 1.36,
+      "mae": 4.84,
+      "maeAfterIncumbency": 4.74,
+      "incumbencyPts": 1.4,
+      "incumbentRaces": 2356,
+      "sigma": 6.81,
+      "sigmaRobust": 5.02,
+      "stateShock": 3.74,
+      "sigmaWithin": 5.69,
+      "chambers": 76
     }
   ]
 } as const;

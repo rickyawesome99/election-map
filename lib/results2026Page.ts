@@ -1,8 +1,9 @@
 import "server-only";
+import { pastFileRows } from "@/lib/standard/records";
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
-import { countyPresidentialData } from "@/data/countyPresidentialData";
-import { districtPresidentialData } from "@/data/districtPresidentialData";
+import { countyPresidentialData } from "@/lib/countyPresidentialData";
+import { districtPresidentialData } from "@/lib/districtPresidentialData";
 import { statesData } from "@/data/statesData";
 import { stateLegDistricts, UNICAMERAL_STATES, type Chamber } from "@/data/stateLegDistricts";
 import { houseVoteForYear } from "@/lib/genericBallotPopularVote";
@@ -12,14 +13,17 @@ import { districtResults2026 } from "@/lib/stateLegResults2026";
 import { chamberDistrictHref } from "@/lib/statePageLinks";
 import { tplInputs2026 } from "@/lib/tpl2026Inputs";
 import { parseCsv } from "@/lib/turnout";
+import { housePieceFileRows } from "@/lib/standard/countyFiles";
 import type { R26Certification, R26CloseRace, R26County, R26CountySlice, R26Office, R26Race, R26Recount, R26StateRow, R26Votes, Results2026Data } from "@/lib/results2026Types";
+import { pres2026LinesFileRows, presByVintageFileRows } from "@/lib/standard/districtFiles";
+import { results2026SeatRows } from "@/lib/results2026Seats";
 
 // ── The 2026 Results page (/results) ──────────────────────────────────────────
 // Everything the page shows, from files already on disk; nothing here reads a feed or the clock.
 //   2026 counts      data-entry/results_2026_seats.csv (`npm run results-snapshot`), the county sums in
 //                    data/generated/tpl-inputs-2026.json, state legislatures via lib/stateLegResults2026.ts
 //   baselines        2024 president by state (president_past_results.csv), by 2026 House district
-//                    (house_pres_2026_dist.csv) and by county (data/countyPresidentialData.ts); each
+//                    (house_pres_2026_dist.csv) and by county (lib/countyPresidentialData.ts); each
 //                    seat's last election (house/senate/governor_past_results.csv)
 //   certification    data-entry/certification_2026.csv and recounts_2026.csv, kept by hand: update
 //                    them and CERTIFICATION_AS_OF together.
@@ -33,27 +37,27 @@ const pct = (d: number, r: number, t: number) => (t > 0 ? ((r - d) / t) * 100 : 
 const r2 = (v: number) => Math.round(v * 100) / 100;
 const votes = (d: number, r: number, total: number): R26Votes => ({ d, r, total, margin: r2(pct(d, r, total)) });
 
-const seatsCsv = () => parseCsv(readFileSync(join(process.cwd(), "data-entry", "results_2026_seats.csv"), "utf8"));
+const seatsCsv = () => results2026SeatRows();
 
 // ── Baselines ─────────────────────────────────────────────────────────────────
 
 function presByState(): Map<string, R26Votes> {
   const out = new Map<string, R26Votes>();
-  for (const r of parseCsv(readFileSync(join(process.cwd(), "data-entry", "president_past_results.csv"), "utf8"))) {
+  for (const r of pastFileRows("president")) {
     if (r.year === "2024" && r.state_abbr.length === 2) out.set(r.state_abbr, votes(num(r.dem_votes), num(r.rep_votes), num(r.total_votes)));
   }
   return out;
 }
 
 function presByDistrict(): Map<string, R26Votes> {
-  return new Map(parseCsv(readFileSync(join(process.cwd(), "data-entry", "house_pres_2026_dist.csv"), "utf8")).map((r) => [r.code, votes(num(r.pres24_dem), num(r.pres24_rep), num(r.pres24_total))]));
+  return new Map(pres2026LinesFileRows().map((r) => [r.code, votes(num(r.pres24_dem), num(r.pres24_rep), num(r.pres24_total))]));
 }
 
 type Prev = NonNullable<R26Race["prev"]>;
 
 /** The seat's own last election: the latest earlier row of the seat's class (a special counts). */
 function senatePrev(): (state: string, special: boolean) => Prev | null {
-  const rows = parseCsv(readFileSync(join(process.cwd(), "data-entry", "senate_past_results.csv"), "utf8")).filter((r) => Number(r.year) < 2026);
+  const rows = pastFileRows("senate").filter((r) => Number(r.year) < 2026);
   // The seats up in 2026 are Class 2; the two specials (Florida, Ohio) fill Class 3 seats.
   return (state, special) => {
     const own = rows.filter((r) => r.state_abbr === state && r.class === (special ? "3" : "2")).sort((a, b) => Number(b.year) - Number(a.year))[0];
@@ -62,7 +66,7 @@ function senatePrev(): (state: string, special: boolean) => Prev | null {
 }
 
 function governorPrev(): (state: string) => Prev | null {
-  const rows = parseCsv(readFileSync(join(process.cwd(), "data-entry", "governor_past_results.csv"), "utf8")).filter((r) => Number(r.year) < 2026 && !/recall/i.test(r.type));
+  const rows = pastFileRows("governor").filter((r) => Number(r.year) < 2026 && !/recall/i.test(r.type));
   return (state) => {
     const own = rows.filter((r) => r.state_abbr === state).sort((a, b) => Number(b.year) - Number(a.year))[0];
     return own ? statewidePrev(own, /special/i.test(own.type)) : null;
@@ -81,7 +85,7 @@ function statewidePrev(row: Record<string, string>, special: boolean): Prev {
 function housePrev(): Map<string, Prev> {
   const base = house2024Baselines();
   const out = new Map<string, Prev>();
-  for (const row of parseCsv(readFileSync(join(process.cwd(), "data-entry", "house_past_results.csv"), "utf8"))) {
+  for (const row of pastFileRows("house")) {
     if (row.year !== "2024") continue;
     const dem = slotCandidate(row.dem_candidate), rep = slotCandidate(row.rep_candidate);
     const dv = num(row.dem_votes), rv = num(row.rep_votes);
@@ -97,7 +101,7 @@ function housePrev(): Map<string, Prev> {
 /** Districts whose lines really moved between the 2024 and 2026 maps: the presidential total differs. */
 function movedDistricts(): Set<string> {
   const redrawn = new Set(parseCsv(readFileSync(join(process.cwd(), "data-entry", "house_redistrict.csv"), "utf8")).filter((r) => r.new_26 === "Yes").map((r) => r.district_name));
-  const presOld = new Map(parseCsv(readFileSync(join(process.cwd(), "data-entry", "pres_by_boundary_vintage.csv"), "utf8")).filter((r) => r.boundary_year === "2024" && r.pres_year === "2024").map((r) => [r.district_name, num(r.total_votes)]));
+  const presOld = new Map(presByVintageFileRows().filter((r) => r.boundary_year === "2024" && r.pres_year === "2024").map((r) => [r.district_name, num(r.total_votes)]));
   const moved = new Set<string>();
   for (const [code, p] of presByDistrict()) if (redrawn.has(code) && presOld.has(code) && presOld.get(code) !== p.total) moved.add(code);
   return moved;
@@ -143,7 +147,7 @@ function buildRaces(rows: Record<string, string>[]): R26Race[] {
  *  House margin covers only part of it: left off the map. */
 function partialHouseCounties(eligible: Set<string>): Set<string> {
   const sum = new Map<string, { ok: number; other: number; blank: boolean }>();
-  for (const r of parseCsv(readFileSync(join(process.cwd(), "data-entry", "results-2026", "house_district_county_results_2026.csv"), "utf8"))) {
+  for (const r of housePieceFileRows("house_pieces_2026")) {
     const s = sum.get(r.county_fips) ?? { ok: 0, other: 0, blank: false };
     const total = num(r.total);
     if (eligible.has(`${r.state}-${r.district.padStart(2, "0")}`)) s.ok += total;

@@ -23,7 +23,7 @@ import { getTplFit, getEnvironmentModel, winProbabilityD } from "@/lib/tplComput
 import { nationalEnvironmentHistory } from "@/data/nationalEnvironmentHistory";
 import { FORECAST_CONSTANTS as F } from "@/data/tplModelData";
 import { stateLegDistricts, UNICAMERAL_STATES, type Chamber } from "@/data/stateLegDistricts";
-import { stateLegResults } from "@/data/stateLegResults";
+import { stateLegResults } from "@/lib/stateLegResults";
 import { stateLegHistoricalMaps } from "@/data/stateLegHistoricalMaps";
 import { indexByNormalizedKey, lookupByDistrictCode } from "@/lib/stateLegDistrictKey";
 

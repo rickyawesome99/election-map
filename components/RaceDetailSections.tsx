@@ -1173,6 +1173,9 @@ export function HouseOnlyRecentStatewideResultsSection({
     raceHref?: string;
     demCandidate?: string;
     repCandidate?: string;
+    /** The standard name to print where the source spelling differs. */
+    demShown?: string;
+    repShown?: string;
     /** Who sits in each slot when it is not a Democrat / Republican ("I"); statewide offices only. */
     demLabel?: string;
     repLabel?: string;
@@ -1257,7 +1260,7 @@ export function HouseOnlyRecentStatewideResultsSection({
               {/* Dem row */}
               <div className="flex items-baseline gap-2 mb-1">
                 <span className="text-sm font-semibold min-w-0 flex-1 truncate" style={{ color: "var(--party-dem)" }}>
-                  {res.demCandidate ? <CandidateLink name={res.demCandidate} state={state} className="hover:underline" /> : "Democratic Candidate"} ({res.demLabel ?? "D"})
+                  {res.demCandidate ? <CandidateLink name={res.demCandidate} state={state} className="hover:underline">{res.demShown ?? res.demCandidate}</CandidateLink> : "Democratic Candidate"} ({res.demLabel ?? "D"})
                 </span>
                 <div className="flex items-baseline gap-1 ml-auto shrink-0">
                   <span className="text-sm font-bold tabular-nums w-12" style={{ color: "var(--party-dem)" }}>
@@ -1272,7 +1275,7 @@ export function HouseOnlyRecentStatewideResultsSection({
               {/* Rep row */}
               <div className={`flex items-baseline gap-2 ${hasDiffs ? "mb-1.5" : ""}`}>
                 <span className="text-sm font-semibold min-w-0 flex-1 truncate" style={{ color: "var(--party-rep)" }}>
-                  {res.repCandidate ? <CandidateLink name={res.repCandidate} state={state} className="hover:underline" /> : "Republican Candidate"} ({res.repLabel ?? "R"})
+                  {res.repCandidate ? <CandidateLink name={res.repCandidate} state={state} className="hover:underline">{res.repShown ?? res.repCandidate}</CandidateLink> : "Republican Candidate"} ({res.repLabel ?? "R"})
                 </span>
                 <div className="flex items-baseline gap-1 ml-auto shrink-0">
                   <span className="text-sm font-bold tabular-nums w-12" style={{ color: "var(--party-rep)" }}>

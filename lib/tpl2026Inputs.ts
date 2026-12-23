@@ -21,7 +21,7 @@ export interface Tpl2026Race {
   id: string;
   label: string;
   special: boolean;
-  /** House: key into data/districtPresidentialData.ts ("201"). */
+  /** House: key into lib/districtPresidentialData.ts ("201"). */
   districtId?: string;
   demPct: number;
   repPct: number;

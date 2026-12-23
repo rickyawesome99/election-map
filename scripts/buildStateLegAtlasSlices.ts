@@ -17,9 +17,9 @@ import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from "fs";
 import { join } from "path";
 import { stateLegDistricts, UNICAMERAL_STATES, type Chamber } from "../data/stateLegDistricts";
 import { stateLegDemographics } from "../data/stateLegDemographics";
-import { stateLegPres2024 } from "../data/stateLegPres2024";
-import { stateLegPresByEra } from "../data/stateLegPresByEra";
-import { stateLegResults } from "../data/stateLegResults";
+import { stateLegPres2024 } from "@/lib/stateLegPres2024";
+import { stateLegPresByEra } from "@/lib/stateLegPresByEra";
+import { stateLegResults } from "@/lib/stateLegResults";
 import { stateLegRedistricting } from "../data/stateLegRedistricting";
 import { stateLegHistoricalMaps } from "../data/stateLegHistoricalMaps";
 import { stateLegCalendar } from "../data/stateLegCalendar";
@@ -33,7 +33,7 @@ import type { StateLegTplPageData } from "../components/tpl/types";
 import { stateLegMoneyHistory } from "../lib/stateLegMoney";
 import { getNationalEnvironment } from "../lib/tplCompute";
 import { compareDistrictKeys, type AtlasChamber, type AtlasDistrict, type AtlasEra, type AtlasPresVote, type AtlasResult, type AtlasSpecial } from "../lib/stateLegAtlas";
-import specialElections from "../data/specialElections.json";
+import { standardSpecials } from "../lib/standard/specials";
 import { indexByNormalizedKey, lookupByDistrictCode, normalizeDistrictKey } from "../lib/stateLegDistrictKey";
 
 const OUT_ROOT = join(process.cwd(), "public", "state-leg-atlas");
@@ -102,7 +102,7 @@ function buildChamber(abbr: string, chamber: Chamber): AtlasChamber | null {
   type SpecialRow = { id: string; office: string; state: string; seat: string; date: string; round: string; total_votes?: number; candidates?: unknown[] };
   const chamberSpecials = new Map<string, SpecialRow[]>();
   const rosterKeys = new Set(roster.map((d) => normalizeDistrictKey(d.number)));
-  for (const sp of specialElections as SpecialRow[]) {
+  for (const sp of standardSpecials() as SpecialRow[]) {
     if (sp.state !== abbr || sp.office !== `state-${chamber}`) continue;
     const k = specialDistrictKey(abbr, chamber, sp.seat, rosterKeys);
     chamberSpecials.set(k, [...(chamberSpecials.get(k) ?? []), sp]);

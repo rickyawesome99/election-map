@@ -113,8 +113,8 @@ function districtCard({ district, result }: HoveredDistrict): CountyTooltipProps
   const leader = margin > 0 ? repParty : demParty;
   return {
     kind: "result", title: district.name, margin: rowMargin(result), totalVotes: result.totalVotes ?? null,
-    dem: side(result.demCandidate, demParty, "Democrat", result.demPct, result.demVotes, result.demIncumbent),
-    rep: side(result.repCandidate, repParty, "Republican", result.repPct, result.repVotes, result.repIncumbent),
+    dem: side(result.demShown ?? result.demCandidate, demParty, "Democrat", result.demPct, result.demVotes, result.demIncumbent),
+    rep: side(result.repShown ?? result.repCandidate, repParty, "Republican", result.repPct, result.repVotes, result.repIncumbent),
     ...(second ? { third: { name: second.name, tag: second.party === "I" ? (second.partyLabel?.[0] ?? "I") : second.party, votes: second.votes, pct: second.pct }, lead: { party: leader, letter: leader, size: Math.abs(margin) } } : {}),
   };
 }

@@ -1,10 +1,8 @@
 import "server-only";
-import { readFileSync } from "node:fs";
-import { join } from "node:path";
-import { governorNoElection, senateData, senateHoldovers, senateNoElection, type NoElectionEntry, type RaceType } from "@/data/forecastData";
-import { parseCsv } from "@/lib/turnout";
+import { governorNoElection, senateData, senateHoldovers, senateNoElection, type NoElectionEntry, type RaceType } from "@/lib/raceData";
 import { results2026Page } from "@/lib/results2026Page";
 import type { ChamberPageData, ChamberPopularVote, ChamberSeat, SeatParty } from "@/lib/chamberPageTypes";
+import { results2026SeatRows } from "@/lib/results2026Seats";
 
 // ── The /house, /senate and /governor pages ───────────────────────────────────
 // One row per seat in the chamber: who held it going into the 2026 election, the final forecast,
@@ -47,7 +45,7 @@ export function buildChamberPage(office: RaceType): ChamberPageData {
   // Votes over the races on the ballot, by the file's party columns (an independent standing in
   // for a Democrat with none opposite is already on the Democratic side there).
   const pv = { partyD: 0, partyR: 0, total: 0, races: 0 };
-  for (const r of parseCsv(readFileSync(join(process.cwd(), "data-entry", "results_2026_seats.csv"), "utf8"))) {
+  for (const r of results2026SeatRows()) {
     if (r.office !== office) continue;
     asOf = Math.max(asOf, Date.parse(r.fetched_at) || 0);
     const demParty = party(r.dem_party) ?? "D", repParty = party(r.rep_party) ?? "R";

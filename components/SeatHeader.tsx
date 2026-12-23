@@ -35,8 +35,8 @@ export function lastElection(results: PastResult[] | undefined, counted?: RaceRe
   const r = [...(results ?? [])].sort((a, b) => b.year - a.year)[0];
   if (!r) return null;
   const demWon = r.demPct > r.repPct;
-  const winner = demWon ? r.demCandidate : r.repCandidate;
-  const loser = demWon ? r.repCandidate : r.demCandidate;
+  const winner = demWon ? r.demShown ?? r.demCandidate : r.repShown ?? r.repCandidate;
+  const loser = demWon ? r.repShown ?? r.repCandidate : r.demShown ?? r.demCandidate;
   if (!winner) return null;
   const demParty = r.demParty ?? "D", repParty = r.repParty ?? "R";
   const party = demWon ? demParty : repParty;

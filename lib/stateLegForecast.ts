@@ -2,8 +2,8 @@ import "server-only";
 
 import { TPL_GLOBAL_CONSTANTS as G, SEAT_HUBER_C } from "@/data/tplModelData";
 import { electionYear } from "@/data/forecastData";
-import { stateLegResults } from "@/lib/locked2026StateLegResults";
-import { stateLegPresByEra } from "@/data/stateLegPresByEra";
+import { stateLegResults } from "@/lib/stateLegResults";
+import { stateLegPresByEra } from "@/lib/stateLegPresByEra";
 import { stateLegRedistricting } from "@/data/stateLegRedistricting";
 import { stateLegHistoricalMaps } from "@/data/stateLegHistoricalMaps";
 import { stateLegDistricts, UNICAMERAL_STATES, type Chamber, type StateLegDistrict } from "@/data/stateLegDistricts";

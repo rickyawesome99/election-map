@@ -8,7 +8,7 @@ import type { ChamberMarginDetail, ChamberMarginYear, ChamberPool } from "@/lib/
 // the prebuild / predev chain) into data/generated/chamber-margins.json.
 //
 // Computing them live (lib/stateLegChamberMargin.ts) needs data/stateLegResults.ts and
-// data/stateLegPresByEra.ts, 20 MB of source that every route importing the model would then
+// lib/stateLegPresByEra.ts, 20 MB of source that every route importing the model would then
 // carry in its server bundle and parse on each cold start. The file is a few hundred KB and holds
 // exactly getChamberMargins(abbr) for each state; the live function stays the source of truth for
 // the generator and the audit page.

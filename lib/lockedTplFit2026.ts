@@ -1,6 +1,5 @@
 import "server-only";
-import fs from "node:fs";
-import { join } from "node:path";
+import { forecast2026Document } from "@/lib/standard/forecast2026";
 import type { EnvironmentModel, TplFitStateBeta } from "@/lib/tplCompute";
 
 // The TPL fit the final 2026 forecast was built on: information through 2025, per-state
@@ -10,7 +9,7 @@ import type { EnvironmentModel, TplFitStateBeta } from "@/lib/tplCompute";
 // read it, so they keep describing the forecast as it ran; the live fit (getTplFit) is a later model.
 // Never regenerate: the code that produced it is gone from the working tree.
 //
-// The path is spelled out (not passed through a helper) so Vercel's file tracing includes the file.
+// Stored as the locked_tpl_fit tables of data/forecast-2026/ and rebuilt value for value.
 
 export interface LockedTplFit2026 {
   note: string;
@@ -33,10 +32,9 @@ export interface LockedTplFit2026 {
 /** The locked model's elasticity constants (removed from TPL_GLOBAL_CONSTANTS on 2026-11-19). */
 export const LOCKED_BETA = { SHRINK: 0.5, MIN: 0.5, MAX: 1.6 } as const;
 
-const FILE = join(process.cwd(), "data", "forecast-final-2026", "tpl-fit-locked.json");
 let cache: LockedTplFit2026 | null = null;
 
 export function lockedTplFit2026(): LockedTplFit2026 {
-  cache ??= JSON.parse(fs.readFileSync(FILE, "utf8")) as LockedTplFit2026;
+  cache ??= forecast2026Document<LockedTplFit2026>("archive/tpl-fit-locked.json");
   return cache;
 }

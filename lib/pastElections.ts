@@ -1,27 +1,25 @@
 import "server-only";
-import { readFileSync } from "fs";
-import { join } from "path";
-import { parseCsv } from "@/lib/turnout";
+import { thirdCandidateFileRows } from "@/lib/standard/countyFiles";
 import { firstRoundFor, type FirstRound, type FirstRoundParty } from "@/lib/firstRound";
 import { allSpecials, specialField, specialResultRows, heldOnElectionDay, type SpecialElection } from "@/lib/specialElections";
 import {
   senateData, senateNoElection, senateHoldovers, governorData, governorNoElection, presPastResults, electionYear,
   houseData, housePastResults, houseDistrictInfo,
   type PastResult,
-} from "@/data/forecastData";
+} from "@/lib/raceData";
 import { FIPS_TO_STATE } from "@/lib/fips";
 import { seatFlipped } from "@/lib/seatFlips";
 import { houseDistrictCountyRows, houseDistrictCountyGaps, type HouseDistrictCountySource, type HouseDistrictCountyStatus } from "@/lib/houseDistrictCounty";
-import { countySenateData, type CountyYearResult } from "@/data/countySenateData";
-import { countyGovernorData } from "@/data/countyGovernorData";
-import { countyPresidentialData } from "@/data/countyPresidentialData";
+import { countySenateData, type CountyYearResult } from "@/lib/countySenateData";
+import { countyGovernorData } from "@/lib/countyGovernorData";
+import { countyPresidentialData } from "@/lib/countyPresidentialData";
 import { raceCalendar } from "@/data/raceCalendar";
 import { computeWarTable, rcvPartyVoteFor } from "@/lib/tplCompute";
 import { historicalRacePolls, historicalPresidentPolls, earlyPollsMatch, type HistoricalRacePoll } from "@/lib/racePollsHistory";
 import { candidatePhoto } from "@/lib/candidatePhotos";
 import { candidatePageHref } from "@/lib/candidatePages";
 import type { PastRaceRow } from "@/lib/pastRaceTableTypes";
-import { countyPresidentialData as countyNames } from "@/data/countyPresidentialData";
+import { countyPresidentialData as countyNames } from "@/lib/countyPresidentialData";
 import { outsideRunnerUp } from "@/data/outsideRunnerUps";
 import { raceResult2026, secondOutside, type RaceResult2026 } from "@/lib/raceResults2026";
 import { rowLead, rowMargin, signedLead, type RowRunnerUp } from "@/lib/rowMargin";
@@ -282,7 +280,7 @@ export function retiredHouseDistricts(abbr: string): RetiredHouseDistrict[] {
       return {
         geoid: s.geoid!, name: s.seatId.toUpperCase(), ...r,
         lastHref: pastElectionHref("house", s.seatId, r.lastYear) ?? null,
-        lastWinner: last ? (demWon ? last.demCandidate : last.repCandidate) ?? null : null,
+        lastWinner: last ? (demWon ? last.demShown ?? last.demCandidate : last.repShown ?? last.repCandidate) ?? null : null,
         lastWinnerParty: last ? (demWon ? last.demParty ?? "D" : last.repParty ?? "R") : null,
         lastMargin: last ? Math.abs(last.demPct - last.repPct) : null,
       };
@@ -548,8 +546,8 @@ export function pastRaceTableRows(office: PastElectionOffice, year: number): Pas
       district: seat.district ?? null,
       special: isSpecialType(r.electionType),
       redrawn: (seat.geoid ? houseDistrictInfo[seat.geoid] ?? [] : []).some((b) => b.year === year),
-      dem: { name: r.demCandidate ?? null, party: r.demParty ?? "D", pct: r.demPct, incumbent: !!r.demIncumbent },
-      rep: { name: r.repCandidate ?? null, party: r.repParty ?? "R", pct: r.repPct, incumbent: !!r.repIncumbent },
+      dem: { name: r.demShown ?? r.demCandidate ?? null, party: r.demParty ?? "D", pct: r.demPct, incumbent: !!r.demIncumbent },
+      rep: { name: r.repShown ?? r.repCandidate ?? null, party: r.repParty ?? "R", pct: r.repPct, incumbent: !!r.repIncumbent },
       margin,
       ...(runnerUp ? { runnerUp: { name: runnerUp.name, party: runnerUp.party, pct: runnerUp.pct, incumbent: false }, lead: signedLead({ ...r, runnerUp }) } : {}),
       prevMargin,
@@ -664,7 +662,7 @@ let thirdByCounty: Map<string, { name: string; tag: string; votes: number }> | n
 function countyThird(office: PastElectionOffice, year: number, isSpecial: boolean, stateAbbr: string, district: number | null, fips: string, result: CountyYearResult): PastElectionCounty["third"] {
   if (!thirdByCounty) {
     thirdByCounty = new Map();
-    for (const r of parseCsv(readFileSync(join(process.cwd(), "data-entry", "county_third_candidates.csv"), "utf8")))
+    for (const r of thirdCandidateFileRows())
       thirdByCounty.set(`${r.office}|${r.year}|${r.special}|${r.state}|${r.district}|${r.fips}`, { name: r.candidate, tag: r.party, votes: Number(r.votes) });
   }
   const t = thirdByCounty.get(`${office}|${year}|${isSpecial ? 1 : 0}|${stateAbbr}|${district ?? ""}|${fips}`);
@@ -828,7 +826,7 @@ export function getPastElection(office: PastElectionOffice, seatIdRaw: string, y
       year: prevResult.year,
       margin: pm,
       totalVotes: prevResult.totalVotes ?? null,
-      winnerName: (pWinnerDem ? prevResult.demCandidate : prevResult.repCandidate) ?? (pWinnerDem ? "Democrat" : "Republican"),
+      winnerName: (pWinnerDem ? prevResult.demShown ?? prevResult.demCandidate : prevResult.repShown ?? prevResult.repCandidate) ?? (pWinnerDem ? "Democrat" : "Republican"),
       winnerParty: (pWinnerDem ? prevResult.demParty ?? "D" : prevResult.repParty ?? "R") as Party,
       isSpecial: isSpecialType(prevResult.electionType),
     };
@@ -967,11 +965,12 @@ export function getPastElection(office: PastElectionOffice, seatIdRaw: string, y
     .map((x) => ({ label: x.stateAbbr, margin: x.margin, electoralVotes: x.electoralVotes }));
 
   const candidate = (side: "dem" | "rep"): PastElectionCandidate => {
+    // The spelling on file keys the photo, the WAR row and the page link; the standard name is what is printed.
     const name = side === "dem" ? r.demCandidate : r.repCandidate;
     const party = side === "dem" ? demParty : repParty;
     const fallback = party === "D" ? "Democratic candidate" : party === "R" ? "Republican candidate" : "Independent candidate";
     return {
-      name: name ?? fallback,
+      name: (side === "dem" ? r.demShown : r.repShown) ?? name ?? fallback,
       party,
       pct: side === "dem" ? r.demPct : r.repPct,
       votes: side === "dem" ? demVotes : repVotes,
@@ -1164,7 +1163,7 @@ function specialPastElection(office: PastElectionOffice, page: SpecialPage): Pas
     const dem = pm < 0;
     return {
       year: prevResult.year, margin: pm, totalVotes: prevResult.totalVotes ?? null,
-      winnerName: (dem ? prevResult.demCandidate : prevResult.repCandidate) ?? (dem ? "Democrat" : "Republican"),
+      winnerName: (dem ? prevResult.demShown ?? prevResult.demCandidate : prevResult.repShown ?? prevResult.repCandidate) ?? (dem ? "Democrat" : "Republican"),
       winnerParty: (dem ? prevResult.demParty ?? "D" : prevResult.repParty ?? "R") as Party,
       isSpecial: isSpecialType(prevResult.electionType),
     };
@@ -1319,7 +1318,7 @@ function stateBallot(stateAbbr: string, year: number, selfHref: string): StateBa
         label: seat.statewide ? `${seat.statewide.label}${isSpecialType(r.electionType) ? " (special)" : ""}`
           : office === "house" ? seat.seatId.toUpperCase() : office === "senate" ? (isSpecialType(r.electionType) ? "Senate (special)" : "Senate") : office === "governor" ? "Governor" : "President",
         district: office === "house" ? seat.district ?? 1 : null,
-        winner: (demWon ? r.demCandidate : r.repCandidate) ?? "",
+        winner: (demWon ? r.demShown ?? r.demCandidate : r.repShown ?? r.repCandidate) ?? "",
         winnerParty: party,
         margin: ballotSecond ? rowLead({ ...r, runnerUp: ballotSecond }) : Math.abs(m),
         flip,

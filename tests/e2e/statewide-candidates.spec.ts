@@ -22,5 +22,5 @@ test("a statewide officeholder's page names the office, and another spelling red
   await expect(page.getByText("3W–0L")).toBeVisible();
 
   await page.goto("/candidates/timothy-lamb-nd");
-  await expect(page).toHaveURL(/\/candidates\/tim-lamb-nd$/);
+  await expect(page).toHaveURL(/\/candidates\/tim-lamb$/);
 });

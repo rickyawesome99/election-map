@@ -28,7 +28,7 @@ import { parseCsv } from "@/lib/turnout";
 import { calculateDistrictModel, calculateStateModel, getTplFit } from "@/lib/tplCompute";
 import { TPL_GLOBAL_CONSTANTS as G, FORECAST_CONSTANTS as F } from "@/data/tplModelData";
 import { statesData } from "@/data/statesData";
-import { districtPresidentialData } from "@/data/districtPresidentialData";
+import { districtPresidentialData } from "@/lib/districtPresidentialData";
 import { fundraisingData } from "@/data/fundraisingData";
 import { chamberResults2026 } from "@/lib/stateLegResults2026";
 import { panel, fitWindow, stateTpl, LIVE, LOCKED_2026, incPts, ffPts, mean, median, type Theta, type PanelRow, type Fit } from "./tplWindowFit";

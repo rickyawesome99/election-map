@@ -6,7 +6,7 @@
 // probability is banded (PROB_BANDS); our own call is the site's rating (margin bands, see
 // lib/colorScale marginToRating), which has no Toss-up — the closest step is Tilt.
 
-import { houseData, type RaceType } from "@/data/forecastData";
+import { houseData, type RaceType } from "@/lib/raceData";
 import { externalForecasts, type ExternalForecaster, type ExternalRaceCall, type ExternalRating } from "@/data/externalForecasts";
 import { forecastsFor, getChamberSimulations, seatTotals, SEAT_HOLDOVERS, type ForecastedRace } from "@/lib/final2026";
 

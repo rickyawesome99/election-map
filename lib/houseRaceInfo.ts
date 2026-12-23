@@ -1,4 +1,5 @@
 import "server-only";
+import { pastFileRows } from "@/lib/standard/records";
 /**
  * Who held each U.S. House seat going into each election, by state, year and district number: the
  * incumbent column of data-entry/house_past_results.csv (the column the House district TPL's pastResults
@@ -6,31 +7,8 @@ import "server-only";
  * candidate terms in the county and legislative-district TPLs (lib/tplCompute.ts, lib/stateLegTpl.ts).
  * Plain data, no TPL code, so the TPL hub can import it without a cycle.
  */
-import { readFileSync } from "fs";
-import { join } from "path";
-
-function parseCsv(text: string): Record<string, string>[] {
-  const rows: string[][] = [];
-  let row: string[] = [], cell = "", q = false;
-  for (let i = 0; i < text.length; i++) {
-    const c = text[i];
-    if (q) {
-      if (c === '"' && text[i + 1] === '"') { cell += '"'; i++; }
-      else if (c === '"') q = false;
-      else cell += c;
-    } else if (c === '"') q = true;
-    else if (c === ",") { row.push(cell); cell = ""; }
-    else if (c === "\n" || c === "\r") {
-      if (c === "\r" && text[i + 1] === "\n") i++;
-      row.push(cell); cell = "";
-      if (row.length > 1 || row[0] !== "") rows.push(row);
-      row = [];
-    } else cell += c;
-  }
-  if (cell !== "" || row.length) { row.push(cell); rows.push(row); }
-  const [head, ...body] = rows;
-  return body.map((r) => Object.fromEntries(head.map((h, i) => [h, r[i] ?? ""])));
-}
+import { housePieceFileRows } from "@/lib/standard/countyFiles";
+import { results2026SeatRows } from "@/lib/results2026Seats";
 
 export type HouseSeatInfo = { incumbent: "D" | "R" | "Open"; name: string; dVotes: number; rVotes: number; total: number };
 const num = (x: string | undefined) => Number(String(x ?? "").replace(/,/g, "")) || 0;
@@ -39,13 +17,13 @@ let cache: Map<string, HouseSeatInfo> | null = null;
 function load(): Map<string, HouseSeatInfo> {
   if (cache) return cache;
   const out = new Map<string, HouseSeatInfo>();
-  for (const r of parseCsv(readFileSync(join(process.cwd(), "data-entry", "house_past_results.csv"), "utf8"))) {
+  for (const r of pastFileRows("house")) {
     const [st, cd] = r.district_name.split("-");
     if (!st || !cd) continue;
     const inc = r.incumbent === "D" ? "D" : r.incumbent === "R" ? "R" : "Open";
     out.set(`${st}-${Number(r.year)}-${Number(cd)}`, { incumbent: inc, name: r.district_name, dVotes: num(r.dem_votes), rVotes: num(r.rep_votes), total: num(r.total_votes) });
   }
-  for (const r of parseCsv(readFileSync(join(process.cwd(), "data-entry", "results_2026_seats.csv"), "utf8"))) {
+  for (const r of results2026SeatRows()) {
     if (r.office !== "house") continue;
     const [st, cd] = r.label.split("-");
     if (!st || !cd) continue;
@@ -65,7 +43,7 @@ export type CountyHousePiece = { district: number; dem: number; gop: number; oth
 let pieces: Map<string, CountyHousePiece[]> | null = null;
 
 /** A county's U.S. House vote by district for one year ("fips-year"), 2016–2024 from
- * data-entry/house_district_county_results.csv and 2026 from data-entry/results-2026/house_district_county_results_2026.csv. */
+ * and 2026, read from data/standard/county/ (lib/standard/countyFiles.ts). */
 export function countyHousePieces(fips: string, year: number): CountyHousePiece[] {
   if (!pieces) {
     pieces = new Map();
@@ -78,8 +56,8 @@ export function countyHousePieces(fips: string, year: number): CountyHousePiece[
         pieces!.set(k, list);
       }
     };
-    add(parseCsv(readFileSync(join(process.cwd(), "data-entry", "house_district_county_results.csv"), "utf8")));
-    add(parseCsv(readFileSync(join(process.cwd(), "data-entry", "results-2026", "house_district_county_results_2026.csv"), "utf8")));
+    add(housePieceFileRows("house_pieces"));
+    add(housePieceFileRows("house_pieces_2026"));
   }
   return pieces.get(`${fips}-${year}`) ?? [];
 }

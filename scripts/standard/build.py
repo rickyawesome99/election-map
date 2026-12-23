@@ -1,0 +1,1038 @@
+#!/usr/bin/env python3
+"""The standard build: the only thing that writes data/standard/.
+
+    npm run standard:build              build into .standard-work/build/, check, write the report
+    npm run standard:build -- --accept  copy an accepted build into data/standard/ and log it
+    npm run standard:build -- --only candidates,codes
+
+Order of work: steps produce tables -> checks -> review report -> the user accepts -> data/standard/
+and a line per changed file in changes.csv. A failed check that "stops the build" leaves
+data/standard/ untouched and --accept refuses.
+
+Steps so far (phase 1): codes, counties, districts, county_districts, candidates. The results
+levels register their steps here as they are moved over (phases 2 to 5); each of those runs
+adapters -> source choice (data/edits/sources.csv, preferred.csv) -> corrections
+(data/edits/corrections.csv) before its checks.
+"""
+import collections
+import csv
+import datetime
+import hashlib
+import json
+import os
+import shutil
+import sys
+
+sys.path.insert(0, os.path.dirname(__file__))
+import ids as I  # noqa: E402
+import names as N  # noqa: E402
+
+ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
+STD = os.path.join(ROOT, "data", "standard")
+EDITS = os.path.join(ROOT, "data", "edits")
+WORK = os.path.join(ROOT, ".standard-work")
+STAGE = os.path.join(WORK, "build")
+CUR = os.path.join(WORK, "current")
+
+CHECKS = []  # {"check", "level": "stop" | "list", "ok", "count", "examples"}
+
+
+def check(name, bad, stop=True):
+    bad = list(bad)
+    CHECKS.append({"check": name, "level": "stop" if stop else "list", "ok": not bad, "count": len(bad), "examples": [str(b) for b in bad[:12]]})
+
+
+def read_csv(path):
+    with open(path, newline="", encoding="utf-8-sig") as f:
+        return list(csv.DictReader(f))
+
+
+def write_csv(rel, header, rows):
+    path = os.path.join(STAGE, rel)
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    with open(path, "w", newline="") as f:
+        w = csv.writer(f, lineterminator="\n")
+        w.writerow(header)
+        w.writerows(rows)
+    return len(rows)
+
+
+SITE_FILES = os.path.join(ROOT, "data-entry", "site_files_2026-12")
+
+
+def site_file(name):
+    """A race file as the site held it in December 2026 (frozen; see the folder's README)."""
+    return json.load(open(os.path.join(SITE_FILES, name), encoding="utf-8"))
+
+
+def race_files():
+    """The working files the race tables are built from: the four past-results files, and the national
+    popular-vote table from the frozen December copy (it feeds one listed check only)."""
+    import races as R
+    return {**R.federal_files(ROOT), "popVote": site_file("races.json")["popVote"]}
+
+
+def leg_files(std=None):
+    import races as R
+    import district as D
+    maps = D.Maps(read_csv(os.path.join(std or STAGE, "places", "districts.csv")))
+    return R.stateleg_files(ROOT, maps.chamber_at, maps.latest)
+
+
+def current(name):
+    """Today's data as exported by scripts/standard/export-current.ts (needed until phase 5)."""
+    path = os.path.join(CUR, name)
+    if not os.path.exists(path):
+        sys.exit(f"{path} is missing: run `npx tsx --conditions=react-server scripts/standard/export-current.ts` first.")
+    return json.load(open(path))
+
+
+# ── codes ────────────────────────────────────────────────────────────────────
+def step_codes():
+    rows = []
+    add = lambda kind, code, label, state="", note="": rows.append((kind, code, state, label, note))
+    for code, label in [("president", "President"), ("senate", "U.S. Senate"), ("governor", "Governor"), ("house", "U.S. House"),
+                        ("state_house", "State House"), ("state_senate", "State Senate")]:
+        add("office", code, label)
+    add("office_name", "state_senate", "Legislature", "NE", "one chamber, nonpartisan ballot")
+    # Statewide offices below governor: one code per office, and each state's own name for it.
+    offices = collections.defaultdict(set)
+    for p in current("people.json")["statewide"]:
+        for r in p["races"]:
+            offices[I.office_code(r["office"])].add((p["abbr"], r["office"]))
+    generic = {"treasurer": "Treasurer", "auditor": "Auditor", "secretary_of_state": "Secretary of State", "insurance_commissioner": "Insurance Commissioner",
+               "agriculture_commissioner": "Agriculture Commissioner", "comptroller": "Comptroller", "superintendent": "Superintendent of Public Instruction",
+               "land_commissioner": "Land Commissioner", "labor_commissioner": "Labor Commissioner", "public_service_commission": "Public Service Commission",
+               "university_regent": "University Regent", "board_of_education": "State Board of Education"}
+    clash = []
+    for code in sorted(offices):
+        names_ = sorted({n for _, n in offices[code]})
+        add("office", code, generic.get(code, names_[0]), note="statewide office")
+        per_state = collections.defaultdict(set)
+        for st, n in offices[code]:
+            per_state[st].add(n)
+        for st in sorted(per_state):
+            if len(per_state[st]) > 1:
+                clash.append((code, st, sorted(per_state[st])))
+            add("office_name", code, sorted(per_state[st])[0], st)
+    check("one office name per office code in a state", clash)
+    for code, label, note in [("D", "Democratic", ""), ("R", "Republican", ""), ("I", "Independent", "no party"), ("L", "Libertarian", ""),
+                              ("G", "Green", ""), ("O", "Other", "any other party; the party as printed is in party_label"),
+                              ("W", "Write-in", "a write-in line or a named write-in candidate; never a side")]:
+        add("party", code, label, note=note)
+    for code, label in [("D", "Democratic side"), ("R", "Republican side"), ("O", "neither side")]:
+        add("slot", code, label)
+    for code, label in [("regular", "Regular election"), ("special", "Special election"), ("recall", "Recall"), ("retention", "Retention vote")]:
+        add("type", code, label)
+    for code, label in [("general", "General election"), ("runoff", "Runoff"), ("primary", "Primary"), ("rcv_first", "Ranked choice, first round"),
+                        ("rcv_final", "Ranked choice, final round"), ("question", "Recall question (yes/no)"), ("replacement", "Recall replacement contest")]:
+        add("round", code, label)
+    for code, label in [("contested", "Contested"), ("uncontested", "One candidate"), ("no_count", "Filled without a published count")]:
+        add("status", code, label)
+    for code, label in [("total", "All votes"), ("election_day", "Election day"), ("early", "Early in person"), ("absentee", "Absentee or mail"), ("provisional", "Provisional")]:
+        add("mode", code, label)
+    for rank, (code, label) in enumerate([("state_certified", "State, certified"), ("county_official", "County, official"), ("state_unofficial", "State, unofficial"),
+                                          ("compiled", "Compiled by a third party"), ("press", "Press or encyclopedia")], 1):
+        add("source_kind", code, label, note=f"rank {rank}")
+    # A state's name as the House past-results file writes it, and its FIPS code as the note.
+    state_names = {r["state_abbr"]: r["state_name"] for r in read_csv(os.path.join(ROOT, "data-entry", "house_past_results.csv"))}
+    state_names.setdefault("DC", "District of Columbia")
+    fips_of = {v: k for k, v in FIPS_STATE.items()}
+    for st in I.STATES:
+        add("state", st, state_names.get(st, ""), note=f"FIPS {fips_of[st]}" if st in fips_of else "")
+    add("state", "US", "United States", note="national rows in aggregates")
+    keys = collections.Counter((r[0], r[1], r[2]) for r in rows)
+    check("codes are unique", [k for k, c in keys.items() if c > 1])
+    write_csv("codes.csv", ["kind", "code", "state", "label", "note"], sorted(rows))
+    return {"codes.csv": len(rows)}
+
+
+# ── counties ─────────────────────────────────────────────────────────────────
+CITY_FIPS = {"24510", "29510", "32510"}  # Baltimore city, St. Louis city, Carson City
+
+
+def county_kind(state, fips):
+    if state == "LA":
+        return "parish"
+    if state == "AK":
+        return "borough"  # boroughs and census areas, one fixed set
+    if state == "DC":
+        return "district"
+    if (state == "VA" and int(fips[2:]) >= 500) or fips in CITY_FIPS:
+        return "city"
+    return "county"
+
+
+def step_counties():
+    src = read_csv(os.path.join(ROOT, "data", "county_template.csv"))
+    rows = sorted((r["county_id"], r["state"], r["county_name"], county_kind(r["state"], r["county_id"])) for r in src)
+    check("county ids are five digits and unique", [r[0] for r in rows if not (len(r[0]) == 5 and r[0].isdigit())] + [k for k, c in collections.Counter(r[0] for r in rows).items() if c > 1])
+    check("county states are known", [r for r in rows if r[1] not in I.STATES])
+    check("Connecticut has its eight old counties", [] if sum(1 for r in rows if r[1] == "CT") == 8 else ["CT count"])
+    write_csv("places/counties.csv", ["county_id", "state", "name", "kind"], rows)
+    return {"places/counties.csv": len(rows)}
+
+
+# ── districts ────────────────────────────────────────────────────────────────
+# Congressional seats under the 2010 census where they differ from today's (2020 census) count.
+HOUSE_SEATS_2010 = {"TX": 36, "CO": 7, "FL": 27, "MT": 1, "NC": 13, "OR": 5, "CA": 53, "IL": 18, "MI": 14, "NY": 27, "OH": 16, "PA": 18, "WV": 3}
+# Redraws before 2022 that data/forecastData.ts houseDistrictInfo does not record
+# (lib/congressionalDistricts.ts: "FL/NC/VA all redrew for 2016").
+HOUSE_REDRAWS_EXTRA = {"VA": [2016]}
+FIPS_STATE = {"01": "AL", "02": "AK", "04": "AZ", "05": "AR", "06": "CA", "08": "CO", "09": "CT", "10": "DE", "11": "DC", "12": "FL", "13": "GA", "15": "HI", "16": "ID", "17": "IL", "18": "IN", "19": "IA", "20": "KS", "21": "KY", "22": "LA", "23": "ME", "24": "MD", "25": "MA", "26": "MI", "27": "MN", "28": "MS", "29": "MO", "30": "MT", "31": "NE", "32": "NV", "33": "NH", "34": "NJ", "35": "NM", "36": "NY", "37": "NC", "38": "ND", "39": "OH", "40": "OK", "41": "OR", "42": "PA", "44": "RI", "45": "SC", "46": "SD", "47": "TN", "48": "TX", "49": "UT", "50": "VT", "51": "VA", "53": "WA", "54": "WV", "55": "WI", "56": "WY"}
+FIRST_YEAR = 2012  # the standard's first election year; a map in use then is labelled 2012
+
+
+def house_maps(d):
+    """state -> sorted map years (first election on the lines), and today's seat count."""
+    seats = collections.Counter()
+    for r in d["house"]["current"]:
+        seats[r["name"][:2]] += 1
+    years = collections.defaultdict(lambda: {FIRST_YEAR})
+    for did, ys in d["house"]["boundaryYears"].items():
+        st = FIPS_STATE[did[:2]]
+        years[st] |= {y for y in ys if y > FIRST_YEAR}
+    for st, ys in HOUSE_REDRAWS_EXTRA.items():
+        years[st] |= set(ys)
+    return {st: sorted(years[st]) for st in seats}, seats
+
+
+def step_districts():
+    d = current("districts.json")
+    rows, notes = [], []
+    # Congressional
+    maps, seats_now = house_maps(d)
+    for st in sorted(maps):
+        ys = maps[st]
+        for i, y in enumerate(ys):
+            n = seats_now[st] if y >= 2022 else HOUSE_SEATS_2010.get(st, seats_now[st])
+            last = ys[i + 1] - 2 if i + 1 < len(ys) else ""
+            for k in range(1, n + 1):
+                rows.append((I.district_id(st, "house", k), y, st, "house", str(k), 1, y, last))
+    house_rows = len(rows)
+    # State legislative: each chamber's eras give the maps; districts come from today's list
+    # (current map) and from the districts each past election reported (earlier maps).
+    eras = collections.defaultdict(list)
+    for e in d["legEras"]:
+        eras[(e["abbr"], e["chamber"])].append(e)
+    seats_gap = []
+    by_chamber = collections.defaultdict(list)
+    for x in d["legCurrent"]:
+        by_chamber[(x["abbr"], x["chamber"])].append(x)
+    for (abbr, chamber), lst in sorted(by_chamber.items()):
+        es = sorted(eras.get((abbr, chamber), []), key=lambda e: e["firstYear"])
+        if not es:
+            notes.append(f"{abbr} {chamber}: no map eras on file; current map labelled {FIRST_YEAR}")
+        cur = es[-1] if es else {"firstYear": FIRST_YEAR, "lastYear": None, "totalSeats": None}
+        office = I.CHAMBER_OFFICE[chamber]
+        total = 0
+        for x in lst:
+            seats = x["seats"] or x["incumbents"] or 1
+            total += seats
+            rows.append((I.district_id(abbr, office, x["number"]), cur["firstYear"], abbr, office, I.district_number(x["number"]), seats, cur["firstYear"], ""))
+        if cur["totalSeats"] and total != cur["totalSeats"]:
+            seats_gap.append(f"{abbr} {chamber} current map: districts carry {total} seats, chamber has {cur['totalSeats']}")
+    past = collections.defaultdict(lambda: collections.defaultdict(int))  # (abbr, chamber, mapYear) -> key -> max winners
+    for x in d["legPast"]:
+        if x["mapYear"] is None:
+            continue
+        for k, v in x["districts"].items():
+            if k.strip().lower() == "statewide":
+                continue  # votes the source could not place in a district
+            m = past[(x["abbr"], x["chamber"], x["mapYear"])]
+            m[k] = max(m[k], v["winners"])
+    for (abbr, chamber, map_year), keys in sorted(past.items()):
+        office = I.CHAMBER_OFFICE[chamber]
+        era = next((e for e in eras.get((abbr, chamber), []) if e["firstYear"] == map_year), None)
+        last = era["lastYear"] if era and era["lastYear"] else ""
+        for k in sorted(keys):
+            rows.append((I.district_id(abbr, office, k), map_year, abbr, office, I.district_number(k), keys[k] or "", map_year, last))
+    dup = [k for k, c in collections.Counter((r[0], r[1]) for r in rows).items() if c > 1]
+    check("a district appears once on each map", dup)
+    check("district states are known", [r for r in rows if r[2] not in I.STATES])
+    check("current-map seats add up to the chamber's size", seats_gap, stop=False)
+    check("435 congressional districts on today's maps", [] if sum(1 for r in rows[:house_rows] if r[7] == "") == 435 else [sum(1 for r in rows[:house_rows] if r[7] == "")])
+    write_csv("places/districts.csv", ["district_id", "map", "state", "office", "number", "seats", "first_year", "last_year"], sorted(rows, key=lambda r: (r[2], r[3], r[1], r[0])))
+    return {"places/districts.csv": len(rows), "_notes": notes}
+
+
+def step_county_districts():
+    d = current("districts.json")
+    maps, _ = house_maps(d)
+    src = read_csv(os.path.join(ROOT, "data-entry", "county_district_shares_2026.csv"))
+    rows = [(r["county_fips"], I.district_id(r["state"], "house", r["district"][2:]), maps[r["state"]][-1], r["share"]) for r in src]
+    counties = {r["county_id"] for r in read_csv(os.path.join(STAGE, "places", "counties.csv"))}
+    districts = {(r["district_id"], r["map"]) for r in read_csv(os.path.join(STAGE, "places", "districts.csv"))}
+    check("county-district rows name a known county", sorted({r[0] for r in rows if r[0] not in counties}))
+    check("county-district rows name a known district and map", sorted({(r[1], r[2]) for r in rows if (r[1], str(r[2])) not in districts}))
+    tot = collections.defaultdict(float)
+    for r in rows:
+        tot[r[0]] += float(r[3])
+    check("a county's shares add up to 1", [(c, round(t, 4)) for c, t in tot.items() if abs(t - 1) > 0.01])
+    check("a county's shares add up to 1 within 0.002", [(c, round(t, 4)) for c, t in tot.items() if 0.002 < abs(t - 1) <= 0.01], stop=False)
+    check("every county is placed in a congressional district", sorted(counties - set(tot)), stop=False)
+    write_csv("places/county_districts.csv", ["county_id", "district_id", "map", "share"], sorted(rows))
+    return {"places/county_districts.csv": len(rows)}
+
+
+# ── candidates ───────────────────────────────────────────────────────────────
+def step_candidates():
+    names = read_csv(os.path.join(EDITS, "candidate_names.csv"))
+    aliases = read_csv(os.path.join(EDITS, "candidate_aliases.csv"))
+    std = collections.defaultdict(set)      # id -> standard names
+    states = collections.defaultdict(set)
+    shared_mark = set()
+    lead = collections.defaultdict(set)     # (spelling, state) -> ids
+    for r in names:
+        cid = r["candidate_id"]
+        if r["basis"].startswith("standard name"):
+            std[cid].add(r["spelling"])
+            if "shared name" in r["basis"]:
+                shared_mark.add(cid)
+        if r["state"]:
+            states[cid].add(r["state"])
+        if "shared spelling" not in r["basis"]:
+            lead[(r["spelling"], r["state"])].add(cid)
+    all_ids = {r["candidate_id"] for r in names}
+    check("every candidate id has exactly one standard name", [(c, sorted(std.get(c, []))) for c in sorted(all_ids) if len(std.get(c, [])) != 1])
+    check("a candidate id is the address form of a name", [c for c in all_ids if c != N.slug(c) or not c])
+    check("one spelling in one state leads to one person", [(k, sorted(v)) for k, v in lead.items() if len(v) > 1])
+    same = collections.defaultdict(set)
+    for cid, ns in std.items():
+        for n in ns:
+            for st in (states[cid] or {""}):
+                same[(N.safe_key(n), st)].add(cid)
+    check("two people with one name in a state are marked as a shared name", [(k, sorted(v)) for k, v in same.items() if len(v) > 1 and not v <= shared_mark])
+    check("an old address is not also a current id", [a["old_id"] for a in aliases if a["old_id"] in all_ids])
+    check("an old address leads to a person on the list", [a for a in aliases if a["candidate_id"] not in all_ids])
+    check("an old address leads to one person", [k for k, c in collections.Counter(a["old_id"] for a in aliases).items() if c > 1])
+    # Years come from the standard's own totals once they exist (phase 2); until then from today's pages.
+    years = collections.defaultdict(set)
+    people_path = os.path.join(CUR, "people.json")
+    if os.path.exists(people_path):
+        d = json.load(open(people_path))
+        old_to_id = {a["old_id"]: a["candidate_id"] for a in aliases}
+        for kind in ("federal", "leg"):
+            for p in d[kind]:
+                cid = p["slug"] if p["slug"] in all_ids else old_to_id.get(p["slug"])
+                for r in p["races"]:
+                    years[cid].add(r["year"])
+        for p in d["statewide"]:
+            slug = p["federalSlug"] or p["legSlug"] or p["ownSlug"]
+            cid = slug if slug in all_ids else old_to_id.get(slug)
+            for r in p["races"]:
+                years[cid].add(r["year"])
+    rows = []
+    for cid in sorted(all_ids):
+        ys = years.get(cid, set())
+        rows.append((cid, next(iter(std.get(cid, [""])), ""), " ".join(sorted(states[cid])), min(ys) if ys else "", max(ys) if ys else ""))
+    write_csv("candidates.csv", ["candidate_id", "name", "states", "first_year", "last_year"], rows)
+    write_csv("candidate_aliases.csv", ["old_id", "candidate_id", "since"], sorted((a["old_id"], a["candidate_id"], a["since"]) for a in aliases))
+    # Every other spelling the sources use for a person, for the site to show the standard name in its place. A spelling
+    # two people share in one state is left out: only the race tells them apart.
+    spell = sorted((sp, st, next(iter(ids))) for (sp, st), ids in lead.items() if len(ids) == 1 and sp not in std[next(iter(ids))])
+    write_csv("candidate_spellings.csv", ["spelling", "state", "candidate_id"], spell)
+    # Party assignments name people on the list.
+    pa_path = os.path.join(EDITS, "party_assignments.csv")
+    if os.path.exists(pa_path):
+        pa = read_csv(pa_path)
+        check("party assignments name a person on the list", [r for r in pa if r["candidate_id"] not in all_ids])
+        check("party assignments use a known party code", [r for r in pa if r["party"] not in "DRILGO" or len(r["party"]) != 1])
+    return {"candidates.csv": len(rows), "candidate_aliases.csv": len(aliases), "candidate_spellings.csv": len(spell)}
+
+
+# ── the hand-edited lists ────────────────────────────────────────────────────
+EDIT_COLUMNS = {
+    "sources.csv": ["source", "publisher", "kind", "state", "years", "url", "retrieved", "licence", "note"],
+    "preferred.csv": ["level", "state", "year", "office", "source", "why"],
+    "row_sources.csv": ["level", "office", "year", "type", "states", "districts", "round", "places", "source", "basis"],
+    "corrections.csv": ["id", "date", "level", "race_id", "round", "place_id", "candidate", "source", "old", "new", "why", "evidence"],
+    "candidate_names.csv": ["spelling", "state", "candidate_id", "basis", "evidence"],
+    "candidate_aliases.csv": ["old_id", "candidate_id", "since"],
+    "candidate_rulings.csv": ["state", "spelling_a", "spelling_b", "ruling", "evidence"],
+    "party_assignments.csv": ["race_id", "candidate_id", "party", "basis", "evidence"],
+    "candidate_in_race.csv": ["race_id", "name_as_filed", "candidate_id", "basis"],
+}
+SOURCE_KINDS = ["state_certified", "county_official", "state_unofficial", "compiled", "press"]
+LEVELS = ["race", "county", "district", "precinct"]
+
+
+def step_edits():
+    bad_cols = []
+    for name, cols in EDIT_COLUMNS.items():
+        path = os.path.join(EDITS, name)
+        if not os.path.exists(path):
+            bad_cols.append(f"{name} is missing")
+            continue
+        with open(path, newline="") as f:
+            head = next(csv.reader(f), [])
+        if head != cols:
+            bad_cols.append(f"{name}: columns {head}")
+    check("the hand-edited files have their columns", bad_cols)
+    if bad_cols:
+        return {}
+    sources = read_csv(os.path.join(EDITS, "sources.csv"))
+    known = {r["source"] for r in sources}
+    check("sources are unique and have a known kind", [r["source"] for r in sources if r["kind"] not in SOURCE_KINDS] + [k for k, c in collections.Counter(r["source"] for r in sources).items() if c > 1])
+    pref = read_csv(os.path.join(EDITS, "preferred.csv"))
+    check("source-ranking exceptions name a known source and level", [r for r in pref if r["source"] not in known or r["level"] not in LEVELS])
+    check("known-source lines name a source on the list", [r for r in read_csv(os.path.join(EDITS, "row_sources.csv")) if r["source"] not in known or r["level"] != "county"])
+    corr = read_csv(os.path.join(EDITS, "corrections.csv"))
+    check("corrections name their evidence, source and old value", [r["id"] for r in corr if not (r["evidence"] and r["source"] and r["old"] != "" and r["why"])])
+    check("corrections have unique ids", [k for k, c in collections.Counter(r["id"] for r in corr).items() if c > 1])
+    # A by-district row's source is its file family and a precinct row's is its file's own label: both are matched
+    # against the row when the correction is applied, not against the sources list.
+    check("corrections name a known source and a level the build applies", [r["id"] for r in corr if r["level"] not in ("total", "county", "district", "precinct") or (r["level"] in ("total", "county") and r["source"] not in known)])
+    rulings = read_csv(os.path.join(EDITS, "candidate_rulings.csv"))
+    check("rulings say same or different", [r for r in rulings if r["ruling"] not in ("same", "different")])
+    return {"sources": len(sources), "corrections": len(corr), "rulings": len(rulings)}
+
+
+# ── races and totals ─────────────────────────────────────────────────────────
+def step_races():
+    import races as R
+    cur = race_files()
+    leg = leg_files()
+    first_rounds = json.load(open(os.path.join(ROOT, "data", "firstRoundResults.json")))
+    names = R.Names(read_csv(os.path.join(EDITS, "candidate_names.csv")), read_csv(os.path.join(STAGE, "candidates.csv")), read_csv(os.path.join(EDITS, "candidate_in_race.csv")))
+    races, totals, aliases, problems, unused, carried = R.federal(cur, first_rounds, names, FIPS_STATE)
+    # Where each race sits in its office's past-results file (data-entry/{office}_past_results.csv): the loaders
+    # hand the rows back in the file's own order.
+    by_old = {a[0]: a[1] for a in aliases if a[2] == "past results key"}
+    lost = []
+    for office in ("house", "senate", "governor", "president"):
+        for i, r in enumerate(read_csv(os.path.join(ROOT, "data-entry", f"{office}_past_results.csv"))):
+            if int(r["year"]) in R.TABLE_YEARS:
+                continue
+            old = f"house-{r['district_name']}-{r['year']}" if office == "house" else f"{office}-{r['state_abbr']}-{r['year']}" + ("-special" if r.get("type") == "Special" else "")
+            if old in by_old:
+                carried.append([by_old[old], "file_position", i, ""])
+            else:
+                lost.append(old)
+    check("every row of the past-results files is a race", lost)
+    lr, lt, la, lp, assigned, chamber_years, leg_carried = R.stateleg(leg, names)
+    carried += leg_carried
+    # Nebraska: the party each candidate counts under, read off the district's party sums.
+    pa_path = os.path.join(EDITS, "party_assignments.csv")
+    pa = {(r["race_id"], r["candidate_id"]): r for r in read_csv(pa_path)}
+    check("Nebraska's researched parties agree with the district sums on file", [(k, pa[k]["party"], v) for k, v in assigned.items() if k in pa and pa[k]["party"] != v], stop=False)
+    check("every Nebraska candidate with a party in the sums has a party assignment", [k for k in assigned if k not in pa], stop=False)
+    races, totals, aliases, problems = races + lr, totals + lt, aliases + la, problems + lp
+    # 2026, the statewide offices and the special elections.
+    import races_more as M
+    seats = M.Seats(read_csv(os.path.join(STAGE, "places", "districts.csv")))
+    file26, sw_written = [], []
+    r26, t26, a26, p26, not_up, src26 = M.results_2026(ROOT, names, seats, FIPS_STATE, file26)
+    rsw, tsw, asw, psw, srcsw = M.statewide(ROOT, names, carried, sw_written)
+    races, totals, aliases = races + r26 + rsw, totals + t26 + tsw, aliases + a26 + asw
+    list_cands, list_counties = [], []
+    rsp, tsp, asp, psp, details, same = M.specials(ROOT, names, seats, races, totals, {a[0]: a[1] for a in asw}, list_cands, list_counties)
+    races, totals, aliases = races + rsp, totals + tsp, aliases + asp
+    seat_gaps = [x for x in p26 + psp if "districts list" in x or "no statewide race" in x]
+    check("every 2026 and special-election seat is a district on the list", seat_gaps, stop=False)
+    problems += [x for x in p26 + psw + psp if x not in seat_gaps]
+    check("a special on two lists has the same figures on both", same, stop=False)
+    check("an old id leads to one race", [k for k, c in collections.Counter(a[0] for a in aliases).items() if c > 1])
+    check("a race has one id", [k for k, c in collections.Counter(r[0] for r in races).items() if c > 1])
+    check("today's totals are at least the candidates' votes", problems, stop=False)
+    check("first-round files all belong to a race", unused, stop=False)
+    # Race line: candidates add up to the total, in the deciding round.
+    race = {r[0]: r for r in races}
+    sums = collections.Counter()
+    winners = collections.Counter()
+    codes = collections.defaultdict(set)
+    for r in read_csv(os.path.join(STAGE, "codes.csv")):
+        codes[r["kind"]].add(r["code"])
+    bad_code = []
+    cand_ids = set(names.name)
+    for t in totals:
+        if t[1] == race[t[0]][9]:
+            sums[t[0]] += t[8] or 0
+            winners[t[0]] += 1 if t[10] else 0
+        if t[5] not in codes["party"] or t[7] not in codes["slot"] or t[1] not in codes["round"] or (t[2] and t[2] not in cand_ids):
+            bad_code.append(t[:8])
+    check("candidates' votes add up to the race total", [(k, sums[k], race[k][10]) for k in race if race[k][10] != "" and sums[k] != race[k][10]])
+    check("a race without a count has no votes", [k for k in race if race[k][10] == "" and sums[k]])
+    known_sources = {r["source"] for r in read_csv(os.path.join(EDITS, "sources.csv"))}
+    check("every source in the totals is on the sources list", sorted({t[11] for t in totals} - known_sources))
+    check("every id and code in the totals exists", bad_code)
+    check("race codes exist", [r[:9] for r in races if r[4] not in codes["office"] or r[8] not in codes["type"] or r[9] not in codes["round"] or r[11] not in codes["status"] or r[3] not in codes["state"]])
+    check("winners in a race equal its seats", [(k, winners[k]) for k in race if winners[k] != race[k][7]], stop=False)
+    check("every named candidate is on the candidate list (add them with `npm run standard:build -- --add-new-candidates`, then build again)", [f"{sp} ({st}) x{c}" for (sp, st), c in names.misses.most_common()], stop=False)
+    n, diffs = R.roundtrip(cur, races, totals, aliases, FIPS_STATE)
+    check(f"today's race figures are reproduced ({n:,} races compared)", diffs)
+    n2, diffs2 = R.stateleg_roundtrip(leg, races, totals, aliases, names, carried)
+    check(f"today's legislative district figures and candidate rows are reproduced ({n2:,} districts compared)", diffs2)
+    n3, d3 = M.roundtrip_2026(ROOT, races, totals, aliases)
+    check(f"the 2026 results file's figures are reproduced ({n3:,} races compared; {not_up} seats not up are left out)", d3)
+    n4, d4 = M.roundtrip_statewide(ROOT, races, totals, aliases)
+    check(f"the statewide offices file's figures are reproduced ({n4:,} races compared)", d4)
+    n5, d5 = M.roundtrip_specials(ROOT, races, totals, aliases)
+    check(f"every special election on the list has a race ({n5:,} compared)", d5)
+    # Corrections (data/edits/corrections.csv), after the source files have been checked against the rows.
+    import corrections as K
+    races, totals = [list(r) for r in races], [list(t) for t in totals]
+    rc, tc = {c: i for i, c in enumerate(R.RACE_COLS)}, {c: i for i, c in enumerate(R.TOTAL_COLS)}
+    on_file, applied, aside = K.apply("total", read_csv(os.path.join(EDITS, "corrections.csv")), totals, tc, races, rc)
+    check("corrections to race totals are on file or applied", aside, stop=False)
+    carried, dropped = K.drop_carried(carried, R.CARRIED_COLS, "total", ("dem_pct", "rep_pct", "margin", "total_votes", "dem_votes", "rep_votes"))
+    if applied:
+        race = {r[0]: r for r in races}
+        sums = collections.Counter()
+        for t in totals:
+            if t[1] == race[t[0]][9]:
+                sums[t[0]] += t[8] or 0
+        fixed = {a[2] for a in K.APPLIED if a[1] == "total"}
+        check("after corrections, candidates' votes add up to the race total", [(k, sums[k], race[k][10]) for k in sorted(fixed) if race[k][10] != "" and sums[k] != race[k][10]])
+    out = {"corrections on file": on_file, "corrections applied": applied, "printed figures dropped for corrected races": dropped}
+    write_csv("races/special_details.csv", M.DETAIL_COLS, sorted(details))
+    write_csv("races/special_list_candidates.csv", M.LIST_CAND_COLS, list_cands)
+    write_csv("races/carried_figures.csv", R.CARRIED_COLS, sorted(carried))
+    write_csv("races/chamber_years.csv", R.CHAMBER_YEAR_COLS, sorted(chamber_years))
+    write_csv("races/source_details.csv", M.SOURCE_DETAIL_COLS, sorted(src26 + srcsw))
+    write_csv("races/results_2026_file.csv", ["standard_race_id"] + M.FILE_2026_COLS, file26)
+    write_csv("races/statewide_file.csv", ["standard_race_id"] + M.SW_FILE_COLS, sw_written)
+    agg = M.aggregates(races, totals, carried)
+    for y in sorted({a[0] for a in agg}):
+        write_csv(f"aggregates/{y}.csv", M.AGG_COLS, [a for a in agg if a[0] == y])
+    # The national sums beside today's popular-vote table (its House rows follow their own rules).
+    us = {(a[0], a[2], a[3]): a[4] for a in agg if a[1] == "US"}
+    office_of = {"President": "president", "Senate": "senate", "House": "house", "Governor": "governor"}
+    pv = []
+    for x in cur["popVote"]:
+        o = office_of.get(x["type"])
+        if o and x["year"] <= 2025 and (us.get((x["year"], o, "D")), us.get((x["year"], o, "R"))) != (x.get("demVotes"), x.get("repVotes")):
+            pv.append(f'{x["year"]} {x["type"]}: popular-vote table D {x.get("demVotes")} R {x.get("repVotes")}; sum of races D {us.get((x["year"], o, "D"))} R {us.get((x["year"], o, "R"))}')
+    check("the national sums of the races equal today's popular-vote table", pv, stop=False)
+    for y in sorted({r[1] for r in races}):
+        out[f"races/{y}.csv"] = write_csv(f"races/{y}.csv", R.RACE_COLS, sorted(r for r in races if r[1] == y))
+        ids_y = {r[0] for r in races if r[1] == y}
+        write_csv(f"totals/{y}.csv", R.TOTAL_COLS, sorted((t for t in totals if t[0] in ids_y), key=lambda t: (t[0], t[1])))  # stable: within a round, the order the source lists them
+    write_csv("race_aliases.csv", R.ALIAS_COLS, sorted(aliases))
+    return {"races": len(races), "totals rows": len(totals), "race_aliases.csv": len(aliases), "corrections on file": on_file, "corrections applied": applied}
+
+
+def step_county():
+    """County results (phase 3): every county file family into county/{year}.parquet."""
+    import county as C
+    import races as R
+    race_rows, total_rows = [], []
+    for f in sorted(os.listdir(os.path.join(STAGE, "races"))):
+        if f[:4].isdigit():
+            race_rows += read_csv(os.path.join(STAGE, "races", f))
+            total_rows += read_csv(os.path.join(STAGE, "totals", f))
+    RR = C.Races(race_rows, total_rows)
+    county_rows = read_csv(os.path.join(STAGE, "places", "counties.csv"))
+    counties = {r["county_id"] for r in county_rows}
+    alias = collections.defaultdict(dict)
+    for a in read_csv(os.path.join(STAGE, "race_aliases.csv")):
+        alias[a["kind"]][a["old_id"]] = a["race_id"]
+    race_source = {}
+    for t in total_rows:
+        if t["race_id"].startswith("2026-"):
+            race_source.setdefault(t["race_id"], t["source"])
+    names = R.Names(read_csv(os.path.join(EDITS, "candidate_names.csv")), read_csv(os.path.join(STAGE, "candidates.csv")), read_csv(os.path.join(EDITS, "candidate_in_race.csv")))
+
+    rows, carried, filed, problems = C.party_sum_files(ROOT, RR, counties)
+    n1, d1 = C.roundtrip_party_sums(ROOT, rows, carried, filed)
+    check(f"the president, Senate and governor county files are reproduced ({n1:,} county rows compared)", d1)
+    have = collections.defaultdict(lambda: [0, 0, 0])
+    for r in rows:
+        have[(r[0], r[1], r[2])]["DRO".index(r[6])] += r[7]
+    hp, hc, pieces, p2 = C.house_pieces(ROOT, RR, counties)
+    hcar, hfiled, hprob = C.house_county_file(ROOT, hp, counties)
+    sw, swc, swf, p3 = C.statewide(ROOT, RR, counties, alias["statewide race id"])
+    sp, spc, spf, p4 = C.special_counties(ROOT, RR, C.county_names(county_rows), alias["special election id"], have, {r["county_id"]: r["name"] for r in county_rows})
+    third_base = rows + hp
+    added, tc, tf, p5 = C.third_candidates(ROOT, RR, third_base, lambda n, st, y, rid: (lambda cid: (cid, names.name.get(cid, n)))(names.resolve(n, st, y, rid) or ""))
+    r26, c26, f26, p6 = C.results_2026(ROOT, RR, counties, alias["2026 results key"], race_source)
+    fr, fr_used, p7 = C.first_rounds(ROOT, RR, counties, alias["past results key"])
+    # One round of a race is held once: per-candidate rows are kept over the same round's two-side rows.
+    store_of = {(f[5], f[6]): f[0] for f in filed}
+    store_of.update({(d[0], d[1]): d[9] for d in pieces})
+    sides, dup = C.prefer_candidate_rows(third_base + added, r26 + fr, lambda rid, rnd: store_of.get((rid, rnd), ""))
+    rows = sides + sw + sp + r26 + fr
+    carried += hc + hcar + swc + spc + tc + c26 + dup
+    seen_twice = collections.Counter((r[0], r[1], r[2], r[3], r[4], r[6]) for r in rows)
+    check("a candidate has one row per county in a round", [k for k, n in seen_twice.items() if n > 1][:50])
+    filed += hfiled + swf + spf + tf + f26
+
+    not_county = [p for p in problems + p2 + p3 + p4 + p6 + p7 if "is not a county" in p]
+    check("every county row is filed under a county on the list", not_county + hprob, stop=False)
+    check("every county file belongs to a race", [p for p in problems + p2 + p3 + p4 + p6 + p7 if "no race" in p], stop=False)
+    check("a county file's candidates are candidates of its race", [p for p in p6 + p7 if "candidate of the race" in p or "not a round" in p], stop=False)
+    check("a named third candidate fits inside the county's other votes", p5, stop=False)
+    known = set(RR.race)
+    check("every race id in the county rows exists (2008 president has no race line)", sorted({r[0] for r in rows if r[0] not in known and not r[0].startswith("2008-")}))
+    codes = collections.defaultdict(set)
+    for r in read_csv(os.path.join(STAGE, "codes.csv")):
+        codes[r["kind"]].add(r["code"])
+    known_sources = {r["source"] for r in read_csv(os.path.join(EDITS, "sources.csv"))}
+    cand_ids = set(names.name)
+    check("every id and code in the county rows exists", [r[:7] for r in rows if r[5] not in codes["party"] or r[6] not in codes["slot"] or r[1] not in codes["round"] or (r[3] and r[3] not in cand_ids) or r[9] not in known_sources][:50])
+    check("no county row has negative votes", [r[:8] for r in rows if r[7] < 0])
+    # Counties against the certified total, per race and round: over is listed (it stops the build once corrections are allowed, after phase 7).
+    sums = collections.Counter()
+    for r in rows:
+        sums[(r[0], r[1])] += r[7]
+    over, short = [], []
+    for (rid, rnd), v in sorted(sums.items()):
+        rc = RR.race.get(rid)
+        if not rc or rnd != rc["deciding_round"] or rc["total_votes"] == "":
+            continue
+        t = int(rc["total_votes"])
+        if v > t:
+            over.append(f"{rid}: counties {v:,}, race total {t:,} (+{v - t:,})")
+        elif v < t:
+            short.append(f"{rid}: counties {v:,}, race total {t:,} (-{t - v:,})")
+    check("counties add up to no more than the race total", over, stop=False)
+    check("counties add up to the race total", short, stop=False)
+
+    import corrections as K
+    rows = [list(r) for r in rows]
+    # The known source of rows held under the stand-in source (data/edits/row_sources.csv): later lines win.
+    race_of = {r["race_id"]: r for r in race_rows}
+    by_scope = collections.defaultdict(list)
+    for r in rows:
+        if r[9] == C.SOURCE_COUNTY:
+            p = r[0].split("-")  # a race with no race line (2008 president) is read from its id
+            x = race_of.get(r[0]) or {"office": p[2], "year": p[0], "type": "regular", "state": p[1], "district": p[3] if len(p) > 3 else ""}
+            by_scope[(x["office"], x["year"], x["type"], x["state"])].append((r, x))
+    unused, relabelled = [], set()
+    for i, a in enumerate(read_csv(os.path.join(EDITS, "row_sources.csv"))):
+        if a["level"] != "county":
+            continue
+        districts, places, n = set(filter(None, a["districts"].split(";"))), set(filter(None, a["places"].split(";"))), 0
+        for st in a["states"].split():
+            for r, x in by_scope.get((a["office"], a["year"], a["type"], st), []):
+                if (not districts or x["district"] in districts) and (not places or r[2] in places) and (not a["round"] or r[1] == a["round"]):
+                    r[9] = a["source"]
+                    relabelled.add(id(r))
+                    n += 1
+        if not n:
+            unused.append(f'line {i + 2}: {a["office"]} {a["year"]} {a["states"][:20]} {a["districts"]} {a["places"]}')
+    check("every known-source line names rows on file", unused, stop=False)
+    k_on_file, k_applied, k_aside = K.apply("county", read_csv(os.path.join(EDITS, "corrections.csv")), rows, {c: i for i, c in enumerate(["race_id", "round", "place_id", "candidate_id", "candidate", "party", "slot", "votes", "estimated", "source"])})
+    check("corrections to county figures are on file or applied", k_aside, stop=False)
+    carried, _ = K.drop_carried(carried, C.CARRIED_COLS, "county", ("total_votes", "oth", "rep", "dem"))
+    extra = {"corrections on file": k_on_file, "corrections applied": k_applied, "rows given their known source": len(relabelled), "rows still under the stand-in source": sum(1 for r in rows if r[9] == C.SOURCE_COUNTY)}
+    out = {}
+    for y in sorted({r[0][:4] for r in rows}):
+        out[f"county/{y}.parquet"] = C.write_parquet(os.path.join(STAGE, "county", f"{y}.parquet"), [r for r in rows if r[0][:4] == y])
+    file_lines, name_diffs = C.slim(filed, {r["county_id"]: r["name"] for r in county_rows})
+    carried += name_diffs
+    write_csv("county/carried_figures.csv", C.CARRIED_COLS, sorted(carried, key=lambda c: [str(x) for x in c]))
+    write_csv("county/files.csv", C.FILE_COLS, sorted(file_lines, key=lambda f: [str(x) for x in f]))
+    write_csv("county/house_pieces.csv", C.PIECE_COLS, sorted(pieces, key=lambda d: (d[9], d[10])))
+    # what the first-round file says of each count beyond its votes, and its candidates as it lists them
+    fr_doc = json.load(open(os.path.join(ROOT, "data", "firstRoundResults.json"), encoding="utf-8"))
+    fr_names = {}
+    for rid, ts in RR.rounds.items():
+        for rnd, lst in ts.items():
+            for t in lst:
+                fr_names[(rid, rnd, t["name_as_filed"])] = t["candidate"]
+    write_csv("county/first_rounds.csv", ["old_key", "race_id", "round", "date", "label", "runoff_date", "mode", "source"],
+              [[k, rid, rnd, fr_doc[k]["date"], fr_doc[k]["label"], fr_doc[k].get("runoffDate", ""), fr_doc[k].get("mode", ""), fr_doc[k]["source"]] for k, rid, rnd in fr_used])
+    write_csv("county/first_round_candidates.csv", ["old_key", "position", "name", "party", "votes", "candidate"],
+              [[k, i, c["name"], c["party"], c["votes"], fr_names.get((rid, rnd, c["name"]), c["name"])] for k, rid, rnd in fr_used for i, c in enumerate(fr_doc[k]["candidates"])])
+    write_csv("county/house_county_notes.csv", ["year", "place_id", "same_party_note", "votes_known", "dem_pct", "rep_pct", "margin"], sorted(C.house_county_notes(ROOT)))
+    return {"county rows": len(rows), "carried figures": len(carried), "years": len(out), **extra}
+
+
+def step_precinct():
+    """Precinct results (phase 4, first part): the converted layer, from the site's precinct result files."""
+    import county as C
+    import precinct as P
+    if os.environ.get("STANDARD_SKIP_PRECINCT"):
+        print("precinct: skipped (STANDARD_SKIP_PRECINCT); the accepted precinct files stay as they are")
+        return {}
+    race_rows, total_rows = [], []
+    for f in sorted(os.listdir(os.path.join(STAGE, "races"))):
+        if f[:4].isdigit():
+            race_rows += read_csv(os.path.join(STAGE, "races", f))
+            total_rows += read_csv(os.path.join(STAGE, "totals", f))
+    RR = C.Races(race_rows, total_rows)
+    files, counts, problems, lists = P.converted(ROOT, STAGE, RR)
+    check("every precinct result file sits on its state's precinct list", problems)
+    n_files, n_figs, diffs = P.roundtrip(ROOT, STAGE, [dict(zip(P.FILE_COLS, f)) for f in files])
+    check(f"every precinct result file is rebuilt from the tables, whole ({n_files} files, {n_figs:,} precinct figures, estimate marks, district lists, split pieces, sources and notes)", diffs)
+    unknown = lists["unknown"]
+    check("precinct votes are filed under a district the file names", [f"{k}: {v:,} votes" for k, v in sorted(unknown.items()) if k.endswith("-")], stop=False)
+    check("precinct votes are filed under a race on the list", [f"{k}: {v:,} votes" for k, v in sorted(unknown.items(), key=lambda kv: -kv[1]) if not k.endswith("-")], stop=False)
+    check("a split precinct's pieces add up to the precinct", [f"{st} {y} {c}: {g:,} precincts" for (y, st, c), g in sorted(lists["piece_gap"].items(), key=lambda kv: -kv[1])], stop=False)
+    check("a statewide office has no district list", lists["junk_districts"], stop=False)
+    check("estimate marks are between 0 and 100", lists["odd_estimates"], stop=False)
+    over, short = [], []
+    for (rid, rnd), v in sorted(lists["sums"].items()):
+        rc = RR.race.get(rid)
+        if not rc or rnd != rc["deciding_round"] or rc["total_votes"] == "":
+            continue
+        t = int(rc["total_votes"])
+        if v > t:
+            over.append(f"{rid}: precincts {v:,}, race total {t:,} (+{v - t:,})")
+        elif v < t:
+            short.append(f"{rid}: precincts {v:,}, race total {t:,} (-{t - v:,})")
+    check("precincts add up to no more than the race total", over, stop=False)
+    check("precincts add up to the race total", short, stop=False)
+    write_csv("precinct_converted/district_codes.csv", P.CODE_COLS, sorted(lists["codes"], key=lambda c: [str(x) for x in c]))
+    by_method = collections.Counter(c[5] or "none" for c in lists["codes"])
+    print("precinct district codes: " + ", ".join(f"{k} {v:,}" for k, v in sorted(by_method.items())))
+    write_csv("precinct_converted/files.csv", P.FILE_COLS, sorted(files, key=lambda f: [str(x) for x in f]))
+    return {"precinct rows": counts["rows"], "split piece rows": counts["piece rows"], "precincts": counts["precincts"], "files": counts["files"]}
+
+
+def step_precinct_reported():
+    """Precinct results as reported (phase 4, second part): the pipeline's ten-column tables with the standard's keys."""
+    import county as C
+    import precinct_reported as PR
+    if os.environ.get("STANDARD_SKIP_PRECINCT") or os.environ.get("STANDARD_SKIP_REPORTED"):
+        print("precinct_reported: skipped; the accepted as-reported files stay as they are")
+        return {}
+    race_rows, total_rows = [], []
+    for f in sorted(os.listdir(os.path.join(STAGE, "races"))):
+        if f[:4].isdigit():
+            race_rows += read_csv(os.path.join(STAGE, "races", f))
+            total_rows += read_csv(os.path.join(STAGE, "totals", f))
+    files, counts, problems, _ = PR.reported(ROOT, STAGE, C.Races(race_rows, total_rows))
+    check("every office in an as-reported table is a known office", problems)
+    check("candidates whose as-reported precinct lines add up to over 105% of their race total", counts.pop("candidates over their race total"), stop=False)
+    n, lines, diffs = PR.roundtrip(ROOT, STAGE, [dict(zip(PR.FILE_COLS, f)) for f in files])
+    check(f"every as-reported table is rebuilt from the rows, line for line ({n} tables, {lines:,} lines)", diffs)
+    write_csv("precinct/files.csv", PR.FILE_COLS, sorted(files, key=lambda f: [str(x) for x in f]))
+    return {"as-reported rows": counts["rows"], "reported precincts": counts["precincts"], "tables": counts["files"], "state-years": counts["state-years"],
+            "lines with a candidate id": counts["lines with id"], "votes": counts["votes"], "votes with a candidate id": counts["votes with id"]}
+
+
+def step_precinct_crosswalk():
+    """How reported precinct votes were moved onto the base precincts (phase 4, third part): only for state-years rebuilt since 2026-12-22."""
+    import precinct_crosswalk as X
+    files, counts, problems = X.crosswalk(ROOT, STAGE, STD)
+    check("the recorded conversion steps give back what the builder wrote", problems)
+    one_off = [f"{f[1]} {f[0]} {f[2]}: {f[17]} precincts" for f in files if f[17]]
+    check("precincts where rebuilding the steps rounds one vote differently", one_off, stop=False)
+    later = [f"{f[1]} {f[0]} {f[2]}: {f[19]} precincts, {f[20]:,} votes" for f in files if f[19]]
+    check("offices whose site file differs from what the builder wrote (changed by a later script)", later, stop=False)
+    no_id = [f"{f[1]} {f[0]} {f[2]}: {f[9] - f[10]} of {f[9]}" for f in files if f[9] > f[10]]
+    check("reported precincts in a conversion record with no id in the as-reported layer", no_id, stop=False)
+    write_csv("places/precinct_crosswalk/files.csv", X.FILE_COLS, files)
+    return {"state-years with a conversion record": counts["state-years"], "offices": counts["offices"], "unit rows": counts["unit rows"]}
+
+
+def step_district():
+    """Statewide and presidential votes by congressional district (phase 5, first part)."""
+    import county as C
+    import district as D
+    race_rows, total_rows = [], []
+    for f in sorted(os.listdir(os.path.join(STAGE, "races"))):
+        if f[:4].isdigit():
+            race_rows += read_csv(os.path.join(STAGE, "races", f))
+            total_rows += read_csv(os.path.join(STAGE, "totals", f))
+    R = C.Races(race_rows, total_rows)
+    D.set_states(read_csv(os.path.join(STAGE, "places", "counties.csv")))
+    maps = D.Maps(read_csv(os.path.join(STAGE, "places", "districts.csv")))
+    alias = collections.defaultdict(dict)
+    for a in read_csv(os.path.join(STAGE, "race_aliases.csv")):
+        alias[a["kind"]][a["old_id"]] = a["race_id"]
+    rows, carried, files, problems, lists = D.districts(ROOT, R, maps, alias)
+    fr_rows, fr_carried, fr_problems = D.first_round_districts(ROOT, R, maps, alias["past results key"])
+    rows += fr_rows
+    carried += fr_carried
+    check("every by-district file row belongs to one race, once", problems + fr_problems)
+    known = {(r["district_id"], r["map"]) for r in read_csv(os.path.join(STAGE, "places", "districts.csv"))}
+    off = collections.Counter((r[10], r[2][:2]) for r in rows if (r[2], r[3]) not in known and r[7] == "D")
+    check("by-district rows sit in a district and map on the list", sorted(set(lists["place"])) + [f"{s_} {st}: {n} districts" for (s_, st), n in sorted(off.items())], stop=False)
+    check("by-district rows belong to a round the race has", sorted(set(lists["round"])), stop=False)
+    by_year = collections.defaultdict(list)
+    for r in rows:
+        by_year[r[0][:4]].append(r)
+    for y, rs in sorted(by_year.items()):
+        rs.sort(key=lambda r: (r[10], r[0], r[1], r[3], r[2], "DRO".index(r[7])))
+        D.write_parquet(os.path.join(STAGE, "district", f"{y}.parquet"), rs)
+    by_family = collections.defaultdict(list)
+    for c in carried:
+        by_family[D.family(c[0])].append(c)
+    for fam in sorted(set(D.FORMATS) | set(by_family) | {"pres_2026_lines", "first_rounds"}):  # one file per family, so a page opens only its own
+        write_csv(f"district/carried/{fam}.csv", D.CARRIED_COLS, sorted(by_family[fam], key=lambda c: [str(x) for x in c]))
+    write_csv("district/files.csv", D.FILE_COLS, files)
+    write_csv("district/formats.csv", D.FORMAT_COLS, [[fam, col, rule, dec] for fam, cols in sorted(D.FORMATS.items()) for col, (rule, dec) in sorted(cols.items())])
+    n, diffs = D.roundtrip(ROOT, STAGE, R, maps, alias)
+    check(f"every by-district file is rebuilt from the rows, value for value ({n:,} file rows)", diffs)
+    n2, diffs2 = D.first_round_roundtrip(ROOT, STAGE, R, maps, alias["past results key"])
+    check(f"the first-round file's district rows are rebuilt from the rows ({n2} districts)", diffs2)
+    # Corrections, after the files have been checked against the rows: the years and families they touch are written again.
+    import corrections as K
+    rows = [list(r) for r in rows]
+    k_on, k_applied, k_aside = K.apply("district", read_csv(os.path.join(EDITS, "corrections.csv")), rows, {c: i for i, c in enumerate(D.DISTRICT_COLS)})
+    check("corrections to by-district figures are on file or applied", k_aside, stop=False)
+    if k_applied:
+        touched = {a[2][:4] for a in K.APPLIED if a[1] == "district"}
+        for y in sorted(touched):
+            rs = sorted((r for r in rows if r[0][:4] == y), key=lambda r: (r[10], r[0], r[1], r[3], r[2], "DRO".index(r[7])))
+            D.write_parquet(os.path.join(STAGE, "district", f"{y}.parquet"), rs)
+        keys = {(a[6], a[2], a[3], a[4].partition("@")[0]) for a in K.APPLIED if a[1] == "district"}
+        carried = [c for c in carried if not ((c[0], c[1], c[2], c[3]) in keys and c[5] in ("margin", "rep_pct", "dem_pct", "total_votes"))]
+        by_family = collections.defaultdict(list)
+        for c in carried:
+            by_family[D.family(c[0])].append(c)
+        for fam in sorted(set(D.FORMATS) | set(by_family) | {"pres_2026_lines", "first_rounds"}):
+            write_csv(f"district/carried/{fam}.csv", D.CARRIED_COLS, sorted(by_family[fam], key=lambda c: [str(x) for x in c]))
+    return {"district rows": len(rows), "carried figures": len(carried), "file rows": n, "years": len(by_year), "corrections on file": k_on, "corrections applied": k_applied}
+
+
+def step_corrections():
+    """Precinct corrections, and the list of every correction this build applied."""
+    import corrections as K
+    import precinct as P
+    on, applied, aside = K.apply_precinct(read_csv(os.path.join(EDITS, "corrections.csv")), STAGE, STD, lambda rel, t: P._write(STAGE, rel, t))
+    check("corrections to precinct figures are on file or applied", aside, stop=False)
+    write_csv("corrections_applied.csv", K.APPLIED_COLS, sorted(K.APPLIED))
+    return {"precinct corrections on file": on, "precinct corrections applied": applied, "corrections applied in all": len(K.APPLIED)}
+
+
+STEPS = [("edits", step_edits), ("codes", step_codes), ("counties", step_counties), ("districts", step_districts), ("county_districts", step_county_districts), ("candidates", step_candidates), ("races", step_races), ("county", step_county), ("district", step_district), ("precinct", step_precinct), ("precinct_reported", step_precinct_reported), ("precinct_crosswalk", step_precinct_crosswalk), ("corrections", step_corrections)]
+
+
+# ── report and accept ────────────────────────────────────────────────────────
+def staged_files():
+    out = []
+    for base, _, files in os.walk(STAGE):
+        for f in files:
+            rel = os.path.relpath(os.path.join(base, f), STAGE)
+            if rel not in ("REPORT.md", "checks.json", "build.json"):
+                out.append(rel)
+    return sorted(out)
+
+
+def diff_csv(new_path, old_path):
+    new = open(new_path).read().splitlines()
+    if not os.path.exists(old_path):
+        return {"rows": len(new) - 1, "added": len(new) - 1, "removed": 0, "was": 0, "new_file": True}
+    old = open(old_path).read().splitlines()
+    a, b = collections.Counter(old[1:]), collections.Counter(new[1:])
+    return {"rows": len(new) - 1, "was": len(old) - 1, "added": sum((b - a).values()), "removed": sum((a - b).values()), "new_file": False}
+
+
+def _keyed(rows, keys, val="votes"):
+    out, seen = {}, collections.Counter()
+    for r in rows:
+        k = tuple(str(r[c]) for c in keys)
+        seen[k] += 1
+        out[k + (seen[k],)] = r[val]
+    return out
+
+
+def _table_rows(path):
+    if path.endswith(".parquet"):
+        import pyarrow.parquet as pq
+        return pq.read_table(path).to_pylist()
+    return read_csv(path)
+
+
+CHANGE_KEYS = {  # level -> the columns that name one figure
+    "totals": ["race_id", "round", "candidate", "name_as_filed", "party"],
+    "county": ["race_id", "round", "place_id", "candidate", "slot"],
+    "district": ["source", "race_id", "round", "place_id", "map", "slot"],
+    "precinct_converted": ["race_id", "round", "place_id", "candidate", "slot"],
+}
+
+
+def changes():
+    """What this build would change in the results, figure by figure: only files whose bytes differ are opened."""
+    lines, summary = [], {}
+    staged = staged_files()
+    # races added and removed, by id
+    new_r, old_r = {}, {}
+    for rel in staged:
+        if rel.startswith("races/") and rel[6:10].isdigit():
+            for r in read_csv(os.path.join(STAGE, rel)):
+                new_r[r["race_id"]] = r
+    racedir = os.path.join(STD, "races")
+    for f in sorted(os.listdir(racedir)) if os.path.isdir(racedir) else []:
+        if f[:4].isdigit():
+            for r in read_csv(os.path.join(racedir, f)):
+                old_r[r["race_id"]] = r
+    if new_r:
+        added, removed = sorted(set(new_r) - set(old_r)), sorted(set(old_r) - set(new_r))
+        moved = sorted(k for k in set(new_r) & set(old_r) if new_r[k] != old_r[k])
+        summary["races"] = {"added": len(added), "removed": len(removed), "changed": len(moved)}
+        if added or removed or moved:
+            lines += ["", f"### Races: {len(added)} added, {len(removed)} removed, {len(moved)} changed", ""]
+            lines += [f"- added: {k} ({new_r[k]['date'] or new_r[k]['year']}, total {new_r[k]['total_votes'] or 'no count'})" for k in added[:60]]
+            lines += [f"- removed: {k}" for k in removed[:60]]
+            for k in moved[:60]:
+                d = "; ".join(f"{c} {old_r[k][c] or 'blank'} -> {new_r[k][c] or 'blank'}" for c in new_r[k] if new_r[k][c] != old_r[k].get(c))
+                lines.append(f"- changed: {k}: {d}")
+            if max(len(added), len(removed), len(moved)) > 60:
+                lines.append("- (first 60 of each shown)")
+    for level, keys in CHANGE_KEYS.items():
+        rels = [rel for rel in staged if rel.startswith(level + "/") and os.path.basename(rel)[:1].isdigit() or (level == "precinct_converted" and rel.startswith(level + "/") and rel.endswith(".parquet"))]
+        ch, add, rem, net = [], [], [], collections.Counter()
+        for rel in rels:
+            a, b = os.path.join(STAGE, rel), os.path.join(STD, rel)
+            if os.path.exists(b) and open(a, "rb").read() == open(b, "rb").read():
+                continue
+            new = _keyed(_table_rows(a), keys)
+            old = _keyed(_table_rows(b), keys) if os.path.exists(b) else {}
+            for k in new.keys() | old.keys():
+                nv, ov = new.get(k), old.get(k)
+                if nv == ov or str(nv if nv is not None else "") == str(ov if ov is not None else ""):
+                    continue
+                label = " ".join(x for x in k[:-1] if x)
+                n_, o_ = (int(nv) if str(nv or "").lstrip("-").isdigit() else 0), (int(ov) if str(ov or "").lstrip("-").isdigit() else 0)
+                rid = k[keys.index("race_id")]
+                net[rid] += n_ - o_
+                if ov is None:
+                    add.append(f"- added: {label}: {nv if nv not in ('', None) else 'no count'}")
+                elif nv is None:
+                    rem.append(f"- removed: {label}: {ov if ov not in ('', None) else 'no count'}")
+                else:
+                    ch.append(f"- {label}: {ov or 'blank'} -> {nv or 'blank'} ({n_ - o_:+,})")
+        summary[level] = {"changed": len(ch), "added": len(add), "removed": len(rem), "races": len(net)}
+        if ch or add or rem:
+            lines += ["", f"### {level}: {len(ch)} figures changed, {len(add)} lines added, {len(rem)} removed, in {len(net)} races", ""]
+            lines += sorted(ch)[:80] + sorted(add)[:80] + sorted(rem)[:80]
+            if max(len(ch), len(add), len(rem)) > 80:
+                lines.append("- (first 80 of each shown)")
+                lines += ["", "Net vote change by race, largest first:", ""] + [f"- {k}: {v:+,}" for k, v in sorted(net.items(), key=lambda kv: -abs(kv[1]))[:40]]
+    import corrections as K
+    if K.APPLIED:
+        lines += ["", f"### Corrections applied by this build: {len(K.APPLIED)}", ""] + [f"- {a[0]} {a[1]} {a[2]} {a[3]} {a[4]} {a[5]}: {a[7]} -> {a[8]} (source {a[6]})" for a in sorted(K.APPLIED)[:200]]
+    return (lines or ["", "No result figure changes."]), summary
+
+
+def report():
+    lines = ["# Standard build report", "", f"Built {datetime.datetime.now().strftime('%Y-%m-%d %H:%M')}. Staged in `.standard-work/build/`; `data/standard/` is unchanged until the build is accepted.", "", "## Checks", ""]
+    stops = [c for c in CHECKS if not c["ok"] and c["level"] == "stop"]
+    for c in CHECKS:
+        mark = "pass" if c["ok"] else ("STOPS THE BUILD" if c["level"] == "stop" else "listed")
+        lines.append(f"- {mark}: {c['check']}" + ("" if c["ok"] else f" ({c['count']}): " + "; ".join(c["examples"][:5])))
+    change_lines, change_summary = changes()
+    lines += ["", "## What changed"] + change_lines
+    lines += ["", "## Files", "", "| File | Rows | Was | Added | Removed |", "|---|---|---|---|---|"]
+    diffs = {}
+    for rel in staged_files():
+        if rel.endswith(".csv"):
+            dd = diff_csv(os.path.join(STAGE, rel), os.path.join(STD, rel))
+            diffs[rel] = dd
+            lines.append(f"| {rel} | {dd['rows']} | {'new' if dd['new_file'] else dd['was']} | {dd['added']} | {dd['removed']} |")
+    open(os.path.join(STAGE, "REPORT.md"), "w").write("\n".join(lines) + "\n")
+    json.dump({"built": datetime.datetime.now().isoformat(timespec="seconds"), "checks": CHECKS}, open(os.path.join(STAGE, "checks.json"), "w"), indent=1)
+    json.dump({"ok": not stops, "diffs": diffs, "changes": change_summary}, open(os.path.join(STAGE, "build.json"), "w"), indent=1)
+    return stops, diffs
+
+
+# Files an earlier phase wrote that the build no longer writes: accept() removes them.
+RETIRED = [
+    "races/special_list_counties.csv",  # phase 2 stand-in; the rows are in county/ since phase 3
+    "district/carried_figures.csv",  # one file per family in district/carried/ since 2026-12-23
+]
+
+
+def accept(note):
+    info_path = os.path.join(STAGE, "build.json")
+    if not os.path.exists(info_path):
+        sys.exit("Nothing staged: run the build first.")
+    info = json.load(open(info_path))
+    if not info["ok"]:
+        sys.exit("The staged build has a failed check that stops the build. Nothing accepted.")
+    log_path = os.path.join(STD, "changes.csv")
+    new_log = not os.path.exists(log_path)
+    today = datetime.date.today().isoformat()
+    changed = 0
+    written = []
+    with open(log_path, "a", newline="") as f:
+        w = csv.writer(f, lineterminator="\n")
+        if new_log:
+            w.writerow(["date", "file", "rows", "was", "added", "removed", "sha256", "note"])
+        for rel in staged_files():
+            src, dst = os.path.join(STAGE, rel), os.path.join(STD, rel)
+            data = open(src, "rb").read()
+            if os.path.exists(dst) and open(dst, "rb").read() == data:
+                continue
+            os.makedirs(os.path.dirname(dst), exist_ok=True)
+            shutil.copyfile(src, dst)
+            written.append(rel)
+            dd = info["diffs"].get(rel, {})
+            w.writerow([today, rel, dd.get("rows", ""), "" if dd.get("new_file") else dd.get("was", ""), dd.get("added", ""), dd.get("removed", ""), hashlib.sha256(data).hexdigest()[:16], note])
+            changed += 1
+        # A file the build has stopped writing is taken out here, by name, and the removal is logged.
+        staged = set(staged_files())
+        for rel in RETIRED:
+            dst = os.path.join(STD, rel)
+            if rel not in staged and os.path.exists(dst):
+                os.remove(dst)
+                w.writerow([today, rel, 0, "", "", "", "", f"file retired: {note}"])
+                changed += 1
+    shutil.copyfile(os.path.join(STAGE, "checks.json"), os.path.join(STD, "checks.json"))
+    import seal
+    sealed = seal.write()  # the list `npm run standard:check` compares the folder with
+    print(f"accepted: {changed} file(s) written to or retired from data/standard/; {sealed} files sealed")
+    after_accept(written)
+
+
+def after_accept(written):
+    """The browser files that are written from data/standard/ follow an accepted change at once, so a
+    correction reaches every file that holds the figure. Page data made in `prebuild` (candidate and county
+    pages, chamber margins) is rebuilt by `npm run prebuild`, which every build and deploy runs."""
+    import subprocess
+    if any(w.startswith(("races/", "totals/")) for w in written):
+        r = subprocess.run(["npx", "tsx", "--conditions=react-server", "scripts/standard/write-state-leg-results.ts"], cwd=ROOT, capture_output=True, text=True)
+        print("public/state-leg-results/: " + ((r.stdout.strip().splitlines() or ["written"])[-1] if r.returncode == 0 else "FAILED\n" + (r.stderr + r.stdout)[-3000:]))
+    states = sorted({w.split("/")[2][:2] for w in written if w.startswith(("precinct_converted/", "precinct_splits/")) and w.endswith(".parquet")})
+    if states:
+        r = subprocess.run([sys.executable, os.path.join("scripts", "standard", "write-precinct-files.py"), "--write"] + states, cwd=ROOT, capture_output=True, text=True)
+        print("public/precincts/results/: " + ((r.stdout.strip().splitlines() or ["written"])[-1] if r.returncode == 0 else "FAILED\n" + (r.stderr + r.stdout)[-3000:]))
+    if written:
+        print("next: `npm run prebuild` rebuilds the candidate and county page data; restart the dev server to drop its cached tables.")
+
+
+def main():
+    args = sys.argv[1:]
+    if "--add-new-candidates" in args:
+        # People named in results who are not on the list yet (see races.add_new_candidates).
+        import races as R
+        cur = race_files()
+        import races_more as M
+        names = R.Names(read_csv(os.path.join(EDITS, "candidate_names.csv")), read_csv(os.path.join(STD, "candidates.csv")), read_csv(os.path.join(EDITS, "candidate_in_race.csv")))
+        R.federal(cur, json.load(open(os.path.join(ROOT, "data", "firstRoundResults.json"))), names, FIPS_STATE)
+        R.stateleg(leg_files(STD), names)
+        seats = M.Seats(read_csv(os.path.join(STD, "places", "districts.csv")))
+        r26, t26, _, _, _, _ = M.results_2026(ROOT, names, seats, FIPS_STATE)
+        rsw, tsw, asw, _, _ = M.statewide(ROOT, names)
+        M.specials(ROOT, names, seats, r26 + rsw, t26 + tsw, {a[0]: a[1] for a in asw})
+        added, joined, held = R.add_new_candidates(names.misses, os.path.join(EDITS, "candidate_names.csv"), os.path.join(EDITS, "candidate_aliases.csv"), datetime.date.today().isoformat())
+        os.makedirs(os.path.join(WORK, "review", "phase2"), exist_ok=True)
+        log = os.path.join(WORK, "review", "phase2", "new_candidates.json")
+        prev = json.load(open(log)) if os.path.exists(log) else {"added": [], "joined": [], "held": []}
+        json.dump({"added": prev["added"] + added, "joined": prev["joined"] + joined, "held": held}, open(log, "w"), indent=1)
+        print(f"new people {len(added)}, spellings joined to an existing person {len(joined)}, held (several people agree) {len(held)}")
+        return
+    if "--accept" in args:
+        i = args.index("--note") if "--note" in args else -1
+        return accept(args[i + 1] if i >= 0 else "")
+    only = set(args[args.index("--only") + 1].split(",")) if "--only" in args else None
+    if only is None:
+        shutil.rmtree(STAGE, ignore_errors=True)
+    os.makedirs(STAGE, exist_ok=True)
+    notes = []
+    for name, fn in STEPS:
+        if only and name not in only:
+            continue
+        out = fn()
+        notes += out.pop("_notes", [])
+        print(f"{name}: " + ", ".join(f"{k} {v:,}" for k, v in out.items()))
+    stops, _ = report()
+    for level, c in json.load(open(os.path.join(STAGE, "build.json")))["changes"].items():
+        if any(v for k, v in c.items() if k != "races"):
+            print(f"change  {level}: " + ", ".join(f"{k} {v:,}" for k, v in c.items()))
+    for n in notes:
+        print("note:", n)
+    for c in CHECKS:
+        if not c["ok"]:
+            print(("STOP  " if c["level"] == "stop" else "list  ") + f"{c['check']} ({c['count']}): {'; '.join(c['examples'][:4])}")
+    print(f"{sum(c['ok'] for c in CHECKS)}/{len(CHECKS)} checks pass; report: .standard-work/build/REPORT.md")
+    sys.exit(1 if stops else 0)
+
+
+if __name__ == "__main__":
+    main()

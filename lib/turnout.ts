@@ -1,13 +1,12 @@
 import "server-only";
+import { pastFileRows } from "@/lib/standard/records";
 import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
-// Locked rows: this module feeds the 2026 turnout split (see lib/locked2026CountyData.ts).
-import { countyPresidentialData } from "@/lib/locked2026CountyData";
-import { countySenateData } from "@/lib/locked2026CountyData";
-import { countyGovernorData } from "@/data/countyGovernorData";
-import { countyHouseData } from "@/data/countyHouseData";
+import { countyPresidentialData } from "@/lib/countyPresidentialData";
+import { countySenateData } from "@/lib/countySenateData";
+import { countyGovernorData } from "@/lib/countyGovernorData";
+import { countyHouseData } from "@/lib/countyHouseData";
 import { houseDistrictInfo } from "@/data/forecastData";
-import { housePastCsvAtLock } from "@/lib/locked2026HousePast";
 import { raceCalendar } from "@/data/raceCalendar";
 import { FIPS_TO_STATE } from "@/lib/fips";
 import { pastElectionHref } from "@/lib/pastElections";
@@ -17,6 +16,7 @@ import {
   type StateSeries, type StateYearRow, type NationalYearRow,
 } from "@/lib/turnoutTypes";
 import { countyHref } from "@/lib/countyHref";
+import { houseStatewideFileRows } from "@/lib/standard/districtFiles";
 
 // ── The turnout data hub ──────────────────────────────────────────────────────
 // Everything /analysis/turnout shows is derived here, on the server, from the certified
@@ -175,17 +175,17 @@ export function turnoutRaw(): Raw {
   }
 
   const statewide: StatewideRace[] = [];
-  for (const r of parseCsv(readFileSync(join(process.cwd(), "data-entry", "president_past_results.csv"), "utf8"))) {
+  for (const r of pastFileRows("president")) {
     if (!/^[A-Z]{2}$/.test(r.state_abbr)) continue; // ME-01 style rows stay inside their state
     statewide.push({ office: "president", state: r.state_abbr, year: Number(r.year), votes: num(r.total_votes), special: false, firstRound: false, runoff: false, margin: num(r.margin) });
   }
-  for (const r of parseCsv(readFileSync(join(process.cwd(), "data-entry", "senate_past_results.csv"), "utf8"))) {
+  for (const r of pastFileRows("senate")) {
     const year = Number(r.year);
     const key = frKey("senate", r.state_abbr, year, r.seat);
     const fr = firstRound.get(key);
     statewide.push({ office: "senate", state: r.state_abbr, year, votes: fr ? fr.votes : num(r.total_votes), special: r.type === "Special", seat: r.seat, firstRound: !!fr, runoff: runoffs.has(key), margin: num(r.margin) });
   }
-  for (const r of parseCsv(readFileSync(join(process.cwd(), "data-entry", "governor_past_results.csv"), "utf8"))) {
+  for (const r of pastFileRows("governor")) {
     const year = Number(r.year);
     const key = frKey("governor", r.state_abbr, year, "");
     const fr = firstRound.get(key);
@@ -193,7 +193,7 @@ export function turnoutRaw(): Raw {
   }
 
   const houseDistricts: HouseDistrictRace[] = [];
-  for (const r of parseCsv(housePastCsvAtLock())) { // the certified House file as at the 2026 lock
+  for (const r of pastFileRows("house")) {
     const year = Number(r.year);
     const key = frKey("house", r.state_abbr, year, r.district_name);
     const fr = firstRound.get(key);
@@ -228,7 +228,7 @@ export function turnoutRaw(): Raw {
   const scaledDistrictKeys = new Set<string>();
   type DRow = { id: string; year: number; state: string; office: TurnoutOffice; special: boolean; runoffRow: boolean; votes: number | null };
   const drows: DRow[] = [];
-  for (const r of parseCsv(readFileSync(join(process.cwd(), "data-entry", "house_statewide_results.csv"), "utf8"))) {
+  for (const r of houseStatewideFileRows()) {
     const office: TurnoutOffice | null = r.race.startsWith("President") ? "president" : r.race.startsWith("Senate") ? "senate" : r.race.startsWith("Governor") ? "governor" : null;
     if (!office) continue;
     drows.push({ id: r.district_id.padStart(4, "0"), year: Number(r.year), state: r.state_abbr, office, special: r.race.includes("Special"), runoffRow: r.race.includes("Runoff"), votes: num(r.total_votes) });

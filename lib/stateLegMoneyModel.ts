@@ -1,8 +1,8 @@
 import "server-only";
 
 import { stateLegFinance } from "@/data/stateLegFinance";
-import { stateLegResults } from "@/lib/locked2026StateLegResults";
-import { stateLegPresByEra } from "@/data/stateLegPresByEra";
+import { stateLegResults } from "@/lib/stateLegResults";
+import { stateLegPresByEra } from "@/lib/stateLegPresByEra";
 import { stateLegHistoricalMaps } from "@/data/stateLegHistoricalMaps";
 import type { Chamber } from "@/data/stateLegDistricts";
 import { indexByNormalizedKey, lookupByDistrictCode } from "@/lib/stateLegDistrictKey";

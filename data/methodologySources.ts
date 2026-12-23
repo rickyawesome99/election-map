@@ -133,7 +133,7 @@ export const SOURCE_GROUPS: SourceGroup[] = [
           { data: "Every Alaska borough and census-area figure, 2016–2024: precincts assigned to boroughs, and ranked-choice rounds re-tabulated from the CVR for 2022 onward", where: "data-entry/README-ak-cvr-reconstructions.md" },
           { data: "Alaska boroughs for 2008 (president) and 2012 (president, U.S. House; both precinct returns via the Harvard Election Data Archive) and 2014 (Senate, governor, U.S. House; OpenElections precinct file): precincts placed by name on the 2024 precinct list, district absentee, early and question ballots split by each borough's precinct share, as for 2016–2024", where: "scripts/project2012/build-alaska-boroughs.py → data-entry/alaska_boroughs_2008_2014.csv" },
           { data: "Final-round precinct results for every 2022 and 2024 ranked-choice contest (Senate, U.S. House, legislature), from the CVR exports (22GENR/rcv/CVR_Export.zip, 24GENR/CVR_Export_20241130154411.zip); the 2024 export predates certification and is scaled to the certified turnout", where: "scripts/precincts/build_alaska_rcv.py → public/precincts/results/AK/{2022,2024}.json" },
-          { data: "The site's 2022 Senate row and borough rows and the 19 multi-round legislative races of 2022 and 2024, set to their final rounds (Senate from the official RCV report, 22GENR/US SEN.txt)", where: "scripts/precincts/correct_site_alaska_rcv.py" },
+          { data: "The site's 2022 Senate row and borough rows and the 19 multi-round legislative races of 2022 and 2024, set to their final rounds (Senate from the official RCV report, 22GENR/US SEN.txt)", where: "scripts/precincts/correct_site_alaska_rcv.py (removed 2026-12-23, in git history)" },
         ],
         note: "Alaska reports by precinct and state house district only; no source publishes a by-borough table.",
       },
@@ -143,7 +143,7 @@ export const SOURCE_GROUPS: SourceGroup[] = [
       },
       {
         name: "OpenElections — Georgia January 5, 2021 runoff, precinct file", url: "https://github.com/openelections/openelections-data-ga/blob/master/2021/20210105__ga__runoff.csv", kind: "project",
-        uses: [{ data: "Georgia's 2020 special Senate runoff (Warnock–Loeffler) by county, 155 of 159 counties; the other four keep Wikipedia's rows", where: "scripts/patch-county-senate-2020-special-ga.py → data-entry/county_senate_special_results_2020.csv" }],
+        uses: [{ data: "Georgia's 2020 special Senate runoff (Warnock–Loeffler) by county, 155 of 159 counties; the other four keep Wikipedia's rows", where: "scripts/patch-county-senate-2020-special-ga.py (removed 2026-12-23, in git history) → data-entry/county_senate_special_results_2020.csv" }],
         note: "Replaced Wikipedia's by-county table, which was wrong in 43 counties. The patched file sums to the certified statewide count.",
       },
       {
@@ -153,22 +153,22 @@ export const SOURCE_GROUPS: SourceGroup[] = [
       {
         name: "Louisiana Secretary of State — official parish results", url: "https://voterportal.sos.la.gov/graphical", kind: "official",
         uses: [
-          { data: "2024 House by parish (replaces MEDSL, which omits early voting)", where: "data-entry/la_2024_official_results.xlsx · scripts/patch-county-house-2024-la-official.py" },
+          { data: "2024 House by parish (replaces MEDSL, which omits early voting)", where: "data-entry/la_2024_official_results.xlsx · scripts/patch-county-house-2024-la-official.py (removed 2026-12-23, in git history)" },
           { data: "Runoff results by parish: Senate 2016, House 2016 and 2020, Governor 2019 and 2023 (supplied by hand)", where: "scripts/patch-county-*-la.py" },
           { data: "House November all-party primaries 2012–2024: every Democratic and every Republican candidate's votes by district", where: "data-entry/la-sos-results/ · scripts/build-la-house-november-party-vote.py → data/laHouseNovemberPartyVote.ts" },
           { data: "First rounds of the races decided in a runoff, every candidate by parish: Senate 2014 and 2016, governor 2015 and 2019, House LA-03 2012, LA-05 and LA-06 2014, LA-03 and LA-04 2016, LA-05 2020, LA-05 and LA-06 2026", where: "data-entry/la-sos-results/ · scripts/build-first-round-results.py → data/firstRoundResults.json" },
           { data: "December 12, 2026 House runoffs (LA-05, LA-06) by parish, unofficial when read 2026-12-13", where: "data-entry/results_2026_runoffs.csv, data-entry/results_2026_state_leg_runoffs.csv" },
-          { data: "Legislature 2019 and 2023: the November runoff's two finalists and their votes, 49 seats", where: "data-entry/la-sos-results/20191116.xlsx, 20231118.xlsx · scripts/patch-louisiana-leg-runoffs.py" },
+          { data: "Legislature 2019 and 2023: the November runoff's two finalists and their votes, 49 seats", where: "data-entry/la-sos-results/20191116.xlsx, 20231118.xlsx · scripts/patch-louisiana-leg-runoffs.py (removed 2026-12-23, in git history)" },
         ],
         note: "The portal is a JavaScript app with no fetchable data; these figures were exported or transcribed by hand. The 2012, 2014 and 2015 workbooks also supply the parish returns of six statewide offices and the 2015 legislative elections.",
       },
       {
         name: "Illinois State Board of Elections", url: "https://www.elections.il.gov/", kind: "official",
-        uses: [{ data: "Cook and DuPage County, 2022 House (IL-03/04/06/07), supplied by hand", where: "scripts/patch-county-house-2022-il-cook-dupage.py" }],
+        uses: [{ data: "Cook and DuPage County, 2022 House (IL-03/04/06/07), supplied by hand", where: "scripts/patch-county-house-2022-il-cook-dupage.py (removed 2026-12-23, in git history)" }],
       },
       {
         name: "CNN 2016 election results", url: "https://www.cnn.com/election/2016/results/states/south-carolina/senate", kind: "news",
-        uses: [{ data: "South Carolina 2016 Senate by county (transcribed)", where: "scripts/patch-county-senate-2016-sc.py" }],
+        uses: [{ data: "South Carolina 2016 Senate by county (transcribed)", where: "scripts/patch-county-senate-2016-sc.py (removed 2026-12-23, in git history)" }],
       },
       {
         name: "Hand-supplied official county tables", kind: "official",
@@ -184,7 +184,7 @@ export const SOURCE_GROUPS: SourceGroup[] = [
     sources: [
       {
         name: "electindex", url: "https://electindex.com/", kind: "project",
-        uses: [{ data: "2016, 2020 and 2024 presidential votes re-aggregated onto the 2026 congressional lines", where: "data-entry/electindex_historical.csv · house_pres_2026_dist.csv → data/districtPresidentialData.ts" }],
+        uses: [{ data: "2016, 2020 and 2024 presidential votes re-aggregated onto the 2026 congressional lines", where: "data-entry/electindex_historical.csv · house_pres_2026_dist.csv → lib/districtPresidentialData.ts" }],
         note: "The file's own margin columns are two-party and are ignored; margins are recomputed from the vote columns. Missouri's rows are not electindex's: its 2025 map was struck down, so they carry the 2022 lines (2020 from The Downballot, 2024 from house_statewide_results.csv, 2016 from the Dave's Redistricting overlay).",
       },
       {
@@ -276,14 +276,14 @@ export const SOURCE_GROUPS: SourceGroup[] = [
         name: "MIT Election Data and Science Lab — State Precinct-Level Returns 2024", publisher: "Harvard Dataverse", url: "https://doi.org/10.7910/DVN/DODOBJ", kind: "academic",
         uses: [
           { data: "2024 legislative votes by chamber and district (73 chamber rows; doi:10.7910/DVN/DODOBJ)", where: "scripts/build-state-leg-*-from-medsl.py" },
-          { data: "2024 president by legislative district, from “Precinct-Level Returns 2024 by Individual State” (doi:10.7910/DVN/NYTPDU): presidential precinct rows apportioned through the same precinct's legislative race", where: "scripts/crosswalk-state-leg-pres2024.py → data/stateLegPres2024.ts" },
+          { data: "2024 president by legislative district, from “Precinct-Level Returns 2024 by Individual State” (doi:10.7910/DVN/NYTPDU): presidential precinct rows apportioned through the same precinct's legislative race", where: "scripts/crosswalk-state-leg-pres2024.py → lib/stateLegPres2024.ts" },
         ],
       },
       {
         name: "Dave's Redistricting App — VTD election data", url: "https://github.com/dra2020/vtd_data", kind: "project",
         uses: [
           { data: "2024 president by legislative district where the precinct crosswalk cannot reach: off-cycle halves of staggered senates, partly-tagged states, dense urban precincts (area-weighted overlay of 2020 VTDs carrying E_24_PRES)", where: "scripts/dra-overlay-state-leg-pres2024.py" },
-          { data: "2012 president on the legislative lines of 2012–2015, 43 states (E_12_PRES, the 2012 vote already carried to 2020 VTDs, overlaid on each map era): the modelled baseline of legislative WAR for those years, and the unopposed-seat estimates of the 2012–2015 chamber margins", where: "scripts/project2012/build-state-leg-pres-2012-by-era.py → data-entry/state-leg-pres-2012-by-era/ · data/stateLegPres2012ByEra.ts" },
+          { data: "2012 president on the legislative lines of 2012–2015, 43 states (E_12_PRES, the 2012 vote already carried to 2020 VTDs, overlaid on each map era): the modelled baseline of legislative WAR for those years, and the unopposed-seat estimates of the 2012–2015 chamber margins", where: "scripts/project2012/build-state-leg-pres-2012-by-era.py → data-entry/state-leg-pres-2012-by-era/ · lib/stateLegPres2012ByEra.ts" },
           { data: "2016 president on Missouri's 2022 congressional lines (E_16_PRES overlaid on the Census TIGER 119th-Congress districts; the same overlay's 2020 and 2024 land within 0.07 and 0.04 points of the published figures)", where: "scripts/dra-overlay-cd-pres.py → house_pres_2026_dist.csv" },
         ],
         note: "No 2024 presidential layer for AK, AR, CT, ID, ME, MI, ND, NJ, OK, OR, PA, SD as of August 2026. No 2012 layer for AK, DE, MT, ND, SD, VT, WY; the 2012 “total” is the two-party vote, so those margins are scaled by each state's certified two-party share. Licence: CC BY-SA with a no-sale condition.",
@@ -306,7 +306,7 @@ export const SOURCE_GROUPS: SourceGroup[] = [
       },
       {
         name: "King County Elections — final precinct results", url: "https://data.kingcounty.gov/", kind: "official",
-        uses: [{ data: "King County, Washington 2024 president by legislative district (dataset uuda-pmuy)", where: "scripts/fill-wa-king-county-pres2024.py" }],
+        uses: [{ data: "King County, Washington 2024 president by legislative district (dataset uuda-pmuy)", where: "scripts/fill-wa-king-county-pres2024.py (removed 2026-12-23, in git history)" }],
       },
       {
         name: "U.S. Census Bureau — 2020 voting districts (VTDs)", url: "https://www2.census.gov/geo/tiger/TIGER2020PL/", kind: "official",
@@ -387,7 +387,7 @@ export const SOURCE_GROUPS: SourceGroup[] = [
         name: "Redistricting Data Hub — 2024 precinct-level results and boundaries", url: "https://redistrictingdatahub.org/", kind: "project",
         uses: [
           { data: "2024 precinct boundaries for 50 states (the anchor layer every year is drawn on), and the 2024 precinct vote columns in the same files", where: "data-entry/precincts/raw/rdh/ → scripts/precincts/build_anchor.py · build_results_2024.py" },
-          { data: "Corrections to site figures from the 2024 precinct counts", where: "scripts/precincts/correct_site_from_rdh_2024.py" },
+          { data: "Corrections to site figures from the 2024 precinct counts", where: "scripts/precincts/correct_site_from_rdh_2024.py (removed 2026-12-23, in git history)" },
         ],
         note: "Terms and Conditions of Use (redistrictingdatahub.org/terms-and-conditions, last updated 2021-06-24): noncommercial, not for resale, nonpartisan and no gerrymandering; any other use needs the Hub's prior consent; anyone the data is passed to must accept the same terms. Credit is required in fixed wording per use: maps take `citation`, analyses take `analysisCitation`. Free account; files downloaded by hand.",
         citation: RDH_MAP_CREDIT,
@@ -398,7 +398,7 @@ export const SOURCE_GROUPS: SourceGroup[] = [
         uses: [
           { data: "Precinct shapes with statewide results (president, U.S. Senate, governor), 2016–2021, moved onto the 2024 precincts through 2020 Census blocks", where: "scripts/precincts/fetch_vest_blocks.py → build_results_vest.py" },
           { data: "The shapes MEDSL's and OpenElections' unshaped House and legislative rows are joined to", where: "scripts/precincts/build_results_medsl.py" },
-          { data: "County figures checked against the precinct sums", where: "scripts/precincts/correct_site_counties_from_vest.py" },
+          { data: "County figures checked against the precinct sums", where: "scripts/precincts/correct_site_counties_from_vest.py (removed 2026-12-23, in git history)" },
           { data: "Florida and Kansas 2012 (president; Florida also U.S. Senate) and Virginia's 2015 legislature, the only pre-2016 files it publishes", where: "scripts/precincts/build_results_vest.py 2012 FL KS · 2015 VA" },
         ],
         note: "CC BY 4.0. Datasets: 2012 doi:10.7910/DVN/B3NTZR · 2015 KTXHEW · 2016 doi:10.7910/DVN/NH5S2I · 2017 VNJAB1 · 2018 UBKYRU · 2019 2AJUII · 2020 K7760H · 2021 FDMI5F.",

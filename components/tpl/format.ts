@@ -2,7 +2,7 @@
 // (a strip of 0.61 pts matters in a ledger); the one-decimal fmtMargin from lib/colorScale is for
 // headline figures.
 
-import { candidateSlug } from "@/lib/candidateSlug";
+import { candidateAddressSlug, candidateSlug } from "@/lib/candidateSlug";
 import type { RaceType, WarOffice } from "./types";
 
 export function fmt2(v: number | null | undefined): string {
@@ -54,9 +54,9 @@ export const OFFICE_LABELS: Record<WarOffice, string> = { P: "President", S: "Se
 
 /** The candidates view with one person selected. */
 export function candidateHref(name: string, state?: string): string {
-  return `/candidates/${candidateSlug(name, state)}`;
+  return `/candidates/${candidateAddressSlug(name, state)}`;
 }
-export { candidateSlug };
+export { candidateSlug, candidateAddressSlug };
 
 export function stateHref(id: string): string {
   return `/model/${id.toLowerCase()}`;

@@ -48,6 +48,7 @@ sys.path.insert(0, str(Path(__file__).parent))
 import build_results_2024 as B  # noqa: E402
 import build_results_vest as V  # noqa: E402
 from coverage import clear_cells, update_cells  # noqa: E402
+import crosswalk_log  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[2]
 PRE = ROOT / "data-entry" / "precincts"
@@ -1887,6 +1888,11 @@ def build_state(st: str, year: int, truth: dict) -> str:
     mk2oid, stats, use_county, multi = match(df, comp, old, vcounty, vsig, st, ref2016)
     df["oid"] = mk2oid[df["mk"].to_numpy()]
     df["comp"] = comp
+    # The record of how the votes are moved (crosswalk_log.py): read-only, changes no figure below.
+    xlog = crosswalk_log.Log(st, year, "build_results_medsl", VARIANT)
+    xlog.units(df)
+    xlog.lines(rows, cols_idx, w, split, first, n, nold, identity=by_name,
+               shape_source="base precincts, by name" if by_name else f"{'mggg' if (st, year) in V.MGGG_SHAPES else 'vest'}-{2016 if (st, year) in V.SHAPES_2016 else year}")
     vc = vcounty.to_numpy() if use_county else np.array([""] * nold)
     if not use_county:
         df["county"] = ""
@@ -1950,6 +1956,8 @@ def build_state(st: str, year: int, truth: dict) -> str:
         dv3: dict[str, np.ndarray] = {}  # district → (side, precinct) votes: what a split precinct gave each district
         m = o[o["oid"] >= 0]
         np.add.at(arr, (m["comp"].to_numpy(), m["oid"].to_numpy()), m["votes"].to_numpy())
+        xlog.begin(office)
+        xlog.matched(m)
         for district, g in m.groupby("district"):
             a = np.zeros(nold)
             np.add.at(a, g["oid"].to_numpy(), g["votes"].to_numpy())
@@ -1966,17 +1974,20 @@ def build_state(st: str, year: int, truth: dict) -> str:
             tw = vweight[target] + 1e-9
             tw = tw / tw.sum()
             byc = g.groupby("comp")["votes"].sum()
+            logged: dict[int, tuple[np.ndarray, np.ndarray]] = {}
             for c, v in byc.items():
                 wt = tw
                 if pweight is not None and int(c) < 3:
                     pw = pweight[int(c)][target]
                     if pw.sum() > 0:
                         wt = (pw + 1e-9) / (pw + 1e-9).sum()
+                logged[int(c)] = (target, wt)
                 arr[c, target] += v * wt
                 dv3.setdefault(district, np.zeros((3, nold)))[c, target] += v * wt
                 dvotes.setdefault(district, np.zeros(nold))[target] += v * wt
                 if not exact_unit[0]:
                     spread_tot[target] += v * wt
+            xlog.spread(g, district, logged, "reporting unit" if exact_unit[0] else "spread")
 
         u = o[o["oid"] < 0]
         has_multi = u["mk"].isin(multi.keys())
@@ -2037,14 +2048,17 @@ def build_state(st: str, year: int, truth: dict) -> str:
                 pseudo = True
                 if pweight is not None and (office not in DISTRICT_OFFICES or len(seat) < len(pool)):
                     byc = g.groupby("comp")["votes"].sum()
+                    logged_short: dict[int, tuple[np.ndarray, np.ndarray]] = {}
                     for c, v in byc.items():
                         want = pweight[int(c)][seat] + 1e-9
                         short = np.maximum(want * (arr[int(c), seat].sum() + v) / want.sum() - arr[int(c), seat], 0)
                         wt = (short if short.sum() > 0 else want) / (short if short.sum() > 0 else want).sum()
+                        logged_short[int(c)] = (seat, wt)
                         arr[c, seat] += v * wt
                         dv3.setdefault(district, np.zeros((3, nold)))[c, seat] += v * wt
                         dvotes.setdefault(district, np.zeros(nold))[seat] += v * wt
                         spread_tot[seat] += v * wt
+                    xlog.spread(g, district, logged_short, "to precincts short of votes")
                     continue
             local = juris_oids.get((county, juris))
             if pseudo and local is not None and len(known):
@@ -2071,7 +2085,9 @@ def build_state(st: str, year: int, truth: dict) -> str:
                     target = known if len(known) else (pool if len(pool) else np.arange(nold))
             spread(target, g, district)
         if year <= 2015 and not by_name and (office not in DISTRICT_OFFICES or geo is not None):
+            xlog.before_moves(dv3)
             nsplit = share_with_blank_neighbours(arr, dvotes, dv3, old, vc, vweight, pweight, geo if office in DISTRICT_OFFICES else None)
+            xlog.after_moves(dv3)
             if nsplit:
                 print(f"  {st} {year} {office}: {nsplit} blank precincts take their part of a neighbour that holds both precincts' votes")
         parts = []
@@ -2118,6 +2134,7 @@ def build_state(st: str, year: int, truth: dict) -> str:
                     split_parts[office] = entries
         offices[office] = [[int(a), int(b), int(c)] for a, b, c in zip(*parts)]
         est[office] = [int(round(100 * s / a)) if a > 0 else 0 for s, a in zip(splitv, allv)]
+        xlog.save(office, parts, src_label, basis="slot" if office in SLOT else "party")
         total = float(o["votes"].sum())
         sums[office] = {"d": int(parts[0].sum()), "r": int(parts[1].sum()), "o": int(parts[2].sum()), "precincts_with_votes": int(((parts[0] + parts[1] + parts[2]) > 0).sum()),
                         "src": src_label + ("" if by_name else f"+{'mggg' if (st, year) in V.MGGG_SHAPES else 'vest'}-{2016 if (st, year) in V.SHAPES_2016 else year}"), "basis": "slot" if office in SLOT else "party",

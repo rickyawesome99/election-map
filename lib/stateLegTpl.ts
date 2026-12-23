@@ -25,7 +25,7 @@ import "server-only";
  * for rows placed by precinct name or town (user decision 2026-11-26).
  */
 import type { Chamber } from "../data/stateLegDistricts";
-import { stateLegResults } from "../data/stateLegResults";
+import { stateLegResults } from "@/lib/stateLegResults";
 import { statesData } from "../data/statesData";
 import { TPL_GLOBAL_CONSTANTS as G } from "../data/tplModelData";
 import {

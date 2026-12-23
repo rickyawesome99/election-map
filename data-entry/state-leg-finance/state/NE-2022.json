@@ -7,7 +7,7 @@
   "2": [
    {
     "name": "ROBERT CLEMENTS",
-    "candidate": "Robert Clements",
+    "candidate": "Rob Clements",
     "party": "Republican",
     "incumbent": true,
     "contributions": 136360.5,
@@ -25,7 +25,7 @@
    },
    {
     "name": "BRAD VON GILLERN",
-    "candidate": "R. Brad von Gillern",
+    "candidate": "Brad von Gillern",
     "party": "Other",
     "incumbent": false,
     "contributions": 984095.13,
@@ -35,7 +35,7 @@
   "6": [
    {
     "name": "MACHAELA CAVANAUGH",
-    "candidate": "MacHaela Cavanaugh",
+    "candidate": "Machaela Cavanaugh",
     "party": "Democratic",
     "incumbent": true,
     "contributions": 469958.75,
@@ -125,7 +125,7 @@
    },
    {
     "name": "CONNIE PETERSEN",
-    "candidate": "Connie L. Petersen",
+    "candidate": "Connie Petersen",
     "party": "Other",
     "incumbent": false,
     "contributions": 8157.68,
@@ -153,7 +153,7 @@
   "20": [
    {
     "name": "JOHN FREDRICKSON",
-    "candidate": "John A. Fredrickson",
+    "candidate": "John Fredrickson",
     "party": "Other",
     "incumbent": false,
     "contributions": 753812.66,
@@ -179,7 +179,7 @@
    },
    {
     "name": "ROY M ZACH",
-    "candidate": "Roy M. Zach",
+    "candidate": "Roy Zach",
     "party": "Other",
     "incumbent": false,
     "contributions": 15353.64,
@@ -215,7 +215,7 @@
    },
    {
     "name": "GEORGE DUNGAN III",
-    "candidate": "George C. Dungan III",
+    "candidate": "George Dungan",
     "party": "Other",
     "incumbent": false,
     "contributions": 678019.39,
@@ -225,7 +225,7 @@
   "28": [
    {
     "name": "ROY CHRISTENSEN",
-    "candidate": "Roy A. Christensen",
+    "candidate": "Roy Christensen",
     "party": "Other",
     "incumbent": false,
     "contributions": 67686,
@@ -238,6 +238,24 @@
     "incumbent": false,
     "contributions": 130951.5,
     "expenditures": 104415.98
+   }
+  ],
+  "31": [
+   {
+    "name": "KATHLEEN KAUTH",
+    "candidate": "Kathleen Kauth",
+    "party": "Republican",
+    "incumbent": true,
+    "contributions": 531944.48,
+    "expenditures": 516498.39
+   },
+   {
+    "name": "TIMOTHY ROYERS",
+    "candidate": "Tim Royers",
+    "party": "Democratic",
+    "incumbent": false,
+    "contributions": 135798.68,
+    "expenditures": 138606.26
    }
   ],
   "32": [
@@ -297,7 +315,7 @@
    },
    {
     "name": "TYLER CAPPEL",
-    "candidate": "Tyler R. Cappel",
+    "candidate": "Tyler Cappel",
     "party": "Other",
     "incumbent": false,
     "contributions": 13231.13,
@@ -307,7 +325,7 @@
   "40": [
    {
     "name": "KEITH KUBE",
-    "candidate": "Keith F. Kube",
+    "candidate": "Keith Kube",
     "party": "Republican",
     "incumbent": false,
     "contributions": 159153.9,
@@ -315,7 +333,7 @@
    },
    {
     "name": "BARRY DEKAY",
-    "candidate": "Barry Dekay",
+    "candidate": "Barry DeKay",
     "party": "Other",
     "incumbent": false,
     "contributions": 297670.22,
@@ -343,7 +361,7 @@
   "44": [
    {
     "name": "TERESA IBACH",
-    "candidate": "Teresa J. Ibach",
+    "candidate": "Teresa Ibach",
     "party": "Other",
     "incumbent": false,
     "contributions": 268886.58,
@@ -379,7 +397,7 @@
    },
    {
     "name": "DON L LEASE II",
-    "candidate": "Don L. Lease II",
+    "candidate": "Don Lease",
     "party": "Other",
     "incumbent": false,
     "contributions": 17918.51,

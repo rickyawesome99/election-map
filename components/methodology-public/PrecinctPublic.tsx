@@ -19,7 +19,7 @@ export default function PrecinctPublic() {
         intro={<>A precinct-district page, starting with <A href={`/analysis/districts/${slug}`}>{name}</A>, shows one state legislative district in fine detail: every precinct&rsquo;s results and swings since 2016, its demographics, measures for deciding where to campaign, and a {2026} outlook.</>} />
 
       <Chapter id="eras" kicker="Boundaries" title="Comparing years when the lines move"
-        intro="Counties redraw precincts often, and new precincts frequently keep old names. So each set of precinct lines is treated as its own era. To show older results on today's precincts, each old precinct's votes are divided among the current precincts it overlaps, in proportion to the people who live in each overlapping piece (from the 2020 Census, block by block)." />
+        intro="Counties redraw precincts often, and new precincts frequently keep old names. These pages read the same precinct results as the precinct map, which keep every year on today's precinct lines. Where a precinct was drawn differently in an older year, its votes were divided among the current precincts it overlaps, in proportion to the people who live in each overlapping piece (from the 2020 Census, block by block); those figures are estimates and carry a ≈ mark. Turnout on these pages is votes cast divided by the voting-age population." />
 
       <Chapter id="outlook" kicker={String(2026)} title="The district outlook"
         intro="The outlook uses the same recipe as the rest of the site, kept simple: the district's lean from its own precincts' results in every race, the national mood, incumbency, and fundraising where both nominees' reports are on file. It has no polls and no candidate-strength term.">

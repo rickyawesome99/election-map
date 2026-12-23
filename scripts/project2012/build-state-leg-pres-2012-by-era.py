@@ -120,6 +120,9 @@ def build(abbr, cache_dir):
 
 
 def emit():
+    # Retired 2026-12-23 (data standard, phase 5): data/stateLegPres2012ByEra.ts is gone; lib/stateLegPres2012ByEra.ts
+    # builds the same table from data/standard/district/ by the rule below. Kept for its rule.
+    sys.exit("Retired: the 2012 table is built from data/standard/ (docs/data-standard.md, Phase 5). Run `npm run standard:build` after rebuilding the state files.")
     # The package's 2012 "Total" is the two-party vote (its later years carry the other votes too), so a margin
     # on it runs a little wide of the site's margins, which are shares of every vote cast. Each state's margins
     # are scaled by its certified two-party share of the total vote, the same for every district of the state.

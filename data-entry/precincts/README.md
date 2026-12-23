@@ -41,3 +41,7 @@ run order and the rules for dropping weak contests are in `docs/PROJECT_2012_SOU
 2012–2015"). Builders: `build_results_swdb.py`, `build_results_vest.py`, `build_results_older.py` (dra, tlc,
 mggg, prune, seed), and the by-name route `split_openelections.py` / `split_heda.py` → `build_results_medsl.py`.
 Raw inputs: `raw/swdb`, `raw/vest/2012|2015`, `raw/tlc`, `raw/mggg`, `raw/heda`, `raw/openelections`.
+
+## Conversion record (`crosswalk/`, from 2026-12-22)
+
+`build_results_medsl.py` and `build_results_vest.py` leave a record of how they moved votes onto the base precincts in `crosswalk/{year}/{ST}/`, one set of files per office (`scripts/precincts/crosswalk_log.py` says what each holds). After a rebuild, run `npm run standard:build` and accept it: the standard reads the record into `data/standard/places/precinct_crosswalk/` and checks that the steps give back what the builder wrote. Do not edit these files by hand. The other builders leave no record yet (`docs/data-standard.md`, "The conversion record").

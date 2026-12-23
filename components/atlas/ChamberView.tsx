@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import { statesData } from "@/data/statesData";
 import { electionYear, stateLegData } from "@/data/forecastData";
 import { UNICAMERAL_STATES, type Chamber } from "@/data/stateLegDistricts";
-import { stateLegPres2024 } from "@/data/stateLegPres2024";
+import { stateLegPres2024 } from "@/lib/stateLegPres2024";
 import { stateLegHistoricalMaps } from "@/data/stateLegHistoricalMaps";
 import { chamberName, chamberShortLabel, chamberSummary } from "@/lib/stateLegChamberSummary";
 import { chamberPath, type AtlasDistrict, type AtlasEra } from "@/lib/stateLegAtlas";

@@ -1,14 +1,14 @@
 import "server-only";
 
-import { stateLegResults } from "@/data/stateLegResults";
-import { stateLegPresByEra, type PresByEraVote } from "@/data/stateLegPresByEra";
-import { stateLegPres2024 } from "@/data/stateLegPres2024";
+import { stateLegResults } from "@/lib/stateLegResults";
+import { stateLegPresByEra, type PresByEraVote } from "@/lib/stateLegPresByEra";
+import { stateLegPres2024 } from "@/lib/stateLegPres2024";
 import { stateLegHistoricalMaps } from "@/data/stateLegHistoricalMaps";
 import { stateLegCalendar } from "@/data/stateLegCalendar";
 import { stateLegDistricts, UNICAMERAL_STATES, type Chamber } from "@/data/stateLegDistricts";
 import { indexByNormalizedKey, isUnassignedResultKey, lookupByDistrictCode } from "@/lib/stateLegDistrictKey";
 import type { NotUpPool } from "@/lib/chamberMargins";
-import specialElections from "@/data/specialElections.json";
+import { standardSpecials } from "@/lib/standard/specials";
 
 /**
  * Special elections that count toward TPL (user rule 2026-12-14, scripts/specials/rule.py): held on the state's
@@ -23,7 +23,7 @@ export const LEG_SPECIALS_IN_TPL = process.env.TPL_LEG_SPECIALS !== "off";
 type TplSpecial = { state: string; office: string; seat: string; date: string; first_round_date?: string; tpl?: number; tpl_used?: number; dem_votes?: number; rep_votes?: number; total_votes?: number };
 function tplSpecials(abbr: string, chamber: Chamber, year: number): TplSpecial[] {
   if (!LEG_SPECIALS_IN_TPL) return [];
-  return (specialElections as TplSpecial[]).filter((s) => s.tpl_used === 1 && s.state === abbr && s.office === `state-${chamber}` && Number((s.first_round_date ?? s.date).slice(0, 4)) === year);
+  return (standardSpecials() as TplSpecial[]).filter((s) => s.tpl_used === 1 && s.state === abbr && s.office === `state-${chamber}` && Number((s.first_round_date ?? s.date).slice(0, 4)) === year);
 }
 
 /**
@@ -39,10 +39,10 @@ function tplSpecials(abbr: string, chamber: Chamber, year: number): TplSpecial[]
  * Per chamber-year, each district is one of:
  *   contested  both major parties drew votes → its own margin and total vote;
  *   imputed    no count, or one major party absent → the district's presidential margin on the
- *              map it was run on (data/stateLegPresByEra.ts, the presidential year nearest the
+ *              map it was run on (lib/stateLegPresByEra.ts, the presidential year nearest the
  *              race, later on a tie), weighted by that presidential total scaled to the chamber's
  *              legislative/presidential turnout ratio among its contested seats. On the current
- *              map the 2024 figure falls back to data/stateLegPres2024.ts where the era table has
+ *              map the 2024 figure falls back to lib/stateLegPres2024.ts where the era table has
  *              none (the eleven states Dave's Redistricting carries no 2024 data for; until
  *              2026-11-19 their 2024 and 2026 seats were imputed from 2020);
  *   skipped    ineligible with no presidential figure on its lines (New Hampshire floterials,

@@ -24,6 +24,9 @@ export type DetailPastResult = {
   repPct: number;
   demCandidate?: string;
   repCandidate?: string;
+  /** The standard name to print where the source spelling above differs (lib/standard/names.ts). */
+  demShown?: string;
+  repShown?: string;
   demParty?: "D" | "R" | "I";
   repParty?: "D" | "R" | "I";
   demVotes?: number;
@@ -207,8 +210,8 @@ export function PastElectionResultsSection({
           const margin = rowLead(res).toFixed(1);
           const total = res.demPct + res.repPct;
           const dWidth = total > 0 ? (res.demPct / total) * 100 : 50;
-          const demName = res.demCandidate ?? "Democratic Candidate";
-          const repName = res.repCandidate ?? "Republican Candidate";
+          const demName = res.demShown ?? res.demCandidate ?? "Democratic Candidate";
+          const repName = res.repShown ?? res.repCandidate ?? "Republican Candidate";
           const swingVal: number | null = !isPlaceholder
             ? (res.swing !== undefined
               ? res.swing

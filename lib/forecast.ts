@@ -27,7 +27,7 @@ import {
   houseData,
   type RaceForecast,
   type RaceType,
-} from "@/data/forecastData";
+} from "@/lib/raceData";
 import { statesData } from "@/data/statesData";
 import { FORECAST_CONSTANTS as F } from "@/data/tplModelData";
 import { projectRace, raceSigma, winProbabilityD, getTplFit, getNationalEnvironment, nationalSigmaFor, type NationalEnvironment } from "@/lib/tplCompute";

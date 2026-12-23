@@ -3,7 +3,7 @@
 // whose WAR keys differ (one person split under two spellings), (3) SAME_PERSON aliases
 // that would still split a WAR record.
 import { computeCandidateEffects, computeWarTable, warCandidateKey } from "@/lib/tplCompute";
-import { senateData, governorData, houseData } from "@/data/forecastData";
+import { senateData, governorData, houseData } from "@/lib/raceData";
 import { statesData } from "@/data/statesData";
 import { SAME_PERSON, SAME_PERSON_IN_STATE } from "@/lib/candidateSlug";
 

@@ -3661,7 +3661,7 @@ export const stateLegDistricts: Record<string, Partial<Record<Chamber, StateLegD
         "geoid": "05012",
         "incumbents": [
           {
-            "name": "Hope Duke",
+            "name": "Hope Hendren Duke",
             "party": "R"
           }
         ],
@@ -5084,7 +5084,7 @@ export const stateLegDistricts: Record<string, Partial<Record<Chamber, StateLegD
         "geoid": "05096",
         "incumbents": [
           {
-            "name": "Sonia Barker",
+            "name": "Sonia Eubanks Barker",
             "party": "R"
           }
         ],
@@ -5849,7 +5849,7 @@ export const stateLegDistricts: Record<string, Partial<Record<Chamber, StateLegD
         "geoid": "04005",
         "incumbents": [
           {
-            "name": "Aaron Marquez",
+            "name": "Aaron Márquez",
             "party": "D"
           },
           {
@@ -6720,7 +6720,7 @@ export const stateLegDistricts: Record<string, Partial<Record<Chamber, StateLegD
         "geoid": "04020",
         "incumbents": [
           {
-            "name": "Sally Gonzales",
+            "name": "Sally Ann Gonzales",
             "party": "D"
           }
         ],
@@ -7013,7 +7013,7 @@ export const stateLegDistricts: Record<string, Partial<Record<Chamber, StateLegD
         "geoid": "06007",
         "incumbents": [
           {
-            "name": "Joshua Hoover",
+            "name": "Josh Hoover",
             "party": "R"
           }
         ],
@@ -7455,7 +7455,7 @@ export const stateLegDistricts: Record<string, Partial<Record<Chamber, StateLegD
         "geoid": "06033",
         "incumbents": [
           {
-            "name": "Ali Macedo",
+            "name": "Alexandra Macedo",
             "party": "R"
           }
         ],
@@ -7761,7 +7761,7 @@ export const stateLegDistricts: Record<string, Partial<Record<Chamber, StateLegD
         "geoid": "06051",
         "incumbents": [
           {
-            "name": "Rick Zbur",
+            "name": "Rick Chavez Zbur",
             "party": "D"
           }
         ],
@@ -10438,7 +10438,7 @@ export const stateLegDistricts: Record<string, Partial<Record<Chamber, StateLegD
         "geoid": "08023",
         "incumbents": [
           {
-            "name": "Barbara Kirkmeyer",
+            "name": "Barb Kirkmeyer",
             "party": "R"
           }
         ],
@@ -10935,7 +10935,7 @@ export const stateLegDistricts: Record<string, Partial<Record<Chamber, StateLegD
         "geoid": "09017",
         "incumbents": [
           {
-            "name": "Eleni DeGraw",
+            "name": "Eleni Kavros DeGraw",
             "party": "D"
           }
         ],
@@ -11139,7 +11139,7 @@ export const stateLegDistricts: Record<string, Partial<Record<Chamber, StateLegD
         "geoid": "09029",
         "incumbents": [
           {
-            "name": "Kerry Wood",
+            "name": "Kerry Szeps Wood",
             "party": "D"
           }
         ],
@@ -12856,7 +12856,7 @@ export const stateLegDistricts: Record<string, Partial<Record<Chamber, StateLegD
         "geoid": "09130",
         "incumbents": [
           {
-            "name": "Tone Felipe",
+            "name": "Antonio Felipe",
             "party": "D"
           }
         ],
@@ -13967,7 +13967,7 @@ export const stateLegDistricts: Record<string, Partial<Record<Chamber, StateLegD
         "geoid": "10008",
         "incumbents": [
           {
-            "name": "Rae Moore",
+            "name": "Sherae'a Moore",
             "party": "D"
           }
         ],
@@ -14460,7 +14460,7 @@ export const stateLegDistricts: Record<string, Partial<Record<Chamber, StateLegD
         "geoid": "10037",
         "incumbents": [
           {
-            "name": "Valerie Giltner",
+            "name": "Valerie Jones Giltner",
             "party": "R"
           }
         ],
@@ -15248,7 +15248,7 @@ export const stateLegDistricts: Record<string, Partial<Record<Chamber, StateLegD
         "geoid": "12021",
         "incumbents": [
           {
-            "name": "Yvonne Hinson",
+            "name": "Yvonne Hayes Hinson",
             "party": "D"
           }
         ],
@@ -16387,7 +16387,7 @@ export const stateLegDistricts: Record<string, Partial<Record<Chamber, StateLegD
         "geoid": "12088",
         "incumbents": [
           {
-            "name": "Tae Edmonds",
+            "name": "Jervonte Edmonds",
             "party": "D"
           }
         ],
@@ -16909,7 +16909,7 @@ export const stateLegDistricts: Record<string, Partial<Record<Chamber, StateLegD
         "geoid": "12119",
         "incumbents": [
           {
-            "name": "Juan Porras",
+            "name": "Juan Carlos Porras",
             "party": "R"
           }
         ],
@@ -19227,7 +19227,7 @@ export const stateLegDistricts: Record<string, Partial<Record<Chamber, StateLegD
         "geoid": "13095",
         "incumbents": [
           {
-            "name": "Dar'shun Kendrick",
+            "name": "Dar'Shun Kendrick",
             "party": "D"
           }
         ],
@@ -19822,7 +19822,7 @@ export const stateLegDistricts: Record<string, Partial<Record<Chamber, StateLegD
         "geoid": "13130",
         "incumbents": [
           {
-            "name": "Sheila Nelson",
+            "name": "Sheila Clark Nelson",
             "party": "D"
           }
         ],
@@ -20162,7 +20162,7 @@ export const stateLegDistricts: Record<string, Partial<Record<Chamber, StateLegD
         "geoid": "13150",
         "incumbents": [
           {
-            "name": "Patty Marie Stinson",
+            "name": "Patty Stinson",
             "party": "D"
           }
         ],
@@ -21955,7 +21955,7 @@ export const stateLegDistricts: Record<string, Partial<Record<Chamber, StateLegD
         "geoid": "15020",
         "incumbents": [
           {
-            "name": "Tina Grandinetti",
+            "name": "Tina Nakada Grandinetti",
             "party": "D"
           }
         ],
@@ -22057,7 +22057,7 @@ export const stateLegDistricts: Record<string, Partial<Record<Chamber, StateLegD
         "geoid": "15026",
         "incumbents": [
           {
-            "name": "Della Belatti",
+            "name": "Della Au Belatti",
             "party": "D"
           }
         ],
@@ -22125,7 +22125,7 @@ export const stateLegDistricts: Record<string, Partial<Record<Chamber, StateLegD
         "geoid": "15030",
         "incumbents": [
           {
-            "name": "Shirley Templo",
+            "name": "Shirley Ann Templo",
             "party": "D"
           }
         ],
@@ -22261,7 +22261,7 @@ export const stateLegDistricts: Record<string, Partial<Record<Chamber, StateLegD
         "geoid": "15038",
         "incumbents": [
           {
-            "name": "Lauren Matsumoto",
+            "name": "Lauren Cheape Matsumoto",
             "party": "R"
           }
         ],
@@ -22807,7 +22807,7 @@ export const stateLegDistricts: Record<string, Partial<Record<Chamber, StateLegD
         "geoid": "15019",
         "incumbents": [
           {
-            "name": "Rachele Lamosao",
+            "name": "Rachele Fernandez Lamosao",
             "party": "D"
           }
         ],
@@ -26890,7 +26890,7 @@ export const stateLegDistricts: Record<string, Partial<Record<Chamber, StateLegD
         "geoid": "17005",
         "incumbents": [
           {
-            "name": "Kimberly Du Buclet",
+            "name": "Kimberly du Buclet",
             "party": "D"
           }
         ],
@@ -26975,7 +26975,7 @@ export const stateLegDistricts: Record<string, Partial<Record<Chamber, StateLegD
         "geoid": "17010",
         "incumbents": [
           {
-            "name": "Omar Williams",
+            "name": "Jawaharial Williams",
             "party": "D"
           }
         ],
@@ -28097,7 +28097,7 @@ export const stateLegDistricts: Record<string, Partial<Record<Chamber, StateLegD
         "geoid": "17076",
         "incumbents": [
           {
-            "name": "Murri Briel",
+            "name": "Amy Murri Briel",
             "party": "D"
           }
         ],
@@ -32971,7 +32971,7 @@ export const stateLegDistricts: Record<string, Partial<Record<Chamber, StateLegD
         "geoid": "20035",
         "incumbents": [
           {
-            "name": "Wanda Paige",
+            "name": "Wanda Brownlee Paige",
             "party": "D"
           }
         ],
@@ -35714,7 +35714,7 @@ export const stateLegDistricts: Record<string, Partial<Record<Chamber, StateLegD
         "geoid": "21031",
         "incumbents": [
           {
-            "name": "Susan Witten",
+            "name": "Susan Tyler Witten",
             "party": "R"
           }
         ],
@@ -36054,7 +36054,7 @@ export const stateLegDistricts: Record<string, Partial<Record<Chamber, StateLegD
         "geoid": "21051",
         "incumbents": [
           {
-            "name": "Sarge Pollock",
+            "name": "Michael Pollock",
             "party": "R"
           }
         ],
@@ -36564,7 +36564,7 @@ export const stateLegDistricts: Record<string, Partial<Record<Chamber, StateLegD
         "geoid": "21081",
         "incumbents": [
           {
-            "name": "Deanna Gordon",
+            "name": "Deanna Frazier Gordon",
             "party": "R"
           }
         ],
@@ -36802,7 +36802,7 @@ export const stateLegDistricts: Record<string, Partial<Record<Chamber, StateLegD
         "geoid": "21095",
         "incumbents": [
           {
-            "name": "Ashley Laferty",
+            "name": "Ashley Tackett Laferty",
             "party": "D"
           }
         ],
@@ -37297,7 +37297,7 @@ export const stateLegDistricts: Record<string, Partial<Record<Chamber, StateLegD
         "geoid": "21024",
         "incumbents": [
           {
-            "name": "Shelley Frommeyer",
+            "name": "Shelley Funke Frommeyer",
             "party": "R"
           }
         ],
@@ -37501,7 +37501,7 @@ export const stateLegDistricts: Record<string, Partial<Record<Chamber, StateLegD
         "geoid": "21036",
         "incumbents": [
           {
-            "name": "Julie Adams",
+            "name": "Julie Raque Adams",
             "party": "R"
           }
         ],
@@ -43040,7 +43040,7 @@ export const stateLegDistricts: Record<string, Partial<Record<Chamber, StateLegD
         "geoid": "25D17",
         "incumbents": [
           {
-            "name": "Cynthia Creem",
+            "name": "Cynthia Stone Creem",
             "party": "D"
           }
         ],
@@ -43515,7 +43515,7 @@ export const stateLegDistricts: Record<string, Partial<Record<Chamber, StateLegD
         "geoid": "24004",
         "incumbents": [
           {
-            "name": "April Miller",
+            "name": "April Fleming Miller",
             "party": "R"
           },
           {
@@ -43800,7 +43800,7 @@ export const stateLegDistricts: Record<string, Partial<Record<Chamber, StateLegD
             "party": "D"
           },
           {
-            "name": "Pam Guzzone",
+            "name": "Pam Lanman Guzzone",
             "party": "D"
           }
         ],
@@ -44924,7 +44924,7 @@ export const stateLegDistricts: Record<string, Partial<Record<Chamber, StateLegD
         "geoid": "24003",
         "incumbents": [
           {
-            "name": "Karen Young",
+            "name": "Karen Lewis Young",
             "party": "D"
           }
         ],
@@ -44975,7 +44975,7 @@ export const stateLegDistricts: Record<string, Partial<Record<Chamber, StateLegD
         "geoid": "24006",
         "incumbents": [
           {
-            "name": "Johnny Salling",
+            "name": "Johnny Ray Salling",
             "party": "R"
           }
         ],
@@ -45026,7 +45026,7 @@ export const stateLegDistricts: Record<string, Partial<Record<Chamber, StateLegD
         "geoid": "24009",
         "incumbents": [
           {
-            "name": "Katie Hester",
+            "name": "Katie Fry Hester",
             "party": "D"
           }
         ],
@@ -47796,7 +47796,7 @@ export const stateLegDistricts: Record<string, Partial<Record<Chamber, StateLegD
         "geoid": "23125",
         "incumbents": [
           {
-            "name": "Kelly Murphy",
+            "name": "Kelly Noonan Murphy",
             "party": "D"
           }
         ],
@@ -48958,7 +48958,7 @@ export const stateLegDistricts: Record<string, Partial<Record<Chamber, StateLegD
         "geoid": "26007",
         "incumbents": [
           {
-            "name": "Tonya Phillips",
+            "name": "Tonya Myers Phillips",
             "party": "D"
           }
         ],
@@ -50301,7 +50301,7 @@ export const stateLegDistricts: Record<string, Partial<Record<Chamber, StateLegD
         "geoid": "26086",
         "incumbents": [
           {
-            "name": "Nancy DeBoer",
+            "name": "Nancy De Boer",
             "party": "R"
           }
         ],
@@ -52517,7 +52517,7 @@ export const stateLegDistricts: Record<string, Partial<Record<Chamber, StateLegD
         "geoid": "2734B",
         "incumbents": [
           {
-            "name": "Xp Lee",
+            "name": "XP Lee",
             "party": "D"
           }
         ],
@@ -53129,7 +53129,7 @@ export const stateLegDistricts: Record<string, Partial<Record<Chamber, StateLegD
         "geoid": "2752B",
         "incumbents": [
           {
-            "name": "Bianca Virnig",
+            "name": "Bianca Ward Virnig",
             "party": "D"
           }
         ],
@@ -53146,7 +53146,7 @@ export const stateLegDistricts: Record<string, Partial<Record<Chamber, StateLegD
         "geoid": "2753A",
         "incumbents": [
           {
-            "name": "Mary Clardy",
+            "name": "Mary Frances Clardy",
             "party": "D"
           }
         ],
@@ -56110,7 +56110,7 @@ export const stateLegDistricts: Record<string, Partial<Record<Chamber, StateLegD
         "geoid": "29078",
         "incumbents": [
           {
-            "name": "Marty Murray",
+            "name": "Marty Joe Murray",
             "party": "D"
           }
         ],
@@ -56144,7 +56144,7 @@ export const stateLegDistricts: Record<string, Partial<Record<Chamber, StateLegD
         "geoid": "29080",
         "incumbents": [
           {
-            "name": "Lilly Fuchs",
+            "name": "Elizabeth Fuchs",
             "party": "D"
           }
         ],
@@ -56365,7 +56365,7 @@ export const stateLegDistricts: Record<string, Partial<Record<Chamber, StateLegD
         "geoid": "29093",
         "incumbents": [
           {
-            "name": "Bridget Moore",
+            "name": "Bridget Walsh Moore",
             "party": "D"
           }
         ],
@@ -57314,7 +57314,7 @@ export const stateLegDistricts: Record<string, Partial<Record<Chamber, StateLegD
         "geoid": "29150",
         "incumbents": [
           {
-            "name": "Cameron Parker",
+            "name": "Cameron Bunting Parker",
             "party": "R"
           }
         ],
@@ -59510,7 +59510,7 @@ export const stateLegDistricts: Record<string, Partial<Record<Chamber, StateLegD
         "geoid": "28083",
         "incumbents": [
           {
-            "name": "Billy Adam Calvert",
+            "name": "Billy Calvert",
             "party": "R"
           }
         ],
@@ -64061,7 +64061,7 @@ export const stateLegDistricts: Record<string, Partial<Record<Chamber, StateLegD
         "geoid": "37026",
         "incumbents": [
           {
-            "name": "Donna White",
+            "name": "Donna McDowell White",
             "party": "R"
           }
         ],
@@ -66064,7 +66064,7 @@ export const stateLegDistricts: Record<string, Partial<Record<Chamber, StateLegD
         "geoid": "37024",
         "incumbents": [
           {
-            "name": "Danny Britt",
+            "name": "Danny Earl Britt",
             "party": "R"
           }
         ],
@@ -66183,7 +66183,7 @@ export const stateLegDistricts: Record<string, Partial<Record<Chamber, StateLegD
         "geoid": "37031",
         "incumbents": [
           {
-            "name": "Dana Jones",
+            "name": "Dana Caudill Jones",
             "party": "R"
           }
         ],
@@ -68644,7 +68644,7 @@ export const stateLegDistricts: Record<string, Partial<Record<Chamber, StateLegD
         "geoid": "31019",
         "incumbents": [
           {
-            "name": "Robert Dover",
+            "name": "Rob Dover",
             "party": "R"
           }
         ],
@@ -69602,7 +69602,7 @@ export const stateLegDistricts: Record<string, Partial<Record<Chamber, StateLegD
         "geoid": "33CH5",
         "incumbents": [
           {
-            "name": "Lucy Weber",
+            "name": "Lucy McVitty Weber",
             "party": "D"
           }
         ],
@@ -70655,7 +70655,7 @@ export const stateLegDistricts: Record<string, Partial<Record<Chamber, StateLegD
             "party": "D"
           },
           {
-            "name": "Martin Jack",
+            "name": "Marty Jack",
             "party": "D"
           }
         ],
@@ -70985,7 +70985,7 @@ export const stateLegDistricts: Record<string, Partial<Record<Chamber, StateLegD
             "party": "D"
           },
           {
-            "name": "Mary Georges",
+            "name": "Mary Ngwanda Georges",
             "party": "D"
           }
         ],
@@ -71747,7 +71747,7 @@ export const stateLegDistricts: Record<string, Partial<Record<Chamber, StateLegD
             "party": "R"
           },
           {
-            "name": "Thomas Walsh",
+            "name": "Tom Walsh",
             "party": "R"
           },
           {
@@ -72863,7 +72863,7 @@ export const stateLegDistricts: Record<string, Partial<Record<Chamber, StateLegD
             "party": "D"
           },
           {
-            "name": "Michael Edgar",
+            "name": "Mike Edgar",
             "party": "D"
           },
           {
@@ -75817,7 +75817,7 @@ export const stateLegDistricts: Record<string, Partial<Record<Chamber, StateLegD
         "geoid": "35007",
         "incumbents": [
           {
-            "name": "Tanya Moya",
+            "name": "Tanya Mirabal Moya",
             "party": "R"
           }
         ],
@@ -76259,7 +76259,7 @@ export const stateLegDistricts: Record<string, Partial<Record<Chamber, StateLegD
         "geoid": "35033",
         "incumbents": [
           {
-            "name": "Micaela Cadena",
+            "name": "Micaela Lara Cadena",
             "party": "D"
           }
         ],
@@ -81424,7 +81424,7 @@ export const stateLegDistricts: Record<string, Partial<Record<Chamber, StateLegD
         "geoid": "36011",
         "incumbents": [
           {
-            "name": "Toby Stavisky",
+            "name": "Toby Ann Stavisky",
             "party": "D"
           }
         ],
@@ -82380,7 +82380,7 @@ export const stateLegDistricts: Record<string, Partial<Record<Chamber, StateLegD
         "geoid": "39004",
         "incumbents": [
           {
-            "name": "Beryl Piccolantonio",
+            "name": "Beryl Brown Piccolantonio",
             "party": "D"
           }
         ],
@@ -82584,7 +82584,7 @@ export const stateLegDistricts: Record<string, Partial<Record<Chamber, StateLegD
         "geoid": "39016",
         "incumbents": [
           {
-            "name": "Bride Sweeney",
+            "name": "Bride Rose Sweeney",
             "party": "D"
           }
         ],
@@ -83655,7 +83655,7 @@ export const stateLegDistricts: Record<string, Partial<Record<Chamber, StateLegD
         "geoid": "39079",
         "incumbents": [
           {
-            "name": "Monica Blasdel",
+            "name": "Monica Robb Blasdel",
             "party": "R"
           }
         ],
@@ -84630,7 +84630,7 @@ export const stateLegDistricts: Record<string, Partial<Record<Chamber, StateLegD
         "geoid": "40004",
         "incumbents": [
           {
-            "name": "Bob Culver",
+            "name": "Bob Ed Culver",
             "party": "R"
           }
         ],
@@ -86206,7 +86206,7 @@ export const stateLegDistricts: Record<string, Partial<Record<Chamber, StateLegD
         "geoid": "40097",
         "incumbents": [
           {
-            "name": "Aletia Timmons",
+            "name": "Aletia Haynes Timmons",
             "party": "D"
           }
         ],
@@ -87346,7 +87346,7 @@ export const stateLegDistricts: Record<string, Partial<Record<Chamber, StateLegD
         "geoid": "41015",
         "incumbents": [
           {
-            "name": "Shelly Davis",
+            "name": "Shelly Boshart Davis",
             "party": "R"
           }
         ],
@@ -88094,7 +88094,7 @@ export const stateLegDistricts: Record<string, Partial<Record<Chamber, StateLegD
         "geoid": "41059",
         "incumbents": [
           {
-            "name": "Vikki Breese Iverson",
+            "name": "Vikki Breese-Iverson",
             "party": "R"
           }
         ],
@@ -88130,7 +88130,7 @@ export const stateLegDistricts: Record<string, Partial<Record<Chamber, StateLegD
         "geoid": "41001",
         "incumbents": [
           {
-            "name": "David Smith",
+            "name": "David Brock Smith",
             "party": "R"
           }
         ],
@@ -88780,7 +88780,7 @@ export const stateLegDistricts: Record<string, Partial<Record<Chamber, StateLegD
         "geoid": "42009",
         "incumbents": [
           {
-            "name": "Marla Brown",
+            "name": "Marla Gallo Brown",
             "party": "R"
           }
         ],
@@ -89489,7 +89489,7 @@ export const stateLegDistricts: Record<string, Partial<Record<Chamber, StateLegD
         "geoid": "42051",
         "incumbents": [
           {
-            "name": "Charity Krupa",
+            "name": "Charity Grimm Krupa",
             "party": "R"
           }
         ],
@@ -89625,7 +89625,7 @@ export const stateLegDistricts: Record<string, Partial<Record<Chamber, StateLegD
         "geoid": "42059",
         "incumbents": [
           {
-            "name": "Leslie Rossi",
+            "name": "Leslie Baum Rossi",
             "party": "R"
           }
         ],
@@ -90679,7 +90679,7 @@ export const stateLegDistricts: Record<string, Partial<Record<Chamber, StateLegD
         "geoid": "42121",
         "incumbents": [
           {
-            "name": "Eddie Pashinski",
+            "name": "Eddie Day Pashinski",
             "party": "D"
           }
         ],
@@ -91019,7 +91019,7 @@ export const stateLegDistricts: Record<string, Partial<Record<Chamber, StateLegD
         "geoid": "42141",
         "incumbents": [
           {
-            "name": "Tina Marie Davis",
+            "name": "Tina Davis",
             "party": "D"
           }
         ],
@@ -91257,7 +91257,7 @@ export const stateLegDistricts: Record<string, Partial<Record<Chamber, StateLegD
         "geoid": "42155",
         "incumbents": [
           {
-            "name": "Danielle Otten",
+            "name": "Danielle Friel Otten",
             "party": "D"
           }
         ],
@@ -93485,7 +93485,7 @@ export const stateLegDistricts: Record<string, Partial<Record<Chamber, StateLegD
         "geoid": "44033",
         "incumbents": [
           {
-            "name": "Carol McEntee",
+            "name": "Carol Hagan McEntee",
             "party": "D"
           }
         ],
@@ -96007,7 +96007,7 @@ export const stateLegDistricts: Record<string, Partial<Record<Chamber, StateLegD
         "geoid": "45068",
         "incumbents": [
           {
-            "name": "Heather Crawford",
+            "name": "Heather Ammons Crawford",
             "party": "R"
           }
         ],
@@ -96330,7 +96330,7 @@ export const stateLegDistricts: Record<string, Partial<Record<Chamber, StateLegD
         "geoid": "45087",
         "incumbents": [
           {
-            "name": "Paula Calhoon",
+            "name": "Paula Rawl Calhoon",
             "party": "R"
           }
         ],
@@ -98032,7 +98032,7 @@ export const stateLegDistricts: Record<string, Partial<Record<Chamber, StateLegD
         "geoid": "46014",
         "incumbents": [
           {
-            "name": "Taylor Rehfeldt",
+            "name": "Taylor Rae Rehfeldt",
             "party": "R"
           },
           {
@@ -98099,7 +98099,7 @@ export const stateLegDistricts: Record<string, Partial<Record<Chamber, StateLegD
             "party": "R"
           },
           {
-            "name": "William Shorma",
+            "name": "Bill Shorma",
             "party": "R"
           }
         ],
@@ -99223,7 +99223,7 @@ export const stateLegDistricts: Record<string, Partial<Record<Chamber, StateLegD
         "geoid": "47007",
         "incumbents": [
           {
-            "name": "Becky Jo Alexander",
+            "name": "Becky Alexander",
             "party": "R"
           }
         ],
@@ -100039,7 +100039,7 @@ export const stateLegDistricts: Record<string, Partial<Record<Chamber, StateLegD
         "geoid": "47055",
         "incumbents": [
           {
-            "name": "John Clemmons",
+            "name": "John Ray Clemmons",
             "party": "D"
           }
         ],
@@ -100226,7 +100226,7 @@ export const stateLegDistricts: Record<string, Partial<Record<Chamber, StateLegD
         "geoid": "47066",
         "incumbents": [
           {
-            "name": "Doc Kumar",
+            "name": "Sabi Kumar",
             "party": "R"
           }
         ],
@@ -103253,7 +103253,7 @@ export const stateLegDistricts: Record<string, Partial<Record<Chamber, StateLegD
         "geoid": "48112",
         "incumbents": [
           {
-            "name": "Angie Button",
+            "name": "Angie Chen Button",
             "party": "R"
           }
         ],
@@ -103270,7 +103270,7 @@ export const stateLegDistricts: Record<string, Partial<Record<Chamber, StateLegD
         "geoid": "48113",
         "incumbents": [
           {
-            "name": "Rhetta Bowers",
+            "name": "Rhetta Andrews Bowers",
             "party": "D"
           }
         ],
@@ -104995,7 +104995,7 @@ export const stateLegDistricts: Record<string, Partial<Record<Chamber, StateLegD
         "geoid": "49034",
         "incumbents": [
           {
-            "name": "Carol Moss",
+            "name": "Carol Spackman Moss",
             "party": "D"
           }
         ],
@@ -107951,7 +107951,7 @@ export const stateLegDistricts: Record<string, Partial<Record<Chamber, StateLegD
         "geoid": "51004",
         "incumbents": [
           {
-            "name": "David Suetterlein",
+            "name": "Dave Suetterlein",
             "party": "R"
           }
         ],
@@ -109293,7 +109293,7 @@ export const stateLegDistricts: Record<string, Partial<Record<Chamber, StateLegD
         "geoid": "50C-5",
         "incumbents": [
           {
-            "name": "Chea Evans",
+            "name": "Chea Waters Evans",
             "party": "D"
           }
         ],
@@ -109547,7 +109547,7 @@ export const stateLegDistricts: Record<string, Partial<Record<Chamber, StateLegD
         "geoid": "50F-7",
         "incumbents": [
           {
-            "name": "Penny Demar",
+            "name": "Allen Demar",
             "party": "R"
           }
         ],
@@ -109661,7 +109661,7 @@ export const stateLegDistricts: Record<string, Partial<Record<Chamber, StateLegD
             "party": "D"
           },
           {
-            "name": "Saudia Lamont",
+            "name": "Saudia LaMont",
             "party": "D"
           }
         ],
@@ -109729,7 +109729,7 @@ export const stateLegDistricts: Record<string, Partial<Record<Chamber, StateLegD
         "geoid": "50ORC",
         "incumbents": [
           {
-            "name": "Joseph Parsons",
+            "name": "Joe Parsons",
             "party": "I"
           }
         ],
@@ -110767,7 +110767,7 @@ export const stateLegDistricts: Record<string, Partial<Record<Chamber, StateLegD
         "geoid": "50GRI",
         "incumbents": [
           {
-            "name": "Patrick Brennan",
+            "name": "Pat Brennan",
             "party": "R"
           }
         ],
@@ -111464,7 +111464,7 @@ export const stateLegDistricts: Record<string, Partial<Record<Chamber, StateLegD
             "party": "D"
           },
           {
-            "name": "Michelle Valdez",
+            "name": "Michelle Caldier Valdez",
             "party": "R"
           }
         ],
@@ -111943,7 +111943,7 @@ export const stateLegDistricts: Record<string, Partial<Record<Chamber, StateLegD
         "geoid": "53049",
         "incumbents": [
           {
-            "name": "Monica Stonier",
+            "name": "Monica Jurado Stonier",
             "party": "D"
           },
           {
@@ -116107,7 +116107,7 @@ export const stateLegDistricts: Record<string, Partial<Record<Chamber, StateLegD
         "geoid": "54063",
         "incumbents": [
           {
-            "name": "Lori Dittman",
+            "name": "Lori Cowger Dittman",
             "party": "R"
           }
         ],
@@ -116141,7 +116141,7 @@ export const stateLegDistricts: Record<string, Partial<Record<Chamber, StateLegD
         "geoid": "54065",
         "incumbents": [
           {
-            "name": "Robbie Martin",
+            "name": "Carl Martin",
             "party": "R"
           }
         ],
@@ -116755,7 +116755,7 @@ export const stateLegDistricts: Record<string, Partial<Record<Chamber, StateLegD
         "geoid": "54001",
         "incumbents": [
           {
-            "name": "Laura Chapman",
+            "name": "Laura Wakim Chapman",
             "party": "R",
             "lastElection": 2022,
             "nextElection": 2026
@@ -118478,7 +118478,7 @@ export const stateLegDistricts: Record<string, Partial<Record<Chamber, StateLegD
         "geoid": "56015",
         "incumbents": [
           {
-            "name": "Wendy Schuler",
+            "name": "Wendy Davis Schuler",
             "party": "R"
           }
         ],

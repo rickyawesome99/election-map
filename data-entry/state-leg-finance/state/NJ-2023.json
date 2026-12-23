@@ -3,11 +3,733 @@
  "cycle": 2023,
  "source": "New Jersey ELEC 20-day post-election report (cumulative receipts; joint slates split evenly)",
  "dataThrough": "20 days after the 2023 general",
+ "senate": {
+  "1": [
+   {
+    "name": "LASPATA, CHARLES R",
+    "candidate": "Charles LaSpata",
+    "party": "Democratic",
+    "incumbent": false,
+    "contributions": null,
+    "expenditures": null
+   },
+   {
+    "name": "TESTA, MICHAEL L JR",
+    "candidate": "Mike Testa",
+    "party": "Republican",
+    "incumbent": true,
+    "contributions": 548368,
+    "expenditures": null
+   }
+  ],
+  "2": [
+   {
+    "name": "FITZPATRICK, CAREN",
+    "candidate": "Caren Fitzpatrick",
+    "party": "Democratic",
+    "incumbent": false,
+    "contributions": 238139,
+    "expenditures": null
+   },
+   {
+    "name": "PECK, SHAWN",
+    "candidate": "Shawn Peck",
+    "party": "Other",
+    "incumbent": false,
+    "contributions": 767,
+    "expenditures": null
+   },
+   {
+    "name": "POLISTINA, VINCE",
+    "candidate": "Vince Polistina",
+    "party": "Republican",
+    "incumbent": true,
+    "contributions": 539181,
+    "expenditures": null
+   }
+  ],
+  "3": [
+   {
+    "name": "BURZICHELLI, JOHN",
+    "candidate": "John Burzichelli",
+    "party": "Democratic",
+    "incumbent": false,
+    "contributions": 1137510,
+    "expenditures": null
+   },
+   {
+    "name": "DURR, EDWARD R JR",
+    "candidate": "Edward Durr",
+    "party": "Republican",
+    "incumbent": true,
+    "contributions": 424175,
+    "expenditures": null
+   }
+  ],
+  "4": [
+   {
+    "name": "DELBORRELLO, CHRISTOPHER W",
+    "candidate": "Christopher Del Borrello",
+    "party": "Republican",
+    "incumbent": false,
+    "contributions": 300213.33,
+    "expenditures": null
+   },
+   {
+    "name": "MORIARTY, PAUL D",
+    "candidate": "Paul Moriarty",
+    "party": "Democratic",
+    "incumbent": false,
+    "contributions": 1006507,
+    "expenditures": null
+   }
+  ],
+  "5": [
+   {
+    "name": "COOK, CLYDE E",
+    "candidate": "Clyde Cook",
+    "party": "Republican",
+    "incumbent": false,
+    "contributions": null,
+    "expenditures": null
+   },
+   {
+    "name": "CRUZ-PEREZ, NILSA",
+    "candidate": "Nilsa Cruz-Perez",
+    "party": "Democratic",
+    "incumbent": true,
+    "contributions": 303740,
+    "expenditures": null
+   },
+   {
+    "name": "SHAH-JAHAN KABIR, MOHAMMAD",
+    "candidate": "Mohammad Kabir",
+    "party": "Other",
+    "incumbent": false,
+    "contributions": null,
+    "expenditures": null
+   }
+  ],
+  "6": [
+   {
+    "name": "BEACH, JAMES",
+    "candidate": "Jim Beach",
+    "party": "Democratic",
+    "incumbent": true,
+    "contributions": 305678,
+    "expenditures": null
+   },
+   {
+    "name": "DOOGAN, MARK",
+    "candidate": "Mark Doogan",
+    "party": "Republican",
+    "incumbent": false,
+    "contributions": null,
+    "expenditures": null
+   }
+  ],
+  "7": [
+   {
+    "name": "FAZZONE, JIM",
+    "candidate": "James Fazzone",
+    "party": "Republican",
+    "incumbent": false,
+    "contributions": null,
+    "expenditures": null
+   },
+   {
+    "name": "SINGLETON, TROY E",
+    "candidate": "Troy Singleton",
+    "party": "Democratic",
+    "incumbent": true,
+    "contributions": 467473,
+    "expenditures": null
+   }
+  ],
+  "8": [
+   {
+    "name": "BURTON, GAYE",
+    "candidate": "Gaye Burton",
+    "party": "Democratic",
+    "incumbent": false,
+    "contributions": 22652,
+    "expenditures": null
+   },
+   {
+    "name": "TIVER, LATHAM",
+    "candidate": "Latham Tiver",
+    "party": "Republican",
+    "incumbent": false,
+    "contributions": 330533,
+    "expenditures": null
+   }
+  ],
+  "9": [
+   {
+    "name": "AMATO, CARMEN F JR",
+    "candidate": "Carmen Amato",
+    "party": "Republican",
+    "incumbent": false,
+    "contributions": 218498.33,
+    "expenditures": null
+   },
+   {
+    "name": "FRANCO, GABRIEL",
+    "candidate": "Gabriel Franco",
+    "party": "Democratic",
+    "incumbent": false,
+    "contributions": 13410,
+    "expenditures": null
+   }
+  ],
+  "10": [
+   {
+    "name": "HOLZAPFEL, JAMES W",
+    "candidate": "Jim Holzapfel",
+    "party": "Republican",
+    "incumbent": true,
+    "contributions": 104513.33,
+    "expenditures": null
+   },
+   {
+    "name": "HORN, JEFF J",
+    "candidate": "Jeff Horn",
+    "party": "Democratic",
+    "incumbent": false,
+    "contributions": null,
+    "expenditures": null
+   }
+  ],
+  "11": [
+   {
+    "name": "DNISTRIAN, STEVE",
+    "candidate": "Steve Dnistrian",
+    "party": "Republican",
+    "incumbent": false,
+    "contributions": 423026.33,
+    "expenditures": null
+   },
+   {
+    "name": "GOPAL, VIN",
+    "candidate": "Vin Gopal",
+    "party": "Democratic",
+    "incumbent": true,
+    "contributions": 3220831.67,
+    "expenditures": null
+   },
+   {
+    "name": "ZALETEL, KAREN",
+    "candidate": "Karen Zaletel",
+    "party": "Other",
+    "incumbent": false,
+    "contributions": null,
+    "expenditures": null
+   }
+  ],
+  "12": [
+   {
+    "name": "HENRY, OWEN",
+    "candidate": "Owen Henry",
+    "party": "Republican",
+    "incumbent": false,
+    "contributions": 120746,
+    "expenditures": null
+   },
+   {
+    "name": "JOCHNOWITZ, NINA",
+    "candidate": "Nina Jochnowitz",
+    "party": "Other",
+    "incumbent": false,
+    "contributions": null,
+    "expenditures": null
+   },
+   {
+    "name": "ROSE, BRANDON A",
+    "candidate": "Brandon Rose",
+    "party": "Democratic",
+    "incumbent": false,
+    "contributions": null,
+    "expenditures": null
+   }
+  ],
+  "13": [
+   {
+    "name": "O'SCANLON, DECLAN",
+    "candidate": "Declan O'Scanlon",
+    "party": "Republican",
+    "incumbent": true,
+    "contributions": 306678,
+    "expenditures": null
+   }
+  ],
+  "14": [
+   {
+    "name": "GREENSTEIN, LINDA R",
+    "candidate": "Linda Greenstein",
+    "party": "Democratic",
+    "incumbent": true,
+    "contributions": 641372,
+    "expenditures": null
+   },
+   {
+    "name": "JOHNSON, PATRICIA",
+    "candidate": "Pat Johnson",
+    "party": "Republican",
+    "incumbent": false,
+    "contributions": 68617,
+    "expenditures": null
+   }
+  ],
+  "15": [
+   {
+    "name": "LOCANDRO, ROGER R",
+    "candidate": "Roger Locandro",
+    "party": "Republican",
+    "incumbent": false,
+    "contributions": 20075,
+    "expenditures": null
+   },
+   {
+    "name": "TURNER, SHIRLEY",
+    "candidate": "Shirley Turner",
+    "party": "Democratic",
+    "incumbent": true,
+    "contributions": 906074,
+    "expenditures": null
+   }
+  ],
+  "16": [
+   {
+    "name": "BYRNE, RICHARD J",
+    "candidate": "Richard Byrne",
+    "party": "Other",
+    "incumbent": false,
+    "contributions": null,
+    "expenditures": null
+   },
+   {
+    "name": "PAPPAS, MICHAEL",
+    "candidate": "Michael Pappas",
+    "party": "Republican",
+    "incumbent": false,
+    "contributions": 304833,
+    "expenditures": null
+   },
+   {
+    "name": "ZWICKER, ANDREW",
+    "candidate": "Andrew Zwicker",
+    "party": "Democratic",
+    "incumbent": true,
+    "contributions": 1390926,
+    "expenditures": null
+   }
+  ],
+  "17": [
+   {
+    "name": "MIKITA, WILLIAM P JR",
+    "candidate": "William Mikita",
+    "party": "Republican",
+    "incumbent": false,
+    "contributions": 8062,
+    "expenditures": null
+   },
+   {
+    "name": "SMITH, BOB",
+    "candidate": "Bob Smith",
+    "party": "Democratic",
+    "incumbent": true,
+    "contributions": 752023,
+    "expenditures": null
+   }
+  ],
+  "18": [
+   {
+    "name": "DIEGNAN, PATRICK J JR",
+    "candidate": "Patrick Diegnan",
+    "party": "Democratic",
+    "incumbent": true,
+    "contributions": 251812.33,
+    "expenditures": null
+   },
+   {
+    "name": "SHAH, NEAL",
+    "candidate": "Neal Shah",
+    "party": "Republican",
+    "incumbent": false,
+    "contributions": 27546,
+    "expenditures": null
+   }
+  ],
+  "19": [
+   {
+    "name": "VITALE, JOSEPH F",
+    "candidate": "Joe Vitale",
+    "party": "Democratic",
+    "incumbent": true,
+    "contributions": 334820.67,
+    "expenditures": null
+   }
+  ],
+  "20": [
+   {
+    "name": "BUCCO, CARMEN",
+    "candidate": "Carmen Bucco",
+    "party": "Republican",
+    "incumbent": false,
+    "contributions": null,
+    "expenditures": null
+   },
+   {
+    "name": "CRYAN, JOSEPH M",
+    "candidate": "Joe Cryan",
+    "party": "Democratic",
+    "incumbent": true,
+    "contributions": 551353.5,
+    "expenditures": null
+   }
+  ],
+  "21": [
+   {
+    "name": "BRAMNICK, JON",
+    "candidate": "Jon Bramnick",
+    "party": "Republican",
+    "incumbent": true,
+    "contributions": 572232.67,
+    "expenditures": null
+   }
+  ],
+  "22": [
+   {
+    "name": "MICHELSON, WILLIAM H",
+    "candidate": "William Michelson",
+    "party": "Republican",
+    "incumbent": false,
+    "contributions": 16735,
+    "expenditures": null
+   },
+   {
+    "name": "SCUTARI, NICHOLAS P",
+    "candidate": "Nick Scutari",
+    "party": "Democratic",
+    "incumbent": true,
+    "contributions": 2645000,
+    "expenditures": null
+   }
+  ],
+  "23": [
+   {
+    "name": "KING, DENISE",
+    "candidate": "Denise King",
+    "party": "Democratic",
+    "incumbent": false,
+    "contributions": 20975.67,
+    "expenditures": null
+   },
+   {
+    "name": "STEINHARDT, DOUGLAS",
+    "candidate": "Doug Steinhardt",
+    "party": "Republican",
+    "incumbent": true,
+    "contributions": 218538,
+    "expenditures": null
+   }
+  ],
+  "24": [
+   {
+    "name": "SPACE, F PARKER",
+    "candidate": "Parker Space",
+    "party": "Republican",
+    "incumbent": false,
+    "contributions": 82815.33,
+    "expenditures": null
+   }
+  ],
+  "25": [
+   {
+    "name": "BUCCO, ANTHONY",
+    "candidate": "Tony Bucco",
+    "party": "Republican",
+    "incumbent": true,
+    "contributions": 626069.33,
+    "expenditures": null
+   },
+   {
+    "name": "CLARKE, CHRISTINE",
+    "candidate": "Christine Clarke",
+    "party": "Democratic",
+    "incumbent": false,
+    "contributions": 123547.67,
+    "expenditures": null
+   }
+  ],
+  "26": [
+   {
+    "name": "PENNACCHIO, JOSEPH",
+    "candidate": "Joe Pennacchio",
+    "party": "Republican",
+    "incumbent": true,
+    "contributions": 356050,
+    "expenditures": null
+   },
+   {
+    "name": "WAKS, JOAN",
+    "candidate": "Joan Waks",
+    "party": "Democratic",
+    "incumbent": false,
+    "contributions": 30453,
+    "expenditures": null
+   }
+  ],
+  "27": [
+   {
+    "name": "BYRNE, MICHAEL D",
+    "candidate": "Michael Byrne",
+    "party": "Republican",
+    "incumbent": false,
+    "contributions": 14558,
+    "expenditures": null
+   },
+   {
+    "name": "MCKEON, JOHN F",
+    "candidate": "John McKeon",
+    "party": "Democratic",
+    "incumbent": false,
+    "contributions": 461643,
+    "expenditures": null
+   }
+  ],
+  "28": [
+   {
+    "name": "BURGESS, RENEE C",
+    "candidate": "Renee Burgess",
+    "party": "Democratic",
+    "incumbent": true,
+    "contributions": 75621,
+    "expenditures": null
+   }
+  ],
+  "29": [
+   {
+    "name": "MATHEWS, MARITZA",
+    "candidate": "Maritza Mathews",
+    "party": "Republican",
+    "incumbent": false,
+    "contributions": null,
+    "expenditures": null
+   },
+   {
+    "name": "OLIVERA, PABLO",
+    "candidate": "Pablo Olivera",
+    "party": "Other",
+    "incumbent": false,
+    "contributions": null,
+    "expenditures": null
+   },
+   {
+    "name": "RUIZ, M TERESA",
+    "candidate": "Teresa Ruiz",
+    "party": "Democratic",
+    "incumbent": true,
+    "contributions": 286659,
+    "expenditures": null
+   }
+  ],
+  "30": [
+   {
+    "name": "DOBBINS, STEPHEN",
+    "candidate": "Stephen Dobbins",
+    "party": "Democratic",
+    "incumbent": false,
+    "contributions": 23052,
+    "expenditures": null
+   },
+   {
+    "name": "SINGER, ROBERT",
+    "candidate": "Bob Singer",
+    "party": "Republican",
+    "incumbent": true,
+    "contributions": 361152,
+    "expenditures": null
+   }
+  ],
+  "31": [
+   {
+    "name": "MCKNIGHT, ANGELA V",
+    "candidate": "Angela McKnight",
+    "party": "Democratic",
+    "incumbent": false,
+    "contributions": 102692,
+    "expenditures": null
+   },
+   {
+    "name": "SOTO, LUIS",
+    "candidate": "Luis Soto",
+    "party": "Republican",
+    "incumbent": false,
+    "contributions": null,
+    "expenditures": null
+   }
+  ],
+  "32": [
+   {
+    "name": "MOHAMMED, ILYAS",
+    "candidate": "Ilyas Mohammed",
+    "party": "Republican",
+    "incumbent": false,
+    "contributions": null,
+    "expenditures": null
+   },
+   {
+    "name": "MUKHERJI, RAJ",
+    "candidate": "Raj Mukherji",
+    "party": "Democratic",
+    "incumbent": false,
+    "contributions": 723584.67,
+    "expenditures": null
+   }
+  ],
+  "33": [
+   {
+    "name": "STACK, BRIAN",
+    "candidate": "Brian Stack",
+    "party": "Democratic",
+    "incumbent": false,
+    "contributions": 97185,
+    "expenditures": null
+   }
+  ],
+  "34": [
+   {
+    "name": "BELNOME, JOSEPH",
+    "candidate": "Joseph Belnome",
+    "party": "Republican",
+    "incumbent": false,
+    "contributions": 11297,
+    "expenditures": null
+   },
+   {
+    "name": "TIMBERLAKE, BRITNEE",
+    "candidate": "Britnee Timberlake",
+    "party": "Democratic",
+    "incumbent": false,
+    "contributions": 126170,
+    "expenditures": null
+   }
+  ],
+  "35": [
+   {
+    "name": "FAUSTINO, CHRISTOPHER",
+    "candidate": "Christopher Faustino",
+    "party": "Republican",
+    "incumbent": false,
+    "contributions": null,
+    "expenditures": null
+   },
+   {
+    "name": "POU, NELLIE",
+    "candidate": "Nelida Pou",
+    "party": "Democratic",
+    "incumbent": true,
+    "contributions": 546874,
+    "expenditures": null
+   }
+  ],
+  "36": [
+   {
+    "name": "SARLO, PAUL A",
+    "candidate": "Paul Sarlo",
+    "party": "Democratic",
+    "incumbent": true,
+    "contributions": 1608113,
+    "expenditures": null
+   },
+   {
+    "name": "Auriemma",
+    "candidate": "Chris Auriemma",
+    "party": "Republican",
+    "incumbent": false,
+    "contributions": 8640.67,
+    "expenditures": null
+   }
+  ],
+  "37": [
+   {
+    "name": "JOHNSON, GORDON J",
+    "candidate": "Gordon Johnson",
+    "party": "Democratic",
+    "incumbent": true,
+    "contributions": 130518,
+    "expenditures": null
+   },
+   {
+    "name": "PAUL, DIERDRE G",
+    "candidate": "Dierdre Paul",
+    "party": "Republican",
+    "incumbent": false,
+    "contributions": 8010,
+    "expenditures": null
+   }
+  ],
+  "38": [
+   {
+    "name": "ATTIEH, MICHELINE B",
+    "candidate": "Micheline Attieh",
+    "party": "Republican",
+    "incumbent": false,
+    "contributions": 256069.67,
+    "expenditures": null
+   },
+   {
+    "name": "LAGANA, JOSEPH A",
+    "candidate": "Joe Lagana",
+    "party": "Democratic",
+    "incumbent": true,
+    "contributions": 1678883.33,
+    "expenditures": null
+   }
+  ],
+  "39": [
+   {
+    "name": "SCHEPISI, HOLLY",
+    "candidate": "Holly Schepisi",
+    "party": "Republican",
+    "incumbent": true,
+    "contributions": 458568,
+    "expenditures": null
+   },
+   {
+    "name": "Murphy",
+    "candidate": "Jodi Murphy",
+    "party": "Democratic",
+    "incumbent": false,
+    "contributions": 11712,
+    "expenditures": null
+   }
+  ],
+  "40": [
+   {
+    "name": "CORRADO, KRISTIN M",
+    "candidate": "Kristin Corrado",
+    "party": "Republican",
+    "incumbent": true,
+    "contributions": 257898,
+    "expenditures": null
+   },
+   {
+    "name": "EHRENTRAUT, JENNIFER",
+    "candidate": "Jennifer Ehrentraut",
+    "party": "Democratic",
+    "incumbent": false,
+    "contributions": 99894,
+    "expenditures": null
+   }
+  ]
+ },
  "house": {
   "1": [
    {
     "name": "BONNER, EDDIE L",
-    "candidate": "Eddie L. Bonner",
+    "candidate": "Eddie Bonner",
     "party": "Democratic",
     "incumbent": false,
     "contributions": 3926.5,
@@ -41,7 +763,7 @@
   "2": [
    {
     "name": "BENDER, ELIZABETH",
-    "candidate": "Elizabeth \"Lisa\" Bender",
+    "candidate": "Lisa Bender",
     "party": "Democratic",
     "incumbent": false,
     "contributions": 142700,
@@ -75,7 +797,7 @@
   "3": [
    {
     "name": "BAILEY, DAVE JR",
-    "candidate": "Dave Bailey Jr.",
+    "candidate": "Dave Bailey",
     "party": "Democratic",
     "incumbent": false,
     "contributions": 598195,
@@ -125,7 +847,7 @@
    },
    {
     "name": "MILLER, CODY D",
-    "candidate": "Cody D. Miller",
+    "candidate": "Cody Miller",
     "party": "Democratic",
     "incumbent": false,
     "contributions": 556649,
@@ -133,7 +855,7 @@
    },
    {
     "name": "WALKER, MATTHEW P",
-    "candidate": "Matthew P. Walker",
+    "candidate": "Matthew Walker",
     "party": "Republican",
     "incumbent": false,
     "contributions": 331400.33,
@@ -143,7 +865,7 @@
   "5": [
    {
     "name": "MOEN, WILLLIAM F JR",
-    "candidate": "William F. Moen Jr.",
+    "candidate": "Bill Moen",
     "party": "Democratic",
     "incumbent": true,
     "contributions": 159100,
@@ -151,7 +873,7 @@
    },
    {
     "name": "SPEARMAN, WILLIAM",
-    "candidate": "William W. Spearman",
+    "candidate": "Bill Spearman",
     "party": "Democratic",
     "incumbent": true,
     "contributions": 153768,
@@ -161,7 +883,7 @@
   "6": [
    {
     "name": "GREENWALD, LOUIS D",
-    "candidate": "Louis D. Greenwald",
+    "candidate": "Lou Greenwald",
     "party": "Democratic",
     "incumbent": true,
     "contributions": 605097,
@@ -169,7 +891,7 @@
    },
    {
     "name": "LAMPITT, PAM",
-    "candidate": "Pamela R. Lampitt",
+    "candidate": "Pamela Lampitt",
     "party": "Democratic",
     "incumbent": true,
     "contributions": 196128,
@@ -179,7 +901,7 @@
   "7": [
    {
     "name": "CONAWAY, HERBERT C JR",
-    "candidate": "Herbert C. Conaway Jr.",
+    "candidate": "Herb Conaway",
     "party": "Democratic",
     "incumbent": true,
     "contributions": 109996,
@@ -213,7 +935,7 @@
    },
    {
     "name": "TORRISSI, MICHAEL JR",
-    "candidate": "Michael Torrissi Jr.",
+    "candidate": "Michael Torrissi",
     "party": "Republican",
     "incumbent": true,
     "contributions": 218282,
@@ -263,7 +985,7 @@
    },
    {
     "name": "RUMPF, BRIAN",
-    "candidate": "Brian E. Rumpf",
+    "candidate": "Brian Rumpf",
     "party": "Republican",
     "incumbent": true,
     "contributions": 83277.33,
@@ -297,7 +1019,7 @@
    },
    {
     "name": "MCGUCKIN, GREGORY P",
-    "candidate": "Gregory P. McGuckin",
+    "candidate": "Greg McGuckin",
     "party": "Republican",
     "incumbent": true,
     "contributions": 84258.33,
@@ -349,7 +1071,7 @@
    },
    {
     "name": "CLIFTON, ROBERT D",
-    "candidate": "Robert D. Clifton",
+    "candidate": "Rob Clifton",
     "party": "Republican",
     "incumbent": true,
     "contributions": 84538,
@@ -391,7 +1113,7 @@
    },
    {
     "name": "SCHARFENBERGER, GERALD",
-    "candidate": "Gerard P. Scharfenberger",
+    "candidate": "Gerard Scharfenberger",
     "party": "Republican",
     "incumbent": true,
     "contributions": 184684,
@@ -401,7 +1123,7 @@
   "14": [
    {
     "name": "DEANGELO, WAYNE P",
-    "candidate": "Wayne P. DeAngelo",
+    "candidate": "Wayne DeAngelo",
     "party": "Democratic",
     "incumbent": true,
     "contributions": 1103504,
@@ -435,7 +1157,7 @@
   "15": [
    {
     "name": "HURTADO, MICHEL F",
-    "candidate": "Michel F. Hurtado",
+    "candidate": "Michel Hurtado",
     "party": "Republican",
     "incumbent": false,
     "contributions": null,
@@ -451,7 +1173,7 @@
    },
    {
     "name": "VERRELLI, ANTHONY",
-    "candidate": "Anthony S. Verrelli",
+    "candidate": "Anthony Verrelli",
     "party": "Democratic",
     "incumbent": true,
     "contributions": 412220,
@@ -495,7 +1217,7 @@
   "17": [
    {
     "name": "DANIELSEN, JOSEPH",
-    "candidate": "Joseph Danielsen",
+    "candidate": "Joe Danielsen",
     "party": "Democratic",
     "incumbent": true,
     "contributions": 89058,
@@ -519,7 +1241,7 @@
    },
    {
     "name": "PATEL, DHIMANT G",
-    "candidate": "Dhimant G. Patel",
+    "candidate": "Dhimant Patel",
     "party": "Republican",
     "incumbent": false,
     "contributions": null,
@@ -563,7 +1285,7 @@
   "19": [
    {
     "name": "COUGHLIN, CRAIG J",
-    "candidate": "Craig J. Coughlin",
+    "candidate": "Craig Coughlin",
     "party": "Democratic",
     "incumbent": true,
     "contributions": 1571773.67,
@@ -615,7 +1337,7 @@
   "21": [
    {
     "name": "GRANER, ELIZABETH",
-    "candidate": "Elizabeth A. Graner",
+    "candidate": "Elizabeth Graner",
     "party": "Democratic",
     "incumbent": false,
     "contributions": 26998,
@@ -649,7 +1371,7 @@
    },
    {
     "name": "KENNEDY, JAMES",
-    "candidate": "James Kennedy",
+    "candidate": "Jim Kennedy",
     "party": "Democratic",
     "incumbent": true,
     "contributions": 150617,
@@ -719,7 +1441,7 @@
   "25": [
    {
     "name": "BARRANCO, CHRISTIAN",
-    "candidate": "Christian E. Barranco",
+    "candidate": "Christian Barranco",
     "party": "Republican",
     "incumbent": true,
     "contributions": 237508.33,
@@ -727,7 +1449,7 @@
    },
    {
     "name": "DUNN, AURA K",
-    "candidate": "Aura K. Dunn",
+    "candidate": "Aura Dunn",
     "party": "Republican",
     "incumbent": true,
     "contributions": 269190.33,
@@ -787,7 +1509,7 @@
    },
    {
     "name": "DEVITA, IRENE",
-    "candidate": "Irene DeVita",
+    "candidate": "Irene Devita",
     "party": "Republican",
     "incumbent": false,
     "contributions": null,
@@ -795,7 +1517,7 @@
    },
    {
     "name": "MECCA, MICHAEL G JR",
-    "candidate": "Michael Mecca Jr.",
+    "candidate": "Michael Mecca",
     "party": "Republican",
     "incumbent": false,
     "contributions": null,
@@ -821,7 +1543,7 @@
    },
    {
     "name": "JETTI, WILLIE S",
-    "candidate": "Willie S. Jetti",
+    "candidate": "Willie Jetti",
     "party": "Republican",
     "incumbent": false,
     "contributions": null,
@@ -829,7 +1551,7 @@
    },
    {
     "name": "TUCKER, CLEOPATRA G",
-    "candidate": "Cleopatra G. Tucker",
+    "candidate": "Cleopatra Tucker",
     "party": "Democratic",
     "incumbent": true,
     "contributions": 18073,
@@ -881,7 +1603,7 @@
    },
    {
     "name": "KEAN, SEAN",
-    "candidate": "Sean T. Kean",
+    "candidate": "Sean Kean",
     "party": "Republican",
     "incumbent": true,
     "contributions": 176677,
@@ -897,7 +1619,7 @@
    },
    {
     "name": "THOMSON, EDWARD H",
-    "candidate": "Edward H. Thomson",
+    "candidate": "Edward Thomson",
     "party": "Republican",
     "incumbent": true,
     "contributions": 158744,
@@ -907,7 +1629,7 @@
   "31": [
    {
     "name": "DIAZ, ANGELIQUE M",
-    "candidate": "Angelique M. Diaz",
+    "candidate": "Angelique Diaz",
     "party": "Republican",
     "incumbent": false,
     "contributions": null,
@@ -915,7 +1637,7 @@
    },
    {
     "name": "FERREIRA, SYDNEY J",
-    "candidate": "Sydney J. Ferreira",
+    "candidate": "Sydney Ferreira",
     "party": "Republican",
     "incumbent": false,
     "contributions": null,
@@ -931,7 +1653,7 @@
    },
    {
     "name": "SAMPSON, WILLIAM",
-    "candidate": "William Sampson",
+    "candidate": "Will Sampson",
     "party": "Democratic",
     "incumbent": true,
     "contributions": 130048,
@@ -993,7 +1715,7 @@
   "34": [
    {
     "name": "CHILDRESS, CLENARD H JR",
-    "candidate": "Clenard H. Childress Jr.",
+    "candidate": "Clenard Childress",
     "party": "Republican",
     "incumbent": false,
     "contributions": null,
@@ -1017,7 +1739,7 @@
    },
    {
     "name": "VENEZIA, MICHAEL",
-    "candidate": "Michael Venezia",
+    "candidate": "Mike Venezia",
     "party": "Democratic",
     "incumbent": false,
     "contributions": 148192,
@@ -1035,7 +1757,7 @@
    },
    {
     "name": "WIMBERLY, BENJIE E",
-    "candidate": "Benjie E. Wimberly",
+    "candidate": "Benjie Wimberly",
     "party": "Democratic",
     "incumbent": true,
     "contributions": 101247,
@@ -1053,7 +1775,7 @@
    },
    {
     "name": "SCHAER, GARY",
-    "candidate": "Gary S. Schaer",
+    "candidate": "Gary Schaer",
     "party": "Democratic",
     "incumbent": true,
     "contributions": 932621,
@@ -1069,7 +1791,7 @@
    },
    {
     "name": "Viso",
-    "candidate": "Joseph Viso Jr.",
+    "candidate": "Joseph Viso",
     "party": "Republican",
     "incumbent": false,
     "contributions": 8640.67,
@@ -1087,7 +1809,7 @@
    },
    {
     "name": "HAIDER, SHAMA",
-    "candidate": "Shama A. Haider",
+    "candidate": "Shama Haider",
     "party": "Democratic",
     "incumbent": true,
     "contributions": 85590,
@@ -1103,7 +1825,7 @@
    },
    {
     "name": "PARK, ELLEN J",
-    "candidate": "Ellen J. Park",
+    "candidate": "Ellen Park",
     "party": "Democratic",
     "incumbent": true,
     "contributions": 217448,
@@ -1147,7 +1869,7 @@
   "39": [
    {
     "name": "AUTH, ROBERT",
-    "candidate": "Robert Auth",
+    "candidate": "Bob Auth",
     "party": "Republican",
     "incumbent": true,
     "contributions": 138045,
@@ -1155,7 +1877,7 @@
    },
    {
     "name": "AZZARITI, JOHN V JR",
-    "candidate": "John V. Azzariti",
+    "candidate": "John Azzariti",
     "party": "Republican",
     "incumbent": false,
     "contributions": 164969,
@@ -1189,7 +1911,7 @@
    },
    {
     "name": "DEPHILLIPS, CHRISTOPHER P",
-    "candidate": "Christopher P. DePhillips",
+    "candidate": "Chris DePhillips",
     "party": "Republican",
     "incumbent": true,
     "contributions": 222364,
@@ -1201,710 +1923,6 @@
     "party": "Democratic",
     "incumbent": false,
     "contributions": 5363,
-    "expenditures": null
-   }
-  ]
- },
- "senate": {
-  "2": [
-   {
-    "name": "FITZPATRICK, CAREN",
-    "candidate": "Caren Fitzpatrick",
-    "party": "Democratic",
-    "incumbent": false,
-    "contributions": 238139,
-    "expenditures": null
-   },
-   {
-    "name": "PECK, SHAWN",
-    "candidate": "Shawn Peck",
-    "party": "Other",
-    "incumbent": false,
-    "contributions": 767,
-    "expenditures": null
-   },
-   {
-    "name": "POLISTINA, VINCE",
-    "candidate": "Vince Polistina",
-    "party": "Republican",
-    "incumbent": true,
-    "contributions": 539181,
-    "expenditures": null
-   }
-  ],
-  "3": [
-   {
-    "name": "BURZICHELLI, JOHN",
-    "candidate": "John J. Burzichelli",
-    "party": "Democratic",
-    "incumbent": false,
-    "contributions": 1137510,
-    "expenditures": null
-   },
-   {
-    "name": "DURR, EDWARD R JR",
-    "candidate": "Edward Durr",
-    "party": "Republican",
-    "incumbent": true,
-    "contributions": 424175,
-    "expenditures": null
-   }
-  ],
-  "4": [
-   {
-    "name": "DELBORRELLO, CHRISTOPHER W",
-    "candidate": "Christopher W. Del Borrello",
-    "party": "Republican",
-    "incumbent": false,
-    "contributions": 300213.33,
-    "expenditures": null
-   },
-   {
-    "name": "MORIARTY, PAUL D",
-    "candidate": "Paul D. Moriarty",
-    "party": "Democratic",
-    "incumbent": false,
-    "contributions": 1006507,
-    "expenditures": null
-   }
-  ],
-  "5": [
-   {
-    "name": "COOK, CLYDE E",
-    "candidate": "Clyde E. Cook",
-    "party": "Republican",
-    "incumbent": false,
-    "contributions": null,
-    "expenditures": null
-   },
-   {
-    "name": "CRUZ-PEREZ, NILSA",
-    "candidate": "Nilsa Cruz-Perez",
-    "party": "Democratic",
-    "incumbent": true,
-    "contributions": 303740,
-    "expenditures": null
-   },
-   {
-    "name": "SHAH-JAHAN KABIR, MOHAMMAD",
-    "candidate": "Mohammad Kabir",
-    "party": "Other",
-    "incumbent": false,
-    "contributions": null,
-    "expenditures": null
-   }
-  ],
-  "6": [
-   {
-    "name": "BEACH, JAMES",
-    "candidate": "James Beach",
-    "party": "Democratic",
-    "incumbent": true,
-    "contributions": 305678,
-    "expenditures": null
-   },
-   {
-    "name": "DOOGAN, MARK",
-    "candidate": "Mark Doogan",
-    "party": "Republican",
-    "incumbent": false,
-    "contributions": null,
-    "expenditures": null
-   }
-  ],
-  "7": [
-   {
-    "name": "FAZZONE, JIM",
-    "candidate": "James A. Fazzone",
-    "party": "Republican",
-    "incumbent": false,
-    "contributions": null,
-    "expenditures": null
-   },
-   {
-    "name": "SINGLETON, TROY E",
-    "candidate": "Troy Singleton",
-    "party": "Democratic",
-    "incumbent": true,
-    "contributions": 467473,
-    "expenditures": null
-   }
-  ],
-  "8": [
-   {
-    "name": "BURTON, GAYE",
-    "candidate": "Gaye Burton",
-    "party": "Democratic",
-    "incumbent": false,
-    "contributions": 22652,
-    "expenditures": null
-   },
-   {
-    "name": "TIVER, LATHAM",
-    "candidate": "Latham Tiver",
-    "party": "Republican",
-    "incumbent": false,
-    "contributions": 330533,
-    "expenditures": null
-   }
-  ],
-  "9": [
-   {
-    "name": "AMATO, CARMEN F JR",
-    "candidate": "Carmen F. Amato Jr.",
-    "party": "Republican",
-    "incumbent": false,
-    "contributions": 218498.33,
-    "expenditures": null
-   },
-   {
-    "name": "FRANCO, GABRIEL",
-    "candidate": "Gabriel Franco",
-    "party": "Democratic",
-    "incumbent": false,
-    "contributions": 13410,
-    "expenditures": null
-   }
-  ],
-  "10": [
-   {
-    "name": "HOLZAPFEL, JAMES W",
-    "candidate": "Jim Holzapfel",
-    "party": "Republican",
-    "incumbent": true,
-    "contributions": 104513.33,
-    "expenditures": null
-   },
-   {
-    "name": "HORN, JEFF J",
-    "candidate": "Jeff J. Horn",
-    "party": "Democratic",
-    "incumbent": false,
-    "contributions": null,
-    "expenditures": null
-   }
-  ],
-  "11": [
-   {
-    "name": "DNISTRIAN, STEVE",
-    "candidate": "Steve Dnistrian",
-    "party": "Republican",
-    "incumbent": false,
-    "contributions": 423026.33,
-    "expenditures": null
-   },
-   {
-    "name": "GOPAL, VIN",
-    "candidate": "Vin Gopal",
-    "party": "Democratic",
-    "incumbent": true,
-    "contributions": 3220831.67,
-    "expenditures": null
-   },
-   {
-    "name": "ZALETEL, KAREN",
-    "candidate": "Karen Zaletel",
-    "party": "Other",
-    "incumbent": false,
-    "contributions": null,
-    "expenditures": null
-   }
-  ],
-  "12": [
-   {
-    "name": "HENRY, OWEN",
-    "candidate": "Owen Henry",
-    "party": "Republican",
-    "incumbent": false,
-    "contributions": 120746,
-    "expenditures": null
-   },
-   {
-    "name": "JOCHNOWITZ, NINA",
-    "candidate": "Nina Jochnowitz",
-    "party": "Other",
-    "incumbent": false,
-    "contributions": null,
-    "expenditures": null
-   },
-   {
-    "name": "ROSE, BRANDON A",
-    "candidate": "Brandon A. Rose",
-    "party": "Democratic",
-    "incumbent": false,
-    "contributions": null,
-    "expenditures": null
-   }
-  ],
-  "13": [
-   {
-    "name": "O'SCANLON, DECLAN",
-    "candidate": "Declan O'Scanlon",
-    "party": "Republican",
-    "incumbent": true,
-    "contributions": 306678,
-    "expenditures": null
-   }
-  ],
-  "14": [
-   {
-    "name": "GREENSTEIN, LINDA R",
-    "candidate": "Linda R. Greenstein",
-    "party": "Democratic",
-    "incumbent": true,
-    "contributions": 641372,
-    "expenditures": null
-   },
-   {
-    "name": "JOHNSON, PATRICIA",
-    "candidate": "Patricia \"Pat\" Johnson",
-    "party": "Republican",
-    "incumbent": false,
-    "contributions": 68617,
-    "expenditures": null
-   }
-  ],
-  "15": [
-   {
-    "name": "LOCANDRO, ROGER R",
-    "candidate": "Roger R. Locandro",
-    "party": "Republican",
-    "incumbent": false,
-    "contributions": 20075,
-    "expenditures": null
-   },
-   {
-    "name": "TURNER, SHIRLEY",
-    "candidate": "Shirley K. Turner",
-    "party": "Democratic",
-    "incumbent": true,
-    "contributions": 906074,
-    "expenditures": null
-   }
-  ],
-  "16": [
-   {
-    "name": "BYRNE, RICHARD J",
-    "candidate": "Richard J. Byrne",
-    "party": "Other",
-    "incumbent": false,
-    "contributions": null,
-    "expenditures": null
-   },
-   {
-    "name": "PAPPAS, MICHAEL",
-    "candidate": "Michael Pappas",
-    "party": "Republican",
-    "incumbent": false,
-    "contributions": 304833,
-    "expenditures": null
-   },
-   {
-    "name": "ZWICKER, ANDREW",
-    "candidate": "Andrew Zwicker",
-    "party": "Democratic",
-    "incumbent": true,
-    "contributions": 1390926,
-    "expenditures": null
-   }
-  ],
-  "17": [
-   {
-    "name": "MIKITA, WILLIAM P JR",
-    "candidate": "William P. Mikita Jr.",
-    "party": "Republican",
-    "incumbent": false,
-    "contributions": 8062,
-    "expenditures": null
-   },
-   {
-    "name": "SMITH, BOB",
-    "candidate": "Bob Smith",
-    "party": "Democratic",
-    "incumbent": true,
-    "contributions": 752023,
-    "expenditures": null
-   }
-  ],
-  "18": [
-   {
-    "name": "DIEGNAN, PATRICK J JR",
-    "candidate": "Patrick J. Diegnan Jr.",
-    "party": "Democratic",
-    "incumbent": true,
-    "contributions": 251812.33,
-    "expenditures": null
-   },
-   {
-    "name": "SHAH, NEAL",
-    "candidate": "Neal Shah",
-    "party": "Republican",
-    "incumbent": false,
-    "contributions": 27546,
-    "expenditures": null
-   }
-  ],
-  "19": [
-   {
-    "name": "VITALE, JOSEPH F",
-    "candidate": "Joseph F. Vitale",
-    "party": "Democratic",
-    "incumbent": true,
-    "contributions": 334820.67,
-    "expenditures": null
-   }
-  ],
-  "20": [
-   {
-    "name": "BUCCO, CARMEN",
-    "candidate": "Carmen Bucco",
-    "party": "Republican",
-    "incumbent": false,
-    "contributions": null,
-    "expenditures": null
-   },
-   {
-    "name": "CRYAN, JOSEPH M",
-    "candidate": "Joseph Cryan",
-    "party": "Democratic",
-    "incumbent": true,
-    "contributions": 551353.5,
-    "expenditures": null
-   }
-  ],
-  "21": [
-   {
-    "name": "BRAMNICK, JON",
-    "candidate": "Jon Bramnick",
-    "party": "Republican",
-    "incumbent": true,
-    "contributions": 572232.67,
-    "expenditures": null
-   }
-  ],
-  "22": [
-   {
-    "name": "MICHELSON, WILLIAM H",
-    "candidate": "William H. Michelson",
-    "party": "Republican",
-    "incumbent": false,
-    "contributions": 16735,
-    "expenditures": null
-   },
-   {
-    "name": "SCUTARI, NICHOLAS P",
-    "candidate": "Nicholas P. Scutari",
-    "party": "Democratic",
-    "incumbent": true,
-    "contributions": 2645000,
-    "expenditures": null
-   }
-  ],
-  "23": [
-   {
-    "name": "KING, DENISE",
-    "candidate": "Denise King",
-    "party": "Democratic",
-    "incumbent": false,
-    "contributions": 20975.67,
-    "expenditures": null
-   },
-   {
-    "name": "STEINHARDT, DOUGLAS",
-    "candidate": "Douglas Steinhardt",
-    "party": "Republican",
-    "incumbent": true,
-    "contributions": 218538,
-    "expenditures": null
-   }
-  ],
-  "24": [
-   {
-    "name": "SPACE, F PARKER",
-    "candidate": "Parker Space",
-    "party": "Republican",
-    "incumbent": false,
-    "contributions": 82815.33,
-    "expenditures": null
-   }
-  ],
-  "25": [
-   {
-    "name": "BUCCO, ANTHONY",
-    "candidate": "Anthony M. Bucco",
-    "party": "Republican",
-    "incumbent": true,
-    "contributions": 626069.33,
-    "expenditures": null
-   },
-   {
-    "name": "CLARKE, CHRISTINE",
-    "candidate": "Christine Clarke",
-    "party": "Democratic",
-    "incumbent": false,
-    "contributions": 123547.67,
-    "expenditures": null
-   }
-  ],
-  "26": [
-   {
-    "name": "PENNACCHIO, JOSEPH",
-    "candidate": "Joseph Pennacchio",
-    "party": "Republican",
-    "incumbent": true,
-    "contributions": 356050,
-    "expenditures": null
-   },
-   {
-    "name": "WAKS, JOAN",
-    "candidate": "Joan Waks",
-    "party": "Democratic",
-    "incumbent": false,
-    "contributions": 30453,
-    "expenditures": null
-   }
-  ],
-  "27": [
-   {
-    "name": "BYRNE, MICHAEL D",
-    "candidate": "Michael D. Byrne",
-    "party": "Republican",
-    "incumbent": false,
-    "contributions": 14558,
-    "expenditures": null
-   },
-   {
-    "name": "MCKEON, JOHN F",
-    "candidate": "John F. McKeon",
-    "party": "Democratic",
-    "incumbent": false,
-    "contributions": 461643,
-    "expenditures": null
-   }
-  ],
-  "28": [
-   {
-    "name": "BURGESS, RENEE C",
-    "candidate": "Renee C. Burgess",
-    "party": "Democratic",
-    "incumbent": true,
-    "contributions": 75621,
-    "expenditures": null
-   }
-  ],
-  "29": [
-   {
-    "name": "MATHEWS, MARITZA",
-    "candidate": "Maritza Mathews",
-    "party": "Republican",
-    "incumbent": false,
-    "contributions": null,
-    "expenditures": null
-   },
-   {
-    "name": "OLIVERA, PABLO",
-    "candidate": "Pablo Olivera",
-    "party": "Other",
-    "incumbent": false,
-    "contributions": null,
-    "expenditures": null
-   },
-   {
-    "name": "RUIZ, M TERESA",
-    "candidate": "M. Teresa Ruiz",
-    "party": "Democratic",
-    "incumbent": true,
-    "contributions": 286659,
-    "expenditures": null
-   }
-  ],
-  "30": [
-   {
-    "name": "DOBBINS, STEPHEN",
-    "candidate": "Stephen Dobbins",
-    "party": "Democratic",
-    "incumbent": false,
-    "contributions": 23052,
-    "expenditures": null
-   },
-   {
-    "name": "SINGER, ROBERT",
-    "candidate": "Robert W. Singer",
-    "party": "Republican",
-    "incumbent": true,
-    "contributions": 361152,
-    "expenditures": null
-   }
-  ],
-  "31": [
-   {
-    "name": "MCKNIGHT, ANGELA V",
-    "candidate": "Angela V. McKnight",
-    "party": "Democratic",
-    "incumbent": false,
-    "contributions": 102692,
-    "expenditures": null
-   },
-   {
-    "name": "SOTO, LUIS",
-    "candidate": "Luis Soto",
-    "party": "Republican",
-    "incumbent": false,
-    "contributions": null,
-    "expenditures": null
-   }
-  ],
-  "32": [
-   {
-    "name": "MOHAMMED, ILYAS",
-    "candidate": "Ilyas Mohammed",
-    "party": "Republican",
-    "incumbent": false,
-    "contributions": null,
-    "expenditures": null
-   },
-   {
-    "name": "MUKHERJI, RAJ",
-    "candidate": "Raj Mukherji",
-    "party": "Democratic",
-    "incumbent": false,
-    "contributions": 723584.67,
-    "expenditures": null
-   }
-  ],
-  "33": [
-   {
-    "name": "STACK, BRIAN",
-    "candidate": "Brian P. Stack",
-    "party": "Democratic",
-    "incumbent": false,
-    "contributions": 97185,
-    "expenditures": null
-   }
-  ],
-  "34": [
-   {
-    "name": "BELNOME, JOSEPH",
-    "candidate": "Joseph Belnome",
-    "party": "Republican",
-    "incumbent": false,
-    "contributions": 11297,
-    "expenditures": null
-   },
-   {
-    "name": "TIMBERLAKE, BRITNEE",
-    "candidate": "Britnee N. Timberlake",
-    "party": "Democratic",
-    "incumbent": false,
-    "contributions": 126170,
-    "expenditures": null
-   }
-  ],
-  "35": [
-   {
-    "name": "FAUSTINO, CHRISTOPHER",
-    "candidate": "Christopher Faustino",
-    "party": "Republican",
-    "incumbent": false,
-    "contributions": null,
-    "expenditures": null
-   },
-   {
-    "name": "POU, NELLIE",
-    "candidate": "Nelida Pou",
-    "party": "Democratic",
-    "incumbent": true,
-    "contributions": 546874,
-    "expenditures": null
-   }
-  ],
-  "36": [
-   {
-    "name": "SARLO, PAUL A",
-    "candidate": "Paul A. Sarlo",
-    "party": "Democratic",
-    "incumbent": true,
-    "contributions": 1608113,
-    "expenditures": null
-   },
-   {
-    "name": "Auriemma",
-    "candidate": "Chris Auriemma",
-    "party": "Republican",
-    "incumbent": false,
-    "contributions": 8640.67,
-    "expenditures": null
-   }
-  ],
-  "37": [
-   {
-    "name": "JOHNSON, GORDON J",
-    "candidate": "Gordon M. Johnson",
-    "party": "Democratic",
-    "incumbent": true,
-    "contributions": 130518,
-    "expenditures": null
-   },
-   {
-    "name": "PAUL, DIERDRE G",
-    "candidate": "Dierdre G. Paul",
-    "party": "Republican",
-    "incumbent": false,
-    "contributions": 8010,
-    "expenditures": null
-   }
-  ],
-  "38": [
-   {
-    "name": "ATTIEH, MICHELINE B",
-    "candidate": "Micheline B. Attieh",
-    "party": "Republican",
-    "incumbent": false,
-    "contributions": 256069.67,
-    "expenditures": null
-   },
-   {
-    "name": "LAGANA, JOSEPH A",
-    "candidate": "Joseph A. Lagana",
-    "party": "Democratic",
-    "incumbent": true,
-    "contributions": 1678883.33,
-    "expenditures": null
-   }
-  ],
-  "39": [
-   {
-    "name": "SCHEPISI, HOLLY",
-    "candidate": "Holly Schepisi",
-    "party": "Republican",
-    "incumbent": true,
-    "contributions": 458568,
-    "expenditures": null
-   },
-   {
-    "name": "Murphy",
-    "candidate": "Jodi A. Murphy",
-    "party": "Democratic",
-    "incumbent": false,
-    "contributions": 11712,
-    "expenditures": null
-   }
-  ],
-  "40": [
-   {
-    "name": "CORRADO, KRISTIN M",
-    "candidate": "Kristin M. Corrado",
-    "party": "Republican",
-    "incumbent": true,
-    "contributions": 257898,
-    "expenditures": null
-   },
-   {
-    "name": "EHRENTRAUT, JENNIFER",
-    "candidate": "Jennifer Ehrentraut",
-    "party": "Democratic",
-    "incumbent": false,
-    "contributions": 99894,
     "expenditures": null
    }
   ]

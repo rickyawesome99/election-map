@@ -7,7 +7,7 @@
  *
  * Output: [ { year, chamber, district, name, party } ]
  */
-import { stateLegResults } from "@/data/stateLegResults";
+import { stateLegResults } from "@/lib/stateLegResults";
 import { stateLegCandidates2026 } from "@/data/stateLegCandidates2026";
 import { electionYear } from "@/data/forecastData";
 

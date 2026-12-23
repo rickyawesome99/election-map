@@ -4,7 +4,7 @@
 // units of 10 pts. Server and scripts only — it reads the county demographics table.
 
 import { countyDemographics } from "@/data/countyDemographics";
-import { countyPresidentialData } from "@/data/countyPresidentialData";
+import { countyPresidentialData } from "@/lib/countyPresidentialData";
 
 let centers: { white: number; college: number; margin: number } | null = null;
 /** National vote-weighted means (2024 presidential turnout) of white share, college share and margin. */

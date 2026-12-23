@@ -1,0 +1,628 @@
+race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,incumbent,winner,source
+2013-AL-house-1-special,general,bradley-byrne,Bradley Byrne,Bradley Byrne,R,Republican,R,36071,,1,wikipedia
+2013-AL-house-1-special,general,burton-leflore,Burton LeFlore,Burton LeFlore,D,Democratic,D,14985,,,wikipedia
+2013-AL-house-1-special,general,,Write-ins,Write-ins,O,Write-ins,O,350,,,wikipedia
+2013-AL-state_house-74-special,general,dimitri-polizos,Dimitri Polizos,Dimitri Polizos,R,,R,,,1,ballotpedia
+2013-AL-state_house-97-special,general,adline-clarke,Adline Clarke,Adline C. Clarke,D,,D,1270,,1,ballotpedia
+2013-AL-state_house-97-special,general,burton-leflore,Burton LeFlore,Burton LeFlore,O,Independent,O,104,,,ballotpedia
+2013-AL-state_house-97-special,general,david-blunt,David Blunt,David Blunt,O,Independent,O,40,,,ballotpedia
+2013-CA-state_house-45-special,general,matt-dababneh,Matt Dababneh,Matt Dababneh,D,,D,14984,,1,ballotpedia
+2013-CA-state_house-45-special,general,susan-shelley,Susan Shelley,Susan Shelley,R,,R,14665,,,ballotpedia
+2013-CA-state_house-52-special,general,freddie-rodriguez,Freddie Rodriguez,Freddie Rodriguez,D,,D,7630,,1,ballotpedia
+2013-CA-state_house-52-special,general,paul-leon,Paul Leon,Paul Leon,O,Independent,O,7230,,,ballotpedia
+2013-CA-state_house-54-special,general,sebastian-ridley-thomas,Sebastian Ridley-Thomas,Sebastian Ridley-Thomas,D,,D,13992,,1,ballotpedia
+2013-CA-state_house-54-special,general,christopher-armenta,Christopher Armenta,Christopher R. Armenta,D,,O,8270,,,ballotpedia
+2013-CA-state_house-54-special,general,john-jake,John Jake,John Jake,D,,O,931,,,ballotpedia
+2013-CA-state_house-80-special,general,lorena-gonzalez,Lorena Gonzalez,Lorena Gonzalez,D,,D,18125,,1,ballotpedia
+2013-CA-state_house-80-special,general,steve-castaneda,Steve Castaneda,Steve Castaneda,D,,O,6646,,,ballotpedia
+2013-CA-state_house-80-special,general,,Kaiden Degas (write-in),Kaiden Degas (write-in),O,Independent,O,548,,,ballotpedia
+2013-CA-state_house-80-special,general,,Lincoln Pickard (write-in),Lincoln Pickard (write-in),O,Independent,O,140,,,ballotpedia
+2013-CA-state_senate-16-special,general,andy-vidak,Andy Vidak,Andy Vidak,R,,R,42224,,1,ballotpedia
+2013-CA-state_senate-16-special,general,leticia-perez,Leticia Perez,Leticia Perez,D,,D,39140,,,ballotpedia
+2013-CA-state_senate-26-special,general,holly-mitchell,Holly Mitchell,Holly Mitchell,D,,D,,,1,ballotpedia
+2013-CA-state_senate-32-special,general,norma-torres,Norma Torres,Norma Torres,D,,D,21251,,1,ballotpedia
+2013-CA-state_senate-32-special,general,paul-leon,Paul Leon,Paul Leon,R,,R,14432,,,ballotpedia
+2013-CA-state_senate-4-special,general,jim-nielsen,Jim Nielsen,Jim Nielsen,R,,R,97849,,1,ballotpedia
+2013-CA-state_senate-4-special,general,mickey-harrington,Mickey Harrington,Mickey Harrington,D,,D,49004,,,ballotpedia
+2013-CA-state_senate-40-special,general,ben-hueso,Ben Hueso,Ben Hueso,D,,D,29367,,1,ballotpedia
+2013-CA-state_senate-40-special,general,hector-gastelum,Hector Gastelum,Hector Gastelum,R,,R,11951,,,ballotpedia
+2013-CA-state_senate-40-special,general,xanthi-gionis,Xanthi Gionis,Xanthi Gionis,R,,O,8243,,,ballotpedia
+2013-CA-state_senate-40-special,general,anna-nevenic,Anna Nevenic,Anna Nevenic,D,,O,5740,,,ballotpedia
+2013-CT-state_house-53-special,general,sam-belsito,Sam Belsito,Samuel Belsito,R,,R,1910,,1,ballotpedia
+2013-CT-state_house-53-special,general,anthony-horn,Anthony Horn,Anthony J. Horn,D,,D,1356,,,ballotpedia
+2013-FL-state_house-2-special,general,mike-hill,Mike Hill,Mike Hill,R,,R,11077,,1,ballotpedia
+2013-FL-state_house-2-special,general,jeremy-lau,Jeremy Lau,Jeremy Lau,D,,D,8065,,,ballotpedia
+2013-FL-state_house-36-special,general,amanda-murphy,Amanda Murphy,Amanda Murphy,D,,D,9615,,1,ballotpedia
+2013-FL-state_house-36-special,general,bill-gunter,Bill Gunter,Bill Gunter,R,,R,9293,,,ballotpedia
+2013-GA-state_house-100-special,general,dewey-mcclain,Dewey McClain,Dewey McClain,D,,D,,,1,ballotpedia
+2013-GA-state_house-104-special,general,chuck-efstration,Chuck Efstration,Chuck Efstration,R,,R,1230,,1,ballotpedia
+2013-GA-state_house-104-special,general,teresa-cantrell,Teresa Cantrell,Teresa Cantrell,R,,O,675,,,ballotpedia
+2013-GA-state_house-127-special,general,brian-prince,Brian Prince,Brian Prince,D,,D,1444,,1,ballotpedia
+2013-GA-state_house-127-special,general,diane-brack-evans,Diane Brack Evans,Diane B. Evans,D,,O,1111,,,ballotpedia
+2013-GA-state_house-21-special,runoff,scot-turner,Scot Turner,Scot Turner,R,,R,903,,1,ballotpedia
+2013-GA-state_house-21-special,runoff,brian-laurens,Brian Laurens,Brian Laurens,R,,O,599,,,ballotpedia
+2013-GA-state_house-71-special,runoff,david-stover,David Stover,David Stover,R,,R,1356,,1,ballotpedia
+2013-GA-state_house-71-special,runoff,thomas-crymes,Thomas Crymes,Thomas Crymes,R,,O,885,,,ballotpedia
+2013-GA-state_senate-11-special,runoff,dean-burke,Dean Burke,Dean Burke,R,,R,7739,,1,ballotpedia
+2013-GA-state_senate-11-special,runoff,mike-keown,Mike Keown,Mike Keown,R,,O,5507,,,ballotpedia
+2013-GA-state_senate-14-special,runoff,bruce-thompson,Bruce Thompson,Bruce Thompson,R,,R,2982,,1,ballotpedia
+2013-GA-state_senate-14-special,runoff,matt-laughridge,Matt Laughridge,Matt Laughridge,R,,O,1356,,,ballotpedia
+2013-GA-state_senate-21-special,general,brandon-beach,Brandon Beach,Brandon Beach,R,,R,5471,,1,ballotpedia
+2013-GA-state_senate-21-special,general,sean-jerguson,Sean Jerguson,Sean Jerguson,R,,O,4032,,,ballotpedia
+2013-GA-state_senate-30-special,general,mike-dugan,Mike Dugan,Mike Dugan,R,,R,3299,,1,ballotpedia
+2013-GA-state_senate-30-special,general,james-camp,James Camp,James Camp,O,Libertarian,O,467,,,ballotpedia
+2013-IA-state_house-33-special,general,brian-meyer,Brian Meyer,Brian Meyer,D,,D,1410,,1,ballotpedia
+2013-IA-state_house-33-special,general,michael-young-ia,Michael Young,Michael Young,R,,R,369,,,ballotpedia
+2013-IA-state_house-52-special,general,todd-prichard,Todd Prichard,Todd Prichard,D,,D,2974,,1,ballotpedia
+2013-IA-state_house-52-special,general,dennis-litterer,Dennis Litterer,Dennis Litterer,R,,R,2398,,,ballotpedia
+2013-IA-state_house-52-special,general,craig-clark,Craig Clark,Craig Clark,O,Independent,O,84,,,ballotpedia
+2013-IA-state_senate-13-special,general,julian-garrett,Julian Garrett,Julian B. Garrett,R,,R,4908,,1,ballotpedia
+2013-IA-state_senate-13-special,general,mark-davitt,Mark Davitt,Mark Davitt,D,,D,3522,,,ballotpedia
+2013-IL-house-2-special,general,robin-kelly,Robin Kelly,Robin Kelly,D,Democratic,D,58834,,1,wikipedia
+2013-IL-house-2-special,general,paul-mckinley,Paul McKinley,Paul McKinley,R,Republican,R,18387,,,wikipedia
+2013-IL-house-2-special,general,liz-pahlke,Liz Pahlke,"Elizabeth ""Liz"" Pahlke",O,Independent,O,2525,,,wikipedia
+2013-IL-house-2-special,general,lealan-jones,LeAlan Jones,LeAlan Jones,O,Green,O,1531,,,wikipedia
+2013-IL-house-2-special,general,marcus-lewis,Marcus Lewis,Marcus Lewis,O,Independent,O,1359,,,wikipedia
+2013-IL-house-2-special,general,curtiss-llong-bey,Curtiss Llong Bey,Curtiss Llong Bey,O,Independent,O,548,,,wikipedia
+2013-IL-house-2-special,general,,Steve Piekarczyk (write-in),Steve Piekarczyk (write-in),O,Independent,O,9,,,wikipedia
+2013-KY-state_house-52-special,general,ken-upchurch,Ken Upchurch,Ken Upchurch,R,,R,1666,,1,ballotpedia
+2013-KY-state_house-52-special,general,harvey-shearer,Harvey Shearer,Harvey Shearer,D,,D,1153,,,ballotpedia
+2013-KY-state_house-56-special,general,james-kay,James Kay,James L. Kay II,D,,D,3925,,1,ballotpedia
+2013-KY-state_house-56-special,general,lyen-crews,Lyen Crews,Lyen Crews,R,,R,3065,,,ballotpedia
+2013-KY-state_house-56-special,general,john-mark-hack,John-Mark Hack,John-Mark Hack,O,Independent,O,1925,,,ballotpedia
+2013-KY-state_house-7-special,general,suzanne-miles,Suzanne Miles,Suzanne Miles,R,,R,3548,,1,ballotpedia
+2013-KY-state_house-7-special,general,kim-humphrey,Kim Humphrey,Kim Humphrey,D,,D,3436,,,ballotpedia
+2013-KY-state_senate-13-special,general,reggie-thomas,Reggie Thomas,Reggie Thomas,D,,D,4040,,1,ballotpedia
+2013-KY-state_senate-13-special,general,richard-moloney,Richard Moloney,Richard Moloney,O,Independent,O,2617,,,ballotpedia
+2013-KY-state_senate-13-special,general,michael-johnson-ky,Michael Johnson,Michael E. Johnson,R,,R,851,,,ballotpedia
+2013-LA-house-5-special,runoff,vance-mcallister,Vance McAllister,Vance McAllister,R,Republican,R,54450,,1,wikipedia
+2013-LA-house-5-special,runoff,neil-riser,Neil Riser,Neil Riser,R,Republican,O,36840,,,wikipedia
+2013-LA-state_house-65-special,general,barry-ivey,Barry Ivey,Barry Ivey,R,,R,2202,,1,ballotpedia
+2013-LA-state_house-65-special,general,clif-richardson,Clif Richardson,Clif Richardson,R,,O,1953,,,ballotpedia
+2013-LA-state_house-79-special,general,julie-stokes,Julie Stokes,Julie Stokes,R,,R,2693,,1,ballotpedia
+2013-LA-state_house-79-special,general,jack-rizzuto,Jack Rizzuto,Jack Rizzuto,R,,O,1599,,,ballotpedia
+2013-LA-state_house-79-special,general,allison-bent-bowler,Allison Bent Bowler,Allison Bent Bowler,R,,O,447,,,ballotpedia
+2013-LA-state_house-79-special,general,paul-hankins-villalobos,Paul Hankins Villalobos,Paul Hankins Villalobos,R,,O,72,,,ballotpedia
+2013-LA-state_house-87-special,general,ebony-woodruff,Ebony Woodruff,Ebony Woodruff,D,,D,,,1,ballotpedia
+2013-MA-house-5-special,general,katherine-clark,Katherine Clark,Katherine Clark,D,Democratic,D,40303,,1,wikipedia
+2013-MA-house-5-special,general,frank-addivinola,Frank Addivinola,Frank Addivinola,R,Republican,R,19328,,,wikipedia
+2013-MA-house-5-special,general,james-aulenti,James Aulenti,James Aulenti,O,Independent,O,996,,,wikipedia
+2013-MA-house-5-special,general,james-hall-ma,James Hall,James Hall,O,Independent,O,452,,,wikipedia
+2013-MA-house-5-special,general,,Other candidates,,O,,O,301,,,wikipedia
+2013-MA-senate-special,general,ed-markey,Ed Markey,Ed Markey,D,,D,645429,,1,site_files_2026-12
+2013-MA-senate-special,general,gabriel-gomez,Gabriel Gomez,Gabriel Gomez,R,,R,525307,,,site_files_2026-12
+2013-MA-senate-special,general,,Other candidates,,O,,O,7054,,,site_files_2026-12
+2013-MA-state_house-12th_Essex-special,general,leah-cole,Leah Cole,Leah Cole,R,,R,1878,,1,ballotpedia
+2013-MA-state_house-12th_Essex-special,general,beverly-griffin-dunne,Beverly Griffin Dunne,Beverly A. Griffin Dunne,D,,D,1805,,,ballotpedia
+2013-MA-state_house-12th_Essex-special,general,dave-gravel,Dave Gravel,Dave Gravel,O,Independent,O,1655,,,ballotpedia
+2013-MA-state_house-12th_Suffolk-special,general,dan-cullinane,Dan Cullinane,Dan Cullinane,D,,D,1685,,1,ballotpedia
+2013-MA-state_house-12th_Suffolk-special,general,edmond-romulus,Edmond Romulus,Edmond Romulus,O,Independent,O,435,,,ballotpedia
+2013-MA-state_house-12th_Suffolk-special,general,lincoln-larmond,Lincoln Larmond,Lincoln B. Larmond,O,Independent,O,120,,,ballotpedia
+2013-MA-state_house-16th_Worcester-special,general,dan-donahue,Dan Donahue,Daniel Donahue,D,,D,1614,,1,ballotpedia
+2013-MA-state_house-16th_Worcester-special,general,carol-claros,Carol Claros,Carol E. Claros,R,,R,912,,,ballotpedia
+2013-MA-state_house-28th_Middlesex-special,general,wayne-matewsky,Wayne Matewsky,Wayne A. Matewsky,D,,D,1258,,1,ballotpedia
+2013-MA-state_house-28th_Middlesex-special,general,,John Hanlon (Write-in),John Hanlon (Write-in),O,Independent,O,1209,,,ballotpedia
+2013-MA-state_house-28th_Middlesex-special,general,rosa-diflorio,Rosa DiFlorio,Rosa DiFlorio,O,Independent,O,746,,,ballotpedia
+2013-MA-state_house-28th_Middlesex-special,general,dennis-john-gianatassi,Dennis John Gianatassi,Dennis John Gianatassi,O,Independent,O,400,,,ballotpedia
+2013-MA-state_house-6th_Bristol-special,general,carole-fiola,Carole Fiola,Carole Fiola,D,,D,2908,,1,ballotpedia
+2013-MA-state_house-6th_Bristol-special,general,david-steinhof,David Steinhof,David L. Steinhof,R,,R,2564,,,ballotpedia
+2013-MA-state_house-8th_Suffolk-special,general,jay-livingstone,Jay Livingstone,Jay Livingstone,D,,D,,,1,ballotpedia
+2013-MA-state_senate-First_Suffolk-special,general,linda-dorcena-forry,Linda Dorcena Forry,Linda Dorcena Forry,D,,D,7863,,1,ballotpedia
+2013-MA-state_senate-First_Suffolk-special,general,joseph-anthony-ureneck,Joseph Anthony Ureneck,Joseph Anthony Ureneck,R,,R,1488,,,ballotpedia
+2013-MA-state_senate-Second_Hampden_and_Hampshire-special,general,donald-humason,Donald Humason,"Donald F. Humason, Jr.",R,,R,18128,,1,ballotpedia
+2013-MA-state_senate-Second_Hampden_and_Hampshire-special,general,david-bartley,David Bartley,David K. Bartley,D,,D,16314,,,ballotpedia
+2013-ME-state_senate-19-special,general,eloise-vitelli,Eloise Vitelli,Eloise Vitelli,D,,D,4631,,1,ballotpedia
+2013-ME-state_senate-19-special,general,paula-benoit,Paula Benoit,Paula Benoit,R,,R,4169,,,ballotpedia
+2013-ME-state_senate-19-special,general,daniel-longley-stromgren,Daniel Longley Stromgren,Daniel Stromgren,O,Green,O,357,,,ballotpedia
+2013-MI-state_house-49-special,general,phil-phelps,Phil Phelps,Phil Phelps,D,,D,4894,,1,ballotpedia
+2013-MI-state_house-49-special,general,don-pfeiffer,Don Pfeiffer,Don Pfeiffer,R,,R,2501,,,ballotpedia
+2013-MI-state_house-49-special,general,pat-clawson,Pat Clawson,Pat Clawson,O,Libertarian,O,323,,,ballotpedia
+2013-MI-state_senate-27-special,general,jim-ananich,Jim Ananich,Jim Ananich,D,,D,8728,,1,ballotpedia
+2013-MI-state_senate-27-special,general,robert-daunt,Robert Daunt,Robert Daunt,R,,R,2640,,,ballotpedia
+2013-MI-state_senate-27-special,general,,Robert Nicholls (write-in),Robert Nicholls (write-in),O,Libertarian,O,143,,,ballotpedia
+2013-MI-state_senate-27-special,general,bobby-jones-mi,Bobby Jones,Bobby Jones,O,Green,O,80,,,ballotpedia
+2013-MN-state_house-14A-special,general,tama-theis,Tama Theis,Tama Theis,R,,R,2670,,1,ballotpedia
+2013-MN-state_house-14A-special,general,joanne-dorsher,Joanne Dorsher,Joanne Dorsher,D,,D,2091,,,ballotpedia
+2013-MN-state_house-14A-special,general,todd-mckee,Todd McKee,Todd McKee,O,Independence,O,130,,,ballotpedia
+2013-MN-state_house-19A-special,general,clark-johnson,Clark Johnson,Clark Johnson,D,,D,2680,,1,ballotpedia
+2013-MN-state_house-19A-special,general,allen-quist,Allen Quist,Allen Quist,R,,R,1801,,,ballotpedia
+2013-MN-state_house-19A-special,general,tim-gieseke,Tim Gieseke,Tim Gieseke,O,Independence,O,511,,,ballotpedia
+2013-MO-house-8-special,general,jason-smith,Jason Smith,Jason Smith,R,Republican,R,42141,,1,wikipedia
+2013-MO-house-8-special,general,steve-hodges,Steve Hodges,Steve Hodges,D,Democratic,D,17207,,,wikipedia
+2013-MO-house-8-special,general,doug-enyart,Doug Enyart,Doug Enyart,O,Constitution,O,2265,,,wikipedia
+2013-MO-house-8-special,general,bill-slantz,Bill Slantz,Bill Slantz,O,Libertarian,O,968,,,wikipedia
+2013-MO-house-8-special,general,,Other candidates,,O,,O,185,,,wikipedia
+2013-MO-state_house-157-special,general,mike-moon,Mike Moon,Mike Moon,R,,R,3668,,1,ballotpedia
+2013-MO-state_house-157-special,general,charles-dake,Charles Dake,Charles Dake,D,,D,2507,,,ballotpedia
+2013-MS-state_house-11-special,runoff,lataisha-jackson,Lataisha Jackson,Lataisha M. Jackson,O,Independent,O,1488,,1,ballotpedia
+2013-MS-state_house-11-special,runoff,anderson-boothe,Anderson Boothe,Anderson Boothe,O,Independent,O,1037,,,ballotpedia
+2013-MS-state_house-110-special,runoff,jeramey-anderson,Jeramey Anderson,Jeramey Anderson,O,Independent,O,1473,,1,ballotpedia
+2013-MS-state_house-110-special,runoff,aneice-liddell,Aneice Liddell,Aneice R. Liddell,O,Independent,O,1021,,,ballotpedia
+2013-MS-state_house-36-special,runoff,karl-gibbs,Karl Gibbs,Karl Gibbs,O,Independent,O,1427,,1,ballotpedia
+2013-MS-state_house-36-special,runoff,eddie-longstreet,Eddie Longstreet,Eddie Longstreet,O,Independent,O,1192,,,ballotpedia
+2013-MS-state_house-5-special,runoff,john-faulkner,John Faulkner,John Faulkner,O,Independent,O,1015,,1,ballotpedia
+2013-MS-state_house-5-special,runoff,andre-deberry,Andre Deberry,Andre R. DeBerry,O,Independent,O,863,,,ballotpedia
+2013-MS-state_house-55-special,general,oscar-denton,Oscar Denton,Oscar Denton,O,Independent,O,899,,1,ballotpedia
+2013-MS-state_house-55-special,general,chris-green,Chris Green,Chris Green,O,Independent,O,464,,,ballotpedia
+2013-MS-state_house-55-special,general,andrew-harrell,Andrew Harrell,Andrew W. Harrell,O,Independent,O,145,,,ballotpedia
+2013-MS-state_house-55-special,general,marie-thompson,Marie Thompson,Marie Thompson,O,Independent,O,92,,,ballotpedia
+2013-MS-state_house-55-special,general,joseph-williams,Joseph Williams,"Joseph E. Williams, Jr.",O,Independent,O,51,,,ballotpedia
+2013-MS-state_house-59-special,general,brent-powell,Brent Powell,Brent Powell,O,Independent,O,1515,,1,ballotpedia
+2013-MS-state_house-59-special,general,bradley-lum,Bradley Lum,Bradley Lum,O,Independent,O,724,,,ballotpedia
+2013-MS-state_house-59-special,general,benny-hubbard,Benny Hubbard,Benny L. Hubbard,O,Independent,O,553,,,ballotpedia
+2013-MS-state_house-59-special,general,scot-allen,Scot Allen,Scot Allen,O,Independent,O,152,,,ballotpedia
+2013-MS-state_house-95-special,general,patricia-willis,Patricia Willis,Patricia H. Willis,O,Independent,O,1014,,1,ballotpedia
+2013-MS-state_house-95-special,general,sherri-carr-bevis,Sherri Carr Bevis,Sherri Carr Bevis,O,Independent,O,740,,,ballotpedia
+2013-MS-state_house-95-special,general,grant-bower,Grant Bower,Grant Bower,O,Independent,O,114,,,ballotpedia
+2013-MS-state_house-95-special,general,tommy-ballard,Tommy Ballard,Tommy Ballard,O,Independent,O,64,,,ballotpedia
+2013-MS-state_senate-16-special,general,angela-turner,Angela Turner,Angela Turner,O,Independent,O,4522,,1,ballotpedia
+2013-MS-state_senate-16-special,general,kenny-fowler,Kenny Fowler,Kenny Fowler,O,Independent,O,1811,,,ballotpedia
+2013-MS-state_senate-28-special,runoff,sollie-norwood,Sollie Norwood,Sollie Norwood,O,Independent,O,1379,,1,ballotpedia
+2013-MS-state_senate-28-special,runoff,marshand-crisler,Marshand Crisler,Marshand Crisler,O,Independent,O,1165,,,ballotpedia
+2013-NH-state_house-HI14-special,general,mary-heath,Mary Heath,Mary Heath,D,,D,350,,1,ballotpedia
+2013-NH-state_house-HI14-special,general,ross-terrio,Ross Terrio,Ross W. Terrio,R,,R,313,,,ballotpedia
+2013-NH-state_house-HI31-special,general,pam-brown-nh,Pam Brown,Pam Brown,D,,D,203,,1,ballotpedia
+2013-NH-state_house-HI31-special,general,elizabeth-van-twuyver,Elizabeth van Twuyver,Elizabeth Van Twuyver,R,,R,167,,,ballotpedia
+2013-NH-state_house-HI35-special,general,latha-mangipudi,Latha Mangipudi,Latha Mangipudi,D,,D,862,,1,ballotpedia
+2013-NH-state_house-HI35-special,general,peter-silva,Peter Silva,Peter Silva,R,,R,598,,,ballotpedia
+2013-NH-state_house-HI9-special,general,william-oneil,William Oneil,William J. O'Neil,D,,D,297,,1,ballotpedia
+2013-NH-state_house-HI9-special,general,win-hutchinson,Win Hutchinson,Win Hutchinson,R,,R,260,,,ballotpedia
+2013-NH-state_house-ST6-special,general,amanda-merrill,Amanda Merrill,Amanda Merrill,D,,D,592,,1,ballotpedia
+2013-NH-state_house-ST6-special,general,deidre-lepkowski,Deidre Lepkowski,Deidre Lepkowski,R,,R,84,,,ballotpedia
+2013-NH-state_house-SU4-special,general,joe-osgood,Joe Osgood,Joe Osgood,R,,R,322,,1,ballotpedia
+2013-NH-state_house-SU4-special,general,larry-converse,Larry Converse,Larry Converse,D,,D,246,,,ballotpedia
+2013-NJ-governor,general,barbara-buono,Barbara Buono,Barbara Buono,D,,D,809978,,,site_files_2026-12
+2013-NJ-governor,general,chris-christie,Chris Christie,Chris Christie,R,,R,1278932,1,1,site_files_2026-12
+2013-NJ-governor,general,,Other candidates,,O,,O,31956,,,site_files_2026-12
+2013-NJ-senate-special,general,cory-booker,Cory Booker,Cory Booker,D,,D,740742,,1,site_files_2026-12
+2013-NJ-senate-special,general,steve-lonegan,Steve Lonegan,Steve Lonegan,R,,R,593684,,,site_files_2026-12
+2013-NJ-senate-special,general,,Other candidates,,O,,O,14233,,,site_files_2026-12
+2013-NJ-state_house-1,general,bob-andrzejczak,Bob Andrzejczak,Bob Andrzejczak,D,,D,29958,,1,klarner_slers
+2013-NJ-state_house-1,general,sam-fiocchi,Sam Fiocchi,Sam Fiocchi,R,,R,27539,,1,klarner_slers
+2013-NJ-state_house-1,general,nelson-albano,Nelson Albano,Nelson Albano,D,,D,26611,1,,klarner_slers
+2013-NJ-state_house-1,general,kristine-gabor,Kristine Gabor,Kristine Gabor,R,,R,25903,,,klarner_slers
+2013-NJ-state_house-10,general,dave-wolfe,Dave Wolfe,Dave Wolfe,R,,R,44627,1,1,klarner_slers
+2013-NJ-state_house-10,general,greg-mcguckin,Greg McGuckin,Gregory P. McGuckin,R,,R,42586,1,1,klarner_slers
+2013-NJ-state_house-10,general,susan-kane-nj,Susan Kane,Susan Kane,D,,D,20647,,,klarner_slers
+2013-NJ-state_house-10,general,amber-gesslein,Amber Gesslein,Amber Gesslein,D,,D,19658,,,klarner_slers
+2013-NJ-state_house-11,general,mary-pat-angelini,Mary Pat Angelini,Mary Pat Angelini,R,,R,29842,1,1,klarner_slers
+2013-NJ-state_house-11,general,caroline-casagrande,Caroline Casagrande,Caroline Casagrande,R,,R,28827,1,1,klarner_slers
+2013-NJ-state_house-11,general,kevin-mcmillan,Kevin McMillan,Kevin McMillan,D,,D,20406,,,klarner_slers
+2013-NJ-state_house-11,general,edward-zipprich,Edward Zipprich,Edward Zipprich,D,,D,19968,,,klarner_slers
+2013-NJ-state_house-12,general,ronald-dancer,Ronald Dancer,Ronald S. Dancer,R,,R,32188,1,1,klarner_slers
+2013-NJ-state_house-12,general,rob-clifton-nj,Rob Clifton,Robert D. Clifton,R,,R,31059,1,1,klarner_slers
+2013-NJ-state_house-12,general,lawrence-furman,Lawrence Furman,Lawrence J. Furman,D,,D,17119,,,klarner_slers
+2013-NJ-state_house-12,general,nicholas-nellegar,Nicholas Nellegar,Nicholas Nellegar,D,,D,16312,,,klarner_slers
+2013-NJ-state_house-13,general,amy-handlin,Amy Handlin,Amy Handlin,R,,R,38795,1,1,klarner_slers
+2013-NJ-state_house-13,general,declan-o-scanlon,Declan O'Scanlon,Declan Oscanlon,R,,R,37577,1,1,klarner_slers
+2013-NJ-state_house-13,general,allison-friedman,Allison Friedman,Allison Friedman,D,,D,19623,,,klarner_slers
+2013-NJ-state_house-13,general,matthew-morehead,Matthew Morehead,Matthew Morehead,D,,D,18843,,,klarner_slers
+2013-NJ-state_house-14,general,wayne-deangelo,Wayne DeAngelo,Wayne P. Deangelo,D,,D,32048,1,1,klarner_slers
+2013-NJ-state_house-14,general,daniel-benson,Daniel Benson,Daniel R. Benson,D,,D,30992,1,1,klarner_slers
+2013-NJ-state_house-14,general,steve-cook,Steve Cook,Steve Cook,R,,R,28135,,,klarner_slers
+2013-NJ-state_house-14,general,ronald-haas,Ronald Haas,Ronald Haas,R,,R,26233,,,klarner_slers
+2013-NJ-state_house-15,general,bonnie-watsoncoleman,Bonnie Watsoncoleman,Bonnie Watsoncoleman,D,,D,29109,1,1,klarner_slers
+2013-NJ-state_house-15,general,reed-gusciora,Reed Gusciora,Reed Gusciora,D,,D,28848,1,1,klarner_slers
+2013-NJ-state_house-15,general,anthony-giordano,Anthony Giordano,Anthony Giordano,R,,R,17429,,,klarner_slers
+2013-NJ-state_house-15,general,kim-taylor-nj,Kim Taylor,Kim Taylor,R,,R,17310,,,klarner_slers
+2013-NJ-state_house-16,general,jack-ciattarelli,Jack Ciattarelli,Jack M. Ciattarelli,R,,R,32125,1,1,klarner_slers
+2013-NJ-state_house-16,general,donna-simon,Donna Simon,Donna M. Simon,R,,R,31543,,1,klarner_slers
+2013-NJ-state_house-16,general,marie-corfield,Marie Corfield,Marie Corfield,D,,D,25112,,,klarner_slers
+2013-NJ-state_house-16,general,ida-ochoteco,Ida Ochoteco,Ida Ochoteco,D,,D,23682,,,klarner_slers
+2013-NJ-state_house-17,general,joseph-egan,Joseph Egan,Joseph V. Egan,D,,D,23763,1,1,klarner_slers
+2013-NJ-state_house-17,general,upendra-chivukula,Upendra Chivukula,Upendra Chivukula,D,,D,23331,1,1,klarner_slers
+2013-NJ-state_house-17,general,carlo-dilalla,Carlo Dilalla,Carlo Dilalla,R,,R,13762,,,klarner_slers
+2013-NJ-state_house-17,general,sanjay-patel-nj,Sanjay Patel,Sanjay Patel,R,,R,12281,,,klarner_slers
+2013-NJ-state_house-18,general,patrick-diegnan,Patrick Diegnan,Patrick J. Diegnan Jr.,D,,D,24996,1,1,klarner_slers
+2013-NJ-state_house-18,general,nancy-pinkin,Nancy Pinkin,Nancy Pinkin,D,,D,24186,,1,klarner_slers
+2013-NJ-state_house-18,general,robert-bengivenga,Robert Bengivenga,Robert A. Bengivenga Jr.,R,,R,21517,,,klarner_slers
+2013-NJ-state_house-18,general,lisa-goldhamer,Lisa Goldhamer,Lisa Goldhamer,R,,R,20559,,,klarner_slers
+2013-NJ-state_house-19,general,john-wisniewski,John Wisniewski,John S. Wisniewski,D,,D,24404,1,1,klarner_slers
+2013-NJ-state_house-19,general,craig-coughlin,Craig Coughlin,Craig J. Coughlin,D,,D,22393,1,1,klarner_slers
+2013-NJ-state_house-19,general,stephanie-ziemba,Stephanie Ziemba,Stephanie Ziemba,R,,R,13406,,,klarner_slers
+2013-NJ-state_house-19,general,arif-khan,Arif Khan,Arif Khan,R,,R,12151,,,klarner_slers
+2013-NJ-state_house-2,general,chris-brown-nj,Chris Brown,Chris Brown,R,,R,26020,1,1,klarner_slers
+2013-NJ-state_house-2,general,vince-mazzeo,Vince Mazzeo,Vincent Mazzeo,D,,D,25164,,1,klarner_slers
+2013-NJ-state_house-2,general,john-amodeo,John Amodeo,John F. Amodeo,R,,R,25124,1,,klarner_slers
+2013-NJ-state_house-2,general,nick-russo,Nick Russo,Nick Russo,D,,D,23900,,,klarner_slers
+2013-NJ-state_house-20,general,joe-cryan,Joe Cryan,Joseph Cryan,D,,D,19268,1,1,klarner_slers
+2013-NJ-state_house-20,general,annette-quijano,Annette Quijano,Annette Quijano,D,,D,18839,1,1,klarner_slers
+2013-NJ-state_house-20,general,charles-donnelly,Charles Donnelly,Charles Donnelly,R,,R,7719,,,klarner_slers
+2013-NJ-state_house-20,general,christopher-hackett,Christopher Hackett,Christopher Hackett,R,,R,7269,,,klarner_slers
+2013-NJ-state_house-21,general,jon-bramnick,Jon Bramnick,Jon Bramnick,R,,R,38556,1,1,klarner_slers
+2013-NJ-state_house-21,general,nancy-munoz,Nancy Muñoz,Nancy Munoz,R,,R,37314,1,1,klarner_slers
+2013-NJ-state_house-21,general,jill-lazare,Jill Lazare,Jill Anne Lazare,D,,D,21129,,,klarner_slers
+2013-NJ-state_house-21,general,norman-albert,Norman Albert,Norman W. Albert,D,,D,20045,,,klarner_slers
+2013-NJ-state_house-22,general,linda-stender,Linda Stender,Linda Stender,D,,D,23242,1,1,klarner_slers
+2013-NJ-state_house-22,general,gerald-green,Gerald Green,Gerald Green,D,,D,23168,1,1,klarner_slers
+2013-NJ-state_house-22,general,john-campbell-nj,John Campbell,John Campbell,R,,R,18826,,,klarner_slers
+2013-NJ-state_house-22,general,jeffrey-first,Jeffrey First,Jeffrey D. First,R,,R,16965,,,klarner_slers
+2013-NJ-state_house-23,general,erik-peterson,Erik Peterson,Erik Peterson,R,,R,35604,1,1,klarner_slers
+2013-NJ-state_house-23,general,john-dimaio,John DiMaio,John Dimaio,R,,R,35458,1,1,klarner_slers
+2013-NJ-state_house-23,general,john-valentine-nj,John Valentine,John Valentine,D,,D,17828,,,klarner_slers
+2013-NJ-state_house-23,general,ralph-drake,Ralph Drake,Ralph Drake,D,,D,16548,,,klarner_slers
+2013-NJ-state_house-24,general,alison-littell-mchose,Alison Littell McHose,Alison Littell McHose,R,,R,37399,1,1,klarner_slers
+2013-NJ-state_house-24,general,parker-space,Parker Space,F. Parker Space,R,,R,35093,,1,klarner_slers
+2013-NJ-state_house-24,general,susan-williams,Susan Williams,Susan M. Williams,D,,D,16883,,,klarner_slers
+2013-NJ-state_house-24,general,william-weightman,William Weightman,William Weightman,D,,D,14411,,,klarner_slers
+2013-NJ-state_house-25,general,tony-bucco,Tony Bucco,Anthony M. Bucco,R,,R,35536,1,1,klarner_slers
+2013-NJ-state_house-25,general,michael-carroll,Michael Carroll,Michael Patrick Carroll,R,,R,33393,1,1,klarner_slers
+2013-NJ-state_house-25,general,rebecca-feldman,Rebecca Feldman,Rebecca Feldman,O,,O,9209,,,klarner_slers
+2013-NJ-state_house-25,general,jack-curtis,Jack Curtis,Jack Curtis,O,,O,4426,,,klarner_slers
+2013-NJ-state_house-26,general,bettylou-decroce,Bettylou Decroce,Bettylou Decroce,R,,R,35352,,1,klarner_slers
+2013-NJ-state_house-26,general,jay-webber,Jay Webber,Jay Webber,R,,R,35028,1,1,klarner_slers
+2013-NJ-state_house-26,general,elliot-isibor,Elliot Isibor,Elliot Isibor,D,,D,18720,,,klarner_slers
+2013-NJ-state_house-26,general,joseph-raich,Joseph Raich,Joseph Raich,D,,D,18379,,,klarner_slers
+2013-NJ-state_house-27,general,john-mckeon,John McKeon,John F. McKeon,D,,D,30554,1,1,klarner_slers
+2013-NJ-state_house-27,general,mila-jasey,Mila Jasey,Mila M. Jasey,D,,D,29345,1,1,klarner_slers
+2013-NJ-state_house-27,general,angelo-tedesco,Angelo Tedesco,Angelo Tedesco,R,,R,25378,,,klarner_slers
+2013-NJ-state_house-27,general,laura-ali,Laura Ali,Laura M. Ali,R,,R,24732,,,klarner_slers
+2013-NJ-state_house-28,general,ralph-caputo,Ralph Caputo,Ralph Caputo,D,,D,26221,1,1,klarner_slers
+2013-NJ-state_house-28,general,cleopatra-tucker,Cleopatra Tucker,Cleopatra G. Tucker,D,,D,25869,1,1,klarner_slers
+2013-NJ-state_house-28,general,peter-manning,Peter Manning,Peter S. Manning,R,,R,7875,,,klarner_slers
+2013-NJ-state_house-28,general,james-boydston,James Boydston,James Boydston,R,,R,7452,,,klarner_slers
+2013-NJ-state_house-29,general,grace-spencer,Grace Spencer,L. Grace Spencer,D,,D,15259,1,1,klarner_slers
+2013-NJ-state_house-29,general,eliana-pintor-marin,Eliana Pintor Marin,Eliana Pintor-Marin,D,,D,14645,,1,klarner_slers
+2013-NJ-state_house-29,general,aracelis-sanabriatejada,Aracelis Sanabriatejada,Aracelis Sanabriatejada,R,,R,3957,,,klarner_slers
+2013-NJ-state_house-29,general,elaine-guarino,Elaine Guarino,Elaine L. Guarino,R,,R,3903,,,klarner_slers
+2013-NJ-state_house-3,general,john-burzichelli,John Burzichelli,John J. Burzichelli,D,,D,31049,1,1,klarner_slers
+2013-NJ-state_house-3,general,celeste-riley,Celeste Riley,Celeste M. Riley,D,,D,29870,1,1,klarner_slers
+2013-NJ-state_house-3,general,larry-wallace,Larry Wallace,Larry Wallace,R,,R,25094,,,klarner_slers
+2013-NJ-state_house-3,general,bob-vanderslice,Bob Vanderslice,Bob Vanderslice,R,,R,24823,,,klarner_slers
+2013-NJ-state_house-30,general,sean-kean,Sean Kean,Sean T. Kean,R,,R,39702,1,1,klarner_slers
+2013-NJ-state_house-30,general,david-rible,David Rible,David P. Rible,R,,R,37252,1,1,klarner_slers
+2013-NJ-state_house-30,general,jimmy-esposito,Jimmy Esposito,Jimmy Esposito,D,,D,13898,,,klarner_slers
+2013-NJ-state_house-30,general,lorelei-rouvrais,Lorelei Rouvrais,Lorelei Rouvrais,D,,D,12967,,,klarner_slers
+2013-NJ-state_house-31,general,jason-odonnell,Jason Odonnell,Jason Odonnell,D,,D,17954,1,1,klarner_slers
+2013-NJ-state_house-31,general,charles-mainor,Charles Mainor,Charles Mainor,D,,D,17877,1,1,klarner_slers
+2013-NJ-state_house-31,general,gerard-pizzillo,Gerard Pizzillo,Gerard Pizzillo,R,,R,6471,,,klarner_slers
+2013-NJ-state_house-31,general,juanita-lopez,Juanita Lopez,Juanita Lopez,R,,R,6342,,,klarner_slers
+2013-NJ-state_house-32,general,vincent-prieto,Vincent Prieto,Vincent Prieto,D,,D,19885,1,1,klarner_slers
+2013-NJ-state_house-32,general,angelica-jimenez,Angelica Jimenez,Angelica M. Jimenez,D,,D,19293,1,1,klarner_slers
+2013-NJ-state_house-32,general,lee-marie-gomez,Lee Marie Gomez,Lee Marie Gomez,R,,R,7923,,,klarner_slers
+2013-NJ-state_house-32,general,maria-malavasi-quartello,Maria Malavasi-Quartello,Maria Malavasi-Quartello,R,,R,7874,,,klarner_slers
+2013-NJ-state_house-33,general,carmelo-garcia,Carmelo Garcia,Carmelo G. Garcia,D,,D,20681,,1,klarner_slers
+2013-NJ-state_house-33,general,raj-mukherji,Raj Mukherji,Raj Mukherji,D,,D,19029,,1,klarner_slers
+2013-NJ-state_house-33,general,armando-hernandez,Armando Hernandez,Armando Hernandez,R,,R,7737,,,klarner_slers
+2013-NJ-state_house-33,general,jude-anthony-tiscornia,Jude Anthony Tiscornia,Jude Anthony Tiscornia,R,,R,7691,,,klarner_slers
+2013-NJ-state_house-34,general,sheila-oliver,Sheila Oliver,Sheila y. Oliver,D,,D,27095,1,1,klarner_slers
+2013-NJ-state_house-34,general,thomas-giblin,Thomas Giblin,Thomas P. Giblin,D,,D,26802,1,1,klarner_slers
+2013-NJ-state_house-34,general,michael-urciouli,Michael Urciouli,Michael C. Urciouli,R,,R,8663,,,klarner_slers
+2013-NJ-state_house-34,general,david-rios,David Rios,David Rios,R,,R,8654,,,klarner_slers
+2013-NJ-state_house-35,general,benjie-wimberly,Benjie Wimberly,Benjie E. Wimberly,D,,D,21195,1,1,klarner_slers
+2013-NJ-state_house-35,general,shavonda-sumter,Shavonda Sumter,Shavonda E. Sumter,D,,D,20791,1,1,klarner_slers
+2013-NJ-state_house-35,general,rhina-tavarez,Rhina Tavarez,Rhina Tavarez,R,,R,7968,,,klarner_slers
+2013-NJ-state_house-35,general,maria-delpilarrivas,Maria Delpilarrivas,Maria Delpilarrivas,R,,R,7828,,,klarner_slers
+2013-NJ-state_house-36,general,gary-schaer,Gary Schaer,Gary Schaer,D,,D,21131,1,1,klarner_slers
+2013-NJ-state_house-36,general,marlene-caride,Marlene Caride,Marlene Caride,D,,D,20520,1,1,klarner_slers
+2013-NJ-state_house-36,general,rosina-romano,Rosina Romano,Rosina Romano,R,,R,15631,,,klarner_slers
+2013-NJ-state_house-36,general,foster-lowe,Foster Lowe,Foster Lowe,R,,R,15014,,,klarner_slers
+2013-NJ-state_house-37,general,valerie-vainieri-huttle,Valerie Vainieri Huttle,Valerie Vainieri Huttle,D,,D,26581,1,1,klarner_slers
+2013-NJ-state_house-37,general,gordon-johnson,Gordon Johnson,Gordon M. Johnson,D,,D,26373,1,1,klarner_slers
+2013-NJ-state_house-37,general,gino-tessaro,Gino Tessaro,Gino Tessaro,R,,R,13338,,,klarner_slers
+2013-NJ-state_house-37,general,dierdre-paul,Dierdre Paul,Dierdre G. Paul,R,,R,12988,,,klarner_slers
+2013-NJ-state_house-38,general,joe-lagana,Joe Lagana,Joseph Lagana,D,,D,26279,,1,klarner_slers
+2013-NJ-state_house-38,general,tim-eustace,Tim Eustace,Timothy J. Eustace,D,,D,26021,1,1,klarner_slers
+2013-NJ-state_house-38,general,joseph-scarpa,Joseph Scarpa,Joseph J. Scarpa,R,,R,25965,,,klarner_slers
+2013-NJ-state_house-38,general,joan-fragala,Joan Fragala,Joan Fragala,R,,R,25836,,,klarner_slers
+2013-NJ-state_house-39,general,holly-schepisi,Holly Schepisi,Holly Schepisi,R,,R,36873,1,1,klarner_slers
+2013-NJ-state_house-39,general,bob-auth,Bob Auth,Robert Auth,R,,R,33680,,1,klarner_slers
+2013-NJ-state_house-39,general,donna-abene,Donna Abene,Donna C. Abene,D,,D,22450,,,klarner_slers
+2013-NJ-state_house-39,general,anthony-iannarelli,Anthony Iannarelli,Anthony N. Iannarelli Jr.,D,,D,20785,,,klarner_slers
+2013-NJ-state_house-4,general,paul-moriarty-nj,Paul Moriarty,Paul D. Moriarty,D,,D,28527,1,1,klarner_slers
+2013-NJ-state_house-4,general,gabriela-mosquera,Gabriela Mosquera,Gabriela M. Mosquera,D,,D,27095,1,1,klarner_slers
+2013-NJ-state_house-4,general,philip-dieser,Philip Dieser,Philip Dieser,R,,R,21702,,,klarner_slers
+2013-NJ-state_house-4,general,teddy-liddell,Teddy Liddell,Theodore M. Liddell,R,,R,20998,,,klarner_slers
+2013-NJ-state_house-40,general,scott-rumana,Scott Rumana,Scott T. Rumana,R,,R,36174,1,1,klarner_slers
+2013-NJ-state_house-40,general,david-russo,David Russo,David C. Russo,R,,R,36143,1,1,klarner_slers
+2013-NJ-state_house-40,general,anthony-galietti,Anthony Galietti,Anthony J. Galietti,D,,D,20779,,,klarner_slers
+2013-NJ-state_house-40,general,leo-arcuri,Leo Arcuri,Leo Arcuri,D,,D,19542,,,klarner_slers
+2013-NJ-state_house-5,general,angel-fuentes,Angel Fuentes,Angel Fuentes,D,,D,25167,1,1,klarner_slers
+2013-NJ-state_house-5,general,gilbert-wilson,Gilbert Wilson,Gilbert L. Wilson,D,,D,24761,1,1,klarner_slers
+2013-NJ-state_house-5,general,david-ragonese,David Ragonese,David Ragonese,R,,R,17774,,,klarner_slers
+2013-NJ-state_house-5,general,george-wagoner,George Wagoner,George Wagoner,R,,R,17037,,,klarner_slers
+2013-NJ-state_house-6,general,lou-greenwald,Lou Greenwald,Louis D. Greenwald,D,,D,33232,1,1,klarner_slers
+2013-NJ-state_house-6,general,pamela-lampitt,Pamela Lampitt,Pamela R. Lampitt,D,,D,31366,1,1,klarner_slers
+2013-NJ-state_house-6,general,chris-leone-zwillinger,Chris Leone-Zwillinger,Chris Leone-Zwillinger,R,,R,22147,,,klarner_slers
+2013-NJ-state_house-6,general,george-fisher,George Fisher,George R. Fisher,R,,R,21399,,,klarner_slers
+2013-NJ-state_house-7,general,herb-conaway,Herb Conaway,Herb Conaway,D,,D,34978,1,1,klarner_slers
+2013-NJ-state_house-7,general,troy-singleton,Troy Singleton,Troy Singleton,D,,D,34772,1,1,klarner_slers
+2013-NJ-state_house-7,general,anthony-ogozalek,Anthony Ogozalek,Anthony Ogozalek,R,,R,27991,,,klarner_slers
+2013-NJ-state_house-7,general,jeff-banasz,Jeff Banasz,Jeff Banasz,R,,R,27233,,,klarner_slers
+2013-NJ-state_house-8,general,chris-brown-nj,Chris Brown,Chris Brown,R,,R,34293,1,1,klarner_slers
+2013-NJ-state_house-8,general,maria-rodriguez-gregg,Maria Rodriguez-Gregg,Maria Rodriguez-Gregg,R,,R,32360,,1,klarner_slers
+2013-NJ-state_house-8,general,robert-mcgowan,Robert McGowan,Robert L. McGowan,D,,D,22461,,,klarner_slers
+2013-NJ-state_house-8,general,ava-markey,Ava Markey,Ava Markey,D,,D,21665,,,klarner_slers
+2013-NJ-state_house-9,general,brian-rumpf,Brian Rumpf,Brian E. Rumpf,R,,R,45690,1,1,klarner_slers
+2013-NJ-state_house-9,general,dianne-gove,Dianne Gove,Dianne C. Gove,R,,R,43695,1,1,klarner_slers
+2013-NJ-state_house-9,general,christopher-mcmanus,Christopher McManus,Christopher J. McManus,D,,D,20354,,,klarner_slers
+2013-NJ-state_house-9,general,peter-ferwerda,Peter Ferwerda,Peter Ferwerda III,D,,D,18872,,,klarner_slers
+2013-NJ-state_senate-1,general,jeff-van-drew,Jeff Van Drew,Jeff van Drew,D,,D,34624,1,1,klarner_slers
+2013-NJ-state_senate-1,general,susan-adelizzischmidt,Susan Adelizzischmidt,Susan Adelizzischmidt,R,,R,22835,,,klarner_slers
+2013-NJ-state_senate-10,general,jim-holzapfel,Jim Holzapfel,Jim Holzapfel,R,,R,45565,1,1,klarner_slers
+2013-NJ-state_senate-10,general,john-bendel,John Bendel,John Bendel,D,,D,19807,,,klarner_slers
+2013-NJ-state_senate-11,general,jennifer-beck,Jennifer Beck,Jennifer Beck,R,,R,30531,1,1,klarner_slers
+2013-NJ-state_senate-11,general,michael-brantley,Michael Brantley,Michael Brantley,D,,D,19735,,,klarner_slers
+2013-NJ-state_senate-12,general,samuel-thompson,Samuel Thompson,Samuel D. Thompson,R,,R,32911,1,1,klarner_slers
+2013-NJ-state_senate-12,general,raymond-dothard,Raymond Dothard,Raymond D. Dothard,D,,D,17440,,,klarner_slers
+2013-NJ-state_senate-13,general,joe-kyrillos,Joe Kyrillos,Joe Kyrillos Jr.,R,,R,40762,1,1,klarner_slers
+2013-NJ-state_senate-13,general,joseph-marques,Joseph Marques,Joseph Marques,D,,D,18289,,,klarner_slers
+2013-NJ-state_senate-14,general,linda-greenstein,Linda Greenstein,Linda R. Greenstein,D,,D,31387,1,1,klarner_slers
+2013-NJ-state_senate-14,general,peter-inverso,Peter Inverso,Peter A. Inverso,R,,R,29903,,,klarner_slers
+2013-NJ-state_senate-15,general,shirley-turner,Shirley Turner,Shirley K. Turner,D,,D,30250,1,1,klarner_slers
+2013-NJ-state_senate-15,general,don-cox,Don Cox,Don Cox,R,,R,17507,,,klarner_slers
+2013-NJ-state_senate-16,general,christopher-bateman,Christopher Bateman,Christopher Bateman,R,,R,34865,1,1,klarner_slers
+2013-NJ-state_senate-16,general,christian-mastondrea,Christian Mastondrea,Christian R. Mastondrea,D,,D,22990,,,klarner_slers
+2013-NJ-state_senate-17,general,bob-smith-nj,Bob Smith,Bob Smith,D,,D,22920,1,1,klarner_slers
+2013-NJ-state_senate-17,general,brian-levine,Brian Levine,Brian D. Levine,R,,R,15403,,,klarner_slers
+2013-NJ-state_senate-18,general,peter-barnes,Peter Barnes,Peter Barnes,D,,D,25063,,1,klarner_slers
+2013-NJ-state_senate-18,general,david-stahl,David Stahl,David Stahl,R,,R,23184,,,klarner_slers
+2013-NJ-state_senate-19,general,joe-vitale,Joe Vitale,Joseph F. Vitale,D,,D,24126,1,1,klarner_slers
+2013-NJ-state_senate-19,general,robert-luban,Robert Luban,Robert Luban,R,,R,14439,,,klarner_slers
+2013-NJ-state_senate-2,general,jim-whelan,Jim Whelan,Jim Whelan,D,,D,29333,1,1,klarner_slers
+2013-NJ-state_senate-2,general,frank-balles,Frank Balles,Frank X. Balles,R,,R,24006,,,klarner_slers
+2013-NJ-state_senate-20,general,raymond-lesniak,Raymond Lesniak,Raymond J. Lesniak,D,,D,21251,1,1,klarner_slers
+2013-NJ-state_senate-21,general,thomas-kean,Thomas Kean,Thomas H. Kean Jr.,R,,R,42423,1,1,klarner_slers
+2013-NJ-state_senate-21,general,michael-komondy,Michael Komondy,Michael Komondy,D,,D,18517,,,klarner_slers
+2013-NJ-state_senate-22,general,nick-scutari,Nick Scutari,Nicholas P. Scutari,D,,D,24899,1,1,klarner_slers
+2013-NJ-state_senate-22,general,robert-sherr,Robert Sherr,Robert Sherr,R,,R,16933,,,klarner_slers
+2013-NJ-state_senate-23,general,michael-doherty,Michael Doherty,Michael J. Doherty,R,,R,37477,1,1,klarner_slers
+2013-NJ-state_senate-23,general,gerard-bowers,Gerard Bowers,Gerard R. Bowers,D,,D,17311,,,klarner_slers
+2013-NJ-state_senate-24,general,steven-oroho,Steven Oroho,Steven V. Oroho,R,,R,38819,1,1,klarner_slers
+2013-NJ-state_senate-24,general,richard-tomko,Richard Tomko,Richard D. Tomko,D,,D,16292,,,klarner_slers
+2013-NJ-state_senate-25,general,anthony-bucco,Anthony Bucco,Anthony Bucco,R,,R,36517,1,1,klarner_slers
+2013-NJ-state_senate-25,general,maureen-castriotta,Maureen Castriotta,Maureen Castriotta,O,,O,5577,,,klarner_slers
+2013-NJ-state_senate-26,general,joe-pennacchio,Joe Pennacchio,Joe Pennacchio,R,,R,35772,1,1,klarner_slers
+2013-NJ-state_senate-26,general,avery-hart,Avery Hart,Avery Ann Hart,D,,D,19250,,,klarner_slers
+2013-NJ-state_senate-27,general,richard-codey,Richard Codey,Richard J. Codey,D,,D,34291,1,1,klarner_slers
+2013-NJ-state_senate-27,general,lee-holtzman,Lee Holtzman,Lee S. Holtzman,R,,R,23581,,,klarner_slers
+2013-NJ-state_senate-28,general,ronald-rice,Ronald Rice,Ronald L. Rice,D,,D,27265,1,1,klarner_slers
+2013-NJ-state_senate-28,general,frank-contella,Frank Contella,Frank Contella,R,,R,8744,,,klarner_slers
+2013-NJ-state_senate-29,general,teresa-ruiz-nj,Teresa Ruiz,M. Teresa Ruiz,D,,D,16078,1,1,klarner_slers
+2013-NJ-state_senate-29,general,raafat-barsoom,Raafat Barsoom,Raafat Barsoom,R,,R,3636,,,klarner_slers
+2013-NJ-state_senate-3,general,steve-sweeney-nj,Steve Sweeney,Stephen M. Sweeney,D,,D,31045,1,1,klarner_slers
+2013-NJ-state_senate-3,general,niki-trunk,Niki Trunk,Niki A. Trunk,R,,R,25599,,,klarner_slers
+2013-NJ-state_senate-30,general,bob-singer,Bob Singer,Robert W. Singer,R,,R,36563,1,1,klarner_slers
+2013-NJ-state_senate-30,general,william-field,William Field,William H. Field,D,,D,15535,,,klarner_slers
+2013-NJ-state_senate-31,general,sandra-cunningham,Sandra Cunningham,Sandra Bolden Cunningham,D,,D,18822,1,1,klarner_slers
+2013-NJ-state_senate-31,general,maria-karczewski,Maria Karczewski,Maria Karczewski,R,,R,6932,,,klarner_slers
+2013-NJ-state_senate-32,general,nicholas-sacco,Nicholas Sacco,Nicholas J. Sacco,D,,D,20098,1,1,klarner_slers
+2013-NJ-state_senate-32,general,paul-castelli,Paul Castelli,Paul Castelli,R,,R,8542,,,klarner_slers
+2013-NJ-state_senate-33,general,brian-stack,Brian Stack,Brian P. Stack,D,,D,26980,1,1,klarner_slers
+2013-NJ-state_senate-33,general,james-sanford,James Sanford,James Sanford,R,,R,6460,,,klarner_slers
+2013-NJ-state_senate-34,general,nia-gill,Nia Gill,Nia H. Gill,D,,D,27132,1,1,klarner_slers
+2013-NJ-state_senate-34,general,joseph-cupoli,Joseph Cupoli,Joseph S. Cupoli,R,,R,9972,,,klarner_slers
+2013-NJ-state_senate-35,general,nellie-pou,Nellie Pou,Nellie Pou,D,,D,22154,1,1,klarner_slers
+2013-NJ-state_senate-35,general,lynda-gallashaw,Lynda Gallashaw,Lynda Gallashaw,R,,R,7737,,,klarner_slers
+2013-NJ-state_senate-36,general,paul-sarlo,Paul Sarlo,Paul A. Sarlo,D,,D,22677,1,1,klarner_slers
+2013-NJ-state_senate-36,general,brian-fitzhenry,Brian Fitzhenry,Brian A. Fitzhenry,R,,R,15293,,,klarner_slers
+2013-NJ-state_senate-37,general,loretta-weinberg,Loretta Weinberg,Loretta Weinberg,D,,D,28321,1,1,klarner_slers
+2013-NJ-state_senate-37,general,paul-duggan,Paul Duggan,Paul A. Duggan,R,,R,13038,,,klarner_slers
+2013-NJ-state_senate-38,general,bob-gordon,Bob Gordon,Bob Gordon,D,,D,27779,1,1,klarner_slers
+2013-NJ-state_senate-38,general,fernando-alonso,Fernando Alonso,Fernando A. Alonso,R,,R,25767,,,klarner_slers
+2013-NJ-state_senate-39,general,gerald-cardinale,Gerald Cardinale,Gerald Cardinale,R,,R,37836,1,1,klarner_slers
+2013-NJ-state_senate-39,general,jane-bidwell,Jane Bidwell,Jane Bidwell,D,,D,21616,,,klarner_slers
+2013-NJ-state_senate-4,general,fred-madden,Fred Madden,Fred H. Madden,D,,D,29439,1,1,klarner_slers
+2013-NJ-state_senate-4,general,giancarlo-dorazio,Giancarlo Dorazio,Giancarlo Dorazio,R,,R,21376,,,klarner_slers
+2013-NJ-state_senate-40,general,kevin-otoole,Kevin Otoole,Kevin J. Otoole,R,,R,37565,1,1,klarner_slers
+2013-NJ-state_senate-40,general,william-meredith-ashley,William Meredith Ashley,William Meredith Ashley,D,,D,19401,,,klarner_slers
+2013-NJ-state_senate-5,general,donald-norcross,Donald Norcross,Donald W. Norcross,D,,D,25383,1,1,klarner_slers
+2013-NJ-state_senate-5,general,keith-walker,Keith Walker,Keith Walker,R,,R,18448,,,klarner_slers
+2013-NJ-state_senate-6,general,jim-beach,Jim Beach,James Beach,D,,D,34847,1,1,klarner_slers
+2013-NJ-state_senate-6,general,sudhir-deshmukh,Sudhir Deshmukh,Sudhir Deshmukh,R,,R,20080,,,klarner_slers
+2013-NJ-state_senate-7,general,diane-allen,Diane Allen,Diane Allen,R,,R,38350,1,1,klarner_slers
+2013-NJ-state_senate-7,general,gary-catrambone,Gary Catrambone,Gary Catrambone,D,,D,25106,,,klarner_slers
+2013-NJ-state_senate-8,general,dawn-marie-addiego,Dawn Marie Addiego,Dawn Marie Addiego,R,,R,35894,1,1,klarner_slers
+2013-NJ-state_senate-8,general,javier-vasquez,Javier Vasquez,Javier Vasquez,D,,D,20633,,,klarner_slers
+2013-NJ-state_senate-9,general,christopher-connors,Christopher Connors,Christopher J. Connors,R,,R,46949,1,1,klarner_slers
+2013-NJ-state_senate-9,general,anthony-mazzella,Anthony Mazzella,Anthony Mazzella,D,,D,19365,,,klarner_slers
+2013-NY-state_house-2-special,general,tony-palumbo,Tony Palumbo,Anthony Palumbo,R,,R,15460,,1,ballotpedia
+2013-NY-state_house-2-special,general,john-mcmanmon,John McManmon,John McManmon,D,,D,11576,,,ballotpedia
+2013-NY-state_house-53-special,general,maritza-davila,Maritza Davila,Maritza Davila,D,,D,9000,,1,ballotpedia
+2013-NY-state_house-53-special,general,jason-otano,Jason Otano,Jason A. Otano,O,Working Families,O,1486,,,ballotpedia
+2013-NY-state_house-86-special,general,victor-pichardo,Victor Pichardo,Victor Pichardo,D,,D,7174,,1,ballotpedia
+2013-NY-state_house-86-special,general,rene-santos,Rene Santos,Rene Santos,R,,R,243,,,ballotpedia
+2013-NY-state_house-86-special,general,jose-marte-ny,Jose Marte,Jose Marte,O,Libertarian,O,103,,,ballotpedia
+2013-PA-state_house-42-special,general,daniel-miller-pa,Daniel Miller,Dan Miller,D,,D,5635,,1,ballotpedia
+2013-PA-state_house-42-special,general,dan-remely,Dan Remely,Dan Remely,R,,R,3699,,,ballotpedia
+2013-PA-state_house-42-special,general,george-brown-pa,George Brown,George Brown,O,Libertarian,O,539,,,ballotpedia
+2013-PA-state_house-95-special,general,kevin-schreiber,Kevin Schreiber,Kevin Schreiber,D,,D,3460,,1,ballotpedia
+2013-PA-state_house-95-special,general,bryan-tate,Bryan Tate,Bryan Tate,R,,R,2520,,,ballotpedia
+2013-PA-state_house-95-special,general,bill-swartz,Bill Swartz,Bill Swartz,O,Green,O,521,,,ballotpedia
+2013-SC-house-1-special,general,mark-sanford,Mark Sanford,Mark Sanford,R,Republican,R,77600,,1,wikipedia
+2013-SC-house-1-special,general,elizabeth-colbert-busch,Elizabeth Colbert Busch,Elizabeth Colbert Busch,D,Democratic,D,64961,,,wikipedia
+2013-SC-house-1-special,general,eugene-platt,Eugene Platt,Eugene Platt,O,Green,O,690,,,wikipedia
+2013-SC-house-1-special,general,,Other candidates,,O,,O,384,,,wikipedia
+2013-SC-state_house-17-special,general,mike-burns,Mike Burns,Mike Burns,R,,R,805,,1,ballotpedia
+2013-SC-state_house-93-special,general,russell-ott,Russell Ott,Russell L. Ott,D,,D,1859,,1,ballotpedia
+2013-SC-state_house-93-special,general,charles-stoudemire,Charles Stoudemire,Charles H. Stoudemire Jr.,R,,R,944,,,ballotpedia
+2013-SC-state_senate-42-special,general,marlon-kimpson,Marlon Kimpson,Marlon Kimpson,D,,D,6255,,1,ballotpedia
+2013-SC-state_senate-42-special,general,billy-shuman,Billy Shuman,Billy Shuman,R,,R,1496,,,ballotpedia
+2013-SC-state_senate-42-special,general,alex-thornton,Alex Thornton,Alex Thornton,O,Libertarian,O,98,,,ballotpedia
+2013-SC-state_senate-42-special,general,rodney-travis,Rodney Travis,Rodney Travis,O,Libertarian,O,5,,,ballotpedia
+2013-TN-state_house-91-special,general,raumesh-akbari,Raumesh Akbari,Raumesh Akbari,D,,D,,,1,ballotpedia
+2013-TX-state_house-50-special,runoff,celia-israel,Celia Israel,Celia Israel,D,,D,6275,,1,ballotpedia
+2013-TX-state_house-50-special,runoff,mike-vandewalle,Mike Vandewalle,Mike VanDeWalle,R,,R,4245,,,ballotpedia
+2013-TX-state_senate-6-special,runoff,sylvia-garcia,Sylvia Garcia,Sylvia Garcia,D,,D,9595,,1,ballotpedia
+2013-TX-state_senate-6-special,runoff,carol-alvarado,Carol Alvarado,Carol Alvarado,D,,O,8546,,,ballotpedia
+2013-VA-attorney_general,general,mark-herring,Mark Herring,Mark Herring,D,,D,1103777,,1,wikipedia
+2013-VA-attorney_general,general,mark-obenshain,Mark Obenshain,Mark Obenshain,R,,R,1103612,,,wikipedia
+2013-VA-attorney_general,general,,Other candidates,,O,,O,4892,,,wikipedia
+2013-VA-governor,general,terry-mcauliffe,Terry McAuliffe,Terry McAuliffe,D,,D,1069789,,1,site_files_2026-12
+2013-VA-governor,general,ken-cuccinelli,Ken Cuccinelli,Ken Cuccinelli,R,,R,1013354,,,site_files_2026-12
+2013-VA-governor,general,,Other candidates,,O,,O,157928,,,site_files_2026-12
+2013-VA-lieutenant_governor,general,ralph-northam,Ralph Northam,Ralph Northam,D,,D,1213155,,1,wikipedia
+2013-VA-lieutenant_governor,general,e-w-jackson,E. W. Jackson,E. W. Jackson,R,,R,980257,,,wikipedia
+2013-VA-lieutenant_governor,general,,Other candidates,,O,,O,7517,,,wikipedia
+2013-VA-state_house-1,general,terry-kilgore,Terry Kilgore,Terry G. Kilgore,R,,R,14330,1,1,klarner_slers
+2013-VA-state_house-10,general,randy-minchew,Randy Minchew,J. Randy Minchew,R,,R,12950,1,1,klarner_slers
+2013-VA-state_house-10,general,monte-johnson,Monte Johnson,Monte A. Johnson,D,,D,9723,,,klarner_slers
+2013-VA-state_house-100,general,lynwood-lewis,Lynwood Lewis,Lynwood W. Lewis Jr.,D,,D,13100,1,1,klarner_slers
+2013-VA-state_house-100,general,john-smith-va,John Smith,John W. Smith Jr.,O,,O,5310,,,klarner_slers
+2013-VA-state_house-11,general,onzlee-ware,Onzlee Ware,Onzlee Ware,D,,D,13529,1,1,klarner_slers
+2013-VA-state_house-12,general,joseph-yost,Joseph Yost,Joseph R. Yost,R,,R,9541,1,1,klarner_slers
+2013-VA-state_house-12,general,james-harder,James Harder,James D. Harder,D,,D,8650,,,klarner_slers
+2013-VA-state_house-13,general,robert-marshall-va,Robert Marshall,Robert G. Marshall,R,,R,8946,1,1,klarner_slers
+2013-VA-state_house-13,general,atif-qarni,Atif Qarni,Atif M. Qarni,D,,D,8448,,,klarner_slers
+2013-VA-state_house-14,general,danny-marshall,Danny Marshall,Danny Marshall III,R,,R,12336,1,1,klarner_slers
+2013-VA-state_house-14,general,gary-miller-va,Gary Miller,Gary P. Miller,D,,D,7988,,,klarner_slers
+2013-VA-state_house-15,general,todd-gilbert,Todd Gilbert,C. Todd Gilbert,R,,R,17376,1,1,klarner_slers
+2013-VA-state_house-16,general,les-adams,Les Adams,Les R. Adams,R,,R,13292,,1,klarner_slers
+2013-VA-state_house-16,general,elizabeth-jones,Elizabeth Jones,Elizabeth Jones,D,,D,7740,,,klarner_slers
+2013-VA-state_house-17,general,chris-head,Chris Head,Christopher T. Head,R,,R,15222,1,1,klarner_slers
+2013-VA-state_house-17,general,freeda-cathcart,Freeda Cathcart,Freeda L. Cathcart,D,,D,9262,,,klarner_slers
+2013-VA-state_house-18,general,mike-webert,Mike Webert,Michael J. Webert,R,,R,15549,1,1,klarner_slers
+2013-VA-state_house-18,general,colin-harris,Colin Harris,Colin S. Harris,D,,D,8979,,,klarner_slers
+2013-VA-state_house-19,general,terry-austin,Terry Austin,Terry L. Austin,R,,R,16156,,1,klarner_slers
+2013-VA-state_house-19,general,lewis-medlin,Lewis Medlin,Lewis B. Medlin Jr.,D,,D,6849,,,klarner_slers
+2013-VA-state_house-2,general,michael-futrell,Michael Futrell,Michael T. Futrell,D,,D,8189,,1,klarner_slers
+2013-VA-state_house-2,general,mark-dudenhefer,Mark Dudenhefer,L. Mark Dudenhefer,R,,R,7966,1,,klarner_slers
+2013-VA-state_house-20,general,richard-bell,Richard Bell,Richard P. Bell,R,,R,16712,1,1,klarner_slers
+2013-VA-state_house-21,general,ron-villanueva,Ron Villanueva,Ron A. Villanueva,R,,R,10642,1,1,klarner_slers
+2013-VA-state_house-21,general,susan-bates-hippen,Susan Bates Hippen,Susan Bates Hippen,D,,D,8895,,,klarner_slers
+2013-VA-state_house-22,general,kathy-byron,Kathy Byron,Kathy J. Byron,R,,R,15025,1,1,klarner_slers
+2013-VA-state_house-22,general,katie-webbcyphert,Katie Webbcyphert,Katie Webbcyphert,D,,D,7612,,,klarner_slers
+2013-VA-state_house-23,general,scott-garrett-va,Scott Garrett,T. Scott Garrett,R,,R,17080,1,1,klarner_slers
+2013-VA-state_house-23,general,jonathan-parrish,Jonathan Parrish,Jonathan D. Parrish,O,,O,5058,,,klarner_slers
+2013-VA-state_house-24,general,ben-cline,Ben Cline,Ben L. Cline,R,,R,15950,1,1,klarner_slers
+2013-VA-state_house-25,general,steven-landes,Steven Landes,R. Steven Landes,R,,R,19898,1,1,klarner_slers
+2013-VA-state_house-26,general,tony-o-wilt,Tony O. Wilt,Tony O. Wilt,R,,R,12452,1,1,klarner_slers
+2013-VA-state_house-27,general,roxann-robinson,Roxann Robinson,Roxann L. Robinson,R,,R,17612,1,1,klarner_slers
+2013-VA-state_house-28,general,william-howell,William Howell,William J. Howell,R,,R,14998,1,1,klarner_slers
+2013-VA-state_house-29,general,mark-berg,Mark Berg,Mark J. Berg,R,,R,12722,,1,klarner_slers
+2013-VA-state_house-29,general,larry-lamar-yates,Larry Lamar Yates,Larry Lamar Yates,O,,O,6699,,,klarner_slers
+2013-VA-state_house-3,general,james-morefield,James Morefield,James W. Morefield,R,,R,12291,1,1,klarner_slers
+2013-VA-state_house-3,general,james-oquinn,James Oquinn,James Oquinn,D,,D,5188,,,klarner_slers
+2013-VA-state_house-30,general,edward-scott,Edward Scott,Edward T. Scott,R,,R,14061,1,1,klarner_slers
+2013-VA-state_house-30,general,traci-dippert,Traci Dippert,Traci L. Dippert,D,,D,8112,,,klarner_slers
+2013-VA-state_house-31,general,scott-lingamfelter,Scott Lingamfelter,L. Scott Lingamfelter,R,,R,11508,1,1,klarner_slers
+2013-VA-state_house-31,general,jeremy-mcpike,Jeremy McPike,Jeremy S. McPike,D,,D,11280,,,klarner_slers
+2013-VA-state_house-32,general,thomas-greason,Thomas Greason,Thomas A. Greason,R,,R,11735,1,1,klarner_slers
+2013-VA-state_house-32,general,elizabeth-miller-va,Elizabeth Miller,Elizabeth Amy Miller,D,,D,11084,,,klarner_slers
+2013-VA-state_house-33,general,dave-larock,Dave Larock,Dave A. Larock,R,,R,13827,,1,klarner_slers
+2013-VA-state_house-33,general,mary-costello-daniel,Mary Costello Daniel,Mary L. Costello Daniel,D,,D,11048,,,klarner_slers
+2013-VA-state_house-34,general,barbara-comstock,Barbara Comstock,Barbara J. Comstock,R,,R,14962,1,1,klarner_slers
+2013-VA-state_house-34,general,kathleen-murphy,Kathleen Murphy,Kathleen J. Murphy,D,,D,14540,,,klarner_slers
+2013-VA-state_house-35,general,mark-keam,Mark Keam,Mark L. Keam,D,,D,14632,1,1,klarner_slers
+2013-VA-state_house-35,general,leiann-luse,Leiann Luse,Leiann L. Luse,R,,R,7961,,,klarner_slers
+2013-VA-state_house-36,general,kenneth-plum,Kenneth Plum,Kenneth R. Plum,D,,D,18426,1,1,klarner_slers
+2013-VA-state_house-37,general,david-bulova,David Bulova,David L. Bulova,D,,D,11526,1,1,klarner_slers
+2013-VA-state_house-37,general,patrice-winter,Patrice Winter,Patrice M. Winter,R,,R,7353,,,klarner_slers
+2013-VA-state_house-38,general,kaye-kory,Kaye Kory,L. Kaye Kory,D,,D,12534,1,1,klarner_slers
+2013-VA-state_house-38,general,james-leslie-va,James Leslie,James L. Leslie,O,,O,4087,,,klarner_slers
+2013-VA-state_house-39,general,vivian-watts,Vivian Watts,Vivian E. Watts,D,,D,17380,1,1,klarner_slers
+2013-VA-state_house-4,general,benton-chafin,Benton Chafin,A. Benton Chafin Jr.,R,,R,13959,,1,klarner_slers
+2013-VA-state_house-40,general,timothy-hugo,Timothy Hugo,Timothy D. Hugo,R,,R,14887,1,1,klarner_slers
+2013-VA-state_house-40,general,jerry-foltz,Jerry Foltz,Jerry L. Foltz,D,,D,9903,,,klarner_slers
+2013-VA-state_house-41,general,eileen-filler-corn,Eileen Filler-Corn,Eileen Filler-Corn,D,,D,15030,1,1,klarner_slers
+2013-VA-state_house-41,general,fredy-burgos,Fredy Burgos,Fredy A. Burgos,R,,R,10392,,,klarner_slers
+2013-VA-state_house-42,general,david-albo,David Albo,David B. Albo,R,,R,15303,1,1,klarner_slers
+2013-VA-state_house-42,general,ed-deitsch,Ed Deitsch,Ed R. Deitsch,D,,D,10247,,,klarner_slers
+2013-VA-state_house-43,general,mark-sickles,Mark Sickles,Mark D. Sickles,D,,D,14799,1,1,klarner_slers
+2013-VA-state_house-43,general,gail-parker,Gail Parker,G. Gail Parker,O,,O,5090,,,klarner_slers
+2013-VA-state_house-44,general,scott-surovell,Scott Surovell,Scott A. Surovell,D,,D,13438,1,1,klarner_slers
+2013-VA-state_house-44,general,joseph-glean,Joseph Glean,Joseph A. Glean,O,,O,5321,,,klarner_slers
+2013-VA-state_house-45,general,rob-krupicka,Rob Krupicka,K. Rob Krupicka,D,,D,21197,,1,klarner_slers
+2013-VA-state_house-45,general,jeffrey-engle,Jeffrey Engle,Jeffrey J. Engle,O,,O,7252,,,klarner_slers
+2013-VA-state_house-46,general,charniele-herring,Charniele Herring,Charniele L. Herring,D,,D,15066,1,1,klarner_slers
+2013-VA-state_house-47,general,patrick-hope,Patrick Hope,Patrick A. Hope,D,,D,20308,1,1,klarner_slers
+2013-VA-state_house-47,general,laura-delhomme,Laura Delhomme,Laura R. Delhomme,O,,O,6077,,,klarner_slers
+2013-VA-state_house-48,general,robert-brink,Robert Brink,Robert H. Brink,D,,D,22110,1,1,klarner_slers
+2013-VA-state_house-49,general,alfonso-lopez,Alfonso Lopez,Alfonso H. Lopez,D,,D,13087,1,1,klarner_slers
+2013-VA-state_house-49,general,terry-modglin,Terry Modglin,Terrence W. Modglin,O,,O,3505,,,klarner_slers
+2013-VA-state_house-5,general,israel-o-quinn,Israel O'Quinn,Israel Oquinn,R,,R,16771,1,1,klarner_slers
+2013-VA-state_house-50,general,jackson-hunter-miller,Jackson Hunter Miller,Jackson Hunter Miller,R,,R,9498,1,1,klarner_slers
+2013-VA-state_house-50,general,richard-cabellos,Richard Cabellos,Richard A. Cabellos,D,,D,7769,,,klarner_slers
+2013-VA-state_house-51,general,richard-anderson,Richard Anderson,Richard L. Anderson,R,,R,13059,1,1,klarner_slers
+2013-VA-state_house-51,general,reed-heddleston,Reed Heddleston,R. Reed Heddleston,D,,D,11220,,,klarner_slers
+2013-VA-state_house-52,general,luke-torian,Luke Torian,Luke E. Torian,D,,D,10890,1,1,klarner_slers
+2013-VA-state_house-53,general,marcus-simon,Marcus Simon,Marcus B. Simon,D,,D,13726,,1,klarner_slers
+2013-VA-state_house-53,general,brad-tidwell,Brad Tidwell,W. Brad Tidwell,R,,R,5965,,,klarner_slers
+2013-VA-state_house-54,general,bobby-orrock,Bobby Orrock,Robert D. Orrock,R,,R,15649,1,1,klarner_slers
+2013-VA-state_house-55,general,h-f-fowler,H. F. Fowler,H. F. Fowler Jr.,R,,R,15334,,1,klarner_slers
+2013-VA-state_house-55,general,toni-radler,Toni Radler,Toni L. Radler,D,,D,10123,,,klarner_slers
+2013-VA-state_house-55,general,christopher-sullivan,Christopher Sullivan,Christopher G. Sullivan,O,,O,1500,,,klarner_slers
+2013-VA-state_house-56,general,peter-farrell,Peter Farrell,Peter F. Farrell,R,,R,20710,1,1,klarner_slers
+2013-VA-state_house-57,general,david-toscano,David Toscano,David J. Toscano,D,,D,19168,1,1,klarner_slers
+2013-VA-state_house-58,general,robert-bell-va,Robert Bell,Robert B. Bell III,R,,R,20191,1,1,klarner_slers
+2013-VA-state_house-59,general,matthew-fariss,Matthew Fariss,C. Matt Fariss,R,,R,16953,1,1,klarner_slers
+2013-VA-state_house-6,general,jeffrey-campbell,Jeffrey Campbell,Jeffrey L. Campbell,R,,R,11576,,1,klarner_slers
+2013-VA-state_house-6,general,jonathan-lee-mcgrady,Jonathan Lee McGrady,Jonathan Lee McGrady,D,,D,7425,,,klarner_slers
+2013-VA-state_house-6,general,barbara-hall,Barbara Hall,Barbara T. Hall,O,,O,1288,,,klarner_slers
+2013-VA-state_house-60,general,james-edmunds,James Edmunds,James E. Edmunds II,R,,R,12806,1,1,klarner_slers
+2013-VA-state_house-60,general,jasper-hendricks,Jasper Hendricks,Jasper L. Hendricks III,D,,D,7105,,,klarner_slers
+2013-VA-state_house-61,general,tommy-wright-va,Tommy Wright,Thomas C. Wright Jr.,R,,R,16272,1,1,klarner_slers
+2013-VA-state_house-62,general,riley-edward-ingram,Riley Edward Ingram,Riley Edward Ingram,R,,R,15148,1,1,klarner_slers
+2013-VA-state_house-63,general,rosalyn-dance,Rosalyn Dance,Rosalyn R. Dance,D,,D,15962,1,1,klarner_slers
+2013-VA-state_house-64,general,rick-morris,Rick Morris,Rick L. Morris,R,,R,20188,1,1,klarner_slers
+2013-VA-state_house-65,general,lee-ware,Lee Ware,R. Lee Ware Jr.,R,,R,19839,1,1,klarner_slers
+2013-VA-state_house-65,general,william-quarles,William Quarles,William E. Quarles Jr.,D,,D,9431,,,klarner_slers
+2013-VA-state_house-66,general,kirkland-cox,Kirkland Cox,M. Kirkland Cox,R,,R,20224,1,1,klarner_slers
+2013-VA-state_house-67,general,james-lemunyon,James Lemunyon,James M. Lemunyon,R,,R,12787,1,1,klarner_slers
+2013-VA-state_house-67,general,hung-nguyen,Hung Nguyen,Hung Q. Nguyen,D,,D,10642,,,klarner_slers
+2013-VA-state_house-68,general,g-m-loupassi,G. M. Loupassi,G. M. Loupassi,R,,R,20634,1,1,klarner_slers
+2013-VA-state_house-68,general,bill-grogan,Bill Grogan,William K. Grogan,O,,O,12108,,,klarner_slers
+2013-VA-state_house-69,general,betsy-carr,Betsy Carr,Betsy B. Carr,D,,D,16992,1,1,klarner_slers
+2013-VA-state_house-69,general,r-s-barnett,R. S. Barnett,R. S. Barnett,O,,O,2458,,,klarner_slers
+2013-VA-state_house-7,general,larry-rush,Larry Rush,Larry N. Rush,R,,R,13238,1,1,klarner_slers
+2013-VA-state_house-7,general,michael-abraham,Michael Abraham,Michael S. Abraham,D,,D,7109,,,klarner_slers
+2013-VA-state_house-70,general,delores-mcquinn,Delores McQuinn,Delores L. McQuinn,D,,D,18422,1,1,klarner_slers
+2013-VA-state_house-71,general,jennifer-mcclellan,Jennifer McClellan,Jennifer L. McClellan,D,,D,18219,1,1,klarner_slers
+2013-VA-state_house-71,general,matthew-fitch,Matthew Fitch,Matthew W. Fitch,R,,R,2468,,,klarner_slers
+2013-VA-state_house-72,general,jimmie-massie,Jimmie Massie,Jimmie P. Massie III,R,,R,20784,1,1,klarner_slers
+2013-VA-state_house-73,general,john-obannon,John Obannon,John M. Obannon III,R,,R,19405,1,1,klarner_slers
+2013-VA-state_house-74,general,joseph-morrissey,Joseph Morrissey,Joseph D. Morrissey,D,,D,21440,1,1,klarner_slers
+2013-VA-state_house-75,general,roslyn-tyler,Roslyn Tyler,Roslyn C. Tyler,D,,D,12443,1,1,klarner_slers
+2013-VA-state_house-75,general,alvin-peschke,Alvin Peschke,Alvin L. Peschke,R,,R,7472,,,klarner_slers
+2013-VA-state_house-76,general,chris-jones-va,Chris Jones,S. Chris Jones,R,,R,20922,1,1,klarner_slers
+2013-VA-state_house-77,general,lionell-spruill,Lionell Spruill,Lionell Spruill Sr.,D,,D,15920,1,1,klarner_slers
+2013-VA-state_house-78,general,j-a-leftwich,J. A. Leftwich,J. A. Leftwich Jr.,R,,R,13770,,1,klarner_slers
+2013-VA-state_house-78,general,linda-bryant,Linda Bryant,Linda L. Bryant,D,,D,9430,,,klarner_slers
+2013-VA-state_house-79,general,johnny-joannou,Johnny Joannou,Johnny S. Joannou,D,,D,11445,1,1,klarner_slers
+2013-VA-state_house-8,general,gregory-habeeb,Gregory Habeeb,Gregory D. Habeeb,R,,R,20058,1,1,klarner_slers
+2013-VA-state_house-80,general,matthew-james,Matthew James,Matthew James,D,,D,17293,1,1,klarner_slers
+2013-VA-state_house-81,general,barry-knight,Barry Knight,Barry D. Knight,R,,R,14064,1,1,klarner_slers
+2013-VA-state_house-82,general,bill-desteph,Bill DeSteph,Bill R. Desteph Jr.,R,,R,13995,,1,klarner_slers
+2013-VA-state_house-82,general,william-fleming,William Fleming,William W. Fleming,D,,D,9372,,,klarner_slers
+2013-VA-state_house-83,general,chris-stolle,Chris Stolle,Chris P. Stolle,R,,R,15426,1,1,klarner_slers
+2013-VA-state_house-84,general,glenn-davis,Glenn Davis,Glenn R. Davis Jr.,R,,R,10101,,1,klarner_slers
+2013-VA-state_house-84,general,brent-mckenzie,Brent McKenzie,Brent N. McKenzie,D,,D,7476,,,klarner_slers
+2013-VA-state_house-85,general,scott-taylor,Scott Taylor,Scott W. Taylor,R,,R,11041,,1,klarner_slers
+2013-VA-state_house-85,general,william-dale,William Dale,William J. Dale,D,,D,8528,,,klarner_slers
+2013-VA-state_house-86,general,thomas-davis-rust,Thomas Davis Rust,Thomas Davis Rust,R,,R,10389,1,1,klarner_slers
+2013-VA-state_house-86,general,jennifer-boysko,Jennifer Boysko,Jennifer B. Boysko,D,,D,10335,,,klarner_slers
+2013-VA-state_house-87,general,david-ramadan,David Ramadan,David I. Ramadan,R,,R,10274,1,1,klarner_slers
+2013-VA-state_house-87,general,john-bell-va,John Bell,John J. Bell,D,,D,10087,,,klarner_slers
+2013-VA-state_house-88,general,mark-cole,Mark Cole,Mark L. Cole,R,,R,13322,1,1,klarner_slers
+2013-VA-state_house-88,general,kathleen-ohalloran,Kathleen Ohalloran,Kathleen Ohalloran,D,,D,8340,,,klarner_slers
+2013-VA-state_house-89,general,daun-sessoms-hester,Daun Sessoms Hester,Daun Sessoms Hester,D,,D,14892,,1,klarner_slers
+2013-VA-state_house-9,general,charles-poindexter,Charles Poindexter,Charles D. Poindexter,R,,R,17216,1,1,klarner_slers
+2013-VA-state_house-90,general,algie-howell,Algie Howell,Algie T. Howell Jr.,D,,D,13217,1,1,klarner_slers
+2013-VA-state_house-91,general,gordon-helsel,Gordon Helsel,Gordon C. Helsel Jr.,R,,R,17395,1,1,klarner_slers
+2013-VA-state_house-92,general,jeion-ward,Jeion Ward,Jeion A. Ward,D,,D,17353,1,1,klarner_slers
+2013-VA-state_house-93,general,monty-mason,Monty Mason,T. Monty Mason,D,,D,12132,,1,klarner_slers
+2013-VA-state_house-93,general,michael-watson-va,Michael Watson,Michael B. Watson,R,,R,11094,1,,klarner_slers
+2013-VA-state_house-94,general,david-yancey,David Yancey,David E. Yancey,R,,R,11001,1,1,klarner_slers
+2013-VA-state_house-94,general,robert-farinholt,Robert Farinholt,Robert C. Farinholt Jr.,D,,D,10458,,,klarner_slers
+2013-VA-state_house-95,general,mamye-bacote,Mamye Bacote,Mamye E. Bacote,D,,D,12803,1,1,klarner_slers
+2013-VA-state_house-95,general,john-bloom,John Bloom,John B. Bloom,R,,R,3897,,,klarner_slers
+2013-VA-state_house-96,general,brenda-pogge,Brenda Pogge,Brenda L. Pogge,R,,R,22015,1,1,klarner_slers
+2013-VA-state_house-97,general,christopher-peace,Christopher Peace,Christopher K. Peace,R,,R,24288,1,1,klarner_slers
+2013-VA-state_house-98,general,keith-hodges,Keith Hodges,M. Keith Hodges,R,,R,17960,1,1,klarner_slers
+2013-VA-state_house-98,general,geneva-love-putt,Geneva Love Putt,Geneva Love Putt,O,,O,5756,,,klarner_slers
+2013-VA-state_house-99,general,margaret-bevans-ransone,Margaret Bevans Ransone,Margaret Bevans Ransone,R,,R,17839,1,1,klarner_slers
+2013-VA-state_senate-14-special,general,john-cosgrove,John Cosgrove,John Cosgrove,R,,R,,,1,ballotpedia
+2013-WA-state_senate-26-special,general,jan-angel,Jan Angel,Jan Angel,R,,R,24112,,1,ballotpedia
+2013-WA-state_senate-26-special,general,nathan-schlicher,Nathan Schlicher,Nathan Schlicher,D,,D,22192,1,,ballotpedia
+2013-WA-state_senate-7-special,general,brian-dansel,Brian Dansel,Brian Dansel,R,,R,18873,,1,ballotpedia
+2013-WA-state_senate-7-special,general,john-smith,John Smith,John Smith,R,,O,16324,1,,ballotpedia
+2013-WA-state_senate-8-special,general,sharon-raye-brown,Sharon Raye Brown,Sharon Brown,R,,R,22672,1,1,ballotpedia
+2013-WA-state_senate-8-special,general,phillip-lemley,Phillip Lemley,Phillip R. Lemley,R,,O,7488,,,ballotpedia
+2013-WI-state_house-21-special,general,jessie-rodriguez,Jessie Rodriguez,Jessie Rodriguez,R,,R,4557,,1,ballotpedia
+2013-WI-state_house-21-special,general,elizabeth-coppola,Elizabeth Coppola,Elizabeth Coppola,D,,D,3523,,,ballotpedia
+2013-WI-state_house-69-special,general,bob-kulp,Bob Kulp,Bob Kulp,R,,R,4700,,1,ballotpedia
+2013-WI-state_house-69-special,general,kenneth-slezak,Kenneth Slezak,Kenneth A. Slezak,D,,D,1679,,,ballotpedia
+2013-WI-state_house-69-special,general,tim-swiggum,Tim Swiggum,Tim Swiggum,O,Putting People Ahead of Politics,O,607,,,ballotpedia
+2013-WI-state_house-82-special,general,ken-skowronski,Ken Skowronski,Ken Skowronski,R,,R,3974,,1,ballotpedia
+2013-WI-state_house-82-special,general,john-hermes,John Hermes,John R. Hermes,D,,D,2211,,,ballotpedia
+2013-WI-state_house-98-special,general,adam-neylon,Adam Neylon,Adam Neylon,R,,R,,,1,ballotpedia

@@ -1,0 +1,4 @@
+n,id,name,short,kind,href,cells.house.dem,cells.house.rep,cells.house.tossups,cells.house.p_dem,cells.senate.dem,cells.senate.rep,cells.senate.tossups,cells.senate.p_dem,cells.governor.dem,cells.governor.rep,cells.governor.tossups,cells.governor.p_dem
+0,polymarket,Polymarket,Polymarket,market,/analysis/markets,240,195,null,0.945,54,46,null,0.755,28,22,null,null
+1,ddhq,Decision Desk HQ,DDHQ,model,https://votes.decisiondeskhq.com/forecast/2026,241,194,null,0.84,52,48,null,0.65,28,22,null,null
+2,votehub,VoteHub,VoteHub,model,https://votehub.com/,234,201,null,0.8917,52,48,null,0.6786,28,22,null,null

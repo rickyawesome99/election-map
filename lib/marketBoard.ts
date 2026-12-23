@@ -2,7 +2,7 @@
 // Polymarket price the race pages show (forecastData polyDem, written into the forecast sheet CSVs
 // by scripts/fetch-polymarket-2026.py), beside this site's own probability. Server-only: it runs the forecast.
 
-import { governorData, houseData, senateData, type RaceForecast, type RaceType } from "@/data/forecastData";
+import { governorData, houseData, senateData, type RaceForecast, type RaceType } from "@/lib/raceData";
 import { forecastRace } from "@/lib/final2026";
 import type { MarketBoardOffice, MarketBoardRace } from "@/lib/marketBoardDisplay";
 

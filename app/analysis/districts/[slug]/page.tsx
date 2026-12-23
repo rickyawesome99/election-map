@@ -1,5 +1,5 @@
 import { notFound, permanentRedirect } from "next/navigation";
-import { electionYear, presPastResults, senateData, governorData } from "@/data/forecastData";
+import { electionYear, presPastResults, senateData, governorData } from "@/lib/raceData";
 import { forecastRace, projectDistrict as projectLegDistrict, precinctDistrictProjection, stateLegMoneyConstants } from "@/lib/final2026";
 import { getPrecinctDistrict, precinctDistrictSlugs, PRECINCT_DISTRICT_ALIASES } from "@/lib/precinctDistrict/registry";
 import { marginOf, sumBallots, sumOffice, topOfTicket } from "@/lib/precinctDistrict/aggregate";

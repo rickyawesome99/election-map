@@ -1,5 +1,5 @@
 import "server-only";
-import { countyPresidentialData } from "@/data/countyPresidentialData";
+import { countyPresidentialData } from "@/lib/countyPresidentialData";
 import type { PastResult } from "@/data/forecastData";
 import type { MapOffice } from "@/lib/mapSliceTypes";
 

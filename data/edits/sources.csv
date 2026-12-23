@@ -1,0 +1,34 @@
+source,publisher,kind,state,years,url,retrieved,licence,note
+klarner_slers,"Carl Klarner, State Legislative Election Returns 1967-2022",compiled,,2012-2022,https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/DRSACA,,,"state legislative general elections; candidate names, incumbency, winners"
+medsl_precinct_2024,"MIT Election Data and Science Lab, State Precinct-Level Returns 2024",compiled,,2024,https://dataverse.harvard.edu/dataverse/medsl_election_returns,,,
+medsl,MIT Election Data and Science Lab,compiled,,,https://electionlab.mit.edu/data,,,"county and precinct returns, several series"
+vest,Voting and Election Science Team,compiled,,,https://dataverse.harvard.edu/dataverse/electionscience,,,precinct results joined to boundaries
+rdh,Redistricting Data Hub,compiled,,,https://redistrictingdatahub.org,,,precinct results and boundaries
+openelections,OpenElections,compiled,,,https://github.com/openelections,,,
+downballot,The Downballot,compiled,,,https://www.the-downballot.com/p/data,,,presidential results by district
+wikipedia,Wikipedia,press,,,https://en.wikipedia.org,,,district tables and candidate lists
+ap,Associated Press,press,,,,,,election-night counts
+la_sos,Louisiana Secretary of State,state_certified,LA,2015 2019 2023,https://voterportal.sos.la.gov,,,official results by district
+ms_sos,Mississippi Secretary of State,state_certified,MS,2023,https://www.sos.ms.gov,,,Statewide Recapitulation Sheet
+ne_sos,Nebraska Secretary of State,state_certified,NE,,https://sos.nebraska.gov,,,canvass; the ballot carries no party
+nm_sos,New Mexico Secretary of State,state_certified,NM,2024,https://www.sos.nm.gov,,,General State Canvass
+ny_sboe,New York State Board of Elections,state_certified,NY,2024,https://elections.ny.gov,,,canvass by district
+nh_sos,New Hampshire Secretary of State,state_certified,NH,2022,https://www.sos.nh.gov,,,election database export
+nj_doe,New Jersey Division of Elections,state_certified,NJ,2023,https://www.nj.gov/state/elections,,,official results by district
+vt_sos,Vermont Secretary of State,state_certified,VT,2018,https://sos.vermont.gov,,,town-level returns
+site_files_2026-12,This site,compiled,,2012-2025,,2026-12-22,,"race files as the site held them in December 2026, which record no source per race; replaced as each state is rebuilt from its raw files"
+mit_precinct_returns,MIT Election Data and Science Lab precinct returns,compiled,,,,,,first rounds
+me_sos,Maine Secretary of State,state_certified,ME,,https://www.maine.gov/sos,,,ranked-choice tabulations
+ak_doe,Alaska Division of Elections,state_certified,AK,,https://www.elections.alaska.gov,,,ranked-choice tabulations
+state_election_office,State and county election offices,state_certified,,,,,,"official counts read from each state's own files; the office and address per race are in the 2026 results registry (data-entry/results-2026/sources.csv) and the statewide file's source notes until each is rebuilt from raw"
+civicapi,civicAPI,compiled,,2026,https://civicapi.org,,,official counts relayed from state feeds
+ap_certified,Associated Press certified counts,press,,2026,,,,AP's record of the certified count where no state file is read directly
+ballotpedia,Ballotpedia,compiled,,,https://ballotpedia.org,,,special-election results by district
+heda,Harvard Election Data Archive,compiled,,,https://dataverse.harvard.edu/dataverse/eda,,,
+in_sos,Indiana Secretary of State,state_certified,IN,,https://www.in.gov/sos/elections,,,
+site_research,This site's own research,compiled,,,,,,figures looked up race by race; the source is in the statewide file's note
+ap_roster,Associated Press roster of seats filled without a contest,press,,2026,,,,"A seat won without a general election (an unopposed candidate left off the ballot): the winner as AP lists the seat, no count"
+user_supplied_table,Results tables supplied by the user,compiled,,,,,,the publisher of each table was not recorded when it was entered
+election_night_screenshot,Election-night results screenshots supplied by the user,press,,,,,,"partial counts (more than 95% reporting), not certified"
+il_sbe,Illinois State Board of Elections,state_certified,IL,2022,https://www.elections.il.gov,,,general election county-level results file
+cnn,CNN election results pages,press,,2016,https://www.cnn.com/election/2016/results,,,

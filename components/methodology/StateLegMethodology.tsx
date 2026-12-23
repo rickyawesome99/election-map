@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { stateLegResults } from "@/data/stateLegResults";
+import { stateLegResults } from "@/lib/stateLegResults";
 import { stateLegRedistricting } from "@/data/stateLegRedistricting";
 import { stateLegCandidates2026, stateLegCandidates2026Fetched } from "@/data/stateLegCandidates2026";
 import { stateLegOutgoing2026, stateLegOutgoing2026Fetched } from "@/data/stateLegOutgoing2026";
@@ -346,7 +346,7 @@ export default function StateLegMethodology() {
             { path: "data-entry/state-leg-pres-by-era/<ST>.json", role: "dataset A, per state: chamber → era → district → {pop2020, splitPct, 2016, 2020, 2024}" },
             { path: "data-entry/state-leg-results/<ST>-<year>.json", role: "per-district results with the candidates array (dataset B)" },
             { path: "data-entry/state-leg-redistricting/<ST>.json", role: "dataset C, per state: chamber → era redrawn into → district → record" },
-            { path: "data/stateLegPresByEra.ts · stateLegResults.ts · stateLegRedistricting.ts", role: "server-only modules built from the three above" },
+            { path: "lib/stateLegPresByEra.ts · lib/stateLegResults.ts · data/stateLegRedistricting.ts", role: "server-only modules built from the three above" },
             { path: "data-entry/state-leg-candidates-2026/<ST>.json", role: "dataset D, per state: chamber → district → {seats, candidates}" },
             { path: "data/stateLegIndependents.ts", role: "hand-curated independents: major-party backing (with sources), backing over a party's own nominee, appointed incumbents, exclusions" },
             { path: "data-entry/state-leg-outgoing-2026/<ST>.json", role: "outgoing members with reasons, per state: chamber → district → [{name, party, category, reason}]" },
@@ -360,7 +360,7 @@ export default function StateLegMethodology() {
             { cmd: "python3 scripts/fetch-state-leg-candidates-2026.py [ST] · node scripts/build-state-leg-candidates-2026.mjs", does: "dataset D (clear the HTML cache to refetch)" },
             { cmd: "python3 scripts/fetch-state-leg-outgoing-2026.py [ST] · node scripts/build-state-leg-outgoing-2026.mjs", does: "outgoing members and reasons from the Wikipedia chamber articles (cached wikitext)" },
             { cmd: "python3 scripts/fetch-state-leg-finance-tu.py --cycle 2026 [ST] · fetch-state-leg-finance-ftm.py --cycle 2024 [ST] · node scripts/build-state-leg-finance.mjs", does: "dataset E: one cycle of Transparency USA (slow, polite crawl) or FollowTheMoney, then the module" },
-            { cmd: "node scripts/build-state-leg-pres-by-era.mjs · build-state-leg-results.mjs · split-state-leg-results.mjs · build-state-leg-redistricting.mjs", does: "rebuild the modules and the legislature page's result slices" },
+            { cmd: "node scripts/build-state-leg-pres-by-era.mjs (removed 2026-12-23, in git history) · build-state-leg-results.mjs · split-state-leg-results.mjs · build-state-leg-redistricting.mjs", does: "rebuild the modules and the legislature page's result slices" },
             { cmd: "npx tsx --conditions=react-server scripts/stateLegBacktest.ts --emit", does: "the projection holdout; writes data/stateLegValidation.ts" },
             { cmd: "npx tsx --conditions=react-server scripts/stateLegBacktest.ts --sweep --emit", does: "the seat-share and recent-row weight sweeps; writes data/stateLegTypeWeightSweep.ts" },
             { cmd: "npx tsx --conditions=react-server scripts/stateLegBacktest.ts --money --emit", does: "the money term's K × cap sweep; writes data/stateLegMoneySweep.ts" },

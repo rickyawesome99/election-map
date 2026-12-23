@@ -1,6 +1,6 @@
 import "server-only";
 import { statesData } from "@/data/statesData";
-import { candidateSlug } from "@/lib/candidateSlug";
+import { candidateAddressSlug } from "@/lib/candidateSlug";
 import { isRealName } from "@/lib/personName";
 import { FIRST_PAST_ELECTION_YEAR, getPastElectionBySegment, listPastElections, type PastElection, type PastElectionCandidate, type PastElectionOffice } from "@/lib/pastElections";
 
@@ -89,7 +89,7 @@ type Loaded = { states: TopStatewideState[]; counties: Map<string, TopStatewideC
 let cache: Loaded | null = null;
 
 function side(c: PastElectionCandidate, stateAbbr: string): TopSide {
-  const href = c.href !== undefined ? c.href : isRealName(c.name) ? `/candidates/${candidateSlug(c.name, stateAbbr)}` : null;
+  const href = c.href !== undefined ? c.href : isRealName(c.name) ? `/candidates/${candidateAddressSlug(c.name, stateAbbr)}` : null;
   return { name: c.name, href, pct: c.pct, votes: c.votes, photo: c.photo, incumbent: c.incumbent };
 }
 

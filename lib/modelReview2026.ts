@@ -6,12 +6,13 @@ import { buildRows, externalTopline, type ExternalCall } from "@/lib/forecastCom
 import { SEAT_HOLDOVERS, TOTAL_SEATS_BY_TYPE } from "@/lib/forecastTypes";
 import { raceHref } from "@/lib/raceLinks";
 import { results2026Page } from "@/lib/results2026Page";
-import { parseCsv } from "@/lib/turnout";
+import { forecast2026Document, forecast2026Record } from "@/lib/standard/forecast2026";
 import type { ModelReviewData, MrBucket, MrForecaster, MrGrade, MrOffice, MrPolled, MrProbBucket, MrRace, MrScore, MrSeats, MrSnapshot } from "@/lib/modelReview2026Types";
+import { results2026SeatRows } from "@/lib/results2026Seats";
 
 // ── The 2026 Model Review (/analysis/model-review) ────────────────────────────
 // The final forecast graded against the results. Two layers, kept apart on the page:
-//   live      the frozen forecast (data/forecast-final-2026/races.json, frozen/chambers.json)
+//   live      the frozen forecast (data/forecast-2026/: archive_races.csv, chambers.csv)
 //             against the saved results (data-entry/results_2026_seats.csv): every score, map,
 //             seat count and race grade. It follows the results file.
 //   snapshot  data/model-review-2026/autopsy-2026-11-10.json: the reruns of the locked model's own
@@ -60,11 +61,11 @@ let cache: ModelReviewData | null = null;
 
 export function modelReview2026(): ModelReviewData {
   if (cache) return cache;
-  const archive = JSON.parse(readFileSync(join(process.cwd(), "data", "forecast-final-2026", "races.json"), "utf8")) as Record<string, Archived>;
-  const manifest = JSON.parse(readFileSync(join(process.cwd(), "data", "forecast-final-2026", "manifest.json"), "utf8")) as { lockedAt: string };
-  const chambers = JSON.parse(readFileSync(join(process.cwd(), "data", "forecast-final-2026", "frozen", "chambers.json"), "utf8")) as Record<MrOffice, { meanDem: number; lo80: number; hi80: number; pDemControl: number | null; controlThreshold: number; histogram: Record<string, number> }>;
+  const archive = forecast2026Document<Record<string, Archived>>("archive/races.json");
+  const manifest = forecast2026Record();
+  const chambers = forecast2026Document<Record<MrOffice, { meanDem: number; lo80: number; hi80: number; pDemControl: number | null; controlThreshold: number; histogram: Record<string, number> }>>("chambers.json");
   const snapFile = JSON.parse(readFileSync(join(process.cwd(), "data", "model-review-2026", "autopsy-2026-11-10.json"), "utf8")) as MrSnapshot & { meta: { fetched: string; pastMae: Record<string, number> }; races: Record<string, SnapRace> };
-  const rows = parseCsv(readFileSync(join(process.cwd(), "data-entry", "results_2026_seats.csv"), "utf8"));
+  const rows = results2026SeatRows();
   const forecastOf = new Map(Object.values(archive).map((a) => [`${a.office}|${a.id}`, a]));
 
   // ── races ──

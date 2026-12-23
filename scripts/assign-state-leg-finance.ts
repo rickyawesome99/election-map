@@ -21,22 +21,26 @@
  * surname parts run together, then a committee name holding both the first and last name of exactly one
  * candidate (the record's name first, then its committee's name when the source gives one).
  * Ambiguous and unmatched records are dropped and counted.
+ * The pool also holds the candidates who were out before the round the results hold (Louisiana first
+ * rounds, Alaska's earlier ranked-choice rounds): data-entry/state-leg-finance/first_round_candidates.csv.
  * Two records on one candidate (a renamed committee) keep the larger figure, never the sum.
  */
 import { readFileSync, writeFileSync, readdirSync, mkdirSync, existsSync } from "fs";
-import { stateLegResults } from "@/data/stateLegResults";
+import { stateLegResults } from "@/lib/stateLegResults";
 import { stateLegCandidates2026 } from "@/data/stateLegCandidates2026";
 import { electionYear } from "@/data/forecastData";
 import type { Chamber } from "@/data/stateLegDistricts";
 import { nameKeys } from "@/lib/stateLegMoney";
+import { candidateSpellings } from "@/lib/standard/names";
 import { normalizeDistrictKey } from "@/lib/stateLegDistrictKey";
+import { firstRoundCandidates } from "@/lib/stateLegFirstRound";
 
 const RAW = "data-entry/state-leg-finance/portal-raw";
 const OUT = "data-entry/state-leg-finance/state";
 
 type RawRecord = { name: string; committee?: string | number | null; party?: string | null; chamber?: Chamber | null; district?: string | null; contributions: number | null; expenditures?: number | null };
 type Raw = { state: string; cycle: number; source: string; dataThrough: string | null; candidates: RawRecord[] };
-type PoolEntry = { chamber: Chamber; district: string; name: string; party: "D" | "R" | "O"; incumbent: boolean; k: ReturnType<typeof nameKeys> };
+type PoolEntry = { chamber: Chamber; district: string; name: string; party: "D" | "R" | "O"; incumbent: boolean; k: ReturnType<typeof nameKeys>; /** Keys of every spelling the standard holds for the person, the name's own first. */ ks: ReturnType<typeof nameKeys>[]; names: string[] };
 
 const PARTY_LABEL = { D: "Democratic", R: "Republican", O: "Other" } as const;
 const partyOf = (p: string | null | undefined): "D" | "R" | "O" | null => {
@@ -60,7 +64,7 @@ const wordsOf = (s: string) => {
 const districtKey = (d: string) => normalizeDistrictKey(/^\d+$/.test(d.trim()) ? String(Number(d)) : d);
 
 function pool(abbr: string, cycle: number): PoolEntry[] {
-  const out: PoolEntry[] = [];
+  const out: Omit<PoolEntry, "ks" | "names">[] = [];
   for (const chamber of ["house", "senate"] as Chamber[]) {
     if (cycle === electionYear) {
       for (const [district, d] of Object.entries(stateLegCandidates2026[abbr]?.[chamber] ?? {})) {
@@ -72,6 +76,11 @@ function pool(abbr: string, cycle: number): PoolEntry[] {
     for (const [district, d] of Object.entries(block?.districts ?? {})) {
       for (const c of d.candidates ?? []) if (c.votes == null || c.votes > 0) out.push({ chamber, district, name: c.name, party: c.party, incumbent: !!c.incumbent, k: nameKeys(c.name) });
     }
+    // Candidates out before the round the result holds (lib/stateLegFirstRound.ts) keep their filings.
+    for (const c of firstRoundCandidates(abbr, cycle, chamber)) {
+      const district = Object.keys(block?.districts ?? {}).find((d) => districtKey(d) === districtKey(c.district)) ?? c.district;
+      out.push({ chamber, district, name: c.name, party: c.party, incumbent: c.incumbent, k: nameKeys(c.name) });
+    }
   }
   // A candidate on two ballot lines (or a write-in tally) appears twice in a district: keep one.
   const seen = new Set<string>();
@@ -80,6 +89,10 @@ function pool(abbr: string, cycle: number): PoolEntry[] {
     if (seen.has(key)) return false;
     seen.add(key);
     return true;
+  }).map((p) => {
+    // A filing spells the person its own way; the pool carries the standard name, so try every spelling on file.
+    const names = [...new Set([p.name, ...candidateSpellings(p.name, abbr)])];
+    return { ...p, names, ks: names.map(nameKeys) };
   });
 }
 
@@ -105,7 +118,7 @@ function assign(file: string) {
     const texts = [r.name, ...(r.committee ? [String(r.committee)] : [])];
     const pick = (cands: PoolEntry[], k: keyof typeof rk) => {
       if (found || !rk[k]) return;
-      const xs = cands.filter((p) => p.k[k] === rk[k] && (k === "full" || k === "loose" || k === "squash" || partyOk(p)));
+      const xs = cands.filter((p) => p.ks.some((x) => x[k] === rk[k]) && (k === "full" || k === "loose" || k === "squash" || partyOk(p)));
       if (xs.length === 1) found = xs[0];
       else if (xs.length > 1) tie = true;
     };
@@ -117,7 +130,7 @@ function assign(file: string) {
       for (const text of texts) {
         if (found || tie) break;
         const words = wordsOf(text);
-        const xs = local.filter((p) => p.k.last.length > 2 && words.has(p.k.last) && partyOk(p));
+        const xs = local.filter((p) => p.ks.some((x) => x.last.length > 2 && words.has(x.last)) && partyOk(p));
         if (xs.length === 1) found = xs[0];
       }
     }
@@ -132,10 +145,10 @@ function assign(file: string) {
       for (const text of texts) {
         if (found || tie) break;
         const words = wordsOf(text);
-        const xs = scope.filter((p) => {
-          const t = p.name.toLowerCase().normalize("NFKD").replace(/\(.*?\)|".*?"/g, " ").replace(/[^a-z\s-]/g, " ").split(/[\s-]+/).filter((x) => x.length > 1 && !["jr", "sr", "ii", "iii"].includes(x));
+        const xs = scope.filter((p) => p.names.some((nm) => {
+          const t = nm.toLowerCase().normalize("NFKD").replace(/\(.*?\)|".*?"/g, " ").replace(/[^a-z\s-]/g, " ").split(/[\s-]+/).filter((x) => x.length > 1 && !["jr", "sr", "ii", "iii"].includes(x));
           return t.length >= 2 && words.has(t[0]) && words.has(t[t.length - 1]);
-        });
+        }));
         if (new Set(xs.map((p) => `${p.chamber}:${p.district}:${p.k.full}`)).size === 1) found = xs[0];
         // "Moore for House": the surname alone, only when the name says which chamber and one candidate
         // of that chamber has the surname. The record's own name only: "Cristi Nelson for Assembly 2016"
@@ -143,7 +156,7 @@ function assign(file: string) {
         if (text !== r.name) continue;
         const chamberWord = [...words].some((w) => /^(house|senate|assembly|assemblyman|assemblywoman|representative|rep|senator|delegate)$/.test(w));
         if (!found && chamberWord && r.chamber) {
-          const ys = scope.filter((p) => p.chamber === r.chamber && p.k.last.length > 3 && words.has(p.k.last));
+          const ys = scope.filter((p) => p.chamber === r.chamber && p.ks.some((x) => x.last.length > 3 && words.has(x.last)));
           if (new Set(ys.map((p) => `${p.district}:${p.k.full}`)).size === 1) found = ys[0];
         }
       }

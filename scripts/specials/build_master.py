@@ -2,7 +2,7 @@
 """One list of every special election the site tracks, November 2012 to the present, all offices.
 
 Reads the per-office files in data-entry/specials/ plus the Senate / governor / statewide files that already
-hold specials, writes data-entry/specials/special_elections.csv and data/specialElections.json.
+hold specials, writes data-entry/specials/special_elections.csv (the JSON copy for the site is retired, see the end of main).
 `tracked_before` marks races that were on the site before the December 2026 sweep; `tpl` is the user rule
 in rule.py.
 """
@@ -227,7 +227,11 @@ def main():
         o["candidates"] = json.loads(o["candidates"]) if o["candidates"] else []
         o["counties"] = counties.get(r["id"], [])
         js.append({k: v for k, v in o.items() if v not in ("", [], None)})
-    json.dump(js, open(os.path.join(REPO, "data", "specialElections.json"), "w"), ensure_ascii=False, separators=(",", ":"))
+    # Retired 2026-12-22 (data standard, phase 2): data/specialElections.json is gone and is not written.
+    # The site reads the list from data/standard/ (lib/standard/specials.ts), built from the frozen copy
+    # in data-entry/site_files_2026-12/special_elections.json. Changes to specials enter through the
+    # standard build (docs/data-standard.md).
+    del js
     import collections
     c = collections.Counter((r["office"], "tracked before" if r["tracked_before"] else "new", "TPL used" if r["tpl_used"] else "meets rule, unused" if r["tpl"] else "-") for r in rows)
     for k in sorted(c):
