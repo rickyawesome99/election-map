@@ -1,40 +1,29 @@
 import "server-only";
-import { vacatedParties } from "@/lib/stateLegSpecials2026";
-import { readFileSync } from "node:fs";
-import { join } from "node:path";
 import { stateLegComposition } from "@/data/stateLegComposition";
 import { officeholders } from "@/data/officeholders";
-import { stateLegDistricts, type Chamber, type StateLegDistrict } from "@/data/stateLegDistricts";
-import { parseCsv } from "@/lib/turnout";
+import { stateLegDistricts, type Chamber } from "@/data/stateLegDistricts";
+import { vacatedParties } from "@/lib/stateLegSpecials2026";
+import { chamberResults2026, districtResults2026 } from "@/lib/stateLegResults2026";
 import type { LegChamberResult, LegSeats } from "@/lib/postElectionTypes";
+import { personKey } from "@/lib/stateLegAtlas";
 
-// The state legislative seats behind the post-election analysis (/overview): data-entry/results_2026_state_leg.csv
-// and its chambers file, written by hand-run scripts/fetch-nyt-state-leg-results.py. A chamber with
-// only specials on the ballot counts as having no 2026 election and shows its pre-election seats.
+// The state legislative seats behind the post-election analysis (/overview), from the official 2026 results in
+// the standard through lib/stateLegResults2026.ts (the same races, winners, seats not up and flips the
+// legislature pages show). Nothing here reads the saved AP snapshot. A chamber with only specials on the ballot
+// counts as having no 2026 election and shows its pre-election seats.
 //
-// A flip is a called seat won by a party other than the one that held it (data/stateLegDistricts.ts,
-// or the party of the member who left, for a seat a special is filling). The feed's incumbent on the
-// ballot overrides our party for the seat, and a seat with no known holder never counts as a flip.
-// An uncalled race whose only candidates left are of one party counts
-// as called: the seat's party is settled.
+// A flip is a seat won by a party other than the one that held it (data/stateLegDistricts.ts, or the party of
+// the member who left, for a seat a special is filling). A re-elected incumbent holds the seat whatever label
+// the count gives them, a single-seat race's incumbent on the ballot says who held it, and a seat with no
+// known holder never counts as a flip. A special for the rest of a term whose seat is also on the regular
+// ballot is one seat, counted once (the regular race).
 
 export type StateLegSnapshot = { asOf: number; byState: Record<string, LegChamberResult[]> };
-type Bucket = keyof LegSeats;
-type Pick = { name: string; bucket: Bucket };
 
 const empty = (): LegSeats => ({ dem: 0, rep: 0, oth: 0 });
+const KEY = { D: "dem", R: "rep", I: "oth" } as const;
+type Bucket = keyof LegSeats;
 const bucket = (party: string): Bucket => (party === "D" ? "dem" : party === "R" ? "rep" : "oth");
-
-/** Parse "Name (D); Name (R)", or the candidates column's "Name (D) 123". A name can hold parentheses of its own. */
-function parseList(list: string): (Pick & { party: string })[] {
-  if (!list) return [];
-  return list.split("; ").map((e) => {
-    const text = e.replace(/ \d+$/, "");
-    const at = text.lastIndexOf("(");
-    const party = text.slice(at + 1, -1);
-    return { name: text.slice(0, at).trim(), party, bucket: bucket(party) };
-  });
-}
 
 /** Seats vacant in our incumbent data, by the party that last won them (data/stateLegResults.ts). */
 const VACANT_SEAT_PRIOR: Record<string, Bucket> = {
@@ -45,117 +34,73 @@ const VACANT_SEAT_PRIOR: Record<string, Bucket> = {
 /** Chambers no party ran going into 2026, though one had more seats: Alaska's bipartisan coalitions and Minnesota's tied House (67-67, one seat vacant in our count). */
 const NO_PRIOR_CONTROL = new Set(["AK-house", "AK-senate", "MN-house"]);
 
-const GENERIC_WRITE_IN = /^(total )?write-ins?$/i;
-const NH_COUNTY: Record<string, string> = { Belknap: "BE", Carroll: "CA", Cheshire: "CH", Coos: "CO", Grafton: "GR", Hillsborough: "HI", Merrimack: "ME", Rockingham: "RO", Strafford: "ST", Sullivan: "SU" };
-const ORDINAL: Record<string, string> = { first: "1st", second: "2nd", third: "3rd", fourth: "4th", fifth: "5th", sixth: "6th", seventh: "7th", eighth: "8th", ninth: "9th", tenth: "10th", eleventh: "11th", twelfth: "12th", thirteenth: "13th", fourteenth: "14th", fifteenth: "15th", sixteenth: "16th", seventeenth: "17th", eighteenth: "18th", nineteenth: "19th" };
-/** A Massachusetts district's words in any order ("First Bristol and Plymouth" = "1st Bristol & Plymouth"). */
-const maKey = (s: string) => s.toLowerCase().replace(/[,&-]/g, " ").split(/\s+/).filter((w) => w && w !== "and").map((w) => ORDINAL[w] ?? w).sort().join(" ");
-
-/** Our district for the feed's seat label. */
-function findDistrict(state: string, chamber: Chamber, seat: string): StateLegDistrict | undefined {
-  const list = stateLegDistricts[state]?.[chamber] ?? [];
-  if (state === "MA") return list.find((d) => maKey(d.number) === maKey(seat));
-  let number = seat.replace(/^(District|Position) /, "");
-  if (state === "ID") number = number.replace(/[AB]$/, "");
-  if (state === "WA") number = number.replace(/ - Position \d$/, "");
-  if (state === "VT") return list.find((d) => d.number.replace(/[ -]/g, "").toLowerCase() === number.replace(/[ -]/g, "").toLowerCase());
-  if (state === "NH" && chamber === "house") {
-    const m = seat.match(/^(\w+) District (\d+)$/);
-    if (m) return list.find((d) => d.number.replace(/\d+$/, (n) => String(Number(n))) === `${NH_COUNTY[m[1]]}${m[2]}`);
-  }
-  return list.find((d) => d.number === number);
-}
-
-/** The party of the member who left a seat a special is filling. */
-const specialPriors = (): Map<string, Bucket> => new Map([...vacatedParties()].map(([k, party]) => [k, bucket(party)]));
-
-/** Nebraska isn't in the feed's party tally: its seats not up are from our incumbents. */
-function nebraskaNotUp(): LegSeats {
-  const seats = empty();
-  for (const d of stateLegDistricts.NE?.senate ?? []) {
-    if (d.nextElection === 2026) continue;
-    for (const i of d.incumbents ?? []) seats[bucket(i.party)]++;
-  }
-  return seats;
-}
-
 export function readStateLegSnapshot(): StateLegSnapshot {
-  const races = parseCsv(readFileSync(join(process.cwd(), "data-entry", "results_2026_state_leg.csv"), "utf8"));
-  const chambers = parseCsv(readFileSync(join(process.cwd(), "data-entry", "results_2026_state_leg_chambers.csv"), "utf8"));
-  const key = (state: string, chamber: string) => `${state}-${chamber}`;
-  const notUp = new Map(chambers.map((c) => [key(c.state, c.chamber), { dem: Number(c.not_up_dem), rep: Number(c.not_up_rep), oth: Number(c.not_up_oth) }]));
-  const regular = new Set(races.filter((r) => r.race_type === "General").map((r) => key(r.state, r.chamber)));
-  const specials = specialPriors();
   let asOf = 0;
-  for (const r of races) asOf = Math.max(asOf, Date.parse(r.fetched_at) || 0);
-
   const byState: Record<string, LegChamberResult[]> = {};
   for (const [state, list] of Object.entries(stateLegComposition)) {
     const incumbentGovernor = officeholders[state]?.governor.party ?? "";
     byState[state] = (["house", "senate"] as Chamber[]).flatMap((chamber): LegChamberResult[] => {
       const now = list[chamber];
       if (!now) return [];
-      const priorControl = NO_PRIOR_CONTROL.has(key(state, chamber)) ? null : now.dem > now.rep ? "D" : now.rep > now.dem ? "R" : null;
-      if (!regular.has(key(state, chamber))) {
+      const priorControl = NO_PRIOR_CONTROL.has(`${state}-${chamber}`) ? null : now.dem > now.rep ? "D" : now.rep > now.dem ? "R" : null;
+      const result = chamberResults2026(state, chamber);
+      if (!result) {
         return [{ chamber, total: now.total, up: 0, calledSeats: 0, noElection: true, seats: { dem: now.dem, rep: now.rep, oth: now.oth }, leading: empty(), flipped: empty(), net: empty(), incumbentGovernor, priorControl }];
       }
-      const seats = notUp.get(key(state, chamber)) ?? (state === "NE" ? nebraskaNotUp() : empty());
-      const leading = empty(), called = empty(), flipped = empty(), net = empty();
-      // Every race in one district, so a multi-member district's seats are held against its members together.
-      const rows = races.filter((r) => r.state === state && r.chamber === chamber && r.in_party_control === "1");
-      const priors = new Map<StateLegDistrict | string, Bucket[]>();
-      let up = 0;
-      for (const r of rows) {
-        const seatCount = Number(r.seats);
-        up += seatCount;
-        const winners = parseList(r.winners);
-        const leaders = parseList(r.leaders);
-        const left = parseList(r.candidates).filter((c) => !GENERIC_WRITE_IN.test(c.name) && !winners.some((w) => w.name === c.name));
-        const sameParty = leaders.length > 0 && left.every((c) => c.party === left[0].party) && (left[0].party === "D" || left[0].party === "R");
-        const settled = sameParty ? [...winners, ...leaders] : winners;
-        for (const w of settled) called[w.bucket]++;
-        if (!sameParty) for (const l of leaders) leading[l.bucket]++;
-
-        const district = findDistrict(state, chamber, r.seat);
-        const unit = district ?? r.seat;
-        if (!priors.has(unit)) {
-          const members = (district?.incumbents ?? []).filter((i) => r.race_type !== "General" || (i.nextElection ?? district?.nextElection) === 2026);
-          const vacated = specials.get(`${state}-${chamber}-${district?.number ?? r.seat.replace(/^District /, "")}`);
-          priors.set(unit, r.race_type !== "General" && vacated ? [vacated] : members.length ? members.map((i) => bucket(i.party)) : vacated ? [vacated] : []);
-        }
-        const prior = priors.get(unit)!;
-        if (!prior.length && district) {
-          const vacant = VACANT_SEAT_PRIOR[`${state}-${chamber}-${district.number}`];
-          if (vacant) prior.push(vacant);
-        }
-        const onBallot = parseList(r.incumbents);
-        const incumbents = new Set(onBallot.map((i) => i.name));
-        // A single-seat race's incumbent says who holds it, whatever our data has for the seat.
-        if (seatCount === 1 && onBallot.length === 1) {
-          const at = prior.indexOf(onBallot[0].bucket);
-          if (at >= 0) prior.splice(at, 1);
-          else prior.shift();
-          prior.unshift(onBallot[0].bucket);
-        }
-        // Incumbents first: they hold their seats, so the rest are measured against who's left.
-        for (const w of [...settled].sort((a, b) => Number(incumbents.has(b.name)) - Number(incumbents.has(a.name)))) {
-          if (incumbents.has(w.name)) {
-            const at = prior.indexOf(w.bucket);
-            prior.splice(at >= 0 ? at : 0, 1);
-            continue;
+      asOf = Math.max(asOf, Date.parse(result.asOf) || 0);
+      const leading = empty(), flipped = empty(), net = empty();
+      const specials = new Map([...vacatedParties()].map(([k, party]) => [k, bucket(party)]));
+      let up = 0, calledSeats = 0;
+      for (const [key, d] of districtResults2026(state, chamber)) {
+        const district = (stateLegDistricts[state]?.[chamber] ?? []).find((x) => x.number === key);
+        const regular = d.races.some((r) => !r.special);
+        let prior: Bucket[] | null = null;
+        for (const r of d.races) {
+          // the special is the regular race's own seat unless the district has more seats than are up (West Virginia's pairs)
+          if (r.special && regular && (district?.seats ?? district?.incumbents?.length ?? 1) <= d.races.filter((x) => !x.special).reduce((n, x) => n + x.seats, 0)) continue;
+          up += r.seats;
+          for (const p of ["D", "R", "I"] as const) {
+            if (r.called) calledSeats += r.winners[p];
+            else leading[KEY[p]] += r.winners[p];
           }
-          const at = prior.indexOf(w.bucket);
-          if (at >= 0) { prior.splice(at, 1); continue; }
-          const from = prior.shift();
-          if (!from) continue;
-          flipped[w.bucket]++;
-          net[w.bucket]++;
-          net[from]--;
+          if (!r.called) continue;
+          if (!prior) {
+            const members = (district?.incumbents ?? []).filter((i) => r.special || (i.nextElection ?? district?.nextElection) === 2026);
+            const vacated = specials.get(`${state}-${chamber}-${key}`);
+            prior = r.special && vacated ? [vacated] : members.length ? members.map((i) => bucket(i.party)) : vacated ? [vacated] : [];
+            const vacant = VACANT_SEAT_PRIOR[`${state}-${chamber}-${key}`];
+            if (!prior.length && vacant) prior.push(vacant);
+          }
+          // The seat's own member: a candidate marked incumbent who sits in this district on our list (a member
+          // who moved over from another district holds nothing here); where the list has nobody, the mark alone.
+          const sitting = new Set((district?.incumbents ?? []).map((i) => personKey(i.name)));
+          const holds = (c: { name: string; incumbent?: boolean }) => !!c.incumbent && (sitting.size === 0 || sitting.has(personKey(c.name)));
+          const onBallot = r.candidates.filter(holds);
+          // A single-seat race's incumbent says who holds it, whatever our data has for the seat.
+          if (r.seats === 1 && onBallot.length === 1) {
+            const at = prior.indexOf(bucket(onBallot[0].party));
+            if (at >= 0) prior.splice(at, 1);
+            else prior.shift();
+            prior.unshift(bucket(onBallot[0].party));
+          }
+          // Incumbents first: they hold their seats, so the rest are measured against who's left.
+          for (const w of r.candidates.filter((c) => c.winner).sort((x, y) => Number(holds(y)) - Number(holds(x)))) {
+            const to = bucket(w.party);
+            const at = prior.indexOf(to);
+            if (holds(w)) { prior.splice(at >= 0 ? at : 0, 1); continue; }
+            if (at >= 0) { prior.splice(at, 1); continue; }
+            const from = prior.shift();
+            if (!from) continue;
+            flipped[to]++;
+            net[to]++;
+            net[from]--;
+          }
         }
       }
       return [{
-        chamber, total: now.total, up, calledSeats: called.dem + called.rep + called.oth, noElection: false,
-        seats: { dem: seats.dem + called.dem, rep: seats.rep + called.rep, oth: seats.oth + called.oth }, leading, flipped, net, incumbentGovernor, priorControl,
+        chamber, total: now.total, up, calledSeats, noElection: false,
+        seats: { dem: result.seats.dem - leading.dem, rep: result.seats.rep - leading.rep, oth: result.seats.oth - leading.oth },
+        leading, flipped, net, incumbentGovernor, priorControl,
       }];
     });
   }

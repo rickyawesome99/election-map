@@ -40,7 +40,9 @@ def log(msg):
 def roster():
     """Every 2026 general-election race we expect, keyed (office, state, seat, special)."""
     out = {}
-    with (ENTRY / "results_2026_seats.csv").open() as f:
+    # The 506 Senate, governor and House seats on the 2026 ballot: a fixed list (data-entry/seats_2026.csv),
+    # not the saved election-night feed.
+    with (ENTRY / "seats_2026.csv").open() as f:
         for r in csv.DictReader(f):
             seat = str(int(r["race_id"][2:])) if r["office"] == "house" else ""
             out[(r["office"], r["state"], seat, int(r["special"]))] = {"race_id": r["race_id"], "label": r["label"], "ap_total": "", "ap_seats": 1, "uncontested": False}

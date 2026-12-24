@@ -3,7 +3,7 @@ import { pastFileRows } from "@/lib/standard/records";
 /**
  * Who held each U.S. House seat going into each election, by state, year and district number: the
  * incumbent column of data-entry/house_past_results.csv (the column the House district TPL's pastResults
- * read, data-entry/build.js) and, for 2026, data-entry/results_2026_seats.csv. Used for the U.S. House rows'
+ * read, data-entry/build.js) and, for 2026, the official 2026 seat rows (lib/results2026Seats.ts, built from data/standard/). Used for the U.S. House rows'
  * candidate terms in the county and legislative-district TPLs (lib/tplCompute.ts, lib/stateLegTpl.ts).
  * Plain data, no TPL code, so the TPL hub can import it without a cycle.
  */

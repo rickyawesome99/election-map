@@ -11,8 +11,8 @@ import { districtHouse2024 } from "@/lib/housePieces2026";
 import { pres2026LinesFileRows, presByVintageFileRows } from "@/lib/standard/districtFiles";
 import { results2026SeatRows } from "@/lib/results2026Seats";
 
-// The saved results behind the post-election analysis (/overview): data-entry/results_2026_seats.csv, written by
-// hand-run `npm run results-snapshot` (scripts/build-results-snapshot.ts). Read at build; nothing
+// The results behind the post-election analysis (/overview): the official 2026 seat rows
+// (lib/results2026Seats.ts, built from data/standard/). Read at build; nothing
 // here touches the live feed, so the page shows exactly what the file holds.
 
 export type ResultsSnapshot = { asOf: number; rows: PostElectionRow[] };

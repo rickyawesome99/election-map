@@ -1,7 +1,7 @@
 import { expect, test } from "@playwright/test";
 
 // The post-election analysis on /overview (formerly /analysis/post-election): a small box per state, opening the state's profile on a hash, from the
-// saved snapshot (data-entry/results_2026_seats.csv). The figures move with each manual snapshot, so
+// official 2026 seat rows (lib/results2026Seats.ts). The figures move when the official results do, so
 // these check the page's shape and that it never reads the live feed.
 
 test("every state has a box and nothing reads the feed", async ({ page }) => {

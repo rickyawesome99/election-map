@@ -27,6 +27,30 @@ export interface MethodologyChange {
 export const METHODOLOGY_CHANGELOG: MethodologyChange[] = [
   {
     date: "2026-12-23",
+    models: ["state-tpl", "state-leg"],
+    kind: "data",
+    title: "2026 legislative results read the standard alone; four candidates hidden by a name filter are restored",
+    detail: "The legislature pages, the overview's chamber table and the year page no longer read the saved AP snapshot. Winners the results file does not name are marked by the standard build from the count (the candidates with the most votes hold the seats, unless tied or behind the unlisted remainder): 833 races, every earlier call unchanged, 12 uncalled races now called for the leader. The loader's filter for lines that are not people dropped any name containing \"blank\" or \"void\": Emily Blanks (winner, Kansas House 33), Rick Devoid and Dennis Blankenbeker (New Hampshire), Mason Blankenship (Ohio House 68) were missing, and John Bradley, who won Tennessee House 93 as a write-in, was not shown.",
+    effect: "2026 chamber margins move in three states: Kansas House adjusted R+4.07 to R+4.02 (raw R+3.77 to R+3.34), New Hampshire D+11.61 to D+11.71, Ohio D+5.22 to D+5.26. The year page's raw legislative vote for 2026 is the official sum, 176.5M votes at D+13.3 (the AP file gave 153.5M at D+9.3, with unopposed seats at zero votes).",
+  },
+  {
+    date: "2026-12-23",
+    models: ["turnout", "district-tpl"],
+    kind: "data",
+    title: "First-round turnout is read from the standard; Alaska House 2024 first choices gain 750 write-in votes",
+    detail: "The turnout page counted 15 runoff and ranked-choice races at their first round from a hand-kept file (data-entry/turnout_first_round.csv). lib/turnout.ts now takes the round before the deciding one from data/standard/totals/. The standard's first choices for Alaska's 2024 House seat were the precinct file's four candidates (328,805); the Division of Elections' official Election Summary Report adds 750 write-ins (329,555), entered in scripts/build-first-round-results.py. The 2026 races decided in a later round (Alaska, Louisiana House 5 and 6) are filed by round in the standard as earlier years are.",
+    effect: "No turnout figure moves: the hand-kept file already had 329,555. Maine 2 in 2024, decided in one round, loses its first-round asterisk. The first-choice party vote of Alaska's 2024 House seat keeps its votes (D 156,245, R 159,550) with the total 750 higher, R+1.00 either way.",
+  },
+  {
+    date: "2026-12-23",
+    models: ["state-tpl", "district-tpl", "county-tpl", "war"],
+    kind: "data",
+    title: "2026 Senate, governor and House results come from the official results in the standard, not the saved feed",
+    detail: "Every regular page and the 2026 TPL inputs (scripts/buildTplInputs2026.ts) read 2026 seat and county figures from lib/results2026Seats.ts, which builds them from data/standard/ (the official results of data-entry/results-2026/). The saved election-night feed (data-entry/results_2026_seats.csv, results_2026_counties.csv) is read by nothing on the site. The side each candidate counts on is the standard's slot column: by party, or by a row of data/edits/slots.csv for an independent standing in for a party and for the second finalist of one party (21 rows). The frozen 2026 forecast is untouched.",
+    effect: "470 of 506 seats were identical. Twelve seats take a higher official total (Texas Senate +5,243, Texas governor +4,136, Ohio governor +1,488, Ohio Senate special +354, Ohio House 7, 9, 15, Texas House 27, 33, Indiana House 1, Michigan Senate and governor); Louisiana House 3's Democratic bloc is 85,923, not 90,131 (a no-party candidate had been counted with it); Arizona's Republican sum for governor is 1,094,422; Arizona House 3's 2,020 Republican votes are outside the two slots. The contested House vote of 2026 reads D+12.01 (was D+12.02); national TPL moves by 0.002 and WAR figures in the third decimal.",
+  },
+  {
+    date: "2026-12-23",
     models: ["war", "county-tpl", "state-leg"],
     kind: "data",
     title: "One set of candidate names: the standard's, for results, lists, joins and calculation",

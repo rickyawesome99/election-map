@@ -20,6 +20,7 @@ import datetime
 import hashlib
 import json
 import os
+import re
 import shutil
 import sys
 
@@ -79,12 +80,50 @@ def leg_files(std=None):
     return R.stateleg_files(ROOT, maps.chamber_at, maps.latest)
 
 
+_EXPORTED = False
+
+
 def current(name):
-    """Today's data as exported by scripts/standard/export-current.ts (needed until phase 5)."""
-    path = os.path.join(CUR, name)
-    if not os.path.exists(path):
-        sys.exit(f"{path} is missing: run `npx tsx --conditions=react-server scripts/standard/export-current.ts` first.")
-    return json.load(open(path))
+    """The district source modules (data/*.ts), dumped by scripts/standard/export-current.ts. The dump is
+    made again at the start of every build, so it is never older than the modules. It holds no results
+    and no people."""
+    global _EXPORTED
+    if not _EXPORTED:
+        import subprocess
+        done = subprocess.run(["npx", "tsx", "--conditions=react-server", "scripts/standard/export-current.ts"], cwd=ROOT, capture_output=True, text=True)
+        if done.returncode:
+            sys.exit("scripts/standard/export-current.ts failed:\n" + done.stderr[-2000:])
+        _EXPORTED = True
+    return json.load(open(os.path.join(CUR, name)))
+
+
+def leg_past(d):
+    """For each past legislative election on a superseded map: the districts its results file reports and the
+    winners in each. Read from data-entry/state-leg-results/; the map year comes from the district modules."""
+    map_year = {(x["abbr"], x["chamber"], x["year"]): x["mapYear"] for x in d["legMapYears"]}
+    folder = os.path.join(ROOT, "data-entry", "state-leg-results")
+    out = []
+    for f in sorted(os.listdir(folder)):
+        m = re.fullmatch(r"([A-Z]{2})-(\d{4})\.json", f)
+        if not m:
+            continue
+        st, year = m.group(1), int(m.group(2))
+        for chamber, block in json.load(open(os.path.join(folder, f), encoding="utf-8")).items():
+            out.append({"abbr": st, "year": year, "chamber": chamber, "mapYear": map_year.get((st, chamber, year)),
+                        "districts": {k: {"winners": sum(1 for c in (v.get("candidates") or []) if c.get("winner"))} for k, v in (block.get("districts") or {}).items()}})
+    return out
+
+
+def candidate_years(totals_dir):
+    """candidate id -> the years the person has a row in the race totals."""
+    years = collections.defaultdict(set)
+    if os.path.isdir(totals_dir):
+        for f in sorted(os.listdir(totals_dir)):
+            if re.fullmatch(r"\d{4}\.csv", f):
+                for r in read_csv(os.path.join(totals_dir, f)):
+                    if r["candidate_id"]:
+                        years[r["candidate_id"]].add(int(f[:4]))
+    return years
 
 
 # ── codes ────────────────────────────────────────────────────────────────────
@@ -97,9 +136,9 @@ def step_codes():
     add("office_name", "state_senate", "Legislature", "NE", "one chamber, nonpartisan ballot")
     # Statewide offices below governor: one code per office, and each state's own name for it.
     offices = collections.defaultdict(set)
-    for p in current("people.json")["statewide"]:
-        for r in p["races"]:
-            offices[I.office_code(r["office"])].add((p["abbr"], r["office"]))
+    for r in read_csv(os.path.join(ROOT, "data-entry", "statewide", "statewide_races.csv")):
+        office = re.sub(r"\s*\(abolished[^)]*\)", "", r["office"])  # as races_more._sw_office reads it
+        offices[I.office_code(office)].add((r["state"], office))
     generic = {"treasurer": "Treasurer", "auditor": "Auditor", "secretary_of_state": "Secretary of State", "insurance_commissioner": "Insurance Commissioner",
                "agriculture_commissioner": "Agriculture Commissioner", "comptroller": "Comptroller", "superintendent": "Superintendent of Public Instruction",
                "land_commissioner": "Land Commissioner", "labor_commissioner": "Labor Commissioner", "public_service_commission": "Public Service Commission",
@@ -233,7 +272,7 @@ def step_districts():
         if cur["totalSeats"] and total != cur["totalSeats"]:
             seats_gap.append(f"{abbr} {chamber} current map: districts carry {total} seats, chamber has {cur['totalSeats']}")
     past = collections.defaultdict(lambda: collections.defaultdict(int))  # (abbr, chamber, mapYear) -> key -> max winners
-    for x in d["legPast"]:
+    for x in leg_past(d):
         if x["mapYear"] is None:
             continue
         for k, v in x["districts"].items():
@@ -306,22 +345,11 @@ def step_candidates():
     check("an old address is not also a current id", [a["old_id"] for a in aliases if a["old_id"] in all_ids])
     check("an old address leads to a person on the list", [a for a in aliases if a["candidate_id"] not in all_ids])
     check("an old address leads to one person", [k for k, c in collections.Counter(a["old_id"] for a in aliases).items() if c > 1])
-    # Years come from the standard's own totals once they exist (phase 2); until then from today's pages.
-    years = collections.defaultdict(set)
-    people_path = os.path.join(CUR, "people.json")
-    if os.path.exists(people_path):
-        d = json.load(open(people_path))
-        old_to_id = {a["old_id"]: a["candidate_id"] for a in aliases}
-        for kind in ("federal", "leg"):
-            for p in d[kind]:
-                cid = p["slug"] if p["slug"] in all_ids else old_to_id.get(p["slug"])
-                for r in p["races"]:
-                    years[cid].add(r["year"])
-        for p in d["statewide"]:
-            slug = p["federalSlug"] or p["legSlug"] or p["ownSlug"]
-            cid = slug if slug in all_ids else old_to_id.get(slug)
-            for r in p["races"]:
-                years[cid].add(r["year"])
+    # A person's first and last year are the years of their rows in the race totals. The races step writes
+    # them again from the totals it builds; here they come from the totals already staged or accepted, so the
+    # file is whole when this step runs alone. No name is matched on these years.
+    staged_totals = os.path.join(STAGE, "totals")
+    years = candidate_years(staged_totals if os.path.isdir(staged_totals) else os.path.join(STD, "totals"))
     rows = []
     for cid in sorted(all_ids):
         ys = years.get(cid, set())
@@ -352,6 +380,7 @@ EDIT_COLUMNS = {
     "candidate_rulings.csv": ["state", "spelling_a", "spelling_b", "ruling", "evidence"],
     "party_assignments.csv": ["race_id", "candidate_id", "party", "basis", "evidence"],
     "candidate_in_race.csv": ["race_id", "name_as_filed", "candidate_id", "basis"],
+    "slots.csv": ["race_id", "candidate_id", "slot", "basis"],
 }
 SOURCE_KINDS = ["state_certified", "county_official", "state_unofficial", "compiled", "press"]
 LEVELS = ["race", "county", "district", "precinct"]
@@ -422,7 +451,10 @@ def step_races():
     import races_more as M
     seats = M.Seats(read_csv(os.path.join(STAGE, "places", "districts.csv")))
     file26, sw_written = [], []
-    r26, t26, a26, p26, not_up, src26 = M.results_2026(ROOT, names, seats, FIPS_STATE, file26)
+    slot_rows = read_csv(os.path.join(EDITS, "slots.csv"))
+    r26, t26, a26, p26, not_up, src26 = M.results_2026(ROOT, names, seats, FIPS_STATE, file26, {(x["race_id"], x["candidate_id"]): x["slot"] for x in slot_rows}, first_rounds)
+    in_26 = {(t[0], t[2]) for t in t26}
+    check("a slot row names a candidate of the race and a slot", [(x["race_id"], x["candidate_id"], x["slot"]) for x in slot_rows if (x["race_id"], x["candidate_id"]) not in in_26 or x["slot"] not in ("D", "R", "O")])
     rsw, tsw, asw, psw, srcsw = M.statewide(ROOT, names, carried, sw_written)
     races, totals, aliases = races + r26 + rsw, totals + t26 + tsw, aliases + a26 + asw
     list_cands, list_counties = [], []
@@ -509,6 +541,11 @@ def step_races():
         ids_y = {r[0] for r in races if r[1] == y}
         write_csv(f"totals/{y}.csv", R.TOTAL_COLS, sorted((t for t in totals if t[0] in ids_y), key=lambda t: (t[0], t[1])))  # stable: within a round, the order the source lists them
     write_csv("race_aliases.csv", R.ALIAS_COLS, sorted(aliases))
+    # First and last year of each person, from the totals just written.
+    years = candidate_years(os.path.join(STAGE, "totals"))
+    cands = read_csv(os.path.join(STAGE, "candidates.csv"))
+    write_csv("candidates.csv", ["candidate_id", "name", "states", "first_year", "last_year"],
+              [(c["candidate_id"], c["name"], c["states"], min(years[c["candidate_id"]]) if years.get(c["candidate_id"]) else "", max(years[c["candidate_id"]]) if years.get(c["candidate_id"]) else "") for c in cands])
     return {"races": len(races), "totals rows": len(totals), "race_aliases.csv": len(aliases), "corrections on file": on_file, "corrections applied": applied}
 
 
@@ -545,8 +582,8 @@ def step_county():
     sp, spc, spf, p4 = C.special_counties(ROOT, RR, C.county_names(county_rows), alias["special election id"], have, {r["county_id"]: r["name"] for r in county_rows})
     third_base = rows + hp
     added, tc, tf, p5 = C.third_candidates(ROOT, RR, third_base, lambda n, st, y, rid: (lambda cid: (cid, names.name.get(cid, n)))(names.resolve(n, st, y, rid) or ""))
-    r26, c26, f26, p6 = C.results_2026(ROOT, RR, counties, alias["2026 results key"], race_source)
-    fr, fr_used, p7 = C.first_rounds(ROOT, RR, counties, alias["past results key"])
+    r26, c26, f26, p6, rounds26 = C.results_2026(ROOT, RR, counties, alias["2026 results key"], race_source)
+    fr, fr_used, p7 = C.first_rounds(ROOT, RR, counties, alias["past results key"], rounds26)
     # One round of a race is held once: per-candidate rows are kept over the same round's two-side rows.
     store_of = {(f[5], f[6]): f[0] for f in filed}
     store_of.update({(d[0], d[1]): d[9] for d in pieces})
@@ -631,10 +668,18 @@ def step_county():
         for rnd, lst in ts.items():
             for t in lst:
                 fr_names[(rid, rnd, t["name_as_filed"])] = t["candidate"]
+    fr_ids = {(rid, rnd, t["candidate_id"]): t["candidate"] for rid, ts in RR.rounds.items() for rnd, lst in ts.items() for t in lst if t["candidate_id"]}
+
+    def fr_other_spelling(rid, rnd, name):
+        # a 2026 round filed from the results file spells a candidate its own way: the person is the same
+        if not rid.startswith("2026-") or name == "Write-ins":
+            return name
+        return fr_ids.get((rid, rnd, names.resolve(name, rid.split("-")[1], 2026, rid)), name)
+
     write_csv("county/first_rounds.csv", ["old_key", "race_id", "round", "date", "label", "runoff_date", "mode", "source"],
               [[k, rid, rnd, fr_doc[k]["date"], fr_doc[k]["label"], fr_doc[k].get("runoffDate", ""), fr_doc[k].get("mode", ""), fr_doc[k]["source"]] for k, rid, rnd in fr_used])
     write_csv("county/first_round_candidates.csv", ["old_key", "position", "name", "party", "votes", "candidate"],
-              [[k, i, c["name"], c["party"], c["votes"], fr_names.get((rid, rnd, c["name"]), c["name"])] for k, rid, rnd in fr_used for i, c in enumerate(fr_doc[k]["candidates"])])
+              [[k, i, c["name"], c["party"], c["votes"], fr_names.get((rid, rnd, c["name"])) or fr_other_spelling(rid, rnd, c["name"])] for k, rid, rnd in fr_used for i, c in enumerate(fr_doc[k]["candidates"])])
     write_csv("county/house_county_notes.csv", ["year", "place_id", "same_party_note", "votes_known", "dem_pct", "rep_pct", "margin"], sorted(C.house_county_notes(ROOT)))
     return {"county rows": len(rows), "carried figures": len(carried), "years": len(out), **extra}
 
@@ -994,10 +1039,11 @@ def main():
         cur = race_files()
         import races_more as M
         names = R.Names(read_csv(os.path.join(EDITS, "candidate_names.csv")), read_csv(os.path.join(STD, "candidates.csv")), read_csv(os.path.join(EDITS, "candidate_in_race.csv")))
-        R.federal(cur, json.load(open(os.path.join(ROOT, "data", "firstRoundResults.json"))), names, FIPS_STATE)
+        first_rounds = json.load(open(os.path.join(ROOT, "data", "firstRoundResults.json")))
+        R.federal(cur, first_rounds, names, FIPS_STATE)
         R.stateleg(leg_files(STD), names)
         seats = M.Seats(read_csv(os.path.join(STD, "places", "districts.csv")))
-        r26, t26, _, _, _, _ = M.results_2026(ROOT, names, seats, FIPS_STATE)
+        r26, t26, _, _, _, _ = M.results_2026(ROOT, names, seats, FIPS_STATE, first_rounds=first_rounds)
         rsw, tsw, asw, _, _ = M.statewide(ROOT, names)
         M.specials(ROOT, names, seats, r26 + rsw, t26 + tsw, {a[0]: a[1] for a in asw})
         added, joined, held = R.add_new_candidates(names.misses, os.path.join(EDITS, "candidate_names.csv"), os.path.join(EDITS, "candidate_aliases.csv"), datetime.date.today().isoformat())

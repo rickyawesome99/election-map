@@ -3,7 +3,7 @@ import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import { countyCarried, countySums } from "./countyRecords";
 import { countyCarriedRows, countyColumns, countyFileRows, housePieceRows } from "./countyTables";
-import { shownName, countyRows, raceAliasRows, results2026FileRows, sourceDetailRows, specialDetailRows, standardTotals, statewideFileRows, type Row } from "./tables";
+import { shownName, countyRows, raceAliasRows, results2026CountyRounds, results2026FileRows, results2026OwnRounds, sourceDetailRows, specialDetailRows, standardTotals, statewideFileRows, type Row } from "./tables";
 import { fromSnapshot } from "./snapshot";
 
 // County results as rows of the county files the site reads while it runs, built from
@@ -98,20 +98,23 @@ export function results2026CountyFileRows(): Row[] {
     const source = new Map<string, string>();
     for (const s of sourceDetailRows()) if (s.race_id.startsWith("2026-")) source.set(s.race_id, s.source_as_written);
     const asFiled = new Map<string, Row>();
-    for (const t of standardTotals(2026)) if (t.round === "general") { asFiled.set(`${t.race_id}|${t.candidate_id}|${t.candidate}`, t); }
+    const ownRound = results2026OwnRounds();
+    // the file's own spelling of a candidate wins over another round's
+    for (const own of [false, true]) for (const t of standardTotals(2026)) if ((t.round === ownRound.get(t.race_id)) === own) { asFiled.set(`${t.race_id}|${t.candidate_id}|${t.candidate}`, t); }
     const names = new Map(countyRows().map((c) => [c.county_id, c.name]));
     const carriedName = new Map<string, string>();
     for (const r of countyCarriedRows()) if (r.store === "results_2026" && r.field === "name") carriedName.set(r.place_id, r.on_file);
     const c = countyColumns(2026);
     const out: Row[] = [];
     if (!c) return out;
+    const countyRound = results2026CountyRounds(c);
     // county totals first
     const totals = new Map<string, number>();
-    for (let i = 0; i < c.rows; i++) if (c.round[i] === "general" && file.has(c.race_id[i])) { const k = `${c.race_id[i]}|${c.place_id[i]}`; totals.set(k, (totals.get(k) ?? 0) + c.votes[i]); }
+    for (let i = 0; i < c.rows; i++) if (c.round[i] === countyRound.get(c.race_id[i]) && file.has(c.race_id[i])) { const k = `${c.race_id[i]}|${c.place_id[i]}`; totals.set(k, (totals.get(k) ?? 0) + c.votes[i]); }
     const carried = countyCarried();
     // races in the order of the 2026 races file; within a race the counties by code, each county's candidates as its source lists them
     const start = new Map<string, number[]>();
-    for (let i = 0; i < c.rows; i++) if (c.round[i] === "general" && file.has(c.race_id[i])) (start.get(c.race_id[i]) ?? start.set(c.race_id[i], []).get(c.race_id[i])!).push(i);
+    for (let i = 0; i < c.rows; i++) if (c.round[i] === countyRound.get(c.race_id[i]) && file.has(c.race_id[i])) (start.get(c.race_id[i]) ?? start.set(c.race_id[i], []).get(c.race_id[i])!).push(i);
     for (const f of results2026FileRows()) {
       for (const i of start.get(f.standard_race_id) ?? []) {
         if (c.candidate[i] === "Other candidates") continue;

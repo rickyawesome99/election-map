@@ -1,14 +1,10 @@
 import "server-only";
-import { readFileSync } from "node:fs";
-import { join } from "node:path";
-import { parseCsv } from "@/lib/turnout";
 import { results2026CandidateRows, results2026RaceRows } from "@/lib/standard/results2026";
 import { stateLegDistricts, UNICAMERAL_STATES, type Chamber, type StateLegDistrict } from "@/data/stateLegDistricts";
 import { stateLegCandidates2026 } from "@/data/stateLegCandidates2026";
 import type { StateLegChamberResults, StateLegDistrictResult } from "@/lib/stateLegResultTypes";
 import { vacatedParties } from "@/lib/stateLegSpecials2026";
 import { chamberMarginYear, type ChamberMarginYear } from "@/lib/stateLegChamberMargin";
-import { candidateSpellings, shownCandidate } from "@/lib/standard/names";
 import { personKey, type AtlasChamberResults2026, type AtlasRace2026, type AtlasResult2026, type AtlasResultCandidate2026, type PartySeats } from "@/lib/stateLegAtlas";
 
 // ── 2026 state-legislative results for the legislature pages ──────────────────
@@ -20,24 +16,18 @@ import { personKey, type AtlasChamberResults2026, type AtlasRace2026, type Atlas
 // these counts are still moving. The legislature pages read this module instead (the chamber
 // header directly, the explorer and district pages through the atlas slices).
 //
-// Calls and "about x% counted" come from the AP snapshot beside the results (results_2026_state_leg.csv):
-// a race the official feed does not call takes AP's call, and the counted share is AP's expected-vote
-// estimate scaled to the count on file. A race nobody has called shows its leaders and no winner mark.
+// Winners are the standard's: the results file's call, or the leaders of the count where it names none
+// (the build marks them; see "winner" in a race's note). A count from a state office or a certified count is
+// complete. Nothing here reads the saved AP snapshot (results_2026_state_leg.csv).
 
 export const RESULTS_YEAR = 2026;
 
 const num = (v: string | undefined) => Number(v) || 0;
-const NOT_A_PERSON = /write.?in|scatter|blank|void|under.?vote|over.?vote|none of/i;
+// The standard's rule (scripts/standard/races.py NON_CANDIDATE): "Blanks" is a line, Emily Blanks is a person.
+const NOT_A_PERSON = /\bwrite.?ins?\b|\bscatter(?:ing|ed)?\b|^blanks?(?: (?:votes?|ballots?))?$|^void(?: (?:votes?|ballots?))?$|\bunder.?votes?\b|\bover.?votes?\b|none of/i;
 const tidy = (s: string) => s.replace(/\s+/g, " ").trim();
 const zero = (): PartySeats => ({ D: 0, R: 0, I: 0 });
 const seatParty = (p: string): keyof PartySeats => (p === "D" || p === "R" ? p : "I");
-
-/** The AP snapshot's seat label as the results files key it (scripts/results_2026/common.py nyt_seat). */
-function apSeat(label: string): string {
-  const m = /^(?:District|Position)\s+(\d+)([A-Z]?)(?:\s*-\s*Position\s+(\d+))?$/.exec(label.trim());
-  if (m) return String(parseInt(m[1], 10)) + m[2] + (m[3] ? `-P${m[3]}` : "");
-  return label.toLowerCase().replace(/[^a-z0-9]/g, "");
-}
 
 const LABELS: Record<string, string | undefined> = {
   IND: "Independent", LIB: "Libertarian", L: "Libertarian", GRE: "Green", G: "Green", NP: "Nonpartisan", PRG: "Progressive",
@@ -77,7 +67,6 @@ function seatResolver(roster: StateLegDistrict[]): (seat: string) => { key: stri
   };
 }
 
-type ApRow = { status: string; winners: string[]; pctExpected: number | null; total: number };
 
 type Loaded = {
   byChamber: Map<string, Map<string, AtlasResult2026>>;
@@ -100,20 +89,6 @@ function load(): Loaded {
     if (!candRows.has(c.race_id)) candRows.set(c.race_id, []);
     candRows.get(c.race_id)!.push(c);
   }
-  const ap = new Map<string, ApRow>();
-  for (const a of parseCsv(readFileSync(join(process.cwd(), "data-entry", "results_2026_state_leg.csv"), "utf8"))) {
-    if (a.race_type.includes("Primary")) continue;
-    const id = `${a.state}-${a.chamber === "house" ? "H" : "S"}-${apSeat(a.seat)}${a.race_type.includes("Special") ? "-SP" : ""}`;
-    ap.set(id, {
-      status: a.status,
-      winners: a.winners ? a.winners.split("; ").map((w) => w.replace(/\s*\([^)]*\)$/, "")) : [],
-      pctExpected: a.pct_expected === "" ? null : Number(a.pct_expected),
-      total: num(a.total_votes),
-    });
-  }
-  // AP and the sources disagree on which of a seat's races is the special (CO SD-17, VA HD-20).
-  const apFor = (id: string) => ap.get(id) ?? ap.get(id.endsWith("-SP") ? id.slice(0, -3) : `${id}-SP`);
-
   const resolvers = new Map<string, ReturnType<typeof seatResolver>>();
   const grouped = new Map<string, Map<string, AtlasRace2026[]>>();
   const unmatched: string[] = [];
@@ -138,8 +113,10 @@ function load(): Loaded {
     const named: (AtlasResultCandidate2026 & { flagged: boolean })[] = [];
     for (const c of rows) {
       const votes = num(c.votes);
-      if (c.party_simple === "W" || NOT_A_PERSON.test(c.candidate)) { others += votes; continue; }
-      const name = tidy(c.candidate);
+      // A write-in line is not a candidate, unless it won the seat (Tennessee House 93, 2026).
+      const wonAsWriteIn = c.standard_winner === "1" && / \(write-in\)$/i.test(c.candidate);
+      if ((c.party_simple === "W" || NOT_A_PERSON.test(c.candidate)) && !wonAsWriteIn) { others += votes; continue; }
+      const name = tidy(c.candidate.replace(/ \(write-in\)$/i, ""));
       const listed = field.find((f) => personKey(f.name) === personKey(name));
       // Nebraska's ballot is nonpartisan: each candidate counts for their known affiliation (the 2026 field's).
       const simple = r.state === "NE" && listed ? listed.party : c.party_simple === "D" || c.party_simple === "R" ? c.party_simple : "O";
@@ -148,7 +125,7 @@ function load(): Loaded {
         name, party: simple, ...(label ? { partyLabel: label } : {}),
         votes: total > 0 ? votes : null, pct: total > 0 ? (votes / total) * 100 : null,
         ...(c.incumbent === "1" || listed?.incumbent || sitting.some((s) => personKey(s.name) === personKey(name)) ? { incumbent: true } : {}),
-        flagged: c.called_winner === "1",
+        flagged: c.standard_winner === "1", // the standard's winner: the file's call, or the leader of the count where it names none
       });
     }
     // A seat settled without a general (Florida, Oklahoma, Hawaii): no candidate rows, only the name.
@@ -161,22 +138,6 @@ function load(): Loaded {
     }
     named.sort((a, b) => (b.votes ?? 0) - (a.votes ?? 0));
 
-    // The call: the feed's, else AP's when every AP winner is found among the candidates. A race
-    // for several seats can be called for some of them; it is called once all are.
-    const apRow = apFor(r.race_id);
-    if (!named.some((c) => c.flagged) && apRow?.status === "called" && apRow.winners.length) {
-      // AP writes its own spelling; the candidates carry the standard's name, so try every spelling on file.
-      // Hyphens and apostrophes come and go between sources ("Fluker Reid", "O'Neal"/"Oneal").
-      const key = (n: string) => personKey(n.replace(/['’]/g, "").replace(/-/g, " "));
-      const keysOf = (n: string) => new Set([n, ...candidateSpellings(n, r.state)].map(key));
-      const last = (k: string) => k.split(" ").pop();
-      const hits = apRow.winners.map((w) => {
-        const wk = key(w), ws = key(shownCandidate(w, r.state));
-        return named.find((c) => !c.flagged && (keysOf(c.name).has(wk) || key(c.name) === ws))
-          ?? named.find((c) => !c.flagged && [...keysOf(c.name)].some((k) => last(k) === last(wk)));
-      });
-      if (hits.every(Boolean)) for (const h of hits) h!.flagged = true;
-    }
     const won = named.filter((c) => c.flagged);
     const called = won.length > 0 && won.length >= Math.min(seats, named.length);
     // Who holds the seats: the called winners, then whoever leads for any seat still open; an
@@ -190,7 +151,7 @@ function load(): Loaded {
     // A runoff's count is complete; AP's snapshot row is still the first round, so it says nothing about it.
     const counted = total <= 0 ? null
       : / runoff\)$/.test(r.source) ? 1
-      : apRow?.pctExpected ? Math.min(1, (apRow.pctExpected / 100) * (apRow.total > 0 ? total / apRow.total : 1))
+      : r.source_kind !== "ap" ? 1
       : feedPct && feedPct > 0 ? Math.min(1, feedPct / 100)
       : null;
 

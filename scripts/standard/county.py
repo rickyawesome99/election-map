@@ -300,8 +300,12 @@ def results_2026(root, R, counties, alias, race_source):
     total is its "Other candidates" row."""
     rows, carried, filed, problems = [], [], [], []
     by_place = collections.defaultdict(list)
+    file_total = collections.Counter()
     for pos, r in enumerate(csv.DictReader(open(os.path.join(root, "data-entry", "results-2026", "counties.csv"), encoding="utf-8"))):
+        if not by_place[(r["office"], r["race_id"], r["county_fips"])]:
+            file_total[(r["office"], r["race_id"])] += _int(r["county_total"])
         by_place[(r["office"], r["race_id"], r["county_fips"])].append((pos, r))
+    round_of = {}
     merged = collections.defaultdict(list)
     for (office, old, fips), lines in by_place.items():
         merged[(office, old, AK_2026.get(fips, fips))].append((fips, lines))
@@ -310,10 +314,27 @@ def results_2026(root, R, counties, alias, race_source):
         if not rid:
             problems.append(f"2026 {office} {old}: county rows and no race")
             continue
-        named = {t["name_as_filed"]: t for t in R.rounds[rid]["general"] if t["name_as_filed"]}
+        # The round the county file holds: the race's round whose votes are nearest the file's (Alaska's House
+        # counties are the first choices, Louisiana's runoff seats the runoff). Its candidates are found under any
+        # spelling the race files them by.
+        if rid not in round_of:
+            size = {x: sum(_int(t["votes"]) for t in ts) for x, ts in R.rounds[rid].items()}
+            own = "general" if "general" in size else R.race[rid]["deciding_round"]  # the round the 2026 results file's own lines are
+            round_of[rid] = min(size, key=lambda x: (abs(size[x] - file_total[(office, old)]), x != own)) if size else "general"
+        rnd = round_of[rid]
+        in_round = {t["candidate_id"]: t for t in R.rounds[rid].get(rnd, []) if t["candidate_id"]}
+        named = {}
+        for ts in R.rounds[rid].values():
+            for t in ts:
+                if t["name_as_filed"]:
+                    named.setdefault(t["name_as_filed"], in_round.get(t["candidate_id"], t))
+        named.update({t["name_as_filed"]: t for t in R.rounds[rid].get(rnd, []) if t["name_as_filed"]})
         if place not in counties:
             problems.append(f"2026 {office} {old}: {place!r} is not a county")
-        source = race_source.get(rid, SOURCE_COUNTY)
+        # the source of the 2026 results file's own lines (a round added from another list has its own)
+        own_round = "general" if "general" in R.rounds[rid] else R.race[rid]["deciding_round"] if rid in R.race else "general"
+        source = next((t["source"] for t in R.rounds[rid].get(own_round, [])), None) if rid in race_source else None
+        source = source or race_source.get(rid, SOURCE_COUNTY)
         votes = collections.OrderedDict()
         total = 0
         for fips, lines in parts:
@@ -322,9 +343,9 @@ def results_2026(root, R, counties, alias, race_source):
                 problems.append(f"2026 {office} {old} {fips}: more than one county total on file")
             for pos, r in lines:
                 votes[r["candidate"]] = votes.get(r["candidate"], 0) + _int(r["votes"])
-                filed.append(["results_2026", "2026", r["state"], fips, r["county_name"], rid, "general", pos])
+                filed.append(["results_2026", "2026", r["state"], fips, r["county_name"], rid, rnd, pos])
             if fips != place:
-                carried.append(["results_2026", rid, "general", place, "filed_under", fips, _int(lines[0][1]["county_total"])])
+                carried.append(["results_2026", rid, rnd, place, "filed_under", fips, _int(lines[0][1]["county_total"])])
         listed = 0
         for name, v in votes.items():
             t = named.get(name)
@@ -332,17 +353,17 @@ def results_2026(root, R, counties, alias, race_source):
                 # a line the county file has and the race file does not (a write-in total): kept under its own name
                 problems.append(f"2026 {rid} {place}: {name!r} is not a candidate of the race")
                 t = {"candidate_id": "", "candidate": name, "party": "W" if "write" in name.lower() else "O", "slot": "O"}
-            rows.append([rid, "general", place, t["candidate_id"], t["candidate"], t["party"], t["slot"], v, "", source])
+            rows.append([rid, rnd, place, t["candidate_id"], t["candidate"], t["party"], t["slot"], v, "", source])
             listed += v
         if total > listed:
-            rows.append([rid, "general", place, "", OTHER, "O", "O", total - listed, "", source])
+            rows.append([rid, rnd, place, "", OTHER, "O", "O", total - listed, "", source])
         elif listed > total:
-            carried.append(["results_2026", rid, "general", place, "total_votes", total, listed])
-    return rows, carried, filed, problems
+            carried.append(["results_2026", rid, rnd, place, "total_votes", total, listed])
+    return rows, carried, filed, problems, {(rid, rnd) for rid, rnd in round_of.items() if rnd != "general"}
 
 
 # ── First rounds: every candidate, per county ────────────────────────────────
-def first_rounds(root, R, counties, alias):
+def first_rounds(root, R, counties, alias, on_file=()):
     """data/firstRoundResults.json: the first count of a race decided by a runoff or by ranked choice."""
     import json
     rows, problems, used = [], [], []
@@ -365,6 +386,8 @@ def first_rounds(root, R, counties, alias):
             rnd = fits[0]
             by_name = {t["name_as_filed"]: t for t in R.rounds[rid][rnd]}
         used.append([key, rid, rnd])
+        if (rid, rnd) in on_file:
+            continue  # the 2026 county file already holds this round's counties (the first-round file was built from it)
         for c in fr.get("counties", []):
             place = c["fips"]
             if place not in counties:

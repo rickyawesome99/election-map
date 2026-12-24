@@ -7,5 +7,5 @@ export const rcvPartyVote: RcvPartyVote[] = [
   {"year": 2022, "office": "G", "seat": "AK", "dem": 63851, "rep": 144449, "total": 263752, "demCandidates": 1, "repCandidates": 2},
   {"year": 2022, "office": "H", "seat": "AK-01", "dem": 128553, "rep": 129379, "total": 263610, "demCandidates": 1, "repCandidates": 2},
   {"year": 2022, "office": "H", "seat": "ME-02", "dem": 153074, "rep": 141260, "total": 316382, "demCandidates": 1, "repCandidates": 1},
-  {"year": 2024, "office": "H", "seat": "AK-01", "dem": 156245, "rep": 159550, "total": 328805, "demCandidates": 2, "repCandidates": 1},
+  {"year": 2024, "office": "H", "seat": "AK-01", "dem": 156245, "rep": 159550, "total": 329555, "demCandidates": 2, "repCandidates": 1},
 ];

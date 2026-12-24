@@ -1,6 +1,6 @@
 """civicAPI race payloads (raw/civicapi/race/<id>.json.gz) → Rows.
 
-Federal and governor races take their seat from data-entry/results_2026_seats.csv by civic_id, so
+Federal and governor races take their seat from data-entry/seats_2026.csv by civic_id, so
 the Senate specials (FL, OH) stay apart from regular seats. State-leg seats come from the feed's
 district code ("WI-AD-025" → "25", "ID-HD-034A" → "34A"); WA's position is only in the election
 name. Nebraska's unicameral ("NE-UL-24") is state_senate, as in our other state-leg files.
@@ -19,7 +19,7 @@ COUNTY_TYPES = {"County", "Borough", "Parish", "Census Area", "Independent City"
 
 def federal_seats():
     out = {}
-    with (ENTRY / "results_2026_seats.csv").open() as f:
+    with (ENTRY / "seats_2026.csv").open() as f:
         for r in csv.DictReader(f):
             seat = str(int(r["race_id"][2:])) if r["office"] == "house" else ""
             out[r["civic_id"]] = (r["office"], r["state"], seat, int(r["special"]))

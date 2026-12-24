@@ -1,19 +1,15 @@
 import "server-only";
-import { readFileSync } from "node:fs";
-import { join } from "node:path";
-import { parseCsv } from "@/lib/turnout";
 import { forecast2026Document } from "@/lib/standard/forecast2026";
 import { results2026CountyFileRows } from "@/lib/standard/countyFiles";
 import type { CountyMapEntry } from "@/components/PastElectionCountyMap";
-import { results2026SeatRows } from "@/lib/results2026Seats";
+import { results2026CountyRows, results2026SeatRows } from "@/lib/results2026Seats";
 
 // ── 2026 results for the race pages ───────────────────────────────────────────
-// The saved post-election results (data-entry/results_2026_seats.csv + results_2026_counties.csv,
-// written by the hand-run `npm run results-snapshot`, see lib/resultsSnapshot.ts), shaped for a
-// race page's results section (headed 2026 Election). Nothing here touches the live feed: a page shows what the
-// files hold. The forecast these replaced is archived in data/forecast-2026/ (the archive_ tables).
+// The official 2026 results in data/standard/ (seat and county rows from lib/results2026Seats.ts), shaped
+// for a race page's results section (headed 2026 Election). Nothing here reads the election-night feed or
+// its saved files. The forecast these replaced is archived in data/forecast-2026/ (the archive_ tables).
 //
-// The CSVs' dem_/rep_ columns are SLOTS and, where a party runs several candidates (Alaska's top
+// The rows' dem_/rep_ columns are SLOTS and, where a party runs several candidates (Alaska's top
 // four, Louisiana's open primary), the slot carries the party's whole bloc. A candidate row here
 // takes the candidate's own count from the `candidates` column instead, so the shares on the page
 // are each person's, and the other candidates fill "Others" or, at MIN_OWN_ROW_PCT, their own row.
@@ -126,12 +122,12 @@ let cache: Map<string, RaceResult2026> | null = null;
 
 function load(): Map<string, RaceResult2026> {
   if (cache) return cache;
-  const countyRows = parseCsv(readFileSync(join(process.cwd(), "data-entry", "results_2026_counties.csv"), "utf8"));
+  const countyRows = results2026CountyRows();
   const countiesByRace = new Map<string, CountyMapEntry[]>();
   for (const c of countyRows) {
     const total = num(c.total_votes);
     if (!c.fips || total <= 0) continue;
-    const dem = num(c.dem_votes), rep = num(c.rep_votes), pctIn = num(c.feed_pct_reporting);
+    const dem = num(c.dem_votes), rep = num(c.rep_votes);
     const key = `${c.office}|${c.race_id}`;
     if (!countiesByRace.has(key)) countiesByRace.set(key, []);
     countiesByRace.get(key)!.push({
@@ -140,7 +136,6 @@ function load(): Map<string, RaceResult2026> {
       result: {
         demVotes: dem, repVotes: rep, totalVotes: total,
         demPct: (dem / total) * 100, repPct: (rep / total) * 100, margin: ((rep - dem) / total) * 100,
-        ...(c.done !== "1" && pctIn > 0 && pctIn < 100 ? { reporting: `${Math.round(pctIn)}% in` } : {}),
       },
     });
   }
@@ -300,7 +295,7 @@ export function countyRaces2026(fips: string): CountyRace2026[] {
     const races = load();
     const seats = new Map(results2026SeatRows().map((r) => [`${r.office}|${r.race_id}`, r]));
     countyCache = new Map();
-    for (const c of parseCsv(readFileSync(join(process.cwd(), "data-entry", "results_2026_counties.csv"), "utf8"))) {
+    for (const c of results2026CountyRows()) {
       const key = `${c.office}|${c.race_id}`;
       const race = races.get(key), seat = seats.get(key);
       if (!c.fips || !race || !seat || num(c.total_votes) <= 0) continue;

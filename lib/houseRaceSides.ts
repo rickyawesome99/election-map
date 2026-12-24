@@ -4,7 +4,7 @@ import { join } from "path";
 import { results2026SeatRows } from "@/lib/results2026Seats";
 
 // Who sat in each slot of a U.S. House race, from the site's own race rows (data-entry/house_past_results.csv,
-// results_2026_seats.csv). The precinct files hold a House race by SLOT: its top two in the D and R columns whatever
+// lib/results2026Seats.ts). The precinct files hold a House race by SLOT: its top two in the D and R columns whatever
 // their party, so a race with no Democrat (WI-8 2022: Gallagher and a Libertarian) looks contested there. Anything
 // that needs to know whether a House race really had a Democrat and a Republican reads it here.
 //

@@ -334,7 +334,10 @@ def results_2026(S):
         rc = S.race[rid]
         if f["contest"] == "not_on_ballot":
             continue  # won without a general: the winner's name only, checked by the build
-        got = [t for t in S.rows.get((rid, "general"), []) if t["name_as_filed"]]
+        got = [t for t in S.rows.get((rid, "general"), []) or S.rows.get((rid, rc["deciding_round"]), []) if t["name_as_filed"]]
+        # winners the build marked from the count are not the file's
+        none_named = "the file names no winner" in rc["note"]
+        added = set(rc["note"].split("not named by the file: ", 1)[1].split(" | ")) if "not named by the file: " in rc["note"] else set()
         want = rows.get((f["office"], f["race_id"]), [])
         counted = rc["total_votes"] != "" or any(t["votes"] != "" for t in got)
         for c, t in zip(want, got):
@@ -347,7 +350,7 @@ def results_2026(S):
                 bad.append(f'party {c["party_simple"]} -> {simple}')
             if counted and int(c["votes"] or 0) != int(t["votes"] or 0):
                 bad.append("votes")
-            if (c["called_winner"] == "1") != bool(t["winner"]) or (c["incumbent"] == "1") != bool(t["incumbent"]):
+            if (c["called_winner"] == "1") != (bool(t["winner"]) and not none_named and t["name_as_filed"] not in added) or (c["incumbent"] == "1") != bool(t["incumbent"]):
                 bad.append("winner or incumbent")
             text = t["party_label"] or (t["party"] if t["party"] in "DR" else "")
             if c["party"] != text:

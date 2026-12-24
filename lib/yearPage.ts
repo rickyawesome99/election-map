@@ -1,4 +1,5 @@
 import "server-only";
+import { results2026RaceRows } from "@/lib/standard/results2026";
 import { pastFileRows } from "@/lib/standard/records";
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
@@ -194,12 +195,13 @@ function rawVote(office: RaceOffice, year: number): YearEnvironmentOffice["rawVo
   return a.totalVotes > 0 ? { dem: a.demVotes, rep: a.repVotes, total: a.totalVotes } : null;
 }
 
-/** Every legislative chamber's votes in the year, summed: state_leg.csv, or the saved 2026 results. */
+/** Every legislative chamber's votes in the year, summed: state_leg.csv, or the standard's 2026 results. */
 function legislatureRawVote(year: number): YearEnvironmentOffice["rawVotes"] {
   let dem = 0, rep = 0, total = 0;
   if (year === ELECTION_YEAR) {
-    for (const r of parseCsv(readFileSync(join(process.cwd(), "data-entry", "results_2026_state_leg.csv"), "utf8"))) {
-      if (r.race_type !== "General") continue;
+    // the official 2026 results in the standard, regular elections only
+    for (const r of results2026RaceRows()) {
+      if ((r.office !== "state_house" && r.office !== "state_senate") || r.special === "1") continue;
       dem += num(r.dem_votes); rep += num(r.rep_votes); total += num(r.total_votes);
     }
   } else {

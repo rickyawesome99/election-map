@@ -81,7 +81,7 @@ export default function TurnoutMethodology() {
           <Defs items={[
             { term: "Turnout", def: <>Votes cast in the race ÷ CVAP. Votes, not ballots: no state reports ballots cast consistently, and blank or spoiled ballots add nothing to a race. VEP and total ballots from the U.S. Elections Project are shown beside the state figures as a cross-check.</> },
             { term: "CVAP", def: <>Citizens 18 and over from ACS table B05003 (<Code>scripts/fetch-cvap.py</Code> → <Code>data-entry/cvap.csv</Code>), one five-year release per election year (2016 → 2012–16 … 2024 → 2020–24; 2025 reuses 2024). Districts come on the Congress each release reports — the lines the election was run on. Connecticut&apos;s counties after 2021 are the 2021 release scaled by the state&apos;s growth, since the Census now publishes planning regions there.</> },
-            { term: "First round", def: <>A race decided in a runoff or by ranked-choice rounds is counted at its first round (<Code>data-entry/turnout_first_round.csv</Code>, {first.length} races), the electorate that turned out; the race pages keep the decisive round. By-district figures for those races are the runoff round scaled to the first-round total.</> },
+            { term: "First round", def: <>A race decided in a runoff or by ranked-choice rounds is counted at its first round (the earlier round in <Code>data/standard/totals/</Code>, {first.length} races), the electorate that turned out; the race pages keep the decisive round. By-district figures for those races are the runoff round scaled to the first-round total.</> },
             { term: "Top race", def: <>The race with the most votes in a geography that year — the president in a presidential year; Senate, governor or the House total in a midterm. Drop-off is a race&apos;s votes as a share of it.</> },
             { term: "Unopposed seats", def: <>Shown as recorded (zero in FL, OK and LA, which tally no votes for an unopposed candidate) and flagged; the estimate imputes them as contested.</> },
           ]} />
@@ -227,7 +227,7 @@ export default function TurnoutMethodology() {
           files={[
             { path: "data-entry/cvap.csv", role: "CVAP and VAP by state, county and district, one ACS release per election year" },
             { path: "data-entry/vep_by_state.csv", role: "U.S. Elections Project VEP, VAP and total ballots by state, 2016–2024" },
-            { path: "data-entry/turnout_first_round.csv", role: "first-round totals for runoff and ranked-choice races, with sources" },
+            { path: "data/standard/totals/", role: "first-round totals for runoff and ranked-choice races (the round before the deciding one)" },
             { path: "data-entry/county_district_shares_2026.csv", role: `county → ${ELECTION_YEAR} district shares (2024 pieces or tract CVAP)` },
             { path: "lib/turnout.ts", role: "the data hub: statewide, by-district and county turnout entries and slices" },
             { path: "lib/turnoutModel.ts", role: `the ${ELECTION_YEAR} estimate, its constants and backtest` },

@@ -825,9 +825,9 @@ president,2024,WA,2024-WA-president,general,39
 president,2024,WI,2024-WI-president,general,72
 president,2024,WV,2024-WV-president,general,55
 president,2024,WY,2024-WY-president,general,23
-results_2026,2026,AK,2026-AK-governor,general,120
-results_2026,2026,AK,2026-AK-house-1,general,120
-results_2026,2026,AK,2026-AK-senate,general,120
+results_2026,2026,AK,2026-AK-governor,rcv_first,120
+results_2026,2026,AK,2026-AK-house-1,rcv_first,120
+results_2026,2026,AK,2026-AK-senate,rcv_first,120
 results_2026,2026,AL,2026-AL-governor,general,201
 results_2026,2026,AL,2026-AL-house-1,general,12
 results_2026,2026,AL,2026-AL-house-2,general,48
@@ -2603,8 +2603,8 @@ results_2026,2026,LA,2026-LA-house-1,general,32
 results_2026,2026,LA,2026-LA-house-2,general,50
 results_2026,2026,LA,2026-LA-house-3,general,66
 results_2026,2026,LA,2026-LA-house-4,general,75
-results_2026,2026,LA,2026-LA-house-5,general,48
-results_2026,2026,LA,2026-LA-house-6,general,22
+results_2026,2026,LA,2026-LA-house-5,runoff,48
+results_2026,2026,LA,2026-LA-house-6,runoff,22
 results_2026,2026,LA,2026-LA-senate,general,128
 results_2026,2026,MA,2026-MA-governor,general,56
 results_2026,2026,MA,2026-MA-house-1,general,15

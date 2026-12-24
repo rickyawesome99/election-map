@@ -1,6 +1,7 @@
 import "server-only";
 import { pastFileRows } from "@/lib/standard/records";
-import { existsSync, readFileSync } from "node:fs";
+import { standardRaces, standardTotals, type Row } from "@/lib/standard/tables";
+import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import { countyPresidentialData } from "@/lib/countyPresidentialData";
 import { countySenateData } from "@/lib/countySenateData";
@@ -31,7 +32,7 @@ import { houseStatewideFileRows } from "@/lib/standard/districtFiles";
 //     state reports consistently. Blank and spoiled ballots are therefore outside every figure.
 //   • Races decided in a runoff are counted at their FIRST ROUND (the November general), and
 //     ranked-choice races at their first-choice count — both are the electorate that turned out
-//     on election day. data-entry/turnout_first_round.csv holds those figures; the race pages
+//     on election day. The standard holds those rounds (loadFirstRound below); the race pages
 //     keep the decisive round.
 //   • An unopposed House seat is counted as recorded: 0 where the state does not tally votes
 //     for unopposed candidates (FL, OK, LA), its actual count where it does. Those seats are
@@ -139,12 +140,31 @@ let rawCache: Raw | null = null;
 const frKey = (office: string, state: string, year: number | string, seat: string) => `${office}|${state}|${year}|${seat}`;
 
 function loadFirstRound(): Map<string, FirstRoundOverride> {
+  // From the standard: a Senate, governor or House race decided in a runoff or a ranked-choice final round is
+  // counted at the round before it (the November vote, the first choices). The Senate seat number is the
+  // past-results file's, which the keys use.
   const out = new Map<string, FirstRoundOverride>();
-  if (!existsSync(join(process.cwd(), "data-entry", "turnout_first_round.csv"))) return out;
-  for (const r of parseCsv(readFileSync(join(process.cwd(), "data-entry", "turnout_first_round.csv"), "utf8"))) {
-    const votes = num(r.first_round_total);
-    if (votes == null) continue;
-    out.set(frKey(r.office, r.state, r.year, r.seat ?? ""), { votes, source: r.source ?? "", note: r.notes ?? "" });
+  const senateSeat = new Map<string, string>();
+  for (const r of pastFileRows("senate")) senateSeat.set(`${r.state_abbr}|${r.year}|${r.type === "Special" ? 1 : 0}`, r.seat);
+  for (const year of TURNOUT_YEARS) {
+    const later = new Map<string, Row>();
+    for (const r of standardRaces(year)) {
+      if ((r.office === "senate" || r.office === "governor" || r.office === "house") && (r.deciding_round === "runoff" || r.deciding_round === "rcv_final")) later.set(r.race_id, r);
+    }
+    if (!later.size) continue;
+    const first = new Map<string, { votes: number; round: string; source: string }>();
+    for (const t of standardTotals(year)) {
+      const race = later.get(t.race_id);
+      if (!race || t.round === race.deciding_round) continue;
+      const f = first.get(t.race_id) ?? { votes: 0, round: t.round, source: t.source };
+      f.votes += Number(t.votes) || 0;
+      first.set(t.race_id, f);
+    }
+    for (const [id, f] of first) {
+      const race = later.get(id)!;
+      const seat = race.office === "house" ? `${race.state}-${race.district.padStart(2, "0")}` : race.office === "senate" ? senateSeat.get(`${race.state}|${year}|${race.type === "special" ? 1 : 0}`) ?? "" : "";
+      out.set(frKey(race.office, race.state, year, seat), { votes: f.votes, source: f.source, note: `${f.round}; decided in the ${race.deciding_round} (${race.total_votes} votes)` });
+    }
   }
   return out;
 }

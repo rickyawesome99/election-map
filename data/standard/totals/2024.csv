@@ -5,6 +5,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2024-AK-house-1,rcv_first,mary-peltola,Mary Peltola,Mary Peltola,D,,D,152828,1,,mit_precinct_returns
 2024-AK-house-1,rcv_first,john-wayne-howe,John Wayne Howe,John Wayne Howe,O,,O,13010,,,mit_precinct_returns
 2024-AK-house-1,rcv_first,eric-hafner,Eric Hafner,Eric Hafner,D,,D,3417,,,mit_precinct_returns
+2024-AK-house-1,rcv_first,,Write-ins,Write-ins,O,Write-in,O,750,,,mit_precinct_returns
 2024-AK-president,general,kamala-harris,Kamala Harris,Kamala Harris,D,,D,140026,,,site_files_2026-12
 2024-AK-president,general,donald-trump,Donald Trump,Donald Trump,R,,R,184458,,1,site_files_2026-12
 2024-AK-president,general,,Other candidates,,O,,O,13693,,,site_files_2026-12

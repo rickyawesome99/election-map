@@ -44,7 +44,6 @@ class Names:
         self.exact, self.safe = {}, collections.defaultdict(set)
         self.shared = collections.defaultdict(set)
         self.name = {r["candidate_id"]: r["name"] for r in candidates_rows}
-        self.years = {r["candidate_id"]: (int(r["first_year"] or 0), int(r["last_year"] or 9999)) for r in candidates_rows}
         self.in_race = {(r["race_id"], r["name_as_filed"]): r["candidate_id"] for r in in_race_rows}
         for r in names_rows:
             if "shared spelling" in r["basis"]:
@@ -55,8 +54,8 @@ class Names:
         self.misses = collections.Counter()
 
     def resolve(self, spelling, state, year=None, rid=None):
-        """A spelling two people share is settled by a row in candidate_in_race.csv, or by the
-        year when only one of them was running then."""
+        """A spelling two people share is settled by a row in candidate_in_race.csv and by nothing else
+        (`year` is kept for the callers; it is not used to choose between people)."""
         if (rid, spelling) in self.in_race:
             return self.in_race[(rid, spelling)]
         if NON_CANDIDATE.search(spelling.strip()) or N.safe_key(spelling) in {"others", "other"} or len(spelling.strip()) < 3:
@@ -69,11 +68,6 @@ class Names:
             hit = self.safe.get((N.safe_key(spelling), st), set())
             if len(hit) == 1:
                 return next(iter(hit))
-        if year:
-            pool = self.shared.get((spelling, state)) or self.safe.get((N.safe_key(spelling), state), ())
-            live = [c for c in pool if self.years.get(c, (0, 9999))[0] <= year <= self.years.get(c, (0, 9999))[1]]
-            if len(live) == 1:
-                return live[0]
         self.misses[(spelling, state)] += 1
         return ""
 

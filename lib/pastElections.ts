@@ -387,7 +387,7 @@ function hasPage(r: PastResult): boolean {
 
 // ── The 2026 election ─────────────────────────────────────────────────────────
 // A 2026 race gets a page once it is called, built from the saved count the race page shows
-// (data-entry/results_2026_seats.csv + results_2026_counties.csv, refreshed by hand). The result is
+// (the official 2026 seat and county rows, lib/results2026Seats.ts). The result is
 // shaped as a PastResult and appended to the seat's list, so every list and link above treats it
 // like any other year. Left out until called: a race still to be decided (Louisiana's runoffs).
 //

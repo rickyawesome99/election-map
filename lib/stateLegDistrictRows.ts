@@ -14,7 +14,7 @@ import { pastFileRows } from "@/lib/standard/records";
  *   by each part's legislative votes; precincts with no race for the chamber by population.
  *
  * Coverage: the share of the row's votes cast in a Democrat-vs-Republican contest. U.S. House by
- * congressional district (who held each slot: data-entry/house_past_results.csv, results_2026_seats.csv),
+ * congressional district (who held each slot: data-entry/house_past_results.csv, lib/results2026Seats.ts),
  * the legislature by that year's own district (both parties with votes there). The uncontested part is
  * kept apart with its own presidential margin (nearest presidential year, ties to the later one) so the
  * model can impute it (user decision 2026-11-26: track coverage, impute the uncontested part).

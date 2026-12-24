@@ -73,7 +73,11 @@ FILE_2026_COLS = ["office", "state", "seat", "special", "race_id", "label", "con
                   "county_rows", "precinct_rows", "precinct_vote_share", "check_civicapi_total", "check_civicapi_diff_pct", "check_ap_total", "check_ap_diff_pct"]
 
 
-def results_2026(root, names, seats, fips_state, file_rows=None):
+def results_2026(root, names, seats, fips_state, file_rows=None, slots=None, first_rounds=None):
+    """`slots` (data/edits/slots.csv): (race id, candidate id) -> the slot a candidate holds where party alone does
+    not say (an independent standing in for a party, the second finalist of one party). `party` stays their own."""
+    slots = slots or {}
+    first_rounds = first_rounds or {}
     races, totals, aliases, problems, details = [], [], [], [], []
     file_rows = [] if file_rows is None else file_rows
     base = os.path.join(root, "data-entry", "results-2026")
@@ -97,6 +101,17 @@ def results_2026(root, names, seats, fips_state, file_rows=None):
         total = _int(r["total_votes"])
         source = KIND_SOURCE[r["source_kind"]]
         rows, listed = [], 0
+        # A race decided in a later round (data/firstRoundResults.json, as for 2012 to 2025): the file's lines are
+        # the deciding round, and the earlier count is added from the first-round file. Where the first choices
+        # decided a ranked-choice race, the file's lines are that round.
+        fr = first_rounds.get(f'house-{st}-{int(r["seat"]):02d}-2026' if office == "house" else f'{office}-{st}-2026' + ("-special" if kind == "special" else "")) if office in ("senate", "governor", "house") else None
+        rnd, first_name, date = "general", None, "2026-11-03"
+        if fr and fr.get("runoffDate"):
+            rnd, first_name, date = "runoff", ("primary" if "primary" in fr["label"].lower() else "general"), fr["runoffDate"]
+        elif fr and fr.get("mode") == "rcv":
+            rnd, first_name = "rcv_final", "rcv_first"
+        elif fr:
+            rnd = "rcv_first"
         if r["contest"] == "not_on_ballot":
             # A seat won without a general election (Florida, Oklahoma, Hawaii leave an unopposed
             # candidate off the ballot): the file has the winner's name and no candidate rows.
@@ -106,7 +121,7 @@ def results_2026(root, names, seats, fips_state, file_rows=None):
                 name, p = (m.group(1), m.group(2)) if m else (part.strip(), r["called_party"])
                 party = p if p in ("D", "R") else "O"
                 cid = names.resolve(name, st, 2026, rid)
-                rows.append([rid, "general", cid, names.name.get(cid, name), name, party, "" if party != "O" else p, party, "", "", 1, source])
+                rows.append([rid, rnd, cid, names.name.get(cid, name), name, party, "" if party != "O" else p, party, "", "", 1, source])
         for c in cands.get((office, r["race_id"]), []):
             ps = c["party_simple"]
             person = ps != "W" and not NON_CANDIDATE.search(c["candidate"].strip())  # a named write-in is a line, not a page
@@ -114,13 +129,33 @@ def results_2026(root, names, seats, fips_state, file_rows=None):
             party, _ = PARTY_26.get(ps, ("O", ""))
             label = c["party"] if c["party"] not in ("D", "R") or ps not in ("D", "R") else ""  # the party as the source prints it
             v = _int(c["votes"])
-            rows.append([rid, "general", cid, names.name.get(cid, c["candidate"]), c["candidate"], "W" if ps == "W" else party, label, party if party in "DR" else "O",
+            rows.append([rid, rnd, cid, names.name.get(cid, c["candidate"]), c["candidate"], "W" if ps == "W" else party, label, slots.get((rid, cid)) or (party if party in "DR" else "O"),
                          v if total else "", 1 if c["incumbent"] == "1" else "", 1 if c["called_winner"] == "1" else "", source])
             listed += v
-        note = ""
+        note, win_note = "", ""
+        # Winners the file does not name. A state office's own count names no winner (and the governor's ticket,
+        # which the file's call does not match); the feed stopped before every race was called. Where a race has a
+        # count, the candidates with the most votes hold its seats, unless the last of them is tied with the next
+        # or has no more votes than the candidates the file does not list.
+        if office in ("senate", "governor", "house", "state_house", "state_senate") and total and rows and r["contest"] != "not_on_ballot":
+            named = sorted((x for x in rows if x[4]), key=lambda x: -(x[8] or 0))
+            need = min(max(_int(r["vote_for"]), 1), len(named))
+            flagged = [x for x in named if x[10]]
+            if need and len(flagged) < need:
+                top = named[:need]
+                last, nxt = top[-1][8] or 0, (named[need][8] or 0) if len(named) > need else -1
+                if last > nxt and last > max(total - listed, 0) and all(any(x is t for t in top) for x in flagged):
+                    official = r["source_kind"] in ("direct", "certified")
+                    added = [x for x in top if not x[10]]
+                    for x in added:
+                        x[10] = 1
+                    if not flagged:
+                        win_note = f"winner: the leader of the {'official count' if official else 'count, which is not official'} (the file names no winner)"
+                    else:
+                        win_note = f"winners from the {'official count' if official else 'count, which is not official'}, not named by the file: " + " | ".join(x[4] for x in added)
         if total:
             if total > listed:
-                rows.append([rid, "general", "", "Other candidates", "", "O", "", "O", total - listed, "", "", source])
+                rows.append([rid, rnd, "", "Other candidates", "", "O", "", "O", total - listed, "", "", source])
             elif listed > total:
                 problems.append(f"{rid}: candidates {listed} exceed the file's total {total}")
                 note = f"the 2026 results file gives a total of {total}, {listed - total} fewer than its candidates"
@@ -129,7 +164,21 @@ def results_2026(root, names, seats, fips_state, file_rows=None):
         seats_n = max(_int(r["vote_for"]), 1)
         if r["flags"]:
             note = "; ".join(x for x in (note, "flags in the 2026 results file: " + r["flags"]) if x)
-        races.append([rid, 2026, "2026-11-03", st, office, district, post, seats_n, kind, "general", total or "", status, 1 if r["source_kind"] == "certified" else "", note])
+        note = "; ".join(x for x in (note, win_note) if x)  # last, so the names run to the end of the note
+        if first_name:
+            fr_source = "la_sos" if "Louisiana" in fr["source"] else "ak_doe" if "Alaska" in fr["source"] else source
+            inc = {x[2]: x[9] for x in rows if x[2]}
+            first_listed = 0
+            for c in fr["candidates"]:
+                p = c["party"]
+                person = p != "W" and not NON_CANDIDATE.search(c["name"].strip())
+                cid = names.resolve(c["name"], st, 2026, rid) if person else ""
+                party = p if p in "DRLG" else "I" if p in ("I", "N") else "O"
+                rows.append([rid, first_name, cid, names.name.get(cid, c["name"]), c["name"], "W" if p == "W" else party, "", slots.get((rid, cid)) or (party if party in "DR" else "O"), c["votes"], inc.get(cid, ""), "", fr_source])
+                first_listed += c["votes"]
+            if fr["total"] - first_listed > 0:
+                rows.append([rid, first_name, "", "Other candidates", "", "O", "", "O", fr["total"] - first_listed, "", "", fr_source])
+        races.append([rid, 2026, date, st, office, district, post, seats_n, kind, rnd, total or "", status, 1 if r["source_kind"] == "certified" else "", note])
         totals += rows
         aliases.append([f'results2026-{office}-{r["race_id"]}', rid, "2026 results key"])
         details.append([rid, r["source"], r["source_url"], r["fetched_at"], r["source_kind"], r["flags"], ""])
@@ -158,8 +207,9 @@ def roundtrip_2026(root, races, totals, aliases):
         if not rid:
             diffs.append(f'{r["office"]} {r["race_id"]}: no race id')
             continue
-        got = [t for t in rows[rid] if t[1] == "general"]
-        d, rp, tot = (sum(t[8] or 0 for t in got if t[7] == s) for s in "DR"), None, sum(t[8] or 0 for t in got)
+        # the file's lines: the general election, or the deciding round where the race has no round of that name
+        got = [t for t in rows[rid] if t[1] == "general"] or [t for t in rows[rid] if t[1] == race[rid][9]]
+        d, rp, tot = (sum(t[8] or 0 for t in got if t[5] == s) for s in "DR"), None, sum(t[8] or 0 for t in got)  # the file's sums are by party
         d, rp = list(d)
         want = (_int(r["dem_votes"]), _int(r["rep_votes"]), _int(r["total_votes"]))
         if (d, rp, tot) != want and "fewer than its candidates" not in race[rid][13]:

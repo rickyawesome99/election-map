@@ -20,7 +20,7 @@ import { results2026SeatRows } from "@/lib/results2026Seats";
 
 // ── The 2026 Results page (/results) ──────────────────────────────────────────
 // Everything the page shows, from files already on disk; nothing here reads a feed or the clock.
-//   2026 counts      data-entry/results_2026_seats.csv (`npm run results-snapshot`), the county sums in
+//   2026 counts      lib/results2026Seats.ts (the official results in data/standard/), the county sums in
 //                    data/generated/tpl-inputs-2026.json, state legislatures via lib/stateLegResults2026.ts
 //   baselines        2024 president by state (president_past_results.csv), by 2026 House district
 //                    (house_pres_2026_dist.csv) and by county (lib/countyPresidentialData.ts); each

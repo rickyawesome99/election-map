@@ -12,7 +12,9 @@ for today (the federal, legislative and statewide indexes, joined the way the pa
 This script proposes a standard name for each and lists LIKELY matches between people it has
 kept apart. It never merges on its own.
 
-Run once at the start of phase 1 and again only with --force: after that the two files in
+Run once at the start of phase 1. It cannot run again: the export of the site's indexes it read
+(.standard-work/current/people.json) is no longer made, since the build takes nothing from the
+site's own indexes (2026-12-23). Kept as the record of how the names list began; the two files in
 data/edits/ are edited by hand and by the build, and are the record.
 """
 import collections

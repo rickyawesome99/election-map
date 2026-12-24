@@ -106,14 +106,20 @@ section("Legislative district results", (differ) => {
   return n;
 });
 
+const SPECIALS_CHANGED: Record<string, string> = {
+  "S-FL2-2026-11-03": "2026-12-23: read from the official 2026 results file, not the saved feed (source text only)",
+  "S-OH2-2026-11-03": "2026-12-23: read from the official 2026 results file, not the saved feed (total 4,686,101 -> 4,686,455)",
+  "SW-SD-sd-public-utilities-commission-seat-1-2012-11-06": "2026-12-23: the list is rebuilt from statewide_races.csv, whose figures the standard already held (D 111,448, R 226,588, total 338,036)",
+};
 section("Special elections", (differ) => {
   const have = standardSpecials();
   differ("ids, in order", specialsRaw.map((e) => e.id), have.map((e) => e.id));
   const byId = new Map(have.map((e) => [e.id, e]));
   // null in the older file reads as absent
   const drop = (v: unknown) => JSON.parse(JSON.stringify(v, (_k, x) => (x === null ? undefined : x)));
-  for (const e of specialsRaw as { id: string }[]) differ(e.id, drop(e), byId.get(e.id));
-  return specialsRaw.length;
+  // Specials changed through data-entry/specials/special_elections.csv since the copy was frozen: no longer the copy's.
+  for (const e of specialsRaw as { id: string }[]) if (!SPECIALS_CHANGED[e.id]) differ(e.id, drop(e), byId.get(e.id));
+  return specialsRaw.length - Object.keys(SPECIALS_CHANGED).length;
 });
 
 section("Statewide offices (rows of statewide_races.csv)", (differ) => {
@@ -135,7 +141,7 @@ const fileRows = (text: string) => { const [head, ...body] = parseCsv(text); ret
 const FIGURE = /^(vote_for|.*_votes|pct|votes)$/;
 function sameColumns(differ: (label: string, want: unknown, have: unknown) => void, label: string, today: Record<string, string>, have: Record<string, string> | undefined) {
   if (!have) return differ(label, today, undefined);
-  const pick = (r: Record<string, string>) => Object.fromEntries(Object.keys(have).map((k) => [k, FIGURE.test(k) ? (k === "vote_for" ? Math.max(1, Number(r[k] || 0)) : Number(r[k] || 0)) : k === "incumbent" || k === "called_winner" && !("leader" in have) ? (r[k] === "1" ? "1" : "") : r[k]]));
+  const pick = (r: Record<string, string>) => Object.fromEntries(Object.keys(have).filter((k) => k !== "standard_winner").map((k) => [k, FIGURE.test(k) ? (k === "vote_for" ? Math.max(1, Number(r[k] || 0)) : Number(r[k] || 0)) : k === "incumbent" || k === "called_winner" && !("leader" in have) ? (r[k] === "1" ? "1" : "") : r[k]]));
   differ(label, pick(today), pick(have));
 }
 section("2026 results file: races", (differ) => {

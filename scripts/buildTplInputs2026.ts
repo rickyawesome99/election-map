@@ -3,7 +3,7 @@
 //   npm run tpl-inputs-2026      (part of prebuild / predev; ~2 s)
 //
 // Writes data/generated/tpl-inputs-2026.json:
-//   races        every Senate, governor and U.S. House race in data-entry/results_2026_seats.csv,
+//   races        every Senate, governor and U.S. House race of the official 2026 seat rows (lib/results2026Seats.ts),
 //                with its margin (R − D, percent of the full total), nominees, incumbent and the
 //                model's eligibility class
 //   legislature  each state's corrected chamber margins for 2026 (lib/stateLegResults2026.ts),
@@ -15,8 +15,8 @@
 //                and every seat contested (the uncontested and same-party seats filled as
 //                lib/genericBallotPopularVote.ts fills them for 2016–2024)
 //
-// The counts are NOT final. The file follows the results CSVs, which are refreshed by hand
-// (`npm run results-snapshot`, scripts/fetch-nyt-state-leg-results.py); rerun this afterwards.
+// The file follows the official 2026 results in data/standard/ (it runs in `prebuild`, after a standard
+// build is accepted) and, for the legislatures' calls, scripts/fetch-nyt-state-leg-results.py.
 // Once 2026 is certified and merged into the *_past_results.csv files, the model should read it
 // from there and this overlay (and TPL_2026 in lib/tplCompute.ts) goes away.
 

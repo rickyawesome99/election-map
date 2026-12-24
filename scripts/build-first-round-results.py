@@ -80,7 +80,9 @@ RACES = [
     dict(key="house-AK-01-2022", office="house", state="AK", year=2022, district=1, date="2022-11-08", label="First choices", kind="ak2022", code="USH", mode="rcv"),
     dict(key="senate-AK-2022", office="senate", state="AK", year=2022, date="2022-11-08", label="First choices", kind="ak2022", code="USS", mode="rcv"),
     dict(key="governor-AK-2022", office="governor", state="AK", year=2022, date="2022-11-08", label="First choices", kind="ak2022", code="GOV", mode="majority"),
-    dict(key="house-AK-01-2024", office="house", state="AK", year=2024, district=1, date="2024-11-05", label="First choices", kind="ak2024", mode="rcv"),
+    dict(key="house-AK-01-2024", office="house", state="AK", year=2024, district=1, date="2024-11-05", label="First choices", kind="ak2024", mode="rcv",
+         # The precinct file has no write-in line. Division of Elections, Election Summary Report (official, 2024-11-30): 750.
+         official={"Nicholas Begich III": 159550, "Mary Peltola": 152828, "John Wayne Howe": 13010, "Eric Hafner": 3417, "Write-ins": 750}),
     dict(key="house-AK-01-2026", office="house", state="AK", year=2026, district=1, date="2026-11-03", label="First choices", kind="r2026", race_id="0201", mode="rcv"),
     dict(key="senate-AK-2026", office="senate", state="AK", year=2026, date="2026-11-03", label="First choices", kind="r2026", race_id="AK", mode="majority"),
     dict(key="governor-AK-2026", office="governor", state="AK", year=2026, date="2026-11-03", label="First choices", kind="r2026", race_id="AK", mode="majority"),
@@ -350,7 +352,15 @@ def by_district(race, cands, counties):
 
 def main():
     result = {}
+    with open(OUT, encoding="utf-8") as f:
+        on_file = json.load(f)
     for race in RACES:
+        if race["kind"] == "r2026" and race.get("mode") == "rcv":
+            # The first choices were saved before the certified final round took their place in the 2026 results
+            # file, so they cannot be read again from it: the entry on file is kept as it is.
+            result[race["key"]] = on_file[race["key"]]
+            print(f"{race['key']:26} kept as on file")
+            continue
         cands, counties = READERS[race["kind"]](race) if race["kind"] in READERS else (read_la if race["kind"] == "la" else read_medsl)(race)
         totals = [sum(v[i] for v in counties.values()) for i in range(len(cands))]
         official = race.get("official")
@@ -359,12 +369,12 @@ def main():
             with open(os.path.join(ROOT, "data-entry/results-2026/candidates.csv"), newline="") as f:
                 official = {pretty(r["candidate"]): int(r["votes"]) for r in csv.DictReader(f)
                             if r["office"] == race["office"] and r["state"] == race["state"] and r["race_id"] == race["race_id"] and r["party_simple"] != "W"}
-            # Write-ins are only in the saved seat row (not in a row a ranked-choice final round has replaced).
-            with open(os.path.join(ROOT, "data-entry/results_2026_seats.csv"), newline="") as f:
-                for r in csv.DictReader(f):
-                    m = re.search(r"Write-in \([^)]*\) (\d+)", r["candidates"])
-                    if r["office"] == race["office"] and r["race_id"] == race["race_id"] and r["state"] == race["state"] and m:
-                        official["Write-ins"] = int(m.group(1))
+            # Write-ins: the file's write-in lines of the race, added up.
+            with open(os.path.join(ROOT, "data-entry/results-2026/candidates.csv"), newline="") as f:
+                w = [int(r["votes"]) for r in csv.DictReader(f)
+                     if r["office"] == race["office"] and r["state"] == race["state"] and r["race_id"] == race["race_id"] and r["party_simple"] == "W"]
+            if w:
+                official["Write-ins"] = sum(w)
         if official:
             for name in official:
                 if name not in [c[0] for c in cands]:

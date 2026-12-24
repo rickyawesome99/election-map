@@ -121,17 +121,17 @@ def senate():
             winner_party="D" if c[0] is d else "R", candidates=json.dumps(cands, ensure_ascii=False), first_round="",
             vacated_by=vac[0], reason=vac[1], concurrent_regular=conc, tracked_before=False, source="Wikipedia", source_url=wiki_url(art),
             note="For the last weeks of the unexpired term; the same seat's full-term election was on the same ballot." if conc else ""))
-    # 2026 specials live in the 2026 results file until the year is merged into senate_past_results.csv.
-    for r in csv.DictReader(open(os.path.join(DE, "results_2026_seats.csv"))):
+    # 2026 specials come from the official 2026 results (data-entry/results-2026/races.csv), not the saved feed.
+    for r in csv.DictReader(open(os.path.join(DE, "results-2026", "races.csv"))):
         if r["office"] == "senate" and r["special"] == "1":
             st = r["state"]
             dv, rv = n(r["dem_votes"]), n(r["rep_votes"])
             vac = SENATE_VACANCY.get((st, 2026), ("", ""))
             out.append(dict(
                 office="senate", state=st, seat=r["race_id"].lower().replace("-2", "2"), seat_label=f"{st} Senate (special)", date="2026-11-03",
-                first_round_date="", round="general", dem_candidate=r["dem_name"], dem_votes=dv, rep_candidate=r["rep_name"], rep_votes=rv,
-                total_votes=n(r["total_votes"]), winner=r["winner_name"], winner_party=r["winner_party"], candidates="", first_round="",
-                vacated_by=vac[0], reason=vac[1], concurrent_regular=False, tracked_before=True, source="results_2026_seats.csv",
+                first_round_date="", round="general", dem_candidate=r["dem_candidate"], dem_votes=dv, rep_candidate=r["rep_candidate"], rep_votes=rv,
+                total_votes=n(r["total_votes"]), winner=r["called_winner"], winner_party=r["called_party"], candidates="", first_round="",
+                vacated_by=vac[0], reason=vac[1], concurrent_regular=False, tracked_before=True, source="results-2026/races.csv",
                 source_url="", note=""))
     return out
 

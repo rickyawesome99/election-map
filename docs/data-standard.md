@@ -169,7 +169,8 @@ Rules settled while building:
 - **`seats`** of a presidential race is its electoral votes.
 - **`incumbent`** is `1`, or `appointed` for an incumbent who had not won the seat.
 - **Specials:** `{year}-{ST}-{office}-{district}-special`; a second special for the same seat in a year gets `-2`. A special on the list that another file already holds (Senate and governor specials, the statewide offices, the 2026 tables, an Election Day legislative special stored as the district's row) keeps that race and gains the list's id as an alias. A January runoff belongs to the year of its first round. A runoff on the list is added as a round to the race the 2026 tables began.
-- **A spelling two people share** is settled by `candidate_in_race.csv`, or by the year when only one of them was running.
+- **A spelling two people share** is settled by `candidate_in_race.csv` and by nothing else (since 2026-12-23; see "1.1 done").
+- **A side that party does not give** (an independent standing in for a party, the second finalist of one party) is a row of `data/edits/slots.csv`; `party` stays the candidate's own.
 - **Aggregates** sum the deciding round of regular races and of specials held on the November election day; a presidential row for one congressional district is left out.
 - Where a file's party sums and its candidate rows disagree, the rows are kept as they are and the sums on file go in `carried_figures.csv`; the race carries a note (Arkansas House 93, Arizona House 5 and Texas House 41 in 2024; New Jersey House 5 and 16 in 2023).
 - A total smaller than its candidates' votes: the standard total is the candidates' sum, the total on file is carried, and the race carries a note (NY-03 2024, IN Senate 18 2024, NJ House 5 and 16 2023).
@@ -459,12 +460,12 @@ A review of phases 0 to 7 against the plan. Nothing below changes a figure by it
 - The Playwright suite (a CI step) was run again on 2026-12-23 after the name and address changes, against the dev server (`--workers=1`): 244 of 248 in the full run, and the four that failed pass when run again alone (three lost their connection when the dev server restarted itself on its memory limit; `top-performance.spec.ts` waited 5 seconds for a layer that loads on first use and now waits 20). The five tests that failed on the last commit were out of date, not bugs, and are updated: the forecast card and the polls table moved to the race's 2026 results page (`/senate/oh2/2026`, `/senate/nh/2026`); Oklahoma's line now reads "Unopposed, no count published"; the 2018 blend weights changed with the statewide-offices row; 2017 has three state boxes (New Jersey, Virginia and Alabama's Senate special). Six more tests expected the old addresses (`bill-roemer-oh`) or a source spelling ("Adam C. Miller") and now expect the id and the standard name.
 - Generators outside `prebuild` were rerun on 2026-12-23: state-leg money (see "Names"); key areas (output unchanged); `scripts/project2012/build-pres-2012-on-current-lines.py --write` (one figure moved: Wisconsin 8, 4.04 to 3.36, from source files updated on 12-18 and 12-20, before this work). County descriptions are written at render and store nothing.
 - CI (`.github/workflows/ci.yml`, every push to `main`) checks the seal and the forecast and, since 2026-12-23, runs `standard:verify-ts`, `standard:verify-past-files`, `standard:precinct-files -- --check` and `standard:state-leg-files -- --check` before the build; each fails on any difference. The precinct check needs pyarrow and numpy: CI pins pyarrow 17.0.0 and numpy 1.26.4 on Python 3.11 (the Mac's pyarrow 11 crashed on the Linux runner; 17.0.0 gives 0 differences on the Mac as well).
-- A standard build needs two things git does not hold, so it runs only on this computer: the raw precinct tables (`data-entry/precincts/raw/`; the short build `STANDARD_SKIP_PRECINCT=1 STANDARD_SKIP_REPORTED=1` goes without them) and the export of people and districts in `.standard-work/current/` (`npm run standard:export`, which reads the site's own indexes).
+- A standard build needs two things git does not hold, so it runs only on this computer: the raw precinct tables (`data-entry/precincts/raw/`; the short build `STANDARD_SKIP_PRECINCT=1 STANDARD_SKIP_REPORTED=1` goes without them) and, until 2026-12-23, an export of people and districts from the site's own indexes (gone: see "1.1 done").
 - The pass test was run again on 2026-12-23 after the last changes: a fresh copy passes typecheck, lint, both guards, `standard:verify-past-files` and the full build.
 
 ### Parts of the plan not built
 
-1. **Done 2026-12-23: new results have a route.** See "Routes for new and changed results" below. Still frozen in `data-entry/site_files_2026-12/`: the popular-vote table the build checks its sums against, and `county_house_notes.json`. The results tables reader is for 2026; a later regular election enters through the past-results CSVs and `data-entry/state-leg-results/{ST}-{year}.json`. Candidates' first and last years still come from the export in `.standard-work/current/`.
+1. **Done 2026-12-23: new results have a route.** See "Routes for new and changed results" below. Still frozen in `data-entry/site_files_2026-12/`: the popular-vote table the build checks its sums against, and `county_house_notes.json`. The results tables reader is for 2026; a later regular election enters through the past-results CSVs and `data-entry/state-leg-results/{ST}-{year}.json`. Candidates' first and last years come from the totals since 2026-12-23 ("1.1 done").
 2. **Done 2026-12-23: the four past-results CSVs are the source again** for Senate, governor, House and president (the build reads them as `data-entry/build.js` does). A figure corrected in `corrections.csv` is listed by `standard:verify-past-files` as a figure of a corrected race, not as a difference. `standard:verify-ts` does not yet know about corrections.
 3. **Done 2026-12-23: names are the standard's everywhere** (printed, joined, calculated), and the site's own name rules are folded into the standard's. See "Names" below for what was converted, what moved and what is still open. Page addresses are the person's id since the same day. Links are written to that address too: links stored in the candidate page data are converted by `scripts/buildCandidatePages.ts`, and links built in the browser from a name go through `candidateAddressSlug` (`lib/candidateSlug.ts`, rules in `data/candidateAddressRules.json`, rewritten by the same script). Use `candidateAddressSlug` or `candidatePageHref` for every new link; `candidateSlug` is a key (photos, WAR), not an address.
 4. **Source ranking is not applied.** `preferred.csv` is empty and the build never chooses between two sources for the same rows; the ranking is only a list of kinds. It is needed at the first state-file replacement.
@@ -487,7 +488,7 @@ A review of phases 0 to 7 against the plan. Nothing below changes a figure by it
 5. **Corrections not written:** 49 at-lock lines that only repeat a candidate and 23 where the district is several races today have no row in `corrections.csv`. The 2,211 rows that were written came from a converter and have not been read by the user.
 6. **By-district tables left as generated files** (phase 5): the margin-only tables (2012 president on today's lines, redraw margins, redistricting history) and the tables built from precinct files (district ballot, legislature ballot, atlas and TPL slices) are not in `district/`.
 7. **Two in-place edit scripts remain** because other scripts load them as libraries (`fill-county-house-2018-me-cd2-rcv.py` and one legislative fill script).
-8. **The candidate list's first input is the site's own index** (`npm run standard:export` into `.standard-work/current/`), and the site's index now reads the standard. A person enters through a results file plus `candidate_names.csv`; the export step should go.
+8. **Done 2026-12-23 (step 1.1 of the ordered plan):** the candidate list's first input was the site's own index, and the site's index reads the standard. The build now takes nothing from the site's indexes; see "1.1 done".
 9. **Moved addresses were never shown as a list for approval** (the plan's phase 1 promise). The address change of 2026-12-23 was checked by test only: every earlier address resolves.
 10. `standard:fingerprint -- --check` (raw files) runs only by hand. Run 2026-12-23: 3 files missing (the removed locked inputs and the old correction log), 40 changed (the fundraising assignment, the seat and Nebraska lists rewritten to standard names, `build.js`, a README), 8 new; all from this work, and the fingerprint was renewed.
 11. **Plan items quietly changed in the doing:** percentages and margins are still carried where a file printed them (`races/carried_figures.csv`), so "not stored" holds only for new data; the county CSV families stay as sources instead of being replaced; "no page reads `data-entry/`" does not hold (see the next list).
@@ -496,7 +497,7 @@ A review of phases 0 to 7 against the plan. Nothing below changes a figure by it
 
 - Election night: `results_2026_seats.csv`, `results_2026_counties.csv`, `results_2026_state_leg.csv`, `results_2026_state_leg_chambers.csv`, `results_2026_late_baseline.csv` (eleven modules, and `scripts/buildTplInputs2026.ts` in `prebuild`).
 - Chamber composition: `state_leg.csv`, `state_leg_composition_2012_2015.csv`.
-- Results by another name: `house_2024_pieces_2026_lines.csv` (2024 House votes by piece of the 2026 lines), `turnout_first_round.csv`, `state-leg-specials-2026.csv`, `certification_2026.csv`, `recounts_2026.csv`.
+- Results by another name: `house_2024_pieces_2026_lines.csv` (2024 House votes by piece of the 2026 lines), `turnout_first_round.csv` (no longer read since 2026-12-23, see 1.3), `state-leg-specials-2026.csv`, `certification_2026.csv`, `recounts_2026.csv`.
 - Kept as modules: `data/outsideRunnerUps.ts`, `data/popVoteData.ts`.
 
 ### For the user's review
@@ -515,6 +516,145 @@ A review of phases 0 to 7 against the plan. Nothing below changes a figure by it
 - Districts: 1,822 rows of the statewide-offices file with a total below D + R; about 200 legislative district-and-map pairs and DC's delegate district not on the district list; the copies that disagree ("One figure per district").
 - The 74 Washington and Idaho races without seat labels and Virginia House 48 (2025) with two winners, from the plan's own list.
 - CUY FALLS 5-A (Ohio House 31): one vote between the canvass and the statewide file.
+
+## After phase 7: the ordered plan (decided 2026-12-23)
+
+The open items above, in the order they are done. Bracketed numbers are the item numbers of the "After phase 7" tab of the plan page (groups A to G, 58 items). Progress is recorded under each step.
+
+### The user's decisions
+
+- **Order:** foundations first, then names, then data fixes, then one figure per district, tools, new data.
+- **Dropped:** the model version record (5), unofficial counts that update without review (6), yes/no recalls with California 2021 (16).
+- **Election-night files:** the election-night page and its files (the saved feed) are a snapshot of how the count played out on the night. They stay separate and isolated: outside the standard, read by that page only. Every other page, the individual House, Senate and governor pages included, uses the official 2012 to 2026 results in the standard (19).
+- **Name review:** Claude checks the risky rulings one by one and shows only the changes and the unclear cases.
+- **Data fixes:** sort each list by cause, fix the real errors from official sources, mark the harmless gaps as explained; the checks then stop the build on anything new.
+- **People with no page:** everyone in the standard gets a page.
+- **Browser precinct files:** generated at build, no longer tracked in git.
+- **Repository visibility:** open (public today); decided later with the licence review (58).
+
+### Stage 1: foundations (no page number should move)
+
+- **1.1 Candidate list (14).** Done 2026-12-23, see below.
+- **1.2 Election-night files (19).** Done 2026-12-23 for Senate, governor and House, see below; the legislatures' AP snapshot and the rounds of 2026 are left. Regular pages that read the feed files move to the official 2026 results; only the election-night page reads the feed. Every figure that differs is listed for approval before the switch.
+- **1.3 Results still outside the standard (20 to 23).** Chamber composition, the five smaller results files, the three results modules, the by-district tables left as generated files: each brought in or written down as staying out, with the reason.
+- **1.4 Precinct build (9, 10, 15, 17).** The match to certified totals becomes a build step; the browser's precinct files are written from the standard at build and leave git; the smaller builders write a conversion record; the two remaining in-place edit scripts go.
+- **1.5 Sources (1, 2, 4).** Source ranking applied by the build; real source names on stand-in rows; the generated list of data still on compiled or press sources.
+- **1.6 Automated check (11, 12, 13, 18).** The raw-file check runs with every standard build; the frozen build inputs are replaced or documented; `standard:verify-ts` learns about corrections; what a standard build needs beyond git is written down.
+- **Passes when** all 12,697 pages match, apart from the election-night differences approved in 1.2.
+
+### Stage 2: names and candidate pages
+
+- **2.1 Risky rulings (45, 50, 51, 52).** Each automatic federal-to-legislative join and each common name looked up; the two unclear pairs settled or left apart.
+- **2.2 Names not yet fixed (46, 47, 48).** Run-together names, "Wm" forms, full middle names; the lists not yet converted; list builders apply standard names themselves.
+- **2.3 A page for everyone (49).** Pages for the 1,826 people without one; the "blank"/"void" filter fixed; the no-link list goes.
+- **2.4 Moved addresses (54).** One list of every address that moved.
+
+### Stage 3: data fixes (numbers move, each list approved)
+
+- **3.1 Sort by cause** (27, 31 to 43). **3.2 Fix** from official sources; the 72 old-route lines get rows (44). **3.3 Precinct gaps** (25, 30). **3.4 Corrections list read** (53). **3.5 Checks stop the build** (8); the stored sums are read (7); printed percentages dropped where the votes give them (24).
+
+### Stage 4: one figure per district (29; 26 stays as decided)
+
+### Stage 5: tools: lookup command and audit page (3); `/historical` rendered on the server (28)
+
+### Stage 6: new data: remaining 2026 data (55), audits (56), state files in place of compiled sources (57); later, other data on the same route and the licence review (58)
+
+### 1.1 done (2026-12-23): the build takes nothing from the site's own indexes
+
+- **What the export had been feeding the build:** each candidate's first and last year (from the site's candidate pages), the statewide office names (from the site's statewide index), and the districts each past legislative election reported (from the site's results loader, which reads the standard). All three came back in as inputs of the build that produces them.
+- **Now:** `scripts/standard/export-current.ts` dumps the district source modules only (`data/forecastData.ts` House districts and redraw years, `data/stateLegDistricts.ts`, `data/stateLegCalendar.ts`, `data/stateLegHistoricalMaps.ts`, `data/statesData.ts`), and the build runs it itself at the start, so there is no export step to remember and no stale export. Office names come from `data-entry/statewide/statewide_races.csv`; past legislative districts from `data-entry/state-leg-results/`. `npm run standard:export` still works and is no longer needed by hand.
+- **Years:** `candidates.csv` `first_year`/`last_year` are the years of the person's rows in `totals/`, written by the races step. 3,159 of 52,069 people changed: 1,865 had no years and now have them (people added from results in phase 2), 1,090 gained or lost a year (special elections and off-year races the pages did not count), and 204 people of 2026 fields with no row in the totals now have none. Nothing on the site reads these two columns.
+- **A shared spelling is settled only by `candidate_in_race.csv`.** The build used to pick between two people of one spelling by whose years covered the election. That happened in 14 races (Mike Holcomb, Arkansas; Michael Davis, Missouri; William Richardson, North Carolina; Patrick Long, New Hampshire; Lowry Snow, Utah); each is now a row in the file, and a new race with a shared spelling is reported as an unknown name until a row is added.
+- **Result:** every table of the standard is the same apart from the two year columns of `candidates.csv`. No result figure changed.
+- `scripts/standard/seed-candidates.py` (the one-off that wrote the first names list in phase 1) read the old export and can no longer run; it is kept as the record of how the list began.
+
+### 1.2 surveyed (2026-12-23): what stands between regular pages and the official 2026 results
+
+Not switched yet. What was found:
+
+- **Two sets of files.** The official 2026 results are `data-entry/results-2026/` (`npm run results-2026`), which the standard reads. The night files (`results_2026_seats.csv`, `results_2026_counties.csv`, written by `scripts/build-results-snapshot.ts`) are the feed run through the night pipeline (slots from the forecast's nominees, the night fit, the needle), with certified counts laid over it after the feed stopped on 2026-11-28. Regular pages read the night files through `lib/results2026Seats.ts` and `lib/raceResults2026.ts`: about 30 modules, among them the Senate, governor and House race pages, the chamber pages, `/results`, `/overview`, the model review, the year pages, the state pages, candidate and county page data and `scripts/buildTplInputs2026.ts`.
+- **The counts agree in 470 of 506 seats** (slot votes, party sums, total, winner's party), names apart.
+- **12 seats have a higher total in the official file** (votes for candidates the feed did not list): Indiana 1 (+17), Michigan Senate (+2) and governor (+1), Ohio Senate special (+354), governor (+1,488), House 7 (+242), 9 (+175), 15 (+109), Texas Senate (+5,243), governor (+4,136), House 27 (+22), 33 (+52). The two slots' votes are the same; shares move by at most 0.03 points.
+- **3 governor races have no winner marked in the standard** (Arizona, Iowa, Minnesota): the official file names the ticket ("Katie Hobbs / John Giles") and the winner mark did not match it. Arizona's Republican party sum is 29 votes higher in the official file (1,094,422).
+- **21 seats are in a different form.** The standard takes 2026 from the official file with the side set by party alone, where 2012 to 2025 carry the site's conventions:
+  - an independent standing in the Democratic slot: Senate in Idaho, Nebraska, South Dakota and Montana (Montana also has a Democrat, 59,984 votes, outside the slot); Alaska's House seat;
+  - an independent or third-party candidate in the Republican slot: California 6, Massachusetts 1, New Jersey 8, Pennsylvania 3;
+  - two finalists of one party: California 4, 7, 11, 12, 14, 29, 34, 37 (Democrats) and 40 (Republicans): the standard has both in one slot;
+  - Louisiana's open primary (House 1, 3, 4): the night file's slots are party blocs; in House 3 it counted Tia LeBrun (4,208, no party in the official file) with the Democrats, 90,131 against 85,923;
+  - rounds: Alaska's House seat holds the final ranked-choice round under `general` (two candidates at 0), and Louisiana House 5 holds the December runoff under `general`.
+- **So step 1.2 has two parts.** (a) The standard's 2026 Senate, governor and House races take the same conventions as 2012 to 2025: sides as rows of a file in `data/edits/` (who stands in which slot, where party alone does not say), rounds labelled as rounds, the three winners marked. (b) `lib/results2026Seats.ts` then hands out seat rows built from the standard, the frozen forecast and the seat lists, and the regular readers switch; the night files are read by `/enight` and its own scripts only. Columns that exist only on the night (percent reporting, counted share, call time, the night model's projection) leave the regular pages.
+
+### 1.2 done for Senate, governor and House (2026-12-23): regular pages read the official 2026 results
+
+The user's decision (2026-12-23): the homepage's "2026 at a glance" and the race pages' 2026 Election section take the official figures where they differ, are sourced from the standard, and the feed files they read become obsolete. Where the standard has 2026 data for a race, use it; where it has none, the feed's data goes into the standard in that place, marked as not official yet.
+
+- **The standard holds every one of the 506 seats and every county the feed has** (8,412 seat-and-county rows against the feed's 8,402), so nothing had to be brought in from the feed. County sums are within 0.3% of the race total in 498 seats; the eight outside are Alaska (first choices by borough against a final round), Maine (four races, 0.6 to 0.8% short) and New Jersey 6 and 8 (0.4 and 0.7% short), where the official county rows are incomplete.
+- **Sides are data.** `data/edits/slots.csv` (race, candidate, slot, basis) sets the slot of a candidate where party alone does not: 21 rows. The standard's `slot` column for 2026 now follows the conventions of 2012 to 2025; `party` stays the candidate's own. The standard's rebuilt copy of the official file sums by party, as that file does.
+- **Winners** of the Arizona, Iowa and Minnesota governor races are marked by the build (the leader of a state office's or certified count that names no winner), noted on the race. The official file's own call column is rebuilt unchanged.
+- **Governor tickets** ("Katie Hobbs (DEM) / John Giles (PND)") had been added as people in phase 2. Six are merged into the candidate for governor and three renamed to the candidate.
+- **`lib/results2026Seats.ts`** hands out one row per seat (`results2026SeatRows`) and one per seat and county (`results2026CountyRows`), built from the standard's totals and county table, the frozen forecast's seat list (seat going in, forecast margin and rating) and `data/firstRoundResults.json` (the earlier round of Louisiana's runoffs). The column names are the old file's, so the readers did not change. Columns that existed only on the night are blank; for a finished count `counted_share` is 1 and `projected_margin` is the margin.
+- **Nothing in `lib/`, `app/` or `components/` reads `results_2026_seats.csv` or `results_2026_counties.csv`.** Scripts still do: the official-results pipeline takes its roster of races and its feed ids from the seats file (`scripts/results_2026/build.py`, `adapter_civicapi.py`), as do `scripts/specials/build_master.py`, `scripts/build-results-certified.py`, `scripts/tplReview2026.ts` and the writer itself (`npm run results-snapshot`). The files stay until the roster comes from the forecast's seat list.
+- **What moved:** the twelve higher totals and Louisiana House 3 and Arizona governor as approved; Arizona House 3 (the feed carried 2,020 Republican votes in a seat it called unopposed; the Republican is outside the slots, to be confirmed against the canvass); names on the standard's spelling where the feed's had not converted (Rosa DeLauro, Hal Rogers, J.D. Ford and eight more); Louisiana House 3 and 4 name the leading Democrat; the race pages' note gives the official source and its date (a state office's file where the feed's row was shown before); Louisiana House 5 and 6 name the real leaders of the November round (the feed file repeated the runoff). The 2026 contested House vote reads D+12.01 (was D+12.02), national TPL moves by 0.002, WAR in the third decimal. Chamber margins, county TPL rows and both ballot files are unchanged.
+- **Not done in this step:** the rounds of 2026 are still filed as `general` in the standard (Alaska House: the final ranked-choice round; Louisiana House 5 and 6: the runoff), with the earlier rounds in `data/firstRoundResults.json` only. The legislatures' AP snapshot (`results_2026_state_leg.csv`, `results_2026_state_leg_chambers.csv`: calls, share counted, chamber seat counts) is still read by `lib/stateLegResults2026.ts`, `lib/stateLegResultsSnapshot.ts` and `lib/yearPage.ts`; `/enight` reads its own archive and `results_2026_late_baseline.csv`.
+
+### 1.2, rounds (2026-12-23): 2026 races decided in a later round are filed by round
+
+Until now every 2026 race was one `general` round, so a December runoff was filed as the November election and Alaska's final ranked-choice round as a general election, with the earlier count only in `data/firstRoundResults.json`. They are now filed as 2012 to 2025 are:
+
+| Race | Rounds | Deciding |
+|---|---|---|
+| Alaska Senate, Alaska governor | `rcv_first` (the file's lines; won on first choices) | `rcv_first` |
+| Alaska House | `rcv_first` (first-round file) and `rcv_final` (the file's lines) | `rcv_final` |
+| Louisiana House 5 and 6 | `primary` (first-round file, 3 November) and `runoff` (the file's lines, dated 12 December) | `runoff` |
+
+- **Build:** `results_2026` in `races_more.py` takes the first-round file. The county step files the 2026 county file under the round its votes are nearest (Alaska's House counties are first choices; Louisiana's are the runoff) and no longer files the first-round file's copy of the same Alaska counties a second time. Precinct lines of Louisiana 5 and 6, which are the November vote, moved from `general` to `primary`.
+- **No vote figure changed.** 41 total lines added and 18 removed (the same votes under their round, plus the 19 primary candidates of Louisiana 5 and 6). Ten of those candidates were not on the candidate list: nine new people, and Rufus Craig joined to `rufus-holt-craig` (open to review). The checks improved by the doubled rows that went away: county-file names not in the race 35 to 32, counties over the race total 560 to 559, precincts over the race total 20,020 to 20,018.
+- **Readers:** nothing names the round `general` for 2026 any more. `results2026OwnRounds()` and `results2026CountyRounds()` in `lib/standard/tables.ts` give the round of the results file's lines and of the county file's rows; `lib/standard/results2026.ts`, `lib/standard/countyFiles.ts` and `lib/results2026Seats.ts` use them. The seat rows take a runoff's date and first round from the standard, not from the first-round file.
+- **Checked:** full build accepted; seal; `standard:verify-ts` 0 differ in all 44 sections; past files, legislature files and 414 precinct files 0 differ; forecast guard; seat rows and county rows identical to the rows before the change except four Louisiana 6 first-round names now on standard names; generated page data unchanged.
+- **Closed since (see the next section):** the legislature feed snapshot, Arizona House 3, the scripts that used the saved seat file. **Still open:** Alaska's 2026 first choices in the first-round file are the count saved before the certified final round replaced it in the results file, not a file from the Division of Elections: to be replaced from the Division's report (stage 6).
+
+### 1.2, legislature and the saved files (2026-12-23, on the user's instructions)
+
+**Arizona House 3, checked.** Jacob Parkman (Republican, 2,020 votes) was a registered write-in, not printed on the ballot: the Secretary of State's results file gives him a name-style id like its write-in lines (printed candidates have numeric ids), Fox 10 Phoenix (2026-10-20) calls him a write-in candidate, The Green Papers lists him as a write-in. The canvass PDF could not be opened (azsos.gov refuses automated requests). His row in `slots.csv` stays `O` and says so; the seat stays an unopposed Democratic seat.
+
+**Legislature pages read the standard only.** The three modules that read the AP snapshot no longer do:
+
+- `lib/stateLegResults2026.ts` took two things from it: the call for a race the results file names no winner for, and the counted share. The build now marks those winners itself (`results_2026` in `races_more.py`): in a race with a count, the candidates with the most votes hold the seats, unless the last of them is tied with the next or has no more votes than the candidates the file does not list. 899 candidates in 833 races (802 on a state office's or a certified count, 28 on a count that is not official, 6 with some winners named); the race's note says so, and the rebuilt results file leaves `called_winner` as the file has it (`standard_winner` carries the standard's flag). Every one of the 5,745 calls the page had is the same; 12 races nobody had called are now called for the leader (Georgia House 103, Hawaii 43, Ohio 44, Texas 61, and the open seats of six multi-seat races). A count from a state office or a certified count reads as complete.
+- `lib/stateLegResultsSnapshot.ts` (the overview's chamber table) is built from the same module, with its own flip rules kept (a re-elected member holds the seat, a vacant seat is held against its last party, a special for a seat also on the regular ballot counts once). 96 of 99 chambers are identical to the AP-based table; Georgia, Ohio and Texas House differ by the newly called seats.
+- `lib/yearPage.ts` sums the regular legislative races of the standard: 176,537,164 votes (D 98,640,506, R 75,084,616, D+13.3) against the AP file's 153,478,054 (D+9.3). The difference is the votes of unopposed seats, which AP reports as zero (Massachusetts +3.0M, New York +2.3M, Maryland +2.2M, Georgia +2.2M, Alabama +1.5M).
+- **Two bugs found on the way** in the legislature loader: its filter for lines that are not people dropped any name containing "blank" or "void", so four real candidates were missing (Emily Blanks, the winner of Kansas House 33; Rick Devoid and Dennis Blankenbeker in New Hampshire; Mason Blankenship in Ohio House 68); and a write-in who won a seat (John Bradley, Tennessee House 93) was not shown. Both fixed; the filter is now the standard's rule. Chamber margins of 2026 move in three states: Kansas House adjusted R+4.07 to R+4.02, New Hampshire D+11.61 to D+11.71, Ohio D+5.22 to D+5.26.
+- The AP file itself (`results_2026_state_leg.csv`) stays: it is the source of the certified counts for states without a state adapter, read by `scripts/results_2026/build.py`. `results_2026_state_leg_chambers.csv` is read by nothing.
+
+**Scripts that used the saved seat file.** A script that analyses can read the standard; a script that produces the standard's inputs cannot (it would read its own output), and reads the official files or a fixed list instead:
+
+| Script | Took from the seat file | Now |
+|---|---|---|
+| `scripts/tplReview2026.ts` | 2026 margins and totals | `results2026SeatRows()` (the standard) |
+| `scripts/results_2026/build.py`, `adapter_civicapi.py` | the list of 506 seats with their feed ids | `data-entry/seats_2026.csv`, a fixed list (six columns, no votes) |
+| `scripts/specials/build_master.py` | the two 2026 Senate specials' votes | `data-entry/results-2026/races.csv`. Ohio's total is 4,686,455 (was the feed's 4,686,101). The rebuild also brought South Dakota's 2012 utilities commission special up to the figures the standard already held. |
+| `scripts/build-first-round-results.py` | Alaska's 2026 write-in totals | the write-in lines of `results-2026/candidates.csv` (same figures) |
+| `scripts/build-results-snapshot.ts`, `build-results-certified.py` | they write and overlay the files | unchanged: they are the election-night record's own tools |
+
+So `results_2026_seats.csv` and `results_2026_counties.csv` are now read only by the election-night tools. `standard:verify-ts` compares specials with the copy frozen in December; the three specials changed since are listed in the script (`SPECIALS_CHANGED`) and left out of that comparison.
+
+**Checked:** full build accepted; seal; verify-ts 0 differ in 44 sections; past files, legislature files and 414 precinct files 0 differ; forecast guard; typecheck; atlas slices rebuilt (changes: the counted share, the 12 calls, the 5 districts above); related browser tests 102 of 102.
+
+### 1.3 (2026-12-23): results still outside the standard, each brought in or written down as staying out
+
+| File or module | Decision | Reason |
+|---|---|---|
+| `data-entry/turnout_first_round.csv` (15 first-round totals) | **Brought in.** `lib/turnout.ts` takes the round before the deciding one from the standard (`loadFirstRound`). The file is no longer read. | 14 of its 15 rows were already in the standard as a round. The 15th (Maine 2 in 2024) was decided in one round with the same total, so it only loses its asterisk. |
+| Alaska House 2024 first choices | **Fixed at the source.** The precinct file has no write-in line; the Division of Elections' Election Summary Report (official, 2024-11-30) gives 750, total 329,555. Added as `official=` in `scripts/build-first-round-results.py`; one line added to the standard. | The turnout file had the right total, the standard was 750 short. |
+| `data/rcvPartyVote.ts` | Stays. | Generated by `build-first-round-results.py` from `data/firstRoundResults.json`, the file the standard reads its first rounds from. It is a second output of one source, not a second copy of hand data. |
+| `data/outsideRunnerUps.ts` (9 named runners-up) | Stays until the data fixes (stage 3). | The standard holds 3 of the 9 as a lone "Other candidates" line of the same votes and 6 inside a larger "Other candidates" line (Alaska Senate 2016; Louisiana 2 in 2012, 2014, 2016; Louisiana 3 in 2022; Montana 2 in 2022). The nine need their own lines in the source files first; then the module is read from the standard. It is imported by a browser component, so it must stay a small module or become a generated one. |
+| `data/popVoteData.ts` | Stays until 3.5. | The popular-vote table moves onto the stored sums there (item 7); 26 of 32 national rows differ today. |
+| `data-entry/state_leg.csv`, `state_leg_composition_2012_2015.csv` | Stay out. | Chamber composition is the state of a chamber (holdovers, party switches, vacancies), not a result. Their vote columns are chamber sums and move with 3.5. Seats won are checkable against the standard's winners (the listed check "winners not equal to seats"). |
+| `data-entry/certification_2026.csv`, `recounts_2026.csv` | Stay out. | Status records from news and state notices for the Results page's certification section; no vote figure is read from them. |
+| `data-entry/state-leg-specials-2026.csv` | Stays as a source file. | The field of each 2026 legislative special (candidates, vacancy), input to the specials list, which the standard reads. |
+| `data-entry/house_2024_pieces_2026_lines.csv` and the by-district tables left as generated files (item 23) | Stay until stage 4. | Each is a figure per district on a given map; stage 4 chooses one figure per race, district and map. |
+| The legislature feed snapshot (`results_2026_state_leg.csv`, `results_2026_state_leg_chambers.csv`) | Open (rest of 1.2). | Still read by `lib/stateLegResults2026.ts`, `lib/stateLegResultsSnapshot.ts`, `lib/yearPage.ts`. |
+
+`scripts/build-first-round-results.py` could not be rerun as it stood: Alaska's 2026 House entry read first choices from the 2026 results file, which now holds the certified final round. The entry on file is kept as it is on a rerun. A rerun also moves 33 by-district estimates of Georgia's 2020 Senate first rounds by 1 to 5 votes (the precinct inputs changed since the file was built); those were left as on file, and only the Alaska 2024 entry was replaced.
 
 ## Routes for new and changed results (built 2026-12-23)
 
@@ -639,7 +779,7 @@ The plan had phase 5 choose one figure per district: the sum of our precincts wh
 
 ## Phase 1 tools
 
-- `npm run standard:export` writes today's people and districts, as the site's own indexes hold them, to `.standard-work/current/`. The build still reads that export for the candidate and district lists, because candidate pages are not on the standard's ids yet (see "After phase 7").
+- `npm run standard:export` dumps the district source modules to `.standard-work/current/districts.json`. The build runs it itself at the start; it holds no people and no results (see "1.1 done").
 - `npm run standard:build` builds every table into `.standard-work/build/`, runs the checks and writes `REPORT.md` there. `npm run standard:build -- --accept --note "..."` copies an accepted build into `data/standard/` and adds a line per changed file to `changes.csv`. It refuses when a check that stops the build has failed.
 - `scripts/standard/seed-candidates.py --force` (one-off) carries today's candidate identities into `data/edits/candidate_names.csv`, `candidate_aliases.csv`, `candidate_rulings.csv` and `party_assignments.csv`, and writes what needs a ruling to `.standard-work/review/phase1/`. A person in the list is a person the site has a page for today, except that a federal page holding races in two states is split by state unless ruled one person. After phase 1 is accepted the files in `data/edits/` are the record and the seed is not run again.
 - `scripts/standard/names.py` holds the name rules: the parse and agreement test (ported from `lib/stateLegCandidateIdentity.ts`), the safe automatic match and the standard-name proposal. `scripts/standard/ids.py` builds race and district ids.

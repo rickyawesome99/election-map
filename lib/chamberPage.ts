@@ -7,7 +7,7 @@ import { results2026SeatRows } from "@/lib/results2026Seats";
 // ── The /house, /senate and /governor pages ───────────────────────────────────
 // One row per seat in the chamber: who held it going into the 2026 election, the final forecast,
 // and the counted result. Seats on the ballot come from the saved results file
-// (data-entry/results_2026_seats.csv, see lib/resultsSnapshot.ts); Senate seats in the other two
+// (the official 2026 seat rows (lib/results2026Seats.ts, built from data/standard/)); Senate seats in the other two
 // classes and governors mid-term come from forecastData's no-election tables. Nothing here reads
 // the live feed or reruns the model.
 

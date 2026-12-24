@@ -113,6 +113,27 @@ export function standardTotals(year: number): Row[] {
   return table(`totals/${year}`, () => totalsText(year) ?? "");
 }
 
+/** The round the 2026 results file's own lines are filed under, by race: the general election, or the race's
+ *  deciding round where it has no round of that name (a runoff, a ranked-choice count). */
+export function results2026OwnRounds(): Map<string, string> {
+  const out = new Map<string, string>();
+  for (const r of standardRaces(2026)) out.set(r.race_id, r.deciding_round);
+  for (const t of standardTotals(2026)) if (t.round === "general") out.set(t.race_id, "general");
+  return out;
+}
+/** The round the 2026 county file's rows are filed under, by race: the file's own round where it has county rows,
+ *  else the round that has them (Alaska's House counties are the first choices). */
+export function results2026CountyRounds(c: { rows: number; race_id: string[]; round: string[] }): Map<string, string> {
+  const own = results2026OwnRounds();
+  const out = new Map<string, string>();
+  for (let i = 0; i < c.rows; i++) {
+    const id = c.race_id[i];
+    const now = out.get(id);
+    if (now === undefined || (now !== own.get(id) && c.round[i] === own.get(id))) out.set(id, c.round[i]);
+  }
+  return out;
+}
+
 export const raceAliasRows = (): Row[] => table("race_aliases", () => readFileSync(join(process.cwd(), "data", "standard", "race_aliases.csv"), "utf8"));
 export const carriedFigureRows = (): Row[] => table("carried_figures", () => readFileSync(join(process.cwd(), "data", "standard", "races", "carried_figures.csv"), "utf8"));
 export const chamberYearRows = (): Row[] => table("chamber_years", () => readFileSync(join(process.cwd(), "data", "standard", "races", "chamber_years.csv"), "utf8"));

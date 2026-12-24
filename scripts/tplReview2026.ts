@@ -19,12 +19,13 @@
 //   F  Does the presidential trend continue or revert?
 //   G  Slope of each office's neutral margin on the state's lean ("polarization" by office)
 //
-// 2026 inputs: data-entry/results_2026_seats.csv (as fetched; counts were not final) and the
+// 2026 inputs: the official 2026 results in the standard (lib/results2026Seats.ts) and the
 // state-legislative results behind lib/stateLegResults2026.ts.
 
 import fs from "node:fs";
 import path from "node:path";
 import { parseCsv } from "@/lib/turnout";
+import { results2026SeatRows } from "@/lib/results2026Seats";
 import { calculateDistrictModel, calculateStateModel, getTplFit } from "@/lib/tplCompute";
 import { TPL_GLOBAL_CONSTANTS as G, FORECAST_CONSTANTS as F } from "@/data/tplModelData";
 import { statesData } from "@/data/statesData";
@@ -78,7 +79,7 @@ function ols(x: number[], y: number[]): { slope: number; intercept: number; r: n
 
 // ── 2026 results ─────────────────────────────────────────────────────────────
 interface Seat26 { office: string; abbr: string; label: string; districtId?: string; margin: number; total: number; eligible: boolean; incumbent: string; appointed: boolean; counted: number; }
-const seats26: Seat26[] = parseCsv(read("data-entry/results_2026_seats.csv")).map((r) => ({
+const seats26: Seat26[] = results2026SeatRows().map((r) => ({
   office: r.office,
   abbr: r.state,
   label: r.label,
