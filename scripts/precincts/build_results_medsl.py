@@ -45,6 +45,7 @@ import pandas as pd
 import pyogrio
 
 sys.path.insert(0, str(Path(__file__).parent))
+import site_files as SF  # noqa: E402
 import build_results_2024 as B  # noqa: E402
 import build_results_vest as V  # noqa: E402
 from coverage import clear_cells, update_cells  # noqa: E402
@@ -53,7 +54,6 @@ import crosswalk_log  # noqa: E402
 ROOT = Path(__file__).resolve().parents[2]
 PRE = ROOT / "data-entry" / "precincts"
 RAW = PRE / "raw"
-OUT = ROOT / "public" / "precincts" / "results"
 DISTRICT_OFFICES = ["USH", "SLDU", "SLDL"]
 # Years with no public precinct shapes: MEDSL rows go straight onto the 2024 precincts by name, and the
 # statewide offices come from MEDSL too.
@@ -706,7 +706,7 @@ SAME_MAP_AS_2024 = {("MI", 2022), ("AR", 2022), ("VT", 2022)}
 
 def counties_2024(st: str, office: str, dk: str) -> pd.Series:
     """County → votes cast in that district in 2024, from the 2024 precinct results (precinct → county from the index)."""
-    res = json.loads((OUT / st / "2024.json").read_text())
+    res = json.loads(SF.current(st, 2024).read_text())
     idx = json.loads((ROOT / "public" / "precincts" / "index" / f"{st}.json").read_text())
     rows, dist = res["offices"].get(office), res.get("districts", {}).get(office)
     if not rows or not dist:
@@ -1681,7 +1681,7 @@ def anchor_frame(st: str) -> tuple[pd.DataFrame, pd.Series, np.ndarray, int, int
     except Exception:  # an extra matching key only
         pass
     weight = np.ones(len(pids))
-    res = OUT / st / "2024.json"
+    res = SF.current(st, 2024)
     if res.exists():
         offs = json.loads(res.read_text())["offices"]
         top = offs.get("PRES") or next(iter(offs.values()), None)
@@ -1770,7 +1770,7 @@ def geo_districts(st: str, year: int, office: str, old, by_name: bool) -> np.nda
 
 def party_weights_2024(st: str, n: int) -> np.ndarray | None:
     """(3, n) D / R / other presidential votes per 2024 precinct: where each side votes, for spreading."""
-    res = OUT / st / "2024.json"
+    res = SF.current(st, 2024)
     if not res.exists():
         return None
     offs = json.loads(res.read_text())["offices"]
@@ -2141,9 +2141,8 @@ def build_state(st: str, year: int, truth: dict) -> str:
                         "matched": round((float(m["votes"].sum()) + exact_votes) / total, 4) if total else 0.0, "local": round(local_votes / total, 4) if total else 0.0, "est": round(float(splitv.sum() / allv.sum()), 4) if allv.sum() else 0.0}
         notes.append(f"{office} {sums[office]['matched']:.0%}+{sums[office]['local']:.0%}")
 
-    (OUT / st).mkdir(parents=True, exist_ok=True)
-    path = OUT / st / f"{year}.json"
-    doc = json.loads(path.read_text()) if path.exists() else {"year": year, "st": st, "n": n, "first_pid": first, "offices": {}, "districts": {}, "basis": {}, "est": {}, "src": []}
+    path, had = SF.built(st, year), SF.current(st, year)
+    doc = json.loads(had.read_text()) if had.exists() else {"year": year, "st": st, "n": n, "first_pid": first, "offices": {}, "districts": {}, "basis": {}, "est": {}, "src": []}
     # An office this builder no longer produces must not linger from an earlier run (it owns these three).
     stale = [o for o in dropped if o in doc["offices"]]
     for o in stale:

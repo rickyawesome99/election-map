@@ -10,13 +10,15 @@
 import fs from "node:fs";
 import path from "node:path";
 import { gzipSync } from "node:zlib";
-import { allCandidateSlugs, buildCandidatePayload, statewideSlugAliases } from "@/lib/candidatePageBuild";
+import { allCandidateSlugs, buildCandidatePayload, statewideSlugAliases, warForStandardOnly } from "@/lib/candidatePageBuild";
 import type { CandidatePageShard } from "@/lib/candidatePagePayload";
 import { getStateLegCandidateSlugAliases } from "@/lib/stateLegCandidateIndex";
 import { SAME_PERSON, SAME_PERSON_IN_STATE, candidateSlug } from "@/lib/candidateSlug";
 import { CANDIDATE_BUCKETS, CANDIDATE_DATA_DIR, candidateBucket, type CandidateBucketFile } from "@/lib/candidateBucket";
 import type { CandidatePagePayload } from "@/lib/candidatePagePayload";
-import { candidateIdFor } from "@/lib/standard/names";
+import { candidateIdFor, shownCandidate, standardNameOfId } from "@/lib/standard/names";
+import { statesData } from "@/data/statesData";
+import { idInRace, racesNotShown, standardRecord, standardRecordIds } from "@/lib/standardCandidateRecord";
 import { candidateAliasRows, candidateRows } from "@/lib/standard/tables";
 
 const DIR = path.join(process.cwd(), "data", "generated", "candidate-pages");
@@ -31,6 +33,81 @@ for (const { slug, shard } of allCandidateSlugs()) {
   if (!s) { s = {}; shards.set(shard, s); }
   s[slug] = payload;
   pages++;
+}
+
+// The standard's own record of each person (lib/standardCandidateRecord.ts). On a page the indexes built, the
+// races they do not show (special elections, districts no longer on the map, a first round lost) are added;
+// a person none of them knows gets a page from the standard alone, at the person's id. So everyone on the
+// standard's list with a race on file has a page.
+/** People whose page comes from the standard alone, for the search index and the sitemap (lib/candidatePages.ts standardOnlyPeople). */
+const standardOnly: [name: string, id: string, abbr: string, party: string, where: string, year: number][] = [];
+const ABBR_OF = new Map(statesData.map((s) => [s.name, s.abbr]));
+/** A federal page's person. The name in the page's state settles it; where two people in the state share the name
+ *  (U.S. Rep. Mike Johnson and the Louisiana state representative) the person is the one in the page's own races;
+ *  a presidential nominee with no state is the person whose id is the bare name. */
+function federalId(f: NonNullable<CandidatePagePayload["federal"]>): string | null {
+  const name = f.name;
+  const direct = f.state ? candidateIdFor(name, f.state) ?? (f.photoName ? candidateIdFor(f.photoName, f.state) : null) : null;
+  if (direct) return direct;
+  const shown = shownCandidate(name, f.state) ?? name;
+  for (const h of f.history) {
+    if (h.raceType === "president") continue;
+    const st = h.raceType === "house" ? h.raceName.slice(0, 2) : ABBR_OF.get(h.raceName) ?? "";
+    const id = idInRace(h.raceType === "house" ? `${h.year}-${st}-house-${Number(h.raceName.slice(3)) || 1}` : `${h.year}-${st}-${h.raceType}`, shown) ?? idInRace(h.raceType === "house" ? `${h.year}-${st}-house-${Number(h.raceName.slice(3)) || 1}` : `${h.year}-${st}-${h.raceType}`, name);
+    if (id) return id;
+  }
+  const bare = name.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+  return !f.state && standardNameOfId(bare) === name ? bare : null;
+}
+const idCache = new WeakMap<CandidatePagePayload, string | null>();
+const idOfPage = (p: CandidatePagePayload): string | null => {
+  if (p.leg?.id) return p.leg.id;
+  if (!idCache.has(p)) idCache.set(p, p.federal ? federalId(p.federal) : p.statewide ? candidateIdFor(p.statewide.name, p.statewide.abbr) : p.other?.id ?? null);
+  return idCache.get(p)!;
+};
+{
+  const pageExists = (slug: string) => !!(shards.get(slug.slice(-2).toUpperCase())?.[slug] ?? shards.get("federal")?.[slug]);
+  const withPage = new Set<string>();
+  for (const s of shards.values()) for (const p of Object.values(s)) { const id = idOfPage(p); if (id) withPage.add(id); }
+  // A page the index filed as "<name>-unlisted-<state>" (a name two people share, met on a list without an id)
+  // is the page of the one of them with no other page: the rule further down, applied here first.
+  const unlisted = new Map<string, string>();
+  for (const r of candidateRows()) {
+    if (withPage.has(r.candidate_id) || !/-[a-z]{2}-\d+$/.test(r.candidate_id)) continue;
+    for (const st of r.states.split(/[;| ]+/).filter(Boolean)) {
+      const slug = `${r.name.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "")}-unlisted-${st.toLowerCase()}`;
+      const page = shards.get(st)?.[slug];
+      if (page && !idOfPage(page) && !unlisted.has(slug)) { unlisted.set(slug, r.candidate_id); break; }
+    }
+  }
+  let added = 0, rows = 0;
+  for (const s of shards.values()) for (const [slug, p] of Object.entries(s)) {
+    const id = idOfPage(p) ?? unlisted.get(slug);
+    if (!id) continue;
+    withPage.add(id);
+    const record = standardRecord(id, standardNameOfId(id) ?? "");
+    if (!record) continue;
+    const shown = new Map<string, number>();
+    const count = (year: number, kind: string) => shown.set(`${year}|${kind}`, (shown.get(`${year}|${kind}`) ?? 0) + 1);
+    for (const h of p.federal?.history ?? []) count(h.year, h.raceType);
+    for (const r of p.leg?.races ?? []) count(r.year, `state_${r.chamber}`);
+    for (const r of p.statewide?.races ?? []) count(r.year, "statewide");
+    const races = racesNotShown(record, shown);
+    if (races.length) { p.other = { ...record, races }; added++; rows += races.length; }
+  }
+  let own = 0;
+  const heldByAnother: string[] = [];
+  const federal = shards.get("federal") ?? shards.set("federal", {}).get("federal")!;
+  for (const id of standardRecordIds()) {
+    if (withPage.has(id)) continue;
+    if (pageExists(id)) { heldByAnother.push(id); continue; } // another person's page is built under this very slug
+    const record = standardRecord(id, standardNameOfId(id) ?? "");
+    if (!record) continue;
+    federal[id] = { federal: null, leg: null, legRaces: [], historyHrefs: [], war: warForStandardOnly(record.name, record.abbr), other: record };
+    standardOnly.push([record.name, id, record.abbr, record.party === "I" ? record.partyLabel ?? "I" : record.party, record.races[0].title, record.races[0].year]);
+    pages++; own++;
+  }
+  console.log(`From the standard: ${rows} races added to ${added} pages; ${own} people have a page from the standard alone (${heldByAnother.length} could not, their id being the slug of another page${heldByAnother.length ? `: ${heldByAnother.join(", ")}` : ""})`);
 }
 
 fs.rmSync(DIR, { recursive: true, force: true });
@@ -59,7 +136,7 @@ for (const [alias, slug] of Object.entries(statewideSlugAliases()))
 const hasPage = (slug: string) => !!(shards.get(slug.slice(-2).toUpperCase())?.[slug] ?? shards.get("federal")?.[slug]);
 const slugOfId = new Map<string, string>();
 for (const s of shards.values()) for (const [slug, p] of Object.entries(s)) {
-  const id = p.leg?.id ?? (p.federal ? candidateIdFor(p.federal.photoName ?? p.federal.name, p.federal.state) : p.statewide ? candidateIdFor(p.statewide.name, p.statewide.abbr) : null);
+  const id = idOfPage(p);
   if (id && !slugOfId.has(id)) slugOfId.set(id, slug);
 }
 // The page's address is the person's id. The slug a page is built under (the name's form, with the state for a
@@ -67,7 +144,7 @@ for (const s of shards.values()) for (const [slug, p] of Object.entries(s)) {
 // person's page is built under that very slug.
 const idOfSlug = new Map<string, string>();
 for (const s of shards.values()) for (const [slug, p] of Object.entries(s)) {
-  const id = p.leg?.id ?? (p.federal ? candidateIdFor(p.federal.photoName ?? p.federal.name, p.federal.state) : p.statewide ? candidateIdFor(p.statewide.name, p.statewide.abbr) : null);
+  const id = idOfPage(p);
   if (id) idOfSlug.set(slug, id);
 }
 // A page built under the id itself is the id's page, whichever of the person's slugs came first.
@@ -85,7 +162,7 @@ const byId: Record<string, string> = {}; // id -> the slug its page is built und
 let taken = 0;
 for (const [id, slug] of slugOfId) {
   if (id === slug) continue;
-  if (hasPage(id) && idOfSlug.get(id) !== id) { taken++; continue; }
+  if (hasPage(id) && idOfSlug.get(id) !== id) { taken++; console.log(`  id ${id} is the slug of another page (${idOfSlug.get(id) ?? "no id"}); its own page is ${slug}`); continue; }
   byId[id] = slug;
 }
 const addressOf = (slug: string): string => {
@@ -101,6 +178,17 @@ for (const r of candidateAliasRows()) {
 for (const [alias, slug] of Object.entries(aliases)) {
   if (byId[alias] !== undefined) delete aliases[alias]; // the alias is a person's id: it is a page now
   else aliases[alias] = addressOf(slug);
+}
+// Every address the standard's list records (old ids, and each person's id) must reach that person's page.
+{
+  const reaches = (x: string): string | undefined => (hasPage(x) ? addressOf(x) : byId[x] !== undefined ? x : aliases[x]);
+  const nowhere: string[] = [], elsewhere: string[] = [];
+  for (const r of candidateAliasRows()) {
+    const at = reaches(r.old_id);
+    if (at === undefined) { if (reaches(r.candidate_id) !== undefined) nowhere.push(r.old_id); }
+    else if (at !== r.candidate_id) elsewhere.push(`${r.old_id} → ${at}, not ${r.candidate_id}`);
+  }
+  console.log(`Old addresses on the standard's list: ${candidateAliasRows().length}; reaching no page: ${nowhere.length}${nowhere.length ? ` (${nowhere.slice(0, 10).join(", ")})` : ""}; reaching another person's page: ${elsewhere.length}${elsewhere.length ? ` (${elsewhere.slice(0, 10).join("; ")})` : ""}`);
 }
 const bySlug: Record<string, string> = {};
 for (const s of shards.values()) for (const slug of Object.keys(s)) if (addressOf(slug) !== slug) bySlug[slug] = addressOf(slug);
@@ -126,6 +214,7 @@ const aliasOther: Record<string, string> = {};
   console.log(`Bare forms of name + state aliases: ${added} added, ${Object.keys(aliasOther).length} kept in the browser's rules`);
 }
 console.log(`Addresses: ${Object.keys(byId).length} pages answer at the person's id (${taken} ids are another page's slug and stay unused); old addresses from the standard's list: ${fromStandard}`);
+fs.writeFileSync(path.join(DIR, "standard-only.json.gz"), gzipSync(JSON.stringify(standardOnly), { level: 9 }));
 fs.writeFileSync(path.join(DIR, "aliases.json.gz"), gzipSync(JSON.stringify(aliases), { level: 9 }));
 fs.writeFileSync(path.join(DIR, "addresses.json.gz"), gzipSync(JSON.stringify({ byId, bySlug }), { level: 9 }));
 // Links inside a page (opponents, other candidates of a race) point at the address too. The page's own slug
@@ -140,6 +229,11 @@ const linkAddresses = (o: unknown, depth: number): void => {
   }
 };
 for (const s of shards.values()) for (const p of Object.values(s)) linkAddresses(p, 0);
+// A race from the standard names its candidates by id: the id is the link, except the few whose address shows someone else.
+{
+  const leads = (id: string) => (hasPage(id) ? idOfSlug.get(id) === id : byId[id] !== undefined);
+  for (const s of shards.values()) for (const p of Object.values(s)) for (const r of p.other?.races ?? []) for (const c of r.contestants) if (c.id && (c.self || !leads(c.id))) delete c.id;
+}
 // For links built in the browser from a name (lib/candidateSlug.ts candidateAddressSlug): a legislative link is
 // name + state, and the address is the bare name except for the ids that keep their state (`keep`) and the few
 // that follow neither form (`other`).
@@ -147,15 +241,18 @@ for (const s of shards.values()) for (const p of Object.values(s)) linkAddresses
   const other: Record<string, string> = { ...aliasOther }, keep: string[] = [];
   for (const [slug, address] of Object.entries(bySlug)) if (slug.replace(/-[a-z]{2}$/, "") !== address) other[slug] = address;
   for (const s of shards.values()) for (const slug of Object.keys(s)) if (bySlug[slug] === undefined && /-[a-z]{2}$/.test(slug)) keep.push(slug);
-  // People on the standard's list with no page (candidates of special elections only, minor candidates): a list
-  // that names them prints the name without a link.
-  const none: string[] = [], keepSet = new Set(keep);
+  // Everyone on the standard's list with a race on file has a page. Where a link built from the person's name
+  // and state would miss it (the id spells the name another way), the address goes in the rules.
+  const noPage: string[] = [], keepSet = new Set(keep);
   for (const r of candidateRows()) for (const st of String(r.states ?? "").split(/[ ;|]/).filter(Boolean)) {
     const base = candidateSlug(r.name), full = `${base}-${st.toLowerCase()}`;
     const to = other[full] ?? (keepSet.has(full) ? full : base);
-    if (!hasPage(to) && byId[to] === undefined && aliases[to] === undefined && !hasPage(full) && aliases[full] === undefined) none.push(full);
+    if (hasPage(to) || byId[to] !== undefined || aliases[to] !== undefined || hasPage(full) || aliases[full] !== undefined) continue;
+    if (hasPage(r.candidate_id) || byId[r.candidate_id] !== undefined) other[full] = r.candidate_id;
+    else noPage.push(r.candidate_id);
   }
-  fs.writeFileSync("data/candidateAddressRules.json", JSON.stringify({ other, keep: keep.sort(), none: [...new Set(none)].sort() }));
+  console.log(`People on the standard's list with no page: ${noPage.length}${noPage.length ? ` (no race on file: ${noPage.slice(0, 12).join(", ")})` : ""}`);
+  fs.writeFileSync("data/candidateAddressRules.json", JSON.stringify({ other, keep: keep.sort() }));
 }
 // The shards were written above, before the addresses were known: write them again with `address` set.
 for (const [name, s] of shards) fs.writeFileSync(path.join(DIR, `${name}.json.gz`), gzipSync(JSON.stringify(s), { level: 9 }));

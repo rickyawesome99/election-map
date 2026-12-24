@@ -85,8 +85,8 @@ export default function CandidateShell() {
   useEffect(() => {
     if (!found) return;
     if (found.kind === "page") {
-      const { federal, leg, statewide } = found.payload;
-      document.title = `${federal?.name ?? leg?.name ?? statewide?.name} — Candidate Profile — CT Strategies`;
+      const { federal, leg, statewide, other } = found.payload;
+      document.title = `${federal?.name ?? leg?.name ?? statewide?.name ?? other?.name} — Candidate Profile — CT Strategies`;
     } else if (found.kind === "missing") document.title = "Candidate Not Found — CT Strategies";
   }, [found]);
 

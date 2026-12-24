@@ -361,10 +361,13 @@ def special_list(root):
     return out
 
 
-def specials(root, names, seats, have_races, have_totals, statewide_alias, list_cands=None, list_counties=None):
+def specials(root, names, seats, have_races, have_totals, statewide_alias, list_cands=None, list_counties=None, choice=None):
     """Specials already carried by another file (Senate and governor past results, the statewide
     offices, the 2026 tables) keep that race and gain this list's id as an alias; the rest become
-    races here. `have_races` is changed in place where a race turns out to be a special."""
+    races here. `have_races` is changed in place where a race turns out to be a special.
+    Where the list and another file both hold a count for the race and name different sources, the
+    source ranking decides whose totals stand (`choice`, source_choice.Choice): when the list's source
+    wins, its rows replace the other file's in `have_totals`, in place."""
     races, totals, aliases, problems, details, same = [], [], [], [], [], []
     list_cands = [] if list_cands is None else list_cands
     list_counties = [] if list_counties is None else list_counties
@@ -437,9 +440,21 @@ def specials(root, names, seats, have_races, have_totals, statewide_alias, list_
             # The list's own candidate lines for a race another file holds: kept beside it, not merged.
             for i, c in enumerate(e.get("candidates") or []):
                 list_cands.append([e["id"], rid, i + 1, c["name"], c["party"], c.get("label", ""), "" if c.get("votes") is None else c["votes"], 1 if c.get("winner") else "", 1 if c.get("incumbent") else ""])
-            if total and slots(rid) != (dem, rep, total):
+            differ = bool(total) and slots(rid) != (dem, rep, total)
+            held = collections.Counter(t[11] for t in rows_of[rid] if t[1] == existing[rid][9]).most_common(1)
+            offered = SP_SOURCE.get(e["source"])  # None: the list took this entry from the other file itself
+            replace = bool(choice and total and held and offered and e["office"] != "statewide" and rnd == existing[rid][9]
+                           and choice.pick("total", rid, rnd, st, year, office, held[0][0], offered, differ, e["id"]))
+            if differ and not replace:
                 same.append(f'{e["id"]} = {rid}: the special list has D {dem} R {rep} total {total}; the race has D/R/total {slots(rid)}')
-            continue
+            if not replace:
+                continue
+            # The list's source outranks the other file's: the other file's rows of this round go, the list's are built below.
+            have_totals[:] = [t for t in have_totals if not (t[0] == rid and t[1] == rnd)]
+            rows_of[rid] = [t for t in rows_of[rid] if t[1] != rnd]
+            replaced = True
+        else:
+            replaced = False
         source = SP_SOURCE.get(e["source"], SOURCE_TODAY)
         rows, listed, note = [], 0, ""
         cs = e.get("candidates") or []
@@ -470,6 +485,13 @@ def specials(root, names, seats, have_races, have_totals, statewide_alias, list_
                 total = listed
         named = sum(1 for x in rows if x[4])
         status = "no_count" if not total else "contested" if named > 1 or (dem and rep) else "uncontested"
+        if rid in existing and replaced:  # the list's totals in place of the other file's (source ranking)
+            old = existing[rid]
+            old[10], old[11] = total or "", status
+            old[13] = "; ".join(x for x in (old[13], note, f"totals from the special-election list ({source}), which outranks the other file's source") if x)
+            rows_of[rid] = rows_of[rid] + rows
+            totals += rows
+            continue
         if rid in existing:  # a runoff added to a race another file began
             old = existing[rid]
             old[2], old[9], old[10], old[11] = e["date"], "runoff", total or "", status

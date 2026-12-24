@@ -764,7 +764,7 @@ export const candidatePhotos: Record<string, string> = {
   "Vanessa Enoch": "/candidates/vanessa-enoch.jpg",
   "Kelly Esti": "/candidates/kelly-esti.jpg",
   "Shaun Finnie": "/candidates/shaun-finnie.jpg",
-  "James Ford": "/candidates/james-ford.jpg",
+  "J.D. Ford": "/candidates/james-ford.jpg",
   "La Shawn Ford": "/candidates/la-shawn-ford.jpg",
   "Sam Forstag": "/candidates/sam-forstag.jpg",
   "Julie Fortier": "/candidates/julie-fortier.jpg",

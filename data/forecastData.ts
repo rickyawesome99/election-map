@@ -3758,7 +3758,7 @@ export const houseData: Bare<RaceForecast>[] = [
     "polyDem": 0.22,
     "polyRep": 0.78,
     "candidates": {
-      "dem": { "name": "James Ford", "party": "D", "incumbent": false },
+      "dem": { "name": "J.D. Ford", "party": "D", "incumbent": false },
       "rep": { "name": "Victoria Spartz", "party": "R", "incumbent": true }
     },
     "seatHolder": "Victoria Spartz",

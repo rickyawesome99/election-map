@@ -39,6 +39,7 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
+import site_files as SF  # noqa: E402
 import build_results_2024 as B  # noqa: E402
 from coverage import update_cells  # noqa: E402
 
@@ -48,7 +49,6 @@ ROOT = Path(__file__).resolve().parents[2]
 # so it is used as it is; 2024's (2024-11-30) holds ~1.3% more ballots than the certified count.
 SCALE_YEARS = {2024}
 CVR = ROOT / "data-entry" / "precincts" / "raw" / "official" / "ak_cvr"
-OUT = ROOT / "public" / "precincts" / "results" / "AK"
 
 
 def office_of(desc: str) -> tuple[str, str] | None:
@@ -146,9 +146,14 @@ def precinct_key(desc: str) -> tuple[str, str]:
 
 def main() -> None:
     year = int(sys.argv[1])
-    path = OUT / f"{year}.json"
-    doc = json.loads(path.read_text())
+    path = SF.built("AK", year)
+    doc = json.loads(SF.current("AK", year).read_text())
     n, first = doc["n"], doc["first_pid"]
+    import crosswalk_log  # the record of how the votes are moved (crosswalk_log.py): read-only, changes no figure
+    xlog = crosswalk_log.Log("AK", year, "build_alaska_rcv")
+    # Ballots are placed on the base precincts by name, so the shapes are the base precincts; the record starts
+    # at the final-round votes per precinct (after the scaling to certified first choices, where that applies).
+    xlog.lines([], [], [], [], first, n, n, identity=True, shape_source="the base precincts (ballots placed by precinct name)", starts_at="final-round votes per precinct")
     anchors = json.loads((ROOT / "data-entry" / "precincts" / "anchors" / "AK.json").read_text())["precincts"]
     by_num: dict[str, list[int]] = defaultdict(list)
     by_name: dict[str, list[int]] = defaultdict(list)
@@ -295,6 +300,9 @@ def main() -> None:
             print(f"  {office}: scaled to certified first choices ({cert.sum():.0f} vs CVR {fc.sum():.0f})")
         cols = [largest_remainder(a[:, s_], int(round(a[:, s_].sum()))) for s_ in range(3)]
         doc["offices"][office] = [[int(x), int(y), int(z)] for x, y, z in zip(*cols)]
+        xlog.begin(office)
+        xlog.shape_votes([a[:, 0], a[:, 1], a[:, 2]], {"all": "cast-vote-record ballots, final round"})
+        xlog.save(office, cols, f"ak-cvr-{year}", basis="slot" if office in ("USS", "USH", "GOV", "PRES") else "party", stage="rcv-final")
         tot_i = a.sum(axis=1)
         doc.setdefault("est", {})[office] = [int(round(100 * s_ / t_)) if t_ > 0 else 0 for s_, t_ in zip(spread_share[office], tot_i)]
         doc.setdefault("basis", {})[office] = "slot" if office in ("USS", "USH", "GOV", "PRES") else "party"

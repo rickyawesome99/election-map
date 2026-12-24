@@ -44,7 +44,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2015-GA-state_house-48-special,general,betty-price,Betty Price,Betty Price,R,,R,1358,,1,ballotpedia
 2015-GA-state_house-48-special,general,dave-mccleary,Dave McCleary,Dave McCleary,R,,O,909,,,ballotpedia
 2015-GA-state_house-48-special,general,james-johnson-ga,James Johnson,James W. Johnson,R,,O,388,,,ballotpedia
-2015-GA-state_house-50-special,general,bradford-jay-raffensperger,Bradford Jay Raffensperger,Bradford Jay Raffensperger,R,,R,1510,,1,ballotpedia
+2015-GA-state_house-50-special,general,brad-raffensperger,Brad Raffensperger,Bradford Jay Raffensperger,R,,R,1510,,1,ballotpedia
 2015-GA-state_house-50-special,general,kelly-stewart,Kelly Stewart,Kelly Leigh Stewart,R,,O,1351,,,ballotpedia
 2015-GA-state_house-55-special,runoff,marie-metze,Marie Metze,Marie Metze,D,,D,1421,,1,ballotpedia
 2015-GA-state_house-55-special,runoff,shelitha-robertson,Shelitha Robertson,Shelitha Robertson,D,,O,1020,,,ballotpedia
@@ -821,12 +821,12 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2015-VA-state_house-10,general,peter-rush,Peter Rush,Peter C. Rush,D,,D,6355,,,klarner_slers
 2015-VA-state_house-100,general,rob-bloxom,Rob Bloxom,Robert S. Bloxom Jr.,R,,R,8657,,1,klarner_slers
 2015-VA-state_house-100,general,willie-randall,Willie Randall,Willie C. Randall,D,,D,6278,,,klarner_slers
-2015-VA-state_house-11,general,s-rasoul,S. Rasoul,S. Rasoul,D,,D,11216,,1,klarner_slers
+2015-VA-state_house-11,general,sam-rasoul,Sam Rasoul,S. Rasoul,D,,D,11216,,1,klarner_slers
 2015-VA-state_house-12,general,joseph-yost,Joseph Yost,Joseph R. Yost,R,,R,9245,1,1,klarner_slers
 2015-VA-state_house-12,general,laurie-buchwald,Laurie Buchwald,Laurie A. Buchwald,D,,D,6587,,,klarner_slers
 2015-VA-state_house-13,general,robert-marshall-va,Robert Marshall,Robert G. Marshall,R,,R,7147,1,1,klarner_slers
 2015-VA-state_house-13,general,donald-shaw,Donald Shaw,Donald B. Shaw II,D,,D,5592,,,klarner_slers
-2015-VA-state_house-14,general,d-w-marshall,D. W. Marshall,D. W. Marshall III,R,,R,9821,1,1,klarner_slers
+2015-VA-state_house-14,general,danny-marshall,Danny Marshall,D. W. Marshall III,R,,R,9821,1,1,klarner_slers
 2015-VA-state_house-15,general,todd-gilbert,Todd Gilbert,C. Todd Gilbert,R,,R,16102,1,1,klarner_slers
 2015-VA-state_house-16,general,les-adams,Les Adams,Les R. Adams,R,,R,12538,1,1,klarner_slers
 2015-VA-state_house-17,general,chris-head,Chris Head,Christopher T. Head,R,,R,15091,1,1,klarner_slers
@@ -844,7 +844,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2015-VA-state_house-24,general,ellen-arthur,Ellen Arthur,Ellen M. Arthur,D,,D,5517,,,klarner_slers
 2015-VA-state_house-25,general,steven-landes,Steven Landes,R. Steven Landes,R,,R,12103,1,1,klarner_slers
 2015-VA-state_house-25,general,angela-lynn,Angela Lynn,Angela M. Lynn,D,,D,6158,,,klarner_slers
-2015-VA-state_house-26,general,tony-o-wilt,Tony O. Wilt,Tony O. Wilt,R,,R,6561,1,1,klarner_slers
+2015-VA-state_house-26,general,tony-wilt,Tony Wilt,Tony O. Wilt,R,,R,6561,1,1,klarner_slers
 2015-VA-state_house-27,general,roxann-robinson,Roxann Robinson,Roxann L. Robinson,R,,R,10551,1,1,klarner_slers
 2015-VA-state_house-27,general,martin-mooradian,Martin Mooradian,Martin Mooradian Jr.,D,,D,7472,,,klarner_slers
 2015-VA-state_house-28,general,william-howell,William Howell,William J. Howell,R,,R,8060,1,1,klarner_slers
@@ -883,7 +883,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2015-VA-state_house-46,general,sean-lenehan,Sean Lenehan,Sean T. Lenehan,R,,R,3170,,,klarner_slers
 2015-VA-state_house-47,general,patrick-hope,Patrick Hope,Patrick A. Hope,D,,D,11656,1,1,klarner_slers
 2015-VA-state_house-47,general,janet-murphy,Janet Murphy,Janet H. Murphy,O,,O,3281,,,klarner_slers
-2015-VA-state_house-48,general,r-c-sullivan,R. C. Sullivan,R. C. Sullivan Jr.,D,,D,13141,,1,klarner_slers
+2015-VA-state_house-48,general,richard-sullivan,Richard Sullivan,R. C. Sullivan Jr.,D,,D,13141,,1,klarner_slers
 2015-VA-state_house-49,general,alfonso-lopez,Alfonso Lopez,Alfonso H. Lopez,D,,D,7904,1,1,klarner_slers
 2015-VA-state_house-5,general,israel-o-quinn,Israel O'Quinn,Israel D. Oquinn,R,,R,12771,1,1,klarner_slers
 2015-VA-state_house-50,general,jackson-hunter-miller,Jackson Hunter Miller,Jackson Hunter Miller,R,,R,7820,1,1,klarner_slers
@@ -892,7 +892,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2015-VA-state_house-52,general,luke-torian,Luke Torian,Luke E. Torian,D,,D,7688,1,1,klarner_slers
 2015-VA-state_house-53,general,marcus-simon,Marcus Simon,Marcus B. Simon,D,,D,9731,1,1,klarner_slers
 2015-VA-state_house-54,general,bobby-orrock,Bobby Orrock,Robert D. Orrock,R,,R,11829,1,1,klarner_slers
-2015-VA-state_house-55,general,h-f-fowler,H. F. Fowler,H. F. Fowler Jr.,R,,R,10870,1,1,klarner_slers
+2015-VA-state_house-55,general,hyland-fowler,Hyland Fowler,H. F. Fowler Jr.,R,,R,10870,1,1,klarner_slers
 2015-VA-state_house-55,general,toni-radler,Toni Radler,Toni L. Radler,D,,D,7118,,,klarner_slers
 2015-VA-state_house-56,general,peter-farrell,Peter Farrell,Peter F. Farrell,R,,R,15126,1,1,klarner_slers
 2015-VA-state_house-57,general,david-toscano,David Toscano,David J. Toscano,D,,D,10459,1,1,klarner_slers
@@ -931,7 +931,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2015-VA-state_house-75,general,roslyn-tyler,Roslyn Tyler,Roslyn C. Tyler,D,,D,12396,1,1,klarner_slers
 2015-VA-state_house-76,general,chris-jones-va,Chris Jones,S. Chris Jones,R,,R,6044,1,1,klarner_slers
 2015-VA-state_house-77,general,lionell-spruill,Lionell Spruill,Lionell Spruill Sr.,D,,D,5692,1,1,klarner_slers
-2015-VA-state_house-78,general,j-a-leftwich,J. A. Leftwich,J. A. Leftwich Jr.,R,,R,4689,1,1,klarner_slers
+2015-VA-state_house-78,general,james-leftwich,James Leftwich,J. A. Leftwich Jr.,R,,R,4689,1,1,klarner_slers
 2015-VA-state_house-79,general,steve-heretick,Steve Heretick,Steve E. Heretick,D,,D,4008,,1,klarner_slers
 2015-VA-state_house-8,general,gregory-habeeb,Gregory Habeeb,Gregory D. Habeeb,R,,R,16684,1,1,klarner_slers
 2015-VA-state_house-80,general,matthew-james,Matthew James,Matthew James,D,,D,5667,1,1,klarner_slers
@@ -1008,7 +1008,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2015-VA-state_senate-32,general,janet-howell,Janet Howell,Janet D. Howell,D,,D,31156,1,1,klarner_slers
 2015-VA-state_senate-33,general,jennifer-wexton,Jennifer Wexton,Jennifer T. Wexton,D,,D,18577,,1,klarner_slers
 2015-VA-state_senate-33,general,stephen-hollingshead,Stephen Hollingshead,Stephen B. Hollingshead,R,,R,14190,,,klarner_slers
-2015-VA-state_senate-34,general,j-c-petersen,J. C. Petersen,J. C. Petersen,D,,D,27690,1,1,klarner_slers
+2015-VA-state_senate-34,general,john-petersen,John Petersen,J. C. Petersen,D,,D,27690,1,1,klarner_slers
 2015-VA-state_senate-35,general,richard-saslaw,Richard Saslaw,Richard L. Saslaw,D,,D,18754,1,1,klarner_slers
 2015-VA-state_senate-35,general,terry-modglin,Terry Modglin,Terry W. Modglin,O,,O,6055,,,klarner_slers
 2015-VA-state_senate-36,general,scott-surovell,Scott Surovell,Scott A. Surovell,D,,D,18320,,1,klarner_slers

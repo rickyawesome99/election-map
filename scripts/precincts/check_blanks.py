@@ -16,12 +16,15 @@ import sys
 from collections import defaultdict
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).parent))
+import site_files as SF  # noqa: E402
+
 ROOT = Path(__file__).resolve().parents[2]
 P = ROOT / "public" / "precincts"
 
 
 def load(st: str, year: int) -> dict:
-    p = P / "results" / st / f"{year}.json"
+    p = SF.current(st, year)  # a builder's new file first, then the site's
     return json.loads(p.read_text()) if p.exists() else {}
 
 

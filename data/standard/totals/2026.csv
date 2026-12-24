@@ -700,7 +700,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2026-AR-state_house-70,general,alex-holladay,Alex Holladay,Alex Holladay,D,Democratic,D,6989,,1,civicapi
 2026-AR-state_house-70,general,bo-renshaw,Bo Renshaw,Bo Renshaw,R,Republican,R,5794,,,civicapi
 2026-AR-state_house-70-special,general,alex-holladay,Alex Holladay,Alex Holladay,D,,D,4035,,1,ballotpedia
-2026-AR-state_house-70-special,general,bryan-renshaw,Bryan Renshaw,Bryan Renshaw,R,,R,2995,,,ballotpedia
+2026-AR-state_house-70-special,general,bo-renshaw,Bo Renshaw,Bryan Renshaw,R,,R,2995,,,ballotpedia
 2026-AR-state_house-71,general,cassandra-mayes,Cassandra Mayes,Cassandra Mayes,D,Democratic,D,6039,,1,civicapi
 2026-AR-state_house-71,general,stephen-bright,Stephen Bright,Stephen Bright,R,Republican,R,4852,,,civicapi
 2026-AR-state_house-72,general,talesha-dokes,Talesha Dokes,Talesha Dokes,D,Democratic,D,5344,,1,civicapi
@@ -714,7 +714,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2026-AR-state_house-78,general,keith-brooks,Keith Brooks,Keith Brooks,R,Republican,R,10290,,1,civicapi
 2026-AR-state_house-79,general,michael-mason-ar,Michael Mason,Michael D. Mason,D,Democratic,D,5704,,1,civicapi
 2026-AR-state_house-8,general,kara-armas,Kara Armas,Kara Armas,R,Republican,R,7070,,1,civicapi
-2026-AR-state_house-8,general,parker-john-stohlton,Parker John Stohlton,Parker John Stohlton,D,Democratic,D,4771,,,civicapi
+2026-AR-state_house-8,general,parker-stohlton,Parker Stohlton,Parker John Stohlton,D,Democratic,D,4771,,,civicapi
 2026-AR-state_house-8-special,general,kara-armas,Kara Armas,Kara Armas,R,,R,7070,,1,ap_certified
 2026-AR-state_house-8-special,general,parker-stohlton,Parker Stohlton,Parker Stohlton,D,,D,4771,,,ap_certified
 2026-AR-state_house-80,general,denise-ennett,Denise Ennett,Denise Ennett,D,Democratic,D,6179,,1,civicapi
@@ -1025,7 +1025,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2026-AZ-state_senate-15,general,,Unofficial Write-in,Unofficial Write-in,W,,O,110,,,state_election_office
 2026-AZ-state_senate-15,general,,Unassigned Write-in,Unassigned Write-in,W,,O,0,,,state_election_office
 2026-AZ-state_senate-16,general,elaine-aldrete,Elaine Aldrete,Elaine Aldrete,D,Democratic,D,41534,,1,state_election_office
-2026-AZ-state_senate-16,general,thomas-shope,Thomas Shope,"Thomas ""T.J."" Shope",R,Republican,R,39354,,,state_election_office
+2026-AZ-state_senate-16,general,t-j-shope,T.J. Shope,"Thomas ""T.J."" Shope",R,Republican,R,39354,,,state_election_office
 2026-AZ-state_senate-16,general,,Unofficial Write-in,Unofficial Write-in,W,,O,101,,,state_election_office
 2026-AZ-state_senate-16,general,,Unassigned Write-in,Unassigned Write-in,W,,O,17,,,state_election_office
 2026-AZ-state_senate-17,general,edgar-soto,Edgar Soto,Edgar Soto,D,Democratic,D,70299,,1,state_election_office
@@ -1329,7 +1329,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2026-CA-state_house-49,general,long-liu,Long Liu,Long David Liu,R,Republican,R,38252,,,civicapi
 2026-CA-state_house-5,general,joe-patterson,Joe Patterson,Joe Patterson,R,,R,139502,1,1,ap_certified
 2026-CA-state_house-5,general,neva-parker,Neva Parker,Neva Parker,D,,D,105553,,,ap_certified
-2026-CA-state_house-50,general,robert-garcia,Robert Garcia,Robert Garcia,D,Democratic,D,91059,1,1,civicapi
+2026-CA-state_house-50,general,robert-garcia-ca-2,Robert Garcia,Robert Garcia,D,Democratic,D,91059,1,1,civicapi
 2026-CA-state_house-50,general,victoria-mageno,Victoria Mageno,Victoria Viveros Mageno,R,Republican,R,43741,,,civicapi
 2026-CA-state_house-51,general,rick-chavez-zbur,Rick Chavez Zbur,Rick Chavez Zbur,D,Democratic,D,93747,1,1,civicapi
 2026-CA-state_house-51,general,colin-hernandez,Colin Hernandez,Colin D. Hernandez,D,Democratic,D,63630,,,civicapi
@@ -1556,7 +1556,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2026-CO-state_house-31,general,ray-roll,Ray Roll,Ray Roll,R,Republican,R,8906,,,civicapi
 2026-CO-state_house-32,general,chris-vandijk,Chris VanDijk,Chris VanDijk,D,Democratic,D,20187,,1,civicapi
 2026-CO-state_house-32,general,michelle-lee-co,Michelle Lee,Michelle D. Lee,R,Republican,R,10055,,,civicapi
-2026-CO-state_house-33,general,kenny-van-nguyen,Kenny Van Nguyen,Kenny Van Nguyen,D,Democratic,D,32052,,1,civicapi
+2026-CO-state_house-33,general,kenny-nguyen,Kenny Nguyen,Kenny Van Nguyen,D,Democratic,D,32052,,1,civicapi
 2026-CO-state_house-33,general,nate-jorgensen,Nate Jorgensen,Nate Jorgensen,R,Republican,R,16650,,,civicapi
 2026-CO-state_house-34,general,jenny-willford,Jenny Willford,Jenny Willford,D,Democratic,D,22876,,1,civicapi
 2026-CO-state_house-34,general,craig-sullivan,Craig Sullivan,Craig Sullivan,R,Republican,R,14268,,,civicapi
@@ -2070,7 +2070,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2026-DE-house-1,general,joseph-arminio,Joseph Arminio,"Joseph ""Dr. Joe"" Arminio",R,Republican Party,R,135016,,,state_election_office
 2026-DE-senate,general,chris-coons,Chris Coons,Chris Coons,D,Democratic Party,D,240587,,1,state_election_office
 2026-DE-senate,general,michael-katz,Michael Katz,"Michael ""Dr. Mike"" Katz",R,Republican Party,R,137837,,,state_election_office
-2026-DE-state_house-1,general,nnamdi-o-chukwuocha,Nnamdi O. Chukwuocha,Nnamdi O. Chukwuocha,D,Democratic Party,D,7150,,1,state_election_office
+2026-DE-state_house-1,general,nnamdi-chukwuocha,Nnamdi Chukwuocha,Nnamdi O. Chukwuocha,D,Democratic Party,D,7150,,1,state_election_office
 2026-DE-state_house-1,general,lisa-mcinnis,Lisa McInnis,Lisa McInnis,R,Republican Party,R,684,,,state_election_office
 2026-DE-state_house-10,general,melanie-ross-levin,Melanie Ross Levin,Melanie Ross Levin,D,Democratic Party,D,6826,,1,state_election_office
 2026-DE-state_house-10,general,dolores-dunleavy,Dolores Dunleavy,Dolores Dunleavy,R,Republican Party,R,3052,,,state_election_office
@@ -2106,7 +2106,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2026-DE-state_house-3,general,branden-fletcher-dominguez,Branden Fletcher-Dominguez,Branden Fletcher-Dominguez,D,Democratic Party,D,4363,,1,state_election_office
 2026-DE-state_house-3,general,shawn-dottery,Shawn Dottery,Shawn L. Dottery,R,Republican Party,R,543,,,state_election_office
 2026-DE-state_house-3,general,dexter-bland,Dexter Bland,"Dexter ""dizzy"" Bland",I,Independent Party of Delaware,O,406,,,state_election_office
-2026-DE-state_house-30,general,wm-morris,Wm Morris,Wm Shannon Morris,R,Republican Party,R,6280,,1,state_election_office
+2026-DE-state_house-30,general,shannon-morris,Shannon Morris,Wm Shannon Morris,R,Republican Party,R,6280,,1,state_election_office
 2026-DE-state_house-31,general,sean-lynn,Sean Lynn,Sean M. Lynn,D,Democratic Party,D,5151,,1,state_election_office
 2026-DE-state_house-31,general,anton-brogden,Anton Brogden,Anton Brogden,R,Republican Party,R,1550,,,state_election_office
 2026-DE-state_house-32,general,kerri-harris,Kerri Harris,Kerri Evelyn Harris,D,Democratic Party,D,4210,,1,state_election_office
@@ -2320,7 +2320,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2026-FL-state_house-21,general,jacquelyn-randall,Jacquelyn Randall,Jacquelyn Randall,D,,D,,,1,ap_roster
 2026-FL-state_house-22,general,amy-trask,Amy Trask,Amy Trask,D,Democratic,D,40475,,1,civicapi
 2026-FL-state_house-22,general,chad-johnson,Chad Johnson,Chad Johnson,R,Republican,R,38344,1,,civicapi
-2026-FL-state_house-23,general,j-j-grow,J.J. Grow,J.J. Grow,R,Republican,R,61304,1,1,civicapi
+2026-FL-state_house-23,general,jj-grow,JJ Grow,J.J. Grow,R,Republican,R,61304,1,1,civicapi
 2026-FL-state_house-23,general,mark-baker-fl,Mark Baker,Mark Leland Baker,D,Democratic,D,24609,,,civicapi
 2026-FL-state_house-24,general,ryan-chamberlin,Ryan Chamberlin,Ryan Chamberlin,R,,R,,,1,ap_roster
 2026-FL-state_house-25,general,taylor-yarkosky,Taylor Yarkosky,Taylor Yarkosky,R,Republican,R,44443,1,1,civicapi
@@ -2640,7 +2640,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2026-GA-state_house-124,general,melanie-miller-ga,Melanie Miller,Melanie Michele Miller,D,Dem,D,11811,,,state_election_office
 2026-GA-state_house-125,general,gary-richardson-ga,Gary Richardson,Gary Richardson,R,Rep,R,14166,1,1,state_election_office
 2026-GA-state_house-125,general,leonard-hennessy,Leonard Hennessy,Leonard Hennessy,D,Dem,D,11347,,,state_election_office
-2026-GA-state_house-126,general,l-c-myles-jr,L.C. Myles Jr.,L.C. Myles Jr.,D,Dem,D,14502,1,1,state_election_office
+2026-GA-state_house-126,general,lc-myles-jr,LC Myles Jr.,L.C. Myles Jr.,D,Dem,D,14502,1,1,state_election_office
 2026-GA-state_house-126,general,william-c-harris,William C. Harris,William C. Harris,R,Rep,R,7474,,,state_election_office
 2026-GA-state_house-127,general,mark-newton,Mark Newton,Mark Newton,R,Rep,R,14780,1,1,state_election_office
 2026-GA-state_house-127,general,channing-taylor,Channing Taylor,Channing Von-T Taylor,D,Dem,D,9516,,,state_election_office
@@ -2899,7 +2899,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2026-GA-state_senate-13,general,carden-summers,Carden Summers,Carden H. Summers,R,Rep,R,50370,1,1,state_election_office
 2026-GA-state_senate-14,general,kevin-abel,Kevin Abel,Kevin Abel,D,Dem,D,50505,,1,state_election_office
 2026-GA-state_senate-14,general,michael-dvorscak,Michael Dvorscak,Mike Dvorscak,R,Rep,R,29971,,,state_election_office
-2026-GA-state_senate-15,general,tremaine-teddy-reese,Tremaine Teddy Reese,"Tremaine ""Teddy"" Reese",D,Dem,D,36680,,1,state_election_office
+2026-GA-state_senate-15,general,teddy-reese,Teddy Reese,"Tremaine ""Teddy"" Reese",D,Dem,D,36680,,1,state_election_office
 2026-GA-state_senate-15,general,chuck-hand,Chuck Hand,Chuck Hand,R,Rep,R,14804,,,state_election_office
 2026-GA-state_senate-16,general,marty-harbin,Marty Harbin,Marty Harbin,R,Rep,R,51365,1,1,state_election_office
 2026-GA-state_senate-16,general,sonya-wimberly-hawkins,Sonya Wimberly Hawkins,Sonya Wimberly Hawkins,D,Dem,D,36569,,,state_election_office
@@ -3610,7 +3610,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2026-ID-state_house-33-postA,general,chance-marshall,Chance Marshall,Chance Marshall,D,Democratic,D,7371,,,state_election_office
 2026-ID-state_house-33-postB,general,marco-erickson,Marco Erickson,Marco Erickson,R,Republican,R,8393,,1,state_election_office
 2026-ID-state_house-33-postB,general,todd-devries,Todd DeVries,Todd DeVries,D,Democratic,D,6700,,,state_election_office
-2026-ID-state_house-34-postA,general,jon-o-weber,Jon O. Weber,Jon O Weber,R,Republican,R,10018,,1,state_election_office
+2026-ID-state_house-34-postA,general,jon-weber,Jon Weber,Jon O Weber,R,Republican,R,10018,,1,state_election_office
 2026-ID-state_house-34-postB,general,britt-raybould,Britt Raybould,Britt Raybould,R,Republican,R,9996,,1,state_election_office
 2026-ID-state_house-35-postA,general,mike-veile,Mike Veile,Mike Veile,R,Republican,R,14836,,1,state_election_office
 2026-ID-state_house-35-postA,general,walter-boyd,Walter Boyd,Walter Boyd,D,Democratic,D,6553,,,state_election_office
@@ -4214,7 +4214,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2026-IN-state_house-84,general,bob-morris,Bob Morris,Bob Morris,R,Republican,R,9967,,,civicapi
 2026-IN-state_house-85,general,dave-heine,Dave Heine,Dave Heine,R,Republican,R,12676,,1,civicapi
 2026-IN-state_house-85,general,mark-wehrle,Mark Wehrle,Mark (Bird) Wehrle,D,Democratic,D,7238,,,civicapi
-2026-IN-state_house-86,general,edward-delaney,Edward Delaney,Edward O. DeLaney,D,Democratic,D,22870,,1,civicapi
+2026-IN-state_house-86,general,ed-delaney,Ed DeLaney,Edward O. DeLaney,D,Democratic,D,22870,,1,civicapi
 2026-IN-state_house-86,general,glenn-bill,Glenn Bill,Glenn Bill,R,Republican,R,6482,,,civicapi
 2026-IN-state_house-87,general,carey-hamilton,Carey Hamilton,Carey Hamilton,D,Democratic,D,21163,,1,civicapi
 2026-IN-state_house-88,general,stephanie-yocum,Stephanie Yocum,Stephanie Jo Yocum,D,Democratic,D,15512,,1,civicapi
@@ -4796,7 +4796,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2026-KY-state_senate-36,general,julie-raque-adams,Julie Raque Adams,Julie Adams,R,,R,24663,,,ap_certified
 2026-KY-state_senate-38,general,mike-nemes,Mike Nemes,Mike Nemes,R,Republican,R,,,1,civicapi
 2026-KY-state_senate-38,general,,Write-in,Write-in,W,Nonpartisan,O,,,,civicapi
-2026-KY-state_senate-4,general,robert-mills-ky,Robert Mills,Robert Mills,R,,R,24709,,1,ap_certified
+2026-KY-state_senate-4,general,robby-mills,Robby Mills,Robert Mills,R,,R,24709,,1,ap_certified
 2026-KY-state_senate-4,general,,Janyna Russelburg (write-in),Janyna Russelburg (write-in),W,OTH,O,1389,,,ap_certified
 2026-KY-state_senate-6,general,christian-furman,Christian Furman,Christian Furman,D,,D,24735,,1,ap_certified
 2026-KY-state_senate-6,general,lindsey-tichenor,Lindsey Tichenor,Lindsey Tichenor,R,,R,23582,,,ap_certified
@@ -5127,7 +5127,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2026-MA-state_house-3rd_Bristol,general,lisa-field,Lisa Field,Lisa M. Field,D,Democratic,D,9428,,1,state_election_office
 2026-MA-state_house-3rd_Bristol,general,lawrence-quintal,Lawrence Quintal,Lawrence Joseph Quintal,R,Republican,R,6632,,,state_election_office
 2026-MA-state_house-3rd_Bristol,general,,Write-in,Write-in,W,,O,10,,,state_election_office
-2026-MA-state_house-3rd_Essex,general,andres-vargas,Andres Vargas,Andres Xavier Vargas,D,Democratic,D,10915,,1,state_election_office
+2026-MA-state_house-3rd_Essex,general,andy-vargas,Andy Vargas,Andres Xavier Vargas,D,Democratic,D,10915,,1,state_election_office
 2026-MA-state_house-3rd_Essex,general,,Write-in,Write-in,W,,O,114,,,state_election_office
 2026-MA-state_house-3rd_Hampden,general,nick-boldyga,Nick Boldyga,Nicholas A. Boldyga,R,Republican,R,10431,,1,state_election_office
 2026-MA-state_house-3rd_Hampden,general,thomas-hendrickson,Thomas Hendrickson,Thomas D. Hendrickson,D,Democratic,D,7100,,,state_election_office
@@ -5311,7 +5311,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2026-MA-state_senate-Hampden-Hampshire-Worcester,general,,Write-in,Write-in,W,,O,1123,,,state_election_office
 2026-MA-state_senate-Hampden_and_Hampshire,general,john-velis,John Velis,John Christopher Velis,D,Democratic,D,47515,,1,state_election_office
 2026-MA-state_senate-Hampden_and_Hampshire,general,,Write-in,Write-in,W,,O,472,,,state_election_office
-2026-MA-state_senate-Hampshire-Franklin-Worcester,general,joanne-comerford,Joanne Comerford,Joanne M. Comerford,D,Democratic,D,56535,,1,state_election_office
+2026-MA-state_senate-Hampshire-Franklin-Worcester,general,jo-comerford,Jo Comerford,Joanne M. Comerford,D,Democratic,D,56535,,1,state_election_office
 2026-MA-state_senate-Hampshire-Franklin-Worcester,general,,Write-in,Write-in,W,,O,689,,,state_election_office
 2026-MA-state_senate-Middlesex_and_Norfolk,general,karen-spilka,Karen Spilka,Karen E. Spilka,D,Democratic,D,55454,,1,state_election_office
 2026-MA-state_senate-Middlesex_and_Norfolk,general,,Write-in,Write-in,W,,O,1246,,,state_election_office
@@ -5430,7 +5430,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2026-MD-state_house-13,general,amy-brooks,Amy Brooks,Amy Brooks,D,DEM,D,40467,,1,state_election_office
 2026-MD-state_house-13,general,pam-lanman-guzzone,Pam Lanman Guzzone,Pam Lanman Guzzone,D,DEM,D,36143,,1,state_election_office
 2026-MD-state_house-13,general,gabriel-moreno,Gabriel Moreno,Gabriel Maximilian Moreno,D,DEM,D,35933,,1,state_election_office
-2026-MD-state_house-13,general,mark-fisher,Mark Fisher,Mark Fisher,R,REP,R,11214,,,state_election_office
+2026-MD-state_house-13,general,mark-fisher-md-2,Mark Fisher,Mark Fisher,R,REP,R,11214,,,state_election_office
 2026-MD-state_house-13,general,,Write-in,Write-in,W,Nonpartisan,O,610,,,state_election_office
 2026-MD-state_house-14,general,anne-kaiser,Anne Kaiser,Anne R. Kaiser,D,DEM,D,38765,,1,state_election_office
 2026-MD-state_house-14,general,matt-post,Matt Post,Matt Post,D,DEM,D,36251,,1,state_election_office
@@ -6521,7 +6521,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2026-MI-state_house-93,general,serenity-salak,Serenity Salak,Serenity Hope Salak,D,,D,14716,,,ap_certified
 2026-MI-state_house-94,general,amos-o-neal,Amos O'Neal,Amos O'Neal,D,,D,24586,,1,ap_certified
 2026-MI-state_house-94,general,don-sugg,Don Sugg,Don Sugg,R,,R,9308,,,ap_certified
-2026-MI-state_house-95,general,bill-schuette,Bill Schuette,Bill G. Schuette,R,,R,26568,,1,ap_certified
+2026-MI-state_house-95,general,bill-g-schuette,Bill G. Schuette,Bill G. Schuette,R,,R,26568,,1,ap_certified
 2026-MI-state_house-95,general,annmarie-horseman,AnnMarie Horseman,AnnMarie Horseman,D,,D,18802,,,ap_certified
 2026-MI-state_house-96,general,timmy-beson,Timmy Beson,Timothy Beson,R,,R,22607,,1,ap_certified
 2026-MI-state_house-96,general,christopher-girard,Christopher Girard,Christopher Girard,D,,D,20119,,,ap_certified
@@ -7134,7 +7134,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2026-MN-state_senate-30,general,eric-lucero,Eric Lucero,Eric Lucero,R,,R,28534,,1,state_election_office
 2026-MN-state_senate-30,general,leah-temple,Leah Temple,Leah Temple,D,DFL,D,18743,,,state_election_office
 2026-MN-state_senate-30,general,,Write-In,Write-In,W,WI,O,19,,,state_election_office
-2026-MN-state_senate-31,general,calvin-bahr,Calvin Bahr,Calvin Bahr,R,,R,27808,,1,state_election_office
+2026-MN-state_senate-31,general,cal-bahr,Cal Bahr,Calvin Bahr,R,,R,27808,,1,state_election_office
 2026-MN-state_senate-31,general,gadisa-berkessa,Gadisa Berkessa,Gadisa Berkessa,D,DFL,D,17638,,,state_election_office
 2026-MN-state_senate-31,general,,Write-In,Write-In,W,WI,O,48,,,state_election_office
 2026-MN-state_senate-32,general,chris-ford,Chris Ford,Chris Ford,D,DFL,D,23761,,1,state_election_office
@@ -7300,7 +7300,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2026-MO-state_house-100,general,ken-newhouse,Ken Newhouse,Ken Newhouse,L,LIB,O,319,,,ap_certified
 2026-MO-state_house-101,general,paul-lentz,Paul Lentz,Paul Lentz,D,,D,9553,,1,ap_certified
 2026-MO-state_house-101,general,ben-keathley,Ben Keathley,Ben Keathley,R,,R,8876,,,ap_certified
-2026-MO-state_house-101,general,jeff-coleman,Jeff Coleman,Jeff Coleman,L,LIB,O,252,,,ap_certified
+2026-MO-state_house-101,general,jeff-coleman-mo-2,Jeff Coleman,Jeff Coleman,L,LIB,O,252,,,ap_certified
 2026-MO-state_house-102,general,richard-west,Richard West,Richard W West,R,Republican,R,10008,,1,civicapi
 2026-MO-state_house-102,general,david-rogers-mo,David Rogers,David Rogers,D,Democratic,D,7531,,,civicapi
 2026-MO-state_house-103,general,dave-hinman,Dave Hinman,Dave Hinman,R,Republican,R,6622,,1,civicapi
@@ -7729,7 +7729,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2026-MT-state_house-37,general,tracey-miller-karcher,Tracey Miller Karcher,Tracey Miller Karcher,D,Democrat,D,1319,,,state_election_office
 2026-MT-state_house-38,general,greg-oblander,Greg Oblander,Greg Oblander,R,Republican,R,4604,,1,state_election_office
 2026-MT-state_house-39,general,kerri-seekins-crowe,Kerri Seekins-Crowe,Kerri Seekins Crowe,R,Republican,R,2269,,1,state_election_office
-2026-MT-state_house-39,general,melissa-smith,Melissa Smith,Melissa Smith,D,Democrat,D,1446,,,state_election_office
+2026-MT-state_house-39,general,melissa-smith-mt-2,Melissa Smith,Melissa Smith,D,Democrat,D,1446,,,state_election_office
 2026-MT-state_house-4,general,paula-koch,Paula Koch,Paula Koch,D,Democrat,D,2797,,1,state_election_office
 2026-MT-state_house-4,general,shaun-pandina,Shaun Pandina,Shaun Pandina,R,Republican,R,2335,,,state_election_office
 2026-MT-state_house-40,general,mike-vinton,Mike Vinton,Mike Vinton,R,Republican,R,2631,,1,state_election_office
@@ -8234,7 +8234,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2026-NC-state_senate-40,general,bobbie-shields,Bobbie Shields,Bobbie Shields,R,REP,R,11242,,,state_election_office
 2026-NC-state_senate-41,general,caleb-theodros,Caleb Theodros,Caleb Theodros,D,DEM,D,70084,,1,state_election_office
 2026-NC-state_senate-41,general,kevin-gray,Kevin Gray,Kevin Gray,R,REP,R,12797,,,state_election_office
-2026-NC-state_senate-42,general,woodson-bradley-nc-2,Woodson Bradley,Mrs. Woodson Bradley,D,DEM,D,57296,,1,state_election_office
+2026-NC-state_senate-42,general,woodson-bradley-nc,Woodson Bradley,Mrs. Woodson Bradley,D,DEM,D,57296,,1,state_election_office
 2026-NC-state_senate-42,general,stacie-mcginn,Stacie McGinn,Stacie McGinn,R,REP,R,40008,,,state_election_office
 2026-NC-state_senate-43,general,brad-overcash,Brad Overcash,Brad Overcash,R,REP,R,39263,,1,state_election_office
 2026-NC-state_senate-43,general,steve-rutherford,Steve Rutherford,Steve Rutherford,D,DEM,D,37925,,,state_election_office
@@ -9099,7 +9099,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2026-NH-state_house-ME26,general,,Total Write-ins,Total Write-ins,W,OTH,O,6,,,ap_certified
 2026-NH-state_house-ME27,general,vanessa-poulin,Vanessa Poulin,Vanessa Poulin,R,,R,6005,,1,ap_certified
 2026-NH-state_house-ME27,general,phillip-walker,Phillip Walker,Phillip Walker,D,,D,5865,,1,ap_certified
-2026-NH-state_house-ME27,general,harold-kozlowski,Harold Kozlowski,Harold Kozlowski,D,,D,5687,,,ap_certified
+2026-NH-state_house-ME27,general,harry-kozlowski,Harry Kozlowski,Harold Kozlowski,D,,D,5687,,,ap_certified
 2026-NH-state_house-ME27,general,ray-plante,Ray Plante,Ray Plante,R,,R,5658,,,ap_certified
 2026-NH-state_house-ME27,general,,Total Write-ins,Total Write-ins,W,OTH,O,11,,,ap_certified
 2026-NH-state_house-ME28,general,lisa-brown-nh,Lisa Brown,Lisa Brown,D,,D,,,1,ap_certified
@@ -10427,7 +10427,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2026-NY-state_house-42,general,rodneyse-bichotte,Rodneyse Bichotte,Rodneyse Bichotte,D,,D,29634,,1,ap_certified
 2026-NY-state_house-42,general,herman-hall,Herman Hall,Herman G. Hall,R,,R,3295,,,ap_certified
 2026-NY-state_house-42,general,,Total Write-ins,Total Write-ins,W,OTH,O,383,,,ap_certified
-2026-NY-state_house-43,general,brian-christopher-cunningham,Brian-Christopher Cunningham,Brian-Christopher A. Cunningham,D,,D,37242,,1,ap_certified
+2026-NY-state_house-43,general,brian-cunningham,Brian Cunningham,Brian-Christopher A. Cunningham,D,,D,37242,,1,ap_certified
 2026-NY-state_house-43,general,anna-shpilkovskaya,Anna Shpilkovskaya,Anna Shpilkovskaya,R,,R,3610,,,ap_certified
 2026-NY-state_house-43,general,,Total Write-ins,Total Write-ins,W,OTH,O,96,,,ap_certified
 2026-NY-state_house-44,general,robert-carroll,Robert Carroll,Robert C. Carroll,D,,D,44519,,1,ap_certified
@@ -11139,7 +11139,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2026-OK-state_house-14,general,jeremiah-gantz,Jeremiah Gantz,Jeremiah Gantz,D,Democratic,D,4051,,,civicapi
 2026-OK-state_house-15,general,tim-turner-ok,Tim Turner,Tim Turner,R,,R,,,1,ap_roster
 2026-OK-state_house-16,general,david-nelson-ok,David Nelson,David Nelson,R,Republican,R,6602,,1,civicapi
-2026-OK-state_house-16,general,rose-rosie-lynch,Rose Rosie Lynch,Rose Rosie Lynch,D,Democratic,D,3832,,,civicapi
+2026-OK-state_house-16,general,rosie-lynch,Rosie Lynch,Rose Rosie Lynch,D,Democratic,D,3832,,,civicapi
 2026-OK-state_house-17,general,jim-grego,Jim Grego,Jim Grego,R,,R,,,1,ap_roster
 2026-OK-state_house-18,general,david-smith-ok,David Smith,David Smith,R,,R,,,1,ap_roster
 2026-OK-state_house-19,general,michael-brittingham,Michael Brittingham,Michael Brittingham,R,,R,,,1,ap_roster
@@ -11747,7 +11747,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2026-PA-state_house-161,general,leanne-krueger,Leanne Krueger,Leanne Krueger,D,Democratic,D,18848,,1,civicapi
 2026-PA-state_house-161,general,john-mancinelli,John Mancinelli,John Mancinelli Jr,R,Republican,R,9200,,,civicapi
 2026-PA-state_house-162,general,dave-delloso,Dave Delloso,Dave Delloso,D,Democratic,D,16096,,1,civicapi
-2026-PA-state_house-162,general,mike-murphy-pa,Mike Murphy,Mike Murphy,R,Republican,R,7989,,,civicapi
+2026-PA-state_house-162,general,mike-murphy-pa-2,Mike Murphy,Mike Murphy,R,Republican,R,7989,,,civicapi
 2026-PA-state_house-163,general,heather-boyd,Heather Boyd,Heather Boyd,D,Democratic,D,18463,,1,civicapi
 2026-PA-state_house-164,general,gina-curry,Gina Curry,Gina H Curry,D,Democratic,D,16225,,1,civicapi
 2026-PA-state_house-165,general,jennifer-o-mara,Jennifer O'Mara,Jennifer O'Mara,D,Democratic,D,21416,,1,civicapi
@@ -11778,7 +11778,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2026-PA-state_house-178,general,monica-weninger,Monica Weninger,Monica Weninger,D,Democratic,D,15732,,,civicapi
 2026-PA-state_house-179,general,jason-dawkins,Jason Dawkins,Jason T Dawkins,D,Democratic,D,10176,,1,civicapi
 2026-PA-state_house-18,general,bryan-allen,Bryan Allen,Bryan Allen,D,Democratic,D,13234,,1,civicapi
-2026-PA-state_house-18,general,kathleen-tomlinson,Kathleen Tomlinson,Kathleen KC Tomlinson,R,Republican,R,10832,,,civicapi
+2026-PA-state_house-18,general,k-c-tomlinson,K.C. Tomlinson,Kathleen KC Tomlinson,R,Republican,R,10832,,,civicapi
 2026-PA-state_house-180,general,jose-giral,José Giral,Jose A Giral,D,Democratic,D,7920,,1,civicapi
 2026-PA-state_house-181,general,malcolm-kenyatta,Malcolm Kenyatta,Malcolm Kenyatta,D,Democratic,D,18451,,1,civicapi
 2026-PA-state_house-182,general,ben-waxman,Ben Waxman,Ben Waxman,D,Democratic,D,28097,,1,civicapi
@@ -12390,7 +12390,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2026-SC-state_house-109,general,,Write-In,Write-In,W,,O,173,,,state_election_office
 2026-SC-state_house-11,general,craig-gagnon,Craig Gagnon,Craig Gagnon,R,REP,R,9268,,1,state_election_office
 2026-SC-state_house-11,general,jessica-beasley,Jessica Beasley,Jessica Beasley,D,DEM,D,4408,,,state_election_office
-2026-SC-state_house-11,general,e-t-stone,E. T. Stone,E T Stone,O,UNC,O,138,,,state_election_office
+2026-SC-state_house-11,general,earnie-stone,Earnie Stone,E T Stone,O,UNC,O,138,,,state_election_office
 2026-SC-state_house-11,general,,Write-In,Write-In,W,,O,3,,,state_election_office
 2026-SC-state_house-110,general,tom-hartnett,Tom Hartnett,Tom Hartnett,R,REP,R,9812,,1,state_election_office
 2026-SC-state_house-110,general,k-j-atwood,K.J. Atwood,KJ Atwood,D,DEM,D,9213,,,state_election_office
@@ -12524,7 +12524,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2026-SC-state_house-38,general,josiah-magnuson,Josiah Magnuson,Josiah Magnuson,R,REP,R,12167,,1,state_election_office
 2026-SC-state_house-38,general,tammy-hahn,Tammy Hahn,Tammy Hahn,D,DEM,D,4350,,,state_election_office
 2026-SC-state_house-38,general,,Write-In,Write-In,W,,O,22,,,state_election_office
-2026-SC-state_house-39,general,cally-cal-forrest,Cally Cal Forrest,Cally R Cal Forrest,R,REP,R,11586,,1,state_election_office
+2026-SC-state_house-39,general,cal-forrest,Cal Forrest,Cally R Cal Forrest,R,REP,R,11586,,1,state_election_office
 2026-SC-state_house-39,general,sherman-lott,Sherman Lott,Sherman Lott,D,DEM,D,4284,,,state_election_office
 2026-SC-state_house-39,general,,Write-In,Write-In,W,,O,16,,,state_election_office
 2026-SC-state_house-4,general,clay-counts,Clay Counts,Clay Counts,R,REP,R,12241,,1,state_election_office
@@ -12537,7 +12537,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2026-SC-state_house-41,general,tibi-czentye,Tibi Czentye,Tibi Czentye,R,REP,R,5948,,,state_election_office
 2026-SC-state_house-41,general,,Write-In,Write-In,W,,O,9,,,state_election_office
 2026-SC-state_house-42,general,doug-gilliam,Doug Gilliam,Doug Gilliam,R,REP,R,7725,,1,state_election_office
-2026-SC-state_house-42,general,robert-williams-sc,Robert Williams,Robert Larry Williams,D,DEM,D,5217,,,state_election_office
+2026-SC-state_house-42,general,robert-larry-williams,Robert Larry Williams,Robert Larry Williams,D,DEM,D,5217,,,state_election_office
 2026-SC-state_house-42,general,,Write-In,Write-In,W,,O,21,,,state_election_office
 2026-SC-state_house-43,general,randy-ligon,Randy Ligon,Randy Ligon,R,REP,R,9454,,1,state_election_office
 2026-SC-state_house-43,general,alex-clark,Alex Clark,Alex Clark,D,DEM,D,5780,,,state_election_office
@@ -13477,7 +13477,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2026-TX-state_house-41,general,gary-groves,Gary Groves,Gary Groves,R,Republican,R,16979,,,civicapi
 2026-TX-state_house-42,general,richard-raymond,Richard Raymond,Richard Peña Raymond,D,,D,30705,1,1,ap_certified
 2026-TX-state_house-42,general,teresa-johnson-hernandez,Teresa Johnson-Hernandez,Teresa Johnson-Hernandez,R,,R,12372,,,ap_certified
-2026-TX-state_house-43,general,j-m-lozano,J.M. Lozano,J.M. Lozano,R,,R,31686,1,1,ap_certified
+2026-TX-state_house-43,general,jm-lozano,JM Lozano,J.M. Lozano,R,,R,31686,1,1,ap_certified
 2026-TX-state_house-43,general,jeffrey-jackson,Jeffrey Jackson,Jeffrey Jackson,D,,D,22150,,,ap_certified
 2026-TX-state_house-44,general,alan-schoolcraft,Alan Schoolcraft,Alan Schoolcraft,R,,R,42913,1,1,ap_certified
 2026-TX-state_house-44,general,eric-norman,Eric Norman,Eric Norman,D,,D,32840,,,ap_certified
@@ -15280,7 +15280,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2026-WV-state_house-88,general,rick-hillenbrand,Rick Hillenbrand,Rick Hillenbrand,R,Republican,R,3680,,1,civicapi
 2026-WV-state_house-88,general,dorothy-kengla,Dorothy Kengla,Dorothy L. Kengla,D,Democratic,D,1141,,,civicapi
 2026-WV-state_house-89,general,david-cannon-wv,David Cannon,David Cannon,R,Republican,R,3565,,1,civicapi
-2026-WV-state_house-89,general,j-r-hepworth,J. R. Hepworth,J R Hepworth,D,Democratic,D,1305,,,civicapi
+2026-WV-state_house-89,general,joanne-hepworth,Joanne Hepworth,J R Hepworth,D,Democratic,D,1305,,,civicapi
 2026-WV-state_house-89,general,walter-long,Walter Long,Walter S. Long Sr.,O,Constitution,O,696,,,civicapi
 2026-WV-state_house-9,general,kerry-murphy,Kerry Murphy,Kerry G. Murphy,R,Republican,R,4079,,1,civicapi
 2026-WV-state_house-90,general,george-miller-wv,George Miller,George Miller,R,Republican,R,4315,,1,civicapi

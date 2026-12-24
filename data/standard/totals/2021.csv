@@ -66,7 +66,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2021-LA-house-5-special,general,chad-conerly,Chad Conerly,Chad Conerly,R,Republican,O,5497,,,wikipedia
 2021-LA-house-5-special,general,robert-lansden,Robert Lansden,Robert Lansden,R,Republican,O,929,,,wikipedia
 2021-LA-house-5-special,general,allen-guillory,Allen Guillory,Allen Guillory,R,Republican,O,464,,,wikipedia
-2021-LA-house-5-special,general,jamie-davis,Jamie Davis,Jim Davis,O,Independent (politician),O,402,,,wikipedia
+2021-LA-house-5-special,general,jim-davis-la,Jim Davis,Jim Davis,O,Independent (politician),O,402,,,wikipedia
 2021-LA-house-5-special,general,sancha-smith,Sancha Smith,Sancha Smith,R,Republican,O,334,,,wikipedia
 2021-LA-house-5-special,general,m-v-mendoza,M. V. Mendoza,M. V. Mendoza,R,Republican,O,236,,,wikipedia
 2021-LA-house-5-special,general,jaycee-magnuson,Jaycee Magnuson,Jaycee Magnuson,O,Independent (politician),O,131,,,wikipedia
@@ -321,7 +321,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2021-NJ-state_senate-33,general,agha-khan,Agha Khan,Agha Khan,R,,R,6466,,,klarner_slers
 2021-NJ-state_senate-34,general,nia-gill,Nia Gill,Nia H. Gill,D,,D,37239,1,1,klarner_slers
 2021-NJ-state_senate-34,general,scott-pollack,Scott Pollack,Scott Pollack,R,,R,10060,,,klarner_slers
-2021-NJ-state_senate-35,general,nelida-pou,Nelida Pou,Nelida Pou,D,,D,20464,1,1,klarner_slers
+2021-NJ-state_senate-35,general,nellie-pou,Nellie Pou,Nelida Pou,D,,D,20464,1,1,klarner_slers
 2021-NJ-state_senate-35,general,kenneth-pengitore,Kenneth Pengitore,Kenneth Pengitore,R,,R,9372,,,klarner_slers
 2021-NJ-state_senate-36,general,paul-sarlo,Paul Sarlo,Paul A. Sarlo,D,,D,25373,1,1,klarner_slers
 2021-NJ-state_senate-36,general,chris-auriemma,Chris Auriemma,Chris Auriemma,R,,R,19252,,,klarner_slers
@@ -410,7 +410,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2021-VA-state_house-10,general,nicholas-schar-clemente,Nicholas Schar Clemente,Nicholas Schar Clemente,R,,R,20406,,,klarner_slers
 2021-VA-state_house-100,general,rob-bloxom,Rob Bloxom,Robert Spurgeon Bloxom Jr.,R,,R,15408,1,1,klarner_slers
 2021-VA-state_house-100,general,finale-menyan-norton,Finale Menyan Norton,Finale Menyan Norton,D,,D,11829,,,klarner_slers
-2021-VA-state_house-11,general,salam-rasoul,Salam Rasoul,Salam Rasoul,D,,D,14532,1,1,klarner_slers
+2021-VA-state_house-11,general,sam-rasoul,Sam Rasoul,Salam Rasoul,D,,D,14532,1,1,klarner_slers
 2021-VA-state_house-11,general,charles-henry-nave,Charles Henry Nave,Charles Henry Nave,R,,R,7963,,,klarner_slers
 2021-VA-state_house-12,general,jason-ballard,Jason Ballard,Jason Sherman Ballard,R,,R,13871,,1,klarner_slers
 2021-VA-state_house-12,general,chris-hurst,Chris Hurst,Christopher Laird Hurst,D,,D,11224,1,,klarner_slers
@@ -420,7 +420,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2021-VA-state_house-14,general,sarah-margaret-deitz,Sarah Margaret Deitz,Sarah Margaret Deitz,D,,D,9286,,,klarner_slers
 2021-VA-state_house-15,general,todd-gilbert,Todd Gilbert,Christopher Todd Gilbert,R,,R,26613,1,1,klarner_slers
 2021-VA-state_house-15,general,emily-scott,Emily Scott,Emily Garnett Scott,D,,D,7601,,,klarner_slers
-2021-VA-state_house-16,general,leslie-ray-adams,Leslie Ray Adams,Leslie Ray Adams,R,,R,19412,1,1,klarner_slers
+2021-VA-state_house-16,general,les-adams,Les Adams,Leslie Ray Adams,R,,R,19412,1,1,klarner_slers
 2021-VA-state_house-16,general,chance-trevillian,Chance Trevillian,Chance Brian Trevillian,D,,D,8308,,,klarner_slers
 2021-VA-state_house-17,general,chris-head,Chris Head,Christopher Tracy Head,R,,R,26102,1,1,klarner_slers
 2021-VA-state_house-18,general,mike-webert,Mike Webert,Michael James Webert,R,,R,25737,1,1,klarner_slers
@@ -444,7 +444,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2021-VA-state_house-24,general,sam-soghor,Sam Soghor,Samuel Rhodes Soghor,D,,D,8934,,,klarner_slers
 2021-VA-state_house-25,general,chris-runion,Chris Runion,Christopher Scott Runion,R,,R,25674,1,1,klarner_slers
 2021-VA-state_house-25,general,jennifer-leigh-kitchen,Jennifer Leigh Kitchen,Jennifer Leigh Kitchen,D,,D,15553,,,klarner_slers
-2021-VA-state_house-26,general,tony-o-wilt,Tony O. Wilt,Tony O. Wilt,R,,R,15062,1,1,klarner_slers
+2021-VA-state_house-26,general,tony-wilt,Tony Wilt,Tony O. Wilt,R,,R,15062,1,1,klarner_slers
 2021-VA-state_house-26,general,william-wesley-helsley,William Wesley Helsley,William Wesley Helsley,D,,D,10321,,,klarner_slers
 2021-VA-state_house-27,general,roxann-robinson,Roxann Robinson,Roxann Laine Robinson,R,,R,19047,1,1,klarner_slers
 2021-VA-state_house-27,general,debra-gardner,Debra Gardner,Debra Darlene Gardner,D,,D,17714,,,klarner_slers

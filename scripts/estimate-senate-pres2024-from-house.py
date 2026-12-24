@@ -4,7 +4,7 @@ Estimate a chamber's 2024 presidential results from the OTHER chamber's already-
 disaggregating through 2020 VTD-level presidential votes instead of raw polygon area.
 
 Why: a 4-year-staggered Senate only has a 2024 legislative race in about half its districts, so the
-MEDSL precinct crosswalk can only reach that half. `fill-state-leg-pres2024-gaps.py` filled the rest
+MEDSL precinct crosswalk can only reach that half. An earlier in-place script (removed 2026-12-23; its shared parts are `state_leg_boundary_codes.py`) filled the rest
 by splitting each House district's votes across the Senate districts it overlaps in proportion to
 AREA, which (a) is badly wrong wherever voters are unevenly spread inside a House district - the
 usual case, since districts are equal-POPULATION, not equal-area - and (b) does not conserve votes,
@@ -57,7 +57,7 @@ DEFAULT_CACHE = "/private/tmp/claude-501/-Users-rickyjia-election-map/dra-cache"
 GITHUB_RAW = "https://raw.githubusercontent.com/dra2020/vtd_data/master/2020_VTD/{st}/{name}"
 
 sys.path.insert(0, os.path.dirname(__file__))
-_fg_spec = importlib.util.spec_from_file_location("fg", os.path.join(os.path.dirname(__file__), "fill-state-leg-pres2024-gaps.py"))
+_fg_spec = importlib.util.spec_from_file_location("fg", os.path.join(os.path.dirname(__file__), "state_leg_boundary_codes.py"))
 fg = importlib.util.module_from_spec(_fg_spec)
 _fg_spec.loader.exec_module(fg)
 

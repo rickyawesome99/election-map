@@ -16,7 +16,7 @@ ny_sboe,New York State Board of Elections,state_certified,NY,2024,https://electi
 nh_sos,New Hampshire Secretary of State,state_certified,NH,2022,https://www.sos.nh.gov,,,election database export
 nj_doe,New Jersey Division of Elections,state_certified,NJ,2023,https://www.nj.gov/state/elections,,,official results by district
 vt_sos,Vermont Secretary of State,state_certified,VT,2018,https://sos.vermont.gov,,,town-level returns
-site_files_2026-12,This site,compiled,,2012-2025,,2026-12-22,,"race files as the site held them in December 2026, which record no source per race; replaced as each state is rebuilt from its raw files"
+site_files_2026-12,This site,compiled,,2012-2025,,2026-12-22,,"stand-in: rows whose origin was never written down. Since 2026-12-23 these are the federal race totals of 2016 to 2024 typed in from spreadsheets (audited against Wikipedia, no source recorded) and six county rows; sources_in_use.csv shows them as not_recorded. Replaced as each state is rebuilt from its raw files"
 mit_precinct_returns,MIT Election Data and Science Lab precinct returns,compiled,,,,,,first rounds
 me_sos,Maine Secretary of State,state_certified,ME,,https://www.maine.gov/sos,,,ranked-choice tabulations
 ak_doe,Alaska Division of Elections,state_certified,AK,,https://www.elections.alaska.gov,,,ranked-choice tabulations
@@ -32,3 +32,11 @@ user_supplied_table,Results tables supplied by the user,compiled,,,,,,the publis
 election_night_screenshot,Election-night results screenshots supplied by the user,press,,,,,,"partial counts (more than 95% reporting), not certified"
 il_sbe,Illinois State Board of Elections,state_certified,IL,2022,https://www.elections.il.gov,,,general election county-level results file
 cnn,CNN election results pages,press,,2016,https://www.cnn.com/election/2016/results,,,
+algara_amlani,"Algara and Amlani, Replication Data for Partisan Nationalization and the Senate and Gubernatorial Elections (county returns 1872-2020)",compiled,,2012-2015,https://doi.org/10.7910/DVN/DGUMFI,,,county returns for Senate and governor
+tonmcg_county,"Tony McGovern, US County Level Election Results 08-24 (GitHub compilation)",compiled,,2008-2024,https://github.com/tonmcg/US_County_Level_Election_Results_08-24,,,"county presidential results; the compilation's own sources differ by year (2016 was scraped from Townhall.com and has since been replaced here)"
+house_clerk,"Clerk of the U.S. House of Representatives, Statistics of the Presidential and Congressional Election",state_certified,,2024,https://clerk.house.gov/member_info/electionInfo/,,,"the official federal compilation of the states' certified returns"
+site_derived,This site,compiled,,,,,,"a figure worked out from other rows on file: a one-county district given its race total, a county's remainder after its other districts, precinct sums"
+dra,Dave's Redistricting,compiled,,2012,https://davesredistricting.org,,,precinct results joined to boundaries (2012 president)
+swdb,"Statewide Database, University of California, Berkeley (California's redistricting database)",compiled,CA,,https://statewidedatabase.org,,,California precinct results and boundaries
+mggg,Metric Geometry and Gerrymandering Group state repositories,compiled,,2012 2014,https://github.com/mggg-states,,,precinct shapefiles with results joined
+tlc,Texas Legislative Council,compiled,TX,2012 2014,https://data.capitol.texas.gov,,,election data by voting district; the Council's own compilation

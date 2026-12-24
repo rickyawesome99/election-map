@@ -4,6 +4,9 @@ import { popVoteData } from "@/data/popVoteData";
 import { outsideRunnerUpOf } from "@/data/outsideRunnerUps";
 import type { RowRunnerUp } from "@/lib/rowMargin";
 import { candidateSlug, canonicalCandidateName } from "./candidateSlug";
+import { candidateIdFor, sharedCandidateName, shownCandidate, standardNameOfId } from "@/lib/standard/names";
+import { standardTotals, STANDARD_YEARS } from "@/lib/standard/tables";
+import { statesData } from "@/data/statesData";
 
 // ── Types ─────────────────────────────────────────────────────────────────────
 
@@ -395,6 +398,20 @@ function collectPresidential(): RawEntry[] {
 
 // ── Index build ───────────────────────────────────────────────────────────────
 
+let federalRaceIds: Map<string, string | null> | null = null;
+/** The id of the candidate of a House, Senate or governor race on the standard who goes by this name. */
+function idInFederalRace(raceId: string, name: string): string | null {
+  if (!federalRaceIds) {
+    federalRaceIds = new Map();
+    for (const y of STANDARD_YEARS) for (const t of standardTotals(y)) {
+      if (!t.candidate_id || !/-(house|senate|governor)(-|$)/.test(t.race_id)) continue;
+      const k = `${t.race_id}|${t.candidate}`;
+      federalRaceIds.set(k, federalRaceIds.has(k) && federalRaceIds.get(k) !== t.candidate_id ? null : t.candidate_id);
+    }
+  }
+  return federalRaceIds.get(`${raceId}|${name}`) ?? null;
+}
+
 function buildIndex(): Map<string, CandidatePage> {
   const allRaw: RawEntry[] = [
     ...collectFromRaces(forecastsFor("senate"), "/senate"),
@@ -409,9 +426,38 @@ function buildIndex(): Map<string, CandidatePage> {
   // Group by name (exact match — intentional; slightly different names get separate pages), or by
   // name and state for the few people who share a name with another candidate (lib/candidateSlug.ts).
   // People on file under two spellings (SAME_PERSON) share a page under the canonical one.
+  // Two people of one name in different states whom the standard's list keeps apart (John Lewis of Georgia and of
+  // Montana, Steve Cohen of Tennessee and of California) each get a page: the one whose id is the bare name keeps
+  // the name's slug, the other's page is built under their id.
+  // Where two people in one state share the name, the person is the one the race's own rows name.
+  type InRace = Pick<RawEntry, "raceType" | "year" | "raceName" | "state">;
+  const idOf = (name: string, e: InRace): string | null => {
+    if (e.raceType === "president") return null;
+    const id = candidateIdFor(name, e.state);
+    if (id || !sharedCandidateName(name, e.state)) return id;
+    const st = e.raceType === "house" ? e.raceName.slice(0, 2) : statesData.find((x) => x.name === e.state)?.abbr ?? e.state;
+    const rid = e.raceType === "house" ? `${e.year}-${st}-house-${Number(e.raceName.slice(3)) || 1}` : `${e.year}-${st}-${e.raceType}`;
+    return idInFederalRace(rid, shownCandidate(name, e.state)) ?? idInFederalRace(rid, name);
+  };
+  const idsOfSlug = new Map<string, Set<string>>();
+  for (const entry of allRaw) {
+    const id = idOf(entry.name, entry);
+    if (id) { const k = candidateSlug(entry.name, entry.state); idsOfSlug.set(k, (idsOfSlug.get(k) ?? new Set()).add(id)); }
+  }
+  const keyFor = (name: string, e: InRace): string => {
+    const state = e.state;
+    const k = candidateSlug(name, state);
+    const id = idOf(name, e);
+    // The bare name is the id of someone else on the list (a legislator of that name in another state).
+    if (id && id !== k && standardNameOfId(k)) return id;
+    if ((idsOfSlug.get(k)?.size ?? 0) < 2) return k;
+    return id ?? k;
+  };
+  const split = new Set<string>(); // page slugs of such people
   const byName = new Map<string, { name: string; entries: RawEntry[] }>(); // keyed by page slug
   for (const entry of allRaw) {
-    const key = candidateSlug(entry.name, entry.state);
+    const key = entry.raceType === "president" ? candidateSlug(entry.name, entry.state) : keyFor(entry.name, entry);
+    if (key !== candidateSlug(entry.name, entry.state) || (idsOfSlug.get(key)?.size ?? 0) > 1) split.add(key);
     const existing = byName.get(key);
     if (existing) {
       existing.entries.push(entry);
@@ -484,7 +530,7 @@ function buildIndex(): Map<string, CandidatePage> {
           margin: currentEntry.margin ?? 0,
           side: currentEntry.side,
           opponent: currentEntry.opponentName
-            ? { name: currentEntry.opponentName, party: currentEntry.opponentParty ?? "I", slug: candidateSlug(currentEntry.opponentName, currentEntry.state) }
+            ? { name: currentEntry.opponentName, party: currentEntry.opponentParty ?? "I", slug: keyFor(currentEntry.opponentName, currentEntry) }
             : undefined,
         }
       : undefined;
@@ -499,7 +545,7 @@ function buildIndex(): Map<string, CandidatePage> {
       party: e.party,
       oppParty: e.opponentParty ?? (e.side === "dem" ? "R" : "D"),
       oppName: e.isCurrent ? undefined : e.opponentName,
-      oppSlug: !e.isCurrent && e.opponentName ? candidateSlug(e.opponentName, e.state) : undefined,
+      oppSlug: !e.isCurrent && e.opponentName ? keyFor(e.opponentName, e) : undefined,
       side: e.side,
       demPct: e.demPct,
       repPct: e.repPct,
@@ -515,9 +561,10 @@ function buildIndex(): Map<string, CandidatePage> {
     // currentPosition: prefer explicit incumbent flag from 2026 race, fall back to no-election lookup
     const currentPosition =
       unique.find(e => e.currentPosition)?.currentPosition ??
-      noElectionPositions.get(name);
+      (split.has(slug) && !unique.some((e) => noElectionPositions.get(name)?.endsWith(e.state)) ? undefined : noElectionPositions.get(name));
 
-    const state = mostRecent?.state ?? "";
+    // A presidential entry has no state: the person's state is that of their latest race that has one.
+    const state = (unique.find((e) => e.state) ?? mostRecent)?.state ?? "";
 
     // If slug collides (different name same slug), merge into same page — first writer wins for metadata
     if (!index.has(slug)) {

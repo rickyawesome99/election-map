@@ -8,6 +8,7 @@
  */
 import { readFileSync, writeFileSync, readdirSync, existsSync } from "fs";
 import { specials2026 } from "../data-entry/state-leg-specials-2026.mjs";
+import { standardNames } from "./standard/names.mjs";
 
 const SRC_DIR = "data-entry/state-leg-candidates-2026";
 const OUT_FILE = "data/stateLegCandidates2026.ts";
@@ -31,6 +32,7 @@ function nebraskaParties() {
   return out;
 }
 
+const std = standardNames();
 const files = existsSync(SRC_DIR) ? readdirSync(SRC_DIR).filter((f) => /^[A-Z]{2}\.json$/.test(f)).sort() : [];
 const data = {};
 let districts = 0, candidates = 0, fetched = "";
@@ -42,7 +44,11 @@ for (const file of files) {
   for (const chamber of ["house", "senate"]) {
     if (!parsed[chamber]) continue;
     out[chamber] = parsed[chamber];
-    for (const d of Object.values(parsed[chamber])) { districts += 1; candidates += d.candidates.length; }
+    // Names as the standard has them, before anything below joins on a name (the Nebraska party file is on them too).
+    for (const [key, d] of Object.entries(parsed[chamber])) {
+      for (const c of d.candidates) c.name = std.nameInSeat(abbr, chamber, key, c.name);
+      districts += 1; candidates += d.candidates.length;
+    }
   }
   // Special elections on the same ballot (data-entry/state-leg-specials-2026.csv), which the chamber
   // pages leave out: a district not otherwise up gets the special's field; one whose regular race is
@@ -51,7 +57,7 @@ for (const file of files) {
   // (Mississippi) are left off: the seat is up but unprojected.
   for (const sp of specials2026().filter((x) => x.state === abbr)) {
     const field = sp.field.filter((c) => c.party != null).map(({ name, party, partyLabel, incumbent }) => ({
-      name, party, ...(partyLabel ? { partyLabel } : {}), ...(incumbent ? { incumbent: true } : {}), special: true,
+      name: std.nameInSeat(abbr, sp.chamber, sp.district, name), party, ...(partyLabel ? { partyLabel } : {}), ...(incumbent ? { incumbent: true } : {}), special: true,
     }));
     const special = { termEnds: sp.term_ends.replace(/\s*\(.*\)\s*$/, ""), vacancy: sp.vacancy };
     out[sp.chamber] ??= {};
@@ -119,3 +125,4 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
 
 writeFileSync(OUT_FILE, `${header}${JSON.stringify(data, null, 1)};\n`);
 console.log(`wrote ${OUT_FILE}: ${Object.keys(data).length} states, ${districts} districts, ${candidates} candidates`);
+

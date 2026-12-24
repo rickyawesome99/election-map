@@ -4,7 +4,7 @@
 For every state with an anchor layer this reads the attributes of the same RDH layer the anchor was
 built from, sums the candidate columns of each office into D / R / other per precinct, and writes
 
-  public/precincts/results/{ST}/2024.json   positional arrays in pid order:
+  data-entry/precincts/built/{ST}/2024.json (site_files.py; the standard build takes it in)   positional arrays in pid order:
         { "year": 2024, "n": N, "offices": { "PRES": [[d, r, o], …], "USH": …, … },
           "districts": { "USH": ["03", …], "SLDU": …, "SLDL": … } }     (district carrying the precinct's votes)
   data/precincts/coverage.json              the grid the /audit/precincts page and, later, the public
@@ -34,11 +34,13 @@ import numpy as np
 import pandas as pd
 import pyogrio
 
+sys.path.insert(0, str(Path(__file__).parent))
+import site_files as SF  # noqa: E402
+
 ROOT = Path(__file__).resolve().parents[2]
 PRE = ROOT / "data-entry" / "precincts"
 RAW_RDH = PRE / "raw" / "rdh"
 ANCHORS = PRE / "anchors"
-OUT = ROOT / "public" / "precincts" / "results"
 COVERAGE = ROOT / "data" / "precincts" / "coverage.json"
 
 YEAR = 2024
@@ -374,8 +376,16 @@ def build_state(st: str) -> dict | None:
         if mo:
             src.append("medsl-2024")
 
-    (OUT / st).mkdir(parents=True, exist_ok=True)
-    (OUT / st / f"{YEAR}.json").write_text(json.dumps({"year": YEAR, "st": st, "n": len(pids), "first_pid": pids[0], "offices": offices, "districts": districts, "basis": {o: sums[o]["basis"] for o in offices}, "src": src, **({"split": split} if split else {})}, separators=(",", ":")) + "\n")
+    import crosswalk_log  # the record of how the votes are moved (crosswalk_log.py): read-only, changes no figure
+    xlog = crosswalk_log.Log(st, YEAR, "build_results_2024")
+    # 2024 is the base: the shapes are the base precincts, and the record is the votes as read for each of them.
+    xlog.lines([], [], [], [], pids[0], len(pids), len(pids), identity=True, shape_source="the base precincts", starts_at="votes per base precinct")
+    for o, rws in offices.items():
+        cols3 = [np.array([r[k] for r in rws], dtype=np.int64) for k in range(3)]
+        xlog.begin(o)
+        xlog.shape_votes(cols3, {"all": "the source's columns for this office"})
+        xlog.save(o, cols3, sums[o].get("src", "+".join(src)), basis=sums[o]["basis"])
+    SF.built(st, YEAR).write_text(json.dumps({"year": YEAR, "st": st, "n": len(pids), "first_pid": pids[0], "offices": offices, "districts": districts, "basis": {o: sums[o]["basis"] for o in offices}, "src": src, **({"split": split} if split else {})}, separators=(",", ":")) + "\n")
     return {"n": len(pids), "offices": sums}
 
 

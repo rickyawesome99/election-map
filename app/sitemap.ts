@@ -2,7 +2,7 @@ import type { MetadataRoute } from "next";
 import { SITE_URL } from "@/lib/siteUrl";
 import { countyPresidentialData } from "@/lib/countyPresidentialData";
 import { getAllCandidateSlugs } from "@/lib/candidateIndex";
-import { candidateAddress } from "@/lib/candidatePages";
+import { candidateAddress, standardOnlyPeople } from "@/lib/candidatePages";
 import { getAllStateLegCandidateSlugs } from "@/lib/stateLegCandidateIndex";
 import { statewideOwnPeople } from "@/lib/statewideCandidatePages";
 // Each dynamic route's own page list, so the sitemap cannot drift from what the site builds.
@@ -85,6 +85,8 @@ export default async function sitemap({ id }: { id: number | string | Promise<nu
   for (const slug of getAllCandidateSlugs()) paths.push(`/candidates/${candidateAddress(slug)}`);
   // Down-ballot statewide candidates with no federal or legislative page (lib/statewideCandidatePages.ts).
   for (const p of statewideOwnPeople()) paths.push(`/candidates/${candidateAddress(p.ownSlug)}`);
+  // People whose page is built from the standard alone (lib/standardCandidateRecord.ts).
+  for (const [, id] of standardOnlyPeople()) paths.push(`/candidates/${id}`);
   for (const fips of Object.keys(countyPresidentialData)) paths.push(countyHref(fips));
 
   return [...new Set(paths)].map((path) => ({ url: `${SITE_URL}${path}` }));

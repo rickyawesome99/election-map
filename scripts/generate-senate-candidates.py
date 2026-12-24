@@ -11,6 +11,16 @@ Run from project root: python3 scripts/generate-senate-candidates.py
 """
 import csv, os
 
+# Names as the standard has them (docs/data-standard.md, "Names"); a party note in brackets stays.
+import re as _re
+_STD_DIR = os.path.join(os.path.dirname(__file__), "../data/standard")
+_names = {r["candidate_id"]: r["name"] for r in csv.DictReader(open(os.path.join(_STD_DIR, "candidates.csv"), newline="", encoding="utf-8"))}
+_std = {(r["state"], r["spelling"]): _names[r["candidate_id"]] for r in csv.DictReader(open(os.path.join(_STD_DIR, "candidate_spellings.csv"), newline="", encoding="utf-8")) if r["candidate_id"] in _names}
+def standard_name(state, name):
+    m = _re.match(r"^(.*?)(\s*\([A-Z]+\))?$", name)
+    return _std.get((state, m.group(1)), m.group(1)) + (m.group(2) or "")
+
+
 SRC = os.path.join(os.path.dirname(__file__), "../data-entry/senate_past_results.csv")
 DST = os.path.join(os.path.dirname(__file__), "../data/senateCandidatesByYear.ts")
 
@@ -20,7 +30,7 @@ with open(SRC, newline="") as f:
     for r in csv.DictReader(f):
         year = int(r["year"])
         state = r["state_abbr"]
-        candidates = {"dem": r["dem_candidate"], "rep": r["rep_candidate"]}
+        candidates = {"dem": standard_name(state, r["dem_candidate"]), "rep": standard_name(state, r["rep_candidate"])}
         if r["type"] == "Special":
             special_by_state.setdefault(state, {})[year] = candidates
         else:

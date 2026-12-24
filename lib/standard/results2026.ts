@@ -63,7 +63,7 @@ function buildRows(): Built {
       if (!t.name_as_filed) continue; // the remainder line the standard adds so a race's rows reach its total
       const votes = Number(t.votes || 0);
       candidates.push({
-        office: f.office, state: f.state, seat: f.seat, special: f.special, race_id: f.race_id, candidate: shownName(t),
+        office: f.office, state: f.state, seat: f.seat, special: f.special, race_id: f.race_id, candidate: shownName(t), candidate_id: t.candidate_id,
         party: t.party_label || (t.party === "D" || t.party === "R" ? t.party : ""),
         party_simple: "DRLGIW".includes(t.party) ? t.party : "O",
         votes: String(votes),

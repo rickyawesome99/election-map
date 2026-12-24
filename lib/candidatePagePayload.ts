@@ -54,6 +54,48 @@ export type CandidatePagePayload = {
    *  newest first; absent when there are none. A person with no federal or legislative record has a
    *  page from this alone. */
   statewide?: StatewideRecord | null;
+  /** Races on the standard that the records above do not show (lib/standardCandidateRecord.ts); absent when there are none. */
+  other?: StandardRecord | null;
+};
+
+/** A race read straight from the standard (data/standard/), with everyone on the ballot of the round shown. */
+export type StandardRaceRow = {
+  raceId: string;
+  year: number;
+  date: string;
+  /** What the count rule compares a page's own rows with: "house", "senate", "governor", "state_house", "state_senate", "statewide". */
+  kind: string;
+  title: string;
+  href: string;
+  special: boolean;
+  /** Where the round shown is not an ordinary general election: "Primary", "Runoff", "First choices", "Final round". */
+  roundLabel?: string;
+  /** The race went on to a later round without this person. */
+  eliminated?: boolean;
+  /** More than one seat was filled: no margin is drawn. */
+  seats?: number;
+  won: boolean | null;
+  unopposed: boolean;
+  noCount: boolean;
+  contestants: { id?: string; name: string; party: "D" | "R" | "I"; partyTag: string; votes: number | null; pct: number | null; won: boolean; incumbent: boolean; self: boolean }[];
+  /** Left side's share of the bar's two candidates, 0–100. */
+  barShare: number | null;
+  barParties?: [string, string];
+  /** First place less second in points of all votes: R-positive, D-negative; null where neither led (see marginLabel) or nothing was counted. */
+  margin: number | null;
+  marginLabel?: string;
+};
+
+/** A person's races on the standard that no other record of the page shows: special elections, districts no
+ *  longer on the map, first rounds lost, minor-party runs. A person none of the indexes covers has a page from this alone. */
+export type StandardRecord = {
+  id: string;
+  name: string;
+  abbr: string;
+  stateName: string;
+  party: "D" | "R" | "I";
+  partyLabel?: string;
+  races: StandardRaceRow[];
 };
 
 export type StatewideRecord = {

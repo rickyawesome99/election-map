@@ -33,6 +33,7 @@
  * Usage: node scripts/build-state-leg-incumbents.mjs
  */
 
+import { execFileSync } from "child_process";
 import { readFileSync, writeFileSync, readdirSync, existsSync } from "fs";
 import { electionYears, termYears, nextElectionOverrides as regularOverrides } from "../data-entry/state-leg-election-years.mjs";
 import { specials2026, departedMembers2026 } from "../data-entry/state-leg-specials-2026.mjs";
@@ -444,6 +445,9 @@ export const stateLegDistricts: Record<string, Partial<Record<Chamber, StateLegD
 
   writeFileSync(OUT_FILE, header + JSON.stringify(result, null, 2) + ";\n");
   console.log(`Wrote ${OUT_FILE}`);
+
+  // The file names people as its sources do; the site shows the standard's names (docs/data-standard.md, "Names").
+  execFileSync("python3", ["scripts/standard/apply-names.py", "--write", "--only", OUT_FILE], { stdio: "inherit" });
 }
 
 main();

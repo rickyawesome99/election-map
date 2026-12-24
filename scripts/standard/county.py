@@ -171,6 +171,22 @@ def _race_for(R, year, st, office, special=False, district=None):
 PIECE_COLS = ["race_id", "round", "place_id", "name_on_file", "source_on_file", "status", "geometry", "split", "file_set", "store", "position"]
 
 
+# How a piece was sourced, as the pieces files label it, and the source that label names (step 1.5).
+# `aggregate` names no publisher and keeps the stand-in source: the county lies in one district, so the figure is
+# the county file's, whose source data/edits/row_sources.csv gives by state. `district` (a one-county district
+# takes the race's total), `precinct` and `remainder` (worked out from other rows) are the site's own sums.
+PIECE_SOURCE = {"openelections": "openelections", "openelections-precinct": "openelections", "wikipedia": "wikipedia", "medsl": "medsl",
+                "indiana": "in_sos", "louisiana": "la_sos", "maine-rcv": "me_sos", "canvass": "state_election_office",
+                "district": "site_derived", "precinct": "site_derived", "remainder": "site_derived"}
+
+
+def piece_source(store, year, st, label):
+    if store == "house_pieces_2012_2014" and st == "AK" and label == "aggregate":
+        # scripts/project2012/build-alaska-boroughs.py: 2012 from the Harvard archive's precinct file, 2014 from OpenElections'
+        return "heda" if str(year) == "2012" else "openelections"
+    return PIECE_SOURCE.get(label, SOURCE_COUNTY)
+
+
 def house_pieces(root, R, counties):
     """house_district_county_results*.csv: year, state, district, county_fips, dem, gop, oth, total, and how the piece was sourced."""
     rows, carried, details, problems = [], [], [], []
@@ -193,7 +209,7 @@ def house_pieces(root, R, counties):
                 dem, rep, oth, total = (_int(r[k]) for k in ("dem", "gop", "oth", "total"))
                 if place not in counties:
                     problems.append(f"{store} {y} {st}-{dist}: {place!r} ({r['county_name']}) is not a county")
-                rows += _side_rows(R, rid, rnd, place, dem, rep, oth, SOURCE_COUNTY)
+                rows += _side_rows(R, rid, rnd, place, dem, rep, oth, piece_source(store, y, st, r.get("source", "")))
                 details.append([rid, rnd, place, r["county_name"], r.get("source", ""), r.get("status", ""), r.get("geometry", ""), r.get("split", ""), r.get("file_set", ""), store, pos])
                 if r["county_fips"] != place:
                     carried.append([store, rid, rnd, place, "filed_under", r["county_fips"], ""])
@@ -266,6 +282,10 @@ def house_county_file(root, rows, counties):
 def statewide(root, R, counties, alias):
     """statewide_county_results.csv: race_id (the statewide file's own), county_fips, dem, rep, oth, total."""
     rows, carried, filed, problems = [], [], [], []
+    # The race's source in statewide_races.csv is the source its county rows were taken from: the builders write the
+    # code of the county source they accepted, and the race's votes are the sum of those rows (scripts/statewide/build_results.py).
+    from races_more import SW_SOURCE
+    race_source = {r["race_id"]: SW_SOURCE.get(r["source"], SOURCE_COUNTY) for r in csv.DictReader(open(os.path.join(root, "data-entry", "statewide", "statewide_races.csv"), encoding="utf-8"))}
     by_race = collections.defaultdict(list)
     for pos, r in enumerate(csv.DictReader(open(os.path.join(root, "data-entry", "statewide", "statewide_county_results.csv"), encoding="utf-8"))):
         by_race[r["race_id"]].append((pos, r))
@@ -284,7 +304,7 @@ def statewide(root, R, counties, alias):
                 for field, v in (("dem", dem), ("rep", rep), ("oth", oth), ("total_votes", total)):
                     carried.append(["statewide", rid, rnd, place, field, v, ""])
                 continue
-            rows += _side_rows(R, rid, rnd, place, dem, rep, oth, SOURCE_COUNTY)
+            rows += _side_rows(R, rid, rnd, place, dem, rep, oth, race_source.get(old, SOURCE_COUNTY))
             if dem + rep + oth != total:
                 carried.append(["statewide", rid, rnd, place, "total_votes", total, dem + rep + oth])
     return rows, carried, filed, problems
@@ -386,6 +406,9 @@ def first_rounds(root, R, counties, alias, on_file=()):
             rnd = fits[0]
             by_name = {t["name_as_filed"]: t for t in R.rounds[rid][rnd]}
         used.append([key, rid, rnd])
+        # the file names where each first count came from (the same rule as the race totals, races.py)
+        src = fr.get("source", "")
+        fr_source = "la_sos" if "Louisiana" in src else "me_sos" if "Maine" in src else "ak_doe" if "Alaska" in src else "mit_precinct_returns" if "MIT" in src else SOURCE_COUNTY
         if (rid, rnd) in on_file:
             continue  # the 2026 county file already holds this round's counties (the first-round file was built from it)
         for c in fr.get("counties", []):
@@ -395,10 +418,10 @@ def first_rounds(root, R, counties, alias, on_file=()):
             for cand, v in zip(fr["candidates"], c["votes"]):
                 t = by_name.get(cand["name"])
                 party = t["party"] if t else (cand["party"] if cand["party"] in "DRLGI" else "O")
-                rows.append([rid, rnd, place, t["candidate_id"] if t else "", t["candidate"] if t else cand["name"], party, t["slot"] if t else (party if party in "DR" else "O"), v, "", SOURCE_COUNTY])
+                rows.append([rid, rnd, place, t["candidate_id"] if t else "", t["candidate"] if t else cand["name"], party, t["slot"] if t else (party if party in "DR" else "O"), v, "", fr_source])
             rest = c["total"] - sum(c["votes"])
             if rest > 0:
-                rows.append([rid, rnd, place, "", OTHER, "O", "O", rest, "", SOURCE_COUNTY])
+                rows.append([rid, rnd, place, "", OTHER, "O", "O", rest, "", fr_source])
             elif rest < 0:
                 problems.append(f"first round {key} {place}: candidates exceed the county total by {-rest}")
     return rows, used, problems
@@ -441,7 +464,8 @@ def special_counties(root, R, counties_by_name, special_alias, statewide_filed, 
                     if v != h:
                         carried.append(["special_list", rid, rnd, place, field, v, h])
             else:
-                rows += _side_rows(R, rid, rnd, place, dem, rep, oth, SOURCE_COUNTY)
+                # every row of the list's county file is a "By county" table of the special's Wikipedia article (scripts/specials/county_tables.py)
+                rows += _side_rows(R, rid, rnd, place, dem, rep, oth, "wikipedia")
             if dem + rep + oth != total:
                 carried.append(["special_list", rid, rnd, place, "total_votes", total, dem + rep + oth])
     return rows, carried, filed, problems
@@ -519,9 +543,10 @@ def write_parquet(path, rows):
 
 def house_county_notes(root):
     """The notes and flags the House county file's generator attached by hand to a county and year
-    (a same-party race inside the county's total; a seat with no votes printed). Frozen copy."""
+    (a same-party race inside the county's total; a seat with no votes printed). A source file kept by
+    hand since 2026-12-23 (data-entry/county_house_notes.json): a new note is a new entry in it."""
     import json
-    data = json.load(open(os.path.join(root, "data-entry", "site_files_2026-12", "county_house_notes.json"), encoding="utf-8"))
+    data = json.load(open(os.path.join(root, "data-entry", "county_house_notes.json"), encoding="utf-8"))
     # A county whose whole House total is a seat with no votes printed keeps the 100/0 result the file gave it.
     return [[x["year"], x["fips"], x.get("samePartyNote") or "", "" if x.get("votesKnown") is None else int(x["votesKnown"]), x.get("demPct", ""), x.get("repPct", ""), x.get("margin", "")] for x in data]
 

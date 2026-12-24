@@ -140,7 +140,7 @@ def federal(cur, first_rounds, names, fips_state):
                                                 ("R", r.get("repCandidate"), rep, r.get("repParty") or "R", "appointed" if r.get("repAppointed") else r.get("repIncumbent"))):
                 if not nm and votes == 0:
                     continue
-                cid = names.resolve(nm, st) if nm else ""
+                cid = names.resolve(nm, st, year, rid) if nm else ""
                 totals.append([rid, slot_round, cid, names.name.get(cid, nm or ""), nm or "", party, HOUSE_PARTY_LABELS.get((old, slot), ""), slot, votes, inc if inc == "appointed" else 1 if inc else "", 1 if slot == lead and other <= max(dem, rep) else "", SOURCE_TODAY])
             if other > 0:
                 totals.append([rid, slot_round, "", "Other candidates", "", "O", "", "O", other, "", "", SOURCE_TODAY])
@@ -151,7 +151,7 @@ def federal(cur, first_rounds, names, fips_state):
             for c in fr["candidates"]:
                 p = c["party"]
                 party = p if p in "DRLG" else "I" if p in ("I", "N") else "O"
-                cid = names.resolve(c["name"], st)
+                cid = names.resolve(c["name"], st, year, rid)
                 won = deciding == "rcv_first" and c["votes"] == top
                 # Incumbency is on the past-results row, not in the first-round file.
                 inc = ""

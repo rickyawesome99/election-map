@@ -1,4 +1,5 @@
 import "server-only";
+import { NOT_A_PERSON } from "@/lib/candidateSlug";
 import { results2026CandidateRows, results2026RaceRows } from "@/lib/standard/results2026";
 import { stateLegDistricts, UNICAMERAL_STATES, type Chamber, type StateLegDistrict } from "@/data/stateLegDistricts";
 import { stateLegCandidates2026 } from "@/data/stateLegCandidates2026";
@@ -23,8 +24,6 @@ import { personKey, type AtlasChamberResults2026, type AtlasRace2026, type Atlas
 export const RESULTS_YEAR = 2026;
 
 const num = (v: string | undefined) => Number(v) || 0;
-// The standard's rule (scripts/standard/races.py NON_CANDIDATE): "Blanks" is a line, Emily Blanks is a person.
-const NOT_A_PERSON = /\bwrite.?ins?\b|\bscatter(?:ing|ed)?\b|^blanks?(?: (?:votes?|ballots?))?$|^void(?: (?:votes?|ballots?))?$|\bunder.?votes?\b|\bover.?votes?\b|none of/i;
 const tidy = (s: string) => s.replace(/\s+/g, " ").trim();
 const zero = (): PartySeats => ({ D: 0, R: 0, I: 0 });
 const seatParty = (p: string): keyof PartySeats => (p === "D" || p === "R" ? p : "I");
@@ -73,6 +72,8 @@ type Loaded = {
   blocks: Map<string, StateLegChamberResults>;
   unmatched: string[];
   asOf: string;
+  /** `${abbr}|${chamber}|${district key}` → the people on the standard's list who ran there in 2026. */
+  people: Map<string, { name: string; id: string }[]>;
 };
 
 let cache: Loaded | null = null;
@@ -92,6 +93,7 @@ function load(): Loaded {
   const resolvers = new Map<string, ReturnType<typeof seatResolver>>();
   const grouped = new Map<string, Map<string, AtlasRace2026[]>>();
   const unmatched: string[] = [];
+  const people: Loaded["people"] = new Map();
   let asOf = "";
 
   for (const r of races) {
@@ -117,6 +119,7 @@ function load(): Loaded {
       const wonAsWriteIn = c.standard_winner === "1" && / \(write-in\)$/i.test(c.candidate);
       if ((c.party_simple === "W" || NOT_A_PERSON.test(c.candidate)) && !wonAsWriteIn) { others += votes; continue; }
       const name = tidy(c.candidate.replace(/ \(write-in\)$/i, ""));
+      if (c.candidate_id) { const pk = `${r.state}|${chamber}|${where.key}`; people.set(pk, [...(people.get(pk) ?? []), { name, id: c.candidate_id }]); }
       const listed = field.find((f) => personKey(f.name) === personKey(name));
       // Nebraska's ballot is nonpartisan: each candidate counts for their known affiliation (the 2026 field's).
       const simple = r.state === "NE" && listed ? listed.party : c.party_simple === "D" || c.party_simple === "R" ? c.party_simple : "O";
@@ -220,11 +223,23 @@ function load(): Loaded {
     blocks.set(ck, { source: "data-entry/results-2026", districts });
   }
   for (const m of byChamber.values()) for (const d of m.values()) d.asOf = asOf;
-  cache = { byChamber, blocks, unmatched, asOf };
+  cache = { byChamber, blocks, unmatched, asOf, people };
   return cache;
 }
 
 /** Every district of the chamber that held a 2026 race, by the site's district key. */
+/** The id of the person a name on a hand-kept 2026 list belongs to, read from the seat's own 2026 race: the
+ *  name itself, or the one candidate of the race with its first initial and surname ("Bill Schuette" for
+ *  Bill G. Schuette). Null where the seat had no race or no one candidate fits. Two people of one name in a
+ *  state are told apart this way and by nothing else. */
+export function candidateIdInSeat2026(abbr: string, chamber: Chamber, key: string, name: string): string | null {
+  const here = load().people.get(`${abbr}|${chamber}|${key}`) ?? [];
+  const exact = new Set(here.filter((p) => p.name === name).map((p) => p.id));
+  if (exact.size === 1) return [...exact][0];
+  const close = new Set(here.filter((p) => personKey(p.name) === personKey(name)).map((p) => p.id));
+  return close.size === 1 ? [...close][0] : null;
+}
+
 export function districtResults2026(abbr: string, chamber: Chamber): Map<string, AtlasResult2026> {
   if (UNICAMERAL_STATES.has(abbr) && chamber === "house") return new Map();
   return load().byChamber.get(`${abbr}|${chamber}`) ?? new Map();

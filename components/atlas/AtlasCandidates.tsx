@@ -6,18 +6,16 @@ import Image from "next/image";
 import type { AtlasDistrict, AtlasRace2026, AtlasResult2026, AtlasResultCandidate2026 } from "@/lib/stateLegAtlas";
 import { FundraisingLedgerSection, formatReceipts } from "@/components/FundraisingLedger";
 import { contest2026, fieldPersons, personKey, projectedNomineeShare } from "@/lib/stateLegAtlas";
-import { candidateAddressSlug, candidateHasNoPage } from "@/lib/candidateSlug";
+import { NOT_A_PERSON, candidateAddressSlug } from "@/lib/candidateSlug";
 
 type Party = "D" | "R" | "I" | "O";
 
 export const PARTY_COLOR: Record<string, string> = { D: "var(--party-dem)", R: "var(--party-rep)", I: "var(--party-ind)", O: "var(--party-ind)" };
 const partyName = (p: Party, label?: string) => (p === "D" ? "Democrat" : p === "R" ? "Republican" : label ? label.replace(/ Party$/, "") : "Independent");
 
-const NON_CANDIDATE = /write.?in|scatter|blank|void|under.?vote|over.?vote|none of/i;
-
 /** Every named person links to their candidate page (/candidates/[name]-[st], any spelling resolves). */
 export function CandidateLink({ name, abbr, color, weight, style }: { name: string; abbr: string; color: string; weight?: number; style?: React.CSSProperties }) {
-  if (NON_CANDIDATE.test(name) || name.trim().length < 3 || candidateHasNoPage(name, abbr)) return <span style={{ color, fontWeight: weight, ...style }}>{name}</span>;
+  if (NOT_A_PERSON.test(name.trim()) || name.trim().length < 3) return <span style={{ color, fontWeight: weight, ...style }}>{name}</span>;
   return <Link prefetch={false} href={`/candidates/${candidateAddressSlug(name, null, abbr)}`} className="hover:underline" style={{ color, fontWeight: weight, ...style }}>{name}</Link>;
 }
 

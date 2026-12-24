@@ -20,7 +20,8 @@ with a shape) or into a group (`grp`) whose votes are spread over shapes by `spr
 columns on the shape file; `lines` carries shapes onto base precincts by 2020 block population (no rows
 when the shapes are the base precincts); each side is then rounded to its total by largest remainder,
 which is `built`. `after` is the site's file minus `built`: everything a later script changed
-(reconcile_to_certified.py, the correct_site_* scripts). side: d, r, o.
+(the match to certified totals, precinct_match.py; before 2026-12-23 reconcile_to_certified.py and the
+correct_site_* scripts). side: d, r, o.
 
 Checked here: the steps give back `built` (the rounding can fall one vote differently where two
 precincts tie, so a difference of one with equal totals is counted apart).
@@ -98,6 +99,18 @@ def rebuild(meta, units, spread, moves, shapes, lines):
     return out
 
 
+def _site_file(stage, std, st, year):
+    """The precinct result file as the build has it: from the tables just staged, or the accepted ones when the precinct step was skipped."""
+    import csv
+    import precinct as P
+    for where in (stage, std):
+        path = os.path.join(where, "precinct_converted", "files.csv")
+        if os.path.exists(path):
+            rows = [r for r in csv.DictReader(open(path, encoding="utf-8")) if r["state"] == st and r["year"] == str(year)]
+            return P.rebuild(where, st, str(year), rows) if rows else {"offices": {}}
+    return {"offices": {}}
+
+
 def crosswalk(root, stage, std):
     """Returns (file rows, counts, problems)."""
     base = record_dir(root)
@@ -110,8 +123,7 @@ def crosswalk(root, stage, std):
             offices = sorted(f[:-5] for f in os.listdir(folder) if f.endswith(".json"))
             if not offices:
                 continue
-            site_path = os.path.join(root, "public", "precincts", "results", st, f"{year}.json")
-            site = json.load(open(site_path)) if os.path.exists(site_path) else {"offices": {}}
+            site = _site_file(stage, std, st, year)
             rep = None
             for where in (stage, std):
                 p = os.path.join(where, "places", "precincts_reported", year, f"{st}.parquet")

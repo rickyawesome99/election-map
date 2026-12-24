@@ -1,5 +1,5 @@
 {
- "built": "2026-12-23T21:10:55",
+ "built": "2026-12-24T02:11:05",
  "checks": [
   {
    "check": "the hand-edited files have their columns",
@@ -255,6 +255,33 @@
    "examples": []
   },
   {
+   "check": "every source-ranking exception for race totals is used",
+   "level": "list",
+   "ok": true,
+   "count": 0,
+   "examples": []
+  },
+  {
+   "check": "two sources gave different figures for a race and the ranking set one aside",
+   "level": "list",
+   "ok": false,
+   "count": 27,
+   "examples": [
+    "2018-TN-state_senate-2 general: kept klarner_slers, set aside ballotpedia (both compiled: the source already held is kept)",
+    "2020-AK-state_senate-M general: kept klarner_slers, set aside ballotpedia (both compiled: the source already held is kept)",
+    "2020-IL-state_senate-11 general: kept klarner_slers, set aside ballotpedia (both compiled: the source already held is kept)",
+    "2020-OR-state_senate-10 general: kept klarner_slers, set aside ballotpedia (both compiled: the source already held is kept)",
+    "2020-SC-state_house-107 general: kept klarner_slers, set aside ballotpedia (both compiled: the source already held is kept)",
+    "2020-WA-state_senate-38 general: kept klarner_slers, set aside ballotpedia (both compiled: the source already held is kept)",
+    "2022-OR-state_senate-18 general: kept klarner_slers, set aside ballotpedia (both compiled: the source already held is kept)",
+    "2022-WA-state_senate-27 general: kept klarner_slers, set aside ballotpedia (both compiled: the source already held is kept)",
+    "2026-AR-state_house-8-special general: kept ap_certified, set aside ballotpedia (exception: the 2026 results file already holds the certified count for this race (AP's record of it); the special-election list's Ballotpedia figure was entered earlier, before certification in some races)",
+    "2026-AR-state_senate-1-special general: kept civicapi, set aside ballotpedia (both compiled: the source already held is kept)",
+    "2026-CO-state_senate-17-special general: kept civicapi, set aside ballotpedia (both compiled: the source already held is kept)",
+    "2026-CO-state_senate-21-special general: kept civicapi, set aside ballotpedia (both compiled: the source already held is kept)"
+   ]
+  },
+  {
    "check": "every 2026 and special-election seat is a district on the list",
    "level": "list",
    "ok": true,
@@ -407,6 +434,13 @@
   {
    "check": "every special election on the list has a race (1,136 compared)",
    "level": "stop",
+   "ok": true,
+   "count": 0,
+   "examples": []
+  },
+  {
+   "check": "every known-source line for race totals names rows on file",
+   "level": "list",
    "ok": true,
    "count": 0,
    "examples": []
@@ -627,187 +661,6 @@
    "examples": []
   },
   {
-   "check": "every precinct result file sits on its state's precinct list",
-   "level": "stop",
-   "ok": true,
-   "count": 0,
-   "examples": []
-  },
-  {
-   "check": "every precinct result file is rebuilt from the tables, whole (414 files, 6,162,277 precinct figures, estimate marks, district lists, split pieces, sources and notes)",
-   "level": "stop",
-   "ok": true,
-   "count": 0,
-   "examples": []
-  },
-  {
-   "check": "precinct votes are filed under a district the file names",
-   "level": "list",
-   "ok": false,
-   "count": 19,
-   "examples": [
-    "2012-AL-house-: 1 votes",
-    "2014-AL-house-: 64 votes",
-    "2016-AZ-state_house-: 1,758,044 votes",
-    "2016-AZ-state_senate-: 1,091,531 votes",
-    "2016-DE-house-: 23 votes",
-    "2016-DE-state_house-: 1 votes",
-    "2022-AK-house-: 249,747 votes",
-    "2022-AZ-house-: 1,591 votes",
-    "2022-IA-state_house-: 102,821 votes",
-    "2022-IA-state_senate-: 53,499 votes",
-    "2022-WA-house-: 27,569 votes",
-    "2022-WA-state_house-: 1,705,729 votes"
-   ]
-  },
-  {
-   "check": "precinct votes are filed under a race on the list",
-   "level": "list",
-   "ok": false,
-   "count": 122,
-   "examples": [
-    "2020-DC-senate: 310,464 votes",
-    "2020-NH-state_house-16F: 59,952 votes",
-    "2018-MA-state_senate-3RD ESSEX: 50,688 votes",
-    "2020-VT-state_house-CHITTENDEN 6 5: 37,586 votes",
-    "2024-NH-state_house-H15: 28,119 votes",
-    "2018-VT-state_house-CHITTENDEN 6 5: 27,553 votes",
-    "2020-NH-state_house-09F: 25,646 votes",
-    "2016-VT-state_house-CHITTENDEN 8 2: 25,376 votes",
-    "2020-NH-state_house-07F: 22,857 votes",
-    "2016-VT-state_house-CHITTENDEN 6 1: 22,228 votes",
-    "2020-NH-state_house-08F: 21,944 votes",
-    "2020-HI-state_senate-16 VACANCY: 21,844 votes"
-   ]
-  },
-  {
-   "check": "a split precinct's pieces add up to the precinct",
-   "level": "list",
-   "ok": false,
-   "count": 663,
-   "examples": [
-    "WA 2020 SLDL: 3,813 precincts",
-    "WA 2018 SLDL: 1,325 precincts",
-    "UT 2026 SLDL: 513 precincts",
-    "WA 2022 USH: 329 precincts",
-    "IL 2014 SLDL: 322 precincts",
-    "IL 2020 SLDL: 299 precincts",
-    "IL 2016 SLDL: 278 precincts",
-    "IL 2018 SLDL: 276 precincts",
-    "IL 2012 SLDL: 249 precincts",
-    "AK 2012 SLDU: 247 precincts",
-    "NY 2020 SLDL: 230 precincts",
-    "IL 2012 USH: 223 precincts"
-   ]
-  },
-  {
-   "check": "a statewide office has no district list",
-   "level": "list",
-   "ok": false,
-   "count": 19,
-   "examples": [
-    "CO 2022 USS: [('000', 3163), ('', 72)]",
-    "CO 2022 GOV: [('000', 3163), ('', 72)]",
-    "DC 2024 PRES: [('STATEWIDE', 144)]",
-    "FL 2014 GOV: [('NA', 5513), ('', 190)]",
-    "ID 2014 USS: [('NA', 956), ('', 19)]",
-    "ID 2014 GOV: [('NA', 956), ('', 19)]",
-    "IL 2022 USS: [('000', 8395), ('', 262)]",
-    "IL 2022 GOV: [('000', 8395), ('', 262)]",
-    "MA 2022 GOV: [('STATEWIDE', 2367), ('', 16)]",
-    "NC 2022 USS: [('STATEWIDE', 2648), ('', 10)]",
-    "NY 2014 GOV: [('', 13320), ('NA', 82)]",
-    "OR 2022 GOV: [('', 1320)]"
-   ]
-  },
-  {
-   "check": "estimate marks are between 0 and 100",
-   "level": "list",
-   "ok": false,
-   "count": 5,
-   "examples": [
-    "MI 2020 USH: estimate marks run from -46 to 100",
-    "MI 2020 SLDL: estimate marks run from -46 to 100",
-    "NV 2020 USH: estimate marks run from -1 to 488",
-    "NV 2020 SLDU: estimate marks run from 0 to 532",
-    "NV 2020 SLDL: estimate marks run from -1 to 181"
-   ]
-  },
-  {
-   "check": "precincts add up to no more than the race total",
-   "level": "list",
-   "ok": false,
-   "count": 20018,
-   "examples": [
-    "2012-AK-state_house-1: precincts 7,011, race total 6,953 (+58)",
-    "2012-AK-state_house-10: precincts 5,947, race total 5,934 (+13)",
-    "2012-AK-state_house-11: precincts 7,013, race total 6,754 (+259)",
-    "2012-AK-state_house-12: precincts 4,828, race total 4,663 (+165)",
-    "2012-AK-state_house-13: precincts 4,870, race total 4,758 (+112)",
-    "2012-AK-state_house-14: precincts 6,297, race total 6,274 (+23)",
-    "2012-AK-state_house-15: precincts 5,443, race total 5,418 (+25)",
-    "2012-AK-state_house-16: precincts 6,083, race total 6,055 (+28)",
-    "2012-AK-state_house-17: precincts 4,006, race total 3,984 (+22)",
-    "2012-AK-state_house-18: precincts 6,038, race total 6,010 (+28)",
-    "2012-AK-state_house-19: precincts 7,632, race total 7,618 (+14)",
-    "2012-AK-state_house-2: precincts 8,465, race total 8,432 (+33)"
-   ]
-  },
-  {
-   "check": "precincts add up to the race total",
-   "level": "list",
-   "ok": false,
-   "count": 8301,
-   "examples": [
-    "2012-AK-house-1: precincts 289,605, race total 289,804 (-199)",
-    "2012-AK-president: precincts 300,429, race total 300,495 (-66)",
-    "2012-AK-state_house-34: precincts 8,156, race total 8,216 (-60)",
-    "2012-AK-state_senate-Q: precincts 15,164, race total 15,242 (-78)",
-    "2012-AL-house-1: precincts 196,071, race total 200,676 (-4,605)",
-    "2012-AL-house-2: precincts 283,526, race total 283,953 (-427)",
-    "2012-AL-house-3: precincts 272,907, race total 273,930 (-1,023)",
-    "2012-AL-house-4: precincts 268,645, race total 269,118 (-473)",
-    "2012-AL-house-5: precincts 290,470, race total 291,293 (-823)",
-    "2012-AL-house-6: precincts 307,119, race total 308,102 (-983)",
-    "2012-AL-house-7: precincts 306,246, race total 306,558 (-312)",
-    "2012-AL-president: precincts 2,069,706, race total 2,074,338 (-4,632)"
-   ]
-  },
-  {
-   "check": "every office in an as-reported table is a known office",
-   "level": "stop",
-   "ok": true,
-   "count": 0,
-   "examples": []
-  },
-  {
-   "check": "candidates whose as-reported precinct lines add up to over 105% of their race total",
-   "level": "list",
-   "ok": false,
-   "count": 2183,
-   "examples": [
-    "2012-AZ-house-1 ann-kirkpatrick (heda): 141,553 in precinct lines, 122,774 in the race",
-    "2012-AZ-house-1 jonathan-paton (heda): 121,455 in precinct lines, 113,594 in the race",
-    "2012-AZ-state_senate-5 beth-weisser (heda): 21,801 in precinct lines, 20,040 in the race",
-    "2012-AZ-state_senate-5 kelli-ward (heda): 53,106 in precinct lines, 49,613 in the race",
-    "2012-AZ-state_senate-7 jack-jackson (heda): 69,348 in precinct lines, 49,639 in the race",
-    "2012-CT-state_house-24 peter-steele (official): 3,114 in precinct lines, 2,531 in the race",
-    "2012-CT-state_house-24 rick-lopes (official): 5,749 in precinct lines, 4,962 in the race",
-    "2012-IL-house-12 william-enyart (heda): 167,782 in precinct lines, 157,000 in the race",
-    "2012-IL-house-13 rodney-davis (official): 144,227 in precinct lines, 137,034 in the race",
-    "2012-IL-house-17 bobby-schilling (heda): 142,052 in precinct lines, 134,623 in the race",
-    "2012-IL-house-2 brian-woodworth (heda): 74,154 in precinct lines, 69,115 in the race",
-    "2012-IN-house-8 dave-crooks (table): 130,266 in precinct lines, 122,325 in the race"
-   ]
-  },
-  {
-   "check": "every as-reported table is rebuilt from the rows, line for line (503 tables, 29,794,373 lines)",
-   "level": "stop",
-   "ok": true,
-   "count": 0,
-   "examples": []
-  },
-  {
    "check": "the recorded conversion steps give back what the builder wrote",
    "level": "stop",
    "ok": true,
@@ -838,6 +691,27 @@
   {
    "check": "corrections to precinct figures are on file or applied",
    "level": "list",
+   "ok": true,
+   "count": 0,
+   "examples": []
+  },
+  {
+   "check": "every source in use is on the source list",
+   "level": "stop",
+   "ok": true,
+   "count": 0,
+   "examples": []
+  },
+  {
+   "check": "every raw file of the last accepted build is still on disk",
+   "level": "list",
+   "ok": true,
+   "count": 0,
+   "examples": []
+  },
+  {
+   "check": "every file the build read is in git or on the list of what a build needs beyond git (NEEDS in build.py)",
+   "level": "stop",
    "ok": true,
    "count": 0,
    "examples": []

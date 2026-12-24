@@ -1,0 +1,44 @@
+level,race_id,round,kept,set_aside,why,figures_differ,note
+total,2016-ND-state_house-15,general,klarner_slers,ballotpedia,both compiled: the source already held is kept,,SLH-ND-15-2016-11-08
+total,2018-TN-state_senate-2,general,klarner_slers,ballotpedia,both compiled: the source already held is kept,1,SLS-TN-2-2018-11-06
+total,2018-TX-state_house-52,general,klarner_slers,ballotpedia,both compiled: the source already held is kept,,SLH-TX-52-2018-11-06
+total,2020-AK-state_senate-M,general,klarner_slers,ballotpedia,both compiled: the source already held is kept,1,SLS-AK-M-2020-11-03
+total,2020-FL-state_senate-20,general,klarner_slers,ballotpedia,both compiled: the source already held is kept,,SLS-FL-20-2020-11-03
+total,2020-HI-state_senate-16,general,klarner_slers,ballotpedia,both compiled: the source already held is kept,,SLS-HI-16-2020-11-03
+total,2020-IL-state_senate-11,general,klarner_slers,ballotpedia,both compiled: the source already held is kept,1,SLS-IL-11-2020-11-03
+total,2020-IL-state_senate-6,general,klarner_slers,ballotpedia,both compiled: the source already held is kept,,SLS-IL-6-2020-11-03
+total,2020-OR-state_senate-10,general,klarner_slers,ballotpedia,both compiled: the source already held is kept,1,SLS-OR-10-2020-11-03
+total,2020-SC-state_house-107,general,klarner_slers,ballotpedia,both compiled: the source already held is kept,1,SLH-SC-107-2020-11-03
+total,2020-WA-state_senate-38,general,klarner_slers,ballotpedia,both compiled: the source already held is kept,1,SLS-WA-38-2020-11-03
+total,2022-MT-state_senate-15,general,klarner_slers,ballotpedia,both compiled: the source already held is kept,,SLS-MT-15-2022-11-08
+total,2022-MT-state_senate-39,general,klarner_slers,ballotpedia,both compiled: the source already held is kept,,SLS-MT-39-2022-11-08
+total,2022-OR-state_senate-18,general,klarner_slers,ballotpedia,both compiled: the source already held is kept,1,SLS-OR-18-2022-11-08
+total,2022-WA-state_senate-27,general,klarner_slers,ballotpedia,both compiled: the source already held is kept,1,SLS-WA-27-2022-11-08
+total,2024-IL-state_senate-20,general,medsl_precinct_2024,ballotpedia,both compiled: the source already held is kept,,SLS-IL-20-2024-11-05
+total,2024-IL-state_senate-27,general,medsl_precinct_2024,ballotpedia,both compiled: the source already held is kept,,SLS-IL-27-2024-11-05
+total,2024-IL-state_senate-5,general,medsl_precinct_2024,ballotpedia,both compiled: the source already held is kept,,SLS-IL-5-2024-11-05
+total,2024-IL-state_senate-53,general,medsl_precinct_2024,ballotpedia,both compiled: the source already held is kept,,SLS-IL-53-2024-11-05
+total,2024-OH-state_senate-33,general,medsl_precinct_2024,ballotpedia,both compiled: the source already held is kept,,SLS-OH-33-2024-11-05
+total,2024-OK-state_senate-46,general,medsl_precinct_2024,ballotpedia,both compiled: the source already held is kept,,SLS-OK-46-2024-11-05
+total,2026-AR-state_house-8-special,general,ap_certified,ballotpedia,"exception: the 2026 results file already holds the certified count for this race (AP's record of it); the special-election list's Ballotpedia figure was entered earlier, before certification in some races",1,SLH-AR-8-2026-11-03
+total,2026-AR-state_senate-1-special,general,civicapi,ballotpedia,both compiled: the source already held is kept,1,SLS-AR-1-2026-11-03
+total,2026-CO-state_senate-17-special,general,civicapi,ballotpedia,both compiled: the source already held is kept,1,SLS-CO-17-2026-11-03
+total,2026-CO-state_senate-21-special,general,civicapi,ballotpedia,both compiled: the source already held is kept,1,SLS-CO-21-2026-11-03
+total,2026-CO-state_senate-29-special,general,civicapi,ballotpedia,both compiled: the source already held is kept,1,SLS-CO-29-2026-11-03
+total,2026-CO-state_senate-31-special,general,civicapi,ballotpedia,both compiled: the source already held is kept,1,SLS-CO-31-2026-11-03
+total,2026-FL-state_senate-21-special,general,ap_certified,ballotpedia,"exception: the 2026 results file already holds the certified count for this race (AP's record of it); the special-election list's Ballotpedia figure was entered earlier, before certification in some races",1,SLS-FL-21-2026-11-03
+total,2026-HI-state_senate-18-special,general,state_election_office,ballotpedia,state_certified outranks compiled,1,SLS-HI-18-2026-11-03
+total,2026-HI-state_senate-19-special,general,state_election_office,ballotpedia,state_certified outranks compiled,1,SLS-HI-19-2026-11-03
+total,2026-KS-state_senate-25-special,general,state_election_office,ballotpedia,state_certified outranks compiled,1,SLS-KS-25-2026-11-03
+total,2026-ND-state_house-20-special,general,civicapi,ballotpedia,both compiled: the source already held is kept,1,SLH-ND-20-2026-11-03
+total,2026-ND-state_house-26-special,general,civicapi,ballotpedia,both compiled: the source already held is kept,1,SLH-ND-26-2026-11-03
+total,2026-ND-state_house-42-special,general,civicapi,ballotpedia,both compiled: the source already held is kept,,SLH-ND-42-2026-11-03
+total,2026-NM-state_senate-33-special,general,state_election_office,ballotpedia,state_certified outranks compiled,,SLS-NM-33-2026-11-03
+total,2026-OK-state_senate-17-special,general,civicapi,ballotpedia,both compiled: the source already held is kept,1,SLS-OK-17-2026-11-03
+total,2026-SC-state_senate-15-special,general,state_election_office,ballotpedia,state_certified outranks compiled,1,SLS-SC-15-2026-11-03
+total,2026-TX-state_house-93-special,general,civicapi,ballotpedia,both compiled: the source already held is kept,1,SLH-TX-93-2026-11-03
+total,2026-TX-state_senate-22-special,general,ap_certified,ballotpedia,"exception: the 2026 results file already holds the certified count for this race (AP's record of it); the special-election list's Ballotpedia figure was entered earlier, before certification in some races",1,SLS-TX-22-2026-11-03
+total,2026-VA-state_house-20-special,general,civicapi,ballotpedia,both compiled: the source already held is kept,1,SLH-VA-20-2026-11-03
+total,2026-WV-state_senate-17-special,general,civicapi,ballotpedia,both compiled: the source already held is kept,1,SLS-WV-17-2026-11-03
+total,2026-WV-state_senate-3-special,general,civicapi,ballotpedia,both compiled: the source already held is kept,1,SLS-WV-3-2026-11-03
+total,2026-WY-state_senate-6-special,general,state_election_office,ballotpedia,state_certified outranks compiled,,SLS-WY-6-2026-11-03

@@ -74,7 +74,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2013-KY-state_house-7-special,general,kim-humphrey,Kim Humphrey,Kim Humphrey,D,,D,3436,,,ballotpedia
 2013-KY-state_senate-13-special,general,reggie-thomas,Reggie Thomas,Reggie Thomas,D,,D,4040,,1,ballotpedia
 2013-KY-state_senate-13-special,general,richard-moloney,Richard Moloney,Richard Moloney,O,Independent,O,2617,,,ballotpedia
-2013-KY-state_senate-13-special,general,michael-johnson-ky,Michael Johnson,Michael E. Johnson,R,,R,851,,,ballotpedia
+2013-KY-state_senate-13-special,general,michael-e-johnson-ky,Michael E. Johnson,Michael E. Johnson,R,,R,851,,,ballotpedia
 2013-LA-house-5-special,runoff,vance-mcallister,Vance McAllister,Vance McAllister,R,Republican,R,54450,,1,wikipedia
 2013-LA-house-5-special,runoff,neil-riser,Neil Riser,Neil Riser,R,Republican,O,36840,,,wikipedia
 2013-LA-state_house-65-special,general,barry-ivey,Barry Ivey,Barry Ivey,R,,R,2202,,1,ballotpedia
@@ -89,11 +89,11 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2013-MA-house-5-special,general,james-aulenti,James Aulenti,James Aulenti,O,Independent,O,996,,,wikipedia
 2013-MA-house-5-special,general,james-hall-ma,James Hall,James Hall,O,Independent,O,452,,,wikipedia
 2013-MA-house-5-special,general,,Other candidates,,O,,O,301,,,wikipedia
-2013-MA-senate-special,general,ed-markey,Ed Markey,Ed Markey,D,,D,645429,,1,site_files_2026-12
-2013-MA-senate-special,general,gabriel-gomez,Gabriel Gomez,Gabriel Gomez,R,,R,525307,,,site_files_2026-12
-2013-MA-senate-special,general,,Other candidates,,O,,O,7054,,,site_files_2026-12
+2013-MA-senate-special,general,ed-markey,Ed Markey,Ed Markey,D,,D,645429,,1,wikipedia
+2013-MA-senate-special,general,gabriel-gomez,Gabriel Gomez,Gabriel Gomez,R,,R,525307,,,wikipedia
+2013-MA-senate-special,general,,Other candidates,,O,,O,7054,,,wikipedia
 2013-MA-state_house-12th_Essex-special,general,leah-cole,Leah Cole,Leah Cole,R,,R,1878,,1,ballotpedia
-2013-MA-state_house-12th_Essex-special,general,beverly-griffin-dunne,Beverly Griffin Dunne,Beverly A. Griffin Dunne,D,,D,1805,,,ballotpedia
+2013-MA-state_house-12th_Essex-special,general,beverley-griffin-dunne,Beverley Griffin Dunne,Beverly A. Griffin Dunne,D,,D,1805,,,ballotpedia
 2013-MA-state_house-12th_Essex-special,general,dave-gravel,Dave Gravel,Dave Gravel,O,Independent,O,1655,,,ballotpedia
 2013-MA-state_house-12th_Suffolk-special,general,dan-cullinane,Dan Cullinane,Dan Cullinane,D,,D,1685,,1,ballotpedia
 2013-MA-state_house-12th_Suffolk-special,general,edmond-romulus,Edmond Romulus,Edmond Romulus,O,Independent,O,435,,,ballotpedia
@@ -171,12 +171,12 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2013-NH-state_house-ST6-special,general,deidre-lepkowski,Deidre Lepkowski,Deidre Lepkowski,R,,R,84,,,ballotpedia
 2013-NH-state_house-SU4-special,general,joe-osgood,Joe Osgood,Joe Osgood,R,,R,322,,1,ballotpedia
 2013-NH-state_house-SU4-special,general,larry-converse,Larry Converse,Larry Converse,D,,D,246,,,ballotpedia
-2013-NJ-governor,general,barbara-buono,Barbara Buono,Barbara Buono,D,,D,809978,,,site_files_2026-12
-2013-NJ-governor,general,chris-christie,Chris Christie,Chris Christie,R,,R,1278932,1,1,site_files_2026-12
-2013-NJ-governor,general,,Other candidates,,O,,O,31956,,,site_files_2026-12
-2013-NJ-senate-special,general,cory-booker,Cory Booker,Cory Booker,D,,D,740742,,1,site_files_2026-12
-2013-NJ-senate-special,general,steve-lonegan,Steve Lonegan,Steve Lonegan,R,,R,593684,,,site_files_2026-12
-2013-NJ-senate-special,general,,Other candidates,,O,,O,14233,,,site_files_2026-12
+2013-NJ-governor,general,barbara-buono,Barbara Buono,Barbara Buono,D,,D,809978,,,wikipedia
+2013-NJ-governor,general,chris-christie,Chris Christie,Chris Christie,R,,R,1278932,1,1,wikipedia
+2013-NJ-governor,general,,Other candidates,,O,,O,31956,,,wikipedia
+2013-NJ-senate-special,general,cory-booker,Cory Booker,Cory Booker,D,,D,740742,,1,wikipedia
+2013-NJ-senate-special,general,steve-lonegan,Steve Lonegan,Steve Lonegan,R,,R,593684,,,wikipedia
+2013-NJ-senate-special,general,,Other candidates,,O,,O,14233,,,wikipedia
 2013-NJ-state_house-1,general,bob-andrzejczak,Bob Andrzejczak,Bob Andrzejczak,D,,D,29958,,1,klarner_slers
 2013-NJ-state_house-1,general,sam-fiocchi,Sam Fiocchi,Sam Fiocchi,R,,R,27539,,1,klarner_slers
 2013-NJ-state_house-1,general,nelson-albano,Nelson Albano,Nelson Albano,D,,D,26611,1,,klarner_slers
@@ -201,7 +201,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2013-NJ-state_house-14,general,daniel-benson,Daniel Benson,Daniel R. Benson,D,,D,30992,1,1,klarner_slers
 2013-NJ-state_house-14,general,steve-cook,Steve Cook,Steve Cook,R,,R,28135,,,klarner_slers
 2013-NJ-state_house-14,general,ronald-haas,Ronald Haas,Ronald Haas,R,,R,26233,,,klarner_slers
-2013-NJ-state_house-15,general,bonnie-watsoncoleman,Bonnie Watsoncoleman,Bonnie Watsoncoleman,D,,D,29109,1,1,klarner_slers
+2013-NJ-state_house-15,general,bonnie-watson-coleman,Bonnie Watson Coleman,Bonnie Watsoncoleman,D,,D,29109,1,1,klarner_slers
 2013-NJ-state_house-15,general,reed-gusciora,Reed Gusciora,Reed Gusciora,D,,D,28848,1,1,klarner_slers
 2013-NJ-state_house-15,general,anthony-giordano,Anthony Giordano,Anthony Giordano,R,,R,17429,,,klarner_slers
 2013-NJ-state_house-15,general,kim-taylor-nj,Kim Taylor,Kim Taylor,R,,R,17310,,,klarner_slers
@@ -292,7 +292,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2013-NJ-state_house-35,general,benjie-wimberly,Benjie Wimberly,Benjie E. Wimberly,D,,D,21195,1,1,klarner_slers
 2013-NJ-state_house-35,general,shavonda-sumter,Shavonda Sumter,Shavonda E. Sumter,D,,D,20791,1,1,klarner_slers
 2013-NJ-state_house-35,general,rhina-tavarez,Rhina Tavarez,Rhina Tavarez,R,,R,7968,,,klarner_slers
-2013-NJ-state_house-35,general,maria-delpilarrivas,Maria Delpilarrivas,Maria Delpilarrivas,R,,R,7828,,,klarner_slers
+2013-NJ-state_house-35,general,maria-del-pilar-rivas,Maria del Pilar Rivas,Maria Delpilarrivas,R,,R,7828,,,klarner_slers
 2013-NJ-state_house-36,general,gary-schaer,Gary Schaer,Gary Schaer,D,,D,21131,1,1,klarner_slers
 2013-NJ-state_house-36,general,marlene-caride,Marlene Caride,Marlene Caride,D,,D,20520,1,1,klarner_slers
 2013-NJ-state_house-36,general,rosina-romano,Rosina Romano,Rosina Romano,R,,R,15631,,,klarner_slers
@@ -329,7 +329,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2013-NJ-state_house-7,general,troy-singleton,Troy Singleton,Troy Singleton,D,,D,34772,1,1,klarner_slers
 2013-NJ-state_house-7,general,anthony-ogozalek,Anthony Ogozalek,Anthony Ogozalek,R,,R,27991,,,klarner_slers
 2013-NJ-state_house-7,general,jeff-banasz,Jeff Banasz,Jeff Banasz,R,,R,27233,,,klarner_slers
-2013-NJ-state_house-8,general,chris-brown-nj,Chris Brown,Chris Brown,R,,R,34293,1,1,klarner_slers
+2013-NJ-state_house-8,general,chris-brown-nj-2,Chris Brown,Chris Brown,R,,R,34293,1,1,klarner_slers
 2013-NJ-state_house-8,general,maria-rodriguez-gregg,Maria Rodriguez-Gregg,Maria Rodriguez-Gregg,R,,R,32360,,1,klarner_slers
 2013-NJ-state_house-8,general,robert-mcgowan,Robert McGowan,Robert L. McGowan,D,,D,22461,,,klarner_slers
 2013-NJ-state_house-8,general,ava-markey,Ava Markey,Ava Markey,D,,D,21665,,,klarner_slers
@@ -338,7 +338,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2013-NJ-state_house-9,general,christopher-mcmanus,Christopher McManus,Christopher J. McManus,D,,D,20354,,,klarner_slers
 2013-NJ-state_house-9,general,peter-ferwerda,Peter Ferwerda,Peter Ferwerda III,D,,D,18872,,,klarner_slers
 2013-NJ-state_senate-1,general,jeff-van-drew,Jeff Van Drew,Jeff van Drew,D,,D,34624,1,1,klarner_slers
-2013-NJ-state_senate-1,general,susan-adelizzischmidt,Susan Adelizzischmidt,Susan Adelizzischmidt,R,,R,22835,,,klarner_slers
+2013-NJ-state_senate-1,general,susan-adelizzi-schmidt,Susan Adelizzi-Schmidt,Susan Adelizzischmidt,R,,R,22835,,,klarner_slers
 2013-NJ-state_senate-10,general,jim-holzapfel,Jim Holzapfel,Jim Holzapfel,R,,R,45565,1,1,klarner_slers
 2013-NJ-state_senate-10,general,john-bendel,John Bendel,John Bendel,D,,D,19807,,,klarner_slers
 2013-NJ-state_senate-11,general,jennifer-beck,Jennifer Beck,Jennifer Beck,R,,R,30531,1,1,klarner_slers
@@ -448,9 +448,9 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2013-VA-attorney_general,general,mark-herring,Mark Herring,Mark Herring,D,,D,1103777,,1,wikipedia
 2013-VA-attorney_general,general,mark-obenshain,Mark Obenshain,Mark Obenshain,R,,R,1103612,,,wikipedia
 2013-VA-attorney_general,general,,Other candidates,,O,,O,4892,,,wikipedia
-2013-VA-governor,general,terry-mcauliffe,Terry McAuliffe,Terry McAuliffe,D,,D,1069789,,1,site_files_2026-12
-2013-VA-governor,general,ken-cuccinelli,Ken Cuccinelli,Ken Cuccinelli,R,,R,1013354,,,site_files_2026-12
-2013-VA-governor,general,,Other candidates,,O,,O,157928,,,site_files_2026-12
+2013-VA-governor,general,terry-mcauliffe,Terry McAuliffe,Terry McAuliffe,D,,D,1069789,,1,wikipedia
+2013-VA-governor,general,ken-cuccinelli,Ken Cuccinelli,Ken Cuccinelli,R,,R,1013354,,,wikipedia
+2013-VA-governor,general,,Other candidates,,O,,O,157928,,,wikipedia
 2013-VA-lieutenant_governor,general,ralph-northam,Ralph Northam,Ralph Northam,D,,D,1213155,,1,wikipedia
 2013-VA-lieutenant_governor,general,e-w-jackson,E. W. Jackson,E. W. Jackson,R,,R,980257,,,wikipedia
 2013-VA-lieutenant_governor,general,,Other candidates,,O,,O,7517,,,wikipedia
@@ -486,7 +486,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2013-VA-state_house-23,general,jonathan-parrish,Jonathan Parrish,Jonathan D. Parrish,O,,O,5058,,,klarner_slers
 2013-VA-state_house-24,general,ben-cline,Ben Cline,Ben L. Cline,R,,R,15950,1,1,klarner_slers
 2013-VA-state_house-25,general,steven-landes,Steven Landes,R. Steven Landes,R,,R,19898,1,1,klarner_slers
-2013-VA-state_house-26,general,tony-o-wilt,Tony O. Wilt,Tony O. Wilt,R,,R,12452,1,1,klarner_slers
+2013-VA-state_house-26,general,tony-wilt,Tony Wilt,Tony O. Wilt,R,,R,12452,1,1,klarner_slers
 2013-VA-state_house-27,general,roxann-robinson,Roxann Robinson,Roxann L. Robinson,R,,R,17612,1,1,klarner_slers
 2013-VA-state_house-28,general,william-howell,William Howell,William J. Howell,R,,R,14998,1,1,klarner_slers
 2013-VA-state_house-29,general,mark-berg,Mark Berg,Mark J. Berg,R,,R,12722,,1,klarner_slers
@@ -539,7 +539,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2013-VA-state_house-53,general,marcus-simon,Marcus Simon,Marcus B. Simon,D,,D,13726,,1,klarner_slers
 2013-VA-state_house-53,general,brad-tidwell,Brad Tidwell,W. Brad Tidwell,R,,R,5965,,,klarner_slers
 2013-VA-state_house-54,general,bobby-orrock,Bobby Orrock,Robert D. Orrock,R,,R,15649,1,1,klarner_slers
-2013-VA-state_house-55,general,h-f-fowler,H. F. Fowler,H. F. Fowler Jr.,R,,R,15334,,1,klarner_slers
+2013-VA-state_house-55,general,hyland-fowler,Hyland Fowler,H. F. Fowler Jr.,R,,R,15334,,1,klarner_slers
 2013-VA-state_house-55,general,toni-radler,Toni Radler,Toni L. Radler,D,,D,10123,,,klarner_slers
 2013-VA-state_house-55,general,christopher-sullivan,Christopher Sullivan,Christopher G. Sullivan,O,,O,1500,,,klarner_slers
 2013-VA-state_house-56,general,peter-farrell,Peter Farrell,Peter F. Farrell,R,,R,20710,1,1,klarner_slers
@@ -576,7 +576,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2013-VA-state_house-75,general,alvin-peschke,Alvin Peschke,Alvin L. Peschke,R,,R,7472,,,klarner_slers
 2013-VA-state_house-76,general,chris-jones-va,Chris Jones,S. Chris Jones,R,,R,20922,1,1,klarner_slers
 2013-VA-state_house-77,general,lionell-spruill,Lionell Spruill,Lionell Spruill Sr.,D,,D,15920,1,1,klarner_slers
-2013-VA-state_house-78,general,j-a-leftwich,J. A. Leftwich,J. A. Leftwich Jr.,R,,R,13770,,1,klarner_slers
+2013-VA-state_house-78,general,james-leftwich,James Leftwich,J. A. Leftwich Jr.,R,,R,13770,,1,klarner_slers
 2013-VA-state_house-78,general,linda-bryant,Linda Bryant,Linda L. Bryant,D,,D,9430,,,klarner_slers
 2013-VA-state_house-79,general,johnny-joannou,Johnny Joannou,Johnny S. Joannou,D,,D,11445,1,1,klarner_slers
 2013-VA-state_house-8,general,gregory-habeeb,Gregory Habeeb,Gregory D. Habeeb,R,,R,20058,1,1,klarner_slers

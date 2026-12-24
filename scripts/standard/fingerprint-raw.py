@@ -1,10 +1,11 @@
-"""Records a fingerprint of every raw source file, so a changed or missing file is noticed.
+"""A fingerprint of every raw source file, so a changed or missing file is noticed.
 
-  python3 scripts/standard/fingerprint-raw.py            write data/standard/raw_files.csv
-  python3 scripts/standard/fingerprint-raw.py --check    compare the files on disk with that list
+  python3 scripts/standard/fingerprint-raw.py --check    compare the files on disk with the list
 
-One row per file under data-entry/: path, bytes, sha256. Files that are the same size and were
-fingerprinted before are re-hashed too: a check is only worth having if it reads the bytes.
+The list is data/standard/raw_files.csv: one row per file under data-entry/ (path, bytes, sha256). Since
+2026-12-23 the standard build takes the fingerprint itself (its `raw_files` step), prints what is missing,
+changed and new in its report, and an accepted build renews the list. This command only compares. Every
+file is hashed each time: a check is only worth having if it reads the bytes.
 """
 import csv, hashlib, os, sys
 from concurrent.futures import ThreadPoolExecutor
@@ -12,6 +13,7 @@ from concurrent.futures import ThreadPoolExecutor
 ROOT = "data-entry"
 OUT = "data/standard/raw_files.csv"
 SKIP_DIRS = {"__pycache__", ".cache"}
+SKIP_PATHS = {os.path.join("data-entry", "precincts", "built")}  # a builder's files waiting for a build: cleared when it is accepted
 SKIP_FILES = {".DS_Store"}
 
 def sha(path):
@@ -23,7 +25,7 @@ def sha(path):
 
 def walk():
     for d, dirs, files in os.walk(ROOT):
-        dirs[:] = sorted(x for x in dirs if x not in SKIP_DIRS)
+        dirs[:] = sorted(x for x in dirs if x not in SKIP_DIRS and os.path.join(d, x) not in SKIP_PATHS)
         for f in sorted(files):
             if f in SKIP_FILES or f.endswith(".pyc"):
                 continue
@@ -49,12 +51,7 @@ def main():
             print(f"{label}: {len(items)}")
             for p in items[:40]: print("  ", p)
         sys.exit(1 if missing or changed else 0)
-    with open(OUT, "w", newline="") as f:
-        w = csv.writer(f, lineterminator="\n"); w.writerow(["path", "bytes", "sha256"]); w.writerows(rows)
-    print(f"{len(rows)} files, {sum(b for _, b, _ in rows) / 1e9:.1f} GB -> {OUT}")
-    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-    import seal
-    seal.write()  # raw_files.csv sits in data/standard/, so the folder's seal is renewed with it
+    sys.exit("The list is renewed by an accepted standard build (npm run standard:build); run this with --check to compare.")
 
 if __name__ == "__main__":
     main()

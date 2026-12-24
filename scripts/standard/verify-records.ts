@@ -2,6 +2,12 @@
 // them in December 2026 (data-entry/site_files_2026-12/, frozen copies of the files the standard
 // replaced) and with the result files still in data-entry/. Run: npm run standard:verify-ts
 // Every section must print 0 differences.
+//
+// A figure the build corrected (data/standard/corrections_applied.csv) is expected to differ from its file:
+// such a difference is printed under "of corrected races" and does not fail the run. A difference counts as
+// one when the record names the correction's state, holds the correction's old value on the file's side and
+// its new value on the standard's (shares, margins and totals of the same record move with it). Where only
+// fingerprints are compared (county modules, district tables), the state and the correction's level decide.
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import type { PastResult, PresResult } from "@/data/forecastData";
@@ -11,6 +17,7 @@ import { standardSpecials } from "@/lib/standard/specials";
 import { statewideRaceRows } from "@/lib/standard/statewide";
 import { results2026CandidateRows, results2026RaceRows } from "@/lib/standard/results2026";
 import { parseCsv } from "@/lib/standard/tables";
+import { FIPS_TO_STATE } from "@/lib/fips";
 
 /** The standard name a record carries beside the source's spelling (the name printed): not in the older files. */
 const SHOWN_KEYS = new Set(["demShown", "repShown", "shown"]);
@@ -27,14 +34,48 @@ function canon(v: unknown): string {
   });
 }
 
-const sections: [string, number, string[]][] = [];
+type Applied = { id: string; level: string; race_id: string; round: string; place_id: string; candidate: string; source: string; old: string; new: string };
+const appliedPath = join(process.env.STANDARD_DIR ?? join(process.cwd(), "data", "standard"), "corrections_applied.csv");
+const applied: Applied[] = (() => {
+  let text = "";
+  try { text = readFileSync(appliedPath, "utf8"); } catch { return []; }
+  const [head, ...body] = parseCsv(text);
+  return body.filter((r) => r.length > 1).map((r) => Object.fromEntries(head.map((h, i) => [h, r[i] ?? ""])) as Applied);
+})();
+const holds = (text: string, figure: string) => new RegExp(`(^|[^0-9.])${figure}([^0-9]|$)`).test(text);
+const FINGERPRINTS = /^[\[\]{}",:\w]*$/;
+/** The applied correction that accounts for a difference, if one does (see the note at the top). */
+function correctionFor(sectionName: string, label: string, a: string, b: string): Applied | undefined {
+  const printsOnly = /[0-9a-f]{16}/.test(a) && FINGERPRINTS.test(a) && FINGERPRINTS.test(b);
+  return applied.find((c) => {
+    const st = c.race_id.split("-")[1] ?? "";
+    // the state by its letters, or by its number at the head of a district code ("house 4807")
+    const fips = Object.keys(FIPS_TO_STATE).find((f) => FIPS_TO_STATE[f].abbr === st) ?? "--";
+    const named = label.includes(c.race_id) || new RegExp(`(^|[^A-Za-z])${st}([^A-Za-z]|$)`, "i").test(label) || new RegExp(`(^|\\D)${fips}\\d\\d(\\D|$)`).test(label) || a.includes(`"${st}"`);
+    if (printsOnly) {
+      if (sectionName.startsWith("County results")) return c.level === "county" && named;
+      if (sectionName.startsWith("District table")) return c.level === "district" && (named || /^(fingerprint )?[\d ]+$/.test(label));
+      return false;
+    }
+    if (!named || !holds(a, c.old)) return false;
+    return c.new === "absent" ? !holds(b, c.old) : holds(b, c.new);
+  });
+}
+
+const sections: [string, number, string[], string[]][] = [];
 function section(name: string, run: (differ: (label: string, want: unknown, have: unknown) => void) => number) {
-  const out: string[] = [];
+  const out: string[] = [], corrected: string[] = [];
+  const absent = applied.filter((c) => c.new === "absent").length;
   const n = run((label, want, have) => {
     const a = canon(want) ?? "(none)", b = canon(have) ?? "(none)";
-    if (a !== b) out.push(`${label}\n      today    ${a.slice(0, 300)}\n      standard ${b.slice(0, 300)}`);
+    if (a === b) return;
+    const c = correctionFor(name, label, a, b);
+    // a line a correction took out: the file has that many rows more
+    if (!c && label === "row count" && absent && typeof want === "number" && typeof have === "number" && want > have && want - have <= absent) return void corrected.push(`${label}: ${want} in the file, ${have} in the standard (${absent} line${absent > 1 ? "s" : ""} taken out by correction)`);
+    if (c) corrected.push(`${label} (correction ${c.id}: ${c.race_id} ${c.candidate} ${c.old} -> ${c.new})`);
+    else out.push(`${label}\n      today    ${a.slice(0, 300)}\n      standard ${b.slice(0, 300)}`);
   });
-  sections.push([name, n, out]);
+  sections.push([name, n, out, corrected]);
 }
 
 // The race files as the site held them in December 2026 (data-entry/site_files_2026-12/, frozen).
@@ -156,7 +197,8 @@ section("2026 results file: candidates", (differ) => {
   const today = fileRows(readFileSync(join(process.cwd(), "data-entry", "results-2026", "candidates.csv"), "utf8"));
   const have = results2026CandidateRows();
   differ("row count", today.length, have.length);
-  today.forEach((r, i) => sameColumns(differ, `${r.office} ${r.race_id} ${r.candidate}`, r, have[i]));
+  // candidate_id is the standard's own column (the person behind the line); the file has none.
+  today.forEach((r, i) => { const { candidate_id: _id, ...row } = have[i] ?? {}; sameColumns(differ, `${r.office} ${r.race_id} ${r.candidate}`, r, have[i] ? row : have[i]); });
   return today.length;
 });
 
@@ -353,9 +395,11 @@ section("First rounds", (differ) => {
 });
 
 let bad = 0;
-for (const [name, n, out] of sections) {
-  console.log(`${name}: ${n.toLocaleString()} compared, ${out.length} differ`);
+for (const [name, n, out, corrected] of sections) {
+  console.log(`${name}: ${n.toLocaleString()} compared, ${out.length} differ${corrected.length ? `, ${corrected.length} of corrected races` : ""}`);
   for (const line of out.slice(0, 8)) console.log("    " + line);
+  for (const line of corrected.slice(0, 8)) console.log("    corrected: " + line);
   bad += out.length;
 }
+if (applied.length) console.log(`${applied.length} correction(s) applied by the build were taken into account (data/standard/corrections_applied.csv).`);
 process.exitCode = bad ? 1 : 0;

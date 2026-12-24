@@ -53,12 +53,12 @@ from shapely import make_valid
 from shapely.geometry import shape
 
 sys.path.insert(0, str(Path(__file__).parent))
+import site_files as SF  # noqa: E402
 import build_results_2024 as B  # noqa: E402
 import build_results_vest as V  # noqa: E402
 from coverage import COVERAGE, update_cells  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[2]
-OUT = ROOT / "public" / "precincts" / "results"
 DRA_CACHE = Path("/private/tmp/claude-501/-Users-rickyjia-election-map/dra-cache")
 YEARS = (2012, 2013, 2014, 2015)
 RAKE_MAX = 0.15
@@ -83,9 +83,13 @@ def place(st: str, year: int, old: gpd.GeoDataFrame, contests: dict[str, dict], 
     if xw is None:
         return f"{st}: missing inputs"
     rows, cols_idx, w, split, first, n = xw
-    path = OUT / st / f"{year}.json"
-    (OUT / st).mkdir(parents=True, exist_ok=True)
-    doc = json.loads(path.read_text()) if path.exists() else {"year": year, "st": st, "n": n, "first_pid": first, "offices": {}, "districts": {}, "basis": {}, "est": {}, "src": []}
+    path, had = SF.built(st, year), SF.current(st, year)
+    doc = json.loads(had.read_text()) if had.exists() else {"year": year, "st": st, "n": n, "first_pid": first, "offices": {}, "districts": {}, "basis": {}, "est": {}, "src": []}
+    import crosswalk_log  # the record of how the votes are moved (crosswalk_log.py): read-only, changes no figure
+    xlog = crosswalk_log.Log(st, year, "build_results_older")
+    # The callers hand over votes already on these shapes (read from the shape file, or placed on it by name):
+    # the record starts there. How a reported precinct reached its shape is not in it.
+    xlog.lines(rows, cols_idx, w, split, first, n, len(old), identity=False, shape_source="the shapes the votes were handed over on", starts_at="votes per shape")
     sums, log = {}, []
     for office, c in contests.items():
         comp = np.asarray(c["comp"], dtype=float)
@@ -117,6 +121,9 @@ def place(st: str, year: int, old: gpd.GeoDataFrame, contests: dict[str, dict], 
         sums[office] = {"d": int(parts[0].sum()), "r": int(parts[1].sum()), "o": int(parts[2].sum()), "precincts_with_votes": int(((parts[0] + parts[1] + parts[2]) > 0).sum()),
                         "src": src, "basis": c.get("basis", "slot"), "est": est}
         log.append(f"{office} est {est:.0%}")
+        xlog.begin(office)
+        xlog.shape_votes([comp[:, 0], comp[:, 1], comp[:, 2]], {"all": "the caller's D, R and other per shape"})
+        xlog.save(office, parts, src, basis=c.get("basis", "slot"))
     doc["src"] = sorted((set(doc.get("src", [])) | {src}) - {drop_src})
     path.write_text(json.dumps(doc, separators=(",", ":")) + "\n")
     line = update_cells(st, year, n, sums, truth, explained=explained, remarks=notes)
@@ -425,8 +432,8 @@ def prune() -> None:
     for st, entry in sorted(cov["states"].items()):
         for y in YEARS:
             ycell = entry.get("years", {}).get(str(y), {})
-            path = OUT / st / f"{y}.json"
-            doc = json.loads(path.read_text()) if path.exists() else None
+            had = SF.current(st, y)
+            doc = json.loads(had.read_text()) if had.exists() else None
             gone = []
             for office, cell in ycell.items():
                 if cell.get("status") not in ("loaded", "reconciled", "explained") or not str(cell.get("src", "")).startswith(("openelections", "heda", "medsl")):
@@ -449,9 +456,11 @@ def prune() -> None:
             if gone:
                 print(st, y, "dropped", gone)
                 if doc and doc["offices"]:
-                    path.write_text(json.dumps(doc, separators=(",", ":")) + "\n")
+                    SF.built(st, y).write_text(json.dumps(doc, separators=(",", ":")) + "\n")
                 elif doc:
-                    path.unlink()
+                    # The file would be left with no office. The standard build takes files in, it does not take a
+                    # state-year out (2026-12-23): that needs its tables removed in a build change of its own.
+                    raise SystemExit(f"{st} {y}: every office would be dropped; a state-year cannot be removed through the builders' folder")
     COVERAGE.write_text(json.dumps(cov, separators=(",", ":"), sort_keys=True) + "\n")
 
 

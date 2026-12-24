@@ -5,16 +5,22 @@ For every 2012-2015 statewide or House cell whose source differs from the commit
 the state's 2016 president (VEST, placed by shape): correlation of the two-party margin, mean log error of a
 precinct's share of the vote, and the share of the 2016 vote in precincts that have votes. "<<" = clearly worse.
 
-  python3 scripts/precincts/check_placement.py            # working tree against HEAD
+  python3 scripts/precincts/check_placement.py            # the builders' new files against the site's (accepted) files;
+                                                          # the coverage grid still against HEAD
 """
 import json,numpy as np,subprocess,sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).parent))
+import site_files as SF
 cov=json.load(open('data/precincts/coverage.json'))['states']
 hc=json.loads(subprocess.check_output(['git','show','HEAD:data/precincts/coverage.json']))['states']
 def cur(s,y):
-    try: return json.load(open(f'public/precincts/results/{s}/{y}.json'))['offices']
+    try: return json.load(open(SF.current(s,y)))['offices']   # a builder's new file first, then the site's
     except Exception: return {}
 def head(s,y):
-    r=subprocess.run(['git','show',f'HEAD:public/precincts/results/{s}/{y}.json'],capture_output=True); return json.loads(r.stdout)['offices'] if r.returncode==0 else {}
+    # the site's file, written from the accepted tables (not tracked in git since 2026-12-23)
+    try: return json.load(open(SF.SITE/s/f'{y}.json'))['offices']
+    except Exception: return {}
 def m(a): a=np.array(a,float); t=a[:,0]+a[:,1]; return np.where(t>0,(a[:,0]-a[:,1])/np.where(t>0,t,1),np.nan),a.sum(1)
 def score(a,ref):
     x,w=m(a); y,rw=m(ref); k=~np.isnan(x)&~np.isnan(y)&(w>0)&(rw>0); W=rw[k];X,Y=x[k],y[k]

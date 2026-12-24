@@ -72,6 +72,20 @@ export function candidateAddress(slug: string): string {
   return addressTable().bySlug[slug] ?? slug;
 }
 
+let standardOnly: [name: string, id: string, abbr: string, party: string, where: string, year: number][] | null = null;
+/** People whose page is built from the standard alone (no federal, legislative or statewide index holds them):
+ *  name, address, state, party, latest race, its year. Written by scripts/buildCandidatePages.ts. */
+export function standardOnlyPeople(): [name: string, id: string, abbr: string, party: string, where: string, year: number][] {
+  if (!standardOnly) {
+    try {
+      standardOnly = JSON.parse(gunzipSync(fs.readFileSync(join(DIR, "standard-only.json.gz"))).toString("utf8")) as NonNullable<typeof standardOnly>;
+    } catch {
+      standardOnly = [];
+    }
+  }
+  return standardOnly;
+}
+
 function bySlug(slug: string): CandidatePagePayload | null {
   const m = /-([a-z]{2})$/.exec(slug);
   if (m) {

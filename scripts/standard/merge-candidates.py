@@ -39,6 +39,12 @@ def merge(gone, kept, why, names, aliases, rulings, today):
             r = [r[0], r[1], kept, "source spelling", r[4] or f"merged from {gone} {today}"]
         out.append(r)
     names[:] = out
+    # A name the two shared is the kept person's alone now: the marks that kept them apart go, unless a third
+    # person in the state still shares it.
+    for r in names[1:]:
+        if r[2] == kept and "shared" in r[3] and not any(o[0] == r[0] and o[1] == r[1] and o[2] != kept for o in names[1:]):
+            still = r[3].startswith("standard name") and any(o[0] == r[0] and o[2] != kept and o[3].startswith("standard name") for o in names[1:])
+            r[3] = r[3].replace(", shared spelling", "") if still else r[3].replace(", shared spelling", "").replace(", shared name", "")
     for a in aliases[1:]:
         if a[1] == gone:
             a[1] = kept
@@ -52,4 +58,21 @@ if __name__ == "__main__":
     names, aliases, rulings = load("candidate_names.csv"), load("candidate_aliases.csv"), load("candidate_rulings.csv")
     merge(gone, kept, why, names, aliases, rulings, datetime.date.today().isoformat())
     save("candidate_names.csv", names); save("candidate_aliases.csv", aliases); save("candidate_rulings.csv", rulings)
+    # The other hand files follow: ids in candidate_in_race.csv and party_assignments.csv, and in corrections.csv
+    # the name of the person who went, in their state's races.
+    gone_name, state, kept_name = rulings[-1][1], rulings[-1][0], rulings[-1][2]
+    for name, col in (("candidate_in_race.csv", 2), ("party_assignments.csv", 1)):
+        rows = load(name)
+        if any(r[col] == gone for r in rows[1:]):
+            for r in rows[1:]:
+                if r[col] == gone:
+                    r[col] = kept
+            save(name, rows)
+    rows = load("corrections.csv")
+    ccol, rcol = rows[0].index("candidate"), rows[0].index("race_id")
+    hit = [r for r in rows[1:] if r[ccol] == gone_name and f"-{state}-" in r[rcol]]
+    if hit and gone_name != kept_name:
+        for r in hit:
+            r[ccol] = kept_name
+        save("corrections.csv", rows)
     print(f"{gone} -> {kept}")

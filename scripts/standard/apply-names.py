@@ -2,6 +2,7 @@
 
     python3 scripts/standard/apply-names.py            list what would change
     python3 scripts/standard/apply-names.py --write    rewrite the files
+    python3 scripts/standard/apply-names.py --write --only data/stateLegDistricts.ts    one module list (its builder runs this itself)
 
 The lists below name people in the spelling their own source used (Ballotpedia, Open States, a
 party's candidate page). Each such spelling that the standard knows for that state
@@ -148,6 +149,14 @@ def main():
     write = "--write" in sys.argv
     std = lookup()
     total = 0
+    # --only <file>: one module file, as its builder calls it right after writing the file.
+    if "--only" in sys.argv:
+        rel = sys.argv[sys.argv.index("--only") + 1]
+        if rel not in MODULES:
+            sys.exit(f"{rel} is not one of the module lists: {', '.join(MODULES)}")
+        ch = module(os.path.join(ROOT, rel), std, write)
+        print(f"{rel}: {len(ch)} names put on the standard's" if write else f"{rel}: {len(ch)} names would change")
+        return
     for rel in MODULES:
         ch = module(os.path.join(ROOT, rel), std, write)
         total += len(ch)

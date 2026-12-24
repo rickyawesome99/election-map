@@ -7,11 +7,13 @@
  *
  * Usage: node scripts/build-state-leg-outgoing-2026.mjs
  */
+import { standardNames } from "./standard/names.mjs";
 import { readFileSync, writeFileSync, readdirSync, existsSync } from "fs";
 
 const SRC_DIR = "data-entry/state-leg-outgoing-2026";
 const OUT_FILE = "data/stateLegOutgoing2026.ts";
 
+const std = standardNames();
 const rosterSrc = readFileSync("data/stateLegDistricts.ts", "utf8");
 const rosterBody = rosterSrc.slice(rosterSrc.indexOf("{", rosterSrc.indexOf("export const stateLegDistricts")));
 const roster = JSON.parse(rosterBody.slice(0, rosterBody.lastIndexOf("}") + 1));
@@ -36,10 +38,11 @@ for (const file of files) {
     for (const [key, entries] of Object.entries(block)) {
       const district = roster[abbr]?.[chamber]?.find((d) => d.number === key);
       out[chamber][key] = entries.map((e) => {
-        const entry = { name: e.name, party: e.party, category: e.category, reason: e.reason };
+        // The standard's name first: the roster below is on the standard's names too.
+        const entry = { name: std.name(abbr, e.name), party: e.party, category: e.category, reason: e.reason };
         if (e.post) entry.post = e.post;
         if (entry.party === "?") {
-          const inc = (district?.incumbents ?? []).find((i) => loose(i.name) === loose(e.name));
+          const inc = (district?.incumbents ?? []).find((i) => loose(i.name) === loose(entry.name));
           if (inc) { entry.party = inc.party === "I" ? "O" : inc.party; filled += 1; } else { entry.party = "O"; unknown += 1; }
         }
         people += 1;

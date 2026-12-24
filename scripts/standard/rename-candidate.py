@@ -59,7 +59,9 @@ def main(jobs):
             # A person whose old id carried the state keeps carrying it.
             if cid.endswith(f"-{state.lower()}") or f"-{state.lower()}-" in cid[-6:]:
                 cands = cands[1:]
-            new_id = next(c for c in cands if c not in taken)
+            # An earlier address of this same person is theirs to take back (a person joined to another returns to the first name).
+            own = {a[0] for a in aliases[1:] if a[1] == cid}
+            new_id = next(c for c in cands if c not in taken or c in own)
             taken.add(new_id); taken.add(cid)
         out = [names[0]]
         for r in names[1:]:

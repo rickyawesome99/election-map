@@ -1,8 +1,11 @@
 """Phase 4, first part: the converted precinct layer.
 
-Reads the 414 precinct result files the site holds (public/precincts/results/{ST}/{year}.json, votes of
-every year on the base precinct lines) and the precinct lists (public/precincts/index/{ST}.json), and
-writes them as named rows:
+Takes the precinct result files (votes of every year on the base precinct lines, one file per state and
+year) and the precinct lists (public/precincts/index/{ST}.json), and writes them as named rows. A file is
+a precinct builder's new output where there is one (data-entry/precincts/built/{ST}/{year}.json, see
+scripts/precincts/site_files.py), and otherwise the file the accepted tables give (`rebuild`): the build
+no longer reads public/precincts/results/, which is written from the tables (step 1.4, 2026-12-23).
+Each file is first matched to the certified totals (precinct_match.py). The rows:
 
   places/precincts/{ST}.parquet            precinct_id, county_id, name
   places/precinct_years/{year}/{ST}.parquet precinct_id, office, district   (the district as the file writes it)
@@ -193,9 +196,38 @@ def _concat(parts, extra=()):
     return pa.table(cols)
 
 
-def converted(root, stage, R):
-    """Writes the Parquet files into the staging folder. Returns (file rows, counts, problems, lists)."""
+def built_dir(root):
+    """Where the precinct builders leave a new file for the build to take in (scripts/precincts/site_files.py)."""
+    return os.environ.get("PRECINCT_BUILT_DIR") or os.path.join(root, "data-entry", "precincts", "built")
+
+
+def state_docs(root, std, st, accepted):
+    """The state's precinct files the build takes in, {year: file}, and the years that come from a builder.
+    accepted: the rows of the accepted precinct_converted/files.csv for this state, by year."""
     import glob
+    docs, new = {}, []
+    for year, rows in accepted.items():
+        docs[int(year)] = rebuild(std, st, year, rows)
+    for path in sorted(glob.glob(os.path.join(built_dir(root), st, "*.json"))):
+        d = json.load(open(path, encoding="utf-8"))
+        docs[int(d["year"])] = d
+        new.append(int(d["year"]))
+    return docs, new
+
+
+def converted(root, stage, R, std=None, yardstick=None):
+    """Writes the Parquet files into the staging folder. Returns (file rows, counts, problems, lists).
+    yardstick: precinct_match.Yardstick; with it every file is matched to the certified totals first."""
+    import glob
+    import precinct_match as M
+    std = std or os.path.join(root, "data", "standard")
+    accepted = collections.defaultdict(lambda: collections.defaultdict(list))
+    files_csv = os.path.join(std, "precinct_converted", "files.csv")
+    if os.path.exists(files_csv):
+        import csv
+        for r in csv.DictReader(open(files_csv, encoding="utf-8")):
+            accepted[r["state"]][r["year"]].append(r)
+    match_log, matched, coverage, taken, diffs, n_figs = [], [], [], [], [], 0
     index = RaceIndex(R)
     files, problems = [], []
     unknown = collections.Counter()      # race ids with votes and no race on the list
@@ -228,9 +260,16 @@ def converted(root, stage, R):
             "name": pa.array([str(x) for x in ix["names"]], pa.string()),
         }))
         counts["precincts"] += n
-        for path in sorted(glob.glob(os.path.join(root, "public", "precincts", "results", st, "*.json"))):
-            d = json.load(open(path, encoding="utf-8"))
-            year = d["year"]
+        docs, new = state_docs(root, std, st, accepted.get(st, {}))
+        taken += [[st, y] for y in new]
+        groups = M.by_county(ix)
+        first_file = len(files)
+        for year in sorted(docs, key=str):
+            d = docs[year]
+            if yardstick is not None and d["n"] == n:
+                changed = M.match(st, year, d, groups, docs, yardstick, match_log)
+                matched += [f"{st} {year} {o}: {', '.join(f'{k} {c}' for k, c in sorted(kinds.items()))}; now {after[0]:,}/{after[1]:,} (certified {tot[0]:,}/{tot[1]:,})" for o, (kinds, after, tot) in changed.items()]
+                coverage += M.coverage_updates(st, year, d, changed)
             if d["n"] != n or d["first_pid"] != ix["first"] or d["st"] != st:
                 problems.append(f"{st} {year}: the file's precinct count or first id is not the list's")
                 continue
@@ -327,7 +366,16 @@ def converted(root, stage, R):
                     "district": pa.array(np.concatenate(dist_rows["district"]).astype(str), pa.string()).dictionary_encode(),
                 }))
             counts["files"] += 1
-    return files, counts, problems, {"unknown": unknown, "piece_gap": piece_gap, "junk_districts": junk_districts, "sums": sums, "odd_estimates": odd_estimates, "codes": code_lines}
+        # every file of the state is rebuilt from the staged tables and compared, value for value
+        by = collections.defaultdict(list)
+        for f in files[first_file:]:
+            by[f[0]].append({k: str(v) for k, v in zip(FILE_COLS, f)})
+        for year, rows in by.items():
+            d = docs[year]
+            n_figs += d["n"] * len(d["offices"])
+            diffs += compare(d, rebuild(stage, st, str(year), rows))
+    return files, counts, problems, {"match_log": match_log, "matched": matched, "coverage": coverage, "taken": taken, "diffs": diffs, "figures": n_figs,
+                                     "unknown": unknown, "piece_gap": piece_gap, "junk_districts": junk_districts, "sums": sums, "odd_estimates": odd_estimates, "codes": code_lines}
 
 
 def rebuild(std, st, year, file_rows):
@@ -415,10 +463,30 @@ def rebuild(std, st, year, file_rows):
     return out
 
 
+def compare(d, mine):
+    """Differences between a precinct result file and the file rebuilt from the tables, value for value."""
+    st, year = d["st"], str(d["year"])
+    want = dict(d)
+    for k in ("districts", "split"):  # the district of a precinct or piece is text in the tables, whatever the file wrote
+        if k == "districts":
+            want[k] = {c: [str(x) for x in v] for c, v in d[k].items()}
+        elif k in d:
+            want[k] = {c: [[r[0], str(r[1]), r[2], r[3], r[4]] for r in v] for c, v in d[k].items()}
+    diffs = []
+    for k in sorted(set(want) | set(mine)):
+        if want.get(k) != mine.get(k):
+            if isinstance(want.get(k), dict) and isinstance(mine.get(k), dict):
+                diffs += [f"{st} {year} {k} {c}: differs" for c in sorted(set(want[k]) | set(mine[k])) if want[k].get(c) != mine[k].get(c)]
+            else:
+                diffs.append(f"{st} {year} {k}: differs")
+    return diffs
+
+
 def roundtrip(root, std, file_rows):
-    """Rebuilds every precinct result file from the tables and compares it with the file, value for value:
-    the three sums of every precinct and office, the estimate marks, the district lists, the split pieces,
-    and what the file says about itself. Returns (files compared, precinct-office figures compared, differences)."""
+    """Rebuilds every precinct result file from the tables and compares it with the file the site holds
+    (public/precincts/results/, written from the same tables), value for value: the three sums of every
+    precinct and office, the estimate marks, the district lists, the split pieces, and what the file says
+    about itself. Returns (files compared, precinct-office figures compared, differences)."""
     import glob
     by = collections.defaultdict(list)
     for r in file_rows:
@@ -432,18 +500,6 @@ def roundtrip(root, std, file_rows):
         if (st, year) not in by:
             diffs.append(f"{st} {year}: no tables")
             continue
-        mine = rebuild(std, st, year, by.pop((st, year)))
-        want = dict(d)
-        for k in ("districts", "split"):  # the district of a precinct or piece is text in the tables, whatever the file wrote
-            if k == "districts":
-                want[k] = {c: [str(x) for x in v] for c, v in d[k].items()}
-            elif k in d:
-                want[k] = {c: [[r[0], str(r[1]), r[2], r[3], r[4]] for r in v] for c, v in d[k].items()}
-        for k in sorted(set(want) | set(mine)):
-            if want.get(k) != mine.get(k):
-                if isinstance(want.get(k), dict) and isinstance(mine.get(k), dict):
-                    diffs += [f"{st} {year} {k} {c}: differs" for c in sorted(set(want[k]) | set(mine[k])) if want[k].get(c) != mine[k].get(c)]
-                else:
-                    diffs.append(f"{st} {year} {k}: differs")
+        diffs += compare(d, rebuild(std, st, year, by.pop((st, year))))
     diffs += [f"{st} {year}: tables and no file" for st, year in sorted(by)]
     return n_files, n_figs, diffs

@@ -36,13 +36,13 @@ import pandas as pd
 from shapely import make_valid
 
 sys.path.insert(0, str(Path(__file__).parent))
+import site_files as SF  # noqa: E402
 import build_results_2024 as B  # noqa: E402
 import build_results_vest as V  # noqa: E402
 from coverage import update_cells  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[2]
 RAW = ROOT / "data-entry" / "precincts" / "raw" / "swdb"
-OUT = ROOT / "public" / "precincts" / "results"
 ST = "CA"
 OFFICE = {"PRS": ("PRES", None), "USS": ("USS", None), "GOV": ("GOV", None), "CNG": ("USH", "CDDIST"), "SEN": ("SLDU", "SDDIST"), "ASS": ("SLDL", "ADDIST")}
 # Known gaps in the source, shown on /audit/precincts.
@@ -98,6 +98,9 @@ def build(year: int, truth: dict) -> str:
         return "CA: no blocks"
     rows, cols_idx, w, split, first, n = xw
     nold = len(old)
+    import crosswalk_log  # the record of how the votes are moved (crosswalk_log.py): read-only, changes no figure
+    xlog = crosswalk_log.Log(ST, year, "build_results_swdb")
+    xlog.lines(rows, cols_idx, w, split, first, n, nold, identity=False, shape_source=f"Statewide Database precinct shapes, {year}")
     oid = dict(zip(old["SRPREC_KEY"], old["oid"]))
     data["oid"] = [oid.get(k, -1) for k in data["SRPREC_KEY"]]
     data["cty"] = data["SRPREC_KEY"].str[:5]
@@ -173,14 +176,19 @@ def build(year: int, truth: dict) -> str:
             districts[office] = lab
         offices[office] = [[int(a), int(b), int(c)] for a, b, c in zip(*parts)]
         est[office] = [int(round(100 * s / a)) if a > 0 else 0 for s, a in zip(splitv, allv)]
+        # Votes per shape as the block split takes them: the file's rows on their shape, and the rows with no
+        # shape already spread over their county and district's shapes (their votes are in the record's notes).
+        xlog.begin(office)
+        xlog.shape_votes([arr[0], arr[1], arr[2]], {"all": cols})
+        xlog.save(office, parts, f"swdb-{year}", basis="slot" if office in ("PRES", "USS", "GOV", "USH") else "party",
+                  votes_with_no_shape=float(comp[~has].sum()), blank_counties_filled=[list(k) for k in BLANK_COUNTY if (k[0], k[1]) == (year, office)])
         sums[office] = {"d": int(parts[0].sum()), "r": int(parts[1].sum()), "o": int(parts[2].sum()), "precincts_with_votes": int(((parts[0] + parts[1] + parts[2]) > 0).sum()),
                         "src": f"swdb-{year}", "basis": "slot" if office in ("PRES", "USS", "GOV", "USH") else "party", "matched": round(float(comp[has].sum() / max(1.0, comp.sum())), 4),
                         "est": round(float(splitv.sum() / allv.sum()), 4) if allv.sum() else 0.0}
         notes.append(f"{office} est {sums[office]['est']:.0%}")
 
-    path = OUT / ST / f"{year}.json"
-    (OUT / ST).mkdir(parents=True, exist_ok=True)
-    doc = json.loads(path.read_text()) if path.exists() else {"year": year, "st": ST, "n": n, "first_pid": first, "offices": {}, "districts": {}, "basis": {}, "est": {}, "src": []}
+    path, had = SF.built(ST, year), SF.current(ST, year)
+    doc = json.loads(had.read_text()) if had.exists() else {"year": year, "st": ST, "n": n, "first_pid": first, "offices": {}, "districts": {}, "basis": {}, "est": {}, "src": []}
     doc["offices"].update(offices)
     doc.setdefault("districts", {}).update(districts)
     doc.setdefault("est", {}).update(est)

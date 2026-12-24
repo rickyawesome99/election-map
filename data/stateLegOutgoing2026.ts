@@ -2754,7 +2754,7 @@ export const stateLegOutgoing2026: Record<string, Partial<Record<Chamber, Record
    ],
    "5th Essex": [
     {
-     "name": "Ann Ferrante",
+     "name": "Annmargaret Ferrante",
      "party": "D",
      "category": "resigned",
      "reason": "died January 19, 2026. A special election was held on March 31, 2026"
@@ -2797,7 +2797,7 @@ export const stateLegOutgoing2026: Record<string, Partial<Record<Chamber, Record
    "Second Middlesex": [
     {
      "name": "Pat Jehlen",
-     "party": "O",
+     "party": "D",
      "category": "retiring",
      "reason": "retiring"
     }

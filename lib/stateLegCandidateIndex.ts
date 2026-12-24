@@ -8,14 +8,16 @@ import { stateLegHistoricalMaps } from "@/data/stateLegHistoricalMaps";
 import { stateLegDistricts, UNICAMERAL_STATES, type Chamber, type StateLegDistrict } from "@/data/stateLegDistricts";
 import { stateLegCandidates2026 } from "@/data/stateLegCandidates2026";
 import { stateLegOutgoing2026 } from "@/data/stateLegOutgoing2026";
-import { candidateSlug } from "./candidateSlug";
-import { districtPath, resultMargin, shortDistrictName } from "./stateLegAtlas";
+import { NOT_A_PERSON, candidateSlug } from "./candidateSlug";
+import { chamberPath, districtPath, personKey, resultMargin, shortDistrictName } from "./stateLegAtlas";
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import { STATE_LEG_DISPLAY_NAME, STATE_LEG_IDENTITY_MERGE, STATE_LEG_IDENTITY_SPLIT } from "@/data/stateLegCandidateIdentityOverrides";
-import { indexByNormalizedKey, lookupByDistrictCode, normalizeDistrictKey } from "./stateLegDistrictKey";
+import { indexByNormalizedKey, isUnassignedResultKey, lookupByDistrictCode, normalizeDistrictKey } from "./stateLegDistrictKey";
 import { nameConflict, parseName, type ParsedName } from "./stateLegCandidateIdentity";
-import { candidateIdFor, candidateSpellings, standardNameOfId } from "@/lib/standard/names";
+import { candidateIdFor, candidateSpellings, sharedCandidateName, standardNameOfId } from "@/lib/standard/names";
+import { candidateIdInSeat2026 } from "@/lib/stateLegResults2026";
+import { standardTotals } from "@/lib/standard/tables";
 
 /**
  * One page per person who stood in a state legislative general election 2012–2026 (or sits in a
@@ -103,10 +105,9 @@ export type StateLegCandidatePage = {
   spellings: string[];
 };
 
-const NON_CANDIDATE = /write.?in|scatter|blank|void|under.?vote|over.?vote|none of|^no candidate|^uncommitted|^total$/i;
 
 export function isRealCandidateName(name: string | undefined): name is string {
-  return !!name && name.trim().length >= 3 && !NON_CANDIDATE.test(name.trim());
+  return !!name && name.trim().length >= 3 && !NOT_A_PERSON.test(name.trim());
 }
 
 /** The slug a state legislative candidate's page lives at: the name plus the state. */
@@ -157,6 +158,26 @@ function eraLabelFor(abbr: string, chamber: Chamber, year: number): { era: strin
 }
 
 /** "OH:adam-c-miller" → "adam-c-miller-oh" */
+const COUNTY_WORDS = ["barnstable", "bennington", "berkshire", "bristol", "caledonia", "chittenden", "essex", "franklin", "hampden", "hampshire", "middlesex", "norfolk", "orleans", "plymouth", "rutland", "suffolk", "washington", "windham", "windsor", "worcester"];
+/** A district no longer on the map, as a name: the results files run the counties of some together
+ *  ("berkshirehampshirefranklinhampden" → "Berkshire, Hampshire, Franklin & Hampden"; "plymouthbristol-1" → "1st Plymouth & Bristol"; Vermont's "Rutlandwindsor-1" → "Rutland-Windsor-1"). */
+export function retiredDistrictName(key: string, abbr = ""): string {
+  const m = /^([A-Za-z]+?)(?:-(\d))?$/.exec(key);
+  if (!m) return key;
+  const parts: string[] = [];
+  let rest = m[1].toLowerCase();
+  while (rest) {
+    const w = COUNTY_WORDS.find((c) => rest.startsWith(c));
+    if (!w) return key;
+    parts.push(w[0].toUpperCase() + w.slice(1));
+    rest = rest.slice(w.length);
+  }
+  // Vermont writes "Rutland-Windsor-1"; Massachusetts "1st Plymouth & Bristol".
+  if (parts.length < 2 || abbr === "VT") return [...parts, ...(m[2] ? [m[2]] : [])].join("-");
+  const joined = `${parts.slice(0, -1).join(", ")} & ${parts[parts.length - 1]}`;
+  return m[2] ? `${["", "1st", "2nd", "3rd"][Number(m[2])] ?? `${m[2]}th`} ${joined}` : joined;
+}
+
 function keyToSlug(key: string): string {
   return `${key.slice(3)}-${key.slice(0, 2).toLowerCase()}`;
 }
@@ -341,6 +362,23 @@ function mergeSpellings(people: Map<string, Person>): Map<string, string> {
   return canonicalOf;
 }
 
+let _everRan: Map<string, Set<string>> | null = null;
+/** `${abbr}|${chamber}|${district}|${first initial and surname}` → the people on the standard's list with a race
+ *  for that seat in any year and of any kind (a member seated at a special has no general election row). */
+function everRanInSeat(): Map<string, Set<string>> {
+  if (_everRan) return _everRan;
+  _everRan = new Map();
+  for (let year = CANDIDATE_INDEX_FIRST_YEAR; year <= electionYear; year++) {
+    for (const t of standardTotals(year)) {
+      const m = /^\d{4}-([A-Z]{2})-state_(house|senate)-(.+?)(?:-post\w+)?(?:-special)?$/.exec(t.race_id);
+      if (!m || !t.candidate_id) continue;
+      const k = `${m[1]}|${m[2]}|${normalizeDistrictKey(m[3])}|${personKey(t.candidate)}`;
+      _everRan.set(k, (_everRan.get(k) ?? new Set()).add(t.candidate_id));
+    }
+  }
+  return _everRan;
+}
+
 function buildIndex() {
   const people = new Map<string, Person>(); // `${abbr}:${slug}` → person
   const bySlug = new Map<string, string>();  // every slug (any spelling) → canonical person key
@@ -357,7 +395,19 @@ function buildIndex() {
       if (known) key = known;
       else {
         key = `${abbr}:${candidateSlug(standardNameOfId(id) ?? name)}`;
-        if (people.has(key) && people.get(key)!.id !== id) key = `${abbr}:${id}`;
+        // The address this key's page is built under (name + state) is the id of someone else on the list.
+        if (keyToSlug(key) !== id && standardNameOfId(keyToSlug(key))) key = `${abbr}:${id}`;
+        const held = people.get(key);
+        if (held && held.id !== id) {
+          if (`${abbr}:${id}` !== key && id !== keyToSlug(key)) key = `${abbr}:${id}`;
+          else if (held.id) {
+            // The id is the bare name itself ("brian-johnson") or the name with the state ("chris-turner-la"), the
+            // address this key's page is built under, and the other person of that name was met first: the name's
+            // key is this person's, and the other moves to their own id.
+            const moved = `${abbr}:${held.id}`;
+            people.delete(key); people.set(moved, held); keyOfId.set(`${abbr}|${held.id}`, moved);
+          } else key = `${abbr}:${id}-listed`;
+        }
         keyOfId.set(`${abbr}|${id}`, key);
       }
     } else if (people.get(key)?.id) key = `${abbr}:${candidateSlug(name)}-unlisted`;
@@ -365,6 +415,20 @@ function buildIndex() {
     if (!p) { p = { abbr, id, spellings: new Map(), races: [], seats: new Set(), eraSeats: new Set(), years: new Set(), parties: new Set() }; people.set(key, p); }
     p.spellings.set(name, (p.spellings.get(name) ?? 0) + 1);
     return p;
+  };
+  // The hand-kept lists (the 2026 field, members leaving, sitting members) give a name and a seat. Where two
+  // people in the state share the name, the person is the one of them with a race in that seat.
+  const ranInSeat = new Map<string, Set<string>>(); // `${abbr}|${chamber}|${district}|${first initial and surname}` → ids
+  const sawInSeat = (abbr: string, chamber: Chamber, key: string, name: string, id?: string) => {
+    if (!id) return;
+    const k = `${abbr}|${chamber}|${normalizeDistrictKey(key)}|${personKey(name)}`;
+    ranInSeat.set(k, (ranInSeat.get(k) ?? new Set()).add(id));
+  };
+  const idOnList = (abbr: string, chamber: Chamber, key: string, name: string): string | undefined => {
+    if (!sharedCandidateName(name, abbr)) return undefined;
+    const k = `${abbr}|${chamber}|${normalizeDistrictKey(key)}|${personKey(name)}`;
+    const ids = ranInSeat.get(k) ?? everRanInSeat().get(k); // the second: every race of the standard, specials included
+    return ids?.size === 1 ? [...ids][0] : undefined;
   };
 
   for (const state of statesData) {
@@ -391,24 +455,35 @@ function buildIndex() {
         if (year < CANDIDATE_INDEX_FIRST_YEAR) continue;
         const { era, label: eraLabel } = eraLabelFor(abbr, chamber, year);
         const index = indexByNormalizedKey(block.districts);
-        for (const d of roster) {
-          const r = lookupByDistrictCode(index, abbr, chamber, d.number);
+        // A district of that year no longer on the map ("Plymouth & Norfolk", North Dakota's undivided 4th) has no
+        // roster entry: its races belong on its candidates' pages all the same.
+        const onRoster = new Set<unknown>();
+        for (const d of roster) { const r = lookupByDistrictCode(index, abbr, chamber, d.number); if (r) onRoster.add(r); }
+        const retired = Object.entries(block.districts).filter(([k, r]) => !onRoster.has(r) && !isUnassignedResultKey(k)).map(([k]) => k);
+        for (const d of [...roster, ...retired]) {
+          const gone = typeof d === "string";
+          const dKey = gone ? d : d.number;
+          const r = gone ? block.districts[d] : lookupByDistrictCode(index, abbr, chamber, d.number);
           if (!r?.candidates?.length) continue;
+          const base = gone
+            ? { ...raceBase(undefined, d), districtShort: retiredDistrictName(d, abbr), districtLabel: /^\d+[A-Za-z]?$/.test(d) ? `District ${d}` : retiredDistrictName(d, abbr), href: chamberPath(state.id, chamber) }
+            : raceBase(d, d.number);
           const anyWinner = r.candidates.some((c) => c.winner);
           const real = r.candidates.filter((c) => isRealCandidateName(c.name));
           const margin = resultMargin(r);
           for (const c of real) {
             const person = getPerson(abbr, c.name, c.id);
-            person.seats.add(`${chamber}:${d.number}`);
-            person.eraSeats.add(`${chamber}|${era}|${normalizeDistrictKey(d.number)}`);
+            sawInSeat(abbr, chamber, dKey, c.name, person.id);
+            person.seats.add(`${chamber}:${dKey}`);
+            person.eraSeats.add(`${chamber}|${era}|${normalizeDistrictKey(dKey)}`);
             person.years.add(year);
             if (c.party) person.parties.add(c.party);
             person.races.push({
-              ...raceBase(d, d.number), year, era, eraLabel,
+              ...base, year, era, eraLabel,
               party: c.party, votes: c.votes, share: c.votes != null && r.totalVotes ? (c.votes / r.totalVotes) * 100 : null,
               demVotes: r.demVotes, repVotes: r.repVotes, totalVotes: r.totalVotes, margin,
               noCount: !!r.noCount, uncontested: !!r.uncontested, incumbent: !!c.incumbent,
-              winner: anyWinner ? !!c.winner : null, post: c.post, seats: d.seats,
+              winner: anyWinner ? !!c.winner : null, post: c.post, seats: gone ? undefined : d.seats,
               others: real.filter((o) => o !== c).map((o) => ({ name: o.name, party: o.party, votes: o.votes, winner: anyWinner ? !!o.winner : null, incumbent: !!o.incumbent, slug: stateLegCandidateSlug(o.name, abbr) })),
               isCurrent: false,
             });
@@ -423,7 +498,9 @@ function buildIndex() {
           const d = rosterByKey.get(key);
           const real = entry.candidates.filter((c) => isRealCandidateName(c.name));
           for (const c of real) {
-            const person = getPerson(abbr, c.name);
+            // The person is the one the seat's own 2026 race names (lib/stateLegResults2026.ts), where it was held.
+            const person = getPerson(abbr, c.name, candidateIdInSeat2026(abbr, chamber, key, c.name) ?? idOnList(abbr, chamber, key, c.name));
+            sawInSeat(abbr, chamber, key, c.name, person.id);
             person.seats.add(`${chamber}:${key}`);
             person.eraSeats.add(`${chamber}|current|${normalizeDistrictKey(key)}`);
             person.years.add(electionYear);
@@ -444,7 +521,7 @@ function buildIndex() {
       for (const [key, entries] of Object.entries(stateLegOutgoing2026[abbr]?.[chamber] ?? {})) {
         for (const o of entries) {
           if (!isRealCandidateName(o.name)) continue;
-          const person = getPerson(abbr, o.name);
+          const person = getPerson(abbr, o.name, idOnList(abbr, chamber, key, o.name));
           person.seats.add(`${chamber}:${key}`);
           person.eraSeats.add(`${chamber}|current|${normalizeDistrictKey(key)}`);
           if (o.party) person.parties.add(o.party);
@@ -456,7 +533,7 @@ function buildIndex() {
       for (const d of roster) {
         for (const inc of d.incumbents ?? []) {
           if (!isRealCandidateName(inc.name)) continue;
-          const person = getPerson(abbr, inc.name);
+          const person = getPerson(abbr, inc.name, idOnList(abbr, chamber, d.number, inc.name));
           person.seats.add(`${chamber}:${d.number}`);
           person.eraSeats.add(`${chamber}|current|${normalizeDistrictKey(d.number)}`);
           if (inc.party) person.parties.add(inc.party);

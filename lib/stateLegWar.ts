@@ -1,4 +1,5 @@
 import "server-only";
+import { sharedCandidateName } from "@/lib/standard/names";
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import { stateLegResults } from "@/lib/stateLegResults";
@@ -534,7 +535,8 @@ function crossLinks() {
   for (const [key, list] of fedByKey) {
     const { state, party, candidate } = list[0];
     const page = findStateLegCandidate(candidate, statesData.find((x) => x.abbr === state)?.name ?? state);
-    if (!page || CROSS_DIFFERENT_PEOPLE.has(page.slug)) continue;
+    // A name two people on the standard's list share in the state is not joined by name: the federal table has no id to tell them apart.
+    if (!page || CROSS_DIFFERENT_PEOPLE.has(page.slug) || sharedCandidateName(candidate, state)) continue;
     const mine = (bySlug.get(page.slug) ?? []).filter((r) => r.party === party);
     if (mine.length === 0) continue;
     const person = [...mine].sort((a, b) => b.year - a.year)[0].person;

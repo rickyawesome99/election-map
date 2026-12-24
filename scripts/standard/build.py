@@ -32,6 +32,7 @@ ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 STD = os.path.join(ROOT, "data", "standard")
 EDITS = os.path.join(ROOT, "data", "edits")
 WORK = os.path.join(ROOT, ".standard-work")
+PRECINCT_ACCEPT = os.path.join(WORK, "precinct-accept.json")  # written by the precinct step: what accepting the build does outside data/standard/
 STAGE = os.path.join(WORK, "build")
 CUR = os.path.join(WORK, "current")
 
@@ -58,19 +59,26 @@ def write_csv(rel, header, rows):
     return len(rows)
 
 
-SITE_FILES = os.path.join(ROOT, "data-entry", "site_files_2026-12")
+R_SOURCE_TODAY = "site_files_2026-12"  # races.SOURCE_TODAY and county.SOURCE_COUNTY: the stand-in source
 
 
-def site_file(name):
-    """A race file as the site held it in December 2026 (frozen; see the folder's README)."""
-    return json.load(open(os.path.join(SITE_FILES, name), encoding="utf-8"))
+def pop_vote_table():
+    """The national popular-vote table the pages read (data/popVoteData.ts), as rows of year, type and
+    the two parties' votes. It feeds one listed check: the standard's national sums beside it."""
+    text = open(os.path.join(ROOT, "data", "popVoteData.ts"), encoding="utf-8").read()
+    rows = []
+    for m in re.finditer(r"\{\s*year:\s*(\d{4}),\s*type:\s*\"(\w+)\"[^}]*?demVotes:\s*(\d+),\s*repVotes:\s*(\d+)", text):
+        rows.append({"year": int(m.group(1)), "type": m.group(2), "demVotes": int(m.group(3)), "repVotes": int(m.group(4))})
+    if len(rows) != len(re.findall(r"\byear:\s*\d{4},\s*type:", text)):
+        sys.exit("data/popVoteData.ts: a row of the popular-vote table could not be read")
+    return rows
 
 
 def race_files():
     """The working files the race tables are built from: the four past-results files, and the national
-    popular-vote table from the frozen December copy (it feeds one listed check only)."""
+    popular-vote table the pages read (it feeds one listed check only)."""
     import races as R
-    return {**R.federal_files(ROOT), "popVote": site_file("races.json")["popVote"]}
+    return {**R.federal_files(ROOT), "popVote": pop_vote_table()}
 
 
 def leg_files(std=None):
@@ -404,8 +412,8 @@ def step_edits():
     known = {r["source"] for r in sources}
     check("sources are unique and have a known kind", [r["source"] for r in sources if r["kind"] not in SOURCE_KINDS] + [k for k, c in collections.Counter(r["source"] for r in sources).items() if c > 1])
     pref = read_csv(os.path.join(EDITS, "preferred.csv"))
-    check("source-ranking exceptions name a known source and level", [r for r in pref if r["source"] not in known or r["level"] not in LEVELS])
-    check("known-source lines name a source on the list", [r for r in read_csv(os.path.join(EDITS, "row_sources.csv")) if r["source"] not in known or r["level"] != "county"])
+    check("source-ranking exceptions name a known source and level", [r for r in pref if r["source"] not in known or r["level"] not in LEVELS + ["total"]])
+    check("known-source lines name a source on the list", [r for r in read_csv(os.path.join(EDITS, "row_sources.csv")) if r["source"] not in known or r["level"] not in ("county", "total")])
     corr = read_csv(os.path.join(EDITS, "corrections.csv"))
     check("corrections name their evidence, source and old value", [r["id"] for r in corr if not (r["evidence"] and r["source"] and r["old"] != "" and r["why"])])
     check("corrections have unique ids", [k for k, c in collections.Counter(r["id"] for r in corr).items() if c > 1])
@@ -458,7 +466,13 @@ def step_races():
     rsw, tsw, asw, psw, srcsw = M.statewide(ROOT, names, carried, sw_written)
     races, totals, aliases = races + r26 + rsw, totals + t26 + tsw, aliases + a26 + asw
     list_cands, list_counties = [], []
-    rsp, tsp, asp, psp, details, same = M.specials(ROOT, names, seats, races, totals, {a[0]: a[1] for a in asw}, list_cands, list_counties)
+    # Two sources for the same race: the source ranking decides (source_choice.py), and every choice is written down.
+    import source_choice as SC
+    choice = SC.Choice(read_csv(os.path.join(EDITS, "sources.csv")), [p for p in read_csv(os.path.join(EDITS, "preferred.csv")) if p["level"] == "total"])
+    rsp, tsp, asp, psp, details, same = M.specials(ROOT, names, seats, races, totals, {a[0]: a[1] for a in asw}, list_cands, list_counties, choice)
+    write_csv("races/source_choices.csv", SC.CHOICE_COLS, sorted(choice.log))
+    check("every source-ranking exception for race totals is used", choice.unused_exceptions(), stop=False)
+    check("two sources gave different figures for a race and the ranking set one aside", [f"{c[1]} {c[2]}: kept {c[3]}, set aside {c[4]} ({c[5]})" for c in sorted(choice.log) if c[6]], stop=False)
     races, totals, aliases = races + rsp, totals + tsp, aliases + asp
     seat_gaps = [x for x in p26 + psp if "districts list" in x or "no statewide race" in x]
     check("every 2026 and special-election seat is a district on the list", seat_gaps, stop=False)
@@ -504,6 +518,29 @@ def step_races():
     # Corrections (data/edits/corrections.csv), after the source files have been checked against the rows.
     import corrections as K
     races, totals = [list(r) for r in races], [list(t) for t in totals]
+    # The known source of total rows held under the stand-in source (data/edits/row_sources.csv, level total):
+    # later lines win. `places` holds the slots the line covers (D;R;O), empty for all.
+    race_at = {r[0]: r for r in races}
+    by_scope = collections.defaultdict(list)
+    for t in totals:
+        if t[11] == R.SOURCE_TODAY:
+            x = race_at[t[0]]
+            by_scope[(x[4], str(x[1]), x[8], x[3])].append((t, x))
+    unused_lines, named = [], set()
+    for i, a in enumerate(read_csv(os.path.join(EDITS, "row_sources.csv"))):
+        if a["level"] != "total":
+            continue
+        districts, slots, n = set(filter(None, a["districts"].split(";"))), set(filter(None, a["places"].split(";"))), 0
+        for st in a["states"].split():
+            for t, x in by_scope.get((a["office"], a["year"], a["type"], st), []):
+                if (not districts or str(x[5]) in districts) and (not slots or t[7] in slots) and (not a["round"] or t[1] == a["round"]):
+                    t[11] = a["source"]
+                    named.add(id(t))
+                    n += 1
+        if not n:
+            unused_lines.append(f'line {i + 2}: {a["office"]} {a["year"]} {a["states"][:20]} {a["districts"][:30]}')
+    check("every known-source line for race totals names rows on file", unused_lines, stop=False)
+    print(f"race totals: {len(named):,} rows given their known source, {sum(1 for t in totals if t[11] == R.SOURCE_TODAY):,} still under the stand-in source")
     rc, tc = {c: i for i, c in enumerate(R.RACE_COLS)}, {c: i for i, c in enumerate(R.TOTAL_COLS)}
     on_file, applied, aside = K.apply("total", read_csv(os.path.join(EDITS, "corrections.csv")), totals, tc, races, rc)
     check("corrections to race totals are on file or applied", aside, stop=False)
@@ -630,18 +667,23 @@ def step_county():
     # The known source of rows held under the stand-in source (data/edits/row_sources.csv): later lines win.
     race_of = {r["race_id"]: r for r in race_rows}
     by_scope = collections.defaultdict(list)
+    # A House row whose source came from its piece's label (county.PIECE_SOURCE) is still open to a line that
+    # names its district or county: those lines record a later patch of that very piece. A line for whole states does not touch it.
     for r in rows:
-        if r[9] == C.SOURCE_COUNTY:
-            p = r[0].split("-")  # a race with no race line (2008 president) is read from its id
+        p = r[0].split("-")  # a race with no race line (2008 president) is read from its id
+        labelled = r[9] != C.SOURCE_COUNTY
+        if not labelled or (p[2] == "house" and p[0] != "2026"):
             x = race_of.get(r[0]) or {"office": p[2], "year": p[0], "type": "regular", "state": p[1], "district": p[3] if len(p) > 3 else ""}
-            by_scope[(x["office"], x["year"], x["type"], x["state"])].append((r, x))
+            by_scope[(x["office"], x["year"], x["type"], x["state"])].append((r, x, labelled))
     unused, relabelled = [], set()
     for i, a in enumerate(read_csv(os.path.join(EDITS, "row_sources.csv"))):
         if a["level"] != "county":
             continue
         districts, places, n = set(filter(None, a["districts"].split(";"))), set(filter(None, a["places"].split(";"))), 0
         for st in a["states"].split():
-            for r, x in by_scope.get((a["office"], a["year"], a["type"], st), []):
+            for r, x, labelled in by_scope.get((a["office"], a["year"], a["type"], st), []):
+                if labelled and not (districts or places):
+                    continue
                 if (not districts or x["district"] in districts) and (not places or r[2] in places) and (not a["round"] or r[1] == a["round"]):
                     r[9] = a["source"]
                     relabelled.add(id(r))
@@ -685,9 +727,13 @@ def step_county():
 
 
 def step_precinct():
-    """Precinct results (phase 4, first part): the converted layer, from the site's precinct result files."""
+    """Precinct results (phase 4, first part): the converted layer, from the precinct result files: a builder's
+    new file where there is one, else the file the accepted tables give. Each is matched to the certified totals."""
     import county as C
     import precinct as P
+    import precinct_match as PM
+    if os.path.exists(PRECINCT_ACCEPT):
+        os.remove(PRECINCT_ACCEPT)
     if os.environ.get("STANDARD_SKIP_PRECINCT"):
         print("precinct: skipped (STANDARD_SKIP_PRECINCT); the accepted precinct files stay as they are")
         return {}
@@ -697,10 +743,30 @@ def step_precinct():
             race_rows += read_csv(os.path.join(STAGE, "races", f))
             total_rows += read_csv(os.path.join(STAGE, "totals", f))
     RR = C.Races(race_rows, total_rows)
-    files, counts, problems, lists = P.converted(ROOT, STAGE, RR)
+
+    def county_table(year):
+        """{(race id, round): {county: [D, R]}} of the staged county rows of president, Senate and governor."""
+        import pyarrow.parquet as pq
+        path = os.path.join(STAGE, "county", f"{year}.parquet")
+        out = collections.defaultdict(dict)
+        if os.path.exists(path):
+            t = pq.read_table(path, columns=["race_id", "round", "place_id", "slot", "votes"]).to_pydict()
+            for rid, rnd, place, slot, votes in zip(t["race_id"], t["round"], t["place_id"], t["slot"], t["votes"]):
+                if slot in "DR" and rid.split("-")[2] in ("president", "senate", "governor"):
+                    cell = out[(rid, rnd)].setdefault(place, [0, 0])
+                    cell["DR".index(slot)] += votes
+        return out
+
+    files, counts, problems, lists = P.converted(ROOT, STAGE, RR, STD, PM.Yardstick(RR, county_table))
     check("every precinct result file sits on its state's precinct list", problems)
-    n_files, n_figs, diffs = P.roundtrip(ROOT, STAGE, [dict(zip(P.FILE_COLS, f)) for f in files])
+    n_files, n_figs, diffs = counts["files"], lists["figures"], lists["diffs"]
     check(f"every precinct result file is rebuilt from the tables, whole ({n_files} files, {n_figs:,} precinct figures, estimate marks, district lists, split pieces, sources and notes)", diffs)
+    if lists["taken"]:
+        print("precinct: taken from the builders' folder: " + ", ".join(f"{st} {y}" for st, y in lists["taken"]))
+    check("statewide offices matched to the certified county figures in this build", lists["matched"], stop=False)
+    check("statewide offices the match to certified figures left alone, with the reason", [m for m in lists["match_log"] if "→" not in m and not m.startswith("    ")], stop=False)
+    os.makedirs(WORK, exist_ok=True)
+    json.dump({"coverage": lists["coverage"], "taken": lists["taken"]}, open(PRECINCT_ACCEPT, "w"))
     unknown = lists["unknown"]
     check("precinct votes are filed under a district the file names", [f"{k}: {v:,} votes" for k, v in sorted(unknown.items()) if k.endswith("-")], stop=False)
     check("precinct votes are filed under a race on the list", [f"{k}: {v:,} votes" for k, v in sorted(unknown.items(), key=lambda kv: -kv[1]) if not k.endswith("-")], stop=False)
@@ -834,7 +900,166 @@ def step_corrections():
     return {"precinct corrections on file": on, "precinct corrections applied": applied, "corrections applied in all": len(K.APPLIED)}
 
 
-STEPS = [("edits", step_edits), ("codes", step_codes), ("counties", step_counties), ("districts", step_districts), ("county_districts", step_county_districts), ("candidates", step_candidates), ("races", step_races), ("county", step_county), ("district", step_district), ("precinct", step_precinct), ("precinct_reported", step_precinct_reported), ("precinct_crosswalk", step_precinct_crosswalk), ("corrections", step_corrections)]
+# ── sources in use ───────────────────────────────────────────────────────────
+SOURCE_USE_COLS = ["level", "office", "year", "state", "source", "kind", "races", "rows"]
+SOURCE_SUMMARY = []
+NOT_RECORDED = "not_recorded"  # the kind shown for the stand-in source: the origin of these rows was never written down
+
+
+def precinct_label_source(label):
+    """The source a precinct file's own label names ("medsl-2016", "va-official-2012", "nj-doe-2023-municipal")."""
+    base = label.lower()
+    for key, source in (("medsl", "medsl"), ("vest", "vest"), ("openelections", "openelections"), ("rdh", "rdh"), ("heda", "heda"), ("dra", "dra"),
+                        ("swdb", "swdb"), ("mggg", "mggg"), ("tlc", "tlc")):
+        if base.startswith(key):
+            return source
+    return "state_election_office"  # "{st}-official", "official", "la-sos", "nj-doe", "va-elections", "ak-cvr": the state's own files
+
+
+def step_sources():
+    """sources_in_use.csv: which source the rows of every office, year and state come from, at race, county and
+    precinct level, with the source's kind. The list of data still on compiled or press sources is this table
+    with kind = compiled, press or not_recorded; the report prints its summary."""
+    import pyarrow.parquet as pq
+    kind = {r["source"]: r["kind"] for r in read_csv(os.path.join(EDITS, "sources.csv"))}
+    kind[R_SOURCE_TODAY] = NOT_RECORDED
+    use = collections.defaultdict(lambda: [set(), 0])
+    race = {}
+    for f in sorted(os.listdir(os.path.join(STAGE, "races"))):
+        if f[:4].isdigit():
+            for r in read_csv(os.path.join(STAGE, "races", f)):
+                race[r["race_id"]] = r
+            for t in read_csv(os.path.join(STAGE, "totals", f)):
+                x = race[t["race_id"]]
+                cell = use[("total", x["office"], x["year"], x["state"], t["source"])]
+                cell[0].add(t["race_id"])
+                cell[1] += 1
+    for f in sorted(os.listdir(os.path.join(STAGE, "county"))):
+        if f.endswith(".parquet"):
+            t = pq.read_table(os.path.join(STAGE, "county", f), columns=["race_id", "source"]).to_pydict()
+            for (rid, src), n in collections.Counter(zip(t["race_id"], t["source"])).items():
+                p = rid.split("-")
+                x = race.get(rid) or {"office": p[2], "year": p[0], "state": p[1]}
+                cell = use[("county", x["office"], x["year"], x["state"], src)]
+                cell[0].add(rid)
+                cell[1] += n
+    files = next((p for p in (os.path.join(w, "precinct_converted", "files.csv") for w in (STAGE, STD)) if os.path.exists(p)), None)
+    for r in read_csv(files) if files else []:
+        if r["office"] == "":
+            for label in json.loads(r["sources"]):
+                cell = use[("precinct", "", r["year"], r["state"], precinct_label_source(label))]
+                cell[0].add(label)
+                cell[1] += int(r["precincts"])
+    unknown = sorted({k[4] for k in use if k[4] not in kind})
+    check("every source in use is on the source list", unknown)
+    rows = sorted([list(k) + [kind.get(k[4], ""), len(v[0]), v[1]] for k, v in use.items()], key=lambda r: [str(x) for x in r])
+    write_csv("sources_in_use.csv", SOURCE_USE_COLS, rows)
+    # the summary the report prints: races (county, precinct: rows) by level, office and kind
+    table = collections.defaultdict(collections.Counter)
+    for r in rows:
+        office = r[1] if r[1] in ("president", "senate", "governor", "house", "state_house", "state_senate", "") else "statewide offices"
+        table[(r[0], office)][r[5]] += r[6] if r[0] == "total" else r[7]
+    order = ["state_certified", "county_official", "state_unofficial", "compiled", "press", NOT_RECORDED]
+    SOURCE_SUMMARY[:] = [[lvl, office or "all offices"] + [c.get(k, 0) for k in order] for (lvl, office), c in sorted(table.items(), key=lambda kv: (["total", "county", "precinct"].index(kv[0][0]), kv[0][1]))]
+    return {"slices": len(rows), "race totals not on an official source": sum(r[6] for r in rows if r[0] == "total" and r[5] not in ("state_certified", "county_official", "state_unofficial"))}
+
+
+# ── raw files and what the build read ────────────────────────────────────────
+RAW_COLS = ["path", "bytes", "sha256"]
+RAW_SUMMARY = {}
+READ = set()  # every file the build opened to read (Python-level opens; see watch_reads)
+
+# What a standard build reads that git does not hold. A file the build opens that is neither in git nor
+# under one of these stops the build, so this list cannot fall behind. `full` = only the full build needs
+# it (the short build, STANDARD_SKIP_PRECINCT=1 STANDARD_SKIP_REPORTED=1, goes without).
+NEEDS = [
+    # (path under the repository, full build only, has to be there, what it is)
+    # The precinct returns as reported (data-entry/precincts/raw/medsl/*/by_state/*.parquet, 503 files) were on
+    # this list until 2026-12-24: they are in git now.
+    ("data-entry/precincts/built/", True, False, "a precinct builder's new files, waiting to be taken in (empty when no builder has run)"),
+]
+
+
+def needs():
+    """`npm run standard:build -- --needs`: what a build needs that git does not hold, and whether it is here."""
+    import importlib.util
+    print("A standard build reads the repository's tracked files and:")
+    for path, full, required, what in NEEDS:
+        full_path = os.path.join(ROOT, path)
+        n = sum(len(f) for _, _, f in os.walk(full_path)) if os.path.isdir(full_path) else 0
+        print(f"  {path}  {'full build only' if full else 'every build'}; {'here' if n else ('MISSING' if required else 'empty')} ({n:,} files)\n      {what}")
+    print("Programs: python3 with " + ", ".join(f"{m} ({'here' if importlib.util.find_spec(m) else 'MISSING'})" for m in ("pyarrow", "numpy", "pandas")) + "; node with the repository's packages (`npx tsx`); git.")
+    print("Every input of a full build is in git: a fresh copy of the repository can run one.")
+
+
+def watch_reads():
+    """Records every file under the repository that the build opens to read: Python's own opens and the
+    Parquet files handed to pyarrow. Not seen: files read by the programs the build starts (the export of
+    district modules, which reads tracked modules only)."""
+    def hook(event, a):
+        if event == "open" and isinstance(a[0], str) and (a[1] is None or not any(c in str(a[1]) for c in "wax+")):
+            p = os.path.abspath(a[0])
+            if p.startswith(ROOT + os.sep) and not p.startswith(WORK + os.sep) and os.path.isfile(p):
+                READ.add(os.path.relpath(p, ROOT))
+    sys.addaudithook(hook)
+    # pyarrow opens Parquet files itself, past the hook: its readers are wrapped to note the path they are given
+    import functools
+    import pyarrow.parquet as pq
+
+    def noting(fn):
+        @functools.wraps(fn)
+        def wrapped(source, *args, **kw):
+            if isinstance(source, (str, os.PathLike)):
+                hook("open", (os.fspath(source), "r"))
+            return fn(source, *args, **kw)
+        return wrapped
+    for name in ("read_table", "read_schema", "read_metadata", "read_pandas"):
+        setattr(pq, name, noting(getattr(pq, name)))
+    import pandas as pd
+    pd.read_parquet = noting(pd.read_parquet)
+    first = pq.ParquetFile.__init__
+
+    def parquet_file(self, source, *args, **kw):
+        if isinstance(source, (str, os.PathLike)):
+            hook("open", (os.fspath(source), "r"))
+        first(self, source, *args, **kw)
+    pq.ParquetFile.__init__ = parquet_file
+
+
+def step_raw_files():
+    """raw_files.csv: a fingerprint of every file under data-entry/, taken with every build and set beside the
+    list of the last accepted build, so a source file that changed or went missing is in the report. Then the
+    files this build read, against git and NEEDS."""
+    import importlib.util
+    import subprocess
+    spec = importlib.util.spec_from_file_location("fingerprint_raw", os.path.join(os.path.dirname(__file__), "fingerprint-raw.py"))
+    F = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(F)
+    read = set(READ)  # before the fingerprint, which opens every raw file
+    here = os.getcwd()
+    os.chdir(ROOT)
+    try:
+        rows = F.scan()
+    finally:
+        os.chdir(here)
+    write_csv("raw_files.csv", RAW_COLS, rows)
+    old_path = os.path.join(STD, "raw_files.csv")
+    old = {r["path"]: r["sha256"] for r in read_csv(old_path)} if os.path.exists(old_path) else {}
+    new = {p: h for p, _, h in rows}
+    missing, added = sorted(set(old) - set(new)), sorted(set(new) - set(old))
+    changed = sorted(p for p in set(old) & set(new) if old[p] != new[p])
+    RAW_SUMMARY.update(files=len(rows), bytes=sum(b for _, b, _ in rows), missing=missing, changed=changed, new=added)
+    check("every raw file of the last accepted build is still on disk", missing, stop=False)
+    tracked = set(subprocess.run(["git", "ls-files", "-z"], cwd=ROOT, capture_output=True, text=True).stdout.split("\0"))
+    outside = sorted(p for p in read if p not in tracked and not p.startswith(("node_modules" + os.sep, "scripts" + os.sep)) and "__pycache__" not in p)
+    need_of = lambda p: next((n for n in NEEDS if p == n[0] or p.startswith(n[0].rstrip("/") + "/")), None)  # noqa: E731
+    used = collections.Counter(need_of(p)[0] for p in outside if need_of(p))
+    RAW_SUMMARY.update(read=len(read), outside=len(outside), used=dict(used))
+    check("every file the build read is in git or on the list of what a build needs beyond git (NEEDS in build.py)", [p for p in outside if not need_of(p)])
+    return {"raw files": len(rows), "missing": len(missing), "changed": len(changed), "new": len(added), "files read": len(read), "of them not in git": len(outside)}
+
+
+STEPS = [("edits", step_edits), ("codes", step_codes), ("counties", step_counties), ("districts", step_districts), ("county_districts", step_county_districts), ("candidates", step_candidates), ("races", step_races), ("county", step_county), ("district", step_district), ("precinct", step_precinct), ("precinct_reported", step_precinct_reported), ("precinct_crosswalk", step_precinct_crosswalk), ("corrections", step_corrections), ("sources", step_sources), ("raw_files", step_raw_files)]
 
 
 # ── report and accept ────────────────────────────────────────────────────────
@@ -953,6 +1178,19 @@ def report():
         lines.append(f"- {mark}: {c['check']}" + ("" if c["ok"] else f" ({c['count']}): " + "; ".join(c["examples"][:5])))
     change_lines, change_summary = changes()
     lines += ["", "## What changed"] + change_lines
+    if SOURCE_SUMMARY:
+        lines += ["", "## Sources in use", "", "Race totals are counted in races (a race with rows from two sources counts under each); county and precinct rows in rows (precinct: precincts of each file, once per source the file names). "
+                  "`not recorded` is the stand-in source: rows whose origin was never written down. The full table by office, year and state is `sources_in_use.csv`; the data still on compiled or press sources is its rows of kind compiled, press and not_recorded.", "",
+                  "| Level | Office | State, certified | County, official | State, unofficial | Compiled | Press | Not recorded |", "|---|---|---|---|---|---|---|---|"]
+        lines += ["| " + " | ".join(f"{x:,}" if isinstance(x, int) else str(x) for x in r) + " |" for r in SOURCE_SUMMARY]
+    if RAW_SUMMARY:
+        r = RAW_SUMMARY
+        lines += ["", "## Raw files", "", f"{r['files']:,} files under `data-entry/` ({r['bytes'] / 1e9:.1f} GB), against the list of the last accepted build (`raw_files.csv`): {len(r['missing'])} missing, {len(r['changed'])} changed, {len(r['new'])} new. "
+                  "A changed or new file is the ordinary route for new data; read the list and see that each is one you meant."]
+        for label in ("missing", "changed", "new"):
+            if r[label]:
+                lines += ["", f"**{label.capitalize()} ({len(r[label])})**", ""] + [f"- `{p}`" for p in r[label][:60]] + ([f"- and {len(r[label]) - 60:,} more"] if len(r[label]) > 60 else [])
+        lines += ["", f"The build opened {r['read']:,} files of the repository to read; {r['outside']:,} of them are not in git" + (": " + "; ".join(f"`{k}` {v:,}" for k, v in sorted(r["used"].items())) if r["used"] else "") + "."]
     lines += ["", "## Files", "", "| File | Rows | Was | Added | Removed |", "|---|---|---|---|---|"]
     diffs = {}
     for rel in staged_files():
@@ -1024,6 +1262,22 @@ def after_accept(written):
         r = subprocess.run(["npx", "tsx", "--conditions=react-server", "scripts/standard/write-state-leg-results.ts"], cwd=ROOT, capture_output=True, text=True)
         print("public/state-leg-results/: " + ((r.stdout.strip().splitlines() or ["written"])[-1] if r.returncode == 0 else "FAILED\n" + (r.stderr + r.stdout)[-3000:]))
     states = sorted({w.split("/")[2][:2] for w in written if w.startswith(("precinct_converted/", "precinct_splits/")) and w.endswith(".parquet")})
+    if os.path.exists(PRECINCT_ACCEPT):
+        # The precinct step's last words: the coverage grid's cells for the offices it matched to certified
+        # figures, and the builders' files it took in, which are in the tables now.
+        import precinct as P
+        import precinct_match as PM
+        todo = json.load(open(PRECINCT_ACCEPT))
+        n = PM.apply_coverage(ROOT, todo["coverage"])
+        if n:
+            print(f"data/precincts/coverage.json: {n} cell(s) updated for offices matched to certified figures")
+        for st, year in todo["taken"]:
+            path = os.path.join(P.built_dir(ROOT), st, f"{year}.json")
+            if os.path.exists(path):
+                os.remove(path)
+        if todo["taken"]:
+            print(f"builders' folder: {len(todo['taken'])} file(s) taken into the tables and cleared")
+        os.remove(PRECINCT_ACCEPT)
     if states:
         r = subprocess.run([sys.executable, os.path.join("scripts", "standard", "write-precinct-files.py"), "--write"] + states, cwd=ROOT, capture_output=True, text=True)
         print("public/precincts/results/: " + ((r.stdout.strip().splitlines() or ["written"])[-1] if r.returncode == 0 else "FAILED\n" + (r.stderr + r.stdout)[-3000:]))
@@ -1053,10 +1307,13 @@ def main():
         json.dump({"added": prev["added"] + added, "joined": prev["joined"] + joined, "held": held}, open(log, "w"), indent=1)
         print(f"new people {len(added)}, spellings joined to an existing person {len(joined)}, held (several people agree) {len(held)}")
         return
+    if "--needs" in args:
+        return needs()
     if "--accept" in args:
         i = args.index("--note") if "--note" in args else -1
         return accept(args[i + 1] if i >= 0 else "")
     only = set(args[args.index("--only") + 1].split(",")) if "--only" in args else None
+    watch_reads()
     if only is None:
         shutil.rmtree(STAGE, ignore_errors=True)
     os.makedirs(STAGE, exist_ok=True)

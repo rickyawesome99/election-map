@@ -13,8 +13,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-AK-house-1,rcv_first,,Write-ins,Write-ins,O,Write-in,O,1108,,,mit_precinct_returns
 2022-AK-house-1-special,rcv_final,mary-peltola,Mary Peltola,Mary Peltola,D,,D,91266,,1,wikipedia
 2022-AK-house-1-special,rcv_final,sarah-palin,Sarah Palin,Sarah Palin,R,,R,86026,,,wikipedia
-2022-AK-senate,rcv_final,kelly-tshibaka,Kelly Tshibaka,Kelly Tshibaka,R,,D,117534,,,site_files_2026-12
-2022-AK-senate,rcv_final,lisa-murkowski,Lisa Murkowski,Lisa Murkowski,R,,R,136330,1,1,site_files_2026-12
+2022-AK-senate,rcv_final,kelly-tshibaka,Kelly Tshibaka,Kelly Tshibaka,R,,D,117534,,,wikipedia
+2022-AK-senate,rcv_final,lisa-murkowski,Lisa Murkowski,Lisa Murkowski,R,,R,136330,1,1,wikipedia
 2022-AK-senate,rcv_first,lisa-murkowski,Lisa Murkowski,Lisa Murkowski,R,,R,113495,1,,mit_precinct_returns
 2022-AK-senate,rcv_first,kelly-tshibaka,Kelly Tshibaka,Kelly Tshibaka,R,,R,111480,,,mit_precinct_returns
 2022-AK-senate,rcv_first,patricia-chesbro,Patricia Chesbro,Pat Chesbro,D,,D,27145,,,mit_precinct_returns
@@ -84,7 +84,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-AK-state_house-36,general,mike-cronk,Mike Cronk,Mike Cronk,R,,R,4879,1,1,klarner_slers
 2022-AK-state_house-36,general,angela-fowler,Angela Fowler,Angela K. Fowler,D,,D,2551,,,klarner_slers
 2022-AK-state_house-37,general,bryce-edgmon,Bryce Edgmon,Bryce Edgmon,O,,O,2883,1,1,klarner_slers
-2022-AK-state_house-38,general,conrad-mccormick,Conrad McCormick,Conrad J. McCormick,D,,D,2687,,1,klarner_slers
+2022-AK-state_house-38,general,cj-mccormick,CJ McCormick,Conrad J. McCormick,D,,D,2687,,1,klarner_slers
 2022-AK-state_house-39,general,neal-foster,Neal Foster,Neal W. Foster,D,,D,1858,1,1,klarner_slers
 2022-AK-state_house-39,general,tyler-ivanoff,Tyler Ivanoff,Tyler L. Ivanoff,O,,O,1766,,,klarner_slers
 2022-AK-state_house-4,general,sara-hannan,Sara Hannan,Sara Hannan,D,,D,5432,1,1,klarner_slers
@@ -254,9 +254,9 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-AL-state_house-43,general,arnold-mooney,Arnold Mooney,Arnold Mooney,R,,R,12751,1,1,klarner_slers
 2022-AL-state_house-43,general,prince-cleveland,Prince Cleveland,Prince Cleveland,D,,D,3760,,,klarner_slers
 2022-AL-state_house-44,general,danny-garrett,Danny Garrett,Danny Garrett,R,,R,11396,1,1,klarner_slers
-2022-AL-state_house-44,general,john-wileyboone,John Wileyboone,John Wileyboone,O,,O,2088,,,klarner_slers
+2022-AL-state_house-44,general,john-wiley-boone,John Wiley Boone,John Wileyboone,O,,O,2088,,,klarner_slers
 2022-AL-state_house-45,general,susan-dubose,Susan DuBose,Susan Dubose,R,,R,12060,,1,klarner_slers
-2022-AL-state_house-45,general,kari-mitchellwhitaker,Kari Mitchellwhitaker,Kari Mitchellwhitaker,O,,O,1950,,,klarner_slers
+2022-AL-state_house-45,general,kari-mitchell-whitaker,Kari Mitchell Whitaker,Kari Mitchellwhitaker,O,,O,1950,,,klarner_slers
 2022-AL-state_house-46,general,david-faulkner,David Faulkner,David Faulkner,R,,R,12656,1,1,klarner_slers
 2022-AL-state_house-47,general,mike-shaw,Mike Shaw,Mike Shaw,R,,R,8590,,1,klarner_slers
 2022-AL-state_house-47,general,christian-coleman,Christian Coleman,Christian Coleman,D,,D,4816,,,klarner_slers
@@ -350,7 +350,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-AL-state_senate-14,general,april-weaver,April Weaver,April Weaver,R,,R,31917,,1,klarner_slers
 2022-AL-state_senate-15,general,dan-roberts,Dan Roberts,Dan Roberts,R,,R,35704,1,1,klarner_slers
 2022-AL-state_senate-15,general,michael-crump,Michael Crump,Michael Crump,O,,O,5771,,,klarner_slers
-2022-AL-state_senate-16,general,j-t-waggoner,J. T. Waggoner,J. T. Waggoner,R,,R,33719,1,1,klarner_slers
+2022-AL-state_senate-16,general,jabo-waggoner,Jabo Waggoner,J. T. Waggoner,R,,R,33719,1,1,klarner_slers
 2022-AL-state_senate-17,general,shay-shelnutt,Shay Shelnutt,Shay Shelnutt,R,,R,38137,1,1,klarner_slers
 2022-AL-state_senate-17,general,john-fortenberry,John Fortenberry,John Fortenberry,O,,O,3675,,,klarner_slers
 2022-AL-state_senate-18,general,rodger-smitherman,Rodger Smitherman,Rodger M. Smitherman,D,,D,28642,1,1,klarner_slers
@@ -533,7 +533,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-AR-state_house-69,general,zachary-culp,Zachary Culp,Zachary A. Culp,D,,D,2834,,,klarner_slers
 2022-AR-state_house-7,general,brit-mckenzie,Brit McKenzie,Brit McKenzie,R,,R,6325,,1,klarner_slers
 2022-AR-state_house-70,general,carlton-wing,Carlton Wing,Carlton Wing,R,,R,6378,1,1,klarner_slers
-2022-AR-state_house-70,general,s-judsonscanlon,S. Judsonscanlon,S. Judsonscanlon,D,,D,5080,,,klarner_slers
+2022-AR-state_house-70,general,judson-scanlon,Judson Scanlon,S. Judsonscanlon,D,,D,5080,,,klarner_slers
 2022-AR-state_house-71,general,brandon-achor,Brandon Achor,Brandon Achor,R,,R,5577,,1,klarner_slers
 2022-AR-state_house-71,general,john-pack,John Pack,John J. Pack,D,,D,3817,,,klarner_slers
 2022-AR-state_house-72,general,jamie-scott,Jamie Scott,Jamie Scott,D,,D,4583,1,1,klarner_slers
@@ -550,14 +550,14 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-AR-state_house-79,general,tara-shephard,Tara Shephard,Tara Shephard,D,,D,5121,,1,klarner_slers
 2022-AR-state_house-8,general,austin-mccollum,Austin McCollum,Austin McCollum,R,,R,8469,1,1,klarner_slers
 2022-AR-state_house-80,general,denise-ennett,Denise Ennett,Denise Ennett,D,,D,5837,1,1,klarner_slers
-2022-AR-state_house-81,general,r-j-hawk,R.J. Hawk,R. J. Hawk,R,,R,5320,,1,klarner_slers
+2022-AR-state_house-81,general,rj-hawk,RJ Hawk,R. J. Hawk,R,,R,5320,,1,klarner_slers
 2022-AR-state_house-81,general,roy-vaughn,Roy Vaughn,Roy Vaughn,D,,D,3043,,,klarner_slers
 2022-AR-state_house-82,general,tony-furman,Tony Furman,Tony Furman,R,,R,5562,1,1,klarner_slers
 2022-AR-state_house-82,general,brandon-kelley,Brandon Kelley,Brandon Kelley,O,,O,2113,,,klarner_slers
 2022-AR-state_house-83,general,lanny-fite,Lanny Fite,Lanny Fite,R,,R,11300,1,1,klarner_slers
 2022-AR-state_house-83,general,jason-reeves-ar,Jason Reeves,Jason Reeves,O,,O,2451,,,klarner_slers
 2022-AR-state_house-84,general,les-warren,Les Warren,Les Warren,R,,R,5495,1,1,klarner_slers
-2022-AR-state_house-84,general,michelle-gatesroberts,Michelle Gatesroberts,Michelle Gatesroberts,D,,D,3134,,,klarner_slers
+2022-AR-state_house-84,general,michelle-gates-roberts,Michelle Gates Roberts,Michelle Gatesroberts,D,,D,3134,,,klarner_slers
 2022-AR-state_house-85,general,richard-mcgrew,Richard McGrew,Richard McGrew,R,,R,8564,1,1,klarner_slers
 2022-AR-state_house-86,general,john-maddox,John Maddox,John Maddox,R,,R,7174,1,1,klarner_slers
 2022-AR-state_house-87,general,deann-vaught,DeAnn Vaught,Deann Vaught,R,,R,6026,1,1,klarner_slers
@@ -605,7 +605,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-AR-state_senate-20,general,dan-sullivan-ar,Dan Sullivan,Dan Sullivan,R,,R,12951,1,1,klarner_slers
 2022-AR-state_senate-20,general,chenoa-summers,Chenoa Summers,Chenoa Summers,D,,D,7820,,,klarner_slers
 2022-AR-state_senate-21,general,blake-johnson-ar,Blake Johnson,Blake Johnson,R,,R,18671,1,1,klarner_slers
-2022-AR-state_senate-21,general,alfred-jeffersonholland,Alfred Jeffersonholland,Alfred Jeffersonholland III,O,,O,3596,,,klarner_slers
+2022-AR-state_senate-21,general,alfred-holland,Alfred Holland,Alfred Jeffersonholland III,O,,O,3596,,,klarner_slers
 2022-AR-state_senate-22,general,john-payton,John Payton,John Payton,R,,R,24186,,1,klarner_slers
 2022-AR-state_senate-23,general,scott-flippo,Scott Flippo,Scott Flippo,R,,R,23951,1,1,klarner_slers
 2022-AR-state_senate-23,general,derek-huber,Derek Huber,Derek Huber,D,,D,6088,,,klarner_slers
@@ -779,7 +779,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-AZ-state_senate-14,general,warren-petersen,Warren Petersen,Warren Petersen,R,,R,64591,1,1,klarner_slers
 2022-AZ-state_senate-15,general,jake-hoffman,Jake Hoffman,Jake Hoffman,R,,R,60850,,1,klarner_slers
 2022-AZ-state_senate-15,general,alan-smith,Alan Smith,Alan Smith,D,,D,33120,,,klarner_slers
-2022-AZ-state_senate-16,general,thomas-shope,Thomas Shope,Thomas J. Shope,R,,R,41057,1,1,klarner_slers
+2022-AZ-state_senate-16,general,t-j-shope,T.J. Shope,Thomas J. Shope,R,,R,41057,1,1,klarner_slers
 2022-AZ-state_senate-16,general,taylor-kerby,Taylor Kerby,Taylor Kerby,D,,D,32636,,,klarner_slers
 2022-AZ-state_senate-17,general,justine-wadsack,Justine Wadsack,Justine Wadsack,R,,R,63501,,1,klarner_slers
 2022-AZ-state_senate-17,general,mike-nickerson,Mike Nickerson,Mike Nickerson,D,,D,60420,,,klarner_slers
@@ -843,9 +843,9 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-CA-house-14,general,eric-swalwell,Eric Swalwell,Eric Swalwell,D,,D,137612,1,1,site_files_2026-12
 2022-CA-house-14,general,alison-hayden,Alison Hayden,Alison Hayden,R,,R,60852,,,site_files_2026-12
 2022-CA-house-15,general,kevin-mullin,Kevin Mullin,Kevin Mullin,D,,D,108077,,1,site_files_2026-12
-2022-CA-house-15,general,david-canepa,David Canepa,David Canepa,D,,R,86797,,,site_files_2026-12
+2022-CA-house-15,general,david-canepa,David Canepa,David Canepa,D,,R,86797,,,wikipedia
 2022-CA-house-16,general,anna-eshoo,Anna Eshoo,Anna Eshoo,D,,D,139235,1,1,site_files_2026-12
-2022-CA-house-16,general,rishi-kumar,Rishi Kumar,Rishi Kumar,D,,R,101772,,,site_files_2026-12
+2022-CA-house-16,general,rishi-kumar,Rishi Kumar,Rishi Kumar,D,,R,101772,,,wikipedia
 2022-CA-house-17,general,ro-khanna,Ro Khanna,Ro Khanna,D,,D,127853,1,1,site_files_2026-12
 2022-CA-house-17,general,ritesh-tandon,Ritesh Tandon,Ritesh Tandon,R,,R,52400,,,site_files_2026-12
 2022-CA-house-18,general,zoe-lofgren,Zoe Lofgren,Zoe Lofgren,D,,D,99776,1,1,site_files_2026-12
@@ -875,11 +875,11 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-CA-house-28,general,judy-chu,Judy Chu,Judy Chu,D,,D,150062,1,1,site_files_2026-12
 2022-CA-house-28,general,wes-hallman,Wes Hallman,Wes Hallman,R,,R,76495,,,site_files_2026-12
 2022-CA-house-29,general,tony-cardenas,Tony Cárdenas,Tony Cárdenas,D,,D,69915,1,1,site_files_2026-12
-2022-CA-house-29,general,angelica-duenas,Angélica Dueñas,Angélica Dueñas,D,,R,49520,,,site_files_2026-12
+2022-CA-house-29,general,angelica-duenas,Angélica Dueñas,Angélica Dueñas,D,,R,49520,,,wikipedia
 2022-CA-house-3,general,kermit-jones,Kermit Jones,Kermit Jones,D,,D,156761,,,site_files_2026-12
 2022-CA-house-3,general,kevin-kiley,Kevin Kiley,Kevin Kiley,R,,R,181438,,1,site_files_2026-12
 2022-CA-house-30,general,adam-schiff,Adam Schiff,Adam Schiff,D,,D,150100,1,1,site_files_2026-12
-2022-CA-house-30,general,maebe-girl,Maebe Girl,Maebe A. Girl,D,,R,60968,,,site_files_2026-12
+2022-CA-house-30,general,maebe-girl,Maebe Girl,Maebe A. Girl,D,,R,60968,,,wikipedia
 2022-CA-house-31,general,grace-napolitano,Grace Napolitano,Grace Napolitano,D,,D,91472,1,1,site_files_2026-12
 2022-CA-house-31,general,daniel-jose-bocic-martinez,Daniel Jose Bocic Martinez,Daniel Bocic Martinez,R,,R,62153,,,site_files_2026-12
 2022-CA-house-32,general,brad-sherman,Brad Sherman,Brad Sherman,D,,D,167411,1,1,site_files_2026-12
@@ -887,13 +887,13 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-CA-house-33,general,pete-aguilar,Pete Aguilar,Pete Aguilar,D,,D,76588,1,1,site_files_2026-12
 2022-CA-house-33,general,john-mark-porter,John Mark Porter,John Mark Porter,R,,R,56119,,,site_files_2026-12
 2022-CA-house-34,general,jimmy-gomez,Jimmy Gomez,Jimmy Gomez,D,,D,62244,1,1,site_files_2026-12
-2022-CA-house-34,general,david-kim,David Kim,David Kim,D,,R,59223,,,site_files_2026-12
+2022-CA-house-34,general,david-kim,David Kim,David Kim,D,,R,59223,,,wikipedia
 2022-CA-house-35,general,norma-torres,Norma Torres,Norma Torres,D,,D,75121,1,1,site_files_2026-12
 2022-CA-house-35,general,mike-cargile,Mike Cargile,Mike Cargile,R,,R,55832,,,site_files_2026-12
 2022-CA-house-36,general,ted-lieu,Ted Lieu,Ted Lieu,D,,D,194299,1,1,site_files_2026-12
 2022-CA-house-36,general,joe-collins,Joe Collins,Joe Collins,R,,R,84264,,,site_files_2026-12
 2022-CA-house-37,general,sydney-kamlager-dove,Sydney Kamlager-Dove,Sydney Kamlager-Dove,D,,D,84338,,1,site_files_2026-12
-2022-CA-house-37,general,jan-perry,Jan Perry,Jan Perry,D,,R,47542,,,site_files_2026-12
+2022-CA-house-37,general,jan-perry,Jan Perry,Jan Perry,D,,R,47542,,,wikipedia
 2022-CA-house-38,general,linda-sanchez,Linda Sánchez,Linda Sánchez,D,,D,101260,1,1,site_files_2026-12
 2022-CA-house-38,general,eric-ching,Eric Ching,Eric Ching,R,,R,73051,,,site_files_2026-12
 2022-CA-house-39,general,mark-takano,Mark Takano,Mark Takano,D,,D,75896,1,1,site_files_2026-12
@@ -1024,7 +1024,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-CA-state_house-43,general,luz-rivas,Luz Rivas,Luz Maria Rivas,D,,D,55282,1,1,klarner_slers
 2022-CA-state_house-43,general,siaka-massaquoi,Siaka Massaquoi,Siaka Massaquoi,R,,R,18782,,,klarner_slers
 2022-CA-state_house-44,general,laura-friedman,Laura Friedman,Laura Friedman,D,,D,113380,1,1,klarner_slers
-2022-CA-state_house-44,general,barry-curtisjacobsen,Barry Curtisjacobsen,Barry Curtisjacobsen,R,,R,45519,,,klarner_slers
+2022-CA-state_house-44,general,barry-curtis-jacobsen,Barry Curtis Jacobsen,Barry Curtisjacobsen,R,,R,45519,,,klarner_slers
 2022-CA-state_house-45,general,james-ramos,James Ramos,James C. Ramos,D,,D,45194,1,1,klarner_slers
 2022-CA-state_house-45,general,joseph-martinez,Joseph Martinez,Joseph W. Martinez,R,,R,29209,,,klarner_slers
 2022-CA-state_house-46,general,jesse-gabriel,Jesse Gabriel,Jesse Gabriel,D,,D,78726,1,1,klarner_slers
@@ -1205,7 +1205,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-CO-state_house-14,general,rob-rogers,Rob Rogers,Rob Rogers,D,,D,17665,,,klarner_slers
 2022-CO-state_house-15,general,scott-bottoms,Scott Bottoms,Scott T. Bottoms,R,,R,17708,,1,klarner_slers
 2022-CO-state_house-15,general,alvin-sexton,Alvin Sexton,Alvin Sexton,D,,D,12200,,,klarner_slers
-2022-CO-state_house-16,general,stephanie-vigil,Stephanie Vigil,Stephanie Vigil,D,,D,16243,,1,klarner_slers
+2022-CO-state_house-16,general,steph-vigil,Steph Vigil,Stephanie Vigil,D,,D,16243,,1,klarner_slers
 2022-CO-state_house-16,general,dave-donelson,Dave Donelson,Dave Donelson,R,,R,15533,,,klarner_slers
 2022-CO-state_house-17,general,regina-english,Regina English,Regina English,D,,D,10313,,1,klarner_slers
 2022-CO-state_house-17,general,rachel-inez-stovall,Rachel Inez Stovall,Rachel Inez Stovall,R,,R,7693,,,klarner_slers
@@ -1361,7 +1361,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-CT-governor,general,ned-lamont,Ned Lamont,Ned Lamont,D,,D,710186,1,1,site_files_2026-12
 2022-CT-governor,general,bob-stefanowski,Bob Stefanowski,Bob Stefanowski,R,,R,546209,,,site_files_2026-12
 2022-CT-governor,general,,Other candidates,,O,,O,12498,,,site_files_2026-12
-2022-CT-house-1,general,john-larson,John Larson,John Larson,D,,D,149556,1,1,site_files_2026-12
+2022-CT-house-1,general,john-larson,John Larson,John Larson,D,,D,149556,1,1,wikipedia
 2022-CT-house-1,general,larry-lazor,Larry Lazor,Larry Lazor,R,,R,91506,,,site_files_2026-12
 2022-CT-house-1,general,,Other candidates,,O,,O,2851,,,site_files_2026-12
 2022-CT-house-2,general,joe-courtney,Joe Courtney,Joe Courtney,D,,D,165946,1,1,site_files_2026-12
@@ -1371,9 +1371,9 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-CT-house-3,general,lesley-denardis,Lesley DeNardis,Lesley DeNardis,R,,R,98704,,,site_files_2026-12
 2022-CT-house-3,general,,Other candidates,,O,,O,6023,,,site_files_2026-12
 2022-CT-house-4,general,jim-himes,Jim Himes,James Himes,D,,D,140262,1,1,site_files_2026-12
-2022-CT-house-4,general,jayme-stevenson,Jayme Stevenson,Jayme Stevenson,R,,R,95822,,,site_files_2026-12
-2022-CT-house-5,general,jahana-hayes,Jahana Hayes,Jahana Hayes,D,,D,127838,1,1,site_files_2026-12
-2022-CT-house-5,general,george-logan,George Logan,George Logan,R,,R,125834,,,site_files_2026-12
+2022-CT-house-4,general,jayme-stevenson,Jayme Stevenson,Jayme Stevenson,R,,R,95822,,,wikipedia
+2022-CT-house-5,general,jahana-hayes,Jahana Hayes,Jahana Hayes,D,,D,127838,1,1,wikipedia
+2022-CT-house-5,general,george-logan,George Logan,George Logan,R,,R,125834,,,wikipedia
 2022-CT-secretary_of_state,general,stephanie-thomas,Stephanie Thomas,Stephanie Thomas,D,,D,687714,,1,medsl
 2022-CT-secretary_of_state,general,dominic-rapini,Dominic Rapini,Dominic Rapini,R,,R,532218,,,medsl
 2022-CT-secretary_of_state,general,,Other candidates,,O,,O,25488,,,medsl
@@ -1582,7 +1582,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-CT-state_house-59,general,matt-despard,Matt Despard,Matt Despard,D,,D,4241,,,klarner_slers
 2022-CT-state_house-6,general,edwin-vargas,Edwin Vargas,Edwin Vargas Jr.,D,,D,2593,1,1,klarner_slers
 2022-CT-state_house-60,general,jane-garibay,Jane Garibay,Jane Garibay,D,,D,6297,1,1,klarner_slers
-2022-CT-state_house-60,general,len-walker,Len Walker,Len Walker,R,,R,3771,,,klarner_slers
+2022-CT-state_house-60,general,lenworth-walker,Lenworth Walker,Len Walker,R,,R,3771,,,klarner_slers
 2022-CT-state_house-61,general,tami-zawistowski,Tami Zawistowski,Tami Zawistowski,R,,R,6455,1,1,klarner_slers
 2022-CT-state_house-61,general,jim-irwin,Jim Irwin,Jim Irwin,D,,D,4215,,,klarner_slers
 2022-CT-state_house-62,general,mark-anderson-ct,Mark Anderson,Mark Anderson,R,,R,6730,1,1,klarner_slers
@@ -1623,7 +1623,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-CT-state_house-81,general,chris-poulos,Chris Poulos,Christopher J. Poulos,D,,D,5297,,1,klarner_slers
 2022-CT-state_house-81,general,tony-morrison,Tony Morrison,Tony Morrison,R,,R,5296,,,klarner_slers
 2022-CT-state_house-82,general,michael-quinn,Michael Quinn,Michael D. Quinn,D,,D,4725,1,1,klarner_slers
-2022-CT-state_house-83,general,jonathan-fazzino,Jonathan Fazzino,Jonathan Fazzino,D,,D,4986,,1,klarner_slers
+2022-CT-state_house-83,general,jack-fazzino,Jack Fazzino,Jonathan Fazzino,D,,D,4986,,1,klarner_slers
 2022-CT-state_house-83,general,lou-arata,Lou Arata,Lou Arata,R,,R,4872,,,klarner_slers
 2022-CT-state_house-84,general,hilda-santiago,Hilda Santiago,Hilda E. Santiago,D,,D,2392,1,1,klarner_slers
 2022-CT-state_house-85,general,mary-mushinsky,Mary Mushinsky,Mary M. Mushinsky,D,,D,4751,1,1,klarner_slers
@@ -1710,7 +1710,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-CT-state_senate-35,general,lisa-thomas-ct,Lisa Thomas,Lisa Thomas,D,,D,20456,,,klarner_slers
 2022-CT-state_senate-36,general,ryan-fazio,Ryan Fazio,Ryan Fazio,R,,R,21467,,1,klarner_slers
 2022-CT-state_senate-36,general,trevor-crow,Trevor Crow,Trevor Crow,D,,D,21378,,,klarner_slers
-2022-CT-state_senate-4,general,m-d-rahman,M.D. Rahman,M. D. Rahman,D,,D,23642,,1,klarner_slers
+2022-CT-state_senate-4,general,md-rahman,MD Rahman,M. D. Rahman,D,,D,23642,,1,klarner_slers
 2022-CT-state_senate-4,general,jacqueline-crespan,Jacqueline Crespan,Jacqueline Crespan,R,,R,15565,,,klarner_slers
 2022-CT-state_senate-5,general,derek-slap,Derek Slap,Derek Slap,D,,D,30947,1,1,klarner_slers
 2022-CT-state_senate-6,general,rick-lopes,Rick Lopes,Rick Lopes,D,,D,13771,1,1,klarner_slers
@@ -1731,7 +1731,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-DE-house-1,general,lisa-blunt-rochester,Lisa Blunt Rochester,Lisa Blunt Rochester,D,,D,178416,1,1,site_files_2026-12
 2022-DE-house-1,general,lee-murphy,Lee Murphy,Lee Murphy,R,,R,138201,,,site_files_2026-12
 2022-DE-house-1,general,,Other candidates,,O,,O,5032,,,site_files_2026-12
-2022-DE-state_house-1,general,nnamdi-o-chukwuocha,Nnamdi O. Chukwuocha,Nnamdi O. Chukwuocha,D,,D,5514,1,1,klarner_slers
+2022-DE-state_house-1,general,nnamdi-chukwuocha,Nnamdi Chukwuocha,Nnamdi O. Chukwuocha,D,,D,5514,1,1,klarner_slers
 2022-DE-state_house-1,general,mark-prescott-gardner,Mark Prescott Gardner,Mark Prescott Gardner,R,,R,746,,,klarner_slers
 2022-DE-state_house-10,general,sean-matthews,Sean Matthews,Sean Matthews,D,,D,5867,1,1,klarner_slers
 2022-DE-state_house-10,general,brent-burdge,Brent Burdge,Brent Burdge,R,,R,3119,,,klarner_slers
@@ -2215,7 +2215,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-GA-house-6,general,bob-christian,Bob Christian,Bob Christian,D,,D,125612,,,site_files_2026-12
 2022-GA-house-6,general,rich-mccormick,Rich McCormick,Rich McCormick,R,,R,206886,,1,site_files_2026-12
 2022-GA-house-7,general,lucy-mcbath,Lucy McBath,Lucy McBath,D,,D,143063,1,1,site_files_2026-12
-2022-GA-house-7,general,mark-gonsalves,Mark Gonsalves,Mark Gonsalves,R,,R,91262,,,site_files_2026-12
+2022-GA-house-7,general,mark-gonsalves,Mark Gonsalves,Mark Gonsalves,R,,R,91262,,,wikipedia
 2022-GA-house-8,general,darrius-butler,Darrius Butler,Darrius Butler,D,,D,81886,,,site_files_2026-12
 2022-GA-house-8,general,austin-scott,Austin Scott,Austin Scott,R,,R,178700,1,1,site_files_2026-12
 2022-GA-house-9,general,mike-ford,Mike Ford,Mike Ford,D,,D,81318,,,site_files_2026-12
@@ -2306,7 +2306,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-GA-state_house-138,general,vance-smith,Vance Smith,Vance Smith Jr.,R,,R,22067,1,1,klarner_slers
 2022-GA-state_house-139,general,richard-smith-ga,Richard Smith,Richard H. Smith,R,,R,18400,1,1,klarner_slers
 2022-GA-state_house-14,general,mitchell-scoggins,Mitchell Scoggins,Mitchell Scoggins,R,,R,21640,1,1,klarner_slers
-2022-GA-state_house-140,general,tremaine-teddy-reese,Tremaine Teddy Reese,Tremaine Teddy Reese,D,,D,9328,,1,klarner_slers
+2022-GA-state_house-140,general,teddy-reese,Teddy Reese,Tremaine Teddy Reese,D,,D,9328,,1,klarner_slers
 2022-GA-state_house-141,general,carolyn-hugley,Carolyn Hugley,Carolyn Hugley,D,,D,13477,1,1,klarner_slers
 2022-GA-state_house-142,general,miriam-paris,Miriam Paris,Miriam Paris,D,,D,15720,1,1,klarner_slers
 2022-GA-state_house-143,general,james-beverly,James Beverly,James Beverly,D,,D,14531,1,1,klarner_slers
@@ -2366,7 +2366,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-GA-state_house-18,general,pat-rhudy,Pat Rhudy,Pat Rhudy,D,,D,3225,,,klarner_slers
 2022-GA-state_house-180,general,steven-sainz,Steven Sainz,Steven Sainz,R,,R,16049,1,1,klarner_slers
 2022-GA-state_house-19,general,joseph-gullett,Joseph Gullett,Joseph Gullett,R,,R,14440,1,1,klarner_slers
-2022-GA-state_house-19,general,r-j-coyle,R. J. Coyle,R. J. Coyle,D,,D,8249,,,klarner_slers
+2022-GA-state_house-19,general,rj-coyle,RJ Coyle,R. J. Coyle,D,,D,8249,,,klarner_slers
 2022-GA-state_house-2,general,steve-tarvin,Steve Tarvin,Steve Tarvin,R,,R,19444,1,1,klarner_slers
 2022-GA-state_house-20,general,charlice-byrd,Charlice Byrd,Charlice Byrd,R,,R,21626,1,1,klarner_slers
 2022-GA-state_house-21,general,brad-thomas,Brad Thomas,Brad Thomas,R,,R,25685,1,1,klarner_slers
@@ -3110,7 +3110,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-ID-state_house-33-post1,general,barbara-ehardt,Barbara Ehardt,Barbara Ehardt,R,,R,7816,1,1,klarner_slers
 2022-ID-state_house-33-post1,general,miranda-marquit,Miranda Marquit,Miranda Marquit,D,,D,5200,,,klarner_slers
 2022-ID-state_house-33-post2,general,marco-erickson,Marco Erickson,Marco Erickson,R,,R,8649,1,1,klarner_slers
-2022-ID-state_house-34-post1,general,jon-o-weber,Jon O. Weber,Jon O. Weber,R,,R,7224,1,1,klarner_slers
+2022-ID-state_house-34-post1,general,jon-weber,Jon Weber,Jon O. Weber,R,,R,7224,1,1,klarner_slers
 2022-ID-state_house-34-post2,general,britt-raybould,Britt Raybould,Britt Raybould,R,,R,7099,,1,klarner_slers
 2022-ID-state_house-35-post1,general,kevin-andrus,Kevin Andrus,Kevin Andrus,R,,R,13520,1,1,klarner_slers
 2022-ID-state_house-35-post2,general,josh-wheeler,Josh Wheeler,Josh Wheeler,R,,R,13597,,1,klarner_slers
@@ -3340,7 +3340,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-IL-state_house-43,general,anna-moeller,Anna Moeller,Anna Moeller,D,,D,11274,1,1,klarner_slers
 2022-IL-state_house-43,general,angela-hallock-nowak,Angela Hallock Nowak,Angela Hallock Nowak,R,,R,6377,,,klarner_slers
 2022-IL-state_house-44,general,fred-crespo,Fred Crespo,Fred Crespo,D,,D,14192,1,1,klarner_slers
-2022-IL-state_house-44,general,patrick-thomasbrouillette,Patrick Thomasbrouillette,Patrick Thomasbrouillette,R,,R,8130,,,klarner_slers
+2022-IL-state_house-44,general,patrick-thomas-brouillette,Patrick Thomas Brouillette,Patrick Thomasbrouillette,R,,R,8130,,,klarner_slers
 2022-IL-state_house-45,general,jenn-ladisch-douglass,Jenn Ladisch Douglass,Jenn Ladisch Douglass,D,,D,21960,,1,klarner_slers
 2022-IL-state_house-45,general,deanne-marie-mazzochi,Deanne Marie Mazzochi,Deanne Marie Mazzochi,R,,R,21596,1,,klarner_slers
 2022-IL-state_house-46,general,diane-blair-sherlock,Diane Blair-Sherlock,Diane Blair-Sherlock,D,,D,16054,,1,klarner_slers
@@ -3650,7 +3650,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-IN-state_house-54,general,cory-criswell,Cory Criswell,Cory Criswell,R,,R,13886,,1,klarner_slers
 2022-IN-state_house-54,general,nan-polk,Nan Polk,Nan Polk,D,,D,4955,,,klarner_slers
 2022-IN-state_house-55,general,lindsay-patterson,Lindsay Patterson,Lindsay Patterson,R,,R,17233,,1,klarner_slers
-2022-IN-state_house-56,general,brad-barrett-in,Brad Barrett,Brad Barrett,R,,R,11764,1,1,klarner_slers
+2022-IN-state_house-56,general,brad-barrett,Brad Barrett,Brad Barrett,R,,R,11764,1,1,klarner_slers
 2022-IN-state_house-56,general,yvonne-washington,Yvonne Washington,C. Yvonne Washington,D,,D,5057,,,klarner_slers
 2022-IN-state_house-57,general,craig-haggard,Craig Haggard,Craig Haggard,R,,R,14055,,1,klarner_slers
 2022-IN-state_house-58,general,michelle-davis,Michelle Davis,Michelle Davis,R,,R,12112,1,1,klarner_slers
@@ -3702,7 +3702,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-IN-state_house-83,general,chris-judy,Chris Judy,Christopher N. Judy,R,,R,17676,1,1,klarner_slers
 2022-IN-state_house-84,general,bob-morris,Bob Morris,Bob Morris,R,,R,13824,1,1,klarner_slers
 2022-IN-state_house-85,general,dave-heine,Dave Heine,Dave Heine,R,,R,16131,1,1,klarner_slers
-2022-IN-state_house-86,general,edward-delaney,Edward Delaney,Edward O. Delaney,D,,D,19191,1,1,klarner_slers
+2022-IN-state_house-86,general,ed-delaney,Ed DeLaney,Edward O. Delaney,D,,D,19191,1,1,klarner_slers
 2022-IN-state_house-86,general,mark-small,Mark Small,Mark Small,R,,R,7709,,,klarner_slers
 2022-IN-state_house-87,general,carey-hamilton,Carey Hamilton,Carey Hamilton,D,,D,15477,1,1,klarner_slers
 2022-IN-state_house-87,general,jordan-davis,Jordan Davis,Jordan A. Davis,R,,R,9124,,,klarner_slers
@@ -3758,7 +3758,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-IN-state_senate-4,general,jeff-larson-in,Jeff Larson,Jeff Larson,R,,R,18500,,,klarner_slers
 2022-IN-state_senate-41,general,greg-walker,Greg Walker,Greg Walker,R,,R,24698,1,1,klarner_slers
 2022-IN-state_senate-41,general,bryan-munoz,Bryan Munoz,Bryan Munoz,D,,D,11729,,,klarner_slers
-2022-IN-state_senate-43,general,chip-perfect,Chip Perfect,Chip Perfect,R,,R,30804,1,1,klarner_slers
+2022-IN-state_senate-43,general,clyde-allen-perfect,Clyde Allen Perfect,Chip Perfect,R,,R,30804,1,1,klarner_slers
 2022-IN-state_senate-45,general,chris-garten,Chris Garten,Chris Garten,R,,R,25767,1,1,klarner_slers
 2022-IN-state_senate-45,general,nick-marshall-in,Nick Marshall,Nick Marshall,D,,D,15746,,,klarner_slers
 2022-IN-state_senate-46,general,andrea-hunley,Andrea Hunley,Andrea Hunley,D,,D,19503,,1,klarner_slers
@@ -3872,7 +3872,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-KS-state_house-31,general,louis-ruiz,Louis Ruiz,Louis E. Ruiz,D,,D,3290,1,1,klarner_slers
 2022-KS-state_house-31,general,dennis-grindel,Dennis Grindel,Dennis Grindel,R,,R,1170,,,klarner_slers
 2022-KS-state_house-32,general,pam-curtis,Pam Curtis,Pam Curtis,D,,D,1857,1,1,klarner_slers
-2022-KS-state_house-33,general,mike-thompson-ks,Mike Thompson,Mike Thompson,R,,R,3350,,1,klarner_slers
+2022-KS-state_house-33,general,mike-thompson-ks-2,Mike Thompson,Mike Thompson,R,,R,3350,,1,klarner_slers
 2022-KS-state_house-33,general,bill-hutton,Bill Hutton,Bill Hutton,D,,D,2983,,,klarner_slers
 2022-KS-state_house-34,general,valdenia-winn,Valdenia Winn,Valdenia C. Winn,D,,D,2572,1,1,klarner_slers
 2022-KS-state_house-34,general,pepe-cabrera,Pepe Cabrera,Pepe Cabrera,R,,R,666,,,klarner_slers
@@ -3965,7 +3965,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-KS-state_house-87,general,chris-strong,Chris Strong,Chris Strong,D,,D,3886,,,klarner_slers
 2022-KS-state_house-88,general,sandy-pickert,Sandy Pickert,Sandy Pickert,R,,R,3022,,1,klarner_slers
 2022-KS-state_house-88,general,chuck-schmidt,Chuck Schmidt,Chuck Schmidt,D,,D,2908,,,klarner_slers
-2022-KS-state_house-89,general,k-c-ohaebosim,K.C. Ohaebosim,K. C. Ohaebosim,D,,D,4547,1,1,klarner_slers
+2022-KS-state_house-89,general,kc-ohaebosim,KC Ohaebosim,K. C. Ohaebosim,D,,D,4547,1,1,klarner_slers
 2022-KS-state_house-9,general,fred-gardner,Fred Gardner,Fred Gardner,R,,R,6101,,1,klarner_slers
 2022-KS-state_house-9,general,alana-cloutier,Alana Cloutier,Alana Cloutier,D,,D,2127,,,klarner_slers
 2022-KS-state_house-90,general,carl-maughan,Carl Maughan,Carl Maughan,R,,R,6683,,1,klarner_slers
@@ -4124,7 +4124,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-KY-state_house-8,general,pam-dossett,Pam Dossett,Pam Dossett,D,,D,4477,,,klarner_slers
 2022-KY-state_house-80,general,david-meade,David Meade,David Meade,R,,R,11696,1,1,klarner_slers
 2022-KY-state_house-81,general,deanna-frazier,Deanna Frazier,Deanna Frazier,R,,R,12088,1,1,klarner_slers
-2022-KY-state_house-82,general,nicolas-wilson,Nicolas Wilson,Nicolas Wilson,R,,R,10257,,1,klarner_slers
+2022-KY-state_house-82,general,nick-wilson-ky,Nick Wilson,Nicolas Wilson,R,,R,10257,,1,klarner_slers
 2022-KY-state_house-83,general,josh-branscum,Josh Branscum,Joshua Branscum,R,,R,13055,1,1,klarner_slers
 2022-KY-state_house-84,general,chris-fugate,Chris Fugate,Chris Fugate,R,,R,8676,1,1,klarner_slers
 2022-KY-state_house-84,general,theresa-napier-combs,Theresa Napier Combs,Theresa Napier Combs,D,,D,3918,,,klarner_slers
@@ -4177,7 +4177,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-KY-state_senate-34,general,susan-cintra,Susan Cintra,Susan Cintra,D,,D,17322,,,klarner_slers
 2022-KY-state_senate-36,general,julie-raque-adams,Julie Raque Adams,Julie Raque Adams,R,,R,36851,1,1,klarner_slers
 2022-KY-state_senate-38,general,mike-nemes,Mike Nemes,Mike Nemes,R,,R,26769,,1,klarner_slers
-2022-KY-state_senate-4,general,robert-mills-ky,Robert Mills,Robert M. Mills,R,,R,25141,1,1,klarner_slers
+2022-KY-state_senate-4,general,robby-mills,Robby Mills,Robert M. Mills,R,,R,25141,1,1,klarner_slers
 2022-KY-state_senate-4,general,bruce-pritchett,Bruce Pritchett,Bruce A. Pritchett,D,,D,12585,,,klarner_slers
 2022-KY-state_senate-6,general,lindsey-tichenor,Lindsey Tichenor,Lindsey Tichenor,R,,R,31111,,1,klarner_slers
 2022-KY-state_senate-6,general,brian-easley,Brian Easley,Brian Joseph Easley,O,,O,1797,,,klarner_slers
@@ -4332,7 +4332,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-MA-state_house-28th_Middlesex,general,michael-marchese,Michael Marchese,Michael K. Marchese,O,,O,1943,,,klarner_slers
 2022-MA-state_house-29th_Middlesex,general,steve-owens-ma,Steve Owens,Steven C. Owens,D,,D,14817,1,1,klarner_slers
 2022-MA-state_house-2nd_Barnstable,general,kip-diggs,Kip Diggs,Kip A. Diggs,D,,D,11664,1,1,klarner_slers
-2022-MA-state_house-2nd_Barnstable,general,william-buffingtonpeters,William Buffingtonpeters,William Buffingtonpeters,R,,R,7098,,,klarner_slers
+2022-MA-state_house-2nd_Barnstable,general,william-buffington-peters,William Buffington Peters,William Buffingtonpeters,R,,R,7098,,,klarner_slers
 2022-MA-state_house-2nd_Berkshire,general,tricia-farley-bouvier,Tricia Farley-Bouvier,Tricia Farley-Bouvier,D,,D,10883,1,1,klarner_slers
 2022-MA-state_house-2nd_Bristol,general,jim-hawkins,Jim Hawkins,James K. Hawkins,D,,D,8468,1,1,klarner_slers
 2022-MA-state_house-2nd_Bristol,general,steven-escobar,Steven Escobar,Steven Joseph Escobar,R,,R,5516,,,klarner_slers
@@ -4364,10 +4364,10 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-MA-state_house-3rd_Barnstable,general,dave-vieira,Dave Vieira,David T. Vieira,R,,R,12715,1,1,klarner_slers
 2022-MA-state_house-3rd_Barnstable,general,kathleen-fox-alfano,Kathleen Fox Alfano,Kathleen Fox Alfano,D,,D,10227,,,klarner_slers
 2022-MA-state_house-3rd_Berkshire,general,william-pignatelli,William Pignatelli,William Pignatelli,D,,D,16340,1,1,klarner_slers
-2022-MA-state_house-3rd_Berkshire,general,michael-silviolavery,Michael Silviolavery,Michael Silviolavery,O,,O,1698,,,klarner_slers
+2022-MA-state_house-3rd_Berkshire,general,michael-lavery,Michael Lavery,Michael Silviolavery,O,,O,1698,,,klarner_slers
 2022-MA-state_house-3rd_Bristol,general,carol-doherty,Carol Doherty,Carol A. Doherty,D,,D,8011,1,1,klarner_slers
 2022-MA-state_house-3rd_Bristol,general,christopher-coute,Christopher Coute,Christopher P. Coute,R,,R,6036,,,klarner_slers
-2022-MA-state_house-3rd_Essex,general,andres-vargas,Andres Vargas,Andres X. Vargas,D,,D,9176,1,1,klarner_slers
+2022-MA-state_house-3rd_Essex,general,andy-vargas,Andy Vargas,Andres X. Vargas,D,,D,9176,1,1,klarner_slers
 2022-MA-state_house-3rd_Hampden,general,nick-boldyga,Nick Boldyga,Nicholas A. Boldyga,R,,R,11093,1,1,klarner_slers
 2022-MA-state_house-3rd_Hampden,general,anthony-russo,Anthony Russo,Anthony J. Russo,D,,D,7397,,,klarner_slers
 2022-MA-state_house-3rd_Hampshire,general,mindy-domb,Mindy Domb,Mindy Domb,D,,D,8333,1,1,klarner_slers
@@ -4698,7 +4698,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-MD-state_house-40,general,marlon-amprey,Marlon Amprey,Marlon D. Amprey,D,,D,19778,,1,klarner_slers
 2022-MD-state_house-40,general,zulieka-baysmore,Zulieka Baysmore,Zulieka A. Baysmore,R,,R,2852,,,klarner_slers
 2022-MD-state_house-41,general,dalya-attar,Dalya Attar,Dalya Attar,D,,D,26438,1,1,klarner_slers
-2022-MD-state_house-41,general,s-i-rosenberg,S. I. Rosenberg,S. I. Rosenberg,D,,D,25557,1,1,klarner_slers
+2022-MD-state_house-41,general,sandy-rosenberg,Sandy Rosenberg,S. I. Rosenberg,D,,D,25557,1,1,klarner_slers
 2022-MD-state_house-41,general,tony-bridges,Tony Bridges,Tony Bridges,D,,D,24782,1,1,klarner_slers
 2022-MD-state_house-41,general,scott-graham,Scott Graham,Scott Graham,R,,R,4240,,,klarner_slers
 2022-MD-state_house-42A,general,nino-mangione,Nino Mangione,Nino Mangione,R,,R,12009,1,1,klarner_slers
@@ -5464,7 +5464,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-MI-state_house-93,general,jeffrey-lockwood,Jeffrey Lockwood,Jeffrey Lockwood,D,,D,14215,,,klarner_slers
 2022-MI-state_house-94,general,amos-o-neal,Amos O'Neal,Amos Oneal,D,,D,21141,1,1,klarner_slers
 2022-MI-state_house-94,general,james-shepler,James Shepler,James Shepler,R,,R,9749,,,klarner_slers
-2022-MI-state_house-95,general,bill-schuette,Bill Schuette,Bill G. Schuette,R,,R,26718,,1,klarner_slers
+2022-MI-state_house-95,general,bill-g-schuette,Bill G. Schuette,Bill G. Schuette,R,,R,26718,,1,klarner_slers
 2022-MI-state_house-95,general,matthew-dawson-mi,Matthew Dawson,Matthew Dawson,D,,D,17379,,,klarner_slers
 2022-MI-state_house-96,general,timmy-beson,Timmy Beson,Timothy Beson,R,,R,23373,1,1,klarner_slers
 2022-MI-state_house-96,general,kim-coonan,Kim Coonan,Kim J. Coonan,D,,D,18881,,,klarner_slers
@@ -5780,7 +5780,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-MN-state_house-54A,general,erik-mortensen,Erik Mortensen,Erik Mortensen,R,,R,6923,1,,klarner_slers
 2022-MN-state_house-54B,general,ben-bakeberg,Ben Bakeberg,Ben Bakeberg,R,,R,12317,,1,klarner_slers
 2022-MN-state_house-54B,general,brendan-van-alstyne,Brendan van Alstyne,Brendan van Alstyne,D,,D,7962,,,klarner_slers
-2022-MN-state_house-55A,general,jess-hanson,Jess Hanson,Jess Hanson,D,,D,9668,1,1,klarner_slers
+2022-MN-state_house-55A,general,jessica-hanson,Jessica Hanson,Jess Hanson,D,,D,9668,1,1,klarner_slers
 2022-MN-state_house-55A,general,gabriela-kroetch,Gabriela Kroetch,Gabriela Kroetch,R,,R,8549,,,klarner_slers
 2022-MN-state_house-55B,general,kaela-berg,Kaela Berg,Kaela Berg,D,,D,9288,1,1,klarner_slers
 2022-MN-state_house-55B,general,van-holston,Van Holston,Van Holston,R,,R,6601,,,klarner_slers
@@ -6133,7 +6133,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-MO-state_house-32,general,janice-brill,Janice Brill,Janice Brill,D,,D,3991,,,klarner_slers
 2022-MO-state_house-33,general,chris-sander,Chris Sander,Chris Sander,R,,R,10449,1,1,klarner_slers
 2022-MO-state_house-34,general,kemp-strickler,Kemp Strickler,Kemp Strickler,D,,D,6645,,1,klarner_slers
-2022-MO-state_house-34,general,j-c-crossley,J. C. Crossley,J. C. Crossley,R,,R,6600,,,klarner_slers
+2022-MO-state_house-34,general,jc-crossley,JC Crossley,J. C. Crossley,R,,R,6600,,,klarner_slers
 2022-MO-state_house-35,general,keri-ingle,Keri Ingle,Keri Ingle,D,,D,8869,1,1,klarner_slers
 2022-MO-state_house-35,general,john-burrows,John Burrows,John Burrows,R,,R,6642,,,klarner_slers
 2022-MO-state_house-36,general,anthony-ealy,Anthony Ealy,Anthony Ealy,D,,D,6548,,1,klarner_slers
@@ -6345,12 +6345,12 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-MT-state_house-4,general,kimberly-pinter,Kimberly Pinter,Kimberly Pinter,D,,D,1342,,,klarner_slers
 2022-MT-state_house-40,general,greg-oblander,Greg Oblander,Greg Oblander,R,,R,4029,,1,klarner_slers
 2022-MT-state_house-41,general,paul-green-mt,Paul Green,Paul Green,R,,R,1230,,1,klarner_slers
-2022-MT-state_house-41,general,rynalea-whitemanpena,Rynalea Whitemanpena,Rynalea Whitemanpena,D,,D,930,1,,klarner_slers
+2022-MT-state_house-41,general,rynalea-whiteman-pena,Rynalea Whiteman Pena,Rynalea Whitemanpena,D,,D,930,1,,klarner_slers
 2022-MT-state_house-42,general,sharon-stewart-peregoy,Sharon Stewart Peregoy,Sharon Stewart Peregoy,D,,D,1374,1,1,klarner_slers
 2022-MT-state_house-42,general,virginia-mcdonald,Virginia McDonald,Virginia McDonald,R,,R,1225,,,klarner_slers
 2022-MT-state_house-43,general,kerri-seekins-crowe,Kerri Seekins-Crowe,Kerri Seekins-Crowe,R,,R,2998,1,1,klarner_slers
 2022-MT-state_house-44,general,larry-brewster,Larry Brewster,Larry Brewster,R,,R,2377,1,1,klarner_slers
-2022-MT-state_house-44,general,melissa-smith,Melissa Smith,Melissa Smith,D,,D,1309,,,klarner_slers
+2022-MT-state_house-44,general,melissa-smith-mt-2,Melissa Smith,Melissa Smith,D,,D,1309,,,klarner_slers
 2022-MT-state_house-45,general,katie-zolnikov,Katie Zolnikov,Katie Zolnikov,R,,R,3564,1,1,klarner_slers
 2022-MT-state_house-46,general,bill-mercer,Bill Mercer,Bill Mercer,R,,R,3204,1,1,klarner_slers
 2022-MT-state_house-46,general,tim-warburton,Tim Warburton,Tim Warburton,D,,D,1811,,,klarner_slers
@@ -7067,8 +7067,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-NH-house-1,general,karoline-leavitt,Karoline Leavitt,Karoline Leavitt,R,,R,142229,,,site_files_2026-12
 2022-NH-house-2,general,ann-kuster,Ann Kuster,Ann Kuster,D,,D,171636,1,1,site_files_2026-12
 2022-NH-house-2,general,robert-burns,Robert Burns,Robert Burns,R,,R,135579,,,site_files_2026-12
-2022-NH-senate,general,maggie-hassan,Maggie Hassan,Maggie Hassan,D,,D,332490,1,1,site_files_2026-12
-2022-NH-senate,general,don-bolduc,Don Bolduc,Don Bolduc,R,,R,275631,,,site_files_2026-12
+2022-NH-senate,general,maggie-hassan,Maggie Hassan,Maggie Hassan,D,,D,332490,1,1,wikipedia
+2022-NH-senate,general,don-bolduc,Don Bolduc,Don Bolduc,R,,R,275631,,,wikipedia
 2022-NH-senate,general,,Other candidates,,O,,O,12854,,,site_files_2026-12
 2022-NH-state_house-BE1,general,tom-ploszaj,Tom Ploszaj,Tom Ploszaj,R,,R,1053,,1,nh_sos
 2022-NH-state_house-BE1,general,sean-kavanagh,Sean Kavanagh,Sean Kavanagh,R,,R,892,,,nh_sos
@@ -7451,7 +7451,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-NH-state_house-HI21,general,jeff-goley,Jeff Goley,Jeff Goley,D,,D,2527,,1,nh_sos
 2022-NH-state_house-HI21,general,christine-seibert,Christine Seibert,Christine Seibert,D,,D,2459,,1,nh_sos
 2022-NH-state_house-HI21,general,fromuth-gus,Fromuth Gus,"Fromuth, Gus",R,,R,1676,,,nh_sos
-2022-NH-state_house-HI21,general,a-fromuth,A. Fromuth,A. Fromuth,R,,R,1612,,,nh_sos
+2022-NH-state_house-HI21,general,andrew-fromuth,Andrew Fromuth,A. Fromuth,R,,R,1612,,,nh_sos
 2022-NH-state_house-HI21,general,,Write-in,Write-in,O,,O,5,,,nh_sos
 2022-NH-state_house-HI22,general,patricia-cornell,Patricia Cornell,Patricia Cornell,D,,D,1225,,1,nh_sos
 2022-NH-state_house-HI22,general,nicole-leapley,Nicole Leapley,Nicole Leapley,D,,D,1196,,1,nh_sos
@@ -7631,7 +7631,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-NH-state_house-ME2,general,,Write-in,Write-in,O,,O,0,,,nh_sos
 2022-NH-state_house-ME20,general,eric-gallager,Eric Gallager,Eric Gallager,D,,D,1085,,1,nh_sos
 2022-NH-state_house-ME20,general,,Write-in,Write-in,O,,O,13,,,nh_sos
-2022-NH-state_house-ME21,general,t-soucy,T. Soucy,T. Soucy,D,,D,1631,,1,nh_sos
+2022-NH-state_house-ME21,general,timothy-soucy,Timothy Soucy,T. Soucy,D,,D,1631,,1,nh_sos
 2022-NH-state_house-ME21,general,bob-bertrand,Bob Bertrand,Robert G. Bertrand,R,,R,674,,,nh_sos
 2022-NH-state_house-ME21,general,,Write-in,Write-in,O,,O,3,,,nh_sos
 2022-NH-state_house-ME22,general,james-roesener,James Roesener,James Leon Roesener,D,,D,954,,1,nh_sos
@@ -7741,7 +7741,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-NH-state_house-RO13,general,erica-layon,Erica Layon,Erica Layon,R,,R,5364,,1,nh_sos
 2022-NH-state_house-RO13,general,david-milz,David Milz,David Milz,R,,R,5340,,1,nh_sos
 2022-NH-state_house-RO13,general,elizabeth-greenberg,Elizabeth Greenberg,Elizabeth Greenberg,D,,D,4868,,,nh_sos
-2022-NH-state_house-RO13,general,ellen-gallo,Ellen Gallo,Ellen Gallo,D,,D,4851,,,nh_sos
+2022-NH-state_house-RO13,general,elle-gallo,Elle Gallo,Ellen Gallo,D,,D,4851,,,nh_sos
 2022-NH-state_house-RO13,general,craig-cunningham,Craig Cunningham,Craig Cunningham,D,,D,4771,,,nh_sos
 2022-NH-state_house-RO13,general,gaskill,Gaskill,Gaskill,D,,D,4652,,,nh_sos
 2022-NH-state_house-RO13,general,diana-west,Diana West,Diana West,D,,D,4614,,,nh_sos
@@ -7882,7 +7882,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-NH-state_house-RO35,general,julius-soti,Julius Soti,Julius F. Soti,R,,R,10366,,1,nh_sos
 2022-NH-state_house-RO35,general,katy-gehling,Katy Gehling,Katy Gehling,D,,D,8266,,,nh_sos
 2022-NH-state_house-RO35,general,,Write-in,Write-in,O,,O,16,,,nh_sos
-2022-NH-state_house-RO36,general,j-d-bernardy,J.D. Bernardy,J. D. Bernardy,R,,R,4920,,1,nh_sos
+2022-NH-state_house-RO36,general,jd-bernardy,JD Bernardy,J. D. Bernardy,R,,R,4920,,1,nh_sos
 2022-NH-state_house-RO36,general,elizabeth-kosta,Elizabeth Kosta,Elizabeth Kosta,D,,D,3723,,,nh_sos
 2022-NH-state_house-RO36,general,,Write-in,Write-in,O,,O,3,,,nh_sos
 2022-NH-state_house-RO37,general,david-meuse,David Meuse,David Meuse,D,,D,4265,,1,nh_sos
@@ -8405,85 +8405,85 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-NY-governor,general,kathy-hochul,Kathy Hochul,Kathy Hochul,D,,D,3140415,appointed,1,site_files_2026-12
 2022-NY-governor,general,lee-zeldin,Lee Zeldin,Lee Zeldin,R,,R,2762581,,,site_files_2026-12
 2022-NY-governor,general,,Other candidates,,O,,O,35,,,site_files_2026-12
-2022-NY-house-1,general,bridget-fleming,Bridget Fleming,Bridget Fleming,D,,D,141907,,,site_files_2026-12
-2022-NY-house-1,general,nick-lalota,Nick LaLota,Nicholas LaLota,R,,R,177040,,1,site_files_2026-12
+2022-NY-house-1,general,bridget-fleming,Bridget Fleming,Bridget Fleming,D,,D,141907,,,wikipedia
+2022-NY-house-1,general,nick-lalota,Nick LaLota,Nicholas LaLota,R,,R,177040,,1,wikipedia
 2022-NY-house-1,general,,Other candidates,,O,,O,48,,,site_files_2026-12
 2022-NY-house-10,general,daniel-goldman,Daniel Goldman,Daniel Goldman,D,,D,160582,,1,site_files_2026-12
-2022-NY-house-10,general,benine-hamdan,Benine Hamdan,Benine Hamdan,R,,R,29058,,,site_files_2026-12
+2022-NY-house-10,general,benine-hamdan,Benine Hamdan,Benine Hamdan,R,,R,29058,,,wikipedia
 2022-NY-house-10,general,,Other candidates,,O,,O,2707,,,site_files_2026-12
 2022-NY-house-11,general,max-rose,Max Rose,Max Rose,D,,D,71801,,,site_files_2026-12
-2022-NY-house-11,general,nicole-malliotakis,Nicole Malliotakis,Nicole Malliotakis,R,,R,115992,1,1,site_files_2026-12
+2022-NY-house-11,general,nicole-malliotakis,Nicole Malliotakis,Nicole Malliotakis,R,,R,115992,1,1,wikipedia
 2022-NY-house-11,general,,Other candidates,,O,,O,306,,,site_files_2026-12
-2022-NY-house-12,general,jerrold-nadler,Jerrold Nadler,Jerrold Nadler,D,,D,200890,1,1,site_files_2026-12
-2022-NY-house-12,general,michael-zumbluskas,Michael Zumbluskas,Michael Zumbluskas,R,,R,44173,,,site_files_2026-12
+2022-NY-house-12,general,jerrold-nadler,Jerrold Nadler,Jerrold Nadler,D,,D,200890,1,1,wikipedia
+2022-NY-house-12,general,michael-zumbluskas,Michael Zumbluskas,Michael Zumbluskas,R,,R,44173,,,wikipedia
 2022-NY-house-12,general,,Other candidates,,O,,O,1042,,,site_files_2026-12
 2022-NY-house-13,general,adriano-espaillat,Adriano Espaillat,Adriano Espaillat,D,,D,116589,1,1,site_files_2026-12
 2022-NY-house-13,general,,Other candidates,,O,,O,1257,,,site_files_2026-12
-2022-NY-house-14,general,alexandria-ocasio-cortez,Alexandria Ocasio-Cortez,Alexandria Ocasio-Cortez,D,,D,82453,1,1,site_files_2026-12
+2022-NY-house-14,general,alexandria-ocasio-cortez,Alexandria Ocasio-Cortez,Alexandria Ocasio-Cortez,D,,D,82453,1,1,wikipedia
 2022-NY-house-14,general,tina-forte,Tina Forte,Tina Forte,R,,R,31935,,,site_files_2026-12
 2022-NY-house-14,general,,Other candidates,,O,,O,2402,,,site_files_2026-12
 2022-NY-house-15,general,ritchie-torres,Ritchie Torres,Ritchie Torres,D,,D,76406,1,1,site_files_2026-12
 2022-NY-house-15,general,stylo-sapaskis,Stylo Sapaskis,Stylo Sapaskis,R,,R,15882,,,site_files_2026-12
-2022-NY-house-16,general,jamaal-bowman,Jamaal Bowman,Jamaal Bowman,D,,D,133567,1,1,site_files_2026-12
+2022-NY-house-16,general,jamaal-bowman,Jamaal Bowman,Jamaal Bowman,D,,D,133567,1,1,wikipedia
 2022-NY-house-16,general,miriam-flisser,Miriam Flisser,Miriam Flisser,R,,R,74156,,,site_files_2026-12
 2022-NY-house-16,general,,Other candidates,,O,,O,205,,,site_files_2026-12
-2022-NY-house-17,general,sean-patrick-maloney,Sean Patrick Maloney,Sean Patrick Maloney,D,,D,141730,1,,site_files_2026-12
-2022-NY-house-17,general,mike-lawler,Mike Lawler,Mike Lawler,R,,R,143550,,1,site_files_2026-12
+2022-NY-house-17,general,sean-patrick-maloney,Sean Patrick Maloney,Sean Patrick Maloney,D,,D,141730,1,,wikipedia
+2022-NY-house-17,general,mike-lawler,Mike Lawler,Mike Lawler,R,,R,143550,,1,wikipedia
 2022-NY-house-17,general,,Other candidates,,O,,O,150,,,site_files_2026-12
-2022-NY-house-18,general,patrick-ryan,Patrick Ryan,Patrick Ryan,D,,D,135245,1,1,site_files_2026-12
-2022-NY-house-18,general,colin-schmitt,Colin Schmitt,Colin Schmitt,R,,R,131653,,,site_files_2026-12
+2022-NY-house-18,general,patrick-ryan,Patrick Ryan,Patrick Ryan,D,,D,135245,1,1,wikipedia
+2022-NY-house-18,general,colin-schmitt,Colin Schmitt,Colin Schmitt,R,,R,131653,,,wikipedia
 2022-NY-house-18,general,,Other candidates,,O,,O,155,,,site_files_2026-12
-2022-NY-house-19,general,josh-riley,Josh Riley,Josh Riley,D,,D,141509,,,site_files_2026-12
-2022-NY-house-19,general,marc-molinaro,Marc Molinaro,Marcus Molinaro,R,,R,146004,,1,site_files_2026-12
+2022-NY-house-19,general,josh-riley,Josh Riley,Josh Riley,D,,D,141509,,,wikipedia
+2022-NY-house-19,general,marc-molinaro,Marc Molinaro,Marcus Molinaro,R,,R,146004,,1,wikipedia
 2022-NY-house-19,general,,Other candidates,,O,,O,105,,,site_files_2026-12
 2022-NY-house-19-special,general,patrick-ryan,Patrick Ryan,Pat Ryan,D,Democratic,D,66088,,1,wikipedia
 2022-NY-house-19-special,general,marc-molinaro,Marc Molinaro,Marc Molinaro,R,Republican,R,63010,,,wikipedia
 2022-NY-house-19-special,general,,Other candidates,,O,,O,96,,,wikipedia
-2022-NY-house-2,general,jackie-gordon,Jackie Gordon,Jackie Gordon,D,,D,97774,,,site_files_2026-12
-2022-NY-house-2,general,andrew-garbarino,Andrew Garbarino,Andrew Garbarino,R,,R,151178,1,1,site_files_2026-12
+2022-NY-house-2,general,jackie-gordon,Jackie Gordon,Jackie Gordon,D,,D,97774,,,wikipedia
+2022-NY-house-2,general,andrew-garbarino,Andrew Garbarino,Andrew Garbarino,R,,R,151178,1,1,wikipedia
 2022-NY-house-2,general,,Other candidates,,O,,O,80,,,site_files_2026-12
-2022-NY-house-20,general,paul-tonko,Paul Tonko,Paul Tonko,D,,D,160420,1,1,site_files_2026-12
-2022-NY-house-20,general,elizabeth-joy,Elizabeth Joy,Elizabeth Joy,R,,R,130869,,,site_files_2026-12
+2022-NY-house-20,general,paul-tonko,Paul Tonko,Paul Tonko,D,,D,160420,1,1,wikipedia
+2022-NY-house-20,general,elizabeth-joy,Elizabeth Joy,Elizabeth Joy,R,,R,130869,,,wikipedia
 2022-NY-house-20,general,,Other candidates,,O,,O,144,,,site_files_2026-12
-2022-NY-house-21,general,matt-castelli,Matt Castelli,Matt Castelli,D,,D,116421,,,site_files_2026-12
-2022-NY-house-21,general,elise-stefanik,Elise Stefanik,Elise Stefanik,R,,R,168579,1,1,site_files_2026-12
+2022-NY-house-21,general,matt-castelli,Matt Castelli,Matt Castelli,D,,D,116421,,,wikipedia
+2022-NY-house-21,general,elise-stefanik,Elise Stefanik,Elise Stefanik,R,,R,168579,1,1,wikipedia
 2022-NY-house-22,general,francis-conole,Francis Conole,Francis Conole,D,,D,132913,,,site_files_2026-12
-2022-NY-house-22,general,brandon-williams,Brandon Williams,Brandon Williams,R,,R,135544,,1,site_files_2026-12
+2022-NY-house-22,general,brandon-williams,Brandon Williams,Brandon Williams,R,,R,135544,,1,wikipedia
 2022-NY-house-22,general,,Other candidates,,O,,O,151,,,site_files_2026-12
 2022-NY-house-23,general,max-della-pia,Max Della Pia,Max Della Pia,D,,D,104114,,,site_files_2026-12
-2022-NY-house-23,general,nick-langworthy,Nick Langworthy,Nick Langworthy,R,,R,192694,,1,site_files_2026-12
+2022-NY-house-23,general,nick-langworthy,Nick Langworthy,Nick Langworthy,R,,R,192694,,1,wikipedia
 2022-NY-house-23,general,,Other candidates,,O,,O,233,,,site_files_2026-12
 2022-NY-house-23-special,general,joe-sempolinski,Joe Sempolinski,Joe Sempolinski,R,Republican,R,38749,,1,wikipedia
 2022-NY-house-23-special,general,max-della-pia,Max Della Pia,Max Della Pia,D,Democratic,D,34001,,,wikipedia
 2022-NY-house-23-special,general,,Other candidates,,O,,O,218,,,wikipedia
 2022-NY-house-24,general,steven-holden,Steven Holden,Steven Holden,D,,D,95028,,,site_files_2026-12
-2022-NY-house-24,general,claudia-tenney,Claudia Tenney,Claudia Tenney,R,,R,182054,1,1,site_files_2026-12
+2022-NY-house-24,general,claudia-tenney,Claudia Tenney,Claudia Tenney,R,,R,182054,1,1,wikipedia
 2022-NY-house-24,general,,Other candidates,,O,,O,171,,,site_files_2026-12
-2022-NY-house-25,general,joseph-morelle,Joseph Morelle,Joseph Morelle,D,,D,152022,1,1,site_files_2026-12
-2022-NY-house-25,general,la-ron-singletary,La'Ron Singletary,La'Ron Singletary,R,,R,130190,,,site_files_2026-12
+2022-NY-house-25,general,joseph-morelle,Joseph Morelle,Joseph Morelle,D,,D,152022,1,1,wikipedia
+2022-NY-house-25,general,la-ron-singletary,La'Ron Singletary,La'Ron Singletary,R,,R,130190,,,wikipedia
 2022-NY-house-25,general,,Other candidates,,O,,O,132,,,site_files_2026-12
-2022-NY-house-26,general,brian-higgins,Brian Higgins,Brian Higgins,D,,D,156883,1,1,site_files_2026-12
-2022-NY-house-26,general,steven-sams,Steven Sams,Steven Sams,R,,R,88339,,,site_files_2026-12
+2022-NY-house-26,general,brian-higgins,Brian Higgins,Brian Higgins,D,,D,156883,1,1,wikipedia
+2022-NY-house-26,general,steven-sams,Steven Sams,Steven Sams,R,,R,88339,,,wikipedia
 2022-NY-house-26,general,,Other candidates,,O,,O,149,,,site_files_2026-12
-2022-NY-house-3,general,robert-zimmerman,Robert Zimmerman,Robert Zimmerman,D,,D,125404,,,site_files_2026-12
-2022-NY-house-3,general,george-santos,George Santos,George Santos,R,,R,145824,,1,site_files_2026-12
+2022-NY-house-3,general,robert-zimmerman,Robert Zimmerman,Robert Zimmerman,D,,D,125404,,,wikipedia
+2022-NY-house-3,general,george-santos,George Santos,George Santos,R,,R,145824,,1,wikipedia
 2022-NY-house-3,general,,Other candidates,,O,,O,103,,,site_files_2026-12
 2022-NY-house-4,general,laura-gillen,Laura Gillen,Laura Gillen,D,,D,130871,,,site_files_2026-12
-2022-NY-house-4,general,anthony-d-esposito,Anthony D'Esposito,Anthony D'Esposito,R,,R,140622,,1,site_files_2026-12
+2022-NY-house-4,general,anthony-d-esposito,Anthony D'Esposito,Anthony D'Esposito,R,,R,140622,,1,wikipedia
 2022-NY-house-4,general,,Other candidates,,O,,O,67,,,site_files_2026-12
 2022-NY-house-5,general,gregory-meeks,Gregory Meeks,Gregory Meeks,D,,D,104396,1,1,site_files_2026-12
-2022-NY-house-5,general,paul-king,Paul King,Paul King,R,,R,34407,,,site_files_2026-12
+2022-NY-house-5,general,paul-king,Paul King,Paul King,R,,R,34407,,,wikipedia
 2022-NY-house-5,general,,Other candidates,,O,,O,184,,,site_files_2026-12
 2022-NY-house-6,general,grace-meng,Grace Meng,Grace Meng,D,,D,85049,1,1,site_files_2026-12
-2022-NY-house-6,general,thomas-zmich,Thomas Zmich,Thomas Zmich,R,,R,47935,,,site_files_2026-12
+2022-NY-house-6,general,thomas-zmich,Thomas Zmich,Thomas Zmich,R,,R,47935,,,wikipedia
 2022-NY-house-6,general,,Other candidates,,O,,O,130,,,site_files_2026-12
-2022-NY-house-7,general,nydia-velazquez,Nydia Velázquez,Nydia Velázquez,D,,D,119473,1,1,site_files_2026-12
-2022-NY-house-7,general,juan-pagan,Juan Pagan,Juan Pagan,R,,R,28597,,,site_files_2026-12
+2022-NY-house-7,general,nydia-velazquez,Nydia Velázquez,Nydia Velázquez,D,,D,119473,1,1,wikipedia
+2022-NY-house-7,general,juan-pagan,Juan Pagan,Juan Pagan,R,,R,28597,,,wikipedia
 2022-NY-house-7,general,,Other candidates,,O,,O,234,,,site_files_2026-12
 2022-NY-house-8,general,hakeem-jeffries,Hakeem Jeffries,Hakeem Jeffries,D,,D,99079,1,1,site_files_2026-12
-2022-NY-house-8,general,yuri-dashevsky,Yuri Dashevsky,Yuri Dashevsky,R,,R,39060,,,site_files_2026-12
+2022-NY-house-8,general,yuri-dashevsky,Yuri Dashevsky,Yuri Dashevsky,R,,R,39060,,,wikipedia
 2022-NY-house-8,general,,Other candidates,,O,,O,191,,,site_files_2026-12
-2022-NY-house-9,general,yvette-clarke,Yvette Clarke,Yvette Clarke,D,,D,116970,1,1,site_files_2026-12
+2022-NY-house-9,general,yvette-clarke,Yvette Clarke,Yvette Clarke,D,,D,116970,1,1,wikipedia
 2022-NY-house-9,general,menachem-raitport,Menachem Raitport,Menachem Raitport,I,,R,26521,,,site_files_2026-12
 2022-NY-house-9,general,,Other candidates,,O,,O,362,,,site_files_2026-12
 2022-NY-senate,general,chuck-schumer,Chuck Schumer,Chuck Schumer,D,,D,3320561,1,1,site_files_2026-12
@@ -8566,7 +8566,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-NY-state_house-139,general,steve-hawley,Steve Hawley,Stephen M. Hawley,R,,R,38071,1,1,klarner_slers
 2022-NY-state_house-139,general,jennifer-keys,Jennifer Keys,Jennifer A. O. Keys,D,,D,11428,,,klarner_slers
 2022-NY-state_house-14,general,dave-mcdonough,Dave McDonough,David G. McDonough,R,,R,40365,1,1,klarner_slers
-2022-NY-state_house-14,general,dustin-scottginsberg,Dustin Scottginsberg,Dustin Scottginsberg,D,,D,21718,,,klarner_slers
+2022-NY-state_house-14,general,dustin-ginsberg,Dustin Ginsberg,Dustin Scottginsberg,D,,D,21718,,,klarner_slers
 2022-NY-state_house-140,general,bill-conrad,Bill Conrad,William C. Conrad III,D,,D,27647,1,1,klarner_slers
 2022-NY-state_house-140,general,scott-marciszewski,Scott Marciszewski,Scott A. Marciszewski,R,,R,19267,,,klarner_slers
 2022-NY-state_house-141,general,crystal-peoples-stokes,Crystal Peoples-Stokes,Crystal D. Peoples-Stokes,D,,D,24906,1,1,klarner_slers
@@ -8606,7 +8606,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-NY-state_house-21,general,judy-griffin,Judy Griffin,Judy A. Griffin,D,,D,25701,1,,klarner_slers
 2022-NY-state_house-22,general,michaelle-solages,Michaelle Solages,Michaelle C. Solages,D,,D,22910,1,1,klarner_slers
 2022-NY-state_house-22,general,cara-castronuova,Cara Castronuova,Cara J. Castronuova,R,,R,16682,,,klarner_slers
-2022-NY-state_house-23,general,stacey-g-phefferamato,Stacey G. Phefferamato,Stacey G. Phefferamato,D,,D,16185,1,1,klarner_slers
+2022-NY-state_house-23,general,stacey-pheffer-amato,Stacey Pheffer Amato,Stacey G. Phefferamato,D,,D,16185,1,1,klarner_slers
 2022-NY-state_house-23,general,thomas-p-sullivan,Thomas P. Sullivan,Thomas P. Sullivan,R,,R,16170,,,klarner_slers
 2022-NY-state_house-24,general,david-weprin,David Weprin,David I. Weprin,D,,D,15897,1,1,klarner_slers
 2022-NY-state_house-25,general,nily-rozic,Nily Rozic,Nily D. Rozic,D,,D,11752,1,1,klarner_slers
@@ -8631,7 +8631,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-NY-state_house-35,general,jeffrion-aubry,Jeffrion Aubry,Jeffrion L. Aubry,D,,D,10168,1,1,klarner_slers
 2022-NY-state_house-36,general,zohran-mamdani,Zohran Mamdani,Zohran Mamdani,D,,D,24090,1,1,klarner_slers
 2022-NY-state_house-37,general,juan-ardila,Juan Ardila,Juan Ardila,D,,D,22214,,1,klarner_slers
-2022-NY-state_house-38,general,jennifer-rajkumar,Jennifer Rajkumar,Jennifer Rajkumar,D,,D,11662,1,1,klarner_slers
+2022-NY-state_house-38,general,jenifer-rajkumar,Jenifer Rajkumar,Jennifer Rajkumar,D,,D,11662,1,1,klarner_slers
 2022-NY-state_house-39,general,catalina-cruz,Catalina Cruz,Catalina Cruz,D,,D,12309,1,1,klarner_slers
 2022-NY-state_house-4,general,edward-flood,Edward Flood,Edward A. Flood,R,,R,24199,,1,klarner_slers
 2022-NY-state_house-4,general,steven-englebright,Steven Englebright,Steven C. Englebright,D,,D,23503,1,,klarner_slers
@@ -9049,7 +9049,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-OH-state_house-70,general,brian-lampton,Brian Lampton,Brian Lampton,R,,R,29303,1,1,klarner_slers
 2022-OH-state_house-70,general,eric-price,Eric Price,Eric Price,D,,D,17340,,,klarner_slers
 2022-OH-state_house-71,general,bill-dean,Bill Dean,Bill Dean,R,,R,29300,1,1,klarner_slers
-2022-OH-state_house-71,general,james-harveyduffee,James Harveyduffee,James Harveyduffee,D,,D,11895,,,klarner_slers
+2022-OH-state_house-71,general,james-duffee,James Duffee,James Harveyduffee,D,,D,11895,,,klarner_slers
 2022-OH-state_house-72,general,gail-pavliga,Gail Pavliga,Gail Pavliga,R,,R,22693,1,1,klarner_slers
 2022-OH-state_house-72,general,kathleen-clyde,Kathleen Clyde,Kathleen Clyde,D,,D,21616,,,klarner_slers
 2022-OH-state_house-73,general,jeff-lare,Jeff LaRe,Jeff Lare,R,,R,33247,1,1,klarner_slers
@@ -9071,7 +9071,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-OH-state_house-82,general,magdalene-markward,Magdalene Markward,Magdalene Markward,D,,D,8692,,,klarner_slers
 2022-OH-state_house-83,general,jon-cross,Jon Cross,Jon Cross,R,,R,30971,1,1,klarner_slers
 2022-OH-state_house-83,general,claire-osborne,Claire Osborne,Claire Osborne,D,,D,11304,,,klarner_slers
-2022-OH-state_house-84,general,angela-king,Angela King,Angela N. King,R,,R,37105,,1,klarner_slers
+2022-OH-state_house-84,general,angie-king,Angie King,Angela N. King,R,,R,37105,,1,klarner_slers
 2022-OH-state_house-84,general,sophia-rodriguez,Sophia Rodriguez,Sophia Rodriguez,D,,D,7929,,,klarner_slers
 2022-OH-state_house-85,general,tim-barhorst,Tim Barhorst,Tim Barhorst,R,,R,35781,,1,klarner_slers
 2022-OH-state_house-86,general,tracy-richardson,Tracy Richardson,Tracy Richardson,R,,R,26604,1,1,klarner_slers
@@ -9079,7 +9079,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-OH-state_house-87,general,riordan-mcclain,Riordan McClain,Riordan T. McClain,R,,R,35333,1,1,klarner_slers
 2022-OH-state_house-88,general,gary-click,Gary Click,Gary Click,R,,R,26609,1,1,klarner_slers
 2022-OH-state_house-88,general,dianne-selvey,Dianne Selvey,Dianne Selvey,D,,D,12635,,,klarner_slers
-2022-OH-state_house-89,general,d-j-swearingen,D.J. Swearingen,D. J. Swearingen,R,,R,26318,1,1,klarner_slers
+2022-OH-state_house-89,general,dj-swearingen,DJ Swearingen,D. J. Swearingen,R,,R,26318,1,1,klarner_slers
 2022-OH-state_house-89,general,jim-obergefell,Jim Obergefell,Jim Obergefell,D,,D,16304,,,klarner_slers
 2022-OH-state_house-9,general,munira-abdullahi,Munira Abdullahi,Munira Yasin Abdullahi,D,,D,23320,,1,klarner_slers
 2022-OH-state_house-90,general,brian-baldridge,Brian Baldridge,Brian Baldridge,R,,R,26246,1,1,klarner_slers
@@ -9105,7 +9105,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-OH-state_senate-15,general,hearcel-craig,Hearcel Craig,Hearcel F. Craig,D,,D,72000,1,1,klarner_slers
 2022-OH-state_senate-17,general,shane-wilkin,Shane Wilkin,Shane Wilkin,R,,R,77325,,1,klarner_slers
 2022-OH-state_senate-17,general,garry-boone,Garry Boone,Garry Boone,D,,D,26559,,,klarner_slers
-2022-OH-state_senate-19,general,andrew-o-brenner,Andrew O. Brenner,Andrew O. Brenner,R,,R,88484,1,1,klarner_slers
+2022-OH-state_senate-19,general,andrew-brenner,Andrew Brenner,Andrew O. Brenner,R,,R,88484,1,1,klarner_slers
 2022-OH-state_senate-19,general,heather-swiger,Heather Swiger,Heather M. Swiger,D,,D,52074,,,klarner_slers
 2022-OH-state_senate-21,general,kent-smith,Kent Smith,Kent Smith,D,,D,90623,,1,klarner_slers
 2022-OH-state_senate-21,general,mikhail-alterman,Mikhail Alterman,Mikhail Alterman,R,,R,18584,,,klarner_slers
@@ -9253,7 +9253,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-OK-state_house-7,general,steve-bashore,Steve Bashore,Steve Bashore,R,,R,8399,1,1,klarner_slers
 2022-OK-state_house-7,general,jason-spence,Jason Spence,Jason A. Spence,D,,D,2276,,,klarner_slers
 2022-OK-state_house-70,general,suzanne-schreiber,Suzanne Schreiber,Suzanne E. Schreiber,D,,D,9461,,1,klarner_slers
-2022-OK-state_house-70,general,brad-banks,Brad Banks,Brad Banks,R,,R,7305,,,klarner_slers
+2022-OK-state_house-70,general,bradley-banks,Bradley Banks,Brad Banks,R,,R,7305,,,klarner_slers
 2022-OK-state_house-71,general,amanda-swope,Amanda Swope,Amanda Swope,D,,D,7028,,1,klarner_slers
 2022-OK-state_house-71,general,mike-masters,Mike Masters,Mike Masters,R,,R,4534,,,klarner_slers
 2022-OK-state_house-72,general,monroe-nichols,Monroe Nichols,Monroe Nichols,D,,D,,1,1,klarner_slers
@@ -9480,7 +9480,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-OR-state_senate-15,general,carolina-malmedal,Carolina Malmedal,Carolina Malmedal,R,,R,22566,,,klarner_slers
 2022-OR-state_senate-16,general,suzanne-weber,Suzanne Weber,Suzanne Weber,R,,R,41144,,1,klarner_slers
 2022-OR-state_senate-16,general,melissa-busch,Melissa Busch,Melissa Busch,D,,D,31585,,,klarner_slers
-2022-OR-state_senate-17,general,elizabeth-steinerhayward,Elizabeth Steinerhayward,Elizabeth Steinerhayward,D,,D,46647,1,1,klarner_slers
+2022-OR-state_senate-17,general,elizabeth-steiner-hayward,Elizabeth Steiner Hayward,Elizabeth Steinerhayward,D,,D,46647,1,1,klarner_slers
 2022-OR-state_senate-17,general,john-verbeek,John Verbeek,John Verbeek,R,,R,12377,,,klarner_slers
 2022-OR-state_senate-18,general,,Democratic candidates,,D,,D,30534,,,klarner_slers
 2022-OR-state_senate-18,general,,Republican candidates,,R,,R,17848,,,klarner_slers
@@ -9587,7 +9587,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-PA-state_house-12,general,robert-vigue,Robert Vigue,Robert Vigue,D,,D,12734,,,klarner_slers
 2022-PA-state_house-120,general,aaron-kaufer,Aaron Kaufer,Aaron Kaufer,R,,R,17548,1,1,klarner_slers
 2022-PA-state_house-120,general,fern-leard,Fern Leard,Fern Leard,D,,D,9014,,,klarner_slers
-2022-PA-state_house-121,general,edwin-pashinski,Edwin Pashinski,Edwin A. Pashinski,D,,D,8877,1,1,klarner_slers
+2022-PA-state_house-121,general,eddie-day-pashinski,Eddie Day Pashinski,Edwin A. Pashinski,D,,D,8877,1,1,klarner_slers
 2022-PA-state_house-121,general,eryn-harvey,Eryn Harvey,Eryn Nicole Harvey,R,,R,7437,,,klarner_slers
 2022-PA-state_house-122,general,doyle-heffley,Doyle Heffley,Doyle Heffley,R,,R,18633,1,1,klarner_slers
 2022-PA-state_house-122,general,richard-kost,Richard Kost,Richard F. Kost,D,,D,7203,,,klarner_slers
@@ -9700,7 +9700,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-PA-state_house-178,general,kristin-marcell,Kristin Marcell,Kristin Marcell,R,,R,20075,,1,klarner_slers
 2022-PA-state_house-178,general,ilya-breyman,Ilya Breyman,Ilya Breyman,D,,D,15410,,,klarner_slers
 2022-PA-state_house-179,general,jason-dawkins,Jason Dawkins,Jason T. Dawkins,D,,D,9256,1,1,klarner_slers
-2022-PA-state_house-18,general,kathleen-tomlinson,Kathleen Tomlinson,Kathleen Christine Tomlinson,R,,R,12558,1,1,klarner_slers
+2022-PA-state_house-18,general,k-c-tomlinson,K.C. Tomlinson,Kathleen Christine Tomlinson,R,,R,12558,1,1,klarner_slers
 2022-PA-state_house-18,general,laurie-smith,Laurie Smith,Laurie Smith,D,,D,11459,,,klarner_slers
 2022-PA-state_house-180,general,jose-giral,José Giral,Jose A. Giral,D,,D,6584,,1,klarner_slers
 2022-PA-state_house-181,general,malcolm-kenyatta,Malcolm Kenyatta,Malcolm Kenyatta,D,,D,15426,1,1,klarner_slers
@@ -9772,7 +9772,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-PA-state_house-35,general,donald-nevills,Donald Nevills,Donald R. Nevills,R,,R,7817,,,klarner_slers
 2022-PA-state_house-36,general,jessica-benham,Jessica Benham,Jessica Lynn Benham,D,,D,17385,1,1,klarner_slers
 2022-PA-state_house-36,general,ross-sylvester,Ross Sylvester,Ross Sylvester,O,,O,4681,,,klarner_slers
-2022-PA-state_house-37,general,melinda-fee,Melinda Fee,Melinda S. Fee,R,,R,25535,1,1,klarner_slers
+2022-PA-state_house-37,general,mindy-fee,Mindy Fee,Melinda S. Fee,R,,R,25535,1,1,klarner_slers
 2022-PA-state_house-38,general,nickolas-pisciottano,Nickolas Pisciottano,Nickolas Pisciottano,D,,D,20430,1,1,klarner_slers
 2022-PA-state_house-39,general,andrew-kuzma,Andrew Kuzma,Andrew Kuzma,R,,R,18102,,1,klarner_slers
 2022-PA-state_house-39,general,richard-self,Richard Self,Richard C. Self Jr.,D,,D,12508,,,klarner_slers
@@ -9792,7 +9792,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-PA-state_house-46,general,jason-ortitay,Jason Ortitay,Jason A. Ortitay,R,,R,21777,1,1,klarner_slers
 2022-PA-state_house-47,general,joe-d-orsie,Joe D'Orsie,Joseph Frank Dorsie,R,,R,19537,,1,klarner_slers
 2022-PA-state_house-48,general,tim-o-neal,Tim O'Neal,Timothy Jon Oneal,R,,R,20085,1,1,klarner_slers
-2022-PA-state_house-49,general,ismail-smith-wade-el,Ismail Smith-Wade-El,Ismail Smith-Wade-El,D,,D,11045,,1,klarner_slers
+2022-PA-state_house-49,general,izzy-smith-wade-el,Izzy Smith-Wade-El,Ismail Smith-Wade-El,D,,D,11045,,1,klarner_slers
 2022-PA-state_house-49,general,anne-rivers,Anne Rivers,Anne Rivers,R,,R,5511,,,klarner_slers
 2022-PA-state_house-5,general,barry-jozwiak,Barry Jozwiak,Barry J. Jozwiak,R,,R,21349,1,1,klarner_slers
 2022-PA-state_house-50,general,donald-cook,Donald Cook,Donald Cook,R,,R,15003,1,1,klarner_slers
@@ -9811,11 +9811,11 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-PA-state_house-58,general,eric-davanzo,Eric Davanzo,Eric M. Davanzo,R,,R,17527,1,1,klarner_slers
 2022-PA-state_house-58,general,kenneth-james-bach,Kenneth James Bach,Kenneth James Bach,D,,D,10192,,,klarner_slers
 2022-PA-state_house-59,general,leslie-baum-rossi,Leslie Baum Rossi,Leslie Anita Rossi,R,,R,22149,,1,klarner_slers
-2022-PA-state_house-6,general,bradley-roae,Bradley Roae,Bradley T. Roae,R,,R,17610,1,1,klarner_slers
+2022-PA-state_house-6,general,brad-roae,Brad Roae,Bradley T. Roae,R,,R,17610,1,1,klarner_slers
 2022-PA-state_house-6,general,nerissa-galt,Nerissa Galt,Nerissa B. Galt,D,,D,8056,,,klarner_slers
-2022-PA-state_house-60,general,abigail-major,Abigail Major,Abigail E. Major,R,,R,19056,,1,klarner_slers
+2022-PA-state_house-60,general,abby-major,Abby Major,Abigail E. Major,R,,R,19056,,1,klarner_slers
 2022-PA-state_house-60,general,robert-george,Robert George,Robert D. George,D,,D,8604,,,klarner_slers
-2022-PA-state_house-61,general,laura-elizabeth-frances-hanbidge,Laura Elizabeth Frances Hanbidge,Laura Elizabeth Hanbidge,D,,D,21435,1,1,klarner_slers
+2022-PA-state_house-61,general,liz-hanbidge,Liz Hanbidge,Laura Elizabeth Hanbidge,D,,D,21435,1,1,klarner_slers
 2022-PA-state_house-61,general,jessie-bradica,Jessie Bradica,Jessie A. Bradica,R,,R,13092,,,klarner_slers
 2022-PA-state_house-62,general,jim-struzzi,Jim Struzzi,James Bruno Struzzi II,R,,R,18147,1,1,klarner_slers
 2022-PA-state_house-62,general,brian-doyle,Brian Doyle,Brian Doyle,D,,D,7604,,,klarner_slers
@@ -9824,7 +9824,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-PA-state_house-65,general,kathy-rapp,Kathy Rapp,Kathy L. Rapp,R,,R,20203,1,1,klarner_slers
 2022-PA-state_house-66,general,brian-smith-pa,Brian Smith,Brian A. Smith,R,,R,21506,1,1,klarner_slers
 2022-PA-state_house-67,general,marty-causer,Marty Causer,Martin T. Causer,R,,R,21089,1,1,klarner_slers
-2022-PA-state_house-68,general,clinton-owlett,Clinton Owlett,Clinton D. Owlett,R,,R,22628,1,1,klarner_slers
+2022-PA-state_house-68,general,clint-owlett,Clint Owlett,Clinton D. Owlett,R,,R,22628,1,1,klarner_slers
 2022-PA-state_house-69,general,carl-metzgar,Carl Metzgar,Carl Walker Metzgar,R,,R,25771,1,1,klarner_slers
 2022-PA-state_house-7,general,parke-wentling,Parke Wentling,Parke H. Wentling,R,,R,13559,1,1,klarner_slers
 2022-PA-state_house-7,general,timothy-mcgonigle,Timothy McGonigle,Timothy M. McGonigle,D,,D,12818,,,klarner_slers
@@ -9890,7 +9890,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-PA-state_senate-18,general,john-jules-merhottein,John Jules Merhottein,John Jules Merhottein Jr.,R,,R,42828,,,klarner_slers
 2022-PA-state_senate-2,general,christine-tartaglione,Christine Tartaglione,Christine M. Tartaglione,D,,D,36494,1,1,klarner_slers
 2022-PA-state_senate-20,general,elisabeth-baker,Elisabeth Baker,Elisabeth J. Baker,R,,R,76446,1,1,klarner_slers
-2022-PA-state_senate-20,general,jaclyn-baker,Jaclyn Baker,Jaclyn E. Baker,D,,D,36419,,,klarner_slers
+2022-PA-state_senate-20,general,jackie-baker,Jackie Baker,Jaclyn E. Baker,D,,D,36419,,,klarner_slers
 2022-PA-state_senate-22,general,marty-flynn-pa,Marty Flynn,Martin B. Flynn,D,,D,54127,,1,klarner_slers
 2022-PA-state_senate-22,general,thomas-bassett,Thomas Bassett,Thomas Bassett,R,,R,35480,,,klarner_slers
 2022-PA-state_senate-24,general,tracy-pennycuick,Tracy Pennycuick,Tracy E. Pennycuick,R,,R,62893,,1,klarner_slers
@@ -9899,7 +9899,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-PA-state_senate-26,general,frank-agovino,Frank Agovino,Frank Agovino,R,,R,44195,,,klarner_slers
 2022-PA-state_senate-28,general,kristin-phillips-hill,Kristin Phillips-Hill,Kristin Lee Phillips-Hill,R,,R,75419,1,1,klarner_slers
 2022-PA-state_senate-28,general,judith-mccormick-higgins,Judith McCormick Higgins,Judith A. McCormick Higgins,D,,D,37316,,,klarner_slers
-2022-PA-state_senate-30,general,judith-ward,Judith Ward,Judith F. Ward,R,,R,76863,1,1,klarner_slers
+2022-PA-state_senate-30,general,judy-ward,Judy Ward,Judith F. Ward,R,,R,76863,1,1,klarner_slers
 2022-PA-state_senate-30,general,carol-evon-taylor,Carol Evon Taylor,Carol Evon Taylor,D,,D,24049,,,klarner_slers
 2022-PA-state_senate-32,general,pat-stefano,Pat Stefano,Patrick J. Stefano,R,,R,76852,1,1,klarner_slers
 2022-PA-state_senate-32,general,sydney-vegoda-hovis,Sydney Vegoda Hovis,Sydney C. Vegoda Hovis,D,,D,25477,,,klarner_slers
@@ -9908,7 +9908,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-PA-state_senate-36,general,ryan-aument,Ryan Aument,Ryan P. Aument,R,,R,91710,1,1,klarner_slers
 2022-PA-state_senate-38,general,lindsey-williams,Lindsey Williams,Lindsey M. Williams,D,,D,70854,1,1,klarner_slers
 2022-PA-state_senate-38,general,lori-mizgorski,Lori Mizgorski,Lori A. Mizgorski,R,,R,56139,,,klarner_slers
-2022-PA-state_senate-4,general,arthur-haywood,Arthur Haywood,Arthur L. Haywood III,D,,D,101845,1,1,klarner_slers
+2022-PA-state_senate-4,general,art-haywood,Art Haywood,Arthur L. Haywood III,D,,D,101845,1,1,klarner_slers
 2022-PA-state_senate-4,general,todd-johnson-pa,Todd Johnson,Todd Johnson,R,,R,17975,,,klarner_slers
 2022-PA-state_senate-40,general,rosemary-brown,Rosemary Brown,Rosemary Maula Brown,R,,R,53795,,1,klarner_slers
 2022-PA-state_senate-40,general,jennifer-anne-shukaitis,Jennifer Anne Shukaitis,Jennifer Anne Shukaitis,D,,D,43557,,,klarner_slers
@@ -10012,7 +10012,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-RI-state_house-44,general,greg-costantino,Greg Costantino,Gregory J. Costantino,D,,D,3729,1,1,klarner_slers
 2022-RI-state_house-44,general,peter-trementozzi,Peter Trementozzi,Peter Anthony Trementozzi,R,,R,3150,,,klarner_slers
 2022-RI-state_house-45,general,mia-ackerman,Mia Ackerman,Mia A. Ackerman,D,,D,3062,1,1,klarner_slers
-2022-RI-state_house-45,general,thomas-alexanderrando,Thomas Alexanderrando,Thomas Alexanderrando,R,,R,2456,,,klarner_slers
+2022-RI-state_house-45,general,thomas-rando,Thomas Rando,Thomas Alexanderrando,R,,R,2456,,,klarner_slers
 2022-RI-state_house-46,general,mary-ann-shallcross-smith,Mary Ann Shallcross-Smith,Mary Ann Shallcross-Smith,D,,D,3449,1,1,klarner_slers
 2022-RI-state_house-46,general,angelo-kapsimalis,Angelo Kapsimalis,Angelo Kapsimalis,O,,O,2171,,,klarner_slers
 2022-RI-state_house-47,general,david-place,David Place,David J. Place,R,,R,3433,1,1,klarner_slers
@@ -10083,7 +10083,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-RI-state_senate-13,general,david-quiroa,David Quiroa,David A. Quiroa,R,,R,2685,,,klarner_slers
 2022-RI-state_senate-14,general,valarie-lawson,Valarie Lawson,Valarie J. Lawson,D,,D,4856,1,1,klarner_slers
 2022-RI-state_senate-14,general,david-oconnell,David Oconnell,David V. Oconnell,R,,R,2697,,,klarner_slers
-2022-RI-state_senate-14,general,nicholas-alexanderferrara,Nicholas Alexanderferrara,Nicholas Alexanderferrara,O,,O,552,,,klarner_slers
+2022-RI-state_senate-14,general,nicholas-ferrara,Nicholas Ferrara,Nicholas Alexanderferrara,O,,O,552,,,klarner_slers
 2022-RI-state_senate-15,general,meghan-kallman,Meghan Kallman,Meghan E. Kallman,D,,D,4953,1,1,klarner_slers
 2022-RI-state_senate-15,general,barbara-quigley,Barbara Quigley,Barbara J. Quigley,R,,R,1158,,,klarner_slers
 2022-RI-state_senate-16,general,jonathon-acosta,Jonathon Acosta,Jonathon Acosta,D,,D,1572,1,1,klarner_slers
@@ -10128,7 +10128,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-RI-state_senate-36,general,patrick-murray-ri,Patrick Murray,Patrick W. Murray,R,,R,6317,,,klarner_slers
 2022-RI-state_senate-37,general,sue-sosnowski,Sue Sosnowski,Virginia S. Sosnowski,D,,D,6077,1,1,klarner_slers
 2022-RI-state_senate-37,general,raymond-gardner,Raymond Gardner,Raymond E. Gardner,R,,R,3084,,,klarner_slers
-2022-RI-state_senate-37,general,anita-nortonjacobson,Anita Nortonjacobson,Anita Nortonjacobson,O,,O,1352,,,klarner_slers
+2022-RI-state_senate-37,general,anita-jacobson,Anita Jacobson,Anita Nortonjacobson,O,,O,1352,,,klarner_slers
 2022-RI-state_senate-38,general,victoria-gu,Victoria Gu,Victoria Gu,D,,D,5957,,1,klarner_slers
 2022-RI-state_senate-38,general,westin-place,Westin Place,Westin J. Place,R,,R,3524,,,klarner_slers
 2022-RI-state_senate-38,general,caswell-cooke,Caswell Cooke,Caswell Cooke Jr.,O,,O,3339,,,klarner_slers
@@ -10336,7 +10336,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-SC-state_house-85,general,john-davis-sc,John Davis,John Davis,O,,O,3611,,,klarner_slers
 2022-SC-state_house-86,general,bill-taylor-sc,Bill Taylor,Bill Taylor,R,,R,9727,1,1,klarner_slers
 2022-SC-state_house-87,general,paula-rawl-calhoon,Paula Rawl Calhoon,Paula Rawl Calhoon,R,,R,14153,1,1,klarner_slers
-2022-SC-state_house-88,general,r-j-may,R. J. May,R. J. May,R,,R,8304,1,1,klarner_slers
+2022-SC-state_house-88,general,rj-may,RJ May,R. J. May,R,,R,8304,1,1,klarner_slers
 2022-SC-state_house-88,general,daniel-shrief,Daniel Shrief,Daniel J. Shrief,D,,D,3531,,,klarner_slers
 2022-SC-state_house-89,general,micah-caskey,Micah Caskey,Micah Caskey,R,,R,8760,1,1,klarner_slers
 2022-SC-state_house-9,general,anne-thayer,Anne Thayer,Anne Thayer,R,,R,8794,1,1,klarner_slers
@@ -10359,7 +10359,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-SC-state_house-97-special,general,,Other candidates,,O,,O,10,,,ballotpedia
 2022-SC-state_house-98,general,chris-murphy-sc,Chris Murphy,Christopher J. Murphy,R,,R,6770,1,1,klarner_slers
 2022-SC-state_house-98,general,sydney-clinton,Sydney Clinton,Sydney Clinton,D,,D,4925,,,klarner_slers
-2022-SC-state_house-99,general,marvin-mark-smith,Marvin Mark Smith,Marvin Mark Smith,R,,R,11104,1,1,klarner_slers
+2022-SC-state_house-99,general,mark-smith-sc,Mark Smith,Marvin Mark Smith,R,,R,11104,1,1,klarner_slers
 2022-SC-state_senate-31-special,general,mike-reichenbach,Mike Reichenbach,Mike Reichenbach,R,,R,7547,,1,ballotpedia
 2022-SC-state_senate-31-special,general,suzanne-la-rochelle,Suzanne La Rochelle,Suzanne La Rochelle,D,,D,811,,,ballotpedia
 2022-SC-state_senate-31-special,general,,Other candidates,,O,,O,14,,,ballotpedia
@@ -10711,7 +10711,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-TN-state_house-91,general,torrey-harris,Torrey Harris,Torrey C. Harris,D,,D,10630,1,1,klarner_slers
 2022-TN-state_house-92,general,todd-warner,Todd Warner,Todd Warner,R,,R,13527,1,1,klarner_slers
 2022-TN-state_house-92,general,angela-hughes,Angela Hughes,Angela Hughes,D,,D,4772,,,klarner_slers
-2022-TN-state_house-93,general,g-a-hardaway-sr,G. A. Hardaway Sr.,G. A. Hardaway Sr.,D,,D,7359,1,1,klarner_slers
+2022-TN-state_house-93,general,g-a-hardaway,G.A. Hardaway,G. A. Hardaway Sr.,D,,D,7359,1,1,klarner_slers
 2022-TN-state_house-94,general,ron-gant,Ron Gant,Ron M. Gant,R,,R,17528,1,1,klarner_slers
 2022-TN-state_house-95,general,kevin-vaughan,Kevin Vaughan,Kevin Vaughan,R,,R,17939,1,1,klarner_slers
 2022-TN-state_house-95,general,patricia-causey,Patricia Causey,Patricia Causey,D,,D,6093,,,klarner_slers
@@ -10768,7 +10768,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-TX-house-12,general,kay-granger,Kay Granger,Kay Granger,R,,R,152953,1,1,site_files_2026-12
 2022-TX-house-13,general,kathleen-brown,Kathleen Brown,Kathleen Brown,D,,D,52910,,,site_files_2026-12
 2022-TX-house-13,general,ronny-jackson,Ronny Jackson,Ronny Jackson,R,,R,161767,1,1,site_files_2026-12
-2022-TX-house-14,general,mikal-williams,Mikal Williams,Mikal Williams,D,,D,68606,,,site_files_2026-12
+2022-TX-house-14,general,mikal-williams,Mikal Williams,Mikal Williams,D,,D,68606,,,wikipedia
 2022-TX-house-14,general,randy-weber,Randy Weber,Randy Weber,R,,R,149543,1,1,site_files_2026-12
 2022-TX-house-15,general,michelle-vallejo,Michelle Vallejo,Michelle Vallejo,D,,D,68097,,,site_files_2026-12
 2022-TX-house-15,general,monica-de-la-cruz,Monica De La Cruz,Monica De La Cruz,R,,R,80978,,1,site_files_2026-12
@@ -10879,7 +10879,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-TX-state_house-11,general,travis-clardy,Travis Clardy,Travis Clardy,R,,R,,1,1,klarner_slers
 2022-TX-state_house-110,general,toni-rose,Toni Rose,Toni Rose,D,,D,,1,1,klarner_slers
 2022-TX-state_house-111,general,yvonne-davis,Yvonne Davis,Yvonne Davis,D,,D,37610,1,1,klarner_slers
-2022-TX-state_house-111,general,benny-floresyrigollen,Benny Floresyrigollen,Benny Floresyrigollen,R,,R,9927,,,klarner_slers
+2022-TX-state_house-111,general,benny-flores-yrigollen,Benny Flores Yrigollen,Benny Floresyrigollen,R,,R,9927,,,klarner_slers
 2022-TX-state_house-112,general,angie-chen-button,Angie Chen Button,Angie Chen Button,R,,R,37566,1,1,klarner_slers
 2022-TX-state_house-112,general,elva-curl,Elva Curl,Elva Curl,D,,D,30946,,,klarner_slers
 2022-TX-state_house-113,general,rhetta-andrews-bowers,Rhetta Andrews Bowers,Rhetta Andrews Bowers,D,,D,,1,1,klarner_slers
@@ -11002,7 +11002,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-TX-state_house-41,general,john-guerra,John Guerra,John Guerra,R,,R,16883,,,klarner_slers
 2022-TX-state_house-42,general,richard-raymond,Richard Raymond,Richard Pena Raymond,D,,D,24075,1,1,klarner_slers
 2022-TX-state_house-42,general,joe-brennan,Joe Brennan,Joe Brennan,R,,R,9734,,,klarner_slers
-2022-TX-state_house-43,general,j-m-lozano,J.M. Lozano,J. M. Lozano,R,,R,,1,1,klarner_slers
+2022-TX-state_house-43,general,jm-lozano,JM Lozano,J. M. Lozano,R,,R,,1,1,klarner_slers
 2022-TX-state_house-44,general,john-kuempel,John Kuempel,John Kuempel,R,,R,42558,1,1,klarner_slers
 2022-TX-state_house-44,general,robert-bohmfalk,Robert Bohmfalk,Robert M. Bohmfalk,D,,D,18857,,,klarner_slers
 2022-TX-state_house-45,general,erin-zwiener,Erin Zwiener,Erin Zwiener,D,,D,39078,1,1,klarner_slers
@@ -11165,7 +11165,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-UT-house-4,general,darlene-mcdonald,Darlene McDonald,Darlene McDonald,D,,D,82181,,,site_files_2026-12
 2022-UT-house-4,general,burgess-owens,Burgess Owens,Burgess Owens,R,,R,155110,1,1,site_files_2026-12
 2022-UT-house-4,general,,Other candidates,,O,,O,16768,,,site_files_2026-12
-2022-UT-senate,general,evan-mcmullin,Evan McMullin,Evan McMullin,I,,D,459958,,,site_files_2026-12
+2022-UT-senate,general,evan-mcmullin,Evan McMullin,Evan McMullin,I,,D,459958,,,wikipedia
 2022-UT-senate,general,mike-lee,Mike Lee,Mike Lee,R,,R,571974,1,1,site_files_2026-12
 2022-UT-senate,general,,Other candidates,,O,,O,44136,,,site_files_2026-12
 2022-UT-state_house-1,general,joel-ferry,Joel Ferry,Joel Ferry,R,,R,11781,1,1,klarner_slers
@@ -11273,7 +11273,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-UT-state_house-62,general,norm-thurston,Norm Thurston,Norm Thurston,R,,R,5920,1,1,klarner_slers
 2022-UT-state_house-62,general,daniel-friend,Daniel Friend,Daniel Craig Friend,D,,D,3794,,,klarner_slers
 2022-UT-state_house-63,general,stephen-whyte,Stephen Whyte,Stephen L. Whyte,R,,R,12912,,1,klarner_slers
-2022-UT-state_house-64,general,jefferson-burton,Jefferson Burton,Jefferson S. Burton,R,,R,11044,1,1,klarner_slers
+2022-UT-state_house-64,general,jeff-burton,Jeff Burton,Jefferson S. Burton,R,,R,11044,1,1,klarner_slers
 2022-UT-state_house-64,general,alan-wessman,Alan Wessman,Alan Wessman,O,,O,2761,,,klarner_slers
 2022-UT-state_house-65,general,doug-welton,Doug Welton,Douglas R. Welton,R,,R,11749,1,1,klarner_slers
 2022-UT-state_house-66,general,steven-lund,Steven Lund,Steven J. Lund,R,,R,12437,1,1,klarner_slers
@@ -11295,7 +11295,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-UT-state_house-75,general,walt-brooks,Walt Brooks,Walt Brooks,R,,R,12621,1,1,klarner_slers
 2022-UT-state_house-8,general,jason-kyle,Jason Kyle,Jason B. Kyle,R,,R,8571,,1,klarner_slers
 2022-UT-state_house-8,general,monica-hall,Monica Hall,Monica Hall,D,,D,5616,,,klarner_slers
-2022-UT-state_house-9,general,cal-musselman,Cal Musselman,Cal Musselman,R,,R,6238,1,1,klarner_slers
+2022-UT-state_house-9,general,calvin-musselman,Calvin Musselman,Cal Musselman,R,,R,6238,1,1,klarner_slers
 2022-UT-state_house-9,general,neil-hansen,Neil Hansen,Neil Hansen,D,,D,2971,,,klarner_slers
 2022-UT-state_house-9,general,jacob-johnson-ut,Jacob Johnson,Jacob K. Johnson,O,,O,723,,,klarner_slers
 2022-UT-state_senate-1,general,scott-sandall,Scott Sandall,Scott Sandall,R,,R,32597,1,1,klarner_slers
@@ -11473,7 +11473,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-VT-state_house-Chittenden-6,general,kate-lalley,Kate Lalley,Kate Lalley,D,,D,1678,,1,klarner_slers
 2022-VT-state_house-Chittenden-7,general,jessica-brumsted,Jessica Brumsted,Jessica Brumsted,D,,D,1912,1,1,klarner_slers
 2022-VT-state_house-Chittenden-8,general,noah-hyman,Noah Hyman,Noah Hyman,D,,D,1761,,1,klarner_slers
-2022-VT-state_house-Chittenden-9,general,emily-krasnow,Emily Krasnow,Emily Krasnow,D,,D,1575,,1,klarner_slers
+2022-VT-state_house-Chittenden-9,general,emilie-krasnow,Emilie Krasnow,Emily Krasnow,D,,D,1575,,1,klarner_slers
 2022-VT-state_house-Chittenden-Franklin,general,chris-mattos,Chris Mattos,Chris Mattos,R,,R,1758,1,1,klarner_slers
 2022-VT-state_house-Chittenden-Franklin,general,chris-taylor-vt,Chris Taylor,Chris Taylor,R,,R,1586,,1,klarner_slers
 2022-VT-state_house-Chittenden-Franklin,general,emily-hecker,Emily Hecker,Emily Hecker,D,,D,1533,,,klarner_slers
@@ -11605,7 +11605,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-VT-state_house-Windsor-2,general,stuart-lindberg,Stuart Lindberg,Stuart Lindberg,O,,O,924,,,klarner_slers
 2022-VT-state_house-Windsor-3,general,kristi-morris,Kristi Morris,Kristi C. Morris,D,,D,1925,1,1,klarner_slers
 2022-VT-state_house-Windsor-3,general,alice-emmons,Alice Emmons,Alice M. Emmons,D,,D,1861,1,1,klarner_slers
-2022-VT-state_house-Windsor-3,general,judy-stern,Judy Stern,Judy Stern,R,,R,1424,,,klarner_slers
+2022-VT-state_house-Windsor-3,general,judith-stern,Judith Stern,Judy Stern,R,,R,1424,,,klarner_slers
 2022-VT-state_house-Windsor-4,general,heather-surprenant,Heather Surprenant,Heather Surprenant,D,,D,1902,1,1,klarner_slers
 2022-VT-state_house-Windsor-5,general,tesha-buss,Tesha Buss,Tesha Buss,D,,D,1648,,1,klarner_slers
 2022-VT-state_house-Windsor-5,general,keith-cappellini,Keith Cappellini,Keith T. Cappellini,O,,O,619,,,klarner_slers
@@ -11753,7 +11753,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-WA-state_house-19-post2,general,joel-mcentire,Joel McEntire,Joel McEntire,R,,R,39357,1,1,klarner_slers
 2022-WA-state_house-19-post2,general,cara-cusack,Cara Cusack,Cara Cusack,D,,D,24643,,,klarner_slers
 2022-WA-state_house-2-post1,general,andrew-barkis,Andrew Barkis,Andrew Barkis,R,,R,41291,1,1,klarner_slers
-2022-WA-state_house-2-post2,general,j-t-wilcox,J. T. Wilcox,J. T. Wilcox,R,,R,38535,1,1,klarner_slers
+2022-WA-state_house-2-post2,general,jt-wilcox,JT Wilcox,J. T. Wilcox,R,,R,38535,1,1,klarner_slers
 2022-WA-state_house-2-post2,general,edward-meer,Edward Meer,Edward Meer,O,,O,13634,,,klarner_slers
 2022-WA-state_house-20-post1,general,peter-abbarno,Peter Abbarno,Peter Abbarno,R,,R,50693,1,1,klarner_slers
 2022-WA-state_house-20-post2,general,ed-orcutt,Ed Orcutt,Ed Orcutt,R,,R,50764,1,1,klarner_slers
@@ -11958,7 +11958,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-WI-house-6,general,,Other candidates,,O,,O,340,,,site_files_2026-12
 2022-WI-house-7,general,richard-ausman,Richard Ausman,Richard Dick Ausman,D,,D,128877,,,site_files_2026-12
 2022-WI-house-7,general,tom-tiffany,Tom Tiffany,Tom Tiffany,R,,R,209224,1,1,site_files_2026-12
-2022-WI-house-8,general,paul-boucher,Paul Boucher,Paul Boucher,I,,D,48896,,,site_files_2026-12
+2022-WI-house-8,general,paul-boucher,Paul Boucher,Paul Boucher,I,,D,48896,,,wikipedia
 2022-WI-house-8,general,mike-gallagher,Mike Gallagher,Mike Gallagher,R,,R,223981,1,1,site_files_2026-12
 2022-WI-house-8,general,,Other candidates,,O,,O,37319,,,site_files_2026-12
 2022-WI-secretary_of_state,general,doug-la-follette,Doug La Follette,Doug La Follette,D,,D,1268748,,1,medsl
@@ -12219,7 +12219,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-WV-state_house-24,general,ally-layman,Ally Layman,Ally Layman,D,,D,1724,,,klarner_slers
 2022-WV-state_house-25,general,sean-hornbuckle,Sean Hornbuckle,Sean Hornbuckle,D,,D,2652,1,1,klarner_slers
 2022-WV-state_house-26,general,matthew-rohrbach,Matthew Rohrbach,Matthew Rohrbach,R,,R,2877,1,1,klarner_slers
-2022-WV-state_house-26,general,sydnee-smirlmcelroy,Sydnee Smirlmcelroy,Sydnee Smirlmcelroy,D,,D,2199,,,klarner_slers
+2022-WV-state_house-26,general,sydnee-mcelroy,Sydnee McElroy,Sydnee Smirlmcelroy,D,,D,2199,,,klarner_slers
 2022-WV-state_house-27,general,ric-griffith,Ric Griffith,Ric Griffith,D,,D,2064,1,1,klarner_slers
 2022-WV-state_house-27,general,jeff-maynard,Jeff Maynard,Jeff Maynard,R,,R,1995,,,klarner_slers
 2022-WV-state_house-28,general,mark-ross-wv,Mark Ross,Mark A. Ross,R,,R,3943,,1,klarner_slers
@@ -12264,7 +12264,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-WV-state_house-47,general,todd-longanacre,Todd Longanacre,Todd Longanacre,R,,R,3704,1,1,klarner_slers
 2022-WV-state_house-47,general,heather-hill,Heather Hill,Heather Hill,D,,D,2100,,,klarner_slers
 2022-WV-state_house-48,general,caleb-hanna,Caleb Hanna,Caleb L. Hanna,R,,R,2886,1,1,klarner_slers
-2022-WV-state_house-48,general,eric-hensonsebert,Eric Hensonsebert,Eric Hensonsebert,D,,D,1193,,,klarner_slers
+2022-WV-state_house-48,general,eric-sebert,Eric Sebert,Eric Hensonsebert,D,,D,1193,,,klarner_slers
 2022-WV-state_house-49,general,heather-tully,Heather Tully,Heather Tully,R,,R,3814,1,1,klarner_slers
 2022-WV-state_house-5,general,shawn-fluharty,Shawn Fluharty,Shawn Fluharty,D,,D,2758,1,1,klarner_slers
 2022-WV-state_house-5,general,brooke-mcardle,Brooke McArdle,Brooke E. McArdle,R,,R,2294,,,klarner_slers
@@ -12422,7 +12422,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-WY-state_house-15,general,patrick-gonzales,Patrick Gonzales,Patrick Gonzales,O,,O,602,,,klarner_slers
 2022-WY-state_house-16,general,mike-yin,Mike Yin,Mike Yin,D,,D,2477,1,1,klarner_slers
 2022-WY-state_house-16,general,jim-mccollum,Jim McCollum,Jim McCollum,R,,R,869,,,klarner_slers
-2022-WY-state_house-17,general,joshua-thomas-larson,Joshua Thomas Larson,Joshua Thomas Larson,R,,R,1389,,1,klarner_slers
+2022-WY-state_house-17,general,jt-larson,JT Larson,Joshua Thomas Larson,R,,R,1389,,1,klarner_slers
 2022-WY-state_house-17,general,chad-banks,Chad Banks,Chad M. Banks,D,,D,895,1,,klarner_slers
 2022-WY-state_house-18,general,scott-heiner,Scott Heiner,Scott Heiner,R,,R,2689,1,1,klarner_slers
 2022-WY-state_house-18,general,dennis-laughlin,Dennis Laughlin,Dennis B. Laughlin,O,,O,590,,,klarner_slers

@@ -17,7 +17,7 @@ import { districtResults2026 } from "@/lib/stateLegResults2026";
 import { legWarForRace } from "@/lib/stateLegWar";
 import type { LegWarSlim } from "@/components/tpl/types";
 import { candidateSlug } from "@/lib/candidateSlug";
-import { sharedCandidateName, shownCandidate, shownNameForAddress } from "@/lib/standard/names";
+import { candidateIdFor, sharedCandidateName, shownCandidate, shownNameForAddress } from "@/lib/standard/names";
 
 // The heavy side of the candidate pages: joins the federal and state legislative records and
 // computes the per-race figures, for scripts/buildCandidatePages.ts. Only that script imports
@@ -268,10 +268,24 @@ function buildCandidatePayloadAsFiled(slug: string): CandidatePagePayload | null
     // WAR rows are found by name. With a federal record the record's state settles whose they are; a
     // page without one (a state legislator) keeps only rows from races in its own state, or
     // Virginia's Phil Scott picks up the Vermont governor's.
+    // A federal page of a person who shares the name with someone in another state keeps its own person's rows.
     war: warForCandidate(name, federal?.state ?? leg?.abbr)
-      .filter((r) => federal || (r.state === leg?.abbr && r.office !== "P"))
+      .filter((r) => (federal ? ownWarRow(r, federal.photoName ?? federal.name, federal.state) : r.state === leg?.abbr && r.office !== "P"))
       .map((r) => ({ ...r, oppWar: opponentWar(r) })),
   };
+}
+
+/** False for a WAR row the standard's list gives to another person of the page's name (a different state's). */
+function ownWarRow(r: WarSlim, name: string, state: string): boolean {
+  const mine = candidateIdFor(name, state), theirs = r.office === "P" ? null : candidateIdFor(r.candidate, r.state);
+  return !mine || !theirs || mine === theirs;
+}
+
+/** The WAR rows of a person whose page comes from the standard alone (a member for a House district no longer
+ *  on the map): found by name in their own state, and not where two people in the state share the name. */
+export function warForStandardOnly(name: string, abbr: string): CandidatePagePayload["war"] {
+  if (sharedCandidateName(name, abbr)) return [];
+  return warForCandidate(name, abbr).filter((r) => r.state === abbr && r.office !== "P").map((r) => ({ ...r, oppWar: opponentWar(r) }));
 }
 
 /** Every slug that resolves to a page and the shard it belongs in: a state legislative slug goes

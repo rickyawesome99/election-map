@@ -26,6 +26,38 @@ export interface MethodologyChange {
 
 export const METHODOLOGY_CHANGELOG: MethodologyChange[] = [
   {
+    date: "2026-12-24",
+    models: ["war", "state-leg"],
+    kind: "data",
+    title: "A candidate page for everyone, and legislative WAR counts races in districts no longer on the map",
+    detail: "Every person on the results standard's list now has a candidate page: 1,413 people the page indexes did not hold (candidates of special elections, minor-party candidates for Congress, members for districts since abolished, people who lost a first round) get a page built from the standard, and 1,643 such races were added to pages that already existed. The legislature's candidate index had walked only districts on today's map, so 239 past races in Massachusetts, New Hampshire, Vermont, Maryland and North Dakota were on nobody's record; and a filter for ballot lines such as \"Blank ballots\" had thrown out twelve real people whose names contain \"blank\" or \"void\" (Megan Blanksma, Rick Devoid). Both are fixed. Nineteen federal pages that held two people of one name from different states (John Lewis of Georgia and of Montana) are now one page per person.",
+    effect: "No vote figure changed, and the frozen 2026 forecast is untouched. Legislative WAR gained 24 rows (the races of the twelve people) and 111 of 51,261 rows moved by more than half a point, 97 of them in New Hampshire and Massachusetts, where a person's races in an old district now count in their record; the largest move is 7.9 points. 57 duplicate entries were joined (Mitt Romney had one entry per state of the 2012 presidential race), leaving 51,665 people. All 127,804 addresses that work on the live site still lead to a page.",
+  },
+  {
+    date: "2026-12-24",
+    models: ["war", "state-leg"],
+    kind: "data",
+    title: "Name review: 27 merged people split, 338 duplicate people joined",
+    detail: "Every person on the results standard's list who could be two people, or on the list twice, was read. 27 entries that held two people of one name were split (Bill Schuette and his son, Rep. Robert Garcia and the California Assembly member, John Adams of Ohio, Mike Murphy of Pennsylvania and others). 338 pairs of entries that were one person were joined: a short and a long first name, a source that prints initials (Delaware and Georgia 2014), spelling slips. A candidate's record in the WAR tables is the record of the person, so the records of these people changed: a split person no longer carries the other's races, and a joined person carries all of their own. The join between the legislative and federal WAR tables now skips a name two people share in a state. Candidate pages take the person behind a name on the 2026 candidate list from the seat's own 2026 race.",
+    effect: "No vote figure changed. The list went from 52,072 people to 51,760; 340 old page addresses redirect. Eleven pairs were left apart as not settled (listed in docs/data-standard.md, 2.1). On the same day about 110 names that a source had run together were written out (Quinn Johnson for S. Quintonjohnson) and 39 of them joined to the person already on the list, leaving 51,722 people.",
+  },
+  {
+    date: "2026-12-23",
+    models: ["precinct-district"],
+    kind: "data",
+    title: "Result rows carry their real source, and the build applies the source ranking",
+    detail: "Rows of the results standard that were filed under a stand-in source now name where they came from, as far as that is known: county rows from the adapter's own labels and data/edits/row_sources.csv (MIT Election Lab, OpenElections, Wikipedia, state election offices, Algara and Amlani, the tonmcg county compilation), race totals from the audits that set them. Where two sources hold the same race, the build chooses by the ranking (certified state figures, then county offices, unofficial state counts, compilations, press) and records the choice in data/standard/races/source_choices.csv. A generated table, data/standard/sources_in_use.csv, lists the source and its kind for every office, year and state at race, county and precinct level.",
+    effect: "No result figure changed. County rows with no recorded source fell from 317,632 to 6. The federal race totals of 2016 to 2024 (2,674 races) still have no recorded source: they were typed in from spreadsheets and later audited against Wikipedia.",
+  },
+  {
+    date: "2026-12-23",
+    models: ["precinct-district"],
+    kind: "data",
+    title: "Matching precincts to certified totals is a step of the standard build",
+    detail: "The pass that brings the precinct layer's president, Senate and governor votes to the certified count, county by county, was a script run by hand after the precinct builders (scripts/precincts/reconcile_to_certified.py). It is now scripts/standard/precinct_match.py, run by the standard build on every precinct file. Its rules are unchanged. Its yardstick is the standard's own race totals and county rows in place of the site's CSV files: each side's leading candidate where the file holds the race's two candidates. Wisconsin's 2012 governor recall, a special election in the standard, is no longer matched. The browser's precinct files are written from the standard when the site is built (npm run precinct-files).",
+    effect: "No precinct figure changed: run on all 414 files the match changes 0 of the 116 office-years it looks at, and a rebuilt California 2016 file came out identical to the one on file.",
+  },
+  {
     date: "2026-12-23",
     models: ["state-tpl", "state-leg"],
     kind: "data",

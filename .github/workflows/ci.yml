@@ -56,12 +56,19 @@ jobs:
       # crashed on the runner (exit 139, 2026-12-23). 17.0.0 with numpy 1.26 (and 2.x) gives 0 differences on the Mac too.
       - run: pip install pyarrow==17.0.0 numpy==1.26.4
 
+      # public/precincts/results/ is not in the repository: it is written from the standard (the build's
+      # `prebuild` does the same). Written here by the build's own writer, then compared value for value
+      # with what the Python description of the layout gives (scripts/standard/precinct.py).
+      - name: Precinct browser files are written from the standard
+        run: npm run precinct-files
+
       - name: Standard records match the files they replaced
         run: npm run standard:verify-ts
 
       - name: Standard past-results files match
         run: npm run standard:verify-past-files
 
+      # The same files against the Python description of the layout (scripts/standard/precinct.py), value for value.
       - name: Precinct browser files match the standard
         run: npm run standard:precinct-files -- --check
 

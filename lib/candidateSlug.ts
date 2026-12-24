@@ -136,13 +136,6 @@ export function candidateSlug(name: string, state?: string | null): string {
 
 const ADDRESS_OTHER = addressRules.other as Record<string, string>;
 const ADDRESS_KEEP = new Set(addressRules.keep as string[]);
-const ADDRESS_NONE = new Set((addressRules as { none?: string[] }).none ?? []);
-
-/** True when the standard holds this state legislative name and the person has no candidate page: print the name without a link. */
-export function candidateHasNoPage(name: string, legAbbr: string): boolean {
-  return ADDRESS_NONE.has(`${candidateSlug(name)}-${legAbbr.toLowerCase()}`);
-}
-
 /** The address of a person's page (the person's id), for a link built from a name. `legAbbr` is given for a
  *  state legislative candidate, whose page is built under name + state: the address is the bare name unless the
  *  id keeps its state. Use this for every href; `candidateSlug` stays the key for photos and WAR.
@@ -155,3 +148,7 @@ export function candidateAddressSlug(name: string, state?: string | null, legAbb
   const slug = candidateSlug(name, state);
   return ADDRESS_OTHER[slug] ?? slug;
 }
+
+/** A line on a ballot that is not a person ("Write-ins", "Blank Ballots", "Void"), by the standard's rule
+ *  (scripts/standard/races.py NON_CANDIDATE): "Blanks" is such a line, Megan Blanksma and Rick Devoid are people. */
+export const NOT_A_PERSON = /\bwrite.?ins?\b|\bscatter(?:ing|ed)?\b|^blanks?(?: (?:votes?|ballots?))?$|^void(?: (?:votes?|ballots?))?$|\bunder.?votes?\b|\bover.?votes?\b|\bnone of\b|^no candidate|^uncommitted|^total$/i;

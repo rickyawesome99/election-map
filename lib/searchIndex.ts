@@ -19,7 +19,7 @@ import { getAllStateLegCandidatePages } from "@/lib/stateLegCandidateIndex";
 import { statewideOwnPeople } from "@/lib/statewideCandidatePages";
 import { holderTitle } from "@/lib/statewideCandidateIndex";
 import type { LegislatorSearchRow } from "@/lib/searchQuery";
-import { candidateAddress } from "@/lib/candidatePages";
+import { candidateAddress, standardOnlyPeople } from "@/lib/candidatePages";
 
 import type { SearchEntry } from "@/lib/searchQuery";
 export type { SearchEntry };
@@ -188,4 +188,6 @@ export const legislatorSearchRows: LegislatorSearchRow[] = getAllStateLegCandida
   .concat(statewideOwnPeople().map((p): LegislatorSearchRow => [
     p.name, candidateAddress(p.ownSlug), p.abbr, p.party === "I" ? p.partyLabel ?? "I" : p.party,
     p.position ? p.position.split(" · ")[0] : holderTitle(p.races[0].office), p.races[0].year, p.position ? 1 : 0, 1,
-  ]));
+  ]))
+  // People whose page comes from the standard alone (special elections, minor parties, a first round lost): where = their latest race.
+  .concat(standardOnlyPeople().map(([name, id, abbr, party, where, year]): LegislatorSearchRow => [name, id, abbr, party, where, year, 0, 1]));

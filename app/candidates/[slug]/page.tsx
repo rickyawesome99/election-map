@@ -24,8 +24,8 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const page = getCandidatePagePayload(slug);
   if (!page) return { title: "Candidate Not Found" };
   const { federal, leg } = page;
-  const name = federal?.name ?? leg?.name ?? page.statewide!.name;
-  const canonical = `/candidates/${page.address ?? federal?.slug ?? leg?.slug ?? page.statewide!.slug}`;
+  const name = federal?.name ?? leg?.name ?? page.statewide?.name ?? page.other!.name;
+  const canonical = `/candidates/${page.address ?? federal?.slug ?? leg?.slug ?? page.statewide?.slug ?? page.other!.id}`;
   return { title: `${name} — Candidate Profile`, alternates: { canonical } };
 }
 

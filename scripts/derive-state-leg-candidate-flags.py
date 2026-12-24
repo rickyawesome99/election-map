@@ -52,7 +52,8 @@ POST_CHAMBERS = {("ID", "house"), ("WA", "house"), ("WV", "senate")}
 MULTI_CHAMBERS = {("AZ", "house"), ("MD", "house"), ("ND", "house"), ("NH", "house"), ("NJ", "house"),
                   ("SD", "house"), ("VT", "house"), ("VT", "senate")} | POST_CHAMBERS
 SUFFIXES = {"jr", "sr", "ii", "iii", "iv", "v"}
-NON_CANDIDATE = re.compile(r"write.?in|scatter|blank|void|under.?vote|over.?vote|none of", re.IGNORECASE)
+# The standard's rule (scripts/standard/races.py): "Blanks" is a line, Megan Blanksma is a person.
+NON_CANDIDATE = re.compile(r"\bwrite.?ins?\b|\bscatter(?:ing|ed)?\b|^blanks?(?: (?:votes?|ballots?))?$|^void(?: (?:votes?|ballots?))?$|\bunder.?votes?\b|\bover.?votes?\b|\bnone of\b", re.IGNORECASE)
 
 
 def load_ts_object(path, const_name):
@@ -127,7 +128,7 @@ def main():
                     cands = rec.get("candidates")
                     if not cands:
                         continue
-                    real = [c for c in cands if not NON_CANDIDATE.search(c["name"])]
+                    real = [c for c in cands if not NON_CANDIDATE.search(c["name"].strip())]
                     rd = roster_d.get(dkey)
                     members = rd.get("incumbents") or [] if rd else []
                     seats = (rd or {}).get("seats") or (len(members) if (is_multi and rd and on_current) else 1)

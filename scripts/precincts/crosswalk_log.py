@@ -1,10 +1,12 @@
 """A record of how a builder moved reported votes onto the base (2024) precincts.
 
-Written by build_results_medsl.py and build_results_vest.py each time they build a state, year and
-office (data standard, phase 4, option A: past files are not rebuilt to capture this). The standard
-build (scripts/standard/precinct_crosswalk.py) reads the record into data/standard/places/
-precinct_crosswalk/, checks that the steps give back what the builder wrote, and files whatever a
-later script changed (reconcile_to_certified.py, the correct_site_* scripts) as a last step of its own.
+Written by every builder that writes a precinct file, each time it builds a state, year and office
+(data standard, phase 4, option A: past files are not rebuilt to capture this). build_results_medsl.py
+records from the reported precinct; build_results_vest.py, build_results_older.py, build_results_swdb.py,
+build_results_2024.py and build_alaska_rcv.py record from votes per shape. The standard build
+(scripts/standard/precinct_crosswalk.py) reads the record into data/standard/places/precinct_crosswalk/,
+checks that the steps give back what the builder wrote, and files whatever was changed afterwards (the
+build's match to certified totals, scripts/standard/precinct_match.py) as a last step of its own.
 
 The conversion is not one share per reported precinct, so the record is the steps in order:
 

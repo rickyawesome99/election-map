@@ -1,7 +1,7 @@
 race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,incumbent,winner,source
-2017-AL-senate-special,general,doug-jones,Doug Jones,Doug Jones,D,,D,673896,,1,site_files_2026-12
-2017-AL-senate-special,general,roy-moore,Roy Moore,Roy Moore,R,,R,651972,,,site_files_2026-12
-2017-AL-senate-special,general,,Other candidates,,O,,O,22852,,,site_files_2026-12
+2017-AL-senate-special,general,doug-jones,Doug Jones,Doug Jones,D,,D,673896,,1,wikipedia
+2017-AL-senate-special,general,roy-moore,Roy Moore,Roy Moore,R,,R,651972,,,wikipedia
+2017-AL-senate-special,general,,Other candidates,,O,,O,22852,,,wikipedia
 2017-AL-state_house-67-special,general,prince-chestnut,Prince Chestnut,Prince Chestnut,D,,D,2898,,1,ballotpedia
 2017-AL-state_house-67-special,general,toby-gorden,Toby Gorden,Toby Gorden,O,Independent,O,156,,,ballotpedia
 2017-AL-state_house-67-special,general,,Other candidates,,O,,O,2,,,ballotpedia
@@ -340,7 +340,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2017-NJ-state_house-39,general,annie-hausmann,Annie Hausmann,Annie Hausmann,D,,D,28862,,,klarner_slers
 2017-NJ-state_house-4,general,paul-moriarty-nj,Paul Moriarty,Paul D. Moriarty,D,,D,32892,1,1,klarner_slers
 2017-NJ-state_house-4,general,gabriela-mosquera,Gabriela Mosquera,Gabriela M. Mosquera,D,,D,31800,1,1,klarner_slers
-2017-NJ-state_house-4,general,patricia-jeffersonkline,Patricia Jeffersonkline,Patricia Jeffersonkline,R,,R,18386,,,klarner_slers
+2017-NJ-state_house-4,general,patricia-kline,Patricia Kline,Patricia Jeffersonkline,R,,R,18386,,,klarner_slers
 2017-NJ-state_house-4,general,eduardo-maldonado,Eduardo Maldonado,Eduardo J. Maldonado,R,,R,17761,,,klarner_slers
 2017-NJ-state_house-40,general,kevin-rooney,Kevin Rooney,Kevin J. Rooney,R,,R,31170,,1,klarner_slers
 2017-NJ-state_house-40,general,chris-dephillips,Chris DePhillips,Christopher P. Dephillips,R,,R,30610,,1,klarner_slers
@@ -420,7 +420,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2017-NJ-state_senate-33,general,beth-hamburger,Beth Hamburger,Beth Hamburger,R,,R,4887,,,klarner_slers
 2017-NJ-state_senate-34,general,nia-gill,Nia Gill,Nia H. Gill,D,,D,34565,1,1,klarner_slers
 2017-NJ-state_senate-34,general,mahir-saleh,Mahir Saleh,Mahir Saleh,R,,R,6136,,,klarner_slers
-2017-NJ-state_senate-35,general,nelida-pou,Nelida Pou,Nelida Pou,D,,D,21425,1,1,klarner_slers
+2017-NJ-state_senate-35,general,nellie-pou,Nellie Pou,Nelida Pou,D,,D,21425,1,1,klarner_slers
 2017-NJ-state_senate-35,general,marwan-sholakh,Marwan Sholakh,Marwan Sholakh,R,,R,5698,,,klarner_slers
 2017-NJ-state_senate-36,general,paul-sarlo,Paul Sarlo,Paul A. Sarlo,D,,D,24044,1,1,klarner_slers
 2017-NJ-state_senate-36,general,jeanine-ferrara,Jeanine Ferrara,Jeanine Ferrara,R,,R,12482,,,klarner_slers
@@ -538,12 +538,12 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2017-VA-state_house-10,general,randy-minchew,Randy Minchew,J. Randall Minchew,R,,R,14025,1,,klarner_slers
 2017-VA-state_house-100,general,rob-bloxom,Rob Bloxom,Robert S. Bloxom Jr.,R,,R,11720,1,1,klarner_slers
 2017-VA-state_house-100,general,willie-randall,Willie Randall,Willie C. Randall,D,,D,10720,,,klarner_slers
-2017-VA-state_house-11,general,s-rasoul,S. Rasoul,S. Rasoul,D,,D,15667,1,1,klarner_slers
+2017-VA-state_house-11,general,sam-rasoul,Sam Rasoul,S. Rasoul,D,,D,15667,1,1,klarner_slers
 2017-VA-state_house-12,general,chris-hurst,Chris Hurst,Chris L. Hurst,D,,D,12495,,1,klarner_slers
 2017-VA-state_house-12,general,joseph-yost,Joseph Yost,Joseph R. Yost,R,,R,10458,1,,klarner_slers
 2017-VA-state_house-13,general,danica-roem,Danica Roem,Danica A. Roem,D,,D,12077,,1,klarner_slers
 2017-VA-state_house-13,general,robert-marshall-va,Robert Marshall,Robert G. Marshall,R,,R,10318,1,,klarner_slers
-2017-VA-state_house-14,general,d-w-marshall,D. W. Marshall,D. W. Marshall III,R,,R,15505,1,1,klarner_slers
+2017-VA-state_house-14,general,danny-marshall,Danny Marshall,D. W. Marshall III,R,,R,15505,1,1,klarner_slers
 2017-VA-state_house-15,general,todd-gilbert,Todd Gilbert,C. Todd Gilbert,R,,R,19284,1,1,klarner_slers
 2017-VA-state_house-16,general,les-adams,Les Adams,Les R. Adams,R,,R,16513,1,1,klarner_slers
 2017-VA-state_house-17,general,chris-head,Chris Head,Christopher T. Head,R,,R,15997,1,1,klarner_slers
@@ -564,7 +564,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2017-VA-state_house-24,general,john-winfrey,John Winfrey,John C. Winfrey,O,,O,6683,,,klarner_slers
 2017-VA-state_house-25,general,steven-landes,Steven Landes,R. Steven Landes,R,,R,17688,1,1,klarner_slers
 2017-VA-state_house-25,general,angela-lynn,Angela Lynn,Angela M. Lynn,D,,D,12783,,,klarner_slers
-2017-VA-state_house-26,general,tony-o-wilt,Tony O. Wilt,Tony O. Wilt,R,,R,11106,1,1,klarner_slers
+2017-VA-state_house-26,general,tony-wilt,Tony Wilt,Tony O. Wilt,R,,R,11106,1,1,klarner_slers
 2017-VA-state_house-26,general,brent-finnegan,Brent Finnegan,Brent M. Finnegan,D,,D,9234,,,klarner_slers
 2017-VA-state_house-27,general,roxann-robinson,Roxann Robinson,Roxann L. Robinson,R,,R,14461,1,1,klarner_slers
 2017-VA-state_house-27,general,larry-barnett,Larry Barnett,Larry V. Barnett,D,,D,14333,,,klarner_slers
@@ -601,7 +601,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2017-VA-state_house-45,general,mark-levine,Mark Levine,Mark H. Levine,D,,D,31417,1,1,klarner_slers
 2017-VA-state_house-46,general,charniele-herring,Charniele Herring,Charniele L. Herring,D,,D,18947,1,1,klarner_slers
 2017-VA-state_house-47,general,patrick-hope,Patrick Hope,Patrick A. Hope,D,,D,29706,1,1,klarner_slers
-2017-VA-state_house-48,general,r-c-sullivan,R. C. Sullivan,R. C. Sullivan Jr.,D,,D,27670,1,1,klarner_slers
+2017-VA-state_house-48,general,richard-sullivan,Richard Sullivan,R. C. Sullivan Jr.,D,,D,27670,1,1,klarner_slers
 2017-VA-state_house-49,general,alfonso-lopez,Alfonso Lopez,Alfonso H. Lopez,D,,D,19308,1,1,klarner_slers
 2017-VA-state_house-49,general,adam-roosevelt,Adam Roosevelt,Adam Roosevelt,R,,R,4391,,,klarner_slers
 2017-VA-state_house-5,general,israel-o-quinn,Israel O'Quinn,Israel D. Oquinn,R,,R,18402,1,1,klarner_slers
@@ -614,7 +614,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2017-VA-state_house-53,general,mike-casey,Mike Casey,Mike S. Casey,O,,O,6362,,,klarner_slers
 2017-VA-state_house-54,general,bobby-orrock,Bobby Orrock,Robert D. Orrock,R,,R,13782,1,1,klarner_slers
 2017-VA-state_house-54,general,al-durante,Al Durante,Al Durante,D,,D,9982,,,klarner_slers
-2017-VA-state_house-55,general,h-f-fowler,H. F. Fowler,H. F. Fowler Jr.,R,,R,18087,1,1,klarner_slers
+2017-VA-state_house-55,general,hyland-fowler,Hyland Fowler,H. F. Fowler Jr.,R,,R,18087,1,1,klarner_slers
 2017-VA-state_house-55,general,morgan-goodman,Morgan Goodman,Morgan K. Goodman,D,,D,12056,,,klarner_slers
 2017-VA-state_house-56,general,john-mcguire,John McGuire,John J. McGuire III,R,,R,18792,,1,klarner_slers
 2017-VA-state_house-56,general,melissa-dart,Melissa Dart,Melissa M. Dart,D,,D,12761,,,klarner_slers
@@ -660,9 +660,9 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2017-VA-state_house-74,general,preston-brown,Preston Brown,Preston T. Brown,O,,O,6146,,,klarner_slers
 2017-VA-state_house-75,general,roslyn-tyler,Roslyn Tyler,Roslyn C. Tyler,D,,D,16245,1,1,klarner_slers
 2017-VA-state_house-76,general,chris-jones-va,Chris Jones,S. Chris Jones,R,,R,22736,1,1,klarner_slers
-2017-VA-state_house-77,general,c-e-hayes,C. E. Hayes,C. E. Hayes Jr.,D,,D,16483,,1,klarner_slers
+2017-VA-state_house-77,general,clifton-eugene-hayes,Clifton Eugene Hayes,C. E. Hayes Jr.,D,,D,16483,,1,klarner_slers
 2017-VA-state_house-77,general,jeff-staples,Jeff Staples,Jeff B. Staples,O,,O,3362,,,klarner_slers
-2017-VA-state_house-78,general,j-a-leftwich,J. A. Leftwich,J. A. Leftwich Jr.,R,,R,20768,1,1,klarner_slers
+2017-VA-state_house-78,general,james-leftwich,James Leftwich,J. A. Leftwich Jr.,R,,R,20768,1,1,klarner_slers
 2017-VA-state_house-79,general,steve-heretick,Steve Heretick,Steve E. Heretick,D,,D,12864,1,1,klarner_slers
 2017-VA-state_house-8,general,gregory-habeeb,Gregory Habeeb,Gregory D. Habeeb,R,,R,18311,1,1,klarner_slers
 2017-VA-state_house-8,general,steve-mcbride,Steve McBride,Steve G. McBride,D,,D,10294,,,klarner_slers
@@ -676,7 +676,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2017-VA-state_house-84,general,glenn-davis,Glenn Davis,Glenn R. Davis Jr.,R,,R,10835,1,1,klarner_slers
 2017-VA-state_house-84,general,veronica-coleman,Veronica Coleman,Veronica R. Coleman,D,,D,10093,,,klarner_slers
 2017-VA-state_house-85,general,cheryl-turpin,Cheryl Turpin,Cheryl B. Turpin,D,,D,11843,,1,klarner_slers
-2017-VA-state_house-85,general,n-d-holcomb,N. D. Holcomb,N. D. Holcomb III,R,,R,11454,,,klarner_slers
+2017-VA-state_house-85,general,norman-holcomb,Norman Holcomb,N. D. Holcomb III,R,,R,11454,,,klarner_slers
 2017-VA-state_house-85-special,general,rocky-holcomb,Rocky Holcomb,Rocky Holcomb,R,,R,3301,,1,ballotpedia
 2017-VA-state_house-85-special,general,cheryl-turpin,Cheryl Turpin,Cheryl Turpin,D,,D,2939,,,ballotpedia
 2017-VA-state_house-85-special,general,,Write-in,Write-in,O,Other,O,7,,,ballotpedia

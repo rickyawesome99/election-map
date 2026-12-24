@@ -96,8 +96,21 @@ data-entry/page-archive-2026/
 data-entry/results-2026/raw/
 
 # Precinct project (2026-11): raw downloads and repaired anchor layers are rebuilt by scripts/precincts/
-data-entry/precincts/raw/
+data-entry/precincts/raw/*
+# ...except the precinct returns as reported, one table per state and year (503 files, 80 MB): the full standard
+# build reads them, and a build may read only files in git (tracked 2026-12-24).
+!data-entry/precincts/raw/medsl/
+data-entry/precincts/raw/medsl/*
+!data-entry/precincts/raw/medsl/*/
+data-entry/precincts/raw/medsl/*/*
+!data-entry/precincts/raw/medsl/*/by_state/
+data-entry/precincts/raw/medsl/*/by_state/*
+!data-entry/precincts/raw/medsl/*/by_state/*.parquet
 data-entry/precincts/anchor/
+# The browser's precinct result files: written from data/standard/ by `npm run precinct-files` (prebuild, predev, CI)
+public/precincts/results/
+# A precinct builder's new files, waiting for the standard build to take them in (scripts/precincts/site_files.py)
+data-entry/precincts/built/
 data/precincts/coverage.lock
 data-entry/medsl/president_2016_precinct.tab
 data-entry/medsl/president_2020_precinct.csv

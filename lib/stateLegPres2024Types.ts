@@ -16,7 +16,7 @@ export type StateLegPres2024 = {
   // true for a district with no Nov 2024 election of its own to crosswalk against (the
   // off-cycle half of a staggered Senate) - estimated instead via area-weighted overlay of the
   // current House districts' (precinct-exact) results onto the current Senate boundary, per
-  // scripts/fill-state-leg-pres2024-gaps.py. Absent/false = precinct-exact.
+  // scripts/state_leg_boundary_codes.py. Absent/false = precinct-exact.
   estimated?: boolean;
 };
 

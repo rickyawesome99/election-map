@@ -36,6 +36,7 @@ import pyogrio
 from shapely import make_valid
 
 sys.path.insert(0, str(Path(__file__).parent))
+import site_files as SF  # noqa: E402
 import build_results_2024 as B  # noqa: E402
 from coverage import update_cells  # noqa: E402
 
@@ -43,7 +44,6 @@ ROOT = Path(__file__).resolve().parents[2]
 PRE = ROOT / "data-entry" / "precincts"
 RAW = PRE / "raw"
 XW = RAW / "crosswalk"
-OUT = ROOT / "public" / "precincts" / "results"
 OFFICE_CODE = {"PRE": "PRES", "USS": "USS", "GOV": "GOV"}
 CRS = 5070
 
@@ -302,9 +302,8 @@ def build_state(st: str, year: int, truth: dict) -> str:
                         "src": f"vest-{year}", "basis": "slot", "est": round(float(splitv.sum() / allv.sum()), 4) if allv.sum() else 0.0, **({"stage": "runoff"} if stage == "runoff" else {})}
         notes.append(f"{office}{'(runoff)' if stage == 'runoff' else ''} est {sums[office]['est']:.0%}")
 
-    (OUT / st).mkdir(parents=True, exist_ok=True)
-    path = OUT / st / f"{year}.json"
-    doc = json.loads(path.read_text()) if path.exists() else {"year": year, "st": st, "n": n, "first_pid": first, "offices": {}, "districts": {}, "basis": {}, "est": {}, "src": []}
+    path, had = SF.built(st, year), SF.current(st, year)
+    doc = json.loads(had.read_text()) if had.exists() else {"year": year, "st": st, "n": n, "first_pid": first, "offices": {}, "districts": {}, "basis": {}, "est": {}, "src": []}
     doc["offices"].update(offices)
     doc.setdefault("est", {}).update(est)
     doc.setdefault("basis", {}).update({o: "slot" for o in offices})
@@ -353,8 +352,8 @@ def build_virginia_legislature(year: int, truth: dict) -> list[str]:
         lab = [""] * n
         for pid_, d in zip(g["pid"], g["d"]):
             lab[int(pid_)] = d.zfill(2 if office == "SLDU" else 3) if d.isdigit() else d
-        path = OUT / st / f"{year}.json"
-        doc = json.loads(path.read_text()) if path.exists() else {"year": year, "st": st, "n": n, "first_pid": first, "offices": {}, "districts": {}, "basis": {}, "est": {}, "src": []}
+        path, had = SF.built(st, year), SF.current(st, year)
+        doc = json.loads(had.read_text()) if had.exists() else {"year": year, "st": st, "n": n, "first_pid": first, "offices": {}, "districts": {}, "basis": {}, "est": {}, "src": []}
         doc["offices"][office] = [[int(a), int(b), int(c)] for a, b, c in zip(*parts)]
         doc.setdefault("districts", {})[office] = lab
         doc.setdefault("est", {})[office] = [int(round(100 * s_ / a)) if a > 0 else 0 for s_, a in zip(splitv, allv)]

@@ -8,7 +8,7 @@ scripts/build-house-district-county-results.py takes as its first-priority sourc
 ranked-choice race shows the round that decided it — never the first round.
 
   2018  Golden vs. Poliquin (Bond, Hoar eliminated): reuses
-        scripts/fill-county-house-2018-me-cd2-rcv.py's tabulation unchanged (imported).
+        scripts/me_cd2_2018_rcv.py's tabulation unchanged (imported).
   2024  Golden vs. Theriault (write-ins eliminated): Nov24 CVR Export 20241115 - {1..4}.xlsx.
   2022  Golden vs. Poliquin (Bond eliminated): the SOS page publishes only the summary PDF,
         no CVR — not reproducible here, so the builder keeps that race labelled first-round.
@@ -24,7 +24,7 @@ ROOT = os.path.join(os.path.dirname(__file__), "..")
 OUT_CSV = os.path.join(ROOT, "data-entry/house_district_county_maine_rcv.csv")
 PRES_CSV = os.path.join(ROOT, "data/county_presidential_results_2008_2024.csv")
 
-spec = importlib.util.spec_from_file_location("me18", os.path.join(os.path.dirname(__file__), "fill-county-house-2018-me-cd2-rcv.py"))
+spec = importlib.util.spec_from_file_location("me18", os.path.join(os.path.dirname(__file__), "me_cd2_2018_rcv.py"))
 me18 = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(me18)
 

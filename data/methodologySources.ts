@@ -139,7 +139,7 @@ export const SOURCE_GROUPS: SourceGroup[] = [
       },
       {
         name: "Maine Secretary of State — 2018 Cast Vote Records", url: "https://www.maine.gov/sos/elections-voting/election-results-data", kind: "official",
-        uses: [{ data: "ME-02 2018 final ranked-choice round by county", where: "scripts/fill-county-house-2018-me-cd2-rcv.py" }],
+        uses: [{ data: "ME-02 2018 final ranked-choice round by county", where: "scripts/me_cd2_2018_rcv.py" }],
       },
       {
         name: "OpenElections — Georgia January 5, 2021 runoff, precinct file", url: "https://github.com/openelections/openelections-data-ga/blob/master/2021/20210105__ga__runoff.csv", kind: "project",

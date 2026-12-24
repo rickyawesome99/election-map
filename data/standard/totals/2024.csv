@@ -1,6 +1,6 @@
 race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,incumbent,winner,source
-2024-AK-house-1,rcv_final,mary-peltola,Mary Peltola,Mary Peltola,D,,D,156985,1,,site_files_2026-12
-2024-AK-house-1,rcv_final,nick-begich,Nick Begich,Nicholas Begich III,R,,R,164861,,1,site_files_2026-12
+2024-AK-house-1,rcv_final,mary-peltola,Mary Peltola,Mary Peltola,D,,D,156985,1,,wikipedia
+2024-AK-house-1,rcv_final,nick-begich,Nick Begich,Nicholas Begich III,R,,R,164861,,1,wikipedia
 2024-AK-house-1,rcv_first,nick-begich,Nick Begich,Nicholas Begich III,R,,R,159550,,,mit_precinct_returns
 2024-AK-house-1,rcv_first,mary-peltola,Mary Peltola,Mary Peltola,D,,D,152828,1,,mit_precinct_returns
 2024-AK-house-1,rcv_first,john-wayne-howe,John Wayne Howe,John Wayne Howe,O,,O,13010,,,mit_precinct_returns
@@ -54,7 +54,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2024-AK-state_house-30,general,kevin-mccabe,Kevin McCabe,Kevin J McCabe,R,,R,4731,1,1,medsl_precinct_2024
 2024-AK-state_house-30,general,doyle-holmes,Doyle Holmes,Doyle E Holmes,R,,R,3846,,,medsl_precinct_2024
 2024-AK-state_house-31,general,maxine-dibert,Maxine Dibert,Maxine L Dibert,D,,D,3518,1,1,medsl_precinct_2024
-2024-AK-state_house-31,general,bart-lebon,Bart Lebon,Bart Lebon,R,,R,2948,1,,medsl_precinct_2024
+2024-AK-state_house-31,general,barton-lebon,Barton Lebon,Bart Lebon,R,,R,2948,1,,medsl_precinct_2024
 2024-AK-state_house-32,general,will-stapp,Will Stapp,Will Stapp,R,,R,3227,1,1,medsl_precinct_2024
 2024-AK-state_house-32,general,gary-damron,Gary Damron,Gary K Damron,D,,D,1548,,,medsl_precinct_2024
 2024-AK-state_house-33,general,mike-prax,Mike Prax,"Glenn ""Mike"" Prax",R,,R,6966,1,1,medsl_precinct_2024
@@ -344,7 +344,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2024-AZ-house-4,general,kelly-cooper,Kelly Cooper,Kelly Cooper,R,,R,152052,,,site_files_2026-12
 2024-AZ-house-4,general,,Other candidates,,O,,O,6065,,,site_files_2026-12
 2024-AZ-house-5,general,katrina-schaffner,Katrina Schaffner,Katrina Schaffner,D,,D,167680,,,site_files_2026-12
-2024-AZ-house-5,general,andy-biggs,Andy Biggs,Andy Biggs,R,,R,255628,1,1,site_files_2026-12
+2024-AZ-house-5,general,andy-biggs,Andy Biggs,Andy Biggs,R,,R,255628,1,1,wikipedia
 2024-AZ-house-6,general,kirsten-engel,Kirsten Engel,Kirsten Engel,D,,D,204774,,,site_files_2026-12
 2024-AZ-house-6,general,juan-ciscomani,Juan Ciscomani,Juan Ciscomani,R,,R,215596,1,1,site_files_2026-12
 2024-AZ-house-6,general,,Other candidates,,O,,O,10850,,,site_files_2026-12
@@ -564,7 +564,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2024-CA-house-19,general,jason-michael-anderson,Jason Michael Anderson,Jason Michael Anderson,R,,R,111862,,,site_files_2026-12
 2024-CA-house-2,general,jared-huffman,Jared Huffman,Jared Huffman,D,,D,272883,1,1,site_files_2026-12
 2024-CA-house-2,general,chris-coulombe,Chris Coulombe,Chris Coulombe,R,,R,106734,,,site_files_2026-12
-2024-CA-house-20,general,mike-boudreaux,Mike Boudreaux,Mike Boudreaux,R,,D,100926,,,site_files_2026-12
+2024-CA-house-20,general,mike-boudreaux,Mike Boudreaux,Mike Boudreaux,R,,D,100926,,,wikipedia
 2024-CA-house-20,general,vince-fong,Vince Fong,Vince Fong,R,,R,187862,1,1,site_files_2026-12
 2024-CA-house-20-special,runoff,vince-fong,Vince Fong,Vince Fong,R,Republican,R,50643,,1,wikipedia
 2024-CA-house-20-special,runoff,mike-boudreaux,Mike Boudreaux,Mike Boudreaux,R,Republican,O,32952,,,wikipedia
@@ -597,7 +597,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2024-CA-house-33,general,pete-aguilar,Pete Aguilar,Pete Aguilar,D,,D,137197,1,1,site_files_2026-12
 2024-CA-house-33,general,tom-herman,Tom Herman,Tom Herman,R,,R,96078,,,site_files_2026-12
 2024-CA-house-34,general,jimmy-gomez,Jimmy Gomez,Jimmy Gomez,D,,D,105394,1,1,site_files_2026-12
-2024-CA-house-34,general,david-kim,David Kim,David Kim,D,,R,84020,,,site_files_2026-12
+2024-CA-house-34,general,david-kim,David Kim,David Kim,D,,R,84020,,,wikipedia
 2024-CA-house-35,general,norma-torres,Norma Torres,Norma Torres,D,,D,136413,1,1,site_files_2026-12
 2024-CA-house-35,general,mike-cargile,Mike Cargile,Mike Cargile,R,,R,97142,,,site_files_2026-12
 2024-CA-house-36,general,ted-lieu,Ted Lieu,Ted Lieu,D,,D,246002,1,1,site_files_2026-12
@@ -646,7 +646,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2024-CA-house-8,general,rudy-recile,Rudy Recile,Rudy Recile,R,,R,71068,,,site_files_2026-12
 2024-CA-house-9,general,josh-harder,Josh Harder,Josh Harder,D,,D,130183,1,1,site_files_2026-12
 2024-CA-house-9,general,kevin-lincoln,Kevin Lincoln,Kevin Lincoln,R,,R,121174,,,site_files_2026-12
-2024-CA-president,general,kamala-harris-ca,Kamala Harris,Kamala Harris,D,,D,9276179,,1,site_files_2026-12
+2024-CA-president,general,kamala-harris,Kamala Harris,Kamala Harris,D,,D,9276179,,1,site_files_2026-12
 2024-CA-president,general,donald-trump,Donald Trump,Donald Trump,R,,R,6081697,,,site_files_2026-12
 2024-CA-president,general,,Other candidates,,O,,O,507599,,,site_files_2026-12
 2024-CA-senate,general,adam-schiff,Adam Schiff,Adam Schiff,D,,D,9036252,,1,site_files_2026-12
@@ -743,7 +743,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2024-CA-state_house-49,general,long-liu,Long Liu,Long Liu,R,,R,56759,,,medsl_precinct_2024
 2024-CA-state_house-5,general,joe-patterson,Joe Patterson,Joe Patterson,R,,R,173997,1,1,medsl_precinct_2024
 2024-CA-state_house-5,general,neva-parker,Neva Parker,Neva Parker,D,,D,106700,,,medsl_precinct_2024
-2024-CA-state_house-50,general,robert-garcia,Robert Garcia,Robert Garcia,D,,D,77833,,1,medsl_precinct_2024
+2024-CA-state_house-50,general,robert-garcia-ca-2,Robert Garcia,Robert Garcia,D,,D,77833,,1,medsl_precinct_2024
 2024-CA-state_house-50,general,adam-perez,Adam Perez,Adam Perez,D,,D,60271,,,medsl_precinct_2024
 2024-CA-state_house-51,general,rick-chavez-zbur,Rick Chavez Zbur,Rick Chavez Zbur,D,,D,154094,,1,medsl_precinct_2024
 2024-CA-state_house-51,general,stephan-hohil,Stephan Hohil,Stephan Hohil,R,,R,51351,,,medsl_precinct_2024
@@ -1061,19 +1061,19 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2024-CO-university_regent,general,elliott-hood,Elliott Hood,Elliott Hood,D,,D,1478661,,1,medsl
 2024-CO-university_regent,general,eric-rinard,Eric Rinard,Eric Rinard,R,,R,1363271,,,medsl
 2024-CO-university_regent,general,,Other candidates,,O,,O,88844,,,medsl
-2024-CT-house-1,general,john-larson,John Larson,John Larson,D,,D,208649,1,1,site_files_2026-12
+2024-CT-house-1,general,john-larson,John Larson,John Larson,D,,D,208649,1,1,wikipedia
 2024-CT-house-1,general,jim-griffin,Jim Griffin,Jim Griffin,R,,R,115065,,,site_files_2026-12
 2024-CT-house-1,general,,Other candidates,,O,,O,6768,,,site_files_2026-12
 2024-CT-house-2,general,joe-courtney,Joe Courtney,Joe Courtney,D,,D,218162,1,1,site_files_2026-12
 2024-CT-house-2,general,mike-france,Mike France,Mike France,R,,R,157878,,,site_files_2026-12
 2024-CT-house-2,general,,Other candidates,,O,,O,7,,,site_files_2026-12
 2024-CT-house-3,general,rosa-delauro,Rosa DeLauro,Rosa DeLauro,D,,D,193684,1,1,site_files_2026-12
-2024-CT-house-3,general,michael-massey,Michael Massey,Michael Massey,R,,R,135113,,,site_files_2026-12
+2024-CT-house-3,general,michael-massey,Michael Massey,Michael Massey,R,,R,135113,,,wikipedia
 2024-CT-house-3,general,,Other candidates,,O,,O,126,,,site_files_2026-12
 2024-CT-house-4,general,jim-himes,Jim Himes,James Himes,D,,D,200791,1,1,site_files_2026-12
 2024-CT-house-4,general,michael-goldstein,Michael Goldstein,Michael Goldstein,R,,R,122793,,,site_files_2026-12
 2024-CT-house-4,general,,Other candidates,,O,,O,5273,,,site_files_2026-12
-2024-CT-house-5,general,jahana-hayes,Jahana Hayes,Jahana Hayes,D,,D,180268,1,1,site_files_2026-12
+2024-CT-house-5,general,jahana-hayes,Jahana Hayes,Jahana Hayes,D,,D,180268,1,1,wikipedia
 2024-CT-house-5,general,george-logan,George Logan,George Logan,R,,R,157258,,,site_files_2026-12
 2024-CT-house-5,general,,Other candidates,,O,,O,79,,,site_files_2026-12
 2024-CT-president,general,kamala-harris,Kamala Harris,Kamala Harris,D,,D,992053,,1,site_files_2026-12
@@ -1450,7 +1450,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2024-DE-senate,general,lisa-blunt-rochester,Lisa Blunt Rochester,Lisa Blunt Rochester,D,,D,283298,,1,site_files_2026-12
 2024-DE-senate,general,eric-hansen,Eric Hansen,Eric Hansen,R,,R,197753,,,site_files_2026-12
 2024-DE-senate,general,,Other candidates,,O,,O,19555,,,site_files_2026-12
-2024-DE-state_house-1,general,nnamdi-o-chukwuocha,Nnamdi O. Chukwuocha,Nnamdi O Chukwuocha,D,,D,9252,1,1,medsl_precinct_2024
+2024-DE-state_house-1,general,nnamdi-chukwuocha,Nnamdi Chukwuocha,Nnamdi O Chukwuocha,D,,D,9252,1,1,medsl_precinct_2024
 2024-DE-state_house-10,general,melanie-ross-levin,Melanie Ross Levin,Melanie Ross Levin,D,,D,7953,,1,medsl_precinct_2024
 2024-DE-state_house-10,general,brent-burdge,Brent Burdge,Brent Burdge,R,,R,5208,,,medsl_precinct_2024
 2024-DE-state_house-11,general,jeff-spiegelman,Jeff Spiegelman,Jeffrey N Spiegelman,R,,R,9896,1,1,medsl_precinct_2024
@@ -1485,7 +1485,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2024-DE-state_house-29,general,bill-bush,Bill Bush,William Bush,D,,D,8746,1,1,medsl_precinct_2024
 2024-DE-state_house-29,general,anthony-egipciaco,Anthony Egipciaco,Anthony Egipciaco Jr.,R,,R,5400,,,medsl_precinct_2024
 2024-DE-state_house-3,general,josue-o-ortega,Josue O. Ortega,Josue O Ortega,D,,D,6307,,1,medsl_precinct_2024
-2024-DE-state_house-30,general,wm-morris,Wm Morris,Wm Shannon Morris,R,,R,10118,,1,medsl_precinct_2024
+2024-DE-state_house-30,general,shannon-morris,Shannon Morris,Wm Shannon Morris,R,,R,10118,,1,medsl_precinct_2024
 2024-DE-state_house-31,general,sean-lynn,Sean Lynn,Sean M Lynn,D,,D,7109,1,1,medsl_precinct_2024
 2024-DE-state_house-32,general,kerri-harris,Kerri Harris,Kerri Evelyn Harris,D,,D,4786,1,1,medsl_precinct_2024
 2024-DE-state_house-32,general,amy-spampinato,Amy Spampinato,Amy Spampinato,R,,R,2945,,,medsl_precinct_2024
@@ -1826,7 +1826,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2024-FL-state_house-92,general,kelly-skidmore,Kelly Skidmore,Kelly Skidmore,D,,D,,1,1,medsl_precinct_2024
 2024-FL-state_house-93,general,anne-gerwig,Anne Gerwig,Anne Gerwig,R,,R,45953,,1,medsl_precinct_2024
 2024-FL-state_house-93,general,katherine-waldron,Katherine Waldron,Katherine Waldron,D,,D,45605,1,,medsl_precinct_2024
-2024-FL-state_house-94,general,meg-weinberger,Meg Weinberger,Meg Weinberger,R,,R,53072,,1,medsl_precinct_2024
+2024-FL-state_house-94,general,megan-weinberger,Megan Weinberger,Meg Weinberger,R,,R,53072,,1,medsl_precinct_2024
 2024-FL-state_house-94,general,rachelle-litt,Rachelle Litt,Rachelle Litt,D,,D,43277,,,medsl_precinct_2024
 2024-FL-state_house-95,general,christine-hunschofsky,Christine Hunschofsky,Christine Hunschofsky,D,,D,,1,1,medsl_precinct_2024
 2024-FL-state_house-96,general,dan-daley,Dan Daley,Dan Daley,D,,D,,1,1,medsl_precinct_2024
@@ -1981,7 +1981,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2024-GA-state_house-139-special,runoff,carmen-rice,Carmen Rice,Carmen Rice,R,,R,2204,,1,ballotpedia
 2024-GA-state_house-139-special,runoff,sean-knox,Sean Knox,Sean Knox,R,,O,1679,,,ballotpedia
 2024-GA-state_house-14,general,mitchell-scoggins,Mitchell Scoggins,Mitchell L Scoggins,R,,R,30460,1,1,medsl_precinct_2024
-2024-GA-state_house-140,general,tremaine-teddy-reese,Tremaine Teddy Reese,Tremaine Teddy Reese,D,,D,12939,1,1,medsl_precinct_2024
+2024-GA-state_house-140,general,teddy-reese,Teddy Reese,Tremaine Teddy Reese,D,,D,12939,1,1,medsl_precinct_2024
 2024-GA-state_house-141,general,carolyn-hugley,Carolyn Hugley,Carolyn F Hugley,D,,D,18479,1,1,medsl_precinct_2024
 2024-GA-state_house-142,general,miriam-paris,Miriam Paris,Miriam Paris,D,,D,15936,1,1,medsl_precinct_2024
 2024-GA-state_house-142,general,calvin-palmer,Calvin Palmer,Calvin Dennis Palmer,R,,R,10391,,,medsl_precinct_2024
@@ -2195,7 +2195,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2024-GA-state_senate-20,general,larry-walker,Larry Walker,Larry Walker,R,,R,79290,1,1,medsl_precinct_2024
 2024-GA-state_senate-21,general,brandon-beach,Brandon Beach,Brandon Beach,R,,R,81481,1,1,medsl_precinct_2024
 2024-GA-state_senate-21,general,lillia-lionel,Lillia Lionel,Lillia Michelle Lionel,D,,D,34349,,,medsl_precinct_2024
-2024-GA-state_senate-22,general,harold-jones-iii,Harold Jones III,Harold V Jones III,D,,D,63914,1,1,medsl_precinct_2024
+2024-GA-state_senate-22,general,harold-jones,Harold Jones,Harold V Jones III,D,,D,63914,1,1,medsl_precinct_2024
 2024-GA-state_senate-23,general,max-burns,Max Burns,Max Burns,R,,R,54455,1,1,medsl_precinct_2024
 2024-GA-state_senate-23,general,shayna-boston,Shayna Boston,Shayna Boston,D,,D,33603,,,medsl_precinct_2024
 2024-GA-state_senate-24,general,lee-anderson,Lee Anderson,Lee Anderson,R,,R,93176,1,1,medsl_precinct_2024
@@ -2813,7 +2813,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2024-ID-state_house-3,general,steve-bruno,Steve Bruno,Steve Bruno,D,,D,6144,,,medsl_precinct_2024
 2024-ID-state_house-30,general,david-cannon-id,David Cannon,David Cannon,R,,R,19046,1,1,medsl_precinct_2024
 2024-ID-state_house-30,general,ben-fuhriman,Ben Fuhriman,Ben G Fuhriman,R,,R,17191,,1,medsl_precinct_2024
-2024-ID-state_house-30,general,breane-buckingham,Breane Buckingham,Breane L Buckingham,D,,D,3777,,,medsl_precinct_2024
+2024-ID-state_house-30,general,bree-buckingham,Bree Buckingham,Breane L Buckingham,D,,D,3777,,,medsl_precinct_2024
 2024-ID-state_house-31,general,rod-furniss,Rod Furniss,Rod Furniss,R,,R,23008,1,1,medsl_precinct_2024
 2024-ID-state_house-31,general,jerald-raymond,Jerald Raymond,Jerald Raymond,R,,R,22966,1,1,medsl_precinct_2024
 2024-ID-state_house-31,general,connie-delaney,Connie Delaney,Connie Delaney,D,,D,3735,,,medsl_precinct_2024
@@ -2824,7 +2824,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2024-ID-state_house-33,general,marco-erickson,Marco Erickson,Marco Erickson,R,,R,12849,1,1,medsl_precinct_2024
 2024-ID-state_house-33,general,barbara-ehardt,Barbara Ehardt,Barbara Ehardt,R,,R,12148,1,1,medsl_precinct_2024
 2024-ID-state_house-33,general,miranda-marquit,Miranda Marquit,Miranda Marquit,D,,D,7116,,,medsl_precinct_2024
-2024-ID-state_house-34,general,jon-o-weber,Jon O. Weber,Jon O Weber,R,,R,15590,1,1,medsl_precinct_2024
+2024-ID-state_house-34,general,jon-weber,Jon Weber,Jon O Weber,R,,R,15590,1,1,medsl_precinct_2024
 2024-ID-state_house-34,general,britt-raybould,Britt Raybould,Britt Raybould,R,,R,15456,1,1,medsl_precinct_2024
 2024-ID-state_house-35,general,kevin-andrus,Kevin Andrus,Kevin Andrus,R,,R,20643,1,,medsl_precinct_2024
 2024-ID-state_house-35,general,josh-wheeler,Josh Wheeler,Joshua Wheeler,R,,R,20346,1,1,medsl_precinct_2024
@@ -3368,7 +3368,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2024-IN-state_house-55,general,lindsay-patterson,Lindsay Patterson,Lindsay Patterson,R,,R,24820,1,1,medsl_precinct_2024
 2024-IN-state_house-55,general,victoria-martz,Victoria Martz,Victoria C Martz,D,,D,6014,,,medsl_precinct_2024
 2024-IN-state_house-55,general,invalid-votes,Invalid Votes,Invalid Votes,O,,O,0,,,medsl_precinct_2024
-2024-IN-state_house-56,general,bradford-barrett,Bradford Barrett,Bradford Barrett,R,,R,20218,,1,medsl_precinct_2024
+2024-IN-state_house-56,general,brad-barrett,Brad Barrett,Bradford Barrett,R,,R,20218,,1,medsl_precinct_2024
 2024-IN-state_house-57,general,craig-haggard,Craig Haggard,Craig Haggard,R,,R,27347,1,1,medsl_precinct_2024
 2024-IN-state_house-58,general,michelle-davis,Michelle Davis,Michelle Davis,R,,R,18731,1,1,medsl_precinct_2024
 2024-IN-state_house-58,general,sandy-james,Sandy James,Sandy James,D,,D,9051,,,medsl_precinct_2024
@@ -3425,7 +3425,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2024-IN-state_house-84,general,bob-morris,Bob Morris,Bob Morris,R,,R,21927,1,1,medsl_precinct_2024
 2024-IN-state_house-85,general,dave-heine,Dave Heine,Dave Heine,R,,R,23160,1,1,medsl_precinct_2024
 2024-IN-state_house-85,general,phil-goss,Phil Goss,Phil Goss,D,,D,7970,,,medsl_precinct_2024
-2024-IN-state_house-86,general,edward-delaney,Edward Delaney,Edward O Delaney,D,,D,28998,1,1,medsl_precinct_2024
+2024-IN-state_house-86,general,ed-delaney,Ed DeLaney,Edward O Delaney,D,,D,28998,1,1,medsl_precinct_2024
 2024-IN-state_house-87,general,carey-hamilton,Carey Hamilton,Carey Hamilton,D,,D,25517,1,1,medsl_precinct_2024
 2024-IN-state_house-88,general,chris-jeter,Chris Jeter,Chris Jeter,R,,R,23075,1,1,medsl_precinct_2024
 2024-IN-state_house-88,general,stephanie-yocum,Stephanie Yocum,Stephanie Jo Yocum,D,,D,16838,,,medsl_precinct_2024
@@ -3589,7 +3589,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2024-KS-state_house-31,general,dennis-grindel,Dennis Grindel,Dennis Grindel,R,,R,1863,,,medsl_precinct_2024
 2024-KS-state_house-32,general,pam-curtis,Pam Curtis,Pam Curtis,D,,D,2636,1,1,medsl_precinct_2024
 2024-KS-state_house-32,general,joe-quinn,Joe Quinn,Joe Quinn,R,,R,919,,,medsl_precinct_2024
-2024-KS-state_house-33,general,mike-thompson-ks,Mike Thompson,Mike Thompson,R,,R,5244,1,1,medsl_precinct_2024
+2024-KS-state_house-33,general,mike-thompson-ks-2,Mike Thompson,Mike Thompson,R,,R,5244,1,1,medsl_precinct_2024
 2024-KS-state_house-33,general,eli-woody,Eli Woody,Eli Woody,D,,D,4009,,,medsl_precinct_2024
 2024-KS-state_house-34,general,valdenia-winn,Valdenia Winn,Valdenia Winn,D,,D,3894,1,1,medsl_precinct_2024
 2024-KS-state_house-35,general,wanda-brownlee-paige,Wanda Brownlee Paige,Wanda Brownlee Paige,D,,D,4837,,1,medsl_precinct_2024
@@ -4123,7 +4123,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2024-MA-state_house-15th_Middlesex,general,all-others,All Others,All Others,O,,O,177,,,medsl_precinct_2024
 2024-MA-state_house-15th_Norfolk,general,tommy-vitolo,Tommy Vitolo,Tommy Vitolo,D,,D,16140,1,1,medsl_precinct_2024
 2024-MA-state_house-15th_Norfolk,general,all-others,All Others,All Others,O,,O,226,,,medsl_precinct_2024
-2024-MA-state_house-15th_Suffolk,general,samantha-monta-o,Samantha Monta O,Samantha Monta O,D,,D,16450,,1,medsl_precinct_2024
+2024-MA-state_house-15th_Suffolk,general,sam-montano,Sam Montaño,Samantha Monta O,D,,D,16450,,1,medsl_precinct_2024
 2024-MA-state_house-15th_Suffolk,general,all-others,All Others,All Others,O,,O,225,,,medsl_precinct_2024
 2024-MA-state_house-15th_Worcester,general,mary-keefe,Mary Keefe,Mary S Keefe,D,,D,8019,1,1,medsl_precinct_2024
 2024-MA-state_house-15th_Worcester,general,all-others,All Others,All Others,O,,O,321,,,medsl_precinct_2024
@@ -4269,7 +4269,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2024-MA-state_house-3rd_Berkshire,general,all-others,All Others,All Others,O,,O,46,,,medsl_precinct_2024
 2024-MA-state_house-3rd_Bristol,general,carol-doherty,Carol Doherty,Carol Ann Doherty,D,,D,15398,1,1,medsl_precinct_2024
 2024-MA-state_house-3rd_Bristol,general,all-others,All Others,All Others,O,,O,245,,,medsl_precinct_2024
-2024-MA-state_house-3rd_Essex,general,andres-vargas,Andres Vargas,Andres X Vargas,D,,D,14198,1,1,medsl_precinct_2024
+2024-MA-state_house-3rd_Essex,general,andy-vargas,Andy Vargas,Andres X Vargas,D,,D,14198,1,1,medsl_precinct_2024
 2024-MA-state_house-3rd_Essex,general,all-others,All Others,All Others,O,,O,86,,,medsl_precinct_2024
 2024-MA-state_house-3rd_Hampden,general,nick-boldyga,Nick Boldyga,Nicholas A Boldyga,R,,R,20027,1,1,medsl_precinct_2024
 2024-MA-state_house-3rd_Hampden,general,all-others,All Others,All Others,O,,O,360,,,medsl_precinct_2024
@@ -4311,7 +4311,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2024-MA-state_house-5th_Bristol,general,justin-thurber,Justin Thurber,Justin Thurber,R,,R,12390,,1,medsl_precinct_2024
 2024-MA-state_house-5th_Bristol,general,patricia-haddad,Patricia Haddad,Patricia A Haddad,D,,D,11464,1,,medsl_precinct_2024
 2024-MA-state_house-5th_Bristol,general,all-others,All Others,All Others,O,,O,15,,,medsl_precinct_2024
-2024-MA-state_house-5th_Essex,general,ann-ferrante,Ann Ferrante,Ann Margaret Ferrante,D,,D,17877,,1,medsl_precinct_2024
+2024-MA-state_house-5th_Essex,general,annmargaret-ferrante,Annmargaret Ferrante,Ann Margaret Ferrante,D,,D,17877,,1,medsl_precinct_2024
 2024-MA-state_house-5th_Essex,general,steven-leblanc,Steven Leblanc,Steven G Leblanc Jr.,O,,O,8926,,,medsl_precinct_2024
 2024-MA-state_house-5th_Essex,general,all-others,All Others,All Others,O,,O,69,,,medsl_precinct_2024
 2024-MA-state_house-5th_Hampden,general,pat-duffy,Pat Duffy,Patricia A Duffy,D,,D,12368,1,1,medsl_precinct_2024
@@ -4370,7 +4370,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2024-MA-state_house-7th_Worcester,general,all-others,All Others,All Others,O,,O,58,,,medsl_precinct_2024
 2024-MA-state_house-8th_Bristol,general,steven-ouellette,Steven Ouellette,Steven J Ouellette,D,,D,7497,,1,medsl_precinct_2024
 2024-MA-state_house-8th_Bristol,general,christopher-thrasher,Christopher Thrasher,Christopher Thrasher,R,,R,7236,,,medsl_precinct_2024
-2024-MA-state_house-8th_Bristol,general,jesse-st-gelais-ma-2,Jesse St Gelais,Jesse St W Gelais,O,,O,4232,,,medsl_precinct_2024
+2024-MA-state_house-8th_Bristol,general,jesse-st-gelais-ma,Jesse St. Gelais,Jesse St W Gelais,O,,O,4232,,,medsl_precinct_2024
 2024-MA-state_house-8th_Bristol,general,manuel-soares,Manuel Soares,Manuel Soares Jr.,O,,O,2003,,,medsl_precinct_2024
 2024-MA-state_house-8th_Bristol,general,laura-hadley,Laura Hadley,Laura A Hadley,O,,O,1169,,,medsl_precinct_2024
 2024-MA-state_house-8th_Bristol,general,all-others,All Others,All Others,O,,O,24,,,medsl_precinct_2024
@@ -5178,7 +5178,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2024-MI-state_house-93,general,kevin-seamon,Kevin Seamon,Kevin C Seamon,D,,D,15272,,,medsl_precinct_2024
 2024-MI-state_house-94,general,amos-o-neal,Amos O'Neal,Amos Oneal,D,,D,28354,1,1,medsl_precinct_2024
 2024-MI-state_house-94,general,robert-zelle,Robert Zelle,Robert E Zelle,R,,R,12817,,,medsl_precinct_2024
-2024-MI-state_house-95,general,bill-schuette,Bill Schuette,Bill G Schuette,R,,R,34477,1,1,medsl_precinct_2024
+2024-MI-state_house-95,general,bill-g-schuette,Bill G. Schuette,Bill G Schuette,R,,R,34477,1,1,medsl_precinct_2024
 2024-MI-state_house-95,general,sabrina-lopez,Sabrina Lopez,Sabrina Lopez,D,,D,19148,,,medsl_precinct_2024
 2024-MI-state_house-96,general,timmy-beson,Timmy Beson,Timothy Beson,R,,R,31135,1,1,medsl_precinct_2024
 2024-MI-state_house-96,general,rudy-howard,Rudy Howard,Rudy M Howard Jr.,D,,D,20474,,,medsl_precinct_2024
@@ -5769,7 +5769,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2024-MO-state_house-148,general,david-dolan,David Dolan,David A Dolan,R,,R,15168,,1,medsl_precinct_2024
 2024-MO-state_house-149,general,donnie-brown,Donnie Brown,Donnie Brown,R,,R,11928,1,1,medsl_precinct_2024
 2024-MO-state_house-15,general,ken-jamison,Ken Jamison,Kenneth Jamison,D,,D,9618,,1,medsl_precinct_2024
-2024-MO-state_house-15,general,mike-jones-mo,Mike Jones,Mike Jones,R,,R,8543,,,medsl_precinct_2024
+2024-MO-state_house-15,general,mike-jones-mo-2,Mike Jones,Mike Jones,R,,R,8543,,,medsl_precinct_2024
 2024-MO-state_house-150,general,cameron-bunting-parker,Cameron Bunting Parker,Cameron Bunting Parker,R,,R,11859,,1,medsl_precinct_2024
 2024-MO-state_house-150,general,kay-collier,Kay Collier,Kay Collier,D,,D,2568,,,medsl_precinct_2024
 2024-MO-state_house-151,general,steve-jordan,Steve Jordan,Steve W Jordan,R,,R,15972,,1,medsl_precinct_2024
@@ -5959,7 +5959,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2024-MO-state_senate-13,general,angela-mosley,Angela Mosley,Angela Walton Mosley,D,,D,63076,1,1,medsl_precinct_2024
 2024-MO-state_senate-15,general,david-gregory,David Gregory,David Gregory,R,,R,56093,,1,medsl_precinct_2024
 2024-MO-state_senate-15,general,joe-pereles,Joe Pereles,Joe Pereles,D,,D,50841,,,medsl_precinct_2024
-2024-MO-state_senate-15,general,jeff-coleman,Jeff Coleman,Jeff Coleman,O,,O,1733,,,medsl_precinct_2024
+2024-MO-state_senate-15,general,jeff-coleman-mo-2,Jeff Coleman,Jeff Coleman,O,,O,1733,,,medsl_precinct_2024
 2024-MO-state_senate-17,general,maggie-nurrenbern,Maggie Nurrenbern,Maggie Nurrenbern,D,,D,44709,,1,medsl_precinct_2024
 2024-MO-state_senate-17,general,jerry-nolte,Jerry Nolte,Jerry Nolte,R,,R,39650,,,medsl_precinct_2024
 2024-MO-state_senate-19,general,stephen-webber,Stephen Webber,Stephen Webber,D,,D,48998,,1,medsl_precinct_2024
@@ -6084,7 +6084,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2024-MT-state_house-37,general,andrea-payne,Andrea Payne,Andrea Payne,D,,D,1614,,,medsl_precinct_2024
 2024-MT-state_house-38,general,greg-oblander,Greg Oblander,Greg Oblander,R,,R,5894,1,1,medsl_precinct_2024
 2024-MT-state_house-39,general,kerri-seekins-crowe,Kerri Seekins-Crowe,Kerri Seekins-Crowe,R,,R,3151,,1,medsl_precinct_2024
-2024-MT-state_house-39,general,melissa-smith,Melissa Smith,Melissa Smith,D,,D,1624,,,medsl_precinct_2024
+2024-MT-state_house-39,general,melissa-smith-mt-2,Melissa Smith,Melissa Smith,D,,D,1624,,,medsl_precinct_2024
 2024-MT-state_house-4,general,lyn-bennett,Lyn Bennett,Lyn Bennett,R,,R,3171,,1,medsl_precinct_2024
 2024-MT-state_house-4,general,lindsey-jordan,Lindsey Jordan,Lindsey Jordan,D,,D,2922,,,medsl_precinct_2024
 2024-MT-state_house-40,general,mike-vinton,Mike Vinton,Mike Vinton,R,,R,3679,,1,medsl_precinct_2024
@@ -6627,7 +6627,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2024-NC-state_senate-40,general,joyce-waddell,Joyce Waddell,Joyce Waddell,D,,D,67660,1,1,medsl_precinct_2024
 2024-NC-state_senate-40,general,jeff-scott,Jeff Scott,Jeff Scott,O,,O,17570,,,medsl_precinct_2024
 2024-NC-state_senate-41,general,caleb-theodros,Caleb Theodros,Caleb Theodros,D,,D,95806,,1,medsl_precinct_2024
-2024-NC-state_senate-42,general,woodson-bradley-nc-2,Woodson Bradley,Mrs Woodson Bradley,D,,D,62269,,1,medsl_precinct_2024
+2024-NC-state_senate-42,general,woodson-bradley-nc,Woodson Bradley,Mrs Woodson Bradley,D,,D,62269,,1,medsl_precinct_2024
 2024-NC-state_senate-42,general,stacie-mcginn,Stacie McGinn,Stacie McGinn,R,,R,62065,,,medsl_precinct_2024
 2024-NC-state_senate-43,general,brad-overcash,Brad Overcash,Brad Overcash,R,,R,66112,1,1,medsl_precinct_2024
 2024-NC-state_senate-43,general,corey-creech,Corey Creech,Corey Creech,D,,D,40893,,,medsl_precinct_2024
@@ -7809,7 +7809,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2024-NH-state_house-ST19,general,kelley-potenza,Kelley Potenza,Kelley Potenza,R,,R,6428,,1,medsl_precinct_2024
 2024-NH-state_house-ST19,general,john-larochelle,John Larochelle,John Larochelle,D,,D,6127,,1,medsl_precinct_2024
 2024-NH-state_house-ST19,general,daniel-fitzpatrick,Daniel Fitzpatrick,Daniel Fitzpatrick,D,,D,6040,,,medsl_precinct_2024
-2024-NH-state_house-ST19,general,jenny-o-wilson,Jenny O. Wilson,Jenny O Wilson,R,,R,5970,,,medsl_precinct_2024
+2024-NH-state_house-ST19,general,jenny-wilson-nh,Jenny Wilson,Jenny O Wilson,R,,R,5970,,,medsl_precinct_2024
 2024-NH-state_house-ST19,general,melena-lugo,Melena Lugo,Melena Lugo,D,,D,5781,,,medsl_precinct_2024
 2024-NH-state_house-ST19,general,,Write-In,Write-In,O,,O,11,,,medsl_precinct_2024
 2024-NH-state_house-ST2,general,glenn-bailey-nh,Glenn Bailey,Glenn Bailey,R,,R,2935,1,1,medsl_precinct_2024
@@ -8111,7 +8111,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2024-NM-state_house-64,general,andrea-reeb,Andrea Reeb,Andrea Reeb,R,,R,10035,1,1,nm_sos
 2024-NM-state_house-65,general,derrick-lente,Derrick Lente,Derrick Lente,D,,D,7773,1,1,nm_sos
 2024-NM-state_house-66,general,jimmy-mason,Jimmy Mason,Jimmy Mason,R,,R,8379,1,1,nm_sos
-2024-NM-state_house-67,general,jackie-chatfield,Jackie Chatfield,Jackie Chatfield,R,,R,9392,1,1,nm_sos
+2024-NM-state_house-67,general,jackey-chatfield,Jackey Chatfield,Jackie Chatfield,R,,R,9392,1,1,nm_sos
 2024-NM-state_house-68,general,charlotte-little,Charlotte Little,Charlotte Little,D,,D,7654,1,1,nm_sos
 2024-NM-state_house-68,general,nathan-brooks,Nathan Brooks,Nathan T. Brooks,R,,R,7007,,,nm_sos
 2024-NM-state_house-69,general,michelle-abeyta,Michelle Abeyta,Michelle Paulene Abeyta,D,,D,6303,,1,nm_sos
@@ -8293,68 +8293,68 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2024-NV-state_senate-6,general,brad-lee-barnhill,Brad Lee Barnhill,Brad Lee Barnhill,O,,O,2017,,,medsl_precinct_2024
 2024-NV-state_senate-7,general,roberta-lange,Roberta Lange,Roberta Lange,D,,D,29581,1,1,medsl_precinct_2024
 2024-NV-state_senate-7,general,leo-henderson,Leo Henderson,Leo Henderson,R,,R,21093,,,medsl_precinct_2024
-2024-NY-house-1,general,john-avlon,John Avlon,John Avlon,D,,D,183540,,,site_files_2026-12
-2024-NY-house-1,general,nick-lalota,Nick LaLota,Nick LaLota,R,,R,226285,1,1,site_files_2026-12
+2024-NY-house-1,general,john-avlon,John Avlon,John Avlon,D,,D,183540,,,wikipedia
+2024-NY-house-1,general,nick-lalota,Nick LaLota,Nick LaLota,R,,R,226285,1,1,wikipedia
 2024-NY-house-10,general,daniel-goldman,Daniel Goldman,Daniel Goldman,D,,D,206206,1,1,site_files_2026-12
 2024-NY-house-10,general,alexander-dodenhoff,Alexander Dodenhoff,Alexander Dodenhoff,R,,R,37555,,,site_files_2026-12
 2024-NY-house-10,general,,Other candidates,,O,,O,6747,,,site_files_2026-12
 2024-NY-house-11,general,andrea-morse,Andrea Morse,Andrea Morse,D,,D,93586,,,site_files_2026-12
-2024-NY-house-11,general,nicole-malliotakis,Nicole Malliotakis,Nicole Malliotakis,R,,R,167099,1,1,site_files_2026-12
-2024-NY-house-12,general,jerrold-nadler,Jerrold Nadler,Jerrold Nadler,D,,D,260165,1,1,site_files_2026-12
+2024-NY-house-11,general,nicole-malliotakis,Nicole Malliotakis,Nicole Malliotakis,R,,R,167099,1,1,wikipedia
+2024-NY-house-12,general,jerrold-nadler,Jerrold Nadler,Jerrold Nadler,D,,D,260165,1,1,wikipedia
 2024-NY-house-12,general,michael-zumbluskas,Michael Zumbluskas,Michael Zumbluskas,R,,R,62989,,,site_files_2026-12
 2024-NY-house-13,general,adriano-espaillat,Adriano Espaillat,Adriano Espaillat,D,,D,181800,1,1,site_files_2026-12
-2024-NY-house-13,general,ruben-vargas,Ruben Vargas,Ruben Vargas,R,,R,35822,,,site_files_2026-12
-2024-NY-house-14,general,alexandria-ocasio-cortez,Alexandria Ocasio-Cortez,Alexandria Ocasio-Cortez,D,,D,132714,1,1,site_files_2026-12
-2024-NY-house-14,general,tina-forte,Tina Forte,Tina Forte,R,,R,59078,,,site_files_2026-12
+2024-NY-house-13,general,ruben-vargas,Ruben Vargas,Ruben Vargas,R,,R,35822,,,wikipedia
+2024-NY-house-14,general,alexandria-ocasio-cortez,Alexandria Ocasio-Cortez,Alexandria Ocasio-Cortez,D,,D,132714,1,1,wikipedia
+2024-NY-house-14,general,tina-forte,Tina Forte,Tina Forte,R,,R,59078,,,wikipedia
 2024-NY-house-15,general,ritchie-torres,Ritchie Torres,Ritchie Torres,D,,D,130392,1,1,site_files_2026-12
-2024-NY-house-15,general,gonzalo-duran,Gonzalo Duran,Gonzalo Duran,R,,R,36010,,,site_files_2026-12
+2024-NY-house-15,general,gonzalo-duran,Gonzalo Duran,Gonzalo Duran,R,,R,36010,,,wikipedia
 2024-NY-house-15,general,,Other candidates,,O,,O,4086,,,site_files_2026-12
 2024-NY-house-16,general,george-latimer,George Latimer,George Latimer,D,,D,217668,,1,site_files_2026-12
 2024-NY-house-16,general,miriam-flisser,Miriam Flisser,Miriam Levitt Flisser,R,,R,86408,,,site_files_2026-12
 2024-NY-house-17,general,mondaire-jones,Mondaire Jones,Mondaire Jones,D,,D,173899,,,site_files_2026-12
-2024-NY-house-17,general,mike-lawler,Mike Lawler,Mike Lawler,R,,R,197845,1,1,site_files_2026-12
+2024-NY-house-17,general,mike-lawler,Mike Lawler,Mike Lawler,R,,R,197845,1,1,wikipedia
 2024-NY-house-17,general,,Other candidates,,O,,O,7530,,,site_files_2026-12
-2024-NY-house-18,general,patrick-ryan,Patrick Ryan,Patrick Ryan,D,,D,207106,1,1,site_files_2026-12
-2024-NY-house-18,general,alison-esposito,Alison Esposito,Alison Esposito,R,,R,155129,,,site_files_2026-12
-2024-NY-house-19,general,josh-riley,Josh Riley,Josh Riley,D,,D,192647,,1,site_files_2026-12
-2024-NY-house-19,general,marc-molinaro,Marc Molinaro,Marcus Molinaro,R,,R,184290,1,,site_files_2026-12
-2024-NY-house-2,general,rob-lubin,Rob Lubin,Rob Lubin,D,,D,136371,,,site_files_2026-12
-2024-NY-house-2,general,andrew-garbarino,Andrew Garbarino,Andrew Garbarino,R,,R,202597,1,1,site_files_2026-12
-2024-NY-house-20,general,paul-tonko,Paul Tonko,Paul Tonko,D,,D,221997,1,1,site_files_2026-12
-2024-NY-house-20,general,kevin-waltz,Kevin Waltz,Kevin Waltz,R,,R,141151,,,site_files_2026-12
-2024-NY-house-21,general,paula-collins,Paula Collins,Paula Collins,D,,D,131930,,,site_files_2026-12
-2024-NY-house-21,general,elise-stefanik,Elise Stefanik,Elise Stefanik,R,,R,216513,1,1,site_files_2026-12
-2024-NY-house-22,general,john-mannion,John Mannion,John Mannion,D,,D,194450,,1,site_files_2026-12
-2024-NY-house-22,general,brandon-williams,Brandon Williams,Brandon Williams,R,,R,161939,1,,site_files_2026-12
-2024-NY-house-23,general,thomas-carle,Thomas Carle,Thomas Carle,D,,D,128651,,,site_files_2026-12
-2024-NY-house-23,general,nick-langworthy,Nick Langworthy,Nicholas Langworthy,R,,R,247599,1,1,site_files_2026-12
+2024-NY-house-18,general,patrick-ryan,Patrick Ryan,Patrick Ryan,D,,D,207106,1,1,wikipedia
+2024-NY-house-18,general,alison-esposito,Alison Esposito,Alison Esposito,R,,R,155129,,,wikipedia
+2024-NY-house-19,general,josh-riley,Josh Riley,Josh Riley,D,,D,192647,,1,wikipedia
+2024-NY-house-19,general,marc-molinaro,Marc Molinaro,Marcus Molinaro,R,,R,184290,1,,wikipedia
+2024-NY-house-2,general,rob-lubin,Rob Lubin,Rob Lubin,D,,D,136371,,,wikipedia
+2024-NY-house-2,general,andrew-garbarino,Andrew Garbarino,Andrew Garbarino,R,,R,202597,1,1,wikipedia
+2024-NY-house-20,general,paul-tonko,Paul Tonko,Paul Tonko,D,,D,221997,1,1,wikipedia
+2024-NY-house-20,general,kevin-waltz,Kevin Waltz,Kevin Waltz,R,,R,141151,,,wikipedia
+2024-NY-house-21,general,paula-collins,Paula Collins,Paula Collins,D,,D,131930,,,wikipedia
+2024-NY-house-21,general,elise-stefanik,Elise Stefanik,Elise Stefanik,R,,R,216513,1,1,wikipedia
+2024-NY-house-22,general,john-mannion,John Mannion,John Mannion,D,,D,194450,,1,wikipedia
+2024-NY-house-22,general,brandon-williams,Brandon Williams,Brandon Williams,R,,R,161939,1,,wikipedia
+2024-NY-house-23,general,thomas-carle,Thomas Carle,Thomas Carle,D,,D,128651,,,wikipedia
+2024-NY-house-23,general,nick-langworthy,Nick Langworthy,Nicholas Langworthy,R,,R,247599,1,1,wikipedia
 2024-NY-house-24,general,david-wagenhauser,David Wagenhauser,David Wagenhauser,D,,D,123317,,,site_files_2026-12
-2024-NY-house-24,general,claudia-tenney,Claudia Tenney,Claudia Tenney,R,,R,235867,1,1,site_files_2026-12
-2024-NY-house-25,general,joseph-morelle,Joseph Morelle,Joseph Morelle,D,,D,219175,1,1,site_files_2026-12
+2024-NY-house-24,general,claudia-tenney,Claudia Tenney,Claudia Tenney,R,,R,235867,1,1,wikipedia
+2024-NY-house-25,general,joseph-morelle,Joseph Morelle,Joseph Morelle,D,,D,219175,1,1,wikipedia
 2024-NY-house-25,general,gregg-sadwick,Gregg Sadwick,Gregg Sadwick,R,,R,141195,,,site_files_2026-12
-2024-NY-house-26,general,timothy-kennedy,Timothy Kennedy,Timothy Kennedy,D,,D,209131,1,1,site_files_2026-12
-2024-NY-house-26,general,anthony-marecki,Anthony Marecki,Anthony Marecki,R,,R,111772,,,site_files_2026-12
+2024-NY-house-26,general,timothy-kennedy,Timothy Kennedy,Timothy Kennedy,D,,D,209131,1,1,wikipedia
+2024-NY-house-26,general,anthony-marecki,Anthony Marecki,Anthony Marecki,R,,R,111772,,,wikipedia
 2024-NY-house-26-special,general,timothy-kennedy,Timothy Kennedy,Tim Kennedy,D,Democratic,D,48050,,1,wikipedia
 2024-NY-house-26-special,general,gary-dickson,Gary Dickson,Gary Dickson,R,Republican,R,21982,,,wikipedia
 2024-NY-house-26-special,general,,Other candidates,,O,,O,914,,,wikipedia
-2024-NY-house-3,general,thomas-suozzi,Thomas Suozzi,Thomas Suozzi,D,,D,187651,1,1,site_files_2026-12
-2024-NY-house-3,general,mike-lipetri,Mike LiPetri,Michael LiPetri,R,,R,174694,,,site_files_2026-12
+2024-NY-house-3,general,thomas-suozzi,Thomas Suozzi,Thomas Suozzi,D,,D,187651,1,1,wikipedia
+2024-NY-house-3,general,mike-lipetri,Mike LiPetri,Michael LiPetri,R,,R,174694,,,wikipedia
 2024-NY-house-3-special,general,thomas-suozzi,Thomas Suozzi,Tom Suozzi,D,Democratic,D,93183,,1,wikipedia
 2024-NY-house-3-special,general,mazi-melesa-pilip,Mazi Melesa Pilip,Mazi Melesa Pilip,R,Republican,R,79290,,,wikipedia
 2024-NY-house-3-special,general,,Other candidates,,O,,O,337,,,wikipedia
-2024-NY-house-4,general,laura-gillen,Laura Gillen,Laura Gillen,D,,D,191793,,1,site_files_2026-12
-2024-NY-house-4,general,anthony-d-esposito,Anthony D'Esposito,Anthony D'Esposito,R,,R,183168,1,,site_files_2026-12
+2024-NY-house-4,general,laura-gillen,Laura Gillen,Laura Gillen,D,,D,191793,,1,wikipedia
+2024-NY-house-4,general,anthony-d-esposito,Anthony D'Esposito,Anthony D'Esposito,R,,R,183168,1,,wikipedia
 2024-NY-house-5,general,gregory-meeks,Gregory Meeks,Gregory Meeks,D,,D,168425,1,1,site_files_2026-12
-2024-NY-house-5,general,paul-king,Paul King,Paul King,R,,R,62529,,,site_files_2026-12
+2024-NY-house-5,general,paul-king,Paul King,Paul King,R,,R,62529,,,wikipedia
 2024-NY-house-6,general,grace-meng,Grace Meng,Grace Meng,D,,D,120205,1,1,site_files_2026-12
-2024-NY-house-6,general,thomas-zmich,Thomas Zmich,Thomas Zmich,R,,R,74559,,,site_files_2026-12
+2024-NY-house-6,general,thomas-zmich,Thomas Zmich,Thomas Zmich,R,,R,74559,,,wikipedia
 2024-NY-house-6,general,,Other candidates,,O,,O,3272,,,site_files_2026-12
-2024-NY-house-7,general,nydia-velazquez,Nydia Velázquez,Nydia Velázquez,D,,D,172795,1,1,site_files_2026-12
-2024-NY-house-7,general,bill-kregler,Bill Kregler,Bill Kregler,R,,R,48435,,,site_files_2026-12
+2024-NY-house-7,general,nydia-velazquez,Nydia Velázquez,Nydia Velázquez,D,,D,172795,1,1,wikipedia
+2024-NY-house-7,general,bill-kregler,Bill Kregler,Bill Kregler,R,,R,48435,,,wikipedia
 2024-NY-house-8,general,hakeem-jeffries,Hakeem Jeffries,Hakeem Jeffries,D,,D,168036,1,1,site_files_2026-12
-2024-NY-house-8,general,john-delaney-ny,John Delaney,John Delaney,R,,R,54863,,,site_files_2026-12
+2024-NY-house-8,general,john-delaney-ny,John Delaney,John Delaney,R,,R,54863,,,wikipedia
 2024-NY-house-9,general,yvette-clarke,Yvette Clarke,Yvette Clarke,D,,D,173207,1,1,site_files_2026-12
-2024-NY-house-9,general,menachem-raitport,Menachem Raitport,Menachem Raitport,R,,R,60064,,,site_files_2026-12
+2024-NY-house-9,general,menachem-raitport,Menachem Raitport,Menachem Raitport,R,,R,60064,,,wikipedia
 2024-NY-president,general,kamala-harris,Kamala Harris,Kamala Harris,D,,D,4619195,,1,site_files_2026-12
 2024-NY-president,general,donald-trump,Donald Trump,Donald Trump,R,,R,3578899,,,site_files_2026-12
 2024-NY-president,general,,Other candidates,,O,,O,64401,,,site_files_2026-12
@@ -9694,7 +9694,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2024-PA-state_house-101,general,john-schlegel,John Schlegel,John A Schlegel,R,,R,23371,1,1,medsl_precinct_2024
 2024-PA-state_house-102,general,russ-diamond,Russ Diamond,Russell H Diamond,R,,R,27886,1,1,medsl_precinct_2024
 2024-PA-state_house-103,general,nate-davidson,Nate Davidson,Nathan Davidson,D,,D,18896,,1,medsl_precinct_2024
-2024-PA-state_house-103,general,cynthia-ward,Cynthia Ward,Cynthia P Ward,R,,R,12308,,,medsl_precinct_2024
+2024-PA-state_house-103,general,cindi-ward,Cindi Ward,Cynthia P Ward,R,,R,12308,,,medsl_precinct_2024
 2024-PA-state_house-104,general,dave-madsen,Dave Madsen,David A Madsen,D,,D,19066,1,1,medsl_precinct_2024
 2024-PA-state_house-105,general,justin-fleming,Justin Fleming,Justin Curtis Fleming,D,,D,25941,1,1,medsl_precinct_2024
 2024-PA-state_house-106,general,tom-mehaffie,Tom Mehaffie,Thomas L Mehaffie,R,,R,23615,1,1,medsl_precinct_2024
@@ -9723,7 +9723,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2024-PA-state_house-12,general,robert-vigue,Robert Vigue,Robert L Vigue,D,,D,15103,,,medsl_precinct_2024
 2024-PA-state_house-120,general,brenda-pugh,Brenda Pugh,Brenda M Pugh,R,,R,18700,,1,medsl_precinct_2024
 2024-PA-state_house-120,general,fern-leard,Fern Leard,Fern Leard,D,,D,13740,,,medsl_precinct_2024
-2024-PA-state_house-121,general,edwin-pashinski,Edwin Pashinski,Edwin Pashinski,D,,D,11692,1,1,medsl_precinct_2024
+2024-PA-state_house-121,general,eddie-day-pashinski,Eddie Day Pashinski,Edwin Pashinski,D,,D,11692,1,1,medsl_precinct_2024
 2024-PA-state_house-121,general,donald-disler,Donald Disler,Donald J Disler,R,,R,9459,,,medsl_precinct_2024
 2024-PA-state_house-122,general,doyle-heffley,Doyle Heffley,Doyle Heffley,R,,R,28006,1,1,medsl_precinct_2024
 2024-PA-state_house-123,general,tim-twardzik,Tim Twardzik,Timothy Frank Twardzik,R,,R,23371,1,1,medsl_precinct_2024
@@ -9834,7 +9834,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2024-PA-state_house-178,general,kristin-marcell,Kristin Marcell,Kristin Marcell,R,,R,26864,1,1,medsl_precinct_2024
 2024-PA-state_house-178,general,paul-lang,Paul Lang,Paul G Lang,D,,D,16939,,,medsl_precinct_2024
 2024-PA-state_house-179,general,jason-dawkins,Jason Dawkins,Jason Dawkins,D,,D,14583,1,1,medsl_precinct_2024
-2024-PA-state_house-18,general,kathleen-tomlinson,Kathleen Tomlinson,Kathleen C Tomlinson,R,,R,18160,1,1,medsl_precinct_2024
+2024-PA-state_house-18,general,k-c-tomlinson,K.C. Tomlinson,Kathleen C Tomlinson,R,,R,18160,1,1,medsl_precinct_2024
 2024-PA-state_house-18,general,anand-gunvant-patel,Anand Gunvant Patel,Anand Gunvant Patel,D,,D,14468,,,medsl_precinct_2024
 2024-PA-state_house-180,general,jose-giral,José Giral,Jose A Giral,D,,D,11487,1,1,medsl_precinct_2024
 2024-PA-state_house-181,general,malcolm-kenyatta,Malcolm Kenyatta,Malcolm Kenyatta,D,,D,23165,1,1,medsl_precinct_2024
@@ -9901,7 +9901,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2024-PA-state_house-35,general,matthew-gergely,Matthew Gergely,Matthew R Gergely,D,,D,23550,,1,medsl_precinct_2024
 2024-PA-state_house-36,general,jessica-benham,Jessica Benham,Jessica Lynn Benham,D,,D,22253,1,1,medsl_precinct_2024
 2024-PA-state_house-36,general,ross-sylvester,Ross Sylvester,Ross Albert Sylvester,O,,O,5981,,,medsl_precinct_2024
-2024-PA-state_house-37,general,melinda-fee,Melinda Fee,Melinda S Fee,R,,R,26131,1,1,medsl_precinct_2024
+2024-PA-state_house-37,general,mindy-fee,Mindy Fee,Melinda S Fee,R,,R,26131,1,1,medsl_precinct_2024
 2024-PA-state_house-37,general,john-george-pa,John George,John J George,D,,D,13002,,,medsl_precinct_2024
 2024-PA-state_house-38,general,john-inglis,John Inglis,John C Inglis,D,,D,19559,,1,medsl_precinct_2024
 2024-PA-state_house-38,general,stone-sobieralski,Stone Sobieralski,Stone Sobieralski,R,,R,15675,,,medsl_precinct_2024
@@ -9912,7 +9912,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2024-PA-state_house-40,general,natalie-stuck,Natalie Stuck,Natalie Stuck,R,,R,25165,1,1,medsl_precinct_2024
 2024-PA-state_house-40,general,peter-kohnke,Peter Kohnke,Peter Kohnke,D,,D,16518,,,medsl_precinct_2024
 2024-PA-state_house-41,general,brett-miller,Brett Miller,Brett R Miller,R,,R,19926,1,1,medsl_precinct_2024
-2024-PA-state_house-41,general,bradford-terrell-chambers,Bradford Terrell Chambers,Bradford Terrell Chambers,D,,D,15870,,,medsl_precinct_2024
+2024-PA-state_house-41,general,brad-chambers,Brad Chambers,Bradford Terrell Chambers,D,,D,15870,,,medsl_precinct_2024
 2024-PA-state_house-42,general,daniel-miller-pa,Daniel Miller,Daniel Laurenzano Miller,D,,D,26932,1,1,medsl_precinct_2024
 2024-PA-state_house-42,general,joseph-leckenby,Joseph Leckenby,Joseph D Leckenby,R,,R,13436,,,medsl_precinct_2024
 2024-PA-state_house-43,general,keith-greiner,Keith Greiner,Keith James Greiner,R,,R,23834,1,1,medsl_precinct_2024
@@ -9925,7 +9925,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2024-PA-state_house-47,general,joe-d-orsie,Joe D'Orsie,Joseph Frank Dorsie,R,,R,22322,1,1,medsl_precinct_2024
 2024-PA-state_house-47,general,edward-ritter,Edward Ritter,Edward Lee Ritter,D,,D,13201,,,medsl_precinct_2024
 2024-PA-state_house-48,general,tim-o-neal,Tim O'Neal,Timothy Jon Oneal,R,,R,24213,1,1,medsl_precinct_2024
-2024-PA-state_house-49,general,ismail-smith-wade-el,Ismail Smith-Wade-El,Ismail Muhammed Smith-Wade-El,D,,D,18064,,1,medsl_precinct_2024
+2024-PA-state_house-49,general,izzy-smith-wade-el,Izzy Smith-Wade-El,Ismail Muhammed Smith-Wade-El,D,,D,18064,,1,medsl_precinct_2024
 2024-PA-state_house-5,general,eric-weaknecht,Eric Weaknecht,Eric J Weaknecht,R,,R,23664,,1,medsl_precinct_2024
 2024-PA-state_house-5,general,heather-hanna,Heather Hanna,Heather M Hanna,D,,D,11801,,,medsl_precinct_2024
 2024-PA-state_house-50,general,donald-cook,Donald Cook,Donald Cook,R,,R,20424,1,1,medsl_precinct_2024
@@ -9945,10 +9945,10 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2024-PA-state_house-58,general,cherri-rogers,Cherri Rogers,Cherri Lynn Rogers,D,,D,11258,,,medsl_precinct_2024
 2024-PA-state_house-59,general,leslie-baum-rossi,Leslie Baum Rossi,Leslie Rossi,R,,R,27202,1,1,medsl_precinct_2024
 2024-PA-state_house-59,general,margaret-zelenak,Margaret Zelenak,Margaret A Zelenak,D,,D,11776,,,medsl_precinct_2024
-2024-PA-state_house-6,general,bradley-roae,Bradley Roae,Bradley T Roae,R,,R,22802,1,1,medsl_precinct_2024
+2024-PA-state_house-6,general,brad-roae,Brad Roae,Bradley T Roae,R,,R,22802,1,1,medsl_precinct_2024
 2024-PA-state_house-6,general,michael-walker,Michael Walker,Michael Charles Walker,D,,D,9790,,,medsl_precinct_2024
-2024-PA-state_house-60,general,abigail-major,Abigail Major,Abigail E Major,R,,R,30718,1,1,medsl_precinct_2024
-2024-PA-state_house-61,general,laura-elizabeth-frances-hanbidge,Laura Elizabeth Frances Hanbidge,Laura Elizabeth Frances Hanbidge,D,,D,25068,1,1,medsl_precinct_2024
+2024-PA-state_house-60,general,abby-major,Abby Major,Abigail E Major,R,,R,30718,1,1,medsl_precinct_2024
+2024-PA-state_house-61,general,liz-hanbidge,Liz Hanbidge,Laura Elizabeth Frances Hanbidge,D,,D,25068,1,1,medsl_precinct_2024
 2024-PA-state_house-61,general,michelle-rupp,Michelle Rupp,Michelle L Rupp,R,,R,16109,,,medsl_precinct_2024
 2024-PA-state_house-62,general,jim-struzzi,Jim Struzzi,James B Struzzi,R,,R,28152,1,1,medsl_precinct_2024
 2024-PA-state_house-63,general,josh-bashline,Josh Bashline,Joshua Kent Bashline,R,,R,27017,,1,medsl_precinct_2024
@@ -9960,7 +9960,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2024-PA-state_house-66,general,brian-smith-pa,Brian Smith,Brian A Smith,R,,R,28232,1,1,medsl_precinct_2024
 2024-PA-state_house-67,general,marty-causer,Marty Causer,Martin T Causer,R,,R,25135,1,1,medsl_precinct_2024
 2024-PA-state_house-67,general,rajeev-pradhan,Rajeev Pradhan,Rajeev N Pradhan,D,,D,5551,,,medsl_precinct_2024
-2024-PA-state_house-68,general,clinton-owlett,Clinton Owlett,Clinton D Owlett,R,,R,29716,1,1,medsl_precinct_2024
+2024-PA-state_house-68,general,clint-owlett,Clint Owlett,Clinton D Owlett,R,,R,29716,1,1,medsl_precinct_2024
 2024-PA-state_house-69,general,carl-metzgar,Carl Metzgar,Carl Walker Metzgar,R,,R,32670,1,1,medsl_precinct_2024
 2024-PA-state_house-7,general,parke-wentling,Parke Wentling,Parke H Wentling,R,,R,25599,1,1,medsl_precinct_2024
 2024-PA-state_house-70,general,matt-bradford,Matt Bradford,Matthew D Bradford,D,,D,24570,1,1,medsl_precinct_2024
@@ -10012,7 +10012,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2024-PA-state_house-98,general,lynn-mccleary,Lynn McCleary,Lynn W McCleary,D,,D,13650,,,medsl_precinct_2024
 2024-PA-state_house-99,general,dave-zimmerman,Dave Zimmerman,David H Zimmerman,R,,R,26561,1,1,medsl_precinct_2024
 2024-PA-state_senate-1,general,nikil-saval,Nikil Saval,Nikil Saval,D,,D,109193,1,1,medsl_precinct_2024
-2024-PA-state_senate-11,general,judith-schwank,Judith Schwank,Judith S Schwank,D,,D,63935,1,1,medsl_precinct_2024
+2024-PA-state_senate-11,general,judy-schwank,Judy Schwank,Judith S Schwank,D,,D,63935,1,1,medsl_precinct_2024
 2024-PA-state_senate-11,general,lisha-rowe,Lisha Rowe,Lisha L Rowe,R,,R,45000,,,medsl_precinct_2024
 2024-PA-state_senate-13,general,scott-martin-pa,Scott Martin,Scott Martin,R,,R,72381,1,1,medsl_precinct_2024
 2024-PA-state_senate-13,general,winfred-trexler-proffitt,Winfred Trexler Proffitt,Winfred Trexler Proffitt,D,,D,48634,,,medsl_precinct_2024
@@ -10324,7 +10324,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2024-SC-state_house-123,general,jeff-bradley,Jeff Bradley,Jeff Bradley,R,,R,15113,1,1,medsl_precinct_2024
 2024-SC-state_house-123,general,lisette-cifaldi,Lisette Cifaldi,Lisette Cifaldi,D,,D,10114,,,medsl_precinct_2024
 2024-SC-state_house-123,general,,Write-In,Write-In,O,,O,15,,,medsl_precinct_2024
-2024-SC-state_house-124,general,shanerickson,Shanerickson,Shanerickson,R,,R,13086,,1,medsl_precinct_2024
+2024-SC-state_house-124,general,shannon-erickson,Shannon Erickson,Shanerickson,R,,R,13086,,1,medsl_precinct_2024
 2024-SC-state_house-124,general,melinda-henrickson,Melinda Henrickson,Melinda Henrickson,D,,D,7589,,,medsl_precinct_2024
 2024-SC-state_house-124,general,,Write-In,Write-In,O,,O,26,,,medsl_precinct_2024
 2024-SC-state_house-13,general,john-mccravy,John McCravy,John McCravy,R,,R,15880,1,1,medsl_precinct_2024
@@ -10512,7 +10512,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2024-SC-state_house-81,general,jensen-jennings,Jensen Jennings,Jensen Jennings,D,,D,7630,,,medsl_precinct_2024
 2024-SC-state_house-81,general,,Write-In,Write-In,O,,O,29,,,medsl_precinct_2024
 2024-SC-state_house-82,general,bill-clyburn,Bill Clyburn,William Bill Clyburn,D,,D,8982,1,1,medsl_precinct_2024
-2024-SC-state_house-82,general,suzanne-spurgeon,Suzanne Spurgeon,Suzanne Suzy Spurgeon,R,,R,7676,,,medsl_precinct_2024
+2024-SC-state_house-82,general,suzy-spurgeon,Suzy Spurgeon,Suzanne Suzy Spurgeon,R,,R,7676,,,medsl_precinct_2024
 2024-SC-state_house-82,general,,Write-In,Write-In,O,,O,7,,,medsl_precinct_2024
 2024-SC-state_house-83,general,bill-hixon,Bill Hixon,Bill Hixon,R,,R,17038,1,1,medsl_precinct_2024
 2024-SC-state_house-83,general,,Write-In,Write-In,O,,O,220,,,medsl_precinct_2024
@@ -10614,7 +10614,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2024-SC-state_senate-27,general,,Write-In,Write-In,O,,O,57,,,medsl_precinct_2024
 2024-SC-state_senate-28,general,greg-hembree,Greg Hembree,Greg Hembree,R,,R,56477,1,1,medsl_precinct_2024
 2024-SC-state_senate-28,general,,Write-In,Write-In,O,,O,498,,,medsl_precinct_2024
-2024-SC-state_senate-29,general,jd-chaplin,JD Chaplin,JD Chaplin,R,,R,24978,,1,medsl_precinct_2024
+2024-SC-state_senate-29,general,j-d-chaplin,J.D. Chaplin,JD Chaplin,R,,R,24978,,1,medsl_precinct_2024
 2024-SC-state_senate-29,general,gerald-malloy-sc,Gerald Malloy,Gerald Malloy,D,,D,24700,1,,medsl_precinct_2024
 2024-SC-state_senate-29,general,,Write-In,Write-In,O,,O,51,,,medsl_precinct_2024
 2024-SC-state_senate-3,general,richard-cash,Richard Cash,Richard Cash,R,,R,46333,1,1,medsl_precinct_2024
@@ -10644,7 +10644,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2024-SC-state_senate-38,general,sean-bennett,Sean Bennett,Sean Bennett,R,,R,35738,1,1,medsl_precinct_2024
 2024-SC-state_senate-38,general,,Write-In,Write-In,O,,O,655,,,medsl_precinct_2024
 2024-SC-state_senate-39,general,tom-fernandez,Tom Fernandez,Tom Fernandez,R,,R,26740,,1,medsl_precinct_2024
-2024-SC-state_senate-39,general,verstephens,Verstephens,Verstephens,D,,D,25619,,,medsl_precinct_2024
+2024-SC-state_senate-39,general,vernon-stephens,Vernon Stephens,Verstephens,D,,D,25619,,,medsl_precinct_2024
 2024-SC-state_senate-39,general,,Write-In,Write-In,O,,O,124,,,medsl_precinct_2024
 2024-SC-state_senate-4,general,mike-gambrell,Mike Gambrell,Mike Gambrell,R,,R,37010,1,1,medsl_precinct_2024
 2024-SC-state_senate-4,general,,Write-In,Write-In,O,,O,280,,,medsl_precinct_2024
@@ -11040,7 +11040,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2024-TN-state_house-91,general,torrey-harris,Torrey Harris,Torrey C Harris,D,,D,17049,1,1,medsl_precinct_2024
 2024-TN-state_house-92,general,todd-warner,Todd Warner,Todd Warner,R,,R,25086,1,1,medsl_precinct_2024
 2024-TN-state_house-92,general,teri-mai,Teri Mai,Teri Mai,D,,D,8569,,,medsl_precinct_2024
-2024-TN-state_house-93,general,g-a-hardaway-sr,G. A. Hardaway Sr.,G A Hardaway Sr.,D,,D,12398,1,1,medsl_precinct_2024
+2024-TN-state_house-93,general,g-a-hardaway,G.A. Hardaway,G A Hardaway Sr.,D,,D,12398,1,1,medsl_precinct_2024
 2024-TN-state_house-93,general,renarda-renee-clariett,Renarda Renee Clariett,Renarda Renee Clariett,R,,R,2920,,,medsl_precinct_2024
 2024-TN-state_house-94,general,ron-gant,Ron Gant,Ron M Gant,R,,R,26053,1,1,medsl_precinct_2024
 2024-TN-state_house-94,general,terry-saine,Terry Saine,Terry S Saine,D,,D,7178,,,medsl_precinct_2024
@@ -11087,12 +11087,12 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2024-TN-state_senate-8,general,jessie-seal,Jessie Seal,Jessie Seal,R,,R,74602,,1,medsl_precinct_2024
 2024-TN-state_senate-8,general,r-e-ellison,R. E. Ellison,R E Ellison,D,,D,14678,,,medsl_precinct_2024
 2024-TX-house-1,general,nathaniel-moran,Nathaniel Moran,Nathaniel Moran,R,,R,258523,1,1,site_files_2026-12
-2024-TX-house-10,general,theresa-boisseau,Theresa Boisseau,Theresa Boisseau,D,,D,118280,,,site_files_2026-12
-2024-TX-house-10,general,michael-mccaul,Michael McCaul,Michael McCaul,R,,R,221229,1,1,site_files_2026-12
-2024-TX-house-10,general,,Other candidates,,O,,O,8309,,,site_files_2026-12
+2024-TX-house-10,general,theresa-boisseau,Theresa Boisseau,Theresa Boisseau,D,,D,118280,,,house_clerk
+2024-TX-house-10,general,michael-mccaul,Michael McCaul,Michael McCaul,R,,R,221229,1,1,house_clerk
+2024-TX-house-10,general,,Other candidates,,O,,O,8309,,,house_clerk
 2024-TX-house-11,general,august-pfluger,August Pfluger,August Pfluger,R,,R,211975,1,1,site_files_2026-12
-2024-TX-house-12,general,trey-hunt,Trey Hunt,Trey Hunt,D,,D,124154,,,site_files_2026-12
-2024-TX-house-12,general,craig-goldman,Craig Goldman,Craig Goldman,R,,R,215564,,1,site_files_2026-12
+2024-TX-house-12,general,trey-hunt,Trey Hunt,Trey Hunt,D,,D,124154,,,house_clerk
+2024-TX-house-12,general,craig-goldman,Craig Goldman,Craig Goldman,R,,R,215564,,1,house_clerk
 2024-TX-house-13,general,ronny-jackson,Ronny Jackson,Ronny Jackson,R,,R,240622,1,1,site_files_2026-12
 2024-TX-house-14,general,rhonda-hart,Rhonda Hart,Rhonda Hart,D,,D,95875,,,site_files_2026-12
 2024-TX-house-14,general,randy-weber,Randy Weber,Randy Weber,R,,R,210320,1,1,site_files_2026-12
@@ -11109,9 +11109,9 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2024-TX-house-18-special,general,erica-lee-carter,Erica Lee Carter,Erica Lee Carter,D,Democratic,D,146413,,1,wikipedia
 2024-TX-house-18-special,general,maria-dunn,Maria Dunn,Maria Dunn,R,Republican,R,47835,,,wikipedia
 2024-TX-house-18-special,general,kevin-dural,Kevin Dural,Kevin Dural,R,Republican,O,21257,,,wikipedia
-2024-TX-house-19,general,nathan-lewis,Nathan Lewis,Nathan Lewis,I,,D,27461,,,site_files_2026-12
-2024-TX-house-19,general,jodey-arrington,Jodey Arrington,Jodey Arrington,R,,R,214950,1,1,site_files_2026-12
-2024-TX-house-19,general,,Other candidates,,O,,O,23964,,,site_files_2026-12
+2024-TX-house-19,general,nathan-lewis,Nathan Lewis,Nathan Lewis,I,,D,27461,,,house_clerk
+2024-TX-house-19,general,jodey-arrington,Jodey Arrington,Jodey Arrington,R,,R,214950,1,1,house_clerk
+2024-TX-house-19,general,,Other candidates,,O,,O,23964,,,house_clerk
 2024-TX-house-2,general,peter-filler,Peter Filler,Peter Filler,D,,D,112252,,,site_files_2026-12
 2024-TX-house-2,general,dan-crenshaw,Dan Crenshaw,Dan Crenshaw,R,,R,214631,1,1,site_files_2026-12
 2024-TX-house-20,general,joaquin-castro,Joaquin Castro,Joaquin Castro,D,,D,157890,1,1,site_files_2026-12
@@ -11131,27 +11131,27 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2024-TX-house-26,general,,Other candidates,,O,,O,8773,,,site_files_2026-12
 2024-TX-house-27,general,tanya-lloyd,Tanya Lloyd,Tanya Lloyd,D,,D,94596,,,site_files_2026-12
 2024-TX-house-27,general,michael-cloud,Michael Cloud,Michael Cloud,R,,R,183980,1,1,site_files_2026-12
-2024-TX-house-28,general,henry-cuellar,Henry Cuellar,Henry Cuellar,D,,D,125280,1,1,site_files_2026-12
-2024-TX-house-28,general,jay-furman,Jay Furman,Jay Furman,R,,R,112018,,,site_files_2026-12
-2024-TX-house-29,general,sylvia-garcia,Sylvia Garcia,Sylvia Garcia,D,,D,99379,1,1,site_files_2026-12
-2024-TX-house-29,general,alan-garza,Alan Garza,Alan Garza,R,,R,52830,,,site_files_2026-12
+2024-TX-house-28,general,henry-cuellar,Henry Cuellar,Henry Cuellar,D,,D,125280,1,1,house_clerk
+2024-TX-house-28,general,jay-furman,Jay Furman,Jay Furman,R,,R,112018,,,house_clerk
+2024-TX-house-29,general,sylvia-garcia,Sylvia Garcia,Sylvia Garcia,D,,D,99379,1,1,house_clerk
+2024-TX-house-29,general,alan-garza,Alan Garza,Alan Garza,R,,R,52830,,,house_clerk
 2024-TX-house-3,general,sandeep-srivastava,Sandeep Srivastava,Sandeep Srivastava,D,,D,142953,,,site_files_2026-12
 2024-TX-house-3,general,keith-self,Keith Self,Keith Self,R,,R,237794,1,1,site_files_2026-12
 2024-TX-house-30,general,jasmine-crockett,Jasmine Crockett,Jasmine Crockett,D,,D,197650,1,1,site_files_2026-12
 2024-TX-house-30,general,j-j-jefferson,J. J. Jefferson,J J Jefferson,I,,R,35175,,,site_files_2026-12
-2024-TX-house-31,general,stuart-whitlow,Stuart Whitlow,Stuart Whitlow,D,,D,126470,,,site_files_2026-12
-2024-TX-house-31,general,john-carter,John Carter,John Carter,R,,R,229087,1,1,site_files_2026-12
+2024-TX-house-31,general,stuart-whitlow,Stuart Whitlow,Stuart Whitlow,D,,D,126470,,,house_clerk
+2024-TX-house-31,general,john-carter,John Carter,John Carter,R,,R,229087,1,1,house_clerk
 2024-TX-house-32,general,julie-johnson,Julie Johnson,Julie Johnson,D,,D,140536,,1,site_files_2026-12
 2024-TX-house-32,general,darrell-day,Darrell Day,Darrell Day,R,,R,85941,,,site_files_2026-12
 2024-TX-house-32,general,,Other candidates,,O,,O,5987,,,site_files_2026-12
-2024-TX-house-33,general,marc-veasey,Marc Veasey,Marc Veasey,D,,D,114289,1,1,site_files_2026-12
-2024-TX-house-33,general,patrick-gillespie,Patrick Gillespie,Patrick David Gillespie,R,,R,51864,,,site_files_2026-12
+2024-TX-house-33,general,marc-veasey,Marc Veasey,Marc Veasey,D,,D,114289,1,1,house_clerk
+2024-TX-house-33,general,patrick-gillespie,Patrick Gillespie,Patrick David Gillespie,R,,R,51864,,,house_clerk
 2024-TX-house-34,general,vicente-gonzalez,Vicente Gonzalez,Vicente Gonzalez,D,,D,102780,1,1,site_files_2026-12
 2024-TX-house-34,general,mayra-flores,Mayra Flores,Mayra Flores,R,,R,97603,,,site_files_2026-12
-2024-TX-house-35,general,greg-casar,Greg Casar,Greg Casar,D,,D,170509,1,1,site_files_2026-12
-2024-TX-house-35,general,steven-wright,Steven Wright,Steven Wright,R,,R,82610,,,site_files_2026-12
-2024-TX-house-36,general,dayna-steele,Dayna Steele,Dayna Steele,D,,D,91009,,,site_files_2026-12
-2024-TX-house-36,general,brian-babin,Brian Babin,Brian Babin,R,,R,206009,1,1,site_files_2026-12
+2024-TX-house-35,general,greg-casar,Greg Casar,Greg Casar,D,,D,170509,1,1,house_clerk
+2024-TX-house-35,general,steven-wright,Steven Wright,Steven Wright,R,,R,82610,,,house_clerk
+2024-TX-house-36,general,dayna-steele,Dayna Steele,Dayna Steele,D,,D,91009,,,house_clerk
+2024-TX-house-36,general,brian-babin,Brian Babin,Brian Babin,R,,R,206009,1,1,house_clerk
 2024-TX-house-37,general,lloyd-doggett,Lloyd Doggett,Lloyd Doggett,D,,D,252980,1,1,site_files_2026-12
 2024-TX-house-37,general,jenny-garcia-sharon,Jenny Garcia Sharon,Jenny Garcia Sharon,R,,R,80366,,,site_files_2026-12
 2024-TX-house-37,general,,Other candidates,,O,,O,7511,,,site_files_2026-12
@@ -11164,8 +11164,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2024-TX-house-5,general,lance-gooden,Lance Gooden,Lance Gooden,R,,R,192185,1,1,site_files_2026-12
 2024-TX-house-6,general,john-love,John Love,John Love,D,,D,98319,,,site_files_2026-12
 2024-TX-house-6,general,jake-ellzey,Jake Ellzey,Jake Ellzey,R,,R,188119,1,1,site_files_2026-12
-2024-TX-house-7,general,lizzie-fletcher,Lizzie Fletcher,Lizzie Fletcher,D,,D,149820,1,1,site_files_2026-12
-2024-TX-house-7,general,caroline-kane,Caroline Kane,Caroline Kane,R,,R,94651,,,site_files_2026-12
+2024-TX-house-7,general,lizzie-fletcher,Lizzie Fletcher,Lizzie Fletcher,D,,D,149820,1,1,house_clerk
+2024-TX-house-7,general,caroline-kane,Caroline Kane,Caroline Kane,R,,R,94651,,,house_clerk
 2024-TX-house-8,general,laura-jones,Laura Jones,Laura Jones,D,,D,108754,,,site_files_2026-12
 2024-TX-house-8,general,morgan-luttrell,Morgan Luttrell,Morgan Luttrell,R,,R,233423,1,1,site_files_2026-12
 2024-TX-house-9,general,al-green,Al Green,Al Green,D,,D,184141,1,1,site_files_2026-12
@@ -12151,7 +12151,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2024-WA-house-3,general,marie-gluesenkamp-perez,Marie Gluesenkamp Perez,Marie Gluesenkamp Perez,D,,D,215177,1,1,site_files_2026-12
 2024-WA-house-3,general,joe-kent,Joe Kent,Joe Kent,R,,R,199054,,,site_files_2026-12
 2024-WA-house-3,general,,Other candidates,,O,,O,1673,,,site_files_2026-12
-2024-WA-house-4,general,jerrod-sessler,Jerrod Sessler,Jerrod Sessler,R,,D,136175,,,site_files_2026-12
+2024-WA-house-4,general,jerrod-sessler,Jerrod Sessler,Jerrod Sessler,R,,D,136175,,,wikipedia
 2024-WA-house-4,general,dan-newhouse,Dan Newhouse,Dan Newhouse,R,,R,153477,1,1,site_files_2026-12
 2024-WA-house-4,general,,Other candidates,,O,,O,5400,,,site_files_2026-12
 2024-WA-house-5,general,carmela-conroy,Carmela Conroy,Carmela Conroy,D,,D,156074,,,site_files_2026-12
@@ -12167,7 +12167,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2024-WA-house-8,general,carmen-goers,Carmen Goers,Carmen Goers,R,,R,190675,,,site_files_2026-12
 2024-WA-house-8,general,,Other candidates,,O,,O,995,,,site_files_2026-12
 2024-WA-house-9,general,adam-smith,Adam Smith,Adam Smith,D,,D,182780,1,1,site_files_2026-12
-2024-WA-house-9,general,melissa-chaudhry,Melissa Chaudhry,Melissa Chaudhry,D,,R,90601,,,site_files_2026-12
+2024-WA-house-9,general,melissa-chaudhry,Melissa Chaudhry,Melissa Chaudhry,D,,R,90601,,,wikipedia
 2024-WA-house-9,general,,Other candidates,,O,,O,5917,,,site_files_2026-12
 2024-WA-insurance_commissioner,general,patty-kuderer,Patty Kuderer,Patty Kuderer,D,,D,2090717,,1,medsl
 2024-WA-insurance_commissioner,general,phil-fortunato,Phil Fortunato,Phil Fortunato,R,,R,1596086,,,medsl
@@ -12503,8 +12503,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2024-WI-house-6,general,glenn-grothman,Glenn Grothman,Glenn Grothman,R,,R,251889,1,1,site_files_2026-12
 2024-WI-house-7,general,kyle-kilbourn,Kyle Kilbourn,Kyle Kilbourn,D,,D,156524,,,site_files_2026-12
 2024-WI-house-7,general,tom-tiffany,Tom Tiffany,Tom Tiffany,R,,R,273553,1,1,site_files_2026-12
-2024-WI-house-8,general,kristin-lyerly,Kristin Lyerly,Kristin Lyerly,D,,D,179862,,,site_files_2026-12
-2024-WI-house-8,general,tony-wied,Tony Wied,Tony Wied,R,,R,241930,1,1,site_files_2026-12
+2024-WI-house-8,general,kristin-lyerly,Kristin Lyerly,Kristin Lyerly,D,,D,179862,,,wikipedia
+2024-WI-house-8,general,tony-wied,Tony Wied,Tony Wied,R,,R,241930,1,1,wikipedia
 2024-WI-house-8-special,general,tony-wied,Tony Wied,Tony Wied,R,Republican,R,241930,,1,wikipedia
 2024-WI-house-8-special,general,kristin-lyerly,Kristin Lyerly,Kristin Lyerly,D,Democratic,D,179862,,,wikipedia
 2024-WI-president,general,kamala-harris,Kamala Harris,Kamala Harris,D,,D,1668229,,,site_files_2026-12
@@ -12570,7 +12570,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2024-WI-state_house-27,general,lindee-brill,Lindee Brill,Lindee Rae Brill,R,,R,25477,,1,medsl_precinct_2024
 2024-WI-state_house-27,general,kay-ladson,Kay Ladson,Kay Ladson,D,,D,12139,,,medsl_precinct_2024
 2024-WI-state_house-27,general,,Write-In,Write-In,O,,O,41,,,medsl_precinct_2024
-2024-WI-state_house-28,general,rob-kreibich,Rob Kreibich,Rob Kreibich,R,,R,23979,,1,medsl_precinct_2024
+2024-WI-state_house-28,general,robin-kreibich,Robin Kreibich,Rob Kreibich,R,,R,23979,,1,medsl_precinct_2024
 2024-WI-state_house-28,general,danielle-johnson,Danielle Johnson,Danielle Johnson,D,,D,12245,,,medsl_precinct_2024
 2024-WI-state_house-28,general,,Write-In,Write-In,O,,O,32,,,medsl_precinct_2024
 2024-WI-state_house-29,general,treig-pronschinske,Treig Pronschinske,Treig E Pronschinske,R,,R,21619,1,1,medsl_precinct_2024
@@ -13185,7 +13185,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2024-WY-state_house-57,general,,Write-In,Write-In,O,,O,200,,,medsl_precinct_2024
 2024-WY-state_house-58,general,bill-allemand,Bill Allemand,Bill Allemand,R,,R,3055,1,1,medsl_precinct_2024
 2024-WY-state_house-58,general,,Write-In,Write-In,O,,O,95,,,medsl_precinct_2024
-2024-WY-state_house-59,general,jr-riggins,Jr. Riggins,Jr. Riggins,R,,R,2740,,1,medsl_precinct_2024
+2024-WY-state_house-59,general,j-r-riggins,J.R. Riggins,Jr. Riggins,R,,R,2740,,1,medsl_precinct_2024
 2024-WY-state_house-59,general,,Write-In,Write-In,O,,O,91,,,medsl_precinct_2024
 2024-WY-state_house-6,general,tomi-strock,Tomi Strock,Tomi Strock,R,,R,3742,1,1,medsl_precinct_2024
 2024-WY-state_house-6,general,,Write-In,Write-In,O,,O,290,,,medsl_precinct_2024
@@ -13225,7 +13225,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2024-WY-state_senate-24,general,,Write-In,Write-In,O,,O,452,,,medsl_precinct_2024
 2024-WY-state_senate-26,general,tim-salazar,Tim Salazar,Tim Salazar,R,,R,7266,1,1,medsl_precinct_2024
 2024-WY-state_senate-26,general,,Write-In,Write-In,O,,O,224,,,medsl_precinct_2024
-2024-WY-state_senate-28,general,jim-anderson,Jim Anderson,Jim Anderson,R,,R,5354,1,1,medsl_precinct_2024
+2024-WY-state_senate-28,general,james-lee-anderson,James Lee Anderson,Jim Anderson,R,,R,5354,1,1,medsl_precinct_2024
 2024-WY-state_senate-28,general,,Write-In,Write-In,O,,O,312,,,medsl_precinct_2024
 2024-WY-state_senate-30,general,charles-scott,Charles Scott,Charles K Scott,R,,R,6406,1,1,medsl_precinct_2024
 2024-WY-state_senate-30,general,,Write-In,Write-In,O,,O,213,,,medsl_precinct_2024
