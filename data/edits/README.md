@@ -6,6 +6,7 @@ The only data files edited by hand. Rules and columns: `docs/data-standard.md`.
 |---|---|
 | `sources.csv` | every source, its kind (which sets its rank) and licence |
 | `preferred.csv` | exceptions to the source ranking: a source to keep for a level (`total`, county, district, precinct), state, year and office (blank = any) whatever its kind. The build stops when an exception is not used |
+| `district_stores.csv` | the ranking of the stores that hold a statewide race by district (`family, rank, role, why`): where several hold a district, the first by rank is the chosen figure and the others are copies to compare. The build stops on a store with no rank, a line that names no store, or a rank used twice |
 | `corrections.csv` | fixes, each tied to a source, an old value and its evidence; `level` is total, county, district or precinct; `new` = `absent` removes a line; the ones applied are listed in `data/standard/corrections_applied.csv` |
 | `row_sources.csv` | the known source of rows the standard holds under the stand-in source `site_files_2026-12`, by office, year, state and (where narrower) district, round or county; later lines win. `level` is `county` or `total`; at level `total` the `places` column holds slots (D, R, O). A line with no districts or places does not override a House county row labelled by the piece it came from. Mark an attribution that rests on inference with "likely" in `basis` |
 | `candidate_names.csv` | every spelling on file and the person it leads to; the row whose basis starts "standard name" sets the name the site shows |

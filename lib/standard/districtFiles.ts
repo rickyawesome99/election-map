@@ -2,7 +2,7 @@ import "server-only";
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import { FIPS_TO_STATE } from "@/lib/fips";
-import { districtCarriedRows, districtColumns, districtFamily, districtFileRows, districtFormatRows } from "./districtTables";
+import { districtCarriedRows, districtChoiceRows, districtColumns, districtFamily, districtFileRows, districtFormatRows } from "./districtTables";
 import { raceAliasRows, type Row } from "./tables";
 import { fromSnapshot } from "./snapshot";
 
@@ -233,6 +233,32 @@ export function presByVintageFileRows(): Row[] {
   })));
 }
 
+/**
+ * President on each House map with one figure per district: where the vintage file shares a district (same
+ * election, same map) with a store ranked above it (data/standard/district/choices.csv), the row takes that
+ * store's votes, so a map that did not change between two files gives no difference between them. Same columns as
+ * presByVintageFileRows; shares and margin are printed from the votes by the vintage file's own rule.
+ */
+export function presByVintageChosenRows(): Row[] {
+  return once("pres_by_vintage_chosen", () => readFileSync(join(process.cwd(), "data", "generated", "standard-cache", "district-file-pres_by_vintage_chosen.json"), "utf8"), () => {
+    const keyOf = (c: DistrictCell) => `${c.race}|${c.round}|${c.place}|${c.map}`;
+    const chosen = new Map<string, string>();
+    for (const r of districtChoiceRows()) if (!r.chosen.startsWith("pres_by_vintage_")) chosen.set(`${r.race_id}|${r.round}|${r.place_id}|${r.map}`, r.chosen);
+    const cellsOf = new Map<string, Map<string, DistrictCell>>();
+    const find = (store: string, key: string) => (cellsOf.get(store) ?? cellsOf.set(store, new Map(districtCells(store).map((c) => [keyOf(c), c]))).get(store)!).get(key);
+    return districtStores().filter((s) => s.startsWith("pres_by_vintage_")).sort().flatMap((store) => districtCells(store).map((c) => {
+      const h = house(c.place), from = chosen.get(keyOf(c)), other = from ? find(from, keyOf(c)) : undefined;
+      const t = other && from ? districtTotal(from, other) : null;
+      const taken = other && other.d !== null && other.r !== null && t ? { d: other.d, r: other.r, t } : null;
+      return {
+        boundary_year: store.slice(-4), district_id: h.id, district_name: districtCarried(store, c, "district_name") ?? h.name, pres_year: c.race.slice(0, 4),
+        ...(taken ? { dem_pct: fixed(100 * taken.d / taken.t, 2), rep_pct: fixed(100 * taken.r / taken.t, 2), margin: fixed(100 * taken.r / taken.t - 100 * taken.d / taken.t, 2) } : shareColumns(store, c)),
+        dem_votes: str(taken ? taken.d : c.d), rep_votes: str(taken ? taken.r : c.r), total_votes: str(taken ? taken.t : districtTotal(store, c)), source: taken ? from! : districtCarried(store, c, "source") ?? "",
+      };
+    }));
+  });
+}
+
 /** The Downballot's president by district on one House map ("2012", "2016", "2018", "2020", "2024"), as rows of pres_by_cd_downballot/pres_by_cd_{map}_lines.csv; "fl_2016" = pres_2012_fl_2016_lines.csv. */
 export function downballotFileRows(lines: "2012" | "2016" | "2018" | "2020" | "2024" | "fl_2016"): Row[] {
   const store = lines === "fl_2016" ? "pres_2012_fl_2016" : `downballot_${lines}`;
@@ -260,9 +286,10 @@ export function presOldLinesFileRows(): Row[] {
 export type LegPresVote = { demVotes: number; repVotes: number; othVotes?: number; totalVotes: number; demPct: number; repPct: number; margin: number; estimated?: boolean; splitPct?: number };
 type LegChamberKey = "house" | "senate";
 /** "MN-state_house-12A" -> MN, house, "12A"; a named district's words are joined by "_" in the id. */
-function legPlace(place: string): { state: string; chamber: LegChamberKey; key: string } {
-  const [state, office, ...rest] = place.split("-");
-  return { state, chamber: office === "state_senate" ? "senate" : "house", key: rest.join("-").replace(/_/g, " ") };
+function legPlace(store: string, c: DistrictCell): { state: string; chamber: LegChamberKey; key: string } {
+  const [state, office, ...rest] = c.place.split("-");
+  // A district filed under the list's spelling of its name keeps the file's own key as a carried figure ("key").
+  return { state, chamber: office === "state_senate" ? "senate" : "house", key: districtCarried(store, c, "key") ?? rest.join("-").replace(/_/g, " ") };
 }
 function legVote(store: string, c: DistrictCell, other: boolean): LegPresVote {
   const demPct = districtFigure(store, c, "demPct"), repPct = districtFigure(store, c, "repPct");
@@ -283,7 +310,7 @@ export function legPres2024Docs(): Record<string, Partial<Record<LegChamberKey, 
   return docOnce("leg_pres2024", () => readFileSync(join(process.cwd(), "data", "generated", "standard-cache", "district-doc-leg_pres2024.json"), "utf8"), () => {
     const S = "leg_pres2024", found = new Map<string, Map<string, LegPresVote>>();
     for (const c of districtCells(S)) {
-      const p = legPlace(c.place), v = legVote(S, c, false);
+      const p = legPlace(S, c), v = legVote(S, c, false);
       if (c.estimated) v.estimated = true;
       (found.get(`${p.state}|${p.chamber}`) ?? found.set(`${p.state}|${p.chamber}`, new Map()).get(`${p.state}|${p.chamber}`)!).set(p.key, v);
     }
@@ -300,7 +327,7 @@ function eraDocs<T>(family: string, add: (store: string, c: DistrictCell, at: T 
   for (const store of districtStores().filter((s) => s.startsWith(family + "_")).sort()) {
     const era = store.slice(family.length + 1);
     for (const c of districtCells(store)) {
-      const p = legPlace(c.place), k = `${p.state}|${p.chamber}|${era}`;
+      const p = legPlace(store, c), k = `${p.state}|${p.chamber}|${era}`;
       const m = found.get(k) ?? found.set(k, new Map()).get(k)!;
       m.set(p.key, add(store, c, m.get(p.key)));
     }

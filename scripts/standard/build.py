@@ -347,6 +347,25 @@ def step_districts():
         last = era["lastYear"] if era and era["lastYear"] else ""
         for k in sorted(keys):
             rows.append((I.district_id(abbr, office, k), map_year, abbr, office, I.district_number(k), keys[k] or "", map_year, last))
+    # DC's delegate district: statewide races by district are filed under it.
+    rows.append((I.district_id("DC", "house", 98), FIRST_YEAR, "DC", "house", "98", 1, FIRST_YEAR, ""))
+    # A chamber with staggered terms: a map used for one election only saw half its seats vote, so the other half
+    # is not among the districts that election reported. The by-district presidential files hold them; a district
+    # they name is added to that map when the chamber has the same number on another map (a misspelt one is not).
+    import district as D
+    have = {(r[0], str(r[1])) for r in rows}
+    numbers = {r[0] for r in rows}
+    leg_maps = D.Maps([dict(district_id=r[0], map=str(r[1]), state=r[2], office=r[3], first_year=str(r[6]), last_year=str(r[7])) for r in rows])
+    added = collections.Counter()
+    for x in D._leg_records(ROOT):
+        place, m = D._place_map(x, leg_maps)
+        if m and (place, m) not in have and place in numbers:
+            have.add((place, m))
+            era = next((e for e in eras.get((x["st"], {v: k for k, v in I.CHAMBER_OFFICE.items()}[x["place_office"]]), []) if e["firstYear"] == int(m)), None)
+            rows.append((place, int(m), x["st"], x["place_office"], I.district_number(x["num"]), "", int(m), era["lastYear"] if era and era["lastYear"] else ""))
+            added[(x["st"], x["place_office"], m)] += 1
+    for (st, office, m), k in sorted(added.items()):
+        notes.append(f"{st} {office} map {m}: {k} districts added from the by-district presidential files (seats not up while the map was in use)")
     dup = [k for k, c in collections.Counter((r[0], r[1]) for r in rows).items() if c > 1]
     check("a district appears once on each map", dup)
     check("district states are known", [r for r in rows if r[2] not in I.STATES])
@@ -893,6 +912,9 @@ def step_precinct_crosswalk():
     return {"state-years with a conversion record": counts["state-years"], "offices": counts["offices"], "unit rows": counts["unit rows"]}
 
 
+DISTRICT_CHOSEN = {}  # the by-district rows and each cell's chosen store, kept for the precinct-sum check
+
+
 def step_district():
     """Statewide and presidential votes by congressional district (phase 5, first part)."""
     import county as C
@@ -915,7 +937,7 @@ def step_district():
     check("every by-district file row belongs to one race, once", problems + fr_problems)
     known = {(r["district_id"], r["map"]) for r in read_csv(os.path.join(STAGE, "places", "districts.csv"))}
     off = collections.Counter((r[10], r[2][:2]) for r in rows if (r[2], r[3]) not in known and r[7] == "D")
-    check("by-district rows sit in a district and map on the list", sorted(set(lists["place"])) + [f"{s_} {st}: {n} districts" for (s_, st), n in sorted(off.items())], stop=False)
+    check("by-district rows sit in a district and map on the list", sorted(set(lists["place"])) + [f"{s_} {st}: {n} districts" for (s_, st), n in sorted(off.items())])
     check("by-district rows belong to a round the race has", sorted(set(lists["round"])))
     by_year = collections.defaultdict(list)
     for r in rows:
@@ -951,7 +973,25 @@ def step_district():
             by_family[D.family(c[0])].append(c)
         for fam in sorted(set(D.FORMATS) | set(by_family) | {"pres_2026_lines", "first_rounds"}):
             write_csv(f"district/carried/{fam}.csv", D.CARRIED_COLS, sorted(by_family[fam], key=lambda c: [str(x) for x in c]))
-    return {"district rows": len(rows), "carried figures": len(carried), "file rows": n, "years": len(by_year), "corrections on file": k_on, "corrections applied": k_applied}
+    # One figure per district (stage 4): the store that ranks first holds the figure, the others are copies to compare.
+    choices, chosen, unranked, unused, twice, far, inside = D.choose(rows, read_csv(os.path.join(EDITS, "district_stores.csv")))
+    check("every by-district store has a rank in data/edits/district_stores.csv", unranked)
+    check("every rank line of data/edits/district_stores.csv names a store the standard holds", unused)
+    check("no two by-district stores have the same rank", twice)
+    item = lambda b: b.partition(":")[0]
+    check("congressional districts whose chosen figure and another store's differ by half a point or more", [f for f in far if "-house-" in f], stop=False, key=item)
+    check("legislative districts where the overlay is half a point or more from the precinct join (the overlay's error, measured)", [f for f in far if "-house-" not in f], stop=False)
+    side = collections.defaultdict(lambda: [0, 0])
+    for t in total_rows:
+        if t["slot"] in ("D", "R") and t["votes"] not in ("", None):
+            side[(t["race_id"], t["round"])][0 if t["slot"] == "D" else 1] += int(float(t["votes"]))
+    check("a by-district store's districts add up to the race's Democratic and Republican votes (0.1%)",
+          D.state_sums(rows, chosen, side, {"house_statewide", "pres_2026_lines", "gov_senate_2026", "statewide_offices"}), stop=False, key=item)
+    check("two files of one store give a district different votes", inside, stop=False)
+    write_csv("district/choices.csv", D.CHOICE_COLS, choices)
+    DISTRICT_CHOSEN.update(rows=rows, chosen=chosen)
+    return {"district rows": len(rows), "carried figures": len(carried), "file rows": n, "years": len(by_year), "corrections on file": k_on, "corrections applied": k_applied,
+            "districts held by several stores": len(choices), "of them with different votes": sum(1 for c in choices if c[6])}
 
 
 def step_corrections():
@@ -961,7 +1001,14 @@ def step_corrections():
     on, applied, aside = K.apply_precinct(read_csv(os.path.join(EDITS, "corrections.csv")), STAGE, STD, lambda rel, t: P._write(STAGE, rel, t))
     check("corrections to precinct figures are on file or applied", aside)
     write_csv("corrections_applied.csv", K.APPLIED_COLS, sorted(K.APPLIED))
-    return {"precinct corrections on file": on, "precinct corrections applied": applied, "corrections applied in all": len(K.APPLIED)}
+    # The chosen by-district figures of the base precinct year against the sum of our precincts (stage 4; listed, not a rule).
+    import district as D
+    if not DISTRICT_CHOSEN:  # a build of chosen steps without the district step
+        return {"precinct corrections on file": on, "precinct corrections applied": applied, "corrections applied in all": len(K.APPLIED)}
+    off, none, compared = D.precinct_sums([STAGE, STD], DISTRICT_CHOSEN["rows"], DISTRICT_CHOSEN["chosen"])
+    check(f"{D.BASE_PRECINCT_YEAR} by-district figures agree with the sum of our precincts (half a point, 2% of the votes)", off, stop=False)
+    check(f"{D.BASE_PRECINCT_YEAR} by-district figures with no precinct sum to compare", none, stop=False)
+    return {"precinct corrections on file": on, "precinct corrections applied": applied, "corrections applied in all": len(K.APPLIED), "by-district figures compared with precinct sums": compared}
 
 
 # ── sources in use ───────────────────────────────────────────────────────────

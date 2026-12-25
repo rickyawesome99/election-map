@@ -1,5 +1,5 @@
 {
- "built": "2026-12-25T02:52:07",
+ "built": "2026-12-25T17:56:45",
  "checks": [
   {
    "check": "the hand-edited files have their columns",
@@ -493,23 +493,10 @@
   },
   {
    "check": "by-district rows sit in a district and map on the list",
-   "level": "list",
-   "ok": false,
-   "count": 30,
-   "examples": [
-    "house_statewide: DC-house-98 in 2012",
-    "house_statewide: DC-house-98 in 2016",
-    "house_statewide: DC-house-98 in 2020",
-    "house_statewide: DC-house-98 in 2024",
-    "pres_by_vintage_2016: DC-house-98 in 2016",
-    "pres_by_vintage_2018: DC-house-98 in 2018",
-    "pres_by_vintage_2020: DC-house-98 in 2020",
-    "pres_by_vintage_2022: DC-house-98 in 2022",
-    "pres_by_vintage_2024: DC-house-98 in 2024",
-    "house_statewide DC: 4 districts",
-    "leg_pres2012_era_2012 KY: 19 districts",
-    "leg_pres2012_era_2012 PA: 25 districts"
-   ]
+   "level": "stop",
+   "ok": true,
+   "count": 0,
+   "examples": []
   },
   {
    "check": "by-district rows belong to a round the race has",
@@ -540,146 +527,73 @@
    "examples": []
   },
   {
-   "check": "every precinct result file sits on its state's precinct list",
+   "check": "every by-district store has a rank in data/edits/district_stores.csv",
    "level": "stop",
    "ok": true,
    "count": 0,
    "examples": []
   },
   {
-   "check": "every precinct result file is rebuilt from the tables, whole (414 files, 6,162,277 precinct figures, estimate marks, district lists, split pieces, sources and notes)",
+   "check": "every rank line of data/edits/district_stores.csv names a store the standard holds",
    "level": "stop",
    "ok": true,
    "count": 0,
    "examples": []
   },
   {
-   "check": "statewide offices matched to the certified county figures in this build",
+   "check": "no two by-district stores have the same rank",
+   "level": "stop",
+   "ok": true,
+   "count": 0,
+   "examples": []
+  },
+  {
+   "check": "congressional districts whose chosen figure and another store's differ by half a point or more",
    "level": "list",
    "ok": true,
    "count": 0,
    "examples": []
   },
   {
-   "check": "precinct votes are filed under a district the file names",
+   "check": "legislative districts where the overlay is half a point or more from the precinct join (the overlay's error, measured)",
    "level": "list",
    "ok": false,
-   "count": 3,
+   "count": 443,
    "examples": [
-    "2024-NY-house-: 7,936,022 votes",
-    "2024-NY-state_house-: 7,230,435 votes",
-    "2024-NY-state_senate-: 7,415,938 votes"
+    "2024-AZ-president AZ-state_senate-10 map 2022: leg_pres2024 against leg_pres_era_current, 0.5 points",
+    "2024-AZ-president AZ-state_senate-11 map 2022: leg_pres2024 against leg_pres_era_current, 1.2 points",
+    "2024-AZ-president AZ-state_senate-12 map 2022: leg_pres2024 against leg_pres_era_current, 1.0 points",
+    "2024-AZ-president AZ-state_senate-13 map 2022: leg_pres2024 against leg_pres_era_current, 1.1 points",
+    "2024-AZ-president AZ-state_senate-16 map 2022: leg_pres2024 against leg_pres_era_current, 1.9 points",
+    "2024-AZ-president AZ-state_senate-18 map 2022: leg_pres2024 against leg_pres_era_current, 3.0 points",
+    "2024-AZ-president AZ-state_senate-19 map 2022: leg_pres2024 against leg_pres_era_current, 2.2 points",
+    "2024-AZ-president AZ-state_senate-2 map 2022: leg_pres2024 against leg_pres_era_current, 2.2 points",
+    "2024-AZ-president AZ-state_senate-20 map 2022: leg_pres2024 against leg_pres_era_current, 3.2 points",
+    "2024-AZ-president AZ-state_senate-21 map 2022: leg_pres2024 against leg_pres_era_current, 0.7 points",
+    "2024-AZ-president AZ-state_senate-22 map 2022: leg_pres2024 against leg_pres_era_current, 0.7 points",
+    "2024-AZ-president AZ-state_senate-23 map 2022: leg_pres2024 against leg_pres_era_current, 1.3 points"
    ]
   },
   {
-   "check": "precinct votes are filed under a race on the list",
+   "check": "a by-district store's districts add up to the race's Democratic and Republican votes (0.1%)",
    "level": "list",
    "ok": false,
-   "count": 122,
+   "count": 4,
    "examples": [
-    "2020-DC-senate: 310,464 votes",
-    "2020-NH-state_house-16F: 59,952 votes",
-    "2018-MA-state_senate-3RD ESSEX: 50,688 votes",
-    "2020-VT-state_house-CHITTENDEN 6 5: 37,586 votes",
-    "2024-NH-state_house-H15: 28,119 votes",
-    "2018-VT-state_house-CHITTENDEN 6 5: 27,553 votes",
-    "2020-NH-state_house-09F: 25,646 votes",
-    "2016-VT-state_house-CHITTENDEN 8 2: 25,376 votes",
-    "2020-NH-state_house-07F: 22,857 votes",
-    "2016-VT-state_house-CHITTENDEN 6 1: 22,228 votes",
-    "2020-NH-state_house-08F: 21,944 votes",
-    "2020-HI-state_senate-16 VACANCY: 21,844 votes"
+    "2026-AK-senate rcv_first map 2012 (gov_senate_2026): districts 144,338 / 138,112, race 144,583 / 138,129 (D -245, R -17)",
+    "2026-ME-governor general map 2022 (gov_senate_2026): districts 387,127 / 272,337, race 391,364 / 272,710 (D -4,237, R -373)",
+    "2026-ME-senate general map 2022 (gov_senate_2026): districts 375,279 / 338,123, race 379,629 / 338,596 (D -4,350, R -473)",
+    "2026-RI-senate general map 2022 (gov_senate_2026): districts 239,954 / 105,446, race 240,707 / 105,459 (D -753, R -13)"
    ]
   },
   {
-   "check": "a split precinct's pieces add up to the precinct",
-   "level": "list",
-   "ok": false,
-   "count": 660,
-   "examples": [
-    "WA 2020 SLDL: 3,813 precincts",
-    "WA 2018 SLDL: 1,325 precincts",
-    "UT 2026 SLDL: 513 precincts",
-    "IL 2014 SLDL: 322 precincts",
-    "IL 2020 SLDL: 299 precincts",
-    "IL 2016 SLDL: 278 precincts",
-    "IL 2018 SLDL: 276 precincts",
-    "IL 2012 SLDL: 249 precincts",
-    "AK 2012 SLDU: 247 precincts",
-    "NY 2020 SLDL: 230 precincts",
-    "IL 2012 USH: 223 precincts",
-    "NY 2012 SLDL: 219 precincts"
-   ]
-  },
-  {
-   "check": "a statewide office's district column holds only placeholders",
+   "check": "two files of one store give a district different votes",
    "level": "list",
    "ok": false,
    "count": 1,
    "examples": [
-    "WA 2012 PRES: [('', 4557), ('036', 200)]"
+    "2020-ND-president ND-house-1 map 2012: pres_by_vintage_2018 115,042 / 235,751, pres_by_vintage_2022 114,902 / 235,595"
    ]
-  },
-  {
-   "check": "estimate marks are between 0 and 100",
-   "level": "list",
-   "ok": false,
-   "count": 5,
-   "examples": [
-    "MI 2020 USH: estimate marks run from -46 to 100",
-    "MI 2020 SLDL: estimate marks run from -46 to 100",
-    "NV 2020 USH: estimate marks run from -1 to 488",
-    "NV 2020 SLDU: estimate marks run from 0 to 532",
-    "NV 2020 SLDL: estimate marks run from -1 to 181"
-   ]
-  },
-  {
-   "check": "precincts add up to no more than the race total",
-   "level": "stop",
-   "ok": true,
-   "count": 0,
-   "examples": []
-  },
-  {
-   "check": "precincts add up to the race total",
-   "level": "stop",
-   "ok": true,
-   "count": 0,
-   "examples": []
-  },
-  {
-   "check": "every office in an as-reported table is a known office",
-   "level": "stop",
-   "ok": true,
-   "count": 0,
-   "examples": []
-  },
-  {
-   "check": "candidates whose as-reported precinct lines add up to over 105% of their race total",
-   "level": "list",
-   "ok": false,
-   "count": 2147,
-   "examples": [
-    "2012-AZ-house-1 ann-kirkpatrick (heda): 141,553 in precinct lines, 122,774 in the race",
-    "2012-AZ-house-1 jonathan-paton (heda): 121,455 in precinct lines, 113,594 in the race",
-    "2012-AZ-state_senate-5 beth-weisser (heda): 21,801 in precinct lines, 20,040 in the race",
-    "2012-AZ-state_senate-5 kelli-ward (heda): 53,106 in precinct lines, 49,613 in the race",
-    "2012-AZ-state_senate-7 jack-jackson (heda): 69,348 in precinct lines, 49,639 in the race",
-    "2012-CT-state_house-24 peter-steele (official): 3,114 in precinct lines, 2,531 in the race",
-    "2012-CT-state_house-24 rick-lopes (official): 5,749 in precinct lines, 4,962 in the race",
-    "2012-IL-house-12 william-enyart (heda): 167,782 in precinct lines, 157,000 in the race",
-    "2012-IL-house-13 rodney-davis (official): 144,227 in precinct lines, 137,034 in the race",
-    "2012-IL-house-17 bobby-schilling (heda): 142,052 in precinct lines, 134,623 in the race",
-    "2012-IL-house-2 brian-woodworth (heda): 74,154 in precinct lines, 69,115 in the race",
-    "2012-IN-house-8 dave-crooks (table): 130,266 in precinct lines, 122,325 in the race"
-   ]
-  },
-  {
-   "check": "every as-reported table is rebuilt from the rows, line for line (507 tables, 30,028,669 lines)",
-   "level": "stop",
-   "ok": true,
-   "count": 0,
-   "examples": []
   },
   {
    "check": "the recorded conversion steps give back what the builder wrote",
@@ -720,6 +634,26 @@
    "ok": true,
    "count": 0,
    "examples": []
+  },
+  {
+   "check": "2024 by-district figures agree with the sum of our precincts (half a point, 2% of the votes)",
+   "level": "list",
+   "ok": true,
+   "count": 0,
+   "examples": []
+  },
+  {
+   "check": "2024 by-district figures with no precinct sum to compare",
+   "level": "list",
+   "ok": false,
+   "count": 5,
+   "examples": [
+    "2024-FL-president: 1 districts",
+    "2024-FL-senate: 1 districts",
+    "2024-NY-president: 26 districts",
+    "2024-NY-senate: 26 districts",
+    "2024-OK-president: 1 districts"
+   ]
   },
   {
    "check": "every source in use is on the source list",

@@ -27,6 +27,14 @@ export interface MethodologyChange {
 export const METHODOLOGY_CHANGELOG: MethodologyChange[] = [
   {
     date: "2026-12-25",
+    models: ["district-tpl", "precinct-district"],
+    kind: "data",
+    title: "One figure per district: by-district stores ranked; five 2024 races from precinct sums; the same map gives no presidential shift",
+    detail: "Where several files hold a statewide race for one district on one map, the file ranked first holds the figure (the main file for congressional districts, the precinct join for 2024 by legislative district). Tennessee 2024 president and Senate and the New Jersey, Pennsylvania and Maine 2024 Senate races by congressional district are now the sums of our precincts, which add up to the certified totals (Tennessee 9 president moves from D+43.4 to D+44.2 of the two-party vote). California and Pennsylvania 2016 president by district take The Downballot's figures, because the main file was about 20,000 votes short in each state. Iowa governor 2022, district 4: 1,000 votes moved back to the Democrat. New Hampshire Senate 2022: Canaan's two candidates were exchanged (297 votes), corrected in district 2, on the precinct map and in Grafton County's row. Wyoming governor 2026 by district: the Democratic side now holds the Democrat's 27,472 votes, not the Constitution Party candidate's 31,444. The table of president on each House map now reads the ranked figure, so a district whose map did not change between two files shows the same presidential result in both.",
+    effect: "229 of 3,052 district-and-map presidential figures used to move a past House race onto today's lines changed, 13 by half a point or more (largest: Oklahoma 3 and 5, 2020 on the 2022 map, 1.8 and 1.6 points). District TPL and WAR inputs move by those amounts for the House races of those years; outputs not rerun for comparison. The frozen 2026 forecast is unchanged.",
+  },
+  {
+    date: "2026-12-25",
     models: ["forecast", "precinct-district"],
     kind: "data",
     title: "Candidates with 10% named in past races; Massachusetts and Vermont totals from the state; Wisconsin wards; predictors read the popular-vote table",

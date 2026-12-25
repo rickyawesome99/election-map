@@ -40,6 +40,7 @@ async function main() {
   D.statewideDistrictFileRows();
   D.govSenate2026DistrictFileRows();
   D.presByVintageFileRows();
+  D.presByVintageChosenRows();
   for (const l of ["2012", "2016", "2018", "2020", "2024", "fl_2016"] as const) D.downballotFileRows(l);
   D.presOldLinesFileRows();
   D.legPres2024Docs();

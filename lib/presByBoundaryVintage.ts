@@ -2,6 +2,9 @@ import "server-only";
 // Presidential results measured on each congressional map actually used from 2016 to 2024, so a
 // House race can be relocated onto today's lines by the presidential delta between the two maps.
 // Read from data/standard/district/ (stores pres_by_vintage_{map}; lib/standard/districtFiles.ts).
+// One figure per district (2026-12-25): where another store ranked above the vintage file holds the same
+// election on the same map (the main file, the 2026-lines file), its votes are used, so a state whose map
+// did not change shows no shift between "the lines used that year" and today's lines.
 // A presidential-year map carries its own election; a MIDTERM map carries both neighbours, because
 // a 2018 race sits halfway between 2016 and 2020 and its shift is measured with both.
 //
@@ -9,7 +12,7 @@ import "server-only";
 // Percentages and margins are PERCENT OF TOTAL VOTE (third parties included); margins R-positive.
 // Keys are district_id (state FIPS + district, no leading zeros) as in districtPresidentialData;
 // DC's delegate district is 1198. A district number that did not exist on a map is simply absent.
-import { presByVintageFileRows } from "@/lib/standard/districtFiles";
+import { presByVintageChosenRows } from "@/lib/standard/districtFiles";
 
 export type BoundaryVintage = 2016 | 2018 | 2020 | 2022 | 2024;
 
@@ -38,7 +41,7 @@ export function boundaryVintageForHouseYear(year: number): BoundaryVintage | nul
 
 function build(): Record<BoundaryVintage, Record<number, Record<string, VintagePresResult>>> {
   const out = { 2016: {}, 2018: {}, 2020: {}, 2022: {}, 2024: {} } as Record<BoundaryVintage, Record<number, Record<string, VintagePresResult>>>;
-  for (const r of presByVintageFileRows()) {
+  for (const r of presByVintageChosenRows()) {
     const v = Number(r.boundary_year) as BoundaryVintage;
     ((out[v] ??= {})[Number(r.pres_year)] ??= {})[r.district_id] = { code: r.district_name, demPct: Number(r.dem_pct), repPct: Number(r.rep_pct), margin: Number(r.margin) };
   }

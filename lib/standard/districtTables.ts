@@ -96,6 +96,8 @@ function carriedText(family: DistrictFamily): string {
 }
 /** A figure a by-district file holds that the rows do not give, one table per family: store, race_id, round, place_id, map, field, on_file, from_rows. */
 export const districtCarriedRows = (family: DistrictFamily): Row[] => table(`carried/${family}`, () => carriedText(family));
+/** Districts held by several stores and the one that holds the figure (data/edits/district_stores.csv): race_id, round, place_id, map, chosen, others, votes_differ, margin_gap. */
+export const districtChoiceRows = (): Row[] => table("choices", () => readFileSync(join(process.cwd(), "data", "standard", "district", "choices.csv"), "utf8"));
 /** What each by-district file held: store, file, year, rows. */
 export const districtFileRows = (): Row[] => table("files", () => readFileSync(join(process.cwd(), "data", "standard", "district", "files.csv"), "utf8"));
 /** How each file family prints a figure of the votes: family, column, rule, decimals. */

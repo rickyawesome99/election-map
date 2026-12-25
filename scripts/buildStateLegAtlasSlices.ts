@@ -296,10 +296,12 @@ for (const abbr of abbrs) {
   }
 }
 if (unmatchedRaces2026().length) console.warn(`2026 results: ${unmatchedRaces2026().length} races matched no district: ${unmatchedRaces2026().join(", ")}`);
-writeFileSync(join(process.cwd(), "data", "generated", "special-districts.json"), JSON.stringify(specialDistricts));
+// A run for named states rewrites those states' files only: the two indexes below cover every state,
+// and writing them from a partial run would leave them holding the named states alone.
+if (!only.length) writeFileSync(join(process.cwd(), "data", "generated", "special-districts.json"), JSON.stringify(specialDistricts));
 // The state page's legislature map (TPL chip) reads every chamber's District TPL from this small
 // index, imported statically, so its function never ships public/state-leg-atlas/.
-writeFileSync(join(process.cwd(), "data", "generated", "state-leg-district-tpl.json"), JSON.stringify(tplIndex));
+if (!only.length) writeFileSync(join(process.cwd(), "data", "generated", "state-leg-district-tpl.json"), JSON.stringify(tplIndex));
 console.log(`wrote ${Object.keys(specialDistricts).length} special-election district links to data/generated/special-districts.json`);
 console.log(`wrote ${files} chamber slices to public/state-leg-atlas/ (${(bytes / 1e6).toFixed(1)} MB total, ${(bytes / files / 1e3).toFixed(0)} KB average)`);
 // The methodology tabs' worked example (Pennsylvania House 151), imported statically by them so their pages need

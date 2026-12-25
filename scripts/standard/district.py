@@ -51,15 +51,26 @@ def _int(v):
     return None if n is None else int(round(n))
 
 
+def _letters(district_id):
+    """A district id with "and", "&" and punctuation left out of the name: MA-state_senate-Bristol_&_Norfolk and ...Bristol_and_Norfolk are one."""
+    st, office, name = district_id.split("-", 2)
+    return f"{st}-{office}-" + re.sub(r"[^a-z0-9]", "", re.sub(r"\band\b|&", "", name.replace("_", " ").lower()))
+
+
 class Maps:
     """places/districts.csv: the map a district's lines belong to in a given election year."""
 
     def __init__(self, district_rows):
         self.by = collections.defaultdict(list)
         self.chamber = collections.defaultdict(set)
+        self.spelt = {}  # a legislative district's id by its letters and digits alone, where that names one district
         for r in district_rows:
             self.by[r["district_id"]].append((int(r["first_year"]), int(r["last_year"] or 9999), r["map"]))
+            if r["office"] != "house":
+                k = _letters(r["district_id"])
+                self.spelt[k] = r["district_id"] if self.spelt.get(k, r["district_id"]) == r["district_id"] else None
             self.chamber[(r["state"], r["office"])].add(int(r["map"]))
+        self.spelt = {k: v for k, v in self.spelt.items() if v}
 
     def latest(self, st, office):
         return str(max(self.chamber[(st, office)])) if self.chamber.get((st, office)) else ""
@@ -110,6 +121,11 @@ def _place_map(x, maps):
     ("2020" = the lines in use at the 2020 election) or "current": the latest map first used by that year."""
     office = x.get("place_office", "house")
     place = ids.district_id(x["st"], office, x["num"])
+    if office != "house" and place not in maps.by:
+        # the same district under the list's spelling: the file writes "&" where the list has "and" (Massachusetts).
+        # The file's own key is then carried (field "key"), so the file is still given back as written.
+        # or hyphens where the file has commas ("Barnstable-Dukes-Nantucket").
+        place = maps.spelt.get(_letters(place), place)
     if x["map_year"] == "current":
         return place, maps.latest(x["st"], office)
     if office != "house":  # a chamber's map by its first year: a seat with a staggered term first votes on it later
@@ -370,6 +386,8 @@ def districts(root, R, maps, alias):
                 continue
             h = R.holder(rid, rnd, slot) if slot != "O" and rid in R.race else None
             rows.append([rid, rnd, place, m, h["candidate_id"] if h else "", h["candidate"] if h else (C.OTHER if slot == "O" else ""), h["party"] if h else slot, slot, votes, est, store])
+        if "place_office" in x and place != ids.district_id(x["st"], x["place_office"], x["num"]):
+            carried.append([store, rid, rnd, place, m, "key", x["num"], ""])
         for col in x["extra"]:
             if not _implied(x, col, d, r, t):
                 text = printed(store, col, x["row"], d, r, t)
@@ -453,6 +471,166 @@ def first_round_roundtrip(root, stage, R, maps, alias):
     return n, diffs
 
 
+CHOICE_COLS = ["race_id", "round", "place_id", "map", "chosen", "others", "votes_differ", "margin_gap"]
+STORE_COLS = ["family", "rank", "role", "why"]
+
+
+def _margin(d, r):
+    return (r - d) / (r + d) * 100 if r + d else None
+
+
+def choose(rows, store_rows):
+    """One figure per district (stage 4, 2026-12-25). A cell is a race, round, district and map; where several
+    stores hold it, the store whose family ranks first in data/edits/district_stores.csv is the chosen figure
+    and the others stay as copies to compare. Two stores of one family: the first by name.
+    Returns (choice rows for the cells several stores hold, {(race, round, place, map): chosen store} for every
+    cell, families with no rank, rank lines that name no family held, ranks used twice, cells whose chosen figure
+    and another copy differ by half a point of two-party margin or more, cells where two stores of one family differ)."""
+    rank = {r["family"]: int(r["rank"]) for r in store_rows}
+    twice = sorted(f"rank {k}: {n} families" for k, n in collections.Counter(rank.values()).items() if n > 1)
+    cells = collections.defaultdict(dict)
+    for r in rows:
+        if r[7] in ("D", "R"):
+            v = cells[(r[0], r[1], r[2], r[3])].setdefault(r[10], [0, 0])
+            v[0 if r[7] == "D" else 1] += r[8]
+    held = {family(s) for c in cells.values() for s in c}
+    unranked = sorted(held - set(rank))
+    unused = sorted(set(rank) - held)
+    role = {r["family"]: r["role"] for r in store_rows}
+    out, chosen, far, inside = [], {}, [], []
+    for key in sorted(cells):
+        stores = cells[key]
+        order = sorted(stores, key=lambda s: (rank.get(family(s), 10 ** 6), s))
+        first = order[0]
+        chosen[key] = first
+        if len(order) == 1:
+            continue
+        d, r = stores[first]
+        m = _margin(d, r)
+        gap, differ, apart = 0.0, False, []
+        for s in order[1:]:
+            d2, r2 = stores[s]
+            if (d2, r2) != (d, r):
+                differ = True
+                m2 = _margin(d2, r2)
+                if m is not None and m2 is not None:
+                    gap = max(gap, abs(m2 - m))
+                    if abs(m2 - m) >= 0.5 and role.get(family(s)) != "copy":  # a copy is read through the chosen figure
+                        apart.append(s)
+        lead = {}
+        for s in order:  # two files of one store (the vintage files, The Downballot's files) should hold the same votes
+            a = lead.setdefault(family(s), s)
+            if stores[s] != stores[a]:
+                inside.append(f"{key[0]} {key[2]} map {key[3]}: {a} {stores[a][0]:,} / {stores[a][1]:,}, {s} {stores[s][0]:,} / {stores[s][1]:,}")
+        out.append([*key, first, ";".join(order[1:]), 1 if differ else "", f"{gap:.2f}" if differ else ""])
+        if apart:
+            far.append(f"{key[0]} {key[2]} map {key[3]}: {first} against {', '.join(apart)}, {gap:.1f} points")
+    return out, chosen, unranked, unused, twice, far, inside
+
+
+def state_sums(rows, chosen, totals, families):
+    """A store's districts of one race on one map against the race's own Democratic and Republican votes: the
+    races whose districts miss either by 0.1% or more. Only stores that hold the figure (`families`), and only
+    where the store holds every district it has for that race as the chosen one."""
+    sums, places = collections.defaultdict(lambda: [0, 0]), collections.defaultdict(set)
+    for r in rows:
+        if r[7] in ("D", "R") and family(r[10]) in families and chosen.get((r[0], r[1], r[2], r[3])) == r[10]:
+            sums[(r[10], r[0], r[1], r[3])][0 if r[7] == "D" else 1] += r[8]
+            places[(r[10], r[0], r[1], r[3])].add(r[2])
+    out = []
+    for (store, rid, rnd, m), (d, r) in sorted(sums.items()):
+        t = totals.get((rid, rnd))
+        if not t or not t[0] or not t[1]:
+            continue
+        if abs(d - t[0]) / t[0] >= 0.001 or abs(r - t[1]) / t[1] >= 0.001:
+            out.append(f"{rid} {rnd} map {m} ({store}): districts {d:,} / {r:,}, race {t[0]:,} / {t[1]:,} (D {d - t[0]:+,}, R {r - t[1]:+,})")
+    return out
+
+
+BASE_PRECINCT_YEAR = 2024  # the year whose precincts are the base lines: a precinct sum by district is exact only here
+
+
+def precinct_sums(folders, rows, chosen, year=BASE_PRECINCT_YEAR):
+    """The chosen by-district figures of `year` against the sum of our precincts (stage 4): president, Senate and
+    governor by congressional district. A precinct goes to the district its file names for that year; a precinct
+    whose U.S. House votes are filed in pieces under several districts is divided in proportion to those pieces.
+    Returns (districts whose sum is off by half a point of two-party margin or 2% of the votes, states with
+    districts that have no sum, the number of districts compared). `folders`: where the precinct tables are,
+    the build's own first."""
+    import pandas as pd
+
+    def path(rel):
+        return next((p for p in (os.path.join(f, rel) for f in folders) if os.path.exists(p)), None)
+    figure = {}
+    for r in rows:
+        if r[0][:4] == str(year) and r[1] == "general" and r[7] in ("D", "R") and "-house-" in r[2] and r[0].split("-")[2] in ("president", "senate", "governor") \
+                and len(r[0].split("-")) == 3 and chosen.get((r[0], r[1], r[2], r[3])) == r[10]:
+            figure.setdefault((r[0], r[2]), {}).setdefault(r[3], [0, 0])[0 if r[7] == "D" else 1] += r[8]
+    in_use = {}  # the map in use that year: the latest one not after it
+    for k, by_map in figure.items():
+        maps_then = [m for m in by_map if m and m <= str(year)]
+        if maps_then:
+            in_use[k] = by_map[max(maps_then)]
+    figure = in_use
+    states = sorted({k[0].split("-")[1] for k in figure})
+    sums = {}
+    for st in states:
+        conv, years = path(f"precinct_converted/{year}/{st}.parquet"), path(f"places/precinct_years/{year}/{st}.parquet")
+        if not conv:
+            continue
+        c = pd.read_parquet(conv, columns=["race_id", "round", "place_id", "slot", "votes"])
+        c = c[(c["round"].astype(str) == "general") & c.slot.astype(str).isin(["D", "R"])]
+        c = c.assign(race_id=c.race_id.astype(str), slot=c.slot.astype(str))
+        py = pd.read_parquet(years) if years else pd.DataFrame({"precinct_id": [], "office": [], "district": []})
+        label = py[py.office.astype(str) == "USH"].set_index("precinct_id").district.astype(str)
+        label = label[label != ""]
+        share = None
+        sp = path(f"precinct_splits/{year}/{st}.parquet")
+        if sp:
+            s = pd.read_parquet(sp, columns=["race_id", "place_id", "district", "votes"])
+            s = s[s.race_id.astype(str).str.startswith(f"{year}-{st}-house-")]
+            if len(s):
+                w = s.assign(district=s.district.astype(str)).groupby(["place_id", "district"], observed=True).votes.sum().reset_index()
+                w = w[w.votes > 0]
+                w["share"] = w.votes / w.groupby("place_id").votes.transform("sum")
+                share = w
+        for office in ("president", "senate", "governor"):
+            rid = f"{year}-{st}-{office}"
+            p = c[c.race_id == rid]
+            if p.empty:
+                continue
+            pv = p.pivot_table(index="place_id", columns="slot", values="votes", aggfunc="sum").reindex(columns=["D", "R"]).fillna(0)
+            only = {k[1] for k in figure if k[0] == rid}
+            if len(only) == 1:  # a state with one district: every precinct is in it
+                sums[(rid, only.pop())] = (float(pv.D.sum()), float(pv.R.sum()))
+                continue
+            parts = []
+            rest = pv.join(label.rename("district"), how="inner")
+            if share is not None:
+                m = pv.reset_index().merge(share, on="place_id")
+                m["D"] *= m.share
+                m["R"] *= m.share
+                parts.append(m[["district", "D", "R"]])
+                rest = rest[~rest.index.isin(share.place_id)]
+            parts.append(rest[["district", "D", "R"]])
+            for dist, v in pd.concat(parts).groupby("district", observed=True)[["D", "R"]].sum().iterrows():
+                if dist.isdigit():
+                    sums[(rid, f"{st}-house-{int(dist) or 1}")] = (float(v.D), float(v.R))
+    off, none, compared = [], collections.Counter(), 0
+    for (rid, place), (d, r) in sorted(figure.items()):
+        if (rid, place) not in sums:
+            none[rid] += 1
+            continue
+        compared += 1
+        d2, r2 = sums[(rid, place)]
+        m, m2 = _margin(d, r), _margin(d2, r2)
+        gap = abs(m - m2) if m is not None and m2 is not None else 0.0
+        size = abs((d2 + r2) / (d + r) - 1) if d + r else 0.0
+        if gap >= 0.5 or size > 0.02:
+            off.append(f"{rid} {place}: figure {d:,} / {r:,}, precincts {round(d2):,} / {round(r2):,} ({gap:.1f} points, votes {size * 100:.1f}% apart)")
+    return off, [f"{rid}: {n} districts" for rid, n in sorted(none.items())], compared
+
+
 def write_parquet(path, rows):
     cols = list(zip(*rows)) if rows else [[] for _ in DISTRICT_COLS]
     os.makedirs(os.path.dirname(path), exist_ok=True)
@@ -498,6 +676,8 @@ def roundtrip(root, stage, R, maps, alias):
         if (d, r, t) != (x["d"], x["r"], x["t"]):
             diffs.append(f"{store} {rid} {place} map {m}: file {x['d']}/{x['r']}/{x['t']}, tables {d}/{r}/{t}")
             continue
+        if "place_office" in x and place != ids.district_id(x["st"], x["place_office"], x["num"]) and kept.get(k + ("key",)) != str(x["num"]):
+            diffs.append(f"{store} {rid} {place}: the file's key {x['num']!r} is not carried")
         for col in x["extra"]:
             on_file = x["row"].get(col, "")
             if k + (col,) in kept:

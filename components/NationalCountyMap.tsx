@@ -4,7 +4,7 @@ import { useMapTooltip } from "@/lib/useMapTooltip";
 import { countyDisplayName } from "@/lib/countyName";
 import PinnedMapCard, { PinnedCardClose, PinnedCardLink, pinFromEvent, type MapPin } from "@/components/maps/PinnedMapCard";
 import CountyTooltip, { CountyCardClose, CountyCardLink, type CountyTooltipProps } from "@/components/CountyTooltip";
-import { memo, useCallback, useMemo, useRef, useState } from "react";
+import { memo, Suspense, useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { useSearchParams } from "next/navigation";
 import { ComposableMap, Geography, ZoomableGroup } from "react-simple-maps";
 import Geographies from "@/components/maps/Geographies";
@@ -287,20 +287,38 @@ const GeoLayer = memo(function GeoLayer({
   );
 });
 
+const DEFAULT_OPEN: { office: RaceType; level: GeoLevel; year: number } = (() => {
+  const years = getYearsForLevel("president", "state");
+  return { office: "president", level: "state", year: years.includes(2024) ? 2024 : years[0] };
+})();
+
+/** Reads /historical's query once and hands the view it asks for to the map. Its own component under
+ *  Suspense, so the page keeps its server-rendered default view (a production build otherwise sends an
+ *  empty shell). */
+function OpenParamSync({ onOpen }: { onOpen: (open: { office: RaceType; level: GeoLevel; year: number }) => void }) {
+  const params = useSearchParams();
+  const done = useRef(false);
+  useEffect(() => {
+    if (done.current) return;
+    done.current = true;
+    if (!params.get("office") && !params.get("view") && !params.get("year")) return;
+    const office = MAP_OFFICES.find((o) => o === params.get("office")) ?? "president";
+    const level = MAP_LEVELS.find((l) => l === params.get("view")) ?? "state";
+    const years = getYearsForLevel(office, level);
+    const asked = Number(params.get("year"));
+    onOpen({ office, level, year: years.includes(asked) ? asked : years.includes(2024) ? 2024 : years[0] });
+  }, [params, onOpen]);
+  return null;
+}
+
 export default function NationalCountyMap({ theme: t }: { theme: Theme }) {
   // State view by default: it is the lightest layer (no county TopoJSON until asked for), so
   // switching to and from the tab stays quick.
   // A link can open the map on an office, year and view: /historical?office=senate&year=2022&view=state
   // (the Years page's "Historical results map" links). Anything missing or not on offer falls back
-  // to the defaults. Read once, on mount.
-  const params = useSearchParams();
-  const [initial] = useState(() => {
-    const office = MAP_OFFICES.find((o) => o === params.get("office")) ?? "president";
-    const level = MAP_LEVELS.find((l) => l === params.get("view")) ?? "state";
-    const years = getYearsForLevel(office, level);
-    const asked = Number(params.get("year"));
-    return { office, level, year: years.includes(asked) ? asked : years.includes(2024) ? 2024 : years[0] };
-  });
+  // to the defaults. The server renders the defaults; OpenParamSync below applies the link's view
+  // once in the browser, so reading the query does not leave the whole page to be drawn there.
+  const initial = DEFAULT_OPEN;
   const [geoLevel, setGeoLevel] = useState<GeoLevel>(initial.level);
   const [hovered, setHovered] = useState<Selection | null>(null);
   const [selected, setSelected] = useState<Selection | null>(null);
@@ -564,8 +582,15 @@ export default function NationalCountyMap({ theme: t }: { theme: Theme }) {
     </button>
   );
 
+  const openFromLink = useCallback((open: { office: RaceType; level: GeoLevel; year: number }) => {
+    setRaceType(open.office);
+    setGeoLevel(open.level);
+    setYear(open.year);
+  }, []);
+
   return (
     <>
+      <Suspense fallback={null}><OpenParamSync onOpen={openFromLink} /></Suspense>
       {/* ── Hero: title, then the controls (geography toggle, office + year dropdowns) ── */}
       <div
         style={{
