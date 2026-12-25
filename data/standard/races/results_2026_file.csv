@@ -657,7 +657,7 @@ standard_race_id,office,state,seat,special,race_id,label,contest,candidates_n,de
 2026-AR-state_house-5,state_house,AR,5,0,AR-H-5,AR House District 5,uncontested,1,,Mike Bishop,Mike Bishop,R,Mike Bishop,R,99.9,1,0,,,,0,
 2026-AR-state_house-6,state_house,AR,6,0,AR-H-6,AR House District 6,uncontested,1,,Cody Rogers,Cody Rogers,R,Cody Rogers,R,99.9,2,0,,,,0,
 2026-AR-state_house-7,state_house,AR,7,0,AR-H-7,AR House District 7,uncontested,1,,Brit McKenzie,Brit McKenzie,R,Brit McKenzie,R,99.9,1,0,,,,0,
-2026-AR-state_house-8,state_house,AR,8,0,AR-H-8,AR House District 8,contested,2,Parker John Stohlton,Kara Armas,Kara Armas,R,Kara Armas,R,99.9,1,0,,,,0,
+2026-AR-state_house-8,state_house,AR,8,0,AR-H-8,AR House District 8,uncontested,1,,Brian Armas,Brian Armas,R,Brian Armas,R,,1,0,,8702,0.0,0,
 2026-AR-state_house-8-special,state_house,AR,8,1,AR-H-8-SP,AR House District 8 (special),contested,2,Parker Stohlton,Kara Armas,Kara Armas,R,Kara Armas,R,,0,0,,,,,
 2026-AR-state_house-9,state_house,AR,9,0,AR-H-9,AR House District 9,contested,2,Diana Gonzales Worthen,Matt Goff,Diana Gonzales Worthen,D,Diana Gonzales Worthen,D,99.9,1,0,,,,4241,0.0
 2026-AR-state_house-10,state_house,AR,10,0,AR-H-10,AR House District 10,contested,2,Jacob Allen,Mindy McAlindon,Jacob Allen,D,Jacob Allen,D,99.9,1,0,,,,11676,0.0
@@ -1639,131 +1639,131 @@ standard_race_id,office,state,seat,special,race_id,label,contest,candidates_n,de
 2026-ID-state_house-34-postB,state_house,ID,34B,0,ID-H-34B,ID House Position 34B,uncontested,1,,Britt Raybould,Britt Raybould,R,Britt Raybould,R,,1,21,1.0,9996,0.0,0,
 2026-ID-state_house-35-postA,state_house,ID,35A,0,ID-H-35A,ID House Position 35A,contested,2,Walter Boyd,Mike Veile,Mike Veile,R,Mike Veile,R,,5,47,1.0,21389,0.0,21389,0.0
 2026-ID-state_house-35-postB,state_house,ID,35B,0,ID-H-35B,ID House Position 35B,contested,2,Mary Kaufman,Joshua D. Wheeler,Joshua D. Wheeler,R,Joshua D. Wheeler,R,,5,47,1.0,21343,0.0,21343,0.0
-2026-IL-state_house-1,state_house,IL,1,0,IL-H-1,IL House District 1,uncontested,1,Aaron M. Ortiz,,Aaron M. Ortiz,D,Aaron M. Ortiz,D,0,0,0,,,,0,
-2026-IL-state_house-2,state_house,IL,2,0,IL-H-2,IL House District 2,contested,2,"Elizabeth ""Lisa"" Hernandez",Laura Hruska,"Elizabeth ""Lisa"" Hernandez",D,"Elizabeth ""Lisa"" Hernandez",D,99.9,0,0,,,,26073,0.0
-2026-IL-state_house-3,state_house,IL,3,0,IL-H-3,IL House District 3,uncontested,1,Eva-Dina Delgado,,Eva-Dina Delgado,D,Eva-Dina Delgado,D,0,0,0,,,,0,
-2026-IL-state_house-4,state_house,IL,4,0,IL-H-4,IL House District 4,uncontested,1,Lilian Jimenez,,Lilian Jimenez,D,Lilian Jimenez,D,0,0,0,,,,0,
-2026-IL-state_house-5,state_house,IL,5,0,IL-H-5,IL House District 5,uncontested,1,Kimberly Neely DuBuclet,,Kimberly Neely DuBuclet,D,Kimberly Neely DuBuclet,D,0,0,0,,,,0,
-2026-IL-state_house-6,state_house,IL,6,0,IL-H-6,IL House District 6,uncontested,1,Sonya Marie Harper,,Sonya Marie Harper,D,Sonya Marie Harper,D,0,0,0,,,,0,
-2026-IL-state_house-7,state_house,IL,7,0,IL-H-7,IL House District 7,uncontested,1,"Emanuel ""Chris"" Welch",,"Emanuel ""Chris"" Welch",D,"Emanuel ""Chris"" Welch",D,0,0,0,,,,0,
-2026-IL-state_house-8,state_house,IL,8,0,IL-H-8,IL House District 8,uncontested,1,Shantel Franklin,,Shantel Franklin,D,Shantel Franklin,D,0,0,0,,,,0,
-2026-IL-state_house-9,state_house,IL,9,0,IL-H-9,IL House District 9,uncontested,1,Yolonda Morris,,Yolonda Morris,D,Yolonda Morris,D,0,0,0,,,,0,
-2026-IL-state_house-10,state_house,IL,10,0,IL-H-10,IL House District 10,uncontested,1,"Jawaharial ""Omar"" Williams",,"Jawaharial ""Omar"" Williams",D,"Jawaharial ""Omar"" Williams",D,0,0,0,,,,0,
-2026-IL-state_house-11,state_house,IL,11,0,IL-H-11,IL House District 11,uncontested,1,Ann M. Williams,,Ann M. Williams,D,Ann M. Williams,D,0,0,0,,,,0,
-2026-IL-state_house-12,state_house,IL,12,0,IL-H-12,IL House District 12,contested,2,Paul Kendrick,Justin J. Kumar,Paul Kendrick,D,Paul Kendrick,D,99.9,0,0,,,,40095,0.0
-2026-IL-state_house-13,state_house,IL,13,0,IL-H-13,IL House District 13,contested,2,"Demerike ""Demi"" Palecek",Terry Nguyen Le,"Demerike ""Demi"" Palecek",D,"Demerike ""Demi"" Palecek",D,99.9,0,0,,,,45866,0.0
-2026-IL-state_house-14,state_house,IL,14,0,IL-H-14,IL House District 14,uncontested,1,Kelly M. Cassidy,,Kelly M. Cassidy,D,Kelly M. Cassidy,D,0,0,0,,,,0,
-2026-IL-state_house-15,state_house,IL,15,0,IL-H-15,IL House District 15,uncontested,1,Michael J. Kelly,,Michael J. Kelly,D,Michael J. Kelly,D,0,0,0,,,,0,
-2026-IL-state_house-16,state_house,IL,16,0,IL-H-16,IL House District 16,uncontested,1,Kevin John Olickal,,Kevin John Olickal,D,Kevin John Olickal,D,0,0,0,,,,0,
-2026-IL-state_house-17,state_house,IL,17,0,IL-H-17,IL House District 17,contested,2,Jennifer Gong-Gershowitz,"James ""Jim"" Geldermann",Jennifer Gong-Gershowitz,D,Jennifer Gong-Gershowitz,D,99.9,0,0,,,,41107,0.0
-2026-IL-state_house-18,state_house,IL,18,0,IL-H-18,IL House District 18,contested,2,Robyn Gabel,Pete Donaghue,Robyn Gabel,D,Robyn Gabel,D,99.9,0,0,,,,41576,0.0
-2026-IL-state_house-19,state_house,IL,19,0,IL-H-19,IL House District 19,contested,2,Lindsey LaPointe,"John ""JZ"" Zimmers",Lindsey LaPointe,D,Lindsey LaPointe,D,99.9,0,0,,,,34442,0.0
-2026-IL-state_house-20,state_house,IL,20,0,IL-H-20,IL House District 20,uncontested,1,,Brad Stephens,Brad Stephens,R,Brad Stephens,R,0,0,0,,,,0,
-2026-IL-state_house-21,state_house,IL,21,0,IL-H-21,IL House District 21,contested,2,Abdelnasser Rashid,Eric Su,Abdelnasser Rashid,D,Abdelnasser Rashid,D,99.9,0,0,,,,27022,0.0
-2026-IL-state_house-22,state_house,IL,22,0,IL-H-22,IL House District 22,uncontested,1,Angie Guerrero-Cuellar,,Angie Guerrero-Cuellar,D,Angie Guerrero-Cuellar,D,0,0,0,,,,0,
-2026-IL-state_house-23,state_house,IL,23,0,IL-H-23,IL House District 23,uncontested,1,Edgar Gonzalez Jr.,,Edgar Gonzalez Jr.,D,Edgar Gonzalez Jr.,D,0,0,0,,,,0,
-2026-IL-state_house-24,state_house,IL,24,0,IL-H-24,IL House District 24,uncontested,1,Theresa Mah,,Theresa Mah,D,Theresa Mah,D,0,0,0,,,,0,
-2026-IL-state_house-25,state_house,IL,25,0,IL-H-25,IL House District 25,contested,2,Curtis J. Tarver II,Antoinette Jewel Simmons,Curtis J. Tarver II,D,Curtis J. Tarver II,D,99.9,0,0,,,,28903,0.0
-2026-IL-state_house-26,state_house,IL,26,0,IL-H-26,IL House District 26,uncontested,1,Kam Buckner,,Kam Buckner,D,Kam Buckner,D,0,0,0,,,,0,
-2026-IL-state_house-27,state_house,IL,27,0,IL-H-27,IL House District 27,uncontested,1,Justin Q. Slaughter,,Justin Q. Slaughter,D,Justin Q. Slaughter,D,0,0,0,,,,0,
-2026-IL-state_house-28,state_house,IL,28,0,IL-H-28,IL House District 28,uncontested,1,"Robert ""Bob"" Rita",,"Robert ""Bob"" Rita",D,"Robert ""Bob"" Rita",D,0,0,0,,,,0,
-2026-IL-state_house-29,state_house,IL,29,0,IL-H-29,IL House District 29,contested,2,Thaddeus Jones,,Thaddeus Jones,D,Thaddeus Jones,D,50,1,0,,,,0,
-2026-IL-state_house-30,state_house,IL,30,0,IL-H-30,IL House District 30,uncontested,1,"William ""Will"" Davis",,"William ""Will"" Davis",D,"William ""Will"" Davis",D,0,0,0,,,,0,
-2026-IL-state_house-31,state_house,IL,31,0,IL-H-31,IL House District 31,uncontested,1,"Michael ""Mike"" Crawford",,"Michael ""Mike"" Crawford",D,"Michael ""Mike"" Crawford",D,0,0,0,,,,0,
-2026-IL-state_house-32,state_house,IL,32,0,IL-H-32,IL House District 32,uncontested,1,Lisa J. Davis,,Lisa J. Davis,D,Lisa J. Davis,D,0,0,0,,,,0,
-2026-IL-state_house-33,state_house,IL,33,0,IL-H-33,IL House District 33,uncontested,1,Marcus C. Evans Jr.,,Marcus C. Evans Jr.,D,Marcus C. Evans Jr.,D,0,0,0,,,,0,
-2026-IL-state_house-34,state_house,IL,34,0,IL-H-34,IL House District 34,uncontested,1,"Cleopatra ""Cleo"" Cowley",,"Cleopatra ""Cleo"" Cowley",D,"Cleopatra ""Cleo"" Cowley",D,50,1,0,,,,0,
-2026-IL-state_house-35,state_house,IL,35,0,IL-H-35,IL House District 35,contested,2,Mary Gill,David A. Dewar,Mary Gill,D,Mary Gill,D,99.9,0,0,,,,40260,0.0
-2026-IL-state_house-36,state_house,IL,36,0,IL-H-36,IL House District 36,contested,2,Rick Ryan,David Sheppard,Rick Ryan,D,Rick Ryan,D,99.9,0,0,,,,34114,0.0
-2026-IL-state_house-37,state_house,IL,37,0,IL-H-37,IL House District 37,uncontested,1,,Patrick Sheehan,Patrick Sheehan,R,Patrick Sheehan,R,0,0,0,,,,0,
-2026-IL-state_house-38,state_house,IL,38,0,IL-H-38,IL House District 38,uncontested,1,Debbie Meyers-Martin,,Debbie Meyers-Martin,D,Debbie Meyers-Martin,D,0,0,0,,,,0,
-2026-IL-state_house-39,state_house,IL,39,0,IL-H-39,IL House District 39,contested,2,Will Guzzardi,Cesar A. Guillen,Will Guzzardi,D,Will Guzzardi,D,99.9,0,0,,,,30535,0.0
-2026-IL-state_house-40,state_house,IL,40,0,IL-H-40,IL House District 40,uncontested,1,Miguel Alvelo-Rivera,,Miguel Alvelo-Rivera,D,Miguel Alvelo-Rivera,D,0,0,0,,,,0,
-2026-IL-state_house-41,state_house,IL,41,0,IL-H-41,IL House District 41,contested,2,Janet Yang Rohr,Ajay Gupta,Janet Yang Rohr,D,Janet Yang Rohr,D,99.9,0,0,,,,41904,0.0
-2026-IL-state_house-42,state_house,IL,42,0,IL-H-42,IL House District 42,contested,2,Margaret A. DeLarosa,Stephanie W. Trussell,Margaret A. DeLarosa,D,Margaret A. DeLarosa,D,99.9,0,0,,,,43790,0.0
-2026-IL-state_house-43,state_house,IL,43,0,IL-H-43,IL House District 43,uncontested,1,Anna Moeller,,Anna Moeller,D,Anna Moeller,D,0,0,0,,,,0,
-2026-IL-state_house-44,state_house,IL,44,0,IL-H-44,IL House District 44,contested,2,Fred Crespo,Ralph Black,Fred Crespo,D,Fred Crespo,D,99.9,0,0,,,,25045,0.0
-2026-IL-state_house-45,state_house,IL,45,0,IL-H-45,IL House District 45,contested,2,"Martha ""Marti"" Deuter",Gina Parrilli,"Martha ""Marti"" Deuter",D,"Martha ""Marti"" Deuter",D,99.9,0,0,,,,42084,0.0
-2026-IL-state_house-46,state_house,IL,46,0,IL-H-46,IL House District 46,contested,2,Diane Blair-Sherlock,Pedro Jovany Mendoza,Diane Blair-Sherlock,D,Diane Blair-Sherlock,D,99.9,0,0,,,,31138,0.0
-2026-IL-state_house-47,state_house,IL,47,0,IL-H-47,IL House District 47,contested,2,Erica Bray-Parker,Robert A. Vrankovich,Erica Bray-Parker,D,Erica Bray-Parker,D,99.9,0,0,,,,45595,0.0
-2026-IL-state_house-48,state_house,IL,48,0,IL-H-48,IL House District 48,contested,2,Amanda Zahorak,Jennifer Sanalitro,Amanda Zahorak,D,Amanda Zahorak,D,99.9,0,0,,,,37074,0.0
-2026-IL-state_house-49,state_house,IL,49,0,IL-H-49,IL House District 49,contested,2,Maura Hirschauer,John Paul Augustynowicz,Maura Hirschauer,D,Maura Hirschauer,D,99.9,0,0,,,,33055,0.0
-2026-IL-state_house-50,state_house,IL,50,0,IL-H-50,IL House District 50,uncontested,1,Barbara Hernandez,,Barbara Hernandez,D,Barbara Hernandez,D,0,0,0,,,,0,
-2026-IL-state_house-51,state_house,IL,51,0,IL-H-51,IL House District 51,contested,2,Jenny Levin,Lori Smith,Jenny Levin,D,Jenny Levin,D,99.9,0,0,,,,43816,0.0
-2026-IL-state_house-52,state_house,IL,52,0,IL-H-52,IL House District 52,contested,2,Maria Peterson,Martin McLaughlin,Maria Peterson,D,Maria Peterson,D,99.9,0,0,,,,46048,0.0
-2026-IL-state_house-53,state_house,IL,53,0,IL-H-53,IL House District 53,contested,2,Nicolle Grasse,Elizabeth Bauer,Nicolle Grasse,D,Nicolle Grasse,D,99.9,0,0,,,,33426,0.0
-2026-IL-state_house-54,state_house,IL,54,0,IL-H-54,IL House District 54,contested,2,Mary Beth Canty,Joseph M. Tracy,Mary Beth Canty,D,Mary Beth Canty,D,99.9,0,0,,,,36648,0.0
-2026-IL-state_house-55,state_house,IL,55,0,IL-H-55,IL House District 55,contested,2,Justin Cochran,Joseph Johnson,Justin Cochran,D,Justin Cochran,D,99.9,0,0,,,,30116,0.0
-2026-IL-state_house-56,state_house,IL,56,0,IL-H-56,IL House District 56,contested,2,Michelle Mussman,Rhys Read,Michelle Mussman,D,Michelle Mussman,D,99.9,0,0,,,,28394,0.0
-2026-IL-state_house-57,state_house,IL,57,0,IL-H-57,IL House District 57,contested,2,Tracy Katz Muhl,Daniel T. Behr,Tracy Katz Muhl,D,Tracy Katz Muhl,D,99.9,0,0,,,,35615,0.0
-2026-IL-state_house-58,state_house,IL,58,0,IL-H-58,IL House District 58,uncontested,1,Bob Morgan,,Bob Morgan,D,Bob Morgan,D,0,0,0,,,,0,
-2026-IL-state_house-59,state_house,IL,59,0,IL-H-59,IL House District 59,uncontested,1,Daniel Didech,,Daniel Didech,D,Daniel Didech,D,0,0,0,,,,0,
-2026-IL-state_house-60,state_house,IL,60,0,IL-H-60,IL House District 60,uncontested,1,Rita Mayfield,,Rita Mayfield,D,Rita Mayfield,D,0,0,0,,,,0,
-2026-IL-state_house-61,state_house,IL,61,0,IL-H-61,IL House District 61,contested,2,Joyce Mason,Tina Marie Durrant,Joyce Mason,D,Joyce Mason,D,99.9,0,0,,,,34373,0.0
-2026-IL-state_house-62,state_house,IL,62,0,IL-H-62,IL House District 62,uncontested,1,Laura Faver Dias,,Laura Faver Dias,D,Laura Faver Dias,D,0,0,0,,,,0,
-2026-IL-state_house-63,state_house,IL,63,0,IL-H-63,IL House District 63,uncontested,1,,Steven Reick,Steven Reick,R,Steven Reick,R,0,0,0,,,,0,
-2026-IL-state_house-64,state_house,IL,64,0,IL-H-64,IL House District 64,contested,2,AJ Johnson,Tom Weber,Tom Weber,R,Tom Weber,R,99.9,0,0,,,,40385,0.0
-2026-IL-state_house-65,state_house,IL,65,0,IL-H-65,IL House District 65,contested,2,Ricky Rivard,Dan Ugaste,Ricky Rivard,D,Ricky Rivard,D,99.9,0,0,,,,45862,0.0
-2026-IL-state_house-66,state_house,IL,66,0,IL-H-66,IL House District 66,contested,2,Suzanne Ness,Laurie Parman,Suzanne Ness,D,Suzanne Ness,D,99.9,0,0,,,,38230,0.0
-2026-IL-state_house-67,state_house,IL,67,0,IL-H-67,IL House District 67,uncontested,1,Maurice A. West II,,Maurice A. West II,D,Maurice A. West II,D,0,0,0,,,,0,
-2026-IL-state_house-68,state_house,IL,68,0,IL-H-68,IL House District 68,contested,2,Dave Vella,Kathy Easton,Dave Vella,D,Dave Vella,D,99.9,1,0,,,,33134,0.0
-2026-IL-state_house-69,state_house,IL,69,0,IL-H-69,IL House District 69,contested,2,Peter Janko,Joe C. Sosnowski,Joe C. Sosnowski,R,Joe C. Sosnowski,R,99.9,1,0,,,,40953,0.0
-2026-IL-state_house-70,state_house,IL,70,0,IL-H-70,IL House District 70,contested,2,Veronica Garcia-Martinez,Jeff Keicher,Jeff Keicher,R,,,99.9,0,0,,,,45920,0.0
-2026-IL-state_house-71,state_house,IL,71,0,IL-H-71,IL House District 71,contested,2,Kermit Thomas,Dan Swanson,Dan Swanson,R,Dan Swanson,R,84.8,1,0,,,,36494,0.0
-2026-IL-state_house-72,state_house,IL,72,0,IL-H-72,IL House District 72,uncontested,1,Gregg Johnson,,Gregg Johnson,D,Gregg Johnson,D,0,0,0,,,,0,
-2026-IL-state_house-73,state_house,IL,73,0,IL-H-73,IL House District 73,contested,2,Nicole Dopler,Ryan Spain,Ryan Spain,R,Ryan Spain,R,96,4,0,,,,43671,0.0
-2026-IL-state_house-74,state_house,IL,74,0,IL-H-74,IL House District 74,contested,3,Nolan Kemp,Bradley J. Fritts,Bradley J. Fritts,R,Bradley J. Fritts,R,99.8,3,0,,,,37244,0.0
-2026-IL-state_house-75,state_house,IL,75,0,IL-H-75,IL House District 75,contested,2,Caroline McCree,Jed Davis,Jed Davis,R,Jed Davis,R,99.9,0,0,,,,41083,0.0
-2026-IL-state_house-76,state_house,IL,76,0,IL-H-76,IL House District 76,contested,2,"Amy ""Murri"" Briel",Liz Bishop,"Amy ""Murri"" Briel",D,"Amy ""Murri"" Briel",D,99.9,1,0,,,,36097,0.0
-2026-IL-state_house-77,state_house,IL,77,0,IL-H-77,IL House District 77,contested,2,Norma Hernandez,Anthony Airdo,Norma Hernandez,D,Norma Hernandez,D,99.9,0,0,,,,22580,0.0
-2026-IL-state_house-78,state_house,IL,78,0,IL-H-78,IL House District 78,contested,2,Camille Lilly,Julian-Jahleel Randolph Jemison,Camille Lilly,D,Camille Lilly,D,99.9,0,0,,,,41769,0.0
-2026-IL-state_house-79,state_house,IL,79,0,IL-H-79,IL House District 79,uncontested,1,,Jackie Haas,Jackie Haas,R,Jackie Haas,R,50,1,0,,,,0,
-2026-IL-state_house-80,state_house,IL,80,0,IL-H-80,IL House District 80,contested,2,Anthony DeLuca,Adam M. Beaty,Anthony DeLuca,D,Anthony DeLuca,D,99.9,0,0,,,,34373,0.0
-2026-IL-state_house-81,state_house,IL,81,0,IL-H-81,IL House District 81,contested,2,Anne Stava,Laura Hois,Anne Stava,D,Anne Stava,D,99.9,0,0,,,,45180,0.0
-2026-IL-state_house-82,state_house,IL,82,0,IL-H-82,IL House District 82,uncontested,1,,Nicole La Ha,Nicole La Ha,R,Nicole La Ha,R,0,0,0,,,,0,
-2026-IL-state_house-83,state_house,IL,83,0,IL-H-83,IL House District 83,contested,2,Matt Hanson,Jesse Rodriguez,Matt Hanson,D,Matt Hanson,D,99.9,0,0,,,,41171,0.0
-2026-IL-state_house-84,state_house,IL,84,0,IL-H-84,IL House District 84,contested,2,Saba Haider,Brian Scopa,Saba Haider,D,Saba Haider,D,99.9,0,0,,,,31663,0.0
-2026-IL-state_house-85,state_house,IL,85,0,IL-H-85,IL House District 85,contested,2,"Dagmara ""Dee"" Avelar",Chris Metcalfe,"Dagmara ""Dee"" Avelar",D,"Dagmara ""Dee"" Avelar",D,99.9,0,0,,,,32581,0.0
-2026-IL-state_house-86,state_house,IL,86,0,IL-H-86,IL House District 86,uncontested,1,"Lawrence ""Larry"" M. Walsh Jr.",,"Lawrence ""Larry"" M. Walsh Jr.",D,"Lawrence ""Larry"" M. Walsh Jr.",D,0,0,0,,,,0,
-2026-IL-state_house-87,state_house,IL,87,0,IL-H-87,IL House District 87,uncontested,1,,William E Hauter,William E Hauter,R,William E Hauter,R,83.3,5,0,,,,0,
-2026-IL-state_house-88,state_house,IL,88,0,IL-H-88,IL House District 88,uncontested,1,,Regan Deering,Regan Deering,R,Regan Deering,R,80,4,0,,,,0,
-2026-IL-state_house-89,state_house,IL,89,0,IL-H-89,IL House District 89,uncontested,1,,Tony M. McCombie,Tony M. McCombie,R,Tony M. McCombie,R,80,4,0,,,,0,
-2026-IL-state_house-90,state_house,IL,90,0,IL-H-90,IL House District 90,uncontested,1,,John M. Cabello,John M. Cabello,R,John M. Cabello,R,66.7,2,0,,,,0,
-2026-IL-state_house-91,state_house,IL,91,0,IL-H-91,IL House District 91,uncontested,1,Sharon Chung,,Sharon Chung,D,Sharon Chung,D,50,1,0,,,,0,
-2026-IL-state_house-92,state_house,IL,92,0,IL-H-92,IL House District 92,uncontested,1,Jehan Gordon-Booth,,Jehan Gordon-Booth,D,Jehan Gordon-Booth,D,0,0,0,,,,0,
-2026-IL-state_house-93,state_house,IL,93,0,IL-H-93,IL House District 93,uncontested,1,,Travis Weaver,Travis Weaver,R,Travis Weaver,R,50,1,0,,,,0,
-2026-IL-state_house-94,state_house,IL,94,0,IL-H-94,IL House District 94,uncontested,1,,Joshua S. Higgins,Joshua S. Higgins,R,Joshua S. Higgins,R,75,3,0,,,,0,
-2026-IL-state_house-95,state_house,IL,95,0,IL-H-95,IL House District 95,uncontested,1,,Mike Coffey,Mike Coffey,R,Mike Coffey,R,66.7,2,0,,,,0,
-2026-IL-state_house-96,state_house,IL,96,0,IL-H-96,IL House District 96,uncontested,1,Sue Scherer,,Sue Scherer,D,Sue Scherer,D,66.7,2,0,,,,0,
-2026-IL-state_house-97,state_house,IL,97,0,IL-H-97,IL House District 97,contested,2,Jessica Dixon Heitman,Gabby Shanahan,Jessica Dixon Heitman,D,Jessica Dixon Heitman,D,99.9,0,0,,,,38927,0.0
-2026-IL-state_house-98,state_house,IL,98,0,IL-H-98,IL House District 98,contested,2,Natalie A. Manley,Nona Parker,Natalie A. Manley,D,Natalie A. Manley,D,99.9,0,0,,,,34366,0.0
-2026-IL-state_house-99,state_house,IL,99,0,IL-H-99,IL House District 99,uncontested,1,,Kyle A. Moore,Kyle A. Moore,R,Kyle A. Moore,R,0,0,0,,,,0,
-2026-IL-state_house-100,state_house,IL,100,0,IL-H-100,IL House District 100,uncontested,1,,"Christopher ""C.D."" Davidsmeyer","Christopher ""C.D."" Davidsmeyer",R,"Christopher ""C.D."" Davidsmeyer",R,50,1,0,,,,0,
-2026-IL-state_house-101,state_house,IL,101,0,IL-H-101,IL House District 101,contested,2,Douglas Fagan,Chris G. Miller,Chris G. Miller,R,Chris G. Miller,R,99.9,5,0,,,,39154,0.0
-2026-IL-state_house-102,state_house,IL,102,0,IL-H-102,IL House District 102,uncontested,1,,Adam M. Niemerg,Adam M. Niemerg,R,Adam M. Niemerg,R,85.7,6,0,,,,0,
-2026-IL-state_house-103,state_house,IL,103,0,IL-H-103,IL House District 103,uncontested,1,Carol Ammons,,Carol Ammons,D,Carol Ammons,D,0,0,0,,,,0,
-2026-IL-state_house-104,state_house,IL,104,0,IL-H-104,IL House District 104,contested,2,Mary Catherine Roberson,Brandun Schweizer,Mary Catherine Roberson,D,Mary Catherine Roberson,D,99.9,1,0,,,,36461,0.0
-2026-IL-state_house-105,state_house,IL,105,0,IL-H-105,IL House District 105,uncontested,1,,Tim Ruestman,Tim Ruestman,R,Tim Ruestman,R,83.3,5,0,,,,0,
-2026-IL-state_house-106,state_house,IL,106,0,IL-H-106,IL House District 106,uncontested,1,,Jason R. Bunting,Jason R. Bunting,R,Jason R. Bunting,R,66.7,2,0,,,,0,
-2026-IL-state_house-107,state_house,IL,107,0,IL-H-107,IL House District 107,uncontested,1,,Brad Halbrook,Brad Halbrook,R,Brad Halbrook,R,83.3,5,0,,,,0,
-2026-IL-state_house-108,state_house,IL,108,0,IL-H-108,IL House District 108,uncontested,1,,Wayne A. Rosenthal,Wayne A. Rosenthal,R,Wayne A. Rosenthal,R,75,3,0,,,,0,
-2026-IL-state_house-109,state_house,IL,109,0,IL-H-109,IL House District 109,uncontested,1,,Charlie Meier,Charlie Meier,R,Charlie Meier,R,50,1,0,,,,0,
-2026-IL-state_house-110,state_house,IL,110,0,IL-H-110,IL House District 110,uncontested,1,,Blaine Wilhour,Blaine Wilhour,R,Blaine Wilhour,R,75,3,0,,,,0,
-2026-IL-state_house-111,state_house,IL,111,0,IL-H-111,IL House District 111,contested,2,"Rosetta ""Rosie"" Brown",Amy Elik,Amy Elik,R,Amy Elik,R,99.9,0,0,,,,35399,0.0
-2026-IL-state_house-112,state_house,IL,112,0,IL-H-112,IL House District 112,contested,2,Katie Stuart,Jimmy Ford,Katie Stuart,D,Katie Stuart,D,99.9,0,0,,,,40050,0.0
-2026-IL-state_house-113,state_house,IL,113,0,IL-H-113,IL House District 113,uncontested,1,Jay C. Hoffman,,Jay C. Hoffman,D,Jay C. Hoffman,D,0,0,0,,,,0,
-2026-IL-state_house-114,state_house,IL,114,0,IL-H-114,IL House District 114,contested,2,George McClellan Jr.,Kevin Schmidt,George McClellan Jr.,D,,,99.9,0,0,,,,35888,0.0
-2026-IL-state_house-115,state_house,IL,115,0,IL-H-115,IL House District 115,uncontested,1,,David H. Friess,David H. Friess,R,David H. Friess,R,0,0,0,,,,0,
-2026-IL-state_house-116,state_house,IL,116,0,IL-H-116,IL House District 116,uncontested,1,,Dave Severin,Dave Severin,R,Dave Severin,R,0,0,0,,,,0,
-2026-IL-state_house-117,state_house,IL,117,0,IL-H-117,IL House District 117,uncontested,1,,Patrick Windhorst,Patrick Windhorst,R,Patrick Windhorst,R,50,1,0,,,,0,
-2026-IL-state_house-118,state_house,IL,118,0,IL-H-118,IL House District 118,contested,2,"Homer ""Chip"" Markel",Scott Doody,Scott Doody,R,Scott Doody,R,99.9,0,0,,,,36016,0.0
+2026-IL-state_house-1,state_house,IL,1,0,IL-H-1,IL House District 1,uncontested,1,Aaron M. Ortiz,,Aaron M. Ortiz,D,Aaron M. Ortiz,D,,1,0,,0,,0,
+2026-IL-state_house-2,state_house,IL,2,0,IL-H-2,IL House District 2,contested,2,"Elizabeth ""Lisa"" Hernandez",Laura Hruska,"Elizabeth ""Lisa"" Hernandez",D,"Elizabeth ""Lisa"" Hernandez",D,,1,0,,26073,0.0,26073,0.0
+2026-IL-state_house-3,state_house,IL,3,0,IL-H-3,IL House District 3,uncontested,1,Eva-Dina Delgado,,Eva-Dina Delgado,D,Eva-Dina Delgado,D,,1,0,,0,,0,
+2026-IL-state_house-4,state_house,IL,4,0,IL-H-4,IL House District 4,uncontested,1,Lilian Jimenez,,Lilian Jimenez,D,Lilian Jimenez,D,,1,0,,0,,0,
+2026-IL-state_house-5,state_house,IL,5,0,IL-H-5,IL House District 5,uncontested,1,Kimberly Neely DuBuclet,,Kimberly Neely DuBuclet,D,Kimberly Neely DuBuclet,D,,1,0,,0,,0,
+2026-IL-state_house-6,state_house,IL,6,0,IL-H-6,IL House District 6,uncontested,1,Sonya Marie Harper,,Sonya Marie Harper,D,Sonya Marie Harper,D,,1,0,,0,,0,
+2026-IL-state_house-7,state_house,IL,7,0,IL-H-7,IL House District 7,uncontested,1,"Emanuel ""Chris"" Welch",,"Emanuel ""Chris"" Welch",D,"Emanuel ""Chris"" Welch",D,,2,0,,0,,0,
+2026-IL-state_house-8,state_house,IL,8,0,IL-H-8,IL House District 8,uncontested,1,Shantel Franklin,,Shantel Franklin,D,Shantel Franklin,D,,1,0,,0,,0,
+2026-IL-state_house-9,state_house,IL,9,0,IL-H-9,IL House District 9,uncontested,1,Yolonda Morris,,Yolonda Morris,D,Yolonda Morris,D,,1,0,,0,,0,
+2026-IL-state_house-10,state_house,IL,10,0,IL-H-10,IL House District 10,uncontested,1,"Jawaharial ""Omar"" Williams",,"Jawaharial ""Omar"" Williams",D,"Jawaharial ""Omar"" Williams",D,,1,0,,0,,0,
+2026-IL-state_house-11,state_house,IL,11,0,IL-H-11,IL House District 11,uncontested,1,Ann M. Williams,,Ann M. Williams,D,Ann M. Williams,D,,1,0,,0,,0,
+2026-IL-state_house-12,state_house,IL,12,0,IL-H-12,IL House District 12,contested,2,Paul Kendrick,Justin J. Kumar,Paul Kendrick,D,Paul Kendrick,D,,1,0,,40095,0.01,40095,0.01
+2026-IL-state_house-13,state_house,IL,13,0,IL-H-13,IL House District 13,contested,2,"Demerike ""Demi"" Palecek",Terry Nguyen Le,"Demerike ""Demi"" Palecek",D,"Demerike ""Demi"" Palecek",D,,1,0,,45866,0.004,45866,0.004
+2026-IL-state_house-14,state_house,IL,14,0,IL-H-14,IL House District 14,uncontested,1,Kelly M. Cassidy,,Kelly M. Cassidy,D,Kelly M. Cassidy,D,,1,0,,0,,0,
+2026-IL-state_house-15,state_house,IL,15,0,IL-H-15,IL House District 15,uncontested,1,Michael J. Kelly,,Michael J. Kelly,D,Michael J. Kelly,D,,1,0,,0,,0,
+2026-IL-state_house-16,state_house,IL,16,0,IL-H-16,IL House District 16,uncontested,1,Kevin John Olickal,,Kevin John Olickal,D,Kevin John Olickal,D,,1,0,,0,,0,
+2026-IL-state_house-17,state_house,IL,17,0,IL-H-17,IL House District 17,contested,2,Jennifer Gong-Gershowitz,"James ""Jim"" Geldermann",Jennifer Gong-Gershowitz,D,Jennifer Gong-Gershowitz,D,,1,0,,41107,0.0,41107,0.0
+2026-IL-state_house-18,state_house,IL,18,0,IL-H-18,IL House District 18,contested,2,Robyn Gabel,Pete Donaghue,Robyn Gabel,D,Robyn Gabel,D,,1,0,,41576,0.0,41576,0.0
+2026-IL-state_house-19,state_house,IL,19,0,IL-H-19,IL House District 19,contested,2,Lindsey LaPointe,"John ""JZ"" Zimmers",Lindsey LaPointe,D,Lindsey LaPointe,D,,1,0,,34442,0.0,34442,0.0
+2026-IL-state_house-20,state_house,IL,20,0,IL-H-20,IL House District 20,uncontested,1,,Brad Stephens,Brad Stephens,R,Brad Stephens,R,,1,0,,0,,0,
+2026-IL-state_house-21,state_house,IL,21,0,IL-H-21,IL House District 21,contested,2,Abdelnasser Rashid,Eric Su,Abdelnasser Rashid,D,Abdelnasser Rashid,D,,1,0,,27022,0.0,27022,0.0
+2026-IL-state_house-22,state_house,IL,22,0,IL-H-22,IL House District 22,uncontested,1,Angie Guerrero-Cuellar,,Angie Guerrero-Cuellar,D,Angie Guerrero-Cuellar,D,,1,0,,0,,0,
+2026-IL-state_house-23,state_house,IL,23,0,IL-H-23,IL House District 23,uncontested,1,Edgar Gonzalez Jr.,,Edgar Gonzalez Jr.,D,Edgar Gonzalez Jr.,D,,1,0,,0,,0,
+2026-IL-state_house-24,state_house,IL,24,0,IL-H-24,IL House District 24,uncontested,1,Theresa Mah,,Theresa Mah,D,Theresa Mah,D,,1,0,,0,,0,
+2026-IL-state_house-25,state_house,IL,25,0,IL-H-25,IL House District 25,contested,2,Curtis J. Tarver II,Antoinette Jewel Simmons,Curtis J. Tarver II,D,Curtis J. Tarver II,D,,1,0,,28903,0.107,28903,0.107
+2026-IL-state_house-26,state_house,IL,26,0,IL-H-26,IL House District 26,uncontested,1,Kam Buckner,,Kam Buckner,D,Kam Buckner,D,,1,0,,0,,0,
+2026-IL-state_house-27,state_house,IL,27,0,IL-H-27,IL House District 27,uncontested,1,Justin Q. Slaughter,,Justin Q. Slaughter,D,Justin Q. Slaughter,D,,2,0,,0,,0,
+2026-IL-state_house-28,state_house,IL,28,0,IL-H-28,IL House District 28,uncontested,1,"Robert ""Bob"" Rita",,"Robert ""Bob"" Rita",D,"Robert ""Bob"" Rita",D,,1,0,,0,,0,
+2026-IL-state_house-29,state_house,IL,29,0,IL-H-29,IL House District 29,uncontested,1,Thaddeus Jones,,Thaddeus Jones,D,Thaddeus Jones,D,,3,0,,3402,750.794,0,
+2026-IL-state_house-30,state_house,IL,30,0,IL-H-30,IL House District 30,uncontested,1,"William ""Will"" Davis",,"William ""Will"" Davis",D,"William ""Will"" Davis",D,,1,0,,0,,0,
+2026-IL-state_house-31,state_house,IL,31,0,IL-H-31,IL House District 31,uncontested,1,"Michael ""Mike"" Crawford",,"Michael ""Mike"" Crawford",D,"Michael ""Mike"" Crawford",D,,1,0,,0,,0,
+2026-IL-state_house-32,state_house,IL,32,0,IL-H-32,IL House District 32,uncontested,1,Lisa J. Davis,,Lisa J. Davis,D,Lisa J. Davis,D,,1,0,,0,,0,
+2026-IL-state_house-33,state_house,IL,33,0,IL-H-33,IL House District 33,uncontested,1,Marcus C. Evans Jr.,,Marcus C. Evans Jr.,D,Marcus C. Evans Jr.,D,,1,0,,0,,0,
+2026-IL-state_house-34,state_house,IL,34,0,IL-H-34,IL House District 34,uncontested,1,"Cleopatra ""Cleo"" Cowley",,"Cleopatra ""Cleo"" Cowley",D,"Cleopatra ""Cleo"" Cowley",D,,3,0,,3878,665.627,0,
+2026-IL-state_house-35,state_house,IL,35,0,IL-H-35,IL House District 35,contested,2,Mary Gill,David A. Dewar,Mary Gill,D,Mary Gill,D,,1,0,,40260,0.0,40260,0.0
+2026-IL-state_house-36,state_house,IL,36,0,IL-H-36,IL House District 36,contested,2,Rick Ryan,David Sheppard,Rick Ryan,D,Rick Ryan,D,,1,0,,34114,0.0,34114,0.0
+2026-IL-state_house-37,state_house,IL,37,0,IL-H-37,IL House District 37,uncontested,1,,Patrick Sheehan,Patrick Sheehan,R,Patrick Sheehan,R,,2,0,,0,,0,
+2026-IL-state_house-38,state_house,IL,38,0,IL-H-38,IL House District 38,uncontested,1,Debbie Meyers-Martin,,Debbie Meyers-Martin,D,Debbie Meyers-Martin,D,,2,0,,0,,0,
+2026-IL-state_house-39,state_house,IL,39,0,IL-H-39,IL House District 39,contested,2,Will Guzzardi,Cesar A. Guillen,Will Guzzardi,D,Will Guzzardi,D,,1,0,,30535,0.0,30535,0.0
+2026-IL-state_house-40,state_house,IL,40,0,IL-H-40,IL House District 40,uncontested,1,Miguel Alvelo-Rivera,,Miguel Alvelo-Rivera,D,Miguel Alvelo-Rivera,D,,1,0,,0,,0,
+2026-IL-state_house-41,state_house,IL,41,0,IL-H-41,IL House District 41,contested,2,Janet Yang Rohr,Ajay Gupta,Janet Yang Rohr,D,Janet Yang Rohr,D,,2,0,,41904,0.0,41904,0.0
+2026-IL-state_house-42,state_house,IL,42,0,IL-H-42,IL House District 42,contested,2,Margaret A. DeLarosa,Stephanie W. Trussell,Margaret A. DeLarosa,D,Margaret A. DeLarosa,D,,1,0,,43790,0.0,43790,0.0
+2026-IL-state_house-43,state_house,IL,43,0,IL-H-43,IL House District 43,uncontested,1,Anna Moeller,,Anna Moeller,D,Anna Moeller,D,,2,0,,0,,0,
+2026-IL-state_house-44,state_house,IL,44,0,IL-H-44,IL House District 44,contested,2,Fred Crespo,Ralph Black,Fred Crespo,D,Fred Crespo,D,,1,0,,25045,0.0,25045,0.0
+2026-IL-state_house-45,state_house,IL,45,0,IL-H-45,IL House District 45,contested,2,"Martha ""Marti"" Deuter",Gina Parrilli,"Martha ""Marti"" Deuter",D,"Martha ""Marti"" Deuter",D,,2,0,,42084,0.0,42084,0.0
+2026-IL-state_house-46,state_house,IL,46,0,IL-H-46,IL House District 46,contested,2,Diane Blair-Sherlock,Pedro Jovany Mendoza,Diane Blair-Sherlock,D,Diane Blair-Sherlock,D,,1,0,,31138,0.0,31138,0.0
+2026-IL-state_house-47,state_house,IL,47,0,IL-H-47,IL House District 47,contested,2,Erica Bray-Parker,Robert A. Vrankovich,Erica Bray-Parker,D,Erica Bray-Parker,D,,1,0,,45595,0.0,45595,0.0
+2026-IL-state_house-48,state_house,IL,48,0,IL-H-48,IL House District 48,contested,2,Amanda Zahorak,Jennifer Sanalitro,Amanda Zahorak,D,Amanda Zahorak,D,,2,0,,37074,0.0,37074,0.0
+2026-IL-state_house-49,state_house,IL,49,0,IL-H-49,IL House District 49,contested,2,Maura Hirschauer,John Paul Augustynowicz,Maura Hirschauer,D,Maura Hirschauer,D,,3,0,,33055,0.0,33055,0.0
+2026-IL-state_house-50,state_house,IL,50,0,IL-H-50,IL House District 50,uncontested,1,Barbara Hernandez,,Barbara Hernandez,D,Barbara Hernandez,D,,2,0,,0,,0,
+2026-IL-state_house-51,state_house,IL,51,0,IL-H-51,IL House District 51,contested,2,Jenny Levin,Lori Smith,Jenny Levin,D,Jenny Levin,D,,2,0,,43816,0.0,43816,0.0
+2026-IL-state_house-52,state_house,IL,52,0,IL-H-52,IL House District 52,contested,2,Maria Peterson,Martin McLaughlin,Maria Peterson,D,Maria Peterson,D,,4,0,,46048,0.0,46048,0.0
+2026-IL-state_house-53,state_house,IL,53,0,IL-H-53,IL House District 53,contested,2,Nicolle Grasse,Elizabeth Bauer,Nicolle Grasse,D,Nicolle Grasse,D,,1,0,,33426,0.0,33426,0.0
+2026-IL-state_house-54,state_house,IL,54,0,IL-H-54,IL House District 54,contested,2,Mary Beth Canty,Joseph M. Tracy,Mary Beth Canty,D,Mary Beth Canty,D,,1,0,,36648,0.0,36648,0.0
+2026-IL-state_house-55,state_house,IL,55,0,IL-H-55,IL House District 55,contested,2,Justin Cochran,Joseph Johnson,Justin Cochran,D,Justin Cochran,D,,1,0,,30116,0.0,30116,0.0
+2026-IL-state_house-56,state_house,IL,56,0,IL-H-56,IL House District 56,contested,2,Michelle Mussman,Rhys Read,Michelle Mussman,D,Michelle Mussman,D,,2,0,,28394,0.0,28394,0.0
+2026-IL-state_house-57,state_house,IL,57,0,IL-H-57,IL House District 57,contested,2,Tracy Katz Muhl,Daniel T. Behr,Tracy Katz Muhl,D,Tracy Katz Muhl,D,,2,0,,35615,0.0,35615,0.0
+2026-IL-state_house-58,state_house,IL,58,0,IL-H-58,IL House District 58,uncontested,1,Bob Morgan,,Bob Morgan,D,Bob Morgan,D,,2,0,,0,,0,
+2026-IL-state_house-59,state_house,IL,59,0,IL-H-59,IL House District 59,uncontested,1,Daniel Didech,,Daniel Didech,D,Daniel Didech,D,,2,0,,0,,0,
+2026-IL-state_house-60,state_house,IL,60,0,IL-H-60,IL House District 60,uncontested,1,Rita Mayfield,,Rita Mayfield,D,Rita Mayfield,D,,1,0,,0,,0,
+2026-IL-state_house-61,state_house,IL,61,0,IL-H-61,IL House District 61,contested,2,Joyce Mason,Tina Marie Durrant,Joyce Mason,D,Joyce Mason,D,,1,0,,34373,0.0,34373,0.0
+2026-IL-state_house-62,state_house,IL,62,0,IL-H-62,IL House District 62,uncontested,1,Laura Faver Dias,,Laura Faver Dias,D,Laura Faver Dias,D,,1,0,,0,,0,
+2026-IL-state_house-63,state_house,IL,63,0,IL-H-63,IL House District 63,uncontested,1,,Steven Reick,Steven Reick,R,Steven Reick,R,,1,0,,0,,0,
+2026-IL-state_house-64,state_house,IL,64,0,IL-H-64,IL House District 64,contested,2,AJ Johnson,Tom Weber,Tom Weber,R,Tom Weber,R,,2,0,,40385,0.0,40385,0.0
+2026-IL-state_house-65,state_house,IL,65,0,IL-H-65,IL House District 65,contested,2,Ricky Rivard,Dan Ugaste,Ricky Rivard,D,Ricky Rivard,D,,2,0,,45862,0.0,45862,0.0
+2026-IL-state_house-66,state_house,IL,66,0,IL-H-66,IL House District 66,contested,2,Suzanne Ness,Laurie Parman,Suzanne Ness,D,Suzanne Ness,D,,2,0,,38230,0.0,38230,0.0
+2026-IL-state_house-67,state_house,IL,67,0,IL-H-67,IL House District 67,uncontested,1,Maurice A. West II,,Maurice A. West II,D,Maurice A. West II,D,,1,0,,0,,0,
+2026-IL-state_house-68,state_house,IL,68,0,IL-H-68,IL House District 68,contested,2,Dave Vella,Kathy Easton,Dave Vella,D,Dave Vella,D,,2,0,,33134,-0.145,33134,-0.145
+2026-IL-state_house-69,state_house,IL,69,0,IL-H-69,IL House District 69,contested,2,Peter Janko,Joe C. Sosnowski,Joe C. Sosnowski,R,Joe C. Sosnowski,R,,3,0,,40953,-0.034,40953,-0.034
+2026-IL-state_house-70,state_house,IL,70,0,IL-H-70,IL House District 70,contested,2,Veronica Garcia-Martinez,Jeff Keicher,Jeff Keicher,R,,,,3,0,,45920,0.0,45920,0.0
+2026-IL-state_house-71,state_house,IL,71,0,IL-H-71,IL House District 71,contested,2,Kermit Thomas,Dan Swanson,Dan Swanson,R,Dan Swanson,R,,6,0,,36494,0.578,36494,0.578
+2026-IL-state_house-72,state_house,IL,72,0,IL-H-72,IL House District 72,uncontested,1,Gregg Johnson,,Gregg Johnson,D,Gregg Johnson,D,,1,0,,0,,0,
+2026-IL-state_house-73,state_house,IL,73,0,IL-H-73,IL House District 73,contested,2,Nicole Dopler,Ryan Spain,Ryan Spain,R,Ryan Spain,R,,9,0,,43671,0.689,43671,0.689
+2026-IL-state_house-74,state_house,IL,74,0,IL-H-74,IL House District 74,contested,2,Nolan Kemp,Bradley J. Fritts,Bradley J. Fritts,R,Bradley J. Fritts,R,,5,0,,37244,0.255,37244,0.255
+2026-IL-state_house-75,state_house,IL,75,0,IL-H-75,IL House District 75,contested,2,Caroline McCree,Jed Davis,Jed Davis,R,Jed Davis,R,,5,0,,41083,0.28,41083,0.28
+2026-IL-state_house-76,state_house,IL,76,0,IL-H-76,IL House District 76,contested,2,"Amy ""Murri"" Briel",Liz Bishop,"Amy ""Murri"" Briel",D,"Amy ""Murri"" Briel",D,,3,0,,36097,1.438,36097,1.438
+2026-IL-state_house-77,state_house,IL,77,0,IL-H-77,IL House District 77,contested,2,Norma Hernandez,Anthony Airdo,Norma Hernandez,D,Norma Hernandez,D,,2,0,,22580,0.0,22580,0.0
+2026-IL-state_house-78,state_house,IL,78,0,IL-H-78,IL House District 78,contested,2,Camille Lilly,Julian-Jahleel Randolph Jemison,Camille Lilly,D,Camille Lilly,D,,1,0,,41769,0.785,41769,0.785
+2026-IL-state_house-79,state_house,IL,79,0,IL-H-79,IL House District 79,uncontested,1,,Jackie Haas,Jackie Haas,R,Jackie Haas,R,,4,0,,17617,39.587,0,
+2026-IL-state_house-80,state_house,IL,80,0,IL-H-80,IL House District 80,contested,2,Anthony DeLuca,Adam M. Beaty,Anthony DeLuca,D,Anthony DeLuca,D,,2,0,,34373,0.0,34373,0.0
+2026-IL-state_house-81,state_house,IL,81,0,IL-H-81,IL House District 81,contested,2,Anne Stava,Laura Hois,Anne Stava,D,Anne Stava,D,,1,0,,45180,0.0,45180,0.0
+2026-IL-state_house-82,state_house,IL,82,0,IL-H-82,IL House District 82,uncontested,1,,Nicole La Ha,Nicole La Ha,R,Nicole La Ha,R,,3,0,,0,,0,
+2026-IL-state_house-83,state_house,IL,83,0,IL-H-83,IL House District 83,contested,2,Matt Hanson,Jesse Rodriguez,Matt Hanson,D,Matt Hanson,D,,2,0,,41171,0.0,41171,0.0
+2026-IL-state_house-84,state_house,IL,84,0,IL-H-84,IL House District 84,contested,2,Saba Haider,Brian Scopa,Saba Haider,D,Saba Haider,D,,4,0,,31663,0.0,31663,0.0
+2026-IL-state_house-85,state_house,IL,85,0,IL-H-85,IL House District 85,contested,2,"Dagmara ""Dee"" Avelar",Chris Metcalfe,"Dagmara ""Dee"" Avelar",D,"Dagmara ""Dee"" Avelar",D,,2,0,,32581,0.0,32581,0.0
+2026-IL-state_house-86,state_house,IL,86,0,IL-H-86,IL House District 86,uncontested,1,"Lawrence ""Larry"" M. Walsh Jr.",,"Lawrence ""Larry"" M. Walsh Jr.",D,"Lawrence ""Larry"" M. Walsh Jr.",D,,1,0,,0,,0,
+2026-IL-state_house-87,state_house,IL,87,0,IL-H-87,IL House District 87,uncontested,1,,William E Hauter,William E Hauter,R,William E Hauter,R,,8,0,,30986,12.293,0,
+2026-IL-state_house-88,state_house,IL,88,0,IL-H-88,IL House District 88,uncontested,1,,Regan Deering,Regan Deering,R,Regan Deering,R,,5,0,,17028,96.377,0,
+2026-IL-state_house-89,state_house,IL,89,0,IL-H-89,IL House District 89,uncontested,1,,Tony M. McCombie,Tony M. McCombie,R,Tony M. McCombie,R,,7,0,,19935,81.023,0,
+2026-IL-state_house-90,state_house,IL,90,0,IL-H-90,IL House District 90,uncontested,1,,John M. Cabello,John M. Cabello,R,John M. Cabello,R,,3,0,,8532,244.409,0,
+2026-IL-state_house-91,state_house,IL,91,0,IL-H-91,IL House District 91,uncontested,1,Sharon Chung,,Sharon Chung,D,Sharon Chung,D,,4,0,,4482,559.549,0,
+2026-IL-state_house-92,state_house,IL,92,0,IL-H-92,IL House District 92,uncontested,1,Jehan Gordon-Booth,,Jehan Gordon-Booth,D,Jehan Gordon-Booth,D,,1,0,,0,,0,
+2026-IL-state_house-93,state_house,IL,93,0,IL-H-93,IL House District 93,uncontested,1,,Travis Weaver,Travis Weaver,R,Travis Weaver,R,,6,0,,8788,238.712,0,
+2026-IL-state_house-94,state_house,IL,94,0,IL-H-94,IL House District 94,uncontested,1,,Joshua S. Higgins,Joshua S. Higgins,R,Joshua S. Higgins,R,,13,0,,7730,331.397,0,
+2026-IL-state_house-95,state_house,IL,95,0,IL-H-95,IL House District 95,uncontested,1,,Mike Coffey,Mike Coffey,R,Mike Coffey,R,,3,0,,1932,1650.776,0,
+2026-IL-state_house-96,state_house,IL,96,0,IL-H-96,IL House District 96,uncontested,1,Sue Scherer,,Sue Scherer,D,Sue Scherer,D,,3,0,,10634,123.397,0,
+2026-IL-state_house-97,state_house,IL,97,0,IL-H-97,IL House District 97,contested,2,Jessica Dixon Heitman,Gabby Shanahan,Jessica Dixon Heitman,D,Jessica Dixon Heitman,D,,2,0,,38927,0.0,38927,0.0
+2026-IL-state_house-98,state_house,IL,98,0,IL-H-98,IL House District 98,contested,2,Natalie A. Manley,Nona Parker,Natalie A. Manley,D,Natalie A. Manley,D,,1,0,,34366,0.0,34366,0.0
+2026-IL-state_house-99,state_house,IL,99,0,IL-H-99,IL House District 99,uncontested,1,,Kyle A. Moore,Kyle A. Moore,R,Kyle A. Moore,R,,5,0,,0,,0,
+2026-IL-state_house-100,state_house,IL,100,0,IL-H-100,IL House District 100,uncontested,1,,"Christopher ""C.D."" Davidsmeyer","Christopher ""C.D."" Davidsmeyer",R,"Christopher ""C.D."" Davidsmeyer",R,,10,0,,4627,717.29,0,
+2026-IL-state_house-101,state_house,IL,101,0,IL-H-101,IL House District 101,contested,2,Douglas Fagan,Chris G. Miller,Chris G. Miller,R,Chris G. Miller,R,,6,0,,39154,0.917,39154,0.917
+2026-IL-state_house-102,state_house,IL,102,0,IL-H-102,IL House District 102,uncontested,1,,Adam M. Niemerg,Adam M. Niemerg,R,Adam M. Niemerg,R,,11,0,,20961,70.078,0,
+2026-IL-state_house-103,state_house,IL,103,0,IL-H-103,IL House District 103,uncontested,1,Carol Ammons,,Carol Ammons,D,Carol Ammons,D,,1,0,,0,,0,
+2026-IL-state_house-104,state_house,IL,104,0,IL-H-104,IL House District 104,contested,2,Mary Catherine Roberson,Brandun Schweizer,Mary Catherine Roberson,D,Mary Catherine Roberson,D,,2,0,,36461,2.767,36461,2.767
+2026-IL-state_house-105,state_house,IL,105,0,IL-H-105,IL House District 105,uncontested,1,,Tim Ruestman,Tim Ruestman,R,Tim Ruestman,R,,9,0,,16880,99.733,0,
+2026-IL-state_house-106,state_house,IL,106,0,IL-H-106,IL House District 106,uncontested,1,,Jason R. Bunting,Jason R. Bunting,R,Jason R. Bunting,R,,7,0,,9424,239.527,0,
+2026-IL-state_house-107,state_house,IL,107,0,IL-H-107,IL House District 107,uncontested,1,,Brad Halbrook,Brad Halbrook,R,Brad Halbrook,R,,7,0,,23628,51.701,0,
+2026-IL-state_house-108,state_house,IL,108,0,IL-H-108,IL House District 108,uncontested,1,,Wayne A. Rosenthal,Wayne A. Rosenthal,R,Wayne A. Rosenthal,R,,5,0,,16926,107.432,0,
+2026-IL-state_house-109,state_house,IL,109,0,IL-H-109,IL House District 109,uncontested,1,,Charlie Meier,Charlie Meier,R,Charlie Meier,R,,5,0,,4072,812.254,0,
+2026-IL-state_house-110,state_house,IL,110,0,IL-H-110,IL House District 110,uncontested,1,,Blaine Wilhour,Blaine Wilhour,R,Blaine Wilhour,R,,8,0,,6279,453.464,0,
+2026-IL-state_house-111,state_house,IL,111,0,IL-H-111,IL House District 111,contested,2,"Rosetta ""Rosie"" Brown",Amy Elik,Amy Elik,R,Amy Elik,R,,1,0,,35399,0.362,35399,0.362
+2026-IL-state_house-112,state_house,IL,112,0,IL-H-112,IL House District 112,contested,2,Katie Stuart,Jimmy Ford,Katie Stuart,D,Katie Stuart,D,,2,0,,40050,0.382,40050,0.382
+2026-IL-state_house-113,state_house,IL,113,0,IL-H-113,IL House District 113,uncontested,1,Jay C. Hoffman,,Jay C. Hoffman,D,Jay C. Hoffman,D,,2,0,,0,,0,
+2026-IL-state_house-114,state_house,IL,114,0,IL-H-114,IL House District 114,contested,2,George McClellan Jr.,Kevin Schmidt,George McClellan Jr.,D,,,,1,0,,35888,0.0,35888,0.0
+2026-IL-state_house-115,state_house,IL,115,0,IL-H-115,IL House District 115,uncontested,1,,David H. Friess,David H. Friess,R,David H. Friess,R,,6,0,,0,,0,
+2026-IL-state_house-116,state_house,IL,116,0,IL-H-116,IL House District 116,uncontested,1,,Dave Severin,Dave Severin,R,Dave Severin,R,,9,0,,0,,0,
+2026-IL-state_house-117,state_house,IL,117,0,IL-H-117,IL House District 117,uncontested,1,,Patrick Windhorst,Patrick Windhorst,R,Patrick Windhorst,R,,10,0,,1220,2599.59,0,
+2026-IL-state_house-118,state_house,IL,118,0,IL-H-118,IL House District 118,contested,2,"Homer ""Chip"" Markel",Scott Doody,Scott Doody,R,Scott Doody,R,,5,0,,36016,1.957,36016,1.957
 2026-IN-state_house-1,state_house,IN,1,0,IN-H-1,IN House District 1,uncontested,1,Carolyn B. Jackson,,Carolyn B. Jackson,D,Carolyn B. Jackson,D,99.9,1,0,,,,0,
 2026-IN-state_house-2,state_house,IN,2,0,IN-H-2,IN House District 2,uncontested,1,"Earl Harris, Jr.",,"Earl Harris, Jr.",D,"Earl Harris, Jr.",D,99.9,1,0,,,,0,
 2026-IN-state_house-3,state_house,IN,3,0,IN-H-3,IN House District 3,uncontested,1,Ragen Hatcher,,Ragen Hatcher,D,Ragen Hatcher,D,99.9,1,0,,,,0,
 2026-IN-state_house-4,state_house,IN,4,0,IN-H-4,IN House District 4,contested,3,Ryan Kominakis,Ed Soliday,Ryan Kominakis,D,Ryan Kominakis,D,99.9,1,0,,,,25138,0.0
 2026-IN-state_house-5,state_house,IN,5,0,IN-H-5,IN House District 5,contested,2,Alex Wait,Dale DeVon,Alex Wait,D,Alex Wait,D,99.9,0,0,,,,20836,0.0
 2026-IN-state_house-6,state_house,IN,6,0,IN-H-6,IN House District 6,uncontested,1,Maureen Bauer,,Maureen Bauer,D,Maureen Bauer,D,99.9,0,0,,,,0,
-2026-IN-state_house-7,state_house,IN,7,0,IN-H-7,IN House District 7,contested,2,Oliver Davis,Jake Teshka,Jake Teshka,R,Jake Teshka,R,99.9,2,0,,,,20681,0.0
+2026-IN-state_house-7,state_house,IN,7,0,IN-H-7,IN House District 7,contested,2,Oliver Davis,Jake Teshka,Jake Teshka,R,Jake Teshka,R,99.9,3,0,,,,20681,0.0
 2026-IN-state_house-8,state_house,IN,8,0,IN-H-8,IN House District 8,contested,2,Ryan M Dvorak,Eric Harris,Ryan M Dvorak,D,Ryan M Dvorak,D,99.9,0,0,,,,19503,0.0
 2026-IN-state_house-9,state_house,IN,9,0,IN-H-9,IN House District 9,contested,2,Randy Novak,Chris Cleveland,Randy Novak,D,Randy Novak,D,99.9,2,0,,,,21262,0.0
 2026-IN-state_house-10,state_house,IN,10,0,IN-H-10,IN House District 10,contested,2,Charles Chuck Moseley,Ted Uzelac,Charles Chuck Moseley,D,Charles Chuck Moseley,D,99.9,1,0,,,,19661,0.0
@@ -1777,7 +1777,7 @@ standard_race_id,office,state,seat,special,race_id,label,contest,candidates_n,de
 2026-IN-state_house-18,state_house,IN,18,0,IN-H-18,IN House District 18,uncontested,1,,David H. Abbott,David H. Abbott,R,David H. Abbott,R,99.9,4,0,,,,0,
 2026-IN-state_house-19,state_house,IN,19,0,IN-H-19,IN House District 19,contested,2,Nick Neal,Julie Olthoff,Nick Neal,D,Nick Neal,D,99.9,2,0,,,,24698,0.0
 2026-IN-state_house-20,state_house,IN,20,0,IN-H-20,IN House District 20,contested,2,Laura Liskey,Jim Pressel,Jim Pressel,R,Jim Pressel,R,99.9,2,0,,,,19187,0.0
-2026-IN-state_house-21,state_house,IN,21,0,IN-H-21,IN House District 21,contested,2,Charles Burkley,Timothy Wesco,Timothy Wesco,R,Timothy Wesco,R,99.9,1,0,,,,13050,0.0
+2026-IN-state_house-21,state_house,IN,21,0,IN-H-21,IN House District 21,contested,2,Charles Burkley,Timothy Wesco,Timothy Wesco,R,Timothy Wesco,R,99.9,2,0,,,,13050,0.0
 2026-IN-state_house-22,state_house,IN,22,0,IN-H-22,IN House District 22,uncontested,1,,Craig Snow,Craig Snow,R,Craig Snow,R,99.9,2,0,,,,0,
 2026-IN-state_house-23,state_house,IN,23,0,IN-H-23,IN House District 23,contested,2,Austin D. Meives,Ethan Manning,Ethan Manning,R,Ethan Manning,R,99.9,2,0,,,,15325,0.0
 2026-IN-state_house-24,state_house,IN,24,0,IN-H-24,IN House District 24,contested,2,Racheal Bleicher,Hunter Smith,Racheal Bleicher,D,Racheal Bleicher,D,99.9,2,0,,,,33001,0.0
@@ -1982,106 +1982,106 @@ standard_race_id,office,state,seat,special,race_id,label,contest,candidates_n,de
 2026-KS-state_house-123,state_house,KS,123,0,KS-H-123,KS House District 123,contested,2,Becca Burnfin,Bob Lewis,Becca Burnfin,D,,,,0,0,,5751,2.713,5907,0.0
 2026-KS-state_house-124,state_house,KS,124,0,KS-H-124,KS House District 124,uncontested,1,,Marty Long,Marty Long,R,Marty Long,R,,0,0,,0,,0,
 2026-KS-state_house-125,state_house,KS,125,0,KS-H-125,KS House District 125,uncontested,1,,Shannon G Francis,Shannon G Francis,R,Shannon G Francis,R,,0,0,,0,,0,
-2026-KY-state_house-1,state_house,KY,1,0,KY-H-1,KY House District 1,uncontested,1,,Steven Jack Rudy,Steven Jack Rudy,R,Steven Jack Rudy,R,0,5,0,,,,0,
-2026-KY-state_house-2,state_house,KY,2,0,KY-H-2,KY House District 2,uncontested,1,,Kim Holloway,Kim Holloway,R,Kim Holloway,R,0,2,0,,,,0,
-2026-KY-state_house-3,state_house,KY,3,0,KY-H-3,KY House District 3,contested,2,Michael McVicker,Randy Bridges,Randy Bridges,R,Randy Bridges,R,,0,0,,,,,
-2026-KY-state_house-4,state_house,KY,4,0,KY-H-4,KY House District 4,uncontested,1,,D. Wade Williams,D. Wade Williams,R,D. Wade Williams,R,0,1,0,,,,0,
-2026-KY-state_house-5,state_house,KY,5,0,KY-H-5,KY House District 5,uncontested,1,,Mary Beth Imes,Mary Beth Imes,R,Mary Beth Imes,R,0,2,0,,,,0,
-2026-KY-state_house-6,state_house,KY,6,0,KY-H-6,KY House District 6,uncontested,1,,Chris Freeland,Chris Freeland,R,Chris Freeland,R,0,3,0,,,,0,
-2026-KY-state_house-7,state_house,KY,7,0,KY-H-7,KY House District 7,contested,2,Laurie Campbell,Suzanne Miles,Suzanne Miles,R,Suzanne Miles,R,,0,0,,,,,
-2026-KY-state_house-8,state_house,KY,8,0,KY-H-8,KY House District 8,uncontested,1,,Walker Wood Thomas,Walker Wood Thomas,R,Walker Wood Thomas,R,0,3,0,,,,0,
-2026-KY-state_house-9,state_house,KY,9,0,KY-H-9,KY House District 9,uncontested,1,,Myron B. Dossett,Myron B. Dossett,R,Myron B. Dossett,R,0,1,0,,,,0,
-2026-KY-state_house-10,state_house,KY,10,0,KY-H-10,KY House District 10,contested,2,John Whipple,Josh Calloway,Josh Calloway,R,Josh Calloway,R,,0,0,,,,,
-2026-KY-state_house-11,state_house,KY,11,0,KY-H-11,KY House District 11,contested,2,Janelle Glass,J. T. Payne,J. T. Payne,R,J. T. Payne,R,,0,0,,,,,
-2026-KY-state_house-12,state_house,KY,12,0,KY-H-12,KY House District 12,uncontested,1,,Jim Gooch Jr.,Jim Gooch Jr.,R,Jim Gooch Jr.,R,0,4,0,,,,0,
-2026-KY-state_house-13,state_house,KY,13,0,KY-H-13,KY House District 13,contested,2,Rhondalyn Randolph,D. J. Johnson,D. J. Johnson,R,D. J. Johnson,R,,0,0,,,,,
-2026-KY-state_house-14,state_house,KY,14,0,KY-H-14,KY House District 14,contested,2,Donna Haynes,Wes Pate,Wes Pate,R,Wes Pate,R,,0,0,,,,,
-2026-KY-state_house-15,state_house,KY,15,0,KY-H-15,KY House District 15,contested,2,Chris Waddell,Rebecca Raymer,Rebecca Raymer,R,Rebecca Raymer,R,,0,0,,,,,
-2026-KY-state_house-16,state_house,KY,16,0,KY-H-16,KY House District 16,uncontested,1,,Jason Petrie,Jason Petrie,R,Jason Petrie,R,0,3,0,,,,0,
-2026-KY-state_house-17,state_house,KY,17,0,KY-H-17,KY House District 17,uncontested,1,,Robert B. Duvall,Robert B. Duvall,R,Robert B. Duvall,R,0,1,0,,,,0,
-2026-KY-state_house-18,state_house,KY,18,0,KY-H-18,KY House District 18,uncontested,1,,Samara Heavrin,Samara Heavrin,R,Samara Heavrin,R,0,2,0,,,,0,
-2026-KY-state_house-19,state_house,KY,19,0,KY-H-19,KY House District 19,uncontested,1,,Michael Lee Meredith,Michael Lee Meredith,R,Michael Lee Meredith,R,0,2,0,,,,0,
-2026-KY-state_house-20,state_house,KY,20,0,KY-H-20,KY House District 20,uncontested,1,,Kevin Jackson,Kevin Jackson,R,Kevin Jackson,R,0,1,0,,,,0,
-2026-KY-state_house-21,state_house,KY,21,0,KY-H-21,KY House District 21,uncontested,1,,Amy Neighbors,Amy Neighbors,R,Amy Neighbors,R,0,4,0,,,,0,
-2026-KY-state_house-22,state_house,KY,22,0,KY-H-22,KY House District 22,uncontested,1,,Shawn McPherson,Shawn McPherson,R,Shawn McPherson,R,0,3,0,,,,0,
-2026-KY-state_house-23,state_house,KY,23,0,KY-H-23,KY House District 23,uncontested,1,,Steve Riley,Steve Riley,R,Steve Riley,R,0,1,0,,,,0,
-2026-KY-state_house-24,state_house,KY,24,0,KY-H-24,KY House District 24,contested,2,Johnny Pennington,Ryan Bivens,Ryan Bivens,R,Ryan Bivens,R,,0,0,,,,,
-2026-KY-state_house-25,state_house,KY,25,0,KY-H-25,KY House District 25,contested,2,Cherlyn Smith,Steve Bratcher,Steve Bratcher,R,Steve Bratcher,R,,0,0,,,,,
-2026-KY-state_house-26,state_house,KY,26,0,KY-H-26,KY House District 26,uncontested,1,,Peyton Griffee,Peyton Griffee,R,Peyton Griffee,R,0,2,0,,,,0,
-2026-KY-state_house-27,state_house,KY,27,0,KY-H-27,KY House District 27,contested,2,Susan Doman,Joseph Redmon,Joseph Redmon,R,Joseph Redmon,R,,0,0,,,,,
-2026-KY-state_house-28,state_house,KY,28,0,KY-H-28,KY House District 28,contested,2,Almaria Baker,Jared Bauman,Almaria Baker,D,Almaria Baker,D,,0,0,,,,,
-2026-KY-state_house-29,state_house,KY,29,0,KY-H-29,KY House District 29,contested,2,Cassie Blausey,Chris Lewis,Cassie Blausey,D,Cassie Blausey,D,,0,0,,,,,
-2026-KY-state_house-30,state_house,KY,30,0,KY-H-30,KY House District 30,uncontested,1,Mitra Subedi,,Mitra Subedi,D,Mitra Subedi,D,0,1,0,,,,0,
-2026-KY-state_house-31,state_house,KY,31,0,KY-H-31,KY House District 31,contested,2,Tim Hall,Susan Tyler Witten,Tim Hall,D,Tim Hall,D,,0,0,,,,,
-2026-KY-state_house-32,state_house,KY,32,0,KY-H-32,KY House District 32,uncontested,1,Tina Bojanowski,,Tina Bojanowski,D,Tina Bojanowski,D,0,1,0,,,,0,
-2026-KY-state_house-33,state_house,KY,33,0,KY-H-33,KY House District 33,contested,2,Jennifer Hardin,Jason Nemes,Jennifer Hardin,D,Jennifer Hardin,D,,0,0,,,,,
-2026-KY-state_house-34,state_house,KY,34,0,KY-H-34,KY House District 34,contested,2,Sarah Stalker,Victoria Ligon,Sarah Stalker,D,Sarah Stalker,D,,0,0,,,,,
-2026-KY-state_house-35,state_house,KY,35,0,KY-H-35,KY House District 35,contested,2,Lisa Willner,Bret Shultz,Lisa Willner,D,Lisa Willner,D,,0,0,,,,,
-2026-KY-state_house-36,state_house,KY,36,0,KY-H-36,KY House District 36,contested,2,William Zorn,John Hodgson,John Hodgson,R,John Hodgson,R,,0,0,,,,,
-2026-KY-state_house-37,state_house,KY,37,0,KY-H-37,KY House District 37,uncontested,1,,Emily Myers Callaway,Emily Myers Callaway,R,Emily Myers Callaway,R,0,2,0,,,,0,
-2026-KY-state_house-38,state_house,KY,38,0,KY-H-38,KY House District 38,contested,2,Rachel Roarx,Carrie Sanders McKeehan,Rachel Roarx,D,Rachel Roarx,D,,0,0,,,,,
-2026-KY-state_house-39,state_house,KY,39,0,KY-H-39,KY House District 39,contested,2,Ryan Stanford,Matt Lockett,Ryan Stanford,D,Ryan Stanford,D,,0,0,,,,,
-2026-KY-state_house-40,state_house,KY,40,0,KY-H-40,KY House District 40,uncontested,1,Nima Kulkarni,,Nima Kulkarni,D,Nima Kulkarni,D,0,1,0,,,,0,
-2026-KY-state_house-41,state_house,KY,41,0,KY-H-41,KY House District 41,uncontested,1,Mary Lou Marzian,,Mary Lou Marzian,D,Mary Lou Marzian,D,0,1,0,,,,0,
-2026-KY-state_house-42,state_house,KY,42,0,KY-H-42,KY House District 42,uncontested,1,Joshua Watkins,,Joshua Watkins,D,Joshua Watkins,D,0,1,0,,,,0,
-2026-KY-state_house-43,state_house,KY,43,0,KY-H-43,KY House District 43,uncontested,1,Robert Bell,,Robert Bell,D,Robert Bell,D,,0,0,,,,,
-2026-KY-state_house-44,state_house,KY,44,0,KY-H-44,KY House District 44,uncontested,1,Kenya Wade,,Kenya Wade,D,Kenya Wade,D,0,1,0,,,,0,
-2026-KY-state_house-45,state_house,KY,45,0,KY-H-45,KY House District 45,contested,2,Adam Moore,Killian Timoney,Adam Moore,D,Adam Moore,D,,0,0,,,,,
-2026-KY-state_house-46,state_house,KY,46,0,KY-H-46,KY House District 46,contested,2,Al Gentry,Brad Woolridge,Al Gentry,D,Al Gentry,D,,0,0,,,,,
-2026-KY-state_house-47,state_house,KY,47,0,KY-H-47,KY House District 47,uncontested,1,,Felicia Rabourn,Felicia Rabourn,R,Felicia Rabourn,R,0,4,0,,,,0,
-2026-KY-state_house-48,state_house,KY,48,0,KY-H-48,KY House District 48,contested,2,Suhas Kulkarni,Ken Fleming,Suhas Kulkarni,D,Suhas Kulkarni,D,,0,0,,,,,
-2026-KY-state_house-49,state_house,KY,49,0,KY-H-49,KY House District 49,uncontested,1,,Thomas Huff,Thomas Huff,R,Thomas Huff,R,0,1,0,,,,0,
-2026-KY-state_house-50,state_house,KY,50,0,KY-H-50,KY House District 50,contested,2,J. D. Netherton,Candy Massaroni,Candy Massaroni,R,Candy Massaroni,R,,0,0,,,,,
-2026-KY-state_house-51,state_house,KY,51,0,KY-H-51,KY House District 51,uncontested,1,,"Michael ""Sarge"" Pollock","Michael ""Sarge"" Pollock",R,"Michael ""Sarge"" Pollock",R,0,2,0,,,,0,
-2026-KY-state_house-52,state_house,KY,52,0,KY-H-52,KY House District 52,uncontested,1,,Kevin G. Jones,Kevin G. Jones,R,Kevin G. Jones,R,0,3,0,,,,0,
-2026-KY-state_house-53,state_house,KY,53,0,KY-H-53,KY House District 53,uncontested,1,,James Allen Tipton,James Allen Tipton,R,James Allen Tipton,R,0,2,0,,,,0,
-2026-KY-state_house-54,state_house,KY,54,0,KY-H-54,KY House District 54,uncontested,1,,Daniel B. Elliott,Daniel B. Elliott,R,Daniel B. Elliott,R,0,2,0,,,,0,
-2026-KY-state_house-55,state_house,KY,55,0,KY-H-55,KY House District 55,contested,2,Katrina Sexton,Kim King,Kim King,R,Kim King,R,,0,0,,,,,
-2026-KY-state_house-56,state_house,KY,56,0,KY-H-56,KY House District 56,contested,2,David Graves,Daniel Fister,Daniel Fister,R,Daniel Fister,R,,0,0,,,,,
-2026-KY-state_house-57,state_house,KY,57,0,KY-H-57,KY House District 57,uncontested,1,Erika Hancock,,Erika Hancock,D,Erika Hancock,D,0,1,0,,,,0,
-2026-KY-state_house-58,state_house,KY,58,0,KY-H-58,KY House District 58,contested,2,Andrew Monarch,Jennifer Decker,Jennifer Decker,R,Jennifer Decker,R,,0,0,,,,,
-2026-KY-state_house-59,state_house,KY,59,0,KY-H-59,KY House District 59,contested,2,Stephanie White,David Osborne,David Osborne,R,David Osborne,R,,0,0,,,,,
-2026-KY-state_house-60,state_house,KY,60,0,KY-H-60,KY House District 60,contested,2,Tracey Reid,Marianne Proctor,Marianne Proctor,R,Marianne Proctor,R,,0,0,,,,,
-2026-KY-state_house-61,state_house,KY,61,0,KY-H-61,KY House District 61,uncontested,1,,Savannah Maddox,Savannah Maddox,R,Savannah Maddox,R,0,4,0,,,,0,
-2026-KY-state_house-62,state_house,KY,62,0,KY-H-62,KY House District 62,contested,2,Randy Simpkins,Tony Hampton,Tony Hampton,R,Tony Hampton,R,,0,0,,,,,
-2026-KY-state_house-63,state_house,KY,63,0,KY-H-63,KY House District 63,uncontested,1,,Cole Cuzick,Cole Cuzick,R,Cole Cuzick,R,0,2,0,,,,0,
-2026-KY-state_house-64,state_house,KY,64,0,KY-H-64,KY House District 64,contested,2,William Whalen,Kimberly Moser,Kimberly Moser,R,Kimberly Moser,R,,0,0,,,,,
-2026-KY-state_house-65,state_house,KY,65,0,KY-H-65,KY House District 65,contested,2,Aaron Currin,Stephanie Dietz,Aaron Currin,D,Aaron Currin,D,,0,0,,,,,
-2026-KY-state_house-66,state_house,KY,66,0,KY-H-66,KY House District 66,contested,2,Jason Ellis,T. J. Roberts,T. J. Roberts,R,T. J. Roberts,R,,0,0,,,,,
-2026-KY-state_house-67,state_house,KY,67,0,KY-H-67,KY House District 67,contested,2,Matthew Lehman,Terry Hatton,Matthew Lehman,D,Matthew Lehman,D,,0,0,,,,,
-2026-KY-state_house-68,state_house,KY,68,0,KY-H-68,KY House District 68,contested,2,Amy Amin,Mike Clines,Mike Clines,R,Mike Clines,R,,0,0,,,,,
-2026-KY-state_house-69,state_house,KY,69,0,KY-H-69,KY House District 69,contested,2,Wilanne Stangel,Steven Doan,Steven Doan,R,Steven Doan,R,,0,0,,,,,
-2026-KY-state_house-70,state_house,KY,70,0,KY-H-70,KY House District 70,contested,2,Charlotte Harris,Mike Fisher,Mike Fisher,R,Mike Fisher,R,,0,0,,,,,
-2026-KY-state_house-71,state_house,KY,71,0,KY-H-71,KY House District 71,uncontested,1,,Josh Bray,Josh Bray,R,Josh Bray,R,25,4,0,,,,0,
-2026-KY-state_house-72,state_house,KY,72,0,KY-H-72,KY House District 72,uncontested,1,,Matthew R. Koch,Matthew R. Koch,R,Matthew R. Koch,R,0,3,0,,,,0,
-2026-KY-state_house-73,state_house,KY,73,0,KY-H-73,KY House District 73,contested,2,Chelsea Kirk,Daniel Konstantopoulos,Daniel Konstantopoulos,R,Daniel Konstantopoulos,R,,0,0,,,,,
-2026-KY-state_house-74,state_house,KY,74,0,KY-H-74,KY House District 74,uncontested,1,,David F. Charles,David F. Charles,R,David F. Charles,R,0,3,0,,,,0,
-2026-KY-state_house-75,state_house,KY,75,0,KY-H-75,KY House District 75,contested,3,Lindsey Burke,Jeff Forsyth,Lindsey Burke,D,Lindsey Burke,D,,0,0,,,,,
-2026-KY-state_house-76,state_house,KY,76,0,KY-H-76,KY House District 76,contested,2,Anne Donworth,Avram Hicks,Anne Donworth,D,Anne Donworth,D,,0,0,,,,,
-2026-KY-state_house-77,state_house,KY,77,0,KY-H-77,KY House District 77,contested,2,George Brown,Jason Griffith,George Brown,D,George Brown,D,,0,0,,,,,
-2026-KY-state_house-78,state_house,KY,78,0,KY-H-78,KY House District 78,uncontested,1,,Mark Hart,Mark Hart,R,Mark Hart,R,0,4,0,,,,0,
-2026-KY-state_house-79,state_house,KY,79,0,KY-H-79,KY House District 79,uncontested,1,Chad R. Aull,,Chad R. Aull,D,Chad R. Aull,D,0,1,0,,,,0,
-2026-KY-state_house-80,state_house,KY,80,0,KY-H-80,KY House District 80,contested,2,Mary Russell,David Meade,David Meade,R,David Meade,R,,0,0,,,,,
-2026-KY-state_house-81,state_house,KY,81,0,KY-H-81,KY House District 81,contested,2,Anthony Looney,Deanna Gordon,Deanna Gordon,R,Deanna Gordon,R,,0,0,,,,,
-2026-KY-state_house-82,state_house,KY,82,0,KY-H-82,KY House District 82,uncontested,1,,Nick Wilson,Nick Wilson,R,Nick Wilson,R,50,2,0,,,,0,
-2026-KY-state_house-83,state_house,KY,83,0,KY-H-83,KY House District 83,uncontested,1,,Joshua Branscum,Joshua Branscum,R,Joshua Branscum,R,0,3,0,,,,0,
-2026-KY-state_house-84,state_house,KY,84,0,KY-H-84,KY House District 84,uncontested,1,,Chris Fugate,Chris Fugate,R,Chris Fugate,R,0,3,0,,,,0,
-2026-KY-state_house-85,state_house,KY,85,0,KY-H-85,KY House District 85,uncontested,1,,R. Shane Baker,R. Shane Baker,R,R. Shane Baker,R,50,2,0,,,,0,
-2026-KY-state_house-86,state_house,KY,86,0,KY-H-86,KY House District 86,uncontested,1,,Tom O'Dell Smith,Tom O'Dell Smith,R,Tom O'Dell Smith,R,50,2,0,,,,0,
-2026-KY-state_house-87,state_house,KY,87,0,KY-H-87,KY House District 87,uncontested,1,,Adam Bowling,Adam Bowling,R,Adam Bowling,R,0,2,0,,,,0,
-2026-KY-state_house-88,state_house,KY,88,0,KY-H-88,KY House District 88,contested,2,,Vanessa Grossl,Vanessa Grossl,R,Vanessa Grossl,R,,0,0,,,,,
-2026-KY-state_house-89,state_house,KY,89,0,KY-H-89,KY House District 89,uncontested,1,,Timmy Truett,Timmy Truett,R,Timmy Truett,R,20,5,0,,,,0,
-2026-KY-state_house-90,state_house,KY,90,0,KY-H-90,KY House District 90,uncontested,1,,Derek Lewis,Derek Lewis,R,Derek Lewis,R,33.3,3,0,,,,0,
-2026-KY-state_house-91,state_house,KY,91,0,KY-H-91,KY House District 91,contested,2,David Johnson,Darrell Billings,Darrell Billings,R,Darrell Billings,R,,0,0,,,,,
-2026-KY-state_house-92,state_house,KY,92,0,KY-H-92,KY House District 92,uncontested,1,,John Blanton,John Blanton,R,John Blanton,R,0,3,0,,,,0,
-2026-KY-state_house-93,state_house,KY,93,0,KY-H-93,KY House District 93,contested,2,Adrielle Camuel,Hannah Beth Rivera,Adrielle Camuel,D,Adrielle Camuel,D,,0,0,,,,,
-2026-KY-state_house-94,state_house,KY,94,0,KY-H-94,KY House District 94,uncontested,1,,Mitchum Addison Whitaker,Mitchum Addison Whitaker,R,Mitchum Addison Whitaker,R,0,3,0,,,,0,
-2026-KY-state_house-95,state_house,KY,95,0,KY-H-95,KY House District 95,contested,2,Johnny Turner,Tanner Hesterberg,Tanner Hesterberg,R,Tanner Hesterberg,R,,0,0,,,,,
-2026-KY-state_house-96,state_house,KY,96,0,KY-H-96,KY House District 96,contested,2,Pamela Lewis,Patrick Flannery,Patrick Flannery,R,Patrick Flannery,R,,0,0,,,,,
-2026-KY-state_house-97,state_house,KY,97,0,KY-H-97,KY House District 97,contested,2,Rebekah Skaggs,Bobby McCool,Bobby McCool,R,Bobby McCool,R,,0,0,,,,,
-2026-KY-state_house-98,state_house,KY,98,0,KY-H-98,KY House District 98,uncontested,1,,Aaron Thompson,Aaron Thompson,R,Aaron Thompson,R,0,2,0,,,,0,
-2026-KY-state_house-99,state_house,KY,99,0,KY-H-99,KY House District 99,contested,2,Iva Markicevic Daley,Richard White,Richard White,R,Richard White,R,,0,0,,,,,
-2026-KY-state_house-100,state_house,KY,100,0,KY-H-100,KY House District 100,uncontested,1,,Scott Sharp,Scott Sharp,R,Scott Sharp,R,0,2,0,,,,0,
+2026-KY-state_house-1,state_house,KY,1,0,KY-H-1,KY House District 1,uncontested,1,,Steven Jack Rudy,Steven Jack Rudy,R,Steven Jack Rudy,R,,5,0,,0,,0,
+2026-KY-state_house-2,state_house,KY,2,0,KY-H-2,KY House District 2,uncontested,1,,Kim Holloway,Kim Holloway,R,Kim Holloway,R,,2,0,,0,,0,
+2026-KY-state_house-3,state_house,KY,3,0,KY-H-3,KY House District 3,contested,2,Michael McVicker,Randy Bridges,Randy Bridges,R,Randy Bridges,R,,2,0,,0,,13695,0.0
+2026-KY-state_house-4,state_house,KY,4,0,KY-H-4,KY House District 4,uncontested,1,,D. Wade Williams,D. Wade Williams,R,D. Wade Williams,R,,1,0,,0,,0,
+2026-KY-state_house-5,state_house,KY,5,0,KY-H-5,KY House District 5,uncontested,1,,Mary Beth Imes,Mary Beth Imes,R,Mary Beth Imes,R,,2,0,,0,,0,
+2026-KY-state_house-6,state_house,KY,6,0,KY-H-6,KY House District 6,uncontested,1,,Chris Freeland,Chris Freeland,R,Chris Freeland,R,,3,0,,0,,0,
+2026-KY-state_house-7,state_house,KY,7,0,KY-H-7,KY House District 7,contested,2,Laurie C. Campbell,Suzanne Miles,Suzanne Miles,R,Suzanne Miles,R,,1,0,,0,,14700,0.0
+2026-KY-state_house-8,state_house,KY,8,0,KY-H-8,KY House District 8,uncontested,1,,Walker Wood Thomas,Walker Wood Thomas,R,Walker Wood Thomas,R,,3,0,,0,,0,
+2026-KY-state_house-9,state_house,KY,9,0,KY-H-9,KY House District 9,uncontested,1,,Myron B. Dossett,Myron B. Dossett,R,Myron B. Dossett,R,,1,0,,0,,0,
+2026-KY-state_house-10,state_house,KY,10,0,KY-H-10,KY House District 10,contested,2,John B. Whipple,Josh Calloway,Josh Calloway,R,Josh Calloway,R,,2,0,,0,,15654,0.0
+2026-KY-state_house-11,state_house,KY,11,0,KY-H-11,KY House District 11,contested,2,Janelle Rowena Glass,J. T. Payne,J. T. Payne,R,J. T. Payne,R,,1,0,,0,,13467,0.0
+2026-KY-state_house-12,state_house,KY,12,0,KY-H-12,KY House District 12,uncontested,1,,Jim Gooch Jr.,Jim Gooch Jr.,R,Jim Gooch Jr.,R,,4,0,,0,,0,
+2026-KY-state_house-13,state_house,KY,13,0,KY-H-13,KY House District 13,contested,2,Rhondalyn Randolph,D. J. Johnson,D. J. Johnson,R,D. J. Johnson,R,,1,0,,0,,12811,0.0
+2026-KY-state_house-14,state_house,KY,14,0,KY-H-14,KY House District 14,contested,2,Donna Haynes,Wes Pate,Wes Pate,R,Wes Pate,R,,3,0,,0,,14042,0.0
+2026-KY-state_house-15,state_house,KY,15,0,KY-H-15,KY House District 15,contested,2,Chris Waddell,Rebecca Raymer,Rebecca Raymer,R,Rebecca Raymer,R,,2,0,,0,,12947,0.0
+2026-KY-state_house-16,state_house,KY,16,0,KY-H-16,KY House District 16,uncontested,1,,Jason Petrie,Jason Petrie,R,Jason Petrie,R,,3,0,,0,,0,
+2026-KY-state_house-17,state_house,KY,17,0,KY-H-17,KY House District 17,uncontested,1,,Robert B. Duvall,Robert B. Duvall,R,Robert B. Duvall,R,,1,0,,0,,0,
+2026-KY-state_house-18,state_house,KY,18,0,KY-H-18,KY House District 18,uncontested,1,,Samara Heavrin,Samara Heavrin,R,Samara Heavrin,R,,2,0,,0,,0,
+2026-KY-state_house-19,state_house,KY,19,0,KY-H-19,KY House District 19,uncontested,1,,Michael Lee Meredith,Michael Lee Meredith,R,Michael Lee Meredith,R,,2,0,,0,,0,
+2026-KY-state_house-20,state_house,KY,20,0,KY-H-20,KY House District 20,uncontested,1,,Kevin Jackson,Kevin Jackson,R,Kevin Jackson,R,,1,0,,0,,0,
+2026-KY-state_house-21,state_house,KY,21,0,KY-H-21,KY House District 21,uncontested,1,,Amy Neighbors,Amy Neighbors,R,Amy Neighbors,R,,4,0,,0,,0,
+2026-KY-state_house-22,state_house,KY,22,0,KY-H-22,KY House District 22,uncontested,1,,Shawn McPherson,Shawn McPherson,R,Shawn McPherson,R,,3,0,,0,,0,
+2026-KY-state_house-23,state_house,KY,23,0,KY-H-23,KY House District 23,uncontested,1,,Steve Riley,Steve Riley,R,Steve Riley,R,,1,0,,0,,0,
+2026-KY-state_house-24,state_house,KY,24,0,KY-H-24,KY House District 24,contested,2,Johnny Pennington,Ryan Dale Bivens,Ryan Dale Bivens,R,Ryan Dale Bivens,R,,3,0,,0,,13625,0.0
+2026-KY-state_house-25,state_house,KY,25,0,KY-H-25,KY House District 25,contested,2,Cherlyn Evette Smith,Steve Bratcher,Steve Bratcher,R,Steve Bratcher,R,,1,0,,0,,13125,0.0
+2026-KY-state_house-26,state_house,KY,26,0,KY-H-26,KY House District 26,uncontested,1,,Peyton Griffee,Peyton Griffee,R,Peyton Griffee,R,,2,0,,0,,0,
+2026-KY-state_house-27,state_house,KY,27,0,KY-H-27,KY House District 27,contested,2,Susan C. Doman,Joseph Redmon,Joseph Redmon,R,Joseph Redmon,R,,2,0,,0,,12236,0.0
+2026-KY-state_house-28,state_house,KY,28,0,KY-H-28,KY House District 28,contested,2,Almaria Baker,Jared A. Bauman,Almaria Baker,D,Almaria Baker,D,,1,0,,0,,13206,0.0
+2026-KY-state_house-29,state_house,KY,29,0,KY-H-29,KY House District 29,contested,2,Cassie Blausey,Chris Lewis,Cassie Blausey,D,Cassie Blausey,D,,1,0,,0,,18243,0.0
+2026-KY-state_house-30,state_house,KY,30,0,KY-H-30,KY House District 30,uncontested,1,Mitra Subedi,,Mitra Subedi,D,Mitra Subedi,D,,1,0,,0,,0,
+2026-KY-state_house-31,state_house,KY,31,0,KY-H-31,KY House District 31,contested,2,Tim Hall,Susan Tyler Witten,Tim Hall,D,Tim Hall,D,,1,0,,0,,18200,0.0
+2026-KY-state_house-32,state_house,KY,32,0,KY-H-32,KY House District 32,uncontested,1,Tina Bojanowski,,Tina Bojanowski,D,Tina Bojanowski,D,,1,0,,0,,0,
+2026-KY-state_house-33,state_house,KY,33,0,KY-H-33,KY House District 33,contested,2,Jennifer Hardin,Jason Michael Nemes,Jennifer Hardin,D,Jennifer Hardin,D,,3,0,,0,,19180,0.0
+2026-KY-state_house-34,state_house,KY,34,0,KY-H-34,KY House District 34,contested,2,Sarah Stalker,Victoria Ligon,Sarah Stalker,D,Sarah Stalker,D,,1,0,,0,,21460,0.0
+2026-KY-state_house-35,state_house,KY,35,0,KY-H-35,KY House District 35,contested,2,Lisa Willner,Bret Shultz,Lisa Willner,D,Lisa Willner,D,,1,0,,0,,9565,0.0
+2026-KY-state_house-36,state_house,KY,36,0,KY-H-36,KY House District 36,contested,2,"William ""Woody"" Zorn",John F. Hodgson,John F. Hodgson,R,,,,1,0,,0,,20679,0.0
+2026-KY-state_house-37,state_house,KY,37,0,KY-H-37,KY House District 37,uncontested,1,,Emily Myers Callaway,Emily Myers Callaway,R,Emily Myers Callaway,R,,2,0,,0,,0,
+2026-KY-state_house-38,state_house,KY,38,0,KY-H-38,KY House District 38,contested,2,Rachel Roarx,Carrie Sanders McKeehan,Rachel Roarx,D,Rachel Roarx,D,,1,0,,0,,12164,0.0
+2026-KY-state_house-39,state_house,KY,39,0,KY-H-39,KY House District 39,contested,2,Ryan Stanford,Matt Lockett,Ryan Stanford,D,Ryan Stanford,D,,2,0,,0,,15476,0.0
+2026-KY-state_house-40,state_house,KY,40,0,KY-H-40,KY House District 40,uncontested,1,Nima Kulkarni,,Nima Kulkarni,D,Nima Kulkarni,D,,1,0,,0,,0,
+2026-KY-state_house-41,state_house,KY,41,0,KY-H-41,KY House District 41,uncontested,1,Mary Lou Marzian,,Mary Lou Marzian,D,Mary Lou Marzian,D,,1,0,,0,,0,
+2026-KY-state_house-42,state_house,KY,42,0,KY-H-42,KY House District 42,uncontested,1,Joshua Watkins,,Joshua Watkins,D,Joshua Watkins,D,,1,0,,0,,0,
+2026-KY-state_house-43,state_house,KY,43,0,KY-H-43,KY House District 43,uncontested,1,Robert LeVertis Bell,,Robert LeVertis Bell,D,Robert LeVertis Bell,D,,1,0,,0,,9545,0.0
+2026-KY-state_house-44,state_house,KY,44,0,KY-H-44,KY House District 44,uncontested,1,Kenya Wade,,Kenya Wade,D,Kenya Wade,D,,1,0,,0,,0,
+2026-KY-state_house-45,state_house,KY,45,0,KY-H-45,KY House District 45,contested,2,Adam Moore,Killian Timoney,Adam Moore,D,Adam Moore,D,,2,0,,0,,20640,0.0
+2026-KY-state_house-46,state_house,KY,46,0,KY-H-46,KY House District 46,contested,2,Al Gentry,Brad Woolridge,Al Gentry,D,Al Gentry,D,,1,0,,0,,15492,0.0
+2026-KY-state_house-47,state_house,KY,47,0,KY-H-47,KY House District 47,uncontested,1,,Felicia Rabourn,Felicia Rabourn,R,Felicia Rabourn,R,,4,0,,0,,0,
+2026-KY-state_house-48,state_house,KY,48,0,KY-H-48,KY House District 48,contested,2,Suhas Kulkarni,Ken Fleming,Suhas Kulkarni,D,Suhas Kulkarni,D,,2,0,,0,,22081,0.0
+2026-KY-state_house-49,state_house,KY,49,0,KY-H-49,KY House District 49,uncontested,1,,Thomas Huff,Thomas Huff,R,Thomas Huff,R,,1,0,,0,,0,
+2026-KY-state_house-50,state_house,KY,50,0,KY-H-50,KY House District 50,contested,2,J. D. Netherton,Candy Massaroni,Candy Massaroni,R,Candy Massaroni,R,,1,0,,0,,15979,0.0
+2026-KY-state_house-51,state_house,KY,51,0,KY-H-51,KY House District 51,uncontested,1,,"Michael ""Sarge"" Pollock","Michael ""Sarge"" Pollock",R,"Michael ""Sarge"" Pollock",R,,2,0,,0,,0,
+2026-KY-state_house-52,state_house,KY,52,0,KY-H-52,KY House District 52,uncontested,1,,Kevin G. Jones,Kevin G. Jones,R,Kevin G. Jones,R,,3,0,,0,,0,
+2026-KY-state_house-53,state_house,KY,53,0,KY-H-53,KY House District 53,uncontested,1,,James Allen Tipton,James Allen Tipton,R,James Allen Tipton,R,,2,0,,0,,0,
+2026-KY-state_house-54,state_house,KY,54,0,KY-H-54,KY House District 54,uncontested,1,,Daniel B. Elliott,Daniel B. Elliott,R,Daniel B. Elliott,R,,2,0,,0,,0,
+2026-KY-state_house-55,state_house,KY,55,0,KY-H-55,KY House District 55,contested,2,Katrina A. Sexton,Kim King,Kim King,R,Kim King,R,,3,0,,0,,16070,0.0
+2026-KY-state_house-56,state_house,KY,56,0,KY-H-56,KY House District 56,contested,2,David Graves,Daniel A. Fister,Daniel A. Fister,R,Daniel A. Fister,R,,3,0,,0,,19114,0.0
+2026-KY-state_house-57,state_house,KY,57,0,KY-H-57,KY House District 57,uncontested,1,Erika Hancock,,Erika Hancock,D,Erika Hancock,D,,1,0,,0,,0,
+2026-KY-state_house-58,state_house,KY,58,0,KY-H-58,KY House District 58,contested,2,Andrew Thomas Monarch,Jennifer Henson Decker,Jennifer Henson Decker,R,Jennifer Henson Decker,R,,1,0,,0,,16952,0.0
+2026-KY-state_house-59,state_house,KY,59,0,KY-H-59,KY House District 59,contested,2,Stephanie White,David W. Osborne,David W. Osborne,R,David W. Osborne,R,,1,0,,0,,18760,0.0
+2026-KY-state_house-60,state_house,KY,60,0,KY-H-60,KY House District 60,contested,2,Tracey Reid,Marianne Proctor,Marianne Proctor,R,Marianne Proctor,R,,1,0,,0,,16432,0.0
+2026-KY-state_house-61,state_house,KY,61,0,KY-H-61,KY House District 61,uncontested,1,,Savannah Maddox,Savannah Maddox,R,Savannah Maddox,R,,4,0,,0,,0,
+2026-KY-state_house-62,state_house,KY,62,0,KY-H-62,KY House District 62,contested,2,Randy Jackson Simpkins,Tony Hampton,Tony Hampton,R,Tony Hampton,R,,1,0,,0,,16146,0.0
+2026-KY-state_house-63,state_house,KY,63,0,KY-H-63,KY House District 63,uncontested,1,,Cole Cuzick,Cole Cuzick,R,Cole Cuzick,R,,2,0,,0,,0,
+2026-KY-state_house-64,state_house,KY,64,0,KY-H-64,KY House District 64,contested,2,William Nick Whalen,Kimberly Poore Moser,Kimberly Poore Moser,R,Kimberly Poore Moser,R,,1,0,,0,,14778,0.0
+2026-KY-state_house-65,state_house,KY,65,0,KY-H-65,KY House District 65,contested,2,Aaron John Currin,Stephanie A. Dietz,Aaron John Currin,D,Aaron John Currin,D,,1,0,,0,,14417,0.0
+2026-KY-state_house-66,state_house,KY,66,0,KY-H-66,KY House District 66,contested,2,Jason Ellis,T. J. Roberts,T. J. Roberts,R,T. J. Roberts,R,,1,0,,0,,15546,0.0
+2026-KY-state_house-67,state_house,KY,67,0,KY-H-67,KY House District 67,contested,2,Matthew Lehman,Terry Hatton,Matthew Lehman,D,Matthew Lehman,D,,1,0,,0,,14055,0.0
+2026-KY-state_house-68,state_house,KY,68,0,KY-H-68,KY House District 68,contested,2,Amy Amin,Mike Clines,Mike Clines,R,Mike Clines,R,,1,0,,0,,18240,0.0
+2026-KY-state_house-69,state_house,KY,69,0,KY-H-69,KY House District 69,contested,2,Wilanne Stangel,Steven Doan,Steven Doan,R,Steven Doan,R,,2,0,,0,,11625,0.0
+2026-KY-state_house-70,state_house,KY,70,0,KY-H-70,KY House District 70,contested,2,Charlotte Harris,Mike Fisher,Mike Fisher,R,Mike Fisher,R,,4,0,,0,,15794,0.0
+2026-KY-state_house-71,state_house,KY,71,0,KY-H-71,KY House District 71,uncontested,1,,Josh Bray,Josh Bray,R,Josh Bray,R,,4,0,,1014,817.258,0,
+2026-KY-state_house-72,state_house,KY,72,0,KY-H-72,KY House District 72,uncontested,1,,Matthew R. Koch,Matthew R. Koch,R,Matthew R. Koch,R,,3,0,,0,,0,
+2026-KY-state_house-73,state_house,KY,73,0,KY-H-73,KY House District 73,contested,2,Chelsea Kirk,Daniel Konstantopoulos,Daniel Konstantopoulos,R,Daniel Konstantopoulos,R,,2,0,,0,,15780,0.0
+2026-KY-state_house-74,state_house,KY,74,0,KY-H-74,KY House District 74,uncontested,1,,David F. Charles,David F. Charles,R,David F. Charles,R,,3,0,,0,,0,
+2026-KY-state_house-75,state_house,KY,75,0,KY-H-75,KY House District 75,contested,3,Lindsey Burke,Jeff Forsyth,Lindsey Burke,D,Lindsey Burke,D,,1,0,,0,,12237,0.0
+2026-KY-state_house-76,state_house,KY,76,0,KY-H-76,KY House District 76,contested,2,Anne Gay Donworth,Avram Phoenix Hicks,Anne Gay Donworth,D,Anne Gay Donworth,D,,1,0,,0,,16270,0.0
+2026-KY-state_house-77,state_house,KY,77,0,KY-H-77,KY House District 77,contested,2,George A. Brown Jr.,Jason Griffith,George A. Brown Jr.,D,George A. Brown Jr.,D,,1,0,,0,,14338,0.0
+2026-KY-state_house-78,state_house,KY,78,0,KY-H-78,KY House District 78,uncontested,1,,Mark Hart,Mark Hart,R,Mark Hart,R,,4,0,,0,,0,
+2026-KY-state_house-79,state_house,KY,79,0,KY-H-79,KY House District 79,uncontested,1,Chad R. Aull,,Chad R. Aull,D,Chad R. Aull,D,,1,0,,0,,0,
+2026-KY-state_house-80,state_house,KY,80,0,KY-H-80,KY House District 80,contested,2,Mary Russell,David Meade,David Meade,R,David Meade,R,,3,0,,0,,12806,0.0
+2026-KY-state_house-81,state_house,KY,81,0,KY-H-81,KY House District 81,contested,2,Anthony Looney,Deanna Frazier Gordon,Deanna Frazier Gordon,R,Deanna Frazier Gordon,R,,1,0,,0,,15712,0.0
+2026-KY-state_house-82,state_house,KY,82,0,KY-H-82,KY House District 82,uncontested,1,,Nick Wilson,Nick Wilson,R,Nick Wilson,R,,2,0,,1241,556.003,0,
+2026-KY-state_house-83,state_house,KY,83,0,KY-H-83,KY House District 83,uncontested,1,,Joshua Branscum,Joshua Branscum,R,Joshua Branscum,R,,3,0,,0,,0,
+2026-KY-state_house-84,state_house,KY,84,0,KY-H-84,KY House District 84,uncontested,1,,Chris Fugate,Chris Fugate,R,Chris Fugate,R,,3,0,,0,,0,
+2026-KY-state_house-85,state_house,KY,85,0,KY-H-85,KY House District 85,uncontested,1,,R. Shane Baker,R. Shane Baker,R,R. Shane Baker,R,,2,0,,3553,204.475,0,
+2026-KY-state_house-86,state_house,KY,86,0,KY-H-86,KY House District 86,uncontested,1,,Tom O'Dell Smith,Tom O'Dell Smith,R,Tom O'Dell Smith,R,,2,0,,2311,239.507,0,
+2026-KY-state_house-87,state_house,KY,87,0,KY-H-87,KY House District 87,uncontested,1,,Adam Bowling,Adam Bowling,R,Adam Bowling,R,,2,0,,0,,0,
+2026-KY-state_house-88,state_house,KY,88,0,KY-H-88,KY House District 88,contested,2,,Vanessa Grossl,Vanessa Grossl,R,Vanessa Grossl,R,,2,0,,0,,14659,0.0
+2026-KY-state_house-89,state_house,KY,89,0,KY-H-89,KY House District 89,uncontested,1,,Timmy Truett,Timmy Truett,R,Timmy Truett,R,,5,0,,1435,648.362,0,
+2026-KY-state_house-90,state_house,KY,90,0,KY-H-90,KY House District 90,uncontested,1,,Derek Lewis,Derek Lewis,R,Derek Lewis,R,,3,0,,3631,162.021,0,
+2026-KY-state_house-91,state_house,KY,91,0,KY-H-91,KY House District 91,contested,2,David Johnson,Darrell Billings,Darrell Billings,R,Darrell Billings,R,,3,0,,0,,13884,0.0
+2026-KY-state_house-92,state_house,KY,92,0,KY-H-92,KY House District 92,uncontested,1,,John Blanton,John Blanton,R,John Blanton,R,,3,0,,0,,0,
+2026-KY-state_house-93,state_house,KY,93,0,KY-H-93,KY House District 93,contested,2,Adrielle Camuel,Hannah Beth Rivera,Adrielle Camuel,D,Adrielle Camuel,D,,1,0,,0,,14839,0.0
+2026-KY-state_house-94,state_house,KY,94,0,KY-H-94,KY House District 94,uncontested,1,,Mitchum Addison Whitaker,Mitchum Addison Whitaker,R,Mitchum Addison Whitaker,R,,3,0,,0,,0,
+2026-KY-state_house-95,state_house,KY,95,0,KY-H-95,KY House District 95,contested,2,Johnny Ray Turner,Tanner Hesterberg,Tanner Hesterberg,R,Tanner Hesterberg,R,,2,0,,0,,14050,0.0
+2026-KY-state_house-96,state_house,KY,96,0,KY-H-96,KY House District 96,contested,2,Pamela Lewis,Patrick Flannery,Patrick Flannery,R,Patrick Flannery,R,,3,0,,0,,11914,0.0
+2026-KY-state_house-97,state_house,KY,97,0,KY-H-97,KY House District 97,contested,2,Rebekah D. Skaggs,Bobby W. McCool,Bobby W. McCool,R,Bobby W. McCool,R,,3,0,,0,,10585,0.0
+2026-KY-state_house-98,state_house,KY,98,0,KY-H-98,KY House District 98,uncontested,1,,Aaron Thompson,Aaron Thompson,R,Aaron Thompson,R,,2,0,,0,,0,
+2026-KY-state_house-99,state_house,KY,99,0,KY-H-99,KY House District 99,contested,2,Iva Markicevic Daley,Richard Lee White,Richard Lee White,R,Richard Lee White,R,,3,0,,0,,12234,0.0
+2026-KY-state_house-100,state_house,KY,100,0,KY-H-100,KY House District 100,uncontested,1,,Scott Sharp,Scott Sharp,R,Scott Sharp,R,,2,0,,0,,0,
 2026-LA-state_house-92-special,state_house,LA,92,1,LA-H-92-SP,LA House District 92 (special),contested,3,Gregory Carroll,Michael Sigur,Gregory Carroll,D,Gregory Carroll,D,,0,0,,,,,
 2026-MA-state_house-1st_Barnstable,state_house,MA,1stbarnstable,0,MA-H-1stbarnstable,MA House 1st Barnstable,contested,2,Christopher Lambton,,Christopher Lambton,D,,,,1,14,1.0,,,22209,0.0
 2026-MA-state_house-1st_Berkshire,state_house,MA,1stberkshire,0,MA-H-1stberkshire,MA House 1st Berkshire,same_party,2,"John P. Barrett, III",,"John P. Barrett, III",D,,,,1,23,1.0,,,0,
@@ -2872,8 +2872,8 @@ standard_race_id,office,state,seat,special,race_id,label,contest,candidates_n,de
 2026-MO-state_house-161,state_house,MO,161,0,MO-H-161,MO House District 161,contested,3,Aaron Joseph Metzger,Louise Secker,Louise Secker,R,Louise Secker,R,94.4,0,0,,,,8536,0.0
 2026-MO-state_house-162,state_house,MO,162,0,MO-H-162,MO House District 162,uncontested,1,,Roger Koch,Roger Koch,R,Roger Koch,R,0,0,0,,,,0,
 2026-MO-state_house-163,state_house,MO,163,0,MO-H-163,MO House District 163,contested,2,Brenna Barksdale,Cathy Jo Loy,Cathy Jo Loy,R,Cathy Jo Loy,R,95.5,0,0,,,,10036,0.0
-2026-MS-state_house-70-special,state_house,MS,70,1,MS-H-70-SP,MS House District 70 (special),same_party,2,Marcus A. Cheatham,,Marcus A. Cheatham,D,Marcus A. Cheatham,D,,1,0,,2244,0.0,7682,-70.789
-2026-MS-state_house-77-special,state_house,MS,77,1,MS-H-77-SP,MS House District 77 (special),contested,2,,Melissa C Sullivan,Melissa C Sullivan,R,Melissa C Sullivan,R,,2,0,,3276,0.0,8372,-60.87
+2026-MS-state_house-70-special,state_house,MS,70,1,MS-H-70-SP,MS House District 70 (special),contested,3,Marcus A. Cheatham,,Marcus A. Cheatham,D,Marcus A. Cheatham,D,,1,0,,7682,0.0,7682,0.0
+2026-MS-state_house-77-special,state_house,MS,77,1,MS-H-77-SP,MS House District 77 (special),contested,4,,Melissa C Sullivan,Melissa C Sullivan,R,Melissa C Sullivan,R,,0,0,,8372,0.0,8372,0.0
 2026-MT-state_house-1,state_house,MT,1,0,MT-H-1,MT House District 1,contested,2,Dakota V Adams,Michelle Bianco,Michelle Bianco,R,,,,1,0,,,,5971,0.0
 2026-MT-state_house-2,state_house,MT,2,0,MT-H-2,MT House District 2,contested,2,Jane Maahs,Tom Millett,Tom Millett,R,,,,2,0,,,,5028,0.0
 2026-MT-state_house-3,state_house,MT,3,0,MT-H-3,MT House District 3,contested,2,Debo Powers,Derek Peachey,Debo Powers,D,,,,1,0,,,,6280,0.0
@@ -3587,9 +3587,9 @@ standard_race_id,office,state,seat,special,race_id,label,contest,candidates_n,de
 2026-NY-state_house-149,state_house,NY,149,0,NY-H-149,NY House District 149,contested,2,Adam L. Bojak,Frank M. Bogulski,Adam L. Bojak,D,Adam L. Bojak,D,,1,0,,,,,
 2026-NY-state_house-150,state_house,NY,150,0,NY-H-150,NY House District 150,contested,2,Thomas A. Carle,Andrew M. Molitor,Andrew M. Molitor,R,Andrew M. Molitor,R,,2,0,,,,,
 2026-OH-state_house-1,state_house,OH,1,0,OH-H-1,OH House District 1,contested,2,Dontavius Jarrells,Joel A. Greff,Dontavius Jarrells,D,Dontavius Jarrells,D,,0,0,,,,,
-2026-OH-state_house-2,state_house,OH,2,0,OH-H-2,OH House District 2,uncontested,1,Charity Martin King,,Charity Martin King,D,Charity Martin King,D,99.9,1,0,,,,0,
+2026-OH-state_house-2,state_house,OH,2,0,OH-H-2,OH House District 2,uncontested,1,Charity Martin King,,Charity Martin King,D,Charity Martin King,D,,1,0,,32015,0.0,0,
 2026-OH-state_house-3,state_house,OH,3,0,OH-H-3,OH House District 3,contested,2,Ismail Mohamed,Bernadine Kennedy Kent,Ismail Mohamed,D,Ismail Mohamed,D,,0,0,,,,,
-2026-OH-state_house-4,state_house,OH,4,0,OH-H-4,OH House District 4,uncontested,1,Beryl Brown Piccolantonio,,Beryl Brown Piccolantonio,D,Beryl Brown Piccolantonio,D,99.9,1,0,,,,0,
+2026-OH-state_house-4,state_house,OH,4,0,OH-H-4,OH House District 4,uncontested,1,Beryl Brown Piccolantonio,,Beryl Brown Piccolantonio,D,Beryl Brown Piccolantonio,D,,1,0,,43696,0.0,0,
 2026-OH-state_house-5,state_house,OH,5,0,OH-H-5,OH House District 5,contested,2,Meredith R Lawson Rowe,Richard Cole,Meredith R Lawson Rowe,D,Meredith R Lawson Rowe,D,,0,0,,,,,
 2026-OH-state_house-6,state_house,OH,6,0,OH-H-6,OH House District 6,contested,2,Christine Cockley,Matthew Jackson,Christine Cockley,D,Christine Cockley,D,,0,0,,,,,
 2026-OH-state_house-7,state_house,OH,7,0,OH-H-7,OH House District 7,contested,3,Ukeme Awakessien Jeter,William Mercier,Ukeme Awakessien Jeter,D,Ukeme Awakessien Jeter,D,,0,0,,,,,
@@ -3605,12 +3605,12 @@ standard_race_id,office,state,seat,special,race_id,label,contest,candidates_n,de
 2026-OH-state_house-17,state_house,OH,17,0,OH-H-17,OH House District 17,contested,2,Megan Coy,Mike Dovilla,Megan Coy,D,Megan Coy,D,,0,0,,,,,
 2026-OH-state_house-18,state_house,OH,18,0,OH-H-18,OH House District 18,contested,2,Davida Russell,Maureen Lynn,Davida Russell,D,Davida Russell,D,,0,0,,,,,
 2026-OH-state_house-19,state_house,OH,19,0,OH-H-19,OH House District 19,contested,2,Nicole Sigurdson,Ed Hargate,Nicole Sigurdson,D,Nicole Sigurdson,D,,0,0,,,,,
-2026-OH-state_house-20,state_house,OH,20,0,OH-H-20,OH House District 20,uncontested,1,Eugene Miller,,Eugene Miller,D,Eugene Miller,D,99.9,1,0,,,,0,
+2026-OH-state_house-20,state_house,OH,20,0,OH-H-20,OH House District 20,uncontested,1,Eugene Miller,,Eugene Miller,D,Eugene Miller,D,,1,0,,24376,0.0,0,
 2026-OH-state_house-21,state_house,OH,21,0,OH-H-21,OH House District 21,contested,2,Eric Synenberg,Tina Barhams,Eric Synenberg,D,Eric Synenberg,D,,0,0,,,,,
-2026-OH-state_house-22,state_house,OH,22,0,OH-H-22,OH House District 22,uncontested,1,Darnell T. Brewer,,Darnell T. Brewer,D,Darnell T. Brewer,D,99.9,1,0,,,,0,
+2026-OH-state_house-22,state_house,OH,22,0,OH-H-22,OH House District 22,uncontested,1,Darnell T. Brewer,,Darnell T. Brewer,D,Darnell T. Brewer,D,,1,0,,32136,0.0,0,
 2026-OH-state_house-23,state_house,OH,23,0,OH-H-23,OH House District 23,contested,2,Daniel P. Troy,Julie A. Belich,Daniel P. Troy,D,Daniel P. Troy,D,,0,0,,,,,
-2026-OH-state_house-24,state_house,OH,24,0,OH-H-24,OH House District 24,uncontested,1,Dani Isaacsohn,,Dani Isaacsohn,D,Dani Isaacsohn,D,99.9,1,0,,,,0,
-2026-OH-state_house-25,state_house,OH,25,0,OH-H-25,OH House District 25,uncontested,1,Cecil Thomas,,Cecil Thomas,D,Cecil Thomas,D,99.9,1,0,,,,0,
+2026-OH-state_house-24,state_house,OH,24,0,OH-H-24,OH House District 24,uncontested,1,Dani Isaacsohn,,Dani Isaacsohn,D,Dani Isaacsohn,D,,1,0,,26722,0.0,0,
+2026-OH-state_house-25,state_house,OH,25,0,OH-H-25,OH House District 25,uncontested,1,Cecil Thomas,,Cecil Thomas,D,Cecil Thomas,D,,1,0,,32046,0.0,0,
 2026-OH-state_house-26,state_house,OH,26,0,OH-H-26,OH House District 26,contested,2,Ashley Bryant Bailey,Tom Brinkman,Ashley Bryant Bailey,D,Ashley Bryant Bailey,D,,0,0,,,,,
 2026-OH-state_house-27,state_house,OH,27,0,OH-H-27,OH House District 27,contested,2,Rachel Baker,Nancy Reed Aichholz,Rachel Baker,D,Rachel Baker,D,,0,0,,,,,
 2026-OH-state_house-28,state_house,OH,28,0,OH-H-28,OH House District 28,contested,2,Karen Brownlee,Jill Cole,Karen Brownlee,D,Karen Brownlee,D,,0,0,,,,,
@@ -3623,7 +3623,7 @@ standard_race_id,office,state,seat,special,race_id,label,contest,candidates_n,de
 2026-OH-state_house-35,state_house,OH,35,0,OH-H-35,OH House District 35,contested,2,Samantha Salamon,Vik Sandhu,Samantha Salamon,D,Samantha Salamon,D,,0,0,,,,,
 2026-OH-state_house-36,state_house,OH,36,0,OH-H-36,OH House District 36,contested,3,Rose Lounsbury,Andrea White,Rose Lounsbury,D,Rose Lounsbury,D,,0,0,,,,,
 2026-OH-state_house-37,state_house,OH,37,0,OH-H-37,OH House District 37,contested,2,Tom Herner,Tom Young,Tom Herner,D,,,,0,0,,,,,
-2026-OH-state_house-38,state_house,OH,38,0,OH-H-38,OH House District 38,uncontested,1,Desiree Tims,,Desiree Tims,D,Desiree Tims,D,99.9,1,0,,,,0,
+2026-OH-state_house-38,state_house,OH,38,0,OH-H-38,OH House District 38,uncontested,1,Desiree Tims,,Desiree Tims,D,Desiree Tims,D,,1,0,,31783,0.0,0,
 2026-OH-state_house-39,state_house,OH,39,0,OH-H-39,OH House District 39,contested,2,Daquan Neal,Mark Campbell,Daquan Neal,D,Daquan Neal,D,,0,0,,,,,
 2026-OH-state_house-40,state_house,OH,40,0,OH-H-40,OH House District 40,contested,3,Timothy B. Hornbacker,Rodney Creech,Rodney Creech,R,Rodney Creech,R,,0,0,,,,,
 2026-OH-state_house-41,state_house,OH,41,0,OH-H-41,OH House District 41,contested,2,Erika White,Ian Chamberlin,Erika White,D,Erika White,D,,0,0,,,,,
@@ -3649,7 +3649,7 @@ standard_race_id,office,state,seat,special,race_id,label,contest,candidates_n,de
 2026-OH-state_house-61,state_house,OH,61,0,OH-H-61,OH House District 61,contested,2,Vince McGrail,Shawn Stevens,Shawn Stevens,R,Shawn Stevens,R,,0,0,,,,,
 2026-OH-state_house-62,state_house,OH,62,0,OH-H-62,OH House District 62,contested,3,Ian Schwartz,Jean Schmidt,Jean Schmidt,R,Jean Schmidt,R,,0,0,,,,,
 2026-OH-state_house-63,state_house,OH,63,0,OH-H-63,OH House District 63,contested,2,Debbie Davidson,Adam C. Bird,Adam C. Bird,R,Adam C. Bird,R,,0,0,,,,,
-2026-OH-state_house-64,state_house,OH,64,0,OH-H-64,OH House District 64,uncontested,1,,Nick Santucci,Nick Santucci,R,Nick Santucci,R,99.9,1,0,,,,0,
+2026-OH-state_house-64,state_house,OH,64,0,OH-H-64,OH House District 64,uncontested,1,,Nick Santucci,Nick Santucci,R,Nick Santucci,R,,1,0,,27108,0.0,0,
 2026-OH-state_house-65,state_house,OH,65,0,OH-H-65,OH House District 65,contested,2,John Barbo,David Thomas,David Thomas,R,David Thomas,R,,0,0,,,,,
 2026-OH-state_house-66,state_house,OH,66,0,OH-H-66,OH House District 66,contested,3,Chris Nardo,Sean M. Hutson,Sean M. Hutson,R,Sean M. Hutson,R,,0,0,,,,,
 2026-OH-state_house-67,state_house,OH,67,0,OH-H-67,OH House District 67,contested,2,Heather L. Sample,Melanie Miller,Melanie Miller,R,Melanie Miller,R,,0,0,,,,,
@@ -5412,49 +5412,49 @@ standard_race_id,office,state,seat,special,race_id,label,contest,candidates_n,de
 2026-ID-state_senate-33,state_senate,ID,33,0,ID-S-33,ID Senate District 33,contested,2,Jan Brown,Dave Lent,Dave Lent,R,Dave Lent,R,,1,20,1.0,15181,0.0,15181,0.0
 2026-ID-state_senate-34,state_senate,ID,34,0,ID-S-34,ID Senate District 34,contested,2,Ethan Sanford,Doug Ricks,Doug Ricks,R,Doug Ricks,R,,1,21,1.0,11248,0.0,11248,0.0
 2026-ID-state_senate-35,state_senate,ID,35,0,ID-S-35,ID Senate District 35,contested,2,Marty Rotz Kilhefner,Mark Harris,Mark Harris,R,Mark Harris,R,,5,47,1.0,21489,0.0,21489,0.0
-2026-IL-state_senate-2,state_senate,IL,2,0,IL-S-2,IL Senate District 2,uncontested,1,Omar Aquino,,Omar Aquino,D,Omar Aquino,D,0,0,0,,,,0,
-2026-IL-state_senate-3,state_senate,IL,3,0,IL-S-3,IL Senate District 3,uncontested,1,Mattie Hunter,,Mattie Hunter,D,Mattie Hunter,D,0,0,0,,,,0,
-2026-IL-state_senate-5,state_senate,IL,5,0,IL-S-5,IL Senate District 5,uncontested,1,Lakesia Collins,,Lakesia Collins,D,Lakesia Collins,D,0,0,0,,,,0,
-2026-IL-state_senate-6,state_senate,IL,6,0,IL-S-6,IL Senate District 6,uncontested,1,Sara Feigenholtz,,Sara Feigenholtz,D,Sara Feigenholtz,D,0,0,0,,,,0,
-2026-IL-state_senate-8,state_senate,IL,8,0,IL-S-8,IL Senate District 8,contested,2,Ram Villivalam,Vince Romano,Ram Villivalam,D,Ram Villivalam,D,99.9,0,0,,,,60799,0.0
-2026-IL-state_senate-9,state_senate,IL,9,0,IL-S-9,IL Senate District 9,contested,2,Patrick Hanley,Tom Lally,Patrick Hanley,D,Patrick Hanley,D,99.9,0,0,,,,83119,0.0
-2026-IL-state_senate-11,state_senate,IL,11,0,IL-S-11,IL Senate District 11,uncontested,1,Mike Porfirio,,Mike Porfirio,D,Mike Porfirio,D,0,0,0,,,,0,
-2026-IL-state_senate-12,state_senate,IL,12,0,IL-S-12,IL Senate District 12,uncontested,1,Celina Villanueva,,Celina Villanueva,D,Celina Villanueva,D,0,0,0,,,,0,
-2026-IL-state_senate-14,state_senate,IL,14,0,IL-S-14,IL Senate District 14,contested,2,Emil Jones III,Brian Skala,Emil Jones III,D,Emil Jones III,D,99.9,0,0,,,,65413,0.0
-2026-IL-state_senate-15,state_senate,IL,15,0,IL-S-15,IL Senate District 15,uncontested,1,Napoleon B. Harris III,,Napoleon B. Harris III,D,Napoleon B. Harris III,D,50,1,0,,,,0,
-2026-IL-state_senate-17,state_senate,IL,17,0,IL-S-17,IL Senate District 17,contested,2,Elgie R. Sims Jr.,Frederick L. Walls,Elgie R. Sims Jr.,D,Elgie R. Sims Jr.,D,99.9,1,0,,,,65548,0.0
-2026-IL-state_senate-18,state_senate,IL,18,0,IL-S-18,IL Senate District 18,contested,2,Frances Ann Hurley,Christine McGovern,Frances Ann Hurley,D,Frances Ann Hurley,D,99.9,0,0,,,,74811,0.0
-2026-IL-state_senate-20,state_senate,IL,20,0,IL-S-20,IL Senate District 20,uncontested,1,Graciela Guzman,,Graciela Guzman,D,Graciela Guzman,D,0,0,0,,,,0,
-2026-IL-state_senate-21,state_senate,IL,21,0,IL-S-21,IL Senate District 21,contested,2,Laura Ellman,Julie Berkowicz,Laura Ellman,D,Laura Ellman,D,99.9,0,0,,,,85823,0.0
-2026-IL-state_senate-23,state_senate,IL,23,0,IL-S-23,IL Senate District 23,contested,2,"Suzanne ""Suzy"" Glowiak Hilton",Linda Z. Polacek,"Suzanne ""Suzy"" Glowiak Hilton",D,"Suzanne ""Suzy"" Glowiak Hilton",D,99.9,0,0,,,,73173,0.0
-2026-IL-state_senate-24,state_senate,IL,24,0,IL-S-24,IL Senate District 24,contested,2,"Benjamin ""Ben"" McAdams",Seth Lewis,"Benjamin ""Ben"" McAdams",D,"Benjamin ""Ben"" McAdams",D,99.9,0,0,,,,82947,0.0
-2026-IL-state_senate-26,state_senate,IL,26,0,IL-S-26,IL Senate District 26,contested,2,Nabeela Syed,Darby Hills,Nabeela Syed,D,Nabeela Syed,D,99.9,0,0,,,,90105,0.0
-2026-IL-state_senate-27,state_senate,IL,27,0,IL-S-27,IL Senate District 27,contested,2,Carina Santa Maria,David Mathis,Carina Santa Maria,D,Carina Santa Maria,D,99.9,0,0,,,,70072,0.0
-2026-IL-state_senate-29,state_senate,IL,29,0,IL-S-29,IL Senate District 29,contested,2,Julie A. Morrison,Kate McGrath,Julie A. Morrison,D,Julie A. Morrison,D,99.9,0,0,,,,77356,0.0
-2026-IL-state_senate-30,state_senate,IL,30,0,IL-S-30,IL Senate District 30,uncontested,1,Adriane L. Johnson,,Adriane L. Johnson,D,Adriane L. Johnson,D,0,0,0,,,,0,
-2026-IL-state_senate-32,state_senate,IL,32,0,IL-S-32,IL Senate District 32,contested,2,Karen Battaglia,Craig Wilcox,Karen Battaglia,D,Karen Battaglia,D,99.9,0,0,,,,81196,0.0
-2026-IL-state_senate-33,state_senate,IL,33,0,IL-S-33,IL Senate District 33,contested,2,Michele Clark,Danielle Penman,Michele Clark,D,Michele Clark,D,99.9,0,0,,,,84024,0.0
-2026-IL-state_senate-35,state_senate,IL,35,0,IL-S-35,IL Senate District 35,contested,2,Sarah B. Mertens,Dave Syverson,Dave Syverson,R,Dave Syverson,R,99.9,1,0,,,,86893,0.0
-2026-IL-state_senate-36,state_senate,IL,36,0,IL-S-36,IL Senate District 36,contested,2,Michael W. Halpin,Brad Beekman,Michael W. Halpin,D,Michael W. Halpin,D,91.9,1,0,,,,70216,-0.011
-2026-IL-state_senate-38,state_senate,IL,38,0,IL-S-38,IL Senate District 38,contested,2,Ernie R. Marcelain,Sue Rezin,Sue Rezin,R,Sue Rezin,R,99.7,1,0,,,,77534,0.0
-2026-IL-state_senate-39,state_senate,IL,39,0,IL-S-39,IL Senate District 39,uncontested,1,Don Harmon,,Don Harmon,D,Don Harmon,D,0,0,0,,,,0,
-2026-IL-state_senate-41,state_senate,IL,41,0,IL-S-41,IL Senate District 41,uncontested,1,,John Curran,John Curran,R,John Curran,R,0,0,0,,,,0,
-2026-IL-state_senate-42,state_senate,IL,42,0,IL-S-42,IL Senate District 42,contested,2,Jared Ploger,"Edgardo ""Eddie"" Perez",Jared Ploger,D,Jared Ploger,D,99.9,0,0,,,,72883,0.0
-2026-IL-state_senate-44,state_senate,IL,44,0,IL-S-44,IL Senate District 44,uncontested,1,,Sally J. Turner,Sally J. Turner,R,Sally J. Turner,R,87.5,7,0,,,,0,
-2026-IL-state_senate-45,state_senate,IL,45,0,IL-S-45,IL Senate District 45,contested,2,"Joseph H. ""Joe"" Berning",Andrew S. Chesney,Andrew S. Chesney,R,Andrew S. Chesney,R,99.9,4,0,,,,84289,0.0
-2026-IL-state_senate-47,state_senate,IL,47,0,IL-S-47,IL Senate District 47,uncontested,1,,Neil Anderson,Neil Anderson,R,Neil Anderson,R,75,3,0,,,,0,
-2026-IL-state_senate-48,state_senate,IL,48,0,IL-S-48,IL Senate District 48,contested,2,Doris Turner,Frank Lesko,Doris Turner,D,Doris Turner,D,99.9,2,0,,,,76516,0.0
-2026-IL-state_senate-50,state_senate,IL,50,0,IL-S-50,IL Senate District 50,uncontested,1,,Jil Tracy,Jil Tracy,R,Jil Tracy,R,50,1,0,,,,0,
-2026-IL-state_senate-51,state_senate,IL,51,0,IL-S-51,IL Senate District 51,uncontested,1,,Chapin Rose,Chapin Rose,R,Chapin Rose,R,88.9,8,0,,,,0,
-2026-IL-state_senate-53,state_senate,IL,53,0,IL-S-53,IL Senate District 53,uncontested,1,,Chris Balkema,Chris Balkema,R,Chris Balkema,R,85.7,6,0,,,,0,
-2026-IL-state_senate-54,state_senate,IL,54,0,IL-S-54,IL Senate District 54,uncontested,1,,Steve McClure,Steve McClure,R,Steve McClure,R,85.7,6,0,,,,0,
-2026-IL-state_senate-56,state_senate,IL,56,0,IL-S-56,IL Senate District 56,contested,2,Marsia Geldert-Murphey,Erica Harriss,Marsia Geldert-Murphey,D,Marsia Geldert-Murphey,D,99.9,0,0,,,,75690,0.0
-2026-IL-state_senate-57,state_senate,IL,57,0,IL-S-57,IL Senate District 57,contested,2,Christopher Belt,Daniel Rhyne,Christopher Belt,D,Christopher Belt,D,86.7,0,0,,,,74739,0.0
-2026-IL-state_senate-59,state_senate,IL,59,0,IL-S-59,IL Senate District 59,contested,2,"Tamiko ""T.C."" Mueller",Paul Jacobs,Paul Jacobs,R,Paul Jacobs,R,98.6,1,0,,,,74259,0.0
+2026-IL-state_senate-2,state_senate,IL,2,0,IL-S-2,IL Senate District 2,uncontested,1,Omar Aquino,,Omar Aquino,D,Omar Aquino,D,,1,0,,0,,0,
+2026-IL-state_senate-3,state_senate,IL,3,0,IL-S-3,IL Senate District 3,uncontested,1,Mattie Hunter,,Mattie Hunter,D,Mattie Hunter,D,,1,0,,0,,0,
+2026-IL-state_senate-5,state_senate,IL,5,0,IL-S-5,IL Senate District 5,uncontested,1,Lakesia Collins,,Lakesia Collins,D,Lakesia Collins,D,,1,0,,0,,0,
+2026-IL-state_senate-6,state_senate,IL,6,0,IL-S-6,IL Senate District 6,uncontested,1,Sara Feigenholtz,,Sara Feigenholtz,D,Sara Feigenholtz,D,,1,0,,0,,0,
+2026-IL-state_senate-8,state_senate,IL,8,0,IL-S-8,IL Senate District 8,contested,2,Ram Villivalam,Vince Romano,Ram Villivalam,D,Ram Villivalam,D,,1,0,,60799,0.02,60799,0.02
+2026-IL-state_senate-9,state_senate,IL,9,0,IL-S-9,IL Senate District 9,contested,2,Patrick Hanley,Tom Lally,Patrick Hanley,D,Patrick Hanley,D,,1,0,,83119,0.0,83119,0.0
+2026-IL-state_senate-11,state_senate,IL,11,0,IL-S-11,IL Senate District 11,uncontested,1,Mike Porfirio,,Mike Porfirio,D,Mike Porfirio,D,,1,0,,0,,0,
+2026-IL-state_senate-12,state_senate,IL,12,0,IL-S-12,IL Senate District 12,uncontested,1,Celina Villanueva,,Celina Villanueva,D,Celina Villanueva,D,,1,0,,0,,0,
+2026-IL-state_senate-14,state_senate,IL,14,0,IL-S-14,IL Senate District 14,contested,2,Emil Jones III,Brian Skala,Emil Jones III,D,Emil Jones III,D,,2,0,,65413,0.058,65413,0.058
+2026-IL-state_senate-15,state_senate,IL,15,0,IL-S-15,IL Senate District 15,uncontested,1,Napoleon B. Harris III,,Napoleon B. Harris III,D,Napoleon B. Harris III,D,,3,0,,3445,1572.917,0,
+2026-IL-state_senate-17,state_senate,IL,17,0,IL-S-17,IL Senate District 17,contested,2,Elgie R. Sims Jr.,Frederick L. Walls,Elgie R. Sims Jr.,D,Elgie R. Sims Jr.,D,,3,0,,65548,0.131,65548,0.131
+2026-IL-state_senate-18,state_senate,IL,18,0,IL-S-18,IL Senate District 18,contested,2,Frances Ann Hurley,Christine McGovern,Frances Ann Hurley,D,Frances Ann Hurley,D,,1,0,,74811,0.0,74811,0.0
+2026-IL-state_senate-20,state_senate,IL,20,0,IL-S-20,IL Senate District 20,uncontested,1,Graciela Guzman,,Graciela Guzman,D,Graciela Guzman,D,,1,0,,0,,0,
+2026-IL-state_senate-21,state_senate,IL,21,0,IL-S-21,IL Senate District 21,contested,2,Laura Ellman,Julie Berkowicz,Laura Ellman,D,Laura Ellman,D,,2,0,,85823,0.0,85823,0.0
+2026-IL-state_senate-23,state_senate,IL,23,0,IL-S-23,IL Senate District 23,contested,2,"Suzanne ""Suzy"" Glowiak Hilton",Linda Z. Polacek,"Suzanne ""Suzy"" Glowiak Hilton",D,"Suzanne ""Suzy"" Glowiak Hilton",D,,2,0,,73173,0.0,73173,0.0
+2026-IL-state_senate-24,state_senate,IL,24,0,IL-S-24,IL Senate District 24,contested,2,"Benjamin ""Ben"" McAdams",Seth Lewis,"Benjamin ""Ben"" McAdams",D,"Benjamin ""Ben"" McAdams",D,,2,0,,82947,0.0,82947,0.0
+2026-IL-state_senate-26,state_senate,IL,26,0,IL-S-26,IL Senate District 26,contested,2,Nabeela Syed,Darby Hills,Nabeela Syed,D,Nabeela Syed,D,,4,0,,90105,0.0,90105,0.0
+2026-IL-state_senate-27,state_senate,IL,27,0,IL-S-27,IL Senate District 27,contested,2,Carina Santa Maria,David Mathis,Carina Santa Maria,D,Carina Santa Maria,D,,1,0,,70072,0.0,70072,0.0
+2026-IL-state_senate-29,state_senate,IL,29,0,IL-S-29,IL Senate District 29,contested,2,Julie A. Morrison,Kate McGrath,Julie A. Morrison,D,Julie A. Morrison,D,,2,0,,77356,0.0,77356,0.0
+2026-IL-state_senate-30,state_senate,IL,30,0,IL-S-30,IL Senate District 30,uncontested,1,Adriane L. Johnson,,Adriane L. Johnson,D,Adriane L. Johnson,D,,2,0,,0,,0,
+2026-IL-state_senate-32,state_senate,IL,32,0,IL-S-32,IL Senate District 32,contested,2,Karen Battaglia,Craig Wilcox,Karen Battaglia,D,Karen Battaglia,D,,2,0,,81196,0.0,81196,0.0
+2026-IL-state_senate-33,state_senate,IL,33,0,IL-S-33,IL Senate District 33,contested,2,Michele Clark,Danielle Penman,Michele Clark,D,Michele Clark,D,,3,0,,84024,0.0,84024,0.0
+2026-IL-state_senate-35,state_senate,IL,35,0,IL-S-35,IL Senate District 35,contested,2,Sarah B. Mertens,Dave Syverson,Dave Syverson,R,Dave Syverson,R,,5,0,,86893,-0.016,86893,-0.016
+2026-IL-state_senate-36,state_senate,IL,36,0,IL-S-36,IL Senate District 36,contested,2,Michael W. Halpin,Brad Beekman,Michael W. Halpin,D,Michael W. Halpin,D,,6,0,,70208,0.366,70216,0.355
+2026-IL-state_senate-38,state_senate,IL,38,0,IL-S-38,IL Senate District 38,contested,2,Ernie R. Marcelain,Sue Rezin,Sue Rezin,R,Sue Rezin,R,,6,0,,77534,0.793,77534,0.793
+2026-IL-state_senate-39,state_senate,IL,39,0,IL-S-39,IL Senate District 39,uncontested,1,Don Harmon,,Don Harmon,D,Don Harmon,D,,2,0,,0,,0,
+2026-IL-state_senate-41,state_senate,IL,41,0,IL-S-41,IL Senate District 41,uncontested,1,,John Curran,John Curran,R,John Curran,R,,3,0,,0,,0,
+2026-IL-state_senate-42,state_senate,IL,42,0,IL-S-42,IL Senate District 42,contested,2,Jared Ploger,"Edgardo ""Eddie"" Perez",Jared Ploger,D,Jared Ploger,D,,4,0,,72883,0.0,72883,0.0
+2026-IL-state_senate-44,state_senate,IL,44,0,IL-S-44,IL Senate District 44,uncontested,1,,Sally J. Turner,Sally J. Turner,R,Sally J. Turner,R,,10,0,,48601,42.092,0,
+2026-IL-state_senate-45,state_senate,IL,45,0,IL-S-45,IL Senate District 45,contested,2,"Joseph H. ""Joe"" Berning",Andrew S. Chesney,Andrew S. Chesney,R,Andrew S. Chesney,R,,7,0,,84289,-0.23,84289,-0.23
+2026-IL-state_senate-47,state_senate,IL,47,0,IL-S-47,IL Senate District 47,uncontested,1,,Neil Anderson,Neil Anderson,R,Neil Anderson,R,,15,0,,16600,280.151,0,
+2026-IL-state_senate-48,state_senate,IL,48,0,IL-S-48,IL Senate District 48,contested,2,Doris Turner,Frank Lesko,Doris Turner,D,Doris Turner,D,,3,0,,76516,0.0,76516,0.0
+2026-IL-state_senate-50,state_senate,IL,50,0,IL-S-50,IL Senate District 50,uncontested,1,,Jil Tracy,Jil Tracy,R,Jil Tracy,R,,12,0,,4652,1390.907,0,
+2026-IL-state_senate-51,state_senate,IL,51,0,IL-S-51,IL Senate District 51,uncontested,1,,Chapin Rose,Chapin Rose,R,Chapin Rose,R,,13,0,,42359,61.659,0,
+2026-IL-state_senate-53,state_senate,IL,53,0,IL-S-53,IL Senate District 53,uncontested,1,,Chris Balkema,Chris Balkema,R,Chris Balkema,R,,13,0,,26202,149.775,0,
+2026-IL-state_senate-54,state_senate,IL,54,0,IL-S-54,IL Senate District 54,uncontested,1,,Steve McClure,Steve McClure,R,Steve McClure,R,,10,0,,40980,74.39,0,
+2026-IL-state_senate-56,state_senate,IL,56,0,IL-S-56,IL Senate District 56,contested,2,Marsia Geldert-Murphey,Erica Harriss,Marsia Geldert-Murphey,D,Marsia Geldert-Murphey,D,,2,0,,75690,0.367,75690,0.367
+2026-IL-state_senate-57,state_senate,IL,57,0,IL-S-57,IL Senate District 57,contested,2,Christopher Belt,Daniel Rhyne,Christopher Belt,D,Christopher Belt,D,,2,0,,74739,0.013,74739,0.013
+2026-IL-state_senate-59,state_senate,IL,59,0,IL-S-59,IL Senate District 59,contested,2,"Tamiko ""T.C."" Mueller",Paul Jacobs,Paul Jacobs,R,Paul Jacobs,R,,14,0,,74259,0.976,74259,0.976
 2026-IN-state_senate-1,state_senate,IN,1,0,IN-S-1,IN Senate District 1,contested,2,Scott Houldieson,Trevor G. De Vries,Scott Houldieson,D,Scott Houldieson,D,99.9,1,0,,,,46467,0.0
 2026-IN-state_senate-4,state_senate,IN,4,0,IN-S-4,IN Senate District 4,contested,2,Rodney Pol,Nate Uldricks,Rodney Pol,D,Rodney Pol,D,99.9,2,0,,,,39665,0.0
 2026-IN-state_senate-6,state_senate,IN,6,0,IN-S-6,IN Senate District 6,contested,2,Kate-Lynn Holley,James (Jay) Starkey,James (Jay) Starkey,R,James (Jay) Starkey,R,99.9,4,0,,,,45219,0.0
-2026-IN-state_senate-11,state_senate,IN,11,0,IN-S-11,IN Senate District 11,contested,2,Gabrianna Gratzol,Brian S. Schmutzler,Gabrianna Gratzol,D,Gabrianna Gratzol,D,99.9,1,0,,,,37848,0.0
+2026-IN-state_senate-11,state_senate,IN,11,0,IN-S-11,IN Senate District 11,contested,2,Gabrianna Gratzol,Brian S. Schmutzler,Gabrianna Gratzol,D,Gabrianna Gratzol,D,99.9,2,0,,,,37848,0.0
 2026-IN-state_senate-14,state_senate,IN,14,0,IN-S-14,IN Senate District 14,contested,2,Blaine Sefton,Tyler Johnson,Tyler Johnson,R,Tyler Johnson,R,99.9,2,0,,,,30255,0.0
 2026-IN-state_senate-15,state_senate,IN,15,0,IN-S-15,IN Senate District 15,contested,2,Julie McGill,Liz Brown,Julie McGill,D,Julie McGill,D,99.9,1,0,,,,41947,0.0
 2026-IN-state_senate-17,state_senate,IN,17,0,IN-S-17,IN Senate District 17,contested,2,Cynthia M. Wehr,Chris Parker,Chris Parker,R,Chris Parker,R,99.9,3,0,,,,35443,0.0
@@ -5478,25 +5478,25 @@ standard_race_id,office,state,seat,special,race_id,label,contest,candidates_n,de
 2026-IN-state_senate-49,state_senate,IN,49,0,IN-S-49,IN Senate District 49,contested,2,Cindi Clayton,Jim Tomes,Jim Tomes,R,Jim Tomes,R,99.9,2,0,,,,36155,0.0
 2026-KS-state_senate-24-special,state_senate,KS,24,1,KS-S-24-SP,KS Senate District 24 (special),uncontested,1,,Scott Hill,Scott Hill,R,Scott Hill,R,,0,0,,0,,0,
 2026-KS-state_senate-25-special,state_senate,KS,25,1,KS-S-25-SP,KS Senate District 25 (special),contested,2,Silas J. Miller,Christopher Parisho,Silas J. Miller,D,Silas J. Miller,D,,0,0,,18269,2.43,18713,0.0
-2026-KY-state_senate-2,state_senate,KY,2,0,KY-S-2,KY Senate District 2,uncontested,1,,Danny Carroll,Danny Carroll,R,Danny Carroll,R,0,5,0,,,,0,
-2026-KY-state_senate-4,state_senate,KY,4,0,KY-S-4,KY Senate District 4,uncontested,1,,Robert Mills,Robert Mills,R,Robert Mills,R,,0,0,,,,,
-2026-KY-state_senate-6,state_senate,KY,6,0,KY-S-6,KY Senate District 6,contested,2,Christian Furman,Lindsey Tichenor,Christian Furman,D,Christian Furman,D,,0,0,,,,,
-2026-KY-state_senate-8,state_senate,KY,8,0,KY-S-8,KY Senate District 8,contested,2,Vicki Quisenberry,Gary Boswell,Gary Boswell,R,Gary Boswell,R,,0,0,,,,,
-2026-KY-state_senate-10,state_senate,KY,10,0,KY-S-10,KY Senate District 10,contested,2,Christopher Gatrost,Matt Deneen,Matt Deneen,R,Matt Deneen,R,,0,0,,,,,
-2026-KY-state_senate-12,state_senate,KY,12,0,KY-S-12,KY Senate District 12,uncontested,1,,Amanda Mays Bledsoe,Amanda Mays Bledsoe,R,Amanda Mays Bledsoe,R,0,4,0,,,,0,
-2026-KY-state_senate-14,state_senate,KY,14,0,KY-S-14,KY Senate District 14,contested,2,Carrie Truitt,Ben Mudd,Ben Mudd,R,Ben Mudd,R,,0,0,,,,,
-2026-KY-state_senate-16,state_senate,KY,16,0,KY-S-16,KY Senate District 16,uncontested,1,,"George Maxwell ""Max"" Wise","George Maxwell ""Max"" Wise",R,"George Maxwell ""Max"" Wise",R,0,6,0,,,,0,
-2026-KY-state_senate-18,state_senate,KY,18,0,KY-S-18,KY Senate District 18,uncontested,1,,Robin L. Webb,Robin L. Webb,R,Robin L. Webb,R,0,4,0,,,,0,
-2026-KY-state_senate-20,state_senate,KY,20,0,KY-S-20,KY Senate District 20,contested,2,Stella Pollard,Gex Williams,Gex Williams,R,Gex Williams,R,,0,0,,,,,
-2026-KY-state_senate-22,state_senate,KY,22,0,KY-S-22,KY Senate District 22,uncontested,1,,Donald Douglas,Donald Douglas,R,Donald Douglas,R,,0,0,,,,,
-2026-KY-state_senate-24,state_senate,KY,24,0,KY-S-24,KY Senate District 24,contested,2,Joshua Baker,Shelley Frommeyer,Shelley Frommeyer,R,Shelley Frommeyer,R,,0,0,,,,,
-2026-KY-state_senate-26,state_senate,KY,26,0,KY-S-26,KY Senate District 26,contested,2,Karen Berg,Everett Corley,Karen Berg,D,Karen Berg,D,,0,0,,,,,
-2026-KY-state_senate-28,state_senate,KY,28,0,KY-S-28,KY Senate District 28,uncontested,1,,Greg Elkins,Greg Elkins,R,Greg Elkins,R,0,5,0,,,,0,
-2026-KY-state_senate-30,state_senate,KY,30,0,KY-S-30,KY Senate District 30,uncontested,1,,Brandon D. Smith,Brandon D. Smith,R,Brandon D. Smith,R,0,9,0,,,,0,
-2026-KY-state_senate-32,state_senate,KY,32,0,KY-S-32,KY Senate District 32,uncontested,1,,Mike Wilson,Mike Wilson,R,Mike Wilson,R,0,4,0,,,,0,
-2026-KY-state_senate-34,state_senate,KY,34,0,KY-S-34,KY Senate District 34,contested,2,Jessica McIntosh,Jared Carpenter,Jared Carpenter,R,Jared Carpenter,R,,0,0,,,,,
-2026-KY-state_senate-36,state_senate,KY,36,0,KY-S-36,KY Senate District 36,contested,2,Sarah Cole McIntosh,Julie Adams,Sarah Cole McIntosh,D,Sarah Cole McIntosh,D,,0,0,,,,,
-2026-KY-state_senate-38,state_senate,KY,38,0,KY-S-38,KY Senate District 38,uncontested,1,,Mike Nemes,Mike Nemes,R,Mike Nemes,R,0,2,0,,,,0,
+2026-KY-state_senate-2,state_senate,KY,2,0,KY-S-2,KY Senate District 2,uncontested,1,,Danny Carroll,Danny Carroll,R,Danny Carroll,R,,5,0,,0,,0,
+2026-KY-state_senate-4,state_senate,KY,4,0,KY-S-4,KY Senate District 4,uncontested,1,,"Robert M. ""Robby"" Mills","Robert M. ""Robby"" Mills",R,"Robert M. ""Robby"" Mills",R,,4,0,,0,,26098,0.0
+2026-KY-state_senate-6,state_senate,KY,6,0,KY-S-6,KY Senate District 6,contested,2,Christian Furman,Lindsey Tichenor,Christian Furman,D,Christian Furman,D,,3,0,,0,,48317,0.0
+2026-KY-state_senate-8,state_senate,KY,8,0,KY-S-8,KY Senate District 8,contested,2,Vicki Quisenberry,Gary M. Boswell,Gary M. Boswell,R,Gary M. Boswell,R,,3,0,,0,,38262,0.0
+2026-KY-state_senate-10,state_senate,KY,10,0,KY-S-10,KY Senate District 10,contested,2,Christopher Gatrost,Matt Deneen,Matt Deneen,R,Matt Deneen,R,,2,0,,0,,33475,0.0
+2026-KY-state_senate-12,state_senate,KY,12,0,KY-S-12,KY Senate District 12,uncontested,1,,Amanda Mays Bledsoe,Amanda Mays Bledsoe,R,Amanda Mays Bledsoe,R,,4,0,,0,,0,
+2026-KY-state_senate-14,state_senate,KY,14,0,KY-S-14,KY Senate District 14,contested,2,Carrie Gribbins Truitt,Ben Mudd,Ben Mudd,R,Ben Mudd,R,,5,0,,0,,39400,0.0
+2026-KY-state_senate-16,state_senate,KY,16,0,KY-S-16,KY Senate District 16,uncontested,1,,"George Maxwell ""Max"" Wise","George Maxwell ""Max"" Wise",R,"George Maxwell ""Max"" Wise",R,,6,0,,0,,0,
+2026-KY-state_senate-18,state_senate,KY,18,0,KY-S-18,KY Senate District 18,uncontested,1,,Robin L. Webb,Robin L. Webb,R,Robin L. Webb,R,,4,0,,0,,0,
+2026-KY-state_senate-20,state_senate,KY,20,0,KY-S-20,KY Senate District 20,contested,2,Stella R. Pollard,"Gex ""jay"" Williams","Gex ""jay"" Williams",R,"Gex ""jay"" Williams",R,,6,0,,0,,38956,0.0
+2026-KY-state_senate-22,state_senate,KY,22,0,KY-S-22,KY Senate District 22,uncontested,1,,Donald R. Douglas,Donald R. Douglas,R,Donald R. Douglas,R,,3,0,,0,,26753,0.0
+2026-KY-state_senate-24,state_senate,KY,24,0,KY-S-24,KY Senate District 24,contested,2,Joshua Baker,"Shelley ""Funke"" Frommeyer","Shelley ""Funke"" Frommeyer",R,"Shelley ""Funke"" Frommeyer",R,,4,0,,0,,42979,0.0
+2026-KY-state_senate-26,state_senate,KY,26,0,KY-S-26,KY Senate District 26,contested,2,Karen A. Berg,Everett C. Corley,Karen A. Berg,D,Karen A. Berg,D,,1,0,,0,,44090,0.0
+2026-KY-state_senate-28,state_senate,KY,28,0,KY-S-28,KY Senate District 28,uncontested,1,,Greg Elkins,Greg Elkins,R,Greg Elkins,R,,5,0,,0,,0,
+2026-KY-state_senate-30,state_senate,KY,30,0,KY-S-30,KY Senate District 30,uncontested,1,,Brandon D. Smith,Brandon D. Smith,R,Brandon D. Smith,R,,9,0,,0,,0,
+2026-KY-state_senate-32,state_senate,KY,32,0,KY-S-32,KY Senate District 32,uncontested,1,,Mike Wilson,Mike Wilson,R,Mike Wilson,R,,4,0,,0,,0,
+2026-KY-state_senate-34,state_senate,KY,34,0,KY-S-34,KY Senate District 34,contested,2,Jessica D. McIntosh,Jared K. Carpenter,Jared K. Carpenter,R,Jared K. Carpenter,R,,2,0,,0,,44255,0.0
+2026-KY-state_senate-36,state_senate,KY,36,0,KY-S-36,KY Senate District 36,contested,2,Sarah Cole McIntosh,Julie Raque Adams,Sarah Cole McIntosh,D,Sarah Cole McIntosh,D,,1,0,,0,,51418,0.0
+2026-KY-state_senate-38,state_senate,KY,38,0,KY-S-38,KY Senate District 38,uncontested,1,,Mike Nemes,Mike Nemes,R,Mike Nemes,R,,2,0,,0,,0,
 2026-MA-state_senate-First_Bristol_and_Plymouth,state_senate,MA,1stbristolplymouth,0,MA-S-1stbristolplymouth,MA Senate 1st Bristol & Plymouth,contested,2,Michael J. Rodrigues,Gabriel Boomer Amaral,Michael J. Rodrigues,D,,,,2,49,1.0,,,58933,0.0
 2026-MA-state_senate-First_Essex,state_senate,MA,1stessex,0,MA-S-1stessex,MA Senate 1st Essex,uncontested,1,Pavel M. Payano,,Pavel M. Payano,D,,,,1,53,1.0,,,0,
 2026-MA-state_senate-First_Essex_and_Middlesex,state_senate,MA,1stessexmiddlesex,0,MA-S-1stessexmiddlesex,MA Senate 1st Essex & Middlesex,uncontested,1,,Bruce E. Tarr,Bruce E. Tarr,R,,,,2,56,1.0,,,0,
@@ -5964,7 +5964,7 @@ standard_race_id,office,state,seat,special,race_id,label,contest,candidates_n,de
 2026-NY-state_senate-61,state_senate,NY,61,0,NY-S-61,NY Senate District 61,uncontested,1,Jonathan D. Rivera,,Jonathan D. Rivera,D,Jonathan D. Rivera,D,99.9,1,0,,,,0,
 2026-NY-state_senate-62,state_senate,NY,62,0,NY-S-62,NY Senate District 62,contested,2,Thomas E. Arida,Robert G. Ortt,Robert G. Ortt,R,Robert G. Ortt,R,,0,0,,,,,
 2026-NY-state_senate-63,state_senate,NY,63,0,NY-S-63,NY Senate District 63,contested,2,April N. McCants-Baskin,Geoffrey M. Szymanski,April N. McCants-Baskin,D,April N. McCants-Baskin,D,,1,0,,,,,
-2026-OH-state_senate-1,state_senate,OH,1,0,OH-S-1,OH Senate District 1,uncontested,1,,Craig S. Riedel,Craig S. Riedel,R,Craig S. Riedel,R,99.9,10,0,,,,0,
+2026-OH-state_senate-1,state_senate,OH,1,0,OH-S-1,OH Senate District 1,uncontested,1,,Craig S. Riedel,Craig S. Riedel,R,Craig S. Riedel,R,,10,0,,103948,0.0,0,
 2026-OH-state_senate-3,state_senate,OH,3,0,OH-S-3,OH Senate District 3,contested,2,Stacie A. Baker,Michele Reynolds,Stacie A. Baker,D,Stacie A. Baker,D,,0,0,,,,,
 2026-OH-state_senate-5,state_senate,OH,5,0,OH-S-5,OH Senate District 5,contested,2,Jeffrey Harris,Phil Plummer,Phil Plummer,R,Phil Plummer,R,,0,0,,,,,
 2026-OH-state_senate-7,state_senate,OH,7,0,OH-S-7,OH Senate District 7,contested,2,Cara Jacob,Zac Haines,Zac Haines,R,Zac Haines,R,,0,0,,,,,

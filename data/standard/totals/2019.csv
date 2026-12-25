@@ -40,10 +40,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2019-GA-state_house-152-special,runoff,jim-quinn,Jim Quinn,Jim Quinn,R,,O,3302,,,ballotpedia
 2019-GA-state_house-176-special,runoff,james-burchett,James Burchett,James Burchett,R,,R,2561,,1,ballotpedia
 2019-GA-state_house-176-special,runoff,franklin-patten,Franklin Patten,Franklin Patten,R,,O,1758,,,ballotpedia
-2019-GA-state_house-28-special,primary,chris-erwin,Chris Erwin,Chris Erwin,O,,O,4612,,1,ballotpedia
-2019-GA-state_house-28-special,primary,dan-gasaway,Dan Gasaway,Dan Gasaway,O,,O,1495,,,ballotpedia
-2019-GA-state_house-28-special-2,primary,chris-erwin,Chris Erwin,Chris Erwin,O,,O,4612,,1,ballotpedia
-2019-GA-state_house-28-special-2,primary,dan-gasaway,Dan Gasaway,Dan Gasaway,O,,O,1495,,,ballotpedia
+2019-GA-state_house-28-special,primary,chris-erwin,Chris Erwin,Chris Erwin,O,,O,4612,,1,site_files_2026-12
+2019-GA-state_house-28-special,primary,dan-gasaway,Dan Gasaway,Dan Gasaway,O,,O,1495,,,site_files_2026-12
 2019-GA-state_house-5-special,runoff,matt-barton,Matt Barton,Matt Barton,R,,R,1712,,1,ballotpedia
 2019-GA-state_house-5-special,runoff,jesse-vaughn,Jesse Vaughn,Jesse Vaughn,R,,O,1400,,,ballotpedia
 2019-GA-state_house-71-special,runoff,philip-singleton,Philip Singleton,Philip Singleton,R,,R,2558,,1,ballotpedia
@@ -102,10 +100,17 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2019-LA-state_house-100,general,anthony-jackson,Anthony Jackson,"Anthony Jackson, Jr.",D,,D,3675,,,la_sos
 2019-LA-state_house-105,general,mack-cormier,Mack Cormier,Mack Cormier,D,,D,7177,,1,la_sos
 2019-LA-state_house-105,general,chris-leopold,Chris Leopold,"Christopher J. ""Chris"" Leopold",R,,R,6075,,,la_sos
+2019-LA-state_house-105,primary,mack-cormier,Mack Cormier,Mack Cormier,D,,D,4557,,,la_sos
+2019-LA-state_house-105,primary,chris-leopold,Chris Leopold,"Christopher J. ""Chris"" Leopold",R,,R,5360,,,la_sos
+2019-LA-state_house-105,primary,christopher-schulz,Christopher Schulz,Christopher Schulz,R,,R,1775,,,la_sos
 2019-LA-state_house-12-special,primary,chris-turner-la,Chris Turner,Christopher Turner,R,,R,3561,,1,ballotpedia
 2019-LA-state_house-12-special,primary,jake-halley,Jake Halley,Jake Halley,R,,O,1537,,,ballotpedia
 2019-LA-state_house-15,general,foy-gadberry,Foy Gadberry,Foy Gadberry,R,,R,8092,,1,la_sos
 2019-LA-state_house-15,general,justin-tidwell,Justin Tidwell,Justin M. Tidwell,R,,R,7114,,,la_sos
+2019-LA-state_house-15,primary,foy-gadberry,Foy Gadberry,Foy Gadberry,R,,R,4881,,,la_sos
+2019-LA-state_house-15,primary,drake-graves,Drake Graves,Drake H. Graves,R,,R,2828,,,la_sos
+2019-LA-state_house-15,primary,ryan-reid,Ryan Reid,Ryan Reid,R,,R,1397,,,la_sos
+2019-LA-state_house-15,primary,justin-tidwell,Justin Tidwell,Justin M. Tidwell,R,,R,3815,,,la_sos
 2019-LA-state_house-16,general,frederick-jones,Frederick Jones,Frederick D. Jones,D,,D,4045,,1,la_sos
 2019-LA-state_house-16,general,daryll-berry,Daryll Berry,Daryll Berry,D,,D,1848,,,la_sos
 2019-LA-state_house-16,general,cocoa-calvin,Cocoa Calvin,"Alicia ""Cocoa"" Calvin",D,,D,1251,,,la_sos
@@ -118,8 +123,16 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2019-LA-state_house-18-special,general,tammi-fabre,Tammi Fabre,Tammi Fabre,R,,R,2045,,,ballotpedia
 2019-LA-state_house-20,general,neil-riser,Neil Riser,Neil Riser,R,,R,8368,,1,la_sos
 2019-LA-state_house-20,general,kevin-bates,Kevin Bates,Kevin Bates,R,,R,8099,,,la_sos
+2019-LA-state_house-20,primary,kevin-bates,Kevin Bates,Kevin Bates,R,,R,6095,,,la_sos
+2019-LA-state_house-20,primary,tammy-reed,Tammy Reed,Tammy Reed,D,,D,1822,,,la_sos
+2019-LA-state_house-20,primary,neil-riser,Neil Riser,Neil Riser,R,,R,7720,,,la_sos
+2019-LA-state_house-20,primary,marteze-singleton,Marteze Singleton,Marteze Singleton,D,,D,652,,,la_sos
 2019-LA-state_house-21,general,travis-johnson-la,Travis Johnson,C. Travis Johnson,D,,D,7856,,1,la_sos
 2019-LA-state_house-21,general,glen-mcglothin,Glen McGlothin,"Glen B. McGlothin, Jr.",O,,O,5528,,,la_sos
+2019-LA-state_house-21,primary,travis-johnson-la,Travis Johnson,C. Travis Johnson,D,,D,5768,,,la_sos
+2019-LA-state_house-21,primary,glen-mcglothin,Glen McGlothin,"Glen B. McGlothin, Jr.",O,,O,3018,,,la_sos
+2019-LA-state_house-21,primary,jane-netterville,Jane Netterville,Jane Netterville,D,,D,1367,,,la_sos
+2019-LA-state_house-21,primary,clint-vegas,Clint Vegas,"""Clint"" Vegas",O,,O,2815,,,la_sos
 2019-LA-state_house-22,general,gabe-firment,Gabe Firment,"""Gabe"" Firment",R,,R,8796,,1,la_sos
 2019-LA-state_house-22,general,carl-ray-lasyone,Carl Ray Lasyone,Carl Ray Lasyone,R,,R,4785,,,la_sos
 2019-LA-state_house-24,general,rodney-schamerhorn,Rodney Schamerhorn,Rodney Schamerhorn,R,,R,7377,,1,la_sos
@@ -136,10 +149,20 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2019-LA-state_house-28,general,ramram-ramos,Ramram Ramos,Ramondo Ramos,O,,O,641,,,la_sos
 2019-LA-state_house-3,general,tammy-phelps,Tammy Phelps,Tammy Phelps,D,,D,4939,,1,la_sos
 2019-LA-state_house-3,general,daryl-joy-walters,Daryl Joy Walters,Daryl Joy Walters,D,,D,4826,,,la_sos
+2019-LA-state_house-3,primary,tammy-phelps,Tammy Phelps,Tammy Phelps,D,,D,3214,,,la_sos
+2019-LA-state_house-3,primary,lester-smith,Lester Smith,Lester Smith,D,,D,1436,,,la_sos
+2019-LA-state_house-3,primary,daryl-joy-walters,Daryl Joy Walters,Daryl Joy Walters,D,,D,2333,,,la_sos
 2019-LA-state_house-30,general,chuck-owen,Chuck Owen,"Charles ""Chuck"" Owen",R,,R,4485,,1,la_sos
 2019-LA-state_house-30,general,chuck-dowden,Chuck Dowden,"A. C. ""Chuck"" Dowden, Jr.",R,,R,3920,,,la_sos
+2019-LA-state_house-30,primary,chuck-dowden,Chuck Dowden,"A. C. ""Chuck"" Dowden, Jr.",R,,R,3721,,,la_sos
+2019-LA-state_house-30,primary,sam-fulton,Sam Fulton,"Sam Fulton, Jr.",R,,R,1255,,,la_sos
+2019-LA-state_house-30,primary,chuck-owen,Chuck Owen,"Charles ""Chuck"" Owen",R,,R,3062,,,la_sos
 2019-LA-state_house-31,general,jonathan-goudeau,Jonathan Goudeau,Jonathan Goudeau,R,,R,8379,,1,la_sos
 2019-LA-state_house-31,general,gus-rantz,Gus Rantz,"""Gus"" Rantz",R,,R,7161,,,la_sos
+2019-LA-state_house-31,primary,jim-dore,Jim Dore,"""Jim"" Dore",R,,R,3499,,,la_sos
+2019-LA-state_house-31,primary,jonathan-goudeau,Jonathan Goudeau,Jonathan Goudeau,R,,R,4643,,,la_sos
+2019-LA-state_house-31,primary,gus-rantz,Gus Rantz,"""Gus"" Rantz",R,,R,3935,,,la_sos
+2019-LA-state_house-31,primary,quinta-thompson,Quinta Thompson,Quinta Thompson,D,,D,1935,,,la_sos
 2019-LA-state_house-32,general,dewith-carrier,Dewith Carrier,R. Dewith Carrier,R,,R,8134,,1,la_sos
 2019-LA-state_house-32,general,herman-ray-hill,Herman Ray Hill,Herman Ray Hill,D,,D,3394,,,la_sos
 2019-LA-state_house-32,general,kristian-poncho,Kristian Poncho,Kristian Poncho,D,,D,1131,,,la_sos
@@ -147,12 +170,18 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2019-LA-state_house-33,general,stuart-moss,Stuart Moss,Stuart Moss,R,,R,4793,,,la_sos
 2019-LA-state_house-34,general,wilford-carter,Wilford Carter,"Wilford Carter, Sr.",D,,D,7410,,1,la_sos
 2019-LA-state_house-34,general,kevin-guidry,Kevin Guidry,Kevin D. Guidry,D,,D,5555,,,la_sos
+2019-LA-state_house-34,primary,wilford-carter,Wilford Carter,"Wilford Carter, Sr.",D,,D,5479,,,la_sos
+2019-LA-state_house-34,primary,kevin-guidry,Kevin Guidry,Kevin D. Guidry,D,,D,4624,,,la_sos
+2019-LA-state_house-34,primary,matilda-green-miller,Matilda Green Miller,Matilda Green Miller,D,,D,1238,,,la_sos
 2019-LA-state_house-35,general,stephen-dwight,Stephen Dwight,Stephen Dwight,R,,R,9466,,1,la_sos
 2019-LA-state_house-35,general,jacob-marceaux,Jacob Marceaux,Jacob Marceaux,R,,R,3555,,,la_sos
 2019-LA-state_house-36,general,phil-tarver,Phil Tarver,Phillip Tarver,R,,R,8298,,1,la_sos
 2019-LA-state_house-36,general,mike-eason,Mike Eason,"Michael ""Mike"" Eason",R,,R,5100,,,la_sos
 2019-LA-state_house-37,general,troy-romero,Troy Romero,Troy D. Romero,R,,R,7358,,1,la_sos
 2019-LA-state_house-37,general,shalon-latour,Shalon Latour,Shalon Latour,R,,R,5782,,,la_sos
+2019-LA-state_house-37,primary,butch-fox,Butch Fox,"Marion ""Butch"" Fox",R,,R,3366,,,la_sos
+2019-LA-state_house-37,primary,shalon-latour,Shalon Latour,Shalon Latour,R,,R,4106,,,la_sos
+2019-LA-state_house-37,primary,troy-romero,Troy Romero,Troy D. Romero,R,,R,4940,,,la_sos
 2019-LA-state_house-38,general,rhonda-butler,Rhonda Butler,Rhonda Butler,R,,R,8880,,1,la_sos
 2019-LA-state_house-38,general,phil-cowboy-lemoine,Phil Cowboy Lemoine,"""Phil Cowboy"" Lemoine",D,,D,3920,,,la_sos
 2019-LA-state_house-38,general,taranza-arvie,Taranza Arvie,Taranza Arvie,D,,D,1965,,,la_sos
@@ -166,14 +195,26 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2019-LA-state_house-45,general,rhonda-gleason,Rhonda Gleason,Rhonda Kim Gleason,D,,D,3180,,,la_sos
 2019-LA-state_house-46,general,michael-huval,Michael Huval,"Michael ""Mike Pete"" Huval",R,,R,7744,,1,la_sos
 2019-LA-state_house-46,general,keith-baudin,Keith Baudin,Keith Baudin,R,,R,7480,,,la_sos
+2019-LA-state_house-46,primary,keith-baudin,Keith Baudin,Keith Baudin,R,,R,5207,,,la_sos
+2019-LA-state_house-46,primary,ginger-benoit,Ginger Benoit,"Virginia ""Ginger"" Benoit",R,,R,3062,,,la_sos
+2019-LA-state_house-46,primary,michael-huval,Michael Huval,"Michael ""Mike Pete"" Huval",R,,R,6568,,,la_sos
 2019-LA-state_house-47-special,primary,ryan-bourriaque,Ryan Bourriaque,Ryan Bourriaque,R,,R,3180,,1,ballotpedia
 2019-LA-state_house-47-special,primary,ruben-rivera,Ruben Rivera,Ruben Rivera Jr.,R,,O,1831,,,ballotpedia
 2019-LA-state_house-48,general,beau-beaullieu,Beau Beaullieu,"""Beau"" Beaullieu",R,,R,9586,,1,la_sos
 2019-LA-state_house-48,general,ricky-gonsoulin,Ricky Gonsoulin,Ricky Gonsoulin,R,,R,7229,,,la_sos
+2019-LA-state_house-48,primary,beau-beaullieu,Beau Beaullieu,"""Beau"" Beaullieu",R,,R,6810,,,la_sos
+2019-LA-state_house-48,primary,dana-dugas,Dana Dugas,Dana Dugas,R,,R,1600,,,la_sos
+2019-LA-state_house-48,primary,ricky-gonsoulin,Ricky Gonsoulin,Ricky Gonsoulin,R,,R,5329,,,la_sos
+2019-LA-state_house-48,primary,david-levy,David Levy,David Levy,D,,D,2039,,,la_sos
 2019-LA-state_house-5,general,alan-seabaugh,Alan Seabaugh,Alan Seabaugh,R,,R,8055,,1,la_sos
 2019-LA-state_house-5,general,brian-salvatore,Brian Salvatore,Brian A. Salvatore,D,,D,4116,,,la_sos
 2019-LA-state_house-50,general,vincent-st-blanc,Vincent St. Blanc,Vincent J. St. Blanc III,R,,R,7760,,1,la_sos
 2019-LA-state_house-50,general,raymond-harris,Raymond Harris,"Raymond Harris, Jr.",O,,O,5601,,,la_sos
+2019-LA-state_house-50,primary,shawn-canty,Shawn Canty,Shawn Canty,R,,R,1946,,,la_sos
+2019-LA-state_house-50,primary,javon-charles,Javon Charles,Javon Charles,O,,O,1367,,,la_sos
+2019-LA-state_house-50,primary,raymond-harris,Raymond Harris,"Raymond Harris, Jr.",O,,O,2961,,,la_sos
+2019-LA-state_house-50,primary,chet-howard,Chet Howard,Chet Howard,R,,R,1613,,,la_sos
+2019-LA-state_house-50,primary,vincent-st-blanc,Vincent St. Blanc,Vincent J. St. Blanc III,R,,R,3921,,,la_sos
 2019-LA-state_house-51,general,beryl-amedee,Beryl Amedée,Beryl Amedee,R,,R,6287,,1,la_sos
 2019-LA-state_house-51,general,clayton-voisin,Clayton Voisin,Clayton Voisin,R,,R,3475,,,la_sos
 2019-LA-state_house-54,general,reggie-bagala,Reggie Bagala,Reggie P. Bagala,R,,R,6824,,1,la_sos
@@ -185,6 +226,10 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2019-LA-state_house-58,general,chris-delpit,Chris Delpit,"""Chris"" Delpit",D,,D,3133,,,la_sos
 2019-LA-state_house-62,general,roy-adams,Roy Adams,Roy Daryl Adams,O,,O,9491,,1,la_sos
 2019-LA-state_house-62,general,johnny-arceneaux,Johnny Arceneaux,"""Johnny"" Arceneaux",R,,R,8327,,,la_sos
+2019-LA-state_house-62,primary,roy-adams,Roy Adams,Roy Daryl Adams,O,,O,5854,,,la_sos
+2019-LA-state_house-62,primary,johnny-arceneaux,Johnny Arceneaux,"""Johnny"" Arceneaux",R,,R,4709,,,la_sos
+2019-LA-state_house-62,primary,bradley-behrnes,Bradley Behrnes,Bradley Behrnes,R,,R,3263,,,la_sos
+2019-LA-state_house-62,primary,derald-spears,Derald Spears,"Derald Spears, Sr.",O,,O,1569,,,la_sos
 2019-LA-state_house-62-special,general,roy-adams,Roy Adams,Roy Adams,O,Independent,O,2925,,1,ballotpedia
 2019-LA-state_house-62-special,general,dennis-aucoin,Dennis Aucoin,Dennis Aucoin,R,,R,2529,,,ballotpedia
 2019-LA-state_house-63,general,barbara-carpenter-la,Barbara Carpenter,Barbara West Carpenter,D,,D,6884,,1,la_sos
@@ -194,14 +239,33 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2019-LA-state_house-66,general,david-smith-la,David Smith,David Smith,O,,O,649,,,la_sos
 2019-LA-state_house-67,general,larry-selders,Larry Selders,Larry Selders,D,,D,4977,,1,la_sos
 2019-LA-state_house-67,general,leah-cullins,Leah Cullins,Leah Cullins,D,,D,4109,,,la_sos
+2019-LA-state_house-67,primary,leah-cullins,Leah Cullins,Leah Cullins,D,,D,2036,,,la_sos
+2019-LA-state_house-67,primary,sonya-hall,Sonya Hall,Sonya E. Hall,D,,D,1385,,,la_sos
+2019-LA-state_house-67,primary,larry-selders,Larry Selders,Larry Selders,D,,D,2654,,,la_sos
+2019-LA-state_house-67,primary,jocita-williams,Jocita Williams,Jocita Williams,R,,R,939,,,la_sos
 2019-LA-state_house-68,general,scott-mcknight,Scott McKnight,Scott McKnight,R,,R,9165,,1,la_sos
 2019-LA-state_house-68,general,taryn-branson,Taryn Branson,Taryn C. Branson,D,,D,6720,,,la_sos
+2019-LA-state_house-68,primary,laurie-white-adams,Laurie White Adams,"Laura White ""Laurie"" Adams",R,,R,2784,,,la_sos
+2019-LA-state_house-68,primary,taryn-branson,Taryn Branson,Taryn C. Branson,D,,D,3318,,,la_sos
+2019-LA-state_house-68,primary,tommy-dewey,Tommy Dewey,"""Tommy"" Dewey",R,,R,1740,,,la_sos
+2019-LA-state_house-68,primary,fini-hajiakbarifini,Fini Hajiakbarifini,"Joshua ""Fini"" Hajiakbarifini",D,,D,1514,,,la_sos
+2019-LA-state_house-68,primary,scott-mcknight,Scott McKnight,Scott McKnight,R,,R,4674,,,la_sos
 2019-LA-state_house-69,general,paula-davis-la,Paula Davis,Paula Davis,R,,R,10892,,1,la_sos
 2019-LA-state_house-69,general,ryan-chase-lee,Ryan Chase Lee,Ryan Chase Lee,O,,O,2924,,,la_sos
 2019-LA-state_house-70,general,barbara-freiberg,Barbara Freiberg,Barbara Reich Freiberg,R,,R,8758,,1,la_sos
 2019-LA-state_house-70,general,belinda-davis,Belinda Davis,Belinda Davis,D,,D,7891,,,la_sos
+2019-LA-state_house-70,primary,belinda-davis,Belinda Davis,Belinda Davis,D,,D,5504,,,la_sos
+2019-LA-state_house-70,primary,michael-diresto,Michael DiResto,Michael DiResto,R,,R,2978,,,la_sos
+2019-LA-state_house-70,primary,mallory-mayeux,Mallory Mayeux,Mallory Mayeux,O,,O,478,,,la_sos
+2019-LA-state_house-70,primary,barbara-freiberg,Barbara Freiberg,Barbara Reich Freiberg,R,,R,4151,,,la_sos
+2019-LA-state_house-70,primary,ricky-sheldon,Ricky Sheldon,"""Ricky"" Sheldon",R,,R,1347,,,la_sos
 2019-LA-state_house-71,general,buddy-jr,Buddy Jr.,"""Buddy"" Mincey, Jr.",R,,R,9559,,1,la_sos
 2019-LA-state_house-71,general,lori-callais,Lori Callais,Lori Callais,D,,D,2903,,,la_sos
+2019-LA-state_house-71,primary,lori-callais,Lori Callais,Lori Callais,D,,D,1736,,,la_sos
+2019-LA-state_house-71,primary,jonathan-davis,Jonathan Davis,Jonathan Davis,R,,R,1705,,,la_sos
+2019-LA-state_house-71,primary,ivy-graham,Ivy Graham,Ivy Graham,R,,R,1448,,,la_sos
+2019-LA-state_house-71,primary,buddy-jr,Buddy Jr.,"""Buddy"" Mincey, Jr.",R,,R,5230,,,la_sos
+2019-LA-state_house-71,primary,robert-poole,Robert Poole,Robert Poole,R,,R,1381,,,la_sos
 2019-LA-state_house-72,general,robby-carter,Robby Carter,"""Robby"" Carter",D,,D,9629,,1,la_sos
 2019-LA-state_house-72,general,marylee-bellau,Marylee Bellau,Marylee Bellau,O,,O,2268,,,la_sos
 2019-LA-state_house-73,general,bill-wheat,Bill Wheat,"William ""Bill"" Wheat, Jr.",R,,R,9332,,1,la_sos
@@ -230,15 +294,31 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2019-LA-state_house-87,general,john-neal,John Neal,John Neal,D,,D,1521,,,la_sos
 2019-LA-state_house-88,general,kathy-edmonston,Kathy Edmonston,Kathy Edmonston,R,,R,6956,,1,la_sos
 2019-LA-state_house-88,general,brandon-trosclair,Brandon Trosclair,Brandon Trosclair,R,,R,6662,,,la_sos
+2019-LA-state_house-88,primary,ryan-beissinger,Ryan Beissinger,Ryan Beissinger,R,,R,2440,,,la_sos
+2019-LA-state_house-88,primary,kathy-edmonston,Kathy Edmonston,Kathy Edmonston,R,,R,4727,,,la_sos
+2019-LA-state_house-88,primary,brandon-trosclair,Brandon Trosclair,Brandon Trosclair,R,,R,5794,,,la_sos
 2019-LA-state_house-89,general,richard-nelson-la,Richard Nelson,Richard Nelson,R,,R,8465,,1,la_sos
 2019-LA-state_house-89,general,vince-liuzza,Vince Liuzza,"""Vince"" Liuzza",R,,R,7424,,,la_sos
+2019-LA-state_house-89,primary,david-ellis-la,David Ellis,David Ellis,R,,R,2026,,,la_sos
+2019-LA-state_house-89,primary,vince-liuzza,Vince Liuzza,"""Vince"" Liuzza",R,,R,3698,,,la_sos
+2019-LA-state_house-89,primary,richard-nelson-la,Richard Nelson,Richard Nelson,R,,R,3503,,,la_sos
+2019-LA-state_house-89,primary,pat-phillips,Pat Phillips,"""Pat"" Phillips",R,,R,2582,,,la_sos
+2019-LA-state_house-89,primary,erin-feys-powell,Erin Feys Powell,Erin Feys Powell,D,,D,2431,,,la_sos
 2019-LA-state_house-90,general,mary-dubuisson,Mary DuBuisson,Mary DuBuisson,R,,R,6552,,1,la_sos
 2019-LA-state_house-90,general,john-raymond,John Raymond,John Raymond,R,,R,3247,,,la_sos
 2019-LA-state_house-90,general,heide-alejandro-smith,Heide Alejandro-Smith,Heide Alejandro-Smith,O,,O,1046,,,la_sos
 2019-LA-state_house-91,general,mandie-landry,Mandie Landry,Mandie Landry,D,,D,7878,,1,la_sos
 2019-LA-state_house-91,general,robert-mcknight,Robert McKnight,Robert McKnight,D,,D,7025,,,la_sos
+2019-LA-state_house-91,primary,pepper-roussel,Pepper Roussel,"""Pepper"" Bowen Roussel",D,,D,1444,,,la_sos
+2019-LA-state_house-91,primary,carling-dinkler,Carling Dinkler,Carling Dinkler,D,,D,3101,,,la_sos
+2019-LA-state_house-91,primary,mandie-landry,Mandie Landry,Mandie Landry,D,,D,3380,,,la_sos
+2019-LA-state_house-91,primary,robert-mcknight,Robert McKnight,Robert McKnight,D,,D,3398,,,la_sos
 2019-LA-state_house-94,general,stephanie-hilferty,Stephanie Hilferty,Stephanie Hilferty,R,,R,11110,,1,la_sos
 2019-LA-state_house-94,general,tammy-savoie,Tammy Savoie,Tammy Savoie,D,,D,7809,,,la_sos
+2019-LA-state_house-94,primary,saudia-marcha-broyard,Saudia Marcha Broyard,Saudia Marcha Broyard,O,,O,226,,,la_sos
+2019-LA-state_house-94,primary,stephanie-hilferty,Stephanie Hilferty,Stephanie Hilferty,R,,R,6435,,,la_sos
+2019-LA-state_house-94,primary,tammy-savoie,Tammy Savoie,Tammy Savoie,D,,D,5317,,,la_sos
+2019-LA-state_house-94,primary,kirk-williamson,Kirk Williamson,Kirk Williamson,R,,R,3852,,,la_sos
 2019-LA-state_house-95,general,sherman-mack,Sherman Mack,Sherman Mack,R,,R,8717,,1,la_sos
 2019-LA-state_house-95,general,robin-parrott,Robin Parrott,Robin Parrott,D,,D,2410,,,la_sos
 2019-LA-state_house-96,general,marcus-bryant,Marcus Bryant,Marcus Bryant,D,,D,5928,,1,la_sos
@@ -247,14 +327,31 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2019-LA-state_house-96,general,patrick-isaac-wiltz,Patrick Isaac Wiltz,Patrick Isaac Wiltz,D,,D,724,,,la_sos
 2019-LA-state_house-97,general,matthew-willard,Matthew Willard,Matthew Willard,D,,D,9849,,1,la_sos
 2019-LA-state_house-97,general,eugene-green,Eugene Green,Eugene Green,D,,D,9471,,,la_sos
+2019-LA-state_house-97,primary,ethan-ashley,Ethan Ashley,Ethan Ashley,D,,D,4185,,,la_sos
+2019-LA-state_house-97,primary,eugene-green,Eugene Green,Eugene Green,D,,D,4461,,,la_sos
+2019-LA-state_house-97,primary,durrell-laurent,Durrell Laurent,Durrell L. Laurent,D,,D,1364,,,la_sos
+2019-LA-state_house-97,primary,matthew-willard,Matthew Willard,Matthew Willard,D,,D,5132,,,la_sos
 2019-LA-state_house-98,general,aimee-freeman,Aimee Freeman,Aimee Adatto Freeman,D,,D,9091,,1,la_sos
 2019-LA-state_house-98,general,kea-sherman,Kea Sherman,Kea Sherman,D,,D,6638,,,la_sos
+2019-LA-state_house-98,primary,aimee-freeman,Aimee Freeman,Aimee Adatto Freeman,D,,D,3967,,,la_sos
+2019-LA-state_house-98,primary,evan-bergeron,Evan Bergeron,Evan J. Bergeron,D,,D,845,,,la_sos
+2019-LA-state_house-98,primary,penny-freistadt,Penny Freistadt,"Marion ""Penny"" Freistadt",D,,D,554,,,la_sos
+2019-LA-state_house-98,primary,max-hayden-chiz,Max Hayden Chiz,Max Hayden Chiz,D,,D,264,,,la_sos
+2019-LA-state_house-98,primary,ravi-sangisetty,Ravi Sangisetty,Ravi Sangisetty,D,,D,2290,,,la_sos
+2019-LA-state_house-98,primary,kea-sherman,Kea Sherman,Kea Sherman,D,,D,2330,,,la_sos
+2019-LA-state_house-98,primary,carlos-zervigon,Carlos Zervigon,Carlos L. Zervigon,D,,D,2095,,,la_sos
 2019-LA-state_house-99,general,candace-newell,Candace Newell,Candace N. Newell,D,,D,8254,,1,la_sos
 2019-LA-state_house-99,general,adonis-expose,Adonis Expose',Adonis C. Expose',D,,D,6857,,,la_sos
+2019-LA-state_house-99,primary,adonis-expose,Adonis Expose',Adonis C. Expose',D,,D,4526,,,la_sos
+2019-LA-state_house-99,primary,candace-newell,Candace Newell,Candace N. Newell,D,,D,5590,,,la_sos
+2019-LA-state_house-99,primary,jameel-shaheer,Jameel Shaheer,L. Jameel Shaheer,D,,D,1100,,,la_sos
 2019-LA-state_senate-10,general,kirk-talbot,Kirk Talbot,"""Kirk"" Talbot",R,,R,16699,,1,la_sos
 2019-LA-state_senate-10,general,arita-lipps-bohannan,Arita Lipps Bohannan,Arita M. Lipps Bohannan,R,,R,13723,,,la_sos
 2019-LA-state_senate-11,general,patrick-mcmath,Patrick McMath,Patrick McMath,R,,R,27801,,1,la_sos
 2019-LA-state_senate-11,general,reid-falconer,Reid Falconer,Reid Falconer,R,,R,22198,,,la_sos
+2019-LA-state_senate-11,primary,daniel-ducote,Daniel Ducote,Daniel Ducote,R,,R,5345,,,la_sos
+2019-LA-state_senate-11,primary,reid-falconer,Reid Falconer,Reid Falconer,R,,R,20404,,,la_sos
+2019-LA-state_senate-11,primary,patrick-mcmath,Patrick McMath,Patrick McMath,R,,R,17248,,,la_sos
 2019-LA-state_senate-12,general,beth-mizell,Beth Mizell,"""Beth"" Mizell",R,,R,24590,,1,la_sos
 2019-LA-state_senate-12,general,darrell-fairburn,Darrell Fairburn,Darrell Fairburn,D,,D,11266,,,la_sos
 2019-LA-state_senate-13,general,rogers-pope,Rogers Pope,J. Rogers Pope,R,,R,17030,,1,la_sos
@@ -266,6 +363,11 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2019-LA-state_senate-15,general,gary-chambers,Gary Chambers,Gary Chambers,D,,D,7819,,,la_sos
 2019-LA-state_senate-16,general,franklin-foil,Franklin Foil,Franklin Foil,R,,R,27090,,1,la_sos
 2019-LA-state_senate-16,general,beverly-brooks-thompson,Beverly Brooks Thompson,Beverly Brooks Thompson,D,,D,19912,,,la_sos
+2019-LA-state_senate-16,primary,everett-baudean,Everett Baudean,Everett Baudean,O,,O,1086,,,la_sos
+2019-LA-state_senate-16,primary,bob-bell-la,Bob Bell,"""Bob"" Bell",R,,R,1826,,,la_sos
+2019-LA-state_senate-16,primary,beverly-brooks-thompson,Beverly Brooks Thompson,Beverly Brooks Thompson,D,,D,14213,,,la_sos
+2019-LA-state_senate-16,primary,steve-carter,Steve Carter,"""Steve"" Carter",R,,R,12519,,,la_sos
+2019-LA-state_senate-16,primary,franklin-foil,Franklin Foil,Franklin Foil,R,,R,12523,,,la_sos
 2019-LA-state_senate-2,general,ed-price,Ed Price,"Edward ""Ed"" Price",D,,D,21605,,1,la_sos
 2019-LA-state_senate-2,general,troy-brown-la,Troy Brown,Troy E. Brown,D,,D,15114,,,la_sos
 2019-LA-state_senate-20,general,mike-fesi,Mike Fési,"Michael ""Big Mike"" Fesi",R,,R,15546,,1,la_sos
@@ -287,6 +389,10 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2019-LA-state_senate-29,general,randy-wiggins,Randy Wiggins,Randy Wiggins,R,,R,10158,,,la_sos
 2019-LA-state_senate-3,general,joe-bouie,Joe Bouie,"Joseph ""Joe"" Bouie",D,,D,20734,,1,la_sos
 2019-LA-state_senate-3,general,john-bagneris,John Bagneris,John H. Bagneris,D,,D,14027,,,la_sos
+2019-LA-state_senate-3,primary,john-bagneris,John Bagneris,John H. Bagneris,D,,D,8295,,,la_sos
+2019-LA-state_senate-3,primary,joe-bouie,Joe Bouie,"Joseph ""Joe"" Bouie",D,,D,12639,,,la_sos
+2019-LA-state_senate-3,primary,kay-doody,Kay Doody,"Kathleen ""Kay"" Doody",R,,R,5287,,,la_sos
+2019-LA-state_senate-3,primary,brandon-gregoire,Brandon Gregoire,Brandon Gregoire,D,,D,2287,,,la_sos
 2019-LA-state_senate-30,general,mike-reese-la,Mike Reese,"""Mike"" Reese",R,,R,14625,,1,la_sos
 2019-LA-state_senate-30,general,brett-geymann,Brett Geymann,Brett Geymann,R,,R,6296,,,la_sos
 2019-LA-state_senate-30,general,james-armes,James Armes,James K. Armes III,D,,D,5973,,,la_sos
@@ -302,8 +408,14 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2019-LA-state_senate-33,general,wade-bishop,Wade Bishop,Wade Bishop,R,,R,15407,,,la_sos
 2019-LA-state_senate-35,general,jay-morris,Jay Morris,"""Jay"" Morris",R,,R,18167,,1,la_sos
 2019-LA-state_senate-35,general,jim-fannin,Jim Fannin,"James R. ""Jim"" Fannin",R,,R,17894,,,la_sos
+2019-LA-state_senate-35,primary,jim-fannin,Jim Fannin,"James R. ""Jim"" Fannin",R,,R,12559,,,la_sos
+2019-LA-state_senate-35,primary,jay-morris,Jay Morris,"""Jay"" Morris",R,,R,11782,,,la_sos
+2019-LA-state_senate-35,primary,matt-parker,Matt Parker,Matt Parker,R,,R,8154,,,la_sos
 2019-LA-state_senate-36,general,robert-mills-la,Robert Mills,Robert Mills,R,,R,22050,,1,la_sos
 2019-LA-state_senate-36,general,ryan-gatti,Ryan Gatti,Ryan Gatti,R,,R,17209,,,la_sos
+2019-LA-state_senate-36,primary,ryan-gatti,Ryan Gatti,Ryan Gatti,R,,R,12882,,,la_sos
+2019-LA-state_senate-36,primary,robert-mills-la,Robert Mills,Robert Mills,R,,R,16305,,,la_sos
+2019-LA-state_senate-36,primary,mattie-preston,Mattie Preston,Mattie Preston,D,,D,4976,,,la_sos
 2019-LA-state_senate-37,general,barrow-peacock,Barrow Peacock,Barrow Peacock,R,,R,16221,,1,la_sos
 2019-LA-state_senate-37,general,debbie-hollis,Debbie Hollis,"""Debbie"" Hollis",O,,O,6593,,,la_sos
 2019-LA-state_senate-38,general,barry-milligan,Barry Milligan,Barry Milligan,R,,R,16266,,1,la_sos
@@ -819,37 +931,43 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2019-TN-state_senate-22-special,general,david-cutting,David Cutting,David Cutting,O,Independent,O,84,,,ballotpedia
 2019-TN-state_senate-32-special,general,paul-rose,Paul Rose,Paul Rose,R,,R,9149,,1,ballotpedia
 2019-TN-state_senate-32-special,general,eric-coleman-tn,Eric Coleman,Eric Coleman,D,,D,1746,,,ballotpedia
-2019-TX-state_house-100-special,general,lorraine-birabil,Lorraine Birabil,Lorraine Birabil,D,,D,2279,,1,ballotpedia
-2019-TX-state_house-100-special,general,james-armstrong,James Armstrong,James Armstrong III,D,,O,1425,,1,ballotpedia
-2019-TX-state_house-100-special,general,daniel-davis-clayton,Daniel Davis Clayton,Daniel Davis Clayton,D,,O,1420,,,ballotpedia
-2019-TX-state_house-100-special,general,sandra-crenshaw,Sandra Crenshaw,Sandra Crenshaw,D,,O,1303,,,ballotpedia
-2019-TX-state_house-100-special,general,paul-stafford,Paul Stafford,Paul Stafford (D),O,"Withdrew, still on ballot",O,437,,,ballotpedia
+2019-TX-state_house-100-special,general,lorraine-birabil,Lorraine Birabil,Lorraine Birabil,D,,D,2279,,,state_election_office
+2019-TX-state_house-100-special,general,james-armstrong,James Armstrong,James Armstrong III,D,,O,1425,,,state_election_office
+2019-TX-state_house-100-special,general,daniel-davis-clayton,Daniel Davis Clayton,Daniel Davis Clayton,D,,O,1420,,,state_election_office
+2019-TX-state_house-100-special,general,sandra-crenshaw,Sandra Crenshaw,Sandra Crenshaw,D,,O,1303,,,state_election_office
+2019-TX-state_house-100-special,general,paul-stafford,Paul Stafford,Paul Stafford (D),O,"Withdrew, still on ballot",O,437,,,state_election_office
+2019-TX-state_house-100-special,runoff,lorraine-birabil,Lorraine Birabil,Lorraine Birabil,D,,D,1647,,1,state_election_office
+2019-TX-state_house-100-special,runoff,james-armstrong,James Armstrong,James Armstrong III,D,,O,840,,,state_election_office
 2019-TX-state_house-125-special,runoff,ray-lopez,Ray Lopez,Ray Lopez,D,,D,5312,,1,ballotpedia
 2019-TX-state_house-125-special,runoff,fred-rangel,Fred Rangel,Fred Rangel,R,,R,3780,,,ballotpedia
 2019-TX-state_house-145-special,runoff,christina-morales,Christina Morales,Christina Morales,D,,D,1826,,1,ballotpedia
 2019-TX-state_house-145-special,runoff,melissa-noriega,Melissa Noriega,Melissa Noriega,D,,O,1179,,,ballotpedia
-2019-TX-state_house-148-special,general,anna-eastman,Anna Eastman,Anna Eastman,D,,D,4212,,1,ballotpedia
-2019-TX-state_house-148-special,general,luis-la-rotta,Luis la Rotta,Luis LaRotta,R,,R,3282,,1,ballotpedia
-2019-TX-state_house-148-special,general,adrian-garcia,Adrian Garcia,Adrian P. Garcia,D,,O,2496,,,ballotpedia
-2019-TX-state_house-148-special,general,ryan-mcconnico,Ryan McConnico,Ryan McConnico,R,,O,2228,,,ballotpedia
-2019-TX-state_house-148-special,general,michele-leal,Michele Leal,Michele Leal,D,,O,1885,,,ballotpedia
-2019-TX-state_house-148-special,general,penny-morales-shaw,Penny Morales Shaw,Penny Morales Shaw,D,,O,1652,,,ballotpedia
-2019-TX-state_house-148-special,general,chris-watt,Chris Watt,Chris Watt,D,,O,1284,,,ballotpedia
-2019-TX-state_house-148-special,general,chris-carmona,Chris Carmona,Chris Carmona,O,Independent,O,910,,,ballotpedia
-2019-TX-state_house-148-special,general,kendra-yarbrough-camarena,Kendra Yarbrough Camarena,Kendra Yarbrough Camarena,D,,O,818,,,ballotpedia
-2019-TX-state_house-148-special,general,rob-block,Rob Block,Rob Block,D,,O,679,,,ballotpedia
-2019-TX-state_house-148-special,general,anna-nunez,Anna Nunez,Anna Nunez,D,,O,388,,,ballotpedia
-2019-TX-state_house-148-special,general,carol-denson,Carol Denson,Carol Denson,D,,O,334,,,ballotpedia
-2019-TX-state_house-148-special,general,alva-trevino,Alva Trevino,Alva Trevino,D,,O,317,,,ballotpedia
-2019-TX-state_house-148-special,general,mia-mundy,Mia Mundy,Mia Mundy,D,,O,136,,,ballotpedia
-2019-TX-state_house-148-special,general,terah-isaacson,Terah Isaacson,Terah Isaacson,D,,O,90,,,ballotpedia
-2019-TX-state_house-28-special,general,elizabeth-markowitz,Elizabeth Markowitz,Elizabeth Markowitz,D,,D,11356,,1,ballotpedia
-2019-TX-state_house-28-special,general,gary-gates,Gary Gates,Gary Gates,R,,R,8275,,1,ballotpedia
-2019-TX-state_house-28-special,general,tricia-krenek,Tricia Krenek,Tricia Krenek,R,,O,5272,,,ballotpedia
-2019-TX-state_house-28-special,general,anna-allred,Anna Allred,Anna Allred,R,,O,2705,,,ballotpedia
-2019-TX-state_house-28-special,general,gary-hale,Gary Hale,Gary Hale,R,,O,712,,,ballotpedia
-2019-TX-state_house-28-special,general,sarah-laningham,Sarah Laningham,Sarah Laningham,R,,O,503,,,ballotpedia
-2019-TX-state_house-28-special,general,clinton-purnell,Clinton Purnell,Clinton Purnell,R,,O,256,,,ballotpedia
+2019-TX-state_house-148-special,general,anna-eastman,Anna Eastman,Anna Eastman,D,,D,4212,,,state_election_office
+2019-TX-state_house-148-special,general,luis-la-rotta,Luis la Rotta,Luis LaRotta,R,,R,3282,,,state_election_office
+2019-TX-state_house-148-special,general,adrian-garcia,Adrian Garcia,Adrian P. Garcia,D,,O,2496,,,state_election_office
+2019-TX-state_house-148-special,general,ryan-mcconnico,Ryan McConnico,Ryan McConnico,R,,O,2228,,,state_election_office
+2019-TX-state_house-148-special,general,michele-leal,Michele Leal,Michele Leal,D,,O,1885,,,state_election_office
+2019-TX-state_house-148-special,general,penny-morales-shaw,Penny Morales Shaw,Penny Morales Shaw,D,,O,1652,,,state_election_office
+2019-TX-state_house-148-special,general,chris-watt,Chris Watt,Chris Watt,D,,O,1284,,,state_election_office
+2019-TX-state_house-148-special,general,chris-carmona,Chris Carmona,Chris Carmona,O,Independent,O,910,,,state_election_office
+2019-TX-state_house-148-special,general,kendra-yarbrough-camarena,Kendra Yarbrough Camarena,Kendra Yarbrough Camarena,D,,O,818,,,state_election_office
+2019-TX-state_house-148-special,general,rob-block,Rob Block,Rob Block,D,,O,679,,,state_election_office
+2019-TX-state_house-148-special,general,anna-nunez,Anna Nunez,Anna Nunez,D,,O,388,,,state_election_office
+2019-TX-state_house-148-special,general,carol-denson,Carol Denson,Carol Denson,D,,O,334,,,state_election_office
+2019-TX-state_house-148-special,general,alva-trevino,Alva Trevino,Alva Trevino,D,,O,317,,,state_election_office
+2019-TX-state_house-148-special,general,mia-mundy,Mia Mundy,Mia Mundy,D,,O,136,,,state_election_office
+2019-TX-state_house-148-special,general,terah-isaacson,Terah Isaacson,Terah Isaacson,D,,O,90,,,state_election_office
+2019-TX-state_house-148-special,runoff,anna-eastman,Anna Eastman,Anna Eastman,D,,D,4544,,1,state_election_office
+2019-TX-state_house-148-special,runoff,luis-la-rotta,Luis la Rotta,Luis LaRotta,R,,R,2399,,,state_election_office
+2019-TX-state_house-28-special,general,elizabeth-markowitz,Elizabeth Markowitz,Elizabeth Markowitz,D,,D,11356,,,state_election_office
+2019-TX-state_house-28-special,general,gary-gates,Gary Gates,Gary Gates,R,,R,8275,,,state_election_office
+2019-TX-state_house-28-special,general,tricia-krenek,Tricia Krenek,Tricia Krenek,R,,O,5272,,,state_election_office
+2019-TX-state_house-28-special,general,anna-allred,Anna Allred,Anna Allred,R,,O,2705,,,state_election_office
+2019-TX-state_house-28-special,general,gary-hale,Gary Hale,Gary Hale,R,,O,712,,,state_election_office
+2019-TX-state_house-28-special,general,sarah-laningham,Sarah Laningham,Sarah Laningham,R,,O,503,,,state_election_office
+2019-TX-state_house-28-special,general,clinton-purnell,Clinton Purnell,Clinton Purnell,R,,O,256,,,state_election_office
+2019-TX-state_house-28-special,runoff,gary-gates,Gary Gates,Gary Gates,R,,R,17484,,1,state_election_office
+2019-TX-state_house-28-special,runoff,elizabeth-markowitz,Elizabeth Markowitz,Elizabeth Markowitz,D,,D,12629,,,state_election_office
 2019-TX-state_house-79-special,general,art-fierro,Art Fierro,Art Fierro,D,,D,2521,,1,ballotpedia
 2019-TX-state_house-79-special,general,michiel-noe,Michiel Noe,Michiel Noe,D,,O,1263,,,ballotpedia
 2019-TX-state_house-79-special,general,hans-sassenfeld,Hans Sassenfeld,Hans Sassenfeld,R,,R,948,,,ballotpedia
@@ -1001,8 +1119,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2019-VA-state_house-84,general,karen-powers-mallard,Karen Powers Mallard,Karen Powers Mallard,D,,D,10082,,,klarner_slers
 2019-VA-state_house-85,general,alex-askew,Alex Askew,Alex Quentin Askew,D,,D,12079,,1,klarner_slers
 2019-VA-state_house-85,general,norman-holcomb,Norman Holcomb,Norman Holcomb III,R,,R,11277,,,klarner_slers
-2019-VA-state_house-86,general,ibraheem-sabri-samirah,Ibraheem Sabri Samirah,Ibraheem Sabri Samirah,D,,D,18470,,1,klarner_slers
-2019-VA-state_house-86,general,gregg-garrett-nelson,Gregg Garrett Nelson,Gregg Garrett Nelson,R,,R,2162,,,klarner_slers
+2019-VA-state_house-86,general,ibraheem-sabri-samirah,Ibraheem Sabri Samirah,Ibraheem Sabri Samirah,D,,D,14730,,1,klarner_slers
 2019-VA-state_house-86-special,general,ibraheem-sabri-samirah,Ibraheem Sabri Samirah,Ibraheem Samirah,D,,D,3740,,1,ballotpedia
 2019-VA-state_house-86-special,general,gregg-garrett-nelson,Gregg Garrett Nelson,Gregg Nelson,R,,R,2162,,,ballotpedia
 2019-VA-state_house-86-special,general,connie-haines-hutchinson,Connie Haines Hutchinson,Connie Haines Hutchinson,O,Independent,O,370,,,ballotpedia

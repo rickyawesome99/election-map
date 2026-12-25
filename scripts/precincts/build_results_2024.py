@@ -228,7 +228,15 @@ def medsl_fill(st: str, meta: dict, pids: list[int], wanted: list[str], skip: di
             idx.setdefault((a["county"], m.group(1).lstrip("0") or "0"), i)
     df["county5"] = df["county_fips"].str.zfill(5)
     # Last resort: the trailing 4 characters (TX: MEDSL "1010766" = county key + VTD "0766", anchor "201-0766").
-    df["row"] = [idx.get((c, _key(p)), idx.get((c, str(p).lstrip("0")), idx.get((c, str(p)[-4:]), -1))) for c, p in zip(df["county5"], df["precinct"])]
+    # A lettered precinct ("152180A" in Bexar, "75101N" in Fayette) is on the map under its own letter
+    # ("029-2180A", "149-101N"): the same trailing characters, compared without regard to case.
+    def _row_of(c: str, p: str) -> int:
+        p = str(p)
+        for k in (_key(p), p.lstrip("0"), p[-4:], _key(p[-5:]), _key(p[-4:])):
+            if (c, k) in idx:
+                return idx[(c, k)]
+        return -1
+    df["row"] = [_row_of(c, p) for c, p in zip(df["county5"], df["precinct"])]
     df["letter"] = df["party_simplified"].map({"DEMOCRAT": "D", "REPUBLICAN": "R"}).fillna("O")
     df.loc[df["writein"].str.upper() == "TRUE", "letter"] = "W"
     df["district"] = df["district"].fillna("").str.replace(r"^0+(?=\d)", "", regex=True)
@@ -266,6 +274,72 @@ def medsl_fill(st: str, meta: dict, pids: list[int], wanted: list[str], skip: di
         sums[office] = {"d": sum(d), "r": sum(r), "o": sum(oth), "precincts_with_votes": sum(1 for a, b, c in zip(d, r, oth) if a + b + c > 0),
                         "matched": round(float(matched["votes"].sum()) / total, 4) if total else 0.0, "src": "medsl-2024", "basis": "slot" if office in SLOT_OFFICES else "party"}
     return offices, districts, sums
+
+
+def wisconsin_districts(meta: dict, pids: list[int]) -> dict[str, list[str]]:
+    """District of every Wisconsin ward for the U.S. House, state Senate and Assembly, from the reporting units of
+    the Elections Commission's 2024 ward-by-ward report ("Village of HOBART Wards 1-7" → Hobart's wards 1 to 7;
+    the map names them "HOBART - V 0001"). A ward no unit names keeps a blank."""
+    path = PRE / "raw" / "medsl" / "2024" / "by_state" / "WI.official.parquet"
+    if not path.exists():
+        return {}
+    df = pd.read_parquet(path)
+    df = df[df["office"].isin(["USH", "SLDU", "SLDL"])][["county", "precinct", "office", "district"]].drop_duplicates()
+    def muni(name: str) -> str:  # the two files' spellings: "MT. STERLING" / "MOUNT STERLING", "SAINT LAWRENCE" / "ST. LAWRENCE"
+        k = re.sub(r"[^A-Z]", "", re.sub(r"\bMT\b\.?", "MOUNT", re.sub(r"\bSAINT\b", "ST", name.upper())))
+        return {"FONTANA": "FONTANAONGENEVALAKE"}.get(k, k)
+
+    ward: dict[tuple[str, str, str, int], dict[str, int]] = defaultdict(dict)  # a split ward carries a letter ("011A")
+    for i, p in enumerate(pids):
+        a = meta["precincts"][str(p)]
+        m = re.fullmatch(r"(.+) - ([CTV]) (\d+)([A-Z]?)", a["name"])
+        if m:
+            ward[(a["county"], muni(m.group(1)), m.group(2), int(m.group(3)))][m.group(4)] = i
+    out = {o: [""] * len(pids) for o in ("USH", "SLDU", "SLDL")}
+    units = missed = 0
+    for county, name, office, district in zip(df["county"], df["precinct"], df["office"], df["district"]):
+        m = re.match(r"^(CITY|TOWN|VILLAGE) OF (.+?) WARDS? (.+)$", name)
+        hits: list[int] = []
+        if m:
+            nums: set[tuple[int, str]] = set()
+            for x, lx, y, ly in re.findall(r"(\d+)([A-Z]?)\b(?:\s*-\s*(\d+)([A-Z]?)\b)?", m.group(3)):
+                if y and not lx and int(x) < int(y) < int(x) + 300:
+                    nums |= {(n_, "") for n_ in range(int(x), int(y))} | {(int(y), ly)}
+                else:
+                    nums |= {(int(x), lx)} | ({(int(y), ly)} if y else set())
+            for n_, letter in nums:
+                w = ward.get((county, muni(m.group(2)), m.group(1)[0], n_), {})
+                # the unit's own letter; a unit with no letter is the unlettered ward, or all of a ward the map holds only in parts
+                hits += [w[letter]] if letter in w else list(w.values()) if not letter else []
+        units += 1
+        missed += not hits
+        for i in hits:
+            out[office][i] = str(int(district)).zfill(3 if office == "SLDL" else 2)
+    print(f"  WI districts from the ward-by-ward report: {units} unit lines, {missed} named no ward on the map")
+    # A ward the report names under no unit (17: wards made after the report's list, Greenleaf 2, Beaver Dam 29,
+    # Mauston 8, Brodhead 1 in Rock County among them) takes the district the ward file itself carries for it
+    # (the Legislative Technology Services Bureau's CONG_DIST, SLDL_DIST, SLDU_DIST: equal to the report's on
+    # all but 5 of 7,069 named wards). State Senate only where that district was on the 2024 ballot.
+    layer = rdh_layer("WI")
+    if layer:
+        wf = pyogrio.read_dataframe(layer, read_geometry=False)
+        own = {("55" + str(c).zfill(3), str(l).upper()): (cd, hd, sd) for c, l, cd, hd, sd in zip(wf["COUNTYFP"], wf["LABEL"], wf["CONG_DIST"], wf["SLDL_DIST"], wf["SLDU_DIST"])}
+        on_ballot = {o: {x for x in out[o] if x} for o in out}
+        filled = 0
+        for i, p in enumerate(pids):
+            if out["USH"][i]:
+                continue
+            a = meta["precincts"][str(p)]
+            row = own.get((a["county"], a["name"].upper()))
+            if not row:
+                continue
+            for o, v in zip(("USH", "SLDL", "SLDU"), row):
+                lab = str(int(v)).zfill(3 if o == "SLDL" else 2)
+                if not out[o][i] and lab in on_ballot[o]:
+                    out[o][i] = lab
+            filled += 1
+        print(f"  WI wards the report does not name, given the ward file's own district: {filled}")
+    return out
 
 
 def build_state(st: str) -> dict | None:
@@ -375,6 +449,15 @@ def build_state(st: str) -> dict | None:
         sums.update(ms)
         if mo:
             src.append("medsl-2024")
+
+    if st == "WI":
+        # The RDH file holds party totals per ward and no district. The Elections Commission's ward-by-ward report
+        # (split_official.py WI 2024) files every reporting unit under its contest: each ward takes its unit's district.
+        for o, lab in wisconsin_districts(meta, pids).items():
+            if o in offices:
+                districts[o] = lab
+                sums[o]["districts"] = len({x for x in lab if x})
+        src.append("wi-official-2024")
 
     import crosswalk_log  # the record of how the votes are moved (crosswalk_log.py): read-only, changes no figure
     xlog = crosswalk_log.Log(st, YEAR, "build_results_2024")

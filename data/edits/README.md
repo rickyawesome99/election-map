@@ -13,6 +13,7 @@ The only data files edited by hand. Rules and columns: `docs/data-standard.md`.
 | `candidate_rulings.csv` | same person / different people rulings with their evidence |
 | `party_assignments.csv` | the side a candidate's votes count on where the ballot carries no party (Nebraska) |
 | `candidate_in_race.csv` | which person a spelling means in one race, where two people in a state share it |
+| `explained.csv` | items a check lists that are not errors, each with its cause and source: `check` is the check's name as the report prints it, `item` the race id (sum and winner checks) or the item's text. The build stops on a row that explains nothing any more |
 
 To change the name a person is shown under: `python3 scripts/standard/rename-candidate.py <id> "New Name" "why"`
 (or `--file` with columns id,name,why). It keeps the old name as a spelling, moves the id to the new

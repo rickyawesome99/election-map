@@ -303,7 +303,7 @@ race_id,year,date,state,office,district,post,seats,type,deciding_round,total_vot
 2026-AR-state_house-77,2026,2026-11-03,AR,state_house,77,,1,regular,general,7517,uncontested,,
 2026-AR-state_house-78,2026,2026-11-03,AR,state_house,78,,1,regular,general,10290,uncontested,,
 2026-AR-state_house-79,2026,2026-11-03,AR,state_house,79,,1,regular,general,5704,uncontested,,
-2026-AR-state_house-8,2026,2026-11-03,AR,state_house,8,,1,regular,general,11841,contested,,
+2026-AR-state_house-8,2026,2026-11-03,AR,state_house,8,,1,regular,general,8702,uncontested,,
 2026-AR-state_house-8-special,2026,2026-11-03,AR,state_house,8,,1,special,general,11841,contested,1,flags in the 2026 results file: ap_certified no_counties
 2026-AR-state_house-80,2026,2026-11-03,AR,state_house,80,,1,regular,general,7139,contested,,
 2026-AR-state_house-81,2026,2026-11-03,AR,state_house,81,,1,regular,general,9086,contested,,
@@ -1728,163 +1728,163 @@ race_id,year,date,state,office,district,post,seats,type,deciding_round,total_vot
 2026-IL-house-9,2026,2026-11-03,IL,house,9,,1,regular,general,265706,contested,,
 2026-IL-secretary_of_state,2026,2026-11-03,IL,secretary_of_state,,,1,regular,general,4207576,contested,,
 2026-IL-senate,2026,2026-11-03,IL,senate,,,1,regular,general,4222194,contested,1,
-2026-IL-state_house-1,2026,2026-11-03,IL,state_house,1,,1,regular,general,,no_count,,flags in the 2026 results file: zero_votes
-2026-IL-state_house-10,2026,2026-11-03,IL,state_house,10,,1,regular,general,,no_count,,flags in the 2026 results file: zero_votes
-2026-IL-state_house-100,2026,2026-11-03,IL,state_house,100,,1,regular,general,4627,uncontested,,
-2026-IL-state_house-101,2026,2026-11-03,IL,state_house,101,,1,regular,general,39154,contested,,flags in the 2026 results file: county_sum_off(-35.0%)
-2026-IL-state_house-102,2026,2026-11-03,IL,state_house,102,,1,regular,general,20961,uncontested,,
-2026-IL-state_house-103,2026,2026-11-03,IL,state_house,103,,1,regular,general,,no_count,,flags in the 2026 results file: zero_votes
-2026-IL-state_house-104,2026,2026-11-03,IL,state_house,104,,1,regular,general,36461,contested,,flags in the 2026 results file: county_sum_off(-78.7%)
-2026-IL-state_house-105,2026,2026-11-03,IL,state_house,105,,1,regular,general,16880,uncontested,,
-2026-IL-state_house-106,2026,2026-11-03,IL,state_house,106,,1,regular,general,9424,uncontested,,
-2026-IL-state_house-107,2026,2026-11-03,IL,state_house,107,,1,regular,general,23628,uncontested,,
-2026-IL-state_house-108,2026,2026-11-03,IL,state_house,108,,1,regular,general,16926,uncontested,,
-2026-IL-state_house-109,2026,2026-11-03,IL,state_house,109,,1,regular,general,4072,uncontested,,
-2026-IL-state_house-11,2026,2026-11-03,IL,state_house,11,,1,regular,general,,no_count,,flags in the 2026 results file: zero_votes
-2026-IL-state_house-110,2026,2026-11-03,IL,state_house,110,,1,regular,general,6279,uncontested,,
-2026-IL-state_house-111,2026,2026-11-03,IL,state_house,111,,1,regular,general,35399,contested,,flags in the 2026 results file: no_counties
-2026-IL-state_house-112,2026,2026-11-03,IL,state_house,112,,1,regular,general,40050,contested,,flags in the 2026 results file: no_counties
-2026-IL-state_house-113,2026,2026-11-03,IL,state_house,113,,1,regular,general,,no_count,,flags in the 2026 results file: zero_votes
-2026-IL-state_house-114,2026,2026-11-03,IL,state_house,114,,1,regular,general,35888,contested,,"flags in the 2026 results file: no_counties; winner: the leader of the count, which is not official (the file names no winner)"
-2026-IL-state_house-115,2026,2026-11-03,IL,state_house,115,,1,regular,general,,no_count,,flags in the 2026 results file: zero_votes
-2026-IL-state_house-116,2026,2026-11-03,IL,state_house,116,,1,regular,general,,no_count,,flags in the 2026 results file: zero_votes
-2026-IL-state_house-117,2026,2026-11-03,IL,state_house,117,,1,regular,general,1220,uncontested,,
-2026-IL-state_house-118,2026,2026-11-03,IL,state_house,118,,1,regular,general,36016,contested,,flags in the 2026 results file: no_counties
-2026-IL-state_house-12,2026,2026-11-03,IL,state_house,12,,1,regular,general,40095,contested,,flags in the 2026 results file: no_counties
-2026-IL-state_house-13,2026,2026-11-03,IL,state_house,13,,1,regular,general,45866,contested,,flags in the 2026 results file: no_counties
-2026-IL-state_house-14,2026,2026-11-03,IL,state_house,14,,1,regular,general,,no_count,,flags in the 2026 results file: zero_votes
-2026-IL-state_house-15,2026,2026-11-03,IL,state_house,15,,1,regular,general,,no_count,,flags in the 2026 results file: zero_votes
-2026-IL-state_house-16,2026,2026-11-03,IL,state_house,16,,1,regular,general,,no_count,,flags in the 2026 results file: zero_votes
-2026-IL-state_house-17,2026,2026-11-03,IL,state_house,17,,1,regular,general,41107,contested,,flags in the 2026 results file: no_counties
-2026-IL-state_house-18,2026,2026-11-03,IL,state_house,18,,1,regular,general,41576,contested,,flags in the 2026 results file: no_counties
-2026-IL-state_house-19,2026,2026-11-03,IL,state_house,19,,1,regular,general,34442,contested,,flags in the 2026 results file: no_counties
-2026-IL-state_house-2,2026,2026-11-03,IL,state_house,2,,1,regular,general,26073,contested,,flags in the 2026 results file: no_counties
-2026-IL-state_house-20,2026,2026-11-03,IL,state_house,20,,1,regular,general,,no_count,,flags in the 2026 results file: zero_votes
-2026-IL-state_house-21,2026,2026-11-03,IL,state_house,21,,1,regular,general,27022,contested,,flags in the 2026 results file: no_counties
-2026-IL-state_house-22,2026,2026-11-03,IL,state_house,22,,1,regular,general,,no_count,,flags in the 2026 results file: zero_votes
-2026-IL-state_house-23,2026,2026-11-03,IL,state_house,23,,1,regular,general,,no_count,,flags in the 2026 results file: zero_votes
-2026-IL-state_house-24,2026,2026-11-03,IL,state_house,24,,1,regular,general,,no_count,,flags in the 2026 results file: zero_votes
-2026-IL-state_house-25,2026,2026-11-03,IL,state_house,25,,1,regular,general,28903,contested,,flags in the 2026 results file: no_counties
-2026-IL-state_house-26,2026,2026-11-03,IL,state_house,26,,1,regular,general,,no_count,,flags in the 2026 results file: zero_votes
-2026-IL-state_house-27,2026,2026-11-03,IL,state_house,27,,1,regular,general,,no_count,,flags in the 2026 results file: zero_votes
-2026-IL-state_house-28,2026,2026-11-03,IL,state_house,28,,1,regular,general,,no_count,,flags in the 2026 results file: zero_votes
-2026-IL-state_house-29,2026,2026-11-03,IL,state_house,29,,1,regular,general,3402,contested,,
-2026-IL-state_house-3,2026,2026-11-03,IL,state_house,3,,1,regular,general,,no_count,,flags in the 2026 results file: zero_votes
-2026-IL-state_house-30,2026,2026-11-03,IL,state_house,30,,1,regular,general,,no_count,,flags in the 2026 results file: zero_votes
-2026-IL-state_house-31,2026,2026-11-03,IL,state_house,31,,1,regular,general,,no_count,,flags in the 2026 results file: zero_votes
-2026-IL-state_house-32,2026,2026-11-03,IL,state_house,32,,1,regular,general,,no_count,,flags in the 2026 results file: zero_votes
-2026-IL-state_house-33,2026,2026-11-03,IL,state_house,33,,1,regular,general,,no_count,,flags in the 2026 results file: zero_votes
-2026-IL-state_house-34,2026,2026-11-03,IL,state_house,34,,1,regular,general,3878,uncontested,,
-2026-IL-state_house-35,2026,2026-11-03,IL,state_house,35,,1,regular,general,40260,contested,,flags in the 2026 results file: no_counties
-2026-IL-state_house-36,2026,2026-11-03,IL,state_house,36,,1,regular,general,34114,contested,,flags in the 2026 results file: no_counties
-2026-IL-state_house-37,2026,2026-11-03,IL,state_house,37,,1,regular,general,,no_count,,flags in the 2026 results file: zero_votes
-2026-IL-state_house-38,2026,2026-11-03,IL,state_house,38,,1,regular,general,,no_count,,flags in the 2026 results file: zero_votes
-2026-IL-state_house-39,2026,2026-11-03,IL,state_house,39,,1,regular,general,30535,contested,,flags in the 2026 results file: no_counties
-2026-IL-state_house-4,2026,2026-11-03,IL,state_house,4,,1,regular,general,,no_count,,flags in the 2026 results file: zero_votes
-2026-IL-state_house-40,2026,2026-11-03,IL,state_house,40,,1,regular,general,,no_count,,flags in the 2026 results file: zero_votes
-2026-IL-state_house-41,2026,2026-11-03,IL,state_house,41,,1,regular,general,41904,contested,,flags in the 2026 results file: no_counties
-2026-IL-state_house-42,2026,2026-11-03,IL,state_house,42,,1,regular,general,43790,contested,,flags in the 2026 results file: no_counties
-2026-IL-state_house-43,2026,2026-11-03,IL,state_house,43,,1,regular,general,,no_count,,flags in the 2026 results file: zero_votes
-2026-IL-state_house-44,2026,2026-11-03,IL,state_house,44,,1,regular,general,25045,contested,,flags in the 2026 results file: no_counties
-2026-IL-state_house-45,2026,2026-11-03,IL,state_house,45,,1,regular,general,42084,contested,,flags in the 2026 results file: no_counties
-2026-IL-state_house-46,2026,2026-11-03,IL,state_house,46,,1,regular,general,31138,contested,,flags in the 2026 results file: no_counties
-2026-IL-state_house-47,2026,2026-11-03,IL,state_house,47,,1,regular,general,45595,contested,,flags in the 2026 results file: no_counties
-2026-IL-state_house-48,2026,2026-11-03,IL,state_house,48,,1,regular,general,37074,contested,,flags in the 2026 results file: no_counties
-2026-IL-state_house-49,2026,2026-11-03,IL,state_house,49,,1,regular,general,33055,contested,,flags in the 2026 results file: no_counties
-2026-IL-state_house-5,2026,2026-11-03,IL,state_house,5,,1,regular,general,,no_count,,flags in the 2026 results file: zero_votes
-2026-IL-state_house-50,2026,2026-11-03,IL,state_house,50,,1,regular,general,,no_count,,flags in the 2026 results file: zero_votes
-2026-IL-state_house-51,2026,2026-11-03,IL,state_house,51,,1,regular,general,43816,contested,,flags in the 2026 results file: no_counties
-2026-IL-state_house-52,2026,2026-11-03,IL,state_house,52,,1,regular,general,46048,contested,,flags in the 2026 results file: no_counties
-2026-IL-state_house-53,2026,2026-11-03,IL,state_house,53,,1,regular,general,33426,contested,,flags in the 2026 results file: no_counties
-2026-IL-state_house-54,2026,2026-11-03,IL,state_house,54,,1,regular,general,36648,contested,,flags in the 2026 results file: no_counties
-2026-IL-state_house-55,2026,2026-11-03,IL,state_house,55,,1,regular,general,30116,contested,,flags in the 2026 results file: no_counties
-2026-IL-state_house-56,2026,2026-11-03,IL,state_house,56,,1,regular,general,28394,contested,,flags in the 2026 results file: no_counties
-2026-IL-state_house-57,2026,2026-11-03,IL,state_house,57,,1,regular,general,35615,contested,,flags in the 2026 results file: no_counties
-2026-IL-state_house-58,2026,2026-11-03,IL,state_house,58,,1,regular,general,,no_count,,flags in the 2026 results file: zero_votes
-2026-IL-state_house-59,2026,2026-11-03,IL,state_house,59,,1,regular,general,,no_count,,flags in the 2026 results file: zero_votes
-2026-IL-state_house-6,2026,2026-11-03,IL,state_house,6,,1,regular,general,,no_count,,flags in the 2026 results file: zero_votes
-2026-IL-state_house-60,2026,2026-11-03,IL,state_house,60,,1,regular,general,,no_count,,flags in the 2026 results file: zero_votes
-2026-IL-state_house-61,2026,2026-11-03,IL,state_house,61,,1,regular,general,34373,contested,,flags in the 2026 results file: no_counties
-2026-IL-state_house-62,2026,2026-11-03,IL,state_house,62,,1,regular,general,,no_count,,flags in the 2026 results file: zero_votes
-2026-IL-state_house-63,2026,2026-11-03,IL,state_house,63,,1,regular,general,,no_count,,flags in the 2026 results file: zero_votes
-2026-IL-state_house-64,2026,2026-11-03,IL,state_house,64,,1,regular,general,40385,contested,,flags in the 2026 results file: no_counties
-2026-IL-state_house-65,2026,2026-11-03,IL,state_house,65,,1,regular,general,45862,contested,,flags in the 2026 results file: no_counties
-2026-IL-state_house-66,2026,2026-11-03,IL,state_house,66,,1,regular,general,38230,contested,,flags in the 2026 results file: no_counties
-2026-IL-state_house-67,2026,2026-11-03,IL,state_house,67,,1,regular,general,,no_count,,flags in the 2026 results file: zero_votes
-2026-IL-state_house-68,2026,2026-11-03,IL,state_house,68,,1,regular,general,33134,contested,,flags in the 2026 results file: county_sum_off(-79.9%)
-2026-IL-state_house-69,2026,2026-11-03,IL,state_house,69,,1,regular,general,40953,contested,,flags in the 2026 results file: county_sum_off(-76.4%)
-2026-IL-state_house-7,2026,2026-11-03,IL,state_house,7,,1,regular,general,,no_count,,flags in the 2026 results file: zero_votes
-2026-IL-state_house-70,2026,2026-11-03,IL,state_house,70,,1,regular,general,45920,contested,,"flags in the 2026 results file: no_counties; winner: the leader of the count, which is not official (the file names no winner)"
-2026-IL-state_house-71,2026,2026-11-03,IL,state_house,71,,1,regular,general,36494,contested,,flags in the 2026 results file: county_sum_off(-95.0%)
-2026-IL-state_house-72,2026,2026-11-03,IL,state_house,72,,1,regular,general,,no_count,,flags in the 2026 results file: zero_votes
-2026-IL-state_house-73,2026,2026-11-03,IL,state_house,73,,1,regular,general,43671,contested,,flags in the 2026 results file: county_sum_off(-59.9%)
-2026-IL-state_house-74,2026,2026-11-03,IL,state_house,74,,1,regular,general,37244,contested,,flags in the 2026 results file: county_sum_off(-19.7%)
-2026-IL-state_house-75,2026,2026-11-03,IL,state_house,75,,1,regular,general,41083,contested,,flags in the 2026 results file: no_counties
-2026-IL-state_house-76,2026,2026-11-03,IL,state_house,76,,1,regular,general,36097,contested,,flags in the 2026 results file: county_sum_off(-91.3%)
-2026-IL-state_house-77,2026,2026-11-03,IL,state_house,77,,1,regular,general,22580,contested,,flags in the 2026 results file: no_counties
-2026-IL-state_house-78,2026,2026-11-03,IL,state_house,78,,1,regular,general,41769,contested,,flags in the 2026 results file: no_counties
-2026-IL-state_house-79,2026,2026-11-03,IL,state_house,79,,1,regular,general,17617,uncontested,,
-2026-IL-state_house-8,2026,2026-11-03,IL,state_house,8,,1,regular,general,,no_count,,flags in the 2026 results file: zero_votes
-2026-IL-state_house-80,2026,2026-11-03,IL,state_house,80,,1,regular,general,34373,contested,,flags in the 2026 results file: no_counties
-2026-IL-state_house-81,2026,2026-11-03,IL,state_house,81,,1,regular,general,45180,contested,,flags in the 2026 results file: no_counties
-2026-IL-state_house-82,2026,2026-11-03,IL,state_house,82,,1,regular,general,,no_count,,flags in the 2026 results file: zero_votes
-2026-IL-state_house-83,2026,2026-11-03,IL,state_house,83,,1,regular,general,41171,contested,,flags in the 2026 results file: no_counties
-2026-IL-state_house-84,2026,2026-11-03,IL,state_house,84,,1,regular,general,31663,contested,,flags in the 2026 results file: no_counties
-2026-IL-state_house-85,2026,2026-11-03,IL,state_house,85,,1,regular,general,32581,contested,,flags in the 2026 results file: no_counties
-2026-IL-state_house-86,2026,2026-11-03,IL,state_house,86,,1,regular,general,,no_count,,flags in the 2026 results file: zero_votes
-2026-IL-state_house-87,2026,2026-11-03,IL,state_house,87,,1,regular,general,30986,uncontested,,
-2026-IL-state_house-88,2026,2026-11-03,IL,state_house,88,,1,regular,general,17028,uncontested,,
-2026-IL-state_house-89,2026,2026-11-03,IL,state_house,89,,1,regular,general,19935,uncontested,,
-2026-IL-state_house-9,2026,2026-11-03,IL,state_house,9,,1,regular,general,,no_count,,flags in the 2026 results file: zero_votes
-2026-IL-state_house-90,2026,2026-11-03,IL,state_house,90,,1,regular,general,8532,uncontested,,
-2026-IL-state_house-91,2026,2026-11-03,IL,state_house,91,,1,regular,general,4482,uncontested,,
-2026-IL-state_house-92,2026,2026-11-03,IL,state_house,92,,1,regular,general,,no_count,,flags in the 2026 results file: zero_votes
-2026-IL-state_house-93,2026,2026-11-03,IL,state_house,93,,1,regular,general,8788,uncontested,,
-2026-IL-state_house-94,2026,2026-11-03,IL,state_house,94,,1,regular,general,7730,uncontested,,
-2026-IL-state_house-95,2026,2026-11-03,IL,state_house,95,,1,regular,general,1932,uncontested,,
-2026-IL-state_house-96,2026,2026-11-03,IL,state_house,96,,1,regular,general,10634,uncontested,,
-2026-IL-state_house-97,2026,2026-11-03,IL,state_house,97,,1,regular,general,38927,contested,,flags in the 2026 results file: no_counties
-2026-IL-state_house-98,2026,2026-11-03,IL,state_house,98,,1,regular,general,34366,contested,,flags in the 2026 results file: no_counties
-2026-IL-state_house-99,2026,2026-11-03,IL,state_house,99,,1,regular,general,,no_count,,flags in the 2026 results file: zero_votes
-2026-IL-state_senate-11,2026,2026-11-03,IL,state_senate,11,,1,regular,general,,no_count,,flags in the 2026 results file: zero_votes
-2026-IL-state_senate-12,2026,2026-11-03,IL,state_senate,12,,1,regular,general,,no_count,,flags in the 2026 results file: zero_votes
-2026-IL-state_senate-14,2026,2026-11-03,IL,state_senate,14,,1,regular,general,65413,contested,,flags in the 2026 results file: no_counties
-2026-IL-state_senate-15,2026,2026-11-03,IL,state_senate,15,,1,regular,general,3445,uncontested,,
-2026-IL-state_senate-17,2026,2026-11-03,IL,state_senate,17,,1,regular,general,65548,contested,,flags in the 2026 results file: county_sum_off(-90.7%)
-2026-IL-state_senate-18,2026,2026-11-03,IL,state_senate,18,,1,regular,general,74811,contested,,flags in the 2026 results file: no_counties
-2026-IL-state_senate-2,2026,2026-11-03,IL,state_senate,2,,1,regular,general,,no_count,,flags in the 2026 results file: zero_votes
-2026-IL-state_senate-20,2026,2026-11-03,IL,state_senate,20,,1,regular,general,,no_count,,flags in the 2026 results file: zero_votes
-2026-IL-state_senate-21,2026,2026-11-03,IL,state_senate,21,,1,regular,general,85823,contested,,flags in the 2026 results file: no_counties
-2026-IL-state_senate-23,2026,2026-11-03,IL,state_senate,23,,1,regular,general,73173,contested,,flags in the 2026 results file: no_counties
-2026-IL-state_senate-24,2026,2026-11-03,IL,state_senate,24,,1,regular,general,82947,contested,,flags in the 2026 results file: no_counties
-2026-IL-state_senate-26,2026,2026-11-03,IL,state_senate,26,,1,regular,general,90105,contested,,flags in the 2026 results file: no_counties
-2026-IL-state_senate-27,2026,2026-11-03,IL,state_senate,27,,1,regular,general,70072,contested,,flags in the 2026 results file: no_counties
-2026-IL-state_senate-29,2026,2026-11-03,IL,state_senate,29,,1,regular,general,77356,contested,,flags in the 2026 results file: no_counties
-2026-IL-state_senate-3,2026,2026-11-03,IL,state_senate,3,,1,regular,general,,no_count,,flags in the 2026 results file: zero_votes
-2026-IL-state_senate-30,2026,2026-11-03,IL,state_senate,30,,1,regular,general,,no_count,,flags in the 2026 results file: zero_votes
-2026-IL-state_senate-32,2026,2026-11-03,IL,state_senate,32,,1,regular,general,81196,contested,,flags in the 2026 results file: no_counties
-2026-IL-state_senate-33,2026,2026-11-03,IL,state_senate,33,,1,regular,general,84024,contested,,flags in the 2026 results file: no_counties
-2026-IL-state_senate-35,2026,2026-11-03,IL,state_senate,35,,1,regular,general,86893,contested,,flags in the 2026 results file: county_sum_off(-88.8%)
-2026-IL-state_senate-36,2026,2026-11-03,IL,state_senate,36,,1,regular,general,70208,contested,,flags in the 2026 results file: county_sum_off(-97.4%)
-2026-IL-state_senate-38,2026,2026-11-03,IL,state_senate,38,,1,regular,general,77534,contested,,flags in the 2026 results file: county_sum_off(-95.9%)
-2026-IL-state_senate-39,2026,2026-11-03,IL,state_senate,39,,1,regular,general,,no_count,,flags in the 2026 results file: zero_votes
-2026-IL-state_senate-41,2026,2026-11-03,IL,state_senate,41,,1,regular,general,,no_count,,flags in the 2026 results file: zero_votes
-2026-IL-state_senate-42,2026,2026-11-03,IL,state_senate,42,,1,regular,general,72883,contested,,flags in the 2026 results file: no_counties
-2026-IL-state_senate-44,2026,2026-11-03,IL,state_senate,44,,1,regular,general,48601,uncontested,,
-2026-IL-state_senate-45,2026,2026-11-03,IL,state_senate,45,,1,regular,general,84289,contested,,flags in the 2026 results file: county_sum_off(-56.9%)
-2026-IL-state_senate-47,2026,2026-11-03,IL,state_senate,47,,1,regular,general,16600,uncontested,,
-2026-IL-state_senate-48,2026,2026-11-03,IL,state_senate,48,,1,regular,general,76516,contested,,flags in the 2026 results file: county_sum_off(-78.2%)
-2026-IL-state_senate-5,2026,2026-11-03,IL,state_senate,5,,1,regular,general,,no_count,,flags in the 2026 results file: zero_votes
-2026-IL-state_senate-50,2026,2026-11-03,IL,state_senate,50,,1,regular,general,4652,uncontested,,
-2026-IL-state_senate-51,2026,2026-11-03,IL,state_senate,51,,1,regular,general,42359,uncontested,,
-2026-IL-state_senate-53,2026,2026-11-03,IL,state_senate,53,,1,regular,general,26202,uncontested,,
-2026-IL-state_senate-54,2026,2026-11-03,IL,state_senate,54,,1,regular,general,40980,uncontested,,
-2026-IL-state_senate-56,2026,2026-11-03,IL,state_senate,56,,1,regular,general,75690,contested,,flags in the 2026 results file: no_counties
-2026-IL-state_senate-57,2026,2026-11-03,IL,state_senate,57,,1,regular,general,74739,contested,,flags in the 2026 results file: no_counties
-2026-IL-state_senate-59,2026,2026-11-03,IL,state_senate,59,,1,regular,general,74259,contested,,flags in the 2026 results file: county_sum_off(-98.1%)
-2026-IL-state_senate-6,2026,2026-11-03,IL,state_senate,6,,1,regular,general,,no_count,,flags in the 2026 results file: zero_votes
-2026-IL-state_senate-8,2026,2026-11-03,IL,state_senate,8,,1,regular,general,60799,contested,,flags in the 2026 results file: no_counties
-2026-IL-state_senate-9,2026,2026-11-03,IL,state_senate,9,,1,regular,general,83119,contested,,flags in the 2026 results file: no_counties
+2026-IL-state_house-1,2026,2026-11-03,IL,state_house,1,,1,regular,general,17019,uncontested,,
+2026-IL-state_house-10,2026,2026-11-03,IL,state_house,10,,1,regular,general,26902,uncontested,,
+2026-IL-state_house-100,2026,2026-11-03,IL,state_house,100,,1,regular,general,37816,uncontested,,flags in the 2026 results file: differs_from_civicapi
+2026-IL-state_house-101,2026,2026-11-03,IL,state_house,101,,1,regular,general,39513,contested,,flags in the 2026 results file: differs_from_civicapi
+2026-IL-state_house-102,2026,2026-11-03,IL,state_house,102,,1,regular,general,35650,uncontested,,flags in the 2026 results file: differs_from_civicapi
+2026-IL-state_house-103,2026,2026-11-03,IL,state_house,103,,1,regular,general,24294,uncontested,,
+2026-IL-state_house-104,2026,2026-11-03,IL,state_house,104,,1,regular,general,37470,contested,,flags in the 2026 results file: differs_from_civicapi
+2026-IL-state_house-105,2026,2026-11-03,IL,state_house,105,,1,regular,general,33715,uncontested,,flags in the 2026 results file: differs_from_civicapi
+2026-IL-state_house-106,2026,2026-11-03,IL,state_house,106,,1,regular,general,31997,uncontested,,flags in the 2026 results file: differs_from_civicapi
+2026-IL-state_house-107,2026,2026-11-03,IL,state_house,107,,1,regular,general,35844,uncontested,,flags in the 2026 results file: differs_from_civicapi
+2026-IL-state_house-108,2026,2026-11-03,IL,state_house,108,,1,regular,general,35110,uncontested,,flags in the 2026 results file: differs_from_civicapi
+2026-IL-state_house-109,2026,2026-11-03,IL,state_house,109,,1,regular,general,37147,uncontested,,flags in the 2026 results file: differs_from_civicapi
+2026-IL-state_house-11,2026,2026-11-03,IL,state_house,11,,1,regular,general,40773,uncontested,,
+2026-IL-state_house-110,2026,2026-11-03,IL,state_house,110,,1,regular,general,34752,uncontested,,flags in the 2026 results file: differs_from_civicapi
+2026-IL-state_house-111,2026,2026-11-03,IL,state_house,111,,1,regular,general,35527,contested,,
+2026-IL-state_house-112,2026,2026-11-03,IL,state_house,112,,1,regular,general,40203,contested,,
+2026-IL-state_house-113,2026,2026-11-03,IL,state_house,113,,1,regular,general,30448,uncontested,,
+2026-IL-state_house-114,2026,2026-11-03,IL,state_house,114,,1,regular,general,35888,contested,,winner: the leader of the official count (the file names no winner)
+2026-IL-state_house-115,2026,2026-11-03,IL,state_house,115,,1,regular,general,34204,uncontested,,
+2026-IL-state_house-116,2026,2026-11-03,IL,state_house,116,,1,regular,general,33925,uncontested,,
+2026-IL-state_house-117,2026,2026-11-03,IL,state_house,117,,1,regular,general,32935,uncontested,,flags in the 2026 results file: differs_from_civicapi
+2026-IL-state_house-118,2026,2026-11-03,IL,state_house,118,,1,regular,general,36721,contested,,flags in the 2026 results file: differs_from_civicapi
+2026-IL-state_house-12,2026,2026-11-03,IL,state_house,12,,1,regular,general,40099,contested,,
+2026-IL-state_house-13,2026,2026-11-03,IL,state_house,13,,1,regular,general,45868,contested,,
+2026-IL-state_house-14,2026,2026-11-03,IL,state_house,14,,1,regular,general,34783,uncontested,,
+2026-IL-state_house-15,2026,2026-11-03,IL,state_house,15,,1,regular,general,26349,uncontested,,
+2026-IL-state_house-16,2026,2026-11-03,IL,state_house,16,,1,regular,general,22254,uncontested,,
+2026-IL-state_house-17,2026,2026-11-03,IL,state_house,17,,1,regular,general,41107,contested,,
+2026-IL-state_house-18,2026,2026-11-03,IL,state_house,18,,1,regular,general,41576,contested,,
+2026-IL-state_house-19,2026,2026-11-03,IL,state_house,19,,1,regular,general,34442,contested,,
+2026-IL-state_house-2,2026,2026-11-03,IL,state_house,2,,1,regular,general,26073,contested,,
+2026-IL-state_house-20,2026,2026-11-03,IL,state_house,20,,1,regular,general,21237,uncontested,,
+2026-IL-state_house-21,2026,2026-11-03,IL,state_house,21,,1,regular,general,27022,contested,,
+2026-IL-state_house-22,2026,2026-11-03,IL,state_house,22,,1,regular,general,22052,uncontested,,
+2026-IL-state_house-23,2026,2026-11-03,IL,state_house,23,,1,regular,general,12819,uncontested,,
+2026-IL-state_house-24,2026,2026-11-03,IL,state_house,24,,1,regular,general,18495,uncontested,,
+2026-IL-state_house-25,2026,2026-11-03,IL,state_house,25,,1,regular,general,28934,contested,,
+2026-IL-state_house-26,2026,2026-11-03,IL,state_house,26,,1,regular,general,26762,uncontested,,
+2026-IL-state_house-27,2026,2026-11-03,IL,state_house,27,,1,regular,general,29911,uncontested,,
+2026-IL-state_house-28,2026,2026-11-03,IL,state_house,28,,1,regular,general,24847,uncontested,,
+2026-IL-state_house-29,2026,2026-11-03,IL,state_house,29,,1,regular,general,28944,uncontested,,flags in the 2026 results file: differs_from_civicapi
+2026-IL-state_house-3,2026,2026-11-03,IL,state_house,3,,1,regular,general,25097,uncontested,,
+2026-IL-state_house-30,2026,2026-11-03,IL,state_house,30,,1,regular,general,28284,uncontested,,
+2026-IL-state_house-31,2026,2026-11-03,IL,state_house,31,,1,regular,general,24158,uncontested,,
+2026-IL-state_house-32,2026,2026-11-03,IL,state_house,32,,1,regular,general,20077,uncontested,,
+2026-IL-state_house-33,2026,2026-11-03,IL,state_house,33,,1,regular,general,28808,uncontested,,
+2026-IL-state_house-34,2026,2026-11-03,IL,state_house,34,,1,regular,general,29691,uncontested,,flags in the 2026 results file: differs_from_civicapi
+2026-IL-state_house-35,2026,2026-11-03,IL,state_house,35,,1,regular,general,40260,contested,,
+2026-IL-state_house-36,2026,2026-11-03,IL,state_house,36,,1,regular,general,34114,contested,,
+2026-IL-state_house-37,2026,2026-11-03,IL,state_house,37,,1,regular,general,30032,uncontested,,
+2026-IL-state_house-38,2026,2026-11-03,IL,state_house,38,,1,regular,general,34383,uncontested,,
+2026-IL-state_house-39,2026,2026-11-03,IL,state_house,39,,1,regular,general,30535,contested,,
+2026-IL-state_house-4,2026,2026-11-03,IL,state_house,4,,1,regular,general,23493,uncontested,,
+2026-IL-state_house-40,2026,2026-11-03,IL,state_house,40,,1,regular,general,28865,uncontested,,
+2026-IL-state_house-41,2026,2026-11-03,IL,state_house,41,,1,regular,general,41904,contested,,
+2026-IL-state_house-42,2026,2026-11-03,IL,state_house,42,,1,regular,general,43790,contested,,
+2026-IL-state_house-43,2026,2026-11-03,IL,state_house,43,,1,regular,general,18218,uncontested,,
+2026-IL-state_house-44,2026,2026-11-03,IL,state_house,44,,1,regular,general,25045,contested,,
+2026-IL-state_house-45,2026,2026-11-03,IL,state_house,45,,1,regular,general,42084,contested,,
+2026-IL-state_house-46,2026,2026-11-03,IL,state_house,46,,1,regular,general,31138,contested,,
+2026-IL-state_house-47,2026,2026-11-03,IL,state_house,47,,1,regular,general,45595,contested,,
+2026-IL-state_house-48,2026,2026-11-03,IL,state_house,48,,1,regular,general,37074,contested,,
+2026-IL-state_house-49,2026,2026-11-03,IL,state_house,49,,1,regular,general,33055,contested,,
+2026-IL-state_house-5,2026,2026-11-03,IL,state_house,5,,1,regular,general,27658,uncontested,,
+2026-IL-state_house-50,2026,2026-11-03,IL,state_house,50,,1,regular,general,21786,uncontested,,
+2026-IL-state_house-51,2026,2026-11-03,IL,state_house,51,,1,regular,general,43816,contested,,
+2026-IL-state_house-52,2026,2026-11-03,IL,state_house,52,,1,regular,general,46048,contested,,
+2026-IL-state_house-53,2026,2026-11-03,IL,state_house,53,,1,regular,general,33426,contested,,
+2026-IL-state_house-54,2026,2026-11-03,IL,state_house,54,,1,regular,general,36648,contested,,
+2026-IL-state_house-55,2026,2026-11-03,IL,state_house,55,,1,regular,general,30116,contested,,
+2026-IL-state_house-56,2026,2026-11-03,IL,state_house,56,,1,regular,general,28394,contested,,
+2026-IL-state_house-57,2026,2026-11-03,IL,state_house,57,,1,regular,general,35615,contested,,
+2026-IL-state_house-58,2026,2026-11-03,IL,state_house,58,,1,regular,general,33743,uncontested,,
+2026-IL-state_house-59,2026,2026-11-03,IL,state_house,59,,1,regular,general,25818,uncontested,,
+2026-IL-state_house-6,2026,2026-11-03,IL,state_house,6,,1,regular,general,19346,uncontested,,
+2026-IL-state_house-60,2026,2026-11-03,IL,state_house,60,,1,regular,general,18678,uncontested,,
+2026-IL-state_house-61,2026,2026-11-03,IL,state_house,61,,1,regular,general,34373,contested,,
+2026-IL-state_house-62,2026,2026-11-03,IL,state_house,62,,1,regular,general,26361,uncontested,,
+2026-IL-state_house-63,2026,2026-11-03,IL,state_house,63,,1,regular,general,26303,uncontested,,
+2026-IL-state_house-64,2026,2026-11-03,IL,state_house,64,,1,regular,general,40385,contested,,
+2026-IL-state_house-65,2026,2026-11-03,IL,state_house,65,,1,regular,general,45862,contested,,
+2026-IL-state_house-66,2026,2026-11-03,IL,state_house,66,,1,regular,general,38230,contested,,
+2026-IL-state_house-67,2026,2026-11-03,IL,state_house,67,,1,regular,general,21049,uncontested,,
+2026-IL-state_house-68,2026,2026-11-03,IL,state_house,68,,1,regular,general,33086,contested,,
+2026-IL-state_house-69,2026,2026-11-03,IL,state_house,69,,1,regular,general,40939,contested,,
+2026-IL-state_house-7,2026,2026-11-03,IL,state_house,7,,1,regular,general,31929,uncontested,,
+2026-IL-state_house-70,2026,2026-11-03,IL,state_house,70,,1,regular,general,45920,contested,,winner: the leader of the official count (the file names no winner)
+2026-IL-state_house-71,2026,2026-11-03,IL,state_house,71,,1,regular,general,36705,contested,,flags in the 2026 results file: differs_from_civicapi
+2026-IL-state_house-72,2026,2026-11-03,IL,state_house,72,,1,regular,general,26819,uncontested,,
+2026-IL-state_house-73,2026,2026-11-03,IL,state_house,73,,1,regular,general,43972,contested,,flags in the 2026 results file: differs_from_civicapi
+2026-IL-state_house-74,2026,2026-11-03,IL,state_house,74,,1,regular,general,37339,contested,,
+2026-IL-state_house-75,2026,2026-11-03,IL,state_house,75,,1,regular,general,41198,contested,,
+2026-IL-state_house-76,2026,2026-11-03,IL,state_house,76,,1,regular,general,36616,contested,,flags in the 2026 results file: differs_from_civicapi
+2026-IL-state_house-77,2026,2026-11-03,IL,state_house,77,,1,regular,general,22580,contested,,
+2026-IL-state_house-78,2026,2026-11-03,IL,state_house,78,,1,regular,general,42097,contested,,flags in the 2026 results file: differs_from_civicapi
+2026-IL-state_house-79,2026,2026-11-03,IL,state_house,79,,1,regular,general,24591,uncontested,,flags in the 2026 results file: differs_from_civicapi
+2026-IL-state_house-8,2026,2026-11-03,IL,state_house,8,,1,regular,general,26152,uncontested,,
+2026-IL-state_house-80,2026,2026-11-03,IL,state_house,80,,1,regular,general,34373,contested,,
+2026-IL-state_house-81,2026,2026-11-03,IL,state_house,81,,1,regular,general,45180,contested,,
+2026-IL-state_house-82,2026,2026-11-03,IL,state_house,82,,1,regular,general,27518,uncontested,,
+2026-IL-state_house-83,2026,2026-11-03,IL,state_house,83,,1,regular,general,41171,contested,,
+2026-IL-state_house-84,2026,2026-11-03,IL,state_house,84,,1,regular,general,31663,contested,,
+2026-IL-state_house-85,2026,2026-11-03,IL,state_house,85,,1,regular,general,32581,contested,,
+2026-IL-state_house-86,2026,2026-11-03,IL,state_house,86,,1,regular,general,24477,uncontested,,
+2026-IL-state_house-87,2026,2026-11-03,IL,state_house,87,,1,regular,general,34795,uncontested,,flags in the 2026 results file: differs_from_civicapi
+2026-IL-state_house-88,2026,2026-11-03,IL,state_house,88,,1,regular,general,33439,uncontested,,flags in the 2026 results file: differs_from_civicapi
+2026-IL-state_house-89,2026,2026-11-03,IL,state_house,89,,1,regular,general,36087,uncontested,,flags in the 2026 results file: differs_from_civicapi
+2026-IL-state_house-9,2026,2026-11-03,IL,state_house,9,,1,regular,general,23348,uncontested,,
+2026-IL-state_house-90,2026,2026-11-03,IL,state_house,90,,1,regular,general,29385,uncontested,,flags in the 2026 results file: differs_from_civicapi
+2026-IL-state_house-91,2026,2026-11-03,IL,state_house,91,,1,regular,general,29561,uncontested,,flags in the 2026 results file: differs_from_civicapi
+2026-IL-state_house-92,2026,2026-11-03,IL,state_house,92,,1,regular,general,24094,uncontested,,
+2026-IL-state_house-93,2026,2026-11-03,IL,state_house,93,,1,regular,general,29766,uncontested,,flags in the 2026 results file: differs_from_civicapi
+2026-IL-state_house-94,2026,2026-11-03,IL,state_house,94,,1,regular,general,33347,uncontested,,flags in the 2026 results file: differs_from_civicapi
+2026-IL-state_house-95,2026,2026-11-03,IL,state_house,95,,1,regular,general,33825,uncontested,,flags in the 2026 results file: differs_from_civicapi
+2026-IL-state_house-96,2026,2026-11-03,IL,state_house,96,,1,regular,general,23756,uncontested,,flags in the 2026 results file: differs_from_civicapi
+2026-IL-state_house-97,2026,2026-11-03,IL,state_house,97,,1,regular,general,38927,contested,,
+2026-IL-state_house-98,2026,2026-11-03,IL,state_house,98,,1,regular,general,34366,contested,,
+2026-IL-state_house-99,2026,2026-11-03,IL,state_house,99,,1,regular,general,31356,uncontested,,
+2026-IL-state_senate-11,2026,2026-11-03,IL,state_senate,11,,1,regular,general,44610,uncontested,,
+2026-IL-state_senate-12,2026,2026-11-03,IL,state_senate,12,,1,regular,general,31760,uncontested,,
+2026-IL-state_senate-14,2026,2026-11-03,IL,state_senate,14,,1,regular,general,65451,contested,,
+2026-IL-state_senate-15,2026,2026-11-03,IL,state_senate,15,,1,regular,general,57632,uncontested,,flags in the 2026 results file: differs_from_civicapi
+2026-IL-state_senate-17,2026,2026-11-03,IL,state_senate,17,,1,regular,general,65634,contested,,
+2026-IL-state_senate-18,2026,2026-11-03,IL,state_senate,18,,1,regular,general,74811,contested,,
+2026-IL-state_senate-2,2026,2026-11-03,IL,state_senate,2,,1,regular,general,48399,uncontested,,
+2026-IL-state_senate-20,2026,2026-11-03,IL,state_senate,20,,1,regular,general,57132,uncontested,,
+2026-IL-state_senate-21,2026,2026-11-03,IL,state_senate,21,,1,regular,general,85823,contested,,
+2026-IL-state_senate-23,2026,2026-11-03,IL,state_senate,23,,1,regular,general,73173,contested,,
+2026-IL-state_senate-24,2026,2026-11-03,IL,state_senate,24,,1,regular,general,82947,contested,,
+2026-IL-state_senate-26,2026,2026-11-03,IL,state_senate,26,,1,regular,general,90105,contested,,
+2026-IL-state_senate-27,2026,2026-11-03,IL,state_senate,27,,1,regular,general,70072,contested,,
+2026-IL-state_senate-29,2026,2026-11-03,IL,state_senate,29,,1,regular,general,77356,contested,,
+2026-IL-state_senate-3,2026,2026-11-03,IL,state_senate,3,,1,regular,general,46894,uncontested,,
+2026-IL-state_senate-30,2026,2026-11-03,IL,state_senate,30,,1,regular,general,44322,uncontested,,
+2026-IL-state_senate-32,2026,2026-11-03,IL,state_senate,32,,1,regular,general,81196,contested,,
+2026-IL-state_senate-33,2026,2026-11-03,IL,state_senate,33,,1,regular,general,84024,contested,,
+2026-IL-state_senate-35,2026,2026-11-03,IL,state_senate,35,,1,regular,general,86879,contested,,
+2026-IL-state_senate-36,2026,2026-11-03,IL,state_senate,36,,1,regular,general,70465,contested,,
+2026-IL-state_senate-38,2026,2026-11-03,IL,state_senate,38,,1,regular,general,78149,contested,,flags in the 2026 results file: differs_from_civicapi
+2026-IL-state_senate-39,2026,2026-11-03,IL,state_senate,39,,1,regular,general,56062,uncontested,,
+2026-IL-state_senate-41,2026,2026-11-03,IL,state_senate,41,,1,regular,general,53606,uncontested,,
+2026-IL-state_senate-42,2026,2026-11-03,IL,state_senate,42,,1,regular,general,72883,contested,,
+2026-IL-state_senate-44,2026,2026-11-03,IL,state_senate,44,,1,regular,general,69058,uncontested,,flags in the 2026 results file: differs_from_civicapi
+2026-IL-state_senate-45,2026,2026-11-03,IL,state_senate,45,,1,regular,general,84095,contested,,
+2026-IL-state_senate-47,2026,2026-11-03,IL,state_senate,47,,1,regular,general,63105,uncontested,,flags in the 2026 results file: differs_from_civicapi
+2026-IL-state_senate-48,2026,2026-11-03,IL,state_senate,48,,1,regular,general,76516,contested,,
+2026-IL-state_senate-5,2026,2026-11-03,IL,state_senate,5,,1,regular,general,51061,uncontested,,
+2026-IL-state_senate-50,2026,2026-11-03,IL,state_senate,50,,1,regular,general,69357,uncontested,,flags in the 2026 results file: differs_from_civicapi
+2026-IL-state_senate-51,2026,2026-11-03,IL,state_senate,51,,1,regular,general,68477,uncontested,,flags in the 2026 results file: differs_from_civicapi
+2026-IL-state_senate-53,2026,2026-11-03,IL,state_senate,53,,1,regular,general,65446,uncontested,,flags in the 2026 results file: differs_from_civicapi
+2026-IL-state_senate-54,2026,2026-11-03,IL,state_senate,54,,1,regular,general,71465,uncontested,,flags in the 2026 results file: differs_from_civicapi
+2026-IL-state_senate-56,2026,2026-11-03,IL,state_senate,56,,1,regular,general,75968,contested,,
+2026-IL-state_senate-57,2026,2026-11-03,IL,state_senate,57,,1,regular,general,74749,contested,,
+2026-IL-state_senate-59,2026,2026-11-03,IL,state_senate,59,,1,regular,general,74984,contested,,flags in the 2026 results file: differs_from_civicapi
+2026-IL-state_senate-6,2026,2026-11-03,IL,state_senate,6,,1,regular,general,76167,uncontested,,
+2026-IL-state_senate-8,2026,2026-11-03,IL,state_senate,8,,1,regular,general,60811,contested,,
+2026-IL-state_senate-9,2026,2026-11-03,IL,state_senate,9,,1,regular,general,83119,contested,,
 2026-IL-treasurer,2026,2026-11-03,IL,treasurer,,,1,regular,general,4166277,contested,,
 2026-IN-auditor,2026,2026-11-03,IN,auditor,,,1,regular,general,1925749,contested,,
 2026-IN-house-1,2026,2026-11-03,IN,house,1,,1,regular,general,225872,contested,1,
@@ -1911,7 +1911,7 @@ race_id,year,date,state,office,district,post,seats,type,deciding_round,total_vot
 2026-IN-state_house-19,2026,2026-11-03,IN,state_house,19,,1,regular,general,24698,contested,,
 2026-IN-state_house-2,2026,2026-11-03,IN,state_house,2,,1,regular,general,12498,uncontested,,
 2026-IN-state_house-20,2026,2026-11-03,IN,state_house,20,,1,regular,general,19187,contested,,
-2026-IN-state_house-21,2026,2026-11-03,IN,state_house,21,,1,regular,general,13050,contested,,flags in the 2026 results file: county_sum_off(-11.8%)
+2026-IN-state_house-21,2026,2026-11-03,IN,state_house,21,,1,regular,general,13050,contested,,
 2026-IN-state_house-22,2026,2026-11-03,IN,state_house,22,,1,regular,general,12716,uncontested,,
 2026-IN-state_house-23,2026,2026-11-03,IN,state_house,23,,1,regular,general,15325,contested,,
 2026-IN-state_house-24,2026,2026-11-03,IN,state_house,24,,1,regular,general,33001,contested,,
@@ -1964,7 +1964,7 @@ race_id,year,date,state,office,district,post,seats,type,deciding_round,total_vot
 2026-IN-state_house-67,2026,2026-11-03,IN,state_house,67,,1,regular,general,18867,contested,,
 2026-IN-state_house-68,2026,2026-11-03,IN,state_house,68,,1,regular,general,19663,contested,,
 2026-IN-state_house-69,2026,2026-11-03,IN,state_house,69,,1,regular,general,16616,contested,,
-2026-IN-state_house-7,2026,2026-11-03,IN,state_house,7,,1,regular,general,20681,contested,,flags in the 2026 results file: county_sum_off(-95.4%)
+2026-IN-state_house-7,2026,2026-11-03,IN,state_house,7,,1,regular,general,20681,contested,,
 2026-IN-state_house-70,2026,2026-11-03,IN,state_house,70,,1,regular,general,23036,contested,,
 2026-IN-state_house-71,2026,2026-11-03,IN,state_house,71,,1,regular,general,19747,contested,,
 2026-IN-state_house-72,2026,2026-11-03,IN,state_house,72,,1,regular,general,23196,contested,,
@@ -1998,7 +1998,7 @@ race_id,year,date,state,office,district,post,seats,type,deciding_round,total_vot
 2026-IN-state_house-98,2026,2026-11-03,IN,state_house,98,,1,regular,general,12019,uncontested,,
 2026-IN-state_house-99,2026,2026-11-03,IN,state_house,99,,1,regular,general,11806,uncontested,,
 2026-IN-state_senate-1,2026,2026-11-03,IN,state_senate,1,,1,regular,general,46467,contested,,
-2026-IN-state_senate-11,2026,2026-11-03,IN,state_senate,11,,1,regular,general,37848,contested,,flags in the 2026 results file: county_sum_off(-67.8%)
+2026-IN-state_senate-11,2026,2026-11-03,IN,state_senate,11,,1,regular,general,37848,contested,,
 2026-IN-state_senate-14,2026,2026-11-03,IN,state_senate,14,,1,regular,general,30255,contested,,
 2026-IN-state_senate-15,2026,2026-11-03,IN,state_senate,15,,1,regular,general,41947,contested,,
 2026-IN-state_senate-17,2026,2026-11-03,IN,state_senate,17,,1,regular,general,35443,contested,,
@@ -2167,125 +2167,125 @@ race_id,year,date,state,office,district,post,seats,type,deciding_round,total_vot
 2026-KY-house-5,2026,2026-11-03,KY,house,5,,1,regular,general,196491,contested,1,
 2026-KY-house-6,2026,2026-11-03,KY,house,6,,1,regular,general,263562,contested,1,
 2026-KY-senate,2026,2026-11-03,KY,senate,,,1,regular,general,1427380,contested,1,
-2026-KY-state_house-1,2026,2026-11-03,KY,state_house,1,,1,regular,general,,no_count,,flags in the 2026 results file: zero_votes
-2026-KY-state_house-10,2026,2026-11-03,KY,state_house,10,,1,regular,general,15654,contested,1,flags in the 2026 results file: ap_certified official_count_zero no_counties
-2026-KY-state_house-100,2026,2026-11-03,KY,state_house,100,,1,regular,general,,no_count,,flags in the 2026 results file: zero_votes
-2026-KY-state_house-11,2026,2026-11-03,KY,state_house,11,,1,regular,general,13467,contested,1,flags in the 2026 results file: ap_certified official_count_zero no_counties
-2026-KY-state_house-12,2026,2026-11-03,KY,state_house,12,,1,regular,general,,no_count,,flags in the 2026 results file: zero_votes
-2026-KY-state_house-13,2026,2026-11-03,KY,state_house,13,,1,regular,general,12811,contested,1,flags in the 2026 results file: ap_certified official_count_zero no_counties
-2026-KY-state_house-14,2026,2026-11-03,KY,state_house,14,,1,regular,general,14042,contested,1,flags in the 2026 results file: ap_certified official_count_zero no_counties
-2026-KY-state_house-15,2026,2026-11-03,KY,state_house,15,,1,regular,general,12947,contested,1,flags in the 2026 results file: ap_certified official_count_zero no_counties
-2026-KY-state_house-16,2026,2026-11-03,KY,state_house,16,,1,regular,general,,no_count,,flags in the 2026 results file: zero_votes
-2026-KY-state_house-17,2026,2026-11-03,KY,state_house,17,,1,regular,general,,no_count,,flags in the 2026 results file: zero_votes
-2026-KY-state_house-18,2026,2026-11-03,KY,state_house,18,,1,regular,general,,no_count,,flags in the 2026 results file: zero_votes
-2026-KY-state_house-19,2026,2026-11-03,KY,state_house,19,,1,regular,general,,no_count,,flags in the 2026 results file: zero_votes
-2026-KY-state_house-2,2026,2026-11-03,KY,state_house,2,,1,regular,general,,no_count,,flags in the 2026 results file: zero_votes
-2026-KY-state_house-20,2026,2026-11-03,KY,state_house,20,,1,regular,general,,no_count,,flags in the 2026 results file: zero_votes
-2026-KY-state_house-21,2026,2026-11-03,KY,state_house,21,,1,regular,general,,no_count,,flags in the 2026 results file: zero_votes
-2026-KY-state_house-22,2026,2026-11-03,KY,state_house,22,,1,regular,general,,no_count,,flags in the 2026 results file: zero_votes
-2026-KY-state_house-23,2026,2026-11-03,KY,state_house,23,,1,regular,general,,no_count,,flags in the 2026 results file: zero_votes
-2026-KY-state_house-24,2026,2026-11-03,KY,state_house,24,,1,regular,general,13625,contested,1,flags in the 2026 results file: ap_certified official_count_zero no_counties
-2026-KY-state_house-25,2026,2026-11-03,KY,state_house,25,,1,regular,general,13125,contested,1,flags in the 2026 results file: ap_certified official_count_zero no_counties
-2026-KY-state_house-26,2026,2026-11-03,KY,state_house,26,,1,regular,general,,no_count,,flags in the 2026 results file: zero_votes
-2026-KY-state_house-27,2026,2026-11-03,KY,state_house,27,,1,regular,general,12236,contested,1,flags in the 2026 results file: ap_certified official_count_zero no_counties
-2026-KY-state_house-28,2026,2026-11-03,KY,state_house,28,,1,regular,general,13206,contested,1,flags in the 2026 results file: ap_certified official_count_zero no_counties
-2026-KY-state_house-29,2026,2026-11-03,KY,state_house,29,,1,regular,general,18243,contested,1,flags in the 2026 results file: ap_certified official_count_zero no_counties
-2026-KY-state_house-3,2026,2026-11-03,KY,state_house,3,,1,regular,general,13695,contested,1,flags in the 2026 results file: ap_certified official_count_zero no_counties
-2026-KY-state_house-30,2026,2026-11-03,KY,state_house,30,,1,regular,general,,no_count,,flags in the 2026 results file: zero_votes
-2026-KY-state_house-31,2026,2026-11-03,KY,state_house,31,,1,regular,general,18200,contested,1,flags in the 2026 results file: ap_certified official_count_zero no_counties
-2026-KY-state_house-32,2026,2026-11-03,KY,state_house,32,,1,regular,general,,no_count,,flags in the 2026 results file: zero_votes
-2026-KY-state_house-33,2026,2026-11-03,KY,state_house,33,,1,regular,general,19180,contested,1,flags in the 2026 results file: ap_certified official_count_zero no_counties
-2026-KY-state_house-34,2026,2026-11-03,KY,state_house,34,,1,regular,general,21460,contested,1,flags in the 2026 results file: ap_certified official_count_zero no_counties
-2026-KY-state_house-35,2026,2026-11-03,KY,state_house,35,,1,regular,general,9565,contested,1,flags in the 2026 results file: ap_certified official_count_zero no_counties
-2026-KY-state_house-36,2026,2026-11-03,KY,state_house,36,,1,regular,general,20679,contested,1,flags in the 2026 results file: ap_certified official_count_zero no_counties
-2026-KY-state_house-37,2026,2026-11-03,KY,state_house,37,,1,regular,general,,no_count,,flags in the 2026 results file: zero_votes
-2026-KY-state_house-38,2026,2026-11-03,KY,state_house,38,,1,regular,general,12164,contested,1,flags in the 2026 results file: ap_certified official_count_zero no_counties
-2026-KY-state_house-39,2026,2026-11-03,KY,state_house,39,,1,regular,general,15476,contested,1,flags in the 2026 results file: ap_certified official_count_zero no_counties
-2026-KY-state_house-4,2026,2026-11-03,KY,state_house,4,,1,regular,general,,no_count,,flags in the 2026 results file: zero_votes
-2026-KY-state_house-40,2026,2026-11-03,KY,state_house,40,,1,regular,general,,no_count,,flags in the 2026 results file: zero_votes
-2026-KY-state_house-41,2026,2026-11-03,KY,state_house,41,,1,regular,general,,no_count,,flags in the 2026 results file: zero_votes
-2026-KY-state_house-42,2026,2026-11-03,KY,state_house,42,,1,regular,general,,no_count,,flags in the 2026 results file: zero_votes
-2026-KY-state_house-43,2026,2026-11-03,KY,state_house,43,,1,regular,general,9545,uncontested,1,flags in the 2026 results file: ap_certified official_count_zero no_counties
-2026-KY-state_house-44,2026,2026-11-03,KY,state_house,44,,1,regular,general,,no_count,,flags in the 2026 results file: zero_votes
-2026-KY-state_house-45,2026,2026-11-03,KY,state_house,45,,1,regular,general,20640,contested,1,flags in the 2026 results file: ap_certified official_count_zero no_counties
-2026-KY-state_house-46,2026,2026-11-03,KY,state_house,46,,1,regular,general,15492,contested,1,flags in the 2026 results file: ap_certified official_count_zero no_counties
-2026-KY-state_house-47,2026,2026-11-03,KY,state_house,47,,1,regular,general,,no_count,,flags in the 2026 results file: zero_votes
-2026-KY-state_house-48,2026,2026-11-03,KY,state_house,48,,1,regular,general,22081,contested,1,flags in the 2026 results file: ap_certified official_count_zero no_counties
-2026-KY-state_house-49,2026,2026-11-03,KY,state_house,49,,1,regular,general,,no_count,,flags in the 2026 results file: zero_votes
-2026-KY-state_house-5,2026,2026-11-03,KY,state_house,5,,1,regular,general,,no_count,,flags in the 2026 results file: zero_votes
-2026-KY-state_house-50,2026,2026-11-03,KY,state_house,50,,1,regular,general,15979,contested,1,flags in the 2026 results file: ap_certified official_count_zero no_counties
-2026-KY-state_house-51,2026,2026-11-03,KY,state_house,51,,1,regular,general,,no_count,,flags in the 2026 results file: zero_votes
-2026-KY-state_house-52,2026,2026-11-03,KY,state_house,52,,1,regular,general,,no_count,,flags in the 2026 results file: zero_votes
-2026-KY-state_house-53,2026,2026-11-03,KY,state_house,53,,1,regular,general,,no_count,,flags in the 2026 results file: zero_votes
-2026-KY-state_house-54,2026,2026-11-03,KY,state_house,54,,1,regular,general,,no_count,,flags in the 2026 results file: zero_votes
-2026-KY-state_house-55,2026,2026-11-03,KY,state_house,55,,1,regular,general,16070,contested,1,flags in the 2026 results file: ap_certified official_count_zero no_counties
-2026-KY-state_house-56,2026,2026-11-03,KY,state_house,56,,1,regular,general,19114,contested,1,flags in the 2026 results file: ap_certified official_count_zero no_counties
-2026-KY-state_house-57,2026,2026-11-03,KY,state_house,57,,1,regular,general,,no_count,,flags in the 2026 results file: zero_votes
-2026-KY-state_house-58,2026,2026-11-03,KY,state_house,58,,1,regular,general,16952,contested,1,flags in the 2026 results file: ap_certified official_count_zero no_counties
-2026-KY-state_house-59,2026,2026-11-03,KY,state_house,59,,1,regular,general,18760,contested,1,flags in the 2026 results file: ap_certified official_count_zero no_counties
-2026-KY-state_house-6,2026,2026-11-03,KY,state_house,6,,1,regular,general,,no_count,,flags in the 2026 results file: zero_votes
-2026-KY-state_house-60,2026,2026-11-03,KY,state_house,60,,1,regular,general,16432,contested,1,flags in the 2026 results file: ap_certified official_count_zero no_counties
-2026-KY-state_house-61,2026,2026-11-03,KY,state_house,61,,1,regular,general,,no_count,,flags in the 2026 results file: zero_votes
-2026-KY-state_house-62,2026,2026-11-03,KY,state_house,62,,1,regular,general,16146,contested,1,flags in the 2026 results file: ap_certified official_count_zero no_counties
-2026-KY-state_house-63,2026,2026-11-03,KY,state_house,63,,1,regular,general,,no_count,,flags in the 2026 results file: zero_votes
-2026-KY-state_house-64,2026,2026-11-03,KY,state_house,64,,1,regular,general,14778,contested,1,flags in the 2026 results file: ap_certified official_count_zero no_counties
-2026-KY-state_house-65,2026,2026-11-03,KY,state_house,65,,1,regular,general,14417,contested,1,flags in the 2026 results file: ap_certified official_count_zero no_counties
-2026-KY-state_house-66,2026,2026-11-03,KY,state_house,66,,1,regular,general,15546,contested,1,flags in the 2026 results file: ap_certified official_count_zero no_counties
-2026-KY-state_house-67,2026,2026-11-03,KY,state_house,67,,1,regular,general,14055,contested,1,flags in the 2026 results file: ap_certified official_count_zero no_counties
-2026-KY-state_house-68,2026,2026-11-03,KY,state_house,68,,1,regular,general,18240,contested,1,flags in the 2026 results file: ap_certified official_count_zero no_counties
-2026-KY-state_house-69,2026,2026-11-03,KY,state_house,69,,1,regular,general,11625,contested,1,flags in the 2026 results file: ap_certified official_count_zero no_counties
-2026-KY-state_house-7,2026,2026-11-03,KY,state_house,7,,1,regular,general,14700,contested,1,flags in the 2026 results file: ap_certified official_count_zero no_counties
-2026-KY-state_house-70,2026,2026-11-03,KY,state_house,70,,1,regular,general,15794,contested,1,flags in the 2026 results file: ap_certified official_count_zero no_counties
-2026-KY-state_house-71,2026,2026-11-03,KY,state_house,71,,1,regular,general,1014,uncontested,,
-2026-KY-state_house-72,2026,2026-11-03,KY,state_house,72,,1,regular,general,,no_count,,flags in the 2026 results file: zero_votes
-2026-KY-state_house-73,2026,2026-11-03,KY,state_house,73,,1,regular,general,15780,contested,1,flags in the 2026 results file: ap_certified official_count_zero no_counties
-2026-KY-state_house-74,2026,2026-11-03,KY,state_house,74,,1,regular,general,,no_count,,flags in the 2026 results file: zero_votes
-2026-KY-state_house-75,2026,2026-11-03,KY,state_house,75,,1,regular,general,12237,contested,1,flags in the 2026 results file: ap_certified official_count_zero no_counties
-2026-KY-state_house-76,2026,2026-11-03,KY,state_house,76,,1,regular,general,16270,contested,1,flags in the 2026 results file: ap_certified official_count_zero no_counties
-2026-KY-state_house-77,2026,2026-11-03,KY,state_house,77,,1,regular,general,14338,contested,1,flags in the 2026 results file: ap_certified official_count_zero no_counties
-2026-KY-state_house-78,2026,2026-11-03,KY,state_house,78,,1,regular,general,,no_count,,flags in the 2026 results file: zero_votes
-2026-KY-state_house-79,2026,2026-11-03,KY,state_house,79,,1,regular,general,,no_count,,flags in the 2026 results file: zero_votes
-2026-KY-state_house-8,2026,2026-11-03,KY,state_house,8,,1,regular,general,,no_count,,flags in the 2026 results file: zero_votes
-2026-KY-state_house-80,2026,2026-11-03,KY,state_house,80,,1,regular,general,12806,contested,1,flags in the 2026 results file: ap_certified official_count_zero no_counties
-2026-KY-state_house-81,2026,2026-11-03,KY,state_house,81,,1,regular,general,15712,contested,1,flags in the 2026 results file: ap_certified official_count_zero no_counties
-2026-KY-state_house-82,2026,2026-11-03,KY,state_house,82,,1,regular,general,1241,uncontested,,
-2026-KY-state_house-83,2026,2026-11-03,KY,state_house,83,,1,regular,general,,no_count,,flags in the 2026 results file: zero_votes
-2026-KY-state_house-84,2026,2026-11-03,KY,state_house,84,,1,regular,general,,no_count,,flags in the 2026 results file: zero_votes
-2026-KY-state_house-85,2026,2026-11-03,KY,state_house,85,,1,regular,general,3553,uncontested,,
-2026-KY-state_house-86,2026,2026-11-03,KY,state_house,86,,1,regular,general,2311,uncontested,,
-2026-KY-state_house-87,2026,2026-11-03,KY,state_house,87,,1,regular,general,,no_count,,flags in the 2026 results file: zero_votes
-2026-KY-state_house-88,2026,2026-11-03,KY,state_house,88,,1,regular,general,14659,contested,1,flags in the 2026 results file: ap_certified official_count_zero no_counties
-2026-KY-state_house-89,2026,2026-11-03,KY,state_house,89,,1,regular,general,1435,uncontested,,
-2026-KY-state_house-9,2026,2026-11-03,KY,state_house,9,,1,regular,general,,no_count,,flags in the 2026 results file: zero_votes
-2026-KY-state_house-90,2026,2026-11-03,KY,state_house,90,,1,regular,general,3631,uncontested,,
-2026-KY-state_house-91,2026,2026-11-03,KY,state_house,91,,1,regular,general,13884,contested,1,flags in the 2026 results file: ap_certified official_count_zero no_counties
-2026-KY-state_house-92,2026,2026-11-03,KY,state_house,92,,1,regular,general,,no_count,,flags in the 2026 results file: zero_votes
-2026-KY-state_house-93,2026,2026-11-03,KY,state_house,93,,1,regular,general,14839,contested,1,flags in the 2026 results file: ap_certified official_count_zero no_counties
-2026-KY-state_house-94,2026,2026-11-03,KY,state_house,94,,1,regular,general,,no_count,,flags in the 2026 results file: zero_votes
-2026-KY-state_house-95,2026,2026-11-03,KY,state_house,95,,1,regular,general,14050,contested,1,flags in the 2026 results file: ap_certified official_count_zero no_counties
-2026-KY-state_house-96,2026,2026-11-03,KY,state_house,96,,1,regular,general,11914,contested,1,flags in the 2026 results file: ap_certified official_count_zero no_counties
-2026-KY-state_house-97,2026,2026-11-03,KY,state_house,97,,1,regular,general,10585,contested,1,flags in the 2026 results file: ap_certified official_count_zero no_counties
-2026-KY-state_house-98,2026,2026-11-03,KY,state_house,98,,1,regular,general,,no_count,,flags in the 2026 results file: zero_votes
-2026-KY-state_house-99,2026,2026-11-03,KY,state_house,99,,1,regular,general,12234,contested,1,flags in the 2026 results file: ap_certified official_count_zero no_counties
-2026-KY-state_senate-10,2026,2026-11-03,KY,state_senate,10,,1,regular,general,33475,contested,1,flags in the 2026 results file: ap_certified official_count_zero no_counties
-2026-KY-state_senate-12,2026,2026-11-03,KY,state_senate,12,,1,regular,general,,no_count,,flags in the 2026 results file: zero_votes
-2026-KY-state_senate-14,2026,2026-11-03,KY,state_senate,14,,1,regular,general,39400,contested,1,flags in the 2026 results file: ap_certified official_count_zero no_counties
-2026-KY-state_senate-16,2026,2026-11-03,KY,state_senate,16,,1,regular,general,,no_count,,flags in the 2026 results file: zero_votes
-2026-KY-state_senate-18,2026,2026-11-03,KY,state_senate,18,,1,regular,general,,no_count,,flags in the 2026 results file: zero_votes
-2026-KY-state_senate-2,2026,2026-11-03,KY,state_senate,2,,1,regular,general,,no_count,,flags in the 2026 results file: zero_votes
-2026-KY-state_senate-20,2026,2026-11-03,KY,state_senate,20,,1,regular,general,38956,contested,1,flags in the 2026 results file: ap_certified official_count_zero no_counties
-2026-KY-state_senate-22,2026,2026-11-03,KY,state_senate,22,,1,regular,general,26753,uncontested,1,flags in the 2026 results file: ap_certified official_count_zero no_counties
-2026-KY-state_senate-24,2026,2026-11-03,KY,state_senate,24,,1,regular,general,42979,contested,1,flags in the 2026 results file: ap_certified official_count_zero no_counties
-2026-KY-state_senate-26,2026,2026-11-03,KY,state_senate,26,,1,regular,general,44090,contested,1,flags in the 2026 results file: ap_certified official_count_zero no_counties
-2026-KY-state_senate-28,2026,2026-11-03,KY,state_senate,28,,1,regular,general,,no_count,,flags in the 2026 results file: zero_votes
-2026-KY-state_senate-30,2026,2026-11-03,KY,state_senate,30,,1,regular,general,,no_count,,flags in the 2026 results file: zero_votes
-2026-KY-state_senate-32,2026,2026-11-03,KY,state_senate,32,,1,regular,general,,no_count,,flags in the 2026 results file: zero_votes
-2026-KY-state_senate-34,2026,2026-11-03,KY,state_senate,34,,1,regular,general,44255,contested,1,flags in the 2026 results file: ap_certified official_count_zero no_counties
-2026-KY-state_senate-36,2026,2026-11-03,KY,state_senate,36,,1,regular,general,51418,contested,1,flags in the 2026 results file: ap_certified official_count_zero no_counties
-2026-KY-state_senate-38,2026,2026-11-03,KY,state_senate,38,,1,regular,general,,no_count,,flags in the 2026 results file: zero_votes
-2026-KY-state_senate-4,2026,2026-11-03,KY,state_senate,4,,1,regular,general,26098,uncontested,1,flags in the 2026 results file: ap_certified official_count_zero no_counties
-2026-KY-state_senate-6,2026,2026-11-03,KY,state_senate,6,,1,regular,general,48317,contested,1,flags in the 2026 results file: ap_certified official_count_zero no_counties
-2026-KY-state_senate-8,2026,2026-11-03,KY,state_senate,8,,1,regular,general,38262,contested,1,flags in the 2026 results file: ap_certified official_count_zero no_counties
+2026-KY-state_house-1,2026,2026-11-03,KY,state_house,1,,1,regular,general,10897,uncontested,,
+2026-KY-state_house-10,2026,2026-11-03,KY,state_house,10,,1,regular,general,15654,contested,,
+2026-KY-state_house-100,2026,2026-11-03,KY,state_house,100,,1,regular,general,8021,uncontested,,
+2026-KY-state_house-11,2026,2026-11-03,KY,state_house,11,,1,regular,general,13467,contested,,
+2026-KY-state_house-12,2026,2026-11-03,KY,state_house,12,,1,regular,general,10628,uncontested,,
+2026-KY-state_house-13,2026,2026-11-03,KY,state_house,13,,1,regular,general,12811,contested,,
+2026-KY-state_house-14,2026,2026-11-03,KY,state_house,14,,1,regular,general,14042,contested,,
+2026-KY-state_house-15,2026,2026-11-03,KY,state_house,15,,1,regular,general,12947,contested,,
+2026-KY-state_house-16,2026,2026-11-03,KY,state_house,16,,1,regular,general,10085,uncontested,,
+2026-KY-state_house-17,2026,2026-11-03,KY,state_house,17,,1,regular,general,8307,uncontested,,
+2026-KY-state_house-18,2026,2026-11-03,KY,state_house,18,,1,regular,general,10288,uncontested,,
+2026-KY-state_house-19,2026,2026-11-03,KY,state_house,19,,1,regular,general,10014,uncontested,,
+2026-KY-state_house-2,2026,2026-11-03,KY,state_house,2,,1,regular,general,10435,uncontested,,
+2026-KY-state_house-20,2026,2026-11-03,KY,state_house,20,,1,regular,general,7079,uncontested,,
+2026-KY-state_house-21,2026,2026-11-03,KY,state_house,21,,1,regular,general,12044,uncontested,,
+2026-KY-state_house-22,2026,2026-11-03,KY,state_house,22,,1,regular,general,9830,uncontested,,
+2026-KY-state_house-23,2026,2026-11-03,KY,state_house,23,,1,regular,general,9234,uncontested,,
+2026-KY-state_house-24,2026,2026-11-03,KY,state_house,24,,1,regular,general,13625,contested,,
+2026-KY-state_house-25,2026,2026-11-03,KY,state_house,25,,1,regular,general,13125,contested,,
+2026-KY-state_house-26,2026,2026-11-03,KY,state_house,26,,1,regular,general,8430,uncontested,,
+2026-KY-state_house-27,2026,2026-11-03,KY,state_house,27,,1,regular,general,12236,contested,,
+2026-KY-state_house-28,2026,2026-11-03,KY,state_house,28,,1,regular,general,13206,contested,,
+2026-KY-state_house-29,2026,2026-11-03,KY,state_house,29,,1,regular,general,18243,contested,,
+2026-KY-state_house-3,2026,2026-11-03,KY,state_house,3,,1,regular,general,13695,contested,,
+2026-KY-state_house-30,2026,2026-11-03,KY,state_house,30,,1,regular,general,8234,uncontested,,
+2026-KY-state_house-31,2026,2026-11-03,KY,state_house,31,,1,regular,general,18200,contested,,
+2026-KY-state_house-32,2026,2026-11-03,KY,state_house,32,,1,regular,general,13739,uncontested,,
+2026-KY-state_house-33,2026,2026-11-03,KY,state_house,33,,1,regular,general,19180,contested,,
+2026-KY-state_house-34,2026,2026-11-03,KY,state_house,34,,1,regular,general,21460,contested,,
+2026-KY-state_house-35,2026,2026-11-03,KY,state_house,35,,1,regular,general,9565,contested,,
+2026-KY-state_house-36,2026,2026-11-03,KY,state_house,36,,1,regular,general,20679,contested,,winner: the leader of the official count (the file names no winner)
+2026-KY-state_house-37,2026,2026-11-03,KY,state_house,37,,1,regular,general,7622,uncontested,,
+2026-KY-state_house-38,2026,2026-11-03,KY,state_house,38,,1,regular,general,12164,contested,,
+2026-KY-state_house-39,2026,2026-11-03,KY,state_house,39,,1,regular,general,15476,contested,,
+2026-KY-state_house-4,2026,2026-11-03,KY,state_house,4,,1,regular,general,10304,uncontested,,
+2026-KY-state_house-40,2026,2026-11-03,KY,state_house,40,,1,regular,general,8047,uncontested,,
+2026-KY-state_house-41,2026,2026-11-03,KY,state_house,41,,1,regular,general,17335,uncontested,,
+2026-KY-state_house-42,2026,2026-11-03,KY,state_house,42,,1,regular,general,10076,uncontested,,
+2026-KY-state_house-43,2026,2026-11-03,KY,state_house,43,,1,regular,general,9545,uncontested,,
+2026-KY-state_house-44,2026,2026-11-03,KY,state_house,44,,1,regular,general,10107,uncontested,,
+2026-KY-state_house-45,2026,2026-11-03,KY,state_house,45,,1,regular,general,20640,contested,,
+2026-KY-state_house-46,2026,2026-11-03,KY,state_house,46,,1,regular,general,15492,contested,,
+2026-KY-state_house-47,2026,2026-11-03,KY,state_house,47,,1,regular,general,11325,uncontested,,
+2026-KY-state_house-48,2026,2026-11-03,KY,state_house,48,,1,regular,general,22081,contested,,
+2026-KY-state_house-49,2026,2026-11-03,KY,state_house,49,,1,regular,general,11060,uncontested,,
+2026-KY-state_house-5,2026,2026-11-03,KY,state_house,5,,1,regular,general,10004,uncontested,,
+2026-KY-state_house-50,2026,2026-11-03,KY,state_house,50,,1,regular,general,15979,contested,,
+2026-KY-state_house-51,2026,2026-11-03,KY,state_house,51,,1,regular,general,10905,uncontested,,
+2026-KY-state_house-52,2026,2026-11-03,KY,state_house,52,,1,regular,general,10180,uncontested,,
+2026-KY-state_house-53,2026,2026-11-03,KY,state_house,53,,1,regular,general,12723,uncontested,,
+2026-KY-state_house-54,2026,2026-11-03,KY,state_house,54,,1,regular,general,10543,uncontested,,
+2026-KY-state_house-55,2026,2026-11-03,KY,state_house,55,,1,regular,general,16070,contested,,
+2026-KY-state_house-56,2026,2026-11-03,KY,state_house,56,,1,regular,general,19114,contested,,
+2026-KY-state_house-57,2026,2026-11-03,KY,state_house,57,,1,regular,general,11653,uncontested,,
+2026-KY-state_house-58,2026,2026-11-03,KY,state_house,58,,1,regular,general,16952,contested,,
+2026-KY-state_house-59,2026,2026-11-03,KY,state_house,59,,1,regular,general,18760,contested,,
+2026-KY-state_house-6,2026,2026-11-03,KY,state_house,6,,1,regular,general,12453,uncontested,,
+2026-KY-state_house-60,2026,2026-11-03,KY,state_house,60,,1,regular,general,16432,contested,,
+2026-KY-state_house-61,2026,2026-11-03,KY,state_house,61,,1,regular,general,10385,uncontested,,
+2026-KY-state_house-62,2026,2026-11-03,KY,state_house,62,,1,regular,general,16146,contested,,
+2026-KY-state_house-63,2026,2026-11-03,KY,state_house,63,,1,regular,general,8518,uncontested,,
+2026-KY-state_house-64,2026,2026-11-03,KY,state_house,64,,1,regular,general,14778,contested,,
+2026-KY-state_house-65,2026,2026-11-03,KY,state_house,65,,1,regular,general,14417,contested,,
+2026-KY-state_house-66,2026,2026-11-03,KY,state_house,66,,1,regular,general,15546,contested,,
+2026-KY-state_house-67,2026,2026-11-03,KY,state_house,67,,1,regular,general,14055,contested,,
+2026-KY-state_house-68,2026,2026-11-03,KY,state_house,68,,1,regular,general,18240,contested,,
+2026-KY-state_house-69,2026,2026-11-03,KY,state_house,69,,1,regular,general,11625,contested,,
+2026-KY-state_house-7,2026,2026-11-03,KY,state_house,7,,1,regular,general,14700,contested,,
+2026-KY-state_house-70,2026,2026-11-03,KY,state_house,70,,1,regular,general,15794,contested,,
+2026-KY-state_house-71,2026,2026-11-03,KY,state_house,71,,1,regular,general,9301,uncontested,,flags in the 2026 results file: differs_from_civicapi
+2026-KY-state_house-72,2026,2026-11-03,KY,state_house,72,,1,regular,general,10418,uncontested,,
+2026-KY-state_house-73,2026,2026-11-03,KY,state_house,73,,1,regular,general,15780,contested,,
+2026-KY-state_house-74,2026,2026-11-03,KY,state_house,74,,1,regular,general,11091,uncontested,,
+2026-KY-state_house-75,2026,2026-11-03,KY,state_house,75,,1,regular,general,12237,contested,,
+2026-KY-state_house-76,2026,2026-11-03,KY,state_house,76,,1,regular,general,16270,contested,,
+2026-KY-state_house-77,2026,2026-11-03,KY,state_house,77,,1,regular,general,14338,contested,,
+2026-KY-state_house-78,2026,2026-11-03,KY,state_house,78,,1,regular,general,11110,uncontested,,
+2026-KY-state_house-79,2026,2026-11-03,KY,state_house,79,,1,regular,general,10226,uncontested,,
+2026-KY-state_house-8,2026,2026-11-03,KY,state_house,8,,1,regular,general,9030,uncontested,,
+2026-KY-state_house-80,2026,2026-11-03,KY,state_house,80,,1,regular,general,12806,contested,,
+2026-KY-state_house-81,2026,2026-11-03,KY,state_house,81,,1,regular,general,15712,contested,,
+2026-KY-state_house-82,2026,2026-11-03,KY,state_house,82,,1,regular,general,8141,uncontested,,flags in the 2026 results file: differs_from_civicapi
+2026-KY-state_house-83,2026,2026-11-03,KY,state_house,83,,1,regular,general,11373,uncontested,,
+2026-KY-state_house-84,2026,2026-11-03,KY,state_house,84,,1,regular,general,9074,uncontested,,
+2026-KY-state_house-85,2026,2026-11-03,KY,state_house,85,,1,regular,general,10818,uncontested,,flags in the 2026 results file: differs_from_civicapi
+2026-KY-state_house-86,2026,2026-11-03,KY,state_house,86,,1,regular,general,7846,uncontested,,flags in the 2026 results file: differs_from_civicapi
+2026-KY-state_house-87,2026,2026-11-03,KY,state_house,87,,1,regular,general,8056,uncontested,,
+2026-KY-state_house-88,2026,2026-11-03,KY,state_house,88,,1,regular,general,14659,contested,,
+2026-KY-state_house-89,2026,2026-11-03,KY,state_house,89,,1,regular,general,10739,uncontested,,flags in the 2026 results file: differs_from_civicapi
+2026-KY-state_house-9,2026,2026-11-03,KY,state_house,9,,1,regular,general,4578,uncontested,,
+2026-KY-state_house-90,2026,2026-11-03,KY,state_house,90,,1,regular,general,9514,uncontested,,flags in the 2026 results file: differs_from_civicapi
+2026-KY-state_house-91,2026,2026-11-03,KY,state_house,91,,1,regular,general,13884,contested,,
+2026-KY-state_house-92,2026,2026-11-03,KY,state_house,92,,1,regular,general,10172,uncontested,,
+2026-KY-state_house-93,2026,2026-11-03,KY,state_house,93,,1,regular,general,14839,contested,,
+2026-KY-state_house-94,2026,2026-11-03,KY,state_house,94,,1,regular,general,8709,uncontested,,
+2026-KY-state_house-95,2026,2026-11-03,KY,state_house,95,,1,regular,general,14050,contested,,
+2026-KY-state_house-96,2026,2026-11-03,KY,state_house,96,,1,regular,general,11914,contested,,
+2026-KY-state_house-97,2026,2026-11-03,KY,state_house,97,,1,regular,general,10585,contested,,
+2026-KY-state_house-98,2026,2026-11-03,KY,state_house,98,,1,regular,general,9512,uncontested,,
+2026-KY-state_house-99,2026,2026-11-03,KY,state_house,99,,1,regular,general,12234,contested,,
+2026-KY-state_senate-10,2026,2026-11-03,KY,state_senate,10,,1,regular,general,33475,contested,,
+2026-KY-state_senate-12,2026,2026-11-03,KY,state_senate,12,,1,regular,general,31531,uncontested,,
+2026-KY-state_senate-14,2026,2026-11-03,KY,state_senate,14,,1,regular,general,39400,contested,,
+2026-KY-state_senate-16,2026,2026-11-03,KY,state_senate,16,,1,regular,general,28142,uncontested,,
+2026-KY-state_senate-18,2026,2026-11-03,KY,state_senate,18,,1,regular,general,24565,uncontested,,
+2026-KY-state_senate-2,2026,2026-11-03,KY,state_senate,2,,1,regular,general,30565,uncontested,,
+2026-KY-state_senate-20,2026,2026-11-03,KY,state_senate,20,,1,regular,general,38956,contested,,
+2026-KY-state_senate-22,2026,2026-11-03,KY,state_senate,22,,1,regular,general,26753,uncontested,,
+2026-KY-state_senate-24,2026,2026-11-03,KY,state_senate,24,,1,regular,general,42979,contested,,
+2026-KY-state_senate-26,2026,2026-11-03,KY,state_senate,26,,1,regular,general,44090,contested,,
+2026-KY-state_senate-28,2026,2026-11-03,KY,state_senate,28,,1,regular,general,25524,uncontested,,
+2026-KY-state_senate-30,2026,2026-11-03,KY,state_senate,30,,1,regular,general,25074,uncontested,,
+2026-KY-state_senate-32,2026,2026-11-03,KY,state_senate,32,,1,regular,general,25813,uncontested,,
+2026-KY-state_senate-34,2026,2026-11-03,KY,state_senate,34,,1,regular,general,44255,contested,,
+2026-KY-state_senate-36,2026,2026-11-03,KY,state_senate,36,,1,regular,general,51418,contested,,
+2026-KY-state_senate-38,2026,2026-11-03,KY,state_senate,38,,1,regular,general,25941,uncontested,,
+2026-KY-state_senate-4,2026,2026-11-03,KY,state_senate,4,,1,regular,general,26098,uncontested,,
+2026-KY-state_senate-6,2026,2026-11-03,KY,state_senate,6,,1,regular,general,48317,contested,,
+2026-KY-state_senate-8,2026,2026-11-03,KY,state_senate,8,,1,regular,general,38262,contested,,
 2026-LA-house-1,2026,2026-11-03,LA,house,1,,1,regular,general,263391,contested,,
 2026-LA-house-2,2026,2026-11-03,LA,house,2,,1,regular,general,240616,contested,,
 2026-LA-house-3,2026,2026-11-03,LA,house,3,,1,regular,general,234995,contested,,
@@ -3415,8 +3415,8 @@ race_id,year,date,state,office,district,post,seats,type,deciding_round,total_vot
 2026-MS-house-3,2026,2026-11-03,MS,house,3,,1,regular,general,257170,contested,,
 2026-MS-house-4,2026,2026-11-03,MS,house,4,,1,regular,general,219707,contested,,
 2026-MS-senate,2026,2026-11-03,MS,senate,,,1,regular,general,972744,contested,,
-2026-MS-state_house-70-special,2026,2026-12-01,MS,state_house,70,,1,special,runoff,2244,contested,,"flags in the 2026 results file: behind_ap; first round from the 2026 results file, runoff from the special-election list"
-2026-MS-state_house-77-special,2026,2026-12-01,MS,state_house,77,,1,special,runoff,3265,contested,,"flags in the 2026 results file: behind_ap; first round from the 2026 results file, runoff from the special-election list"
+2026-MS-state_house-70-special,2026,2026-12-01,MS,state_house,70,,1,special,runoff,2244,contested,,"first round from the 2026 results file, runoff from the special-election list"
+2026-MS-state_house-77-special,2026,2026-12-01,MS,state_house,77,,1,special,runoff,3276,contested,,"flags in the 2026 results file: no_counties; first round from the 2026 results file, runoff from the special-election list"
 2026-MS-state_senate-34-special,2026,2026-12-22,MS,state_senate,34,,1,special,general,,no_count,,
 2026-MT-house-1,2026,2026-11-03,MT,house,1,,1,regular,general,267707,contested,,
 2026-MT-house-2,2026,2026-11-03,MT,house,2,,1,regular,general,220596,contested,,
@@ -4192,7 +4192,7 @@ race_id,year,date,state,office,district,post,seats,type,deciding_round,total_vot
 2026-NV-state_house-36,2026,2026-11-03,NV,state_house,36,,1,regular,general,38130,contested,1,flags in the 2026 results file: ap_certified county_scaled
 2026-NV-state_house-37,2026,2026-11-03,NV,state_house,37,,1,regular,general,31369,contested,1,flags in the 2026 results file: ap_certified county_scaled
 2026-NV-state_house-38,2026,2026-11-03,NV,state_house,38,,1,regular,general,21076,uncontested,,
-2026-NV-state_house-39,2026,2026-11-03,NV,state_house,39,,1,regular,general,39331,contested,,flags in the 2026 results file: county_sum_off(-7.6%)
+2026-NV-state_house-39,2026,2026-11-03,NV,state_house,39,,1,regular,general,39331,contested,,
 2026-NV-state_house-4,2026,2026-11-03,NV,state_house,4,,1,regular,general,29402,contested,1,flags in the 2026 results file: ap_certified official_count_stale no_counties
 2026-NV-state_house-40,2026,2026-11-03,NV,state_house,40,,1,regular,general,33763,contested,1,flags in the 2026 results file: ap_certified county_scaled
 2026-NV-state_house-41,2026,2026-11-03,NV,state_house,41,,1,regular,general,25509,contested,1,flags in the 2026 results file: ap_certified official_count_stale no_counties
@@ -4207,7 +4207,7 @@ race_id,year,date,state,office,district,post,seats,type,deciding_round,total_vot
 2026-NV-state_senate-13,2026,2026-11-03,NV,state_senate,13,,1,regular,general,41521,contested,1,flags in the 2026 results file: ap_certified official_count_stale no_counties
 2026-NV-state_senate-14,2026,2026-11-03,NV,state_senate,14,,1,regular,general,43652,uncontested,,
 2026-NV-state_senate-16,2026,2026-11-03,NV,state_senate,16,,1,regular,general,74919,contested,1,flags in the 2026 results file: ap_certified official_count_stale no_counties
-2026-NV-state_senate-17,2026,2026-11-03,NV,state_senate,17,,1,regular,general,65780,contested,,flags in the 2026 results file: county_sum_off(-5.7%)
+2026-NV-state_senate-17,2026,2026-11-03,NV,state_senate,17,,1,regular,general,65780,contested,,
 2026-NV-state_senate-2,2026,2026-11-03,NV,state_senate,2,,1,regular,general,18991,uncontested,,
 2026-NV-state_senate-20,2026,2026-11-03,NV,state_senate,20,,1,regular,general,74096,contested,1,flags in the 2026 results file: ap_certified county_scaled
 2026-NV-state_senate-21,2026,2026-11-03,NV,state_senate,21,,1,regular,general,39357,contested,1,flags in the 2026 results file: ap_certified official_count_stale no_counties
@@ -4491,13 +4491,13 @@ race_id,year,date,state,office,district,post,seats,type,deciding_round,total_vot
 2026-OH-state_house-17,2026,2026-11-03,OH,state_house,17,,1,regular,general,55841,contested,1,flags in the 2026 results file: ap_certified official_count_stale no_counties
 2026-OH-state_house-18,2026,2026-11-03,OH,state_house,18,,1,regular,general,51941,contested,1,flags in the 2026 results file: ap_certified official_count_stale no_counties
 2026-OH-state_house-19,2026,2026-11-03,OH,state_house,19,,1,regular,general,57231,contested,1,flags in the 2026 results file: ap_certified official_count_stale no_counties
-2026-OH-state_house-2,2026,2026-11-03,OH,state_house,2,,1,regular,general,30880,uncontested,,
-2026-OH-state_house-20,2026,2026-11-03,OH,state_house,20,,1,regular,general,23546,uncontested,,
+2026-OH-state_house-2,2026,2026-11-03,OH,state_house,2,,1,regular,general,32015,uncontested,,
+2026-OH-state_house-20,2026,2026-11-03,OH,state_house,20,,1,regular,general,24376,uncontested,,
 2026-OH-state_house-21,2026,2026-11-03,OH,state_house,21,,1,regular,general,48369,contested,1,flags in the 2026 results file: ap_certified official_count_stale no_counties
-2026-OH-state_house-22,2026,2026-11-03,OH,state_house,22,,1,regular,general,31270,uncontested,,
+2026-OH-state_house-22,2026,2026-11-03,OH,state_house,22,,1,regular,general,32136,uncontested,,
 2026-OH-state_house-23,2026,2026-11-03,OH,state_house,23,,1,regular,general,56354,contested,1,flags in the 2026 results file: ap_certified official_count_stale no_counties
-2026-OH-state_house-24,2026,2026-11-03,OH,state_house,24,,1,regular,general,25507,uncontested,,
-2026-OH-state_house-25,2026,2026-11-03,OH,state_house,25,,1,regular,general,30656,uncontested,,
+2026-OH-state_house-24,2026,2026-11-03,OH,state_house,24,,1,regular,general,26722,uncontested,,
+2026-OH-state_house-25,2026,2026-11-03,OH,state_house,25,,1,regular,general,32046,uncontested,,
 2026-OH-state_house-26,2026,2026-11-03,OH,state_house,26,,1,regular,general,54966,contested,1,flags in the 2026 results file: ap_certified official_count_stale no_counties
 2026-OH-state_house-27,2026,2026-11-03,OH,state_house,27,,1,regular,general,62420,contested,1,flags in the 2026 results file: ap_certified official_count_stale no_counties
 2026-OH-state_house-28,2026,2026-11-03,OH,state_house,28,,1,regular,general,56103,contested,1,flags in the 2026 results file: ap_certified official_count_stale no_counties
@@ -4511,9 +4511,9 @@ race_id,year,date,state,office,district,post,seats,type,deciding_round,total_vot
 2026-OH-state_house-35,2026,2026-11-03,OH,state_house,35,,1,regular,general,62371,contested,1,flags in the 2026 results file: ap_certified official_count_stale no_counties
 2026-OH-state_house-36,2026,2026-11-03,OH,state_house,36,,1,regular,general,47620,contested,1,flags in the 2026 results file: ap_certified official_count_stale no_counties
 2026-OH-state_house-37,2026,2026-11-03,OH,state_house,37,,1,regular,general,53800,contested,1,flags in the 2026 results file: ap_certified official_count_stale no_counties; winner: the leader of the official count (the file names no winner)
-2026-OH-state_house-38,2026,2026-11-03,OH,state_house,38,,1,regular,general,30408,uncontested,,
+2026-OH-state_house-38,2026,2026-11-03,OH,state_house,38,,1,regular,general,31783,uncontested,,
 2026-OH-state_house-39,2026,2026-11-03,OH,state_house,39,,1,regular,general,45092,contested,1,flags in the 2026 results file: ap_certified official_count_stale no_counties
-2026-OH-state_house-4,2026,2026-11-03,OH,state_house,4,,1,regular,general,42617,uncontested,,
+2026-OH-state_house-4,2026,2026-11-03,OH,state_house,4,,1,regular,general,43696,uncontested,,
 2026-OH-state_house-40,2026,2026-11-03,OH,state_house,40,,1,regular,general,46102,contested,1,flags in the 2026 results file: ap_certified official_count_stale no_counties
 2026-OH-state_house-41,2026,2026-11-03,OH,state_house,41,,1,regular,general,42843,contested,1,flags in the 2026 results file: ap_certified official_count_stale no_counties
 2026-OH-state_house-42,2026,2026-11-03,OH,state_house,42,,1,regular,general,30284,contested,1,flags in the 2026 results file: ap_certified official_count_stale no_counties
@@ -4540,7 +4540,7 @@ race_id,year,date,state,office,district,post,seats,type,deciding_round,total_vot
 2026-OH-state_house-61,2026,2026-11-03,OH,state_house,61,,1,regular,general,63186,contested,1,flags in the 2026 results file: ap_certified official_count_stale no_counties
 2026-OH-state_house-62,2026,2026-11-03,OH,state_house,62,,1,regular,general,54958,contested,1,flags in the 2026 results file: ap_certified official_count_stale no_counties
 2026-OH-state_house-63,2026,2026-11-03,OH,state_house,63,,1,regular,general,44293,contested,1,flags in the 2026 results file: ap_certified official_count_stale no_counties
-2026-OH-state_house-64,2026,2026-11-03,OH,state_house,64,,1,regular,general,26736,uncontested,,
+2026-OH-state_house-64,2026,2026-11-03,OH,state_house,64,,1,regular,general,27108,uncontested,,
 2026-OH-state_house-65,2026,2026-11-03,OH,state_house,65,,1,regular,general,47788,contested,1,flags in the 2026 results file: ap_certified official_count_stale no_counties
 2026-OH-state_house-66,2026,2026-11-03,OH,state_house,66,,1,regular,general,56029,contested,1,flags in the 2026 results file: ap_certified official_count_stale no_counties
 2026-OH-state_house-67,2026,2026-11-03,OH,state_house,67,,1,regular,general,48755,contested,1,flags in the 2026 results file: ap_certified official_count_stale no_counties
@@ -4579,7 +4579,7 @@ race_id,year,date,state,office,district,post,seats,type,deciding_round,total_vot
 2026-OH-state_house-97,2026,2026-11-03,OH,state_house,97,,1,regular,general,36290,contested,1,flags in the 2026 results file: ap_certified official_count_stale no_counties
 2026-OH-state_house-98,2026,2026-11-03,OH,state_house,98,,1,regular,general,36007,contested,1,flags in the 2026 results file: ap_certified official_count_stale no_counties
 2026-OH-state_house-99,2026,2026-11-03,OH,state_house,99,,1,regular,general,49288,contested,1,flags in the 2026 results file: ap_certified official_count_stale no_counties
-2026-OH-state_senate-1,2026,2026-11-03,OH,state_senate,1,,1,regular,general,104450,uncontested,,
+2026-OH-state_senate-1,2026,2026-11-03,OH,state_senate,1,,1,regular,general,103948,uncontested,,
 2026-OH-state_senate-11,2026,2026-11-03,OH,state_senate,11,,1,regular,general,111288,contested,1,flags in the 2026 results file: ap_certified official_count_stale no_counties
 2026-OH-state_senate-13,2026,2026-11-03,OH,state_senate,13,,1,regular,general,147550,contested,1,flags in the 2026 results file: ap_certified official_count_stale no_counties
 2026-OH-state_senate-15,2026,2026-11-03,OH,state_senate,15,,1,regular,general,113819,contested,1,flags in the 2026 results file: ap_certified official_count_stale no_counties

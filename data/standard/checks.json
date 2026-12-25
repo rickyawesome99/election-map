@@ -1,5 +1,5 @@
 {
- "built": "2026-12-24T02:11:05",
+ "built": "2026-12-25T02:52:07",
  "checks": [
   {
    "check": "the hand-edited files have their columns",
@@ -108,7 +108,7 @@
   },
   {
    "check": "current-map seats add up to the chamber's size",
-   "level": "list",
+   "level": "stop",
    "ok": true,
    "count": 0,
    "examples": []
@@ -143,25 +143,17 @@
   },
   {
    "check": "a county's shares add up to 1 within 0.002",
-   "level": "list",
-   "ok": false,
-   "count": 4,
-   "examples": [
-    "('04015', 0.997)",
-    "('08059', 0.9963)",
-    "('17031', 0.9972)",
-    "('35005', 0.9962)"
-   ]
+   "level": "stop",
+   "ok": true,
+   "count": 0,
+   "examples": []
   },
   {
    "check": "every county is placed in a congressional district",
-   "level": "list",
-   "ok": false,
-   "count": 2,
-   "examples": [
-    "11001",
-    "15005"
-   ]
+   "level": "stop",
+   "ok": true,
+   "count": 0,
+   "examples": []
   },
   {
    "check": "every candidate id has exactly one standard name",
@@ -235,14 +227,14 @@
   },
   {
    "check": "Nebraska's researched parties agree with the district sums on file",
-   "level": "list",
+   "level": "stop",
    "ok": true,
    "count": 0,
    "examples": []
   },
   {
    "check": "every Nebraska candidate with a party in the sums has a party assignment",
-   "level": "list",
+   "level": "stop",
    "ok": true,
    "count": 0,
    "examples": []
@@ -256,57 +248,17 @@
   },
   {
    "check": "every source-ranking exception for race totals is used",
-   "level": "list",
+   "level": "stop",
    "ok": true,
    "count": 0,
    "examples": []
-  },
-  {
-   "check": "two sources gave different figures for a race and the ranking set one aside",
-   "level": "list",
-   "ok": false,
-   "count": 27,
-   "examples": [
-    "2018-TN-state_senate-2 general: kept klarner_slers, set aside ballotpedia (both compiled: the source already held is kept)",
-    "2020-AK-state_senate-M general: kept klarner_slers, set aside ballotpedia (both compiled: the source already held is kept)",
-    "2020-IL-state_senate-11 general: kept klarner_slers, set aside ballotpedia (both compiled: the source already held is kept)",
-    "2020-OR-state_senate-10 general: kept klarner_slers, set aside ballotpedia (both compiled: the source already held is kept)",
-    "2020-SC-state_house-107 general: kept klarner_slers, set aside ballotpedia (both compiled: the source already held is kept)",
-    "2020-WA-state_senate-38 general: kept klarner_slers, set aside ballotpedia (both compiled: the source already held is kept)",
-    "2022-OR-state_senate-18 general: kept klarner_slers, set aside ballotpedia (both compiled: the source already held is kept)",
-    "2022-WA-state_senate-27 general: kept klarner_slers, set aside ballotpedia (both compiled: the source already held is kept)",
-    "2026-AR-state_house-8-special general: kept ap_certified, set aside ballotpedia (exception: the 2026 results file already holds the certified count for this race (AP's record of it); the special-election list's Ballotpedia figure was entered earlier, before certification in some races)",
-    "2026-AR-state_senate-1-special general: kept civicapi, set aside ballotpedia (both compiled: the source already held is kept)",
-    "2026-CO-state_senate-17-special general: kept civicapi, set aside ballotpedia (both compiled: the source already held is kept)",
-    "2026-CO-state_senate-21-special general: kept civicapi, set aside ballotpedia (both compiled: the source already held is kept)"
-   ]
   },
   {
    "check": "every 2026 and special-election seat is a district on the list",
-   "level": "list",
+   "level": "stop",
    "ok": true,
    "count": 0,
    "examples": []
-  },
-  {
-   "check": "a special on two lists has the same figures on both",
-   "level": "list",
-   "ok": false,
-   "count": 27,
-   "examples": [
-    "SLS-TN-2-2018-11-06 = 2018-TN-state_senate-2: the special list has D 0 R 55595 total 55997; the race has D/R/total (0, 55595, 55595)",
-    "SLH-SC-107-2020-11-03 = 2020-SC-state_house-107: the special list has D 7963 R 15956 total 24374; the race has D/R/total (7963, 15956, 23919)",
-    "SLS-AK-M-2020-11-03 = 2020-AK-state_senate-M: the special list has D 0 R 10410 total 18073; the race has D/R/total (0, 10410, 18017)",
-    "SLS-IL-11-2020-11-03 = 2020-IL-state_senate-11: the special list has D 46700 R 0 total 58618; the race has D/R/total (46700, 0, 58616)",
-    "SLS-OR-10-2020-11-03 = 2020-OR-state_senate-10: the special list has D 37725 R 37149 total 77794; the race has D/R/total (37725, 37149, 74874)",
-    "SLS-WA-38-2020-11-03 = 2020-WA-state_senate-38: the special list has D 39799 R 27818 total 67700; the race has D/R/total (39799, 27818, 67617)",
-    "SLS-OR-18-2022-11-08 = 2022-OR-state_senate-18: the special list has D 30534 R 17848 total 53397; the race has D/R/total (30534, 17848, 53981)",
-    "SLS-WA-27-2022-11-08 = 2022-WA-state_senate-27: the special list has D 41035 R 17074 total 58169; the race has D/R/total (41035, 17074, 58109)",
-    "SLH-AR-8-2026-11-03 = 2026-AR-state_house-8-special: the special list has D 4764 R 7063 total 11827; the race has D/R/total (4771, 7070, 11841)",
-    "SLH-ND-20-2026-11-03 = 2026-ND-state_house-20-special: the special list has D 1961 R 3993 total 5963; the race has D/R/total (1961, 3994, 5964)",
-    "SLH-ND-26-2026-11-03 = 2026-ND-state_house-26-special: the special list has D 0 R 3701 total 3752; the race has D/R/total (0, 3703, 3754)",
-    "SLH-TX-93-2026-11-03 = 2026-TX-state_house-93-special: the special list has D 0 R 37684 total 77118; the race has D/R/total (39434, 37684, 77118)"
-   ]
   },
   {
    "check": "an old id leads to one race",
@@ -324,19 +276,14 @@
   },
   {
    "check": "today's totals are at least the candidates' votes",
-   "level": "list",
-   "ok": false,
-   "count": 4,
-   "examples": [
-    "2024-NY-house-3: candidates exceed today's total by 1 (D 187651 + R 174694 against 362344)",
-    "2024-IN-state_senate-18: candidates 45904 exceed today's total 45901",
-    "2023-NJ-state_house-5: candidates 74185 exceed today's total 74135",
-    "2023-NJ-state_house-16: candidates 120681 exceed today's total 120663"
-   ]
+   "level": "stop",
+   "ok": true,
+   "count": 0,
+   "examples": []
   },
   {
    "check": "first-round files all belong to a race",
-   "level": "list",
+   "level": "stop",
    "ok": true,
    "count": 0,
    "examples": []
@@ -378,27 +325,14 @@
   },
   {
    "check": "winners in a race equal its seats",
-   "level": "list",
-   "ok": false,
-   "count": 405,
-   "examples": [
-    "('2016-OK-house-1', 0)",
-    "('2020-FL-house-25', 0)",
-    "('2022-FL-house-5', 0)",
-    "('2022-LA-house-4', 0)",
-    "('2024-OK-house-3', 0)",
-    "('2016-AK-president', 1)",
-    "('2016-AL-president', 1)",
-    "('2016-AR-president', 1)",
-    "('2016-AZ-president', 1)",
-    "('2016-CA-president', 1)",
-    "('2016-CO-president', 1)",
-    "('2016-CT-president', 1)"
-   ]
+   "level": "stop",
+   "ok": true,
+   "count": 0,
+   "examples": []
   },
   {
    "check": "every named candidate is on the candidate list (add them with `npm run standard:build -- --add-new-candidates`, then build again)",
-   "level": "list",
+   "level": "stop",
    "ok": true,
    "count": 0,
    "examples": []
@@ -432,7 +366,7 @@
    "examples": []
   },
   {
-   "check": "every special election on the list has a race (1,136 compared)",
+   "check": "every special election on the list has a race (1,137 compared)",
    "level": "stop",
    "ok": true,
    "count": 0,
@@ -440,37 +374,24 @@
   },
   {
    "check": "every known-source line for race totals names rows on file",
-   "level": "list",
+   "level": "stop",
    "ok": true,
    "count": 0,
    "examples": []
   },
   {
    "check": "corrections to race totals are on file or applied",
-   "level": "list",
+   "level": "stop",
    "ok": true,
    "count": 0,
    "examples": []
   },
   {
-   "check": "the national sums of the races equal today's popular-vote table",
-   "level": "list",
-   "ok": false,
-   "count": 26,
-   "examples": [
-    "2016 President: popular-vote table D 65853514 R 62984828; sum of races D 65853516 R 62984825",
-    "2024 President: popular-vote table D 75017613 R 77302580; sum of races D 75019230 R 77303568",
-    "2012 House: popular-vote table D 59214910 R 57622827; sum of races D 60546371 R 59212790",
-    "2014 House: popular-vote table D 35368840 R 39926526; sum of races D 36425807 R 40496330",
-    "2016 House: popular-vote table D 61417454 R 62772225; sum of races D 62179725 R 64050903",
-    "2018 House: popular-vote table D 60572245 R 50861970; sum of races D 61127072 R 51976460",
-    "2020 House: popular-vote table D 77122690 R 72466576; sum of races D 76665899 R 73685573",
-    "2022 House: popular-vote table D 51280463 R 54227992; sum of races D 51646417 R 55060792",
-    "2024 House: popular-vote table D 70571330 R 74390864; sum of races D 71212140 R 75448775",
-    "2012 Senate: popular-vote table D 49988282 R 39128301; sum of races D 50911875 R 39418876",
-    "2014 Senate: popular-vote table D 19302133 R 22598628; sum of races D 20619214 R 23794122",
-    "2016 Senate: popular-vote table D 51315969 R 40841717; sum of races D 46835259 R 45125286"
-   ]
+   "check": "after corrections, candidates' votes add up to the race total",
+   "level": "stop",
+   "ok": true,
+   "count": 0,
+   "examples": []
   },
   {
    "check": "the president, Senate and governor county files are reproduced (41,206 county rows compared)",
@@ -488,44 +409,28 @@
   },
   {
    "check": "every county row is filed under a county on the list",
-   "level": "list",
-   "ok": false,
-   "count": 2,
-   "examples": [
-    "statewide ga-secretary-of-state-2022: '00000' is not a county",
-    "house county file 2022: two rows under '00000'; the site shows the later one (RI Na)"
-   ]
+   "level": "stop",
+   "ok": true,
+   "count": 0,
+   "examples": []
   },
   {
    "check": "every county file belongs to a race",
-   "level": "list",
+   "level": "stop",
    "ok": true,
    "count": 0,
    "examples": []
   },
   {
    "check": "a county file's candidates are candidates of its race",
-   "level": "list",
-   "ok": false,
-   "count": 32,
-   "examples": [
-    "2026 2026-UT-house-1 49035: 'Write-in' is not a candidate of the race",
-    "2026 2026-WA-state_house-7-post1 53007: 'Write-In' is not a candidate of the race",
-    "2026 2026-WA-state_house-7-post2 53007: 'Write-In' is not a candidate of the race",
-    "2026 2026-WA-state_house-9-post1 53003: 'Write-In' is not a candidate of the race",
-    "2026 2026-WA-state_house-9-post1 53013: 'Write-In' is not a candidate of the race",
-    "2026 2026-WA-state_house-9-post2 53003: 'Write-In' is not a candidate of the race",
-    "2026 2026-WA-state_house-9-post2 53013: 'Write-In' is not a candidate of the race",
-    "2026 2026-WA-state_house-12-post1 53007: 'Write-In' is not a candidate of the race",
-    "2026 2026-WA-state_house-12-post2 53007: 'Write-In' is not a candidate of the race",
-    "2026 2026-WA-state_house-14-post1 53039: 'Write-In' is not a candidate of the race",
-    "2026 2026-WA-state_house-14-post2 53039: 'Write-In' is not a candidate of the race",
-    "2026 2026-WA-state_house-17-post1 53011: 'Write-In' is not a candidate of the race"
-   ]
+   "level": "stop",
+   "ok": true,
+   "count": 0,
+   "examples": []
   },
   {
    "check": "a named third candidate fits inside the county's other votes",
-   "level": "list",
+   "level": "stop",
    "ok": true,
    "count": 0,
    "examples": []
@@ -552,55 +457,29 @@
    "examples": []
   },
   {
-   "check": "counties add up to no more than the race total",
-   "level": "list",
-   "ok": false,
-   "count": 559,
-   "examples": [
-    "2012-CO-house-1: counties 348,228, race total 348,210 (+18)",
-    "2012-CO-house-3: counties 347,574, race total 347,247 (+327)",
-    "2012-CO-house-5: counties 307,237, race total 307,231 (+6)",
-    "2012-DE-governor: counties 398,033, race total 398,029 (+4)",
-    "2012-DE-president: counties 413,937, race total 413,921 (+16)",
-    "2012-DE-senate: counties 399,607, race total 399,606 (+1)",
-    "2012-FL-house-1: counties 342,959, race total 342,594 (+365)",
-    "2012-FL-house-10: counties 318,405, race total 318,269 (+136)",
-    "2012-FL-house-17: counties 282,573, race total 282,266 (+307)",
-    "2012-FL-house-18: counties 331,341, race total 330,665 (+676)",
-    "2012-FL-house-2: counties 334,331, race total 333,718 (+613)",
-    "2012-FL-house-20: counties 244,292, race total 244,285 (+7)"
-   ]
-  },
-  {
-   "check": "counties add up to the race total",
-   "level": "list",
-   "ok": false,
-   "count": 860,
-   "examples": [
-    "2012-AL-president: counties 2,070,353, race total 2,074,338 (-3,985)",
-    "2012-CO-president: counties 2,569,217, race total 2,569,518 (-301)",
-    "2012-CT-house-3: counties 291,299, race total 291,301 (-2)",
-    "2012-CT-house-5: counties 284,735, race total 284,757 (-22)",
-    "2012-CT-president: counties 1,558,075, race total 1,558,960 (-885)",
-    "2012-CT-senate: counties 1,504,895, race total 1,511,764 (-6,869)",
-    "2012-FL-house-26: counties 252,947, race total 252,957 (-10)",
-    "2012-FL-house-7: counties 314,579, race total 316,010 (-1,431)",
-    "2012-HI-house-2: counties 209,045, race total 209,210 (-165)",
-    "2012-HI-president: counties 434,221, race total 434,697 (-476)",
-    "2012-HI-senate: counties 430,056, race total 437,159 (-7,103)",
-    "2012-ID-president: counties 652,274, race total 656,742 (-4,468)"
-   ]
-  },
-  {
    "check": "every known-source line names rows on file",
-   "level": "list",
+   "level": "stop",
    "ok": true,
    "count": 0,
    "examples": []
   },
   {
    "check": "corrections to county figures are on file or applied",
-   "level": "list",
+   "level": "stop",
+   "ok": true,
+   "count": 0,
+   "examples": []
+  },
+  {
+   "check": "counties add up to no more than the race total",
+   "level": "stop",
+   "ok": true,
+   "count": 0,
+   "examples": []
+  },
+  {
+   "check": "counties add up to the race total",
+   "level": "stop",
    "ok": true,
    "count": 0,
    "examples": []
@@ -634,7 +513,7 @@
   },
   {
    "check": "by-district rows belong to a round the race has",
-   "level": "list",
+   "level": "stop",
    "ok": true,
    "count": 0,
    "examples": []
@@ -655,7 +534,149 @@
   },
   {
    "check": "corrections to by-district figures are on file or applied",
+   "level": "stop",
+   "ok": true,
+   "count": 0,
+   "examples": []
+  },
+  {
+   "check": "every precinct result file sits on its state's precinct list",
+   "level": "stop",
+   "ok": true,
+   "count": 0,
+   "examples": []
+  },
+  {
+   "check": "every precinct result file is rebuilt from the tables, whole (414 files, 6,162,277 precinct figures, estimate marks, district lists, split pieces, sources and notes)",
+   "level": "stop",
+   "ok": true,
+   "count": 0,
+   "examples": []
+  },
+  {
+   "check": "statewide offices matched to the certified county figures in this build",
    "level": "list",
+   "ok": true,
+   "count": 0,
+   "examples": []
+  },
+  {
+   "check": "precinct votes are filed under a district the file names",
+   "level": "list",
+   "ok": false,
+   "count": 3,
+   "examples": [
+    "2024-NY-house-: 7,936,022 votes",
+    "2024-NY-state_house-: 7,230,435 votes",
+    "2024-NY-state_senate-: 7,415,938 votes"
+   ]
+  },
+  {
+   "check": "precinct votes are filed under a race on the list",
+   "level": "list",
+   "ok": false,
+   "count": 122,
+   "examples": [
+    "2020-DC-senate: 310,464 votes",
+    "2020-NH-state_house-16F: 59,952 votes",
+    "2018-MA-state_senate-3RD ESSEX: 50,688 votes",
+    "2020-VT-state_house-CHITTENDEN 6 5: 37,586 votes",
+    "2024-NH-state_house-H15: 28,119 votes",
+    "2018-VT-state_house-CHITTENDEN 6 5: 27,553 votes",
+    "2020-NH-state_house-09F: 25,646 votes",
+    "2016-VT-state_house-CHITTENDEN 8 2: 25,376 votes",
+    "2020-NH-state_house-07F: 22,857 votes",
+    "2016-VT-state_house-CHITTENDEN 6 1: 22,228 votes",
+    "2020-NH-state_house-08F: 21,944 votes",
+    "2020-HI-state_senate-16 VACANCY: 21,844 votes"
+   ]
+  },
+  {
+   "check": "a split precinct's pieces add up to the precinct",
+   "level": "list",
+   "ok": false,
+   "count": 660,
+   "examples": [
+    "WA 2020 SLDL: 3,813 precincts",
+    "WA 2018 SLDL: 1,325 precincts",
+    "UT 2026 SLDL: 513 precincts",
+    "IL 2014 SLDL: 322 precincts",
+    "IL 2020 SLDL: 299 precincts",
+    "IL 2016 SLDL: 278 precincts",
+    "IL 2018 SLDL: 276 precincts",
+    "IL 2012 SLDL: 249 precincts",
+    "AK 2012 SLDU: 247 precincts",
+    "NY 2020 SLDL: 230 precincts",
+    "IL 2012 USH: 223 precincts",
+    "NY 2012 SLDL: 219 precincts"
+   ]
+  },
+  {
+   "check": "a statewide office's district column holds only placeholders",
+   "level": "list",
+   "ok": false,
+   "count": 1,
+   "examples": [
+    "WA 2012 PRES: [('', 4557), ('036', 200)]"
+   ]
+  },
+  {
+   "check": "estimate marks are between 0 and 100",
+   "level": "list",
+   "ok": false,
+   "count": 5,
+   "examples": [
+    "MI 2020 USH: estimate marks run from -46 to 100",
+    "MI 2020 SLDL: estimate marks run from -46 to 100",
+    "NV 2020 USH: estimate marks run from -1 to 488",
+    "NV 2020 SLDU: estimate marks run from 0 to 532",
+    "NV 2020 SLDL: estimate marks run from -1 to 181"
+   ]
+  },
+  {
+   "check": "precincts add up to no more than the race total",
+   "level": "stop",
+   "ok": true,
+   "count": 0,
+   "examples": []
+  },
+  {
+   "check": "precincts add up to the race total",
+   "level": "stop",
+   "ok": true,
+   "count": 0,
+   "examples": []
+  },
+  {
+   "check": "every office in an as-reported table is a known office",
+   "level": "stop",
+   "ok": true,
+   "count": 0,
+   "examples": []
+  },
+  {
+   "check": "candidates whose as-reported precinct lines add up to over 105% of their race total",
+   "level": "list",
+   "ok": false,
+   "count": 2147,
+   "examples": [
+    "2012-AZ-house-1 ann-kirkpatrick (heda): 141,553 in precinct lines, 122,774 in the race",
+    "2012-AZ-house-1 jonathan-paton (heda): 121,455 in precinct lines, 113,594 in the race",
+    "2012-AZ-state_senate-5 beth-weisser (heda): 21,801 in precinct lines, 20,040 in the race",
+    "2012-AZ-state_senate-5 kelli-ward (heda): 53,106 in precinct lines, 49,613 in the race",
+    "2012-AZ-state_senate-7 jack-jackson (heda): 69,348 in precinct lines, 49,639 in the race",
+    "2012-CT-state_house-24 peter-steele (official): 3,114 in precinct lines, 2,531 in the race",
+    "2012-CT-state_house-24 rick-lopes (official): 5,749 in precinct lines, 4,962 in the race",
+    "2012-IL-house-12 william-enyart (heda): 167,782 in precinct lines, 157,000 in the race",
+    "2012-IL-house-13 rodney-davis (official): 144,227 in precinct lines, 137,034 in the race",
+    "2012-IL-house-17 bobby-schilling (heda): 142,052 in precinct lines, 134,623 in the race",
+    "2012-IL-house-2 brian-woodworth (heda): 74,154 in precinct lines, 69,115 in the race",
+    "2012-IN-house-8 dave-crooks (table): 130,266 in precinct lines, 122,325 in the race"
+   ]
+  },
+  {
+   "check": "every as-reported table is rebuilt from the rows, line for line (507 tables, 30,028,669 lines)",
+   "level": "stop",
    "ok": true,
    "count": 0,
    "examples": []
@@ -677,20 +698,25 @@
   {
    "check": "offices whose site file differs from what the builder wrote (changed by a later script)",
    "level": "list",
-   "ok": true,
-   "count": 0,
-   "examples": []
+   "ok": false,
+   "count": 2,
+   "examples": [
+    "TX 2024 PRES: 383 precincts, 698 votes",
+    "TX 2024 USS: 289 precincts, 540 votes"
+   ]
   },
   {
    "check": "reported precincts in a conversion record with no id in the as-reported layer",
    "level": "list",
-   "ok": true,
-   "count": 0,
-   "examples": []
+   "ok": false,
+   "count": 1,
+   "examples": [
+    "KY 2016 SLDU: 1 of 1857"
+   ]
   },
   {
    "check": "corrections to precinct figures are on file or applied",
-   "level": "list",
+   "level": "stop",
    "ok": true,
    "count": 0,
    "examples": []
@@ -711,6 +737,13 @@
   },
   {
    "check": "every file the build read is in git or on the list of what a build needs beyond git (NEEDS in build.py)",
+   "level": "stop",
+   "ok": true,
+   "count": 0,
+   "examples": []
+  },
+  {
+   "check": "every row of explained.csv names a check of the build and an item that check still lists (remove the row once the item is fixed)",
    "level": "stop",
    "ok": true,
    "count": 0,

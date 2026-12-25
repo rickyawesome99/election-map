@@ -475,6 +475,16 @@ def relabel_districts(df: pd.DataFrame, st: str, year: int) -> pd.DataFrame:
     """Bring the source's district labels and contest filing into line with the site's, where the source
     is known to differ: abbreviated or county-relative district names, a race filed under the other
     chamber, and a second contest (a same-day special, a mislabelled local race) inside a district."""
+    # A U.S. House line with no district takes the district the same candidate's other lines carry (Arizona 2022:
+    # Santa Cruz County's rows for the 7th district name none). Write-ins and names in two districts stay blank.
+    blank = (df["office"] == "USH") & (df["district"].astype(str).str.strip() == "") & ~df["writein"].astype(bool)
+    if blank.any():
+        named = df[(df["office"] == "USH") & (df["district"].astype(str).str.strip() != "")].groupby("candidate")["district"].agg(lambda x: set(x))
+        one = {c: next(iter(v)) for c, v in named.items() if len(v) == 1}
+        hit = blank & df["candidate"].isin(one)
+        if hit.any():
+            print(f"  {st} {year} USH: {int(hit.sum())} lines with no district filed under their candidate's district")
+            df.loc[hit, "district"] = df.loc[hit, "candidate"].map(one)
     leg = df["office"].isin(["SLDU", "SLDL"])
     if st == "VT":
         def vt(d: str, office: str) -> str:
@@ -1043,6 +1053,10 @@ def load_one(st: str, year: int, tags: dict[str, dict[str, str]] | None = None, 
     # lines of that county and contest cover at least half of them (a county that reports only its total keeps it).
     # District-wide totals (New Jersey) always go.
     df = df[~df["precinct"].str.fullmatch(r"DISTRICT( \d+)? TOTALS?")].copy()
+    if st == "KY" and year == 2016:
+        # Jefferson County's lines named "Cumulative:" are the county's running total of each contest, not a
+        # precinct: without them the precincts add up to the certified total in all 14 Jefferson-only districts.
+        df = df[~df["precinct"].str.fullmatch(r"CUMULATIVE:?")].copy()
     is_total = df["precinct"].str.contains(r"\bTOTALS?$", regex=True)
     if is_total.any():
         # Compared within one voting mode: Maryland's county "Total" lines for early, absentee and provisional

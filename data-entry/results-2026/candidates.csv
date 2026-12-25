@@ -2361,8 +2361,7 @@ state_house,AR,4,0,AR-H-4,Jason Nazarenko,Republican,R,8634,100.0,1,1,0,civicAPI
 state_house,AR,5,0,AR-H-5,Mike Bishop,Republican,R,8162,100.0,1,1,0,civicAPI
 state_house,AR,6,0,AR-H-6,Cody Rogers,Republican,R,7250,100.0,1,1,0,civicAPI
 state_house,AR,7,0,AR-H-7,Brit McKenzie,Republican,R,6125,100.0,1,1,0,civicAPI
-state_house,AR,8,0,AR-H-8,Kara Armas,Republican,R,7070,59.71,1,1,0,civicAPI
-state_house,AR,8,0,AR-H-8,Parker John Stohlton,Democratic,D,4771,40.29,2,0,0,civicAPI
+state_house,AR,8,0,AR-H-8,Brian Armas,Republican,R,8702,100.0,1,1,,"Benton County Election Commission, Arkansas (official results, 3 November 2026 general election; contest files downloaded by the user 2026-12-24)"
 state_house,AR,8,1,AR-H-8-SP,Kara Armas,R,R,7070,59.71,1,1,,AP certified count (via NYT)
 state_house,AR,8,1,AR-H-8-SP,Parker Stohlton,D,D,4771,40.29,2,0,,AP certified count (via NYT)
 state_house,AR,9,0,AR-H-9,Diana Gonzales Worthen,Democratic,D,2949,69.54,1,1,0,civicAPI
@@ -4240,179 +4239,183 @@ state_house,ID,35A,0,ID-H-35A,Mike Veile,Republican,R,14836,69.36,1,1,0,Idaho Se
 state_house,ID,35A,0,ID-H-35A,Walter Boyd,Democratic,D,6553,30.64,2,0,0,Idaho Secretary of State
 state_house,ID,35B,0,ID-H-35B,Joshua D. Wheeler,Republican,R,14863,69.64,1,1,0,Idaho Secretary of State
 state_house,ID,35B,0,ID-H-35B,Mary Kaufman,Democratic,D,6480,30.36,2,0,0,Idaho Secretary of State
-state_house,IL,1,0,IL-H-1,Aaron M. Ortiz,Democratic,D,0,0,1,1,0,civicAPI
-state_house,IL,2,0,IL-H-2,"Elizabeth ""Lisa"" Hernandez",Democratic,D,21409,82.11,1,1,0,civicAPI
-state_house,IL,2,0,IL-H-2,Laura Hruska,Republican,R,4664,17.89,2,0,0,civicAPI
-state_house,IL,3,0,IL-H-3,Eva-Dina Delgado,Democratic,D,0,0,1,1,0,civicAPI
-state_house,IL,4,0,IL-H-4,Lilian Jimenez,Democratic,D,0,0,1,1,0,civicAPI
-state_house,IL,5,0,IL-H-5,Kimberly Neely DuBuclet,Democratic,D,0,0,1,1,0,civicAPI
-state_house,IL,6,0,IL-H-6,Sonya Marie Harper,Democratic,D,0,0,1,1,0,civicAPI
-state_house,IL,7,0,IL-H-7,"Emanuel ""Chris"" Welch",Democratic,D,0,0,1,1,0,civicAPI
-state_house,IL,8,0,IL-H-8,Shantel Franklin,Democratic,D,0,0,1,1,0,civicAPI
-state_house,IL,9,0,IL-H-9,Yolonda Morris,Democratic,D,0,0,1,1,0,civicAPI
-state_house,IL,10,0,IL-H-10,"Jawaharial ""Omar"" Williams",Democratic,D,0,0,1,1,0,civicAPI
-state_house,IL,11,0,IL-H-11,Ann M. Williams,Democratic,D,0,0,1,1,0,civicAPI
-state_house,IL,12,0,IL-H-12,Paul Kendrick,Democratic,D,34370,85.72,1,1,0,civicAPI
-state_house,IL,12,0,IL-H-12,Justin J. Kumar,Republican,R,5725,14.28,2,0,0,civicAPI
-state_house,IL,13,0,IL-H-13,"Demerike ""Demi"" Palecek",Democratic,D,42084,91.75,1,1,0,civicAPI
-state_house,IL,13,0,IL-H-13,Terry Nguyen Le,Republican,R,3782,8.25,2,0,0,civicAPI
-state_house,IL,14,0,IL-H-14,Kelly M. Cassidy,Democratic,D,0,0,1,1,0,civicAPI
-state_house,IL,15,0,IL-H-15,Michael J. Kelly,Democratic,D,0,0,1,1,0,civicAPI
-state_house,IL,16,0,IL-H-16,Kevin John Olickal,Democratic,D,0,0,1,1,0,civicAPI
-state_house,IL,17,0,IL-H-17,Jennifer Gong-Gershowitz,Democratic,D,31466,76.55,1,1,0,civicAPI
-state_house,IL,17,0,IL-H-17,"James ""Jim"" Geldermann",Republican,R,9641,23.45,2,0,0,civicAPI
-state_house,IL,18,0,IL-H-18,Robyn Gabel,Democratic,D,35668,85.79,1,1,0,civicAPI
-state_house,IL,18,0,IL-H-18,Pete Donaghue,Republican,R,5908,14.21,2,0,0,civicAPI
-state_house,IL,19,0,IL-H-19,Lindsey LaPointe,Democratic,D,26882,78.05,1,1,0,civicAPI
-state_house,IL,19,0,IL-H-19,"John ""JZ"" Zimmers",Republican,R,7560,21.95,2,0,0,civicAPI
-state_house,IL,20,0,IL-H-20,Brad Stephens,Republican,R,0,0,1,1,0,civicAPI
-state_house,IL,21,0,IL-H-21,Abdelnasser Rashid,Democratic,D,20508,75.89,1,1,0,civicAPI
-state_house,IL,21,0,IL-H-21,Eric Su,Republican,R,6514,24.11,2,0,0,civicAPI
-state_house,IL,22,0,IL-H-22,Angie Guerrero-Cuellar,Democratic,D,0,0,1,1,0,civicAPI
-state_house,IL,23,0,IL-H-23,Edgar Gonzalez Jr.,Democratic,D,0,0,1,1,0,civicAPI
-state_house,IL,24,0,IL-H-24,Theresa Mah,Democratic,D,0,0,1,1,0,civicAPI
-state_house,IL,25,0,IL-H-25,Curtis J. Tarver II,Democratic,D,27048,93.58,1,1,0,civicAPI
-state_house,IL,25,0,IL-H-25,Antoinette Jewel Simmons,Republican,R,1855,6.42,2,0,0,civicAPI
-state_house,IL,26,0,IL-H-26,Kam Buckner,Democratic,D,0,0,1,1,0,civicAPI
-state_house,IL,27,0,IL-H-27,Justin Q. Slaughter,Democratic,D,0,0,1,1,0,civicAPI
-state_house,IL,28,0,IL-H-28,"Robert ""Bob"" Rita",Democratic,D,0,0,1,1,0,civicAPI
-state_house,IL,29,0,IL-H-29,Thaddeus Jones,Democratic,D,3402,100.0,1,1,0,civicAPI
-state_house,IL,29,0,IL-H-29,Monet S. Wilson,Nonpartisan,I,0,0.0,2,0,0,civicAPI
-state_house,IL,30,0,IL-H-30,"William ""Will"" Davis",Democratic,D,0,0,1,1,0,civicAPI
-state_house,IL,31,0,IL-H-31,"Michael ""Mike"" Crawford",Democratic,D,0,0,1,1,0,civicAPI
-state_house,IL,32,0,IL-H-32,Lisa J. Davis,Democratic,D,0,0,1,1,0,civicAPI
-state_house,IL,33,0,IL-H-33,Marcus C. Evans Jr.,Democratic,D,0,0,1,1,0,civicAPI
-state_house,IL,34,0,IL-H-34,"Cleopatra ""Cleo"" Cowley",Democratic,D,3878,100.0,1,1,0,civicAPI
-state_house,IL,35,0,IL-H-35,Mary Gill,Democratic,D,27525,68.37,1,1,0,civicAPI
-state_house,IL,35,0,IL-H-35,David A. Dewar,Republican,R,12735,31.63,2,0,0,civicAPI
-state_house,IL,36,0,IL-H-36,Rick Ryan,Democratic,D,23290,68.27,1,1,0,civicAPI
-state_house,IL,36,0,IL-H-36,David Sheppard,Republican,R,10824,31.73,2,0,0,civicAPI
-state_house,IL,37,0,IL-H-37,Patrick Sheehan,Republican,R,0,0,1,1,0,civicAPI
-state_house,IL,38,0,IL-H-38,Debbie Meyers-Martin,Democratic,D,0,0,1,1,0,civicAPI
-state_house,IL,39,0,IL-H-39,Will Guzzardi,Democratic,D,27555,90.24,1,1,0,civicAPI
-state_house,IL,39,0,IL-H-39,Cesar A. Guillen,Republican,R,2980,9.76,2,0,0,civicAPI
-state_house,IL,40,0,IL-H-40,Miguel Alvelo-Rivera,Democratic,D,0,0,1,1,0,civicAPI
-state_house,IL,41,0,IL-H-41,Janet Yang Rohr,Democratic,D,28370,67.7,1,1,0,civicAPI
-state_house,IL,41,0,IL-H-41,Ajay Gupta,Republican,R,13534,32.3,2,0,0,civicAPI
-state_house,IL,42,0,IL-H-42,Margaret A. DeLarosa,Democratic,D,29055,66.35,1,1,0,civicAPI
-state_house,IL,42,0,IL-H-42,Stephanie W. Trussell,Republican,R,14735,33.65,2,0,0,civicAPI
-state_house,IL,43,0,IL-H-43,Anna Moeller,Democratic,D,0,0,1,1,0,civicAPI
-state_house,IL,44,0,IL-H-44,Fred Crespo,Democratic,D,18433,73.6,1,1,0,civicAPI
-state_house,IL,44,0,IL-H-44,Ralph Black,Republican,R,6612,26.4,2,0,0,civicAPI
-state_house,IL,45,0,IL-H-45,"Martha ""Marti"" Deuter",Democratic,D,26227,62.32,1,1,0,civicAPI
-state_house,IL,45,0,IL-H-45,Gina Parrilli,Republican,R,15857,37.68,2,0,0,civicAPI
-state_house,IL,46,0,IL-H-46,Diane Blair-Sherlock,Democratic,D,21393,68.7,1,1,0,civicAPI
-state_house,IL,46,0,IL-H-46,Pedro Jovany Mendoza,Republican,R,9745,31.3,2,0,0,civicAPI
-state_house,IL,47,0,IL-H-47,Erica Bray-Parker,Democratic,D,27088,59.41,1,1,0,civicAPI
-state_house,IL,47,0,IL-H-47,Robert A. Vrankovich,Republican,R,18507,40.59,2,0,0,civicAPI
-state_house,IL,48,0,IL-H-48,Amanda Zahorak,Democratic,D,20479,55.24,1,1,0,civicAPI
-state_house,IL,48,0,IL-H-48,Jennifer Sanalitro,Republican,R,16595,44.76,2,0,0,civicAPI
-state_house,IL,49,0,IL-H-49,Maura Hirschauer,Democratic,D,21840,66.07,1,1,0,civicAPI
-state_house,IL,49,0,IL-H-49,John Paul Augustynowicz,Republican,R,11215,33.93,2,0,0,civicAPI
-state_house,IL,50,0,IL-H-50,Barbara Hernandez,Democratic,D,0,0,1,1,0,civicAPI
-state_house,IL,51,0,IL-H-51,Jenny Levin,Democratic,D,26669,60.87,1,1,0,civicAPI
-state_house,IL,51,0,IL-H-51,Lori Smith,Republican,R,17147,39.13,2,0,0,civicAPI
-state_house,IL,52,0,IL-H-52,Maria Peterson,Democratic,D,26113,56.71,1,1,0,civicAPI
-state_house,IL,52,0,IL-H-52,Martin McLaughlin,Republican,R,19935,43.29,2,0,0,civicAPI
-state_house,IL,53,0,IL-H-53,Nicolle Grasse,Democratic,D,22228,66.5,1,1,0,civicAPI
-state_house,IL,53,0,IL-H-53,Elizabeth Bauer,Republican,R,11198,33.5,2,0,0,civicAPI
-state_house,IL,54,0,IL-H-54,Mary Beth Canty,Democratic,D,24800,67.67,1,1,0,civicAPI
-state_house,IL,54,0,IL-H-54,Joseph M. Tracy,Republican,R,11848,32.33,2,0,0,civicAPI
-state_house,IL,55,0,IL-H-55,Justin Cochran,Democratic,D,19675,65.33,1,1,0,civicAPI
-state_house,IL,55,0,IL-H-55,Joseph Johnson,Republican,R,10441,34.67,2,0,0,civicAPI
-state_house,IL,56,0,IL-H-56,Michelle Mussman,Democratic,D,19477,68.6,1,1,0,civicAPI
-state_house,IL,56,0,IL-H-56,Rhys Read,Republican,R,8917,31.4,2,0,0,civicAPI
-state_house,IL,57,0,IL-H-57,Tracy Katz Muhl,Democratic,D,24200,67.95,1,1,0,civicAPI
-state_house,IL,57,0,IL-H-57,Daniel T. Behr,Republican,R,11415,32.05,2,0,0,civicAPI
-state_house,IL,58,0,IL-H-58,Bob Morgan,Democratic,D,0,0,1,1,0,civicAPI
-state_house,IL,59,0,IL-H-59,Daniel Didech,Democratic,D,0,0,1,1,0,civicAPI
-state_house,IL,60,0,IL-H-60,Rita Mayfield,Democratic,D,0,0,1,1,0,civicAPI
-state_house,IL,61,0,IL-H-61,Joyce Mason,Democratic,D,23355,67.95,1,1,0,civicAPI
-state_house,IL,61,0,IL-H-61,Tina Marie Durrant,Republican,R,11018,32.05,2,0,0,civicAPI
-state_house,IL,62,0,IL-H-62,Laura Faver Dias,Democratic,D,0,0,1,1,0,civicAPI
-state_house,IL,63,0,IL-H-63,Steven Reick,Republican,R,0,0,1,1,0,civicAPI
-state_house,IL,64,0,IL-H-64,Tom Weber,Republican,R,20817,51.55,1,1,0,civicAPI
-state_house,IL,64,0,IL-H-64,AJ Johnson,Democratic,D,19568,48.45,2,0,0,civicAPI
-state_house,IL,65,0,IL-H-65,Ricky Rivard,Democratic,D,24430,53.27,1,1,0,civicAPI
-state_house,IL,65,0,IL-H-65,Dan Ugaste,Republican,R,21432,46.73,2,0,0,civicAPI
-state_house,IL,66,0,IL-H-66,Suzanne Ness,Democratic,D,24157,63.19,1,1,0,civicAPI
-state_house,IL,66,0,IL-H-66,Laurie Parman,Republican,R,14073,36.81,2,0,0,civicAPI
-state_house,IL,67,0,IL-H-67,Maurice A. West II,Democratic,D,0,0,1,1,0,civicAPI
-state_house,IL,68,0,IL-H-68,Dave Vella,Democratic,D,20786,62.73,1,1,0,civicAPI
-state_house,IL,68,0,IL-H-68,Kathy Easton,Republican,R,12348,37.27,2,0,0,civicAPI
-state_house,IL,69,0,IL-H-69,Joe C. Sosnowski,Republican,R,21422,52.31,1,1,0,civicAPI
-state_house,IL,69,0,IL-H-69,Peter Janko,Democratic,D,19531,47.69,2,0,0,civicAPI
-state_house,IL,70,0,IL-H-70,Jeff Keicher,Republican,R,23274,50.68,1,0,0,civicAPI
-state_house,IL,70,0,IL-H-70,Veronica Garcia-Martinez,Democratic,D,22646,49.32,2,0,0,civicAPI
-state_house,IL,71,0,IL-H-71,Dan Swanson,Republican,R,20513,56.21,1,1,0,civicAPI
-state_house,IL,71,0,IL-H-71,Kermit Thomas,Democratic,D,15981,43.79,2,0,0,civicAPI
-state_house,IL,72,0,IL-H-72,Gregg Johnson,Democratic,D,0,0,1,1,0,civicAPI
-state_house,IL,73,0,IL-H-73,Ryan Spain,Republican,R,27392,62.72,1,1,0,civicAPI
-state_house,IL,73,0,IL-H-73,Nicole Dopler,Democratic,D,16279,37.28,2,0,0,civicAPI
-state_house,IL,74,0,IL-H-74,Bradley J. Fritts,Republican,R,21503,57.74,1,1,0,civicAPI
-state_house,IL,74,0,IL-H-74,Nolan Kemp,Democratic,D,15741,42.26,2,0,0,civicAPI
-state_house,IL,74,0,IL-H-74,Roy Jones,Nonpartisan,I,0,0.0,3,0,0,civicAPI
-state_house,IL,75,0,IL-H-75,Jed Davis,Republican,R,22263,54.19,1,1,0,civicAPI
-state_house,IL,75,0,IL-H-75,Caroline McCree,Democratic,D,18820,45.81,2,0,0,civicAPI
-state_house,IL,76,0,IL-H-76,"Amy ""Murri"" Briel",Democratic,D,20699,57.34,1,1,0,civicAPI
-state_house,IL,76,0,IL-H-76,Liz Bishop,Republican,R,15398,42.66,2,0,0,civicAPI
-state_house,IL,77,0,IL-H-77,Norma Hernandez,Democratic,D,16233,71.89,1,1,0,civicAPI
-state_house,IL,77,0,IL-H-77,Anthony Airdo,Republican,R,6347,28.11,2,0,0,civicAPI
-state_house,IL,78,0,IL-H-78,Camille Lilly,Democratic,D,37022,88.64,1,1,0,civicAPI
-state_house,IL,78,0,IL-H-78,Julian-Jahleel Randolph Jemison,Republican,R,4747,11.36,2,0,0,civicAPI
-state_house,IL,79,0,IL-H-79,Jackie Haas,Republican,R,17617,100.0,1,1,0,civicAPI
-state_house,IL,80,0,IL-H-80,Anthony DeLuca,Democratic,D,22025,64.08,1,1,0,civicAPI
-state_house,IL,80,0,IL-H-80,Adam M. Beaty,Republican,R,12348,35.92,2,0,0,civicAPI
-state_house,IL,81,0,IL-H-81,Anne Stava,Democratic,D,29709,65.76,1,1,0,civicAPI
-state_house,IL,81,0,IL-H-81,Laura Hois,Republican,R,15471,34.24,2,0,0,civicAPI
-state_house,IL,82,0,IL-H-82,Nicole La Ha,Republican,R,0,0,1,1,0,civicAPI
-state_house,IL,83,0,IL-H-83,Matt Hanson,Democratic,D,27366,66.47,1,1,0,civicAPI
-state_house,IL,83,0,IL-H-83,Jesse Rodriguez,Republican,R,13805,33.53,2,0,0,civicAPI
-state_house,IL,84,0,IL-H-84,Saba Haider,Democratic,D,22617,71.43,1,1,0,civicAPI
-state_house,IL,84,0,IL-H-84,Brian Scopa,Republican,R,9046,28.57,2,0,0,civicAPI
-state_house,IL,85,0,IL-H-85,"Dagmara ""Dee"" Avelar",Democratic,D,22331,68.54,1,1,0,civicAPI
-state_house,IL,85,0,IL-H-85,Chris Metcalfe,Republican,R,10250,31.46,2,0,0,civicAPI
-state_house,IL,86,0,IL-H-86,"Lawrence ""Larry"" M. Walsh Jr.",Democratic,D,0,0,1,1,0,civicAPI
-state_house,IL,87,0,IL-H-87,William E Hauter,Republican,R,30986,100.0,1,1,0,civicAPI
-state_house,IL,88,0,IL-H-88,Regan Deering,Republican,R,17028,100.0,1,1,0,civicAPI
-state_house,IL,89,0,IL-H-89,Tony M. McCombie,Republican,R,19935,100.0,1,1,0,civicAPI
-state_house,IL,90,0,IL-H-90,John M. Cabello,Republican,R,8532,100.0,1,1,0,civicAPI
-state_house,IL,91,0,IL-H-91,Sharon Chung,Democratic,D,4482,100.0,1,1,0,civicAPI
-state_house,IL,92,0,IL-H-92,Jehan Gordon-Booth,Democratic,D,0,0,1,1,0,civicAPI
-state_house,IL,93,0,IL-H-93,Travis Weaver,Republican,R,8788,100.0,1,1,0,civicAPI
-state_house,IL,94,0,IL-H-94,Joshua S. Higgins,Republican,R,7730,100.0,1,1,0,civicAPI
-state_house,IL,95,0,IL-H-95,Mike Coffey,Republican,R,1932,100.0,1,1,0,civicAPI
-state_house,IL,96,0,IL-H-96,Sue Scherer,Democratic,D,10634,100.0,1,1,0,civicAPI
-state_house,IL,97,0,IL-H-97,Jessica Dixon Heitman,Democratic,D,23924,61.46,1,1,0,civicAPI
-state_house,IL,97,0,IL-H-97,Gabby Shanahan,Republican,R,15003,38.54,2,0,0,civicAPI
-state_house,IL,98,0,IL-H-98,Natalie A. Manley,Democratic,D,23977,69.77,1,1,0,civicAPI
-state_house,IL,98,0,IL-H-98,Nona Parker,Republican,R,10389,30.23,2,0,0,civicAPI
-state_house,IL,99,0,IL-H-99,Kyle A. Moore,Republican,R,0,0,1,1,0,civicAPI
-state_house,IL,100,0,IL-H-100,"Christopher ""C.D."" Davidsmeyer",Republican,R,4627,100.0,1,1,0,civicAPI
-state_house,IL,101,0,IL-H-101,Chris G. Miller,Republican,R,25525,65.19,1,1,0,civicAPI
-state_house,IL,101,0,IL-H-101,Douglas Fagan,Democratic,D,13629,34.81,2,0,0,civicAPI
-state_house,IL,102,0,IL-H-102,Adam M. Niemerg,Republican,R,20961,100.0,1,1,0,civicAPI
-state_house,IL,103,0,IL-H-103,Carol Ammons,Democratic,D,0,0,1,1,0,civicAPI
-state_house,IL,104,0,IL-H-104,Mary Catherine Roberson,Democratic,D,18782,51.51,1,1,0,civicAPI
-state_house,IL,104,0,IL-H-104,Brandun Schweizer,Republican,R,17679,48.49,2,0,0,civicAPI
-state_house,IL,105,0,IL-H-105,Tim Ruestman,Republican,R,16880,100.0,1,1,0,civicAPI
-state_house,IL,106,0,IL-H-106,Jason R. Bunting,Republican,R,9424,100.0,1,1,0,civicAPI
-state_house,IL,107,0,IL-H-107,Brad Halbrook,Republican,R,23628,100.0,1,1,0,civicAPI
-state_house,IL,108,0,IL-H-108,Wayne A. Rosenthal,Republican,R,16926,100.0,1,1,0,civicAPI
-state_house,IL,109,0,IL-H-109,Charlie Meier,Republican,R,4072,100.0,1,1,0,civicAPI
-state_house,IL,110,0,IL-H-110,Blaine Wilhour,Republican,R,6279,100.0,1,1,0,civicAPI
-state_house,IL,111,0,IL-H-111,Amy Elik,Republican,R,19529,55.17,1,1,0,civicAPI
-state_house,IL,111,0,IL-H-111,"Rosetta ""Rosie"" Brown",Democratic,D,15870,44.83,2,0,0,civicAPI
-state_house,IL,112,0,IL-H-112,Katie Stuart,Democratic,D,25005,62.43,1,1,0,civicAPI
-state_house,IL,112,0,IL-H-112,Jimmy Ford,Republican,R,15045,37.57,2,0,0,civicAPI
-state_house,IL,113,0,IL-H-113,Jay C. Hoffman,Democratic,D,0,0,1,1,0,civicAPI
-state_house,IL,114,0,IL-H-114,George McClellan Jr.,Democratic,D,18309,51.02,1,0,0,civicAPI
-state_house,IL,114,0,IL-H-114,Kevin Schmidt,Republican,R,17579,48.98,2,0,0,civicAPI
-state_house,IL,115,0,IL-H-115,David H. Friess,Republican,R,0,0,1,1,0,civicAPI
-state_house,IL,116,0,IL-H-116,Dave Severin,Republican,R,0,0,1,1,0,civicAPI
-state_house,IL,117,0,IL-H-117,Patrick Windhorst,Republican,R,1220,100.0,1,1,0,civicAPI
-state_house,IL,118,0,IL-H-118,Scott Doody,Republican,R,18883,52.43,1,1,0,civicAPI
-state_house,IL,118,0,IL-H-118,"Homer ""Chip"" Markel",Democratic,D,17133,47.57,2,0,0,civicAPI
+state_house,IL,1,0,IL-H-1,Aaron M. Ortiz,Democratic,D,17019,100.0,1,1,0,Illinois State Board of Elections
+state_house,IL,2,0,IL-H-2,"Elizabeth ""Lisa"" Hernandez",Democratic,D,21409,82.11,1,1,0,Illinois State Board of Elections
+state_house,IL,2,0,IL-H-2,Laura Hruska,Republican,R,4664,17.89,2,0,0,Illinois State Board of Elections
+state_house,IL,3,0,IL-H-3,Eva-Dina Delgado,Democratic,D,25097,100.0,1,1,0,Illinois State Board of Elections
+state_house,IL,4,0,IL-H-4,Lilian Jimenez,Democratic,D,23493,100.0,1,1,0,Illinois State Board of Elections
+state_house,IL,5,0,IL-H-5,Kimberly Neely DuBuclet,Democratic,D,27658,100.0,1,1,0,Illinois State Board of Elections
+state_house,IL,6,0,IL-H-6,Sonya Marie Harper,Democratic,D,19346,100.0,1,1,0,Illinois State Board of Elections
+state_house,IL,7,0,IL-H-7,"Emanuel ""Chris"" Welch",Democratic,D,31929,100.0,1,1,0,Illinois State Board of Elections
+state_house,IL,8,0,IL-H-8,Shantel Franklin,Democratic,D,26152,100.0,1,1,0,Illinois State Board of Elections
+state_house,IL,9,0,IL-H-9,Yolonda Morris,Democratic,D,23348,100.0,1,1,0,Illinois State Board of Elections
+state_house,IL,10,0,IL-H-10,"Jawaharial ""Omar"" Williams",Democratic,D,26902,100.0,1,1,0,Illinois State Board of Elections
+state_house,IL,11,0,IL-H-11,Ann M. Williams,Democratic,D,40773,100.0,1,1,0,Illinois State Board of Elections
+state_house,IL,12,0,IL-H-12,Paul Kendrick,Democratic,D,34372,85.72,1,1,0,Illinois State Board of Elections
+state_house,IL,12,0,IL-H-12,Justin J. Kumar,Republican,R,5726,14.28,2,0,0,Illinois State Board of Elections
+state_house,IL,12,0,IL-H-12,Frank Rowder,Write-in,W,1,0.0,3,,,Illinois State Board of Elections
+state_house,IL,13,0,IL-H-13,"Demerike ""Demi"" Palecek",Democratic,D,42086,91.75,1,1,0,Illinois State Board of Elections
+state_house,IL,13,0,IL-H-13,Terry Nguyen Le,Republican,R,3782,8.25,2,0,0,Illinois State Board of Elections
+state_house,IL,14,0,IL-H-14,Kelly M. Cassidy,Democratic,D,34783,100.0,1,1,0,Illinois State Board of Elections
+state_house,IL,15,0,IL-H-15,Michael J. Kelly,Democratic,D,26349,100.0,1,1,0,Illinois State Board of Elections
+state_house,IL,16,0,IL-H-16,Kevin John Olickal,Democratic,D,22254,100.0,1,1,0,Illinois State Board of Elections
+state_house,IL,17,0,IL-H-17,Jennifer Gong-Gershowitz,Democratic,D,31466,76.55,1,1,0,Illinois State Board of Elections
+state_house,IL,17,0,IL-H-17,"James ""Jim"" Geldermann",Republican,R,9641,23.45,2,0,0,Illinois State Board of Elections
+state_house,IL,18,0,IL-H-18,Robyn Gabel,Democratic,D,35668,85.79,1,1,0,Illinois State Board of Elections
+state_house,IL,18,0,IL-H-18,Pete Donaghue,Republican,R,5908,14.21,2,0,0,Illinois State Board of Elections
+state_house,IL,19,0,IL-H-19,Lindsey LaPointe,Democratic,D,26882,78.05,1,1,0,Illinois State Board of Elections
+state_house,IL,19,0,IL-H-19,"John ""JZ"" Zimmers",Republican,R,7560,21.95,2,0,0,Illinois State Board of Elections
+state_house,IL,20,0,IL-H-20,Brad Stephens,Republican,R,21237,100.0,1,1,0,Illinois State Board of Elections
+state_house,IL,21,0,IL-H-21,Abdelnasser Rashid,Democratic,D,20508,75.89,1,1,0,Illinois State Board of Elections
+state_house,IL,21,0,IL-H-21,Eric Su,Republican,R,6514,24.11,2,0,0,Illinois State Board of Elections
+state_house,IL,22,0,IL-H-22,Angie Guerrero-Cuellar,Democratic,D,22052,100.0,1,1,0,Illinois State Board of Elections
+state_house,IL,23,0,IL-H-23,Edgar Gonzalez Jr.,Democratic,D,12819,100.0,1,1,0,Illinois State Board of Elections
+state_house,IL,24,0,IL-H-24,Theresa Mah,Democratic,D,18495,100.0,1,1,0,Illinois State Board of Elections
+state_house,IL,25,0,IL-H-25,Curtis J. Tarver II,Democratic,D,27048,93.48,1,1,0,Illinois State Board of Elections
+state_house,IL,25,0,IL-H-25,Antoinette Jewel Simmons,Republican,R,1855,6.41,2,0,0,Illinois State Board of Elections
+state_house,IL,25,0,IL-H-25,Dorothy Crawley,Write-in,W,31,0.11,3,,,Illinois State Board of Elections
+state_house,IL,26,0,IL-H-26,Kam Buckner,Democratic,D,26762,100.0,1,1,0,Illinois State Board of Elections
+state_house,IL,27,0,IL-H-27,Justin Q. Slaughter,Democratic,D,29911,100.0,1,1,0,Illinois State Board of Elections
+state_house,IL,28,0,IL-H-28,"Robert ""Bob"" Rita",Democratic,D,24847,100.0,1,1,0,Illinois State Board of Elections
+state_house,IL,29,0,IL-H-29,Thaddeus Jones,Democratic,D,28798,99.5,1,1,0,Illinois State Board of Elections
+state_house,IL,29,0,IL-H-29,Monet S. Wilson,Write-in,W,146,0.5,2,0,0,Illinois State Board of Elections
+state_house,IL,30,0,IL-H-30,"William ""Will"" Davis",Democratic,D,28284,100.0,1,1,0,Illinois State Board of Elections
+state_house,IL,31,0,IL-H-31,"Michael ""Mike"" Crawford",Democratic,D,24158,100.0,1,1,0,Illinois State Board of Elections
+state_house,IL,32,0,IL-H-32,Lisa J. Davis,Democratic,D,20077,100.0,1,1,0,Illinois State Board of Elections
+state_house,IL,33,0,IL-H-33,Marcus C. Evans Jr.,Democratic,D,28808,100.0,1,1,0,Illinois State Board of Elections
+state_house,IL,34,0,IL-H-34,"Cleopatra ""Cleo"" Cowley",Democratic,D,29691,100.0,1,1,0,Illinois State Board of Elections
+state_house,IL,35,0,IL-H-35,Mary Gill,Democratic,D,27525,68.37,1,1,0,Illinois State Board of Elections
+state_house,IL,35,0,IL-H-35,David A. Dewar,Republican,R,12735,31.63,2,0,0,Illinois State Board of Elections
+state_house,IL,36,0,IL-H-36,Rick Ryan,Democratic,D,23290,68.27,1,1,0,Illinois State Board of Elections
+state_house,IL,36,0,IL-H-36,David Sheppard,Republican,R,10824,31.73,2,0,0,Illinois State Board of Elections
+state_house,IL,37,0,IL-H-37,Patrick Sheehan,Republican,R,30032,100.0,1,1,0,Illinois State Board of Elections
+state_house,IL,38,0,IL-H-38,Debbie Meyers-Martin,Democratic,D,34383,100.0,1,1,0,Illinois State Board of Elections
+state_house,IL,39,0,IL-H-39,Will Guzzardi,Democratic,D,27555,90.24,1,1,0,Illinois State Board of Elections
+state_house,IL,39,0,IL-H-39,Cesar A. Guillen,Republican,R,2980,9.76,2,0,0,Illinois State Board of Elections
+state_house,IL,40,0,IL-H-40,Miguel Alvelo-Rivera,Democratic,D,28865,100.0,1,1,0,Illinois State Board of Elections
+state_house,IL,41,0,IL-H-41,Janet Yang Rohr,Democratic,D,28370,67.7,1,1,0,Illinois State Board of Elections
+state_house,IL,41,0,IL-H-41,Ajay Gupta,Republican,R,13534,32.3,2,0,0,Illinois State Board of Elections
+state_house,IL,42,0,IL-H-42,Margaret A. DeLarosa,Democratic,D,29055,66.35,1,1,0,Illinois State Board of Elections
+state_house,IL,42,0,IL-H-42,Stephanie W. Trussell,Republican,R,14735,33.65,2,0,0,Illinois State Board of Elections
+state_house,IL,43,0,IL-H-43,Anna Moeller,Democratic,D,18218,100.0,1,1,0,Illinois State Board of Elections
+state_house,IL,44,0,IL-H-44,Fred Crespo,Democratic,D,18433,73.6,1,1,0,Illinois State Board of Elections
+state_house,IL,44,0,IL-H-44,Ralph Black,Republican,R,6612,26.4,2,0,0,Illinois State Board of Elections
+state_house,IL,45,0,IL-H-45,"Martha ""Marti"" Deuter",Democratic,D,26227,62.32,1,1,0,Illinois State Board of Elections
+state_house,IL,45,0,IL-H-45,Gina Parrilli,Republican,R,15857,37.68,2,0,0,Illinois State Board of Elections
+state_house,IL,46,0,IL-H-46,Diane Blair-Sherlock,Democratic,D,21393,68.7,1,1,0,Illinois State Board of Elections
+state_house,IL,46,0,IL-H-46,Pedro Jovany Mendoza,Republican,R,9745,31.3,2,0,0,Illinois State Board of Elections
+state_house,IL,47,0,IL-H-47,Erica Bray-Parker,Democratic,D,27088,59.41,1,1,0,Illinois State Board of Elections
+state_house,IL,47,0,IL-H-47,Robert A. Vrankovich,Republican,R,18507,40.59,2,0,0,Illinois State Board of Elections
+state_house,IL,48,0,IL-H-48,Amanda Zahorak,Democratic,D,20479,55.24,1,1,0,Illinois State Board of Elections
+state_house,IL,48,0,IL-H-48,Jennifer Sanalitro,Republican,R,16595,44.76,2,0,0,Illinois State Board of Elections
+state_house,IL,49,0,IL-H-49,Maura Hirschauer,Democratic,D,21840,66.07,1,1,0,Illinois State Board of Elections
+state_house,IL,49,0,IL-H-49,John Paul Augustynowicz,Republican,R,11215,33.93,2,0,0,Illinois State Board of Elections
+state_house,IL,50,0,IL-H-50,Barbara Hernandez,Democratic,D,21786,100.0,1,1,0,Illinois State Board of Elections
+state_house,IL,51,0,IL-H-51,Jenny Levin,Democratic,D,26669,60.87,1,1,0,Illinois State Board of Elections
+state_house,IL,51,0,IL-H-51,Lori Smith,Republican,R,17147,39.13,2,0,0,Illinois State Board of Elections
+state_house,IL,52,0,IL-H-52,Maria Peterson,Democratic,D,26113,56.71,1,1,0,Illinois State Board of Elections
+state_house,IL,52,0,IL-H-52,Martin McLaughlin,Republican,R,19935,43.29,2,0,0,Illinois State Board of Elections
+state_house,IL,53,0,IL-H-53,Nicolle Grasse,Democratic,D,22228,66.5,1,1,0,Illinois State Board of Elections
+state_house,IL,53,0,IL-H-53,Elizabeth Bauer,Republican,R,11198,33.5,2,0,0,Illinois State Board of Elections
+state_house,IL,54,0,IL-H-54,Mary Beth Canty,Democratic,D,24800,67.67,1,1,0,Illinois State Board of Elections
+state_house,IL,54,0,IL-H-54,Joseph M. Tracy,Republican,R,11848,32.33,2,0,0,Illinois State Board of Elections
+state_house,IL,55,0,IL-H-55,Justin Cochran,Democratic,D,19675,65.33,1,1,0,Illinois State Board of Elections
+state_house,IL,55,0,IL-H-55,Joseph Johnson,Republican,R,10441,34.67,2,0,0,Illinois State Board of Elections
+state_house,IL,56,0,IL-H-56,Michelle Mussman,Democratic,D,19477,68.6,1,1,0,Illinois State Board of Elections
+state_house,IL,56,0,IL-H-56,Rhys Read,Republican,R,8917,31.4,2,0,0,Illinois State Board of Elections
+state_house,IL,57,0,IL-H-57,Tracy Katz Muhl,Democratic,D,24200,67.95,1,1,0,Illinois State Board of Elections
+state_house,IL,57,0,IL-H-57,Daniel T. Behr,Republican,R,11415,32.05,2,0,0,Illinois State Board of Elections
+state_house,IL,58,0,IL-H-58,Bob Morgan,Democratic,D,33743,100.0,1,1,0,Illinois State Board of Elections
+state_house,IL,59,0,IL-H-59,Daniel Didech,Democratic,D,25818,100.0,1,1,0,Illinois State Board of Elections
+state_house,IL,60,0,IL-H-60,Rita Mayfield,Democratic,D,18678,100.0,1,1,0,Illinois State Board of Elections
+state_house,IL,61,0,IL-H-61,Joyce Mason,Democratic,D,23355,67.95,1,1,0,Illinois State Board of Elections
+state_house,IL,61,0,IL-H-61,Tina Marie Durrant,Republican,R,11018,32.05,2,0,0,Illinois State Board of Elections
+state_house,IL,62,0,IL-H-62,Laura Faver Dias,Democratic,D,26361,100.0,1,1,0,Illinois State Board of Elections
+state_house,IL,63,0,IL-H-63,Steven Reick,Republican,R,26303,100.0,1,1,0,Illinois State Board of Elections
+state_house,IL,64,0,IL-H-64,Tom Weber,Republican,R,20817,51.55,1,1,0,Illinois State Board of Elections
+state_house,IL,64,0,IL-H-64,AJ Johnson,Democratic,D,19568,48.45,2,0,0,Illinois State Board of Elections
+state_house,IL,65,0,IL-H-65,Ricky Rivard,Democratic,D,24430,53.27,1,1,0,Illinois State Board of Elections
+state_house,IL,65,0,IL-H-65,Dan Ugaste,Republican,R,21432,46.73,2,0,0,Illinois State Board of Elections
+state_house,IL,66,0,IL-H-66,Suzanne Ness,Democratic,D,24157,63.19,1,1,0,Illinois State Board of Elections
+state_house,IL,66,0,IL-H-66,Laurie Parman,Republican,R,14073,36.81,2,0,0,Illinois State Board of Elections
+state_house,IL,67,0,IL-H-67,Maurice A. West II,Democratic,D,21049,100.0,1,1,0,Illinois State Board of Elections
+state_house,IL,68,0,IL-H-68,Dave Vella,Democratic,D,20752,62.72,1,1,0,Illinois State Board of Elections
+state_house,IL,68,0,IL-H-68,Kathy Easton,Republican,R,12334,37.28,2,0,0,Illinois State Board of Elections
+state_house,IL,69,0,IL-H-69,Joe C. Sosnowski,Republican,R,21416,52.31,1,1,0,Illinois State Board of Elections
+state_house,IL,69,0,IL-H-69,Peter Janko,Democratic,D,19523,47.69,2,0,0,Illinois State Board of Elections
+state_house,IL,70,0,IL-H-70,Jeff Keicher,Republican,R,23274,50.68,1,0,0,Illinois State Board of Elections
+state_house,IL,70,0,IL-H-70,Veronica Garcia-Martinez,Democratic,D,22646,49.32,2,0,0,Illinois State Board of Elections
+state_house,IL,71,0,IL-H-71,Dan Swanson,Republican,R,20587,56.09,1,1,0,Illinois State Board of Elections
+state_house,IL,71,0,IL-H-71,Kermit Thomas,Democratic,D,16118,43.91,2,0,0,Illinois State Board of Elections
+state_house,IL,72,0,IL-H-72,Gregg Johnson,Democratic,D,26819,100.0,1,1,0,Illinois State Board of Elections
+state_house,IL,73,0,IL-H-73,Ryan Spain,Republican,R,27540,62.63,1,1,0,Illinois State Board of Elections
+state_house,IL,73,0,IL-H-73,Nicole Dopler,Democratic,D,16432,37.37,2,0,0,Illinois State Board of Elections
+state_house,IL,74,0,IL-H-74,Bradley J. Fritts,Republican,R,21531,57.66,1,1,0,Illinois State Board of Elections
+state_house,IL,74,0,IL-H-74,Nolan Kemp,Democratic,D,15798,42.31,2,0,0,Illinois State Board of Elections
+state_house,IL,74,0,IL-H-74,Roy Jones,Write-in,W,10,0.03,3,0,0,Illinois State Board of Elections
+state_house,IL,75,0,IL-H-75,Jed Davis,Republican,R,22296,54.12,1,1,0,Illinois State Board of Elections
+state_house,IL,75,0,IL-H-75,Caroline McCree,Democratic,D,18902,45.88,2,0,0,Illinois State Board of Elections
+state_house,IL,76,0,IL-H-76,"Amy ""Murri"" Briel",Democratic,D,20996,57.34,1,1,0,Illinois State Board of Elections
+state_house,IL,76,0,IL-H-76,Liz Bishop,Republican,R,15620,42.66,2,0,0,Illinois State Board of Elections
+state_house,IL,77,0,IL-H-77,Norma Hernandez,Democratic,D,16233,71.89,1,1,0,Illinois State Board of Elections
+state_house,IL,77,0,IL-H-77,Anthony Airdo,Republican,R,6347,28.11,2,0,0,Illinois State Board of Elections
+state_house,IL,78,0,IL-H-78,Camille Lilly,Democratic,D,37315,88.64,1,1,0,Illinois State Board of Elections
+state_house,IL,78,0,IL-H-78,Julian-Jahleel Randolph Jemison,Republican,R,4782,11.36,2,0,0,Illinois State Board of Elections
+state_house,IL,79,0,IL-H-79,Jackie Haas,Republican,R,24591,100.0,1,1,0,Illinois State Board of Elections
+state_house,IL,80,0,IL-H-80,Anthony DeLuca,Democratic,D,22025,64.08,1,1,0,Illinois State Board of Elections
+state_house,IL,80,0,IL-H-80,Adam M. Beaty,Republican,R,12348,35.92,2,0,0,Illinois State Board of Elections
+state_house,IL,81,0,IL-H-81,Anne Stava,Democratic,D,29709,65.76,1,1,0,Illinois State Board of Elections
+state_house,IL,81,0,IL-H-81,Laura Hois,Republican,R,15471,34.24,2,0,0,Illinois State Board of Elections
+state_house,IL,82,0,IL-H-82,Nicole La Ha,Republican,R,27518,100.0,1,1,0,Illinois State Board of Elections
+state_house,IL,83,0,IL-H-83,Matt Hanson,Democratic,D,27366,66.47,1,1,0,Illinois State Board of Elections
+state_house,IL,83,0,IL-H-83,Jesse Rodriguez,Republican,R,13805,33.53,2,0,0,Illinois State Board of Elections
+state_house,IL,84,0,IL-H-84,Saba Haider,Democratic,D,22617,71.43,1,1,0,Illinois State Board of Elections
+state_house,IL,84,0,IL-H-84,Brian Scopa,Republican,R,9046,28.57,2,0,0,Illinois State Board of Elections
+state_house,IL,85,0,IL-H-85,"Dagmara ""Dee"" Avelar",Democratic,D,22331,68.54,1,1,0,Illinois State Board of Elections
+state_house,IL,85,0,IL-H-85,Chris Metcalfe,Republican,R,10250,31.46,2,0,0,Illinois State Board of Elections
+state_house,IL,86,0,IL-H-86,"Lawrence ""Larry"" M. Walsh Jr.",Democratic,D,24477,100.0,1,1,0,Illinois State Board of Elections
+state_house,IL,87,0,IL-H-87,William E Hauter,Republican,R,34795,100.0,1,1,0,Illinois State Board of Elections
+state_house,IL,88,0,IL-H-88,Regan Deering,Republican,R,33439,100.0,1,1,0,Illinois State Board of Elections
+state_house,IL,89,0,IL-H-89,Tony M. McCombie,Republican,R,36087,100.0,1,1,0,Illinois State Board of Elections
+state_house,IL,90,0,IL-H-90,John M. Cabello,Republican,R,29385,100.0,1,1,0,Illinois State Board of Elections
+state_house,IL,91,0,IL-H-91,Sharon Chung,Democratic,D,29561,100.0,1,1,0,Illinois State Board of Elections
+state_house,IL,92,0,IL-H-92,Jehan Gordon-Booth,Democratic,D,24094,100.0,1,1,0,Illinois State Board of Elections
+state_house,IL,93,0,IL-H-93,Travis Weaver,Republican,R,29766,100.0,1,1,0,Illinois State Board of Elections
+state_house,IL,94,0,IL-H-94,Joshua S. Higgins,Republican,R,33347,100.0,1,1,0,Illinois State Board of Elections
+state_house,IL,95,0,IL-H-95,Mike Coffey,Republican,R,33825,100.0,1,1,0,Illinois State Board of Elections
+state_house,IL,96,0,IL-H-96,Sue Scherer,Democratic,D,23756,100.0,1,1,0,Illinois State Board of Elections
+state_house,IL,97,0,IL-H-97,Jessica Dixon Heitman,Democratic,D,23924,61.46,1,1,0,Illinois State Board of Elections
+state_house,IL,97,0,IL-H-97,Gabby Shanahan,Republican,R,15003,38.54,2,0,0,Illinois State Board of Elections
+state_house,IL,98,0,IL-H-98,Natalie A. Manley,Democratic,D,23977,69.77,1,1,0,Illinois State Board of Elections
+state_house,IL,98,0,IL-H-98,Nona Parker,Republican,R,10389,30.23,2,0,0,Illinois State Board of Elections
+state_house,IL,99,0,IL-H-99,Kyle A. Moore,Republican,R,31356,100.0,1,1,0,Illinois State Board of Elections
+state_house,IL,100,0,IL-H-100,"Christopher ""C.D."" Davidsmeyer",Republican,R,37816,100.0,1,1,0,Illinois State Board of Elections
+state_house,IL,101,0,IL-H-101,Chris G. Miller,Republican,R,25677,64.98,1,1,0,Illinois State Board of Elections
+state_house,IL,101,0,IL-H-101,Douglas Fagan,Democratic,D,13836,35.02,2,0,0,Illinois State Board of Elections
+state_house,IL,102,0,IL-H-102,Adam M. Niemerg,Republican,R,35650,100.0,1,1,0,Illinois State Board of Elections
+state_house,IL,103,0,IL-H-103,Carol Ammons,Democratic,D,22874,94.15,1,1,0,Illinois State Board of Elections
+state_house,IL,103,0,IL-H-103,Keith Cameron Smith,Write-in,W,1420,5.85,2,,,Illinois State Board of Elections
+state_house,IL,104,0,IL-H-104,Mary Catherine Roberson,Democratic,D,19527,52.11,1,1,0,Illinois State Board of Elections
+state_house,IL,104,0,IL-H-104,Brandun Schweizer,Republican,R,17943,47.89,2,0,0,Illinois State Board of Elections
+state_house,IL,105,0,IL-H-105,Tim Ruestman,Republican,R,33715,100.0,1,1,0,Illinois State Board of Elections
+state_house,IL,106,0,IL-H-106,Jason R. Bunting,Republican,R,31997,100.0,1,1,0,Illinois State Board of Elections
+state_house,IL,107,0,IL-H-107,Brad Halbrook,Republican,R,35844,100.0,1,1,0,Illinois State Board of Elections
+state_house,IL,108,0,IL-H-108,Wayne A. Rosenthal,Republican,R,35110,100.0,1,1,0,Illinois State Board of Elections
+state_house,IL,109,0,IL-H-109,Charlie Meier,Republican,R,37147,100.0,1,1,0,Illinois State Board of Elections
+state_house,IL,110,0,IL-H-110,Blaine Wilhour,Republican,R,34752,100.0,1,1,0,Illinois State Board of Elections
+state_house,IL,111,0,IL-H-111,Amy Elik,Republican,R,19582,55.12,1,1,0,Illinois State Board of Elections
+state_house,IL,111,0,IL-H-111,"Rosetta ""Rosie"" Brown",Democratic,D,15945,44.88,2,0,0,Illinois State Board of Elections
+state_house,IL,112,0,IL-H-112,Katie Stuart,Democratic,D,25119,62.48,1,1,0,Illinois State Board of Elections
+state_house,IL,112,0,IL-H-112,Jimmy Ford,Republican,R,15084,37.52,2,0,0,Illinois State Board of Elections
+state_house,IL,113,0,IL-H-113,Jay C. Hoffman,Democratic,D,30448,100.0,1,1,0,Illinois State Board of Elections
+state_house,IL,114,0,IL-H-114,George McClellan Jr.,Democratic,D,18309,51.02,1,0,0,Illinois State Board of Elections
+state_house,IL,114,0,IL-H-114,Kevin Schmidt,Republican,R,17579,48.98,2,0,0,Illinois State Board of Elections
+state_house,IL,115,0,IL-H-115,David H. Friess,Republican,R,34204,100.0,1,1,0,Illinois State Board of Elections
+state_house,IL,116,0,IL-H-116,Dave Severin,Republican,R,33925,100.0,1,1,0,Illinois State Board of Elections
+state_house,IL,117,0,IL-H-117,Patrick Windhorst,Republican,R,32935,100.0,1,1,0,Illinois State Board of Elections
+state_house,IL,117,0,IL-H-117,Jeff W Mendenhall,Write-in,W,0,0.0,2,,,Illinois State Board of Elections
+state_house,IL,118,0,IL-H-118,Scott Doody,Republican,R,19206,52.3,1,1,0,Illinois State Board of Elections
+state_house,IL,118,0,IL-H-118,"Homer ""Chip"" Markel",Democratic,D,17515,47.7,2,0,0,Illinois State Board of Elections
 state_house,IN,1,0,IN-H-1,Carolyn B. Jackson,Democratic,D,11608,100.0,1,1,0,civicAPI
 state_house,IN,2,0,IN-H-2,"Earl Harris, Jr.",Democratic,D,12498,100.0,1,1,0,civicAPI
 state_house,IN,3,0,IN-H-3,Ragen Hatcher,Democratic,D,12715,100.0,1,1,0,civicAPI
@@ -4813,207 +4816,157 @@ state_house,KS,123,0,KS-H-123,Becca Burnfin,Democratic,D,3033,51.35,1,0,0,Kansas
 state_house,KS,123,0,KS-H-123,Bob Lewis,Republican,R,2874,48.65,2,0,0,Kansas Secretary of State
 state_house,KS,124,0,KS-H-124,Marty Long,Republican,R,5272,100.0,1,1,0,Kansas Secretary of State
 state_house,KS,125,0,KS-H-125,Shannon G Francis,Republican,R,3365,100.0,1,1,0,Kansas Secretary of State
-state_house,KY,1,0,KY-H-1,Steven Jack Rudy,Republican,R,0,0,1,1,0,civicAPI
-state_house,KY,1,0,KY-H-1,Write-in,Nonpartisan,W,0,0,2,0,0,civicAPI
-state_house,KY,2,0,KY-H-2,Kim Holloway,Republican,R,0,0,1,1,0,civicAPI
-state_house,KY,2,0,KY-H-2,Write-in,Nonpartisan,W,0,0,2,0,0,civicAPI
-state_house,KY,3,0,KY-H-3,Randy Bridges,R,R,8396,61.31,1,1,,AP certified count (via NYT)
-state_house,KY,3,0,KY-H-3,Michael McVicker,D,D,5299,38.69,2,0,,AP certified count (via NYT)
-state_house,KY,4,0,KY-H-4,D. Wade Williams,Republican,R,0,0,1,1,0,civicAPI
-state_house,KY,4,0,KY-H-4,Write-in,Nonpartisan,W,0,0,2,0,0,civicAPI
-state_house,KY,5,0,KY-H-5,Mary Beth Imes,Republican,R,0,0,1,1,0,civicAPI
-state_house,KY,5,0,KY-H-5,Write-in,Nonpartisan,W,0,0,2,0,0,civicAPI
-state_house,KY,6,0,KY-H-6,Chris Freeland,Republican,R,0,0,1,1,0,civicAPI
-state_house,KY,6,0,KY-H-6,Write-in,Nonpartisan,W,0,0,2,0,0,civicAPI
-state_house,KY,7,0,KY-H-7,Suzanne Miles,R,R,8174,55.61,1,1,,AP certified count (via NYT)
-state_house,KY,7,0,KY-H-7,Laurie Campbell,D,D,6526,44.39,2,0,,AP certified count (via NYT)
-state_house,KY,8,0,KY-H-8,Walker Wood Thomas,Republican,R,0,0,1,1,0,civicAPI
-state_house,KY,8,0,KY-H-8,Write-in,Nonpartisan,W,0,0,2,0,0,civicAPI
-state_house,KY,9,0,KY-H-9,Myron B. Dossett,Republican,R,0,0,1,1,0,civicAPI
-state_house,KY,9,0,KY-H-9,Write-in,Nonpartisan,W,0,0,2,0,0,civicAPI
-state_house,KY,10,0,KY-H-10,Josh Calloway,R,R,9402,60.06,1,1,,AP certified count (via NYT)
-state_house,KY,10,0,KY-H-10,John Whipple,D,D,6252,39.94,2,0,,AP certified count (via NYT)
-state_house,KY,11,0,KY-H-11,J. T. Payne,R,R,8449,62.74,1,1,,AP certified count (via NYT)
-state_house,KY,11,0,KY-H-11,Janelle Glass,D,D,5018,37.26,2,0,,AP certified count (via NYT)
-state_house,KY,12,0,KY-H-12,Jim Gooch Jr.,Republican,R,0,0,1,1,0,civicAPI
-state_house,KY,12,0,KY-H-12,Write-in,Nonpartisan,W,0,0,2,0,0,civicAPI
-state_house,KY,13,0,KY-H-13,D. J. Johnson,R,R,7083,55.29,1,1,,AP certified count (via NYT)
-state_house,KY,13,0,KY-H-13,Rhondalyn Randolph,D,D,5728,44.71,2,0,,AP certified count (via NYT)
-state_house,KY,14,0,KY-H-14,Wes Pate,R,R,10236,72.9,1,1,,AP certified count (via NYT)
-state_house,KY,14,0,KY-H-14,Donna Haynes,D,D,3806,27.1,2,0,,AP certified count (via NYT)
-state_house,KY,15,0,KY-H-15,Rebecca Raymer,R,R,9514,73.48,1,1,,AP certified count (via NYT)
-state_house,KY,15,0,KY-H-15,Chris Waddell,D,D,3433,26.52,2,0,,AP certified count (via NYT)
-state_house,KY,16,0,KY-H-16,Jason Petrie,Republican,R,0,0,1,1,0,civicAPI
-state_house,KY,16,0,KY-H-16,Write-in,Nonpartisan,W,0,0,2,0,0,civicAPI
-state_house,KY,17,0,KY-H-17,Robert B. Duvall,Republican,R,0,0,1,1,0,civicAPI
-state_house,KY,17,0,KY-H-17,Write-in,Nonpartisan,W,0,0,2,0,0,civicAPI
-state_house,KY,18,0,KY-H-18,Samara Heavrin,Republican,R,0,0,1,1,0,civicAPI
-state_house,KY,18,0,KY-H-18,Write-in,Nonpartisan,W,0,0,2,0,0,civicAPI
-state_house,KY,19,0,KY-H-19,Michael Lee Meredith,Republican,R,0,0,1,1,0,civicAPI
-state_house,KY,19,0,KY-H-19,Write-in,Nonpartisan,W,0,0,2,0,0,civicAPI
-state_house,KY,20,0,KY-H-20,Kevin Jackson,Republican,R,0,0,1,1,0,civicAPI
-state_house,KY,20,0,KY-H-20,Write-in,Nonpartisan,W,0,0,2,0,0,civicAPI
-state_house,KY,21,0,KY-H-21,Amy Neighbors,Republican,R,0,0,1,1,0,civicAPI
-state_house,KY,21,0,KY-H-21,Write-in,Nonpartisan,W,0,0,2,0,0,civicAPI
-state_house,KY,22,0,KY-H-22,Shawn McPherson,Republican,R,0,0,1,1,0,civicAPI
-state_house,KY,22,0,KY-H-22,Write-in,Nonpartisan,W,0,0,2,0,0,civicAPI
-state_house,KY,23,0,KY-H-23,Steve Riley,Republican,R,0,0,1,1,0,civicAPI
-state_house,KY,23,0,KY-H-23,Write-in,Nonpartisan,W,0,0,2,0,0,civicAPI
-state_house,KY,24,0,KY-H-24,Ryan Bivens,R,R,10284,75.48,1,1,,AP certified count (via NYT)
-state_house,KY,24,0,KY-H-24,Johnny Pennington,D,D,3341,24.52,2,0,,AP certified count (via NYT)
-state_house,KY,25,0,KY-H-25,Steve Bratcher,R,R,7259,55.31,1,1,,AP certified count (via NYT)
-state_house,KY,25,0,KY-H-25,Cherlyn Smith,D,D,5866,44.69,2,0,,AP certified count (via NYT)
-state_house,KY,26,0,KY-H-26,Peyton Griffee,Republican,R,0,0,1,1,0,civicAPI
-state_house,KY,26,0,KY-H-26,Write-in,Nonpartisan,W,0,0,2,0,0,civicAPI
-state_house,KY,27,0,KY-H-27,Joseph Redmon,R,R,6898,56.37,1,1,,AP certified count (via NYT)
-state_house,KY,27,0,KY-H-27,Susan Doman,D,D,5338,43.63,2,0,,AP certified count (via NYT)
-state_house,KY,28,0,KY-H-28,Almaria Baker,D,D,7090,53.69,1,1,,AP certified count (via NYT)
-state_house,KY,28,0,KY-H-28,Jared Bauman,R,R,6116,46.31,2,0,,AP certified count (via NYT)
-state_house,KY,29,0,KY-H-29,Cassie Blausey,D,D,9596,52.6,1,1,,AP certified count (via NYT)
-state_house,KY,29,0,KY-H-29,Chris Lewis,R,R,8647,47.4,2,0,,AP certified count (via NYT)
-state_house,KY,30,0,KY-H-30,Mitra Subedi,Democratic,D,0,0,1,1,0,civicAPI
-state_house,KY,30,0,KY-H-30,Write-in,Nonpartisan,W,0,0,2,0,0,civicAPI
-state_house,KY,31,0,KY-H-31,Tim Hall,D,D,10375,57.01,1,1,,AP certified count (via NYT)
-state_house,KY,31,0,KY-H-31,Susan Tyler Witten,R,R,7825,42.99,2,0,,AP certified count (via NYT)
-state_house,KY,32,0,KY-H-32,Tina Bojanowski,Democratic,D,0,0,1,1,0,civicAPI
-state_house,KY,32,0,KY-H-32,Write-in,Nonpartisan,W,0,0,2,0,0,civicAPI
-state_house,KY,33,0,KY-H-33,Jennifer Hardin,D,D,9857,51.39,1,1,,AP certified count (via NYT)
-state_house,KY,33,0,KY-H-33,Jason Nemes,R,R,9323,48.61,2,0,,AP certified count (via NYT)
-state_house,KY,34,0,KY-H-34,Sarah Stalker,D,D,15782,73.54,1,1,,AP certified count (via NYT)
-state_house,KY,34,0,KY-H-34,Victoria Ligon,R,R,5678,26.46,2,0,,AP certified count (via NYT)
-state_house,KY,35,0,KY-H-35,Lisa Willner,D,D,6359,66.48,1,1,,AP certified count (via NYT)
-state_house,KY,35,0,KY-H-35,Bret Shultz,R,R,3206,33.52,2,0,,AP certified count (via NYT)
-state_house,KY,36,0,KY-H-36,John Hodgson,R,R,10390,50.24,1,1,,AP certified count (via NYT)
-state_house,KY,36,0,KY-H-36,William Zorn,D,D,10289,49.76,2,0,,AP certified count (via NYT)
-state_house,KY,37,0,KY-H-37,Emily Myers Callaway,Republican,R,0,0,1,1,0,civicAPI
-state_house,KY,37,0,KY-H-37,Write-in,Nonpartisan,W,0,0,2,0,0,civicAPI
-state_house,KY,38,0,KY-H-38,Rachel Roarx,D,D,7474,61.44,1,1,,AP certified count (via NYT)
-state_house,KY,38,0,KY-H-38,Carrie Sanders McKeehan,R,R,4690,38.56,2,0,,AP certified count (via NYT)
-state_house,KY,39,0,KY-H-39,Ryan Stanford,D,D,7846,50.7,1,1,,AP certified count (via NYT)
-state_house,KY,39,0,KY-H-39,Matt Lockett,R,R,7630,49.3,2,0,,AP certified count (via NYT)
-state_house,KY,40,0,KY-H-40,Nima Kulkarni,Democratic,D,0,0,1,1,0,civicAPI
-state_house,KY,40,0,KY-H-40,Write-in,Nonpartisan,W,0,0,2,0,0,civicAPI
-state_house,KY,41,0,KY-H-41,Mary Lou Marzian,Democratic,D,0,0,1,1,0,civicAPI
-state_house,KY,41,0,KY-H-41,Write-in,Nonpartisan,W,0,0,2,0,0,civicAPI
-state_house,KY,42,0,KY-H-42,Joshua Watkins,Democratic,D,0,0,1,1,0,civicAPI
-state_house,KY,42,0,KY-H-42,Write-in,Nonpartisan,W,0,0,2,0,0,civicAPI
-state_house,KY,43,0,KY-H-43,Robert Bell,D,D,9472,99.24,1,1,,AP certified count (via NYT)
-state_house,KY,43,0,KY-H-43,Lisa Harris (write-in),OTH,W,73,0.76,2,0,,AP certified count (via NYT)
-state_house,KY,44,0,KY-H-44,Kenya Wade,Democratic,D,0,0,1,1,0,civicAPI
-state_house,KY,44,0,KY-H-44,Write-in,Nonpartisan,W,0,0,2,0,0,civicAPI
-state_house,KY,45,0,KY-H-45,Adam Moore,D,D,11185,54.19,1,1,,AP certified count (via NYT)
-state_house,KY,45,0,KY-H-45,Killian Timoney,R,R,9455,45.81,2,0,,AP certified count (via NYT)
-state_house,KY,46,0,KY-H-46,Al Gentry,D,D,10156,65.56,1,1,,AP certified count (via NYT)
-state_house,KY,46,0,KY-H-46,Brad Woolridge,R,R,5336,34.44,2,0,,AP certified count (via NYT)
-state_house,KY,47,0,KY-H-47,Felicia Rabourn,Republican,R,0,0,1,1,0,civicAPI
-state_house,KY,47,0,KY-H-47,Write-in,Nonpartisan,W,0,0,2,0,0,civicAPI
-state_house,KY,48,0,KY-H-48,Suhas Kulkarni,D,D,11446,51.84,1,1,,AP certified count (via NYT)
-state_house,KY,48,0,KY-H-48,Ken Fleming,R,R,10635,48.16,2,0,,AP certified count (via NYT)
-state_house,KY,49,0,KY-H-49,Thomas Huff,Republican,R,0,0,1,1,0,civicAPI
-state_house,KY,49,0,KY-H-49,Write-in,Nonpartisan,W,0,0,2,0,0,civicAPI
-state_house,KY,50,0,KY-H-50,Candy Massaroni,R,R,10513,65.79,1,1,,AP certified count (via NYT)
-state_house,KY,50,0,KY-H-50,J. D. Netherton,D,D,5466,34.21,2,0,,AP certified count (via NYT)
-state_house,KY,51,0,KY-H-51,"Michael ""Sarge"" Pollock",Republican,R,0,0,1,1,0,civicAPI
-state_house,KY,51,0,KY-H-51,Write-in,Nonpartisan,W,0,0,2,0,0,civicAPI
-state_house,KY,52,0,KY-H-52,Kevin G. Jones,Republican,R,0,0,1,1,0,civicAPI
-state_house,KY,52,0,KY-H-52,Write-in,Nonpartisan,W,0,0,2,0,0,civicAPI
-state_house,KY,53,0,KY-H-53,James Allen Tipton,Republican,R,0,0,1,1,0,civicAPI
-state_house,KY,53,0,KY-H-53,Write-in,Nonpartisan,W,0,0,2,0,0,civicAPI
-state_house,KY,54,0,KY-H-54,Daniel B. Elliott,Republican,R,0,0,1,1,0,civicAPI
-state_house,KY,54,0,KY-H-54,Write-in,Nonpartisan,W,0,0,2,0,0,civicAPI
-state_house,KY,55,0,KY-H-55,Kim King,R,R,9397,58.48,1,1,,AP certified count (via NYT)
-state_house,KY,55,0,KY-H-55,Katrina Sexton,D,D,6673,41.52,2,0,,AP certified count (via NYT)
-state_house,KY,56,0,KY-H-56,Daniel Fister,R,R,9816,51.36,1,1,,AP certified count (via NYT)
-state_house,KY,56,0,KY-H-56,David Graves,D,D,9298,48.64,2,0,,AP certified count (via NYT)
-state_house,KY,57,0,KY-H-57,Erika Hancock,Democratic,D,0,0,1,1,0,civicAPI
-state_house,KY,57,0,KY-H-57,Write-in,Nonpartisan,W,0,0,2,0,0,civicAPI
-state_house,KY,58,0,KY-H-58,Jennifer Decker,R,R,10451,61.65,1,1,,AP certified count (via NYT)
-state_house,KY,58,0,KY-H-58,Andrew Monarch,D,D,6501,38.35,2,0,,AP certified count (via NYT)
-state_house,KY,59,0,KY-H-59,David Osborne,R,R,10646,56.75,1,1,,AP certified count (via NYT)
-state_house,KY,59,0,KY-H-59,Stephanie White,D,D,8114,43.25,2,0,,AP certified count (via NYT)
-state_house,KY,60,0,KY-H-60,Marianne Proctor,R,R,9884,60.15,1,1,,AP certified count (via NYT)
-state_house,KY,60,0,KY-H-60,Tracey Reid,D,D,6548,39.85,2,0,,AP certified count (via NYT)
-state_house,KY,61,0,KY-H-61,Savannah Maddox,Republican,R,0,0,1,1,0,civicAPI
-state_house,KY,61,0,KY-H-61,Write-in,Nonpartisan,W,0,0,2,0,0,civicAPI
-state_house,KY,62,0,KY-H-62,Tony Hampton,R,R,9489,58.77,1,1,,AP certified count (via NYT)
-state_house,KY,62,0,KY-H-62,Randy Simpkins,D,D,6657,41.23,2,0,,AP certified count (via NYT)
-state_house,KY,63,0,KY-H-63,Cole Cuzick,Republican,R,0,0,1,1,0,civicAPI
-state_house,KY,63,0,KY-H-63,Write-in,Nonpartisan,W,0,0,2,0,0,civicAPI
-state_house,KY,64,0,KY-H-64,Kimberly Moser,R,R,8258,55.88,1,1,,AP certified count (via NYT)
-state_house,KY,64,0,KY-H-64,William Whalen,D,D,6520,44.12,2,0,,AP certified count (via NYT)
-state_house,KY,65,0,KY-H-65,Aaron Currin,D,D,7648,53.05,1,1,,AP certified count (via NYT)
-state_house,KY,65,0,KY-H-65,Stephanie Dietz,R,R,6769,46.95,2,0,,AP certified count (via NYT)
-state_house,KY,66,0,KY-H-66,T. J. Roberts,R,R,9542,61.38,1,1,,AP certified count (via NYT)
-state_house,KY,66,0,KY-H-66,Jason Ellis,D,D,6004,38.62,2,0,,AP certified count (via NYT)
-state_house,KY,67,0,KY-H-67,Matthew Lehman,D,D,8418,59.89,1,1,,AP certified count (via NYT)
-state_house,KY,67,0,KY-H-67,Terry Hatton,R,R,5637,40.11,2,0,,AP certified count (via NYT)
-state_house,KY,68,0,KY-H-68,Mike Clines,R,R,10538,57.77,1,1,,AP certified count (via NYT)
-state_house,KY,68,0,KY-H-68,Amy Amin,D,D,7702,42.23,2,0,,AP certified count (via NYT)
-state_house,KY,69,0,KY-H-69,Steven Doan,R,R,6046,52.01,1,1,,AP certified count (via NYT)
-state_house,KY,69,0,KY-H-69,Wilanne Stangel,D,D,5579,47.99,2,0,,AP certified count (via NYT)
-state_house,KY,70,0,KY-H-70,Mike Fisher,R,R,10348,65.52,1,1,,AP certified count (via NYT)
-state_house,KY,70,0,KY-H-70,Charlotte Harris,D,D,5446,34.48,2,0,,AP certified count (via NYT)
-state_house,KY,71,0,KY-H-71,Josh Bray,Republican,R,1004,99.01,1,1,0,civicAPI
-state_house,KY,71,0,KY-H-71,Write-in,Nonpartisan,W,10,0.99,2,0,0,civicAPI
-state_house,KY,72,0,KY-H-72,Matthew R. Koch,Republican,R,0,0,1,1,0,civicAPI
-state_house,KY,72,0,KY-H-72,Write-in,Nonpartisan,W,0,0,2,0,0,civicAPI
-state_house,KY,73,0,KY-H-73,Daniel Konstantopoulos,R,R,8584,54.4,1,1,,AP certified count (via NYT)
-state_house,KY,73,0,KY-H-73,Chelsea Kirk,D,D,7196,45.6,2,0,,AP certified count (via NYT)
-state_house,KY,74,0,KY-H-74,David F. Charles,Republican,R,0,0,1,1,0,civicAPI
-state_house,KY,74,0,KY-H-74,Write-in,Nonpartisan,W,0,0,2,0,0,civicAPI
-state_house,KY,75,0,KY-H-75,Lindsey Burke,D,D,8727,71.32,1,1,,AP certified count (via NYT)
-state_house,KY,75,0,KY-H-75,Jeff Forsyth,R,R,3005,24.56,2,0,,AP certified count (via NYT)
-state_house,KY,75,0,KY-H-75,Geoffrey Young,KYP,O,505,4.13,3,0,,AP certified count (via NYT)
-state_house,KY,76,0,KY-H-76,Anne Donworth,D,D,12185,74.89,1,1,,AP certified count (via NYT)
-state_house,KY,76,0,KY-H-76,Avram Hicks,R,R,4085,25.11,2,0,,AP certified count (via NYT)
-state_house,KY,77,0,KY-H-77,George Brown,D,D,11696,81.57,1,1,,AP certified count (via NYT)
-state_house,KY,77,0,KY-H-77,Jason Griffith,R,R,2642,18.43,2,0,,AP certified count (via NYT)
-state_house,KY,78,0,KY-H-78,Mark Hart,Republican,R,0,0,1,1,0,civicAPI
-state_house,KY,78,0,KY-H-78,Write-in,Nonpartisan,W,0,0,2,0,0,civicAPI
-state_house,KY,79,0,KY-H-79,Chad R. Aull,Democratic,D,0,0,1,1,0,civicAPI
-state_house,KY,79,0,KY-H-79,Write-in,Nonpartisan,W,0,0,2,0,0,civicAPI
-state_house,KY,80,0,KY-H-80,David Meade,R,R,9583,74.83,1,1,,AP certified count (via NYT)
-state_house,KY,80,0,KY-H-80,Mary Russell,D,D,3223,25.17,2,0,,AP certified count (via NYT)
-state_house,KY,81,0,KY-H-81,Deanna Gordon,R,R,9313,59.27,1,1,,AP certified count (via NYT)
-state_house,KY,81,0,KY-H-81,Anthony Looney,D,D,6399,40.73,2,0,,AP certified count (via NYT)
-state_house,KY,82,0,KY-H-82,Nick Wilson,Republican,R,1234,99.44,1,1,0,civicAPI
-state_house,KY,82,0,KY-H-82,Write-in,Nonpartisan,W,7,0.56,2,0,0,civicAPI
-state_house,KY,83,0,KY-H-83,Joshua Branscum,Republican,R,0,0,1,1,0,civicAPI
-state_house,KY,83,0,KY-H-83,Write-in,Nonpartisan,W,0,0,2,0,0,civicAPI
-state_house,KY,84,0,KY-H-84,Chris Fugate,Republican,R,0,0,1,1,0,civicAPI
-state_house,KY,84,0,KY-H-84,Write-in,Nonpartisan,W,0,0,2,0,0,civicAPI
-state_house,KY,85,0,KY-H-85,R. Shane Baker,Republican,R,3516,98.96,1,1,0,civicAPI
-state_house,KY,85,0,KY-H-85,Write-in,Nonpartisan,W,37,1.04,2,0,0,civicAPI
-state_house,KY,86,0,KY-H-86,Tom O'Dell Smith,Republican,R,2289,99.05,1,1,0,civicAPI
-state_house,KY,86,0,KY-H-86,Write-in,Nonpartisan,W,22,0.95,2,0,0,civicAPI
-state_house,KY,87,0,KY-H-87,Adam Bowling,Republican,R,0,0,1,1,0,civicAPI
-state_house,KY,87,0,KY-H-87,Write-in,Nonpartisan,W,0,0,2,0,0,civicAPI
-state_house,KY,88,0,KY-H-88,Vanessa Grossl,R,R,7720,52.66,1,1,,AP certified count (via NYT)
-state_house,KY,88,0,KY-H-88,L. Miller,IND,I,6939,47.34,2,0,,AP certified count (via NYT)
-state_house,KY,89,0,KY-H-89,Timmy Truett,Republican,R,1425,99.3,1,1,0,civicAPI
-state_house,KY,89,0,KY-H-89,Write-in,Nonpartisan,W,10,0.7,2,0,0,civicAPI
-state_house,KY,90,0,KY-H-90,Derek Lewis,Republican,R,3597,99.06,1,1,0,civicAPI
-state_house,KY,90,0,KY-H-90,Write-in,Nonpartisan,W,34,0.94,2,0,0,civicAPI
-state_house,KY,91,0,KY-H-91,Darrell Billings,R,R,8427,60.7,1,1,,AP certified count (via NYT)
-state_house,KY,91,0,KY-H-91,David Johnson,D,D,5457,39.3,2,0,,AP certified count (via NYT)
-state_house,KY,92,0,KY-H-92,John Blanton,Republican,R,0,0,1,1,0,civicAPI
-state_house,KY,92,0,KY-H-92,Write-in,Nonpartisan,W,0,0,2,0,0,civicAPI
-state_house,KY,93,0,KY-H-93,Adrielle Camuel,D,D,9576,64.53,1,1,,AP certified count (via NYT)
-state_house,KY,93,0,KY-H-93,Hannah Beth Rivera,R,R,5263,35.47,2,0,,AP certified count (via NYT)
-state_house,KY,94,0,KY-H-94,Mitchum Addison Whitaker,Republican,R,0,0,1,1,0,civicAPI
-state_house,KY,94,0,KY-H-94,Write-in,Nonpartisan,W,0,0,2,0,0,civicAPI
-state_house,KY,95,0,KY-H-95,Tanner Hesterberg,R,R,8452,60.16,1,1,,AP certified count (via NYT)
-state_house,KY,95,0,KY-H-95,Johnny Turner,D,D,5598,39.84,2,0,,AP certified count (via NYT)
-state_house,KY,96,0,KY-H-96,Patrick Flannery,R,R,8140,68.32,1,1,,AP certified count (via NYT)
-state_house,KY,96,0,KY-H-96,Pamela Lewis,D,D,3774,31.68,2,0,,AP certified count (via NYT)
-state_house,KY,97,0,KY-H-97,Bobby McCool,R,R,7995,75.53,1,1,,AP certified count (via NYT)
-state_house,KY,97,0,KY-H-97,Rebekah Skaggs,D,D,2590,24.47,2,0,,AP certified count (via NYT)
-state_house,KY,98,0,KY-H-98,Aaron Thompson,Republican,R,0,0,1,1,0,civicAPI
-state_house,KY,98,0,KY-H-98,Write-in,Nonpartisan,W,0,0,2,0,0,civicAPI
-state_house,KY,99,0,KY-H-99,Richard White,R,R,7648,62.51,1,1,,AP certified count (via NYT)
-state_house,KY,99,0,KY-H-99,Iva Markicevic Daley,D,D,4586,37.49,2,0,,AP certified count (via NYT)
-state_house,KY,100,0,KY-H-100,Scott Sharp,Republican,R,0,0,1,1,0,civicAPI
-state_house,KY,100,0,KY-H-100,Write-in,Nonpartisan,W,0,0,2,0,0,civicAPI
+state_house,KY,1,0,KY-H-1,Steven Jack Rudy,Republican,R,10897,100.0,1,1,0,Kentucky State Board of Elections
+state_house,KY,2,0,KY-H-2,Kim Holloway,Republican,R,10435,100.0,1,1,0,Kentucky State Board of Elections
+state_house,KY,3,0,KY-H-3,Randy Bridges,Republican,R,8396,61.31,1,1,0,Kentucky State Board of Elections
+state_house,KY,3,0,KY-H-3,Michael McVicker,Democratic,D,5299,38.69,2,0,0,Kentucky State Board of Elections
+state_house,KY,4,0,KY-H-4,D. Wade Williams,Republican,R,10304,100.0,1,1,0,Kentucky State Board of Elections
+state_house,KY,5,0,KY-H-5,Mary Beth Imes,Republican,R,10004,100.0,1,1,0,Kentucky State Board of Elections
+state_house,KY,6,0,KY-H-6,Chris Freeland,Republican,R,12453,100.0,1,1,0,Kentucky State Board of Elections
+state_house,KY,7,0,KY-H-7,Suzanne Miles,Republican,R,8174,55.61,1,1,0,Kentucky State Board of Elections
+state_house,KY,7,0,KY-H-7,Laurie C. Campbell,Democratic,D,6526,44.39,2,0,0,Kentucky State Board of Elections
+state_house,KY,8,0,KY-H-8,Walker Wood Thomas,Republican,R,9030,100.0,1,1,0,Kentucky State Board of Elections
+state_house,KY,9,0,KY-H-9,Myron B. Dossett,Republican,R,4578,100.0,1,1,0,Kentucky State Board of Elections
+state_house,KY,10,0,KY-H-10,Josh Calloway,Republican,R,9402,60.06,1,1,0,Kentucky State Board of Elections
+state_house,KY,10,0,KY-H-10,John B. Whipple,Democratic,D,6252,39.94,2,0,0,Kentucky State Board of Elections
+state_house,KY,11,0,KY-H-11,J. T. Payne,Republican,R,8449,62.74,1,1,0,Kentucky State Board of Elections
+state_house,KY,11,0,KY-H-11,Janelle Rowena Glass,Democratic,D,5018,37.26,2,0,0,Kentucky State Board of Elections
+state_house,KY,12,0,KY-H-12,Jim Gooch Jr.,Republican,R,10628,100.0,1,1,0,Kentucky State Board of Elections
+state_house,KY,13,0,KY-H-13,D. J. Johnson,Republican,R,7083,55.29,1,1,0,Kentucky State Board of Elections
+state_house,KY,13,0,KY-H-13,Rhondalyn Randolph,Democratic,D,5728,44.71,2,0,0,Kentucky State Board of Elections
+state_house,KY,14,0,KY-H-14,Wes Pate,Republican,R,10236,72.9,1,1,0,Kentucky State Board of Elections
+state_house,KY,14,0,KY-H-14,Donna Haynes,Democratic,D,3806,27.1,2,0,0,Kentucky State Board of Elections
+state_house,KY,15,0,KY-H-15,Rebecca Raymer,Republican,R,9514,73.48,1,1,0,Kentucky State Board of Elections
+state_house,KY,15,0,KY-H-15,Chris Waddell,Democratic,D,3433,26.52,2,0,0,Kentucky State Board of Elections
+state_house,KY,16,0,KY-H-16,Jason Petrie,Republican,R,10085,100.0,1,1,0,Kentucky State Board of Elections
+state_house,KY,17,0,KY-H-17,Robert B. Duvall,Republican,R,8307,100.0,1,1,0,Kentucky State Board of Elections
+state_house,KY,18,0,KY-H-18,Samara Heavrin,Republican,R,10288,100.0,1,1,0,Kentucky State Board of Elections
+state_house,KY,19,0,KY-H-19,Michael Lee Meredith,Republican,R,10014,100.0,1,1,0,Kentucky State Board of Elections
+state_house,KY,20,0,KY-H-20,Kevin Jackson,Republican,R,7079,100.0,1,1,0,Kentucky State Board of Elections
+state_house,KY,21,0,KY-H-21,Amy Neighbors,Republican,R,12044,100.0,1,1,0,Kentucky State Board of Elections
+state_house,KY,22,0,KY-H-22,Shawn McPherson,Republican,R,9830,100.0,1,1,0,Kentucky State Board of Elections
+state_house,KY,23,0,KY-H-23,Steve Riley,Republican,R,9234,100.0,1,1,0,Kentucky State Board of Elections
+state_house,KY,24,0,KY-H-24,Ryan Dale Bivens,Republican,R,10284,75.48,1,1,0,Kentucky State Board of Elections
+state_house,KY,24,0,KY-H-24,Johnny Pennington,Democratic,D,3341,24.52,2,0,0,Kentucky State Board of Elections
+state_house,KY,25,0,KY-H-25,Steve Bratcher,Republican,R,7259,55.31,1,1,0,Kentucky State Board of Elections
+state_house,KY,25,0,KY-H-25,Cherlyn Evette Smith,Democratic,D,5866,44.69,2,0,0,Kentucky State Board of Elections
+state_house,KY,26,0,KY-H-26,Peyton Griffee,Republican,R,8430,100.0,1,1,0,Kentucky State Board of Elections
+state_house,KY,27,0,KY-H-27,Joseph Redmon,Republican,R,6898,56.37,1,1,0,Kentucky State Board of Elections
+state_house,KY,27,0,KY-H-27,Susan C. Doman,Democratic,D,5338,43.63,2,0,0,Kentucky State Board of Elections
+state_house,KY,28,0,KY-H-28,Almaria Baker,Democratic,D,7090,53.69,1,1,0,Kentucky State Board of Elections
+state_house,KY,28,0,KY-H-28,Jared A. Bauman,Republican,R,6116,46.31,2,0,0,Kentucky State Board of Elections
+state_house,KY,29,0,KY-H-29,Cassie Blausey,Democratic,D,9596,52.6,1,1,0,Kentucky State Board of Elections
+state_house,KY,29,0,KY-H-29,Chris Lewis,Republican,R,8647,47.4,2,0,0,Kentucky State Board of Elections
+state_house,KY,30,0,KY-H-30,Mitra Subedi,Democratic,D,8234,100.0,1,1,0,Kentucky State Board of Elections
+state_house,KY,31,0,KY-H-31,Tim Hall,Democratic,D,10375,57.01,1,1,0,Kentucky State Board of Elections
+state_house,KY,31,0,KY-H-31,Susan Tyler Witten,Republican,R,7825,42.99,2,0,0,Kentucky State Board of Elections
+state_house,KY,32,0,KY-H-32,Tina Bojanowski,Democratic,D,13739,100.0,1,1,0,Kentucky State Board of Elections
+state_house,KY,33,0,KY-H-33,Jennifer Hardin,Democratic,D,9857,51.39,1,1,0,Kentucky State Board of Elections
+state_house,KY,33,0,KY-H-33,Jason Michael Nemes,Republican,R,9323,48.61,2,0,0,Kentucky State Board of Elections
+state_house,KY,34,0,KY-H-34,Sarah Stalker,Democratic,D,15782,73.54,1,1,0,Kentucky State Board of Elections
+state_house,KY,34,0,KY-H-34,Victoria Ligon,Republican,R,5678,26.46,2,0,0,Kentucky State Board of Elections
+state_house,KY,35,0,KY-H-35,Lisa Willner,Democratic,D,6359,66.48,1,1,0,Kentucky State Board of Elections
+state_house,KY,35,0,KY-H-35,Bret Shultz,Republican,R,3206,33.52,2,0,0,Kentucky State Board of Elections
+state_house,KY,36,0,KY-H-36,John F. Hodgson,Republican,R,10390,50.24,1,0,0,Kentucky State Board of Elections
+state_house,KY,36,0,KY-H-36,"William ""Woody"" Zorn",Democratic,D,10289,49.76,2,0,0,Kentucky State Board of Elections
+state_house,KY,37,0,KY-H-37,Emily Myers Callaway,Republican,R,7622,100.0,1,1,0,Kentucky State Board of Elections
+state_house,KY,38,0,KY-H-38,Rachel Roarx,Democratic,D,7474,61.44,1,1,0,Kentucky State Board of Elections
+state_house,KY,38,0,KY-H-38,Carrie Sanders McKeehan,Republican,R,4690,38.56,2,0,0,Kentucky State Board of Elections
+state_house,KY,39,0,KY-H-39,Ryan Stanford,Democratic,D,7846,50.7,1,1,0,Kentucky State Board of Elections
+state_house,KY,39,0,KY-H-39,Matt Lockett,Republican,R,7630,49.3,2,0,0,Kentucky State Board of Elections
+state_house,KY,40,0,KY-H-40,Nima Kulkarni,Democratic,D,8047,100.0,1,1,0,Kentucky State Board of Elections
+state_house,KY,41,0,KY-H-41,Mary Lou Marzian,Democratic,D,17335,100.0,1,1,0,Kentucky State Board of Elections
+state_house,KY,42,0,KY-H-42,Joshua Watkins,Democratic,D,10076,100.0,1,1,0,Kentucky State Board of Elections
+state_house,KY,43,0,KY-H-43,Robert LeVertis Bell,Democratic,D,9472,99.24,1,1,0,Kentucky State Board of Elections
+state_house,KY,43,0,KY-H-43,Lisa Harris,Write-in,W,73,0.76,2,,,Kentucky State Board of Elections
+state_house,KY,44,0,KY-H-44,Kenya Wade,Democratic,D,10107,100.0,1,1,0,Kentucky State Board of Elections
+state_house,KY,45,0,KY-H-45,Adam Moore,Democratic,D,11185,54.19,1,1,0,Kentucky State Board of Elections
+state_house,KY,45,0,KY-H-45,Killian Timoney,Republican,R,9455,45.81,2,0,0,Kentucky State Board of Elections
+state_house,KY,46,0,KY-H-46,Al Gentry,Democratic,D,10156,65.56,1,1,0,Kentucky State Board of Elections
+state_house,KY,46,0,KY-H-46,Brad Woolridge,Republican,R,5336,34.44,2,0,0,Kentucky State Board of Elections
+state_house,KY,47,0,KY-H-47,Felicia Rabourn,Republican,R,11325,100.0,1,1,0,Kentucky State Board of Elections
+state_house,KY,48,0,KY-H-48,Suhas Kulkarni,Democratic,D,11446,51.84,1,1,0,Kentucky State Board of Elections
+state_house,KY,48,0,KY-H-48,Ken Fleming,Republican,R,10635,48.16,2,0,0,Kentucky State Board of Elections
+state_house,KY,49,0,KY-H-49,Thomas Huff,Republican,R,11060,100.0,1,1,0,Kentucky State Board of Elections
+state_house,KY,50,0,KY-H-50,Candy Massaroni,Republican,R,10513,65.79,1,1,0,Kentucky State Board of Elections
+state_house,KY,50,0,KY-H-50,J. D. Netherton,Democratic,D,5466,34.21,2,0,0,Kentucky State Board of Elections
+state_house,KY,51,0,KY-H-51,"Michael ""Sarge"" Pollock",Republican,R,10905,100.0,1,1,0,Kentucky State Board of Elections
+state_house,KY,52,0,KY-H-52,Kevin G. Jones,Republican,R,10180,100.0,1,1,0,Kentucky State Board of Elections
+state_house,KY,53,0,KY-H-53,James Allen Tipton,Republican,R,12723,100.0,1,1,0,Kentucky State Board of Elections
+state_house,KY,54,0,KY-H-54,Daniel B. Elliott,Republican,R,10543,100.0,1,1,0,Kentucky State Board of Elections
+state_house,KY,55,0,KY-H-55,Kim King,Republican,R,9397,58.48,1,1,0,Kentucky State Board of Elections
+state_house,KY,55,0,KY-H-55,Katrina A. Sexton,Democratic,D,6673,41.52,2,0,0,Kentucky State Board of Elections
+state_house,KY,56,0,KY-H-56,Daniel A. Fister,Republican,R,9816,51.36,1,1,0,Kentucky State Board of Elections
+state_house,KY,56,0,KY-H-56,David Graves,Democratic,D,9298,48.64,2,0,0,Kentucky State Board of Elections
+state_house,KY,57,0,KY-H-57,Erika Hancock,Democratic,D,11653,100.0,1,1,0,Kentucky State Board of Elections
+state_house,KY,58,0,KY-H-58,Jennifer Henson Decker,Republican,R,10451,61.65,1,1,0,Kentucky State Board of Elections
+state_house,KY,58,0,KY-H-58,Andrew Thomas Monarch,Democratic,D,6501,38.35,2,0,0,Kentucky State Board of Elections
+state_house,KY,59,0,KY-H-59,David W. Osborne,Republican,R,10646,56.75,1,1,0,Kentucky State Board of Elections
+state_house,KY,59,0,KY-H-59,Stephanie White,Democratic,D,8114,43.25,2,0,0,Kentucky State Board of Elections
+state_house,KY,60,0,KY-H-60,Marianne Proctor,Republican,R,9884,60.15,1,1,0,Kentucky State Board of Elections
+state_house,KY,60,0,KY-H-60,Tracey Reid,Democratic,D,6548,39.85,2,0,0,Kentucky State Board of Elections
+state_house,KY,61,0,KY-H-61,Savannah Maddox,Republican,R,10385,100.0,1,1,0,Kentucky State Board of Elections
+state_house,KY,62,0,KY-H-62,Tony Hampton,Republican,R,9489,58.77,1,1,0,Kentucky State Board of Elections
+state_house,KY,62,0,KY-H-62,Randy Jackson Simpkins,Democratic,D,6657,41.23,2,0,0,Kentucky State Board of Elections
+state_house,KY,63,0,KY-H-63,Cole Cuzick,Republican,R,8518,100.0,1,1,0,Kentucky State Board of Elections
+state_house,KY,64,0,KY-H-64,Kimberly Poore Moser,Republican,R,8258,55.88,1,1,0,Kentucky State Board of Elections
+state_house,KY,64,0,KY-H-64,William Nick Whalen,Democratic,D,6520,44.12,2,0,0,Kentucky State Board of Elections
+state_house,KY,65,0,KY-H-65,Aaron John Currin,Democratic,D,7648,53.05,1,1,0,Kentucky State Board of Elections
+state_house,KY,65,0,KY-H-65,Stephanie A. Dietz,Republican,R,6769,46.95,2,0,0,Kentucky State Board of Elections
+state_house,KY,66,0,KY-H-66,T. J. Roberts,Republican,R,9542,61.38,1,1,0,Kentucky State Board of Elections
+state_house,KY,66,0,KY-H-66,Jason Ellis,Democratic,D,6004,38.62,2,0,0,Kentucky State Board of Elections
+state_house,KY,67,0,KY-H-67,Matthew Lehman,Democratic,D,8418,59.89,1,1,0,Kentucky State Board of Elections
+state_house,KY,67,0,KY-H-67,Terry Hatton,Republican,R,5637,40.11,2,0,0,Kentucky State Board of Elections
+state_house,KY,68,0,KY-H-68,Mike Clines,Republican,R,10538,57.77,1,1,0,Kentucky State Board of Elections
+state_house,KY,68,0,KY-H-68,Amy Amin,Democratic,D,7702,42.23,2,0,0,Kentucky State Board of Elections
+state_house,KY,69,0,KY-H-69,Steven Doan,Republican,R,6046,52.01,1,1,0,Kentucky State Board of Elections
+state_house,KY,69,0,KY-H-69,Wilanne Stangel,Democratic,D,5579,47.99,2,0,0,Kentucky State Board of Elections
+state_house,KY,70,0,KY-H-70,Mike Fisher,Republican,R,10348,65.52,1,1,0,Kentucky State Board of Elections
+state_house,KY,70,0,KY-H-70,Charlotte Harris,Democratic,D,5446,34.48,2,0,0,Kentucky State Board of Elections
+state_house,KY,71,0,KY-H-71,Josh Bray,Republican,R,9301,100.0,1,1,0,Kentucky State Board of Elections
+state_house,KY,72,0,KY-H-72,Matthew R. Koch,Republican,R,10418,100.0,1,1,0,Kentucky State Board of Elections
+state_house,KY,73,0,KY-H-73,Daniel Konstantopoulos,Republican,R,8584,54.4,1,1,0,Kentucky State Board of Elections
+state_house,KY,73,0,KY-H-73,Chelsea Kirk,Democratic,D,7196,45.6,2,0,0,Kentucky State Board of Elections
+state_house,KY,74,0,KY-H-74,David F. Charles,Republican,R,11091,100.0,1,1,0,Kentucky State Board of Elections
+state_house,KY,75,0,KY-H-75,Lindsey Burke,Democratic,D,8727,71.32,1,1,0,Kentucky State Board of Elections
+state_house,KY,75,0,KY-H-75,Jeff Forsyth,Republican,R,3005,24.56,2,0,0,Kentucky State Board of Elections
+state_house,KY,75,0,KY-H-75,"Geoffrey M. ""Geoff"" Young",Kentucky Party,O,505,4.13,3,0,0,Kentucky State Board of Elections
+state_house,KY,76,0,KY-H-76,Anne Gay Donworth,Democratic,D,12185,74.89,1,1,0,Kentucky State Board of Elections
+state_house,KY,76,0,KY-H-76,Avram Phoenix Hicks,Republican,R,4085,25.11,2,0,0,Kentucky State Board of Elections
+state_house,KY,77,0,KY-H-77,George A. Brown Jr.,Democratic,D,11696,81.57,1,1,0,Kentucky State Board of Elections
+state_house,KY,77,0,KY-H-77,Jason Griffith,Republican,R,2642,18.43,2,0,0,Kentucky State Board of Elections
+state_house,KY,78,0,KY-H-78,Mark Hart,Republican,R,11110,100.0,1,1,0,Kentucky State Board of Elections
+state_house,KY,79,0,KY-H-79,Chad R. Aull,Democratic,D,10226,100.0,1,1,0,Kentucky State Board of Elections
+state_house,KY,80,0,KY-H-80,David Meade,Republican,R,9583,74.83,1,1,0,Kentucky State Board of Elections
+state_house,KY,80,0,KY-H-80,Mary Russell,Democratic,D,3223,25.17,2,0,0,Kentucky State Board of Elections
+state_house,KY,81,0,KY-H-81,Deanna Frazier Gordon,Republican,R,9313,59.27,1,1,0,Kentucky State Board of Elections
+state_house,KY,81,0,KY-H-81,Anthony Looney,Democratic,D,6399,40.73,2,0,0,Kentucky State Board of Elections
+state_house,KY,82,0,KY-H-82,Nick Wilson,Republican,R,8141,100.0,1,1,0,Kentucky State Board of Elections
+state_house,KY,83,0,KY-H-83,Joshua Branscum,Republican,R,11373,100.0,1,1,0,Kentucky State Board of Elections
+state_house,KY,84,0,KY-H-84,Chris Fugate,Republican,R,9074,100.0,1,1,0,Kentucky State Board of Elections
+state_house,KY,85,0,KY-H-85,R. Shane Baker,Republican,R,10818,100.0,1,1,0,Kentucky State Board of Elections
+state_house,KY,86,0,KY-H-86,Tom O'Dell Smith,Republican,R,7846,100.0,1,1,0,Kentucky State Board of Elections
+state_house,KY,87,0,KY-H-87,Adam Bowling,Republican,R,8056,100.0,1,1,0,Kentucky State Board of Elections
+state_house,KY,88,0,KY-H-88,Vanessa Grossl,Republican,R,7720,52.66,1,1,0,Kentucky State Board of Elections
+state_house,KY,88,0,KY-H-88,L. Scott Miller,Independent,I,6939,47.34,2,0,0,Kentucky State Board of Elections
+state_house,KY,89,0,KY-H-89,Timmy Truett,Republican,R,10739,100.0,1,1,0,Kentucky State Board of Elections
+state_house,KY,90,0,KY-H-90,Derek Lewis,Republican,R,9514,100.0,1,1,0,Kentucky State Board of Elections
+state_house,KY,91,0,KY-H-91,Darrell Billings,Republican,R,8427,60.7,1,1,0,Kentucky State Board of Elections
+state_house,KY,91,0,KY-H-91,David Johnson,Democratic,D,5457,39.3,2,0,0,Kentucky State Board of Elections
+state_house,KY,92,0,KY-H-92,John Blanton,Republican,R,10172,100.0,1,1,0,Kentucky State Board of Elections
+state_house,KY,93,0,KY-H-93,Adrielle Camuel,Democratic,D,9576,64.53,1,1,0,Kentucky State Board of Elections
+state_house,KY,93,0,KY-H-93,Hannah Beth Rivera,Republican,R,5263,35.47,2,0,0,Kentucky State Board of Elections
+state_house,KY,94,0,KY-H-94,Mitchum Addison Whitaker,Republican,R,8709,100.0,1,1,0,Kentucky State Board of Elections
+state_house,KY,95,0,KY-H-95,Tanner Hesterberg,Republican,R,8452,60.16,1,1,0,Kentucky State Board of Elections
+state_house,KY,95,0,KY-H-95,Johnny Ray Turner,Democratic,D,5598,39.84,2,0,0,Kentucky State Board of Elections
+state_house,KY,96,0,KY-H-96,Patrick Flannery,Republican,R,8140,68.32,1,1,0,Kentucky State Board of Elections
+state_house,KY,96,0,KY-H-96,Pamela Lewis,Democratic,D,3774,31.68,2,0,0,Kentucky State Board of Elections
+state_house,KY,97,0,KY-H-97,Bobby W. McCool,Republican,R,7995,75.53,1,1,0,Kentucky State Board of Elections
+state_house,KY,97,0,KY-H-97,Rebekah D. Skaggs,Democratic,D,2590,24.47,2,0,0,Kentucky State Board of Elections
+state_house,KY,98,0,KY-H-98,Aaron Thompson,Republican,R,9512,100.0,1,1,0,Kentucky State Board of Elections
+state_house,KY,99,0,KY-H-99,Richard Lee White,Republican,R,7648,62.51,1,1,0,Kentucky State Board of Elections
+state_house,KY,99,0,KY-H-99,Iva Markicevic Daley,Democratic,D,4586,37.49,2,0,0,Kentucky State Board of Elections
+state_house,KY,100,0,KY-H-100,Scott Sharp,Republican,R,8021,100.0,1,1,0,Kentucky State Board of Elections
 state_house,LA,92,1,LA-H-92-SP,Gregory Carroll,D,D,6620,57.59,1,1,,AP certified count (via NYT)
 state_house,LA,92,1,LA-H-92-SP,Michael Sigur,R,R,3050,26.53,2,0,,AP certified count (via NYT)
 state_house,LA,92,1,LA-H-92-SP,Alex Perdomo,R,R,1826,15.88,3,0,,AP certified count (via NYT)
@@ -6891,10 +6844,13 @@ state_house,MO,161,0,MO-H-161,Thomas Ross,Republican,R,0,0.0,3,0,0,civicAPI
 state_house,MO,162,0,MO-H-162,Roger Koch,Republican,R,0,0,1,1,0,civicAPI
 state_house,MO,163,0,MO-H-163,Cathy Jo Loy,Republican,R,6998,69.73,1,1,0,civicAPI
 state_house,MO,163,0,MO-H-163,Brenna Barksdale,Democratic,D,3038,30.27,2,0,0,civicAPI
-state_house,MS,70,1,MS-H-70-SP,Marcus A. Cheatham,Democratic,D,1156,51.52,1,1,0,Mississippi Secretary of State (2026-12-01 runoff)
-state_house,MS,70,1,MS-H-70-SP,James Lott III,Democratic,D,1088,48.48,2,0,0,Mississippi Secretary of State (2026-12-01 runoff)
-state_house,MS,77,1,MS-H-77-SP,Melissa C Sullivan,Republican,R,2133,65.11,1,1,0,Mississippi Secretary of State (2026-12-01 runoff)
-state_house,MS,77,1,MS-H-77-SP,"Christopher ""Chris"" Dunn",Independent,I,1143,34.89,2,0,0,Mississippi Secretary of State (2026-12-01 runoff)
+state_house,MS,70,1,MS-H-70-SP,Marcus A. Cheatham,Democratic,D,3427,44.61,1,1,0,"Mississippi Secretary of State (first round, certified 2026-12-02)"
+state_house,MS,70,1,MS-H-70-SP,James Lott III,Democratic,D,2432,31.66,2,0,0,"Mississippi Secretary of State (first round, certified 2026-12-02)"
+state_house,MS,70,1,MS-H-70-SP,Imelda A. Brown,Nonpartisan,I,1823,23.73,3,0,0,"Mississippi Secretary of State (first round, certified 2026-12-02)"
+state_house,MS,77,1,MS-H-77-SP,Melissa C Sullivan,Republican,R,3364,40.18,1,1,0,"Mississippi Secretary of State (first round, certified 2026-12-02)"
+state_house,MS,77,1,MS-H-77-SP,"Christopher ""Chris"" Dunn",Independent,I,2758,32.94,2,0,0,"Mississippi Secretary of State (first round, certified 2026-12-02)"
+state_house,MS,77,1,MS-H-77-SP,Dianne McNair Gaddis,Independent,I,1498,17.89,3,0,0,"Mississippi Secretary of State (first round, certified 2026-12-02)"
+state_house,MS,77,1,MS-H-77-SP,Craig T. Williams,Independent,I,752,8.98,4,0,0,"Mississippi Secretary of State (first round, certified 2026-12-02)"
 state_house,MT,1,0,MT-H-1,Michelle Bianco,Republican,R,4546,76.13,1,,,Montana Secretary of State
 state_house,MT,1,0,MT-H-1,Dakota V Adams,Democrat,D,1425,23.87,2,,,Montana Secretary of State
 state_house,MT,2,0,MT-H-2,Tom Millett,Republican,R,3789,75.36,1,,,Montana Secretary of State
@@ -8891,11 +8847,11 @@ state_house,NY,150,0,NY-H-150,Thomas A. Carle,D,D,16055,37.3,2,0,0,AP certified 
 state_house,NY,150,0,NY-H-150,Total Write-ins,OTH,W,14,0.03,3,,,AP certified count (via NYT); county rows scaled from civicAPI
 state_house,OH,1,0,OH-H-1,Dontavius Jarrells,D,D,34676,84.98,1,1,0,AP certified count (via NYT)
 state_house,OH,1,0,OH-H-1,Joel A. Greff,R,R,6130,15.02,2,0,0,AP certified count (via NYT)
-state_house,OH,2,0,OH-H-2,Charity Martin King,Democratic,D,30880,100.0,1,1,0,civicAPI
+state_house,OH,2,0,OH-H-2,Charity Martin King,Democratic,D,32015,100.0,1,1,0,"Ohio Secretary of State (official results by precinct, 3 November 2026 general)"
 state_house,OH,3,0,OH-H-3,Ismail Mohamed,D,D,29582,84.06,1,1,0,AP certified count (via NYT)
 state_house,OH,3,0,OH-H-3,Bernadine Kennedy Kent,R,R,5574,15.84,2,0,0,AP certified count (via NYT)
 state_house,OH,3,0,OH-H-3,Total Write-ins,OTH,W,35,0.1,3,,,AP certified count (via NYT)
-state_house,OH,4,0,OH-H-4,Beryl Brown Piccolantonio,Democratic,D,42617,100.0,1,1,0,civicAPI
+state_house,OH,4,0,OH-H-4,Beryl Brown Piccolantonio,Democratic,D,43696,100.0,1,1,0,"Ohio Secretary of State (official results by precinct, 3 November 2026 general)"
 state_house,OH,5,0,OH-H-5,Meredith R Lawson Rowe,D,D,29226,68.42,1,1,0,AP certified count (via NYT)
 state_house,OH,5,0,OH-H-5,Richard Cole,R,R,13467,31.53,2,0,0,AP certified count (via NYT)
 state_house,OH,5,0,OH-H-5,Total Write-ins,OTH,W,20,0.05,3,,,AP certified count (via NYT)
@@ -8928,14 +8884,14 @@ state_house,OH,18,0,OH-H-18,Davida Russell,D,D,47349,91.16,1,1,0,AP certified co
 state_house,OH,18,0,OH-H-18,Maureen Lynn,R,R,4592,8.84,2,0,0,AP certified count (via NYT)
 state_house,OH,19,0,OH-H-19,Nicole Sigurdson,D,D,35247,61.59,1,1,0,AP certified count (via NYT)
 state_house,OH,19,0,OH-H-19,Ed Hargate,R,R,21984,38.41,2,0,0,AP certified count (via NYT)
-state_house,OH,20,0,OH-H-20,Eugene Miller,Democratic,D,23546,100.0,1,1,0,civicAPI
+state_house,OH,20,0,OH-H-20,Eugene Miller,Democratic,D,24376,100.0,1,1,0,"Ohio Secretary of State (official results by precinct, 3 November 2026 general)"
 state_house,OH,21,0,OH-H-21,Eric Synenberg,D,D,40512,83.76,1,1,0,AP certified count (via NYT)
 state_house,OH,21,0,OH-H-21,Tina Barhams,R,R,7857,16.24,2,0,0,AP certified count (via NYT)
-state_house,OH,22,0,OH-H-22,Darnell T. Brewer,Democratic,D,31270,100.0,1,1,0,civicAPI
+state_house,OH,22,0,OH-H-22,Darnell T. Brewer,Democratic,D,32136,100.0,1,1,0,"Ohio Secretary of State (official results by precinct, 3 November 2026 general)"
 state_house,OH,23,0,OH-H-23,Daniel P. Troy,D,D,32731,58.08,1,1,0,AP certified count (via NYT)
 state_house,OH,23,0,OH-H-23,Julie A. Belich,R,R,23623,41.92,2,0,0,AP certified count (via NYT)
-state_house,OH,24,0,OH-H-24,Dani Isaacsohn,Democratic,D,25507,100.0,1,1,0,civicAPI
-state_house,OH,25,0,OH-H-25,Cecil Thomas,Democratic,D,30656,100.0,1,1,0,civicAPI
+state_house,OH,24,0,OH-H-24,Dani Isaacsohn,Democratic,D,26722,100.0,1,1,0,"Ohio Secretary of State (official results by precinct, 3 November 2026 general)"
+state_house,OH,25,0,OH-H-25,Cecil Thomas,Democratic,D,32046,100.0,1,1,0,"Ohio Secretary of State (official results by precinct, 3 November 2026 general)"
 state_house,OH,26,0,OH-H-26,Ashley Bryant Bailey,D,D,40963,74.52,1,1,0,AP certified count (via NYT)
 state_house,OH,26,0,OH-H-26,Tom Brinkman,R,R,14003,25.48,2,0,0,AP certified count (via NYT)
 state_house,OH,27,0,OH-H-27,Rachel Baker,D,D,37626,60.28,1,1,0,AP certified count (via NYT)
@@ -8961,7 +8917,7 @@ state_house,OH,36,0,OH-H-36,Andrea White,R,R,19964,41.92,2,0,0,AP certified coun
 state_house,OH,36,0,OH-H-36,Chuck Horn,IND,I,1121,2.35,3,0,0,AP certified count (via NYT)
 state_house,OH,37,0,OH-H-37,Tom Herner,D,D,27018,50.22,1,0,0,AP certified count (via NYT)
 state_house,OH,37,0,OH-H-37,Tom Young,R,R,26782,49.78,2,0,0,AP certified count (via NYT)
-state_house,OH,38,0,OH-H-38,Desiree Tims,Democratic,D,30408,100.0,1,1,0,civicAPI
+state_house,OH,38,0,OH-H-38,Desiree Tims,Democratic,D,31783,100.0,1,1,0,"Ohio Secretary of State (official results by precinct, 3 November 2026 general)"
 state_house,OH,39,0,OH-H-39,Daquan Neal,D,D,23444,51.99,1,1,0,AP certified count (via NYT)
 state_house,OH,39,0,OH-H-39,Mark Campbell,R,R,21648,48.01,2,0,0,AP certified count (via NYT)
 state_house,OH,40,0,OH-H-40,Rodney Creech,R,R,30126,65.35,1,1,0,AP certified count (via NYT)
@@ -9019,7 +8975,7 @@ state_house,OH,62,0,OH-H-62,Ian Schwartz,D,D,22397,40.75,2,0,0,AP certified coun
 state_house,OH,62,0,OH-H-62,Ron Grethel,LIB,L,3581,6.52,3,0,0,AP certified count (via NYT)
 state_house,OH,63,0,OH-H-63,Adam C. Bird,R,R,30253,68.3,1,1,0,AP certified count (via NYT)
 state_house,OH,63,0,OH-H-63,Debbie Davidson,D,D,14040,31.7,2,0,0,AP certified count (via NYT)
-state_house,OH,64,0,OH-H-64,Nick Santucci,Republican,R,26736,100.0,1,1,0,civicAPI
+state_house,OH,64,0,OH-H-64,Nick Santucci,Republican,R,27108,100.0,1,1,0,"Ohio Secretary of State (official results by precinct, 3 November 2026 general)"
 state_house,OH,65,0,OH-H-65,David Thomas,R,R,27336,57.2,1,1,0,AP certified count (via NYT)
 state_house,OH,65,0,OH-H-65,John Barbo,D,D,20452,42.8,2,0,0,AP certified count (via NYT)
 state_house,OH,66,0,OH-H-66,Sean M. Hutson,R,R,31616,56.43,1,1,0,AP certified count (via NYT)
@@ -12970,67 +12926,70 @@ state_senate,ID,34,0,ID-S-34,Doug Ricks,Republican,R,9092,80.83,1,1,0,Idaho Secr
 state_senate,ID,34,0,ID-S-34,Ethan Sanford,Democratic,D,2156,19.17,2,0,0,Idaho Secretary of State
 state_senate,ID,35,0,ID-S-35,Mark Harris,Republican,R,15042,70.0,1,1,0,Idaho Secretary of State
 state_senate,ID,35,0,ID-S-35,Marty Rotz Kilhefner,Democratic,D,6447,30.0,2,0,0,Idaho Secretary of State
-state_senate,IL,2,0,IL-S-2,Omar Aquino,Democratic,D,0,0,1,1,0,civicAPI
-state_senate,IL,3,0,IL-S-3,Mattie Hunter,Democratic,D,0,0,1,1,0,civicAPI
-state_senate,IL,5,0,IL-S-5,Lakesia Collins,Democratic,D,0,0,1,1,0,civicAPI
-state_senate,IL,6,0,IL-S-6,Sara Feigenholtz,Democratic,D,0,0,1,1,0,civicAPI
-state_senate,IL,8,0,IL-S-8,Ram Villivalam,Democratic,D,45404,74.68,1,1,0,civicAPI
-state_senate,IL,8,0,IL-S-8,Vince Romano,Republican,R,15395,25.32,2,0,0,civicAPI
-state_senate,IL,9,0,IL-S-9,Patrick Hanley,Democratic,D,67609,81.34,1,1,0,civicAPI
-state_senate,IL,9,0,IL-S-9,Tom Lally,Republican,R,15510,18.66,2,0,0,civicAPI
-state_senate,IL,11,0,IL-S-11,Mike Porfirio,Democratic,D,0,0,1,1,0,civicAPI
-state_senate,IL,12,0,IL-S-12,Celina Villanueva,Democratic,D,0,0,1,1,0,civicAPI
-state_senate,IL,14,0,IL-S-14,Emil Jones III,Democratic,D,50268,76.85,1,1,0,civicAPI
-state_senate,IL,14,0,IL-S-14,Brian Skala,Republican,R,15145,23.15,2,0,0,civicAPI
-state_senate,IL,15,0,IL-S-15,Napoleon B. Harris III,Democratic,D,3445,100.0,1,1,0,civicAPI
-state_senate,IL,17,0,IL-S-17,Elgie R. Sims Jr.,Democratic,D,56391,86.03,1,1,0,civicAPI
-state_senate,IL,17,0,IL-S-17,Frederick L. Walls,Republican,R,9157,13.97,2,0,0,civicAPI
-state_senate,IL,18,0,IL-S-18,Frances Ann Hurley,Democratic,D,50595,67.63,1,1,0,civicAPI
-state_senate,IL,18,0,IL-S-18,Christine McGovern,Republican,R,24216,32.37,2,0,0,civicAPI
-state_senate,IL,20,0,IL-S-20,Graciela Guzman,Democratic,D,0,0,1,1,0,civicAPI
-state_senate,IL,21,0,IL-S-21,Laura Ellman,Democratic,D,57300,66.77,1,1,0,civicAPI
-state_senate,IL,21,0,IL-S-21,Julie Berkowicz,Republican,R,28523,33.23,2,0,0,civicAPI
-state_senate,IL,23,0,IL-S-23,"Suzanne ""Suzy"" Glowiak Hilton",Democratic,D,47146,64.43,1,1,0,civicAPI
-state_senate,IL,23,0,IL-S-23,Linda Z. Polacek,Republican,R,26027,35.57,2,0,0,civicAPI
-state_senate,IL,24,0,IL-S-24,"Benjamin ""Ben"" McAdams",Democratic,D,45544,54.91,1,1,0,civicAPI
-state_senate,IL,24,0,IL-S-24,Seth Lewis,Republican,R,37403,45.09,2,0,0,civicAPI
-state_senate,IL,26,0,IL-S-26,Nabeela Syed,Democratic,D,52253,57.99,1,1,0,civicAPI
-state_senate,IL,26,0,IL-S-26,Darby Hills,Republican,R,37852,42.01,2,0,0,civicAPI
-state_senate,IL,27,0,IL-S-27,Carina Santa Maria,Democratic,D,46911,66.95,1,1,0,civicAPI
-state_senate,IL,27,0,IL-S-27,David Mathis,Republican,R,23161,33.05,2,0,0,civicAPI
-state_senate,IL,29,0,IL-S-29,Julie A. Morrison,Democratic,D,55558,71.82,1,1,0,civicAPI
-state_senate,IL,29,0,IL-S-29,Kate McGrath,Republican,R,21798,28.18,2,0,0,civicAPI
-state_senate,IL,30,0,IL-S-30,Adriane L. Johnson,Democratic,D,0,0,1,1,0,civicAPI
-state_senate,IL,32,0,IL-S-32,Karen Battaglia,Democratic,D,43139,53.13,1,1,0,civicAPI
-state_senate,IL,32,0,IL-S-32,Craig Wilcox,Republican,R,38057,46.87,2,0,0,civicAPI
-state_senate,IL,33,0,IL-S-33,Michele Clark,Democratic,D,48931,58.23,1,1,0,civicAPI
-state_senate,IL,33,0,IL-S-33,Danielle Penman,Republican,R,35093,41.77,2,0,0,civicAPI
-state_senate,IL,35,0,IL-S-35,Dave Syverson,Republican,R,44044,50.69,1,1,0,civicAPI
-state_senate,IL,35,0,IL-S-35,Sarah B. Mertens,Democratic,D,42849,49.31,2,0,0,civicAPI
-state_senate,IL,36,0,IL-S-36,Michael W. Halpin,Democratic,D,42282,60.22,1,1,0,civicAPI
-state_senate,IL,36,0,IL-S-36,Brad Beekman,Republican,R,27926,39.78,2,0,0,civicAPI
-state_senate,IL,38,0,IL-S-38,Sue Rezin,Republican,R,40261,51.93,1,1,0,civicAPI
-state_senate,IL,38,0,IL-S-38,Ernie R. Marcelain,Democratic,D,37273,48.07,2,0,0,civicAPI
-state_senate,IL,39,0,IL-S-39,Don Harmon,Democratic,D,0,0,1,1,0,civicAPI
-state_senate,IL,41,0,IL-S-41,John Curran,Republican,R,0,0,1,1,0,civicAPI
-state_senate,IL,42,0,IL-S-42,Jared Ploger,Democratic,D,50245,68.94,1,1,0,civicAPI
-state_senate,IL,42,0,IL-S-42,"Edgardo ""Eddie"" Perez",Republican,R,22638,31.06,2,0,0,civicAPI
-state_senate,IL,44,0,IL-S-44,Sally J. Turner,Republican,R,48601,100.0,1,1,0,civicAPI
-state_senate,IL,45,0,IL-S-45,Andrew S. Chesney,Republican,R,50495,59.91,1,1,0,civicAPI
-state_senate,IL,45,0,IL-S-45,"Joseph H. ""Joe"" Berning",Democratic,D,33794,40.09,2,0,0,civicAPI
-state_senate,IL,47,0,IL-S-47,Neil Anderson,Republican,R,16600,100.0,1,1,0,civicAPI
-state_senate,IL,48,0,IL-S-48,Doris Turner,Democratic,D,45076,58.91,1,1,0,civicAPI
-state_senate,IL,48,0,IL-S-48,Frank Lesko,Republican,R,31440,41.09,2,0,0,civicAPI
-state_senate,IL,50,0,IL-S-50,Jil Tracy,Republican,R,4652,100.0,1,1,0,civicAPI
-state_senate,IL,51,0,IL-S-51,Chapin Rose,Republican,R,42359,100.0,1,1,0,civicAPI
-state_senate,IL,53,0,IL-S-53,Chris Balkema,Republican,R,26202,100.0,1,1,0,civicAPI
-state_senate,IL,54,0,IL-S-54,Steve McClure,Republican,R,40980,100.0,1,1,0,civicAPI
-state_senate,IL,56,0,IL-S-56,Marsia Geldert-Murphey,Democratic,D,40073,52.94,1,1,0,civicAPI
-state_senate,IL,56,0,IL-S-56,Erica Harriss,Republican,R,35617,47.06,2,0,0,civicAPI
-state_senate,IL,57,0,IL-S-57,Christopher Belt,Democratic,D,44906,60.08,1,1,0,civicAPI
-state_senate,IL,57,0,IL-S-57,Daniel Rhyne,Republican,R,29833,39.92,2,0,0,civicAPI
-state_senate,IL,59,0,IL-S-59,Paul Jacobs,Republican,R,48520,65.34,1,1,0,civicAPI
-state_senate,IL,59,0,IL-S-59,"Tamiko ""T.C."" Mueller",Democratic,D,25739,34.66,2,0,0,civicAPI
+state_senate,IL,2,0,IL-S-2,Omar Aquino,Democratic,D,48399,100.0,1,1,0,Illinois State Board of Elections
+state_senate,IL,3,0,IL-S-3,Mattie Hunter,Democratic,D,46894,100.0,1,1,0,Illinois State Board of Elections
+state_senate,IL,5,0,IL-S-5,Lakesia Collins,Democratic,D,51061,100.0,1,1,0,Illinois State Board of Elections
+state_senate,IL,6,0,IL-S-6,Sara Feigenholtz,Democratic,D,76167,100.0,1,1,0,Illinois State Board of Elections
+state_senate,IL,8,0,IL-S-8,Ram Villivalam,Democratic,D,45408,74.67,1,1,0,Illinois State Board of Elections
+state_senate,IL,8,0,IL-S-8,Vince Romano,Republican,R,15397,25.32,2,0,0,Illinois State Board of Elections
+state_senate,IL,8,0,IL-S-8,Aris F. Yanibas,Write-in,W,6,0.01,3,,,Illinois State Board of Elections
+state_senate,IL,9,0,IL-S-9,Patrick Hanley,Democratic,D,67609,81.34,1,1,0,Illinois State Board of Elections
+state_senate,IL,9,0,IL-S-9,Tom Lally,Republican,R,15510,18.66,2,0,0,Illinois State Board of Elections
+state_senate,IL,11,0,IL-S-11,Mike Porfirio,Democratic,D,44610,100.0,1,1,0,Illinois State Board of Elections
+state_senate,IL,12,0,IL-S-12,Celina Villanueva,Democratic,D,31690,99.78,1,1,0,Illinois State Board of Elections
+state_senate,IL,12,0,IL-S-12,Jordan Villas,Write-in,W,70,0.22,2,,,Illinois State Board of Elections
+state_senate,IL,14,0,IL-S-14,Emil Jones III,Democratic,D,50270,76.81,1,1,0,Illinois State Board of Elections
+state_senate,IL,14,0,IL-S-14,Brian Skala,Republican,R,15145,23.14,2,0,0,Illinois State Board of Elections
+state_senate,IL,14,0,IL-S-14,Paris Walker Thomas,Write-in,W,36,0.06,3,,,Illinois State Board of Elections
+state_senate,IL,15,0,IL-S-15,Napoleon B. Harris III,Democratic,D,57632,100.0,1,1,0,Illinois State Board of Elections
+state_senate,IL,17,0,IL-S-17,Elgie R. Sims Jr.,Democratic,D,56465,86.03,1,1,0,Illinois State Board of Elections
+state_senate,IL,17,0,IL-S-17,Frederick L. Walls,Republican,R,9169,13.97,2,0,0,Illinois State Board of Elections
+state_senate,IL,18,0,IL-S-18,Frances Ann Hurley,Democratic,D,50595,67.63,1,1,0,Illinois State Board of Elections
+state_senate,IL,18,0,IL-S-18,Christine McGovern,Republican,R,24216,32.37,2,0,0,Illinois State Board of Elections
+state_senate,IL,20,0,IL-S-20,Graciela Guzman,Democratic,D,57132,100.0,1,1,0,Illinois State Board of Elections
+state_senate,IL,21,0,IL-S-21,Laura Ellman,Democratic,D,57300,66.77,1,1,0,Illinois State Board of Elections
+state_senate,IL,21,0,IL-S-21,Julie Berkowicz,Republican,R,28523,33.23,2,0,0,Illinois State Board of Elections
+state_senate,IL,23,0,IL-S-23,"Suzanne ""Suzy"" Glowiak Hilton",Democratic,D,47146,64.43,1,1,0,Illinois State Board of Elections
+state_senate,IL,23,0,IL-S-23,Linda Z. Polacek,Republican,R,26027,35.57,2,0,0,Illinois State Board of Elections
+state_senate,IL,24,0,IL-S-24,"Benjamin ""Ben"" McAdams",Democratic,D,45544,54.91,1,1,0,Illinois State Board of Elections
+state_senate,IL,24,0,IL-S-24,Seth Lewis,Republican,R,37403,45.09,2,0,0,Illinois State Board of Elections
+state_senate,IL,26,0,IL-S-26,Nabeela Syed,Democratic,D,52253,57.99,1,1,0,Illinois State Board of Elections
+state_senate,IL,26,0,IL-S-26,Darby Hills,Republican,R,37852,42.01,2,0,0,Illinois State Board of Elections
+state_senate,IL,27,0,IL-S-27,Carina Santa Maria,Democratic,D,46911,66.95,1,1,0,Illinois State Board of Elections
+state_senate,IL,27,0,IL-S-27,David Mathis,Republican,R,23161,33.05,2,0,0,Illinois State Board of Elections
+state_senate,IL,29,0,IL-S-29,Julie A. Morrison,Democratic,D,55558,71.82,1,1,0,Illinois State Board of Elections
+state_senate,IL,29,0,IL-S-29,Kate McGrath,Republican,R,21798,28.18,2,0,0,Illinois State Board of Elections
+state_senate,IL,30,0,IL-S-30,Adriane L. Johnson,Democratic,D,44322,100.0,1,1,0,Illinois State Board of Elections
+state_senate,IL,32,0,IL-S-32,Karen Battaglia,Democratic,D,43139,53.13,1,1,0,Illinois State Board of Elections
+state_senate,IL,32,0,IL-S-32,Craig Wilcox,Republican,R,38057,46.87,2,0,0,Illinois State Board of Elections
+state_senate,IL,33,0,IL-S-33,Michele Clark,Democratic,D,48931,58.23,1,1,0,Illinois State Board of Elections
+state_senate,IL,33,0,IL-S-33,Danielle Penman,Republican,R,35093,41.77,2,0,0,Illinois State Board of Elections
+state_senate,IL,35,0,IL-S-35,Dave Syverson,Republican,R,44038,50.69,1,1,0,Illinois State Board of Elections
+state_senate,IL,35,0,IL-S-35,Sarah B. Mertens,Democratic,D,42841,49.31,2,0,0,Illinois State Board of Elections
+state_senate,IL,36,0,IL-S-36,Michael W. Halpin,Democratic,D,42468,60.27,1,1,0,Illinois State Board of Elections
+state_senate,IL,36,0,IL-S-36,Brad Beekman,Republican,R,27997,39.73,2,0,0,Illinois State Board of Elections
+state_senate,IL,38,0,IL-S-38,Sue Rezin,Republican,R,40554,51.89,1,1,0,Illinois State Board of Elections
+state_senate,IL,38,0,IL-S-38,Ernie R. Marcelain,Democratic,D,37595,48.11,2,0,0,Illinois State Board of Elections
+state_senate,IL,39,0,IL-S-39,Don Harmon,Democratic,D,56062,100.0,1,1,0,Illinois State Board of Elections
+state_senate,IL,41,0,IL-S-41,John Curran,Republican,R,53606,100.0,1,1,0,Illinois State Board of Elections
+state_senate,IL,42,0,IL-S-42,Jared Ploger,Democratic,D,50245,68.94,1,1,0,Illinois State Board of Elections
+state_senate,IL,42,0,IL-S-42,"Edgardo ""Eddie"" Perez",Republican,R,22638,31.06,2,0,0,Illinois State Board of Elections
+state_senate,IL,44,0,IL-S-44,Sally J. Turner,Republican,R,69058,100.0,1,1,0,Illinois State Board of Elections
+state_senate,IL,45,0,IL-S-45,Andrew S. Chesney,Republican,R,50407,59.94,1,1,0,Illinois State Board of Elections
+state_senate,IL,45,0,IL-S-45,"Joseph H. ""Joe"" Berning",Democratic,D,33688,40.06,2,0,0,Illinois State Board of Elections
+state_senate,IL,47,0,IL-S-47,Neil Anderson,Republican,R,63105,100.0,1,1,0,Illinois State Board of Elections
+state_senate,IL,48,0,IL-S-48,Doris Turner,Democratic,D,45076,58.91,1,1,0,Illinois State Board of Elections
+state_senate,IL,48,0,IL-S-48,Frank Lesko,Republican,R,31440,41.09,2,0,0,Illinois State Board of Elections
+state_senate,IL,50,0,IL-S-50,Jil Tracy,Republican,R,69357,100.0,1,1,0,Illinois State Board of Elections
+state_senate,IL,51,0,IL-S-51,Chapin Rose,Republican,R,68477,100.0,1,1,0,Illinois State Board of Elections
+state_senate,IL,53,0,IL-S-53,Chris Balkema,Republican,R,65446,100.0,1,1,0,Illinois State Board of Elections
+state_senate,IL,54,0,IL-S-54,Steve McClure,Republican,R,71465,100.0,1,1,0,Illinois State Board of Elections
+state_senate,IL,56,0,IL-S-56,Marsia Geldert-Murphey,Democratic,D,40265,53.0,1,1,0,Illinois State Board of Elections
+state_senate,IL,56,0,IL-S-56,Erica Harriss,Republican,R,35703,47.0,2,0,0,Illinois State Board of Elections
+state_senate,IL,57,0,IL-S-57,Christopher Belt,Democratic,D,44915,60.09,1,1,0,Illinois State Board of Elections
+state_senate,IL,57,0,IL-S-57,Daniel Rhyne,Republican,R,29834,39.91,2,0,0,Illinois State Board of Elections
+state_senate,IL,59,0,IL-S-59,Paul Jacobs,Republican,R,48845,65.14,1,1,0,Illinois State Board of Elections
+state_senate,IL,59,0,IL-S-59,"Tamiko ""T.C."" Mueller",Democratic,D,26139,34.86,2,0,0,Illinois State Board of Elections
 state_senate,IN,1,0,IN-S-1,Scott Houldieson,Democratic,D,26550,57.14,1,1,0,civicAPI
 state_senate,IN,1,0,IN-S-1,Trevor G. De Vries,Republican,R,19917,42.86,2,0,0,civicAPI
 state_senate,IN,4,0,IN-S-4,Rodney Pol,Democratic,D,24196,61.0,1,1,0,civicAPI
@@ -13084,44 +13043,36 @@ state_senate,IN,49,0,IN-S-49,Cindi Clayton,Democratic,D,17602,48.68,2,0,0,civicA
 state_senate,KS,24,1,KS-S-24-SP,Scott Hill,Republican,R,21564,100.0,1,1,0,Kansas Secretary of State
 state_senate,KS,25,1,KS-S-25-SP,Silas J. Miller,Democratic,D,12659,67.65,1,1,0,Kansas Secretary of State
 state_senate,KS,25,1,KS-S-25-SP,Christopher Parisho,Republican,R,6054,32.35,2,0,0,Kansas Secretary of State
-state_senate,KY,2,0,KY-S-2,Danny Carroll,Republican,R,0,0,1,1,0,civicAPI
-state_senate,KY,2,0,KY-S-2,Write-in,Nonpartisan,W,0,0,2,0,0,civicAPI
-state_senate,KY,4,0,KY-S-4,Robert Mills,R,R,24709,94.68,1,1,,AP certified count (via NYT)
-state_senate,KY,4,0,KY-S-4,Janyna Russelburg (write-in),OTH,W,1389,5.32,2,0,,AP certified count (via NYT)
-state_senate,KY,6,0,KY-S-6,Christian Furman,D,D,24735,51.19,1,1,,AP certified count (via NYT)
-state_senate,KY,6,0,KY-S-6,Lindsey Tichenor,R,R,23582,48.81,2,0,,AP certified count (via NYT)
-state_senate,KY,8,0,KY-S-8,Gary Boswell,R,R,21825,57.04,1,1,,AP certified count (via NYT)
-state_senate,KY,8,0,KY-S-8,Vicki Quisenberry,D,D,16437,42.96,2,0,,AP certified count (via NYT)
-state_senate,KY,10,0,KY-S-10,Matt Deneen,R,R,20522,61.31,1,1,,AP certified count (via NYT)
-state_senate,KY,10,0,KY-S-10,Christopher Gatrost,D,D,12953,38.69,2,0,,AP certified count (via NYT)
-state_senate,KY,12,0,KY-S-12,Amanda Mays Bledsoe,Republican,R,0,0,1,1,0,civicAPI
-state_senate,KY,12,0,KY-S-12,Write-in,Nonpartisan,W,0,0,2,0,0,civicAPI
-state_senate,KY,14,0,KY-S-14,Ben Mudd,R,R,25927,65.8,1,1,,AP certified count (via NYT)
-state_senate,KY,14,0,KY-S-14,Carrie Truitt,D,D,13473,34.2,2,0,,AP certified count (via NYT)
-state_senate,KY,16,0,KY-S-16,"George Maxwell ""Max"" Wise",Republican,R,0,0,1,1,0,civicAPI
-state_senate,KY,16,0,KY-S-16,Write-in,Nonpartisan,W,0,0,2,0,0,civicAPI
-state_senate,KY,18,0,KY-S-18,Robin L. Webb,Republican,R,0,0,1,1,0,civicAPI
-state_senate,KY,18,0,KY-S-18,Write-in,Nonpartisan,W,0,0,2,0,0,civicAPI
-state_senate,KY,20,0,KY-S-20,Gex Williams,R,R,20793,53.38,1,1,,AP certified count (via NYT)
-state_senate,KY,20,0,KY-S-20,Stella Pollard,D,D,18163,46.62,2,0,,AP certified count (via NYT)
-state_senate,KY,22,0,KY-S-22,Donald Douglas,R,R,24795,92.68,1,1,,AP certified count (via NYT)
-state_senate,KY,22,0,KY-S-22,Michael French (write-in),OTH,W,1958,7.32,2,0,,AP certified count (via NYT)
-state_senate,KY,24,0,KY-S-24,Shelley Frommeyer,R,R,24113,56.1,1,1,,AP certified count (via NYT)
-state_senate,KY,24,0,KY-S-24,Joshua Baker,D,D,18866,43.9,2,0,,AP certified count (via NYT)
-state_senate,KY,26,0,KY-S-26,Karen Berg,D,D,30081,68.23,1,1,,AP certified count (via NYT)
-state_senate,KY,26,0,KY-S-26,Everett Corley,R,R,14009,31.77,2,0,,AP certified count (via NYT)
-state_senate,KY,28,0,KY-S-28,Greg Elkins,Republican,R,0,0,1,1,0,civicAPI
-state_senate,KY,28,0,KY-S-28,Write-in,Nonpartisan,W,0,0,2,0,0,civicAPI
-state_senate,KY,30,0,KY-S-30,Brandon D. Smith,Republican,R,0,0,1,1,0,civicAPI
-state_senate,KY,30,0,KY-S-30,Write-in,Nonpartisan,W,0,0,2,0,0,civicAPI
-state_senate,KY,32,0,KY-S-32,Mike Wilson,Republican,R,0,0,1,1,0,civicAPI
-state_senate,KY,32,0,KY-S-32,Write-in,Nonpartisan,W,0,0,2,0,0,civicAPI
-state_senate,KY,34,0,KY-S-34,Jared Carpenter,R,R,22660,51.2,1,1,,AP certified count (via NYT)
-state_senate,KY,34,0,KY-S-34,Jessica McIntosh,D,D,21595,48.8,2,0,,AP certified count (via NYT)
-state_senate,KY,36,0,KY-S-36,Sarah Cole McIntosh,D,D,26755,52.03,1,1,,AP certified count (via NYT)
-state_senate,KY,36,0,KY-S-36,Julie Adams,R,R,24663,47.97,2,0,,AP certified count (via NYT)
-state_senate,KY,38,0,KY-S-38,Mike Nemes,Republican,R,0,0,1,1,0,civicAPI
-state_senate,KY,38,0,KY-S-38,Write-in,Nonpartisan,W,0,0,2,0,0,civicAPI
+state_senate,KY,2,0,KY-S-2,Danny Carroll,Republican,R,30565,100.0,1,1,0,Kentucky State Board of Elections
+state_senate,KY,4,0,KY-S-4,"Robert M. ""Robby"" Mills",Republican,R,24709,94.68,1,1,0,Kentucky State Board of Elections
+state_senate,KY,4,0,KY-S-4,Janyna Lynn Russelburg,Write-in,W,1389,5.32,2,,,Kentucky State Board of Elections
+state_senate,KY,6,0,KY-S-6,Christian Furman,Democratic,D,24735,51.19,1,1,0,Kentucky State Board of Elections
+state_senate,KY,6,0,KY-S-6,Lindsey Tichenor,Republican,R,23582,48.81,2,0,0,Kentucky State Board of Elections
+state_senate,KY,8,0,KY-S-8,Gary M. Boswell,Republican,R,21825,57.04,1,1,0,Kentucky State Board of Elections
+state_senate,KY,8,0,KY-S-8,Vicki Quisenberry,Democratic,D,16437,42.96,2,0,0,Kentucky State Board of Elections
+state_senate,KY,10,0,KY-S-10,Matt Deneen,Republican,R,20522,61.31,1,1,0,Kentucky State Board of Elections
+state_senate,KY,10,0,KY-S-10,Christopher Gatrost,Democratic,D,12953,38.69,2,0,0,Kentucky State Board of Elections
+state_senate,KY,12,0,KY-S-12,Amanda Mays Bledsoe,Republican,R,31531,100.0,1,1,0,Kentucky State Board of Elections
+state_senate,KY,14,0,KY-S-14,Ben Mudd,Republican,R,25927,65.8,1,1,0,Kentucky State Board of Elections
+state_senate,KY,14,0,KY-S-14,Carrie Gribbins Truitt,Democratic,D,13473,34.2,2,0,0,Kentucky State Board of Elections
+state_senate,KY,16,0,KY-S-16,"George Maxwell ""Max"" Wise",Republican,R,28142,100.0,1,1,0,Kentucky State Board of Elections
+state_senate,KY,18,0,KY-S-18,Robin L. Webb,Republican,R,24565,100.0,1,1,0,Kentucky State Board of Elections
+state_senate,KY,20,0,KY-S-20,"Gex ""jay"" Williams",Republican,R,20793,53.38,1,1,0,Kentucky State Board of Elections
+state_senate,KY,20,0,KY-S-20,Stella R. Pollard,Democratic,D,18163,46.62,2,0,0,Kentucky State Board of Elections
+state_senate,KY,22,0,KY-S-22,Donald R. Douglas,Republican,R,24795,92.68,1,1,0,Kentucky State Board of Elections
+state_senate,KY,22,0,KY-S-22,Michael Wieland French,Write-in,W,1958,7.32,2,,,Kentucky State Board of Elections
+state_senate,KY,24,0,KY-S-24,"Shelley ""Funke"" Frommeyer",Republican,R,24113,56.1,1,1,0,Kentucky State Board of Elections
+state_senate,KY,24,0,KY-S-24,Joshua Baker,Democratic,D,18866,43.9,2,0,0,Kentucky State Board of Elections
+state_senate,KY,26,0,KY-S-26,Karen A. Berg,Democratic,D,30081,68.23,1,1,0,Kentucky State Board of Elections
+state_senate,KY,26,0,KY-S-26,Everett C. Corley,Republican,R,14009,31.77,2,0,0,Kentucky State Board of Elections
+state_senate,KY,28,0,KY-S-28,Greg Elkins,Republican,R,25524,100.0,1,1,0,Kentucky State Board of Elections
+state_senate,KY,30,0,KY-S-30,Brandon D. Smith,Republican,R,25074,100.0,1,1,0,Kentucky State Board of Elections
+state_senate,KY,32,0,KY-S-32,Mike Wilson,Republican,R,25813,100.0,1,1,0,Kentucky State Board of Elections
+state_senate,KY,34,0,KY-S-34,Jared K. Carpenter,Republican,R,22660,51.2,1,1,0,Kentucky State Board of Elections
+state_senate,KY,34,0,KY-S-34,Jessica D. McIntosh,Democratic,D,21595,48.8,2,0,0,Kentucky State Board of Elections
+state_senate,KY,36,0,KY-S-36,Sarah Cole McIntosh,Democratic,D,26755,52.03,1,1,0,Kentucky State Board of Elections
+state_senate,KY,36,0,KY-S-36,Julie Raque Adams,Republican,R,24663,47.97,2,0,0,Kentucky State Board of Elections
+state_senate,KY,38,0,KY-S-38,Mike Nemes,Republican,R,25941,100.0,1,1,0,Kentucky State Board of Elections
 state_senate,MA,1stbristolplymouth,0,MA-S-1stbristolplymouth,Michael J. Rodrigues,Democratic,D,33921,57.56,1,,,Massachusetts Secretary of the Commonwealth
 state_senate,MA,1stbristolplymouth,0,MA-S-1stbristolplymouth,Gabriel Boomer Amaral,Republican,R,24961,42.35,2,,,Massachusetts Secretary of the Commonwealth
 state_senate,MA,1stbristolplymouth,0,MA-S-1stbristolplymouth,Write-in,,W,51,0.09,3,,,Massachusetts Secretary of the Commonwealth
@@ -14250,7 +14201,7 @@ state_senate,NY,62,0,NY-S-62,Total Write-ins,OTH,W,39,0.03,3,,,AP certified coun
 state_senate,NY,63,0,NY-S-63,April N. McCants-Baskin,D,D,59949,70.58,1,1,0,AP certified count (via NYT); county rows scaled from civicAPI
 state_senate,NY,63,0,NY-S-63,Geoffrey M. Szymanski,R,R,24901,29.32,2,0,0,AP certified count (via NYT); county rows scaled from civicAPI
 state_senate,NY,63,0,NY-S-63,Total Write-ins,OTH,W,83,0.1,3,,,AP certified count (via NYT); county rows scaled from civicAPI
-state_senate,OH,1,0,OH-S-1,Craig S. Riedel,Republican,R,104450,100.0,1,1,0,civicAPI
+state_senate,OH,1,0,OH-S-1,Craig S. Riedel,Republican,R,103948,100.0,1,1,0,"Ohio Secretary of State (official results by precinct, 3 November 2026 general)"
 state_senate,OH,3,0,OH-S-3,Stacie A. Baker,D,D,69042,52.21,1,1,0,AP certified count (via NYT)
 state_senate,OH,3,0,OH-S-3,Michele Reynolds,R,R,63191,47.79,2,0,0,AP certified count (via NYT)
 state_senate,OH,5,0,OH-S-5,Phil Plummer,R,R,91976,63.87,1,1,0,AP certified count (via NYT)

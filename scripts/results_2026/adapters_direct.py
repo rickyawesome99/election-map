@@ -902,4 +902,164 @@ def wi_wec(state="WI"):
     return out, unmatched
 
 
-ADAPTERS = {"wi_wec": wi_wec, "de_doe": de_doe, "ks_sos": ks_sos, "md_sbe": md_sbe, "ma_sec": ma_sec, "ct_sots": ct_sots, "ri_boe": ri_boe, "nm_sos": nm_sos, "me_sos": me_sos, "vt_sos": vt_sos, "al_sos": al_sos, "results_export_counties": results_export_counties, "wy_sos": wy_sos, "clarity": clarity, "results_export": results_export, "enhanced_voting": enhanced_voting, "ncsbe": ncsbe, "mn_sos": mn_sos, "hi_oe": hi_oe}
+_IL_ORD = {"FIRST": 1, "SECOND": 2, "THIRD": 3, "FOURTH": 4, "FIFTH": 5, "SIXTH": 6, "SEVENTH": 7, "EIGHTH": 8, "NINTH": 9, "TENTH": 10,
+           "ELEVENTH": 11, "TWELFTH": 12, "THIRTEENTH": 13, "FOURTEENTH": 14, "FIFTEENTH": 15, "SIXTEENTH": 16, "SEVENTEENTH": 17,
+           "EIGHTEENTH": 18, "NINETEENTH": 19, "TWENTIETH": 20, "THIRTIETH": 30, "FORTIETH": 40, "FIFTIETH": 50, "SIXTIETH": 60,
+           "SEVENTIETH": 70, "EIGHTIETH": 80, "NINETIETH": 90, "HUNDREDTH": 100,
+           "TWENTY": 20, "THIRTY": 30, "FORTY": 40, "FIFTY": 50, "SIXTY": 60, "SEVENTY": 70, "EIGHTY": 80, "NINETY": 90, "HUNDRED": 100, "ONE": 0, "AND": 0}
+
+
+def il_sbe(state="IL"):
+    """Illinois State Board of Elections, Official Canvass of the general election
+    (raw/direct/IL/official-canvass.pdf, read with pdftotext -layout), for the State Senate and the House
+    of Representatives only: the canvass prints every office, and the other offices stay on their own
+    sources. A contest is a centred office line ("STATE SENATOR", "REPRESENTATIVE IN THE GENERAL
+    ASSEMBLY"), a district line in words ("FIFTY-NINTH LEGISLATIVE DISTRICT"; the word DISTRICT is
+    sometimes missing), one line per candidate ("(Won)  Paul Jacobs   REP   48,845   65.14%"; a write-in
+    has no party and ends "W-I"), then a table with one row per county and one column per candidate in the
+    same order ("JACKSON   3,842(DEM)   3,866   7,708"). Every candidate's counties must add up to the
+    printed total, or the read stops. A write-in candidate keeps the printed name, with party "Write-in"."""
+    import subprocess
+    pdf = RAW / "direct" / state / "official-canvass.pdf"
+    text = subprocess.run(["pdftotext", "-layout", str(pdf), "-"], capture_output=True, text=True, check=True).stdout
+    offices = {"STATE SENATOR": "State Senate", "REPRESENTATIVE IN THE GENERAL ASSEMBLY": "State House"}
+    party_of = {"DEM": "Democratic", "REP": "Republican", "LIB": "Libertarian", "GRN": "Green", "IND": "Independent"}
+    contests, cur, office = [], None, None
+    for raw in text.splitlines():
+        line = raw.replace("\f", "")
+        s = line.strip()
+        if not s:
+            continue
+        if s in offices:
+            office, cur = offices[s], None
+            continue
+        if office:
+            m = re.match(r"^([A-Z -]+?)\s+(?:LEGISLATIVE|REPRESENTATIVE)(?:\s+DISTRICT)?$", s)
+            words = re.split(r"[\s-]+", m.group(1)) if m else []
+            if not words or any(w not in _IL_ORD for w in words):
+                raise ValueError(f"{state} canvass: no district in {s!r} after {office}")
+            cur = {"contest": f"{office} {sum(_IL_ORD[w] for w in words)}", "cands": [], "rows": []}
+            contests.append(cur)
+            office = None
+            continue
+        if cur is None:
+            continue
+        m = re.match(r"^\s+(\(Won\))?\s*(\S.*?)\s{2,}(?:([A-Z]{2,5})\s+)?([\d,]+)\s+(?:<\s*)?[\d.]+%(\s+W-I)?\s*$", line)
+        if m and (m.group(3) or m.group(5)):
+            cur["cands"].append({"name": tidy_name(m.group(2)), "party": "Write-in" if m.group(5) else party_of.get(m.group(3), m.group(3)),
+                                 "votes": num(m.group(4)), "won": bool(m.group(1))})
+            continue
+        if s.startswith(("PLURALITY", "COUNTY")) or re.fullmatch(r"\d{1,3}", s) or re.fullmatch(r"[A-Z]{2,5}(\s+[A-Z]{2,5})*", s):
+            continue                                  # plurality line, table header, page number, the header's party codes
+        m = re.match(r"^(\S.*?)\s{2,}(?:[\d,]+\([A-Z]+\)|TIE|0)\s+([\d,\s]+)$", line)
+        if m:
+            cur["rows"].append((m.group(1).strip(), [num(x) for x in m.group(2).split()]))
+            continue
+        cur = None                                    # any other line is the next office's heading
+    out, unmatched = [], set()
+    for c in contests:
+        sums = [0] * len(c["cands"])
+        for county, vals in c["rows"]:
+            if len(vals) != len(sums):
+                raise ValueError(f"{state} canvass {c['contest']} {county}: {len(vals)} columns for {len(sums)} candidates")
+            fips = county_fips(state, county)
+            if not fips:
+                unmatched.add(county)
+            for j, (cand, v) in enumerate(zip(c["cands"], vals)):
+                sums[j] += v
+                r = _row(state, c["contest"], "county", fips, county.title(), cand["name"], cand["party"], v, fips)
+                if r and fips:
+                    out.append(r)
+        if sums != [x["votes"] for x in c["cands"]] or sum(x["won"] for x in c["cands"]) != 1:
+            raise ValueError(f"{state} canvass {c['contest']}: counties {sums} against printed {[(x['name'], x['votes'], x['won']) for x in c['cands']]}")
+        for cand in c["cands"]:
+            r = _row(state, c["contest"], "state", "", state, cand["name"], cand["party"], cand["votes"], "", winner="1" if cand["won"] else "")
+            if r:
+                out.append(r)
+    return out, unmatched
+
+
+def ky_sbe(state="KY"):
+    """Kentucky State Board of Elections, certification of vote totals for the general election
+    (raw/direct/KY/certification.pdf, read with pdftotext -layout), for the State Senate and the House of
+    Representatives only; the other offices stay on their own sources. A contest is a centred office
+    line ("State Representative"), a district line ("71st Representative District", "2nd Senatorial
+    District"), a line of parties, the candidates' given names, their surnames in capitals, one row per
+    county with one figure per candidate, and "Total Votes". A contest that runs over a page repeats the
+    parties and names. Every candidate's counties must add up to the printed total, or the read stops.
+    The certification marks no winner: the winner is the candidate with the most votes (the read stops on
+    a tie). A write-in candidate keeps the printed name, with party "Write-in"."""
+    import subprocess
+    pdf = RAW / "direct" / state / "certification.pdf"
+    text = subprocess.run(["pdftotext", "-layout", str(pdf), "-"], capture_output=True, text=True, check=True).stdout
+    offices = {"State Senator": "State Senate", "State Representative": "State House"}
+    party_of = {"Republican Party": "Republican", "Democratic Party": "Democratic", "Libertarian Party": "Libertarian",
+                "Kentucky Party": "Kentucky Party", "Independent": "Independent", "Write-In": "Write-in"}
+    cells = lambda line: [c for c in re.split(r"\s{2,}", line.strip()) if c]
+    contests, cur, office, head = [], None, None, []
+    for raw in text.splitlines():
+        line = raw.replace("\f", "")
+        s = line.strip()
+        if not s or s.startswith("Commonwealth of Kentucky"):
+            continue
+        if s in offices:
+            office, cur = offices[s], None
+            continue
+        if office:
+            m = re.fullmatch(r"(\d+)(?:st|nd|rd|th) (?:Representative|Senatorial) District", s)
+            if not m:
+                office = None                         # the title page names the office without a district
+                continue
+            cur = {"contest": f"{office} {int(m.group(1))}", "head": [], "rows": [], "total": None}
+            contests.append(cur)
+            office, head = None, []
+            continue
+        if cur is None:
+            continue
+        m = re.match(r"^\s+(\S.*?)\s{2,}(\d[\d,]*(?:\s+\d[\d,]*)*)\s*$", line)
+        if m:
+            vals = [num(x) for x in m.group(2).split()]
+            if head:                                  # parties, given names, surnames: on the first page and again on each later one
+                if len(head) != 3 or any(len(h) != len(vals) for h in head):
+                    raise ValueError(f"{state} certification {cur['contest']}: heading {head} for {len(vals)} columns")
+                if cur["head"] and cur["head"] != head:
+                    raise ValueError(f"{state} certification {cur['contest']}: the heading changes between pages")
+                cur["head"], head = head, []
+            if m.group(1).strip() == "Total Votes":
+                cur["total"], cur = vals, None
+            else:
+                cur["rows"].append((m.group(1).strip(), vals))
+            continue
+        if re.search(r"\d", s) and not head:
+            cur = None                                # any other line is the next office's heading
+            continue
+        head.append(cells(line))
+    out, unmatched = [], set()
+    for c in contests:
+        if c["total"] is None or not c["head"]:
+            raise ValueError(f"{state} certification {c['contest']}: no heading or no total line")
+        parties, given, sur = c["head"]
+        cands = [{"name": f"{g} {tidy_name(s2.upper())}", "party": party_of.get(p, p)} for p, g, s2 in zip(parties, given, sur)]
+        sums = [0] * len(cands)
+        for county, vals in c["rows"]:
+            if len(vals) != len(sums):
+                raise ValueError(f"{state} certification {c['contest']} {county}: {len(vals)} columns for {len(sums)} candidates")
+            fips = county_fips(state, county)
+            if not fips:
+                unmatched.add(county)
+            for j, (cand, v) in enumerate(zip(cands, vals)):
+                sums[j] += v
+                r = _row(state, c["contest"], "county", fips, county, cand["name"], cand["party"], v, fips)
+                if r and fips:
+                    out.append(r)
+        top = sorted(sums, reverse=True)
+        if sums != c["total"] or (len(top) > 1 and top[0] == top[1]):
+            raise ValueError(f"{state} certification {c['contest']}: counties {sums} against printed {c['total']}")
+        for cand, v in zip(cands, sums):
+            r = _row(state, c["contest"], "state", "", state, cand["name"], cand["party"], v, "", winner="1" if v == top[0] else "")
+            if r:
+                out.append(r)
+    return out, unmatched
+
+
+ADAPTERS = {"il_sbe": il_sbe, "ky_sbe": ky_sbe, "wi_wec": wi_wec, "de_doe": de_doe, "ks_sos": ks_sos, "md_sbe": md_sbe, "ma_sec": ma_sec, "ct_sots": ct_sots, "ri_boe": ri_boe, "nm_sos": nm_sos, "me_sos": me_sos, "vt_sos": vt_sos, "al_sos": al_sos, "results_export_counties": results_export_counties, "wy_sos": wy_sos, "clarity": clarity, "results_export": results_export, "enhanced_voting": enhanced_voting, "ncsbe": ncsbe, "mn_sos": mn_sos, "hi_oe": hi_oe}

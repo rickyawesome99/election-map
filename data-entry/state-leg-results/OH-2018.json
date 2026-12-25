@@ -5,8 +5,8 @@
    "1": {
     "demVotes": 11720,
     "repVotes": 26296,
-    "othVotes": 0,
-    "totalVotes": 38016,
+    "othVotes": 1663,
+    "totalVotes": 39679,
     "candidates": [
      {
       "name": "Scott Wiggam",
@@ -19,14 +19,19 @@
       "name": "Kevin Barnet",
       "party": "D",
       "votes": 11720
+     },
+     {
+      "name": "Elizabeth Thomas",
+      "party": "O",
+      "votes": 1663
      }
     ]
    },
    "2": {
     "demVotes": 13317,
     "repVotes": 29824,
-    "othVotes": 0,
-    "totalVotes": 43141,
+    "othVotes": 1072,
+    "totalVotes": 44213,
     "candidates": [
      {
       "name": "Mark J. Romanchuk",
@@ -39,6 +44,11 @@
       "name": "Lane J. Winters",
       "party": "D",
       "votes": 13317
+     },
+     {
+      "name": "Timothy Grady",
+      "party": "O",
+      "votes": 1072
      }
     ]
    },
@@ -484,8 +494,8 @@
    "26": {
     "demVotes": 33774,
     "repVotes": 5982,
-    "othVotes": 0,
-    "totalVotes": 39756,
+    "othVotes": 1281,
+    "totalVotes": 41037,
     "candidates": [
      {
       "name": "Erica C. Crawley",
@@ -497,6 +507,11 @@
       "name": "Shareeque Arife Sadiq",
       "party": "R",
       "votes": 5982
+     },
+     {
+      "name": "Steve Dodge",
+      "party": "O",
+      "votes": 1281
      }
     ]
    },
@@ -1040,8 +1055,8 @@
    "55": {
     "demVotes": 18751,
     "repVotes": 24261,
-    "othVotes": 0,
-    "totalVotes": 43012,
+    "othVotes": 1092,
+    "totalVotes": 44104,
     "candidates": [
      {
       "name": "Gayle L. Manning",
@@ -1053,6 +1068,11 @@
       "name": "Kelly Kraus Mencke",
       "party": "D",
       "votes": 18751
+     },
+     {
+      "name": "W. Daniel Fichtel",
+      "party": "O",
+      "votes": 1092
      }
     ]
    },
@@ -1296,8 +1316,8 @@
    "68": {
     "demVotes": 18557,
     "repVotes": 35093,
-    "othVotes": 0,
-    "totalVotes": 53650,
+    "othVotes": 1227,
+    "totalVotes": 54877,
     "candidates": [
      {
       "name": "Rick Carfagna",
@@ -1310,6 +1330,11 @@
       "name": "Kathleen A. Tate",
       "party": "D",
       "votes": 18557
+     },
+     {
+      "name": "Patrick Glasgow",
+      "party": "O",
+      "votes": 1227
      }
     ]
    },
@@ -1475,8 +1500,8 @@
    "77": {
     "demVotes": 16663,
     "repVotes": 28445,
-    "othVotes": 0,
-    "totalVotes": 45108,
+    "othVotes": 1218,
+    "totalVotes": 46326,
     "candidates": [
      {
       "name": "Tim Schaffer",
@@ -1489,6 +1514,11 @@
       "name": "Brett Pransky",
       "party": "D",
       "votes": 16663
+     },
+     {
+      "name": "Kryssi Wichers",
+      "party": "O",
+      "votes": 1218
      }
     ]
    },
@@ -1651,8 +1681,8 @@
    "86": {
     "demVotes": 11563,
     "repVotes": 28205,
-    "othVotes": 0,
-    "totalVotes": 39768,
+    "othVotes": 1513,
+    "totalVotes": 41281,
     "candidates": [
      {
       "name": "Tracy Richardson",
@@ -1664,6 +1694,11 @@
       "name": "Glenn Coble",
       "party": "D",
       "votes": 11563
+     },
+     {
+      "name": "Taylor Hoffman",
+      "party": "O",
+      "votes": 1513
      }
     ]
    },
@@ -2041,8 +2076,8 @@
    "13": {
     "demVotes": 58159,
     "repVotes": 69286,
-    "othVotes": 0,
-    "totalVotes": 127445,
+    "othVotes": 4037,
+    "totalVotes": 131482,
     "candidates": [
      {
       "name": "Nathan H. Manning",
@@ -2054,6 +2089,11 @@
       "name": "Sharon Sweda",
       "party": "D",
       "votes": 58159
+     },
+     {
+      "name": "Homer S. Taft",
+      "party": "O",
+      "votes": 4037
      }
     ]
    },
@@ -2099,8 +2139,8 @@
    "19": {
     "demVotes": 77247,
     "repVotes": 81623,
-    "othVotes": 0,
-    "totalVotes": 158870,
+    "othVotes": 3041,
+    "totalVotes": 161911,
     "candidates": [
      {
       "name": "Andrew O. Brenner",
@@ -2112,6 +2152,11 @@
       "name": "Louise Valentine",
       "party": "D",
       "votes": 77247
+     },
+     {
+      "name": "Gary Cox",
+      "party": "O",
+      "votes": 3041
      }
     ]
    },

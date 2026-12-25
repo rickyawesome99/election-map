@@ -1607,21 +1607,17 @@
     ]
    },
    "86": {
-    "demVotes": 18470,
-    "repVotes": 2162,
+    "demVotes": 14730,
+    "repVotes": 0,
     "othVotes": 0,
-    "totalVotes": 20632,
+    "totalVotes": 14730,
+    "uncontested": true,
     "candidates": [
      {
       "name": "Ibraheem Sabri Samirah",
       "party": "D",
-      "votes": 18470,
+      "votes": 14730,
       "winner": true
-     },
-     {
-      "name": "Gregg Garrett Nelson",
-      "party": "R",
-      "votes": 2162
      }
     ]
    },

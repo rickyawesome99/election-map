@@ -718,10 +718,12 @@ def _az_contest(title: str):
     """An Arizona contest title → (office, district) for the legislature, else None. "STATE REP. - DIST. 10 (ELECT 2)",
     "State Senator Dst 20", "STATE REPRESENTATIVE - DISTRICT NO. 1", "State Senator Dist. 4"."""
     t = re.sub(r"\s+", " ", title).strip().upper()
-    m = re.match(r"STATE (SEN|REP)[A-Z.]*\s*[-–]?\s*(?:DIST(?:RICT)?\.?|DST\.?)\s*(?:NO\.?)?\s*(\d+)\b", t)
+    m = re.match(r"STATE (SEN|REP)[A-Z.]*\s*[-–,]?\s*(?:DIST(?:RICT)?\.?|DST\.?)\s*(?:NO\.?)?\s*(\d+)\b", t)
     if not m:
         if re.fullmatch(r"GOVERNOR(?: \(VOTE FOR 1\))?", t):  # added 2026-12-20 (2014 governor)
             return ("GOV", "")
+        if t == "PRESIDENTIAL ELECTOR":  # Yavapai 2016
+            return ("PRES", "")
         return statewide_contest(t)
     if "UNEXPIRED" in t:
         return None
@@ -746,7 +748,9 @@ def arizona_counties(year: int) -> None:
         counts whose first is the total (its width differs by file: found as the leading digits common to the
         file), then party(3) district type(3) district(4) title(56) candidate(38) precinct name(30).
       Santa Cruz 2014: one row per precinct, contest, candidate and vote type (Polling, Early, Provisional), summed.
-      Yavapai 2014 (Unisyn): RecordType 1 rows, vote types E P C A summed (sum = the certified county total)."""
+      Yavapai 2014 (Unisyn): RecordType 1 rows, vote types E P C A summed (sum = the certified county total).
+    2016 (files downloaded by the user 2026-12-24): the Diebold files carry one row per vote type and a "Total"
+      row (vote type id 999999), which alone is read, and a county row "Election Total" (precinct id 999999), left out."""
     fips = county_fips("AZ")
     rows: list[tuple] = []
 
@@ -777,8 +781,10 @@ def arizona_counties(year: int) -> None:
                 if r[0] == "1":
                     add(county, r[2], r[6], r[7], AZ_PARTY.get((r[8] or "").split(" ")[0][:3].upper(), ""), r[10])
         elif first.startswith('""') or first.startswith('"",'):
-            for r in csv.reader(lines):
-                if len(r) < 23 or not r[13].strip().lstrip("-").isdigit() or int(r[13]) >= 999990:
+            recs = list(csv.reader(lines))
+            totals = any(len(r) > 19 and r[19].strip() == "999999" for r in recs)  # 2016: one row per vote type and a "Total" row
+            for r in recs:
+                if len(r) < 23 or not r[13].strip().lstrip("-").isdigit() or int(r[13]) >= 999990 or (totals and (r[19].strip() != "999999" or r[1].strip() == "999999")):
                     continue
                 add(county, r[2], r[5], r[14], AZ_PARTY.get(r[17].strip().upper(), ""), r[22])
         elif re.match(r"^\d{15}", first):
@@ -1535,6 +1541,119 @@ def washington(year: int) -> None:
     df = pd.DataFrame(rows, columns=COLS).groupby(COLS[:-1], as_index=False)["votes"].sum()
     print("WA", year, df["county"].nunique(), "counties", df.groupby("office")["votes"].sum().to_dict(), "no district", int((df["district"] == "").sum()))
     write("WA", year, df, variant="official")
+
+
+def washington_2022() -> None:
+    """Secretary of State, "2022 General Election precinct results, GIS-ready" (sos.wa.gov, downloaded by hand
+    2026-12-24) → raw/official/wa/2022/2022Gen_Precinct_Results_GIS-Ready.xlsx. Sheet "Results": one row per
+    precinct and choice (Prec_Code, Cand_Code, Votes, RaceName, Choice); sheet "GIS_Precincts_2022Gen" gives each
+    precinct's county. The contest is read from Cand_Code ("G22" + SEN, C## for the U.S. House, ##S for the state
+    Senate, ##1 / ##2 for the two House positions, which are one district here as in 2012 and 2014). The precinct
+    is the state's code ("KI00001927"), which is the map's own precinct name. All-mail state: one count per
+    precinct. The file names no party: the builder takes it from the certified race."""
+    import openpyxl
+    wb = openpyxl.load_workbook(RAW / "official" / "wa" / "2022" / "2022Gen_Precinct_Results_GIS-Ready.xlsx", read_only=True)
+    county = {}
+    for r in wb["GIS_Precincts_2022Gen"].iter_rows(min_row=2, values_only=True):
+        if r[9]:
+            county[str(r[9])[:2]] = (str(r[1]).zfill(5), str(r[2]).upper())
+    rows = []
+    for r in wb["Results"].iter_rows(min_row=2, values_only=True):
+        code, cand_code, votes, choice = str(r[1] or ""), str(r[2] or ""), r[5], str(r[9] or "").strip()
+        m = re.fullmatch(r"G22(?:(SEN)|C(\d\d)|(\d\d)([S12]))(.+)", cand_code)
+        if not m or votes is None or not code:
+            continue
+        oc = ("USS", "") if m.group(1) else ("USH", str(int(m.group(2)))) if m.group(2) else ("SLDU" if m.group(4) == "S" else "SLDL", str(int(m.group(3))))
+        wi = choice.upper() == "WRITE-IN"
+        fips, name = county[code[:2]]
+        rows.append((fips, name, code, oc[0], oc[1], "WRITE-IN" if wi else choice.upper(), "", wi, "TOTAL", int(votes)))
+    df = pd.DataFrame(rows, columns=COLS).groupby(COLS[:-1], as_index=False)["votes"].sum()
+    print("WA 2022", df["county"].nunique(), "counties", df["precinct"].nunique(), "precincts", df.groupby("office")["votes"].sum().to_dict())
+    write("WA", 2022, df, variant="official")
+
+
+def iowa_2022() -> None:
+    """County auditors' precinct results for the 2022 general, as the Secretary of State posts them
+    (sos.iowa.gov, "2022 General Election precinct vote totals by county", downloaded by hand 2026-12-24) →
+    raw/official/ia/2022/{county}.xls: 98 workbooks in the results system's XML layout, one sheet per contest
+    (title row, candidate row, then Election Day / Absentee / Total Votes per candidate and one row per precinct).
+    Black Hawk County's link is dead; its legislature rows are data-entry/precincts/ia_2022_black_hawk.csv, read by
+    eye from the county's scanned Precinct Report (official results, run 11/17/22) and checked against the eight
+    district totals. Only the state Senate and House are read: the other offices stay as filed. The files name no
+    party: the builder takes it from the certified race."""
+    import glob
+    fips = county_fips("IA")
+    rows = []
+    for f in sorted(glob.glob(str(RAW / "official" / "ia" / "2022" / "*.xls"))):
+        name = Path(f).stem
+        if "(" in name:  # a second copy of one download
+            continue
+        text = open(f, encoding="utf-8-sig").read()
+        for ws in re.findall(r"<s:Worksheet s:Name=\"[^\"]*\">(.*?)</s:Worksheet>", text, re.S):
+            grid = [[re.sub(r"<[^>]+>", "", c).strip() for c in re.findall(r"<s:Cell[^>]*?(?:/>|>.*?</s:Cell>)", r, re.S)]
+                    for r in re.findall(r"<s:Row[^>]*?(?:/>|>.*?</s:Row>)", ws, re.S)]
+            m = re.search(r"State (Senator|Representative) District (\d+)", " ".join(grid[0]) if grid else "")
+            if not m:
+                continue
+            office, dist = "SLDU" if m.group(1) == "Senator" else "SLDL", m.group(2)
+            cands = [c for c in grid[1] if c]
+            idx = [i for i, h in enumerate(grid[2]) if h == "Total Votes"]
+            assert len(cands) == len(idx), (f, grid[0])
+            for r in grid[3:]:
+                if not r or not r[0] or r[0] == "Total:":
+                    continue
+                for cand, i in zip(cands, idx):
+                    wi = cand.lower() == "write-in"
+                    rows.append((fips[re.sub(r"[^a-z]", "", name.lower())], name.upper(), r[0].upper(), office, dist,
+                                 "WRITE-IN" if wi else cand.upper(), "", wi, "TOTAL", int(r[i].replace(",", ""))))
+    with open(ROOT / "data-entry" / "precincts" / "ia_2022_black_hawk.csv", newline="") as fh:
+        for r in csv.DictReader(fh):
+            wi = r["candidate"] == "WRITE-IN"
+            rows.append(("19013", "BLACK HAWK", r["precinct"].upper(), r["office"], r["district"], r["candidate"], "", wi, "TOTAL", int(r["votes"])))
+    df = pd.DataFrame(rows, columns=COLS).groupby(COLS[:-1], as_index=False)["votes"].sum()
+    print("IA 2022", df["county"].nunique(), "counties", df["precinct"].nunique(), "precinct names", df.groupby("office")["votes"].sum().to_dict())
+    write("IA", 2022, df, variant="official")
+
+
+def wisconsin_2024() -> None:
+    """Wisconsin Elections Commission, "Ward by Ward Report, November 5 2024 General Election, Federal and State
+    Contests" (WEC Canvass Reporting System; elections.wi.gov, downloaded by hand 2026-12-24) →
+    raw/official/wi/2024/ward_by_ward_2024.xlsx. One sheet per contest: a title row, a row of party codes, a row
+    of candidates, then one row per reporting unit ("Village of HOBART Wards 1-7") under its county, with "County
+    Totals:" and "Office Totals:" rows. The U.S. House District 8 special ("Term ending Jan. 3, 2025") and the
+    district attorneys are left out. One count per reporting unit."""
+    import openpyxl
+    fips = county_fips("WI")
+    fips["saintcroix"] = fips.get("stcroix", fips.get("saintcroix"))
+    wb = openpyxl.load_workbook(RAW / "official" / "wi" / "2024" / "ward_by_ward_2024.xlsx", read_only=True)
+    pw = {"DEM": "DEMOCRAT", "REP": "REPUBLICAN", "LIB": "LIBERTARIAN", "CON": "CONSTITUTION", "WGR": "GREEN", "IND": "INDEPENDENT"}
+    rows = []
+    for ws in wb.worksheets[1:]:
+        grid = list(ws.iter_rows(values_only=True))
+        hi = next((i for i, r in enumerate(grid) if len(r) > 2 and r[2] == "Total Votes Cast"), None)
+        title = next((str(r[0]).strip() for r in grid[:hi or 0] if r[0] and re.search(r"PRESIDENT|SENATOR|REPRESENTATIVE", str(r[0]))), "")
+        m = re.match(r"(PRESIDENT OF THE UNITED STATES|UNITED STATES SENATOR|STATE SENATOR|REPRESENTATIVE TO THE ASSEMBLY|REPRESENTATIVE IN CONGRESS)(?: DISTRICT (\d+))?(.*)$", title)
+        if hi is None or not m or m.group(3).strip().startswith(":"):
+            continue
+        office = {"PRESIDENT OF THE UNITED STATES": "PRES", "UNITED STATES SENATOR": "USS", "STATE SENATOR": "SLDU",
+                  "REPRESENTATIVE TO THE ASSEMBLY": "SLDL", "REPRESENTATIVE IN CONGRESS": "USH"}[m.group(1)]
+        cols = [(i, str(grid[hi][i] or "").strip(), re.sub(r"\s+", " ", str(grid[hi + 1][i] or "")).strip())
+                for i in range(3, len(grid[hi])) if grid[hi + 1][i]]
+        county = ""
+        for r in grid[hi + 2:]:
+            if r[0] and "Totals" in str(r[0]):
+                continue
+            if r[0]:
+                county = str(r[0]).strip()
+            if not r[1] or "Totals" in str(r[1]) or not isinstance(r[2], (int, float)):
+                continue
+            for i, party, cand in cols:
+                wi = cand.upper() == "SCATTERING"
+                rows.append((fips[re.sub(r"[^a-z]", "", county.lower())], county, re.sub(r"\s+", " ", str(r[1])).strip().upper(), office,
+                             m.group(2) or "", "WRITE-IN" if wi else cand.upper(), "" if wi else pw.get(party, party), wi, "TOTAL", int(r[i] or 0)))
+    df = pd.DataFrame(rows, columns=COLS).groupby(COLS[:-1], as_index=False)["votes"].sum()
+    print("WI 2024", df["county"].nunique(), "counties", df["precinct"].nunique(), "reporting units", df.groupby("office")["votes"].sum().to_dict())
+    write("WI", 2024, df, variant="official")
 
 
 # Specials held with the general that the archive files as general contests: VA-7's unexpired term, 2014 (Brat
@@ -4587,7 +4706,7 @@ def main() -> None:
         oklahoma_2014(year)
     elif st == "GA" and year in (2012, 2014):
         georgia_clarity(year)
-    elif (st, year) in (("AZ", 2012), ("AZ", 2014)):
+    elif (st, year) in (("AZ", 2012), ("AZ", 2014), ("AZ", 2016)):
         arizona_counties(year)
     elif (st, year) == ("KS", 2012):
         kansas_2012()
@@ -4667,6 +4786,12 @@ def main() -> None:
         iowa_2012()
     elif st == "WA" and year in (2012, 2014):
         washington(year)
+    elif (st, year) == ("WA", 2022):
+        washington_2022()
+    elif (st, year) == ("IA", 2022):
+        iowa_2022()
+    elif (st, year) == ("WI", 2024):
+        wisconsin_2024()
     elif st == "SC" and year in (2012, 2014):
         south_carolina_2012(year)
     elif (st, year) == ("AL", 2014):

@@ -713,8 +713,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2026-AR-state_house-77,general,steven-person,Steven Person,Steven Person,D,Democratic,D,7517,,1,civicapi
 2026-AR-state_house-78,general,keith-brooks,Keith Brooks,Keith Brooks,R,Republican,R,10290,,1,civicapi
 2026-AR-state_house-79,general,michael-mason-ar,Michael Mason,Michael D. Mason,D,Democratic,D,5704,,1,civicapi
-2026-AR-state_house-8,general,kara-armas,Kara Armas,Kara Armas,R,Republican,R,7070,,1,civicapi
-2026-AR-state_house-8,general,parker-stohlton,Parker Stohlton,Parker John Stohlton,D,Democratic,D,4771,,,civicapi
+2026-AR-state_house-8,general,brian-armas,Brian Armas,Brian Armas,R,Republican,R,8702,,1,state_election_office
 2026-AR-state_house-8-special,general,kara-armas,Kara Armas,Kara Armas,R,,R,7070,,1,ap_certified
 2026-AR-state_house-8-special,general,parker-stohlton,Parker Stohlton,Parker Stohlton,D,,D,4771,,,ap_certified
 2026-AR-state_house-80,general,denise-ennett,Denise Ennett,Denise Ennett,D,Democratic,D,6179,,1,civicapi
@@ -2688,6 +2687,9 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2026-GA-state_house-15,general,lauren-jones-ga,Lauren Jones,Lauren Jones,D,Dem,D,7690,,,state_election_office
 2026-GA-state_house-150,general,patty-stinson,Patty Stinson,Patty Bentley Stinson,D,Dem,D,10578,1,1,state_election_office
 2026-GA-state_house-150,general,cary-moore,Cary Moore,Cary Moore,R,Rep,R,7674,,,state_election_office
+2026-GA-state_house-151,first_round,mike-cheokas,Mike Cheokas,Mike Cheokas,R,,R,9403,1,,state_election_office
+2026-GA-state_house-151,first_round,ethan-wolfe,Ethan Wolfe,Ethan Wolfe,D,,D,8022,,,state_election_office
+2026-GA-state_house-151,first_round,travis-lockhart,Travis Lockhart,Travis Lockhart,I,,O,2212,,,state_election_office
 2026-GA-state_house-151,general,mike-cheokas,Mike Cheokas,Mike Cheokas,R,Rep,R,5035,1,1,state_election_office
 2026-GA-state_house-151,general,ethan-wolfe,Ethan Wolfe,Ethan Wolfe,D,Dem,D,3918,,,state_election_office
 2026-GA-state_house-152,general,bill-yearta,Bill Yearta,"William J. ""Bill"" Yearta",R,Rep,R,14528,1,1,state_election_office
@@ -3780,240 +3782,247 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2026-IL-senate,general,juliana-stratton,Juliana Stratton,Juliana Stratton,D,Democratic,D,2620555,,1,ap_certified
 2026-IL-senate,general,don-tracy,Don Tracy,Don Tracy,R,Republican,R,1534264,,,ap_certified
 2026-IL-senate,general,whitfield-harrington,Whitfield Harrington,Whitfield Harrington Jr.,O,American Center Party,O,67375,,,ap_certified
-2026-IL-state_house-1,general,aaron-ortiz,Aarón Ortíz,Aaron M. Ortiz,D,Democratic,D,,,1,civicapi
-2026-IL-state_house-10,general,jawaharial-williams,Jawaharial Williams,"Jawaharial ""Omar"" Williams",D,Democratic,D,,,1,civicapi
-2026-IL-state_house-100,general,cd-davidsmeyer,CD Davidsmeyer,"Christopher ""C.D."" Davidsmeyer",R,Republican,R,4627,,1,civicapi
-2026-IL-state_house-101,general,chris-miller-il,Chris Miller,Chris G. Miller,R,Republican,R,25525,,1,civicapi
-2026-IL-state_house-101,general,douglas-fagan,Douglas Fagan,Douglas Fagan,D,Democratic,D,13629,,,civicapi
-2026-IL-state_house-102,general,adam-niemerg,Adam Niemerg,Adam M. Niemerg,R,Republican,R,20961,,1,civicapi
-2026-IL-state_house-103,general,carol-ammons,Carol Ammons,Carol Ammons,D,Democratic,D,,,1,civicapi
-2026-IL-state_house-104,general,mary-catherine-roberson,Mary Catherine Roberson,Mary Catherine Roberson,D,Democratic,D,18782,,1,civicapi
-2026-IL-state_house-104,general,brandun-schweizer,Brandun Schweizer,Brandun Schweizer,R,Republican,R,17679,,,civicapi
-2026-IL-state_house-105,general,tim-ruestman,Tim Ruestman,Tim Ruestman,R,Republican,R,16880,,1,civicapi
-2026-IL-state_house-106,general,jason-bunting,Jason Bunting,Jason R. Bunting,R,Republican,R,9424,,1,civicapi
-2026-IL-state_house-107,general,brad-halbrook,Brad Halbrook,Brad Halbrook,R,Republican,R,23628,,1,civicapi
-2026-IL-state_house-108,general,wayne-rosenthal,Wayne Rosenthal,Wayne A. Rosenthal,R,Republican,R,16926,,1,civicapi
-2026-IL-state_house-109,general,charlie-meier,Charlie Meier,Charlie Meier,R,Republican,R,4072,,1,civicapi
-2026-IL-state_house-11,general,ann-williams,Ann Williams,Ann M. Williams,D,Democratic,D,,,1,civicapi
-2026-IL-state_house-110,general,blaine-wilhour,Blaine Wilhour,Blaine Wilhour,R,Republican,R,6279,,1,civicapi
-2026-IL-state_house-111,general,amy-elik,Amy Elik,Amy Elik,R,Republican,R,19529,,1,civicapi
-2026-IL-state_house-111,general,rosetta-brown,Rosetta Brown,"Rosetta ""Rosie"" Brown",D,Democratic,D,15870,,,civicapi
-2026-IL-state_house-112,general,katie-stuart,Katie Stuart,Katie Stuart,D,Democratic,D,25005,,1,civicapi
-2026-IL-state_house-112,general,jimmy-ford,Jimmy Ford,Jimmy Ford,R,Republican,R,15045,,,civicapi
-2026-IL-state_house-113,general,jay-hoffman,Jay Hoffman,Jay C. Hoffman,D,Democratic,D,,,1,civicapi
-2026-IL-state_house-114,general,george-mcclellan,George McClellan,George McClellan Jr.,D,Democratic,D,18309,,1,civicapi
-2026-IL-state_house-114,general,kevin-schmidt,Kevin Schmidt,Kevin Schmidt,R,Republican,R,17579,,,civicapi
-2026-IL-state_house-115,general,david-friess,David Friess,David H. Friess,R,Republican,R,,,1,civicapi
-2026-IL-state_house-116,general,dave-severin,Dave Severin,Dave Severin,R,Republican,R,,,1,civicapi
-2026-IL-state_house-117,general,patrick-windhorst,Patrick Windhorst,Patrick Windhorst,R,Republican,R,1220,,1,civicapi
-2026-IL-state_house-118,general,scott-doody,Scott Doody,Scott Doody,R,Republican,R,18883,,1,civicapi
-2026-IL-state_house-118,general,chip-markel,Chip Markel,"Homer ""Chip"" Markel",D,Democratic,D,17133,,,civicapi
-2026-IL-state_house-12,general,paul-kendrick,Paul Kendrick,Paul Kendrick,D,Democratic,D,34370,,1,civicapi
-2026-IL-state_house-12,general,justin-kumar,Justin Kumar,Justin J. Kumar,R,Republican,R,5725,,,civicapi
-2026-IL-state_house-13,general,demi-palecek,Demi Palecek,"Demerike ""Demi"" Palecek",D,Democratic,D,42084,,1,civicapi
-2026-IL-state_house-13,general,terry-le,Terry Le,Terry Nguyen Le,R,Republican,R,3782,,,civicapi
-2026-IL-state_house-14,general,kelly-cassidy,Kelly Cassidy,Kelly M. Cassidy,D,Democratic,D,,,1,civicapi
-2026-IL-state_house-15,general,michael-kelly-il,Michael Kelly,Michael J. Kelly,D,Democratic,D,,,1,civicapi
-2026-IL-state_house-16,general,kevin-olickal,Kevin Olickal,Kevin John Olickal,D,Democratic,D,,,1,civicapi
-2026-IL-state_house-17,general,jen-gong-gershowitz,Jen Gong-Gershowitz,Jennifer Gong-Gershowitz,D,Democratic,D,31466,,1,civicapi
-2026-IL-state_house-17,general,jim-geldermann,Jim Geldermann,"James ""Jim"" Geldermann",R,Republican,R,9641,,,civicapi
-2026-IL-state_house-18,general,robyn-gabel,Robyn Gabel,Robyn Gabel,D,Democratic,D,35668,,1,civicapi
-2026-IL-state_house-18,general,pete-donaghue,Pete Donaghue,Pete Donaghue,R,Republican,R,5908,,,civicapi
-2026-IL-state_house-19,general,lindsey-lapointe,Lindsey LaPointe,Lindsey LaPointe,D,Democratic,D,26882,,1,civicapi
-2026-IL-state_house-19,general,jz-zimmers,JZ Zimmers,"John ""JZ"" Zimmers",R,Republican,R,7560,,,civicapi
-2026-IL-state_house-2,general,lisa-hernandez,Lisa Hernandez,"Elizabeth ""Lisa"" Hernandez",D,Democratic,D,21409,,1,civicapi
-2026-IL-state_house-2,general,laura-hruska,Laura Hruska,Laura Hruska,R,Republican,R,4664,,,civicapi
-2026-IL-state_house-20,general,brad-stephens,Brad Stephens,Brad Stephens,R,Republican,R,,,1,civicapi
-2026-IL-state_house-21,general,abdelnasser-rashid,Abdelnasser Rashid,Abdelnasser Rashid,D,Democratic,D,20508,,1,civicapi
-2026-IL-state_house-21,general,eric-su,Eric Su,Eric Su,R,Republican,R,6514,,,civicapi
-2026-IL-state_house-22,general,angie-guerrero-cuellar,Angie Guerrero-Cuellar,Angie Guerrero-Cuellar,D,Democratic,D,,,1,civicapi
-2026-IL-state_house-23,general,edgar-gonzalez,Edgar González,Edgar Gonzalez Jr.,D,Democratic,D,,,1,civicapi
-2026-IL-state_house-24,general,theresa-mah,Theresa Mah,Theresa Mah,D,Democratic,D,,,1,civicapi
-2026-IL-state_house-25,general,curtis-tarver,Curtis Tarver,Curtis J. Tarver II,D,Democratic,D,27048,,1,civicapi
-2026-IL-state_house-25,general,antoinette-simmons,Antoinette Simmons,Antoinette Jewel Simmons,R,Republican,R,1855,,,civicapi
-2026-IL-state_house-26,general,kam-buckner,Kam Buckner,Kam Buckner,D,Democratic,D,,,1,civicapi
-2026-IL-state_house-27,general,justin-slaughter,Justin Slaughter,Justin Q. Slaughter,D,Democratic,D,,,1,civicapi
-2026-IL-state_house-28,general,bob-rita,Bob Rita,"Robert ""Bob"" Rita",D,Democratic,D,,,1,civicapi
-2026-IL-state_house-29,general,thaddeus-jones,Thaddeus Jones,Thaddeus Jones,D,Democratic,D,3402,,1,civicapi
-2026-IL-state_house-29,general,monet-wilson,Monet Wilson,Monet S. Wilson,I,Nonpartisan,O,0,,,civicapi
-2026-IL-state_house-3,general,eva-dina-delgado,Eva-Dina Delgado,Eva-Dina Delgado,D,Democratic,D,,,1,civicapi
-2026-IL-state_house-30,general,will-davis-il,Will Davis,"William ""Will"" Davis",D,Democratic,D,,,1,civicapi
-2026-IL-state_house-31,general,mike-crawford,Mike Crawford,"Michael ""Mike"" Crawford",D,Democratic,D,,,1,civicapi
-2026-IL-state_house-32,general,lisa-davis,Lisa Davis,Lisa J. Davis,D,Democratic,D,,,1,civicapi
-2026-IL-state_house-33,general,marcus-evans-il,Marcus Evans,Marcus C. Evans Jr.,D,Democratic,D,,,1,civicapi
-2026-IL-state_house-34,general,cleopatra-cowley,Cleopatra Cowley,"Cleopatra ""Cleo"" Cowley",D,Democratic,D,3878,,1,civicapi
-2026-IL-state_house-35,general,mary-gill,Mary Gill,Mary Gill,D,Democratic,D,27525,,1,civicapi
-2026-IL-state_house-35,general,david-dewar,David Dewar,David A. Dewar,R,Republican,R,12735,,,civicapi
-2026-IL-state_house-36,general,rick-ryan,Rick Ryan,Rick Ryan,D,Democratic,D,23290,,1,civicapi
-2026-IL-state_house-36,general,david-sheppard,David Sheppard,David Sheppard,R,Republican,R,10824,,,civicapi
-2026-IL-state_house-37,general,patrick-sheehan-il,Patrick Sheehan,Patrick Sheehan,R,Republican,R,,,1,civicapi
-2026-IL-state_house-38,general,debbie-meyers-martin,Debbie Meyers-Martin,Debbie Meyers-Martin,D,Democratic,D,,,1,civicapi
-2026-IL-state_house-39,general,will-guzzardi,Will Guzzardi,Will Guzzardi,D,Democratic,D,27555,,1,civicapi
-2026-IL-state_house-39,general,cesar-guillen,Cesar Guillen,Cesar A. Guillen,R,Republican,R,2980,,,civicapi
-2026-IL-state_house-4,general,lilian-jimenez,Lilian Jiménez,Lilian Jimenez,D,Democratic,D,,,1,civicapi
-2026-IL-state_house-40,general,miguel-alvelo-rivera,Miguel Alvelo-Rivera,Miguel Alvelo-Rivera,D,Democratic,D,,,1,civicapi
-2026-IL-state_house-41,general,janet-yang-rohr,Janet Yang Rohr,Janet Yang Rohr,D,Democratic,D,28370,,1,civicapi
-2026-IL-state_house-41,general,ajay-gupta,Ajay Gupta,Ajay Gupta,R,Republican,R,13534,,,civicapi
-2026-IL-state_house-42,general,margaret-delarosa,Margaret DeLaRosa,Margaret A. DeLarosa,D,Democratic,D,29055,,1,civicapi
-2026-IL-state_house-42,general,stephanie-trussell,Stephanie Trussell,Stephanie W. Trussell,R,Republican,R,14735,,,civicapi
-2026-IL-state_house-43,general,anna-moeller,Anna Moeller,Anna Moeller,D,Democratic,D,,,1,civicapi
-2026-IL-state_house-44,general,fred-crespo,Fred Crespo,Fred Crespo,D,Democratic,D,18433,,1,civicapi
-2026-IL-state_house-44,general,ralph-black,Ralph Black,Ralph Black,R,Republican,R,6612,,,civicapi
-2026-IL-state_house-45,general,marti-deuter,Marti Deuter,"Martha ""Marti"" Deuter",D,Democratic,D,26227,,1,civicapi
-2026-IL-state_house-45,general,gina-parrilli,Gina Parrilli,Gina Parrilli,R,Republican,R,15857,,,civicapi
-2026-IL-state_house-46,general,diane-blair-sherlock,Diane Blair-Sherlock,Diane Blair-Sherlock,D,Democratic,D,21393,,1,civicapi
-2026-IL-state_house-46,general,pedro-mendoza,Pedro Mendoza,Pedro Jovany Mendoza,R,Republican,R,9745,,,civicapi
-2026-IL-state_house-47,general,erica-bray-parker,Erica Bray-Parker,Erica Bray-Parker,D,Democratic,D,27088,,1,civicapi
-2026-IL-state_house-47,general,robert-vrankovich,Robert Vrankovich,Robert A. Vrankovich,R,Republican,R,18507,,,civicapi
-2026-IL-state_house-48,general,amanda-zahorak,Amanda Zahorak,Amanda Zahorak,D,Democratic,D,20479,,1,civicapi
-2026-IL-state_house-48,general,jennifer-sanalitro,Jennifer Sanalitro,Jennifer Sanalitro,R,Republican,R,16595,,,civicapi
-2026-IL-state_house-49,general,maura-hirschauer,Maura Hirschauer,Maura Hirschauer,D,Democratic,D,21840,,1,civicapi
-2026-IL-state_house-49,general,john-paul-augustynowicz,John Paul Augustynowicz,John Paul Augustynowicz,R,Republican,R,11215,,,civicapi
-2026-IL-state_house-5,general,kimberly-du-buclet,Kimberly du Buclet,Kimberly Neely DuBuclet,D,Democratic,D,,,1,civicapi
-2026-IL-state_house-50,general,barbara-hernandez,Barbara Hernandez,Barbara Hernandez,D,Democratic,D,,,1,civicapi
-2026-IL-state_house-51,general,jenny-levin,Jenny Levin,Jenny Levin,D,Democratic,D,26669,,1,civicapi
-2026-IL-state_house-51,general,lori-smith,Lori Smith,Lori Smith,R,Republican,R,17147,,,civicapi
-2026-IL-state_house-52,general,maria-peterson,Maria Peterson,Maria Peterson,D,Democratic,D,26113,,1,civicapi
-2026-IL-state_house-52,general,marty-mclaughlin,Marty McLaughlin,Martin McLaughlin,R,Republican,R,19935,,,civicapi
-2026-IL-state_house-53,general,nicolle-grasse,Nicolle Grasse,Nicolle Grasse,D,Democratic,D,22228,,1,civicapi
-2026-IL-state_house-53,general,elizabeth-bauer,Elizabeth Bauer,Elizabeth Bauer,R,Republican,R,11198,,,civicapi
-2026-IL-state_house-54,general,mary-beth-canty,Mary Beth Canty,Mary Beth Canty,D,Democratic,D,24800,,1,civicapi
-2026-IL-state_house-54,general,joseph-tracy,Joseph Tracy,Joseph M. Tracy,R,Republican,R,11848,,,civicapi
-2026-IL-state_house-55,general,justin-cochran,Justin Cochran,Justin Cochran,D,Democratic,D,19675,,1,civicapi
-2026-IL-state_house-55,general,joseph-johnson,Joseph Johnson,Joseph Johnson,R,Republican,R,10441,,,civicapi
-2026-IL-state_house-56,general,michelle-mussman,Michelle Mussman,Michelle Mussman,D,Democratic,D,19477,,1,civicapi
-2026-IL-state_house-56,general,rhys-read,Rhys Read,Rhys Read,R,Republican,R,8917,,,civicapi
-2026-IL-state_house-57,general,tracy-katz-muhl,Tracy Katz Muhl,Tracy Katz Muhl,D,Democratic,D,24200,,1,civicapi
-2026-IL-state_house-57,general,daniel-behr,Daniel Behr,Daniel T. Behr,R,Republican,R,11415,,,civicapi
-2026-IL-state_house-58,general,bob-morgan,Bob Morgan,Bob Morgan,D,Democratic,D,,,1,civicapi
-2026-IL-state_house-59,general,dan-didech,Dan Didech,Daniel Didech,D,Democratic,D,,,1,civicapi
-2026-IL-state_house-6,general,sonya-harper,Sonya Harper,Sonya Marie Harper,D,Democratic,D,,,1,civicapi
-2026-IL-state_house-60,general,rita-mayfield,Rita Mayfield,Rita Mayfield,D,Democratic,D,,,1,civicapi
-2026-IL-state_house-61,general,joyce-mason,Joyce Mason,Joyce Mason,D,Democratic,D,23355,,1,civicapi
-2026-IL-state_house-61,general,tina-durrant,Tina Durrant,Tina Marie Durrant,R,Republican,R,11018,,,civicapi
-2026-IL-state_house-62,general,laura-faver-dias,Laura Faver Dias,Laura Faver Dias,D,Democratic,D,,,1,civicapi
-2026-IL-state_house-63,general,steve-reick,Steve Reick,Steven Reick,R,Republican,R,,,1,civicapi
-2026-IL-state_house-64,general,tom-weber,Tom Weber,Tom Weber,R,Republican,R,20817,,1,civicapi
-2026-IL-state_house-64,general,aj-johnson,AJ Johnson,AJ Johnson,D,Democratic,D,19568,,,civicapi
-2026-IL-state_house-65,general,ricky-rivard,Ricky Rivard,Ricky Rivard,D,Democratic,D,24430,,1,civicapi
-2026-IL-state_house-65,general,dan-ugaste,Dan Ugaste,Dan Ugaste,R,Republican,R,21432,,,civicapi
-2026-IL-state_house-66,general,suzanne-ness,Suzanne Ness,Suzanne Ness,D,Democratic,D,24157,,1,civicapi
-2026-IL-state_house-66,general,laurie-parman,Laurie Parman,Laurie Parman,R,Republican,R,14073,,,civicapi
-2026-IL-state_house-67,general,maurice-west,Maurice West,Maurice A. West II,D,Democratic,D,,,1,civicapi
-2026-IL-state_house-68,general,dave-vella,Dave Vella,Dave Vella,D,Democratic,D,20786,,1,civicapi
-2026-IL-state_house-68,general,kathy-easton,Kathy Easton,Kathy Easton,R,Republican,R,12348,,,civicapi
-2026-IL-state_house-69,general,joe-sosnowski,Joe Sosnowski,Joe C. Sosnowski,R,Republican,R,21422,,1,civicapi
-2026-IL-state_house-69,general,peter-janko,Peter Janko,Peter Janko,D,Democratic,D,19531,,,civicapi
-2026-IL-state_house-7,general,chris-welch,Chris Welch,"Emanuel ""Chris"" Welch",D,Democratic,D,,,1,civicapi
-2026-IL-state_house-70,general,jeff-keicher,Jeff Keicher,Jeff Keicher,R,Republican,R,23274,,1,civicapi
-2026-IL-state_house-70,general,veronica-garcia-martinez,Veronica Garcia-Martinez,Veronica Garcia-Martinez,D,Democratic,D,22646,,,civicapi
-2026-IL-state_house-71,general,dan-swanson,Dan Swanson,Dan Swanson,R,Republican,R,20513,,1,civicapi
-2026-IL-state_house-71,general,kermit-thomas,Kermit Thomas,Kermit Thomas,D,Democratic,D,15981,,,civicapi
-2026-IL-state_house-72,general,gregg-johnson,Gregg Johnson,Gregg Johnson,D,Democratic,D,,,1,civicapi
-2026-IL-state_house-73,general,ryan-spain,Ryan Spain,Ryan Spain,R,Republican,R,27392,,1,civicapi
-2026-IL-state_house-73,general,nicole-dopler,Nicole Dopler,Nicole Dopler,D,Democratic,D,16279,,,civicapi
-2026-IL-state_house-74,general,bradley-fritts,Bradley Fritts,Bradley J. Fritts,R,Republican,R,21503,,1,civicapi
-2026-IL-state_house-74,general,nolan-kemp,Nolan Kemp,Nolan Kemp,D,Democratic,D,15741,,,civicapi
-2026-IL-state_house-74,general,roy-jones,Roy Jones,Roy Jones,I,Nonpartisan,O,0,,,civicapi
-2026-IL-state_house-75,general,jed-davis,Jed Davis,Jed Davis,R,Republican,R,22263,,1,civicapi
-2026-IL-state_house-75,general,caroline-mccree,Caroline McCree,Caroline McCree,D,Democratic,D,18820,,,civicapi
-2026-IL-state_house-76,general,amy-murri-briel,Amy Murri Briel,"Amy ""Murri"" Briel",D,Democratic,D,20699,,1,civicapi
-2026-IL-state_house-76,general,liz-bishop,Liz Bishop,Liz Bishop,R,Republican,R,15398,,,civicapi
-2026-IL-state_house-77,general,norma-hernandez,Norma Hernandez,Norma Hernandez,D,Democratic,D,16233,,1,civicapi
-2026-IL-state_house-77,general,anthony-airdo,Anthony Airdo,Anthony Airdo,R,Republican,R,6347,,,civicapi
-2026-IL-state_house-78,general,camille-lilly,Camille Lilly,Camille Lilly,D,Democratic,D,37022,,1,civicapi
-2026-IL-state_house-78,general,julian-jahleel-jemison,Julian-Jahleel Jemison,Julian-Jahleel Randolph Jemison,R,Republican,R,4747,,,civicapi
-2026-IL-state_house-79,general,jackie-haas,Jackie Haas,Jackie Haas,R,Republican,R,17617,,1,civicapi
-2026-IL-state_house-8,general,shantel-franklin,Shantel Franklin,Shantel Franklin,D,Democratic,D,,,1,civicapi
-2026-IL-state_house-80,general,anthony-deluca-il,Anthony DeLuca,Anthony DeLuca,D,Democratic,D,22025,,1,civicapi
-2026-IL-state_house-80,general,adam-beaty,Adam Beaty,Adam M. Beaty,R,Republican,R,12348,,,civicapi
-2026-IL-state_house-81,general,anne-stava,Anne Stava,Anne Stava,D,Democratic,D,29709,,1,civicapi
-2026-IL-state_house-81,general,laura-hois,Laura Hois,Laura Hois,R,Republican,R,15471,,,civicapi
-2026-IL-state_house-82,general,nicole-la-ha,Nicole La Ha,Nicole La Ha,R,Republican,R,,,1,civicapi
-2026-IL-state_house-83,general,matt-hanson,Matt Hanson,Matt Hanson,D,Democratic,D,27366,,1,civicapi
-2026-IL-state_house-83,general,jesse-rodriguez,Jesse Rodriguez,Jesse Rodriguez,R,Republican,R,13805,,,civicapi
-2026-IL-state_house-84,general,saba-haider,Saba Haider,Saba Haider,D,Democratic,D,22617,,1,civicapi
-2026-IL-state_house-84,general,brian-scopa,Brian Scopa,Brian Scopa,R,Republican,R,9046,,,civicapi
-2026-IL-state_house-85,general,dee-avelar,Dee Avelar,"Dagmara ""Dee"" Avelar",D,Democratic,D,22331,,1,civicapi
-2026-IL-state_house-85,general,chris-metcalfe,Chris Metcalfe,Chris Metcalfe,R,Republican,R,10250,,,civicapi
-2026-IL-state_house-86,general,larry-walsh,Larry Walsh,"Lawrence ""Larry"" M. Walsh Jr.",D,Democratic,D,,,1,civicapi
-2026-IL-state_house-87,general,bill-hauter,Bill Hauter,William E Hauter,R,Republican,R,30986,,1,civicapi
-2026-IL-state_house-88,general,regan-deering,Regan Deering,Regan Deering,R,Republican,R,17028,,1,civicapi
-2026-IL-state_house-89,general,tony-mccombie,Tony McCombie,Tony M. McCombie,R,Republican,R,19935,,1,civicapi
-2026-IL-state_house-9,general,yolonda-morris,Yolonda Morris,Yolonda Morris,D,Democratic,D,,,1,civicapi
-2026-IL-state_house-90,general,john-cabello,John Cabello,John M. Cabello,R,Republican,R,8532,,1,civicapi
-2026-IL-state_house-91,general,sharon-chung,Sharon Chung,Sharon Chung,D,Democratic,D,4482,,1,civicapi
-2026-IL-state_house-92,general,jehan-gordon-booth,Jehan Gordon-Booth,Jehan Gordon-Booth,D,Democratic,D,,,1,civicapi
-2026-IL-state_house-93,general,travis-weaver,Travis Weaver,Travis Weaver,R,Republican,R,8788,,1,civicapi
-2026-IL-state_house-94,general,joshua-higgins,Joshua Higgins,Joshua S. Higgins,R,Republican,R,7730,,1,civicapi
-2026-IL-state_house-95,general,mike-coffey,Mike Coffey,Mike Coffey,R,Republican,R,1932,,1,civicapi
-2026-IL-state_house-96,general,sue-scherer,Sue Scherer,Sue Scherer,D,Democratic,D,10634,,1,civicapi
-2026-IL-state_house-97,general,jessica-dixon-heitman,Jessica Dixon Heitman,Jessica Dixon Heitman,D,Democratic,D,23924,,1,civicapi
-2026-IL-state_house-97,general,gabby-shanahan,Gabby Shanahan,Gabby Shanahan,R,Republican,R,15003,,,civicapi
-2026-IL-state_house-98,general,natalie-manley,Natalie Manley,Natalie A. Manley,D,Democratic,D,23977,,1,civicapi
-2026-IL-state_house-98,general,nona-parker,Nona Parker,Nona Parker,R,Republican,R,10389,,,civicapi
-2026-IL-state_house-99,general,kyle-moore,Kyle Moore,Kyle A. Moore,R,Republican,R,,,1,civicapi
-2026-IL-state_senate-11,general,mike-porfirio,Mike Porfirio,Mike Porfirio,D,Democratic,D,,,1,civicapi
-2026-IL-state_senate-12,general,celina-villanueva,Celina Villanueva,Celina Villanueva,D,Democratic,D,,,1,civicapi
-2026-IL-state_senate-14,general,emil-jones,Emil Jones,Emil Jones III,D,Democratic,D,50268,,1,civicapi
-2026-IL-state_senate-14,general,brian-skala,Brian Skala,Brian Skala,R,Republican,R,15145,,,civicapi
-2026-IL-state_senate-15,general,napoleon-harris,Napoleon Harris,Napoleon B. Harris III,D,Democratic,D,3445,,1,civicapi
-2026-IL-state_senate-17,general,elgie-sims,Elgie Sims,Elgie R. Sims Jr.,D,Democratic,D,56391,,1,civicapi
-2026-IL-state_senate-17,general,frederick-walls,Frederick Walls,Frederick L. Walls,R,Republican,R,9157,,,civicapi
-2026-IL-state_senate-18,general,frances-ann-hurley,Frances Ann Hurley,Frances Ann Hurley,D,Democratic,D,50595,,1,civicapi
-2026-IL-state_senate-18,general,christine-mcgovern,Christine McGovern,Christine McGovern,R,Republican,R,24216,,,civicapi
-2026-IL-state_senate-2,general,omar-aquino,Omar Aquino,Omar Aquino,D,Democratic,D,,,1,civicapi
-2026-IL-state_senate-20,general,graciela-guzman,Graciela Guzmán,Graciela Guzman,D,Democratic,D,,,1,civicapi
-2026-IL-state_senate-21,general,laura-ellman,Laura Ellman,Laura Ellman,D,Democratic,D,57300,,1,civicapi
-2026-IL-state_senate-21,general,julie-berkowicz,Julie Berkowicz,Julie Berkowicz,R,Republican,R,28523,,,civicapi
-2026-IL-state_senate-23,general,suzy-glowiak-hilton,Suzy Glowiak Hilton,"Suzanne ""Suzy"" Glowiak Hilton",D,Democratic,D,47146,,1,civicapi
-2026-IL-state_senate-23,general,linda-polacek,Linda Polacek,Linda Z. Polacek,R,Republican,R,26027,,,civicapi
-2026-IL-state_senate-24,general,ben-mcadams-il,Ben McAdams,"Benjamin ""Ben"" McAdams",D,Democratic,D,45544,,1,civicapi
-2026-IL-state_senate-24,general,seth-lewis,Seth Lewis,Seth Lewis,R,Republican,R,37403,,,civicapi
-2026-IL-state_senate-26,general,nabeela-syed,Nabeela Syed,Nabeela Syed,D,Democratic,D,52253,,1,civicapi
-2026-IL-state_senate-26,general,darby-hills,Darby Hills,Darby Hills,R,Republican,R,37852,,,civicapi
-2026-IL-state_senate-27,general,carina-santa-maria,Carina Santa Maria,Carina Santa Maria,D,Democratic,D,46911,,1,civicapi
-2026-IL-state_senate-27,general,david-mathis,David Mathis,David Mathis,R,Republican,R,23161,,,civicapi
-2026-IL-state_senate-29,general,julie-morrison,Julie Morrison,Julie A. Morrison,D,Democratic,D,55558,,1,civicapi
-2026-IL-state_senate-29,general,kate-mcgrath,Kate McGrath,Kate McGrath,R,Republican,R,21798,,,civicapi
-2026-IL-state_senate-3,general,mattie-hunter,Mattie Hunter,Mattie Hunter,D,Democratic,D,,,1,civicapi
-2026-IL-state_senate-30,general,adriane-johnson,Adriane Johnson,Adriane L. Johnson,D,Democratic,D,,,1,civicapi
-2026-IL-state_senate-32,general,karen-battaglia,Karen Battaglia,Karen Battaglia,D,Democratic,D,43139,,1,civicapi
-2026-IL-state_senate-32,general,craig-wilcox,Craig Wilcox,Craig Wilcox,R,Republican,R,38057,,,civicapi
-2026-IL-state_senate-33,general,michele-clark,Michele Clark,Michele Clark,D,Democratic,D,48931,,1,civicapi
-2026-IL-state_senate-33,general,danielle-penman,Danielle Penman,Danielle Penman,R,Republican,R,35093,,,civicapi
-2026-IL-state_senate-35,general,dave-syverson,Dave Syverson,Dave Syverson,R,Republican,R,44044,,1,civicapi
-2026-IL-state_senate-35,general,sarah-mertens,Sarah Mertens,Sarah B. Mertens,D,Democratic,D,42849,,,civicapi
-2026-IL-state_senate-36,general,mike-halpin,Mike Halpin,Michael W. Halpin,D,Democratic,D,42282,,1,civicapi
-2026-IL-state_senate-36,general,brad-beekman,Brad Beekman,Brad Beekman,R,Republican,R,27926,,,civicapi
-2026-IL-state_senate-38,general,sue-rezin,Sue Rezin,Sue Rezin,R,Republican,R,40261,,1,civicapi
-2026-IL-state_senate-38,general,ernie-marcelain,Ernie Marcelain,Ernie R. Marcelain,D,Democratic,D,37273,,,civicapi
-2026-IL-state_senate-39,general,don-harmon,Don Harmon,Don Harmon,D,Democratic,D,,,1,civicapi
-2026-IL-state_senate-41,general,john-curran,John Curran,John Curran,R,Republican,R,,,1,civicapi
-2026-IL-state_senate-42,general,jared-ploger,Jared Ploger,Jared Ploger,D,Democratic,D,50245,,1,civicapi
-2026-IL-state_senate-42,general,edgardo-perez,Edgardo Perez,"Edgardo ""Eddie"" Perez",R,Republican,R,22638,,,civicapi
-2026-IL-state_senate-44,general,sally-turner,Sally Turner,Sally J. Turner,R,Republican,R,48601,,1,civicapi
-2026-IL-state_senate-45,general,andrew-chesney,Andrew Chesney,Andrew S. Chesney,R,Republican,R,50495,,1,civicapi
-2026-IL-state_senate-45,general,joe-berning,Joe Berning,"Joseph H. ""Joe"" Berning",D,Democratic,D,33794,,,civicapi
-2026-IL-state_senate-47,general,neil-anderson-il,Neil Anderson,Neil Anderson,R,Republican,R,16600,,1,civicapi
-2026-IL-state_senate-48,general,doris-turner,Doris Turner,Doris Turner,D,Democratic,D,45076,,1,civicapi
-2026-IL-state_senate-48,general,frank-lesko,Frank Lesko,Frank Lesko,R,Republican,R,31440,,,civicapi
-2026-IL-state_senate-5,general,lakesia-collins,Lakesia Collins,Lakesia Collins,D,Democratic,D,,,1,civicapi
-2026-IL-state_senate-50,general,jil-tracy,Jil Tracy,Jil Tracy,R,Republican,R,4652,,1,civicapi
-2026-IL-state_senate-51,general,chapin-rose,Chapin Rose,Chapin Rose,R,Republican,R,42359,,1,civicapi
-2026-IL-state_senate-53,general,chris-balkema,Chris Balkema,Chris Balkema,R,Republican,R,26202,,1,civicapi
-2026-IL-state_senate-54,general,steve-mcclure,Steve McClure,Steve McClure,R,Republican,R,40980,,1,civicapi
-2026-IL-state_senate-56,general,marsia-geldert-murphey,Marsia Geldert-Murphey,Marsia Geldert-Murphey,D,Democratic,D,40073,,1,civicapi
-2026-IL-state_senate-56,general,erica-harriss,Erica Harriss,Erica Harriss,R,Republican,R,35617,,,civicapi
-2026-IL-state_senate-57,general,christopher-belt,Christopher Belt,Christopher Belt,D,Democratic,D,44906,,1,civicapi
-2026-IL-state_senate-57,general,daniel-rhyne,Daniel Rhyne,Daniel Rhyne,R,Republican,R,29833,,,civicapi
-2026-IL-state_senate-59,general,paul-jacobs,Paul Jacobs,Paul Jacobs,R,Republican,R,48520,,1,civicapi
-2026-IL-state_senate-59,general,tamiko-mueller,Tamiko Mueller,"Tamiko ""T.C."" Mueller",D,Democratic,D,25739,,,civicapi
-2026-IL-state_senate-6,general,sara-feigenholtz,Sara Feigenholtz,Sara Feigenholtz,D,Democratic,D,,,1,civicapi
-2026-IL-state_senate-8,general,ram-villivalam,Ram Villivalam,Ram Villivalam,D,Democratic,D,45404,,1,civicapi
-2026-IL-state_senate-8,general,vince-romano,Vince Romano,Vince Romano,R,Republican,R,15395,,,civicapi
-2026-IL-state_senate-9,general,patrick-hanley,Patrick Hanley,Patrick Hanley,D,Democratic,D,67609,,1,civicapi
-2026-IL-state_senate-9,general,tom-lally,Tom Lally,Tom Lally,R,Republican,R,15510,,,civicapi
+2026-IL-state_house-1,general,aaron-ortiz,Aarón Ortíz,Aaron M. Ortiz,D,Democratic,D,17019,,1,state_election_office
+2026-IL-state_house-10,general,jawaharial-williams,Jawaharial Williams,"Jawaharial ""Omar"" Williams",D,Democratic,D,26902,,1,state_election_office
+2026-IL-state_house-100,general,cd-davidsmeyer,CD Davidsmeyer,"Christopher ""C.D."" Davidsmeyer",R,Republican,R,37816,,1,state_election_office
+2026-IL-state_house-101,general,chris-miller-il,Chris Miller,Chris G. Miller,R,Republican,R,25677,,1,state_election_office
+2026-IL-state_house-101,general,douglas-fagan,Douglas Fagan,Douglas Fagan,D,Democratic,D,13836,,,state_election_office
+2026-IL-state_house-102,general,adam-niemerg,Adam Niemerg,Adam M. Niemerg,R,Republican,R,35650,,1,state_election_office
+2026-IL-state_house-103,general,carol-ammons,Carol Ammons,Carol Ammons,D,Democratic,D,22874,,1,state_election_office
+2026-IL-state_house-103,general,,Keith Cameron Smith,Keith Cameron Smith,W,Write-in,O,1420,,,state_election_office
+2026-IL-state_house-104,general,mary-catherine-roberson,Mary Catherine Roberson,Mary Catherine Roberson,D,Democratic,D,19527,,1,state_election_office
+2026-IL-state_house-104,general,brandun-schweizer,Brandun Schweizer,Brandun Schweizer,R,Republican,R,17943,,,state_election_office
+2026-IL-state_house-105,general,tim-ruestman,Tim Ruestman,Tim Ruestman,R,Republican,R,33715,,1,state_election_office
+2026-IL-state_house-106,general,jason-bunting,Jason Bunting,Jason R. Bunting,R,Republican,R,31997,,1,state_election_office
+2026-IL-state_house-107,general,brad-halbrook,Brad Halbrook,Brad Halbrook,R,Republican,R,35844,,1,state_election_office
+2026-IL-state_house-108,general,wayne-rosenthal,Wayne Rosenthal,Wayne A. Rosenthal,R,Republican,R,35110,,1,state_election_office
+2026-IL-state_house-109,general,charlie-meier,Charlie Meier,Charlie Meier,R,Republican,R,37147,,1,state_election_office
+2026-IL-state_house-11,general,ann-williams,Ann Williams,Ann M. Williams,D,Democratic,D,40773,,1,state_election_office
+2026-IL-state_house-110,general,blaine-wilhour,Blaine Wilhour,Blaine Wilhour,R,Republican,R,34752,,1,state_election_office
+2026-IL-state_house-111,general,amy-elik,Amy Elik,Amy Elik,R,Republican,R,19582,,1,state_election_office
+2026-IL-state_house-111,general,rosetta-brown,Rosetta Brown,"Rosetta ""Rosie"" Brown",D,Democratic,D,15945,,,state_election_office
+2026-IL-state_house-112,general,katie-stuart,Katie Stuart,Katie Stuart,D,Democratic,D,25119,,1,state_election_office
+2026-IL-state_house-112,general,jimmy-ford,Jimmy Ford,Jimmy Ford,R,Republican,R,15084,,,state_election_office
+2026-IL-state_house-113,general,jay-hoffman,Jay Hoffman,Jay C. Hoffman,D,Democratic,D,30448,,1,state_election_office
+2026-IL-state_house-114,general,george-mcclellan,George McClellan,George McClellan Jr.,D,Democratic,D,18309,,1,state_election_office
+2026-IL-state_house-114,general,kevin-schmidt,Kevin Schmidt,Kevin Schmidt,R,Republican,R,17579,,,state_election_office
+2026-IL-state_house-115,general,david-friess,David Friess,David H. Friess,R,Republican,R,34204,,1,state_election_office
+2026-IL-state_house-116,general,dave-severin,Dave Severin,Dave Severin,R,Republican,R,33925,,1,state_election_office
+2026-IL-state_house-117,general,patrick-windhorst,Patrick Windhorst,Patrick Windhorst,R,Republican,R,32935,,1,state_election_office
+2026-IL-state_house-117,general,,Jeff W Mendenhall,Jeff W Mendenhall,W,Write-in,O,0,,,state_election_office
+2026-IL-state_house-118,general,scott-doody,Scott Doody,Scott Doody,R,Republican,R,19206,,1,state_election_office
+2026-IL-state_house-118,general,chip-markel,Chip Markel,"Homer ""Chip"" Markel",D,Democratic,D,17515,,,state_election_office
+2026-IL-state_house-12,general,paul-kendrick,Paul Kendrick,Paul Kendrick,D,Democratic,D,34372,,1,state_election_office
+2026-IL-state_house-12,general,justin-kumar,Justin Kumar,Justin J. Kumar,R,Republican,R,5726,,,state_election_office
+2026-IL-state_house-12,general,,Frank Rowder,Frank Rowder,W,Write-in,O,1,,,state_election_office
+2026-IL-state_house-13,general,demi-palecek,Demi Palecek,"Demerike ""Demi"" Palecek",D,Democratic,D,42086,,1,state_election_office
+2026-IL-state_house-13,general,terry-le,Terry Le,Terry Nguyen Le,R,Republican,R,3782,,,state_election_office
+2026-IL-state_house-14,general,kelly-cassidy,Kelly Cassidy,Kelly M. Cassidy,D,Democratic,D,34783,,1,state_election_office
+2026-IL-state_house-15,general,michael-kelly-il,Michael Kelly,Michael J. Kelly,D,Democratic,D,26349,,1,state_election_office
+2026-IL-state_house-16,general,kevin-olickal,Kevin Olickal,Kevin John Olickal,D,Democratic,D,22254,,1,state_election_office
+2026-IL-state_house-17,general,jen-gong-gershowitz,Jen Gong-Gershowitz,Jennifer Gong-Gershowitz,D,Democratic,D,31466,,1,state_election_office
+2026-IL-state_house-17,general,jim-geldermann,Jim Geldermann,"James ""Jim"" Geldermann",R,Republican,R,9641,,,state_election_office
+2026-IL-state_house-18,general,robyn-gabel,Robyn Gabel,Robyn Gabel,D,Democratic,D,35668,,1,state_election_office
+2026-IL-state_house-18,general,pete-donaghue,Pete Donaghue,Pete Donaghue,R,Republican,R,5908,,,state_election_office
+2026-IL-state_house-19,general,lindsey-lapointe,Lindsey LaPointe,Lindsey LaPointe,D,Democratic,D,26882,,1,state_election_office
+2026-IL-state_house-19,general,jz-zimmers,JZ Zimmers,"John ""JZ"" Zimmers",R,Republican,R,7560,,,state_election_office
+2026-IL-state_house-2,general,lisa-hernandez,Lisa Hernandez,"Elizabeth ""Lisa"" Hernandez",D,Democratic,D,21409,,1,state_election_office
+2026-IL-state_house-2,general,laura-hruska,Laura Hruska,Laura Hruska,R,Republican,R,4664,,,state_election_office
+2026-IL-state_house-20,general,brad-stephens,Brad Stephens,Brad Stephens,R,Republican,R,21237,,1,state_election_office
+2026-IL-state_house-21,general,abdelnasser-rashid,Abdelnasser Rashid,Abdelnasser Rashid,D,Democratic,D,20508,,1,state_election_office
+2026-IL-state_house-21,general,eric-su,Eric Su,Eric Su,R,Republican,R,6514,,,state_election_office
+2026-IL-state_house-22,general,angie-guerrero-cuellar,Angie Guerrero-Cuellar,Angie Guerrero-Cuellar,D,Democratic,D,22052,,1,state_election_office
+2026-IL-state_house-23,general,edgar-gonzalez,Edgar González,Edgar Gonzalez Jr.,D,Democratic,D,12819,,1,state_election_office
+2026-IL-state_house-24,general,theresa-mah,Theresa Mah,Theresa Mah,D,Democratic,D,18495,,1,state_election_office
+2026-IL-state_house-25,general,curtis-tarver,Curtis Tarver,Curtis J. Tarver II,D,Democratic,D,27048,,1,state_election_office
+2026-IL-state_house-25,general,antoinette-simmons,Antoinette Simmons,Antoinette Jewel Simmons,R,Republican,R,1855,,,state_election_office
+2026-IL-state_house-25,general,,Dorothy Crawley,Dorothy Crawley,W,Write-in,O,31,,,state_election_office
+2026-IL-state_house-26,general,kam-buckner,Kam Buckner,Kam Buckner,D,Democratic,D,26762,,1,state_election_office
+2026-IL-state_house-27,general,justin-slaughter,Justin Slaughter,Justin Q. Slaughter,D,Democratic,D,29911,,1,state_election_office
+2026-IL-state_house-28,general,bob-rita,Bob Rita,"Robert ""Bob"" Rita",D,Democratic,D,24847,,1,state_election_office
+2026-IL-state_house-29,general,thaddeus-jones,Thaddeus Jones,Thaddeus Jones,D,Democratic,D,28798,,1,state_election_office
+2026-IL-state_house-29,general,,Monet S. Wilson,Monet S. Wilson,W,Write-in,O,146,,,state_election_office
+2026-IL-state_house-3,general,eva-dina-delgado,Eva-Dina Delgado,Eva-Dina Delgado,D,Democratic,D,25097,,1,state_election_office
+2026-IL-state_house-30,general,will-davis-il,Will Davis,"William ""Will"" Davis",D,Democratic,D,28284,,1,state_election_office
+2026-IL-state_house-31,general,mike-crawford,Mike Crawford,"Michael ""Mike"" Crawford",D,Democratic,D,24158,,1,state_election_office
+2026-IL-state_house-32,general,lisa-davis,Lisa Davis,Lisa J. Davis,D,Democratic,D,20077,,1,state_election_office
+2026-IL-state_house-33,general,marcus-evans-il,Marcus Evans,Marcus C. Evans Jr.,D,Democratic,D,28808,,1,state_election_office
+2026-IL-state_house-34,general,cleopatra-cowley,Cleopatra Cowley,"Cleopatra ""Cleo"" Cowley",D,Democratic,D,29691,,1,state_election_office
+2026-IL-state_house-35,general,mary-gill,Mary Gill,Mary Gill,D,Democratic,D,27525,,1,state_election_office
+2026-IL-state_house-35,general,david-dewar,David Dewar,David A. Dewar,R,Republican,R,12735,,,state_election_office
+2026-IL-state_house-36,general,rick-ryan,Rick Ryan,Rick Ryan,D,Democratic,D,23290,,1,state_election_office
+2026-IL-state_house-36,general,david-sheppard,David Sheppard,David Sheppard,R,Republican,R,10824,,,state_election_office
+2026-IL-state_house-37,general,patrick-sheehan-il,Patrick Sheehan,Patrick Sheehan,R,Republican,R,30032,,1,state_election_office
+2026-IL-state_house-38,general,debbie-meyers-martin,Debbie Meyers-Martin,Debbie Meyers-Martin,D,Democratic,D,34383,,1,state_election_office
+2026-IL-state_house-39,general,will-guzzardi,Will Guzzardi,Will Guzzardi,D,Democratic,D,27555,,1,state_election_office
+2026-IL-state_house-39,general,cesar-guillen,Cesar Guillen,Cesar A. Guillen,R,Republican,R,2980,,,state_election_office
+2026-IL-state_house-4,general,lilian-jimenez,Lilian Jiménez,Lilian Jimenez,D,Democratic,D,23493,,1,state_election_office
+2026-IL-state_house-40,general,miguel-alvelo-rivera,Miguel Alvelo-Rivera,Miguel Alvelo-Rivera,D,Democratic,D,28865,,1,state_election_office
+2026-IL-state_house-41,general,janet-yang-rohr,Janet Yang Rohr,Janet Yang Rohr,D,Democratic,D,28370,,1,state_election_office
+2026-IL-state_house-41,general,ajay-gupta,Ajay Gupta,Ajay Gupta,R,Republican,R,13534,,,state_election_office
+2026-IL-state_house-42,general,margaret-delarosa,Margaret DeLaRosa,Margaret A. DeLarosa,D,Democratic,D,29055,,1,state_election_office
+2026-IL-state_house-42,general,stephanie-trussell,Stephanie Trussell,Stephanie W. Trussell,R,Republican,R,14735,,,state_election_office
+2026-IL-state_house-43,general,anna-moeller,Anna Moeller,Anna Moeller,D,Democratic,D,18218,,1,state_election_office
+2026-IL-state_house-44,general,fred-crespo,Fred Crespo,Fred Crespo,D,Democratic,D,18433,,1,state_election_office
+2026-IL-state_house-44,general,ralph-black,Ralph Black,Ralph Black,R,Republican,R,6612,,,state_election_office
+2026-IL-state_house-45,general,marti-deuter,Marti Deuter,"Martha ""Marti"" Deuter",D,Democratic,D,26227,,1,state_election_office
+2026-IL-state_house-45,general,gina-parrilli,Gina Parrilli,Gina Parrilli,R,Republican,R,15857,,,state_election_office
+2026-IL-state_house-46,general,diane-blair-sherlock,Diane Blair-Sherlock,Diane Blair-Sherlock,D,Democratic,D,21393,,1,state_election_office
+2026-IL-state_house-46,general,pedro-mendoza,Pedro Mendoza,Pedro Jovany Mendoza,R,Republican,R,9745,,,state_election_office
+2026-IL-state_house-47,general,erica-bray-parker,Erica Bray-Parker,Erica Bray-Parker,D,Democratic,D,27088,,1,state_election_office
+2026-IL-state_house-47,general,robert-vrankovich,Robert Vrankovich,Robert A. Vrankovich,R,Republican,R,18507,,,state_election_office
+2026-IL-state_house-48,general,amanda-zahorak,Amanda Zahorak,Amanda Zahorak,D,Democratic,D,20479,,1,state_election_office
+2026-IL-state_house-48,general,jennifer-sanalitro,Jennifer Sanalitro,Jennifer Sanalitro,R,Republican,R,16595,,,state_election_office
+2026-IL-state_house-49,general,maura-hirschauer,Maura Hirschauer,Maura Hirschauer,D,Democratic,D,21840,,1,state_election_office
+2026-IL-state_house-49,general,john-paul-augustynowicz,John Paul Augustynowicz,John Paul Augustynowicz,R,Republican,R,11215,,,state_election_office
+2026-IL-state_house-5,general,kimberly-du-buclet,Kimberly du Buclet,Kimberly Neely DuBuclet,D,Democratic,D,27658,,1,state_election_office
+2026-IL-state_house-50,general,barbara-hernandez,Barbara Hernandez,Barbara Hernandez,D,Democratic,D,21786,,1,state_election_office
+2026-IL-state_house-51,general,jenny-levin,Jenny Levin,Jenny Levin,D,Democratic,D,26669,,1,state_election_office
+2026-IL-state_house-51,general,lori-smith,Lori Smith,Lori Smith,R,Republican,R,17147,,,state_election_office
+2026-IL-state_house-52,general,maria-peterson,Maria Peterson,Maria Peterson,D,Democratic,D,26113,,1,state_election_office
+2026-IL-state_house-52,general,marty-mclaughlin,Marty McLaughlin,Martin McLaughlin,R,Republican,R,19935,,,state_election_office
+2026-IL-state_house-53,general,nicolle-grasse,Nicolle Grasse,Nicolle Grasse,D,Democratic,D,22228,,1,state_election_office
+2026-IL-state_house-53,general,elizabeth-bauer,Elizabeth Bauer,Elizabeth Bauer,R,Republican,R,11198,,,state_election_office
+2026-IL-state_house-54,general,mary-beth-canty,Mary Beth Canty,Mary Beth Canty,D,Democratic,D,24800,,1,state_election_office
+2026-IL-state_house-54,general,joseph-tracy,Joseph Tracy,Joseph M. Tracy,R,Republican,R,11848,,,state_election_office
+2026-IL-state_house-55,general,justin-cochran,Justin Cochran,Justin Cochran,D,Democratic,D,19675,,1,state_election_office
+2026-IL-state_house-55,general,joseph-johnson,Joseph Johnson,Joseph Johnson,R,Republican,R,10441,,,state_election_office
+2026-IL-state_house-56,general,michelle-mussman,Michelle Mussman,Michelle Mussman,D,Democratic,D,19477,,1,state_election_office
+2026-IL-state_house-56,general,rhys-read,Rhys Read,Rhys Read,R,Republican,R,8917,,,state_election_office
+2026-IL-state_house-57,general,tracy-katz-muhl,Tracy Katz Muhl,Tracy Katz Muhl,D,Democratic,D,24200,,1,state_election_office
+2026-IL-state_house-57,general,daniel-behr,Daniel Behr,Daniel T. Behr,R,Republican,R,11415,,,state_election_office
+2026-IL-state_house-58,general,bob-morgan,Bob Morgan,Bob Morgan,D,Democratic,D,33743,,1,state_election_office
+2026-IL-state_house-59,general,dan-didech,Dan Didech,Daniel Didech,D,Democratic,D,25818,,1,state_election_office
+2026-IL-state_house-6,general,sonya-harper,Sonya Harper,Sonya Marie Harper,D,Democratic,D,19346,,1,state_election_office
+2026-IL-state_house-60,general,rita-mayfield,Rita Mayfield,Rita Mayfield,D,Democratic,D,18678,,1,state_election_office
+2026-IL-state_house-61,general,joyce-mason,Joyce Mason,Joyce Mason,D,Democratic,D,23355,,1,state_election_office
+2026-IL-state_house-61,general,tina-durrant,Tina Durrant,Tina Marie Durrant,R,Republican,R,11018,,,state_election_office
+2026-IL-state_house-62,general,laura-faver-dias,Laura Faver Dias,Laura Faver Dias,D,Democratic,D,26361,,1,state_election_office
+2026-IL-state_house-63,general,steve-reick,Steve Reick,Steven Reick,R,Republican,R,26303,,1,state_election_office
+2026-IL-state_house-64,general,tom-weber,Tom Weber,Tom Weber,R,Republican,R,20817,,1,state_election_office
+2026-IL-state_house-64,general,aj-johnson,AJ Johnson,AJ Johnson,D,Democratic,D,19568,,,state_election_office
+2026-IL-state_house-65,general,ricky-rivard,Ricky Rivard,Ricky Rivard,D,Democratic,D,24430,,1,state_election_office
+2026-IL-state_house-65,general,dan-ugaste,Dan Ugaste,Dan Ugaste,R,Republican,R,21432,,,state_election_office
+2026-IL-state_house-66,general,suzanne-ness,Suzanne Ness,Suzanne Ness,D,Democratic,D,24157,,1,state_election_office
+2026-IL-state_house-66,general,laurie-parman,Laurie Parman,Laurie Parman,R,Republican,R,14073,,,state_election_office
+2026-IL-state_house-67,general,maurice-west,Maurice West,Maurice A. West II,D,Democratic,D,21049,,1,state_election_office
+2026-IL-state_house-68,general,dave-vella,Dave Vella,Dave Vella,D,Democratic,D,20752,,1,state_election_office
+2026-IL-state_house-68,general,kathy-easton,Kathy Easton,Kathy Easton,R,Republican,R,12334,,,state_election_office
+2026-IL-state_house-69,general,joe-sosnowski,Joe Sosnowski,Joe C. Sosnowski,R,Republican,R,21416,,1,state_election_office
+2026-IL-state_house-69,general,peter-janko,Peter Janko,Peter Janko,D,Democratic,D,19523,,,state_election_office
+2026-IL-state_house-7,general,chris-welch,Chris Welch,"Emanuel ""Chris"" Welch",D,Democratic,D,31929,,1,state_election_office
+2026-IL-state_house-70,general,jeff-keicher,Jeff Keicher,Jeff Keicher,R,Republican,R,23274,,1,state_election_office
+2026-IL-state_house-70,general,veronica-garcia-martinez,Veronica Garcia-Martinez,Veronica Garcia-Martinez,D,Democratic,D,22646,,,state_election_office
+2026-IL-state_house-71,general,dan-swanson,Dan Swanson,Dan Swanson,R,Republican,R,20587,,1,state_election_office
+2026-IL-state_house-71,general,kermit-thomas,Kermit Thomas,Kermit Thomas,D,Democratic,D,16118,,,state_election_office
+2026-IL-state_house-72,general,gregg-johnson,Gregg Johnson,Gregg Johnson,D,Democratic,D,26819,,1,state_election_office
+2026-IL-state_house-73,general,ryan-spain,Ryan Spain,Ryan Spain,R,Republican,R,27540,,1,state_election_office
+2026-IL-state_house-73,general,nicole-dopler,Nicole Dopler,Nicole Dopler,D,Democratic,D,16432,,,state_election_office
+2026-IL-state_house-74,general,bradley-fritts,Bradley Fritts,Bradley J. Fritts,R,Republican,R,21531,,1,state_election_office
+2026-IL-state_house-74,general,nolan-kemp,Nolan Kemp,Nolan Kemp,D,Democratic,D,15798,,,state_election_office
+2026-IL-state_house-74,general,,Roy Jones,Roy Jones,W,Write-in,O,10,,,state_election_office
+2026-IL-state_house-75,general,jed-davis,Jed Davis,Jed Davis,R,Republican,R,22296,,1,state_election_office
+2026-IL-state_house-75,general,caroline-mccree,Caroline McCree,Caroline McCree,D,Democratic,D,18902,,,state_election_office
+2026-IL-state_house-76,general,amy-murri-briel,Amy Murri Briel,"Amy ""Murri"" Briel",D,Democratic,D,20996,,1,state_election_office
+2026-IL-state_house-76,general,liz-bishop,Liz Bishop,Liz Bishop,R,Republican,R,15620,,,state_election_office
+2026-IL-state_house-77,general,norma-hernandez,Norma Hernandez,Norma Hernandez,D,Democratic,D,16233,,1,state_election_office
+2026-IL-state_house-77,general,anthony-airdo,Anthony Airdo,Anthony Airdo,R,Republican,R,6347,,,state_election_office
+2026-IL-state_house-78,general,camille-lilly,Camille Lilly,Camille Lilly,D,Democratic,D,37315,,1,state_election_office
+2026-IL-state_house-78,general,julian-jahleel-jemison,Julian-Jahleel Jemison,Julian-Jahleel Randolph Jemison,R,Republican,R,4782,,,state_election_office
+2026-IL-state_house-79,general,jackie-haas,Jackie Haas,Jackie Haas,R,Republican,R,24591,,1,state_election_office
+2026-IL-state_house-8,general,shantel-franklin,Shantel Franklin,Shantel Franklin,D,Democratic,D,26152,,1,state_election_office
+2026-IL-state_house-80,general,anthony-deluca-il,Anthony DeLuca,Anthony DeLuca,D,Democratic,D,22025,,1,state_election_office
+2026-IL-state_house-80,general,adam-beaty,Adam Beaty,Adam M. Beaty,R,Republican,R,12348,,,state_election_office
+2026-IL-state_house-81,general,anne-stava,Anne Stava,Anne Stava,D,Democratic,D,29709,,1,state_election_office
+2026-IL-state_house-81,general,laura-hois,Laura Hois,Laura Hois,R,Republican,R,15471,,,state_election_office
+2026-IL-state_house-82,general,nicole-la-ha,Nicole La Ha,Nicole La Ha,R,Republican,R,27518,,1,state_election_office
+2026-IL-state_house-83,general,matt-hanson,Matt Hanson,Matt Hanson,D,Democratic,D,27366,,1,state_election_office
+2026-IL-state_house-83,general,jesse-rodriguez,Jesse Rodriguez,Jesse Rodriguez,R,Republican,R,13805,,,state_election_office
+2026-IL-state_house-84,general,saba-haider,Saba Haider,Saba Haider,D,Democratic,D,22617,,1,state_election_office
+2026-IL-state_house-84,general,brian-scopa,Brian Scopa,Brian Scopa,R,Republican,R,9046,,,state_election_office
+2026-IL-state_house-85,general,dee-avelar,Dee Avelar,"Dagmara ""Dee"" Avelar",D,Democratic,D,22331,,1,state_election_office
+2026-IL-state_house-85,general,chris-metcalfe,Chris Metcalfe,Chris Metcalfe,R,Republican,R,10250,,,state_election_office
+2026-IL-state_house-86,general,larry-walsh,Larry Walsh,"Lawrence ""Larry"" M. Walsh Jr.",D,Democratic,D,24477,,1,state_election_office
+2026-IL-state_house-87,general,bill-hauter,Bill Hauter,William E Hauter,R,Republican,R,34795,,1,state_election_office
+2026-IL-state_house-88,general,regan-deering,Regan Deering,Regan Deering,R,Republican,R,33439,,1,state_election_office
+2026-IL-state_house-89,general,tony-mccombie,Tony McCombie,Tony M. McCombie,R,Republican,R,36087,,1,state_election_office
+2026-IL-state_house-9,general,yolonda-morris,Yolonda Morris,Yolonda Morris,D,Democratic,D,23348,,1,state_election_office
+2026-IL-state_house-90,general,john-cabello,John Cabello,John M. Cabello,R,Republican,R,29385,,1,state_election_office
+2026-IL-state_house-91,general,sharon-chung,Sharon Chung,Sharon Chung,D,Democratic,D,29561,,1,state_election_office
+2026-IL-state_house-92,general,jehan-gordon-booth,Jehan Gordon-Booth,Jehan Gordon-Booth,D,Democratic,D,24094,,1,state_election_office
+2026-IL-state_house-93,general,travis-weaver,Travis Weaver,Travis Weaver,R,Republican,R,29766,,1,state_election_office
+2026-IL-state_house-94,general,joshua-higgins,Joshua Higgins,Joshua S. Higgins,R,Republican,R,33347,,1,state_election_office
+2026-IL-state_house-95,general,mike-coffey,Mike Coffey,Mike Coffey,R,Republican,R,33825,,1,state_election_office
+2026-IL-state_house-96,general,sue-scherer,Sue Scherer,Sue Scherer,D,Democratic,D,23756,,1,state_election_office
+2026-IL-state_house-97,general,jessica-dixon-heitman,Jessica Dixon Heitman,Jessica Dixon Heitman,D,Democratic,D,23924,,1,state_election_office
+2026-IL-state_house-97,general,gabby-shanahan,Gabby Shanahan,Gabby Shanahan,R,Republican,R,15003,,,state_election_office
+2026-IL-state_house-98,general,natalie-manley,Natalie Manley,Natalie A. Manley,D,Democratic,D,23977,,1,state_election_office
+2026-IL-state_house-98,general,nona-parker,Nona Parker,Nona Parker,R,Republican,R,10389,,,state_election_office
+2026-IL-state_house-99,general,kyle-moore,Kyle Moore,Kyle A. Moore,R,Republican,R,31356,,1,state_election_office
+2026-IL-state_senate-11,general,mike-porfirio,Mike Porfirio,Mike Porfirio,D,Democratic,D,44610,,1,state_election_office
+2026-IL-state_senate-12,general,celina-villanueva,Celina Villanueva,Celina Villanueva,D,Democratic,D,31690,,1,state_election_office
+2026-IL-state_senate-12,general,,Jordan Villas,Jordan Villas,W,Write-in,O,70,,,state_election_office
+2026-IL-state_senate-14,general,emil-jones,Emil Jones,Emil Jones III,D,Democratic,D,50270,,1,state_election_office
+2026-IL-state_senate-14,general,brian-skala,Brian Skala,Brian Skala,R,Republican,R,15145,,,state_election_office
+2026-IL-state_senate-14,general,,Paris Walker Thomas,Paris Walker Thomas,W,Write-in,O,36,,,state_election_office
+2026-IL-state_senate-15,general,napoleon-harris,Napoleon Harris,Napoleon B. Harris III,D,Democratic,D,57632,,1,state_election_office
+2026-IL-state_senate-17,general,elgie-sims,Elgie Sims,Elgie R. Sims Jr.,D,Democratic,D,56465,,1,state_election_office
+2026-IL-state_senate-17,general,frederick-walls,Frederick Walls,Frederick L. Walls,R,Republican,R,9169,,,state_election_office
+2026-IL-state_senate-18,general,frances-ann-hurley,Frances Ann Hurley,Frances Ann Hurley,D,Democratic,D,50595,,1,state_election_office
+2026-IL-state_senate-18,general,christine-mcgovern,Christine McGovern,Christine McGovern,R,Republican,R,24216,,,state_election_office
+2026-IL-state_senate-2,general,omar-aquino,Omar Aquino,Omar Aquino,D,Democratic,D,48399,,1,state_election_office
+2026-IL-state_senate-20,general,graciela-guzman,Graciela Guzmán,Graciela Guzman,D,Democratic,D,57132,,1,state_election_office
+2026-IL-state_senate-21,general,laura-ellman,Laura Ellman,Laura Ellman,D,Democratic,D,57300,,1,state_election_office
+2026-IL-state_senate-21,general,julie-berkowicz,Julie Berkowicz,Julie Berkowicz,R,Republican,R,28523,,,state_election_office
+2026-IL-state_senate-23,general,suzy-glowiak-hilton,Suzy Glowiak Hilton,"Suzanne ""Suzy"" Glowiak Hilton",D,Democratic,D,47146,,1,state_election_office
+2026-IL-state_senate-23,general,linda-polacek,Linda Polacek,Linda Z. Polacek,R,Republican,R,26027,,,state_election_office
+2026-IL-state_senate-24,general,ben-mcadams-il,Ben McAdams,"Benjamin ""Ben"" McAdams",D,Democratic,D,45544,,1,state_election_office
+2026-IL-state_senate-24,general,seth-lewis,Seth Lewis,Seth Lewis,R,Republican,R,37403,,,state_election_office
+2026-IL-state_senate-26,general,nabeela-syed,Nabeela Syed,Nabeela Syed,D,Democratic,D,52253,,1,state_election_office
+2026-IL-state_senate-26,general,darby-hills,Darby Hills,Darby Hills,R,Republican,R,37852,,,state_election_office
+2026-IL-state_senate-27,general,carina-santa-maria,Carina Santa Maria,Carina Santa Maria,D,Democratic,D,46911,,1,state_election_office
+2026-IL-state_senate-27,general,david-mathis,David Mathis,David Mathis,R,Republican,R,23161,,,state_election_office
+2026-IL-state_senate-29,general,julie-morrison,Julie Morrison,Julie A. Morrison,D,Democratic,D,55558,,1,state_election_office
+2026-IL-state_senate-29,general,kate-mcgrath,Kate McGrath,Kate McGrath,R,Republican,R,21798,,,state_election_office
+2026-IL-state_senate-3,general,mattie-hunter,Mattie Hunter,Mattie Hunter,D,Democratic,D,46894,,1,state_election_office
+2026-IL-state_senate-30,general,adriane-johnson,Adriane Johnson,Adriane L. Johnson,D,Democratic,D,44322,,1,state_election_office
+2026-IL-state_senate-32,general,karen-battaglia,Karen Battaglia,Karen Battaglia,D,Democratic,D,43139,,1,state_election_office
+2026-IL-state_senate-32,general,craig-wilcox,Craig Wilcox,Craig Wilcox,R,Republican,R,38057,,,state_election_office
+2026-IL-state_senate-33,general,michele-clark,Michele Clark,Michele Clark,D,Democratic,D,48931,,1,state_election_office
+2026-IL-state_senate-33,general,danielle-penman,Danielle Penman,Danielle Penman,R,Republican,R,35093,,,state_election_office
+2026-IL-state_senate-35,general,dave-syverson,Dave Syverson,Dave Syverson,R,Republican,R,44038,,1,state_election_office
+2026-IL-state_senate-35,general,sarah-mertens,Sarah Mertens,Sarah B. Mertens,D,Democratic,D,42841,,,state_election_office
+2026-IL-state_senate-36,general,mike-halpin,Mike Halpin,Michael W. Halpin,D,Democratic,D,42468,,1,state_election_office
+2026-IL-state_senate-36,general,brad-beekman,Brad Beekman,Brad Beekman,R,Republican,R,27997,,,state_election_office
+2026-IL-state_senate-38,general,sue-rezin,Sue Rezin,Sue Rezin,R,Republican,R,40554,,1,state_election_office
+2026-IL-state_senate-38,general,ernie-marcelain,Ernie Marcelain,Ernie R. Marcelain,D,Democratic,D,37595,,,state_election_office
+2026-IL-state_senate-39,general,don-harmon,Don Harmon,Don Harmon,D,Democratic,D,56062,,1,state_election_office
+2026-IL-state_senate-41,general,john-curran,John Curran,John Curran,R,Republican,R,53606,,1,state_election_office
+2026-IL-state_senate-42,general,jared-ploger,Jared Ploger,Jared Ploger,D,Democratic,D,50245,,1,state_election_office
+2026-IL-state_senate-42,general,edgardo-perez,Edgardo Perez,"Edgardo ""Eddie"" Perez",R,Republican,R,22638,,,state_election_office
+2026-IL-state_senate-44,general,sally-turner,Sally Turner,Sally J. Turner,R,Republican,R,69058,,1,state_election_office
+2026-IL-state_senate-45,general,andrew-chesney,Andrew Chesney,Andrew S. Chesney,R,Republican,R,50407,,1,state_election_office
+2026-IL-state_senate-45,general,joe-berning,Joe Berning,"Joseph H. ""Joe"" Berning",D,Democratic,D,33688,,,state_election_office
+2026-IL-state_senate-47,general,neil-anderson-il,Neil Anderson,Neil Anderson,R,Republican,R,63105,,1,state_election_office
+2026-IL-state_senate-48,general,doris-turner,Doris Turner,Doris Turner,D,Democratic,D,45076,,1,state_election_office
+2026-IL-state_senate-48,general,frank-lesko,Frank Lesko,Frank Lesko,R,Republican,R,31440,,,state_election_office
+2026-IL-state_senate-5,general,lakesia-collins,Lakesia Collins,Lakesia Collins,D,Democratic,D,51061,,1,state_election_office
+2026-IL-state_senate-50,general,jil-tracy,Jil Tracy,Jil Tracy,R,Republican,R,69357,,1,state_election_office
+2026-IL-state_senate-51,general,chapin-rose,Chapin Rose,Chapin Rose,R,Republican,R,68477,,1,state_election_office
+2026-IL-state_senate-53,general,chris-balkema,Chris Balkema,Chris Balkema,R,Republican,R,65446,,1,state_election_office
+2026-IL-state_senate-54,general,steve-mcclure,Steve McClure,Steve McClure,R,Republican,R,71465,,1,state_election_office
+2026-IL-state_senate-56,general,marsia-geldert-murphey,Marsia Geldert-Murphey,Marsia Geldert-Murphey,D,Democratic,D,40265,,1,state_election_office
+2026-IL-state_senate-56,general,erica-harriss,Erica Harriss,Erica Harriss,R,Republican,R,35703,,,state_election_office
+2026-IL-state_senate-57,general,christopher-belt,Christopher Belt,Christopher Belt,D,Democratic,D,44915,,1,state_election_office
+2026-IL-state_senate-57,general,daniel-rhyne,Daniel Rhyne,Daniel Rhyne,R,Republican,R,29834,,,state_election_office
+2026-IL-state_senate-59,general,paul-jacobs,Paul Jacobs,Paul Jacobs,R,Republican,R,48845,,1,state_election_office
+2026-IL-state_senate-59,general,tamiko-mueller,Tamiko Mueller,"Tamiko ""T.C."" Mueller",D,Democratic,D,26139,,,state_election_office
+2026-IL-state_senate-6,general,sara-feigenholtz,Sara Feigenholtz,Sara Feigenholtz,D,Democratic,D,76167,,1,state_election_office
+2026-IL-state_senate-8,general,ram-villivalam,Ram Villivalam,Ram Villivalam,D,Democratic,D,45408,,1,state_election_office
+2026-IL-state_senate-8,general,vince-romano,Vince Romano,Vince Romano,R,Republican,R,15397,,,state_election_office
+2026-IL-state_senate-8,general,,Aris F. Yanibas,Aris F. Yanibas,W,Write-in,O,6,,,state_election_office
+2026-IL-state_senate-9,general,patrick-hanley,Patrick Hanley,Patrick Hanley,D,Democratic,D,67609,,1,state_election_office
+2026-IL-state_senate-9,general,tom-lally,Tom Lally,Tom Lally,R,Republican,R,15510,,,state_election_office
 2026-IL-treasurer,general,mike-frerichs,Mike Frerichs,Mike Frerichs,D,,D,2619302,,1,ap
 2026-IL-treasurer,general,max-solomon,Max Solomon,Max Solomon,R,,R,1546975,,,ap
 2026-IN-auditor,general,jessica-bailey,Jessica Bailey,Jessica Bailey,D,,D,959833,,1,civicapi
@@ -4563,245 +4572,187 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2026-KY-senate,general,charles-booker,Charles Booker,Charles Booker,D,Democratic,D,612357,,,ap_certified
 2026-KY-senate,general,christopher-campbell,Christopher Campbell,Christopher Campbell,O,Kentucky Party,O,29892,,,ap_certified
 2026-KY-senate,general,,Write-in,Write-in,W,Nonpartisan,O,261,,,ap_certified
-2026-KY-state_house-1,general,steven-rudy,Steven Rudy,Steven Jack Rudy,R,Republican,R,,,1,civicapi
-2026-KY-state_house-1,general,,Write-in,Write-in,W,Nonpartisan,O,,,,civicapi
-2026-KY-state_house-10,general,josh-calloway,Josh Calloway,Josh Calloway,R,,R,9402,,1,ap_certified
-2026-KY-state_house-10,general,john-whipple,John Whipple,John Whipple,D,,D,6252,,,ap_certified
-2026-KY-state_house-100,general,scott-sharp,Scott Sharp,Scott Sharp,R,Republican,R,,,1,civicapi
-2026-KY-state_house-100,general,,Write-in,Write-in,W,Nonpartisan,O,,,,civicapi
-2026-KY-state_house-11,general,j-t-payne,J.T. Payne,J. T. Payne,R,,R,8449,,1,ap_certified
-2026-KY-state_house-11,general,janelle-rowena-glass,Janelle Rowena Glass,Janelle Glass,D,,D,5018,,,ap_certified
-2026-KY-state_house-12,general,jim-gooch,Jim Gooch,Jim Gooch Jr.,R,Republican,R,,,1,civicapi
-2026-KY-state_house-12,general,,Write-in,Write-in,W,Nonpartisan,O,,,,civicapi
-2026-KY-state_house-13,general,d-j-johnson-ky,D.J. Johnson,D. J. Johnson,R,,R,7083,,1,ap_certified
-2026-KY-state_house-13,general,rhondalyn-randolph,Rhondalyn Randolph,Rhondalyn Randolph,D,,D,5728,,,ap_certified
-2026-KY-state_house-14,general,wesley-pate,Wesley Pate,Wes Pate,R,,R,10236,,1,ap_certified
-2026-KY-state_house-14,general,donna-haynes,Donna Haynes,Donna Haynes,D,,D,3806,,,ap_certified
-2026-KY-state_house-15,general,rebecca-raymer,Rebecca Raymer,Rebecca Raymer,R,,R,9514,,1,ap_certified
-2026-KY-state_house-15,general,chris-waddell,Chris Waddell,Chris Waddell,D,,D,3433,,,ap_certified
-2026-KY-state_house-16,general,jason-petrie,Jason Petrie,Jason Petrie,R,Republican,R,,,1,civicapi
-2026-KY-state_house-16,general,,Write-in,Write-in,W,Nonpartisan,O,,,,civicapi
-2026-KY-state_house-17,general,robert-duvall-ky,Robert Duvall,Robert B. Duvall,R,Republican,R,,,1,civicapi
-2026-KY-state_house-17,general,,Write-in,Write-in,W,Nonpartisan,O,,,,civicapi
-2026-KY-state_house-18,general,samara-heavrin,Samara Heavrin,Samara Heavrin,R,Republican,R,,,1,civicapi
-2026-KY-state_house-18,general,,Write-in,Write-in,W,Nonpartisan,O,,,,civicapi
-2026-KY-state_house-19,general,michael-meredith,Michael Meredith,Michael Lee Meredith,R,Republican,R,,,1,civicapi
-2026-KY-state_house-19,general,,Write-in,Write-in,W,Nonpartisan,O,,,,civicapi
-2026-KY-state_house-2,general,kim-holloway-ky,Kim Holloway,Kim Holloway,R,Republican,R,,,1,civicapi
-2026-KY-state_house-2,general,,Write-in,Write-in,W,Nonpartisan,O,,,,civicapi
-2026-KY-state_house-20,general,kevin-jackson,Kevin Jackson,Kevin Jackson,R,Republican,R,,,1,civicapi
-2026-KY-state_house-20,general,,Write-in,Write-in,W,Nonpartisan,O,,,,civicapi
-2026-KY-state_house-21,general,amy-neighbors,Amy Neighbors,Amy Neighbors,R,Republican,R,,,1,civicapi
-2026-KY-state_house-21,general,,Write-in,Write-in,W,Nonpartisan,O,,,,civicapi
-2026-KY-state_house-22,general,shawn-mcpherson,Shawn McPherson,Shawn McPherson,R,Republican,R,,,1,civicapi
-2026-KY-state_house-22,general,,Write-in,Write-in,W,Nonpartisan,O,,,,civicapi
-2026-KY-state_house-23,general,steve-riley,Steve Riley,Steve Riley,R,Republican,R,,,1,civicapi
-2026-KY-state_house-23,general,,Write-in,Write-in,W,Nonpartisan,O,,,,civicapi
-2026-KY-state_house-24,general,ryan-bivens,Ryan Bivens,Ryan Bivens,R,,R,10284,,1,ap_certified
-2026-KY-state_house-24,general,johnny-pennington,Johnny Pennington,Johnny Pennington,D,,D,3341,,,ap_certified
-2026-KY-state_house-25,general,steve-bratcher,Steve Bratcher,Steve Bratcher,R,,R,7259,,1,ap_certified
-2026-KY-state_house-25,general,cherlyn-smith,Cherlyn Smith,Cherlyn Smith,D,,D,5866,,,ap_certified
-2026-KY-state_house-26,general,peyton-griffee,Peyton Griffee,Peyton Griffee,R,Republican,R,,,1,civicapi
-2026-KY-state_house-26,general,,Write-in,Write-in,W,Nonpartisan,O,,,,civicapi
-2026-KY-state_house-27,general,joseph-redmon,Joseph Redmon,Joseph Redmon,R,,R,6898,,1,ap_certified
-2026-KY-state_house-27,general,susan-doman,Susan Doman,Susan Doman,D,,D,5338,,,ap_certified
-2026-KY-state_house-28,general,almaria-baker,Almaria Baker,Almaria Baker,D,,D,7090,,1,ap_certified
-2026-KY-state_house-28,general,jared-bauman,Jared Bauman,Jared Bauman,R,,R,6116,,,ap_certified
-2026-KY-state_house-29,general,cassie-blausey,Cassie Blausey,Cassie Blausey,D,,D,9596,,1,ap_certified
-2026-KY-state_house-29,general,chris-lewis,Chris Lewis,Chris Lewis,R,,R,8647,,,ap_certified
-2026-KY-state_house-3,general,randy-bridges,Randy Bridges,Randy Bridges,R,,R,8396,,1,ap_certified
-2026-KY-state_house-3,general,michael-mcvicker,Michael McVicker,Michael McVicker,D,,D,5299,,,ap_certified
-2026-KY-state_house-30,general,mitra-subedi,Mitra Subedi,Mitra Subedi,D,Democratic,D,,,1,civicapi
-2026-KY-state_house-30,general,,Write-in,Write-in,W,Nonpartisan,O,,,,civicapi
-2026-KY-state_house-31,general,tim-hall,Tim Hall,Tim Hall,D,,D,10375,,1,ap_certified
-2026-KY-state_house-31,general,susan-tyler-witten,Susan Tyler Witten,Susan Tyler Witten,R,,R,7825,,,ap_certified
-2026-KY-state_house-32,general,tina-bojanowski,Tina Bojanowski,Tina Bojanowski,D,Democratic,D,,,1,civicapi
-2026-KY-state_house-32,general,,Write-in,Write-in,W,Nonpartisan,O,,,,civicapi
-2026-KY-state_house-33,general,jennifer-hardin,Jennifer Hardin,Jennifer Hardin,D,,D,9857,,1,ap_certified
-2026-KY-state_house-33,general,jason-nemes,Jason Nemes,Jason Nemes,R,,R,9323,,,ap_certified
-2026-KY-state_house-34,general,sarah-stalker,Sarah Stalker,Sarah Stalker,D,,D,15782,,1,ap_certified
-2026-KY-state_house-34,general,victoria-ligon,Victoria Ligon,Victoria Ligon,R,,R,5678,,,ap_certified
-2026-KY-state_house-35,general,lisa-willner,Lisa Willner,Lisa Willner,D,,D,6359,,1,ap_certified
-2026-KY-state_house-35,general,bret-shultz,Bret Shultz,Bret Shultz,R,,R,3206,,,ap_certified
-2026-KY-state_house-36,general,john-hodgson,John Hodgson,John Hodgson,R,,R,10390,,1,ap_certified
-2026-KY-state_house-36,general,william-zorn,William Zorn,William Zorn,D,,D,10289,,,ap_certified
-2026-KY-state_house-37,general,emily-callaway,Emily Callaway,Emily Myers Callaway,R,Republican,R,,,1,civicapi
-2026-KY-state_house-37,general,,Write-in,Write-in,W,Nonpartisan,O,,,,civicapi
-2026-KY-state_house-38,general,rachel-roarx,Rachel Roarx,Rachel Roarx,D,,D,7474,,1,ap_certified
-2026-KY-state_house-38,general,carrie-sanders-mckeehan,Carrie Sanders McKeehan,Carrie Sanders McKeehan,R,,R,4690,,,ap_certified
-2026-KY-state_house-39,general,ryan-stanford,Ryan Stanford,Ryan Stanford,D,,D,7846,,1,ap_certified
-2026-KY-state_house-39,general,matt-lockett,Matt Lockett,Matt Lockett,R,,R,7630,,,ap_certified
-2026-KY-state_house-4,general,wade-williams,Wade Williams,D. Wade Williams,R,Republican,R,,,1,civicapi
-2026-KY-state_house-4,general,,Write-in,Write-in,W,Nonpartisan,O,,,,civicapi
-2026-KY-state_house-40,general,nima-kulkarni,Nima Kulkarni,Nima Kulkarni,D,Democratic,D,,,1,civicapi
-2026-KY-state_house-40,general,,Write-in,Write-in,W,Nonpartisan,O,,,,civicapi
-2026-KY-state_house-41,general,mary-lou-marzian,Mary Lou Marzian,Mary Lou Marzian,D,Democratic,D,,,1,civicapi
-2026-KY-state_house-41,general,,Write-in,Write-in,W,Nonpartisan,O,,,,civicapi
-2026-KY-state_house-42,general,joshua-watkins,Joshua Watkins,Joshua Watkins,D,Democratic,D,,,1,civicapi
-2026-KY-state_house-42,general,,Write-in,Write-in,W,Nonpartisan,O,,,,civicapi
-2026-KY-state_house-43,general,robert-levertis-bell,Robert LeVertis Bell,Robert Bell,D,,D,9472,,1,ap_certified
-2026-KY-state_house-43,general,,Lisa Harris (write-in),Lisa Harris (write-in),W,OTH,O,73,,,ap_certified
-2026-KY-state_house-44,general,kenya-wade,Kenya Wade,Kenya Wade,D,Democratic,D,,,1,civicapi
-2026-KY-state_house-44,general,,Write-in,Write-in,W,Nonpartisan,O,,,,civicapi
-2026-KY-state_house-45,general,adam-moore,Adam Moore,Adam Moore,D,,D,11185,,1,ap_certified
-2026-KY-state_house-45,general,killian-timoney,Killian Timoney,Killian Timoney,R,,R,9455,,,ap_certified
-2026-KY-state_house-46,general,al-gentry,Al Gentry,Al Gentry,D,,D,10156,,1,ap_certified
-2026-KY-state_house-46,general,brad-woolridge,Brad Woolridge,Brad Woolridge,R,,R,5336,,,ap_certified
-2026-KY-state_house-47,general,felicia-rabourn,Felicia Rabourn,Felicia Rabourn,R,Republican,R,,,1,civicapi
-2026-KY-state_house-47,general,,Write-in,Write-in,W,Nonpartisan,O,,,,civicapi
-2026-KY-state_house-48,general,suhas-kulkarni,Suhas Kulkarni,Suhas Kulkarni,D,,D,11446,,1,ap_certified
-2026-KY-state_house-48,general,ken-fleming,Ken Fleming,Ken Fleming,R,,R,10635,,,ap_certified
-2026-KY-state_house-49,general,thomas-huff,Thomas Huff,Thomas Huff,R,Republican,R,,,1,civicapi
-2026-KY-state_house-49,general,,Write-in,Write-in,W,Nonpartisan,O,,,,civicapi
-2026-KY-state_house-5,general,mary-beth-imes,Mary Beth Imes,Mary Beth Imes,R,Republican,R,,,1,civicapi
-2026-KY-state_house-5,general,,Write-in,Write-in,W,Nonpartisan,O,,,,civicapi
-2026-KY-state_house-50,general,candy-massaroni,Candy Massaroni,Candy Massaroni,R,,R,10513,,1,ap_certified
-2026-KY-state_house-50,general,j-d-netherton,J.D. Netherton,J. D. Netherton,D,,D,5466,,,ap_certified
-2026-KY-state_house-51,general,michael-pollock,Michael Pollock,"Michael ""Sarge"" Pollock",R,Republican,R,,,1,civicapi
-2026-KY-state_house-51,general,,Write-in,Write-in,W,Nonpartisan,O,,,,civicapi
-2026-KY-state_house-52,general,kevin-jones-ky,Kevin Jones,Kevin G. Jones,R,Republican,R,,,1,civicapi
-2026-KY-state_house-52,general,,Write-in,Write-in,W,Nonpartisan,O,,,,civicapi
-2026-KY-state_house-53,general,james-tipton,James Tipton,James Allen Tipton,R,Republican,R,,,1,civicapi
-2026-KY-state_house-53,general,,Write-in,Write-in,W,Nonpartisan,O,,,,civicapi
-2026-KY-state_house-54,general,daniel-elliott-ky,Daniel Elliott,Daniel B. Elliott,R,Republican,R,,,1,civicapi
-2026-KY-state_house-54,general,,Write-in,Write-in,W,Nonpartisan,O,,,,civicapi
-2026-KY-state_house-55,general,kim-king,Kim King,Kim King,R,,R,9397,,1,ap_certified
-2026-KY-state_house-55,general,katrina-sexton,Katrina Sexton,Katrina Sexton,D,,D,6673,,,ap_certified
-2026-KY-state_house-56,general,dan-fister,Dan Fister,Daniel Fister,R,,R,9816,,1,ap_certified
-2026-KY-state_house-56,general,david-graves,David Graves,David Graves,D,,D,9298,,,ap_certified
-2026-KY-state_house-57,general,erika-hancock,Erika Hancock,Erika Hancock,D,Democratic,D,,,1,civicapi
-2026-KY-state_house-57,general,,Write-in,Write-in,W,Nonpartisan,O,,,,civicapi
-2026-KY-state_house-58,general,jennifer-decker,Jennifer Decker,Jennifer Decker,R,,R,10451,,1,ap_certified
-2026-KY-state_house-58,general,andrew-monarch,Andrew Monarch,Andrew Monarch,D,,D,6501,,,ap_certified
-2026-KY-state_house-59,general,david-osborne,David Osborne,David Osborne,R,,R,10646,,1,ap_certified
-2026-KY-state_house-59,general,stephanie-white,Stephanie White,Stephanie White,D,,D,8114,,,ap_certified
-2026-KY-state_house-6,general,chris-freeland,Chris Freeland,Chris Freeland,R,Republican,R,,,1,civicapi
-2026-KY-state_house-6,general,,Write-in,Write-in,W,Nonpartisan,O,,,,civicapi
-2026-KY-state_house-60,general,marianne-proctor,Marianne Proctor,Marianne Proctor,R,,R,9884,,1,ap_certified
-2026-KY-state_house-60,general,tracey-reid,Tracey Reid,Tracey Reid,D,,D,6548,,,ap_certified
-2026-KY-state_house-61,general,savannah-maddox,Savannah Maddox,Savannah Maddox,R,Republican,R,,,1,civicapi
-2026-KY-state_house-61,general,,Write-in,Write-in,W,Nonpartisan,O,,,,civicapi
-2026-KY-state_house-62,general,tony-hampton,Tony Hampton,Tony Hampton,R,,R,9489,,1,ap_certified
-2026-KY-state_house-62,general,randy-jackson-simpkins,Randy Jackson Simpkins,Randy Simpkins,D,,D,6657,,,ap_certified
-2026-KY-state_house-63,general,cole-cuzick,Cole Cuzick,Cole Cuzick,R,Republican,R,,,1,civicapi
-2026-KY-state_house-63,general,,Write-in,Write-in,W,Nonpartisan,O,,,,civicapi
-2026-KY-state_house-64,general,kim-moser,Kim Moser,Kimberly Moser,R,,R,8258,,1,ap_certified
-2026-KY-state_house-64,general,william-whalen,William Whalen,William Whalen,D,,D,6520,,,ap_certified
-2026-KY-state_house-65,general,aaron-currin,Aaron Currin,Aaron Currin,D,,D,7648,,1,ap_certified
-2026-KY-state_house-65,general,stephanie-dietz,Stephanie Dietz,Stephanie Dietz,R,,R,6769,,,ap_certified
-2026-KY-state_house-66,general,t-j-roberts,T.J. Roberts,T. J. Roberts,R,,R,9542,,1,ap_certified
-2026-KY-state_house-66,general,jason-ellis,Jason Ellis,Jason Ellis,D,,D,6004,,,ap_certified
-2026-KY-state_house-67,general,matt-lehman-ky,Matt Lehman,Matthew Lehman,D,,D,8418,,1,ap_certified
-2026-KY-state_house-67,general,terry-hatton,Terry Hatton,Terry Hatton,R,,R,5637,,,ap_certified
-2026-KY-state_house-68,general,mike-clines,Mike Clines,Mike Clines,R,,R,10538,,1,ap_certified
-2026-KY-state_house-68,general,amy-amin,Amy Amin,Amy Amin,D,,D,7702,,,ap_certified
-2026-KY-state_house-69,general,steven-doan,Steven Doan,Steven Doan,R,,R,6046,,1,ap_certified
-2026-KY-state_house-69,general,wilanne-stangel,Wilanne Stangel,Wilanne Stangel,D,,D,5579,,,ap_certified
-2026-KY-state_house-7,general,suzanne-miles,Suzanne Miles,Suzanne Miles,R,,R,8174,,1,ap_certified
-2026-KY-state_house-7,general,laurie-campbell,Laurie Campbell,Laurie Campbell,D,,D,6526,,,ap_certified
-2026-KY-state_house-70,general,mike-fisher,Mike Fisher,Mike Fisher,R,,R,10348,,1,ap_certified
-2026-KY-state_house-70,general,charlotte-harris,Charlotte Harris,Charlotte Harris,D,,D,5446,,,ap_certified
-2026-KY-state_house-71,general,josh-bray,Josh Bray,Josh Bray,R,Republican,R,1004,,1,civicapi
-2026-KY-state_house-71,general,,Write-in,Write-in,W,Nonpartisan,O,10,,,civicapi
-2026-KY-state_house-72,general,matt-koch,Matt Koch,Matthew R. Koch,R,Republican,R,,,1,civicapi
-2026-KY-state_house-72,general,,Write-in,Write-in,W,Nonpartisan,O,,,,civicapi
-2026-KY-state_house-73,general,daniel-konstantopoulos,Daniel Konstantopoulos,Daniel Konstantopoulos,R,,R,8584,,1,ap_certified
-2026-KY-state_house-73,general,chelsea-kirk,Chelsea Kirk,Chelsea Kirk,D,,D,7196,,,ap_certified
-2026-KY-state_house-74,general,david-charles,David Charles,David F. Charles,R,Republican,R,,,1,civicapi
-2026-KY-state_house-74,general,,Write-in,Write-in,W,Nonpartisan,O,,,,civicapi
-2026-KY-state_house-75,general,lindsey-burke,Lindsey Burke,Lindsey Burke,D,,D,8727,,1,ap_certified
-2026-KY-state_house-75,general,jeff-forsyth,Jeff Forsyth,Jeff Forsyth,R,,R,3005,,,ap_certified
-2026-KY-state_house-75,general,geoff-young,Geoff Young,Geoffrey Young,O,KYP,O,505,,,ap_certified
-2026-KY-state_house-76,general,anne-donworth,Anne Donworth,Anne Donworth,D,,D,12185,,1,ap_certified
-2026-KY-state_house-76,general,avram-hicks,Avram Hicks,Avram Hicks,R,,R,4085,,,ap_certified
-2026-KY-state_house-77,general,george-brown,George Brown,George Brown,D,,D,11696,,1,ap_certified
-2026-KY-state_house-77,general,jason-griffith,Jason Griffith,Jason Griffith,R,,R,2642,,,ap_certified
-2026-KY-state_house-78,general,mark-hart,Mark Hart,Mark Hart,R,Republican,R,,,1,civicapi
-2026-KY-state_house-78,general,,Write-in,Write-in,W,Nonpartisan,O,,,,civicapi
-2026-KY-state_house-79,general,chad-aull,Chad Aull,Chad R. Aull,D,Democratic,D,,,1,civicapi
-2026-KY-state_house-79,general,,Write-in,Write-in,W,Nonpartisan,O,,,,civicapi
-2026-KY-state_house-8,general,walker-thomas,Walker Thomas,Walker Wood Thomas,R,Republican,R,,,1,civicapi
-2026-KY-state_house-8,general,,Write-in,Write-in,W,Nonpartisan,O,,,,civicapi
-2026-KY-state_house-80,general,david-meade,David Meade,David Meade,R,,R,9583,,1,ap_certified
-2026-KY-state_house-80,general,mary-russell,Mary Russell,Mary Russell,D,,D,3223,,,ap_certified
-2026-KY-state_house-81,general,deanna-frazier-gordon,Deanna Frazier Gordon,Deanna Gordon,R,,R,9313,,1,ap_certified
-2026-KY-state_house-81,general,anthony-looney,Anthony Looney,Anthony Looney,D,,D,6399,,,ap_certified
-2026-KY-state_house-82,general,nick-wilson-ky,Nick Wilson,Nick Wilson,R,Republican,R,1234,,1,civicapi
-2026-KY-state_house-82,general,,Write-in,Write-in,W,Nonpartisan,O,7,,,civicapi
-2026-KY-state_house-83,general,josh-branscum,Josh Branscum,Joshua Branscum,R,Republican,R,,,1,civicapi
-2026-KY-state_house-83,general,,Write-in,Write-in,W,Nonpartisan,O,,,,civicapi
-2026-KY-state_house-84,general,chris-fugate,Chris Fugate,Chris Fugate,R,Republican,R,,,1,civicapi
-2026-KY-state_house-84,general,,Write-in,Write-in,W,Nonpartisan,O,,,,civicapi
-2026-KY-state_house-85,general,shane-baker,Shane Baker,R. Shane Baker,R,Republican,R,3516,,1,civicapi
-2026-KY-state_house-85,general,,Write-in,Write-in,W,Nonpartisan,O,37,,,civicapi
-2026-KY-state_house-86,general,tom-smith-ky,Tom Smith,Tom O'Dell Smith,R,Republican,R,2289,,1,civicapi
-2026-KY-state_house-86,general,,Write-in,Write-in,W,Nonpartisan,O,22,,,civicapi
-2026-KY-state_house-87,general,adam-bowling,Adam Bowling,Adam Bowling,R,Republican,R,,,1,civicapi
-2026-KY-state_house-87,general,,Write-in,Write-in,W,Nonpartisan,O,,,,civicapi
-2026-KY-state_house-88,general,vanessa-grossl,Vanessa Grossl,Vanessa Grossl,R,,R,7720,,1,ap_certified
-2026-KY-state_house-88,general,l-miller,L. Miller,L. Miller,I,IND,O,6939,,,ap_certified
-2026-KY-state_house-89,general,timmy-truett,Timmy Truett,Timmy Truett,R,Republican,R,1425,,1,civicapi
-2026-KY-state_house-89,general,,Write-in,Write-in,W,Nonpartisan,O,10,,,civicapi
-2026-KY-state_house-9,general,myron-dossett,Myron Dossett,Myron B. Dossett,R,Republican,R,,,1,civicapi
-2026-KY-state_house-9,general,,Write-in,Write-in,W,Nonpartisan,O,,,,civicapi
-2026-KY-state_house-90,general,derek-lewis,Derek Lewis,Derek Lewis,R,Republican,R,3597,,1,civicapi
-2026-KY-state_house-90,general,,Write-in,Write-in,W,Nonpartisan,O,34,,,civicapi
-2026-KY-state_house-91,general,darrell-billings,Darrell Billings,Darrell Billings,R,,R,8427,,1,ap_certified
-2026-KY-state_house-91,general,david-johnson-ky,David Johnson,David Johnson,D,,D,5457,,,ap_certified
-2026-KY-state_house-92,general,john-blanton,John Blanton,John Blanton,R,Republican,R,,,1,civicapi
-2026-KY-state_house-92,general,,Write-in,Write-in,W,Nonpartisan,O,,,,civicapi
-2026-KY-state_house-93,general,adrielle-camuel,Adrielle Camuel,Adrielle Camuel,D,,D,9576,,1,ap_certified
-2026-KY-state_house-93,general,hannah-beth-rivera,Hannah Beth Rivera,Hannah Beth Rivera,R,,R,5263,,,ap_certified
-2026-KY-state_house-94,general,mitchum-whitaker,Mitchum Whitaker,Mitchum Addison Whitaker,R,Republican,R,,,1,civicapi
-2026-KY-state_house-94,general,,Write-in,Write-in,W,Nonpartisan,O,,,,civicapi
-2026-KY-state_house-95,general,tanner-hesterberg,Tanner Hesterberg,Tanner Hesterberg,R,,R,8452,,1,ap_certified
-2026-KY-state_house-95,general,johnny-ray-turner,Johnny Ray Turner,Johnny Turner,D,,D,5598,,,ap_certified
-2026-KY-state_house-96,general,patrick-flannery,Patrick Flannery,Patrick Flannery,R,,R,8140,,1,ap_certified
-2026-KY-state_house-96,general,pamela-lewis,Pamela Lewis,Pamela Lewis,D,,D,3774,,,ap_certified
-2026-KY-state_house-97,general,bobby-mccool,Bobby McCool,Bobby McCool,R,,R,7995,,1,ap_certified
-2026-KY-state_house-97,general,rebekah-skaggs,Rebekah Skaggs,Rebekah Skaggs,D,,D,2590,,,ap_certified
-2026-KY-state_house-98,general,aaron-thompson,Aaron Thompson,Aaron Thompson,R,Republican,R,,,1,civicapi
-2026-KY-state_house-98,general,,Write-in,Write-in,W,Nonpartisan,O,,,,civicapi
-2026-KY-state_house-99,general,richard-white,Richard White,Richard White,R,,R,7648,,1,ap_certified
-2026-KY-state_house-99,general,iva-markicevic-daley,Iva Markicevic Daley,Iva Markicevic Daley,D,,D,4586,,,ap_certified
-2026-KY-state_senate-10,general,matt-deneen,Matt Deneen,Matt Deneen,R,,R,20522,,1,ap_certified
-2026-KY-state_senate-10,general,christopher-gatrost,Christopher Gatrost,Christopher Gatrost,D,,D,12953,,,ap_certified
-2026-KY-state_senate-12,general,amanda-bledsoe,Amanda Bledsoe,Amanda Mays Bledsoe,R,Republican,R,,,1,civicapi
-2026-KY-state_senate-12,general,,Write-in,Write-in,W,Nonpartisan,O,,,,civicapi
-2026-KY-state_senate-14,general,ben-mudd,Ben Mudd,Ben Mudd,R,,R,25927,,1,ap_certified
-2026-KY-state_senate-14,general,carrie-gribbins-truitt,Carrie Gribbins Truitt,Carrie Truitt,D,,D,13473,,,ap_certified
-2026-KY-state_senate-16,general,max-wise,Max Wise,"George Maxwell ""Max"" Wise",R,Republican,R,,,1,civicapi
-2026-KY-state_senate-16,general,,Write-in,Write-in,W,Nonpartisan,O,,,,civicapi
-2026-KY-state_senate-18,general,robin-webb,Robin Webb,Robin L. Webb,R,Republican,R,,,1,civicapi
-2026-KY-state_senate-18,general,,Write-in,Write-in,W,Nonpartisan,O,,,,civicapi
-2026-KY-state_senate-2,general,danny-carroll,Danny Carroll,Danny Carroll,R,Republican,R,,,1,civicapi
-2026-KY-state_senate-2,general,,Write-in,Write-in,W,Nonpartisan,O,,,,civicapi
-2026-KY-state_senate-20,general,gex-williams,Gex Williams,Gex Williams,R,,R,20793,,1,ap_certified
-2026-KY-state_senate-20,general,stella-pollard,Stella Pollard,Stella Pollard,D,,D,18163,,,ap_certified
-2026-KY-state_senate-22,general,don-douglas,Don Douglas,Donald Douglas,R,,R,24795,,1,ap_certified
-2026-KY-state_senate-22,general,,Michael French (write-in),Michael French (write-in),W,OTH,O,1958,,,ap_certified
-2026-KY-state_senate-24,general,shelley-funke-frommeyer,Shelley Funke Frommeyer,Shelley Frommeyer,R,,R,24113,,1,ap_certified
-2026-KY-state_senate-24,general,joshua-baker,Joshua Baker,Joshua Baker,D,,D,18866,,,ap_certified
-2026-KY-state_senate-26,general,karen-berg,Karen Berg,Karen Berg,D,,D,30081,,1,ap_certified
-2026-KY-state_senate-26,general,everett-corley,Everett Corley,Everett Corley,R,,R,14009,,,ap_certified
-2026-KY-state_senate-28,general,greg-elkins,Greg Elkins,Greg Elkins,R,Republican,R,,,1,civicapi
-2026-KY-state_senate-28,general,,Write-in,Write-in,W,Nonpartisan,O,,,,civicapi
-2026-KY-state_senate-30,general,brandon-smith,Brandon Smith,Brandon D. Smith,R,Republican,R,,,1,civicapi
-2026-KY-state_senate-30,general,,Write-in,Write-in,W,Nonpartisan,O,,,,civicapi
-2026-KY-state_senate-32,general,mike-wilson-ky,Mike Wilson,Mike Wilson,R,Republican,R,,,1,civicapi
-2026-KY-state_senate-32,general,,Write-in,Write-in,W,Nonpartisan,O,,,,civicapi
-2026-KY-state_senate-34,general,jared-carpenter,Jared Carpenter,Jared Carpenter,R,,R,22660,,1,ap_certified
-2026-KY-state_senate-34,general,jessica-mcintosh,Jessica McIntosh,Jessica McIntosh,D,,D,21595,,,ap_certified
-2026-KY-state_senate-36,general,sarah-cole-mcintosh,Sarah Cole McIntosh,Sarah Cole McIntosh,D,,D,26755,,1,ap_certified
-2026-KY-state_senate-36,general,julie-raque-adams,Julie Raque Adams,Julie Adams,R,,R,24663,,,ap_certified
-2026-KY-state_senate-38,general,mike-nemes,Mike Nemes,Mike Nemes,R,Republican,R,,,1,civicapi
-2026-KY-state_senate-38,general,,Write-in,Write-in,W,Nonpartisan,O,,,,civicapi
-2026-KY-state_senate-4,general,robby-mills,Robby Mills,Robert Mills,R,,R,24709,,1,ap_certified
-2026-KY-state_senate-4,general,,Janyna Russelburg (write-in),Janyna Russelburg (write-in),W,OTH,O,1389,,,ap_certified
-2026-KY-state_senate-6,general,christian-furman,Christian Furman,Christian Furman,D,,D,24735,,1,ap_certified
-2026-KY-state_senate-6,general,lindsey-tichenor,Lindsey Tichenor,Lindsey Tichenor,R,,R,23582,,,ap_certified
-2026-KY-state_senate-8,general,gary-boswell,Gary Boswell,Gary Boswell,R,,R,21825,,1,ap_certified
-2026-KY-state_senate-8,general,vicki-quisenberry,Vicki Quisenberry,Vicki Quisenberry,D,,D,16437,,,ap_certified
+2026-KY-state_house-1,general,steven-rudy,Steven Rudy,Steven Jack Rudy,R,Republican,R,10897,,1,state_election_office
+2026-KY-state_house-10,general,josh-calloway,Josh Calloway,Josh Calloway,R,Republican,R,9402,,1,state_election_office
+2026-KY-state_house-10,general,john-whipple,John Whipple,John B. Whipple,D,Democratic,D,6252,,,state_election_office
+2026-KY-state_house-100,general,scott-sharp,Scott Sharp,Scott Sharp,R,Republican,R,8021,,1,state_election_office
+2026-KY-state_house-11,general,j-t-payne,J.T. Payne,J. T. Payne,R,Republican,R,8449,,1,state_election_office
+2026-KY-state_house-11,general,janelle-rowena-glass,Janelle Rowena Glass,Janelle Rowena Glass,D,Democratic,D,5018,,,state_election_office
+2026-KY-state_house-12,general,jim-gooch,Jim Gooch,Jim Gooch Jr.,R,Republican,R,10628,,1,state_election_office
+2026-KY-state_house-13,general,d-j-johnson-ky,D.J. Johnson,D. J. Johnson,R,Republican,R,7083,,1,state_election_office
+2026-KY-state_house-13,general,rhondalyn-randolph,Rhondalyn Randolph,Rhondalyn Randolph,D,Democratic,D,5728,,,state_election_office
+2026-KY-state_house-14,general,wesley-pate,Wesley Pate,Wes Pate,R,Republican,R,10236,,1,state_election_office
+2026-KY-state_house-14,general,donna-haynes,Donna Haynes,Donna Haynes,D,Democratic,D,3806,,,state_election_office
+2026-KY-state_house-15,general,rebecca-raymer,Rebecca Raymer,Rebecca Raymer,R,Republican,R,9514,,1,state_election_office
+2026-KY-state_house-15,general,chris-waddell,Chris Waddell,Chris Waddell,D,Democratic,D,3433,,,state_election_office
+2026-KY-state_house-16,general,jason-petrie,Jason Petrie,Jason Petrie,R,Republican,R,10085,,1,state_election_office
+2026-KY-state_house-17,general,robert-duvall-ky,Robert Duvall,Robert B. Duvall,R,Republican,R,8307,,1,state_election_office
+2026-KY-state_house-18,general,samara-heavrin,Samara Heavrin,Samara Heavrin,R,Republican,R,10288,,1,state_election_office
+2026-KY-state_house-19,general,michael-meredith,Michael Meredith,Michael Lee Meredith,R,Republican,R,10014,,1,state_election_office
+2026-KY-state_house-2,general,kim-holloway-ky,Kim Holloway,Kim Holloway,R,Republican,R,10435,,1,state_election_office
+2026-KY-state_house-20,general,kevin-jackson,Kevin Jackson,Kevin Jackson,R,Republican,R,7079,,1,state_election_office
+2026-KY-state_house-21,general,amy-neighbors,Amy Neighbors,Amy Neighbors,R,Republican,R,12044,,1,state_election_office
+2026-KY-state_house-22,general,shawn-mcpherson,Shawn McPherson,Shawn McPherson,R,Republican,R,9830,,1,state_election_office
+2026-KY-state_house-23,general,steve-riley,Steve Riley,Steve Riley,R,Republican,R,9234,,1,state_election_office
+2026-KY-state_house-24,general,ryan-bivens,Ryan Bivens,Ryan Dale Bivens,R,Republican,R,10284,,1,state_election_office
+2026-KY-state_house-24,general,johnny-pennington,Johnny Pennington,Johnny Pennington,D,Democratic,D,3341,,,state_election_office
+2026-KY-state_house-25,general,steve-bratcher,Steve Bratcher,Steve Bratcher,R,Republican,R,7259,,1,state_election_office
+2026-KY-state_house-25,general,cherlyn-smith,Cherlyn Smith,Cherlyn Evette Smith,D,Democratic,D,5866,,,state_election_office
+2026-KY-state_house-26,general,peyton-griffee,Peyton Griffee,Peyton Griffee,R,Republican,R,8430,,1,state_election_office
+2026-KY-state_house-27,general,joseph-redmon,Joseph Redmon,Joseph Redmon,R,Republican,R,6898,,1,state_election_office
+2026-KY-state_house-27,general,susan-doman,Susan Doman,Susan C. Doman,D,Democratic,D,5338,,,state_election_office
+2026-KY-state_house-28,general,almaria-baker,Almaria Baker,Almaria Baker,D,Democratic,D,7090,,1,state_election_office
+2026-KY-state_house-28,general,jared-bauman,Jared Bauman,Jared A. Bauman,R,Republican,R,6116,,,state_election_office
+2026-KY-state_house-29,general,cassie-blausey,Cassie Blausey,Cassie Blausey,D,Democratic,D,9596,,1,state_election_office
+2026-KY-state_house-29,general,chris-lewis,Chris Lewis,Chris Lewis,R,Republican,R,8647,,,state_election_office
+2026-KY-state_house-3,general,randy-bridges,Randy Bridges,Randy Bridges,R,Republican,R,8396,,1,state_election_office
+2026-KY-state_house-3,general,michael-mcvicker,Michael McVicker,Michael McVicker,D,Democratic,D,5299,,,state_election_office
+2026-KY-state_house-30,general,mitra-subedi,Mitra Subedi,Mitra Subedi,D,Democratic,D,8234,,1,state_election_office
+2026-KY-state_house-31,general,tim-hall,Tim Hall,Tim Hall,D,Democratic,D,10375,,1,state_election_office
+2026-KY-state_house-31,general,susan-tyler-witten,Susan Tyler Witten,Susan Tyler Witten,R,Republican,R,7825,,,state_election_office
+2026-KY-state_house-32,general,tina-bojanowski,Tina Bojanowski,Tina Bojanowski,D,Democratic,D,13739,,1,state_election_office
+2026-KY-state_house-33,general,jennifer-hardin,Jennifer Hardin,Jennifer Hardin,D,Democratic,D,9857,,1,state_election_office
+2026-KY-state_house-33,general,jason-nemes,Jason Nemes,Jason Michael Nemes,R,Republican,R,9323,,,state_election_office
+2026-KY-state_house-34,general,sarah-stalker,Sarah Stalker,Sarah Stalker,D,Democratic,D,15782,,1,state_election_office
+2026-KY-state_house-34,general,victoria-ligon,Victoria Ligon,Victoria Ligon,R,Republican,R,5678,,,state_election_office
+2026-KY-state_house-35,general,lisa-willner,Lisa Willner,Lisa Willner,D,Democratic,D,6359,,1,state_election_office
+2026-KY-state_house-35,general,bret-shultz,Bret Shultz,Bret Shultz,R,Republican,R,3206,,,state_election_office
+2026-KY-state_house-36,general,john-hodgson,John Hodgson,John F. Hodgson,R,Republican,R,10390,,1,state_election_office
+2026-KY-state_house-36,general,william-zorn,William Zorn,"William ""Woody"" Zorn",D,Democratic,D,10289,,,state_election_office
+2026-KY-state_house-37,general,emily-callaway,Emily Callaway,Emily Myers Callaway,R,Republican,R,7622,,1,state_election_office
+2026-KY-state_house-38,general,rachel-roarx,Rachel Roarx,Rachel Roarx,D,Democratic,D,7474,,1,state_election_office
+2026-KY-state_house-38,general,carrie-sanders-mckeehan,Carrie Sanders McKeehan,Carrie Sanders McKeehan,R,Republican,R,4690,,,state_election_office
+2026-KY-state_house-39,general,ryan-stanford,Ryan Stanford,Ryan Stanford,D,Democratic,D,7846,,1,state_election_office
+2026-KY-state_house-39,general,matt-lockett,Matt Lockett,Matt Lockett,R,Republican,R,7630,,,state_election_office
+2026-KY-state_house-4,general,wade-williams,Wade Williams,D. Wade Williams,R,Republican,R,10304,,1,state_election_office
+2026-KY-state_house-40,general,nima-kulkarni,Nima Kulkarni,Nima Kulkarni,D,Democratic,D,8047,,1,state_election_office
+2026-KY-state_house-41,general,mary-lou-marzian,Mary Lou Marzian,Mary Lou Marzian,D,Democratic,D,17335,,1,state_election_office
+2026-KY-state_house-42,general,joshua-watkins,Joshua Watkins,Joshua Watkins,D,Democratic,D,10076,,1,state_election_office
+2026-KY-state_house-43,general,robert-levertis-bell,Robert LeVertis Bell,Robert LeVertis Bell,D,Democratic,D,9472,,1,state_election_office
+2026-KY-state_house-43,general,,Lisa Harris,Lisa Harris,W,Write-in,O,73,,,state_election_office
+2026-KY-state_house-44,general,kenya-wade,Kenya Wade,Kenya Wade,D,Democratic,D,10107,,1,state_election_office
+2026-KY-state_house-45,general,adam-moore,Adam Moore,Adam Moore,D,Democratic,D,11185,,1,state_election_office
+2026-KY-state_house-45,general,killian-timoney,Killian Timoney,Killian Timoney,R,Republican,R,9455,,,state_election_office
+2026-KY-state_house-46,general,al-gentry,Al Gentry,Al Gentry,D,Democratic,D,10156,,1,state_election_office
+2026-KY-state_house-46,general,brad-woolridge,Brad Woolridge,Brad Woolridge,R,Republican,R,5336,,,state_election_office
+2026-KY-state_house-47,general,felicia-rabourn,Felicia Rabourn,Felicia Rabourn,R,Republican,R,11325,,1,state_election_office
+2026-KY-state_house-48,general,suhas-kulkarni,Suhas Kulkarni,Suhas Kulkarni,D,Democratic,D,11446,,1,state_election_office
+2026-KY-state_house-48,general,ken-fleming,Ken Fleming,Ken Fleming,R,Republican,R,10635,,,state_election_office
+2026-KY-state_house-49,general,thomas-huff,Thomas Huff,Thomas Huff,R,Republican,R,11060,,1,state_election_office
+2026-KY-state_house-5,general,mary-beth-imes,Mary Beth Imes,Mary Beth Imes,R,Republican,R,10004,,1,state_election_office
+2026-KY-state_house-50,general,candy-massaroni,Candy Massaroni,Candy Massaroni,R,Republican,R,10513,,1,state_election_office
+2026-KY-state_house-50,general,j-d-netherton,J.D. Netherton,J. D. Netherton,D,Democratic,D,5466,,,state_election_office
+2026-KY-state_house-51,general,michael-pollock,Michael Pollock,"Michael ""Sarge"" Pollock",R,Republican,R,10905,,1,state_election_office
+2026-KY-state_house-52,general,kevin-jones-ky,Kevin Jones,Kevin G. Jones,R,Republican,R,10180,,1,state_election_office
+2026-KY-state_house-53,general,james-tipton,James Tipton,James Allen Tipton,R,Republican,R,12723,,1,state_election_office
+2026-KY-state_house-54,general,daniel-elliott-ky,Daniel Elliott,Daniel B. Elliott,R,Republican,R,10543,,1,state_election_office
+2026-KY-state_house-55,general,kim-king,Kim King,Kim King,R,Republican,R,9397,,1,state_election_office
+2026-KY-state_house-55,general,katrina-sexton,Katrina Sexton,Katrina A. Sexton,D,Democratic,D,6673,,,state_election_office
+2026-KY-state_house-56,general,dan-fister,Dan Fister,Daniel A. Fister,R,Republican,R,9816,,1,state_election_office
+2026-KY-state_house-56,general,david-graves,David Graves,David Graves,D,Democratic,D,9298,,,state_election_office
+2026-KY-state_house-57,general,erika-hancock,Erika Hancock,Erika Hancock,D,Democratic,D,11653,,1,state_election_office
+2026-KY-state_house-58,general,jennifer-decker,Jennifer Decker,Jennifer Henson Decker,R,Republican,R,10451,,1,state_election_office
+2026-KY-state_house-58,general,andrew-monarch,Andrew Monarch,Andrew Thomas Monarch,D,Democratic,D,6501,,,state_election_office
+2026-KY-state_house-59,general,david-osborne,David Osborne,David W. Osborne,R,Republican,R,10646,,1,state_election_office
+2026-KY-state_house-59,general,stephanie-white,Stephanie White,Stephanie White,D,Democratic,D,8114,,,state_election_office
+2026-KY-state_house-6,general,chris-freeland,Chris Freeland,Chris Freeland,R,Republican,R,12453,,1,state_election_office
+2026-KY-state_house-60,general,marianne-proctor,Marianne Proctor,Marianne Proctor,R,Republican,R,9884,,1,state_election_office
+2026-KY-state_house-60,general,tracey-reid,Tracey Reid,Tracey Reid,D,Democratic,D,6548,,,state_election_office
+2026-KY-state_house-61,general,savannah-maddox,Savannah Maddox,Savannah Maddox,R,Republican,R,10385,,1,state_election_office
+2026-KY-state_house-62,general,tony-hampton,Tony Hampton,Tony Hampton,R,Republican,R,9489,,1,state_election_office
+2026-KY-state_house-62,general,randy-jackson-simpkins,Randy Jackson Simpkins,Randy Jackson Simpkins,D,Democratic,D,6657,,,state_election_office
+2026-KY-state_house-63,general,cole-cuzick,Cole Cuzick,Cole Cuzick,R,Republican,R,8518,,1,state_election_office
+2026-KY-state_house-64,general,kim-moser,Kim Moser,Kimberly Poore Moser,R,Republican,R,8258,,1,state_election_office
+2026-KY-state_house-64,general,william-whalen,William Whalen,William Nick Whalen,D,Democratic,D,6520,,,state_election_office
+2026-KY-state_house-65,general,aaron-currin,Aaron Currin,Aaron John Currin,D,Democratic,D,7648,,1,state_election_office
+2026-KY-state_house-65,general,stephanie-dietz,Stephanie Dietz,Stephanie A. Dietz,R,Republican,R,6769,,,state_election_office
+2026-KY-state_house-66,general,t-j-roberts,T.J. Roberts,T. J. Roberts,R,Republican,R,9542,,1,state_election_office
+2026-KY-state_house-66,general,jason-ellis,Jason Ellis,Jason Ellis,D,Democratic,D,6004,,,state_election_office
+2026-KY-state_house-67,general,matt-lehman-ky,Matt Lehman,Matthew Lehman,D,Democratic,D,8418,,1,state_election_office
+2026-KY-state_house-67,general,terry-hatton,Terry Hatton,Terry Hatton,R,Republican,R,5637,,,state_election_office
+2026-KY-state_house-68,general,mike-clines,Mike Clines,Mike Clines,R,Republican,R,10538,,1,state_election_office
+2026-KY-state_house-68,general,amy-amin,Amy Amin,Amy Amin,D,Democratic,D,7702,,,state_election_office
+2026-KY-state_house-69,general,steven-doan,Steven Doan,Steven Doan,R,Republican,R,6046,,1,state_election_office
+2026-KY-state_house-69,general,wilanne-stangel,Wilanne Stangel,Wilanne Stangel,D,Democratic,D,5579,,,state_election_office
+2026-KY-state_house-7,general,suzanne-miles,Suzanne Miles,Suzanne Miles,R,Republican,R,8174,,1,state_election_office
+2026-KY-state_house-7,general,laurie-campbell,Laurie Campbell,Laurie C. Campbell,D,Democratic,D,6526,,,state_election_office
+2026-KY-state_house-70,general,mike-fisher,Mike Fisher,Mike Fisher,R,Republican,R,10348,,1,state_election_office
+2026-KY-state_house-70,general,charlotte-harris,Charlotte Harris,Charlotte Harris,D,Democratic,D,5446,,,state_election_office
+2026-KY-state_house-71,general,josh-bray,Josh Bray,Josh Bray,R,Republican,R,9301,,1,state_election_office
+2026-KY-state_house-72,general,matt-koch,Matt Koch,Matthew R. Koch,R,Republican,R,10418,,1,state_election_office
+2026-KY-state_house-73,general,daniel-konstantopoulos,Daniel Konstantopoulos,Daniel Konstantopoulos,R,Republican,R,8584,,1,state_election_office
+2026-KY-state_house-73,general,chelsea-kirk,Chelsea Kirk,Chelsea Kirk,D,Democratic,D,7196,,,state_election_office
+2026-KY-state_house-74,general,david-charles,David Charles,David F. Charles,R,Republican,R,11091,,1,state_election_office
+2026-KY-state_house-75,general,lindsey-burke,Lindsey Burke,Lindsey Burke,D,Democratic,D,8727,,1,state_election_office
+2026-KY-state_house-75,general,jeff-forsyth,Jeff Forsyth,Jeff Forsyth,R,Republican,R,3005,,,state_election_office
+2026-KY-state_house-75,general,geoff-young,Geoff Young,"Geoffrey M. ""Geoff"" Young",O,Kentucky Party,O,505,,,state_election_office
+2026-KY-state_house-76,general,anne-donworth,Anne Donworth,Anne Gay Donworth,D,Democratic,D,12185,,1,state_election_office
+2026-KY-state_house-76,general,avram-hicks,Avram Hicks,Avram Phoenix Hicks,R,Republican,R,4085,,,state_election_office
+2026-KY-state_house-77,general,george-brown,George Brown,George A. Brown Jr.,D,Democratic,D,11696,,1,state_election_office
+2026-KY-state_house-77,general,jason-griffith,Jason Griffith,Jason Griffith,R,Republican,R,2642,,,state_election_office
+2026-KY-state_house-78,general,mark-hart,Mark Hart,Mark Hart,R,Republican,R,11110,,1,state_election_office
+2026-KY-state_house-79,general,chad-aull,Chad Aull,Chad R. Aull,D,Democratic,D,10226,,1,state_election_office
+2026-KY-state_house-8,general,walker-thomas,Walker Thomas,Walker Wood Thomas,R,Republican,R,9030,,1,state_election_office
+2026-KY-state_house-80,general,david-meade,David Meade,David Meade,R,Republican,R,9583,,1,state_election_office
+2026-KY-state_house-80,general,mary-russell,Mary Russell,Mary Russell,D,Democratic,D,3223,,,state_election_office
+2026-KY-state_house-81,general,deanna-frazier-gordon,Deanna Frazier Gordon,Deanna Frazier Gordon,R,Republican,R,9313,,1,state_election_office
+2026-KY-state_house-81,general,anthony-looney,Anthony Looney,Anthony Looney,D,Democratic,D,6399,,,state_election_office
+2026-KY-state_house-82,general,nick-wilson-ky,Nick Wilson,Nick Wilson,R,Republican,R,8141,,1,state_election_office
+2026-KY-state_house-83,general,josh-branscum,Josh Branscum,Joshua Branscum,R,Republican,R,11373,,1,state_election_office
+2026-KY-state_house-84,general,chris-fugate,Chris Fugate,Chris Fugate,R,Republican,R,9074,,1,state_election_office
+2026-KY-state_house-85,general,shane-baker,Shane Baker,R. Shane Baker,R,Republican,R,10818,,1,state_election_office
+2026-KY-state_house-86,general,tom-smith-ky,Tom Smith,Tom O'Dell Smith,R,Republican,R,7846,,1,state_election_office
+2026-KY-state_house-87,general,adam-bowling,Adam Bowling,Adam Bowling,R,Republican,R,8056,,1,state_election_office
+2026-KY-state_house-88,general,vanessa-grossl,Vanessa Grossl,Vanessa Grossl,R,Republican,R,7720,,1,state_election_office
+2026-KY-state_house-88,general,scott-miller-ky,Scott Miller,L. Scott Miller,I,Independent,O,6939,,,state_election_office
+2026-KY-state_house-89,general,timmy-truett,Timmy Truett,Timmy Truett,R,Republican,R,10739,,1,state_election_office
+2026-KY-state_house-9,general,myron-dossett,Myron Dossett,Myron B. Dossett,R,Republican,R,4578,,1,state_election_office
+2026-KY-state_house-90,general,derek-lewis,Derek Lewis,Derek Lewis,R,Republican,R,9514,,1,state_election_office
+2026-KY-state_house-91,general,darrell-billings,Darrell Billings,Darrell Billings,R,Republican,R,8427,,1,state_election_office
+2026-KY-state_house-91,general,david-johnson-ky,David Johnson,David Johnson,D,Democratic,D,5457,,,state_election_office
+2026-KY-state_house-92,general,john-blanton,John Blanton,John Blanton,R,Republican,R,10172,,1,state_election_office
+2026-KY-state_house-93,general,adrielle-camuel,Adrielle Camuel,Adrielle Camuel,D,Democratic,D,9576,,1,state_election_office
+2026-KY-state_house-93,general,hannah-beth-rivera,Hannah Beth Rivera,Hannah Beth Rivera,R,Republican,R,5263,,,state_election_office
+2026-KY-state_house-94,general,mitchum-whitaker,Mitchum Whitaker,Mitchum Addison Whitaker,R,Republican,R,8709,,1,state_election_office
+2026-KY-state_house-95,general,tanner-hesterberg,Tanner Hesterberg,Tanner Hesterberg,R,Republican,R,8452,,1,state_election_office
+2026-KY-state_house-95,general,johnny-ray-turner,Johnny Ray Turner,Johnny Ray Turner,D,Democratic,D,5598,,,state_election_office
+2026-KY-state_house-96,general,patrick-flannery,Patrick Flannery,Patrick Flannery,R,Republican,R,8140,,1,state_election_office
+2026-KY-state_house-96,general,pamela-lewis,Pamela Lewis,Pamela Lewis,D,Democratic,D,3774,,,state_election_office
+2026-KY-state_house-97,general,bobby-mccool,Bobby McCool,Bobby W. McCool,R,Republican,R,7995,,1,state_election_office
+2026-KY-state_house-97,general,rebekah-skaggs,Rebekah Skaggs,Rebekah D. Skaggs,D,Democratic,D,2590,,,state_election_office
+2026-KY-state_house-98,general,aaron-thompson,Aaron Thompson,Aaron Thompson,R,Republican,R,9512,,1,state_election_office
+2026-KY-state_house-99,general,richard-white,Richard White,Richard Lee White,R,Republican,R,7648,,1,state_election_office
+2026-KY-state_house-99,general,iva-markicevic-daley,Iva Markicevic Daley,Iva Markicevic Daley,D,Democratic,D,4586,,,state_election_office
+2026-KY-state_senate-10,general,matt-deneen,Matt Deneen,Matt Deneen,R,Republican,R,20522,,1,state_election_office
+2026-KY-state_senate-10,general,christopher-gatrost,Christopher Gatrost,Christopher Gatrost,D,Democratic,D,12953,,,state_election_office
+2026-KY-state_senate-12,general,amanda-bledsoe,Amanda Bledsoe,Amanda Mays Bledsoe,R,Republican,R,31531,,1,state_election_office
+2026-KY-state_senate-14,general,ben-mudd,Ben Mudd,Ben Mudd,R,Republican,R,25927,,1,state_election_office
+2026-KY-state_senate-14,general,carrie-gribbins-truitt,Carrie Gribbins Truitt,Carrie Gribbins Truitt,D,Democratic,D,13473,,,state_election_office
+2026-KY-state_senate-16,general,max-wise,Max Wise,"George Maxwell ""Max"" Wise",R,Republican,R,28142,,1,state_election_office
+2026-KY-state_senate-18,general,robin-webb,Robin Webb,Robin L. Webb,R,Republican,R,24565,,1,state_election_office
+2026-KY-state_senate-2,general,danny-carroll,Danny Carroll,Danny Carroll,R,Republican,R,30565,,1,state_election_office
+2026-KY-state_senate-20,general,gex-williams,Gex Williams,"Gex ""jay"" Williams",R,Republican,R,20793,,1,state_election_office
+2026-KY-state_senate-20,general,stella-pollard,Stella Pollard,Stella R. Pollard,D,Democratic,D,18163,,,state_election_office
+2026-KY-state_senate-22,general,don-douglas,Don Douglas,Donald R. Douglas,R,Republican,R,24795,,1,state_election_office
+2026-KY-state_senate-22,general,,Michael Wieland French,Michael Wieland French,W,Write-in,O,1958,,,state_election_office
+2026-KY-state_senate-24,general,shelley-funke-frommeyer,Shelley Funke Frommeyer,"Shelley ""Funke"" Frommeyer",R,Republican,R,24113,,1,state_election_office
+2026-KY-state_senate-24,general,joshua-baker,Joshua Baker,Joshua Baker,D,Democratic,D,18866,,,state_election_office
+2026-KY-state_senate-26,general,karen-berg,Karen Berg,Karen A. Berg,D,Democratic,D,30081,,1,state_election_office
+2026-KY-state_senate-26,general,everett-corley,Everett Corley,Everett C. Corley,R,Republican,R,14009,,,state_election_office
+2026-KY-state_senate-28,general,greg-elkins,Greg Elkins,Greg Elkins,R,Republican,R,25524,,1,state_election_office
+2026-KY-state_senate-30,general,brandon-smith,Brandon Smith,Brandon D. Smith,R,Republican,R,25074,,1,state_election_office
+2026-KY-state_senate-32,general,mike-wilson-ky,Mike Wilson,Mike Wilson,R,Republican,R,25813,,1,state_election_office
+2026-KY-state_senate-34,general,jared-carpenter,Jared Carpenter,Jared K. Carpenter,R,Republican,R,22660,,1,state_election_office
+2026-KY-state_senate-34,general,jessica-mcintosh,Jessica McIntosh,Jessica D. McIntosh,D,Democratic,D,21595,,,state_election_office
+2026-KY-state_senate-36,general,sarah-cole-mcintosh,Sarah Cole McIntosh,Sarah Cole McIntosh,D,Democratic,D,26755,,1,state_election_office
+2026-KY-state_senate-36,general,julie-raque-adams,Julie Raque Adams,Julie Raque Adams,R,Republican,R,24663,,,state_election_office
+2026-KY-state_senate-38,general,mike-nemes,Mike Nemes,Mike Nemes,R,Republican,R,25941,,1,state_election_office
+2026-KY-state_senate-4,general,robby-mills,Robby Mills,"Robert M. ""Robby"" Mills",R,Republican,R,24709,,1,state_election_office
+2026-KY-state_senate-4,general,,Janyna Lynn Russelburg,Janyna Lynn Russelburg,W,Write-in,O,1389,,,state_election_office
+2026-KY-state_senate-6,general,christian-furman,Christian Furman,Christian Furman,D,Democratic,D,24735,,1,state_election_office
+2026-KY-state_senate-6,general,lindsey-tichenor,Lindsey Tichenor,Lindsey Tichenor,R,Republican,R,23582,,,state_election_office
+2026-KY-state_senate-8,general,gary-boswell,Gary Boswell,Gary M. Boswell,R,Republican,R,21825,,1,state_election_office
+2026-KY-state_senate-8,general,vicki-quisenberry,Vicki Quisenberry,Vicki Quisenberry,D,Democratic,D,16437,,,state_election_office
 2026-LA-house-1,general,steve-scalise,Steve Scalise,Steve Scalise,R,Republican,R,159896,,1,civicapi
 2026-LA-house-1,general,lauren-jewett,Lauren Jewett,Lauren Jewett,D,Democratic,D,89440,,,civicapi
 2026-LA-house-1,general,randall-arrington,Randall Arrington,Randall Arrington,R,Republican,R,9776,,,civicapi
@@ -7648,14 +7599,17 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2026-MS-senate,general,scott-colom,Scott Colom,Scott Colom,D,Democratic,D,480153,,1,civicapi
 2026-MS-senate,general,cindy-hyde-smith,Cindy Hyde-Smith,Cindy Hyde-Smith,R,Republican,R,472122,,,civicapi
 2026-MS-senate,general,ty-pinkins,Ty Pinkins,Ty Pinkins,I,Independent,O,20469,,,civicapi
-2026-MS-state_house-70-special,general,marcus-cheatham,Marcus Cheatham,Marcus A. Cheatham,D,Democratic,D,1156,,1,state_election_office
-2026-MS-state_house-70-special,general,james-lott,James Lott,James Lott III,D,Democratic,D,1088,,,state_election_office
-2026-MS-state_house-70-special,runoff,marcus-cheatham,Marcus Cheatham,Marcus Cheatham,O,Nonpartisan,O,1156,,1,ballotpedia
-2026-MS-state_house-70-special,runoff,james-lott,James Lott,James Lott III,O,Nonpartisan,O,1088,,,ballotpedia
-2026-MS-state_house-77-special,general,melissa-sullivan,Melissa Sullivan,Melissa C Sullivan,R,Republican,R,2133,,1,state_election_office
-2026-MS-state_house-77-special,general,chris-dunn,Chris Dunn,"Christopher ""Chris"" Dunn",I,Independent,O,1143,,,state_election_office
-2026-MS-state_house-77-special,runoff,melissa-sullivan,Melissa Sullivan,Melissa Sullivan,O,Nonpartisan,O,2126,,1,ballotpedia
-2026-MS-state_house-77-special,runoff,chris-dunn,Chris Dunn,Chris Dunn,O,Nonpartisan,O,1139,,,ballotpedia
+2026-MS-state_house-70-special,general,marcus-cheatham,Marcus Cheatham,Marcus A. Cheatham,D,Democratic,D,3427,,1,state_election_office
+2026-MS-state_house-70-special,general,james-lott,James Lott,James Lott III,D,Democratic,D,2432,,,state_election_office
+2026-MS-state_house-70-special,general,imelda-brown,Imelda Brown,Imelda A. Brown,I,Nonpartisan,O,1823,,,state_election_office
+2026-MS-state_house-70-special,runoff,marcus-cheatham,Marcus Cheatham,Marcus Cheatham,O,Nonpartisan,O,1156,,1,ms_sos
+2026-MS-state_house-70-special,runoff,james-lott,James Lott,James Lott III,O,Nonpartisan,O,1088,,,ms_sos
+2026-MS-state_house-77-special,general,melissa-sullivan,Melissa Sullivan,Melissa C Sullivan,R,Republican,R,3364,,1,state_election_office
+2026-MS-state_house-77-special,general,chris-dunn,Chris Dunn,"Christopher ""Chris"" Dunn",I,Independent,O,2758,,,state_election_office
+2026-MS-state_house-77-special,general,dianne-mcnair-gaddis,Dianne McNair Gaddis,Dianne McNair Gaddis,I,Independent,O,1498,,,state_election_office
+2026-MS-state_house-77-special,general,craig-williams,Craig Williams,Craig T. Williams,I,Independent,O,752,,,state_election_office
+2026-MS-state_house-77-special,runoff,melissa-sullivan,Melissa Sullivan,Melissa Sullivan,O,Nonpartisan,O,2133,,1,ms_sos
+2026-MS-state_house-77-special,runoff,chris-dunn,Chris Dunn,Chris Dunn,O,Nonpartisan,O,1143,,,ms_sos
 2026-MT-house-1,general,sam-forstag,Sam Forstag,Sam Forstag,D,Democrat,D,135132,,1,state_election_office
 2026-MT-house-1,general,aaron-flint,Aaron Flint,Aaron Flint,R,Republican,R,124854,,,state_election_office
 2026-MT-house-1,general,nick-sheedy,Nick Sheedy,Nick Sheedy,L,Libertarian,O,7721,,,state_election_office
@@ -8491,54 +8445,54 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2026-NE-senate,general,robin-richards,Robin Richards,Robin  Richards,O,Nebraska Working People,O,20045,,,state_election_office
 2026-NE-senate,general,mike-marvin,Mike Marvin,Mike  Marvin,O,Legal Marijuana Now,O,16737,,,state_election_office
 2026-NE-senate,general,chuck-conboy,Chuck Conboy,Chuck  Conboy,O,America First,O,9278,,,state_election_office
-2026-NE-state_senate-10,general,cindy-johnson,Cindy Johnson,Cindy  Johnson,I,Nonpartisan,O,8187,,1,state_election_office
-2026-NE-state_senate-10,general,rebecca-rens,Rebecca Rens,Rebecca  Rens,I,Nonpartisan,O,5710,,,state_election_office
-2026-NE-state_senate-12,general,christy-knorr,Christy Knorr,Christy  Knorr,I,Nonpartisan,O,6938,,1,state_election_office
-2026-NE-state_senate-12,general,merv-riepe,Merv Riepe,Merv  Riepe,I,Nonpartisan,O,5448,,,state_election_office
-2026-NE-state_senate-14,general,bill-bowes,Bill Bowes,Bill  Bowes,I,Nonpartisan,O,7714,,1,state_election_office
-2026-NE-state_senate-14,general,suann-witt,SuAnn Witt,SuAnn  Witt,I,Nonpartisan,O,7509,,,state_election_office
-2026-NE-state_senate-16,general,ted-japp,Ted Japp,Ted  Japp,I,Nonpartisan,O,9950,,1,state_election_office
-2026-NE-state_senate-16,general,cindy-chatt,Cindy Chatt,Cindy  Chatt,I,Nonpartisan,O,5653,,,state_election_office
-2026-NE-state_senate-18,general,jess-goldoni,Jess Goldoni,Jess  Goldoni,I,Nonpartisan,O,8313,,1,state_election_office
-2026-NE-state_senate-18,general,taylor-royal,Taylor Royal,Taylor  Royal,I,Nonpartisan,O,7807,,,state_election_office
-2026-NE-state_senate-2,general,dean-helmick,Dean Helmick,Dean  Helmick,I,Nonpartisan,O,9863,,1,state_election_office
-2026-NE-state_senate-2,general,caitlin-knutson,Caitlin Knutson,Caitlin  Knutson,I,Nonpartisan,O,8993,,,state_election_office
-2026-NE-state_senate-20,general,john-fredrickson,John Fredrickson,John  Fredrickson,I,Nonpartisan,O,10132,,1,state_election_office
-2026-NE-state_senate-20,general,chris-anderson,Chris Anderson,Chris  Anderson,I,Nonpartisan,O,6535,,,state_election_office
-2026-NE-state_senate-22,general,dawson-brunswick,Dawson Brunswick,Dawson  Brunswick,I,Nonpartisan,O,9517,,1,state_election_office
-2026-NE-state_senate-24,general,jana-hughes,Jana Hughes,Jana  Hughes,I,Nonpartisan,O,11089,,1,state_election_office
+2026-NE-state_senate-10,general,cindy-johnson,Cindy Johnson,Cindy  Johnson,I,Nonpartisan,D,8187,,1,state_election_office
+2026-NE-state_senate-10,general,rebecca-rens,Rebecca Rens,Rebecca  Rens,I,Nonpartisan,R,5710,,,state_election_office
+2026-NE-state_senate-12,general,christy-knorr,Christy Knorr,Christy  Knorr,I,Nonpartisan,D,6938,,1,state_election_office
+2026-NE-state_senate-12,general,merv-riepe,Merv Riepe,Merv  Riepe,I,Nonpartisan,R,5448,,,state_election_office
+2026-NE-state_senate-14,general,bill-bowes,Bill Bowes,Bill  Bowes,I,Nonpartisan,R,7714,,1,state_election_office
+2026-NE-state_senate-14,general,suann-witt,SuAnn Witt,SuAnn  Witt,I,Nonpartisan,D,7509,,,state_election_office
+2026-NE-state_senate-16,general,ted-japp,Ted Japp,Ted  Japp,I,Nonpartisan,R,9950,,1,state_election_office
+2026-NE-state_senate-16,general,cindy-chatt,Cindy Chatt,Cindy  Chatt,I,Nonpartisan,D,5653,,,state_election_office
+2026-NE-state_senate-18,general,jess-goldoni,Jess Goldoni,Jess  Goldoni,I,Nonpartisan,D,8313,,1,state_election_office
+2026-NE-state_senate-18,general,taylor-royal,Taylor Royal,Taylor  Royal,I,Nonpartisan,R,7807,,,state_election_office
+2026-NE-state_senate-2,general,dean-helmick,Dean Helmick,Dean  Helmick,I,Nonpartisan,R,9863,,1,state_election_office
+2026-NE-state_senate-2,general,caitlin-knutson,Caitlin Knutson,Caitlin  Knutson,I,Nonpartisan,D,8993,,,state_election_office
+2026-NE-state_senate-20,general,john-fredrickson,John Fredrickson,John  Fredrickson,I,Nonpartisan,D,10132,,1,state_election_office
+2026-NE-state_senate-20,general,chris-anderson,Chris Anderson,Chris  Anderson,I,Nonpartisan,R,6535,,,state_election_office
+2026-NE-state_senate-22,general,dawson-brunswick,Dawson Brunswick,Dawson  Brunswick,I,Nonpartisan,R,9517,,1,state_election_office
+2026-NE-state_senate-24,general,jana-hughes,Jana Hughes,Jana  Hughes,I,Nonpartisan,R,11089,,1,state_election_office
 2026-NE-state_senate-24,general,dan-winter,Dan Winter,Dan  Winter,I,Nonpartisan,O,2967,,,state_election_office
-2026-NE-state_senate-26,general,george-dungan,George Dungan,George  Dungan,I,Nonpartisan,O,7770,,1,state_election_office
-2026-NE-state_senate-26,general,tobias-howard,Tobias Howard,Tobias  Howard,I,Nonpartisan,O,3813,,,state_election_office
-2026-NE-state_senate-28,general,patty-pansing-brooks,Patty Pansing Brooks,Patty  Pansing Brooks,I,Nonpartisan,O,9467,,1,state_election_office
+2026-NE-state_senate-26,general,george-dungan,George Dungan,George  Dungan,I,Nonpartisan,D,7770,,1,state_election_office
+2026-NE-state_senate-26,general,tobias-howard,Tobias Howard,Tobias  Howard,I,Nonpartisan,R,3813,,,state_election_office
+2026-NE-state_senate-28,general,patty-pansing-brooks,Patty Pansing Brooks,Patty  Pansing Brooks,I,Nonpartisan,D,9467,,1,state_election_office
 2026-NE-state_senate-28,general,colby-woodson,Colby Woodson,Colby L. Woodson,I,Nonpartisan,O,3062,,,state_election_office
-2026-NE-state_senate-30,general,cally-ideus,Cally Ideus,Cally  Ideus,I,Nonpartisan,O,10036,,1,state_election_office
-2026-NE-state_senate-30,general,janet-bock,Janet Bock,Janet M. Bock,I,Nonpartisan,O,7239,,,state_election_office
-2026-NE-state_senate-32,general,mark-schoenrock,Mark Schoenrock,Mark  Schoenrock,I,Nonpartisan,O,8615,,1,state_election_office
-2026-NE-state_senate-32,general,shay-smith,Shay Smith,Shay  Smith,I,Nonpartisan,O,5467,,,state_election_office
-2026-NE-state_senate-34,general,loren-lippincott,Loren Lippincott,Loren  Lippincott,I,Nonpartisan,O,9206,,1,state_election_office
-2026-NE-state_senate-34,general,ben-blodgett,Ben Blodgett,Ben  Blodgett,I,Nonpartisan,O,5159,,,state_election_office
-2026-NE-state_senate-36,general,rick-holdcroft,Rick Holdcroft,Rick  Holdcroft,I,Nonpartisan,O,8617,,1,state_election_office
-2026-NE-state_senate-36,general,darin-tompkins,Darin Tompkins,Darin  Tompkins,I,Nonpartisan,O,7935,,,state_election_office
-2026-NE-state_senate-38,general,tim-anderson-ne,Tim Anderson,Tim  Anderson,I,Nonpartisan,O,8061,,1,state_election_office
-2026-NE-state_senate-38,general,janell-anderson-ehrke,Janell Anderson Ehrke,Janell  Anderson Ehrke,I,Nonpartisan,O,7647,,,state_election_office
-2026-NE-state_senate-4,general,cindy-maxwell-ostdiek,Cindy Maxwell-Ostdiek,Cindy  Maxwell-Ostdiek,I,Nonpartisan,O,9281,,1,state_election_office
-2026-NE-state_senate-4,general,brad-von-gillern,Brad von Gillern,R. Brad  von Gillern,I,Nonpartisan,O,8864,,,state_election_office
-2026-NE-state_senate-40,general,barry-dekay,Barry DeKay,Barry  DeKay,I,Nonpartisan,O,14123,,1,state_election_office
+2026-NE-state_senate-30,general,cally-ideus,Cally Ideus,Cally  Ideus,I,Nonpartisan,R,10036,,1,state_election_office
+2026-NE-state_senate-30,general,janet-bock,Janet Bock,Janet M. Bock,I,Nonpartisan,D,7239,,,state_election_office
+2026-NE-state_senate-32,general,mark-schoenrock,Mark Schoenrock,Mark  Schoenrock,I,Nonpartisan,R,8615,,1,state_election_office
+2026-NE-state_senate-32,general,shay-smith,Shay Smith,Shay  Smith,I,Nonpartisan,D,5467,,,state_election_office
+2026-NE-state_senate-34,general,loren-lippincott,Loren Lippincott,Loren  Lippincott,I,Nonpartisan,R,9206,,1,state_election_office
+2026-NE-state_senate-34,general,ben-blodgett,Ben Blodgett,Ben  Blodgett,I,Nonpartisan,D,5159,,,state_election_office
+2026-NE-state_senate-36,general,rick-holdcroft,Rick Holdcroft,Rick  Holdcroft,I,Nonpartisan,R,8617,,1,state_election_office
+2026-NE-state_senate-36,general,darin-tompkins,Darin Tompkins,Darin  Tompkins,I,Nonpartisan,D,7935,,,state_election_office
+2026-NE-state_senate-38,general,tim-anderson-ne,Tim Anderson,Tim  Anderson,I,Nonpartisan,R,8061,,1,state_election_office
+2026-NE-state_senate-38,general,janell-anderson-ehrke,Janell Anderson Ehrke,Janell  Anderson Ehrke,I,Nonpartisan,R,7647,,,state_election_office
+2026-NE-state_senate-4,general,cindy-maxwell-ostdiek,Cindy Maxwell-Ostdiek,Cindy  Maxwell-Ostdiek,I,Nonpartisan,D,9281,,1,state_election_office
+2026-NE-state_senate-4,general,brad-von-gillern,Brad von Gillern,R. Brad  von Gillern,I,Nonpartisan,R,8864,,,state_election_office
+2026-NE-state_senate-40,general,barry-dekay,Barry DeKay,Barry  DeKay,I,Nonpartisan,R,14123,,1,state_election_office
 2026-NE-state_senate-41,general,joe-johnson-ne,Joe Johnson,Joe  Johnson,I,Nonpartisan,O,7600,,1,state_election_office
 2026-NE-state_senate-41,general,jeremy-heneger,Jeremy Heneger,Jeremy  Heneger,I,Nonpartisan,O,4407,,,state_election_office
 2026-NE-state_senate-41-special,general,joe-johnson-ne,Joe Johnson,Joe Johnson,O,Nonpartisan,O,7578,,1,ballotpedia
 2026-NE-state_senate-41-special,general,jeremy-heneger,Jeremy Heneger,Jeremy Heneger,O,Nonpartisan,O,4396,,,ballotpedia
-2026-NE-state_senate-42,general,mike-jacobson,Mike Jacobson,Mike  Jacobson,I,Nonpartisan,O,10125,,1,state_election_office
+2026-NE-state_senate-42,general,mike-jacobson,Mike Jacobson,Mike  Jacobson,I,Nonpartisan,R,10125,,1,state_election_office
 2026-NE-state_senate-42,general,shaylee-scranton,Shaylee Scranton,Shaylee S. Scranton,I,Nonpartisan,O,3495,,,state_election_office
-2026-NE-state_senate-44,general,teresa-ibach,Teresa Ibach,Teresa  Ibach,I,Nonpartisan,O,10243,,1,state_election_office
-2026-NE-state_senate-46,general,danielle-conrad,Danielle Conrad,Danielle  Conrad,I,Nonpartisan,O,5516,,1,state_election_office
-2026-NE-state_senate-48,general,brian-hardin,Brian Hardin,Brian  Hardin,I,Nonpartisan,O,7576,,1,state_election_office
-2026-NE-state_senate-48,general,jessica-landers,Jessica Landers,Jessica M. Landers,I,Nonpartisan,O,4085,,,state_election_office
-2026-NE-state_senate-6,general,patrick-leahy-ne,Patrick Leahy,Patrick  Leahy,I,Nonpartisan,O,8336,,1,state_election_office
-2026-NE-state_senate-6,general,nate-ostdiek,Nate Ostdiek,Nate  Ostdiek,I,Nonpartisan,O,6180,,,state_election_office
-2026-NE-state_senate-8,general,erin-feichtinger,Erin Feichtinger,Erin  Feichtinger,I,Nonpartisan,O,9719,,1,state_election_office
-2026-NE-state_senate-8,general,josh-livingston,Josh Livingston,Josh  Livingston,I,Nonpartisan,O,3600,,,state_election_office
+2026-NE-state_senate-44,general,teresa-ibach,Teresa Ibach,Teresa  Ibach,I,Nonpartisan,R,10243,,1,state_election_office
+2026-NE-state_senate-46,general,danielle-conrad,Danielle Conrad,Danielle  Conrad,I,Nonpartisan,D,5516,,1,state_election_office
+2026-NE-state_senate-48,general,brian-hardin,Brian Hardin,Brian  Hardin,I,Nonpartisan,R,7576,,1,state_election_office
+2026-NE-state_senate-48,general,jessica-landers,Jessica Landers,Jessica M. Landers,I,Nonpartisan,R,4085,,,state_election_office
+2026-NE-state_senate-6,general,patrick-leahy-ne,Patrick Leahy,Patrick  Leahy,I,Nonpartisan,D,8336,,1,state_election_office
+2026-NE-state_senate-6,general,nate-ostdiek,Nate Ostdiek,Nate  Ostdiek,I,Nonpartisan,D,6180,,,state_election_office
+2026-NE-state_senate-8,general,erin-feichtinger,Erin Feichtinger,Erin  Feichtinger,I,Nonpartisan,D,9719,,1,state_election_office
+2026-NE-state_senate-8,general,josh-livingston,Josh Livingston,Josh  Livingston,I,Nonpartisan,D,3600,,,state_election_office
 2026-NE-treasurer,general,daniel-ebers,Daniel Ebers,Daniel Ebers,D,,D,312366,,,ap
 2026-NE-treasurer,general,joey-spellerberg,Joey Spellerberg,Joey Spellerberg,R,,R,433312,,1,ap
 2026-NH-governor,general,kelly-ayotte,Kelly Ayotte,Kelly Ayotte,R,Republican,R,324734,,1,ap_certified
@@ -10864,15 +10818,15 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2026-OH-state_house-18,general,maureen-lynn,Maureen Lynn,Maureen Lynn,R,,R,4592,,,ap_certified
 2026-OH-state_house-19,general,nicole-sigurdson,Nicole Sigurdson,Nicole Sigurdson,D,,D,35247,,1,ap_certified
 2026-OH-state_house-19,general,ed-hargate,Ed Hargate,Ed Hargate,R,,R,21984,,,ap_certified
-2026-OH-state_house-2,general,charity-martin-king,Charity Martin King,Charity Martin King,D,Democratic,D,30880,,1,civicapi
-2026-OH-state_house-20,general,eugene-miller,Eugene Miller,Eugene Miller,D,Democratic,D,23546,,1,civicapi
+2026-OH-state_house-2,general,charity-martin-king,Charity Martin King,Charity Martin King,D,Democratic,D,32015,,1,state_election_office
+2026-OH-state_house-20,general,eugene-miller,Eugene Miller,Eugene Miller,D,Democratic,D,24376,,1,state_election_office
 2026-OH-state_house-21,general,eric-synenberg,Eric Synenberg,Eric Synenberg,D,,D,40512,,1,ap_certified
 2026-OH-state_house-21,general,tina-barhams,Tina Barhams,Tina Barhams,R,,R,7857,,,ap_certified
-2026-OH-state_house-22,general,darnell-brewer,Darnell Brewer,Darnell T. Brewer,D,Democratic,D,31270,,1,civicapi
+2026-OH-state_house-22,general,darnell-brewer,Darnell Brewer,Darnell T. Brewer,D,Democratic,D,32136,,1,state_election_office
 2026-OH-state_house-23,general,dan-troy,Dan Troy,Daniel P. Troy,D,,D,32731,,1,ap_certified
 2026-OH-state_house-23,general,julie-belich,Julie Belich,Julie A. Belich,R,,R,23623,,,ap_certified
-2026-OH-state_house-24,general,dani-isaacsohn,Dani Isaacsohn,Dani Isaacsohn,D,Democratic,D,25507,,1,civicapi
-2026-OH-state_house-25,general,cecil-thomas,Cecil Thomas,Cecil Thomas,D,Democratic,D,30656,,1,civicapi
+2026-OH-state_house-24,general,dani-isaacsohn,Dani Isaacsohn,Dani Isaacsohn,D,Democratic,D,26722,,1,state_election_office
+2026-OH-state_house-25,general,cecil-thomas,Cecil Thomas,Cecil Thomas,D,Democratic,D,32046,,1,state_election_office
 2026-OH-state_house-26,general,ashley-bryant-bailey,Ashley Bryant Bailey,Ashley Bryant Bailey,D,,D,40963,,1,ap_certified
 2026-OH-state_house-26,general,tom-brinkman,Tom Brinkman,Tom Brinkman,R,,R,14003,,,ap_certified
 2026-OH-state_house-27,general,rachel-baker,Rachel Baker,Rachel Baker,D,,D,37626,,1,ap_certified
@@ -10901,10 +10855,10 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2026-OH-state_house-36,general,chuck-horn,Chuck Horn,Chuck Horn,I,IND,O,1121,,,ap_certified
 2026-OH-state_house-37,general,tom-herner,Tom Herner,Tom Herner,D,,D,27018,,1,ap_certified
 2026-OH-state_house-37,general,tom-young-oh,Tom Young,Tom Young,R,,R,26782,,,ap_certified
-2026-OH-state_house-38,general,desiree-tims,Desireè Tims,Desiree Tims,D,Democratic,D,30408,,1,civicapi
+2026-OH-state_house-38,general,desiree-tims,Desireè Tims,Desiree Tims,D,Democratic,D,31783,,1,state_election_office
 2026-OH-state_house-39,general,daquan-neal,Daquan Neal,Daquan Neal,D,,D,23444,,1,ap_certified
 2026-OH-state_house-39,general,mark-campbell,Mark Campbell,Mark Campbell,R,,R,21648,,,ap_certified
-2026-OH-state_house-4,general,beryl-brown-piccolantonio,Beryl Brown Piccolantonio,Beryl Brown Piccolantonio,D,Democratic,D,42617,,1,civicapi
+2026-OH-state_house-4,general,beryl-brown-piccolantonio,Beryl Brown Piccolantonio,Beryl Brown Piccolantonio,D,Democratic,D,43696,,1,state_election_office
 2026-OH-state_house-40,general,rodney-creech,Rodney Creech,Rodney Creech,R,,R,30126,,1,ap_certified
 2026-OH-state_house-40,general,timothy-hornbacker,Timothy Hornbacker,Timothy B. Hornbacker,D,,D,13693,,,ap_certified
 2026-OH-state_house-40,general,joshua-umbaugh,Joshua Umbaugh,Joshua A. Umbaugh,L,LIB,O,2283,,,ap_certified
@@ -10965,7 +10919,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2026-OH-state_house-62,general,ron-grethel,Ron Grethel,Ron Grethel,L,LIB,O,3581,,,ap_certified
 2026-OH-state_house-63,general,adam-bird,Adam Bird,Adam C. Bird,R,,R,30253,,1,ap_certified
 2026-OH-state_house-63,general,debbie-davidson,Debbie Davidson,Debbie Davidson,D,,D,14040,,,ap_certified
-2026-OH-state_house-64,general,nick-santucci,Nick Santucci,Nick Santucci,R,Republican,R,26736,,1,civicapi
+2026-OH-state_house-64,general,nick-santucci,Nick Santucci,Nick Santucci,R,Republican,R,27108,,1,state_election_office
 2026-OH-state_house-65,general,david-thomas-oh,David Thomas,David Thomas,R,,R,27336,,1,ap_certified
 2026-OH-state_house-65,general,john-barbo,John Barbo,John Barbo,D,,D,20452,,,ap_certified
 2026-OH-state_house-66,general,sean-hutson,Sean Hutson,Sean M. Hutson,R,,R,31616,,1,ap_certified
@@ -11050,7 +11004,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2026-OH-state_house-98,general,scott-grund,Scott Grund,Scott Grund,D,,D,10480,,,ap_certified
 2026-OH-state_house-99,general,sarah-fowler-arthur,Sarah Fowler Arthur,Sarah Fowler Arthur,R,,R,28818,,1,ap_certified
 2026-OH-state_house-99,general,louis-murphy,Louis Murphy,Louis Murphy,D,,D,20470,,,ap_certified
-2026-OH-state_senate-1,general,craig-riedel,Craig Riedel,Craig S. Riedel,R,Republican,R,104450,,1,civicapi
+2026-OH-state_senate-1,general,craig-riedel,Craig Riedel,Craig S. Riedel,R,Republican,R,103948,,1,state_election_office
 2026-OH-state_senate-11,general,paula-hicks-hudson,Paula Hicks-Hudson,Paula Hicks-Hudson,D,,D,74654,,1,ap_certified
 2026-OH-state_senate-11,general,james-nowak,James Nowak,James Nowak,R,,R,32892,,,ap_certified
 2026-OH-state_senate-11,general,kenneth-sharp,Kenneth Sharp,Kenneth W. Sharp,L,LIB,O,3742,,,ap_certified

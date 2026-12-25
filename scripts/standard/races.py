@@ -8,6 +8,7 @@ Each race is rebuilt from the standard rows afterwards and compared with today's
 (`roundtrip`), so "totals equal today's" is checked on every build.
 """
 import collections
+import csv
 import datetime
 import json
 import os
@@ -136,12 +137,24 @@ def federal(cur, first_rounds, names, fips_state):
         slot_round = deciding if not (fr and deciding == "rcv_first") else None
         if slot_round:
             lead = "D" if dem >= rep else "R"
+            if dem == rep == 0 and bool(r.get("demCandidate")) != bool(r.get("repCandidate")):
+                lead = "D" if r.get("demCandidate") else "R"  # elected unopposed with no count on file: the one candidate won
             for slot, nm, votes, party, inc in (("D", r.get("demCandidate"), dem, r.get("demParty") or "D", "appointed" if r.get("demAppointed") else r.get("demIncumbent")),
                                                 ("R", r.get("repCandidate"), rep, r.get("repParty") or "R", "appointed" if r.get("repAppointed") else r.get("repIncumbent"))):
                 if not nm and votes == 0:
                     continue
                 cid = names.resolve(nm, st, year, rid) if nm else ""
                 totals.append([rid, slot_round, cid, names.name.get(cid, nm or ""), nm or "", party, HOUSE_PARTY_LABELS.get((old, slot), ""), slot, votes, inc if inc == "appointed" else 1 if inc else "", 1 if slot == lead and other <= max(dem, rep) else "", SOURCE_TODAY])
+            # Candidates named inside the "other" figure (data-entry/race_third_candidates.csv): each is a line of
+            # the race with its own party, outside the two slots, and the rest stays "Other candidates".
+            for c in cur.get("raceThird", {}).get((year, st, office, district, kind), []):
+                p = c["party"]
+                party = p if p in "DRLG" else "I" if p in ("I", "N") else "O"
+                cid = names.resolve(c["candidate"], st, year, rid)
+                totals.append([rid, slot_round, cid, names.name.get(cid, c["candidate"]), c["candidate"], party, PARTY_LABEL.get(p, "") if party != p or p in "LG" else "", "O", c["votes"], "", "", c["source"]])
+                other -= c["votes"]
+            if other < 0:
+                problems.append(f"{rid}: the named third candidates exceed the other votes by {-other}")
             if other > 0:
                 totals.append([rid, slot_round, "", "Other candidates", "", "O", "", "O", other, "", "", SOURCE_TODAY])
         if fr:
@@ -267,6 +280,12 @@ def federal_files(root):
             pr["office"] = office
             pr["key"] = f'{int(r["district_id"]):04d}' if office == "house" else r["state_abbr"]
             fed.append(pr)
+    third = collections.defaultdict(list)
+    tp = os.path.join(base, "race_third_candidates.csv")
+    if os.path.exists(tp):
+        for r in _csv_rows(tp):
+            third[(int(r["year"]), r["state"], r["office"], r["district"], r["type"] or "regular")].append(
+                {"candidate": r["candidate"], "party": r["party"], "votes": int(r["votes"]), "source": r["source"]})
     for r in _csv_rows(os.path.join(base, "president_past_results.csv")):
         abbr = r.get("state_abbr") or ""
         if not abbr:
@@ -287,7 +306,7 @@ def federal_files(root):
         if inc in ("R", "BOTH"):
             e["repIncumbent"] = True
         pres.append(e)
-    return {"fedRaces": fed, "pres": pres}
+    return {"fedRaces": fed, "pres": pres, "raceThird": third}
 
 
 def _js_key_order(d):
@@ -431,10 +450,29 @@ def add_new_candidates(misses, names_path, aliases_path, today):
     return added, joined, held
 
 
-def stateleg(cur, names):
+FIRST_ROUND_SOURCES = {"Louisiana Secretary of State": "la_sos", "Georgia Secretary of State": "state_election_office"}
+
+
+def stateleg_first_rounds(root):
+    """data-entry/state-leg-results/first_rounds.csv: the first count of a legislative seat decided by a
+    runoff (Louisiana's October primary), one row per candidate. (state, year, chamber, district) -> rows."""
+    out = collections.defaultdict(list)
+    path = os.path.join(root, "data-entry", "state-leg-results", "first_rounds.csv")
+    if os.path.exists(path):
+        with open(path, newline="", encoding="utf-8") as f:
+            for r in csv.DictReader(f):
+                out[(r["state"], int(r["year"]), r["chamber"], r["district"])].append(r)
+    return out
+
+
+def stateleg(cur, names, first_rounds=None):
     """data/stateLegResults.ts -> one race per district (per numbered seat where the seats are
-    labelled), one row per candidate. Returns races, totals, aliases, problems."""
+    labelled), one row per candidate. Returns races, totals, aliases, problems.
+    `first_rounds` (stateleg_first_rounds): a seat decided by a runoff also gets its first count, as rows
+    of the round its file names ("primary"). The race's own lines stay in the round "general", the name
+    every legislative race's deciding round has, and its date becomes the runoff's where the file gives none."""
     races, totals, aliases, problems = [], [], [], []
+    first_rounds = dict(first_rounds or {})
     chamber_years, carried = [], []
     seen_chambers = collections.Counter()
     assigned = {}  # (race_id, candidate_id) -> party, where the file's district sums give one
@@ -508,9 +546,14 @@ def stateleg(cur, names):
                                 carried.append([rid, field, on_file, from_rows])
                                 note_over = note_over or "the party sums on file differ from the candidate rows (see carried_figures.csv)"
                 note = "votes the source could not place in a district" if key.strip().lower() == "statewide" else note_over
+                for fr in first_rounds.pop((st, year, x["chamber"], key), []) if not by_post else []:
+                    fp = fr["party"] if fr["party"] in ("D", "R") else "O"
+                    cid = names.resolve(fr["candidate"], st, year, rid)
+                    rows.append([rid, fr["round"], cid, names.name.get(cid, fr["candidate"]), fr["candidate"], fp, "", fp, int(fr["votes"]), "", "", FIRST_ROUND_SOURCES[fr["source"]]])
                 races.append([rid, year, date, st, office, I.district_number(key), post or "", max(winners, 1), "regular", "general", total, status, "", note])
                 totals += rows
                 aliases.append([old + (f"-{post}" if post else ""), rid, "legislative results key"])
+    problems += [f"first round on file for {k}, which is not a race" for k in sorted(first_rounds) if k[1] != 2026]  # 2026: races_more.results_2026
     return races, totals, aliases, problems, assigned, chamber_years, carried
 
 
@@ -538,7 +581,7 @@ def stateleg_roundtrip(cur, races, totals, aliases, names, carried=()):
             if not rids:
                 diffs.append(f"{old}: no race id")
                 continue
-            got = [t for rid in rids for t in rows[rid]]
+            got = [t for rid in rids for t in rows[rid] if t[1] == race[rid][9]]  # the deciding round: a first count is not in the file
             if r.get("noCount"):
                 if any(t[8] != "" for t in got) or any(race[rid][11] != "no_count" for rid in rids):
                     diffs.append(f"{old}: a count where today has none")

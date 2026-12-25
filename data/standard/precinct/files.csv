@@ -211,6 +211,7 @@ year,state,source,file,rows,precincts,votes
 2016,AL,table,data-entry/precincts/raw/medsl/2016/by_state/AL.parquet,24144,2335,6085804
 2016,AR,oe,data-entry/precincts/raw/medsl/2016/by_state/AR.oe.parquet,15913,2500,2692601
 2016,AR,table,data-entry/precincts/raw/medsl/2016/by_state/AR.parquet,164525,2543,3842504
+2016,AZ,official,data-entry/precincts/raw/medsl/2016/by_state/AZ.official.parquet,27459,1469,13398150
 2016,AZ,table,data-entry/precincts/raw/medsl/2016/by_state/AZ.parquet,64875,1469,13398044
 2016,CA,table,data-entry/precincts/raw/medsl/2016/by_state/CA.parquet,602225,28819,59946812
 2016,CO,table,data-entry/precincts/raw/medsl/2016/by_state/CO.parquet,128161,3011,12043313
@@ -415,6 +416,7 @@ year,state,source,file,rows,precincts,votes
 2022,FL,table,data-entry/precincts/raw/medsl/2022/by_state/FL.parquet,142119,6013,32890518
 2022,GA,table,data-entry/precincts/raw/medsl/2022/by_state/GA.parquet,136771,2879,37228223
 2022,HI,table,data-entry/precincts/raw/medsl/2022/by_state/HI.parquet,5695,236,1884394
+2022,IA,official,data-entry/precincts/raw/medsl/2022/by_state/IA.official.parquet,7611,1653,1889346
 2022,IA,table,data-entry/precincts/raw/medsl/2022/by_state/IA.parquet,38432,1653,5536756
 2022,ID,table,data-entry/precincts/raw/medsl/2022/by_state/ID.parquet,18970,1044,6048369
 2022,IL,table,data-entry/precincts/raw/medsl/2022/by_state/IL.parquet,263292,9663,21011517
@@ -455,6 +457,7 @@ year,state,source,file,rows,precincts,votes
 2022,VA,table,data-entry/precincts/raw/medsl/2022/by_state/VA.parquet,9704,3075,3047574
 2022,VT,oe,data-entry/precincts/raw/medsl/2022/by_state/VT.oe.parquet,2153,247,910365
 2022,VT,table,data-entry/precincts/raw/medsl/2022/by_state/VT.parquet,13332,247,1985198
+2022,WA,official,data-entry/precincts/raw/medsl/2022/by_state/WA.official.parquet,96525,8021,13112146
 2022,WA,table,data-entry/precincts/raw/medsl/2022/by_state/WA.parquet,104544,8105,13094953
 2022,WI,table,data-entry/precincts/raw/medsl/2022/by_state/WI.parquet,58005,3626,11623749
 2022,WV,table,data-entry/precincts/raw/medsl/2022/by_state/WV.parquet,10693,1690,1391245
@@ -464,6 +467,7 @@ year,state,source,file,rows,precincts,votes
 2023,MS,table,data-entry/precincts/raw/medsl/2023/by_state/MS.parquet,10482,1748,2242532
 2023,NJ,table,data-entry/precincts/raw/medsl/2023/by_state/NJ.parquet,3561,570,5003507
 2023,VA,table,data-entry/precincts/raw/medsl/2023/by_state/VA.parquet,15595,2675,4785657
+2024,WI,official,data-entry/precincts/raw/medsl/2024/by_state/WI.official.parquet,102701,3603,14893875
 2025,NJ,table,data-entry/precincts/raw/medsl/2025/by_state/NJ.parquet,4746,698,9557133
 2025,VA,table,data-entry/precincts/raw/medsl/2025/by_state/VA.parquet,15203,2533,6741451
 2026,AL,table,data-entry/precincts/raw/medsl/2026/by_state/AL.parquet,52579,2071,7936735

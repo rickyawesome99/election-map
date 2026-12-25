@@ -43,7 +43,22 @@ canvass for every candidate in all 105 races compared. So:
     count differs from AP's certified one takes AP's count, with civicAPI's county rows scaled per
     candidate to add up to it: source "AP certified count (via NYT); county rows scaled from
     civicAPI", flags `ap_certified` and `county_scaled`. 532 races on 2026-12-19.
-  - Left on civicAPI: unopposed seats AP doesn't count (no certified figure from AP), and IL.
+  - Left on civicAPI: unopposed seats AP doesn't count (no certified figure from AP). (Illinois'
+    legislature moved to the State Board's canvass on 2026-12-24, see below.)
+
+**Illinois legislature and hand-entered official rows (2026-12-24).** Illinois is `direct` for its
+State Senate and House of Representatives: the `il_sbe` adapter reads the State Board of Elections'
+Official Canvass (`raw/direct/IL/official-canvass.pdf`, needs pdftotext), totals and counties, and stops
+if any candidate's counties do not add up to the printed total. A write-in candidate keeps the printed
+name with party "Write-in" and does not count as an opponent. Illinois' Senate, governor and U.S. House
+races stay on the certified counts above. 108 of the 157 legislative totals changed (many were frozen
+early on the feed, or at 0 for unopposed seats); no leader changed.
+`../results_2026_official_rows.csv` holds official rows entered by hand, applied by `build.py` before
+the runoff step: `total` rows replace a race's statewide lines (Mississippi House 77 special: the
+certified first round; its runoff is on the special-election list, so the runoff file is not applied to
+it), `county` rows replace a race's county rows and must add up to the race (Indiana House 7 and 21,
+Senate 11; Nevada Assembly 39), and a `no_counties` row removes them (Nevada Senate 17, until the
+state's page is downloaded by hand). Each row names its office and address.
 
 **Certified counts for Senate, governor and House (2026-12-18).** civicAPI stopped on 2026-11-28,
 before most states certified, so its federal and governor counts were frozen short (New York's House
@@ -62,6 +77,8 @@ replaces the feed's write-ins when AP has one, and AP's county rows replace the 
 | `ncsbe` | NC | precinct (summed up) |
 | `mn_sos` | MN | precinct (summed up) |
 | `hi_oe` | HI | precinct (summed up; county from the House district) |
+| `il_sbe` | IL (State Senate and House of Representatives only) | state, county, from the official canvass PDF |
+| `ky_sbe` | KY (State Senate and House of Representatives only) | state, county, from the State Board's certification of vote totals (PDF) |
 | `results_export` | MT | state, county |
 | `clarity` | SC | precinct (summed up); one Clarity ENR detail.xml per county; the state's recount election (`CLARITY_RECOUNTS` in fetch.py) replaces SC-02, HD-27, HD-89 |
 | `wy_sos` | WY | precinct (summed up); the Secretary of State's official results zip (precinct-by-precinct workbook, each county's Total row checked). Added 2026-11-23: civicAPI had 46 uncontested legislative seats at 0 votes and no write-ins |

@@ -41,8 +41,8 @@
    "3": {
     "demVotes": 4353,
     "repVotes": 15753,
-    "othVotes": 0,
-    "totalVotes": 20106,
+    "othVotes": 835,
+    "totalVotes": 20941,
     "candidates": [
      {
       "name": "Timothy Hill",
@@ -54,6 +54,11 @@
       "name": "Leah R. Kirk",
       "party": "D",
       "votes": 4353
+     },
+     {
+      "name": "Suzanne Parker",
+      "party": "O",
+      "votes": 835
      }
     ]
    },
@@ -222,8 +227,8 @@
    "13": {
     "demVotes": 10012,
     "repVotes": 9716,
-    "othVotes": 0,
-    "totalVotes": 19728,
+    "othVotes": 1084,
+    "totalVotes": 20812,
     "candidates": [
      {
       "name": "Gloria Johnson",
@@ -235,6 +240,11 @@
       "name": "Gary Loe",
       "party": "R",
       "votes": 9716
+     },
+     {
+      "name": "Nick H. Cazana",
+      "party": "O",
+      "votes": 1084
      }
     ]
    },
@@ -581,8 +591,8 @@
    "32": {
     "demVotes": 5983,
     "repVotes": 16442,
-    "othVotes": 0,
-    "totalVotes": 22425,
+    "othVotes": 1228,
+    "totalVotes": 23653,
     "candidates": [
      {
       "name": "Kent Calfee",
@@ -594,6 +604,11 @@
       "name": "Jack W. McNew",
       "party": "D",
       "votes": 5983
+     },
+     {
+      "name": "Allen R. Cole",
+      "party": "O",
+      "votes": 1228
      }
     ]
    },
@@ -1255,8 +1270,8 @@
    "69": {
     "demVotes": 11661,
     "repVotes": 8865,
-    "othVotes": 0,
-    "totalVotes": 20526,
+    "othVotes": 606,
+    "totalVotes": 21132,
     "candidates": [
      {
       "name": "David A. Shepard",
@@ -1269,14 +1284,19 @@
       "name": "Wayne White",
       "party": "R",
       "votes": 8865
+     },
+     {
+      "name": "Kenneth W. Buser",
+      "party": "O",
+      "votes": 606
      }
     ]
    },
    "70": {
     "demVotes": 10120,
     "repVotes": 11496,
-    "othVotes": 0,
-    "totalVotes": 21616,
+    "othVotes": 863,
+    "totalVotes": 22479,
     "candidates": [
      {
       "name": "Barry Doss",
@@ -1288,6 +1308,11 @@
       "name": "Calvin Moore",
       "party": "D",
       "votes": 10120
+     },
+     {
+      "name": "John C. Johnson",
+      "party": "O",
+      "votes": 863
      }
     ]
    },
@@ -1371,8 +1396,8 @@
    "75": {
     "demVotes": 9155,
     "repVotes": 13060,
-    "othVotes": 0,
-    "totalVotes": 22215,
+    "othVotes": 968,
+    "totalVotes": 23183,
     "candidates": [
      {
       "name": "Tim Wirgau",
@@ -1385,6 +1410,11 @@
       "name": "Steve R. Wright",
       "party": "D",
       "votes": 9155
+     },
+     {
+      "name": "James Hart",
+      "party": "O",
+      "votes": 968
      }
     ]
    },

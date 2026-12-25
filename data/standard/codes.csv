@@ -251,6 +251,7 @@ party,L,,Libertarian,
 party,O,,Other,any other party; the party as printed is in party_label
 party,R,,Republican,
 party,W,,Write-in,a write-in line or a named write-in candidate; never a side
+round,first_round,,First count of a legislative general election decided by runoff,
 round,general,,General election,
 round,primary,,Primary,
 round,question,,Recall question (yes/no),

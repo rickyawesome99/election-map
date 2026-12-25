@@ -23,7 +23,7 @@ race_id,year,date,state,office,district,post,seats,type,deciding_round,total_vot
 2023-KY-treasurer,2023,2023-11-07,KY,treasurer,,,1,regular,general,1285138,contested,,
 2023-LA-agriculture_commissioner,2023,2023-10-14,LA,agriculture_commissioner,,,1,regular,primary,,no_count,,
 2023-LA-attorney_general,2023,2023-11-18,LA,attorney_general,,,1,regular,runoff,669594,contested,,
-2023-LA-governor,2023,,LA,governor,,,1,regular,general,1062504,contested,,
+2023-LA-governor,2023,,LA,governor,,,1,regular,general,1062498,contested,,
 2023-LA-insurance_commissioner,2023,2023-10-14,LA,insurance_commissioner,,,1,regular,primary,,no_count,,
 2023-LA-lieutenant_governor,2023,2023-10-14,LA,lieutenant_governor,,,1,regular,primary,1035594,contested,,
 2023-LA-secretary_of_state,2023,2023-11-18,LA,secretary_of_state,,,1,regular,runoff,668233,contested,,
@@ -306,7 +306,7 @@ race_id,year,date,state,office,district,post,seats,type,deciding_round,total_vot
 2023-NJ-state_house-13,2023,,NJ,state_house,13,,2,regular,general,106554,contested,,
 2023-NJ-state_house-14,2023,,NJ,state_house,14,,2,regular,general,108421,contested,,
 2023-NJ-state_house-15,2023,,NJ,state_house,15,,2,regular,general,65362,contested,,
-2023-NJ-state_house-16,2023,,NJ,state_house,16,,2,regular,general,120681,contested,,"today's file gives a total of 120663, 18 fewer than its candidates"
+2023-NJ-state_house-16,2023,,NJ,state_house,16,,2,regular,general,120663,contested,,"today's file gives a total of 120663, 18 fewer than its candidates"
 2023-NJ-state_house-17,2023,,NJ,state_house,17,,2,regular,general,55467,contested,,
 2023-NJ-state_house-18,2023,,NJ,state_house,18,,2,regular,general,74078,contested,,
 2023-NJ-state_house-19,2023,,NJ,state_house,19,,2,regular,general,59917,contested,,
@@ -334,7 +334,7 @@ race_id,year,date,state,office,district,post,seats,type,deciding_round,total_vot
 2023-NJ-state_house-39,2023,,NJ,state_house,39,,2,regular,general,122630,contested,,
 2023-NJ-state_house-4,2023,,NJ,state_house,4,,2,regular,general,113565,contested,,
 2023-NJ-state_house-40,2023,,NJ,state_house,40,,2,regular,general,102393,contested,,
-2023-NJ-state_house-5,2023,,NJ,state_house,5,,2,regular,general,74185,contested,,"today's file gives a total of 74135, 50 fewer than its candidates"
+2023-NJ-state_house-5,2023,,NJ,state_house,5,,2,regular,general,74135,contested,,"today's file gives a total of 74135, 50 fewer than its candidates"
 2023-NJ-state_house-6,2023,,NJ,state_house,6,,2,regular,general,98914,contested,,
 2023-NJ-state_house-7,2023,,NJ,state_house,7,,2,regular,general,97262,contested,,
 2023-NJ-state_house-8,2023,,NJ,state_house,8,,2,regular,general,110339,contested,,
@@ -396,7 +396,7 @@ race_id,year,date,state,office,district,post,seats,type,deciding_round,total_vot
 2023-TN-state_house-52-special,2023,2023-08-03,TN,state_house,52,,1,special,general,6720,contested,,
 2023-TN-state_house-86-special,2023,2023-03-14,TN,state_house,86,,1,special,general,443,uncontested,,
 2023-TN-state_house-86-special-2,2023,2023-08-03,TN,state_house,86,,1,special,general,2596,contested,,
-2023-TX-state_house-2-special,2023,2023-11-07,TX,state_house,2,,1,special,general,28360,contested,,
+2023-TX-state_house-2-special,2023,2024-01-30,TX,state_house,2,,1,special,runoff,13562,contested,,
 2023-UT-house-2-special,2023,2023-11-21,UT,house,2,,1,special,general,157473,contested,,
 2023-VA-house-4-special,2023,2023-02-21,VA,house,4,,1,special,general,110252,contested,,
 2023-VA-state_house-1,2023,,VA,state_house,1,,1,regular,general,25625,uncontested,,

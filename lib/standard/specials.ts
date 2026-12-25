@@ -53,8 +53,9 @@ function buildStandardSpecials(): SpecialElection[] {
     if (d.names_candidates) {
       // A special that is its own race has its candidates in the totals; one another file holds keeps the list's lines.
       // A runoff the list added as a round to a race another file began is read from that round.
-      const own = rc && !listCands.has(d.special_id) && (aliasCount.get(d.race_id) === 1 || totals.has(`${d.race_id}|${d.round_in_list}`));
-      const round = rc && aliasCount.get(d.race_id) === 1 ? rc.deciding_round : d.round_in_list;
+      // `list_figures`: the race holds a later count than the list, so the race's lines are shown (the list's own are kept on file).
+      const own = rc && (d.list_figures ? totals.has(`${d.race_id}|${rc.deciding_round}`) : !listCands.has(d.special_id) && (aliasCount.get(d.race_id) === 1 || totals.has(`${d.race_id}|${d.round_in_list}`)));
+      const round = rc && (d.list_figures || aliasCount.get(d.race_id) === 1) ? rc.deciding_round : d.round_in_list;
       const src = own
         ? (totals.get(`${d.race_id}|${round}`) ?? []).filter((t) => t.name_as_filed).map((t) => ({ name: shownName(t), party: t.party, label: t.party_label, votes: t.votes, winner: t.winner, incumbent: t.incumbent }))
         : listCands.get(d.special_id) ?? [];

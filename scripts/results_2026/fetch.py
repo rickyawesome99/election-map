@@ -226,6 +226,47 @@ def fetch_ks(s, manifest):
     stamp(manifest, "direct/KS", s["url"], size)
 
 
+# Illinois: the State Board of Elections' Official Canvass (one PDF, every office by county), listed on
+# elections.il.gov/electionoperations/DownloadVoteTotals.aspx under 2026. The link on that page is a long
+# token; if it stops answering with a PDF, download "Official Canvass, General Election" from that page by
+# hand and put the new link here.
+IL_CANVASS = "https://elections.il.gov/NewDocDisplay.aspx?khDtbt6dhc8zLboSZnz8zqVh5SQVox7uAOAe2nieWDAlNyd4%2btjArHsz9xVXIJ4p6Y57u3FvWw0%2bgnNWdT3uKyV44EJPSNKJqSNPoTMrt%2fmA2Vga9kq1ZX6%2f0lBROK1DmIXy%2fEucNyYjTbaS2ofZiBEhPRKGewj1qJ7T5mQAOCftDubZIY0zoXc0e8l6lUVf8h5cnHXMTiS0sU7TzKi9ncnxSBEMuu3x"
+
+
+def fetch_il(s, manifest):
+    dest = RAW / "direct" / "IL" / "official-canvass.pdf"
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    body = get(IL_CANVASS)
+    if not body.startswith(b"%PDF"):
+        raise RuntimeError("IL canvass: the link did not answer with a PDF (see IL_CANVASS)")
+    dest.write_bytes(body)
+    print(f"  IL {s['source']}: official canvass, {dest.stat().st_size:,} bytes")
+    stamp(manifest, "direct/IL", s["url"], dest.stat().st_size)
+
+
+KY_CERTIFICATION = "https://elect.ky.gov/results/2020-2029/Documents/2026%20General%20Certification%20of%20Vote%20Totals%20Final.pdf"
+
+
+def fetch_ky(s, manifest):
+    """Kentucky's certification of vote totals, one PDF. elect.ky.gov sometimes refuses automated
+    requests (403): then download the file by hand to raw/direct/KY/certification.pdf and run again;
+    a file already there is kept."""
+    dest = RAW / "direct" / "KY" / "certification.pdf"
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    try:
+        body = get(KY_CERTIFICATION, tries=1)
+    except Exception as e:  # noqa: BLE001
+        if not dest.exists():
+            raise RuntimeError(f"KY certification: {e}; download {KY_CERTIFICATION} by hand to {dest}")
+        print(f"  KY {s['source']}: the site refused ({e}); keeping the file on hand, {dest.stat().st_size:,} bytes")
+        return
+    if not body.startswith(b"%PDF"):
+        raise RuntimeError("KY certification: the link did not answer with a PDF (see KY_CERTIFICATION)")
+    dest.write_bytes(body)
+    print(f"  KY {s['source']}: certification of vote totals, {dest.stat().st_size:,} bytes")
+    stamp(manifest, "direct/KY", s["url"], dest.stat().st_size)
+
+
 def fetch_nm(s, manifest):
     """New Mexico (electionresults.sos.nm.gov, ASP.NET): each contest's "Export > Precinct Level" button is
     a postback that returns one workbook, a sheet per county. The session cookie from the first GET must
@@ -411,6 +452,12 @@ def fetch_direct(manifest, only=None):
             continue
         if s["adapter"] == "ks_sos":
             fetch_ks(s, manifest)
+            continue
+        if s["adapter"] == "il_sbe":
+            fetch_il(s, manifest)
+            continue
+        if s["adapter"] == "ky_sbe":
+            fetch_ky(s, manifest)
             continue
         if s["adapter"] == "nm_sos":
             fetch_nm(s, manifest)

@@ -361,7 +361,8 @@ def race_row(key, race, meta, src, civic, ros, fetched):
     votes = race.state
     total = sum(votes.values())
     ranked = sorted(votes, key=lambda c: -votes[c])
-    named = [c for c in ranked if not is_write_in(c)]
+    # Illinois's canvass prints each write-in candidate by name (party "Write-in" from il_sbe): not an opponent on the ballot.
+    named = [c for c in ranked if not is_write_in(c) and not (key[1] in ("IL", "KY") and race.party.get(c) == "Write-in")]
     by_party = defaultdict(list)
     for c in ranked:
         by_party[party_simple(race.party.get(c), c)].append(c)
@@ -522,6 +523,46 @@ def main():
     with (ENTRY / "results_2026_state_leg_runoffs.csv").open() as f:
         for r in csv.DictReader(f):
             ran[(r["office"], r["state"], r["seat"], int(r["special"]))].append(r)
+    # Official rows entered by hand (data-entry/results_2026_official_rows.csv, approved 2026-12-24), for the
+    # few races where the files above hold the wrong round or lack counties and the office's own figures are
+    # known. `total` rows replace the race's statewide lines and drop its county and precinct rows (a race
+    # with total rows is then left alone by the runoff step: Mississippi House 77's lines are its first
+    # round, and its runoff is on the special-election list). `county` rows replace the race's county rows
+    # and must add up to the race for every candidate. A `no_counties` row removes the race's county rows.
+    hand = defaultdict(lambda: defaultdict(list))
+    with (ENTRY / "results_2026_official_rows.csv").open() as f:
+        for r in csv.DictReader(f):
+            hand[(r["office"], r["state"], r["seat"], int(r["special"]))][r["level"]].append(r)
+    for k, by in hand.items():
+        if k not in chosen:
+            raise SystemExit(f"official rows {k}: race not in the build")
+        race, src, meta, fetched = chosen[k]
+        if by.get("total"):
+            rows = by["total"]
+            race.state, race.county, race.precinct, race.winner = defaultdict(int), defaultdict(int), defaultdict(int), {}
+            for r in rows:
+                race.state[r["candidate"]] += int(r["votes"])
+                race.party[r["candidate"]] = r["party"]
+                race.winner[r["candidate"]] = r["winner"]
+            chosen[k] = (race, {"kind": "direct", "source": rows[0]["source"], "url": rows[0]["source_url"]}, None, "2026-12-24")
+            ran.pop(k, None)
+            log(f"official rows {k}: total lines from {rows[0]['source']}")
+        if by.get("county") or by.get("no_counties"):
+            rows = by.get("county", [])
+            unknown = {r["candidate"] for r in rows} - set(race.state)
+            if unknown:
+                raise SystemExit(f"official rows {k}: {sorted(unknown)} not among the race's candidates {sorted(race.state)}")
+            race.county = defaultdict(int)
+            for r in rows:
+                race.county[(r["county_fips"], r["candidate"])] += int(r["votes"])
+            sums = defaultdict(int)
+            for (_, c), v in race.county.items():
+                sums[c] += v
+            if rows and any(sums[c] != v for c, v in race.state.items()):
+                raise SystemExit(f"official rows {k}: counties {dict(sums)} do not add up to the race {dict(race.state)}")
+            if rows:
+                race.county_source = rows[0]["source"]
+            log(f"official rows {k}: {len({r['county_fips'] for r in rows})} counties" + (f" from {rows[0]['source']}" if rows else " (county rows removed)"))
     for k, rows in ran.items():
         if k not in chosen:
             log(f"runoff {k}: race not in the build; skipped")
@@ -569,7 +610,7 @@ def main():
         for (fips, c), v in sorted(race.county.items(), key=lambda x: (x[0][0], -x[1])):
             counties.append({**keyd, "county_fips": fips, "county_name": tmpl.get(fips) or race.county_name.get(fips, ""),
                              "candidate": c, "party_simple": party_simple(race.party.get(c), c), "votes": v,
-                             "pct": pct(v, ctot[fips]), "county_total": ctot[fips], "source": src["source"]})
+                             "pct": pct(v, ctot[fips]), "county_total": ctot[fips], "source": getattr(race, "county_source", "") or src["source"]})
         for (fips, pid, pname, c), v in race.precinct.items():
             precincts[k[1]].append({**keyd, "county_fips": fips, "county_name": tmpl.get(fips, ""), "precinct_id": pid, "precinct_name": pname,
                                     "candidate": c, "party_simple": party_simple(race.party.get(c), c), "votes": v})

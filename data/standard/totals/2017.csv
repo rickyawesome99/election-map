@@ -87,28 +87,32 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2017-LA-state_house-58-special,general,miguel-aubert,Miguel Aubert,Miguel Aubert,D,,O,1624,,,ballotpedia
 2017-LA-state_house-58-special,general,alsie-dunbar,Alsie Dunbar,Alsie Dunbar,D,,O,1041,,,ballotpedia
 2017-LA-state_house-58-special,general,adrienne-ricard-conish,Adrienne Ricard Conish,Adrienne Ricard Conish,D,,O,404,,,ballotpedia
-2017-LA-state_house-77-special,general,rob-maness,Rob Maness,Rob Maness (advanced to general election),R,,R,3126,,1,ballotpedia
-2017-LA-state_house-77-special,general,mark-wright-la,Mark Wright,Mark Wright (advanced to general election),R,,O,2125,,1,ballotpedia
-2017-LA-state_house-77-special,general,lisa-condrey-ward,Lisa Condrey Ward,Lisa Condrey Ward,O,No party,O,1785,,,ballotpedia
-2017-LA-state_house-77-special,general,casey-revere,Casey Revere,Casey Revere,R,,O,1494,,,ballotpedia
+2017-LA-state_house-77-special,general,rob-maness,Rob Maness,Rob Maness,R,,O,3126,,,la_sos
+2017-LA-state_house-77-special,general,mark-wright-la,Mark Wright,Mark Wright,R,,R,2125,,,la_sos
+2017-LA-state_house-77-special,general,lisa-condrey-ward,Lisa Condrey Ward,Lisa Condrey Ward,O,No party,O,1785,,,la_sos
+2017-LA-state_house-77-special,general,casey-revere,Casey Revere,Casey Revere,R,,O,1494,,,la_sos
+2017-LA-state_house-77-special,runoff,mark-wright-la,Mark Wright,Mark Wright,R,,R,4368,,1,la_sos
+2017-LA-state_house-77-special,runoff,rob-maness,Rob Maness,Rob Maness,R,,O,3154,,,la_sos
 2017-LA-state_house-8-special,runoff,raymond-crews,Raymond Crews,Raymond Crews,R,,R,3845,,1,ballotpedia
 2017-LA-state_house-8-special,runoff,robbie-gatti,Robbie Gatti,Robbie Gatti Jr.,R,,O,2150,,,ballotpedia
 2017-LA-state_house-92-special,general,joe-stagni,Joe Stagni,Joe Stagni,R,,R,1775,,1,ballotpedia
 2017-LA-state_house-92-special,general,gisela-chevalier,Gisela Chevalier,Gisela Chevalier,R,,O,320,,,ballotpedia
 2017-LA-state_house-92-special,general,chuck-toney,Chuck Toney,Chuck Toney,D,,D,312,,,ballotpedia
-2017-LA-state_senate-2-special,general,warren-harang,Warren Harang,Warren Harang III (advanced to general),D,,D,4001,,1,ballotpedia
-2017-LA-state_senate-2-special,general,ed-price,Ed Price,"Edward ""Ed"" Price (advanced to general)",D,,O,3334,,1,ballotpedia
-2017-LA-state_senate-2-special,general,elton-aubert,Elton Aubert,Elton M. Aubert,D,,O,2283,,,ballotpedia
-2017-LA-state_senate-2-special,general,wayne-brigalia,Wayne Brigalia,Wayne Brigalia,R,,R,1051,,,ballotpedia
-2017-LA-state_senate-2-special,general,ali-burl,Ali Burl,"Albert ""Ali"" Burl III",D,,O,957,,,ballotpedia
-2017-LA-state_senate-2-special,general,patrick-lawless,Patrick Lawless,Patrick Lawless,D,,O,699,,,ballotpedia
-2017-LA-state_senate-2-special,general,edmond-jordan,Edmond Jordan,Edmond Jordan,D,,O,675,,,ballotpedia
-2017-LA-state_senate-2-special,general,jerry-jones,Jerry Jones,Jerry Jones,D,,O,640,,,ballotpedia
-2017-LA-state_senate-2-special,general,jamie-roussell,Jamie Roussell,Jamie Roussell,D,,O,489,,,ballotpedia
-2017-LA-state_senate-2-special,general,shannon-comery,Shannon Comery,"Shannon Comery, Sr.",D,,O,436,,,ballotpedia
-2017-LA-state_senate-2-special,general,thomas-lyons-la,Thomas Lyons,Thomas L. Lyons,O,Nonpartisan,O,374,,,ballotpedia
-2017-LA-state_senate-2-special,general,chris-delpit,Chris Delpit,Chris Delpit,D,,O,84,,,ballotpedia
-2017-LA-state_senate-2-special,general,willie-massey-farve,Willie Massey-Farve,Willie Massey-Farve,O,Nonpartisan,O,54,,,ballotpedia
+2017-LA-state_senate-2-special,general,warren-harang,Warren Harang,Warren Harang III,D,,O,4001,,,la_sos
+2017-LA-state_senate-2-special,general,ed-price,Ed Price,"Edward ""Ed"" Price",D,,D,3334,,,la_sos
+2017-LA-state_senate-2-special,general,elton-aubert,Elton Aubert,Elton M. Aubert,D,,O,2283,,,la_sos
+2017-LA-state_senate-2-special,general,wayne-brigalia,Wayne Brigalia,Wayne Brigalia,R,,O,1051,,,la_sos
+2017-LA-state_senate-2-special,general,ali-burl,Ali Burl,"Albert ""Ali"" Burl III",D,,O,957,,,la_sos
+2017-LA-state_senate-2-special,general,patrick-lawless,Patrick Lawless,Patrick Lawless,D,,O,699,,,la_sos
+2017-LA-state_senate-2-special,general,edmond-jordan,Edmond Jordan,Edmond Jordan,D,,O,675,,,la_sos
+2017-LA-state_senate-2-special,general,jerry-jones,Jerry Jones,Jerry Jones,D,,O,640,,,la_sos
+2017-LA-state_senate-2-special,general,jamie-roussell,Jamie Roussell,Jamie Roussell,D,,O,489,,,la_sos
+2017-LA-state_senate-2-special,general,shannon-comery,Shannon Comery,"Shannon Comery, Sr.",D,,O,436,,,la_sos
+2017-LA-state_senate-2-special,general,thomas-lyons-la,Thomas Lyons,Thomas L. Lyons,O,Nonpartisan,O,374,,,la_sos
+2017-LA-state_senate-2-special,general,chris-delpit,Chris Delpit,Chris Delpit,D,,O,84,,,la_sos
+2017-LA-state_senate-2-special,general,willie-massey-farve,Willie Massey-Farve,Willie Massey-Farve,O,Nonpartisan,O,54,,,la_sos
+2017-LA-state_senate-2-special,runoff,ed-price,Ed Price,"Edward ""Ed"" Price",D,,D,9224,,1,la_sos
+2017-LA-state_senate-2-special,runoff,warren-harang,Warren Harang,Warren Harang III,D,,O,5507,,,la_sos
 2017-LA-treasurer-special,runoff,derrick-edwards,Derrick Edwards,Derrick Edwards,D,,D,165271,,,la_sos
 2017-LA-treasurer-special,runoff,john-schroder,John Schroder,John Schroder,R,,R,208144,,1,la_sos
 2017-MA-state_house-1st_Berkshire-special,general,john-barrett,John Barrett,John Barrett III,D,,D,4976,,1,ballotpedia

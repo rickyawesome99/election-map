@@ -578,12 +578,12 @@ year,state,position,office,basis,precincts,has_districts,has_estimates,has_split
 2016,AR,2,USH,slot,2875,1,1,1,12,,
 2016,AR,3,SLDU,party,2875,1,1,0,0,,
 2016,AR,4,SLDL,party,2875,1,1,1,69,,
-2016,AZ,-1,,,1733,1,1,1,0,"[""medsl-2016"", ""vest-2016""]",
+2016,AZ,-1,,,1733,1,1,1,0,"[""az-official-2016"", ""medsl-2016"", ""vest-2016""]",
 2016,AZ,0,PRES,slot,1733,0,1,0,0,,
 2016,AZ,1,USS,slot,1733,0,1,0,0,,
 2016,AZ,2,USH,slot,1733,1,1,1,62,,
-2016,AZ,3,SLDU,party,1733,1,1,1,46,,
-2016,AZ,4,SLDL,party,1733,1,1,1,46,,
+2016,AZ,3,SLDU,party,1733,1,1,1,70,,
+2016,AZ,4,SLDL,party,1733,1,1,1,70,,
 2016,CA,-1,,,24202,1,1,0,0,"[""swdb-2016""]",{}
 2016,CA,0,PRES,slot,24202,0,1,0,0,,"{""scaled"": 27, ""spread (PRES 2012)"": 1}"
 2016,CA,1,USH,slot,24202,1,1,0,0,,
@@ -664,7 +664,7 @@ year,state,position,office,basis,precincts,has_districts,has_estimates,has_split
 2016,KY,1,USS,slot,3237,0,1,0,0,,
 2016,KY,2,USH,slot,3237,1,1,1,34,,
 2016,KY,3,SLDU,party,3237,1,1,1,22,,
-2016,KY,4,SLDL,party,3237,1,1,1,242,,
+2016,KY,4,SLDL,party,3237,1,1,1,236,,
 2016,LA,-1,,,3656,1,1,1,0,"[""medsl-2016"", ""vest-2016""]",
 2016,LA,0,PRES,slot,3656,0,1,0,0,,
 2016,LA,1,USS,slot,3656,0,1,0,0,,
@@ -1483,12 +1483,12 @@ year,state,position,office,basis,precincts,has_districts,has_estimates,has_split
 2022,HI,2,USH,slot,247,1,1,0,0,,
 2022,HI,3,SLDL,party,247,1,1,0,0,,
 2022,HI,4,SLDU,party,247,1,1,0,0,,
-2022,IA,-1,,,1653,1,1,1,0,"[""medsl-2022""]",
+2022,IA,-1,,,1653,1,1,1,0,"[""ia-official-2022"", ""medsl-2022""]",
 2022,IA,0,USS,slot,1653,0,1,0,0,,
 2022,IA,1,GOV,slot,1653,0,1,0,0,,
 2022,IA,2,USH,slot,1653,1,1,0,0,,
 2022,IA,3,SLDU,party,1653,1,1,1,10,,
-2022,IA,4,SLDL,party,1653,1,1,1,16,,
+2022,IA,4,SLDL,party,1653,1,1,1,14,,
 2022,ID,-1,,,975,1,1,0,0,"[""medsl-2022""]",{}
 2022,ID,0,USS,slot,975,0,1,0,0,,"{""spread (USS 2020)"": 1}"
 2022,ID,1,GOV,slot,975,0,1,0,0,,"{""spread (USS 2022)"": 1}"
@@ -1544,8 +1544,8 @@ year,state,position,office,basis,precincts,has_districts,has_estimates,has_split
 2022,MN,1,USH,slot,4103,1,1,0,0,,
 2022,MN,2,SLDU,party,4103,1,1,0,0,,
 2022,MN,3,SLDL,party,4103,1,1,0,0,,
-2022,MO,-1,,,3333,1,1,1,0,"[""medsl-2022""]",
-2022,MO,0,USS,slot,3333,0,1,0,0,,
+2022,MO,-1,,,3333,1,1,1,0,"[""medsl-2022""]",{}
+2022,MO,0,USS,slot,3333,0,1,0,0,,"{""scaled"": 40, ""spread (USS 2024)"": 21}"
 2022,MO,1,USH,slot,3333,1,1,1,112,,
 2022,MO,2,SLDU,party,3333,1,1,1,24,,
 2022,MO,3,SLDL,party,3333,1,1,1,667,,
@@ -1657,11 +1657,11 @@ year,state,position,office,basis,precincts,has_districts,has_estimates,has_split
 2022,VT,2,USH,slot,283,1,1,0,0,,
 2022,VT,3,SLDU,party,283,1,1,1,273,,
 2022,VT,4,SLDL,party,283,1,1,1,757,,
-2022,WA,-1,,,8134,1,1,1,0,"[""medsl-2022""]",{}
+2022,WA,-1,,,8134,1,1,0,0,"[""medsl-2022"", ""wa-official-2022""]",{}
 2022,WA,0,USS,slot,8134,0,1,0,0,,"{""scaled"": 18, ""spread (USS 2024)"": 1}"
-2022,WA,1,USH,slot,8134,1,1,1,1524,,
-2022,WA,2,SLDU,party,8134,1,1,1,516,,
-2022,WA,3,SLDL,party,8134,1,1,1,486,,
+2022,WA,1,USH,slot,8134,1,1,0,0,,
+2022,WA,2,SLDU,party,8134,1,1,0,0,,
+2022,WA,3,SLDL,party,8134,1,1,0,0,,
 2022,WI,-1,,,7086,1,1,1,0,"[""medsl-2022""]",
 2022,WI,0,USS,slot,7086,0,1,0,0,,
 2022,WI,1,GOV,slot,7086,0,1,0,0,,
@@ -1958,12 +1958,12 @@ year,state,position,office,basis,precincts,has_districts,has_estimates,has_split
 2024,WA,3,USH,slot,8134,1,0,0,0,,
 2024,WA,4,SLDU,party,8134,1,0,0,0,,
 2024,WA,5,SLDL,party,8134,1,0,1,15642,,
-2024,WI,-1,,,7086,1,0,0,0,"[""rdh-2024""]",
+2024,WI,-1,,,7086,1,0,0,0,"[""rdh-2024"", ""wi-official-2024""]",
 2024,WI,0,PRES,party,7086,0,0,0,0,,
 2024,WI,1,USS,party,7086,0,0,0,0,,
-2024,WI,2,USH,party,7086,0,0,0,0,,
-2024,WI,3,SLDU,party,7086,0,0,0,0,,
-2024,WI,4,SLDL,party,7086,0,0,0,0,,
+2024,WI,2,USH,party,7086,1,0,0,0,,
+2024,WI,3,SLDU,party,7086,1,0,0,0,,
+2024,WI,4,SLDL,party,7086,1,0,0,0,,
 2024,WV,-1,,,1649,1,0,1,0,"[""rdh-2024""]",
 2024,WV,0,PRES,slot,1649,0,0,0,0,,
 2024,WV,1,USS,slot,1649,0,0,0,0,,

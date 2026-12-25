@@ -931,6 +931,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2020-CO-state_house-50,general,mary-young,Mary Young,Mary Young,D,,D,16402,,1,klarner_slers
 2020-CO-state_house-50,general,sean-short,Sean Short,Sean Short,O,,O,9992,,,klarner_slers
 2020-CO-state_house-51,general,hugh-mckean,Hugh McKean,Hugh McKean,R,,R,37654,1,1,klarner_slers
+2020-CO-state_house-51,general,vern-richardson,Vern Richardson,Vern Richardson,D,,D,2390,,,klarner_slers
 2020-CO-state_house-52,general,cathy-kipp,Cathy Kipp,Cathy Kipp,D,,D,36140,,1,klarner_slers
 2020-CO-state_house-52,general,donna-walter,Donna Walter,Donna Walter,R,,R,20528,,,klarner_slers
 2020-CO-state_house-53,general,jeni-arndt,Jeni Arndt,Jeni Arndt,D,,D,32184,1,1,klarner_slers
@@ -1508,7 +1509,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2020-FL-house-24,general,frederica-wilson,Frederica Wilson,Frederica Wilson,D,,D,218825,1,1,site_files_2026-12
 2020-FL-house-24,general,lavern-spicer,Lavern Spicer,Lavern Spicer,R,,R,59084,,,site_files_2026-12
 2020-FL-house-24,general,,Other candidates,,O,,O,11729,,,site_files_2026-12
-2020-FL-house-25,general,mario-diaz-balart,Mario Diaz-Balart,Mario Diaz-Balart,R,,R,0,1,,site_files_2026-12
+2020-FL-house-25,general,mario-diaz-balart,Mario Diaz-Balart,Mario Diaz-Balart,R,,R,0,1,1,site_files_2026-12
 2020-FL-house-26,general,debbie-mucarsel-powell,Debbie Mucarsel-Powell,Debbie Mucarsel-Powell,D,,D,165407,1,,site_files_2026-12
 2020-FL-house-26,general,carlos-gimenez,Carlos Gimenez,Carlos Gimenez,R,,R,177223,,1,site_files_2026-12
 2020-FL-house-27,general,donna-shalala,Donna Shalala,Donna Shalala,D,,D,166758,1,,site_files_2026-12
@@ -2177,10 +2178,12 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2020-GA-state_senate-37,general,vanessa-parker,Vanessa Parker,Vanessa Parker,D,,D,45370,,,klarner_slers
 2020-GA-state_senate-38,general,horacena-tate,Horacena Tate,Horacena Tate,D,,D,79748,1,1,klarner_slers
 2020-GA-state_senate-39,general,,Democratic candidates,,D,,D,5490,,,klarner_slers
-2020-GA-state_senate-39-special,primary,sonya-halpern,Sonya Halpern,Sonya Halpern,O,,O,31294,,1,ballotpedia
-2020-GA-state_senate-39-special,primary,linda-pritchett,Linda Pritchett,Linda Pritchett,O,,O,17573,,1,ballotpedia
-2020-GA-state_senate-39-special,primary,joanna-potts,JoAnna Potts,JoAnna Potts,O,,O,10751,,,ballotpedia
-2020-GA-state_senate-39-special,primary,zan-fort,Zan Fort,Zan Fort,O,,O,9636,,,ballotpedia
+2020-GA-state_senate-39-special,primary,sonya-halpern,Sonya Halpern,Sonya Halpern,O,,O,31294,,,state_election_office
+2020-GA-state_senate-39-special,primary,linda-pritchett,Linda Pritchett,Linda Pritchett,O,,O,17573,,,state_election_office
+2020-GA-state_senate-39-special,primary,joanna-potts,JoAnna Potts,JoAnna Potts,O,,O,10751,,,state_election_office
+2020-GA-state_senate-39-special,primary,zan-fort,Zan Fort,Zan Fort,O,,O,9636,,,state_election_office
+2020-GA-state_senate-39-special,runoff,sonya-halpern,Sonya Halpern,Sonya Halpern,O,,O,4435,,1,state_election_office
+2020-GA-state_senate-39-special,runoff,linda-pritchett,Linda Pritchett,Linda Pritchett,O,,O,1055,,,state_election_office
 2020-GA-state_senate-4,general,billy-hickman,Billy Hickman,Billy Hickman,R,,R,65492,,1,klarner_slers
 2020-GA-state_senate-4-special,runoff,billy-hickman,Billy Hickman,Billy Hickman,R,,R,9540,,1,ballotpedia
 2020-GA-state_senate-4-special,runoff,scott-bohlke,Scott Bohlke,Scott Bohlke,R,,O,7409,,,ballotpedia
@@ -2361,7 +2364,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2020-IA-president,general,,Other candidates,,O,,O,34138,,,site_files_2026-12
 2020-IA-senate,general,theresa-greenfield,Theresa Greenfield,Theresa Greenfield,D,,D,754859,,,site_files_2026-12
 2020-IA-senate,general,joni-ernst,Joni Ernst,Joni Ernst,R,,R,864997,1,1,site_files_2026-12
-2020-IA-senate,general,,Other candidates,,O,,O,80274,,,site_files_2026-12
+2020-IA-senate,general,,Other candidates,,O,,O,51972,,,site_files_2026-12
 2020-IA-state_house-1,general,john-wills,John Wills,John H. Wills,R,,R,15367,1,1,klarner_slers
 2020-IA-state_house-10,general,mike-sexton,Mike Sexton,Mike Sexton,R,,R,11871,1,1,klarner_slers
 2020-IA-state_house-10,general,carmella-schultes,Carmella Schultes,Carmella Schultes,D,,D,3823,,,klarner_slers
@@ -3035,7 +3038,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2020-IN-attorney_general,general,todd-rokita,Todd Rokita,Todd Rokita,R,,R,1721984,,1,vest
 2020-IN-governor,general,woody-myers,Woody Myers,Woody Myers,D,,D,968094,,,site_files_2026-12
 2020-IN-governor,general,eric-holcomb,Eric Holcomb,Eric Holcomb,R,,R,1706727,1,1,site_files_2026-12
-2020-IN-governor,general,,Other candidates,,O,,O,345475,,,site_files_2026-12
+2020-IN-governor,general,donald-rainwater,Donald Rainwater,Donald Rainwater,L,Libertarian,O,345567,,,state_election_office
 2020-IN-house-1,general,frank-mrvan,Frank Mrvan,Frank Mrvan,D,,D,185180,,1,site_files_2026-12
 2020-IN-house-1,general,mark-leyva,Mark Leyva,Mark Leyva,R,,R,132247,,,site_files_2026-12
 2020-IN-house-1,general,,Other candidates,,O,,O,9521,,,site_files_2026-12
@@ -3795,16 +3798,21 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2020-KY-state_senate-9,general,brian-pedigo,Brian Pedigo,Brian Pedigo,D,,D,11356,,,klarner_slers
 2020-LA-house-1,general,lee-ann-dugas,Lee Ann Dugas,Lee Ann Dugas,D,,D,94730,,,site_files_2026-12
 2020-LA-house-1,general,steve-scalise,Steve Scalise,Steve Scalise,R,,R,270330,1,1,site_files_2026-12
-2020-LA-house-1,general,,Other candidates,,O,,O,9309,,,site_files_2026-12
+2020-LA-house-1,general,howard-kearney,Howard Kearney,Howard Kearney,L,Libertarian,O,9309,,,la_sos
 2020-LA-house-2,general,cedric-richmond,Cedric Richmond,Cedric Richmond,D,,D,201636,1,1,site_files_2026-12
 2020-LA-house-2,general,david-schilling,David Schilling,David Schilling,R,,R,47575,,,site_files_2026-12
-2020-LA-house-2,general,,Other candidates,,O,,O,67771,,,site_files_2026-12
+2020-LA-house-2,general,glenn-adrain-harris,Glenn Adrain Harris,Glenn Adrain Harris,D,,O,33684,,,la_sos
+2020-LA-house-2,general,sheldon-vincent,Sheldon Vincent,"Sheldon C. Vincent, Sr.",R,,O,15565,,,la_sos
+2020-LA-house-2,general,belden-batiste,Belden Batiste,Belden Batiste,I,,O,12268,,,la_sos
+2020-LA-house-2,general,colby-james,Colby James,Colby James,I,,O,6254,,,la_sos
 2020-LA-house-3,general,braylon-harris,Braylon Harris,Braylon Harris,D,,D,60852,,,site_files_2026-12
 2020-LA-house-3,general,clay-higgins,Clay Higgins,Clay Higgins,R,,R,230480,1,1,site_files_2026-12
-2020-LA-house-3,general,,Other candidates,,O,,O,48788,,,site_files_2026-12
+2020-LA-house-3,general,rob-anderson,Rob Anderson,Rob Anderson,D,,O,39423,,,la_sos
+2020-LA-house-3,general,brandon-leleux,Brandon LeLeux,Brandon LeLeux,L,Libertarian,O,9365,,,la_sos
 2020-LA-house-4,general,kenny-houston,Kenny Houston,Kenny Houston,D,,D,78157,,,site_files_2026-12
 2020-LA-house-4,general,mike-johnson,Mike Johnson,Mike Johnson,R,,R,185265,1,1,site_files_2026-12
-2020-LA-house-4,general,,Other candidates,,O,,O,43156,,,site_files_2026-12
+2020-LA-house-4,general,ryan-trundle,Ryan Trundle,Ryan Trundle,D,,O,23813,,,la_sos
+2020-LA-house-4,general,ben-gibson,Ben Gibson,Ben Gibson,R,,O,19343,,,la_sos
 2020-LA-house-5,primary,luke-letlow,Luke Letlow,Luke J. Letlow,R,,R,102533,,,la_sos
 2020-LA-house-5,primary,lance-harris,Lance Harris,Lance Harris,R,,R,51240,,,la_sos
 2020-LA-house-5,primary,candy-christophe,Candy Christophe,"Sandra ""Candy"" Christophe",D,,D,50812,,,la_sos
@@ -3818,38 +3826,57 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2020-LA-house-5,runoff,luke-letlow,Luke Letlow,Luke Letlow,R,,R,49183,,1,wikipedia
 2020-LA-house-6,general,daw-williams,DAW Williams,DAW Williams,D,,D,95541,,,site_files_2026-12
 2020-LA-house-6,general,garret-graves,Garret Graves,Garret Graves,R,,R,265706,1,1,site_files_2026-12
-2020-LA-house-6,general,,Other candidates,,O,,O,12749,,,site_files_2026-12
+2020-LA-house-6,general,shannon-sloan,Shannon Sloan,Shannon Sloan,L,Libertarian,O,9732,,,la_sos
+2020-LA-house-6,general,richard-torregano,Richard Torregano,Richard Torregano,I,No party,O,3017,,,la_sos
 2020-LA-president,general,joe-biden,Joe Biden,Joe Biden,D,,D,856034,,,site_files_2026-12
 2020-LA-president,general,donald-trump,Donald Trump,Donald Trump,R,,R,1255776,1,1,site_files_2026-12
 2020-LA-president,general,,Other candidates,,O,,O,36252,,,site_files_2026-12
 2020-LA-senate,general,adrian-perkins,Adrian Perkins,Adrian Perkins,D,,D,394049,,,site_files_2026-12
 2020-LA-senate,general,bill-cassidy,Bill Cassidy,Bill Cassidy,R,,R,1228908,1,1,site_files_2026-12
-2020-LA-senate,general,,Other candidates,,O,,O,448586,,,site_files_2026-12
+2020-LA-senate,general,derrick-edwards,Derrick Edwards,Derrick Edwards,D,,O,229814,,,la_sos
+2020-LA-senate,general,antoine-pierce,Antoine Pierce,Antoine Pierce,D,,O,55710,,,la_sos
+2020-LA-senate,general,dustin-murphy,Dustin Murphy,Dustin Murphy,R,,O,38383,,,la_sos
+2020-LA-senate,general,david-drew-knight,David Drew Knight,David Drew Knight,D,,O,36962,,,la_sos
+2020-LA-senate,general,beryl-billiot,Beryl Billiot,Beryl Billiot,I,No party,O,17362,,,la_sos
+2020-LA-senate,general,john-paul-bourgeois,John Paul Bourgeois,John Paul Bourgeois,I,No party,O,16518,,,la_sos
+2020-LA-senate,general,peter-wenstrup,Peter Wenstrup,Peter Wenstrup,D,,O,14454,,,la_sos
+2020-LA-senate,general,aaron-sigler,Aaron Sigler,Aaron C. Sigler,L,Libertarian,O,11321,,,la_sos
+2020-LA-senate,general,m-v-mendoza,M. V. Mendoza,M.V. Mendoza,I,,O,7811,,,la_sos
+2020-LA-senate,general,melinda-mary-price,Melinda Mary Price,Melinda Mary Price,O,,O,7680,,,la_sos
+2020-LA-senate,general,jamar-montgomery,Jamar Montgomery,Jamar Montgomery,I,No party,O,5804,,,la_sos
+2020-LA-senate,general,reno-jean-daret,Reno Jean Daret,Reno Jean Daret III,I,No party,O,3954,,,la_sos
+2020-LA-senate,general,xan-john,Xan John,Xan John,O,,O,2813,,,la_sos
 2020-MA-house-1,general,richard-neal,Richard Neal,Richard Neal,D,,D,275376,1,1,site_files_2026-12
-2020-MA-house-1,general,,Other candidates,,O,,O,1274,,,site_files_2026-12
+2020-MA-house-1,general,,Other candidates,,O,,O,9956,,,site_files_2026-12
 2020-MA-house-2,general,james-mcgovern,James McGovern,James McGovern,D,,D,249854,1,1,site_files_2026-12
 2020-MA-house-2,general,tracy-lyn-lovvorn,Tracy Lyn Lovvorn,Tracy Lyn Lovvorn,R,,R,132220,,,site_files_2026-12
+2020-MA-house-2,general,,Other candidates,,O,,O,378,,,site_files_2026-12
 2020-MA-house-3,general,lori-trahan,Lori Trahan,Lori Trahan,D,,D,286896,1,1,site_files_2026-12
+2020-MA-house-3,general,,Other candidates,,O,,O,6643,,,site_files_2026-12
 2020-MA-house-4,general,jake-auchincloss,Jake Auchincloss,Jake Auchincloss,D,,D,251102,,1,site_files_2026-12
 2020-MA-house-4,general,julie-hall,Julie Hall,Julie Hall,R,,R,160474,,,site_files_2026-12
+2020-MA-house-4,general,,Other candidates,,O,,O,1247,,,site_files_2026-12
 2020-MA-house-5,general,katherine-clark,Katherine Clark,Katherine Clark,D,,D,294427,1,1,site_files_2026-12
 2020-MA-house-5,general,caroline-colarusso,Caroline Colarusso,Caroline Colarusso,R,,R,101351,,,site_files_2026-12
+2020-MA-house-5,general,,Other candidates,,O,,O,405,,,site_files_2026-12
 2020-MA-house-6,general,seth-moulton,Seth Moulton,Seth Moulton,D,,D,286377,1,1,site_files_2026-12
 2020-MA-house-6,general,john-paul-moran,John Paul Moran,John Paul Moran,R,,R,150695,,,site_files_2026-12
+2020-MA-house-6,general,,Other candidates,,O,,O,605,,,site_files_2026-12
 2020-MA-house-7,general,ayanna-pressley,Ayanna Pressley,Ayanna Pressley,D,,D,267362,1,1,site_files_2026-12
 2020-MA-house-7,general,roy-owens,Roy Owens,Roy Owens Sr.,I,,R,38675,,,site_files_2026-12
-2020-MA-house-7,general,,Other candidates,,O,,O,707,,,site_files_2026-12
+2020-MA-house-7,general,,Other candidates,,O,,O,2613,,,site_files_2026-12
 2020-MA-house-8,general,stephen-lynch,Stephen Lynch,Stephen Lynch,D,,D,310940,1,1,site_files_2026-12
 2020-MA-house-8,general,jonathan-lott,Jonathan Lott,Jonathan Lott,I,,R,72060,,,site_files_2026-12
+2020-MA-house-8,general,,Other candidates,,O,,O,2401,,,site_files_2026-12
 2020-MA-house-9,general,william-keating,William Keating,William Keating,D,,D,260262,1,1,site_files_2026-12
 2020-MA-house-9,general,helen-brady,Helen Brady,Helen Brady,R,,R,154261,,,site_files_2026-12
-2020-MA-house-9,general,,Other candidates,,O,,O,9717,,,site_files_2026-12
+2020-MA-house-9,general,,Other candidates,,O,,O,10078,,,site_files_2026-12
 2020-MA-president,general,joe-biden,Joe Biden,Joe Biden,D,,D,2382202,,1,site_files_2026-12
 2020-MA-president,general,donald-trump,Donald Trump,Donald Trump,R,,R,1167202,1,,site_files_2026-12
 2020-MA-president,general,,Other candidates,,O,,O,81998,,,site_files_2026-12
 2020-MA-senate,general,ed-markey,Ed Markey,Ed Markey,D,,D,2357809,1,1,site_files_2026-12
 2020-MA-senate,general,kevin-o-connor,Kevin O'Connor,Kevin O'Connor,R,,R,1177765,,,site_files_2026-12
-2020-MA-senate,general,,Other candidates,,O,,O,122431,,,site_files_2026-12
+2020-MA-senate,general,,Other candidates,,O,,O,28562,,,site_files_2026-12
 2020-MA-state_house-10th_Bristol,general,william-straus,William Straus,William M. Straus,D,,D,17297,1,1,klarner_slers
 2020-MA-state_house-10th_Essex,general,dan-cahill-ma,Dan Cahill,Daniel H. Cahill,D,,D,12510,1,1,klarner_slers
 2020-MA-state_house-10th_Hampden,general,carlos-gonzalez-ma,Carlos González,Carlos Gonzalez,D,,D,9484,1,1,klarner_slers
@@ -4165,7 +4192,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2020-ME-president-2,general,,Other candidates,,O,,O,10961,,,site_files_2026-12
 2020-ME-senate,general,sara-gideon,Sara Gideon,Sara Gideon,D,,D,347223,,,site_files_2026-12
 2020-ME-senate,general,susan-collins,Susan Collins,Susan Collins,R,,R,417645,1,1,site_files_2026-12
-2020-ME-senate,general,,Other candidates,,O,,O,63437,,,site_files_2026-12
+2020-ME-senate,general,,Other candidates,,O,,O,54315,,,site_files_2026-12
 2020-ME-state_house-1,general,kristi-mathieson,Kristi Mathieson,Kristi Michele Mathieson,D,,D,4380,,1,klarner_slers
 2020-ME-state_house-10,general,wayne-parry,Wayne Parry,Wayne R. Parry,R,,R,3222,,1,klarner_slers
 2020-ME-state_house-10,general,henry-ingwersen,Henry Ingwersen,Henry L. Ingwersen,D,,D,2966,1,,klarner_slers
@@ -7937,8 +7964,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2020-NY-state_house-87,general,michelle-castillo,Michelle Castillo,Michelle Castillo,R,,R,4014,,,klarner_slers
 2020-NY-state_house-88,general,amy-paulin,Amy Paulin,Amy R. Paulin,D,,D,49861,1,1,klarner_slers
 2020-NY-state_house-89,general,gary-pretlow,Gary Pretlow,J. Gary Pretlow,D,,D,35853,1,1,klarner_slers
-2020-NY-state_house-9,general,michael-durso,Michael Durso,Michael A. Durso,R,,R,46949,,1,klarner_slers
-2020-NY-state_house-9,general,ann-brancato,Ann Brancato,Ann M. Brancato,D,,D,30987,,,klarner_slers
+2020-NY-state_house-9,general,michael-durso,Michael Durso,Michael A. Durso,R,,R,43340,,1,klarner_slers
+2020-NY-state_house-9,general,ann-brancato,Ann Brancato,Ann M. Brancato,D,,D,26025,,,klarner_slers
 2020-NY-state_house-90,general,nader-sayegh,Nader Sayegh,Nader J. Sayegh,D,,D,34838,1,1,klarner_slers
 2020-NY-state_house-91,general,steve-otis,Steve Otis,Steven Otis,D,,D,40821,1,1,klarner_slers
 2020-NY-state_house-92,general,thomas-abinanti,Thomas Abinanti,Thomas J. Abinanti,D,,D,51808,1,1,klarner_slers
@@ -9137,7 +9164,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2020-PA-treasurer,general,,Other candidates,,O,,O,231654,,,medsl
 2020-RI-house-1,general,david-cicilline,David Cicilline,David Cicilline,D,,D,158550,1,1,site_files_2026-12
 2020-RI-house-1,general,frederick-wysocki,Frederick Wysocki,Frederick Wysocki,I,,R,35457,,,site_files_2026-12
-2020-RI-house-1,general,,Other candidates,,O,,O,29853,,,site_files_2026-12
+2020-RI-house-1,general,jeffrey-lemire,Jeffrey Lemire,Jeffrey Lemire,I,,O,28300,,,state_election_office
+2020-RI-house-1,general,,Other candidates,,O,,O,1553,,,site_files_2026-12
 2020-RI-house-2,general,james-langevin,James Langevin,James Langevin,D,,D,154086,1,1,site_files_2026-12
 2020-RI-house-2,general,robert-lancia,Robert Lancia,Robert Lancia,R,,R,109894,,,site_files_2026-12
 2020-RI-house-2,general,,Other candidates,,O,,O,577,,,site_files_2026-12
@@ -10642,12 +10670,12 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2020-VT-auditor,general,doug-hoffer,Doug Hoffer,Doug Hoffer,D,D/P,D,266448,,1,medsl
 2020-VT-auditor,general,cris-ericson,Cris Ericson,Cris Ericson,I,P,R,48731,,,medsl
 2020-VT-auditor,general,,Other candidates,,O,,O,1762,,,medsl
-2020-VT-governor,general,david-zuckerman,David Zuckerman,David Zuckerman,D,,D,99214,,,site_files_2026-12
+2020-VT-governor,general,david-zuckerman,David Zuckerman,David Zuckerman,D,,D,99215,,,site_files_2026-12
 2020-VT-governor,general,phil-scott,Phil Scott,Phil Scott,R,,R,248412,1,1,site_files_2026-12
-2020-VT-governor,general,,Other candidates,,O,,O,14764,,,site_files_2026-12
-2020-VT-house-1,general,peter-welch,Peter Welch,Peter Welch,D,,D,238827,1,1,site_files_2026-12
+2020-VT-governor,general,,Other candidates,,O,,O,15084,,,site_files_2026-12
+2020-VT-house-1,general,peter-welch,Peter Welch,Peter Welch,D,,D,238833,1,1,site_files_2026-12
 2020-VT-house-1,general,miriam-berry,Miriam Berry,Miriam Berry,R,,R,95830,,,site_files_2026-12
-2020-VT-house-1,general,,Other candidates,,O,,O,20180,,,site_files_2026-12
+2020-VT-house-1,general,,Other candidates,,O,,O,20177,,,site_files_2026-12
 2020-VT-lieutenant_governor,general,molly-gray,Molly Gray,Molly Gray,D,,D,182820,,1,medsl
 2020-VT-lieutenant_governor,general,scott-milne,Scott Milne,Scott Milne,R,,R,157069,,,medsl
 2020-VT-lieutenant_governor,general,,Other candidates,,O,,O,16309,,,medsl

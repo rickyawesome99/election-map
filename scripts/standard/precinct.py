@@ -66,6 +66,13 @@ class RaceIndex:
                 return rid, True
             district = seat.group(1)
         key = _norm(district) if code in DISTRICT_OFFICES and district.strip() else ""
+        if code == "SLDL" and st == "WA" and str(year) == "2024" and re.fullmatch(r"\d{3}", district.strip()):
+            # Washington's 2024 file writes two digits of district and one of seat: 011 is district 1, seat 1,
+            # not district 11 (the state has 49 districts, so three digits are never a district).
+            rid = self.post.get((str(year), st, office, _norm(district.strip()[:2]), district.strip()[2]))
+            if rid:
+                return rid, True
+            key = _norm(district.strip()[:2])
         if code == "USH":
             key = re.sub(r"^CD(?=\d)", "", key)  # Indiana's 2012 file writes CD7
             if key in ("0", "AL", "ATLARGE"):   # a state's one seat is district 1 on the race list
@@ -107,6 +114,14 @@ def resolve_codes(index, R, year, st, code, sums):
         out[dcode] = (rid, known, "code" if known else "")
         if not known and dcode.strip() and code in ("SLDU", "SLDL"):
             left.append(dcode)
+    if code == "USH":
+        # A state with one U.S. House seat: votes filed with no district are that seat's (Alaska 2022, whose file
+        # carries no district list; Delaware 2016 write-ins).
+        seats = [rid for rid, r in R.race.items() if r["year"] == str(year) and r["state"] == st and r["office"] == "house" and r["type"] != "special"]
+        if len(seats) == 1:
+            for dcode in sums:
+                if not dcode.strip() and not out[dcode][1]:
+                    out[dcode] = (seats[0], True, "one district")
     if left:
         taken = {v[0] for v in out.values() if v[1]}
         office = OFFICE[code]
@@ -235,6 +250,7 @@ def converted(root, stage, R, std=None, yardstick=None):
     junk_districts = []
     counts = collections.Counter()
     sums = collections.Counter()         # (race id, round) -> votes, a split precinct counted by its pieces
+    slot_sums = {}                       # (race id, round) -> [D, R, other], counted the same way
     code_lines = []
     odd_estimates = []
 
@@ -293,7 +309,8 @@ def converted(root, stage, R, std=None, yardstick=None):
                     dist_rows["precinct_id"].append(pid[has])
                     dist_rows["office"].append(np.full(int(has.sum()), code, dtype=object))
                     dist_rows["district"].append(dva[has])
-                    if code not in DISTRICT_OFFICES:
+                    # a statewide office's district column: placeholders are expected, a real code is listed
+                    if code not in DISTRICT_OFFICES and {str(x) for x in dv} - {"", "NA", "000", "STATEWIDE"}:
                         junk_districts.append(f"{st} {year} {code}: {collections.Counter(dv).most_common(2)}")
                 else:
                     dva = np.full(n, "", dtype=object)
@@ -320,6 +337,8 @@ def converted(root, stage, R, std=None, yardstick=None):
                 resolved, lines = resolve_codes(index, R, year, st, code, code_sums)
                 code_lines.extend(lines)
 
+                round_of = {}  # race id -> the round its whole precincts were filed under; its split pieces follow it
+
                 def place_rows(districts, vt, places, es, bucket, extra=None, count=None):
                     """districts: per-row district strings; files rows under each district's race."""
                     keys = districts if code in DISTRICT_OFFICES else np.full(len(districts), "", dtype=object)
@@ -331,13 +350,20 @@ def converted(root, stage, R, std=None, yardstick=None):
                         rid, known, _ = resolved[dist]
                         sel = inv == i
                         dsum, rsum = int(vt[sel, 0].sum()), int(vt[sel, 1].sum())
-                        rnd = (R.closest_round(rid, dsum, rsum) if known and rid in R.race else None) or "general"
+                        # A split precinct's pieces go with the race's whole precincts: on their own a few pieces
+                        # are nearest whichever round has the fewer votes (Louisiana 2023 Senate 21: 86 votes).
+                        rnd = round_of.get(rid) if extra is not None else None
+                        rnd = rnd or (R.closest_round(rid, dsum, rsum) if known and rid in R.race else None) or "general"
+                        if extra is None:
+                            round_of[rid] = rnd
                         if not known and vt[sel].sum() > 0:
                             unknown[rid] += int(vt[sel].sum())
                         rids[i], rnds[i] = rid, rnd
                         holders[rid] = holders_for(rid, rnd, basis, known)
                         if known:
-                            sums[(rid, rnd)] += int(vt[sel & count].sum()) if count is not None else int(vt[sel].sum())
+                            part = vt[sel & count] if count is not None else vt[sel]
+                            sums[(rid, rnd)] += int(part.sum())
+                            slot_sums[(rid, rnd)] = slot_sums.get((rid, rnd), 0) + part.sum(axis=0)
                     bucket.append(_rows(rids[inv], rnds[inv], places, vt, es, holders, source, extra))
 
                 place_rows(dva, votes, pid, est, main, count=whole)
@@ -375,7 +401,7 @@ def converted(root, stage, R, std=None, yardstick=None):
             n_figs += d["n"] * len(d["offices"])
             diffs += compare(d, rebuild(stage, st, str(year), rows))
     return files, counts, problems, {"match_log": match_log, "matched": matched, "coverage": coverage, "taken": taken, "diffs": diffs, "figures": n_figs,
-                                     "unknown": unknown, "piece_gap": piece_gap, "junk_districts": junk_districts, "sums": sums, "odd_estimates": odd_estimates, "codes": code_lines}
+                                     "unknown": unknown, "piece_gap": piece_gap, "junk_districts": junk_districts, "sums": sums, "slot_sums": slot_sums, "odd_estimates": odd_estimates, "codes": code_lines}
 
 
 def rebuild(std, st, year, file_rows):

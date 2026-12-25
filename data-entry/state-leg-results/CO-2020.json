@@ -999,11 +999,10 @@
     ]
    },
    "51": {
-    "demVotes": 0,
+    "demVotes": 2390,
     "repVotes": 37654,
     "othVotes": 0,
-    "totalVotes": 37654,
-    "uncontested": true,
+    "totalVotes": 40044,
     "candidates": [
      {
       "name": "Hugh McKean",
@@ -1011,6 +1010,11 @@
       "votes": 37654,
       "incumbent": true,
       "winner": true
+     },
+     {
+      "name": "Vern Richardson",
+      "party": "D",
+      "votes": 2390
      }
     ]
    },

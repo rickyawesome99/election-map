@@ -1,13 +1,16 @@
 race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,incumbent,winner,source
 2016-AK-house-1,general,steve-lindbeck,Steve Lindbeck,Steve Lindbeck,D,,D,111019,,,site_files_2026-12
 2016-AK-house-1,general,don-young,Don Young,Don Young,R,,R,155088,1,1,site_files_2026-12
-2016-AK-house-1,general,,Other candidates,,O,,O,42091,,,site_files_2026-12
+2016-AK-house-1,general,jim-mcdermott-ak,Jim McDermott,Jim McDermott,L,Libertarian,O,31770,,,state_election_office
+2016-AK-house-1,general,,Other candidates,,O,,O,10321,,,site_files_2026-12
 2016-AK-president,general,hillary-clinton,Hillary Clinton,Hillary Clinton,D,,D,116454,,,site_files_2026-12
 2016-AK-president,general,donald-trump,Donald Trump,Donald Trump,R,,R,163387,,1,site_files_2026-12
 2016-AK-president,general,,Other candidates,,O,,O,38767,,,site_files_2026-12
 2016-AK-senate,general,ray-metcalfe,Ray Metcalfe,Ray Metcalfe,D,,D,36200,,,site_files_2026-12
 2016-AK-senate,general,lisa-murkowski,Lisa Murkowski,Lisa Murkowski,R,,R,138149,1,1,site_files_2026-12
-2016-AK-senate,general,,Other candidates,,O,,O,137092,,,site_files_2026-12
+2016-AK-senate,general,joe-miller,Joe Miller,Joe Miller,L,Libertarian,O,90825,,,state_election_office
+2016-AK-senate,general,margaret-stock,Margaret Stock,Margaret Stock,I,,O,41194,,,state_election_office
+2016-AK-senate,general,,Other candidates,,O,,O,5073,,,site_files_2026-12
 2016-AK-state_house-1,general,scott-kawasaki,Scott Kawasaki,Scott J. Kawasaki,D,,D,4376,1,1,klarner_slers
 2016-AK-state_house-10,general,david-eastman,David Eastman,David Eastman,R,,R,5901,,1,klarner_slers
 2016-AK-state_house-10,general,patrici-faye-brazel,Patrici Faye-Brazel,Patrici Faye-Brazel,D,,D,2021,,,klarner_slers
@@ -2096,7 +2099,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2016-HI-president,general,,Other candidates,,O,,O,33199,,,site_files_2026-12
 2016-HI-senate,general,brian-schatz,Brian Schatz,Brian Schatz,D,,D,306604,1,1,site_files_2026-12
 2016-HI-senate,general,john-carroll,John Carroll,John Carroll,R,,R,92653,,,site_files_2026-12
-2016-HI-senate,general,,Other candidates,,O,,O,38407,,,site_files_2026-12
+2016-HI-senate,general,,Other candidates,,O,,O,17305,,,site_files_2026-12
 2016-HI-state_house-1,general,mark-nakashima,Mark Nakashima,Mark M. Nakashima,D,,D,7492,1,1,klarner_slers
 2016-HI-state_house-1,general,byron-young,Byron Young,Byron Young,R,,R,1921,,,klarner_slers
 2016-HI-state_house-10,general,angus-mckelvey,Angus McKelvey,Angus L. K. McKelvey,D,,D,4716,1,1,klarner_slers
@@ -3694,9 +3697,14 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2016-KY-state_senate-9,general,david-givens,David Givens,David P. Givens,R,,R,37791,1,1,klarner_slers
 2016-LA-house-1,general,lee-ann-dugas,Lee Ann Dugas,Lee Ann Dugas,D,,D,41840,,,site_files_2026-12
 2016-LA-house-1,general,steve-scalise,Steve Scalise,Steve Scalise,R,,R,243645,1,1,site_files_2026-12
-2016-LA-house-1,general,,Other candidates,,O,,O,41303,,,site_files_2026-12
+2016-LA-house-1,general,danil-faust,Danil Faust,Danil Ezekiel Faust,D,,O,12708,,,la_sos
+2016-LA-house-1,general,howard-kearney,Howard Kearney,Howard Kearney,L,Libertarian,O,9405,,,la_sos
+2016-LA-house-1,general,joe-swider,Joe Swider,Joseph Swider,D,,O,9237,,,la_sos
+2016-LA-house-1,general,eliot-barron,Eliot Barron,Eliot Barron,G,Green,O,6717,,,la_sos
+2016-LA-house-1,general,chuemai-yang,Chuemai Yang,Chuemai Yang,I,No party,O,3236,,,la_sos
 2016-LA-house-2,general,cedric-richmond,Cedric Richmond,Cedric Richmond,D,,D,198289,1,1,site_files_2026-12
-2016-LA-house-2,general,,Other candidates,,O,,O,85980,,,site_files_2026-12
+2016-LA-house-2,general,melvin-holden,Melvin Holden,Melvin L. Holden,D,,O,57125,,,la_sos
+2016-LA-house-2,general,kenneth-cutno,Kenneth Cutno,Kenneth Cutno,D,,O,28855,,,la_sos
 2016-LA-house-3,primary,scott-angelle,Scott Angelle,Scott A. Angelle,R,,R,91532,,,la_sos
 2016-LA-house-3,primary,clay-higgins,Clay Higgins,Clay Higgins,R,,R,84912,,,la_sos
 2016-LA-house-3,primary,jacob-hebert,Jacob Hebert,"Jacob ""Dorian Phibian"" Hebert",D,,D,28385,,,la_sos
@@ -3722,10 +3730,13 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2016-LA-house-4,runoff,marshall-jones,Marshall Jones,Marshall Jones,D,,D,46579,,,wikipedia
 2016-LA-house-4,runoff,mike-johnson,Mike Johnson,Mike Johnson,R,,R,87370,,1,wikipedia
 2016-LA-house-5,general,ralph-abraham,Ralph Abraham,Ralph Lee Abraham,R,,R,208545,1,1,site_files_2026-12
-2016-LA-house-5,general,,Other candidates,,O,,O,47117,,,site_files_2026-12
+2016-LA-house-5,general,billy-burkette,Billy Burkette,Billy Burkette,R,,O,47117,,,la_sos
 2016-LA-house-6,general,richard-lieberman,Richard Lieberman,Richard Lieberman,D,,D,49380,,,site_files_2026-12
 2016-LA-house-6,general,garret-graves,Garret Graves,Garret Graves,R,,R,207483,1,1,site_files_2026-12
-2016-LA-house-6,general,,Other candidates,,O,,O,74235,,,site_files_2026-12
+2016-LA-house-6,general,bob-lamar-bell,Bob Lamar Bell,"Robert Lamar ""Bob"" Bell",R,,O,33592,,,la_sos
+2016-LA-house-6,general,jermaine-sampson,Jermaine Sampson,Jermaine Sampson,D,,O,29822,,,la_sos
+2016-LA-house-6,general,richard-fontanesi,Richard Fontanesi,Richard M. Fontanesi,L,Libertarian,O,7603,,,la_sos
+2016-LA-house-6,general,devin-lance-graham,Devin Lance Graham,Devin Lance Graham,O,,O,3218,,,la_sos
 2016-LA-president,general,hillary-clinton,Hillary Clinton,Hillary Clinton,D,,D,780154,,,site_files_2026-12
 2016-LA-president,general,donald-trump,Donald Trump,Donald Trump,R,,R,1178638,,1,site_files_2026-12
 2016-LA-president,general,,Other candidates,,O,,O,70240,,,site_files_2026-12
@@ -3759,20 +3770,27 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2016-LA-state_house-29-special,runoff,vereta-lee,Vereta Lee,Vereta Lee,D,,O,1368,,,ballotpedia
 2016-MA-house-1,general,richard-neal,Richard Neal,Richard Neal,D,,D,235803,1,1,site_files_2026-12
 2016-MA-house-1,general,frederick-mayock,Frederick Mayock,Frederick Mayock,I,,R,57504,,,site_files_2026-12
-2016-MA-house-1,general,,Other candidates,,O,,O,27511,,,site_files_2026-12
+2016-MA-house-1,general,,Other candidates,,O,,O,28232,,,site_files_2026-12
 2016-MA-house-2,general,james-mcgovern,James McGovern,James McGovern,D,,D,275487,1,1,site_files_2026-12
+2016-MA-house-2,general,,Other candidates,,O,,O,4924,,,site_files_2026-12
 2016-MA-house-3,general,niki-tsongas,Niki Tsongas,Niki Tsongas,D,,D,236713,1,1,site_files_2026-12
 2016-MA-house-3,general,ann-wofford,Ann Wofford,Ann Wofford,R,,R,107519,,,site_files_2026-12
+2016-MA-house-3,general,,Other candidates,,O,,O,360,,,site_files_2026-12
 2016-MA-house-4,general,joseph-kennedy,Joseph Kennedy,Joseph Kennedy,D,,D,265823,1,1,site_files_2026-12
 2016-MA-house-4,general,david-rosa,David Rosa,David Rosa,R,,R,113055,,,site_files_2026-12
+2016-MA-house-4,general,,Other candidates,,O,,O,335,,,site_files_2026-12
 2016-MA-house-5,general,katherine-clark,Katherine Clark,Katherine Clark,D,,D,285606,1,1,site_files_2026-12
+2016-MA-house-5,general,,Other candidates,,O,,O,4201,,,site_files_2026-12
 2016-MA-house-6,general,seth-moulton,Seth Moulton,Seth Moulton,D,,D,308923,1,1,site_files_2026-12
+2016-MA-house-6,general,,Other candidates,,O,,O,5132,,,site_files_2026-12
 2016-MA-house-7,general,michael-capuano,Michael Capuano,Michael Capuano,D,,D,253354,1,1,site_files_2026-12
+2016-MA-house-7,general,,Other candidates,,O,,O,3557,,,site_files_2026-12
 2016-MA-house-8,general,stephen-lynch,Stephen Lynch,Stephen Lynch,D,,D,271019,1,1,site_files_2026-12
 2016-MA-house-8,general,william-burke,William Burke,William Burke,R,,R,102744,,,site_files_2026-12
+2016-MA-house-8,general,,Other candidates,,O,,O,502,,,site_files_2026-12
 2016-MA-house-9,general,william-keating,William Keating,William Keating,D,,D,211790,1,1,site_files_2026-12
 2016-MA-house-9,general,mark-alliegro,Mark Alliegro,Mark Alliegro,R,,R,127803,,,site_files_2026-12
-2016-MA-house-9,general,,Other candidates,,O,,O,39891,,,site_files_2026-12
+2016-MA-house-9,general,,Other candidates,,O,,O,40302,,,site_files_2026-12
 2016-MA-president,general,hillary-clinton,Hillary Clinton,Hillary Clinton,D,,D,1995196,,1,site_files_2026-12
 2016-MA-president,general,donald-trump,Donald Trump,Donald Trump,R,,R,1090893,,,site_files_2026-12
 2016-MA-president,general,,Other candidates,,O,,O,238957,,,site_files_2026-12
@@ -7445,8 +7463,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2016-NY-house-17,general,nita-lowey,Nita Lowey,Nita Lowey,D,,D,214530,1,1,wikipedia
 2016-NY-house-18,general,sean-patrick-maloney,Sean Patrick Maloney,Sean Patrick Maloney,D,,D,162060,1,1,wikipedia
 2016-NY-house-18,general,phil-oliva,Phil Oliva,Phil Oliva,R,,R,129369,,,wikipedia
-2016-NY-house-19,general,zephyr-teachout,Zephyr Teachout,Zephyr Teachout,D,,D,138800,,,wikipedia
-2016-NY-house-19,general,john-faso,John Faso,John Faso,R,,R,164800,,1,wikipedia
+2016-NY-house-19,general,zephyr-teachout,Zephyr Teachout,Zephyr Teachout,D,,D,141224,,,wikipedia
+2016-NY-house-19,general,john-faso,John Faso,John Faso,R,,R,166171,,1,wikipedia
 2016-NY-house-2,general,duwayne-gregory,DuWayne Gregory,DuWayne Gregory,D,,D,110812,,,wikipedia
 2016-NY-house-2,general,peter-king,Peter King,Peter King,R,,R,181221,1,1,wikipedia
 2016-NY-house-20,general,paul-tonko,Paul Tonko,Paul Tonko,D,,D,213021,1,1,wikipedia
@@ -7456,7 +7474,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2016-NY-house-21,general,,Other candidates,,O,,O,12559,,,site_files_2026-12
 2016-NY-house-22,general,kim-myers,Kim Myers,Kim Myers,D,,D,114266,,,wikipedia
 2016-NY-house-22,general,claudia-tenney,Claudia Tenney,Claudia Tenney,R,,R,129444,,1,wikipedia
-2016-NY-house-22,general,,Other candidates,,O,,O,34638,,,site_files_2026-12
+2016-NY-house-22,general,martin-babinec,Martin Babinec,Martin Babinec,O,,O,34638,,,state_election_office
 2016-NY-house-23,general,john-plumb,John Plumb,John Plumb,D,,D,118584,,,wikipedia
 2016-NY-house-23,general,tom-reed,Tom Reed,Tom Reed,R,,R,161050,1,1,wikipedia
 2016-NY-house-24,general,colleen-deacon,Colleen Deacon,Colleen Deacon,D,,D,119040,,,wikipedia
@@ -7467,8 +7485,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2016-NY-house-26,general,shelly-schratz,Shelly Schratz,Shelly Schratz,R,,R,73377,,,wikipedia
 2016-NY-house-27,general,diana-kastenbaum,Diana Kastenbaum,Diana Kastenbaum,D,,D,107832,,,site_files_2026-12
 2016-NY-house-27,general,chris-collins,Chris Collins,Chris Collins,R,,R,220885,1,1,wikipedia
-2016-NY-house-3,general,thomas-suozzi,Thomas Suozzi,Thomas Suozzi,D,,D,167758,,1,wikipedia
-2016-NY-house-3,general,jack-martins,Jack Martins,Jack Martins,R,,R,149577,,,wikipedia
+2016-NY-house-3,general,thomas-suozzi,Thomas Suozzi,Thomas Suozzi,D,,D,171775,,1,wikipedia
+2016-NY-house-3,general,jack-martins,Jack Martins,Jack Martins,R,,R,152304,,,wikipedia
 2016-NY-house-4,general,kathleen-rice,Kathleen Rice,Kathleen Rice,D,,D,185286,1,1,wikipedia
 2016-NY-house-4,general,david-gurfein,David Gurfein,David Gurfein,R,,R,125865,,,wikipedia
 2016-NY-house-5,general,gregory-meeks,Gregory Meeks,Gregory Meeks,D,,D,199552,1,1,wikipedia
@@ -8108,7 +8126,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2016-OH-state_senate-6,general,albert-griggs,Albert Griggs,Albert Griggs Jr.,D,,D,53584,,,klarner_slers
 2016-OH-state_senate-8,general,lou-terhar,Lou Terhar,Lou Terhar,R,,R,106215,,1,klarner_slers
 2016-OH-state_senate-8,general,mary-rose-lierman,Mary Rose Lierman,Mary Rose Lierman,D,,D,62693,,,klarner_slers
-2016-OK-house-1,general,jim-bridenstine,Jim Bridenstine,Jim Bridenstine,R,,R,0,1,,site_files_2026-12
+2016-OK-house-1,general,jim-bridenstine,Jim Bridenstine,Jim Bridenstine,R,,R,0,1,1,site_files_2026-12
 2016-OK-house-2,general,joshua-harris-till,Joshua Harris-Till,Joshua Harris-Till,D,,D,62387,,,site_files_2026-12
 2016-OK-house-2,general,markwayne-mullin,Markwayne Mullin,Markwayne Mullin,R,,R,189839,1,1,site_files_2026-12
 2016-OK-house-2,general,,Other candidates,,O,,O,16644,,,site_files_2026-12
@@ -10394,7 +10412,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2016-VT-secretary_of_state,general,,Other candidates,,O,,O,602,,,medsl
 2016-VT-senate,general,patrick-leahy,Patrick Leahy,Patrick Leahy,D,,D,192243,1,1,site_files_2026-12
 2016-VT-senate,general,scott-milne,Scott Milne,Scott Milne,R,,R,103637,,,site_files_2026-12
-2016-VT-senate,general,,Other candidates,,O,,O,24587,,,site_files_2026-12
+2016-VT-senate,general,,Other candidates,,O,,O,17929,,,site_files_2026-12
 2016-VT-state_house-Addison-1,general,amy-sheldon,Amy Sheldon,Amy Sheldon,D,,D,2211,1,1,klarner_slers
 2016-VT-state_house-Addison-1,general,robin-scheu,Robin Scheu,Robin Scheu,D,,D,1938,,1,klarner_slers
 2016-VT-state_house-Addison-1,general,jill-charbonneau,Jill Charbonneau,Jill Charbonneau,O,,O,1378,,,klarner_slers
@@ -10971,7 +10989,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2016-WI-house-3,general,ryan-peterson,Ryan Peterson,Ryan Peterson,R,,R,169,,,site_files_2026-12
 2016-WI-house-4,general,gwen-moore,Gwen Moore,Gwen Moore,D,,D,220181,1,1,site_files_2026-12
 2016-WI-house-4,general,robert-raymond,Robert Raymond,Robert Raymond,I,,R,33494,,,site_files_2026-12
-2016-WI-house-4,general,,Other candidates,,O,,O,32183,,,site_files_2026-12
+2016-WI-house-4,general,andy-craig,Andy Craig,Andy Craig,L,Libertarian,O,32183,,,state_election_office
 2016-WI-house-5,general,khary-penebaker,Khary Penebaker,Khary Penebaker,D,,D,114477,,,site_files_2026-12
 2016-WI-house-5,general,james-sensenbrenner,James Sensenbrenner,James Sensenbrenner,R,,R,260706,1,1,site_files_2026-12
 2016-WI-house-5,general,,Other candidates,,O,,O,15324,,,site_files_2026-12
@@ -11419,8 +11437,10 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2016-WV-state_senate-2-post1,general,mike-maroney,Mike Maroney,Mike Maroney,R,,R,22902,,1,klarner_slers
 2016-WV-state_senate-2-post1,general,lisa-zukoff,Lisa Zukoff,Lisa Zukoff,D,,D,15754,,,klarner_slers
 2016-WV-state_senate-2-post1,general,john-rogers-wv,John Rogers,H. John Rogers,O,,O,3521,,,klarner_slers
-2016-WV-state_senate-3,general,,Democratic candidates,,D,,D,33951,,,klarner_slers
-2016-WV-state_senate-3,general,,Republican candidates,,R,,R,50206,,,klarner_slers
+2016-WV-state_senate-3-post1,general,donna-boley,Donna Boley,Donna J. Boley,R,,R,27172,,1,klarner_slers
+2016-WV-state_senate-3-post1,general,bradley-vanzile,Bradley Vanzile,Bradley Vanzile,D,,D,14826,,,klarner_slers
+2016-WV-state_senate-3-post2,general,mike-azinger,Mike Azinger,Mike Azinger,R,,R,23034,,1,klarner_slers
+2016-WV-state_senate-3-post2,general,gregory-smith-wv,Gregory Smith,Gregory K. Smith,D,,D,19125,,,klarner_slers
 2016-WV-state_senate-4-post1,general,mitch-carmichael,Mitch Carmichael,Mitch B. Carmichael,R,,R,22032,1,1,klarner_slers
 2016-WV-state_senate-4-post1,general,brian-prim,Brian Prim,Brian Prim,D,,D,21123,,,klarner_slers
 2016-WV-state_senate-5-post1,general,robert-plymale,Robert Plymale,Robert H. Plymale,D,,D,22863,1,1,klarner_slers

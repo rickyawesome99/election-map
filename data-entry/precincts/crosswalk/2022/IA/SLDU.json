@@ -1,0 +1,22 @@
+{
+ "year": 2022,
+ "st": "IA",
+ "office": "SLDU",
+ "builder": "build_results_medsl",
+ "variant": "official",
+ "src": "ia-official-2022",
+ "written": "2026-12-25T03:25:53Z",
+ "rounding": "each side to its rounded total by largest remainder",
+ "first_pid": 19000001,
+ "n": 1653,
+ "shapes": 1653,
+ "shapes_are_base": true,
+ "shape_source": "base precincts, by name",
+ "basis": "party",
+ "rows": {
+  "units": 2547,
+  "spread": 241,
+  "unit_names": 1118,
+  "built": 1105
+ }
+}

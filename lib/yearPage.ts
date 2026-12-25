@@ -1,9 +1,8 @@
 import "server-only";
 import { results2026RaceRows } from "@/lib/standard/results2026";
 import { pastFileRows } from "@/lib/standard/records";
-import { readFileSync } from "node:fs";
-import { join } from "node:path";
 import { popVoteData, presIncParty } from "@/data/popVoteData";
+import { stateLegData } from "@/data/forecastData";
 import { getCongressionalDistrictsGeoUrl } from "@/lib/congressionalDistricts";
 import { ELECTION_YEAR } from "@/lib/electionYear";
 import { forecastNow } from "@/lib/forecastClock";
@@ -18,7 +17,6 @@ import { partyVotes } from "@/lib/resultsNeedle";
 import { houseNationalPopularVote, houseStatePopularVote, readResultsSnapshot } from "@/lib/resultsSnapshot";
 import { readStateLegSnapshot } from "@/lib/stateLegResultsSnapshot";
 import { computeTrumpApprovalAverage } from "@/lib/trumpApprovalAverage";
-import { parseCsv } from "@/lib/turnout";
 import type { LegChamberResult, PostElectionRow } from "@/lib/postElectionTypes";
 import type { Tally, YearEnvironment, YearEnvironmentOffice, YearFlip, YearMapUnit, YearOfficeSummary, YearPageData, YearParty, YearStates, YearUnitClass, YearVote } from "@/lib/yearPageTypes";
 
@@ -195,7 +193,7 @@ function rawVote(office: RaceOffice, year: number): YearEnvironmentOffice["rawVo
   return a.totalVotes > 0 ? { dem: a.demVotes, rep: a.repVotes, total: a.totalVotes } : null;
 }
 
-/** Every legislative chamber's votes in the year, summed: state_leg.csv, or the standard's 2026 results. */
+/** Every legislative chamber's votes in the year, summed, from the standard: its chamber sums, or its 2026 results. */
 function legislatureRawVote(year: number): YearEnvironmentOffice["rawVotes"] {
   let dem = 0, rep = 0, total = 0;
   if (year === ELECTION_YEAR) {
@@ -205,9 +203,10 @@ function legislatureRawVote(year: number): YearEnvironmentOffice["rawVotes"] {
       dem += num(r.dem_votes); rep += num(r.rep_votes); total += num(r.total_votes);
     }
   } else {
-    for (const r of parseCsv(readFileSync(join(process.cwd(), "data-entry", "state_leg.csv"), "utf8"))) {
-      if (num(r.year) !== year) continue;
-      dem += num(r.dem_votes); rep += num(r.rep_votes); total += num(r.total_votes);
+    // the generated chamber table, whose votes are the standard's sums (data-entry/build.js)
+    for (const entries of Object.values(stateLegData)) for (const e of entries) {
+      if (e.year !== year || e.demVotes == null || e.repVotes == null) continue;
+      dem += e.demVotes; rep += e.repVotes; total += e.totalVotes ?? 0;
     }
   }
   return total > 0 ? { dem, rep, total } : null;

@@ -1780,7 +1780,35 @@
     "demVotes": 33951,
     "repVotes": 50206,
     "othVotes": 0,
-    "totalVotes": 84157
+    "totalVotes": 84157,
+    "candidates": [
+     {
+      "name": "Donna J. Boley",
+      "party": "R",
+      "votes": 27172,
+      "winner": true,
+      "post": "1"
+     },
+     {
+      "name": "Bradley Vanzile",
+      "party": "D",
+      "votes": 14826,
+      "post": "1"
+     },
+     {
+      "name": "Mike Azinger",
+      "party": "R",
+      "votes": 23034,
+      "winner": true,
+      "post": "2"
+     },
+     {
+      "name": "Gregory K. Smith",
+      "party": "D",
+      "votes": 19125,
+      "post": "2"
+     }
+    ]
    },
    "4": {
     "demVotes": 21123,

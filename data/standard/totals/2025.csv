@@ -72,12 +72,14 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2025-GA-state_house-106-special,runoff,marqus-cole,Marqus Cole,Marqus Cole,D,,O,794,,,ballotpedia
 2025-GA-state_house-121-special,general,eric-gisler,Eric Gisler,Eric Gisler,D,,D,5874,,1,ballotpedia
 2025-GA-state_house-121-special,general,mack-guest,Mack Guest,Mack Guest IV,R,,R,5676,,,ballotpedia
-2025-GA-state_house-23-special,general,bill-fincher,Bill Fincher,Bill Fincher,R,,R,1373,,1,ballotpedia
-2025-GA-state_house-23-special,general,scott-sanders,Scott Sanders,Scott Sanders,D,,D,1340,,1,ballotpedia
-2025-GA-state_house-23-special,general,brice-futch,Brice Futch,Brice Futch,R,,O,1118,,,ballotpedia
-2025-GA-state_house-23-special,general,ann-gazell,Ann Gazell,Ann Gazell,R,,O,608,,,ballotpedia
-2025-GA-state_house-23-special,general,rajpal-sagoo,Rajpal Sagoo,Rajpal Sagoo,R,,O,560,,,ballotpedia
-2025-GA-state_house-23-special,general,william-ware,William Ware,William Ware,R,,O,16,,,ballotpedia
+2025-GA-state_house-23-special,general,bill-fincher,Bill Fincher,Bill Fincher,R,,R,1373,,,state_election_office
+2025-GA-state_house-23-special,general,scott-sanders,Scott Sanders,Scott Sanders,D,,D,1340,,,state_election_office
+2025-GA-state_house-23-special,general,brice-futch,Brice Futch,Brice Futch,R,,O,1118,,,state_election_office
+2025-GA-state_house-23-special,general,ann-gazell,Ann Gazell,Ann Gazell,R,,O,608,,,state_election_office
+2025-GA-state_house-23-special,general,rajpal-sagoo,Rajpal Sagoo,Rajpal Sagoo,R,,O,560,,,state_election_office
+2025-GA-state_house-23-special,general,william-ware,William Ware,William Ware,R,,O,16,,,state_election_office
+2025-GA-state_house-23-special,runoff,bill-fincher,Bill Fincher,Bill Fincher,R,,R,4345,,1,state_election_office
+2025-GA-state_house-23-special,runoff,scott-sanders,Scott Sanders,Scott Sanders,D,,D,1742,,,state_election_office
 2025-GA-state_senate-21-special,runoff,jason-dickerson,Jason Dickerson,Jason Dickerson,R,,R,19065,,1,ballotpedia
 2025-GA-state_senate-21-special,runoff,debra-shigley,Debra Shigley,Debra Shigley,D,,D,11955,,,ballotpedia
 2025-GA-state_senate-35-special,runoff,jaha-howard,Jaha Howard,Jaha Howard,D,,D,3232,,1,ballotpedia
@@ -375,9 +377,11 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2025-TN-house-7-special,general,terri-christie,Terri Christie,Terri Christie,O,Independent politician,O,610,,,wikipedia
 2025-TN-house-7-special,general,bobby-dodge,Bobby Dodge,Bobby Dodge,O,Independent politician,O,198,,,wikipedia
 2025-TN-house-7-special,general,robert-sutherby,Robert Sutherby,Robert Sutherby,O,Independent politician,O,129,,,wikipedia
-2025-TX-state_senate-9-special,general,taylor-rehmet,Taylor Rehmet,Taylor Rehmet,D,,D,56565,,1,ballotpedia
-2025-TX-state_senate-9-special,general,leigh-wambsganss,Leigh Wambsganss,Leigh Wambsganss,R,,R,42739,,1,ballotpedia
-2025-TX-state_senate-9-special,general,john-huffman-tx,John Huffman,John Huffman,R,,O,19608,,,ballotpedia
+2025-TX-state_senate-9-special,general,taylor-rehmet,Taylor Rehmet,Taylor Rehmet,D,,D,56565,,,state_election_office
+2025-TX-state_senate-9-special,general,leigh-wambsganss,Leigh Wambsganss,Leigh Wambsganss,R,,R,42739,,,state_election_office
+2025-TX-state_senate-9-special,general,john-huffman-tx,John Huffman,John Huffman,R,,O,19608,,,state_election_office
+2025-TX-state_senate-9-special,runoff,taylor-rehmet,Taylor Rehmet,Taylor Rehmet,D,,D,54473,,1,state_election_office
+2025-TX-state_senate-9-special,runoff,leigh-wambsganss,Leigh Wambsganss,Leigh Wambsganss,R,,R,40648,,,state_election_office
 2025-VA-attorney_general,general,jay-jones,Jay Jones,Jay Jones,D,,D,1804940,,1,wikipedia
 2025-VA-attorney_general,general,jason-miyares,Jason Miyares,Jason Miyares,R,,R,1577843,,,wikipedia
 2025-VA-attorney_general,general,,Other candidates,,O,,O,13716,,,wikipedia
@@ -520,10 +524,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2025-VA-state_house-47,general,wren-williams,Wren Williams,Wren Williams,R,,R,23912,1,1,wikipedia
 2025-VA-state_house-47,general,yvonne-rorrer,Yvonne Rorrer,Yvonne Rorrer,D,,D,8209,,,wikipedia
 2025-VA-state_house-47,general,,Write-in,Write-in,O,,O,119,,,wikipedia
-2025-VA-state_house-48,general,eric-philips,Eric Philips,Eric Philips,R,,R,19868,1,1,wikipedia
+2025-VA-state_house-48,general,eric-phillips,Eric Phillips,Eric Phillips,R,,R,19868,1,1,wikipedia
 2025-VA-state_house-48,general,mel-cartwright,Mel Cartwright,Mel Cartwright,D,,D,10797,,,wikipedia
-2025-VA-state_house-48,general,eric-phillips,Eric Phillips,Eric J. Phillips,R,,R,4365,,1,wikipedia
-2025-VA-state_house-48,general,mel-cartwright,Mel Cartwright,"Melody A. ""Mel"" Cartwright",D,,D,1904,,,wikipedia
 2025-VA-state_house-48,general,barbara-hancock,Barbara Hancock,Barbara Hancock,O,,O,519,,,wikipedia
 2025-VA-state_house-48,general,,Write-in,Write-in,O,,O,32,,,wikipedia
 2025-VA-state_house-49,general,madison-whittle,Madison Whittle,Madison Whittle,R,,R,15206,,1,wikipedia

@@ -370,8 +370,10 @@ def results_2026(root, R, counties, alias, race_source):
         for name, v in votes.items():
             t = named.get(name)
             if not t:
-                # a line the county file has and the race file does not (a write-in total): kept under its own name
-                problems.append(f"2026 {rid} {place}: {name!r} is not a candidate of the race")
+                # a line the county file has and the race file does not: kept under its own name. A write-in total
+                # is not a candidate and is expected; any other name is listed.
+                if "write" not in name.lower():
+                    problems.append(f"2026 {rid} {place}: {name!r} is not a candidate of the race")
                 t = {"candidate_id": "", "candidate": name, "party": "W" if "write" in name.lower() else "O", "slot": "O"}
             rows.append([rid, rnd, place, t["candidate_id"], t["candidate"], t["party"], t["slot"], v, "", source])
             listed += v

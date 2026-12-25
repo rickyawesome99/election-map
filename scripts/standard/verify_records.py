@@ -317,6 +317,10 @@ def specials(S):
                     c.pop("votes", None)
         want = clean(want)
         rec = clean(rec)
+        if d.get("list_figures"):
+            # the race holds a later count than the list: the standard shows the race's figures (the list's are in list_figures)
+            for k in ("dem_votes", "rep_votes", "total_votes", "margin"):
+                want.pop(k, None), rec.pop(k, None)
         if want != rec:
             keys = sorted(k for k in set(want) | set(rec) if want.get(k) != rec.get(k))
             diffs.append(f'{e["id"]}: ' + "; ".join(f"{k} {str(want.get(k))[:80]} -> {str(rec.get(k))[:80]}" for k in keys))

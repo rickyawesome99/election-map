@@ -1,0 +1,24 @@
+{
+ "year": 2024,
+ "st": "TX",
+ "office": "PRES",
+ "builder": "build_results_2024",
+ "variant": "",
+ "src": "rdh-2024",
+ "written": "2026-12-24T19:00:37Z",
+ "rounding": "each side to its rounded total by largest remainder",
+ "first_pid": 48000001,
+ "n": 9712,
+ "shapes": 9712,
+ "shapes_are_base": true,
+ "shape_source": "the base precincts",
+ "starts_at": "votes per base precinct",
+ "columns": {
+  "all": "the source's columns for this office"
+ },
+ "basis": "slot",
+ "rows": {
+  "shapes": 27124,
+  "built": 9348
+ }
+}

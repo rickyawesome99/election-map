@@ -665,8 +665,8 @@
    "38": {
     "demVotes": 4612,
     "repVotes": 7158,
-    "othVotes": 0,
-    "totalVotes": 11770,
+    "othVotes": 503,
+    "totalVotes": 12273,
     "candidates": [
      {
       "name": "Jon Dunwell",
@@ -678,6 +678,11 @@
       "name": "Erick Zehr",
       "party": "D",
       "votes": 4612
+     },
+     {
+      "name": "Michael Wood",
+      "party": "O",
+      "votes": 503
      }
     ]
    },
@@ -704,8 +709,8 @@
    "40": {
     "demVotes": 5879,
     "repVotes": 6300,
-    "othVotes": 0,
-    "totalVotes": 12179,
+    "othVotes": 469,
+    "totalVotes": 12648,
     "candidates": [
      {
       "name": "Bill Gustoff",
@@ -717,6 +722,11 @@
       "name": "MacKenzie Bills",
       "party": "D",
       "votes": 5879
+     },
+     {
+      "name": "Jeni Kadel",
+      "party": "O",
+      "votes": 469
      }
     ]
    },
@@ -853,8 +863,8 @@
    "48": {
     "demVotes": 5232,
     "repVotes": 7707,
-    "othVotes": 0,
-    "totalVotes": 12939,
+    "othVotes": 317,
+    "totalVotes": 13256,
     "candidates": [
      {
       "name": "Phil Thompson",
@@ -867,6 +877,11 @@
       "name": "Penny Vossler",
       "party": "D",
       "votes": 5232
+     },
+     {
+      "name": "Luke Barnes",
+      "party": "O",
+      "votes": 317
      }
     ]
    },
@@ -1534,8 +1549,8 @@
    "85": {
     "demVotes": 9154,
     "repVotes": 4742,
-    "othVotes": 0,
-    "totalVotes": 13896,
+    "othVotes": 484,
+    "totalVotes": 14380,
     "candidates": [
      {
       "name": "Amy Nielsen",
@@ -1548,6 +1563,11 @@
       "name": "Wayne Grell",
       "party": "R",
       "votes": 4742
+     },
+     {
+      "name": "Jacob Wenck",
+      "party": "O",
+      "votes": 484
      }
     ]
    },
@@ -2352,8 +2372,8 @@
    "42": {
     "demVotes": 11222,
     "repVotes": 17420,
-    "othVotes": 0,
-    "totalVotes": 28642,
+    "othVotes": 954,
+    "totalVotes": 29596,
     "candidates": [
      {
       "name": "Charlie McClintock",
@@ -2365,6 +2385,11 @@
       "name": "Jessica Wiskus",
       "party": "D",
       "votes": 11222
+     },
+     {
+      "name": "Bruce A. Gardner",
+      "party": "O",
+      "votes": 954
      }
     ]
    },

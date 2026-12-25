@@ -674,6 +674,31 @@ for (const row of presHistoryRows) {
 const stateLegRows = parseCSVOptional("state_leg.csv");
 const stateLegData = {};
 
+// A chamber's votes come from the data standard (data/standard/aggregates/{year}.csv: the deciding round of
+// every regular race and of every special held that election day), not from state_leg.csv's own vote
+// columns, which are kept as first entered and say only whether the chamber-year has a count. The file's
+// seat columns (chamber composition) are not in the standard and are read as before.
+const standardChamberVotes = (() => {
+  const out = {};
+  const dir = path.join(DATA_DIR, "standard", "aggregates");
+  for (const f of fs.readdirSync(dir)) {
+    if (!/^\d{4}\.csv$/.test(f)) continue;
+    const lines = fs.readFileSync(path.join(dir, f), "utf8").trim().split("\n");
+    const h = lines[0].split(",");
+    const ix = (c) => h.indexOf(c);
+    for (const line of lines.slice(1)) {
+      const c = line.split(",");
+      const office = c[ix("office")];
+      if (office !== "state_house" && office !== "state_senate") continue;
+      const k = `${c[ix("year")]}|${c[ix("state")]}|${office}`;
+      (out[k] = out[k] || { D: 0, R: 0, O: 0 })[c[ix("party")]] = parseInt(c[ix("votes")], 10) || 0;
+    }
+  }
+  return out;
+})();
+let stateLegFromStandard = 0;
+const stateLegNotInStandard = [];
+
 for (const row of stateLegRows) {
   const stateName = (row.state_name || "").trim();
   if (!stateName) continue;
@@ -728,6 +753,18 @@ for (const row of stateLegRows) {
   if (repVotes   !== null) entry.repVotes   = repVotes;
   if (othVotes   !== null) entry.othVotes   = othVotes;
   if (totalVotes !== null) entry.totalVotes = totalVotes;
+  if (demVotes !== null && repVotes !== null && year >= 2012) {
+    const abbr = stateNameToAbbr[stateName.toLowerCase()];
+    // Nebraska's one chamber is filed as "House" here and as the state senate in the standard.
+    const std = standardChamberVotes[`${year}|${abbr}|${abbr === "NE" || type === "Senate" ? "state_senate" : "state_house"}`];
+    const total = std ? std.D + std.R + std.O : 0;
+    if (total > 0) {
+      const pct = (v) => Math.round((v / total) * 1000) / 10;
+      entry.demVotes = std.D; entry.repVotes = std.R; entry.othVotes = std.O; entry.totalVotes = total;
+      entry.demPct = pct(std.D); entry.repPct = pct(std.R); entry.othPct = pct(std.O);
+      stateLegFromStandard++;
+    } else stateLegNotInStandard.push(`${stateName} ${year} ${type}`);
+  }
   const noteStr = (row.note || "").trim();
   if (noteStr) entry.note = noteStr;
   // Provenance: distinguishes a row sourced from the Klarner returns dataset from one
@@ -1002,4 +1039,5 @@ console.log(`✓ House del history: ${Object.keys(houseDelegationHistory).length
 console.log(`✓ District PVI:      ${Object.keys(houseDistrictPvi).length} districts`);
 console.log(`✓ State PVI:         ${Object.keys(statePvi).length} states`);
 console.log(`✓ State leg data:    ${Object.keys(stateLegData).length} states`);
+console.log(`  chamber votes from the standard: ${stateLegFromStandard}; with votes on file and no sum in the standard: ${stateLegNotInStandard.length}${stateLegNotInStandard.length ? " (" + stateLegNotInStandard.join("; ") + ")" : ""}`);
 console.log(`\n✅  data/forecastData.ts updated successfully.`);

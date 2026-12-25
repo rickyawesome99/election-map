@@ -2203,7 +2203,6 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2012-HI-president,general,,Other candidates,,O,,O,7024,,,wikipedia
 2012-HI-senate,general,mazie-hirono,Mazie Hirono,Mazie Hirono,D,,D,269489,,1,site_files_2026-12
 2012-HI-senate,general,linda-lingle,Linda Lingle,Linda Lingle,R,,R,160994,,,site_files_2026-12
-2012-HI-senate,general,,Other candidates,,O,,O,6676,,,site_files_2026-12
 2012-HI-state_house-1,general,mark-nakashima,Mark Nakashima,Mark M. Nakashima,D,,D,,1,1,klarner_slers
 2012-HI-state_house-10,general,angus-mckelvey,Angus McKelvey,Angus L. McKelvey,D,,D,4255,1,1,klarner_slers
 2012-HI-state_house-10,general,chayne-marten,Chayne Marten,Chayne M. Marten,R,,R,1961,,,klarner_slers
@@ -2801,7 +2800,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2012-IL-house-18,general,aaron-schock,Aaron Schock,Aaron Schock,R,,R,244467,1,1,medsl
 2012-IL-house-2,general,jesse-jackson,Jesse Jackson,Jesse Jackson Jr.,D,,D,188303,1,1,medsl
 2012-IL-house-2,general,brian-woodworth,Brian Woodworth,Brian Woodworth,R,,R,69115,,,medsl
-2012-IL-house-2,general,,Other candidates,,O,,O,40294,,,medsl
+2012-IL-house-2,general,marcus-lewis,Marcus Lewis,Marcus Lewis,I,,O,40006,,,state_election_office
+2012-IL-house-2,general,,Other candidates,,O,,O,288,,,medsl
 2012-IL-house-3,general,daniel-lipinski,Daniel Lipinski,Daniel Lipinski,D,,D,168738,1,1,medsl
 2012-IL-house-3,general,richard-grabowski,Richard Grabowski,Richard L Grabowski,R,,R,77653,,,medsl
 2012-IL-house-3,general,,Other candidates,,O,,O,7,,,medsl
@@ -3836,10 +3836,14 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2012-KY-state_senate-9,general,david-givens,David Givens,David P. Givens,R,,R,33874,1,1,klarner_slers
 2012-LA-house-1,general,vinny-mendoza,Vinny Mendoza,Vinny Mendoza,D,,D,61703,,,medsl
 2012-LA-house-1,general,steve-scalise,Steve Scalise,Steve Scalise,R,,R,193496,1,1,medsl
-2012-LA-house-1,general,,Other candidates,,O,,O,35211,,,medsl
+2012-LA-house-1,general,gary-king-la,Gary King,Gary King,R,,O,24844,,,la_sos
+2012-LA-house-1,general,david-turknett,David Turknett,David Turknett,I,No party,O,6079,,,la_sos
+2012-LA-house-1,general,arden-wells,Arden Wells,Arden Wells,I,No party,O,4288,,,la_sos
 2012-LA-house-2,general,cedric-richmond,Cedric Richmond,Cedric Richmond,D,,D,158501,1,1,medsl
 2012-LA-house-2,general,dwayne-bailey,Dwayne Bailey,Dwayne Bailey,R,,R,38801,,,medsl
-2012-LA-house-2,general,,Other candidates,,O,,O,90052,,,medsl
+2012-LA-house-2,general,gary-landrieu,Gary Landrieu,Gary Landrieu,D,,O,71916,,,la_sos
+2012-LA-house-2,general,josue-larose,Josue Larose,Josue Larose,R,,O,11345,,,la_sos
+2012-LA-house-2,general,caleb-trotter,Caleb Trotter,Caleb Trotter,L,Libertarian,O,6791,,,la_sos
 2012-LA-house-3,primary,charles-boustany,Charles Boustany,"Charles W. Boustany, Jr.",R,,R,139123,,,la_sos
 2012-LA-house-3,primary,jeff-landry,Jeff Landry,Jeff Landry,R,,R,93527,,,la_sos
 2012-LA-house-3,primary,ron-richard-la,Ron Richard,Ron Richard,D,,D,67070,,,la_sos
@@ -3851,10 +3855,10 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2012-LA-house-4,general,john-fleming,John Fleming,John Fleming,R,,R,187894,1,1,medsl
 2012-LA-house-5,general,ron-ceasar,Ron Ceasar,Ron Ceasar,I,,D,37486,,,medsl
 2012-LA-house-5,general,rodney-alexander,Rodney Alexander,Rodney Alexander,R,,R,202536,1,1,medsl
-2012-LA-house-5,general,,Other candidates,,O,,O,20194,,,medsl
+2012-LA-house-5,general,clay-steven-grant,Clay Steven Grant,Clay Steven Grant,L,Libertarian,O,20194,,,la_sos
 2012-LA-house-6,general,rufus-holt-craig,Rufus Holt Craig,Rufus Holt Craig Jr.,I,L,D,32185,,,medsl
 2012-LA-house-6,general,bill-cassidy,Bill Cassidy,Bill Cassidy,R,,R,243553,1,1,medsl
-2012-LA-house-6,general,,Other candidates,,O,,O,30975,,,medsl
+2012-LA-house-6,general,richard-torregano,Richard Torregano,Richard Torregano,I,No party,O,30975,,,la_sos
 2012-LA-president,general,barack-obama,Barack Obama,Barack Obama,D,,D,809141,1,,wikipedia
 2012-LA-president,general,mitt-romney,Mitt Romney,Mitt Romney,R,,R,1152262,,1,wikipedia
 2012-LA-president,general,,Other candidates,,O,,O,32662,,,wikipedia
@@ -3888,7 +3892,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2012-MA-president,general,,Other candidates,,O,,O,58163,,,wikipedia
 2012-MA-senate,general,elizabeth-warren,Elizabeth Warren,Elizabeth Warren,D,,D,1696346,,1,site_files_2026-12
 2012-MA-senate,general,scott-brown,Scott Brown,Scott Brown,R,,R,1458048,1,,site_files_2026-12
-2012-MA-senate,general,,Other candidates,,O,,O,29802,,,site_files_2026-12
+2012-MA-senate,general,,Other candidates,,O,,O,2159,,,site_files_2026-12
 2012-MA-state_house-10th_Bristol,general,william-straus,William Straus,William M. Straus,D,,D,15991,1,1,klarner_slers
 2012-MA-state_house-10th_Essex,general,robert-fennell,Robert Fennell,Robert F. Fennell,D,,D,10739,1,1,klarner_slers
 2012-MA-state_house-10th_Essex,general,dwight-caufield,Dwight Caufield,Dwight J. Caufield,R,,R,2201,,,klarner_slers
@@ -4200,7 +4204,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2012-MD-president,general,,Other candidates,,O,,O,57614,,,wikipedia
 2012-MD-senate,general,ben-cardin,Ben Cardin,Ben Cardin,D,,D,1474028,1,1,site_files_2026-12
 2012-MD-senate,general,dan-bongino,Dan Bongino,Dan Bongino,R,,R,693291,,,site_files_2026-12
-2012-MD-senate,general,,Other candidates,,O,,O,465915,,,site_files_2026-12
+2012-MD-senate,general,rob-sobhani,Rob Sobhani,Rob Sobhani,I,,O,430934,,,state_election_office
+2012-MD-senate,general,,Other candidates,,O,,O,34981,,,site_files_2026-12
 2012-ME-house-1,general,chellie-pingree,Chellie Pingree,Chellie Pingree,D,,D,236363,1,1,medsl
 2012-ME-house-1,general,jonathan-courtney,Jonathan Courtney,Jonathan T E Courtney,R,,R,128440,,,medsl
 2012-ME-house-2,general,mike-michaud,Mike Michaud,Mike Michaud,D,,D,191456,1,1,medsl
@@ -4216,7 +4221,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2012-ME-president-2,general,,Other candidates,,O,,O,9013,,,wikipedia
 2012-ME-senate,general,angus-king,Angus King,Angus King,I,,D,370580,,1,wikipedia
 2012-ME-senate,general,charlie-summers,Charlie Summers,Charlie Summers,R,,R,215399,,,site_files_2026-12
-2012-ME-senate,general,,Other candidates,,O,,O,114620,,,site_files_2026-12
+2012-ME-senate,general,cynthia-dill,Cynthia Dill,Cynthia Dill,D,,O,92900,,,state_election_office
+2012-ME-senate,general,,Other candidates,,O,,O,21720,,,site_files_2026-12
 2012-ME-state_house-1,general,allen-michael-nadeau,Allen Michael Nadeau,Allen Michael Nadeau,R,,R,2140,,1,klarner_slers
 2012-ME-state_house-1,general,john-martin-me,John Martin,John L. Martin,D,,D,1863,1,,klarner_slers
 2012-ME-state_house-10,general,stephen-stanley-me,Stephen Stanley,Stephen S. Stanley,D,,D,2336,,1,klarner_slers
@@ -9779,164 +9785,170 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2012-TN-senate,general,mark-clayton,Mark Clayton,Mark Clayton,D,,D,705882,,,site_files_2026-12
 2012-TN-senate,general,bob-corker,Bob Corker,Bob Corker,R,,R,1506443,1,1,site_files_2026-12
 2012-TN-senate,general,,Other candidates,,O,,O,109152,,,site_files_2026-12
-2012-TN-state_house-1,general,jon-lundberg,Jon Lundberg,Jon C. Lundberg,R,,R,17005,1,1,klarner_slers
-2012-TN-state_house-10,general,tilman-goins,Tilman Goins,Tilman Goins,R,,R,12775,,1,klarner_slers
-2012-TN-state_house-11,general,jeremy-faison,Jeremy Faison,Jeremy Faison,R,,R,12269,1,1,klarner_slers
-2012-TN-state_house-11,general,marjorie-ramsey,Marjorie Ramsey,Marjorie Ramsey,D,,D,5279,,,klarner_slers
-2012-TN-state_house-12,general,dale-carr,Dale Carr,Dale Carr,R,,R,18214,,1,klarner_slers
-2012-TN-state_house-13,general,gloria-johnson,Gloria Johnson,Gloria Johnson,D,,D,10012,,1,klarner_slers
-2012-TN-state_house-13,general,gary-loe,Gary Loe,Gary Loe,R,,R,9716,,,klarner_slers
-2012-TN-state_house-14,general,ryan-haynes,Ryan Haynes,Ryan Haynes,R,,R,23813,1,1,klarner_slers
-2012-TN-state_house-14,general,jerome-miller,Jerome Miller,Jerome Q. Miller,D,,D,8009,,,klarner_slers
-2012-TN-state_house-15,general,joe-armstrong,Joe Armstrong,Joe Armstrong,D,,D,11487,1,1,klarner_slers
-2012-TN-state_house-15,general,calvin-cassady,Calvin Cassady,Calvin Cassady,O,,O,2484,,,klarner_slers
-2012-TN-state_house-16,general,bill-dunn,Bill Dunn,Bill Dunn,R,,R,19475,1,1,klarner_slers
+2012-TN-state_house-1,general,jon-lundberg,Jon Lundberg,Jon C. Lundberg,R,,R,17503,1,1,klarner_slers
+2012-TN-state_house-10,general,tilman-goins,Tilman Goins,Tilman Goins,R,,R,12781,,1,klarner_slers
+2012-TN-state_house-11,general,jeremy-faison,Jeremy Faison,Jeremy Faison,R,,R,12270,1,1,klarner_slers
+2012-TN-state_house-11,general,marjorie-ramsey,Marjorie Ramsey,Marjorie Ramsey,D,,D,5280,,,klarner_slers
+2012-TN-state_house-12,general,dale-carr,Dale Carr,Dale Carr,R,,R,18217,,1,klarner_slers
+2012-TN-state_house-13,general,gloria-johnson,Gloria Johnson,Gloria Johnson,D,,D,10018,,1,klarner_slers
+2012-TN-state_house-13,general,gary-loe,Gary Loe,Gary Loe,R,,R,9730,,,klarner_slers
+2012-TN-state_house-13,general,nick-cazana,Nick Cazana,Nick H. Cazana,O,,O,1084,,,klarner_slers
+2012-TN-state_house-14,general,ryan-haynes,Ryan Haynes,Ryan Haynes,R,,R,23841,1,1,klarner_slers
+2012-TN-state_house-14,general,jerome-miller,Jerome Miller,Jerome Q. Miller,D,,D,8017,,,klarner_slers
+2012-TN-state_house-15,general,joe-armstrong,Joe Armstrong,Joe Armstrong,D,,D,11505,1,1,klarner_slers
+2012-TN-state_house-15,general,calvin-cassady,Calvin Cassady,Calvin Cassady,O,,O,2488,,,klarner_slers
+2012-TN-state_house-16,general,bill-dunn,Bill Dunn,Bill Dunn,R,,R,19485,1,1,klarner_slers
 2012-TN-state_house-16,general,bryan-moneyhun,Bryan Moneyhun,Bryan Moneyhun,O,,O,3504,,,klarner_slers
-2012-TN-state_house-17,general,andrew-farmer,Andrew Farmer,Andrew Ellis Farmer,R,,R,14255,,1,klarner_slers
+2012-TN-state_house-17,general,andrew-farmer,Andrew Farmer,Andrew Ellis Farmer,R,,R,14244,,1,klarner_slers
 2012-TN-state_house-17,general,mike-dockery,Mike Dockery,Mike Dockery,D,,D,4476,,,klarner_slers
-2012-TN-state_house-18,general,steve-hall,Steve Hall,Steve Hall,R,,R,15243,1,1,klarner_slers
-2012-TN-state_house-18,general,anthony-hancock,Anthony Hancock,Anthony D. Hancock,D,,D,9607,,,klarner_slers
-2012-TN-state_house-19,general,harry-brooks,Harry Brooks,Harry Brooks,R,,R,18105,1,1,klarner_slers
-2012-TN-state_house-2,general,tony-shipley,Tony Shipley,Tony Shipley,R,,R,16181,1,1,klarner_slers
-2012-TN-state_house-2,general,bruce-dotson,Bruce Dotson,Bruce Dotson,D,,D,7524,,,klarner_slers
-2012-TN-state_house-20,general,bob-ramsey,Bob Ramsey,Bob Ramsey,R,,R,20070,1,1,klarner_slers
-2012-TN-state_house-21,general,jimmy-matlock,Jimmy Matlock,Jimmy Matlock,R,,R,20343,1,1,klarner_slers
-2012-TN-state_house-21,general,andrew-bennett-tn,Andrew Bennett,Andrew F. Bennett III,D,,D,5527,,,klarner_slers
-2012-TN-state_house-22,general,eric-watson,Eric Watson,Eric Watson,R,,R,17282,1,1,klarner_slers
-2012-TN-state_house-22,general,jonathan-gladden,Jonathan Gladden,Jonathan Gladden,D,,D,4943,,,klarner_slers
-2012-TN-state_house-23,general,john-forgety,John Forgety,John Forgety,R,,R,17025,1,1,klarner_slers
-2012-TN-state_house-23,general,peggy-hall-wall,Peggy Hall Wall,Peggy Hall Wall,D,,D,5422,,,klarner_slers
-2012-TN-state_house-24,general,kevin-brooks,Kevin Brooks,Kevin D. Brooks,R,,R,17297,1,1,klarner_slers
-2012-TN-state_house-25,general,cameron-sexton,Cameron Sexton,Cameron Sexton,R,,R,19486,1,1,klarner_slers
-2012-TN-state_house-25,general,flo-matheson,Flo Matheson,Flo Matheson,D,,D,6732,,,klarner_slers
-2012-TN-state_house-26,general,gerald-mccormick,Gerald McCormick,Gerald McCormick,R,,R,21112,1,1,klarner_slers
-2012-TN-state_house-26,general,rodger-cooksey,Rodger Cooksey,W. Rodger Cooksey,O,,O,6980,,,klarner_slers
-2012-TN-state_house-27,general,richard-floyd,Richard Floyd,Richard Floyd,R,,R,18702,1,1,klarner_slers
-2012-TN-state_house-27,general,frank-eaton,Frank Eaton,Frank Eaton,D,,D,8785,,,klarner_slers
-2012-TN-state_house-28,general,joanne-favors,Joanne Favors,Joanne Favors,D,,D,19985,1,1,klarner_slers
-2012-TN-state_house-28,general,johnny-horne,Johnny Horne,Johnny W. Horne,R,,R,4094,,,klarner_slers
-2012-TN-state_house-29,general,mike-carter,Mike Carter,Mike Carter,R,,R,19854,,1,klarner_slers
-2012-TN-state_house-3,general,timothy-hill,Timothy Hill,Timothy Hill,R,,R,15753,,1,klarner_slers
-2012-TN-state_house-3,general,leah-kirk,Leah Kirk,Leah R. Kirk,D,,D,4353,,,klarner_slers
-2012-TN-state_house-30,general,vince-dean,Vince Dean,Vince Dean,R,,R,17234,1,1,klarner_slers
-2012-TN-state_house-30,general,sandy-norris-smith,Sandy Norris Smith,Sandy Norris Smith,D,,D,8949,,,klarner_slers
-2012-TN-state_house-31,general,ron-travis,Ron Travis,Ron Travis,R,,R,17419,,1,klarner_slers
-2012-TN-state_house-32,general,kent-calfee,Kent Calfee,Kent Calfee,R,,R,16442,,1,klarner_slers
-2012-TN-state_house-32,general,jack-mcnew,Jack McNew,Jack W. McNew,D,,D,5983,,,klarner_slers
-2012-TN-state_house-33,general,john-ragan,John Ragan,John D. Ragan,R,,R,12825,1,1,klarner_slers
+2012-TN-state_house-18,general,steve-hall,Steve Hall,Steve Hall,R,,R,15257,1,1,klarner_slers
+2012-TN-state_house-18,general,anthony-hancock,Anthony Hancock,Anthony D. Hancock,D,,D,9620,,,klarner_slers
+2012-TN-state_house-19,general,harry-brooks,Harry Brooks,Harry Brooks,R,,R,18115,1,1,klarner_slers
+2012-TN-state_house-2,general,tony-shipley,Tony Shipley,Tony Shipley,R,,R,16764,1,1,klarner_slers
+2012-TN-state_house-2,general,bruce-dotson,Bruce Dotson,Bruce Dotson,D,,D,7794,,,klarner_slers
+2012-TN-state_house-20,general,bob-ramsey,Bob Ramsey,Bob Ramsey,R,,R,20085,1,1,klarner_slers
+2012-TN-state_house-21,general,jimmy-matlock,Jimmy Matlock,Jimmy Matlock,R,,R,20360,1,1,klarner_slers
+2012-TN-state_house-21,general,andrew-bennett-tn,Andrew Bennett,Andrew F. Bennett III,D,,D,5531,,,klarner_slers
+2012-TN-state_house-22,general,eric-watson,Eric Watson,Eric Watson,R,,R,17290,1,1,klarner_slers
+2012-TN-state_house-22,general,jonathan-gladden,Jonathan Gladden,Jonathan Gladden,D,,D,4944,,,klarner_slers
+2012-TN-state_house-23,general,john-forgety,John Forgety,John Forgety,R,,R,17039,1,1,klarner_slers
+2012-TN-state_house-23,general,peggy-hall-wall,Peggy Hall Wall,Peggy Hall Wall,D,,D,5424,,,klarner_slers
+2012-TN-state_house-24,general,kevin-brooks,Kevin Brooks,Kevin D. Brooks,R,,R,17299,1,1,klarner_slers
+2012-TN-state_house-25,general,cameron-sexton,Cameron Sexton,Cameron Sexton,R,,R,19488,1,1,klarner_slers
+2012-TN-state_house-25,general,flo-matheson,Flo Matheson,Flo Matheson,D,,D,6733,,,klarner_slers
+2012-TN-state_house-26,general,gerald-mccormick,Gerald McCormick,Gerald McCormick,R,,R,21122,1,1,klarner_slers
+2012-TN-state_house-26,general,rodger-cooksey,Rodger Cooksey,W. Rodger Cooksey,O,,O,6983,,,klarner_slers
+2012-TN-state_house-27,general,richard-floyd,Richard Floyd,Richard Floyd,R,,R,18711,1,1,klarner_slers
+2012-TN-state_house-27,general,frank-eaton,Frank Eaton,Frank Eaton,D,,D,8791,,,klarner_slers
+2012-TN-state_house-28,general,joanne-favors,Joanne Favors,Joanne Favors,D,,D,19990,1,1,klarner_slers
+2012-TN-state_house-28,general,johnny-horne,Johnny Horne,Johnny W. Horne,R,,R,4097,,,klarner_slers
+2012-TN-state_house-29,general,mike-carter,Mike Carter,Mike Carter,R,,R,19860,,1,klarner_slers
+2012-TN-state_house-3,general,timothy-hill,Timothy Hill,Timothy Hill,R,,R,16010,,1,klarner_slers
+2012-TN-state_house-3,general,leah-kirk,Leah Kirk,Leah R. Kirk,D,,D,4419,,,klarner_slers
+2012-TN-state_house-3,general,suzanne-parker,Suzanne Parker,Suzanne Parker,O,,O,835,,,klarner_slers
+2012-TN-state_house-30,general,vince-dean,Vince Dean,Vince Dean,R,,R,17241,1,1,klarner_slers
+2012-TN-state_house-30,general,sandy-norris-smith,Sandy Norris Smith,Sandy Norris Smith,D,,D,8950,,,klarner_slers
+2012-TN-state_house-31,general,ron-travis,Ron Travis,Ron Travis,R,,R,17427,,1,klarner_slers
+2012-TN-state_house-32,general,kent-calfee,Kent Calfee,Kent Calfee,R,,R,16447,,1,klarner_slers
+2012-TN-state_house-32,general,jack-mcnew,Jack McNew,Jack W. McNew,D,,D,5986,,,klarner_slers
+2012-TN-state_house-32,general,allen-cole,Allen Cole,Allen R. Cole,O,,O,1228,,,klarner_slers
+2012-TN-state_house-33,general,john-ragan,John Ragan,John D. Ragan,R,,R,12828,1,1,klarner_slers
 2012-TN-state_house-33,general,jim-hackworth,Jim Hackworth,Jim Hackworth,D,,D,12126,,,klarner_slers
-2012-TN-state_house-34,general,rick-womick,Rick Womick,Rick Womick,R,,R,17349,1,1,klarner_slers
-2012-TN-state_house-34,general,luke-dickerson,Luke Dickerson,Luke E. Dickerson,D,,D,8255,,,klarner_slers
-2012-TN-state_house-35,general,dennis-roach-tn,Dennis Roach,Dennis Roach,R,,R,14860,1,1,klarner_slers
-2012-TN-state_house-36,general,dennis-powers,Dennis Powers,Dennis Powers,R,,R,13610,1,1,klarner_slers
-2012-TN-state_house-36,general,virgil-kidwell,Virgil Kidwell,Virgil Kidwell,O,,O,3627,,,klarner_slers
-2012-TN-state_house-37,general,dawn-white,Dawn White,Dawn White,R,,R,14169,,1,klarner_slers
-2012-TN-state_house-37,general,robert-new,Robert New,Robert New,D,,D,8261,,,klarner_slers
-2012-TN-state_house-38,general,kelly-keisling,Kelly Keisling,Kelly T. Keisling,R,,R,14182,1,1,klarner_slers
+2012-TN-state_house-34,general,rick-womick,Rick Womick,Rick Womick,R,,R,17354,1,1,klarner_slers
+2012-TN-state_house-34,general,luke-dickerson,Luke Dickerson,Luke E. Dickerson,D,,D,8260,,,klarner_slers
+2012-TN-state_house-35,general,dennis-roach-tn,Dennis Roach,Dennis Roach,R,,R,14864,1,1,klarner_slers
+2012-TN-state_house-36,general,dennis-powers,Dennis Powers,Dennis Powers,R,,R,13616,1,1,klarner_slers
+2012-TN-state_house-36,general,virgil-kidwell,Virgil Kidwell,Virgil Kidwell,O,,O,3630,,,klarner_slers
+2012-TN-state_house-37,general,dawn-white,Dawn White,Dawn White,R,,R,14175,,1,klarner_slers
+2012-TN-state_house-37,general,robert-new,Robert New,Robert New,D,,D,8263,,,klarner_slers
+2012-TN-state_house-38,general,kelly-keisling,Kelly Keisling,Kelly T. Keisling,R,,R,14190,1,1,klarner_slers
 2012-TN-state_house-38,general,david-harper,David Harper,David R. Harper,D,,D,5578,,,klarner_slers
-2012-TN-state_house-39,general,david-alexander-tn,David Alexander,David Alexander,R,,R,15085,1,1,klarner_slers
-2012-TN-state_house-39,general,doug-clark,Doug Clark,Doug Clark,D,,D,7869,,,klarner_slers
-2012-TN-state_house-4,general,kent-williams-tn,Kent Williams,Kent Williams,O,,O,11469,1,1,klarner_slers
-2012-TN-state_house-4,general,thomas-gray,Thomas Gray,Thomas Gray,R,,R,9883,,,klarner_slers
-2012-TN-state_house-40,general,terri-lynn-weaver,Terri Lynn Weaver,Terri Lynn Weaver,R,,R,16396,1,1,klarner_slers
-2012-TN-state_house-40,general,sarah-marie-smith,Sarah Marie Smith,Sarah Marie Smith,D,,D,9130,,,klarner_slers
-2012-TN-state_house-41,general,john-mark-windle,John Mark Windle,John Mark Windle,D,,D,12775,1,1,klarner_slers
-2012-TN-state_house-41,general,bobby-stewart,Bobby Stewart,Bobby Stewart,R,,R,7942,,,klarner_slers
-2012-TN-state_house-42,general,ryan-williams,Ryan Williams,Ryan Williams,R,,R,15037,1,1,klarner_slers
-2012-TN-state_house-42,general,thomas-willoughby,Thomas Willoughby,Thomas D. Willoughby,D,,D,5964,,,klarner_slers
-2012-TN-state_house-43,general,charles-curtiss,Charles Curtiss,Charles Curtiss,D,,D,10607,1,1,klarner_slers
-2012-TN-state_house-43,general,robert-dunham,Robert Dunham,Robert F. Dunham,R,,R,9927,,,klarner_slers
-2012-TN-state_house-44,general,william-lamberth,William Lamberth,William G. Lamberth,R,,R,14695,,1,klarner_slers
-2012-TN-state_house-44,general,steven-glaser,Steven Glaser,Steven Glaser,D,,D,7213,,,klarner_slers
-2012-TN-state_house-45,general,courtney-rogers,Courtney Rogers,Courtney Rogers,R,,R,19965,,1,klarner_slers
-2012-TN-state_house-45,general,jeanette-jackson,Jeanette Jackson,Jeanette Jackson,D,,D,7224,,,klarner_slers
-2012-TN-state_house-46,general,mark-pody,Mark Pody,Mark A. Pody,R,,R,16738,1,1,klarner_slers
-2012-TN-state_house-47,general,judd-matheny,Judd Matheny,Judd Matheny,R,,R,14898,1,1,klarner_slers
-2012-TN-state_house-47,general,scott-price-tn,Scott Price,Scott Price,D,,D,7779,,,klarner_slers
-2012-TN-state_house-48,general,joe-carr,Joe Carr,Joe Carr,R,,R,16851,1,1,klarner_slers
-2012-TN-state_house-49,general,mike-sparks,Mike Sparks,Mike Sparks,R,,R,12530,1,1,klarner_slers
-2012-TN-state_house-49,general,mike-williams,Mike Williams,Mike Williams,D,,D,8756,,,klarner_slers
-2012-TN-state_house-5,general,david-hawk,David Hawk,David B. Hawk,R,,R,11559,1,1,klarner_slers
-2012-TN-state_house-5,general,eddie-yokley,Eddie Yokley,Eddie Yokley,D,,D,8281,,,klarner_slers
-2012-TN-state_house-50,general,bo-mitchell,Bo Mitchell,Bo Mitchell,D,,D,13198,,1,klarner_slers
-2012-TN-state_house-50,general,charles-williamson,Charles Williamson,Charles Williamson,R,,R,13040,,,klarner_slers
-2012-TN-state_house-51,general,michael-turner-tn,Michael Turner,Michael L. Turner,D,,D,16971,1,1,klarner_slers
-2012-TN-state_house-52,general,mike-stewart,Mike Stewart,Michael Stewart,D,,D,12577,1,1,klarner_slers
-2012-TN-state_house-52,general,daniel-lewis,Daniel Lewis,Daniel Lewis,O,,O,4055,,,klarner_slers
-2012-TN-state_house-53,general,jason-powell,Jason Powell,Jason Powell,D,,D,10691,,1,klarner_slers
-2012-TN-state_house-53,general,ben-claybaker,Ben Claybaker,Ben Claybaker,R,,R,8967,,,klarner_slers
-2012-TN-state_house-54,general,brenda-gilmore,Brenda Gilmore,Brenda Gilmore,D,,D,20624,1,1,klarner_slers
-2012-TN-state_house-55,general,gary-odom,Gary Odom,Gary Odom,D,,D,14638,1,1,klarner_slers
-2012-TN-state_house-55,general,susan-shann,Susan Shann,Susan Shann,O,,O,4289,,,klarner_slers
-2012-TN-state_house-56,general,beth-harwell,Beth Harwell,Beth Harwellhaltman,R,,R,24907,1,1,klarner_slers
-2012-TN-state_house-57,general,susan-lynn,Susan Lynn,Susan Lynn,R,,R,24086,,1,klarner_slers
-2012-TN-state_house-58,general,harold-love,Harold Love,Harold M. Love,D,,D,16170,,1,klarner_slers
-2012-TN-state_house-59,general,sherry-jones,Sherry Jones,Sherry Jones,D,,D,11340,1,1,klarner_slers
-2012-TN-state_house-59,general,robert-duvall-tn,Robert Duvall,Robert Duvall,R,,R,4835,,,klarner_slers
-2012-TN-state_house-6,general,james-van-huss,James van Huss,James van Huss,R,,R,16385,,1,klarner_slers
-2012-TN-state_house-6,general,michael-clark-tn,Michael Clark,Michael Clark,D,,D,6268,,,klarner_slers
-2012-TN-state_house-60,general,darren-jernigan,Darren Jernigan,Darren Jernigan,D,,D,12293,,1,klarner_slers
-2012-TN-state_house-60,general,jim-gotto,Jim Gotto,Jim Gotto,R,,R,12202,1,,klarner_slers
-2012-TN-state_house-61,general,charles-sargent,Charles Sargent,Charles M. Sargent Jr.,R,,R,23716,1,1,klarner_slers
-2012-TN-state_house-62,general,pat-marsh,Pat Marsh,Pat Marsh,R,,R,15408,1,1,klarner_slers
-2012-TN-state_house-63,general,glen-casada,Glen Casada,Glen Casada,R,,R,23116,1,1,klarner_slers
-2012-TN-state_house-64,general,sheila-butt,Sheila Butt,Sheila Butt,R,,R,16762,1,1,klarner_slers
-2012-TN-state_house-64,general,brian-brewer,Brian Brewer,Brian K. Brewer,D,,D,8497,,,klarner_slers
-2012-TN-state_house-65,general,jeremy-durham,Jeremy Durham,Jeremy Durham,R,,R,18539,,1,klarner_slers
-2012-TN-state_house-66,general,joshua-evans,Joshua Evans,Joshua G. Evans,R,,R,18463,1,1,klarner_slers
-2012-TN-state_house-67,general,joe-pitts,Joe Pitts,Joe Pitts,D,,D,12699,1,1,klarner_slers
+2012-TN-state_house-39,general,david-alexander-tn,David Alexander,David Alexander,R,,R,15097,1,1,klarner_slers
+2012-TN-state_house-39,general,doug-clark,Doug Clark,Doug Clark,D,,D,7880,,,klarner_slers
+2012-TN-state_house-4,general,kent-williams-tn,Kent Williams,Kent Williams,O,,O,11473,1,1,klarner_slers
+2012-TN-state_house-4,general,thomas-gray,Thomas Gray,Thomas Gray,R,,R,9887,,,klarner_slers
+2012-TN-state_house-40,general,terri-lynn-weaver,Terri Lynn Weaver,Terri Lynn Weaver,R,,R,16408,1,1,klarner_slers
+2012-TN-state_house-40,general,sarah-marie-smith,Sarah Marie Smith,Sarah Marie Smith,D,,D,9139,,,klarner_slers
+2012-TN-state_house-41,general,john-mark-windle,John Mark Windle,John Mark Windle,D,,D,12785,1,1,klarner_slers
+2012-TN-state_house-41,general,bobby-stewart,Bobby Stewart,Bobby Stewart,R,,R,7946,,,klarner_slers
+2012-TN-state_house-42,general,ryan-williams,Ryan Williams,Ryan Williams,R,,R,15049,1,1,klarner_slers
+2012-TN-state_house-42,general,thomas-willoughby,Thomas Willoughby,Thomas D. Willoughby,D,,D,5971,,,klarner_slers
+2012-TN-state_house-43,general,charles-curtiss,Charles Curtiss,Charles Curtiss,D,,D,10622,1,1,klarner_slers
+2012-TN-state_house-43,general,robert-dunham,Robert Dunham,Robert F. Dunham,R,,R,9941,,,klarner_slers
+2012-TN-state_house-44,general,william-lamberth,William Lamberth,William G. Lamberth,R,,R,14702,,1,klarner_slers
+2012-TN-state_house-44,general,steven-glaser,Steven Glaser,Steven Glaser,D,,D,7214,,,klarner_slers
+2012-TN-state_house-45,general,courtney-rogers,Courtney Rogers,Courtney Rogers,R,,R,19972,,1,klarner_slers
+2012-TN-state_house-45,general,jeanette-jackson,Jeanette Jackson,Jeanette Jackson,D,,D,7228,,,klarner_slers
+2012-TN-state_house-46,general,mark-pody,Mark Pody,Mark A. Pody,R,,R,16840,1,1,klarner_slers
+2012-TN-state_house-47,general,judd-matheny,Judd Matheny,Judd Matheny,R,,R,14903,1,1,klarner_slers
+2012-TN-state_house-47,general,scott-price-tn,Scott Price,Scott Price,D,,D,7781,,,klarner_slers
+2012-TN-state_house-48,general,joe-carr,Joe Carr,Joe Carr,R,,R,16854,1,1,klarner_slers
+2012-TN-state_house-49,general,mike-sparks,Mike Sparks,Mike Sparks,R,,R,12532,1,1,klarner_slers
+2012-TN-state_house-49,general,mike-williams,Mike Williams,Mike Williams,D,,D,8757,,,klarner_slers
+2012-TN-state_house-5,general,david-hawk,David Hawk,David B. Hawk,R,,R,11566,1,1,klarner_slers
+2012-TN-state_house-5,general,eddie-yokley,Eddie Yokley,Eddie Yokley,D,,D,8292,,,klarner_slers
+2012-TN-state_house-50,general,bo-mitchell,Bo Mitchell,Bo Mitchell,D,,D,13208,,1,klarner_slers
+2012-TN-state_house-50,general,charles-williamson,Charles Williamson,Charles Williamson,R,,R,13052,,,klarner_slers
+2012-TN-state_house-51,general,michael-turner-tn,Michael Turner,Michael L. Turner,D,,D,17067,1,1,klarner_slers
+2012-TN-state_house-52,general,mike-stewart,Mike Stewart,Michael Stewart,D,,D,12601,1,1,klarner_slers
+2012-TN-state_house-52,general,daniel-lewis,Daniel Lewis,Daniel Lewis,O,,O,4060,,,klarner_slers
+2012-TN-state_house-53,general,jason-powell,Jason Powell,Jason Powell,D,,D,10708,,1,klarner_slers
+2012-TN-state_house-53,general,ben-claybaker,Ben Claybaker,Ben Claybaker,R,,R,8992,,,klarner_slers
+2012-TN-state_house-54,general,brenda-gilmore,Brenda Gilmore,Brenda Gilmore,D,,D,20643,1,1,klarner_slers
+2012-TN-state_house-55,general,gary-odom,Gary Odom,Gary Odom,D,,D,14645,1,1,klarner_slers
+2012-TN-state_house-55,general,susan-shann,Susan Shann,Susan Shann,O,,O,4297,,,klarner_slers
+2012-TN-state_house-56,general,beth-harwell,Beth Harwell,Beth Harwellhaltman,R,,R,24912,1,1,klarner_slers
+2012-TN-state_house-57,general,susan-lynn,Susan Lynn,Susan Lynn,R,,R,24116,,1,klarner_slers
+2012-TN-state_house-58,general,harold-love,Harold Love,Harold M. Love,D,,D,16195,,1,klarner_slers
+2012-TN-state_house-59,general,sherry-jones,Sherry Jones,Sherry Jones,D,,D,11358,1,1,klarner_slers
+2012-TN-state_house-59,general,robert-duvall-tn,Robert Duvall,Robert Duvall,R,,R,4839,,,klarner_slers
+2012-TN-state_house-6,general,james-van-huss,James van Huss,James van Huss,R,,R,16391,,1,klarner_slers
+2012-TN-state_house-6,general,michael-clark-tn,Michael Clark,Michael Clark,D,,D,6271,,,klarner_slers
+2012-TN-state_house-60,general,darren-jernigan,Darren Jernigan,Darren Jernigan,D,,D,12310,,1,klarner_slers
+2012-TN-state_house-60,general,jim-gotto,Jim Gotto,Jim Gotto,R,,R,12215,1,,klarner_slers
+2012-TN-state_house-61,general,charles-sargent,Charles Sargent,Charles M. Sargent Jr.,R,,R,23727,1,1,klarner_slers
+2012-TN-state_house-62,general,pat-marsh,Pat Marsh,Pat Marsh,R,,R,15423,1,1,klarner_slers
+2012-TN-state_house-63,general,glen-casada,Glen Casada,Glen Casada,R,,R,23131,1,1,klarner_slers
+2012-TN-state_house-64,general,sheila-butt,Sheila Butt,Sheila Butt,R,,R,16769,1,1,klarner_slers
+2012-TN-state_house-64,general,brian-brewer,Brian Brewer,Brian K. Brewer,D,,D,8501,,,klarner_slers
+2012-TN-state_house-65,general,jeremy-durham,Jeremy Durham,Jeremy Durham,R,,R,18544,,1,klarner_slers
+2012-TN-state_house-66,general,joshua-evans,Joshua Evans,Joshua G. Evans,R,,R,18466,1,1,klarner_slers
+2012-TN-state_house-67,general,joe-pitts,Joe Pitts,Joe Pitts,D,,D,12700,1,1,klarner_slers
 2012-TN-state_house-68,general,curtis-johnson-tn,Curtis Johnson,Curtis Johnson,R,,R,18376,1,1,klarner_slers
-2012-TN-state_house-69,general,david-shepard-tn,David Shepard,David A. Shepard,D,,D,11661,1,1,klarner_slers
-2012-TN-state_house-69,general,wayne-white,Wayne White,Wayne White,R,,R,8865,,,klarner_slers
-2012-TN-state_house-7,general,matthew-hill,Matthew Hill,Matthew Hill,R,,R,12952,1,1,klarner_slers
-2012-TN-state_house-7,general,nancy-fischman,Nancy Fischman,Nancy Fischman,D,,D,6769,,,klarner_slers
+2012-TN-state_house-69,general,david-shepard-tn,David Shepard,David A. Shepard,D,,D,11669,1,1,klarner_slers
+2012-TN-state_house-69,general,wayne-white,Wayne White,Wayne White,R,,R,8867,,,klarner_slers
+2012-TN-state_house-69,general,kenneth-buser,Kenneth Buser,Kenneth W. Buser,O,,O,606,,,klarner_slers
+2012-TN-state_house-7,general,matthew-hill,Matthew Hill,Matthew Hill,R,,R,12960,1,1,klarner_slers
+2012-TN-state_house-7,general,nancy-fischman,Nancy Fischman,Nancy Fischman,D,,D,6773,,,klarner_slers
 2012-TN-state_house-70,general,barry-doss,Barry Doss,Barry Doss,R,,R,11496,,1,klarner_slers
-2012-TN-state_house-70,general,calvin-moore,Calvin Moore,Calvin Moore,D,,D,10120,,,klarner_slers
-2012-TN-state_house-71,general,vance-dennis,Vance Dennis,Vance Dennis,R,,R,15619,1,1,klarner_slers
-2012-TN-state_house-71,general,john-crandall,John Crandall,John Crandall,O,,O,4732,,,klarner_slers
-2012-TN-state_house-72,general,steve-mcdaniel,Steve McDaniel,Steve K. McDaniel,R,,R,18150,1,1,klarner_slers
-2012-TN-state_house-73,general,jimmy-eldridge,Jimmy Eldridge,Jimmy Eldridge,R,,R,19045,1,1,klarner_slers
-2012-TN-state_house-73,general,corey-currie,Corey Currie,Corey Currie,D,,D,7946,,,klarner_slers
-2012-TN-state_house-74,general,john-tidwell,John Tidwell,John C. Tidwell,D,,D,9263,1,1,klarner_slers
-2012-TN-state_house-74,general,lauri-day,Lauri Day,Lauri Day,R,,R,8330,,,klarner_slers
-2012-TN-state_house-75,general,tim-wirgau,Tim Wirgau,Tim Wirgau,R,,R,13060,1,1,klarner_slers
-2012-TN-state_house-75,general,steve-wright-tn,Steve Wright,Steve R. Wright,D,,D,9155,,,klarner_slers
-2012-TN-state_house-76,general,andy-holt,Andy Holt,Andy Holt,R,,R,11119,1,1,klarner_slers
-2012-TN-state_house-76,general,mark-maddox,Mark Maddox,Mark L. Maddox,D,,D,9351,,,klarner_slers
+2012-TN-state_house-70,general,calvin-moore,Calvin Moore,Calvin Moore,D,,D,10123,,,klarner_slers
+2012-TN-state_house-70,general,john-johnson-tn,John Johnson,John C. Johnson,O,,O,863,,,klarner_slers
+2012-TN-state_house-71,general,vance-dennis,Vance Dennis,Vance Dennis,R,,R,15620,1,1,klarner_slers
+2012-TN-state_house-71,general,john-crandall,John Crandall,John Crandall,O,,O,4734,,,klarner_slers
+2012-TN-state_house-72,general,steve-mcdaniel,Steve McDaniel,Steve K. McDaniel,R,,R,18168,1,1,klarner_slers
+2012-TN-state_house-73,general,jimmy-eldridge,Jimmy Eldridge,Jimmy Eldridge,R,,R,19048,1,1,klarner_slers
+2012-TN-state_house-73,general,corey-currie,Corey Currie,Corey Currie,D,,D,7949,,,klarner_slers
+2012-TN-state_house-74,general,john-tidwell,John Tidwell,John C. Tidwell,D,,D,9356,1,1,klarner_slers
+2012-TN-state_house-74,general,lauri-day,Lauri Day,Lauri Day,R,,R,8417,,,klarner_slers
+2012-TN-state_house-75,general,tim-wirgau,Tim Wirgau,Tim Wirgau,R,,R,13065,1,1,klarner_slers
+2012-TN-state_house-75,general,steve-wright-tn,Steve Wright,Steve R. Wright,D,,D,9161,,,klarner_slers
+2012-TN-state_house-75,general,james-hart,James Hart,James Hart,O,,O,968,,,klarner_slers
+2012-TN-state_house-76,general,andy-holt,Andy Holt,Andy Holt,R,,R,11121,1,1,klarner_slers
+2012-TN-state_house-76,general,mark-maddox,Mark Maddox,Mark L. Maddox,D,,D,9356,,,klarner_slers
 2012-TN-state_house-77,general,bill-sanderson,Bill Sanderson,Bill Sanderson,R,,R,14379,1,1,klarner_slers
 2012-TN-state_house-77,general,mark-oakes,Mark Oakes,Mark Oakes,D,,D,7335,,,klarner_slers
-2012-TN-state_house-78,general,mary-littleton,Mary Littleton,Mary Littleton,R,,R,14070,,1,klarner_slers
-2012-TN-state_house-78,general,linda-hayes,Linda Hayes,Linda Hayes,D,,D,8451,,,klarner_slers
-2012-TN-state_house-78,general,rick-wilson,Rick Wilson,Rick Wilson,O,,O,1719,,,klarner_slers
-2012-TN-state_house-79,general,curtis-halford,Curtis Halford,Curtis Halford,R,,R,17591,1,1,klarner_slers
-2012-TN-state_house-8,general,art-swann,Art Swann,Art Swann,R,,R,19902,1,1,klarner_slers
-2012-TN-state_house-80,general,johnny-shaw,Johnny Shaw,Johnny Shaw,D,,D,17691,1,1,klarner_slers
-2012-TN-state_house-81,general,debra-moody,Debra Moody,Debra Moody,R,,R,12679,,1,klarner_slers
-2012-TN-state_house-81,general,conneye-thompson-albright,Conneye Thompson Albright,Conneye Thompson Albright,D,,D,5667,,,klarner_slers
+2012-TN-state_house-78,general,mary-littleton,Mary Littleton,Mary Littleton,R,,R,14077,,1,klarner_slers
+2012-TN-state_house-78,general,linda-hayes,Linda Hayes,Linda Hayes,D,,D,8457,,,klarner_slers
+2012-TN-state_house-78,general,rick-wilson,Rick Wilson,Rick Wilson,O,,O,1721,,,klarner_slers
+2012-TN-state_house-79,general,curtis-halford,Curtis Halford,Curtis Halford,R,,R,17593,1,1,klarner_slers
+2012-TN-state_house-8,general,art-swann,Art Swann,Art Swann,R,,R,19914,1,1,klarner_slers
+2012-TN-state_house-80,general,johnny-shaw,Johnny Shaw,Johnny Shaw,D,,D,17697,1,1,klarner_slers
+2012-TN-state_house-81,general,debra-moody,Debra Moody,Debra Moody,R,,R,12690,,1,klarner_slers
+2012-TN-state_house-81,general,conneye-thompson-albright,Conneye Thompson Albright,Conneye Thompson Albright,D,,D,5670,,,klarner_slers
 2012-TN-state_house-81,general,tommy-hill-tn,Tommy Hill,Tommy Hill,O,,O,4375,,,klarner_slers
-2012-TN-state_house-82,general,craig-fitzhugh,Craig Fitzhugh,Craig Fitzhugh,D,,D,12270,1,1,klarner_slers
-2012-TN-state_house-82,general,johnny-edwards,Johnny Edwards,Johnny Edwards,R,,R,8171,,,klarner_slers
-2012-TN-state_house-83,general,mark-white-tn,Mark White,Mark White,R,,R,21344,1,1,klarner_slers
-2012-TN-state_house-84,general,joe-towns,Joe Towns,Joe Towns Jr.,D,,D,19371,1,1,klarner_slers
-2012-TN-state_house-85,general,johnnie-turner-tn,Johnnie Turner,Johnnie R. Turner,D,,D,22665,1,1,klarner_slers
-2012-TN-state_house-86,general,barbara-cooper,Barbara Cooper,Barbara Cooper,D,,D,16604,1,1,klarner_slers
-2012-TN-state_house-86,general,george-edwards-tn,George Edwards,George T. Edwards,R,,R,5239,,,klarner_slers
-2012-TN-state_house-87,general,karen-camper,Karen Camper,Karen Camper,D,,D,18258,1,1,klarner_slers
-2012-TN-state_house-88,general,larry-miller-tn,Larry Miller,Larry J. Miller,D,,D,15804,1,1,klarner_slers
-2012-TN-state_house-88,general,harry-barber,Harry Barber,Harry Barber,R,,R,5173,,,klarner_slers
-2012-TN-state_house-89,general,roger-kane,Roger Kane,Roger Kane,R,,R,20448,,1,klarner_slers
-2012-TN-state_house-9,general,mike-harrison,Mike Harrison,Mike Harrison,R,,R,15279,1,1,klarner_slers
-2012-TN-state_house-90,general,john-deberry,John Deberry,John J. Deberry Jr.,D,,D,18089,1,1,klarner_slers
-2012-TN-state_house-91,general,lois-deberry,Lois Deberry,Lois M. Deberry,D,,D,18755,1,1,klarner_slers
-2012-TN-state_house-92,general,billy-spivey,Billy Spivey,Billy Spivey,R,,R,13079,,1,klarner_slers
-2012-TN-state_house-92,general,vicki-cain,Vicki Cain,Vicki C. Cain,D,,D,8503,,,klarner_slers
-2012-TN-state_house-93,general,g-a-hardaway,G.A. Hardaway,Goffrey A. Hardaway,D,,D,16118,1,1,klarner_slers
-2012-TN-state_house-94,general,barrett-rich,Barrett Rich,Barrett Rich,R,,R,19102,1,1,klarner_slers
-2012-TN-state_house-95,general,curry-todd,Curry Todd,Curry Todd,R,,R,27145,1,1,klarner_slers
-2012-TN-state_house-96,general,steve-mcmanus,Steve McManus,Steve McManus,R,,R,19214,1,1,klarner_slers
-2012-TN-state_house-97,general,jim-coley,Jim Coley,Jim Coley,R,,R,18595,1,1,klarner_slers
-2012-TN-state_house-98,general,antonio-parkinson,Antonio Parkinson,Antonio Parkinson,D,,D,15257,,1,klarner_slers
-2012-TN-state_house-99,general,ron-lollar,Ron Lollar,Ron Lollar,R,,R,22945,1,1,klarner_slers
+2012-TN-state_house-82,general,craig-fitzhugh,Craig Fitzhugh,Craig Fitzhugh,D,,D,12273,1,1,klarner_slers
+2012-TN-state_house-82,general,johnny-edwards,Johnny Edwards,Johnny Edwards,R,,R,8172,,,klarner_slers
+2012-TN-state_house-83,general,mark-white-tn,Mark White,Mark White,R,,R,21358,1,1,klarner_slers
+2012-TN-state_house-84,general,joe-towns,Joe Towns,Joe Towns Jr.,D,,D,19389,1,1,klarner_slers
+2012-TN-state_house-85,general,johnnie-turner-tn,Johnnie Turner,Johnnie R. Turner,D,,D,22690,1,1,klarner_slers
+2012-TN-state_house-86,general,barbara-cooper,Barbara Cooper,Barbara Cooper,D,,D,16619,1,1,klarner_slers
+2012-TN-state_house-86,general,george-edwards-tn,George Edwards,George T. Edwards,R,,R,5244,,,klarner_slers
+2012-TN-state_house-87,general,karen-camper,Karen Camper,Karen Camper,D,,D,18282,1,1,klarner_slers
+2012-TN-state_house-88,general,larry-miller-tn,Larry Miller,Larry J. Miller,D,,D,15816,1,1,klarner_slers
+2012-TN-state_house-88,general,harry-barber,Harry Barber,Harry Barber,R,,R,5178,,,klarner_slers
+2012-TN-state_house-89,general,roger-kane,Roger Kane,Roger Kane,R,,R,20464,,1,klarner_slers
+2012-TN-state_house-9,general,mike-harrison,Mike Harrison,Mike Harrison,R,,R,15286,1,1,klarner_slers
+2012-TN-state_house-90,general,john-deberry,John Deberry,John J. Deberry Jr.,D,,D,18100,1,1,klarner_slers
+2012-TN-state_house-91,general,lois-deberry,Lois Deberry,Lois M. Deberry,D,,D,18768,1,1,klarner_slers
+2012-TN-state_house-92,general,billy-spivey,Billy Spivey,Billy Spivey,R,,R,13089,,1,klarner_slers
+2012-TN-state_house-92,general,vicki-cain,Vicki Cain,Vicki C. Cain,D,,D,8510,,,klarner_slers
+2012-TN-state_house-93,general,g-a-hardaway,G.A. Hardaway,Goffrey A. Hardaway,D,,D,16126,1,1,klarner_slers
+2012-TN-state_house-94,general,barrett-rich,Barrett Rich,Barrett Rich,R,,R,19115,1,1,klarner_slers
+2012-TN-state_house-95,general,curry-todd,Curry Todd,Curry Todd,R,,R,27166,1,1,klarner_slers
+2012-TN-state_house-96,general,steve-mcmanus,Steve McManus,Steve McManus,R,,R,19253,1,1,klarner_slers
+2012-TN-state_house-97,general,jim-coley,Jim Coley,Jim Coley,R,,R,18609,1,1,klarner_slers
+2012-TN-state_house-98,general,antonio-parkinson,Antonio Parkinson,Antonio Parkinson,D,,D,15271,,1,klarner_slers
+2012-TN-state_house-99,general,ron-lollar,Ron Lollar,Ron Lollar,R,,R,22968,1,1,klarner_slers
 2012-TN-state_senate-10,general,todd-gardenhire,Todd Gardenhire,Todd Gardenhire,R,,R,36540,,1,klarner_slers
 2012-TN-state_senate-10,general,andrae-mcgary,Andrae McGary,Andrae McGary,D,,D,30740,,,klarner_slers
 2012-TN-state_senate-12,general,ken-yager,Ken Yager,Ken Yager,R,,R,51050,1,1,klarner_slers
@@ -10284,7 +10296,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2012-TX-state_house-79,general,joe-pickett,Joe Pickett,Joe C. Pickett,D,,D,27832,1,1,klarner_slers
 2012-TX-state_house-8,general,byron-cook,Byron Cook,Byron Cook,R,,R,35996,1,1,klarner_slers
 2012-TX-state_house-8,general,charles-morgan,Charles Morgan,Charles E. Morgan,D,,D,13339,,,klarner_slers
-2012-TX-state_house-80,general,tracy-o-king,Tracy O. King,Tracy O. King,D,,D,26759,1,1,klarner_slers
+2012-TX-state_house-80,general,tracy-o-king,Tracy O. King,Tracy O. King,D,,D,29963,1,1,klarner_slers
 2012-TX-state_house-81,general,tryon-lewis,Tryon Lewis,Tryon D. Lewis,R,,R,34154,1,1,klarner_slers
 2012-TX-state_house-82,general,tom-craddick,Tom Craddick,Tom Craddick,R,,R,42572,1,1,klarner_slers
 2012-TX-state_house-83,general,charles-perry,Charles Perry,Charles Perry,R,,R,49332,1,1,klarner_slers
@@ -10627,7 +10639,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2012-VT-governor,general,peter-shumlin,Peter Shumlin,Peter Shumlin,D,,D,170749,1,1,wikipedia
 2012-VT-governor,general,randy-brock,Randy Brock,Randy Brock,R,,R,110940,,,wikipedia
 2012-VT-governor,general,,Other candidates,,O,,O,13723,,,wikipedia
-2012-VT-house-1,general,peter-welch,Peter Welch,Peter Welch,D,,D,208600,1,1,medsl
+2012-VT-house-1,general,peter-welch,Peter Welch,Peter Welch,D,,D,209312,1,1,medsl
 2012-VT-house-1,general,mark-donka,Mark Donka,Mark Donka,R,,R,67543,,,medsl
 2012-VT-house-1,general,,Other candidates,,O,,O,13788,,,medsl
 2012-VT-lieutenant_governor,general,cassandra-gekas,Cassandra Gekas,Cassandra Gekas,D,P/D,D,114885,,,openelections

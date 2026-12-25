@@ -152,7 +152,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2018-AL-state_house-10,general,mike-ball,Mike Ball,Mike Ball,R,,R,11186,1,1,klarner_slers
 2018-AL-state_house-10,general,j-b-king,J. B. King,J. B. King,D,,D,8476,,,klarner_slers
 2018-AL-state_house-10,general,elijah-boyd,Elijah Boyd,Elijah J. Boyd,O,,O,1116,,,klarner_slers
-2018-AL-state_house-100,general,victor-gaston,Victor Gaston,Victor Gaston,R,,R,11963,1,1,klarner_slers
+2018-AL-state_house-100,general,victor-gaston,Victor Gaston,Victor Gaston,R,,R,12086,1,1,klarner_slers
 2018-AL-state_house-101,general,chris-pringle,Chris Pringle,Chris Pringle,R,,R,10160,1,1,klarner_slers
 2018-AL-state_house-102,general,shane-stringer,Shane Stringer,Shane Stringer,R,,R,10987,,1,klarner_slers
 2018-AL-state_house-103,general,barbara-drummond,Barbara Drummond,Barbara Drummond,D,,D,8725,1,1,klarner_slers
@@ -606,7 +606,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2018-AZ-house-6,general,david-schweikert,David Schweikert,David Schweikert,R,,R,173140,1,1,site_files_2026-12
 2018-AZ-house-7,general,ruben-gallego,Ruben Gallego,Ruben Gallego,D,,D,113044,1,1,site_files_2026-12
 2018-AZ-house-7,general,007-bond,007 Bond,007 Bond IV,R,,R,301,,,site_files_2026-12
-2018-AZ-house-7,general,,Other candidates,,O,,O,18706,,,site_files_2026-12
+2018-AZ-house-7,general,gary-swing-az,Gary Swing,Gary Swing,G,Green,O,18706,,,state_election_office
 2018-AZ-house-8,general,hiral-tipirneni,Hiral Tipirneni,Hiral Tipirneni,D,,D,135569,,,site_files_2026-12
 2018-AZ-house-8,general,debbie-lesko,Debbie Lesko,Debbie Lesko,R,,R,168835,1,1,site_files_2026-12
 2018-AZ-house-8,general,,Other candidates,,O,,O,13,,,site_files_2026-12
@@ -1346,7 +1346,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2018-CT-senate,general,chris-murphy,Chris Murphy,Chris Murphy,D,,D,825579,1,1,site_files_2026-12
 2018-CT-senate,general,matthew-corey,Matthew Corey,Matthew Corey,R,,R,545717,,,site_files_2026-12
 2018-CT-senate,general,,Other candidates,,O,,O,15544,,,site_files_2026-12
-2018-CT-state_house-1,general,matt-ritter,Matt Ritter,Matthew Ritter,D,,D,441,1,1,klarner_slers
+2018-CT-state_house-1,general,matt-ritter,Matt Ritter,Matthew Ritter,D,,D,4419,1,1,klarner_slers
 2018-CT-state_house-10,general,henry-genga,Henry Genga,Henry J. Genga,D,,D,5236,1,1,klarner_slers
 2018-CT-state_house-100,general,quentin-phipps,Quentin Phipps,Quentin W. Phipps,D,,D,5476,,1,klarner_slers
 2018-CT-state_house-100,general,tony-gennaro,Tony Gennaro,Anthony Gennaro,R,,R,3534,,,klarner_slers
@@ -1498,8 +1498,9 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2018-CT-state_house-33,general,linda-szynkowicz,Linda Szynkowicz,Linda Szynkowicz,R,,R,3270,,,klarner_slers
 2018-CT-state_house-34,general,irene-haines,Irene Haines,Irene Haines,R,,R,5936,,1,klarner_slers
 2018-CT-state_house-34,general,theresa-govert,Theresa Govert,Theresa Govert,D,,D,5478,,,klarner_slers
-2018-CT-state_house-35,general,jesse-maclachlan,Jesse MacLachlan,Jesse MacLachlan,R,,R,5979,1,1,klarner_slers
+2018-CT-state_house-35,general,jesse-maclachlan,Jesse MacLachlan,Jesse MacLachlan,R,,R,6240,1,1,klarner_slers
 2018-CT-state_house-35,general,jason-adler,Jason Adler,Jason Adler,D,,D,5461,,,klarner_slers
+2018-CT-state_house-35,general,madeleine-leveille,Madeleine Leveille,Madeleine Leveille,O,,O,181,,,klarner_slers
 2018-CT-state_house-36,general,christine-palm,Christine Palm,Christine Palm,D,,D,6572,,1,klarner_slers
 2018-CT-state_house-36,general,robert-siegrist,Robert Siegrist,Robert Siegrist,R,,R,6360,1,,klarner_slers
 2018-CT-state_house-37,general,holly-cheeseman,Holly Cheeseman,Holly H. Cheeseman,R,,R,5766,1,1,klarner_slers
@@ -2256,10 +2257,10 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2018-GA-state_house-138,general,bardin-hooks,Bardin Hooks,Bardin Hooks,D,,D,7131,,,klarner_slers
 2018-GA-state_house-139,general,patty-bentley,Patty Bentley,Patty Bentley,D,,D,11713,1,1,klarner_slers
 2018-GA-state_house-14,general,,Republican candidates,,R,,R,3174,,,klarner_slers
-2018-GA-state_house-14-special,primary,mitchell-scoggins,Mitchell Scoggins,Mitchell Scoggins,O,,O,2048,,1,ballotpedia
-2018-GA-state_house-14-special,primary,ken-coomer,Ken Coomer,Ken Coomer,O,,O,893,,,ballotpedia
-2018-GA-state_house-14-special,primary,nickie-leighly,Nickie Leighly,Nickie Leighly,O,,O,155,,,ballotpedia
-2018-GA-state_house-14-special,primary,nathan-wilson,Nathan Wilson,Nathan Wilson,O,,O,77,,,ballotpedia
+2018-GA-state_house-14-special,primary,mitchell-scoggins,Mitchell Scoggins,Mitchell Scoggins,O,,O,2049,,1,site_files_2026-12
+2018-GA-state_house-14-special,primary,ken-coomer,Ken Coomer,Ken Coomer,O,,O,893,,,site_files_2026-12
+2018-GA-state_house-14-special,primary,nickie-leighly,Nickie Leighly,Nickie Leighly,O,,O,155,,,site_files_2026-12
+2018-GA-state_house-14-special,primary,nathan-wilson,Nathan Wilson,Nathan Wilson,O,,O,77,,,site_files_2026-12
 2018-GA-state_house-140,general,robert-dickey,Robert Dickey,Robert Dickey,R,,R,15676,1,1,klarner_slers
 2018-GA-state_house-141,general,dale-washburn,Dale Washburn,Dale Washburn,R,,R,21109,,1,klarner_slers
 2018-GA-state_house-142,general,miriam-paris,Miriam Paris,Miriam Paris,D,,D,15148,1,1,klarner_slers
@@ -2543,7 +2544,6 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2018-HI-house-2,general,brian-evans,Brian Evans,Brian Evans,R,,R,44850,,,site_files_2026-12
 2018-HI-senate,general,mazie-hirono,Mazie Hirono,Mazie Hirono,D,,D,276316,1,1,site_files_2026-12
 2018-HI-senate,general,ron-curtis,Ron Curtis,Ron Curtis,R,,R,112035,,,site_files_2026-12
-2018-HI-senate,general,,Other candidates,,O,,O,10306,,,site_files_2026-12
 2018-HI-state_house-1,general,mark-nakashima,Mark Nakashima,Mark M. Nakashima,D,,D,,1,1,klarner_slers
 2018-HI-state_house-10,general,angus-mckelvey,Angus McKelvey,Angus L. K. McKelvey,D,,D,3673,1,1,klarner_slers
 2018-HI-state_house-10,general,chayne-marten,Chayne Marten,Chayne M. Marten,R,,R,1318,,,klarner_slers
@@ -3669,7 +3669,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2018-KS-state_house-114,general,shanna-henry,Shanna Henry,Shanna Henry,D,,D,2269,,,klarner_slers
 2018-KS-state_house-115,general,boyd-orr,Boyd Orr,Boyd Orr,R,,R,5192,1,1,klarner_slers
 2018-KS-state_house-116,general,kyle-hoffman,Kyle Hoffman,Kyle D. Hoffman,R,,R,6465,1,1,klarner_slers
-2018-KS-state_house-117,general,leonard-mastroni,Leonard Mastroni,Leonard A. Mastroni,R,,R,7974,1,1,klarner_slers
+2018-KS-state_house-117,general,leonard-mastroni,Leonard Mastroni,Leonard A. Mastroni,R,,R,7173,1,1,klarner_slers
 2018-KS-state_house-118,general,don-hineman,Don Hineman,Don Hineman,R,,R,8170,1,1,klarner_slers
 2018-KS-state_house-119,general,bradley-ralph,Bradley Ralph,Bradley Ralph,R,,R,3762,1,1,klarner_slers
 2018-KS-state_house-12,general,doug-blex,Doug Blex,Doug Blex,R,,R,6353,1,1,klarner_slers
@@ -4090,22 +4090,32 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2018-KY-state_senate-8,general,bob-glenn,Bob Glenn,Bob Glenn,D,,D,18019,,,klarner_slers
 2018-LA-house-1,general,tammy-savoie,Tammy Savoie,Tammy Savoie,D,,D,44273,,,site_files_2026-12
 2018-LA-house-1,general,steve-scalise,Steve Scalise,Steve Scalise,R,,R,192555,1,1,site_files_2026-12
-2018-LA-house-1,general,,Other candidates,,O,,O,32497,,,site_files_2026-12
+2018-LA-house-1,general,lee-ann-dugas,Lee Ann Dugas,Lee Ann Dugas,D,,O,18560,,,la_sos
+2018-LA-house-1,general,jim-francis-la,Jim Francis,Jim Francis,D,,O,8688,,,la_sos
+2018-LA-house-1,general,howard-kearney,Howard Kearney,Howard Kearney,L,Libertarian,O,2806,,,la_sos
+2018-LA-house-1,general,frederick-jones,Frederick Jones,Frederick Jones,I,,O,2443,,,la_sos
 2018-LA-house-2,general,cedric-richmond,Cedric Richmond,Cedric Richmond,D,,D,190182,1,1,site_files_2026-12
 2018-LA-house-2,general,jesse-schmidt,Jesse Schmidt,Jesse Schmidt,I,,R,20465,,,site_files_2026-12
-2018-LA-house-2,general,,Other candidates,,O,,O,25335,,,site_files_2026-12
+2018-LA-house-2,general,belden-batiste,Belden Batiste,Belden Batiste,I,,O,17260,,,la_sos
+2018-LA-house-2,general,shawndra-rodriguez,Shawndra Rodriguez,Shawndra Rodriguez,I,No party,O,8075,,,la_sos
 2018-LA-house-3,general,mimi-methvin,Mimi Methvin,Mimi Methvin,D,,D,43729,,,site_files_2026-12
 2018-LA-house-3,general,clay-higgins,Clay Higgins,Clay Higgins,R,,R,136876,1,1,site_files_2026-12
-2018-LA-house-3,general,,Other candidates,,O,,O,65338,,,site_files_2026-12
+2018-LA-house-3,general,josh-guillory,Josh Guillory,Josh Guillory,R,,O,31387,,,la_sos
+2018-LA-house-3,general,rob-anderson,Rob Anderson,Rob Anderson,D,,O,13477,,,la_sos
+2018-LA-house-3,general,larry-rader,Larry Rader,Larry Rader,D,,O,9692,,,la_sos
+2018-LA-house-3,general,verone-thomas,Verone Thomas,Verone Thomas,D,,O,7815,,,la_sos
+2018-LA-house-3,general,aaron-andrus,Aaron Andrus,Aaron J. Andrus,L,Libertarian,O,2967,,,la_sos
 2018-LA-house-4,general,ryan-trundle,Ryan Trundle,Ryan Trundle,D,,D,72934,,,site_files_2026-12
 2018-LA-house-4,general,mike-johnson,Mike Johnson,Mike Johnson,R,,R,139326,1,1,site_files_2026-12
-2018-LA-house-4,general,,Other candidates,,O,,O,4612,,,site_files_2026-12
+2018-LA-house-4,general,mark-david-halverson,Mark David Halverson,Mark David Halverson,I,No party,O,4612,,,la_sos
 2018-LA-house-5,general,jessee-carlton-fleenor,Jessee Carlton Fleenor,Jessee Carlton Fleenor,D,,D,67118,,,site_files_2026-12
 2018-LA-house-5,general,ralph-abraham,Ralph Abraham,Ralph Lee Abraham,R,,R,149018,1,1,site_files_2026-12
-2018-LA-house-5,general,,Other candidates,,O,,O,7810,,,site_files_2026-12
+2018-LA-house-5,general,billy-burkette,Billy Burkette,Billy Burkette,I,,O,4799,,,la_sos
+2018-LA-house-5,general,kyle-randol,Kyle Randol,Kyle Randol,L,Libertarian,O,3011,,,la_sos
 2018-LA-house-6,general,justin-dewitt,Justin Dewitt,Justin Dewitt,D,,D,55089,,,site_files_2026-12
 2018-LA-house-6,general,garret-graves,Garret Graves,Garret Graves,R,,R,186553,1,1,site_files_2026-12
-2018-LA-house-6,general,,Other candidates,,O,,O,26883,,,site_files_2026-12
+2018-LA-house-6,general,andie-saizan,Andie Saizan,Andie Saizan,D,,O,21627,,,la_sos
+2018-LA-house-6,general,devin-lance-graham,Devin Lance Graham,Devin Lance Graham,I,,O,5256,,,la_sos
 2018-LA-secretary_of_state-special,runoff,gwen-collins-greenup,Gwen Collins-Greenup,Gwen Collins-Greenup,D,,D,210085,,,la_sos
 2018-LA-secretary_of_state-special,runoff,kyle-ardoin,Kyle Ardoin,Kyle Ardoin,R,,R,306568,,1,la_sos
 2018-LA-state_house-33-special,primary,stuart-moss,Stuart Moss,Stuart Moss,R,,R,6795,,1,ballotpedia
@@ -4130,29 +4140,36 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2018-MA-auditor,general,,Other candidates,,O,,O,178183,,,medsl
 2018-MA-governor,general,jay-gonzalez,Jay Gonzalez,Jay Gonzalez,D,,D,885770,,,site_files_2026-12
 2018-MA-governor,general,charlie-baker,Charlie Baker,Charlie Baker,R,,R,1781341,1,1,site_files_2026-12
-2018-MA-governor,general,,Other candidates,,O,,O,7547,,,site_files_2026-12
+2018-MA-governor,general,,Other candidates,,O,,O,7504,,,site_files_2026-12
 2018-MA-house-1,general,richard-neal,Richard Neal,Richard Neal,D,,D,211790,1,1,site_files_2026-12
+2018-MA-house-1,general,,Other candidates,,O,,O,5110,,,site_files_2026-12
 2018-MA-house-2,general,james-mcgovern,James McGovern,James McGovern,D,,D,191332,1,1,site_files_2026-12
 2018-MA-house-2,general,tracy-lyn-lovvorn,Tracy Lyn Lovvorn,Tracy Lyn Lovvorn,R,,R,93391,,,site_files_2026-12
+2018-MA-house-2,general,,Other candidates,,O,,O,170,,,site_files_2026-12
 2018-MA-house-3,general,lori-trahan,Lori Trahan,Lori Loureiro Trahan,D,,D,173175,,1,site_files_2026-12
 2018-MA-house-3,general,rick-green,Rick Green,Rick Green,R,,R,93445,,,site_files_2026-12
-2018-MA-house-3,general,,Other candidates,,O,,O,12572,,,site_files_2026-12
+2018-MA-house-3,general,,Other candidates,,O,,O,12707,,,site_files_2026-12
 2018-MA-house-4,general,joseph-kennedy,Joseph Kennedy,Joseph Kennedy,D,,D,245289,1,1,site_files_2026-12
+2018-MA-house-4,general,,Other candidates,,O,,O,5727,,,site_files_2026-12
 2018-MA-house-5,general,katherine-clark,Katherine Clark,Katherine Clark,D,,D,236243,1,1,site_files_2026-12
 2018-MA-house-5,general,john-hugo,John Hugo,John Hugo,R,,R,74856,,,site_files_2026-12
+2018-MA-house-5,general,,Other candidates,,O,,O,225,,,site_files_2026-12
 2018-MA-house-6,general,seth-moulton,Seth Moulton,Seth Moulton,D,,D,217703,1,1,site_files_2026-12
 2018-MA-house-6,general,joseph-schneider,Joseph Schneider,Joseph Schneider,R,,R,104798,,,site_files_2026-12
-2018-MA-house-6,general,,Other candidates,,O,,O,11309,,,site_files_2026-12
-2018-MA-house-7,general,ayanna-pressley,Ayanna Pressley,Ayanna Pressley,D,,D,216557,,1,site_files_2026-12
+2018-MA-house-6,general,,Other candidates,,O,,O,11474,,,site_files_2026-12
+2018-MA-house-7,general,ayanna-pressley,Ayanna Pressley,Ayanna Pressley,D,,D,216559,,1,site_files_2026-12
+2018-MA-house-7,general,,Other candidates,,O,,O,3852,,,site_files_2026-12
 2018-MA-house-8,general,stephen-lynch,Stephen Lynch,Stephen Lynch,D,,D,259159,1,1,site_files_2026-12
+2018-MA-house-8,general,,Other candidates,,O,,O,4148,,,site_files_2026-12
 2018-MA-house-9,general,william-keating,William Keating,William Keating,D,,D,192347,1,1,site_files_2026-12
 2018-MA-house-9,general,peter-tedeschi,Peter Tedeschi,Peter Tedeschi,R,,R,131463,,,site_files_2026-12
+2018-MA-house-9,general,,Other candidates,,O,,O,118,,,site_files_2026-12
 2018-MA-secretary_of_state,general,william-galvin,William Galvin,William F. Galvin,D,,D,1877065,,1,medsl
 2018-MA-secretary_of_state,general,anthony-amore,Anthony Amore,Anthony Amore,R,,R,671300,,,medsl
 2018-MA-secretary_of_state,general,,Other candidates,,O,,O,102159,,,medsl
 2018-MA-senate,general,elizabeth-warren,Elizabeth Warren,Elizabeth Warren,D,,D,1633371,1,1,site_files_2026-12
 2018-MA-senate,general,geoff-diehl,Geoff Diehl,Geoff Diehl,R,,R,979210,,,site_files_2026-12
-2018-MA-senate,general,,Other candidates,,O,,O,140084,,,site_files_2026-12
+2018-MA-senate,general,,Other candidates,,O,,O,94509,,,site_files_2026-12
 2018-MA-state_house-10th_Bristol,general,william-straus,William Straus,William M. Straus,D,,D,13191,1,1,klarner_slers
 2018-MA-state_house-10th_Essex,general,dan-cahill-ma,Dan Cahill,Daniel H. Cahill,D,,D,8703,1,1,klarner_slers
 2018-MA-state_house-10th_Hampden,general,carlos-gonzalez-ma,Carlos González,Carlos Gonzalez,D,,D,6417,1,1,klarner_slers
@@ -4812,7 +4829,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2018-ME-house-2,rcv_first,will-hoar,Will Hoar,Will Hoar,I,,O,6875,,,me_sos
 2018-ME-senate,general,angus-king,Angus King,Angus King,I,,D,344575,1,1,site_files_2026-12
 2018-ME-senate,general,eric-brakey,Eric Brakey,Eric Brakey,R,,R,223502,,,site_files_2026-12
-2018-ME-senate,general,,Other candidates,,O,,O,66268,,,site_files_2026-12
+2018-ME-senate,general,zak-ringelstein,Zak Ringelstein,Zak Ringelstein,D,,O,66268,,,state_election_office
+2018-ME-senate,general,,Other candidates,,O,,O,64,,,site_files_2026-12
 2018-ME-state_house-1,general,deane-rykerson,Deane Rykerson,Deane Rykerson,D,,D,2914,1,1,klarner_slers
 2018-ME-state_house-1,general,andrew-howard,Andrew Howard,Andrew Howard,O,,O,1241,,,klarner_slers
 2018-ME-state_house-10,general,henry-ingwersen,Henry Ingwersen,Henry L. Ingwersen,D,,D,2374,,1,klarner_slers
@@ -7904,12 +7922,12 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2018-NJ-senate,general,bob-menendez,Bob Menendez,Bob Menendez,D,,D,1711654,1,1,site_files_2026-12
 2018-NJ-senate,general,bob-hugin,Bob Hugin,Bob Hugin,R,,R,1357355,,,site_files_2026-12
 2018-NJ-senate,general,,Other candidates,,O,,O,100301,,,site_files_2026-12
-2018-NJ-state_house-15-special,general,verlina-reynolds-jackson,Verlina Reynolds-Jackson,Verlina Reynolds-Jackson,D,,D,49294,1,1,ballotpedia
-2018-NJ-state_house-15-special,general,anthony-verrelli,Anthony Verrelli,Anthony S. Verrelli,D,,O,48404,1,1,ballotpedia
-2018-NJ-state_house-15-special,general,tracy-sinatra,Tracy Sinatra,Tracy Sinatra,R,,R,18061,,,ballotpedia
-2018-NJ-state_house-15-special,general,justin-tibbetts,Justin Tibbetts,Justin Tibbetts,R,,O,17230,,,ballotpedia
-2018-NJ-state_house-15-special,general,alex-bethea,Alex Bethea,Alex Bethea,O,Integrity Transparency Accountability Party,O,2044,,,ballotpedia
-2018-NJ-state_house-15-special,general,robert-edward-forchion,Robert Edward Forchion,Robert Edward Forchion Jr.,O,Repeal Bail Reform Party,O,1107,,,ballotpedia
+2018-NJ-state_house-15-special,general,verlina-reynolds-jackson,Verlina Reynolds-Jackson,Verlina Reynolds-Jackson,D,,D,49294,1,1,nj_doe
+2018-NJ-state_house-15-special,general,tracy-sinatra,Tracy Sinatra,Tracy Sinatra,R,,R,18061,,,nj_doe
+2018-NJ-state_house-15-special,general,robert-edward-forchion,Robert Edward Forchion,Robert Edward Forchion Jr.,O,Repeal Bail Reform Party,O,1107,,,nj_doe
+2018-NJ-state_house-15-special-2,general,anthony-verrelli,Anthony Verrelli,Anthony S. Verrelli,D,,D,48404,1,1,nj_doe
+2018-NJ-state_house-15-special-2,general,justin-tibbetts,Justin Tibbetts,Justin Tibbetts,R,,R,17230,,,nj_doe
+2018-NJ-state_house-15-special-2,general,alex-bethea,Alex Bethea,Alex Bethea,O,Integrity Transparency Accountability Party,O,2044,,,nj_doe
 2018-NJ-state_house-22-special,general,linda-carter,Linda Carter,Linda Carter,D,,D,47685,1,1,ballotpedia
 2018-NJ-state_house-22-special,general,john-quattrocchi,John Quattrocchi,John Quattrocchi,R,,R,21072,,,ballotpedia
 2018-NJ-state_house-32-special,general,pedro-mejia,Pedro Mejia,Pedro Mejia,D,,D,37420,1,1,ballotpedia
@@ -7918,10 +7936,10 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2018-NJ-state_house-34-special,general,clenard-childress,Clenard Childress,Clenard Childress Jr.,O,Stop the Insanity Party,O,983,,,ballotpedia
 2018-NJ-state_house-36-special,general,clinton-calabrese,Clinton Calabrese,Clinton Calabrese,D,,D,36914,1,1,ballotpedia
 2018-NJ-state_house-36-special,general,marc-marsi,Marc Marsi,Marc Marsi,R,,R,20946,,,ballotpedia
-2018-NJ-state_house-38-special,general,lisa-swain,Lisa Swain,Lisa Swain,D,,D,47865,1,1,ballotpedia
-2018-NJ-state_house-38-special,general,chris-tully,Chris Tully,P. Christopher Tully,D,,O,46406,1,1,ballotpedia
-2018-NJ-state_house-38-special,general,gail-horton,Gail Horton,Gail Horton,R,,R,32310,,,ballotpedia
-2018-NJ-state_house-38-special,general,jayme-ouellette,Jayme Ouellette,Jayme Ouellette,R,,O,31833,,,ballotpedia
+2018-NJ-state_house-38-special,general,lisa-swain,Lisa Swain,Lisa Swain,D,,D,47865,1,1,nj_doe
+2018-NJ-state_house-38-special,general,gail-horton,Gail Horton,Gail Horton,R,,R,32310,,,nj_doe
+2018-NJ-state_house-38-special-2,general,chris-tully,Chris Tully,P. Christopher Tully,D,,D,46406,1,1,nj_doe
+2018-NJ-state_house-38-special-2,general,jayme-ouellette,Jayme Ouellette,Jayme Ouellette,R,,R,31833,,,nj_doe
 2018-NJ-state_house-5-special,general,bill-spearman,Bill Spearman,William W. Spearman,D,,D,45125,1,1,ballotpedia
 2018-NJ-state_house-5-special,general,nicholas-kush,Nicholas Kush,Nicholas Kush,R,,R,22986,,,ballotpedia
 2018-NJ-state_senate-38-special,general,joe-lagana,Joe Lagana,Joseph Lagana,D,,D,48451,1,1,ballotpedia
@@ -7949,7 +7967,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2018-NM-secretary_of_state,general,,Other candidates,,O,,O,34527,,,medsl
 2018-NM-senate,general,martin-heinrich,Martin Heinrich,Martin Heinrich,D,,D,376998,1,1,site_files_2026-12
 2018-NM-senate,general,mick-rich,Mick Rich,Mick Rich,R,,R,212813,,,site_files_2026-12
-2018-NM-senate,general,,Other candidates,,O,,O,107201,,,site_files_2026-12
+2018-NM-senate,general,gary-johnson-nm,Gary Johnson,Gary Johnson,L,Libertarian,O,107201,,,state_election_office
 2018-NM-state_house-1,general,rod-montoya,Rod Montoya,Rodney D. Montoya,R,,R,8512,1,1,klarner_slers
 2018-NM-state_house-10,general,andres-romero,Andrés Romero,G. Andres Romero,D,,D,4927,1,1,klarner_slers
 2018-NM-state_house-11,general,javier-martinez,Javier Martínez,Javier I. Martinez,D,,D,9875,1,1,klarner_slers
@@ -8704,8 +8722,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2018-OH-house-6,general,bill-johnson,Bill Johnson,Bill Johnson,R,,R,172774,1,1,site_files_2026-12
 2018-OH-house-7,general,ken-harbaugh,Ken Harbaugh,Ken Harbaugh,D,,D,107536,,,site_files_2026-12
 2018-OH-house-7,general,bob-gibbs,Bob Gibbs,Bob Gibbs,R,,R,153117,1,1,site_files_2026-12
-2018-OH-house-8,general,vanessa-enoch,Vanessa Enoch,Vanessa Enoch,D,,D,87281,,,site_files_2026-12
-2018-OH-house-8,general,warren-davidson,Warren Davidson,Warren Davidson,R,,R,173852,1,1,site_files_2026-12
+2018-OH-house-8,general,vanessa-enoch,Vanessa Enoch,Vanessa Enoch,D,,D,89451,,,site_files_2026-12
+2018-OH-house-8,general,warren-davidson,Warren Davidson,Warren Davidson,R,,R,177892,1,1,site_files_2026-12
 2018-OH-house-9,general,marcy-kaptur,Marcy Kaptur,Marcy Kaptur,D,,D,157219,1,1,site_files_2026-12
 2018-OH-house-9,general,steven-kraus,Steven Kraus,Steven Kraus,R,,R,74670,,,site_files_2026-12
 2018-OH-house-9,general,,Other candidates,,O,,O,48,,,site_files_2026-12
@@ -8717,6 +8735,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2018-OH-senate,general,,Other candidates,,O,,O,1012,,,site_files_2026-12
 2018-OH-state_house-1,general,scott-wiggam,Scott Wiggam,Scott Wiggam,R,,R,26296,1,1,klarner_slers
 2018-OH-state_house-1,general,kevin-barnet,Kevin Barnet,Kevin Barnet,D,,D,11720,,,klarner_slers
+2018-OH-state_house-1,general,elizabeth-thomas,Elizabeth Thomas,Elizabeth Thomas,O,,O,1663,,,klarner_slers
 2018-OH-state_house-10,general,terrence-upchurch,Terrence Upchurch,Terrence Upchurch,D,,D,25020,,1,klarner_slers
 2018-OH-state_house-11,general,stephanie-howse,Stephanie Howse,Stephanie Howse,D,,D,25333,1,1,klarner_slers
 2018-OH-state_house-11,general,shalira-taylor,Shalira Taylor,Shalira Taylor,R,,R,3805,,,klarner_slers
@@ -8737,6 +8756,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2018-OH-state_house-19,general,tim-barhorst,Tim Barhorst,Tim Barhorst,R,,R,26293,,,klarner_slers
 2018-OH-state_house-2,general,mark-romanchuk,Mark Romanchuk,Mark J. Romanchuk,R,,R,29824,1,1,klarner_slers
 2018-OH-state_house-2,general,lane-winters,Lane Winters,Lane J. Winters,D,,D,13317,,,klarner_slers
+2018-OH-state_house-2,general,timothy-grady,Timothy Grady,Timothy Grady,O,,O,1072,,,klarner_slers
 2018-OH-state_house-20,general,richard-brown-oh,Richard Brown,Richard Brown,D,,D,26751,,1,klarner_slers
 2018-OH-state_house-20,general,bobby-mitchell,Bobby Mitchell,Bobby L. Mitchell,R,,R,18992,,,klarner_slers
 2018-OH-state_house-21,general,beth-liston,Beth Liston,Beth Liston,D,,D,34956,,1,klarner_slers
@@ -8751,6 +8771,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2018-OH-state_house-25,general,debbie-staggs,Debbie Staggs,Debbie Staggs,R,,R,6187,,,klarner_slers
 2018-OH-state_house-26,general,erica-crawley,Erica Crawley,Erica C. Crawley,D,,D,33774,,1,klarner_slers
 2018-OH-state_house-26,general,shareeque-arife-sadiq,Shareeque Arife Sadiq,Shareeque Arife Sadiq,R,,R,5982,,,klarner_slers
+2018-OH-state_house-26,general,steve-dodge,Steve Dodge,Steve Dodge,O,,O,1281,,,klarner_slers
 2018-OH-state_house-27,general,tom-brinkman,Tom Brinkman,Tom Brinkman,R,,R,30444,1,1,klarner_slers
 2018-OH-state_house-27,general,christine-fisher,Christine Fisher,Christine Fisher,D,,D,26515,,,klarner_slers
 2018-OH-state_house-28,general,jessica-miranda,Jessica Miranda,Jessica E. Miranda,D,,D,27611,,1,klarner_slers
@@ -8812,6 +8833,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2018-OH-state_house-54,general,nikki-foster,Nikki Foster,Nikki Foster,D,,D,18994,,,klarner_slers
 2018-OH-state_house-55,general,gayle-manning,Gayle Manning,Gayle L. Manning,R,,R,24261,,1,klarner_slers
 2018-OH-state_house-55,general,kelly-kraus-mencke,Kelly Kraus Mencke,Kelly Kraus Mencke,D,,D,18751,,,klarner_slers
+2018-OH-state_house-55,general,daniel-fichtel,Daniel Fichtel,W. Daniel Fichtel,O,,O,1092,,,klarner_slers
 2018-OH-state_house-56,general,joe-miller-oh,Joe Miller,Joe Miller,D,,D,25644,,1,klarner_slers
 2018-OH-state_house-56,general,rob-weber,Rob Weber,Rob Weber,R,,R,15136,,,klarner_slers
 2018-OH-state_house-57,general,dick-stein,Dick Stein,Dick Stein,R,,R,28622,1,1,klarner_slers
@@ -8840,6 +8862,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2018-OH-state_house-67,general,cory-hoffman,Cory Hoffman,Cory D. Hoffman,D,,D,26490,,,klarner_slers
 2018-OH-state_house-68,general,rick-carfagna,Rick Carfagna,Rick Carfagna,R,,R,35093,1,1,klarner_slers
 2018-OH-state_house-68,general,kathleen-tate,Kathleen Tate,Kathleen A. Tate,D,,D,18557,,,klarner_slers
+2018-OH-state_house-68,general,patrick-glasgow,Patrick Glasgow,Patrick Glasgow,O,,O,1227,,,klarner_slers
 2018-OH-state_house-69,general,steve-hambley,Steve Hambley,Steve Hambley,R,,R,33236,1,1,klarner_slers
 2018-OH-state_house-69,general,carol-brenstuhl,Carol Brenstuhl,Carol Brenstuhl,D,,D,18926,,,klarner_slers
 2018-OH-state_house-7,general,tom-patton,Tom Patton,Thomas F. Patton,R,,R,29600,1,1,klarner_slers
@@ -8860,13 +8883,14 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2018-OH-state_house-76,general,john-kennedy-oh,John Kennedy,John P. Kennedy,D,,D,19379,,,klarner_slers
 2018-OH-state_house-77,general,tim-schaffer,Tim Schaffer,Tim Schaffer,R,,R,28445,1,1,klarner_slers
 2018-OH-state_house-77,general,brett-pransky,Brett Pransky,Brett Pransky,D,,D,16663,,,klarner_slers
+2018-OH-state_house-77,general,kryssi-wichers,Kryssi Wichers,Kryssi Wichers,O,,O,1218,,,klarner_slers
 2018-OH-state_house-78,general,ron-hood,Ron Hood,Ron Hood,R,,R,29188,1,1,klarner_slers
 2018-OH-state_house-78,general,amber-daniels,Amber Daniels,Amber Daniels,D,,D,13848,,,klarner_slers
 2018-OH-state_house-79,general,kyle-koehler,Kyle Koehler,Kyle Koehler,R,,R,23387,1,1,klarner_slers
 2018-OH-state_house-79,general,amanda-finfrock,Amanda Finfrock,Amanda Finfrock,D,,D,16016,,,klarner_slers
 2018-OH-state_house-8,general,kent-smith,Kent Smith,Kent Smith,D,,D,36688,1,1,klarner_slers
-2018-OH-state_house-80,general,jena-powell,Jena Powell,Jena Powell,R,,R,31908,,1,klarner_slers
-2018-OH-state_house-80,general,d-j-byrnes,D. J. Byrnes,D. J. Byrnes,D,,D,10347,,,klarner_slers
+2018-OH-state_house-80,general,jena-powell,Jena Powell,Jena Powell,R,,R,35889,,1,klarner_slers
+2018-OH-state_house-80,general,d-j-byrnes,D. J. Byrnes,D. J. Byrnes,D,,D,12540,,,klarner_slers
 2018-OH-state_house-81,general,jim-hoops,Jim Hoops,James M. Hoops,R,,R,32840,,1,klarner_slers
 2018-OH-state_house-81,general,janet-breneman,Janet Breneman,Janet Breneman,D,,D,11162,,,klarner_slers
 2018-OH-state_house-82,general,craig-riedel,Craig Riedel,Craig S. Riedel,R,,R,29519,1,1,klarner_slers
@@ -8879,6 +8903,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2018-OH-state_house-85,general,garrett-baldwin,Garrett Baldwin,Garrett Baldwin,D,,D,10681,,,klarner_slers
 2018-OH-state_house-86,general,tracy-richardson,Tracy Richardson,Tracy Richardson,R,,R,28205,,1,klarner_slers
 2018-OH-state_house-86,general,glenn-coble,Glenn Coble,Glenn Coble,D,,D,11563,,,klarner_slers
+2018-OH-state_house-86,general,taylor-hoffman,Taylor Hoffman,Taylor Hoffman,O,,O,1513,,,klarner_slers
 2018-OH-state_house-87,general,riordan-mcclain,Riordan McClain,Riordan T. McClain,R,,R,28564,,1,klarner_slers
 2018-OH-state_house-87,general,mary-pierce-broadwater,Mary Pierce-Broadwater,Mary E. Pierce-Broadwater,D,,D,10742,,,klarner_slers
 2018-OH-state_house-88,general,bill-reineke,Bill Reineke,Bill Reineke,R,,R,26016,1,1,klarner_slers
@@ -8912,12 +8937,14 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2018-OH-state_senate-11,general,ernest-mccarthy,Ernest McCarthy,Ernest McCarthy,R,,R,32567,,,klarner_slers
 2018-OH-state_senate-13,general,nathan-manning,Nathan Manning,Nathan H. Manning,R,,R,69286,,1,klarner_slers
 2018-OH-state_senate-13,general,sharon-sweda,Sharon Sweda,Sharon Sweda,D,,D,58159,,,klarner_slers
+2018-OH-state_senate-13,general,homer-taft,Homer Taft,Homer S. Taft,O,,O,4037,,,klarner_slers
 2018-OH-state_senate-15,general,hearcel-craig,Hearcel Craig,Hearcel F. Craig,D,,D,107505,,1,klarner_slers
 2018-OH-state_senate-15,general,jordan-garcea,Jordan Garcea,Jordan Garcea,R,,R,22778,,,klarner_slers
 2018-OH-state_senate-17,general,bob-peterson-oh,Bob Peterson,Bob Peterson,R,,R,79880,1,1,klarner_slers
 2018-OH-state_senate-17,general,scott-dailey,Scott Dailey,Scott M. Dailey,D,,D,33573,,,klarner_slers
 2018-OH-state_senate-19,general,andrew-brenner,Andrew Brenner,Andrew O. Brenner,R,,R,81623,,1,klarner_slers
 2018-OH-state_senate-19,general,louise-valentine,Louise Valentine,Louise Valentine,D,,D,77247,,,klarner_slers
+2018-OH-state_senate-19,general,gary-cox,Gary Cox,Gary Cox,O,,O,3041,,,klarner_slers
 2018-OH-state_senate-21,general,sandra-williams,Sandra Williams,Sandra Williams,D,,D,97282,1,1,klarner_slers
 2018-OH-state_senate-21,general,thomas-pekarek,Thomas Pekarek,Thomas Pekarek,R,,R,13621,,,klarner_slers
 2018-OH-state_senate-23,general,nickie-antonio,Nickie Antonio,Nickie J. Antonio,D,,D,69907,,1,klarner_slers
@@ -8934,8 +8961,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2018-OH-state_senate-31,general,melinda-miller,Melinda Miller,Melinda Miller,D,,D,42578,,,klarner_slers
 2018-OH-state_senate-33,general,michael-rulli,Michael Rulli,Michael A. Rulli,R,,R,66731,,1,klarner_slers
 2018-OH-state_senate-33,general,john-boccieri,John Boccieri,John A. Boccieri,D,,D,60575,,,klarner_slers
-2018-OH-state_senate-5,general,steve-huffman,Steve Huffman,Stephen A. Huffman,R,,R,62574,,1,klarner_slers
-2018-OH-state_senate-5,general,paul-bradley,Paul Bradley,Paul Bradley,D,,D,55669,,,klarner_slers
+2018-OH-state_senate-5,general,steve-huffman,Steve Huffman,Stephen A. Huffman,R,,R,66662,,1,klarner_slers
+2018-OH-state_senate-5,general,paul-bradley,Paul Bradley,Paul Bradley,D,,D,57781,,,klarner_slers
 2018-OH-state_senate-7,general,steve-wilson-oh,Steve Wilson,Steve Wilson,R,,R,98370,,1,klarner_slers
 2018-OH-state_senate-7,general,sara-bitter,Sara Bitter,Sara Bitter,D,,D,60344,,,klarner_slers
 2018-OH-state_senate-9,general,cecil-thomas,Cecil Thomas,Cecil Thomas,D,,D,99205,1,1,klarner_slers
@@ -11124,7 +11151,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2018-TX-state_senate-9,general,gwenn-burud,Gwenn Burud,Gwenn Burud,D,,D,112537,,,klarner_slers
 2018-UT-house-1,general,lee-castillo,Lee Castillo,Lee Castillo,D,,D,63308,,,site_files_2026-12
 2018-UT-house-1,general,rob-bishop,Rob Bishop,Rob Bishop,R,,R,156692,1,1,site_files_2026-12
-2018-UT-house-1,general,,Other candidates,,O,,O,34333,,,site_files_2026-12
+2018-UT-house-1,general,eric-eliason,Eric Eliason,Eric Eliason,O,,O,29547,,,state_election_office
+2018-UT-house-1,general,,Other candidates,,O,,O,4786,,,site_files_2026-12
 2018-UT-house-2,general,shireen-ghorbani,Shireen Ghorbani,Shireen Ghorbani,D,,D,105051,,,site_files_2026-12
 2018-UT-house-2,general,chris-stewart,Chris Stewart,Chris Stewart,R,,R,151489,1,1,site_files_2026-12
 2018-UT-house-2,general,,Other candidates,,O,,O,13504,,,site_files_2026-12
@@ -11392,7 +11420,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2018-VT-secretary_of_state,general,,Other candidates,,O,,O,9812,,,medsl
 2018-VT-senate,general,bernie-sanders,Bernie Sanders,Bernie Sanders,I,,D,183649,1,1,wikipedia
 2018-VT-senate,general,lawrence-zupan,Lawrence Zupan,Lawrence Zupan,R,,R,74815,,,site_files_2026-12
-2018-VT-senate,general,,Other candidates,,O,,O,13866,,,site_files_2026-12
+2018-VT-senate,general,,Other candidates,,O,,O,14160,,,site_files_2026-12
 2018-VT-state_house-Addison-1,general,amy-sheldon,Amy Sheldon,Amy Sheldon,D,,D,2676,1,1,klarner_slers
 2018-VT-state_house-Addison-1,general,robin-scheu,Robin Scheu,Robin Scheu,D,,D,2592,1,1,klarner_slers
 2018-VT-state_house-Addison-2,general,peter-conlon,Peter Conlon,Peter Conlon,D,,D,1740,1,1,klarner_slers

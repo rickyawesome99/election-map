@@ -1,4 +1,4 @@
-built 2026-12-20T00:34:56Z
+built 2026-12-25T02:03:17Z
 civicAPI: 5166 races from 5166 payloads; 0 skipped
 AL: 149 races from Alabama Secretary of State
 AZ: 70 races from Arizona Secretary of State
@@ -7,8 +7,10 @@ DE: 54 races from Delaware Department of Elections
 GA: 252 races from Georgia Secretary of State
 HI: 40 races from Hawaii Office of Elections
 ID: 109 races from Idaho Secretary of State
+IL: 157 races from Illinois State Board of Elections
 IA: 131 races from Iowa Secretary of State
 KS: 133 races from Kansas Secretary of State
+KY: 119 races from Kentucky State Board of Elections
 ME: 190 races from Maine Secretary of State
 MD: 127 races from Maryland State Board of Elections
 MA: 211 races from Massachusetts Secretary of the Commonwealth
@@ -27,15 +29,41 @@ WI: 125 races from Wisconsin Elections Commission
 WY: 82 races from Wyoming Secretary of State
 certified counts: 233 federal/governor races moved off the frozen civicAPI count (+906,370 votes)
 certified legislative counts over civicAPI: 532 races: CA 41 CO 2 FL 59 IN 1 MI 105 MO 114 NV 10 NY 25 OH 2 OR 27 PA 8 TN 68 TX 69 WV 1
-AP fill-in: 715 races, certified: AK 50 AR 1 CA 4 KY 61 LA 1 MI 43 MO 12 NH 227 NV 27 NY 127 OH 105 OR 36 PA 1 TN 2 TX 15 WV 3; still unofficial: 
+AP fill-in: 654 races, certified: AK 50 AR 1 CA 4 LA 1 MI 43 MO 12 NH 227 NV 27 NY 127 OH 105 OR 36 PA 1 TN 2 TX 15 WV 3; still unofficial: 
+official rows ('state_house', 'MS', '77', 1): total lines from Mississippi Secretary of State (first round, certified 2026-12-02)
+official rows ('state_house', 'MS', '70', 1): total lines from Mississippi Secretary of State (first round, certified 2026-12-02)
+official rows ('state_house', 'MS', '70', 1): 1 counties from Mississippi Secretary of State (first round, certified 2026-12-02)
+official rows ('state_house', 'IN', '7', 0): 3 counties from Indiana Election Division
+official rows ('state_house', 'IN', '21', 0): 2 counties from Indiana Election Division
+official rows ('state_senate', 'IN', '11', 0): 2 counties from Indiana Election Division
+official rows ('state_house', 'NV', '39', 0): 2 counties from Douglas County Clerk-Treasurer and Lyon County Clerk-Treasurer (official county results)
+official rows ('state_senate', 'NV', '17', 0): 6 counties from Nevada Secretary of State results page (2026 general election, State Senate District 17, results by county; read by the user 2026-12-24)
+official rows ('state_senate', 'OH', '1', 0): total lines from Ohio Secretary of State (official results by precinct, 3 November 2026 general)
+official rows ('state_senate', 'OH', '1', 0): 10 counties from Ohio Secretary of State (official results by precinct, 3 November 2026 general)
+official rows ('state_house', 'OH', '2', 0): total lines from Ohio Secretary of State (official results by precinct, 3 November 2026 general)
+official rows ('state_house', 'OH', '2', 0): 1 counties from Ohio Secretary of State (official results by precinct, 3 November 2026 general)
+official rows ('state_house', 'OH', '4', 0): total lines from Ohio Secretary of State (official results by precinct, 3 November 2026 general)
+official rows ('state_house', 'OH', '4', 0): 1 counties from Ohio Secretary of State (official results by precinct, 3 November 2026 general)
+official rows ('state_house', 'OH', '20', 0): total lines from Ohio Secretary of State (official results by precinct, 3 November 2026 general)
+official rows ('state_house', 'OH', '20', 0): 1 counties from Ohio Secretary of State (official results by precinct, 3 November 2026 general)
+official rows ('state_house', 'OH', '22', 0): total lines from Ohio Secretary of State (official results by precinct, 3 November 2026 general)
+official rows ('state_house', 'OH', '22', 0): 1 counties from Ohio Secretary of State (official results by precinct, 3 November 2026 general)
+official rows ('state_house', 'OH', '24', 0): total lines from Ohio Secretary of State (official results by precinct, 3 November 2026 general)
+official rows ('state_house', 'OH', '24', 0): 1 counties from Ohio Secretary of State (official results by precinct, 3 November 2026 general)
+official rows ('state_house', 'OH', '25', 0): total lines from Ohio Secretary of State (official results by precinct, 3 November 2026 general)
+official rows ('state_house', 'OH', '25', 0): 1 counties from Ohio Secretary of State (official results by precinct, 3 November 2026 general)
+official rows ('state_house', 'OH', '38', 0): total lines from Ohio Secretary of State (official results by precinct, 3 November 2026 general)
+official rows ('state_house', 'OH', '38', 0): 1 counties from Ohio Secretary of State (official results by precinct, 3 November 2026 general)
+official rows ('state_house', 'OH', '64', 0): total lines from Ohio Secretary of State (official results by precinct, 3 November 2026 general)
+official rows ('state_house', 'OH', '64', 0): 1 counties from Ohio Secretary of State (official results by precinct, 3 November 2026 general)
+official rows ('state_house', 'AR', '8', 0): total lines from Benton County Election Commission, Arkansas (official results, 3 November 2026 general election; contest files downloaded by the user 2026-12-24)
+official rows ('state_house', 'AR', '8', 0): 1 counties from Benton County Election Commission, Arkansas (official results, 3 November 2026 general election; contest files downloaded by the user 2026-12-24)
 runoff ('state_house', 'GA', '151', 0): {'Mike Cheokas': 5035, 'Ethan Wolfe': 3918} replaces the first round {'Mike Cheokas': 9403, 'Ethan Wolfe': 8022, 'Travis Lockhart': 2212}
-runoff ('state_house', 'MS', '70', 1): {'Marcus A. Cheatham': 1156, 'James Lott III': 1088} replaces the first round {'Marcus A. Cheatham': 3427, 'James Lott III': 2432, 'Imelda A. Brown': 1823}
-runoff ('state_house', 'MS', '77', 1): {'Melissa C Sullivan': 2133, 'Christopher "Chris" Dunn': 1143} replaces the first round {'Melissa C Sullivan': 3364, 'Christopher "Chris" Dunn': 2758, 'Dianne McNair Gaddis': 1498, 'Craig T. Williams': 752}
 runoff ('house', 'LA', '5', 0): {'Patricia "Pat" Moore': 60718, 'Gabe Firment': 83499} replaces the first round {'Patricia "Pat" Moore': 40786, 'Gabe Firment': 39126, 'Misti Cordell': 33371, 'Michael Echols': 32905, 'Stewart Cathey, Jr.': 28168, 'Antonio Wilson': 27373, 'Dan McKay': 16051, 'Austin Magee': 7910, 'Oscar "Omar" Dantzler': 2233}
 runoff ('house', 'LA', '6', 0): {'Chauna Banks': 62091, 'Blake Miguez': 80132} replaces the first round {'Chauna Banks': 51004, 'Blake Miguez': 50376, 'Rick Edmonds': 49420, 'Lindsay Garcia': 33632, 'Stephen Wagley': 28239, 'Patrick "Pat" Forbes': 23869, 'Larry Davis': 11388, 'Monique Appeaning': 8139, 'Rufus Craig': 3478, 'Michael Mebruer': 3167}
 not on the ballot (unopposed, AP roster names only): 115
 coverage: 6262 of 6262 expected races have results
-direct vs civicAPI: 241 races differ by over 0.5%
+direct vs civicAPI: 284 races differ by over 0.5%
   ME-H-71 ME House District 71: direct 3,385 vs civicAPI 2 (+169150.0%)
   ME-H-66 ME House District 66: direct 3,370 vs civicAPI 4 (+84150.0%)
   ME-H-87 ME House District 87: direct 3,216 vs civicAPI 4 (+80300.0%)
@@ -67,27 +95,28 @@ direct vs civicAPI: 241 races differ by over 0.5%
   ME-S-28 ME Senate District 28: direct 17,819 vs civicAPI 293 (+5981.57%)
   ME-H-117 ME House District 117: direct 3,835 vs civicAPI 78 (+4816.667%)
   ME-H-14 ME House District 14: direct 4,653 vs civicAPI 98 (+4647.959%)
-  GA-H-151 GA House District 151: direct 8,953 vs civicAPI 19,637 (-54.407%)
-  ME-H-74 ME House District 74: direct 4,884 vs civicAPI 3,472 (+40.668%)
-  ME-H-48 ME House District 48: direct 5,711 vs civicAPI 4,514 (+26.518%)
-  ME-H-119 ME House District 119: direct 5,741 vs civicAPI 7,680 (-25.247%)
-  ME-H-44 ME House District 44: direct 4,526 vs civicAPI 3,744 (+20.887%)
-  2507 MA-07: direct 191,094 vs civicAPI 158,384 (+20.652%)
-  2502 MA-02: direct 239,754 vs civicAPI 198,782 (+20.612%)
-  ME-S-26 ME Senate District 26: direct 21,289 vs civicAPI 17,891 (+18.993%)
-  ME-H-45 ME House District 45: direct 4,651 vs civicAPI 3,940 (+18.046%)
-vs AP state-leg snapshot (2026-11-12): 16 races differ by over 1%
-  MS-H-70-SP: Mississippi Secretary of State (2026-12-01 runoff) 2,244 vs AP 7,682 (-70.789%)
-  MS-H-77-SP: Mississippi Secretary of State (2026-12-01 runoff) 3,276 vs AP 8,372 (-60.87%)
+  IL-H-117 IL House District 117: direct 32,935 vs civicAPI 1,220 (+2599.59%)
+  IL-H-95 IL House District 95: direct 33,825 vs civicAPI 1,932 (+1650.776%)
+  IL-S-15 IL Senate District 15: direct 57,632 vs civicAPI 3,445 (+1572.917%)
+  IL-S-50 IL Senate District 50: direct 69,357 vs civicAPI 4,652 (+1390.907%)
+  KY-H-71 KY House District 71: direct 9,301 vs civicAPI 1,014 (+817.258%)
+  IL-H-109 IL House District 109: direct 37,147 vs civicAPI 4,072 (+812.254%)
+  IL-H-29 IL House District 29: direct 28,944 vs civicAPI 3,402 (+750.794%)
+  IL-H-100 IL House District 100: direct 37,816 vs civicAPI 4,627 (+717.29%)
+  IL-H-34 IL House District 34: direct 29,691 vs civicAPI 3,878 (+665.627%)
+vs AP state-leg snapshot (2026-11-12): 17 races differ by over 1%
   GA-H-151: Georgia Secretary of State (2026-12-01 runoff) 8,953 vs AP 19,637 (-54.407%)
   GA-H-39: Georgia Secretary of State 19,717 vs AP 21,634 (-8.861%)
   GA-H-137: Georgia Secretary of State 17,292 vs AP 18,801 (-8.026%)
   UT-H-57: Utah Lieutenant Governor 9,230 vs AP 8,854 (+4.247%)
   GA-H-180: Georgia Secretary of State 16,287 vs AP 16,932 (-3.809%)
+  IL-H-104: Illinois State Board of Elections 37,470 vs AP 36,461 (+2.767%)
   KS-H-73: Kansas Secretary of State 9,092 vs AP 8,880 (+2.387%)
+  IL-H-118: Illinois State Board of Elections 36,721 vs AP 36,016 (+1.957%)
   KS-H-4: Kansas Secretary of State 7,719 vs AP 7,591 (+1.686%)
   KS-H-66: Kansas Secretary of State 4,642 vs AP 4,571 (+1.553%)
   KS-H-11: Kansas Secretary of State 6,602 vs AP 6,502 (+1.538%)
+  IL-H-76: Illinois State Board of Elections 36,616 vs AP 36,097 (+1.438%)
   KS-H-59: Kansas Secretary of State 8,780 vs AP 8,657 (+1.421%)
   KS-H-69: Kansas Secretary of State 8,179 vs AP 8,070 (+1.351%)
   VT-H-chittenden21: Vermont Secretary of State 4,442 vs AP 4,502 (-1.333%)

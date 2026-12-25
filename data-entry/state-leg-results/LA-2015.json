@@ -593,7 +593,8 @@
      {
       "name": "Chad Brown",
       "party": "D",
-      "votes": 7622
+      "votes": 7622,
+      "winner": true
      },
      {
       "name": "James Barker",
@@ -757,7 +758,7 @@
     "totalVotes": 12904,
     "candidates": [
      {
-      "name": "Hunter Carter",
+      "name": "\"Robby\" Carter",
       "party": "D",
       "votes": 8156,
       "winner": true

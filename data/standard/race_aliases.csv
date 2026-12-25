@@ -262,7 +262,6 @@ SLH-GA-23-2025-12-09,2025-GA-state_house-23-special,special election id
 SLH-GA-24-2015-06-16,2015-GA-state_house-24-special,special election id
 SLH-GA-26-2017-11-07,2017-GA-state_house-26-special,special election id
 SLH-GA-28-2019-04-09,2019-GA-state_house-28-special,special election id
-SLH-GA-28-2019-04-09-2,2019-GA-state_house-28-special-2,special election id
 SLH-GA-34-2021-07-13,2021-GA-state_house-34-special,special election id
 SLH-GA-4-2017-11-07,2017-GA-state_house-4-special,special election id
 SLH-GA-42-2017-11-07,2017-GA-state_house-42-special,special election id
@@ -509,7 +508,6 @@ SLH-MS-89-2016-11-08,2016-MS-state_house-89-special,special election id
 SLH-MS-95-2013-05-28,2013-MS-state_house-95-special,special election id
 SLH-ND-15-2016-11-08,2016-ND-state_house-15,special election id
 SLH-ND-15-2024-11-05,2024-ND-state_house-15-special,special election id
-SLH-ND-15-2024-11-05-2,2024-ND-state_house-15-special-2,special election id
 SLH-ND-20-2026-11-03,2026-ND-state_house-20-special,special election id
 SLH-ND-23-2024-11-05,2024-ND-state_house-23-special,special election id
 SLH-ND-26-2026-11-03,2026-ND-state_house-26-special,special election id
@@ -558,6 +556,7 @@ SLH-NH-SU1-2017-11-07,2017-NH-state_house-SU1-special,special election id
 SLH-NH-SU4-2013-06-04,2013-NH-state_house-SU4-special,special election id
 SLH-NJ-12-2022-11-08,2022-NJ-state_house-12-special,special election id
 SLH-NJ-15-2018-11-06,2018-NJ-state_house-15-special,special election id
+SLH-NJ-15-2018-11-06-2,2018-NJ-state_house-15-special-2,special election id
 SLH-NJ-16-2012-11-06,2012-NJ-state_house-16-special,special election id
 SLH-NJ-18-2016-11-08,2016-NJ-state_house-18-special,special election id
 SLH-NJ-22-2018-11-06,2018-NJ-state_house-22-special,special election id
@@ -568,6 +567,7 @@ SLH-NJ-32-2018-11-06,2018-NJ-state_house-32-special,special election id
 SLH-NJ-34-2018-11-06,2018-NJ-state_house-34-special,special election id
 SLH-NJ-36-2018-11-06,2018-NJ-state_house-36-special,special election id
 SLH-NJ-38-2018-11-06,2018-NJ-state_house-38-special,special election id
+SLH-NJ-38-2018-11-06-2,2018-NJ-state_house-38-special-2,special election id
 SLH-NJ-4-2012-11-06,2012-NJ-state_house-4-special,special election id
 SLH-NJ-5-2018-11-06,2018-NJ-state_house-5-special,special election id
 SLH-NY-10-2018-04-24,2018-NY-state_house-10-special,special election id
@@ -1116,6 +1116,7 @@ SLS-WI-33-2015-07-21,2015-WI-state_senate-33-special,special election id
 SLS-WI-4-2024-07-30,2024-WI-state_senate-4-special,special election id
 SLS-WI-8-2023-04-04,2023-WI-state_senate-8-special,special election id
 SLS-WV-17-2026-11-03,2026-WV-state_senate-17-special,special election id
+SLS-WV-3-2016-11-08,2016-WV-state_senate-3-post2,special election id
 SLS-WV-3-2026-11-03,2026-WV-state_senate-3-special,special election id
 SLS-WY-6-2026-11-03,2026-WY-state_senate-6-special,special election id
 SW-AR-ar-treasurer-2024-11-05,2024-AR-treasurer-special,special election id
@@ -52823,7 +52824,8 @@ stateleg-WV-senate-2-2022-2,2022-WV-state_senate-2-post2,legislative results key
 stateleg-WV-senate-2-2024,2024-WV-state_senate-2,legislative results key
 stateleg-WV-senate-3-2012-1,2012-WV-state_senate-3-post1,legislative results key
 stateleg-WV-senate-3-2014-2,2014-WV-state_senate-3-post2,legislative results key
-stateleg-WV-senate-3-2016,2016-WV-state_senate-3,legislative results key
+stateleg-WV-senate-3-2016-1,2016-WV-state_senate-3-post1,legislative results key
+stateleg-WV-senate-3-2016-2,2016-WV-state_senate-3-post2,legislative results key
 stateleg-WV-senate-3-2018-2,2018-WV-state_senate-3-post2,legislative results key
 stateleg-WV-senate-3-2020-1,2020-WV-state_senate-3-post1,legislative results key
 stateleg-WV-senate-3-2022-2,2022-WV-state_senate-3-post2,legislative results key

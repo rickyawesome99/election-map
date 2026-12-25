@@ -110,6 +110,10 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2015-LA-state_house-1,general,mike-chicken-commander-boyter,Mike Chicken Commander Boyter,"""Mike Chicken Commander"" Boyter",D,,D,1755,,,la_sos
 2015-LA-state_house-100,general,john-bagneris,John Bagneris,John Bagneris,D,,D,6262,,1,la_sos
 2015-LA-state_house-100,general,alicia-plummer-clivens,Alicia Plummer Clivens,Alicia Plummer Clivens,D,,D,5150,,,la_sos
+2015-LA-state_house-100,primary,john-bagneris,John Bagneris,John Bagneris,D,,D,3007,,,la_sos
+2015-LA-state_house-100,primary,willie-jones,Willie Jones,Willie Jones,D,,D,1906,,,la_sos
+2015-LA-state_house-100,primary,shawn-lockett,Shawn Lockett,Shawn Lockett,D,,D,885,,,la_sos
+2015-LA-state_house-100,primary,alicia-plummer-clivens,Alicia Plummer Clivens,Alicia Plummer Clivens,D,,D,2202,,,la_sos
 2015-LA-state_house-102,general,gary-carter,Gary Carter,"Gary Carter, Jr.",D,,D,4914,,1,la_sos
 2015-LA-state_house-102,general,lourdes-moran,Lourdes Moran,Lourdes Moran,D,,D,1410,,,la_sos
 2015-LA-state_house-102,general,skip-gallagher,Skip Gallagher,"""Skip"" Gallagher",D,,D,1395,,,la_sos
@@ -118,6 +122,10 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2015-LA-state_house-102,general,anthony-ibert,Anthony Ibert,Anthony Ibert,D,,D,98,,,la_sos
 2015-LA-state_house-103,general,ray-garofalo,Ray Garofalo,"""Ray"" Garofalo",R,,R,6562,,1,la_sos
 2015-LA-state_house-103,general,casey-hunnicutt,Casey Hunnicutt,Casey Hunnicutt,D,,D,6079,,,la_sos
+2015-LA-state_house-103,primary,leola-anderson,Leola Anderson,Leola Anderson,D,,D,2275,,,la_sos
+2015-LA-state_house-103,primary,george-cavignac,George Cavignac,George Cavignac,R,,R,2244,,,la_sos
+2015-LA-state_house-103,primary,ray-garofalo,Ray Garofalo,"""Ray"" Garofalo",R,,R,4588,,,la_sos
+2015-LA-state_house-103,primary,casey-hunnicutt,Casey Hunnicutt,Casey Hunnicutt,D,,D,2597,,,la_sos
 2015-LA-state_house-105,general,chris-leopold,Chris Leopold,"Christopher J. ""Chris"" Leopold",R,,R,6841,,1,la_sos
 2015-LA-state_house-105,general,alexis-catherine-billiot,Alexis Catherine Billiot,Alexis Catherine Billiot,D,,D,4522,,,la_sos
 2015-LA-state_house-13,general,jack-mcfarland,Jack McFarland,Jack McFarland,R,,R,7719,,1,la_sos
@@ -142,12 +150,23 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2015-LA-state_house-28,general,t-noon-bordelon,T-Noon Bordelon,"Brian ""T-Noon"" Bordelon",D,,D,2966,,,la_sos
 2015-LA-state_house-29,general,ronnie-edwards,Ronnie Edwards,Ronnie Edwards,D,,D,6887,,1,la_sos
 2015-LA-state_house-29,general,edmond-jordan,Edmond Jordan,Edmond Jordan,D,,D,4768,,,la_sos
+2015-LA-state_house-29,primary,daniel-banguel,Daniel Banguel,Daniel Banguel,D,,D,1054,,,la_sos
+2015-LA-state_house-29,primary,ronnie-edwards,Ronnie Edwards,Ronnie Edwards,D,,D,3733,,,la_sos
+2015-LA-state_house-29,primary,edmond-jordan,Edmond Jordan,Edmond Jordan,D,,D,2966,,,la_sos
+2015-LA-state_house-29,primary,vereta-lee,Vereta Lee,Vereta T. Lee,D,,D,2593,,,la_sos
 2015-LA-state_house-31,general,nancy-landry,Nancy Landry,Nancy Landry,R,,R,10005,,1,la_sos
 2015-LA-state_house-31,general,evan-wright,Evan Wright,Evan H. Wright,D,,D,1809,,,la_sos
 2015-LA-state_house-32,general,dorothy-sue-hill,Dorothy Sue Hill,Dorothy Sue Hill,D,,D,5840,,1,la_sos
 2015-LA-state_house-32,general,biscuit-smith,Biscuit Smith,"Llewellyn ""Biscuit"" Smith",R,,R,4737,,,la_sos
+2015-LA-state_house-32,primary,dorothy-sue-hill,Dorothy Sue Hill,Dorothy Sue Hill,D,,D,5226,,,la_sos
+2015-LA-state_house-32,primary,ty-pearce,Ty Pearce,"Zollie ""Ty"" Pearce",D,,D,1395,,,la_sos
+2015-LA-state_house-32,primary,biscuit-smith,Biscuit Smith,"Llewellyn ""Biscuit"" Smith",R,,R,3957,,,la_sos
 2015-LA-state_house-34,general,a-b-franklin,A. B. Franklin,"""A. B."" Franklin",D,,D,5325,,1,la_sos
 2015-LA-state_house-34,general,wilford-carter,Wilford Carter,"Wilford Dan Carter, Sr.",D,,D,5205,,,la_sos
+2015-LA-state_house-34,primary,wilford-carter,Wilford Carter,"Wilford Dan Carter, Sr.",D,,D,3501,,,la_sos
+2015-LA-state_house-34,primary,a-b-franklin,A. B. Franklin,"""A. B."" Franklin",D,,D,3215,,,la_sos
+2015-LA-state_house-34,primary,alvin-joseph,Alvin Joseph,Alvin Joseph,D,,D,743,,,la_sos
+2015-LA-state_house-34,primary,tom-quirk,Tom Quirk,"Thomas ""Tom"" Quirk",R,,R,1668,,,la_sos
 2015-LA-state_house-36,general,mark-abraham,Mark Abraham,Mark Abraham,R,,R,5607,,1,la_sos
 2015-LA-state_house-36,general,keith-desonier,Keith DeSonier,Keith DeSonier,R,,R,4654,,,la_sos
 2015-LA-state_house-39,general,julie-emerson,Julie Emerson,Julie Emerson,R,,R,6149,,1,la_sos
@@ -157,6 +176,14 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2015-LA-state_house-4,general,reginald-johnson,Reginald Johnson,Reginald Johnson,D,,D,1614,,,la_sos
 2015-LA-state_house-40,general,dustin-miller,Dustin Miller,Dustin Miller,D,,D,6589,,1,la_sos
 2015-LA-state_house-40,general,donovan-hudson,Donovan Hudson,Donovan K. Hudson,D,,D,5131,,,la_sos
+2015-LA-state_house-40,primary,pamela-burleigh,Pamela Burleigh,Pamela Burleigh,D,,D,924,,,la_sos
+2015-LA-state_house-40,primary,joe-charles,Joe Charles,"""Joe"" Charles",D,,D,530,,,la_sos
+2015-LA-state_house-40,primary,mike-grimes,Mike Grimes,"""Mike"" Grimes",D,,D,682,,,la_sos
+2015-LA-state_house-40,primary,allen-guillory,Allen Guillory,"Allen Guillory, Sr.",R,,R,1624,,,la_sos
+2015-LA-state_house-40,primary,donovan-hudson,Donovan Hudson,Donovan K. Hudson,D,,D,2116,,,la_sos
+2015-LA-state_house-40,primary,dustin-miller,Dustin Miller,Dustin Miller,D,,D,3285,,,la_sos
+2015-LA-state_house-40,primary,charles-renaud,Charles Renaud,Charles G. Renaud,D,,D,1176,,,la_sos
+2015-LA-state_house-40,primary,val-senegal,Val Senegal,"""Val"" Senegal",D,,D,806,,,la_sos
 2015-LA-state_house-41,general,phillip-devillier,Phillip DeVillier,Phillip DeVillier,R,,R,6308,,1,la_sos
 2015-LA-state_house-41,general,greg-fruge,Greg Fruge,"""Greg"" Fruge",R,,R,3036,,,la_sos
 2015-LA-state_house-41,general,germaine-simpson,Germaine Simpson,Germaine Simpson,D,,D,1956,,,la_sos
@@ -164,6 +191,9 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2015-LA-state_house-44,general,desmond-onezine,Desmond Onezine,Desmond Onezine,O,,O,1319,,,la_sos
 2015-LA-state_house-45,general,jean-paul-coussan,Jean-Paul Coussan,Jean-Paul Coussan,R,,R,5765,,1,la_sos
 2015-LA-state_house-45,general,andre-comeaux,Andre' Comeaux,Andre' Comeaux,R,,R,5505,,,la_sos
+2015-LA-state_house-45,primary,andre-comeaux,Andre' Comeaux,Andre' Comeaux,R,,R,4578,,,la_sos
+2015-LA-state_house-45,primary,jean-paul-coussan,Jean-Paul Coussan,Jean-Paul Coussan,R,,R,4098,,,la_sos
+2015-LA-state_house-45,primary,jan-swift,Jan Swift,Jan Swift,R,,R,2458,,,la_sos
 2015-LA-state_house-49,general,blake-miguez,Blake Miguez,Blake Miguez,R,,R,8634,,1,la_sos
 2015-LA-state_house-49,general,john-bering,John Bering,John Bering,R,,R,1557,,,la_sos
 2015-LA-state_house-49-special,general,blake-miguez,Blake Miguez,Blake Miguez,R,,R,2705,,1,ballotpedia
@@ -172,17 +202,23 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2015-LA-state_house-5,general,eileen-velez,Eileen Velez,Eileen Velez,D,,D,2827,,,la_sos
 2015-LA-state_house-51,general,beryl-amedee,Beryl Amedée,Beryl Adams Amedee,R,,R,4101,,1,la_sos
 2015-LA-state_house-51,general,joe-harrison,Joe Harrison,"""Joe"" Harrison",R,,R,3783,,,la_sos
+2015-LA-state_house-51,primary,beryl-amedee,Beryl Amedée,Beryl Adams Amedee,R,,R,3391,,,la_sos
+2015-LA-state_house-51,primary,howard-castay,Howard Castay,"Howard J. Castay, Jr.",D,,D,1899,,,la_sos
+2015-LA-state_house-51,primary,joe-harrison,Joe Harrison,"""Joe"" Harrison",R,,R,3070,,,la_sos
 2015-LA-state_house-52,general,jerome-zeringue,Jerome Zeringue,"Jerome ""Zee"" Zeringue",R,,R,5049,,1,la_sos
 2015-LA-state_house-52,general,j-j-buquet,J. J. Buquet,"""J J"" Buquet",R,,R,5043,,,la_sos
 2015-LA-state_house-53,general,tanner-magee,Tanner Magee,Tanner Magee,R,,R,4978,,1,la_sos
 2015-LA-state_house-53,general,lenar-whitney,Lenar Whitney,Lenar Whitney,R,,R,3206,,,la_sos
+2015-LA-state_house-53,primary,brenda-leroux-babin,Brenda Leroux Babin,Brenda Leroux Babin,D,,D,2809,,,la_sos
+2015-LA-state_house-53,primary,tanner-magee,Tanner Magee,Tanner Magee,R,,R,3093,,,la_sos
+2015-LA-state_house-53,primary,lenar-whitney,Lenar Whitney,Lenar Whitney,R,,R,3064,,,la_sos
 2015-LA-state_house-58,general,ed-price,Ed Price,"""Ed"" Price",D,,D,6625,,1,la_sos
 2015-LA-state_house-58,general,miguel-aubert,Miguel Aubert,Miguel Aubert,D,,D,3478,,,la_sos
 2015-LA-state_house-58,general,nathaniel-rapp,Nathaniel Rapp,"Nathaniel Rapp, Jr.",D,,D,1881,,,la_sos
 2015-LA-state_house-59,general,tony-bacala,Tony Bacala,"""Tony"" Bacala",R,,R,6987,,1,la_sos
 2015-LA-state_house-59,general,pat-bell,Pat Bell,"""Pat"" Bell",R,,R,2654,,,la_sos
 2015-LA-state_house-59,general,rusty-messer,Rusty Messer,Rusty Messer,R,,R,947,,,la_sos
-2015-LA-state_house-60,general,chad-brown-la,Chad Brown,Chad Brown,D,,D,7622,,,la_sos
+2015-LA-state_house-60,general,chad-brown-la,Chad Brown,Chad Brown,D,,D,7622,,1,la_sos
 2015-LA-state_house-60,general,james-barker-la,James Barker,James Barker,O,,O,4240,,,la_sos
 2015-LA-state_house-60,general,mike-latino,Mike Latino,"Michael ""Mike"" Latino",R,,R,3125,,,la_sos
 2015-LA-state_house-60,general,thomas-gaudet,Thomas Gaudet,Thomas G. Gaudet,D,,D,1597,,,la_sos
@@ -192,8 +228,18 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2015-LA-state_house-62,general,ronnie-jett,Ronnie Jett,"""Ronnie"" Jett",D,,D,5068,,,la_sos
 2015-LA-state_house-63,general,barbara-carpenter-la,Barbara Carpenter,Barbara West Carpenter,D,,D,6255,,1,la_sos
 2015-LA-state_house-63,general,bones-addison,Bones Addison,"Ulysses ""Bones"" Addison, Jr.",D,,D,4491,,,la_sos
+2015-LA-state_house-63,primary,bones-addison,Bones Addison,"Ulysses ""Bones"" Addison, Jr.",D,,D,3030,,,la_sos
+2015-LA-state_house-63,primary,barbara-carpenter-la,Barbara Carpenter,Barbara West Carpenter,D,,D,2739,,,la_sos
+2015-LA-state_house-63,primary,joyce-marie-plummer,Joyce Marie Plummer,Joyce Marie Plummer,D,,D,2047,,,la_sos
+2015-LA-state_house-63,primary,james-slaughter,James Slaughter,"James Slaughter, Jr.",D,,D,697,,,la_sos
+2015-LA-state_house-63,primary,deaneaux-vicknair,Deaneaux Vicknair,"Dean ""Deaneaux"" Vicknair",D,,D,724,,,la_sos
 2015-LA-state_house-66,general,rick-edmonds,Rick Edmonds,"""Rick"" Edmonds",R,,R,7109,,1,la_sos
 2015-LA-state_house-66,general,darrell-ourso,Darrell Ourso,Darrell Ourso,R,,R,6540,,,la_sos
+2015-LA-state_house-66,primary,rick-bond,Rick Bond,"""Rick"" Bond",R,,R,1924,,,la_sos
+2015-LA-state_house-66,primary,rick-edmonds,Rick Edmonds,"""Rick"" Edmonds",R,,R,2869,,,la_sos
+2015-LA-state_house-66,primary,darrell-ourso,Darrell Ourso,Darrell Ourso,R,,R,4660,,,la_sos
+2015-LA-state_house-66,primary,antoine-pierce,Antoine Pierce,Antoine Pierce,D,,D,1889,,,la_sos
+2015-LA-state_house-66,primary,rusty-secrist,Rusty Secrist,"""Rusty"" Secrist",R,,R,1007,,,la_sos
 2015-LA-state_house-66-special,runoff,darrell-ourso,Darrell Ourso,Darrell Ourso,R,,R,1958,,1,ballotpedia
 2015-LA-state_house-66-special,runoff,buddy-amoroso,Buddy Amoroso,Buddy Amoroso,R,,O,1886,,,ballotpedia
 2015-LA-state_house-68,general,steve-carter,Steve Carter,"""Steve"" Carter",R,,R,6095,,1,la_sos
@@ -201,13 +247,21 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2015-LA-state_house-68,general,robert-cade-cipriano,Robert Cade Cipriano,Robert Cade Cipriano,R,,R,2094,,,la_sos
 2015-LA-state_house-69,general,paula-davis-la,Paula Davis,Paula Davis,R,,R,6679,,1,la_sos
 2015-LA-state_house-69,general,ryan-heck,Ryan Heck,Ryan Heck,R,,R,5400,,,la_sos
+2015-LA-state_house-69,primary,paula-davis-la,Paula Davis,Paula Davis,R,,R,4295,,,la_sos
+2015-LA-state_house-69,primary,ryan-heck,Ryan Heck,Ryan Heck,R,,R,4213,,,la_sos
+2015-LA-state_house-69,primary,mark-holden,Mark Holden,Mark Holden,D,,D,2782,,,la_sos
 2015-LA-state_house-7,general,larry-bagley,Larry Bagley,"Lawrence A. ""Larry"" Bagley",R,,R,5531,,1,la_sos
 2015-LA-state_house-7,general,steve-casey,Steve Casey,"Robert S. ""Steve"" Casey",R,,R,2775,,,la_sos
 2015-LA-state_house-7,general,perry-mcdaniel,Perry McDaniel,Perry D. McDaniel,R,,R,2170,,,la_sos
 2015-LA-state_house-70,general,franklin-foil,Franklin Foil,Franklin Foil,R,,R,8401,,1,la_sos
 2015-LA-state_house-70,general,shamaka-schumake,Shamaka Schumake,"""Shamaka"" Schumake",D,,D,2891,,,la_sos
-2015-LA-state_house-72,general,hunter-carter,Hunter Carter,Hunter Carter,D,,D,8156,,1,la_sos
+2015-LA-state_house-72,general,robby-carter,Robby Carter,"""Robby"" Carter",D,,D,8156,,1,la_sos
 2015-LA-state_house-72,general,hunter-carter,Hunter Carter,Hunter Carter,D,,D,4748,,,la_sos
+2015-LA-state_house-72,primary,osa-betts-williams,Osa Betts-Williams,Osa Betts-Williams,D,,D,1585,,,la_sos
+2015-LA-state_house-72,primary,hunter-carter,Hunter Carter,Hunter Carter,D,,D,2536,,,la_sos
+2015-LA-state_house-72,primary,robby-carter,Robby Carter,"""Robby"" Carter",D,,D,5457,,,la_sos
+2015-LA-state_house-72,primary,janice-reid-holland,Janice Reid Holland,Janice Reid Holland,D,,D,2046,,,la_sos
+2015-LA-state_house-72,primary,david-ridder,David Ridder,David Ridder,D,,D,1029,,,la_sos
 2015-LA-state_house-73,general,steve-pugh,Steve Pugh,"""Steve"" Pugh",R,,R,5341,,1,la_sos
 2015-LA-state_house-73,general,tim-bailey,Tim Bailey,"""Tim"" Bailey",R,,R,5003,,,la_sos
 2015-LA-state_house-75,general,malinda-brumfield-white,Malinda Brumfield White,Malinda Brumfield White,D,,D,5906,,1,la_sos
@@ -230,10 +284,17 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2015-LA-state_house-97,general,misskeith-prevost,MissKeith Prevost,MissKeith Prevost,D,,D,1289,,,la_sos
 2015-LA-state_house-99,general,jimmy-harris,Jimmy Harris,"""Jimmy"" Harris",D,,D,6629,,1,la_sos
 2015-LA-state_house-99,general,ray-crawford,Ray Crawford,Ray Crawford,D,,D,4185,,,la_sos
+2015-LA-state_house-99,primary,ray-crawford,Ray Crawford,Ray Crawford,D,,D,2514,,,la_sos
+2015-LA-state_house-99,primary,jimmy-harris,Jimmy Harris,"""Jimmy"" Harris",D,,D,3957,,,la_sos
+2015-LA-state_house-99,primary,markeita-prevost,Markeita Prevost,Markeita Prevost,D,,D,1929,,,la_sos
 2015-LA-state_senate-1,general,sharon-hewitt,Sharon Hewitt,Sharon Hewitt,R,,R,15537,,1,la_sos
 2015-LA-state_senate-1,general,pete-schneider,Pete Schneider,"""Pete"" Schneider",R,,R,10810,,,la_sos
 2015-LA-state_senate-12,general,beth-mizell,Beth Mizell,"""Beth"" Mizell",R,,R,19404,,1,la_sos
 2015-LA-state_senate-12,general,mickey-murphy,Mickey Murphy,"""Mickey"" Murphy",D,,D,14033,,,la_sos
+2015-LA-state_senate-12,primary,brett-duncan,Brett Duncan,Brett K. Duncan,R,,R,6827,,,la_sos
+2015-LA-state_senate-12,primary,beth-mizell,Beth Mizell,"""Beth"" Mizell",R,,R,14344,,,la_sos
+2015-LA-state_senate-12,primary,mickey-murphy,Mickey Murphy,"""Mickey"" Murphy",D,,D,10767,,,la_sos
+2015-LA-state_senate-12,primary,john-seal,John Seal,John Seal,O,,O,1138,,,la_sos
 2015-LA-state_senate-13,general,dale-erdey,Dale Erdey,Dale Erdey,R,,R,17117,,1,la_sos
 2015-LA-state_senate-13,general,derek-babcock,Derek Babcock,Derek Babcock,R,,R,9655,,,la_sos
 2015-LA-state_senate-15,general,regina-barrow,Regina Barrow,Regina Barrow,D,,D,14101,,1,la_sos
@@ -262,13 +323,24 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2015-LA-state_senate-35,general,stewart-cathey,Stewart Cathey,"Stewart Cathey, Jr.",R,,R,11956,,,la_sos
 2015-LA-state_senate-36,general,ryan-gatti,Ryan Gatti,Ryan Gatti,R,,R,14023,,1,la_sos
 2015-LA-state_senate-36,general,henry-burns,Henry Burns,Henry Burns,R,,R,13698,,,la_sos
+2015-LA-state_senate-36,primary,henry-burns,Henry Burns,Henry Burns,R,,R,10202,,,la_sos
+2015-LA-state_senate-36,primary,ryan-gatti,Ryan Gatti,Ryan Gatti,R,,R,8649,,,la_sos
+2015-LA-state_senate-36,primary,todd-hollenshead,Todd Hollenshead,Todd Hollenshead,D,,D,6465,,,la_sos
 2015-LA-state_senate-38,general,john-milkovich,John Milkovich,John Milkovich,D,,D,15665,,1,la_sos
 2015-LA-state_senate-38,general,richie-burford,Richie Burford,"Richard ""Richie"" Burford",R,,R,14206,,,la_sos
+2015-LA-state_senate-38,primary,richie-burford,Richie Burford,"Richard ""Richie"" Burford",R,,R,9566,,,la_sos
+2015-LA-state_senate-38,primary,cloyce-clark,Cloyce Clark,Cloyce Clark,R,,R,5885,,,la_sos
+2015-LA-state_senate-38,primary,john-milkovich,John Milkovich,John Milkovich,D,,D,9061,,,la_sos
+2015-LA-state_senate-38,primary,jemayel-warren,Jemayel Warren,Jemayel Warren,D,,D,2693,,,la_sos
 2015-LA-state_senate-4,general,wesley-bishop,Wesley Bishop,Wesley Bishop,D,,D,16336,,1,la_sos
 2015-LA-state_senate-4,general,erich-caulfield,Erich Caulfield,R. Erich Caulfield,D,,D,6195,,,la_sos
 2015-LA-state_senate-4,general,joe-swider,Joe Swider,"Joseph ""Joe"" Swider",D,,D,2665,,,la_sos
 2015-LA-state_senate-7,general,troy-carter,Troy Carter,Troy Carter,D,,D,12935,,1,la_sos
 2015-LA-state_senate-7,general,jeff-arnold,Jeff Arnold,"Jeffery ""Jeff"" Arnold",D,,D,9852,,,la_sos
+2015-LA-state_senate-7,primary,jeff-arnold,Jeff Arnold,"Jeffery ""Jeff"" Arnold",D,,D,6858,,,la_sos
+2015-LA-state_senate-7,primary,troy-carter,Troy Carter,Troy Carter,D,,D,7700,,,la_sos
+2015-LA-state_senate-7,primary,leslie-ellison,Leslie Ellison,Leslie Ellison,D,,D,3097,,,la_sos
+2015-LA-state_senate-7,primary,roy-glapion,Roy Glapion,Roy A. Glapion,D,,D,2957,,,la_sos
 2015-LA-state_senate-9,general,conrad-appel,Conrad Appel,Conrad Appel,R,,R,14701,,1,la_sos
 2015-LA-state_senate-9,general,john-labruzzo,John LaBruzzo,John LaBruzzo,R,,R,11109,,,la_sos
 2015-LA-treasurer,primary,jennifer-treadway,Jennifer Treadway,Jennifer Treadway,R,,D,195791,,,la_sos

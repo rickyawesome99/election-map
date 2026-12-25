@@ -41630,8 +41630,7 @@ state_house,AR,5,0,AR-H-5,05009,Boone,Mike Bishop,R,8162,100.0,8162,civicAPI
 state_house,AR,6,0,AR-H-6,05009,Boone,Cody Rogers,R,1879,100.0,1879,civicAPI
 state_house,AR,6,0,AR-H-6,05015,Carroll,Cody Rogers,R,5371,100.0,5371,civicAPI
 state_house,AR,7,0,AR-H-7,05007,Benton,Brit McKenzie,R,6125,100.0,6125,civicAPI
-state_house,AR,8,0,AR-H-8,05007,Benton,Kara Armas,R,7070,59.71,11841,civicAPI
-state_house,AR,8,0,AR-H-8,05007,Benton,Parker John Stohlton,D,4771,40.29,11841,civicAPI
+state_house,AR,8,0,AR-H-8,05007,Benton,Brian Armas,R,8702,100.0,8702,"Benton County Election Commission, Arkansas (official results, 3 November 2026 general election; contest files downloaded by the user 2026-12-24)"
 state_house,AR,9,0,AR-H-9,05143,Washington,Diana Gonzales Worthen,D,2949,69.54,4241,civicAPI
 state_house,AR,9,0,AR-H-9,05143,Washington,Matt Goff,R,1292,30.46,4241,civicAPI
 state_house,AR,10,0,AR-H-10,05007,Benton,Jacob Allen,D,5946,50.92,11676,civicAPI
@@ -44844,108 +44843,473 @@ state_house,ID,35B,0,ID-H-35B,16029,Caribou,Joshua D. Wheeler,R,2068,84.34,2452,
 state_house,ID,35B,0,ID-H-35B,16029,Caribou,Mary Kaufman,D,384,15.66,2452,Idaho Secretary of State
 state_house,ID,35B,0,ID-H-35B,16081,Teton,Mary Kaufman,D,3528,58.83,5997,Idaho Secretary of State
 state_house,ID,35B,0,ID-H-35B,16081,Teton,Joshua D. Wheeler,R,2469,41.17,5997,Idaho Secretary of State
-state_house,IL,29,0,IL-H-29,17091,Kankakee,Thaddeus Jones,D,3402,100.0,3402,civicAPI
-state_house,IL,29,0,IL-H-29,17091,Kankakee,Monet S. Wilson,I,0,0.0,3402,civicAPI
-state_house,IL,34,0,IL-H-34,17091,Kankakee,"Cleopatra ""Cleo"" Cowley",D,3878,100.0,3878,civicAPI
-state_house,IL,68,0,IL-H-68,17007,Boone,Dave Vella,D,3868,58.08,6660,civicAPI
-state_house,IL,68,0,IL-H-68,17007,Boone,Kathy Easton,R,2792,41.92,6660,civicAPI
-state_house,IL,69,0,IL-H-69,17007,Boone,Joe C. Sosnowski,R,5774,59.72,9668,civicAPI
-state_house,IL,69,0,IL-H-69,17007,Boone,Peter Janko,D,3894,40.28,9668,civicAPI
-state_house,IL,71,0,IL-H-71,17131,Mercer,Dan Swanson,R,1283,70.19,1828,civicAPI
-state_house,IL,71,0,IL-H-71,17131,Mercer,Kermit Thomas,D,545,29.81,1828,civicAPI
-state_house,IL,73,0,IL-H-73,17011,Bureau,Ryan Spain,R,6107,67.1,9102,civicAPI
-state_house,IL,73,0,IL-H-73,17011,Bureau,Nicole Dopler,D,2995,32.9,9102,civicAPI
-state_house,IL,73,0,IL-H-73,17103,Lee,Ryan Spain,R,373,69.33,538,civicAPI
-state_house,IL,73,0,IL-H-73,17103,Lee,Nicole Dopler,D,165,30.67,538,civicAPI
-state_house,IL,73,0,IL-H-73,17123,Marshall,Ryan Spain,R,201,81.71,246,civicAPI
-state_house,IL,73,0,IL-H-73,17123,Marshall,Nicole Dopler,D,45,18.29,246,civicAPI
-state_house,IL,73,0,IL-H-73,17195,Whiteside,Ryan Spain,R,4837,63.39,7631,civicAPI
-state_house,IL,73,0,IL-H-73,17195,Whiteside,Nicole Dopler,D,2794,36.61,7631,civicAPI
-state_house,IL,74,0,IL-H-74,17103,Lee,Bradley J. Fritts,R,7107,61.12,11628,civicAPI
-state_house,IL,74,0,IL-H-74,17103,Lee,Nolan Kemp,D,4518,38.85,11628,civicAPI
-state_house,IL,74,0,IL-H-74,17103,Lee,Roy Jones,I,3,0.03,11628,civicAPI
-state_house,IL,74,0,IL-H-74,17141,Ogle,Bradley J. Fritts,R,3925,59.56,6590,civicAPI
-state_house,IL,74,0,IL-H-74,17141,Ogle,Nolan Kemp,D,2665,40.44,6590,civicAPI
-state_house,IL,74,0,IL-H-74,17141,Ogle,Roy Jones,I,0,0.0,6590,civicAPI
-state_house,IL,74,0,IL-H-74,17195,Whiteside,Bradley J. Fritts,R,6010,51.4,11693,civicAPI
-state_house,IL,74,0,IL-H-74,17195,Whiteside,Nolan Kemp,D,5682,48.59,11693,civicAPI
-state_house,IL,74,0,IL-H-74,17195,Whiteside,Roy Jones,I,1,0.01,11693,civicAPI
-state_house,IL,76,0,IL-H-76,17011,Bureau,"Amy ""Murri"" Briel",D,1742,55.21,3155,civicAPI
-state_house,IL,76,0,IL-H-76,17011,Bureau,Liz Bishop,R,1413,44.79,3155,civicAPI
-state_house,IL,79,0,IL-H-79,17091,Kankakee,Jackie Haas,R,17617,100.0,17617,civicAPI
-state_house,IL,87,0,IL-H-87,17039,De Witt,William E Hauter,R,3282,100.0,3282,civicAPI
-state_house,IL,87,0,IL-H-87,17107,Logan,William E Hauter,R,8028,100.0,8028,civicAPI
-state_house,IL,87,0,IL-H-87,17115,Macon,William E Hauter,R,1548,100.0,1548,civicAPI
-state_house,IL,87,0,IL-H-87,17125,Mason,William E Hauter,R,94,100.0,94,civicAPI
-state_house,IL,87,0,IL-H-87,17179,Tazewell,William E Hauter,R,18034,100.0,18034,civicAPI
-state_house,IL,88,0,IL-H-88,17039,De Witt,Regan Deering,R,1535,100.0,1535,civicAPI
-state_house,IL,88,0,IL-H-88,17105,Livingston,Regan Deering,R,46,100.0,46,civicAPI
-state_house,IL,88,0,IL-H-88,17115,Macon,Regan Deering,R,9533,100.0,9533,civicAPI
-state_house,IL,88,0,IL-H-88,17147,Piatt,Regan Deering,R,5914,100.0,5914,civicAPI
-state_house,IL,89,0,IL-H-89,17007,Boone,Tony M. McCombie,R,599,100.0,599,civicAPI
-state_house,IL,89,0,IL-H-89,17015,Carroll,Tony M. McCombie,R,5140,100.0,5140,civicAPI
-state_house,IL,89,0,IL-H-89,17141,Ogle,Tony M. McCombie,R,10371,100.0,10371,civicAPI
-state_house,IL,89,0,IL-H-89,17177,Stephenson,Tony M. McCombie,R,3825,100.0,3825,civicAPI
-state_house,IL,90,0,IL-H-90,17007,Boone,John M. Cabello,R,517,100.0,517,civicAPI
-state_house,IL,90,0,IL-H-90,17177,Stephenson,John M. Cabello,R,8015,100.0,8015,civicAPI
-state_house,IL,91,0,IL-H-91,17179,Tazewell,Sharon Chung,D,4482,100.0,4482,civicAPI
-state_house,IL,93,0,IL-H-93,17179,Tazewell,Travis Weaver,R,8788,100.0,8788,civicAPI
-state_house,IL,94,0,IL-H-94,17125,Mason,Joshua S. Higgins,R,3717,100.0,3717,civicAPI
-state_house,IL,94,0,IL-H-94,17131,Mercer,Joshua S. Higgins,R,3469,100.0,3469,civicAPI
-state_house,IL,94,0,IL-H-94,17179,Tazewell,Joshua S. Higgins,R,544,100.0,544,civicAPI
-state_house,IL,95,0,IL-H-95,17021,Christian,Mike Coffey,R,1700,100.0,1700,civicAPI
-state_house,IL,95,0,IL-H-95,17115,Macon,Mike Coffey,R,232,100.0,232,civicAPI
-state_house,IL,96,0,IL-H-96,17021,Christian,Sue Scherer,D,292,100.0,292,civicAPI
-state_house,IL,96,0,IL-H-96,17115,Macon,Sue Scherer,D,10342,100.0,10342,civicAPI
-state_house,IL,100,0,IL-H-100,17117,Macoupin,"Christopher ""C.D."" Davidsmeyer",R,4627,100.0,4627,civicAPI
-state_house,IL,101,0,IL-H-101,17029,Coles,Chris G. Miller,R,9069,60.32,15036,civicAPI
-state_house,IL,101,0,IL-H-101,17029,Coles,Douglas Fagan,D,5967,39.68,15036,civicAPI
-state_house,IL,101,0,IL-H-101,17041,Douglas,Chris G. Miller,R,4372,70.9,6166,civicAPI
-state_house,IL,101,0,IL-H-101,17041,Douglas,Douglas Fagan,D,1794,29.1,6166,civicAPI
-state_house,IL,101,0,IL-H-101,17053,Ford,Chris G. Miller,R,285,79.17,360,civicAPI
-state_house,IL,101,0,IL-H-101,17053,Ford,Douglas Fagan,D,75,20.83,360,civicAPI
-state_house,IL,101,0,IL-H-101,17139,Moultrie,Chris G. Miller,R,211,79.32,266,civicAPI
-state_house,IL,101,0,IL-H-101,17139,Moultrie,Douglas Fagan,D,55,20.68,266,civicAPI
-state_house,IL,101,0,IL-H-101,17183,Vermilion,Chris G. Miller,R,2780,76.8,3620,civicAPI
-state_house,IL,101,0,IL-H-101,17183,Vermilion,Douglas Fagan,D,840,23.2,3620,civicAPI
-state_house,IL,102,0,IL-H-102,17023,Clark,Adam M. Niemerg,R,5393,100.0,5393,civicAPI
-state_house,IL,102,0,IL-H-102,17029,Coles,Adam M. Niemerg,R,1375,100.0,1375,civicAPI
-state_house,IL,102,0,IL-H-102,17033,Crawford,Adam M. Niemerg,R,5765,100.0,5765,civicAPI
-state_house,IL,102,0,IL-H-102,17041,Douglas,Adam M. Niemerg,R,123,100.0,123,civicAPI
-state_house,IL,102,0,IL-H-102,17045,Edgar,Adam M. Niemerg,R,4952,100.0,4952,civicAPI
-state_house,IL,102,0,IL-H-102,17183,Vermilion,Adam M. Niemerg,R,3353,100.0,3353,civicAPI
-state_house,IL,104,0,IL-H-104,17183,Vermilion,Brandun Schweizer,R,5788,74.56,7763,civicAPI
-state_house,IL,104,0,IL-H-104,17183,Vermilion,Mary Catherine Roberson,D,1975,25.44,7763,civicAPI
-state_house,IL,105,0,IL-H-105,17011,Bureau,Tim Ruestman,R,235,100.0,235,civicAPI
-state_house,IL,105,0,IL-H-105,17105,Livingston,Tim Ruestman,R,4971,100.0,4971,civicAPI
-state_house,IL,105,0,IL-H-105,17123,Marshall,Tim Ruestman,R,3572,100.0,3572,civicAPI
-state_house,IL,105,0,IL-H-105,17155,Putnam,Tim Ruestman,R,1742,100.0,1742,civicAPI
-state_house,IL,105,0,IL-H-105,17179,Tazewell,Tim Ruestman,R,6360,100.0,6360,civicAPI
-state_house,IL,106,0,IL-H-106,17053,Ford,Jason R. Bunting,R,3786,100.0,3786,civicAPI
-state_house,IL,106,0,IL-H-106,17105,Livingston,Jason R. Bunting,R,5638,100.0,5638,civicAPI
-state_house,IL,107,0,IL-H-107,17021,Christian,Brad Halbrook,R,6673,100.0,6673,civicAPI
-state_house,IL,107,0,IL-H-107,17115,Macon,Brad Halbrook,R,4284,100.0,4284,civicAPI
-state_house,IL,107,0,IL-H-107,17135,Montgomery,Brad Halbrook,R,1236,100.0,1236,civicAPI
-state_house,IL,107,0,IL-H-107,17139,Moultrie,Brad Halbrook,R,4024,100.0,4024,civicAPI
-state_house,IL,107,0,IL-H-107,17173,Shelby,Brad Halbrook,R,7411,100.0,7411,civicAPI
-state_house,IL,108,0,IL-H-108,17021,Christian,Wayne A. Rosenthal,R,771,100.0,771,civicAPI
-state_house,IL,108,0,IL-H-108,17117,Macoupin,Wayne A. Rosenthal,R,9402,100.0,9402,civicAPI
-state_house,IL,108,0,IL-H-108,17135,Montgomery,Wayne A. Rosenthal,R,6753,100.0,6753,civicAPI
-state_house,IL,109,0,IL-H-109,17005,Bond,Charlie Meier,R,4072,100.0,4072,civicAPI
-state_house,IL,110,0,IL-H-110,17005,Bond,Blaine Wilhour,R,965,100.0,965,civicAPI
-state_house,IL,110,0,IL-H-110,17025,Clay,Blaine Wilhour,R,4955,100.0,4955,civicAPI
-state_house,IL,110,0,IL-H-110,17135,Montgomery,Blaine Wilhour,R,359,100.0,359,civicAPI
-state_house,IL,117,0,IL-H-117,17069,Hardin,Patrick Windhorst,R,1220,100.0,1220,civicAPI
+state_house,IL,1,0,IL-H-1,17031,Cook,Aaron M. Ortiz,D,17019,100.0,17019,Illinois State Board of Elections
+state_house,IL,2,0,IL-H-2,17031,Cook,"Elizabeth ""Lisa"" Hernandez",D,21409,82.11,26073,Illinois State Board of Elections
+state_house,IL,2,0,IL-H-2,17031,Cook,Laura Hruska,R,4664,17.89,26073,Illinois State Board of Elections
+state_house,IL,3,0,IL-H-3,17031,Cook,Eva-Dina Delgado,D,25097,100.0,25097,Illinois State Board of Elections
+state_house,IL,4,0,IL-H-4,17031,Cook,Lilian Jimenez,D,23493,100.0,23493,Illinois State Board of Elections
+state_house,IL,5,0,IL-H-5,17031,Cook,Kimberly Neely DuBuclet,D,27658,100.0,27658,Illinois State Board of Elections
+state_house,IL,6,0,IL-H-6,17031,Cook,Sonya Marie Harper,D,19346,100.0,19346,Illinois State Board of Elections
+state_house,IL,7,0,IL-H-7,17031,Cook,"Emanuel ""Chris"" Welch",D,28960,100.0,28960,Illinois State Board of Elections
+state_house,IL,7,0,IL-H-7,17043,DuPage,"Emanuel ""Chris"" Welch",D,2969,100.0,2969,Illinois State Board of Elections
+state_house,IL,8,0,IL-H-8,17031,Cook,Shantel Franklin,D,26152,100.0,26152,Illinois State Board of Elections
+state_house,IL,9,0,IL-H-9,17031,Cook,Yolonda Morris,D,23348,100.0,23348,Illinois State Board of Elections
+state_house,IL,10,0,IL-H-10,17031,Cook,"Jawaharial ""Omar"" Williams",D,26902,100.0,26902,Illinois State Board of Elections
+state_house,IL,11,0,IL-H-11,17031,Cook,Ann M. Williams,D,40773,100.0,40773,Illinois State Board of Elections
+state_house,IL,12,0,IL-H-12,17031,Cook,Paul Kendrick,D,34372,85.72,40099,Illinois State Board of Elections
+state_house,IL,12,0,IL-H-12,17031,Cook,Justin J. Kumar,R,5726,14.28,40099,Illinois State Board of Elections
+state_house,IL,12,0,IL-H-12,17031,Cook,Frank Rowder,W,1,0.0,40099,Illinois State Board of Elections
+state_house,IL,13,0,IL-H-13,17031,Cook,"Demerike ""Demi"" Palecek",D,42086,91.75,45868,Illinois State Board of Elections
+state_house,IL,13,0,IL-H-13,17031,Cook,Terry Nguyen Le,R,3782,8.25,45868,Illinois State Board of Elections
+state_house,IL,14,0,IL-H-14,17031,Cook,Kelly M. Cassidy,D,34783,100.0,34783,Illinois State Board of Elections
+state_house,IL,15,0,IL-H-15,17031,Cook,Michael J. Kelly,D,26349,100.0,26349,Illinois State Board of Elections
+state_house,IL,16,0,IL-H-16,17031,Cook,Kevin John Olickal,D,22254,100.0,22254,Illinois State Board of Elections
+state_house,IL,17,0,IL-H-17,17031,Cook,Jennifer Gong-Gershowitz,D,31466,76.55,41107,Illinois State Board of Elections
+state_house,IL,17,0,IL-H-17,17031,Cook,"James ""Jim"" Geldermann",R,9641,23.45,41107,Illinois State Board of Elections
+state_house,IL,18,0,IL-H-18,17031,Cook,Robyn Gabel,D,35668,85.79,41576,Illinois State Board of Elections
+state_house,IL,18,0,IL-H-18,17031,Cook,Pete Donaghue,R,5908,14.21,41576,Illinois State Board of Elections
+state_house,IL,19,0,IL-H-19,17031,Cook,Lindsey LaPointe,D,26882,78.05,34442,Illinois State Board of Elections
+state_house,IL,19,0,IL-H-19,17031,Cook,"John ""JZ"" Zimmers",R,7560,21.95,34442,Illinois State Board of Elections
+state_house,IL,20,0,IL-H-20,17031,Cook,Brad Stephens,R,21237,100.0,21237,Illinois State Board of Elections
+state_house,IL,21,0,IL-H-21,17031,Cook,Abdelnasser Rashid,D,20508,75.89,27022,Illinois State Board of Elections
+state_house,IL,21,0,IL-H-21,17031,Cook,Eric Su,R,6514,24.11,27022,Illinois State Board of Elections
+state_house,IL,22,0,IL-H-22,17031,Cook,Angie Guerrero-Cuellar,D,22052,100.0,22052,Illinois State Board of Elections
+state_house,IL,23,0,IL-H-23,17031,Cook,Edgar Gonzalez Jr.,D,12819,100.0,12819,Illinois State Board of Elections
+state_house,IL,24,0,IL-H-24,17031,Cook,Theresa Mah,D,18495,100.0,18495,Illinois State Board of Elections
+state_house,IL,25,0,IL-H-25,17031,Cook,Curtis J. Tarver II,D,27048,93.48,28934,Illinois State Board of Elections
+state_house,IL,25,0,IL-H-25,17031,Cook,Antoinette Jewel Simmons,R,1855,6.41,28934,Illinois State Board of Elections
+state_house,IL,25,0,IL-H-25,17031,Cook,Dorothy Crawley,W,31,0.11,28934,Illinois State Board of Elections
+state_house,IL,26,0,IL-H-26,17031,Cook,Kam Buckner,D,26762,100.0,26762,Illinois State Board of Elections
+state_house,IL,27,0,IL-H-27,17031,Cook,Justin Q. Slaughter,D,29241,100.0,29241,Illinois State Board of Elections
+state_house,IL,27,0,IL-H-27,17197,Will,Justin Q. Slaughter,D,670,100.0,670,Illinois State Board of Elections
+state_house,IL,28,0,IL-H-28,17031,Cook,"Robert ""Bob"" Rita",D,24847,100.0,24847,Illinois State Board of Elections
+state_house,IL,29,0,IL-H-29,17031,Cook,Thaddeus Jones,D,21117,99.37,21250,Illinois State Board of Elections
+state_house,IL,29,0,IL-H-29,17031,Cook,Monet S. Wilson,W,133,0.63,21250,Illinois State Board of Elections
+state_house,IL,29,0,IL-H-29,17091,Kankakee,Thaddeus Jones,D,3402,100.0,3402,Illinois State Board of Elections
+state_house,IL,29,0,IL-H-29,17091,Kankakee,Monet S. Wilson,W,0,0.0,3402,Illinois State Board of Elections
+state_house,IL,29,0,IL-H-29,17197,Will,Thaddeus Jones,D,4279,99.7,4292,Illinois State Board of Elections
+state_house,IL,29,0,IL-H-29,17197,Will,Monet S. Wilson,W,13,0.3,4292,Illinois State Board of Elections
+state_house,IL,30,0,IL-H-30,17031,Cook,"William ""Will"" Davis",D,28284,100.0,28284,Illinois State Board of Elections
+state_house,IL,31,0,IL-H-31,17031,Cook,"Michael ""Mike"" Crawford",D,24158,100.0,24158,Illinois State Board of Elections
+state_house,IL,32,0,IL-H-32,17031,Cook,Lisa J. Davis,D,20077,100.0,20077,Illinois State Board of Elections
+state_house,IL,33,0,IL-H-33,17031,Cook,Marcus C. Evans Jr.,D,28808,100.0,28808,Illinois State Board of Elections
+state_house,IL,34,0,IL-H-34,17031,Cook,"Cleopatra ""Cleo"" Cowley",D,24425,100.0,24425,Illinois State Board of Elections
+state_house,IL,34,0,IL-H-34,17091,Kankakee,"Cleopatra ""Cleo"" Cowley",D,3878,100.0,3878,Illinois State Board of Elections
+state_house,IL,34,0,IL-H-34,17197,Will,"Cleopatra ""Cleo"" Cowley",D,1388,100.0,1388,Illinois State Board of Elections
+state_house,IL,35,0,IL-H-35,17031,Cook,Mary Gill,D,27525,68.37,40260,Illinois State Board of Elections
+state_house,IL,35,0,IL-H-35,17031,Cook,David A. Dewar,R,12735,31.63,40260,Illinois State Board of Elections
+state_house,IL,36,0,IL-H-36,17031,Cook,Rick Ryan,D,23290,68.27,34114,Illinois State Board of Elections
+state_house,IL,36,0,IL-H-36,17031,Cook,David Sheppard,R,10824,31.73,34114,Illinois State Board of Elections
+state_house,IL,37,0,IL-H-37,17031,Cook,Patrick Sheehan,R,6269,100.0,6269,Illinois State Board of Elections
+state_house,IL,37,0,IL-H-37,17197,Will,Patrick Sheehan,R,23763,100.0,23763,Illinois State Board of Elections
+state_house,IL,38,0,IL-H-38,17031,Cook,Debbie Meyers-Martin,D,25618,100.0,25618,Illinois State Board of Elections
+state_house,IL,38,0,IL-H-38,17197,Will,Debbie Meyers-Martin,D,8765,100.0,8765,Illinois State Board of Elections
+state_house,IL,39,0,IL-H-39,17031,Cook,Will Guzzardi,D,27555,90.24,30535,Illinois State Board of Elections
+state_house,IL,39,0,IL-H-39,17031,Cook,Cesar A. Guillen,R,2980,9.76,30535,Illinois State Board of Elections
+state_house,IL,40,0,IL-H-40,17031,Cook,Miguel Alvelo-Rivera,D,28865,100.0,28865,Illinois State Board of Elections
+state_house,IL,41,0,IL-H-41,17043,DuPage,Janet Yang Rohr,D,19176,67.82,28274,Illinois State Board of Elections
+state_house,IL,41,0,IL-H-41,17043,DuPage,Ajay Gupta,R,9098,32.18,28274,Illinois State Board of Elections
+state_house,IL,41,0,IL-H-41,17197,Will,Janet Yang Rohr,D,9194,67.45,13630,Illinois State Board of Elections
+state_house,IL,41,0,IL-H-41,17197,Will,Ajay Gupta,R,4436,32.55,13630,Illinois State Board of Elections
+state_house,IL,42,0,IL-H-42,17043,DuPage,Margaret A. DeLarosa,D,29055,66.35,43790,Illinois State Board of Elections
+state_house,IL,42,0,IL-H-42,17043,DuPage,Stephanie W. Trussell,R,14735,33.65,43790,Illinois State Board of Elections
+state_house,IL,43,0,IL-H-43,17031,Cook,Anna Moeller,D,6793,100.0,6793,Illinois State Board of Elections
+state_house,IL,43,0,IL-H-43,17089,Kane,Anna Moeller,D,11425,100.0,11425,Illinois State Board of Elections
+state_house,IL,44,0,IL-H-44,17031,Cook,Fred Crespo,D,18433,73.6,25045,Illinois State Board of Elections
+state_house,IL,44,0,IL-H-44,17031,Cook,Ralph Black,R,6612,26.4,25045,Illinois State Board of Elections
+state_house,IL,45,0,IL-H-45,17031,Cook,"Martha ""Marti"" Deuter",D,712,63.91,1114,Illinois State Board of Elections
+state_house,IL,45,0,IL-H-45,17031,Cook,Gina Parrilli,R,402,36.09,1114,Illinois State Board of Elections
+state_house,IL,45,0,IL-H-45,17043,DuPage,"Martha ""Marti"" Deuter",D,25515,62.28,40970,Illinois State Board of Elections
+state_house,IL,45,0,IL-H-45,17043,DuPage,Gina Parrilli,R,15455,37.72,40970,Illinois State Board of Elections
+state_house,IL,46,0,IL-H-46,17043,DuPage,Diane Blair-Sherlock,D,21393,68.7,31138,Illinois State Board of Elections
+state_house,IL,46,0,IL-H-46,17043,DuPage,Pedro Jovany Mendoza,R,9745,31.3,31138,Illinois State Board of Elections
+state_house,IL,47,0,IL-H-47,17043,DuPage,Erica Bray-Parker,D,27088,59.41,45595,Illinois State Board of Elections
+state_house,IL,47,0,IL-H-47,17043,DuPage,Robert A. Vrankovich,R,18507,40.59,45595,Illinois State Board of Elections
+state_house,IL,48,0,IL-H-48,17031,Cook,Amanda Zahorak,D,5681,58.74,9672,Illinois State Board of Elections
+state_house,IL,48,0,IL-H-48,17031,Cook,Jennifer Sanalitro,R,3991,41.26,9672,Illinois State Board of Elections
+state_house,IL,48,0,IL-H-48,17043,DuPage,Amanda Zahorak,D,14798,54.0,27402,Illinois State Board of Elections
+state_house,IL,48,0,IL-H-48,17043,DuPage,Jennifer Sanalitro,R,12604,46.0,27402,Illinois State Board of Elections
+state_house,IL,49,0,IL-H-49,17031,Cook,Maura Hirschauer,D,4148,66.27,6259,Illinois State Board of Elections
+state_house,IL,49,0,IL-H-49,17031,Cook,John Paul Augustynowicz,R,2111,33.73,6259,Illinois State Board of Elections
+state_house,IL,49,0,IL-H-49,17043,DuPage,Maura Hirschauer,D,14767,65.29,22618,Illinois State Board of Elections
+state_house,IL,49,0,IL-H-49,17043,DuPage,John Paul Augustynowicz,R,7851,34.71,22618,Illinois State Board of Elections
+state_house,IL,49,0,IL-H-49,17089,Kane,Maura Hirschauer,D,2925,70.01,4178,Illinois State Board of Elections
+state_house,IL,49,0,IL-H-49,17089,Kane,John Paul Augustynowicz,R,1253,29.99,4178,Illinois State Board of Elections
+state_house,IL,50,0,IL-H-50,17043,DuPage,Barbara Hernandez,D,1784,100.0,1784,Illinois State Board of Elections
+state_house,IL,50,0,IL-H-50,17089,Kane,Barbara Hernandez,D,20002,100.0,20002,Illinois State Board of Elections
+state_house,IL,51,0,IL-H-51,17031,Cook,Jenny Levin,D,15145,63.51,23848,Illinois State Board of Elections
+state_house,IL,51,0,IL-H-51,17031,Cook,Lori Smith,R,8703,36.49,23848,Illinois State Board of Elections
+state_house,IL,51,0,IL-H-51,17097,Lake,Jenny Levin,D,11524,57.71,19968,Illinois State Board of Elections
+state_house,IL,51,0,IL-H-51,17097,Lake,Lori Smith,R,8444,42.29,19968,Illinois State Board of Elections
+state_house,IL,52,0,IL-H-52,17031,Cook,Maria Peterson,D,3883,53.6,7244,Illinois State Board of Elections
+state_house,IL,52,0,IL-H-52,17031,Cook,Martin McLaughlin,R,3361,46.4,7244,Illinois State Board of Elections
+state_house,IL,52,0,IL-H-52,17089,Kane,Martin McLaughlin,R,28,53.85,52,Illinois State Board of Elections
+state_house,IL,52,0,IL-H-52,17089,Kane,Maria Peterson,D,24,46.15,52,Illinois State Board of Elections
+state_house,IL,52,0,IL-H-52,17097,Lake,Maria Peterson,D,17129,57.82,29627,Illinois State Board of Elections
+state_house,IL,52,0,IL-H-52,17097,Lake,Martin McLaughlin,R,12498,42.18,29627,Illinois State Board of Elections
+state_house,IL,52,0,IL-H-52,17111,McHenry,Maria Peterson,D,5077,55.64,9125,Illinois State Board of Elections
+state_house,IL,52,0,IL-H-52,17111,McHenry,Martin McLaughlin,R,4048,44.36,9125,Illinois State Board of Elections
+state_house,IL,53,0,IL-H-53,17031,Cook,Nicolle Grasse,D,22228,66.5,33426,Illinois State Board of Elections
+state_house,IL,53,0,IL-H-53,17031,Cook,Elizabeth Bauer,R,11198,33.5,33426,Illinois State Board of Elections
+state_house,IL,54,0,IL-H-54,17031,Cook,Mary Beth Canty,D,24800,67.67,36648,Illinois State Board of Elections
+state_house,IL,54,0,IL-H-54,17031,Cook,Joseph M. Tracy,R,11848,32.33,36648,Illinois State Board of Elections
+state_house,IL,55,0,IL-H-55,17031,Cook,Justin Cochran,D,19675,65.33,30116,Illinois State Board of Elections
+state_house,IL,55,0,IL-H-55,17031,Cook,Joseph Johnson,R,10441,34.67,30116,Illinois State Board of Elections
+state_house,IL,56,0,IL-H-56,17031,Cook,Michelle Mussman,D,17574,67.96,25860,Illinois State Board of Elections
+state_house,IL,56,0,IL-H-56,17031,Cook,Rhys Read,R,8286,32.04,25860,Illinois State Board of Elections
+state_house,IL,56,0,IL-H-56,17043,DuPage,Michelle Mussman,D,1903,75.1,2534,Illinois State Board of Elections
+state_house,IL,56,0,IL-H-56,17043,DuPage,Rhys Read,R,631,24.9,2534,Illinois State Board of Elections
+state_house,IL,57,0,IL-H-57,17031,Cook,Tracy Katz Muhl,D,23067,67.99,33928,Illinois State Board of Elections
+state_house,IL,57,0,IL-H-57,17031,Cook,Daniel T. Behr,R,10861,32.01,33928,Illinois State Board of Elections
+state_house,IL,57,0,IL-H-57,17097,Lake,Tracy Katz Muhl,D,1133,67.16,1687,Illinois State Board of Elections
+state_house,IL,57,0,IL-H-57,17097,Lake,Daniel T. Behr,R,554,32.84,1687,Illinois State Board of Elections
+state_house,IL,58,0,IL-H-58,17031,Cook,Bob Morgan,D,2253,100.0,2253,Illinois State Board of Elections
+state_house,IL,58,0,IL-H-58,17097,Lake,Bob Morgan,D,31490,100.0,31490,Illinois State Board of Elections
+state_house,IL,59,0,IL-H-59,17031,Cook,Daniel Didech,D,1580,100.0,1580,Illinois State Board of Elections
+state_house,IL,59,0,IL-H-59,17097,Lake,Daniel Didech,D,24238,100.0,24238,Illinois State Board of Elections
+state_house,IL,60,0,IL-H-60,17097,Lake,Rita Mayfield,D,18678,100.0,18678,Illinois State Board of Elections
+state_house,IL,61,0,IL-H-61,17097,Lake,Joyce Mason,D,23355,67.95,34373,Illinois State Board of Elections
+state_house,IL,61,0,IL-H-61,17097,Lake,Tina Marie Durrant,R,11018,32.05,34373,Illinois State Board of Elections
+state_house,IL,62,0,IL-H-62,17097,Lake,Laura Faver Dias,D,26361,100.0,26361,Illinois State Board of Elections
+state_house,IL,63,0,IL-H-63,17111,McHenry,Steven Reick,R,26303,100.0,26303,Illinois State Board of Elections
+state_house,IL,64,0,IL-H-64,17097,Lake,AJ Johnson,D,11643,51.17,22752,Illinois State Board of Elections
+state_house,IL,64,0,IL-H-64,17097,Lake,Tom Weber,R,11109,48.83,22752,Illinois State Board of Elections
+state_house,IL,64,0,IL-H-64,17111,McHenry,Tom Weber,R,9708,55.06,17633,Illinois State Board of Elections
+state_house,IL,64,0,IL-H-64,17111,McHenry,AJ Johnson,D,7925,44.94,17633,Illinois State Board of Elections
+state_house,IL,65,0,IL-H-65,17043,DuPage,Ricky Rivard,D,907,54.38,1668,Illinois State Board of Elections
+state_house,IL,65,0,IL-H-65,17043,DuPage,Dan Ugaste,R,761,45.62,1668,Illinois State Board of Elections
+state_house,IL,65,0,IL-H-65,17089,Kane,Ricky Rivard,D,23523,53.23,44194,Illinois State Board of Elections
+state_house,IL,65,0,IL-H-65,17089,Kane,Dan Ugaste,R,20671,46.77,44194,Illinois State Board of Elections
+state_house,IL,66,0,IL-H-66,17089,Kane,Suzanne Ness,D,14340,63.23,22679,Illinois State Board of Elections
+state_house,IL,66,0,IL-H-66,17089,Kane,Laurie Parman,R,8339,36.77,22679,Illinois State Board of Elections
+state_house,IL,66,0,IL-H-66,17111,McHenry,Suzanne Ness,D,9817,63.13,15551,Illinois State Board of Elections
+state_house,IL,66,0,IL-H-66,17111,McHenry,Laurie Parman,R,5734,36.87,15551,Illinois State Board of Elections
+state_house,IL,67,0,IL-H-67,17201,Winnebago,Maurice A. West II,D,21049,100.0,21049,Illinois State Board of Elections
+state_house,IL,68,0,IL-H-68,17007,Boone,Dave Vella,D,3868,58.08,6660,Illinois State Board of Elections
+state_house,IL,68,0,IL-H-68,17007,Boone,Kathy Easton,R,2792,41.92,6660,Illinois State Board of Elections
+state_house,IL,68,0,IL-H-68,17201,Winnebago,Dave Vella,D,16884,63.89,26426,Illinois State Board of Elections
+state_house,IL,68,0,IL-H-68,17201,Winnebago,Kathy Easton,R,9542,36.11,26426,Illinois State Board of Elections
+state_house,IL,69,0,IL-H-69,17007,Boone,Joe C. Sosnowski,R,5774,59.72,9668,Illinois State Board of Elections
+state_house,IL,69,0,IL-H-69,17007,Boone,Peter Janko,D,3894,40.28,9668,Illinois State Board of Elections
+state_house,IL,69,0,IL-H-69,17111,McHenry,Peter Janko,D,14038,50.21,27960,Illinois State Board of Elections
+state_house,IL,69,0,IL-H-69,17111,McHenry,Joe C. Sosnowski,R,13922,49.79,27960,Illinois State Board of Elections
+state_house,IL,69,0,IL-H-69,17201,Winnebago,Joe C. Sosnowski,R,1720,51.95,3311,Illinois State Board of Elections
+state_house,IL,69,0,IL-H-69,17201,Winnebago,Peter Janko,D,1591,48.05,3311,Illinois State Board of Elections
+state_house,IL,70,0,IL-H-70,17037,DeKalb,Jeff Keicher,R,6910,54.41,12699,Illinois State Board of Elections
+state_house,IL,70,0,IL-H-70,17037,DeKalb,Veronica Garcia-Martinez,D,5789,45.59,12699,Illinois State Board of Elections
+state_house,IL,70,0,IL-H-70,17089,Kane,Jeff Keicher,R,13727,50.22,27334,Illinois State Board of Elections
+state_house,IL,70,0,IL-H-70,17089,Kane,Veronica Garcia-Martinez,D,13607,49.78,27334,Illinois State Board of Elections
+state_house,IL,70,0,IL-H-70,17111,McHenry,Veronica Garcia-Martinez,D,3250,55.21,5887,Illinois State Board of Elections
+state_house,IL,70,0,IL-H-70,17111,McHenry,Jeff Keicher,R,2637,44.79,5887,Illinois State Board of Elections
+state_house,IL,71,0,IL-H-71,17073,Henry,Dan Swanson,R,3042,64.29,4732,Illinois State Board of Elections
+state_house,IL,71,0,IL-H-71,17073,Henry,Kermit Thomas,D,1690,35.71,4732,Illinois State Board of Elections
+state_house,IL,71,0,IL-H-71,17095,Knox,Dan Swanson,R,6341,54.22,11696,Illinois State Board of Elections
+state_house,IL,71,0,IL-H-71,17095,Knox,Kermit Thomas,D,5355,45.78,11696,Illinois State Board of Elections
+state_house,IL,71,0,IL-H-71,17109,McDonough,Dan Swanson,R,3172,55.71,5694,Illinois State Board of Elections
+state_house,IL,71,0,IL-H-71,17109,McDonough,Kermit Thomas,D,2522,44.29,5694,Illinois State Board of Elections
+state_house,IL,71,0,IL-H-71,17131,Mercer,Dan Swanson,R,1283,70.19,1828,Illinois State Board of Elections
+state_house,IL,71,0,IL-H-71,17131,Mercer,Kermit Thomas,D,545,29.81,1828,Illinois State Board of Elections
+state_house,IL,71,0,IL-H-71,17161,Rock Island,Kermit Thomas,D,4283,54.62,7842,Illinois State Board of Elections
+state_house,IL,71,0,IL-H-71,17161,Rock Island,Dan Swanson,R,3559,45.38,7842,Illinois State Board of Elections
+state_house,IL,71,0,IL-H-71,17187,Warren,Dan Swanson,R,3190,64.93,4913,Illinois State Board of Elections
+state_house,IL,71,0,IL-H-71,17187,Warren,Kermit Thomas,D,1723,35.07,4913,Illinois State Board of Elections
+state_house,IL,72,0,IL-H-72,17161,Rock Island,Gregg Johnson,D,26819,100.0,26819,Illinois State Board of Elections
+state_house,IL,73,0,IL-H-73,17011,Bureau,Ryan Spain,R,6107,67.1,9102,Illinois State Board of Elections
+state_house,IL,73,0,IL-H-73,17011,Bureau,Nicole Dopler,D,2995,32.9,9102,Illinois State Board of Elections
+state_house,IL,73,0,IL-H-73,17073,Henry,Ryan Spain,R,3247,61.95,5241,Illinois State Board of Elections
+state_house,IL,73,0,IL-H-73,17073,Henry,Nicole Dopler,D,1994,38.05,5241,Illinois State Board of Elections
+state_house,IL,73,0,IL-H-73,17103,Lee,Ryan Spain,R,373,69.33,538,Illinois State Board of Elections
+state_house,IL,73,0,IL-H-73,17103,Lee,Nicole Dopler,D,165,30.67,538,Illinois State Board of Elections
+state_house,IL,73,0,IL-H-73,17123,Marshall,Ryan Spain,R,201,81.71,246,Illinois State Board of Elections
+state_house,IL,73,0,IL-H-73,17123,Marshall,Nicole Dopler,D,45,18.29,246,Illinois State Board of Elections
+state_house,IL,73,0,IL-H-73,17143,Peoria,Ryan Spain,R,7896,58.52,13493,Illinois State Board of Elections
+state_house,IL,73,0,IL-H-73,17143,Peoria,Nicole Dopler,D,5597,41.48,13493,Illinois State Board of Elections
+state_house,IL,73,0,IL-H-73,17161,Rock Island,Ryan Spain,R,1740,58.17,2991,Illinois State Board of Elections
+state_house,IL,73,0,IL-H-73,17161,Rock Island,Nicole Dopler,D,1251,41.83,2991,Illinois State Board of Elections
+state_house,IL,73,0,IL-H-73,17175,Stark,Ryan Spain,R,438,78.49,558,Illinois State Board of Elections
+state_house,IL,73,0,IL-H-73,17175,Stark,Nicole Dopler,D,120,21.51,558,Illinois State Board of Elections
+state_house,IL,73,0,IL-H-73,17195,Whiteside,Ryan Spain,R,4837,63.39,7631,Illinois State Board of Elections
+state_house,IL,73,0,IL-H-73,17195,Whiteside,Nicole Dopler,D,2794,36.61,7631,Illinois State Board of Elections
+state_house,IL,73,0,IL-H-73,17203,Woodford,Ryan Spain,R,2701,64.74,4172,Illinois State Board of Elections
+state_house,IL,73,0,IL-H-73,17203,Woodford,Nicole Dopler,D,1471,35.26,4172,Illinois State Board of Elections
+state_house,IL,74,0,IL-H-74,17037,DeKalb,Bradley J. Fritts,R,1479,61.93,2388,Illinois State Board of Elections
+state_house,IL,74,0,IL-H-74,17037,DeKalb,Nolan Kemp,D,907,37.98,2388,Illinois State Board of Elections
+state_house,IL,74,0,IL-H-74,17037,DeKalb,Roy Jones,W,2,0.08,2388,Illinois State Board of Elections
+state_house,IL,74,0,IL-H-74,17099,LaSalle,Bradley J. Fritts,R,3010,59.72,5040,Illinois State Board of Elections
+state_house,IL,74,0,IL-H-74,17099,LaSalle,Nolan Kemp,D,2026,40.2,5040,Illinois State Board of Elections
+state_house,IL,74,0,IL-H-74,17099,LaSalle,Roy Jones,W,4,0.08,5040,Illinois State Board of Elections
+state_house,IL,74,0,IL-H-74,17103,Lee,Bradley J. Fritts,R,7107,61.12,11628,Illinois State Board of Elections
+state_house,IL,74,0,IL-H-74,17103,Lee,Nolan Kemp,D,4518,38.85,11628,Illinois State Board of Elections
+state_house,IL,74,0,IL-H-74,17103,Lee,Roy Jones,W,3,0.03,11628,Illinois State Board of Elections
+state_house,IL,74,0,IL-H-74,17141,Ogle,Bradley J. Fritts,R,3925,59.56,6590,Illinois State Board of Elections
+state_house,IL,74,0,IL-H-74,17141,Ogle,Nolan Kemp,D,2665,40.44,6590,Illinois State Board of Elections
+state_house,IL,74,0,IL-H-74,17141,Ogle,Roy Jones,W,0,0.0,6590,Illinois State Board of Elections
+state_house,IL,74,0,IL-H-74,17195,Whiteside,Bradley J. Fritts,R,6010,51.4,11693,Illinois State Board of Elections
+state_house,IL,74,0,IL-H-74,17195,Whiteside,Nolan Kemp,D,5682,48.59,11693,Illinois State Board of Elections
+state_house,IL,74,0,IL-H-74,17195,Whiteside,Roy Jones,W,1,0.01,11693,Illinois State Board of Elections
+state_house,IL,75,0,IL-H-75,17037,DeKalb,Jed Davis,R,1954,58.98,3313,Illinois State Board of Elections
+state_house,IL,75,0,IL-H-75,17037,DeKalb,Caroline McCree,D,1359,41.02,3313,Illinois State Board of Elections
+state_house,IL,75,0,IL-H-75,17063,Grundy,Jed Davis,R,4437,57.34,7738,Illinois State Board of Elections
+state_house,IL,75,0,IL-H-75,17063,Grundy,Caroline McCree,D,3301,42.66,7738,Illinois State Board of Elections
+state_house,IL,75,0,IL-H-75,17093,Kendall,Caroline McCree,D,12079,50.03,24143,Illinois State Board of Elections
+state_house,IL,75,0,IL-H-75,17093,Kendall,Jed Davis,R,12064,49.97,24143,Illinois State Board of Elections
+state_house,IL,75,0,IL-H-75,17099,LaSalle,Jed Davis,R,3648,65.04,5609,Illinois State Board of Elections
+state_house,IL,75,0,IL-H-75,17099,LaSalle,Caroline McCree,D,1961,34.96,5609,Illinois State Board of Elections
+state_house,IL,75,0,IL-H-75,17197,Will,Caroline McCree,D,202,51.14,395,Illinois State Board of Elections
+state_house,IL,75,0,IL-H-75,17197,Will,Jed Davis,R,193,48.86,395,Illinois State Board of Elections
+state_house,IL,76,0,IL-H-76,17011,Bureau,"Amy ""Murri"" Briel",D,1742,55.21,3155,Illinois State Board of Elections
+state_house,IL,76,0,IL-H-76,17011,Bureau,Liz Bishop,R,1413,44.79,3155,Illinois State Board of Elections
+state_house,IL,76,0,IL-H-76,17037,DeKalb,"Amy ""Murri"" Briel",D,9089,70.65,12865,Illinois State Board of Elections
+state_house,IL,76,0,IL-H-76,17037,DeKalb,Liz Bishop,R,3776,29.35,12865,Illinois State Board of Elections
+state_house,IL,76,0,IL-H-76,17099,LaSalle,Liz Bishop,R,10431,50.65,20596,Illinois State Board of Elections
+state_house,IL,76,0,IL-H-76,17099,LaSalle,"Amy ""Murri"" Briel",D,10165,49.35,20596,Illinois State Board of Elections
+state_house,IL,77,0,IL-H-77,17031,Cook,Norma Hernandez,D,11740,74.36,15789,Illinois State Board of Elections
+state_house,IL,77,0,IL-H-77,17031,Cook,Anthony Airdo,R,4049,25.64,15789,Illinois State Board of Elections
+state_house,IL,77,0,IL-H-77,17043,DuPage,Norma Hernandez,D,4493,66.16,6791,Illinois State Board of Elections
+state_house,IL,77,0,IL-H-77,17043,DuPage,Anthony Airdo,R,2298,33.84,6791,Illinois State Board of Elections
+state_house,IL,78,0,IL-H-78,17031,Cook,Camille Lilly,D,37315,88.64,42097,Illinois State Board of Elections
+state_house,IL,78,0,IL-H-78,17031,Cook,Julian-Jahleel Randolph Jemison,R,4782,11.36,42097,Illinois State Board of Elections
+state_house,IL,79,0,IL-H-79,17031,Cook,Jackie Haas,R,1004,100.0,1004,Illinois State Board of Elections
+state_house,IL,79,0,IL-H-79,17063,Grundy,Jackie Haas,R,547,100.0,547,Illinois State Board of Elections
+state_house,IL,79,0,IL-H-79,17091,Kankakee,Jackie Haas,R,17617,100.0,17617,Illinois State Board of Elections
+state_house,IL,79,0,IL-H-79,17197,Will,Jackie Haas,R,5423,100.0,5423,Illinois State Board of Elections
+state_house,IL,80,0,IL-H-80,17031,Cook,Anthony DeLuca,D,11791,88.72,13290,Illinois State Board of Elections
+state_house,IL,80,0,IL-H-80,17031,Cook,Adam M. Beaty,R,1499,11.28,13290,Illinois State Board of Elections
+state_house,IL,80,0,IL-H-80,17197,Will,Adam M. Beaty,R,10849,51.46,21083,Illinois State Board of Elections
+state_house,IL,80,0,IL-H-80,17197,Will,Anthony DeLuca,D,10234,48.54,21083,Illinois State Board of Elections
+state_house,IL,81,0,IL-H-81,17043,DuPage,Anne Stava,D,29709,65.76,45180,Illinois State Board of Elections
+state_house,IL,81,0,IL-H-81,17043,DuPage,Laura Hois,R,15471,34.24,45180,Illinois State Board of Elections
+state_house,IL,82,0,IL-H-82,17031,Cook,Nicole La Ha,R,14543,100.0,14543,Illinois State Board of Elections
+state_house,IL,82,0,IL-H-82,17043,DuPage,Nicole La Ha,R,11837,100.0,11837,Illinois State Board of Elections
+state_house,IL,82,0,IL-H-82,17197,Will,Nicole La Ha,R,1138,100.0,1138,Illinois State Board of Elections
+state_house,IL,83,0,IL-H-83,17089,Kane,Matt Hanson,D,19647,66.91,29365,Illinois State Board of Elections
+state_house,IL,83,0,IL-H-83,17089,Kane,Jesse Rodriguez,R,9718,33.09,29365,Illinois State Board of Elections
+state_house,IL,83,0,IL-H-83,17093,Kendall,Matt Hanson,D,7719,65.38,11806,Illinois State Board of Elections
+state_house,IL,83,0,IL-H-83,17093,Kendall,Jesse Rodriguez,R,4087,34.62,11806,Illinois State Board of Elections
+state_house,IL,84,0,IL-H-84,17043,DuPage,Saba Haider,D,9163,73.68,12437,Illinois State Board of Elections
+state_house,IL,84,0,IL-H-84,17043,DuPage,Brian Scopa,R,3274,26.32,12437,Illinois State Board of Elections
+state_house,IL,84,0,IL-H-84,17089,Kane,Saba Haider,D,2411,78.92,3055,Illinois State Board of Elections
+state_house,IL,84,0,IL-H-84,17089,Kane,Brian Scopa,R,644,21.08,3055,Illinois State Board of Elections
+state_house,IL,84,0,IL-H-84,17093,Kendall,Saba Haider,D,5529,67.21,8227,Illinois State Board of Elections
+state_house,IL,84,0,IL-H-84,17093,Kendall,Brian Scopa,R,2698,32.79,8227,Illinois State Board of Elections
+state_house,IL,84,0,IL-H-84,17197,Will,Saba Haider,D,5514,69.41,7944,Illinois State Board of Elections
+state_house,IL,84,0,IL-H-84,17197,Will,Brian Scopa,R,2430,30.59,7944,Illinois State Board of Elections
+state_house,IL,85,0,IL-H-85,17043,DuPage,"Dagmara ""Dee"" Avelar",D,2764,72.51,3812,Illinois State Board of Elections
+state_house,IL,85,0,IL-H-85,17043,DuPage,Chris Metcalfe,R,1048,27.49,3812,Illinois State Board of Elections
+state_house,IL,85,0,IL-H-85,17197,Will,"Dagmara ""Dee"" Avelar",D,19567,68.01,28769,Illinois State Board of Elections
+state_house,IL,85,0,IL-H-85,17197,Will,Chris Metcalfe,R,9202,31.99,28769,Illinois State Board of Elections
+state_house,IL,86,0,IL-H-86,17197,Will,"Lawrence ""Larry"" M. Walsh Jr.",D,24477,100.0,24477,Illinois State Board of Elections
+state_house,IL,87,0,IL-H-87,17039,De Witt,William E Hauter,R,3282,100.0,3282,Illinois State Board of Elections
+state_house,IL,87,0,IL-H-87,17107,Logan,William E Hauter,R,8028,100.0,8028,Illinois State Board of Elections
+state_house,IL,87,0,IL-H-87,17113,McLean,William E Hauter,R,2576,100.0,2576,Illinois State Board of Elections
+state_house,IL,87,0,IL-H-87,17115,Macon,William E Hauter,R,1548,100.0,1548,Illinois State Board of Elections
+state_house,IL,87,0,IL-H-87,17125,Mason,William E Hauter,R,94,100.0,94,Illinois State Board of Elections
+state_house,IL,87,0,IL-H-87,17167,Sangamon,William E Hauter,R,1110,100.0,1110,Illinois State Board of Elections
+state_house,IL,87,0,IL-H-87,17179,Tazewell,William E Hauter,R,18034,100.0,18034,Illinois State Board of Elections
+state_house,IL,87,0,IL-H-87,17203,Woodford,William E Hauter,R,123,100.0,123,Illinois State Board of Elections
+state_house,IL,88,0,IL-H-88,17039,De Witt,Regan Deering,R,1535,100.0,1535,Illinois State Board of Elections
+state_house,IL,88,0,IL-H-88,17105,Livingston,Regan Deering,R,46,100.0,46,Illinois State Board of Elections
+state_house,IL,88,0,IL-H-88,17113,McLean,Regan Deering,R,16411,100.0,16411,Illinois State Board of Elections
+state_house,IL,88,0,IL-H-88,17115,Macon,Regan Deering,R,9533,100.0,9533,Illinois State Board of Elections
+state_house,IL,88,0,IL-H-88,17147,Piatt,Regan Deering,R,5914,100.0,5914,Illinois State Board of Elections
+state_house,IL,89,0,IL-H-89,17007,Boone,Tony M. McCombie,R,599,100.0,599,Illinois State Board of Elections
+state_house,IL,89,0,IL-H-89,17015,Carroll,Tony M. McCombie,R,5140,100.0,5140,Illinois State Board of Elections
+state_house,IL,89,0,IL-H-89,17037,DeKalb,Tony M. McCombie,R,3683,100.0,3683,Illinois State Board of Elections
+state_house,IL,89,0,IL-H-89,17085,Jo Daviess,Tony M. McCombie,R,7984,100.0,7984,Illinois State Board of Elections
+state_house,IL,89,0,IL-H-89,17141,Ogle,Tony M. McCombie,R,10371,100.0,10371,Illinois State Board of Elections
+state_house,IL,89,0,IL-H-89,17177,Stephenson,Tony M. McCombie,R,3825,100.0,3825,Illinois State Board of Elections
+state_house,IL,89,0,IL-H-89,17201,Winnebago,Tony M. McCombie,R,4485,100.0,4485,Illinois State Board of Elections
+state_house,IL,90,0,IL-H-90,17007,Boone,John M. Cabello,R,517,100.0,517,Illinois State Board of Elections
+state_house,IL,90,0,IL-H-90,17177,Stephenson,John M. Cabello,R,8015,100.0,8015,Illinois State Board of Elections
+state_house,IL,90,0,IL-H-90,17201,Winnebago,John M. Cabello,R,20853,100.0,20853,Illinois State Board of Elections
+state_house,IL,91,0,IL-H-91,17113,McLean,Sharon Chung,D,23142,100.0,23142,Illinois State Board of Elections
+state_house,IL,91,0,IL-H-91,17143,Peoria,Sharon Chung,D,1123,100.0,1123,Illinois State Board of Elections
+state_house,IL,91,0,IL-H-91,17179,Tazewell,Sharon Chung,D,4482,100.0,4482,Illinois State Board of Elections
+state_house,IL,91,0,IL-H-91,17203,Woodford,Sharon Chung,D,814,100.0,814,Illinois State Board of Elections
+state_house,IL,92,0,IL-H-92,17143,Peoria,Jehan Gordon-Booth,D,24094,100.0,24094,Illinois State Board of Elections
+state_house,IL,93,0,IL-H-93,17057,Fulton,Travis Weaver,R,407,100.0,407,Illinois State Board of Elections
+state_house,IL,93,0,IL-H-93,17073,Henry,Travis Weaver,R,7387,100.0,7387,Illinois State Board of Elections
+state_house,IL,93,0,IL-H-93,17095,Knox,Travis Weaver,R,2803,100.0,2803,Illinois State Board of Elections
+state_house,IL,93,0,IL-H-93,17143,Peoria,Travis Weaver,R,9109,100.0,9109,Illinois State Board of Elections
+state_house,IL,93,0,IL-H-93,17175,Stark,Travis Weaver,R,1272,100.0,1272,Illinois State Board of Elections
+state_house,IL,93,0,IL-H-93,17179,Tazewell,Travis Weaver,R,8788,100.0,8788,Illinois State Board of Elections
+state_house,IL,94,0,IL-H-94,17001,Adams,Joshua S. Higgins,R,911,100.0,911,Illinois State Board of Elections
+state_house,IL,94,0,IL-H-94,17057,Fulton,Joshua S. Higgins,R,8546,100.0,8546,Illinois State Board of Elections
+state_house,IL,94,0,IL-H-94,17067,Hancock,Joshua S. Higgins,R,5864,100.0,5864,Illinois State Board of Elections
+state_house,IL,94,0,IL-H-94,17071,Henderson,Joshua S. Higgins,R,2170,100.0,2170,Illinois State Board of Elections
+state_house,IL,94,0,IL-H-94,17095,Knox,Joshua S. Higgins,R,1532,100.0,1532,Illinois State Board of Elections
+state_house,IL,94,0,IL-H-94,17109,McDonough,Joshua S. Higgins,R,2888,100.0,2888,Illinois State Board of Elections
+state_house,IL,94,0,IL-H-94,17125,Mason,Joshua S. Higgins,R,3717,100.0,3717,Illinois State Board of Elections
+state_house,IL,94,0,IL-H-94,17131,Mercer,Joshua S. Higgins,R,3469,100.0,3469,Illinois State Board of Elections
+state_house,IL,94,0,IL-H-94,17143,Peoria,Joshua S. Higgins,R,41,100.0,41,Illinois State Board of Elections
+state_house,IL,94,0,IL-H-94,17161,Rock Island,Joshua S. Higgins,R,2477,100.0,2477,Illinois State Board of Elections
+state_house,IL,94,0,IL-H-94,17169,Schuyler,Joshua S. Higgins,R,460,100.0,460,Illinois State Board of Elections
+state_house,IL,94,0,IL-H-94,17179,Tazewell,Joshua S. Higgins,R,544,100.0,544,Illinois State Board of Elections
+state_house,IL,94,0,IL-H-94,17187,Warren,Joshua S. Higgins,R,728,100.0,728,Illinois State Board of Elections
+state_house,IL,95,0,IL-H-95,17021,Christian,Mike Coffey,R,1700,100.0,1700,Illinois State Board of Elections
+state_house,IL,95,0,IL-H-95,17115,Macon,Mike Coffey,R,232,100.0,232,Illinois State Board of Elections
+state_house,IL,95,0,IL-H-95,17167,Sangamon,Mike Coffey,R,31893,100.0,31893,Illinois State Board of Elections
+state_house,IL,96,0,IL-H-96,17021,Christian,Sue Scherer,D,292,100.0,292,Illinois State Board of Elections
+state_house,IL,96,0,IL-H-96,17115,Macon,Sue Scherer,D,10342,100.0,10342,Illinois State Board of Elections
+state_house,IL,96,0,IL-H-96,17167,Sangamon,Sue Scherer,D,13122,100.0,13122,Illinois State Board of Elections
+state_house,IL,97,0,IL-H-97,17093,Kendall,Jessica Dixon Heitman,D,3256,66.21,4918,Illinois State Board of Elections
+state_house,IL,97,0,IL-H-97,17093,Kendall,Gabby Shanahan,R,1662,33.79,4918,Illinois State Board of Elections
+state_house,IL,97,0,IL-H-97,17197,Will,Jessica Dixon Heitman,D,20668,60.77,34009,Illinois State Board of Elections
+state_house,IL,97,0,IL-H-97,17197,Will,Gabby Shanahan,R,13341,39.23,34009,Illinois State Board of Elections
+state_house,IL,98,0,IL-H-98,17197,Will,Natalie A. Manley,D,23977,69.77,34366,Illinois State Board of Elections
+state_house,IL,98,0,IL-H-98,17197,Will,Nona Parker,R,10389,30.23,34366,Illinois State Board of Elections
+state_house,IL,99,0,IL-H-99,17001,Adams,Kyle A. Moore,R,17966,100.0,17966,Illinois State Board of Elections
+state_house,IL,99,0,IL-H-99,17009,Brown,Kyle A. Moore,R,1391,100.0,1391,Illinois State Board of Elections
+state_house,IL,99,0,IL-H-99,17017,Cass,Kyle A. Moore,R,3235,100.0,3235,Illinois State Board of Elections
+state_house,IL,99,0,IL-H-99,17137,Morgan,Kyle A. Moore,R,6710,100.0,6710,Illinois State Board of Elections
+state_house,IL,99,0,IL-H-99,17169,Schuyler,Kyle A. Moore,R,2054,100.0,2054,Illinois State Board of Elections
+state_house,IL,100,0,IL-H-100,17001,Adams,"Christopher ""C.D."" Davidsmeyer",R,2252,100.0,2252,Illinois State Board of Elections
+state_house,IL,100,0,IL-H-100,17009,Brown,"Christopher ""C.D."" Davidsmeyer",R,315,100.0,315,Illinois State Board of Elections
+state_house,IL,100,0,IL-H-100,17013,Calhoun,"Christopher ""C.D."" Davidsmeyer",R,1803,100.0,1803,Illinois State Board of Elections
+state_house,IL,100,0,IL-H-100,17061,Greene,"Christopher ""C.D."" Davidsmeyer",R,4080,100.0,4080,Illinois State Board of Elections
+state_house,IL,100,0,IL-H-100,17083,Jersey,"Christopher ""C.D."" Davidsmeyer",R,7061,100.0,7061,Illinois State Board of Elections
+state_house,IL,100,0,IL-H-100,17117,Macoupin,"Christopher ""C.D."" Davidsmeyer",R,4627,100.0,4627,Illinois State Board of Elections
+state_house,IL,100,0,IL-H-100,17119,Madison,"Christopher ""C.D."" Davidsmeyer",R,8424,100.0,8424,Illinois State Board of Elections
+state_house,IL,100,0,IL-H-100,17137,Morgan,"Christopher ""C.D."" Davidsmeyer",R,2203,100.0,2203,Illinois State Board of Elections
+state_house,IL,100,0,IL-H-100,17149,Pike,"Christopher ""C.D."" Davidsmeyer",R,5132,100.0,5132,Illinois State Board of Elections
+state_house,IL,100,0,IL-H-100,17171,Scott,"Christopher ""C.D."" Davidsmeyer",R,1919,100.0,1919,Illinois State Board of Elections
+state_house,IL,101,0,IL-H-101,17019,Champaign,Chris G. Miller,R,8960,63.7,14065,Illinois State Board of Elections
+state_house,IL,101,0,IL-H-101,17019,Champaign,Douglas Fagan,D,5105,36.3,14065,Illinois State Board of Elections
+state_house,IL,101,0,IL-H-101,17029,Coles,Chris G. Miller,R,9069,60.32,15036,Illinois State Board of Elections
+state_house,IL,101,0,IL-H-101,17029,Coles,Douglas Fagan,D,5967,39.68,15036,Illinois State Board of Elections
+state_house,IL,101,0,IL-H-101,17041,Douglas,Chris G. Miller,R,4372,70.9,6166,Illinois State Board of Elections
+state_house,IL,101,0,IL-H-101,17041,Douglas,Douglas Fagan,D,1794,29.1,6166,Illinois State Board of Elections
+state_house,IL,101,0,IL-H-101,17053,Ford,Chris G. Miller,R,285,79.17,360,Illinois State Board of Elections
+state_house,IL,101,0,IL-H-101,17053,Ford,Douglas Fagan,D,75,20.83,360,Illinois State Board of Elections
+state_house,IL,101,0,IL-H-101,17139,Moultrie,Chris G. Miller,R,211,79.32,266,Illinois State Board of Elections
+state_house,IL,101,0,IL-H-101,17139,Moultrie,Douglas Fagan,D,55,20.68,266,Illinois State Board of Elections
+state_house,IL,101,0,IL-H-101,17183,Vermilion,Chris G. Miller,R,2780,76.8,3620,Illinois State Board of Elections
+state_house,IL,101,0,IL-H-101,17183,Vermilion,Douglas Fagan,D,840,23.2,3620,Illinois State Board of Elections
+state_house,IL,102,0,IL-H-102,17019,Champaign,Adam M. Niemerg,R,2599,100.0,2599,Illinois State Board of Elections
+state_house,IL,102,0,IL-H-102,17023,Clark,Adam M. Niemerg,R,5393,100.0,5393,Illinois State Board of Elections
+state_house,IL,102,0,IL-H-102,17029,Coles,Adam M. Niemerg,R,1375,100.0,1375,Illinois State Board of Elections
+state_house,IL,102,0,IL-H-102,17033,Crawford,Adam M. Niemerg,R,5765,100.0,5765,Illinois State Board of Elections
+state_house,IL,102,0,IL-H-102,17035,Cumberland,Adam M. Niemerg,R,3323,100.0,3323,Illinois State Board of Elections
+state_house,IL,102,0,IL-H-102,17041,Douglas,Adam M. Niemerg,R,123,100.0,123,Illinois State Board of Elections
+state_house,IL,102,0,IL-H-102,17045,Edgar,Adam M. Niemerg,R,4952,100.0,4952,Illinois State Board of Elections
+state_house,IL,102,0,IL-H-102,17049,Effingham,Adam M. Niemerg,R,1036,100.0,1036,Illinois State Board of Elections
+state_house,IL,102,0,IL-H-102,17079,Jasper,Adam M. Niemerg,R,3958,100.0,3958,Illinois State Board of Elections
+state_house,IL,102,0,IL-H-102,17101,Lawrence,Adam M. Niemerg,R,3773,100.0,3773,Illinois State Board of Elections
+state_house,IL,102,0,IL-H-102,17183,Vermilion,Adam M. Niemerg,R,3353,100.0,3353,Illinois State Board of Elections
+state_house,IL,103,0,IL-H-103,17019,Champaign,Carol Ammons,D,22874,94.15,24294,Illinois State Board of Elections
+state_house,IL,103,0,IL-H-103,17019,Champaign,Keith Cameron Smith,W,1420,5.85,24294,Illinois State Board of Elections
+state_house,IL,104,0,IL-H-104,17019,Champaign,Mary Catherine Roberson,D,13991,60.99,22941,Illinois State Board of Elections
+state_house,IL,104,0,IL-H-104,17019,Champaign,Brandun Schweizer,R,8950,39.01,22941,Illinois State Board of Elections
+state_house,IL,104,0,IL-H-104,17183,Vermilion,Brandun Schweizer,R,8993,61.9,14529,Illinois State Board of Elections
+state_house,IL,104,0,IL-H-104,17183,Vermilion,Mary Catherine Roberson,D,5536,38.1,14529,Illinois State Board of Elections
+state_house,IL,105,0,IL-H-105,17011,Bureau,Tim Ruestman,R,235,100.0,235,Illinois State Board of Elections
+state_house,IL,105,0,IL-H-105,17099,LaSalle,Tim Ruestman,R,738,100.0,738,Illinois State Board of Elections
+state_house,IL,105,0,IL-H-105,17105,Livingston,Tim Ruestman,R,4971,100.0,4971,Illinois State Board of Elections
+state_house,IL,105,0,IL-H-105,17113,McLean,Tim Ruestman,R,7550,100.0,7550,Illinois State Board of Elections
+state_house,IL,105,0,IL-H-105,17123,Marshall,Tim Ruestman,R,3572,100.0,3572,Illinois State Board of Elections
+state_house,IL,105,0,IL-H-105,17143,Peoria,Tim Ruestman,R,327,100.0,327,Illinois State Board of Elections
+state_house,IL,105,0,IL-H-105,17155,Putnam,Tim Ruestman,R,1742,100.0,1742,Illinois State Board of Elections
+state_house,IL,105,0,IL-H-105,17179,Tazewell,Tim Ruestman,R,6360,100.0,6360,Illinois State Board of Elections
+state_house,IL,105,0,IL-H-105,17203,Woodford,Tim Ruestman,R,8220,100.0,8220,Illinois State Board of Elections
+state_house,IL,106,0,IL-H-106,17053,Ford,Jason R. Bunting,R,3786,100.0,3786,Illinois State Board of Elections
+state_house,IL,106,0,IL-H-106,17063,Grundy,Jason R. Bunting,R,7679,100.0,7679,Illinois State Board of Elections
+state_house,IL,106,0,IL-H-106,17075,Iroquois,Jason R. Bunting,R,8750,100.0,8750,Illinois State Board of Elections
+state_house,IL,106,0,IL-H-106,17099,LaSalle,Jason R. Bunting,R,5195,100.0,5195,Illinois State Board of Elections
+state_house,IL,106,0,IL-H-106,17105,Livingston,Jason R. Bunting,R,5638,100.0,5638,Illinois State Board of Elections
+state_house,IL,106,0,IL-H-106,17113,McLean,Jason R. Bunting,R,713,100.0,713,Illinois State Board of Elections
+state_house,IL,106,0,IL-H-106,17197,Will,Jason R. Bunting,R,236,100.0,236,Illinois State Board of Elections
+state_house,IL,107,0,IL-H-107,17021,Christian,Brad Halbrook,R,6673,100.0,6673,Illinois State Board of Elections
+state_house,IL,107,0,IL-H-107,17035,Cumberland,Brad Halbrook,R,943,100.0,943,Illinois State Board of Elections
+state_house,IL,107,0,IL-H-107,17049,Effingham,Brad Halbrook,R,11273,100.0,11273,Illinois State Board of Elections
+state_house,IL,107,0,IL-H-107,17115,Macon,Brad Halbrook,R,4284,100.0,4284,Illinois State Board of Elections
+state_house,IL,107,0,IL-H-107,17135,Montgomery,Brad Halbrook,R,1236,100.0,1236,Illinois State Board of Elections
+state_house,IL,107,0,IL-H-107,17139,Moultrie,Brad Halbrook,R,4024,100.0,4024,Illinois State Board of Elections
+state_house,IL,107,0,IL-H-107,17173,Shelby,Brad Halbrook,R,7411,100.0,7411,Illinois State Board of Elections
+state_house,IL,108,0,IL-H-108,17021,Christian,Wayne A. Rosenthal,R,771,100.0,771,Illinois State Board of Elections
+state_house,IL,108,0,IL-H-108,17117,Macoupin,Wayne A. Rosenthal,R,9402,100.0,9402,Illinois State Board of Elections
+state_house,IL,108,0,IL-H-108,17129,Menard,Wayne A. Rosenthal,R,4009,100.0,4009,Illinois State Board of Elections
+state_house,IL,108,0,IL-H-108,17135,Montgomery,Wayne A. Rosenthal,R,6753,100.0,6753,Illinois State Board of Elections
+state_house,IL,108,0,IL-H-108,17167,Sangamon,Wayne A. Rosenthal,R,14175,100.0,14175,Illinois State Board of Elections
+state_house,IL,109,0,IL-H-109,17005,Bond,Charlie Meier,R,4072,100.0,4072,Illinois State Board of Elections
+state_house,IL,109,0,IL-H-109,17027,Clinton,Charlie Meier,R,8041,100.0,8041,Illinois State Board of Elections
+state_house,IL,109,0,IL-H-109,17119,Madison,Charlie Meier,R,18730,100.0,18730,Illinois State Board of Elections
+state_house,IL,109,0,IL-H-109,17163,St. Clair,Charlie Meier,R,2447,100.0,2447,Illinois State Board of Elections
+state_house,IL,109,0,IL-H-109,17189,Washington,Charlie Meier,R,3857,100.0,3857,Illinois State Board of Elections
+state_house,IL,110,0,IL-H-110,17005,Bond,Blaine Wilhour,R,965,100.0,965,Illinois State Board of Elections
+state_house,IL,110,0,IL-H-110,17025,Clay,Blaine Wilhour,R,4955,100.0,4955,Illinois State Board of Elections
+state_house,IL,110,0,IL-H-110,17027,Clinton,Blaine Wilhour,R,4282,100.0,4282,Illinois State Board of Elections
+state_house,IL,110,0,IL-H-110,17049,Effingham,Blaine Wilhour,R,1353,100.0,1353,Illinois State Board of Elections
+state_house,IL,110,0,IL-H-110,17051,Fayette,Blaine Wilhour,R,6907,100.0,6907,Illinois State Board of Elections
+state_house,IL,110,0,IL-H-110,17121,Marion,Blaine Wilhour,R,11218,100.0,11218,Illinois State Board of Elections
+state_house,IL,110,0,IL-H-110,17135,Montgomery,Blaine Wilhour,R,359,100.0,359,Illinois State Board of Elections
+state_house,IL,110,0,IL-H-110,17159,Richland,Blaine Wilhour,R,4713,100.0,4713,Illinois State Board of Elections
+state_house,IL,111,0,IL-H-111,17119,Madison,Amy Elik,R,19582,55.12,35527,Illinois State Board of Elections
+state_house,IL,111,0,IL-H-111,17119,Madison,"Rosetta ""Rosie"" Brown",D,15945,44.88,35527,Illinois State Board of Elections
+state_house,IL,112,0,IL-H-112,17119,Madison,Katie Stuart,D,16695,62.56,26688,Illinois State Board of Elections
+state_house,IL,112,0,IL-H-112,17119,Madison,Jimmy Ford,R,9993,37.44,26688,Illinois State Board of Elections
+state_house,IL,112,0,IL-H-112,17163,St. Clair,Katie Stuart,D,8424,62.33,13515,Illinois State Board of Elections
+state_house,IL,112,0,IL-H-112,17163,St. Clair,Jimmy Ford,R,5091,37.67,13515,Illinois State Board of Elections
+state_house,IL,113,0,IL-H-113,17119,Madison,Jay C. Hoffman,D,1175,100.0,1175,Illinois State Board of Elections
+state_house,IL,113,0,IL-H-113,17163,St. Clair,Jay C. Hoffman,D,29273,100.0,29273,Illinois State Board of Elections
+state_house,IL,114,0,IL-H-114,17163,St. Clair,George McClellan Jr.,D,18309,51.02,35888,Illinois State Board of Elections
+state_house,IL,114,0,IL-H-114,17163,St. Clair,Kevin Schmidt,R,17579,48.98,35888,Illinois State Board of Elections
+state_house,IL,115,0,IL-H-115,17077,Jackson,David H. Friess,R,4757,100.0,4757,Illinois State Board of Elections
+state_house,IL,115,0,IL-H-115,17133,Monroe,David H. Friess,R,12397,100.0,12397,Illinois State Board of Elections
+state_house,IL,115,0,IL-H-115,17145,Perry,David H. Friess,R,5920,100.0,5920,Illinois State Board of Elections
+state_house,IL,115,0,IL-H-115,17157,Randolph,David H. Friess,R,9174,100.0,9174,Illinois State Board of Elections
+state_house,IL,115,0,IL-H-115,17163,St. Clair,David H. Friess,R,969,100.0,969,Illinois State Board of Elections
+state_house,IL,115,0,IL-H-115,17189,Washington,David H. Friess,R,987,100.0,987,Illinois State Board of Elections
+state_house,IL,116,0,IL-H-116,17047,Edwards,Dave Severin,R,2325,100.0,2325,Illinois State Board of Elections
+state_house,IL,116,0,IL-H-116,17055,Franklin,Dave Severin,R,6002,100.0,6002,Illinois State Board of Elections
+state_house,IL,116,0,IL-H-116,17065,Hamilton,Dave Severin,R,2289,100.0,2289,Illinois State Board of Elections
+state_house,IL,116,0,IL-H-116,17081,Jefferson,Dave Severin,R,10548,100.0,10548,Illinois State Board of Elections
+state_house,IL,116,0,IL-H-116,17121,Marion,Dave Severin,R,104,100.0,104,Illinois State Board of Elections
+state_house,IL,116,0,IL-H-116,17185,Wabash,Dave Severin,R,3377,100.0,3377,Illinois State Board of Elections
+state_house,IL,116,0,IL-H-116,17189,Washington,Dave Severin,R,34,100.0,34,Illinois State Board of Elections
+state_house,IL,116,0,IL-H-116,17191,Wayne,Dave Severin,R,5938,100.0,5938,Illinois State Board of Elections
+state_house,IL,116,0,IL-H-116,17193,White,Dave Severin,R,3308,100.0,3308,Illinois State Board of Elections
+state_house,IL,117,0,IL-H-117,17055,Franklin,Patrick Windhorst,R,4903,100.0,4903,Illinois State Board of Elections
+state_house,IL,117,0,IL-H-117,17055,Franklin,Jeff W Mendenhall,W,0,0.0,4903,Illinois State Board of Elections
+state_house,IL,117,0,IL-H-117,17059,Gallatin,Patrick Windhorst,R,1657,100.0,1657,Illinois State Board of Elections
+state_house,IL,117,0,IL-H-117,17059,Gallatin,Jeff W Mendenhall,W,0,0.0,1657,Illinois State Board of Elections
+state_house,IL,117,0,IL-H-117,17065,Hamilton,Patrick Windhorst,R,530,100.0,530,Illinois State Board of Elections
+state_house,IL,117,0,IL-H-117,17065,Hamilton,Jeff W Mendenhall,W,0,0.0,530,Illinois State Board of Elections
+state_house,IL,117,0,IL-H-117,17069,Hardin,Patrick Windhorst,R,1220,100.0,1220,Illinois State Board of Elections
+state_house,IL,117,0,IL-H-117,17069,Hardin,Jeff W Mendenhall,W,0,0.0,1220,Illinois State Board of Elections
+state_house,IL,117,0,IL-H-117,17087,Johnson,Patrick Windhorst,R,4086,100.0,4086,Illinois State Board of Elections
+state_house,IL,117,0,IL-H-117,17087,Johnson,Jeff W Mendenhall,W,0,0.0,4086,Illinois State Board of Elections
+state_house,IL,117,0,IL-H-117,17127,Massac,Patrick Windhorst,R,3934,100.0,3934,Illinois State Board of Elections
+state_house,IL,117,0,IL-H-117,17127,Massac,Jeff W Mendenhall,W,0,0.0,3934,Illinois State Board of Elections
+state_house,IL,117,0,IL-H-117,17151,Pope,Patrick Windhorst,R,1405,100.0,1405,Illinois State Board of Elections
+state_house,IL,117,0,IL-H-117,17151,Pope,Jeff W Mendenhall,W,0,0.0,1405,Illinois State Board of Elections
+state_house,IL,117,0,IL-H-117,17165,Saline,Patrick Windhorst,R,6406,100.0,6406,Illinois State Board of Elections
+state_house,IL,117,0,IL-H-117,17165,Saline,Jeff W Mendenhall,W,0,0.0,6406,Illinois State Board of Elections
+state_house,IL,117,0,IL-H-117,17193,White,Patrick Windhorst,R,1146,100.0,1146,Illinois State Board of Elections
+state_house,IL,117,0,IL-H-117,17193,White,Jeff W Mendenhall,W,0,0.0,1146,Illinois State Board of Elections
+state_house,IL,117,0,IL-H-117,17199,Williamson,Patrick Windhorst,R,7648,100.0,7648,Illinois State Board of Elections
+state_house,IL,117,0,IL-H-117,17199,Williamson,Jeff W Mendenhall,W,0,0.0,7648,Illinois State Board of Elections
+state_house,IL,118,0,IL-H-118,17003,Alexander,Scott Doody,R,902,55.68,1620,Illinois State Board of Elections
+state_house,IL,118,0,IL-H-118,17003,Alexander,"Homer ""Chip"" Markel",D,718,44.32,1620,Illinois State Board of Elections
+state_house,IL,118,0,IL-H-118,17077,Jackson,"Homer ""Chip"" Markel",D,7890,68.35,11543,Illinois State Board of Elections
+state_house,IL,118,0,IL-H-118,17077,Jackson,Scott Doody,R,3653,31.65,11543,Illinois State Board of Elections
+state_house,IL,118,0,IL-H-118,17153,Pulaski,Scott Doody,R,1524,70.04,2176,Illinois State Board of Elections
+state_house,IL,118,0,IL-H-118,17153,Pulaski,"Homer ""Chip"" Markel",D,652,29.96,2176,Illinois State Board of Elections
+state_house,IL,118,0,IL-H-118,17181,Union,Scott Doody,R,4263,68.56,6218,Illinois State Board of Elections
+state_house,IL,118,0,IL-H-118,17181,Union,"Homer ""Chip"" Markel",D,1955,31.44,6218,Illinois State Board of Elections
+state_house,IL,118,0,IL-H-118,17199,Williamson,Scott Doody,R,8864,58.45,15164,Illinois State Board of Elections
+state_house,IL,118,0,IL-H-118,17199,Williamson,"Homer ""Chip"" Markel",D,6300,41.55,15164,Illinois State Board of Elections
 state_house,IN,1,0,IN-H-1,18089,Lake,Carolyn B. Jackson,D,11608,100.0,11608,civicAPI
 state_house,IN,2,0,IN-H-2,18089,Lake,"Earl Harris, Jr.",D,12498,100.0,12498,civicAPI
 state_house,IN,3,0,IN-H-3,18089,Lake,Ragen Hatcher,D,12715,100.0,12715,civicAPI
 state_house,IN,4,0,IN-H-4,18127,Porter,Ryan Kominakis,D,13662,54.35,25138,civicAPI
 state_house,IN,4,0,IN-H-4,18127,Porter,Ed Soliday,R,10422,41.46,25138,civicAPI
 state_house,IN,4,0,IN-H-4,18127,Porter,Travis Gearhart,L,1054,4.19,25138,civicAPI
-state_house,IN,7,0,IN-H-7,18091,LaPorte,Jake Teshka,R,327,57.47,569,civicAPI
-state_house,IN,7,0,IN-H-7,18091,LaPorte,Oliver Davis,D,242,42.53,569,civicAPI
-state_house,IN,7,0,IN-H-7,18099,Marshall,Jake Teshka,R,252,65.8,383,civicAPI
-state_house,IN,7,0,IN-H-7,18099,Marshall,Oliver Davis,D,131,34.2,383,civicAPI
+state_house,IN,7,0,IN-H-7,18091,LaPorte,Jake Teshka,R,327,57.47,569,Indiana Election Division
+state_house,IN,7,0,IN-H-7,18091,LaPorte,Oliver Davis,D,242,42.53,569,Indiana Election Division
+state_house,IN,7,0,IN-H-7,18099,Marshall,Jake Teshka,R,252,65.8,383,Indiana Election Division
+state_house,IN,7,0,IN-H-7,18099,Marshall,Oliver Davis,D,131,34.2,383,Indiana Election Division
+state_house,IN,7,0,IN-H-7,18141,St. Joseph,Jake Teshka,R,9883,50.09,19729,Indiana Election Division
+state_house,IN,7,0,IN-H-7,18141,St. Joseph,Oliver Davis,D,9846,49.91,19729,Indiana Election Division
 state_house,IN,9,0,IN-H-9,18091,LaPorte,Randy Novak,D,8427,63.8,13208,civicAPI
 state_house,IN,9,0,IN-H-9,18091,LaPorte,Chris Cleveland,R,4781,36.2,13208,civicAPI
 state_house,IN,9,0,IN-H-9,18127,Porter,Randy Novak,D,4532,56.27,8054,civicAPI
@@ -45014,8 +45378,10 @@ state_house,IN,20,0,IN-H-20,18091,LaPorte,Jim Pressel,R,9102,51.85,17556,civicAP
 state_house,IN,20,0,IN-H-20,18091,LaPorte,Laura Liskey,D,8454,48.15,17556,civicAPI
 state_house,IN,20,0,IN-H-20,18149,Starke,Jim Pressel,R,1111,68.12,1631,civicAPI
 state_house,IN,20,0,IN-H-20,18149,Starke,Laura Liskey,D,520,31.88,1631,civicAPI
-state_house,IN,21,0,IN-H-21,18039,Elkhart,Timothy Wesco,R,6755,58.66,11515,civicAPI
-state_house,IN,21,0,IN-H-21,18039,Elkhart,Charles Burkley,D,4760,41.34,11515,civicAPI
+state_house,IN,21,0,IN-H-21,18039,Elkhart,Timothy Wesco,R,6755,58.66,11515,Indiana Election Division
+state_house,IN,21,0,IN-H-21,18039,Elkhart,Charles Burkley,D,4760,41.34,11515,Indiana Election Division
+state_house,IN,21,0,IN-H-21,18141,St. Joseph,Timothy Wesco,R,875,57.0,1535,Indiana Election Division
+state_house,IN,21,0,IN-H-21,18141,St. Joseph,Charles Burkley,D,660,43.0,1535,Indiana Election Division
 state_house,IN,22,0,IN-H-22,18085,Kosciusko,Craig Snow,R,12247,100.0,12247,civicAPI
 state_house,IN,22,0,IN-H-22,18169,Wabash,Craig Snow,R,469,100.0,469,civicAPI
 state_house,IN,23,0,IN-H-23,18017,Cass,Ethan Manning,R,5201,63.2,8229,civicAPI
@@ -45364,238 +45730,291 @@ state_house,IN,97,0,IN-H-97,18097,Marion,Mark A Renholzberger,L,1540,16.18,9516,
 state_house,IN,98,0,IN-H-98,18097,Marion,Robin Shackleford,D,12019,100.0,12019,civicAPI
 state_house,IN,99,0,IN-H-99,18097,Marion,Vanessa J Summers,D,11806,100.0,11806,civicAPI
 state_house,IN,100,0,IN-H-100,18097,Marion,Blake Johnson,D,15115,100.0,15115,civicAPI
-state_house,KY,1,0,KY-H-1,21007,Ballard,Steven Jack Rudy,R,0,0,0,civicAPI
-state_house,KY,1,0,KY-H-1,21007,Ballard,Write-in,W,0,0,0,civicAPI
-state_house,KY,1,0,KY-H-1,21039,Carlisle,Steven Jack Rudy,R,0,0,0,civicAPI
-state_house,KY,1,0,KY-H-1,21039,Carlisle,Write-in,W,0,0,0,civicAPI
-state_house,KY,1,0,KY-H-1,21075,Fulton,Steven Jack Rudy,R,0,0,0,civicAPI
-state_house,KY,1,0,KY-H-1,21075,Fulton,Write-in,W,0,0,0,civicAPI
-state_house,KY,1,0,KY-H-1,21105,Hickman,Steven Jack Rudy,R,0,0,0,civicAPI
-state_house,KY,1,0,KY-H-1,21105,Hickman,Write-in,W,0,0,0,civicAPI
-state_house,KY,1,0,KY-H-1,21145,McCracken,Steven Jack Rudy,R,0,0,0,civicAPI
-state_house,KY,1,0,KY-H-1,21145,McCracken,Write-in,W,0,0,0,civicAPI
-state_house,KY,2,0,KY-H-2,21083,Graves,Kim Holloway,R,0,0,0,civicAPI
-state_house,KY,2,0,KY-H-2,21083,Graves,Write-in,W,0,0,0,civicAPI
-state_house,KY,2,0,KY-H-2,21145,McCracken,Kim Holloway,R,0,0,0,civicAPI
-state_house,KY,2,0,KY-H-2,21145,McCracken,Write-in,W,0,0,0,civicAPI
-state_house,KY,4,0,KY-H-4,21107,Hopkins,D. Wade Williams,R,0,0,0,civicAPI
-state_house,KY,4,0,KY-H-4,21107,Hopkins,Write-in,W,0,0,0,civicAPI
-state_house,KY,5,0,KY-H-5,21035,Calloway,Mary Beth Imes,R,0,0,0,civicAPI
-state_house,KY,5,0,KY-H-5,21035,Calloway,Write-in,W,0,0,0,civicAPI
-state_house,KY,5,0,KY-H-5,21221,Trigg,Mary Beth Imes,R,0,0,0,civicAPI
-state_house,KY,5,0,KY-H-5,21221,Trigg,Write-in,W,0,0,0,civicAPI
-state_house,KY,6,0,KY-H-6,21143,Lyon,Chris Freeland,R,0,0,0,civicAPI
-state_house,KY,6,0,KY-H-6,21143,Lyon,Write-in,W,0,0,0,civicAPI
-state_house,KY,6,0,KY-H-6,21145,McCracken,Chris Freeland,R,0,0,0,civicAPI
-state_house,KY,6,0,KY-H-6,21145,McCracken,Write-in,W,0,0,0,civicAPI
-state_house,KY,6,0,KY-H-6,21157,Marshall,Chris Freeland,R,0,0,0,civicAPI
-state_house,KY,6,0,KY-H-6,21157,Marshall,Write-in,W,0,0,0,civicAPI
-state_house,KY,8,0,KY-H-8,21033,Caldwell,Walker Wood Thomas,R,0,0,0,civicAPI
-state_house,KY,8,0,KY-H-8,21033,Caldwell,Write-in,W,0,0,0,civicAPI
-state_house,KY,8,0,KY-H-8,21047,Christian,Walker Wood Thomas,R,0,0,0,civicAPI
-state_house,KY,8,0,KY-H-8,21047,Christian,Write-in,W,0,0,0,civicAPI
-state_house,KY,8,0,KY-H-8,21221,Trigg,Walker Wood Thomas,R,0,0,0,civicAPI
-state_house,KY,8,0,KY-H-8,21221,Trigg,Write-in,W,0,0,0,civicAPI
-state_house,KY,9,0,KY-H-9,21047,Christian,Myron B. Dossett,R,0,0,0,civicAPI
-state_house,KY,9,0,KY-H-9,21047,Christian,Write-in,W,0,0,0,civicAPI
-state_house,KY,12,0,KY-H-12,21055,Crittenden,Jim Gooch Jr.,R,0,0,0,civicAPI
-state_house,KY,12,0,KY-H-12,21055,Crittenden,Write-in,W,0,0,0,civicAPI
-state_house,KY,12,0,KY-H-12,21149,McLean,Jim Gooch Jr.,R,0,0,0,civicAPI
-state_house,KY,12,0,KY-H-12,21149,McLean,Write-in,W,0,0,0,civicAPI
-state_house,KY,12,0,KY-H-12,21225,Union,Jim Gooch Jr.,R,0,0,0,civicAPI
-state_house,KY,12,0,KY-H-12,21225,Union,Write-in,W,0,0,0,civicAPI
-state_house,KY,12,0,KY-H-12,21233,Webster,Jim Gooch Jr.,R,0,0,0,civicAPI
-state_house,KY,12,0,KY-H-12,21233,Webster,Write-in,W,0,0,0,civicAPI
-state_house,KY,16,0,KY-H-16,21047,Christian,Jason Petrie,R,0,0,0,civicAPI
-state_house,KY,16,0,KY-H-16,21047,Christian,Write-in,W,0,0,0,civicAPI
-state_house,KY,16,0,KY-H-16,21141,Logan,Jason Petrie,R,0,0,0,civicAPI
-state_house,KY,16,0,KY-H-16,21141,Logan,Write-in,W,0,0,0,civicAPI
-state_house,KY,16,0,KY-H-16,21219,Todd,Jason Petrie,R,0,0,0,civicAPI
-state_house,KY,16,0,KY-H-16,21219,Todd,Write-in,W,0,0,0,civicAPI
-state_house,KY,17,0,KY-H-17,21227,Warren,Robert B. Duvall,R,0,0,0,civicAPI
-state_house,KY,17,0,KY-H-17,21227,Warren,Write-in,W,0,0,0,civicAPI
-state_house,KY,18,0,KY-H-18,21085,Grayson,Samara Heavrin,R,0,0,0,civicAPI
-state_house,KY,18,0,KY-H-18,21085,Grayson,Write-in,W,0,0,0,civicAPI
-state_house,KY,18,0,KY-H-18,21093,Hardin,Samara Heavrin,R,0,0,0,civicAPI
-state_house,KY,18,0,KY-H-18,21093,Hardin,Write-in,W,0,0,0,civicAPI
-state_house,KY,19,0,KY-H-19,21061,Edmonson,Michael Lee Meredith,R,0,0,0,civicAPI
-state_house,KY,19,0,KY-H-19,21061,Edmonson,Write-in,W,0,0,0,civicAPI
-state_house,KY,19,0,KY-H-19,21227,Warren,Michael Lee Meredith,R,0,0,0,civicAPI
-state_house,KY,19,0,KY-H-19,21227,Warren,Write-in,W,0,0,0,civicAPI
-state_house,KY,20,0,KY-H-20,21227,Warren,Kevin Jackson,R,0,0,0,civicAPI
-state_house,KY,20,0,KY-H-20,21227,Warren,Write-in,W,0,0,0,civicAPI
-state_house,KY,21,0,KY-H-21,21001,Adair,Amy Neighbors,R,0,0,0,civicAPI
-state_house,KY,21,0,KY-H-21,21001,Adair,Write-in,W,0,0,0,civicAPI
-state_house,KY,21,0,KY-H-21,21057,Cumberland,Amy Neighbors,R,0,0,0,civicAPI
-state_house,KY,21,0,KY-H-21,21057,Cumberland,Write-in,W,0,0,0,civicAPI
-state_house,KY,21,0,KY-H-21,21169,Metcalfe,Amy Neighbors,R,0,0,0,civicAPI
-state_house,KY,21,0,KY-H-21,21169,Metcalfe,Write-in,W,0,0,0,civicAPI
-state_house,KY,21,0,KY-H-21,21171,Monroe,Amy Neighbors,R,0,0,0,civicAPI
-state_house,KY,21,0,KY-H-21,21171,Monroe,Write-in,W,0,0,0,civicAPI
-state_house,KY,22,0,KY-H-22,21003,Allen,Shawn McPherson,R,0,0,0,civicAPI
-state_house,KY,22,0,KY-H-22,21003,Allen,Write-in,W,0,0,0,civicAPI
-state_house,KY,22,0,KY-H-22,21213,Simpson,Shawn McPherson,R,0,0,0,civicAPI
-state_house,KY,22,0,KY-H-22,21213,Simpson,Write-in,W,0,0,0,civicAPI
-state_house,KY,22,0,KY-H-22,21227,Warren,Shawn McPherson,R,0,0,0,civicAPI
-state_house,KY,22,0,KY-H-22,21227,Warren,Write-in,W,0,0,0,civicAPI
-state_house,KY,23,0,KY-H-23,21009,Barren,Steve Riley,R,0,0,0,civicAPI
-state_house,KY,23,0,KY-H-23,21009,Barren,Write-in,W,0,0,0,civicAPI
-state_house,KY,26,0,KY-H-26,21029,Bullitt,Peyton Griffee,R,0,0,0,civicAPI
-state_house,KY,26,0,KY-H-26,21029,Bullitt,Write-in,W,0,0,0,civicAPI
-state_house,KY,26,0,KY-H-26,21093,Hardin,Peyton Griffee,R,0,0,0,civicAPI
-state_house,KY,26,0,KY-H-26,21093,Hardin,Write-in,W,0,0,0,civicAPI
-state_house,KY,30,0,KY-H-30,21111,Jefferson,Mitra Subedi,D,0,0,0,civicAPI
-state_house,KY,30,0,KY-H-30,21111,Jefferson,Write-in,W,0,0,0,civicAPI
-state_house,KY,32,0,KY-H-32,21111,Jefferson,Tina Bojanowski,D,0,0,0,civicAPI
-state_house,KY,32,0,KY-H-32,21111,Jefferson,Write-in,W,0,0,0,civicAPI
-state_house,KY,37,0,KY-H-37,21029,Bullitt,Emily Myers Callaway,R,0,0,0,civicAPI
-state_house,KY,37,0,KY-H-37,21029,Bullitt,Write-in,W,0,0,0,civicAPI
-state_house,KY,37,0,KY-H-37,21111,Jefferson,Emily Myers Callaway,R,0,0,0,civicAPI
-state_house,KY,37,0,KY-H-37,21111,Jefferson,Write-in,W,0,0,0,civicAPI
-state_house,KY,40,0,KY-H-40,21111,Jefferson,Nima Kulkarni,D,0,0,0,civicAPI
-state_house,KY,40,0,KY-H-40,21111,Jefferson,Write-in,W,0,0,0,civicAPI
-state_house,KY,41,0,KY-H-41,21111,Jefferson,Mary Lou Marzian,D,0,0,0,civicAPI
-state_house,KY,41,0,KY-H-41,21111,Jefferson,Write-in,W,0,0,0,civicAPI
-state_house,KY,42,0,KY-H-42,21111,Jefferson,Joshua Watkins,D,0,0,0,civicAPI
-state_house,KY,42,0,KY-H-42,21111,Jefferson,Write-in,W,0,0,0,civicAPI
-state_house,KY,44,0,KY-H-44,21111,Jefferson,Kenya Wade,D,0,0,0,civicAPI
-state_house,KY,44,0,KY-H-44,21111,Jefferson,Write-in,W,0,0,0,civicAPI
-state_house,KY,47,0,KY-H-47,21041,Carroll,Felicia Rabourn,R,0,0,0,civicAPI
-state_house,KY,47,0,KY-H-47,21041,Carroll,Write-in,W,0,0,0,civicAPI
-state_house,KY,47,0,KY-H-47,21103,Henry,Felicia Rabourn,R,0,0,0,civicAPI
-state_house,KY,47,0,KY-H-47,21103,Henry,Write-in,W,0,0,0,civicAPI
-state_house,KY,47,0,KY-H-47,21187,Owen,Felicia Rabourn,R,0,0,0,civicAPI
-state_house,KY,47,0,KY-H-47,21187,Owen,Write-in,W,0,0,0,civicAPI
-state_house,KY,47,0,KY-H-47,21223,Trimble,Felicia Rabourn,R,0,0,0,civicAPI
-state_house,KY,47,0,KY-H-47,21223,Trimble,Write-in,W,0,0,0,civicAPI
-state_house,KY,49,0,KY-H-49,21029,Bullitt,Thomas Huff,R,0,0,0,civicAPI
-state_house,KY,49,0,KY-H-49,21029,Bullitt,Write-in,W,0,0,0,civicAPI
-state_house,KY,51,0,KY-H-51,21155,Marion,"Michael ""Sarge"" Pollock",R,0,0,0,civicAPI
-state_house,KY,51,0,KY-H-51,21155,Marion,Write-in,W,0,0,0,civicAPI
-state_house,KY,51,0,KY-H-51,21217,Taylor,"Michael ""Sarge"" Pollock",R,0,0,0,civicAPI
-state_house,KY,51,0,KY-H-51,21217,Taylor,Write-in,W,0,0,0,civicAPI
-state_house,KY,52,0,KY-H-52,21147,McCreary,Kevin G. Jones,R,0,0,0,civicAPI
-state_house,KY,52,0,KY-H-52,21147,McCreary,Write-in,W,0,0,0,civicAPI
-state_house,KY,52,0,KY-H-52,21199,Pulaski,Kevin G. Jones,R,0,0,0,civicAPI
-state_house,KY,52,0,KY-H-52,21199,Pulaski,Write-in,W,0,0,0,civicAPI
-state_house,KY,52,0,KY-H-52,21231,Wayne,Kevin G. Jones,R,0,0,0,civicAPI
-state_house,KY,52,0,KY-H-52,21231,Wayne,Write-in,W,0,0,0,civicAPI
-state_house,KY,53,0,KY-H-53,21005,Anderson,James Allen Tipton,R,0,0,0,civicAPI
-state_house,KY,53,0,KY-H-53,21005,Anderson,Write-in,W,0,0,0,civicAPI
-state_house,KY,53,0,KY-H-53,21215,Spencer,James Allen Tipton,R,0,0,0,civicAPI
-state_house,KY,53,0,KY-H-53,21215,Spencer,Write-in,W,0,0,0,civicAPI
-state_house,KY,54,0,KY-H-54,21021,Boyle,Daniel B. Elliott,R,0,0,0,civicAPI
-state_house,KY,54,0,KY-H-54,21021,Boyle,Write-in,W,0,0,0,civicAPI
-state_house,KY,54,0,KY-H-54,21045,Casey,Daniel B. Elliott,R,0,0,0,civicAPI
-state_house,KY,54,0,KY-H-54,21045,Casey,Write-in,W,0,0,0,civicAPI
-state_house,KY,57,0,KY-H-57,21073,Franklin,Erika Hancock,D,0,0,0,civicAPI
-state_house,KY,57,0,KY-H-57,21073,Franklin,Write-in,W,0,0,0,civicAPI
-state_house,KY,61,0,KY-H-61,21015,Boone,Savannah Maddox,R,0,0,0,civicAPI
-state_house,KY,61,0,KY-H-61,21015,Boone,Write-in,W,0,0,0,civicAPI
-state_house,KY,61,0,KY-H-61,21077,Gallatin,Savannah Maddox,R,0,0,0,civicAPI
-state_house,KY,61,0,KY-H-61,21077,Gallatin,Write-in,W,0,0,0,civicAPI
-state_house,KY,61,0,KY-H-61,21081,Grant,Savannah Maddox,R,0,0,0,civicAPI
-state_house,KY,61,0,KY-H-61,21081,Grant,Write-in,W,0,0,0,civicAPI
-state_house,KY,61,0,KY-H-61,21117,Kenton,Savannah Maddox,R,0,0,0,civicAPI
-state_house,KY,61,0,KY-H-61,21117,Kenton,Write-in,W,0,0,0,civicAPI
-state_house,KY,63,0,KY-H-63,21015,Boone,Cole Cuzick,R,0,0,0,civicAPI
-state_house,KY,63,0,KY-H-63,21015,Boone,Write-in,W,0,0,0,civicAPI
-state_house,KY,63,0,KY-H-63,21117,Kenton,Cole Cuzick,R,0,0,0,civicAPI
-state_house,KY,63,0,KY-H-63,21117,Kenton,Write-in,W,0,0,0,civicAPI
-state_house,KY,71,0,KY-H-71,21125,Laurel,Josh Bray,R,1004,99.01,1014,civicAPI
-state_house,KY,71,0,KY-H-71,21125,Laurel,Write-in,W,10,0.99,1014,civicAPI
-state_house,KY,71,0,KY-H-71,21151,Madison,Josh Bray,R,0,0,0,civicAPI
-state_house,KY,71,0,KY-H-71,21151,Madison,Write-in,W,0,0,0,civicAPI
-state_house,KY,71,0,KY-H-71,21199,Pulaski,Josh Bray,R,0,0,0,civicAPI
-state_house,KY,71,0,KY-H-71,21199,Pulaski,Write-in,W,0,0,0,civicAPI
-state_house,KY,71,0,KY-H-71,21203,Rockcastle,Josh Bray,R,0,0,0,civicAPI
-state_house,KY,71,0,KY-H-71,21203,Rockcastle,Write-in,W,0,0,0,civicAPI
-state_house,KY,72,0,KY-H-72,21017,Bourbon,Matthew R. Koch,R,0,0,0,civicAPI
-state_house,KY,72,0,KY-H-72,21017,Bourbon,Write-in,W,0,0,0,civicAPI
-state_house,KY,72,0,KY-H-72,21069,Fleming,Matthew R. Koch,R,0,0,0,civicAPI
-state_house,KY,72,0,KY-H-72,21069,Fleming,Write-in,W,0,0,0,civicAPI
-state_house,KY,72,0,KY-H-72,21181,Nicholas,Matthew R. Koch,R,0,0,0,civicAPI
-state_house,KY,72,0,KY-H-72,21181,Nicholas,Write-in,W,0,0,0,civicAPI
-state_house,KY,74,0,KY-H-74,21011,Bath,David F. Charles,R,0,0,0,civicAPI
-state_house,KY,74,0,KY-H-74,21011,Bath,Write-in,W,0,0,0,civicAPI
-state_house,KY,74,0,KY-H-74,21165,Menifee,David F. Charles,R,0,0,0,civicAPI
-state_house,KY,74,0,KY-H-74,21165,Menifee,Write-in,W,0,0,0,civicAPI
-state_house,KY,74,0,KY-H-74,21173,Montgomery,David F. Charles,R,0,0,0,civicAPI
-state_house,KY,74,0,KY-H-74,21173,Montgomery,Write-in,W,0,0,0,civicAPI
-state_house,KY,78,0,KY-H-78,21015,Boone,Mark Hart,R,0,0,0,civicAPI
-state_house,KY,78,0,KY-H-78,21015,Boone,Write-in,W,0,0,0,civicAPI
-state_house,KY,78,0,KY-H-78,21037,Campbell,Mark Hart,R,0,0,0,civicAPI
-state_house,KY,78,0,KY-H-78,21037,Campbell,Write-in,W,0,0,0,civicAPI
-state_house,KY,78,0,KY-H-78,21117,Kenton,Mark Hart,R,0,0,0,civicAPI
-state_house,KY,78,0,KY-H-78,21117,Kenton,Write-in,W,0,0,0,civicAPI
-state_house,KY,78,0,KY-H-78,21191,Pendleton,Mark Hart,R,0,0,0,civicAPI
-state_house,KY,78,0,KY-H-78,21191,Pendleton,Write-in,W,0,0,0,civicAPI
-state_house,KY,79,0,KY-H-79,21067,Fayette,Chad R. Aull,D,0,0,0,civicAPI
-state_house,KY,79,0,KY-H-79,21067,Fayette,Write-in,W,0,0,0,civicAPI
-state_house,KY,82,0,KY-H-82,21125,Laurel,Nick Wilson,R,1234,99.44,1241,civicAPI
-state_house,KY,82,0,KY-H-82,21125,Laurel,Write-in,W,7,0.56,1241,civicAPI
-state_house,KY,82,0,KY-H-82,21235,Whitley,Nick Wilson,R,0,0,0,civicAPI
-state_house,KY,82,0,KY-H-82,21235,Whitley,Write-in,W,0,0,0,civicAPI
-state_house,KY,83,0,KY-H-83,21053,Clinton,Joshua Branscum,R,0,0,0,civicAPI
-state_house,KY,83,0,KY-H-83,21053,Clinton,Write-in,W,0,0,0,civicAPI
-state_house,KY,83,0,KY-H-83,21199,Pulaski,Joshua Branscum,R,0,0,0,civicAPI
-state_house,KY,83,0,KY-H-83,21199,Pulaski,Write-in,W,0,0,0,civicAPI
-state_house,KY,83,0,KY-H-83,21207,Russell,Joshua Branscum,R,0,0,0,civicAPI
-state_house,KY,83,0,KY-H-83,21207,Russell,Write-in,W,0,0,0,civicAPI
-state_house,KY,84,0,KY-H-84,21025,Breathitt,Chris Fugate,R,0,0,0,civicAPI
-state_house,KY,84,0,KY-H-84,21025,Breathitt,Write-in,W,0,0,0,civicAPI
-state_house,KY,84,0,KY-H-84,21189,Owsley,Chris Fugate,R,0,0,0,civicAPI
-state_house,KY,84,0,KY-H-84,21189,Owsley,Write-in,W,0,0,0,civicAPI
-state_house,KY,84,0,KY-H-84,21193,Perry,Chris Fugate,R,0,0,0,civicAPI
-state_house,KY,84,0,KY-H-84,21193,Perry,Write-in,W,0,0,0,civicAPI
-state_house,KY,85,0,KY-H-85,21125,Laurel,R. Shane Baker,R,3516,98.96,3553,civicAPI
-state_house,KY,85,0,KY-H-85,21125,Laurel,Write-in,W,37,1.04,3553,civicAPI
-state_house,KY,85,0,KY-H-85,21199,Pulaski,R. Shane Baker,R,0,0,0,civicAPI
-state_house,KY,85,0,KY-H-85,21199,Pulaski,Write-in,W,0,0,0,civicAPI
-state_house,KY,86,0,KY-H-86,21121,Knox,Tom O'Dell Smith,R,0,0,0,civicAPI
-state_house,KY,86,0,KY-H-86,21121,Knox,Write-in,W,0,0,0,civicAPI
-state_house,KY,86,0,KY-H-86,21125,Laurel,Tom O'Dell Smith,R,2289,99.05,2311,civicAPI
-state_house,KY,86,0,KY-H-86,21125,Laurel,Write-in,W,22,0.95,2311,civicAPI
-state_house,KY,87,0,KY-H-87,21013,Bell,Adam Bowling,R,0,0,0,civicAPI
-state_house,KY,87,0,KY-H-87,21013,Bell,Write-in,W,0,0,0,civicAPI
-state_house,KY,87,0,KY-H-87,21095,Harlan,Adam Bowling,R,0,0,0,civicAPI
-state_house,KY,87,0,KY-H-87,21095,Harlan,Write-in,W,0,0,0,civicAPI
-state_house,KY,89,0,KY-H-89,21109,Jackson,Timmy Truett,R,0,0,0,civicAPI
-state_house,KY,89,0,KY-H-89,21109,Jackson,Write-in,W,0,0,0,civicAPI
-state_house,KY,89,0,KY-H-89,21125,Laurel,Timmy Truett,R,1425,99.3,1435,civicAPI
-state_house,KY,89,0,KY-H-89,21125,Laurel,Write-in,W,10,0.7,1435,civicAPI
-state_house,KY,89,0,KY-H-89,21129,Lee,Timmy Truett,R,0,0,0,civicAPI
-state_house,KY,89,0,KY-H-89,21129,Lee,Write-in,W,0,0,0,civicAPI
-state_house,KY,89,0,KY-H-89,21151,Madison,Timmy Truett,R,0,0,0,civicAPI
-state_house,KY,89,0,KY-H-89,21151,Madison,Write-in,W,0,0,0,civicAPI
-state_house,KY,89,0,KY-H-89,21237,Wolfe,Timmy Truett,R,0,0,0,civicAPI
-state_house,KY,89,0,KY-H-89,21237,Wolfe,Write-in,W,0,0,0,civicAPI
-state_house,KY,90,0,KY-H-90,21051,Clay,Derek Lewis,R,0,0,0,civicAPI
-state_house,KY,90,0,KY-H-90,21051,Clay,Write-in,W,0,0,0,civicAPI
-state_house,KY,90,0,KY-H-90,21125,Laurel,Derek Lewis,R,3597,99.06,3631,civicAPI
-state_house,KY,90,0,KY-H-90,21125,Laurel,Write-in,W,34,0.94,3631,civicAPI
-state_house,KY,90,0,KY-H-90,21131,Leslie,Derek Lewis,R,0,0,0,civicAPI
-state_house,KY,90,0,KY-H-90,21131,Leslie,Write-in,W,0,0,0,civicAPI
-state_house,KY,92,0,KY-H-92,21119,Knott,John Blanton,R,0,0,0,civicAPI
-state_house,KY,92,0,KY-H-92,21119,Knott,Write-in,W,0,0,0,civicAPI
-state_house,KY,92,0,KY-H-92,21153,Magoffin,John Blanton,R,0,0,0,civicAPI
-state_house,KY,92,0,KY-H-92,21153,Magoffin,Write-in,W,0,0,0,civicAPI
-state_house,KY,92,0,KY-H-92,21195,Pike,John Blanton,R,0,0,0,civicAPI
-state_house,KY,92,0,KY-H-92,21195,Pike,Write-in,W,0,0,0,civicAPI
-state_house,KY,94,0,KY-H-94,21095,Harlan,Mitchum Addison Whitaker,R,0,0,0,civicAPI
-state_house,KY,94,0,KY-H-94,21095,Harlan,Write-in,W,0,0,0,civicAPI
-state_house,KY,94,0,KY-H-94,21133,Letcher,Mitchum Addison Whitaker,R,0,0,0,civicAPI
-state_house,KY,94,0,KY-H-94,21133,Letcher,Write-in,W,0,0,0,civicAPI
-state_house,KY,94,0,KY-H-94,21195,Pike,Mitchum Addison Whitaker,R,0,0,0,civicAPI
-state_house,KY,94,0,KY-H-94,21195,Pike,Write-in,W,0,0,0,civicAPI
-state_house,KY,98,0,KY-H-98,21019,Boyd,Aaron Thompson,R,0,0,0,civicAPI
-state_house,KY,98,0,KY-H-98,21019,Boyd,Write-in,W,0,0,0,civicAPI
-state_house,KY,98,0,KY-H-98,21089,Greenup,Aaron Thompson,R,0,0,0,civicAPI
-state_house,KY,98,0,KY-H-98,21089,Greenup,Write-in,W,0,0,0,civicAPI
-state_house,KY,100,0,KY-H-100,21019,Boyd,Scott Sharp,R,0,0,0,civicAPI
-state_house,KY,100,0,KY-H-100,21019,Boyd,Write-in,W,0,0,0,civicAPI
-state_house,KY,100,0,KY-H-100,21127,Lawrence,Scott Sharp,R,0,0,0,civicAPI
-state_house,KY,100,0,KY-H-100,21127,Lawrence,Write-in,W,0,0,0,civicAPI
+state_house,KY,1,0,KY-H-1,21007,Ballard,Steven Jack Rudy,R,2245,100.0,2245,Kentucky State Board of Elections
+state_house,KY,1,0,KY-H-1,21039,Carlisle,Steven Jack Rudy,R,1377,100.0,1377,Kentucky State Board of Elections
+state_house,KY,1,0,KY-H-1,21075,Fulton,Steven Jack Rudy,R,1202,100.0,1202,Kentucky State Board of Elections
+state_house,KY,1,0,KY-H-1,21105,Hickman,Steven Jack Rudy,R,1117,100.0,1117,Kentucky State Board of Elections
+state_house,KY,1,0,KY-H-1,21145,McCracken,Steven Jack Rudy,R,4956,100.0,4956,Kentucky State Board of Elections
+state_house,KY,2,0,KY-H-2,21083,Graves,Kim Holloway,R,8134,100.0,8134,Kentucky State Board of Elections
+state_house,KY,2,0,KY-H-2,21145,McCracken,Kim Holloway,R,2301,100.0,2301,Kentucky State Board of Elections
+state_house,KY,3,0,KY-H-3,21139,Livingston,Randy Bridges,R,2637,78.09,3377,Kentucky State Board of Elections
+state_house,KY,3,0,KY-H-3,21139,Livingston,Michael McVicker,D,740,21.91,3377,Kentucky State Board of Elections
+state_house,KY,3,0,KY-H-3,21145,McCracken,Randy Bridges,R,5759,55.82,10318,Kentucky State Board of Elections
+state_house,KY,3,0,KY-H-3,21145,McCracken,Michael McVicker,D,4559,44.18,10318,Kentucky State Board of Elections
+state_house,KY,4,0,KY-H-4,21107,Hopkins,D. Wade Williams,R,10304,100.0,10304,Kentucky State Board of Elections
+state_house,KY,5,0,KY-H-5,21035,Calloway,Mary Beth Imes,R,8067,100.0,8067,Kentucky State Board of Elections
+state_house,KY,5,0,KY-H-5,21221,Trigg,Mary Beth Imes,R,1937,100.0,1937,Kentucky State Board of Elections
+state_house,KY,6,0,KY-H-6,21143,Lyon,Chris Freeland,R,2255,100.0,2255,Kentucky State Board of Elections
+state_house,KY,6,0,KY-H-6,21145,McCracken,Chris Freeland,R,919,100.0,919,Kentucky State Board of Elections
+state_house,KY,6,0,KY-H-6,21157,Marshall,Chris Freeland,R,9279,100.0,9279,Kentucky State Board of Elections
+state_house,KY,7,0,KY-H-7,21059,Daviess,Suzanne Miles,R,8174,55.61,14700,Kentucky State Board of Elections
+state_house,KY,7,0,KY-H-7,21059,Daviess,Laurie C. Campbell,D,6526,44.39,14700,Kentucky State Board of Elections
+state_house,KY,8,0,KY-H-8,21033,Caldwell,Walker Wood Thomas,R,3228,100.0,3228,Kentucky State Board of Elections
+state_house,KY,8,0,KY-H-8,21047,Christian,Walker Wood Thomas,R,3960,100.0,3960,Kentucky State Board of Elections
+state_house,KY,8,0,KY-H-8,21221,Trigg,Walker Wood Thomas,R,1842,100.0,1842,Kentucky State Board of Elections
+state_house,KY,9,0,KY-H-9,21047,Christian,Myron B. Dossett,R,4578,100.0,4578,Kentucky State Board of Elections
+state_house,KY,10,0,KY-H-10,21027,Breckinridge,Josh Calloway,R,3879,60.28,6435,Kentucky State Board of Elections
+state_house,KY,10,0,KY-H-10,21027,Breckinridge,John B. Whipple,D,2556,39.72,6435,Kentucky State Board of Elections
+state_house,KY,10,0,KY-H-10,21093,Hardin,Josh Calloway,R,5523,59.91,9219,Kentucky State Board of Elections
+state_house,KY,10,0,KY-H-10,21093,Hardin,John B. Whipple,D,3696,40.09,9219,Kentucky State Board of Elections
+state_house,KY,11,0,KY-H-11,21101,Henderson,J. T. Payne,R,8449,62.74,13467,Kentucky State Board of Elections
+state_house,KY,11,0,KY-H-11,21101,Henderson,Janelle Rowena Glass,D,5018,37.26,13467,Kentucky State Board of Elections
+state_house,KY,12,0,KY-H-12,21055,Crittenden,Jim Gooch Jr.,R,2371,100.0,2371,Kentucky State Board of Elections
+state_house,KY,12,0,KY-H-12,21149,McLean,Jim Gooch Jr.,R,2607,100.0,2607,Kentucky State Board of Elections
+state_house,KY,12,0,KY-H-12,21225,Union,Jim Gooch Jr.,R,3010,100.0,3010,Kentucky State Board of Elections
+state_house,KY,12,0,KY-H-12,21233,Webster,Jim Gooch Jr.,R,2640,100.0,2640,Kentucky State Board of Elections
+state_house,KY,13,0,KY-H-13,21059,Daviess,D. J. Johnson,R,7083,55.29,12811,Kentucky State Board of Elections
+state_house,KY,13,0,KY-H-13,21059,Daviess,Rhondalyn Randolph,D,5728,44.71,12811,Kentucky State Board of Elections
+state_house,KY,14,0,KY-H-14,21059,Daviess,Wes Pate,R,2724,68.91,3953,Kentucky State Board of Elections
+state_house,KY,14,0,KY-H-14,21059,Daviess,Donna Haynes,D,1229,31.09,3953,Kentucky State Board of Elections
+state_house,KY,14,0,KY-H-14,21091,Hancock,Wes Pate,R,2675,75.52,3542,Kentucky State Board of Elections
+state_house,KY,14,0,KY-H-14,21091,Hancock,Donna Haynes,D,867,24.48,3542,Kentucky State Board of Elections
+state_house,KY,14,0,KY-H-14,21183,Ohio,Wes Pate,R,4837,73.88,6547,Kentucky State Board of Elections
+state_house,KY,14,0,KY-H-14,21183,Ohio,Donna Haynes,D,1710,26.12,6547,Kentucky State Board of Elections
+state_house,KY,15,0,KY-H-15,21031,Butler,Rebecca Raymer,R,3251,80.61,4033,Kentucky State Board of Elections
+state_house,KY,15,0,KY-H-15,21031,Butler,Chris Waddell,D,782,19.39,4033,Kentucky State Board of Elections
+state_house,KY,15,0,KY-H-15,21177,Muhlenberg,Rebecca Raymer,R,6263,70.26,8914,Kentucky State Board of Elections
+state_house,KY,15,0,KY-H-15,21177,Muhlenberg,Chris Waddell,D,2651,29.74,8914,Kentucky State Board of Elections
+state_house,KY,16,0,KY-H-16,21047,Christian,Jason Petrie,R,900,100.0,900,Kentucky State Board of Elections
+state_house,KY,16,0,KY-H-16,21141,Logan,Jason Petrie,R,6597,100.0,6597,Kentucky State Board of Elections
+state_house,KY,16,0,KY-H-16,21219,Todd,Jason Petrie,R,2588,100.0,2588,Kentucky State Board of Elections
+state_house,KY,17,0,KY-H-17,21227,Warren,Robert B. Duvall,R,8307,100.0,8307,Kentucky State Board of Elections
+state_house,KY,18,0,KY-H-18,21085,Grayson,Samara Heavrin,R,5659,100.0,5659,Kentucky State Board of Elections
+state_house,KY,18,0,KY-H-18,21093,Hardin,Samara Heavrin,R,4629,100.0,4629,Kentucky State Board of Elections
+state_house,KY,19,0,KY-H-19,21061,Edmonson,Michael Lee Meredith,R,2855,100.0,2855,Kentucky State Board of Elections
+state_house,KY,19,0,KY-H-19,21227,Warren,Michael Lee Meredith,R,7159,100.0,7159,Kentucky State Board of Elections
+state_house,KY,20,0,KY-H-20,21227,Warren,Kevin Jackson,R,7079,100.0,7079,Kentucky State Board of Elections
+state_house,KY,21,0,KY-H-21,21001,Adair,Amy Neighbors,R,4893,100.0,4893,Kentucky State Board of Elections
+state_house,KY,21,0,KY-H-21,21057,Cumberland,Amy Neighbors,R,1612,100.0,1612,Kentucky State Board of Elections
+state_house,KY,21,0,KY-H-21,21169,Metcalfe,Amy Neighbors,R,2828,100.0,2828,Kentucky State Board of Elections
+state_house,KY,21,0,KY-H-21,21171,Monroe,Amy Neighbors,R,2711,100.0,2711,Kentucky State Board of Elections
+state_house,KY,22,0,KY-H-22,21003,Allen,Shawn McPherson,R,4365,100.0,4365,Kentucky State Board of Elections
+state_house,KY,22,0,KY-H-22,21213,Simpson,Shawn McPherson,R,3770,100.0,3770,Kentucky State Board of Elections
+state_house,KY,22,0,KY-H-22,21227,Warren,Shawn McPherson,R,1695,100.0,1695,Kentucky State Board of Elections
+state_house,KY,23,0,KY-H-23,21009,Barren,Steve Riley,R,9234,100.0,9234,Kentucky State Board of Elections
+state_house,KY,24,0,KY-H-24,21087,Green,Ryan Dale Bivens,R,3094,82.79,3737,Kentucky State Board of Elections
+state_house,KY,24,0,KY-H-24,21087,Green,Johnny Pennington,D,643,17.21,3737,Kentucky State Board of Elections
+state_house,KY,24,0,KY-H-24,21099,Hart,Ryan Dale Bivens,R,3584,70.43,5089,Kentucky State Board of Elections
+state_house,KY,24,0,KY-H-24,21099,Hart,Johnny Pennington,D,1505,29.57,5089,Kentucky State Board of Elections
+state_house,KY,24,0,KY-H-24,21123,Larue,Ryan Dale Bivens,R,3606,75.14,4799,Kentucky State Board of Elections
+state_house,KY,24,0,KY-H-24,21123,Larue,Johnny Pennington,D,1193,24.86,4799,Kentucky State Board of Elections
+state_house,KY,25,0,KY-H-25,21093,Hardin,Steve Bratcher,R,7259,55.31,13125,Kentucky State Board of Elections
+state_house,KY,25,0,KY-H-25,21093,Hardin,Cherlyn Evette Smith,D,5866,44.69,13125,Kentucky State Board of Elections
+state_house,KY,26,0,KY-H-26,21029,Bullitt,Peyton Griffee,R,7711,100.0,7711,Kentucky State Board of Elections
+state_house,KY,26,0,KY-H-26,21093,Hardin,Peyton Griffee,R,719,100.0,719,Kentucky State Board of Elections
+state_house,KY,27,0,KY-H-27,21093,Hardin,Susan C. Doman,D,1919,58.13,3301,Kentucky State Board of Elections
+state_house,KY,27,0,KY-H-27,21093,Hardin,Joseph Redmon,R,1382,41.87,3301,Kentucky State Board of Elections
+state_house,KY,27,0,KY-H-27,21163,Meade,Joseph Redmon,R,5516,61.73,8935,Kentucky State Board of Elections
+state_house,KY,27,0,KY-H-27,21163,Meade,Susan C. Doman,D,3419,38.27,8935,Kentucky State Board of Elections
+state_house,KY,28,0,KY-H-28,21111,Jefferson,Almaria Baker,D,7090,53.69,13206,Kentucky State Board of Elections
+state_house,KY,28,0,KY-H-28,21111,Jefferson,Jared A. Bauman,R,6116,46.31,13206,Kentucky State Board of Elections
+state_house,KY,29,0,KY-H-29,21111,Jefferson,Cassie Blausey,D,9596,52.6,18243,Kentucky State Board of Elections
+state_house,KY,29,0,KY-H-29,21111,Jefferson,Chris Lewis,R,8647,47.4,18243,Kentucky State Board of Elections
+state_house,KY,30,0,KY-H-30,21111,Jefferson,Mitra Subedi,D,8234,100.0,8234,Kentucky State Board of Elections
+state_house,KY,31,0,KY-H-31,21111,Jefferson,Tim Hall,D,10375,57.01,18200,Kentucky State Board of Elections
+state_house,KY,31,0,KY-H-31,21111,Jefferson,Susan Tyler Witten,R,7825,42.99,18200,Kentucky State Board of Elections
+state_house,KY,32,0,KY-H-32,21111,Jefferson,Tina Bojanowski,D,13739,100.0,13739,Kentucky State Board of Elections
+state_house,KY,33,0,KY-H-33,21111,Jefferson,Jennifer Hardin,D,7303,56.64,12894,Kentucky State Board of Elections
+state_house,KY,33,0,KY-H-33,21111,Jefferson,Jason Michael Nemes,R,5591,43.36,12894,Kentucky State Board of Elections
+state_house,KY,33,0,KY-H-33,21185,Oldham,Jason Michael Nemes,R,3063,57.62,5316,Kentucky State Board of Elections
+state_house,KY,33,0,KY-H-33,21185,Oldham,Jennifer Hardin,D,2253,42.38,5316,Kentucky State Board of Elections
+state_house,KY,33,0,KY-H-33,21211,Shelby,Jason Michael Nemes,R,669,68.97,970,Kentucky State Board of Elections
+state_house,KY,33,0,KY-H-33,21211,Shelby,Jennifer Hardin,D,301,31.03,970,Kentucky State Board of Elections
+state_house,KY,34,0,KY-H-34,21111,Jefferson,Sarah Stalker,D,15782,73.54,21460,Kentucky State Board of Elections
+state_house,KY,34,0,KY-H-34,21111,Jefferson,Victoria Ligon,R,5678,26.46,21460,Kentucky State Board of Elections
+state_house,KY,35,0,KY-H-35,21111,Jefferson,Lisa Willner,D,6359,66.48,9565,Kentucky State Board of Elections
+state_house,KY,35,0,KY-H-35,21111,Jefferson,Bret Shultz,R,3206,33.52,9565,Kentucky State Board of Elections
+state_house,KY,36,0,KY-H-36,21111,Jefferson,John F. Hodgson,R,10390,50.24,20679,Kentucky State Board of Elections
+state_house,KY,36,0,KY-H-36,21111,Jefferson,"William ""Woody"" Zorn",D,10289,49.76,20679,Kentucky State Board of Elections
+state_house,KY,37,0,KY-H-37,21029,Bullitt,Emily Myers Callaway,R,686,100.0,686,Kentucky State Board of Elections
+state_house,KY,37,0,KY-H-37,21111,Jefferson,Emily Myers Callaway,R,6936,100.0,6936,Kentucky State Board of Elections
+state_house,KY,38,0,KY-H-38,21111,Jefferson,Rachel Roarx,D,7474,61.44,12164,Kentucky State Board of Elections
+state_house,KY,38,0,KY-H-38,21111,Jefferson,Carrie Sanders McKeehan,R,4690,38.56,12164,Kentucky State Board of Elections
+state_house,KY,39,0,KY-H-39,21067,Fayette,Ryan Stanford,D,3523,60.87,5788,Kentucky State Board of Elections
+state_house,KY,39,0,KY-H-39,21067,Fayette,Matt Lockett,R,2265,39.13,5788,Kentucky State Board of Elections
+state_house,KY,39,0,KY-H-39,21113,Jessamine,Matt Lockett,R,5365,55.38,9688,Kentucky State Board of Elections
+state_house,KY,39,0,KY-H-39,21113,Jessamine,Ryan Stanford,D,4323,44.62,9688,Kentucky State Board of Elections
+state_house,KY,40,0,KY-H-40,21111,Jefferson,Nima Kulkarni,D,8047,100.0,8047,Kentucky State Board of Elections
+state_house,KY,41,0,KY-H-41,21111,Jefferson,Mary Lou Marzian,D,17335,100.0,17335,Kentucky State Board of Elections
+state_house,KY,42,0,KY-H-42,21111,Jefferson,Joshua Watkins,D,10076,100.0,10076,Kentucky State Board of Elections
+state_house,KY,43,0,KY-H-43,21111,Jefferson,Robert LeVertis Bell,D,9472,99.24,9545,Kentucky State Board of Elections
+state_house,KY,43,0,KY-H-43,21111,Jefferson,Lisa Harris,W,73,0.76,9545,Kentucky State Board of Elections
+state_house,KY,44,0,KY-H-44,21111,Jefferson,Kenya Wade,D,10107,100.0,10107,Kentucky State Board of Elections
+state_house,KY,45,0,KY-H-45,21067,Fayette,Adam Moore,D,10284,57.16,17993,Kentucky State Board of Elections
+state_house,KY,45,0,KY-H-45,21067,Fayette,Killian Timoney,R,7709,42.84,17993,Kentucky State Board of Elections
+state_house,KY,45,0,KY-H-45,21113,Jessamine,Killian Timoney,R,1746,65.96,2647,Kentucky State Board of Elections
+state_house,KY,45,0,KY-H-45,21113,Jessamine,Adam Moore,D,901,34.04,2647,Kentucky State Board of Elections
+state_house,KY,46,0,KY-H-46,21111,Jefferson,Al Gentry,D,10156,65.56,15492,Kentucky State Board of Elections
+state_house,KY,46,0,KY-H-46,21111,Jefferson,Brad Woolridge,R,5336,34.44,15492,Kentucky State Board of Elections
+state_house,KY,47,0,KY-H-47,21041,Carroll,Felicia Rabourn,R,2228,100.0,2228,Kentucky State Board of Elections
+state_house,KY,47,0,KY-H-47,21103,Henry,Felicia Rabourn,R,3892,100.0,3892,Kentucky State Board of Elections
+state_house,KY,47,0,KY-H-47,21187,Owen,Felicia Rabourn,R,2876,100.0,2876,Kentucky State Board of Elections
+state_house,KY,47,0,KY-H-47,21223,Trimble,Felicia Rabourn,R,2329,100.0,2329,Kentucky State Board of Elections
+state_house,KY,48,0,KY-H-48,21111,Jefferson,Suhas Kulkarni,D,9784,52.86,18510,Kentucky State Board of Elections
+state_house,KY,48,0,KY-H-48,21111,Jefferson,Ken Fleming,R,8726,47.14,18510,Kentucky State Board of Elections
+state_house,KY,48,0,KY-H-48,21185,Oldham,Ken Fleming,R,1909,53.46,3571,Kentucky State Board of Elections
+state_house,KY,48,0,KY-H-48,21185,Oldham,Suhas Kulkarni,D,1662,46.54,3571,Kentucky State Board of Elections
+state_house,KY,49,0,KY-H-49,21029,Bullitt,Thomas Huff,R,11060,100.0,11060,Kentucky State Board of Elections
+state_house,KY,50,0,KY-H-50,21179,Nelson,Candy Massaroni,R,10513,65.79,15979,Kentucky State Board of Elections
+state_house,KY,50,0,KY-H-50,21179,Nelson,J. D. Netherton,D,5466,34.21,15979,Kentucky State Board of Elections
+state_house,KY,51,0,KY-H-51,21155,Marion,"Michael ""Sarge"" Pollock",R,4294,100.0,4294,Kentucky State Board of Elections
+state_house,KY,51,0,KY-H-51,21217,Taylor,"Michael ""Sarge"" Pollock",R,6611,100.0,6611,Kentucky State Board of Elections
+state_house,KY,52,0,KY-H-52,21147,McCreary,Kevin G. Jones,R,3191,100.0,3191,Kentucky State Board of Elections
+state_house,KY,52,0,KY-H-52,21199,Pulaski,Kevin G. Jones,R,2747,100.0,2747,Kentucky State Board of Elections
+state_house,KY,52,0,KY-H-52,21231,Wayne,Kevin G. Jones,R,4242,100.0,4242,Kentucky State Board of Elections
+state_house,KY,53,0,KY-H-53,21005,Anderson,James Allen Tipton,R,7009,100.0,7009,Kentucky State Board of Elections
+state_house,KY,53,0,KY-H-53,21215,Spencer,James Allen Tipton,R,5714,100.0,5714,Kentucky State Board of Elections
+state_house,KY,54,0,KY-H-54,21021,Boyle,Daniel B. Elliott,R,6856,100.0,6856,Kentucky State Board of Elections
+state_house,KY,54,0,KY-H-54,21045,Casey,Daniel B. Elliott,R,3687,100.0,3687,Kentucky State Board of Elections
+state_house,KY,55,0,KY-H-55,21113,Jessamine,Kim King,R,1994,64.78,3078,Kentucky State Board of Elections
+state_house,KY,55,0,KY-H-55,21113,Jessamine,Katrina A. Sexton,D,1084,35.22,3078,Kentucky State Board of Elections
+state_house,KY,55,0,KY-H-55,21167,Mercer,Kim King,R,4221,50.9,8292,Kentucky State Board of Elections
+state_house,KY,55,0,KY-H-55,21167,Mercer,Katrina A. Sexton,D,4071,49.1,8292,Kentucky State Board of Elections
+state_house,KY,55,0,KY-H-55,21229,Washington,Kim King,R,3182,67.7,4700,Kentucky State Board of Elections
+state_house,KY,55,0,KY-H-55,21229,Washington,Katrina A. Sexton,D,1518,32.3,4700,Kentucky State Board of Elections
+state_house,KY,56,0,KY-H-56,21073,Franklin,David Graves,D,1972,51.14,3856,Kentucky State Board of Elections
+state_house,KY,56,0,KY-H-56,21073,Franklin,Daniel A. Fister,R,1884,48.86,3856,Kentucky State Board of Elections
+state_house,KY,56,0,KY-H-56,21113,Jessamine,Daniel A. Fister,R,2090,65.5,3191,Kentucky State Board of Elections
+state_house,KY,56,0,KY-H-56,21113,Jessamine,David Graves,D,1101,34.5,3191,Kentucky State Board of Elections
+state_house,KY,56,0,KY-H-56,21239,Woodford,David Graves,D,6225,51.59,12067,Kentucky State Board of Elections
+state_house,KY,56,0,KY-H-56,21239,Woodford,Daniel A. Fister,R,5842,48.41,12067,Kentucky State Board of Elections
+state_house,KY,57,0,KY-H-57,21073,Franklin,Erika Hancock,D,11653,100.0,11653,Kentucky State Board of Elections
+state_house,KY,58,0,KY-H-58,21211,Shelby,Jennifer Henson Decker,R,10451,61.65,16952,Kentucky State Board of Elections
+state_house,KY,58,0,KY-H-58,21211,Shelby,Andrew Thomas Monarch,D,6501,38.35,16952,Kentucky State Board of Elections
+state_house,KY,59,0,KY-H-59,21185,Oldham,David W. Osborne,R,10646,56.75,18760,Kentucky State Board of Elections
+state_house,KY,59,0,KY-H-59,21185,Oldham,Stephanie White,D,8114,43.25,18760,Kentucky State Board of Elections
+state_house,KY,60,0,KY-H-60,21015,Boone,Marianne Proctor,R,9884,60.15,16432,Kentucky State Board of Elections
+state_house,KY,60,0,KY-H-60,21015,Boone,Tracey Reid,D,6548,39.85,16432,Kentucky State Board of Elections
+state_house,KY,61,0,KY-H-61,21015,Boone,Savannah Maddox,R,2689,100.0,2689,Kentucky State Board of Elections
+state_house,KY,61,0,KY-H-61,21077,Gallatin,Savannah Maddox,R,2051,100.0,2051,Kentucky State Board of Elections
+state_house,KY,61,0,KY-H-61,21081,Grant,Savannah Maddox,R,5162,100.0,5162,Kentucky State Board of Elections
+state_house,KY,61,0,KY-H-61,21117,Kenton,Savannah Maddox,R,483,100.0,483,Kentucky State Board of Elections
+state_house,KY,62,0,KY-H-62,21209,Scott,Tony Hampton,R,9489,58.77,16146,Kentucky State Board of Elections
+state_house,KY,62,0,KY-H-62,21209,Scott,Randy Jackson Simpkins,D,6657,41.23,16146,Kentucky State Board of Elections
+state_house,KY,63,0,KY-H-63,21015,Boone,Cole Cuzick,R,1533,100.0,1533,Kentucky State Board of Elections
+state_house,KY,63,0,KY-H-63,21117,Kenton,Cole Cuzick,R,6985,100.0,6985,Kentucky State Board of Elections
+state_house,KY,64,0,KY-H-64,21117,Kenton,Kimberly Poore Moser,R,8258,55.88,14778,Kentucky State Board of Elections
+state_house,KY,64,0,KY-H-64,21117,Kenton,William Nick Whalen,D,6520,44.12,14778,Kentucky State Board of Elections
+state_house,KY,65,0,KY-H-65,21117,Kenton,Aaron John Currin,D,7648,53.05,14417,Kentucky State Board of Elections
+state_house,KY,65,0,KY-H-65,21117,Kenton,Stephanie A. Dietz,R,6769,46.95,14417,Kentucky State Board of Elections
+state_house,KY,66,0,KY-H-66,21015,Boone,T. J. Roberts,R,9542,61.38,15546,Kentucky State Board of Elections
+state_house,KY,66,0,KY-H-66,21015,Boone,Jason Ellis,D,6004,38.62,15546,Kentucky State Board of Elections
+state_house,KY,67,0,KY-H-67,21037,Campbell,Matthew Lehman,D,8418,59.89,14055,Kentucky State Board of Elections
+state_house,KY,67,0,KY-H-67,21037,Campbell,Terry Hatton,R,5637,40.11,14055,Kentucky State Board of Elections
+state_house,KY,68,0,KY-H-68,21037,Campbell,Mike Clines,R,10538,57.77,18240,Kentucky State Board of Elections
+state_house,KY,68,0,KY-H-68,21037,Campbell,Amy Amin,D,7702,42.23,18240,Kentucky State Board of Elections
+state_house,KY,69,0,KY-H-69,21015,Boone,Steven Doan,R,1993,53.32,3738,Kentucky State Board of Elections
+state_house,KY,69,0,KY-H-69,21015,Boone,Wilanne Stangel,D,1745,46.68,3738,Kentucky State Board of Elections
+state_house,KY,69,0,KY-H-69,21117,Kenton,Steven Doan,R,4053,51.39,7887,Kentucky State Board of Elections
+state_house,KY,69,0,KY-H-69,21117,Kenton,Wilanne Stangel,D,3834,48.61,7887,Kentucky State Board of Elections
+state_house,KY,70,0,KY-H-70,21023,Bracken,Mike Fisher,R,2083,72.5,2873,Kentucky State Board of Elections
+state_house,KY,70,0,KY-H-70,21023,Bracken,Charlotte Harris,D,790,27.5,2873,Kentucky State Board of Elections
+state_house,KY,70,0,KY-H-70,21097,Harrison,Mike Fisher,R,4296,67.91,6326,Kentucky State Board of Elections
+state_house,KY,70,0,KY-H-70,21097,Harrison,Charlotte Harris,D,2030,32.09,6326,Kentucky State Board of Elections
+state_house,KY,70,0,KY-H-70,21161,Mason,Mike Fisher,R,3330,58.38,5704,Kentucky State Board of Elections
+state_house,KY,70,0,KY-H-70,21161,Mason,Charlotte Harris,D,2374,41.62,5704,Kentucky State Board of Elections
+state_house,KY,70,0,KY-H-70,21201,Robertson,Mike Fisher,R,639,71.72,891,Kentucky State Board of Elections
+state_house,KY,70,0,KY-H-70,21201,Robertson,Charlotte Harris,D,252,28.28,891,Kentucky State Board of Elections
+state_house,KY,71,0,KY-H-71,21125,Laurel,Josh Bray,R,1004,100.0,1004,Kentucky State Board of Elections
+state_house,KY,71,0,KY-H-71,21151,Madison,Josh Bray,R,3343,100.0,3343,Kentucky State Board of Elections
+state_house,KY,71,0,KY-H-71,21199,Pulaski,Josh Bray,R,1332,100.0,1332,Kentucky State Board of Elections
+state_house,KY,71,0,KY-H-71,21203,Rockcastle,Josh Bray,R,3622,100.0,3622,Kentucky State Board of Elections
+state_house,KY,72,0,KY-H-72,21017,Bourbon,Matthew R. Koch,R,5071,100.0,5071,Kentucky State Board of Elections
+state_house,KY,72,0,KY-H-72,21069,Fleming,Matthew R. Koch,R,3408,100.0,3408,Kentucky State Board of Elections
+state_house,KY,72,0,KY-H-72,21181,Nicholas,Matthew R. Koch,R,1939,100.0,1939,Kentucky State Board of Elections
+state_house,KY,73,0,KY-H-73,21049,Clark,Daniel Konstantopoulos,R,7266,57.3,12680,Kentucky State Board of Elections
+state_house,KY,73,0,KY-H-73,21049,Clark,Chelsea Kirk,D,5414,42.7,12680,Kentucky State Board of Elections
+state_house,KY,73,0,KY-H-73,21067,Fayette,Chelsea Kirk,D,1782,57.48,3100,Kentucky State Board of Elections
+state_house,KY,73,0,KY-H-73,21067,Fayette,Daniel Konstantopoulos,R,1318,42.52,3100,Kentucky State Board of Elections
+state_house,KY,74,0,KY-H-74,21011,Bath,David F. Charles,R,2857,100.0,2857,Kentucky State Board of Elections
+state_house,KY,74,0,KY-H-74,21165,Menifee,David F. Charles,R,1799,100.0,1799,Kentucky State Board of Elections
+state_house,KY,74,0,KY-H-74,21173,Montgomery,David F. Charles,R,6435,100.0,6435,Kentucky State Board of Elections
+state_house,KY,75,0,KY-H-75,21067,Fayette,Lindsey Burke,D,8727,71.32,12237,Kentucky State Board of Elections
+state_house,KY,75,0,KY-H-75,21067,Fayette,Jeff Forsyth,R,3005,24.56,12237,Kentucky State Board of Elections
+state_house,KY,75,0,KY-H-75,21067,Fayette,"Geoffrey M. ""Geoff"" Young",O,505,4.13,12237,Kentucky State Board of Elections
+state_house,KY,76,0,KY-H-76,21067,Fayette,Anne Gay Donworth,D,12185,74.89,16270,Kentucky State Board of Elections
+state_house,KY,76,0,KY-H-76,21067,Fayette,Avram Phoenix Hicks,R,4085,25.11,16270,Kentucky State Board of Elections
+state_house,KY,77,0,KY-H-77,21067,Fayette,George A. Brown Jr.,D,11696,81.57,14338,Kentucky State Board of Elections
+state_house,KY,77,0,KY-H-77,21067,Fayette,Jason Griffith,R,2642,18.43,14338,Kentucky State Board of Elections
+state_house,KY,78,0,KY-H-78,21015,Boone,Mark Hart,R,1724,100.0,1724,Kentucky State Board of Elections
+state_house,KY,78,0,KY-H-78,21037,Campbell,Mark Hart,R,1878,100.0,1878,Kentucky State Board of Elections
+state_house,KY,78,0,KY-H-78,21117,Kenton,Mark Hart,R,3911,100.0,3911,Kentucky State Board of Elections
+state_house,KY,78,0,KY-H-78,21191,Pendleton,Mark Hart,R,3597,100.0,3597,Kentucky State Board of Elections
+state_house,KY,79,0,KY-H-79,21067,Fayette,Chad R. Aull,D,10226,100.0,10226,Kentucky State Board of Elections
+state_house,KY,80,0,KY-H-80,21079,Garrard,David Meade,R,4094,73.37,5580,Kentucky State Board of Elections
+state_house,KY,80,0,KY-H-80,21079,Garrard,Mary Russell,D,1486,26.63,5580,Kentucky State Board of Elections
+state_house,KY,80,0,KY-H-80,21137,Lincoln,David Meade,R,5058,75.42,6706,Kentucky State Board of Elections
+state_house,KY,80,0,KY-H-80,21137,Lincoln,Mary Russell,D,1648,24.58,6706,Kentucky State Board of Elections
+state_house,KY,80,0,KY-H-80,21199,Pulaski,David Meade,R,431,82.88,520,Kentucky State Board of Elections
+state_house,KY,80,0,KY-H-80,21199,Pulaski,Mary Russell,D,89,17.12,520,Kentucky State Board of Elections
+state_house,KY,81,0,KY-H-81,21151,Madison,Deanna Frazier Gordon,R,9313,59.27,15712,Kentucky State Board of Elections
+state_house,KY,81,0,KY-H-81,21151,Madison,Anthony Looney,D,6399,40.73,15712,Kentucky State Board of Elections
+state_house,KY,82,0,KY-H-82,21125,Laurel,Nick Wilson,R,1234,100.0,1234,Kentucky State Board of Elections
+state_house,KY,82,0,KY-H-82,21235,Whitley,Nick Wilson,R,6907,100.0,6907,Kentucky State Board of Elections
+state_house,KY,83,0,KY-H-83,21053,Clinton,Joshua Branscum,R,2559,100.0,2559,Kentucky State Board of Elections
+state_house,KY,83,0,KY-H-83,21199,Pulaski,Joshua Branscum,R,3968,100.0,3968,Kentucky State Board of Elections
+state_house,KY,83,0,KY-H-83,21207,Russell,Joshua Branscum,R,4846,100.0,4846,Kentucky State Board of Elections
+state_house,KY,84,0,KY-H-84,21025,Breathitt,Chris Fugate,R,2425,100.0,2425,Kentucky State Board of Elections
+state_house,KY,84,0,KY-H-84,21189,Owsley,Chris Fugate,R,1129,100.0,1129,Kentucky State Board of Elections
+state_house,KY,84,0,KY-H-84,21193,Perry,Chris Fugate,R,5520,100.0,5520,Kentucky State Board of Elections
+state_house,KY,85,0,KY-H-85,21125,Laurel,R. Shane Baker,R,3516,100.0,3516,Kentucky State Board of Elections
+state_house,KY,85,0,KY-H-85,21199,Pulaski,R. Shane Baker,R,7302,100.0,7302,Kentucky State Board of Elections
+state_house,KY,86,0,KY-H-86,21121,Knox,Tom O'Dell Smith,R,5557,100.0,5557,Kentucky State Board of Elections
+state_house,KY,86,0,KY-H-86,21125,Laurel,Tom O'Dell Smith,R,2289,100.0,2289,Kentucky State Board of Elections
+state_house,KY,87,0,KY-H-87,21013,Bell,Adam Bowling,R,4745,100.0,4745,Kentucky State Board of Elections
+state_house,KY,87,0,KY-H-87,21095,Harlan,Adam Bowling,R,3311,100.0,3311,Kentucky State Board of Elections
+state_house,KY,88,0,KY-H-88,21067,Fayette,Vanessa Grossl,R,5453,51.49,10591,Kentucky State Board of Elections
+state_house,KY,88,0,KY-H-88,21067,Fayette,L. Scott Miller,I,5138,48.51,10591,Kentucky State Board of Elections
+state_house,KY,88,0,KY-H-88,21209,Scott,Vanessa Grossl,R,2267,55.73,4068,Kentucky State Board of Elections
+state_house,KY,88,0,KY-H-88,21209,Scott,L. Scott Miller,I,1801,44.27,4068,Kentucky State Board of Elections
+state_house,KY,89,0,KY-H-89,21109,Jackson,Timmy Truett,R,3104,100.0,3104,Kentucky State Board of Elections
+state_house,KY,89,0,KY-H-89,21125,Laurel,Timmy Truett,R,1425,100.0,1425,Kentucky State Board of Elections
+state_house,KY,89,0,KY-H-89,21129,Lee,Timmy Truett,R,1458,100.0,1458,Kentucky State Board of Elections
+state_house,KY,89,0,KY-H-89,21151,Madison,Timmy Truett,R,3370,100.0,3370,Kentucky State Board of Elections
+state_house,KY,89,0,KY-H-89,21237,Wolfe,Timmy Truett,R,1382,100.0,1382,Kentucky State Board of Elections
+state_house,KY,90,0,KY-H-90,21051,Clay,Derek Lewis,R,3938,100.0,3938,Kentucky State Board of Elections
+state_house,KY,90,0,KY-H-90,21125,Laurel,Derek Lewis,R,3597,100.0,3597,Kentucky State Board of Elections
+state_house,KY,90,0,KY-H-90,21131,Leslie,Derek Lewis,R,1979,100.0,1979,Kentucky State Board of Elections
+state_house,KY,91,0,KY-H-91,21065,Estill,Darrell Billings,R,3156,71.07,4441,Kentucky State Board of Elections
+state_house,KY,91,0,KY-H-91,21065,Estill,David Johnson,D,1285,28.93,4441,Kentucky State Board of Elections
+state_house,KY,91,0,KY-H-91,21151,Madison,David Johnson,D,2957,55.93,5287,Kentucky State Board of Elections
+state_house,KY,91,0,KY-H-91,21151,Madison,Darrell Billings,R,2330,44.07,5287,Kentucky State Board of Elections
+state_house,KY,91,0,KY-H-91,21197,Powell,Darrell Billings,R,2941,70.77,4156,Kentucky State Board of Elections
+state_house,KY,91,0,KY-H-91,21197,Powell,David Johnson,D,1215,29.23,4156,Kentucky State Board of Elections
+state_house,KY,92,0,KY-H-92,21119,Knott,John Blanton,R,2956,100.0,2956,Kentucky State Board of Elections
+state_house,KY,92,0,KY-H-92,21153,Magoffin,John Blanton,R,3400,100.0,3400,Kentucky State Board of Elections
+state_house,KY,92,0,KY-H-92,21195,Pike,John Blanton,R,3816,100.0,3816,Kentucky State Board of Elections
+state_house,KY,93,0,KY-H-93,21067,Fayette,Adrielle Camuel,D,9576,64.53,14839,Kentucky State Board of Elections
+state_house,KY,93,0,KY-H-93,21067,Fayette,Hannah Beth Rivera,R,5263,35.47,14839,Kentucky State Board of Elections
+state_house,KY,94,0,KY-H-94,21095,Harlan,Mitchum Addison Whitaker,R,1443,100.0,1443,Kentucky State Board of Elections
+state_house,KY,94,0,KY-H-94,21133,Letcher,Mitchum Addison Whitaker,R,4357,100.0,4357,Kentucky State Board of Elections
+state_house,KY,94,0,KY-H-94,21195,Pike,Mitchum Addison Whitaker,R,2909,100.0,2909,Kentucky State Board of Elections
+state_house,KY,95,0,KY-H-95,21071,Floyd,Tanner Hesterberg,R,6668,58.72,11356,Kentucky State Board of Elections
+state_house,KY,95,0,KY-H-95,21071,Floyd,Johnny Ray Turner,D,4688,41.28,11356,Kentucky State Board of Elections
+state_house,KY,95,0,KY-H-95,21195,Pike,Tanner Hesterberg,R,1784,66.22,2694,Kentucky State Board of Elections
+state_house,KY,95,0,KY-H-95,21195,Pike,Johnny Ray Turner,D,910,33.78,2694,Kentucky State Board of Elections
+state_house,KY,96,0,KY-H-96,21019,Boyd,Patrick Flannery,R,1128,67.5,1671,Kentucky State Board of Elections
+state_house,KY,96,0,KY-H-96,21019,Boyd,Pamela Lewis,D,543,32.5,1671,Kentucky State Board of Elections
+state_house,KY,96,0,KY-H-96,21043,Carter,Patrick Flannery,R,4575,63.67,7185,Kentucky State Board of Elections
+state_house,KY,96,0,KY-H-96,21043,Carter,Pamela Lewis,D,2610,36.33,7185,Kentucky State Board of Elections
+state_house,KY,96,0,KY-H-96,21135,Lewis,Patrick Flannery,R,2437,79.69,3058,Kentucky State Board of Elections
+state_house,KY,96,0,KY-H-96,21135,Lewis,Pamela Lewis,D,621,20.31,3058,Kentucky State Board of Elections
+state_house,KY,97,0,KY-H-97,21115,Johnson,Bobby W. McCool,R,4169,73.44,5677,Kentucky State Board of Elections
+state_house,KY,97,0,KY-H-97,21115,Johnson,Rebekah D. Skaggs,D,1508,26.56,5677,Kentucky State Board of Elections
+state_house,KY,97,0,KY-H-97,21159,Martin,Bobby W. McCool,R,2056,85.17,2414,Kentucky State Board of Elections
+state_house,KY,97,0,KY-H-97,21159,Martin,Rebekah D. Skaggs,D,358,14.83,2414,Kentucky State Board of Elections
+state_house,KY,97,0,KY-H-97,21195,Pike,Bobby W. McCool,R,1770,70.97,2494,Kentucky State Board of Elections
+state_house,KY,97,0,KY-H-97,21195,Pike,Rebekah D. Skaggs,D,724,29.03,2494,Kentucky State Board of Elections
+state_house,KY,98,0,KY-H-98,21019,Boyd,Aaron Thompson,R,1796,100.0,1796,Kentucky State Board of Elections
+state_house,KY,98,0,KY-H-98,21089,Greenup,Aaron Thompson,R,7716,100.0,7716,Kentucky State Board of Elections
+state_house,KY,99,0,KY-H-99,21063,Elliott,Richard Lee White,R,1241,68.91,1801,Kentucky State Board of Elections
+state_house,KY,99,0,KY-H-99,21063,Elliott,Iva Markicevic Daley,D,560,31.09,1801,Kentucky State Board of Elections
+state_house,KY,99,0,KY-H-99,21175,Morgan,Richard Lee White,R,2838,73.93,3839,Kentucky State Board of Elections
+state_house,KY,99,0,KY-H-99,21175,Morgan,Iva Markicevic Daley,D,1001,26.07,3839,Kentucky State Board of Elections
+state_house,KY,99,0,KY-H-99,21205,Rowan,Richard Lee White,R,3569,54.12,6594,Kentucky State Board of Elections
+state_house,KY,99,0,KY-H-99,21205,Rowan,Iva Markicevic Daley,D,3025,45.88,6594,Kentucky State Board of Elections
+state_house,KY,100,0,KY-H-100,21019,Boyd,Scott Sharp,R,5213,100.0,5213,Kentucky State Board of Elections
+state_house,KY,100,0,KY-H-100,21127,Lawrence,Scott Sharp,R,2808,100.0,2808,Kentucky State Board of Elections
 state_house,MA,1stbarnstable,0,MA-H-1stbarnstable,25001,Barnstable,Christopher Lambton,D,15295,68.87,22209,Massachusetts Secretary of the Commonwealth
 state_house,MA,1stbarnstable,0,MA-H-1stbarnstable,25001,Barnstable,Joe B. Glynn,I,6876,30.96,22209,Massachusetts Secretary of the Commonwealth
 state_house,MA,1stbarnstable,0,MA-H-1stbarnstable,25001,Barnstable,Write-in,W,38,0.17,22209,Massachusetts Secretary of the Commonwealth
@@ -47725,12 +48144,9 @@ state_house,MN,67A,0,MN-H-67A,27123,Ramsey,Jennifer McPherson,R,2070,18.96,10918
 state_house,MN,67A,0,MN-H-67A,27123,Ramsey,Write-In,W,23,0.21,10918,Minnesota Secretary of State
 state_house,MN,67B,0,MN-H-67B,27123,Ramsey,Jay Xiong,D,10439,97.32,10726,Minnesota Secretary of State
 state_house,MN,67B,0,MN-H-67B,27123,Ramsey,Write-In,W,287,2.68,10726,Minnesota Secretary of State
-state_house,MS,70,1,MS-H-70-SP,28049,Hinds,Marcus A. Cheatham,D,1156,51.52,2244,Mississippi Secretary of State (2026-12-01 runoff)
-state_house,MS,70,1,MS-H-70-SP,28049,Hinds,James Lott III,D,1088,48.48,2244,Mississippi Secretary of State (2026-12-01 runoff)
-state_house,MS,77,1,MS-H-77-SP,28121,Rankin,Melissa C Sullivan,R,465,59.09,787,Mississippi Secretary of State (2026-12-01 runoff)
-state_house,MS,77,1,MS-H-77-SP,28121,Rankin,"Christopher ""Chris"" Dunn",I,322,40.91,787,Mississippi Secretary of State (2026-12-01 runoff)
-state_house,MS,77,1,MS-H-77-SP,28127,Simpson,Melissa C Sullivan,R,1668,67.01,2489,Mississippi Secretary of State (2026-12-01 runoff)
-state_house,MS,77,1,MS-H-77-SP,28127,Simpson,"Christopher ""Chris"" Dunn",I,821,32.99,2489,Mississippi Secretary of State (2026-12-01 runoff)
+state_house,MS,70,1,MS-H-70-SP,28049,Hinds,Marcus A. Cheatham,D,3427,44.61,7682,"Mississippi Secretary of State (first round, certified 2026-12-02)"
+state_house,MS,70,1,MS-H-70-SP,28049,Hinds,James Lott III,D,2432,31.66,7682,"Mississippi Secretary of State (first round, certified 2026-12-02)"
+state_house,MS,70,1,MS-H-70-SP,28049,Hinds,Imelda A. Brown,I,1823,23.73,7682,"Mississippi Secretary of State (first round, certified 2026-12-02)"
 state_house,MT,1,0,MT-H-1,30053,Lincoln,Michelle Bianco,R,4546,76.13,5971,Montana Secretary of State
 state_house,MT,1,0,MT-H-1,30053,Lincoln,Dakota V Adams,D,1425,23.87,5971,Montana Secretary of State
 state_house,MT,2,0,MT-H-2,30029,Flathead,Tom Millett,R,905,81.17,1115,Montana Secretary of State
@@ -48798,10 +49214,10 @@ state_house,NV,38,0,NV-H-38,32009,Esmeralda,Gregory S. Koenig,R,333,100.0,333,ci
 state_house,NV,38,0,NV-H-38,32019,Lyon,Gregory S. Koenig,R,10565,100.0,10565,civicAPI
 state_house,NV,38,0,NV-H-38,32021,Mineral,Gregory S. Koenig,R,1252,100.0,1252,civicAPI
 state_house,NV,38,0,NV-H-38,32023,Nye,Gregory S. Koenig,R,911,100.0,911,civicAPI
-state_house,NV,39,0,NV-H-39,32005,Douglas,Blayne Osborn,R,17250,66.63,25889,civicAPI
-state_house,NV,39,0,NV-H-39,32005,Douglas,Erich Obermayr,D,8639,33.37,25889,civicAPI
-state_house,NV,39,0,NV-H-39,32019,Lyon,Blayne Osborn,R,7124,68.11,10459,civicAPI
-state_house,NV,39,0,NV-H-39,32019,Lyon,Erich Obermayr,D,3335,31.89,10459,civicAPI
+state_house,NV,39,0,NV-H-39,32005,Douglas,Blayne Osborn,R,19071,66.66,28609,Douglas County Clerk-Treasurer and Lyon County Clerk-Treasurer (official county results)
+state_house,NV,39,0,NV-H-39,32005,Douglas,Erich Obermayr,D,9538,33.34,28609,Douglas County Clerk-Treasurer and Lyon County Clerk-Treasurer (official county results)
+state_house,NV,39,0,NV-H-39,32019,Lyon,Blayne Osborn,R,7283,67.93,10722,Douglas County Clerk-Treasurer and Lyon County Clerk-Treasurer (official county results)
+state_house,NV,39,0,NV-H-39,32019,Lyon,Erich Obermayr,D,3439,32.07,10722,Douglas County Clerk-Treasurer and Lyon County Clerk-Treasurer (official county results)
 state_house,NV,40,0,NV-H-40,32029,Storey,Julie A. Butler,R,1509,67.13,2248,AP certified count (via NYT); county rows scaled from civicAPI
 state_house,NV,40,0,NV-H-40,32029,Storey,Oscar Fuentes,D,739,32.87,2248,AP certified count (via NYT); county rows scaled from civicAPI
 state_house,NV,40,0,NV-H-40,32031,Washoe,Julie A. Butler,R,3671,58.31,6296,AP certified count (via NYT); county rows scaled from civicAPI
@@ -48998,14 +49414,14 @@ state_house,NY,150,0,NY-H-150,36013,Chautauqua,Andrew M. Molitor,R,26911,62.86,4
 state_house,NY,150,0,NY-H-150,36013,Chautauqua,Thomas A. Carle,D,15901,37.14,42812,AP certified count (via NYT); county rows scaled from civicAPI
 state_house,NY,150,0,NY-H-150,36029,Erie,Thomas A. Carle,D,154,72.64,212,AP certified count (via NYT); county rows scaled from civicAPI
 state_house,NY,150,0,NY-H-150,36029,Erie,Andrew M. Molitor,R,58,27.36,212,AP certified count (via NYT); county rows scaled from civicAPI
-state_house,OH,2,0,OH-H-2,39049,Franklin,Charity Martin King,D,30880,100.0,30880,civicAPI
-state_house,OH,4,0,OH-H-4,39049,Franklin,Beryl Brown Piccolantonio,D,42617,100.0,42617,civicAPI
-state_house,OH,20,0,OH-H-20,39035,Cuyahoga,Eugene Miller,D,23546,100.0,23546,civicAPI
-state_house,OH,22,0,OH-H-22,39035,Cuyahoga,Darnell T. Brewer,D,31270,100.0,31270,civicAPI
-state_house,OH,24,0,OH-H-24,39061,Hamilton,Dani Isaacsohn,D,25507,100.0,25507,civicAPI
-state_house,OH,25,0,OH-H-25,39061,Hamilton,Cecil Thomas,D,30656,100.0,30656,civicAPI
-state_house,OH,38,0,OH-H-38,39113,Montgomery,Desiree Tims,D,30408,100.0,30408,civicAPI
-state_house,OH,64,0,OH-H-64,39155,Trumbull,Nick Santucci,R,26736,100.0,26736,civicAPI
+state_house,OH,2,0,OH-H-2,39049,Franklin,Charity Martin King,D,32015,100.0,32015,"Ohio Secretary of State (official results by precinct, 3 November 2026 general)"
+state_house,OH,4,0,OH-H-4,39049,Franklin,Beryl Brown Piccolantonio,D,43696,100.0,43696,"Ohio Secretary of State (official results by precinct, 3 November 2026 general)"
+state_house,OH,20,0,OH-H-20,39035,Cuyahoga,Eugene Miller,D,24376,100.0,24376,"Ohio Secretary of State (official results by precinct, 3 November 2026 general)"
+state_house,OH,22,0,OH-H-22,39035,Cuyahoga,Darnell T. Brewer,D,32136,100.0,32136,"Ohio Secretary of State (official results by precinct, 3 November 2026 general)"
+state_house,OH,24,0,OH-H-24,39061,Hamilton,Dani Isaacsohn,D,26722,100.0,26722,"Ohio Secretary of State (official results by precinct, 3 November 2026 general)"
+state_house,OH,25,0,OH-H-25,39061,Hamilton,Cecil Thomas,D,32046,100.0,32046,"Ohio Secretary of State (official results by precinct, 3 November 2026 general)"
+state_house,OH,38,0,OH-H-38,39113,Montgomery,Desiree Tims,D,31783,100.0,31783,"Ohio Secretary of State (official results by precinct, 3 November 2026 general)"
+state_house,OH,64,0,OH-H-64,39155,Trumbull,Nick Santucci,R,27108,100.0,27108,"Ohio Secretary of State (official results by precinct, 3 November 2026 general)"
 state_house,OH,82,0,OH-H-82,39039,Defiance,Roy W. Klopfenstein,R,7033,61.68,11403,AP certified count (via NYT); county rows scaled from civicAPI
 state_house,OH,82,0,OH-H-82,39039,Defiance,Maddux McCray,D,3850,33.76,11403,AP certified count (via NYT); county rows scaled from civicAPI
 state_house,OH,82,0,OH-H-82,39039,Defiance,Christopher Elder,L,520,4.56,11403,AP certified count (via NYT); county rows scaled from civicAPI
@@ -55271,60 +55687,250 @@ state_senate,ID,35,0,ID-S-35,16029,Caribou,Mark Harris,R,2164,86.8,2493,Idaho Se
 state_senate,ID,35,0,ID-S-35,16029,Caribou,Marty Rotz Kilhefner,D,329,13.2,2493,Idaho Secretary of State
 state_senate,ID,35,0,ID-S-35,16081,Teton,Marty Rotz Kilhefner,D,3553,58.95,6027,Idaho Secretary of State
 state_senate,ID,35,0,ID-S-35,16081,Teton,Mark Harris,R,2474,41.05,6027,Idaho Secretary of State
-state_senate,IL,15,0,IL-S-15,17091,Kankakee,Napoleon B. Harris III,D,3445,100.0,3445,civicAPI
-state_senate,IL,17,0,IL-S-17,17091,Kankakee,Frederick L. Walls,R,3627,59.21,6126,civicAPI
-state_senate,IL,17,0,IL-S-17,17091,Kankakee,Elgie R. Sims Jr.,D,2499,40.79,6126,civicAPI
-state_senate,IL,35,0,IL-S-35,17007,Boone,Dave Syverson,R,5823,60.0,9705,civicAPI
-state_senate,IL,35,0,IL-S-35,17007,Boone,Sarah B. Mertens,D,3882,40.0,9705,civicAPI
-state_senate,IL,36,0,IL-S-36,17131,Mercer,Brad Beekman,R,1075,58.9,1825,civicAPI
-state_senate,IL,36,0,IL-S-36,17131,Mercer,Michael W. Halpin,D,750,41.1,1825,civicAPI
-state_senate,IL,38,0,IL-S-38,17011,Bureau,Sue Rezin,R,1650,51.98,3174,civicAPI
-state_senate,IL,38,0,IL-S-38,17011,Bureau,Ernie R. Marcelain,D,1524,48.02,3174,civicAPI
-state_senate,IL,44,0,IL-S-44,17039,De Witt,Sally J. Turner,R,4876,100.0,4876,civicAPI
-state_senate,IL,44,0,IL-S-44,17105,Livingston,Sally J. Turner,R,46,100.0,46,civicAPI
-state_senate,IL,44,0,IL-S-44,17107,Logan,Sally J. Turner,R,8383,100.0,8383,civicAPI
-state_senate,IL,44,0,IL-S-44,17115,Macon,Sally J. Turner,R,11092,100.0,11092,civicAPI
-state_senate,IL,44,0,IL-S-44,17125,Mason,Sally J. Turner,R,92,100.0,92,civicAPI
-state_senate,IL,44,0,IL-S-44,17147,Piatt,Sally J. Turner,R,5914,100.0,5914,civicAPI
-state_senate,IL,44,0,IL-S-44,17179,Tazewell,Sally J. Turner,R,18198,100.0,18198,civicAPI
-state_senate,IL,45,0,IL-S-45,17007,Boone,Andrew S. Chesney,R,934,65.73,1421,civicAPI
-state_senate,IL,45,0,IL-S-45,17007,Boone,"Joseph H. ""Joe"" Berning",D,487,34.27,1421,civicAPI
-state_senate,IL,45,0,IL-S-45,17015,Carroll,Andrew S. Chesney,R,4207,68.69,6125,civicAPI
-state_senate,IL,45,0,IL-S-45,17015,Carroll,"Joseph H. ""Joe"" Berning",D,1918,31.31,6125,civicAPI
-state_senate,IL,45,0,IL-S-45,17141,Ogle,Andrew S. Chesney,R,8452,65.26,12951,civicAPI
-state_senate,IL,45,0,IL-S-45,17141,Ogle,"Joseph H. ""Joe"" Berning",D,4499,34.74,12951,civicAPI
-state_senate,IL,45,0,IL-S-45,17177,Stephenson,Andrew S. Chesney,R,9456,59.84,15803,civicAPI
-state_senate,IL,45,0,IL-S-45,17177,Stephenson,"Joseph H. ""Joe"" Berning",D,6347,40.16,15803,civicAPI
-state_senate,IL,47,0,IL-S-47,17125,Mason,Neil Anderson,R,3763,100.0,3763,civicAPI
-state_senate,IL,47,0,IL-S-47,17131,Mercer,Neil Anderson,R,3537,100.0,3537,civicAPI
-state_senate,IL,47,0,IL-S-47,17179,Tazewell,Neil Anderson,R,9300,100.0,9300,civicAPI
-state_senate,IL,48,0,IL-S-48,17021,Christian,Frank Lesko,R,1720,67.88,2534,civicAPI
-state_senate,IL,48,0,IL-S-48,17021,Christian,Doris Turner,D,814,32.12,2534,civicAPI
-state_senate,IL,48,0,IL-S-48,17115,Macon,Doris Turner,D,8682,61.34,14155,civicAPI
-state_senate,IL,48,0,IL-S-48,17115,Macon,Frank Lesko,R,5473,38.66,14155,civicAPI
-state_senate,IL,50,0,IL-S-50,17117,Macoupin,Jil Tracy,R,4652,100.0,4652,civicAPI
-state_senate,IL,51,0,IL-S-51,17023,Clark,Chapin Rose,R,5388,100.0,5388,civicAPI
-state_senate,IL,51,0,IL-S-51,17029,Coles,Chapin Rose,R,13424,100.0,13424,civicAPI
-state_senate,IL,51,0,IL-S-51,17033,Crawford,Chapin Rose,R,5729,100.0,5729,civicAPI
-state_senate,IL,51,0,IL-S-51,17041,Douglas,Chapin Rose,R,5594,100.0,5594,civicAPI
-state_senate,IL,51,0,IL-S-51,17045,Edgar,Chapin Rose,R,5035,100.0,5035,civicAPI
-state_senate,IL,51,0,IL-S-51,17053,Ford,Chapin Rose,R,325,100.0,325,civicAPI
-state_senate,IL,51,0,IL-S-51,17139,Moultrie,Chapin Rose,R,245,100.0,245,civicAPI
-state_senate,IL,51,0,IL-S-51,17183,Vermilion,Chapin Rose,R,6619,100.0,6619,civicAPI
-state_senate,IL,53,0,IL-S-53,17011,Bureau,Chris Balkema,R,237,100.0,237,civicAPI
-state_senate,IL,53,0,IL-S-53,17053,Ford,Chris Balkema,R,3770,100.0,3770,civicAPI
-state_senate,IL,53,0,IL-S-53,17105,Livingston,Chris Balkema,R,10486,100.0,10486,civicAPI
-state_senate,IL,53,0,IL-S-53,17123,Marshall,Chris Balkema,R,3564,100.0,3564,civicAPI
-state_senate,IL,53,0,IL-S-53,17155,Putnam,Chris Balkema,R,1767,100.0,1767,civicAPI
-state_senate,IL,53,0,IL-S-53,17179,Tazewell,Chris Balkema,R,6378,100.0,6378,civicAPI
-state_senate,IL,54,0,IL-S-54,17021,Christian,Steve McClure,R,7566,100.0,7566,civicAPI
-state_senate,IL,54,0,IL-S-54,17115,Macon,Steve McClure,R,4320,100.0,4320,civicAPI
-state_senate,IL,54,0,IL-S-54,17117,Macoupin,Steve McClure,R,9284,100.0,9284,civicAPI
-state_senate,IL,54,0,IL-S-54,17135,Montgomery,Steve McClure,R,7835,100.0,7835,civicAPI
-state_senate,IL,54,0,IL-S-54,17139,Moultrie,Steve McClure,R,4061,100.0,4061,civicAPI
-state_senate,IL,54,0,IL-S-54,17173,Shelby,Steve McClure,R,7914,100.0,7914,civicAPI
-state_senate,IL,59,0,IL-S-59,17069,Hardin,Paul Jacobs,R,1076,78.08,1378,civicAPI
-state_senate,IL,59,0,IL-S-59,17069,Hardin,"Tamiko ""T.C."" Mueller",D,302,21.92,1378,civicAPI
+state_senate,IL,2,0,IL-S-2,17031,Cook,Omar Aquino,D,48399,100.0,48399,Illinois State Board of Elections
+state_senate,IL,3,0,IL-S-3,17031,Cook,Mattie Hunter,D,46894,100.0,46894,Illinois State Board of Elections
+state_senate,IL,5,0,IL-S-5,17031,Cook,Lakesia Collins,D,51061,100.0,51061,Illinois State Board of Elections
+state_senate,IL,6,0,IL-S-6,17031,Cook,Sara Feigenholtz,D,76167,100.0,76167,Illinois State Board of Elections
+state_senate,IL,8,0,IL-S-8,17031,Cook,Ram Villivalam,D,45408,74.67,60811,Illinois State Board of Elections
+state_senate,IL,8,0,IL-S-8,17031,Cook,Vince Romano,R,15397,25.32,60811,Illinois State Board of Elections
+state_senate,IL,8,0,IL-S-8,17031,Cook,Aris F. Yanibas,W,6,0.01,60811,Illinois State Board of Elections
+state_senate,IL,9,0,IL-S-9,17031,Cook,Patrick Hanley,D,67609,81.34,83119,Illinois State Board of Elections
+state_senate,IL,9,0,IL-S-9,17031,Cook,Tom Lally,R,15510,18.66,83119,Illinois State Board of Elections
+state_senate,IL,11,0,IL-S-11,17031,Cook,Mike Porfirio,D,44610,100.0,44610,Illinois State Board of Elections
+state_senate,IL,12,0,IL-S-12,17031,Cook,Celina Villanueva,D,31690,99.78,31760,Illinois State Board of Elections
+state_senate,IL,12,0,IL-S-12,17031,Cook,Jordan Villas,W,70,0.22,31760,Illinois State Board of Elections
+state_senate,IL,14,0,IL-S-14,17031,Cook,Emil Jones III,D,49837,77.44,64352,Illinois State Board of Elections
+state_senate,IL,14,0,IL-S-14,17031,Cook,Brian Skala,R,14479,22.5,64352,Illinois State Board of Elections
+state_senate,IL,14,0,IL-S-14,17031,Cook,Paris Walker Thomas,W,36,0.06,64352,Illinois State Board of Elections
+state_senate,IL,14,0,IL-S-14,17197,Will,Brian Skala,R,666,60.6,1099,Illinois State Board of Elections
+state_senate,IL,14,0,IL-S-14,17197,Will,Emil Jones III,D,433,39.4,1099,Illinois State Board of Elections
+state_senate,IL,14,0,IL-S-14,17197,Will,Paris Walker Thomas,W,0,0.0,1099,Illinois State Board of Elections
+state_senate,IL,15,0,IL-S-15,17031,Cook,Napoleon B. Harris III,D,49738,100.0,49738,Illinois State Board of Elections
+state_senate,IL,15,0,IL-S-15,17091,Kankakee,Napoleon B. Harris III,D,3445,100.0,3445,Illinois State Board of Elections
+state_senate,IL,15,0,IL-S-15,17197,Will,Napoleon B. Harris III,D,4449,100.0,4449,Illinois State Board of Elections
+state_senate,IL,17,0,IL-S-17,17031,Cook,Elgie R. Sims Jr.,D,52803,91.74,57557,Illinois State Board of Elections
+state_senate,IL,17,0,IL-S-17,17031,Cook,Frederick L. Walls,R,4754,8.26,57557,Illinois State Board of Elections
+state_senate,IL,17,0,IL-S-17,17091,Kankakee,Frederick L. Walls,R,3627,59.21,6126,Illinois State Board of Elections
+state_senate,IL,17,0,IL-S-17,17091,Kankakee,Elgie R. Sims Jr.,D,2499,40.79,6126,Illinois State Board of Elections
+state_senate,IL,17,0,IL-S-17,17197,Will,Elgie R. Sims Jr.,D,1163,59.61,1951,Illinois State Board of Elections
+state_senate,IL,17,0,IL-S-17,17197,Will,Frederick L. Walls,R,788,40.39,1951,Illinois State Board of Elections
+state_senate,IL,18,0,IL-S-18,17031,Cook,Frances Ann Hurley,D,50595,67.63,74811,Illinois State Board of Elections
+state_senate,IL,18,0,IL-S-18,17031,Cook,Christine McGovern,R,24216,32.37,74811,Illinois State Board of Elections
+state_senate,IL,20,0,IL-S-20,17031,Cook,Graciela Guzman,D,57132,100.0,57132,Illinois State Board of Elections
+state_senate,IL,21,0,IL-S-21,17043,DuPage,Laura Ellman,D,48261,66.83,72215,Illinois State Board of Elections
+state_senate,IL,21,0,IL-S-21,17043,DuPage,Julie Berkowicz,R,23954,33.17,72215,Illinois State Board of Elections
+state_senate,IL,21,0,IL-S-21,17197,Will,Laura Ellman,D,9039,66.42,13608,Illinois State Board of Elections
+state_senate,IL,21,0,IL-S-21,17197,Will,Julie Berkowicz,R,4569,33.58,13608,Illinois State Board of Elections
+state_senate,IL,23,0,IL-S-23,17031,Cook,"Suzanne ""Suzy"" Glowiak Hilton",D,751,66.87,1123,Illinois State Board of Elections
+state_senate,IL,23,0,IL-S-23,17031,Cook,Linda Z. Polacek,R,372,33.13,1123,Illinois State Board of Elections
+state_senate,IL,23,0,IL-S-23,17043,DuPage,"Suzanne ""Suzy"" Glowiak Hilton",D,46395,64.39,72050,Illinois State Board of Elections
+state_senate,IL,23,0,IL-S-23,17043,DuPage,Linda Z. Polacek,R,25655,35.61,72050,Illinois State Board of Elections
+state_senate,IL,24,0,IL-S-24,17031,Cook,"Benjamin ""Ben"" McAdams",D,5647,58.22,9699,Illinois State Board of Elections
+state_senate,IL,24,0,IL-S-24,17031,Cook,Seth Lewis,R,4052,41.78,9699,Illinois State Board of Elections
+state_senate,IL,24,0,IL-S-24,17043,DuPage,"Benjamin ""Ben"" McAdams",D,39897,54.47,73248,Illinois State Board of Elections
+state_senate,IL,24,0,IL-S-24,17043,DuPage,Seth Lewis,R,33351,45.53,73248,Illinois State Board of Elections
+state_senate,IL,26,0,IL-S-26,17031,Cook,Nabeela Syed,D,19093,60.91,31346,Illinois State Board of Elections
+state_senate,IL,26,0,IL-S-26,17031,Cook,Darby Hills,R,12253,39.09,31346,Illinois State Board of Elections
+state_senate,IL,26,0,IL-S-26,17089,Kane,Darby Hills,R,27,51.92,52,Illinois State Board of Elections
+state_senate,IL,26,0,IL-S-26,17089,Kane,Nabeela Syed,D,25,48.08,52,Illinois State Board of Elections
+state_senate,IL,26,0,IL-S-26,17097,Lake,Nabeela Syed,D,28127,56.68,49622,Illinois State Board of Elections
+state_senate,IL,26,0,IL-S-26,17097,Lake,Darby Hills,R,21495,43.32,49622,Illinois State Board of Elections
+state_senate,IL,26,0,IL-S-26,17111,McHenry,Nabeela Syed,D,5008,55.12,9085,Illinois State Board of Elections
+state_senate,IL,26,0,IL-S-26,17111,McHenry,Darby Hills,R,4077,44.88,9085,Illinois State Board of Elections
+state_senate,IL,27,0,IL-S-27,17031,Cook,Carina Santa Maria,D,46911,66.95,70072,Illinois State Board of Elections
+state_senate,IL,27,0,IL-S-27,17031,Cook,David Mathis,R,23161,33.05,70072,Illinois State Board of Elections
+state_senate,IL,29,0,IL-S-29,17031,Cook,Julie A. Morrison,D,25943,70.21,36950,Illinois State Board of Elections
+state_senate,IL,29,0,IL-S-29,17031,Cook,Kate McGrath,R,11007,29.79,36950,Illinois State Board of Elections
+state_senate,IL,29,0,IL-S-29,17097,Lake,Julie A. Morrison,D,29615,73.29,40406,Illinois State Board of Elections
+state_senate,IL,29,0,IL-S-29,17097,Lake,Kate McGrath,R,10791,26.71,40406,Illinois State Board of Elections
+state_senate,IL,30,0,IL-S-30,17031,Cook,Adriane L. Johnson,D,1608,100.0,1608,Illinois State Board of Elections
+state_senate,IL,30,0,IL-S-30,17097,Lake,Adriane L. Johnson,D,42714,100.0,42714,Illinois State Board of Elections
+state_senate,IL,32,0,IL-S-32,17097,Lake,Karen Battaglia,D,11951,52.55,22742,Illinois State Board of Elections
+state_senate,IL,32,0,IL-S-32,17097,Lake,Craig Wilcox,R,10791,47.45,22742,Illinois State Board of Elections
+state_senate,IL,32,0,IL-S-32,17111,McHenry,Karen Battaglia,D,31188,53.35,58454,Illinois State Board of Elections
+state_senate,IL,32,0,IL-S-32,17111,McHenry,Craig Wilcox,R,27266,46.65,58454,Illinois State Board of Elections
+state_senate,IL,33,0,IL-S-33,17043,DuPage,Michele Clark,D,928,55.34,1677,Illinois State Board of Elections
+state_senate,IL,33,0,IL-S-33,17043,DuPage,Danielle Penman,R,749,44.66,1677,Illinois State Board of Elections
+state_senate,IL,33,0,IL-S-33,17089,Kane,Michele Clark,D,38329,57.34,66842,Illinois State Board of Elections
+state_senate,IL,33,0,IL-S-33,17089,Kane,Danielle Penman,R,28513,42.66,66842,Illinois State Board of Elections
+state_senate,IL,33,0,IL-S-33,17111,McHenry,Michele Clark,D,9674,62.39,15505,Illinois State Board of Elections
+state_senate,IL,33,0,IL-S-33,17111,McHenry,Danielle Penman,R,5831,37.61,15505,Illinois State Board of Elections
+state_senate,IL,35,0,IL-S-35,17007,Boone,Dave Syverson,R,5823,60.0,9705,Illinois State Board of Elections
+state_senate,IL,35,0,IL-S-35,17007,Boone,Sarah B. Mertens,D,3882,40.0,9705,Illinois State Board of Elections
+state_senate,IL,35,0,IL-S-35,17037,DeKalb,Sarah B. Mertens,D,6375,50.31,12672,Illinois State Board of Elections
+state_senate,IL,35,0,IL-S-35,17037,DeKalb,Dave Syverson,R,6297,49.69,12672,Illinois State Board of Elections
+state_senate,IL,35,0,IL-S-35,17089,Kane,Sarah B. Mertens,D,13719,50.11,27376,Illinois State Board of Elections
+state_senate,IL,35,0,IL-S-35,17089,Kane,Dave Syverson,R,13657,49.89,27376,Illinois State Board of Elections
+state_senate,IL,35,0,IL-S-35,17111,McHenry,Sarah B. Mertens,D,17254,51.01,33823,Illinois State Board of Elections
+state_senate,IL,35,0,IL-S-35,17111,McHenry,Dave Syverson,R,16569,48.99,33823,Illinois State Board of Elections
+state_senate,IL,35,0,IL-S-35,17201,Winnebago,Dave Syverson,R,1692,51.23,3303,Illinois State Board of Elections
+state_senate,IL,35,0,IL-S-35,17201,Winnebago,Sarah B. Mertens,D,1611,48.77,3303,Illinois State Board of Elections
+state_senate,IL,36,0,IL-S-36,17073,Henry,Brad Beekman,R,2615,55.4,4720,Illinois State Board of Elections
+state_senate,IL,36,0,IL-S-36,17073,Henry,Michael W. Halpin,D,2105,44.6,4720,Illinois State Board of Elections
+state_senate,IL,36,0,IL-S-36,17095,Knox,Michael W. Halpin,D,6663,57.0,11689,Illinois State Board of Elections
+state_senate,IL,36,0,IL-S-36,17095,Knox,Brad Beekman,R,5026,43.0,11689,Illinois State Board of Elections
+state_senate,IL,36,0,IL-S-36,17109,McDonough,Brad Beekman,R,3085,53.94,5719,Illinois State Board of Elections
+state_senate,IL,36,0,IL-S-36,17109,McDonough,Michael W. Halpin,D,2634,46.06,5719,Illinois State Board of Elections
+state_senate,IL,36,0,IL-S-36,17131,Mercer,Brad Beekman,R,1075,58.9,1825,Illinois State Board of Elections
+state_senate,IL,36,0,IL-S-36,17131,Mercer,Michael W. Halpin,D,750,41.1,1825,Illinois State Board of Elections
+state_senate,IL,36,0,IL-S-36,17161,Rock Island,Michael W. Halpin,D,28224,67.85,41600,Illinois State Board of Elections
+state_senate,IL,36,0,IL-S-36,17161,Rock Island,Brad Beekman,R,13376,32.15,41600,Illinois State Board of Elections
+state_senate,IL,36,0,IL-S-36,17187,Warren,Brad Beekman,R,2820,57.41,4912,Illinois State Board of Elections
+state_senate,IL,36,0,IL-S-36,17187,Warren,Michael W. Halpin,D,2092,42.59,4912,Illinois State Board of Elections
+state_senate,IL,38,0,IL-S-38,17011,Bureau,Sue Rezin,R,1650,51.98,3174,Illinois State Board of Elections
+state_senate,IL,38,0,IL-S-38,17011,Bureau,Ernie R. Marcelain,D,1524,48.02,3174,Illinois State Board of Elections
+state_senate,IL,38,0,IL-S-38,17037,DeKalb,Ernie R. Marcelain,D,10471,64.43,16251,Illinois State Board of Elections
+state_senate,IL,38,0,IL-S-38,17037,DeKalb,Sue Rezin,R,5780,35.57,16251,Illinois State Board of Elections
+state_senate,IL,38,0,IL-S-38,17063,Grundy,Sue Rezin,R,4828,62.11,7773,Illinois State Board of Elections
+state_senate,IL,38,0,IL-S-38,17063,Grundy,Ernie R. Marcelain,D,2945,37.89,7773,Illinois State Board of Elections
+state_senate,IL,38,0,IL-S-38,17093,Kendall,Sue Rezin,R,12501,51.78,24141,Illinois State Board of Elections
+state_senate,IL,38,0,IL-S-38,17093,Kendall,Ernie R. Marcelain,D,11640,48.22,24141,Illinois State Board of Elections
+state_senate,IL,38,0,IL-S-38,17099,LaSalle,Sue Rezin,R,15594,59.04,26413,Illinois State Board of Elections
+state_senate,IL,38,0,IL-S-38,17099,LaSalle,Ernie R. Marcelain,D,10819,40.96,26413,Illinois State Board of Elections
+state_senate,IL,38,0,IL-S-38,17197,Will,Sue Rezin,R,201,50.63,397,Illinois State Board of Elections
+state_senate,IL,38,0,IL-S-38,17197,Will,Ernie R. Marcelain,D,196,49.37,397,Illinois State Board of Elections
+state_senate,IL,39,0,IL-S-39,17031,Cook,Don Harmon,D,50818,100.0,50818,Illinois State Board of Elections
+state_senate,IL,39,0,IL-S-39,17043,DuPage,Don Harmon,D,5244,100.0,5244,Illinois State Board of Elections
+state_senate,IL,41,0,IL-S-41,17031,Cook,John Curran,R,14641,100.0,14641,Illinois State Board of Elections
+state_senate,IL,41,0,IL-S-41,17043,DuPage,John Curran,R,37851,100.0,37851,Illinois State Board of Elections
+state_senate,IL,41,0,IL-S-41,17197,Will,John Curran,R,1114,100.0,1114,Illinois State Board of Elections
+state_senate,IL,42,0,IL-S-42,17043,DuPage,Jared Ploger,D,9377,75.44,12430,Illinois State Board of Elections
+state_senate,IL,42,0,IL-S-42,17043,DuPage,"Edgardo ""Eddie"" Perez",R,3053,24.56,12430,Illinois State Board of Elections
+state_senate,IL,42,0,IL-S-42,17089,Kane,Jared Ploger,D,21651,66.79,32415,Illinois State Board of Elections
+state_senate,IL,42,0,IL-S-42,17089,Kane,"Edgardo ""Eddie"" Perez",R,10764,33.21,32415,Illinois State Board of Elections
+state_senate,IL,42,0,IL-S-42,17093,Kendall,Jared Ploger,D,13442,66.95,20077,Illinois State Board of Elections
+state_senate,IL,42,0,IL-S-42,17093,Kendall,"Edgardo ""Eddie"" Perez",R,6635,33.05,20077,Illinois State Board of Elections
+state_senate,IL,42,0,IL-S-42,17197,Will,Jared Ploger,D,5775,72.54,7961,Illinois State Board of Elections
+state_senate,IL,42,0,IL-S-42,17197,Will,"Edgardo ""Eddie"" Perez",R,2186,27.46,7961,Illinois State Board of Elections
+state_senate,IL,44,0,IL-S-44,17039,De Witt,Sally J. Turner,R,4876,100.0,4876,Illinois State Board of Elections
+state_senate,IL,44,0,IL-S-44,17105,Livingston,Sally J. Turner,R,46,100.0,46,Illinois State Board of Elections
+state_senate,IL,44,0,IL-S-44,17107,Logan,Sally J. Turner,R,8383,100.0,8383,Illinois State Board of Elections
+state_senate,IL,44,0,IL-S-44,17113,McLean,Sally J. Turner,R,19207,100.0,19207,Illinois State Board of Elections
+state_senate,IL,44,0,IL-S-44,17115,Macon,Sally J. Turner,R,11092,100.0,11092,Illinois State Board of Elections
+state_senate,IL,44,0,IL-S-44,17125,Mason,Sally J. Turner,R,92,100.0,92,Illinois State Board of Elections
+state_senate,IL,44,0,IL-S-44,17147,Piatt,Sally J. Turner,R,5914,100.0,5914,Illinois State Board of Elections
+state_senate,IL,44,0,IL-S-44,17167,Sangamon,Sally J. Turner,R,1126,100.0,1126,Illinois State Board of Elections
+state_senate,IL,44,0,IL-S-44,17179,Tazewell,Sally J. Turner,R,18198,100.0,18198,Illinois State Board of Elections
+state_senate,IL,44,0,IL-S-44,17203,Woodford,Sally J. Turner,R,124,100.0,124,Illinois State Board of Elections
+state_senate,IL,45,0,IL-S-45,17007,Boone,Andrew S. Chesney,R,934,65.73,1421,Illinois State Board of Elections
+state_senate,IL,45,0,IL-S-45,17007,Boone,"Joseph H. ""Joe"" Berning",D,487,34.27,1421,Illinois State Board of Elections
+state_senate,IL,45,0,IL-S-45,17015,Carroll,Andrew S. Chesney,R,4207,68.69,6125,Illinois State Board of Elections
+state_senate,IL,45,0,IL-S-45,17015,Carroll,"Joseph H. ""Joe"" Berning",D,1918,31.31,6125,Illinois State Board of Elections
+state_senate,IL,45,0,IL-S-45,17037,DeKalb,Andrew S. Chesney,R,2865,59.77,4793,Illinois State Board of Elections
+state_senate,IL,45,0,IL-S-45,17037,DeKalb,"Joseph H. ""Joe"" Berning",D,1928,40.23,4793,Illinois State Board of Elections
+state_senate,IL,45,0,IL-S-45,17085,Jo Daviess,Andrew S. Chesney,R,6110,59.69,10236,Illinois State Board of Elections
+state_senate,IL,45,0,IL-S-45,17085,Jo Daviess,"Joseph H. ""Joe"" Berning",D,4126,40.31,10236,Illinois State Board of Elections
+state_senate,IL,45,0,IL-S-45,17141,Ogle,Andrew S. Chesney,R,8452,65.26,12951,Illinois State Board of Elections
+state_senate,IL,45,0,IL-S-45,17141,Ogle,"Joseph H. ""Joe"" Berning",D,4499,34.74,12951,Illinois State Board of Elections
+state_senate,IL,45,0,IL-S-45,17177,Stephenson,Andrew S. Chesney,R,9456,59.84,15803,Illinois State Board of Elections
+state_senate,IL,45,0,IL-S-45,17177,Stephenson,"Joseph H. ""Joe"" Berning",D,6347,40.16,15803,Illinois State Board of Elections
+state_senate,IL,45,0,IL-S-45,17201,Winnebago,Andrew S. Chesney,R,18383,56.1,32766,Illinois State Board of Elections
+state_senate,IL,45,0,IL-S-45,17201,Winnebago,"Joseph H. ""Joe"" Berning",D,14383,43.9,32766,Illinois State Board of Elections
+state_senate,IL,47,0,IL-S-47,17001,Adams,Neil Anderson,R,913,100.0,913,Illinois State Board of Elections
+state_senate,IL,47,0,IL-S-47,17057,Fulton,Neil Anderson,R,8966,100.0,8966,Illinois State Board of Elections
+state_senate,IL,47,0,IL-S-47,17067,Hancock,Neil Anderson,R,5855,100.0,5855,Illinois State Board of Elections
+state_senate,IL,47,0,IL-S-47,17071,Henderson,Neil Anderson,R,2152,100.0,2152,Illinois State Board of Elections
+state_senate,IL,47,0,IL-S-47,17073,Henry,Neil Anderson,R,7362,100.0,7362,Illinois State Board of Elections
+state_senate,IL,47,0,IL-S-47,17095,Knox,Neil Anderson,R,4330,100.0,4330,Illinois State Board of Elections
+state_senate,IL,47,0,IL-S-47,17109,McDonough,Neil Anderson,R,2907,100.0,2907,Illinois State Board of Elections
+state_senate,IL,47,0,IL-S-47,17125,Mason,Neil Anderson,R,3763,100.0,3763,Illinois State Board of Elections
+state_senate,IL,47,0,IL-S-47,17131,Mercer,Neil Anderson,R,3537,100.0,3537,Illinois State Board of Elections
+state_senate,IL,47,0,IL-S-47,17143,Peoria,Neil Anderson,R,8964,100.0,8964,Illinois State Board of Elections
+state_senate,IL,47,0,IL-S-47,17161,Rock Island,Neil Anderson,R,2594,100.0,2594,Illinois State Board of Elections
+state_senate,IL,47,0,IL-S-47,17169,Schuyler,Neil Anderson,R,465,100.0,465,Illinois State Board of Elections
+state_senate,IL,47,0,IL-S-47,17175,Stark,Neil Anderson,R,1263,100.0,1263,Illinois State Board of Elections
+state_senate,IL,47,0,IL-S-47,17179,Tazewell,Neil Anderson,R,9300,100.0,9300,Illinois State Board of Elections
+state_senate,IL,47,0,IL-S-47,17187,Warren,Neil Anderson,R,734,100.0,734,Illinois State Board of Elections
+state_senate,IL,48,0,IL-S-48,17021,Christian,Frank Lesko,R,1720,67.88,2534,Illinois State Board of Elections
+state_senate,IL,48,0,IL-S-48,17021,Christian,Doris Turner,D,814,32.12,2534,Illinois State Board of Elections
+state_senate,IL,48,0,IL-S-48,17115,Macon,Doris Turner,D,8682,61.34,14155,Illinois State Board of Elections
+state_senate,IL,48,0,IL-S-48,17115,Macon,Frank Lesko,R,5473,38.66,14155,Illinois State Board of Elections
+state_senate,IL,48,0,IL-S-48,17167,Sangamon,Doris Turner,D,35580,59.47,59827,Illinois State Board of Elections
+state_senate,IL,48,0,IL-S-48,17167,Sangamon,Frank Lesko,R,24247,40.53,59827,Illinois State Board of Elections
+state_senate,IL,50,0,IL-S-50,17001,Adams,Jil Tracy,R,20488,100.0,20488,Illinois State Board of Elections
+state_senate,IL,50,0,IL-S-50,17009,Brown,Jil Tracy,R,1751,100.0,1751,Illinois State Board of Elections
+state_senate,IL,50,0,IL-S-50,17013,Calhoun,Jil Tracy,R,1689,100.0,1689,Illinois State Board of Elections
+state_senate,IL,50,0,IL-S-50,17017,Cass,Jil Tracy,R,3309,100.0,3309,Illinois State Board of Elections
+state_senate,IL,50,0,IL-S-50,17061,Greene,Jil Tracy,R,3923,100.0,3923,Illinois State Board of Elections
+state_senate,IL,50,0,IL-S-50,17083,Jersey,Jil Tracy,R,6967,100.0,6967,Illinois State Board of Elections
+state_senate,IL,50,0,IL-S-50,17117,Macoupin,Jil Tracy,R,4652,100.0,4652,Illinois State Board of Elections
+state_senate,IL,50,0,IL-S-50,17119,Madison,Jil Tracy,R,8439,100.0,8439,Illinois State Board of Elections
+state_senate,IL,50,0,IL-S-50,17137,Morgan,Jil Tracy,R,8998,100.0,8998,Illinois State Board of Elections
+state_senate,IL,50,0,IL-S-50,17149,Pike,Jil Tracy,R,5165,100.0,5165,Illinois State Board of Elections
+state_senate,IL,50,0,IL-S-50,17169,Schuyler,Jil Tracy,R,2080,100.0,2080,Illinois State Board of Elections
+state_senate,IL,50,0,IL-S-50,17171,Scott,Jil Tracy,R,1896,100.0,1896,Illinois State Board of Elections
+state_senate,IL,51,0,IL-S-51,17019,Champaign,Chapin Rose,R,14288,100.0,14288,Illinois State Board of Elections
+state_senate,IL,51,0,IL-S-51,17023,Clark,Chapin Rose,R,5388,100.0,5388,Illinois State Board of Elections
+state_senate,IL,51,0,IL-S-51,17029,Coles,Chapin Rose,R,13424,100.0,13424,Illinois State Board of Elections
+state_senate,IL,51,0,IL-S-51,17033,Crawford,Chapin Rose,R,5729,100.0,5729,Illinois State Board of Elections
+state_senate,IL,51,0,IL-S-51,17035,Cumberland,Chapin Rose,R,3301,100.0,3301,Illinois State Board of Elections
+state_senate,IL,51,0,IL-S-51,17041,Douglas,Chapin Rose,R,5594,100.0,5594,Illinois State Board of Elections
+state_senate,IL,51,0,IL-S-51,17045,Edgar,Chapin Rose,R,5035,100.0,5035,Illinois State Board of Elections
+state_senate,IL,51,0,IL-S-51,17049,Effingham,Chapin Rose,R,1023,100.0,1023,Illinois State Board of Elections
+state_senate,IL,51,0,IL-S-51,17053,Ford,Chapin Rose,R,325,100.0,325,Illinois State Board of Elections
+state_senate,IL,51,0,IL-S-51,17079,Jasper,Chapin Rose,R,3752,100.0,3752,Illinois State Board of Elections
+state_senate,IL,51,0,IL-S-51,17101,Lawrence,Chapin Rose,R,3754,100.0,3754,Illinois State Board of Elections
+state_senate,IL,51,0,IL-S-51,17139,Moultrie,Chapin Rose,R,245,100.0,245,Illinois State Board of Elections
+state_senate,IL,51,0,IL-S-51,17183,Vermilion,Chapin Rose,R,6619,100.0,6619,Illinois State Board of Elections
+state_senate,IL,53,0,IL-S-53,17011,Bureau,Chris Balkema,R,237,100.0,237,Illinois State Board of Elections
+state_senate,IL,53,0,IL-S-53,17053,Ford,Chris Balkema,R,3770,100.0,3770,Illinois State Board of Elections
+state_senate,IL,53,0,IL-S-53,17063,Grundy,Chris Balkema,R,7657,100.0,7657,Illinois State Board of Elections
+state_senate,IL,53,0,IL-S-53,17075,Iroquois,Chris Balkema,R,8692,100.0,8692,Illinois State Board of Elections
+state_senate,IL,53,0,IL-S-53,17099,LaSalle,Chris Balkema,R,5941,100.0,5941,Illinois State Board of Elections
+state_senate,IL,53,0,IL-S-53,17105,Livingston,Chris Balkema,R,10486,100.0,10486,Illinois State Board of Elections
+state_senate,IL,53,0,IL-S-53,17113,McLean,Chris Balkema,R,8241,100.0,8241,Illinois State Board of Elections
+state_senate,IL,53,0,IL-S-53,17123,Marshall,Chris Balkema,R,3564,100.0,3564,Illinois State Board of Elections
+state_senate,IL,53,0,IL-S-53,17143,Peoria,Chris Balkema,R,330,100.0,330,Illinois State Board of Elections
+state_senate,IL,53,0,IL-S-53,17155,Putnam,Chris Balkema,R,1767,100.0,1767,Illinois State Board of Elections
+state_senate,IL,53,0,IL-S-53,17179,Tazewell,Chris Balkema,R,6378,100.0,6378,Illinois State Board of Elections
+state_senate,IL,53,0,IL-S-53,17197,Will,Chris Balkema,R,238,100.0,238,Illinois State Board of Elections
+state_senate,IL,53,0,IL-S-53,17203,Woodford,Chris Balkema,R,8145,100.0,8145,Illinois State Board of Elections
+state_senate,IL,54,0,IL-S-54,17021,Christian,Steve McClure,R,7566,100.0,7566,Illinois State Board of Elections
+state_senate,IL,54,0,IL-S-54,17035,Cumberland,Steve McClure,R,949,100.0,949,Illinois State Board of Elections
+state_senate,IL,54,0,IL-S-54,17049,Effingham,Steve McClure,R,11327,100.0,11327,Illinois State Board of Elections
+state_senate,IL,54,0,IL-S-54,17115,Macon,Steve McClure,R,4320,100.0,4320,Illinois State Board of Elections
+state_senate,IL,54,0,IL-S-54,17117,Macoupin,Steve McClure,R,9284,100.0,9284,Illinois State Board of Elections
+state_senate,IL,54,0,IL-S-54,17129,Menard,Steve McClure,R,3989,100.0,3989,Illinois State Board of Elections
+state_senate,IL,54,0,IL-S-54,17135,Montgomery,Steve McClure,R,7835,100.0,7835,Illinois State Board of Elections
+state_senate,IL,54,0,IL-S-54,17139,Moultrie,Steve McClure,R,4061,100.0,4061,Illinois State Board of Elections
+state_senate,IL,54,0,IL-S-54,17167,Sangamon,Steve McClure,R,14220,100.0,14220,Illinois State Board of Elections
+state_senate,IL,54,0,IL-S-54,17173,Shelby,Steve McClure,R,7914,100.0,7914,Illinois State Board of Elections
+state_senate,IL,56,0,IL-S-56,17119,Madison,Marsia Geldert-Murphey,D,31982,51.46,62153,Illinois State Board of Elections
+state_senate,IL,56,0,IL-S-56,17119,Madison,Erica Harriss,R,30171,48.54,62153,Illinois State Board of Elections
+state_senate,IL,56,0,IL-S-56,17163,St. Clair,Marsia Geldert-Murphey,D,8283,59.96,13815,Illinois State Board of Elections
+state_senate,IL,56,0,IL-S-56,17163,St. Clair,Erica Harriss,R,5532,40.04,13815,Illinois State Board of Elections
+state_senate,IL,57,0,IL-S-57,17119,Madison,Christopher Belt,D,1135,93.57,1213,Illinois State Board of Elections
+state_senate,IL,57,0,IL-S-57,17119,Madison,Daniel Rhyne,R,78,6.43,1213,Illinois State Board of Elections
+state_senate,IL,57,0,IL-S-57,17163,St. Clair,Christopher Belt,D,43780,59.54,73536,Illinois State Board of Elections
+state_senate,IL,57,0,IL-S-57,17163,St. Clair,Daniel Rhyne,R,29756,40.46,73536,Illinois State Board of Elections
+state_senate,IL,59,0,IL-S-59,17003,Alexander,Paul Jacobs,R,933,57.66,1618,Illinois State Board of Elections
+state_senate,IL,59,0,IL-S-59,17003,Alexander,"Tamiko ""T.C."" Mueller",D,685,42.34,1618,Illinois State Board of Elections
+state_senate,IL,59,0,IL-S-59,17055,Franklin,Paul Jacobs,R,4312,73.48,5868,Illinois State Board of Elections
+state_senate,IL,59,0,IL-S-59,17055,Franklin,"Tamiko ""T.C."" Mueller",D,1556,26.52,5868,Illinois State Board of Elections
+state_senate,IL,59,0,IL-S-59,17059,Gallatin,Paul Jacobs,R,1406,73.65,1909,Illinois State Board of Elections
+state_senate,IL,59,0,IL-S-59,17059,Gallatin,"Tamiko ""T.C."" Mueller",D,503,26.35,1909,Illinois State Board of Elections
+state_senate,IL,59,0,IL-S-59,17065,Hamilton,Paul Jacobs,R,490,80.59,608,Illinois State Board of Elections
+state_senate,IL,59,0,IL-S-59,17065,Hamilton,"Tamiko ""T.C."" Mueller",D,118,19.41,608,Illinois State Board of Elections
+state_senate,IL,59,0,IL-S-59,17069,Hardin,Paul Jacobs,R,1076,78.08,1378,Illinois State Board of Elections
+state_senate,IL,59,0,IL-S-59,17069,Hardin,"Tamiko ""T.C."" Mueller",D,302,21.92,1378,Illinois State Board of Elections
+state_senate,IL,59,0,IL-S-59,17077,Jackson,"Tamiko ""T.C."" Mueller",D,7708,66.6,11574,Illinois State Board of Elections
+state_senate,IL,59,0,IL-S-59,17077,Jackson,Paul Jacobs,R,3866,33.4,11574,Illinois State Board of Elections
+state_senate,IL,59,0,IL-S-59,17087,Johnson,Paul Jacobs,R,3662,78.79,4648,Illinois State Board of Elections
+state_senate,IL,59,0,IL-S-59,17087,Johnson,"Tamiko ""T.C."" Mueller",D,986,21.21,4648,Illinois State Board of Elections
+state_senate,IL,59,0,IL-S-59,17127,Massac,Paul Jacobs,R,3304,72.05,4586,Illinois State Board of Elections
+state_senate,IL,59,0,IL-S-59,17127,Massac,"Tamiko ""T.C."" Mueller",D,1282,27.95,4586,Illinois State Board of Elections
+state_senate,IL,59,0,IL-S-59,17151,Pope,Paul Jacobs,R,1255,78.63,1596,Illinois State Board of Elections
+state_senate,IL,59,0,IL-S-59,17151,Pope,"Tamiko ""T.C."" Mueller",D,341,21.37,1596,Illinois State Board of Elections
+state_senate,IL,59,0,IL-S-59,17153,Pulaski,Paul Jacobs,R,1504,69.37,2168,Illinois State Board of Elections
+state_senate,IL,59,0,IL-S-59,17153,Pulaski,"Tamiko ""T.C."" Mueller",D,664,30.63,2168,Illinois State Board of Elections
+state_senate,IL,59,0,IL-S-59,17165,Saline,Paul Jacobs,R,5514,74.39,7412,Illinois State Board of Elections
+state_senate,IL,59,0,IL-S-59,17165,Saline,"Tamiko ""T.C."" Mueller",D,1898,25.61,7412,Illinois State Board of Elections
+state_senate,IL,59,0,IL-S-59,17181,Union,Paul Jacobs,R,4303,69.85,6160,Illinois State Board of Elections
+state_senate,IL,59,0,IL-S-59,17181,Union,"Tamiko ""T.C."" Mueller",D,1857,30.15,6160,Illinois State Board of Elections
+state_senate,IL,59,0,IL-S-59,17193,White,Paul Jacobs,R,1104,82.02,1346,Illinois State Board of Elections
+state_senate,IL,59,0,IL-S-59,17193,White,"Tamiko ""T.C."" Mueller",D,242,17.98,1346,Illinois State Board of Elections
+state_senate,IL,59,0,IL-S-59,17199,Williamson,Paul Jacobs,R,16116,66.84,24113,Illinois State Board of Elections
+state_senate,IL,59,0,IL-S-59,17199,Williamson,"Tamiko ""T.C."" Mueller",D,7997,33.16,24113,Illinois State Board of Elections
 state_senate,IN,1,0,IN-S-1,18089,Lake,Scott Houldieson,D,26550,57.14,46467,civicAPI
 state_senate,IN,1,0,IN-S-1,18089,Lake,Trevor G. De Vries,R,19917,42.86,46467,civicAPI
 state_senate,IN,4,0,IN-S-4,18091,LaPorte,Rodney Pol,D,7523,63.57,11834,civicAPI
@@ -55339,8 +55945,10 @@ state_senate,IN,6,0,IN-S-6,18089,Lake,James (Jay) Starkey,R,17417,52.71,33042,ci
 state_senate,IN,6,0,IN-S-6,18089,Lake,Kate-Lynn Holley,D,15625,47.29,33042,civicAPI
 state_senate,IN,6,0,IN-S-6,18111,Newton,James (Jay) Starkey,R,2771,70.29,3942,civicAPI
 state_senate,IN,6,0,IN-S-6,18111,Newton,Kate-Lynn Holley,D,1171,29.71,3942,civicAPI
-state_senate,IN,11,0,IN-S-11,18039,Elkhart,Brian S. Schmutzler,R,6990,57.35,12189,civicAPI
-state_senate,IN,11,0,IN-S-11,18039,Elkhart,Gabrianna Gratzol,D,5199,42.65,12189,civicAPI
+state_senate,IN,11,0,IN-S-11,18039,Elkhart,Brian S. Schmutzler,R,6990,57.35,12189,Indiana Election Division
+state_senate,IN,11,0,IN-S-11,18039,Elkhart,Gabrianna Gratzol,D,5199,42.65,12189,Indiana Election Division
+state_senate,IN,11,0,IN-S-11,18141,St. Joseph,Gabrianna Gratzol,D,14262,55.58,25659,Indiana Election Division
+state_senate,IN,11,0,IN-S-11,18141,St. Joseph,Brian S. Schmutzler,R,11397,44.42,25659,Indiana Election Division
 state_senate,IN,14,0,IN-S-14,18003,Allen,Blaine Sefton,D,11161,51.04,21869,civicAPI
 state_senate,IN,14,0,IN-S-14,18003,Allen,Tyler Johnson,R,10708,48.96,21869,civicAPI
 state_senate,IN,14,0,IN-S-14,18033,DeKalb,Tyler Johnson,R,5591,66.67,8386,civicAPI
@@ -55474,84 +56082,113 @@ state_senate,IN,49,0,IN-S-49,18129,Posey,Jim Tomes,R,5191,64.38,8063,civicAPI
 state_senate,IN,49,0,IN-S-49,18129,Posey,Cindi Clayton,D,2872,35.62,8063,civicAPI
 state_senate,IN,49,0,IN-S-49,18163,Vanderburgh,Cindi Clayton,D,14730,52.43,28092,civicAPI
 state_senate,IN,49,0,IN-S-49,18163,Vanderburgh,Jim Tomes,R,13362,47.57,28092,civicAPI
-state_senate,KY,2,0,KY-S-2,21007,Ballard,Danny Carroll,R,0,0,0,civicAPI
-state_senate,KY,2,0,KY-S-2,21007,Ballard,Write-in,W,0,0,0,civicAPI
-state_senate,KY,2,0,KY-S-2,21039,Carlisle,Danny Carroll,R,0,0,0,civicAPI
-state_senate,KY,2,0,KY-S-2,21039,Carlisle,Write-in,W,0,0,0,civicAPI
-state_senate,KY,2,0,KY-S-2,21139,Livingston,Danny Carroll,R,0,0,0,civicAPI
-state_senate,KY,2,0,KY-S-2,21139,Livingston,Write-in,W,0,0,0,civicAPI
-state_senate,KY,2,0,KY-S-2,21145,McCracken,Danny Carroll,R,0,0,0,civicAPI
-state_senate,KY,2,0,KY-S-2,21145,McCracken,Write-in,W,0,0,0,civicAPI
-state_senate,KY,2,0,KY-S-2,21157,Marshall,Danny Carroll,R,0,0,0,civicAPI
-state_senate,KY,2,0,KY-S-2,21157,Marshall,Write-in,W,0,0,0,civicAPI
-state_senate,KY,12,0,KY-S-12,21021,Boyle,Amanda Mays Bledsoe,R,0,0,0,civicAPI
-state_senate,KY,12,0,KY-S-12,21021,Boyle,Write-in,W,0,0,0,civicAPI
-state_senate,KY,12,0,KY-S-12,21067,Fayette,Amanda Mays Bledsoe,R,0,0,0,civicAPI
-state_senate,KY,12,0,KY-S-12,21067,Fayette,Write-in,W,0,0,0,civicAPI
-state_senate,KY,12,0,KY-S-12,21167,Mercer,Amanda Mays Bledsoe,R,0,0,0,civicAPI
-state_senate,KY,12,0,KY-S-12,21167,Mercer,Write-in,W,0,0,0,civicAPI
-state_senate,KY,12,0,KY-S-12,21239,Woodford,Amanda Mays Bledsoe,R,0,0,0,civicAPI
-state_senate,KY,12,0,KY-S-12,21239,Woodford,Write-in,W,0,0,0,civicAPI
-state_senate,KY,16,0,KY-S-16,21001,Adair,"George Maxwell ""Max"" Wise",R,0,0,0,civicAPI
-state_senate,KY,16,0,KY-S-16,21001,Adair,Write-in,W,0,0,0,civicAPI
-state_senate,KY,16,0,KY-S-16,21003,Allen,"George Maxwell ""Max"" Wise",R,0,0,0,civicAPI
-state_senate,KY,16,0,KY-S-16,21003,Allen,Write-in,W,0,0,0,civicAPI
-state_senate,KY,16,0,KY-S-16,21169,Metcalfe,"George Maxwell ""Max"" Wise",R,0,0,0,civicAPI
-state_senate,KY,16,0,KY-S-16,21169,Metcalfe,Write-in,W,0,0,0,civicAPI
-state_senate,KY,16,0,KY-S-16,21171,Monroe,"George Maxwell ""Max"" Wise",R,0,0,0,civicAPI
-state_senate,KY,16,0,KY-S-16,21171,Monroe,Write-in,W,0,0,0,civicAPI
-state_senate,KY,16,0,KY-S-16,21217,Taylor,"George Maxwell ""Max"" Wise",R,0,0,0,civicAPI
-state_senate,KY,16,0,KY-S-16,21217,Taylor,Write-in,W,0,0,0,civicAPI
-state_senate,KY,16,0,KY-S-16,21227,Warren,"George Maxwell ""Max"" Wise",R,0,0,0,civicAPI
-state_senate,KY,16,0,KY-S-16,21227,Warren,Write-in,W,0,0,0,civicAPI
-state_senate,KY,18,0,KY-S-18,21019,Boyd,Robin L. Webb,R,0,0,0,civicAPI
-state_senate,KY,18,0,KY-S-18,21019,Boyd,Write-in,W,0,0,0,civicAPI
-state_senate,KY,18,0,KY-S-18,21043,Carter,Robin L. Webb,R,0,0,0,civicAPI
-state_senate,KY,18,0,KY-S-18,21043,Carter,Write-in,W,0,0,0,civicAPI
-state_senate,KY,18,0,KY-S-18,21089,Greenup,Robin L. Webb,R,0,0,0,civicAPI
-state_senate,KY,18,0,KY-S-18,21089,Greenup,Write-in,W,0,0,0,civicAPI
-state_senate,KY,18,0,KY-S-18,21135,Lewis,Robin L. Webb,R,0,0,0,civicAPI
-state_senate,KY,18,0,KY-S-18,21135,Lewis,Write-in,W,0,0,0,civicAPI
-state_senate,KY,28,0,KY-S-28,21011,Bath,Greg Elkins,R,0,0,0,civicAPI
-state_senate,KY,28,0,KY-S-28,21011,Bath,Write-in,W,0,0,0,civicAPI
-state_senate,KY,28,0,KY-S-28,21049,Clark,Greg Elkins,R,0,0,0,civicAPI
-state_senate,KY,28,0,KY-S-28,21049,Clark,Write-in,W,0,0,0,civicAPI
-state_senate,KY,28,0,KY-S-28,21067,Fayette,Greg Elkins,R,0,0,0,civicAPI
-state_senate,KY,28,0,KY-S-28,21067,Fayette,Write-in,W,0,0,0,civicAPI
-state_senate,KY,28,0,KY-S-28,21165,Menifee,Greg Elkins,R,0,0,0,civicAPI
-state_senate,KY,28,0,KY-S-28,21165,Menifee,Write-in,W,0,0,0,civicAPI
-state_senate,KY,28,0,KY-S-28,21173,Montgomery,Greg Elkins,R,0,0,0,civicAPI
-state_senate,KY,28,0,KY-S-28,21173,Montgomery,Write-in,W,0,0,0,civicAPI
-state_senate,KY,30,0,KY-S-30,21025,Breathitt,Brandon D. Smith,R,0,0,0,civicAPI
-state_senate,KY,30,0,KY-S-30,21025,Breathitt,Write-in,W,0,0,0,civicAPI
-state_senate,KY,30,0,KY-S-30,21065,Estill,Brandon D. Smith,R,0,0,0,civicAPI
-state_senate,KY,30,0,KY-S-30,21065,Estill,Write-in,W,0,0,0,civicAPI
-state_senate,KY,30,0,KY-S-30,21129,Lee,Brandon D. Smith,R,0,0,0,civicAPI
-state_senate,KY,30,0,KY-S-30,21129,Lee,Write-in,W,0,0,0,civicAPI
-state_senate,KY,30,0,KY-S-30,21131,Leslie,Brandon D. Smith,R,0,0,0,civicAPI
-state_senate,KY,30,0,KY-S-30,21131,Leslie,Write-in,W,0,0,0,civicAPI
-state_senate,KY,30,0,KY-S-30,21153,Magoffin,Brandon D. Smith,R,0,0,0,civicAPI
-state_senate,KY,30,0,KY-S-30,21153,Magoffin,Write-in,W,0,0,0,civicAPI
-state_senate,KY,30,0,KY-S-30,21175,Morgan,Brandon D. Smith,R,0,0,0,civicAPI
-state_senate,KY,30,0,KY-S-30,21175,Morgan,Write-in,W,0,0,0,civicAPI
-state_senate,KY,30,0,KY-S-30,21193,Perry,Brandon D. Smith,R,0,0,0,civicAPI
-state_senate,KY,30,0,KY-S-30,21193,Perry,Write-in,W,0,0,0,civicAPI
-state_senate,KY,30,0,KY-S-30,21197,Powell,Brandon D. Smith,R,0,0,0,civicAPI
-state_senate,KY,30,0,KY-S-30,21197,Powell,Write-in,W,0,0,0,civicAPI
-state_senate,KY,30,0,KY-S-30,21237,Wolfe,Brandon D. Smith,R,0,0,0,civicAPI
-state_senate,KY,30,0,KY-S-30,21237,Wolfe,Write-in,W,0,0,0,civicAPI
-state_senate,KY,32,0,KY-S-32,21141,Logan,Mike Wilson,R,0,0,0,civicAPI
-state_senate,KY,32,0,KY-S-32,21141,Logan,Write-in,W,0,0,0,civicAPI
-state_senate,KY,32,0,KY-S-32,21213,Simpson,Mike Wilson,R,0,0,0,civicAPI
-state_senate,KY,32,0,KY-S-32,21213,Simpson,Write-in,W,0,0,0,civicAPI
-state_senate,KY,32,0,KY-S-32,21219,Todd,Mike Wilson,R,0,0,0,civicAPI
-state_senate,KY,32,0,KY-S-32,21219,Todd,Write-in,W,0,0,0,civicAPI
-state_senate,KY,32,0,KY-S-32,21227,Warren,Mike Wilson,R,0,0,0,civicAPI
-state_senate,KY,32,0,KY-S-32,21227,Warren,Write-in,W,0,0,0,civicAPI
-state_senate,KY,38,0,KY-S-38,21029,Bullitt,Mike Nemes,R,0,0,0,civicAPI
-state_senate,KY,38,0,KY-S-38,21029,Bullitt,Write-in,W,0,0,0,civicAPI
-state_senate,KY,38,0,KY-S-38,21111,Jefferson,Mike Nemes,R,0,0,0,civicAPI
-state_senate,KY,38,0,KY-S-38,21111,Jefferson,Write-in,W,0,0,0,civicAPI
+state_senate,KY,2,0,KY-S-2,21007,Ballard,Danny Carroll,R,2245,100.0,2245,Kentucky State Board of Elections
+state_senate,KY,2,0,KY-S-2,21039,Carlisle,Danny Carroll,R,1393,100.0,1393,Kentucky State Board of Elections
+state_senate,KY,2,0,KY-S-2,21139,Livingston,Danny Carroll,R,2786,100.0,2786,Kentucky State Board of Elections
+state_senate,KY,2,0,KY-S-2,21145,McCracken,Danny Carroll,R,14936,100.0,14936,Kentucky State Board of Elections
+state_senate,KY,2,0,KY-S-2,21157,Marshall,Danny Carroll,R,9205,100.0,9205,Kentucky State Board of Elections
+state_senate,KY,4,0,KY-S-4,21101,Henderson,"Robert M. ""Robby"" Mills",R,9020,91.53,9855,Kentucky State Board of Elections
+state_senate,KY,4,0,KY-S-4,21101,Henderson,Janyna Lynn Russelburg,W,835,8.47,9855,Kentucky State Board of Elections
+state_senate,KY,4,0,KY-S-4,21107,Hopkins,"Robert M. ""Robby"" Mills",R,9926,95.67,10375,Kentucky State Board of Elections
+state_senate,KY,4,0,KY-S-4,21107,Hopkins,Janyna Lynn Russelburg,W,449,4.33,10375,Kentucky State Board of Elections
+state_senate,KY,4,0,KY-S-4,21225,Union,"Robert M. ""Robby"" Mills",R,3064,98.27,3118,Kentucky State Board of Elections
+state_senate,KY,4,0,KY-S-4,21225,Union,Janyna Lynn Russelburg,W,54,1.73,3118,Kentucky State Board of Elections
+state_senate,KY,4,0,KY-S-4,21233,Webster,"Robert M. ""Robby"" Mills",R,2699,98.15,2750,Kentucky State Board of Elections
+state_senate,KY,4,0,KY-S-4,21233,Webster,Janyna Lynn Russelburg,W,51,1.85,2750,Kentucky State Board of Elections
+state_senate,KY,6,0,KY-S-6,21111,Jefferson,Christian Furman,D,11234,63.82,17604,Kentucky State Board of Elections
+state_senate,KY,6,0,KY-S-6,21111,Jefferson,Lindsey Tichenor,R,6370,36.18,17604,Kentucky State Board of Elections
+state_senate,KY,6,0,KY-S-6,21185,Oldham,Lindsey Tichenor,R,15216,54.85,27740,Kentucky State Board of Elections
+state_senate,KY,6,0,KY-S-6,21185,Oldham,Christian Furman,D,12524,45.15,27740,Kentucky State Board of Elections
+state_senate,KY,6,0,KY-S-6,21223,Trimble,Lindsey Tichenor,R,1996,67.14,2973,Kentucky State Board of Elections
+state_senate,KY,6,0,KY-S-6,21223,Trimble,Christian Furman,D,977,32.86,2973,Kentucky State Board of Elections
+state_senate,KY,8,0,KY-S-8,21059,Daviess,Gary M. Boswell,R,17180,54.51,31515,Kentucky State Board of Elections
+state_senate,KY,8,0,KY-S-8,21059,Daviess,Vicki Quisenberry,D,14335,45.49,31515,Kentucky State Board of Elections
+state_senate,KY,8,0,KY-S-8,21091,Hancock,Gary M. Boswell,R,2346,67.22,3490,Kentucky State Board of Elections
+state_senate,KY,8,0,KY-S-8,21091,Hancock,Vicki Quisenberry,D,1144,32.78,3490,Kentucky State Board of Elections
+state_senate,KY,8,0,KY-S-8,21149,McLean,Gary M. Boswell,R,2299,70.59,3257,Kentucky State Board of Elections
+state_senate,KY,8,0,KY-S-8,21149,McLean,Vicki Quisenberry,D,958,29.41,3257,Kentucky State Board of Elections
+state_senate,KY,10,0,KY-S-10,21093,Hardin,Matt Deneen,R,20199,61.29,32956,Kentucky State Board of Elections
+state_senate,KY,10,0,KY-S-10,21093,Hardin,Christopher Gatrost,D,12757,38.71,32956,Kentucky State Board of Elections
+state_senate,KY,10,0,KY-S-10,21111,Jefferson,Matt Deneen,R,323,62.24,519,Kentucky State Board of Elections
+state_senate,KY,10,0,KY-S-10,21111,Jefferson,Christopher Gatrost,D,196,37.76,519,Kentucky State Board of Elections
+state_senate,KY,12,0,KY-S-12,21021,Boyle,Amanda Mays Bledsoe,R,6784,100.0,6784,Kentucky State Board of Elections
+state_senate,KY,12,0,KY-S-12,21067,Fayette,Amanda Mays Bledsoe,R,11278,100.0,11278,Kentucky State Board of Elections
+state_senate,KY,12,0,KY-S-12,21167,Mercer,Amanda Mays Bledsoe,R,5838,100.0,5838,Kentucky State Board of Elections
+state_senate,KY,12,0,KY-S-12,21239,Woodford,Amanda Mays Bledsoe,R,7631,100.0,7631,Kentucky State Board of Elections
+state_senate,KY,14,0,KY-S-14,21123,Larue,Ben Mudd,R,3543,73.72,4806,Kentucky State Board of Elections
+state_senate,KY,14,0,KY-S-14,21123,Larue,Carrie Gribbins Truitt,D,1263,26.28,4806,Kentucky State Board of Elections
+state_senate,KY,14,0,KY-S-14,21155,Marion,Ben Mudd,R,3806,58.74,6479,Kentucky State Board of Elections
+state_senate,KY,14,0,KY-S-14,21155,Marion,Carrie Gribbins Truitt,D,2673,41.26,6479,Kentucky State Board of Elections
+state_senate,KY,14,0,KY-S-14,21179,Nelson,Ben Mudd,R,10127,62.99,16076,Kentucky State Board of Elections
+state_senate,KY,14,0,KY-S-14,21179,Nelson,Carrie Gribbins Truitt,D,5949,37.01,16076,Kentucky State Board of Elections
+state_senate,KY,14,0,KY-S-14,21215,Spencer,Ben Mudd,R,5212,71.61,7278,Kentucky State Board of Elections
+state_senate,KY,14,0,KY-S-14,21215,Spencer,Carrie Gribbins Truitt,D,2066,28.39,7278,Kentucky State Board of Elections
+state_senate,KY,14,0,KY-S-14,21229,Washington,Ben Mudd,R,3239,68.03,4761,Kentucky State Board of Elections
+state_senate,KY,14,0,KY-S-14,21229,Washington,Carrie Gribbins Truitt,D,1522,31.97,4761,Kentucky State Board of Elections
+state_senate,KY,16,0,KY-S-16,21001,Adair,"George Maxwell ""Max"" Wise",R,4960,100.0,4960,Kentucky State Board of Elections
+state_senate,KY,16,0,KY-S-16,21003,Allen,"George Maxwell ""Max"" Wise",R,4251,100.0,4251,Kentucky State Board of Elections
+state_senate,KY,16,0,KY-S-16,21169,Metcalfe,"George Maxwell ""Max"" Wise",R,2617,100.0,2617,Kentucky State Board of Elections
+state_senate,KY,16,0,KY-S-16,21171,Monroe,"George Maxwell ""Max"" Wise",R,2668,100.0,2668,Kentucky State Board of Elections
+state_senate,KY,16,0,KY-S-16,21217,Taylor,"George Maxwell ""Max"" Wise",R,6703,100.0,6703,Kentucky State Board of Elections
+state_senate,KY,16,0,KY-S-16,21227,Warren,"George Maxwell ""Max"" Wise",R,6943,100.0,6943,Kentucky State Board of Elections
+state_senate,KY,18,0,KY-S-18,21019,Boyd,Robin L. Webb,R,8545,100.0,8545,Kentucky State Board of Elections
+state_senate,KY,18,0,KY-S-18,21043,Carter,Robin L. Webb,R,5527,100.0,5527,Kentucky State Board of Elections
+state_senate,KY,18,0,KY-S-18,21089,Greenup,Robin L. Webb,R,7853,100.0,7853,Kentucky State Board of Elections
+state_senate,KY,18,0,KY-S-18,21135,Lewis,Robin L. Webb,R,2640,100.0,2640,Kentucky State Board of Elections
+state_senate,KY,20,0,KY-S-20,21015,Boone,"Gex ""jay"" Williams",R,4572,67.54,6769,Kentucky State Board of Elections
+state_senate,KY,20,0,KY-S-20,21015,Boone,Stella R. Pollard,D,2197,32.46,6769,Kentucky State Board of Elections
+state_senate,KY,20,0,KY-S-20,21041,Carroll,"Gex ""jay"" Williams",R,1868,63.07,2962,Kentucky State Board of Elections
+state_senate,KY,20,0,KY-S-20,21041,Carroll,Stella R. Pollard,D,1094,36.93,2962,Kentucky State Board of Elections
+state_senate,KY,20,0,KY-S-20,21073,Franklin,Stella R. Pollard,D,11690,59.58,19622,Kentucky State Board of Elections
+state_senate,KY,20,0,KY-S-20,21073,Franklin,"Gex ""jay"" Williams",R,7932,40.42,19622,Kentucky State Board of Elections
+state_senate,KY,20,0,KY-S-20,21077,Gallatin,"Gex ""jay"" Williams",R,1846,68.88,2680,Kentucky State Board of Elections
+state_senate,KY,20,0,KY-S-20,21077,Gallatin,Stella R. Pollard,D,834,31.12,2680,Kentucky State Board of Elections
+state_senate,KY,20,0,KY-S-20,21117,Kenton,"Gex ""jay"" Williams",R,1968,60.24,3267,Kentucky State Board of Elections
+state_senate,KY,20,0,KY-S-20,21117,Kenton,Stella R. Pollard,D,1299,39.76,3267,Kentucky State Board of Elections
+state_senate,KY,20,0,KY-S-20,21187,Owen,"Gex ""jay"" Williams",R,2607,71.31,3656,Kentucky State Board of Elections
+state_senate,KY,20,0,KY-S-20,21187,Owen,Stella R. Pollard,D,1049,28.69,3656,Kentucky State Board of Elections
+state_senate,KY,22,0,KY-S-22,21067,Fayette,Donald R. Douglas,R,7952,88.58,8977,Kentucky State Board of Elections
+state_senate,KY,22,0,KY-S-22,21067,Fayette,Michael Wieland French,W,1025,11.42,8977,Kentucky State Board of Elections
+state_senate,KY,22,0,KY-S-22,21079,Garrard,Donald R. Douglas,R,4282,96.25,4449,Kentucky State Board of Elections
+state_senate,KY,22,0,KY-S-22,21079,Garrard,Michael Wieland French,W,167,3.75,4449,Kentucky State Board of Elections
+state_senate,KY,22,0,KY-S-22,21113,Jessamine,Donald R. Douglas,R,12561,94.25,13327,Kentucky State Board of Elections
+state_senate,KY,22,0,KY-S-22,21113,Jessamine,Michael Wieland French,W,766,5.75,13327,Kentucky State Board of Elections
+state_senate,KY,24,0,KY-S-24,21023,Bracken,"Shelley ""Funke"" Frommeyer",R,2085,73.23,2847,Kentucky State Board of Elections
+state_senate,KY,24,0,KY-S-24,21023,Bracken,Joshua Baker,D,762,26.77,2847,Kentucky State Board of Elections
+state_senate,KY,24,0,KY-S-24,21037,Campbell,"Shelley ""Funke"" Frommeyer",R,18448,53.2,34679,Kentucky State Board of Elections
+state_senate,KY,24,0,KY-S-24,21037,Campbell,Joshua Baker,D,16231,46.8,34679,Kentucky State Board of Elections
+state_senate,KY,24,0,KY-S-24,21117,Kenton,Joshua Baker,D,849,74.93,1133,Kentucky State Board of Elections
+state_senate,KY,24,0,KY-S-24,21117,Kenton,"Shelley ""Funke"" Frommeyer",R,284,25.07,1133,Kentucky State Board of Elections
+state_senate,KY,24,0,KY-S-24,21191,Pendleton,"Shelley ""Funke"" Frommeyer",R,3296,76.3,4320,Kentucky State Board of Elections
+state_senate,KY,24,0,KY-S-24,21191,Pendleton,Joshua Baker,D,1024,23.7,4320,Kentucky State Board of Elections
+state_senate,KY,26,0,KY-S-26,21111,Jefferson,Karen A. Berg,D,30081,68.23,44090,Kentucky State Board of Elections
+state_senate,KY,26,0,KY-S-26,21111,Jefferson,Everett C. Corley,R,14009,31.77,44090,Kentucky State Board of Elections
+state_senate,KY,28,0,KY-S-28,21011,Bath,Greg Elkins,R,2578,100.0,2578,Kentucky State Board of Elections
+state_senate,KY,28,0,KY-S-28,21049,Clark,Greg Elkins,R,8733,100.0,8733,Kentucky State Board of Elections
+state_senate,KY,28,0,KY-S-28,21067,Fayette,Greg Elkins,R,6517,100.0,6517,Kentucky State Board of Elections
+state_senate,KY,28,0,KY-S-28,21165,Menifee,Greg Elkins,R,1697,100.0,1697,Kentucky State Board of Elections
+state_senate,KY,28,0,KY-S-28,21173,Montgomery,Greg Elkins,R,5999,100.0,5999,Kentucky State Board of Elections
+state_senate,KY,30,0,KY-S-30,21025,Breathitt,Brandon D. Smith,R,2432,100.0,2432,Kentucky State Board of Elections
+state_senate,KY,30,0,KY-S-30,21065,Estill,Brandon D. Smith,R,3365,100.0,3365,Kentucky State Board of Elections
+state_senate,KY,30,0,KY-S-30,21129,Lee,Brandon D. Smith,R,1465,100.0,1465,Kentucky State Board of Elections
+state_senate,KY,30,0,KY-S-30,21131,Leslie,Brandon D. Smith,R,1945,100.0,1945,Kentucky State Board of Elections
+state_senate,KY,30,0,KY-S-30,21153,Magoffin,Brandon D. Smith,R,2937,100.0,2937,Kentucky State Board of Elections
+state_senate,KY,30,0,KY-S-30,21175,Morgan,Brandon D. Smith,R,2808,100.0,2808,Kentucky State Board of Elections
+state_senate,KY,30,0,KY-S-30,21193,Perry,Brandon D. Smith,R,5789,100.0,5789,Kentucky State Board of Elections
+state_senate,KY,30,0,KY-S-30,21197,Powell,Brandon D. Smith,R,2914,100.0,2914,Kentucky State Board of Elections
+state_senate,KY,30,0,KY-S-30,21237,Wolfe,Brandon D. Smith,R,1419,100.0,1419,Kentucky State Board of Elections
+state_senate,KY,32,0,KY-S-32,21141,Logan,Mike Wilson,R,6541,100.0,6541,Kentucky State Board of Elections
+state_senate,KY,32,0,KY-S-32,21213,Simpson,Mike Wilson,R,3789,100.0,3789,Kentucky State Board of Elections
+state_senate,KY,32,0,KY-S-32,21219,Todd,Mike Wilson,R,2522,100.0,2522,Kentucky State Board of Elections
+state_senate,KY,32,0,KY-S-32,21227,Warren,Mike Wilson,R,12961,100.0,12961,Kentucky State Board of Elections
+state_senate,KY,34,0,KY-S-34,21067,Fayette,Jessica D. McIntosh,D,7871,59.65,13196,Kentucky State Board of Elections
+state_senate,KY,34,0,KY-S-34,21067,Fayette,Jared K. Carpenter,R,5325,40.35,13196,Kentucky State Board of Elections
+state_senate,KY,34,0,KY-S-34,21151,Madison,Jared K. Carpenter,R,17335,55.81,31059,Kentucky State Board of Elections
+state_senate,KY,34,0,KY-S-34,21151,Madison,Jessica D. McIntosh,D,13724,44.19,31059,Kentucky State Board of Elections
+state_senate,KY,36,0,KY-S-36,21111,Jefferson,Sarah Cole McIntosh,D,26755,52.03,51418,Kentucky State Board of Elections
+state_senate,KY,36,0,KY-S-36,21111,Jefferson,Julie Raque Adams,R,24663,47.97,51418,Kentucky State Board of Elections
+state_senate,KY,38,0,KY-S-38,21029,Bullitt,Mike Nemes,R,19509,100.0,19509,Kentucky State Board of Elections
+state_senate,KY,38,0,KY-S-38,21111,Jefferson,Mike Nemes,R,6432,100.0,6432,Kentucky State Board of Elections
 state_senate,MA,1stbristolplymouth,0,MA-S-1stbristolplymouth,25005,Bristol,Michael J. Rodrigues,D,29452,59.06,49864,Massachusetts Secretary of the Commonwealth
 state_senate,MA,1stbristolplymouth,0,MA-S-1stbristolplymouth,25005,Bristol,Gabriel Boomer Amaral,R,20363,40.84,49864,Massachusetts Secretary of the Commonwealth
 state_senate,MA,1stbristolplymouth,0,MA-S-1stbristolplymouth,25005,Bristol,Write-in,W,49,0.1,49864,Massachusetts Secretary of the Commonwealth
@@ -57328,18 +57965,18 @@ state_senate,NV,14,0,NV-S-14,32013,Humboldt,Ira D. Hansen,R,4692,100.0,4692,civi
 state_senate,NV,14,0,NV-S-14,32015,Lander,Ira D. Hansen,R,1754,100.0,1754,civicAPI
 state_senate,NV,14,0,NV-S-14,32027,Pershing,Ira D. Hansen,R,1451,100.0,1451,civicAPI
 state_senate,NV,14,0,NV-S-14,32031,Washoe,Ira D. Hansen,R,35655,100.0,35655,civicAPI
-state_senate,NV,17,0,NV-S-17,32001,Churchill,Robin L. Titus,R,6920,74.17,9330,civicAPI
-state_senate,NV,17,0,NV-S-17,32001,Churchill,Lynne Ballatore,D,2410,25.83,9330,civicAPI
-state_senate,NV,17,0,NV-S-17,32005,Douglas,Robin L. Titus,R,17441,67.12,25984,civicAPI
-state_senate,NV,17,0,NV-S-17,32005,Douglas,Lynne Ballatore,D,8543,32.88,25984,civicAPI
-state_senate,NV,17,0,NV-S-17,32009,Esmeralda,Robin L. Titus,R,301,79.0,381,civicAPI
-state_senate,NV,17,0,NV-S-17,32009,Esmeralda,Lynne Ballatore,D,80,21.0,381,civicAPI
-state_senate,NV,17,0,NV-S-17,32019,Lyon,Robin L. Titus,R,16299,68.76,23703,civicAPI
-state_senate,NV,17,0,NV-S-17,32019,Lyon,Lynne Ballatore,D,7404,31.24,23703,civicAPI
-state_senate,NV,17,0,NV-S-17,32021,Mineral,Robin L. Titus,R,1048,66.12,1585,civicAPI
-state_senate,NV,17,0,NV-S-17,32021,Mineral,Lynne Ballatore,D,537,33.88,1585,civicAPI
-state_senate,NV,17,0,NV-S-17,32023,Nye,Robin L. Titus,R,819,78.75,1040,civicAPI
-state_senate,NV,17,0,NV-S-17,32023,Nye,Lynne Ballatore,D,221,21.25,1040,civicAPI
+state_senate,NV,17,0,NV-S-17,32001,Churchill,Robin L. Titus,R,7095,73.91,9599,"Nevada Secretary of State results page (2026 general election, State Senate District 17, results by county; read by the user 2026-12-24)"
+state_senate,NV,17,0,NV-S-17,32001,Churchill,Lynne Ballatore,D,2504,26.09,9599,"Nevada Secretary of State results page (2026 general election, State Senate District 17, results by county; read by the user 2026-12-24)"
+state_senate,NV,17,0,NV-S-17,32005,Douglas,Robin L. Titus,R,19285,67.14,28725,"Nevada Secretary of State results page (2026 general election, State Senate District 17, results by county; read by the user 2026-12-24)"
+state_senate,NV,17,0,NV-S-17,32005,Douglas,Lynne Ballatore,D,9440,32.86,28725,"Nevada Secretary of State results page (2026 general election, State Senate District 17, results by county; read by the user 2026-12-24)"
+state_senate,NV,17,0,NV-S-17,32009,Esmeralda,Robin L. Titus,R,308,78.77,391,"Nevada Secretary of State results page (2026 general election, State Senate District 17, results by county; read by the user 2026-12-24)"
+state_senate,NV,17,0,NV-S-17,32009,Esmeralda,Lynne Ballatore,D,83,21.23,391,"Nevada Secretary of State results page (2026 general election, State Senate District 17, results by county; read by the user 2026-12-24)"
+state_senate,NV,17,0,NV-S-17,32019,Lyon,Robin L. Titus,R,16591,68.53,24210,"Nevada Secretary of State results page (2026 general election, State Senate District 17, results by county; read by the user 2026-12-24)"
+state_senate,NV,17,0,NV-S-17,32019,Lyon,Lynne Ballatore,D,7619,31.47,24210,"Nevada Secretary of State results page (2026 general election, State Senate District 17, results by county; read by the user 2026-12-24)"
+state_senate,NV,17,0,NV-S-17,32021,Mineral,Robin L. Titus,R,1093,65.18,1677,"Nevada Secretary of State results page (2026 general election, State Senate District 17, results by county; read by the user 2026-12-24)"
+state_senate,NV,17,0,NV-S-17,32021,Mineral,Lynne Ballatore,D,584,34.82,1677,"Nevada Secretary of State results page (2026 general election, State Senate District 17, results by county; read by the user 2026-12-24)"
+state_senate,NV,17,0,NV-S-17,32023,Nye,Robin L. Titus,R,926,78.61,1178,"Nevada Secretary of State results page (2026 general election, State Senate District 17, results by county; read by the user 2026-12-24)"
+state_senate,NV,17,0,NV-S-17,32023,Nye,Lynne Ballatore,D,252,21.39,1178,"Nevada Secretary of State results page (2026 general election, State Senate District 17, results by county; read by the user 2026-12-24)"
 state_senate,NV,20,0,NV-S-20,32003,Clark,Danielle Gallant,R,41788,56.4,74096,AP certified count (via NYT); county rows scaled from civicAPI
 state_senate,NV,20,0,NV-S-20,32003,Clark,Calvin Sandoval,D,32308,43.6,74096,AP certified count (via NYT); county rows scaled from civicAPI
 state_senate,NY,10,0,NY-S-10,36081,Queens,James Sanders Jr,D,53705,98.76,54379,civicAPI
@@ -57430,16 +58067,16 @@ state_senate,NY,61,0,NY-S-61,36029,Erie,Jonathan D. Rivera,D,85394,98.41,86778,c
 state_senate,NY,61,0,NY-S-61,36029,Erie,Write-in,W,1384,1.59,86778,civicAPI
 state_senate,NY,63,0,NY-S-63,36029,Erie,April N. McCants-Baskin,D,59949,70.65,84850,AP certified count (via NYT); county rows scaled from civicAPI
 state_senate,NY,63,0,NY-S-63,36029,Erie,Geoffrey M. Szymanski,R,24901,29.35,84850,AP certified count (via NYT); county rows scaled from civicAPI
-state_senate,OH,1,0,OH-S-1,39039,Defiance,Craig S. Riedel,R,10775,100.0,10775,civicAPI
-state_senate,OH,1,0,OH-S-1,39051,Fulton,Craig S. Riedel,R,13217,100.0,13217,civicAPI
-state_senate,OH,1,0,OH-S-1,39063,Hancock,Craig S. Riedel,R,21355,100.0,21355,civicAPI
-state_senate,OH,1,0,OH-S-1,39065,Hardin,Craig S. Riedel,R,7245,100.0,7245,civicAPI
-state_senate,OH,1,0,OH-S-1,39069,Henry,Craig S. Riedel,R,8108,100.0,8108,civicAPI
-state_senate,OH,1,0,OH-S-1,39091,Logan,Craig S. Riedel,R,5411,100.0,5411,civicAPI
-state_senate,OH,1,0,OH-S-1,39125,Paulding,Craig S. Riedel,R,6700,100.0,6700,civicAPI
-state_senate,OH,1,0,OH-S-1,39137,Putnam,Craig S. Riedel,R,13067,100.0,13067,civicAPI
-state_senate,OH,1,0,OH-S-1,39161,Van Wert,Craig S. Riedel,R,8702,100.0,8702,civicAPI
-state_senate,OH,1,0,OH-S-1,39171,Williams,Craig S. Riedel,R,9870,100.0,9870,civicAPI
+state_senate,OH,1,0,OH-S-1,39039,Defiance,Craig S. Riedel,R,10887,100.0,10887,"Ohio Secretary of State (official results by precinct, 3 November 2026 general)"
+state_senate,OH,1,0,OH-S-1,39051,Fulton,Craig S. Riedel,R,13349,100.0,13349,"Ohio Secretary of State (official results by precinct, 3 November 2026 general)"
+state_senate,OH,1,0,OH-S-1,39063,Hancock,Craig S. Riedel,R,21572,100.0,21572,"Ohio Secretary of State (official results by precinct, 3 November 2026 general)"
+state_senate,OH,1,0,OH-S-1,39065,Hardin,Craig S. Riedel,R,7334,100.0,7334,"Ohio Secretary of State (official results by precinct, 3 November 2026 general)"
+state_senate,OH,1,0,OH-S-1,39069,Henry,Craig S. Riedel,R,8207,100.0,8207,"Ohio Secretary of State (official results by precinct, 3 November 2026 general)"
+state_senate,OH,1,0,OH-S-1,39091,Logan,Craig S. Riedel,R,5498,100.0,5498,"Ohio Secretary of State (official results by precinct, 3 November 2026 general)"
+state_senate,OH,1,0,OH-S-1,39125,Paulding,Craig S. Riedel,R,5158,100.0,5158,"Ohio Secretary of State (official results by precinct, 3 November 2026 general)"
+state_senate,OH,1,0,OH-S-1,39137,Putnam,Craig S. Riedel,R,13175,100.0,13175,"Ohio Secretary of State (official results by precinct, 3 November 2026 general)"
+state_senate,OH,1,0,OH-S-1,39161,Van Wert,Craig S. Riedel,R,8791,100.0,8791,"Ohio Secretary of State (official results by precinct, 3 November 2026 general)"
+state_senate,OH,1,0,OH-S-1,39171,Williams,Craig S. Riedel,R,9977,100.0,9977,"Ohio Secretary of State (official results by precinct, 3 November 2026 general)"
 state_senate,OR,3,0,OR-S-3,41029,Jackson,Denise D Krause,D,35307,54.09,65275,AP certified count (via NYT); county rows scaled from civicAPI
 state_senate,OR,3,0,OR-S-3,41029,Jackson,Brad Hicks,R,27390,41.96,65275,AP certified count (via NYT); county rows scaled from civicAPI
 state_senate,OR,3,0,OR-S-3,41029,Jackson,Clay Bearnson,I,2578,3.95,65275,AP certified count (via NYT); county rows scaled from civicAPI

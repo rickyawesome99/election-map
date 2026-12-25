@@ -556,10 +556,9 @@
    },
    "22": {
     "demVotes": 48601,
-    "repVotes": 0,
-    "othVotes": 1347,
-    "totalVotes": 49948,
-    "uncontested": true,
+    "repVotes": 1979,
+    "othVotes": 0,
+    "totalVotes": 50580,
     "candidates": [
      {
       "name": "Lupe Chavira Contreras",
@@ -575,8 +574,13 @@
      },
      {
       "name": "Jeannette Garcia",
-      "party": "O",
+      "party": "R",
       "votes": 1347
+     },
+     {
+      "name": "Roberto \"Robert\" Escobedo",
+      "party": "R",
+      "votes": 632
      }
     ]
    },
@@ -874,24 +878,28 @@
    },
    "6": {
     "demVotes": 58830,
-    "repVotes": 0,
+    "repVotes": 3199,
     "othVotes": 0,
-    "totalVotes": 58830,
-    "uncontested": true,
+    "totalVotes": 62029,
     "candidates": [
      {
       "name": "Theresa Hatathlie",
       "party": "D",
       "votes": 58830,
       "winner": true
+     },
+     {
+      "name": "Rich King",
+      "party": "R",
+      "votes": 3199
      }
     ]
    },
    "7": {
     "demVotes": 36030,
     "repVotes": 63019,
-    "othVotes": 0,
-    "totalVotes": 99049,
+    "othVotes": 38,
+    "totalVotes": 99087,
     "candidates": [
      {
       "name": "Wendy Rogers",
@@ -904,6 +912,11 @@
       "name": "Kyle Nitschke",
       "party": "D",
       "votes": 36030
+     },
+     {
+      "name": "Jeff \"J.D\" Daniels",
+      "party": "O",
+      "votes": 38
      }
     ]
    },
@@ -1025,11 +1038,10 @@
     ]
    },
    "14": {
-    "demVotes": 0,
+    "demVotes": 1588,
     "repVotes": 64591,
     "othVotes": 0,
-    "totalVotes": 64591,
-    "uncontested": true,
+    "totalVotes": 66179,
     "candidates": [
      {
       "name": "Warren Petersen",
@@ -1037,6 +1049,11 @@
       "votes": 64591,
       "incumbent": true,
       "winner": true
+     },
+     {
+      "name": "Kristin Clark",
+      "party": "D",
+      "votes": 1588
      }
     ]
    },
@@ -1134,10 +1151,10 @@
     ]
    },
    "20": {
-    "demVotes": 49966,
+    "demVotes": 49997,
     "repVotes": 0,
     "othVotes": 0,
-    "totalVotes": 49966,
+    "totalVotes": 49997,
     "uncontested": true,
     "candidates": [
      {
@@ -1146,6 +1163,11 @@
       "votes": 49966,
       "incumbent": true,
       "winner": true
+     },
+     {
+      "name": "Eric Howard Perkins",
+      "party": "D",
+      "votes": 31
      }
     ]
    },
@@ -1170,11 +1192,10 @@
     ]
    },
    "22": {
-    "demVotes": 6629,
-    "repVotes": 0,
-    "othVotes": 4267,
-    "totalVotes": 10896,
-    "uncontested": true,
+    "demVotes": 7244,
+    "repVotes": 3904,
+    "othVotes": 0,
+    "totalVotes": 11148,
     "candidates": [
      {
       "name": "Eva Diaz",
@@ -1184,13 +1205,48 @@
      },
      {
       "name": "Steve Robinson",
-      "party": "O",
+      "party": "R",
       "votes": 3722
      },
      {
       "name": "Steve Chapman",
-      "party": "O",
+      "party": "D",
       "votes": 545
+     },
+     {
+      "name": "Ryan Benson",
+      "party": "R",
+      "votes": 94
+     },
+     {
+      "name": "Jeffrey \"Jeff\" Norwood",
+      "party": "R",
+      "votes": 76
+     },
+     {
+      "name": "Marshall Joseph Sanchez",
+      "party": "R",
+      "votes": 7
+     },
+     {
+      "name": "Richard \"Dick\" Sean Weed",
+      "party": "R",
+      "votes": 5
+     },
+     {
+      "name": "Justin Crawford",
+      "party": "D",
+      "votes": 4
+     },
+     {
+      "name": "Kenya Raymond",
+      "party": "D",
+      "votes": 59
+     },
+     {
+      "name": "Paul Valach",
+      "party": "D",
+      "votes": 7
      }
     ]
    },

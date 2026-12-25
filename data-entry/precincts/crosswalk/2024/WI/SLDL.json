@@ -1,0 +1,24 @@
+{
+ "year": 2024,
+ "st": "WI",
+ "office": "SLDL",
+ "builder": "build_results_2024",
+ "variant": "",
+ "src": "rdh-2024",
+ "written": "2026-12-25T06:46:09Z",
+ "rounding": "each side to its rounded total by largest remainder",
+ "first_pid": 55000001,
+ "n": 7086,
+ "shapes": 7086,
+ "shapes_are_base": true,
+ "shape_source": "the base precincts",
+ "starts_at": "votes per base precinct",
+ "columns": {
+  "all": "the source's columns for this office"
+ },
+ "basis": "party",
+ "rows": {
+  "shapes": 15765,
+  "built": 6817
+ }
+}

@@ -55,7 +55,19 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2023-LA-attorney_general,runoff,liz-murrill,Liz Murrill,Liz Murrill,R,,R,444544,,1,la_sos
 2023-LA-governor,general,shawn-wilson,Shawn Wilson,Shawn Wilson,D,,D,275525,,,site_files_2026-12
 2023-LA-governor,general,jeff-landry,Jeff Landry,Jeff Landry,R,,R,547827,,1,site_files_2026-12
-2023-LA-governor,general,,Other candidates,,O,,O,239152,,,site_files_2026-12
+2023-LA-governor,general,stephen-waguespack,Stephen Waguespack,Stephen Waguespack,R,,O,62287,,,la_sos
+2023-LA-governor,general,john-schroder,John Schroder,John Schroder,R,,O,56654,,,la_sos
+2023-LA-governor,general,hunter-lundy,Hunter Lundy,Hunter Lundy,I,,O,52165,,,la_sos
+2023-LA-governor,general,danny-cole,Danny Cole,Danny Cole,D,,O,27662,,,la_sos
+2023-LA-governor,general,sharon-hewitt,Sharon Hewitt,Sharon Hewitt,R,,O,18468,,,la_sos
+2023-LA-governor,general,benjamin-barnes,Benjamin Barnes,Benjamin Barnes,I,,O,5190,,,la_sos
+2023-LA-governor,general,patrick-henry-barthel,Patrick Henry Barthel,Patrick Henry Barthel,R,,O,4426,,,la_sos
+2023-LA-governor,general,richard-nelson-la,Richard Nelson,Richard Nelson,R,,O,3605,,,la_sos
+2023-LA-governor,general,jeffery-istre,Jeffery Istre,Jeffery Istre,I,,O,3400,,,la_sos
+2023-LA-governor,general,xavier-ellis,Xavier Ellis,Xavier Ellis,R,,O,1734,,,la_sos
+2023-LA-governor,general,keitron-gagnon,Keitron Gagnon,Keitron Gagnon,I,No party,O,1260,,,la_sos
+2023-LA-governor,general,xan-john,Xan John,Xan John,R,,O,1164,,,la_sos
+2023-LA-governor,general,frank-scurlock,Frank Scurlock,Frank Scurlock,I,,O,1131,,,la_sos
 2023-LA-insurance_commissioner,primary,tim-temple,Tim Temple,Tim Temple,R,,R,,,1,site_research
 2023-LA-lieutenant_governor,primary,willie-jones,Willie Jones,Willie Jones,D,,D,211988,,,la_sos
 2023-LA-lieutenant_governor,primary,billy-nungesser,Billy Nungesser,Billy Nungesser,R,,R,678531,,1,la_sos
@@ -66,14 +78,24 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2023-LA-state_house-1,general,randall-liles,Randall Liles,Randall Liles,R,,R,3134,,,la_sos
 2023-LA-state_house-103,general,mike-bayham,Mike Bayham,"""Mike"" Bayham",R,,R,5834,,1,la_sos
 2023-LA-state_house-103,general,richie-lewis,Richie Lewis,"Richard ""Richie"" Lewis",R,,R,3634,,,la_sos
+2023-LA-state_house-103,primary,mike-bayham,Mike Bayham,"""Mike"" Bayham",R,,R,4713,,,la_sos
+2023-LA-state_house-103,primary,richie-lewis,Richie Lewis,"Richard ""Richie"" Lewis",R,,R,3203,,,la_sos
+2023-LA-state_house-103,primary,stacy-riley,Stacy Riley,"Stacy Riley, Sr.",D,,D,2192,,,la_sos
 2023-LA-state_house-104,general,jay-galle,Jay Gallé,"""Jay"" Gallé",R,,R,6260,,1,la_sos
 2023-LA-state_house-104,general,john-raymond,John Raymond,John Raymond,R,,R,3468,,,la_sos
 2023-LA-state_house-105,general,jacob-braud,Jacob Braud,Jacob Braud,R,,R,3232,,1,la_sos
 2023-LA-state_house-105,general,mack-cormier,Mack Cormier,Mack Cormier,D,,D,2561,1,,la_sos
+2023-LA-state_house-105,primary,jacob-braud,Jacob Braud,Jacob Braud,R,,R,3686,,,la_sos
+2023-LA-state_house-105,primary,joanna-cappiello-leopold,Joanna Cappiello-Leopold,Joanna Cappiello-Leopold,D,,D,2456,,,la_sos
+2023-LA-state_house-105,primary,mack-cormier,Mack Cormier,Mack Cormier,D,,D,2611,,,la_sos
+2023-LA-state_house-105,primary,don-vallee,Don Vallee,"Donald ""Don"" Vallee",R,,R,368,,,la_sos
 2023-LA-state_house-15,general,foy-gadberry,Foy Gadberry,Foy Gadberry,R,,R,5340,1,1,la_sos
 2023-LA-state_house-15,general,scotty-robinson,Scotty Robinson,"Randall ""Scotty"" Robinson",R,,R,4457,,,la_sos
 2023-LA-state_house-18,general,jeremy-lacombe,Jeremy LaCombe,Jeremy S. LaCombe,R,,R,6635,1,1,la_sos
 2023-LA-state_house-18,general,tammi-fabre,Tammi Fabre,Tammi Fabre,R,,R,5331,,,la_sos
+2023-LA-state_house-18,primary,tammi-fabre,Tammi Fabre,Tammi Fabre,R,,R,5602,,,la_sos
+2023-LA-state_house-18,primary,jeremy-lacombe,Jeremy LaCombe,Jeremy S. LaCombe,R,,R,6354,,,la_sos
+2023-LA-state_house-18,primary,shanda-paul,Shanda Paul,Shanda Paul,D,,D,2791,,,la_sos
 2023-LA-state_house-19,general,francis-thompson,Francis Thompson,Francis Thompson,R,,R,8622,,1,la_sos
 2023-LA-state_house-19,general,norm-davis,Norm Davis,"""Norm"" Davis",O,,O,2442,,,la_sos
 2023-LA-state_house-2,general,steven-jackson,Steven Jackson,Steven Jackson,D,,D,2666,,1,la_sos
@@ -82,8 +104,15 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2023-LA-state_house-20,general,kevin-bates,Kevin Bates,Kevin Bates,R,,R,5788,,,la_sos
 2023-LA-state_house-21,general,travis-johnson-la,Travis Johnson,C. Travis Johnson,D,,D,4787,1,1,la_sos
 2023-LA-state_house-21,general,jamie-davis,Jamie Davis,"James ""Jamie"" Davis, Jr.",D,,D,4353,,,la_sos
+2023-LA-state_house-21,primary,jamie-davis,Jamie Davis,"James ""Jamie"" Davis, Jr.",D,,D,4755,,,la_sos
+2023-LA-state_house-21,primary,travis-johnson-la,Travis Johnson,C. Travis Johnson,D,,D,5279,,,la_sos
+2023-LA-state_house-21,primary,clark-white,Clark White,"Clark White, Jr.",D,,D,777,,,la_sos
 2023-LA-state_house-23,general,shaun-mena,Shaun Mena,Shaun Mena,D,,D,2500,,1,la_sos
 2023-LA-state_house-23,general,tammy-savoie,Tammy Savoie,Tammy M. Savoie,D,,D,1820,,,la_sos
+2023-LA-state_house-23,primary,bryan-jefferson,Bryan Jefferson,Bryan Jefferson,D,,D,988,,,la_sos
+2023-LA-state_house-23,primary,shaun-mena,Shaun Mena,Shaun Mena,D,,D,1928,,,la_sos
+2023-LA-state_house-23,primary,pearl-ricks,Pearl Ricks,Pearl Ricks,D,,D,1430,,,la_sos
+2023-LA-state_house-23,primary,tammy-savoie,Tammy Savoie,Tammy M. Savoie,D,,D,2403,,,la_sos
 2023-LA-state_house-24,general,rodney-schamerhorn,Rodney Schamerhorn,Rodney Schamerhorn,R,,R,5678,1,1,la_sos
 2023-LA-state_house-24,general,clarence-beebe,Clarence Beebe,Clarence Beebe,R,,R,3747,,,la_sos
 2023-LA-state_house-25,general,jason-dewitt,Jason DeWitt,Jason Dewitt,R,,R,7130,,1,la_sos
@@ -104,6 +133,9 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2023-LA-state_house-39,general,mckinley-james,Mckinley James,"Mckinley James, Jr.",D,,D,2543,,,la_sos
 2023-LA-state_house-4,general,joy-walters,Joy Walters,Joy Walters,D,,D,3974,,1,la_sos
 2023-LA-state_house-4,general,jasmine-green,Jasmine Green,Jasmine R. Green,D,,D,3407,,,la_sos
+2023-LA-state_house-4,primary,jasmine-green,Jasmine Green,Jasmine R. Green,D,,D,2318,,,la_sos
+2023-LA-state_house-4,primary,lyndon-johnson-la,Lyndon Johnson,Lyndon B. Johnson,D,,D,2288,,,la_sos
+2023-LA-state_house-4,primary,joy-walters,Joy Walters,Joy Walters,D,,D,2377,,,la_sos
 2023-LA-state_house-40,general,dustin-miller,Dustin Miller,Dustin Miller,D,,D,8853,1,1,la_sos
 2023-LA-state_house-40,general,allen-guillory,Allen Guillory,Allen Guillory,D,,D,2034,,,la_sos
 2023-LA-state_house-42,general,chance-henry,Chance Henry,Chance Henry,R,,R,6601,1,1,la_sos
@@ -125,8 +157,19 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2023-LA-state_house-50,general,gloria-robertson,Gloria Robertson,Gloria R. Robertson,D,,D,2808,,,la_sos
 2023-LA-state_house-53,general,jessica-domangue,Jessica Domangue,Jessica Domangue,R,,R,3170,,1,la_sos
 2023-LA-state_house-53,general,dirk-guidry,Dirk Guidry,Dirk Guidry,R,,R,2973,,,la_sos
+2023-LA-state_house-53,primary,jessica-domangue,Jessica Domangue,Jessica Domangue,R,,R,3001,,,la_sos
+2023-LA-state_house-53,primary,dirk-guidry,Dirk Guidry,Dirk Guidry,R,,R,2552,,,la_sos
+2023-LA-state_house-53,primary,willis-trosclair,Willis Trosclair,"Willis Trosclair, Jr.",R,,R,1458,,,la_sos
 2023-LA-state_house-57,general,sylvia-taylor,Sylvia Taylor,Sylvia Taylor,D,,D,4488,,1,la_sos
 2023-LA-state_house-57,general,russ-wise,Russ Wise,"Russell ""Russ"" Wise",O,,O,2398,,,la_sos
+2023-LA-state_house-57,primary,shane-bailey,Shane Bailey,Shane Bailey,D,,D,1264,,,la_sos
+2023-LA-state_house-57,primary,ali-burl,Ali Burl,"Albert ""Ali"" Burl III",D,,D,1211,,,la_sos
+2023-LA-state_house-57,primary,rodney-nicholas,Rodney Nicholas,Rodney Nicholas,D,,D,864,,,la_sos
+2023-LA-state_house-57,primary,shondrell-perrilloux,Shondrell Perrilloux,Shondrell Perrilloux,R,,R,1530,,,la_sos
+2023-LA-state_house-57,primary,larry-sorapuru,Larry Sorapuru,"Larry Sorapuru, Jr.",D,,D,990,,,la_sos
+2023-LA-state_house-57,primary,michelle-sweeney,Michelle Sweeney,Michelle Sweeney,D,,D,741,,,la_sos
+2023-LA-state_house-57,primary,sylvia-taylor,Sylvia Taylor,Sylvia Taylor,D,,D,1722,,,la_sos
+2023-LA-state_house-57,primary,russ-wise,Russ Wise,"Russell ""Russ"" Wise",O,,O,1573,,,la_sos
 2023-LA-state_house-6,general,michael-melerine,Michael Melerine,Michael Melerine,R,,R,7174,,1,la_sos
 2023-LA-state_house-6,general,bobby-darrow,Bobby Darrow,"Robert ""Bobby"" Darrow",D,,D,2968,,,la_sos
 2023-LA-state_house-6,general,evan-mcmichael,Evan McMichael,Evan McMichael,O,,O,395,,,la_sos
@@ -135,18 +178,43 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2023-LA-state_house-62,general,daniel-banguel,Daniel Banguel,Daniel Banguel,D,,D,2209,,,la_sos
 2023-LA-state_house-63,general,barbara-carpenter-la,Barbara Carpenter,Barbara West Carpenter,D,,D,3964,1,1,la_sos
 2023-LA-state_house-63,general,chauna-banks,Chauna Banks,Chauna Banks,D,,D,2212,,,la_sos
+2023-LA-state_house-63,primary,chauna-banks,Chauna Banks,Chauna Banks,D,,D,3229,,,la_sos
+2023-LA-state_house-63,primary,barbara-carpenter-la,Barbara Carpenter,Barbara West Carpenter,D,,D,3977,,,la_sos
+2023-LA-state_house-63,primary,christopher-lemoine,Christopher Lemoine,Christopher Lemoine,R,,R,2481,,,la_sos
 2023-LA-state_house-64,general,kellee-hennessy-dickerson,Kellee Hennessy Dickerson,Kellee Hennessy Dickerson,R,,R,4436,,1,la_sos
 2023-LA-state_house-64,general,kellie-alford,Kellie Alford,Kellie Alford,R,,R,2924,,,la_sos
+2023-LA-state_house-64,primary,kellie-alford,Kellie Alford,Kellie Alford,R,,R,3609,,,la_sos
+2023-LA-state_house-64,primary,kellee-hennessy-dickerson,Kellee Hennessy Dickerson,Kellee Hennessy Dickerson,R,,R,6004,,,la_sos
+2023-LA-state_house-64,primary,garry-frog-talbert,Garry Frog Talbert,"""Garry Frog"" Talbert",R,,R,2573,,,la_sos
 2023-LA-state_house-65,general,lauren-ventrella,Lauren Ventrella,Lauren Ventrella,R,,R,4202,,1,la_sos
 2023-LA-state_house-65,general,brandon-ivey,Brandon Ivey,Brandon Ivey,R,,R,3207,,,la_sos
+2023-LA-state_house-65,primary,brandon-ivey,Brandon Ivey,Brandon Ivey,R,,R,3449,,,la_sos
+2023-LA-state_house-65,primary,aaron-moak,Aaron Moak,Aaron Moak,R,,R,1981,,,la_sos
+2023-LA-state_house-65,primary,jamie-pope,Jamie Pope,Jamie Pope,R,,R,795,,,la_sos
+2023-LA-state_house-65,primary,lauren-ventrella,Lauren Ventrella,Lauren Ventrella,R,,R,2976,,,la_sos
+2023-LA-state_house-65,primary,stephen-whitlow,Stephen Whitlow,Stephen Whitlow,R,,R,1535,,,la_sos
 2023-LA-state_house-66,general,emily-chenevert,Emily Chenevert,Emily Chenevert,R,,R,4849,,1,la_sos
 2023-LA-state_house-66,general,richie-edmonds,Richie Edmonds,"""Richie"" Edmonds",R,,R,3237,1,,la_sos
+2023-LA-state_house-66,primary,monique-appeaning,Monique Appeaning,Monique Appeaning,R,,R,1187,,,la_sos
+2023-LA-state_house-66,primary,emily-chenevert,Emily Chenevert,Emily Chenevert,R,,R,3749,,,la_sos
+2023-LA-state_house-66,primary,bubbe-day,Bubbe Day,"Hollis ""Bubbe"" Day",R,,R,2247,,,la_sos
+2023-LA-state_house-66,primary,richie-edmonds,Richie Edmonds,"""Richie"" Edmonds",R,,R,3196,,,la_sos
+2023-LA-state_house-66,primary,drew-maranto,Drew Maranto,Drew Maranto,R,,R,1328,,,la_sos
 2023-LA-state_house-68,general,dixon-mcmakin,Dixon McMakin,Dixon McMakin,R,,R,4736,,1,la_sos
 2023-LA-state_house-68,general,belinda-davis,Belinda Davis,Belinda Creel Davis,D,,D,3625,,,la_sos
+2023-LA-state_house-68,primary,laurie-white-adams,Laurie White Adams,"Laura White ""Laurie"" Adams",R,,R,3493,,,la_sos
+2023-LA-state_house-68,primary,belinda-davis,Belinda Davis,Belinda Creel Davis,D,,D,3526,,,la_sos
+2023-LA-state_house-68,primary,max-grodner,Max Grodner,"Robert ""Max"" Grodner, Jr.",D,,D,463,,,la_sos
+2023-LA-state_house-68,primary,dixon-mcmakin,Dixon McMakin,Dixon McMakin,R,,R,3606,,,la_sos
+2023-LA-state_house-68,primary,matt-thomas,Matt Thomas,"Parry ""Matt"" Thomas",O,,O,261,,,la_sos
 2023-LA-state_house-7,general,larry-bagley,Larry Bagley,"""Larry"" Bagley",R,,R,7524,,1,la_sos
 2023-LA-state_house-7,general,tim-pruitt,Tim Pruitt,"""Tim"" Pruitt",R,,R,4761,,,la_sos
 2023-LA-state_house-70,general,barbara-freiberg,Barbara Freiberg,Barbara Reich Freiberg,R,,R,4485,1,1,la_sos
 2023-LA-state_house-70,general,steve-myers-la,Steve Myers,"""Steve"" Myers",D,,D,2421,,,la_sos
+2023-LA-state_house-70,primary,brent-campanella,Brent Campanella,Brent Campanella,R,,R,1307,,,la_sos
+2023-LA-state_house-70,primary,barbara-freiberg,Barbara Freiberg,Barbara Reich Freiberg,R,,R,3971,,,la_sos
+2023-LA-state_house-70,primary,steve-myers-la,Steve Myers,"""Steve"" Myers",D,,D,2775,,,la_sos
+2023-LA-state_house-70,primary,jennie-seals,Jennie Seals,Jennie Seals,R,,R,2163,,,la_sos
 2023-LA-state_house-71,general,roger-wilder,Roger Wilder,Roger Wilder III,R,,R,5252,,1,la_sos
 2023-LA-state_house-71,general,jim-norred,Jim Norred,"""Jim"" Norred",R,,R,2929,,,la_sos
 2023-LA-state_house-71,general,walley-avara,Walley Avara,Walley Avara,R,,R,1043,,,la_sos
@@ -157,8 +225,14 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2023-LA-state_house-73,general,michael-chatellier,Michael Chatellier,Michael Chatellier,R,,R,1101,,,la_sos
 2023-LA-state_house-74,general,peter-egan,Peter Egan,Peter Egan,R,,R,4480,,1,la_sos
 2023-LA-state_house-74,general,buffie-singletary,Buffie Singletary,Buffie Singletary,R,,R,3817,,,la_sos
+2023-LA-state_house-74,primary,lou-dutel,Lou Dutel,"Louis ""Lou"" Dutel",R,,R,2721,,,la_sos
+2023-LA-state_house-74,primary,peter-egan,Peter Egan,Peter Egan,R,,R,5872,,,la_sos
+2023-LA-state_house-74,primary,buffie-singletary,Buffie Singletary,Buffie Singletary,R,,R,3948,,,la_sos
 2023-LA-state_house-75,general,john-wyble,John Wyble,John Wyble,R,,R,8233,,1,la_sos
 2023-LA-state_house-75,general,kelvin-may,Kelvin May,Kelvin May,D,,D,3491,,,la_sos
+2023-LA-state_house-75,primary,kelvin-may,Kelvin May,Kelvin May,D,,D,3211,,,la_sos
+2023-LA-state_house-75,primary,perry-talley,Perry Talley,"Jacob ""Perry"" Talley",R,,R,3193,,,la_sos
+2023-LA-state_house-75,primary,john-wyble,John Wyble,John Wyble,R,,R,5801,,,la_sos
 2023-LA-state_house-76,general,stephanie-berault,Stephanie Berault,Stephanie Hunter Berault,R,,R,6674,,1,la_sos
 2023-LA-state_house-76,general,shawn-jones-la,Shawn Jones,Shawn Jones,R,,R,1731,,,la_sos
 2023-LA-state_house-81,general,jeff-wiley,Jeff Wiley,"Jeffrey F. ""Jeff"" Wiley",R,,R,6569,,1,la_sos
@@ -175,10 +249,17 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2023-LA-state_house-88,general,willie-robinson,Willie Robinson,Willie Robinson,R,,R,1098,,,la_sos
 2023-LA-state_house-89,general,kim-carver,Kim Carver,Kim Carver,R,,R,4921,,1,la_sos
 2023-LA-state_house-89,general,josh-allison,Josh Allison,"Joshua ""Josh"" Allison",R,,R,4213,,,la_sos
+2023-LA-state_house-89,primary,josh-allison,Josh Allison,"Joshua ""Josh"" Allison",R,,R,3417,,,la_sos
+2023-LA-state_house-89,primary,kim-carver,Kim Carver,Kim Carver,R,,R,5547,,,la_sos
+2023-LA-state_house-89,primary,hugh-cassidy,Hugh Cassidy,Hugh Cassidy,R,,R,1714,,,la_sos
+2023-LA-state_house-89,primary,scott-nowicki,Scott Nowicki,Scott Nowicki,R,,R,2021,,,la_sos
 2023-LA-state_house-9,general,dodie-horton,Dodie Horton,"""Dodie"" Horton",R,,R,4392,,1,la_sos
 2023-LA-state_house-9,general,chris-turner-la-2,Chris Turner,"""Chris"" Turner",R,,R,2919,,,la_sos
 2023-LA-state_house-90,general,brian-glorioso,Brian Glorioso,Brian Glorioso,R,,R,3416,,1,la_sos
 2023-LA-state_house-90,general,mary-dubuisson,Mary DuBuisson,Mary DuBuisson,R,,R,2619,1,,la_sos
+2023-LA-state_house-90,primary,heide-alejandro-smith,Heide Alejandro-Smith,Heide Alejandro-Smith,O,,O,772,,,la_sos
+2023-LA-state_house-90,primary,mary-dubuisson,Mary DuBuisson,Mary DuBuisson,R,,R,4309,,,la_sos
+2023-LA-state_house-90,primary,brian-glorioso,Brian Glorioso,Brian Glorioso,R,,R,3925,,,la_sos
 2023-LA-state_house-91,general,mandie-landry,Mandie Landry,Mandie Landry,D,,D,5342,1,1,la_sos
 2023-LA-state_house-91,general,madison-o-malley,Madison O'Malley,Madison O'Malley,D,,D,2100,,,la_sos
 2023-LA-state_house-91,general,ed-carlson,Ed Carlson,"Edward ""Ed"" Carlson",D,,D,710,,,la_sos
@@ -205,6 +286,9 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2023-LA-state_senate-20,general,dave-carskadon,Dave Carskadon,"""Dave"" Carskadon",R,,R,3017,,,la_sos
 2023-LA-state_senate-21,general,robert-allain,Robert Allain,Robert Allain,R,,R,9864,,1,la_sos
 2023-LA-state_senate-21,general,bo-lagrange,Bo LaGrange,"Henry ""Bo"" LaGrange",R,,R,6855,,,la_sos
+2023-LA-state_senate-21,primary,robert-allain,Robert Allain,Robert Allain,R,,R,10815,,,la_sos
+2023-LA-state_senate-21,primary,bo-lagrange,Bo LaGrange,"Henry ""Bo"" LaGrange",R,,R,7745,,,la_sos
+2023-LA-state_senate-21,primary,stephen-swiber,Stephen Swiber,Stephen Swiber,R,,R,6138,,,la_sos
 2023-LA-state_senate-22,general,blake-miguez,Blake Miguez,Blake Miguez,R,,R,19559,,1,la_sos
 2023-LA-state_senate-22,general,hugh-andre,Hugh Andre,Hugh Andre,R,,R,6608,,,la_sos
 2023-LA-state_senate-22,general,mel-narcisse-mitchell,Mel Narcisse Mitchell,"Melinda Narcisse ""Mel"" Mitchell",D,,D,3701,,,la_sos
@@ -228,6 +312,10 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2023-LA-state_senate-38,general,chase-jennings,Chase Jennings,Chase Jennings,R,,R,4857,,,la_sos
 2023-LA-state_senate-39,general,sam-jenkins,Sam Jenkins,"Samuel L. ""Sam"" Jenkins, Jr.",D,,D,11814,,1,la_sos
 2023-LA-state_senate-39,general,cedric-glover,Cedric Glover,Cedric B. Glover,D,,D,6271,,,la_sos
+2023-LA-state_senate-39,primary,cedric-glover,Cedric Glover,Cedric B. Glover,D,,D,5114,,,la_sos
+2023-LA-state_senate-39,primary,sam-jenkins,Sam Jenkins,"Samuel L. ""Sam"" Jenkins, Jr.",D,,D,6526,,,la_sos
+2023-LA-state_senate-39,primary,barbara-norton,Barbara Norton,Barbara M. Norton,D,,D,2672,,,la_sos
+2023-LA-state_senate-39,primary,jim-slagle,Jim Slagle,"James F. ""Jim"" Slagle",R,,R,5034,,,la_sos
 2023-LA-state_senate-6,general,rick-edmonds,Rick Edmonds,"""Rick"" Edmonds",R,,R,18247,,1,la_sos
 2023-LA-state_senate-6,general,barry-ivey,Barry Ivey,Barry Ivey,R,,R,11407,,,la_sos
 2023-LA-state_senate-8,general,patrick-connick,Patrick Connick,Patrick Connick,R,,R,12263,,1,la_sos
@@ -530,7 +618,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2023-NJ-state_house-15,general,verlina-reynolds-jackson,Verlina Reynolds-Jackson,Verlina Reynolds-Jackson,D,,D,27322,1,1,nj_doe
 2023-NJ-state_house-15,general,michel-hurtado,Michel Hurtado,Michel F. Hurtado,R,,R,10371,,,nj_doe
 2023-NJ-state_house-16,general,roy-freiman,Roy Freiman,Roy Freiman,D,,D,34188,1,1,nj_doe
-2023-NJ-state_house-16,general,mitchelle-drulis,Mitchelle Drulis,Mitchelle Drulis,D,,D,33642,,1,nj_doe
+2023-NJ-state_house-16,general,mitchelle-drulis,Mitchelle Drulis,Mitchelle Drulis,D,,D,33624,,1,nj_doe
 2023-NJ-state_house-16,general,grace-zhang,Grace Zhang,Grace Zhang,R,,R,26558,,,nj_doe
 2023-NJ-state_house-16,general,ross-traphagen,Ross Traphagen,Ross Traphagen,R,,R,26293,,,nj_doe
 2023-NJ-state_house-17,general,kevin-egan,Kevin Egan,Kevin Egan,D,,D,20159,,1,nj_doe
@@ -640,7 +728,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2023-NJ-state_house-40,general,al-barlas,Al Barlas,Al Barlas,R,,R,27638,,1,nj_doe
 2023-NJ-state_house-40,general,jennifer-marrinan,Jennifer Marrinan,Jennifer Marrinan,D,,D,23202,,,nj_doe
 2023-NJ-state_house-40,general,giovanna-irizarry,Giovanna Irizarry,Giovanna Irizarry,D,,D,22952,,,nj_doe
-2023-NJ-state_house-5,general,bill-spearman,Bill Spearman,William W. Spearman,D,,D,25994,1,1,nj_doe
+2023-NJ-state_house-5,general,bill-spearman,Bill Spearman,William W. Spearman,D,,D,25944,1,1,nj_doe
 2023-NJ-state_house-5,general,bill-moen,Bill Moen,William F. Moen Jr.,D,,D,25757,1,1,nj_doe
 2023-NJ-state_house-5,general,joe-miller-nj,Joe Miller,Joe Miller,R,,R,11386,,,nj_doe
 2023-NJ-state_house-5,general,yalinda-pagan,Yalinda Pagan,Yalinda Pagan,R,,R,11048,,,nj_doe
@@ -787,12 +875,14 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2023-TN-state_house-86-special,general,justin-pearson-tn,Justin Pearson,Justin Pearson,D,,D,443,,1,ballotpedia
 2023-TN-state_house-86-special-2,general,justin-pearson-tn,Justin Pearson,Justin Pearson,D,,D,2439,1,1,ballotpedia
 2023-TN-state_house-86-special-2,general,jeff-johnston-tn,Jeff Johnston,Jeff Johnston,O,Independent,O,157,,,ballotpedia
-2023-TX-state_house-2-special,general,brent-money,Brent Money,Brent Money,R,,R,9011,,1,ballotpedia
-2023-TX-state_house-2-special,general,jill-dutton,Jill Dutton,Jill Dutton,R,,O,7156,,1,ballotpedia
-2023-TX-state_house-2-special,general,heath-hyde,Heath Hyde,Heath Hyde,R,,O,6081,,,ballotpedia
-2023-TX-state_house-2-special,general,kristen-washington,Kristen Washington,Kristen Washington,D,,D,3170,,,ballotpedia
-2023-TX-state_house-2-special,general,doug-roszhart,Doug Roszhart,Doug Roszhart,R,,O,2221,,,ballotpedia
-2023-TX-state_house-2-special,general,krista-schild,Krista Schild,Krista Schild,R,,O,721,,,ballotpedia
+2023-TX-state_house-2-special,general,brent-money,Brent Money,Brent Money,R,,O,9011,,,state_election_office
+2023-TX-state_house-2-special,general,jill-dutton,Jill Dutton,Jill Dutton,R,,R,7156,,,state_election_office
+2023-TX-state_house-2-special,general,heath-hyde,Heath Hyde,Heath Hyde,R,,O,6081,,,state_election_office
+2023-TX-state_house-2-special,general,kristen-washington,Kristen Washington,Kristen Washington,D,,O,3170,,,state_election_office
+2023-TX-state_house-2-special,general,doug-roszhart,Doug Roszhart,Doug Roszhart,R,,O,2221,,,state_election_office
+2023-TX-state_house-2-special,general,krista-schild,Krista Schild,Krista Schild,R,,O,721,,,state_election_office
+2023-TX-state_house-2-special,runoff,jill-dutton,Jill Dutton,Jill Dutton,R,,R,6836,,1,state_election_office
+2023-TX-state_house-2-special,runoff,brent-money,Brent Money,Brent Money,R,,O,6726,,,state_election_office
 2023-UT-house-2-special,general,celeste-maloy,Celeste Maloy,Celeste Maloy,R,Republican,R,89866,,1,wikipedia
 2023-UT-house-2-special,general,kathleen-riebe,Kathleen Riebe,Kathleen Riebe,D,Democratic,D,52949,,,wikipedia
 2023-UT-house-2-special,general,bradley-green,Bradley Green,Bradley Green,O,Libertarian,O,4528,,,wikipedia

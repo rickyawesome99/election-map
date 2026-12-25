@@ -16,7 +16,7 @@ AZ,state_senate,30,30,,,Arizona Secretary of State,0,0,30,30,0.0,0.651
 AR,senate,1,1,,,civicAPI,0,0,1,0,,
 AR,governor,1,1,,,civicAPI,0,0,1,0,,
 AR,house,4,4,,,civicAPI,0,0,4,0,,
-AR,state_house,101,101,,,AP certified count (via NYT)/civicAPI,0,1,100,0,,0.0
+AR,state_house,101,101,,,"AP certified count (via NYT)/Benton County Election Commission, Arkansas (official results, 3 November 2026 general election; contest files downloaded by the user 2026-12-24)/civicAPI",0,1,100,0,0.0,0.0
 AR,state_senate,18,18,,,civicAPI,0,0,18,0,,0.0
 CA,governor,1,1,,,AP certified count (via NYT),0,0,1,0,,
 CA,house,52,52,,,AP certified count (via NYT)/civicAPI,0,0,52,0,,
@@ -57,11 +57,11 @@ ID,state_senate,35,35,,,Idaho Secretary of State,0,0,35,35,0.0,0.0
 IL,senate,1,1,,,AP certified count (via NYT),0,0,1,0,,
 IL,governor,1,1,,,AP certified count (via NYT),0,0,1,0,,
 IL,house,17,17,,,AP certified count (via NYT)/civicAPI,0,0,17,0,,
-IL,state_house,118,118,,,civicAPI,0,97,29,0,,0.0
-IL,state_senate,39,39,,,civicAPI,0,32,14,0,,0.011
+IL,state_house,118,118,,,Illinois State Board of Elections,0,28,118,0,2599.59,2.767
+IL,state_senate,39,39,,,Illinois State Board of Elections,0,9,39,0,1572.917,0.976
 IN,house,9,9,,,AP certified count (via NYT)/civicAPI,0,0,9,0,,
-IN,state_house,100,100,,,civicAPI,0,5,97,0,,0.0
-IN,state_senate,25,25,,,AP certified count (via NYT); county rows scaled from civicAPI/civicAPI,0,2,25,0,,0.0
+IN,state_house,100,100,,,civicAPI,0,3,97,0,,0.0
+IN,state_senate,25,25,,,AP certified count (via NYT); county rows scaled from civicAPI/civicAPI,0,1,25,0,,0.0
 IA,senate,1,1,,,Iowa Secretary of State,0,0,1,1,0.0,
 IA,governor,1,1,,,Iowa Secretary of State,0,0,1,1,0.0,
 IA,house,4,4,,,Iowa Secretary of State,0,0,4,4,0.0,
@@ -74,8 +74,8 @@ KS,state_house,125,125,,,Kansas Secretary of State,0,125,0,0,2.881,2.387
 KS,state_senate,2,2,,,Kansas Secretary of State,0,2,0,0,2.43,0.0
 KY,senate,1,1,,,AP certified count (via NYT),0,0,1,0,,
 KY,house,6,6,,,AP certified count (via NYT),0,0,6,0,,
-KY,state_house,100,100,,,AP certified count (via NYT)/civicAPI,0,94,50,0,,
-KY,state_senate,19,19,,,AP certified count (via NYT)/civicAPI,0,19,8,0,,
+KY,state_house,100,100,,,Kentucky State Board of Elections,0,6,100,0,817.258,0.0
+KY,state_senate,19,19,,,Kentucky State Board of Elections,0,0,19,0,,0.0
 LA,senate,1,1,,,civicAPI,0,0,1,0,,
 LA,house,6,6,,,Louisiana Secretary of State (2026-12-12 runoff)/civicAPI,0,0,6,0,0.0,
 LA,state_house,1,1,,,AP certified count (via NYT),0,1,0,0,,
@@ -105,7 +105,7 @@ MN,state_house,134,134,,,Minnesota Secretary of State,0,0,134,134,,0.093
 MN,state_senate,67,67,,,Minnesota Secretary of State,0,0,67,67,,0.081
 MS,senate,1,1,,,civicAPI,0,0,1,0,,
 MS,house,4,4,,,civicAPI,0,0,4,0,,
-MS,state_house,2,2,,,Mississippi Secretary of State (2026-12-01 runoff),0,2,2,0,0.0,70.789
+MS,state_house,2,2,,,"Mississippi Secretary of State (first round, certified 2026-12-02)",0,1,1,0,0.0,0.0
 MO,house,8,8,,,AP certified count (via NYT),0,0,8,0,,
 MO,state_house,163,163,,,AP certified count (via NYT)/AP certified count (via NYT); county rows scaled from civicAPI/civicAPI,0,163,0,0,,0.0
 MO,state_senate,17,17,,,AP certified count (via NYT)/AP certified count (via NYT); county rows scaled from civicAPI/civicAPI,0,17,0,0,,0.0
@@ -119,8 +119,8 @@ NE,house,3,3,,,Nebraska Secretary of State,0,0,3,3,0.0,
 NE,state_senate,25,25,,,Nebraska Secretary of State,0,0,25,25,0.0,0.0
 NV,governor,1,1,,,AP certified count (via NYT),0,0,1,0,,
 NV,house,4,4,,,AP certified count (via NYT),0,0,4,0,,
-NV,state_house,42,42,,,AP certified count (via NYT)/AP certified count (via NYT); county rows scaled from civicAPI/civicAPI,0,31,21,0,,0.0
-NV,state_senate,11,11,,,AP certified count (via NYT)/AP certified count (via NYT); county rows scaled from civicAPI/civicAPI,0,8,5,0,,0.0
+NV,state_house,42,42,,,AP certified count (via NYT)/AP certified count (via NYT); county rows scaled from civicAPI/civicAPI,0,30,21,0,,0.0
+NV,state_senate,11,11,,,AP certified count (via NYT)/AP certified count (via NYT); county rows scaled from civicAPI/civicAPI,0,7,5,0,,0.0
 NH,senate,1,1,,,AP certified count (via NYT),0,0,1,0,,
 NH,governor,1,1,,,AP certified count (via NYT),0,0,1,0,,
 NH,house,2,2,,,AP certified count (via NYT),0,0,2,0,,
@@ -147,8 +147,8 @@ ND,state_senate,24,24,,,civicAPI,0,0,24,0,,0.0
 OH,senate,1,1,,,AP certified count (via NYT),0,0,1,0,,
 OH,governor,1,1,,,AP certified count (via NYT),0,0,1,0,,
 OH,house,15,15,,,AP certified count (via NYT),0,0,15,0,,
-OH,state_house,99,99,,,AP certified count (via NYT)/AP certified count (via NYT); county rows scaled from civicAPI/civicAPI,0,91,10,0,,
-OH,state_senate,17,17,,,AP certified count (via NYT)/civicAPI,0,16,1,0,,
+OH,state_house,99,99,,,"AP certified count (via NYT)/AP certified count (via NYT); county rows scaled from civicAPI/Ohio Secretary of State (official results by precinct, 3 November 2026 general)",0,91,10,0,0.0,
+OH,state_senate,17,17,,,"AP certified count (via NYT)/Ohio Secretary of State (official results by precinct, 3 November 2026 general)",0,16,1,0,0.0,
 OK,senate,1,1,,,AP certified count (via NYT),0,0,1,0,,
 OK,governor,1,1,,,AP certified count (via NYT),0,0,1,0,,
 OK,house,5,5,,,AP certified count (via NYT)/civicAPI,0,0,5,0,,

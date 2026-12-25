@@ -1,0 +1,22 @@
+{
+ "year": 2022,
+ "st": "WA",
+ "office": "SLDU",
+ "builder": "build_results_medsl",
+ "variant": "official",
+ "src": "wa-official-2022",
+ "written": "2026-12-25T03:06:42Z",
+ "rounding": "each side to its rounded total by largest remainder",
+ "first_pid": 53000001,
+ "n": 8134,
+ "shapes": 8134,
+ "shapes_are_base": true,
+ "shape_source": "base precincts, by name",
+ "basis": "party",
+ "rows": {
+  "units": 8672,
+  "spread": 984,
+  "unit_names": 4057,
+  "built": 4062
+ }
+}

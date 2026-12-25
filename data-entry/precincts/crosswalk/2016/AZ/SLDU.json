@@ -1,0 +1,23 @@
+{
+ "year": 2016,
+ "st": "AZ",
+ "office": "SLDU",
+ "builder": "build_results_medsl",
+ "variant": "official",
+ "src": "az-official-2016",
+ "written": "2026-12-25T02:54:58Z",
+ "rounding": "each side to its rounded total by largest remainder",
+ "first_pid": 4000001,
+ "n": 1733,
+ "shapes": 1469,
+ "shapes_are_base": false,
+ "shape_source": "vest-2016",
+ "basis": "party",
+ "rows": {
+  "units": 3576,
+  "spread": 4,
+  "lines": 2001,
+  "unit_names": 1464,
+  "built": 1698
+ }
+}

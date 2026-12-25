@@ -639,14 +639,14 @@
    },
    "35": {
     "demVotes": 5461,
-    "repVotes": 5979,
-    "othVotes": 0,
-    "totalVotes": 11440,
+    "repVotes": 6240,
+    "othVotes": 181,
+    "totalVotes": 11882,
     "candidates": [
      {
       "name": "Jesse MacLachlan",
       "party": "R",
-      "votes": 5979,
+      "votes": 6240,
       "incumbent": true,
       "winner": true
      },
@@ -654,6 +654,11 @@
       "name": "Jason Adler",
       "party": "D",
       "votes": 5461
+     },
+     {
+      "name": "Madeleine Leveille",
+      "party": "O",
+      "votes": 181
      }
     ]
    },

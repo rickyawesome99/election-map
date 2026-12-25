@@ -2198,16 +2198,20 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2014-GA-state_house-19,general,paulette-rakestraw,Paulette Rakestraw,Paulette Rakestraw Rakestraw,R,,R,9415,1,1,klarner_slers
 2014-GA-state_house-19,general,sandra-fuller,Sandra Fuller,Sandra M. Fuller,D,,D,4364,,,klarner_slers
 2014-GA-state_house-2,general,thomas-tarvin,Thomas Tarvin,Thomas S. Tarvin,R,,R,9411,,1,klarner_slers
-2014-GA-state_house-2-special,general,steve-tarvin,Steve Tarvin,Steve Tarvin,R,,R,1073,,1,ballotpedia
-2014-GA-state_house-2-special,general,neal-florence,Neal Florence,Neal Florence,R,,O,964,,1,ballotpedia
-2014-GA-state_house-2-special,general,doug-woodruff,Doug Woodruff,Doug Woodruff,R,,O,774,,,ballotpedia
+2014-GA-state_house-2-special,general,steve-tarvin,Steve Tarvin,Steve Tarvin,R,,R,1073,,,state_election_office
+2014-GA-state_house-2-special,general,neal-florence,Neal Florence,Neal Florence,R,,O,964,,,state_election_office
+2014-GA-state_house-2-special,general,doug-woodruff,Doug Woodruff,Doug Woodruff,R,,O,774,,,state_election_office
+2014-GA-state_house-2-special,runoff,steve-tarvin,Steve Tarvin,Steve Tarvin,R,,R,1925,,1,state_election_office
+2014-GA-state_house-2-special,runoff,neal-florence,Neal Florence,Neal Florence,R,,O,1649,,,state_election_office
 2014-GA-state_house-20,general,michael-caldwell,Michael Caldwell,Michael R. Caldwell,R,,R,14247,1,1,klarner_slers
 2014-GA-state_house-21,general,scot-turner,Scot Turner,Scot Turner,R,,R,13939,,1,klarner_slers
 2014-GA-state_house-22,general,wes-cantrell,Wes Cantrell,Wesley E. Cantrell,R,,R,16867,,1,klarner_slers
-2014-GA-state_house-22-special,general,sam-moore,Sam Moore,Sam Moore,R,,R,924,,1,ballotpedia
-2014-GA-state_house-22-special,general,meagan-biello,Meagan Biello,Meagan Biello,R,,O,576,,1,ballotpedia
-2014-GA-state_house-22-special,general,jeff-duncan-ga,Jeff Duncan,Jeff Duncan,R,,O,574,,,ballotpedia
-2014-GA-state_house-22-special,general,nate-cochran,Nate Cochran,Nate Cochran,R,,O,359,,,ballotpedia
+2014-GA-state_house-22-special,general,sam-moore,Sam Moore,Sam Moore,R,,R,924,,,state_election_office
+2014-GA-state_house-22-special,general,meagan-biello,Meagan Biello,Meagan Biello,R,,O,576,,,state_election_office
+2014-GA-state_house-22-special,general,jeff-duncan-ga,Jeff Duncan,Jeff Duncan,R,,O,574,,,state_election_office
+2014-GA-state_house-22-special,general,nate-cochran,Nate Cochran,Nate Cochran,R,,O,359,,,state_election_office
+2014-GA-state_house-22-special,runoff,sam-moore,Sam Moore,Sam Moore,R,,R,1520,,1,state_election_office
+2014-GA-state_house-22-special,runoff,meagan-biello,Meagan Biello,Meagan Biello,R,,O,1113,,,state_election_office
 2014-GA-state_house-23,general,mandi-ballinger,Mandi Ballinger,Mandi L. Ballinger,R,,R,12285,1,1,klarner_slers
 2014-GA-state_house-24,general,mark-hamilton,Mark Hamilton,Mark D. Hamilton,R,,R,15167,1,1,klarner_slers
 2014-GA-state_house-25,general,mike-dudgeon,Mike Dudgeon,Michael J. Dudgeon,R,,R,15149,1,1,klarner_slers
@@ -2380,7 +2384,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2014-GA-superintendent,general,richard-woods,Richard Woods,Richard Woods,R,,R,1391005,,1,openelections
 2014-HI-governor,general,david-ige,David Ige,David Ige,D,,D,181106,,1,site_files_2026-12
 2014-HI-governor,general,duke-aiona,Duke Aiona,Duke Aiona,R,,R,135775,,,site_files_2026-12
-2014-HI-governor,general,,Other candidates,,O,,O,49329,,,site_files_2026-12
+2014-HI-governor,general,mufi-hannemann,Mufi Hannemann,Mufi Hannemann,I,,O,42934,,,state_election_office
+2014-HI-governor,general,,Other candidates,,O,,O,6395,,,site_files_2026-12
 2014-HI-house-1,general,mark-takai,Mark Takai,Mark Takai,D,,D,93390,,1,medsl
 2014-HI-house-1,general,charles-djou,Charles Djou,Charles Djou,R,,R,86454,,,medsl
 2014-HI-house-2,general,tulsi-gabbard,Tulsi Gabbard,Tulsi Gabbard,D,,D,142010,1,1,medsl
@@ -2388,7 +2393,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2014-HI-house-2,general,,Other candidates,,O,,O,4693,,,medsl
 2014-HI-senate-special,general,brian-schatz,Brian Schatz,Brian Schatz,D,,D,246827,appointed,1,site_files_2026-12
 2014-HI-senate-special,general,cam-cavasso,Cam Cavasso,Cam Cavasso,R,,R,98006,,,site_files_2026-12
-2014-HI-senate-special,general,,Other candidates,,O,,O,24870,,,site_files_2026-12
+2014-HI-senate-special,general,,Other candidates,,O,,O,8941,,,site_files_2026-12
 2014-HI-state_house-1,general,mark-nakashima,Mark Nakashima,Mark M. Nakashima,D,,D,6314,1,1,klarner_slers
 2014-HI-state_house-1,general,eric-drake-weinert,Eric Drake Weinert,Eric Drake Weinert,O,,O,1452,,,klarner_slers
 2014-HI-state_house-10,general,angus-mckelvey,Angus McKelvey,Angus L. McKelvey,D,,D,3522,1,1,klarner_slers
@@ -3855,13 +3860,15 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2014-KY-state_senate-8,general,joe-bowen,Joe Bowen,Joe Bowen,R,,R,29140,1,1,klarner_slers
 2014-LA-house-1,general,vinny-mendoza,Vinny Mendoza,Vinny Mendoza,D,,D,24761,,,medsl
 2014-LA-house-1,general,steve-scalise,Steve Scalise,Steve Scalise,R,,R,189250,1,1,medsl
-2014-LA-house-1,general,,Other candidates,,O,,O,29993,,,medsl
+2014-LA-house-1,general,lee-ann-dugas,Lee Ann Dugas,Lee A. Dugas,D,,O,21286,,,la_sos
+2014-LA-house-1,general,jeffry-sanford,Jeffry Sanford,Jeffry Sanford,L,Libertarian,O,8707,,,la_sos
 2014-LA-house-2,general,cedric-richmond,Cedric Richmond,Cedric Richmond,D,,D,152201,1,1,medsl
 2014-LA-house-2,general,david-brooks,David Brooks,David Brooks,I,N,R,16327,,,medsl
-2014-LA-house-2,general,,Other candidates,,O,,O,53042,,,medsl
+2014-LA-house-2,general,gary-landrieu,Gary Landrieu,Gary Landrieu,D,,O,37805,,,la_sos
+2014-LA-house-2,general,samuel-davenport,Samuel Davenport,Samuel Davenport,L,Libertarian,O,15237,,,la_sos
 2014-LA-house-3,general,russell-richard,Russell Richard,Russell Richard,I,N,D,28342,,,medsl
 2014-LA-house-3,general,charles-boustany,Charles Boustany,Charles W Boustany Jr,R,,R,185867,1,1,medsl
-2014-LA-house-3,general,,Other candidates,,O,,O,22059,,,medsl
+2014-LA-house-3,general,bryan-barrilleaux,Bryan Barrilleaux,Bryan Barrilleaux,R,,O,22059,,,la_sos
 2014-LA-house-4,general,randall-lord,Randall Lord,Randall Lord,I,L,D,55236,,,medsl
 2014-LA-house-4,general,john-fleming,John Fleming,John Fleming,R,,R,152683,1,1,medsl
 2014-LA-house-5,primary,jamie-mayo,Jamie Mayo,Jamie Mayo,D,,D,67611,,,la_sos
@@ -3907,7 +3914,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2014-MA-auditor,general,,Other candidates,,O,,O,83494,,,heda
 2014-MA-governor,general,martha-coakley,Martha Coakley,Martha Coakley,D,,D,1004408,,,site_files_2026-12
 2014-MA-governor,general,charlie-baker,Charlie Baker,Charlie Baker,R,,R,1044573,,1,site_files_2026-12
-2014-MA-governor,general,,Other candidates,,O,,O,109431,,,site_files_2026-12
+2014-MA-governor,general,,Other candidates,,O,,O,109345,,,site_files_2026-12
 2014-MA-house-1,general,richard-neal,Richard Neal,Richard Neal,D,,D,167612,1,1,medsl
 2014-MA-house-1,general,,Other candidates,,O,,O,3498,,,medsl
 2014-MA-house-2,general,james-mcgovern,James McGovern,James McGovern,D,,D,169640,1,1,medsl
@@ -3934,7 +3941,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2014-MA-secretary_of_state,general,,Other candidates,,O,,O,76210,,,state_election_office
 2014-MA-senate,general,ed-markey,Ed Markey,Ed Markey,D,,D,1289944,1,1,site_files_2026-12
 2014-MA-senate,general,brian-herr,Brian Herr,Brian Herr,R,,R,791950,,,site_files_2026-12
-2014-MA-senate,general,,Other candidates,,O,,O,104895,,,site_files_2026-12
+2014-MA-senate,general,,Other candidates,,O,,O,3078,,,site_files_2026-12
 2014-MA-state_house-10th_Bristol,general,william-straus,William Straus,William M. Straus,D,,D,8668,1,1,klarner_slers
 2014-MA-state_house-10th_Bristol,general,abilio-soares,Abilio Soares,Abilio Bill Soares,R,,R,4557,,,klarner_slers
 2014-MA-state_house-10th_Essex,general,robert-fennell,Robert Fennell,Robert F. Fennell,D,,D,7090,1,1,klarner_slers
@@ -4597,10 +4604,11 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2014-ME-house-1,general,,Other candidates,,O,,O,27473,,,medsl
 2014-ME-house-2,general,emily-ann-cain,Emily Ann Cain,Emily Ann Cain,D,,D,118568,,,medsl
 2014-ME-house-2,general,bruce-poliquin,Bruce Poliquin,Bruce Poliquin,R,,R,133320,,1,medsl
-2014-ME-house-2,general,,Other candidates,,O,,O,31584,,,medsl
-2014-ME-senate,general,shenna-bellows,Shenna Bellows,Shenna Bellows,D,,D,190254,,,site_files_2026-12
-2014-ME-senate,general,susan-collins,Susan Collins,Susan Collins,R,,R,413505,1,1,site_files_2026-12
-2014-ME-senate,general,,Other candidates,,O,,O,13237,,,site_files_2026-12
+2014-ME-house-2,general,blaine-richardson,Blaine Richardson,Blaine Richardson,I,,O,31336,,,state_election_office
+2014-ME-house-2,general,,Other candidates,,O,,O,248,,,medsl
+2014-ME-senate,general,shenna-bellows,Shenna Bellows,Shenna Bellows,D,,D,190244,,,site_files_2026-12
+2014-ME-senate,general,susan-collins,Susan Collins,Susan Collins,R,,R,413495,1,1,site_files_2026-12
+2014-ME-senate,general,,Other candidates,,O,,O,13228,,,site_files_2026-12
 2014-ME-state_house-1,general,deane-rykerson,Deane Rykerson,Deane Rykerson,D,,D,2119,1,1,klarner_slers
 2014-ME-state_house-1,general,jeffrey-pelletier,Jeffrey Pelletier,Jeffrey W. Pelletier,R,,R,1412,,,klarner_slers
 2014-ME-state_house-10,general,wayne-parry,Wayne Parry,Wayne R. Parry,R,,R,2559,1,1,klarner_slers
@@ -6865,8 +6873,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2014-NH-state_house-GR5,general,ham,Ham,Ham,O,,O,184,,,klarner_slers
 2014-NH-state_house-GR6,general,maes,Maes,Maes,D,,D,1015,,1,klarner_slers
 2014-NH-state_house-GR6,general,sova,Sova,Sova,R,,R,885,,,klarner_slers
-2014-NH-state_house-GR7,general,johnson-nh,Johnson,Johnson,R,,R,1280,,1,klarner_slers
-2014-NH-state_house-GR7,general,aguiar,Aguiar,Aguiar,D,,D,1268,1,,klarner_slers
+2014-NH-state_house-GR7,general,johnson-nh,Johnson,Johnson,R,,R,640,,1,klarner_slers
+2014-NH-state_house-GR7,general,aguiar,Aguiar,Aguiar,D,,D,634,1,,klarner_slers
 2014-NH-state_house-GR8,general,smith-nh,Smith,Smith,D,,D,1655,1,1,klarner_slers
 2014-NH-state_house-GR8,general,cooney,Cooney,Cooney,D,,D,1607,1,1,klarner_slers
 2014-NH-state_house-GR8,general,bennett-nh,Bennett,Bennett,D,,D,1474,,1,klarner_slers
@@ -7416,8 +7424,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2014-NH-state_house-SU2,general,bowers-nh,Bowers,Bowers,R,,R,857,,,klarner_slers
 2014-NH-state_house-SU3,general,ohearne,Ohearne,Ohearne,D,,D,566,1,1,klarner_slers
 2014-NH-state_house-SU3,general,ward-nh,Ward,Ward,R,,R,429,,,klarner_slers
-2014-NH-state_house-SU4,general,converse,Converse,Converse,D,,D,1402,,1,klarner_slers
-2014-NH-state_house-SU4,general,caccavaro-jr,Caccavaro Jr.,Caccavaro Jr.,R,,R,1385,,,klarner_slers
+2014-NH-state_house-SU4,general,converse,Converse,Converse,D,,D,703,,1,klarner_slers
+2014-NH-state_house-SU4,general,caccavaro-jr,Caccavaro Jr.,Caccavaro Jr.,R,,R,693,,,klarner_slers
 2014-NH-state_house-SU5,general,gagnon,Gagnon,Gagnon,D,,D,709,1,1,klarner_slers
 2014-NH-state_house-SU5,general,madigan,Madigan,Madigan,R,,R,486,,,klarner_slers
 2014-NH-state_house-SU6,general,rollins,Rollins,Rollins,R,,R,1758,1,1,klarner_slers
@@ -7827,7 +7835,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2014-NY-house-20,general,,Other candidates,,O,,O,114,,,medsl
 2014-NY-house-21,general,aaron-woolf,Aaron Woolf,Aaron G Woolf,D,,D,59063,,,medsl
 2014-NY-house-21,general,elise-stefanik,Elise Stefanik,Elise Stefanik,R,,R,96226,,1,medsl
-2014-NY-house-21,general,,Other candidates,,O,,O,19379,,,medsl
+2014-NY-house-21,general,matthew-funiciello,Matthew Funiciello,Matthew Funiciello,G,Green,O,19238,,,state_election_office
+2014-NY-house-21,general,,Other candidates,,O,,O,141,,,medsl
 2014-NY-house-22,general,richard-hanna,Richard Hanna,Richard L Hanna,R,,R,129851,1,1,medsl
 2014-NY-house-22,general,,Other candidates,,O,,O,2081,,,medsl
 2014-NY-house-23,general,martha-robertson,Martha Robertson,Martha Robertson,D,,D,70242,,,medsl
@@ -8882,7 +8891,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2014-PA-house-1,general,megan-rath,Megan Rath,Megan Rath,R,,R,27193,,,medsl
 2014-PA-house-10,general,scott-brion,Scott Brion,Scott F Brion,D,,D,44737,,,medsl
 2014-PA-house-10,general,tom-marino,Tom Marino,Tom Marino,R,,R,112851,1,1,medsl
-2014-PA-house-10,general,,Other candidates,,O,,O,22734,,,medsl
+2014-PA-house-10,general,nicholas-troiano,Nicholas Troiano,Nicholas Troiano,I,,O,22734,,,state_election_office
 2014-PA-house-11,general,andy-ostrowski,Andy Ostrowski,Andy Ostrowski,D,,D,62228,,,medsl
 2014-PA-house-11,general,lou-barletta,Lou Barletta,Lou Barletta,R,,R,122464,1,1,medsl
 2014-PA-house-12,general,erin-mcclelland,Erin McClelland,Erin McClelland,D,,D,87928,,,medsl
@@ -8955,7 +8964,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2014-PA-state_house-122,general,doyle-heffley,Doyle Heffley,Doyle M. Heffley,R,,R,10427,1,1,klarner_slers
 2014-PA-state_house-122,general,patricia-dawn-borger,Patricia Dawn Borger,Patricia Dawn Borger,D,,D,5741,,,klarner_slers
 2014-PA-state_house-123,general,neal-goodman,Neal Goodman,Neal P. Goodman,D,,D,11290,1,1,klarner_slers
-2014-PA-state_house-124,general,jerry-knowles,Jerry Knowles,Jerome P. Knowles,R,,R,6159,1,1,klarner_slers
+2014-PA-state_house-124,general,jerry-knowles,Jerry Knowles,Jerome P. Knowles,R,,R,15532,1,1,klarner_slers
 2014-PA-state_house-125,general,mike-tobash,Mike Tobash,Michael G. Tobash,R,,R,14017,1,1,klarner_slers
 2014-PA-state_house-126,general,mark-rozzi,Mark Rozzi,Mark L. Rozzi,D,,D,10687,1,1,klarner_slers
 2014-PA-state_house-127,general,thomas-caltagirone,Thomas Caltagirone,Thomas R. Caltagirone,D,,D,5156,1,1,klarner_slers
@@ -9236,8 +9245,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2014-PA-state_senate-28-special,general,ron-miller,Ron Miller,Ron Miller,R,,O,5951,,,ballotpedia
 2014-PA-state_senate-28-special,general,linda-small,Linda Small,Linda E. Small,D,,D,5744,,,ballotpedia
 2014-PA-state_senate-30,general,john-eichelberger,John Eichelberger,John H. Eichelberger Jr.,R,,R,52042,1,1,klarner_slers
-2014-PA-state_senate-32,general,pat-stefano,Pat Stefano,Patrick J. Stefano,R,,R,31218,,1,klarner_slers
-2014-PA-state_senate-32,general,deberah-kula,Deberah Kula,Deberah L. Kula,D,,D,22670,,,klarner_slers
+2014-PA-state_senate-32,general,pat-stefano,Pat Stefano,Patrick J. Stefano,R,,R,36670,,1,klarner_slers
+2014-PA-state_senate-32,general,deberah-kula,Deberah Kula,Deberah L. Kula,D,,D,27428,,,klarner_slers
 2014-PA-state_senate-34,general,jacob-corman,Jacob Corman,Jacob D. Corman III,R,,R,46391,1,1,klarner_slers
 2014-PA-state_senate-36,general,ryan-aument,Ryan Aument,Ryan P. Aument,R,,R,54058,,1,klarner_slers
 2014-PA-state_senate-36,general,gary-schreckengost,Gary Schreckengost,Gary J. Schreckengost,D,,D,20686,,,klarner_slers
@@ -9262,7 +9271,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2014-RI-attorney_general,general,,Other candidates,,O,,O,580,,,openelections
 2014-RI-governor,general,gina-raimondo,Gina Raimondo,Gina Raimondo,D,,D,131899,,1,site_files_2026-12
 2014-RI-governor,general,allan-fung,Allan Fung,Allan Fung,R,,R,117428,,,site_files_2026-12
-2014-RI-governor,general,,Other candidates,,O,,O,74728,,,site_files_2026-12
+2014-RI-governor,general,robert-healey,Robert Healey,Robert Healey,O,,O,69278,,,state_election_office
+2014-RI-governor,general,,Other candidates,,O,,O,5450,,,site_files_2026-12
 2014-RI-house-1,general,david-cicilline,David Cicilline,David Cicilline,D,,D,87060,1,1,medsl
 2014-RI-house-1,general,cormick-lynch,Cormick Lynch,Cormick Lynch,R,,R,58877,,,medsl
 2014-RI-house-1,general,,Other candidates,,O,,O,416,,,medsl
@@ -9671,7 +9681,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2014-SD-secretary_of_state,general,,Other candidates,,O,,O,18586,,,openelections
 2014-SD-senate,general,rick-weiland,Rick Weiland,Rick Weiland,D,,D,82456,,,site_files_2026-12
 2014-SD-senate,general,mike-rounds,Mike Rounds,Mike Rounds,R,,R,140741,,1,site_files_2026-12
-2014-SD-senate,general,,Other candidates,,O,,O,56215,,,site_files_2026-12
+2014-SD-senate,general,larry-pressler,Larry Pressler,Larry Pressler,I,,O,47741,,,state_election_office
+2014-SD-senate,general,,Other candidates,,O,,O,8474,,,site_files_2026-12
 2014-SD-state_house-1,general,dennis-feickert,Dennis Feickert,Dennis A. Feickert,D,,D,4112,1,1,klarner_slers
 2014-SD-state_house-1,general,steven-mccleerey,Steven McCleerey,Steven D. McCleerey,D,,D,3967,,1,klarner_slers
 2014-SD-state_house-10,general,don-haggar,Don Haggar,Don Haggar,R,,R,3774,1,1,klarner_slers
@@ -10089,7 +10100,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2014-TX-house-20,general,jeffrey-blunt,Jeffrey Blunt,Jeffrey Blunt,I,L,R,21410,,,medsl
 2014-TX-house-21,general,antonio-diaz,Antonio Diaz,Antonio Diaz,I,G,D,27831,,,medsl
 2014-TX-house-21,general,lamar-smith,Lamar Smith,Lamar Smith,R,,R,135660,1,1,medsl
-2014-TX-house-21,general,,Other candidates,,O,,O,25505,,,medsl
+2014-TX-house-21,general,ryan-shields,Ryan Shields,Ryan Shields,L,Libertarian,O,25505,,,state_election_office
 2014-TX-house-22,general,frank-briscoe,Frank Briscoe,Frank Briscoe,D,,D,47844,,,medsl
 2014-TX-house-22,general,pete-olson,Pete Olson,Pete Olson,R,,R,100861,1,1,medsl
 2014-TX-house-22,general,,Other candidates,,O,,O,2861,,,medsl
@@ -10640,7 +10651,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2014-VA-house-5,general,,Other candidates,,O,,O,6728,,,medsl
 2014-VA-house-6,general,will-hammer,Will Hammer,Will Hammer,I,L,D,22161,,,medsl
 2014-VA-house-6,general,bob-goodlatte,Bob Goodlatte,Bob Goodlatte,R,,R,133898,1,1,medsl
-2014-VA-house-6,general,,Other candidates,,O,,O,23649,,,medsl
+2014-VA-house-6,general,elaine-hildebrandt,Elaine Hildebrandt,Elaine Hildebrandt,O,,O,21447,,,state_election_office
+2014-VA-house-6,general,,Other candidates,,O,,O,2202,,,medsl
 2014-VA-house-7,general,jack-trammell,Jack Trammell,Jack Trammell,D,,D,89914,,,medsl
 2014-VA-house-7,general,dave-brat,Dave Brat,Dave Brat,R,,R,148026,,1,medsl
 2014-VA-house-7,general,,Other candidates,,O,,O,5411,,,medsl

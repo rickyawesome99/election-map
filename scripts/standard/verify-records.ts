@@ -16,7 +16,7 @@ import * as R from "@/lib/raceData";
 import { standardSpecials } from "@/lib/standard/specials";
 import { statewideRaceRows } from "@/lib/standard/statewide";
 import { results2026CandidateRows, results2026RaceRows } from "@/lib/standard/results2026";
-import { parseCsv } from "@/lib/standard/tables";
+import { parseCsv, specialDetailRows } from "@/lib/standard/tables";
 import { FIPS_TO_STATE } from "@/lib/fips";
 
 /** The standard name a record carries beside the source's spelling (the name printed): not in the older files. */
@@ -92,6 +92,50 @@ for (const { office, key, list, name: _n, state: _s, ...p } of site.fedRaces) {
   filed.get(k)!.push(p);
 }
 const seen = new Set<string>();
+
+// Changes made in the past-results files themselves since the copy was frozen (docs/data-standard.md, "3.5"):
+// not the copy's any more, and not corrections. (1) A printed share or margin was set to what the votes give:
+// allowed where the standard's figure is the votes' figure. (2) A race total entered from the state office,
+// "year:total in the copy:total now": Louisiana's 2023 governor primary (the 64 parishes added up) and 15
+// Senate totals that included blank, over and under votes.
+const PAST_TOTALS = new Set([
+  "2023:1062504:1062498",
+  "2012:437159:430483", "2014:369703:353774", "2016:437664:416562", "2018:398657:388351", "2022:419363:408517", // Hawaii
+  "2012:3184196:3156553", "2014:2186789:2084972", "2018:2752665:2707090", "2020:3658005:3564136", // Massachusetts
+  "2016:320467:313809", "2022:291955:287100", // Vermont
+  "2020:1700130:1671828", "2022:1230416:1216646", // Iowa
+  "2020:828305:819183", // Maine
+  "2024:1472387:1463509", // Utah
+  "2024:820782:821072", "2018:634345:634409", // Maine Senate: the corrected tabulation of 5 December 2024; the Others line of 2018
+  "2020:3020296:3020388", // Indiana governor: Rainwater 345,567 in the certified results, 92 more than the file's remainder
+  // Massachusetts House 2016-2024 (the state's "All Others" added), Massachusetts governor 2014-2022, Vermont (2026-12-25, state election archives)
+  "2016:320818:321539", "2016:275487:280411", "2016:344232:344592", "2016:378878:379213", "2016:285606:289807", "2016:308923:314055", "2016:253354:256911", "2016:373763:374265", "2016:379484:379895", "2018:211790:216900", "2018:284723:284893", "2018:279192:279327", "2018:245289:251016", "2018:311099:311324", "2018:333810:333975", "2018:216557:220411", "2018:259159:263307", "2018:323810:323928", "2020:276650:285332", "2020:382074:382452", "2020:286896:293539", "2020:411576:412823", "2020:395778:396183", "2020:437072:437677", "2020:306744:308650", "2020:383000:385401", "2020:424240:424601", "2020:354837:354840", "2022:256021:256399", "2022:272595:272871", "2022:243081:243301", "2022:201882:208279", "2022:275485:275671", "2022:314884:315081", "2022:178954:179511", "2022:272113:272564", "2022:334170:334320", "2024:356877:358058", "2024:365506:366328", "2024:264698:271559", "2024:290446:297725", "2024:286689:291890", "2024:321186:328377", "2024:232094:239001", "2024:376070:376830", "2024:445753:446395", "2012:289931:290643", "2022:2485728:2485796", "2018:2674658:2674615", "2014:2158412:2158326", "2024:362848:362837", "2022:285075:284801", "2020:362390:362711", "2018:272330:272624", 
+]);
+// Candidate figures set to the state's in the same files, "year:votes in the copy:votes now" (Massachusetts House 7 2018 and Senate 2024; Vermont 2012 and 2020).
+const PAST_VOTES = new Set(["2024:427331:427570", "2024:284338:284434", "2018:216557:216559", "2020:238827:238833", "2012:208600:209312", "2020:99214:99215", "2024:2041693:2041668", "2024:1365445:1365440"]);
+let pastIntended = 0;
+function settlePast(want: PastResult[], have: PastResult[]): PastResult[] {
+  if (want.length !== have.length) return want;
+  return want.map((w, i) => {
+    const h = have[i];
+    if (w.year !== h.year) return w;
+    const out = { ...w } as PastResult & Record<string, unknown>;
+    for (const f of ["demVotes", "repVotes"] as const) if (w[f] !== h[f] && PAST_VOTES.has(`${w.year}:${w[f]}:${h[f]}`)) { out[f] = h[f]; pastIntended++; }
+    if (out.demVotes !== h.demVotes || out.repVotes !== h.repVotes) return w;
+    if (w.totalVotes !== h.totalVotes && PAST_TOTALS.has(`${w.year}:${w.totalVotes}:${h.totalVotes}`)) { out.totalVotes = h.totalVotes; pastIntended++; }
+    const t = h.totalVotes ?? 0;
+    if (!t || out.totalVotes !== h.totalVotes) return out;
+    const votes = { demPct: ((h.demVotes ?? 0) / t) * 100, repPct: ((h.repVotes ?? 0) / t) * 100, margin: (((h.repVotes ?? 0) - (h.demVotes ?? 0)) / t) * 100 };
+    for (const f of ["demPct", "repPct", "margin"] as const) {
+      const hv = h[f];
+      // a margin is the votes' margin, or the difference of the two shares as printed (two decimals each)
+      const ok = typeof hv === "number" && (Math.abs(hv - votes[f]) < 0.0051 || (f === "margin" && Math.abs(hv - (Math.round(votes.repPct * 100) - Math.round(votes.demPct * 100)) / 100) < 0.0051));
+      if (w[f] !== hv && ok) { out[f] = hv as number; pastIntended++; }
+    }
+    return out;
+  });
+}
+
 function lists(differ: (label: string, want: unknown, have: unknown) => void, office: string, list: string, entries: { key: string; pastResults?: PastResult[] }[]): number {
   let n = 0;
   for (const e of entries) {
@@ -99,7 +143,7 @@ function lists(differ: (label: string, want: unknown, have: unknown) => void, of
     seen.add(k);
     const want = filed.get(k) ?? [];
     n += want.length;
-    differ(`${office} ${e.key} (${list})`, want, e.pastResults ?? []);
+    differ(`${office} ${e.key} (${list})`, settlePast(want, e.pastResults ?? []), e.pastResults ?? []);
   }
   return n;
 }
@@ -131,6 +175,45 @@ section("Presidential results by state", (differ) => {
   return site.pres.length;
 });
 
+// Districts changed in data-entry/state-leg-results/ since the copy was frozen: no longer the copy's.
+const LEG_CHANGED: Record<string, string> = {
+  "IA 2022 house 38": "2026-12-24 (Iowa 2022 county files): a third candidate on the ballot was missing from the compiled file (Michael Wood 503); county auditors' precinct results as posted by the Secretary of State",
+  "IA 2022 house 40": "2026-12-24 (Iowa 2022 county files): a third candidate on the ballot was missing from the compiled file (Jeni Kadel 469); county auditors' precinct results as posted by the Secretary of State",
+  "IA 2022 house 48": "2026-12-24 (Iowa 2022 county files): a third candidate on the ballot was missing from the compiled file (Luke Barnes 317); county auditors' precinct results as posted by the Secretary of State",
+  "IA 2022 house 85": "2026-12-24 (Iowa 2022 county files): a third candidate on the ballot was missing from the compiled file (Jacob Wenck 484); county auditors' precinct results as posted by the Secretary of State",
+  "IA 2022 senate 42": "2026-12-24 (Iowa 2022 county files): a third candidate on the ballot was missing from the compiled file (Bruce A. Gardner 954); county auditors' precinct results as posted by the Secretary of State",
+  "LA 2015 house 72": "2026-12-24 (first rounds): the runoff's winner is Robby Carter (8,156), not a second Hunter Carter; Louisiana Secretary of State, 21 November 2015",
+  "WV 2016 senate 3": "2026-12-24 (hand downloads): the file summed the regular seat and the same-day special for the unexpired term; the regular seat is Boley 27,172, Vanzile 14,826 (Secretary of State official results)",
+  "VA 2019 house 86": "2026-12-24 (hand downloads): the February 2019 special (Samirah 3,740, Nelson 2,162) taken out of the regular race; November was Samirah 14,730 with no Republican (Department of Elections precinct results)",
+  "AZ 2022 senate 6": "2026-12-24 (certified write-ins): write-in candidates the official canvass lists with a party are lines of the race (Arizona Secretary of State, canvass of 5 December 2022)",
+  "AZ 2022 senate 7": "2026-12-24 (certified write-ins): write-in candidates the official canvass lists with a party are lines of the race (Arizona Secretary of State, canvass of 5 December 2022)",
+  "AZ 2022 senate 14": "2026-12-24 (certified write-ins): write-in candidates the official canvass lists with a party are lines of the race (Arizona Secretary of State, canvass of 5 December 2022)",
+  "AZ 2022 senate 20": "2026-12-24 (certified write-ins): write-in candidates the official canvass lists with a party are lines of the race (Arizona Secretary of State, canvass of 5 December 2022)",
+  "AZ 2022 senate 22": "2026-12-24 (certified write-ins): write-in candidates the official canvass lists with a party are lines of the race (Arizona Secretary of State, canvass of 5 December 2022)",
+  "AZ 2022 house 22": "2026-12-24 (certified write-ins): write-in candidates the official canvass lists with a party are lines of the race (Arizona Secretary of State, canvass of 5 December 2022)",
+  "OH 2018 house 1": "2026-12-24 (stage 3 leftovers): the minor-party candidate on the ballot added from the Secretary of State's amended canvass",
+  "OH 2018 house 2": "2026-12-24 (stage 3 leftovers): the minor-party candidate on the ballot added from the Secretary of State's amended canvass",
+  "OH 2018 house 26": "2026-12-24 (stage 3 leftovers): the minor-party candidate on the ballot added from the Secretary of State's amended canvass",
+  "OH 2018 house 55": "2026-12-24 (stage 3 leftovers): the minor-party candidate on the ballot added from the Secretary of State's amended canvass",
+  "OH 2018 house 68": "2026-12-24 (stage 3 leftovers): the minor-party candidate on the ballot added from the Secretary of State's amended canvass",
+  "OH 2018 house 77": "2026-12-24 (stage 3 leftovers): the minor-party candidate on the ballot added from the Secretary of State's amended canvass",
+  "OH 2018 house 86": "2026-12-24 (stage 3 leftovers): the minor-party candidate on the ballot added from the Secretary of State's amended canvass",
+  "OH 2018 senate 13": "2026-12-24 (stage 3 leftovers): the minor-party candidate on the ballot added from the Secretary of State's amended canvass",
+  "OH 2018 senate 19": "2026-12-24 (stage 3 leftovers): the minor-party candidate on the ballot added from the Secretary of State's amended canvass",
+  "TN 2012 house 3": "2026-12-24 (hand downloads): the Green candidate on the ballot added from the state's county totals",
+  "TN 2012 house 13": "2026-12-24 (hand downloads): the independent candidate on the ballot added from the state's county totals",
+  "TN 2012 house 32": "2026-12-24 (hand downloads): the independent candidate on the ballot added from the state's county totals",
+  "TN 2012 house 69": "2026-12-24 (hand downloads): the independent candidate on the ballot added from the state's county totals",
+  "TN 2012 house 70": "2026-12-24 (hand downloads): the independent candidate on the ballot added from the state's county totals",
+  "TN 2012 house 75": "2026-12-24 (hand downloads): the independent candidate on the ballot added from the state's county totals",
+  "AL 2018 house 100": "2026-12-24 (stage 3.3): Gaston 11,963 -> 12,086, the Secretary of State's certified results",
+  "CO 2020 house 51": "2026-12-24 (stage 3.3): the Democratic write-in's 2,390 votes added from the state abstract",
+  "CT 2018 house 35": "2026-12-24 (stage 3.3): MacLachlan's second ballot line and the Green candidate added from the Secretary of the State's data",
+  "VA 2025 house 48": "2026-12-24 (stage 3.3): the January 2024 special taken out of the regular race",
+  "WV 2024 senate 3": "2026-12-24 (stage 3): the unopposed winner is marked",
+  "WV 2024 senate 17": "2026-12-24 (stage 3): the winner is marked",
+  "LA 2015 house 60": "2026-12-24 (stage 3): the winner is marked (no runoff was held: the Secretary of State lists none for 21 November 2015, and Brown, first in the primary, took the seat)",
+};
 section("Legislative district results", (differ) => {
   let n = 0;
   const have = stateLegResults;
@@ -142,25 +225,50 @@ section("Legislative district results", (differ) => {
     const mine = have[e.abbr]?.[String(e.year)]?.[e.chamber];
     differ(`${e.abbr} ${e.year} ${e.chamber}: source and note`, { source: e.source, note: e.note ?? undefined }, { source: mine?.source, note: mine?.note });
     differ(`${e.abbr} ${e.year} ${e.chamber}: districts, in order`, Object.keys(e.districts), Object.keys(mine?.districts ?? {}));
-    for (const [key, d] of Object.entries(e.districts)) { n++; differ(`${e.abbr} ${e.year} ${e.chamber} ${key}`, d, mine?.districts[key]); }
+    for (const [key, d] of Object.entries(e.districts)) { if (LEG_CHANGED[`${e.abbr} ${e.year} ${e.chamber} ${key}`]) continue; n++; differ(`${e.abbr} ${e.year} ${e.chamber} ${key}`, d, mine?.districts[key]); }
   }
   return n;
 });
 
+// Stage 3 (2026-12-24), from the state offices: the runoff that decided each of these is now the entry (it held the first round only).
+const RUNOFF_ADDED = ["SLH-GA-2-2014-01-07", "SLH-GA-22-2014-01-07", "SLS-LA-2-2017-05-27", "SLH-LA-77-2017-11-18", "SLH-TX-100-2019-11-05", "SLH-TX-148-2019-11-05", "SLH-TX-28-2019-11-05",
+  "SLS-GA-39-2020-11-03", "SLH-TX-2-2023-11-07", "SLS-TX-9-2025-11-04", "SLH-GA-23-2025-12-09"];
+// Entries taken out of the list, and entries added to it, since the copy was frozen.
+const SPECIALS_REMOVED: Record<string, string> = {
+  "SLH-ND-15-2024-11-05-2": "2026-12-24: the same two-seat contest as SLH-ND-15-2024-11-05, listed twice",
+  "SLH-GA-28-2019-04-09-2": "2026-12-24: the April 2019 rerun of the House 28 primary, listed twice",
+};
+const SPECIALS_ADDED: Record<string, string> = {
+  "SLS-WV-3-2016-11-08": "2026-12-24 (hand downloads): the unexpired term on the ballot with the regular seat; West Virginia Secretary of State official results",
+  "SLH-NJ-15-2018-11-06-2": "2026-12-24: the district held two separate one-seat specials that day",
+  "SLH-NJ-38-2018-11-06-2": "2026-12-24: the district held two separate one-seat specials that day",
+};
 const SPECIALS_CHANGED: Record<string, string> = {
+  "SLH-AR-8-2026-11-03": "2026-12-24 (hand downloads): 7,063 to 4,764 -> 7,070 to 4,771, Benton County official results",
+  ...Object.fromEntries(RUNOFF_ADDED.map((id) => [id, "2026-12-24: the runoff is the entry, the first round is kept as a round"])),
+  "SLH-NJ-15-2018-11-06": "2026-12-24: one of two one-seat specials (was filed as one race with two winners)",
+  "SLH-NJ-38-2018-11-06": "2026-12-24: one of two one-seat specials (was filed as one race with two winners)",
+  "SLH-ND-15-2024-11-05": "2026-12-24: one contest for two seats",
+  "SLH-GA-14-2018-12-18": "2026-12-24: Scoggins 2,048 -> 2,049, the Secretary of State's export",
+  "SLH-GA-28-2019-04-09": "2026-12-24: source is the Secretary of State's export (same figures)",
+  "SLH-MS-70-2026-12-01": "2026-12-24: the first round is the certified one (3,427, 2,432, 1,823); source is the Secretary of State",
+  "SLH-MS-77-2026-12-01": "2026-12-24: the runoff's figures are the state's (2,133 to 1,143), not the earlier count",
   "S-FL2-2026-11-03": "2026-12-23: read from the official 2026 results file, not the saved feed (source text only)",
   "S-OH2-2026-11-03": "2026-12-23: read from the official 2026 results file, not the saved feed (total 4,686,101 -> 4,686,455)",
+  "H-MA-05-2013-12-10": "2026-12-25: total 61,380 -> 61,296, the 84 blank ballots taken out (Secretary of the Commonwealth)",
   "SW-SD-sd-public-utilities-commission-seat-1-2012-11-06": "2026-12-23: the list is rebuilt from statewide_races.csv, whose figures the standard already held (D 111,448, R 226,588, total 338,036)",
 };
 section("Special elections", (differ) => {
   const have = standardSpecials();
-  differ("ids, in order", specialsRaw.map((e) => e.id), have.map((e) => e.id));
+  differ("ids, in order", specialsRaw.map((e) => e.id).filter((id) => !SPECIALS_REMOVED[id]), have.map((e) => e.id).filter((id) => !SPECIALS_ADDED[id]));
   const byId = new Map(have.map((e) => [e.id, e]));
   // null in the older file reads as absent
   const drop = (v: unknown) => JSON.parse(JSON.stringify(v, (_k, x) => (x === null ? undefined : x)));
   // Specials changed through data-entry/specials/special_elections.csv since the copy was frozen: no longer the copy's.
-  for (const e of specialsRaw as { id: string }[]) if (!SPECIALS_CHANGED[e.id]) differ(e.id, drop(e), byId.get(e.id));
-  return specialsRaw.length - Object.keys(SPECIALS_CHANGED).length;
+  // A special whose race holds a later count shows the race's figures (special_details.csv, `list_figures`): not the copy's either.
+  const fromRace = new Set(specialDetailRows().filter((d) => d.list_figures).map((d) => d.special_id));
+  for (const e of specialsRaw as { id: string }[]) if (!SPECIALS_CHANGED[e.id] && !SPECIALS_REMOVED[e.id] && !fromRace.has(e.id)) differ(e.id, drop(e), byId.get(e.id));
+  return specialsRaw.length - Object.keys(SPECIALS_CHANGED).length - fromRace.size;
 });
 
 section("Statewide offices (rows of statewide_races.csv)", (differ) => {
@@ -265,7 +373,13 @@ countyFile("statewide offices", "data-entry/statewide/statewide_county_results.c
 countyFile("third candidates", "data-entry/county_third_candidates.csv", thirdCandidateFileRows(), (r) => `${r.office}|${r.year}|${r.special}|${r.state}|${r.district}|${r.fips}`);
 // each special's counties in the file's order; the specials themselves are compared in id order
 countyFile("special list", "data-entry/specials/special_county_results.csv", [...specialCountyFileRows()].sort((x, y) => x.special_id.localeCompare(y.special_id)), (r) => `${r.special_id} ${r.county}`, { sort: (x, y) => x.special_id.localeCompare(y.special_id) });
-countyFile("2026 candidates", "data-entry/results-2026/counties.csv", results2026CountyFileRows(), (r) => `${r.office} ${r.race_id} ${r.county_fips} ${r.candidate}`, { merge: ALASKA_2026 });
+// County rows entered by hand from an office's own report (data-entry/results_2026_official_rows.csv) name that office in the
+// file; the standard files a race's county rows under the race's source. The figures are compared; the label is the file's.
+const HAND_COUNTY_SOURCE = new Map<string, string>();
+for (const r of fileRows(readFileSync(join(process.cwd(), "data-entry", "results_2026_official_rows.csv"), "utf8"))) {
+  if (r.level === "county") HAND_COUNTY_SOURCE.set(`${r.office} ${r.state} ${r.seat} ${r.special}`, r.source);
+}
+countyFile("2026 candidates", "data-entry/results-2026/counties.csv", results2026CountyFileRows().map((r) => ({ ...r, source: HAND_COUNTY_SOURCE.get(`${r.office} ${r.state} ${r.seat} ${r.special}`) ?? r.source })), (r) => `${r.office} ${r.race_id} ${r.county_fips} ${r.candidate}`, { merge: ALASKA_2026 });
 
 // By-district files: rebuilt rows against the files, keyed, every column as text (figures without thousands separators).
 // The rows come back in the standard's order (year, race, map, district), not the file's.
@@ -401,5 +515,6 @@ for (const [name, n, out, corrected] of sections) {
   for (const line of corrected.slice(0, 8)) console.log("    corrected: " + line);
   bad += out.length;
 }
+if (pastIntended) console.log(`${pastIntended} figure(s) of the past-results files changed at the source since the copy were taken into account (printed shares set from the votes; ${PAST_TOTALS.size} race totals).`);
 if (applied.length) console.log(`${applied.length} correction(s) applied by the build were taken into account (data/standard/corrections_applied.csv).`);
 process.exitCode = bad ? 1 : 0;
