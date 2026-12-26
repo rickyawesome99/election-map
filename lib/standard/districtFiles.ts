@@ -320,7 +320,7 @@ export function legPres2024Docs(): Record<string, Partial<Record<LegChamberKey, 
   });
 }
 
-export type LegPresEraDistrict = { pop2020?: number; splitPct?: number; "2016"?: LegPresVote; "2020"?: LegPresVote; "2024"?: LegPresVote; overlayOf?: string[] };
+export type LegPresEraDistrict = { pop2020?: number; splitPct?: number; "2012"?: LegPresVote; "2016"?: LegPresVote; "2020"?: LegPresVote; "2024"?: LegPresVote; overlayOf?: string[] };
 type EraDocs<T> = Record<string, Partial<Record<LegChamberKey, Record<string, Record<string, T>>>>>;
 function eraDocs<T>(family: string, add: (store: string, c: DistrictCell, at: T | undefined) => T): EraDocs<T> {
   const found = new Map<string, Map<string, T>>();
@@ -346,6 +346,16 @@ function eraDistrict(store: string, c: DistrictCell, at: LegPresEraDistrict | un
 }
 /** President 2016, 2020 and 2024 on every legislative map: state -> chamber -> era -> district, as data-entry/state-leg-pres-by-era/{ST}.json. */
 export const legPresByEraDocs = (): EraDocs<LegPresEraDistrict> => docOnce("leg_pres_era", () => readFileSync(join(process.cwd(), "data", "generated", "standard-cache", "district-doc-leg_pres_era.json"), "utf8"), () => eraDocs<LegPresEraDistrict>("leg_pres_era", eraDistrict));
+/** President 2012 and 2016 on that year's legislative lines, summed from that year's own precincts: state -> chamber -> era -> district -> year,
+ *  as data-entry/state-leg-pres-own-precincts/{ST}.json. Ranked above the overlay (data/edits/district_stores.csv): lib/stateLegPresByEra.ts and
+ *  lib/stateLegPres2012ByEra.ts take these figures where they exist. */
+export const legPresOwnDocs = (): EraDocs<LegPresEraDistrict> => docOnce("leg_pres_own", () => readFileSync(join(process.cwd(), "data", "generated", "standard-cache", "district-doc-leg_pres_own.json"), "utf8"), () => eraDocs<LegPresEraDistrict>("leg_pres_own", (store, c, at) => {
+  // a year's vote carries its own splitPct: the share that came from precincts filed under two districts (an estimate)
+  const d = at ?? {}, v = legVote(store, c, true), split = districtCarried(store, c, "splitPct");
+  if (split !== undefined) v.splitPct = Number(split);
+  d[c.race.slice(0, 4) as "2016"] = v;
+  return d;
+}));
 /** Cells the by-era files lack, as data-entry/state-leg-pres-redraw-extra/{ST}.json. */
 export const legPresRedrawExtraDocs = (): EraDocs<LegPresEraDistrict> => docOnce("leg_pres_redraw_extra", () => readFileSync(join(process.cwd(), "data", "generated", "standard-cache", "district-doc-leg_pres_redraw_extra.json"), "utf8"), () => eraDocs<LegPresEraDistrict>("leg_pres_redraw_extra", eraDistrict));
 /** President 2012 on the legislative lines of 2012 to 2015, as data-entry/state-leg-pres-2012-by-era/{ST}.json. */

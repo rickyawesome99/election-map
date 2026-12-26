@@ -9,10 +9,11 @@ import "server-only";
 // state's margins are scaled by its certified two-party share of the total vote, the same for every
 // district of the state (scripts/project2012/build-state-leg-pres-2012-by-era.py).
 import { presPastResults } from "@/lib/raceData";
-import { legPres2012ByEraDocs } from "@/lib/standard/districtFiles";
+import { legPres2012ByEraDocs, legPresOwnDocs } from "@/lib/standard/districtFiles";
 
 function build(): Record<string, Record<string, Record<string, Record<string, [number, number]>>>> {
   const out: Record<string, Record<string, Record<string, Record<string, [number, number]>>>> = {};
+  const own = legPresOwnDocs();
   for (const [st, doc] of Object.entries(legPres2012ByEraDocs())) {
     const cert = presPastResults[st]?.find((r) => r.year === 2012);
     const share = cert && cert.totalVotes ? ((cert.demVotes ?? 0) + (cert.repVotes ?? 0)) / cert.totalVotes : 1;
@@ -24,6 +25,12 @@ function build(): Record<string, Record<string, Record<string, Record<string, [n
         for (const [code, e] of Object.entries(rows)) {
           const twoParty = (e.othVotes ?? 0) <= 0.002 * e.totalVotes;
           out[st][chamber][era][code] = [Number((100 * (e.repVotes - e.demVotes) / e.totalVotes * (twoParty ? share : 1)).toFixed(1)), e.totalVotes];
+        }
+        // 2012 from that year's own precincts where the store holds the chamber: it ranks above the overlay
+        // (data/edits/district_stores.csv). Those figures carry the other votes, so the margin needs no scaling.
+        for (const [code, d] of Object.entries(own[st]?.[chamber as "house" | "senate"]?.[era] ?? {})) {
+          const v = d["2012"];
+          if (v && out[st][chamber][era][code] && v.totalVotes) out[st][chamber][era][code] = [Number((100 * (v.repVotes - v.demVotes) / v.totalVotes).toFixed(1)), v.demVotes + v.repVotes];
         }
       }
     }

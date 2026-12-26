@@ -23,6 +23,8 @@ Stores (the file each one reads is in STORES):
   downballot_{map}      The Downballot's president by district tables (D and R votes, no total)
   pres_old_lines        president on older lines from precinct joins
   pres_2012_fl_2016     Florida, president 2012 on the 2016 lines
+  leg_pres_own          president 2012 and 2016 by legislative district on that year's lines, summed from that year's
+                        own precincts (scripts/build-state-leg-pres-own-precincts.py): ranked above the area overlay
 """
 import collections
 import csv
@@ -172,7 +174,7 @@ FORMATS = {
     "pres_old_lines": {"margin": ("rep_minus_dem_share", 2)},
     "downballot": {"margin": ("rep_minus_dem_printed", 2)},
     "pres_2012_fl_2016": {"margin": ("rep_minus_dem_printed", 2)},
-    "leg_pres2024": LEG, "leg_pres_era": LEG, "leg_pres2012_era": LEG, "leg_pres_redraw_extra": LEG,
+    "leg_pres2024": LEG, "leg_pres_era": LEG, "leg_pres2012_era": LEG, "leg_pres_redraw_extra": LEG, "leg_pres_own": LEG,
 }
 FORMAT_COLS = ["family", "column", "rule", "decimals"]
 
@@ -323,7 +325,8 @@ def _leg_records(root):
         for chamber in ("house", "senate"):
             for key, v in (doc.get(chamber) or {}).items():
                 yield _leg_record("leg_pres2024", rel, st, chamber, key, "current", 2024, v, {"estimated": True} if v.get("estimated") else None)
-    for folder, name in (("data-entry/state-leg-pres-by-era", "leg_pres_era"), ("data-entry/state-leg-pres-redraw-extra", "leg_pres_redraw_extra")):
+    for folder, name in (("data-entry/state-leg-pres-by-era", "leg_pres_era"), ("data-entry/state-leg-pres-redraw-extra", "leg_pres_redraw_extra"),
+                         ("data-entry/state-leg-pres-own-precincts", "leg_pres_own")):  # 2012 and 2016 summed from that year's own precincts
         for st, rel, doc in _leg_json(root, folder):
             for chamber in ("house", "senate"):
                 for era, dists in (doc.get(chamber) or {}).items():
@@ -332,6 +335,8 @@ def _leg_records(root):
                         for year in sorted(k for k in v if k.isdigit()):
                             more = {k: v[k] for k in ("pop2020", "splitPct") if k in v} if first else None
                             first = False
+                            if "splitPct" in v[year]:  # the own-precinct store: the year's own share of votes from precincts filed under two districts
+                                more = {**(more or {}), "splitPct": v[year]["splitPct"]}
                             yield _leg_record(f"{name}_{era}", rel, st, chamber, key, era, year, v[year], more)
     for st, rel, doc in _leg_json(root, "data-entry/state-leg-pres-2012-by-era"):
         for chamber in ("house", "senate"):

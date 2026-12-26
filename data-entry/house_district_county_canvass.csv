@@ -15,3 +15,10 @@ year,state,district,county_fips,county_name,dem,gop,oth,total,note
 2022,NY,19,36111,Ulster,16333,11891,13,28237,same
 2022,TX,11,48329,Midland,0,40223,0,40223,"Texas SOS county-by-county canvass (Reports/47009). Probably a state data-entry error: 40,223 is Midland's total turnout, more than its governor vote, and the TLC precinct file gives 34,476; kept because the certified total (151,066, also the Clerk's) is built on it"
 2022,TX,11,48319,Mason,0,1717,0,1717,Texas SOS county-by-county canvass (Reports/47009)
+2020,NC,4,37037,Chatham,23147,15431,0,38578,North Carolina State Board of Elections results_pct file of the 2020 general election (official results by precinct summed by county; the MEDSL pieces left out Vance County's part)
+2020,NC,4,37063,Durham,143900,33597,0,177497,same
+2020,NC,4,37069,Franklin,16729,20043,0,36772,same
+2020,NC,4,37077,Granville,15264,15867,0,31131,same
+2020,NC,4,37135,Orange,63681,20270,0,83951,same
+2020,NC,4,37181,Vance,262,358,0,620,same
+2020,NC,4,37183,Wake,69438,55732,0,125170,same

@@ -13,7 +13,7 @@ import "server-only";
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import { stateLegDistricts, type Chamber } from "@/data/stateLegDistricts";
-import { legPresByEraDocs } from "@/lib/standard/districtFiles";
+import { legPresByEraDocs, legPresOwnDocs } from "@/lib/standard/districtFiles";
 
 export type PresByEraVote = {
   demVotes: number;
@@ -34,6 +34,8 @@ export type StateLegPresByEraDistrict = {
   "2016"?: PresByEraVote;
   "2020"?: PresByEraVote;
   "2024"?: PresByEraVote;
+  /** Years whose figure is a sum of that year's own precincts, not the overlay (store leg_pres_own). */
+  fromPrecincts?: string[];
   /** An overlay district (a New Hampshire floterial): the sum of these base districts, current map only. */
   overlayOf?: string[];
 };
@@ -69,11 +71,23 @@ function build(): Record<string, Partial<Record<Chamber, StateLegPresByEra>>> {
   const eraOverlays: Record<string, Overlay[]> = { "NH|house|2020": Object.entries(nh2012.floterials).map(([number, f]) => ({ number, overlay: true, components: f.components })) };
   // the documents are shared with other readers: an era that gains overlays is copied first
   const out: Record<string, Partial<Record<Chamber, StateLegPresByEra>>> = {};
+  const own = legPresOwnDocs();
   for (const [abbr, doc] of Object.entries(legPresByEraDocs() as Record<string, Partial<Record<Chamber, StateLegPresByEra>>>)) {
     out[abbr] = {};
     for (const chamber of ["house", "senate"] as const) {
       if (!doc[chamber]) continue;
       const eras: StateLegPresByEra = { ...doc[chamber] };
+      // 2016 from that year's own precincts where the store holds the chamber: it ranks above the overlay (data/edits/district_stores.csv)
+      for (const [era, rows] of Object.entries(own[abbr]?.[chamber] ?? {})) {
+        if (!eras[era]) continue;
+        const next = { ...eras[era] };
+        for (const [key, d] of Object.entries(rows)) {
+          const v = d["2016"];
+          if (!v || !next[key]) continue;
+          next[key] = { ...next[key], "2016": { demVotes: v.demVotes, repVotes: v.repVotes, othVotes: v.othVotes ?? 0, totalVotes: v.totalVotes, demPct: v.demPct, repPct: v.repPct, margin: v.margin }, fromPrecincts: ["2016"] };
+        }
+        eras[era] = next;
+      }
       const roster = ((stateLegDistricts[abbr]?.[chamber] ?? []) as Overlay[]).filter((d) => d.overlay);
       if (eras.current && roster.length) recombineOverlays((eras.current = { ...eras.current }), roster);
       for (const key of Object.keys(eras)) { const list = eraOverlays[`${abbr}|${chamber}|${key}`]; if (list) recombineOverlays((eras[key] = { ...eras[key] }), list); }

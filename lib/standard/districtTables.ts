@@ -72,7 +72,7 @@ function table(name: string, read: () => string): Row[] {
   return t;
 }
 /** The file families: a store is a family ("house_statewide") or a family and the lines it is on ("downballot_2018", "leg_pres_era_current"). */
-export const DISTRICT_FAMILIES = ["downballot", "first_rounds", "gov_senate_2026", "house_statewide", "leg_pres2012_era", "leg_pres2024", "leg_pres_era", "leg_pres_redraw_extra", "pres_2012_fl_2016", "pres_2026_lines", "pres_by_vintage", "pres_old_lines", "statewide_offices"] as const;
+export const DISTRICT_FAMILIES = ["downballot", "first_rounds", "gov_senate_2026", "house_statewide", "leg_pres2012_era", "leg_pres2024", "leg_pres_era", "leg_pres_own", "leg_pres_redraw_extra", "pres_2012_fl_2016", "pres_2026_lines", "pres_by_vintage", "pres_old_lines", "statewide_offices"] as const;
 export type DistrictFamily = (typeof DISTRICT_FAMILIES)[number];
 const byLength = [...DISTRICT_FAMILIES].sort((x, y) => y.length - x.length);
 export const districtFamily = (store: string): DistrictFamily | undefined => byLength.find((f) => store === f || store.startsWith(f + "_"));
@@ -86,6 +86,7 @@ function carriedText(family: DistrictFamily): string {
     case "leg_pres2012_era": return readFileSync(join(process.cwd(), "data", "standard", "district", "carried", "leg_pres2012_era.csv"), "utf8");
     case "leg_pres2024": return readFileSync(join(process.cwd(), "data", "standard", "district", "carried", "leg_pres2024.csv"), "utf8");
     case "leg_pres_era": return readFileSync(join(process.cwd(), "data", "standard", "district", "carried", "leg_pres_era.csv"), "utf8");
+    case "leg_pres_own": return readFileSync(join(process.cwd(), "data", "standard", "district", "carried", "leg_pres_own.csv"), "utf8");
     case "leg_pres_redraw_extra": return readFileSync(join(process.cwd(), "data", "standard", "district", "carried", "leg_pres_redraw_extra.csv"), "utf8");
     case "pres_2012_fl_2016": return readFileSync(join(process.cwd(), "data", "standard", "district", "carried", "pres_2012_fl_2016.csv"), "utf8");
     case "pres_2026_lines": return readFileSync(join(process.cwd(), "data", "standard", "district", "carried", "pres_2026_lines.csv"), "utf8");

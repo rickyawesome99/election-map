@@ -19,6 +19,10 @@ leg_pres_era,demPct,dem_share,1
 leg_pres_era,margin,rep_minus_dem_printed,1
 leg_pres_era,othVotes,other_votes,0
 leg_pres_era,repPct,rep_share,1
+leg_pres_own,demPct,dem_share,1
+leg_pres_own,margin,rep_minus_dem_printed,1
+leg_pres_own,othVotes,other_votes,0
+leg_pres_own,repPct,rep_share,1
 leg_pres_redraw_extra,demPct,dem_share,1
 leg_pres_redraw_extra,margin,rep_minus_dem_printed,1
 leg_pres_redraw_extra,othVotes,other_votes,0

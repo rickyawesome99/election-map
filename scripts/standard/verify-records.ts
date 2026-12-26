@@ -57,7 +57,14 @@ function correctionFor(sectionName: string, label: string, a: string, b: string)
       if (sectionName.startsWith("District table")) return c.level === "district" && (named || /^(fingerprint )?[\d ]+$/.test(label));
       return false;
     }
-    if (!named || !holds(a, c.old)) return false;
+    if (!named) return false;
+    // a by-district file that prints a total and no other-votes column: a corrected "slot O" shows only as the total moved by the same amount
+    if (c.level === "district" && c.candidate === "slot O" && c.new !== "absent" && label.endsWith((c.place_id.split("@")[0].split("-").pop() ?? "").padStart(2, "0")) && label.startsWith(c.race_id.slice(0, 4))) {
+      const step = Number(c.new) - Number(c.old);
+      const total = /"total_votes":"(\d+)"/.exec(a)?.[1];
+      if (total && step && holds(b, String(Number(total) + step))) return true;
+    }
+    if (!holds(a, c.old)) return false;
     return c.new === "absent" ? !holds(b, c.old) : holds(b, c.new);
   });
 }
@@ -413,7 +420,7 @@ districtFile("president on older lines from precincts", "data-entry/pres_on_old_
 
 // President by legislative district: each state's document rebuilt against the files (data-entry/state-leg-pres*/), without "meta".
 import { readdirSync } from "node:fs";
-import { legPres2012ByEraDocs, legPres2024Docs, legPresByEraDocs, legPresRedrawExtraDocs } from "@/lib/standard/districtFiles";
+import { legPres2012ByEraDocs, legPres2024Docs, legPresByEraDocs, legPresOwnDocs, legPresRedrawExtraDocs } from "@/lib/standard/districtFiles";
 function legDocs(name: string, folder: string, have: Record<string, unknown>) {
   section(`Legislative district file: ${name}`, (differ) => {
     const files = readdirSync(join(process.cwd(), "data-entry", folder)).filter((f) => /^[A-Z]{2}\.json$/.test(f)).sort();
@@ -434,6 +441,7 @@ function legDocs(name: string, folder: string, have: Record<string, unknown>) {
 legDocs("president 2024 on today's lines", "state-leg-pres2024", legPres2024Docs());
 legDocs("president 2016-2024 on every map", "state-leg-pres-by-era", legPresByEraDocs());
 legDocs("cells the by-era files lack", "state-leg-pres-redraw-extra", legPresRedrawExtraDocs());
+legDocs("president 2012 and 2016 from that year's own precincts", "state-leg-pres-own-precincts", legPresOwnDocs());
 legDocs("president 2012 on the 2012-2015 lines", "state-leg-pres-2012-by-era", legPres2012ByEraDocs());
 
 // The by-district tables the pages import (lib/*.ts), against the generated data/ modules they replace.
@@ -470,6 +478,7 @@ if (process.argv.includes("--write-district-prints")) {
   writeFileSync(printsPath, JSON.stringify(Object.fromEntries(Object.entries(oldModules).map(([file, table]) => [file, printsOf(table)])), null, 1) + "\n");
   console.log(`wrote ${printsPath} (${Object.keys(oldModules).length} modules)`);
 }
+let ownTaken = 0;
 const districtPrints = existsSync(printsPath) ? (JSON.parse(readFileSync(printsPath, "utf8")) as Record<string, Record<string, unknown>>) : {};
 for (const [label, , name, have] of districtModules) {
   section(`District table: ${label}`, (differ) => {
@@ -487,7 +496,19 @@ for (const [label, , name, have] of districtModules) {
       }
     }
     const was = districtPrints[name], now = printsOf(have);
-    if (was) for (const k of new Set([...Object.keys(was), ...Object.keys(now)])) { differ(`fingerprint ${k}`, was[k], now[k]); n++; }
+    // President from that year's own precincts (store leg_pres_own, ranked above the overlay since 2026-12-26): a chamber
+    // the store holds for the table's year is meant to differ from the fingerprint of the overlay; no other chamber may.
+    const ownYear = name === "stateLegPresByEra" ? "2016" : name === "stateLegPres2012ByEra" ? "2012" : "";
+    const ownHolds = (st: string, chamber: string) => Object.values((legPresOwnDocs()[st]?.[chamber as "house" | "senate"] ?? {}) as Record<string, Record<string, Record<string, unknown>>>).some((era) => Object.values(era).some((d) => d[ownYear]));
+    if (was) for (const k of new Set([...Object.keys(was), ...Object.keys(now)])) {
+      n++;
+      const a = was[k] as Record<string, string> | undefined, b = now[k] as Record<string, string> | undefined;
+      if (ownYear && a && b && typeof a === "object" && typeof b === "object") {
+        const changed = [...new Set([...Object.keys(a), ...Object.keys(b)])].filter((c) => a[c] !== b[c]);
+        if (changed.length && changed.every((c) => ownHolds(k, c))) { ownTaken += changed.length; continue; }
+      }
+      differ(`fingerprint ${k}`, was[k], now[k]);
+    }
     else if (!old) differ("no module and no fingerprint to compare with", 1, 0);
     return n;
   });
@@ -516,5 +537,6 @@ for (const [name, n, out, corrected] of sections) {
   bad += out.length;
 }
 if (pastIntended) console.log(`${pastIntended} figure(s) of the past-results files changed at the source since the copy were taken into account (printed shares set from the votes; ${PAST_TOTALS.size} race totals).`);
+if (ownTaken) console.log(`${ownTaken} state chamber(s) of the president-by-era tables take that year's own precincts in place of the overlay (store leg_pres_own): expected to differ from the overlay's fingerprint.`);
 if (applied.length) console.log(`${applied.length} correction(s) applied by the build were taken into account (data/standard/corrections_applied.csv).`);
 process.exitCode = bad ? 1 : 0;
