@@ -24,22 +24,34 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-AK-state_house-1,general,jeremy-bynum,Jeremy Bynum,Jeremy T. Bynum,R,,R,3170,,,klarner_slers
 2022-AK-state_house-10,general,craig-johnson-ak,Craig Johnson,Craig W. Johnson,R,,R,3499,,1,klarner_slers
 2022-AK-state_house-10,general,caroline-storm,Caroline Storm,Caroline Storm,D,,D,2902,,,klarner_slers
-2022-AK-state_house-11,general,julie-coulombe,Julie Coulombe,Julie Coulombe,R,,R,3678,,1,klarner_slers
+2022-AK-state_house-11,general,julie-coulombe,Julie Coulombe,Julie Coulombe,R,,R,3677,,1,klarner_slers
 2022-AK-state_house-11,general,walter-featherly,Walter Featherly,Walter T. Featherly,O,,O,3565,,,klarner_slers
+2022-AK-state_house-11,rcv_first,walter-featherly,Walter Featherly,Walter T. Featherly,O,,O,3476,,,ak_doe
+2022-AK-state_house-11,rcv_first,ross-bieling,Ross Bieling,Ross P. Bieling,R,,R,1177,,,ak_doe
+2022-AK-state_house-11,rcv_first,julie-coulombe,Julie Coulombe,Julie Coulombe,R,,R,2952,,,ak_doe
+2022-AK-state_house-11,rcv_first,,Write-in,Write-in,O,,O,40,,,ak_doe
 2022-AK-state_house-12,general,calvin-schrage,Calvin Schrage,Calvin R. Schrage,O,,O,3820,1,1,klarner_slers
 2022-AK-state_house-12,general,jay-mcdonald,Jay McDonald,Jay McDonald,R,,R,2652,,,klarner_slers
 2022-AK-state_house-13,general,andy-josephson,Andy Josephson,Andy Josephson,D,,D,2901,1,1,klarner_slers
 2022-AK-state_house-13,general,katherine-henslee,Katherine Henslee,Katherine J. Henslee,R,,R,2619,,,klarner_slers
 2022-AK-state_house-14,general,alyse-galvin,Alyse Galvin,Alyse S. Galvin,O,,O,3803,,1,klarner_slers
 2022-AK-state_house-14,general,nick-danger,Nick Danger,Nicholas Danger,R,,R,1854,,,klarner_slers
-2022-AK-state_house-15,general,thomas-mckay,Thomas McKay,Thomas W. McKay,R,,R,3483,1,1,klarner_slers
+2022-AK-state_house-15,general,thomas-mckay,Thomas McKay,Thomas W. McKay,R,,R,3485,1,1,klarner_slers
 2022-AK-state_house-15,general,denny-wells,Denny Wells,Denny Wells,D,,D,3476,,,klarner_slers
+2022-AK-state_house-15,rcv_first,denny-wells,Denny Wells,Denny Wells,D,,D,3380,,,ak_doe
+2022-AK-state_house-15,rcv_first,david-eibeck,David Eibeck,David Eibeck,R,,R,1028,,,ak_doe
+2022-AK-state_house-15,rcv_first,thomas-mckay,Thomas McKay,Thomas W. McKay,R,,R,2814,,,ak_doe
+2022-AK-state_house-15,rcv_first,,Write-in,Write-in,O,,O,14,,,ak_doe
 2022-AK-state_house-16,general,jennifer-armstrong,Jennifer Armstrong,Jennifer Armstrong,D,,D,4237,,1,klarner_slers
 2022-AK-state_house-16,general,liz-vazquez,Liz Vazquez,Liz Vazquez,R,,R,3432,,,klarner_slers
 2022-AK-state_house-17,general,zack-fields,Zack Fields,William Z. Fields,D,,D,3015,1,1,klarner_slers
 2022-AK-state_house-17,general,harriet-drummond,Harriet Drummond,Harriet A. Drummond,D,,D,2258,1,,klarner_slers
-2022-AK-state_house-18,general,cliff-groh,Cliff Groh,Cliff Groh,D,,D,1046,,1,klarner_slers
+2022-AK-state_house-18,general,cliff-groh,Cliff Groh,Cliff Groh,D,,D,1045,,1,klarner_slers
 2022-AK-state_house-18,general,david-nelson-ak,David Nelson,David Nelson,R,,R,968,1,,klarner_slers
+2022-AK-state_house-18,rcv_first,lyn-franks,Lyn Franks,Lyn D. Franks,D,,D,426,,,ak_doe
+2022-AK-state_house-18,rcv_first,david-nelson-ak,David Nelson,David Nelson,R,,R,927,,,ak_doe
+2022-AK-state_house-18,rcv_first,cliff-groh,Cliff Groh,Cliff Groh,D,,D,743,,,ak_doe
+2022-AK-state_house-18,rcv_first,,Write-in,Write-in,O,,O,9,,,ak_doe
 2022-AK-state_house-19,general,genevieve-mina,Genevieve Mina,Genevieve G. Mina,D,,D,2245,,1,klarner_slers
 2022-AK-state_house-19,general,russell-o-wyatt,Russell O. Wyatt,Russell O. Wyatt,D,,D,669,,,klarner_slers
 2022-AK-state_house-2,general,rebecca-himschoot,Rebecca Himschoot,Rebecca Himschoot,O,,O,4151,,1,klarner_slers
@@ -65,19 +77,36 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-AK-state_house-27,general,brendan-carpenter,Brendan Carpenter,Brendan R. Carpenter,R,,R,1102,,,klarner_slers
 2022-AK-state_house-28,general,jesse-sumner,Jesse Sumner,Jesse M. Sumner,R,,R,3120,,1,klarner_slers
 2022-AK-state_house-28,general,steve-menard,Steve Menard,Steve Menard,R,,R,1936,,,klarner_slers
+2022-AK-state_house-28,rcv_first,rachel-allen,Rachel Allen,Rachel M. Allen,R,,R,1273,,,ak_doe
+2022-AK-state_house-28,rcv_first,jesse-sumner,Jesse Sumner,Jesse M. Sumner,R,,R,2168,,,ak_doe
+2022-AK-state_house-28,rcv_first,jessica-wright,Jessica Wright,Jessica Wright,R,,R,853,,,ak_doe
+2022-AK-state_house-28,rcv_first,steve-menard,Steve Menard,Steve Menard,R,,R,1523,,,ak_doe
+2022-AK-state_house-28,rcv_first,,Write-in,Write-in,O,,O,107,,,ak_doe
 2022-AK-state_house-29,general,george-rauscher,George Rauscher,George Rauscher,R,,R,5550,1,1,klarner_slers
 2022-AK-state_house-29,general,elijah-haase,Elijah Haase,Elijah D. Haase,O,,O,1890,,,klarner_slers
 2022-AK-state_house-3,general,andi-story,Andi Story,Andrea Story,D,,D,6352,1,1,klarner_slers
 2022-AK-state_house-30,general,kevin-mccabe,Kevin McCabe,Kevin J. McCabe,R,,R,3662,1,1,klarner_slers
 2022-AK-state_house-30,general,doyle-holmes,Doyle Holmes,Doyle E. Holmes,R,,R,2884,,,klarner_slers
+2022-AK-state_house-30,rcv_first,doyle-holmes,Doyle Holmes,Doyle E. Holmes,R,,R,2595,,,ak_doe
+2022-AK-state_house-30,rcv_first,kevin-mccabe,Kevin McCabe,Kevin J. McCabe,R,,R,3391,,,ak_doe
+2022-AK-state_house-30,rcv_first,joy-mindiola,Joy Mindiola,L. Joy Mindiola,D,,D,1506,,,ak_doe
+2022-AK-state_house-30,rcv_first,,Write-in,Write-in,O,,O,46,,,ak_doe
 2022-AK-state_house-31,general,maxine-dibert,Maxine Dibert,Maxine L. Dibert,D,,D,2589,,1,klarner_slers
 2022-AK-state_house-31,general,barton-lebon,Barton Lebon,Barton S. Lebon,R,,R,2074,1,,klarner_slers
+2022-AK-state_house-31,rcv_first,kelly-nash,Kelly Nash,Kelly Nash,R,,R,1040,,,ak_doe
+2022-AK-state_house-31,rcv_first,maxine-dibert,Maxine Dibert,Maxine L. Dibert,D,,D,2469,,,ak_doe
+2022-AK-state_house-31,rcv_first,barton-lebon,Barton Lebon,Barton S. Lebon,R,,R,1479,,,ak_doe
+2022-AK-state_house-31,rcv_first,,Write-in,Write-in,O,,O,39,,,ak_doe
 2022-AK-state_house-32,general,will-stapp,Will Stapp,Will B. Stapp,R,,R,1630,,1,klarner_slers
 2022-AK-state_house-32,general,van-lawrence,Van Lawrence,Van Lawrence,D,,D,1026,,,klarner_slers
 2022-AK-state_house-32,general,timothy-givens,Timothy Givens,Timothy W. Givens,R,,R,488,,,klarner_slers
 2022-AK-state_house-33,general,mike-prax,Mike Prax,Glenn M. Prax,R,,R,5199,1,1,klarner_slers
 2022-AK-state_house-34,general,frank-tomaszewski,Frank Tomaszewski,Frank J. Tomaszewski,R,,R,4013,,1,klarner_slers
 2022-AK-state_house-34,general,grier-hopkins,Grier Hopkins,Grier H. Hopkins,D,,D,3200,1,,klarner_slers
+2022-AK-state_house-34,rcv_first,grier-hopkins,Grier Hopkins,Grier H. Hopkins,D,,D,3172,,,ak_doe
+2022-AK-state_house-34,rcv_first,frank-tomaszewski,Frank Tomaszewski,Frank J. Tomaszewski,R,,R,3607,,,ak_doe
+2022-AK-state_house-34,rcv_first,nate-demars,Nate DeMars,Nate DeMars,R,,R,575,,,ak_doe
+2022-AK-state_house-34,rcv_first,,Write-in,Write-in,O,,O,16,,,ak_doe
 2022-AK-state_house-35,general,ashley-carrick,Ashley Carrick,Ashley E. Carrick,D,,D,3977,,1,klarner_slers
 2022-AK-state_house-35,general,kevin-mckinley,Kevin McKinley,Kevin McKinley,R,,R,2093,,,klarner_slers
 2022-AK-state_house-35,general,ruben-mcneill,Ruben McNeill,Ruben A. McNeill Jr.,R,,R,1098,,,klarner_slers
@@ -108,8 +137,16 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-AK-state_senate-C,general,walter-jones-ak,Walter Jones,Walter H. Jones,R,,R,1623,,,klarner_slers
 2022-AK-state_senate-D,general,jesse-bjorkman,Jesse Bjorkman,Jesse J. Bjorkman,R,,R,7604,,1,klarner_slers
 2022-AK-state_senate-D,general,tuckerman-babcock,Tuckerman Babcock,Tuckerman Babcock,R,,R,6594,,,klarner_slers
-2022-AK-state_senate-E,general,cathy-giessel,Cathy Giessel,Cathy Giessel,R,,R,7881,,1,klarner_slers
-2022-AK-state_senate-E,general,roger-holland,Roger Holland,Roger Holland,R,,R,5949,1,,klarner_slers
+2022-AK-state_senate-D,rcv_first,tuckerman-babcock,Tuckerman Babcock,Tuckerman Babcock,R,,R,6311,,,ak_doe
+2022-AK-state_senate-D,rcv_first,jesse-bjorkman,Jesse Bjorkman,Jesse J. Bjorkman,R,,R,6950,,,ak_doe
+2022-AK-state_senate-D,rcv_first,andy-cizek,Andy Cizek,Andy Cizek,O,,O,1768,,,ak_doe
+2022-AK-state_senate-D,rcv_first,,Write-in,Write-in,O,,O,140,,,ak_doe
+2022-AK-state_senate-E,general,cathy-giessel,Cathy Giessel,Cathy Giessel,R,,R,7880,,1,klarner_slers
+2022-AK-state_senate-E,general,roger-holland,Roger Holland,Roger Holland,R,,R,5951,1,,klarner_slers
+2022-AK-state_senate-E,rcv_first,roger-holland,Roger Holland,Roger Holland,R,,R,5523,,,ak_doe
+2022-AK-state_senate-E,rcv_first,cathy-giessel,Cathy Giessel,Cathy Giessel,R,,R,5612,,,ak_doe
+2022-AK-state_senate-E,rcv_first,roselynn-cacy,Roselynn Cacy,Roselynn Cacy,D,,D,5492,,,ak_doe
+2022-AK-state_senate-E,rcv_first,,Write-in,Write-in,O,,O,21,,,ak_doe
 2022-AK-state_senate-F,general,james-kaufman,James Kaufman,James D. Kaufman,R,,R,7795,,1,klarner_slers
 2022-AK-state_senate-F,general,janice-park,Janice Park,Janice L. Park,D,,D,6476,,,klarner_slers
 2022-AK-state_senate-G,general,elvi-gray-jackson,Elvi Gray-Jackson,Elvi Gray-Jackson,D,,D,6325,1,1,klarner_slers
@@ -129,6 +166,10 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-AK-state_senate-M,general,jim-cooper-ak,Jim Cooper,Jim Cooper,D,,D,3561,,,klarner_slers
 2022-AK-state_senate-N,general,david-wilson-ak,David Wilson,David S. Wilson,R,,R,6124,1,1,klarner_slers
 2022-AK-state_senate-N,general,stephen-wright-ak,Stephen Wright,Stephen Wright,R,,R,4311,,,klarner_slers
+2022-AK-state_senate-N,rcv_first,scott-clayton,Scott Clayton,Scott D. Clayton,R,,R,2923,,,ak_doe
+2022-AK-state_senate-N,rcv_first,david-wilson-ak,David Wilson,David S. Wilson,R,,R,5133,,,ak_doe
+2022-AK-state_senate-N,rcv_first,stephen-wright-ak,Stephen Wright,Stephen Wright,R,,R,3347,,,ak_doe
+2022-AK-state_senate-N,rcv_first,,Write-in,Write-in,O,,O,141,,,ak_doe
 2022-AK-state_senate-O,general,michael-shower,Michael Shower,Michael K. Shower,R,,R,7396,1,1,klarner_slers
 2022-AK-state_senate-O,general,doug-massie,Doug Massie,Doug A. Massie,R,,R,6712,,,klarner_slers
 2022-AK-state_senate-P,general,scott-kawasaki,Scott Kawasaki,Scott Kawasaki,D,,D,4274,1,1,klarner_slers

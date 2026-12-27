@@ -13,3 +13,5 @@ leg_pres_own,11,chosen,"president 2012 and 2016 by legislative district on that 
 leg_pres_era,12,chosen,"president on each legislative map from the area overlay: the figure for every map and year except 2024 on today's lines, where the precinct join ranks first and this copy measures the overlay's error"
 leg_pres2012_era,13,chosen,"2012 president on each legislative map; no other file holds it"
 leg_pres_redraw_extra,14,alternate,"Michigan's extra overlay for the redraw comparison; the precinct join ranks first where both hold a district"
+leg_statewide_2026,15,chosen,"2026 U.S. Senate and governor by legislative district on today's lines, summed from the 2026 precincts (the figure the legislature pages show in the race-by-race table); no other file holds them"
+leg_statewide_offices_2026,16,chosen,"2026 tracked statewide offices by legislative district on today's lines, from the states' own precinct rows placed by the legislative race voted in each precinct; no other file holds them"

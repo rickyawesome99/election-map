@@ -657,7 +657,8 @@ def oklahoma_2014(year: int = 2014) -> None:
     20141104_PrecinctResults.csv; for 2012, 12gen_prec_csv.zip (ok.gov via Wayback) → raw/official/ok/2012/
     ok_results_prec.csv, the same columns with the precinct in "precinct_code". Legislature only. An unexpired-term race counts only for a seat with no regular
     race that year (Senate 5 in 2014), as the site's results do."""
-    name = "20141104_PrecinctResults.csv" if year == 2014 else "ok_results_prec.csv"
+    # 2020 (2026-12-26, president by legislative district from that year's own precincts): 20201103_PrecinctResults.csv, the same export
+    name = {2014: "20141104_PrecinctResults.csv", 2020: "20201103_PrecinctResults.csv"}.get(year, "ok_results_prec.csv")
     d = pd.read_csv(RAW / "official" / "ok" / str(year) / name, dtype=str, na_filter=False, index_col=False)
     d.columns = [c.strip() for c in d.columns]
     if "precinct" not in d.columns:
@@ -3223,6 +3224,8 @@ def north_carolina(year: int) -> None:
     PROVISIONAL / TRANSFER / CURBSIDE pools are spread in the county by the builder."""
     import io
     import zipfile
+    if year == 2020:
+        return north_carolina_sorted(year)
     fips = county_fips("NC")
     z = zipfile.ZipFile(RAW / "official" / "nc" / f"{year}.zip")
     raw = z.read(z.namelist()[0]).decode("latin-1")
@@ -3242,6 +3245,99 @@ def north_carolina(year: int) -> None:
     df = pd.DataFrame(rows, columns=COLS).groupby(COLS[:-1], as_index=False)["votes"].sum()
     print("NC", year, len(df), df.groupby("office")["votes"].sum().to_dict(), "districts", df.groupby("office")["district"].nunique().to_dict())
     write("NC", year, df, variant="official")
+
+
+def north_carolina_sorted(year: int) -> None:
+    """State Board of Elections precinct-sorted results, one file a county (dl.ncsbe.gov/ENRS/2020_11_03/
+    results_precinct_sort/{COUNTY}_PRECINCT_SORT.txt) → raw/official/nc/{year}_precinct_sort/. Every vote, early and
+    mail included, is filed under the voter's own precinct (G.S. 163-132.5G); the Board adds a little statistical
+    noise to protect ballot secrecy, so a statewide sum is within a few hundred votes of the canvass, not equal to it.
+    Tab-separated: county, result_type_lbl (STD a candidate, WRI a write-in, UVT / OVT under and over votes, left
+    out), contest_title, precinct_code, candidate_name, candidate_party_lbl, vote_ct (one row a voting method)."""
+    fips = county_fips("NC")
+    nc_sw = lambda t: statewide_contest(re.sub(r"^NC ", "", t))  # noqa: E731
+    parts = []
+    for f in sorted((RAW / "official" / "nc" / f"{year}_precinct_sort").glob("*_PRECINCT_SORT.txt")):
+        d = pd.read_csv(f, sep="\t", dtype=str, na_filter=False, encoding="latin-1")
+        d = d[d["result_type_lbl"].isin(["STD", "WRI"])]
+        parts.append(d[d["contest_title"].str.match(r"NC (STATE SENATE|HOUSE OF REPRESENTATIVES) DISTRICT \d+") | d["contest_title"].map(lambda t: bool(nc_sw(t)))])
+    d = pd.concat(parts)
+    rows = []
+    for c, p_, con, cand, party, kind, v in zip(d["county"], d["precinct_code"], d["contest_title"], d["candidate_name"], d["candidate_party_lbl"], d["result_type_lbl"], d["vote_ct"]):
+        m = re.match(r"NC (STATE SENATE|HOUSE OF REPRESENTATIVES) DISTRICT (\d+)", con)
+        wi = kind == "WRI" or "write" in cand.lower()
+        rows.append((fips[re.sub(r"[^a-z]", "", c.lower())], c.upper(), p_.strip(), *(nc_sw(con) if not m else ("SLDU" if m.group(1) == "STATE SENATE" else "SLDL", str(int(m.group(2))))),
+                     "WRITE-IN" if wi else re.sub(r"\s+", " ", cand).strip().upper(), "" if wi else {"DEM": "DEMOCRAT", "REP": "REPUBLICAN", "LIB": "LIBERTARIAN", "UNA": "UNAFFILIATED", "GRE": "GREEN", "CST": "CONSTITUTION"}.get(party.strip(), party.strip()),
+                     wi, "TOTAL", int(float(v or 0))))
+    df = pd.DataFrame(rows, columns=COLS).groupby(COLS[:-1], as_index=False)["votes"].sum()
+    print("NC", year, len(df), df.groupby("office")["votes"].sum().to_dict(), "districts", df.groupby("office")["district"].nunique().to_dict())
+    write("NC", year, df, variant="official")
+
+
+def open_files_2020(st: str) -> None:
+    """2020 general, the statewide precinct files four states post in the open (fetched 2026-12-26), each kept under
+    raw/official/{st}/2020/. Written for president by legislative district from that year's own precincts
+    (scripts/build-state-leg-pres-own-precincts.py), which needs president and the legislature in one table.
+    MN  electionresultsfiles.sos.mn.gov/20201103/allracesbyprecinct.txt: semicolon text, county number (1 to 87 in
+        name order), precinct number, office title, district, candidate, party (DFL), votes.
+    WA  results.vote.wa.gov/results/20201103/export/20201103_allstateprecincts.csv: Race, CountyCode, Candidate,
+        PrecinctName, PrecinctCode (-1 a county total, left out), Votes. No party column: the two major tickets are
+        named; other parties are not needed for the sums.
+    CA  statewidedatabase.org/pub/data/G20/state/state_g20_sov_data_by_g20_srprec.zip (the Legislature's Statewide
+        Database): one row per consolidated precinct with its Assembly and Senate district and votes by contest and
+        party in columns (PRSDEM01, ASSREP01, SENDEM02).
+    AK  elections.alaska.gov/results/20GENR/resultsbyprecinct.txt: precinct ("01-446 Aurora", "District 1 - Absentee"),
+        contest, candidate, party, votes; statistic rows left out."""
+    import io
+    import zipfile
+    folder = RAW / "official" / st.lower() / "2020"
+    rows = []
+    if st == "MN":
+        for line in open(folder / "allracesbyprecinct.txt", encoding="latin-1"):
+            f = line.rstrip("\r\n").split(";")
+            title = f[4]
+            m = re.match(r"State (Senator|Representative) District (\w+)", title)
+            office = ("SLDU" if m.group(1) == "Senator" else "SLDL", m.group(2).lstrip("0")) if m else ("PRES", "") if title.startswith("U.S. President") else None
+            if not office:
+                continue
+            wi = f[10] == "WI"
+            rows.append((f"27{2 * int(f[1]) - 1:03d}", f[1], f[2], *office, "WRITE-IN" if wi else f[7].upper(), "" if wi else {"DFL": "DEMOCRAT", "R": "REPUBLICAN"}.get(f[10], f[10]), wi, "TOTAL", int(f[13] or 0)))
+    elif st == "WA":
+        d = pd.read_csv(folder / "20201103_allstateprecincts.csv", dtype=str, na_filter=False)
+        d = d[d["PrecinctCode"] != "-1"]
+        for race, c, cand, code, v in zip(d["Race"], d["CountyCode"], d["Candidate"], d["PrecinctCode"], d["Votes"]):
+            m = re.match(r"LEGISLATIVE DISTRICT (\d+) - (State Senator|State Representative|Representative)", race)
+            office = ("SLDU" if m.group(2) == "State Senator" else "SLDL", m.group(1)) if m else ("PRES", "") if race.startswith("President") else None
+            if not office:
+                continue
+            wi = "WRITE-IN" in cand.upper()
+            party = "DEMOCRAT" if cand.startswith("Joseph R. Biden") else "REPUBLICAN" if cand.startswith("Donald J. Trump") else "OTHER" if office[0] == "PRES" else ""
+            rows.append((c, c, code, *office, "WRITE-IN" if wi else cand.upper(), "" if wi else party, wi, "TOTAL", int(float(v or 0))))
+    elif st == "CA":
+        z = zipfile.ZipFile(folder / "state_g20_sov_data_by_g20_srprec.zip")
+        d = pd.read_csv(io.BytesIO(z.read(z.namelist()[0])), dtype=str, na_filter=False)
+        cols = [(c, {"PRS": "PRES", "ASS": "SLDL", "SEN": "SLDU"}[c[:3]], c[3:6]) for c in d.columns if re.match(r"(PRS|ASS|SEN)[A-Z]{3}\d\d$", c)]
+        for r in d.to_dict("records"):
+            for c, office, party in cols:
+                v = int(float(r[c] or 0))
+                if v:
+                    dist = "" if office == "PRES" else str(int(float(r["ADDIST" if office == "SLDL" else "SDDIST"])))
+                    rows.append((f"06{int(r['FIPS']) % 1000:03d}", r["COUNTY"], r["SRPREC_KEY"], office, dist, c, {"DEM": "DEMOCRAT", "REP": "REPUBLICAN"}.get(party, party), False, "TOTAL", v))
+    elif st == "AK":
+        for line in open(folder / "resultsbyprecinct.txt", encoding="latin-1"):
+            f = [x.strip().strip('"').strip() for x in re.split(r'"?"?,"?"?(?=[^ ])', line.strip().rstrip(","))]
+            if len(f) < 8:
+                continue
+            prec, contest, cand, party, v = f[0], f[1].upper(), f[4], f[5], f[-1]
+            m = re.match(r"(SENATE|HOUSE) DISTRICT (\w+)", contest)
+            office = ("SLDU" if m.group(1) == "SENATE" else "SLDL", m.group(2)) if m else ("PRES", "") if contest.startswith("U.S. PRESIDENT") else None
+            if not office or party == "NP" or cand in ("Registered Voters", "Times Counted", "Number of Precincts", "Number of Precincts Reporting"):
+                continue
+            wi = "WRITE-IN" in cand.upper()
+            rows.append(("02000", "ALASKA", prec, *office, "WRITE-IN" if wi else re.sub(r"\s+", " ", cand).upper(), "" if wi else {"DEM": "DEMOCRAT", "REP": "REPUBLICAN"}.get(party, party), wi, "TOTAL", int(float(v or 0))))
+    df = pd.DataFrame(rows, columns=COLS).groupby(COLS[:-1], as_index=False)["votes"].sum()
+    print(st, 2020, len(df), df.groupby("office")["votes"].sum().to_dict(), "districts", df.groupby("office")["district"].nunique().to_dict())
+    write(st, 2020, df, variant="official")
 
 
 def minnesota_official(year: int) -> None:
@@ -4702,7 +4798,7 @@ def main() -> None:
         virginia(year)
     elif (st, year) == ("KS", 2022):
         kansas_house_2022()
-    elif st == "OK" and year in (2012, 2014):
+    elif st == "OK" and year in (2012, 2014, 2020):
         oklahoma_2014(year)
     elif st == "GA" and year in (2012, 2014):
         georgia_clarity(year)
@@ -4726,7 +4822,9 @@ def main() -> None:
         district_of_columbia(year)
     elif st == "RI" and year in (2012, 2014):
         rhode_island(year)
-    elif st == "TN" and year in (2012, 2014):
+    elif st in ("MN", "WA", "CA", "AK") and year == 2020:
+        open_files_2020(st)
+    elif st == "TN" and year in (2012, 2014, 2020):
         tennessee(year)
     elif (st, year) == ("OH", 2014):
         ohio_2014()
@@ -4734,7 +4832,7 @@ def main() -> None:
         michigan(year)
     elif st == "MN" and year in (2012, 2014):
         minnesota_official(year)
-    elif st == "NC" and year in (2012, 2014):
+    elif st == "NC" and year in (2012, 2014, 2020):
         north_carolina(year)
     elif (st, year) == ("AK", 2012):
         alaska_2012()

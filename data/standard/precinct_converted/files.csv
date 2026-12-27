@@ -254,7 +254,7 @@ year,state,position,office,basis,precincts,has_districts,has_estimates,has_split
 2012,VT,2,GOV,slot,283,0,1,0,0,,
 2012,VT,3,USH,slot,283,1,1,0,0,,
 2012,VT,4,SLDU,party,283,1,1,1,54,,
-2012,VT,5,SLDL,party,283,1,1,1,295,,
+2012,VT,5,SLDL,party,283,1,1,1,701,,
 2012,WA,-1,,,8134,1,1,1,0,"[""dra-2012"", ""heda-2012"", ""openelections-2012"", ""vest-2012"", ""wa-official-2012""]",{}
 2012,WA,0,PRES,slot,8134,1,1,0,0,,"{""scaled"": 4}"
 2012,WA,1,USS,slot,8134,1,1,0,0,,
@@ -526,7 +526,7 @@ year,state,position,office,basis,precincts,has_districts,has_estimates,has_split
 2014,VT,0,GOV,slot,283,0,1,0,0,,
 2014,VT,1,USH,slot,283,1,1,0,0,,
 2014,VT,2,SLDU,party,283,1,1,1,54,,
-2014,VT,3,SLDL,party,283,1,1,1,294,,
+2014,VT,3,SLDL,party,283,1,1,1,692,,
 2014,WA,-1,,,8134,1,1,1,0,"[""openelections-2014"", ""vest-2014"", ""wa-official-2014""]",
 2014,WA,0,USH,slot,8134,1,1,1,64,,
 2014,WA,1,SLDU,party,8134,1,1,1,42,,
@@ -748,7 +748,7 @@ year,state,position,office,basis,precincts,has_districts,has_estimates,has_split
 2016,NV,3,SLDU,party,1731,1,1,1,48,,
 2016,NV,4,SLDL,party,1731,1,1,1,218,,
 2016,NY,-1,,,13402,1,1,1,0,"[""medsl-2016"", ""medsl-2016+openelections-2016"", ""medsl-2016+openelections-2016+ny-boe-county-2016"", ""vest-2016""]",{}
-2016,NY,0,PRES,slot,13402,0,1,0,0,,
+2016,NY,0,PRES,slot,13402,0,1,0,0,,"{""scaled"": 9}"
 2016,NY,1,USS,slot,13402,0,1,0,0,,"{""scaled"": 9}"
 2016,NY,2,USH,slot,13402,1,1,1,470,,
 2016,NY,3,SLDU,party,13402,1,1,1,1352,,
@@ -1283,7 +1283,7 @@ year,state,position,office,basis,precincts,has_districts,has_estimates,has_split
 2020,NC,4,SLDU,party,2658,1,1,1,28,,
 2020,NC,5,SLDL,party,2658,1,1,1,124,,
 2020,ND,-1,,,385,1,1,1,0,"[""medsl-2020"", ""vest-2020""]",{}
-2020,ND,0,PRES,slot,385,0,1,0,0,,
+2020,ND,0,PRES,slot,385,0,1,0,0,,"{""scaled"": 2}"
 2020,ND,1,GOV,slot,385,0,1,0,0,,"{""scaled"": 1, ""spread (GOV 2016)"": 1}"
 2020,ND,2,USH,slot,385,1,1,0,0,,
 2020,ND,3,SLDU,party,385,1,1,1,32,,
@@ -1877,12 +1877,12 @@ year,state,position,office,basis,precincts,has_districts,has_estimates,has_split
 2024,NV,2,USH,slot,1731,1,0,0,0,,
 2024,NV,3,SLDU,party,1731,1,0,0,0,,
 2024,NV,4,SLDL,party,1731,1,0,1,4,,
-2024,NY,-1,,,13402,1,1,0,0,"[""rdh-2024""]",{}
+2024,NY,-1,,,13402,1,1,0,0,"[""rdh-2024"", ""nyc-boe-2024""]",{}
 2024,NY,0,PRES,slot,13402,0,1,0,0,,"{""scaled"": 4}"
-2024,NY,1,USS,party,13402,0,1,0,0,,
-2024,NY,2,USH,party,13402,0,0,0,0,,
-2024,NY,3,SLDU,party,13402,0,0,0,0,,
-2024,NY,4,SLDL,party,13402,0,0,0,0,,
+2024,NY,1,USS,party,13402,0,0,0,0,,
+2024,NY,2,USH,party,13402,1,0,0,0,,
+2024,NY,3,SLDU,party,13402,1,0,0,0,,
+2024,NY,4,SLDL,party,13402,1,0,0,0,,
 2024,OH,-1,,,8879,1,0,1,0,"[""rdh-2024""]",
 2024,OH,0,PRES,slot,8879,0,0,0,0,,
 2024,OH,1,USS,slot,8879,0,0,0,0,,

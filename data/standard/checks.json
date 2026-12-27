@@ -1,5 +1,5 @@
 {
- "built": "2026-12-26T01:49:27",
+ "built": "2026-12-26T21:17:14",
  "checks": [
   {
    "check": "the hand-edited files have their columns",
@@ -345,7 +345,7 @@
    "examples": []
   },
   {
-   "check": "today's legislative district figures and candidate rows are reproduced (40,575 districts compared)",
+   "check": "today's legislative district figures and candidate rows are reproduced (40,690 districts compared)",
    "level": "stop",
    "ok": true,
    "count": 0,
@@ -506,7 +506,7 @@
    "examples": []
   },
   {
-   "check": "every by-district file is rebuilt from the rows, value for value (87,380 file rows)",
+   "check": "every by-district file is rebuilt from the rows, value for value (102,607 file rows)",
    "level": "stop",
    "ok": true,
    "count": 0,
@@ -558,7 +558,7 @@
    "check": "legislative districts where the overlay is half a point or more from the precinct join (the overlay's error, measured)",
    "level": "list",
    "ok": false,
-   "count": 779,
+   "count": 752,
    "examples": [
     "2012-AZ-president AZ-state_house-10 map 2012: leg_pres_own_2020 against leg_pres2012_era_2020, 0.7 points",
     "2012-AZ-president AZ-state_house-11 map 2012: leg_pres_own_2020 against leg_pres2012_era_2020, 1.8 points",
@@ -589,11 +589,147 @@
   {
    "check": "two files of one store give a district different votes",
    "level": "list",
+   "ok": true,
+   "count": 0,
+   "examples": []
+  },
+  {
+   "check": "every precinct result file sits on its state's precinct list",
+   "level": "stop",
+   "ok": true,
+   "count": 0,
+   "examples": []
+  },
+  {
+   "check": "every precinct result file is rebuilt from the tables, whole (414 files, 6,162,277 precinct figures, estimate marks, district lists, split pieces, sources and notes)",
+   "level": "stop",
+   "ok": true,
+   "count": 0,
+   "examples": []
+  },
+  {
+   "check": "statewide offices matched to the certified county figures in this build",
+   "level": "list",
+   "ok": true,
+   "count": 0,
+   "examples": []
+  },
+  {
+   "check": "precinct votes are filed under a district the file names",
+   "level": "list",
+   "ok": true,
+   "count": 0,
+   "examples": []
+  },
+  {
+   "check": "precinct votes are filed under a race on the list",
+   "level": "list",
+   "ok": false,
+   "count": 22,
+   "examples": [
+    "2020-DC-senate: 310,464 votes",
+    "2020-NH-state_house-16F: 59,952 votes",
+    "2018-MA-state_senate-3RD ESSEX: 50,688 votes",
+    "2024-NH-state_house-H15: 28,119 votes",
+    "2020-NH-state_house-09F: 25,646 votes",
+    "2020-NH-state_house-07F: 22,857 votes",
+    "2020-NH-state_house-08F: 21,944 votes",
+    "2020-HI-state_senate-16 VACANCY: 21,844 votes",
+    "2020-NH-state_house-25F: 19,827 votes",
+    "2012-NE-state_senate-02: 19,042 votes",
+    "2020-NH-state_house-14F: 16,974 votes",
+    "2024-MN-state_house-14: 16,541 votes"
+   ]
+  },
+  {
+   "check": "a split precinct's pieces add up to the precinct",
+   "level": "list",
+   "ok": false,
+   "count": 660,
+   "examples": [
+    "WA 2020 SLDL: 3,813 precincts",
+    "WA 2018 SLDL: 1,325 precincts",
+    "UT 2026 SLDL: 513 precincts",
+    "IL 2014 SLDL: 322 precincts",
+    "IL 2020 SLDL: 299 precincts",
+    "IL 2016 SLDL: 278 precincts",
+    "IL 2018 SLDL: 276 precincts",
+    "IL 2012 SLDL: 249 precincts",
+    "AK 2012 SLDU: 247 precincts",
+    "NY 2020 SLDL: 230 precincts",
+    "IL 2012 USH: 223 precincts",
+    "NY 2012 SLDL: 219 precincts"
+   ]
+  },
+  {
+   "check": "a statewide office's district column holds only placeholders",
+   "level": "list",
    "ok": false,
    "count": 1,
    "examples": [
-    "2020-ND-president ND-house-1 map 2012: pres_by_vintage_2018 115,042 / 235,751, pres_by_vintage_2022 114,902 / 235,595"
+    "WA 2012 PRES: [('', 4557), ('036', 200)]"
    ]
+  },
+  {
+   "check": "estimate marks are between 0 and 100",
+   "level": "list",
+   "ok": false,
+   "count": 5,
+   "examples": [
+    "MI 2020 USH: estimate marks run from -46 to 100",
+    "MI 2020 SLDL: estimate marks run from -46 to 100",
+    "NV 2020 USH: estimate marks run from -1 to 488",
+    "NV 2020 SLDU: estimate marks run from 0 to 532",
+    "NV 2020 SLDL: estimate marks run from -1 to 181"
+   ]
+  },
+  {
+   "check": "precincts add up to no more than the race total",
+   "level": "stop",
+   "ok": true,
+   "count": 0,
+   "examples": []
+  },
+  {
+   "check": "precincts add up to the race total",
+   "level": "stop",
+   "ok": true,
+   "count": 0,
+   "examples": []
+  },
+  {
+   "check": "every office in an as-reported table is a known office",
+   "level": "stop",
+   "ok": true,
+   "count": 0,
+   "examples": []
+  },
+  {
+   "check": "candidates whose as-reported precinct lines add up to over 105% of their race total",
+   "level": "list",
+   "ok": false,
+   "count": 2147,
+   "examples": [
+    "2012-AZ-house-1 ann-kirkpatrick (heda): 141,553 in precinct lines, 122,774 in the race",
+    "2012-AZ-house-1 jonathan-paton (heda): 121,455 in precinct lines, 113,594 in the race",
+    "2012-AZ-state_senate-5 beth-weisser (heda): 21,801 in precinct lines, 20,040 in the race",
+    "2012-AZ-state_senate-5 kelli-ward (heda): 53,106 in precinct lines, 49,613 in the race",
+    "2012-AZ-state_senate-7 jack-jackson (heda): 69,348 in precinct lines, 49,639 in the race",
+    "2012-CT-state_house-24 peter-steele (official): 3,114 in precinct lines, 2,531 in the race",
+    "2012-CT-state_house-24 rick-lopes (official): 5,749 in precinct lines, 4,962 in the race",
+    "2012-IL-house-12 william-enyart (heda): 167,782 in precinct lines, 157,000 in the race",
+    "2012-IL-house-13 rodney-davis (official): 144,227 in precinct lines, 137,034 in the race",
+    "2012-IL-house-17 bobby-schilling (heda): 142,052 in precinct lines, 134,623 in the race",
+    "2012-IL-house-2 brian-woodworth (heda): 74,154 in precinct lines, 69,115 in the race",
+    "2012-IN-house-8 dave-crooks (table): 130,266 in precinct lines, 122,325 in the race"
+   ]
+  },
+  {
+   "check": "every as-reported table is rebuilt from the rows, line for line (514 tables, 30,453,489 lines)",
+   "level": "stop",
+   "ok": true,
+   "count": 0,
+   "examples": []
   },
   {
    "check": "the recorded conversion steps give back what the builder wrote",
@@ -613,8 +749,9 @@
    "check": "offices whose site file differs from what the builder wrote (changed by a later script)",
    "level": "list",
    "ok": false,
-   "count": 2,
+   "count": 3,
    "examples": [
+    "NY 2024 PRES: 124 precincts, 1,012 votes",
     "TX 2024 PRES: 383 precincts, 698 votes",
     "TX 2024 USS: 289 precincts, 540 votes"
    ]
@@ -646,12 +783,10 @@
    "check": "2024 by-district figures with no precinct sum to compare",
    "level": "list",
    "ok": false,
-   "count": 5,
+   "count": 3,
    "examples": [
     "2024-FL-president: 1 districts",
     "2024-FL-senate: 1 districts",
-    "2024-NY-president: 26 districts",
-    "2024-NY-senate: 26 districts",
     "2024-OK-president: 1 districts"
    ]
   },

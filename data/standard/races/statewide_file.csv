@@ -2,27 +2,27 @@ standard_race_id,race_id,seat_id,office,office_slug,seat,dem_party,dem_party_lab
 2014-AL-attorney_general,al-attorney-general-2014,al-attorney-general,Attorney General,attorney-general,,D,D,R,R,67,state
 2018-AL-attorney_general,al-attorney-general-2018,al-attorney-general,Attorney General,attorney-general,,D,D,R,R,67,medsl
 2022-AL-attorney_general,al-attorney-general-2022,al-attorney-general,Attorney General,attorney-general,,D,D,R,R,67,state
-2026-AL-attorney_general,al-attorney-general-2026,al-attorney-general,Attorney General,attorney-general,,D,D,R,R,67,ap
+2026-AL-attorney_general,al-attorney-general-2026,al-attorney-general,Attorney General,attorney-general,,D,D,R,R,67,state
 2014-AL-auditor,al-auditor-2014,al-auditor,State Auditor,auditor,,D,D,R,R,67,state
 2018-AL-auditor,al-auditor-2018,al-auditor,State Auditor,auditor,,D,D,R,R,67,medsl
 2022-AL-auditor,al-auditor-2022,al-auditor,State Auditor,auditor,,I,L,R,R,67,state
-2026-AL-auditor,al-auditor-2026,al-auditor,State Auditor,auditor,,D,D,R,R,67,openelections
+2026-AL-auditor,al-auditor-2026,al-auditor,State Auditor,auditor,,D,D,R,R,67,state
 2014-AL-agriculture_commissioner,al-commissioner-of-agriculture-and-industries-2014,al-commissioner-of-agriculture-and-industries,Commissioner of Agriculture and Industries,commissioner-of-agriculture-and-industries,,D,D,R,R,67,state
 2018-AL-agriculture_commissioner,al-commissioner-of-agriculture-and-industries-2018,al-commissioner-of-agriculture-and-industries,Commissioner of Agriculture and Industries,commissioner-of-agriculture-and-industries,,,,R,R,67,medsl
 2022-AL-agriculture_commissioner,al-commissioner-of-agriculture-and-industries-2022,al-commissioner-of-agriculture-and-industries,Commissioner of Agriculture and Industries,commissioner-of-agriculture-and-industries,,I,L,R,R,67,state
-2026-AL-agriculture_commissioner,al-commissioner-of-agriculture-and-industries-2026,al-commissioner-of-agriculture-and-industries,Commissioner of Agriculture and Industries,commissioner-of-agriculture-and-industries,,D,D,R,R,67,openelections
+2026-AL-agriculture_commissioner,al-commissioner-of-agriculture-and-industries-2026,al-commissioner-of-agriculture-and-industries,Commissioner of Agriculture and Industries,commissioner-of-agriculture-and-industries,,D,D,R,R,67,state
 2014-AL-lieutenant_governor,al-lieutenant-governor-2014,al-lieutenant-governor,Lieutenant Governor,lieutenant-governor,,D,D,R,R,67,state
 2018-AL-lieutenant_governor,al-lieutenant-governor-2018,al-lieutenant-governor,Lieutenant Governor,lieutenant-governor,,D,D,R,R,67,medsl
 2022-AL-lieutenant_governor,al-lieutenant-governor-2022,al-lieutenant-governor,Lieutenant Governor,lieutenant-governor,,I,L,R,R,67,state
-2026-AL-lieutenant_governor,al-lieutenant-governor-2026,al-lieutenant-governor,Lieutenant Governor,lieutenant-governor,,D,D,R,R,67,ap
+2026-AL-lieutenant_governor,al-lieutenant-governor-2026,al-lieutenant-governor,Lieutenant Governor,lieutenant-governor,,D,D,R,R,67,state
 2014-AL-public_service_commission-Place_1,al-public-service-commission-place-1-2014,al-public-service-commission-place-1,Public Service Commission,public-service-commission,Place 1,,,R,R,67,state
 2018-AL-public_service_commission-Place_1,al-public-service-commission-place-1-2018,al-public-service-commission-place-1,Public Service Commission,public-service-commission,Place 1,D,D,R,R,67,medsl
 2022-AL-public_service_commission-Place_1,al-public-service-commission-place-1-2022,al-public-service-commission-place-1,Public Service Commission,public-service-commission,Place 1,I,L,R,R,67,state
-2026-AL-public_service_commission-Place_1,al-public-service-commission-place-1-2026,al-public-service-commission-place-1,Public Service Commission,public-service-commission,Place 1,D,D,R,R,67,openelections
+2026-AL-public_service_commission-Place_1,al-public-service-commission-place-1-2026,al-public-service-commission-place-1,Public Service Commission,public-service-commission,Place 1,D,D,R,R,67,state
 2014-AL-public_service_commission-Place_2,al-public-service-commission-place-2-2014,al-public-service-commission-place-2,Public Service Commission,public-service-commission,Place 2,,,R,R,67,state
 2018-AL-public_service_commission-Place_2,al-public-service-commission-place-2-2018,al-public-service-commission-place-2,Public Service Commission,public-service-commission,Place 2,D,D,R,R,67,medsl
 2022-AL-public_service_commission-Place_2,al-public-service-commission-place-2-2022,al-public-service-commission-place-2,Public Service Commission,public-service-commission,Place 2,I,L,R,R,67,state
-2026-AL-public_service_commission-Place_2,al-public-service-commission-place-2-2026,al-public-service-commission-place-2,Public Service Commission,public-service-commission,Place 2,D,D,R,R,67,openelections
+2026-AL-public_service_commission-Place_2,al-public-service-commission-place-2-2026,al-public-service-commission-place-2,Public Service Commission,public-service-commission,Place 2,D,D,R,R,67,state
 2012-AL-public_service_commission-President,al-public-service-commission-president-2012,al-public-service-commission-president,Public Service Commission,public-service-commission,President,D,D,R,R,67,state
 2016-AL-public_service_commission-President,al-public-service-commission-president-2016,al-public-service-commission-president,Public Service Commission,public-service-commission,President,,,R,R,67,vest
 2020-AL-public_service_commission-President,al-public-service-commission-president-2020,al-public-service-commission-president,Public Service Commission,public-service-commission,President,D,D,R,R,67,vest
@@ -30,84 +30,84 @@ standard_race_id,race_id,seat_id,office,office_slug,seat,dem_party,dem_party_lab
 2014-AL-secretary_of_state,al-secretary-of-state-2014,al-secretary-of-state,Secretary of State,secretary-of-state,,D,D,R,R,67,state
 2018-AL-secretary_of_state,al-secretary-of-state-2018,al-secretary-of-state,Secretary of State,secretary-of-state,,D,D,R,R,67,medsl
 2022-AL-secretary_of_state,al-secretary-of-state-2022,al-secretary-of-state,Secretary of State,secretary-of-state,,D,D,R,R,67,state
-2026-AL-secretary_of_state,al-secretary-of-state-2026,al-secretary-of-state,Secretary of State,secretary-of-state,,D,D,R,R,67,ap
+2026-AL-secretary_of_state,al-secretary-of-state-2026,al-secretary-of-state,Secretary of State,secretary-of-state,,D,D,R,R,67,state
 2014-AL-treasurer,al-treasurer-2014,al-treasurer,State Treasurer,treasurer,,,,R,R,67,state
 2018-AL-treasurer,al-treasurer-2018,al-treasurer,State Treasurer,treasurer,,,,R,R,67,medsl
 2022-AL-treasurer,al-treasurer-2022,al-treasurer,State Treasurer,treasurer,,I,L,R,R,67,state
-2026-AL-treasurer,al-treasurer-2026,al-treasurer,State Treasurer,treasurer,,D,D,R,R,67,ap
+2026-AL-treasurer,al-treasurer-2026,al-treasurer,State Treasurer,treasurer,,D,D,R,R,67,state
 2014-AR-attorney_general,ar-attorney-general-2014,ar-attorney-general,Attorney General,attorney-general,,D,D,R,R,75,heda
 2018-AR-attorney_general,ar-attorney-general-2018,ar-attorney-general,Attorney General,attorney-general,,D,D,R,R,75,medsl
 2022-AR-attorney_general,ar-attorney-general-2022,ar-attorney-general,Attorney General,attorney-general,,D,D,R,R,75,wikipedia
-2026-AR-attorney_general,ar-attorney-general-2026,ar-attorney-general,Attorney General,attorney-general,,,,R,R,75,ap
+2026-AR-attorney_general,ar-attorney-general-2026,ar-attorney-general,Attorney General,attorney-general,,,,R,R,75,state
 2014-AR-auditor,ar-auditor-of-state-2014,ar-auditor-of-state,Auditor of State,auditor-of-state,,D,D,R,R,75,heda
 2018-AR-auditor,ar-auditor-of-state-2018,ar-auditor-of-state,Auditor of State,auditor-of-state,,I,L,R,R,75,medsl
 2022-AR-auditor,ar-auditor-of-state-2022,ar-auditor-of-state,Auditor of State,auditor-of-state,,D,D,R,R,75,state
-2026-AR-auditor,ar-auditor-of-state-2026,ar-auditor-of-state,Auditor of State,auditor-of-state,,,,R,R,75,civicapi
+2026-AR-auditor,ar-auditor-of-state-2026,ar-auditor-of-state,Auditor of State,auditor-of-state,,,,R,R,75,state
 2014-AR-land_commissioner,ar-commissioner-of-state-lands-2014,ar-commissioner-of-state-lands,Commissioner of State Lands,commissioner-of-state-lands,,D,D,R,R,75,wikipedia
 2018-AR-land_commissioner,ar-commissioner-of-state-lands-2018,ar-commissioner-of-state-lands,Commissioner of State Lands,commissioner-of-state-lands,,D,D,R,R,75,medsl
 2022-AR-land_commissioner,ar-commissioner-of-state-lands-2022,ar-commissioner-of-state-lands,Commissioner of State Lands,commissioner-of-state-lands,,D,D,R,R,75,wikipedia
-2026-AR-land_commissioner,ar-commissioner-of-state-lands-2026,ar-commissioner-of-state-lands,Commissioner of State Lands,commissioner-of-state-lands,,I,L,R,R,75,civicapi
+2026-AR-land_commissioner,ar-commissioner-of-state-lands-2026,ar-commissioner-of-state-lands,Commissioner of State Lands,commissioner-of-state-lands,,I,L,R,R,75,state
 2014-AR-lieutenant_governor,ar-lieutenant-governor-2014,ar-lieutenant-governor,Lieutenant Governor,lieutenant-governor,,D,D,R,R,75,heda
 2018-AR-lieutenant_governor,ar-lieutenant-governor-2018,ar-lieutenant-governor,Lieutenant Governor,lieutenant-governor,,D,D,R,R,75,medsl
 2022-AR-lieutenant_governor,ar-lieutenant-governor-2022,ar-lieutenant-governor,Lieutenant Governor,lieutenant-governor,,D,D,R,R,75,wikipedia
-2026-AR-lieutenant_governor,ar-lieutenant-governor-2026,ar-lieutenant-governor,Lieutenant Governor,lieutenant-governor,,I,L,R,R,75,ap
+2026-AR-lieutenant_governor,ar-lieutenant-governor-2026,ar-lieutenant-governor,Lieutenant Governor,lieutenant-governor,,I,L,R,R,75,state
 2014-AR-secretary_of_state,ar-secretary-of-state-2014,ar-secretary-of-state,Secretary of State,secretary-of-state,,D,D,R,R,75,heda
 2018-AR-secretary_of_state,ar-secretary-of-state-2018,ar-secretary-of-state,Secretary of State,secretary-of-state,,D,D,R,R,75,medsl
 2022-AR-secretary_of_state,ar-secretary-of-state-2022,ar-secretary-of-state,Secretary of State,secretary-of-state,,D,D,R,R,75,wikipedia
-2026-AR-secretary_of_state,ar-secretary-of-state-2026,ar-secretary-of-state,Secretary of State,secretary-of-state,,D,D,R,R,75,ap
+2026-AR-secretary_of_state,ar-secretary-of-state-2026,ar-secretary-of-state,Secretary of State,secretary-of-state,,D,D,R,R,75,state
 2014-AR-treasurer,ar-treasurer-2014,ar-treasurer,State Treasurer,treasurer,,D,D,R,R,75,heda
 2018-AR-treasurer,ar-treasurer-2018,ar-treasurer,State Treasurer,treasurer,,I,L,R,R,75,medsl
 2022-AR-treasurer,ar-treasurer-2022,ar-treasurer,State Treasurer,treasurer,,D,D,R,R,75,wikipedia
 2024-AR-treasurer-special,ar-treasurer-2024-special,ar-treasurer,State Treasurer,treasurer,,D,D,R,R,75,medsl
-2026-AR-treasurer,ar-treasurer-2026,ar-treasurer,State Treasurer,treasurer,,,,R,R,75,civicapi
+2026-AR-treasurer,ar-treasurer-2026,ar-treasurer,State Treasurer,treasurer,,,,R,R,75,state
 2014-AZ-attorney_general,az-attorney-general-2014,az-attorney-general,Attorney General,attorney-general,,D,D,R,R,15,openelections
 2018-AZ-attorney_general,az-attorney-general-2018,az-attorney-general,Attorney General,attorney-general,,D,D,R,R,15,medsl
 2022-AZ-attorney_general,az-attorney-general-2022,az-attorney-general,Attorney General,attorney-general,,D,D,R,R,15,openelections
-2026-AZ-attorney_general,az-attorney-general-2026,az-attorney-general,Attorney General,attorney-general,,D,D,R,R,15,ap
+2026-AZ-attorney_general,az-attorney-general-2026,az-attorney-general,Attorney General,attorney-general,,D,D,R,R,15,state
 2014-AZ-secretary_of_state,az-secretary-of-state-2014,az-secretary-of-state,Secretary of State,secretary-of-state,,D,D,R,R,15,openelections
 2018-AZ-secretary_of_state,az-secretary-of-state-2018,az-secretary-of-state,Secretary of State,secretary-of-state,,D,D,R,R,15,medsl
 2022-AZ-secretary_of_state,az-secretary-of-state-2022,az-secretary-of-state,Secretary of State,secretary-of-state,,D,D,R,R,15,openelections
-2026-AZ-secretary_of_state,az-secretary-of-state-2026,az-secretary-of-state,Secretary of State,secretary-of-state,,D,D,R,R,15,ap
+2026-AZ-secretary_of_state,az-secretary-of-state-2026,az-secretary-of-state,Secretary of State,secretary-of-state,,D,D,R,R,15,state
 2014-AZ-state_mine_inspector,az-state-mine-inspector-2014,az-state-mine-inspector,State Mine Inspector,state-mine-inspector,,,,R,R,15,openelections
 2018-AZ-state_mine_inspector,az-state-mine-inspector-2018,az-state-mine-inspector,State Mine Inspector,state-mine-inspector,,D,D,R,R,15,medsl
 2022-AZ-state_mine_inspector,az-state-mine-inspector-2022,az-state-mine-inspector,State Mine Inspector,state-mine-inspector,,,,R,R,15,openelections
-2026-AZ-state_mine_inspector,az-state-mine-inspector-2026,az-state-mine-inspector,State Mine Inspector,state-mine-inspector,,D,D,R,R,15,openelections
+2026-AZ-state_mine_inspector,az-state-mine-inspector-2026,az-state-mine-inspector,State Mine Inspector,state-mine-inspector,,D,D,R,R,15,state
 2014-AZ-superintendent,az-superintendent-of-public-instruction-2014,az-superintendent-of-public-instruction,Superintendent of Public Instruction,superintendent-of-public-instruction,,D,D,R,R,15,openelections
 2018-AZ-superintendent,az-superintendent-of-public-instruction-2018,az-superintendent-of-public-instruction,Superintendent of Public Instruction,superintendent-of-public-instruction,,D,D,R,R,15,medsl
 2022-AZ-superintendent,az-superintendent-of-public-instruction-2022,az-superintendent-of-public-instruction,Superintendent of Public Instruction,superintendent-of-public-instruction,,D,D,R,R,15,wikipedia
-2026-AZ-superintendent,az-superintendent-of-public-instruction-2026,az-superintendent-of-public-instruction,Superintendent of Public Instruction,superintendent-of-public-instruction,,D,D,R,R,15,openelections
+2026-AZ-superintendent,az-superintendent-of-public-instruction-2026,az-superintendent-of-public-instruction,Superintendent of Public Instruction,superintendent-of-public-instruction,,D,D,R,R,15,state
 2014-AZ-treasurer,az-treasurer-2014,az-treasurer,State Treasurer,treasurer,,,,R,R,15,openelections
 2018-AZ-treasurer,az-treasurer-2018,az-treasurer,State Treasurer,treasurer,,D,D,R,R,15,medsl
 2022-AZ-treasurer,az-treasurer-2022,az-treasurer,State Treasurer,treasurer,,D,D,R,R,15,openelections
-2026-AZ-treasurer,az-treasurer-2026,az-treasurer,State Treasurer,treasurer,,D,D,R,R,15,ap
+2026-AZ-treasurer,az-treasurer-2026,az-treasurer,State Treasurer,treasurer,,D,D,R,R,15,state
 2014-CA-attorney_general,ca-attorney-general-2014,ca-attorney-general,Attorney General,attorney-general,,D,D,R,R,58,openelections
 2018-CA-attorney_general,ca-attorney-general-2018,ca-attorney-general,Attorney General,attorney-general,,D,D,R,R,58,medsl
 2022-CA-attorney_general,ca-attorney-general-2022,ca-attorney-general,Attorney General,attorney-general,,D,D,R,R,58,medsl
-2026-CA-attorney_general,ca-attorney-general-2026,ca-attorney-general,Attorney General,attorney-general,,D,D,R,R,58,ap
+2026-CA-attorney_general,ca-attorney-general-2026,ca-attorney-general,Attorney General,attorney-general,,D,D,R,R,58,state
 2014-CA-comptroller,ca-controller-2014,ca-controller,State Controller,controller,,D,D,R,R,58,openelections
 2018-CA-comptroller,ca-controller-2018,ca-controller,State Controller,controller,,D,D,R,R,58,medsl
 2022-CA-comptroller,ca-controller-2022,ca-controller,State Controller,controller,,D,D,R,R,58,medsl
-2026-CA-comptroller,ca-controller-2026,ca-controller,State Controller,controller,,D,D,R,R,58,civicapi
+2026-CA-comptroller,ca-controller-2026,ca-controller,State Controller,controller,,D,D,R,R,58,state
 2014-CA-insurance_commissioner,ca-insurance-commissioner-2014,ca-insurance-commissioner,Insurance Commissioner,insurance-commissioner,,D,D,R,R,58,openelections
 2018-CA-insurance_commissioner,ca-insurance-commissioner-2018,ca-insurance-commissioner,Insurance Commissioner,insurance-commissioner,,D,D,I,I,58,medsl
 2022-CA-insurance_commissioner,ca-insurance-commissioner-2022,ca-insurance-commissioner,Insurance Commissioner,insurance-commissioner,,D,D,R,R,58,medsl
-2026-CA-insurance_commissioner,ca-insurance-commissioner-2026,ca-insurance-commissioner,Insurance Commissioner,insurance-commissioner,,D,D,D,D,58,civicapi
+2026-CA-insurance_commissioner,ca-insurance-commissioner-2026,ca-insurance-commissioner,Insurance Commissioner,insurance-commissioner,,D,D,D,D,58,state
 2014-CA-lieutenant_governor,ca-lieutenant-governor-2014,ca-lieutenant-governor,Lieutenant Governor,lieutenant-governor,,D,D,R,R,58,openelections
 2018-CA-lieutenant_governor,ca-lieutenant-governor-2018,ca-lieutenant-governor,Lieutenant Governor,lieutenant-governor,,D,D,D,D,58,medsl
 2022-CA-lieutenant_governor,ca-lieutenant-governor-2022,ca-lieutenant-governor,Lieutenant Governor,lieutenant-governor,,D,D,R,R,58,medsl
-2026-CA-lieutenant_governor,ca-lieutenant-governor-2026,ca-lieutenant-governor,Lieutenant Governor,lieutenant-governor,,D,D,R,R,58,ap
+2026-CA-lieutenant_governor,ca-lieutenant-governor-2026,ca-lieutenant-governor,Lieutenant Governor,lieutenant-governor,,D,D,R,R,58,state
 2014-CA-secretary_of_state,ca-secretary-of-state-2014,ca-secretary-of-state,Secretary of State,secretary-of-state,,D,D,R,R,58,openelections
 2018-CA-secretary_of_state,ca-secretary-of-state-2018,ca-secretary-of-state,Secretary of State,secretary-of-state,,D,D,R,R,58,medsl
 2022-CA-secretary_of_state,ca-secretary-of-state-2022,ca-secretary-of-state,Secretary of State,secretary-of-state,,D,D,R,R,58,wikipedia
-2026-CA-secretary_of_state,ca-secretary-of-state-2026,ca-secretary-of-state,Secretary of State,secretary-of-state,,D,D,R,R,58,ap
+2026-CA-secretary_of_state,ca-secretary-of-state-2026,ca-secretary-of-state,Secretary of State,secretary-of-state,,D,D,R,R,58,state
 2014-CA-treasurer,ca-treasurer-2014,ca-treasurer,State Treasurer,treasurer,,D,D,R,R,58,openelections
 2018-CA-treasurer,ca-treasurer-2018,ca-treasurer,State Treasurer,treasurer,,D,D,R,R,58,medsl
 2022-CA-treasurer,ca-treasurer-2022,ca-treasurer,State Treasurer,treasurer,,D,D,R,R,58,wikipedia
-2026-CA-treasurer,ca-treasurer-2026,ca-treasurer,State Treasurer,treasurer,,D,D,R,R,58,ap
+2026-CA-treasurer,ca-treasurer-2026,ca-treasurer,State Treasurer,treasurer,,D,D,R,R,58,state
 2014-CO-attorney_general,co-attorney-general-2014,co-attorney-general,Attorney General,attorney-general,,D,D,R,R,64,openelections
 2018-CO-attorney_general,co-attorney-general-2018,co-attorney-general,Attorney General,attorney-general,,D,D,R,R,64,medsl
 2022-CO-attorney_general,co-attorney-general-2022,co-attorney-general,Attorney General,attorney-general,,D,D,R,R,64,medsl
-2026-CO-attorney_general,co-attorney-general-2026,co-attorney-general,Attorney General,attorney-general,,D,D,R,R,64,ap
+2026-CO-attorney_general,co-attorney-general-2026,co-attorney-general,Attorney General,attorney-general,,D,D,R,R,64,state
 2012-CO-university_regent,co-regent-of-the-university-of-colorado-2012,co-regent-of-the-university-of-colorado,Regent of the University of Colorado (at-large seat),regent-of-the-university-of-colorado,,D,D,R,R,64,state
 2016-CO-university_regent,co-regent-of-the-university-of-colorado-2016,co-regent-of-the-university-of-colorado,Regent of the University of Colorado (at-large seat),regent-of-the-university-of-colorado,,D,D,R,R,64,medsl
 2018-CO-university_regent,co-regent-of-the-university-of-colorado-2018,co-regent-of-the-university-of-colorado,Regent of the University of Colorado (at-large seat),regent-of-the-university-of-colorado,,D,D,R,R,64,medsl
@@ -115,36 +115,36 @@ standard_race_id,race_id,seat_id,office,office_slug,seat,dem_party,dem_party_lab
 2014-CO-secretary_of_state,co-secretary-of-state-2014,co-secretary-of-state,Secretary of State,secretary-of-state,,D,D,R,R,64,openelections
 2018-CO-secretary_of_state,co-secretary-of-state-2018,co-secretary-of-state,Secretary of State,secretary-of-state,,D,D,R,R,64,medsl
 2022-CO-secretary_of_state,co-secretary-of-state-2022,co-secretary-of-state,Secretary of State,secretary-of-state,,D,D,R,R,64,medsl
-2026-CO-secretary_of_state,co-secretary-of-state-2026,co-secretary-of-state,Secretary of State,secretary-of-state,,D,D,R,R,64,ap
+2026-CO-secretary_of_state,co-secretary-of-state-2026,co-secretary-of-state,Secretary of State,secretary-of-state,,D,D,R,R,64,state
 2022-CO-board_of_education,co-state-board-of-education-2022,co-state-board-of-education,State Board of Education (at-large seat),state-board-of-education,,D,D,R,R,64,medsl
 2014-CO-treasurer,co-treasurer-2014,co-treasurer,State Treasurer,treasurer,,D,D,R,R,64,openelections
 2018-CO-treasurer,co-treasurer-2018,co-treasurer,State Treasurer,treasurer,,D,D,R,R,64,medsl
 2022-CO-treasurer,co-treasurer-2022,co-treasurer,State Treasurer,treasurer,,D,D,R,R,64,medsl
-2026-CO-treasurer,co-treasurer-2026,co-treasurer,State Treasurer,treasurer,,D,D,R,R,64,ap
+2026-CO-treasurer,co-treasurer-2026,co-treasurer,State Treasurer,treasurer,,D,D,R,R,64,state
 2014-CT-attorney_general,ct-attorney-general-2014,ct-attorney-general,Attorney General,attorney-general,,D,D,R,R,8,state
 2018-CT-attorney_general,ct-attorney-general-2018,ct-attorney-general,Attorney General,attorney-general,,D,D,R,R,8,medsl
 2022-CT-attorney_general,ct-attorney-general-2022,ct-attorney-general,Attorney General,attorney-general,,D,D,R,R,8,medsl
-2026-CT-attorney_general,ct-attorney-general-2026,ct-attorney-general,Attorney General,attorney-general,,D,D,R,R,8,ap
+2026-CT-attorney_general,ct-attorney-general-2026,ct-attorney-general,Attorney General,attorney-general,,D,D,R,R,8,state
 2014-CT-comptroller,ct-comptroller-2014,ct-comptroller,State Comptroller,comptroller,,D,D,R,R,8,state
 2018-CT-comptroller,ct-comptroller-2018,ct-comptroller,State Comptroller,comptroller,,D,D,R,R,8,medsl
 2022-CT-comptroller,ct-comptroller-2022,ct-comptroller,State Comptroller,comptroller,,D,D,R,R,8,medsl
-2026-CT-comptroller,ct-comptroller-2026,ct-comptroller,State Comptroller,comptroller,,D,D,R,R,8,ap
+2026-CT-comptroller,ct-comptroller-2026,ct-comptroller,State Comptroller,comptroller,,D,D,R,R,8,state
 2014-CT-secretary_of_state,ct-secretary-of-the-state-2014,ct-secretary-of-the-state,Secretary of the State,secretary-of-the-state,,D,D,R,R,8,state
 2018-CT-secretary_of_state,ct-secretary-of-the-state-2018,ct-secretary-of-the-state,Secretary of the State,secretary-of-the-state,,D,D,R,R,8,medsl
 2022-CT-secretary_of_state,ct-secretary-of-the-state-2022,ct-secretary-of-the-state,Secretary of the State,secretary-of-the-state,,D,D,R,R,8,medsl
-2026-CT-secretary_of_state,ct-secretary-of-the-state-2026,ct-secretary-of-the-state,Secretary of the State,secretary-of-the-state,,D,D,R,R,8,ap
+2026-CT-secretary_of_state,ct-secretary-of-the-state-2026,ct-secretary-of-the-state,Secretary of the State,secretary-of-the-state,,D,D,R,R,8,state
 2014-CT-treasurer,ct-treasurer-2014,ct-treasurer,State Treasurer,treasurer,,D,D,R,R,8,state
 2018-CT-treasurer,ct-treasurer-2018,ct-treasurer,State Treasurer,treasurer,,D,D,R,R,8,medsl
 2022-CT-treasurer,ct-treasurer-2022,ct-treasurer,State Treasurer,treasurer,,D,D,R,R,8,medsl
-2026-CT-treasurer,ct-treasurer-2026,ct-treasurer,State Treasurer,treasurer,,D,D,R,R,8,ap
+2026-CT-treasurer,ct-treasurer-2026,ct-treasurer,State Treasurer,treasurer,,D,D,R,R,8,state
 2014-DE-attorney_general,de-attorney-general-2014,de-attorney-general,Attorney General,attorney-general,,D,D,R,R,3,heda
 2018-DE-attorney_general,de-attorney-general-2018,de-attorney-general,Attorney General,attorney-general,,D,D,R,R,3,medsl
 2022-DE-attorney_general,de-attorney-general-2022,de-attorney-general,Attorney General,attorney-general,,D,D,R,R,3,medsl
-2026-DE-attorney_general,de-attorney-general-2026,de-attorney-general,Attorney General,attorney-general,,D,D,R,R,3,ap
+2026-DE-attorney_general,de-attorney-general-2026,de-attorney-general,Attorney General,attorney-general,,D,D,R,R,3,state
 2014-DE-auditor,de-auditor-of-accounts-2014,de-auditor-of-accounts,Auditor of Accounts,auditor-of-accounts,,D,D,R,R,3,heda
 2018-DE-auditor,de-auditor-of-accounts-2018,de-auditor-of-accounts,Auditor of Accounts,auditor-of-accounts,,D,D,R,R,3,medsl
 2022-DE-auditor,de-auditor-of-accounts-2022,de-auditor-of-accounts,Auditor of Accounts,auditor-of-accounts,,D,D,R,R,3,medsl
-2026-DE-auditor,de-auditor-of-accounts-2026,de-auditor-of-accounts,Auditor of Accounts,auditor-of-accounts,,D,D,R,R,3,civicapi
+2026-DE-auditor,de-auditor-of-accounts-2026,de-auditor-of-accounts,Auditor of Accounts,auditor-of-accounts,,D,D,R,R,3,state
 2012-DE-insurance_commissioner,de-insurance-commissioner-2012,de-insurance-commissioner,Insurance Commissioner,insurance-commissioner,,D,D,R,R,3,heda
 2016-DE-insurance_commissioner,de-insurance-commissioner-2016,de-insurance-commissioner,Insurance Commissioner,insurance-commissioner,,D,D,R,R,3,medsl
 2020-DE-insurance_commissioner,de-insurance-commissioner-2020,de-insurance-commissioner,Insurance Commissioner,insurance-commissioner,,D,D,R,R,3,medsl
@@ -156,7 +156,7 @@ standard_race_id,race_id,seat_id,office,office_slug,seat,dem_party,dem_party_lab
 2014-DE-treasurer,de-treasurer-2014,de-treasurer,State Treasurer,treasurer,,D,D,R,R,3,heda
 2018-DE-treasurer,de-treasurer-2018,de-treasurer,State Treasurer,treasurer,,D,D,R,R,3,medsl
 2022-DE-treasurer,de-treasurer-2022,de-treasurer,State Treasurer,treasurer,,D,D,R,R,3,medsl
-2026-DE-treasurer,de-treasurer-2026,de-treasurer,State Treasurer,treasurer,,D,D,R,R,3,civicapi
+2026-DE-treasurer,de-treasurer-2026,de-treasurer,State Treasurer,treasurer,,D,D,R,R,3,state
 2014-FL-attorney_general,fl-attorney-general-2014,fl-attorney-general,Attorney General,attorney-general,,D,D,R,R,67,openelections
 2018-FL-attorney_general,fl-attorney-general-2018,fl-attorney-general,Attorney General,attorney-general,,D,D,R,R,67,medsl
 2022-FL-attorney_general,fl-attorney-general-2022,fl-attorney-general,Attorney General,attorney-general,,D,D,R,R,67,medsl
@@ -172,23 +172,23 @@ standard_race_id,race_id,seat_id,office,office_slug,seat,dem_party,dem_party_lab
 2014-GA-attorney_general,ga-attorney-general-2014,ga-attorney-general,Attorney General,attorney-general,,D,D,R,R,159,openelections
 2018-GA-attorney_general,ga-attorney-general-2018,ga-attorney-general,Attorney General,attorney-general,,D,D,R,R,159,medsl
 2022-GA-attorney_general,ga-attorney-general-2022,ga-attorney-general,Attorney General,attorney-general,,D,D,R,R,159,medsl
-2026-GA-attorney_general,ga-attorney-general-2026,ga-attorney-general,Attorney General,attorney-general,,D,D,R,R,159,ap
+2026-GA-attorney_general,ga-attorney-general-2026,ga-attorney-general,Attorney General,attorney-general,,D,D,R,R,159,state
 2014-GA-agriculture_commissioner,ga-commissioner-of-agriculture-2014,ga-commissioner-of-agriculture,Commissioner of Agriculture,commissioner-of-agriculture,,D,D,R,R,159,openelections
 2018-GA-agriculture_commissioner,ga-commissioner-of-agriculture-2018,ga-commissioner-of-agriculture,Commissioner of Agriculture,commissioner-of-agriculture,,D,D,R,R,159,medsl
 2022-GA-agriculture_commissioner,ga-commissioner-of-agriculture-2022,ga-commissioner-of-agriculture,Commissioner of Agriculture,commissioner-of-agriculture,,D,D,R,R,159,medsl
-2026-GA-agriculture_commissioner,ga-commissioner-of-agriculture-2026,ga-commissioner-of-agriculture,Commissioner of Agriculture,commissioner-of-agriculture,,D,D,R,R,159,civicapi
+2026-GA-agriculture_commissioner,ga-commissioner-of-agriculture-2026,ga-commissioner-of-agriculture,Commissioner of Agriculture,commissioner-of-agriculture,,D,D,R,R,159,state
 2014-GA-insurance_commissioner,ga-commissioner-of-insurance-2014,ga-commissioner-of-insurance,Commissioner of Insurance,commissioner-of-insurance,,D,D,R,R,159,openelections
 2018-GA-insurance_commissioner,ga-commissioner-of-insurance-2018,ga-commissioner-of-insurance,Commissioner of Insurance,commissioner-of-insurance,,D,D,R,R,159,medsl
 2022-GA-insurance_commissioner,ga-commissioner-of-insurance-2022,ga-commissioner-of-insurance,Commissioner of Insurance,commissioner-of-insurance,,D,D,R,R,159,medsl
-2026-GA-insurance_commissioner,ga-commissioner-of-insurance-2026,ga-commissioner-of-insurance,Commissioner of Insurance,commissioner-of-insurance,,D,D,R,R,159,civicapi
+2026-GA-insurance_commissioner,ga-commissioner-of-insurance-2026,ga-commissioner-of-insurance,Commissioner of Insurance,commissioner-of-insurance,,D,D,R,R,159,state
 2014-GA-labor_commissioner,ga-commissioner-of-labor-2014,ga-commissioner-of-labor,Commissioner of Labor,commissioner-of-labor,,D,D,R,R,159,openelections
 2018-GA-labor_commissioner,ga-commissioner-of-labor-2018,ga-commissioner-of-labor,Commissioner of Labor,commissioner-of-labor,,D,D,R,R,159,medsl
 2022-GA-labor_commissioner,ga-commissioner-of-labor-2022,ga-commissioner-of-labor,Commissioner of Labor,commissioner-of-labor,,D,D,R,R,159,medsl
-2026-GA-labor_commissioner,ga-commissioner-of-labor-2026,ga-commissioner-of-labor,Commissioner of Labor,commissioner-of-labor,,D,D,R,R,159,civicapi
+2026-GA-labor_commissioner,ga-commissioner-of-labor-2026,ga-commissioner-of-labor,Commissioner of Labor,commissioner-of-labor,,D,D,R,R,159,state
 2014-GA-lieutenant_governor,ga-lieutenant-governor-2014,ga-lieutenant-governor,Lieutenant Governor,lieutenant-governor,,D,D,R,R,159,openelections
 2018-GA-lieutenant_governor,ga-lieutenant-governor-2018,ga-lieutenant-governor,Lieutenant Governor,lieutenant-governor,,D,D,R,R,159,medsl
 2022-GA-lieutenant_governor,ga-lieutenant-governor-2022,ga-lieutenant-governor,Lieutenant Governor,lieutenant-governor,,D,D,R,R,159,medsl
-2026-GA-lieutenant_governor,ga-lieutenant-governor-2026,ga-lieutenant-governor,Lieutenant Governor,lieutenant-governor,,D,D,R,R,159,ap
+2026-GA-lieutenant_governor,ga-lieutenant-governor-2026,ga-lieutenant-governor,Lieutenant Governor,lieutenant-governor,,D,D,R,R,159,state
 2014-GA-public_service_commission-District_1,ga-public-service-commission-district-1-2014,ga-public-service-commission-district-1,Public Service Commission,public-service-commission,District 1,I,L,R,R,159,openelections
 2020-GA-public_service_commission-District_1,ga-public-service-commission-district-1-2020,ga-public-service-commission-district-1,Public Service Commission,public-service-commission,District 1,D,D,R,R,159,medsl
 2016-GA-public_service_commission-District_2,ga-public-service-commission-district-2-2016,ga-public-service-commission-district-2,Public Service Commission,public-service-commission,District 2,I,L,R,R,159,medsl
@@ -196,81 +196,81 @@ standard_race_id,race_id,seat_id,office,office_slug,seat,dem_party,dem_party_lab
 2012-GA-public_service_commission-District_3,ga-public-service-commission-district-3-2012,ga-public-service-commission-district-3,Public Service Commission,public-service-commission,District 3,D,D,R,R,159,openelections
 2018-GA-public_service_commission-District_3,ga-public-service-commission-district-3-2018,ga-public-service-commission-district-3,Public Service Commission,public-service-commission,District 3,D,D,R,R,159,vest
 2025-GA-public_service_commission-District_3-special,ga-public-service-commission-district-3-2025-special,ga-public-service-commission-district-3,Public Service Commission,public-service-commission,District 3,D,D,R,R,159,state
-2026-GA-public_service_commission-District_3,ga-public-service-commission-district-3-2026,ga-public-service-commission-district-3,Public Service Commission,public-service-commission,District 3,D,D,R,R,159,civicapi
+2026-GA-public_service_commission-District_3,ga-public-service-commission-district-3-2026,ga-public-service-commission-district-3,Public Service Commission,public-service-commission,District 3,D,D,R,R,159,state
 2014-GA-public_service_commission-District_4,ga-public-service-commission-district-4-2014,ga-public-service-commission-district-4,Public Service Commission,public-service-commission,District 4,D,D,R,R,159,openelections
 2020-GA-public_service_commission-District_4,ga-public-service-commission-district-4-2020,ga-public-service-commission-district-4,Public Service Commission,public-service-commission,District 4,D,D,R,R,159,vest
 2012-GA-public_service_commission-District_5,ga-public-service-commission-district-5-2012,ga-public-service-commission-district-5,Public Service Commission,public-service-commission,District 5,I,L,R,R,159,openelections
 2018-GA-public_service_commission-District_5,ga-public-service-commission-district-5-2018,ga-public-service-commission-district-5,Public Service Commission,public-service-commission,District 5,D,D,R,R,159,medsl
-2026-GA-public_service_commission-District_5,ga-public-service-commission-district-5-2026,ga-public-service-commission-district-5,Public Service Commission,public-service-commission,District 5,D,D,R,R,159,civicapi
+2026-GA-public_service_commission-District_5,ga-public-service-commission-district-5-2026,ga-public-service-commission-district-5,Public Service Commission,public-service-commission,District 5,D,D,R,R,159,state
 2014-GA-secretary_of_state,ga-secretary-of-state-2014,ga-secretary-of-state,Secretary of State,secretary-of-state,,D,D,R,R,159,openelections
 2018-GA-secretary_of_state,ga-secretary-of-state-2018,ga-secretary-of-state,Secretary of State,secretary-of-state,,D,D,R,R,159,vest
 2022-GA-secretary_of_state,ga-secretary-of-state-2022,ga-secretary-of-state,Secretary of State,secretary-of-state,,D,D,R,R,160,medsl
-2026-GA-secretary_of_state,ga-secretary-of-state-2026,ga-secretary-of-state,Secretary of State,secretary-of-state,,D,D,R,R,159,ap
+2026-GA-secretary_of_state,ga-secretary-of-state-2026,ga-secretary-of-state,Secretary of State,secretary-of-state,,D,D,R,R,159,state
 2014-GA-superintendent,ga-state-school-superintendent-2014,ga-state-school-superintendent,State School Superintendent,state-school-superintendent,,D,D,R,R,159,openelections
 2018-GA-superintendent,ga-state-school-superintendent-2018,ga-state-school-superintendent,State School Superintendent,state-school-superintendent,,D,D,R,R,159,medsl
 2022-GA-superintendent,ga-state-school-superintendent-2022,ga-state-school-superintendent,State School Superintendent,state-school-superintendent,,D,D,R,R,159,medsl
-2026-GA-superintendent,ga-state-school-superintendent-2026,ga-state-school-superintendent,State School Superintendent,state-school-superintendent,,D,D,R,R,159,civicapi
+2026-GA-superintendent,ga-state-school-superintendent-2026,ga-state-school-superintendent,State School Superintendent,state-school-superintendent,,D,D,R,R,159,state
 2014-IA-attorney_general,ia-attorney-general-2014,ia-attorney-general,Attorney General,attorney-general,,D,D,R,R,99,openelections
 2018-IA-attorney_general,ia-attorney-general-2018,ia-attorney-general,Attorney General,attorney-general,,D,D,I,L,99,medsl
 2022-IA-attorney_general,ia-attorney-general-2022,ia-attorney-general,Attorney General,attorney-general,,D,D,R,R,99,medsl
-2026-IA-attorney_general,ia-attorney-general-2026,ia-attorney-general,Attorney General,attorney-general,,D,D,R,R,99,ap
+2026-IA-attorney_general,ia-attorney-general-2026,ia-attorney-general,Attorney General,attorney-general,,D,D,R,R,99,state
 2014-IA-auditor,ia-auditor-of-state-2014,ia-auditor-of-state,Auditor of State,auditor-of-state,,D,D,R,R,99,openelections
 2018-IA-auditor,ia-auditor-of-state-2018,ia-auditor-of-state,Auditor of State,auditor-of-state,,D,D,R,R,99,medsl
 2022-IA-auditor,ia-auditor-of-state-2022,ia-auditor-of-state,Auditor of State,auditor-of-state,,D,D,R,R,99,openelections
-2026-IA-auditor,ia-auditor-of-state-2026,ia-auditor-of-state,Auditor of State,auditor-of-state,,D,D,R,R,99,civicapi
+2026-IA-auditor,ia-auditor-of-state-2026,ia-auditor-of-state,Auditor of State,auditor-of-state,,D,D,R,R,99,state
 2014-IA-agriculture_commissioner,ia-secretary-of-agriculture-2014,ia-secretary-of-agriculture,Secretary of Agriculture,secretary-of-agriculture,,D,D,R,R,99,openelections
 2018-IA-agriculture_commissioner,ia-secretary-of-agriculture-2018,ia-secretary-of-agriculture,Secretary of Agriculture,secretary-of-agriculture,,D,D,R,R,99,medsl
 2022-IA-agriculture_commissioner,ia-secretary-of-agriculture-2022,ia-secretary-of-agriculture,Secretary of Agriculture,secretary-of-agriculture,,D,D,R,R,99,openelections
-2026-IA-agriculture_commissioner,ia-secretary-of-agriculture-2026,ia-secretary-of-agriculture,Secretary of Agriculture,secretary-of-agriculture,,D,D,R,R,99,civicapi
+2026-IA-agriculture_commissioner,ia-secretary-of-agriculture-2026,ia-secretary-of-agriculture,Secretary of Agriculture,secretary-of-agriculture,,D,D,R,R,99,state
 2014-IA-secretary_of_state,ia-secretary-of-state-2014,ia-secretary-of-state,Secretary of State,secretary-of-state,,D,D,R,R,99,openelections
 2018-IA-secretary_of_state,ia-secretary-of-state-2018,ia-secretary-of-state,Secretary of State,secretary-of-state,,D,D,R,R,99,medsl
 2022-IA-secretary_of_state,ia-secretary-of-state-2022,ia-secretary-of-state,Secretary of State,secretary-of-state,,D,D,R,R,99,medsl
-2026-IA-secretary_of_state,ia-secretary-of-state-2026,ia-secretary-of-state,Secretary of State,secretary-of-state,,D,D,R,R,99,ap
+2026-IA-secretary_of_state,ia-secretary-of-state-2026,ia-secretary-of-state,Secretary of State,secretary-of-state,,D,D,R,R,99,state
 2014-IA-treasurer,ia-treasurer-of-state-2014,ia-treasurer-of-state,Treasurer of State,treasurer-of-state,,D,D,R,R,99,openelections
 2018-IA-treasurer,ia-treasurer-of-state-2018,ia-treasurer-of-state,Treasurer of State,treasurer-of-state,,D,D,R,R,99,medsl
 2022-IA-treasurer,ia-treasurer-of-state-2022,ia-treasurer-of-state,Treasurer of State,treasurer-of-state,,D,D,R,R,99,openelections
-2026-IA-treasurer,ia-treasurer-of-state-2026,ia-treasurer-of-state,Treasurer of State,treasurer-of-state,,D,D,R,R,99,ap
+2026-IA-treasurer,ia-treasurer-of-state-2026,ia-treasurer-of-state,Treasurer of State,treasurer-of-state,,D,D,R,R,99,state
 2014-ID-attorney_general,id-attorney-general-2014,id-attorney-general,Attorney General,attorney-general,,D,D,R,R,44,heda
 2018-ID-attorney_general,id-attorney-general-2018,id-attorney-general,Attorney General,attorney-general,,D,D,R,R,44,medsl
 2022-ID-attorney_general,id-attorney-general-2022,id-attorney-general,Attorney General,attorney-general,,D,D,R,R,44,state
-2026-ID-attorney_general,id-attorney-general-2026,id-attorney-general,Attorney General,attorney-general,,D,D,R,R,44,ap
+2026-ID-attorney_general,id-attorney-general-2026,id-attorney-general,Attorney General,attorney-general,,D,D,R,R,44,state
 2014-ID-comptroller,id-controller-2014,id-controller,State Controller,controller,,,,R,R,44,state
 2018-ID-comptroller,id-controller-2018,id-controller,State Controller,controller,,,,R,R,44,medsl
 2022-ID-comptroller,id-controller-2022,id-controller,State Controller,controller,,D,D,R,R,44,state
-2026-ID-comptroller,id-controller-2026,id-controller,State Controller,controller,,D,D,R,R,44,civicapi
+2026-ID-comptroller,id-controller-2026,id-controller,State Controller,controller,,D,D,R,R,44,state
 2014-ID-lieutenant_governor,id-lieutenant-governor-2014,id-lieutenant-governor,Lieutenant Governor,lieutenant-governor,,D,D,R,R,44,heda
 2018-ID-lieutenant_governor,id-lieutenant-governor-2018,id-lieutenant-governor,Lieutenant Governor,lieutenant-governor,,D,D,R,R,44,medsl
 2022-ID-lieutenant_governor,id-lieutenant-governor-2022,id-lieutenant-governor,Lieutenant Governor,lieutenant-governor,,D,D,R,R,44,state
-2026-ID-lieutenant_governor,id-lieutenant-governor-2026,id-lieutenant-governor,Lieutenant Governor,lieutenant-governor,,D,D,R,R,44,ap
+2026-ID-lieutenant_governor,id-lieutenant-governor-2026,id-lieutenant-governor,Lieutenant Governor,lieutenant-governor,,D,D,R,R,44,state
 2014-ID-secretary_of_state,id-secretary-of-state-2014,id-secretary-of-state,Secretary of State,secretary-of-state,,D,D,R,R,44,heda
 2018-ID-secretary_of_state,id-secretary-of-state-2018,id-secretary-of-state,Secretary of State,secretary-of-state,,D,D,R,R,44,medsl
 2022-ID-secretary_of_state,id-secretary-of-state-2022,id-secretary-of-state,Secretary of State,secretary-of-state,,D,D,R,R,44,state
-2026-ID-secretary_of_state,id-secretary-of-state-2026,id-secretary-of-state,Secretary of State,secretary-of-state,,D,D,R,R,44,ap
+2026-ID-secretary_of_state,id-secretary-of-state-2026,id-secretary-of-state,Secretary of State,secretary-of-state,,D,D,R,R,44,state
 2014-ID-superintendent,id-superintendent-of-public-instruction-2014,id-superintendent-of-public-instruction,Superintendent of Public Instruction,superintendent-of-public-instruction,,D,D,R,R,44,heda
 2018-ID-superintendent,id-superintendent-of-public-instruction-2018,id-superintendent-of-public-instruction,Superintendent of Public Instruction,superintendent-of-public-instruction,,D,D,R,R,44,medsl
 2022-ID-superintendent,id-superintendent-of-public-instruction-2022,id-superintendent-of-public-instruction,Superintendent of Public Instruction,superintendent-of-public-instruction,,D,D,R,R,44,state
-2026-ID-superintendent,id-superintendent-of-public-instruction-2026,id-superintendent-of-public-instruction,Superintendent of Public Instruction,superintendent-of-public-instruction,,D,D,R,R,44,civicapi
+2026-ID-superintendent,id-superintendent-of-public-instruction-2026,id-superintendent-of-public-instruction,Superintendent of Public Instruction,superintendent-of-public-instruction,,D,D,R,R,44,state
 2014-ID-treasurer,id-treasurer-2014,id-treasurer,State Treasurer,treasurer,,D,D,R,R,44,heda
 2018-ID-treasurer,id-treasurer-2018,id-treasurer,State Treasurer,treasurer,,,,R,R,44,medsl
 2022-ID-treasurer,id-treasurer-2022,id-treasurer,State Treasurer,treasurer,,D,D,R,R,44,state
-2026-ID-treasurer,id-treasurer-2026,id-treasurer,State Treasurer,treasurer,,D,D,R,R,44,ap
+2026-ID-treasurer,id-treasurer-2026,id-treasurer,State Treasurer,treasurer,,D,D,R,R,44,state
 2014-IL-attorney_general,il-attorney-general-2014,il-attorney-general,Attorney General,attorney-general,,D,D,R,R,102,openelections
 2018-IL-attorney_general,il-attorney-general-2018,il-attorney-general,Attorney General,attorney-general,,D,D,R,R,102,medsl
 2022-IL-attorney_general,il-attorney-general-2022,il-attorney-general,Attorney General,attorney-general,,D,D,R,R,102,medsl
-2026-IL-attorney_general,il-attorney-general-2026,il-attorney-general,Attorney General,attorney-general,,D,D,R,R,102,ap
+2026-IL-attorney_general,il-attorney-general-2026,il-attorney-general,Attorney General,attorney-general,,D,D,R,R,102,state
 2014-IL-comptroller,il-comptroller-2014,il-comptroller,Comptroller,comptroller,,D,D,R,R,102,openelections
 2016-IL-comptroller-special,il-comptroller-2016-special,il-comptroller,Comptroller,comptroller,,D,D,R,R,102,medsl
 2018-IL-comptroller,il-comptroller-2018,il-comptroller,Comptroller,comptroller,,D,D,R,R,102,medsl
 2022-IL-comptroller,il-comptroller-2022,il-comptroller,Comptroller,comptroller,,D,D,R,R,102,medsl
-2026-IL-comptroller,il-comptroller-2026,il-comptroller,Comptroller,comptroller,,D,D,R,R,102,ap
+2026-IL-comptroller,il-comptroller-2026,il-comptroller,Comptroller,comptroller,,D,D,R,R,102,state
 2014-IL-secretary_of_state,il-secretary-of-state-2014,il-secretary-of-state,Secretary of State,secretary-of-state,,D,D,R,R,102,openelections
 2018-IL-secretary_of_state,il-secretary-of-state-2018,il-secretary-of-state,Secretary of State,secretary-of-state,,D,D,R,R,102,medsl
 2022-IL-secretary_of_state,il-secretary-of-state-2022,il-secretary-of-state,Secretary of State,secretary-of-state,,D,D,R,R,102,medsl
-2026-IL-secretary_of_state,il-secretary-of-state-2026,il-secretary-of-state,Secretary of State,secretary-of-state,,D,D,R,R,102,ap
+2026-IL-secretary_of_state,il-secretary-of-state-2026,il-secretary-of-state,Secretary of State,secretary-of-state,,D,D,R,R,102,state
 2014-IL-treasurer,il-treasurer-2014,il-treasurer,Treasurer,treasurer,,D,D,R,R,102,openelections
 2018-IL-treasurer,il-treasurer-2018,il-treasurer,Treasurer,treasurer,,D,D,R,R,102,medsl
 2022-IL-treasurer,il-treasurer-2022,il-treasurer,Treasurer,treasurer,,D,D,R,R,102,medsl
-2026-IL-treasurer,il-treasurer-2026,il-treasurer,Treasurer,treasurer,,D,D,R,R,102,ap
+2026-IL-treasurer,il-treasurer-2026,il-treasurer,Treasurer,treasurer,,D,D,R,R,102,state
 2012-IN-attorney_general,in-attorney-general-2012,in-attorney-general,Attorney General,attorney-general,,D,D,R,R,92,openelections
 2016-IN-attorney_general,in-attorney-general-2016,in-attorney-general,Attorney General,attorney-general,,D,D,R,R,92,in_sos
 2020-IN-attorney_general,in-attorney-general-2020,in-attorney-general,Attorney General,attorney-general,,D,D,R,R,92,vest
@@ -292,19 +292,19 @@ standard_race_id,race_id,seat_id,office,office_slug,seat,dem_party,dem_party_lab
 2014-KS-attorney_general,ks-attorney-general-2014,ks-attorney-general,Attorney General,attorney-general,,D,D,R,R,105,state
 2018-KS-attorney_general,ks-attorney-general-2018,ks-attorney-general,Attorney General,attorney-general,,D,D,R,R,105,medsl
 2022-KS-attorney_general,ks-attorney-general-2022,ks-attorney-general,Attorney General,attorney-general,,D,D,R,R,105,medsl
-2026-KS-attorney_general,ks-attorney-general-2026,ks-attorney-general,Attorney General,attorney-general,,D,D,R,R,105,ap
+2026-KS-attorney_general,ks-attorney-general-2026,ks-attorney-general,Attorney General,attorney-general,,D,D,R,R,105,state
 2014-KS-insurance_commissioner,ks-commissioner-of-insurance-2014,ks-commissioner-of-insurance,Commissioner of Insurance,commissioner-of-insurance,,D,D,R,R,105,state
 2018-KS-insurance_commissioner,ks-commissioner-of-insurance-2018,ks-commissioner-of-insurance,Commissioner of Insurance,commissioner-of-insurance,,D,D,R,R,105,medsl
 2022-KS-insurance_commissioner,ks-commissioner-of-insurance-2022,ks-commissioner-of-insurance,Commissioner of Insurance,commissioner-of-insurance,,D,D,R,R,105,openelections
-2026-KS-insurance_commissioner,ks-commissioner-of-insurance-2026,ks-commissioner-of-insurance,Commissioner of Insurance,commissioner-of-insurance,,D,D,R,R,105,civicapi
+2026-KS-insurance_commissioner,ks-commissioner-of-insurance-2026,ks-commissioner-of-insurance,Commissioner of Insurance,commissioner-of-insurance,,D,D,R,R,105,state
 2014-KS-secretary_of_state,ks-secretary-of-state-2014,ks-secretary-of-state,Secretary of State,secretary-of-state,,D,D,R,R,105,state
 2018-KS-secretary_of_state,ks-secretary-of-state-2018,ks-secretary-of-state,Secretary of State,secretary-of-state,,D,D,R,R,105,medsl
 2022-KS-secretary_of_state,ks-secretary-of-state-2022,ks-secretary-of-state,Secretary of State,secretary-of-state,,D,D,R,R,105,medsl
-2026-KS-secretary_of_state,ks-secretary-of-state-2026,ks-secretary-of-state,Secretary of State,secretary-of-state,,D,D,R,R,105,ap
+2026-KS-secretary_of_state,ks-secretary-of-state-2026,ks-secretary-of-state,Secretary of State,secretary-of-state,,D,D,R,R,105,state
 2014-KS-treasurer,ks-treasurer-2014,ks-treasurer,State Treasurer,treasurer,,D,D,R,R,105,state
 2018-KS-treasurer,ks-treasurer-2018,ks-treasurer,State Treasurer,treasurer,,D,D,R,R,105,medsl
 2022-KS-treasurer,ks-treasurer-2022,ks-treasurer,State Treasurer,treasurer,,D,D,R,R,105,openelections
-2026-KS-treasurer,ks-treasurer-2026,ks-treasurer,State Treasurer,treasurer,,D,D,R,R,105,ap
+2026-KS-treasurer,ks-treasurer-2026,ks-treasurer,State Treasurer,treasurer,,D,D,R,R,105,state
 2015-KY-attorney_general,ky-attorney-general-2015,ky-attorney-general,Attorney General,attorney-general,,D,D,R,R,120,openelections
 2019-KY-attorney_general,ky-attorney-general-2019,ky-attorney-general,Attorney General,attorney-general,,D,D,R,R,120,openelections
 2023-KY-attorney_general,ky-attorney-general-2023,ky-attorney-general,Attorney General,attorney-general,,D,D,R,R,120,state
@@ -343,7 +343,7 @@ standard_race_id,race_id,seat_id,office,office_slug,seat,dem_party,dem_party_lab
 2014-MA-attorney_general,ma-attorney-general-2014,ma-attorney-general,Attorney General,attorney-general,,D,D,R,R,14,heda
 2018-MA-attorney_general,ma-attorney-general-2018,ma-attorney-general,Attorney General,attorney-general,,D,D,R,R,14,medsl
 2022-MA-attorney_general,ma-attorney-general-2022,ma-attorney-general,Attorney General,attorney-general,,D,D,R,R,14,medsl
-2026-MA-attorney_general,ma-attorney-general-2026,ma-attorney-general,Attorney General,attorney-general,,D,D,R,R,14,ap
+2026-MA-attorney_general,ma-attorney-general-2026,ma-attorney-general,Attorney General,attorney-general,,D,D,R,R,14,state
 2014-MA-auditor,ma-auditor-2014,ma-auditor,Auditor,auditor,,D,D,R,R,14,heda
 2018-MA-auditor,ma-auditor-2018,ma-auditor,Auditor,auditor,,D,D,R,R,14,medsl
 2022-MA-auditor,ma-auditor-2022,ma-auditor,Auditor,auditor,,D,D,R,R,14,medsl
@@ -351,19 +351,19 @@ standard_race_id,race_id,seat_id,office,office_slug,seat,dem_party,dem_party_lab
 2014-MA-secretary_of_state,ma-secretary-of-the-commonwealth-2014,ma-secretary-of-the-commonwealth,Secretary of the Commonwealth,secretary-of-the-commonwealth,,D,D,R,R,14,state
 2018-MA-secretary_of_state,ma-secretary-of-the-commonwealth-2018,ma-secretary-of-the-commonwealth,Secretary of the Commonwealth,secretary-of-the-commonwealth,,D,D,R,R,14,medsl
 2022-MA-secretary_of_state,ma-secretary-of-the-commonwealth-2022,ma-secretary-of-the-commonwealth,Secretary of the Commonwealth,secretary-of-the-commonwealth,,D,D,R,R,14,medsl
-2026-MA-secretary_of_state,ma-secretary-of-the-commonwealth-2026,ma-secretary-of-the-commonwealth,Secretary of the Commonwealth,secretary-of-the-commonwealth,,D,D,R,R,14,ap
+2026-MA-secretary_of_state,ma-secretary-of-the-commonwealth-2026,ma-secretary-of-the-commonwealth,Secretary of the Commonwealth,secretary-of-the-commonwealth,,D,D,R,R,14,state
 2014-MA-treasurer,ma-treasurer-and-receiver-general-2014,ma-treasurer-and-receiver-general,Treasurer and Receiver-General,treasurer-and-receiver-general,,D,D,R,R,14,heda
 2018-MA-treasurer,ma-treasurer-and-receiver-general-2018,ma-treasurer-and-receiver-general,Treasurer and Receiver-General,treasurer-and-receiver-general,,D,D,R,R,14,medsl
 2022-MA-treasurer,ma-treasurer-and-receiver-general-2022,ma-treasurer-and-receiver-general,Treasurer and Receiver-General,treasurer-and-receiver-general,,D,D,I,L,14,medsl
-2026-MA-treasurer,ma-treasurer-and-receiver-general-2026,ma-treasurer-and-receiver-general,Treasurer and Receiver-General,treasurer-and-receiver-general,,D,D,R,R,14,ap
+2026-MA-treasurer,ma-treasurer-and-receiver-general-2026,ma-treasurer-and-receiver-general,Treasurer and Receiver-General,treasurer-and-receiver-general,,D,D,R,R,14,state
 2014-MD-attorney_general,md-attorney-general-2014,md-attorney-general,Attorney General,attorney-general,,D,D,R,R,24,state
 2018-MD-attorney_general,md-attorney-general-2018,md-attorney-general,Attorney General,attorney-general,,D,D,R,R,24,medsl
 2022-MD-attorney_general,md-attorney-general-2022,md-attorney-general,Attorney General,attorney-general,,D,D,R,R,24,wikipedia
-2026-MD-attorney_general,md-attorney-general-2026,md-attorney-general,Attorney General,attorney-general,,D,D,R,R,24,ap
+2026-MD-attorney_general,md-attorney-general-2026,md-attorney-general,Attorney General,attorney-general,,D,D,R,R,24,state
 2014-MD-comptroller,md-comptroller-2014,md-comptroller,Comptroller,comptroller,,D,D,R,R,24,state
 2018-MD-comptroller,md-comptroller-2018,md-comptroller,Comptroller,comptroller,,D,D,R,R,24,medsl
 2022-MD-comptroller,md-comptroller-2022,md-comptroller,Comptroller,comptroller,,D,D,R,R,24,wikipedia
-2026-MD-comptroller,md-comptroller-2026,md-comptroller,Comptroller,comptroller,,D,D,R,R,24,ap
+2026-MD-comptroller,md-comptroller-2026,md-comptroller,Comptroller,comptroller,,D,D,R,R,24,state
 2014-MI-attorney_general,mi-attorney-general-2014,mi-attorney-general,Attorney General,attorney-general,,D,D,R,R,83,openelections
 2018-MI-attorney_general,mi-attorney-general-2018,mi-attorney-general,Attorney General,attorney-general,,D,D,R,R,83,vest
 2022-MI-attorney_general,mi-attorney-general-2022,mi-attorney-general,Attorney General,attorney-general,,D,D,R,R,83,openelections
@@ -375,15 +375,15 @@ standard_race_id,race_id,seat_id,office,office_slug,seat,dem_party,dem_party_lab
 2014-MN-attorney_general,mn-attorney-general-2014,mn-attorney-general,Attorney General,attorney-general,,D,D,R,R,87,openelections
 2018-MN-attorney_general,mn-attorney-general-2018,mn-attorney-general,Attorney General,attorney-general,,D,D,R,R,87,medsl
 2022-MN-attorney_general,mn-attorney-general-2022,mn-attorney-general,Attorney General,attorney-general,,D,D,R,R,87,medsl
-2026-MN-attorney_general,mn-attorney-general-2026,mn-attorney-general,Attorney General,attorney-general,,D,D,R,R,87,ap
+2026-MN-attorney_general,mn-attorney-general-2026,mn-attorney-general,Attorney General,attorney-general,,D,D,R,R,87,state
 2014-MN-auditor,mn-auditor-2014,mn-auditor,State Auditor,auditor,,D,D,R,R,87,openelections
 2018-MN-auditor,mn-auditor-2018,mn-auditor,State Auditor,auditor,,D,D,R,R,87,medsl
 2022-MN-auditor,mn-auditor-2022,mn-auditor,State Auditor,auditor,,D,D,R,R,87,medsl
-2026-MN-auditor,mn-auditor-2026,mn-auditor,State Auditor,auditor,,D,D,R,R,87,openelections
+2026-MN-auditor,mn-auditor-2026,mn-auditor,State Auditor,auditor,,D,D,R,R,87,state
 2014-MN-secretary_of_state,mn-secretary-of-state-2014,mn-secretary-of-state,Secretary of State,secretary-of-state,,D,D,R,R,87,openelections
 2018-MN-secretary_of_state,mn-secretary-of-state-2018,mn-secretary-of-state,Secretary of State,secretary-of-state,,D,D,R,R,87,medsl
 2022-MN-secretary_of_state,mn-secretary-of-state-2022,mn-secretary-of-state,Secretary of State,secretary-of-state,,D,D,R,R,87,medsl
-2026-MN-secretary_of_state,mn-secretary-of-state-2026,mn-secretary-of-state,Secretary of State,secretary-of-state,,D,D,R,R,87,ap
+2026-MN-secretary_of_state,mn-secretary-of-state-2026,mn-secretary-of-state,Secretary of State,secretary-of-state,,D,D,R,R,87,state
 2012-MO-attorney_general,mo-attorney-general-2012,mo-attorney-general,Attorney General,attorney-general,,D,D,R,R,114,state
 2016-MO-attorney_general,mo-attorney-general-2016,mo-attorney-general,Attorney General,attorney-general,,D,D,R,R,115,medsl
 2020-MO-attorney_general,mo-attorney-general-2020,mo-attorney-general,Attorney General,attorney-general,,D,D,R,R,115,medsl
@@ -391,7 +391,7 @@ standard_race_id,race_id,seat_id,office,office_slug,seat,dem_party,dem_party_lab
 2014-MO-auditor,mo-auditor-2014,mo-auditor,State Auditor,auditor,,I,L,R,R,114,state
 2018-MO-auditor,mo-auditor-2018,mo-auditor,State Auditor,auditor,,D,D,R,R,115,medsl
 2022-MO-auditor,mo-auditor-2022,mo-auditor,State Auditor,auditor,,D,D,R,R,115,medsl
-2026-MO-auditor,mo-auditor-2026,mo-auditor,State Auditor,auditor,,D,D,R,R,115,openelections
+2026-MO-auditor,mo-auditor-2026,mo-auditor,State Auditor,auditor,,D,D,R,R,115,state
 2012-MO-lieutenant_governor,mo-lieutenant-governor-2012,mo-lieutenant-governor,Lieutenant Governor,lieutenant-governor,,D,D,R,R,114,state
 2016-MO-lieutenant_governor,mo-lieutenant-governor-2016,mo-lieutenant-governor,Lieutenant Governor,lieutenant-governor,,D,D,R,R,115,medsl
 2020-MO-lieutenant_governor,mo-lieutenant-governor-2020,mo-lieutenant-governor,Lieutenant Governor,lieutenant-governor,,D,D,R,R,115,medsl
@@ -483,11 +483,11 @@ standard_race_id,race_id,seat_id,office,office_slug,seat,dem_party,dem_party_lab
 2014-ND-agriculture_commissioner,nd-agriculture-commissioner-2014,nd-agriculture-commissioner,Agriculture Commissioner,agriculture-commissioner,,D,D,R,R,53,openelections
 2018-ND-agriculture_commissioner,nd-agriculture-commissioner-2018,nd-agriculture-commissioner,Agriculture Commissioner,agriculture-commissioner,,D,D,R,R,53,medsl
 2022-ND-agriculture_commissioner,nd-agriculture-commissioner-2022,nd-agriculture-commissioner,Agriculture Commissioner,agriculture-commissioner,,D,D,R,R,53,openelections
-2026-ND-agriculture_commissioner,nd-agriculture-commissioner-2026,nd-agriculture-commissioner,Agriculture Commissioner,agriculture-commissioner,,D,D,R,R,53,civicapi
+2026-ND-agriculture_commissioner,nd-agriculture-commissioner-2026,nd-agriculture-commissioner,Agriculture Commissioner,agriculture-commissioner,,D,D,R,R,53,state
 2014-ND-attorney_general,nd-attorney-general-2014,nd-attorney-general,Attorney General,attorney-general,,D,D,R,R,53,openelections
 2018-ND-attorney_general,nd-attorney-general-2018,nd-attorney-general,Attorney General,attorney-general,,D,D,R,R,53,medsl
 2022-ND-attorney_general,nd-attorney-general-2022,nd-attorney-general,Attorney General,attorney-general,,D,D,R,R,53,medsl
-2026-ND-attorney_general,nd-attorney-general-2026,nd-attorney-general,Attorney General,attorney-general,,D,D,R,R,53,ap
+2026-ND-attorney_general,nd-attorney-general-2026,nd-attorney-general,Attorney General,attorney-general,,D,D,R,R,53,state
 2012-ND-auditor,nd-auditor-2012,nd-auditor,State Auditor,auditor,,D,D,R,R,53,heda
 2016-ND-auditor,nd-auditor-2016,nd-auditor,State Auditor,auditor,,I,L,R,R,53,medsl
 2020-ND-auditor,nd-auditor-2020,nd-auditor,State Auditor,auditor,,D,D,R,R,53,medsl
@@ -499,7 +499,7 @@ standard_race_id,race_id,seat_id,office,office_slug,seat,dem_party,dem_party_lab
 2014-ND-public_service_commission-Seat_1-special,nd-public-service-commission-seat-1-2014-special,nd-public-service-commission-seat-1,Public Service Commission,public-service-commission,"Seat 1 (up 2016, 2022, 2028)",D,D,R,R,53,openelections
 2016-ND-public_service_commission-Seat_1,nd-public-service-commission-seat-1-2016,nd-public-service-commission-seat-1,Public Service Commission,public-service-commission,"Seat 1 (up 2016, 2022, 2028)",D,D,R,R,53,medsl
 2022-ND-public_service_commission-Seat_1,nd-public-service-commission-seat-1-2022,nd-public-service-commission-seat-1,Public Service Commission,public-service-commission,"Seat 1 (up 2016, 2022, 2028)",D,D,R,R,53,openelections
-2026-ND-public_service_commission-Seat_1-special,nd-public-service-commission-seat-1-2026-special,nd-public-service-commission-seat-1,Public Service Commission,public-service-commission,"Seat 1 (up 2016, 2022, 2028)",D,D,R,R,53,civicapi
+2026-ND-public_service_commission-Seat_1-special,nd-public-service-commission-seat-1-2026-special,nd-public-service-commission-seat-1,Public Service Commission,public-service-commission,"Seat 1 (up 2016, 2022, 2028)",D,D,R,R,53,state
 2012-ND-public_service_commission-Seat_2,nd-public-service-commission-seat-2-2012,nd-public-service-commission-seat-2,Public Service Commission,public-service-commission,"Seat 2 (up 2018, 2024, 2030)",D,D,R,R,52,openelections
 2018-ND-public_service_commission-Seat_2,nd-public-service-commission-seat-2-2018,nd-public-service-commission-seat-2,Public Service Commission,public-service-commission,"Seat 2 (up 2018, 2024, 2030)",D,D,R,R,53,medsl
 2024-ND-public_service_commission-Seat_2,nd-public-service-commission-seat-2-2024,nd-public-service-commission-seat-2,Public Service Commission,public-service-commission,"Seat 2 (up 2018, 2024, 2030)",D,D,R,R,53,medsl
@@ -507,15 +507,15 @@ standard_race_id,race_id,seat_id,office,office_slug,seat,dem_party,dem_party_lab
 2018-ND-public_service_commission-Seat_3-special,nd-public-service-commission-seat-3-2018-special,nd-public-service-commission-seat-3,Public Service Commission,public-service-commission,"Seat 3 (up 2020, 2026, 2032)",D,D,R,R,53,openelections
 2020-ND-public_service_commission-Seat_3,nd-public-service-commission-seat-3-2020,nd-public-service-commission-seat-3,Public Service Commission,public-service-commission,"Seat 3 (up 2020, 2026, 2032)",D,D,R,R,53,medsl
 2022-ND-public_service_commission-Seat_3-special,nd-public-service-commission-seat-3-2022-special,nd-public-service-commission-seat-3,Public Service Commission,public-service-commission,"Seat 3 (up 2020, 2026, 2032)",D,D,R,R,53,openelections
-2026-ND-public_service_commission-Seat_3,nd-public-service-commission-seat-3-2026,nd-public-service-commission-seat-3,Public Service Commission,public-service-commission,"Seat 3 (up 2020, 2026, 2032)",D,D,R,R,53,civicapi
+2026-ND-public_service_commission-Seat_3,nd-public-service-commission-seat-3-2026,nd-public-service-commission-seat-3,Public Service Commission,public-service-commission,"Seat 3 (up 2020, 2026, 2032)",D,D,R,R,53,state
 2014-ND-secretary_of_state,nd-secretary-of-state-2014,nd-secretary-of-state,Secretary of State,secretary-of-state,,D,D,R,R,53,openelections
 2018-ND-secretary_of_state,nd-secretary-of-state-2018,nd-secretary-of-state,Secretary of State,secretary-of-state,,D,D,I,I,53,medsl
 2022-ND-secretary_of_state,nd-secretary-of-state-2022,nd-secretary-of-state,Secretary of State,secretary-of-state,,D,D,R,R,53,medsl
-2026-ND-secretary_of_state,nd-secretary-of-state-2026,nd-secretary-of-state,Secretary of State,secretary-of-state,,D,D,R,R,53,ap
+2026-ND-secretary_of_state,nd-secretary-of-state-2026,nd-secretary-of-state,Secretary of State,secretary-of-state,,D,D,R,R,53,state
 2014-ND-tax_commissioner,nd-tax-commissioner-2014,nd-tax-commissioner,Tax Commissioner,tax-commissioner,,D,D,R,R,53,openelections
 2018-ND-tax_commissioner,nd-tax-commissioner-2018,nd-tax-commissioner,Tax Commissioner,tax-commissioner,,D,D,R,R,53,vest
 2022-ND-tax_commissioner,nd-tax-commissioner-2022,nd-tax-commissioner,Tax Commissioner,tax-commissioner,,,,R,R,53,openelections
-2026-ND-tax_commissioner,nd-tax-commissioner-2026,nd-tax-commissioner,Tax Commissioner,tax-commissioner,,D,D,R,R,53,civicapi
+2026-ND-tax_commissioner,nd-tax-commissioner-2026,nd-tax-commissioner,Tax Commissioner,tax-commissioner,,D,D,R,R,53,state
 2012-ND-treasurer,nd-treasurer-2012,nd-treasurer,State Treasurer,treasurer,,D,D,R,R,53,heda
 2016-ND-treasurer,nd-treasurer-2016,nd-treasurer,State Treasurer,treasurer,,D,D,R,R,53,medsl
 2020-ND-treasurer,nd-treasurer-2020,nd-treasurer,State Treasurer,treasurer,,D,D,R,R,53,medsl
@@ -523,19 +523,19 @@ standard_race_id,race_id,seat_id,office,office_slug,seat,dem_party,dem_party_lab
 2014-NE-attorney_general,ne-attorney-general-2014,ne-attorney-general,Attorney General,attorney-general,,D,D,R,R,93,openelections
 2018-NE-attorney_general,ne-attorney-general-2018,ne-attorney-general,Attorney General,attorney-general,,,,R,R,93,medsl
 2022-NE-attorney_general,ne-attorney-general-2022,ne-attorney-general,Attorney General,attorney-general,,I,Legal Marijuana Now,R,R,93,medsl
-2026-NE-attorney_general,ne-attorney-general-2026,ne-attorney-general,Attorney General,attorney-general,,D,D,R,R,93,ap
+2026-NE-attorney_general,ne-attorney-general-2026,ne-attorney-general,Attorney General,attorney-general,,D,D,R,R,93,state
 2014-NE-auditor,ne-auditor-of-public-accounts-2014,ne-auditor-of-public-accounts,Auditor of Public Accounts,auditor-of-public-accounts,,D,D,R,R,93,openelections
 2018-NE-auditor,ne-auditor-of-public-accounts-2018,ne-auditor-of-public-accounts,Auditor of Public Accounts,auditor-of-public-accounts,,D,D,R,R,93,medsl
 2022-NE-auditor,ne-auditor-of-public-accounts-2022,ne-auditor-of-public-accounts,Auditor of Public Accounts,auditor-of-public-accounts,,I,Legal Marijuana Now,R,R,93,medsl
-2026-NE-auditor,ne-auditor-of-public-accounts-2026,ne-auditor-of-public-accounts,Auditor of Public Accounts,auditor-of-public-accounts,,I,America First,R,R,93,civicapi
+2026-NE-auditor,ne-auditor-of-public-accounts-2026,ne-auditor-of-public-accounts,Auditor of Public Accounts,auditor-of-public-accounts,,I,America First,R,R,93,state
 2014-NE-secretary_of_state,ne-secretary-of-state-2014,ne-secretary-of-state,Secretary of State,secretary-of-state,,I,L,R,R,93,openelections
 2018-NE-secretary_of_state,ne-secretary-of-state-2018,ne-secretary-of-state,Secretary of State,secretary-of-state,,D,D,R,R,93,medsl
 2022-NE-secretary_of_state,ne-secretary-of-state-2022,ne-secretary-of-state,Secretary of State,secretary-of-state,,,,R,R,93,medsl
-2026-NE-secretary_of_state,ne-secretary-of-state-2026,ne-secretary-of-state,Secretary of State,secretary-of-state,,D,D,R,R,93,ap
+2026-NE-secretary_of_state,ne-secretary-of-state-2026,ne-secretary-of-state,Secretary of State,secretary-of-state,,D,D,R,R,93,state
 2014-NE-treasurer,ne-treasurer-2014,ne-treasurer,State Treasurer,treasurer,,D,D,R,R,93,openelections
 2018-NE-treasurer,ne-treasurer-2018,ne-treasurer,State Treasurer,treasurer,,,,R,R,93,medsl
 2022-NE-treasurer,ne-treasurer-2022,ne-treasurer,State Treasurer,treasurer,,I,L,R,R,93,medsl
-2026-NE-treasurer,ne-treasurer-2026,ne-treasurer,State Treasurer,treasurer,,D,D,R,R,93,ap
+2026-NE-treasurer,ne-treasurer-2026,ne-treasurer,State Treasurer,treasurer,,D,D,R,R,93,state
 2014-NM-attorney_general,nm-attorney-general-2014,nm-attorney-general,Attorney General,attorney-general,,D,D,R,R,33,openelections
 2018-NM-attorney_general,nm-attorney-general-2018,nm-attorney-general,Attorney General,attorney-general,,D,D,R,R,33,medsl
 2022-NM-attorney_general,nm-attorney-general-2022,nm-attorney-general,Attorney General,attorney-general,,D,D,R,R,33,medsl
@@ -665,55 +665,55 @@ standard_race_id,race_id,seat_id,office,office_slug,seat,dem_party,dem_party_lab
 2014-RI-attorney_general,ri-attorney-general-2014,ri-attorney-general,Attorney General,attorney-general,,D,D,R,R,5,openelections
 2018-RI-attorney_general,ri-attorney-general-2018,ri-attorney-general,Attorney General,attorney-general,,D,D,I,Compassion,5,medsl
 2022-RI-attorney_general,ri-attorney-general-2022,ri-attorney-general,Attorney General,attorney-general,,D,D,R,R,5,medsl
-2026-RI-attorney_general,ri-attorney-general-2026,ri-attorney-general,Attorney General,attorney-general,,D,D,R,R,5,ap
+2026-RI-attorney_general,ri-attorney-general-2026,ri-attorney-general,Attorney General,attorney-general,,D,D,R,R,5,state
 2014-RI-treasurer,ri-general-treasurer-2014,ri-general-treasurer,General Treasurer,general-treasurer,,D,D,I,I,5,openelections
 2018-RI-treasurer,ri-general-treasurer-2018,ri-general-treasurer,General Treasurer,general-treasurer,,D,D,R,R,5,medsl
 2022-RI-treasurer,ri-general-treasurer-2022,ri-general-treasurer,General Treasurer,general-treasurer,,D,D,R,R,5,medsl
-2026-RI-treasurer,ri-general-treasurer-2026,ri-general-treasurer,General Treasurer,general-treasurer,,D,D,R,R,5,ap
+2026-RI-treasurer,ri-general-treasurer-2026,ri-general-treasurer,General Treasurer,general-treasurer,,D,D,R,R,5,state
 2014-RI-lieutenant_governor,ri-lieutenant-governor-2014,ri-lieutenant-governor,Lieutenant Governor,lieutenant-governor,,D,D,R,R,5,openelections
 2018-RI-lieutenant_governor,ri-lieutenant-governor-2018,ri-lieutenant-governor,Lieutenant Governor,lieutenant-governor,,D,D,R,R,5,medsl
 2022-RI-lieutenant_governor,ri-lieutenant-governor-2022,ri-lieutenant-governor,Lieutenant Governor,lieutenant-governor,,D,D,R,R,5,medsl
-2026-RI-lieutenant_governor,ri-lieutenant-governor-2026,ri-lieutenant-governor,Lieutenant Governor,lieutenant-governor,,D,D,R,R,5,ap
+2026-RI-lieutenant_governor,ri-lieutenant-governor-2026,ri-lieutenant-governor,Lieutenant Governor,lieutenant-governor,,D,D,R,R,5,state
 2014-RI-secretary_of_state,ri-secretary-of-state-2014,ri-secretary-of-state,Secretary of State,secretary-of-state,,D,D,R,R,5,openelections
 2018-RI-secretary_of_state,ri-secretary-of-state-2018,ri-secretary-of-state,Secretary of State,secretary-of-state,,D,D,R,R,5,vest
 2022-RI-secretary_of_state,ri-secretary-of-state-2022,ri-secretary-of-state,Secretary of State,secretary-of-state,,D,D,R,R,5,medsl
-2026-RI-secretary_of_state,ri-secretary-of-state-2026,ri-secretary-of-state,Secretary of State,secretary-of-state,,D,D,,,5,ap
+2026-RI-secretary_of_state,ri-secretary-of-state-2026,ri-secretary-of-state,Secretary of State,secretary-of-state,,D,D,,,5,state
 2014-SC-attorney_general,sc-attorney-general-2014,sc-attorney-general,Attorney General,attorney-general,,D,D,R,R,46,openelections
 2018-SC-attorney_general,sc-attorney-general-2018,sc-attorney-general,Attorney General,attorney-general,,D,D,R,R,46,medsl
 2022-SC-attorney_general,sc-attorney-general-2022,sc-attorney-general,Attorney General,attorney-general,,,,R,R,46,medsl
-2026-SC-attorney_general,sc-attorney-general-2026,sc-attorney-general,Attorney General,attorney-general,,D,D,R,R,46,ap
+2026-SC-attorney_general,sc-attorney-general-2026,sc-attorney-general,Attorney General,attorney-general,,D,D,R,R,46,state
 2014-SC-agriculture_commissioner,sc-commissioner-of-agriculture-2014,sc-commissioner-of-agriculture,Commissioner of Agriculture,commissioner-of-agriculture,,I,United Citizens,R,R,46,openelections
 2018-SC-agriculture_commissioner,sc-commissioner-of-agriculture-2018,sc-commissioner-of-agriculture,Commissioner of Agriculture,commissioner-of-agriculture,,I,G,R,R,46,medsl
 2022-SC-agriculture_commissioner,sc-commissioner-of-agriculture-2022,sc-commissioner-of-agriculture,Commissioner of Agriculture,commissioner-of-agriculture,,I,G,R,R,46,openelections
-2026-SC-agriculture_commissioner,sc-commissioner-of-agriculture-2026,sc-commissioner-of-agriculture,Commissioner of Agriculture,commissioner-of-agriculture,,D,D,R,R,46,civicapi
+2026-SC-agriculture_commissioner,sc-commissioner-of-agriculture-2026,sc-commissioner-of-agriculture,Commissioner of Agriculture,commissioner-of-agriculture,,D,D,R,R,46,state
 2014-SC-comptroller,sc-comptroller-general-2014,sc-comptroller-general,Comptroller General,comptroller-general,,D,D,R,R,46,openelections
 2018-SC-comptroller,sc-comptroller-general-2018,sc-comptroller-general,Comptroller General,comptroller-general,,,,R,R,46,medsl
 2022-SC-comptroller,sc-comptroller-general-2022,sc-comptroller-general,Comptroller General,comptroller-general,,,,R,R,46,openelections
-2026-SC-comptroller,sc-comptroller-general-2026,sc-comptroller-general,Comptroller General,comptroller-general,,D,D,R,R,46,ap
+2026-SC-comptroller,sc-comptroller-general-2026,sc-comptroller-general,Comptroller General,comptroller-general,,D,D,R,R,46,state
 2014-SC-secretary_of_state,sc-secretary-of-state-2014,sc-secretary-of-state,Secretary of State,secretary-of-state,,D,D,R,R,46,openelections
 2018-SC-secretary_of_state,sc-secretary-of-state-2018,sc-secretary-of-state,Secretary of State,secretary-of-state,,D,D,R,R,46,medsl
 2022-SC-secretary_of_state,sc-secretary-of-state-2022,sc-secretary-of-state,Secretary of State,secretary-of-state,,D,D,R,R,46,medsl
-2026-SC-secretary_of_state,sc-secretary-of-state-2026,sc-secretary-of-state,Secretary of State,secretary-of-state,,D,D,R,R,46,ap
+2026-SC-secretary_of_state,sc-secretary-of-state-2026,sc-secretary-of-state,Secretary of State,secretary-of-state,,D,D,R,R,46,state
 2014-SC-superintendent,sc-superintendent-of-education-2014,sc-superintendent-of-education,Superintendent of Education,superintendent-of-education,,D,D,R,R,46,openelections
 2018-SC-superintendent,sc-superintendent-of-education-2018,sc-superintendent-of-education,Superintendent of Education,superintendent-of-education,,,,R,R,46,medsl
 2022-SC-superintendent,sc-superintendent-of-education-2022,sc-superintendent-of-education,Superintendent of Education,superintendent-of-education,,D,D,R,R,46,medsl
-2026-SC-superintendent,sc-superintendent-of-education-2026,sc-superintendent-of-education,Superintendent of Education,superintendent-of-education,,D,D,R,R,46,civicapi
+2026-SC-superintendent,sc-superintendent-of-education-2026,sc-superintendent-of-education,Superintendent of Education,superintendent-of-education,,D,D,R,R,46,state
 2014-SC-treasurer,sc-treasurer-2014,sc-treasurer,State Treasurer,treasurer,,,,R,R,46,openelections
 2018-SC-treasurer,sc-treasurer-2018,sc-treasurer,State Treasurer,treasurer,,D,D,R,R,46,medsl
 2022-SC-treasurer,sc-treasurer-2022,sc-treasurer,State Treasurer,treasurer,,I,Alliance,R,R,46,medsl
-2026-SC-treasurer,sc-treasurer-2026,sc-treasurer,State Treasurer,treasurer,,D,D,R,R,46,ap
+2026-SC-treasurer,sc-treasurer-2026,sc-treasurer,State Treasurer,treasurer,,D,D,R,R,46,state
 2014-SD-attorney_general,sd-attorney-general-2014,sd-attorney-general,Attorney General,attorney-general,,I,L,R,R,66,openelections
 2018-SD-attorney_general,sd-attorney-general-2018,sd-attorney-general,Attorney General,attorney-general,,D,D,R,R,66,medsl
 2022-SD-attorney_general,sd-attorney-general-2022,sd-attorney-general,Attorney General,attorney-general,,,,R,R,66,medsl
-2026-SD-attorney_general,sd-attorney-general-2026,sd-attorney-general,Attorney General,attorney-general,,,,R,R,66,ap
+2026-SD-attorney_general,sd-attorney-general-2026,sd-attorney-general,Attorney General,attorney-general,,,,R,R,66,state
 2014-SD-auditor,sd-auditor-2014,sd-auditor,State Auditor,auditor,,I,L,R,R,66,openelections
 2018-SD-auditor,sd-auditor-2018,sd-auditor,State Auditor,auditor,,D,D,R,R,66,medsl
 2022-SD-auditor,sd-auditor-2022,sd-auditor,State Auditor,auditor,,D,D,R,R,66,medsl
-2026-SD-auditor,sd-auditor-2026,sd-auditor,State Auditor,auditor,,D,D,R,R,66,openelections
+2026-SD-auditor,sd-auditor-2026,sd-auditor,State Auditor,auditor,,D,D,R,R,66,state
 2014-SD-land_commissioner,sd-commissioner-of-school-and-public-lands-2014,sd-commissioner-of-school-and-public-lands,Commissioner of School and Public Lands,commissioner-of-school-and-public-lands,,I,L,R,R,66,openelections
 2018-SD-land_commissioner,sd-commissioner-of-school-and-public-lands-2018,sd-commissioner-of-school-and-public-lands,Commissioner of School and Public Lands,commissioner-of-school-and-public-lands,,D,D,R,R,66,medsl
 2022-SD-land_commissioner,sd-commissioner-of-school-and-public-lands-2022,sd-commissioner-of-school-and-public-lands,Commissioner of School and Public Lands,commissioner-of-school-and-public-lands,,D,D,R,R,66,medsl
-2026-SD-land_commissioner,sd-commissioner-of-school-and-public-lands-2026,sd-commissioner-of-school-and-public-lands,Commissioner of School and Public Lands,commissioner-of-school-and-public-lands,,D,D,R,R,66,openelections
+2026-SD-land_commissioner,sd-commissioner-of-school-and-public-lands-2026,sd-commissioner-of-school-and-public-lands,Commissioner of School and Public Lands,commissioner-of-school-and-public-lands,,D,D,R,R,66,state
 2012-SD-public_service_commission-Seat_1-special,sd-public-utilities-commission-seat-1-2012-special,sd-public-utilities-commission-seat-1,Public Utilities Commission,public-utilities-commission,"Seat 1 (up 2016, 2022, 2028)",D,D,R,R,66,state
 2016-SD-public_service_commission-Seat_1,sd-public-utilities-commission-seat-1-2016,sd-public-utilities-commission-seat-1,Public Utilities Commission,public-utilities-commission,"Seat 1 (up 2016, 2022, 2028)",D,D,R,R,66,medsl
 2022-SD-public_service_commission-Seat_1,sd-public-utilities-commission-seat-1-2022,sd-public-utilities-commission-seat-1,Public Utilities Commission,public-utilities-commission,"Seat 1 (up 2016, 2022, 2028)",D,D,R,R,66,medsl
@@ -722,15 +722,15 @@ standard_race_id,race_id,seat_id,office,office_slug,seat,dem_party,dem_party_lab
 2024-SD-public_service_commission-Seat_2,sd-public-utilities-commission-seat-2-2024,sd-public-utilities-commission-seat-2,Public Utilities Commission,public-utilities-commission,"Seat 2 (up 2018, 2024, 2030)",D,D,R,R,66,medsl
 2014-SD-public_service_commission-Seat_3,sd-public-utilities-commission-seat-3-2014,sd-public-utilities-commission-seat-3,Public Utilities Commission,public-utilities-commission,"Seat 3 (up 2020, 2026, 2032)",D,D,R,R,66,openelections
 2020-SD-public_service_commission-Seat_3,sd-public-utilities-commission-seat-3-2020,sd-public-utilities-commission-seat-3,Public Utilities Commission,public-utilities-commission,"Seat 3 (up 2020, 2026, 2032)",D,D,R,R,66,medsl
-2026-SD-public_service_commission-Seat_3,sd-public-utilities-commission-seat-3-2026,sd-public-utilities-commission-seat-3,Public Utilities Commission,public-utilities-commission,"Seat 3 (up 2020, 2026, 2032)",D,D,R,R,66,openelections
+2026-SD-public_service_commission-Seat_3,sd-public-utilities-commission-seat-3-2026,sd-public-utilities-commission-seat-3,Public Utilities Commission,public-utilities-commission,"Seat 3 (up 2020, 2026, 2032)",D,D,R,R,66,state
 2014-SD-secretary_of_state,sd-secretary-of-state-2014,sd-secretary-of-state,Secretary of State,secretary-of-state,,D,D,R,R,66,openelections
 2018-SD-secretary_of_state,sd-secretary-of-state-2018,sd-secretary-of-state,Secretary of State,secretary-of-state,,D,D,R,R,66,medsl
 2022-SD-secretary_of_state,sd-secretary-of-state-2022,sd-secretary-of-state,Secretary of State,secretary-of-state,,D,D,R,R,66,medsl
-2026-SD-secretary_of_state,sd-secretary-of-state-2026,sd-secretary-of-state,Secretary of State,secretary-of-state,,D,D,R,R,66,ap
+2026-SD-secretary_of_state,sd-secretary-of-state-2026,sd-secretary-of-state,Secretary of State,secretary-of-state,,D,D,R,R,66,state
 2014-SD-treasurer,sd-treasurer-2014,sd-treasurer,State Treasurer,treasurer,,D,D,R,R,66,openelections
 2018-SD-treasurer,sd-treasurer-2018,sd-treasurer,State Treasurer,treasurer,,D,D,R,R,66,medsl
 2022-SD-treasurer,sd-treasurer-2022,sd-treasurer,State Treasurer,treasurer,,D,D,R,R,66,medsl
-2026-SD-treasurer,sd-treasurer-2026,sd-treasurer,State Treasurer,treasurer,,D,D,R,R,66,ap
+2026-SD-treasurer,sd-treasurer-2026,sd-treasurer,State Treasurer,treasurer,,D,D,R,R,66,state
 2014-TX-attorney_general,tx-attorney-general-2014,tx-attorney-general,Attorney General,attorney-general,,D,D,R,R,254,openelections
 2018-TX-attorney_general,tx-attorney-general-2018,tx-attorney-general,Attorney General,attorney-general,,D,D,R,R,254,medsl
 2022-TX-attorney_general,tx-attorney-general-2022,tx-attorney-general,Attorney General,attorney-general,,D,D,R,R,254,medsl
@@ -789,7 +789,7 @@ standard_race_id,race_id,seat_id,office,office_slug,seat,dem_party,dem_party_lab
 2020-VT-attorney_general,vt-attorney-general-2020,vt-attorney-general,Attorney General,attorney-general,,D,D,R,R,14,medsl
 2022-VT-attorney_general,vt-attorney-general-2022,vt-attorney-general,Attorney General,attorney-general,,D,D,R,R,14,medsl
 2024-VT-attorney_general,vt-attorney-general-2024,vt-attorney-general,Attorney General,attorney-general,,D,D,R,R,14,medsl
-2026-VT-attorney_general,vt-attorney-general-2026,vt-attorney-general,Attorney General,attorney-general,,D,D,R,R,14,ap
+2026-VT-attorney_general,vt-attorney-general-2026,vt-attorney-general,Attorney General,attorney-general,,D,D,R,R,14,state
 2012-VT-auditor,vt-auditor-of-accounts-2012,vt-auditor-of-accounts,Auditor of Accounts,auditor-of-accounts,,D,D/P,R,R,14,heda
 2014-VT-auditor,vt-auditor-of-accounts-2014,vt-auditor-of-accounts,Auditor of Accounts,auditor-of-accounts,,D,D/P,,,14,openelections
 2016-VT-auditor,vt-auditor-of-accounts-2016,vt-auditor-of-accounts,Auditor of Accounts,auditor-of-accounts,,D,D/P,R,R,14,medsl
@@ -797,7 +797,7 @@ standard_race_id,race_id,seat_id,office,office_slug,seat,dem_party,dem_party_lab
 2020-VT-auditor,vt-auditor-of-accounts-2020,vt-auditor-of-accounts,Auditor of Accounts,auditor-of-accounts,,D,D/P,I,P,14,medsl
 2022-VT-auditor,vt-auditor-of-accounts-2022,vt-auditor-of-accounts,Auditor of Accounts,auditor-of-accounts,,D,D/P,R,R,14,medsl
 2024-VT-auditor,vt-auditor-of-accounts-2024,vt-auditor-of-accounts,Auditor of Accounts,auditor-of-accounts,,D,D/P,R,R,14,medsl
-2026-VT-auditor,vt-auditor-of-accounts-2026,vt-auditor-of-accounts,Auditor of Accounts,auditor-of-accounts,,D,D,R,R,14,civicapi
+2026-VT-auditor,vt-auditor-of-accounts-2026,vt-auditor-of-accounts,Auditor of Accounts,auditor-of-accounts,,D,D,R,R,14,state
 2012-VT-lieutenant_governor,vt-lieutenant-governor-2012,vt-lieutenant-governor,Lieutenant Governor,lieutenant-governor,,D,P/D,R,R,14,openelections
 2014-VT-lieutenant_governor,vt-lieutenant-governor-2014,vt-lieutenant-governor,Lieutenant Governor,lieutenant-governor,,D,P/D,R,R,14,openelections
 2016-VT-lieutenant_governor,vt-lieutenant-governor-2016,vt-lieutenant-governor,Lieutenant Governor,lieutenant-governor,,D,P/D,R,R,14,medsl
@@ -805,7 +805,7 @@ standard_race_id,race_id,seat_id,office,office_slug,seat,dem_party,dem_party_lab
 2020-VT-lieutenant_governor,vt-lieutenant-governor-2020,vt-lieutenant-governor,Lieutenant Governor,lieutenant-governor,,D,D,R,R,14,medsl
 2022-VT-lieutenant_governor,vt-lieutenant-governor-2022,vt-lieutenant-governor,Lieutenant Governor,lieutenant-governor,,D,P/D,R,R,14,medsl
 2024-VT-lieutenant_governor,vt-lieutenant-governor-2024,vt-lieutenant-governor,Lieutenant Governor,lieutenant-governor,,D,P/D,R,R,14,medsl
-2026-VT-lieutenant_governor,vt-lieutenant-governor-2026,vt-lieutenant-governor,Lieutenant Governor,lieutenant-governor,,D,D,R,R,14,ap
+2026-VT-lieutenant_governor,vt-lieutenant-governor-2026,vt-lieutenant-governor,Lieutenant Governor,lieutenant-governor,,D,D,R,R,14,state
 2012-VT-secretary_of_state,vt-secretary-of-state-2012,vt-secretary-of-state,Secretary of State,secretary-of-state,,D,D,I,Liberty Union,14,openelections
 2014-VT-secretary_of_state,vt-secretary-of-state-2014,vt-secretary-of-state,Secretary of State,secretary-of-state,,D,D,I,P,14,openelections
 2016-VT-secretary_of_state,vt-secretary-of-state-2016,vt-secretary-of-state,Secretary of State,secretary-of-state,,D,D,I,Liberty Union,14,medsl
@@ -813,7 +813,7 @@ standard_race_id,race_id,seat_id,office,office_slug,seat,dem_party,dem_party_lab
 2020-VT-secretary_of_state,vt-secretary-of-state-2020,vt-secretary-of-state,Secretary of State,secretary-of-state,,D,D,R,R,14,medsl
 2022-VT-secretary_of_state,vt-secretary-of-state-2022,vt-secretary-of-state,Secretary of State,secretary-of-state,,D,D,R,R,14,medsl
 2024-VT-secretary_of_state,vt-secretary-of-state-2024,vt-secretary-of-state,Secretary of State,secretary-of-state,,D,D,R,R,14,medsl
-2026-VT-secretary_of_state,vt-secretary-of-state-2026,vt-secretary-of-state,Secretary of State,secretary-of-state,,D,D,R,R,14,ap
+2026-VT-secretary_of_state,vt-secretary-of-state-2026,vt-secretary-of-state,Secretary of State,secretary-of-state,,D,D,R,R,14,state
 2012-VT-treasurer,vt-treasurer-2012,vt-treasurer,State Treasurer,treasurer,,D,D,R,R,14,openelections
 2014-VT-treasurer,vt-treasurer-2014,vt-treasurer,State Treasurer,treasurer,,D,D,I,P,14,openelections
 2016-VT-treasurer,vt-treasurer-2016,vt-treasurer,State Treasurer,treasurer,,D,D,I,P,14,medsl
@@ -821,7 +821,7 @@ standard_race_id,race_id,seat_id,office,office_slug,seat,dem_party,dem_party_lab
 2020-VT-treasurer,vt-treasurer-2020,vt-treasurer,State Treasurer,treasurer,,D,D,R,R,14,medsl
 2022-VT-treasurer,vt-treasurer-2022,vt-treasurer,State Treasurer,treasurer,,D,D,R,R,14,medsl
 2024-VT-treasurer,vt-treasurer-2024,vt-treasurer,State Treasurer,treasurer,,D,D,R,R,14,medsl
-2026-VT-treasurer,vt-treasurer-2026,vt-treasurer,State Treasurer,treasurer,,D,D,R,R,14,ap
+2026-VT-treasurer,vt-treasurer-2026,vt-treasurer,State Treasurer,treasurer,,D,D,R,R,14,state
 2012-WA-attorney_general,wa-attorney-general-2012,wa-attorney-general,Attorney General,attorney-general,,D,D,R,R,39,openelections
 2016-WA-attorney_general,wa-attorney-general-2016,wa-attorney-general,Attorney General,attorney-general,,D,D,I,L,39,medsl
 2020-WA-attorney_general,wa-attorney-general-2020,wa-attorney-general,Attorney General,attorney-general,,D,D,R,R,39,medsl
@@ -854,15 +854,15 @@ standard_race_id,race_id,seat_id,office,office_slug,seat,dem_party,dem_party_lab
 2014-WI-attorney_general,wi-attorney-general-2014,wi-attorney-general,Attorney General,attorney-general,,D,D,R,R,72,openelections
 2018-WI-attorney_general,wi-attorney-general-2018,wi-attorney-general,Attorney General,attorney-general,,D,D,R,R,72,medsl
 2022-WI-attorney_general,wi-attorney-general-2022,wi-attorney-general,Attorney General,attorney-general,,D,D,R,R,72,medsl
-2026-WI-attorney_general,wi-attorney-general-2026,wi-attorney-general,Attorney General,attorney-general,,D,D,R,R,72,ap
+2026-WI-attorney_general,wi-attorney-general-2026,wi-attorney-general,Attorney General,attorney-general,,D,D,R,R,72,state
 2014-WI-secretary_of_state,wi-secretary-of-state-2014,wi-secretary-of-state,Secretary of State,secretary-of-state,,D,D,R,R,72,openelections
 2018-WI-secretary_of_state,wi-secretary-of-state-2018,wi-secretary-of-state,Secretary of State,secretary-of-state,,D,D,R,R,72,medsl
 2022-WI-secretary_of_state,wi-secretary-of-state-2022,wi-secretary-of-state,Secretary of State,secretary-of-state,,D,D,R,R,72,medsl
-2026-WI-secretary_of_state,wi-secretary-of-state-2026,wi-secretary-of-state,Secretary of State,secretary-of-state,,D,D,R,R,72,ap
+2026-WI-secretary_of_state,wi-secretary-of-state-2026,wi-secretary-of-state,Secretary of State,secretary-of-state,,D,D,R,R,72,state
 2014-WI-treasurer,wi-treasurer-2014,wi-treasurer,Treasurer,treasurer,,D,D,R,R,72,openelections
 2018-WI-treasurer,wi-treasurer-2018,wi-treasurer,Treasurer,treasurer,,D,D,R,R,72,medsl
 2022-WI-treasurer,wi-treasurer-2022,wi-treasurer,Treasurer,treasurer,,D,D,R,R,72,medsl
-2026-WI-treasurer,wi-treasurer-2026,wi-treasurer,Treasurer,treasurer,,D,D,R,R,72,ap
+2026-WI-treasurer,wi-treasurer-2026,wi-treasurer,Treasurer,treasurer,,D,D,R,R,72,state
 2012-WV-attorney_general,wv-attorney-general-2012,wv-attorney-general,Attorney General,attorney-general,,D,D,R,R,55,heda
 2016-WV-attorney_general,wv-attorney-general-2016,wv-attorney-general,Attorney General,attorney-general,,D,D,R,R,55,medsl
 2020-WV-attorney_general,wv-attorney-general-2020,wv-attorney-general,Attorney General,attorney-general,,D,D,R,R,55,medsl
@@ -886,16 +886,16 @@ standard_race_id,race_id,seat_id,office,office_slug,seat,dem_party,dem_party_lab
 2014-WY-auditor,wy-auditor-2014,wy-auditor,Auditor,auditor,,,,R,R,23,openelections
 2018-WY-auditor,wy-auditor-2018,wy-auditor,Auditor,auditor,,D,D,R,R,23,medsl
 2022-WY-auditor,wy-auditor-2022,wy-auditor,Auditor,auditor,,,,R,R,23,medsl
-2026-WY-auditor,wy-auditor-2026,wy-auditor,Auditor,auditor,,,,R,R,23,openelections
+2026-WY-auditor,wy-auditor-2026,wy-auditor,Auditor,auditor,,,,R,R,23,state
 2014-WY-secretary_of_state,wy-secretary-of-state-2014,wy-secretary-of-state,Secretary of State,secretary-of-state,,I,Constitution,R,R,23,openelections
 2018-WY-secretary_of_state,wy-secretary-of-state-2018,wy-secretary-of-state,Secretary of State,secretary-of-state,,D,D,R,R,23,medsl
 2022-WY-secretary_of_state,wy-secretary-of-state-2022,wy-secretary-of-state,Secretary of State,secretary-of-state,,,,R,R,23,medsl
-2026-WY-secretary_of_state,wy-secretary-of-state-2026,wy-secretary-of-state,Secretary of State,secretary-of-state,,D,D,R,R,23,ap
+2026-WY-secretary_of_state,wy-secretary-of-state-2026,wy-secretary-of-state,Secretary of State,secretary-of-state,,D,D,R,R,23,state
 2014-WY-superintendent,wy-superintendent-of-public-instruction-2014,wy-superintendent-of-public-instruction,Superintendent of Public Instruction,superintendent-of-public-instruction,,D,D,R,R,23,openelections
 2018-WY-superintendent,wy-superintendent-of-public-instruction-2018,wy-superintendent-of-public-instruction,Superintendent of Public Instruction,superintendent-of-public-instruction,,,,R,R,23,medsl
 2022-WY-superintendent,wy-superintendent-of-public-instruction-2022,wy-superintendent-of-public-instruction,Superintendent of Public Instruction,superintendent-of-public-instruction,,D,D,R,R,23,medsl
-2026-WY-superintendent,wy-superintendent-of-public-instruction-2026,wy-superintendent-of-public-instruction,Superintendent of Public Instruction,superintendent-of-public-instruction,,D,D,R,R,23,openelections
+2026-WY-superintendent,wy-superintendent-of-public-instruction-2026,wy-superintendent-of-public-instruction,Superintendent of Public Instruction,superintendent-of-public-instruction,,D,D,R,R,23,state
 2014-WY-treasurer,wy-treasurer-2014,wy-treasurer,Treasurer,treasurer,,,,R,R,23,openelections
 2018-WY-treasurer,wy-treasurer-2018,wy-treasurer,Treasurer,treasurer,,D,D,R,R,23,medsl
 2022-WY-treasurer,wy-treasurer-2022,wy-treasurer,Treasurer,treasurer,,,,R,R,23,medsl
-2026-WY-treasurer,wy-treasurer-2026,wy-treasurer,Treasurer,treasurer,,,,R,R,23,openelections
+2026-WY-treasurer,wy-treasurer-2026,wy-treasurer,Treasurer,treasurer,,,,R,R,23,state

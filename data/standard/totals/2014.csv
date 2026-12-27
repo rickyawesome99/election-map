@@ -10726,11 +10726,11 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2014-VT-state_house-Addison-Rutland,general,alyson-eastman,Alyson Eastman,Alyson Eastman,O,,O,971,,1,klarner_slers
 2014-VT-state_house-Bennington-1,general,bill-botzow,Bill Botzow,Bill Botzow,D,,D,1101,1,1,klarner_slers
 2014-VT-state_house-Bennington-1,general,jim-oconnor,Jim Oconnor,James A. Oconnor,O,,O,249,,,klarner_slers
-2014-VT-state_house-Bennington-2,general,timothy-corcoran,Timothy Corcoran,Timothy R. Corcoran II,D,,D,1632,1,1,klarner_slers
-2014-VT-state_house-Bennington-2,general,mary-morrissey,Mary Morrissey,Mary A. Morrissey,R,,R,1241,1,1,klarner_slers
-2014-VT-state_house-Bennington-2,general,rachael-fields,Rachael Fields,Rachael Fields,D,,D,1156,,1,klarner_slers
-2014-VT-state_house-Bennington-2,general,kiah-morris,Kiah Morris,Kiah Morris,D,,D,873,,1,klarner_slers
-2014-VT-state_house-Bennington-2,general,joann-erenhouse,Joann Erenhouse,Joann Erenhouse,D,,D,797,,,klarner_slers
+2014-VT-state_house-Bennington-2-1,general,timothy-corcoran,Timothy Corcoran,Timothy R. Corcoran II,D,,D,1632,1,1,klarner_slers
+2014-VT-state_house-Bennington-2-1,general,rachael-fields,Rachael Fields,Rachael Fields,D,,D,1156,,1,klarner_slers
+2014-VT-state_house-Bennington-2-2,general,mary-morrissey,Mary Morrissey,Mary A. Morrissey,R,,R,1241,1,1,klarner_slers
+2014-VT-state_house-Bennington-2-2,general,kiah-morris,Kiah Morris,Kiah Morris,D,,D,873,,1,klarner_slers
+2014-VT-state_house-Bennington-2-2,general,joann-erenhouse,Joann Erenhouse,Joann Erenhouse,D,,D,797,,,klarner_slers
 2014-VT-state_house-Bennington-3,general,alice-miller,Alice Miller,Alice Miller,D,,D,823,1,1,klarner_slers
 2014-VT-state_house-Bennington-4,general,cynthia-browning,Cynthia Browning,Cynthia Browning,D,,D,1404,1,1,klarner_slers
 2014-VT-state_house-Bennington-4,general,steve-berry,Steve Berry,Steve Berry,D,,D,1295,,1,klarner_slers
@@ -10758,58 +10758,62 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2014-VT-state_house-Chittenden-3,general,george-till,George Till,George Till,D,,D,1858,1,1,klarner_slers
 2014-VT-state_house-Chittenden-3,general,debbie-rackliff,Debbie Rackliff,Debbie Rackliff,R,,R,1575,,,klarner_slers
 2014-VT-state_house-Chittenden-3,general,kyle-walker-vt,Kyle Walker,Kyle Walker,R,,R,1092,,,klarner_slers
-2014-VT-state_house-Chittenden-4,general,bill-lippert,Bill Lippert,Bill Lippert,D,,D,1214,1,1,klarner_slers
-2014-VT-state_house-Chittenden-4,general,mike-yantachka,Mike Yantachka,Mike Yantachka,D,,D,901,1,1,klarner_slers
-2014-VT-state_house-Chittenden-4,general,ed-stone,Ed Stone,Ed Stone,R,,R,571,,,klarner_slers
-2014-VT-state_house-Chittenden-5,general,kate-webb,Kate Webb,Kate Webb,D,,D,1263,1,1,klarner_slers
-2014-VT-state_house-Chittenden-5,general,joan-lenes,Joan Lenes,Joan G. Lenes,D,,D,1108,1,1,klarner_slers
-2014-VT-state_house-Chittenden-6,general,johannah-donovan,Johannah Donovan,Johannah Leddy Donovan,D,,D,1933,1,1,klarner_slers
-2014-VT-state_house-Chittenden-6,general,mary-sullivan,Mary Sullivan,Mary M. Sullivan,D,,D,1918,,1,klarner_slers
-2014-VT-state_house-Chittenden-6,general,kurt-wright,Kurt Wright,Kurt Wright,R,,R,1598,1,1,klarner_slers
-2014-VT-state_house-Chittenden-6,general,joanna-cole,Joanna Cole,Joanna Cole,D,,D,1265,1,1,klarner_slers
-2014-VT-state_house-Chittenden-6,general,michael-ly,Michael Ly,Michael Ly,R,,R,1217,,,klarner_slers
-2014-VT-state_house-Chittenden-6,general,jill-krowinski,Jill Krowinski,Jill Krowinski,D,,D,1053,1,1,klarner_slers
-2014-VT-state_house-Chittenden-6,general,jean-osullivan,Jean Osullivan,Jean Osullivan,D,,D,977,1,1,klarner_slers
-2014-VT-state_house-Chittenden-6,general,curt-mccormack,Curt McCormack,Curt McCormack,D,,D,958,1,1,klarner_slers
-2014-VT-state_house-Chittenden-6,general,bob-hooper,Bob Hooper,Robert Hooper,D,,D,953,,,klarner_slers
-2014-VT-state_house-Chittenden-6,general,diana-gonzalez,Diana Gonzalez,Diana Gonzalez,D,,D,908,,1,klarner_slers
-2014-VT-state_house-Chittenden-6,general,clement-bissonnette,Clement Bissonnette,Clement J. Bissonnette,D,,D,848,1,1,klarner_slers
-2014-VT-state_house-Chittenden-6,general,kesha-ram,Kesha Ram,Kesha Ram,D,,D,840,1,1,klarner_slers
-2014-VT-state_house-Chittenden-6,general,christopher-pearson,Christopher Pearson,Christopher A. Pearson,O,,O,650,1,1,klarner_slers
-2014-VT-state_house-Chittenden-6,general,robert-millar,Robert Millar,Robert Millar,O,,O,583,,,klarner_slers
-2014-VT-state_house-Chittenden-6,general,scot-shumski,Scot Shumski,Scot Shumski,R,,R,392,,,klarner_slers
-2014-VT-state_house-Chittenden-6,general,barbara-rachelson,Barbara Rachelson,Barbara Rachelson,D,,D,283,1,1,klarner_slers
-2014-VT-state_house-Chittenden-7,general,ann-pugh,Ann Pugh,Ann Pugh,D,,D,1202,1,1,klarner_slers
-2014-VT-state_house-Chittenden-7,general,maida-townsend,Maida Townsend,Maida F. Townsend,D,,D,1062,1,1,klarner_slers
-2014-VT-state_house-Chittenden-7,general,martin-lalonde,Martin LaLonde,Martin Lalonde,D,,D,1059,,1,klarner_slers
-2014-VT-state_house-Chittenden-7,general,helen-head,Helen Head,Helen Head,D,,D,992,1,1,klarner_slers
-2014-VT-state_house-Chittenden-8,general,linda-myers,Linda Myers,Linda K. Myers,R,,R,1730,1,1,klarner_slers
-2014-VT-state_house-Chittenden-8,general,tim-jerman,Tim Jerman,Tim Jerman,D,,D,1473,1,1,klarner_slers
-2014-VT-state_house-Chittenden-8,general,debbie-evans,Debbie Evans,Debbie Evans,D,,D,1462,1,1,klarner_slers
-2014-VT-state_house-Chittenden-8,general,paul-dame,Paul Dame,Paul Dame,R,,R,1399,,1,klarner_slers
-2014-VT-state_house-Chittenden-8,general,tim-allard,Tim Allard,Tim Allard,R,,R,1371,,,klarner_slers
-2014-VT-state_house-Chittenden-8,general,linda-waite-simpson,Linda Waite-Simpson,Linda Waite-Simpson,D,,D,1311,1,,klarner_slers
-2014-VT-state_house-Chittenden-8,general,robert-bancroft,Robert Bancroft,Robert L. Bancroft,R,,R,905,,1,klarner_slers
-2014-VT-state_house-Chittenden-8,general,liz-subin,Liz Subin,Liz Subin,D,,D,728,,,klarner_slers
-2014-VT-state_house-Chittenden-8,general,varpilah-chase,Varpilah Chase,Varpilah Chase,O,,O,466,,,klarner_slers
-2014-VT-state_house-Chittenden-9,general,pat-brennan,Pat Brennan,Patrick Brennan,R,,R,1608,1,1,klarner_slers
-2014-VT-state_house-Chittenden-9,general,maureen-dakin,Maureen Dakin,Maureen P. Dakin,D,,D,1140,,1,klarner_slers
-2014-VT-state_house-Chittenden-9,general,pam-loranger,Pam Loranger,Pam Loranger,R,,R,1035,,,klarner_slers
-2014-VT-state_house-Chittenden-9,general,jim-condon,Jim Condon,Jim Condon,D,,D,1024,1,1,klarner_slers
-2014-VT-state_house-Chittenden-9,general,joey-purvis,Joey Purvis,Joey A. Purvis,R,,R,897,,1,klarner_slers
-2014-VT-state_house-Chittenden-9,general,curt-taylor,Curt Taylor,Curt Taylor,D,,D,857,,,klarner_slers
-2014-VT-state_house-Chittenden-9,general,kristy-spengler,Kristy Spengler,Kristy Spengler,D,,D,823,1,,klarner_slers
-2014-VT-state_house-Chittenden-9,general,lane-esden,Lane Esden,Lane Esden,R,,R,513,,,klarner_slers
+2014-VT-state_house-Chittenden-4-1,general,mike-yantachka,Mike Yantachka,Mike Yantachka,D,,D,901,1,1,klarner_slers
+2014-VT-state_house-Chittenden-4-1,general,ed-stone,Ed Stone,Ed Stone,R,,R,571,,,klarner_slers
+2014-VT-state_house-Chittenden-4-2,general,bill-lippert,Bill Lippert,Bill Lippert,D,,D,1214,1,1,klarner_slers
+2014-VT-state_house-Chittenden-5-1,general,kate-webb,Kate Webb,Kate Webb,D,,D,1263,1,1,klarner_slers
+2014-VT-state_house-Chittenden-5-2,general,joan-lenes,Joan Lenes,Joan G. Lenes,D,,D,1108,1,1,klarner_slers
+2014-VT-state_house-Chittenden-6-1,general,kurt-wright,Kurt Wright,Kurt Wright,R,,R,1598,1,1,klarner_slers
+2014-VT-state_house-Chittenden-6-1,general,joanna-cole,Joanna Cole,Joanna Cole,D,,D,1265,1,1,klarner_slers
+2014-VT-state_house-Chittenden-6-1,general,michael-ly,Michael Ly,Michael Ly,R,,R,1217,,,klarner_slers
+2014-VT-state_house-Chittenden-6-1,general,bob-hooper,Bob Hooper,Robert Hooper,D,,D,953,,,klarner_slers
+2014-VT-state_house-Chittenden-6-1,general,loyal-ploof,Loyal Ploof,Loyal Ploof,O,,O,68,,,klarner_slers
+2014-VT-state_house-Chittenden-6-1,general,roy-collette,Roy Collette,Roy Collette,O,,O,49,,,klarner_slers
+2014-VT-state_house-Chittenden-6-2,general,jean-osullivan,Jean Osullivan,Jean Osullivan,D,,D,977,1,1,klarner_slers
+2014-VT-state_house-Chittenden-6-2,general,scot-shumski,Scot Shumski,Scot Shumski,R,,R,392,,,klarner_slers
+2014-VT-state_house-Chittenden-6-3,general,jill-krowinski,Jill Krowinski,Jill Krowinski,D,,D,1053,1,1,klarner_slers
+2014-VT-state_house-Chittenden-6-3,general,curt-mccormack,Curt McCormack,Curt McCormack,D,,D,958,1,1,klarner_slers
+2014-VT-state_house-Chittenden-6-4,general,kesha-ram,Kesha Ram,Kesha Ram,D,,D,840,1,1,klarner_slers
+2014-VT-state_house-Chittenden-6-4,general,christopher-pearson,Christopher Pearson,Christopher A. Pearson,O,,O,650,1,1,klarner_slers
+2014-VT-state_house-Chittenden-6-5,general,johannah-donovan,Johannah Donovan,Johannah Leddy Donovan,D,,D,1933,1,1,klarner_slers
+2014-VT-state_house-Chittenden-6-5,general,mary-sullivan,Mary Sullivan,Mary M. Sullivan,D,,D,1918,,1,klarner_slers
+2014-VT-state_house-Chittenden-6-6,general,barbara-rachelson,Barbara Rachelson,Barbara Rachelson,D,,D,283,1,1,klarner_slers
+2014-VT-state_house-Chittenden-6-7,general,diana-gonzalez,Diana Gonzalez,Diana Gonzalez,D,,D,908,,1,klarner_slers
+2014-VT-state_house-Chittenden-6-7,general,clement-bissonnette,Clement Bissonnette,Clement J. Bissonnette,D,,D,848,1,1,klarner_slers
+2014-VT-state_house-Chittenden-6-7,general,robert-millar,Robert Millar,Robert Millar,O,,O,583,,,klarner_slers
+2014-VT-state_house-Chittenden-7-1,general,martin-lalonde,Martin LaLonde,Martin Lalonde,D,,D,1059,,1,klarner_slers
+2014-VT-state_house-Chittenden-7-2,general,ann-pugh,Ann Pugh,Ann Pugh,D,,D,1202,1,1,klarner_slers
+2014-VT-state_house-Chittenden-7-3,general,helen-head,Helen Head,Helen Head,D,,D,992,1,1,klarner_slers
+2014-VT-state_house-Chittenden-7-4,general,maida-townsend,Maida Townsend,Maida F. Townsend,D,,D,1062,1,1,klarner_slers
+2014-VT-state_house-Chittenden-8-1,general,linda-myers,Linda Myers,Linda K. Myers,R,,R,1730,1,1,klarner_slers
+2014-VT-state_house-Chittenden-8-1,general,debbie-evans,Debbie Evans,Debbie Evans,D,,D,1462,1,1,klarner_slers
+2014-VT-state_house-Chittenden-8-1,general,varpilah-chase,Varpilah Chase,Varpilah Chase,O,,O,466,,,klarner_slers
+2014-VT-state_house-Chittenden-8-2,general,tim-jerman,Tim Jerman,Tim Jerman,D,,D,1473,1,1,klarner_slers
+2014-VT-state_house-Chittenden-8-2,general,paul-dame,Paul Dame,Paul Dame,R,,R,1399,,1,klarner_slers
+2014-VT-state_house-Chittenden-8-2,general,tim-allard,Tim Allard,Tim Allard,R,,R,1371,,,klarner_slers
+2014-VT-state_house-Chittenden-8-2,general,linda-waite-simpson,Linda Waite-Simpson,Linda Waite-Simpson,D,,D,1311,1,,klarner_slers
+2014-VT-state_house-Chittenden-8-2,general,lillith-soleil,Lillith Soleil,Lillith Soleil,O,,O,67,,,klarner_slers
+2014-VT-state_house-Chittenden-8-3,general,robert-bancroft,Robert Bancroft,Robert L. Bancroft,R,,R,905,,1,klarner_slers
+2014-VT-state_house-Chittenden-8-3,general,liz-subin,Liz Subin,Liz Subin,D,,D,728,,,klarner_slers
+2014-VT-state_house-Chittenden-9-1,general,jim-condon,Jim Condon,Jim Condon,D,,D,1024,1,1,klarner_slers
+2014-VT-state_house-Chittenden-9-1,general,joey-purvis,Joey Purvis,Joey A. Purvis,R,,R,897,,1,klarner_slers
+2014-VT-state_house-Chittenden-9-1,general,curt-taylor,Curt Taylor,Curt Taylor,D,,D,857,,,klarner_slers
+2014-VT-state_house-Chittenden-9-1,general,lane-esden,Lane Esden,Lane Esden,R,,R,513,,,klarner_slers
+2014-VT-state_house-Chittenden-9-2,general,pat-brennan,Pat Brennan,Patrick Brennan,R,,R,1608,1,1,klarner_slers
+2014-VT-state_house-Chittenden-9-2,general,maureen-dakin,Maureen Dakin,Maureen P. Dakin,D,,D,1140,,1,klarner_slers
+2014-VT-state_house-Chittenden-9-2,general,pam-loranger,Pam Loranger,Pam Loranger,R,,R,1035,,,klarner_slers
+2014-VT-state_house-Chittenden-9-2,general,kristy-spengler,Kristy Spengler,Kristy Spengler,D,,D,823,1,,klarner_slers
+2014-VT-state_house-Chittenden-9-2,general,dana-rushford,Dana Rushford,Dana Rushford,O,,O,90,,,klarner_slers
 2014-VT-state_house-Essex-Caledonia,general,connie-quimby,Connie Quimby,Connie Quimby,R,,R,848,1,1,klarner_slers
 2014-VT-state_house-Franklin-1,general,carolyn-branagan,Carolyn Branagan,Carolyn Whitney Branagan,R,,R,1216,1,1,klarner_slers
 2014-VT-state_house-Franklin-2,general,barbara-murphy,Barbara Murphy,Barbara S. Murphy,O,,O,586,,1,klarner_slers
 2014-VT-state_house-Franklin-2,general,chris-santee,Chris Santee,Chris Santee,R,,R,571,,,klarner_slers
 2014-VT-state_house-Franklin-2,general,bob-shea,Bob Shea,Bob Shea,O,,O,228,,,klarner_slers
-2014-VT-state_house-Franklin-3,general,corey-parent,Corey Parent,Corey Parent,R,,R,1348,,1,klarner_slers
-2014-VT-state_house-Franklin-3,general,lynn-dickinson,Lynn Dickinson,Eileen Dickinson,R,,R,1120,1,1,klarner_slers
-2014-VT-state_house-Franklin-3,general,kathleen-keenan,Kathleen Keenan,Kathleen C. Keenan,D,,D,981,1,1,klarner_slers
-2014-VT-state_house-Franklin-3,general,mike-mccarthy,Mike McCarthy,Mike McCarthy,D,,D,923,1,,klarner_slers
-2014-VT-state_house-Franklin-3,general,claude-bouchard,Claude Bouchard,Claude Bouchard,R,,R,742,,,klarner_slers
+2014-VT-state_house-Franklin-3-1,general,corey-parent,Corey Parent,Corey Parent,R,,R,1348,,1,klarner_slers
+2014-VT-state_house-Franklin-3-1,general,kathleen-keenan,Kathleen Keenan,Kathleen C. Keenan,D,,D,981,1,1,klarner_slers
+2014-VT-state_house-Franklin-3-1,general,mike-mccarthy,Mike McCarthy,Mike McCarthy,D,,D,923,1,,klarner_slers
+2014-VT-state_house-Franklin-3-1,general,claude-bouchard,Claude Bouchard,Claude Bouchard,R,,R,742,,,klarner_slers
+2014-VT-state_house-Franklin-3-2,general,lynn-dickinson,Lynn Dickinson,Eileen Dickinson,R,,R,1120,1,1,klarner_slers
 2014-VT-state_house-Franklin-4,general,brian-savage,Brian Savage,Brian K. Savage,R,,R,1373,1,1,klarner_slers
 2014-VT-state_house-Franklin-4,general,marianna-gamache,Marianna Gamache,Marianna Gamache,R,,R,1049,,1,klarner_slers
 2014-VT-state_house-Franklin-4,general,michel-consejo,Michel Consejo,Michel Consejo,D,,D,1000,1,,klarner_slers
@@ -10857,13 +10861,13 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2014-VT-state_house-Rutland-3,general,robert-helm,Robert Helm,Robert Helm,R,,R,1510,1,1,klarner_slers
 2014-VT-state_house-Rutland-4,general,thomas-terenzini,Thomas Terenzini,Thomas P. Terenzini,R,,R,1021,1,1,klarner_slers
 2014-VT-state_house-Rutland-4,general,lori-mesli,Lori Mesli,Lori A. Mesli,D,,D,578,,,klarner_slers
-2014-VT-state_house-Rutland-5,general,peter-fagan,Peter Fagan,Peter Fagan,R,,R,981,1,1,klarner_slers
-2014-VT-state_house-Rutland-5,general,larry-cupoli,Larry Cupoli,Larry Cupoli,R,,R,956,1,1,klarner_slers
-2014-VT-state_house-Rutland-5,general,douglas-gage,Douglas Gage,Douglas Gage,R,,R,633,1,1,klarner_slers
-2014-VT-state_house-Rutland-5,general,james-candon,James Candon,James P. Candon,D,,D,494,,,klarner_slers
-2014-VT-state_house-Rutland-5,general,sherri-durgin-campbell,Sherri Durgin-Campbell,Sherri Durgin-Campbell,D,,D,433,,,klarner_slers
-2014-VT-state_house-Rutland-5,general,herb-russell,Herb Russell,Herb Russell,D,,D,371,1,1,klarner_slers
-2014-VT-state_house-Rutland-5,general,john-mattison,John Mattison,John E. Mattison Jr.,R,,R,299,,,klarner_slers
+2014-VT-state_house-Rutland-5-1,general,peter-fagan,Peter Fagan,Peter Fagan,R,,R,981,1,1,klarner_slers
+2014-VT-state_house-Rutland-5-1,general,james-candon,James Candon,James P. Candon,D,,D,494,,,klarner_slers
+2014-VT-state_house-Rutland-5-2,general,larry-cupoli,Larry Cupoli,Larry Cupoli,R,,R,956,1,1,klarner_slers
+2014-VT-state_house-Rutland-5-3,general,herb-russell,Herb Russell,Herb Russell,D,,D,371,1,1,klarner_slers
+2014-VT-state_house-Rutland-5-3,general,john-mattison,John Mattison,John E. Mattison Jr.,R,,R,299,,,klarner_slers
+2014-VT-state_house-Rutland-5-4,general,douglas-gage,Douglas Gage,Douglas Gage,R,,R,633,1,1,klarner_slers
+2014-VT-state_house-Rutland-5-4,general,sherri-durgin-campbell,Sherri Durgin-Campbell,Sherri Durgin-Campbell,D,,D,433,,,klarner_slers
 2014-VT-state_house-Rutland-6,general,charles-shaw,Charles Shaw,Charles Shaw,R,,R,1918,1,1,klarner_slers
 2014-VT-state_house-Rutland-6,general,stephen-carr,Stephen Carr,Stephen A. Carr,D,,D,1620,1,1,klarner_slers
 2014-VT-state_house-Rutland-Bennington,general,robin-chesnut-tangerman,Robin Chesnut-Tangerman,Robin Chesnut-Tangerman,D,,D,886,,1,klarner_slers
@@ -10898,9 +10902,9 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2014-VT-state_house-Washington-Chittenden,general,tom-stevens,Tom Stevens,Tom Stevens,D,,D,1734,1,1,klarner_slers
 2014-VT-state_house-Washington-Chittenden,general,jerry-mullen,Jerry Mullen,Jerry A. Mullen,O,,O,1173,,,klarner_slers
 2014-VT-state_house-Windham-1,general,michael-hebert,Michael Hebert,Michael Hebert,R,,R,830,1,1,klarner_slers
-2014-VT-state_house-Windham-2,general,tristan-toleno,Tristan Toleno,Tristan Toleno,D,,D,880,1,1,klarner_slers
-2014-VT-state_house-Windham-2,general,valerie-stuart,Valerie Stuart,Valerie A. Stuart,D,,D,865,1,1,klarner_slers
-2014-VT-state_house-Windham-2,general,mollie-burke,Mollie Burke,Mollie S. Burke,D,,D,798,1,1,klarner_slers
+2014-VT-state_house-Windham-2-1,general,valerie-stuart,Valerie Stuart,Valerie A. Stuart,D,,D,865,1,1,klarner_slers
+2014-VT-state_house-Windham-2-2,general,mollie-burke,Mollie Burke,Mollie S. Burke,D,,D,798,1,1,klarner_slers
+2014-VT-state_house-Windham-2-3,general,tristan-toleno,Tristan Toleno,Tristan Toleno,D,,D,880,1,1,klarner_slers
 2014-VT-state_house-Windham-3,general,carolyn-partridge,Carolyn Partridge,Carolyn W. Partridge,D,,D,1404,1,1,klarner_slers
 2014-VT-state_house-Windham-3,general,matthew-trieber,Matthew Trieber,Matthew A. Trieber,D,,D,1230,1,1,klarner_slers
 2014-VT-state_house-Windham-3,general,deborah-wright,Deborah Wright,Deborah Wright,O,,O,438,,,klarner_slers
@@ -10912,13 +10916,13 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2014-VT-state_house-Windsor-1,general,john-bartholomew,John Bartholomew,John Bartholomew,D,,D,1687,1,1,klarner_slers
 2014-VT-state_house-Windsor-2,general,mark-huntley,Mark Huntley,Mark A. Huntley,D,,D,641,1,1,klarner_slers
 2014-VT-state_house-Windsor-2,general,stuart-lindberg,Stuart Lindberg,Stuart Lindberg,O,,O,628,,,klarner_slers
-2014-VT-state_house-Windsor-3,general,alice-emmons,Alice Emmons,Alice M. Emmons,D,,D,1377,1,1,klarner_slers
-2014-VT-state_house-Windsor-3,general,robert-forguites,Robert Forguites,Robert Forguites,D,,D,1284,,1,klarner_slers
-2014-VT-state_house-Windsor-3,general,leigh-dakin,Leigh Dakin,Leigh J. Dakin,D,,D,948,1,1,klarner_slers
-2014-VT-state_house-Windsor-4,general,kevin-christie,Kevin Christie,Kevin Christie,D,,D,1636,1,1,klarner_slers
-2014-VT-state_house-Windsor-4,general,gabrielle-lucke,Gabrielle Lucke,Gabrielle Lucke,D,,D,1507,,1,klarner_slers
-2014-VT-state_house-Windsor-4,general,teo-zagar,Teo Zagar,Teo Zagar,D,,D,938,1,1,klarner_slers
-2014-VT-state_house-Windsor-4,general,scott-woodward,Scott Woodward,Scott D. Woodward,R,,R,584,,,klarner_slers
+2014-VT-state_house-Windsor-3-1,general,leigh-dakin,Leigh Dakin,Leigh J. Dakin,D,,D,948,1,1,klarner_slers
+2014-VT-state_house-Windsor-3-2,general,alice-emmons,Alice Emmons,Alice M. Emmons,D,,D,1377,1,1,klarner_slers
+2014-VT-state_house-Windsor-3-2,general,robert-forguites,Robert Forguites,Robert Forguites,D,,D,1284,,1,klarner_slers
+2014-VT-state_house-Windsor-4-1,general,teo-zagar,Teo Zagar,Teo Zagar,D,,D,938,1,1,klarner_slers
+2014-VT-state_house-Windsor-4-1,general,scott-woodward,Scott Woodward,Scott D. Woodward,R,,R,584,,,klarner_slers
+2014-VT-state_house-Windsor-4-2,general,kevin-christie,Kevin Christie,Kevin Christie,D,,D,1636,1,1,klarner_slers
+2014-VT-state_house-Windsor-4-2,general,gabrielle-lucke,Gabrielle Lucke,Gabrielle Lucke,D,,D,1507,,1,klarner_slers
 2014-VT-state_house-Windsor-5,general,alison-clarkson,Alison Clarkson,Alison H. Clarkson,D,,D,1320,1,1,klarner_slers
 2014-VT-state_house-Windsororange-1,general,sarah-buxton,Sarah Buxton,Sarah E. Buxton,D,,D,743,1,1,klarner_slers
 2014-VT-state_house-Windsororange-1,general,david-ainsworth,David Ainsworth,David M. Ainsworth,R,,R,677,,,klarner_slers

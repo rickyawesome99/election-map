@@ -13,7 +13,8 @@ Writes  data-entry/state-leg-pres-own-precincts/{ST}.json     chamber -> era -> 
         data-entry/state-leg-pres-own-precincts/report.csv    one line per state, chamber and year: taken or why not
 
 A state, chamber and year is taken only when all of these hold (anything else stays on the overlay):
-  - the table's president votes are within 0.5% of the certified total;
+  - the table's president votes are within 0.5% of the certified total, and its other votes (lines that are
+    not votes left out: totals, blank and over votes) are within one point of the certified share;
   - at least 99.5% of them sit on a precinct with exactly one district of the chamber ("exact"), or
     at least 99.5% are placed at all, no more than 2.5% of the state's vote sits on precincts filed
     under two districts, and no district has more than 35% of its vote there ("nearly exact");
@@ -38,9 +39,12 @@ import pandas as pd
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "data-entry", "state-leg-pres-own-precincts")
-YEARS = (2012, 2016)
+YEARS = (2012, 2016, 2020)
 OFFICE = {"house": "SLDL", "senate": "SLDU"}
 MIN_FILE, MIN_EXACT, MAX_MEAN_GAP = 0.005, 0.995, 1.5
+MAX_OTHER_GAP = 0.01  # the table's share of other votes against the certified race's
+# lines of a president contest that are not votes for anyone (found 2026-12-26 in Massachusetts 2016 and Washington 2012)
+NOT_VOTES = re.compile(r"TOTAL VOTES|BALLOTS CAST|TIMES (?:COUNTED|BLANK|OVER)|^BLANKS?$|^(?:OVER|UNDER) ?VOTES?$|REJECTED WRITE|^NO PREFERENCE$|REGISTERED")
 MAX_SPLIT, MAX_DISTRICT_SPLIT = 0.025, 0.35  # the second tier: a little of the vote on precincts filed under two districts
 
 
@@ -74,6 +78,17 @@ def certified():
     return out
 
 
+def certified_other():
+    """The certified race's other votes as a share of all its votes, by (year, state)."""
+    out = {}
+    for y in YEARS:
+        t = pd.read_csv(os.path.join(ROOT, "data", "standard", "totals", f"{y}.csv"), low_memory=False)
+        t = t[t.race_id.str.endswith("-president") & (t["round"] == "general")]
+        for rid, g in t.groupby("race_id"):
+            out[(y, rid.split("-")[1])] = float(g[~g.slot.isin(["D", "R"])].votes.sum()) / float(g.votes.sum())
+    return out
+
+
 def era_for(doc_chamber, year):
     """The era whose lines were in use that year: the earliest boundary vintage not before it."""
     eras = sorted(int(e) for e in doc_chamber if e.isdigit() and int(e) >= year)
@@ -93,7 +108,7 @@ def table(path, cert):
     t["votes"] = pd.to_numeric(t.votes, errors="coerce").fillna(0)
     t["p"] = t.county.astype(str) + "|" + t.jurisdiction.astype(str) + "|" + t.precinct.astype(str)
     t["s"] = t.party.map(slot)
-    pr = t[t.office == "PRES"]
+    pr = t[(t.office == "PRES") & ~t.candidate.astype(str).str.upper().str.strip().str.contains(NOT_VOTES)]
     if pr.empty:
         return None
     if (pr["mode"] == "TOTAL").any() and (pr["mode"] != "TOTAL").any():  # a total line beside the by-mode lines: keep the one set that gives the state
@@ -139,7 +154,7 @@ def vote(d, r, o, split=0.0):
 
 def main():
     write = "--write" in sys.argv
-    cert = certified()
+    cert, cert_other = certified(), certified_other()
     docs, report = collections.defaultdict(lambda: collections.defaultdict(lambda: collections.defaultdict(dict))), []
     for year in YEARS:
         files = collections.defaultdict(list)
@@ -172,7 +187,7 @@ def main():
                     two = float(pv.D.sum() + pv.R.sum())
                     exact = sum(o[3] for o in s.values()) / cert[(year, st)]
                     split = sum(o[4] for o in s.values()) / cert[(year, st)]
-                    cand = dict(f=f, s=s, file=two / cert[(year, st)], exact=exact, split=split)
+                    cand = dict(f=f, s=s, file=two / cert[(year, st)], exact=exact, split=split, other=float(pv.O.sum()) / (two + float(pv.O.sum())) if two else 0.0)
                     score = lambda c: c["exact"] + 0.5 * c["split"] - abs(1 - c["file"])  # noqa: E731
                     if best is None or score(cand) > score(best):
                         best = cand
@@ -188,6 +203,9 @@ def main():
                             on_two_districts=f"{best['split']:.4f}", most_split_district=f"{worst:.2f}")
                 if abs(1 - best["file"]) > MIN_FILE:
                     line["why"] = "the table's president votes are not within 0.5% of the certified total"
+                    continue
+                if abs(best["other"] - cert_other[(year, st)]) > MAX_OTHER_GAP:
+                    line["why"] = f"the table's other votes are not the certified ones ({100 * best['other']:.1f}% of the vote, certified {100 * cert_other[(year, st)]:.1f}%): a margin of all votes would be off"
                     continue
                 tier = "exact" if best["exact"] >= MIN_EXACT else "nearly exact" if best["exact"] + best["split"] >= MIN_EXACT and best["split"] <= MAX_SPLIT and worst <= MAX_DISTRICT_SPLIT else ""
                 if not tier:

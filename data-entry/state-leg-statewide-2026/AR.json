@@ -1,0 +1,2706 @@
+{
+ "house": {
+  "1": {
+   "senate": {
+    "demVotes": 1719,
+    "repVotes": 5190,
+    "othVotes": 318,
+    "totalVotes": 7227,
+    "basis": "population",
+    "splitPct": 20.5,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 1440,
+    "repVotes": 5196,
+    "othVotes": 568,
+    "totalVotes": 7204,
+    "basis": "population",
+    "splitPct": 20.6,
+    "missingPct": 0
+   }
+  },
+  "2": {
+   "senate": {
+    "demVotes": 2304,
+    "repVotes": 6017,
+    "othVotes": 338,
+    "totalVotes": 8659,
+    "basis": "population",
+    "splitPct": 0,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 1919,
+    "repVotes": 6100,
+    "othVotes": 627,
+    "totalVotes": 8646,
+    "basis": "population",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "3": {
+   "senate": {
+    "demVotes": 2598,
+    "repVotes": 7607,
+    "othVotes": 295,
+    "totalVotes": 10500,
+    "basis": "population",
+    "splitPct": 33.6,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 2367,
+    "repVotes": 7717,
+    "othVotes": 426,
+    "totalVotes": 10510,
+    "basis": "population",
+    "splitPct": 33.5,
+    "missingPct": 0
+   }
+  },
+  "4": {
+   "senate": {
+    "demVotes": 2453,
+    "repVotes": 7291,
+    "othVotes": 332,
+    "totalVotes": 10076,
+    "basis": "population",
+    "splitPct": 34.3,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 2195,
+    "repVotes": 7265,
+    "othVotes": 609,
+    "totalVotes": 10069,
+    "basis": "population",
+    "splitPct": 34.2,
+    "missingPct": 0
+   }
+  },
+  "5": {
+   "senate": {
+    "demVotes": 2314,
+    "repVotes": 6591,
+    "othVotes": 373,
+    "totalVotes": 9278,
+    "basis": "population",
+    "splitPct": 12.8,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 2028,
+    "repVotes": 6051,
+    "othVotes": 1178,
+    "totalVotes": 9257,
+    "basis": "population",
+    "splitPct": 12.8,
+    "missingPct": 0
+   }
+  },
+  "6": {
+   "senate": {
+    "demVotes": 3744,
+    "repVotes": 5687,
+    "othVotes": 275,
+    "totalVotes": 9706,
+    "basis": "population",
+    "splitPct": 23.9,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 3521,
+    "repVotes": 5547,
+    "othVotes": 647,
+    "totalVotes": 9715,
+    "basis": "population",
+    "splitPct": 23.8,
+    "missingPct": 0
+   }
+  },
+  "7": {
+   "senate": {
+    "demVotes": 3989,
+    "repVotes": 4672,
+    "othVotes": 249,
+    "totalVotes": 8910,
+    "basis": "population",
+    "splitPct": 0,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 3733,
+    "repVotes": 4777,
+    "othVotes": 415,
+    "totalVotes": 8925,
+    "basis": "population",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "8": {
+   "senate": {
+    "demVotes": 4887,
+    "repVotes": 6726,
+    "othVotes": 403,
+    "totalVotes": 12016,
+    "basis": "population",
+    "splitPct": 0,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 4474,
+    "repVotes": 6993,
+    "othVotes": 542,
+    "totalVotes": 12009,
+    "basis": "population",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "9": {
+   "senate": {
+    "demVotes": 2955,
+    "repVotes": 1217,
+    "othVotes": 98,
+    "totalVotes": 4270,
+    "basis": "population",
+    "splitPct": 0,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 2837,
+    "repVotes": 1257,
+    "othVotes": 169,
+    "totalVotes": 4263,
+    "basis": "population",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "10": {
+   "senate": {
+    "demVotes": 6303,
+    "repVotes": 5214,
+    "othVotes": 326,
+    "totalVotes": 11843,
+    "basis": "population",
+    "splitPct": 0,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 5769,
+    "repVotes": 5568,
+    "othVotes": 485,
+    "totalVotes": 11822,
+    "basis": "population",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "11": {
+   "senate": {
+    "demVotes": 3487,
+    "repVotes": 2829,
+    "othVotes": 148,
+    "totalVotes": 6464,
+    "basis": "population",
+    "splitPct": 0,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 3281,
+    "repVotes": 2902,
+    "othVotes": 273,
+    "totalVotes": 6456,
+    "basis": "population",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "12": {
+   "senate": {
+    "demVotes": 4900,
+    "repVotes": 8369,
+    "othVotes": 460,
+    "totalVotes": 13729,
+    "basis": "population",
+    "splitPct": 0,
+    "missingPct": 4.7
+   },
+   "governor": {
+    "demVotes": 4450,
+    "repVotes": 8686,
+    "othVotes": 580,
+    "totalVotes": 13716,
+    "basis": "population",
+    "splitPct": 0,
+    "missingPct": 4.7
+   }
+  },
+  "13": {
+   "senate": {
+    "demVotes": 4657,
+    "repVotes": 3369,
+    "othVotes": 229,
+    "totalVotes": 8255,
+    "basis": "population",
+    "splitPct": 0,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 4375,
+    "repVotes": 3560,
+    "othVotes": 300,
+    "totalVotes": 8235,
+    "basis": "population",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "14": {
+   "senate": {
+    "demVotes": 5243,
+    "repVotes": 4810,
+    "othVotes": 316,
+    "totalVotes": 10369,
+    "basis": "population",
+    "splitPct": 0,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 4866,
+    "repVotes": 5032,
+    "othVotes": 477,
+    "totalVotes": 10375,
+    "basis": "population",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "15": {
+   "senate": {
+    "demVotes": 4469,
+    "repVotes": 3413,
+    "othVotes": 217,
+    "totalVotes": 8099,
+    "basis": "population",
+    "splitPct": 0.2,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 4219,
+    "repVotes": 3575,
+    "othVotes": 320,
+    "totalVotes": 8114,
+    "basis": "population",
+    "splitPct": 0.2,
+    "missingPct": 0
+   }
+  },
+  "16": {
+   "senate": {
+    "demVotes": 5743,
+    "repVotes": 6631,
+    "othVotes": 380,
+    "totalVotes": 12754,
+    "basis": "population",
+    "splitPct": 2.8,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 5185,
+    "repVotes": 6981,
+    "othVotes": 587,
+    "totalVotes": 12753,
+    "basis": "population",
+    "splitPct": 2.8,
+    "missingPct": 0
+   }
+  },
+  "17": {
+   "senate": {
+    "demVotes": 2949,
+    "repVotes": 5961,
+    "othVotes": 337,
+    "totalVotes": 9247,
+    "basis": "population",
+    "splitPct": 0,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 2612,
+    "repVotes": 6174,
+    "othVotes": 477,
+    "totalVotes": 9263,
+    "basis": "population",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "18": {
+   "senate": {
+    "demVotes": 5430,
+    "repVotes": 5385,
+    "othVotes": 332,
+    "totalVotes": 11147,
+    "basis": "population",
+    "splitPct": 3,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 4970,
+    "repVotes": 5569,
+    "othVotes": 600,
+    "totalVotes": 11139,
+    "basis": "population",
+    "splitPct": 3,
+    "missingPct": 0
+   }
+  },
+  "19": {
+   "senate": {
+    "demVotes": 5333,
+    "repVotes": 3803,
+    "othVotes": 185,
+    "totalVotes": 9321,
+    "basis": "population",
+    "splitPct": 1.1,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 4922,
+    "repVotes": 3945,
+    "othVotes": 440,
+    "totalVotes": 9307,
+    "basis": "population",
+    "splitPct": 1.1,
+    "missingPct": 0
+   }
+  },
+  "20": {
+   "senate": {
+    "demVotes": 8844,
+    "repVotes": 3838,
+    "othVotes": 236,
+    "totalVotes": 12918,
+    "basis": "population",
+    "splitPct": 21,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 8160,
+    "repVotes": 4110,
+    "othVotes": 593,
+    "totalVotes": 12863,
+    "basis": "population",
+    "splitPct": 21.1,
+    "missingPct": 0
+   }
+  },
+  "21": {
+   "senate": {
+    "demVotes": 5730,
+    "repVotes": 880,
+    "othVotes": 107,
+    "totalVotes": 6717,
+    "basis": "population",
+    "splitPct": 0,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 5428,
+    "repVotes": 948,
+    "othVotes": 317,
+    "totalVotes": 6693,
+    "basis": "population",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "22": {
+   "senate": {
+    "demVotes": 5573,
+    "repVotes": 3263,
+    "othVotes": 242,
+    "totalVotes": 9078,
+    "basis": "population",
+    "splitPct": 1,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 5142,
+    "repVotes": 3386,
+    "othVotes": 535,
+    "totalVotes": 9063,
+    "basis": "population",
+    "splitPct": 1,
+    "missingPct": 0
+   }
+  },
+  "23": {
+   "senate": {
+    "demVotes": 4651,
+    "repVotes": 5921,
+    "othVotes": 354,
+    "totalVotes": 10926,
+    "basis": "population",
+    "splitPct": 11.3,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 4131,
+    "repVotes": 6027,
+    "othVotes": 761,
+    "totalVotes": 10919,
+    "basis": "population",
+    "splitPct": 11.2,
+    "missingPct": 0
+   }
+  },
+  "24": {
+   "senate": {
+    "demVotes": 2069,
+    "repVotes": 6227,
+    "othVotes": 342,
+    "totalVotes": 8638,
+    "basis": "population",
+    "splitPct": 42,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 1795,
+    "repVotes": 6055,
+    "othVotes": 789,
+    "totalVotes": 8639,
+    "basis": "population",
+    "splitPct": 41.9,
+    "missingPct": 0
+   }
+  },
+  "25": {
+   "senate": {
+    "demVotes": 4303,
+    "repVotes": 6609,
+    "othVotes": 442,
+    "totalVotes": 11354,
+    "basis": "population",
+    "splitPct": 13.3,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 3786,
+    "repVotes": 6583,
+    "othVotes": 973,
+    "totalVotes": 11342,
+    "basis": "population",
+    "splitPct": 13.3,
+    "missingPct": 0
+   }
+  },
+  "26": {
+   "senate": {
+    "demVotes": 2412,
+    "repVotes": 5867,
+    "othVotes": 428,
+    "totalVotes": 8707,
+    "basis": "population",
+    "splitPct": 4.5,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 1928,
+    "repVotes": 5380,
+    "othVotes": 1400,
+    "totalVotes": 8708,
+    "basis": "population",
+    "splitPct": 4.5,
+    "missingPct": 0
+   }
+  },
+  "27": {
+   "senate": {
+    "demVotes": 2346,
+    "repVotes": 7911,
+    "othVotes": 512,
+    "totalVotes": 10769,
+    "basis": "population",
+    "splitPct": 7.9,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 1998,
+    "repVotes": 7377,
+    "othVotes": 1351,
+    "totalVotes": 10726,
+    "basis": "population",
+    "splitPct": 7.9,
+    "missingPct": 0
+   }
+  },
+  "28": {
+   "senate": {
+    "demVotes": 1699,
+    "repVotes": 5916,
+    "othVotes": 320,
+    "totalVotes": 7935,
+    "basis": "population",
+    "splitPct": 9.2,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 1429,
+    "repVotes": 5910,
+    "othVotes": 618,
+    "totalVotes": 7957,
+    "basis": "population",
+    "splitPct": 9.1,
+    "missingPct": 0
+   }
+  },
+  "29": {
+   "senate": {
+    "demVotes": 2422,
+    "repVotes": 4992,
+    "othVotes": 312,
+    "totalVotes": 7726,
+    "basis": "population",
+    "splitPct": 23.7,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 2213,
+    "repVotes": 4860,
+    "othVotes": 659,
+    "totalVotes": 7732,
+    "basis": "population",
+    "splitPct": 23.7,
+    "missingPct": 0
+   }
+  },
+  "30": {
+   "senate": {
+    "demVotes": 2297,
+    "repVotes": 4984,
+    "othVotes": 310,
+    "totalVotes": 7591,
+    "basis": "population",
+    "splitPct": 27.8,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 2005,
+    "repVotes": 4976,
+    "othVotes": 602,
+    "totalVotes": 7583,
+    "basis": "population",
+    "splitPct": 27.8,
+    "missingPct": 0
+   }
+  },
+  "31": {
+   "senate": {
+    "demVotes": 2054,
+    "repVotes": 4678,
+    "othVotes": 278,
+    "totalVotes": 7010,
+    "basis": "population",
+    "splitPct": 34.2,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 1812,
+    "repVotes": 4708,
+    "othVotes": 482,
+    "totalVotes": 7002,
+    "basis": "population",
+    "splitPct": 34.2,
+    "missingPct": 0
+   }
+  },
+  "32": {
+   "senate": {
+    "demVotes": 3471,
+    "repVotes": 3335,
+    "othVotes": 218,
+    "totalVotes": 7024,
+    "basis": "population",
+    "splitPct": 32.7,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 3186,
+    "repVotes": 3424,
+    "othVotes": 404,
+    "totalVotes": 7014,
+    "basis": "population",
+    "splitPct": 32.7,
+    "missingPct": 0
+   }
+  },
+  "33": {
+   "senate": {
+    "demVotes": 2162,
+    "repVotes": 4655,
+    "othVotes": 273,
+    "totalVotes": 7090,
+    "basis": "population",
+    "splitPct": 9.1,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 1851,
+    "repVotes": 4738,
+    "othVotes": 497,
+    "totalVotes": 7086,
+    "basis": "population",
+    "splitPct": 9.1,
+    "missingPct": 0
+   }
+  },
+  "34": {
+   "senate": {
+    "demVotes": 3008,
+    "repVotes": 2452,
+    "othVotes": 175,
+    "totalVotes": 5635,
+    "basis": "population",
+    "splitPct": 17,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 2937,
+    "repVotes": 2512,
+    "othVotes": 223,
+    "totalVotes": 5672,
+    "basis": "population",
+    "splitPct": 17,
+    "missingPct": 0
+   }
+  },
+  "35": {
+   "senate": {
+    "demVotes": 4277,
+    "repVotes": 2796,
+    "othVotes": 166,
+    "totalVotes": 7239,
+    "basis": "population",
+    "splitPct": 16,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 4150,
+    "repVotes": 2859,
+    "othVotes": 268,
+    "totalVotes": 7277,
+    "basis": "population",
+    "splitPct": 15.6,
+    "missingPct": 0
+   }
+  },
+  "36": {
+   "senate": {
+    "demVotes": 2339,
+    "repVotes": 2872,
+    "othVotes": 198,
+    "totalVotes": 5409,
+    "basis": "population",
+    "splitPct": 18.4,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 2155,
+    "repVotes": 2850,
+    "othVotes": 386,
+    "totalVotes": 5391,
+    "basis": "population",
+    "splitPct": 18.4,
+    "missingPct": 0
+   }
+  },
+  "37": {
+   "senate": {
+    "demVotes": 3068,
+    "repVotes": 5012,
+    "othVotes": 314,
+    "totalVotes": 8394,
+    "basis": "population",
+    "splitPct": 23.5,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 2751,
+    "repVotes": 4685,
+    "othVotes": 977,
+    "totalVotes": 8413,
+    "basis": "population",
+    "splitPct": 23.5,
+    "missingPct": 0
+   }
+  },
+  "38": {
+   "senate": {
+    "demVotes": 2950,
+    "repVotes": 5289,
+    "othVotes": 323,
+    "totalVotes": 8562,
+    "basis": "population",
+    "splitPct": 20.8,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 2574,
+    "repVotes": 5314,
+    "othVotes": 656,
+    "totalVotes": 8544,
+    "basis": "population",
+    "splitPct": 20.8,
+    "missingPct": 0
+   }
+  },
+  "39": {
+   "senate": {
+    "demVotes": 1814,
+    "repVotes": 4962,
+    "othVotes": 244,
+    "totalVotes": 7020,
+    "basis": "population",
+    "splitPct": 9.8,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 1522,
+    "repVotes": 4886,
+    "othVotes": 606,
+    "totalVotes": 7014,
+    "basis": "population",
+    "splitPct": 9.8,
+    "missingPct": 0
+   }
+  },
+  "40": {
+   "senate": {
+    "demVotes": 1922,
+    "repVotes": 5413,
+    "othVotes": 293,
+    "totalVotes": 7628,
+    "basis": "population",
+    "splitPct": 3.1,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 1649,
+    "repVotes": 5308,
+    "othVotes": 667,
+    "totalVotes": 7624,
+    "basis": "population",
+    "splitPct": 3.1,
+    "missingPct": 0
+   }
+  },
+  "41": {
+   "senate": {
+    "demVotes": 2395,
+    "repVotes": 8860,
+    "othVotes": 445,
+    "totalVotes": 11700,
+    "basis": "population",
+    "splitPct": 2.3,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 2016,
+    "repVotes": 8857,
+    "othVotes": 827,
+    "totalVotes": 11700,
+    "basis": "population",
+    "splitPct": 2.3,
+    "missingPct": 0
+   }
+  },
+  "42": {
+   "senate": {
+    "demVotes": 2754,
+    "repVotes": 8046,
+    "othVotes": 443,
+    "totalVotes": 11243,
+    "basis": "population",
+    "splitPct": 8.8,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 2294,
+    "repVotes": 7943,
+    "othVotes": 1003,
+    "totalVotes": 11240,
+    "basis": "population",
+    "splitPct": 8.8,
+    "missingPct": 0
+   }
+  },
+  "43": {
+   "senate": {
+    "demVotes": 3037,
+    "repVotes": 6231,
+    "othVotes": 412,
+    "totalVotes": 9680,
+    "basis": "population",
+    "splitPct": 7.6,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 2650,
+    "repVotes": 5920,
+    "othVotes": 1108,
+    "totalVotes": 9678,
+    "basis": "population",
+    "splitPct": 7.6,
+    "missingPct": 0
+   }
+  },
+  "44": {
+   "senate": {
+    "demVotes": 1978,
+    "repVotes": 6129,
+    "othVotes": 255,
+    "totalVotes": 8362,
+    "basis": "population",
+    "splitPct": 0.5,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 1736,
+    "repVotes": 5944,
+    "othVotes": 656,
+    "totalVotes": 8336,
+    "basis": "population",
+    "splitPct": 0.5,
+    "missingPct": 0
+   }
+  },
+  "45": {
+   "senate": {
+    "demVotes": 2574,
+    "repVotes": 5373,
+    "othVotes": 383,
+    "totalVotes": 8330,
+    "basis": "population",
+    "splitPct": 9.4,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 2173,
+    "repVotes": 5071,
+    "othVotes": 1086,
+    "totalVotes": 8330,
+    "basis": "population",
+    "splitPct": 9.4,
+    "missingPct": 0
+   }
+  },
+  "46": {
+   "senate": {
+    "demVotes": 2169,
+    "repVotes": 5710,
+    "othVotes": 655,
+    "totalVotes": 8534,
+    "basis": "population",
+    "splitPct": 1.7,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 1288,
+    "repVotes": 4322,
+    "othVotes": 2935,
+    "totalVotes": 8545,
+    "basis": "population",
+    "splitPct": 1.7,
+    "missingPct": 0
+   }
+  },
+  "47": {
+   "senate": {
+    "demVotes": 2149,
+    "repVotes": 6910,
+    "othVotes": 473,
+    "totalVotes": 9532,
+    "basis": "population",
+    "splitPct": 0,
+    "missingPct": 2.3
+   },
+   "governor": {
+    "demVotes": 1748,
+    "repVotes": 6325,
+    "othVotes": 1503,
+    "totalVotes": 9576,
+    "basis": "population",
+    "splitPct": 0,
+    "missingPct": 2.3
+   }
+  },
+  "48": {
+   "senate": {
+    "demVotes": 2000,
+    "repVotes": 3908,
+    "othVotes": 239,
+    "totalVotes": 6147,
+    "basis": "population",
+    "splitPct": 17,
+    "missingPct": 7
+   },
+   "governor": {
+    "demVotes": 1777,
+    "repVotes": 3829,
+    "othVotes": 536,
+    "totalVotes": 6142,
+    "basis": "population",
+    "splitPct": 17,
+    "missingPct": 7
+   }
+  },
+  "49": {
+   "senate": {
+    "demVotes": 1567,
+    "repVotes": 843,
+    "othVotes": 90,
+    "totalVotes": 2500,
+    "basis": "population",
+    "splitPct": 0,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 1441,
+    "repVotes": 830,
+    "othVotes": 225,
+    "totalVotes": 2496,
+    "basis": "population",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "50": {
+   "senate": {
+    "demVotes": 5739,
+    "repVotes": 5661,
+    "othVotes": 457,
+    "totalVotes": 11857,
+    "basis": "population",
+    "splitPct": 0,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 5163,
+    "repVotes": 5629,
+    "othVotes": 1113,
+    "totalVotes": 11905,
+    "basis": "population",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "51": {
+   "senate": {
+    "demVotes": 3020,
+    "repVotes": 4501,
+    "othVotes": 256,
+    "totalVotes": 7777,
+    "basis": "population",
+    "splitPct": 0,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 2683,
+    "repVotes": 4455,
+    "othVotes": 681,
+    "totalVotes": 7819,
+    "basis": "population",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "52": {
+   "senate": {
+    "demVotes": 1691,
+    "repVotes": 5498,
+    "othVotes": 381,
+    "totalVotes": 7570,
+    "basis": "population",
+    "splitPct": 0,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 1316,
+    "repVotes": 5026,
+    "othVotes": 1231,
+    "totalVotes": 7573,
+    "basis": "population",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "53": {
+   "senate": {
+    "demVotes": 2827,
+    "repVotes": 3658,
+    "othVotes": 267,
+    "totalVotes": 6752,
+    "basis": "population",
+    "splitPct": 0,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 2482,
+    "repVotes": 3545,
+    "othVotes": 705,
+    "totalVotes": 6732,
+    "basis": "population",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "54": {
+   "senate": {
+    "demVotes": 3736,
+    "repVotes": 5782,
+    "othVotes": 312,
+    "totalVotes": 9830,
+    "basis": "population",
+    "splitPct": 28.9,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 3256,
+    "repVotes": 5719,
+    "othVotes": 871,
+    "totalVotes": 9846,
+    "basis": "population",
+    "splitPct": 28.8,
+    "missingPct": 0
+   }
+  },
+  "55": {
+   "senate": {
+    "demVotes": 5184,
+    "repVotes": 4434,
+    "othVotes": 278,
+    "totalVotes": 9896,
+    "basis": "population",
+    "splitPct": 17.5,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 4725,
+    "repVotes": 4465,
+    "othVotes": 689,
+    "totalVotes": 9879,
+    "basis": "population",
+    "splitPct": 17.5,
+    "missingPct": 0
+   }
+  },
+  "56": {
+   "senate": {
+    "demVotes": 4903,
+    "repVotes": 3492,
+    "othVotes": 268,
+    "totalVotes": 8663,
+    "basis": "population",
+    "splitPct": 12.4,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 4523,
+    "repVotes": 3545,
+    "othVotes": 587,
+    "totalVotes": 8655,
+    "basis": "population",
+    "splitPct": 12.4,
+    "missingPct": 0
+   }
+  },
+  "57": {
+   "senate": {
+    "demVotes": 2306,
+    "repVotes": 7297,
+    "othVotes": 402,
+    "totalVotes": 10005,
+    "basis": "population",
+    "splitPct": 25.6,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 1916,
+    "repVotes": 7113,
+    "othVotes": 982,
+    "totalVotes": 10011,
+    "basis": "population",
+    "splitPct": 25.7,
+    "missingPct": 0
+   }
+  },
+  "58": {
+   "senate": {
+    "demVotes": 2697,
+    "repVotes": 6036,
+    "othVotes": 322,
+    "totalVotes": 9055,
+    "basis": "population",
+    "splitPct": 17,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 2286,
+    "repVotes": 5984,
+    "othVotes": 767,
+    "totalVotes": 9037,
+    "basis": "population",
+    "splitPct": 17,
+    "missingPct": 0
+   }
+  },
+  "59": {
+   "senate": {
+    "demVotes": 1542,
+    "repVotes": 4270,
+    "othVotes": 232,
+    "totalVotes": 6044,
+    "basis": "population",
+    "splitPct": 29.3,
+    "missingPct": 32.9
+   },
+   "governor": {
+    "demVotes": 1249,
+    "repVotes": 4141,
+    "othVotes": 648,
+    "totalVotes": 6038,
+    "basis": "population",
+    "splitPct": 29.3,
+    "missingPct": 32.9
+   }
+  },
+  "60": {
+   "senate": {
+    "demVotes": 4005,
+    "repVotes": 8868,
+    "othVotes": 563,
+    "totalVotes": 13436,
+    "basis": "population",
+    "splitPct": 3.2,
+    "missingPct": 2.2
+   },
+   "governor": {
+    "demVotes": 3440,
+    "repVotes": 8743,
+    "othVotes": 1241,
+    "totalVotes": 13424,
+    "basis": "population",
+    "splitPct": 3.2,
+    "missingPct": 2.2
+   }
+  },
+  "61": {
+   "senate": {
+    "demVotes": 2913,
+    "repVotes": 4634,
+    "othVotes": 285,
+    "totalVotes": 7832,
+    "basis": "population",
+    "splitPct": 1.8,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 2604,
+    "repVotes": 4532,
+    "othVotes": 711,
+    "totalVotes": 7847,
+    "basis": "population",
+    "splitPct": 1.9,
+    "missingPct": 0
+   }
+  },
+  "62": {
+   "senate": {
+    "demVotes": 4210,
+    "repVotes": 3101,
+    "othVotes": 226,
+    "totalVotes": 7537,
+    "basis": "population",
+    "splitPct": 0.1,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 4096,
+    "repVotes": 3080,
+    "othVotes": 392,
+    "totalVotes": 7568,
+    "basis": "population",
+    "splitPct": 0.1,
+    "missingPct": 0
+   }
+  },
+  "63": {
+   "senate": {
+    "demVotes": 3673,
+    "repVotes": 2228,
+    "othVotes": 162,
+    "totalVotes": 6063,
+    "basis": "population",
+    "splitPct": 69.1,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 3616,
+    "repVotes": 2234,
+    "othVotes": 247,
+    "totalVotes": 6097,
+    "basis": "population",
+    "splitPct": 68.8,
+    "missingPct": 0
+   }
+  },
+  "64": {
+   "senate": {
+    "demVotes": 5750,
+    "repVotes": 1594,
+    "othVotes": 231,
+    "totalVotes": 7575,
+    "basis": "population",
+    "splitPct": 2.1,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 5712,
+    "repVotes": 1579,
+    "othVotes": 300,
+    "totalVotes": 7591,
+    "basis": "population",
+    "splitPct": 2.1,
+    "missingPct": 0
+   }
+  },
+  "65": {
+   "senate": {
+    "demVotes": 4470,
+    "repVotes": 1343,
+    "othVotes": 233,
+    "totalVotes": 6046,
+    "basis": "population",
+    "splitPct": 1.5,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 4469,
+    "repVotes": 1348,
+    "othVotes": 246,
+    "totalVotes": 6063,
+    "basis": "population",
+    "splitPct": 1.5,
+    "missingPct": 0
+   }
+  },
+  "66": {
+   "senate": {
+    "demVotes": 5656,
+    "repVotes": 1928,
+    "othVotes": 207,
+    "totalVotes": 7791,
+    "basis": "population",
+    "splitPct": 12.9,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 5488,
+    "repVotes": 1983,
+    "othVotes": 358,
+    "totalVotes": 7829,
+    "basis": "population",
+    "splitPct": 12.8,
+    "missingPct": 0
+   }
+  },
+  "67": {
+   "senate": {
+    "demVotes": 5337,
+    "repVotes": 4071,
+    "othVotes": 258,
+    "totalVotes": 9666,
+    "basis": "population",
+    "splitPct": 14.5,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 4899,
+    "repVotes": 4216,
+    "othVotes": 557,
+    "totalVotes": 9672,
+    "basis": "population",
+    "splitPct": 14.5,
+    "missingPct": 0
+   }
+  },
+  "68": {
+   "senate": {
+    "demVotes": 2358,
+    "repVotes": 5219,
+    "othVotes": 370,
+    "totalVotes": 7947,
+    "basis": "population",
+    "splitPct": 22.6,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 2002,
+    "repVotes": 5197,
+    "othVotes": 746,
+    "totalVotes": 7945,
+    "basis": "population",
+    "splitPct": 22.7,
+    "missingPct": 0
+   }
+  },
+  "69": {
+   "senate": {
+    "demVotes": 3500,
+    "repVotes": 5504,
+    "othVotes": 332,
+    "totalVotes": 9336,
+    "basis": "population",
+    "splitPct": 45.3,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 3132,
+    "repVotes": 5544,
+    "othVotes": 675,
+    "totalVotes": 9351,
+    "basis": "population",
+    "splitPct": 45.3,
+    "missingPct": 0
+   }
+  },
+  "70": {
+   "senate": {
+    "demVotes": 6916,
+    "repVotes": 4945,
+    "othVotes": 256,
+    "totalVotes": 12117,
+    "basis": "population",
+    "splitPct": 32.9,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 6136,
+    "repVotes": 5133,
+    "othVotes": 814,
+    "totalVotes": 12083,
+    "basis": "population",
+    "splitPct": 33,
+    "missingPct": 0
+   }
+  },
+  "71": {
+   "senate": {
+    "demVotes": 6135,
+    "repVotes": 4810,
+    "othVotes": 297,
+    "totalVotes": 11242,
+    "basis": "population",
+    "splitPct": 24.8,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 5592,
+    "repVotes": 4981,
+    "othVotes": 672,
+    "totalVotes": 11245,
+    "basis": "population",
+    "splitPct": 24.8,
+    "missingPct": 0
+   }
+  },
+  "72": {
+   "senate": {
+    "demVotes": 5297,
+    "repVotes": 1331,
+    "othVotes": 166,
+    "totalVotes": 6794,
+    "basis": "population",
+    "splitPct": 44.2,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 5078,
+    "repVotes": 1376,
+    "othVotes": 335,
+    "totalVotes": 6789,
+    "basis": "population",
+    "splitPct": 44.2,
+    "missingPct": 0
+   }
+  },
+  "73": {
+   "senate": {
+    "demVotes": 8791,
+    "repVotes": 4735,
+    "othVotes": 240,
+    "totalVotes": 13766,
+    "basis": "population",
+    "splitPct": 8.9,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 7430,
+    "repVotes": 5087,
+    "othVotes": 1151,
+    "totalVotes": 13668,
+    "basis": "population",
+    "splitPct": 9,
+    "missingPct": 0
+   }
+  },
+  "74": {
+   "senate": {
+    "demVotes": 9793,
+    "repVotes": 2507,
+    "othVotes": 207,
+    "totalVotes": 12507,
+    "basis": "population",
+    "splitPct": 5.2,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 8735,
+    "repVotes": 2727,
+    "othVotes": 973,
+    "totalVotes": 12435,
+    "basis": "population",
+    "splitPct": 5.2,
+    "missingPct": 0
+   }
+  },
+  "75": {
+   "senate": {
+    "demVotes": 6808,
+    "repVotes": 4199,
+    "othVotes": 213,
+    "totalVotes": 11220,
+    "basis": "population",
+    "splitPct": 43.3,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 6023,
+    "repVotes": 4454,
+    "othVotes": 716,
+    "totalVotes": 11193,
+    "basis": "population",
+    "splitPct": 43.2,
+    "missingPct": 0
+   }
+  },
+  "76": {
+   "senate": {
+    "demVotes": 6342,
+    "repVotes": 623,
+    "othVotes": 150,
+    "totalVotes": 7115,
+    "basis": "population",
+    "splitPct": 25.9,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 6192,
+    "repVotes": 695,
+    "othVotes": 262,
+    "totalVotes": 7149,
+    "basis": "population",
+    "splitPct": 25.8,
+    "missingPct": 0
+   }
+  },
+  "77": {
+   "senate": {
+    "demVotes": 7616,
+    "repVotes": 1294,
+    "othVotes": 177,
+    "totalVotes": 9087,
+    "basis": "population",
+    "splitPct": 49,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 7429,
+    "repVotes": 1332,
+    "othVotes": 355,
+    "totalVotes": 9116,
+    "basis": "population",
+    "splitPct": 49,
+    "missingPct": 0
+   }
+  },
+  "78": {
+   "senate": {
+    "demVotes": 5501,
+    "repVotes": 7739,
+    "othVotes": 370,
+    "totalVotes": 13610,
+    "basis": "population",
+    "splitPct": 35,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 4731,
+    "repVotes": 7939,
+    "othVotes": 923,
+    "totalVotes": 13593,
+    "basis": "population",
+    "splitPct": 35,
+    "missingPct": 0
+   }
+  },
+  "79": {
+   "senate": {
+    "demVotes": 5672,
+    "repVotes": 868,
+    "othVotes": 152,
+    "totalVotes": 6692,
+    "basis": "population",
+    "splitPct": 16.8,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 5688,
+    "repVotes": 865,
+    "othVotes": 165,
+    "totalVotes": 6718,
+    "basis": "population",
+    "splitPct": 16.9,
+    "missingPct": 0
+   }
+  },
+  "80": {
+   "senate": {
+    "demVotes": 6202,
+    "repVotes": 1379,
+    "othVotes": 158,
+    "totalVotes": 7739,
+    "basis": "population",
+    "splitPct": 17.1,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 6050,
+    "repVotes": 1416,
+    "othVotes": 290,
+    "totalVotes": 7756,
+    "basis": "population",
+    "splitPct": 17.1,
+    "missingPct": 0
+   }
+  },
+  "81": {
+   "senate": {
+    "demVotes": 4579,
+    "repVotes": 4396,
+    "othVotes": 290,
+    "totalVotes": 9265,
+    "basis": "population",
+    "splitPct": 55.2,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 4186,
+    "repVotes": 4458,
+    "othVotes": 627,
+    "totalVotes": 9271,
+    "basis": "population",
+    "splitPct": 55.2,
+    "missingPct": 0
+   }
+  },
+  "82": {
+   "senate": {
+    "demVotes": 3487,
+    "repVotes": 4271,
+    "othVotes": 323,
+    "totalVotes": 8081,
+    "basis": "population",
+    "splitPct": 43.9,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 3125,
+    "repVotes": 4274,
+    "othVotes": 674,
+    "totalVotes": 8073,
+    "basis": "population",
+    "splitPct": 44,
+    "missingPct": 0
+   }
+  },
+  "83": {
+   "senate": {
+    "demVotes": 4532,
+    "repVotes": 9401,
+    "othVotes": 373,
+    "totalVotes": 14306,
+    "basis": "population",
+    "splitPct": 68.4,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 3971,
+    "repVotes": 9438,
+    "othVotes": 874,
+    "totalVotes": 14283,
+    "basis": "population",
+    "splitPct": 68.4,
+    "missingPct": 0
+   }
+  },
+  "84": {
+   "senate": {
+    "demVotes": 3790,
+    "repVotes": 4465,
+    "othVotes": 285,
+    "totalVotes": 8540,
+    "basis": "population",
+    "splitPct": 32.1,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 3391,
+    "repVotes": 4551,
+    "othVotes": 582,
+    "totalVotes": 8524,
+    "basis": "population",
+    "splitPct": 32.2,
+    "missingPct": 0
+   }
+  },
+  "85": {
+   "senate": {
+    "demVotes": 2952,
+    "repVotes": 6542,
+    "othVotes": 309,
+    "totalVotes": 9803,
+    "basis": "population",
+    "splitPct": 10,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 2601,
+    "repVotes": 6592,
+    "othVotes": 576,
+    "totalVotes": 9769,
+    "basis": "population",
+    "splitPct": 10,
+    "missingPct": 0
+   }
+  },
+  "86": {
+   "senate": {
+    "demVotes": 1855,
+    "repVotes": 6710,
+    "othVotes": 353,
+    "totalVotes": 8918,
+    "basis": "population",
+    "splitPct": 11.3,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 1638,
+    "repVotes": 6496,
+    "othVotes": 777,
+    "totalVotes": 8911,
+    "basis": "population",
+    "splitPct": 11.3,
+    "missingPct": 0
+   }
+  },
+  "87": {
+   "senate": {
+    "demVotes": 2084,
+    "repVotes": 4886,
+    "othVotes": 368,
+    "totalVotes": 7338,
+    "basis": "population",
+    "splitPct": 7.5,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 1893,
+    "repVotes": 4388,
+    "othVotes": 1059,
+    "totalVotes": 7340,
+    "basis": "population",
+    "splitPct": 7.4,
+    "missingPct": 0
+   }
+  },
+  "88": {
+   "senate": {
+    "demVotes": 2299,
+    "repVotes": 3595,
+    "othVotes": 197,
+    "totalVotes": 6091,
+    "basis": "population",
+    "splitPct": 11.2,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 2194,
+    "repVotes": 3379,
+    "othVotes": 547,
+    "totalVotes": 6120,
+    "basis": "population",
+    "splitPct": 11.2,
+    "missingPct": 0
+   }
+  },
+  "89": {
+   "senate": {
+    "demVotes": 2474,
+    "repVotes": 5800,
+    "othVotes": 310,
+    "totalVotes": 8584,
+    "basis": "population",
+    "splitPct": 0,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 2325,
+    "repVotes": 5455,
+    "othVotes": 786,
+    "totalVotes": 8566,
+    "basis": "population",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "90": {
+   "senate": {
+    "demVotes": 3248,
+    "repVotes": 5329,
+    "othVotes": 291,
+    "totalVotes": 8868,
+    "basis": "population",
+    "splitPct": 26.1,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 2883,
+    "repVotes": 5196,
+    "othVotes": 768,
+    "totalVotes": 8847,
+    "basis": "population",
+    "splitPct": 26.1,
+    "missingPct": 0
+   }
+  },
+  "91": {
+   "senate": {
+    "demVotes": 3844,
+    "repVotes": 5465,
+    "othVotes": 331,
+    "totalVotes": 9640,
+    "basis": "population",
+    "splitPct": 18.5,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 3516,
+    "repVotes": 5461,
+    "othVotes": 665,
+    "totalVotes": 9642,
+    "basis": "population",
+    "splitPct": 18.6,
+    "missingPct": 0
+   }
+  },
+  "92": {
+   "senate": {
+    "demVotes": 2222,
+    "repVotes": 6600,
+    "othVotes": 414,
+    "totalVotes": 9236,
+    "basis": "population",
+    "splitPct": 4.8,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 1788,
+    "repVotes": 6411,
+    "othVotes": 1049,
+    "totalVotes": 9248,
+    "basis": "population",
+    "splitPct": 4.8,
+    "missingPct": 0
+   }
+  },
+  "93": {
+   "senate": {
+    "demVotes": 2473,
+    "repVotes": 6031,
+    "othVotes": 272,
+    "totalVotes": 8776,
+    "basis": "population",
+    "splitPct": 1.1,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 2210,
+    "repVotes": 5758,
+    "othVotes": 798,
+    "totalVotes": 8766,
+    "basis": "population",
+    "splitPct": 1.1,
+    "missingPct": 0
+   }
+  },
+  "94": {
+   "senate": {
+    "demVotes": 3246,
+    "repVotes": 4232,
+    "othVotes": 267,
+    "totalVotes": 7745,
+    "basis": "population",
+    "splitPct": 0.2,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 3122,
+    "repVotes": 4113,
+    "othVotes": 534,
+    "totalVotes": 7769,
+    "basis": "population",
+    "splitPct": 0.2,
+    "missingPct": 0
+   }
+  },
+  "95": {
+   "senate": {
+    "demVotes": 3393,
+    "repVotes": 4588,
+    "othVotes": 302,
+    "totalVotes": 8283,
+    "basis": "population",
+    "splitPct": 0,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 3237,
+    "repVotes": 4568,
+    "othVotes": 492,
+    "totalVotes": 8297,
+    "basis": "population",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "96": {
+   "senate": {
+    "demVotes": 2628,
+    "repVotes": 5960,
+    "othVotes": 314,
+    "totalVotes": 8902,
+    "basis": "population",
+    "splitPct": 19.5,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 2522,
+    "repVotes": 5830,
+    "othVotes": 569,
+    "totalVotes": 8921,
+    "basis": "population",
+    "splitPct": 19.5,
+    "missingPct": 0
+   }
+  },
+  "97": {
+   "senate": {
+    "demVotes": 3561,
+    "repVotes": 4822,
+    "othVotes": 283,
+    "totalVotes": 8666,
+    "basis": "population",
+    "splitPct": 13,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 3420,
+    "repVotes": 4816,
+    "othVotes": 463,
+    "totalVotes": 8699,
+    "basis": "population",
+    "splitPct": 13,
+    "missingPct": 0
+   }
+  },
+  "98": {
+   "senate": {
+    "demVotes": 3833,
+    "repVotes": 4045,
+    "othVotes": 295,
+    "totalVotes": 8173,
+    "basis": "population",
+    "splitPct": 21.5,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 3789,
+    "repVotes": 3971,
+    "othVotes": 449,
+    "totalVotes": 8209,
+    "basis": "population",
+    "splitPct": 21.5,
+    "missingPct": 0
+   }
+  },
+  "99": {
+   "senate": {
+    "demVotes": 1868,
+    "repVotes": 5995,
+    "othVotes": 259,
+    "totalVotes": 8122,
+    "basis": "population",
+    "splitPct": 51.4,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 1731,
+    "repVotes": 5826,
+    "othVotes": 587,
+    "totalVotes": 8144,
+    "basis": "population",
+    "splitPct": 51.4,
+    "missingPct": 0
+   }
+  },
+  "100": {
+   "senate": {
+    "demVotes": 2634,
+    "repVotes": 4155,
+    "othVotes": 180,
+    "totalVotes": 6969,
+    "basis": "population",
+    "splitPct": 40,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 2488,
+    "repVotes": 4099,
+    "othVotes": 384,
+    "totalVotes": 6971,
+    "basis": "population",
+    "splitPct": 39.9,
+    "missingPct": 0
+   }
+  }
+ },
+ "senate": {
+  "1": {
+   "senate": {
+    "demVotes": 8176,
+    "repVotes": 14327,
+    "othVotes": 840,
+    "totalVotes": 23343,
+    "basis": "population",
+    "splitPct": 4.2,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 7688,
+    "repVotes": 13906,
+    "othVotes": 1762,
+    "totalVotes": 23356,
+    "basis": "population",
+    "splitPct": 4.2,
+    "missingPct": 0
+   }
+  },
+  "2": {
+   "senate": {
+    "demVotes": 9075,
+    "repVotes": 14454,
+    "othVotes": 867,
+    "totalVotes": 24396,
+    "basis": "population",
+    "splitPct": 0,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 8598,
+    "repVotes": 14218,
+    "othVotes": 1656,
+    "totalVotes": 24472,
+    "basis": "population",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "3": {
+   "senate": {
+    "demVotes": 8133,
+    "repVotes": 12808,
+    "othVotes": 699,
+    "totalVotes": 21640,
+    "basis": "population",
+    "splitPct": 0,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 7716,
+    "repVotes": 12242,
+    "othVotes": 1696,
+    "totalVotes": 21654,
+    "basis": "population",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "4": {
+   "senate": {
+    "demVotes": 6405,
+    "repVotes": 14174,
+    "othVotes": 795,
+    "totalVotes": 21374,
+    "basis": "population",
+    "splitPct": 0,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 5952,
+    "repVotes": 13316,
+    "othVotes": 2122,
+    "totalVotes": 21390,
+    "basis": "population",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "5": {
+   "senate": {
+    "demVotes": 5210,
+    "repVotes": 18360,
+    "othVotes": 1067,
+    "totalVotes": 24637,
+    "basis": "population",
+    "splitPct": 4.1,
+    "missingPct": 0.5
+   },
+   "governor": {
+    "demVotes": 4242,
+    "repVotes": 17482,
+    "othVotes": 2948,
+    "totalVotes": 24672,
+    "basis": "population",
+    "splitPct": 4.1,
+    "missingPct": 0.5
+   }
+  },
+  "6": {
+   "senate": {
+    "demVotes": 10653,
+    "repVotes": 18530,
+    "othVotes": 916,
+    "totalVotes": 30099,
+    "basis": "population",
+    "splitPct": 5.3,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 9605,
+    "repVotes": 18697,
+    "othVotes": 1745,
+    "totalVotes": 30047,
+    "basis": "population",
+    "splitPct": 5.3,
+    "missingPct": 0
+   }
+  },
+  "7": {
+   "senate": {
+    "demVotes": 8065,
+    "repVotes": 17516,
+    "othVotes": 1008,
+    "totalVotes": 26589,
+    "basis": "population",
+    "splitPct": 13.7,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 7047,
+    "repVotes": 17319,
+    "othVotes": 2221,
+    "totalVotes": 26587,
+    "basis": "population",
+    "splitPct": 13.7,
+    "missingPct": 0
+   }
+  },
+  "8": {
+   "senate": {
+    "demVotes": 12869,
+    "repVotes": 6810,
+    "othVotes": 657,
+    "totalVotes": 20336,
+    "basis": "population",
+    "splitPct": 5.8,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 12610,
+    "repVotes": 6720,
+    "othVotes": 1059,
+    "totalVotes": 20389,
+    "basis": "population",
+    "splitPct": 5.8,
+    "missingPct": 0
+   }
+  },
+  "9": {
+   "senate": {
+    "demVotes": 11539,
+    "repVotes": 7005,
+    "othVotes": 502,
+    "totalVotes": 19046,
+    "basis": "population",
+    "splitPct": 8.8,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 11299,
+    "repVotes": 7061,
+    "othVotes": 780,
+    "totalVotes": 19140,
+    "basis": "population",
+    "splitPct": 8.9,
+    "missingPct": 0
+   }
+  },
+  "10": {
+   "senate": {
+    "demVotes": 7626,
+    "repVotes": 13375,
+    "othVotes": 754,
+    "totalVotes": 21755,
+    "basis": "population",
+    "splitPct": 8.4,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 6743,
+    "repVotes": 12912,
+    "othVotes": 2131,
+    "totalVotes": 21786,
+    "basis": "population",
+    "splitPct": 8.4,
+    "missingPct": 0
+   }
+  },
+  "11": {
+   "senate": {
+    "demVotes": 8638,
+    "repVotes": 16933,
+    "othVotes": 1163,
+    "totalVotes": 26734,
+    "basis": "population",
+    "splitPct": 3.3,
+    "missingPct": 10.8
+   },
+   "governor": {
+    "demVotes": 7601,
+    "repVotes": 16850,
+    "othVotes": 2288,
+    "totalVotes": 26739,
+    "basis": "population",
+    "splitPct": 3.3,
+    "missingPct": 10.8
+   }
+  },
+  "12": {
+   "senate": {
+    "demVotes": 17649,
+    "repVotes": 4177,
+    "othVotes": 520,
+    "totalVotes": 22346,
+    "basis": "population",
+    "splitPct": 27.2,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 17054,
+    "repVotes": 4342,
+    "othVotes": 998,
+    "totalVotes": 22394,
+    "basis": "population",
+    "splitPct": 27.2,
+    "missingPct": 0
+   }
+  },
+  "13": {
+   "senate": {
+    "demVotes": 18246,
+    "repVotes": 14185,
+    "othVotes": 800,
+    "totalVotes": 33231,
+    "basis": "population",
+    "splitPct": 10.6,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 16449,
+    "repVotes": 14683,
+    "othVotes": 2074,
+    "totalVotes": 33206,
+    "basis": "population",
+    "splitPct": 10.6,
+    "missingPct": 0
+   }
+  },
+  "14": {
+   "senate": {
+    "demVotes": 25211,
+    "repVotes": 11494,
+    "othVotes": 652,
+    "totalVotes": 37357,
+    "basis": "population",
+    "splitPct": 7.8,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 22046,
+    "repVotes": 12328,
+    "othVotes": 2798,
+    "totalVotes": 37172,
+    "basis": "population",
+    "splitPct": 7.8,
+    "missingPct": 0
+   }
+  },
+  "15": {
+   "senate": {
+    "demVotes": 18247,
+    "repVotes": 2734,
+    "othVotes": 450,
+    "totalVotes": 21431,
+    "basis": "population",
+    "splitPct": 10.1,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 17996,
+    "repVotes": 2823,
+    "othVotes": 691,
+    "totalVotes": 21510,
+    "basis": "population",
+    "splitPct": 10.1,
+    "missingPct": 0
+   }
+  },
+  "16": {
+   "senate": {
+    "demVotes": 12969,
+    "repVotes": 15858,
+    "othVotes": 993,
+    "totalVotes": 29820,
+    "basis": "population",
+    "splitPct": 11.9,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 11579,
+    "repVotes": 15992,
+    "othVotes": 2222,
+    "totalVotes": 29793,
+    "basis": "population",
+    "splitPct": 11.8,
+    "missingPct": 0
+   }
+  },
+  "17": {
+   "senate": {
+    "demVotes": 15491,
+    "repVotes": 13738,
+    "othVotes": 831,
+    "totalVotes": 30060,
+    "basis": "population",
+    "splitPct": 16.3,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 14001,
+    "repVotes": 13948,
+    "othVotes": 2075,
+    "totalVotes": 30024,
+    "basis": "population",
+    "splitPct": 16.3,
+    "missingPct": 0
+   }
+  },
+  "18": {
+   "senate": {
+    "demVotes": 6302,
+    "repVotes": 18739,
+    "othVotes": 1041,
+    "totalVotes": 26082,
+    "basis": "population",
+    "splitPct": 2.7,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 5226,
+    "repVotes": 18325,
+    "othVotes": 2511,
+    "totalVotes": 26062,
+    "basis": "population",
+    "splitPct": 2.7,
+    "missingPct": 0
+   }
+  },
+  "19": {
+   "senate": {
+    "demVotes": 6512,
+    "repVotes": 11304,
+    "othVotes": 759,
+    "totalVotes": 18575,
+    "basis": "population",
+    "splitPct": 7.7,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 5861,
+    "repVotes": 11331,
+    "othVotes": 1401,
+    "totalVotes": 18593,
+    "basis": "population",
+    "splitPct": 7.6,
+    "missingPct": 0
+   }
+  },
+  "20": {
+   "senate": {
+    "demVotes": 9166,
+    "repVotes": 10634,
+    "othVotes": 640,
+    "totalVotes": 20440,
+    "basis": "population",
+    "splitPct": 11.7,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 8404,
+    "repVotes": 10841,
+    "othVotes": 1180,
+    "totalVotes": 20425,
+    "basis": "population",
+    "splitPct": 11.7,
+    "missingPct": 0
+   }
+  },
+  "21": {
+   "senate": {
+    "demVotes": 5267,
+    "repVotes": 13923,
+    "othVotes": 899,
+    "totalVotes": 20089,
+    "basis": "population",
+    "splitPct": 3.2,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 4474,
+    "repVotes": 13905,
+    "othVotes": 1670,
+    "totalVotes": 20049,
+    "basis": "population",
+    "splitPct": 3.2,
+    "missingPct": 0
+   }
+  },
+  "22": {
+   "senate": {
+    "demVotes": 5750,
+    "repVotes": 17952,
+    "othVotes": 892,
+    "totalVotes": 24594,
+    "basis": "population",
+    "splitPct": 5.5,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 4907,
+    "repVotes": 17996,
+    "othVotes": 1695,
+    "totalVotes": 24598,
+    "basis": "population",
+    "splitPct": 5.6,
+    "missingPct": 0
+   }
+  },
+  "23": {
+   "senate": {
+    "demVotes": 6677,
+    "repVotes": 20290,
+    "othVotes": 919,
+    "totalVotes": 27886,
+    "basis": "population",
+    "splitPct": 5.2,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 5930,
+    "repVotes": 20212,
+    "othVotes": 1726,
+    "totalVotes": 27868,
+    "basis": "population",
+    "splitPct": 5.2,
+    "missingPct": 0
+   }
+  },
+  "24": {
+   "senate": {
+    "demVotes": 7580,
+    "repVotes": 21618,
+    "othVotes": 1233,
+    "totalVotes": 30431,
+    "basis": "population",
+    "splitPct": 12.2,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 6397,
+    "repVotes": 21143,
+    "othVotes": 2885,
+    "totalVotes": 30425,
+    "basis": "population",
+    "splitPct": 12.2,
+    "missingPct": 0
+   }
+  },
+  "25": {
+   "senate": {
+    "demVotes": 7753,
+    "repVotes": 15167,
+    "othVotes": 858,
+    "totalVotes": 23778,
+    "basis": "population",
+    "splitPct": 0,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 6851,
+    "repVotes": 14557,
+    "othVotes": 2326,
+    "totalVotes": 23734,
+    "basis": "population",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "26": {
+   "senate": {
+    "demVotes": 5767,
+    "repVotes": 14292,
+    "othVotes": 1341,
+    "totalVotes": 21400,
+    "basis": "population",
+    "splitPct": 10.5,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 4127,
+    "repVotes": 11905,
+    "othVotes": 5399,
+    "totalVotes": 21431,
+    "basis": "population",
+    "splitPct": 10.4,
+    "missingPct": 0
+   }
+  },
+  "27": {
+   "senate": {
+    "demVotes": 10348,
+    "repVotes": 11054,
+    "othVotes": 807,
+    "totalVotes": 22209,
+    "basis": "population",
+    "splitPct": 0,
+    "missingPct": 2.2
+   },
+   "governor": {
+    "demVotes": 9307,
+    "repVotes": 10961,
+    "othVotes": 2026,
+    "totalVotes": 22294,
+    "basis": "population",
+    "splitPct": 0,
+    "missingPct": 2.2
+   }
+  },
+  "28": {
+   "senate": {
+    "demVotes": 8377,
+    "repVotes": 17368,
+    "othVotes": 1026,
+    "totalVotes": 26771,
+    "basis": "population",
+    "splitPct": 10.4,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 7503,
+    "repVotes": 16314,
+    "othVotes": 2925,
+    "totalVotes": 26742,
+    "basis": "population",
+    "splitPct": 10.4,
+    "missingPct": 0
+   }
+  },
+  "29": {
+   "senate": {
+    "demVotes": 8910,
+    "repVotes": 16598,
+    "othVotes": 1013,
+    "totalVotes": 26521,
+    "basis": "population",
+    "splitPct": 0.1,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 7875,
+    "repVotes": 16425,
+    "othVotes": 2201,
+    "totalVotes": 26501,
+    "basis": "population",
+    "splitPct": 0.1,
+    "missingPct": 0
+   }
+  },
+  "30": {
+   "senate": {
+    "demVotes": 19551,
+    "repVotes": 6841,
+    "othVotes": 506,
+    "totalVotes": 26898,
+    "basis": "population",
+    "splitPct": 7.3,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 18176,
+    "repVotes": 7317,
+    "othVotes": 1311,
+    "totalVotes": 26804,
+    "basis": "population",
+    "splitPct": 7.3,
+    "missingPct": 0
+   }
+  },
+  "31": {
+   "senate": {
+    "demVotes": 10870,
+    "repVotes": 8692,
+    "othVotes": 467,
+    "totalVotes": 20029,
+    "basis": "population",
+    "splitPct": 0,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 10157,
+    "repVotes": 8945,
+    "othVotes": 915,
+    "totalVotes": 20017,
+    "basis": "population",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "32": {
+   "senate": {
+    "demVotes": 11614,
+    "repVotes": 12945,
+    "othVotes": 772,
+    "totalVotes": 25331,
+    "basis": "population",
+    "splitPct": 1.3,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 10787,
+    "repVotes": 13370,
+    "othVotes": 1189,
+    "totalVotes": 25346,
+    "basis": "population",
+    "splitPct": 1.3,
+    "missingPct": 0
+   }
+  },
+  "33": {
+   "senate": {
+    "demVotes": 14802,
+    "repVotes": 14748,
+    "othVotes": 866,
+    "totalVotes": 30416,
+    "basis": "population",
+    "splitPct": 0,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 13690,
+    "repVotes": 15441,
+    "othVotes": 1269,
+    "totalVotes": 30400,
+    "basis": "population",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "34": {
+   "senate": {
+    "demVotes": 16224,
+    "repVotes": 17708,
+    "othVotes": 1012,
+    "totalVotes": 34944,
+    "basis": "population",
+    "splitPct": 0,
+    "missingPct": 1.5
+   },
+   "governor": {
+    "demVotes": 14885,
+    "repVotes": 18601,
+    "othVotes": 1424,
+    "totalVotes": 34910,
+    "basis": "population",
+    "splitPct": 0,
+    "missingPct": 1.5
+   }
+  },
+  "35": {
+   "senate": {
+    "demVotes": 11435,
+    "repVotes": 15145,
+    "othVotes": 973,
+    "totalVotes": 27553,
+    "basis": "population",
+    "splitPct": 1.6,
+    "missingPct": 0.5
+   },
+   "governor": {
+    "demVotes": 10274,
+    "repVotes": 15567,
+    "othVotes": 1706,
+    "totalVotes": 27547,
+    "basis": "population",
+    "splitPct": 1.6,
+    "missingPct": 0.5
+   }
+  }
+ }
+}

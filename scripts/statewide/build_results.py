@@ -200,7 +200,7 @@ def main():
             w = csv.DictWriter(f, fieldnames=list(race_rows[0].keys())); w.writeheader()
             w.writerows(sorted(race_rows + early["statewide_races.csv"], key=lambda x: (x["state"], x["seat_id"], int(x["year"]), int(x["special"]))))
         with open(OUT / "statewide_county_results.csv", "w", newline="") as f:
-            w = csv.DictWriter(f, fieldnames=list(county_rows[0].keys())); w.writeheader(); w.writerows(county_rows + early["statewide_county_results.csv"])
+            w = csv.DictWriter(f, fieldnames=list(county_rows[0].keys())); w.writeheader(); w.writerows(sorted(county_rows + early["statewide_county_results.csv"], key=lambda x: (x["race_id"], x["county_fips"])))   # the order the file is kept in
         by = defaultdict(list)
         for race, status, source, tried in log:
             by[status].append((race, source, tried))

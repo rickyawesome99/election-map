@@ -1,4 +1,6 @@
 year,state,office,builder,variant,source,shape_source,written,shapes,reported_units,units_with_id,votes_in,votes_matched,votes_spread,votes_moved,built_votes,rebuilt_exact,rebuilt_one_off,rebuilt_differ,changed_after_precincts,changed_after_votes
+2012,VT,SLDL,build_results_medsl,oe,openelections-2012,"base precincts, by name",2026-12-26T08:11:02Z,283,246,246,376939,245730,131209,0,376939,283,0,0,0,0
+2014,VT,SLDL,build_results_medsl,oe,openelections-2014,"base precincts, by name",2026-12-26T08:11:03Z,283,246,246,256657,174050,82607,0,256657,283,0,0,0,0
 2016,AZ,SLDL,build_results_medsl,official,az-official-2016,vest-2016,2026-12-25T02:54:59Z,1469,1464,1464,3596721,3596711,10,0,3596721,1733,0,0,0,0
 2016,AZ,SLDU,build_results_medsl,official,az-official-2016,vest-2016,2026-12-25T02:54:58Z,1469,1464,1464,2221502,2221497,5,0,2221502,1733,0,0,0,0
 2016,KY,SLDL,build_results_medsl,,medsl-2016,vest-2016,2026-12-24T18:50:57Z,3733,3806,3806,1734109,1517039,217070,0,1734109,3237,0,0,0,0
@@ -8,6 +10,11 @@ year,state,office,builder,variant,source,shape_source,written,shapes,reported_un
 2022,WA,SLDL,build_results_medsl,official,wa-official-2022,"base precincts, by name",2026-12-25T03:06:45Z,8134,7733,7733,5641038,5622711,18327,0,5641038,8134,0,0,0,0
 2022,WA,SLDU,build_results_medsl,official,wa-official-2022,"base precincts, by name",2026-12-25T03:06:42Z,8134,4057,4057,1397035,1394875,2160,0,1397035,8134,0,0,0,0
 2022,WA,USH,build_results_medsl,official,wa-official-2022,"base precincts, by name",2026-12-25T03:06:40Z,8134,7734,7734,3026173,3015849,10324,0,3026173,8134,0,0,0,0
+2024,NY,PRES,build_results_2024,,rdh-2024,the base precincts,2026-12-26T20:01:41Z,13402,0,0,8304998,0,0,0,8304998,13402,0,0,124,1012
+2024,NY,SLDL,build_results_2024,,rdh-2024,the base precincts,2026-12-26T20:01:41Z,13402,0,0,7230435,0,0,0,7230435,13402,0,0,0,0
+2024,NY,SLDU,build_results_2024,,rdh-2024,the base precincts,2026-12-26T20:01:41Z,13402,0,0,7415938,0,0,0,7415938,13402,0,0,0,0
+2024,NY,USH,build_results_2024,,rdh-2024,the base precincts,2026-12-26T20:01:41Z,13402,0,0,7936022,0,0,0,7936022,13402,0,0,0,0
+2024,NY,USS,build_results_2024,,rdh-2024,the base precincts,2026-12-26T20:01:41Z,13402,0,0,8011295,0,0,0,8011295,13402,0,0,0,0
 2024,TX,PRES,build_results_2024,,rdh-2024,the base precincts,2026-12-24T19:00:37Z,9712,0,0,11404528,0,0,0,11404528,9712,0,0,383,698
 2024,TX,SLDL,build_results_2024,,rdh-2024+medsl-2024,the base precincts,2026-12-24T19:00:37Z,9712,0,0,10130194,0,0,0,10130194,9712,0,0,0,0
 2024,TX,SLDU,build_results_2024,,rdh-2024+medsl-2024,the base precincts,2026-12-24T19:00:37Z,9712,0,0,4880098,0,0,0,4880098,9712,0,0,0,0

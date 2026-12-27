@@ -18,7 +18,7 @@ from common import RAW, STATES, UA, sources
 
 CIVIC = "https://civicapi.org/api/v2"
 CIVIC_TYPES = {"US Senate", "Governor", "House of Representatives", "State House", "State Senate"}
-EXT = {"enhanced_voting": "json", "ncsbe": "zip", "mn_sos": "txt", "hi_oe": "txt", "wy_sos": "zip", "al_sos": "zip", "vt_sos": "xml", "md_sbe": "csv", "de_doe": "json", "wi_wec": "xlsx"}
+EXT = {"enhanced_voting": "json", "ncsbe": "zip", "mn_sos": "txt", "hi_oe": "txt", "wy_sos": "zip", "al_sos": "zip", "vt_sos": "xml", "md_sbe": "csv", "de_doe": "json", "wi_wec": "xlsx", "co_sos": "xlsx", "tn_sos": "xlsx", "ca_sos": "xlsx", "or_sos": "pdf", "mo_sos": "pdf", "ms_sos": "pdf"}
 # ResultsExport.aspx (MT; SD and OR run the same platform but their exports differ, see sources.csv): ASP.NET page whose export links are postbacks returning xlsx.
 EXPORT_TARGETS = {"MT": ["Statewide", "Legislative"]}
 
@@ -199,7 +199,10 @@ def fetch_me(s, manifest):
 KS_BASE = "https://sos.ks.gov/elections/26elec/2026-General-Election-{}-Precinct-Level-Results.xlsx"
 KS_TOTALS = "https://sos.ks.gov/elections/26elec/2026-General-Election-Official-Vote-Totals.pdf"
 KS_WORKBOOKS = {"senate.xlsx": ("United-States-Senate", True), "house.xlsx": ("United-States-House-of-Representatives", True), "governor.xlsx": ("Governor", True),
-                "state_house.xlsx": ("Kansas-House-of-Representatives", False)}
+                "state_house.xlsx": ("Kansas-House-of-Representatives", False),
+                # the statewide offices' workbooks: not read by the results build, read by scripts/statewide/extract_2026_county.py
+                "attorney_general.xlsx": ("Attorney-General", False), "secretary_of_state.xlsx": ("Secretary-of-State", False),
+                "state_treasurer.xlsx": ("State-Treasurer", False), "commissioner_of_insurance.xlsx": ("Commissioner-of-Insurance", False)}
 
 
 def fetch_ks(s, manifest):
@@ -267,6 +270,9 @@ def fetch_ky(s, manifest):
     stamp(manifest, "direct/KY", s["url"], dest.stat().st_size)
 
 
+STATEWIDE_OFFICE = re.compile(r"attorney general|secretary of state|treasurer|auditor|commissioner of public lands|lieutenant governor", re.I)
+
+
 def fetch_nm(s, manifest):
     """New Mexico (electionresults.sos.nm.gov, ASP.NET): each contest's "Export > Precinct Level" button is
     a postback that returns one workbook, a sheet per county. The session cookie from the first GET must
@@ -301,7 +307,8 @@ def fetch_nm(s, manifest):
         (dest / f"_{kind}.csv").write_bytes(call(f"{base}resultsCSV.aspx?text=All&type={kind}&map=CTY"))   # statewide totals, with parties
         blocks = re.findall(r'<h1>([^<]+)</h1>(?:(?!<h1>).)*?name="(ctl00\$MainContent\$rptRace\$ctl\d+\$PrecinctExport)"[^>]*raceid="(\d+)"', page, flags=re.S)
         for title, button, rid in blocks:
-            if not classify(htmllib.unescape(title)):
+            # the statewide offices' workbooks are not read by the results build: scripts/statewide/extract_2026_county.py reads them
+            if not classify(htmllib.unescape(title)) and not (kind == "SW" and STATEWIDE_OFFICE.search(htmllib.unescape(title))):
                 continue
             body = call(url, form(page, __EVENTTARGET=button, __EVENTARGUMENT=""))
             if not body.startswith(b"PK"):
@@ -330,13 +337,13 @@ def fetch_ri(s, manifest):
     top = js(f"{api}/rhodeisland/{eid}/data")
     out = {"asOf": head.get("asOf"), "official": head.get("isOfficialResults"), "state": [], "towns": {}}
     for it in js(f"{api}/rhodeisland/{eid}/ballot-items")["data"]:
-        if classify(text(it["name"])):
+        if classify(text(it["name"])) or STATEWIDE_OFFICE.search(text(it["name"])):   # statewide offices: for scripts/statewide/extract_2026_county.py
             out["state"].append({"name": text(it["name"]), "options": opts((it.get("summaryResults") or {}).get("ballotOptions"))})
     for loc in top["jurisdiction"]["childLocalities"]:
         slug = loc["shortName"]
         items = []
         for it in js(f"{api}/{slug}/{eid}/ballot-items")["data"]:
-            if not classify(text(it["name"])):
+            if not classify(text(it["name"])) and not STATEWIDE_OFFICE.search(text(it["name"])):
                 continue
             b = js(f"{api}/{slug}/{eid}/data/ballot-item/{it['id']}")["ballotItemWithBreakdown"]
             items.append({"name": text(b["name"]), "precincts": [
@@ -437,6 +444,106 @@ def fetch_ct(s, manifest):
     stamp(manifest, "direct/CT", s["url"], size)
 
 
+def fetch_totalresults(s, manifest):
+    """Arkansas and North Dakota: the url is "<api base>?cId=<state>&electionID=<id>". Election info, the contest
+    list, and one results file per contest type → raw/direct/{ST}/. Stops if the service does not say official."""
+    from adapters_direct import TOTALRESULTS_TYPES
+    base, query = s["url"].split("?", 1)
+    dest = RAW / "direct" / s["state"]
+    dest.mkdir(parents=True, exist_ok=True)
+    calls = [("info.json", f"{base}/Election/GetElectionInfo?{query}"), ("list.json", f"{base}/Contest/GetContestSearchList?{query}")]
+    calls += [(f"results_{k.replace(' ', '_')}.json", f"{base}/Contest/GetContestResults?{query}&contestType={urllib.parse.quote(k)}") for k in TOTALRESULTS_TYPES[s["state"]]]
+    size, got = 0, {}
+    for name, url in calls:
+        body = get(url)
+        if not json.loads(body).get("isOfficial"):
+            raise RuntimeError(f"{s['state']}: {name} is not marked official")
+        got[name] = body
+        size += len(body)
+    for name, body in got.items():      # written only after every call answered
+        (dest / name).write_bytes(body)
+    stamp(manifest, f"direct/{s['state']}", s["url"], size)
+    print(f"  {s['state']} {s['source']}: {len(got)} files, {size:,} bytes")
+
+
+PA_OFFICES = (3, 11, 12, 13)   # governor, U.S. House, state senate, state house
+
+
+def fetch_pa(s, manifest):
+    """Pennsylvania: the results site's own county report, one POST per office → raw/direct/PA/office_{id}.csv.
+    (The site's front page refuses scripts; its data address answers. Used on the user's instruction, 2026-12-26.)"""
+    dest = RAW / "direct" / "PA"
+    dest.mkdir(parents=True, exist_ok=True)
+    size, got = 0, {}
+    for oid in PA_OFFICES:
+        req = urllib.request.Request(s["url"], data=json.dumps({"ElectionID": 117, "ElectionsubType": "G", "OfficeIds": [oid], "ExportType": "C", "ReportType": "C"}).encode(),
+                                     headers={**UA, "Content-Type": "application/json"})
+        with urllib.request.urlopen(req, timeout=120) as r:
+            body = r.read()
+        if b"County Name" not in body[:200]:
+            raise RuntimeError(f"PA: office {oid} did not return the county report")
+        got[oid] = body
+        size += len(body)
+        time.sleep(1)
+    for oid, body in got.items():
+        (dest / f"office_{oid}.csv").write_bytes(body)
+    stamp(manifest, "direct/PA", s["url"], size)
+    print(f"  PA {s['source']}: {len(got)} offices, {size:,} bytes")
+
+
+def fetch_la(s, manifest):
+    """Louisiana: the race list of the 3 November election, then each federal and legislative race by parish →
+    raw/direct/LA/races.json and parish_{race}.csv. The url is the portal's Data address ending "blob="."""
+    dest = RAW / "direct" / "LA"
+    dest.mkdir(parents=True, exist_ok=True)
+    races = get(s["url"] + "20261103/RacesCandidates_Multiparish.htm")
+    got, size = {"races.json": races}, len(races)
+    for race in json.loads(races)["Races"]["Race"]:
+        if race["GeneralTitle"] in ("U.S. Senator", "U.S. Representative", "State Senator", "State Representative"):
+            body = get(s["url"] + f"20261103/csv/ByParish_{race['ID']}.csv")
+            if not body.lstrip(b"\xef\xbb\xbf").startswith(b"Office,Parish"):
+                raise RuntimeError(f"LA: race {race['ID']} did not return the parish file")
+            got[f"parish_{race['ID']}.csv"] = body
+            size += len(body)
+    for name, body in got.items():
+        (dest / name).write_bytes(body)
+    stamp(manifest, "direct/LA", s["url"], size)
+    print(f"  LA {s['source']}: {len(got) - 1} races, {size:,} bytes")
+
+
+def fetch_nj(s, manifest):
+    """New Jersey: the Division of Elections' two "Official List" documents (U.S. Senate by county, U.S. House by
+    district and county) → raw/direct/NJ/us-senate.pdf, us-house.pdf. The url is the folder of the year's
+    result documents."""
+    dest = RAW / "direct" / "NJ"
+    dest.mkdir(parents=True, exist_ok=True)
+    size = 0
+    for name in ("us-senate", "us-house"):
+        body = get(s["url"].rstrip("/") + f"/2026-official-general-results-{name}.pdf")
+        if not body.startswith(b"%PDF"):
+            raise RuntimeError(f"NJ: {name} did not return a PDF")
+        (dest / f"{name}.pdf").write_bytes(body)
+        size += len(body)
+    stamp(manifest, "direct/NJ", s["url"], size)
+    print(f"  NJ {s['source']}: 2 documents, {size:,} bytes")
+
+
+def fetch_va(s, manifest):
+    """Virginia: the election's JSON names the "Election Results" report's file; the file sits on the site's CDN
+    under the jurisdiction's id. One CSV, every contest by locality and precinct → raw/direct/VA.csv."""
+    info = json.loads(get(s["url"]))
+    blob = next(r["blobName"] for c in info["publicReportCategories"] for r in c["reports"] if r["reportName"] == "Election Results")
+    url = f"https://enr.elections.virginia.gov/cdn/results/{info['jurisdictionId']}/{urllib.parse.quote(blob)}"
+    body = get(url)
+    if b"CandidateId" not in body[:20]:
+        raise RuntimeError("VA: the results report is not the expected CSV")
+    path = RAW / "direct" / "VA.csv"
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_bytes(body)
+    stamp(manifest, "direct/VA", url, len(body))
+    print(f"  VA {s['source']}: {len(body):,} bytes (official: {info.get('isOfficialResults')}, as of {info.get('asOf')})")
+
+
 def fetch_direct(manifest, only=None):
     for s in sources():
         if s["kind"] != "direct" or (only and s["state"] not in only):
@@ -470,6 +577,21 @@ def fetch_direct(manifest, only=None):
             continue
         if s["adapter"] == "me_sos":
             fetch_me(s, manifest)
+            continue
+        if s["adapter"] == "nj_doe":
+            fetch_nj(s, manifest)
+            continue
+        if s["adapter"] == "la_sos":
+            fetch_la(s, manifest)
+            continue
+        if s["adapter"] == "totalresults":
+            fetch_totalresults(s, manifest)
+            continue
+        if s["adapter"] == "pa_dos":
+            fetch_pa(s, manifest)
+            continue
+        if s["adapter"] == "va_elect":
+            fetch_va(s, manifest)
             continue
         if s["adapter"] == "ma_sec":
             fetch_ma(s, manifest)

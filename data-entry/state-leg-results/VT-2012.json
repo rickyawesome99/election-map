@@ -310,11 +310,12 @@
      }
     ]
    },
-   "Rutland-5": {
-    "demVotes": 2288,
-    "repVotes": 3934,
+   "Rutland-5-1": {
+    "demVotes": 0,
+    "repVotes": 1678,
     "othVotes": 0,
-    "totalVotes": 6222,
+    "totalVotes": 1678,
+    "uncontested": true,
     "candidates": [
      {
       "name": "Peter J. Fagan",
@@ -322,7 +323,15 @@
       "votes": 1678,
       "incumbent": true,
       "winner": true
-     },
+     }
+    ]
+   },
+   "Rutland-5-2": {
+    "demVotes": 841,
+    "repVotes": 950,
+    "othVotes": 0,
+    "totalVotes": 1791,
+    "candidates": [
      {
       "name": "Larry Cupoli",
       "party": "R",
@@ -330,17 +339,19 @@
       "winner": true
      },
      {
-      "name": "Douglas Gage",
-      "party": "R",
-      "votes": 914,
-      "winner": true
-     },
-     {
       "name": "Margaret Andrews",
       "party": "D",
       "votes": 841,
       "incumbent": true
-     },
+     }
+    ]
+   },
+   "Rutland-5-3": {
+    "demVotes": 757,
+    "repVotes": 392,
+    "othVotes": 0,
+    "totalVotes": 1149,
+    "candidates": [
      {
       "name": "Herb Russell",
       "party": "D",
@@ -348,14 +359,28 @@
       "winner": true
      },
      {
-      "name": "Sherri Durgin-Campbell",
-      "party": "D",
-      "votes": 690
-     },
-     {
       "name": "John E. Mattison Jr.",
       "party": "R",
       "votes": 392
+     }
+    ]
+   },
+   "Rutland-5-4": {
+    "demVotes": 690,
+    "repVotes": 914,
+    "othVotes": 0,
+    "totalVotes": 1604,
+    "candidates": [
+     {
+      "name": "Douglas Gage",
+      "party": "R",
+      "votes": 914,
+      "winner": true
+     },
+     {
+      "name": "Sherri Durgin-Campbell",
+      "party": "D",
+      "votes": 690
      }
     ]
    },
@@ -401,11 +426,11 @@
      }
     ]
    },
-   "Windham-2": {
-    "demVotes": 4643,
+   "Windham-2-1": {
+    "demVotes": 1692,
     "repVotes": 0,
-    "othVotes": 171,
-    "totalVotes": 4814,
+    "othVotes": 0,
+    "totalVotes": 1692,
     "uncontested": true,
     "candidates": [
      {
@@ -414,14 +439,31 @@
       "votes": 1692,
       "incumbent": true,
       "winner": true
-     },
+     }
+    ]
+   },
+   "Windham-2-2": {
+    "demVotes": 1561,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 1561,
+    "uncontested": true,
+    "candidates": [
      {
       "name": "Mollie S. Burke",
       "party": "D",
       "votes": 1561,
       "incumbent": true,
       "winner": true
-     },
+     }
+    ]
+   },
+   "Windham-2-3": {
+    "demVotes": 1390,
+    "repVotes": 0,
+    "othVotes": 171,
+    "totalVotes": 1561,
+    "candidates": [
      {
       "name": "Tristan Toleno",
       "party": "D",
@@ -563,11 +605,27 @@
      }
     ]
    },
-   "Windsor-3": {
-    "demVotes": 6935,
+   "Windsor-3-1": {
+    "demVotes": 1704,
     "repVotes": 0,
     "othVotes": 0,
-    "totalVotes": 6935,
+    "totalVotes": 1704,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Leigh J. Dakin",
+      "party": "D",
+      "votes": 1704,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "Windsor-3-2": {
+    "demVotes": 5231,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 5231,
     "uncontested": true,
     "candidates": [
      {
@@ -583,33 +641,35 @@
       "votes": 2570,
       "incumbent": true,
       "winner": true
-     },
+     }
+    ]
+   },
+   "Windsor-4-1": {
+    "demVotes": 1792,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 1792,
+    "uncontested": true,
+    "candidates": [
      {
-      "name": "Leigh J. Dakin",
+      "name": "Teo Zagar",
       "party": "D",
-      "votes": 1704,
-      "incumbent": true,
+      "votes": 1792,
       "winner": true
      }
     ]
    },
-   "Windsor-4": {
-    "demVotes": 5652,
+   "Windsor-4-2": {
+    "demVotes": 3860,
     "repVotes": 1403,
     "othVotes": 816,
-    "totalVotes": 7871,
+    "totalVotes": 6079,
     "candidates": [
      {
       "name": "Kevin Christie",
       "party": "D",
       "votes": 2177,
       "incumbent": true,
-      "winner": true
-     },
-     {
-      "name": "Teo Zagar",
-      "party": "D",
-      "votes": 1792,
       "winner": true
      },
      {
@@ -687,19 +747,12 @@
      }
     ]
    },
-   "Franklin-3": {
+   "Franklin-3-1": {
     "demVotes": 3081,
-    "repVotes": 4244,
+    "repVotes": 2529,
     "othVotes": 0,
-    "totalVotes": 7325,
+    "totalVotes": 5610,
     "candidates": [
-     {
-      "name": "Eileen Dickinson",
-      "party": "R",
-      "votes": 1715,
-      "incumbent": true,
-      "winner": true
-     },
      {
       "name": "Kathleen C. Keenan",
       "party": "D",
@@ -722,6 +775,22 @@
       "name": "Stephen A. Trahan",
       "party": "R",
       "votes": 1130
+     }
+    ]
+   },
+   "Franklin-3-2": {
+    "demVotes": 0,
+    "repVotes": 1715,
+    "othVotes": 0,
+    "totalVotes": 1715,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Eileen Dickinson",
+      "party": "R",
+      "votes": 1715,
+      "incumbent": true,
+      "winner": true
      }
     ]
    },
@@ -979,11 +1048,11 @@
      }
     ]
    },
-   "Bennington-2": {
-    "demVotes": 7146,
-    "repVotes": 2725,
+   "Bennington-2-1": {
+    "demVotes": 4360,
+    "repVotes": 829,
     "othVotes": 0,
-    "totalVotes": 9871,
+    "totalVotes": 5189,
     "candidates": [
      {
       "name": "Timothy R. Corcoran II",
@@ -1000,12 +1069,18 @@
       "winner": true
      },
      {
-      "name": "Mary A. Morrissey",
+      "name": "Warren Roaf",
       "party": "R",
-      "votes": 1896,
-      "incumbent": true,
-      "winner": true
-     },
+      "votes": 829
+     }
+    ]
+   },
+   "Bennington-2-2": {
+    "demVotes": 2786,
+    "repVotes": 1896,
+    "othVotes": 0,
+    "totalVotes": 4682,
+    "candidates": [
      {
       "name": "Anne Mook",
       "party": "D",
@@ -1014,14 +1089,16 @@
       "winner": true
      },
      {
+      "name": "Mary A. Morrissey",
+      "party": "R",
+      "votes": 1896,
+      "incumbent": true,
+      "winner": true
+     },
+     {
       "name": "Dale Gerity",
       "party": "D",
       "votes": 890
-     },
-     {
-      "name": "Warren Roaf",
-      "party": "R",
-      "votes": 829
      }
     ]
    },
@@ -1144,19 +1221,12 @@
      }
     ]
    },
-   "Chittenden-4": {
-    "demVotes": 3399,
+   "Chittenden-4-1": {
+    "demVotes": 1463,
     "repVotes": 877,
     "othVotes": 0,
-    "totalVotes": 4276,
+    "totalVotes": 2340,
     "candidates": [
-     {
-      "name": "Bill Lippert",
-      "party": "D",
-      "votes": 1936,
-      "incumbent": true,
-      "winner": true
-     },
      {
       "name": "Mike Yantachka",
       "party": "D",
@@ -1171,11 +1241,28 @@
      }
     ]
    },
-   "Chittenden-5": {
-    "demVotes": 3275,
-    "repVotes": 1004,
+   "Chittenden-4-2": {
+    "demVotes": 1936,
+    "repVotes": 0,
     "othVotes": 0,
-    "totalVotes": 4279,
+    "totalVotes": 1936,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Bill Lippert",
+      "party": "D",
+      "votes": 1936,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "Chittenden-5-1": {
+    "demVotes": 1970,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 1970,
+    "uncontested": true,
     "candidates": [
      {
       "name": "Kathryn Webb",
@@ -1183,7 +1270,15 @@
       "votes": 1970,
       "incumbent": true,
       "winner": true
-     },
+     }
+    ]
+   },
+   "Chittenden-5-2": {
+    "demVotes": 1305,
+    "repVotes": 1004,
+    "othVotes": 0,
+    "totalVotes": 2309,
+    "candidates": [
      {
       "name": "Joan G. Lenes",
       "party": "D",
@@ -1198,26 +1293,12 @@
      }
     ]
    },
-   "Chittenden-6": {
-    "demVotes": 21232,
+   "Chittenden-6-1": {
+    "demVotes": 3995,
     "repVotes": 2332,
-    "othVotes": 2991,
-    "totalVotes": 26555,
+    "othVotes": 0,
+    "totalVotes": 6327,
     "candidates": [
-     {
-      "name": "Johannah Leddy Donovan",
-      "party": "D",
-      "votes": 3003,
-      "incumbent": true,
-      "winner": true
-     },
-     {
-      "name": "Suzi Wizowaty",
-      "party": "D",
-      "votes": 2988,
-      "incumbent": true,
-      "winner": true
-     },
      {
       "name": "Kurt Wright",
       "party": "R",
@@ -1236,21 +1317,30 @@
       "party": "D",
       "votes": 1987,
       "incumbent": true
-     },
+     }
+    ]
+   },
+   "Chittenden-6-2": {
+    "demVotes": 1614,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 1614,
+    "uncontested": true,
+    "candidates": [
      {
-      "name": "Clement Bissonnette",
+      "name": "Jean Osullivan",
       "party": "D",
-      "votes": 1918,
-      "incumbent": true,
+      "votes": 1614,
       "winner": true
-     },
-     {
-      "name": "Kesha Ram",
-      "party": "D",
-      "votes": 1840,
-      "incumbent": true,
-      "winner": true
-     },
+     }
+    ]
+   },
+   "Chittenden-6-3": {
+    "demVotes": 3287,
+    "repVotes": 0,
+    "othVotes": 1778,
+    "totalVotes": 5065,
+    "candidates": [
      {
       "name": "Jill Krowinski",
       "party": "D",
@@ -1258,28 +1348,9 @@
       "winner": true
      },
      {
-      "name": "George C. Cross",
-      "party": "D",
-      "votes": 1807,
-      "winner": true
-     },
-     {
-      "name": "Jean Osullivan",
-      "party": "D",
-      "votes": 1614,
-      "winner": true
-     },
-     {
       "name": "Curt McCormack",
       "party": "D",
       "votes": 1450,
-      "winner": true
-     },
-     {
-      "name": "Christopher A. Pearson",
-      "party": "O",
-      "votes": 1213,
-      "incumbent": true,
       "winner": true
      },
      {
@@ -1291,7 +1362,62 @@
       "name": "Kit Andrews",
       "party": "O",
       "votes": 838
+     }
+    ]
+   },
+   "Chittenden-6-4": {
+    "demVotes": 1840,
+    "repVotes": 0,
+    "othVotes": 1213,
+    "totalVotes": 3053,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Kesha Ram",
+      "party": "D",
+      "votes": 1840,
+      "incumbent": true,
+      "winner": true
      },
+     {
+      "name": "Christopher A. Pearson",
+      "party": "O",
+      "votes": 1213,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "Chittenden-6-5": {
+    "demVotes": 5991,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 5991,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Johannah Leddy Donovan",
+      "party": "D",
+      "votes": 3003,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Suzi Wizowaty",
+      "party": "D",
+      "votes": 2988,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "Chittenden-6-6": {
+    "demVotes": 780,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 780,
+    "uncontested": true,
+    "candidates": [
      {
       "name": "Barbara Rachelson",
       "party": "D",
@@ -1300,11 +1426,50 @@
      }
     ]
    },
-   "Chittenden-7": {
-    "demVotes": 7031,
-    "repVotes": 758,
+   "Chittenden-6-7": {
+    "demVotes": 3725,
+    "repVotes": 0,
     "othVotes": 0,
-    "totalVotes": 7789,
+    "totalVotes": 3725,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Clement Bissonnette",
+      "party": "D",
+      "votes": 1918,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "George C. Cross",
+      "party": "D",
+      "votes": 1807,
+      "winner": true
+     }
+    ]
+   },
+   "Chittenden-7-1": {
+    "demVotes": 1870,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 1870,
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Michele F. Kupersmith",
+      "party": "D",
+      "votes": 1870,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
+   },
+   "Chittenden-7-2": {
+    "demVotes": 2019,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 2019,
+    "uncontested": true,
     "candidates": [
      {
       "name": "Ann Pugh",
@@ -1312,21 +1477,31 @@
       "votes": 2019,
       "incumbent": true,
       "winner": true
-     },
-     {
-      "name": "Michele F. Kupersmith",
-      "party": "D",
-      "votes": 1870,
-      "incumbent": true,
-      "winner": true
-     },
+     }
+    ]
+   },
+   "Chittenden-7-3": {
+    "demVotes": 1766,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 1766,
+    "uncontested": true,
+    "candidates": [
      {
       "name": "Helen Head",
       "party": "D",
       "votes": 1766,
       "incumbent": true,
       "winner": true
-     },
+     }
+    ]
+   },
+   "Chittenden-7-4": {
+    "demVotes": 1376,
+    "repVotes": 758,
+    "othVotes": 0,
+    "totalVotes": 2134,
+    "candidates": [
      {
       "name": "Maida F. Townsend",
       "party": "D",
@@ -1340,11 +1515,12 @@
      }
     ]
    },
-   "Chittenden-8": {
-    "demVotes": 9694,
-    "repVotes": 4607,
-    "othVotes": 1228,
-    "totalVotes": 15529,
+   "Chittenden-8-1": {
+    "demVotes": 2770,
+    "repVotes": 2816,
+    "othVotes": 0,
+    "totalVotes": 5586,
+    "uncontested": true,
     "candidates": [
      {
       "name": "Linda K. Myers",
@@ -1359,7 +1535,15 @@
       "votes": 2770,
       "incumbent": true,
       "winner": true
-     },
+     }
+    ]
+   },
+   "Chittenden-8-2": {
+    "demVotes": 4999,
+    "repVotes": 1791,
+    "othVotes": 1228,
+    "totalVotes": 8018,
+    "candidates": [
      {
       "name": "Tim Jerman",
       "party": "D",
@@ -1375,13 +1559,6 @@
       "winner": true
      },
      {
-      "name": "Martha Heath",
-      "party": "D",
-      "votes": 1925,
-      "incumbent": true,
-      "winner": true
-     },
-     {
       "name": "Paul Dame",
       "party": "R",
       "votes": 1791
@@ -1393,37 +1570,34 @@
      }
     ]
    },
-   "Chittenden-9": {
-    "demVotes": 4677,
-    "repVotes": 4668,
-    "othVotes": 1649,
-    "totalVotes": 10994,
+   "Chittenden-8-3": {
+    "demVotes": 1925,
+    "repVotes": 0,
+    "othVotes": 0,
+    "totalVotes": 1925,
+    "uncontested": true,
     "candidates": [
      {
-      "name": "Patrick M. Brennan",
-      "party": "R",
-      "votes": 2350,
-      "incumbent": true,
-      "winner": true
-     },
-     {
-      "name": "Kristy Kurt Spengler",
+      "name": "Martha Heath",
       "party": "D",
-      "votes": 1790,
+      "votes": 1925,
       "incumbent": true,
       "winner": true
-     },
+     }
+    ]
+   },
+   "Chittenden-9-1": {
+    "demVotes": 2887,
+    "repVotes": 2318,
+    "othVotes": 0,
+    "totalVotes": 5205,
+    "candidates": [
      {
       "name": "Jim Condon",
       "party": "D",
       "votes": 1689,
       "incumbent": true,
       "winner": true
-     },
-     {
-      "name": "Patricia Porter",
-      "party": "O",
-      "votes": 1649
      },
      {
       "name": "Bob Bouchard",
@@ -1441,6 +1615,33 @@
       "name": "Joey A. Purvis",
       "party": "R",
       "votes": 1068
+     }
+    ]
+   },
+   "Chittenden-9-2": {
+    "demVotes": 1790,
+    "repVotes": 2350,
+    "othVotes": 1649,
+    "totalVotes": 5789,
+    "candidates": [
+     {
+      "name": "Patrick M. Brennan",
+      "party": "R",
+      "votes": 2350,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Kristy Kurt Spengler",
+      "party": "D",
+      "votes": 1790,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Patricia Porter",
+      "party": "O",
+      "votes": 1649
      }
     ]
    },

@@ -77,14 +77,17 @@ function build(): Record<string, Partial<Record<Chamber, StateLegPresByEra>>> {
     for (const chamber of ["house", "senate"] as const) {
       if (!doc[chamber]) continue;
       const eras: StateLegPresByEra = { ...doc[chamber] };
-      // 2016 from that year's own precincts where the store holds the chamber: it ranks above the overlay (data/edits/district_stores.csv)
+      // 2016 and 2020 from that year's own precincts where the store holds the chamber: it ranks above the overlay (data/edits/district_stores.csv)
       for (const [era, rows] of Object.entries(own[abbr]?.[chamber] ?? {})) {
         if (!eras[era]) continue;
         const next = { ...eras[era] };
         for (const [key, d] of Object.entries(rows)) {
-          const v = d["2016"];
-          if (!v || !next[key]) continue;
-          next[key] = { ...next[key], "2016": { demVotes: v.demVotes, repVotes: v.repVotes, othVotes: v.othVotes ?? 0, totalVotes: v.totalVotes, demPct: v.demPct, repPct: v.repPct, margin: v.margin }, fromPrecincts: ["2016"] };
+          if (!next[key]) continue;
+          for (const y of ["2016", "2020"] as const) { // 2020 added 2026-12-26 (North Carolina's Senate, from the State Board's precinct-sorted files)
+            const v = d[y];
+            if (!v) continue;
+            next[key] = { ...next[key], [y]: { demVotes: v.demVotes, repVotes: v.repVotes, othVotes: v.othVotes ?? 0, totalVotes: v.totalVotes, demPct: v.demPct, repPct: v.repPct, margin: v.margin }, fromPrecincts: [...(next[key].fromPrecincts ?? []), y] };
+          }
         }
         eras[era] = next;
       }

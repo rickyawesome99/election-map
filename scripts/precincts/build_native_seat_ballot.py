@@ -288,13 +288,16 @@ def build_chamber(st: str, year: int, chamber: str, office: str, df) -> dict:
                     e[f][2] += rout * w
                     e["cov"][f] += t.sum()
     lines = LINES.get(str(year), {}).get(st, {}).get(chamber, {})
-    by_key = {bm.district_key(c): c for c in lines}
+    # The 2024-lines file's own codes only: a seat an earlier run of this script added under its bare key (no 2024-lines entry
+    # beside it, so no `fb`) is not a code, and would keep that key in place of the file's code once the file has one.
+    by_key = {bm.district_key(c): c for c, b in lines.items() if not (b.get("src") == "native" and "fb" not in b)}
     res: dict[str, dict] = {}
     for d, e in seats.items():
         L = e["L"]
         if L.sum() <= 0:
             continue
-        code = by_key.get(bm.district_key(d), d)
+        # d is a key already; keying it again moves a name with two numbers ("RUTLAND51" from "Rutland 5-1" would read as "51 RUTLAND")
+        code = by_key.get(d) or by_key.get(bm.district_key(d), d)
         r: dict = {"L": [round(margin(L), 2), int(round(L.sum())), int(round(L[0])), int(round(L[1]))], "n": e["n"], "split": round(e["split"] / L.sum(), 3)}
         full = lambda f: e["cov"][f] >= MIN_COVERED * L.sum()  # noqa: E731
         for f in ("P", "S", "G"):

@@ -6238,9 +6238,9 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2020-ND-house-1,general,,Other candidates,,O,,O,12399,,,site_files_2026-12
 2020-ND-insurance_commissioner,general,jon-godfread,Jon Godfread,Jon Godfread,R,,R,295095,,1,medsl
 2020-ND-insurance_commissioner,general,,Other candidates,,O,,O,6813,,,medsl
-2020-ND-president,general,joe-biden,Joe Biden,Joe Biden,D,,D,115042,,,site_files_2026-12
-2020-ND-president,general,donald-trump,Donald Trump,Donald Trump,R,,R,235751,1,1,site_files_2026-12
-2020-ND-president,general,,Other candidates,,O,,O,11231,,,site_files_2026-12
+2020-ND-president,general,joe-biden,Joe Biden,Joe Biden,D,,D,114902,,,site_files_2026-12
+2020-ND-president,general,donald-trump,Donald Trump,Donald Trump,R,,R,235595,1,1,site_files_2026-12
+2020-ND-president,general,,Other candidates,,O,,O,11322,,,site_files_2026-12
 2020-ND-public_service_commission-Seat_3,general,casey-buchmann,Casey Buchmann,Casey Buchmann,D,,D,110493,,,medsl
 2020-ND-public_service_commission-Seat_3,general,brian-kroshus,Brian Kroshus,Brian Kroshus,R,,R,231898,,1,medsl
 2020-ND-public_service_commission-Seat_3,general,,Other candidates,,O,,O,552,,,medsl
@@ -10703,13 +10703,13 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2020-VT-state_house-Addison-Rutland,general,ruth-shattuck-bernstein,Ruth Shattuck Bernstein,Ruth Shattuckbernstein,D,,D,725,,,klarner_slers
 2020-VT-state_house-Addison-Rutland,general,richard-lenchus,Richard Lenchus,Richard Lenchus,O,,O,157,,,klarner_slers
 2020-VT-state_house-Bennington-1,general,nelson-brownell,Nelson Brownell,Nelson Brownell,D,,D,1324,1,1,klarner_slers
-2020-VT-state_house-Bennington-2,general,timothy-corcoran,Timothy Corcoran,Timothy R. Corcoran II,D,,D,2220,1,1,klarner_slers
-2020-VT-state_house-Bennington-2,general,mary-morrissey,Mary Morrissey,Mary A. Morrissey,R,,R,1940,1,1,klarner_slers
-2020-VT-state_house-Bennington-2,general,dane-whitman,Dane Whitman,Dane Whitman,D,,D,1889,,1,klarner_slers
-2020-VT-state_house-Bennington-2,general,michael-nigro,Michael Nigro,Michael Nigro,D,,D,1491,,1,klarner_slers
-2020-VT-state_house-Bennington-2,general,jim-carroll-vt,Jim Carroll,Jim Carroll,D,,D,1416,1,,klarner_slers
-2020-VT-state_house-Bennington-2,general,colleen-harrington,Colleen Harrington,Colleen Harrington,R,,R,1116,,,klarner_slers
-2020-VT-state_house-Bennington-2,general,peter-brady,Peter Brady,Peter J. Brady Sr.,O,,O,773,,,klarner_slers
+2020-VT-state_house-Bennington-2-1,general,timothy-corcoran,Timothy Corcoran,Timothy R. Corcoran II,D,,D,2220,1,1,klarner_slers
+2020-VT-state_house-Bennington-2-1,general,dane-whitman,Dane Whitman,Dane Whitman,D,,D,1889,,1,klarner_slers
+2020-VT-state_house-Bennington-2-1,general,colleen-harrington,Colleen Harrington,Colleen Harrington,R,,R,1116,,,klarner_slers
+2020-VT-state_house-Bennington-2-2,general,mary-morrissey,Mary Morrissey,Mary A. Morrissey,R,,R,1940,1,1,klarner_slers
+2020-VT-state_house-Bennington-2-2,general,michael-nigro,Michael Nigro,Michael Nigro,D,,D,1491,,1,klarner_slers
+2020-VT-state_house-Bennington-2-2,general,jim-carroll-vt,Jim Carroll,Jim Carroll,D,,D,1416,1,,klarner_slers
+2020-VT-state_house-Bennington-2-2,general,peter-brady,Peter Brady,Peter J. Brady Sr.,O,,O,773,,,klarner_slers
 2020-VT-state_house-Bennington-3,general,david-durfee,David Durfee,David K. Durfee,D,,D,1331,1,1,klarner_slers
 2020-VT-state_house-Bennington-3,general,victor-harwood,Victor Harwood,Victor K. Harwood Jr.,R,,R,967,,,klarner_slers
 2020-VT-state_house-Bennington-4,general,kathleen-james,Kathleen James,Kathleen James,D,,D,2797,1,1,klarner_slers
@@ -10745,60 +10745,60 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2020-VT-state_house-Chittenden-3,general,paul-gross,Paul Gross,Paul Gross,R,,R,1735,,,klarner_slers
 2020-VT-state_house-Chittenden-3,general,benjamin-mutolo,Benjamin Mutolo,Benjamin Mutolo,R,,R,1500,,,klarner_slers
 2020-VT-state_house-Chittenden-3,general,tomas-cummings,Tomas Cummings,Tomas Cummings,O,,O,526,,,klarner_slers
-2020-VT-state_house-Chittenden-4,general,mike-yantachka,Mike Yantachka,Michael Yantachka,D,,D,2231,1,1,klarner_slers
-2020-VT-state_house-Chittenden-4,general,bill-lippert,Bill Lippert,Bill Lippert,D,,D,1974,1,1,klarner_slers
-2020-VT-state_house-Chittenden-4,general,sarah-toscano,Sarah Toscano,Sarah Toscano,R,,R,963,,,klarner_slers
-2020-VT-state_house-Chittenden-5,general,kate-webb,Kate Webb,Kate Webb,D,,D,2488,1,1,klarner_slers
-2020-VT-state_house-Chittenden-5,general,jessica-brumsted,Jessica Brumsted,Jessica Brumsted,D,,D,2265,1,1,klarner_slers
-2020-VT-state_house-Chittenden-6,general,tiff-bluemle,Tiff Bluemle,Tiff Bluemle,D,,D,3713,,1,klarner_slers
-2020-VT-state_house-Chittenden-6,general,carol-ode,Carol Ode,Carol Ode,D,,D,3641,1,1,klarner_slers
-2020-VT-state_house-Chittenden-6,general,gabrielle-stebbins,Gabrielle Stebbins,Gabrielle Stebbins,D,,D,3470,,1,klarner_slers
-2020-VT-state_house-Chittenden-6,general,jill-krowinski,Jill Krowinski,Jill Krowinski,D,,D,3321,1,1,klarner_slers
-2020-VT-state_house-Chittenden-6,general,bob-hooper,Bob Hooper,Robert Hooper,D,,D,3305,1,1,klarner_slers
-2020-VT-state_house-Chittenden-6,general,curt-mccormack,Curt McCormack,Curt McCormack,D,,D,2717,1,1,klarner_slers
-2020-VT-state_house-Chittenden-6,general,hal-colston,Hal Colston,Hal Colston,D,,D,2551,,1,klarner_slers
-2020-VT-state_house-Chittenden-6,general,taylor-small,Taylor Small,Taylor Small,D,,D,2423,,1,klarner_slers
-2020-VT-state_house-Chittenden-6,general,emma-mulvaney-stanak,Emma Mulvaney-Stanak,Emma Mulvaney-Stanak,D,,D,2223,,1,klarner_slers
-2020-VT-state_house-Chittenden-6,general,selene-colburn,Selene Colburn,Selene Colburn,D,,D,2147,1,1,klarner_slers
-2020-VT-state_house-Chittenden-6,general,brian-cina,Brian Cina,Brian Cina,D,,D,1858,1,1,klarner_slers
-2020-VT-state_house-Chittenden-6,general,barbara-rachelson,Barbara Rachelson,Barbara Rachelson,D,,D,1082,1,1,klarner_slers
-2020-VT-state_house-Chittenden-6,general,tom-licata,Tom Licata,Tom Licata,O,,O,1016,,,klarner_slers
-2020-VT-state_house-Chittenden-6,general,james-ehlers,James Ehlers,James Ehlers,O,,O,867,,,klarner_slers
-2020-VT-state_house-Chittenden-7,general,john-killacky,John Killacky,John Killacky,D,,D,2506,1,1,klarner_slers
-2020-VT-state_house-Chittenden-7,general,ann-pugh,Ann Pugh,Ann Pugh,D,,D,2385,1,1,klarner_slers
-2020-VT-state_house-Chittenden-7,general,martin-lalonde,Martin LaLonde,Martin Lalonde,D,,D,2345,1,1,klarner_slers
-2020-VT-state_house-Chittenden-7,general,maida-townsend,Maida Townsend,Maida F. Townsend,D,,D,2292,1,1,klarner_slers
-2020-VT-state_house-Chittenden-7,general,steve-fisher,Steve Fisher,Steve Fisher,R,,R,1015,,,klarner_slers
-2020-VT-state_house-Chittenden-8,general,lori-houghton,Lori Houghton,Lori Houghton,D,,D,3828,1,1,klarner_slers
-2020-VT-state_house-Chittenden-8,general,karen-dolan,Karen Dolan,Karen Dolan,D,,D,3474,,1,klarner_slers
-2020-VT-state_house-Chittenden-8,general,marybeth-redmond,Marybeth Redmond,Marybeth Redmond,D,,D,3234,1,1,klarner_slers
-2020-VT-state_house-Chittenden-8,general,tanya-vyhovsky,Tanya Vyhovsky,Tanya Vyhovsky,D,,D,2273,,1,klarner_slers
-2020-VT-state_house-Chittenden-8,general,thomas-nelson,Thomas Nelson,Thomas M. Nelson,R,,R,1840,,,klarner_slers
-2020-VT-state_house-Chittenden-8,general,maryse-dunbar,Maryse Dunbar,Maryse B. Dunbar,R,,R,1793,,,klarner_slers
-2020-VT-state_house-Chittenden-8,general,edmond-daudelin,Edmond Daudelin,Edmond J. Daudelin,R,,R,1605,,,klarner_slers
-2020-VT-state_house-Chittenden-8,general,brett-gaskill,Brett Gaskill,Brett L. Gaskill,R,,R,1525,,,klarner_slers
-2020-VT-state_house-Chittenden-8,general,alyssa-black,Alyssa Black,Alyssa Black,D,,D,1455,,1,klarner_slers
-2020-VT-state_house-Chittenden-8,general,robert-bancroft,Robert Bancroft,Robert L. Bancroft,R,,R,1141,1,,klarner_slers
-2020-VT-state_house-Chittenden-8,general,andy-watts,Andy Watts,Andy Watts,O,,O,303,,,klarner_slers
-2020-VT-state_house-Chittenden-8,general,varpilah-chase,Varpilah Chase,V. Chase,O,,O,302,,,klarner_slers
-2020-VT-state_house-Chittenden-9,general,pat-brennan,Pat Brennan,Patrick Brennan,R,,R,2815,1,1,klarner_slers
-2020-VT-state_house-Chittenden-9,general,sarita-austin,Sarita Austin,Sarita Austin,D,,D,2582,1,1,klarner_slers
-2020-VT-state_house-Chittenden-9,general,curt-taylor,Curt Taylor,Curt Taylor,D,,D,2182,1,1,klarner_slers
-2020-VT-state_house-Chittenden-9,general,jon-lynch,Jon Lynch,Jon Lynch,R,,R,1995,,,klarner_slers
-2020-VT-state_house-Chittenden-9,general,seth-chase,Seth Chase,Seth Chase,D,,D,1885,1,1,klarner_slers
-2020-VT-state_house-Chittenden-9,general,doug-wood,Doug Wood,Doug Wood,R,,R,1261,,,klarner_slers
-2020-VT-state_house-Chittenden-9,general,deserae-morin,Deserae Morin,Deserae Morin,R,,R,1107,,,klarner_slers
+2020-VT-state_house-Chittenden-4-1,general,mike-yantachka,Mike Yantachka,Michael Yantachka,D,,D,2231,1,1,klarner_slers
+2020-VT-state_house-Chittenden-4-2,general,bill-lippert,Bill Lippert,Bill Lippert,D,,D,1974,1,1,klarner_slers
+2020-VT-state_house-Chittenden-4-2,general,sarah-toscano,Sarah Toscano,Sarah Toscano,R,,R,963,,,klarner_slers
+2020-VT-state_house-Chittenden-5-1,general,kate-webb,Kate Webb,Kate Webb,D,,D,2488,1,1,klarner_slers
+2020-VT-state_house-Chittenden-5-2,general,jessica-brumsted,Jessica Brumsted,Jessica Brumsted,D,,D,2265,1,1,klarner_slers
+2020-VT-state_house-Chittenden-6-1,general,carol-ode,Carol Ode,Carol Ode,D,,D,3641,1,1,klarner_slers
+2020-VT-state_house-Chittenden-6-1,general,bob-hooper,Bob Hooper,Robert Hooper,D,,D,3305,1,1,klarner_slers
+2020-VT-state_house-Chittenden-6-2,general,emma-mulvaney-stanak,Emma Mulvaney-Stanak,Emma Mulvaney-Stanak,D,,D,2223,,1,klarner_slers
+2020-VT-state_house-Chittenden-6-3,general,jill-krowinski,Jill Krowinski,Jill Krowinski,D,,D,3321,1,1,klarner_slers
+2020-VT-state_house-Chittenden-6-3,general,curt-mccormack,Curt McCormack,Curt McCormack,D,,D,2717,1,1,klarner_slers
+2020-VT-state_house-Chittenden-6-4,general,selene-colburn,Selene Colburn,Selene Colburn,D,,D,2147,1,1,klarner_slers
+2020-VT-state_house-Chittenden-6-4,general,brian-cina,Brian Cina,Brian Cina,D,,D,1858,1,1,klarner_slers
+2020-VT-state_house-Chittenden-6-5,general,tiff-bluemle,Tiff Bluemle,Tiff Bluemle,D,,D,3713,,1,klarner_slers
+2020-VT-state_house-Chittenden-6-5,general,gabrielle-stebbins,Gabrielle Stebbins,Gabrielle Stebbins,D,,D,3470,,1,klarner_slers
+2020-VT-state_house-Chittenden-6-5,general,tom-licata,Tom Licata,Tom Licata,O,,O,1016,,,klarner_slers
+2020-VT-state_house-Chittenden-6-6,general,barbara-rachelson,Barbara Rachelson,Barbara Rachelson,D,,D,1082,1,1,klarner_slers
+2020-VT-state_house-Chittenden-6-7,general,hal-colston,Hal Colston,Hal Colston,D,,D,2551,,1,klarner_slers
+2020-VT-state_house-Chittenden-6-7,general,taylor-small,Taylor Small,Taylor Small,D,,D,2423,,1,klarner_slers
+2020-VT-state_house-Chittenden-6-7,general,james-ehlers,James Ehlers,James Ehlers,O,,O,867,,,klarner_slers
+2020-VT-state_house-Chittenden-7-1,general,martin-lalonde,Martin LaLonde,Martin Lalonde,D,,D,2345,1,1,klarner_slers
+2020-VT-state_house-Chittenden-7-2,general,ann-pugh,Ann Pugh,Ann Pugh,D,,D,2385,1,1,klarner_slers
+2020-VT-state_house-Chittenden-7-2,general,steve-fisher,Steve Fisher,Steve Fisher,R,,R,1015,,,klarner_slers
+2020-VT-state_house-Chittenden-7-3,general,john-killacky,John Killacky,John Killacky,D,,D,2506,1,1,klarner_slers
+2020-VT-state_house-Chittenden-7-4,general,maida-townsend,Maida Townsend,Maida F. Townsend,D,,D,2292,1,1,klarner_slers
+2020-VT-state_house-Chittenden-8-1,general,marybeth-redmond,Marybeth Redmond,Marybeth Redmond,D,,D,3234,1,1,klarner_slers
+2020-VT-state_house-Chittenden-8-1,general,tanya-vyhovsky,Tanya Vyhovsky,Tanya Vyhovsky,D,,D,2273,,1,klarner_slers
+2020-VT-state_house-Chittenden-8-1,general,thomas-nelson,Thomas Nelson,Thomas M. Nelson,R,,R,1840,,,klarner_slers
+2020-VT-state_house-Chittenden-8-1,general,maryse-dunbar,Maryse Dunbar,Maryse B. Dunbar,R,,R,1793,,,klarner_slers
+2020-VT-state_house-Chittenden-8-1,general,varpilah-chase,Varpilah Chase,V. Chase,O,,O,302,,,klarner_slers
+2020-VT-state_house-Chittenden-8-2,general,lori-houghton,Lori Houghton,Lori Houghton,D,,D,3828,1,1,klarner_slers
+2020-VT-state_house-Chittenden-8-2,general,karen-dolan,Karen Dolan,Karen Dolan,D,,D,3474,,1,klarner_slers
+2020-VT-state_house-Chittenden-8-2,general,edmond-daudelin,Edmond Daudelin,Edmond J. Daudelin,R,,R,1605,,,klarner_slers
+2020-VT-state_house-Chittenden-8-2,general,brett-gaskill,Brett Gaskill,Brett L. Gaskill,R,,R,1525,,,klarner_slers
+2020-VT-state_house-Chittenden-8-3,general,alyssa-black,Alyssa Black,Alyssa Black,D,,D,1455,,1,klarner_slers
+2020-VT-state_house-Chittenden-8-3,general,robert-bancroft,Robert Bancroft,Robert L. Bancroft,R,,R,1141,1,,klarner_slers
+2020-VT-state_house-Chittenden-8-3,general,andy-watts,Andy Watts,Andy Watts,O,,O,303,,,klarner_slers
+2020-VT-state_house-Chittenden-9-1,general,curt-taylor,Curt Taylor,Curt Taylor,D,,D,2182,1,1,klarner_slers
+2020-VT-state_house-Chittenden-9-1,general,seth-chase,Seth Chase,Seth Chase,D,,D,1885,1,1,klarner_slers
+2020-VT-state_house-Chittenden-9-1,general,doug-wood,Doug Wood,Doug Wood,R,,R,1261,,,klarner_slers
+2020-VT-state_house-Chittenden-9-1,general,deserae-morin,Deserae Morin,Deserae Morin,R,,R,1107,,,klarner_slers
+2020-VT-state_house-Chittenden-9-2,general,pat-brennan,Pat Brennan,Patrick Brennan,R,,R,2815,1,1,klarner_slers
+2020-VT-state_house-Chittenden-9-2,general,sarita-austin,Sarita Austin,Sarita Austin,D,,D,2582,1,1,klarner_slers
+2020-VT-state_house-Chittenden-9-2,general,jon-lynch,Jon Lynch,Jon Lynch,R,,R,1995,,,klarner_slers
 2020-VT-state_house-Essex-Caledonia,general,terri-lynn-williams,Terri Lynn Williams,Terri Lynn Williams,R,,R,1229,,1,klarner_slers
 2020-VT-state_house-Essex-Caledonia,general,clement-bissonnette,Clement Bissonnette,Clement Bissonnette,D,,D,732,1,,klarner_slers
 2020-VT-state_house-Franklin-1,general,carl-rosenquist,Carl Rosenquist,Carl Rosenquist,R,,R,1623,1,1,klarner_slers
 2020-VT-state_house-Franklin-1,general,ben-chiappinelli,Ben Chiappinelli,Ben Chiappinelli,O,,O,1192,,,klarner_slers
 2020-VT-state_house-Franklin-2,general,barbara-murphy,Barbara Murphy,Barbara Smith Murphy,O,,O,2484,1,1,klarner_slers
-2020-VT-state_house-Franklin-3,general,casey-toof,Casey Toof,Casey Toof,R,,R,2429,1,1,klarner_slers
-2020-VT-state_house-Franklin-3,general,lynn-dickinson,Lynn Dickinson,Eileen Dickinson,R,,R,2141,1,1,klarner_slers
-2020-VT-state_house-Franklin-3,general,mike-mccarthy,Mike McCarthy,Mike McCarthy,D,,D,2022,1,1,klarner_slers
-2020-VT-state_house-Franklin-3,general,david-glidden,David Glidden,David Glidden,D,,D,1274,,,klarner_slers
-2020-VT-state_house-Franklin-3,general,bruce-cheeseman,Bruce Cheeseman,Bruce F. Cheeseman,R,,R,1226,,,klarner_slers
-2020-VT-state_house-Franklin-3,general,wayne-billado,Wayne Billado,Wayne Billado III,O,,O,265,,,klarner_slers
+2020-VT-state_house-Franklin-3-1,general,casey-toof,Casey Toof,Casey Toof,R,,R,2429,1,1,klarner_slers
+2020-VT-state_house-Franklin-3-1,general,mike-mccarthy,Mike McCarthy,Mike McCarthy,D,,D,2022,1,1,klarner_slers
+2020-VT-state_house-Franklin-3-1,general,david-glidden,David Glidden,David Glidden,D,,D,1274,,,klarner_slers
+2020-VT-state_house-Franklin-3-1,general,bruce-cheeseman,Bruce Cheeseman,Bruce F. Cheeseman,R,,R,1226,,,klarner_slers
+2020-VT-state_house-Franklin-3-1,general,wayne-billado,Wayne Billado,Wayne Billado III,O,,O,265,,,klarner_slers
+2020-VT-state_house-Franklin-3-2,general,lynn-dickinson,Lynn Dickinson,Eileen Dickinson,R,,R,2141,1,1,klarner_slers
 2020-VT-state_house-Franklin-4,general,brian-savage,Brian Savage,Brian K. Savage,R,,R,2460,1,1,klarner_slers
 2020-VT-state_house-Franklin-4,general,bob-norris,Bob Norris,Robert W. Norris,R,,R,2440,,1,klarner_slers
 2020-VT-state_house-Franklin-4,general,nicholas-brosseau,Nicholas Brosseau,Nicholas A. Brosseau,D,,D,1422,,,klarner_slers
@@ -10857,12 +10857,12 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2020-VT-state_house-Rutland-3,general,robert-richards,Robert Richards,Robert Richards,D,,D,1671,,,klarner_slers
 2020-VT-state_house-Rutland-4,general,thomas-terenzini,Thomas Terenzini,Thomas Terenzini,R,,R,1306,1,1,klarner_slers
 2020-VT-state_house-Rutland-4,general,barbara-noyes-pulling,Barbara Noyes Pulling,Barbara Noyespulling,D,,D,1107,,,klarner_slers
-2020-VT-state_house-Rutland-5,general,peter-fagan,Peter Fagan,Peter J. Fagan,R,,R,1932,1,1,klarner_slers
-2020-VT-state_house-Rutland-5,general,larry-cupoli,Larry Cupoli,Larry Cupoli,R,,R,1606,1,1,klarner_slers
-2020-VT-state_house-Rutland-5,general,william-notte,William Notte,William Notte,D,,D,1020,1,1,klarner_slers
-2020-VT-state_house-Rutland-5,general,sherri-prouty,Sherri Prouty,Sherri Prouty,R,,R,847,,,klarner_slers
-2020-VT-state_house-Rutland-5,general,mary-howard,Mary Howard,Mary E. Howard,D,,D,806,1,1,klarner_slers
-2020-VT-state_house-Rutland-5,general,john-cioffi,John Cioffi,John P. Cioffi Jr.,R,,R,639,,,klarner_slers
+2020-VT-state_house-Rutland-5-1,general,peter-fagan,Peter Fagan,Peter J. Fagan,R,,R,1932,1,1,klarner_slers
+2020-VT-state_house-Rutland-5-2,general,larry-cupoli,Larry Cupoli,Larry Cupoli,R,,R,1606,1,1,klarner_slers
+2020-VT-state_house-Rutland-5-3,general,mary-howard,Mary Howard,Mary E. Howard,D,,D,806,1,1,klarner_slers
+2020-VT-state_house-Rutland-5-3,general,john-cioffi,John Cioffi,John P. Cioffi Jr.,R,,R,639,,,klarner_slers
+2020-VT-state_house-Rutland-5-4,general,william-notte,William Notte,William Notte,D,,D,1020,1,1,klarner_slers
+2020-VT-state_house-Rutland-5-4,general,sherri-prouty,Sherri Prouty,Sherri Prouty,R,,R,847,,,klarner_slers
 2020-VT-state_house-Rutland-6,general,charles-shaw,Charles Shaw,Charles Shaw,R,,R,2803,1,1,klarner_slers
 2020-VT-state_house-Rutland-6,general,stephanie-jerome,Stephanie Jerome,Stephanie Z. Jerome,D,,D,2112,1,1,klarner_slers
 2020-VT-state_house-Rutland-6,general,david-soulia,David Soulia,David Soulia,R,,R,1869,,,klarner_slers
@@ -10895,10 +10895,10 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2020-VT-state_house-Washington-Chittenden,general,chris-viens,Chris Viens,Chris Viens,O,,O,1417,,,klarner_slers
 2020-VT-state_house-Washington-Chittenden,general,brock-coderre,Brock Coderre,Brock Coderre,R,,R,1188,,,klarner_slers
 2020-VT-state_house-Windham-1,general,sara-coffey,Sara Coffey,Sara Coffey,D,,D,2136,1,1,klarner_slers
-2020-VT-state_house-Windham-2,general,mollie-burke,Mollie Burke,Mollie S. Burke,D,,D,1834,1,1,klarner_slers
-2020-VT-state_house-Windham-2,general,tristan-toleno,Tristan Toleno,Tristan Toleno,D,,D,1808,1,1,klarner_slers
-2020-VT-state_house-Windham-2,general,emilie-kornheiser,Emilie Kornheiser,Emilie Kornheiser,D,,D,1709,1,1,klarner_slers
-2020-VT-state_house-Windham-2,general,rick-morton,Rick Morton,Richard Morton,R,,R,560,,,klarner_slers
+2020-VT-state_house-Windham-2-1,general,emilie-kornheiser,Emilie Kornheiser,Emilie Kornheiser,D,,D,1709,1,1,klarner_slers
+2020-VT-state_house-Windham-2-1,general,rick-morton,Rick Morton,Richard Morton,R,,R,560,,,klarner_slers
+2020-VT-state_house-Windham-2-2,general,mollie-burke,Mollie Burke,Mollie S. Burke,D,,D,1834,1,1,klarner_slers
+2020-VT-state_house-Windham-2-3,general,tristan-toleno,Tristan Toleno,Tristan Toleno,D,,D,1808,1,1,klarner_slers
 2020-VT-state_house-Windham-3,general,leslie-goldman,Leslie Goldman,Leslie Goldman,D,,D,2182,,1,klarner_slers
 2020-VT-state_house-Windham-3,general,carolyn-partridge,Carolyn Partridge,Carolyn W. Partridge,D,,D,2032,1,1,klarner_slers
 2020-VT-state_house-Windham-3,general,ryan-coyne,Ryan Coyne,Ryan Coyne,O,,O,1295,,,klarner_slers
@@ -10915,18 +10915,18 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2020-VT-state_house-Windsor-2,general,john-arrison,John Arrison,John Arrison,D,,D,1101,,1,klarner_slers
 2020-VT-state_house-Windsor-2,general,michael-kell,Michael Kell,Michael F. Kell Sr.,R,,R,1059,,,klarner_slers
 2020-VT-state_house-Windsor-2,general,sean-whalen,Sean Whalen,Sean Whalen,O,,O,309,,,klarner_slers
-2020-VT-state_house-Windsor-3,general,kristi-morris,Kristi Morris,Kristi C. Morris,D,,D,2248,,1,klarner_slers
-2020-VT-state_house-Windsor-3,general,alice-emmons,Alice Emmons,Alice M. Emmons,D,,D,2169,1,1,klarner_slers
-2020-VT-state_house-Windsor-3,general,randy-gray,Randy Gray,Randy A. Gray,R,,R,1608,,,klarner_slers
-2020-VT-state_house-Windsor-3,general,thomas-bock,Thomas Bock,Thomas A. Bock,D,,D,1453,1,1,klarner_slers
-2020-VT-state_house-Windsor-3,general,stuart-beam,Stuart Beam,Stuart Beam,R,,R,1330,,,klarner_slers
-2020-VT-state_house-Windsor-3,general,chester-alden,Chester Alden,Chester Alden,R,,R,872,,,klarner_slers
-2020-VT-state_house-Windsor-4,general,kevin-christie,Kevin Christie,Kevin Christie,D,,D,2789,1,1,klarner_slers
-2020-VT-state_house-Windsor-4,general,rebecca-white,Rebecca White,Rebecca White,D,,D,2698,1,1,klarner_slers
-2020-VT-state_house-Windsor-4,general,heather-surprenant,Heather Surprenant,Heather Surprenant,D,,D,1616,,1,klarner_slers
-2020-VT-state_house-Windsor-4,general,alice-flanders,Alice Flanders,Alice Flanders,R,,R,1384,,,klarner_slers
-2020-VT-state_house-Windsor-4,general,mark-donka,Mark Donka,Mark Donka,R,,R,1049,,,klarner_slers
-2020-VT-state_house-Windsor-4,general,nicholas-bramlage,Nicholas Bramlage,Nicholas Bramlage,O,,O,666,,,klarner_slers
+2020-VT-state_house-Windsor-3-1,general,thomas-bock,Thomas Bock,Thomas A. Bock,D,,D,1453,1,1,klarner_slers
+2020-VT-state_house-Windsor-3-1,general,chester-alden,Chester Alden,Chester Alden,R,,R,872,,,klarner_slers
+2020-VT-state_house-Windsor-3-2,general,kristi-morris,Kristi Morris,Kristi C. Morris,D,,D,2248,,1,klarner_slers
+2020-VT-state_house-Windsor-3-2,general,alice-emmons,Alice Emmons,Alice M. Emmons,D,,D,2169,1,1,klarner_slers
+2020-VT-state_house-Windsor-3-2,general,randy-gray,Randy Gray,Randy A. Gray,R,,R,1608,,,klarner_slers
+2020-VT-state_house-Windsor-3-2,general,stuart-beam,Stuart Beam,Stuart Beam,R,,R,1330,,,klarner_slers
+2020-VT-state_house-Windsor-4-1,general,heather-surprenant,Heather Surprenant,Heather Surprenant,D,,D,1616,,1,klarner_slers
+2020-VT-state_house-Windsor-4-1,general,mark-donka,Mark Donka,Mark Donka,R,,R,1049,,,klarner_slers
+2020-VT-state_house-Windsor-4-2,general,kevin-christie,Kevin Christie,Kevin Christie,D,,D,2789,1,1,klarner_slers
+2020-VT-state_house-Windsor-4-2,general,rebecca-white,Rebecca White,Rebecca White,D,,D,2698,1,1,klarner_slers
+2020-VT-state_house-Windsor-4-2,general,alice-flanders,Alice Flanders,Alice Flanders,R,,R,1384,,,klarner_slers
+2020-VT-state_house-Windsor-4-2,general,nicholas-bramlage,Nicholas Bramlage,Nicholas Bramlage,O,,O,666,,,klarner_slers
 2020-VT-state_house-Windsor-5,general,charlie-kimbell,Charlie Kimbell,Charlie Kimbell,D,,D,2454,1,1,klarner_slers
 2020-VT-state_house-Windsororange-1,general,john-o-brien,John O'Brien,John Obrien,D,,D,1868,1,1,klarner_slers
 2020-VT-state_house-Windsororange-2,general,jim-masland,Jim Masland,Jim Masland,D,,D,4726,1,1,klarner_slers

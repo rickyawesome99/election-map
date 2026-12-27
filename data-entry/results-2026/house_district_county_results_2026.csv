@@ -102,84 +102,84 @@ year,state,district,county_fips,county_name,dem,gop,oth,total,source
 2026,AL,7,01125,Tuscaloosa,22185,12765,27,34977,Alabama Secretary of State
 2026,AL,7,01129,Washington,1850,4349,2,6201,Alabama Secretary of State
 2026,AL,7,01131,Wilcox,3558,1448,44,5050,Alabama Secretary of State
-2026,AR,1,05001,Arkansas,1197,2721,134,4052,civicAPI
-2026,AR,1,05005,Baxter,3293,10443,462,14198,civicAPI
-2026,AR,1,05009,Boone,2293,8580,441,11314,civicAPI
-2026,AR,1,05017,Chicot,1750,1234,66,3050,civicAPI
-2026,AR,1,05021,Clay,676,2564,116,3356,civicAPI
-2026,AR,1,05031,Craighead,9721,15477,912,26110,civicAPI
-2026,AR,1,05035,Crittenden,6193,4496,232,10921,civicAPI
-2026,AR,1,05037,Cross,1206,2895,135,4236,civicAPI
-2026,AR,1,05041,Desha,1457,1300,84,2841,civicAPI
-2026,AR,1,05049,Fulton,747,2584,130,3461,civicAPI
-2026,AR,1,05055,Greene,2443,7786,373,10602,civicAPI
-2026,AR,1,05063,Independence,2074,6734,318,9126,civicAPI
-2026,AR,1,05065,Izard,765,3486,189,4440,civicAPI
-2026,AR,1,05067,Jackson,926,2225,115,3266,civicAPI
-2026,AR,1,05075,Lawrence,707,2973,197,3877,civicAPI
-2026,AR,1,05077,Lee,1054,858,55,1967,civicAPI
-2026,AR,1,05079,Lincoln,695,1687,85,2467,civicAPI
-2026,AR,1,05085,Lonoke,5708,15852,1006,22566,civicAPI
-2026,AR,1,05089,Marion,1186,4181,212,5579,civicAPI
-2026,AR,1,05093,Mississippi,3108,4272,254,7634,civicAPI
-2026,AR,1,05095,Monroe,896,1061,68,2025,civicAPI
-2026,AR,1,05107,Phillips,2445,1577,91,4113,civicAPI
-2026,AR,1,05111,Poinsett,1015,3987,206,5208,civicAPI
-2026,AR,1,05117,Prairie,402,1845,72,2319,civicAPI
-2026,AR,1,05119,Pulaski,1944,642,86,2672,civicAPI
-2026,AR,1,05121,Randolph,905,3304,215,4424,civicAPI
-2026,AR,1,05129,Searcy,468,1921,142,2531,civicAPI
-2026,AR,1,05135,Sharp,1083,4103,183,5369,civicAPI
-2026,AR,1,05123,St. Francis,2519,2096,150,4765,civicAPI
-2026,AR,1,05137,Stone,880,3229,167,4276,civicAPI
-2026,AR,1,05147,Woodruff,582,1140,59,1781,civicAPI
-2026,AR,2,05023,Cleburne,1800,7701,0,9501,civicAPI
-2026,AR,2,05029,Conway,2296,4301,0,6597,civicAPI
-2026,AR,2,05045,Faulkner,16865,23242,0,40107,civicAPI
-2026,AR,2,05105,Perry,844,2359,0,3203,civicAPI
-2026,AR,2,05119,Pulaski,79181,41726,0,120907,civicAPI
-2026,AR,2,05125,Saline,15812,27539,0,43351,civicAPI
-2026,AR,2,05141,Van Buren,1265,4117,0,5382,civicAPI
-2026,AR,2,05145,White,5504,16664,0,22168,civicAPI
-2026,AR,3,05007,Benton,39740,54882,3609,98231,civicAPI
-2026,AR,3,05015,Carroll,3338,5031,360,8729,civicAPI
-2026,AR,3,05033,Crawford,3666,11758,639,16063,civicAPI
-2026,AR,3,05087,Madison,1202,3715,237,5154,civicAPI
-2026,AR,3,05131,Sebastian,9633,18039,1256,28928,civicAPI
-2026,AR,3,05143,Washington,39012,34072,2326,75410,civicAPI
-2026,AR,4,05003,Ashley,1473,3696,0,5169,civicAPI
-2026,AR,4,05011,Bradley,782,1500,0,2282,civicAPI
-2026,AR,4,05013,Calhoun,340,1031,0,1371,civicAPI
-2026,AR,4,05019,Clark,2476,3345,0,5821,civicAPI
-2026,AR,4,05025,Cleveland,428,1865,0,2293,civicAPI
-2026,AR,4,05027,Columbia,2065,3626,0,5691,civicAPI
-2026,AR,4,05039,Dallas,676,1030,0,1706,civicAPI
-2026,AR,4,05043,Drew,1816,3183,0,4999,civicAPI
-2026,AR,4,05047,Franklin,1125,3983,0,5108,civicAPI
-2026,AR,4,05051,Garland,10651,20325,0,30976,civicAPI
-2026,AR,4,05053,Grant,1011,4174,0,5185,civicAPI
-2026,AR,4,05057,Hempstead,1434,2588,0,4022,civicAPI
-2026,AR,4,05059,Hot Spring,2413,6069,0,8482,civicAPI
-2026,AR,4,05061,Howard,962,2240,0,3202,civicAPI
-2026,AR,4,05069,Jefferson,10597,6334,0,16931,civicAPI
-2026,AR,4,05071,Johnson,1911,4684,0,6595,civicAPI
-2026,AR,4,05073,Lafayette,653,1170,0,1823,civicAPI
-2026,AR,4,05081,Little River,930,2744,0,3674,civicAPI
-2026,AR,4,05083,Logan,1256,4365,0,5621,civicAPI
-2026,AR,4,05091,Miller,3074,7558,0,10632,civicAPI
-2026,AR,4,05097,Montgomery,520,2056,0,2576,civicAPI
-2026,AR,4,05099,Nevada,703,1378,0,2081,civicAPI
-2026,AR,4,05101,Newton,644,2215,0,2859,civicAPI
-2026,AR,4,05103,Ouachita,2826,3535,0,6361,civicAPI
-2026,AR,4,05109,Pike,502,2379,0,2881,civicAPI
-2026,AR,4,05113,Polk,957,4291,0,5248,civicAPI
-2026,AR,4,05115,Pope,4777,11707,0,16484,civicAPI
-2026,AR,4,05119,Pulaski,5080,1368,0,6448,civicAPI
-2026,AR,4,05127,Scott,378,2203,0,2581,civicAPI
-2026,AR,4,05131,Sebastian,540,2325,0,2865,civicAPI
-2026,AR,4,05133,Sevier,916,2163,0,3079,civicAPI
-2026,AR,4,05139,Union,4315,7044,0,11359,civicAPI
-2026,AR,4,05149,Yell,1145,3339,0,4484,civicAPI
+2026,AR,1,05001,Arkansas,1197,2721,134,4052,Arkansas Secretary of State
+2026,AR,1,05005,Baxter,3293,10443,462,14198,Arkansas Secretary of State
+2026,AR,1,05009,Boone,2293,8580,441,11314,Arkansas Secretary of State
+2026,AR,1,05017,Chicot,1750,1234,66,3050,Arkansas Secretary of State
+2026,AR,1,05021,Clay,676,2564,116,3356,Arkansas Secretary of State
+2026,AR,1,05031,Craighead,9721,15477,912,26110,Arkansas Secretary of State
+2026,AR,1,05035,Crittenden,6193,4496,232,10921,Arkansas Secretary of State
+2026,AR,1,05037,Cross,1206,2895,135,4236,Arkansas Secretary of State
+2026,AR,1,05041,Desha,1457,1300,84,2841,Arkansas Secretary of State
+2026,AR,1,05049,Fulton,747,2584,130,3461,Arkansas Secretary of State
+2026,AR,1,05055,Greene,2443,7786,373,10602,Arkansas Secretary of State
+2026,AR,1,05063,Independence,2074,6734,318,9126,Arkansas Secretary of State
+2026,AR,1,05065,Izard,765,3486,189,4440,Arkansas Secretary of State
+2026,AR,1,05067,Jackson,926,2225,115,3266,Arkansas Secretary of State
+2026,AR,1,05075,Lawrence,707,2973,197,3877,Arkansas Secretary of State
+2026,AR,1,05077,Lee,1054,858,55,1967,Arkansas Secretary of State
+2026,AR,1,05079,Lincoln,695,1687,85,2467,Arkansas Secretary of State
+2026,AR,1,05085,Lonoke,5708,15852,1006,22566,Arkansas Secretary of State
+2026,AR,1,05089,Marion,1186,4181,212,5579,Arkansas Secretary of State
+2026,AR,1,05093,Mississippi,3108,4272,254,7634,Arkansas Secretary of State
+2026,AR,1,05095,Monroe,896,1061,68,2025,Arkansas Secretary of State
+2026,AR,1,05107,Phillips,2445,1577,91,4113,Arkansas Secretary of State
+2026,AR,1,05111,Poinsett,1015,3987,206,5208,Arkansas Secretary of State
+2026,AR,1,05117,Prairie,402,1845,72,2319,Arkansas Secretary of State
+2026,AR,1,05119,Pulaski,1944,642,86,2672,Arkansas Secretary of State
+2026,AR,1,05121,Randolph,905,3304,215,4424,Arkansas Secretary of State
+2026,AR,1,05129,Searcy,468,1921,142,2531,Arkansas Secretary of State
+2026,AR,1,05135,Sharp,1083,4103,183,5369,Arkansas Secretary of State
+2026,AR,1,05123,St. Francis,2519,2096,150,4765,Arkansas Secretary of State
+2026,AR,1,05137,Stone,880,3229,167,4276,Arkansas Secretary of State
+2026,AR,1,05147,Woodruff,582,1140,59,1781,Arkansas Secretary of State
+2026,AR,2,05023,Cleburne,1800,7701,0,9501,Arkansas Secretary of State
+2026,AR,2,05029,Conway,2296,4301,0,6597,Arkansas Secretary of State
+2026,AR,2,05045,Faulkner,16865,23242,0,40107,Arkansas Secretary of State
+2026,AR,2,05105,Perry,844,2359,0,3203,Arkansas Secretary of State
+2026,AR,2,05119,Pulaski,79181,41726,0,120907,Arkansas Secretary of State
+2026,AR,2,05125,Saline,15812,27539,0,43351,Arkansas Secretary of State
+2026,AR,2,05141,Van Buren,1265,4117,0,5382,Arkansas Secretary of State
+2026,AR,2,05145,White,5504,16664,0,22168,Arkansas Secretary of State
+2026,AR,3,05007,Benton,39740,54882,3609,98231,Arkansas Secretary of State
+2026,AR,3,05015,Carroll,3338,5031,360,8729,Arkansas Secretary of State
+2026,AR,3,05033,Crawford,3666,11758,639,16063,Arkansas Secretary of State
+2026,AR,3,05087,Madison,1202,3715,237,5154,Arkansas Secretary of State
+2026,AR,3,05131,Sebastian,9633,18039,1256,28928,Arkansas Secretary of State
+2026,AR,3,05143,Washington,39012,34072,2326,75410,Arkansas Secretary of State
+2026,AR,4,05003,Ashley,1473,3696,0,5169,Arkansas Secretary of State
+2026,AR,4,05011,Bradley,782,1500,0,2282,Arkansas Secretary of State
+2026,AR,4,05013,Calhoun,340,1031,0,1371,Arkansas Secretary of State
+2026,AR,4,05019,Clark,2476,3345,0,5821,Arkansas Secretary of State
+2026,AR,4,05025,Cleveland,428,1865,0,2293,Arkansas Secretary of State
+2026,AR,4,05027,Columbia,2065,3626,0,5691,Arkansas Secretary of State
+2026,AR,4,05039,Dallas,676,1030,0,1706,Arkansas Secretary of State
+2026,AR,4,05043,Drew,1816,3183,0,4999,Arkansas Secretary of State
+2026,AR,4,05047,Franklin,1125,3983,0,5108,Arkansas Secretary of State
+2026,AR,4,05051,Garland,10651,20325,0,30976,Arkansas Secretary of State
+2026,AR,4,05053,Grant,1011,4174,0,5185,Arkansas Secretary of State
+2026,AR,4,05057,Hempstead,1434,2588,0,4022,Arkansas Secretary of State
+2026,AR,4,05059,Hot Spring,2413,6069,0,8482,Arkansas Secretary of State
+2026,AR,4,05061,Howard,962,2240,0,3202,Arkansas Secretary of State
+2026,AR,4,05069,Jefferson,10597,6334,0,16931,Arkansas Secretary of State
+2026,AR,4,05071,Johnson,1911,4684,0,6595,Arkansas Secretary of State
+2026,AR,4,05073,Lafayette,653,1170,0,1823,Arkansas Secretary of State
+2026,AR,4,05081,Little River,930,2744,0,3674,Arkansas Secretary of State
+2026,AR,4,05083,Logan,1256,4365,0,5621,Arkansas Secretary of State
+2026,AR,4,05091,Miller,3074,7558,0,10632,Arkansas Secretary of State
+2026,AR,4,05097,Montgomery,520,2056,0,2576,Arkansas Secretary of State
+2026,AR,4,05099,Nevada,703,1378,0,2081,Arkansas Secretary of State
+2026,AR,4,05101,Newton,644,2215,0,2859,Arkansas Secretary of State
+2026,AR,4,05103,Ouachita,2826,3535,0,6361,Arkansas Secretary of State
+2026,AR,4,05109,Pike,502,2379,0,2881,Arkansas Secretary of State
+2026,AR,4,05113,Polk,957,4291,0,5248,Arkansas Secretary of State
+2026,AR,4,05115,Pope,4777,11707,0,16484,Arkansas Secretary of State
+2026,AR,4,05119,Pulaski,5080,1368,0,6448,Arkansas Secretary of State
+2026,AR,4,05127,Scott,378,2203,0,2581,Arkansas Secretary of State
+2026,AR,4,05131,Sebastian,540,2325,0,2865,Arkansas Secretary of State
+2026,AR,4,05133,Sevier,916,2163,0,3079,Arkansas Secretary of State
+2026,AR,4,05139,Union,4315,7044,0,11359,Arkansas Secretary of State
+2026,AR,4,05149,Yell,1145,3339,0,4484,Arkansas Secretary of State
 2026,AZ,1,04013,Maricopa,185813,161118,7972,354903,Arizona Secretary of State
 2026,AZ,2,04001,Apache,19399,7246,389,27034,Arizona Secretary of State
 2026,AZ,2,04005,Coconino,37982,16530,1051,55563,Arizona Secretary of State
@@ -210,232 +210,233 @@ year,state,district,county_fips,county_name,dem,gop,oth,total,source
 2026,AZ,9,04013,Maricopa,91953,88412,262,180627,Arizona Secretary of State
 2026,AZ,9,04015,Mohave,19865,58413,85,78363,Arizona Secretary of State
 2026,AZ,9,04027,Yuma,9674,16084,32,25790,Arizona Secretary of State
-2026,CA,1,06007,Butte,38905,40458,0,79363,AP certified count (via NYT)
-2026,CA,1,06021,Glenn,2947,5731,0,8678,AP certified count (via NYT)
-2026,CA,1,06033,Lake,10384,8587,0,18971,AP certified count (via NYT)
-2026,CA,1,06035,Lassen,2103,6861,0,8964,AP certified count (via NYT)
-2026,CA,1,06045,Mendocino,12426,7963,0,20389,AP certified count (via NYT)
-2026,CA,1,06063,Plumas,3565,4851,0,8416,AP certified count (via NYT)
-2026,CA,1,06091,Sierra,580,921,0,1501,AP certified count (via NYT)
-2026,CA,1,06097,Sonoma,93841,28867,0,122708,AP certified count (via NYT)
-2026,CA,1,06103,Tehama,6503,14868,0,21371,AP certified count (via NYT)
-2026,CA,2,06015,Del Norte,3988,4391,0,8379,AP certified count (via NYT)
-2026,CA,2,06023,Humboldt,37798,15806,0,53604,AP certified count (via NYT)
-2026,CA,2,06041,Marin,104274,20611,0,124885,AP certified count (via NYT)
-2026,CA,2,06045,Mendocino,9527,2622,0,12149,AP certified count (via NYT)
-2026,CA,2,06049,Modoc,942,2206,0,3148,AP certified count (via NYT)
-2026,CA,2,06089,Shasta,23633,44395,0,68028,AP certified count (via NYT)
-2026,CA,2,06093,Siskiyou,7421,9582,0,17003,AP certified count (via NYT)
-2026,CA,2,06097,Sonoma,25714,6141,0,31855,AP certified count (via NYT)
-2026,CA,2,06105,Trinity,2345,2363,0,4708,AP certified count (via NYT)
-2026,CA,3,06017,El Dorado,11199,8484,0,19683,AP certified count (via NYT)
-2026,CA,3,06057,Nevada,31074,22255,0,53329,AP certified count (via NYT)
-2026,CA,3,06061,Placer,26822,34373,0,61195,AP certified count (via NYT)
-2026,CA,3,06067,Sacramento,112690,62201,0,174891,AP certified count (via NYT)
-2026,CA,4,06011,Colusa,5089,0,0,5089,AP certified count (via NYT)
-2026,CA,4,06033,Lake,1971,0,0,1971,AP certified count (via NYT)
-2026,CA,4,06055,Napa,53039,0,0,53039,AP certified count (via NYT)
-2026,CA,4,06061,Placer,27737,0,0,27737,AP certified count (via NYT)
-2026,CA,4,06067,Sacramento,12001,0,0,12001,AP certified count (via NYT)
-2026,CA,4,06097,Sonoma,61181,0,0,61181,AP certified count (via NYT)
-2026,CA,4,06101,Sutter,27130,0,0,27130,AP certified count (via NYT)
-2026,CA,4,06113,Yolo,51749,0,0,51749,AP certified count (via NYT)
-2026,CA,4,06115,Yuba,19939,0,0,19939,AP certified count (via NYT)
-2026,CA,5,06003,Alpine,421,182,0,603,AP certified count (via NYT)
-2026,CA,5,06005,Amador,7557,11253,0,18810,AP certified count (via NYT)
-2026,CA,5,06009,Calaveras,8282,13294,0,21576,AP certified count (via NYT)
-2026,CA,5,06017,El Dorado,488,616,0,1104,AP certified count (via NYT)
-2026,CA,5,06019,Fresno,30061,40428,0,70489,AP certified count (via NYT)
-2026,CA,5,06027,Inyo,3976,3435,0,7411,AP certified count (via NYT)
-2026,CA,5,06039,Madera,15703,20557,0,36260,AP certified count (via NYT)
-2026,CA,5,06043,Mariposa,3356,4480,0,7836,AP certified count (via NYT)
-2026,CA,5,06051,Mono,3256,1790,0,5046,AP certified count (via NYT)
-2026,CA,5,06077,San Joaquin,1764,4195,0,5959,AP certified count (via NYT)
-2026,CA,5,06099,Stanislaus,47027,51275,0,98302,AP certified count (via NYT)
-2026,CA,5,06109,Tuolumne,10155,13700,0,23855,AP certified count (via NYT)
-2026,CA,6,06061,Placer,50273,0,50767,101040,AP certified count (via NYT)
-2026,CA,6,06067,Sacramento,100970,0,57666,158636,AP certified count (via NYT)
-2026,CA,6,06113,Yolo,12835,0,6148,18983,AP certified count (via NYT)
-2026,CA,7,06017,El Dorado,55715,0,0,55715,AP certified count (via NYT)
-2026,CA,7,06067,Sacramento,184675,0,0,184675,AP certified count (via NYT)
-2026,CA,7,06077,San Joaquin,15765,0,0,15765,AP certified count (via NYT)
-2026,CA,8,06013,Contra Costa,78214,12161,0,90375,AP certified count (via NYT)
-2026,CA,8,06067,Sacramento,519,443,0,962,AP certified count (via NYT)
-2026,CA,8,06077,San Joaquin,4253,4761,0,9014,AP certified count (via NYT)
-2026,CA,8,06095,Solano,104714,50330,0,155044,AP certified count (via NYT)
-2026,CA,8,06113,Yolo,4995,1265,0,6260,AP certified count (via NYT)
-2026,CA,9,06013,Contra Costa,46772,15616,0,62388,AP certified count (via NYT)
-2026,CA,9,06077,San Joaquin,98631,55070,0,153701,AP certified count (via NYT)
-2026,CA,10,06001,Alameda,19367,6722,0,26089,AP certified count (via NYT)
-2026,CA,10,06013,Contra Costa,200570,88351,0,288921,AP certified count (via NYT)
-2026,CA,11,06075,San Francisco,302193,0,0,302193,AP certified count (via NYT)
-2026,CA,12,06001,Alameda,257852,0,0,257852,civicAPI
-2026,CA,13,06019,Fresno,2641,886,0,3527,AP certified count (via NYT)
-2026,CA,13,06039,Madera,7010,3421,0,10431,AP certified count (via NYT)
-2026,CA,13,06047,Merced,43344,30339,0,73683,AP certified count (via NYT)
-2026,CA,13,06077,San Joaquin,20057,7975,0,28032,AP certified count (via NYT)
-2026,CA,13,06099,Stanislaus,37202,22516,0,59718,AP certified count (via NYT)
-2026,CA,14,06001,Alameda,212719,0,0,212719,civicAPI
-2026,CA,15,06075,San Francisco,24787,5704,0,30491,AP certified count (via NYT)
-2026,CA,15,06081,San Mateo,172402,43731,0,216133,AP certified count (via NYT)
-2026,CA,16,06081,San Mateo,45193,11649,0,56842,AP certified count (via NYT)
-2026,CA,16,06085,Santa Clara,174672,50403,0,225075,AP certified count (via NYT)
-2026,CA,17,06001,Alameda,18756,7546,0,26302,civicAPI
-2026,CA,17,06085,Santa Clara,135915,50335,0,186250,civicAPI
-2026,CA,18,06019,Fresno,1656,1490,0,3146,AP certified count (via NYT)
-2026,CA,18,06031,Kings,925,365,0,1290,AP certified count (via NYT)
-2026,CA,18,06053,Monterey,42142,14358,0,56500,AP certified count (via NYT)
-2026,CA,18,06069,San Benito,14635,8530,0,23165,AP certified count (via NYT)
-2026,CA,18,06085,Santa Clara,73254,26021,0,99275,AP certified count (via NYT)
-2026,CA,18,06087,Santa Cruz,13773,3092,0,16865,AP certified count (via NYT)
-2026,CA,19,06053,Monterey,51053,17928,0,68981,AP certified count (via NYT)
-2026,CA,19,06079,San Luis Obispo,23137,22079,0,45216,AP certified count (via NYT)
-2026,CA,19,06085,Santa Clara,71173,29830,0,101003,AP certified count (via NYT)
-2026,CA,19,06087,Santa Cruz,80283,17671,0,97954,AP certified count (via NYT)
-2026,CA,20,06019,Fresno,9768,15253,0,25021,AP certified count (via NYT)
-2026,CA,20,06029,Kern,50611,84848,0,135459,AP certified count (via NYT)
-2026,CA,20,06031,Kings,10152,14626,0,24778,AP certified count (via NYT)
-2026,CA,20,06107,Tulare,28234,39820,0,68054,AP certified count (via NYT)
-2026,CA,21,06019,Fresno,94958,48721,0,143679,AP certified count (via NYT)
-2026,CA,21,06107,Tulare,16241,10826,0,27067,AP certified count (via NYT)
-2026,CA,22,06019,Fresno,17362,10624,0,27986,AP certified count (via NYT)
-2026,CA,22,06029,Kern,66965,27734,0,94699,AP certified count (via NYT)
-2026,CA,22,06031,Kings,5428,2866,0,8294,AP certified count (via NYT)
-2026,CA,22,06039,Madera,121,168,0,289,AP certified count (via NYT)
-2026,CA,22,06107,Tulare,14100,7079,0,21179,AP certified count (via NYT)
-2026,CA,23,06029,Kern,2222,2396,0,4618,AP certified count (via NYT)
-2026,CA,23,06037,Los Angeles,2340,1510,0,3850,AP certified count (via NYT)
-2026,CA,23,06065,Riverside,5816,8199,0,14015,AP certified count (via NYT)
-2026,CA,23,06071,San Bernardino,96954,98138,0,195092,AP certified count (via NYT)
-2026,CA,24,06079,San Luis Obispo,52954,30279,0,83233,AP certified count (via NYT)
-2026,CA,24,06083,Santa Barbara,106182,50681,0,156863,AP certified count (via NYT)
-2026,CA,24,06111,Ventura,39950,19078,0,59028,AP certified count (via NYT)
-2026,CA,25,06025,Imperial,28049,13235,0,41284,AP certified count (via NYT)
-2026,CA,25,06065,Riverside,117473,60734,0,178207,AP certified count (via NYT)
-2026,CA,25,06071,San Bernardino,2319,1677,0,3996,AP certified count (via NYT)
-2026,CA,26,06037,Los Angeles,42418,29700,0,72118,civicAPI
-2026,CA,26,06111,Ventura,136490,73180,0,209670,civicAPI
-2026,CA,27,06037,Los Angeles,149275,83173,0,232448,civicAPI
-2026,CA,28,06037,Los Angeles,155036,52869,0,207905,civicAPI
-2026,CA,28,06071,San Bernardino,26778,26565,0,53343,civicAPI
-2026,CA,29,06037,Los Angeles,175124,0,0,175124,civicAPI
-2026,CA,30,06037,Los Angeles,201946,58184,0,260130,civicAPI
-2026,CA,31,06037,Los Angeles,136058,66790,0,202848,civicAPI
-2026,CA,31,06071,San Bernardino,22639,13456,0,36095,civicAPI
-2026,CA,32,06037,Los Angeles,156768,65017,0,221785,civicAPI
-2026,CA,32,06111,Ventura,28729,25834,0,54563,civicAPI
-2026,CA,33,06065,Riverside,2727,1470,0,4197,civicAPI
-2026,CA,33,06071,San Bernardino,138976,61994,0,200970,civicAPI
-2026,CA,34,06037,Los Angeles,174939,0,0,174939,civicAPI
-2026,CA,35,06037,Los Angeles,27014,8958,0,35972,AP certified count (via NYT)
-2026,CA,35,06065,Riverside,27919,21023,0,48942,AP certified count (via NYT)
-2026,CA,35,06071,San Bernardino,87242,40332,0,127574,AP certified count (via NYT)
-2026,CA,36,06037,Los Angeles,224286,82807,0,307093,civicAPI
-2026,CA,37,06037,Los Angeles,183844,0,0,183844,civicAPI
-2026,CA,38,06037,Los Angeles,120544,40592,0,161136,civicAPI
-2026,CA,38,06059,Orange,25033,29641,0,54674,civicAPI
-2026,CA,39,06065,Riverside,138279,60690,0,198969,AP certified count (via NYT)
-2026,CA,40,06059,Orange,0,92431,0,92431,AP certified count (via NYT)
-2026,CA,40,06065,Riverside,0,160188,0,160188,AP certified count (via NYT)
-2026,CA,41,06037,Los Angeles,141933,59530,0,201463,civicAPI
-2026,CA,41,06059,Orange,29447,22641,0,52088,civicAPI
-2026,CA,42,06037,Los Angeles,87203,23994,0,111197,civicAPI
-2026,CA,42,06059,Orange,88391,83790,0,172181,civicAPI
-2026,CA,43,06037,Los Angeles,156332,32080,0,188412,civicAPI
-2026,CA,44,06037,Los Angeles,149033,33216,0,182249,civicAPI
-2026,CA,45,06037,Los Angeles,36141,15055,0,51196,civicAPI
-2026,CA,45,06059,Orange,115876,82056,0,197932,civicAPI
-2026,CA,46,06059,Orange,139833,55585,0,195418,civicAPI
-2026,CA,47,06059,Orange,167221,118186,0,285407,civicAPI
-2026,CA,48,06065,Riverside,81368,58531,0,139899,AP certified count (via NYT)
-2026,CA,48,06073,San Diego,87469,54509,0,141978,AP certified count (via NYT)
-2026,CA,49,06059,Orange,28244,30335,0,58579,AP certified count (via NYT)
-2026,CA,49,06073,San Diego,165084,100768,0,265852,AP certified count (via NYT)
-2026,CA,50,06073,San Diego,198487,112655,0,311142,AP certified count (via NYT)
-2026,CA,51,06073,San Diego,193383,98421,0,291804,AP certified count (via NYT)
-2026,CA,52,06073,San Diego,159362,62400,0,221762,AP certified count (via NYT)
-2026,CO,1,08005,Arapahoe,2079,501,181,2761,AP certified count (via NYT)
-2026,CO,1,08031,Denver,237003,42569,22795,302367,AP certified count (via NYT)
-2026,CO,1,08059,Jefferson,0,0,0,0,AP certified count (via NYT)
-2026,CO,2,08013,Boulder,141585,28160,2997,172742,civicAPI
-2026,CO,2,08019,Clear Creek,3166,1723,134,5023,civicAPI
-2026,CO,2,08037,Eagle,12530,6030,390,18950,civicAPI
-2026,CO,2,08047,Gilpin,2060,1292,129,3481,civicAPI
-2026,CO,2,08049,Grand,4752,3775,233,8760,civicAPI
-2026,CO,2,08057,Jackson,162,456,13,631,civicAPI
-2026,CO,2,08059,Jefferson,731,400,28,1159,civicAPI
-2026,CO,2,08069,Larimer,85184,33207,2234,120625,civicAPI
-2026,CO,2,08107,Routt,9257,4088,344,13689,civicAPI
-2026,CO,2,08117,Summit,10724,3424,314,14462,civicAPI
-2026,CO,2,08123,Weld,8396,4817,262,13475,civicAPI
-2026,CO,3,08003,Alamosa,3032,2880,194,6106,civicAPI
-2026,CO,3,08007,Archuleta,3477,3840,190,7507,civicAPI
-2026,CO,3,08021,Conejos,1504,1895,86,3485,civicAPI
-2026,CO,3,08023,Costilla,1165,615,76,1856,civicAPI
-2026,CO,3,08029,Delta,5412,10151,630,16193,civicAPI
-2026,CO,3,08033,Dolores,287,898,51,1236,civicAPI
-2026,CO,3,08037,Eagle,3129,1175,102,4406,civicAPI
-2026,CO,3,08045,Garfield,13827,10809,723,25359,civicAPI
-2026,CO,3,08051,Gunnison,6216,2891,297,9404,civicAPI
-2026,CO,3,08053,Hinsdale,210,270,26,506,civicAPI
-2026,CO,3,08055,Huerfano,1764,1809,170,3743,civicAPI
-2026,CO,3,08067,La Plata,18732,10577,750,30059,civicAPI
-2026,CO,3,08071,Las Animas,2916,3369,242,6527,civicAPI
-2026,CO,3,08077,Mesa,29917,43636,2674,76227,civicAPI
-2026,CO,3,08079,Mineral,271,343,29,643,civicAPI
-2026,CO,3,08081,Moffat,1097,4015,209,5321,civicAPI
-2026,CO,3,08083,Montezuma,5265,6913,406,12584,civicAPI
-2026,CO,3,08085,Montrose,7556,13139,646,21341,civicAPI
-2026,CO,3,08089,Otero,2537,4291,271,7099,civicAPI
-2026,CO,3,08091,Ouray,2163,1304,91,3558,civicAPI
-2026,CO,3,08097,Pitkin,6946,2072,161,9179,civicAPI
-2026,CO,3,08101,Pueblo,34588,31347,2537,68472,civicAPI
-2026,CO,3,08103,Rio Blanco,475,2375,91,2941,civicAPI
-2026,CO,3,08105,Rio Grande,2003,2710,146,4859,civicAPI
-2026,CO,3,08109,Saguache,1625,1062,107,2794,civicAPI
-2026,CO,3,08111,San Juan,377,162,27,566,civicAPI
-2026,CO,3,08113,San Miguel,3025,954,117,4096,civicAPI
-2026,CO,4,08001,Adams,2270,3931,209,6410,AP certified count (via NYT)
-2026,CO,4,08005,Arapahoe,10283,6403,587,17273,AP certified count (via NYT)
-2026,CO,4,08009,Baca,311,1187,74,1572,AP certified count (via NYT)
-2026,CO,4,08011,Bent,578,985,76,1639,AP certified count (via NYT)
-2026,CO,4,08017,Cheyenne,143,701,16,860,AP certified count (via NYT)
-2026,CO,4,08025,Crowley,376,873,72,1321,AP certified count (via NYT)
-2026,CO,4,08035,Douglas,109607,87550,6253,203410,AP certified count (via NYT)
-2026,CO,4,08041,El Paso,937,2954,197,4088,AP certified count (via NYT)
-2026,CO,4,08039,Elbert,5193,11395,709,17297,AP certified count (via NYT)
-2026,CO,4,08061,Kiowa,90,576,22,688,AP certified count (via NYT)
-2026,CO,4,08063,Kit Carson,598,2237,90,2925,AP certified count (via NYT)
-2026,CO,4,08069,Larimer,33603,23427,2064,59094,AP certified count (via NYT)
-2026,CO,4,08073,Lincoln,478,1387,83,1948,AP certified count (via NYT)
-2026,CO,4,08075,Logan,2292,5223,273,7788,AP certified count (via NYT)
-2026,CO,4,08087,Morgan,3679,6115,385,10179,AP certified count (via NYT)
-2026,CO,4,08095,Phillips,528,1314,61,1903,AP certified count (via NYT)
-2026,CO,4,08099,Prowers,1308,2565,113,3986,AP certified count (via NYT)
-2026,CO,4,08115,Sedgwick,313,739,27,1079,AP certified count (via NYT)
-2026,CO,4,08121,Washington,452,1707,86,2245,AP certified count (via NYT)
-2026,CO,4,08123,Weld,13728,20335,1313,35376,AP certified count (via NYT)
-2026,CO,4,08125,Yuma,985,2622,120,3727,AP certified count (via NYT)
-2026,CO,5,08041,El Paso,157803,141986,11687,311476,AP certified count (via NYT)
-2026,CO,6,08001,Adams,10503,2346,545,13394,civicAPI
-2026,CO,6,08005,Arapahoe,163739,74475,7784,245998,civicAPI
-2026,CO,6,08031,Denver,475,99,18,592,civicAPI
-2026,CO,6,08035,Douglas,1860,1385,50,3295,civicAPI
-2026,CO,6,08059,Jefferson,18470,14009,967,33446,civicAPI
-2026,CO,7,08001,Adams,959,371,46,1376,civicAPI
-2026,CO,7,08014,Broomfield,27126,11966,1083,40175,civicAPI
-2026,CO,7,08015,Chaffee,7828,4760,355,12943,civicAPI
-2026,CO,7,08027,Custer,1051,2055,90,3196,civicAPI
-2026,CO,7,08041,El Paso,177,121,6,304,civicAPI
-2026,CO,7,08043,Fremont,6796,12751,621,20168,civicAPI
-2026,CO,7,08059,Jefferson,174894,90166,8782,273842,civicAPI
-2026,CO,7,08065,Lake,2111,1079,157,3347,civicAPI
-2026,CO,7,08093,Park,4331,5154,344,9829,civicAPI
-2026,CO,7,08119,Teller,4767,8567,399,13733,civicAPI
-2026,CO,7,08123,Weld,2,0,0,2,civicAPI
-2026,CO,8,08001,Adams,108987,61322,6824,177133,civicAPI
-2026,CO,8,08069,Larimer,5990,5759,431,12180,civicAPI
-2026,CO,8,08123,Weld,45978,50628,4013,100619,civicAPI
+2026,CA,1,06007,Butte,38905,40458,0,79363,California Secretary of State
+2026,CA,1,06021,Glenn,2947,5731,0,8678,California Secretary of State
+2026,CA,1,06033,Lake,10384,8587,0,18971,California Secretary of State
+2026,CA,1,06035,Lassen,2103,6861,0,8964,California Secretary of State
+2026,CA,1,06045,Mendocino,12426,7963,0,20389,California Secretary of State
+2026,CA,1,06063,Plumas,3565,4851,0,8416,California Secretary of State
+2026,CA,1,06091,Sierra,580,921,0,1501,California Secretary of State
+2026,CA,1,06097,Sonoma,93841,28867,0,122708,California Secretary of State
+2026,CA,1,06103,Tehama,6503,14868,0,21371,California Secretary of State
+2026,CA,2,06015,Del Norte,3988,4391,0,8379,California Secretary of State
+2026,CA,2,06023,Humboldt,37798,15806,0,53604,California Secretary of State
+2026,CA,2,06041,Marin,104274,20611,0,124885,California Secretary of State
+2026,CA,2,06045,Mendocino,9527,2622,0,12149,California Secretary of State
+2026,CA,2,06049,Modoc,942,2206,0,3148,California Secretary of State
+2026,CA,2,06089,Shasta,23633,44395,0,68028,California Secretary of State
+2026,CA,2,06093,Siskiyou,7421,9582,0,17003,California Secretary of State
+2026,CA,2,06097,Sonoma,25714,6141,0,31855,California Secretary of State
+2026,CA,2,06105,Trinity,2345,2363,0,4708,California Secretary of State
+2026,CA,3,06017,El Dorado,11199,8484,0,19683,California Secretary of State
+2026,CA,3,06057,Nevada,31074,22255,0,53329,California Secretary of State
+2026,CA,3,06061,Placer,26822,34373,0,61195,California Secretary of State
+2026,CA,3,06067,Sacramento,112690,62201,0,174891,California Secretary of State
+2026,CA,4,06011,Colusa,5089,0,0,5089,California Secretary of State
+2026,CA,4,06033,Lake,1971,0,0,1971,California Secretary of State
+2026,CA,4,06055,Napa,53039,0,0,53039,California Secretary of State
+2026,CA,4,06061,Placer,27737,0,0,27737,California Secretary of State
+2026,CA,4,06067,Sacramento,12001,0,0,12001,California Secretary of State
+2026,CA,4,06097,Sonoma,61181,0,0,61181,California Secretary of State
+2026,CA,4,06101,Sutter,27130,0,0,27130,California Secretary of State
+2026,CA,4,06113,Yolo,51749,0,0,51749,California Secretary of State
+2026,CA,4,06115,Yuba,19939,0,0,19939,California Secretary of State
+2026,CA,5,06003,Alpine,421,182,0,603,California Secretary of State
+2026,CA,5,06005,Amador,7557,11253,0,18810,California Secretary of State
+2026,CA,5,06009,Calaveras,8282,13294,0,21576,California Secretary of State
+2026,CA,5,06017,El Dorado,488,616,0,1104,California Secretary of State
+2026,CA,5,06019,Fresno,30061,40428,0,70489,California Secretary of State
+2026,CA,5,06027,Inyo,3976,3435,0,7411,California Secretary of State
+2026,CA,5,06039,Madera,15703,20557,0,36260,California Secretary of State
+2026,CA,5,06043,Mariposa,3356,4480,0,7836,California Secretary of State
+2026,CA,5,06051,Mono,3256,1790,0,5046,California Secretary of State
+2026,CA,5,06077,San Joaquin,1764,4195,0,5959,California Secretary of State
+2026,CA,5,06099,Stanislaus,47027,51275,0,98302,California Secretary of State
+2026,CA,5,06109,Tuolumne,10155,13700,0,23855,California Secretary of State
+2026,CA,6,06061,Placer,50273,0,50767,101040,California Secretary of State
+2026,CA,6,06067,Sacramento,100970,0,57666,158636,California Secretary of State
+2026,CA,6,06113,Yolo,12835,0,6148,18983,California Secretary of State
+2026,CA,7,06017,El Dorado,55715,0,0,55715,California Secretary of State
+2026,CA,7,06067,Sacramento,184675,0,0,184675,California Secretary of State
+2026,CA,7,06077,San Joaquin,15765,0,0,15765,California Secretary of State
+2026,CA,8,06013,Contra Costa,78214,12161,0,90375,California Secretary of State
+2026,CA,8,06067,Sacramento,519,443,0,962,California Secretary of State
+2026,CA,8,06077,San Joaquin,4253,4761,0,9014,California Secretary of State
+2026,CA,8,06095,Solano,104714,50330,0,155044,California Secretary of State
+2026,CA,8,06113,Yolo,4995,1265,0,6260,California Secretary of State
+2026,CA,9,06013,Contra Costa,46772,15616,0,62388,California Secretary of State
+2026,CA,9,06077,San Joaquin,98631,55070,0,153701,California Secretary of State
+2026,CA,10,06001,Alameda,19367,6722,0,26089,California Secretary of State
+2026,CA,10,06013,Contra Costa,200570,88351,0,288921,California Secretary of State
+2026,CA,11,06075,San Francisco,302193,0,0,302193,California Secretary of State
+2026,CA,12,06001,Alameda,257852,0,0,257852,California Secretary of State
+2026,CA,13,06019,Fresno,2641,886,0,3527,California Secretary of State
+2026,CA,13,06039,Madera,7010,3421,0,10431,California Secretary of State
+2026,CA,13,06047,Merced,43344,30339,0,73683,California Secretary of State
+2026,CA,13,06077,San Joaquin,20057,7975,0,28032,California Secretary of State
+2026,CA,13,06099,Stanislaus,37202,22516,0,59718,California Secretary of State
+2026,CA,14,06001,Alameda,212719,0,0,212719,California Secretary of State
+2026,CA,15,06075,San Francisco,24787,5704,0,30491,California Secretary of State
+2026,CA,15,06081,San Mateo,172402,43731,0,216133,California Secretary of State
+2026,CA,16,06081,San Mateo,45193,11649,0,56842,California Secretary of State
+2026,CA,16,06085,Santa Clara,174672,50403,0,225075,California Secretary of State
+2026,CA,17,06001,Alameda,18756,7546,0,26302,California Secretary of State
+2026,CA,17,06085,Santa Clara,135915,50335,0,186250,California Secretary of State
+2026,CA,18,06019,Fresno,1656,1490,0,3146,California Secretary of State
+2026,CA,18,06031,Kings,925,365,0,1290,California Secretary of State
+2026,CA,18,06053,Monterey,42142,14358,0,56500,California Secretary of State
+2026,CA,18,06069,San Benito,14635,8530,0,23165,California Secretary of State
+2026,CA,18,06085,Santa Clara,73254,26021,0,99275,California Secretary of State
+2026,CA,18,06087,Santa Cruz,13773,3092,0,16865,California Secretary of State
+2026,CA,19,06053,Monterey,51053,17928,0,68981,California Secretary of State
+2026,CA,19,06079,San Luis Obispo,23137,22079,0,45216,California Secretary of State
+2026,CA,19,06085,Santa Clara,71173,29830,0,101003,California Secretary of State
+2026,CA,19,06087,Santa Cruz,80283,17671,0,97954,California Secretary of State
+2026,CA,20,06019,Fresno,9768,15253,0,25021,California Secretary of State
+2026,CA,20,06029,Kern,50611,84848,0,135459,California Secretary of State
+2026,CA,20,06031,Kings,10152,14626,0,24778,California Secretary of State
+2026,CA,20,06107,Tulare,28234,39820,0,68054,California Secretary of State
+2026,CA,21,06019,Fresno,94958,48721,0,143679,California Secretary of State
+2026,CA,21,06107,Tulare,16241,10826,0,27067,California Secretary of State
+2026,CA,22,06019,Fresno,17362,10624,0,27986,California Secretary of State
+2026,CA,22,06029,Kern,66965,27734,0,94699,California Secretary of State
+2026,CA,22,06031,Kings,5428,2866,0,8294,California Secretary of State
+2026,CA,22,06039,Madera,121,168,0,289,California Secretary of State
+2026,CA,22,06107,Tulare,14100,7079,0,21179,California Secretary of State
+2026,CA,23,06029,Kern,2222,2396,0,4618,California Secretary of State
+2026,CA,23,06037,Los Angeles,2340,1510,0,3850,California Secretary of State
+2026,CA,23,06065,Riverside,5816,8199,0,14015,California Secretary of State
+2026,CA,23,06071,San Bernardino,96954,98138,0,195092,California Secretary of State
+2026,CA,24,06079,San Luis Obispo,52954,30279,0,83233,California Secretary of State
+2026,CA,24,06083,Santa Barbara,106182,50681,0,156863,California Secretary of State
+2026,CA,24,06111,Ventura,39950,19078,0,59028,California Secretary of State
+2026,CA,25,06025,Imperial,28049,13235,0,41284,California Secretary of State
+2026,CA,25,06065,Riverside,117473,60734,0,178207,California Secretary of State
+2026,CA,25,06071,San Bernardino,2319,1677,0,3996,California Secretary of State
+2026,CA,26,06037,Los Angeles,42418,29700,0,72118,California Secretary of State
+2026,CA,26,06111,Ventura,136490,73180,0,209670,California Secretary of State
+2026,CA,27,06037,Los Angeles,149275,83173,0,232448,California Secretary of State
+2026,CA,28,06037,Los Angeles,155036,52869,0,207905,California Secretary of State
+2026,CA,28,06071,San Bernardino,26778,26565,0,53343,California Secretary of State
+2026,CA,29,06037,Los Angeles,175124,0,0,175124,California Secretary of State
+2026,CA,30,06037,Los Angeles,201946,58184,0,260130,California Secretary of State
+2026,CA,31,06037,Los Angeles,136058,66790,0,202848,California Secretary of State
+2026,CA,31,06071,San Bernardino,22639,13456,0,36095,California Secretary of State
+2026,CA,32,06037,Los Angeles,156768,65017,0,221785,California Secretary of State
+2026,CA,32,06111,Ventura,28729,25834,0,54563,California Secretary of State
+2026,CA,33,06065,Riverside,2727,1470,0,4197,California Secretary of State
+2026,CA,33,06071,San Bernardino,138976,61994,0,200970,California Secretary of State
+2026,CA,34,06037,Los Angeles,174939,0,0,174939,California Secretary of State
+2026,CA,35,06037,Los Angeles,27014,8958,0,35972,California Secretary of State
+2026,CA,35,06065,Riverside,27919,21023,0,48942,California Secretary of State
+2026,CA,35,06071,San Bernardino,87242,40332,0,127574,California Secretary of State
+2026,CA,36,06037,Los Angeles,224286,82807,0,307093,California Secretary of State
+2026,CA,37,06037,Los Angeles,183844,0,0,183844,California Secretary of State
+2026,CA,38,06037,Los Angeles,120544,40592,0,161136,California Secretary of State
+2026,CA,38,06059,Orange,25033,29641,0,54674,California Secretary of State
+2026,CA,39,06065,Riverside,138279,60690,0,198969,California Secretary of State
+2026,CA,40,06059,Orange,0,92431,0,92431,California Secretary of State
+2026,CA,40,06065,Riverside,0,160188,0,160188,California Secretary of State
+2026,CA,41,06037,Los Angeles,141933,59530,0,201463,California Secretary of State
+2026,CA,41,06059,Orange,29447,22641,0,52088,California Secretary of State
+2026,CA,42,06037,Los Angeles,87203,23994,0,111197,California Secretary of State
+2026,CA,42,06059,Orange,88391,83790,0,172181,California Secretary of State
+2026,CA,43,06037,Los Angeles,156332,32080,0,188412,California Secretary of State
+2026,CA,44,06037,Los Angeles,149033,33216,0,182249,California Secretary of State
+2026,CA,45,06037,Los Angeles,36141,15055,0,51196,California Secretary of State
+2026,CA,45,06059,Orange,115876,82056,0,197932,California Secretary of State
+2026,CA,46,06059,Orange,139833,55585,0,195418,California Secretary of State
+2026,CA,47,06059,Orange,167221,118186,0,285407,California Secretary of State
+2026,CA,48,06065,Riverside,81368,58531,0,139899,California Secretary of State
+2026,CA,48,06073,San Diego,87469,54509,0,141978,California Secretary of State
+2026,CA,49,06059,Orange,28244,30335,0,58579,California Secretary of State
+2026,CA,49,06073,San Diego,165084,100768,0,265852,California Secretary of State
+2026,CA,50,06073,San Diego,198487,112655,0,311142,California Secretary of State
+2026,CA,51,06073,San Diego,193383,98421,0,291804,California Secretary of State
+2026,CA,52,06073,San Diego,159362,62400,0,221762,California Secretary of State
+2026,CO,1,08005,Arapahoe,2079,501,181,2761,Colorado Secretary of State
+2026,CO,1,08031,Denver,237008,42569,22790,302367,Colorado Secretary of State
+2026,CO,1,08059,Jefferson,0,0,0,0,Colorado Secretary of State
+2026,CO,2,08013,Boulder,141585,28160,2997,172742,Colorado Secretary of State
+2026,CO,2,08014,Broomfield,0,0,0,0,Colorado Secretary of State
+2026,CO,2,08019,Clear Creek,3166,1723,134,5023,Colorado Secretary of State
+2026,CO,2,08037,Eagle,12530,6030,390,18950,Colorado Secretary of State
+2026,CO,2,08047,Gilpin,2060,1292,129,3481,Colorado Secretary of State
+2026,CO,2,08049,Grand,4752,3775,233,8760,Colorado Secretary of State
+2026,CO,2,08057,Jackson,162,456,13,631,Colorado Secretary of State
+2026,CO,2,08059,Jefferson,731,400,28,1159,Colorado Secretary of State
+2026,CO,2,08069,Larimer,85184,33207,2234,120625,Colorado Secretary of State
+2026,CO,2,08107,Routt,9257,4088,344,13689,Colorado Secretary of State
+2026,CO,2,08117,Summit,10724,3424,314,14462,Colorado Secretary of State
+2026,CO,2,08123,Weld,8396,4817,262,13475,Colorado Secretary of State
+2026,CO,3,08003,Alamosa,3032,2880,194,6106,Colorado Secretary of State
+2026,CO,3,08007,Archuleta,3477,3840,190,7507,Colorado Secretary of State
+2026,CO,3,08021,Conejos,1504,1895,86,3485,Colorado Secretary of State
+2026,CO,3,08023,Costilla,1165,615,76,1856,Colorado Secretary of State
+2026,CO,3,08029,Delta,5412,10151,630,16193,Colorado Secretary of State
+2026,CO,3,08033,Dolores,287,898,51,1236,Colorado Secretary of State
+2026,CO,3,08037,Eagle,3129,1175,102,4406,Colorado Secretary of State
+2026,CO,3,08045,Garfield,13827,10809,723,25359,Colorado Secretary of State
+2026,CO,3,08051,Gunnison,6216,2891,297,9404,Colorado Secretary of State
+2026,CO,3,08053,Hinsdale,210,270,26,506,Colorado Secretary of State
+2026,CO,3,08055,Huerfano,1764,1809,170,3743,Colorado Secretary of State
+2026,CO,3,08067,La Plata,18732,10577,750,30059,Colorado Secretary of State
+2026,CO,3,08071,Las Animas,2916,3369,242,6527,Colorado Secretary of State
+2026,CO,3,08077,Mesa,29917,43636,2674,76227,Colorado Secretary of State
+2026,CO,3,08079,Mineral,271,343,29,643,Colorado Secretary of State
+2026,CO,3,08081,Moffat,1097,4015,209,5321,Colorado Secretary of State
+2026,CO,3,08083,Montezuma,5265,6913,406,12584,Colorado Secretary of State
+2026,CO,3,08085,Montrose,7556,13139,646,21341,Colorado Secretary of State
+2026,CO,3,08089,Otero,2537,4291,271,7099,Colorado Secretary of State
+2026,CO,3,08091,Ouray,2163,1304,91,3558,Colorado Secretary of State
+2026,CO,3,08097,Pitkin,6946,2072,161,9179,Colorado Secretary of State
+2026,CO,3,08101,Pueblo,34588,31347,2537,68472,Colorado Secretary of State
+2026,CO,3,08103,Rio Blanco,475,2375,91,2941,Colorado Secretary of State
+2026,CO,3,08105,Rio Grande,2003,2710,146,4859,Colorado Secretary of State
+2026,CO,3,08109,Saguache,1625,1062,107,2794,Colorado Secretary of State
+2026,CO,3,08111,San Juan,377,162,27,566,Colorado Secretary of State
+2026,CO,3,08113,San Miguel,3025,954,117,4096,Colorado Secretary of State
+2026,CO,4,08001,Adams,2270,3931,209,6410,Colorado Secretary of State
+2026,CO,4,08005,Arapahoe,10283,6404,586,17273,Colorado Secretary of State
+2026,CO,4,08009,Baca,311,1187,74,1572,Colorado Secretary of State
+2026,CO,4,08011,Bent,578,985,76,1639,Colorado Secretary of State
+2026,CO,4,08017,Cheyenne,143,701,16,860,Colorado Secretary of State
+2026,CO,4,08025,Crowley,376,873,72,1321,Colorado Secretary of State
+2026,CO,4,08035,Douglas,109607,87608,6195,203410,Colorado Secretary of State
+2026,CO,4,08041,El Paso,937,2957,196,4090,Colorado Secretary of State
+2026,CO,4,08039,Elbert,5193,11396,706,17295,Colorado Secretary of State
+2026,CO,4,08061,Kiowa,90,576,22,688,Colorado Secretary of State
+2026,CO,4,08063,Kit Carson,598,2237,90,2925,Colorado Secretary of State
+2026,CO,4,08069,Larimer,33603,23439,2052,59094,Colorado Secretary of State
+2026,CO,4,08073,Lincoln,478,1389,81,1948,Colorado Secretary of State
+2026,CO,4,08075,Logan,2292,5224,272,7788,Colorado Secretary of State
+2026,CO,4,08087,Morgan,3679,6115,385,10179,Colorado Secretary of State
+2026,CO,4,08095,Phillips,528,1314,61,1903,Colorado Secretary of State
+2026,CO,4,08099,Prowers,1308,2565,113,3986,Colorado Secretary of State
+2026,CO,4,08115,Sedgwick,313,739,27,1079,Colorado Secretary of State
+2026,CO,4,08121,Washington,452,1707,86,2245,Colorado Secretary of State
+2026,CO,4,08123,Weld,13728,20344,1304,35376,Colorado Secretary of State
+2026,CO,4,08125,Yuma,985,2623,119,3727,Colorado Secretary of State
+2026,CO,5,08041,El Paso,157803,141986,11687,311476,Colorado Secretary of State
+2026,CO,6,08001,Adams,10503,2346,545,13394,Colorado Secretary of State
+2026,CO,6,08005,Arapahoe,163739,74475,7784,245998,Colorado Secretary of State
+2026,CO,6,08031,Denver,475,99,18,592,Colorado Secretary of State
+2026,CO,6,08035,Douglas,1860,1385,50,3295,Colorado Secretary of State
+2026,CO,6,08059,Jefferson,18470,14009,967,33446,Colorado Secretary of State
+2026,CO,7,08001,Adams,959,371,46,1376,Colorado Secretary of State
+2026,CO,7,08014,Broomfield,27126,11966,1083,40175,Colorado Secretary of State
+2026,CO,7,08015,Chaffee,7828,4760,355,12943,Colorado Secretary of State
+2026,CO,7,08027,Custer,1051,2055,90,3196,Colorado Secretary of State
+2026,CO,7,08041,El Paso,177,121,6,304,Colorado Secretary of State
+2026,CO,7,08043,Fremont,6796,12751,621,20168,Colorado Secretary of State
+2026,CO,7,08059,Jefferson,174894,90166,8782,273842,Colorado Secretary of State
+2026,CO,7,08065,Lake,2111,1079,157,3347,Colorado Secretary of State
+2026,CO,7,08093,Park,4331,5154,344,9829,Colorado Secretary of State
+2026,CO,7,08119,Teller,4767,8567,399,13733,Colorado Secretary of State
+2026,CO,7,08123,Weld,2,0,0,2,Colorado Secretary of State
+2026,CO,8,08001,Adams,108987,61322,6824,177133,Colorado Secretary of State
+2026,CO,8,08069,Larimer,5990,5759,431,12180,Colorado Secretary of State
+2026,CO,8,08123,Weld,45978,50628,4013,100619,Colorado Secretary of State
 2026,CT,1,09003,Hartford,148727,63493,3838,216058,Connecticut Secretary of the State
 2026,CT,1,09005,Litchfield,8566,8584,278,17428,Connecticut Secretary of the State
 2026,CT,1,09007,Middlesex,13184,6384,335,19903,Connecticut Secretary of the State
@@ -888,161 +889,161 @@ year,state,district,county_fips,county_name,dem,gop,oth,total,source
 2026,ID,2,16077,Power,777,1516,166,2459,Idaho Secretary of State
 2026,ID,2,16081,Teton,3529,2247,304,6080,Idaho Secretary of State
 2026,ID,2,16083,Twin Falls,7765,17238,2472,27475,Idaho Secretary of State
-2026,IL,1,17031,Cook,137504,16971,0,154475,AP certified count (via NYT)
-2026,IL,1,17091,Kankakee,5410,7365,0,12775,AP certified count (via NYT)
-2026,IL,1,17197,Will,33915,42612,0,76527,AP certified count (via NYT)
-2026,IL,2,17019,Champaign,2035,2466,0,4501,AP certified count (via NYT)
-2026,IL,2,17031,Cook,128520,12203,0,140723,AP certified count (via NYT)
-2026,IL,2,17053,Ford,996,2619,0,3615,AP certified count (via NYT)
-2026,IL,2,17075,Iroquois,2275,7496,0,9771,AP certified count (via NYT)
-2026,IL,2,17091,Kankakee,10153,11185,7,21345,AP certified count (via NYT)
-2026,IL,2,17105,Livingston,2738,6509,0,9247,AP certified count (via NYT)
-2026,IL,2,17183,Vermilion,7213,11800,0,19013,AP certified count (via NYT)
-2026,IL,2,17197,Will,10696,6154,0,16850,AP certified count (via NYT)
-2026,IL,3,17031,Cook,118786,21173,0,139959,civicAPI
-2026,IL,3,17043,DuPage,40150,24808,0,64958,civicAPI
-2026,IL,4,17031,Cook,109051,19869,19094,148014,civicAPI
-2026,IL,4,17043,DuPage,8222,6067,1958,16247,civicAPI
-2026,IL,5,17031,Cook,206519,56481,0,263000,civicAPI
-2026,IL,5,17097,Lake,10343,7192,0,17535,civicAPI
-2026,IL,6,17031,Cook,86573,55530,0,142103,civicAPI
-2026,IL,6,17043,DuPage,82895,43994,0,126889,civicAPI
-2026,IL,7,17031,Cook,187845,22379,0,210224,civicAPI
-2026,IL,8,17031,Cook,64646,30802,0,95448,civicAPI
-2026,IL,8,17043,DuPage,30534,20262,0,50796,civicAPI
-2026,IL,8,17089,Kane,44891,26271,0,71162,civicAPI
-2026,IL,9,17031,Cook,172843,40524,0,213367,civicAPI
-2026,IL,9,17097,Lake,11121,7241,0,18362,civicAPI
-2026,IL,9,17111,McHenry,20486,13491,0,33977,civicAPI
-2026,IL,10,17031,Cook,28395,9667,0,38062,civicAPI
-2026,IL,10,17097,Lake,134582,52661,0,187243,civicAPI
-2026,IL,10,17111,McHenry,8374,9534,0,17908,civicAPI
-2026,IL,11,17007,Boone,3783,3215,0,6998,civicAPI
-2026,IL,11,17031,Cook,2049,1960,0,4009,civicAPI
-2026,IL,11,17037,DeKalb,1535,2018,0,3553,civicAPI
-2026,IL,11,17043,DuPage,56458,23836,0,80294,civicAPI
-2026,IL,11,17089,Kane,51494,29172,0,80666,civicAPI
-2026,IL,11,17097,Lake,4608,3211,0,7819,civicAPI
-2026,IL,11,17111,McHenry,34650,26166,0,60816,civicAPI
-2026,IL,11,17197,Will,19767,6482,0,26249,civicAPI
-2026,IL,12,17003,Alexander,672,929,0,1601,AP certified count (via NYT)
-2026,IL,12,17023,Clark,1616,4707,0,6323,AP certified count (via NYT)
-2026,IL,12,17025,Clay,868,4567,0,5435,AP certified count (via NYT)
-2026,IL,12,17027,Clinton,3551,10803,0,14354,AP certified count (via NYT)
-2026,IL,12,17029,Coles,1452,3755,0,5207,AP certified count (via NYT)
-2026,IL,12,17033,Crawford,1669,4923,0,6592,AP certified count (via NYT)
-2026,IL,12,17035,Cumberland,909,3816,0,4725,AP certified count (via NYT)
-2026,IL,12,17047,Edwards,408,2172,0,2580,AP certified count (via NYT)
-2026,IL,12,17049,Effingham,3041,12321,0,15362,AP certified count (via NYT)
-2026,IL,12,17055,Franklin,3598,9273,0,12871,AP certified count (via NYT)
-2026,IL,12,17059,Gallatin,578,1392,0,1970,AP certified count (via NYT)
-2026,IL,12,17065,Hamilton,657,2595,0,3252,AP certified count (via NYT)
-2026,IL,12,17069,Hardin,302,1098,0,1400,AP certified count (via NYT)
-2026,IL,12,17077,Jackson,10177,7704,0,17881,AP certified count (via NYT)
-2026,IL,12,17079,Jasper,793,3655,0,4448,AP certified count (via NYT)
-2026,IL,12,17081,Jefferson,3409,9039,0,12448,AP certified count (via NYT)
-2026,IL,12,17087,Johnson,1022,3666,0,4688,AP certified count (via NYT)
-2026,IL,12,17101,Lawrence,1105,3240,0,4345,AP certified count (via NYT)
-2026,IL,12,17121,Marion,3356,9753,0,13109,AP certified count (via NYT)
-2026,IL,12,17127,Massac,1317,3299,0,4616,AP certified count (via NYT)
-2026,IL,12,17133,Monroe,5436,9997,0,15433,AP certified count (via NYT)
-2026,IL,12,17145,Perry,1491,4964,0,6455,AP certified count (via NYT)
-2026,IL,12,17151,Pope,352,1268,0,1620,AP certified count (via NYT)
-2026,IL,12,17153,Pulaski,640,1483,0,2123,AP certified count (via NYT)
-2026,IL,12,17157,Randolph,2826,7713,0,10539,AP certified count (via NYT)
-2026,IL,12,17159,Richland,1479,4221,0,5700,AP certified count (via NYT)
-2026,IL,12,17165,Saline,2076,5646,0,7722,AP certified count (via NYT)
-2026,IL,12,17163,St. Clair,16902,21570,0,38472,AP certified count (via NYT)
-2026,IL,12,17181,Union,1616,3987,0,5603,AP certified count (via NYT)
-2026,IL,12,17185,Wabash,985,2883,0,3868,AP certified count (via NYT)
-2026,IL,12,17189,Washington,1298,4501,0,5799,AP certified count (via NYT)
-2026,IL,12,17191,Wayne,1003,5460,0,6463,AP certified count (via NYT)
-2026,IL,12,17193,White,1179,4016,0,5195,AP certified count (via NYT)
-2026,IL,12,17199,Williamson,8310,15673,0,23983,AP certified count (via NYT)
-2026,IL,13,17019,Champaign,37576,9795,0,47371,AP certified count (via NYT)
-2026,IL,13,17115,Macon,7086,5637,0,12723,AP certified count (via NYT)
-2026,IL,13,17117,Macoupin,6451,10897,0,17348,AP certified count (via NYT)
-2026,IL,13,17119,Madison,35147,26336,0,61483,AP certified count (via NYT)
-2026,IL,13,17147,Piatt,1956,2525,0,4481,AP certified count (via NYT)
-2026,IL,13,17167,Sangamon,32644,23510,0,56154,AP certified count (via NYT)
-2026,IL,13,17163,St. Clair,37429,15415,0,52844,AP certified count (via NYT)
-2026,IL,14,17011,Bureau,2333,1818,0,4151,civicAPI
-2026,IL,14,17037,DeKalb,19228,12026,0,31254,civicAPI
-2026,IL,14,17089,Kane,11625,5500,0,17125,civicAPI
-2026,IL,14,17093,Kendall,29856,19203,0,49059,civicAPI
-2026,IL,14,17099,LaSalle,15346,15304,0,30650,civicAPI
-2026,IL,14,17155,Putnam,767,791,0,1558,civicAPI
-2026,IL,14,17197,Will,77828,38031,0,115859,civicAPI
-2026,IL,15,17001,Adams,6817,17516,0,24333,AP certified count (via NYT)
-2026,IL,15,17005,Bond,1935,4237,0,6172,AP certified count (via NYT)
-2026,IL,15,17009,Brown,392,1505,0,1897,AP certified count (via NYT)
-2026,IL,15,17013,Calhoun,563,1452,0,2015,AP certified count (via NYT)
-2026,IL,15,17017,Cass,1399,2654,0,4053,AP certified count (via NYT)
-2026,IL,15,17019,Champaign,6087,10589,0,16676,AP certified count (via NYT)
-2026,IL,15,17021,Christian,3572,8015,0,11587,AP certified count (via NYT)
-2026,IL,15,17029,Coles,5092,6451,0,11543,AP certified count (via NYT)
-2026,IL,15,17039,De Witt,1753,4106,0,5859,AP certified count (via NYT)
-2026,IL,15,17041,Douglas,1922,4382,0,6304,AP certified count (via NYT)
-2026,IL,15,17045,Edgar,1567,4199,0,5766,AP certified count (via NYT)
-2026,IL,15,17051,Fayette,1379,6253,0,7632,AP certified count (via NYT)
-2026,IL,15,17057,Fulton,870,1974,0,2844,AP certified count (via NYT)
-2026,IL,15,17061,Greene,1092,3464,0,4556,AP certified count (via NYT)
-2026,IL,15,17067,Hancock,1166,4108,0,5274,AP certified count (via NYT)
-2026,IL,15,17071,Henderson,925,1725,0,2650,AP certified count (via NYT)
-2026,IL,15,17083,Jersey,2478,6153,0,8631,AP certified count (via NYT)
-2026,IL,15,17107,Logan,2913,6595,0,9508,AP certified count (via NYT)
-2026,IL,15,17115,Macon,8114,12711,0,20825,AP certified count (via NYT)
-2026,IL,15,17119,Madison,15140,21675,0,36815,AP certified count (via NYT)
-2026,IL,15,17125,Mason,1583,3236,0,4819,AP certified count (via NYT)
-2026,IL,15,17109,McDonough,1637,3600,0,5237,AP certified count (via NYT)
-2026,IL,15,17129,Menard,1591,3404,0,4995,AP certified count (via NYT)
-2026,IL,15,17131,Mercer,1253,1843,0,3096,AP certified count (via NYT)
-2026,IL,15,17135,Montgomery,3216,6845,0,10061,AP certified count (via NYT)
-2026,IL,15,17137,Morgan,4027,6950,0,10977,AP certified count (via NYT)
-2026,IL,15,17139,Moultrie,1352,3666,0,5018,AP certified count (via NYT)
-2026,IL,15,17147,Piatt,1000,1920,0,2920,AP certified count (via NYT)
-2026,IL,15,17149,Pike,1228,4402,0,5630,AP certified count (via NYT)
-2026,IL,15,17167,Sangamon,9265,13288,0,22553,AP certified count (via NYT)
-2026,IL,15,17169,Schuyler,410,1587,0,1997,AP certified count (via NYT)
-2026,IL,15,17171,Scott,461,1660,0,2121,AP certified count (via NYT)
-2026,IL,15,17173,Shelby,1935,7167,0,9102,AP certified count (via NYT)
-2026,IL,15,17183,Vermilion,856,2089,0,2945,AP certified count (via NYT)
-2026,IL,15,17187,Warren,620,1514,0,2134,AP certified count (via NYT)
-2026,IL,16,17007,Boone,4720,6044,0,10764,AP certified count (via NYT)
-2026,IL,16,17011,Bureau,2830,5648,0,8478,AP certified count (via NYT)
-2026,IL,16,17037,DeKalb,576,890,0,1466,AP certified count (via NYT)
-2026,IL,16,17053,Ford,322,861,0,1183,AP certified count (via NYT)
-2026,IL,16,17063,Grundy,7435,10887,0,18322,AP certified count (via NYT)
-2026,IL,16,17073,Henry,4343,7849,0,12192,AP certified count (via NYT)
-2026,IL,16,17085,Jo Daviess,4370,5796,0,10166,AP certified count (via NYT)
-2026,IL,16,17099,LaSalle,2711,4808,0,7519,AP certified count (via NYT)
-2026,IL,16,17103,Lee,4969,7146,0,12115,AP certified count (via NYT)
-2026,IL,16,17105,Livingston,682,2441,0,3123,AP certified count (via NYT)
-2026,IL,16,17123,Marshall,1566,3143,0,4709,AP certified count (via NYT)
-2026,IL,16,17111,McHenry,2262,2013,0,4275,AP certified count (via NYT)
-2026,IL,16,17113,McLean,17341,19941,0,37282,AP certified count (via NYT)
-2026,IL,16,17141,Ogle,7415,12169,0,19584,AP certified count (via NYT)
-2026,IL,16,17143,Peoria,10807,12851,0,23658,AP certified count (via NYT)
-2026,IL,16,17155,Putnam,332,537,0,869,AP certified count (via NYT)
-2026,IL,16,17175,Stark,545,1495,0,2040,AP certified count (via NYT)
-2026,IL,16,17177,Stephenson,1371,3385,0,4756,AP certified count (via NYT)
-2026,IL,16,17179,Tazewell,18936,28159,0,47095,AP certified count (via NYT)
-2026,IL,16,17201,Winnebago,24171,26434,0,50605,AP certified count (via NYT)
-2026,IL,16,17203,Woodford,4692,11414,0,16106,AP certified count (via NYT)
-2026,IL,17,17015,Carroll,2419,3709,0,6128,AP certified count (via NYT)
-2026,IL,17,17057,Fulton,4203,4887,0,9090,AP certified count (via NYT)
-2026,IL,17,17073,Henry,3593,3590,0,7183,AP certified count (via NYT)
-2026,IL,17,17095,Knox,8646,8102,0,16748,AP certified count (via NYT)
-2026,IL,17,17109,McDonough,2341,1691,0,4032,AP certified count (via NYT)
-2026,IL,17,17113,McLean,20593,8641,0,29234,AP certified count (via NYT)
-2026,IL,17,17131,Mercer,1351,1794,0,3145,AP certified count (via NYT)
-2026,IL,17,17143,Peoria,23277,12618,0,35895,AP certified count (via NYT)
-2026,IL,17,17161,Rock Island,30828,16874,0,47702,AP certified count (via NYT)
-2026,IL,17,17177,Stephenson,5617,5438,0,11055,AP certified count (via NYT)
-2026,IL,17,17179,Tazewell,1312,2649,0,3961,AP certified count (via NYT)
-2026,IL,17,17187,Warren,1745,1910,0,3655,AP certified count (via NYT)
-2026,IL,17,17195,Whiteside,9612,9739,1,19352,AP certified count (via NYT)
-2026,IL,17,17201,Winnebago,26683,12480,0,39163,AP certified count (via NYT)
+2026,IL,1,17031,Cook,137504,16971,0,154475,Illinois State Board of Elections
+2026,IL,1,17091,Kankakee,5433,7381,0,12814,Illinois State Board of Elections
+2026,IL,1,17197,Will,33915,42612,0,76527,Illinois State Board of Elections
+2026,IL,2,17019,Champaign,2089,2509,0,4598,Illinois State Board of Elections
+2026,IL,2,17031,Cook,128520,12203,0,140723,Illinois State Board of Elections
+2026,IL,2,17053,Ford,996,2619,0,3615,Illinois State Board of Elections
+2026,IL,2,17075,Iroquois,2282,7508,0,9790,Illinois State Board of Elections
+2026,IL,2,17091,Kankakee,10191,11201,7,21399,Illinois State Board of Elections
+2026,IL,2,17105,Livingston,2738,6509,0,9247,Illinois State Board of Elections
+2026,IL,2,17183,Vermilion,7213,11800,0,19013,Illinois State Board of Elections
+2026,IL,2,17197,Will,10696,6154,0,16850,Illinois State Board of Elections
+2026,IL,3,17031,Cook,118786,21173,0,139959,Illinois State Board of Elections
+2026,IL,3,17043,DuPage,40150,24808,0,64958,Illinois State Board of Elections
+2026,IL,4,17031,Cook,109071,19873,19098,148042,Illinois State Board of Elections
+2026,IL,4,17043,DuPage,8222,6067,1958,16247,Illinois State Board of Elections
+2026,IL,5,17031,Cook,206532,56483,30,263045,Illinois State Board of Elections
+2026,IL,5,17097,Lake,10343,7192,0,17535,Illinois State Board of Elections
+2026,IL,6,17031,Cook,86573,55530,0,142103,Illinois State Board of Elections
+2026,IL,6,17043,DuPage,82895,43994,0,126889,Illinois State Board of Elections
+2026,IL,7,17031,Cook,187874,22380,90,210344,Illinois State Board of Elections
+2026,IL,8,17031,Cook,64646,30802,77,95525,Illinois State Board of Elections
+2026,IL,8,17043,DuPage,30534,20262,0,50796,Illinois State Board of Elections
+2026,IL,8,17089,Kane,44891,26271,0,71162,Illinois State Board of Elections
+2026,IL,9,17031,Cook,172843,40524,0,213367,Illinois State Board of Elections
+2026,IL,9,17097,Lake,11121,7241,0,18362,Illinois State Board of Elections
+2026,IL,9,17111,McHenry,20486,13491,0,33977,Illinois State Board of Elections
+2026,IL,10,17031,Cook,28395,9667,0,38062,Illinois State Board of Elections
+2026,IL,10,17097,Lake,134582,52661,279,187522,Illinois State Board of Elections
+2026,IL,10,17111,McHenry,8374,9534,0,17908,Illinois State Board of Elections
+2026,IL,11,17007,Boone,3783,3215,0,6998,Illinois State Board of Elections
+2026,IL,11,17031,Cook,2049,1960,0,4009,Illinois State Board of Elections
+2026,IL,11,17037,DeKalb,1535,2018,0,3553,Illinois State Board of Elections
+2026,IL,11,17043,DuPage,56458,23836,0,80294,Illinois State Board of Elections
+2026,IL,11,17089,Kane,51494,29172,0,80666,Illinois State Board of Elections
+2026,IL,11,17097,Lake,4608,3211,0,7819,Illinois State Board of Elections
+2026,IL,11,17111,McHenry,34650,26166,0,60816,Illinois State Board of Elections
+2026,IL,11,17197,Will,19767,6482,0,26249,Illinois State Board of Elections
+2026,IL,12,17003,Alexander,673,930,0,1603,Illinois State Board of Elections
+2026,IL,12,17023,Clark,1616,4707,0,6323,Illinois State Board of Elections
+2026,IL,12,17025,Clay,870,4572,0,5442,Illinois State Board of Elections
+2026,IL,12,17027,Clinton,3551,10803,0,14354,Illinois State Board of Elections
+2026,IL,12,17029,Coles,1452,3755,0,5207,Illinois State Board of Elections
+2026,IL,12,17033,Crawford,1674,4924,0,6598,Illinois State Board of Elections
+2026,IL,12,17035,Cumberland,912,3827,0,4739,Illinois State Board of Elections
+2026,IL,12,17047,Edwards,408,2172,0,2580,Illinois State Board of Elections
+2026,IL,12,17049,Effingham,3054,12338,0,15392,Illinois State Board of Elections
+2026,IL,12,17055,Franklin,3598,9273,0,12871,Illinois State Board of Elections
+2026,IL,12,17059,Gallatin,579,1394,0,1973,Illinois State Board of Elections
+2026,IL,12,17065,Hamilton,658,2598,0,3256,Illinois State Board of Elections
+2026,IL,12,17069,Hardin,305,1098,0,1403,Illinois State Board of Elections
+2026,IL,12,17077,Jackson,10248,7738,0,17986,Illinois State Board of Elections
+2026,IL,12,17079,Jasper,793,3656,0,4449,Illinois State Board of Elections
+2026,IL,12,17081,Jefferson,3417,9041,0,12458,Illinois State Board of Elections
+2026,IL,12,17087,Johnson,1022,3667,0,4689,Illinois State Board of Elections
+2026,IL,12,17101,Lawrence,1105,3243,0,4348,Illinois State Board of Elections
+2026,IL,12,17121,Marion,3356,9753,0,13109,Illinois State Board of Elections
+2026,IL,12,17127,Massac,1326,3302,0,4628,Illinois State Board of Elections
+2026,IL,12,17133,Monroe,5460,10028,0,15488,Illinois State Board of Elections
+2026,IL,12,17145,Perry,1888,5305,0,7193,Illinois State Board of Elections
+2026,IL,12,17151,Pope,352,1268,0,1620,Illinois State Board of Elections
+2026,IL,12,17153,Pulaski,640,1483,0,2123,Illinois State Board of Elections
+2026,IL,12,17157,Randolph,2826,7713,0,10539,Illinois State Board of Elections
+2026,IL,12,17159,Richland,1484,4225,0,5709,Illinois State Board of Elections
+2026,IL,12,17165,Saline,2081,5652,0,7733,Illinois State Board of Elections
+2026,IL,12,17163,St. Clair,16902,21570,0,38472,Illinois State Board of Elections
+2026,IL,12,17181,Union,1955,4277,0,6232,Illinois State Board of Elections
+2026,IL,12,17185,Wabash,987,2889,0,3876,Illinois State Board of Elections
+2026,IL,12,17189,Washington,1299,4503,0,5802,Illinois State Board of Elections
+2026,IL,12,17191,Wayne,1003,5460,0,6463,Illinois State Board of Elections
+2026,IL,12,17193,White,1179,4016,0,5195,Illinois State Board of Elections
+2026,IL,12,17199,Williamson,8310,15673,0,23983,Illinois State Board of Elections
+2026,IL,13,17019,Champaign,39566,10072,0,49638,Illinois State Board of Elections
+2026,IL,13,17115,Macon,7086,5637,0,12723,Illinois State Board of Elections
+2026,IL,13,17117,Macoupin,6546,10946,0,17492,Illinois State Board of Elections
+2026,IL,13,17119,Madison,35363,26410,0,61773,Illinois State Board of Elections
+2026,IL,13,17147,Piatt,1956,2525,0,4481,Illinois State Board of Elections
+2026,IL,13,17167,Sangamon,32644,23510,0,56154,Illinois State Board of Elections
+2026,IL,13,17163,St. Clair,37429,15415,0,52844,Illinois State Board of Elections
+2026,IL,14,17011,Bureau,2333,1818,0,4151,Illinois State Board of Elections
+2026,IL,14,17037,DeKalb,19228,12026,0,31254,Illinois State Board of Elections
+2026,IL,14,17089,Kane,11625,5500,0,17125,Illinois State Board of Elections
+2026,IL,14,17093,Kendall,29856,19203,0,49059,Illinois State Board of Elections
+2026,IL,14,17099,LaSalle,15783,15561,0,31344,Illinois State Board of Elections
+2026,IL,14,17155,Putnam,767,791,0,1558,Illinois State Board of Elections
+2026,IL,14,17197,Will,77828,38031,0,115859,Illinois State Board of Elections
+2026,IL,15,17001,Adams,6834,17527,0,24361,Illinois State Board of Elections
+2026,IL,15,17005,Bond,1935,4237,0,6172,Illinois State Board of Elections
+2026,IL,15,17009,Brown,392,1505,0,1897,Illinois State Board of Elections
+2026,IL,15,17013,Calhoun,566,1453,0,2019,Illinois State Board of Elections
+2026,IL,15,17017,Cass,1400,2657,0,4057,Illinois State Board of Elections
+2026,IL,15,17019,Champaign,6377,10754,0,17131,Illinois State Board of Elections
+2026,IL,15,17021,Christian,3572,8015,0,11587,Illinois State Board of Elections
+2026,IL,15,17029,Coles,5092,6451,0,11543,Illinois State Board of Elections
+2026,IL,15,17039,De Witt,1753,4106,0,5859,Illinois State Board of Elections
+2026,IL,15,17041,Douglas,1925,4388,0,6313,Illinois State Board of Elections
+2026,IL,15,17045,Edgar,1567,4199,0,5766,Illinois State Board of Elections
+2026,IL,15,17051,Fayette,1379,6262,0,7641,Illinois State Board of Elections
+2026,IL,15,17057,Fulton,872,1978,0,2850,Illinois State Board of Elections
+2026,IL,15,17061,Greene,1096,3464,0,4560,Illinois State Board of Elections
+2026,IL,15,17067,Hancock,1860,4993,0,6853,Illinois State Board of Elections
+2026,IL,15,17071,Henderson,928,1726,0,2654,Illinois State Board of Elections
+2026,IL,15,17083,Jersey,2483,6153,0,8636,Illinois State Board of Elections
+2026,IL,15,17107,Logan,2913,6595,0,9508,Illinois State Board of Elections
+2026,IL,15,17115,Macon,8114,12711,0,20825,Illinois State Board of Elections
+2026,IL,15,17119,Madison,15235,21722,0,36957,Illinois State Board of Elections
+2026,IL,15,17125,Mason,1583,3236,0,4819,Illinois State Board of Elections
+2026,IL,15,17109,McDonough,1637,3600,0,5237,Illinois State Board of Elections
+2026,IL,15,17129,Menard,1591,3404,0,4995,Illinois State Board of Elections
+2026,IL,15,17131,Mercer,1253,1843,0,3096,Illinois State Board of Elections
+2026,IL,15,17135,Montgomery,3232,6856,0,10088,Illinois State Board of Elections
+2026,IL,15,17137,Morgan,4119,7036,0,11155,Illinois State Board of Elections
+2026,IL,15,17139,Moultrie,1352,3666,0,5018,Illinois State Board of Elections
+2026,IL,15,17147,Piatt,1000,1920,0,2920,Illinois State Board of Elections
+2026,IL,15,17149,Pike,1228,4402,0,5630,Illinois State Board of Elections
+2026,IL,15,17167,Sangamon,9265,13288,0,22553,Illinois State Board of Elections
+2026,IL,15,17169,Schuyler,802,2184,0,2986,Illinois State Board of Elections
+2026,IL,15,17171,Scott,461,1660,0,2121,Illinois State Board of Elections
+2026,IL,15,17173,Shelby,1935,7167,0,9102,Illinois State Board of Elections
+2026,IL,15,17183,Vermilion,856,2089,0,2945,Illinois State Board of Elections
+2026,IL,15,17187,Warren,622,1514,0,2136,Illinois State Board of Elections
+2026,IL,16,17007,Boone,4720,6044,0,10764,Illinois State Board of Elections
+2026,IL,16,17011,Bureau,2830,5648,0,8478,Illinois State Board of Elections
+2026,IL,16,17037,DeKalb,576,890,0,1466,Illinois State Board of Elections
+2026,IL,16,17053,Ford,322,861,0,1183,Illinois State Board of Elections
+2026,IL,16,17063,Grundy,7459,10893,0,18352,Illinois State Board of Elections
+2026,IL,16,17073,Henry,4343,7849,0,12192,Illinois State Board of Elections
+2026,IL,16,17085,Jo Daviess,4381,5801,0,10182,Illinois State Board of Elections
+2026,IL,16,17099,LaSalle,2779,4864,0,7643,Illinois State Board of Elections
+2026,IL,16,17103,Lee,4969,7146,0,12115,Illinois State Board of Elections
+2026,IL,16,17105,Livingston,682,2441,0,3123,Illinois State Board of Elections
+2026,IL,16,17123,Marshall,1569,3145,0,4714,Illinois State Board of Elections
+2026,IL,16,17111,McHenry,2262,2013,0,4275,Illinois State Board of Elections
+2026,IL,16,17113,McLean,17566,20037,0,37603,Illinois State Board of Elections
+2026,IL,16,17141,Ogle,7415,12169,0,19584,Illinois State Board of Elections
+2026,IL,16,17143,Peoria,11098,13080,0,24178,Illinois State Board of Elections
+2026,IL,16,17155,Putnam,332,537,0,869,Illinois State Board of Elections
+2026,IL,16,17175,Stark,545,1495,0,2040,Illinois State Board of Elections
+2026,IL,16,17177,Stephenson,1371,3385,0,4756,Illinois State Board of Elections
+2026,IL,16,17179,Tazewell,18936,28159,0,47095,Illinois State Board of Elections
+2026,IL,16,17201,Winnebago,23995,26304,0,50299,Illinois State Board of Elections
+2026,IL,16,17203,Woodford,4692,11414,0,16106,Illinois State Board of Elections
+2026,IL,17,17015,Carroll,2424,3711,0,6135,Illinois State Board of Elections
+2026,IL,17,17057,Fulton,4220,4898,0,9118,Illinois State Board of Elections
+2026,IL,17,17073,Henry,3593,3590,0,7183,Illinois State Board of Elections
+2026,IL,17,17095,Knox,8801,8157,0,16958,Illinois State Board of Elections
+2026,IL,17,17109,McDonough,2341,1691,0,4032,Illinois State Board of Elections
+2026,IL,17,17113,McLean,20870,8737,0,29607,Illinois State Board of Elections
+2026,IL,17,17131,Mercer,1355,1794,0,3149,Illinois State Board of Elections
+2026,IL,17,17143,Peoria,23875,12823,0,36698,Illinois State Board of Elections
+2026,IL,17,17161,Rock Island,30858,16887,1,47746,Illinois State Board of Elections
+2026,IL,17,17177,Stephenson,5617,5438,0,11055,Illinois State Board of Elections
+2026,IL,17,17179,Tazewell,1312,2649,0,3961,Illinois State Board of Elections
+2026,IL,17,17187,Warren,1751,1910,0,3661,Illinois State Board of Elections
+2026,IL,17,17195,Whiteside,9612,9739,1,19352,Illinois State Board of Elections
+2026,IL,17,17201,Winnebago,26650,12461,0,39111,Illinois State Board of Elections
 2026,IN,1,18091,LaPorte,12795,9024,34,21853,AP certified count (via NYT)
 2026,IN,1,18089,Lake,95679,48915,62,144656,AP certified count (via NYT)
 2026,IN,1,18127,Porter,33796,25529,38,59363,AP certified count (via NYT)
@@ -1252,176 +1253,176 @@ year,state,district,county_fips,county_name,dem,gop,oth,total,source
 2026,KS,4,20173,Sedgwick,92493,89589,4361,186443,Kansas Secretary of State
 2026,KS,4,20185,Stafford,307,1173,34,1514,Kansas Secretary of State
 2026,KS,4,20191,Sumner,2430,5535,241,8206,Kansas Secretary of State
-2026,KY,1,21001,Adair,1040,4870,0,5910,AP certified count (via NYT)
-2026,KY,1,21003,Allen,1164,4155,0,5319,AP certified count (via NYT)
-2026,KY,1,21005,Anderson,468,1275,0,1743,AP certified count (via NYT)
-2026,KY,1,21007,Ballard,569,2115,0,2684,AP certified count (via NYT)
-2026,KY,1,21021,Boyle,4341,5853,0,10194,AP certified count (via NYT)
-2026,KY,1,21033,Caldwell,1051,3099,0,4150,AP certified count (via NYT)
-2026,KY,1,21035,Calloway,4319,7438,0,11757,AP certified count (via NYT)
-2026,KY,1,21039,Carlisle,338,1366,0,1704,AP certified count (via NYT)
-2026,KY,1,21045,Casey,662,3639,0,4301,AP certified count (via NYT)
-2026,KY,1,21047,Christian,5539,7968,0,13507,AP certified count (via NYT)
-2026,KY,1,21053,Clinton,440,2641,0,3081,AP certified count (via NYT)
-2026,KY,1,21055,Crittenden,495,2360,0,2855,AP certified count (via NYT)
-2026,KY,1,21057,Cumberland,378,1613,0,1991,AP certified count (via NYT)
-2026,KY,1,21073,Franklin,10850,8974,0,19824,AP certified count (via NYT)
-2026,KY,1,21075,Fulton,543,1097,0,1640,AP certified count (via NYT)
-2026,KY,1,21083,Graves,2639,7778,0,10417,AP certified count (via NYT)
-2026,KY,1,21101,Henderson,5508,7962,0,13470,AP certified count (via NYT)
-2026,KY,1,21105,Hickman,291,1059,0,1350,AP certified count (via NYT)
-2026,KY,1,21107,Hopkins,4308,9096,0,13404,AP certified count (via NYT)
-2026,KY,1,21139,Livingston,746,2704,0,3450,AP certified count (via NYT)
-2026,KY,1,21141,Logan,2166,5514,0,7680,AP certified count (via NYT)
-2026,KY,1,21143,Lyon,820,2080,0,2900,AP certified count (via NYT)
-2026,KY,1,21155,Marion,2346,3984,0,6330,AP certified count (via NYT)
-2026,KY,1,21157,Marshall,3258,8419,0,11677,AP certified count (via NYT)
-2026,KY,1,21145,McCracken,8081,13356,0,21437,AP certified count (via NYT)
-2026,KY,1,21169,Metcalfe,794,2971,0,3765,AP certified count (via NYT)
-2026,KY,1,21171,Monroe,419,2848,0,3267,AP certified count (via NYT)
-2026,KY,1,21207,Russell,968,4859,0,5827,AP certified count (via NYT)
-2026,KY,1,21213,Simpson,1853,3425,0,5278,AP certified count (via NYT)
-2026,KY,1,21217,Taylor,2044,6139,0,8183,AP certified count (via NYT)
-2026,KY,1,21219,Todd,908,2292,0,3200,AP certified count (via NYT)
-2026,KY,1,21221,Trigg,1372,3399,0,4771,AP certified count (via NYT)
-2026,KY,1,21225,Union,1090,2815,0,3905,AP certified count (via NYT)
-2026,KY,1,21229,Washington,1492,3229,0,4721,AP certified count (via NYT)
-2026,KY,1,21233,Webster,960,2518,0,3478,AP certified count (via NYT)
-2026,KY,2,21009,Barren,3428,8286,234,11948,AP certified count (via NYT)
-2026,KY,2,21027,Breckinridge,1615,4751,143,6509,AP certified count (via NYT)
-2026,KY,2,21029,Bullitt,8275,17759,554,26588,AP certified count (via NYT)
-2026,KY,2,21031,Butler,765,3173,92,4030,AP certified count (via NYT)
-2026,KY,2,21059,Daviess,12849,17980,692,31521,AP certified count (via NYT)
-2026,KY,2,21061,Edmonson,849,2682,65,3596,AP certified count (via NYT)
-2026,KY,2,21085,Grayson,1665,5171,145,6981,AP certified count (via NYT)
-2026,KY,2,21087,Green,605,3095,60,3760,AP certified count (via NYT)
-2026,KY,2,21091,Hancock,1034,2358,95,3487,AP certified count (via NYT)
-2026,KY,2,21093,Hardin,13207,19083,814,33104,AP certified count (via NYT)
-2026,KY,2,21099,Hart,1368,3648,129,5145,AP certified count (via NYT)
-2026,KY,2,21111,Jefferson,7169,9015,169,16353,AP certified count (via NYT)
-2026,KY,2,21123,Larue,1107,3620,113,4840,AP certified count (via NYT)
-2026,KY,2,21141,Logan,221,576,21,818,AP certified count (via NYT)
-2026,KY,2,21149,McLean,783,2375,95,3253,AP certified count (via NYT)
-2026,KY,2,21163,Meade,2699,6017,253,8969,AP certified count (via NYT)
-2026,KY,2,21177,Muhlenberg,2678,5996,179,8853,AP certified count (via NYT)
-2026,KY,2,21179,Nelson,2474,4331,174,6979,AP certified count (via NYT)
-2026,KY,2,21183,Ohio,1618,4782,145,6545,AP certified count (via NYT)
-2026,KY,2,21227,Warren,16703,20441,635,37779,AP certified count (via NYT)
-2026,KY,3,21111,Jefferson,174781,73719,0,248500,AP certified count (via NYT)
-2026,KY,4,21015,Boone,17520,24188,2387,44095,AP certified count (via NYT)
-2026,KY,4,21023,Bracken,818,1921,109,2848,AP certified count (via NYT)
-2026,KY,4,21037,Campbell,17210,15964,1623,34797,AP certified count (via NYT)
-2026,KY,4,21041,Carroll,994,1809,148,2951,AP certified count (via NYT)
-2026,KY,4,21043,Carter,187,579,22,788,AP certified count (via NYT)
-2026,KY,4,21077,Gallatin,766,1757,135,2658,AP certified count (via NYT)
-2026,KY,4,21081,Grant,1670,4484,372,6526,AP certified count (via NYT)
-2026,KY,4,21089,Greenup,3467,6447,430,10344,AP certified count (via NYT)
-2026,KY,4,21097,Harrison,2164,3775,290,6229,AP certified count (via NYT)
-2026,KY,4,21103,Henry,1590,3330,242,5162,AP certified count (via NYT)
-2026,KY,4,21117,Kenton,27077,25318,2888,55283,AP certified count (via NYT)
-2026,KY,4,21135,Lewis,596,2094,378,3068,AP certified count (via NYT)
-2026,KY,4,21161,Mason,2086,3227,285,5598,AP certified count (via NYT)
-2026,KY,4,21179,Nelson,3208,5507,354,9069,AP certified count (via NYT)
-2026,KY,4,21185,Oldham,12041,14200,1391,27632,AP certified count (via NYT)
-2026,KY,4,21187,Owen,970,2522,164,3656,AP certified count (via NYT)
-2026,KY,4,21191,Pendleton,1154,2947,210,4311,AP certified count (via NYT)
-2026,KY,4,21201,Robertson,286,577,17,880,AP certified count (via NYT)
-2026,KY,4,21211,Shelby,6977,10085,870,17932,AP certified count (via NYT)
-2026,KY,4,21215,Spencer,2034,4958,308,7300,AP certified count (via NYT)
-2026,KY,4,21223,Trimble,898,1935,118,2951,AP certified count (via NYT)
-2026,KY,5,21011,Bath,751,1823,94,2668,AP certified count (via NYT)
-2026,KY,5,21013,Bell,1121,4373,177,5671,AP certified count (via NYT)
-2026,KY,5,21019,Boyd,4767,7175,450,12392,AP certified count (via NYT)
-2026,KY,5,21025,Breathitt,1216,2244,78,3538,AP certified count (via NYT)
-2026,KY,5,21043,Carter,1800,4269,232,6301,AP certified count (via NYT)
-2026,KY,5,21051,Clay,606,3690,151,4447,AP certified count (via NYT)
-2026,KY,5,21063,Elliott,513,1225,38,1776,AP certified count (via NYT)
-2026,KY,5,21071,Floyd,4202,6661,305,11168,AP certified count (via NYT)
-2026,KY,5,21095,Harlan,1038,4473,240,5751,AP certified count (via NYT)
-2026,KY,5,21109,Jackson,413,2873,351,3637,AP certified count (via NYT)
-2026,KY,5,21115,Johnson,1439,4133,103,5675,AP certified count (via NYT)
-2026,KY,5,21119,Knott,1526,2894,126,4546,AP certified count (via NYT)
-2026,KY,5,21121,Knox,1331,5386,191,6908,AP certified count (via NYT)
-2026,KY,5,21125,Laurel,3175,11911,632,15718,AP certified count (via NYT)
-2026,KY,5,21127,Lawrence,884,2635,95,3614,AP certified count (via NYT)
-2026,KY,5,21129,Lee,341,1447,52,1840,AP certified count (via NYT)
-2026,KY,5,21131,Leslie,341,1809,48,2198,AP certified count (via NYT)
-2026,KY,5,21133,Letcher,1735,3604,282,5621,AP certified count (via NYT)
-2026,KY,5,21137,Lincoln,1530,4933,244,6707,AP certified count (via NYT)
-2026,KY,5,21153,Magoffin,1333,2854,84,4271,AP certified count (via NYT)
-2026,KY,5,21159,Martin,393,1990,51,2434,AP certified count (via NYT)
-2026,KY,5,21147,McCreary,416,3305,175,3896,AP certified count (via NYT)
-2026,KY,5,21165,Menifee,621,1746,91,2458,AP certified count (via NYT)
-2026,KY,5,21175,Morgan,947,2829,133,3909,AP certified count (via NYT)
-2026,KY,5,21189,Owsley,185,1262,65,1512,AP certified count (via NYT)
-2026,KY,5,21193,Perry,2296,4807,231,7334,AP certified count (via NYT)
-2026,KY,5,21195,Pike,4203,9887,321,14411,AP certified count (via NYT)
-2026,KY,5,21199,Pulaski,3866,14818,824,19508,AP certified count (via NYT)
-2026,KY,5,21203,Rockcastle,671,3457,128,4256,AP certified count (via NYT)
-2026,KY,5,21205,Rowan,2797,3514,238,6549,AP certified count (via NYT)
-2026,KY,5,21231,Wayne,1018,4122,242,5382,AP certified count (via NYT)
-2026,KY,5,21235,Whitley,1554,6311,323,8188,AP certified count (via NYT)
-2026,KY,5,21237,Wolfe,776,1348,83,2207,AP certified count (via NYT)
-2026,KY,6,21005,Anderson,2735,4386,416,7537,AP certified count (via NYT)
-2026,KY,6,21011,Bath,395,698,74,1167,AP certified count (via NYT)
-2026,KY,6,21017,Bourbon,2959,3530,371,6860,AP certified count (via NYT)
-2026,KY,6,21049,Clark,5308,6984,568,12860,AP certified count (via NYT)
-2026,KY,6,21065,Estill,1277,2912,275,4464,AP certified count (via NYT)
-2026,KY,6,21067,Fayette,76132,33413,3617,113162,AP certified count (via NYT)
-2026,KY,6,21069,Fleming,1413,3017,242,4672,AP certified count (via NYT)
-2026,KY,6,21079,Garrard,1665,3767,208,5640,AP certified count (via NYT)
-2026,KY,6,21113,Jessamine,7820,10286,835,18941,AP certified count (via NYT)
-2026,KY,6,21151,Madison,14383,15648,1280,31311,AP certified count (via NYT)
-2026,KY,6,21167,Mercer,2990,4790,548,8328,AP certified count (via NYT)
-2026,KY,6,21173,Montgomery,3219,5069,328,8616,AP certified count (via NYT)
-2026,KY,6,21181,Nicholas,1022,1434,209,2665,AP certified count (via NYT)
-2026,KY,6,21197,Powell,1368,2521,254,4143,AP certified count (via NYT)
-2026,KY,6,21209,Scott,9982,10081,965,21028,AP certified count (via NYT)
-2026,KY,6,21239,Woodford,6109,5494,565,12168,AP certified count (via NYT)
-2026,LA,1,22051,Jefferson,27294,48368,1080,76742,civicAPI
-2026,LA,1,22057,Lafourche,1941,9219,178,11338,civicAPI
-2026,LA,1,22071,Orleans,14135,7581,311,22027,civicAPI
-2026,LA,1,22075,Plaquemines,2519,5070,138,7727,civicAPI
-2026,LA,1,22087,St. Bernard,2263,3246,110,5619,civicAPI
-2026,LA,1,22103,St. Tammany,31791,68523,1841,102155,civicAPI
-2026,LA,1,22105,Tangipahoa,3580,10219,221,14020,civicAPI
-2026,LA,1,22109,Terrebonne,5917,17446,400,23763,civicAPI
-2026,LA,2,22005,Ascension,2264,732,175,3171,civicAPI
-2026,LA,2,22033,East Baton Rouge,27122,1244,1460,29826,civicAPI
-2026,LA,2,22047,Iberville,5113,2046,477,7636,civicAPI
-2026,LA,2,22051,Jefferson,38316,13426,2605,54347,civicAPI
-2026,LA,2,22071,Orleans,97738,6442,5302,109482,civicAPI
-2026,LA,2,22087,St. Bernard,3008,2412,392,5812,civicAPI
-2026,LA,2,22089,St. Charles,4011,4927,565,9503,civicAPI
-2026,LA,2,22093,St. James,5383,3333,452,9168,civicAPI
-2026,LA,2,22095,St. John the Baptist,6538,984,336,7858,civicAPI
-2026,LA,2,22121,West Baton Rouge,2793,823,197,3813,civicAPI
-2026,LA,3,22001,Acadia,3737,14261,186,18184,civicAPI
-2026,LA,3,22019,Calcasieu,15611,15877,590,32078,civicAPI
-2026,LA,3,22023,Cameron,195,1770,20,1985,civicAPI
-2026,LA,3,22045,Iberia,7232,11755,257,19244,civicAPI
-2026,LA,3,22053,Jefferson Davis,2294,8023,117,10434,civicAPI
-2026,LA,3,22055,Lafayette,31143,46178,1995,79316,civicAPI
-2026,LA,3,22097,St. Landry,9186,11189,334,20709,civicAPI
-2026,LA,3,22099,St. Martin,5446,10800,205,16451,civicAPI
-2026,LA,3,22101,St. Mary,5542,8978,167,14687,civicAPI
-2026,LA,3,22109,Terrebonne,1734,2684,81,4499,civicAPI
-2026,LA,3,22113,Vermilion,3803,13349,256,17408,civicAPI
-2026,LA,4,22003,Allen,1439,5156,0,6595,civicAPI
-2026,LA,4,22011,Beauregard,1830,8489,0,10319,civicAPI
-2026,LA,4,22013,Bienville,2284,2675,0,4959,civicAPI
-2026,LA,4,22015,Bossier,11623,24430,0,36053,civicAPI
-2026,LA,4,22017,Caddo,39530,32050,0,71580,civicAPI
-2026,LA,4,22019,Calcasieu,4902,19085,0,23987,civicAPI
-2026,LA,4,22027,Claiborne,1850,2868,0,4718,civicAPI
-2026,LA,4,22031,De Soto,3761,6151,0,9912,civicAPI
-2026,LA,4,22039,Evangeline,3254,6814,0,10068,civicAPI
-2026,LA,4,22069,Natchitoches,4939,6275,0,11214,civicAPI
-2026,LA,4,22081,Red River,1090,1501,0,2591,civicAPI
-2026,LA,4,22085,Sabine,1329,6558,0,7887,civicAPI
-2026,LA,4,22111,Union,1810,5618,0,7428,civicAPI
-2026,LA,4,22115,Vernon,2008,9143,0,11151,civicAPI
-2026,LA,4,22119,Webster,4118,7779,0,11897,civicAPI
+2026,KY,1,21001,Adair,1040,4870,0,5910,Kentucky State Board of Elections
+2026,KY,1,21003,Allen,1164,4155,0,5319,Kentucky State Board of Elections
+2026,KY,1,21005,Anderson,468,1275,0,1743,Kentucky State Board of Elections
+2026,KY,1,21007,Ballard,569,2115,0,2684,Kentucky State Board of Elections
+2026,KY,1,21021,Boyle,4341,5853,0,10194,Kentucky State Board of Elections
+2026,KY,1,21033,Caldwell,1051,3099,0,4150,Kentucky State Board of Elections
+2026,KY,1,21035,Calloway,4319,7438,0,11757,Kentucky State Board of Elections
+2026,KY,1,21039,Carlisle,338,1366,0,1704,Kentucky State Board of Elections
+2026,KY,1,21045,Casey,662,3639,0,4301,Kentucky State Board of Elections
+2026,KY,1,21047,Christian,5539,7968,0,13507,Kentucky State Board of Elections
+2026,KY,1,21053,Clinton,440,2641,0,3081,Kentucky State Board of Elections
+2026,KY,1,21055,Crittenden,495,2360,0,2855,Kentucky State Board of Elections
+2026,KY,1,21057,Cumberland,378,1613,0,1991,Kentucky State Board of Elections
+2026,KY,1,21073,Franklin,10850,8974,0,19824,Kentucky State Board of Elections
+2026,KY,1,21075,Fulton,543,1097,0,1640,Kentucky State Board of Elections
+2026,KY,1,21083,Graves,2639,7778,0,10417,Kentucky State Board of Elections
+2026,KY,1,21101,Henderson,5508,7962,0,13470,Kentucky State Board of Elections
+2026,KY,1,21105,Hickman,291,1059,0,1350,Kentucky State Board of Elections
+2026,KY,1,21107,Hopkins,4308,9096,0,13404,Kentucky State Board of Elections
+2026,KY,1,21139,Livingston,746,2704,0,3450,Kentucky State Board of Elections
+2026,KY,1,21141,Logan,2166,5514,0,7680,Kentucky State Board of Elections
+2026,KY,1,21143,Lyon,820,2080,0,2900,Kentucky State Board of Elections
+2026,KY,1,21155,Marion,2346,3984,0,6330,Kentucky State Board of Elections
+2026,KY,1,21157,Marshall,3258,8419,0,11677,Kentucky State Board of Elections
+2026,KY,1,21145,McCracken,8081,13356,0,21437,Kentucky State Board of Elections
+2026,KY,1,21169,Metcalfe,794,2971,0,3765,Kentucky State Board of Elections
+2026,KY,1,21171,Monroe,419,2848,0,3267,Kentucky State Board of Elections
+2026,KY,1,21207,Russell,968,4859,0,5827,Kentucky State Board of Elections
+2026,KY,1,21213,Simpson,1853,3425,0,5278,Kentucky State Board of Elections
+2026,KY,1,21217,Taylor,2044,6139,0,8183,Kentucky State Board of Elections
+2026,KY,1,21219,Todd,908,2292,0,3200,Kentucky State Board of Elections
+2026,KY,1,21221,Trigg,1372,3399,0,4771,Kentucky State Board of Elections
+2026,KY,1,21225,Union,1090,2815,0,3905,Kentucky State Board of Elections
+2026,KY,1,21229,Washington,1492,3229,0,4721,Kentucky State Board of Elections
+2026,KY,1,21233,Webster,960,2518,0,3478,Kentucky State Board of Elections
+2026,KY,2,21009,Barren,3428,8286,234,11948,Kentucky State Board of Elections
+2026,KY,2,21027,Breckinridge,1615,4751,143,6509,Kentucky State Board of Elections
+2026,KY,2,21029,Bullitt,8275,17759,554,26588,Kentucky State Board of Elections
+2026,KY,2,21031,Butler,765,3173,92,4030,Kentucky State Board of Elections
+2026,KY,2,21059,Daviess,12849,17980,692,31521,Kentucky State Board of Elections
+2026,KY,2,21061,Edmonson,849,2682,65,3596,Kentucky State Board of Elections
+2026,KY,2,21085,Grayson,1665,5171,145,6981,Kentucky State Board of Elections
+2026,KY,2,21087,Green,605,3095,60,3760,Kentucky State Board of Elections
+2026,KY,2,21091,Hancock,1034,2358,95,3487,Kentucky State Board of Elections
+2026,KY,2,21093,Hardin,13207,19083,814,33104,Kentucky State Board of Elections
+2026,KY,2,21099,Hart,1368,3648,129,5145,Kentucky State Board of Elections
+2026,KY,2,21111,Jefferson,7169,9015,169,16353,Kentucky State Board of Elections
+2026,KY,2,21123,Larue,1107,3620,113,4840,Kentucky State Board of Elections
+2026,KY,2,21141,Logan,221,576,21,818,Kentucky State Board of Elections
+2026,KY,2,21149,McLean,783,2375,95,3253,Kentucky State Board of Elections
+2026,KY,2,21163,Meade,2699,6017,253,8969,Kentucky State Board of Elections
+2026,KY,2,21177,Muhlenberg,2678,5996,179,8853,Kentucky State Board of Elections
+2026,KY,2,21179,Nelson,2474,4331,174,6979,Kentucky State Board of Elections
+2026,KY,2,21183,Ohio,1618,4782,145,6545,Kentucky State Board of Elections
+2026,KY,2,21227,Warren,16703,20441,635,37779,Kentucky State Board of Elections
+2026,KY,3,21111,Jefferson,174781,73719,0,248500,Kentucky State Board of Elections
+2026,KY,4,21015,Boone,17520,24188,2387,44095,Kentucky State Board of Elections
+2026,KY,4,21023,Bracken,818,1921,109,2848,Kentucky State Board of Elections
+2026,KY,4,21037,Campbell,17210,15964,1623,34797,Kentucky State Board of Elections
+2026,KY,4,21041,Carroll,994,1809,148,2951,Kentucky State Board of Elections
+2026,KY,4,21043,Carter,187,579,22,788,Kentucky State Board of Elections
+2026,KY,4,21077,Gallatin,766,1757,135,2658,Kentucky State Board of Elections
+2026,KY,4,21081,Grant,1670,4484,372,6526,Kentucky State Board of Elections
+2026,KY,4,21089,Greenup,3467,6447,430,10344,Kentucky State Board of Elections
+2026,KY,4,21097,Harrison,2164,3775,290,6229,Kentucky State Board of Elections
+2026,KY,4,21103,Henry,1590,3330,242,5162,Kentucky State Board of Elections
+2026,KY,4,21117,Kenton,27077,25318,2888,55283,Kentucky State Board of Elections
+2026,KY,4,21135,Lewis,596,2094,378,3068,Kentucky State Board of Elections
+2026,KY,4,21161,Mason,2086,3227,285,5598,Kentucky State Board of Elections
+2026,KY,4,21179,Nelson,3208,5507,354,9069,Kentucky State Board of Elections
+2026,KY,4,21185,Oldham,12041,14200,1391,27632,Kentucky State Board of Elections
+2026,KY,4,21187,Owen,970,2522,164,3656,Kentucky State Board of Elections
+2026,KY,4,21191,Pendleton,1154,2947,210,4311,Kentucky State Board of Elections
+2026,KY,4,21201,Robertson,286,577,17,880,Kentucky State Board of Elections
+2026,KY,4,21211,Shelby,6977,10085,870,17932,Kentucky State Board of Elections
+2026,KY,4,21215,Spencer,2034,4958,308,7300,Kentucky State Board of Elections
+2026,KY,4,21223,Trimble,898,1935,118,2951,Kentucky State Board of Elections
+2026,KY,5,21011,Bath,751,1823,94,2668,Kentucky State Board of Elections
+2026,KY,5,21013,Bell,1121,4373,177,5671,Kentucky State Board of Elections
+2026,KY,5,21019,Boyd,4767,7175,450,12392,Kentucky State Board of Elections
+2026,KY,5,21025,Breathitt,1216,2244,78,3538,Kentucky State Board of Elections
+2026,KY,5,21043,Carter,1800,4269,232,6301,Kentucky State Board of Elections
+2026,KY,5,21051,Clay,606,3690,151,4447,Kentucky State Board of Elections
+2026,KY,5,21063,Elliott,513,1225,38,1776,Kentucky State Board of Elections
+2026,KY,5,21071,Floyd,4202,6661,305,11168,Kentucky State Board of Elections
+2026,KY,5,21095,Harlan,1038,4473,240,5751,Kentucky State Board of Elections
+2026,KY,5,21109,Jackson,413,2873,351,3637,Kentucky State Board of Elections
+2026,KY,5,21115,Johnson,1439,4133,103,5675,Kentucky State Board of Elections
+2026,KY,5,21119,Knott,1526,2894,126,4546,Kentucky State Board of Elections
+2026,KY,5,21121,Knox,1331,5386,191,6908,Kentucky State Board of Elections
+2026,KY,5,21125,Laurel,3175,11911,632,15718,Kentucky State Board of Elections
+2026,KY,5,21127,Lawrence,884,2635,95,3614,Kentucky State Board of Elections
+2026,KY,5,21129,Lee,341,1447,52,1840,Kentucky State Board of Elections
+2026,KY,5,21131,Leslie,341,1809,48,2198,Kentucky State Board of Elections
+2026,KY,5,21133,Letcher,1735,3604,282,5621,Kentucky State Board of Elections
+2026,KY,5,21137,Lincoln,1530,4933,244,6707,Kentucky State Board of Elections
+2026,KY,5,21153,Magoffin,1333,2854,84,4271,Kentucky State Board of Elections
+2026,KY,5,21159,Martin,393,1990,51,2434,Kentucky State Board of Elections
+2026,KY,5,21147,McCreary,416,3305,175,3896,Kentucky State Board of Elections
+2026,KY,5,21165,Menifee,621,1746,91,2458,Kentucky State Board of Elections
+2026,KY,5,21175,Morgan,947,2829,133,3909,Kentucky State Board of Elections
+2026,KY,5,21189,Owsley,185,1262,65,1512,Kentucky State Board of Elections
+2026,KY,5,21193,Perry,2296,4807,231,7334,Kentucky State Board of Elections
+2026,KY,5,21195,Pike,4203,9887,321,14411,Kentucky State Board of Elections
+2026,KY,5,21199,Pulaski,3866,14818,824,19508,Kentucky State Board of Elections
+2026,KY,5,21203,Rockcastle,671,3457,128,4256,Kentucky State Board of Elections
+2026,KY,5,21205,Rowan,2797,3514,238,6549,Kentucky State Board of Elections
+2026,KY,5,21231,Wayne,1018,4122,242,5382,Kentucky State Board of Elections
+2026,KY,5,21235,Whitley,1554,6311,323,8188,Kentucky State Board of Elections
+2026,KY,5,21237,Wolfe,776,1348,83,2207,Kentucky State Board of Elections
+2026,KY,6,21005,Anderson,2735,4386,416,7537,Kentucky State Board of Elections
+2026,KY,6,21011,Bath,395,698,74,1167,Kentucky State Board of Elections
+2026,KY,6,21017,Bourbon,2959,3530,371,6860,Kentucky State Board of Elections
+2026,KY,6,21049,Clark,5308,6984,568,12860,Kentucky State Board of Elections
+2026,KY,6,21065,Estill,1277,2912,275,4464,Kentucky State Board of Elections
+2026,KY,6,21067,Fayette,76132,33413,3617,113162,Kentucky State Board of Elections
+2026,KY,6,21069,Fleming,1413,3017,242,4672,Kentucky State Board of Elections
+2026,KY,6,21079,Garrard,1665,3767,208,5640,Kentucky State Board of Elections
+2026,KY,6,21113,Jessamine,7820,10286,835,18941,Kentucky State Board of Elections
+2026,KY,6,21151,Madison,14383,15648,1280,31311,Kentucky State Board of Elections
+2026,KY,6,21167,Mercer,2990,4790,548,8328,Kentucky State Board of Elections
+2026,KY,6,21173,Montgomery,3219,5069,328,8616,Kentucky State Board of Elections
+2026,KY,6,21181,Nicholas,1022,1434,209,2665,Kentucky State Board of Elections
+2026,KY,6,21197,Powell,1368,2521,254,4143,Kentucky State Board of Elections
+2026,KY,6,21209,Scott,9982,10081,965,21028,Kentucky State Board of Elections
+2026,KY,6,21239,Woodford,6109,5494,565,12168,Kentucky State Board of Elections
+2026,LA,1,22051,Jefferson,27294,48368,1080,76742,Louisiana Secretary of State
+2026,LA,1,22057,Lafourche,1941,9219,178,11338,Louisiana Secretary of State
+2026,LA,1,22071,Orleans,14135,7581,311,22027,Louisiana Secretary of State
+2026,LA,1,22075,Plaquemines,2519,5070,138,7727,Louisiana Secretary of State
+2026,LA,1,22087,St. Bernard,2263,3246,110,5619,Louisiana Secretary of State
+2026,LA,1,22103,St. Tammany,31791,68523,1841,102155,Louisiana Secretary of State
+2026,LA,1,22105,Tangipahoa,3580,10219,221,14020,Louisiana Secretary of State
+2026,LA,1,22109,Terrebonne,5917,17446,400,23763,Louisiana Secretary of State
+2026,LA,2,22005,Ascension,2264,732,175,3171,Louisiana Secretary of State
+2026,LA,2,22033,East Baton Rouge,27122,1244,1460,29826,Louisiana Secretary of State
+2026,LA,2,22047,Iberville,5113,2046,477,7636,Louisiana Secretary of State
+2026,LA,2,22051,Jefferson,38316,13426,2605,54347,Louisiana Secretary of State
+2026,LA,2,22071,Orleans,97738,6442,5302,109482,Louisiana Secretary of State
+2026,LA,2,22087,St. Bernard,3008,2412,392,5812,Louisiana Secretary of State
+2026,LA,2,22089,St. Charles,4011,4927,565,9503,Louisiana Secretary of State
+2026,LA,2,22093,St. James,5383,3333,452,9168,Louisiana Secretary of State
+2026,LA,2,22095,St. John the Baptist,6538,984,336,7858,Louisiana Secretary of State
+2026,LA,2,22121,West Baton Rouge,2793,823,197,3813,Louisiana Secretary of State
+2026,LA,3,22001,Acadia,3737,14261,186,18184,Louisiana Secretary of State
+2026,LA,3,22019,Calcasieu,15611,15877,590,32078,Louisiana Secretary of State
+2026,LA,3,22023,Cameron,195,1770,20,1985,Louisiana Secretary of State
+2026,LA,3,22045,Iberia,7232,11755,257,19244,Louisiana Secretary of State
+2026,LA,3,22053,Jefferson Davis,2294,8023,117,10434,Louisiana Secretary of State
+2026,LA,3,22055,Lafayette,31143,46178,1995,79316,Louisiana Secretary of State
+2026,LA,3,22097,St. Landry,9186,11189,334,20709,Louisiana Secretary of State
+2026,LA,3,22099,St. Martin,5446,10800,205,16451,Louisiana Secretary of State
+2026,LA,3,22101,St. Mary,5542,8978,167,14687,Louisiana Secretary of State
+2026,LA,3,22109,Terrebonne,1734,2684,81,4499,Louisiana Secretary of State
+2026,LA,3,22113,Vermilion,3803,13349,256,17408,Louisiana Secretary of State
+2026,LA,4,22003,Allen,1439,5156,0,6595,Louisiana Secretary of State
+2026,LA,4,22011,Beauregard,1830,8489,0,10319,Louisiana Secretary of State
+2026,LA,4,22013,Bienville,2284,2675,0,4959,Louisiana Secretary of State
+2026,LA,4,22015,Bossier,11623,24430,0,36053,Louisiana Secretary of State
+2026,LA,4,22017,Caddo,39530,32050,0,71580,Louisiana Secretary of State
+2026,LA,4,22019,Calcasieu,4902,19085,0,23987,Louisiana Secretary of State
+2026,LA,4,22027,Claiborne,1850,2868,0,4718,Louisiana Secretary of State
+2026,LA,4,22031,De Soto,3761,6151,0,9912,Louisiana Secretary of State
+2026,LA,4,22039,Evangeline,3254,6814,0,10068,Louisiana Secretary of State
+2026,LA,4,22069,Natchitoches,4939,6275,0,11214,Louisiana Secretary of State
+2026,LA,4,22081,Red River,1090,1501,0,2591,Louisiana Secretary of State
+2026,LA,4,22085,Sabine,1329,6558,0,7887,Louisiana Secretary of State
+2026,LA,4,22111,Union,1810,5618,0,7428,Louisiana Secretary of State
+2026,LA,4,22115,Vernon,2008,9143,0,11151,Louisiana Secretary of State
+2026,LA,4,22119,Webster,4118,7779,0,11897,Louisiana Secretary of State
 2026,LA,5,22009,Avoyelles,2817,5277,0,8094,Louisiana Secretary of State (2026-12-12 runoff)
 2026,LA,5,22021,Caldwell,391,1505,0,1896,Louisiana Secretary of State (2026-12-12 runoff)
 2026,LA,5,22025,Catahoula,689,1588,0,2277,Louisiana Secretary of State (2026-12-12 runoff)
@@ -1746,217 +1747,217 @@ year,state,district,county_fips,county_name,dem,gop,oth,total,source
 2026,MN,8,27115,Pine,5122,8850,15,13987,Minnesota Secretary of State
 2026,MN,8,27137,St. Louis,62513,37444,107,100064,Minnesota Secretary of State
 2026,MN,8,27163,Washington,12230,13779,14,26023,Minnesota Secretary of State
-2026,MO,1,29189,St. Louis,119002,23664,5512,148178,AP certified count (via NYT)
-2026,MO,1,29510,St. Louis,70955,8722,5144,84821,AP certified count (via NYT)
-2026,MO,2,29071,Franklin,13029,23886,1823,38738,AP certified count (via NYT)
-2026,MO,2,29183,St. Charles,19099,23250,1218,43567,AP certified count (via NYT)
-2026,MO,2,29189,St. Louis,134728,100200,5369,240297,AP certified count (via NYT)
-2026,MO,2,29219,Warren,2935,5949,386,9270,AP certified count (via NYT)
-2026,MO,3,29019,Boone,25362,13082,957,39401,AP certified count (via NYT)
-2026,MO,3,29027,Callaway,5081,8488,506,14075,AP certified count (via NYT)
-2026,MO,3,29029,Camden,1409,3108,103,4620,AP certified count (via NYT)
-2026,MO,3,29051,Cole,11085,16211,978,28274,AP certified count (via NYT)
-2026,MO,3,29053,Cooper,1944,3634,184,5762,AP certified count (via NYT)
-2026,MO,3,29055,Crawford,1676,4722,195,6593,AP certified count (via NYT)
-2026,MO,3,29073,Gasconade,1260,3727,117,5104,AP certified count (via NYT)
-2026,MO,3,29099,Jefferson,9376,13964,676,24016,AP certified count (via NYT)
-2026,MO,3,29125,Maries,614,2409,78,3101,AP certified count (via NYT)
-2026,MO,3,29131,Miller,1687,5681,264,7632,AP certified count (via NYT)
-2026,MO,3,29135,Moniteau,1093,3214,176,4483,AP certified count (via NYT)
-2026,MO,3,29139,Montgomery,960,2640,128,3728,AP certified count (via NYT)
-2026,MO,3,29151,Osage,975,3959,132,5066,AP certified count (via NYT)
-2026,MO,3,29183,St. Charles,60084,57837,2939,120860,AP certified count (via NYT)
-2026,MO,3,29219,Warren,1444,2631,134,4209,AP certified count (via NYT)
-2026,MO,3,29221,Washington,1547,4157,170,5874,AP certified count (via NYT)
-2026,MO,4,29011,Barton,581,3020,138,3739,AP certified count (via NYT)
-2026,MO,4,29013,Bates,1376,3774,180,5330,AP certified count (via NYT)
-2026,MO,4,29015,Benton,1738,5085,204,7027,AP certified count (via NYT)
-2026,MO,4,29019,Boone,15994,9530,737,26261,AP certified count (via NYT)
-2026,MO,4,29029,Camden,3206,8853,361,12420,AP certified count (via NYT)
-2026,MO,4,29037,Cass,17299,23236,1064,41599,AP certified count (via NYT)
-2026,MO,4,29039,Cedar,860,3497,106,4463,AP certified count (via NYT)
-2026,MO,4,29057,Dade,534,2106,79,2719,AP certified count (via NYT)
-2026,MO,4,29059,Dallas,1134,3864,179,5177,AP certified count (via NYT)
-2026,MO,4,29083,Henry,2024,4956,244,7224,AP certified count (via NYT)
-2026,MO,4,29085,Hickory,743,2579,106,3428,AP certified count (via NYT)
-2026,MO,4,29089,Howard,1160,2054,143,3357,AP certified count (via NYT)
-2026,MO,4,29095,Jackson,13911,14931,803,29645,AP certified count (via NYT)
-2026,MO,4,29101,Johnson,5894,9599,456,15949,AP certified count (via NYT)
-2026,MO,4,29105,Laclede,2155,8261,280,10696,AP certified count (via NYT)
-2026,MO,4,29107,Lafayette,3713,7658,287,11658,AP certified count (via NYT)
-2026,MO,4,29141,Morgan,1497,4532,229,6258,AP certified count (via NYT)
-2026,MO,4,29159,Pettis,3838,7672,348,11858,AP certified count (via NYT)
-2026,MO,4,29167,Polk,2505,7879,406,10790,AP certified count (via NYT)
-2026,MO,4,29169,Pulaski,2832,5998,348,9178,AP certified count (via NYT)
-2026,MO,4,29195,Saline,2291,3465,153,5909,AP certified count (via NYT)
-2026,MO,4,29185,St. Clair,769,2429,100,3298,AP certified count (via NYT)
-2026,MO,4,29217,Vernon,1424,3823,158,5405,AP certified count (via NYT)
-2026,MO,4,29225,Webster,1935,5618,265,7818,AP certified count (via NYT)
-2026,MO,5,29047,Clay,31817,17716,1433,50966,AP certified count (via NYT)
-2026,MO,5,29095,Jackson,148674,55083,4733,208490,AP certified count (via NYT)
-2026,MO,6,29001,Adair,2729,3637,136,6502,AP certified count (via NYT)
-2026,MO,6,29003,Andrew,2031,4253,141,6425,AP certified count (via NYT)
-2026,MO,6,29005,Atchison,386,1141,45,1572,AP certified count (via NYT)
-2026,MO,6,29007,Audrain,2056,4062,154,6272,AP certified count (via NYT)
-2026,MO,6,29021,Buchanan,10772,12839,593,24204,AP certified count (via NYT)
-2026,MO,6,29025,Caldwell,802,2178,75,3055,AP certified count (via NYT)
-2026,MO,6,29033,Carroll,685,2164,49,2898,AP certified count (via NYT)
-2026,MO,6,29041,Chariton,782,1696,52,2530,AP certified count (via NYT)
-2026,MO,6,29045,Clark,482,1359,43,1884,AP certified count (via NYT)
-2026,MO,6,29047,Clay,22108,22331,1070,45509,AP certified count (via NYT)
-2026,MO,6,29049,Clinton,2599,4747,202,7548,AP certified count (via NYT)
-2026,MO,6,29061,Daviess,683,1710,62,2455,AP certified count (via NYT)
-2026,MO,6,29063,DeKalb,815,2143,93,3051,AP certified count (via NYT)
-2026,MO,6,29075,Gentry,593,1439,44,2076,AP certified count (via NYT)
-2026,MO,6,29079,Grundy,699,2087,66,2852,AP certified count (via NYT)
-2026,MO,6,29081,Harrison,502,1877,39,2418,AP certified count (via NYT)
-2026,MO,6,29087,Holt,358,1114,24,1496,AP certified count (via NYT)
-2026,MO,6,29095,Jackson,1735,2630,119,4484,AP certified count (via NYT)
-2026,MO,6,29103,Knox,252,822,11,1085,AP certified count (via NYT)
-2026,MO,6,29111,Lewis,683,1974,57,2714,AP certified count (via NYT)
-2026,MO,6,29113,Lincoln,5987,13411,536,19934,AP certified count (via NYT)
-2026,MO,6,29115,Linn,1151,2325,69,3545,AP certified count (via NYT)
-2026,MO,6,29117,Livingston,1254,2973,67,4294,AP certified count (via NYT)
-2026,MO,6,29121,Macon,1215,3583,89,4887,AP certified count (via NYT)
-2026,MO,6,29127,Marion,2470,5697,169,8336,AP certified count (via NYT)
-2026,MO,6,29129,Mercer,201,891,19,1111,AP certified count (via NYT)
-2026,MO,6,29137,Monroe,716,1880,54,2650,AP certified count (via NYT)
-2026,MO,6,29147,Nodaway,2385,4072,144,6601,AP certified count (via NYT)
-2026,MO,6,29163,Pike,1315,3333,95,4743,AP certified count (via NYT)
-2026,MO,6,29165,Platte,24389,18998,1094,44481,AP certified count (via NYT)
-2026,MO,6,29171,Putnam,294,1051,18,1363,AP certified count (via NYT)
-2026,MO,6,29173,Ralls,1056,2811,74,3941,AP certified count (via NYT)
-2026,MO,6,29175,Randolph,2158,4473,172,6803,AP certified count (via NYT)
-2026,MO,6,29177,Ray,2666,4838,257,7761,AP certified count (via NYT)
-2026,MO,6,29197,Schuyler,284,863,29,1176,AP certified count (via NYT)
-2026,MO,6,29199,Scotland,411,838,20,1269,AP certified count (via NYT)
-2026,MO,6,29205,Shelby,467,1495,30,1992,AP certified count (via NYT)
-2026,MO,6,29211,Sullivan,375,1175,27,1577,AP certified count (via NYT)
-2026,MO,6,29227,Worth,185,551,32,768,AP certified count (via NYT)
-2026,MO,7,29009,Barry,2534,7629,270,10433,AP certified count (via NYT)
-2026,MO,7,29043,Christian,10313,23428,885,34626,AP certified count (via NYT)
-2026,MO,7,29077,Greene,48849,53379,2507,104735,AP certified count (via NYT)
-2026,MO,7,29097,Jasper,11338,21184,820,33342,AP certified count (via NYT)
-2026,MO,7,29109,Lawrence,2780,8570,325,11675,AP certified count (via NYT)
-2026,MO,7,29119,McDonald,1247,4449,144,5840,AP certified count (via NYT)
-2026,MO,7,29145,Newton,4857,13231,419,18507,AP certified count (via NYT)
-2026,MO,7,29209,Stone,2854,10006,268,13128,AP certified count (via NYT)
-2026,MO,7,29213,Taney,4387,12820,371,17578,AP certified count (via NYT)
-2026,MO,7,29225,Webster,1148,3843,168,5159,AP certified count (via NYT)
-2026,MO,8,29017,Bollinger,552,2891,87,3530,AP certified count (via NYT)
-2026,MO,8,29023,Butler,2352,7575,260,10187,AP certified count (via NYT)
-2026,MO,8,29031,Cape Girardeau,8135,16956,941,26032,AP certified count (via NYT)
-2026,MO,8,29035,Carter,308,1515,36,1859,AP certified count (via NYT)
-2026,MO,8,29065,Dent,932,3518,169,4619,AP certified count (via NYT)
-2026,MO,8,29067,Douglas,767,3866,130,4763,AP certified count (via NYT)
-2026,MO,8,29069,Dunklin,1367,3636,118,5121,AP certified count (via NYT)
-2026,MO,8,29091,Howell,2328,8397,313,11038,AP certified count (via NYT)
-2026,MO,8,29093,Iron,659,1809,75,2543,AP certified count (via NYT)
-2026,MO,8,29099,Jefferson,21896,29258,1884,53038,AP certified count (via NYT)
-2026,MO,8,29123,Madison,794,2414,101,3309,AP certified count (via NYT)
-2026,MO,8,29133,Mississippi,719,2199,128,3046,AP certified count (via NYT)
-2026,MO,8,29143,New Madrid,986,2531,145,3662,AP certified count (via NYT)
-2026,MO,8,29149,Oregon,571,2226,58,2855,AP certified count (via NYT)
-2026,MO,8,29153,Ozark,555,2439,72,3066,AP certified count (via NYT)
-2026,MO,8,29155,Pemiscot,903,1894,55,2852,AP certified count (via NYT)
-2026,MO,8,29157,Perry,1289,4261,136,5686,AP certified count (via NYT)
-2026,MO,8,29161,Phelps,4546,8016,430,12992,AP certified count (via NYT)
-2026,MO,8,29179,Reynolds,369,1395,48,1812,AP certified count (via NYT)
-2026,MO,8,29181,Ripley,597,2487,94,3178,AP certified count (via NYT)
-2026,MO,8,29201,Scott,2646,7073,321,10040,AP certified count (via NYT)
-2026,MO,8,29203,Shannon,516,1886,71,2473,AP certified count (via NYT)
-2026,MO,8,29187,St. Francois,5551,10391,512,16454,AP certified count (via NYT)
-2026,MO,8,29186,Ste. Genevieve,2069,3831,138,6038,AP certified count (via NYT)
-2026,MO,8,29207,Stoddard,1446,5952,220,7618,AP certified count (via NYT)
-2026,MO,8,29215,Texas,1371,5831,214,7416,AP certified count (via NYT)
-2026,MO,8,29223,Wayne,575,2764,81,3420,AP certified count (via NYT)
-2026,MO,8,29229,Wright,800,4787,130,5717,AP certified count (via NYT)
-2026,MS,1,28003,Alcorn,2328,8675,136,11139,civicAPI
-2026,MS,1,28009,Benton,1217,1564,31,2812,civicAPI
-2026,MS,1,28013,Calhoun,1522,3021,63,4606,civicAPI
-2026,MS,1,28017,Chickasaw,3272,3046,85,6403,civicAPI
-2026,MS,1,28019,Choctaw,955,2026,56,3037,civicAPI
-2026,MS,1,28025,Clay,5462,3005,146,8613,civicAPI
-2026,MS,1,28033,DeSoto,28421,26343,872,55636,civicAPI
-2026,MS,1,28057,Itawamba,1024,6348,103,7475,civicAPI
-2026,MS,1,28071,Lafayette,8245,8792,215,17252,civicAPI
-2026,MS,1,28081,Lee,9762,15631,339,25732,civicAPI
-2026,MS,1,28087,Lowndes,11775,9503,274,21552,civicAPI
-2026,MS,1,28093,Marshall,6610,4976,173,11759,civicAPI
-2026,MS,1,28095,Monroe,5202,7438,151,12791,civicAPI
-2026,MS,1,28105,Oktibbeha,337,799,20,1156,civicAPI
-2026,MS,1,28115,Pontotoc,2395,7872,134,10401,civicAPI
-2026,MS,1,28117,Prentiss,1676,5673,87,7436,civicAPI
-2026,MS,1,28137,Tate,3608,5675,131,9414,civicAPI
-2026,MS,1,28139,Tippah,1683,5659,93,7435,civicAPI
-2026,MS,1,28141,Tishomingo,945,5341,101,6387,civicAPI
-2026,MS,1,28145,Union,1834,7056,126,9016,civicAPI
-2026,MS,1,28155,Webster,874,2958,54,3886,civicAPI
-2026,MS,2,28001,Adams,6251,3455,162,9868,civicAPI
-2026,MS,2,28005,Amite,2141,3044,70,5255,civicAPI
-2026,MS,2,28007,Attala,2896,3040,113,6049,civicAPI
-2026,MS,2,28011,Bolivar,7022,2916,199,10137,civicAPI
-2026,MS,2,28015,Carroll,1475,2546,61,4082,civicAPI
-2026,MS,2,28021,Claiborne,2917,352,60,3329,civicAPI
-2026,MS,2,28027,Coahoma,4808,1244,115,6167,civicAPI
-2026,MS,2,28029,Copiah,5578,4182,225,9985,civicAPI
-2026,MS,2,28037,Franklin,1238,2000,70,3308,civicAPI
-2026,MS,2,28043,Grenada,3917,3684,134,7735,civicAPI
-2026,MS,2,28049,Hinds,55618,11879,2410,69907,civicAPI
-2026,MS,2,28051,Holmes,5644,818,147,6609,civicAPI
-2026,MS,2,28053,Humphreys,2650,678,84,3412,civicAPI
-2026,MS,2,28055,Issaquena,239,198,10,447,civicAPI
-2026,MS,2,28063,Jefferson,2686,344,54,3084,civicAPI
-2026,MS,2,28079,Leake,3075,3366,143,6584,civicAPI
-2026,MS,2,28083,Leflore,6283,1973,142,8398,civicAPI
-2026,MS,2,28089,Madison,7748,1981,183,9912,civicAPI
-2026,MS,2,28097,Montgomery,1768,1786,72,3626,civicAPI
-2026,MS,2,28107,Panola,6346,4990,210,11546,civicAPI
-2026,MS,2,28119,Quitman,1457,427,59,1943,civicAPI
-2026,MS,2,28125,Sharkey,1156,407,37,1600,civicAPI
-2026,MS,2,28133,Sunflower,5536,1556,129,7221,civicAPI
-2026,MS,2,28135,Tallahatchie,2833,1479,65,4377,civicAPI
-2026,MS,2,28143,Tunica,1788,527,62,2377,civicAPI
-2026,MS,2,28149,Warren,8309,6519,412,15240,civicAPI
-2026,MS,2,28151,Washington,8962,2425,276,11663,civicAPI
-2026,MS,2,28157,Wilkinson,1944,785,36,2765,civicAPI
-2026,MS,2,28161,Yalobusha,2349,2334,114,4797,civicAPI
-2026,MS,2,28163,Yazoo,4414,3006,150,7570,civicAPI
-2026,MS,3,28023,Clarke,2310,3305,52,5667,civicAPI
-2026,MS,3,28031,Covington,2762,4033,92,6887,civicAPI
-2026,MS,3,28049,Hinds,5075,3883,156,9114,civicAPI
-2026,MS,3,28061,Jasper,3383,2736,51,6170,civicAPI
-2026,MS,3,28065,Jefferson Davis,2853,1703,48,4604,civicAPI
-2026,MS,3,28067,Jones,905,1989,44,2938,civicAPI
-2026,MS,3,28069,Kemper,2229,1256,35,3520,civicAPI
-2026,MS,3,28075,Lauderdale,10260,11974,232,22466,civicAPI
-2026,MS,3,28077,Lawrence,1745,2882,61,4688,civicAPI
-2026,MS,3,28085,Lincoln,4026,8390,131,12547,civicAPI
-2026,MS,3,28089,Madison,13566,22633,489,36688,civicAPI
-2026,MS,3,28091,Marion,3037,5348,136,8521,civicAPI
-2026,MS,3,28099,Neshoba,2620,5451,76,8147,civicAPI
-2026,MS,3,28101,Newton,2395,4503,64,6962,civicAPI
-2026,MS,3,28103,Noxubee,3196,933,44,4173,civicAPI
-2026,MS,3,28105,Oktibbeha,8343,5889,154,14386,civicAPI
-2026,MS,3,28113,Pike,7159,5545,125,12829,civicAPI
-2026,MS,3,28121,Rankin,16883,34684,881,52448,civicAPI
-2026,MS,3,28123,Scott,3611,4174,78,7863,civicAPI
-2026,MS,3,28127,Simpson,3137,5287,104,8528,civicAPI
-2026,MS,3,28129,Smith,1351,4076,69,5496,civicAPI
-2026,MS,3,28147,Walthall,2237,2987,47,5271,civicAPI
-2026,MS,3,28159,Winston,3567,3634,56,7257,civicAPI
-2026,MS,4,28035,Forrest,11281,10911,703,22895,civicAPI
-2026,MS,4,28039,George,976,5743,159,6878,civicAPI
-2026,MS,4,28041,Greene,729,2752,64,3545,civicAPI
-2026,MS,4,28045,Hancock,3845,11979,899,16723,civicAPI
-2026,MS,4,28047,Harrison,26427,31746,1704,59877,civicAPI
-2026,MS,4,28059,Jackson,14140,22209,1157,37506,civicAPI
-2026,MS,4,28067,Jones,6048,11128,413,17589,civicAPI
-2026,MS,4,28073,Lamar,6936,13859,545,21340,civicAPI
-2026,MS,4,28109,Pearl River,3713,12485,677,16875,civicAPI
-2026,MS,4,28111,Perry,970,2759,88,3817,civicAPI
-2026,MS,4,28131,Stone,1431,3981,191,5603,civicAPI
-2026,MS,4,28153,Wayne,2871,4062,126,7059,civicAPI
+2026,MO,1,29189,St. Louis,119002,23664,5512,148178,Missouri Secretary of State
+2026,MO,1,29510,St. Louis,70955,8722,5144,84821,Missouri Secretary of State
+2026,MO,2,29071,Franklin,13029,23886,1823,38738,Missouri Secretary of State
+2026,MO,2,29183,St. Charles,19099,23250,1218,43567,Missouri Secretary of State
+2026,MO,2,29189,St. Louis,134728,100200,5369,240297,Missouri Secretary of State
+2026,MO,2,29219,Warren,2935,5949,386,9270,Missouri Secretary of State
+2026,MO,3,29019,Boone,25362,13082,957,39401,Missouri Secretary of State
+2026,MO,3,29027,Callaway,5081,8488,506,14075,Missouri Secretary of State
+2026,MO,3,29029,Camden,1409,3108,103,4620,Missouri Secretary of State
+2026,MO,3,29051,Cole,11085,16211,978,28274,Missouri Secretary of State
+2026,MO,3,29053,Cooper,1944,3634,184,5762,Missouri Secretary of State
+2026,MO,3,29055,Crawford,1676,4722,195,6593,Missouri Secretary of State
+2026,MO,3,29073,Gasconade,1260,3727,117,5104,Missouri Secretary of State
+2026,MO,3,29099,Jefferson,9376,13964,676,24016,Missouri Secretary of State
+2026,MO,3,29125,Maries,614,2409,78,3101,Missouri Secretary of State
+2026,MO,3,29131,Miller,1687,5681,264,7632,Missouri Secretary of State
+2026,MO,3,29135,Moniteau,1093,3214,176,4483,Missouri Secretary of State
+2026,MO,3,29139,Montgomery,960,2640,128,3728,Missouri Secretary of State
+2026,MO,3,29151,Osage,975,3959,132,5066,Missouri Secretary of State
+2026,MO,3,29183,St. Charles,60084,57837,2939,120860,Missouri Secretary of State
+2026,MO,3,29219,Warren,1444,2631,134,4209,Missouri Secretary of State
+2026,MO,3,29221,Washington,1547,4157,170,5874,Missouri Secretary of State
+2026,MO,4,29011,Barton,581,3020,138,3739,Missouri Secretary of State
+2026,MO,4,29013,Bates,1376,3774,180,5330,Missouri Secretary of State
+2026,MO,4,29015,Benton,1738,5085,204,7027,Missouri Secretary of State
+2026,MO,4,29019,Boone,15994,9530,737,26261,Missouri Secretary of State
+2026,MO,4,29029,Camden,3206,8853,361,12420,Missouri Secretary of State
+2026,MO,4,29037,Cass,17299,23236,1064,41599,Missouri Secretary of State
+2026,MO,4,29039,Cedar,860,3497,106,4463,Missouri Secretary of State
+2026,MO,4,29057,Dade,534,2106,79,2719,Missouri Secretary of State
+2026,MO,4,29059,Dallas,1134,3864,179,5177,Missouri Secretary of State
+2026,MO,4,29083,Henry,2024,4956,244,7224,Missouri Secretary of State
+2026,MO,4,29085,Hickory,743,2579,106,3428,Missouri Secretary of State
+2026,MO,4,29089,Howard,1160,2054,143,3357,Missouri Secretary of State
+2026,MO,4,29095,Jackson,13911,14931,803,29645,Missouri Secretary of State
+2026,MO,4,29101,Johnson,5894,9599,456,15949,Missouri Secretary of State
+2026,MO,4,29105,Laclede,2155,8261,280,10696,Missouri Secretary of State
+2026,MO,4,29107,Lafayette,3713,7658,287,11658,Missouri Secretary of State
+2026,MO,4,29141,Morgan,1497,4532,229,6258,Missouri Secretary of State
+2026,MO,4,29159,Pettis,3838,7672,348,11858,Missouri Secretary of State
+2026,MO,4,29167,Polk,2505,7879,406,10790,Missouri Secretary of State
+2026,MO,4,29169,Pulaski,2832,5998,348,9178,Missouri Secretary of State
+2026,MO,4,29195,Saline,2291,3465,153,5909,Missouri Secretary of State
+2026,MO,4,29185,St. Clair,769,2429,100,3298,Missouri Secretary of State
+2026,MO,4,29217,Vernon,1424,3823,158,5405,Missouri Secretary of State
+2026,MO,4,29225,Webster,1935,5618,265,7818,Missouri Secretary of State
+2026,MO,5,29047,Clay,31817,17716,1433,50966,Missouri Secretary of State
+2026,MO,5,29095,Jackson,148674,55083,4733,208490,Missouri Secretary of State
+2026,MO,6,29001,Adair,2729,3637,136,6502,Missouri Secretary of State
+2026,MO,6,29003,Andrew,2031,4253,141,6425,Missouri Secretary of State
+2026,MO,6,29005,Atchison,386,1141,45,1572,Missouri Secretary of State
+2026,MO,6,29007,Audrain,2056,4062,154,6272,Missouri Secretary of State
+2026,MO,6,29021,Buchanan,10772,12839,593,24204,Missouri Secretary of State
+2026,MO,6,29025,Caldwell,802,2178,75,3055,Missouri Secretary of State
+2026,MO,6,29033,Carroll,685,2164,49,2898,Missouri Secretary of State
+2026,MO,6,29041,Chariton,782,1696,52,2530,Missouri Secretary of State
+2026,MO,6,29045,Clark,482,1359,43,1884,Missouri Secretary of State
+2026,MO,6,29047,Clay,22108,22331,1070,45509,Missouri Secretary of State
+2026,MO,6,29049,Clinton,2599,4747,202,7548,Missouri Secretary of State
+2026,MO,6,29061,Daviess,683,1710,62,2455,Missouri Secretary of State
+2026,MO,6,29063,DeKalb,815,2143,93,3051,Missouri Secretary of State
+2026,MO,6,29075,Gentry,593,1439,44,2076,Missouri Secretary of State
+2026,MO,6,29079,Grundy,699,2087,66,2852,Missouri Secretary of State
+2026,MO,6,29081,Harrison,502,1877,39,2418,Missouri Secretary of State
+2026,MO,6,29087,Holt,358,1114,24,1496,Missouri Secretary of State
+2026,MO,6,29095,Jackson,1735,2630,119,4484,Missouri Secretary of State
+2026,MO,6,29103,Knox,252,822,11,1085,Missouri Secretary of State
+2026,MO,6,29111,Lewis,683,1974,57,2714,Missouri Secretary of State
+2026,MO,6,29113,Lincoln,5987,13411,536,19934,Missouri Secretary of State
+2026,MO,6,29115,Linn,1151,2325,69,3545,Missouri Secretary of State
+2026,MO,6,29117,Livingston,1254,2973,67,4294,Missouri Secretary of State
+2026,MO,6,29121,Macon,1215,3583,89,4887,Missouri Secretary of State
+2026,MO,6,29127,Marion,2470,5697,169,8336,Missouri Secretary of State
+2026,MO,6,29129,Mercer,201,891,19,1111,Missouri Secretary of State
+2026,MO,6,29137,Monroe,716,1880,54,2650,Missouri Secretary of State
+2026,MO,6,29147,Nodaway,2385,4072,144,6601,Missouri Secretary of State
+2026,MO,6,29163,Pike,1315,3333,95,4743,Missouri Secretary of State
+2026,MO,6,29165,Platte,24389,18998,1094,44481,Missouri Secretary of State
+2026,MO,6,29171,Putnam,294,1051,18,1363,Missouri Secretary of State
+2026,MO,6,29173,Ralls,1056,2811,74,3941,Missouri Secretary of State
+2026,MO,6,29175,Randolph,2158,4473,172,6803,Missouri Secretary of State
+2026,MO,6,29177,Ray,2666,4838,257,7761,Missouri Secretary of State
+2026,MO,6,29197,Schuyler,284,863,29,1176,Missouri Secretary of State
+2026,MO,6,29199,Scotland,411,838,20,1269,Missouri Secretary of State
+2026,MO,6,29205,Shelby,467,1495,30,1992,Missouri Secretary of State
+2026,MO,6,29211,Sullivan,375,1175,27,1577,Missouri Secretary of State
+2026,MO,6,29227,Worth,185,551,32,768,Missouri Secretary of State
+2026,MO,7,29009,Barry,2534,7629,270,10433,Missouri Secretary of State
+2026,MO,7,29043,Christian,10313,23428,885,34626,Missouri Secretary of State
+2026,MO,7,29077,Greene,48849,53379,2507,104735,Missouri Secretary of State
+2026,MO,7,29097,Jasper,11338,21184,820,33342,Missouri Secretary of State
+2026,MO,7,29109,Lawrence,2780,8570,325,11675,Missouri Secretary of State
+2026,MO,7,29119,McDonald,1247,4449,144,5840,Missouri Secretary of State
+2026,MO,7,29145,Newton,4857,13231,419,18507,Missouri Secretary of State
+2026,MO,7,29209,Stone,2854,10006,268,13128,Missouri Secretary of State
+2026,MO,7,29213,Taney,4387,12820,371,17578,Missouri Secretary of State
+2026,MO,7,29225,Webster,1148,3843,168,5159,Missouri Secretary of State
+2026,MO,8,29017,Bollinger,552,2891,87,3530,Missouri Secretary of State
+2026,MO,8,29023,Butler,2352,7575,260,10187,Missouri Secretary of State
+2026,MO,8,29031,Cape Girardeau,8135,16956,941,26032,Missouri Secretary of State
+2026,MO,8,29035,Carter,308,1515,36,1859,Missouri Secretary of State
+2026,MO,8,29065,Dent,932,3518,169,4619,Missouri Secretary of State
+2026,MO,8,29067,Douglas,767,3866,130,4763,Missouri Secretary of State
+2026,MO,8,29069,Dunklin,1367,3636,118,5121,Missouri Secretary of State
+2026,MO,8,29091,Howell,2328,8397,313,11038,Missouri Secretary of State
+2026,MO,8,29093,Iron,659,1809,75,2543,Missouri Secretary of State
+2026,MO,8,29099,Jefferson,21896,29258,1884,53038,Missouri Secretary of State
+2026,MO,8,29123,Madison,794,2414,101,3309,Missouri Secretary of State
+2026,MO,8,29133,Mississippi,719,2199,128,3046,Missouri Secretary of State
+2026,MO,8,29143,New Madrid,986,2531,145,3662,Missouri Secretary of State
+2026,MO,8,29149,Oregon,571,2226,58,2855,Missouri Secretary of State
+2026,MO,8,29153,Ozark,555,2439,72,3066,Missouri Secretary of State
+2026,MO,8,29155,Pemiscot,903,1894,55,2852,Missouri Secretary of State
+2026,MO,8,29157,Perry,1289,4261,136,5686,Missouri Secretary of State
+2026,MO,8,29161,Phelps,4546,8016,430,12992,Missouri Secretary of State
+2026,MO,8,29179,Reynolds,369,1395,48,1812,Missouri Secretary of State
+2026,MO,8,29181,Ripley,597,2487,94,3178,Missouri Secretary of State
+2026,MO,8,29201,Scott,2646,7073,321,10040,Missouri Secretary of State
+2026,MO,8,29203,Shannon,516,1886,71,2473,Missouri Secretary of State
+2026,MO,8,29187,St. Francois,5551,10391,512,16454,Missouri Secretary of State
+2026,MO,8,29186,Ste. Genevieve,2069,3831,138,6038,Missouri Secretary of State
+2026,MO,8,29207,Stoddard,1446,5952,220,7618,Missouri Secretary of State
+2026,MO,8,29215,Texas,1371,5831,214,7416,Missouri Secretary of State
+2026,MO,8,29223,Wayne,575,2764,81,3420,Missouri Secretary of State
+2026,MO,8,29229,Wright,800,4787,130,5717,Missouri Secretary of State
+2026,MS,1,28003,Alcorn,2328,8675,136,11139,Mississippi Secretary of State
+2026,MS,1,28009,Benton,1217,1564,31,2812,Mississippi Secretary of State
+2026,MS,1,28013,Calhoun,1522,3021,63,4606,Mississippi Secretary of State
+2026,MS,1,28017,Chickasaw,3272,3046,85,6403,Mississippi Secretary of State
+2026,MS,1,28019,Choctaw,955,2026,56,3037,Mississippi Secretary of State
+2026,MS,1,28025,Clay,5462,3005,146,8613,Mississippi Secretary of State
+2026,MS,1,28033,DeSoto,28421,26343,872,55636,Mississippi Secretary of State
+2026,MS,1,28057,Itawamba,1024,6348,103,7475,Mississippi Secretary of State
+2026,MS,1,28071,Lafayette,8245,8792,215,17252,Mississippi Secretary of State
+2026,MS,1,28081,Lee,9762,15631,339,25732,Mississippi Secretary of State
+2026,MS,1,28087,Lowndes,11775,9503,274,21552,Mississippi Secretary of State
+2026,MS,1,28093,Marshall,6610,4976,173,11759,Mississippi Secretary of State
+2026,MS,1,28095,Monroe,5202,7438,151,12791,Mississippi Secretary of State
+2026,MS,1,28105,Oktibbeha,337,799,20,1156,Mississippi Secretary of State
+2026,MS,1,28115,Pontotoc,2395,7872,134,10401,Mississippi Secretary of State
+2026,MS,1,28117,Prentiss,1676,5673,87,7436,Mississippi Secretary of State
+2026,MS,1,28137,Tate,3608,5675,131,9414,Mississippi Secretary of State
+2026,MS,1,28139,Tippah,1683,5659,93,7435,Mississippi Secretary of State
+2026,MS,1,28141,Tishomingo,945,5341,101,6387,Mississippi Secretary of State
+2026,MS,1,28145,Union,1834,7056,126,9016,Mississippi Secretary of State
+2026,MS,1,28155,Webster,874,2958,54,3886,Mississippi Secretary of State
+2026,MS,2,28001,Adams,6251,3455,162,9868,Mississippi Secretary of State
+2026,MS,2,28005,Amite,2141,3044,70,5255,Mississippi Secretary of State
+2026,MS,2,28007,Attala,2896,3040,113,6049,Mississippi Secretary of State
+2026,MS,2,28011,Bolivar,7022,2916,199,10137,Mississippi Secretary of State
+2026,MS,2,28015,Carroll,1475,2546,61,4082,Mississippi Secretary of State
+2026,MS,2,28021,Claiborne,2917,352,60,3329,Mississippi Secretary of State
+2026,MS,2,28027,Coahoma,4808,1244,115,6167,Mississippi Secretary of State
+2026,MS,2,28029,Copiah,5578,4182,225,9985,Mississippi Secretary of State
+2026,MS,2,28037,Franklin,1238,2000,70,3308,Mississippi Secretary of State
+2026,MS,2,28043,Grenada,3917,3684,134,7735,Mississippi Secretary of State
+2026,MS,2,28049,Hinds,55618,11879,2410,69907,Mississippi Secretary of State
+2026,MS,2,28051,Holmes,5644,818,147,6609,Mississippi Secretary of State
+2026,MS,2,28053,Humphreys,2650,678,84,3412,Mississippi Secretary of State
+2026,MS,2,28055,Issaquena,239,198,10,447,Mississippi Secretary of State
+2026,MS,2,28063,Jefferson,2686,344,54,3084,Mississippi Secretary of State
+2026,MS,2,28079,Leake,3075,3366,143,6584,Mississippi Secretary of State
+2026,MS,2,28083,Leflore,6283,1973,142,8398,Mississippi Secretary of State
+2026,MS,2,28089,Madison,7748,1981,183,9912,Mississippi Secretary of State
+2026,MS,2,28097,Montgomery,1768,1786,72,3626,Mississippi Secretary of State
+2026,MS,2,28107,Panola,6346,4990,210,11546,Mississippi Secretary of State
+2026,MS,2,28119,Quitman,1457,427,59,1943,Mississippi Secretary of State
+2026,MS,2,28125,Sharkey,1156,407,37,1600,Mississippi Secretary of State
+2026,MS,2,28133,Sunflower,5536,1556,129,7221,Mississippi Secretary of State
+2026,MS,2,28135,Tallahatchie,2833,1479,65,4377,Mississippi Secretary of State
+2026,MS,2,28143,Tunica,1788,527,62,2377,Mississippi Secretary of State
+2026,MS,2,28149,Warren,8309,6519,412,15240,Mississippi Secretary of State
+2026,MS,2,28151,Washington,8962,2425,276,11663,Mississippi Secretary of State
+2026,MS,2,28157,Wilkinson,1944,785,36,2765,Mississippi Secretary of State
+2026,MS,2,28161,Yalobusha,2349,2334,114,4797,Mississippi Secretary of State
+2026,MS,2,28163,Yazoo,4414,3006,150,7570,Mississippi Secretary of State
+2026,MS,3,28023,Clarke,2310,3305,52,5667,Mississippi Secretary of State
+2026,MS,3,28031,Covington,2762,4033,92,6887,Mississippi Secretary of State
+2026,MS,3,28049,Hinds,5075,3883,156,9114,Mississippi Secretary of State
+2026,MS,3,28061,Jasper,3383,2736,51,6170,Mississippi Secretary of State
+2026,MS,3,28065,Jefferson Davis,2853,1703,48,4604,Mississippi Secretary of State
+2026,MS,3,28067,Jones,905,1989,44,2938,Mississippi Secretary of State
+2026,MS,3,28069,Kemper,2229,1256,35,3520,Mississippi Secretary of State
+2026,MS,3,28075,Lauderdale,10260,11974,232,22466,Mississippi Secretary of State
+2026,MS,3,28077,Lawrence,1745,2882,61,4688,Mississippi Secretary of State
+2026,MS,3,28085,Lincoln,4026,8390,131,12547,Mississippi Secretary of State
+2026,MS,3,28089,Madison,13566,22633,489,36688,Mississippi Secretary of State
+2026,MS,3,28091,Marion,3037,5348,136,8521,Mississippi Secretary of State
+2026,MS,3,28099,Neshoba,2620,5451,76,8147,Mississippi Secretary of State
+2026,MS,3,28101,Newton,2395,4503,64,6962,Mississippi Secretary of State
+2026,MS,3,28103,Noxubee,3196,933,44,4173,Mississippi Secretary of State
+2026,MS,3,28105,Oktibbeha,8343,5889,154,14386,Mississippi Secretary of State
+2026,MS,3,28113,Pike,7159,5545,125,12829,Mississippi Secretary of State
+2026,MS,3,28121,Rankin,16883,34684,881,52448,Mississippi Secretary of State
+2026,MS,3,28123,Scott,3611,4174,78,7863,Mississippi Secretary of State
+2026,MS,3,28127,Simpson,3137,5287,104,8528,Mississippi Secretary of State
+2026,MS,3,28129,Smith,1351,4076,69,5496,Mississippi Secretary of State
+2026,MS,3,28147,Walthall,2237,2987,47,5271,Mississippi Secretary of State
+2026,MS,3,28159,Winston,3567,3634,56,7257,Mississippi Secretary of State
+2026,MS,4,28035,Forrest,11281,10911,703,22895,Mississippi Secretary of State
+2026,MS,4,28039,George,976,5743,159,6878,Mississippi Secretary of State
+2026,MS,4,28041,Greene,729,2752,64,3545,Mississippi Secretary of State
+2026,MS,4,28045,Hancock,3845,11979,899,16723,Mississippi Secretary of State
+2026,MS,4,28047,Harrison,26427,31746,1704,59877,Mississippi Secretary of State
+2026,MS,4,28059,Jackson,14140,22209,1157,37506,Mississippi Secretary of State
+2026,MS,4,28067,Jones,6048,11128,413,17589,Mississippi Secretary of State
+2026,MS,4,28073,Lamar,6936,13859,545,21340,Mississippi Secretary of State
+2026,MS,4,28109,Pearl River,3713,12485,677,16875,Mississippi Secretary of State
+2026,MS,4,28111,Perry,970,2759,88,3817,Mississippi Secretary of State
+2026,MS,4,28131,Stone,1431,3981,191,5603,Mississippi Secretary of State
+2026,MS,4,28153,Wayne,2871,4062,126,7059,Mississippi Secretary of State
 2026,MT,1,30001,Beaverhead,1443,2933,155,4531,Montana Secretary of State
 2026,MT,1,30023,Deer Lodge,2278,1567,173,4018,Montana Secretary of State
 2026,MT,1,30029,Flathead,20052,31308,1481,52841,Montana Secretary of State
@@ -2129,59 +2130,59 @@ year,state,district,county_fips,county_name,dem,gop,oth,total,source
 2026,NC,14,37119,Mecklenburg,73704,37783,0,111487,North Carolina State Board of Elections
 2026,NC,14,37149,Polk,3341,3784,0,7125,North Carolina State Board of Elections
 2026,NC,14,37161,Rutherford,7526,15429,0,22955,North Carolina State Board of Elections
-2026,ND,1,38001,Adams,184,600,45,829,civicAPI
-2026,ND,1,38003,Barnes,1279,2170,210,3659,civicAPI
-2026,ND,1,38005,Benson,583,601,111,1295,civicAPI
-2026,ND,1,38007,Billings,92,415,36,543,civicAPI
-2026,ND,1,38009,Bottineau,658,1611,119,2388,civicAPI
-2026,ND,1,38011,Bowman,192,986,80,1258,civicAPI
-2026,ND,1,38013,Burke,112,533,40,685,civicAPI
-2026,ND,1,38015,Burleigh,11449,20163,2687,34299,civicAPI
-2026,ND,1,38017,Cass,29909,26312,2354,58575,civicAPI
-2026,ND,1,38019,Cavalier,397,952,65,1414,civicAPI
-2026,ND,1,38021,Dickey,487,1183,102,1772,civicAPI
-2026,ND,1,38023,Divide,238,680,71,989,civicAPI
-2026,ND,1,38025,Dunn,260,1174,119,1553,civicAPI
-2026,ND,1,38027,Eddy,275,644,75,994,civicAPI
-2026,ND,1,38029,Emmons,171,976,146,1293,civicAPI
-2026,ND,1,38031,Foster,262,840,71,1173,civicAPI
-2026,ND,1,38033,Golden Valley,97,540,40,677,civicAPI
-2026,ND,1,38035,Grand Forks,9227,9609,808,19644,civicAPI
-2026,ND,1,38037,Grant,173,801,52,1026,civicAPI
-2026,ND,1,38039,Griggs,225,628,43,896,civicAPI
-2026,ND,1,38041,Hettinger,156,783,76,1015,civicAPI
-2026,ND,1,38043,Kidder,205,742,105,1052,civicAPI
-2026,ND,1,38045,LaMoure,411,978,91,1480,civicAPI
-2026,ND,1,38047,Logan,103,613,61,777,civicAPI
-2026,ND,1,38049,McHenry,522,1239,131,1892,civicAPI
-2026,ND,1,38051,McIntosh,193,746,86,1025,civicAPI
-2026,ND,1,38053,McKenzie,633,2390,234,3257,civicAPI
-2026,ND,1,38055,McLean,925,2583,251,3759,civicAPI
-2026,ND,1,38057,Mercer,600,2395,217,3212,civicAPI
-2026,ND,1,38059,Morton,3050,6269,823,10142,civicAPI
-2026,ND,1,38061,Mountrail,833,1508,206,2547,civicAPI
-2026,ND,1,38063,Nelson,490,697,49,1236,civicAPI
-2026,ND,1,38065,Oliver,151,609,98,858,civicAPI
-2026,ND,1,38067,Pembina,579,1570,127,2276,civicAPI
-2026,ND,1,38069,Pierce,377,907,118,1402,civicAPI
-2026,ND,1,38071,Ramsey,1063,2113,236,3412,civicAPI
-2026,ND,1,38073,Ransom,727,915,116,1758,civicAPI
-2026,ND,1,38075,Renville,135,667,67,869,civicAPI
-2026,ND,1,38077,Richland,1860,3249,233,5342,civicAPI
-2026,ND,1,38079,Rolette,1901,736,241,2878,civicAPI
-2026,ND,1,38081,Sargent,538,844,73,1455,civicAPI
-2026,ND,1,38083,Sheridan,77,443,66,586,civicAPI
-2026,ND,1,38085,Sioux,416,174,68,658,civicAPI
-2026,ND,1,38087,Slope,28,230,21,279,civicAPI
-2026,ND,1,38089,Stark,1894,5659,610,8163,civicAPI
-2026,ND,1,38091,Steele,276,387,29,692,civicAPI
-2026,ND,1,38093,Stutsman,1971,3887,387,6245,civicAPI
-2026,ND,1,38095,Towner,231,547,72,850,civicAPI
-2026,ND,1,38097,Traill,1112,1753,144,3009,civicAPI
-2026,ND,1,38099,Walsh,947,2181,187,3315,civicAPI
-2026,ND,1,38101,Ward,5486,9813,1102,16401,civicAPI
-2026,ND,1,38103,Wells,320,1066,144,1530,civicAPI
-2026,ND,1,38105,Williams,1608,4525,503,6636,civicAPI
+2026,ND,1,38001,Adams,184,600,45,829,North Dakota Secretary of State
+2026,ND,1,38003,Barnes,1279,2170,210,3659,North Dakota Secretary of State
+2026,ND,1,38005,Benson,583,601,111,1295,North Dakota Secretary of State
+2026,ND,1,38007,Billings,92,415,36,543,North Dakota Secretary of State
+2026,ND,1,38009,Bottineau,658,1611,119,2388,North Dakota Secretary of State
+2026,ND,1,38011,Bowman,192,986,80,1258,North Dakota Secretary of State
+2026,ND,1,38013,Burke,112,533,40,685,North Dakota Secretary of State
+2026,ND,1,38015,Burleigh,11449,20163,2687,34299,North Dakota Secretary of State
+2026,ND,1,38017,Cass,29909,26312,2354,58575,North Dakota Secretary of State
+2026,ND,1,38019,Cavalier,397,952,65,1414,North Dakota Secretary of State
+2026,ND,1,38021,Dickey,487,1183,102,1772,North Dakota Secretary of State
+2026,ND,1,38023,Divide,238,680,71,989,North Dakota Secretary of State
+2026,ND,1,38025,Dunn,260,1174,119,1553,North Dakota Secretary of State
+2026,ND,1,38027,Eddy,275,644,75,994,North Dakota Secretary of State
+2026,ND,1,38029,Emmons,171,976,146,1293,North Dakota Secretary of State
+2026,ND,1,38031,Foster,262,840,71,1173,North Dakota Secretary of State
+2026,ND,1,38033,Golden Valley,97,540,40,677,North Dakota Secretary of State
+2026,ND,1,38035,Grand Forks,9227,9609,808,19644,North Dakota Secretary of State
+2026,ND,1,38037,Grant,173,801,52,1026,North Dakota Secretary of State
+2026,ND,1,38039,Griggs,225,628,43,896,North Dakota Secretary of State
+2026,ND,1,38041,Hettinger,156,783,76,1015,North Dakota Secretary of State
+2026,ND,1,38043,Kidder,205,742,105,1052,North Dakota Secretary of State
+2026,ND,1,38045,LaMoure,411,978,91,1480,North Dakota Secretary of State
+2026,ND,1,38047,Logan,103,613,61,777,North Dakota Secretary of State
+2026,ND,1,38049,McHenry,522,1239,131,1892,North Dakota Secretary of State
+2026,ND,1,38051,McIntosh,193,746,86,1025,North Dakota Secretary of State
+2026,ND,1,38053,McKenzie,633,2390,234,3257,North Dakota Secretary of State
+2026,ND,1,38055,McLean,925,2583,251,3759,North Dakota Secretary of State
+2026,ND,1,38057,Mercer,600,2395,217,3212,North Dakota Secretary of State
+2026,ND,1,38059,Morton,3050,6269,823,10142,North Dakota Secretary of State
+2026,ND,1,38061,Mountrail,833,1508,206,2547,North Dakota Secretary of State
+2026,ND,1,38063,Nelson,490,697,49,1236,North Dakota Secretary of State
+2026,ND,1,38065,Oliver,151,609,98,858,North Dakota Secretary of State
+2026,ND,1,38067,Pembina,579,1570,127,2276,North Dakota Secretary of State
+2026,ND,1,38069,Pierce,377,907,118,1402,North Dakota Secretary of State
+2026,ND,1,38071,Ramsey,1063,2113,236,3412,North Dakota Secretary of State
+2026,ND,1,38073,Ransom,727,915,116,1758,North Dakota Secretary of State
+2026,ND,1,38075,Renville,135,667,67,869,North Dakota Secretary of State
+2026,ND,1,38077,Richland,1860,3249,233,5342,North Dakota Secretary of State
+2026,ND,1,38079,Rolette,1901,736,241,2878,North Dakota Secretary of State
+2026,ND,1,38081,Sargent,538,844,73,1455,North Dakota Secretary of State
+2026,ND,1,38083,Sheridan,77,443,66,586,North Dakota Secretary of State
+2026,ND,1,38085,Sioux,416,174,68,658,North Dakota Secretary of State
+2026,ND,1,38087,Slope,28,230,21,279,North Dakota Secretary of State
+2026,ND,1,38089,Stark,1894,5659,610,8163,North Dakota Secretary of State
+2026,ND,1,38091,Steele,276,387,29,692,North Dakota Secretary of State
+2026,ND,1,38093,Stutsman,1971,3887,387,6245,North Dakota Secretary of State
+2026,ND,1,38095,Towner,231,547,72,850,North Dakota Secretary of State
+2026,ND,1,38097,Traill,1112,1753,144,3009,North Dakota Secretary of State
+2026,ND,1,38099,Walsh,947,2181,187,3315,North Dakota Secretary of State
+2026,ND,1,38101,Ward,5486,9813,1102,16401,North Dakota Secretary of State
+2026,ND,1,38103,Wells,320,1066,144,1530,North Dakota Secretary of State
+2026,ND,1,38105,Williams,1608,4525,503,6636,North Dakota Secretary of State
 2026,NE,1,31023,Butler,758,2714,132,3604,Nebraska Secretary of State
 2026,NE,1,31025,Cass,4227,7732,572,12531,Nebraska Secretary of State
 2026,NE,1,31037,Colfax,910,1899,100,2909,Nebraska Secretary of State
@@ -2292,47 +2293,47 @@ year,state,district,county_fips,county_name,dem,gop,oth,total,source
 2026,NH,2,33013,Merrimack,39902,23799,1631,65332,AP certified count (via NYT)
 2026,NH,2,33015,Rockingham,14537,14966,667,30170,AP certified count (via NYT)
 2026,NH,2,33019,Sullivan,10924,7760,583,19267,AP certified count (via NYT)
-2026,NJ,1,34005,Burlington,5833,2371,21,8225,AP certified count (via NYT)
-2026,NJ,1,34007,Camden,129363,43758,0,173121,AP certified count (via NYT)
-2026,NJ,1,34015,Gloucester,50235,31052,0,81287,AP certified count (via NYT)
-2026,NJ,2,34001,Atlantic,52769,40351,1146,94266,AP certified count (via NYT)
-2026,NJ,2,34009,Cape May,19004,22727,203,41934,AP certified count (via NYT)
-2026,NJ,2,34011,Cumberland,21876,16559,497,38932,AP certified count (via NYT)
-2026,NJ,2,34015,Gloucester,18208,15129,251,33588,AP certified count (via NYT)
-2026,NJ,2,34029,Ocean,19155,26426,465,46046,AP certified count (via NYT)
-2026,NJ,2,34033,Salem,10129,10838,373,21340,AP certified count (via NYT)
-2026,NJ,3,34005,Burlington,105446,51865,3350,160661,AP certified count (via NYT)
-2026,NJ,3,34021,Mercer,41202,17306,1225,59733,AP certified count (via NYT)
-2026,NJ,3,34025,Monmouth,29843,29442,1072,60357,AP certified count (via NYT)
-2026,NJ,4,34025,Monmouth,46723,50858,0,97581,AP certified count (via NYT)
-2026,NJ,4,34029,Ocean,63759,107425,0,171184,AP certified count (via NYT)
-2026,NJ,5,34003,Bergen,146636,69424,6921,222981,AP certified count (via NYT)
-2026,NJ,5,34031,Passaic,11393,10094,520,22007,AP certified count (via NYT)
-2026,NJ,5,34037,Sussex,14765,15521,846,31132,AP certified count (via NYT)
-2026,NJ,6,34023,Middlesex,101652,35923,0,137575,AP certified count (via NYT)
-2026,NJ,6,34025,Monmouth,50485,30355,0,80840,AP certified count (via NYT)
-2026,NJ,7,34019,Hunterdon,33916,27869,906,62691,AP certified count (via NYT)
-2026,NJ,7,34027,Morris,27830,22193,813,50836,AP certified count (via NYT)
-2026,NJ,7,34035,Somerset,42356,27589,829,70774,AP certified count (via NYT)
-2026,NJ,7,34037,Sussex,12494,12319,459,25272,AP certified count (via NYT)
-2026,NJ,7,34039,Union,56715,27365,1329,85409,AP certified count (via NYT)
-2026,NJ,7,34041,Warren,20981,20568,933,42482,AP certified count (via NYT)
-2026,NJ,8,34013,Essex,12035,0,951,12986,AP certified count (via NYT)
-2026,NJ,8,34017,Hudson,85058,0,12062,97120,AP certified count (via NYT)
-2026,NJ,8,34039,Union,15329,0,1487,16816,AP certified count (via NYT)
-2026,NJ,9,34003,Bergen,56200,34243,1122,91565,AP certified count (via NYT)
-2026,NJ,9,34017,Hudson,8962,3920,198,13080,AP certified count (via NYT)
-2026,NJ,9,34031,Passaic,62264,21657,1489,85410,AP certified count (via NYT)
-2026,NJ,10,34013,Essex,89000,10452,0,99452,AP certified count (via NYT)
-2026,NJ,10,34017,Hudson,22544,3203,0,25747,AP certified count (via NYT)
-2026,NJ,10,34039,Union,45234,14543,0,59777,AP certified count (via NYT)
-2026,NJ,11,34013,Essex,78478,30623,1105,110206,AP certified count (via NYT)
-2026,NJ,11,34027,Morris,83912,66116,1224,151252,AP certified count (via NYT)
-2026,NJ,11,34031,Passaic,14155,12720,275,27150,AP certified count (via NYT)
-2026,NJ,12,34021,Mercer,45297,9840,1326,56463,AP certified count (via NYT)
-2026,NJ,12,34023,Middlesex,70856,40083,1425,112364,AP certified count (via NYT)
-2026,NJ,12,34035,Somerset,45640,16784,745,63169,AP certified count (via NYT)
-2026,NJ,12,34039,Union,9553,763,210,10526,AP certified count (via NYT)
+2026,NJ,1,34005,Burlington,5833,2371,0,8204,New Jersey Division of Elections
+2026,NJ,1,34007,Camden,129363,43758,0,173121,New Jersey Division of Elections
+2026,NJ,1,34015,Gloucester,50235,31052,0,81287,New Jersey Division of Elections
+2026,NJ,2,34001,Atlantic,52769,40351,1146,94266,New Jersey Division of Elections
+2026,NJ,2,34009,Cape May,19004,22727,203,41934,New Jersey Division of Elections
+2026,NJ,2,34011,Cumberland,21876,16559,491,38926,New Jersey Division of Elections
+2026,NJ,2,34015,Gloucester,18208,15129,251,33588,New Jersey Division of Elections
+2026,NJ,2,34029,Ocean,19155,26426,465,46046,New Jersey Division of Elections
+2026,NJ,2,34033,Salem,10129,10838,360,21327,New Jersey Division of Elections
+2026,NJ,3,34005,Burlington,105446,51865,3247,160558,New Jersey Division of Elections
+2026,NJ,3,34021,Mercer,41202,17306,1225,59733,New Jersey Division of Elections
+2026,NJ,3,34025,Monmouth,29843,29442,1072,60357,New Jersey Division of Elections
+2026,NJ,4,34025,Monmouth,46723,50858,0,97581,New Jersey Division of Elections
+2026,NJ,4,34029,Ocean,63759,107425,0,171184,New Jersey Division of Elections
+2026,NJ,5,34003,Bergen,146636,69424,6921,222981,New Jersey Division of Elections
+2026,NJ,5,34031,Passaic,11393,10094,520,22007,New Jersey Division of Elections
+2026,NJ,5,34037,Sussex,14765,15521,846,31132,New Jersey Division of Elections
+2026,NJ,6,34023,Middlesex,101652,35923,0,137575,New Jersey Division of Elections
+2026,NJ,6,34025,Monmouth,50485,30355,0,80840,New Jersey Division of Elections
+2026,NJ,7,34019,Hunterdon,33916,27869,906,62691,New Jersey Division of Elections
+2026,NJ,7,34027,Morris,27830,22193,813,50836,New Jersey Division of Elections
+2026,NJ,7,34035,Somerset,42356,27589,829,70774,New Jersey Division of Elections
+2026,NJ,7,34037,Sussex,12494,12319,459,25272,New Jersey Division of Elections
+2026,NJ,7,34039,Union,56715,27365,1329,85409,New Jersey Division of Elections
+2026,NJ,7,34041,Warren,20981,20568,933,42482,New Jersey Division of Elections
+2026,NJ,8,34013,Essex,12035,0,951,12986,New Jersey Division of Elections
+2026,NJ,8,34017,Hudson,85058,0,12062,97120,New Jersey Division of Elections
+2026,NJ,8,34039,Union,15329,0,1487,16816,New Jersey Division of Elections
+2026,NJ,9,34003,Bergen,56200,34243,1122,91565,New Jersey Division of Elections
+2026,NJ,9,34017,Hudson,8962,3920,198,13080,New Jersey Division of Elections
+2026,NJ,9,34031,Passaic,62264,21657,1489,85410,New Jersey Division of Elections
+2026,NJ,10,34013,Essex,89000,10452,0,99452,New Jersey Division of Elections
+2026,NJ,10,34017,Hudson,22544,3203,0,25747,New Jersey Division of Elections
+2026,NJ,10,34039,Union,45234,14543,0,59777,New Jersey Division of Elections
+2026,NJ,11,34013,Essex,78478,30623,1105,110206,New Jersey Division of Elections
+2026,NJ,11,34027,Morris,83912,66116,1224,151252,New Jersey Division of Elections
+2026,NJ,11,34031,Passaic,14155,12720,275,27150,New Jersey Division of Elections
+2026,NJ,12,34021,Mercer,45297,9840,1326,56463,New Jersey Division of Elections
+2026,NJ,12,34023,Middlesex,70856,40083,1425,112364,New Jersey Division of Elections
+2026,NJ,12,34035,Somerset,45640,16784,745,63169,New Jersey Division of Elections
+2026,NJ,12,34039,Union,9553,763,210,10526,New Jersey Division of Elections
 2026,NM,1,35001,Bernalillo,132374,60600,0,192974,New Mexico Secretary of State
 2026,NM,1,35005,Chaves,350,1242,0,1592,New Mexico Secretary of State
 2026,NM,1,35011,De Baca,236,472,0,708,New Mexico Secretary of State
@@ -2680,138 +2681,138 @@ year,state,district,county_fips,county_name,dem,gop,oth,total,source
 2026,OK,5,40109,Oklahoma,98729,78825,3854,181408,civicAPI
 2026,OK,5,40125,Pottawatomie,6639,13016,576,20231,civicAPI
 2026,OK,5,40133,Seminole,1641,3539,148,5328,civicAPI
-2026,OR,1,41007,Clatsop,11981,8225,12,20218,AP certified count (via NYT)
-2026,OR,1,41009,Columbia,12284,14372,41,26697,AP certified count (via NYT)
-2026,OR,1,41051,Multnomah,77237,8411,135,85783,AP certified count (via NYT)
-2026,OR,1,41057,Tillamook,7486,7047,20,14553,AP certified count (via NYT)
-2026,OR,1,41067,Washington,125007,55446,321,180774,AP certified count (via NYT)
-2026,OR,2,41001,Baker,2167,5992,13,8172,AP certified count (via NYT)
-2026,OR,2,41005,Clackamas,0,0,0,0,AP certified count (via NYT)
-2026,OR,2,41013,Crook,3552,10569,15,14136,AP certified count (via NYT)
-2026,OR,2,41017,Deschutes,5709,8587,9,14305,AP certified count (via NYT)
-2026,OR,2,41019,Douglas,2962,7641,22,10625,AP certified count (via NYT)
-2026,OR,2,41021,Gilliam,281,698,1,980,AP certified count (via NYT)
-2026,OR,2,41023,Grant,731,2965,14,3710,AP certified count (via NYT)
-2026,OR,2,41025,Harney,769,2895,14,3678,AP certified count (via NYT)
-2026,OR,2,41029,Jackson,51340,51400,92,102832,AP certified count (via NYT)
-2026,OR,2,41031,Jefferson,3712,6374,12,10098,AP certified count (via NYT)
-2026,OR,2,41033,Josephine,15136,25360,42,40538,AP certified count (via NYT)
-2026,OR,2,41035,Klamath,8639,20407,34,29080,AP certified count (via NYT)
-2026,OR,2,41037,Lake,604,2961,7,3572,AP certified count (via NYT)
-2026,OR,2,41045,Malheur,2675,6328,14,9017,AP certified count (via NYT)
-2026,OR,2,41047,Marion,0,0,0,0,AP certified count (via NYT)
-2026,OR,2,41049,Morrow,1126,2832,6,3964,AP certified count (via NYT)
-2026,OR,2,41055,Sherman,218,808,3,1029,AP certified count (via NYT)
-2026,OR,2,41059,Umatilla,8738,17084,40,25862,AP certified count (via NYT)
-2026,OR,2,41061,Union,3810,8508,18,12336,AP certified count (via NYT)
-2026,OR,2,41063,Wallowa,1507,3030,6,4543,AP certified count (via NYT)
-2026,OR,2,41065,Wasco,5774,5755,23,11552,AP certified count (via NYT)
-2026,OR,2,41069,Wheeler,199,578,1,778,AP certified count (via NYT)
-2026,OR,3,41005,Clackamas,19212,22060,40,41312,AP certified count (via NYT)
-2026,OR,3,41027,Hood River,8167,3192,41,11400,AP certified count (via NYT)
-2026,OR,3,41051,Multnomah,211724,43703,560,255987,AP certified count (via NYT)
-2026,OR,4,41003,Benton,29382,13593,1858,44833,AP certified count (via NYT)
-2026,OR,4,41011,Coos,11387,17400,932,29719,AP certified count (via NYT)
-2026,OR,4,41015,Curry,4991,6499,317,11807,AP certified count (via NYT)
-2026,OR,4,41019,Douglas,12822,28852,1360,43034,AP certified count (via NYT)
-2026,OR,4,41039,Lane,110242,70648,7061,187951,AP certified count (via NYT)
-2026,OR,4,41041,Lincoln,15272,9784,879,25935,AP certified count (via NYT)
-2026,OR,4,41043,Linn,393,293,18,704,AP certified count (via NYT)
-2026,OR,5,41005,Clackamas,85573,63124,3446,152143,AP certified count (via NYT)
-2026,OR,5,41017,Deschutes,57408,40249,1806,99463,AP certified count (via NYT)
-2026,OR,5,41031,Jefferson,4,6,1,11,AP certified count (via NYT)
-2026,OR,5,41043,Linn,22966,36726,1625,61317,AP certified count (via NYT)
-2026,OR,5,41047,Marion,9445,15941,655,26041,AP certified count (via NYT)
-2026,OR,5,41051,Multnomah,21657,3907,924,26488,AP certified count (via NYT)
-2026,OR,6,41005,Clackamas,12459,7327,15,19801,AP certified count (via NYT)
-2026,OR,6,41047,Marion,63999,48857,138,112994,AP certified count (via NYT)
-2026,OR,6,41053,Polk,20932,20958,58,41948,AP certified count (via NYT)
-2026,OR,6,41067,Washington,58040,25567,95,83702,AP certified count (via NYT)
-2026,OR,6,41071,Yamhill,24946,25175,55,50176,AP certified count (via NYT)
-2026,PA,1,42017,Bucks,160363,143368,0,303731,civicAPI
-2026,PA,1,42091,Montgomery,29563,25887,0,55450,civicAPI
-2026,PA,2,42101,Philadelphia,150784,35663,0,186447,civicAPI
-2026,PA,3,42101,Philadelphia,258437,0,17628,276065,civicAPI
-2026,PA,4,42011,Berks,26940,27124,0,54064,civicAPI
-2026,PA,4,42091,Montgomery,207331,86888,0,294219,civicAPI
-2026,PA,5,42029,Chester,0,0,0,0,civicAPI
-2026,PA,5,42045,Delaware,164438,71136,0,235574,civicAPI
-2026,PA,5,42091,Montgomery,35567,8279,0,43846,civicAPI
-2026,PA,5,42101,Philadelphia,15980,3660,0,19640,civicAPI
-2026,PA,6,42011,Berks,41016,25653,0,66669,civicAPI
-2026,PA,6,42029,Chester,160228,85190,0,245418,civicAPI
-2026,PA,7,42025,Carbon,9799,14715,0,24514,AP certified count (via NYT)
-2026,PA,7,42077,Lehigh,81355,56434,0,137789,AP certified count (via NYT)
-2026,PA,7,42089,Monroe,2052,3162,0,5214,AP certified count (via NYT)
-2026,PA,7,42095,Northampton,73461,55121,0,128582,AP certified count (via NYT)
-2026,PA,8,42069,Lackawanna,52341,34205,0,86546,civicAPI
-2026,PA,8,42079,Luzerne,48914,45693,0,94607,civicAPI
-2026,PA,8,42089,Monroe,33583,22192,0,55775,civicAPI
-2026,PA,8,42103,Pike,11009,13287,0,24296,civicAPI
-2026,PA,8,42127,Wayne,8213,13362,0,21575,civicAPI
-2026,PA,9,42011,Berks,8555,13392,0,21947,AP certified count (via NYT)
-2026,PA,9,42015,Bradford,6714,14167,0,20881,AP certified count (via NYT)
-2026,PA,9,42037,Columbia,9224,13245,0,22469,AP certified count (via NYT)
-2026,PA,9,42075,Lebanon,21393,29844,0,51237,AP certified count (via NYT)
-2026,PA,9,42079,Luzerne,5836,11138,0,16974,AP certified count (via NYT)
-2026,PA,9,42081,Lycoming,9701,14876,0,24577,AP certified count (via NYT)
-2026,PA,9,42093,Montour,3205,3779,0,6984,AP certified count (via NYT)
-2026,PA,9,42097,Northumberland,10497,17850,0,28347,AP certified count (via NYT)
-2026,PA,9,42107,Schuylkill,18934,29281,0,48215,AP certified count (via NYT)
-2026,PA,9,42113,Sullivan,890,1786,0,2676,AP certified count (via NYT)
-2026,PA,9,42115,Susquehanna,5127,10108,0,15235,AP certified count (via NYT)
-2026,PA,9,42131,Wyoming,4002,6450,0,10452,AP certified count (via NYT)
-2026,PA,10,42041,Cumberland,58858,49618,0,108476,civicAPI
-2026,PA,10,42043,Dauphin,69395,45686,0,115081,civicAPI
-2026,PA,10,42133,York,46922,46949,0,93871,civicAPI
-2026,PA,11,42071,Lancaster,101625,114651,0,216276,civicAPI
-2026,PA,11,42133,York,33600,53243,0,86843,civicAPI
-2026,PA,12,42003,Allegheny,176587,75284,0,251871,civicAPI
-2026,PA,12,42129,Westmoreland,20528,27696,0,48224,civicAPI
-2026,PA,13,42001,Adams,16747,25806,0,42553,civicAPI
-2026,PA,13,42009,Bedford,3667,15235,0,18902,civicAPI
-2026,PA,13,42013,Blair,14689,29310,0,43999,civicAPI
-2026,PA,13,42021,Cambria,17700,30763,0,48463,civicAPI
-2026,PA,13,42041,Cumberland,2998,4997,0,7995,civicAPI
-2026,PA,13,42055,Franklin,19143,38309,0,57452,civicAPI
-2026,PA,13,42057,Fulton,892,4182,0,5074,civicAPI
-2026,PA,13,42061,Huntingdon,4421,11548,0,15969,civicAPI
-2026,PA,13,42067,Juniata,1934,6275,0,8209,civicAPI
-2026,PA,13,42087,Mifflin,3845,10550,0,14395,civicAPI
-2026,PA,13,42099,Perry,5481,12468,0,17949,civicAPI
-2026,PA,13,42111,Somerset,209,477,0,686,civicAPI
-2026,PA,14,42051,Fayette,16168,22980,0,39148,civicAPI
-2026,PA,14,42059,Greene,4129,6763,0,10892,civicAPI
-2026,PA,14,42063,Indiana,10023,15287,0,25310,civicAPI
-2026,PA,14,42111,Somerset,7286,18918,0,26204,civicAPI
-2026,PA,14,42125,Washington,38498,42885,0,81383,civicAPI
-2026,PA,14,42129,Westmoreland,42063,52670,0,94733,civicAPI
-2026,PA,15,42005,Armstrong,7169,16785,0,23954,civicAPI
-2026,PA,15,42023,Cameron,437,1180,0,1617,civicAPI
-2026,PA,15,42027,Centre,32634,24582,0,57216,civicAPI
-2026,PA,15,42031,Clarion,3655,9270,0,12925,civicAPI
-2026,PA,15,42033,Clearfield,7742,19228,0,26970,civicAPI
-2026,PA,15,42035,Clinton,4496,8155,0,12651,civicAPI
-2026,PA,15,42047,Elk,3632,8056,0,11688,civicAPI
-2026,PA,15,42053,Forest,605,1272,0,1877,civicAPI
-2026,PA,15,42063,Indiana,547,2051,0,2598,civicAPI
-2026,PA,15,42065,Jefferson,3782,11322,0,15104,civicAPI
-2026,PA,15,42081,Lycoming,4292,11584,0,15876,civicAPI
-2026,PA,15,42083,McKean,3900,8580,0,12480,civicAPI
-2026,PA,15,42105,Potter,1357,4853,0,6210,civicAPI
-2026,PA,15,42109,Snyder,4223,9295,0,13518,civicAPI
-2026,PA,15,42117,Tioga,4048,10689,0,14737,civicAPI
-2026,PA,15,42119,Union,6409,7877,0,14286,civicAPI
-2026,PA,15,42121,Venango,3545,7473,0,11018,civicAPI
-2026,PA,15,42123,Warren,4790,9035,0,13825,civicAPI
-2026,PA,16,42019,Butler,35560,50199,0,85759,civicAPI
-2026,PA,16,42039,Crawford,10536,18461,0,28997,civicAPI
-2026,PA,16,42049,Erie,54514,40765,0,95279,civicAPI
-2026,PA,16,42073,Lawrence,12891,18426,0,31317,civicAPI
-2026,PA,16,42085,Mercer,16748,22193,0,38941,civicAPI
-2026,PA,16,42121,Venango,2441,4649,0,7090,civicAPI
-2026,PA,17,42003,Allegheny,177680,90234,0,267914,civicAPI
-2026,PA,17,42007,Beaver,32158,33186,0,65344,civicAPI
+2026,OR,1,41007,Clatsop,11981,8225,12,20218,Oregon Secretary of State
+2026,OR,1,41009,Columbia,12284,14372,41,26697,Oregon Secretary of State
+2026,OR,1,41051,Multnomah,77237,8411,135,85783,Oregon Secretary of State
+2026,OR,1,41057,Tillamook,7486,7047,20,14553,Oregon Secretary of State
+2026,OR,1,41067,Washington,125007,55446,321,180774,Oregon Secretary of State
+2026,OR,2,41001,Baker,2167,5992,13,8172,Oregon Secretary of State
+2026,OR,2,41005,Clackamas,0,0,0,0,Oregon Secretary of State
+2026,OR,2,41013,Crook,3552,10569,15,14136,Oregon Secretary of State
+2026,OR,2,41017,Deschutes,5709,8587,9,14305,Oregon Secretary of State
+2026,OR,2,41019,Douglas,2962,7641,22,10625,Oregon Secretary of State
+2026,OR,2,41021,Gilliam,281,698,1,980,Oregon Secretary of State
+2026,OR,2,41023,Grant,731,2965,14,3710,Oregon Secretary of State
+2026,OR,2,41025,Harney,769,2895,14,3678,Oregon Secretary of State
+2026,OR,2,41029,Jackson,51340,51400,92,102832,Oregon Secretary of State
+2026,OR,2,41031,Jefferson,3712,6374,12,10098,Oregon Secretary of State
+2026,OR,2,41033,Josephine,15136,25360,42,40538,Oregon Secretary of State
+2026,OR,2,41035,Klamath,8639,20407,34,29080,Oregon Secretary of State
+2026,OR,2,41037,Lake,604,2961,7,3572,Oregon Secretary of State
+2026,OR,2,41045,Malheur,2675,6328,14,9017,Oregon Secretary of State
+2026,OR,2,41047,Marion,0,0,0,0,Oregon Secretary of State
+2026,OR,2,41049,Morrow,1126,2832,6,3964,Oregon Secretary of State
+2026,OR,2,41055,Sherman,218,808,3,1029,Oregon Secretary of State
+2026,OR,2,41059,Umatilla,8738,17084,40,25862,Oregon Secretary of State
+2026,OR,2,41061,Union,3810,8508,18,12336,Oregon Secretary of State
+2026,OR,2,41063,Wallowa,1507,3030,6,4543,Oregon Secretary of State
+2026,OR,2,41065,Wasco,5774,5755,23,11552,Oregon Secretary of State
+2026,OR,2,41069,Wheeler,199,578,1,778,Oregon Secretary of State
+2026,OR,3,41005,Clackamas,19212,22060,40,41312,Oregon Secretary of State
+2026,OR,3,41027,Hood River,8167,3192,41,11400,Oregon Secretary of State
+2026,OR,3,41051,Multnomah,211724,43703,560,255987,Oregon Secretary of State
+2026,OR,4,41003,Benton,29382,13593,1858,44833,Oregon Secretary of State
+2026,OR,4,41011,Coos,11387,17400,932,29719,Oregon Secretary of State
+2026,OR,4,41015,Curry,4991,6499,317,11807,Oregon Secretary of State
+2026,OR,4,41019,Douglas,12822,28852,1360,43034,Oregon Secretary of State
+2026,OR,4,41039,Lane,110242,70648,7061,187951,Oregon Secretary of State
+2026,OR,4,41041,Lincoln,15272,9784,879,25935,Oregon Secretary of State
+2026,OR,4,41043,Linn,393,293,18,704,Oregon Secretary of State
+2026,OR,5,41005,Clackamas,85573,63124,3446,152143,Oregon Secretary of State
+2026,OR,5,41017,Deschutes,57408,40249,1806,99463,Oregon Secretary of State
+2026,OR,5,41031,Jefferson,4,6,1,11,Oregon Secretary of State
+2026,OR,5,41043,Linn,22966,36726,1625,61317,Oregon Secretary of State
+2026,OR,5,41047,Marion,9445,15941,655,26041,Oregon Secretary of State
+2026,OR,5,41051,Multnomah,21657,3907,924,26488,Oregon Secretary of State
+2026,OR,6,41005,Clackamas,12459,7327,15,19801,Oregon Secretary of State
+2026,OR,6,41047,Marion,63999,48857,138,112994,Oregon Secretary of State
+2026,OR,6,41053,Polk,20932,20958,58,41948,Oregon Secretary of State
+2026,OR,6,41067,Washington,58040,25567,95,83702,Oregon Secretary of State
+2026,OR,6,41071,Yamhill,24946,25175,55,50176,Oregon Secretary of State
+2026,PA,1,42017,Bucks,160363,143368,0,303731,Pennsylvania Department of State
+2026,PA,1,42091,Montgomery,29563,25887,0,55450,Pennsylvania Department of State
+2026,PA,2,42101,Philadelphia,150784,35663,0,186447,Pennsylvania Department of State
+2026,PA,3,42101,Philadelphia,258437,0,17628,276065,Pennsylvania Department of State
+2026,PA,4,42011,Berks,26940,27124,0,54064,Pennsylvania Department of State
+2026,PA,4,42091,Montgomery,207331,86888,0,294219,Pennsylvania Department of State
+2026,PA,5,42029,Chester,0,0,0,0,Pennsylvania Department of State
+2026,PA,5,42045,Delaware,164438,71136,0,235574,Pennsylvania Department of State
+2026,PA,5,42091,Montgomery,35567,8279,0,43846,Pennsylvania Department of State
+2026,PA,5,42101,Philadelphia,15980,3660,0,19640,Pennsylvania Department of State
+2026,PA,6,42011,Berks,41016,25653,0,66669,Pennsylvania Department of State
+2026,PA,6,42029,Chester,160228,85190,0,245418,Pennsylvania Department of State
+2026,PA,7,42025,Carbon,9799,14715,0,24514,Pennsylvania Department of State
+2026,PA,7,42077,Lehigh,81355,56434,0,137789,Pennsylvania Department of State
+2026,PA,7,42089,Monroe,2052,3162,0,5214,Pennsylvania Department of State
+2026,PA,7,42095,Northampton,73461,55121,0,128582,Pennsylvania Department of State
+2026,PA,8,42069,Lackawanna,52341,34205,0,86546,Pennsylvania Department of State
+2026,PA,8,42079,Luzerne,48914,45693,0,94607,Pennsylvania Department of State
+2026,PA,8,42089,Monroe,33583,22192,0,55775,Pennsylvania Department of State
+2026,PA,8,42103,Pike,11009,13287,0,24296,Pennsylvania Department of State
+2026,PA,8,42127,Wayne,8213,13362,0,21575,Pennsylvania Department of State
+2026,PA,9,42011,Berks,8555,13392,0,21947,Pennsylvania Department of State
+2026,PA,9,42015,Bradford,6714,14167,0,20881,Pennsylvania Department of State
+2026,PA,9,42037,Columbia,9224,13245,0,22469,Pennsylvania Department of State
+2026,PA,9,42075,Lebanon,21393,29844,0,51237,Pennsylvania Department of State
+2026,PA,9,42079,Luzerne,5836,11138,0,16974,Pennsylvania Department of State
+2026,PA,9,42081,Lycoming,9701,14876,0,24577,Pennsylvania Department of State
+2026,PA,9,42093,Montour,3205,3779,0,6984,Pennsylvania Department of State
+2026,PA,9,42097,Northumberland,10497,17850,0,28347,Pennsylvania Department of State
+2026,PA,9,42107,Schuylkill,18934,29281,0,48215,Pennsylvania Department of State
+2026,PA,9,42113,Sullivan,890,1786,0,2676,Pennsylvania Department of State
+2026,PA,9,42115,Susquehanna,5127,10108,0,15235,Pennsylvania Department of State
+2026,PA,9,42131,Wyoming,4002,6450,0,10452,Pennsylvania Department of State
+2026,PA,10,42041,Cumberland,58858,49618,0,108476,Pennsylvania Department of State
+2026,PA,10,42043,Dauphin,69395,45686,0,115081,Pennsylvania Department of State
+2026,PA,10,42133,York,46922,46949,0,93871,Pennsylvania Department of State
+2026,PA,11,42071,Lancaster,101625,114651,0,216276,Pennsylvania Department of State
+2026,PA,11,42133,York,33600,53243,0,86843,Pennsylvania Department of State
+2026,PA,12,42003,Allegheny,176587,75284,0,251871,Pennsylvania Department of State
+2026,PA,12,42129,Westmoreland,20528,27696,0,48224,Pennsylvania Department of State
+2026,PA,13,42001,Adams,16747,25806,0,42553,Pennsylvania Department of State
+2026,PA,13,42009,Bedford,3667,15235,0,18902,Pennsylvania Department of State
+2026,PA,13,42013,Blair,14689,29310,0,43999,Pennsylvania Department of State
+2026,PA,13,42021,Cambria,17700,30763,0,48463,Pennsylvania Department of State
+2026,PA,13,42041,Cumberland,2998,4997,0,7995,Pennsylvania Department of State
+2026,PA,13,42055,Franklin,19143,38309,0,57452,Pennsylvania Department of State
+2026,PA,13,42057,Fulton,892,4182,0,5074,Pennsylvania Department of State
+2026,PA,13,42061,Huntingdon,4421,11548,0,15969,Pennsylvania Department of State
+2026,PA,13,42067,Juniata,1934,6275,0,8209,Pennsylvania Department of State
+2026,PA,13,42087,Mifflin,3845,10550,0,14395,Pennsylvania Department of State
+2026,PA,13,42099,Perry,5481,12468,0,17949,Pennsylvania Department of State
+2026,PA,13,42111,Somerset,209,477,0,686,Pennsylvania Department of State
+2026,PA,14,42051,Fayette,16168,22980,0,39148,Pennsylvania Department of State
+2026,PA,14,42059,Greene,4129,6763,0,10892,Pennsylvania Department of State
+2026,PA,14,42063,Indiana,10023,15287,0,25310,Pennsylvania Department of State
+2026,PA,14,42111,Somerset,7286,18918,0,26204,Pennsylvania Department of State
+2026,PA,14,42125,Washington,38498,42885,0,81383,Pennsylvania Department of State
+2026,PA,14,42129,Westmoreland,42063,52670,0,94733,Pennsylvania Department of State
+2026,PA,15,42005,Armstrong,7169,16785,0,23954,Pennsylvania Department of State
+2026,PA,15,42023,Cameron,437,1180,0,1617,Pennsylvania Department of State
+2026,PA,15,42027,Centre,32634,24582,0,57216,Pennsylvania Department of State
+2026,PA,15,42031,Clarion,3655,9270,0,12925,Pennsylvania Department of State
+2026,PA,15,42033,Clearfield,7742,19228,0,26970,Pennsylvania Department of State
+2026,PA,15,42035,Clinton,4496,8155,0,12651,Pennsylvania Department of State
+2026,PA,15,42047,Elk,3632,8056,0,11688,Pennsylvania Department of State
+2026,PA,15,42053,Forest,605,1272,0,1877,Pennsylvania Department of State
+2026,PA,15,42063,Indiana,547,2051,0,2598,Pennsylvania Department of State
+2026,PA,15,42065,Jefferson,3782,11322,0,15104,Pennsylvania Department of State
+2026,PA,15,42081,Lycoming,4292,11584,0,15876,Pennsylvania Department of State
+2026,PA,15,42083,McKean,3900,8580,0,12480,Pennsylvania Department of State
+2026,PA,15,42105,Potter,1357,4853,0,6210,Pennsylvania Department of State
+2026,PA,15,42109,Snyder,4223,9295,0,13518,Pennsylvania Department of State
+2026,PA,15,42117,Tioga,4048,10689,0,14737,Pennsylvania Department of State
+2026,PA,15,42119,Union,6409,7877,0,14286,Pennsylvania Department of State
+2026,PA,15,42121,Venango,3545,7473,0,11018,Pennsylvania Department of State
+2026,PA,15,42123,Warren,4790,9035,0,13825,Pennsylvania Department of State
+2026,PA,16,42019,Butler,35560,50199,0,85759,Pennsylvania Department of State
+2026,PA,16,42039,Crawford,10536,18461,0,28997,Pennsylvania Department of State
+2026,PA,16,42049,Erie,54514,40765,0,95279,Pennsylvania Department of State
+2026,PA,16,42073,Lawrence,12891,18426,0,31317,Pennsylvania Department of State
+2026,PA,16,42085,Mercer,16748,22193,0,38941,Pennsylvania Department of State
+2026,PA,16,42121,Venango,2441,4649,0,7090,Pennsylvania Department of State
+2026,PA,17,42003,Allegheny,177680,90234,0,267914,Pennsylvania Department of State
+2026,PA,17,42007,Beaver,32158,33186,0,65344,Pennsylvania Department of State
 2026,RI,1,44001,Bristol,13962,5648,812,20422,Rhode Island Board of Elections
 2026,RI,1,44005,Newport,21721,9593,1133,32447,Rhode Island Board of Elections
 2026,RI,1,44007,Providence,75990,29650,4484,110124,Rhode Island Board of Elections
@@ -2940,115 +2941,115 @@ year,state,district,county_fips,county_name,dem,gop,oth,total,source
 2026,SD,1,46129,Walworth,306,1328,0,1634,South Dakota Secretary of State
 2026,SD,1,46135,Yankton,2898,4795,0,7693,South Dakota Secretary of State
 2026,SD,1,46137,Ziebach,284,286,0,570,South Dakota Secretary of State
-2026,TN,1,47019,Carter,3943,10160,607,14710,AP certified count (via NYT)
-2026,TN,1,47029,Cocke,1950,6654,412,9016,AP certified count (via NYT)
-2026,TN,1,47059,Greene,4660,14057,575,19292,AP certified count (via NYT)
-2026,TN,1,47063,Hamblen,4397,9910,375,14682,AP certified count (via NYT)
-2026,TN,1,47067,Hancock,296,1120,43,1459,AP certified count (via NYT)
-2026,TN,1,47073,Hawkins,3253,10690,508,14451,AP certified count (via NYT)
-2026,TN,1,47089,Jefferson,3450,10394,418,14262,AP certified count (via NYT)
-2026,TN,1,47091,Johnson,1004,3773,138,4915,AP certified count (via NYT)
-2026,TN,1,47155,Sevier,7021,18021,571,25613,AP certified count (via NYT)
-2026,TN,1,47163,Sullivan,14346,29094,1622,45062,AP certified count (via NYT)
-2026,TN,1,47171,Unicoi,1381,3748,153,5282,AP certified count (via NYT)
-2026,TN,1,47179,Washington,16015,23542,1137,40694,AP certified count (via NYT)
-2026,TN,2,47009,Blount,14784,29929,657,45370,AP certified count (via NYT)
-2026,TN,2,47013,Campbell,952,3458,47,4457,AP certified count (via NYT)
-2026,TN,2,47025,Claiborne,1756,7101,89,8946,AP certified count (via NYT)
-2026,TN,2,47057,Grainger,1264,5220,72,6556,AP certified count (via NYT)
-2026,TN,2,47089,Jefferson,169,411,6,586,AP certified count (via NYT)
-2026,TN,2,47093,Knox,76915,78147,1511,156573,AP certified count (via NYT)
-2026,TN,2,47105,Loudon,6572,16967,356,23895,AP certified count (via NYT)
-2026,TN,2,47173,Union,942,3712,39,4693,AP certified count (via NYT)
-2026,TN,3,47001,Anderson,9248,13767,571,23586,AP certified count (via NYT)
-2026,TN,3,47011,Bradley,7590,18916,581,27087,AP certified count (via NYT)
-2026,TN,3,47065,Hamilton,63202,58414,2559,124175,AP certified count (via NYT)
-2026,TN,3,47107,McMinn,3386,10203,360,13949,AP certified count (via NYT)
-2026,TN,3,47121,Meigs,785,2648,87,3520,AP certified count (via NYT)
-2026,TN,3,47123,Monroe,2903,10094,332,13329,AP certified count (via NYT)
-2026,TN,3,47139,Polk,1115,3911,119,5145,AP certified count (via NYT)
-2026,TN,3,47143,Rhea,1936,6219,191,8346,AP certified count (via NYT)
-2026,TN,3,47145,Roane,4938,11992,401,17331,AP certified count (via NYT)
-2026,TN,4,47007,Bledsoe,816,2907,85,3808,AP certified count (via NYT)
-2026,TN,4,47015,Cannon,983,2884,115,3982,AP certified count (via NYT)
-2026,TN,4,47031,Coffee,4674,10256,417,15347,AP certified count (via NYT)
-2026,TN,4,47037,Davidson,37472,11553,1085,50110,AP certified count (via NYT)
-2026,TN,4,47051,Franklin,3464,8126,290,11880,AP certified count (via NYT)
-2026,TN,4,47061,Grundy,794,2496,104,3394,AP certified count (via NYT)
-2026,TN,4,47115,Marion,2480,5792,235,8507,AP certified count (via NYT)
-2026,TN,4,47149,Rutherford,40540,40176,1877,82593,AP certified count (via NYT)
-2026,TN,4,47153,Sequatchie,980,3382,122,4484,AP certified count (via NYT)
-2026,TN,4,47175,Van Buren,466,1496,70,2032,AP certified count (via NYT)
-2026,TN,4,47177,Warren,3053,6295,305,9653,AP certified count (via NYT)
-2026,TN,5,47005,Benton,1179,3312,87,4578,AP certified count (via NYT)
-2026,TN,5,47045,Dyer,2135,5986,149,8270,AP certified count (via NYT)
-2026,TN,5,47079,Henry,2549,6328,191,9068,AP certified count (via NYT)
-2026,TN,5,47081,Hickman,1686,4575,131,6392,AP certified count (via NYT)
-2026,TN,5,47083,Houston,655,1595,48,2298,AP certified count (via NYT)
-2026,TN,5,47085,Humphreys,1586,3509,109,5204,AP certified count (via NYT)
-2026,TN,5,47095,Lake,338,758,26,1122,AP certified count (via NYT)
-2026,TN,5,47097,Lauderdale,2100,2993,110,5203,AP certified count (via NYT)
-2026,TN,5,47101,Lewis,963,2696,73,3732,AP certified count (via NYT)
-2026,TN,5,47119,Maury,9440,17282,308,27030,AP certified count (via NYT)
-2026,TN,5,47125,Montgomery,5111,2867,300,8278,AP certified count (via NYT)
-2026,TN,5,47131,Obion,1859,5919,92,7870,AP certified count (via NYT)
-2026,TN,5,47157,Shelby,42968,4699,948,48615,AP certified count (via NYT)
-2026,TN,5,47161,Stewart,1018,3197,95,4310,AP certified count (via NYT)
-2026,TN,5,47167,Tipton,1658,4574,102,6334,AP certified count (via NYT)
-2026,TN,5,47183,Weakley,2248,6266,136,8650,AP certified count (via NYT)
-2026,TN,5,47187,Williamson,22387,33884,553,56824,AP certified count (via NYT)
-2026,TN,6,47013,Campbell,938,2870,88,3896,AP certified count (via NYT)
-2026,TN,6,47027,Clay,454,1424,48,1926,AP certified count (via NYT)
-2026,TN,6,47035,Cumberland,5285,16410,353,22048,AP certified count (via NYT)
-2026,TN,6,47037,Davidson,65473,17428,1160,84061,AP certified count (via NYT)
-2026,TN,6,47041,DeKalb,1331,3430,108,4869,AP certified count (via NYT)
-2026,TN,6,47049,Fentress,915,4424,102,5441,AP certified count (via NYT)
-2026,TN,6,47087,Jackson,818,2246,58,3122,AP certified count (via NYT)
-2026,TN,6,47129,Morgan,942,3682,91,4715,AP certified count (via NYT)
-2026,TN,6,47133,Overton,1580,4520,140,6240,AP certified count (via NYT)
-2026,TN,6,47137,Pickett,417,1424,35,1876,AP certified count (via NYT)
-2026,TN,6,47141,Putnam,7767,13482,377,21626,AP certified count (via NYT)
-2026,TN,6,47143,Rhea,8,60,1,69,AP certified count (via NYT)
-2026,TN,6,47151,Scott,723,3206,84,4013,AP certified count (via NYT)
-2026,TN,6,47159,Smith,1219,3892,125,5236,AP certified count (via NYT)
-2026,TN,6,47165,Sumner,2036,3549,90,5675,AP certified count (via NYT)
-2026,TN,6,47185,White,1777,5778,149,7704,AP certified count (via NYT)
-2026,TN,6,47189,Wilson,21662,33231,1100,55993,AP certified count (via NYT)
-2026,TN,7,47021,Cheatham,5035,8675,231,13941,AP certified count (via NYT)
-2026,TN,7,47037,Davidson,54935,25576,1048,81559,AP certified count (via NYT)
-2026,TN,7,47043,Dickson,5105,10221,278,15604,AP certified count (via NYT)
-2026,TN,7,47111,Macon,1061,3971,97,5129,AP certified count (via NYT)
-2026,TN,7,47125,Montgomery,20919,23398,863,45180,AP certified count (via NYT)
-2026,TN,7,47147,Robertson,7069,14218,362,21649,AP certified count (via NYT)
-2026,TN,7,47165,Sumner,21057,33375,1001,55433,AP certified count (via NYT)
-2026,TN,7,47169,Trousdale,781,1736,45,2562,AP certified count (via NYT)
-2026,TN,8,47017,Carroll,1598,5285,153,7036,AP certified count (via NYT)
-2026,TN,8,47023,Chester,994,3464,84,4542,AP certified count (via NYT)
-2026,TN,8,47033,Crockett,949,2522,69,3540,AP certified count (via NYT)
-2026,TN,8,47039,Decatur,650,2563,48,3261,AP certified count (via NYT)
-2026,TN,8,47047,Fayette,1719,3618,93,5430,AP certified count (via NYT)
-2026,TN,8,47053,Gibson,3375,8582,257,12214,AP certified count (via NYT)
-2026,TN,8,47075,Haywood,2677,1945,111,4733,AP certified count (via NYT)
-2026,TN,8,47077,Henderson,1390,5479,131,7000,AP certified count (via NYT)
-2026,TN,8,47113,Madison,12305,14087,675,27067,AP certified count (via NYT)
-2026,TN,8,47135,Perry,441,1445,58,1944,AP certified count (via NYT)
-2026,TN,8,47157,Shelby,73345,58965,2551,134861,AP certified count (via NYT)
-2026,TN,8,47167,Tipton,2993,6108,229,9330,AP certified count (via NYT)
-2026,TN,9,47003,Bedford,3876,8238,320,12434,AP certified count (via NYT)
-2026,TN,9,47047,Fayette,3827,7115,168,11110,AP certified count (via NYT)
-2026,TN,9,47055,Giles,2321,5738,212,8271,AP certified count (via NYT)
-2026,TN,9,47069,Hardeman,3070,3437,129,6636,AP certified count (via NYT)
-2026,TN,9,47071,Hardin,1344,5800,148,7292,AP certified count (via NYT)
-2026,TN,9,47099,Lawrence,2444,8754,369,11567,AP certified count (via NYT)
-2026,TN,9,47103,Lincoln,2341,7341,203,9885,AP certified count (via NYT)
-2026,TN,9,47117,Marshall,2919,6690,314,9923,AP certified count (via NYT)
-2026,TN,9,47119,Maury,3613,5539,208,9360,AP certified count (via NYT)
-2026,TN,9,47109,McNairy,1404,5504,204,7112,AP certified count (via NYT)
-2026,TN,9,47127,Moore,479,1746,56,2281,AP certified count (via NYT)
-2026,TN,9,47149,Rutherford,7068,5599,289,12956,AP certified count (via NYT)
-2026,TN,9,47157,Shelby,56330,9153,798,66281,AP certified count (via NYT)
-2026,TN,9,47181,Wayne,596,3058,82,3736,AP certified count (via NYT)
-2026,TN,9,47187,Williamson,17840,28270,719,46829,AP certified count (via NYT)
+2026,TN,1,47019,Carter,3943,10160,607,14710,Tennessee Secretary of State
+2026,TN,1,47029,Cocke,1950,6654,412,9016,Tennessee Secretary of State
+2026,TN,1,47059,Greene,4660,14057,575,19292,Tennessee Secretary of State
+2026,TN,1,47063,Hamblen,4397,9910,375,14682,Tennessee Secretary of State
+2026,TN,1,47067,Hancock,296,1120,43,1459,Tennessee Secretary of State
+2026,TN,1,47073,Hawkins,3253,10690,508,14451,Tennessee Secretary of State
+2026,TN,1,47089,Jefferson,3450,10394,418,14262,Tennessee Secretary of State
+2026,TN,1,47091,Johnson,1004,3773,138,4915,Tennessee Secretary of State
+2026,TN,1,47155,Sevier,7021,18021,571,25613,Tennessee Secretary of State
+2026,TN,1,47163,Sullivan,14346,29094,1622,45062,Tennessee Secretary of State
+2026,TN,1,47171,Unicoi,1381,3748,153,5282,Tennessee Secretary of State
+2026,TN,1,47179,Washington,16015,23542,1137,40694,Tennessee Secretary of State
+2026,TN,2,47009,Blount,14784,29929,657,45370,Tennessee Secretary of State
+2026,TN,2,47013,Campbell,952,3458,47,4457,Tennessee Secretary of State
+2026,TN,2,47025,Claiborne,1756,7101,89,8946,Tennessee Secretary of State
+2026,TN,2,47057,Grainger,1264,5220,72,6556,Tennessee Secretary of State
+2026,TN,2,47089,Jefferson,169,411,6,586,Tennessee Secretary of State
+2026,TN,2,47093,Knox,76915,78147,1511,156573,Tennessee Secretary of State
+2026,TN,2,47105,Loudon,6572,16967,356,23895,Tennessee Secretary of State
+2026,TN,2,47173,Union,942,3712,39,4693,Tennessee Secretary of State
+2026,TN,3,47001,Anderson,9248,13767,571,23586,Tennessee Secretary of State
+2026,TN,3,47011,Bradley,7590,18916,581,27087,Tennessee Secretary of State
+2026,TN,3,47065,Hamilton,63202,58414,2559,124175,Tennessee Secretary of State
+2026,TN,3,47107,McMinn,3386,10203,360,13949,Tennessee Secretary of State
+2026,TN,3,47121,Meigs,785,2648,87,3520,Tennessee Secretary of State
+2026,TN,3,47123,Monroe,2903,10094,332,13329,Tennessee Secretary of State
+2026,TN,3,47139,Polk,1115,3911,119,5145,Tennessee Secretary of State
+2026,TN,3,47143,Rhea,1936,6219,191,8346,Tennessee Secretary of State
+2026,TN,3,47145,Roane,4938,11992,401,17331,Tennessee Secretary of State
+2026,TN,4,47007,Bledsoe,816,2907,85,3808,Tennessee Secretary of State
+2026,TN,4,47015,Cannon,983,2884,115,3982,Tennessee Secretary of State
+2026,TN,4,47031,Coffee,4674,10256,417,15347,Tennessee Secretary of State
+2026,TN,4,47037,Davidson,37472,11553,1085,50110,Tennessee Secretary of State
+2026,TN,4,47051,Franklin,3464,8126,290,11880,Tennessee Secretary of State
+2026,TN,4,47061,Grundy,794,2496,104,3394,Tennessee Secretary of State
+2026,TN,4,47115,Marion,2480,5792,235,8507,Tennessee Secretary of State
+2026,TN,4,47149,Rutherford,40540,40176,1877,82593,Tennessee Secretary of State
+2026,TN,4,47153,Sequatchie,980,3382,122,4484,Tennessee Secretary of State
+2026,TN,4,47175,Van Buren,466,1496,70,2032,Tennessee Secretary of State
+2026,TN,4,47177,Warren,3053,6295,305,9653,Tennessee Secretary of State
+2026,TN,5,47005,Benton,1179,3312,87,4578,Tennessee Secretary of State
+2026,TN,5,47045,Dyer,2135,5986,149,8270,Tennessee Secretary of State
+2026,TN,5,47079,Henry,2549,6328,191,9068,Tennessee Secretary of State
+2026,TN,5,47081,Hickman,1686,4575,131,6392,Tennessee Secretary of State
+2026,TN,5,47083,Houston,655,1595,48,2298,Tennessee Secretary of State
+2026,TN,5,47085,Humphreys,1586,3509,109,5204,Tennessee Secretary of State
+2026,TN,5,47095,Lake,338,758,26,1122,Tennessee Secretary of State
+2026,TN,5,47097,Lauderdale,2100,2993,110,5203,Tennessee Secretary of State
+2026,TN,5,47101,Lewis,963,2696,73,3732,Tennessee Secretary of State
+2026,TN,5,47119,Maury,9440,17282,308,27030,Tennessee Secretary of State
+2026,TN,5,47125,Montgomery,5111,2867,300,8278,Tennessee Secretary of State
+2026,TN,5,47131,Obion,1859,5919,92,7870,Tennessee Secretary of State
+2026,TN,5,47157,Shelby,42968,4699,948,48615,Tennessee Secretary of State
+2026,TN,5,47161,Stewart,1018,3197,95,4310,Tennessee Secretary of State
+2026,TN,5,47167,Tipton,1658,4574,102,6334,Tennessee Secretary of State
+2026,TN,5,47183,Weakley,2248,6266,136,8650,Tennessee Secretary of State
+2026,TN,5,47187,Williamson,22387,33884,553,56824,Tennessee Secretary of State
+2026,TN,6,47013,Campbell,938,2870,88,3896,Tennessee Secretary of State
+2026,TN,6,47027,Clay,454,1424,48,1926,Tennessee Secretary of State
+2026,TN,6,47035,Cumberland,5285,16410,353,22048,Tennessee Secretary of State
+2026,TN,6,47037,Davidson,65473,17428,1160,84061,Tennessee Secretary of State
+2026,TN,6,47041,DeKalb,1331,3430,108,4869,Tennessee Secretary of State
+2026,TN,6,47049,Fentress,915,4424,102,5441,Tennessee Secretary of State
+2026,TN,6,47087,Jackson,818,2246,58,3122,Tennessee Secretary of State
+2026,TN,6,47129,Morgan,942,3682,91,4715,Tennessee Secretary of State
+2026,TN,6,47133,Overton,1580,4520,140,6240,Tennessee Secretary of State
+2026,TN,6,47137,Pickett,417,1424,35,1876,Tennessee Secretary of State
+2026,TN,6,47141,Putnam,7767,13482,377,21626,Tennessee Secretary of State
+2026,TN,6,47143,Rhea,8,60,1,69,Tennessee Secretary of State
+2026,TN,6,47151,Scott,723,3206,84,4013,Tennessee Secretary of State
+2026,TN,6,47159,Smith,1219,3892,125,5236,Tennessee Secretary of State
+2026,TN,6,47165,Sumner,2036,3549,90,5675,Tennessee Secretary of State
+2026,TN,6,47185,White,1777,5778,149,7704,Tennessee Secretary of State
+2026,TN,6,47189,Wilson,21662,33231,1100,55993,Tennessee Secretary of State
+2026,TN,7,47021,Cheatham,5035,8675,231,13941,Tennessee Secretary of State
+2026,TN,7,47037,Davidson,54935,25576,1048,81559,Tennessee Secretary of State
+2026,TN,7,47043,Dickson,5105,10221,278,15604,Tennessee Secretary of State
+2026,TN,7,47111,Macon,1061,3971,97,5129,Tennessee Secretary of State
+2026,TN,7,47125,Montgomery,20919,23398,863,45180,Tennessee Secretary of State
+2026,TN,7,47147,Robertson,7069,14218,362,21649,Tennessee Secretary of State
+2026,TN,7,47165,Sumner,21057,33375,1001,55433,Tennessee Secretary of State
+2026,TN,7,47169,Trousdale,781,1736,45,2562,Tennessee Secretary of State
+2026,TN,8,47017,Carroll,1598,5285,153,7036,Tennessee Secretary of State
+2026,TN,8,47023,Chester,994,3464,84,4542,Tennessee Secretary of State
+2026,TN,8,47033,Crockett,949,2522,69,3540,Tennessee Secretary of State
+2026,TN,8,47039,Decatur,650,2563,48,3261,Tennessee Secretary of State
+2026,TN,8,47047,Fayette,1719,3618,93,5430,Tennessee Secretary of State
+2026,TN,8,47053,Gibson,3375,8582,257,12214,Tennessee Secretary of State
+2026,TN,8,47075,Haywood,2677,1945,111,4733,Tennessee Secretary of State
+2026,TN,8,47077,Henderson,1390,5479,131,7000,Tennessee Secretary of State
+2026,TN,8,47113,Madison,12305,14087,675,27067,Tennessee Secretary of State
+2026,TN,8,47135,Perry,441,1445,58,1944,Tennessee Secretary of State
+2026,TN,8,47157,Shelby,73345,58965,2551,134861,Tennessee Secretary of State
+2026,TN,8,47167,Tipton,2993,6108,229,9330,Tennessee Secretary of State
+2026,TN,9,47003,Bedford,3876,8238,320,12434,Tennessee Secretary of State
+2026,TN,9,47047,Fayette,3827,7115,168,11110,Tennessee Secretary of State
+2026,TN,9,47055,Giles,2321,5738,212,8271,Tennessee Secretary of State
+2026,TN,9,47069,Hardeman,3070,3437,129,6636,Tennessee Secretary of State
+2026,TN,9,47071,Hardin,1344,5800,148,7292,Tennessee Secretary of State
+2026,TN,9,47099,Lawrence,2444,8754,369,11567,Tennessee Secretary of State
+2026,TN,9,47103,Lincoln,2341,7341,203,9885,Tennessee Secretary of State
+2026,TN,9,47117,Marshall,2919,6690,314,9923,Tennessee Secretary of State
+2026,TN,9,47119,Maury,3613,5539,208,9360,Tennessee Secretary of State
+2026,TN,9,47109,McNairy,1404,5504,204,7112,Tennessee Secretary of State
+2026,TN,9,47127,Moore,479,1746,56,2281,Tennessee Secretary of State
+2026,TN,9,47149,Rutherford,7068,5599,289,12956,Tennessee Secretary of State
+2026,TN,9,47157,Shelby,56330,9153,798,66281,Tennessee Secretary of State
+2026,TN,9,47181,Wayne,596,3058,82,3736,Tennessee Secretary of State
+2026,TN,9,47187,Williamson,17840,28270,719,46829,Tennessee Secretary of State
 2026,TX,1,48037,Bowie,7061,13629,0,20690,AP certified count (via NYT)
 2026,TX,1,48067,Cass,2156,8687,0,10843,AP certified count (via NYT)
 2026,TX,1,48073,Cherokee,4110,12464,0,16574,AP certified count (via NYT)
@@ -3391,151 +3392,151 @@ year,state,district,county_fips,county_name,dem,gop,oth,total,source
 2026,UT,4,49041,Sevier,924,5166,313,6403,Utah Lieutenant Governor
 2026,UT,4,49045,Tooele,7532,11680,1983,21195,Utah Lieutenant Governor
 2026,UT,4,49049,Utah,33063,55271,8740,97074,Utah Lieutenant Governor
-2026,VA,1,51041,Chesterfield,52885,41180,261,94326,civicAPI
-2026,VA,1,51057,Essex,2402,2604,12,5018,civicAPI
-2026,VA,1,51073,Gloucester,6105,11926,46,18077,civicAPI
-2026,VA,1,51085,Hanover,21011,30316,118,51445,civicAPI
-2026,VA,1,51087,Henrico,56689,33294,241,90224,civicAPI
-2026,VA,1,51095,James City,24449,19584,100,44133,civicAPI
-2026,VA,1,51101,King William,3098,6007,16,9121,civicAPI
-2026,VA,1,51097,King and Queen,1322,2033,7,3362,civicAPI
-2026,VA,1,51103,Lancaster,2868,3374,8,6250,civicAPI
-2026,VA,1,51115,Mathews,1544,3222,5,4771,civicAPI
-2026,VA,1,51119,Middlesex,2193,3722,9,5924,civicAPI
-2026,VA,1,51127,New Kent,5321,8810,29,14160,civicAPI
-2026,VA,1,51133,Northumberland,2748,4232,18,6998,civicAPI
-2026,VA,1,51735,Poquoson,1925,4454,22,6401,civicAPI
-2026,VA,1,51159,Richmond,1186,2139,3,3328,civicAPI
-2026,VA,1,51193,Westmoreland,4065,4781,15,8861,civicAPI
-2026,VA,1,51830,Williamsburg,5657,1780,26,7463,civicAPI
-2026,VA,1,51199,York,16686,16589,85,33360,civicAPI
-2026,VA,2,51001,Accomack,6720,7314,189,14223,civicAPI
-2026,VA,2,51550,Chesapeake,28959,29479,1325,59763,civicAPI
-2026,VA,2,51620,Franklin,2137,1140,107,3384,civicAPI
-2026,VA,2,51093,Isle of Wight,8907,11575,422,20904,civicAPI
-2026,VA,2,51131,Northampton,3364,2556,103,6023,civicAPI
-2026,VA,2,51175,Southampton,1736,3000,100,4836,civicAPI
-2026,VA,2,51800,Suffolk,27834,16559,1835,46228,civicAPI
-2026,VA,2,51810,Virginia Beach,103276,80507,4384,188167,civicAPI
-2026,VA,3,51550,Chesapeake,29095,12892,1176,43163,civicAPI
-2026,VA,3,51650,Hampton,38318,10601,1499,50418,civicAPI
-2026,VA,3,51700,Newport News,42205,15712,1867,59784,civicAPI
-2026,VA,3,51710,Norfolk,52081,14032,3178,69291,civicAPI
-2026,VA,3,51740,Portsmouth,24552,7150,1098,32800,civicAPI
-2026,VA,4,51025,Brunswick,3481,2454,56,5991,civicAPI
-2026,VA,4,51036,Charles City,1998,1342,48,3388,civicAPI
-2026,VA,4,51041,Chesterfield,54311,27493,1334,83138,civicAPI
-2026,VA,4,51570,Colonial Heights,2661,3686,118,6465,civicAPI
-2026,VA,4,51053,Dinwiddie,5165,6142,160,11467,civicAPI
-2026,VA,4,51595,Emporia,1209,526,26,1761,civicAPI
-2026,VA,4,51081,Greensville,1939,1338,33,3310,civicAPI
-2026,VA,4,51087,Henrico,51449,12910,928,65287,civicAPI
-2026,VA,4,51670,Hopewell,4272,2247,152,6671,civicAPI
-2026,VA,4,51730,Petersburg,9097,956,175,10228,civicAPI
-2026,VA,4,51149,Prince George,5961,7059,206,13226,civicAPI
-2026,VA,4,51760,Richmond,83754,10924,1645,96323,civicAPI
-2026,VA,4,51175,Southampton,1305,1482,56,2843,civicAPI
-2026,VA,4,51181,Surry,1921,1583,58,3562,civicAPI
-2026,VA,4,51183,Sussex,2086,1652,56,3794,civicAPI
-2026,VA,5,51003,Albemarle,42993,16283,867,60143,civicAPI
-2026,VA,5,51007,Amelia,1958,4377,102,6437,civicAPI
-2026,VA,5,51009,Amherst,4994,8688,383,14065,civicAPI
-2026,VA,5,51011,Appomattox,2102,5602,172,7876,civicAPI
-2026,VA,5,51019,Bedford,4607,11214,366,16187,civicAPI
-2026,VA,5,51029,Buckingham,2733,3480,81,6294,civicAPI
-2026,VA,5,51031,Campbell,7086,16926,609,24621,civicAPI
-2026,VA,5,51037,Charlotte,1685,3063,87,4835,civicAPI
-2026,VA,5,51540,Charlottesville,19195,2203,250,21648,civicAPI
-2026,VA,5,51049,Cumberland,1916,2453,89,4458,civicAPI
-2026,VA,5,51590,Danville,9228,4801,235,14264,civicAPI
-2026,VA,5,51065,Fluvanna,7473,6259,243,13975,civicAPI
-2026,VA,5,51075,Goochland,7775,9608,290,17673,civicAPI
-2026,VA,5,51083,Halifax,5997,7798,192,13987,civicAPI
-2026,VA,5,51085,Hanover,3556,6402,201,10159,civicAPI
-2026,VA,5,51109,Louisa,8126,10926,413,19465,civicAPI
-2026,VA,5,51111,Lunenburg,1924,2616,73,4613,civicAPI
-2026,VA,5,51680,Lynchburg,15451,14990,791,31232,civicAPI
-2026,VA,5,51117,Mecklenburg,5386,7326,154,12866,civicAPI
-2026,VA,5,51125,Nelson,4061,3589,172,7822,civicAPI
-2026,VA,5,51135,Nottoway,2186,2965,90,5241,civicAPI
-2026,VA,5,51143,Pittsylvania,8427,17608,407,26442,civicAPI
-2026,VA,5,51145,Powhatan,5289,11446,324,17059,civicAPI
-2026,VA,5,51147,Prince Edward,4255,3519,150,7924,civicAPI
-2026,VA,6,51005,Alleghany,1910,3966,6,5882,civicAPI
-2026,VA,6,51015,Augusta,10480,24289,58,34827,civicAPI
-2026,VA,6,51017,Bath,532,1352,2,1886,civicAPI
-2026,VA,6,51019,Bedford,0,0,0,0,civicAPI
-2026,VA,6,51023,Botetourt,5560,11836,41,17437,civicAPI
-2026,VA,6,51530,Buena Vista,727,1234,6,1967,civicAPI
-2026,VA,6,51043,Clarke,3710,4114,16,7840,civicAPI
-2026,VA,6,51580,Covington,713,1032,1,1746,civicAPI
-2026,VA,6,51069,Frederick,18109,22699,53,40861,civicAPI
-2026,VA,6,51660,Harrisonburg,11116,3627,21,14764,civicAPI
-2026,VA,6,51091,Highland,383,819,4,1206,civicAPI
-2026,VA,6,51678,Lexington,1571,667,5,2243,civicAPI
-2026,VA,6,51139,Page,2744,6771,20,9535,civicAPI
-2026,VA,6,51161,Roanoke,10692,14539,42,25273,civicAPI
-2026,VA,6,51770,Roanoke,23115,9765,54,32934,civicAPI
-2026,VA,6,51163,Rockbridge,3871,6387,17,10275,civicAPI
-2026,VA,6,51165,Rockingham,13140,24622,85,37847,civicAPI
-2026,VA,6,51775,Salem,4678,5237,15,9930,civicAPI
-2026,VA,6,51171,Shenandoah,6438,12220,42,18700,civicAPI
-2026,VA,6,51790,Staunton,7254,4040,17,11311,civicAPI
-2026,VA,6,51187,Warren,6365,10467,75,16907,civicAPI
-2026,VA,6,51820,Waynesboro,5008,4118,27,9153,civicAPI
-2026,VA,6,51840,Winchester,6079,3379,18,9476,civicAPI
-2026,VA,7,51003,Albemarle,9,19,0,28,civicAPI
-2026,VA,7,51033,Caroline,7187,6266,256,13709,civicAPI
-2026,VA,7,51047,Culpeper,9961,12160,422,22543,civicAPI
-2026,VA,7,51630,Fredericksburg,7863,2764,334,10961,civicAPI
-2026,VA,7,51079,Greene,4337,5398,240,9975,civicAPI
-2026,VA,7,51099,King George,5201,6496,254,11951,civicAPI
-2026,VA,7,51113,Madison,2443,4107,89,6639,civicAPI
-2026,VA,7,51137,Orange,7750,9445,388,17583,civicAPI
-2026,VA,7,51153,Prince William,77517,21460,3555,102532,civicAPI
-2026,VA,7,51177,Spotsylvania,34063,27515,1392,62970,civicAPI
-2026,VA,7,51179,Stafford,39744,26565,1598,67907,civicAPI
-2026,VA,8,51510,Alexandria,56463,10120,1946,68529,civicAPI
-2026,VA,8,51013,Arlington,88771,15798,3027,107596,civicAPI
-2026,VA,8,51059,Fairfax,107209,30916,3733,141858,civicAPI
-2026,VA,8,51610,Falls Church,6818,1158,214,8190,civicAPI
-2026,VA,9,51019,Bedford,6656,17742,37,24435,AP certified count (via NYT)
-2026,VA,9,51021,Bland,492,2004,1,2497,AP certified count (via NYT)
-2026,VA,9,51520,Bristol,1893,3108,13,5014,AP certified count (via NYT)
-2026,VA,9,51027,Buchanan,1132,4343,11,5486,AP certified count (via NYT)
-2026,VA,9,51035,Carroll,2758,8965,17,11740,AP certified count (via NYT)
-2026,VA,9,51045,Craig,491,1837,10,2338,AP certified count (via NYT)
-2026,VA,9,51051,Dickenson,1329,3685,5,5019,AP certified count (via NYT)
-2026,VA,9,51063,Floyd,2864,4678,8,7550,AP certified count (via NYT)
-2026,VA,9,51067,Franklin,7448,16394,51,23893,AP certified count (via NYT)
-2026,VA,9,51640,Galax,666,1264,4,1934,AP certified count (via NYT)
-2026,VA,9,51071,Giles,1894,4743,13,6650,AP certified count (via NYT)
-2026,VA,9,51077,Grayson,1463,4665,8,6136,AP certified count (via NYT)
-2026,VA,9,51089,Henry,6941,11318,18,18277,AP certified count (via NYT)
-2026,VA,9,51105,Lee,1293,5375,12,6680,AP certified count (via NYT)
-2026,VA,9,51690,Martinsville,2717,1521,5,4243,AP certified count (via NYT)
-2026,VA,9,51121,Montgomery,23315,15327,64,38706,AP certified count (via NYT)
-2026,VA,9,51720,Norton,366,698,0,1064,AP certified count (via NYT)
-2026,VA,9,51141,Patrick,1662,5291,12,6965,AP certified count (via NYT)
-2026,VA,9,51155,Pulaski,4300,8626,25,12951,AP certified count (via NYT)
-2026,VA,9,51750,Radford,3055,2130,6,5191,AP certified count (via NYT)
-2026,VA,9,51161,Roanoke,9228,9927,58,19213,AP certified count (via NYT)
-2026,VA,9,51167,Russell,2138,6947,20,9105,AP certified count (via NYT)
-2026,VA,9,51169,Scott,1508,5980,21,7509,AP certified count (via NYT)
-2026,VA,9,51173,Smyth,2786,7393,26,10205,AP certified count (via NYT)
-2026,VA,9,51185,Tazewell,2774,10392,31,13197,AP certified count (via NYT)
-2026,VA,9,51191,Washington,6355,14728,65,21148,AP certified count (via NYT)
-2026,VA,9,51195,Wise,2692,8276,30,10998,AP certified count (via NYT)
-2026,VA,9,51197,Wythe,2931,8131,39,11101,AP certified count (via NYT)
-2026,VA,10,51059,Fairfax,5995,4141,151,10287,civicAPI
-2026,VA,10,51061,Fauquier,15325,19485,411,35221,civicAPI
-2026,VA,10,51107,Loudoun,121988,59235,4093,185316,civicAPI
-2026,VA,10,51683,Manassas,8717,4067,303,13087,civicAPI
-2026,VA,10,51685,Manassas Park,3361,1164,124,4649,civicAPI
-2026,VA,10,51153,Prince William,49942,31831,1666,83439,civicAPI
-2026,VA,10,51157,Rappahannock,1895,2166,54,4115,civicAPI
-2026,VA,11,51059,Fairfax,248337,80272,5219,333828,civicAPI
-2026,VA,11,51600,Fairfax,8256,2808,253,11317,civicAPI
+2026,VA,1,51041,Chesterfield,52885,41180,261,94326,Virginia Department of Elections
+2026,VA,1,51057,Essex,2402,2604,12,5018,Virginia Department of Elections
+2026,VA,1,51073,Gloucester,6105,11926,46,18077,Virginia Department of Elections
+2026,VA,1,51085,Hanover,21011,30316,118,51445,Virginia Department of Elections
+2026,VA,1,51087,Henrico,56689,33294,241,90224,Virginia Department of Elections
+2026,VA,1,51095,James City,24449,19584,100,44133,Virginia Department of Elections
+2026,VA,1,51101,King William,3098,6007,16,9121,Virginia Department of Elections
+2026,VA,1,51097,King and Queen,1322,2033,7,3362,Virginia Department of Elections
+2026,VA,1,51103,Lancaster,2868,3374,8,6250,Virginia Department of Elections
+2026,VA,1,51115,Mathews,1544,3222,5,4771,Virginia Department of Elections
+2026,VA,1,51119,Middlesex,2193,3722,9,5924,Virginia Department of Elections
+2026,VA,1,51127,New Kent,5321,8810,29,14160,Virginia Department of Elections
+2026,VA,1,51133,Northumberland,2748,4232,18,6998,Virginia Department of Elections
+2026,VA,1,51735,Poquoson,1925,4454,22,6401,Virginia Department of Elections
+2026,VA,1,51159,Richmond,1186,2139,3,3328,Virginia Department of Elections
+2026,VA,1,51193,Westmoreland,4065,4781,15,8861,Virginia Department of Elections
+2026,VA,1,51830,Williamsburg,5657,1780,26,7463,Virginia Department of Elections
+2026,VA,1,51199,York,16686,16589,85,33360,Virginia Department of Elections
+2026,VA,2,51001,Accomack,6720,7314,189,14223,Virginia Department of Elections
+2026,VA,2,51550,Chesapeake,28959,29479,1325,59763,Virginia Department of Elections
+2026,VA,2,51620,Franklin,2137,1140,107,3384,Virginia Department of Elections
+2026,VA,2,51093,Isle of Wight,8907,11575,422,20904,Virginia Department of Elections
+2026,VA,2,51131,Northampton,3364,2556,103,6023,Virginia Department of Elections
+2026,VA,2,51175,Southampton,1736,3000,100,4836,Virginia Department of Elections
+2026,VA,2,51800,Suffolk,27834,16559,1835,46228,Virginia Department of Elections
+2026,VA,2,51810,Virginia Beach,103276,80507,4384,188167,Virginia Department of Elections
+2026,VA,3,51550,Chesapeake,29095,12892,1176,43163,Virginia Department of Elections
+2026,VA,3,51650,Hampton,38318,10601,1499,50418,Virginia Department of Elections
+2026,VA,3,51700,Newport News,42205,15712,1867,59784,Virginia Department of Elections
+2026,VA,3,51710,Norfolk,52081,14032,3178,69291,Virginia Department of Elections
+2026,VA,3,51740,Portsmouth,24552,7150,1098,32800,Virginia Department of Elections
+2026,VA,4,51025,Brunswick,3481,2454,56,5991,Virginia Department of Elections
+2026,VA,4,51036,Charles City,1998,1342,48,3388,Virginia Department of Elections
+2026,VA,4,51041,Chesterfield,54311,27493,1334,83138,Virginia Department of Elections
+2026,VA,4,51570,Colonial Heights,2661,3686,118,6465,Virginia Department of Elections
+2026,VA,4,51053,Dinwiddie,5165,6142,160,11467,Virginia Department of Elections
+2026,VA,4,51595,Emporia,1209,526,26,1761,Virginia Department of Elections
+2026,VA,4,51081,Greensville,1939,1338,33,3310,Virginia Department of Elections
+2026,VA,4,51087,Henrico,51449,12910,928,65287,Virginia Department of Elections
+2026,VA,4,51670,Hopewell,4272,2247,152,6671,Virginia Department of Elections
+2026,VA,4,51730,Petersburg,9097,956,175,10228,Virginia Department of Elections
+2026,VA,4,51149,Prince George,5961,7059,206,13226,Virginia Department of Elections
+2026,VA,4,51760,Richmond,83754,10924,1645,96323,Virginia Department of Elections
+2026,VA,4,51175,Southampton,1305,1482,56,2843,Virginia Department of Elections
+2026,VA,4,51181,Surry,1921,1583,58,3562,Virginia Department of Elections
+2026,VA,4,51183,Sussex,2086,1652,56,3794,Virginia Department of Elections
+2026,VA,5,51003,Albemarle,42993,16283,867,60143,Virginia Department of Elections
+2026,VA,5,51007,Amelia,1958,4377,102,6437,Virginia Department of Elections
+2026,VA,5,51009,Amherst,4994,8688,383,14065,Virginia Department of Elections
+2026,VA,5,51011,Appomattox,2102,5602,172,7876,Virginia Department of Elections
+2026,VA,5,51019,Bedford,4607,11214,366,16187,Virginia Department of Elections
+2026,VA,5,51029,Buckingham,2733,3480,81,6294,Virginia Department of Elections
+2026,VA,5,51031,Campbell,7086,16926,609,24621,Virginia Department of Elections
+2026,VA,5,51037,Charlotte,1685,3063,87,4835,Virginia Department of Elections
+2026,VA,5,51540,Charlottesville,19195,2203,250,21648,Virginia Department of Elections
+2026,VA,5,51049,Cumberland,1916,2453,89,4458,Virginia Department of Elections
+2026,VA,5,51590,Danville,9228,4801,235,14264,Virginia Department of Elections
+2026,VA,5,51065,Fluvanna,7473,6259,243,13975,Virginia Department of Elections
+2026,VA,5,51075,Goochland,7775,9608,290,17673,Virginia Department of Elections
+2026,VA,5,51083,Halifax,5997,7798,192,13987,Virginia Department of Elections
+2026,VA,5,51085,Hanover,3556,6402,201,10159,Virginia Department of Elections
+2026,VA,5,51109,Louisa,8126,10926,413,19465,Virginia Department of Elections
+2026,VA,5,51111,Lunenburg,1924,2616,73,4613,Virginia Department of Elections
+2026,VA,5,51680,Lynchburg,15451,14990,791,31232,Virginia Department of Elections
+2026,VA,5,51117,Mecklenburg,5386,7326,154,12866,Virginia Department of Elections
+2026,VA,5,51125,Nelson,4061,3589,172,7822,Virginia Department of Elections
+2026,VA,5,51135,Nottoway,2186,2965,90,5241,Virginia Department of Elections
+2026,VA,5,51143,Pittsylvania,8427,17608,407,26442,Virginia Department of Elections
+2026,VA,5,51145,Powhatan,5289,11446,324,17059,Virginia Department of Elections
+2026,VA,5,51147,Prince Edward,4255,3519,150,7924,Virginia Department of Elections
+2026,VA,6,51005,Alleghany,1910,3966,6,5882,Virginia Department of Elections
+2026,VA,6,51015,Augusta,10480,24289,58,34827,Virginia Department of Elections
+2026,VA,6,51017,Bath,532,1352,2,1886,Virginia Department of Elections
+2026,VA,6,51019,Bedford,0,0,0,0,Virginia Department of Elections
+2026,VA,6,51023,Botetourt,5560,11836,41,17437,Virginia Department of Elections
+2026,VA,6,51530,Buena Vista,727,1234,6,1967,Virginia Department of Elections
+2026,VA,6,51043,Clarke,3710,4114,16,7840,Virginia Department of Elections
+2026,VA,6,51580,Covington,713,1032,1,1746,Virginia Department of Elections
+2026,VA,6,51069,Frederick,18109,22699,53,40861,Virginia Department of Elections
+2026,VA,6,51660,Harrisonburg,11116,3627,21,14764,Virginia Department of Elections
+2026,VA,6,51091,Highland,383,819,4,1206,Virginia Department of Elections
+2026,VA,6,51678,Lexington,1571,667,5,2243,Virginia Department of Elections
+2026,VA,6,51139,Page,2744,6771,20,9535,Virginia Department of Elections
+2026,VA,6,51770,Roanoke,23115,9765,54,32934,Virginia Department of Elections
+2026,VA,6,51161,Roanoke,10692,14539,42,25273,Virginia Department of Elections
+2026,VA,6,51163,Rockbridge,3871,6387,17,10275,Virginia Department of Elections
+2026,VA,6,51165,Rockingham,13140,24622,85,37847,Virginia Department of Elections
+2026,VA,6,51775,Salem,4678,5237,15,9930,Virginia Department of Elections
+2026,VA,6,51171,Shenandoah,6438,12220,42,18700,Virginia Department of Elections
+2026,VA,6,51790,Staunton,7254,4040,17,11311,Virginia Department of Elections
+2026,VA,6,51187,Warren,6365,10467,75,16907,Virginia Department of Elections
+2026,VA,6,51820,Waynesboro,5008,4118,27,9153,Virginia Department of Elections
+2026,VA,6,51840,Winchester,6079,3379,18,9476,Virginia Department of Elections
+2026,VA,7,51003,Albemarle,9,19,0,28,Virginia Department of Elections
+2026,VA,7,51033,Caroline,7187,6266,256,13709,Virginia Department of Elections
+2026,VA,7,51047,Culpeper,9961,12160,422,22543,Virginia Department of Elections
+2026,VA,7,51630,Fredericksburg,7863,2764,334,10961,Virginia Department of Elections
+2026,VA,7,51079,Greene,4337,5398,240,9975,Virginia Department of Elections
+2026,VA,7,51099,King George,5201,6496,254,11951,Virginia Department of Elections
+2026,VA,7,51113,Madison,2443,4107,89,6639,Virginia Department of Elections
+2026,VA,7,51137,Orange,7750,9445,388,17583,Virginia Department of Elections
+2026,VA,7,51153,Prince William,77517,21460,3555,102532,Virginia Department of Elections
+2026,VA,7,51177,Spotsylvania,34063,27515,1392,62970,Virginia Department of Elections
+2026,VA,7,51179,Stafford,39744,26565,1598,67907,Virginia Department of Elections
+2026,VA,8,51510,Alexandria,56463,10120,1946,68529,Virginia Department of Elections
+2026,VA,8,51013,Arlington,88771,15798,3027,107596,Virginia Department of Elections
+2026,VA,8,51059,Fairfax,107209,30916,3733,141858,Virginia Department of Elections
+2026,VA,8,51610,Falls Church,6818,1158,214,8190,Virginia Department of Elections
+2026,VA,9,51019,Bedford,6656,17742,37,24435,Virginia Department of Elections
+2026,VA,9,51021,Bland,492,2004,1,2497,Virginia Department of Elections
+2026,VA,9,51520,Bristol,1893,3108,13,5014,Virginia Department of Elections
+2026,VA,9,51027,Buchanan,1132,4343,11,5486,Virginia Department of Elections
+2026,VA,9,51035,Carroll,2758,8965,17,11740,Virginia Department of Elections
+2026,VA,9,51045,Craig,491,1837,10,2338,Virginia Department of Elections
+2026,VA,9,51051,Dickenson,1329,3685,5,5019,Virginia Department of Elections
+2026,VA,9,51063,Floyd,2864,4678,8,7550,Virginia Department of Elections
+2026,VA,9,51067,Franklin,7448,16394,51,23893,Virginia Department of Elections
+2026,VA,9,51640,Galax,666,1264,4,1934,Virginia Department of Elections
+2026,VA,9,51071,Giles,1894,4743,13,6650,Virginia Department of Elections
+2026,VA,9,51077,Grayson,1463,4665,8,6136,Virginia Department of Elections
+2026,VA,9,51089,Henry,6941,11318,18,18277,Virginia Department of Elections
+2026,VA,9,51105,Lee,1293,5375,12,6680,Virginia Department of Elections
+2026,VA,9,51690,Martinsville,2717,1521,5,4243,Virginia Department of Elections
+2026,VA,9,51121,Montgomery,23315,15327,64,38706,Virginia Department of Elections
+2026,VA,9,51720,Norton,366,698,0,1064,Virginia Department of Elections
+2026,VA,9,51141,Patrick,1662,5291,12,6965,Virginia Department of Elections
+2026,VA,9,51155,Pulaski,4300,8626,25,12951,Virginia Department of Elections
+2026,VA,9,51750,Radford,3055,2130,6,5191,Virginia Department of Elections
+2026,VA,9,51161,Roanoke,9228,9927,58,19213,Virginia Department of Elections
+2026,VA,9,51167,Russell,2138,6947,20,9105,Virginia Department of Elections
+2026,VA,9,51169,Scott,1508,5980,21,7509,Virginia Department of Elections
+2026,VA,9,51173,Smyth,2786,7393,26,10205,Virginia Department of Elections
+2026,VA,9,51185,Tazewell,2774,10392,31,13197,Virginia Department of Elections
+2026,VA,9,51191,Washington,6355,14728,65,21148,Virginia Department of Elections
+2026,VA,9,51195,Wise,2692,8276,30,10998,Virginia Department of Elections
+2026,VA,9,51197,Wythe,2931,8131,39,11101,Virginia Department of Elections
+2026,VA,10,51059,Fairfax,5995,4141,151,10287,Virginia Department of Elections
+2026,VA,10,51061,Fauquier,15325,19485,411,35221,Virginia Department of Elections
+2026,VA,10,51107,Loudoun,121988,59235,4093,185316,Virginia Department of Elections
+2026,VA,10,51683,Manassas,8717,4067,303,13087,Virginia Department of Elections
+2026,VA,10,51685,Manassas Park,3361,1164,124,4649,Virginia Department of Elections
+2026,VA,10,51153,Prince William,49942,31831,1666,83439,Virginia Department of Elections
+2026,VA,10,51157,Rappahannock,1895,2166,54,4115,Virginia Department of Elections
+2026,VA,11,51600,Fairfax,8256,2808,253,11317,Virginia Department of Elections
+2026,VA,11,51059,Fairfax,248337,80272,5219,333828,Virginia Department of Elections
 2026,VT,1,50001,Addison,12956,5998,562,19516,Vermont Secretary of State
 2026,VT,1,50003,Bennington,10183,5385,695,16263,Vermont Secretary of State
 2026,VT,1,50005,Caledonia,7673,5347,620,13640,Vermont Secretary of State
@@ -3685,61 +3686,61 @@ year,state,district,county_fips,county_name,dem,gop,oth,total,source
 2026,WI,8,55115,Shawano,6005,11323,11,17339,Wisconsin Elections Commission
 2026,WI,8,55135,Waupaca,8290,14701,22,23013,Wisconsin Elections Commission
 2026,WI,8,55139,Winnebago,501,1054,0,1555,Wisconsin Elections Commission
-2026,WV,1,54005,Boone,1746,2831,156,4733,civicAPI
-2026,WV,1,54007,Braxton,1048,1951,97,3096,civicAPI
-2026,WV,1,54011,Cabell,10917,10861,538,22316,civicAPI
-2026,WV,1,54013,Calhoun,436,1043,45,1524,civicAPI
-2026,WV,1,54015,Clay,500,1109,71,1680,civicAPI
-2026,WV,1,54019,Fayette,3658,4763,301,8722,civicAPI
-2026,WV,1,54021,Gilmer,506,953,48,1507,civicAPI
-2026,WV,1,54025,Greenbrier,3458,5334,456,9248,civicAPI
-2026,WV,1,54035,Jackson,2421,5003,305,7729,civicAPI
-2026,WV,1,54039,Kanawha,26181,20348,910,47439,civicAPI
-2026,WV,1,54043,Lincoln,1064,2202,102,3368,civicAPI
-2026,WV,1,54045,Logan,1563,3752,133,5448,civicAPI
-2026,WV,1,54053,Mason,1996,4197,317,6510,civicAPI
-2026,WV,1,54047,McDowell,728,1576,116,2420,civicAPI
-2026,WV,1,54055,Mercer,3491,8164,548,12203,civicAPI
-2026,WV,1,54059,Mingo,1014,2784,98,3896,civicAPI
-2026,WV,1,54063,Monroe,863,2230,397,3490,civicAPI
-2026,WV,1,54067,Nicholas,1743,3881,175,5799,civicAPI
-2026,WV,1,54071,Pendleton,599,1412,58,2069,civicAPI
-2026,WV,1,54075,Pocahontas,800,1404,81,2285,civicAPI
-2026,WV,1,54079,Putnam,6089,9349,473,15911,civicAPI
-2026,WV,1,54081,Raleigh,5348,10164,591,16103,civicAPI
-2026,WV,1,54087,Roane,987,1932,163,3082,civicAPI
-2026,WV,1,54089,Summers,954,1951,224,3129,civicAPI
-2026,WV,1,54099,Wayne,2890,5143,245,8278,civicAPI
-2026,WV,1,54101,Webster,455,1172,43,1670,civicAPI
-2026,WV,1,54105,Wirt,453,1262,73,1788,civicAPI
-2026,WV,1,54109,Wyoming,797,2316,157,3270,civicAPI
-2026,WV,2,54001,Barbour,1052,2406,0,3458,civicAPI
-2026,WV,2,54003,Berkeley,14510,18778,0,33288,civicAPI
-2026,WV,2,54009,Brooke,1962,3474,0,5436,civicAPI
-2026,WV,2,54017,Doddridge,293,1244,0,1537,civicAPI
-2026,WV,2,54023,Grant,482,2375,0,2857,civicAPI
-2026,WV,2,54027,Hampshire,1590,4788,0,6378,civicAPI
-2026,WV,2,54029,Hancock,2537,4939,0,7476,civicAPI
-2026,WV,2,54031,Hardy,1168,2901,0,4069,civicAPI
-2026,WV,2,54033,Harrison,7058,10418,0,17476,civicAPI
-2026,WV,2,54037,Jefferson,10621,10288,0,20909,civicAPI
-2026,WV,2,54041,Lewis,1216,2904,0,4120,civicAPI
-2026,WV,2,54049,Marion,6977,8133,0,15110,civicAPI
-2026,WV,2,54051,Marshall,2643,4980,0,7623,civicAPI
-2026,WV,2,54057,Mineral,1995,5437,0,7432,civicAPI
-2026,WV,2,54061,Monongalia,17027,11149,0,28176,civicAPI
-2026,WV,2,54065,Morgan,1771,3894,0,5665,civicAPI
-2026,WV,2,54069,Ohio,5307,6683,0,11990,civicAPI
-2026,WV,2,54073,Pleasants,541,1307,0,1848,civicAPI
-2026,WV,2,54077,Preston,2669,5704,0,8373,civicAPI
-2026,WV,2,54083,Randolph,2620,4470,0,7090,civicAPI
-2026,WV,2,54085,Ritchie,479,1843,0,2322,civicAPI
-2026,WV,2,54091,Taylor,1558,2860,0,4418,civicAPI
-2026,WV,2,54093,Tucker,894,1603,0,2497,civicAPI
-2026,WV,2,54095,Tyler,422,1380,0,1802,civicAPI
-2026,WV,2,54097,Upshur,1763,3828,0,5591,civicAPI
-2026,WV,2,54103,Wetzel,1124,2278,0,3402,civicAPI
-2026,WV,2,54107,Wood,8336,14045,0,22381,civicAPI
+2026,WV,1,54005,Boone,1746,2831,156,4733,West Virginia Secretary of State
+2026,WV,1,54007,Braxton,1048,1951,97,3096,West Virginia Secretary of State
+2026,WV,1,54011,Cabell,10917,10861,538,22316,West Virginia Secretary of State
+2026,WV,1,54013,Calhoun,436,1043,45,1524,West Virginia Secretary of State
+2026,WV,1,54015,Clay,500,1109,71,1680,West Virginia Secretary of State
+2026,WV,1,54019,Fayette,3658,4763,301,8722,West Virginia Secretary of State
+2026,WV,1,54021,Gilmer,506,953,48,1507,West Virginia Secretary of State
+2026,WV,1,54025,Greenbrier,3458,5334,456,9248,West Virginia Secretary of State
+2026,WV,1,54035,Jackson,2421,5003,305,7729,West Virginia Secretary of State
+2026,WV,1,54039,Kanawha,26181,20348,910,47439,West Virginia Secretary of State
+2026,WV,1,54043,Lincoln,1064,2202,102,3368,West Virginia Secretary of State
+2026,WV,1,54045,Logan,1563,3752,133,5448,West Virginia Secretary of State
+2026,WV,1,54053,Mason,1996,4197,317,6510,West Virginia Secretary of State
+2026,WV,1,54047,McDowell,728,1576,116,2420,West Virginia Secretary of State
+2026,WV,1,54055,Mercer,3491,8164,548,12203,West Virginia Secretary of State
+2026,WV,1,54059,Mingo,1014,2784,98,3896,West Virginia Secretary of State
+2026,WV,1,54063,Monroe,863,2230,397,3490,West Virginia Secretary of State
+2026,WV,1,54067,Nicholas,1743,3881,175,5799,West Virginia Secretary of State
+2026,WV,1,54071,Pendleton,599,1412,58,2069,West Virginia Secretary of State
+2026,WV,1,54075,Pocahontas,800,1404,81,2285,West Virginia Secretary of State
+2026,WV,1,54079,Putnam,6089,9349,473,15911,West Virginia Secretary of State
+2026,WV,1,54081,Raleigh,5348,10164,591,16103,West Virginia Secretary of State
+2026,WV,1,54087,Roane,987,1932,163,3082,West Virginia Secretary of State
+2026,WV,1,54089,Summers,954,1951,224,3129,West Virginia Secretary of State
+2026,WV,1,54099,Wayne,2890,5143,245,8278,West Virginia Secretary of State
+2026,WV,1,54101,Webster,455,1172,43,1670,West Virginia Secretary of State
+2026,WV,1,54105,Wirt,453,1262,73,1788,West Virginia Secretary of State
+2026,WV,1,54109,Wyoming,797,2316,157,3270,West Virginia Secretary of State
+2026,WV,2,54001,Barbour,1052,2406,0,3458,West Virginia Secretary of State
+2026,WV,2,54003,Berkeley,14510,18778,0,33288,West Virginia Secretary of State
+2026,WV,2,54009,Brooke,1962,3474,0,5436,West Virginia Secretary of State
+2026,WV,2,54017,Doddridge,293,1244,0,1537,West Virginia Secretary of State
+2026,WV,2,54023,Grant,482,2375,0,2857,West Virginia Secretary of State
+2026,WV,2,54027,Hampshire,1590,4788,0,6378,West Virginia Secretary of State
+2026,WV,2,54029,Hancock,2537,4939,0,7476,West Virginia Secretary of State
+2026,WV,2,54031,Hardy,1168,2901,0,4069,West Virginia Secretary of State
+2026,WV,2,54033,Harrison,7058,10418,0,17476,West Virginia Secretary of State
+2026,WV,2,54037,Jefferson,10621,10288,0,20909,West Virginia Secretary of State
+2026,WV,2,54041,Lewis,1216,2904,0,4120,West Virginia Secretary of State
+2026,WV,2,54049,Marion,6977,8133,0,15110,West Virginia Secretary of State
+2026,WV,2,54051,Marshall,2643,4980,0,7623,West Virginia Secretary of State
+2026,WV,2,54057,Mineral,1995,5437,0,7432,West Virginia Secretary of State
+2026,WV,2,54061,Monongalia,17027,11149,0,28176,West Virginia Secretary of State
+2026,WV,2,54065,Morgan,1771,3894,0,5665,West Virginia Secretary of State
+2026,WV,2,54069,Ohio,5307,6683,0,11990,West Virginia Secretary of State
+2026,WV,2,54073,Pleasants,541,1307,0,1848,West Virginia Secretary of State
+2026,WV,2,54077,Preston,2669,5704,0,8373,West Virginia Secretary of State
+2026,WV,2,54083,Randolph,2620,4470,0,7090,West Virginia Secretary of State
+2026,WV,2,54085,Ritchie,479,1843,0,2322,West Virginia Secretary of State
+2026,WV,2,54091,Taylor,1558,2860,0,4418,West Virginia Secretary of State
+2026,WV,2,54093,Tucker,894,1603,0,2497,West Virginia Secretary of State
+2026,WV,2,54095,Tyler,422,1380,0,1802,West Virginia Secretary of State
+2026,WV,2,54097,Upshur,1763,3828,0,5591,West Virginia Secretary of State
+2026,WV,2,54103,Wetzel,1124,2278,0,3402,West Virginia Secretary of State
+2026,WV,2,54107,Wood,8336,14045,0,22381,West Virginia Secretary of State
 2026,WY,1,56001,Albany,7469,4495,1112,13076,Wyoming Secretary of State
 2026,WY,1,56003,Big Horn,712,2798,490,4000,Wyoming Secretary of State
 2026,WY,1,56005,Campbell,1921,7642,1219,10782,Wyoming Secretary of State

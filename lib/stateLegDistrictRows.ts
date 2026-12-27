@@ -152,6 +152,28 @@ function precinctFile(abbr: string, year: string): PrecinctFile | null {
   return fileCache.get(k)!;
 }
 
+type OwnCell = { demVotes: number; repVotes: number; othVotes: number; totalVotes: number; splitPct: number };
+const ownCache = new Map<string, Record<string, Record<string, Record<string, OwnCell>>> | null>();
+const OWN_NAME: Partial<Record<DistrictOffice, string>> = { USS: "senate", USSS: "senate-special", GOV: "governor" };
+/**
+ * 2026 U.S. Senate and governor placed from the precincts as the state reported them
+ * (data-entry/state-leg-statewide-2026-own/, scripts/statewide/build_leg_gov_senate_2026.py): the precinct file
+ * here is on the 2024 precinct layer, and a 2026 precinct spread over old ones put single districts 10 to 30%
+ * from the legislative vote cast in them. Used where the builder wrote the chamber (user decision 2026-12-26).
+ */
+function ownPlacement(abbr: string, chamber: Chamber, office: DistrictOffice): Map<string, OwnCell> | null {
+  if (!ownCache.has(abbr)) {
+    const p = join(process.cwd(), "data-entry", "state-leg-statewide-2026-own", `${abbr}.json`);
+    ownCache.set(abbr, existsSync(p) ? JSON.parse(readFileSync(p, "utf8")) : null);
+  }
+  const name = OWN_NAME[office];
+  const dists = ownCache.get(abbr)?.[chamber];
+  if (!name || !dists) return null;
+  const out = new Map<string, OwnCell>();
+  for (const [num, races] of Object.entries(dists)) if (races[name]) out.set(normalizeDistrictKey(num), races[name]);
+  return out.size ? out : null;
+}
+
 /** A precinct file's district label ("011", "10A") as an atlas key ("11"; Idaho's "10A" → "10"). */
 function toKey(code: string, keys: Set<string>): string | null {
   const p = normalizeDistrictKey(code).replace(/^0+(?=\d)/, "");
@@ -231,6 +253,9 @@ export type RowOptions = {
   byCounty?: boolean;
   /** Only these offices. */
   offices?: DistrictOffice[];
+  /** 2026 Senate and governor by the precinct file's own placement alone (the comparison copy of
+   * scripts/buildStateLegStatewide2026.ts --base). */
+  pagesPlacement?: boolean;
 };
 
 /** Each precinct of the 2024 layer → its county, whole. */
@@ -510,7 +535,17 @@ export function districtRaceRows(abbr: string, chamber: Chamber, roster: RosterE
       const presYear = nearestPres(Number(year));
       const presVotes = presYear ? precinctFile(abbr, presYear)?.offices.PRES : undefined;
 
+      const own = year === "2026" && !counties && !opts.pagesPlacement ? ownPlacement(abbr, chamber, office) : null;
       for (const [key, s] of sums) {
+        const ownCell = own?.get(key);
+        if (ownCell && ownCell.totalVotes > 0) {
+          // the same slots, placed from the reported precincts; the part that was a contest stays the same share
+          const was = s.all.dem + s.all.rep + s.all.oth;
+          const part = was > 0 ? (s.contested.dem + s.contested.rep + s.contested.oth) / was : 1;
+          s.all = { dem: ownCell.demVotes, rep: ownCell.repVotes, oth: ownCell.othVotes };
+          s.contested = { dem: ownCell.demVotes * part, rep: ownCell.repVotes * part, oth: ownCell.othVotes * part };
+          s.split = (ownCell.splitPct / 100) * ownCell.totalVotes;
+        }
         const total = s.all.dem + s.all.rep + s.all.oth;
         if (total <= 0) continue;
         const missing = s.weight > 0 ? 1 - s.weightWith / s.weight : 0;
@@ -529,7 +564,7 @@ export function districtRaceRows(abbr: string, chamber: Chamber, roster: RosterE
           coverage: +(cTotal / total).toFixed(3),
           uncontestedPres,
           splitShare: +(s.split / total).toFixed(3),
-          basis: labelled ? "votes" : "population",
+          basis: labelled || ownCell ? "votes" : "population",
           missing: +Math.max(0, missing).toFixed(3),
         };
         if (office === "USH" && s.cds.size) {

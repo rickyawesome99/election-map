@@ -1,0 +1,22 @@
+{
+ "year": 2014,
+ "st": "VT",
+ "office": "SLDL",
+ "builder": "build_results_medsl",
+ "variant": "oe",
+ "src": "openelections-2014",
+ "written": "2026-12-26T08:11:03Z",
+ "rounding": "each side to its rounded total by largest remainder",
+ "first_pid": 50000001,
+ "n": 283,
+ "shapes": 283,
+ "shapes_are_base": true,
+ "shape_source": "base precincts, by name",
+ "basis": "party",
+ "rows": {
+  "units": 555,
+  "spread": 1411,
+  "unit_names": 246,
+  "built": 283
+ }
+}

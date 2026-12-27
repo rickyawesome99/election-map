@@ -450,7 +450,7 @@ def add_new_candidates(misses, names_path, aliases_path, today):
     return added, joined, held
 
 
-FIRST_ROUND_SOURCES = {"Louisiana Secretary of State": "la_sos", "Georgia Secretary of State": "state_election_office"}
+FIRST_ROUND_SOURCES = {"Louisiana Secretary of State": "la_sos", "Georgia Secretary of State": "state_election_office", "Alaska Division of Elections": "ak_doe"}
 
 
 def stateleg_first_rounds(root):

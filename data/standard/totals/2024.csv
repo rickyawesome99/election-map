@@ -47,8 +47,12 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2024-AK-state_house-26,general,cathy-tilton,Cathy Tilton,Cathy Tilton,R,,R,7353,1,1,medsl_precinct_2024
 2024-AK-state_house-27,general,jubilee-underwood,Jubilee Underwood,Jubilee L Underwood,R,,R,3856,,1,medsl_precinct_2024
 2024-AK-state_house-27,general,david-eastman,David Eastman,David Eastman,R,,R,3660,1,,medsl_precinct_2024
-2024-AK-state_house-28,general,steve-menard,Steve Menard,Steve Menard,R,,R,3194,,1,medsl_precinct_2024
-2024-AK-state_house-28,general,elexie-moore,Elexie Moore,Elexie Moore,R,,R,3153,,,medsl_precinct_2024
+2024-AK-state_house-28,general,elexie-moore,Elexie Moore,Elexie Moore,R,,R,3243,,1,medsl_precinct_2024
+2024-AK-state_house-28,general,steve-menard,Steve Menard,Steve Menard,R,,R,3234,,,medsl_precinct_2024
+2024-AK-state_house-28,rcv_first,jessica-wright,Jessica Wright,Jessica Wright,R,,R,1997,,,ak_doe
+2024-AK-state_house-28,rcv_first,steve-menard,Steve Menard,Steve Menard,R,,R,2780,,,ak_doe
+2024-AK-state_house-28,rcv_first,elexie-moore,Elexie Moore,Elexie Moore,R,,R,2911,,,ak_doe
+2024-AK-state_house-28,rcv_first,,Write-in,Write-in,O,,O,115,,,ak_doe
 2024-AK-state_house-29,general,george-rauscher,George Rauscher,George Rauscher,R,,R,7807,1,1,medsl_precinct_2024
 2024-AK-state_house-3,general,andi-story,Andi Story,"Andrea ""Andi"" Story",D,,D,7961,1,1,medsl_precinct_2024
 2024-AK-state_house-30,general,kevin-mccabe,Kevin McCabe,Kevin J McCabe,R,,R,4731,1,1,medsl_precinct_2024
@@ -62,21 +66,39 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2024-AK-state_house-34,general,joy-cottle,Joy Cottle,"Joy ""Joy Beth"" Cottle",R,,R,3765,,,medsl_precinct_2024
 2024-AK-state_house-35,general,ashley-carrick,Ashley Carrick,Ashley E Carrick,D,,D,5047,1,1,medsl_precinct_2024
 2024-AK-state_house-35,general,ruben-mcneill,Ruben McNeill,Ruben A Jr. McNeill,R,,R,4066,,,medsl_precinct_2024
-2024-AK-state_house-36,general,becky-schwanke,Becky Schwanke,Rebecca A Schwanke,R,,R,4057,,1,medsl_precinct_2024
-2024-AK-state_house-36,general,putuuqti-kowalski,Putuuqti Kowalski,"Brandon P ""Putuuqti"" Kowalski",D,,D,3126,,,medsl_precinct_2024
+2024-AK-state_house-36,general,becky-schwanke,Becky Schwanke,Rebecca A Schwanke,R,,R,4070,,1,medsl_precinct_2024
+2024-AK-state_house-36,general,putuuqti-kowalski,Putuuqti Kowalski,"Brandon P ""Putuuqti"" Kowalski",D,,D,3155,,,medsl_precinct_2024
+2024-AK-state_house-36,rcv_first,pamela-goode,Pamela Goode,Pamela Goode,R,,R,2276,,,ak_doe
+2024-AK-state_house-36,rcv_first,putuuqti-kowalski,Putuuqti Kowalski,"Brandon P ""Putuuqti"" Kowalski",D,,D,2946,,,ak_doe
+2024-AK-state_house-36,rcv_first,james-fields-ak,James Fields,James Fields,O,,O,491,,,ak_doe
+2024-AK-state_house-36,rcv_first,becky-schwanke,Becky Schwanke,Rebecca A Schwanke,R,,R,3180,,,ak_doe
+2024-AK-state_house-36,rcv_first,,Write-in,Write-in,O,,O,23,,,ak_doe
 2024-AK-state_house-37,general,bryce-edgmon,Bryce Edgmon,Bryce Edgmon,O,,O,2748,1,1,medsl_precinct_2024
 2024-AK-state_house-37,general,darren-deacon,Darren Deacon,Darren M Deacon,O,,O,1002,,,medsl_precinct_2024
-2024-AK-state_house-38,general,nellie-jimmie,Nellie Jimmie,"Nellie D ""Unangik"" Jimmie",D,,D,1610,,1,medsl_precinct_2024
-2024-AK-state_house-38,general,cj-mccormick,CJ McCormick,Cj McCormick,D,,D,1475,1,,medsl_precinct_2024
+2024-AK-state_house-38,general,nellie-jimmie,Nellie Jimmie,"Nellie D ""Unangik"" Jimmie",D,,D,1548,,1,medsl_precinct_2024
+2024-AK-state_house-38,general,cj-mccormick,CJ McCormick,Cj McCormick,D,,D,1411,1,,medsl_precinct_2024
+2024-AK-state_house-38,rcv_first,willy-keppel,Willy Keppel,Willy Keppel,O,,O,971,,,ak_doe
+2024-AK-state_house-38,rcv_first,cj-mccormick,CJ McCormick,Cj McCormick,D,,D,1212,,,ak_doe
+2024-AK-state_house-38,rcv_first,nellie-jimmie,Nellie Jimmie,"Nellie D ""Unangik"" Jimmie",D,,D,1380,,,ak_doe
+2024-AK-state_house-38,rcv_first,victoria-sosa,Victoria Sosa,Victoria B. Sosa,D,,D,187,,,ak_doe
+2024-AK-state_house-38,rcv_first,,Write-in,Write-in,O,,O,13,,,ak_doe
 2024-AK-state_house-39,general,neal-foster,Neal Foster,Neal W Foster,D,,D,2333,1,1,medsl_precinct_2024
 2024-AK-state_house-39,general,tyler-ivanoff,Tyler Ivanoff,Tyler Ivanoff,O,,O,1670,,,medsl_precinct_2024
 2024-AK-state_house-4,general,sara-hannan,Sara Hannan,Sara Hannan,D,,D,7000,1,1,medsl_precinct_2024
-2024-AK-state_house-40,general,robyn-burke,Robyn Burke,"Robyn ""Niayuq"" Burke",D,,D,1507,,1,medsl_precinct_2024
-2024-AK-state_house-40,general,saima-chase,Saima Chase,"Saima ""Ikrik"" Chase",D,,D,991,,,medsl_precinct_2024
+2024-AK-state_house-40,general,robyn-burke,Robyn Burke,"Robyn ""Niayuq"" Burke",D,,D,1541,,1,medsl_precinct_2024
+2024-AK-state_house-40,general,saima-chase,Saima Chase,"Saima ""Ikrik"" Chase",D,,D,1008,,,medsl_precinct_2024
+2024-AK-state_house-40,rcv_first,saima-chase,Saima Chase,"Saima ""Ikrik"" Chase",D,,D,863,,,ak_doe
+2024-AK-state_house-40,rcv_first,thomas-baker,Thomas Baker,Thomas C. Baker,O,,O,731,,,ak_doe
+2024-AK-state_house-40,rcv_first,robyn-burke,Robyn Burke,"Robyn ""Niayuq"" Burke",D,,D,1417,,,ak_doe
+2024-AK-state_house-40,rcv_first,,Write-in,Write-in,O,,O,21,,,ak_doe
 2024-AK-state_house-5,general,louise-stutes,Louise Stutes,Louise B Stutes,R,,R,5445,1,1,medsl_precinct_2024
 2024-AK-state_house-5,general,leighton-radner,Leighton Radner,Leighton Radner,O,,O,1549,,,medsl_precinct_2024
-2024-AK-state_house-6,general,sarah-vance,Sarah Vance,Sarah L Vance,R,,R,5643,1,1,medsl_precinct_2024
-2024-AK-state_house-6,general,brent-johnson,Brent Johnson,Brent Johnson,O,,O,5110,,,medsl_precinct_2024
+2024-AK-state_house-6,general,sarah-vance,Sarah Vance,Sarah L Vance,R,,R,5638,1,1,medsl_precinct_2024
+2024-AK-state_house-6,general,brent-johnson,Brent Johnson,Brent Johnson,O,,O,5150,,,medsl_precinct_2024
+2024-AK-state_house-6,rcv_first,sarah-vance,Sarah Vance,Sarah L Vance,R,,R,5360,,,ak_doe
+2024-AK-state_house-6,rcv_first,brent-johnson,Brent Johnson,Brent Johnson,O,,O,4956,,,ak_doe
+2024-AK-state_house-6,rcv_first,dawson-slaughter,Dawson Slaughter,Dawson R. Slaughter,R,,R,1074,,,ak_doe
+2024-AK-state_house-6,rcv_first,,Write-in,Write-in,O,,O,27,,,ak_doe
 2024-AK-state_house-7,general,justin-ruffridge,Justin Ruffridge,Justin M Ruffridge,R,,R,4985,1,1,medsl_precinct_2024
 2024-AK-state_house-7,general,ron-gillham,Ron Gillham,"Ronald D ""Ron"" Gillham",R,,R,3398,1,,medsl_precinct_2024
 2024-AK-state_house-8,general,bill-elam,Bill Elam,Bill Elam,R,,R,4655,,1,medsl_precinct_2024
@@ -84,16 +106,28 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2024-AK-state_house-9,general,ky-holland,Ky Holland,Ky Holland,O,,O,6085,,1,medsl_precinct_2024
 2024-AK-state_house-9,general,lucy-bauer,Lucy Bauer,Lucy Bauer,R,,R,5093,,,medsl_precinct_2024
 2024-AK-state_senate-B,general,jesse-kiehl,Jesse Kiehl,Jesse Kiehl,D,,D,15508,1,1,medsl_precinct_2024
-2024-AK-state_senate-D,general,jesse-bjorkman,Jesse Bjorkman,Jesse J Bjorkman,R,,R,9735,1,1,medsl_precinct_2024
-2024-AK-state_senate-D,general,ben-carpenter,Ben Carpenter,Ben Carpenter,R,,R,8101,,,medsl_precinct_2024
-2024-AK-state_senate-F,general,james-kaufman,James Kaufman,James D Kaufman,R,,R,8637,1,1,medsl_precinct_2024
-2024-AK-state_senate-F,general,janice-park,Janice Park,Janice L Park,D,,D,7708,,,medsl_precinct_2024
+2024-AK-state_senate-D,general,jesse-bjorkman,Jesse Bjorkman,Jesse J Bjorkman,R,,R,9802,1,1,medsl_precinct_2024
+2024-AK-state_senate-D,general,ben-carpenter,Ben Carpenter,Ben Carpenter,R,,R,8114,,,medsl_precinct_2024
+2024-AK-state_senate-D,rcv_first,ben-carpenter,Ben Carpenter,Ben Carpenter,R,,R,7848,,,ak_doe
+2024-AK-state_senate-D,rcv_first,tina-wegener,Tina Wegener,Tina Wegener,D,,D,2182,,,ak_doe
+2024-AK-state_senate-D,rcv_first,jesse-bjorkman,Jesse Bjorkman,Jesse J Bjorkman,R,,R,9234,,,ak_doe
+2024-AK-state_senate-D,rcv_first,,Write-in,Write-in,O,,O,47,,,ak_doe
+2024-AK-state_senate-F,general,james-kaufman,James Kaufman,James D Kaufman,R,,R,8678,1,1,medsl_precinct_2024
+2024-AK-state_senate-F,general,janice-park,Janice Park,Janice L Park,D,,D,7744,,,medsl_precinct_2024
+2024-AK-state_senate-F,rcv_first,james-kaufman,James Kaufman,James D Kaufman,R,,R,8147,,,ak_doe
+2024-AK-state_senate-F,rcv_first,janice-park,Janice Park,Janice L Park,D,,D,7646,,,ak_doe
+2024-AK-state_senate-F,rcv_first,harold-borbridge,Harold Borbridge,Harold Borbridge,R,,R,1178,,,ak_doe
+2024-AK-state_senate-F,rcv_first,,Write-in,Write-in,O,,O,35,,,ak_doe
 2024-AK-state_senate-H,general,matt-claman,Matt Claman,Matt Claman,D,,D,9924,1,1,medsl_precinct_2024
 2024-AK-state_senate-H,general,liz-vazquez,Liz Vazquez,Liz Vazquez,R,,R,7989,,,medsl_precinct_2024
 2024-AK-state_senate-J,general,forrest-dunbar,Forrest Dunbar,Forrest Dunbar,D,,D,7292,1,1,medsl_precinct_2024
 2024-AK-state_senate-J,general,cheronda-smith,Cheronda Smith,Cheronda L Smith,O,,O,3022,,,medsl_precinct_2024
-2024-AK-state_senate-L,general,kelly-merrick,Kelly Merrick,Kelly R Merrick,R,,R,9832,1,1,medsl_precinct_2024
-2024-AK-state_senate-L,general,jared-goecker,Jared Goecker,Jared D Goecker,R,,R,7889,,,medsl_precinct_2024
+2024-AK-state_senate-L,general,kelly-merrick,Kelly Merrick,Kelly R Merrick,R,,R,9892,1,1,medsl_precinct_2024
+2024-AK-state_senate-L,general,jared-goecker,Jared Goecker,Jared D Goecker,R,,R,7939,,,medsl_precinct_2024
+2024-AK-state_senate-L,rcv_first,jared-goecker,Jared Goecker,Jared D Goecker,R,,R,7685,,,ak_doe
+2024-AK-state_senate-L,rcv_first,kelly-merrick,Kelly Merrick,Kelly R Merrick,R,,R,9050,,,ak_doe
+2024-AK-state_senate-L,rcv_first,lee-hammermeister,Lee Hammermeister,Lee E. Hammermeister,D,,D,2754,,,ak_doe
+2024-AK-state_senate-L,rcv_first,,Write-in,Write-in,O,,O,51,,,ak_doe
 2024-AK-state_senate-N,general,rob-yundt,Rob Yundt,Robert Yundt,R,,R,8163,,1,medsl_precinct_2024
 2024-AK-state_senate-N,general,david-wilson-ak,David Wilson,David S Wilson,R,,R,4525,1,,medsl_precinct_2024
 2024-AK-state_senate-N,general,stephen-wright-ak,Stephen Wright,Stephen Wright,R,,R,2619,,,medsl_precinct_2024

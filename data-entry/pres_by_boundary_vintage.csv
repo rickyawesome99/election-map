@@ -1294,19 +1294,19 @@ boundary_year,district_id,district_name,pres_year,dem_pct,rep_pct,margin,dem_vot
 2018,5402,WV-02,2020,32.78,65.4,32.62,92623,184784,282556,house_statewide_results.csv
 2018,5403,WV-03,2020,25.46,73.14,47.68,61512,176694,241586,house_statewide_results.csv
 2018,5601,WY-01,2020,26.55,69.94,43.38,73491,193559,276765,house_statewide_results.csv
-2018,3701,NC-01,2020,67.84,31.01,-36.83,269665,123258,397481,pres_on_old_lines_precinct.csv — NC SBE precinct results: 2020 US PRESIDENT joined to 2018 US HOUSE precinct labels
-2018,3702,NC-02,2020,46.96,51.27,4.31,224725,245352,478514,pres_on_old_lines_precinct.csv — NC SBE precinct results: 2020 US PRESIDENT joined to 2018 US HOUSE precinct labels
-2018,3703,NC-03,2020,38.03,60.38,22.35,144127,228821,378969,pres_on_old_lines_precinct.csv — NC SBE precinct results: 2020 US PRESIDENT joined to 2018 US HOUSE precinct labels
-2018,3704,NC-04,2020,70.66,27.52,-43.14,340076,132433,481289,pres_on_old_lines_precinct.csv — NC SBE precinct results: 2020 US PRESIDENT joined to 2018 US HOUSE precinct labels
-2018,3705,NC-05,2020,41.36,57.25,15.9,169920,235231,410875,pres_on_old_lines_precinct.csv — NC SBE precinct results: 2020 US PRESIDENT joined to 2018 US HOUSE precinct labels
-2018,3706,NC-06,2020,42.32,56.41,14.09,177301,236335,418927,pres_on_old_lines_precinct.csv — NC SBE precinct results: 2020 US PRESIDENT joined to 2018 US HOUSE precinct labels
-2018,3707,NC-07,2020,41.03,57.67,16.65,180350,253534,439596,pres_on_old_lines_precinct.csv — NC SBE precinct results: 2020 US PRESIDENT joined to 2018 US HOUSE precinct labels
-2018,3708,NC-08,2020,43.35,55.1,11.75,172046,218672,396838,pres_on_old_lines_precinct.csv — NC SBE precinct results: 2020 US PRESIDENT joined to 2018 US HOUSE precinct labels
-2018,3709,NC-09,2020,44.32,54.32,10.0,179691,220238,405426,pres_on_old_lines_precinct.csv — NC SBE precinct results: 2020 US PRESIDENT joined to 2018 US HOUSE precinct labels
-2018,3710,NC-10,2020,37.87,60.79,22.92,160029,256871,422531,pres_on_old_lines_precinct.csv — NC SBE precinct results: 2020 US PRESIDENT joined to 2018 US HOUSE precinct labels
-2018,3711,NC-11,2020,37.01,61.53,24.52,159549,265234,431057,pres_on_old_lines_precinct.csv — NC SBE precinct results: 2020 US PRESIDENT joined to 2018 US HOUSE precinct labels
-2018,3712,NC-12,2020,71.12,27.16,-43.95,313580,119771,440937,pres_on_old_lines_precinct.csv — NC SBE precinct results: 2020 US PRESIDENT joined to 2018 US HOUSE precinct labels
-2018,3713,NC-13,2020,45.75,52.81,7.06,193278,223115,422496,pres_on_old_lines_precinct.csv — NC SBE precinct results: 2020 US PRESIDENT joined to 2018 US HOUSE precinct labels
+2018,3701,NC-01,2020,67.35,31.46,-35.89,262006,122384,389007,"pres_on_old_lines_precinct.csv — NC SBE precinct-sorted results (VEST 2020 precinct file): 2020 US PRESIDENT by precinct, each precinct in the district of its 2018 US HOUSE contest"
+2018,3702,NC-02,2020,47.28,50.98,3.7,237898,256529,503153,"pres_on_old_lines_precinct.csv — NC SBE precinct-sorted results (VEST 2020 precinct file): 2020 US PRESIDENT by precinct, each precinct in the district of its 2018 US HOUSE contest"
+2018,3703,NC-03,2020,38.22,60.22,22.0,146207,230371,382548,"pres_on_old_lines_precinct.csv — NC SBE precinct-sorted results (VEST 2020 precinct file): 2020 US PRESIDENT by precinct, each precinct in the district of its 2018 US HOUSE contest"
+2018,3704,NC-04,2020,71.1,27.06,-44.04,338347,128789,475854,"pres_on_old_lines_precinct.csv — NC SBE precinct-sorted results (VEST 2020 precinct file): 2020 US PRESIDENT by precinct, each precinct in the district of its 2018 US HOUSE contest"
+2018,3705,NC-05,2020,41.37,57.24,15.88,169853,235043,410617,"pres_on_old_lines_precinct.csv — NC SBE precinct-sorted results (VEST 2020 precinct file): 2020 US PRESIDENT by precinct, each precinct in the district of its 2018 US HOUSE contest"
+2018,3706,NC-06,2020,42.8,55.93,13.13,180529,235894,421748,"pres_on_old_lines_precinct.csv — NC SBE precinct-sorted results (VEST 2020 precinct file): 2020 US PRESIDENT by precinct, each precinct in the district of its 2018 US HOUSE contest"
+2018,3707,NC-07,2020,41.2,57.51,16.32,176282,246112,427916,"pres_on_old_lines_precinct.csv — NC SBE precinct-sorted results (VEST 2020 precinct file): 2020 US PRESIDENT by precinct, each precinct in the district of its 2018 US HOUSE contest"
+2018,3708,NC-08,2020,43.56,54.89,11.33,172874,217842,396869,"pres_on_old_lines_precinct.csv — NC SBE precinct-sorted results (VEST 2020 precinct file): 2020 US PRESIDENT by precinct, each precinct in the district of its 2018 US HOUSE contest"
+2018,3709,NC-09,2020,44.65,54.0,9.36,182589,220851,408955,"pres_on_old_lines_precinct.csv — NC SBE precinct-sorted results (VEST 2020 precinct file): 2020 US PRESIDENT by precinct, each precinct in the district of its 2018 US HOUSE contest"
+2018,3710,NC-10,2020,38.15,60.51,22.36,160219,254119,419956,"pres_on_old_lines_precinct.csv — NC SBE precinct-sorted results (VEST 2020 precinct file): 2020 US PRESIDENT by precinct, each precinct in the district of its 2018 US HOUSE contest"
+2018,3711,NC-11,2020,36.78,61.77,24.98,158877,266783,431924,"pres_on_old_lines_precinct.csv — NC SBE precinct-sorted results (VEST 2020 precinct file): 2020 US PRESIDENT by precinct, each precinct in the district of its 2018 US HOUSE contest"
+2018,3712,NC-12,2020,70.83,27.44,-43.39,309456,119902,436884,"pres_on_old_lines_precinct.csv — NC SBE precinct-sorted results (VEST 2020 precinct file): 2020 US PRESIDENT by precinct, each precinct in the district of its 2018 US HOUSE contest"
+2018,3713,NC-13,2020,45.1,53.45,8.35,189155,224156,419372,"pres_on_old_lines_precinct.csv — NC SBE precinct-sorted results (VEST 2020 precinct file): 2020 US PRESIDENT by precinct, each precinct in the district of its 2018 US HOUSE contest"
 2020,201,AK-01,2020,42.77,52.83,10.06,153778,189951,359530,house_statewide_results.csv
 2020,101,AL-01,2020,35.2,63.52,28.32,117098,211330,332698,house_statewide_results.csv
 2020,102,AL-02,2020,35.2,63.59,28.39,108747,196465,308933,house_statewide_results.csv

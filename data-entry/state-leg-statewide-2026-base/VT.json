@@ -1,0 +1,1381 @@
+{
+ "house": {
+  "Addison-3": {
+   "governor": {
+    "demVotes": 1950,
+    "repVotes": 2652,
+    "othVotes": 46,
+    "totalVotes": 4648,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Addison-5": {
+   "governor": {
+    "demVotes": 1050,
+    "repVotes": 1255,
+    "othVotes": 23,
+    "totalVotes": 2328,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Addison-4": {
+   "governor": {
+    "demVotes": 2607,
+    "repVotes": 2477,
+    "othVotes": 62,
+    "totalVotes": 5146,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Addison-2": {
+   "governor": {
+    "demVotes": 1098,
+    "repVotes": 1222,
+    "othVotes": 37,
+    "totalVotes": 2357,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Orange-Washington-Addison": {
+   "governor": {
+    "demVotes": 1907,
+    "repVotes": 2221,
+    "othVotes": 65,
+    "totalVotes": 4193,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Windsor-Addison": {
+   "governor": {
+    "demVotes": 1001,
+    "repVotes": 1068,
+    "othVotes": 32,
+    "totalVotes": 2101,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Addison-1": {
+   "governor": {
+    "demVotes": 2111,
+    "repVotes": 1309,
+    "othVotes": 37,
+    "totalVotes": 3457,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Addison-Rutland": {
+   "governor": {
+    "demVotes": 768,
+    "repVotes": 1361,
+    "othVotes": 26,
+    "totalVotes": 2155,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Bennington-4": {
+   "governor": {
+    "demVotes": 1855,
+    "repVotes": 2141,
+    "othVotes": 84,
+    "totalVotes": 4080,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Bennington-2": {
+   "governor": {
+    "demVotes": 1433,
+    "repVotes": 1316,
+    "othVotes": 100,
+    "totalVotes": 2849,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Bennington-5": {
+   "governor": {
+    "demVotes": 1384,
+    "repVotes": 1532,
+    "othVotes": 128,
+    "totalVotes": 3044,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Bennington-Rutland": {
+   "governor": {
+    "demVotes": 891,
+    "repVotes": 1338,
+    "othVotes": 40,
+    "totalVotes": 2269,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Bennington-1": {
+   "governor": {
+    "demVotes": 727,
+    "repVotes": 1104,
+    "othVotes": 84,
+    "totalVotes": 1915,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Rutland-Bennington": {
+   "governor": {
+    "demVotes": 857,
+    "repVotes": 1272,
+    "othVotes": 45,
+    "totalVotes": 2174,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Bennington-3": {
+   "governor": {
+    "demVotes": 956,
+    "repVotes": 1045,
+    "othVotes": 59,
+    "totalVotes": 2060,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Windham-Windsor-Bennington": {
+   "governor": {
+    "demVotes": 992,
+    "repVotes": 1220,
+    "othVotes": 26,
+    "totalVotes": 2238,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Caledonia-1": {
+   "governor": {
+    "demVotes": 827,
+    "repVotes": 1295,
+    "othVotes": 56,
+    "totalVotes": 2178,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Essex-Caledonia": {
+   "governor": {
+    "demVotes": 597,
+    "repVotes": 1221,
+    "othVotes": 68,
+    "totalVotes": 1886,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Caledonia-Washington": {
+   "governor": {
+    "demVotes": 1081,
+    "repVotes": 1475,
+    "othVotes": 37,
+    "totalVotes": 2593,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Orange-Caledonia": {
+   "governor": {
+    "demVotes": 743,
+    "repVotes": 1296,
+    "othVotes": 63,
+    "totalVotes": 2102,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Caledonia-2": {
+   "governor": {
+    "demVotes": 855,
+    "repVotes": 1116,
+    "othVotes": 33,
+    "totalVotes": 2004,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Caledonia-Essex": {
+   "governor": {
+    "demVotes": 1429,
+    "repVotes": 2031,
+    "othVotes": 98,
+    "totalVotes": 3558,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Caledonia-3": {
+   "governor": {
+    "demVotes": 1171,
+    "repVotes": 2249,
+    "othVotes": 77,
+    "totalVotes": 3497,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Washington-Chittenden": {
+   "governor": {
+    "demVotes": 2650,
+    "repVotes": 2341,
+    "othVotes": 44,
+    "totalVotes": 5035,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Chittenden-13": {
+   "governor": {
+    "demVotes": 2925,
+    "repVotes": 1242,
+    "othVotes": 26,
+    "totalVotes": 4193,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Chittenden-14": {
+   "governor": {
+    "demVotes": 1100,
+    "repVotes": 286,
+    "othVotes": 12,
+    "totalVotes": 1398,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Chittenden-15": {
+   "governor": {
+    "demVotes": 2106,
+    "repVotes": 451,
+    "othVotes": 24,
+    "totalVotes": 2581,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Chittenden-16": {
+   "governor": {
+    "demVotes": 2530,
+    "repVotes": 460,
+    "othVotes": 23,
+    "totalVotes": 3013,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Chittenden-17": {
+   "governor": {
+    "demVotes": 1689,
+    "repVotes": 699,
+    "othVotes": 18,
+    "totalVotes": 2406,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Chittenden-18": {
+   "governor": {
+    "demVotes": 2372,
+    "repVotes": 1773,
+    "othVotes": 35,
+    "totalVotes": 4180,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Chittenden-5": {
+   "governor": {
+    "demVotes": 1263,
+    "repVotes": 1294,
+    "othVotes": 17,
+    "totalVotes": 2574,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Chittenden-19": {
+   "governor": {
+    "demVotes": 1922,
+    "repVotes": 2610,
+    "othVotes": 40,
+    "totalVotes": 4572,
+    "basis": "votes",
+    "splitPct": 100,
+    "missingPct": 0
+   }
+  },
+  "Chittenden-20": {
+   "governor": {
+    "demVotes": 1473,
+    "repVotes": 2001,
+    "othVotes": 31,
+    "totalVotes": 3505,
+    "basis": "votes",
+    "splitPct": 100,
+    "missingPct": 0
+   }
+  },
+  "Chittenden-23": {
+   "governor": {
+    "demVotes": 1977,
+    "repVotes": 2298,
+    "othVotes": 47,
+    "totalVotes": 4322,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Chittenden-24": {
+   "governor": {
+    "demVotes": 999,
+    "repVotes": 1439,
+    "othVotes": 26,
+    "totalVotes": 2464,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Chittenden-22": {
+   "governor": {
+    "demVotes": 2379,
+    "repVotes": 2194,
+    "othVotes": 46,
+    "totalVotes": 4619,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Chittenden-4": {
+   "governor": {
+    "demVotes": 1392,
+    "repVotes": 1307,
+    "othVotes": 22,
+    "totalVotes": 2721,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Chittenden-3": {
+   "governor": {
+    "demVotes": 2591,
+    "repVotes": 2586,
+    "othVotes": 34,
+    "totalVotes": 5211,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Chittenden-25": {
+   "governor": {
+    "demVotes": 901,
+    "repVotes": 1505,
+    "othVotes": 29,
+    "totalVotes": 2435,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Chittenden-Franklin": {
+   "governor": {
+    "demVotes": 1271,
+    "repVotes": 2382,
+    "othVotes": 43,
+    "totalVotes": 3696,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Grand Isle-Chittenden": {
+   "governor": {
+    "demVotes": 1711,
+    "repVotes": 3231,
+    "othVotes": 67,
+    "totalVotes": 5009,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Chittenden-1": {
+   "governor": {
+    "demVotes": 1376,
+    "repVotes": 1111,
+    "othVotes": 11,
+    "totalVotes": 2498,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Chittenden-10": {
+   "governor": {
+    "demVotes": 1178,
+    "repVotes": 964,
+    "othVotes": 22,
+    "totalVotes": 2164,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Chittenden-11": {
+   "governor": {
+    "demVotes": 1088,
+    "repVotes": 680,
+    "othVotes": 18,
+    "totalVotes": 1786,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Chittenden-12": {
+   "governor": {
+    "demVotes": 1419,
+    "repVotes": 1161,
+    "othVotes": 17,
+    "totalVotes": 2597,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Chittenden-8": {
+   "governor": {
+    "demVotes": 1105,
+    "repVotes": 1592,
+    "othVotes": 16,
+    "totalVotes": 2713,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Chittenden-9": {
+   "governor": {
+    "demVotes": 1165,
+    "repVotes": 940,
+    "othVotes": 19,
+    "totalVotes": 2124,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Chittenden-6": {
+   "governor": {
+    "demVotes": 1417,
+    "repVotes": 1282,
+    "othVotes": 20,
+    "totalVotes": 2719,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Chittenden-7": {
+   "governor": {
+    "demVotes": 1202,
+    "repVotes": 1524,
+    "othVotes": 21,
+    "totalVotes": 2747,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Chittenden-2": {
+   "governor": {
+    "demVotes": 2299,
+    "repVotes": 3199,
+    "othVotes": 50,
+    "totalVotes": 5548,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Chittenden-21": {
+   "governor": {
+    "demVotes": 2175,
+    "repVotes": 798,
+    "othVotes": 34,
+    "totalVotes": 3007,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Essex-Orleans": {
+   "governor": {
+    "demVotes": 539,
+    "repVotes": 1454,
+    "othVotes": 86,
+    "totalVotes": 2079,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Franklin-6": {
+   "governor": {
+    "demVotes": 797,
+    "repVotes": 1495,
+    "othVotes": 39,
+    "totalVotes": 2331,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Franklin-5": {
+   "governor": {
+    "demVotes": 733,
+    "repVotes": 2456,
+    "othVotes": 95,
+    "totalVotes": 3284,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Franklin-7": {
+   "governor": {
+    "demVotes": 573,
+    "repVotes": 1046,
+    "othVotes": 44,
+    "totalVotes": 1663,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Franklin-1": {
+   "governor": {
+    "demVotes": 1468,
+    "repVotes": 3030,
+    "othVotes": 63,
+    "totalVotes": 4561,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Franklin-4": {
+   "governor": {
+    "demVotes": 840,
+    "repVotes": 2553,
+    "othVotes": 88,
+    "totalVotes": 3481,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Franklin-3": {
+   "governor": {
+    "demVotes": 873,
+    "repVotes": 1017,
+    "othVotes": 47,
+    "totalVotes": 1937,
+    "basis": "votes",
+    "splitPct": 100,
+    "missingPct": 0
+   }
+  },
+  "Franklin-8": {
+   "governor": {
+    "demVotes": 507,
+    "repVotes": 855,
+    "othVotes": 32,
+    "totalVotes": 1394,
+    "basis": "votes",
+    "splitPct": 100,
+    "missingPct": 20.1
+   }
+  },
+  "Franklin-2": {
+   "governor": {
+    "demVotes": 667,
+    "repVotes": 1564,
+    "othVotes": 49,
+    "totalVotes": 2280,
+    "basis": "votes",
+    "splitPct": 100,
+    "missingPct": 0
+   }
+  },
+  "Lamoille-2": {
+   "governor": {
+    "demVotes": 1650,
+    "repVotes": 2122,
+    "othVotes": 54,
+    "totalVotes": 3826,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Lamoille-3": {
+   "governor": {
+    "demVotes": 926,
+    "repVotes": 1238,
+    "othVotes": 38,
+    "totalVotes": 2202,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Orleans-Lamoille": {
+   "governor": {
+    "demVotes": 1013,
+    "repVotes": 2660,
+    "othVotes": 86,
+    "totalVotes": 3759,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Lamoille-Washington": {
+   "governor": {
+    "demVotes": 2343,
+    "repVotes": 2295,
+    "othVotes": 81,
+    "totalVotes": 4719,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Lamoille-1": {
+   "governor": {
+    "demVotes": 935,
+    "repVotes": 1352,
+    "othVotes": 38,
+    "totalVotes": 2325,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Orange-2": {
+   "governor": {
+    "demVotes": 841,
+    "repVotes": 1212,
+    "othVotes": 36,
+    "totalVotes": 2089,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Orange-3": {
+   "governor": {
+    "demVotes": 540,
+    "repVotes": 1312,
+    "othVotes": 38,
+    "totalVotes": 1890,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Orange-1": {
+   "governor": {
+    "demVotes": 740,
+    "repVotes": 1385,
+    "othVotes": 39,
+    "totalVotes": 2164,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Windsor-Orange-2": {
+   "governor": {
+    "demVotes": 3422,
+    "repVotes": 1862,
+    "othVotes": 66,
+    "totalVotes": 5350,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Windsor-Orange-1": {
+   "governor": {
+    "demVotes": 967,
+    "repVotes": 1012,
+    "othVotes": 46,
+    "totalVotes": 2025,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Washington-Orange": {
+   "governor": {
+    "demVotes": 1334,
+    "repVotes": 3103,
+    "othVotes": 69,
+    "totalVotes": 4506,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Orleans-4": {
+   "governor": {
+    "demVotes": 994,
+    "repVotes": 1080,
+    "othVotes": 35,
+    "totalVotes": 2109,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Orleans-3": {
+   "governor": {
+    "demVotes": 550,
+    "repVotes": 1024,
+    "othVotes": 44,
+    "totalVotes": 1618,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Orleans-1": {
+   "governor": {
+    "demVotes": 534,
+    "repVotes": 1497,
+    "othVotes": 65,
+    "totalVotes": 2096,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Orleans-2": {
+   "governor": {
+    "demVotes": 499,
+    "repVotes": 904,
+    "othVotes": 49,
+    "totalVotes": 1452,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Rutland-10": {
+   "governor": {
+    "demVotes": 426,
+    "repVotes": 1131,
+    "othVotes": 42,
+    "totalVotes": 1599,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Rutland-9": {
+   "governor": {
+    "demVotes": 749,
+    "repVotes": 1116,
+    "othVotes": 39,
+    "totalVotes": 1904,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Rutland-3": {
+   "governor": {
+    "demVotes": 512,
+    "repVotes": 1154,
+    "othVotes": 37,
+    "totalVotes": 1703,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Rutland-11": {
+   "governor": {
+    "demVotes": 701,
+    "repVotes": 1471,
+    "othVotes": 28,
+    "totalVotes": 2200,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Rutland-2": {
+   "governor": {
+    "demVotes": 1202,
+    "repVotes": 2837,
+    "othVotes": 92,
+    "totalVotes": 4131,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Rutland-1": {
+   "governor": {
+    "demVotes": 547,
+    "repVotes": 1264,
+    "othVotes": 24,
+    "totalVotes": 1835,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Rutland-Windsor": {
+   "governor": {
+    "demVotes": 835,
+    "repVotes": 1394,
+    "othVotes": 50,
+    "totalVotes": 2279,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Rutland-8": {
+   "governor": {
+    "demVotes": 668,
+    "repVotes": 1451,
+    "othVotes": 36,
+    "totalVotes": 2155,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Rutland-4": {
+   "governor": {
+    "demVotes": 745,
+    "repVotes": 1392,
+    "othVotes": 32,
+    "totalVotes": 2169,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Rutland-5": {
+   "governor": {
+    "demVotes": 625,
+    "repVotes": 1135,
+    "othVotes": 42,
+    "totalVotes": 1802,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Rutland-6": {
+   "governor": {
+    "demVotes": 513,
+    "repVotes": 703,
+    "othVotes": 32,
+    "totalVotes": 1248,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Rutland-7": {
+   "governor": {
+    "demVotes": 587,
+    "repVotes": 930,
+    "othVotes": 44,
+    "totalVotes": 1561,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Washington-3": {
+   "governor": {
+    "demVotes": 1370,
+    "repVotes": 1617,
+    "othVotes": 83,
+    "totalVotes": 3070,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Washington-1": {
+   "governor": {
+    "demVotes": 1370,
+    "repVotes": 2095,
+    "othVotes": 52,
+    "totalVotes": 3517,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Washington-6": {
+   "governor": {
+    "demVotes": 1494,
+    "repVotes": 1088,
+    "othVotes": 36,
+    "totalVotes": 2618,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Washington-2": {
+   "governor": {
+    "demVotes": 2448,
+    "repVotes": 2366,
+    "othVotes": 35,
+    "totalVotes": 4849,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Washington-5": {
+   "governor": {
+    "demVotes": 1512,
+    "repVotes": 1166,
+    "othVotes": 28,
+    "totalVotes": 2706,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Washington-4": {
+   "governor": {
+    "demVotes": 3359,
+    "repVotes": 1299,
+    "othVotes": 33,
+    "totalVotes": 4691,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Windsor-Windham": {
+   "governor": {
+    "demVotes": 964,
+    "repVotes": 1266,
+    "othVotes": 59,
+    "totalVotes": 2289,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Windham-7": {
+   "governor": {
+    "demVotes": 1127,
+    "repVotes": 599,
+    "othVotes": 29,
+    "totalVotes": 1755,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Windham-8": {
+   "governor": {
+    "demVotes": 1311,
+    "repVotes": 397,
+    "othVotes": 38,
+    "totalVotes": 1746,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Windham-9": {
+   "governor": {
+    "demVotes": 1395,
+    "repVotes": 450,
+    "othVotes": 25,
+    "totalVotes": 1870,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Windham-3": {
+   "governor": {
+    "demVotes": 2204,
+    "repVotes": 1487,
+    "othVotes": 89,
+    "totalVotes": 3780,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Windham-2": {
+   "governor": {
+    "demVotes": 814,
+    "repVotes": 910,
+    "othVotes": 30,
+    "totalVotes": 1754,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Windham-4": {
+   "governor": {
+    "demVotes": 1670,
+    "repVotes": 762,
+    "othVotes": 26,
+    "totalVotes": 2458,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Windham-1": {
+   "governor": {
+    "demVotes": 1099,
+    "repVotes": 1065,
+    "othVotes": 42,
+    "totalVotes": 2206,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Windham-6": {
+   "governor": {
+    "demVotes": 844,
+    "repVotes": 1035,
+    "othVotes": 43,
+    "totalVotes": 1922,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Windham-5": {
+   "governor": {
+    "demVotes": 1388,
+    "repVotes": 748,
+    "othVotes": 34,
+    "totalVotes": 2170,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Windsor-2": {
+   "governor": {
+    "demVotes": 783,
+    "repVotes": 1444,
+    "othVotes": 67,
+    "totalVotes": 2294,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Windsor-4": {
+   "governor": {
+    "demVotes": 1147,
+    "repVotes": 1185,
+    "othVotes": 44,
+    "totalVotes": 2376,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Windsor-6": {
+   "governor": {
+    "demVotes": 2404,
+    "repVotes": 1750,
+    "othVotes": 72,
+    "totalVotes": 4226,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Windsor-1": {
+   "governor": {
+    "demVotes": 1963,
+    "repVotes": 2040,
+    "othVotes": 86,
+    "totalVotes": 4089,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Windsor-5": {
+   "governor": {
+    "demVotes": 1252,
+    "repVotes": 1149,
+    "othVotes": 33,
+    "totalVotes": 2434,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Windsor-3": {
+   "governor": {
+    "demVotes": 1353,
+    "repVotes": 2058,
+    "othVotes": 186,
+    "totalVotes": 3597,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  }
+ },
+ "senate": {
+  "Addison": {
+   "governor": {
+    "demVotes": 10532,
+    "repVotes": 10823,
+    "othVotes": 244,
+    "totalVotes": 21599,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Bennington": {
+   "governor": {
+    "demVotes": 8327,
+    "repVotes": 9608,
+    "othVotes": 519,
+    "totalVotes": 18454,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Caledonia": {
+   "governor": {
+    "demVotes": 4322,
+    "repVotes": 6074,
+    "othVotes": 249,
+    "totalVotes": 10645,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Orleans": {
+   "governor": {
+    "demVotes": 3487,
+    "repVotes": 6206,
+    "othVotes": 221,
+    "totalVotes": 9914,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Essex": {
+   "governor": {
+    "demVotes": 2640,
+    "repVotes": 6170,
+    "othVotes": 307,
+    "totalVotes": 9117,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Chittenden South East": {
+   "governor": {
+    "demVotes": 20734,
+    "repVotes": 19230,
+    "othVotes": 300,
+    "totalVotes": 40264,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Chittenden Central": {
+   "governor": {
+    "demVotes": 16631,
+    "repVotes": 9365,
+    "othVotes": 245,
+    "totalVotes": 26241,
+    "basis": "votes",
+    "splitPct": 2.7,
+    "missingPct": 0
+   }
+  },
+  "Grand Isle": {
+   "governor": {
+    "demVotes": 4363,
+    "repVotes": 6289,
+    "othVotes": 98,
+    "totalVotes": 10750,
+    "basis": "votes",
+    "splitPct": 68.5,
+    "missingPct": 0
+   }
+  },
+  "Chittenden North": {
+   "governor": {
+    "demVotes": 4176,
+    "repVotes": 7190,
+    "othVotes": 135,
+    "totalVotes": 11501,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Franklin": {
+   "governor": {
+    "demVotes": 5308,
+    "repVotes": 12536,
+    "othVotes": 422,
+    "totalVotes": 18266,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 1.9
+   }
+  },
+  "Lamoille": {
+   "governor": {
+    "demVotes": 4669,
+    "repVotes": 5801,
+    "othVotes": 167,
+    "totalVotes": 10637,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Washington": {
+   "governor": {
+    "demVotes": 16931,
+    "repVotes": 17409,
+    "othVotes": 466,
+    "totalVotes": 34806,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Orange": {
+   "governor": {
+    "demVotes": 4577,
+    "repVotes": 6269,
+    "othVotes": 190,
+    "totalVotes": 11036,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Windsor": {
+   "governor": {
+    "demVotes": 14304,
+    "repVotes": 14657,
+    "othVotes": 671,
+    "totalVotes": 29632,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Rutland": {
+   "governor": {
+    "demVotes": 8847,
+    "repVotes": 17122,
+    "othVotes": 537,
+    "totalVotes": 26506,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Windham": {
+   "governor": {
+    "demVotes": 11783,
+    "repVotes": 7299,
+    "othVotes": 361,
+    "totalVotes": 19443,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  }
+ }
+}

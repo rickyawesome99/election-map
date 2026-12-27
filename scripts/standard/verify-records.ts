@@ -59,7 +59,7 @@ function correctionFor(sectionName: string, label: string, a: string, b: string)
     }
     if (!named) return false;
     // a by-district file that prints a total and no other-votes column: a corrected "slot O" shows only as the total moved by the same amount
-    if (c.level === "district" && c.candidate === "slot O" && c.new !== "absent" && label.endsWith((c.place_id.split("@")[0].split("-").pop() ?? "").padStart(2, "0")) && label.startsWith(c.race_id.slice(0, 4))) {
+    if (c.level === "district" && c.candidate === "slot O" && c.new !== "absent" && label.endsWith((c.place_id.split("@")[0].split("-").pop() ?? "").padStart(2, "0")) && label.split(" ").includes(c.race_id.slice(0, 4))) {
       const step = Number(c.new) - Number(c.old);
       const total = /"total_votes":"(\d+)"/.exec(a)?.[1];
       if (total && step && holds(b, String(Number(total) + step))) return true;
@@ -110,6 +110,7 @@ const PAST_TOTALS = new Set([
   "2012:437159:430483", "2014:369703:353774", "2016:437664:416562", "2018:398657:388351", "2022:419363:408517", // Hawaii
   "2012:3184196:3156553", "2014:2186789:2084972", "2018:2752665:2707090", "2020:3658005:3564136", // Massachusetts
   "2016:320467:313809", "2022:291955:287100", // Vermont
+  "2012:292746:292762", // Vermont 2012: other votes from the canvassing committee report (correction C03719, on the Other line the file does not print)
   "2020:1700130:1671828", "2022:1230416:1216646", // Iowa
   "2020:828305:819183", // Maine
   "2024:1472387:1463509", // Utah
@@ -220,7 +221,27 @@ const LEG_CHANGED: Record<string, string> = {
   "WV 2024 senate 3": "2026-12-24 (stage 3): the unopposed winner is marked",
   "WV 2024 senate 17": "2026-12-24 (stage 3): the winner is marked",
   "LA 2015 house 60": "2026-12-24 (stage 3): the winner is marked (no runoff was held: the Secretary of State lists none for 21 November 2015, and Brown, first in the primary, took the seat)",
+  "AK 2022 house 11": "2026-12-26 (Alaska ranked choice): the final round is the Division of Elections' RCV report (recount where there was one), not our tabulation of the cast vote record",
+  "AK 2022 house 15": "2026-12-26 (Alaska ranked choice): the final round is the Division of Elections' RCV report (recount where there was one), not our tabulation of the cast vote record",
+  "AK 2022 house 18": "2026-12-26 (Alaska ranked choice): the final round is the Division of Elections' RCV report (recount where there was one), not our tabulation of the cast vote record",
+  "AK 2022 senate E": "2026-12-26 (Alaska ranked choice): the final round is the Division of Elections' RCV report (recount where there was one), not our tabulation of the cast vote record",
+  "AK 2024 house 6": "2026-12-26 (Alaska ranked choice): the final round is the Division of Elections' RCV report (recount where there was one), not our tabulation of the cast vote record",
+  "AK 2024 house 28": "2026-12-26 (Alaska ranked choice): the final round is the Division of Elections' RCV report (recount where there was one), not our tabulation of the cast vote record; the recount elected Moore, 3,243 to 3,234",
+  "AK 2024 house 36": "2026-12-26 (Alaska ranked choice): the final round is the Division of Elections' RCV report (recount where there was one), not our tabulation of the cast vote record",
+  "AK 2024 house 38": "2026-12-26 (Alaska ranked choice): the final round is the Division of Elections' RCV report (recount where there was one), not our tabulation of the cast vote record",
+  "AK 2024 house 40": "2026-12-26 (Alaska ranked choice): the final round is the Division of Elections' RCV report (recount where there was one), not our tabulation of the cast vote record",
+  "AK 2024 senate D": "2026-12-26 (Alaska ranked choice): the final round is the Division of Elections' RCV report (recount where there was one), not our tabulation of the cast vote record",
+  "AK 2024 senate F": "2026-12-26 (Alaska ranked choice): the final round is the Division of Elections' RCV report (recount where there was one), not our tabulation of the cast vote record",
+  "AK 2024 senate L": "2026-12-26 (Alaska ranked choice): the final round is the Division of Elections' RCV report (recount where there was one), not our tabulation of the cast vote record",
 };
+// Vermont House 2012 to 2020 (2026-12-26): the copy holds 12 groups of districts each year ("Rutland-5"); the standard holds the districts the state drew
+// ("Rutland-5-1" to "Rutland-5-4"), from the state's election archive. A group is compared as the sum of its districts: every candidate, with the same votes.
+const VT_GROUP_YEARS = new Set([2012, 2014, 2016, 2018, 2020]);
+// On the 2014 ballot, in the state's archive, and not in the copy.
+const VT_ADDED = new Set(["Loyal Ploof", "Roy Collette", "Lillith Soleil", "Dana Rushford"]);
+type VtLine = { name: string; party: string; votes: number };
+const vtParts = (districts: Record<string, unknown>, group: string) => Object.keys(districts).filter((k) => k.startsWith(`${group}-`) && /^\d+$/.test(k.slice(group.length + 1)));
+const vtLines = (list: VtLine[]) => list.map((c) => `${c.name}|${c.party}|${c.votes}`).sort();
 section("Legislative district results", (differ) => {
   let n = 0;
   const have = stateLegResults;
@@ -231,8 +252,20 @@ section("Legislative district results", (differ) => {
   for (const e of siteLeg) {
     const mine = have[e.abbr]?.[String(e.year)]?.[e.chamber];
     differ(`${e.abbr} ${e.year} ${e.chamber}: source and note`, { source: e.source, note: e.note ?? undefined }, { source: mine?.source, note: mine?.note });
-    differ(`${e.abbr} ${e.year} ${e.chamber}: districts, in order`, Object.keys(e.districts), Object.keys(mine?.districts ?? {}));
-    for (const [key, d] of Object.entries(e.districts)) { if (LEG_CHANGED[`${e.abbr} ${e.year} ${e.chamber} ${key}`]) continue; n++; differ(`${e.abbr} ${e.year} ${e.chamber} ${key}`, d, mine?.districts[key]); }
+    const now = mine?.districts ?? {};
+    const groups = e.abbr === "VT" && e.chamber === "house" && VT_GROUP_YEARS.has(Number(e.year)) ? Object.keys(e.districts).filter((k) => !now[k] && vtParts(now, k).length > 1) : [];
+    const partOf = new Map(groups.flatMap((g) => vtParts(now, g).map((k) => [k, g] as const)));
+    differ(`${e.abbr} ${e.year} ${e.chamber}: districts, in order`, Object.keys(e.districts), Object.keys(now).map((k) => partOf.get(k) ?? k).filter((k, i, all) => all.indexOf(k) === i));
+    for (const [key, d] of Object.entries(e.districts)) {
+      if (LEG_CHANGED[`${e.abbr} ${e.year} ${e.chamber} ${key}`]) continue;
+      n++;
+      if (groups.includes(key)) {
+        const split = vtParts(now, key).flatMap((k) => (now[k] as { candidates: VtLine[] }).candidates);
+        differ(`${e.abbr} ${e.year} ${e.chamber} ${key}: the candidates of its districts`, vtLines((d as { candidates: VtLine[] }).candidates), vtLines(split.filter((c) => !(Number(e.year) === 2014 && VT_ADDED.has(c.name)))));
+        continue;
+      }
+      differ(`${e.abbr} ${e.year} ${e.chamber} ${key}`, d, mine?.districts[key]);
+    }
   }
   return n;
 });
@@ -498,8 +531,9 @@ for (const [label, , name, have] of districtModules) {
     const was = districtPrints[name], now = printsOf(have);
     // President from that year's own precincts (store leg_pres_own, ranked above the overlay since 2026-12-26): a chamber
     // the store holds for the table's year is meant to differ from the fingerprint of the overlay; no other chamber may.
-    const ownYear = name === "stateLegPresByEra" ? "2016" : name === "stateLegPres2012ByEra" ? "2012" : "";
-    const ownHolds = (st: string, chamber: string) => Object.values((legPresOwnDocs()[st]?.[chamber as "house" | "senate"] ?? {}) as Record<string, Record<string, Record<string, unknown>>>).some((era) => Object.values(era).some((d) => d[ownYear]));
+    const ownYears = name === "stateLegPresByEra" ? ["2016", "2020"] : name === "stateLegPres2012ByEra" ? ["2012"] : []; // 2020 added 2026-12-26
+    const ownYear = ownYears.length ? "y" : "";
+    const ownHolds = (st: string, chamber: string) => Object.values((legPresOwnDocs()[st]?.[chamber as "house" | "senate"] ?? {}) as Record<string, Record<string, Record<string, unknown>>>).some((era) => Object.values(era).some((d) => ownYears.some((y) => d[y])));
     if (was) for (const k of new Set([...Object.keys(was), ...Object.keys(now)])) {
       n++;
       const a = was[k] as Record<string, string> | undefined, b = now[k] as Record<string, string> | undefined;

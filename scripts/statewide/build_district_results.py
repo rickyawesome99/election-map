@@ -133,8 +133,20 @@ def house_shares(st: str, year: int) -> dict[int, list] | None:
     return out
 
 
+# States whose 2026 precincts are placed by the U.S. House ballots cast in them, not by census block: North
+# Carolina's Guilford County reports part of each precinct's vote in a neighbouring district (the file's `split`
+# rows), which blocks cannot see. With blocks, districts 5, 6 and 9 miss the House race's own totals by up to
+# 14%; with the ballots they match it. Not the rule everywhere: Florida's and Alabama's 2026 files do not label
+# every precinct (tested 2026-12-26: Florida's districts move by up to 14 points).
+HOUSE_VOTE_2026 = {"NC"}
+
+
 def precinct_districts(st: str, year: int) -> tuple[dict[int, list] | None, str]:
     kind, key = lines(st, year)
+    if kind == "blocks" and key == 2026 and year == 2026 and st in HOUSE_VOTE_2026:
+        sh = house_shares(st, 2026)
+        if sh:
+            return sh, "2026 U.S. House vote by precinct"
     if kind == "blocks":
         if key == 2026:
             return block_shares(st, key), "census blocks, 2026 lines" + (" (site's district drawing)" if st in ("AL", "OH", "TN", "LA") else " (state block file)")

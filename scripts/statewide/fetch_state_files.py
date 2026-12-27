@@ -12,7 +12,10 @@ every other source. County is a name, or a five-digit FIPS where the file gives 
   ID 2022-11-08  Secretary of State canvass workbook "Statewide - County", every statewide office
   AR 2022-11-08  Secretary of State results data file: Auditor of State (precincts summed)
   GA 2025-11-04  Secretary of State export: Public Service Commission Districts 2 and 3
-  MA 2026-11-03  Secretary of the Commonwealth election statistics: Auditor, towns summed to counties
+  MA 2026-11-03  Secretary of the Commonwealth election statistics: Auditor, Attorney General, Secretary of the
+                 Commonwealth, Treasurer; towns summed to counties
+  CT 2026-11-03  Secretary of the State results site, final data files: Secretary of the State, Treasurer,
+                 Comptroller, Attorney General; towns summed to counties
   KY 2023-11-07  State Board of Elections certification (PDF, read through macOS PDFKit): the five
                  constitutional offices below governor
   OK 2022-06-28  State Election Board county export, downloaded by hand: State Auditor and Inspector
@@ -167,23 +170,53 @@ def massachusetts():
     sys.path.insert(0, str(ROOT / "scripts" / "results_2026"))
     spec.loader.exec_module(mod)
     town_county = {re.sub(r"[^a-z]", "", t.lower()): c for c, towns in mod.MA_COUNTY.items() for t in towns.split("|")}
-    text = get("https://electionstats.state.ma.us/elections/download/173521/precincts_include:0/", "MA_2026_auditor.csv").decode("utf-8-sig")
-    grid = list(csv.reader(io.StringIO(text)))
-    names, parties = grid[0], grid[1]
     rows, missing = defaultdict(int), []
-    for r in grid[2:]:
-        if not r or not r[0] or r[0].upper() == "TOTALS":
-            continue
-        county = town_county.get(re.sub(r"[^a-z]", "", r[0].lower()))
-        if not county:
-            missing.append(r[0]); continue
-        for c in range(3, len(names)):
-            if names[c] in ("Blanks", "Total Votes Cast") or not names[c]:
+    # the contest ids of the 3 November 2026 general on electionstats.state.ma.us (its search page lists them)
+    for office, eid in (("Auditor", 173521), ("Attorney General", 173520), ("Secretary of the Commonwealth", 173530), ("Treasurer", 173533)):
+        text = get(f"https://electionstats.state.ma.us/elections/download/{eid}/precincts_include:0/", f"MA_2026_{office.lower().replace(' ', '_')}.csv").decode("utf-8-sig")
+        grid = list(csv.reader(io.StringIO(text)))
+        names, parties = grid[0], grid[1]
+        for r in grid[2:]:
+            if not r or not r[0] or r[0].upper() == "TOTALS":
                 continue
-            rows[("Auditor", county, names[c], parties[c] if c < len(parties) else "")] += int((r[c] or "0").replace(",", ""))
+            county = town_county.get(re.sub(r"[^a-z]", "", r[0].lower()))
+            if not county:
+                missing.append(r[0]); continue
+            for c in range(3, len(names)):
+                if names[c] in ("Blanks", "Total Votes Cast") or not names[c]:
+                    continue
+                rows[(office, county, names[c], parties[c] if c < len(parties) else "")] += int((r[c] or "0").replace(",", ""))
     if missing:
         print("  MA towns with no county:", missing)
     write("MA", "2026-11-03", rows)
+
+
+def connecticut():
+    """Secretary of the State results site (ctemspublic.tgstg.net), the final data files of the 3 November 2026
+    election: Lookupdata.json (offices, towns, counties, candidates, parties) and Electiondata.json (votes by
+    town). A candidate on two party lines has a line per party: the lines are added under the name, with the
+    major party where one of them is. Towns are summed to counties."""
+    base = "https://ctemspublic.tgstg.net/ng-app/data/election/108/"
+    ver = json.loads(get(base + "Version.json", "CT_2026_version.json").decode("utf-8-sig"))["Version"]
+    look = json.loads(get(f"{base}{ver}/Lookupdata.json", f"CT_2026_lookup_{ver}.json").decode("utf-8-sig"))
+    data = json.loads(get(f"{base}{ver}/Electiondata.json", f"CT_2026_data_{ver}.json").decode("utf-8-sig"))
+    if data["election"]["T"] != "169 of 169":
+        raise SystemExit(f"CT: {data['election']['T']} towns reported")
+    want = {"Secretary of the State", "Treasurer", "Comptroller", "Attorney General"}
+    offices = {o["ID"]: o["NM"] for o in (list(x.values())[0] for x in look["officeList"]) if o["OT"] == "SW" and o["NM"] in want}
+    county = {t["TownID"]: look["counties"][t["CountyID"]] for t in look["countyTowns"]}
+    votes, parties = defaultdict(int), defaultdict(set)
+    for town, by_office in data["townVotes"].items():
+        for oid, lines in by_office.items():
+            if oid not in offices:
+                continue
+            for line in lines:
+                for cid, v in line.items():
+                    cand = look["candidateIds"][cid]
+                    votes[(offices[oid], county[town], cand["NM"])] += int(v["V"].replace(",", "") or 0)
+                    parties[(offices[oid], cand["NM"])].add(look["partyIds"].get(cand["P"], {}).get("CD", ""))
+    major = lambda ps: "DEM" if "D" in ps else "REP" if "R" in ps else sorted(ps)[0] if ps else ""
+    write("CT", "2026-11-03", {(o, c, n, major(parties[(o, n)])): v for (o, c, n), v in votes.items()})
 
 
 def oklahoma():
@@ -263,7 +296,7 @@ def oklahoma_2022_primary():
     write("OK", "2022-06-28", rows)
 
 
-READERS = {"OK22": oklahoma_2022_primary, "KY": kentucky, "TX": texas, "AL": alabama, "ID": idaho, "AR": arkansas, "GA": georgia, "MA": massachusetts, "OK": oklahoma}
+READERS = {"OK22": oklahoma_2022_primary, "KY": kentucky, "TX": texas, "AL": alabama, "ID": idaho, "AR": arkansas, "GA": georgia, "MA": massachusetts, "CT": connecticut, "OK": oklahoma}
 
 if __name__ == "__main__":
     for st in (sys.argv[1:] or READERS):

@@ -96,21 +96,21 @@
    },
    "6": {
     "demVotes": 0,
-    "repVotes": 5643,
-    "othVotes": 5110,
-    "totalVotes": 10753,
+    "repVotes": 5638,
+    "othVotes": 5150,
+    "totalVotes": 10788,
     "candidates": [
      {
       "name": "Sarah L Vance",
       "party": "R",
-      "votes": 5643,
+      "votes": 5638,
       "incumbent": true,
       "winner": true
      },
      {
       "name": "Brent Johnson",
       "party": "O",
-      "votes": 5110
+      "votes": 5150
      }
     ]
    },
@@ -528,20 +528,20 @@
    },
    "28": {
     "demVotes": 0,
-    "repVotes": 6347,
+    "repVotes": 6477,
     "othVotes": 0,
-    "totalVotes": 6347,
+    "totalVotes": 6477,
     "candidates": [
-     {
-      "name": "Steve Menard",
-      "party": "R",
-      "votes": 3194,
-      "winner": true
-     },
      {
       "name": "Elexie Moore",
       "party": "R",
-      "votes": 3153
+      "votes": 3243,
+      "winner": true
+     },
+     {
+      "name": "Steve Menard",
+      "party": "R",
+      "votes": 3234
      }
     ]
    },
@@ -679,21 +679,21 @@
     ]
    },
    "36": {
-    "demVotes": 3126,
-    "repVotes": 4057,
+    "demVotes": 3155,
+    "repVotes": 4070,
     "othVotes": 0,
-    "totalVotes": 7183,
+    "totalVotes": 7225,
     "candidates": [
      {
       "name": "Rebecca A Schwanke",
       "party": "R",
-      "votes": 4057,
+      "votes": 4070,
       "winner": true
      },
      {
       "name": "Brandon P \"Putuuqti\" Kowalski",
       "party": "D",
-      "votes": 3126
+      "votes": 3155
      }
     ]
    },
@@ -718,21 +718,21 @@
     ]
    },
    "38": {
-    "demVotes": 3085,
+    "demVotes": 2959,
     "repVotes": 0,
     "othVotes": 0,
-    "totalVotes": 3085,
+    "totalVotes": 2959,
     "candidates": [
      {
       "name": "Nellie D \"Unangik\" Jimmie",
       "party": "D",
-      "votes": 1610,
+      "votes": 1548,
       "winner": true
      },
      {
       "name": "Cj McCormick",
       "party": "D",
-      "votes": 1475,
+      "votes": 1411,
       "incumbent": true
      }
     ]
@@ -758,21 +758,21 @@
     ]
    },
    "40": {
-    "demVotes": 2498,
+    "demVotes": 2549,
     "repVotes": 0,
     "othVotes": 0,
-    "totalVotes": 2498,
+    "totalVotes": 2549,
     "candidates": [
      {
       "name": "Robyn \"Niayuq\" Burke",
       "party": "D",
-      "votes": 1507,
+      "votes": 1541,
       "winner": true
      },
      {
       "name": "Saima \"Ikrik\" Chase",
       "party": "D",
-      "votes": 991
+      "votes": 1008
      }
     ]
    }
@@ -799,41 +799,41 @@
    },
    "D": {
     "demVotes": 0,
-    "repVotes": 17836,
+    "repVotes": 17916,
     "othVotes": 0,
-    "totalVotes": 17836,
+    "totalVotes": 17916,
     "candidates": [
      {
       "name": "Jesse J Bjorkman",
       "party": "R",
-      "votes": 9735,
+      "votes": 9802,
       "incumbent": true,
       "winner": true
      },
      {
       "name": "Ben Carpenter",
       "party": "R",
-      "votes": 8101
+      "votes": 8114
      }
     ]
    },
    "F": {
-    "demVotes": 7708,
-    "repVotes": 8637,
+    "demVotes": 7744,
+    "repVotes": 8678,
     "othVotes": 0,
-    "totalVotes": 16345,
+    "totalVotes": 16422,
     "candidates": [
      {
       "name": "James D Kaufman",
       "party": "R",
-      "votes": 8637,
+      "votes": 8678,
       "incumbent": true,
       "winner": true
      },
      {
       "name": "Janice L Park",
       "party": "D",
-      "votes": 7708
+      "votes": 7744
      }
     ]
    },
@@ -879,21 +879,21 @@
    },
    "L": {
     "demVotes": 0,
-    "repVotes": 17721,
+    "repVotes": 17831,
     "othVotes": 0,
-    "totalVotes": 17721,
+    "totalVotes": 17831,
     "candidates": [
      {
       "name": "Kelly R Merrick",
       "party": "R",
-      "votes": 9832,
+      "votes": 9892,
       "incumbent": true,
       "winner": true
      },
      {
       "name": "Jared D Goecker",
       "party": "R",
-      "votes": 7889
+      "votes": 7939
      }
     ]
    },

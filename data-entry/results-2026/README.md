@@ -77,8 +77,20 @@ replaces the feed's write-ins when AP has one, and AP's county rows replace the 
 | `ncsbe` | NC | precinct (summed up) |
 | `mn_sos` | MN | precinct (summed up) |
 | `hi_oe` | HI | precinct (summed up; county from the House district) |
-| `il_sbe` | IL (State Senate and House of Representatives only) | state, county, from the official canvass PDF |
-| `ky_sbe` | KY (State Senate and House of Representatives only) | state, county, from the State Board's certification of vote totals (PDF) |
+| `il_sbe` | IL | state, county, from the official canvass PDF: U.S. Senate, governor, U.S. House (since 2026-12-26), State Senate and House. The attorney general, secretary of state, comptroller and treasurer pass through for `scripts/statewide/extract_2026_county.py` only |
+| `ky_sbe` | KY | state, county, from the State Board's certification of vote totals (PDF): U.S. Senate, U.S. House (since 2026-12-26), State Senate and House |
+| `co_sos` | CO | county (summed up); the certified candidate results workbook. Write-ins are named with their party. Added 2026-12-26 |
+| `clarity` (WV) | WV | precinct (summed up); the state's results site. It omits the write-in lines AP's certified count carried in three races. Added 2026-12-26 |
+| `va_elect` | VA | precinct (summed up); the Department of Elections' results CSV. A legislative seat on this ballot is a special. Added 2026-12-26 |
+| `tn_sos` | TN | precinct (summed up); the precinct workbook (no governor in it: that race stays on the certified count). Added 2026-12-26 |
+| `pa_dos` | PA | county (summed up); the results site's data address, one export per office (the user allowed this address on 2026-12-26; the front page refuses scripts). No state precinct file exists. Added 2026-12-26 |
+| `ca_sos` | CA | county (summed up); the Statement of Vote workbook. Added 2026-12-26 |
+| `totalresults` | AR, ND | state, county; the results site's JSON, read only once it says official. Added 2026-12-26 |
+| `la_sos` | LA | parish (summed up); one CSV per race. Runoffs are not read. Added 2026-12-26 |
+| `or_sos` | OR | county; the Abstract of Votes PDF; each table checked against its TOTALS line. Added 2026-12-26 |
+| `mo_sos` | MO | county; the Official Results PDF read by word position; each table checked against its Total line; Kansas City's board is added to Jackson County. Added 2026-12-26 |
+| `ms_sos` | MS | county; the Statewide Recapitulation Report PDF; U.S. Senate and U.S. House; each line checked against its TOTAL column. Added 2026-12-26 |
+| `nj_doe` | NJ | county; the Division of Elections' Official List PDFs; U.S. Senate and U.S. House; each candidate checked against the stated Total. The documents carry no write-in line. Added 2026-12-26 |
 | `results_export` | MT | state, county |
 | `clarity` | SC | precinct (summed up); one Clarity ENR detail.xml per county; the state's recount election (`CLARITY_RECOUNTS` in fetch.py) replaces SC-02, HD-27, HD-89 |
 | `wy_sos` | WY | precinct (summed up); the Secretary of State's official results zip (precinct-by-precinct workbook, each county's Total row checked). Added 2026-11-23: civicAPI had 46 uncontested legislative seats at 0 votes and no write-ins |

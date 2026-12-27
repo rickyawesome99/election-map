@@ -23,7 +23,11 @@ Stores (the file each one reads is in STORES):
   downballot_{map}      The Downballot's president by district tables (D and R votes, no total)
   pres_old_lines        president on older lines from precinct joins
   pres_2012_fl_2016     Florida, president 2012 on the 2016 lines
-  leg_pres_own          president 2012 and 2016 by legislative district on that year's lines, summed from that year's
+  leg_statewide_2026    2026 U.S. Senate and governor by legislative district on today's lines, summed from the 2026
+                        precincts (data-entry/state-leg-statewide-2026/, scripts/buildStateLegStatewide2026.ts)
+  leg_statewide_offices_2026  the tracked statewide offices of 2026 by legislative district, from the states' own
+                        precinct rows (data-entry/state-leg-statewide-offices-2026/, scripts/statewide/build_leg_district_2026.py)
+  leg_pres_own          president 2012, 2016 and 2020 by legislative district on that year's lines, summed from that year's
                         own precincts (scripts/build-state-leg-pres-own-precincts.py): ranked above the area overlay
 """
 import collections
@@ -57,6 +61,15 @@ def _letters(district_id):
     """A district id with "and", "&" and punctuation left out of the name: MA-state_senate-Bristol_&_Norfolk and ...Bristol_and_Norfolk are one."""
     st, office, name = district_id.split("-", 2)
     return f"{st}-{office}-" + re.sub(r"[^a-z0-9]", "", re.sub(r"\band\b|&", "", name.replace("_", " ").lower()))
+
+
+# One district under two names that letters alone do not join: the state's "First Plymouth & Bristol" is the
+# legislative results' "plymouthbristol-1" (the same pair lib/stateLegDistrictKey.ts joins for the pages).
+SAME_DISTRICT = {
+    "MA-state_senate-firstplymouthbristol": "MA-state_senate-plymouthbristol1",
+    "MA-state_senate-secondplymouthbristol": "MA-state_senate-plymouthbristol2",
+    "VT-state_senate-grandislechittenden": "VT-state_senate-grandisle",  # the 2012 map's Grand Isle district reached into Chittenden County
+}
 
 
 class Maps:
@@ -112,6 +125,8 @@ def _race(R, x):
     rid = C._race_for(R, x["year"], x["st"], x["office"], x["special"])
     if not rid and x["year"] == 2008 and x["office"] == "president":
         return f"2008-{x['st']}-president"  # the site holds no 2008 race lines (the county rows have the same exception)
+    if not rid and x.get("either"):  # the state's only Senate race that year is a special: the precinct file holds it as the Senate race
+        rid = C._race_for(R, x["year"], x["st"], x["office"], True)
     if not rid and x["special"]:
         base = f"{x['year']}-{x['st']}-{x['office']}"
         rid = next((base + e for e in ("-recall",) if base + e in R.race), None)
@@ -127,7 +142,8 @@ def _place_map(x, maps):
         # the same district under the list's spelling: the file writes "&" where the list has "and" (Massachusetts).
         # The file's own key is then carried (field "key"), so the file is still given back as written.
         # or hyphens where the file has commas ("Barnstable-Dukes-Nantucket").
-        place = maps.spelt.get(_letters(place), place)
+        letters = _letters(place)
+        place = maps.spelt.get(SAME_DISTRICT.get(letters, letters), place)
     if x["map_year"] == "current":
         return place, maps.latest(x["st"], office)
     if office != "house":  # a chamber's map by its first year: a seat with a staggered term first votes on it later
@@ -174,6 +190,8 @@ FORMATS = {
     "pres_old_lines": {"margin": ("rep_minus_dem_share", 2)},
     "downballot": {"margin": ("rep_minus_dem_printed", 2)},
     "pres_2012_fl_2016": {"margin": ("rep_minus_dem_printed", 2)},
+    "leg_statewide_2026": {},
+    "leg_statewide_offices_2026": {},
     "leg_pres2024": LEG, "leg_pres_era": LEG, "leg_pres2012_era": LEG, "leg_pres_redraw_extra": LEG, "leg_pres_own": LEG,
 }
 FORMAT_COLS = ["family", "column", "rule", "decimals"]
@@ -319,14 +337,14 @@ def _records(root, alias):
                    d=_int(r["dem_votes"]), r=_int(r["rep_votes"]), t=None, row=r, label="President", extra=["dem_pct", "rep_pct", "margin", "map"])
 
 
-def _leg_records(root):
+def _leg_records(root, alias=None):
     """President by state-legislative district: the 2024 figures on today's lines, and 2012 to 2024 on each map (era)."""
     for st, rel, doc in _leg_json(root, "data-entry/state-leg-pres2024"):
         for chamber in ("house", "senate"):
             for key, v in (doc.get(chamber) or {}).items():
                 yield _leg_record("leg_pres2024", rel, st, chamber, key, "current", 2024, v, {"estimated": True} if v.get("estimated") else None)
     for folder, name in (("data-entry/state-leg-pres-by-era", "leg_pres_era"), ("data-entry/state-leg-pres-redraw-extra", "leg_pres_redraw_extra"),
-                         ("data-entry/state-leg-pres-own-precincts", "leg_pres_own")):  # 2012 and 2016 summed from that year's own precincts
+                         ("data-entry/state-leg-pres-own-precincts", "leg_pres_own")):  # 2012, 2016 and 2020 summed from that year's own precincts
         for st, rel, doc in _leg_json(root, folder):
             for chamber in ("house", "senate"):
                 for era, dists in (doc.get(chamber) or {}).items():
@@ -338,6 +356,25 @@ def _leg_records(root):
                             if "splitPct" in v[year]:  # the own-precinct store: the year's own share of votes from precincts filed under two districts
                                 more = {**(more or {}), "splitPct": v[year]["splitPct"]}
                             yield _leg_record(f"{name}_{era}", rel, st, chamber, key, era, year, v[year], more)
+    # 2026 U.S. Senate and governor by legislative district on today's lines, summed from the 2026 precincts
+    # (scripts/buildStateLegStatewide2026.ts writes down what lib/stateLegDistrictRows.ts gives the pages).
+    for st, rel, doc in _leg_json(root, "data-entry/state-leg-statewide-2026"):
+        for chamber in ("house", "senate"):
+            for key, races in (doc.get(chamber) or {}).items():
+                for name, v in races.items():
+                    office = name.split("-")[0]
+                    yield dict(store="leg_statewide_2026", file=rel, year=2026, st=st, num=key, map_year="current", office=office, special=name.endswith("-special"),
+                               either=name == "senate", runoff=False, place_office=CHAMBER[chamber], d=v["demVotes"], r=v["repVotes"], t=v["totalVotes"], row={},
+                               label=name, extra=[])
+    # the tracked statewide offices of 2026 by legislative district, from the states' own precinct rows
+    # (scripts/statewide/build_leg_district_2026.py). The file's race key is the statewide files' own.
+    sw = (alias or {}).get("statewide race id") or {}
+    for st, rel, doc in _leg_json(root, "data-entry/state-leg-statewide-offices-2026"):
+        for chamber in ("house", "senate"):
+            for key, races in (doc.get(chamber) or {}).items():
+                for name, v in races.items():
+                    yield dict(store="leg_statewide_offices_2026", file=rel, year=2026, st=st, num=key, map_year="current", race_id=sw.get(name), old_race=name,
+                               runoff=False, place_office=CHAMBER[chamber], d=v["demVotes"], r=v["repVotes"], t=v["totalVotes"], row={}, label=name, extra=[])
     for st, rel, doc in _leg_json(root, "data-entry/state-leg-pres-2012-by-era"):
         for chamber in ("house", "senate"):
             for era, dists in (doc.get(chamber) or {}).items():
@@ -347,7 +384,7 @@ def _leg_records(root):
 
 def districts(root, R, maps, alias):
     """Returns (rows, carried, files, problems, lists). rows are DISTRICT_COLS lists."""
-    recs = list(_records(root, alias)) + list(_leg_records(root))
+    recs = list(_records(root, alias)) + list(_leg_records(root, alias))
     # the round a file's rows belong to: its label says runoff, or the round whose two side totals the state's rows are nearest
     sums = collections.Counter()
     for x in recs:
@@ -658,7 +695,7 @@ def roundtrip(root, stage, R, maps, alias):
     kept = {}
     for c in read_carried(folder):
         kept[(c["store"], c["race_id"], c["round"], c["place_id"], c["map"], c["field"])] = c["on_file"]
-    recs = list(_records(root, alias)) + list(_leg_records(root))
+    recs = list(_records(root, alias)) + list(_leg_records(root, alias))
     sums = collections.Counter()
     for x in recs:
         x["rid"] = _race(R, x)

@@ -1,0 +1,1524 @@
+{
+ "house": {
+  "1": {
+   "senate": {
+    "demVotes": 4172,
+    "repVotes": 9815,
+    "othVotes": 280,
+    "totalVotes": 14267,
+    "basis": "population",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "2": {
+   "senate": {
+    "demVotes": 3527,
+    "repVotes": 9632,
+    "othVotes": 229,
+    "totalVotes": 13388,
+    "basis": "population",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "3": {
+   "senate": {
+    "demVotes": 5495,
+    "repVotes": 8119,
+    "othVotes": 267,
+    "totalVotes": 13881,
+    "basis": "population",
+    "splitPct": 3.4,
+    "missingPct": 0
+   }
+  },
+  "4": {
+   "senate": {
+    "demVotes": 4313,
+    "repVotes": 8715,
+    "othVotes": 423,
+    "totalVotes": 13451,
+    "basis": "population",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "5": {
+   "senate": {
+    "demVotes": 5004,
+    "repVotes": 8880,
+    "othVotes": 301,
+    "totalVotes": 14185,
+    "basis": "population",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "6": {
+   "senate": {
+    "demVotes": 4219,
+    "repVotes": 11185,
+    "othVotes": 358,
+    "totalVotes": 15762,
+    "basis": "population",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "7": {
+   "senate": {
+    "demVotes": 7168,
+    "repVotes": 7527,
+    "othVotes": 357,
+    "totalVotes": 15052,
+    "basis": "population",
+    "splitPct": 5.7,
+    "missingPct": 0
+   }
+  },
+  "8": {
+   "senate": {
+    "demVotes": 4450,
+    "repVotes": 7775,
+    "othVotes": 281,
+    "totalVotes": 12506,
+    "basis": "population",
+    "splitPct": 3,
+    "missingPct": 0
+   }
+  },
+  "9": {
+   "senate": {
+    "demVotes": 2635,
+    "repVotes": 3781,
+    "othVotes": 115,
+    "totalVotes": 6531,
+    "basis": "population",
+    "splitPct": 7.4,
+    "missingPct": 0
+   }
+  },
+  "10": {
+   "senate": {
+    "demVotes": 5458,
+    "repVotes": 10041,
+    "othVotes": 362,
+    "totalVotes": 15861,
+    "basis": "population",
+    "splitPct": 10.9,
+    "missingPct": 0
+   }
+  },
+  "11": {
+   "senate": {
+    "demVotes": 5403,
+    "repVotes": 7745,
+    "othVotes": 360,
+    "totalVotes": 13508,
+    "basis": "population",
+    "splitPct": 3.5,
+    "missingPct": 0
+   }
+  },
+  "12": {
+   "senate": {
+    "demVotes": 3336,
+    "repVotes": 9781,
+    "othVotes": 425,
+    "totalVotes": 13542,
+    "basis": "population",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "13": {
+   "senate": {
+    "demVotes": 5009,
+    "repVotes": 7125,
+    "othVotes": 305,
+    "totalVotes": 12439,
+    "basis": "population",
+    "splitPct": 4.8,
+    "missingPct": 0
+   }
+  },
+  "14": {
+   "senate": {
+    "demVotes": 4008,
+    "repVotes": 9756,
+    "othVotes": 393,
+    "totalVotes": 14157,
+    "basis": "population",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "15": {
+   "senate": {
+    "demVotes": 3610,
+    "repVotes": 9088,
+    "othVotes": 297,
+    "totalVotes": 12995,
+    "basis": "population",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "16": {
+   "senate": {
+    "demVotes": 3568,
+    "repVotes": 8876,
+    "othVotes": 365,
+    "totalVotes": 12809,
+    "basis": "population",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "17": {
+   "senate": {
+    "demVotes": 6159,
+    "repVotes": 6466,
+    "othVotes": 172,
+    "totalVotes": 12797,
+    "basis": "population",
+    "splitPct": 1.8,
+    "missingPct": 0
+   }
+  },
+  "18": {
+   "senate": {
+    "demVotes": 3596,
+    "repVotes": 9131,
+    "othVotes": 254,
+    "totalVotes": 12981,
+    "basis": "population",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "19": {
+   "senate": {
+    "demVotes": 5409,
+    "repVotes": 8658,
+    "othVotes": 229,
+    "totalVotes": 14296,
+    "basis": "population",
+    "splitPct": 6.2,
+    "missingPct": 0
+   }
+  },
+  "20": {
+   "senate": {
+    "demVotes": 6415,
+    "repVotes": 5315,
+    "othVotes": 185,
+    "totalVotes": 11915,
+    "basis": "population",
+    "splitPct": 14.8,
+    "missingPct": 0
+   }
+  },
+  "21": {
+   "senate": {
+    "demVotes": 2856,
+    "repVotes": 11715,
+    "othVotes": 338,
+    "totalVotes": 14909,
+    "basis": "population",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "22": {
+   "senate": {
+    "demVotes": 3992,
+    "repVotes": 8764,
+    "othVotes": 289,
+    "totalVotes": 13045,
+    "basis": "population",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "23": {
+   "senate": {
+    "demVotes": 3845,
+    "repVotes": 7908,
+    "othVotes": 226,
+    "totalVotes": 11979,
+    "basis": "population",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "24": {
+   "senate": {
+    "demVotes": 3423,
+    "repVotes": 10002,
+    "othVotes": 358,
+    "totalVotes": 13783,
+    "basis": "population",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "25": {
+   "senate": {
+    "demVotes": 6139,
+    "repVotes": 6854,
+    "othVotes": 280,
+    "totalVotes": 13273,
+    "basis": "population",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "26": {
+   "senate": {
+    "demVotes": 4052,
+    "repVotes": 7575,
+    "othVotes": 262,
+    "totalVotes": 11889,
+    "basis": "population",
+    "splitPct": 9.5,
+    "missingPct": 0
+   }
+  },
+  "27": {
+   "senate": {
+    "demVotes": 4637,
+    "repVotes": 7369,
+    "othVotes": 350,
+    "totalVotes": 12356,
+    "basis": "population",
+    "splitPct": 6,
+    "missingPct": 0
+   }
+  },
+  "28": {
+   "senate": {
+    "demVotes": 7462,
+    "repVotes": 6307,
+    "othVotes": 208,
+    "totalVotes": 13977,
+    "basis": "population",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "29": {
+   "senate": {
+    "demVotes": 8079,
+    "repVotes": 7185,
+    "othVotes": 208,
+    "totalVotes": 15472,
+    "basis": "population",
+    "splitPct": 0.1,
+    "missingPct": 0
+   }
+  },
+  "30": {
+   "senate": {
+    "demVotes": 8082,
+    "repVotes": 2145,
+    "othVotes": 111,
+    "totalVotes": 10338,
+    "basis": "population",
+    "splitPct": 9,
+    "missingPct": 0
+   }
+  },
+  "31": {
+   "senate": {
+    "demVotes": 10733,
+    "repVotes": 7990,
+    "othVotes": 246,
+    "totalVotes": 18969,
+    "basis": "population",
+    "splitPct": 6.8,
+    "missingPct": 0
+   }
+  },
+  "32": {
+   "senate": {
+    "demVotes": 13029,
+    "repVotes": 6313,
+    "othVotes": 252,
+    "totalVotes": 19594,
+    "basis": "population",
+    "splitPct": 7.4,
+    "missingPct": 0
+   }
+  },
+  "33": {
+   "senate": {
+    "demVotes": 9711,
+    "repVotes": 9277,
+    "othVotes": 290,
+    "totalVotes": 19278,
+    "basis": "population",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "34": {
+   "senate": {
+    "demVotes": 16187,
+    "repVotes": 6344,
+    "othVotes": 280,
+    "totalVotes": 22811,
+    "basis": "population",
+    "splitPct": 5.5,
+    "missingPct": 0
+   }
+  },
+  "35": {
+   "senate": {
+    "demVotes": 6199,
+    "repVotes": 3661,
+    "othVotes": 142,
+    "totalVotes": 10002,
+    "basis": "population",
+    "splitPct": 8.5,
+    "missingPct": 0
+   }
+  },
+  "36": {
+   "senate": {
+    "demVotes": 8719,
+    "repVotes": 8443,
+    "othVotes": 226,
+    "totalVotes": 17388,
+    "basis": "population",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "37": {
+   "senate": {
+    "demVotes": 6302,
+    "repVotes": 5959,
+    "othVotes": 194,
+    "totalVotes": 12455,
+    "basis": "population",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "38": {
+   "senate": {
+    "demVotes": 7530,
+    "repVotes": 5067,
+    "othVotes": 188,
+    "totalVotes": 12785,
+    "basis": "population",
+    "splitPct": 0.1,
+    "missingPct": 0
+   }
+  },
+  "39": {
+   "senate": {
+    "demVotes": 7759,
+    "repVotes": 7697,
+    "othVotes": 293,
+    "totalVotes": 15749,
+    "basis": "population",
+    "splitPct": 7.9,
+    "missingPct": 0
+   }
+  },
+  "40": {
+   "senate": {
+    "demVotes": 8007,
+    "repVotes": 1633,
+    "othVotes": 119,
+    "totalVotes": 9759,
+    "basis": "population",
+    "splitPct": 14,
+    "missingPct": 0
+   }
+  },
+  "41": {
+   "senate": {
+    "demVotes": 17222,
+    "repVotes": 4371,
+    "othVotes": 242,
+    "totalVotes": 21835,
+    "basis": "population",
+    "splitPct": 6.4,
+    "missingPct": 0
+   }
+  },
+  "42": {
+   "senate": {
+    "demVotes": 10401,
+    "repVotes": 979,
+    "othVotes": 119,
+    "totalVotes": 11499,
+    "basis": "population",
+    "splitPct": 3.6,
+    "missingPct": 0
+   }
+  },
+  "43": {
+   "senate": {
+    "demVotes": 9478,
+    "repVotes": 1169,
+    "othVotes": 101,
+    "totalVotes": 10748,
+    "basis": "population",
+    "splitPct": 3.1,
+    "missingPct": 0
+   }
+  },
+  "44": {
+   "senate": {
+    "demVotes": 9888,
+    "repVotes": 2577,
+    "othVotes": 124,
+    "totalVotes": 12589,
+    "basis": "population",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "45": {
+   "senate": {
+    "demVotes": 10882,
+    "repVotes": 9730,
+    "othVotes": 277,
+    "totalVotes": 20889,
+    "basis": "population",
+    "splitPct": 3.3,
+    "missingPct": 0
+   }
+  },
+  "46": {
+   "senate": {
+    "demVotes": 9421,
+    "repVotes": 5502,
+    "othVotes": 212,
+    "totalVotes": 15135,
+    "basis": "population",
+    "splitPct": 5.9,
+    "missingPct": 0
+   }
+  },
+  "47": {
+   "senate": {
+    "demVotes": 4292,
+    "repVotes": 10053,
+    "othVotes": 539,
+    "totalVotes": 14884,
+    "basis": "population",
+    "splitPct": 1.1,
+    "missingPct": 0
+   }
+  },
+  "48": {
+   "senate": {
+    "demVotes": 11363,
+    "repVotes": 9806,
+    "othVotes": 281,
+    "totalVotes": 21450,
+    "basis": "population",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "49": {
+   "senate": {
+    "demVotes": 4645,
+    "repVotes": 10151,
+    "othVotes": 307,
+    "totalVotes": 15103,
+    "basis": "population",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "50": {
+   "senate": {
+    "demVotes": 5894,
+    "repVotes": 9875,
+    "othVotes": 410,
+    "totalVotes": 16179,
+    "basis": "population",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "51": {
+   "senate": {
+    "demVotes": 4508,
+    "repVotes": 9803,
+    "othVotes": 341,
+    "totalVotes": 14652,
+    "basis": "population",
+    "splitPct": 1.8,
+    "missingPct": 0
+   }
+  },
+  "52": {
+   "senate": {
+    "demVotes": 2702,
+    "repVotes": 9864,
+    "othVotes": 362,
+    "totalVotes": 12928,
+    "basis": "population",
+    "splitPct": 18.6,
+    "missingPct": 0
+   }
+  },
+  "53": {
+   "senate": {
+    "demVotes": 4966,
+    "repVotes": 11323,
+    "othVotes": 388,
+    "totalVotes": 16677,
+    "basis": "population",
+    "splitPct": 6.1,
+    "missingPct": 0
+   }
+  },
+  "54": {
+   "senate": {
+    "demVotes": 5113,
+    "repVotes": 9151,
+    "othVotes": 331,
+    "totalVotes": 14595,
+    "basis": "population",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "55": {
+   "senate": {
+    "demVotes": 5287,
+    "repVotes": 10508,
+    "othVotes": 532,
+    "totalVotes": 16327,
+    "basis": "population",
+    "splitPct": 4.3,
+    "missingPct": 0
+   }
+  },
+  "56": {
+   "senate": {
+    "demVotes": 8554,
+    "repVotes": 10146,
+    "othVotes": 457,
+    "totalVotes": 19157,
+    "basis": "population",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "57": {
+   "senate": {
+    "demVotes": 9093,
+    "repVotes": 6802,
+    "othVotes": 409,
+    "totalVotes": 16304,
+    "basis": "population",
+    "splitPct": 1,
+    "missingPct": 0
+   }
+  },
+  "58": {
+   "senate": {
+    "demVotes": 6565,
+    "repVotes": 10106,
+    "othVotes": 416,
+    "totalVotes": 17087,
+    "basis": "population",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "59": {
+   "senate": {
+    "demVotes": 8083,
+    "repVotes": 10368,
+    "othVotes": 409,
+    "totalVotes": 18860,
+    "basis": "population",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "60": {
+   "senate": {
+    "demVotes": 6669,
+    "repVotes": 9521,
+    "othVotes": 368,
+    "totalVotes": 16558,
+    "basis": "population",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "61": {
+   "senate": {
+    "demVotes": 3634,
+    "repVotes": 9487,
+    "othVotes": 323,
+    "totalVotes": 13444,
+    "basis": "population",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "62": {
+   "senate": {
+    "demVotes": 7175,
+    "repVotes": 8834,
+    "othVotes": 353,
+    "totalVotes": 16362,
+    "basis": "population",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "63": {
+   "senate": {
+    "demVotes": 7815,
+    "repVotes": 7478,
+    "othVotes": 395,
+    "totalVotes": 15688,
+    "basis": "population",
+    "splitPct": 8.8,
+    "missingPct": 0
+   }
+  },
+  "64": {
+   "senate": {
+    "demVotes": 6606,
+    "repVotes": 7683,
+    "othVotes": 381,
+    "totalVotes": 14670,
+    "basis": "population",
+    "splitPct": 8,
+    "missingPct": 0
+   }
+  },
+  "65": {
+   "senate": {
+    "demVotes": 6986,
+    "repVotes": 5827,
+    "othVotes": 303,
+    "totalVotes": 13116,
+    "basis": "population",
+    "splitPct": 7.5,
+    "missingPct": 0
+   }
+  },
+  "66": {
+   "senate": {
+    "demVotes": 5851,
+    "repVotes": 9434,
+    "othVotes": 362,
+    "totalVotes": 15647,
+    "basis": "population",
+    "splitPct": 4.7,
+    "missingPct": 0
+   }
+  },
+  "67": {
+   "senate": {
+    "demVotes": 8136,
+    "repVotes": 5646,
+    "othVotes": 344,
+    "totalVotes": 14126,
+    "basis": "population",
+    "splitPct": 2.9,
+    "missingPct": 0
+   }
+  },
+  "68": {
+   "senate": {
+    "demVotes": 7872,
+    "repVotes": 10049,
+    "othVotes": 434,
+    "totalVotes": 18355,
+    "basis": "population",
+    "splitPct": 0.1,
+    "missingPct": 0
+   }
+  },
+  "69": {
+   "senate": {
+    "demVotes": 5549,
+    "repVotes": 5832,
+    "othVotes": 329,
+    "totalVotes": 11710,
+    "basis": "population",
+    "splitPct": 7.7,
+    "missingPct": 0
+   }
+  },
+  "70": {
+   "senate": {
+    "demVotes": 4917,
+    "repVotes": 10358,
+    "othVotes": 521,
+    "totalVotes": 15796,
+    "basis": "population",
+    "splitPct": 3.2,
+    "missingPct": 0
+   }
+  },
+  "71": {
+   "senate": {
+    "demVotes": 3879,
+    "repVotes": 8384,
+    "othVotes": 270,
+    "totalVotes": 12533,
+    "basis": "population",
+    "splitPct": 9.2,
+    "missingPct": 0
+   }
+  },
+  "72": {
+   "senate": {
+    "demVotes": 4620,
+    "repVotes": 9294,
+    "othVotes": 435,
+    "totalVotes": 14349,
+    "basis": "population",
+    "splitPct": 1.7,
+    "missingPct": 0
+   }
+  },
+  "73": {
+   "senate": {
+    "demVotes": 6735,
+    "repVotes": 8995,
+    "othVotes": 346,
+    "totalVotes": 16076,
+    "basis": "population",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "74": {
+   "senate": {
+    "demVotes": 4915,
+    "repVotes": 9751,
+    "othVotes": 410,
+    "totalVotes": 15076,
+    "basis": "population",
+    "splitPct": 3.6,
+    "missingPct": 0
+   }
+  },
+  "75": {
+   "senate": {
+    "demVotes": 8838,
+    "repVotes": 3447,
+    "othVotes": 205,
+    "totalVotes": 12490,
+    "basis": "population",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "76": {
+   "senate": {
+    "demVotes": 11601,
+    "repVotes": 4913,
+    "othVotes": 225,
+    "totalVotes": 16739,
+    "basis": "population",
+    "splitPct": 3.1,
+    "missingPct": 0
+   }
+  },
+  "77": {
+   "senate": {
+    "demVotes": 11597,
+    "repVotes": 2752,
+    "othVotes": 178,
+    "totalVotes": 14527,
+    "basis": "population",
+    "splitPct": 3.3,
+    "missingPct": 0
+   }
+  },
+  "78": {
+   "senate": {
+    "demVotes": 4417,
+    "repVotes": 9789,
+    "othVotes": 448,
+    "totalVotes": 14654,
+    "basis": "population",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "79": {
+   "senate": {
+    "demVotes": 9443,
+    "repVotes": 4296,
+    "othVotes": 178,
+    "totalVotes": 13917,
+    "basis": "population",
+    "splitPct": 4.8,
+    "missingPct": 0
+   }
+  },
+  "80": {
+   "senate": {
+    "demVotes": 3428,
+    "repVotes": 9229,
+    "othVotes": 269,
+    "totalVotes": 12926,
+    "basis": "population",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "81": {
+   "senate": {
+    "demVotes": 6580,
+    "repVotes": 9016,
+    "othVotes": 295,
+    "totalVotes": 15891,
+    "basis": "population",
+    "splitPct": 9.7,
+    "missingPct": 0
+   }
+  },
+  "82": {
+   "senate": {
+    "demVotes": 2207,
+    "repVotes": 7390,
+    "othVotes": 200,
+    "totalVotes": 9797,
+    "basis": "population",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "83": {
+   "senate": {
+    "demVotes": 2478,
+    "repVotes": 11089,
+    "othVotes": 263,
+    "totalVotes": 13830,
+    "basis": "population",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "84": {
+   "senate": {
+    "demVotes": 3536,
+    "repVotes": 8439,
+    "othVotes": 289,
+    "totalVotes": 12264,
+    "basis": "population",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "85": {
+   "senate": {
+    "demVotes": 3364,
+    "repVotes": 9772,
+    "othVotes": 300,
+    "totalVotes": 13436,
+    "basis": "population",
+    "splitPct": 4.2,
+    "missingPct": 0
+   }
+  },
+  "86": {
+   "senate": {
+    "demVotes": 2142,
+    "repVotes": 7376,
+    "othVotes": 240,
+    "totalVotes": 9758,
+    "basis": "population",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "87": {
+   "senate": {
+    "demVotes": 2063,
+    "repVotes": 7425,
+    "othVotes": 226,
+    "totalVotes": 9714,
+    "basis": "population",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "88": {
+   "senate": {
+    "demVotes": 10008,
+    "repVotes": 7627,
+    "othVotes": 263,
+    "totalVotes": 17898,
+    "basis": "population",
+    "splitPct": 3.2,
+    "missingPct": 0
+   }
+  },
+  "89": {
+   "senate": {
+    "demVotes": 3738,
+    "repVotes": 10040,
+    "othVotes": 386,
+    "totalVotes": 14164,
+    "basis": "population",
+    "splitPct": 3.8,
+    "missingPct": 0
+   }
+  },
+  "90": {
+   "senate": {
+    "demVotes": 1984,
+    "repVotes": 8908,
+    "othVotes": 249,
+    "totalVotes": 11141,
+    "basis": "population",
+    "splitPct": 6.4,
+    "missingPct": 0
+   }
+  },
+  "91": {
+   "senate": {
+    "demVotes": 5278,
+    "repVotes": 8481,
+    "othVotes": 361,
+    "totalVotes": 14120,
+    "basis": "population",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "92": {
+   "senate": {
+    "demVotes": 3903,
+    "repVotes": 8974,
+    "othVotes": 274,
+    "totalVotes": 13151,
+    "basis": "population",
+    "splitPct": 1,
+    "missingPct": 0
+   }
+  },
+  "93": {
+   "senate": {
+    "demVotes": 9506,
+    "repVotes": 5441,
+    "othVotes": 223,
+    "totalVotes": 15170,
+    "basis": "population",
+    "splitPct": 2.8,
+    "missingPct": 0
+   }
+  },
+  "94": {
+   "senate": {
+    "demVotes": 3303,
+    "repVotes": 8741,
+    "othVotes": 406,
+    "totalVotes": 12450,
+    "basis": "population",
+    "splitPct": 0.6,
+    "missingPct": 0
+   }
+  },
+  "95": {
+   "senate": {
+    "demVotes": 4278,
+    "repVotes": 8732,
+    "othVotes": 484,
+    "totalVotes": 13494,
+    "basis": "population",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "96": {
+   "senate": {
+    "demVotes": 3368,
+    "repVotes": 8143,
+    "othVotes": 424,
+    "totalVotes": 11935,
+    "basis": "population",
+    "splitPct": 0.7,
+    "missingPct": 0
+   }
+  },
+  "97": {
+   "senate": {
+    "demVotes": 2155,
+    "repVotes": 7877,
+    "othVotes": 234,
+    "totalVotes": 10266,
+    "basis": "population",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "98": {
+   "senate": {
+    "demVotes": 4566,
+    "repVotes": 8272,
+    "othVotes": 340,
+    "totalVotes": 13178,
+    "basis": "population",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "99": {
+   "senate": {
+    "demVotes": 4806,
+    "repVotes": 7200,
+    "othVotes": 208,
+    "totalVotes": 12214,
+    "basis": "population",
+    "splitPct": 6.2,
+    "missingPct": 0
+   }
+  },
+  "100": {
+   "senate": {
+    "demVotes": 4359,
+    "repVotes": 7027,
+    "othVotes": 297,
+    "totalVotes": 11683,
+    "basis": "population",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  }
+ },
+ "senate": {
+  "1": {
+   "senate": {
+    "demVotes": 10611,
+    "repVotes": 24367,
+    "othVotes": 773,
+    "totalVotes": 35751,
+    "basis": "population",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "2": {
+   "senate": {
+    "demVotes": 13048,
+    "repVotes": 27117,
+    "othVotes": 803,
+    "totalVotes": 40968,
+    "basis": "population",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "3": {
+   "senate": {
+    "demVotes": 9302,
+    "repVotes": 16797,
+    "othVotes": 567,
+    "totalVotes": 26666,
+    "basis": "population",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "4": {
+   "senate": {
+    "demVotes": 11727,
+    "repVotes": 21644,
+    "othVotes": 996,
+    "totalVotes": 34367,
+    "basis": "population",
+    "splitPct": 1.4,
+    "missingPct": 0
+   }
+  },
+  "5": {
+   "senate": {
+    "demVotes": 8865,
+    "repVotes": 23491,
+    "othVotes": 784,
+    "totalVotes": 33140,
+    "basis": "population",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "6": {
+   "senate": {
+    "demVotes": 23855,
+    "repVotes": 23837,
+    "othVotes": 907,
+    "totalVotes": 48599,
+    "basis": "population",
+    "splitPct": 1.7,
+    "missingPct": 0
+   }
+  },
+  "7": {
+   "senate": {
+    "demVotes": 16284,
+    "repVotes": 24915,
+    "othVotes": 963,
+    "totalVotes": 42162,
+    "basis": "population",
+    "splitPct": 2.4,
+    "missingPct": 0
+   }
+  },
+  "8": {
+   "senate": {
+    "demVotes": 15335,
+    "repVotes": 22010,
+    "othVotes": 1017,
+    "totalVotes": 38362,
+    "basis": "population",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "9": {
+   "senate": {
+    "demVotes": 10668,
+    "repVotes": 20319,
+    "othVotes": 637,
+    "totalVotes": 31624,
+    "basis": "population",
+    "splitPct": 0.7,
+    "missingPct": 0
+   }
+  },
+  "10": {
+   "senate": {
+    "demVotes": 14308,
+    "repVotes": 18642,
+    "othVotes": 759,
+    "totalVotes": 33709,
+    "basis": "population",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "11": {
+   "senate": {
+    "demVotes": 14966,
+    "repVotes": 21645,
+    "othVotes": 863,
+    "totalVotes": 37474,
+    "basis": "population",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "12": {
+   "senate": {
+    "demVotes": 23823,
+    "repVotes": 25806,
+    "othVotes": 1154,
+    "totalVotes": 50783,
+    "basis": "population",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "13": {
+   "senate": {
+    "demVotes": 26298,
+    "repVotes": 9951,
+    "othVotes": 484,
+    "totalVotes": 36733,
+    "basis": "population",
+    "splitPct": 4.1,
+    "missingPct": 0
+   }
+  },
+  "14": {
+   "senate": {
+    "demVotes": 13018,
+    "repVotes": 25511,
+    "othVotes": 997,
+    "totalVotes": 39526,
+    "basis": "population",
+    "splitPct": 10.6,
+    "missingPct": 0
+   }
+  },
+  "15": {
+   "senate": {
+    "demVotes": 7746,
+    "repVotes": 27552,
+    "othVotes": 791,
+    "totalVotes": 36089,
+    "basis": "population",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "16": {
+   "senate": {
+    "demVotes": 11009,
+    "repVotes": 25752,
+    "othVotes": 716,
+    "totalVotes": 37477,
+    "basis": "population",
+    "splitPct": 1.6,
+    "missingPct": 0
+   }
+  },
+  "17": {
+   "senate": {
+    "demVotes": 18047,
+    "repVotes": 23174,
+    "othVotes": 993,
+    "totalVotes": 42214,
+    "basis": "population",
+    "splitPct": 2.2,
+    "missingPct": 0
+   }
+  },
+  "18": {
+   "senate": {
+    "demVotes": 11399,
+    "repVotes": 20820,
+    "othVotes": 956,
+    "totalVotes": 33175,
+    "basis": "population",
+    "splitPct": 0.2,
+    "missingPct": 0
+   }
+  },
+  "19": {
+   "senate": {
+    "demVotes": 34101,
+    "repVotes": 12909,
+    "othVotes": 599,
+    "totalVotes": 47609,
+    "basis": "population",
+    "splitPct": 4.9,
+    "missingPct": 0
+   }
+  },
+  "20": {
+   "senate": {
+    "demVotes": 16941,
+    "repVotes": 21330,
+    "othVotes": 1119,
+    "totalVotes": 39390,
+    "basis": "population",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "21": {
+   "senate": {
+    "demVotes": 6818,
+    "repVotes": 23711,
+    "othVotes": 685,
+    "totalVotes": 31214,
+    "basis": "population",
+    "splitPct": 2.6,
+    "missingPct": 0
+   }
+  },
+  "22": {
+   "senate": {
+    "demVotes": 20381,
+    "repVotes": 21335,
+    "othVotes": 761,
+    "totalVotes": 42477,
+    "basis": "population",
+    "splitPct": 1,
+    "missingPct": 0
+   }
+  },
+  "23": {
+   "senate": {
+    "demVotes": 19968,
+    "repVotes": 19183,
+    "othVotes": 999,
+    "totalVotes": 40150,
+    "basis": "population",
+    "splitPct": 0.9,
+    "missingPct": 0
+   }
+  },
+  "24": {
+   "senate": {
+    "demVotes": 19512,
+    "repVotes": 22739,
+    "othVotes": 1120,
+    "totalVotes": 43371,
+    "basis": "population",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "25": {
+   "senate": {
+    "demVotes": 5308,
+    "repVotes": 22790,
+    "othVotes": 760,
+    "totalVotes": 28858,
+    "basis": "population",
+    "splitPct": 1.4,
+    "missingPct": 0
+   }
+  },
+  "26": {
+   "senate": {
+    "demVotes": 30415,
+    "repVotes": 15611,
+    "othVotes": 594,
+    "totalVotes": 46620,
+    "basis": "population",
+    "splitPct": 1.4,
+    "missingPct": 0
+   }
+  },
+  "27": {
+   "senate": {
+    "demVotes": 17290,
+    "repVotes": 22733,
+    "othVotes": 952,
+    "totalVotes": 40975,
+    "basis": "population",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "28": {
+   "senate": {
+    "demVotes": 18963,
+    "repVotes": 22266,
+    "othVotes": 901,
+    "totalVotes": 42130,
+    "basis": "population",
+    "splitPct": 1.9,
+    "missingPct": 0
+   }
+  },
+  "29": {
+   "senate": {
+    "demVotes": 8858,
+    "repVotes": 22594,
+    "othVotes": 1083,
+    "totalVotes": 32535,
+    "basis": "population",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "30": {
+   "senate": {
+    "demVotes": 9463,
+    "repVotes": 23521,
+    "othVotes": 808,
+    "totalVotes": 33792,
+    "basis": "population",
+    "splitPct": 1.2,
+    "missingPct": 0
+   }
+  },
+  "31": {
+   "senate": {
+    "demVotes": 7061,
+    "repVotes": 20101,
+    "othVotes": 701,
+    "totalVotes": 27863,
+    "basis": "population",
+    "splitPct": 1.2,
+    "missingPct": 0
+   }
+  },
+  "32": {
+   "senate": {
+    "demVotes": 14305,
+    "repVotes": 21719,
+    "othVotes": 772,
+    "totalVotes": 36796,
+    "basis": "population",
+    "splitPct": 0.6,
+    "missingPct": 0
+   }
+  },
+  "33": {
+   "senate": {
+    "demVotes": 24094,
+    "repVotes": 5125,
+    "othVotes": 274,
+    "totalVotes": 29493,
+    "basis": "population",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "34": {
+   "senate": {
+    "demVotes": 21635,
+    "repVotes": 22552,
+    "othVotes": 777,
+    "totalVotes": 44964,
+    "basis": "population",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "35": {
+   "senate": {
+    "demVotes": 18862,
+    "repVotes": 6616,
+    "othVotes": 322,
+    "totalVotes": 25800,
+    "basis": "population",
+    "splitPct": 2.6,
+    "missingPct": 0
+   }
+  },
+  "36": {
+   "senate": {
+    "demVotes": 24993,
+    "repVotes": 21155,
+    "othVotes": 560,
+    "totalVotes": 46708,
+    "basis": "population",
+    "splitPct": 1.4,
+    "missingPct": 0
+   }
+  },
+  "37": {
+   "senate": {
+    "demVotes": 19267,
+    "repVotes": 11225,
+    "othVotes": 462,
+    "totalVotes": 30954,
+    "basis": "population",
+    "splitPct": 1.4,
+    "missingPct": 0
+   }
+  },
+  "38": {
+   "senate": {
+    "demVotes": 13813,
+    "repVotes": 22306,
+    "othVotes": 706,
+    "totalVotes": 36825,
+    "basis": "population",
+    "splitPct": 0.2,
+    "missingPct": 0
+   }
+  }
+ }
+}

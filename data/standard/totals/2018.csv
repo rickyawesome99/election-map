@@ -11437,12 +11437,12 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2018-VT-state_house-Bennington-1,general,nelson-brownell,Nelson Brownell,Nelson Brownell,D,,D,681,,1,klarner_slers
 2018-VT-state_house-Bennington-1,general,jim-oconnor,Jim Oconnor,Jim Oconnor,R,,R,394,,,klarner_slers
 2018-VT-state_house-Bennington-1,general,frederick-miller,Frederick Miller,Frederick Miller,O,,O,364,,,klarner_slers
-2018-VT-state_house-Bennington-2,general,mary-morrissey,Mary Morrissey,Mary A. Morrissey,R,,R,1810,1,1,klarner_slers
-2018-VT-state_house-Bennington-2,general,timothy-corcoran,Timothy Corcoran,Timothy R. Corcoran II,D,,D,1733,1,1,klarner_slers
-2018-VT-state_house-Bennington-2,general,jim-carroll-vt,Jim Carroll,Jim Carroll,D,,D,1559,,1,klarner_slers
-2018-VT-state_house-Bennington-2,general,chris-bates,Chris Bates,Chris Bates,D,,D,1328,,1,klarner_slers
-2018-VT-state_house-Bennington-2,general,kevin-hoyt,Kevin Hoyt,Kevin Hoyt,R,,R,703,,,klarner_slers
-2018-VT-state_house-Bennington-2,general,michael-stern,Michael Stern,Michael Stern,O,,O,400,,,klarner_slers
+2018-VT-state_house-Bennington-2-1,general,timothy-corcoran,Timothy Corcoran,Timothy R. Corcoran II,D,,D,1733,1,1,klarner_slers
+2018-VT-state_house-Bennington-2-1,general,chris-bates,Chris Bates,Chris Bates,D,,D,1328,,1,klarner_slers
+2018-VT-state_house-Bennington-2-1,general,kevin-hoyt,Kevin Hoyt,Kevin Hoyt,R,,R,703,,,klarner_slers
+2018-VT-state_house-Bennington-2-1,general,michael-stern,Michael Stern,Michael Stern,O,,O,400,,,klarner_slers
+2018-VT-state_house-Bennington-2-2,general,mary-morrissey,Mary Morrissey,Mary A. Morrissey,R,,R,1810,1,1,klarner_slers
+2018-VT-state_house-Bennington-2-2,general,jim-carroll-vt,Jim Carroll,Jim Carroll,D,,D,1559,,1,klarner_slers
 2018-VT-state_house-Bennington-3,general,david-durfee,David Durfee,David K. Durfee,D,,D,1394,,1,klarner_slers
 2018-VT-state_house-Bennington-4,general,kathleen-james,Kathleen James,Kathleen James,D,,D,2129,,1,klarner_slers
 2018-VT-state_house-Bennington-4,general,cynthia-browning,Cynthia Browning,Cynthia Browning,D,,D,1938,1,1,klarner_slers
@@ -11470,55 +11470,55 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2018-VT-state_house-Chittenden-2,general,kathleen-orion,Kathleen Orion,Kathleen Orion,O,,O,817,,,klarner_slers
 2018-VT-state_house-Chittenden-3,general,trevor-squirrell,Trevor Squirrell,Trevor Squirrell,D,,D,3295,1,1,klarner_slers
 2018-VT-state_house-Chittenden-3,general,george-till,George Till,George Till,D,,D,3270,1,1,klarner_slers
-2018-VT-state_house-Chittenden-4,general,mike-yantachka,Mike Yantachka,Michael Yantachka,D,,D,1925,1,1,klarner_slers
-2018-VT-state_house-Chittenden-4,general,bill-lippert,Bill Lippert,Bill Lippert,D,,D,1617,1,1,klarner_slers
-2018-VT-state_house-Chittenden-4,general,sarah-toscano,Sarah Toscano,Sarah Toscano,R,,R,700,,,klarner_slers
-2018-VT-state_house-Chittenden-5,general,kate-webb,Kate Webb,Kate Webb,D,,D,2012,1,1,klarner_slers
-2018-VT-state_house-Chittenden-5,general,jessica-brumsted,Jessica Brumsted,Jessica Brumsted,D,,D,1866,1,1,klarner_slers
-2018-VT-state_house-Chittenden-6,general,mary-sullivan,Mary Sullivan,Mary M. Sullivan,D,,D,3494,1,1,klarner_slers
-2018-VT-state_house-Chittenden-6,general,johannah-donovan,Johannah Donovan,Johannah Leddydonovan,D,,D,3372,1,1,klarner_slers
-2018-VT-state_house-Chittenden-6,general,jill-krowinski,Jill Krowinski,Jill Krowinski,D,,D,2895,1,1,klarner_slers
-2018-VT-state_house-Chittenden-6,general,carol-ode,Carol Ode,Carol Ode,D,,D,2680,1,1,klarner_slers
-2018-VT-state_house-Chittenden-6,general,curt-mccormack,Curt McCormack,Curt McCormack,D,,D,2296,1,1,klarner_slers
-2018-VT-state_house-Chittenden-6,general,selene-colburn,Selene Colburn,Selene Colburn,D,,D,2199,1,1,klarner_slers
-2018-VT-state_house-Chittenden-6,general,bob-hooper,Bob Hooper,Robert Hooper,D,,D,1999,,1,klarner_slers
-2018-VT-state_house-Chittenden-6,general,diana-gonzalez,Diana Gonzalez,Diana Gonzalez,D,,D,1949,1,1,klarner_slers
-2018-VT-state_house-Chittenden-6,general,brian-cina,Brian Cina,Brian Cina,D,,D,1936,1,1,klarner_slers
-2018-VT-state_house-Chittenden-6,general,jean-osullivan,Jean Osullivan,Jean Osullivan,D,,D,1854,1,1,klarner_slers
-2018-VT-state_house-Chittenden-6,general,kurt-wright,Kurt Wright,Kurt Wright,R,,R,1833,1,,klarner_slers
-2018-VT-state_house-Chittenden-6,general,clement-bissonnette,Clement Bissonnette,Clement Bissonnette,D,,D,1290,1,1,klarner_slers
-2018-VT-state_house-Chittenden-6,general,barbara-rachelson,Barbara Rachelson,Barbara Rachelson,D,,D,1120,1,1,klarner_slers
-2018-VT-state_house-Chittenden-7,general,ann-pugh,Ann Pugh,Ann Pugh,D,,D,2268,1,1,klarner_slers
-2018-VT-state_house-Chittenden-7,general,martin-lalonde,Martin LaLonde,Martin Lalonde,D,,D,1925,1,1,klarner_slers
-2018-VT-state_house-Chittenden-7,general,maida-townsend,Maida Townsend,Maida F. Townsend,D,,D,1710,1,1,klarner_slers
-2018-VT-state_house-Chittenden-7,general,john-killacky,John Killacky,John Killacky,D,,D,1653,,1,klarner_slers
-2018-VT-state_house-Chittenden-7,general,frank-davis-vt,Frank Davis,Frank Davis,O,,O,435,,,klarner_slers
-2018-VT-state_house-Chittenden-8,general,lori-houghton,Lori Houghton,Lori Houghton,D,,D,3013,1,1,klarner_slers
-2018-VT-state_house-Chittenden-8,general,dylan-giambatista,Dylan Giambatista,Dylan Giambatista,D,,D,2895,1,1,klarner_slers
-2018-VT-state_house-Chittenden-8,general,marybeth-redmond,Marybeth Redmond,Marybeth Redmond,D,,D,2485,,1,klarner_slers
-2018-VT-state_house-Chittenden-8,general,linda-myers,Linda Myers,Linda K. Myers,R,,R,1994,1,1,klarner_slers
-2018-VT-state_house-Chittenden-8,general,robert-bancroft,Robert Bancroft,Robert L. Bancroft,R,,R,1629,1,1,klarner_slers
-2018-VT-state_house-Chittenden-8,general,tanya-vyhovsky,Tanya Vyhovsky,Tanya Vyhovsky,D,,D,1600,,,klarner_slers
-2018-VT-state_house-Chittenden-8,general,john-brennan,John Brennan,John R. Brennan,R,,R,1448,,,klarner_slers
-2018-VT-state_house-Chittenden-9,general,pat-brennan,Pat Brennan,Patrick Brennan,R,,R,1842,1,1,klarner_slers
-2018-VT-state_house-Chittenden-9,general,sarita-austin,Sarita Austin,Sarita Austin,D,,D,1741,,1,klarner_slers
-2018-VT-state_house-Chittenden-9,general,curt-taylor,Curt Taylor,Curt Taylor,D,,D,1665,1,1,klarner_slers
-2018-VT-state_house-Chittenden-9,general,herb-downing,Herb Downing,Herb Downing,D,,D,1496,,,klarner_slers
-2018-VT-state_house-Chittenden-9,general,pam-loranger,Pam Loranger,Pam Loranger,R,,R,1465,,,klarner_slers
-2018-VT-state_house-Chittenden-9,general,seth-chase,Seth Chase,Seth Chase,D,,D,1310,,1,klarner_slers
-2018-VT-state_house-Chittenden-9,general,deserae-morin,Deserae Morin,Deserae Morin,R,,R,971,,,klarner_slers
-2018-VT-state_house-Chittenden-9,general,clark-sweeney,Clark Sweeney,Clark Sweeney,R,,R,806,,,klarner_slers
+2018-VT-state_house-Chittenden-4-1,general,mike-yantachka,Mike Yantachka,Michael Yantachka,D,,D,1925,1,1,klarner_slers
+2018-VT-state_house-Chittenden-4-2,general,bill-lippert,Bill Lippert,Bill Lippert,D,,D,1617,1,1,klarner_slers
+2018-VT-state_house-Chittenden-4-2,general,sarah-toscano,Sarah Toscano,Sarah Toscano,R,,R,700,,,klarner_slers
+2018-VT-state_house-Chittenden-5-1,general,kate-webb,Kate Webb,Kate Webb,D,,D,2012,1,1,klarner_slers
+2018-VT-state_house-Chittenden-5-2,general,jessica-brumsted,Jessica Brumsted,Jessica Brumsted,D,,D,1866,1,1,klarner_slers
+2018-VT-state_house-Chittenden-6-1,general,carol-ode,Carol Ode,Carol Ode,D,,D,2680,1,1,klarner_slers
+2018-VT-state_house-Chittenden-6-1,general,bob-hooper,Bob Hooper,Robert Hooper,D,,D,1999,,1,klarner_slers
+2018-VT-state_house-Chittenden-6-1,general,kurt-wright,Kurt Wright,Kurt Wright,R,,R,1833,1,,klarner_slers
+2018-VT-state_house-Chittenden-6-2,general,jean-osullivan,Jean Osullivan,Jean Osullivan,D,,D,1854,1,1,klarner_slers
+2018-VT-state_house-Chittenden-6-3,general,jill-krowinski,Jill Krowinski,Jill Krowinski,D,,D,2895,1,1,klarner_slers
+2018-VT-state_house-Chittenden-6-3,general,curt-mccormack,Curt McCormack,Curt McCormack,D,,D,2296,1,1,klarner_slers
+2018-VT-state_house-Chittenden-6-4,general,selene-colburn,Selene Colburn,Selene Colburn,D,,D,2199,1,1,klarner_slers
+2018-VT-state_house-Chittenden-6-4,general,brian-cina,Brian Cina,Brian Cina,D,,D,1936,1,1,klarner_slers
+2018-VT-state_house-Chittenden-6-5,general,mary-sullivan,Mary Sullivan,Mary M. Sullivan,D,,D,3494,1,1,klarner_slers
+2018-VT-state_house-Chittenden-6-5,general,johannah-donovan,Johannah Donovan,Johannah Leddydonovan,D,,D,3372,1,1,klarner_slers
+2018-VT-state_house-Chittenden-6-6,general,barbara-rachelson,Barbara Rachelson,Barbara Rachelson,D,,D,1120,1,1,klarner_slers
+2018-VT-state_house-Chittenden-6-7,general,diana-gonzalez,Diana Gonzalez,Diana Gonzalez,D,,D,1949,1,1,klarner_slers
+2018-VT-state_house-Chittenden-6-7,general,clement-bissonnette,Clement Bissonnette,Clement Bissonnette,D,,D,1290,1,1,klarner_slers
+2018-VT-state_house-Chittenden-7-1,general,martin-lalonde,Martin LaLonde,Martin Lalonde,D,,D,1925,1,1,klarner_slers
+2018-VT-state_house-Chittenden-7-2,general,ann-pugh,Ann Pugh,Ann Pugh,D,,D,2268,1,1,klarner_slers
+2018-VT-state_house-Chittenden-7-3,general,john-killacky,John Killacky,John Killacky,D,,D,1653,,1,klarner_slers
+2018-VT-state_house-Chittenden-7-3,general,frank-davis-vt,Frank Davis,Frank Davis,O,,O,435,,,klarner_slers
+2018-VT-state_house-Chittenden-7-4,general,maida-townsend,Maida Townsend,Maida F. Townsend,D,,D,1710,1,1,klarner_slers
+2018-VT-state_house-Chittenden-8-1,general,marybeth-redmond,Marybeth Redmond,Marybeth Redmond,D,,D,2485,,1,klarner_slers
+2018-VT-state_house-Chittenden-8-1,general,linda-myers,Linda Myers,Linda K. Myers,R,,R,1994,1,1,klarner_slers
+2018-VT-state_house-Chittenden-8-1,general,tanya-vyhovsky,Tanya Vyhovsky,Tanya Vyhovsky,D,,D,1600,,,klarner_slers
+2018-VT-state_house-Chittenden-8-2,general,lori-houghton,Lori Houghton,Lori Houghton,D,,D,3013,1,1,klarner_slers
+2018-VT-state_house-Chittenden-8-2,general,dylan-giambatista,Dylan Giambatista,Dylan Giambatista,D,,D,2895,1,1,klarner_slers
+2018-VT-state_house-Chittenden-8-2,general,john-brennan,John Brennan,John R. Brennan,R,,R,1448,,,klarner_slers
+2018-VT-state_house-Chittenden-8-3,general,robert-bancroft,Robert Bancroft,Robert L. Bancroft,R,,R,1629,1,1,klarner_slers
+2018-VT-state_house-Chittenden-9-1,general,curt-taylor,Curt Taylor,Curt Taylor,D,,D,1665,1,1,klarner_slers
+2018-VT-state_house-Chittenden-9-1,general,seth-chase,Seth Chase,Seth Chase,D,,D,1310,,1,klarner_slers
+2018-VT-state_house-Chittenden-9-1,general,deserae-morin,Deserae Morin,Deserae Morin,R,,R,971,,,klarner_slers
+2018-VT-state_house-Chittenden-9-1,general,clark-sweeney,Clark Sweeney,Clark Sweeney,R,,R,806,,,klarner_slers
+2018-VT-state_house-Chittenden-9-2,general,pat-brennan,Pat Brennan,Patrick Brennan,R,,R,1842,1,1,klarner_slers
+2018-VT-state_house-Chittenden-9-2,general,sarita-austin,Sarita Austin,Sarita Austin,D,,D,1741,,1,klarner_slers
+2018-VT-state_house-Chittenden-9-2,general,herb-downing,Herb Downing,Herb Downing,D,,D,1496,,,klarner_slers
+2018-VT-state_house-Chittenden-9-2,general,pam-loranger,Pam Loranger,Pam Loranger,R,,R,1465,,,klarner_slers
 2018-VT-state_house-Essex-Caledonia,general,connie-quimby,Connie Quimby,Connie Quimby,R,,R,1084,1,1,klarner_slers
 2018-VT-state_house-Franklin-1,general,carl-rosenquist,Carl Rosenquist,Carl Rosenquist,R,,R,1297,1,1,klarner_slers
 2018-VT-state_house-Franklin-1,general,edward-simon,Edward Simon,Edward Simon,D,,D,749,,,klarner_slers
 2018-VT-state_house-Franklin-2,general,barbara-murphy,Barbara Murphy,Barbara Smithmurphy,O,,O,1079,1,1,klarner_slers
 2018-VT-state_house-Franklin-2,general,mary-beerworth,Mary Beerworth,Mary Beerworth,R,,R,961,,,klarner_slers
-2018-VT-state_house-Franklin-3,general,casey-toof,Casey Toof,Casey Toof,R,,R,1465,,1,klarner_slers
-2018-VT-state_house-Franklin-3,general,mike-mccarthy,Mike McCarthy,Mike McCarthy,D,,D,1370,,1,klarner_slers
-2018-VT-state_house-Franklin-3,general,kate-larose,Kate Larose,Kate Larose,D,,D,1338,,,klarner_slers
-2018-VT-state_house-Franklin-3,general,lynn-dickinson,Lynn Dickinson,Eileen Dickinson,R,,R,1215,1,1,klarner_slers
-2018-VT-state_house-Franklin-3,general,james-fitzgerald,James Fitzgerald,James B. Fitzgerald,R,,R,1106,,,klarner_slers
-2018-VT-state_house-Franklin-3,general,david-mcwilliams,David McWilliams,David McWilliams,O,,O,560,,,klarner_slers
+2018-VT-state_house-Franklin-3-1,general,casey-toof,Casey Toof,Casey Toof,R,,R,1465,,1,klarner_slers
+2018-VT-state_house-Franklin-3-1,general,mike-mccarthy,Mike McCarthy,Mike McCarthy,D,,D,1370,,1,klarner_slers
+2018-VT-state_house-Franklin-3-1,general,kate-larose,Kate Larose,Kate Larose,D,,D,1338,,,klarner_slers
+2018-VT-state_house-Franklin-3-1,general,james-fitzgerald,James Fitzgerald,James B. Fitzgerald,R,,R,1106,,,klarner_slers
+2018-VT-state_house-Franklin-3-2,general,lynn-dickinson,Lynn Dickinson,Eileen Dickinson,R,,R,1215,1,1,klarner_slers
+2018-VT-state_house-Franklin-3-2,general,david-mcwilliams,David McWilliams,David McWilliams,O,,O,560,,,klarner_slers
 2018-VT-state_house-Franklin-4,general,brian-savage,Brian Savage,Brian K. Savage,R,,R,1793,1,1,klarner_slers
 2018-VT-state_house-Franklin-4,general,marianna-gamache,Marianna Gamache,Marianna Gamache,R,,R,1486,1,1,klarner_slers
 2018-VT-state_house-Franklin-4,general,nicholas-brosseau,Nicholas Brosseau,Nicholas Brosseau,D,,D,1053,,,klarner_slers
@@ -11572,12 +11572,12 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2018-VT-state_house-Rutland-3,general,robert-helm,Robert Helm,Robert Helm,R,,R,1695,1,1,klarner_slers
 2018-VT-state_house-Rutland-3,general,robert-richards,Robert Richards,Robert J. Richards,O,,O,1240,,,klarner_slers
 2018-VT-state_house-Rutland-4,general,thomas-terenzini,Thomas Terenzini,Thomas Terenzini,R,,R,1427,1,1,klarner_slers
-2018-VT-state_house-Rutland-5,general,larry-cupoli,Larry Cupoli,Larry Cupoli,R,,R,1206,1,1,klarner_slers
-2018-VT-state_house-Rutland-5,general,peter-fagan,Peter Fagan,Peter J. Fagan,R,,R,1137,1,1,klarner_slers
-2018-VT-state_house-Rutland-5,general,william-notte,William Notte,William Notte,D,,D,785,,1,klarner_slers
-2018-VT-state_house-Rutland-5,general,mary-howard,Mary Howard,Mary E. Howard,D,,D,707,1,1,klarner_slers
-2018-VT-state_house-Rutland-5,general,heather-juliussen-stevenson,Heather Juliussen-Stevenson,Heather Juliussen-Stevenson,D,,D,652,,,klarner_slers
-2018-VT-state_house-Rutland-5,general,jacqueline-fleck,Jacqueline Fleck,Jacqueline Fleck,R,,R,532,,,klarner_slers
+2018-VT-state_house-Rutland-5-1,general,peter-fagan,Peter Fagan,Peter J. Fagan,R,,R,1137,1,1,klarner_slers
+2018-VT-state_house-Rutland-5-1,general,heather-juliussen-stevenson,Heather Juliussen-Stevenson,Heather Juliussen-Stevenson,D,,D,652,,,klarner_slers
+2018-VT-state_house-Rutland-5-2,general,larry-cupoli,Larry Cupoli,Larry Cupoli,R,,R,1206,1,1,klarner_slers
+2018-VT-state_house-Rutland-5-3,general,mary-howard,Mary Howard,Mary E. Howard,D,,D,707,1,1,klarner_slers
+2018-VT-state_house-Rutland-5-4,general,william-notte,William Notte,William Notte,D,,D,785,,1,klarner_slers
+2018-VT-state_house-Rutland-5-4,general,jacqueline-fleck,Jacqueline Fleck,Jacqueline Fleck,R,,R,532,,,klarner_slers
 2018-VT-state_house-Rutland-6,general,charles-shaw,Charles Shaw,Charles Shaw,R,,R,1702,1,1,klarner_slers
 2018-VT-state_house-Rutland-6,general,stephanie-jerome,Stephanie Jerome,Stephanie Jerome,D,,D,1553,,1,klarner_slers
 2018-VT-state_house-Rutland-6,general,seth-hopkins,Seth Hopkins,Seth Hopkins,R,,R,1272,,,klarner_slers
@@ -11615,9 +11615,9 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2018-VT-state_house-Washington-Chittenden,general,tom-stevens,Tom Stevens,Thomas Stevens,D,,D,3101,1,1,klarner_slers
 2018-VT-state_house-Windham-1,general,sara-coffey,Sara Coffey,Sara Coffey,D,,D,1256,,1,klarner_slers
 2018-VT-state_house-Windham-1,general,patrick-gilligan,Patrick Gilligan,Patrick Gilligan,R,,R,665,,,klarner_slers
-2018-VT-state_house-Windham-2,general,tristan-toleno,Tristan Toleno,Tristan Toleno,D,,D,1530,1,1,klarner_slers
-2018-VT-state_house-Windham-2,general,mollie-burke,Mollie Burke,Mollie S. Burke,D,,D,1491,1,1,klarner_slers
-2018-VT-state_house-Windham-2,general,emilie-kornheiser,Emilie Kornheiser,Emilie Kornheiser,D,,D,1473,,1,klarner_slers
+2018-VT-state_house-Windham-2-1,general,emilie-kornheiser,Emilie Kornheiser,Emilie Kornheiser,D,,D,1473,,1,klarner_slers
+2018-VT-state_house-Windham-2-2,general,mollie-burke,Mollie Burke,Mollie S. Burke,D,,D,1491,1,1,klarner_slers
+2018-VT-state_house-Windham-2-3,general,tristan-toleno,Tristan Toleno,Tristan Toleno,D,,D,1530,1,1,klarner_slers
 2018-VT-state_house-Windham-3,general,carolyn-partridge,Carolyn Partridge,Carolyn W. Partridge,D,,D,1921,1,1,klarner_slers
 2018-VT-state_house-Windham-3,general,matthew-trieber,Matthew Trieber,Matthew A. Trieber,D,,D,1821,1,1,klarner_slers
 2018-VT-state_house-Windham-4,general,mike-mrowicki,Mike Mrowicki,Mike Mrowicki,D,,D,2787,1,1,klarner_slers
@@ -11628,14 +11628,14 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2018-VT-state_house-Windsor-1,general,zachariah-ralph,Zachariah Ralph,Zachariah Ralph,D,,D,2040,,1,klarner_slers
 2018-VT-state_house-Windsor-1,general,wesley-raney,Wesley Raney,Wesley Raney,R,,R,1152,,,klarner_slers
 2018-VT-state_house-Windsor-2,general,annmarie-christensen,Annmarie Christensen,Annmarie Christensen,D,,D,1206,1,1,klarner_slers
-2018-VT-state_house-Windsor-3,general,alice-emmons,Alice Emmons,Alice M. Emmons,D,,D,1471,1,1,klarner_slers
-2018-VT-state_house-Windsor-3,general,thomas-bock,Thomas Bock,Thomas A. Bock,D,,D,1351,1,1,klarner_slers
-2018-VT-state_house-Windsor-3,general,robert-forguites,Robert Forguites,Robert Forguites,D,,D,1291,1,1,klarner_slers
-2018-VT-state_house-Windsor-3,general,elizabeth-gray,Elizabeth Gray,Elizabeth Gray,R,,R,1138,,,klarner_slers
-2018-VT-state_house-Windsor-3,general,george-mcnaughton,George McNaughton,George T. McNaughton,O,,O,775,,,klarner_slers
-2018-VT-state_house-Windsor-4,general,rebecca-white,Rebecca White,Rebecca White,D,,D,2315,,1,klarner_slers
-2018-VT-state_house-Windsor-4,general,kevin-christie,Kevin Christie,Kevin Christie,D,,D,2309,1,1,klarner_slers
-2018-VT-state_house-Windsor-4,general,randall-szott,Randall Szott,Randall Szott,D,,D,1686,,1,klarner_slers
+2018-VT-state_house-Windsor-3-1,general,thomas-bock,Thomas Bock,Thomas A. Bock,D,,D,1351,1,1,klarner_slers
+2018-VT-state_house-Windsor-3-2,general,alice-emmons,Alice Emmons,Alice M. Emmons,D,,D,1471,1,1,klarner_slers
+2018-VT-state_house-Windsor-3-2,general,robert-forguites,Robert Forguites,Robert Forguites,D,,D,1291,1,1,klarner_slers
+2018-VT-state_house-Windsor-3-2,general,elizabeth-gray,Elizabeth Gray,Elizabeth Gray,R,,R,1138,,,klarner_slers
+2018-VT-state_house-Windsor-3-2,general,george-mcnaughton,George McNaughton,George T. McNaughton,O,,O,775,,,klarner_slers
+2018-VT-state_house-Windsor-4-1,general,randall-szott,Randall Szott,Randall Szott,D,,D,1686,,1,klarner_slers
+2018-VT-state_house-Windsor-4-2,general,rebecca-white,Rebecca White,Rebecca White,D,,D,2315,,1,klarner_slers
+2018-VT-state_house-Windsor-4-2,general,kevin-christie,Kevin Christie,Kevin Christie,D,,D,2309,1,1,klarner_slers
 2018-VT-state_house-Windsor-5,general,charlie-kimbell,Charlie Kimbell,Charlie Kimbell,D,,D,1953,1,1,klarner_slers
 2018-VT-state_house-Windsororange-1,general,john-o-brien,John O'Brien,John Obrien,D,,D,1157,,1,klarner_slers
 2018-VT-state_house-Windsororange-1,general,david-ainsworth,David Ainsworth,David M. Ainsworth,R,,R,684,1,,klarner_slers

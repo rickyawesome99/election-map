@@ -342,6 +342,68 @@ def wisconsin_districts(meta: dict, pids: list[int]) -> dict[str, list[str]]:
     return out
 
 
+def new_york_districts(meta: dict, pids: list[int]) -> tuple[dict[str, list[str]], int]:
+    """District of every New York precinct for the U.S. House, state Senate and Assembly.
+
+    New York City: the Board of Elections' own results by election district (new_york_city_2024.py, which writes the table read
+    here). The file names the city's precincts "AD 77 ED 1" (a few hold two: "AD 87 EDs 33 & 36"); a precinct whose election
+    districts are not all in one district keeps a blank.
+
+    Everywhere else, and a city precinct the Board's files do not settle: the district columns the precinct file itself carries
+    (Congress, Senate, Assembly), as Wisconsin's unnamed wards take the ward file's. Measured 2026-12-26: equal to the Board's in
+    13,256 of 13,257 city comparisons, and the districts they give add up to within 0.1% of the certified race in all 26
+    congressional, 61 of 63 Senate and 149 of 150 Assembly districts. Returns the lists and the number of precincts named by
+    the Board."""
+    out = {o: [""] * len(pids) for o in ("USH", "SLDU", "SLDL")}
+    path = PRE / "raw" / "official" / "ny" / "2024" / "nyc_ed_districts.csv"
+    table = {}
+    if path.exists():
+        import csv
+        table = {(r["county"], int(r["ad"]), int(r["ed"])): r for r in csv.DictReader(open(path, newline=""))}
+    lab = lambda o, v: str(int(v)).zfill(3 if o == "SLDL" else 2)  # noqa: E731
+    named = mixed = 0
+    for i, p in enumerate(pids):
+        a = meta["precincts"][str(p)]
+        m = re.fullmatch(r"AD (\d+) EDs? ([\d &,]+)", a["name"])
+        if not m or a["county"] not in ("36005", "36047", "36061", "36081", "36085"):
+            continue
+        rows = [table.get((a["county"], int(m.group(1)), int(e))) for e in re.findall(r"\d+", m.group(2))]
+        if not rows or any(r is None for r in rows):
+            continue
+        named += 1
+        for o in out:
+            labs = {lab(o, r[o.lower()]) for r in rows if r[o.lower()]}
+            if len(labs) == 1:
+                out[o][i] = labs.pop()
+            elif labs:
+                mixed += 1
+    own_filled = clash = 0
+    layer = rdh_layer("NY")
+    if layer:
+        wf = pyogrio.read_dataframe(layer, read_geometry=False)
+        own: dict[tuple[str, str], tuple | None] = {}
+        for c, n_, cd, sd, ad in zip(wf["COUNTYFP"], wf["EDName"], wf["Congress"], wf["Senate"], wf["Assembly"]):
+            k = ("36" + str(int(c)).zfill(3), str(n_))
+            v = (cd, sd, ad)
+            own[k] = v if own.get(k, v) == v else None  # one name twice in a county with different districts: not used
+        for i, p in enumerate(pids):
+            a = meta["precincts"][str(p)]
+            row = own.get((a["county"], a["name"]))
+            if not row:
+                continue
+            took = False
+            for o, v in zip(("USH", "SLDU", "SLDL"), row):
+                if out[o][i]:
+                    clash += out[o][i] != lab(o, v)
+                elif v and int(v) > 0:
+                    out[o][i] = lab(o, v)
+                    took = True
+            own_filled += took
+    print(f"  NY districts: {named} city precincts named by the Board of Elections' election-district files ({mixed} in two districts of one office, left to the file); "
+          f"{own_filled} precincts given the precinct file's own district; {clash} where the Board and the file differ (the Board's kept)")
+    return out, named
+
+
 def build_state(st: str) -> dict | None:
     meta_path = ANCHORS / f"{st}.json"
     if not meta_path.exists():
@@ -458,6 +520,18 @@ def build_state(st: str) -> dict | None:
                 districts[o] = lab
                 sums[o]["districts"] = len({x for x in lab if x})
         src.append("wi-official-2024")
+
+    if st == "NY":
+        # The RDH file holds party totals per election district and no candidate. New York City's Board of Elections posts every
+        # contest by election district (new_york_city_2024.py): the city's precincts take their districts from it. The other
+        # counties take the district columns of the precinct file itself until their boards' files are read.
+        labs, named = new_york_districts(meta, pids)
+        for o, lab in labs.items():
+            if o in offices and any(lab):
+                districts[o] = lab
+                sums[o]["districts"] = len({x for x in lab if x})
+        if named:
+            src.append("nyc-boe-2024")
 
     import crosswalk_log  # the record of how the votes are moved (crosswalk_log.py): read-only, changes no figure
     xlog = crosswalk_log.Log(st, YEAR, "build_results_2024")

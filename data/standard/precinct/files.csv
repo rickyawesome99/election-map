@@ -340,11 +340,13 @@ year,state,source,file,rows,precincts,votes
 2019,LA,table,data-entry/precincts/raw/medsl/2019/by_state/LA.parquet,39840,3998,3019806
 2019,MS,table,data-entry/precincts/raw/medsl/2019/by_state/MS.parquet,12315,1768,2423848
 2019,NJ,table,data-entry/precincts/raw/medsl/2019/by_state/NJ.parquet,2382,564,2975030
+2020,AK,official,data-entry/precincts/raw/medsl/2020/by_state/AK.official.parquet,5847,580,854453
 2020,AK,table,data-entry/precincts/raw/medsl/2020/by_state/AK.parquet,4687,580,1202852
 2020,AL,table,data-entry/precincts/raw/medsl/2020/by_state/AL.parquet,22316,2046,4660976
 2020,AR,oe,data-entry/precincts/raw/medsl/2020/by_state/AR.oe.parquet,5150,2575,1193261
 2020,AR,table,data-entry/precincts/raw/medsl/2020/by_state/AR.parquet,16508,2575,3985249
 2020,AZ,table,data-entry/precincts/raw/medsl/2020/by_state/AZ.parquet,40011,1489,14628802
+2020,CA,official,data-entry/precincts/raw/medsl/2020/by_state/CA.official.parquet,134970,17597,42118575
 2020,CA,table,data-entry/precincts/raw/medsl/2020/by_state/CA.parquet,210878,21606,41572379
 2020,CO,table,data-entry/precincts/raw/medsl/2020/by_state/CO.parquet,50847,3205,11041986
 2020,CT,table,data-entry/precincts/raw/medsl/2020/by_state/CT.parquet,15634,741,5190396
@@ -367,10 +369,12 @@ year,state,source,file,rows,precincts,votes
 2020,MD,table,data-entry/precincts/raw/medsl/2020/by_state/MD.parquet,37140,2035,2954170
 2020,ME,table,data-entry/precincts/raw/medsl/2020/by_state/ME.parquet,9080,569,3313013
 2020,MI,table,data-entry/precincts/raw/medsl/2020/by_state/MI.parquet,65418,4907,16241269
+2020,MN,official,data-entry/precincts/raw/medsl/2020/by_state/MN.official.parquet,66808,4110,9582905
 2020,MN,table,data-entry/precincts/raw/medsl/2020/by_state/MN.parquet,63494,4110,12713799
 2020,MO,table,data-entry/precincts/raw/medsl/2020/by_state/MO.parquet,36519,3696,10121012
 2020,MS,table,data-entry/precincts/raw/medsl/2020/by_state/MS.parquet,8832,1766,2538369
 2020,MT,table,data-entry/precincts/raw/medsl/2020/by_state/MT.parquet,6390,663,2643842
+2020,NC,official,data-entry/precincts/raw/medsl/2020/by_state/NC.official.parquet,67271,3065,32451479
 2020,NC,table,data-entry/precincts/raw/medsl/2020/by_state/NC.parquet,196240,3065,26913111
 2020,ND,table,data-entry/precincts/raw/medsl/2020/by_state/ND.parquet,5155,422,1178534
 2020,NE,table,data-entry/precincts/raw/medsl/2020/by_state/NE.parquet,14212,1385,2223560
@@ -381,6 +385,7 @@ year,state,source,file,rows,precincts,votes
 2020,NV,table,data-entry/precincts/raw/medsl/2020/by_state/NV.parquet,12697,1993,3177089
 2020,NY,table,data-entry/precincts/raw/medsl/2020/by_state/NY.parquet,391250,15443,24928739
 2020,OH,table,data-entry/precincts/raw/medsl/2020/by_state/OH.parquet,47894,9021,14092207
+2020,OK,official,data-entry/precincts/raw/medsl/2020/by_state/OK.official.parquet,28898,1950,5645982
 2020,OK,table,data-entry/precincts/raw/medsl/2020/by_state/OK.parquet,51594,1950,4085283
 2020,OR,oe,data-entry/precincts/raw/medsl/2020/by_state/OR.oe.parquet,26838,1370,10415693
 2020,OR,table,data-entry/precincts/raw/medsl/2020/by_state/OR.parquet,16705,1326,4760904
@@ -389,6 +394,7 @@ year,state,source,file,rows,precincts,votes
 2020,SC,oe,data-entry/precincts/raw/medsl/2020/by_state/SC.oe.parquet,45687,2399,12117985
 2020,SC,table,data-entry/precincts/raw/medsl/2020/by_state/SC.parquet,93819,2307,9588356
 2020,SD,table,data-entry/precincts/raw/medsl/2020/by_state/SD.parquet,6001,693,1790607
+2020,TN,official,data-entry/precincts/raw/medsl/2020/by_state/TN.official.parquet,55772,1965,12775546
 2020,TN,table,data-entry/precincts/raw/medsl/2020/by_state/TN.parquet,38632,1962,9721695
 2020,TX,oe,data-entry/precincts/raw/medsl/2020/by_state/TX.oe.parquet,368063,15379,43863496
 2020,TX,table,data-entry/precincts/raw/medsl/2020/by_state/TX.parquet,93150,9954,37561066
@@ -397,6 +403,7 @@ year,state,source,file,rows,precincts,votes
 2020,VT,oe,data-entry/precincts/raw/medsl/2020/by_state/VT.oe.parquet,2749,246,1378842
 2020,VT,table,data-entry/precincts/raw/medsl/2020/by_state/VT.parquet,15094,275,2494794
 2020,WA,oe,data-entry/precincts/raw/medsl/2020/by_state/WA.oe.parquet,32455,7447,7512357
+2020,WA,official,data-entry/precincts/raw/medsl/2020/by_state/WA.official.parquet,65254,4795,13647838
 2020,WA,table,data-entry/precincts/raw/medsl/2020/by_state/WA.parquet,64866,4795,17493194
 2020,WI,table,data-entry/precincts/raw/medsl/2020/by_state/WI.parquet,27183,3698,7809789
 2020,WV,table,data-entry/precincts/raw/medsl/2020/by_state/WV.parquet,24909,1706,4344041
