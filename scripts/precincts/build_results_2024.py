@@ -627,10 +627,17 @@ def load_truth() -> dict:
         # leading other candidate, as the precinct files and the past-year results do (2024's Osborn sits in
         # the Democratic slot).
         top_other = {}
+        # Alaska's ranked-choice ballot lists several candidates of one party (governor 2026: three Republicans):
+        # the race's party figure adds them up, the precinct file's slot holds the leading one, so the comparison
+        # is with the leading Democrat and the leading Republican.
+        top_party = {}
         cands = de / "results-2026" / "candidates.csv"
         if cands.exists():
             with open(cands, newline="") as f:
                 for c in csv.DictReader(f):
+                    if c["state"] == "AK" and c["party_simple"] in ("D", "R"):
+                        k = (c["office"], c["state"], c["seat"], c["special"], c["party_simple"])
+                        top_party[k] = max(top_party.get(k, 0), _num(c["votes"]))
                     if c["party_simple"] not in ("D", "R", "W"):
                         k = (c["office"], c["state"], c["seat"], c["special"])
                         top_other[k] = max(top_other.get(k, 0), _num(c["votes"]))
@@ -638,6 +645,9 @@ def load_truth() -> dict:
             office = omap.get(row["office"])
             if office and row.get("special") in ("0", "", None):
                 d, r = _num(row["dem_votes"]), _num(row["rep_votes"])
+                if row["office"] in ("senate", "governor", "house") and row["state"] == "AK":
+                    k = (row["office"], row["state"], row["seat"], row["special"])
+                    d, r = top_party.get(k + ("D",), d), top_party.get(k + ("R",), r)
                 if row["office"] in ("senate", "governor", "house") and (d == 0) != (r == 0):
                     other = top_other.get((row["office"], row["state"], row["seat"], row["special"]), 0)
                     d, r = (other, r) if d == 0 else (d, other)

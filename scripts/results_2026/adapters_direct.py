@@ -493,6 +493,43 @@ def nm_sos(state="NM"):
                 row = _row(state, text, "state", "", state, cand(r["CandidateName"]), r["PartyCode"], num(r["CandidateVotes"]), "", vote_for=num(r["VoteFor"]) or 1)
                 if row:
                     out.append(row)
+    # County workbooks ("LGX Results.xlsx" and its like, downloaded by hand as _county_*.xlsx): a contest's "Total"
+    # sheet lists its counties with nothing masked, so they add up to the state rows. Where a contest has one,
+    # its county rows come from there and the precinct workbook's masked TOTALS line is left out.
+    exact, masked = set(), []
+    by_name = {name: code for (_, name), code in party.items()}   # these sheets carry no race id: the party is the candidate's
+    for path in sorted(glob.glob(str(RAW / "direct" / state / "_county_*.xlsx"))):
+        wb = openpyxl.load_workbook(path, read_only=True, data_only=True)
+        for ws in wb.worksheets:
+            if not ws.title.startswith("Total"):   # the other sheets split the same votes by how they were cast
+                continue
+            contest, names = None, []
+            for row in ws.iter_rows(values_only=True):
+                if len(row) > 2 and row[1] == "County" and row[0]:
+                    contest, names = re.sub(r"\s+", " ", str(row[0])).strip(), [cand(c) if c else None for c in row[2:]]
+                    continue
+                if not contest or len(row) < 3 or not row[1] or str(row[1]).strip().upper().startswith("TOTAL"):
+                    continue
+                county = str(row[1]).strip()
+                fips = county_fips(state, county)
+                if not fips:
+                    unmatched.add(county)
+                for name, v in zip(names, row[2:]):
+                    if name:
+                        hidden = str(v).strip() == "*"
+                        r = _row(state, contest, "county", fips, county, name, by_name.get(name, ""), 0 if hidden else num(v), fips)
+                        if r:
+                            out.append(r)
+                            exact.add(contest)
+                            if hidden:
+                                masked.append(r)
+    # A masked cell ("*", one in 2026: U.S. House 2 in Chaves County) is the candidate's state row less the
+    # other counties, when it is the candidate's only one.
+    for r in masked:
+        same = [x for x in out if (x.office, x.seat, x.special, x.candidate) == (r.office, r.seat, r.special, r.candidate)]
+        whole = [x.votes for x in same if x.level == "state"]
+        if len(whole) == 1 and sum(1 for x in masked if x in same) == 1:
+            r.votes = whole[0] - sum(x.votes for x in same if x.level == "county")
     for path in sorted(glob.glob(str(RAW / "direct" / state / "[0-9]*.xlsx"))):
         rid = path.rsplit("/", 1)[1][:-5]
         wb = openpyxl.load_workbook(path, read_only=True, data_only=True)
@@ -509,6 +546,8 @@ def nm_sos(state="NM"):
                     continue
                 pct = str(row[1]).strip()
                 total = pct.upper() == "TOTALS"
+                if total and contest in exact:
+                    continue
                 for name, v in zip(names, row[2:]):
                     if name:
                         r = _row(state, contest, "county" if total else "precinct", fips if total else f"{fips}:{pct}", ws.title if total else pct, name,
@@ -618,7 +657,10 @@ MA_ORDINAL = {"first": "1st", "second": "2nd", "third": "3rd", "fourth": "4th", 
 MA_TICKET = {"Healey and Driscoll": "Maura Healey", "Minogue and Oliver": "Michael Roger Minogue", "James and Kittredge": "Andrea James"}
 
 
-def ma_sec(state="MA"):
+MA_TRACKED = {"173520": "Attorney General", "173521": "Auditor", "173530": "Secretary of the Commonwealth", "173533": "Treasurer"}
+
+
+def ma_sec(state="MA", level=""):
     """Massachusetts Secretary of the Commonwealth, one CSV per contest (raw/direct/MA/<id>.csv, listed in
     index.json; see fetch.py): a candidate row, a party row, then a line per precinct (City/Town, Ward,
     Pct) and a TOTALS line, which is the state row. Early and mail ballots are counted in the voter's
@@ -626,9 +668,16 @@ def ma_sec(state="MA"):
     carry. Legislative districts are named: the seat key is the name folded as common.nyt_seat folds
     the site's ("First Plymouth & Norfolk" and "1st Plymouth and Norfolk" → "1stplymouthnorfolk").
     "All Others" is the write-in line; Blanks and Total Votes Cast are dropped. "Unenrolled" (no party)
-    is filed as Independent."""
+    is filed as Independent. `level="precinct"` adds the four tracked statewide offices, whose contest files by
+    precinct are kept apart (raw/direct/MA/tracked/<id>.csv, the same download, fetched 2026-12-27) and are read
+    only for their split by legislative district (scripts/statewide/build_leg_district_2026.py): they are no
+    part of the results build."""
     county = {t: c for c, ts in MA_COUNTY.items() for t in ts.split("|")}
     index = read_json(RAW / "direct" / state / "index.json")
+    files = {eid: RAW / "direct" / state / f"{eid}.csv" for eid in index}
+    if level == "precinct":
+        index = {**index, **{eid: ["tracked", name] for eid, name in MA_TRACKED.items()}}
+        files.update({eid: RAW / "direct" / state / "tracked" / f"{eid}.csv" for eid in MA_TRACKED})
 
     def fold(x):
         x = x.lower()
@@ -643,8 +692,9 @@ def ma_sec(state="MA"):
             "U.S. House": ("house", str(int(re.match(r"\d+", district).group())) if re.match(r"\d+", district) else "", f"U.S. House {district}"),
             "State Senate": ("state_senate", fold(district), f"State Senate {district}"),
             "State Representative": ("state_house", fold(district), f"State Representative {district}"),
+            "tracked": ("sw", "", district),
         }[office_name]
-        with open(RAW / "direct" / state / f"{eid}.csv", newline="", encoding="utf-8-sig") as f:
+        with open(files[eid], newline="", encoding="utf-8-sig") as f:
             rows = list(csv.reader(f))
         head, parties = rows[0], rows[1] + [""] * len(rows[0])
         cols = [(j, "Write-in" if head[j] == "All Others" else MA_TICKET.get(head[j].strip()) or tidy_name(head[j]),
@@ -903,6 +953,747 @@ def co_sos(state="CO"):
         if row:
             out.append(row)
     return out, unmatched
+
+
+NY_PARTY = {"DEM": "Democratic", "REP": "Republican", "CON": "Conservative", "WOR": "Working Families", "LIB": "Libertarian",
+            "GRE": "Green", "IND": "Independence"}
+NY_BOROUGH = {"bronx": "Bronx", "kings": "Kings", "new york": "New York", "queens": "Queens", "richmond": "Richmond"}
+
+
+def ny_sboe(state="NY"):
+    """New York State Board of Elections, certified results of the 2026 General Election (raw/direct/NY.xlsx =
+    "2026 GE Accessible Results CERTIFIED 12092026", downloaded by hand from elections.ny.gov): one sheet per
+    contest. Governor, Comptroller and Attorney General hold one line per county and one column per candidate
+    and party line; "CD n", "SD n" and "AD n" hold one line per candidate and party line and one column per
+    county ("Part of Kings County"). New York lets several parties nominate one person: the lines of one
+    person are added into one line of the candidate, whose party is Democratic if one of the lines is the
+    Democratic line, Republican if one is the Republican line (the first printed of the two where a person
+    holds both), and otherwise the party of the first line printed. The governor's column names the ticket:
+    the first name is kept. Scattering is the write-in line; Blank and Void are left out. A sheet whose
+    lines do not add up to its printed "Total Votes by Candidate" is reported as unmatched. County level
+    only: the state posts no election-district results. The judicial sheets are not ours."""
+    import openpyxl
+    wb = openpyxl.load_workbook(RAW / "direct" / f"{state}.xlsx", read_only=True, data_only=True)
+    out, unmatched = [], set()
+    kinds = {"CD": "U.S. House District {}", "SD": "State Senate District {}", "AD": "State Assembly District {}"}
+
+    def split(label):
+        """("Kathy C. Hochul", "Democratic") from "Kathy C. Hochul/\nAdrienne E. Adams (DEM)"."""
+        m = re.match(r"(.*?)\s*\(([^()]+)\)\s*$", re.sub(r"\s+", " ", str(label)).strip())
+        if not m:
+            return None
+        return tidy_name(m.group(1).split("/")[0]), NY_PARTY.get(m.group(2).strip(), m.group(2).strip())
+
+    def county(label):
+        name = re.sub(r"\s+", " ", str(label)).replace("Part of ", "").replace("Vote Results", "").strip()
+        name = re.sub(r"\s+County$", "", name)
+        name = {"Green": "Greene"}.get(name, name)      # Assembly sheet 102 prints the county without its last letter
+        return name, county_fips(state, name)
+
+    for ws in wb.worksheets:
+        title = ws.title.strip()
+        m = re.fullmatch(r"(CD|SD|AD) (\d+)", title)
+        if m:
+            contest = kinds[m.group(1)].format(int(m.group(2)))
+        elif title in ("Governor", "Comptroller", "Attorney General"):
+            contest = title
+        else:
+            continue
+        grid = [list(r) for r in ws.iter_rows(values_only=True)]
+        grid = [r for r in grid[1:] if r and r[0] is not None and str(r[0]).strip()]
+        head, body = grid[0], grid[1:]
+        cells, printed = [], {}       # (candidate, party, county name, fips, votes), candidate → printed total
+        if m:
+            cols = [(j, *county(c)) for j, c in enumerate(head) if j and c and not str(c).startswith("Total Votes")]
+            tot = next(j for j, c in enumerate(head) if str(c or "").strip() == "Total Votes by Candidate")
+            for r in body:
+                first = str(r[0]).strip()
+                who = ("Write-in", "") if first == "Scattering" else split(first)
+                if not who:
+                    continue
+                cells += [(who[0], who[1], name, fips, num(r[j])) for j, name, fips in cols]
+                if r[tot] not in (None, ""):
+                    printed[who[0]] = num(r[tot])
+        else:
+            cols = [(j, ("Write-in", "") if str(c).strip() == "Scattering" else split(c)) for j, c in enumerate(head) if j and c]
+            cols = [(j, who) for j, who in cols if who]
+            for r in body:
+                first = str(r[0]).strip()
+                if first == "Total Votes by Candidate":
+                    for j, who in cols:
+                        if r[j] not in (None, ""):
+                            printed[who[0]] = num(r[j])
+                elif not first.startswith("Total"):
+                    name, fips = county(first)
+                    cells += [(who[0], who[1], name, fips, num(r[j])) for j, who in cols]
+        lines, votes, sums = {}, defaultdict(int), defaultdict(int)
+        for cand, party, name, fips, v in cells:
+            lines.setdefault(cand, []).append(party)
+            votes[(cand, name, fips)] += v
+            sums[cand] += v
+        if any(sums[c] != t for c, t in printed.items()) or set(printed) - {"Write-in"} != set(lines) - {"Write-in"}:
+            unmatched.add(f"{title}: lines do not add to the printed candidate totals")
+        for (cand, name, fips), v in votes.items():
+            if not fips:
+                unmatched.add(name)
+            party = next((p for p in lines[cand] if p in ("Democratic", "Republican")), lines[cand][0])
+            row = _row(state, contest, "county", fips, name, cand, party, v, fips)
+            if row:
+                out.append(row)
+    return out, unmatched
+
+
+MI_OFFICES = {"3": "Governor", "5": "Secretary of State", "6": "Attorney General", "7": "United States Senator",
+              "8": "U.S. House District {}", "9": "State Senate District {}", "10": "State House District {}"}
+
+
+OH_PARTY = {"D": "Democratic", "R": "Republican", "L": "Libertarian"}
+
+
+def oh_sos(state="OH", level="county"):
+    """Ohio Secretary of State, November 3, 2026 General Official Canvass, the summary-level workbook
+    (raw/direct/OH.xlsx = "statewide-races-summary.xlsx", downloaded by hand: the site refuses scripts). Its
+    sheets "Statewide Offices", "U.S. Congress" and "General Assembly" hold one line per county and one column
+    per candidate, the contest's title above its first column. A candidate prints as "Name (D)"; a ticket as
+    "A and B (D)", read as A; one with no letter is on the ballot without a party. Write-in candidates
+    ("(WI)*") have no party in the canvass and are one write-in line. The precinct layer reads the canvass's
+    precinct-level workbook (scripts/precincts/split_official.py), which carries no write-in votes. County
+    level only; a county with no vote in a district contest is not a row of it. `level="precinct"` hands the
+    precinct-level workbook's lines instead (data-entry/precincts/raw/official/oh/statewide-races-by-precinct.xlsx,
+    the same layout with a line per precinct: county, precinct name, the county's precinct code), for the tracked
+    offices' split by legislative district; a contest is kept for a precinct only where it has votes."""
+    import openpyxl
+    if level == "precinct":
+        wb = openpyxl.load_workbook(RAW.parents[1] / "precincts" / "raw" / "official" / "oh" / "statewide-races-by-precinct.xlsx", read_only=True, data_only=True)
+        out, unmatched = [], set()
+        for sheet in ("Statewide Offices", "General Assembly"):
+            it = wb[sheet].iter_rows(values_only=True)
+            titles, names = next(it), next(it)
+            cols, contest = [], None
+            for i in range(8, len(names)):
+                if i < len(titles) and titles[i]:
+                    contest = re.sub(r"\s+", " ", str(titles[i])).strip()
+                label = re.sub(r"\s+", " ", str(names[i] or "")).strip()
+                if not label or not contest or "(WI)" in label:   # write-ins carry no precinct votes
+                    continue
+                m = re.match(r"(.*?)\s*(?:\((\w+)\))?\*?$", label)
+                code = m.group(2) or ""
+                cols.append((i, contest, re.split(r" and ", m.group(1))[0].strip(), OH_PARTY.get(code, code) if code else "Independent"))
+            for row in it:
+                county, code = str(row[0] or "").strip(), str(row[2] or "").strip().upper()
+                if not county or not code or county in ("Total", "Percentage"):
+                    continue
+                fips = county_fips(state, county)
+                if not fips:
+                    unmatched.add(county)
+                    continue
+                live = {c for i, c, _, _ in cols if num(row[i])}
+                for i, c, who, side in cols:
+                    if c in live:
+                        r = _row(state, c, "precinct", f"{fips}:{code}", str(row[1] or "").strip(), who, side, num(row[i]), fips)
+                        if r:
+                            out.append(r)
+        return out, unmatched
+    wb = openpyxl.load_workbook(RAW / "direct" / f"{state}.xlsx", read_only=True, data_only=True)
+    out, unmatched = [], set()
+    votes, party = defaultdict(int), {}
+    for sheet in ("Statewide Offices", "U.S. Congress", "General Assembly"):
+        it = wb[sheet].iter_rows(values_only=True)
+        titles, names = next(it), next(it)
+        start = list(names).index("Official Voter Turnout") + 1
+        cols, contest = [], None
+        for i in range(start, len(names)):
+            if titles[i]:
+                contest = re.sub(r"\s+", " ", str(titles[i])).strip()
+            if not names[i] or not contest:
+                continue
+            m = re.match(r"(.*?)\s*(?:\((\w+)\))?\*?$", re.sub(r"\s+", " ", str(names[i])).strip())
+            who, code = re.split(r" and ", m.group(1))[0].strip(), m.group(2) or ""
+            if code == "WI":
+                who, side = "Write-in", ""
+            else:
+                side = OH_PARTY.get(code, code) if code else "Independent"
+            cols.append((i, contest, who))
+            party.setdefault((contest, who), side)
+        for row in it:
+            county = str(row[0] or "").strip()
+            if not county or county in ("Total", "Percentage"):
+                continue
+            for i, contest, who in cols:
+                votes[(contest, county, who)] += num(row[i])
+    live = defaultdict(int)
+    for (contest, county, who), v in votes.items():
+        live[(contest, county)] += v
+    for (contest, county, who), v in votes.items():
+        if not live[(contest, county)]:
+            continue
+        fips = county_fips(state, county)
+        if not fips:
+            unmatched.add(county)
+        row = _row(state, contest, "county", fips, county, who, party[(contest, who)], v, fips)
+        if row:
+            out.append(row)
+    return out, unmatched
+
+
+IN_ORDINAL = {"first": 1, "second": 2, "third": 3, "fourth": 4, "fifth": 5, "sixth": 6, "seventh": 7, "eighth": 8, "ninth": 9}
+
+
+def in_sos(state="IN", level="county"):
+    """Indiana Election Division, the results site's statewide export "AllOfficeResults.csv" (raw/direct/IN.csv,
+    downloaded by hand 2026-12-27 and byte for byte the file fetched on 17 Dec for the precinct layer): one line
+    per precinct, office and candidate. Read here by county, for the totals and county rows of U.S. House, State
+    Senate, State House and the three statewide offices; the precinct layer reads the same file through
+    scripts/precincts/split_official.py (indiana_2026). The site's own setting still read "not certified" on
+    17 Dec: the user ruled on 2026-12-27 to treat the file as certified. A write-in candidate the file lists
+    with a party keeps a line; independent and no-party write-ins are one write-in line. `level="precinct"` hands
+    the same lines by precinct (the tracked offices' split by legislative district asks for them)."""
+    out, unmatched = [], set()
+    votes, party = defaultdict(int), {}
+    with open(RAW / "direct" / f"{state}.csv", newline="", encoding="utf-8-sig") as f:
+        for r in csv.DictReader(f):
+            cat, text = r["OfficeCategory"], r["Office"]
+            if cat == "US Representative":
+                contest = "U.S. House District %d" % IN_ORDINAL[re.search(r"Representative, (\w+) District", text).group(1).lower()]
+            elif cat in ("State Senator", "State Representative"):
+                contest = "State %s District %d" % ("Senate" if cat == "State Senator" else "House", int(re.search(r"District 0*(\d+)", text).group(1)))
+            elif cat in ("Secretary Of State", "State Comptroller (Auditor Of State)", "Treasurer Of State"):
+                contest = text
+            else:
+                continue
+            side = r["PoliticalParty"].strip()
+            who = re.sub(r"\s+", " ", r["NameonBallot"].replace("(W/I)", "")).strip()
+            who = re.sub(r"\.([a-z])\.", lambda m: "." + m.group(1).upper() + ".", who)   # "(A.j.)" as the file prints it
+            if "(W/I)" in r["NameonBallot"] and side in ("Independent", "Other", "Non Partisan", "(  )", ""):
+                who, side = "Write-in", ""
+            votes[(contest, r["ReportingCountyName"].strip(), r["DataEntryJurisdictionName"].strip() if level == "precinct" else "", who)] += num(r["TotalVotes"])
+            party.setdefault((contest, who), side)
+    for (contest, county, pct, who), v in votes.items():
+        fips = county_fips(state, county)
+        if not fips:
+            unmatched.add(county)
+        if level == "precinct":
+            row = _row(state, contest, "precinct", f"{fips}:{pct}", pct, who, party[(contest, who)], v, fips)
+        else:
+            row = _row(state, contest, "county", fips, county, who, party[(contest, who)], v, fips)
+        if row:
+            out.append(row)
+    return out, unmatched
+
+
+OK_PARTY = {"REP": "Republican", "DEM": "Democratic", "IND": "Independent", "LIB": "Libertarian"}
+
+
+def ok_seb(state="OK", level="county"):
+    """Oklahoma State Election Board, the results site's exports for the 3 November 2026 general election
+    (results.okelections.us, Export; downloaded by hand 2026-12-27): raw/direct/OK/StateResults.csv (one line
+    per race and candidate: the state rows), CountyResults.csv (the same by county) and, for `level="precinct"`,
+    the precinct export the precinct layer already reads (data-entry/precincts/raw/official/ok/). Titles read
+    "FOR GOVERNOR", "FOR STATE SENATOR DISTRICT 17 (UNEXPIRED TERM)"; a candidate with no opponent is on no
+    ballot and in no file. Only the "FEDERAL, STATE AND COUNTY" entity is read (county offices are not ours)."""
+    out, unmatched = [], set()
+
+    def lines(path):
+        with open(path, newline="", encoding="utf-8-sig") as f:
+            for r in csv.DictReader(f):
+                if r["entity_description"].strip() == "FEDERAL, STATE AND COUNTY" or "county" in r or "precinct" in r:
+                    title = re.sub(r"\s+", " ", r["race_description"]).strip()
+                    if not title.startswith("FOR "):
+                        continue   # judicial retention and state questions
+                    yield r, title[4:].title().replace("United States", "U.S."), tidy_name(r["cand_name"]), OK_PARTY.get(r["cand_party"].strip(), r["cand_party"].strip())
+
+    if level == "precinct":
+        path = RAW.parents[1] / "precincts" / "raw" / "official" / "ok" / "20261103_PrecinctResults.csv"
+        for r, contest, who, side in lines(path):
+            pct = r["precinct"].strip().zfill(6)
+            fips = f"40{2 * int(pct[:2]) - 1:03d}"   # the first two digits are the county in alphabetical order
+            row = _row(state, contest, "precinct", f"{fips}:{pct}", pct, who, side, num(r["cand_tot_votes"]), fips)
+            if row:
+                out.append(row)
+        return out, unmatched
+    for r, contest, who, side in lines(RAW / "direct" / state / "StateResults.csv"):
+        row = _row(state, contest, "state", "", state, who, side, num(r["cand_tot_votes"]), "")
+        if row:
+            out.append(row)
+    for r, contest, who, side in lines(RAW / "direct" / state / "CountyResults.csv"):
+        county = r["county"].strip().title()
+        fips = county_fips(state, county)
+        if not fips:
+            unmatched.add(county)
+        row = _row(state, contest, "county", fips, county, who, side, num(r["cand_tot_votes"]), fips)
+        if row:
+            out.append(row)
+    return out, unmatched
+
+
+FL_PARTY = {"REP": "Republican", "DEM": "Democratic", "LPF": "Libertarian", "NPA": "Independent"}
+
+
+def fl_dos(state="FL"):
+    """Florida Division of Elections, the results site's "Download Results" file for the 3 November 2026
+    general election (raw/direct/FL.txt, tab separated, downloaded by hand 2026-12-27): one line per race,
+    county and candidate. There are no state lines: a total is the sum of its counties. The U.S. Senate
+    contest is the special election for the term ending in 2029 (the title does not say so). A governor line
+    names the ticket by two surnames, the running mate's then the candidate's ("Avila / Donalds"): it is kept
+    as printed and joined to the person in data/edits/candidate_names.csv. Qualified write-in candidates carry
+    no party and are one write-in line. A candidate with no opponent is on no ballot and not in the file."""
+    out, unmatched = [], set()
+    votes, party = defaultdict(int), {}
+    with open(RAW / "direct" / f"{state}.txt", newline="", encoding="utf-8-sig") as f:
+        for r in csv.DictReader(f, delimiter="\t"):
+            code, title = r["RaceCode"].strip(), re.sub(r"\s+", " ", r["RaceName"]).strip()
+            if code not in ("USS", "USR", "GOV", "ATG", "CFO", "AGR", "STS", "STR"):
+                continue
+            contest = "United States Senator (special election)" if code == "USS" else title
+            if r["PartyCode"].strip() == "WRI":
+                who, side = "Write-in", ""
+            elif code == "GOV":
+                who, side = f"{r['CanNameLast'].strip()} / {r['CanNameFirst'].strip()}", r["PartyCode"].strip()
+            else:
+                who = re.sub(r"\s+", " ", " ".join(r[k].strip() for k in ("CanNameFirst", "CanNameMiddle", "CanNameLast"))).strip()
+                side = r["PartyCode"].strip()
+            side = FL_PARTY.get(side, r["PartyName"].strip() if side else "")
+            votes[(contest, r["CountyName"].strip(), who)] += num(r["CanVotes"])
+            party.setdefault((contest, who), side)
+    for (contest, county, who), v in votes.items():
+        fips = county_fips(state, county)
+        if not fips:
+            unmatched.add(county)
+        row = _row(state, contest, "county", fips, county, who, party[(contest, who)], v, fips)
+        if row:
+            out.append(row)
+    return out, unmatched
+
+
+NV_PARTY = {"REP": "Republican", "DEM": "Democratic", "NPP": "No Political Party", "IAP": "Independent American",
+            "LPN": "Libertarian"}
+
+
+def nv_sos(state="NV"):
+    """Nevada Secretary of State, results page of the 2026 General Election ("Results are official"; page
+    last updated 17 Dec 2026): each contest's "Results by county" table. The page offers no file, so the user
+    took screenshots of all 63 contests on 2026-12-26 and the tables were read from them into
+    data-entry/results-2026/transcribed/NV.csv (kept in git: contest, county, candidate, party, votes; a line
+    with no county is the page's "Received votes" line). Every candidate's counties add up to that line.
+    "None of These Candidates" is a ballot line in Nevada's statewide contests and stays a line. County level
+    only."""
+    out, unmatched = [], set()
+    with open(RAW.parent / "transcribed" / f"{state}.csv", newline="", encoding="utf-8") as f:
+        for r in csv.DictReader(f):
+            t = r["contest"]
+            m = re.search(r"District (\d+)$", t)
+            contest = (f"U.S. House District {m.group(1)}" if t.startswith("Representative In Congress") else
+                       f"State Senate District {m.group(1)}" if t.startswith("State Senate") else
+                       f"State House District {m.group(1)}" if t.startswith("State Assembly") else t)
+            parts = [x.strip() for x in r["candidate"].split(",")]
+            who = " ".join(parts[-1:] + parts[:1] + parts[1:-1]) if len(parts) > 1 else parts[0]
+            party = NV_PARTY.get(r["party"], r["party"])
+            if r["county"]:
+                fips = county_fips(state, r["county"])
+                if not fips:
+                    unmatched.add(r["county"])
+                row = _row(state, contest, "county", fips, r["county"], who, party, num(r["votes"]), fips)
+            else:
+                row = _row(state, contest, "state", "", "", who, party, num(r["votes"]), "")
+            if row:   # the five statewide offices are read by scripts/statewide/extract_2026_county.py
+                out.append(row)
+    return out, unmatched
+
+
+def mi_sos(state="MI"):
+    """Michigan Department of State, official results of the 2026 General Election by county (raw/direct/MI.txt =
+    "2026STATE_GENERAL_MI_CENR_BY_COUNTY.txt", downloaded by hand from the state's election results site; its
+    last line reads "RESULTS: OFFICIAL"): a tab-separated file, one line per office, county and candidate, with
+    the office as a code (3 governor, 5 secretary of state, 6 attorney general, 7 U.S. Senate, 8 U.S. House,
+    9 State Senate, 10 State House) and the district as a number. A write-in candidate is marked "Y": one with
+    a party keeps a line of their own, the others are one write-in line. Boards, courts and proposals are not
+    ours. County level only: this file has no precincts."""
+    out, unmatched = [], set()
+    votes, party = defaultdict(int), {}
+    with open(RAW / "direct" / f"{state}.txt", newline="", encoding="utf-8-sig", errors="replace") as f:
+        for r in csv.reader(f, delimiter="\t"):
+            if len(r) < 16 or r[1].strip() not in MI_OFFICES or r[0].strip() == "ElectionDate":
+                continue
+            contest = MI_OFFICES[r[1].strip()].format(int(r[2])) if "{}" in MI_OFFICES[r[1].strip()] else MI_OFFICES[r[1].strip()]
+            who = tidy_name(f"{r[11].strip()} {r[10].strip()}".upper())
+            side = r[8].strip().title().replace("U.S.", "U.S.").replace("No Party Affiliation", "")
+            if r[15].strip() == "Y" and not side:
+                who = "Write-in"
+            county = r[5].strip().title()
+            votes[(contest, county, who)] += num(r[14])
+            party.setdefault((contest, who), side)
+    for (contest, county, who), v in votes.items():
+        fips = county_fips(state, county)
+        if not fips:
+            unmatched.add(county)
+        row = _row(state, contest, "county", fips, county, who, party[(contest, who)], v, fips)
+        if row:
+            out.append(row)
+    return out, unmatched
+
+
+NH_COUNTIES = ("belknap", "carroll", "cheshire", "coos", "grafton", "hillsborough", "merrimack", "rockingham", "strafford", "sullivan")
+NH_PARTY = {"d": "Democratic", "r": "Republican", "l": "Libertarian", "i": "Independent", "c": "Constitution", "u": "Undeclared"}
+
+
+def nh_sos(state="NH"):
+    """New Hampshire Secretary of State, 2026 General Election results workbooks (raw/direct/NH/, downloaded by
+    hand from sos.nh.gov, whose pages refuse scripts): governor and U.S. Senate, one file per county;
+    "congressional-district-n"; "state-senate-n" (one district or several, one under the other); "house-{county}",
+    every State Representative district of the county one under the other. Each block is a header line of
+    candidates ("Kelly Ayotte, r"; of a party pair such as "u&d" the Democratic or Republican one is taken) and one line per town or city
+    ward, the finest unit New Hampshire counts. A district with more candidates than the sheet is wide goes on
+    under a second header line with the towns repeated. A recount is printed three ways, and the recount (or,
+    where one follows it, the Ballot Law Commission's decision) is the figure taken: as columns beside the
+    candidate ("RECOUNT", "BLC Decision"); as the district printed a second time under "RECOUNT name" labels,
+    town by town, which replaces the first printing; or as a line of "RECOUNT name" labels over one line of
+    figures for the whole district, which is taken only where the district is one town (else the block is
+    reported as unmatched). A write-in candidate printed by name with no party is added to the write-in line. House districts are numbered within a county: the seat key is the county and number folded
+    ("belknapdistrict1"), floterial districts ("F") included. A town's county, which the Senate and
+    congressional files do not print, is read from the governor's files. "Totals" lines are left out."""
+    import openpyxl
+    folder = RAW / "direct" / state
+    out, unmatched = [], set()
+    fold = lambda x: re.sub(r"[^a-z0-9]", "", x.lower())
+    val = lambda c: num(re.match(r"\s*[\d,]*", str(c if c is not None else "")).group(0) or 0)
+    blank = lambda c: c is None or not str(c).strip()
+
+    def is_figures(r):
+        cells = [c for c in r[1:] if not blank(c)]
+        return bool(cells) and all(re.match(r"\s*[\d,]+", str(c)) for c in cells)
+
+    def who(label):
+        """("Kelly Ayotte", "Republican") from "Kelly Ayotte, r"; ("Write-in", "") for the write-in column."""
+        t = re.sub(r"\s+", " ", str(label)).strip()
+        if re.search(r"write-?ins?$", t, re.I):          # the write-in column, and a write-in candidate printed by name with no party
+            return "Write-in", ""
+        m = re.match(r"(.*?),\s*([a-z]{1,3}(?:\s*[&/]\s*[a-z]{1,3})*)$", t)
+        if not m:
+            return tidy_name(t), ""
+        codes = re.findall(r"[a-z]+", m.group(2))
+        code = next((x for x in codes if x in ("d", "r")), codes[0])
+        return tidy_name(m.group(1).rstrip(",")), NH_PARTY.get(code, code.upper())
+
+    def blocks(grid):
+        """Each run of one header line and its lines of figures: (district label or "", [(column, candidate,
+        party)], [[place, {column: votes}]]), with recounts already put in."""
+        found, cur, district, pending = [], None, "", None
+        for r in grid:
+            first = "" if blank(r[0]) else re.sub(r"\s+", " ", str(r[0])).strip()
+            if not any(not blank(c) for c in r):
+                continue
+            if is_figures(r):
+                if cur is None or first.lower().startswith("total"):
+                    continue
+                if pending is not None or not first:      # the one line of figures under a line of RECOUNT labels
+                    if len(cur[2]) == 1:
+                        for j, _c, _p in cur[1]:
+                            if not blank(r[j]):
+                                cur[2][0][1][j] = val(r[j])
+                    else:
+                        unmatched.add(f"recount of {district or 'a block'} covers {len(cur[2])} places")
+                    pending = None
+                    continue
+                row = {}
+                for j, _c, _p, alts in cur[3]:
+                    use = next((a for a in reversed(alts) if a < len(r) and not blank(r[a])), j)
+                    row[j] = val(r[use]) if use < len(r) else 0
+                cur[2].append([first, row])
+                continue
+            labels = [(j, re.sub(r"\s+", " ", str(c)).strip()) for j, c in enumerate(r) if j and not blank(c)]
+            if not labels or not re.search(r", ?[a-z](&[a-z])?$|write-?ins?$|^RECOUNT|^BLC", " ".join(l for _, l in labels), re.I | re.M) and not any(re.search(r",\s*[a-z]$|Write-Ins", l) for _, l in labels):
+                if re.match(r"(State Senate|Congressional) District \d+", first):
+                    district = first
+                continue
+            if all(l.upper().startswith("RECOUNT") for _, l in labels):
+                if not re.match(r"District No\.", first):
+                    pending = True
+                    continue
+                labels = [(j, re.sub(r"^RECOUNT\s*", "", l)) for j, l in labels]      # the district printed again, town by town
+                names = [who(l)[0] for _, l in labels]
+                found[:] = [b for b in found if not (b[0] == first and [c for _, c, _ in b[1]] == names)]
+            if re.match(r"District No\.", first):
+                district = first
+            cols = []                                       # (column, candidate, party, columns that replace it)
+            for j, l in labels:
+                if re.match(r"(RECOUNT|BLC Decision)$", l, re.I) and cols:
+                    cols[-1][3].append(j)
+                else:
+                    cols.append((j, *who(l), []))
+            cur = (district, [(j, c, p) for j, c, p, _ in cols], [], cols)
+            found.append(cur)
+            pending = None
+        return [(d, c, rows) for d, c, rows, _ in found]
+
+    def load(name):
+        wb = openpyxl.load_workbook(folder / name, read_only=True, data_only=True)
+        return [list(r) for ws in wb.worksheets for r in ws.iter_rows(values_only=True)]
+
+    county_of = {}     # town or ward → county FIPS
+    jobs = []          # (contest, vote_for, county FIPS or None, columns, lines)
+    for county in NH_COUNTIES:
+        fips = county_fips(state, county.title())
+        if not fips:
+            unmatched.add(county)
+        for stem, contest in (("governor", "Governor"), ("us-senator", "United States Senator")):
+            for _d, cols, rows in blocks(load(f"2026-ge-{stem}-{county}.xlsx")):
+                for place, _v in rows:
+                    county_of[fold(place)] = fips
+                jobs.append((contest, 1, fips, cols, rows))
+        for d, cols, rows in blocks(load(f"2026-ge-house-{county}.xlsx")):
+            m = re.match(r"District No\. (\d+) \((\d+)\)", d)
+            if not m:
+                unmatched.add(f"house-{county}: {d!r}")
+                continue
+            jobs.append((f"State Representative {county.title()} District {int(m.group(1))}", int(m.group(2)), fips, cols, rows))
+    for f in sorted(folder.glob("2026-ge-congressional-district-*.xlsx")) + sorted(folder.glob("2026-ge-state-senate-*.xlsx")):
+        for d, cols, rows in blocks(load(f.name)):
+            m = re.match(r"(State Senate|Congressional) District (\d+)", d)
+            if not m:
+                unmatched.add(f"{f.name}: {d!r}")
+                continue
+            jobs.append((("State Senate District " if m.group(1) == "State Senate" else "U.S. House District ") + str(int(m.group(2))), 1, None, cols, rows))
+    agg, meta = defaultdict(int), {}
+    for contest, vote_for, fips, cols, rows in jobs:
+        for place, v in rows:
+            f = fips or county_of.get(fold(place), "")
+            if not f:
+                unmatched.add(place)
+            for j, cand, party in cols:
+                agg[(contest, f, place, cand)] += v.get(j, 0)
+                meta[(contest, cand)] = (party, vote_for)
+    for (contest, f, place, cand), votes in agg.items():
+        party, vote_for = meta[(contest, cand)]
+        m = re.match(r"State Representative (\w+) District (\d+)", contest)
+        if m:
+            row = Row(office="state_house", state=state, seat=fold(f"{m.group(1)} District {m.group(2)}"), special=0, level="precinct", unit=f"{f}:{place}",
+                      unit_name=place, candidate=cand, party=party, votes=votes, county_fips=f, vote_for=vote_for, contest=contest)
+        else:
+            row = _row(state, contest, "precinct", f"{f}:{place}", place, cand, party, votes, f)
+        if row:
+            out.append(row)
+    return out, unmatched
+
+
+TX_PARTY = {"R": "Republican", "D": "Democratic", "L": "Libertarian", "G": "Green", "I": "Independent"}
+
+
+def tx_sos(state="TX"):
+    """Texas Secretary of State, "County by County Canvass Report" of the 2026 General Election
+    (raw/direct/TX.xlsx, downloaded by hand from the state's election results site): one sheet, one line per
+    office, candidate and county (OFFICE NAME, CANDIDATE NAME, COUNTY NAME, TOTAL VOTES PER OFFICE PER
+    COUNTY). The candidate is printed with the party in brackets and "(I)" for an incumbent
+    ("GREG  ABBOTT  [R] (I)"). "[W]" is a declared write-in candidate: they are one write-in line. Courts,
+    district attorneys and the board of education are not ours. County level only: the canvass has no
+    precincts."""
+    import openpyxl
+    ws = openpyxl.load_workbook(RAW / "direct" / f"{state}.xlsx", read_only=True, data_only=True).worksheets[0]
+    rows = ws.iter_rows(values_only=True)
+    next(rows)
+    votes, meta, unmatched = defaultdict(int), {}, set()
+    for r in rows:
+        if not r or not r[1] or not r[3]:
+            continue
+        office = re.sub(r"\s+", " ", str(r[1])).strip().replace("U. S.", "U.S.")
+        printed = re.sub(r"\s+", " ", str(r[2])).strip()
+        try:  # the workbook holds accented letters as two wrong ones ("PEÃ‘A" for PEÑA)
+            printed = printed.encode("cp1252").decode("utf-8")
+        except (UnicodeEncodeError, UnicodeDecodeError):
+            pass
+        m = re.match(r"(.*?)\s*\[(\w+)\]\s*(\(I\))?\s*$", printed)
+        if not m:
+            unmatched.add(str(r[2]))
+            continue
+        cand, party = ("Write-in", "") if m.group(2) == "W" else (tidy_name(m.group(1)), TX_PARTY.get(m.group(2), m.group(2)))
+        county = str(r[3]).strip().title()
+        votes[(office, county, cand)] += num(r[4])
+        meta[(office, cand)] = (party, "1" if m.group(3) else "")
+    out = []
+    for (office, county, cand), v in votes.items():
+        fips = county_fips(state, county)
+        if not fips:
+            unmatched.add(county)
+        party, inc = meta[(office, cand)]
+        row = _row(state, office, "county", fips, county, cand, party, v, fips)
+        if row:
+            row.incumbent = inc if cand != "Write-in" else ""
+            out.append(row)
+    return out, unmatched
+
+
+AK_PARTY = {"REP": "Republican", "DEM": "Democratic", "LIB": "Libertarian", "NON": "Nonpartisan", "UND": "Undeclared"}
+AK_CONTESTS = {"U.S. Senator": "United States Senator", "U.S. Representative": "U.S. House District 1", "Governor / Lieutenant Governor": "Governor"}
+_AK_WORD = re.compile(r'<word xMin="([\d.]+)" yMin="([\d.]+)" xMax="([\d.]+)" yMax="([\d.]+)">(.*?)</word>')
+
+
+def _ak_statement(pdf):
+    """Lines of one Statement of Votes Cast: (contest, place, candidate as printed, votes). The candidate
+    names are printed turned on their side above the columns, so the page is read by position
+    (pdftotext -bbox): a name is the words sharing a column's left edge, read upwards, with the party under
+    it; a line of figures is the words on one height, votes and percentages alternating. A contest that runs
+    over the page goes on with no heading; a long precinct name goes on under its first line."""
+    import html, subprocess
+    text = subprocess.run(["pdftotext", "-bbox", str(pdf), "/dev/stdout"], capture_output=True, text=True, check=True).stdout
+    out, problems, title, cands, fig = [], [], "", [], 341.0
+    for page in text.split("<page ")[1:]:
+        words = [(float(a), float(b), float(c), float(d), html.unescape(t)) for a, b, c, d, t in _AK_WORD.findall(page)]
+        if not words:
+            continue
+        tall = 1.25 * sorted(w[3] - w[1] for w in words if w[2] - w[0] > w[3] - w[1])[len([w for w in words if w[2] - w[0] > w[3] - w[1]]) // 2]
+        here = " ".join(w[4] for w in sorted((w for w in words if 40 < w[1] < 66 and w[3] - w[1] > tall), key=lambda w: w[0]))
+        top = 137
+        heads = sorted(w[0] for w in words if w[4] == "Precinct" and w[1] < 138)
+        if "GENERAL" in here or any(w[4] == "Turnout" for w in words if w[1] < 170):
+            title = ""                                        # the turnout table that opens the file
+        elif heads:
+            # A heading: the contest's name (not printed where its columns go on from the page before) and the
+            # candidates, right of the precinct's name where it is printed a second time.
+            title = here or title
+            col, fig = (heads[-1] + 80, heads[-1] + 100) if len(heads) > 1 else (150, 150)
+            subs = defaultdict(list)
+            for w in words:
+                if w[3] <= 138 and w[1] > 66 and w[0] > col and w[4] not in ("Registered", "Voters", "Times", "Cast"):
+                    subs[round(w[0])].append(w)
+            clusters = []
+            for x in sorted(subs):
+                if clusters and x - clusters[-1][-1] < 30:
+                    clusters[-1].append(x)
+                else:
+                    clusters.append([x])
+            cands = [" ".join(" ".join(w[4] for w in sorted(subs[x], key=lambda w: -w[3])) for x in c) for c in clusters]
+        else:
+            top = 32                                          # lines going on from the page before
+        if not title:
+            continue
+        lines = defaultdict(list)
+        for w in words:
+            if w[1] > top:
+                lines[round(w[1])].append(w)
+        for y in sorted(lines):
+            ws = sorted(lines[y], key=lambda w: w[0])
+            label = " ".join(w[4] for w in ws if w[2] < 160 and not (w[0] > 120 and re.fullmatch(r"[\d,]+", w[4])))
+            if not label or label in ("State", "State of Alaska"):
+                continue
+            figs = [w for w in ws if w[0] > fig and re.fullmatch(r"[\d,]+", w[4])]
+            if not figs:
+                if out and out[-1][0] == title and not re.match(r"\d\d-\d\d\d |District \d+ - |State", label):
+                    out[-len(cands):] = [(t, l + " " + label, n, v) for t, l, n, v in out[-len(cands):]]
+                continue
+            if len(figs) != len(cands):
+                problems.append(f"{pdf.name}: {title}, {label}: {len(figs)} figures for {len(cands)} columns")
+                continue
+            out += [(title, label, name, num(f[4])) for name, f in zip(cands, figs)]
+    return out, problems
+
+
+def _ak_name(printed):
+    """("Charles M. "Chuck" Kopp", "Republican") from 'Kopp, Charles M. "Chuck" (REP)'; a governor's ticket
+    ("Kreiss- Tomkins/Johnson (DEM/NON)") keeps the governor's surname, which is all the statement prints."""
+    t = re.sub(r"\s+", " ", printed).strip()
+    m = re.match(r"(.*?)\s*\(([A-Z/]+)\)$", t)
+    name, code = (m.group(1), m.group(2).split("/")[0]) if m else (t, "")
+    name = name.replace("- ", "-").split("/")[0]
+    if "," in name:
+        last, rest = [x.strip() for x in name.split(",", 1)]
+        sfx = re.search(r"\s+(Jr\.?|Sr\.?|II|III|IV)$", rest)
+        rest = rest[:sfx.start()] if sfx else rest
+        name = f"{rest} {last}" + (f" {sfx.group(1)}" if sfx else "")
+    return name, AK_PARTY.get(code, code)
+
+
+def _ak_rcv(pdf):
+    """The last round of an "RCV Detailed Report": [(candidate as printed, votes)]."""
+    import subprocess
+    t = subprocess.run(["pdftotext", "-layout", str(pdf), "-"], capture_output=True, text=True, check=True).stdout
+    title = re.search(r"November 03, 2026\s*\n\s*(.+)\n", t).group(1).strip()
+    rounds = []
+    for m in re.finditer(r"Round (\d+)\nCandidate\s+Votes\s+Percentage\n(.*?)Continuing Ballots Total\s+([\d,]+)", t, re.S):
+        c = [(a.strip(), num(b)) for a, b in re.findall(r"^(.+?)\s{2,}([\d,]+)\s+[\d.]+%", m.group(2), re.M)]
+        if sum(v for _, v in c) != num(m.group(3)):
+            raise ValueError(f"{pdf.name}: round {m.group(1)} does not add up")
+        rounds.append(c)
+    return title, rounds
+
+
+def ak_doe(state="AK"):
+    """Alaska Division of Elections, official results of the 2026 General Election (raw/direct/AK/, downloaded by
+    hand from elections.alaska.gov): the Statement of Votes Cast of each House district ("HD1.pdf" to "HD40.pdf",
+    and "HD99.pdf", the federal overseas ballots), one line per precinct and one per district for absentee,
+    early and questioned ballots, for every contest on the district's ballot; the recount statements of House
+    districts 6, 29 and 30, which replace those districts' own contest; and the ranked-choice reports
+    ("RCV-*.pdf", with the recount's report where there was one) of the contests no first count decided.
+    The precinct lines are first choices. A contest with a ranked-choice report takes its total from the
+    report's last round, as state lines, with the candidates the tabulation eliminated at no votes; every other
+    contest is the sum of its precincts. Alaska counts by House district, not by borough: the lines carry
+    no county. Judges and ballot measures are not ours."""
+    folder = RAW / "direct" / state
+    out, unmatched = [], set()
+    by_contest = defaultdict(list)
+    recount = {}
+    for f in sorted(folder.glob("*Recount*.pdf")):
+        m = re.search(r"HD(\d+)", f.name)
+        if f.name.startswith("RCV") or not m:
+            continue
+        rows, problems = _ak_statement(f)
+        if rows:                                              # a recount statement, not the recount's ranked-choice report
+            unmatched.update(problems)
+            recount[f"House District {int(m.group(1))}"] = [r for r in rows if r[0] == f"House District {int(m.group(1))}"]
+    for f in sorted(folder.glob("HD*.pdf")):
+        if not re.fullmatch(r"HD\d+\.pdf", f.name):
+            continue
+        rows, problems = _ak_statement(f)
+        unmatched.update(problems)
+        for title, place, cand, votes in rows:
+            if title not in recount:
+                by_contest[title].append((place, cand, votes))
+    for title, rows in recount.items():
+        by_contest[title] = [(place, cand, votes) for _t, place, cand, votes in rows]
+    finals = {}
+    for f in sorted(folder.glob("*.pdf")):
+        if not (f.name.startswith("RCV") or re.fullmatch(r"HD\d+ Recount\.pdf", f.name)):
+            continue
+        try:
+            title, rounds = _ak_rcv(f)
+        except (AttributeError, ValueError):
+            continue
+        if rounds and (title not in finals or "Recount" in f.name):
+            finals[title] = rounds
+    finals = {{"U.S. Representative": "U.S. Representative"}.get(t, t): r for t, r in finals.items()}
+
+    def make(title, level, unit, unit_name, cand, votes, winner=""):
+        name, party = ("Write-in", "") if cand == "Write-in" else _ak_name(cand)
+        m = re.match(r"(House|Senate) District (\w+)$", title)
+        if m:
+            row = Row(office="state_house" if m.group(1) == "House" else "state_senate", state=state, seat=m.group(2) if m.group(1) == "House" else "district" + m.group(2).lower(), special=0, level=level,
+                      unit=unit, unit_name=unit_name, candidate=name, party=party, votes=votes, county_fips="", contest=title)
+        else:
+            row = _row(state, AK_CONTESTS[title], level, unit, unit_name, name, party, votes, "")
+        if row and winner:
+            row.winner = winner
+        return row
+
+    for title, rows in by_contest.items():
+        if title not in AK_CONTESTS and not re.match(r"(House|Senate) District \w+$", title):
+            continue
+        printed = {}
+        for place, cand, votes in rows:
+            if cand == "Total Votes" or place.endswith("- Total"):
+                continue
+            code = re.match(r"(\d\d-\d\d\d) ", place)
+            pid = code.group(1) if code else re.sub(r"\s+", " ", place)
+            out.append(make(title, "precinct", ":" + pid, place, cand, votes))
+            printed[_ak_name(cand)[0] if cand != "Write-in" else cand] = cand
+        if title in finals:
+            last = dict(finals[title][-1])
+            first = {c for c, _ in finals[title][0]}
+            flat = {re.sub(r"\s*\([A-Z/]+\)$", "", c): c for c in printed.values()}
+            if not first <= set(flat):
+                unmatched.add(f"{title}: the ranked-choice report names {sorted(first - set(flat))}")
+                continue
+            top = max(last.values())
+            for short in first:
+                out.append(make(title, "state", "", "", flat[short], last.get(short, 0), "1" if last.get(short, 0) == top else "0"))
+    return [r for r in out if r], unmatched
 
 
 def va_elect(state="VA"):
@@ -1691,4 +2482,4 @@ def ky_sbe(state="KY"):
     return out, unmatched
 
 
-ADAPTERS = {"mo_sos": mo_sos, "ms_sos": ms_sos, "nj_doe": nj_doe, "or_sos": or_sos, "la_sos": la_sos, "ca_sos": ca_sos, "totalresults": totalresults, "pa_dos": pa_dos, "va_elect": va_elect, "tn_sos": tn_sos, "co_sos": co_sos, "il_sbe": il_sbe, "ky_sbe": ky_sbe, "wi_wec": wi_wec, "de_doe": de_doe, "ks_sos": ks_sos, "md_sbe": md_sbe, "ma_sec": ma_sec, "ct_sots": ct_sots, "ri_boe": ri_boe, "nm_sos": nm_sos, "me_sos": me_sos, "vt_sos": vt_sos, "al_sos": al_sos, "results_export_counties": results_export_counties, "wy_sos": wy_sos, "clarity": clarity, "results_export": results_export, "enhanced_voting": enhanced_voting, "ncsbe": ncsbe, "mn_sos": mn_sos, "hi_oe": hi_oe}
+ADAPTERS = {"ok_seb": ok_seb, "fl_dos": fl_dos, "oh_sos": oh_sos, "in_sos": in_sos, "nv_sos": nv_sos, "ak_doe": ak_doe, "tx_sos": tx_sos, "nh_sos": nh_sos, "ny_sboe": ny_sboe, "mi_sos": mi_sos, "mo_sos": mo_sos, "ms_sos": ms_sos, "nj_doe": nj_doe, "or_sos": or_sos, "la_sos": la_sos, "ca_sos": ca_sos, "totalresults": totalresults, "pa_dos": pa_dos, "va_elect": va_elect, "tn_sos": tn_sos, "co_sos": co_sos, "il_sbe": il_sbe, "ky_sbe": ky_sbe, "wi_wec": wi_wec, "de_doe": de_doe, "ks_sos": ks_sos, "md_sbe": md_sbe, "ma_sec": ma_sec, "ct_sots": ct_sots, "ri_boe": ri_boe, "nm_sos": nm_sos, "me_sos": me_sos, "vt_sos": vt_sos, "al_sos": al_sos, "results_export_counties": results_export_counties, "wy_sos": wy_sos, "clarity": clarity, "results_export": results_export, "enhanced_voting": enhanced_voting, "ncsbe": ncsbe, "mn_sos": mn_sos, "hi_oe": hi_oe}

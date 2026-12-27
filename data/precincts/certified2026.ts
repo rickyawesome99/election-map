@@ -18,6 +18,20 @@ export type Certification = {
 };
 
 export const CERTIFIED_2026: Record<string, Certification> = {
+  IN: {
+    date: "2026-12-27",
+    body: "Indiana Election Division (results site export)",
+    source: "https://enr.indianavoters.in.gov/site/index.html",
+    note: "Treated as certified by the site owner's ruling of 2026-12-27: the date is that ruling's, not a canvass date. The results site's own setting still read not certified on Dec 17.",
+  },
+  NH: {
+    date: "2026-12-27",
+    body: "New Hampshire Secretary of State (town and ward workbooks)",
+    source: "https://www.sos.nh.gov/2026-election-details",
+    note: "Treated as certified by the site owner's ruling of 2026-12-27 (any state file supplied is certified): the date is that ruling's, not a canvass date. No certification notice was found; recounts and the Ballot Law Commission's decision are in the figures.",
+  },
+  NY: { date: "2026-12-09", body: "State Board of Elections", source: "https://www.nny360.com/news/statenews/state-board-of-elections-certifies-2026-results-constantino-wins-ny-21-by-1-03-points/article_93367625-b7ba-5dc7-b2cf-62a6fb35680e.html" },
+  TX: { date: "2026-12-04", body: "Governor (statement of canvass)", source: "https://www.sos.texas.gov/sites/default/files/form-library/documents/governor-statement-of-canvass-nov-3-2026-general-elec.pdf" },
   SD: { date: "2026-11-10", body: "State Canvassing Board", source: "https://www.congresscountdown.com/info/election-certification" },
   WY: { date: "2026-11-10", body: "State Canvassing Board", source: "https://www.congresscountdown.com/info/election-certification" },
   SC: { date: "2026-11-11", body: "State Board of Canvassers", source: "https://www.congresscountdown.com/info/election-certification" },

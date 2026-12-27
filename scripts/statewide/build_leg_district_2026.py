@@ -11,6 +11,13 @@ extract_2026_precinct.py does) and places each precinct by the legislative race 
   a precinct with no legislative votes (a countywide        divided among the county's districts as the
   absentee line, a seat that was not on the ballot)         candidate's placed votes in that county divide
 
+Where a state's precincts carry the same number or code as the precincts on our map (SHAPE_UNIT: Oklahoma, Ohio),
+a precinct with no legislative vote is placed first by the map: the district or districts its mapped precinct
+lies in, by population (data-entry/precincts/district-shares/, the placement the pages use for a seat with no
+contest). Oklahoma leaves an unopposed seat off the ballot and half of Ohio's Senate is up, so the vote alone
+places too little there. Only what the map cannot place (a countywide absentee line) falls to the county rule, and such a line is not
+divided by the legislative votes on it, which name the contested seats only.
+
 A state is written only if its file gives precincts for the office and for the chamber, every seat key
 matches a district of the chamber, and no more than MAX_UNPLACED of the office's votes had to be divided
 by the county rule. The same method run on governor and U.S. Senate is printed against the figures of
@@ -43,10 +50,58 @@ import sources as S  # noqa: E402
 
 OUT = ROOT / "data-entry" / "state-leg-statewide-offices-2026"
 PAGES = ROOT / "data-entry" / "state-leg-statewide-2026"
-ADAPTERS = P.WHOLE_FILE | {"wi_wec", "vt_sos", "ri_boe", "de_doe", "ks_sos", "nm_sos"}
+ADAPTERS = P.WHOLE_FILE | {"wi_wec", "vt_sos", "ri_boe", "de_doe", "ks_sos", "nm_sos", "in_sos", "ok_seb", "oh_sos", "ma_sec"}
 MAX_UNPLACED = 0.10
 CHAMBER = {"state_house": "house", "state_senate": "senate"}
 fold = lambda s: re.sub(r"^0+(?=\d)", "", re.sub(r"[^a-z0-9]", "", str(s).lower()))
+
+
+# A state's precinct unit -> (county, how our map names the precinct). Oklahoma: the six-digit precinct number is
+# the map's name. Ohio: the county's three-letter precinct code closes the map's id, "... (AAN)".
+SHAPE_UNIT = {"OK": "name", "OH": "code"}
+
+
+def shape_placement(st, chamber, units):
+    """unit -> {district number: share}, from the map's precincts, for units whose number or code is on the map."""
+    how = SHAPE_UNIT.get(st)
+    path = ROOT / "data-entry" / "precincts" / "district-shares" / f"{st}-{chamber}.json"
+    if not how or not path.exists():
+        return {}
+    shares = json.loads(path.read_text())["shares"]
+    index = {}
+    with open(ROOT / "data-entry" / "precincts" / "anchor" / f"{st}.geojsonl") as f:
+        for i, line in enumerate(f):
+            a = json.loads(line)
+            a = a.get("properties", a)
+            if how == "name":
+                index[(a["county"], a["name"])] = i
+            elif m := re.search(r"\(([A-Z]{3})\)$", a["geoid"]):
+                index[(a["county"], m.group(1))] = i
+    out = {}
+    for u in units:
+        fips, _, code = u.partition(":")
+        parts = shares.get(str(index.get((fips, code), -1)))
+        if parts:
+            d = defaultdict(float)
+            for geoid, share in parts:
+                d[str(geoid)[2:].lstrip("0") or "0"] += share
+            out[u] = dict(d)
+    return out
+
+
+ORDINAL = {"1st": "first", "2nd": "second", "3rd": "third", "4th": "fourth", "5th": "fifth", "6th": "sixth", "7th": "seventh", "8th": "eighth", "9th": "ninth"}
+
+
+def loose(s):
+    """A named district with its ordinal spelled out and its joining words dropped."""
+    s = re.sub(r"(?<![a-z0-9])(\d(?:st|nd|rd|th))", lambda m: ORDINAL.get(m.group(1), m.group(1)) + " ", str(s).lower().replace("&", " and "))
+    return re.sub(r"[^a-z0-9]", "", re.sub(r"\band\b", " ", s))
+
+
+def same(who, printed):
+    """The tracked race's candidate against the file's line; a file that prints a first name before the one the
+    candidate goes by (Arizona: Walter "Les" Presmyk) is read by the quoted name too."""
+    return S.same_person(who, printed) or S.same_person(who, re.sub(r'^\S+ "([^"]+)"', r"\1", printed))
 
 
 def place(rows, chamber_office):
@@ -106,12 +161,19 @@ def main():
     for s in sources:
         st = s["state"]
         try:
-            got = A.ADAPTERS[s["adapter"]](st)
+            got = A.ADAPTERS[s["adapter"]](st, level="precinct") if s["adapter"] in ("in_sos", "ok_seb", "oh_sos", "ma_sec") else A.ADAPTERS[s["adapter"]](st)   # Indiana's, Oklahoma's and Ohio's readers hand counties unless asked
         except Exception as e:  # noqa: BLE001
             print(f"{st}: adapter failed, {type(e).__name__}: {e}")
             continue
         rows = [r for r in (got[0] if isinstance(got, tuple) else got) if r.level == "precinct" and not C.is_overunder(r.candidate)]
         pages = json.loads((PAGES / f"{st}.json").read_text()) if (PAGES / f"{st}.json").exists() else {}
+        if not pages:
+            # A state with no governor or U.S. Senate race in 2026 (Indiana) has no file there: the district list
+            # is then the standard's, today's map.
+            with open(ROOT / "data" / "standard" / "places" / "districts.csv", newline="") as f:
+                for r in csv.DictReader(f):
+                    if r["state"] == st and not r["last_year"] and r["office"] in ("state_house", "state_senate"):
+                        pages.setdefault(r["office"][6:], {})[r["number"]] = {}
         doc = {}
         contests = defaultdict(list)
         for r in rows:
@@ -121,7 +183,10 @@ def main():
             placement = place(rows, office)
             keys = {fold(k): k for k in (pages.get(chamber) or {})}
             # a seat named by position within a district ("10A", "10B" in Idaho's House): the district is the number
+            named = {loose(k): k for k in (pages.get(chamber) or {})}
             def district_of(x):
+                if keys and fold(x) not in keys and loose(x) in named:   # Massachusetts' Senate: "1stbristolplymouth" is "First Bristol and Plymouth"
+                    return named[loose(x)]
                 return x[:-1] if keys and fold(x) not in keys and x[-1:].isalpha() and fold(x[:-1]) in keys else x
             merged = {}
             for u, d in placement.items():
@@ -130,13 +195,25 @@ def main():
                     m[district_of(x)] += v
                 merged[u] = dict(m)
             placement = merged
+            # precincts with no vote for the chamber, placed by the map where the state's precincts are the map's
+            by_map = 0
+            if placement and st in SHAPE_UNIT:
+                units = {r.unit for r in rows}
+                shaped = {u: {keys.get(fold(x), x): w for x, w in d.items()} for u, d in shape_placement(st, chamber, units).items()}
+                shaped = {u: d for u, d in shaped.items() if all(fold(x) in keys for x in d)}
+                by_map = sum(1 for u in shaped if not placement.get(u))
+                # A line that is not a precinct of the map but voted in several seats (Oklahoma and Tulsa counties'
+                # early and absentee line, 9999) would be divided among the contested seats alone: it goes to the
+                # county rule instead, with every district of the county taking its share.
+                placement = {u: d for u, d in placement.items() if u in shaped or len(d) < 2}
+                placement = {**{u: d for u, d in shaped.items() if not placement.get(u)}, **placement}
             seats = {x for d in placement.values() for x in d}
             unknown = sorted(x for x in seats if keys and fold(x) not in keys)
             for (kind, name), crows in sorted(contests.items()):
                 votes, county_rule, lost = split(crows, placement) if placement else ({}, 1, 1)
                 cands = {c for _, c in votes}
                 if kind == "sw":
-                    has = lambda who: not who or any(S.same_person(who, c) for c in cands)
+                    has = lambda who: not who or any(same(who, c) for c in cands)
                     race = next((t for t in tracked[st] if (t["dem_candidate"] or t["rep_candidate"]) and has(t["dem_candidate"]) and has(t["rep_candidate"])), None)
                     if not race:
                         continue
@@ -146,7 +223,7 @@ def main():
                 cells = defaultdict(lambda: [0.0, 0.0, 0.0])
                 for (seat, cand), v in votes.items():
                     if kind == "sw":
-                        slot = 0 if dn and S.same_person(dn, cand) else 1 if rn and S.same_person(rn, cand) else 2
+                        slot = 0 if dn and same(dn, cand) else 1 if rn and same(rn, cand) else 2
                     else:
                         slot = 2
                     cells[seat][slot] += v

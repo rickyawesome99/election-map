@@ -33,9 +33,9 @@ import common as C  # noqa: E402
 import extract_2026_precinct as P  # noqa: E402
 
 OUT = ROOT / "data-entry" / "statewide" / "raw" / "state_files"
-ADAPTERS = P.WHOLE_FILE | {"co_sos", "ca_sos", "totalresults", "mo_sos", "il_sbe", "wi_wec", "de_doe", "ks_sos", "vt_sos", "ri_boe"}
-# Not New Mexico (tested 2026-12-26): its county sheets add up to about 28 votes less per candidate than the state's
-# certified totals (masked small cells), so the AP rows, whose counties add up to the certified figure, are kept.
+ADAPTERS = P.WHOLE_FILE | {"co_sos", "ca_sos", "totalresults", "mo_sos", "il_sbe", "wi_wec", "de_doe", "ks_sos", "vt_sos", "ri_boe", "ny_sboe", "mi_sos", "tx_sos", "nv_sos", "in_sos", "oh_sos", "nm_sos", "ok_seb", "fl_dos"}
+# New Mexico (2026-12-27): the county-level workbooks mask nothing and add up to the state's totals; before them the
+# county sheets of the precinct workbooks ran about 28 votes short per candidate and the AP rows were kept.
 
 
 def main():

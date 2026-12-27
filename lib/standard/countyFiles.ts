@@ -92,6 +92,8 @@ export function thirdCandidateFileRows(): Row[] {
 }
 
 /** Every candidate's 2026 count by county, as rows of results-2026/counties.csv (its share column is not rebuilt). */
+const AK_BOROUGH_SOURCE = "civicAPI (borough rows: the Division of Elections counts by House district)";
+
 export function results2026CountyFileRows(): Row[] {
   return once("2026", () => readFileSync(join(process.cwd(), "data", "generated", "standard-cache", "county-file-2026.json"), "utf8"), () => {
     const file = new Map(results2026FileRows().map((f) => [f.standard_race_id, f]));
@@ -124,7 +126,9 @@ export function results2026CountyFileRows(): Row[] {
         out.push({
           office: f.office, state: f.state, seat: f.seat, special: f.special, race_id: f.race_id, county_fips: c.place_id[i],
           county_name: carriedName.get(c.place_id[i]) ?? names.get(c.place_id[i]) ?? "", candidate: t ? shownName(t) : c.candidate[i],
-          party_simple: "DRLGIW".includes(party) ? party : "O", votes: String(c.votes[i]), county_total: total, source: source.get(c.race_id[i]) ?? "",
+          party_simple: "DRLGIW".includes(party) ? party : "O", votes: String(c.votes[i]), county_total: total,
+          // Alaska's election office prints nothing by borough: its borough rows stay the feed's under a race the state counted.
+          source: f.state === "AK" && c.source[i] === "civicapi" ? AK_BOROUGH_SOURCE : source.get(c.race_id[i]) ?? "",
         });
       }
     }

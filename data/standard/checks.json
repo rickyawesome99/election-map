@@ -1,5 +1,5 @@
 {
- "built": "2026-12-26T21:17:14",
+ "built": "2026-12-27T02:11:55",
  "checks": [
   {
    "check": "the hand-edited files have their columns",
@@ -506,7 +506,7 @@
    "examples": []
   },
   {
-   "check": "every by-district file is rebuilt from the rows, value for value (102,607 file rows)",
+   "check": "every by-district file is rebuilt from the rows, value for value (106,098 file rows)",
    "level": "stop",
    "ok": true,
    "count": 0,
@@ -601,7 +601,7 @@
    "examples": []
   },
   {
-   "check": "every precinct result file is rebuilt from the tables, whole (414 files, 6,162,277 precinct figures, estimate marks, district lists, split pieces, sources and notes)",
+   "check": "every precinct result file is rebuilt from the tables, whole (416 files, 6,165,887 precinct figures, estimate marks, district lists, split pieces, sources and notes)",
    "level": "stop",
    "ok": true,
    "count": 0,
@@ -708,7 +708,7 @@
    "check": "candidates whose as-reported precinct lines add up to over 105% of their race total",
    "level": "list",
    "ok": false,
-   "count": 2147,
+   "count": 2146,
    "examples": [
     "2012-AZ-house-1 ann-kirkpatrick (heda): 141,553 in precinct lines, 122,774 in the race",
     "2012-AZ-house-1 jonathan-paton (heda): 121,455 in precinct lines, 113,594 in the race",
@@ -725,7 +725,7 @@
    ]
   },
   {
-   "check": "every as-reported table is rebuilt from the rows, line for line (514 tables, 30,453,489 lines)",
+   "check": "every as-reported table is rebuilt from the rows, line for line (516 tables, 30,470,943 lines)",
    "level": "stop",
    "ok": true,
    "count": 0,
@@ -760,9 +760,11 @@
    "check": "reported precincts in a conversion record with no id in the as-reported layer",
    "level": "list",
    "ok": false,
-   "count": 1,
+   "count": 3,
    "examples": [
-    "KY 2016 SLDU: 1 of 1857"
+    "KY 2016 SLDU: 1 of 1857",
+    "AK 2026 GOV: 520 of 520",
+    "AK 2026 USS: 521 of 521"
    ]
   },
   {

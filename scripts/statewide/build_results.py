@@ -120,7 +120,11 @@ def turnout_guard(race, found, counties, tot, ref):
 
 
 def main():
-    args = sys.argv[1:]
+    # A filtered run (states and/or years) prints only. With --write it also writes: the races it did not build
+    # are carried over from the files as they stand (as 2012-2015 always are), so "2026 --write" after a new
+    # 2026 state file takes a fraction of the full run. A full run rebuilds everything.
+    write_part = "--write" in sys.argv[1:]
+    args = [a for a in sys.argv[1:] if a != "--write"]
     want_state = {a for a in args if a.isalpha()}
     want_year = {int(a) for a in args if a.isdigit()}
     office_sources = {(st, o["office"]): o["sources"] for st, d in json.loads(OFFICES.read_text()).items() for o in d["offices"]}
@@ -130,7 +134,13 @@ def main():
     # 2012-2015 races are built by scripts/project2012/build-statewide-2012-2015.py (no MEDSL or civicAPI that far
     # back, and researched vote counts in place of rounded shares); their rows are carried over untouched.
     races = [r for r in tracked_races() if r.year >= 2016 and (not want_state or r.state in want_state) and (not want_year or r.year in want_year)]
-    early = {name: [x for x in csv.DictReader(open(OUT / name, newline="")) if int(x["year"]) < 2016] for name in ("statewide_races.csv", "statewide_county_results.csv")}
+    built = {r.race_id for r in races}
+    early = {name: [x for x in csv.DictReader(open(OUT / name, newline="")) if int(x["year"]) < 2016 or x["race_id"] not in built] for name in ("statewide_races.csv", "statewide_county_results.csv")}
+    old_lines = {}   # the coverage list's line for each race carried over
+    if (want_state or want_year) and write_part:
+        for line in (OUT / "coverage.md").read_text().split("\n"):
+            if line.startswith("- "):
+                old_lines[line[2:].split(" ", 1)[0]] = line
     turnout = top_of_ticket()
     race_rows, county_rows, log = [], [], []
     for race in sorted(races, key=lambda r: (r.state, r.seat_id, r.year, r.special)):
@@ -195,25 +205,36 @@ def main():
         race_rows.append(row)
         log.append((race, row["status"], row["source"], tried))
 
-    if not (want_state or want_year):
+    if write_part or not (want_state or want_year):
         with open(OUT / "statewide_races.csv", "w", newline="") as f:
             w = csv.DictWriter(f, fieldnames=list(race_rows[0].keys())); w.writeheader()
             w.writerows(sorted(race_rows + early["statewide_races.csv"], key=lambda x: (x["state"], x["seat_id"], int(x["year"]), int(x["special"]))))
         with open(OUT / "statewide_county_results.csv", "w", newline="") as f:
             w = csv.DictWriter(f, fieldnames=list(county_rows[0].keys())); w.writeheader(); w.writerows(sorted(county_rows + early["statewide_county_results.csv"], key=lambda x: (x["race_id"], x["county_fips"])))   # the order the file is kept in
+        # One entry per race from 2016 on, in the order of the full run: built here, or carried over with its old line.
+        new_line = {race.race_id: f"- {race.race_id} ({race.winner} {race.winner_party} {race.winner_pct}): " + "; ".join(tried) for race, _, _, tried in log}
+        entries = sorted([x for x in race_rows + early["statewide_races.csv"] if int(x["year"]) >= 2016], key=lambda x: (x["state"], x["seat_id"], int(x["year"]), int(x["special"])))
         by = defaultdict(list)
-        for race, status, source, tried in log:
-            by[status].append((race, source, tried))
-        lines = ["# Statewide race results: coverage", "", f"{len(log)} tracked races. " + ", ".join(f"{k}: {len(v)}" for k, v in sorted(by.items())) + ".",
-                 "", "By source: " + ", ".join(f"{k} {n}" for k, n in Counter(s for _, _, s, _ in log).most_common()) + ".", ""]
+        for x in entries:
+            by[x["status"]].append(x)
+        lines = ["# Statewide race results: coverage", "", f"{len(entries)} tracked races. " + ", ".join(f"{k}: {len(v)}" for k, v in sorted(by.items())) + ".",
+                 "", "By source: " + ", ".join(f"{k} {n}" for k, n in Counter(x["source"] for x in entries).most_common()) + ".", ""]
         for status in ("no_county", "check"):
-            lines += [f"## {status}", ""] + [f"- {race.race_id} ({race.winner} {race.winner_party} {race.winner_pct}): " + "; ".join(tried) for race, _, tried in by.get(status, [])] + [""]
+            lines += [f"## {status}", ""]
+            for x in by.get(status, []):
+                line = new_line.get(x["race_id"]) or old_lines.get(x["race_id"])
+                if not line:
+                    sys.exit(f"{x['race_id']}: carried over with status {status} but the coverage list has no line for it; run without a filter")
+                lines.append(line)
+            lines.append("")
         (OUT / "coverage.md").write_text("\n".join(lines))
     c = Counter((s, src) for _, s, src, _ in log)
     for k, n in sorted(c.items()): print(k, n)
-    if want_state or want_year:
+    if (want_state or want_year) and not write_part:
         for race, status, source, tried in log:
             print(f"{race.race_id:60} {status:10} {source:9} | " + "; ".join(tried))
+    elif write_part:
+        print(f"wrote {len(race_rows)} races built here; {len(early['statewide_races.csv'])} carried over")
     else:
         yc = defaultdict(Counter)
         for race, status, _, _ in log: yc[race.year][status] += 1

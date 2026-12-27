@@ -4,11 +4,11 @@ AL,governor,1,1,,,Alabama Secretary of State,0,0,1,1,0.353,
 AL,house,7,7,,,Alabama Secretary of State,0,1,7,7,1.124,
 AL,state_house,105,105,,,Alabama Secretary of State,0,36,105,105,0.681,0.0
 AL,state_senate,35,35,,,Alabama Secretary of State,0,16,35,35,0.608,0.088
-AK,senate,1,1,,,AP certified count (via NYT),0,0,1,0,,
-AK,governor,1,1,,,AP certified count (via NYT),0,0,1,0,,
-AK,house,1,1,,,AP certified count (via NYT),0,1,1,0,,
-AK,state_house,40,40,,,AP certified count (via NYT),0,40,0,0,,
-AK,state_senate,10,10,,,AP certified count (via NYT),0,10,0,0,,
+AK,senate,1,1,,,Alaska Division of Elections,0,0,1,1,0.308,
+AK,governor,1,1,,,Alaska Division of Elections,0,0,1,1,0.291,
+AK,house,1,1,,,Alaska Division of Elections,0,1,1,1,4.579,
+AK,state_house,40,40,,,Alaska Division of Elections,0,40,0,40,,0.0
+AK,state_senate,10,10,,,Alaska Division of Elections,0,10,0,10,,0.0
 AZ,governor,1,1,,,Arizona Secretary of State,0,0,1,1,0.0,
 AZ,house,9,9,,,Arizona Secretary of State,0,0,9,9,0.0,
 AZ,state_house,30,30,,,Arizona Secretary of State,0,0,30,30,0.0,1.01
@@ -35,11 +35,11 @@ DE,senate,1,1,,,Delaware Department of Elections,0,0,1,1,0.0,
 DE,house,1,1,,,Delaware Department of Elections,0,0,1,1,0.0,
 DE,state_house,41,41,,,Delaware Department of Elections,0,0,41,41,,0.022
 DE,state_senate,11,11,,,Delaware Department of Elections,0,0,11,11,,0.0
-FL,senate,1,1,,,AP certified count (via NYT),0,0,1,0,,
-FL,governor,1,1,,,AP certified count (via NYT),0,0,1,0,,
-FL,house,28,28,,,AP certified count (via NYT)/civicAPI,0,1,28,0,,
-FL,state_house,120,120,,,AP certified count (via NYT); county rows scaled from civicAPI/civicAPI,28,50,91,0,,0.0
-FL,state_senate,21,21,,,AP certified count (via NYT); county rows scaled from civicAPI/civicAPI,2,10,19,0,,0.0
+FL,senate,1,1,,,Florida Division of Elections,0,0,1,0,0.009,
+FL,governor,1,1,,,Florida Division of Elections,0,0,1,0,0.096,
+FL,house,28,28,,,Florida Division of Elections/civicAPI,0,1,28,0,0.201,
+FL,state_house,120,120,,,Florida Division of Elections/civicAPI,28,2,91,0,0.61,0.0
+FL,state_senate,21,21,,,Florida Division of Elections,2,0,19,0,0.047,0.0
 GA,senate,1,1,,,Georgia Secretary of State,0,0,1,1,0.0,
 GA,governor,1,1,,,Georgia Secretary of State,0,0,1,1,0.0,
 GA,house,14,14,,,Georgia Secretary of State,0,0,14,14,0.0,
@@ -59,9 +59,9 @@ IL,governor,1,1,,,Illinois State Board of Elections,0,0,1,0,0.454,
 IL,house,17,17,,,Illinois State Board of Elections,0,5,17,0,3.108,
 IL,state_house,118,118,,,Illinois State Board of Elections,0,28,118,0,2599.59,2.767
 IL,state_senate,39,39,,,Illinois State Board of Elections,0,9,39,0,1572.917,0.976
-IN,house,9,9,,,AP certified count (via NYT)/civicAPI,0,0,9,0,,
-IN,state_house,100,100,,,civicAPI,0,3,97,0,,0.0
-IN,state_senate,25,25,,,AP certified count (via NYT); county rows scaled from civicAPI/civicAPI,0,1,25,0,,0.0
+IN,house,9,9,,,Indiana Election Division,0,0,9,0,0.004,
+IN,state_house,100,100,,,Indiana Election Division,0,0,100,0,0.0,0.0
+IN,state_senate,25,25,,,Indiana Election Division,0,0,25,0,0.0,0.041
 IA,senate,1,1,,,Iowa Secretary of State,0,0,1,1,0.0,
 IA,governor,1,1,,,Iowa Secretary of State,0,0,1,1,0.0,
 IA,house,4,4,,,Iowa Secretary of State,0,0,4,4,0.0,
@@ -93,11 +93,11 @@ MA,governor,1,1,,,Massachusetts Secretary of the Commonwealth,0,0,1,1,0.092,
 MA,house,9,9,,,Massachusetts Secretary of the Commonwealth,0,4,9,9,20.652,
 MA,state_house,160,160,,,Massachusetts Secretary of the Commonwealth,0,0,160,160,,0.0
 MA,state_senate,40,40,,,Massachusetts Secretary of the Commonwealth,0,0,40,40,,0.0
-MI,senate,1,1,,,AP certified count (via NYT),0,0,1,0,,
-MI,governor,1,1,,,AP certified count (via NYT),0,0,1,0,,
-MI,house,13,13,,,AP certified count (via NYT),0,0,13,0,,
-MI,state_house,110,110,,,AP certified count (via NYT)/AP certified count (via NYT); county rows scaled from civicAPI,0,110,67,0,,
-MI,state_senate,38,38,,,AP certified count (via NYT)/AP certified count (via NYT); county rows scaled from civicAPI,0,38,31,0,,
+MI,senate,1,1,,,Michigan Department of State,0,0,1,0,0.363,
+MI,governor,1,1,,,Michigan Department of State,0,0,1,0,0.38,
+MI,house,13,13,,,Michigan Department of State,0,2,13,0,4.417,
+MI,state_house,110,110,,,Michigan Department of State,0,11,110,0,62.624,0.0
+MI,state_senate,38,38,,,Michigan Department of State,0,1,38,0,0.413,0.0
 MN,senate,1,1,,,Minnesota Secretary of State,0,0,1,1,0.0,
 MN,governor,1,1,,,Minnesota Secretary of State,0,0,1,1,0.0,
 MN,house,8,8,,,Minnesota Secretary of State,0,0,8,8,0.057,
@@ -117,15 +117,15 @@ NE,senate,1,1,,,Nebraska Secretary of State,0,0,1,1,0.0,
 NE,governor,1,1,,,Nebraska Secretary of State,0,0,1,1,0.0,
 NE,house,3,3,,,Nebraska Secretary of State,0,0,3,3,0.0,
 NE,state_senate,25,25,,,Nebraska Secretary of State,0,0,25,25,0.0,0.0
-NV,governor,1,1,,,AP certified count (via NYT),0,0,1,0,,
-NV,house,4,4,,,AP certified count (via NYT),0,0,4,0,,
-NV,state_house,42,42,,,AP certified count (via NYT)/AP certified count (via NYT); county rows scaled from civicAPI/civicAPI,0,30,21,0,,0.0
-NV,state_senate,11,11,,,AP certified count (via NYT)/AP certified count (via NYT); county rows scaled from civicAPI/civicAPI,0,7,5,0,,0.0
-NH,senate,1,1,,,AP certified count (via NYT),0,0,1,0,,
-NH,governor,1,1,,,AP certified count (via NYT),0,0,1,0,,
-NH,house,2,2,,,AP certified count (via NYT),0,0,2,0,,
-NH,state_house,203,203,,,AP certified count (via NYT),0,203,0,0,,
-NH,state_senate,24,24,,,AP certified count (via NYT),0,24,0,0,,
+NV,governor,1,1,,,Nevada Secretary of State,0,1,1,0,0.681,
+NV,house,4,4,,,Nevada Secretary of State,0,4,4,0,0.883,
+NV,state_house,42,42,,,Nevada Secretary of State,0,32,42,0,12.107,0.0
+NV,state_senate,11,11,,,Nevada Secretary of State,0,9,11,0,7.712,0.0
+NH,senate,1,1,,,New Hampshire Secretary of State,0,0,1,1,0.103,
+NH,governor,1,1,,,New Hampshire Secretary of State,0,0,1,1,0.152,
+NH,house,2,2,,,New Hampshire Secretary of State,0,1,2,2,0.552,
+NH,state_house,203,203,,,New Hampshire Secretary of State,0,0,203,203,,0.055
+NH,state_senate,24,24,,,New Hampshire Secretary of State,0,0,24,24,,0.0
 NJ,senate,1,1,,,New Jersey Division of Elections,0,0,1,0,0.109,
 NJ,house,12,12,,,New Jersey Division of Elections,0,1,12,0,0.652,
 NM,senate,1,1,,,New Mexico Secretary of State,0,0,1,1,0.0,
@@ -133,10 +133,10 @@ NM,governor,1,1,,,New Mexico Secretary of State,0,0,1,1,0.0,
 NM,house,3,3,,,New Mexico Secretary of State,0,0,3,3,0.001,
 NM,state_house,70,70,,,New Mexico Secretary of State,0,0,70,70,0.0,0.0
 NM,state_senate,1,1,,,New Mexico Secretary of State,0,0,1,1,0.0,0.0
-NY,governor,1,1,,,AP certified count (via NYT),0,0,1,0,,
-NY,house,26,26,,,AP certified count (via NYT),0,0,26,0,,
-NY,state_house,150,150,,,AP certified count (via NYT)/AP certified count (via NYT); county rows scaled from civicAPI/civicAPI,0,104,62,0,,0.0
-NY,state_senate,63,63,,,AP certified count (via NYT)/AP certified count (via NYT); county rows scaled from civicAPI/civicAPI,0,48,24,0,,
+NY,governor,1,1,,,New York State Board of Elections,0,1,1,0,3.803,
+NY,house,26,26,,,New York State Board of Elections,0,23,26,0,12.984,
+NY,state_house,150,150,,,New York State Board of Elections,0,125,150,0,34.769,0.0
+NY,state_senate,63,63,,,New York State Board of Elections,0,52,63,0,23.196,0.0
 NC,senate,1,1,,,North Carolina State Board of Elections,0,0,1,1,0.0,
 NC,house,14,14,,,North Carolina State Board of Elections,0,0,14,14,0.006,
 NC,state_house,120,120,,,North Carolina State Board of Elections,0,0,120,120,0.045,0.045
@@ -144,16 +144,16 @@ NC,state_senate,50,50,,,North Carolina State Board of Elections,0,0,50,50,0.021,
 ND,house,1,1,,,North Dakota Secretary of State,0,0,1,0,0.0,
 ND,state_house,27,27,,,North Dakota Secretary of State,0,0,27,0,0.0,0.0
 ND,state_senate,24,24,,,North Dakota Secretary of State,0,0,24,0,0.0,0.0
-OH,senate,1,1,,,AP certified count (via NYT),0,0,1,0,,
-OH,governor,1,1,,,AP certified count (via NYT),0,0,1,0,,
-OH,house,15,15,,,AP certified count (via NYT),0,0,15,0,,
-OH,state_house,99,99,,,"AP certified count (via NYT)/AP certified count (via NYT); county rows scaled from civicAPI/Ohio Secretary of State (official results by precinct, 3 November 2026 general)",0,91,10,0,0.0,
-OH,state_senate,17,17,,,"AP certified count (via NYT)/Ohio Secretary of State (official results by precinct, 3 November 2026 general)",0,16,1,0,0.0,
-OK,senate,1,1,,,AP certified count (via NYT),0,0,1,0,,
-OK,governor,1,1,,,AP certified count (via NYT),0,0,1,0,,
-OK,house,5,5,,,AP certified count (via NYT)/civicAPI,0,0,5,0,,
-OK,state_house,101,101,,,civicAPI,46,55,0,0,,0.0
-OK,state_senate,25,25,,,civicAPI,10,15,0,0,,0.0
+OH,senate,1,1,,,Ohio Secretary of State,0,1,1,0,1.829,
+OH,governor,1,1,,,Ohio Secretary of State,0,1,1,0,1.834,
+OH,house,15,15,,,Ohio Secretary of State,0,15,15,0,3.562,
+OH,state_house,99,99,,,"Ohio Secretary of State/Ohio Secretary of State (official results by precinct, 3 November 2026 general)",0,99,99,0,4.926,0.0
+OH,state_senate,17,17,,,"Ohio Secretary of State/Ohio Secretary of State (official results by precinct, 3 November 2026 general)",0,16,17,0,4.314,0.0
+OK,senate,1,1,,,Oklahoma State Election Board,0,0,1,0,0.0,
+OK,governor,1,1,,,Oklahoma State Election Board,0,0,1,0,0.0,
+OK,house,5,5,,,Oklahoma State Election Board,0,0,5,0,0.0,
+OK,state_house,101,101,,,Oklahoma State Election Board,46,54,55,0,0.0,0.0
+OK,state_senate,25,25,,,Oklahoma State Election Board,10,15,15,0,0.0,0.0
 OR,senate,1,1,,,Oregon Secretary of State,0,1,1,0,0.616,
 OR,governor,1,1,,,Oregon Secretary of State,0,1,1,0,0.567,
 OR,house,6,6,,,Oregon Secretary of State,0,4,6,0,0.912,
@@ -183,11 +183,11 @@ TN,governor,1,1,,,AP certified count (via NYT),0,0,1,0,,
 TN,house,9,9,,,Tennessee Secretary of State,0,0,9,9,0.12,
 TN,state_house,99,99,,,Tennessee Secretary of State,0,64,99,99,0.958,0.0
 TN,state_senate,17,17,,,Tennessee Secretary of State,0,8,17,17,27.102,0.0
-TX,senate,1,1,,,AP certified count (via NYT),0,0,1,0,,
-TX,governor,1,1,,,AP certified count (via NYT),0,0,1,0,,
-TX,house,38,38,,,AP certified count (via NYT)/civicAPI,0,0,38,0,,
-TX,state_house,151,151,,,AP certified count (via NYT)/AP certified count (via NYT); county rows scaled from civicAPI/civicAPI,0,70,138,0,,0.0
-TX,state_senate,17,17,,,AP certified count (via NYT)/AP certified count (via NYT); county rows scaled from civicAPI/civicAPI,0,14,15,0,,0.0
+TX,senate,1,1,,,Texas Secretary of State,0,0,1,0,0.146,
+TX,governor,1,1,,,Texas Secretary of State,0,0,1,0,0.156,
+TX,house,38,38,,,Texas Secretary of State,0,3,38,0,0.612,
+TX,state_house,151,151,,,Texas Secretary of State/civicAPI,0,14,151,0,1.504,0.539
+TX,state_senate,17,17,,,AP certified count (via NYT)/Texas Secretary of State,0,2,16,0,0.503,0.0
 UT,house,4,4,,,Utah Lieutenant Governor,0,0,4,0,0.03,
 UT,state_house,75,75,,,Utah Lieutenant Governor,0,0,75,0,0.118,4.247
 UT,state_senate,15,15,,,Utah Lieutenant Governor,0,0,15,0,0.0,0.0

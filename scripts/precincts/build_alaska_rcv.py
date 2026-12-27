@@ -47,7 +47,11 @@ ROOT = Path(__file__).resolve().parents[2]
 # Exports taken before certification, scaled to the certified first choices. 2022's export matches the
 # Division's official RCV reports to a few votes (Senate final 136,333 / 117,536 vs 136,330 / 117,534),
 # so it is used as it is; 2024's (2024-11-30) holds ~1.3% more ballots than the certified count.
+# 2026's (2026-11-23) agrees with the Division's U.S. House report to 16 votes, but its legislative
+# contests hold 2.6% more votes than the Statement of Votes Cast (0.8% to 8.5% by House district; cause
+# not established, 2026-12-26): its legislative final rounds alone are scaled.
 SCALE_YEARS = {2024}
+SCALE_OFFICES = {2026: {"SLDU", "SLDL"}}
 CVR = ROOT / "data-entry" / "precincts" / "raw" / "official" / "ak_cvr"
 
 
@@ -288,7 +292,7 @@ def main() -> None:
     sums = {}
     for office, arr in offices.items():
         a = np.array(arr)
-        orig = [[v] for v in kept["offices"][office]] if office in kept["offices"] and year in SCALE_YEARS else None
+        orig = [[v] for v in kept["offices"][office]] if office in kept["offices"] and (year in SCALE_YEARS or office in SCALE_OFFICES.get(year, ())) else None
         if orig:
             cert = np.array([sum(r) for r in orig], dtype=float)
             fc = np.array(first_choice[office])
@@ -298,6 +302,28 @@ def main() -> None:
                 if den > 0 and cert[idx].sum() > 0:
                     a[idx] *= cert[idx].sum() / den
             print(f"  {office}: scaled to certified first choices ({cert.sum():.0f} vs CVR {fc.sum():.0f})")
+        if office in SCALE_OFFICES.get(year, ()):
+            # 2026: the certified final round of every legislative contest is on file (the Division's
+            # ranked-choice reports and Statement of Votes Cast, data-entry/results-2026/candidates.csv), so each
+            # district's Democratic, Republican and other figures are then set to it: the cast vote record gives
+            # the split between precincts, the certified count gives the totals.
+            import csv
+            want: dict = defaultdict(lambda: [0, 0, 0])
+            with open(ROOT / "data-entry" / "results-2026" / "candidates.csv", newline="") as f:
+                for r in csv.DictReader(f):
+                    if r["state"] == "AK" and r["special"] == "0" and r["office"] == {"SLDL": "state_house", "SLDU": "state_senate"}[office]:
+                        seat = r["seat"].replace("district", "").upper()
+                        want[seat]["DR".index(r["party_simple"]) if r["party_simple"] in "DR" and r["party_simple"] else 2] += int(r["votes"] or 0)
+            where = [str(x).lstrip("0") for x in doc["districts"][office]]
+            fixed = 0
+            for h in set(where):
+                idx = [i for i in range(n) if where[i] == h]
+                for s_ in range(3):
+                    have = a[idx, s_].sum()
+                    if have > 0 and want[h][s_] > 0:
+                        a[idx, s_] *= want[h][s_] / have
+                        fixed += 1
+            print(f"  {office}: district sums set to the certified final rounds ({fixed} figures)")
         cols = [largest_remainder(a[:, s_], int(round(a[:, s_].sum()))) for s_ in range(3)]
         doc["offices"][office] = [[int(x), int(y), int(z)] for x, y, z in zip(*cols)]
         xlog.begin(office)
@@ -318,6 +344,8 @@ def main() -> None:
         # The site's files hold the final rounds too since 2026-11-26 (correct_site_alaska_rcv.py); what is left is
         # the 2024 export predating certification, scaled by House district here and by contest in the site's files.
         ("AK", o): "Ranked choice, final round from the cast vote record. The 2024 export predates certification: scaled to the certified first choices by House district here, by contest in the site's results."
+        if year != 2026 else
+        "Ranked choice, final round from the cast vote record of 23 Nov 2026. Its legislative contests hold 2.6% more votes than the Statement of Votes Cast (cause not established, 2026-12-26): their final rounds are scaled to the certified first choices by House district, then each district's party sums are set to the certified final round. The U.S. House final round agrees to 16 votes and is not scaled."
         for o in ("USS", "USH", "SLDU", "SLDL", "GOV")
     }
     print("coverage:", update_cells("AK", year, n, sums, truth, explained=explained))

@@ -105,6 +105,11 @@ replaces the feed's write-ins when AP has one, and AP's county rows replace the 
 | `ct_sots` | CT | polling place (summed up); the results site's report download (one CSV per chamber, own office only: the reports leak lines of other chambers). Fusion lines added to the candidate. All 193 contests equal the site's statewide totals. Added 2026-12-01 |
 | `ma_sec` | MA | ward and precinct (summed up); the election statistics site, one CSV per contest (211, listed on the search page), TOTALS line as the state row. Replaces civicAPI and the AP fill-in for the legislature, so the 144 uncontested seats now carry votes. Governor's ticket (surnames only) mapped to the candidate by `MA_TICKET`; Unenrolled filed as Independent. Added 2026-12-02 |
 | `md_sbe` | MD | precinct (summed up); the board's statewide precinct file, one column per counting stage, added. Governor's ticket cut to the first name; vote-for taken from the winners marked. Added 2026-12-05 |
+| `ny_sboe`, `mi_sos`, `nh_sos`, `tx_sos`, `ak_doe`, `nv_sos`, `in_sos` | NY, MI, NH, TX, AK, NV, IN | files downloaded by hand from the state offices (NV: transcribed from the results page into `transcribed/NV.csv`); see "3.2" in `docs/data-standard.md`. Added 2026-12-26 |
+| `oh_sos` | OH | county (summed up); the official canvass summary workbook, downloaded by hand (`raw/direct/OH.xlsx`). Write-ins are one line. Added 2026-12-27 |
+| `nm_sos` (county workbooks) | NM | county; the FED, SW and LGX county workbooks' "Total" sheets, downloaded by hand, used in place of the precinct workbooks' masked TOTALS rows. The one masked cell is the state row less the other counties. Added 2026-12-27 |
+| `fl_dos` | FL | county (summed up); the Division of Elections' tab-separated results file, downloaded by hand (`raw/direct/FL.txt`). Governor lines are tickets, joined in `candidate_names.csv`; write-ins are one line. Added 2026-12-27 |
+| `ok_seb` | OK | state, county; the State Election Board's race and county exports, downloaded by hand (`raw/direct/OK/`); `level="precinct"` reads the precinct export. Added 2026-12-27 |
 | `civicapi` | the other 28 states | state, county |
 | AP fill-in (unofficial) | state legislatures of AK, DE, NH; KY/MI zeros | state only |
 

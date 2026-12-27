@@ -20,6 +20,7 @@ import datetime
 import hashlib
 import json
 import os
+import time
 import re
 import shutil
 import sys
@@ -848,7 +849,19 @@ def step_precinct():
                     cell["DR".index(slot)] += votes
         return out
 
-    files, counts, problems, lists = P.converted(ROOT, STAGE, RR, STD, PM.Yardstick(RR, county_table))
+    # What a state's files are held to, as digests: the cache (precinct_cache.py) takes a state back when these,
+    # its files and the code are what they were.
+    import precinct_cache as PC
+    import pyarrow.parquet as pq
+    held = collections.defaultdict(list)
+    for f in sorted(os.listdir(os.path.join(STAGE, "county"))):
+        if f.endswith(".parquet") and f[:4].isdigit():
+            t = pq.read_table(os.path.join(STAGE, "county", f), columns=["race_id", "round", "place_id", "slot", "votes"]).to_pydict()
+            for row in zip(t["race_id"], t["round"], t["place_id"], t["slot"], t["votes"]):
+                if row[3] in "DR" and row[0].split("-")[2] in ("president", "senate", "governor"):
+                    held[row[0][5:7]].append(repr(row))
+    sigs = {"races": PC.state_sigs(race_rows, total_rows), "county": {st: PC.blake(*sorted(v)) for st, v in held.items()}}
+    files, counts, problems, lists = P.converted(ROOT, STAGE, RR, STD, PM.Yardstick(RR, county_table), PC.Cache(WORK, "converted"), sigs)
     check("every precinct result file sits on its state's precinct list", problems)
     n_files, n_figs, diffs = counts["files"], lists["figures"], lists["diffs"]
     check(f"every precinct result file is rebuilt from the tables, whole ({n_files} files, {n_figs:,} precinct figures, estimate marks, district lists, split pieces, sources and notes)", diffs)
@@ -887,10 +900,11 @@ def step_precinct_reported():
         if f[:4].isdigit():
             race_rows += read_csv(os.path.join(STAGE, "races", f))
             total_rows += read_csv(os.path.join(STAGE, "totals", f))
-    files, counts, problems, _ = PR.reported(ROOT, STAGE, C.Races(race_rows, total_rows))
+    import precinct_cache as PC
+    files, counts, problems, _ = PR.reported(ROOT, STAGE, C.Races(race_rows, total_rows), PC.Cache(WORK, "reported"), PC.state_sigs(race_rows, total_rows))
     check("every office in an as-reported table is a known office", problems)
     check("candidates whose as-reported precinct lines add up to over 105% of their race total", counts.pop("candidates over their race total"), stop=False)
-    n, lines, diffs = PR.roundtrip(ROOT, STAGE, [dict(zip(PR.FILE_COLS, f)) for f in files])
+    n, lines, diffs = counts.pop("roundtrip")
     check(f"every as-reported table is rebuilt from the rows, line for line ({n} tables, {lines:,} lines)", diffs)
     write_csv("precinct/files.csv", PR.FILE_COLS, sorted(files, key=lambda f: [str(x) for x in f]))
     return {"as-reported rows": counts["rows"], "reported precincts": counts["precincts"], "tables": counts["files"], "state-years": counts["state-years"],
@@ -1437,14 +1451,21 @@ def main():
     if only is None:
         shutil.rmtree(STAGE, ignore_errors=True)
     os.makedirs(STAGE, exist_ok=True)
-    notes = []
+    notes, took = [], []
     for name, fn in STEPS:
         if only and name not in only:
             continue
+        t0 = time.time()
         out = fn()
         notes += out.pop("_notes", [])
         print(f"{name}: " + ", ".join(f"{k} {v:,}" for k, v in out.items()))
+        took.append(f"{name} {time.time() - t0:.0f}s")
+    t0 = time.time()
     stops, _ = report()
+    import precinct_cache as PC
+    if PC.STATS:
+        print("cache  " + "; ".join(f"{step}: {v['taken']} taken, {v['computed']} computed" for step, v in sorted(PC.STATS.items())) + ("" if PC.ON else " (STANDARD_NO_CACHE: nothing kept)"))
+    print("time  " + ", ".join(took + [f"report {time.time() - t0:.0f}s"]))
     for level, c in json.load(open(os.path.join(STAGE, "build.json")))["changes"].items():
         if any(v for k, v in c.items() if k != "races"):
             print(f"change  {level}: " + ", ".join(f"{k} {v:,}" for k, v in c.items()))

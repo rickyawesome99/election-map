@@ -24,6 +24,10 @@ ratio; the report gives the count for this placement and for the pages'.
 A seat named by position (Idaho's House 10A, 10B) is its district. Where the race has no Democrat, the pages
 hold the leading other candidate in the Democratic slot (Idaho, Nebraska, South Dakota); so does this.
 
+Alaska: a precinct is placed by the House district in its id (a Senate district is two House districts), and the
+Republican figure is the party's candidates added up, as the standard's race holds it (governor 2026: three), so
+the sum is not held to the pages', whose Republican slot is the leading one alone.
+
 Writes data-entry/state-leg-statewide-2026-own/{ST}.json and report.csv; lib/stateLegDistrictRows.ts reads the
 folder for 2026, and scripts/buildStateLegStatewide2026.ts then writes the store `leg_statewide_2026` from it.
 Rerun after the 2026 precincts of a state are rebuilt and accepted.
@@ -58,6 +62,14 @@ def agreeing(leg_votes, totals, districts):
         return 0
     m = sorted(ratios)[len(ratios) // 2]
     return sum(1 for r in ratios if abs(r / m - 1) <= 0.10)
+
+ORDINAL = {"1st": "first", "2nd": "second", "3rd": "third", "4th": "fourth", "5th": "fifth", "6th": "sixth", "7th": "seventh", "8th": "eighth", "9th": "ninth"}
+
+
+def loose(s):
+    """A named district with its ordinal spelled out and its joining words dropped."""
+    s = re.sub(r"\b(\d(?:st|nd|rd|th))\b", lambda m: ORDINAL.get(m.group(1), m.group(1)), str(s).lower().replace("&", " and "))
+    return re.sub(r"[^a-z0-9]", "", re.sub(r"\band\b", " ", s))
 
 
 def split(rows, placement):
@@ -114,18 +126,32 @@ def main():
             if not ref:
                 continue
             keys = {fold(k): k for k in ref}
+            named = {loose(k): k for k in ref}   # Massachusetts' Senate: "1ST BRISTOL & PLYMOUTH" is "First Bristol and Plymouth"
             leg = x[x.rest.str.startswith(office + "-") & ~x.rest.str.contains("special")]
             placement = defaultdict(lambda: defaultdict(int))
             unknown, leg_votes, leg_slots = set(), defaultdict(int), defaultdict(set)
             for unit, district, v, slot in zip(leg.place_id, leg.district, leg.votes, leg.slot):
                 if v > 0:
-                    k = keys.get(fold(district)) or keys.get(fold(re.sub(r"[A-Za-z]$", "", district))) or keys.get(fold(district).replace("and", ""))
+                    k = keys.get(fold(district)) or keys.get(fold(re.sub(r"[A-Za-z]$", "", district))) or keys.get(fold(district).replace("and", "")) or named.get(loose(district))
                     if k is None:
                         unknown.add(district)
                     else:
                         placement[unit][k] += int(v)
                         leg_votes[k] += int(v)
                         leg_slots[k].add(slot)
+            if st == "AK":
+                # Alaska counts by House district: a precinct's id names it ("DISTRICT_01~..."), and a Senate
+                # district is two House districts in order (A = 1 and 2, ... T = 39 and 40; checked against the
+                # Senate votes on file below). So every precinct is placed, in the half of the Senate not up too.
+                for unit in set(x.place_id):
+                    m = re.search(r"DISTRICT_(\d+)", unit)
+                    if not m or not 1 <= int(m.group(1)) <= 40:
+                        continue
+                    k = keys.get(fold(m.group(1) if office == "state_house" else chr(65 + (int(m.group(1)) - 1) // 2)))
+                    if k and placement.get(unit) and set(placement[unit]) != {k}:
+                        unknown.add(f"{unit} is not in {k}")
+                    elif k:
+                        placement[unit] = {k: 1}
             for tail, name in RACES.items():
                 if not any(name in d for d in ref.values()):
                     continue
@@ -159,7 +185,7 @@ def main():
                     why = f"{county_rule:.0%} of the votes in precincts with no vote for the chamber"
                 elif lost > 0.001:
                     why = f"{lost:.1%} of the votes could not be placed"
-                elif abs(d_sum - p_d) > SUM_TOLERANCE * max(p_d, 1) or abs(r_sum - p_r) > SUM_TOLERANCE * max(p_r, 1):
+                elif st != "AK" and (abs(d_sum - p_d) > SUM_TOLERANCE * max(p_d, 1) or abs(r_sum - p_r) > SUM_TOLERANCE * max(p_r, 1)):   # Alaska: the pages hold the leading Republican alone, the standard's side adds the party's candidates
                     why = "the districts do not add up to the pages' sum"
                 elif set(cells) != {k for k, d in ref.items() if name in d}:
                     why = "not the pages' set of districts"

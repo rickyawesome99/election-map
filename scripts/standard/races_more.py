@@ -73,7 +73,16 @@ FILE_2026_COLS = ["office", "state", "seat", "special", "race_id", "label", "con
                   "county_rows", "precinct_rows", "precinct_vote_share", "check_civicapi_total", "check_civicapi_diff_pct", "check_ap_total", "check_ap_diff_pct"]
 
 
+# States whose file the user supplied and ruled certified while the certification table has no entry for them
+# (user rule, 2026-12-27: any state file the user gives is treated as certified). Add a state here when its file
+# arrives before data-entry/certification_2026.csv says "certified".
+RULED_CERTIFIED_2026 = {"IN", "NH"}
+
+
 def results_2026(root, names, seats, fips_state, file_rows=None, slots=None, first_rounds=None, leg_first_rounds=None):
+    # `certified`: a race on AP's certified count, or one read from the state's own office in a state that has certified
+    with open(os.path.join(root, "data-entry", "certification_2026.csv"), newline="", encoding="utf-8") as f:
+        state_certified = {x["state"] for x in csv.DictReader(f) if x["status"] == "certified"} | RULED_CERTIFIED_2026
     """`slots` (data/edits/slots.csv): (race id, candidate id) -> the slot a candidate holds where party alone does
     not say (an independent standing in for a party, the second finalist of one party). `party` stays their own."""
     slots = slots or {}
@@ -188,7 +197,7 @@ def results_2026(root, names, seats, fips_state, file_rows=None, slots=None, fir
                 cid = names.resolve(c["candidate"], st, 2026, rid)
                 rows.append([rid, c["round"], cid, names.name.get(cid, c["candidate"]), c["candidate"], p if p in "DRLG" else "I" if p in ("I", "N") else "O", "",
                              slots.get((rid, cid)) or (p if p in "DR" else "O"), int(c["votes"]), inc.get(cid, ""), "", FIRST_ROUND_SOURCES[c["source"]]])
-        races.append([rid, 2026, date, st, office, district, post, seats_n, kind, rnd, total or "", status, 1 if r["source_kind"] == "certified" else "", note])
+        races.append([rid, 2026, date, st, office, district, post, seats_n, kind, rnd, total or "", status, 1 if r["source_kind"] == "certified" or (r["source_kind"] == "direct" and st in state_certified) else "", note])
         totals += rows
         aliases.append([f'results2026-{office}-{r["race_id"]}', rid, "2026 results key"])
         details.append([rid, r["source"], r["source_url"], r["fetched_at"], r["source_kind"], r["flags"], ""])

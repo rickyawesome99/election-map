@@ -465,6 +465,14 @@ def main():
                 continue
             c = civic.get(k)
             race = rename(race, match_names(race, c), c)
+            if st == "AK" and not race.county and c is not None and c.county:
+                # Alaska counts by House district and prints nothing by borough: the feed's borough rows stay,
+                # as they were before the state's statements were read, for the candidates of the race.
+                for (f, cc), v in c.county.items():
+                    if cc in race.state:
+                        race.county[(f, cc)] = v
+                race.county_name = dict(c.county_name)
+                race.county_source = "civicAPI (borough rows: the Division of Elections counts by House district)"
             chosen[k] = (race, s, civ_meta.get(k), fetched)
             n += 1
         log(f"{st}: {n} races from {s['source']}")

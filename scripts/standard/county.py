@@ -355,6 +355,8 @@ def results_2026(root, R, counties, alias, race_source):
         own_round = "general" if "general" in R.rounds[rid] else R.race[rid]["deciding_round"] if rid in R.race else "general"
         source = next((t["source"] for t in R.rounds[rid].get(own_round, [])), None) if rid in race_source else None
         source = source or race_source.get(rid, SOURCE_COUNTY)
+        if source == "state_election_office" and all(r["source"].startswith("civicAPI") for _, ls in parts for _, r in ls):
+            source = "civicapi"   # Alaska: the state's count by House district, with the feed's borough rows kept under it
         votes = collections.OrderedDict()
         total = 0
         for fips, lines in parts:

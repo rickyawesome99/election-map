@@ -32,7 +32,7 @@ import common as C  # noqa: E402
 
 OUT = ROOT / "data-entry" / "statewide" / "raw" / "precinct" / "2026"
 WHOLE_FILE = {"enhanced_voting", "ncsbe", "mn_sos", "hi_oe", "clarity", "results_export_counties", "wy_sos", "al_sos", "md_sbe"}
-STATEWIDE = re.compile(r"attorney general|secretary of state|secretary of agriculture|\bpsc\b|treasurer|auditor|comptroller|controller|lieutenant governor|lt\.? governor|commissioner|superintendent|public service|corporation comm|mine inspector|public utilit|railroad|public lands", re.I)
+STATEWIDE = re.compile(r"attorney general|secretary of state|secretary of agriculture|\bpsc\b|treasurer|auditor|comptroller|controller|lieutenant governor|lt\.? governor|commissioner|superintendent|public service|corporation comm|mine inspector|public utilit|railroad|public lands|chief financial officer", re.I)
 NOT_STATEWIDE = re.compile(r"county|city|town|village|judge|justice|court|question|amendment|proposition|measure|retain|retention|soil|water|school board|school district|hospital|fire|college|precinct committee|primary", re.I)
 OFFICE = {"house": "USH", "senate": "USS", "governor": "GOV"}
 PARTY = {"D": "DEMOCRAT", "R": "REPUBLICAN", "L": "LIBERTARIAN", "G": "GREEN", "I": "INDEPENDENT", "W": "WRITE-IN", "O": "OTHER"}

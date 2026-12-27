@@ -26,6 +26,22 @@ export interface MethodologyChange {
 
 export const METHODOLOGY_CHANGELOG: MethodologyChange[] = [
   {
+    date: "2026-12-27",
+    models: ["state-leg", "war"],
+    kind: "data",
+    title: "2026 results: Ohio, New Mexico, Florida and Oklahoma read from the states' own files; a state's file counts as certified",
+    detail: "Four more states' 2026 results are read from files downloaded by hand from their election offices: Ohio's official canvass workbook, New Mexico's county workbooks (which, unlike its precinct workbooks, hide no small counts), Florida's county results file and Oklahoma's race and county exports. Senate, governor, U.S. House, legislature and tracked statewide offices in these states now come from the state, by county. From this date a race read from a state's own file is marked certified, and New Hampshire's 2026 precinct results are shown on that footing.",
+    effect: "No winner changes. Ohio: the auditor's race rises from a partial count to 2,291,590 to 2,339,850, and five totals fall by named write-in votes that had been counted twice. Florida: the agriculture commissioner's race moves from a feed count to the state's (3,990,551 to 4,164,233). New Mexico and Oklahoma: every total is unchanged; New Mexico's statewide offices now have county figures that add up to the state totals. Ohio's governor, Senate and four statewide offices and Oklahoma's seven statewide offices are now split by legislative district: a precinct with no legislative vote (an unopposed Oklahoma seat is on no ballot; half of Ohio's Senate was up) is placed by its mapped precinct. Alaska's governor and Senate are split by its 40 House and 20 Senate districts, Arizona's mine inspector and Massachusetts' four statewide offices by both chambers, and Massachusetts' governor and Senate by Senate district move by up to 189 votes now that they are placed from the precincts as reported.",
+  },
+  {
+    date: "2026-12-26",
+    models: ["state-leg", "war"],
+    kind: "data",
+    title: "2026 results: New York, Michigan, New Hampshire, Texas, Alaska, Nevada and Indiana read from the states' own files",
+    detail: "Five more states' 2026 results are read from files downloaded by hand from their election offices: New York's certified workbook (a candidate's party lines added together, counted as Democratic or Republican where one of the lines is), Michigan's official county file, New Hampshire's town and ward workbooks (recounts and the Ballot Law Commission's decision taken), Texas' county canvass and Alaska's Statement of Votes Cast with its ranked-choice reports, Nevada's results page (its county tables, read from screenshots) and Indiana's statewide export by precinct, which is treated as certified. Alaska and New Hampshire gain 2026 precinct results. Alaska's first choices and final rounds from 2022 to 2026 were also set to the Division of Elections' reports, and three party labels were corrected from official documents (Oregon House 18 and 29, Colorado House 56).",
+    effect: "No winner changes in 2026. New York: 58 unopposed legislative seats rise to the certified count. New Hampshire: 32 unopposed House seats and Senate 10 gain their counts. Nevada: 14 unopposed legislative seats rise to the state's count. Indiana: four U.S. House totals fall by write-in votes that were counted twice, and its 2026 precinct results are shown. Alaska 2024 House 28: the winner is Elexie Moore, after the recount (3,243 to 3,234).",
+  },
+  {
     date: "2026-12-26",
     models: ["state-leg"],
     kind: "data",

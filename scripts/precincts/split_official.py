@@ -218,6 +218,14 @@ def results_2026(st: str) -> None:
                     for r in csv.DictReader(fh) if r["state"] == st and r["office"].startswith("state_")}
         leg = d["office"].isin(["state_house", "state_senate"])
         d.loc[leg, "seat"] = [name.get((o, x), x) for o, x in zip(d.loc[leg, "office"], d.loc[leg, "seat"])]
+    if st == "NH":  # House districts are numbered within a county: the results build's "belknapdistrict1" is the map build's "BE1"
+        house = d["office"] == "state_house"
+        d.loc[house, "seat"] = d.loc[house, "seat"].str.replace(r"^([a-z]{2})[a-z]*district(\d+)$", lambda m: m.group(1).upper() + m.group(2), regex=True)
+    if st == "AK":  # no boroughs in the state's count: the House district stands where the county does, as in the 2022 table; Senate "districta" is "A"
+        hd = d["precinct_name"].str.extract(r"^(?:(\d\d)-\d\d\d |District (\d+) |HD(\d+) )")
+        d["county_name"] = "DISTRICT " + hd[0].fillna(hd[1]).fillna(hd[2]).fillna("0").str.zfill(2)
+        senate = d["office"] == "state_senate"
+        d.loc[senate, "seat"] = d.loc[senate, "seat"].str.replace(r"^district", "", regex=True).str.upper()
     if st == "WA":
         d["precinct_name"] = washington_names(d)
     keep = None

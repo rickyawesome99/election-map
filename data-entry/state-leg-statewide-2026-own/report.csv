@@ -1,4 +1,8 @@
 state,chamber,race,districts,dem_votes,rep_votes,pages_dem,pages_rep,county_rule_pct,moved_median_pct,moved_worst_pct,contested,agreeing,pages_agreeing,written,why_not
+AK,house,governor,40,145546,138531,145546,79363,0.0,0.57,2.0,18,18,18,yes,
+AK,house,senate,40,144583,138129,144583,132022,0.1,0.62,2.7,18,18,18,yes,
+AK,senate,governor,20,145546,138531,145546,79363,0.0,0.40,1.2,4,4,4,yes,
+AK,senate,senate,20,144583,138129,144583,132022,0.1,0.52,1.8,4,4,4,yes,
 AL,house,governor,105,806868,872910,806865,872908,0.0,0.82,13.2,33,33,32,yes,
 AL,house,senate,105,759018,918207,759018,918207,0.0,0.86,13.3,33,33,32,yes,
 AL,senate,governor,35,806868,872910,806868,872912,0.0,0.33,4.6,14,14,14,yes,
@@ -39,8 +43,8 @@ LA,house,senate,0,0,0,720515,746465,100.0,,,0,0,0,,no legislative votes by preci
 LA,senate,senate,0,0,0,720516,746468,100.0,,,0,0,0,,no legislative votes by precinct
 MA,house,governor,160,1691156,930508,1691156,930508,0.0,0.00,0.0,39,39,39,yes,
 MA,house,senate,160,1718276,855969,1718276,855969,0.0,0.00,0.0,39,39,39,yes,
-MA,senate,governor,20,1500305,817497,1691155,930507,47.5,79.49,169.4,3,1,3,,20 seats match no district (1ST BRISTOL & PLYMOUTH; 1ST ESSEX; 1ST ESSEX & MIDDLESEX)
-MA,senate,senate,20,1524213,753172,1718277,855969,47.5,79.75,169.2,3,1,3,,20 seats match no district (1ST BRISTOL & PLYMOUTH; 1ST ESSEX; 1ST ESSEX & MIDDLESEX)
+MA,senate,governor,40,1691156,930508,1691155,930507,0.0,0.00,0.5,7,7,7,yes,
+MA,senate,senate,40,1718276,855969,1718277,855969,0.0,0.00,0.5,7,7,7,yes,
 MD,house,governor,71,1477881,684056,1477881,684056,0.0,0.00,8.2,48,5,5,yes,
 MD,senate,governor,47,1477881,684056,1477882,684056,0.0,0.00,8.2,27,27,27,yes,
 ME,house,governor,151,391364,272710,391365,272710,3.8,1.12,71.5,105,85,91,,4% of the votes in precincts with no vote for the chamber
@@ -57,10 +61,18 @@ NC,house,senate,120,2480649,1648867,2480649,1648867,0.0,0.16,289.8,84,84,68,yes,
 NC,senate,senate,50,2480649,1648867,2480649,1648866,0.0,0.06,285.6,44,44,38,yes,
 NE,senate,governor,25,297285,314570,328306,385502,46.2,69.80,198.3,0,0,0,,46% of the votes in precincts with no vote for the chamber
 NE,senate,senate,25,306733,311936,338741,382401,46.2,69.56,197.7,0,0,0,,46% of the votes in precincts with no vote for the chamber
-NM,house,governor,70,416400,309528,416399,309529,0.0,0.38,12.2,31,31,30,yes,
-NM,house,senate,70,459017,266499,459017,266499,0.0,0.40,12.2,31,31,30,yes,
-NM,senate,governor,0,0,0,416399,309530,100.0,,,0,0,0,,no legislative votes by precinct
-NM,senate,senate,0,0,0,459017,266499,100.0,,,0,0,0,,no legislative votes by precinct
+NH,house,governor,157,297834,324734,297832,324734,4.0,0.00,17.7,127,18,31,,46 seats match no district (BE8; CA7; CA8)
+NH,house,senate,157,356425,268682,356425,268682,4.0,0.00,17.6,127,18,31,,46 seats match no district (BE8; CA7; CA8)
+NH,senate,governor,24,297834,324734,297834,324734,0.0,0.00,0.0,23,23,23,yes,
+NH,senate,senate,24,356425,268682,356425,268682,0.0,0.00,0.0,23,23,23,yes,
+NM,house,governor,70,416400,309528,416432,309535,0.0,0.39,12.2,31,31,30,yes,
+NM,house,senate,70,459017,266499,459027,266515,0.0,0.40,12.2,31,31,30,yes,
+NM,senate,governor,0,0,0,416432,309536,100.0,,,0,0,0,,no legislative votes by precinct
+NM,senate,senate,0,0,0,459027,266515,100.0,,,0,0,0,,no legislative votes by precinct
+OH,house,governor,99,2460474,2065047,2460470,2065050,0.0,0.00,1.9,90,90,90,yes,
+OH,house,senate,99,2354302,2104029,2354300,2104029,0.0,0.00,1.9,90,90,90,yes,
+OH,senate,governor,17,1936552,1390321,2460475,2065047,50.0,37.18,201.7,16,5,16,,50% of the votes in precincts with no vote for the chamber
+OH,senate,senate,17,1855795,1419290,2354301,2104030,50.0,37.22,201.6,16,5,16,,50% of the votes in precincts with no vote for the chamber
 OK,house,governor,55,467782,477382,514777,582040,40.7,44.70,210.8,50,30,50,,41% of the votes in precincts with no vote for the chamber
 OK,house,senate,55,401497,527818,439523,639860,40.7,44.76,210.9,50,30,50,,41% of the votes in precincts with no vote for the chamber
 OK,senate,governor,14,423960,405199,514776,582039,64.8,109.12,326.4,14,4,14,,65% of the votes in precincts with no vote for the chamber
@@ -77,8 +89,8 @@ SD,house,governor,37,111161,193335,111162,193335,0.0,0.00,3.3,27,18,18,yes,
 SD,house,senate,37,120513,184590,120513,184590,0.0,0.00,3.2,27,17,17,yes,
 SD,senate,governor,35,111161,193335,111161,193334,0.0,0.00,6.5,12,12,12,yes,
 SD,senate,senate,35,120513,184590,120513,184591,0.0,0.00,6.6,12,11,11,yes,
-TN,house,senate,99,887622,1138901,887625,1138902,0.0,0.79,50.8,59,59,59,yes,
-TN,senate,senate,17,726007,734919,887621,1138901,47.3,44.31,83.8,7,3,7,,47% of the votes in precincts with no vote for the chamber
+TN,house,senate,99,887622,1138901,887624,1138901,0.0,0.00,7.6,59,59,59,yes,
+TN,senate,senate,17,726007,734919,887621,1138899,47.3,44.31,83.8,7,3,7,,47% of the votes in precincts with no vote for the chamber
 VA,house,senate,0,0,0,2251716,1393864,100.0,,,0,0,0,,no legislative votes by precinct
 VA,senate,senate,0,0,0,2251716,1393865,100.0,,,0,0,0,,no legislative votes by precinct
 VT,house,governor,109,141631,162048,141631,162048,0.0,0.00,33.2,59,35,32,yes,

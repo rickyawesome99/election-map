@@ -1,16 +1,19 @@
-built 2026-12-27T01:21:58Z
+built 2026-12-27T05:53:28Z
 civicAPI: 5166 races from 5166 payloads; 0 skipped
 AL: 149 races from Alabama Secretary of State
+AK: 53 races from Alaska Division of Elections
 AZ: 70 races from Arizona Secretary of State
 AR: 125 races from Arkansas Secretary of State
 CA: 153 races from California Secretary of State
 CO: 96 races from Colorado Secretary of State
 CT: 193 races from Connecticut Secretary of the State
 DE: 54 races from Delaware Department of Elections
+FL: 139 races from Florida Division of Elections
 GA: 252 races from Georgia Secretary of State
 HI: 40 races from Hawaii Office of Elections
 ID: 109 races from Idaho Secretary of State
 IL: 176 races from Illinois State Board of Elections
+IN: 134 races from Indiana Election Division
 IA: 131 races from Iowa Secretary of State
 KS: 133 races from Kansas Secretary of State
 KY: 126 races from Kentucky State Board of Elections
@@ -18,21 +21,28 @@ LA: 8 races from Louisiana Secretary of State
 ME: 190 races from Maine Secretary of State
 MD: 127 races from Maryland State Board of Elections
 MA: 211 races from Massachusetts Secretary of the Commonwealth
+MI: 163 races from Michigan Department of State
 MN: 211 races from Minnesota Secretary of State
 MS: 5 races from Mississippi Secretary of State
 MO: 188 races from Missouri Secretary of State
 MT: 128 races from Montana Secretary of State
 NE: 30 races from Nebraska Secretary of State
+NV: 58 races from Nevada Secretary of State
+NH: 231 races from New Hampshire Secretary of State
 NJ: 13 races from New Jersey Division of Elections
 NM: 76 races from New Mexico Secretary of State
+NY: 240 races from New York State Board of Elections
 NC: 185 races from North Carolina State Board of Elections
 ND: 52 races from North Dakota Secretary of State
+OH: 133 races from Ohio Secretary of State
+OK: 77 races from Oklahoma State Election Board
 OR: 83 races from Oregon Secretary of State
 PA: 246 races from Pennsylvania Department of State
 RI: 117 races from Rhode Island Board of Elections
 SC: 134 races from South Carolina Election Commission
 SD: 75 races from South Dakota Secretary of State
 TN: 126 races from Tennessee Secretary of State
+TX: 206 races from Texas Secretary of State
 UT: 94 races from Utah Lieutenant Governor
 VT: 127 races from Vermont Secretary of State
 VA: 13 races from Virginia Department of Elections
@@ -40,9 +50,9 @@ WA: 132 races from Washington Secretary of State
 WV: 122 races from West Virginia Secretary of State
 WI: 125 races from Wisconsin Elections Commission
 WY: 82 races from Wyoming Secretary of State
-certified counts: 138 federal/governor races moved off the frozen civicAPI count (+823,818 votes)
-certified legislative counts over civicAPI: 271 races: FL 59 IN 1 MI 105 NV 10 NY 25 OH 2 TX 69
-AP fill-in: 594 races, certified: AK 50 MI 43 NH 227 NV 27 NY 127 OH 105 TX 15; still unofficial: 
+certified counts: 1 federal/governor races moved off the frozen civicAPI count (-1,288 votes)
+certified legislative counts over civicAPI: 0 races: 
+AP fill-in: 1 races, certified: TX 1; still unofficial: 
 official rows ('state_house', 'MS', '77', 1): total lines from Mississippi Secretary of State (first round, certified 2026-12-02)
 official rows ('state_house', 'MS', '70', 1): total lines from Mississippi Secretary of State (first round, certified 2026-12-02)
 official rows ('state_house', 'MS', '70', 1): 1 counties from Mississippi Secretary of State (first round, certified 2026-12-02)
@@ -76,7 +86,7 @@ runoff ('house', 'LA', '5', 0): {'Patricia "Pat" Moore': 60718, 'Gabe Firment': 
 runoff ('house', 'LA', '6', 0): {'Chauna Banks': 62091, 'Blake Miguez': 80132} replaces the first round {'Monique Appeaning': 8139, 'Chauna Banks': 51004, 'Rufus Craig': 3478, 'Larry Davis': 11388, 'Rick Edmonds': 49420, 'Patrick "Pat" Forbes': 23869, 'Lindsay Garcia': 33632, 'Michael Mebruer': 3167, 'Blake Miguez': 50376, 'Stephen Wagley': 28239}
 not on the ballot (unopposed, AP roster names only): 115
 coverage: 6262 of 6262 expected races have results
-direct vs civicAPI: 368 races differ by over 0.5%
+direct vs civicAPI: 775 races differ by over 0.5%
   ME-H-71 ME House District 71: direct 3,385 vs civicAPI 2 (+169150.0%)
   ME-H-66 ME House District 66: direct 3,370 vs civicAPI 4 (+84150.0%)
   ME-H-87 ME House District 87: direct 3,216 vs civicAPI 4 (+80300.0%)

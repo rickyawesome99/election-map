@@ -3224,19 +3224,19 @@
   },
   "Plymouth and Barnstable": {
    "senate": {
-    "demVotes": 53468,
-    "repVotes": 40071,
-    "othVotes": 3637,
-    "totalVotes": 97176,
+    "demVotes": 53442,
+    "repVotes": 40053,
+    "othVotes": 3636,
+    "totalVotes": 97131,
     "basis": "votes",
     "splitPct": 0,
     "missingPct": 0
    },
    "governor": {
-    "demVotes": 52056,
-    "repVotes": 42791,
-    "othVotes": 2957,
-    "totalVotes": 97804,
+    "demVotes": 52032,
+    "repVotes": 42771,
+    "othVotes": 2955,
+    "totalVotes": 97758,
     "basis": "votes",
     "splitPct": 0,
     "missingPct": 0
@@ -3304,21 +3304,21 @@
   },
   "Third Bristol and Plymouth": {
    "senate": {
-    "demVotes": 38013,
-    "repVotes": 34330,
-    "othVotes": 3151,
-    "totalVotes": 75494,
+    "demVotes": 38039,
+    "repVotes": 34348,
+    "othVotes": 3152,
+    "totalVotes": 75539,
     "basis": "votes",
-    "splitPct": 2.5,
+    "splitPct": 0,
     "missingPct": 0
    },
    "governor": {
-    "demVotes": 36052,
-    "repVotes": 37022,
-    "othVotes": 2942,
-    "totalVotes": 76016,
+    "demVotes": 36076,
+    "repVotes": 37042,
+    "othVotes": 2944,
+    "totalVotes": 76062,
     "basis": "votes",
-    "splitPct": 2.5,
+    "splitPct": 0,
     "missingPct": 0
    }
   },
@@ -3364,21 +3364,21 @@
   },
   "Second Essex and Middlesex": {
    "senate": {
-    "demVotes": 47121,
-    "repVotes": 29963,
-    "othVotes": 3424,
-    "totalVotes": 80508,
+    "demVotes": 47114,
+    "repVotes": 29966,
+    "othVotes": 3423,
+    "totalVotes": 80503,
     "basis": "votes",
-    "splitPct": 2.5,
+    "splitPct": 0,
     "missingPct": 0
    },
    "governor": {
-    "demVotes": 46367,
-    "repVotes": 32339,
-    "othVotes": 2262,
-    "totalVotes": 80968,
+    "demVotes": 46360,
+    "repVotes": 32343,
+    "othVotes": 2261,
+    "totalVotes": 80964,
     "basis": "votes",
-    "splitPct": 2.5,
+    "splitPct": 0,
     "missingPct": 0
    }
   },
@@ -3424,21 +3424,21 @@
   },
   "First Essex": {
    "senate": {
-    "demVotes": 23097,
-    "repVotes": 10593,
-    "othVotes": 1798,
-    "totalVotes": 35488,
+    "demVotes": 23104,
+    "repVotes": 10590,
+    "othVotes": 1799,
+    "totalVotes": 35493,
     "basis": "votes",
-    "splitPct": 3,
+    "splitPct": 0,
     "missingPct": 0
    },
    "governor": {
-    "demVotes": 22607,
-    "repVotes": 11757,
-    "othVotes": 1314,
-    "totalVotes": 35678,
+    "demVotes": 22614,
+    "repVotes": 11753,
+    "othVotes": 1315,
+    "totalVotes": 35682,
     "basis": "votes",
-    "splitPct": 3,
+    "splitPct": 0,
     "missingPct": 0
    }
   },
@@ -3564,19 +3564,19 @@
   },
   "Worcester and Hampshire": {
    "senate": {
-    "demVotes": 37472,
-    "repVotes": 33414,
+    "demVotes": 37467,
+    "repVotes": 33412,
     "othVotes": 3345,
-    "totalVotes": 74231,
+    "totalVotes": 74224,
     "basis": "votes",
     "splitPct": 0,
     "missingPct": 0
    },
    "governor": {
-    "demVotes": 35893,
-    "repVotes": 35595,
+    "demVotes": 35888,
+    "repVotes": 35593,
     "othVotes": 3105,
-    "totalVotes": 74593,
+    "totalVotes": 74586,
     "basis": "votes",
     "splitPct": 0,
     "missingPct": 0
@@ -3604,39 +3604,39 @@
   },
   "Fourth Middlesex": {
    "senate": {
-    "demVotes": 53617,
-    "repVotes": 22325,
+    "demVotes": 53623,
+    "repVotes": 22330,
     "othVotes": 3660,
-    "totalVotes": 79602,
-    "basis": "votes",
-    "splitPct": 1.4,
-    "missingPct": 0
-   },
-   "governor": {
-    "demVotes": 53509,
-    "repVotes": 24332,
-    "othVotes": 2295,
-    "totalVotes": 80136,
-    "basis": "votes",
-    "splitPct": 1.4,
-    "missingPct": 0
-   }
-  },
-  "Worcester and Middlesex": {
-   "senate": {
-    "demVotes": 39885,
-    "repVotes": 25302,
-    "othVotes": 3046,
-    "totalVotes": 68233,
+    "totalVotes": 79613,
     "basis": "votes",
     "splitPct": 0,
     "missingPct": 0
    },
    "governor": {
-    "demVotes": 38998,
-    "repVotes": 26833,
+    "demVotes": 53515,
+    "repVotes": 24337,
+    "othVotes": 2295,
+    "totalVotes": 80147,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   }
+  },
+  "Worcester and Middlesex": {
+   "senate": {
+    "demVotes": 39881,
+    "repVotes": 25299,
+    "othVotes": 3046,
+    "totalVotes": 68226,
+    "basis": "votes",
+    "splitPct": 0,
+    "missingPct": 0
+   },
+   "governor": {
+    "demVotes": 38994,
+    "repVotes": 26830,
     "othVotes": 2627,
-    "totalVotes": 68458,
+    "totalVotes": 68451,
     "basis": "votes",
     "splitPct": 0,
     "missingPct": 0
@@ -3664,19 +3664,19 @@
   },
   "Third Middlesex": {
    "senate": {
-    "demVotes": 49724,
-    "repVotes": 17675,
+    "demVotes": 49719,
+    "repVotes": 17672,
     "othVotes": 3130,
-    "totalVotes": 70529,
+    "totalVotes": 70521,
     "basis": "votes",
     "splitPct": 0,
     "missingPct": 0
    },
    "governor": {
-    "demVotes": 50008,
-    "repVotes": 19007,
+    "demVotes": 50003,
+    "repVotes": 19004,
     "othVotes": 1867,
-    "totalVotes": 70882,
+    "totalVotes": 70874,
     "basis": "votes",
     "splitPct": 0,
     "missingPct": 0
@@ -3684,21 +3684,21 @@
   },
   "Suffolk and Middlesex": {
    "senate": {
-    "demVotes": 44327,
-    "repVotes": 7685,
-    "othVotes": 4310,
-    "totalVotes": 56322,
+    "demVotes": 44296,
+    "repVotes": 7683,
+    "othVotes": 4308,
+    "totalVotes": 56287,
     "basis": "votes",
-    "splitPct": 0.1,
+    "splitPct": 0,
     "missingPct": 0
    },
    "governor": {
-    "demVotes": 45638,
-    "repVotes": 8525,
-    "othVotes": 2289,
-    "totalVotes": 56452,
+    "demVotes": 45607,
+    "repVotes": 8523,
+    "othVotes": 2288,
+    "totalVotes": 56418,
     "basis": "votes",
-    "splitPct": 0.1,
+    "splitPct": 0,
     "missingPct": 0
    }
   },
@@ -3724,61 +3724,61 @@
   },
   "Second Middlesex": {
    "senate": {
-    "demVotes": 58815,
-    "repVotes": 9955,
-    "othVotes": 5153,
-    "totalVotes": 73923,
+    "demVotes": 58865,
+    "repVotes": 9963,
+    "othVotes": 5156,
+    "totalVotes": 73984,
     "basis": "votes",
-    "splitPct": 4.5,
+    "splitPct": 0,
     "missingPct": 0
    },
    "governor": {
-    "demVotes": 59993,
-    "repVotes": 11050,
-    "othVotes": 3007,
-    "totalVotes": 74050,
+    "demVotes": 60045,
+    "repVotes": 11059,
+    "othVotes": 3009,
+    "totalVotes": 74113,
     "basis": "votes",
-    "splitPct": 4.6,
+    "splitPct": 0,
     "missingPct": 0
    }
   },
   "First Middlesex": {
    "senate": {
-    "demVotes": 29699,
-    "repVotes": 17407,
-    "othVotes": 2670,
-    "totalVotes": 49776,
+    "demVotes": 29708,
+    "repVotes": 17413,
+    "othVotes": 2671,
+    "totalVotes": 49792,
     "basis": "votes",
-    "splitPct": 4.8,
+    "splitPct": 0,
     "missingPct": 0
    },
    "governor": {
-    "demVotes": 29369,
-    "repVotes": 18599,
-    "othVotes": 1952,
-    "totalVotes": 49920,
+    "demVotes": 29378,
+    "repVotes": 18605,
+    "othVotes": 1953,
+    "totalVotes": 49936,
     "basis": "votes",
-    "splitPct": 4.9,
+    "splitPct": 0,
     "missingPct": 0
    }
   },
   "Fifth Middlesex": {
    "senate": {
-    "demVotes": 49822,
-    "repVotes": 20816,
-    "othVotes": 2819,
-    "totalVotes": 73457,
+    "demVotes": 49797,
+    "repVotes": 20805,
+    "othVotes": 2817,
+    "totalVotes": 73419,
     "basis": "votes",
-    "splitPct": 0.1,
+    "splitPct": 0,
     "missingPct": 0
    },
    "governor": {
-    "demVotes": 48925,
-    "repVotes": 22948,
-    "othVotes": 1919,
-    "totalVotes": 73792,
+    "demVotes": 48899,
+    "repVotes": 22936,
+    "othVotes": 1918,
+    "totalVotes": 73753,
     "basis": "votes",
-    "splitPct": 0.1,
+    "splitPct": 0,
     "missingPct": 0
    }
   },
@@ -3884,121 +3884,121 @@
   },
   "Norfolk and Suffolk": {
    "senate": {
-    "demVotes": 53389,
-    "repVotes": 22177,
-    "othVotes": 3579,
-    "totalVotes": 79145,
+    "demVotes": 53318,
+    "repVotes": 22165,
+    "othVotes": 3575,
+    "totalVotes": 79058,
     "basis": "votes",
-    "splitPct": 0.1,
+    "splitPct": 0,
     "missingPct": 0
    },
    "governor": {
-    "demVotes": 52711,
-    "repVotes": 24511,
-    "othVotes": 2572,
-    "totalVotes": 79794,
+    "demVotes": 52642,
+    "repVotes": 24497,
+    "othVotes": 2568,
+    "totalVotes": 79707,
     "basis": "votes",
-    "splitPct": 0.1,
+    "splitPct": 0,
     "missingPct": 0
    }
   },
   "Third Suffolk": {
    "senate": {
-    "demVotes": 34543,
-    "repVotes": 11760,
-    "othVotes": 2474,
-    "totalVotes": 48777,
+    "demVotes": 34477,
+    "repVotes": 11752,
+    "othVotes": 2468,
+    "totalVotes": 48697,
     "basis": "votes",
-    "splitPct": 1.2,
+    "splitPct": 0,
     "missingPct": 0
    },
    "governor": {
-    "demVotes": 34257,
-    "repVotes": 13428,
-    "othVotes": 1448,
-    "totalVotes": 49133,
+    "demVotes": 34190,
+    "repVotes": 13418,
+    "othVotes": 1445,
+    "totalVotes": 49053,
     "basis": "votes",
-    "splitPct": 1.2,
+    "splitPct": 0,
     "missingPct": 0
    }
   },
   "First Suffolk": {
    "senate": {
-    "demVotes": 42374,
-    "repVotes": 11053,
-    "othVotes": 2830,
-    "totalVotes": 56257,
+    "demVotes": 42324,
+    "repVotes": 11051,
+    "othVotes": 2827,
+    "totalVotes": 56202,
     "basis": "votes",
-    "splitPct": 2.4,
+    "splitPct": 0,
     "missingPct": 0
    },
    "governor": {
-    "demVotes": 42124,
-    "repVotes": 12838,
+    "demVotes": 42071,
+    "repVotes": 12837,
     "othVotes": 1834,
-    "totalVotes": 56796,
+    "totalVotes": 56742,
     "basis": "votes",
-    "splitPct": 2.4,
+    "splitPct": 0,
     "missingPct": 0
    }
   },
   "Second Suffolk": {
    "senate": {
-    "demVotes": 40866,
-    "repVotes": 2678,
-    "othVotes": 3264,
-    "totalVotes": 46808,
+    "demVotes": 41052,
+    "repVotes": 2700,
+    "othVotes": 3277,
+    "totalVotes": 47029,
     "basis": "votes",
-    "splitPct": 7.8,
+    "splitPct": 0,
     "missingPct": 0
    },
    "governor": {
-    "demVotes": 41046,
-    "repVotes": 3293,
-    "othVotes": 2489,
-    "totalVotes": 46828,
+    "demVotes": 41235,
+    "repVotes": 3319,
+    "othVotes": 2496,
+    "totalVotes": 47050,
     "basis": "votes",
-    "splitPct": 7.8,
+    "splitPct": 0,
     "missingPct": 0
    }
   },
   "Second Worcester": {
    "senate": {
-    "demVotes": 36001,
-    "repVotes": 19765,
-    "othVotes": 2708,
-    "totalVotes": 58474,
+    "demVotes": 36019,
+    "repVotes": 19773,
+    "othVotes": 2710,
+    "totalVotes": 58502,
     "basis": "votes",
-    "splitPct": 2,
+    "splitPct": 0,
     "missingPct": 0
    },
    "governor": {
-    "demVotes": 35406,
-    "repVotes": 21271,
-    "othVotes": 2081,
-    "totalVotes": 58758,
+    "demVotes": 35424,
+    "repVotes": 21279,
+    "othVotes": 2083,
+    "totalVotes": 58786,
     "basis": "votes",
-    "splitPct": 2,
+    "splitPct": 0,
     "missingPct": 0
    }
   },
   "First Worcester": {
    "senate": {
-    "demVotes": 32290,
-    "repVotes": 14044,
-    "othVotes": 2505,
-    "totalVotes": 48839,
+    "demVotes": 32277,
+    "repVotes": 14038,
+    "othVotes": 2503,
+    "totalVotes": 48818,
     "basis": "votes",
-    "splitPct": 0.9,
+    "splitPct": 0,
     "missingPct": 0
    },
    "governor": {
-    "demVotes": 32112,
-    "repVotes": 14990,
-    "othVotes": 1937,
-    "totalVotes": 49039,
+    "demVotes": 32099,
+    "repVotes": 14984,
+    "othVotes": 1935,
+    "totalVotes": 49018,
     "basis": "votes",
-    "splitPct": 0.9,
+    "splitPct": 0,
     "missingPct": 0
    }
   }

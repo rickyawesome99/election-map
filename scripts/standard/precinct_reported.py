@@ -115,7 +115,10 @@ class Names:
         return self.memo[key]
 
 
-def reported(root, stage, R):
+def reported(root, stage, R, cache=None, state_sig=None):
+    """cache, state_sig: precinct_cache.Cache and its digests of each state's races. A state and year whose source
+    tables, races and code are what they were is taken from the cache, its tables and its part of every list."""
+    import precinct_cache as PC
     index = P.RaceIndex(R)
     names = Names(R)
     named = collections.Counter()   # lines and votes with and without a candidate id
@@ -128,13 +131,16 @@ def reported(root, stage, R):
         by[(year, parts[0])].append((parts[1] if len(parts) == 3 else "table", path))
     files, counts, problems = [], collections.Counter(), []
     sums = collections.Counter()  # (year, state, office code, source) -> D, R votes
-    for (year, st), variants in sorted(by.items()):
+    lines_compared, diffs = 0, []
+
+    def cell(year, st, variants):
+        c_files, c_problems, c_sums, c_named, c_cand = [], [], {}, collections.Counter(), {}
         frames = []
         for source, path in variants:
             df = pq.read_table(path).to_pandas()
             df["source"] = source
             frames.append(df)
-            files.append([year, st, source, os.path.relpath(path, root), len(df), df[["county", "jurisdiction", "precinct"]].drop_duplicates().shape[0], int(df["votes"].sum())])
+            c_files.append([year, st, source, os.path.relpath(path, root), len(df), df[["county", "jurisdiction", "precinct"]].drop_duplicates().shape[0], int(df["votes"].sum())])
         df = pd.concat(frames, ignore_index=True)
         for k in ("county", "jurisdiction", "precinct", "district", "candidate", "party", "mode", "office"):
             df[k] = df[k].fillna("").astype(str)
@@ -150,7 +156,7 @@ def reported(root, stage, R):
         df = df.merge(places, on=["county", "jurisdiction", "precinct"], how="left")
         bad = sorted(set(df["office"]) - set(CODE))
         if bad:
-            problems.append(f"{st} {year}: offices {bad} are not known")
+            c_problems.append(f"{st} {year}: offices {bad} are not known")
             df = df[df["office"].isin(CODE)]
         df["code"] = df["office"].map(CODE)
         keys = df[["code", "district"]].drop_duplicates()
@@ -163,15 +169,15 @@ def reported(root, stage, R):
         df.loc[df["writein"].astype(bool) & (df["party_code"] == "O"), "party_code"] = "W"
         df["slot"] = np.where(df["party_code"].isin(["D", "R"]), df["party_code"], "O")
         for (code, source), g in df.groupby(["code", "source"]):
-            sums[(year, st, code, source)] = (int(g.loc[g["slot"] == "D", "votes"].sum()), int(g.loc[g["slot"] == "R", "votes"].sum()), int(g["votes"].sum()))
+            c_sums[(year, st, code, source)] = (int(g.loc[g["slot"] == "D", "votes"].sum()), int(g.loc[g["slot"] == "R", "votes"].sum()), int(g["votes"].sum()))
         pairs = df[["race_id", "candidate"]].drop_duplicates()
         pairs["candidate_id"] = [names.find(r, c) for r, c in zip(pairs["race_id"], pairs["candidate"])]
         df = df.merge(pairs, on=["race_id", "candidate"], how="left")
         has = df["candidate_id"] != ""
-        named["lines"] += len(df); named["lines with id"] += int(has.sum())
-        named["votes"] += int(df["votes"].sum()); named["votes with id"] += int(df.loc[has, "votes"].sum())
+        c_named["lines"] += len(df); c_named["lines with id"] += int(has.sum())
+        c_named["votes"] += int(df["votes"].sum()); c_named["votes with id"] += int(df.loc[has, "votes"].sum())
         for (rid_, cid, source), v in df[has].groupby(["race_id", "candidate_id", "source"])["votes"].sum().items():
-            cand_sums[(rid_, cid, source)] = int(v)
+            c_cand[(rid_, cid, source)] = int(v)
         df = df.sort_values(["source", "race_id", "reported_id", "candidate", "party", "mode"], kind="stable")
         n = len(df)
         P._write(stage, f"precinct/{year}/{st}.parquet", pa.table({
@@ -184,10 +190,34 @@ def reported(root, stage, R):
             "reported_id": pa.array(places["reported_id"], pa.string()), "county_id": _dict(places["county"]),
             "jurisdiction": pa.array(places["jurisdiction"], pa.string()), "name": pa.array(places["precinct"], pa.string()),
         }))
-        counts["rows"] += n
-        counts["precincts"] += len(places)
+        rt = roundtrip(root, stage, [dict(zip(FILE_COLS, f)) for f in c_files])
+        return {"files": c_files, "problems": c_problems, "sums": c_sums, "named": c_named, "cand": c_cand, "rows": n, "precincts": len(places),
+                "roundtrip": (rt[1], rt[2])}
+
+    for (year, st), variants in sorted(by.items()):
+        rels = [f"precinct/{year}/{st}.parquet", f"places/precincts_reported/{year}/{st}.parquet"]
+        key = got = None
+        if cache is not None:
+            key = PC.blake("reported", PC.code_sig(), year, st, (state_sig or {}).get(st, ""), *[x for source, path in variants for x in (source, os.path.relpath(path, root), PC.file_sig(path))])
+            got = cache.get(key, stage)
+        if got is None:
+            got = cell(year, st, variants)
+            if cache is not None:
+                cache.put(key, stage, rels, got)
+        files += got["files"]
+        problems += got["problems"]
+        for k, v in got["sums"].items():
+            sums[k] = v
+        named.update(got["named"])
+        cand_sums.update(got["cand"])
+        counts["rows"] += got["rows"]
+        counts["precincts"] += got["precincts"]
         counts["files"] += len(variants)
         counts["state-years"] += 1
+        lines_compared += got["roundtrip"][0]
+        diffs += got["roundtrip"][1]
+    if cache is not None:
+        cache.prune()
     # A candidate whose precinct lines add up far from the race total: listed, the id stays (a partial table, or a wrong match).
     off = []
     for (rid_, cid, source), v in sorted(cand_sums.items()):
@@ -196,6 +226,7 @@ def reported(root, stage, R):
             off.append(f"{rid_} {cid} ({source}): {v:,} in precinct lines, {tot:,} in the race")
     counts.update(named)
     counts["candidates over their race total"] = off
+    counts["roundtrip"] = (len(files), lines_compared, diffs)   # every table rebuilt from its rows, state and year by state and year
     return files, counts, problems, sums
 
 

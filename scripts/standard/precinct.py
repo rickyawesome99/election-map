@@ -230,9 +230,11 @@ def state_docs(root, std, st, accepted):
     return docs, new
 
 
-def converted(root, stage, R, std=None, yardstick=None):
+def converted(root, stage, R, std=None, yardstick=None, cache=None, sigs=None):
     """Writes the Parquet files into the staging folder. Returns (file rows, counts, problems, lists).
-    yardstick: precinct_match.Yardstick; with it every file is matched to the certified totals first."""
+    yardstick: precinct_match.Yardstick; with it every file is matched to the certified totals first.
+    cache, sigs: precinct_cache.Cache and the digests {"races": {state: ..}, "county": {state: ..}} of what a state's
+    files are held to; a state whose inputs are what they were is taken from the cache, tables and lists."""
     import glob
     import precinct_match as M
     std = std or os.path.join(root, "data", "standard")
@@ -263,7 +265,27 @@ def converted(root, stage, R, std=None, yardstick=None):
         return out
 
     states = sorted(os.path.basename(p)[:-5] for p in glob.glob(os.path.join(root, "public", "precincts", "index", "*.json")))
-    for st in states:
+    module_write = _write
+
+    def one_state(st):
+        """One state, every year: its tables written, and what it adds to each list and count of the step."""
+        match_log, matched, coverage, taken, diffs, n_figs = [], [], [], [], [], 0
+        files, problems, junk_districts, code_lines, odd_estimates = [], [], [], [], []
+        unknown, piece_gap, counts, sums, slot_sums = collections.Counter(), collections.Counter(), collections.Counter(), collections.Counter(), {}
+        written = []
+
+        def _write(stage_, rel, table):
+            written.append(rel)
+            module_write(stage_, rel, table)
+
+        def holders_for(rid, rnd, basis, known):
+            out = []
+            for slot in "DR":
+                h = R.holder(rid, rnd, slot) if known and basis == "slot" and rid in R.race else None
+                out.append((h["candidate_id"], h["candidate"], h["party"]) if h else ("", "", slot))
+            out.append(("", OTHER, "O"))
+            return out
+
         ix = json.load(open(os.path.join(root, "public", "precincts", "index", f"{st}.json"), encoding="utf-8"))
         n = len(ix["names"])
         pid = np.arange(ix["first"], ix["first"] + n, dtype=np.int64)
@@ -400,6 +422,35 @@ def converted(root, stage, R, std=None, yardstick=None):
             d = docs[year]
             n_figs += d["n"] * len(d["offices"])
             diffs += compare(d, rebuild(stage, st, str(year), rows))
+        return written, {"match_log": match_log, "matched": matched, "coverage": coverage, "taken": taken, "diffs": diffs, "figures": n_figs, "files": files, "problems": problems,
+                         "junk_districts": junk_districts, "codes": code_lines, "odd_estimates": odd_estimates, "unknown": unknown, "piece_gap": piece_gap, "counts": counts,
+                         "sums": sums, "slot_sums": {k: [int(x) for x in v] for k, v in slot_sums.items()}}
+
+    import precinct_cache as PC
+    for st in states:
+        key = got = None
+        if cache is not None:
+            parts = ["converted", PC.code_sig(), st, (sigs or {}).get("races", {}).get(st, ""), (sigs or {}).get("county", {}).get(st, ""), "matched" if yardstick is not None else "as filed",
+                     PC.file_sig(os.path.join(root, "public", "precincts", "index", f"{st}.json")), repr(sorted((y, [sorted(r.items()) for r in rows]) for y, rows in accepted.get(st, {}).items()))]
+            for path in sorted(glob.glob(os.path.join(built_dir(root), st, "*.json"))):
+                parts += ["built", os.path.basename(path), PC.file_sig(path)]
+            for folder in ("places/precincts", "precinct_converted/*", "precinct_splits/*", "places/precinct_years/*"):
+                for path in sorted(glob.glob(os.path.join(std, folder, f"{st}.parquet"))):
+                    parts += [os.path.relpath(path, std), PC.file_sig(path)]
+            key = PC.blake(*parts)
+            got = cache.get(key, stage)
+        if got is None:
+            rels, got = one_state(st)
+            if cache is not None:
+                cache.put(key, stage, rels, got)
+        match_log += got["match_log"]; matched += got["matched"]; coverage += got["coverage"]; taken += got["taken"]; diffs += got["diffs"]
+        n_figs += got["figures"]
+        files += got["files"]; problems += got["problems"]; junk_districts += got["junk_districts"]; code_lines += got["codes"]; odd_estimates += got["odd_estimates"]
+        unknown.update(got["unknown"]); piece_gap.update(got["piece_gap"]); counts.update(got["counts"]); sums.update(got["sums"])
+        for k, v in got["slot_sums"].items():
+            slot_sums[k] = slot_sums.get(k, 0) + np.array(v, dtype=np.int64)
+    if cache is not None:
+        cache.prune()
     return files, counts, problems, {"match_log": match_log, "matched": matched, "coverage": coverage, "taken": taken, "diffs": diffs, "figures": n_figs,
                                      "unknown": unknown, "piece_gap": piece_gap, "junk_districts": junk_districts, "sums": sums, "slot_sums": slot_sums, "odd_estimates": odd_estimates, "codes": code_lines}
 

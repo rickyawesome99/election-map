@@ -1,0 +1,25 @@
+{
+ "year": 2026,
+ "st": "AK",
+ "office": "USH",
+ "builder": "build_alaska_rcv",
+ "variant": "",
+ "src": "ak-cvr-2026",
+ "written": "2026-12-27T06:59:12Z",
+ "rounding": "each side to its rounded total by largest remainder",
+ "first_pid": 2000001,
+ "n": 402,
+ "shapes": 402,
+ "shapes_are_base": true,
+ "shape_source": "the base precincts (ballots placed by precinct name)",
+ "starts_at": "final-round votes per precinct",
+ "columns": {
+  "all": "cast-vote-record ballots, final round"
+ },
+ "basis": "slot",
+ "stage": "rcv-final",
+ "rows": {
+  "shapes": 800,
+  "built": 400
+ }
+}
