@@ -137,6 +137,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2012-AL-public_service_commission-President,general,,Other candidates,,O,,O,2890,,,state_election_office
 2012-AL-state_house-30-special,general,mack-butler,Mack Butler,Mack Butler,R,,R,1868,,1,ballotpedia
 2012-AL-state_house-30-special,general,beth-mcglaughn,Beth McGlaughn,Beth McGlaughn,D,,D,1629,,,ballotpedia
+2012-AL-state_house-34-special,general,david-standridge,David Standridge,David Standridge,R,,R,,,1,ballotpedia
 2012-AR-house-1,general,scott-ellington,Scott Ellington,Scott Ellington,D,,D,96601,,,medsl
 2012-AR-house-1,general,rick-crawford,Rick Crawford,Rick Crawford,R,,R,138800,1,1,medsl
 2012-AR-house-1,general,,Other candidates,,O,,O,11442,,,medsl
@@ -2532,6 +2533,9 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2012-IA-state_senate-20,general,brad-zaun,Brad Zaun,Brad Zaun,R,,R,24236,1,1,klarner_slers
 2012-IA-state_senate-22,general,pat-ward,Pat Ward,Pat Ward,R,,R,19067,1,1,klarner_slers
 2012-IA-state_senate-22,general,desmund-adams,Desmund Adams,Desmund Adams,D,,D,14626,,,klarner_slers
+2012-IA-state_senate-22-special,general,charles-schneider,Charles Schneider,Charles Schneider,R,,R,5378,,1,state_election_office
+2012-IA-state_senate-22-special,general,desmund-adams,Desmund Adams,Desmund Adams,D,,D,4136,,,state_election_office
+2012-IA-state_senate-22-special,general,,Other candidates,,O,,O,8,,,state_election_office
 2012-IA-state_senate-24,general,jerry-behn,Jerry Behn,Jerry Behn,R,,R,17035,1,1,klarner_slers
 2012-IA-state_senate-24,general,shelly-stotts,Shelly Stotts,Shelly Stotts,D,,D,14049,,,klarner_slers
 2012-IA-state_senate-26,general,mary-jo-wilhelm,Mary Jo Wilhelm,Mary Jo Wilhelm,D,,D,15530,1,1,klarner_slers
@@ -3810,9 +3814,12 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2012-KY-state_senate-11,general,john-schickel,John Schickel,John Schickel,R,,R,46962,1,1,klarner_slers
 2012-KY-state_senate-13,general,kathy-stein,Kathy Stein,Kathy W. Stein,D,,D,30365,1,1,klarner_slers
 2012-KY-state_senate-15,general,chris-girdler,Chris Girdler,Chris Girdler,R,,R,36946,,1,klarner_slers
+2012-KY-state_senate-16-special,general,sara-beth-gregory,Sara Beth Gregory,Sara Beth Gregory,R,,R,6244,,1,state_election_office
+2012-KY-state_senate-16-special,general,bill-conn,Bill Conn,Bill Conn,D,,D,1440,,,state_election_office
 2012-KY-state_senate-17,general,damon-thayer,Damon Thayer,Damon Thayer,R,,R,35343,1,1,klarner_slers
 2012-KY-state_senate-17,general,david-holcomb,David Holcomb,David Holcomb,D,,D,17926,,,klarner_slers
 2012-KY-state_senate-19,general,morgan-mcgarvey,Morgan McGarvey,Morgan McGarvey,D,,D,39327,,1,klarner_slers
+2012-KY-state_senate-19-special,general,morgan-mcgarvey,Morgan McGarvey,Morgan McGarvey,D,,D,38301,,1,state_election_office
 2012-KY-state_senate-21,general,albert-robinson,Albert Robinson,Albert Robinson,R,,R,20490,,1,klarner_slers
 2012-KY-state_senate-21,general,amie-hacker,Amie Hacker,Amie Hacker,D,,D,17583,,,klarner_slers
 2012-KY-state_senate-23,general,chris-mcdaniel-ky,Chris McDaniel,Chris McDaniel,R,,R,23993,,1,klarner_slers
@@ -4611,11 +4618,11 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2012-MI-house-11,general,syed-taj,Syed Taj,Syed Taj,D,,D,158879,,,medsl
 2012-MI-house-11,general,kerry-bentivolio,Kerry Bentivolio,Kerry Bentivolio,R,,R,181788,,1,medsl
 2012-MI-house-11,general,,Other candidates,,O,,O,17472,,,medsl
-2012-MI-house-11-special,general,david-curson,David Curson,David Curson,D,Democratic,D,159258,,1,wikipedia
-2012-MI-house-11-special,general,kerry-bentivolio,Kerry Bentivolio,Kerry Bentivolio,R,Republican,R,151736,,,wikipedia
-2012-MI-house-11-special,general,john-tatar,John Tatar,John Tatar,O,Libertarian,O,11606,,,wikipedia
-2012-MI-house-11-special,general,marc-sosnowski,Marc Sosnowski,Marc Sosnowski,O,U.S. Taxpayers,O,6529,,,wikipedia
-2012-MI-house-11-special,general,,Other candidates,,O,,O,8,,,wikipedia
+2012-MI-house-11-special,general,david-curson,David Curson,David Curson,D,Democratic,D,159258,,1,state_election_office
+2012-MI-house-11-special,general,kerry-bentivolio,Kerry Bentivolio,Kerry Bentivolio,R,Republican,R,151736,,,state_election_office
+2012-MI-house-11-special,general,john-tatar,John Tatar,John Tatar,O,Libertarian,O,11606,,,state_election_office
+2012-MI-house-11-special,general,marc-sosnowski,Marc Sosnowski,Marc Sosnowski,O,U.S. Taxpayers,O,6529,,,state_election_office
+2012-MI-house-11-special,general,,Other candidates,,O,,O,8,,,state_election_office
 2012-MI-house-12,general,john-dingell,John Dingell,John D Dingell,D,,D,216884,1,1,medsl
 2012-MI-house-12,general,cynthia-kallgren,Cynthia Kallgren,Cynthia Kallgren,R,,R,92472,,,medsl
 2012-MI-house-12,general,,Other candidates,,O,,O,9867,,,medsl
@@ -5658,8 +5665,17 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2012-MS-senate,general,albert-gore,Albert Gore,Albert Gore,D,,D,503467,,,site_files_2026-12
 2012-MS-senate,general,roger-wicker,Roger Wicker,Roger Wicker,R,,R,709626,1,1,site_files_2026-12
 2012-MS-senate,general,,Other candidates,,O,,O,28475,,,site_files_2026-12
-2012-MS-state_house-52-special,general,bill-kinkade,Bill Kinkade,Bill Kinkade,R,,R,,,1,ballotpedia
-2012-MS-state_senate-19-special,general,david-parker-ms,David Parker,David Parker,R,,R,,,1,ballotpedia
+2012-MS-state_house-52-special,general,bill-kinkade,Bill Kinkade,Bill Kinkade,O,Nonpartisan,O,5284,,,state_election_office
+2012-MS-state_house-52-special,general,jeremy-bryan,Jeremy Bryan,Jeremy Bryan,O,Nonpartisan,O,3009,,,state_election_office
+2012-MS-state_house-52-special,general,van-wicker,Van Wicker,Van Wicker,O,Nonpartisan,O,2666,,,state_election_office
+2012-MS-state_house-52-special,runoff,bill-kinkade,Bill Kinkade,Bill Kinkade,O,Nonpartisan,O,1571,,1,state_election_office
+2012-MS-state_house-52-special,runoff,jeremy-bryan,Jeremy Bryan,Jeremy Bryan,O,Nonpartisan,O,1030,,,state_election_office
+2012-MS-state_senate-19-special,general,david-parker-ms,David Parker,David Parker,O,Nonpartisan,O,10396,,,state_election_office
+2012-MS-state_senate-19-special,general,pat-nelson,Pat Nelson,Pat Nelson,O,Nonpartisan,O,8307,,,state_election_office
+2012-MS-state_senate-19-special,general,kevin-blackwell,Kevin Blackwell,Kevin Blackwell,O,Nonpartisan,O,8059,,,state_election_office
+2012-MS-state_senate-19-special,general,michael-smith-ms,Michael Smith,Mike Smith,O,Nonpartisan,O,3504,,,state_election_office
+2012-MS-state_senate-19-special,runoff,david-parker-ms,David Parker,David Parker,O,Nonpartisan,O,3971,,1,state_election_office
+2012-MS-state_senate-19-special,runoff,pat-nelson,Pat Nelson,Pat Nelson,O,Nonpartisan,O,2432,,,state_election_office
 2012-MT-attorney_general,general,pam-bucy,Pam Bucy,Pam Bucy,D,,D,218228,,,openelections
 2012-MT-attorney_general,general,tim-fox,Tim Fox,Tim Fox,R,,R,252916,,1,openelections
 2012-MT-auditor,general,monica-lindeen,Monica Lindeen,Monica Lindeen,D,,D,248447,,1,openelections
@@ -7313,6 +7329,12 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2012-NJ-senate,general,bob-menendez,Bob Menendez,Bob Menendez,D,,D,1987680,1,1,site_files_2026-12
 2012-NJ-senate,general,joe-kyrillos,Joe Kyrillos,Joe Kyrillos,R,,R,1329534,,,site_files_2026-12
 2012-NJ-senate,general,,Other candidates,,O,,O,59435,,,site_files_2026-12
+2012-NJ-state_house-16-special,general,donna-simon,Donna Simon,Donna Simon,R,,R,46211,,1,state_election_office
+2012-NJ-state_house-16-special,general,marie-corfield,Marie Corfield,Marie Corfield,D,,D,45235,,,state_election_office
+2012-NJ-state_house-26-special,general,bettylou-decroce,Bettylou Decroce,Betty Lou DeCroce,R,,R,51485,,1,state_election_office
+2012-NJ-state_house-26-special,general,joseph-raich,Joseph Raich,Joseph R. Raich,D,,D,33618,,,state_election_office
+2012-NJ-state_house-4-special,general,gabriela-mosquera,Gabriela Mosquera,Gabriela Mosquera,D,,D,55027,,1,state_election_office
+2012-NJ-state_house-4-special,general,shelley-lovett,Shelley Lovett,Shelley Lovett,R,,R,35835,,,state_election_office
 2012-NM-house-1,general,michelle-lujan-grisham,Michelle Lujan Grisham,Michelle Lujan Grisham,D,,D,162924,,1,medsl
 2012-NM-house-1,general,janice-arnold-jones,Janice Arnold-Jones,Janice Arnold-Jones,R,,R,112473,,,medsl
 2012-NM-house-1,general,,Other candidates,,O,,O,459,,,medsl
@@ -10630,6 +10652,9 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2012-VA-senate,general,tim-kaine,Tim Kaine,Tim Kaine,D,,D,2010067,,1,site_files_2026-12
 2012-VA-senate,general,george-allen,George Allen,George Allen,R,,R,1785542,,,site_files_2026-12
 2012-VA-senate,general,,Other candidates,,O,,O,6587,,,site_files_2026-12
+2012-VA-state_house-89-special,general,daun-sessoms-hester,Daun Sessoms Hester,Daun Hester,D,,D,1123,,1,state_election_office
+2012-VA-state_house-89-special,general,james-joseph-stjohn,James Joseph StJohn,James Joseph StJohn,O,Independent,O,68,,,state_election_office
+2012-VA-state_house-89-special,general,,Other candidates,,O,,O,10,,,state_election_office
 2012-VT-attorney_general,general,william-sorrell,William Sorrell,William Sorrell,D,,D,164441,,1,heda
 2012-VT-attorney_general,general,jack-mcmullen,Jack McMullen,Jack McMullen,R,,R,94588,,,heda
 2012-VT-attorney_general,general,,Other candidates,,O,,O,24750,,,heda
@@ -11434,6 +11459,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2012-WI-state_senate-30,general,john-macco,John MacCo,John MacCo,R,,R,36178,,,klarner_slers
 2012-WI-state_senate-32,general,jennifer-shilling,Jennifer Shilling,Jennifer Shilling,D,,D,51153,,1,klarner_slers
 2012-WI-state_senate-32,general,bill-feehan,Bill Feehan,Bill Feehan,R,,R,36545,,,klarner_slers
+2012-WI-state_senate-33-special,general,paul-farrow,Paul Farrow,Paul Farrow,R,,R,6909,,1,state_election_office
+2012-WI-state_senate-33-special,general,,Other candidates,,O,,O,136,,,state_election_office
 2012-WI-state_senate-4,general,lena-taylor,Lena Taylor,Lena C. Taylor,D,,D,67064,1,1,klarner_slers
 2012-WI-state_senate-4,general,david-king,David King,David D. King,O,,O,10154,,,klarner_slers
 2012-WI-state_senate-6,general,nikiya-harris,Nikiya Harris,Nikiya Harris,D,,D,60543,,1,klarner_slers

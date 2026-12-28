@@ -552,6 +552,9 @@ def step_races():
     # Each choice of the ranking is a row of source_choices.csv with its reason: counted, not listed.
     BY_RULE[("two sources for one race", "the source ranking set one aside (races/source_choices.csv)")] += len([c for c in choice.log if c[6]])
     races, totals, aliases = races + rsp, totals + tsp, aliases + asp
+    tfr, pfr = M.first_round_file(ROOT, names, races, totals)
+    check("the first-round file names a race and a round the race does not already hold", pfr)
+    totals = totals + tfr
     seat_gaps = [x for x in p26 + psp if "districts list" in x or "no statewide race" in x]
     check("every 2026 and special-election seat is a district on the list", seat_gaps)
     problems += [x for x in p26 + psw + psp if x not in seat_gaps]
@@ -716,6 +719,8 @@ def step_county():
     hcar, hfiled, hprob = C.house_county_file(ROOT, hp, counties)
     sw, swc, swf, p3 = C.statewide(ROOT, RR, counties, alias["statewide race id"])
     sp, spc, spf, p4 = C.special_counties(ROOT, RR, C.county_names(county_rows), alias["special election id"], have, {r["county_id"]: r["name"] for r in county_rows})
+    pd_rows, p8 = C.president_districts(ROOT, RR, {r["county_id"] for r in county_rows})
+    frf, p9 = C.first_round_file(ROOT, RR, counties)
     third_base = rows + hp
     added, tc, tf, p5 = C.third_candidates(ROOT, RR, third_base, lambda n, st, y, rid: (lambda cid: (cid, names.name.get(cid, n)))(names.resolve(n, st, y, rid) or ""))
     r26, c26, f26, p6, rounds26 = C.results_2026(ROOT, RR, counties, alias["2026 results key"], race_source)
@@ -724,16 +729,17 @@ def step_county():
     store_of = {(f[5], f[6]): f[0] for f in filed}
     store_of.update({(d[0], d[1]): d[9] for d in pieces})
     sides, dup = C.prefer_candidate_rows(third_base + added, r26 + fr, lambda rid, rnd: store_of.get((rid, rnd), ""))
-    rows = sides + sw + sp + r26 + fr
+    rows = sides + sw + sp + r26 + fr + pd_rows + frf
     carried += hc + hcar + swc + spc + tc + c26 + dup
     seen_twice = collections.Counter((r[0], r[1], r[2], r[3], r[4], r[6]) for r in rows)
     check("a candidate has one row per county in a round", [k for k, n in seen_twice.items() if n > 1][:50])
     filed += hfiled + swf + spf + tf + f26
 
-    not_county = [p for p in problems + p2 + p3 + p4 + p6 + p7 if "is not a county" in p]
+    not_county = [p for p in problems + p2 + p3 + p4 + p6 + p7 + p8 + p9 if "is not a county" in p]
     check("every county row is filed under a county on the list", not_county + hprob)
-    check("every county file belongs to a race", [p for p in problems + p2 + p3 + p4 + p6 + p7 if "no race" in p])
-    check("a county file's candidates are candidates of its race", [p for p in p6 + p7 if "candidate of the race" in p or "not a round" in p])
+    check("every county file belongs to a race", [p for p in problems + p2 + p3 + p4 + p6 + p7 + p8 + p9 if "no race" in p])
+    check("the president-by-district county file adds up line by line", [p for p in p8 if "adds up to" in p])
+    check("a county file's candidates are candidates of its race", [p for p in p6 + p7 + p9 if "candidate of the race" in p or "not a round" in p])
     check("a named third candidate fits inside the county's other votes", p5)
     known = set(RR.race)
     check("every race id in the county rows exists (2008 president has no race line)", sorted({r[0] for r in rows if r[0] not in known and not r[0].startswith("2008-")}))
@@ -754,7 +760,10 @@ def step_county():
     for r in rows:
         p = r[0].split("-")  # a race with no race line (2008 president) is read from its id
         labelled = r[9] != C.SOURCE_COUNTY
-        if not labelled or (p[2] == "house" and p[0] != "2026"):
+        # A Senate special's rows from the special list's county file (labelled as that file's usual origin) are open
+        # to a line that names the special: its counties may have been entered from the state's own table (2026-12-27).
+        senate_special = p[2] == "senate" and p[0] != "2026" and (race_of.get(r[0]) or {}).get("type") == "special"
+        if not labelled or (p[2] == "house" and p[0] != "2026") or senate_special:
             x = race_of.get(r[0]) or {"office": p[2], "year": p[0], "type": "regular", "state": p[1], "district": p[3] if len(p) > 3 else ""}
             by_scope[(x["office"], x["year"], x["type"], x["state"])].append((r, x, labelled))
     unused, relabelled = [], set()
@@ -764,7 +773,7 @@ def step_county():
         districts, places, n = set(filter(None, a["districts"].split(";"))), set(filter(None, a["places"].split(";"))), 0
         for st in a["states"].split():
             for r, x, labelled in by_scope.get((a["office"], a["year"], a["type"], st), []):
-                if labelled and not (districts or places):
+                if labelled and not (districts or places or (a["office"] == "senate" and a["type"] == "special")):
                     continue
                 if (not districts or x["district"] in districts) and (not places or r[2] in places) and (not a["round"] or r[1] == a["round"]):
                     r[9] = a["source"]
@@ -1428,12 +1437,13 @@ def main():
         import races_more as M
         names = R.Names(read_csv(os.path.join(EDITS, "candidate_names.csv")), read_csv(os.path.join(STD, "candidates.csv")), read_csv(os.path.join(EDITS, "candidate_in_race.csv")))
         first_rounds = json.load(open(os.path.join(ROOT, "data", "firstRoundResults.json")))
-        R.federal(cur, first_rounds, names, FIPS_STATE)
+        fed = R.federal(cur, first_rounds, names, FIPS_STATE)
         R.stateleg(leg_files(STD), names, R.stateleg_first_rounds(ROOT))
         seats = M.Seats(read_csv(os.path.join(STD, "places", "districts.csv")))
         r26, t26, _, _, _, _ = M.results_2026(ROOT, names, seats, FIPS_STATE, first_rounds=first_rounds, leg_first_rounds=R.stateleg_first_rounds(ROOT))
         rsw, tsw, asw, _, _ = M.statewide(ROOT, names)
-        M.specials(ROOT, names, seats, r26 + rsw, t26 + tsw, {a[0]: a[1] for a in asw})
+        sp = M.specials(ROOT, names, seats, r26 + rsw, t26 + tsw, {a[0]: a[1] for a in asw})
+        M.first_round_file(ROOT, names, fed[0] + r26 + rsw + sp[0], fed[1] + t26 + tsw + sp[1])
         added, joined, held = R.add_new_candidates(names.misses, os.path.join(EDITS, "candidate_names.csv"), os.path.join(EDITS, "candidate_aliases.csv"), datetime.date.today().isoformat())
         os.makedirs(os.path.join(WORK, "review", "phase2"), exist_ok=True)
         log = os.path.join(WORK, "review", "phase2", "new_candidates.json")

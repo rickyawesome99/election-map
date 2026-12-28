@@ -58,7 +58,14 @@ the runoff step: `total` rows replace a race's statewide lines (Mississippi Hous
 certified first round; its runoff is on the special-election list, so the runoff file is not applied to
 it), `county` rows replace a race's county rows and must add up to the race (Indiana House 7 and 21,
 Senate 11; Nevada Assembly 39), and a `no_counties` row removes them (Nevada Senate 17, until the
-state's page is downloaded by hand). Each row names its office and address.
+state's page is downloaded by hand). `runoff_county` rows are the county rows of a legislative
+special's runoff where the first round has none (Mississippi House 77): they must add up to the runoff on
+the special-election list, and the race is flagged `counties_are_runoff`. Each row names its office and address.
+
+**Reader cache (2026-12-27).** `build.py` keeps each state's reader result in
+`.standard-work/results_2026_cache/` and re-reads only the states whose files or code changed (about 15
+seconds; `RESULTS_2026_NO_CACHE=1` reads all). `precincts/{ST}.csv.gz` is rewritten only when its content
+changes. See "The 2026 results build's reader cache" in `docs/data-standard.md`.
 
 **Certified counts for Senate, governor and House (2026-12-18).** civicAPI stopped on 2026-11-28,
 before most states certified, so its federal and governor counts were frozen short (New York's House

@@ -49,17 +49,17 @@
 - az-state-mine-inspector-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS
 - az-superintendent-of-public-instruction-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS
 - az-treasurer-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS
-- ca-attorney-general-2026: census blocks, 2026 lines (state block file); divided counties by 2024 USS+PRES
-- ca-controller-2026: census blocks, 2026 lines (state block file); divided counties by 2024 USS+PRES
-- ca-insurance-commissioner-2026: census blocks, 2026 lines (state block file); divided counties by 2024 USS+PRES
-- ca-lieutenant-governor-2026: census blocks, 2026 lines (state block file); divided counties by 2024 USS+PRES
+- ca-attorney-general-2026: census blocks, 2026 lines (state block file); divided counties by 2026 GOV
+- ca-controller-2026: census blocks, 2026 lines (state block file); divided counties by 2026 GOV
+- ca-insurance-commissioner-2026: census blocks, 2026 lines (state block file); divided counties by 2026 GOV
+- ca-lieutenant-governor-2026: census blocks, 2026 lines (state block file); divided counties by 2026 GOV
 - ca-secretary-of-state-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS
-- ca-secretary-of-state-2026: census blocks, 2026 lines (state block file); divided counties by 2024 USS+PRES
+- ca-secretary-of-state-2026: census blocks, 2026 lines (state block file); divided counties by 2026 GOV
 - ca-treasurer-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS
-- ca-treasurer-2026: census blocks, 2026 lines (state block file); divided counties by 2024 USS+PRES
-- co-attorney-general-2026: census blocks, 119th Congress; divided counties by 2024 PRES
-- co-secretary-of-state-2026: census blocks, 119th Congress; divided counties by 2024 PRES
-- co-treasurer-2026: census blocks, 119th Congress; divided counties by 2024 PRES
+- ca-treasurer-2026: census blocks, 2026 lines (state block file); divided counties by 2026 GOV
+- co-attorney-general-2026: census blocks, 119th Congress; divided counties by 2026 GOV+USS
+- co-secretary-of-state-2026: census blocks, 119th Congress; divided counties by 2026 GOV+USS
+- co-treasurer-2026: census blocks, 119th Congress; divided counties by 2026 GOV+USS
 - ct-attorney-general-2026: census blocks, 119th Congress; divided counties by 2026 GOV
 - ct-comptroller-2026: census blocks, 119th Congress; divided counties by 2026 GOV
 - ct-secretary-of-the-state-2026: census blocks, 119th Congress; divided counties by 2026 GOV
@@ -95,10 +95,10 @@
 - id-secretary-of-state-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS
 - id-superintendent-of-public-instruction-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS
 - id-treasurer-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS
-- il-attorney-general-2026: census blocks, 119th Congress; divided counties by 2024 PRES
-- il-comptroller-2026: census blocks, 119th Congress; divided counties by 2024 PRES
-- il-secretary-of-state-2026: census blocks, 119th Congress; divided counties by 2024 PRES
-- il-treasurer-2026: census blocks, 119th Congress; divided counties by 2024 PRES
+- il-attorney-general-2026: census blocks, 119th Congress; divided counties by 2026 GOV+USS
+- il-comptroller-2026: census blocks, 119th Congress; divided counties by 2026 GOV+USS
+- il-secretary-of-state-2026: census blocks, 119th Congress; divided counties by 2026 GOV+USS
+- il-treasurer-2026: census blocks, 119th Congress; divided counties by 2026 GOV+USS
 - in-attorney-general-2016: census blocks, 116th Congress; divided counties by 2016 GOV+USS+PRES
 - in-attorney-general-2020: census blocks, 116th Congress; divided counties by 2020 GOV+PRES
 - in-attorney-general-2024: census blocks, 119th Congress; divided counties by 2024 GOV+USS+PRES
@@ -150,9 +150,9 @@
 - md-comptroller-2026: census blocks, 119th Congress; divided counties by 2026 GOV
 - mi-attorney-general-2018: census blocks, 116th Congress; divided counties by 2018 GOV+USS
 - mi-attorney-general-2022: census blocks, 118th Congress; divided counties by 2022 GOV
-- mi-attorney-general-2026: census blocks, 119th Congress; divided counties by 2024 USS+PRES
+- mi-attorney-general-2026: census blocks, 119th Congress; divided counties by 2026 GOV+USS
 - mi-secretary-of-state-2022: census blocks, 118th Congress; divided counties by 2022 GOV
-- mi-secretary-of-state-2026: census blocks, 119th Congress; divided counties by 2024 USS+PRES
+- mi-secretary-of-state-2026: census blocks, 119th Congress; divided counties by 2026 GOV+USS
 - mo-auditor-2026: census blocks, 119th Congress; divided counties by 2024 GOV+USS+PRES
 - ms-attorney-general-2019: census blocks, 116th Congress; divided counties by 2019 GOV
 - ms-attorney-general-2023: census blocks, 118th Congress; divided counties by 2023 GOV
@@ -183,16 +183,16 @@
 - nm-secretary-of-state-2026: census blocks, 119th Congress; divided counties by 2026 GOV+USS
 - nm-treasurer-2022: census blocks, 118th Congress; divided counties by 2022 GOV; precinct rows not used: no top-of-ticket contest in both the precinct rows and the precinct layer
 - nm-treasurer-2026: census blocks, 119th Congress; divided counties by 2026 GOV+USS
-- nv-attorney-general-2026: census blocks, 119th Congress; divided counties by 2024 USS+PRES
-- nv-controller-2026: census blocks, 119th Congress; divided counties by 2024 USS+PRES
-- nv-lieutenant-governor-2026: census blocks, 119th Congress; divided counties by 2024 USS+PRES
-- nv-secretary-of-state-2026: census blocks, 119th Congress; divided counties by 2024 USS+PRES
-- nv-treasurer-2026: census blocks, 119th Congress; divided counties by 2024 USS+PRES
+- nv-attorney-general-2026: census blocks, 119th Congress; divided counties by 2026 GOV
+- nv-controller-2026: census blocks, 119th Congress; divided counties by 2026 GOV
+- nv-lieutenant-governor-2026: census blocks, 119th Congress; divided counties by 2026 GOV
+- nv-secretary-of-state-2026: census blocks, 119th Congress; divided counties by 2026 GOV
+- nv-treasurer-2026: census blocks, 119th Congress; divided counties by 2026 GOV
 - ny-attorney-general-2018: census blocks, 116th Congress; divided counties by 2018 GOV+USS
-- ny-attorney-general-2026: census blocks, 119th Congress; divided counties by 2024 USS+PRES
+- ny-attorney-general-2026: census blocks, 119th Congress; divided counties by 2026 GOV
 - ny-comptroller-2018: census blocks, 116th Congress; divided counties by 2018 GOV+USS
 - ny-comptroller-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS
-- ny-comptroller-2026: census blocks, 119th Congress; divided counties by 2024 USS+PRES
+- ny-comptroller-2026: census blocks, 119th Congress; divided counties by 2026 GOV
 - oh-attorney-general-2026: census blocks, 2026 lines (site's district drawing); divided counties by 2026 GOV+USS
 - oh-auditor-of-state-2026: census blocks, 2026 lines (site's district drawing); divided counties by 2026 GOV+USS
 - oh-secretary-of-state-2026: census blocks, 2026 lines (site's district drawing); divided counties by 2026 GOV+USS
@@ -223,12 +223,12 @@
 - ri-secretary-of-state-2026: census blocks, 119th Congress; divided counties by 2026 GOV+USS
 - sc-commissioner-of-agriculture-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS
 - sc-comptroller-general-2022: census blocks, 118th Congress; divided counties by 2022 GOV+USS
-- tx-attorney-general-2026: census blocks, 2026 lines (state block file); divided counties by 2024 USS+PRES
-- tx-commissioner-of-agriculture-2026: census blocks, 2026 lines (state block file); divided counties by 2024 USS+PRES
-- tx-commissioner-of-the-general-land-office-2026: census blocks, 2026 lines (state block file); divided counties by 2024 USS+PRES
-- tx-comptroller-of-public-accounts-2026: census blocks, 2026 lines (state block file); divided counties by 2024 USS+PRES
-- tx-lieutenant-governor-2026: census blocks, 2026 lines (state block file); divided counties by 2024 USS+PRES
-- tx-railroad-commission-seat-3-2026: census blocks, 2026 lines (state block file); divided counties by 2024 USS+PRES
+- tx-attorney-general-2026: census blocks, 2026 lines (state block file); divided counties by 2026 GOV+USS
+- tx-commissioner-of-agriculture-2026: census blocks, 2026 lines (state block file); divided counties by 2026 GOV+USS
+- tx-commissioner-of-the-general-land-office-2026: census blocks, 2026 lines (state block file); divided counties by 2026 GOV+USS
+- tx-comptroller-of-public-accounts-2026: census blocks, 2026 lines (state block file); divided counties by 2026 GOV+USS
+- tx-lieutenant-governor-2026: census blocks, 2026 lines (state block file); divided counties by 2026 GOV+USS
+- tx-railroad-commission-seat-3-2026: census blocks, 2026 lines (state block file); divided counties by 2026 GOV+USS
 - ut-treasurer-2022-special: census blocks, 118th Congress; divided counties by 2022 USS; precinct rows not used: no top-of-ticket contest in both the precinct rows and the precinct layer
 - va-attorney-general-2017: census blocks, 116th Congress; divided counties by 2017 GOV
 - va-attorney-general-2021: census blocks, 116th Congress; divided counties by 2021 GOV

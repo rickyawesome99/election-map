@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2012–2025 results data progress</title>
+<meta name="claude:search" content="A progress tracker for election results data from 2012 to 2025 across the states, with a toggle by year. A tile map colors each state by two layers: totals with county results, and precinct results with district splits. Includes each state's sources and a grid of every state and year.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Condensed:wght@600&display=swap" rel="stylesheet">
+<style>
+/* layout: year picker, summary strip, tile map beside a state checklist, sources for the year, state-by-year grid, full table */
+:root{
+  --bg:#f6f7f5; --panel:#ffffff; --ink:#1c2420; --muted:#5d6963; --rule:#d9ded9;
+  --done:#2e8b57; --l2:#d39a1c; --l1:#3f72c4; --both:#c4513f; --na:#c9cfca;
+  --done-ink:#fff; --l2-ink:#231a00; --l1-ink:#fff; --both-ink:#fff;
+  --accent:#1f5f4a;
+  --display:"IBM Plex Sans Condensed","IBM Plex Sans",system-ui,sans-serif;
+  --body:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#141917; --panel:#1c2320; --ink:#e7ece8; --muted:#9aa8a0; --rule:#2f3a35;
+  --done:#3fa56d; --l2:#d8a531; --l1:#5b8fdc; --both:#d8634f; --na:#3a4540;
+  --done-ink:#06140c; --l2-ink:#1b1400; --l1-ink:#061022; --both-ink:#1c0703; --accent:#7fcfae; color-scheme:dark;}}
+:root[data-theme="dark"]{
+  --bg:#141917; --panel:#1c2320; --ink:#e7ece8; --muted:#9aa8a0; --rule:#2f3a35;
+  --done:#3fa56d; --l2:#d8a531; --l1:#5b8fdc; --both:#d8634f; --na:#3a4540;
+  --done-ink:#06140c; --l2-ink:#1b1400; --l1-ink:#061022; --both-ink:#1c0703; --accent:#7fcfae; color-scheme:dark;}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:15px;line-height:1.5}
+main{max-width:1120px;margin:0 auto;padding:28px 20px 64px;display:flex;flex-direction:column;gap:36px}
+h1{font-family:var(--display);font-size:34px;line-height:1.1;margin:0;text-wrap:balance}
+h2{font-family:var(--display);font-size:22px;margin:0;padding-bottom:6px;border-bottom:2px solid var(--ink);text-wrap:balance}
+h3{font-size:15px;margin:0;font-weight:600}
+p{margin:0;max-width:68ch}
+.sub{color:var(--muted)}
+.mono{font-family:var(--mono);font-variant-numeric:tabular-nums}
+header{display:flex;flex-direction:column;gap:10px}
+.asof{font-family:var(--mono);font-size:12px;color:var(--muted);letter-spacing:.04em;text-transform:uppercase}
+.strip{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.stat{background:var(--panel);border:1px solid var(--rule);border-top:5px solid var(--c);padding:12px 14px;display:flex;flex-direction:column;gap:2px;text-align:left;font:inherit;color:inherit;cursor:pointer}
+.stat b{font-family:var(--display);font-size:34px;line-height:1}
+.stat span{font-size:13px;color:var(--muted)}
+.stat[aria-pressed="true"]{outline:2px solid var(--ink);outline-offset:1px}
+.layers{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.layer{background:var(--panel);border:1px solid var(--rule);padding:14px;display:flex;flex-direction:column;gap:8px}
+.bar{display:flex;height:14px;border:1px solid var(--rule);background:var(--na)}
+.bar i{display:block;height:100%}
+.barkey{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;color:var(--muted)}
+.dot{display:inline-block;width:10px;height:10px;margin-right:5px;vertical-align:-1px}
+.work{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:20px;align-items:start}
+.seg{display:inline-flex;border:1px solid var(--ink)}
+.seg button{font:inherit;font-size:13px;padding:5px 12px;background:transparent;color:var(--ink);border:0;cursor:pointer}
+.seg button+button{border-left:1px solid var(--ink)}
+.seg button[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
+button:focus-visible,.tile:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.maphead{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:12px}
+.map{display:grid;grid-template-columns:repeat(11,1fr);gap:5px}
+.tile{aspect-ratio:1;border:0;padding:0;font:inherit;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;background:var(--c);color:var(--k);position:relative;min-width:0}
+.tile b{font-family:var(--mono);font-weight:500;font-size:clamp(10px,1.5vw,14px)}
+.tile .pips{display:flex;gap:2px}
+.tile .pips i{width:clamp(7px,1.1vw,11px);height:4px;background:currentColor;opacity:.25}
+.tile .pips i.half{opacity:.6}
+.tile .pips i.full{opacity:1}
+.tile[aria-pressed="true"]{outline:3px solid var(--ink);outline-offset:1px;z-index:1}
+.tile.dim{opacity:.22}
+.legend{display:flex;gap:6px 16px;flex-wrap:wrap;font-size:13px;margin-top:12px;color:var(--muted)}
+.card{background:var(--panel);border:1px solid var(--rule);padding:16px;display:flex;flex-direction:column;gap:14px}
+.card .head{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}
+.card .name{font-family:var(--display);font-size:26px;line-height:1.1}
+.pill{display:inline-block;font-size:12px;font-weight:600;padding:2px 9px;background:var(--c);color:var(--k);white-space:nowrap}
+.check{display:flex;flex-direction:column;gap:0}
+.check h3{margin:6px 0 4px;display:flex;justify-content:space-between;gap:8px;align-items:center}
+.row{display:grid;grid-template-columns:18px 1fr auto;gap:8px;padding:5px 0;border-top:1px solid var(--rule);font-size:14px;align-items:baseline}
+.row .v{font-family:var(--mono);font-size:13px;color:var(--muted);white-space:nowrap}
+.mark{font-family:var(--mono);font-weight:500}
+.mark.y{color:var(--done)} .mark.p{color:var(--l2)} .mark.n{color:var(--both)} .mark.x{color:var(--muted)}
+.srcrow{display:grid;grid-template-columns:auto 1fr auto;gap:8px;padding:5px 0;border-top:1px solid var(--rule);font-size:14px;align-items:baseline}
+.tag{font-size:11px;font-weight:600;padding:1px 6px;border:1px solid var(--c);color:var(--ink);white-space:nowrap;box-shadow:inset 3px 0 0 var(--c)}
+.lvl{font-size:12px;font-weight:600;color:var(--muted);text-transform:uppercase;letter-spacing:.04em;margin-top:8px}
+.card a,.srcsec a{color:var(--accent)}
+.srcbars{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.note{font-size:14px;border-left:4px solid var(--c);padding:2px 0 2px 10px}
+.groups{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.group{background:var(--panel);border:1px solid var(--rule);padding:14px;display:flex;flex-direction:column;gap:8px}
+.chips{display:flex;flex-wrap:wrap;gap:5px}
+.chip{font-family:var(--mono);font-size:12px;padding:2px 7px;border:0;background:var(--c);color:var(--k);cursor:pointer}
+.tablewrap{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:13px;min-width:760px}
+th,td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-weight:600;font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.04em;border-bottom:2px solid var(--ink)}
+td.num{font-family:var(--mono);font-variant-numeric:tabular-nums;white-space:nowrap}
+tbody tr{cursor:pointer}
+tbody tr:hover{background:var(--panel)}
+@media (max-width:820px){.work{grid-template-columns:1fr}.strip{grid-template-columns:repeat(2,1fr)}.layers,.groups,.srcbars{grid-template-columns:1fr}h1{font-size:28px}}
+@media (prefers-reduced-motion:no-preference){.tile{transition:opacity .15s}}
+
+.years{display:flex;flex-wrap:wrap;gap:0;border:1px solid var(--ink);width:max-content;max-width:100%}
+.years button{font:inherit;font-family:var(--mono);font-size:13px;padding:6px 10px;background:transparent;color:var(--ink);border:0;border-right:1px solid var(--rule);cursor:pointer}
+.years button:last-child{border-right:0}
+.years button.odd{color:var(--muted)}
+.years button[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
+.yearbar{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.tile.na{background:var(--na);color:var(--muted);cursor:default}
+.tile small{font-family:var(--mono);font-size:clamp(8px,1vw,11px);opacity:.9}
+.grid2{display:grid;gap:1px;font-family:var(--mono);font-size:11px;min-width:720px}
+.grid2 .h{color:var(--muted);text-align:center;padding:2px 0}
+.grid2 .s{color:var(--ink);padding:0 6px 0 0;display:flex;align-items:center}
+.grid2 button{border:0;padding:0;height:16px;display:flex;cursor:pointer;background:transparent;min-width:0}
+.grid2 button i{flex:1;display:block;height:100%}
+.grid2 button.cur{outline:2px solid var(--ink);z-index:1}
+.ramp{display:inline-flex;vertical-align:-2px;margin:0 4px}.ramp i{width:14px;height:10px;display:block}
+.tyseg{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+#types td.t{white-space:nowrap} #types tr.sp td.t{padding-left:22px;color:var(--muted)}
+#types tbody tr{cursor:default}
+.meter{display:grid;grid-template-columns:minmax(40px,90px) auto;gap:8px;align-items:center}
+.meter .bar{height:10px} .meter .bar i{background:var(--done)}
+.meter.zero .bar i{background:var(--both)}
+.tygrid{display:grid;gap:1px;font-family:var(--mono);font-size:11px;min-width:720px}
+.tygrid .h{color:var(--muted);text-align:center;padding:2px 0}
+.tygrid .s{color:var(--ink);padding:0 8px 0 0;display:flex;align-items:center;font-family:var(--body);font-size:13px;white-space:nowrap}
+.tygrid .s.sp{color:var(--muted);padding-left:14px}
+.tygrid button{border:0;padding:0;height:18px;display:flex;cursor:pointer;background:transparent;min-width:0}
+.tygrid button i{flex:1;display:block;height:100%}
+.tygrid button.cur{outline:2px solid var(--ink);z-index:1}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="asof">As of 28 December 2026 · standard as sealed that day</div>
+  <h1>2012–2025 results data: what is held, year by year</h1>
+  <p class="sub">The same two layers as the 2026 tracker, for every earlier year. Layer 1 is race totals and county results for president, Senate, governor, U.S. House, the legislature and tracked statewide offices. Layer 2 is precinct results and the splits by congressional and legislative district. Counts are races in the standard. Since 27 December 2026 the rule is: every race needs a total and county results, uncontested races included, in each of its rounds; a race with no ballots cast (an unopposed seat left off the ballot, a cancelled special) needs neither and is left out of the counts.</p>
+  <div class="yearbar"><h3>Year</h3><div class="years" id="years" role="group" aria-label="Election year"></div></div>
+</header>
+
+<section aria-label="Summary"><div class="strip" id="strip"></div></section>
+<section class="layers" id="layers" aria-label="Progress by layer"></section>
+
+<section>
+  <div class="work">
+    <div>
+      <div class="maphead">
+        <h3>Color the map by</h3>
+        <div class="seg" role="group" aria-label="Color the map by">
+          <button type="button" data-view="all" aria-pressed="true">Both layers</button>
+          <button type="button" data-view="l1" aria-pressed="false">Layer 1 %</button>
+          <button type="button" data-view="l2" aria-pressed="false">Layer 2 %</button>
+          <button type="button" data-view="src" aria-pressed="false">State-file %</button>
+        </div>
+      </div>
+      <div class="map" id="map"></div>
+      <div class="legend" id="legend"></div>
+    </div>
+    <div class="card" id="card" aria-live="polite"></div>
+  </div>
+</section>
+
+<section style="display:flex;flex-direction:column;gap:14px">
+  <h2 id="tyh">Totals and county results by race type</h2>
+  <p class="sub">Every kind of race the goal covers, regular and special apart: how many are owed, how many have a race total, and how many have county results. The last two columns count races decided by a runoff or a ranked-choice final round that hold both rounds. Races with no ballots cast are left out. Alaska has no counties and is left out of the county columns.</p>
+  <div class="tyseg"><h3>Show</h3><div class="seg" id="tyseg" role="group" aria-label="Years shown"><button type="button" data-ty="year" aria-pressed="true">Selected year</button><button type="button" data-ty="all" aria-pressed="false">All years, 2012–2025</button></div></div>
+  <div class="tablewrap"><table id="types"></table></div>
+  <h3>Every race type, every year</h3>
+  <p class="sub">Each cell is one race type in one year: the left half is race totals, the right half county results, darker for more complete. Grey means no such race that year. Click a cell to switch the page to that year.</p>
+  <div class="tablewrap"><div class="tygrid" id="tygrid"></div></div>
+</section>
+
+<section class="srcsec" style="display:flex;flex-direction:column;gap:14px">
+  <h2 id="srch">Where the figures come from</h2>
+  <p class="sub">The source the standard records for each race's total and county rows, and for each state's precinct file. A state file is a state or county election office's own results. "Not recorded" means the origin of the rows was never written down.</p>
+  <div class="srcbars" id="srcbars"></div>
+  <div class="tablewrap"><table id="srctable" style="min-width:620px"></table></div>
+</section>
+
+<section style="display:flex;flex-direction:column;gap:14px">
+  <h2>Every state, every year</h2>
+  <p class="sub">Each cell is one state in one year: the left half is layer 1, the right half layer 2, darker for more complete. Grey means no races that year. Click a cell to open it above.</p>
+  <div class="tablewrap"><div class="grid2" id="grid2"></div></div>
+</section>
+
+<section style="display:flex;flex-direction:column;gap:14px">
+  <h2 id="tblh">Every state</h2>
+  <p class="sub">Each count is what is held out of what there is. Click a row to open its checklist above.</p>
+  <div class="tablewrap"><table id="table"></table></div>
+</section>
+</main>
+
+<script>
+const DATA = __DATA__;
+const NAMES = {AL:"Alabama",AK:"Alaska",AZ:"Arizona",AR:"Arkansas",CA:"California",CO:"Colorado",CT:"Connecticut",DC:"District of Columbia",DE:"Delaware",FL:"Florida",GA:"Georgia",HI:"Hawaii",ID:"Idaho",IL:"Illinois",IN:"Indiana",IA:"Iowa",KS:"Kansas",KY:"Kentucky",LA:"Louisiana",ME:"Maine",MD:"Maryland",MA:"Massachusetts",MI:"Michigan",MN:"Minnesota",MS:"Mississippi",MO:"Missouri",MT:"Montana",NE:"Nebraska",NV:"Nevada",NH:"New Hampshire",NJ:"New Jersey",NM:"New Mexico",NY:"New York",NC:"North Carolina",ND:"North Dakota",OH:"Ohio",OK:"Oklahoma",OR:"Oregon",PA:"Pennsylvania",RI:"Rhode Island",SC:"South Carolina",SD:"South Dakota",TN:"Tennessee",TX:"Texas",UT:"Utah",VT:"Vermont",VA:"Virginia",WA:"Washington",WV:"West Virginia",WI:"Wisconsin",WY:"Wyoming"};
+const GRID = {AK:[0,0],ME:[10,0],VT:[9,1],NH:[10,1],WA:[0,2],ID:[1,2],MT:[2,2],ND:[3,2],MN:[4,2],IL:[5,2],WI:[6,2],MI:[7,2],NY:[8,2],RI:[9,2],MA:[10,2],OR:[0,3],NV:[1,3],WY:[2,3],SD:[3,3],IA:[4,3],IN:[5,3],OH:[6,3],PA:[7,3],NJ:[8,3],CT:[9,3],CA:[0,4],UT:[1,4],CO:[2,4],NE:[3,4],MO:[4,4],KY:[5,4],WV:[6,4],VA:[7,4],MD:[8,4],DE:[9,4],AZ:[1,5],NM:[2,5],KS:[3,5],AR:[4,5],TN:[5,5],NC:[6,5],SC:[7,5],DC:[8,5],OK:[3,6],LA:[4,6],MS:[5,6],AL:[6,6],GA:[7,6],HI:[0,7],TX:[3,7],FL:[8,7]};
+const YEARS = Object.keys(DATA).map(Number).sort();
+const CAT = {
+  done:{label:"Done",c:"--done",k:"--done-ink",long:"Both layers complete"},
+  l2:{label:"Layer 2 left",c:"--l2",k:"--l2-ink",long:"Layer 1 complete; precincts or splits missing"},
+  l1:{label:"Layer 1 left",c:"--l1",k:"--l1-ink",long:"Layer 2 complete; totals or county results missing"},
+  both:{label:"Both layers left",c:"--both",k:"--both-ink",long:"Something missing in both layers"}};
+const LVL = {full:{label:"Complete",c:"--done",k:"--done-ink"},half:{label:"Partly there",c:"--l2",k:"--l2-ink"},none:{label:"Nothing held",c:"--both",k:"--both-ink"}};
+const OFFICE = {PRES:"president",USS:"U.S. Senate",USSS:"U.S. Senate special",GOV:"governor",USH:"U.S. House",SLDU:"state Senate",SLDL:"state House"};
+const css = v => `var(${v})`;
+const el = (tag, attrs={}, html="") => { const e=document.createElement(tag); for(const k in attrs) e.setAttribute(k, attrs[k]); e.innerHTML=html; return e; };
+const pctOf = items => { const b = items.reduce((x,i)=>x+i.b,0); return b ? items.reduce((x,i)=>x+Math.min(i.a,i.b),0)/b : null; };
+const level = items => { const live = items.filter(i=>i.b>0); if (!live.length) return "na"; return live.every(i=>i.a>=i.b) ? "full" : live.some(i=>i.a>0) ? "half" : "none"; };
+
+function status(y, st){
+  const s = DATA[y][st]; if (!s) return null;
+  const items1 = [
+    {t:"President, Senate, governor and U.S. House totals", a:s.fed.total, b:s.fed.n},
+    {t:"Their county results", a:s.fed.cty, b:s.fed.ctyWant},
+    {t:"Legislative seats with a total", a:s.leg.total, b:s.leg.n},
+    {t:"Legislative seats with county results", a:s.leg.cty, b:s.leg.ctyWant},
+    {t:"Tracked statewide offices with a total", a:s.sw.total, b:s.sw.n},
+    {t:"Their county results", a:s.sw.cty, b:s.sw.ctyWant},
+    {t:"Runoff and ranked-choice races with both rounds' totals", a:s.rounds.tot, b:s.rounds.want},
+    {t:"Runoff and ranked-choice races with both rounds by county", a:s.rounds.cty, b:s.rounds.ctyWant}];
+  const offs = Object.entries(s.prec), ok = offs.filter(([o,v])=>v==="reconciled"||v==="explained").length;
+  const chambers = st==="DC" ? [] : st==="NE" ? ["sldu"] : ["sldl","sldu"];
+  const items2 = [{t:"Precinct results matched to the certified total, by office", a:ok, b:offs.length || (s.regular?1:0), extra: offs.filter(([o,v])=>!(v==="reconciled"||v==="explained")).map(([o,v])=>`${OFFICE[o]||o}: ${v}`).join(", ") || (offs.length?"":s.regular?"none held":"special elections only, which the precinct grid does not cover")},
+    {t:"Statewide races split by congressional district", a:s.cd, b:s.statewide}];
+  for (const ch of chambers) items2.push({t:`Statewide races split by state ${ch==="sldl"?"House":"Senate"} district`, a:s[ch], b:s.statewide, extra: s.statewide && s[ch] ? "president only" : ""});
+  const l1 = level(items1), l2 = level(items2);
+  if (l1==="na" && l2==="na") return null;
+  const cat = l1==="full" && l2==="full" ? "done" : l1==="full" ? "l2" : l2==="full" ? "l1" : "both";
+  const tot = s.src.filter(r=>r[0]==="total"), n = tot.reduce((x,r)=>x+r[3],0);
+  const srcPct = n ? tot.filter(r=>r[2]==="state_certified").reduce((x,r)=>x+r[3],0)/n : null;
+  return {l1,l2,cat,items1,items2,p1:pctOf(items1),p2:pctOf(items2),srcPct};
+}
+const ST = {}; for (const y of YEARS){ ST[y] = {}; for (const st of Object.keys(GRID)){ const x = status(y, st); if (x) ST[y][st] = x; } }
+let year = 2024, view = "all", picked = "NC", filter = null;
+try { const m = location.hash.slice(1).toUpperCase().match(/^(\d{4})-?([A-Z]{2})?$/); if (m && DATA[m[1]]) { year = +m[1]; if (m[2] && GRID[m[2]]) picked = m[2]; } } catch(e){}
+const live = () => Object.keys(ST[year]).sort((a,b)=>NAMES[a].localeCompare(NAMES[b]));
+const shade = p => p==null ? "var(--na)" : `color-mix(in srgb, var(--done) ${Math.round(12+88*p)}%, var(--panel))`;
+const inkFor = p => p!=null && p>0.55 ? "var(--done-ink)" : "var(--ink)";
+const pc = p => p==null ? "–" : Math.round(p*100)+"%";
+function pick(st, y){ if (y) year = y; picked = st; if (!ST[year][picked]) picked = live()[0]; try{ history.replaceState(null,"",`#${year}-${picked.toLowerCase()}`); }catch(e){} draw(); }
+
+function drawYears(){
+  const box = document.getElementById("years"); box.innerHTML="";
+  for (const y of YEARS){ const b = el("button",{type:"button","aria-pressed":String(y===year),class:y%2?"odd":"",title:`${Object.keys(ST[y]).length} states with races`},String(y)); b.onclick=()=>{filter=null; pick(picked,y);}; box.append(b); }
+}
+function drawStrip(){
+  const box = document.getElementById("strip"); box.innerHTML="";
+  for (const k of ["done","l2","l1","both"]){
+    const n = live().filter(s=>ST[year][s].cat===k).length;
+    const b = el("button",{type:"button",class:"stat","aria-pressed":String(filter===k),style:`--c:${css(CAT[k].c)}`},`<b>${n}</b><strong>${CAT[k].label}</strong><span>${CAT[k].long}</span>`);
+    b.onclick = ()=>{ filter = filter===k ? null : k; view="all"; draw(); };
+    box.append(b);
+  }
+}
+function drawLayers(){
+  const box = document.getElementById("layers"); box.innerHTML="";
+  const defs = [["l1","p1","Layer 1 · totals and county results"],["l2","p2","Layer 2 · precincts and district splits"]];
+  for (const [k,p,title] of defs){
+    const n = {full:0,half:0,none:0}, sts = live(); sts.forEach(s=>{ const v = ST[year][s][k]; if (n[v]!=null) n[v]++; });
+    const all = sts.flatMap(s=>ST[year][s][k==="l1"?"items1":"items2"]);
+    box.append(el("div",{class:"layer"},`<h3>${title} <span class="sub mono">${pc(pctOf(all))} of ${year}</span></h3>
+      <div class="bar" role="img" aria-label="${n.full} complete, ${n.half} partly there, ${n.none} nothing held">${["full","half","none"].map(x=>`<i style="width:${n[x]/Math.max(1,sts.length)*100}%;background:${css(LVL[x].c)}"></i>`).join("")}</div>
+      <div class="barkey">${["full","half","none"].map(x=>`<span><i class="dot" style="background:${css(LVL[x].c)}"></i><b class="mono">${n[x]}</b> ${LVL[x].label.toLowerCase()}</span>`).join("")}</div>`));
+  }
+}
+function drawMap(){
+  const map = document.getElementById("map"); map.innerHTML="";
+  for (const st of Object.keys(GRID)){
+    const [c,r] = GRID[st], s = ST[year][st];
+    if (!s){ map.append(el("div",{class:"tile na",title:`${NAMES[st]}: no races in ${year}`,style:`grid-column:${c+1};grid-row:${r+1}`},`<b>${st}</b>`)); continue; }
+    let bg, ink, sub;
+    if (view==="all"){ bg = css(CAT[s.cat].c); ink = css(CAT[s.cat].k); sub = `<span class="pips" aria-hidden="true"><i class="${s.l1}"></i><i class="${s.l2}"></i></span>`; }
+    else { const p = view==="l1" ? s.p1 : view==="l2" ? s.p2 : s.srcPct; bg = shade(p); ink = inkFor(p); sub = `<small>${pc(p)}</small>`; }
+    const t = el("button",{type:"button",class:"tile"+(filter && s.cat!==filter ? " dim":""),"aria-pressed":String(st===picked),
+      title:`${NAMES[st]} ${year}: layer 1 ${pc(s.p1)}, layer 2 ${pc(s.p2)}, totals from state files ${pc(s.srcPct)}`,
+      style:`grid-column:${c+1};grid-row:${r+1};--c:${bg};--k:${ink}`}, `<b>${st}</b>${sub}`);
+    t.onclick = ()=>pick(st);
+    map.append(t);
+  }
+  const ramp = `<span class="ramp" aria-hidden="true">${[0,.25,.5,.75,1].map(p=>`<i style="background:${shade(p)}"></i>`).join("")}</span>`;
+  document.getElementById("legend").innerHTML = view==="all"
+    ? Object.values(CAT).map(k=>`<span><i class="dot" style="background:${css(k.c)}"></i>${k.label}</span>`).join("") + `<span><i class="dot" style="background:var(--na)"></i>No races</span><span>The two bars in a tile are layer 1 and layer 2: solid complete, faint nothing held.</span>`
+    : `<span>0%${ramp}100% ${view==="src" ? "of race totals come from a state or county election office's own file" : "of the layer's items are held"}</span><span><i class="dot" style="background:var(--na)"></i>No races</span>`;
+  document.querySelectorAll(".maphead .seg button").forEach(b=>b.setAttribute("aria-pressed", String(b.dataset.view===view)));
+}
+function rowHtml(i){
+  if (!i.b) return `<div class="row"><span class="mark x">–</span><span>${i.t}${i.extra?` <span class="sub">(${i.extra})</span>`:""}</span><span class="v">none in ${year}</span></div>`;
+  const m = i.a>=i.b ? ["y","✓"] : i.a>0 ? ["p","◐"] : ["n","✕"];
+  return `<div class="row"><span class="mark ${m[0]}" aria-label="${m[0]==="y"?"complete":m[0]==="p"?"partly":"missing"}">${m[1]}</span><span>${i.t}${i.extra?` <span class="sub">(${i.extra})</span>`:""}</span><span class="v">${i.a.toLocaleString()} of ${i.b.toLocaleString()}</span></div>`;
+}
+const KIND = {state_certified:{label:"State file",c:"--done"},press:{label:"Press",c:"--both"},compiled:{label:"Third party",c:"--l2"},not_recorded:{label:"Not recorded",c:"--na"}};
+const kindOf = k => KIND[k] || {label:k||"Not recorded",c:"--na"};
+const LEVELS = [["total","Totals"],["county","County results"],["precinct","Precinct results"]];
+function srcHtml(st){
+  const rows = DATA[year][st].src; let h = `<div class="check"><h3><span>Where the figures come from</span></h3>`;
+  for (const [lv,name] of LEVELS){
+    const r = rows.filter(x=>x[0]===lv).sort((a,b)=>b[3]-a[3]);
+    h += `<div class="lvl">${name}</div>`;
+    if (!r.length){ h += `<div class="srcrow"><span></span><span class="sub">None held</span><span></span></div>`; continue; }
+    for (const x of r){ const k = kindOf(x[2]); h += `<div class="srcrow"><span class="tag" style="--c:${css(k.c)}">${k.label}</span><span>${x[1]}</span><span class="v mono sub">${lv==="precinct" ? "precinct file" : x[3].toLocaleString()+(x[3]===1?" race":" races")}</span></div>`; }
+  }
+  return h + `</div>`;
+}
+function drawCard(){
+  const s = ST[year][picked], cat = CAT[s.cat];
+  const pill = (lv,p)=>`<span class="pill" style="--c:${css(LVL[lv].c)};--k:${css(LVL[lv].k)}">${LVL[lv].label} · ${pc(p)}</span>`;
+  document.getElementById("card").innerHTML = `
+    <div class="head"><span class="name">${NAMES[picked]} <span class="sub mono" style="font-size:18px">${year}</span></span><span class="pill" style="--c:${css(cat.c)};--k:${css(cat.k)}">${cat.label}</span></div>
+    <div class="check"><h3><span>Layer 1 · totals and county results</span>${pill(s.l1,s.p1)}</h3>${s.items1.map(rowHtml).join("")}</div>
+    <div class="check"><h3><span>Layer 2 · precincts and district splits</span>${pill(s.l2,s.p2)}</h3>${s.items2.map(rowHtml).join("")}</div>
+    ${srcHtml(picked)}`;
+}
+function drawSources(){
+  document.getElementById("srch").textContent = `Where the ${year} figures come from`;
+  const all = live().flatMap(st=>DATA[year][st].src.map(r=>({lv:r[0],pub:r[1],kind:r[2],n:r[3],st})));
+  const box = document.getElementById("srcbars"); box.innerHTML="";
+  for (const [lv,name] of LEVELS){
+    const rows = all.filter(r=>r.lv===lv), tot = rows.reduce((a,r)=>a+r.n,0);
+    const by = {}; rows.forEach(r=>{ const k = kindOf(r.kind); by[k.label] = by[k.label] || {n:0,c:k.c}; by[k.label].n += r.n; });
+    const ks = Object.entries(by).sort((a,b)=>b[1].n-a[1].n);
+    box.append(el("div",{class:"layer"},`<h3>${name} <span class="sub mono">${lv==="precinct" ? tot+" source files" : tot.toLocaleString()+" races"}</span></h3>
+      <div class="bar" role="img" aria-label="${ks.map(([k,v])=>`${k} ${v.n}`).join(", ")}">${ks.map(([k,v])=>`<i style="width:${v.n/Math.max(1,tot)*100}%;background:${css(v.c)}"></i>`).join("")}</div>
+      <div class="barkey">${ks.length ? ks.map(([k,v])=>`<span><i class="dot" style="background:${css(v.c)}"></i><b class="mono">${v.n.toLocaleString()}</b> ${k.toLowerCase()}</span>`).join("") : "<span>None held</span>"}</div>`));
+  }
+  const out = {}; all.forEach(r=>{ const k = r.pub+"|"+r.lv; out[k] = out[k] || {pub:r.pub,lv:r.lv,k:kindOf(r.kind),n:0,sts:new Set()}; out[k].n += r.n; out[k].sts.add(r.st); });
+  const ord = {total:0,county:1,precinct:2};
+  const list = Object.values(out).sort((a,b)=>ord[a.lv]-ord[b.lv] || b.n-a.n);
+  document.getElementById("srctable").innerHTML = `<thead><tr><th>Source</th><th>Kind</th><th>Level</th><th>Races</th><th>States</th></tr></thead><tbody>` +
+    list.map(o=>`<tr style="cursor:default"><td><strong>${o.pub}</strong></td><td><span class="tag" style="--c:${css(o.k.c)}">${o.k.label}</span></td><td>${LEVELS.find(l=>l[0]===o.lv)[1]}</td><td class="num">${o.lv==="precinct"?o.n+" files":o.n.toLocaleString()}</td><td><div class="chips">${[...o.sts].sort().map(st=>`<button type="button" class="chip" data-st="${st}" title="${NAMES[st]}" style="--c:var(--rule);--k:var(--ink)">${st}</button>`).join("")}</div></td></tr>`).join("") + `</tbody>`;
+  document.querySelectorAll("#srctable .chip").forEach(b=>b.onclick=()=>{pick(b.dataset.st);document.getElementById("card").scrollIntoView({block:"nearest"});});
+}
+function drawGrid(){
+  const box = document.getElementById("grid2"); box.innerHTML=""; box.style.gridTemplateColumns = `34px repeat(${YEARS.length},minmax(0,1fr))`;
+  box.append(el("div",{class:"h"},""));
+  for (const y of YEARS) box.append(el("div",{class:"h"},"'"+String(y).slice(2)));
+  for (const st of Object.keys(NAMES).sort()){
+    box.append(el("div",{class:"s",title:NAMES[st]},st));
+    for (const y of YEARS){ const s = ST[y][st];
+      if (!s){ box.append(el("div",{style:"background:var(--na);opacity:.35;height:16px",title:`${NAMES[st]} ${y}: no races`},"")); continue; }
+      const b = el("button",{type:"button",class:(y===year&&st===picked)?"cur":"",title:`${NAMES[st]} ${y}: layer 1 ${pc(s.p1)}, layer 2 ${pc(s.p2)}`,"aria-label":`${NAMES[st]} ${y}: layer 1 ${pc(s.p1)}, layer 2 ${pc(s.p2)}`},`<i style="background:${shade(s.p1)}"></i><i style="background:${shade(s.p2)}"></i>`);
+      b.onclick=()=>{filter=null; pick(st,y); document.getElementById("card").scrollIntoView({block:"nearest"});}; box.append(b); }
+  }
+}
+function drawTable(){
+  document.getElementById("tblh").textContent = `Every state in ${year}`;
+  const f = (a,b)=> b ? `${a.toLocaleString()}/${b.toLocaleString()}` : "–";
+  const order = {both:0,l1:1,l2:2,done:3};
+  const rows = live().sort((a,b)=>order[ST[year][a].cat]-order[ST[year][b].cat] || NAMES[a].localeCompare(NAMES[b]));
+  document.getElementById("table").innerHTML = `<thead><tr><th>State</th><th>Status</th><th>Layer 1</th><th>Layer 2</th><th>Federal + governor totals / counties</th><th>Legislature totals / counties</th><th>Tracked totals / counties</th><th>Precinct offices</th><th>By CD / House / Senate</th><th>State-file totals</th></tr></thead><tbody>` +
+    rows.map(st=>{const d=DATA[year][st], s=ST[year][st], c=CAT[s.cat], p=s.items2[0]; return `<tr data-st="${st}"><td><strong>${NAMES[st]}</strong></td><td><span class="pill" style="--c:${css(c.c)};--k:${css(c.k)}">${c.label}</span></td><td class="num">${pc(s.p1)}</td><td class="num">${pc(s.p2)}</td><td class="num">${f(d.fed.total,d.fed.n)} · ${f(d.fed.cty,d.fed.ctyWant)}</td><td class="num">${f(d.leg.total,d.leg.n)} · ${f(d.leg.cty,d.leg.ctyWant)}</td><td class="num">${f(d.sw.total,d.sw.n)} · ${f(d.sw.cty,d.sw.ctyWant)}</td><td class="num">${f(p.a,p.b)}</td><td class="num">${d.statewide ? `${d.cd} / ${d.sldl} / ${d.sldu} of ${d.statewide}` : "–"}</td><td class="num">${pc(s.srcPct)}</td></tr>`;}).join("") + `</tbody>`;
+  document.querySelectorAll("#table tbody tr").forEach(tr=>tr.onclick=()=>{pick(tr.dataset.st);document.getElementById("card").scrollIntoView({block:"nearest"});});
+}
+const TYPES = [["president","President"],["senate","U.S. Senate"],["governor","Governor"],["house","U.S. House"],["state_senate","State Senate"],["state_house","State House"],["sw","Tracked statewide offices"]];
+let tyAll = false;
+function tySum(key, years){
+  const a = [0,0,0,0,0,0,0,0], miss = {};
+  for (const y of years) for (const st in DATA[y]){ const v = (DATA[y][st].types||{})[key]; if (!v) continue;
+    v.forEach((n,i)=>a[i]+=n);
+    const gap = (v[0]-Math.min(v[1],v[0])) + (v[2]-v[3]) + (v[4]-v[5]) + (v[6]-v[7]); if (gap>0) miss[st] = (miss[st]||0) + gap; }
+  return {a, miss};
+}
+function drawTypes(){
+  const years = tyAll ? YEARS : [year];
+  document.getElementById("tyh").textContent = `Totals and county results by race type, ${tyAll ? "2012–2025" : year}`;
+  document.querySelectorAll("#tyseg button").forEach(b=>b.setAttribute("aria-pressed", String((b.dataset.ty==="all")===tyAll)));
+  const meter = (a,b) => !b ? `<span class="sub">–</span>` : `<div class="meter${a?"":" zero"}"><div class="bar" role="img" aria-label="${a} of ${b}"><i style="width:${a?Math.max(3,a/b*100):100}%"></i></div><span>${a.toLocaleString()} of ${b.toLocaleString()}</span></div>`;
+  let h = `<thead><tr><th>Race type</th><th>Race totals</th><th>County results</th><th>Both rounds' totals</th><th>Both rounds by county</th><th>States with a gap</th></tr></thead><tbody>`;
+  for (const [k,name] of TYPES) for (const [sfx,label] of [["r",name],["s","special elections"]]){
+    const {a, miss} = tySum(k+"."+sfx, years); if (!a[0] && !a[1]) continue;
+    const chips = Object.entries(miss).sort((x,y)=>y[1]-x[1]);
+    h += `<tr class="${sfx==="s"?"sp":""}"><td class="t">${sfx==="r"?`<strong>${label}</strong>`:label}</td><td class="num">${meter(Math.min(a[1],a[0]),a[0])}</td><td class="num">${meter(a[3],a[2])}</td><td class="num">${meter(a[5],a[4])}</td><td class="num">${meter(a[7],a[6])}</td><td>${chips.length ? (chips.length>14 ? `<span class="sub">${chips.length} states</span>` : `<div class="chips">${chips.map(([st,n])=>`<button type="button" class="chip" data-st="${st}" title="${NAMES[st]}: ${n.toLocaleString()} missing" style="--c:var(--rule);--k:var(--ink)">${st} ${n.toLocaleString()}</button>`).join("")}</div>`) : `<span class="mark y">✓</span>`}</td></tr>`;
+  }
+  document.getElementById("types").innerHTML = h + `</tbody>`;
+  document.querySelectorAll("#types .chip").forEach(b=>b.onclick=()=>{ if (ST[year][b.dataset.st]) { pick(b.dataset.st); document.getElementById("card").scrollIntoView({block:"nearest"}); } });
+  const box = document.getElementById("tygrid"); box.innerHTML=""; box.style.gridTemplateColumns = `max-content repeat(${YEARS.length},minmax(0,1fr))`;
+  box.append(el("div",{class:"h"},""));
+  for (const y of YEARS) box.append(el("div",{class:"h"},"'"+String(y).slice(2)));
+  for (const [k,name] of TYPES) for (const [sfx,label] of [["r",name],["s","specials"]]){
+    if (!tySum(k+"."+sfx, YEARS).a[0]) continue;
+    box.append(el("div",{class:"s"+(sfx==="s"?" sp":"")},label));
+    for (const y of YEARS){ const a = tySum(k+"."+sfx,[y]).a;
+      if (!a[0]){ box.append(el("div",{style:"background:var(--na);opacity:.35;height:18px",title:`${name} ${sfx==="s"?"specials ":""}${y}: none`},"")); continue; }
+      const p1 = Math.min(a[1],a[0])/a[0], p2 = a[2] ? a[3]/a[2] : null, t = `${name}${sfx==="s"?" specials":""} ${y}: totals ${Math.min(a[1],a[0])} of ${a[0]}, county results ${a[2]?a[3]+" of "+a[2]:"none owed"}`;
+      const b = el("button",{type:"button",class:y===year&&!tyAll?"cur":"",title:t,"aria-label":t},`<i style="background:${shade(p1)}"></i><i style="background:${shade(p2)}"></i>`);
+      b.onclick=()=>{ tyAll=false; filter=null; pick(picked,y); }; box.append(b); }
+  }
+}
+function draw(){ if (!ST[year][picked]) picked = live()[0]; drawYears(); drawStrip(); drawLayers(); drawMap(); drawCard(); drawTypes(); drawSources(); drawGrid(); drawTable(); }
+document.querySelectorAll(".maphead .seg button").forEach(b=>b.onclick=()=>{view=b.dataset.view; filter=null; draw();});
+document.querySelectorAll("#tyseg button").forEach(b=>b.onclick=()=>{tyAll=b.dataset.ty==="all"; drawTypes();});
+draw();
+</script>
+</body>
+</html>

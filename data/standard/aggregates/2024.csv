@@ -134,7 +134,7 @@ year,state,office,party,votes,seats_won,races,races_contested
 2024,FL,state_house,D,3817390,35,120,103
 2024,FL,state_house,R,5554905,85,120,103
 2024,FL,state_house,O,42650,0,120,103
-2024,FL,state_senate,D,1998162,6,21,17
+2024,FL,state_senate,D,1998162,7,21,17
 2024,FL,state_senate,R,2877697,14,21,17
 2024,FL,state_senate,O,20590,0,21,17
 2024,GA,house,D,2434984,5,14,14
@@ -452,9 +452,9 @@ year,state,office,party,votes,seats_won,races,races_contested
 2024,ND,senate,D,121602,0,1,1
 2024,ND,senate,R,241569,1,1,1
 2024,ND,senate,O,1156,0,1,1
-2024,ND,state_house,D,65674,5,29,16
-2024,ND,state_house,R,229328,46,29,16
-2024,ND,state_house,O,2394,0,29,16
+2024,ND,state_house,D,65674,5,27,16
+2024,ND,state_house,R,229328,46,27,16
+2024,ND,state_house,O,2394,0,27,16
 2024,ND,state_senate,D,40532,3,25,15
 2024,ND,state_senate,R,134438,22,25,15
 2024,ND,state_senate,O,3507,0,25,15
@@ -737,10 +737,10 @@ year,state,office,party,votes,seats_won,races,races_contested
 2024,US,senate,D,56287316,17,34,34
 2024,US,senate,R,54992788,15,34,34
 2024,US,senate,O,3124751,2,34,34
-2024,US,state_house,D,62069650,2075,4311,3035
-2024,US,state_house,R,67236099,2603,4311,3035
-2024,US,state_house,O,1426586,13,4311,3035
-2024,US,state_senate,D,36317899,481,1095,778
+2024,US,state_house,D,62069650,2075,4309,3035
+2024,US,state_house,R,67236099,2603,4309,3035
+2024,US,state_house,O,1426586,13,4309,3035
+2024,US,state_senate,D,36317899,482,1095,778
 2024,US,state_senate,R,37226357,624,1095,778
 2024,US,state_senate,O,788326,0,1095,778
 2024,US,superintendent,D,3075603,1,2,2

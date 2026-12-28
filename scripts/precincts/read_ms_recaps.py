@@ -16,6 +16,7 @@ from __future__ import annotations
 import csv
 import difflib
 import json
+import os
 import re
 import sys
 from collections import defaultdict
@@ -35,12 +36,17 @@ TOP = {2012: [("PRES", "", "BARACK OBAMA", "DEMOCRAT"), ("PRES", "", "MITT ROMNE
               ("USS", "", "SHAWN O'HARA", "REFORM")]}
 
 
+TOP[2020] = [("PRES", "", "JOSEPH R. BIDEN", "DEMOCRAT"), ("PRES", "", "DONALD J. TRUMP", "REPUBLICAN"), ("PRES", "", "DON BLANKENSHIP", "AMERICAN CONSTITUTION"),
+             ("PRES", "", "BRIAN CARROLL", "AMERICAN SOLIDARITY"), ("PRES", "", "PHIL COLLINS", "INDEPENDENT"), ("PRES", "", "HOWIE HAWKINS", "GREEN"),
+             ("PRES", "", "JO JORGENSEN", "LIBERTARIAN"), ("PRES", "", "BROCK PIERCE", "INDEPENDENT"), ("PRES", "", "KANYE WEST", "INDEPENDENT")]
 DISTRICTS = ("USH", "SLDU", "SLDL")
 TOP[2015] = [("GOV", "", "PHIL BRYANT", "REPUBLICAN"), ("GOV", "", "ROBERT GRAY", "DEMOCRAT"), ("GOV", "", "SHAWN O'HARA", "REFORM")]
 
 
 def races(year: int) -> list[tuple[str, str, str, str]]:
     """(office, district, candidate, party) of the federal contests, named as in the state's certified files."""
+    if year == 2020:  # president only: the other 2020 contests are by precinct in MIT's table
+        return list(TOP[2020])
     df = pd.read_parquet(MS / str(year) / "county_lines.parquet")
     df = df[df["office"].isin(["USS", "USH", "GOV", "SLDU", "SLDL"]) & (df["votes"] > 0)]
     return list(dict.fromkeys(TOP.get(year, []) + sorted(set(zip(df["office"], df["district"], df["candidate"], df["party"])))))
@@ -52,6 +58,8 @@ _lead: dict = {}
 def lead(year: int) -> set[tuple]:
     """The candidates whose rows are worked out cell by cell: every Democrat and Republican, and the first two of each
     contest whatever their party (an independent or Reform candidate is the opposition where a party ran nobody)."""
+    if year == 2020:
+        return {r for r in TOP[2020] if r[3] in ("DEMOCRAT", "REPUBLICAN")}
     if year not in _lead:
         df = pd.read_parquet(MS / str(year) / "county_lines.parquet")
         top = df.groupby(["office", "district", "candidate", "party"])["votes"].sum().reset_index().sort_values("votes", ascending=False).groupby(["office", "district"]).head(2)
@@ -63,6 +71,13 @@ def certified(year: int) -> dict[tuple[str, str, str, str], int]:
     """(county fips, office, district, candidate) → certified votes, for the candidates the state's county files hold;
     the site's own county rows stand in for the 2012 president and Senate (Democrat and Republican only)."""
     out: dict = {}
+    if year == 2020:  # the standard's county rows of the race (Democrat and Republican)
+        c = pd.read_parquet(ROOT / "data" / "standard" / "county" / "2020.parquet")
+        c = c[(c["race_id"] == "2020-MS-president") & c["slot"].isin(["D", "R"])]
+        who = {"D": "JOSEPH R. BIDEN", "R": "DONALD J. TRUMP"}
+        for f, sl, v in zip(c["place_id"].astype(str), c["slot"].astype(str), c["votes"]):
+            out[(f, "PRES", "", who[sl])] = out.get((f, "PRES", "", who[sl]), 0) + int(v)
+        return out
     df = pd.read_parquet(MS / str(year) / "county_lines.parquet")
     for c, o, d, k, v in zip(df["county"], df["office"], df["district"], df["candidate"], df["votes"]):
         if o in ("USS", "USH", "GOV", "SLDU", "SLDL"):
@@ -99,6 +114,7 @@ def words(page: dict) -> tuple[list[dict], list[dict], float]:
     return ws, side, best
 
 
+NAME_SHIFT = 0.0  # 2020's printed form sets a figure at the right of its cell and the precinct's name at the left: the name stands this share of a column left of the figures (main() sets it)
 NUM = re.compile(r"[\dOolISB,.xX*-]+")
 
 
@@ -167,6 +183,8 @@ def table(page: dict, runs: list | tuple = (), layout: tuple[float, float] | Non
             if difflib.SequenceMatcher(None, t, sur).ratio() > 0.85 and all(abs(v["cy"] - w["cy"]) > 28 for v, _ in pty):
                 pty.append(({**w, "x": px - 150, "w": 150, "cx": px - 75}, r[3]))
                 break
+    if not pty:
+        return None
     top = min(w["cy"] for w, _ in pty)
     # columns: x-centres of the figures standing on the party rows
     vals = [(w, number(w["t"])) for w in ws if w["x"] > px + 15 and NUM.fullmatch(w["t"].strip("|]![(){}'\"“”_~")) and number(w["t"]) is not None and w["cy"] > top - 15]
@@ -224,6 +242,7 @@ def table(page: dict, runs: list | tuple = (), layout: tuple[float, float] | Non
     names = []
     for c, x in enumerate(cx):
         lo, hi = (x + (cx[c - 1] if c else x - gap)) / 2, (x + (cx[c + 1] if c + 1 < len(cx) else x + gap)) / 2
+        lo, hi = lo - NAME_SHIFT * gap, hi - NAME_SHIFT * gap
         lines: list[list[dict]] = []
         for w in sorted((w for w in side if y0 + 18 < w["cy"] < top - 30 and lo < w["cx"] < hi and w["t"] != "|"), key=lambda w: w["cx"]):
             if lines and abs(w["cx"] - lines[-1][0]["cx"]) < 16:
@@ -284,6 +303,51 @@ def contest(label: str, party: str, y: float, heads: list, runs: list) -> tuple[
         if len(same) == 1:
             return same[0]
     return None
+
+
+def minor_rows_2020(pg: dict, t: dict, who: list) -> list:
+    """2020's seven other tickets stand under Trump's row in the ballot's order, known by where they stand: the
+    party labels do not tell three of them apart ("Independent"), and two labels run over two lines ("American /
+    Constitution", "American / Solidarity") with the figures between the lines. Their rows are read again at
+    those heights; `who` comes back with the seven named."""
+    B, T = TOP[2020][0], TOP[2020][1]
+    if T not in who:
+        return who
+    yT, px = t["rows"][who.index(T)][0], t["px"]
+    ws, _, _ = words(pg)
+
+    def at(pat: str) -> list[float]:
+        ys: list[float] = []
+        for w in sorted((w for w in ws if abs(w["x"] + w["w"] - px) < 110 and w["cy"] > yT + 40 and difflib.SequenceMatcher(None, re.sub(r"[^A-Z]", "", w["t"].upper()), pat).ratio() >= 0.78), key=lambda w: w["cy"]):
+            if not ys or w["cy"] - ys[-1] > 45:
+                ys.append(w["cy"])
+        return ys
+
+    am, con, sol, ind, grn, lib = at("AMERICAN"), at("CONSTITUTION"), at("SOLIDARITY"), at("INDEPENDENT"), at("GREEN"), at("LIBERTARIAN")
+    if not grn or not lib or grn[0] > lib[0]:
+        return who
+    step = lib[0] - grn[0]
+    if not 60 < step < 160:
+        return who
+    y: list[float | None] = [None] * 7
+    y[3], y[4] = grn[0], lib[0]
+    near = lambda ys, want: next((v for v in ys if abs(v - want) < 0.42 * step), None)  # noqa: E731
+    y[2] = near(ind, grn[0] - step)
+    y[5], y[6] = near(ind, lib[0] + step), near(ind, lib[0] + 2 * step)
+    c2, a1 = near(con, grn[0] - 3 * step + 20), near(am, grn[0] - 3 * step - 20)
+    y[0] = (a1 + c2) / 2 if a1 and c2 else c2 - 20 if c2 else a1 + 20 if a1 else None
+    s2, a2 = near(sol, grn[0] - 2 * step + 20), near(am, grn[0] - 2 * step - 20)
+    y[1] = (a2 + s2) / 2 if a2 and s2 else s2 - 20 if s2 else a2 + 20 if a2 else None
+    y = [v if v is not None else grn[0] + (k - 3) * step for k, v in enumerate(y)]
+    lo, hi = yT + 30, y[6] + 30
+    keep = [i for i, r in enumerate(t["rows"]) if not lo < r[0] < hi]
+    t["rows"], t["where"], who = [t["rows"][i] for i in keep], [t["where"][i] for i in keep], [who[i] for i in keep]
+    for g, v in zip(TOP[2020][2:], y):
+        cells, ys = t["follow"](v)
+        t["rows"].append((v, g[2], g[3], cells))
+        t["where"].append(ys)
+        who.append(g)
+    return who
 
 
 def candidates_2015(rows: list, runs: list, cert: dict) -> list[tuple | None]:
@@ -423,6 +487,8 @@ def county(year: int, name: str, runs: list, cert: dict, wanted: list | None = N
             tables.append(t)
             paged.append(pg)
             who = candidates_2015(t["rows"], runs, cert) if year == 2015 else [contest(lab, p, y, t["heads"], runs) for y, lab, p, _ in t["rows"]]
+            if year == 2020 and os.environ.get("MS_MINORS"):  # off by default: it is a check of VEST's minor-ticket rows, and the two leading rows are read without it
+                who = minor_rows_2020(pg, t, [q if q in TOP[2020][:2] else None for q in who])
             for g in {g for g in who if g and who.count(g) > 1}:  # a local candidate of the same surname
                 best_ = max((i for i, q in enumerate(who) if q == g), key=lambda i: alike(t["rows"][i][1], g[2]))
                 who = [q if q != g or i == best_ else None for i, q in enumerate(who)]
@@ -510,7 +576,7 @@ def county(year: int, name: str, runs: list, cert: dict, wanted: list | None = N
                 extra = [n for n in (next((k for k in map(number, q.split()) if k is not None), None) for q in known or []) if n is not None]
                 if extra:
                     cells[c] = cells.get(c, []) + extra
-                if known is None and wanted is not None and g in lead(year) and (c not in cells or g in redo):
+                if known is None and wanted is not None and (g in lead(year) or (year == 2020 and c not in cells)) and (c not in cells or g in redo):
                     y = ys[c] + t["tilt"] * (x - t["mid"])
                     wanted.append((name, t["page"], pg["turn"], [ident, max(0, int(x) - 80), max(0, int(y) - 24), 160, 48]))
         major = [(cert[g[:3]], cells) for g, cells in got if g and g[3] in ("DEMOCRAT", "REPUBLICAN") and cert.get(g[:3], 0) > 5]
@@ -599,6 +665,8 @@ def second(year: int, f: str) -> dict[str, dict]:
     out exactly; and it gives the precinct names their right spelling."""
     if year not in _second:
         p = ROOT / "data-entry" / "precincts" / "raw" / "medsl" / str(year) / "by_state" / "MS.parquet"
+        if year == 2020:  # the second reading of the 2020 sheets is VEST's (its map file's columns, split_vest.py); kept beside the raw scans once the state's own rows replace it
+            p = MS / "2020" / "vest_reading.parquet"
         out: dict = defaultdict(lambda: defaultdict(dict))
         df = pd.read_parquet(p) if p.exists() else pd.DataFrame(columns=["county", "precinct", "office", "party", "votes"])
         # one precinct in parts, a part to a ballot style ("Pinecrest -8", "1 Red Banks - BS4", "207 Elmore H07"): added up
@@ -612,6 +680,18 @@ def second(year: int, f: str) -> dict[str, dict]:
                 out[c][n][(o, k)] = out[c][n].get((o, k), 0) + int(v)
         _second[year] = out
     return _second[year][f]
+
+
+_vest_minor: dict = {}
+
+
+def vest_minor(f: str) -> dict[str, dict[str, int]]:
+    """VEST's reading of the seven other tickets: {surname: {precinct: votes}} for one county."""
+    if not _vest_minor:
+        df = pd.read_parquet(MS / "2020" / "vest_reading.parquet")
+        for c, n, k, v in zip(df["county"], df["precinct"], df["candidate"], df["votes"]):
+            _vest_minor.setdefault(c, {}).setdefault(surname(str(k)), {})[n] = int(v)
+    return _vest_minor.get(f, {})
 
 
 def whole_county(year: int, f: str) -> list[tuple]:
@@ -713,12 +793,17 @@ def main() -> None:
     a = [x for x in sys.argv[1:] if not x.startswith("-")]
     year, cs = int(a[0]), a[1:] or sorted(f.stem for f in (MS / "ocr" / a[0]).glob("*.jsonl"))
     runs, cert = races(year), certified(year)
+    if year == 2020 and not a[1:]:  # a county that sent an amended sheet is read from it
+        cs = [c for c in cs if f"{c}_Amended" not in cs]
+    if year == 2020:
+        global NAME_SHIFT
+        NAME_SHIFT = float(os.environ.get("MS_NAME_SHIFT", "0.4"))
     with open(ROOT / "data" / "county_template.csv", newline="") as fh:
         fips = {re.sub(r"[^a-z]", "", r["county_name"].lower().replace(" county", "")): r["county_id"].zfill(5) for r in csv.DictReader(fh) if r["state"] == "MS"}
     if "--jobs" in sys.argv:  # list the blank cells for a closer read: ocr_pdf cells ocr/{year}-jobs.json ocr/{year}-new.json
         wanted: list = []
         for c in cs:
-            f = fips[re.sub(r"[^a-z]", "", c.lower())]
+            f = fips[re.sub(r"[^a-z]", "", c.lower().replace("_amended", ""))]
             mine = {k[1:]: v for k, v in cert.items() if k[0] == f}
             votes, _, cols = county(year, c, runs, mine, fips=f)
             tw = twins(year, f, votes, cols, runs)
@@ -739,7 +824,7 @@ def main() -> None:
     lines: list[tuple] = []
     tally: dict[str, int] = defaultdict(int)
     for c in cs:
-        f = fips[re.sub(r"[^a-z]", "", c.lower())]
+        f = fips[re.sub(r"[^a-z]", "", c.lower().replace("_amended", ""))]
         mine = {k[1:]: v for k, v in cert.items() if k[0] == f}
         votes, totals, cols = county(year, c, runs, mine, fips=f)
         tw = twins(year, f, votes, cols, runs)
@@ -771,6 +856,30 @@ def main() -> None:
             if r[0] in DISTRICTS and r[:2] not in here:
                 continue  # that district is not in this county
             row = final.get(r)
+            if row is None and year == 2020 and not os.environ.get("MS_MINORS"):
+                continue  # the seven other tickets are not taken from the scans (see split_official.president_2020, MS)
+            if row is None and year == 2020:
+                # One of the seven other tickets. No certified county figure exists for it: the row is held to the
+                # sheet's own TOTAL cell. The scan's figures stand where they add up to it (a cell that read blank
+                # is 0); where they do not, VEST's transcription of the same sheet is taken if it adds up to the
+                # TOTAL, or, with no TOTAL read, if it agrees with nine in ten of the cells the scan did read.
+                row = {i: max(0, vote(v)) for i, v in votes.get(r, {}).items()}
+                total = totals.get(r)
+                vm = vest_minor(f).get(surname(r[2]), {})
+                vrow = {i: vm.get(tw[i], 0) for i in range(len(cols))} if len(tw) == len(cols) else None
+                if total is not None and sum(row.values()) == total:
+                    how = "minor: the scan, exact to the sheet's total"
+                elif vrow is not None and total is not None and sum(vrow.values()) == total:
+                    row, how = vrow, "minor: second reading, exact to the sheet's total"
+                elif vrow is not None and total is None and sum(row.get(i, 0) == n for i, n in vrow.items()) >= 0.9 * len(vrow):
+                    row, how = vrow, "minor: second reading, no total read"
+                else:
+                    how = "minor: unsettled"
+                    notes.append(f"{surname(r[2])}: scan {sum(row.values())}, sheet total {total}, second reading {sum(vrow.values()) if vrow is not None else None}")
+                    row = vrow if vrow is not None else row
+                tally[how] += 1
+                lines += [(f, tw.get(i, cols[i].lstrip("?")) or f"PRECINCT {i + 1}", *r, n) for i, n in row.items() if n > 0]
+                continue
             if row is None:  # a minor candidate: held to the certified total, or to the sheet's own TOTAL column
                 row = {i: max(0, vote(v)) for i, v in votes.get(r, {}).items()}
                 want = mine.get(r[:3], totals.get(r) if r[0] not in DISTRICTS else 0)

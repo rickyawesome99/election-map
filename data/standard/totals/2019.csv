@@ -89,6 +89,10 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2019-LA-insurance_commissioner,primary,jim-donelon,Jim Donelon,Jim Donelon,R,,R,631728,,1,la_sos
 2019-LA-lieutenant_governor,primary,willie-jones,Willie Jones,Willie Jones,D,,D,413556,,,la_sos
 2019-LA-lieutenant_governor,primary,billy-nungesser,Billy Nungesser,Billy Nungesser,R,,R,884309,,1,la_sos
+2019-LA-secretary_of_state,primary,kyle-ardoin,Kyle Ardoin,Kyle Ardoin,R,,R,528253,,,la_sos
+2019-LA-secretary_of_state,primary,gwen-collins-greenup,Gwen Collins-Greenup,Gwen Collins-Greenup,D,,D,434587,,,la_sos
+2019-LA-secretary_of_state,primary,thomas-kennedy-la,Thomas Kennedy,Thomas J. Kennedy III,R,,O,244646,,,la_sos
+2019-LA-secretary_of_state,primary,amanda-smith-jennings,Amanda Smith Jennings,Amanda Jennings Smith,R,,O,78986,,,la_sos
 2019-LA-secretary_of_state,runoff,gwen-collins-greenup,Gwen Collins-Greenup,Gwen Collins-Greenup,D,,D,601126,,,la_sos
 2019-LA-secretary_of_state,runoff,kyle-ardoin,Kyle Ardoin,Kyle Ardoin,R,,R,867607,,1,la_sos
 2019-LA-state_house-1,general,danny-mccormick,Danny McCormick,Danny McCormick,R,,R,5466,,1,la_sos
@@ -141,6 +145,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2019-LA-state_house-26,general,ed-iii,Ed III,"""Ed"" Larvadain III",D,,D,4489,,1,la_sos
 2019-LA-state_house-26,general,sandra-franklin,Sandra Franklin,Sandra Franklin,D,,D,2216,,,la_sos
 2019-LA-state_house-26,general,trey-coleman,Trey Coleman,"Ken'Travius ""Trey"" Coleman",D,,D,1595,,,la_sos
+2019-LA-state_house-26-special,primary,ed-iii,Ed III,Ed Larvadain III,D,,D,1619,,1,state_election_office
+2019-LA-state_house-26-special,primary,sandra-franklin,Sandra Franklin,Sandra Franklin,D,,O,1032,,,state_election_office
 2019-LA-state_house-27-special,primary,mike-johnson-la-2,Mike Johnson,Mike Johnson,R,,R,3713,,1,ballotpedia
 2019-LA-state_house-27-special,primary,richard-kretzsinger,Richard Kretzsinger,Richard Kretzsinger,D,,D,331,,,ballotpedia
 2019-LA-state_house-28,general,daryl-deshotel,Daryl Deshotel,Daryl Deshotel,R,,R,7835,,1,la_sos
@@ -938,10 +944,23 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2019-TX-state_house-100-special,general,paul-stafford,Paul Stafford,Paul Stafford (D),O,"Withdrew, still on ballot",O,437,,,state_election_office
 2019-TX-state_house-100-special,runoff,lorraine-birabil,Lorraine Birabil,Lorraine Birabil,D,,D,1647,,1,state_election_office
 2019-TX-state_house-100-special,runoff,james-armstrong,James Armstrong,James Armstrong III,D,,O,840,,,state_election_office
-2019-TX-state_house-125-special,runoff,ray-lopez,Ray Lopez,Ray Lopez,D,,D,5312,,1,ballotpedia
-2019-TX-state_house-125-special,runoff,fred-rangel,Fred Rangel,Fred Rangel,R,,R,3780,,,ballotpedia
-2019-TX-state_house-145-special,runoff,christina-morales,Christina Morales,Christina Morales,D,,D,1826,,1,ballotpedia
-2019-TX-state_house-145-special,runoff,melissa-noriega,Melissa Noriega,Melissa Noriega,D,,O,1179,,,ballotpedia
+2019-TX-state_house-125-special,general,fred-rangel,Fred Rangel,Fred Rangel,R,,R,2323,,,state_election_office
+2019-TX-state_house-125-special,general,ray-lopez,Ray Lopez,Ray Lopez,D,,D,1194,,,state_election_office
+2019-TX-state_house-125-special,general,coda-rayo-garza,Coda Rayo-Garza,Coda Rayo-Garza,D,,O,1166,,,state_election_office
+2019-TX-state_house-125-special,general,art-reyna,Art Reyna,"Arthur ""Art"" Reyna",D,,O,1049,,,state_election_office
+2019-TX-state_house-125-special,general,steve-huerta,Steve Huerta,Steve Huerta,D,,O,395,,,state_election_office
+2019-TX-state_house-125-special,runoff,ray-lopez,Ray Lopez,Ray Lopez,D,,D,5312,,1,state_election_office
+2019-TX-state_house-125-special,runoff,fred-rangel,Fred Rangel,Fred Rangel,R,,R,3780,,,state_election_office
+2019-TX-state_house-145-special,general,christina-morales,Christina Morales,Christina Morales,D,,D,1246,,,state_election_office
+2019-TX-state_house-145-special,general,melissa-noriega,Melissa Noriega,Melissa Noriega,D,,O,1085,,,state_election_office
+2019-TX-state_house-145-special,general,martha-fierro,Martha Fierro,Martha Elena Fierro,R,,O,873,,,state_election_office
+2019-TX-state_house-145-special,general,elias-de-la-garza,Elias De La Garza,Elias De La Garza,D,,O,99,,,state_election_office
+2019-TX-state_house-145-special,general,oscar-del-toro,Oscar Del Toro,Oscar Del Toro,D,,O,96,,,state_election_office
+2019-TX-state_house-145-special,general,clayton-hunt,Clayton Hunt,Clayton Hunt,O,Libertarian,O,33,,,state_election_office
+2019-TX-state_house-145-special,general,alfred-moreno,Alfred Moreno,Alfred Moreno,D,,O,32,,,state_election_office
+2019-TX-state_house-145-special,general,ruben-dario-gonsalez,Ruben Dario Gonsalez,Ruben Dario Gonsalez,D,,O,13,,,state_election_office
+2019-TX-state_house-145-special,runoff,christina-morales,Christina Morales,Christina Morales,D,,D,1826,,1,state_election_office
+2019-TX-state_house-145-special,runoff,melissa-noriega,Melissa Noriega,Melissa Noriega,D,,O,1179,,,state_election_office
 2019-TX-state_house-148-special,general,anna-eastman,Anna Eastman,Anna Eastman,D,,D,4212,,,state_election_office
 2019-TX-state_house-148-special,general,luis-la-rotta,Luis la Rotta,Luis LaRotta,R,,R,3282,,,state_election_office
 2019-TX-state_house-148-special,general,adrian-garcia,Adrian Garcia,Adrian P. Garcia,D,,O,2496,,,state_election_office
@@ -1194,6 +1213,9 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2019-VA-state_senate-32,general,arthur-purves,Arthur Purves,Arthur Purves,R,,R,17376,,,klarner_slers
 2019-VA-state_senate-33,general,jennifer-boysko,Jennifer Boysko,Jennifer Boysko,D,,D,34517,,1,klarner_slers
 2019-VA-state_senate-33,general,suzanne-fox,Suzanne Fox,Suzanne Denise Fox,R,,R,18615,,,klarner_slers
+2019-VA-state_senate-33-special,general,jennifer-boysko,Jennifer Boysko,Jennifer Boysko,D,,D,14779,,1,state_election_office
+2019-VA-state_senate-33-special,general,joe-may,Joe May,Joe May,R,,R,6377,,,state_election_office
+2019-VA-state_senate-33-special,general,,Other candidates,,O,,O,27,,,state_election_office
 2019-VA-state_senate-34,general,john-petersen,John Petersen,John Petersen,D,,D,44058,1,1,klarner_slers
 2019-VA-state_senate-35,general,richard-saslaw,Richard Saslaw,Richard Lawrence Saslaw,D,,D,35131,1,1,klarner_slers
 2019-VA-state_senate-36,general,scott-surovell,Scott Surovell,Scott A. Surovell,D,,D,37518,1,1,klarner_slers

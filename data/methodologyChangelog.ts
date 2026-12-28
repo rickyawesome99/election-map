@@ -26,6 +26,56 @@ export interface MethodologyChange {
 
 export const METHODOLOGY_CHANGELOG: MethodologyChange[] = [
   {
+    date: "2026-12-28",
+    models: ["state-leg"],
+    kind: "data",
+    title: "Special elections: first rounds from state results, press counts, and seats where no election was held",
+    detail:
+      "Sixteen special elections decided by runoff took their first round from the state's own results (twelve Texas legislative seats 2013 to 2019; Louisiana House 66 in 2015, 29 in 2016, 8 in 2017 and the 2nd congressional district in 2021), and ten entries that carried the first round's date now carry the runoff's. Three specials with no canvass online took a newspaper's count under a new source kind, press report (Alabama House 5 and Connecticut House 121 and 75, all 2016), to be replaced when the certified figures are found. Nine specials where no election was held because one candidate qualified are marked so, with their winner. Added later the same day: first rounds with county rows for six more Texas specials from the Secretary of State's results site and Harris County's official report (Senate 30 in 2020; House 68, 10 and 118 and the 6th congressional district in 2021; the 18th congressional district on 4 November 2025, whose race now carries 2025, the year of its first round); Georgia's 2018 Secretary of State and Public Service Commission District 3 and 2020 Public Service Commission District 4 first rounds with all 159 counties, from the state's county summary files; Maine's 2022 House 2 final ranked-choice round by county, tabulated from the state's ballot records (it reproduces the certified round exactly; 1,134 overseas ballots are in no county); and both rounds of Alaska's 2022 U.S. House special by borough, tabulated from the Division of Elections' ballot records (within 20 votes of the official report). Four specials that the list held at their party primary runoff now hold the general election: South Carolina Senate 32 (2014, Sabb 21,469 unopposed, from the State Election Commission with its five counties), Senate 45 (2015, Matthews 5,763, Fernandez 750), House 106 (2015, Fry 438 unopposed) and Arkansas Senate 16 (2015, Standridge 110 unopposed, a press count). A new file, data-entry/first_rounds/, holds first counts for races whose own file has no place for one: the eight Louisiana statewide offices decided by runoff from 2015 to 2023 with every parish, Alaska's 2022 U.S. House special before the ranked-choice count, and first-round county rows for six U.S. House specials (Louisiana 5 in 2013 and 2 in 2021, California 34 in 2017, 25 in 2020, 22 in 2022 and 20 in 2024, the last three with first-round totals from the Secretary of State's canvass). Georgia's specials took the same: the first rounds of Senate 32 (18 April 2017, with the entry's date corrected to the 16 May runoff), the 14th congressional district (10 March 2026) and the 13th (28 July 2026) with their counties, and the counties of the 6th district's 18 April 2017 first round. The 5th district's 29 September 2020 first round holds DeKalb's and Clayton's official counts; Fulton County's own report was not found, so its row is the race total less the other two and is marked an estimate.",
+    effect:
+      "Texas House 50 (2013) and House 118 (2015) were decided by January runoffs, so they leave the Election Day sums of those years: 6,275 D and 4,245 R in 2013, 1,709 D and 1,880 R in 2015. No deciding-round figure changed.",
+  },
+  {
+    date: "2026-12-28",
+    models: ["state-leg"],
+    kind: "data",
+    title: "President by electoral-vote district, by county: Maine and Nebraska 2012 to 2024; Maine Senate 32 special of 2016",
+    detail: "Maine's two and Nebraska's three presidential districts now hold county results for 2012, 2016, 2020 and 2024, from the Nebraska Secretary of State's canvass books and the Maine Secretary of State's results by municipality (a county split between two districts has a row under each: Kennebec in Maine; in Nebraska the counties the canvass prints in part). Maine's overseas ballots are counted in one statewide line and sit in no county. The Maine Senate 32 special of 29 March 2016 is entered from the Secretary of State's release: Deschambault 1,785, Martin 1,299.",
+    effect: "No race total changes. Every district entry for president now has county results (220 of 220). Maine's district totals for 2012 and 2016 remain a few hundred votes below what the towns and the overseas line add up to; they are left unchanged.",
+  },
+  {
+    date: "2026-12-27",
+    models: ["state-leg"],
+    kind: "data",
+    title: "Special elections 2012 to 2025: official counts for 17 more legislative specials, county results for six more federal specials",
+    detail: "Entered from state and county documents downloaded by hand. Mississippi: House 52 and Senate 19 (2012), Senate 17 (2014), House 89 and 106 (2016), each a runoff with its first round, read from the county recapitulation sheets and the Secretary of State's certifications. Iowa: Senate 22 (2012), House 5 and 21 (2015), Senate 45 (2016), Senate 25 (2018). Oklahoma Senate 34 (2016). Wisconsin Senate 33 (2012), Senate 20 and Assembly 99 (2015). Minnesota House 46A (2015) and 50B (2016). South Carolina House 63 (2015). County results added for South Carolina's 1st (2013) and 5th (2017), Florida's 19th (2014), Ohio's 8th (2016) and 11th (2021) and Michigan's 11th (2012); the first round of Georgia's 5th (2020) added. Thirteen specials are recorded as holding no election or no general election, with the state's record in the note: Mississippi House 45 (2015), House 29 (2021) and seven seats on 4 Nov 2025; Oklahoma Senate 28 (2020), Senate 48 (2024) and House 97 (2025), decided at a party primary; South Carolina House 100 (2016). A write-in the Wisconsin canvass lists by name with a party is a line of the race.",
+    effect: "Three totals change to the states' files: Ohio's 8th, 2016 special (28,236, which was ballots cast, to 28,162 votes) and South Carolina House 48 and 70, 2017 (7,333 to 7,344 and 3,227 to 3,230, adding write-ins). No winner changes. Mississippi House 52's 2012 runoff is held at the certified 1,030 to 1,571, though the certification appears to count Marshall County twice (the county sheets sum to 876 to 1,348); the note says so.",
+  },
+  {
+    date: "2026-12-27",
+    models: ["state-leg"],
+    kind: "data",
+    title: "Special elections 2012 to 2025: county results for 31 U.S. House and Senate specials, official counts for 75 legislative specials",
+    detail: "County results entered from state and county election offices for 25 federal specials that had none (among them Montana 2017, Georgia's 6th 2017, Pennsylvania's 18th 2018, both North Carolina specials of 2019 and California's two partial Senate terms), and for six more whose district lies in one county. First rounds added for Louisiana's 5th (2013), Georgia's 6th and California's 34th (2017). 75 legislative specials that held no count now hold the official one; 18 of them were decided at an all-party primary and are filed under that round and date. North Dakota's 2024 House District 9 special is one contest for two seats, where the list held two races. 22 specials in which no ballots were cast stay without a count, with the state's record in the note.",
+    effect: "Two race totals change to the states' documents: New Jersey's 1st, 2014 special (Norcross 85,923 to 92,786, Cobb 59,710 to 63,727, total 149,938 to 161,275) and Wisconsin's 7th, 2020 special (Tiffany 109,594 to 109,498, Zunker 81,955 to 82,135, total unchanged). Neither winner changes. Legislative specials held on a regular election day now count in their chamber's vote for that year, as the rule for same-day specials says (Missouri Senate 2016, for one, moves from 41.3% to 43.1% Democratic).",
+  },
+  {
+    date: "2026-12-27",
+    models: ["precinct-district"],
+    kind: "data",
+    title: "2026 precinct results for eight more states, read from county election offices",
+    detail: "Colorado, New Jersey, New York, Nevada, Montana, Missouri, Pennsylvania and Oregon post no statewide 2026 precinct file, so their precincts are read from the counties' own files: all 64 Colorado counties and all 21 New Jersey counties; New York City and 24 New York counties; Clark (counted from the county's cast vote record) and Washoe in Nevada; 45 of Montana's 56 counties; seven Missouri election authorities; Philadelphia, Montgomery, Chester and Berks in Pennsylvania; Multnomah and Clackamas in Oregon. Every line takes the certified candidate's name and party. A county with no file keeps its certified county total, spread over its precincts as an estimate; a race's total is always the state's certified figure, never the precinct sum.",
+    effect: "No vote total changes. Share of the top race's votes on real precincts: Colorado 99%, New Jersey 98%, Nevada 84%, Montana 80%, New York 68%, Missouri 37%, Oregon 30%, Pennsylvania 25%. County sums equal the certified figures exactly in Colorado (1,572 county-by-candidate lines), Pennsylvania's four counties, six of Missouri's seven and nearly all of New Jersey and New York; the rest differ by cells the counties withhold for ballot secrecy.",
+  },
+  {
+    date: "2026-12-27",
+    models: ["state-leg"],
+    kind: "data",
+    title: "2026 specials: Mississippi House 77's runoff by county; two Texas specials read from the state",
+    detail: "Mississippi House 77 (special, decided by the 1 December runoff) gains county results for the runoff from the Rankin and Simpson county election commissions' official recapitulation sheets; the state certifies the district total only. Texas Senate 22 and House 93 (specials for unexpired terms on 3 November) are read from the Secretary of State's results page, with county results, in place of AP's certified count and the election-night feed.",
+    effect: "No vote total changes. Mississippi House 77 runoff: Rankin 465 to 322, Simpson 1,668 to 821, adding up to the certified 2,133 to 1,143. Texas Senate 22 gains twelve county rows; Texas House 93 is now marked certified.",
+  },
+  {
     date: "2026-12-27",
     models: ["state-leg", "war"],
     kind: "data",

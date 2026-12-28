@@ -1,0 +1,22 @@
+{
+ "year": 2026,
+ "st": "MO",
+ "office": "USH",
+ "builder": "build_results_medsl",
+ "variant": "",
+ "src": "official-2026",
+ "written": "2026-12-28T00:03:47Z",
+ "rounding": "each side to its rounded total by largest remainder",
+ "first_pid": 29000001,
+ "n": 3333,
+ "shapes": 3333,
+ "shapes_are_base": true,
+ "shape_source": "base precincts, by name",
+ "basis": "slot",
+ "rows": {
+  "units": 4704,
+  "spread": 6552,
+  "unit_names": 1671,
+  "built": 2982
+ }
+}

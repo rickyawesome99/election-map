@@ -1,0 +1,23 @@
+{
+ "year": 2026,
+ "st": "TX",
+ "office": "USH",
+ "builder": "build_results_medsl",
+ "variant": "",
+ "src": "official-2026",
+ "written": "2026-12-28T02:01:15Z",
+ "rounding": "each side to its rounded total by largest remainder",
+ "first_pid": 48000001,
+ "n": 9712,
+ "shapes": 9603,
+ "shapes_are_base": false,
+ "shape_source": "tlc-2026",
+ "basis": "slot",
+ "rows": {
+  "units": 11300,
+  "spread": 10723,
+  "lines": 10288,
+  "unit_names": 5223,
+  "built": 9361
+ }
+}

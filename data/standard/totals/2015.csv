@@ -1,6 +1,12 @@
 race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,incumbent,winner,source
-2015-AR-state_senate-16-special,runoff,greg-standridge,Greg Standridge,Greg Standridge,R,,R,2675,,1,ballotpedia
-2015-AR-state_senate-16-special,runoff,stan-berry,Stan Berry,Stan Berry,R,,O,2313,,,ballotpedia
+2015-AR-state_senate-16-special,general,greg-standridge,Greg Standridge,Greg Standridge,R,,R,110,,1,press_report
+2015-CA-state_senate-21-special,primary,sharon-runner,Sharon Runner,Sharon Runner,R,,R,26360,,1,state_election_office
+2015-CA-state_senate-21-special,primary,steve-hill,Steve Hill,Steve Hill,O,Write-in,O,996,,,state_election_office
+2015-CA-state_senate-21-special,primary,joshua-conaway,Joshua Conaway,Joshua Conaway,O,Write-in,O,252,,,state_election_office
+2015-CA-state_senate-21-special,primary,jerry-laws,Jerry Laws,Jerry J. Laws,O,Write-in,O,120,,,state_election_office
+2015-CA-state_senate-21-special,primary,joshua-chandler,Joshua Chandler,Joshua C. Chandler,O,Write-in,O,108,,,state_election_office
+2015-CA-state_senate-21-special,primary,richard-macias,Richard Macias,Richard E. Macias,O,Write-in,O,91,,,state_election_office
+2015-CA-state_senate-21-special,primary,jason-zink,Jason Zink,Jason Zink,O,Write-in,O,90,,,state_election_office
 2015-CA-state_senate-37-special,general,john-moorlach,John Moorlach,John M. W. Moorlach,R,,R,38125,,1,ballotpedia
 2015-CA-state_senate-37-special,general,donald-wagner,Donald Wagner,Donald P. Wagner,R,,O,33411,,,ballotpedia
 2015-CA-state_senate-37-special,general,naz-namazi,Naz Namazi,Naz Namazi,R,,O,2621,,,ballotpedia
@@ -60,10 +66,15 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2015-GA-state_senate-20-special,general,vivian-childs,Vivian Childs,Vivian Childs,R,,O,388,,,ballotpedia
 2015-GA-state_senate-43-special,runoff,janice-van-ness,Janice van Ness,Janice Frey Van Ness,R,,R,3865,,1,ballotpedia
 2015-GA-state_senate-43-special,runoff,tonya-anderson,Tonya Anderson,Tonya Anderson,D,,D,3781,,,ballotpedia
+2015-IA-state_house-21-special,general,tom-moore,Tom Moore,Tom Moore,R,,R,1412,,1,state_election_office
+2015-IA-state_house-21-special,general,tim-ennis,Tim Ennis,Tim Ennis,D,,D,853,,,state_election_office
+2015-IA-state_house-21-special,general,,Other candidates,,O,,O,2,,,state_election_office
 2015-IA-state_house-23-special,general,david-sieck,David Sieck,David Sieck,R,,R,1087,,1,ballotpedia
 2015-IA-state_house-23-special,general,steve-adams-ia,Steve Adams,Steve L. Adams,D,,D,404,,,ballotpedia
 2015-IA-state_house-4-special,general,john-kooiker,John Kooiker,John Kooiker,R,,R,2064,,1,ballotpedia
 2015-IA-state_house-4-special,general,john-buntsma,John Buntsma,John Buntsma,D,,D,456,,,ballotpedia
+2015-IA-state_house-5-special,general,chuck-holz,Chuck Holz,Charles Holz,R,,R,1536,,1,state_election_office
+2015-IA-state_house-5-special,general,,Other candidates,,O,,O,14,,,state_election_office
 2015-IL-house-18-special,general,darin-lahood,Darin LaHood,Darin LaHood,R,Republican,R,35329,,1,wikipedia
 2015-IL-house-18-special,general,rob-mellon,Rob Mellon,Rob Mellon,D,Democratic,D,15979,,,wikipedia
 2015-IL-house-18-special,general,conner-vlakancic,Conner Vlakancic,"Constant ""Conner"" Vlakancic",O,Write-In,O,7,,,wikipedia
@@ -86,6 +97,11 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2015-LA-agriculture_commissioner,primary,charlie-greer,Charlie Greer,Charlie Greer,D,,D,312705,,,la_sos
 2015-LA-agriculture_commissioner,primary,mike-strain,Mike Strain,Mike Strain,R,,R,603892,,1,la_sos
 2015-LA-agriculture_commissioner,primary,,Other candidates,,O,,O,121638,,,la_sos
+2015-LA-attorney_general,primary,buddy-caldwell,Buddy Caldwell,Buddy Caldwell,R,,D,376407,,,la_sos
+2015-LA-attorney_general,primary,jeff-landry,Jeff Landry,Jeff Landry,R,,R,347605,,,la_sos
+2015-LA-attorney_general,primary,geri-broussard-baloney,Geri Broussard Baloney,Geri Broussard Baloney,D,,O,187575,,,la_sos
+2015-LA-attorney_general,primary,ike-jackson,Ike Jackson,Ike Jackson,D,,O,115188,,,la_sos
+2015-LA-attorney_general,primary,marty-maley,Marty Maley,Marty Maley,R,,O,37830,,,la_sos
 2015-LA-attorney_general,runoff,buddy-caldwell,Buddy Caldwell,Buddy Caldwell,R,,D,473915,,,la_sos
 2015-LA-attorney_general,runoff,jeff-landry,Jeff Landry,Jeff Landry,R,,R,610459,,1,la_sos
 2015-LA-governor,primary,john-bel-edwards,John Bel Edwards,John Bel Edwards,D,,D,444517,,,la_sos
@@ -102,6 +118,10 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2015-LA-insurance_commissioner,primary,charlotte-mcdaniel-mcgehee,Charlotte McDaniel McGehee,Charlotte McDaniel McGehee,D,,D,199606,,,la_sos
 2015-LA-insurance_commissioner,primary,jim-donelon,Jim Donelon,Jim Donelon,R,,R,561743,,1,la_sos
 2015-LA-insurance_commissioner,primary,,Other candidates,,O,,O,288194,,,la_sos
+2015-LA-lieutenant_governor,primary,kip-holden,Kip Holden,Kip Holden,D,,D,361092,,,la_sos
+2015-LA-lieutenant_governor,primary,billy-nungesser,Billy Nungesser,Billy Nungesser,R,,R,324849,,,la_sos
+2015-LA-lieutenant_governor,primary,john-young-la,John Young,John Young,R,,O,313364,,,la_sos
+2015-LA-lieutenant_governor,primary,elbert-guillory,Elbert Guillory,Elbert Lee Guillory,R,,O,85520,,,la_sos
 2015-LA-lieutenant_governor,runoff,kip-holden,Kip Holden,Kip Holden,D,,D,506640,,,la_sos
 2015-LA-lieutenant_governor,runoff,billy-nungesser,Billy Nungesser,Billy Nungesser,R,,R,628876,,1,la_sos
 2015-LA-secretary_of_state,primary,chris-tyson,Chris Tyson,Chris Tyson,D,,D,394587,,,la_sos
@@ -240,8 +260,12 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2015-LA-state_house-66,primary,darrell-ourso,Darrell Ourso,Darrell Ourso,R,,R,4660,,,la_sos
 2015-LA-state_house-66,primary,antoine-pierce,Antoine Pierce,Antoine Pierce,D,,D,1889,,,la_sos
 2015-LA-state_house-66,primary,rusty-secrist,Rusty Secrist,"""Rusty"" Secrist",R,,R,1007,,,la_sos
-2015-LA-state_house-66-special,runoff,darrell-ourso,Darrell Ourso,Darrell Ourso,R,,R,1958,,1,ballotpedia
-2015-LA-state_house-66-special,runoff,buddy-amoroso,Buddy Amoroso,Buddy Amoroso,R,,O,1886,,,ballotpedia
+2015-LA-state_house-66-special,general,buddy-amoroso,Buddy Amoroso,Buddy Amoroso,R,,O,1512,,,la_sos
+2015-LA-state_house-66-special,general,darrell-ourso,Darrell Ourso,Darrell Ourso,R,,R,1477,,,la_sos
+2015-LA-state_house-66-special,general,rick-bond,Rick Bond,"Richard ""Rick"" Bond",R,,O,771,,,la_sos
+2015-LA-state_house-66-special,general,susan-nelson,Susan Nelson,Susan Nelson,O,No party,O,483,,,la_sos
+2015-LA-state_house-66-special,runoff,darrell-ourso,Darrell Ourso,Darrell Ourso,R,,R,1958,,1,la_sos
+2015-LA-state_house-66-special,runoff,buddy-amoroso,Buddy Amoroso,Buddy Amoroso,R,,O,1886,,,la_sos
 2015-LA-state_house-68,general,steve-carter,Steve Carter,"""Steve"" Carter",R,,R,6095,,1,la_sos
 2015-LA-state_house-68,general,patty-merrick,Patty Merrick,Patty Merrick,D,,D,2945,,,la_sos
 2015-LA-state_house-68,general,robert-cade-cipriano,Robert Cade Cipriano,Robert Cade Cipriano,R,,R,2094,,,la_sos
@@ -370,6 +394,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2015-MN-state_house-3A-special,general,roger-skraba,Roger Skraba,Roger Skraba,R,,R,1399,,,ballotpedia
 2015-MN-state_house-3A-special,general,kelsey-johnson,Kelsey Johnson,Kelsey Johnson,O,Independent,O,1144,,,ballotpedia
 2015-MN-state_house-3A-special,general,,Write-ins,Write-ins,O,Other,O,109,,,ballotpedia
+2015-MN-state_house-46A-special,general,peggy-flanagan,Peggy Flanagan,Peggy Flanagan,D,,D,3137,,1,state_election_office
+2015-MN-state_house-46A-special,general,,Other candidates,,O,,O,117,,,state_election_office
 2015-MO-state_house-29-special,general,rory-rowland,Rory Rowland,Rory Rowland,D,,D,2144,,1,ballotpedia
 2015-MO-state_house-29-special,general,brian-demoss,Brian DeMoss,Brian DeMoss,R,,R,1340,,,ballotpedia
 2015-MO-state_house-29-special,general,richard-mckie,Richard McKie,Richard McKie,O,Constitution,O,196,,,ballotpedia
@@ -815,6 +841,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2015-NJ-state_house-9,general,dianne-gove,Dianne Gove,Dianne C. Gove,R,,R,23676,1,1,klarner_slers
 2015-NJ-state_house-9,general,fran-zimmer,Fran Zimmer,Fran Zimmer,D,,D,12638,,,klarner_slers
 2015-NJ-state_house-9,general,john-bingham,John Bingham,John Bingham,D,,D,12171,,,klarner_slers
+2015-NJ-state_senate-5-special,general,nilsa-cruz-perez,Nilsa Cruz-Perez,Nilsa Cruz-Perez,D,,D,19150,,1,state_election_office
 2015-NY-house-11-special,general,daniel-donovan,Daniel Donovan,Dan Donovan,R,Republican,R,24797,,1,wikipedia
 2015-NY-house-11-special,general,vincent-gentile,Vincent Gentile,Vincent Gentile,D,Democratic,D,17049,,,wikipedia
 2015-NY-house-11-special,general,james-lane,James Lane,James Lane,O,Green,O,567,,,wikipedia
@@ -872,22 +899,56 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2015-RI-state_house-33-special,general,robert-trager,Robert Trager,Robert Trager,R,,R,811,,,ballotpedia
 2015-RI-state_house-33-special,general,james-mcknight,James McKnight,James L. McKnight Jr.,O,Independent,O,277,,,ballotpedia
 2015-RI-state_house-33-special,general,elizabeth-candas,Elizabeth Candas,C. Elizabeth Candas,O,Independent,O,240,,,ballotpedia
-2015-SC-state_house-106-special,runoff,russell-fry,Russell Fry,Russell Fry,R,,R,1738,,1,ballotpedia
-2015-SC-state_house-106-special,runoff,tyler-servant,Tyler Servant,Tyler Servant,R,,O,1167,,,ballotpedia
-2015-SC-state_senate-45-special,runoff,margie-bright-matthews,Margie Bright Matthews,Margie Bright Matthews,D,,D,3908,,1,ballotpedia
-2015-SC-state_senate-45-special,runoff,kenneth-hodges,Kenneth Hodges,Kenneth Hodges,D,,O,3042,,,ballotpedia
-2015-TX-state_house-118-special,runoff,john-lujan,John Lujan,John Lujan,R,,R,1880,,1,ballotpedia
-2015-TX-state_house-118-special,runoff,tomas-uresti,Tomas Uresti,Tomas Uresti,D,,D,1709,,,ballotpedia
-2015-TX-state_house-123-special,runoff,diego-bernal,Diego Bernal,Diego Bernal,D,,D,5170,,1,ballotpedia
-2015-TX-state_house-123-special,runoff,nunzio-previtera,Nunzio Previtera,Nunzio Previtera,R,,R,2950,,,ballotpedia
-2015-TX-state_house-124-special,runoff,ina-minjarez,Ina Minjarez,Ina Minjarez,D,,D,1331,,1,ballotpedia
-2015-TX-state_house-124-special,runoff,delicia-herrera,Delicia Herrera,Delicia Herrera,D,,O,1090,,,ballotpedia
-2015-TX-state_house-13-special,runoff,leighton-schubert,Leighton Schubert,Leighton Schubert,R,,R,6352,,1,ballotpedia
-2015-TX-state_house-13-special,runoff,carolyn-cerny-bilski,Carolyn Cerny Bilski,Carolyn Cerny Bilski,R,,O,4763,,,ballotpedia
-2015-TX-state_house-17-special,runoff,john-cyrier,John Cyrier,John Cyrier,R,,R,4149,,1,ballotpedia
-2015-TX-state_house-17-special,runoff,brent-golemon,Brent Golemon,Brent Golemon,R,,O,3821,,,ballotpedia
-2015-TX-state_senate-26-special,runoff,jose-menendez,José Menéndez,José Menéndez,D,,D,13891,,1,ballotpedia
-2015-TX-state_senate-26-special,runoff,trey-martinez-fischer,Trey Martinez Fischer,Trey Martinez Fischer,D,,O,9635,,,ballotpedia
+2015-SC-state_house-106-special,general,russell-fry,Russell Fry,Russell Fry,R,,R,438,,1,state_election_office
+2015-SC-state_house-106-special,general,,Other candidates,,O,,O,9,,,state_election_office
+2015-SC-state_house-63-special,general,jay-jordan,Jay Jordan,Jay Jordan,R,,R,515,,1,state_election_office
+2015-SC-state_house-63-special,general,,Other candidates,,O,,O,7,,,state_election_office
+2015-SC-state_senate-45-special,general,margie-bright-matthews,Margie Bright Matthews,Margie Bright Matthews,D,,D,5763,,1,ballotpedia
+2015-SC-state_senate-45-special,general,alberto-fernandez,Alberto Fernandez,Alberto Fernandez,R,,R,750,,,ballotpedia
+2015-SC-state_senate-45-special,general,,Other candidates,,O,,O,2,,,ballotpedia
+2015-TN-state_house-14-special,general,jason-zachary,Jason Zachary,Jason Zachary,R,,R,210,,1,state_election_office
+2015-TX-state_house-118-special,general,john-lujan,John Lujan,John Lujan,R,,R,1904,,,state_election_office
+2015-TX-state_house-118-special,general,tomas-uresti,Tomas Uresti,Tomas Uresti,D,,D,1415,,,state_election_office
+2015-TX-state_house-118-special,general,gabe-farias,Gabe Farias,Gabe Farias,D,,O,1170,,,state_election_office
+2015-TX-state_house-118-special,general,michael-holdman,Michael Holdman,Michael Holdman,R,,O,938,,,state_election_office
+2015-TX-state_house-118-special,general,anthony-alcoser,Anthony Alcoser,Anthony Alcoser,D,,O,741,,,state_election_office
+2015-TX-state_house-118-special,general,robert-casias,Robert Casias,Robert A. Casias,R,,O,346,,,state_election_office
+2015-TX-state_house-118-special,runoff,john-lujan,John Lujan,John Lujan,R,,R,1880,,1,state_election_office
+2015-TX-state_house-118-special,runoff,tomas-uresti,Tomas Uresti,Tomas Uresti,D,,D,1709,,,state_election_office
+2015-TX-state_house-123-special,general,diego-bernal,Diego Bernal,Diego Bernal,D,,D,3372,,,state_election_office
+2015-TX-state_house-123-special,general,nunzio-previtera,Nunzio Previtera,Nunzio Previtera,R,,R,1512,,,state_election_office
+2015-TX-state_house-123-special,general,melissa-aguillon,Melissa Aguillon,Melissa Aguillon,D,,O,1257,,,state_election_office
+2015-TX-state_house-123-special,general,walter-martinez,Walter Martinez,Walter Martinez,D,,O,780,,,state_election_office
+2015-TX-state_house-123-special,general,roger-gary,Roger Gary,Roger V. Gary,O,Libertarian,O,103,,,state_election_office
+2015-TX-state_house-123-special,general,paul-ingmundson,Paul Ingmundson,Paul Ingmundson,O,Green,O,81,,,state_election_office
+2015-TX-state_house-123-special,runoff,diego-bernal,Diego Bernal,Diego Bernal,D,,D,5170,,1,state_election_office
+2015-TX-state_house-123-special,runoff,nunzio-previtera,Nunzio Previtera,Nunzio Previtera,R,,R,2950,,,state_election_office
+2015-TX-state_house-124-special,general,ina-minjarez,Ina Minjarez,Ina Minjarez,D,,D,828,,,state_election_office
+2015-TX-state_house-124-special,general,delicia-herrera,Delicia Herrera,Delicia Herrera,D,,O,555,,,state_election_office
+2015-TX-state_house-124-special,general,nathan-alonzo,Nathan Alonzo,Nathan Alonzo,D,,O,467,,,state_election_office
+2015-TX-state_house-124-special,general,david-rosa-tx,David Rosa,David L. Rosa,D,,O,111,,,state_election_office
+2015-TX-state_house-124-special,runoff,ina-minjarez,Ina Minjarez,Ina Minjarez,D,,D,1331,,1,state_election_office
+2015-TX-state_house-124-special,runoff,delicia-herrera,Delicia Herrera,Delicia Herrera,D,,O,1090,,,state_election_office
+2015-TX-state_house-13-special,general,carolyn-cerny-bilski,Carolyn Cerny Bilski,Carolyn Cerny Bilski,R,,O,4319,,,state_election_office
+2015-TX-state_house-13-special,general,leighton-schubert,Leighton Schubert,Leighton Schubert,R,,R,3259,,,state_election_office
+2015-TX-state_house-13-special,general,cecil-ray-webster,Cecil Ray Webster,"Cecil R. Webster, Sr.",D,,O,1285,,,state_election_office
+2015-TX-state_house-13-special,general,becky-berger,Becky Berger,Becky Berger,R,,O,1076,,,state_election_office
+2015-TX-state_house-13-special,runoff,leighton-schubert,Leighton Schubert,Leighton Schubert,R,,R,6352,,1,state_election_office
+2015-TX-state_house-13-special,runoff,carolyn-cerny-bilski,Carolyn Cerny Bilski,Carolyn Cerny Bilski,R,,O,4763,,,state_election_office
+2015-TX-state_house-17-special,general,john-cyrier,John Cyrier,John Cyrier,R,,R,3520,,,state_election_office
+2015-TX-state_house-17-special,general,brent-golemon,Brent Golemon,Brent Golemon,R,,O,1867,,,state_election_office
+2015-TX-state_house-17-special,general,linda-curtis,Linda Curtis,Linda Curtis,O,Independent,O,1046,,,state_election_office
+2015-TX-state_house-17-special,general,ty-mcdonald,Ty McDonald,Ty McDonald,D,,O,907,,,state_election_office
+2015-TX-state_house-17-special,general,shelley-cartier,Shelley Cartier,Shelley Cartier,D,,O,291,,,state_election_office
+2015-TX-state_house-17-special,runoff,john-cyrier,John Cyrier,John Cyrier,R,,R,4149,,1,state_election_office
+2015-TX-state_house-17-special,runoff,brent-golemon,Brent Golemon,Brent Golemon,R,,O,3821,,,state_election_office
+2015-TX-state_senate-26-special,general,trey-martinez-fischer,Trey Martinez Fischer,Trey Martinez Fischer,D,,O,8232,,,state_election_office
+2015-TX-state_senate-26-special,general,jose-menendez,José Menéndez,José Menéndez,D,,D,4824,,,state_election_office
+2015-TX-state_senate-26-special,general,alma-perez-jackson,Alma Perez Jackson,Alma Perez Jackson,R,,O,3892,,,state_election_office
+2015-TX-state_senate-26-special,general,joan-pedrotti,Joan Pedrotti,Joan Pedrotti,R,,O,1427,,,state_election_office
+2015-TX-state_senate-26-special,general,al-suarez,Al Suarez,Al Suarez,D,,O,644,,,state_election_office
+2015-TX-state_senate-26-special,runoff,jose-menendez,José Menéndez,José Menéndez,D,,D,13891,,1,state_election_office
+2015-TX-state_senate-26-special,runoff,trey-martinez-fischer,Trey Martinez Fischer,Trey Martinez Fischer,D,,O,9635,,,state_election_office
 2015-VA-state_house-1,general,terry-kilgore,Terry Kilgore,Terry G. Kilgore,R,,R,16716,1,1,klarner_slers
 2015-VA-state_house-10,general,randy-minchew,Randy Minchew,J. Randy Minchew,R,,R,10415,1,1,klarner_slers
 2015-VA-state_house-10,general,peter-rush,Peter Rush,Peter C. Rush,D,,D,6355,,,klarner_slers
@@ -1104,6 +1165,12 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2015-WA-state_house-30-special,general,carol-gregory,Carol Gregory,Carol Gregory,D,,D,10431,1,,ballotpedia
 2015-WA-state_house-9-special,general,mary-dye,Mary Dye,Mary Dye,R,,R,16019,1,1,ballotpedia
 2015-WA-state_house-9-special,general,richard-lathim,Richard Lathim,Richard Lathim,R,,O,9282,,,ballotpedia
+2015-WI-state_house-99-special,general,cindi-duchow,Cindi Duchow,Cindi Duchow,R,,R,1441,,1,state_election_office
+2015-WI-state_house-99-special,general,thomas-hibbard,Thomas Hibbard,Thomas D. Hibbard,D,Democratic (write-in),D,62,,,state_election_office
+2015-WI-state_house-99-special,general,,Other candidates,,O,,O,83,,,state_election_office
+2015-WI-state_senate-20-special,general,duey-stroebel,Duey Stroebel,Duey Stroebel,R,,R,23347,,1,state_election_office
+2015-WI-state_senate-20-special,general,nicholas-stamates,Nicholas Stamates,Nicholas J. Stamates,D,Democratic (write-in),D,23,,,state_election_office
+2015-WI-state_senate-20-special,general,,Other candidates,,O,,O,268,,,state_election_office
 2015-WI-state_senate-33-special,general,chris-kapenga,Chris Kapenga,Chris Kapenga,R,,R,7191,,1,ballotpedia
 2015-WI-state_senate-33-special,general,sherryll-shaddock,Sherryll Shaddock,Sherryll Shaddock,D,,D,2798,,,ballotpedia
 2015-WI-state_senate-33-special,general,,Scattering,Scattering,O,Other,O,18,,,ballotpedia

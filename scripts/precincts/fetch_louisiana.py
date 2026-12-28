@@ -146,7 +146,9 @@ def main() -> None:
         # somehow only appears in November falls back to that.
         # 2015 is the other way round: the site's seat rows are the November runoff where one was held (runoff
         # rule: the runoff is the entry), so the runoff is kept there.
-        use = (runoff.get(key) or primary[key]) if year in (2012, 2014, 2015) else (primary.get(key) or runoff[key])
+        # The governor is the exception in every year: the race's certified result is the runoff where one was
+        # held (2019: 774,498 to 734,286, which the November precinct files give exactly), so the runoff is kept.
+        use = (runoff.get(key) or primary[key]) if (year in (2012, 2014, 2015) or key[0] == "GOV") else (primary.get(key) or runoff[key])
         stage[key] = "runoff" if key in runoff else "primary"
         for pp, precinct, cand, party, votes in use:
             rows.append((f"22{2 * int(pp) - 1:03d}", f"PARISH {pp}", precinct, key[0], key[1], cand.upper(), PARTY.get(party, party), False, "TOTAL", votes))

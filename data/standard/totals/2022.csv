@@ -13,6 +13,9 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-AK-house-1,rcv_first,,Write-ins,Write-ins,O,Write-in,O,1108,,,mit_precinct_returns
 2022-AK-house-1-special,rcv_final,mary-peltola,Mary Peltola,Mary Peltola,D,,D,91266,,1,wikipedia
 2022-AK-house-1-special,rcv_final,sarah-palin,Sarah Palin,Sarah Palin,R,,R,86026,,,wikipedia
+2022-AK-house-1-special,rcv_first,mary-peltola,Mary Peltola,Mary Peltola,D,,D,75799,,,ak_doe
+2022-AK-house-1-special,rcv_first,sarah-palin,Sarah Palin,Sarah Palin,R,,R,58973,,,ak_doe
+2022-AK-house-1-special,rcv_first,nick-begich,Nick Begich,Nick Begich,R,,O,53810,,,ak_doe
 2022-AK-senate,rcv_final,kelly-tshibaka,Kelly Tshibaka,Kelly Tshibaka,R,,D,117534,,,wikipedia
 2022-AK-senate,rcv_final,lisa-murkowski,Lisa Murkowski,Lisa Murkowski,R,,R,136330,1,1,wikipedia
 2022-AK-senate,rcv_first,lisa-murkowski,Lisa Murkowski,Lisa Murkowski,R,,R,113495,1,,mit_precinct_returns
@@ -913,6 +916,12 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-CA-house-21,general,michael-maher,Michael Maher,Michael Maher,R,,R,57573,,,site_files_2026-12
 2022-CA-house-22,general,rudy-salas,Rudy Salas,Rudy Salas,D,,D,49862,,,site_files_2026-12
 2022-CA-house-22,general,david-valadao,David Valadao,David Valadao,R,,R,52994,1,1,site_files_2026-12
+2022-CA-house-22-special,primary,connie-conway,Connie Conway,Connie Conway,R,,R,30559,,,state_election_office
+2022-CA-house-22-special,primary,lourin-hubbard,Lourin Hubbard,Lourin Hubbard,D,,D,16905,,,state_election_office
+2022-CA-house-22-special,primary,matt-stoll,Matt Stoll,Matt Stoll,R,,O,14075,,,state_election_office
+2022-CA-house-22-special,primary,eric-garcia,Eric Garcia,Eric Garcia,D,,O,12556,,,state_election_office
+2022-CA-house-22-special,primary,michael-maher,Michael Maher,Michael Maher,R,,O,7619,,,state_election_office
+2022-CA-house-22-special,primary,elizabeth-heng,Elizabeth Heng,Elizabeth Heng,R,,O,5391,,,state_election_office
 2022-CA-house-22-special,runoff,connie-conway,Connie Conway,Connie Conway,R,Republican,R,71720,,1,wikipedia
 2022-CA-house-22-special,runoff,lourin-hubbard,Lourin Hubbard,Lourin Hubbard,D,Democratic,D,43701,,,wikipedia
 2022-CA-house-23,general,derek-marshall,Derek Marshall,Derek Marshall,D,,D,65908,,,site_files_2026-12
@@ -1005,6 +1014,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-CA-state_house-10,general,eric-guerra,Eric Guerra,Eric Guerra,D,,D,54595,,,klarner_slers
 2022-CA-state_house-11,general,lori-wilson,Lori Wilson,Lori D. Wilson,D,,D,85599,,1,klarner_slers
 2022-CA-state_house-11,general,jenny-callison,Jenny Callison,Jenny Leilani Callison,O,,O,58889,,,klarner_slers
+2022-CA-state_house-11-special,primary,lori-wilson,Lori Wilson,Lori Wilson,D,,D,30243,,1,state_election_office
+2022-CA-state_house-11-special,primary,erik-elness,Erik Elness,Erik Elness,R,Republican (write-in),R,1975,,,state_election_office
 2022-CA-state_house-12,general,damon-connolly,Damon Connolly,Damon Connolly,D,,D,92287,,1,klarner_slers
 2022-CA-state_house-12,general,sara-aminzadeh,Sara Aminzadeh,Sara Aminzadeh,D,,D,85900,,,klarner_slers
 2022-CA-state_house-13,general,carlos-villapudua,Carlos Villapudua,Carlos Villapudua,D,,D,51891,1,1,klarner_slers
@@ -1088,6 +1099,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-CA-state_house-48,general,ryan-maye,Ryan Maye,Ryan Maye,R,,R,39110,,,klarner_slers
 2022-CA-state_house-49,general,mike-fong,Mike Fong,Mike Fong,D,,D,65965,,1,klarner_slers
 2022-CA-state_house-49,general,burton-brink,Burton Brink,Burton Brink,R,,R,33024,,,klarner_slers
+2022-CA-state_house-49-special,primary,mike-fong,Mike Fong,Mike Fong,D,,D,27763,,1,state_election_office
+2022-CA-state_house-49-special,primary,burton-brink,Burton Brink,Burton Brink,R,,R,13703,,,state_election_office
 2022-CA-state_house-5,general,joe-patterson,Joe Patterson,Joe Patterson,R,,R,134729,,1,klarner_slers
 2022-CA-state_house-5,general,rebecca-chenoweth,Rebecca Chenoweth,Rebecca L. Chenoweth,D,,D,89245,,,klarner_slers
 2022-CA-state_house-50,general,eloise-reyes,Eloise Reyes,Eloise Gomez Reyes,D,,D,51340,1,1,klarner_slers
@@ -2164,6 +2177,10 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-FL-state_house-93,general,saulis-banionis,Saulis Banionis,Saulis Banionis,R,,R,32963,,,klarner_slers
 2022-FL-state_house-94,general,rick-roth,Rick Roth,Rick Roth,R,,R,41220,1,1,klarner_slers
 2022-FL-state_house-94,general,terence-davis,Terence Davis,Terence Davis,D,,D,28062,,,klarner_slers
+2022-FL-state_house-94-special,primary,daryl-campbell,Daryl Campbell,Daryl Campbell,D,,D,4993,,1,state_election_office
+2022-FL-state_house-94-special,primary,josephus-eggelletion,Josephus Eggelletion,Josephus Eggelletion,D,,O,3621,,,state_election_office
+2022-FL-state_house-94-special,primary,elijah-manley,Elijah Manley,Elijah Manley,D,,O,3124,,,state_election_office
+2022-FL-state_house-94-special,primary,rod-kemp,Rod Kemp,Rod Kemp,D,,O,711,,,state_election_office
 2022-FL-state_house-95,general,christine-hunschofsky,Christine Hunschofsky,Christine Hunschofsky,D,,D,,1,1,klarner_slers
 2022-FL-state_house-96,general,dan-daley,Dan Daley,Dan Daley,D,,D,33626,1,1,klarner_slers
 2022-FL-state_house-96,general,jenna-hague,Jenna Hague,Jenna Hague,R,,R,21360,,,klarner_slers
@@ -2343,6 +2360,10 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-GA-state_house-127,general,mark-newton,Mark Newton,Mark Newton,R,,R,20459,1,1,klarner_slers
 2022-GA-state_house-128,general,mack-jackson,Mack Jackson,Mack Jackson,D,,D,16313,1,1,klarner_slers
 2022-GA-state_house-129,general,henry-howard,Henry Howard,Henry Howard,D,,D,12803,1,1,klarner_slers
+2022-GA-state_house-129-special,general,karlton-howard,Karlton Howard,Karlton Howard,D,,D,1810,,1,state_election_office
+2022-GA-state_house-129-special,general,brad-owens-ga,Brad Owens,Brad Owens,D,,O,435,,,state_election_office
+2022-GA-state_house-129-special,general,scott-cambers,Scott Cambers,Scott Cambers,D,,O,244,,,state_election_office
+2022-GA-state_house-129-special,general,davis-green,Davis Green,Davis Green,D,,O,158,,,state_election_office
 2022-GA-state_house-13,general,katie-dempsey,Katie Dempsey,Katie Dempsey,R,,R,15097,1,1,klarner_slers
 2022-GA-state_house-130,general,lynn-gladney,Lynn Gladney,Lynn Gladney,D,,D,11645,,1,klarner_slers
 2022-GA-state_house-130,general,dan-swenson,Dan Swenson,Dan Swenson,R,,R,5662,,,klarner_slers
@@ -4276,6 +4297,14 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-LA-senate,general,xan-john,Xan John,Xan John,O,,O,2753,,,la_sos
 2022-LA-senate,general,thomas-la-fontaine-olson,Thomas La Fontaine Olson,W. Thomas La Fontaine Olson,I,No party,O,1676,,,la_sos
 2022-LA-senate,general,thomas-wenn,Thomas Wenn,Thomas Wenn,O,,O,1322,,,la_sos
+2022-LA-state_house-101-special,primary,vanessa-lafleur,Vanessa LaFleur,Vanessa Caston LaFleur,D,,D,1771,,1,state_election_office
+2022-LA-state_house-101-special,primary,dawn-chanet-collins,Dawn Chanet Collins,Dawn Chanet Collins,D,,O,831,,,state_election_office
+2022-LA-state_house-101-special,primary,terry-hebert,Terry Hebert,Terry Hebert,O,Independent,O,278,,,state_election_office
+2022-LA-state_senate-17-special,primary,caleb-kleinpeter,Caleb Kleinpeter,Caleb Kleinpeter,R,,R,22250,,1,state_election_office
+2022-LA-state_senate-17-special,primary,jeremy-lacombe,Jeremy LaCombe,Jeremy LaCombe,D,,D,18488,,,state_election_office
+2022-LA-state_senate-17-special,primary,kirk-rousset,Kirk Rousset,Kirk Rousset,R,,O,3370,,,state_election_office
+2022-LA-state_senate-5-special,primary,royce-duplessis,Royce Duplessis,Royce Duplessis,D,,D,17066,,1,state_election_office
+2022-LA-state_senate-5-special,primary,mandie-landry,Mandie Landry,Mandie Landry,D,,O,15021,,,state_election_office
 2022-MA-attorney_general,general,andrea-campbell,Andrea Campbell,Andrea Campbell,D,,D,1539624,,1,medsl
 2022-MA-attorney_general,general,james-mcmahon,James McMahon,James McMahon,R,,R,908608,,,medsl
 2022-MA-attorney_general,general,,Other candidates,,O,,O,1550,,,medsl
@@ -11079,6 +11108,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-TX-state_house-37,general,janie-lopez,Janie Lopez,Janie Lopez,R,,R,20437,,1,klarner_slers
 2022-TX-state_house-37,general,luis-villarreal,Luis Villarreal,Luis Villarreal Jr.,D,,D,18995,,,klarner_slers
 2022-TX-state_house-38,general,erin-gamez,Erin Gámez,Erin Elizabeth Gamez,D,,D,,,1,klarner_slers
+2022-TX-state_house-38-special,general,erin-gamez,Erin Gámez,Erin Gamez,D,,D,,,1,ballotpedia
 2022-TX-state_house-39,general,armando-martinez,Armando Martinez,Armando Martinez,D,,D,19027,1,1,klarner_slers
 2022-TX-state_house-39,general,jimmie-garcia,Jimmie Garcia,Jimmie Garcia,R,,R,10385,,,klarner_slers
 2022-TX-state_house-4,general,keith-bell,Keith Bell,Keith Bell,R,,R,42041,1,1,klarner_slers

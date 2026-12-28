@@ -20,8 +20,16 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2025-AZ-house-7-special,general,,Daniel Wood (write-in),Daniel Wood (write-in),O,Independent politician,O,2,,,wikipedia
 2025-AZ-house-7-special,general,,Nathaniel James Irwin Sr. (write-in),Nathaniel James Irwin Sr. (write-in),O,No Labels,O,1,,,wikipedia
 2025-AZ-house-7-special,general,,Cheval Lavers (write-in),Cheval Lavers (write-in),D,Democratic,O,1,,,wikipedia
+2025-CA-state_house-32-special,primary,stan-ellis,Stan Ellis,Stan Ellis,R,,R,39410,,1,state_election_office
+2025-CA-state_house-32-special,primary,chris-cruz-boone,Chris Cruz-Boone,Chris Cruz-Boone,D,,D,17474,,,state_election_office
+2025-CA-state_house-32-special,primary,holli-willibey,Holli Willibey,Holli Willibey,R,,O,2665,,,state_election_office
+2025-CA-state_house-32-special,primary,william-brown,William Brown,William Brown Jr.,O,Libertarian,O,1427,,,state_election_office
 2025-CA-state_house-63-special,general,natasha-johnson,Natasha Johnson,Natasha Johnson,R,,R,34866,,1,ballotpedia
 2025-CA-state_house-63-special,general,chris-shoults,Chris Shoults,Chris Shoults,D,,D,30332,,,ballotpedia
+2025-CA-state_senate-36-special,primary,tony-strickland,Tony Strickland,Tony Strickland,R,,R,81133,,1,state_election_office
+2025-CA-state_senate-36-special,primary,jimmy-pham,Jimmy Pham,Jimmy D. Pham,D,,D,43730,,,state_election_office
+2025-CA-state_senate-36-special,primary,julie-diep,Julie Diep,Julie Diep,D,,O,22647,,,state_election_office
+2025-CA-state_senate-36-special,primary,john-briscoe,John Briscoe,John Briscoe,R,,O,10588,,,state_election_office
 2025-CT-state_house-113-special,general,amy-romano,Amy Romano,Amy Romano,R,,R,1638,,1,ballotpedia
 2025-CT-state_house-113-special,general,mike-duncan,Mike Duncan,Mike Duncan,D,,D,1479,,,ballotpedia
 2025-CT-state_house-40-special,general,dan-gaiewski,Dan Gaiewski,Dan Gaiewski,D,,D,1583,,1,ballotpedia
@@ -106,6 +114,14 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2025-KY-state_senate-37-special,general,calvin-leach,Calvin Leach,Calvin Leach,R,,R,1297,,,ballotpedia
 2025-KY-state_senate-37-special,general,wendy-higdon,Wendy Higdon,Wendy Higdon,O,L,O,121,,,ballotpedia
 2025-KY-state_senate-37-special,general,,Other candidates,,O,,O,8,,,ballotpedia
+2025-LA-state_house-67-special,primary,terry-landry,Terry Landry,Terry Landry Jr.,D,,D,1499,,1,state_election_office
+2025-LA-state_house-67-special,primary,malcolm-myer,Malcolm Myer,Malcolm Myer,D,,O,1221,,,state_election_office
+2025-LA-state_house-67-special,primary,sonny-marchbanks,Sonny Marchbanks,Sonny Marchbanks,D,,O,174,,,state_election_office
+2025-LA-state_senate-14-special,primary,larry-selders,Larry Selders,Larry Selders,D,,D,4153,,1,state_election_office
+2025-LA-state_senate-14-special,primary,carolyn-hill,Carolyn Hill,Carolyn Hill,D,,O,1355,,,state_election_office
+2025-LA-state_senate-14-special,primary,quentin-anthony-anderson,Quentin Anthony Anderson,Quentin Anthony Anderson,D,,O,1149,,,state_election_office
+2025-LA-state_senate-23-special,primary,brach-myers,Brach Myers,Brach Myers,R,,R,6769,,1,state_election_office
+2025-LA-state_senate-23-special,primary,jesse-regan,Jesse Regan,Jesse Regan,R,,O,5591,,,state_election_office
 2025-MA-state_house-3rd_Bristol-special,general,lisa-field,Lisa Field,Lisa Field,D,,D,2575,,1,ballotpedia
 2025-MA-state_house-3rd_Bristol-special,general,lawrence-quintal,Lawrence Quintal,Lawrence Quintal,R,,R,2560,,,ballotpedia
 2025-MA-state_house-6th_Essex-special,general,hannah-bowen,Hannah Bowen,Hannah Bowen,D,,D,4092,,1,ballotpedia
@@ -141,8 +157,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2025-MS-state_house-26-special,general,otha-williams,Otha Williams,Otha Williams III,O,Nonpartisan,O,1342,,1,ballotpedia
 2025-MS-state_house-26-special,general,kimberlyn-seals,Kimberlyn Seals,Kimberlyn Seals,O,Nonpartisan,O,862,,,ballotpedia
 2025-MS-state_house-26-special,general,mary-frances-dear-moton,Mary Frances Dear-Moton,Mary Frances Dear-Moton,O,Nonpartisan,O,345,,,ballotpedia
-2025-MS-state_house-36-special,general,karl-gibbs,Karl Gibbs,Incumbent Karl Gibbs,D,,D,,,1,ballotpedia
-2025-MS-state_house-39-special,general,dana-mclean,Dana McLean,Incumbent Dana Underwood McLean,R,,R,,,1,ballotpedia
+2025-MS-state_house-36-special,general,karl-gibbs,Karl Gibbs,Incumbent Karl Gibbs,D,,D,,,1,state_election_office
+2025-MS-state_house-39-special,general,dana-mclean,Dana McLean,Incumbent Dana Underwood McLean,R,,R,,,1,state_election_office
 2025-MS-state_house-82-special,runoff,gregory-elliott,Gregory Elliott,Gregory Elliott,O,Nonpartisan,O,808,,1,ballotpedia
 2025-MS-state_house-82-special,runoff,joseph-norwood,Joseph Norwood,Joseph Norwood,O,Nonpartisan,O,426,,,ballotpedia
 2025-MS-state_senate-1-special,general,michael-mclendon,Michael McLendon,Michael McLendon,R,,R,5318,1,1,ballotpedia
@@ -162,8 +178,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2025-MS-state_senate-24-special,runoff,curressia-brown,Curressia Brown,Curressia Brown,O,Nonpartisan,O,1669,,,ballotpedia
 2025-MS-state_senate-26-special,runoff,kamesha-mumford,Kamesha Mumford,Kamesha Mumford,O,Nonpartisan,O,3720,,1,ballotpedia
 2025-MS-state_senate-26-special,runoff,letitia-johnson,Letitia Johnson,Letitia Johnson,O,Nonpartisan,O,2931,,,ballotpedia
-2025-MS-state_senate-34-special,general,juan-barnett,Juan Barnett,Incumbent Juan Barnett,D,,D,,,1,ballotpedia
-2025-MS-state_senate-41-special,general,joey-fillingane,Joey Fillingane,Incumbent Joey Fillingane,R,,R,,,1,ballotpedia
+2025-MS-state_senate-34-special,general,juan-barnett,Juan Barnett,Incumbent Juan Barnett,D,,D,,,1,state_election_office
+2025-MS-state_senate-41-special,general,joey-fillingane,Joey Fillingane,Incumbent Joey Fillingane,R,,R,,,1,state_election_office
 2025-MS-state_senate-44-special,general,chris-johnson-ms,Chris Johnson,Chris Johnson,R,,R,5363,1,1,ballotpedia
 2025-MS-state_senate-44-special,general,shakita-taylor,Shakita Taylor,Shakita Taylor,D,,D,2354,,,ballotpedia
 2025-MS-state_senate-45-special,general,johnny-dupree,Johnny DuPree,Johnny DuPree,D,,D,5195,,1,ballotpedia
@@ -377,6 +393,24 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2025-TN-house-7-special,general,terri-christie,Terri Christie,Terri Christie,O,Independent politician,O,610,,,wikipedia
 2025-TN-house-7-special,general,bobby-dodge,Bobby Dodge,Bobby Dodge,O,Independent politician,O,198,,,wikipedia
 2025-TN-house-7-special,general,robert-sutherby,Robert Sutherby,Robert Sutherby,O,Independent politician,O,129,,,wikipedia
+2025-TX-house-18-special,general,christian-menefee,Christian Menefee,Christian Menefee,D,Democratic,D,22022,,,state_election_office
+2025-TX-house-18-special,general,amanda-edwards,Amanda Edwards,Amanda Edwards,D,Democratic,O,19467,,,state_election_office
+2025-TX-house-18-special,general,jolanda-jones,Jolanda Jones,Jolanda Jones,D,Democratic,O,14549,,,state_election_office
+2025-TX-house-18-special,general,carmen-maria-montiel,Carmen Maria Montiel,Carmen Maria Montiel,R,Republican,O,5110,,,state_election_office
+2025-TX-house-18-special,general,isaiah-martin,Isaiah Martin,Isaiah Martin,D,Democratic,O,4337,,,state_election_office
+2025-TX-house-18-special,general,ollie-knox,Ollie Knox,Ollie Knox,R,Republican,O,3131,,,state_election_office
+2025-TX-house-18-special,general,stephen-huey,Stephen Huey,Stephen Huey,D,Democratic,O,1415,,,state_election_office
+2025-TX-house-18-special,general,ronald-whitfield,Ronald Whitfield,Ronald Whitfield,R,Republican,O,1175,,,state_election_office
+2025-TX-house-18-special,general,carter-page,Carter Page,Carter Page,R,Republican,O,943,,,state_election_office
+2025-TX-house-18-special,general,theodis-daniel,Theodis Daniel,Theodis Daniel,R,Republican,O,937,,,state_election_office
+2025-TX-house-18-special,general,valencia-williams,Valencia Williams,Valencia Williams,D,Democratic,O,915,,,state_election_office
+2025-TX-house-18-special,general,george-foreman,George Foreman,George Foreman IV,O,Independent,O,828,,,state_election_office
+2025-TX-house-18-special,general,feldon-bonner,Feldon Bonner,Feldon Bonner,D,Democratic,O,555,,,state_election_office
+2025-TX-house-18-special,general,vince-duncan,Vince Duncan,Vince Duncan,O,Independent,O,407,,,state_election_office
+2025-TX-house-18-special,general,reyna-anderson,Reyna Anderson,Reyna Anderson,O,Independent,O,263,,,state_election_office
+2025-TX-house-18-special,general,tammie-rochester,Tammie Rochester,Tammie Rochester,O,Green,O,135,,,state_election_office
+2025-TX-house-18-special,runoff,christian-menefee,Christian Menefee,Christian Menefee,D,Democratic,D,18646,,1,wikipedia
+2025-TX-house-18-special,runoff,amanda-edwards,Amanda Edwards,Amanda Edwards,D,Democratic,O,8434,,,wikipedia
 2025-TX-state_senate-9-special,general,taylor-rehmet,Taylor Rehmet,Taylor Rehmet,D,,D,56565,,,state_election_office
 2025-TX-state_senate-9-special,general,leigh-wambsganss,Leigh Wambsganss,Leigh Wambsganss,R,,R,42739,,,state_election_office
 2025-TX-state_senate-9-special,general,john-huffman-tx,John Huffman,John Huffman,R,,O,19608,,,state_election_office

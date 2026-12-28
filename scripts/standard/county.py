@@ -475,6 +475,55 @@ def special_counties(root, R, counties_by_name, special_alias, statewide_filed, 
     return rows, carried, filed, problems
 
 
+def first_round_file(root, R, counties):
+    """data-entry/first_rounds/counties.csv: race_id, round, county_fips, candidate (as in totals.csv), votes,
+    estimated (1 where the row is worked out, not read from a count), source (blank: the source of the round's
+    total; given where the county rows come from another document than the total)."""
+    path = os.path.join(root, "data-entry", "first_rounds", "counties.csv")
+    rows, problems = [], []
+    if not os.path.exists(path):
+        return rows, problems
+    for r in csv.DictReader(open(path, encoding="utf-8")):
+        rid, rnd, place = r["race_id"], r["round"], r["county_fips"]
+        if rid not in R.race:
+            problems.append(f"first-round file {rid}: no race")
+            continue
+        t = next((t for t in R.rounds[rid][rnd] if t["name_as_filed"] == r["candidate"]), None)
+        if not t:
+            problems.append(f"first-round file {rid} {rnd}: {r['candidate']!r} is not a candidate of the race in that round")
+            continue
+        if place not in counties:
+            problems.append(f"first-round file {rid}: {place!r} is not a county")
+            continue
+        est = (r.get("estimated") or "").strip()
+        if est not in ("", "1"):
+            problems.append(f"first-round file {rid} {place}: estimated is {est!r}, not 1 or blank")
+            continue
+        rows.append([rid, rnd, place, t["candidate_id"], t["candidate"], t["party"], t["slot"], _int(r["votes"]), est, (r.get("source") or "").strip() or t["source"]])
+    return rows, problems
+
+
+def president_districts(root, R, county_ids):
+    """data-entry/president_district_county_canvass.csv: the electoral-vote districts of Maine and Nebraska by
+    county, as the state's canvass prints them (a county split between two districts has a row under each).
+    year, state, district, county_fips, county_name, dem, rep, other, total, note, source_url."""
+    rows, problems = [], []
+    path = os.path.join(root, "data-entry", "president_district_county_canvass.csv")
+    for r in csv.DictReader(open(path, encoding="utf-8")):
+        rid = f"{r['year']}-{r['state']}-president-{r['district']}"
+        if rid not in R.race:
+            problems.append(f"president by district {rid}: county rows and no race")
+            continue
+        if r["county_fips"] not in county_ids:
+            problems.append(f"president by district {rid}: {r['county_name']!r} is not a county of {r['state']}")
+            continue
+        dem, rep, oth = _int(r["dem"]), _int(r["rep"]), _int(r["other"])
+        if dem + rep + oth != _int(r["total"]):
+            problems.append(f"president by district {rid}: {r['county_name']} adds up to {dem + rep + oth}, the file says {r['total']}")
+        rows += _side_rows(R, rid, "general", r["county_fips"], dem, rep, oth, "state_election_office")
+    return rows, problems
+
+
 def _name_key(name):
     import re
     return re.sub(r"[^a-z0-9]", "", re.sub(r"\s+(county|parish|borough|census area|municipality|city and borough)$", "", name.strip().lower()))

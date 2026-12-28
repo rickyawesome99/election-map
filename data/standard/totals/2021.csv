@@ -16,6 +16,24 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2021-AL-state_senate-26-special,general,,Other candidates,,O,,O,8,,,ballotpedia
 2021-CA-state_house-18-special,general,mia-bonta,Mia Bonta,Mia Bonta,D,,D,43762,,1,ballotpedia
 2021-CA-state_house-18-special,general,janani-ramachandran,Janani Ramachandran,Janani Ramachandran,D,,O,33181,,,ballotpedia
+2021-CA-state_house-54-special,primary,isaac-bryan,Isaac Bryan,Isaac Bryan,D,,D,21472,,1,state_election_office
+2021-CA-state_house-54-special,primary,heather-hutt,Heather Hutt,Heather Hutt,D,,O,10538,,,state_election_office
+2021-CA-state_house-54-special,primary,cheryl-turner,Cheryl Turner,Cheryl C. Turner,D,,O,4072,,,state_election_office
+2021-CA-state_house-54-special,primary,dallas-fowler,Dallas Fowler,Dallas Fowler,D,,O,3235,,,state_election_office
+2021-CA-state_house-54-special,primary,bernard-senter,Bernard Senter,Bernard Senter,O,No party preference,O,1667,,,state_election_office
+2021-CA-state_house-54-special,primary,samuel-robert-morales,Samuel Robert Morales,Samuel Robert Morales,D,,O,1304,,,state_election_office
+2021-CA-state_house-79-special,primary,akilah-weber,Akilah Weber,Akilah Weber,D,,D,33197,,1,state_election_office
+2021-CA-state_house-79-special,primary,marco-contreras,Marco Contreras,Marco Contreras,R,,R,21359,,,state_election_office
+2021-CA-state_house-79-special,primary,leticia-munguia,Leticia Munguia,Leticia Munguia,D,,O,5263,,,state_election_office
+2021-CA-state_house-79-special,primary,shane-suzanne-parmely,Shane Suzanne Parmely,Shane Suzanne Parmely,D,,O,3241,,,state_election_office
+2021-CA-state_house-79-special,primary,aeiramique-glass-blake,Aeiramique Glass Blake,Aeiramique Glass Blake,D,,O,818,,,state_election_office
+2021-CA-state_senate-30-special,primary,sydney-kamlager,Sydney Kamlager,Sydney Kamlager,D,,D,48483,,1,state_election_office
+2021-CA-state_senate-30-special,primary,daniel-lee-ca,Daniel Lee,Daniel Lee,D,,O,9458,,,state_election_office
+2021-CA-state_senate-30-special,primary,joe-lisuzzo,Joe Lisuzzo,Joe Lisuzzo,R,,R,4412,,,state_election_office
+2021-CA-state_senate-30-special,primary,cheryl-turner,Cheryl Turner,Cheryl C. Turner,D,,O,3799,,,state_election_office
+2021-CA-state_senate-30-special,primary,tiffani-jones,Tiffani Jones,Tiffani Jones,R,,O,1611,,,state_election_office
+2021-CA-state_senate-30-special,primary,ernesto-alexander-huerta,Ernesto Alexander Huerta,Ernesto Alexander Huerta,O,Peace and Freedom,O,1570,,,state_election_office
+2021-CA-state_senate-30-special,primary,renita-duncan-ca,Renita Duncan,Renita Duncan,O,No party preference,O,1244,,,state_election_office
 2021-CT-state_house-112-special,general,tony-scott,Tony Scott,Tony Scott,R,,R,2248,,1,ballotpedia
 2021-CT-state_house-112-special,general,nicholas-kapoor,Nicholas Kapoor,Nicholas Kapoor,D,,D,1948,,,ballotpedia
 2021-CT-state_house-112-special,general,william-furrier,William Furrier,William Furrier,O,Independent Party of Connecticut,O,31,,,ballotpedia
@@ -39,6 +57,14 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2021-GA-state_house-165-special,general,sabrina-kent,Sabrina Kent,Sabrina Kent,D,,O,201,,,ballotpedia
 2021-GA-state_house-34-special,runoff,devan-seabaugh,Devan Seabaugh,Devan Seabaugh,R,,R,5606,,1,ballotpedia
 2021-GA-state_house-34-special,runoff,priscilla-smith,Priscilla Smith,Priscilla Smith,D,,D,3299,,,ballotpedia
+2021-GA-state_house-90-special,general,stan-watson,Stan Watson,Stan Watson,D,,O,849,,,state_election_office
+2021-GA-state_house-90-special,general,angela-moore,Angela Moore,Angela Moore,D,,D,510,,,state_election_office
+2021-GA-state_house-90-special,general,joel-thibodeaux,Joel Thibodeaux,Joel Thibodeaux,D,,O,460,,,state_election_office
+2021-GA-state_house-90-special,general,greg-shealey,Greg Shealey,Greg Shealey,D,,O,456,,,state_election_office
+2021-GA-state_house-90-special,general,ed-williams-ga,Ed Williams,Ed Williams,D,,O,432,,,state_election_office
+2021-GA-state_house-90-special,general,diandra-hines,Diandra Hines,Diandra Hines,D,,O,301,,,state_election_office
+2021-GA-state_house-90-special,runoff,angela-moore,Angela Moore,Angela Moore,D,,D,1627,,1,state_election_office
+2021-GA-state_house-90-special,runoff,stan-watson,Stan Watson,Stan Watson,D,,O,1130,,,state_election_office
 2021-IA-state_house-29-special,general,jon-dunwell,Jon Dunwell,Jon Dunwell,R,,R,2820,,1,ballotpedia
 2021-IA-state_house-29-special,general,steve-mullan,Steve Mullan,Steve Mullan,D,,D,1890,,,ballotpedia
 2021-IA-state_house-29-special,general,,Other candidates,,O,,O,5,,,ballotpedia
@@ -59,8 +85,23 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2021-KY-state_senate-22-special,general,don-douglas,Don Douglas,Donald Douglas,R,,R,9733,,1,ballotpedia
 2021-KY-state_senate-22-special,general,helen-bukulmez,Helen Bukulmez,Helen Bukulmez,D,,D,3725,,,ballotpedia
 2021-KY-state_senate-22-special,general,independent-dunn,Independent Dunn,Sindicat Dunn (Independent),O,Write-in,O,150,,,ballotpedia
-2021-LA-house-2-special,runoff,troy-carter,Troy Carter,Troy Carter,D,Democratic,D,48513,,1,wikipedia
-2021-LA-house-2-special,runoff,karen-carter-peterson,Karen Carter Peterson,Karen Carter Peterson,D,Democratic,O,39297,,,wikipedia
+2021-LA-house-2-special,primary,troy-carter,Troy Carter,Troy Carter,D,Democratic,D,34402,,,la_sos
+2021-LA-house-2-special,primary,karen-carter-peterson,Karen Carter Peterson,Karen Carter Peterson,D,Democratic,O,21673,,,la_sos
+2021-LA-house-2-special,primary,gary-chambers,Gary Chambers,"Gary Chambers, Jr.",D,,O,20163,,,la_sos
+2021-LA-house-2-special,primary,claston-bernard,Claston Bernard,Claston Bernard,R,,O,9237,,,la_sos
+2021-LA-house-2-special,primary,chelsea-ardoin,Chelsea Ardoin,Chelsea Ardoin,R,,O,3218,,,la_sos
+2021-LA-house-2-special,primary,greg-lirette,Greg Lirette,"""Greg"" Lirette",R,,O,2349,,,la_sos
+2021-LA-house-2-special,primary,sheldon-vincent,Sheldon Vincent,"Sheldon C. Vincent, Sr.",R,,O,754,,,la_sos
+2021-LA-house-2-special,primary,desiree-ontiveros,Desiree Ontiveros,Desiree Ontiveros,D,,O,699,,,la_sos
+2021-LA-house-2-special,primary,belden-batiste,Belden Batiste,"Belden ""Noonie Man"" Batiste",O,Independent,O,598,,,la_sos
+2021-LA-house-2-special,primary,harold-john,Harold John,Harold John,D,,O,403,,,la_sos
+2021-LA-house-2-special,primary,mindy-mcconnell,Mindy McConnell,Mindy McConnell,O,Libertarian,O,323,,,la_sos
+2021-LA-house-2-special,primary,christopher-johnson-la,Christopher Johnson,J. Christopher Johnson,D,,O,288,,,la_sos
+2021-LA-house-2-special,primary,jenette-porter,Jenette Porter,Jenette M. Porter,D,,O,244,,,la_sos
+2021-LA-house-2-special,primary,lloyd-kelly,Lloyd Kelly,Lloyd M. Kelly,D,,O,122,,,la_sos
+2021-LA-house-2-special,primary,brandon-jolicoeur,Brandon Jolicoeur,Brandon Jolicoeur,O,No party,O,94,,,la_sos
+2021-LA-house-2-special,runoff,troy-carter,Troy Carter,Troy Carter,D,Democratic,D,48513,,1,la_sos
+2021-LA-house-2-special,runoff,karen-carter-peterson,Karen Carter Peterson,Karen Carter Peterson,D,Democratic,O,39297,,,la_sos
 2021-LA-house-5-special,general,julia-letlow,Julia Letlow,Julia Letlow,R,Republican,R,67203,,1,wikipedia
 2021-LA-house-5-special,general,candy-christophe,Candy Christophe,Sandra Christophe,D,Democratic,D,28255,,,wikipedia
 2021-LA-house-5-special,general,chad-conerly,Chad Conerly,Chad Conerly,R,Republican,O,5497,,,wikipedia
@@ -73,8 +114,20 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2021-LA-house-5-special,general,richard-pannell,Richard Pannell,Richard H. Pannell,R,Republican,O,67,,,wikipedia
 2021-LA-house-5-special,general,horace-melton,Horace Melton,Horace Melton III,R,Republican,O,62,,,wikipedia
 2021-LA-house-5-special,general,errol-victor,Errol Victor,Errol Victor Sr.,R,Republican,O,36,,,wikipedia
+2021-LA-state_house-102-special,primary,delisha-boyd,Delisha Boyd,Delisha Boyd,D,,D,4747,,1,state_election_office
+2021-LA-state_house-102-special,primary,jordan-bridges-la,Jordan Bridges,Jordan Bridges,D,,O,2950,,,state_election_office
+2021-LA-state_house-16-special,primary,adrian-fisher,Adrian Fisher,Adrian Fisher,D,,D,2431,,1,state_election_office
+2021-LA-state_house-16-special,primary,cocoa-calvin,Cocoa Calvin,Alicia McCoy Calvin,D,,O,695,,,state_election_office
+2021-LA-state_house-16-special,primary,charles-henry-bradford,Charles Henry Bradford,Charles Henry Bradford,D,,O,381,,,state_election_office
 2021-LA-state_house-82-special,general,laurie-schlegel,Laurie Schlegel,Laurie Schlegel,R,,R,2995,,1,ballotpedia
 2021-LA-state_house-82-special,general,edwin-connick,Edwin Connick,Edwin Connick,R,,O,2778,,,ballotpedia
+2021-LA-state_senate-27-special,primary,jeremy-stine,Jeremy Stine,Jeremy Stine,R,,R,9313,,1,state_election_office
+2021-LA-state_senate-27-special,primary,dustin-granger,Dustin Granger,Dustin Granger,D,,D,6069,,,state_election_office
+2021-LA-state_senate-27-special,primary,jacob-shaheen,Jacob Shaheen,Jake Shaheen,R,,O,357,,,state_election_office
+2021-LA-state_senate-7-special,primary,gary-carter,Gary Carter,Gary Carter Jr.,D,,D,4137,,1,state_election_office
+2021-LA-state_senate-7-special,primary,patty-mccarty,Patty McCarty,Patty McCarty,R,,R,1181,,,state_election_office
+2021-LA-state_senate-7-special,primary,joanna-cappiello-leopold,Joanna Cappiello-Leopold,Joanna Cappiello-Leopold,D,,O,948,,,state_election_office
+2021-LA-state_senate-7-special,primary,mack-cormier,Mack Cormier,Mack Cormier,D,,O,601,,,state_election_office
 2021-MA-state_house-19th_Suffolk-special,general,jeff-turco,Jeff Turco,Jeffrey Turco,D,,D,1866,,1,ballotpedia
 2021-MA-state_house-19th_Suffolk-special,general,richard-fucillo,Richard Fucillo,Richard Fucillo,O,Independent,O,474,,,ballotpedia
 2021-MA-state_house-19th_Suffolk-special,general,paul-caruccio,Paul Caruccio,Paul Caruccio,R,,R,466,,,ballotpedia
@@ -356,8 +409,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2021-NY-state_senate-30-special,general,oz-sultan,Oz Sultan,Oz Sultan,R,,R,2896,,,ballotpedia
 2021-NY-state_senate-30-special,general,shana-harmongoff,Shana Harmongoff,Shana Harmongoff,O,Hope 4 NY,O,2560,,,ballotpedia
 2021-NY-state_senate-30-special,general,,Other candidates,,O,,O,98,,,ballotpedia
-2021-OH-house-11-special,general,shontel-brown,Shontel Brown,Shontel Brown,D,Democratic,D,82913,,1,wikipedia
-2021-OH-house-11-special,general,laverne-gore,Laverne Gore,Laverne Gore,R,Republican,R,22198,,,wikipedia
+2021-OH-house-11-special,general,shontel-brown,Shontel Brown,Shontel Brown,D,Democratic,D,82913,,1,state_election_office
+2021-OH-house-11-special,general,laverne-gore,Laverne Gore,Laverne Gore,R,Republican,R,22198,,,state_election_office
 2021-OH-house-15-special,general,mike-carey,Mike Carey,Mike Carey,R,Republican,R,94501,,1,wikipedia
 2021-OH-house-15-special,general,allison-russo,Allison Russo,Allison Russo,D,Democratic,D,67588,,,wikipedia
 2021-OK-state_senate-22-special,general,jake-merrick,Jake Merrick,Jake Merrick,R,,R,7418,,1,ballotpedia
@@ -388,12 +441,53 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2021-TN-state_house-29-special,general,greg-vital,Greg Vital,Greg Vital,R,,R,3884,,1,ballotpedia
 2021-TN-state_house-29-special,general,deangelo-jelks,DeAngelo Jelks,DeAngelo Jelks,D,,D,965,,,ballotpedia
 2021-TN-state_house-29-special,general,,Other candidates,,O,,O,10,,,ballotpedia
+2021-TX-house-6-special,general,susan-wright,Susan Wright,Susan Wright,R,,O,15077,,,state_election_office
+2021-TX-house-6-special,general,jake-ellzey,Jake Ellzey,Jake Ellzey,R,,R,10865,,,state_election_office
+2021-TX-house-6-special,general,jana-lynne-sanchez,Jana Lynne Sanchez,Jana Lynne Sanchez,D,,O,10518,,,state_election_office
+2021-TX-house-6-special,general,brian-harrison-tx,Brian Harrison,Brian Harrison,R,,O,8485,,,state_election_office
+2021-TX-house-6-special,general,shawn-lassiter,Shawn Lassiter,Shawn Lassiter,D,,O,6973,,,state_election_office
+2021-TX-house-6-special,general,john-anthony-castro,John Anthony Castro,John Anthony Castro,R,,O,4321,,,state_election_office
+2021-TX-house-6-special,general,tammy-allison,Tammy Allison,Tammy Allison,D,,O,4240,,,state_election_office
+2021-TX-house-6-special,general,lydia-bean,Lydia Bean,Lydia Bean,D,,O,2923,,,state_election_office
+2021-TX-house-6-special,general,michael-wood-tx,Michael Wood,Michael Wood,R,,O,2509,,,state_election_office
+2021-TX-house-6-special,general,michael-ballantine,Michael Ballantine,Michael Ballantine,R,,O,2225,,,state_election_office
+2021-TX-house-6-special,general,dan-rodimer,Dan Rodimer,Dan Rodimer,R,,O,2088,,,state_election_office
+2021-TX-house-6-special,general,daryl-eddings,Daryl Eddings,Daryl Eddings,D,,O,1654,,,state_election_office
+2021-TX-house-6-special,general,mike-egan,Mike Egan,Mike Egan,R,,O,1544,,,state_election_office
+2021-TX-house-6-special,general,patrick-moses,Patrick Moses,Patrick Moses,D,,O,1189,,,state_election_office
+2021-TX-house-6-special,general,manuel-salazar,Manuel Salazar,Manuel Salazar,D,,O,1120,,,state_election_office
+2021-TX-house-6-special,general,sery-kim,Sery Kim,Sery Kim,R,,O,889,,,state_election_office
+2021-TX-house-6-special,general,travis-rodermund,Travis Rodermund,Travis Rodermund,R,,O,460,,,state_election_office
+2021-TX-house-6-special,general,adrian-mizher,Adrian Mizher,Adrian Mizher,O,Independent,O,351,,,state_election_office
+2021-TX-house-6-special,general,brian-stephenson,Brian Stephenson,Brian Stephenson,D,,O,271,,,state_election_office
+2021-TX-house-6-special,general,phil-gray,Phil Gray,Phil Gray,O,Libertarian,O,265,,,state_election_office
+2021-TX-house-6-special,general,matt-hinterlong,Matt Hinterlong,Matt Hinterlong,D,,O,252,,,state_election_office
+2021-TX-house-6-special,general,jenny-garcia-sharon,Jenny Garcia Sharon,Jenny Garcia Sharon,R,,O,150,,,state_election_office
+2021-TX-house-6-special,general,christopher-suprun,Christopher Suprun,Chris Suprun,D,,O,102,,,state_election_office
 2021-TX-house-6-special,runoff,jake-ellzey,Jake Ellzey,Jake Ellzey,R,Republican,R,20837,,1,wikipedia
 2021-TX-house-6-special,runoff,susan-wright,Susan Wright,Susan Wright,R,Republican,O,18279,,,wikipedia
+2021-TX-state_house-10-special,general,brian-harrison-tx,Brian Harrison,Brian E. Harrison,R,,R,4645,,,state_election_office
+2021-TX-state_house-10-special,general,john-wray,John Wray,John Wray,R,,O,4059,,,state_election_office
+2021-TX-state_house-10-special,general,pierina-otiniano,Pierina Otiniano,Pierina Otiniano,D,,O,1304,,,state_election_office
+2021-TX-state_house-10-special,general,kevin-griffin,Kevin Griffin,Kevin Griffin,R,,O,887,,,state_election_office
+2021-TX-state_house-10-special,general,clark-wickliffe,Clark Wickliffe,Clark Wickliffe,R,,O,355,,,state_election_office
+2021-TX-state_house-10-special,general,scott-goodwin,Scott Goodwin,Scott Goodwin,O,Independent,O,107,,,state_election_office
+2021-TX-state_house-10-special,general,susan-hayslip,Susan Hayslip,Susan Hayslip,R,,O,38,,,state_election_office
+2021-TX-state_house-10-special,general,matt-savino,Matt Savino,Matt Savino,O,Libertarian,O,31,,,state_election_office
 2021-TX-state_house-10-special,runoff,brian-harrison-tx,Brian Harrison,Brian E. Harrison,R,,R,6722,,1,ballotpedia
 2021-TX-state_house-10-special,runoff,john-wray,John Wray,John Wray,R,,O,5422,,,ballotpedia
+2021-TX-state_house-118-special,general,john-lujan,John Lujan,John Lujan,R,,R,2944,,,state_election_office
+2021-TX-state_house-118-special,general,frank-ramirez,Frank Ramirez,Frank Ramirez,D,,D,1422,,,state_election_office
+2021-TX-state_house-118-special,general,desi-martinez,Desi Martinez,Desi Martinez,D,,O,1249,,,state_election_office
+2021-TX-state_house-118-special,general,katie-farias,Katie Farias,Katie Farias,D,,O,858,,,state_election_office
+2021-TX-state_house-118-special,general,adam-salyer,Adam Salyer,Adam Salyer,R,,O,623,,,state_election_office
 2021-TX-state_house-118-special,runoff,john-lujan,John Lujan,John Lujan,R,,R,5927,,1,ballotpedia
 2021-TX-state_house-118-special,runoff,frank-ramirez,Frank Ramirez,Frank Ramirez,D,,D,5642,,,ballotpedia
+2021-TX-state_house-68-special,general,david-spiller,David Spiller,David Spiller,R,,R,4015,,,state_election_office
+2021-TX-state_house-68-special,general,craig-carter,Craig Carter,Craig Carter,R,,O,1652,,,state_election_office
+2021-TX-state_house-68-special,general,john-berry,John Berry,John Berry,R,,O,1594,,,state_election_office
+2021-TX-state_house-68-special,general,jason-brinkley,Jason Brinkley,Jason Brinkley,R,,O,1491,,,state_election_office
+2021-TX-state_house-68-special,general,charles-gregory-tx,Charles Gregory,Charles Gregory,D,,O,395,,,state_election_office
 2021-TX-state_house-68-special,runoff,david-spiller,David Spiller,David Spiller,R,,R,4192,,1,ballotpedia
 2021-TX-state_house-68-special,runoff,craig-carter,Craig Carter,Craig Carter,R,,O,2473,,,ballotpedia
 2021-VA-attorney_general,general,mark-herring,Mark Herring,Mark Herring,D,,D,1620564,,,vest

@@ -1,0 +1,22 @@
+{
+ "year": 2026,
+ "st": "OR",
+ "office": "GOV",
+ "builder": "build_results_medsl",
+ "variant": "",
+ "src": "official-2026",
+ "written": "2026-12-28T03:16:50Z",
+ "rounding": "each side to its rounded total by largest remainder",
+ "first_pid": 41000001,
+ "n": 1320,
+ "shapes": 1320,
+ "shapes_are_base": true,
+ "shape_source": "base precincts, by name",
+ "basis": "slot",
+ "rows": {
+  "units": 1158,
+  "spread": 3171,
+  "unit_names": 391,
+  "built": 1303
+ }
+}

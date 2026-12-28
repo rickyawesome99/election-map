@@ -557,9 +557,6 @@ year,state,office,party,votes,seats_won,races,races_contested
 2014,MS,senate,D,239439,0,1,1
 2014,MS,senate,R,378481,1,1,1
 2014,MS,senate,O,13938,0,1,1
-2014,MS,state_senate,D,0,0,1,0
-2014,MS,state_senate,R,0,0,1,0
-2014,MS,state_senate,O,0,0,1,0
 2014,MT,house,D,148690,0,1,1
 2014,MT,house,R,203871,1,1,1
 2014,MT,house,O,15402,0,1,1
@@ -866,9 +863,9 @@ year,state,office,party,votes,seats_won,races,races_contested
 2014,SC,state_house,D,389054,46,124,29
 2014,SC,state_house,R,656749,78,124,29
 2014,SC,state_house,O,7815,0,124,29
-2014,SC,state_senate,D,16422,1,1,1
-2014,SC,state_senate,R,0,0,1,1
-2014,SC,state_senate,O,0,0,1,1
+2014,SC,state_senate,D,21469,1,1,0
+2014,SC,state_senate,R,0,0,1,0
+2014,SC,state_senate,O,731,0,1,0
 2014,SC,superintendent,D,476358,0,1,1
 2014,SC,superintendent,R,699081,1,1,1
 2014,SC,superintendent,O,51750,0,1,1
@@ -1007,9 +1004,9 @@ year,state,office,party,votes,seats_won,races,races_contested
 2014,US,state_mine_inspector,D,0,0,1,0
 2014,US,state_mine_inspector,R,1050509,1,1,0
 2014,US,state_mine_inspector,O,0,0,1,0
-2014,US,state_senate,D,18436761,450,1084,644
-2014,US,state_senate,R,21556348,642,1084,644
-2014,US,state_senate,O,724645,2,1084,644
+2014,US,state_senate,D,18441808,450,1083,643
+2014,US,state_senate,R,21556348,642,1083,643
+2014,US,state_senate,O,725376,2,1083,643
 2014,US,superintendent,D,2969052,0,6,6
 2014,US,superintendent,R,3603705,6,6,6
 2014,US,superintendent,O,52644,0,6,6

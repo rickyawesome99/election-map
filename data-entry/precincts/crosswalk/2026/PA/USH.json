@@ -1,0 +1,22 @@
+{
+ "year": 2026,
+ "st": "PA",
+ "office": "USH",
+ "builder": "build_results_medsl",
+ "variant": "",
+ "src": "official-2026",
+ "written": "2026-12-28T01:37:59Z",
+ "rounding": "each side to its rounded total by largest remainder",
+ "first_pid": 42000001,
+ "n": 9165,
+ "shapes": 9165,
+ "shapes_are_base": true,
+ "shape_source": "base precincts, by name",
+ "basis": "slot",
+ "rows": {
+  "units": 6990,
+  "spread": 15348,
+  "unit_names": 3485,
+  "built": 9063
+ }
+}

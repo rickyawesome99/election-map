@@ -66,7 +66,7 @@ SLOT = {"PRES", "USS", "USSS", "GOV", "USH"}
 VARIANT = ""
 ONLY: set[str] = set()
 # Where the per-state input was not written by split_medsl.py: what the rows really are.
-SRC = {**{(s_, 2012): "heda-2012" for s_ in ("AK", "DC", "MA", "VT")}, **{(s_, 2026): "official-2026" for s_ in ("AL", "AR", "AZ", "CT", "DE", "FL", "GA", "HI", "IA", "ID", "IN", "KS", "KY", "LA", "MA", "MD", "ME", "MN", "NC", "ND", "NE", "NM", "OH", "OK", "RI", "SC", "SD", "TN", "UT", "VA", "VT", "WA", "WI", "WV", "WY")}, ("MS", 2019): "openelections-2019", ("MS", 2023): "openelections-2023", ("MS", 2026): "openelections-2026", ("KY", 2023): "openelections-2023", ("NJ", 2017): "openelections-2017-municipal",
+SRC = {**{(s_, 2012): "heda-2012" for s_ in ("AK", "DC", "MA", "VT")}, **{(s_, 2026): "official-2026" for s_ in ("AL", "AR", "AZ", "CA", "CO", "CT", "DE", "FL", "GA", "HI", "IA", "ID", "IL", "IN", "KS", "KY", "LA", "MA", "MD", "ME", "MN", "MO", "MT", "NC", "ND", "NE", "NJ", "NM", "NV", "NY", "OH", "OK", "OR", "PA", "RI", "SC", "SD", "TN", "TX", "UT", "VA", "VT", "WA", "WI", "WV", "WY")}, ("MS", 2019): "openelections-2019", ("MS", 2023): "openelections-2023", ("MS", 2026): "openelections-2026", ("KY", 2023): "openelections-2023", ("NJ", 2017): "openelections-2017-municipal",
        ("NJ", 2019): "nj-doe-2019-municipal", ("NJ", 2021): "nj-doe-2021-municipal", ("NJ", 2023): "nj-doe-2023-municipal", ("NJ", 2025): "nj-doe-2025-municipal",
        ("VA", 2021): "va-elections-2021", ("VA", 2023): "va-elections-2023", ("VA", 2025): "va-elections-2025", ("LA", 2015): "la-sos-2015", ("LA", 2019): "la-sos-2019", ("LA", 2023): "la-sos-2023"}
 # The second input of a --variant mix build, where it is not OpenElections.
@@ -76,6 +76,8 @@ EXPLAINED: dict[tuple[str, str], str] = {
     ("AK", "USH"): "Ranked choice: precincts report first choices, the site holds the final round (2022 on).",
     ("SD", "USS"): "No Democrat ran in 2026: the independent Brian Bengs takes the Democratic side here, as the site does for such races elsewhere; the 2026 results file counts by party and shows 0.",
     ("ID", "USS"): "No Democrat ran in 2026: the leading independent (Achilles) takes the Democratic side here, as the site does for such races elsewhere; the 2026 results file counts by party and shows 0.",
+    ("CA", "USH"): "Ten 2026 districts had two finalists of one party or an independent finalist: each side follows the site (data/edits/slots.csv), the second finalist on the other party's side; the 2026 results file counts by party.",
+    ("MT", "USS"): "In 2026 the independent Seth Bodnar, who finished second, takes the Democratic side here, as the site does (data/edits/slots.csv); the 2026 results file counts by party and shows the Democratic nominee's 59,984 votes.",
     ("NE", "SLDU"): "Nonpartisan ballot. The site holds no party for these years' candidates, so its totals are not by party. Here each candidate takes the affiliation on file (2018 research, 2022-2026 rosters); the rest count as other.",
 }
 SIG_OFFICES = ["PRES", "USS", "GOV", "USS_S"]
@@ -179,6 +181,20 @@ def norm_district(d: str) -> str:
 # A contest with no candidate of the slot's party takes that person rather than the runner-up (Louisiana's open
 # primaries: LA-2 2014 had two Democrats and the independent David Brooks, whom the site carries on the R side).
 SITE_SLOT: dict[tuple[str, str, str], str] = {}
+# (office, district, side) → surname, from data/edits/slots.csv: a candidate the site counts on a side whatever the
+# party printed (Montana's 2026 Senate race: the independent Bodnar on the Democratic side, the Democratic nominee
+# third and outside the two slots). Unlike SITE_SLOT it holds even where the slot's own party has a candidate.
+# 2026 only for now: earlier years' files were built without it and are not rebuilt here (added 2026-12-27).
+FORCED_SLOT: dict[tuple[str, str, str], str] = {}
+
+
+def forced_is(want: str, name: str) -> bool:
+    """Is the printed name the person of a slots.csv row? Same surname, or every word of the id in the name
+    ("angela gonzales torres" / "ANGELA GONZALES-TORRES", "angelica duenas" / "ANGÉLICA MARÍA DUEÑAS")."""
+    if not name:
+        return False
+    words = set(re.sub(r"[^A-Z ]", " ", fold(name)).split())
+    return surname(want) == surname(name) or set(want.upper().split()) <= words
 
 
 def site_parties(st: str, year: int) -> dict[tuple[str, str, str], str]:
@@ -186,6 +202,14 @@ def site_parties(st: str, year: int) -> dict[tuple[str, str, str], str]:
     out: dict[tuple[str, str, str], str] = {}
     amb: set[tuple[str, str, str]] = set()
     SITE_SLOT.clear()
+    FORCED_SLOT.clear()
+    if year == 2026:
+        import csv as _csv2
+        with open(ROOT / "data" / "edits" / "slots.csv", newline="") as fh:
+            for r in _csv2.DictReader(fh):
+                m = re.fullmatch(rf"{year}-{st}-(senate|governor|house)(?:-(\d+))?", r["race_id"])
+                if m and r["slot"] in ("D", "R"):
+                    FORCED_SLOT[({"senate": "USS", "governor": "GOV", "house": "USH"}[m[1]], m[2] or "", r["slot"])] = r["candidate_id"].replace("-", " ")
     if st == "NE":
         return nebraska_parties(year)
     path = ROOT / "data-entry" / "state-leg-results" / f"{st}-{year}.json"
@@ -1228,6 +1252,21 @@ def slot_table(df: pd.DataFrame) -> pd.Series:
                         d = named_[0][0]
                     else:
                         r = named_[0][0]
+        for side, letter_ in ((0, "D"), (1, "R")):
+            forced = FORCED_SLOT.get((office, norm_district(district) if office == "USH" else "", letter_))
+            named_ = sorted(((c, l, v) for c, l, v in cands if forced and l != "W" and forced_is(forced, namemap.get((office, district, c.split("|")[0]), ""))), key=lambda t: -t[2])
+            if named_:
+                if side == 0:
+                    d = named_[0][0]
+                else:
+                    r = named_[0][0]
+                if d and d == r:  # two finalists of one party (California's top-two): the one the site puts on the other side
+                    # was this party's leader, so the party's own side goes to its next candidate (2026-12-27)
+                    rest = sorted(((c, l, v) for c, l, v in cands if l == ("R" if side == 0 else "D") and c != d), key=lambda t: -t[2])
+                    if side == 0:
+                        r = rest[0][0] if rest else None
+                    else:
+                        d = rest[0][0] if rest else None
         if d:
             pick[(office, district, d.split("|")[0])] = 0
         if r:
@@ -1793,6 +1832,22 @@ def party_weights_2024(st: str, n: int) -> np.ndarray | None:
         return None
     return np.array(top, dtype=float).T
 
+def weights_from_2024(st: str, first: int, n: int, nold: int) -> np.ndarray | None:
+    """(3, nold) D / R / other 2024 presidential votes on another year's shapes: each 2024 precinct's votes go to the old
+    precincts that hold its blocks, by population (by block count where it has none). Needs V.crosswalk to have run."""
+    pw, g = party_weights_2024(st, n), V.PAIRS.get(st)
+    if pw is None or g is None:
+        return None
+    tot = g.groupby("pid")[["pop", "one"]].transform("sum")
+    share = np.where(tot["pop"] > 0, g["pop"] / tot["pop"].replace(0, np.nan), g["one"] / tot["one"])
+    out = np.zeros((3, nold))
+    oid, pid = g["oid"].to_numpy(), (g["pid"] - first).to_numpy()
+    keep = (oid >= 0) & (oid < nold) & (pid >= 0) & (pid < n)
+    for c in range(3):
+        np.add.at(out[c], oid[keep], pw[c][pid[keep]] * share[keep])
+    return out
+
+
 def share_with_blank_neighbours(arr, dvotes, dv3, old, vc, vweight, pweight, geo) -> int:
     """Precincts divided between the election and the shapes' year (2012-2015 on the 2016 shapes, 2026-12-20): the old
     precinct's line finds one of the parts, the other is blank. A blank precinct takes its part of a touching precinct
@@ -1844,11 +1899,12 @@ def share_with_blank_neighbours(arr, dvotes, dv3, old, vc, vweight, pweight, geo
 
 def build_state(st: str, year: int, truth: dict) -> str:
     have = (RAW / "medsl" / str(year) / "by_state" / (f"{st}.{VARIANT}.parquet" if VARIANT not in ("", "mix") else f"{st}.parquet")).exists()
-    if st == "CA":
+    if st == "CA" and year != 2026:  # 2026: the counties' own files, by precinct number (split_official.california_names)
         return "CA: built by build_results_swdb.py (results with that election's own precinct shapes)"
     ref2016 = None  # that precinct's 2016 (D, R), when an earlier year is placed on the 2016 shapes
     # No shapes for that year (2022 on), or none for this state (Kentucky 2018, New Jersey 2019): by name onto the 2024 precincts.
-    if year in NO_SHAPES or (V.vest_layer(st, year) is None and (st, year) not in V.SHAPES_2016):
+    own = (st, year) in V.OWN_SHAPES and V.vest_layer(st, year) is not None  # the state's own shapes of that year, without votes (Texas 2026)
+    if (year in NO_SHAPES and not own) or (V.vest_layer(st, year) is None and (st, year) not in V.SHAPES_2016):
         af = anchor_frame(st) if have else None
         if af is None:
             return f"{st}: missing inputs"
@@ -1877,11 +1933,15 @@ def build_state(st: str, year: int, truth: dict) -> str:
         wanted = DISTRICT_OFFICES
         if (st, year) in PRES_BY_NAME and (VARIANT == "official" or on_2016):
             wanted = ["PRES"] + wanted  # the 2012 president from the state's own file, on that year's shapes (2026-12-20)
-        if (st, year) in V.MGGG_SHAPES or on_2016 or (VARIANT == "official" and (st, year) == ("FL", 2012)):  # Florida 2012: the Division of Elections' own Senate count, on VEST's 2012 shapes
+        if own or (st, year) in V.MGGG_SHAPES or on_2016 or (VARIANT == "official" and (st, year) == ("FL", 2012)):  # Florida 2012: the Division of Elections' own Senate count, on VEST's 2012 shapes
             wanted = ["USS", "USSS", "GOV"] + wanted
         by_name = False
         top = next((vsig[o] for o in ("PRES", "USS", "GOV", "USS_S") if o in vsig), None)
         pweight = None if top is None else np.vstack([top[:, 0], top[:, 1], np.clip(vweight - top[:, 0] - top[:, 1], 0, None)]).astype(float)
+        if own:  # no votes on these shapes: the 2024 president, carried back to them through the blocks, says where each side votes
+            pweight = weights_from_2024(st, first, n, len(old))
+            if pweight is not None:
+                vweight = pweight.sum(axis=0)
         if on_2016:
             ref2016 = top[:, :2]
             vsig = {}  # another election's votes: a weight for spreading, never a fingerprint to match on
@@ -1906,7 +1966,7 @@ def build_state(st: str, year: int, truth: dict) -> str:
     xlog = crosswalk_log.Log(st, year, "build_results_medsl", VARIANT)
     xlog.units(df)
     xlog.lines(rows, cols_idx, w, split, first, n, nold, identity=by_name,
-               shape_source="base precincts, by name" if by_name else f"{'mggg' if (st, year) in V.MGGG_SHAPES else 'vest'}-{2016 if (st, year) in V.SHAPES_2016 else year}")
+               shape_source="base precincts, by name" if by_name else f"{'mggg' if (st, year) in V.MGGG_SHAPES else 'tlc' if (st, year) in V.OWN_SHAPES else 'vest'}-{2016 if (st, year) in V.SHAPES_2016 else year}")
     vc = vcounty.to_numpy() if use_county else np.array([""] * nold)
     if not use_county:
         df["county"] = ""
@@ -2151,7 +2211,7 @@ def build_state(st: str, year: int, truth: dict) -> str:
         xlog.save(office, parts, src_label, basis="slot" if office in SLOT else "party")
         total = float(o["votes"].sum())
         sums[office] = {"d": int(parts[0].sum()), "r": int(parts[1].sum()), "o": int(parts[2].sum()), "precincts_with_votes": int(((parts[0] + parts[1] + parts[2]) > 0).sum()),
-                        "src": src_label + ("" if by_name else f"+{'mggg' if (st, year) in V.MGGG_SHAPES else 'vest'}-{2016 if (st, year) in V.SHAPES_2016 else year}"), "basis": "slot" if office in SLOT else "party",
+                        "src": src_label + ("" if by_name else f"+{'mggg' if (st, year) in V.MGGG_SHAPES else 'tlc' if (st, year) in V.OWN_SHAPES else 'vest'}-{2016 if (st, year) in V.SHAPES_2016 else year}"), "basis": "slot" if office in SLOT else "party",
                         "matched": round((float(m["votes"].sum()) + exact_votes) / total, 4) if total else 0.0, "local": round(local_votes / total, 4) if total else 0.0, "est": round(float(splitv.sum() / allv.sum()), 4) if allv.sum() else 0.0}
         notes.append(f"{office} {sums[office]['matched']:.0%}+{sums[office]['local']:.0%}")
 

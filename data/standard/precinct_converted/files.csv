@@ -2006,6 +2006,17 @@ year,state,position,office,basis,precincts,has_districts,has_estimates,has_split
 2026,AZ,1,USH,slot,1733,1,1,1,11,,
 2026,AZ,2,SLDU,party,1733,1,1,1,18,,
 2026,AZ,3,SLDL,party,1733,1,1,1,18,,
+2026,CA,-1,,,24202,1,1,1,0,"[""official-2026""]",{}
+2026,CA,0,GOV,slot,24202,0,1,0,0,,"{""scaled"": 18}"
+2026,CA,1,USH,slot,24202,1,1,1,72725,,
+2026,CA,2,SLDU,party,24202,1,1,0,0,,
+2026,CA,3,SLDL,party,24202,1,1,0,0,,
+2026,CO,-1,,,3235,1,1,0,0,"[""official-2026""]",
+2026,CO,0,USS,slot,3235,0,1,0,0,,
+2026,CO,1,GOV,slot,3235,0,1,0,0,,
+2026,CO,2,USH,slot,3235,1,1,0,0,,
+2026,CO,3,SLDU,party,3235,1,1,0,0,,
+2026,CO,4,SLDL,party,3235,1,1,0,0,,
 2026,CT,-1,,,756,1,1,1,0,"[""official-2026""]",
 2026,CT,0,GOV,slot,756,0,1,0,0,,
 2026,CT,1,USH,slot,756,1,1,1,4,,
@@ -2045,6 +2056,12 @@ year,state,position,office,basis,precincts,has_districts,has_estimates,has_split
 2026,ID,2,USH,slot,975,1,1,0,0,,
 2026,ID,3,SLDU,party,975,1,1,0,0,,
 2026,ID,4,SLDL,party,975,1,1,0,0,,
+2026,IL,-1,,,8657,1,1,1,0,"[""official-2026""]",
+2026,IL,0,USS,slot,8657,0,1,0,0,,
+2026,IL,1,GOV,slot,8657,0,1,0,0,,
+2026,IL,2,USH,slot,8657,1,1,1,528,,
+2026,IL,3,SLDU,party,8657,1,1,1,290,,
+2026,IL,4,SLDL,party,8657,1,1,1,1348,,
 2026,IN,-1,,,5146,1,1,1,0,"[""official-2026""]",
 2026,IN,0,USH,slot,5146,1,1,0,0,,
 2026,IN,1,SLDU,party,5146,1,1,0,0,,
@@ -2078,15 +2095,30 @@ year,state,position,office,basis,precincts,has_districts,has_estimates,has_split
 2026,ME,2,USH,slot,878,1,1,0,0,,
 2026,ME,3,SLDU,party,878,1,1,1,36,,
 2026,ME,4,SLDL,party,878,1,1,1,315,,
+2026,MI,-1,,,4342,1,1,1,0,"[""medsl-2026""]",{}
+2026,MI,0,USS,slot,4342,0,1,0,0,,"{""scaled"": 4}"
+2026,MI,1,GOV,slot,4342,0,1,0,0,,"{""scaled"": 3}"
+2026,MI,2,USH,slot,4342,1,1,1,12,,
+2026,MI,3,SLDU,party,4342,1,1,1,6,,
+2026,MI,4,SLDL,party,4342,1,1,1,144,,
 2026,MN,-1,,,4103,1,1,1,0,"[""official-2026""]",
 2026,MN,0,USS,slot,4103,0,1,0,0,,
 2026,MN,1,GOV,slot,4103,0,1,0,0,,
 2026,MN,2,USH,slot,4103,1,1,0,0,,
 2026,MN,3,SLDU,party,4103,1,1,1,2,,
 2026,MN,4,SLDL,party,4103,1,1,1,2,,
+2026,MO,-1,,,3333,1,1,1,0,"[""official-2026""]",
+2026,MO,0,USH,slot,3333,1,1,1,32,,
+2026,MO,1,SLDU,party,3333,1,1,1,16,,
+2026,MO,2,SLDL,party,3333,1,1,1,323,,
 2026,MS,-1,,,1735,1,1,1,0,"[""openelections-2026""]",
 2026,MS,0,USS,slot,1735,0,1,0,0,,
 2026,MS,1,USH,slot,1735,1,1,1,6,,
+2026,MT,-1,,,727,1,1,1,0,"[""official-2026""]",{}
+2026,MT,0,USS,slot,727,0,1,0,0,,"{""scaled"": 1, ""spread (USS 2024)"": 55}"
+2026,MT,1,USH,slot,727,1,1,1,2,,
+2026,MT,2,SLDU,party,727,1,1,0,0,,
+2026,MT,3,SLDL,party,727,1,1,1,10,,
 2026,NC,-1,,,2658,1,1,1,0,"[""official-2026""]",
 2026,NC,0,USS,slot,2658,0,1,0,0,,
 2026,NC,1,USH,slot,2658,1,1,1,242,,
@@ -2107,11 +2139,24 @@ year,state,position,office,basis,precincts,has_districts,has_estimates,has_split
 2026,NH,2,USH,slot,320,1,1,0,0,,
 2026,NH,3,SLDU,party,320,1,1,0,0,,
 2026,NH,4,SLDL,party,320,1,1,1,346,,
+2026,NJ,-1,,,6408,1,1,1,0,"[""official-2026""]",{}
+2026,NJ,0,USS,slot,6408,0,1,0,0,,"{""scaled"": 11}"
+2026,NJ,1,USH,slot,6408,1,1,1,159,,
 2026,NM,-1,,,2169,1,1,0,0,"[""official-2026""]",{}
 2026,NM,0,USS,slot,2169,0,1,0,0,,"{""scaled"": 3}"
 2026,NM,1,GOV,slot,2169,0,1,0,0,,"{""scaled"": 5}"
 2026,NM,2,USH,slot,2169,1,1,0,0,,
 2026,NM,3,SLDL,party,2169,1,1,0,0,,
+2026,NV,-1,,,1731,1,1,0,0,"[""official-2026""]",{}
+2026,NV,0,GOV,slot,1731,0,1,0,0,,"{""scaled"": 2}"
+2026,NV,1,USH,slot,1731,1,1,0,0,,
+2026,NV,2,SLDU,party,1731,1,1,0,0,,
+2026,NV,3,SLDL,party,1731,1,1,0,0,,
+2026,NY,-1,,,13402,1,1,0,0,"[""official-2026""]",{}
+2026,NY,0,GOV,slot,13402,0,1,0,0,,"{""scaled"": 8}"
+2026,NY,1,USH,slot,13402,1,1,0,0,,
+2026,NY,2,SLDU,party,13402,1,1,0,0,,
+2026,NY,3,SLDL,party,13402,1,1,0,0,,
 2026,OH,-1,,,8879,1,1,1,0,"[""official-2026""]",
 2026,OH,0,GOV,slot,8879,0,1,0,0,,
 2026,OH,1,USS,slot,8879,0,1,0,0,,
@@ -2124,6 +2169,17 @@ year,state,position,office,basis,precincts,has_districts,has_estimates,has_split
 2026,OK,2,USH,slot,1984,1,1,0,0,,
 2026,OK,3,SLDU,party,1984,1,1,0,0,,
 2026,OK,4,SLDL,party,1984,1,1,0,0,,
+2026,OR,-1,,,1320,1,1,1,0,"[""official-2026""]",{}
+2026,OR,0,USS,slot,1320,0,1,0,0,,"{""scaled"": 1}"
+2026,OR,1,GOV,slot,1320,0,1,0,0,,
+2026,OR,2,USH,slot,1320,1,1,1,2,,
+2026,OR,3,SLDU,party,1320,1,1,0,0,,
+2026,OR,4,SLDL,party,1320,1,1,0,0,,
+2026,PA,-1,,,9165,1,1,1,0,"[""official-2026""]",
+2026,PA,0,GOV,slot,9165,0,1,0,0,,
+2026,PA,1,USH,slot,9165,1,1,1,30,,
+2026,PA,2,SLDU,party,9165,1,1,0,0,,
+2026,PA,3,SLDL,party,9165,1,1,1,30,,
 2026,RI,-1,,,416,1,1,0,0,"[""official-2026""]",
 2026,RI,0,USS,slot,416,0,1,0,0,,
 2026,RI,1,GOV,slot,416,0,1,0,0,,
@@ -2146,6 +2202,12 @@ year,state,position,office,basis,precincts,has_districts,has_estimates,has_split
 2026,TN,1,USH,slot,1862,1,1,1,170,,
 2026,TN,2,SLDU,party,1862,1,1,0,0,,
 2026,TN,3,SLDL,party,1862,1,1,1,804,,
+2026,TX,-1,,,9712,1,1,1,0,"[""official-2026"", ""vest-2026""]",{}
+2026,TX,0,USS,slot,9712,0,1,0,0,,"{""scaled"": 8}"
+2026,TX,1,GOV,slot,9712,0,1,0,0,,"{""scaled"": 7}"
+2026,TX,2,USH,slot,9712,1,1,1,579,,
+2026,TX,3,SLDU,party,9712,1,1,0,0,,
+2026,TX,4,SLDL,party,9712,1,1,1,2,,
 2026,UT,-1,,,3128,1,1,1,0,"[""official-2026""]",
 2026,UT,0,USH,slot,3128,1,1,1,296,,
 2026,UT,1,SLDU,party,3128,1,1,1,302,,

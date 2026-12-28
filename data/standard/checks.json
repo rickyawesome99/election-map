@@ -1,5 +1,5 @@
 {
- "built": "2026-12-27T02:11:55",
+ "built": "2026-12-28T12:57:59",
  "checks": [
   {
    "check": "the hand-edited files have their columns",
@@ -254,6 +254,13 @@
    "examples": []
   },
   {
+   "check": "the first-round file names a race and a round the race does not already hold",
+   "level": "stop",
+   "ok": true,
+   "count": 0,
+   "examples": []
+  },
+  {
    "check": "every 2026 and special-election seat is a district on the list",
    "level": "stop",
    "ok": true,
@@ -366,7 +373,7 @@
    "examples": []
   },
   {
-   "check": "every special election on the list has a race (1,137 compared)",
+   "check": "every special election on the list has a race (1,136 compared)",
    "level": "stop",
    "ok": true,
    "count": 0,
@@ -416,6 +423,13 @@
   },
   {
    "check": "every county file belongs to a race",
+   "level": "stop",
+   "ok": true,
+   "count": 0,
+   "examples": []
+  },
+  {
+   "check": "the president-by-district county file adds up line by line",
    "level": "stop",
    "ok": true,
    "count": 0,
@@ -506,7 +520,7 @@
    "examples": []
   },
   {
-   "check": "every by-district file is rebuilt from the rows, value for value (106,098 file rows)",
+   "check": "every by-district file is rebuilt from the rows, value for value (108,564 file rows)",
    "level": "stop",
    "ok": true,
    "count": 0,
@@ -601,7 +615,7 @@
    "examples": []
   },
   {
-   "check": "every precinct result file is rebuilt from the tables, whole (416 files, 6,165,887 precinct figures, estimate marks, district lists, split pieces, sources and notes)",
+   "check": "every precinct result file is rebuilt from the tables, whole (428 files, 6,521,940 precinct figures, estimate marks, district lists, split pieces, sources and notes)",
    "level": "stop",
    "ok": true,
    "count": 0,
@@ -610,9 +624,12 @@
   {
    "check": "statewide offices matched to the certified county figures in this build",
    "level": "list",
-   "ok": true,
-   "count": 0,
-   "examples": []
+   "ok": false,
+   "count": 2,
+   "examples": [
+    "MI 2026 USS: scaled 4; now 2,521,897/2,180,443 (certified 2,521,908/2,180,444)",
+    "MI 2026 GOV: scaled 3; now 2,615,257/2,094,560 (certified 2,615,251/2,094,566)"
+   ]
   },
   {
    "check": "precinct votes are filed under a district the file names",
@@ -645,8 +662,9 @@
    "check": "a split precinct's pieces add up to the precinct",
    "level": "list",
    "ok": false,
-   "count": 660,
+   "count": 670,
    "examples": [
+    "CA 2026 USH: 8,464 precincts",
     "WA 2020 SLDL: 3,813 precincts",
     "WA 2018 SLDL: 1,325 precincts",
     "UT 2026 SLDL: 513 precincts",
@@ -657,8 +675,7 @@
     "IL 2012 SLDL: 249 precincts",
     "AK 2012 SLDU: 247 precincts",
     "NY 2020 SLDL: 230 precincts",
-    "IL 2012 USH: 223 precincts",
-    "NY 2012 SLDL: 219 precincts"
+    "IL 2012 USH: 223 precincts"
    ]
   },
   {
@@ -725,7 +742,7 @@
    ]
   },
   {
-   "check": "every as-reported table is rebuilt from the rows, line for line (516 tables, 30,470,943 lines)",
+   "check": "every as-reported table is rebuilt from the rows, line for line (579 tables, 33,236,543 lines)",
    "level": "stop",
    "ok": true,
    "count": 0,
@@ -749,22 +766,40 @@
    "check": "offices whose site file differs from what the builder wrote (changed by a later script)",
    "level": "list",
    "ok": false,
-   "count": 3,
+   "count": 12,
    "examples": [
     "NY 2024 PRES: 124 precincts, 1,012 votes",
     "TX 2024 PRES: 383 precincts, 698 votes",
-    "TX 2024 USS: 289 precincts, 540 votes"
+    "TX 2024 USS: 289 precincts, 540 votes",
+    "CA 2026 GOV: 1587 precincts, 2,015 votes",
+    "MI 2026 GOV: 36 precincts, 47 votes",
+    "MI 2026 USS: 44 precincts, 54 votes",
+    "NJ 2026 USS: 610 precincts, 684 votes",
+    "NV 2026 GOV: 203 precincts, 270 votes",
+    "NY 2026 GOV: 149 precincts, 181 votes",
+    "OR 2026 USS: 10 precincts, 10 votes",
+    "TX 2026 GOV: 594 precincts, 3,710 votes",
+    "TX 2026 USS: 1142 precincts, 4,896 votes"
    ]
   },
   {
    "check": "reported precincts in a conversion record with no id in the as-reported layer",
    "level": "list",
    "ok": false,
-   "count": 3,
+   "count": 16,
    "examples": [
     "KY 2016 SLDU: 1 of 1857",
     "AK 2026 GOV: 520 of 520",
-    "AK 2026 USS: 521 of 521"
+    "AK 2026 USS: 521 of 521",
+    "CA 2026 USH: 2 of 5693",
+    "IL 2026 GOV: 1 of 6695",
+    "IL 2026 SLDL: 1 of 6680",
+    "IL 2026 USH: 1 of 6676",
+    "IL 2026 USS: 1 of 6702",
+    "MO 2026 SLDL: 2 of 1691",
+    "MO 2026 SLDU: 2 of 797",
+    "MO 2026 USH: 1 of 1671",
+    "NY 2026 GOV: 1 of 9290"
    ]
   },
   {

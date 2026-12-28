@@ -30,17 +30,67 @@ year,state,office,builder,variant,source,shape_source,written,shapes,reported_un
 2026,AK,SLDU,build_alaska_rcv,,ak-cvr-2026,the base precincts (ballots placed by precinct name),2026-12-27T06:59:12Z,402,0,0,116692,0,0,0,116692,402,0,0,0,0
 2026,AK,USH,build_alaska_rcv,,ak-cvr-2026,the base precincts (ballots placed by precinct name),2026-12-27T06:59:12Z,402,0,0,273479,0,0,0,273479,402,0,0,0,0
 2026,AK,USS,build_results_medsl,,medsl-2026,"base precincts, by name",2026-12-27T06:58:28Z,402,521,0,288365,156835,131530,0,288365,402,0,0,0,0
+2026,CA,GOV,build_results_medsl,,official-2026,"base precincts, by name",2026-12-28T03:51:05Z,24202,5779,5779,13319417,3299694,10019723,0,13319417,24202,0,0,1587,2015
+2026,CA,SLDL,build_results_medsl,,official-2026,"base precincts, by name",2026-12-28T03:53:57Z,24202,5779,5779,12544504,3139833,9404671,0,12544504,24202,0,0,0,0
+2026,CA,SLDU,build_results_medsl,,official-2026,"base precincts, by name",2026-12-28T03:53:48Z,24202,3468,3468,6284353,1735677,4548676,0,6284353,24202,0,0,0,0
+2026,CA,USH,build_results_medsl,,official-2026,"base precincts, by name",2026-12-28T03:51:07Z,24202,5693,5691,12870934,3126662,9744272,0,12870934,24202,0,0,0,0
+2026,CO,GOV,build_results_medsl,,official-2026,"base precincts, by name",2026-12-28T00:02:23Z,3235,3225,3225,2681427,2647694,33733,0,2681427,3235,0,0,0,0
+2026,CO,SLDL,build_results_medsl,,official-2026,"base precincts, by name",2026-12-28T00:02:31Z,3235,3172,3172,2494640,2467239,27401,0,2494640,3235,0,0,0,0
+2026,CO,SLDU,build_results_medsl,,official-2026,"base precincts, by name",2026-12-28T00:02:30Z,3235,1630,1630,1262285,1251774,10511,0,1262285,3235,0,0,0,0
+2026,CO,USH,build_results_medsl,,official-2026,"base precincts, by name",2026-12-28T00:02:29Z,3235,3173,3173,2675740,2645615,30125,0,2675740,3235,0,0,0,0
+2026,CO,USS,build_results_medsl,,official-2026,"base precincts, by name",2026-12-28T00:02:22Z,3235,3225,3225,2693694,2659796,33898,0,2693694,3235,0,0,0,0
+2026,IL,GOV,build_results_medsl,,official-2026,"base precincts, by name",2026-12-28T15:14:49Z,8657,6695,6694,4246901,3512220,734681,0,4246901,8657,0,0,0,0
+2026,IL,SLDL,build_results_medsl,,official-2026,"base precincts, by name",2026-12-28T15:15:02Z,8657,6680,6679,3792318,3159199,633119,0,3792318,8657,0,0,0,0
+2026,IL,SLDU,build_results_medsl,,official-2026,"base precincts, by name",2026-12-28T15:14:59Z,8657,4658,4658,2663763,2204678,459085,0,2663763,8657,0,0,0,0
+2026,IL,USH,build_results_medsl,,official-2026,"base precincts, by name",2026-12-28T15:14:57Z,8657,6676,6675,4211043,3483903,727140,0,4211043,8657,0,0,0,0
+2026,IL,USS,build_results_medsl,,official-2026,"base precincts, by name",2026-12-28T15:14:48Z,8657,6702,6701,4233464,3503165,730299,0,4233464,8657,0,0,0,0
+2026,MI,GOV,build_results_medsl,,medsl-2026,"base precincts, by name",2026-12-28T17:53:16Z,4342,2557,2557,4786598,2017828,2768770,0,4786598,4342,0,0,36,47
+2026,MI,SLDL,build_results_medsl,,medsl-2026,"base precincts, by name",2026-12-28T17:53:29Z,4342,2558,2558,4674495,1972827,2701668,0,4674495,4342,0,0,0,0
+2026,MI,SLDU,build_results_medsl,,medsl-2026,"base precincts, by name",2026-12-28T17:53:26Z,4342,2557,2557,4697582,1981626,2715956,0,4697582,4342,0,0,0,0
+2026,MI,USH,build_results_medsl,,medsl-2026,"base precincts, by name",2026-12-28T17:53:23Z,4342,2557,2557,4739713,1998282,2741431,0,4739713,4342,0,0,0,0
+2026,MI,USS,build_results_medsl,,medsl-2026,"base precincts, by name",2026-12-28T17:53:14Z,4342,2557,2557,4792265,2017413,2774852,0,4792265,4342,0,0,44,54
+2026,MO,SLDL,build_results_medsl,,official-2026,"base precincts, by name",2026-12-28T00:03:50Z,3333,1691,1689,2017933,731198,1286735,0,2017933,3333,0,0,0,0
+2026,MO,SLDU,build_results_medsl,,official-2026,"base precincts, by name",2026-12-28T00:03:48Z,3333,797,795,1058112,340428,717684,0,1058112,3333,0,0,0,0
+2026,MO,USH,build_results_medsl,,official-2026,"base precincts, by name",2026-12-28T00:03:47Z,3333,1671,1670,2093761,774052,1319709,0,2093761,3333,0,0,0,0
+2026,MT,SLDL,build_results_medsl,,official-2026,"base precincts, by name",2026-12-28T15:14:38Z,727,727,727,468057,458132,9925,0,468057,727,0,0,0,0
+2026,MT,SLDU,build_results_medsl,,official-2026,"base precincts, by name",2026-12-28T15:14:38Z,727,328,328,228869,223715,5154,0,228869,727,0,0,0,0
+2026,MT,USH,build_results_medsl,,official-2026,"base precincts, by name",2026-12-28T15:14:38Z,727,727,727,488303,478042,10261,0,488303,727,0,0,0,0
+2026,MT,USS,build_results_medsl,,official-2026,"base precincts, by name",2026-12-28T15:14:34Z,727,727,727,489269,479024,10245,0,489269,727,0,0,0,0
 2026,NH,GOV,build_results_medsl,,medsl-2026,"base precincts, by name",2026-12-27T04:16:08Z,320,302,302,632943,632943,0,0,632943,320,0,0,0,0
 2026,NH,SLDL,build_results_medsl,,medsl-2026,"base precincts, by name",2026-12-27T04:16:09Z,320,302,302,2131361,2131361,0,0,2131361,320,0,0,0,0
 2026,NH,SLDU,build_results_medsl,,medsl-2026,"base precincts, by name",2026-12-27T04:16:09Z,320,302,302,615020,615020,0,0,615020,320,0,0,0,0
 2026,NH,USH,build_results_medsl,,medsl-2026,"base precincts, by name",2026-12-27T04:16:08Z,320,302,302,633671,633671,0,0,633671,320,0,0,0,0
 2026,NH,USS,build_results_medsl,,medsl-2026,"base precincts, by name",2026-12-27T04:16:08Z,320,302,302,637980,637980,0,0,637980,320,0,0,0,0
+2026,NJ,USH,build_results_medsl,,official-2026,"base precincts, by name",2026-12-28T00:02:53Z,6408,6715,6715,2951803,2884859,66944,0,2951803,6408,0,0,0,0
+2026,NJ,USS,build_results_medsl,,official-2026,"base precincts, by name",2026-12-28T00:02:41Z,6408,6715,6715,2990294,2922980,67314,0,2990294,6408,0,0,610,684
+2026,NV,GOV,build_results_medsl,,official-2026,"base precincts, by name",2026-12-28T00:03:31Z,1731,1070,1070,1098731,913648,185083,0,1098731,1731,0,0,203,270
+2026,NV,SLDL,build_results_medsl,,official-2026,"base precincts, by name",2026-12-28T00:03:35Z,1731,1070,1070,1027512,856257,171255,0,1027512,1731,0,0,0,0
+2026,NV,SLDU,build_results_medsl,,official-2026,"base precincts, by name",2026-12-28T00:03:35Z,1731,528,528,538381,417826,120555,0,538381,1731,0,0,0,0
+2026,NV,USH,build_results_medsl,,official-2026,"base precincts, by name",2026-12-28T00:03:34Z,1731,1070,1070,1090287,906819,183468,0,1090287,1731,0,0,0,0
+2026,NY,GOV,build_results_medsl,,official-2026,"base precincts, by name",2026-12-28T00:03:09Z,13402,9290,9289,6308430,4297187,2011243,0,6308430,13402,0,0,149,181
+2026,NY,SLDL,build_results_medsl,,official-2026,"base precincts, by name",2026-12-28T00:03:27Z,13402,9288,9287,5902895,3992621,1910274,0,5902895,13402,0,0,0,0
+2026,NY,SLDU,build_results_medsl,,official-2026,"base precincts, by name",2026-12-28T00:03:22Z,13402,9172,9171,6041995,4064436,1977559,0,6041995,13402,0,0,0,0
+2026,NY,USH,build_results_medsl,,official-2026,"base precincts, by name",2026-12-28T00:03:19Z,13402,8637,8636,6232249,4001454,2230795,0,6232249,13402,0,0,0,0
 2026,OH,GOV,build_results_medsl,,official-2026,"base precincts, by name",2026-12-27T06:19:06Z,8879,8834,8834,4680081,4642342,37739,0,4680081,8879,0,0,0,0
 2026,OH,SLDL,build_results_medsl,,official-2026,"base precincts, by name",2026-12-27T06:19:19Z,8879,8834,8834,4534356,4497221,37135,0,4534356,8879,0,0,0,0
 2026,OH,SLDU,build_results_medsl,,official-2026,"base precincts, by name",2026-12-27T06:19:18Z,8879,4491,4491,2265537,2240888,24649,0,2265537,8879,0,0,0,0
 2026,OH,USH,build_results_medsl,,official-2026,"base precincts, by name",2026-12-27T06:19:16Z,8879,8834,8834,4633004,4595684,37320,0,4633004,8879,0,0,0,0
 2026,OH,USS,build_results_medsl,,official-2026,"base precincts, by name",2026-12-27T06:19:06Z,8879,8834,8834,4685729,4647929,37800,0,4685729,8879,0,0,0,0
+2026,OR,GOV,build_results_medsl,,official-2026,"base precincts, by name",2026-12-28T03:16:50Z,1320,391,391,1992181,783605,1208576,0,1992181,1320,0,0,0,0
+2026,OR,SLDL,build_results_medsl,,official-2026,"base precincts, by name",2026-12-28T03:16:58Z,1320,354,353,1849591,668568,1181023,0,1849591,1320,0,0,0,0
+2026,OR,SLDU,build_results_medsl,,official-2026,"base precincts, by name",2026-12-28T03:16:57Z,1320,201,201,918486,347116,571370,0,918486,1320,0,0,0,0
+2026,OR,USH,build_results_medsl,,official-2026,"base precincts, by name",2026-12-28T03:16:57Z,1320,391,391,1964497,767668,1196829,0,1964497,1320,0,0,0,0
+2026,OR,USS,build_results_medsl,,official-2026,"base precincts, by name",2026-12-28T03:16:49Z,1320,390,390,1980902,778929,1201973,0,1980902,1320,0,0,10,10
+2026,PA,GOV,build_results_medsl,,official-2026,"base precincts, by name",2026-12-28T01:37:49Z,9165,3482,3482,5019337,1824707,3194630,0,5019337,9165,0,0,0,0
+2026,PA,SLDL,build_results_medsl,,official-2026,"base precincts, by name",2026-12-28T01:38:05Z,9165,3482,3482,4787001,1725123,3061878,0,4787001,9165,0,0,0,0
+2026,PA,SLDU,build_results_medsl,,official-2026,"base precincts, by name",2026-12-28T01:38:01Z,9165,1607,1607,2558043,891389,1666654,0,2558043,9165,0,0,0,0
+2026,PA,USH,build_results_medsl,,official-2026,"base precincts, by name",2026-12-28T01:37:59Z,9165,3485,3485,4999165,1808394,3190771,0,4999165,9165,0,0,0,0
 2026,TN,SLDL,build_results_medsl,,official-2026,"base precincts, by name",2026-12-27T06:19:30Z,1862,1858,1858,1874657,1847277,27380,0,1874657,1862,0,0,0,0
 2026,TN,SLDU,build_results_medsl,,official-2026,"base precincts, by name",2026-12-27T06:19:29Z,1862,861,861,952673,944117,8556,0,952673,1862,0,0,0,0
 2026,TN,USH,build_results_medsl,,official-2026,"base precincts, by name",2026-12-27T06:19:29Z,1862,1858,1858,2032748,2001915,30833,0,2032748,1862,0,0,0,0
 2026,TN,USS,build_results_medsl,,official-2026,"base precincts, by name",2026-12-27T06:19:21Z,1862,1858,1858,2068022,2036924,31098,0,2068022,1862,0,0,0,0
+2026,TX,GOV,build_results_medsl,,official-2026,tlc-2026,2026-12-28T02:01:08Z,9603,5625,5625,9944310,6678017,3266293,0,9944310,9712,0,0,594,3710
+2026,TX,SLDL,build_results_medsl,,official-2026,tlc-2026,2026-12-28T02:01:30Z,9603,5210,5210,9545324,5914105,3631219,0,9545324,9712,0,0,0,0
+2026,TX,SLDU,build_results_medsl,,official-2026,tlc-2026,2026-12-28T02:01:23Z,9603,2294,2294,4900901,2368836,2532065,0,4900901,9712,0,0,0,0
+2026,TX,USH,build_results_medsl,,official-2026,tlc-2026,2026-12-28T02:01:15Z,9603,5223,5223,9819394,6106890,3712504,0,9819394,9712,0,0,0,0
+2026,TX,USS,build_results_medsl,,official-2026,tlc-2026,2026-12-28T02:01:08Z,9603,5634,5634,9927273,6670942,3256331,0,9927273,9712,0,0,1142,4896

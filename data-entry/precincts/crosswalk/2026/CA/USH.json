@@ -1,0 +1,22 @@
+{
+ "year": 2026,
+ "st": "CA",
+ "office": "USH",
+ "builder": "build_results_medsl",
+ "variant": "",
+ "src": "official-2026",
+ "written": "2026-12-28T03:51:07Z",
+ "rounding": "each side to its rounded total by largest remainder",
+ "first_pid": 6000001,
+ "n": 24202,
+ "shapes": 24202,
+ "shapes_are_base": true,
+ "shape_source": "base precincts, by name",
+ "basis": "slot",
+ "rows": {
+  "units": 11487,
+  "spread": 227328,
+  "unit_names": 5693,
+  "built": 18077
+ }
+}

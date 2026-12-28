@@ -1,0 +1,22 @@
+{
+ "year": 2026,
+ "st": "CO",
+ "office": "USH",
+ "builder": "build_results_medsl",
+ "variant": "",
+ "src": "official-2026",
+ "written": "2026-12-28T00:02:29Z",
+ "rounding": "each side to its rounded total by largest remainder",
+ "first_pid": 8000001,
+ "n": 3235,
+ "shapes": 3235,
+ "shapes_are_base": true,
+ "shape_source": "base precincts, by name",
+ "basis": "slot",
+ "rows": {
+  "units": 9469,
+  "spread": 890,
+  "unit_names": 3173,
+  "built": 3160
+ }
+}

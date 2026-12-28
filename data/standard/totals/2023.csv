@@ -51,6 +51,11 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2023-KY-treasurer,general,mark-metcalf,Mark Metcalf,Mark Metcalf,R,,R,735522,,1,state_election_office
 2023-KY-treasurer,general,,Other candidates,,O,,O,155,,,state_election_office
 2023-LA-agriculture_commissioner,primary,mike-strain,Mike Strain,Mike Strain,R,,R,,,1,site_research
+2023-LA-attorney_general,primary,liz-murrill,Liz Murrill,Liz Murrill,R,,R,463103,,,la_sos
+2023-LA-attorney_general,primary,lindsey-cheek,Lindsey Cheek,Lindsey Cheek,D,,D,239652,,,la_sos
+2023-LA-attorney_general,primary,john-stefanski,John Stefanski,John Stefanski,R,,O,172300,,,la_sos
+2023-LA-attorney_general,primary,perry-walker-terrebonne,Perry Walker Terrebonne,Perry Walker Terrebonne,D,,O,74479,,,la_sos
+2023-LA-attorney_general,primary,marty-maley,Marty Maley,Marty Maley,R,,O,74176,,,la_sos
 2023-LA-attorney_general,runoff,lindsey-cheek,Lindsey Cheek,Lindsey Cheek,D,,D,225050,,,la_sos
 2023-LA-attorney_general,runoff,liz-murrill,Liz Murrill,Liz Murrill,R,,R,444544,,1,la_sos
 2023-LA-governor,general,shawn-wilson,Shawn Wilson,Shawn Wilson,D,,D,275525,,,site_files_2026-12
@@ -72,6 +77,14 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2023-LA-lieutenant_governor,primary,willie-jones,Willie Jones,Willie Jones,D,,D,211988,,,la_sos
 2023-LA-lieutenant_governor,primary,billy-nungesser,Billy Nungesser,Billy Nungesser,R,,R,678531,,1,la_sos
 2023-LA-lieutenant_governor,primary,,Other candidates,,O,,O,145075,,,la_sos
+2023-LA-secretary_of_state,primary,nancy-landry,Nancy Landry,Nancy Landry,R,,R,197514,,,la_sos
+2023-LA-secretary_of_state,primary,gwen-collins-greenup,Gwen Collins-Greenup,Gwen Collins-Greenup,D,,D,196534,,,la_sos
+2023-LA-secretary_of_state,primary,mike-francis,Mike Francis,Mike Francis,R,,O,182842,,,la_sos
+2023-LA-secretary_of_state,primary,clay-schexnayder,Clay Schexnayder,Clay Schexnayder,R,,O,149987,,,la_sos
+2023-LA-secretary_of_state,primary,arthur-morrell,Arthur Morrell,Arthur A. Morrell,D,,O,113703,,,la_sos
+2023-LA-secretary_of_state,primary,thomas-kennedy-la,Thomas Kennedy,Thomas J. Kennedy III,R,,O,102628,,,la_sos
+2023-LA-secretary_of_state,primary,brandon-trosclair,Brandon Trosclair,Brandon Trosclair,R,,O,64686,,,la_sos
+2023-LA-secretary_of_state,primary,amanda-smith-jennings,Amanda Smith Jennings,Amanda Smith Jennings,O,Other,O,13275,,,la_sos
 2023-LA-secretary_of_state,runoff,gwen-collins-greenup,Gwen Collins-Greenup,Gwen Collins-Greenup,D,,D,221739,,,la_sos
 2023-LA-secretary_of_state,runoff,nancy-landry,Nancy Landry,Nancy Landry,R,,R,446494,,1,la_sos
 2023-LA-state_house-1,general,danny-mccormick,Danny McCormick,Danny McCormick,R,,R,6184,1,1,la_sos
@@ -322,6 +335,9 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2023-LA-state_senate-8,general,tim-kerner,Tim Kerner,"Timothy Kerner, Jr.",R,,R,11161,,,la_sos
 2023-LA-state_senate-9,general,cameron-henry,Cameron Henry,"J. Cameron Henry, Jr.",R,,R,19046,1,1,la_sos
 2023-LA-state_senate-9,general,mary-anne-mushatt,Mary Anne Mushatt,Mary Anne Mushatt,D,,D,8201,,,la_sos
+2023-LA-treasurer,primary,john-fleming,John Fleming,John Fleming,R,,R,442668,,,la_sos
+2023-LA-treasurer,primary,dustin-granger,Dustin Granger,Dustin Granger,D,,D,321423,,,la_sos
+2023-LA-treasurer,primary,scott-mcknight,Scott McKnight,Scott McKnight,R,,O,241125,,,la_sos
 2023-LA-treasurer,runoff,dustin-granger,Dustin Granger,Dustin Granger,D,,D,231002,,,la_sos
 2023-LA-treasurer,runoff,john-fleming,John Fleming,John Fleming,R,,R,437763,,1,la_sos
 2023-MA-state_house-Suffolk_10-special,general,billy-macgregor,Billy MacGregor,Bill MacGregor,D,,D,2579,,1,ballotpedia

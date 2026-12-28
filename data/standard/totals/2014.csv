@@ -197,6 +197,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2014-AL-state_house-3,general,joly,Joly,Joly,R,,R,5357,,,klarner_slers
 2014-AL-state_house-30,general,butler-al,Butler,Butler,R,,R,9360,,1,klarner_slers
 2014-AL-state_house-31,general,mike-holmes-al,Mike Holmes,Mike Holmes,R,,R,10944,,1,klarner_slers
+2014-AL-state_house-31-special,general,mike-holmes-al,Mike Holmes,Mike Holmes,R,,R,,,1,ballotpedia
 2014-AL-state_house-32,general,barbara-boyd-al,Barbara Boyd,Bigsby Boyd,D,,D,6099,1,1,klarner_slers
 2014-AL-state_house-32,general,fears,Fears,Fears,O,,O,1812,,,klarner_slers
 2014-AL-state_house-33,general,ron-johnson-al,Ron Johnson,R. Johnson,R,,R,8343,1,1,klarner_slers
@@ -1781,10 +1782,10 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2014-FL-house-19,general,april-freeman,April Freeman,April Freeman,D,,D,80824,,,medsl
 2014-FL-house-19,general,curt-clawson,Curt Clawson,Curt Clawson,R,,R,159354,1,1,medsl
 2014-FL-house-19,general,,Other candidates,,O,,O,6683,,,medsl
-2014-FL-house-19-special,general,curt-clawson,Curt Clawson,Curt Clawson,R,Republican,R,66922,,1,wikipedia
-2014-FL-house-19-special,general,april-freeman,April Freeman,April Freeman,D,Democratic,D,29314,,,wikipedia
-2014-FL-house-19-special,general,ray-netherwood,Ray Netherwood,Ray Netherwood,O,Libertarian,O,3729,,,wikipedia
-2014-FL-house-19-special,general,,Other candidates,,O,,O,24,,,wikipedia
+2014-FL-house-19-special,general,curt-clawson,Curt Clawson,Curt Clawson,R,Republican,R,66922,,1,state_election_office
+2014-FL-house-19-special,general,april-freeman,April Freeman,April Freeman,D,Democratic,D,29314,,,state_election_office
+2014-FL-house-19-special,general,ray-netherwood,Ray Netherwood,Ray Netherwood,O,Libertarian,O,3729,,,state_election_office
+2014-FL-house-19-special,general,,Other candidates,,O,,O,24,,,state_election_office
 2014-FL-house-2,general,gwen-graham,Gwen Graham,Gwen Graham,D,,D,126096,,1,medsl
 2014-FL-house-2,general,steve-southerland-fl,Steve Southerland,Steve Southerland II,R,,R,123262,1,,medsl
 2014-FL-house-2,general,,Other candidates,,O,,O,422,,,medsl
@@ -3979,6 +3980,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2014-MA-state_house-13th_Middlesex,general,carmine-gentile,Carmine Gentile,Carmine Lawrence Gentile,D,,D,10977,,1,klarner_slers
 2014-MA-state_house-13th_Norfolk,general,denise-garlick,Denise Garlick,Denise C. Garlick,D,,D,13091,1,1,klarner_slers
 2014-MA-state_house-13th_Suffolk,general,dan-hunt,Dan Hunt,Daniel J. Hunt,D,,D,9259,,1,klarner_slers
+2014-MA-state_house-13th_Suffolk-special,general,dan-hunt,Dan Hunt,Daniel J. Hunt,D,,D,1597,,1,state_election_office
+2014-MA-state_house-13th_Suffolk-special,general,,Other candidates,,O,,O,49,,,state_election_office
 2014-MA-state_house-13th_Worcester,general,john-mahoney,John Mahoney,John J. Mahoney Jr.,D,,D,7545,1,1,klarner_slers
 2014-MA-state_house-13th_Worcester,general,jacqueline-gisela-kostas,Jacqueline Gisela Kostas,Jacqueline Gisela Kostas,R,,R,3457,,,klarner_slers
 2014-MA-state_house-14th_Bristol,general,elizabeth-poirier,Elizabeth Poirier,Elizabeth A. Poirier,R,,R,10494,1,1,klarner_slers
@@ -4069,6 +4072,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2014-MA-state_house-2nd_Norfolk,general,tackey-chan,Tackey Chan,Tackey Chan,D,,D,9474,1,1,klarner_slers
 2014-MA-state_house-2nd_Plymouth,general,susan-gifford,Susan Gifford,Susan Williams Gifford,R,,R,10847,1,1,klarner_slers
 2014-MA-state_house-2nd_Suffolk,general,danny-ryan,Danny Ryan,Daniel Joseph Ryan,D,,D,7669,,1,klarner_slers
+2014-MA-state_house-2nd_Suffolk-special,general,danny-ryan,Danny Ryan,Daniel Joseph Ryan,D,,D,1661,,1,state_election_office
+2014-MA-state_house-2nd_Suffolk-special,general,,Other candidates,,O,,O,29,,,state_election_office
 2014-MA-state_house-2nd_Worcester,general,jon-zlotnik,Jon Zlotnik,Jonathan D. Zlotnik,D,,D,5859,1,1,klarner_slers
 2014-MA-state_house-2nd_Worcester,general,garret-shetrawski,Garret Shetrawski,Garret Shetrawski,R,,R,5825,,,klarner_slers
 2014-MA-state_house-30th_Middlesex,general,james-dwyer,James Dwyer,James J. Dwyer,D,,D,10578,1,1,klarner_slers
@@ -4131,6 +4136,9 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2014-MA-state_house-5th_Plymouth,general,rhonda-nyman,Rhonda Nyman,Rhonda L. Nyman,D,,D,8283,1,,klarner_slers
 2014-MA-state_house-5th_Suffolk,general,evandro-carvalho,Evandro Carvalho,Evandro C. Carvalho,D,,D,6025,,1,klarner_slers
 2014-MA-state_house-5th_Suffolk,general,claudette-joseph,Claudette Joseph,Claudette N. Joseph,R,,R,733,,,klarner_slers
+2014-MA-state_house-5th_Suffolk-special,general,evandro-carvalho,Evandro Carvalho,Evandro Carvalho,D,,D,739,,1,state_election_office
+2014-MA-state_house-5th_Suffolk-special,general,althea-garrison,Althea Garrison,Althea Garrison,O,,O,51,,,state_election_office
+2014-MA-state_house-5th_Suffolk-special,general,,Other candidates,,O,,O,20,,,state_election_office
 2014-MA-state_house-5th_Worcester,general,donnie-berthiaume,Donnie Berthiaume,Donald R. Berthiaume Jr.,R,,R,8344,,1,klarner_slers
 2014-MA-state_house-5th_Worcester,general,matthew-castriotta,Matthew Castriotta,Matthew Castriotta,D,,D,6455,,,klarner_slers
 2014-MA-state_house-6th_Bristol,general,carole-fiola,Carole Fiola,Carole A. Fiola,D,,D,5369,,1,klarner_slers
@@ -5964,6 +5972,12 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2014-MS-senate,general,travis-childers,Travis Childers,Travis Childers,D,,D,239439,,,site_files_2026-12
 2014-MS-senate,general,thad-cochran,Thad Cochran,Thad Cochran,R,,R,378481,1,1,site_files_2026-12
 2014-MS-senate,general,,Other candidates,,O,,O,13938,,,site_files_2026-12
+2014-MS-state_senate-17-special,general,chuck-younger,Chuck Younger,Chuck Younger,O,Nonpartisan,O,5069,,,state_election_office
+2014-MS-state_senate-17-special,general,bobby-patrick,Bobby Patrick,Bobby Patrick,O,Nonpartisan,O,3144,,,state_election_office
+2014-MS-state_senate-17-special,general,bill-canon,Bill Canon,Bill Canon,O,Nonpartisan,O,2432,,,state_election_office
+2014-MS-state_senate-17-special,general,bill-gavin,Bill Gavin,Bill Gavin,O,Nonpartisan,O,1481,,,state_election_office
+2014-MS-state_senate-17-special,runoff,chuck-younger,Chuck Younger,Chuck Younger,O,Nonpartisan,O,3018,,1,state_election_office
+2014-MS-state_senate-17-special,runoff,bobby-patrick,Bobby Patrick,Bobby Patrick,O,Nonpartisan,O,2231,,,state_election_office
 2014-MT-house-1,general,john-lewis-mt,John Lewis,John Lewis,D,,D,148690,,,medsl
 2014-MT-house-1,general,ryan-zinke,Ryan Zinke,Ryan Zinke,R,,R,203871,,1,medsl
 2014-MT-house-1,general,,Other candidates,,O,,O,15402,,,medsl
@@ -7486,11 +7500,11 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2014-NJ-house-1,general,donald-norcross,Donald Norcross,Donald Norcross,D,,D,93315,,1,medsl
 2014-NJ-house-1,general,garry-cobb,Garry Cobb,Garry W Cobb,R,,R,64073,,,medsl
 2014-NJ-house-1,general,,Other candidates,,O,,O,5104,,,medsl
-2014-NJ-house-1-special,general,donald-norcross,Donald Norcross,Donald Norcross,D,,D,85923,,1,wikipedia
-2014-NJ-house-1-special,general,garry-cobb,Garry Cobb,Garry Cobb,R,,R,59710,,,wikipedia
-2014-NJ-house-1-special,general,scot-john-tomaszewski,Scot John Tomaszewski,Scot John Tomaszewski,O,We Deserve Better,O,2201,,,wikipedia
-2014-NJ-house-1-special,general,robert-shapiro,Robert Shapiro,Robert Shapiro,O,Stop Boss Politics,O,1491,,,wikipedia
-2014-NJ-house-1-special,general,donald-letton,Donald Letton,Donald Letton,O,Democratic-Republican,O,613,,,wikipedia
+2014-NJ-house-1-special,general,donald-norcross,Donald Norcross,Donald Norcross,D,,D,92786,,1,state_election_office
+2014-NJ-house-1-special,general,garry-cobb,Garry Cobb,Garry Cobb,R,,R,63727,,,state_election_office
+2014-NJ-house-1-special,general,scot-john-tomaszewski,Scot John Tomaszewski,Scot John Tomaszewski,O,We Deserve Better,O,2373,,,state_election_office
+2014-NJ-house-1-special,general,robert-shapiro,Robert Shapiro,Robert Shapiro,O,Stop Boss Politics,O,1647,,,state_election_office
+2014-NJ-house-1-special,general,donald-letton,Donald Letton,Donald Letton,O,Democratic-Republican,O,742,,,state_election_office
 2014-NJ-house-10,general,donald-payne,Donald Payne,Donald Payne,D,,D,95734,1,1,medsl
 2014-NJ-house-10,general,yolanda-dentley,Yolanda Dentley,Yolanda Dentley,R,,R,14154,,,medsl
 2014-NJ-house-10,general,,Other candidates,,O,,O,2235,,,medsl
@@ -9355,6 +9369,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2014-RI-state_house-48,general,brian-newberry,Brian Newberry,Brian C. Newberry,R,,R,3465,1,1,klarner_slers
 2014-RI-state_house-48,general,steven-gamache,Steven Gamache,Steven F. Gamache,D,,D,1629,,,klarner_slers
 2014-RI-state_house-49,general,michael-morin,Michael Morin,Michael A. Morin,D,,D,1573,,1,klarner_slers
+2014-RI-state_house-49-special,general,michael-morin,Michael Morin,Michael Morin,D,,D,233,,1,state_election_office
+2014-RI-state_house-49-special,general,,Other candidates,,O,,O,46,,,state_election_office
 2014-RI-state_house-5,general,john-desimone,John Desimone,John J. Desimone,D,,D,2491,1,1,klarner_slers
 2014-RI-state_house-50,general,stephen-casey,Stephen Casey,Stephen M. Casey,D,,D,1463,1,1,klarner_slers
 2014-RI-state_house-50,general,richard-fagnant,Richard Fagnant,Richard J. Fagnant,O,,O,1293,,,klarner_slers
@@ -9655,8 +9671,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2014-SC-state_house-98,general,chris-murphy-sc,Chris Murphy,Chris Murphy,R,,R,5482,1,1,klarner_slers
 2014-SC-state_house-98,general,rebekah-patrick,Rebekah Patrick,Rebekah Patrick,D,,D,3222,,,klarner_slers
 2014-SC-state_house-99,general,jim-merrill,Jim Merrill,Jim Merrill,R,,R,8689,1,1,klarner_slers
-2014-SC-state_senate-32-special,runoff,ronnie-sabb,Ronnie Sabb,Ronnie Sabb,D,,D,9648,,1,ballotpedia
-2014-SC-state_senate-32-special,runoff,sam-floyd,Sam Floyd,Sam L. Floyd,D,,O,6774,,,ballotpedia
+2014-SC-state_senate-32-special,general,ronnie-sabb,Ronnie Sabb,Ronnie Sabb,D,,D,21469,,1,state_election_office
+2014-SC-state_senate-32-special,general,,Other candidates,,O,,O,731,,,state_election_office
 2014-SC-superintendent,general,tom-thompson,Tom Thompson,Tom Thompson,D,,D,476358,,,openelections
 2014-SC-superintendent,general,molly-spearman,Molly Spearman,Molly Spearman,R,,R,699081,,1,openelections
 2014-SC-superintendent,general,,Other candidates,,O,,O,51750,,,openelections

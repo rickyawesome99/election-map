@@ -19,9 +19,10 @@ Writes to data-entry/results-2026/ (columns in its README.md):
     coverage.csv       per state × office: races expected, found, source, levels, check spread
     build_log.txt      unmatched counties, skipped feed races, the largest check differences
 """
-import csv, json, re
+import csv, hashlib, json, os, pickle, re, sys
 from collections import defaultdict
 from datetime import datetime, timezone
+from pathlib import Path
 
 import adapter_civicapi
 from adapters_direct import ADAPTERS
@@ -33,6 +34,80 @@ LOG = []
 def log(msg):
     LOG.append(msg)
     print(msg)
+
+
+# ---------------------------------------------------------------- reader cache
+# A state's reader gives the same rows while its code and its files are the same, so its result is kept in
+# .standard-work/results_2026_cache/{ST}.pkl (git-ignored) and taken again on the next build. The key is the
+# text of every script in this folder, and the size and time of every file under raw/direct/{ST}/ and of
+# every other file of the repository the reader opened when it last ran (recorded by Python's "open" audit
+# event). A reader that reads a file outside its folder through something other than Python's open (a
+# subprocess, Arrow) must list it in CACHE_EXTRA. RESULTS_2026_NO_CACHE=1 reads every state afresh.
+# Added 2026-12-27.
+CACHE_DIR = OUT.parents[1] / ".standard-work" / "results_2026_cache"
+CACHE_EXTRA = {}   # state -> paths (relative to the repository) read outside raw/direct/{ST}/ and unseen by the audit
+CACHE_USE = {"taken": [], "read": []}
+_OPENED = None
+
+
+def _audit(event, args):
+    if _OPENED is not None and event == "open" and isinstance(args[0], (str, bytes, os.PathLike)):
+        _OPENED.add(os.fspath(args[0]) if not isinstance(args[0], bytes) else args[0].decode("utf-8", "replace"))
+
+
+sys.addaudithook(_audit)
+
+
+def _sig(path):
+    try:
+        st_ = os.stat(path)
+        return [st_.st_size, st_.st_mtime_ns]
+    except OSError:
+        return None
+
+
+def _code_sig():
+    h = hashlib.blake2b(digest_size=16)
+    for f in sorted(Path(__file__).parent.glob("*.py")):
+        h.update(f.name.encode() + b"\0" + f.read_bytes())
+    h.update(sys.version.encode())
+    return h.hexdigest()
+
+
+def cached_adapter(st, adapter):
+    global _OPENED
+    repo = OUT.parents[1]
+    folder = RAW / "direct" / st
+
+    def inside():
+        return {str(f): _sig(f) for f in sorted(folder.rglob("*")) if f.is_file()} if folder.exists() else {}
+
+    spot = CACHE_DIR / f"{st}.pkl"
+    code = _code_sig()
+    if not os.environ.get("RESULTS_2026_NO_CACHE") and spot.exists():
+        try:
+            kept = pickle.loads(spot.read_bytes())
+        except Exception:
+            kept = None
+        if kept and kept["code"] == code and kept["adapter"] == adapter and kept["inside"] == inside() \
+                and all(_sig(f) == g for f, g in kept["outside"].items()):
+            CACHE_USE["taken"].append(st)
+            return kept["value"]
+    _OPENED = set()
+    try:
+        value = ADAPTERS[adapter](st)
+    finally:
+        opened, _OPENED = _OPENED, None
+    outside = {}
+    for f in sorted(opened | {str(repo / x) for x in CACHE_EXTRA.get(st, ())}):
+        f = os.path.abspath(f)
+        if f.startswith(str(repo) + os.sep) and not f.startswith(str(folder) + os.sep) and "__pycache__" not in f \
+                and not f.endswith(".py") and os.path.isfile(f):
+            outside[f] = _sig(f)
+    CACHE_DIR.mkdir(parents=True, exist_ok=True)
+    spot.write_bytes(pickle.dumps({"code": code, "adapter": adapter, "inside": inside(), "outside": outside, "value": value}, protocol=pickle.HIGHEST_PROTOCOL))
+    CACHE_USE["read"].append(st)
+    return value
 
 
 # ---------------------------------------------------------------- roster
@@ -113,12 +188,16 @@ class Race:
     def fill_levels(self):
         """Sum precincts up to counties and counties up to the state where a file lacks a level.
         Precincts with no county (HI overseas) count statewide only."""
+        from_file = bool(self.county)
         if not self.county and self.precinct:
             for (fips, _, _, c), v in self.precinct.items():
                 if fips:
                     self.county[(fips, c)] += v
         if not self.state:
-            if self.precinct:
+            # Counties read from the file are the certified figures; precincts may cover only the counties that
+            # post a file (New York, Pennsylvania, Oregon ...) or leave out withheld cells, so they give the
+            # state only where the file has no county lines of its own.
+            if self.precinct and not from_file:
                 for (_, _, _, c), v in self.precinct.items():
                     self.state[c] += v
             else:
@@ -360,7 +439,7 @@ def race_row(key, race, meta, src, civic, ros, fetched):
     office, state, seat, special = key
     votes = race.state
     total = sum(votes.values())
-    ranked = sorted(votes, key=lambda c: -votes[c])
+    ranked = sorted(votes, key=lambda c: (-votes[c], c))   # ties by name, so two runs give one order
     # Illinois's canvass prints each write-in candidate by name (party "Write-in" from il_sbe): not an opponent on the ballot.
     named = [c for c in ranked if not is_write_in(c) and not (key[1] in ("IL", "KY") and race.party.get(c) == "Write-in")]
     by_party = defaultdict(list)
@@ -388,6 +467,8 @@ def race_row(key, race, meta, src, civic, ros, fetched):
         flags.append("ap_no_count" if src["kind"] == "ap" else "zero_votes")
     elif not race.county:
         flags.append("no_counties")
+    elif getattr(race, "county_round", "") == "runoff":
+        flags.append("counties_are_runoff")   # official rows, level runoff_county: the first round has no county rows
     elif abs(county_sum - total) > 0.005 * total:
         flags.append(f"county_sum_off({100 * (county_sum - total) / total:+.1f}%)")
     if src["kind"] == "direct" and civic_total and abs(total - civic_total) > 0.005 * civic_total:
@@ -454,7 +535,7 @@ def main():
         if f"direct/{st}" not in manifest:
             log(f"{st}: direct source not downloaded; civicAPI kept")
             continue
-        rows, unmatched = ADAPTERS[s["adapter"]](st)
+        rows, unmatched = cached_adapter(st, s["adapter"])
         for u in sorted(unmatched):
             log(f"  {st}: county name not matched to FIPS: {u!r}")
         direct = reconcile(assemble(rows), ros)
@@ -537,6 +618,11 @@ def main():
     # with total rows is then left alone by the runoff step: Mississippi House 77's lines are its first
     # round, and its runoff is on the special-election list). `county` rows replace the race's county rows
     # and must add up to the race for every candidate. A `no_counties` row removes the race's county rows.
+    # `runoff_county` rows (2026-12-27) are the county rows of the race's runoff where the runoff is a row of the
+    # special-election list and this file's lines are the first round (Mississippi House 77: the state certifies
+    # the district total only, and the two counties' recapitulation sheets of the runoff give its counties; the
+    # first round has no county figures). They must add up, candidate by candidate, to the list's runoff, and
+    # the standard files them under the runoff, the round whose size they are.
     hand = defaultdict(lambda: defaultdict(list))
     with (ENTRY / "results_2026_official_rows.csv").open() as f:
         for r in csv.DictReader(f):
@@ -571,6 +657,27 @@ def main():
             if rows:
                 race.county_source = rows[0]["source"]
             log(f"official rows {k}: {len({r['county_fips'] for r in rows})} counties" + (f" from {rows[0]['source']}" if rows else " (county rows removed)"))
+        if by.get("runoff_county"):
+            rows = by["runoff_county"]
+            unknown = {r["candidate"] for r in rows} - set(race.state)
+            if unknown:
+                raise SystemExit(f"official rows {k}: {sorted(unknown)} not among the race's candidates {sorted(race.state)}")
+            office, st, seat, special = k
+            with (ENTRY / "specials" / "special_elections.csv").open(newline="") as f:
+                listed = [e for e in csv.DictReader(f) if e["state"] == st and e["seat"] == seat and e["office"] == office.replace("_", "-") and e["date"][:4] in ("2026", "2027") and e["round"] == "runoff"]
+            if len(listed) != 1:
+                raise SystemExit(f"official rows {k}: {len(listed)} runoff rows on the special-election list")
+            surname = lambda n: name_key(n).split()[-1]
+            want = {surname(c["name"]): int(c["votes"]) for c in json.loads(listed[0]["candidates"])}
+            race.county = defaultdict(int)
+            sums = defaultdict(int)
+            for r in rows:
+                race.county[(r["county_fips"], r["candidate"])] += int(r["votes"])
+                sums[surname(r["candidate"])] += int(r["votes"])
+            if dict(sums) != want:
+                raise SystemExit(f"official rows {k}: runoff counties {dict(sums)} do not add up to the list's runoff {want}")
+            race.county_source, race.county_round = rows[0]["source"], "runoff"
+            log(f"official rows {k}: {len({r['county_fips'] for r in rows})} counties of the runoff from {rows[0]['source']}")
     for k, rows in ran.items():
         if k not in chosen:
             log(f"runoff {k}: race not in the build; skipped")
@@ -607,7 +714,7 @@ def main():
         races.append(row)
         keyd = {f: row[f] for f in KEY_FIELDS}
         total = row["total_votes"]
-        ranked = sorted(race.state, key=lambda c: -race.state[c])
+        ranked = sorted(race.state, key=lambda c: (-race.state[c], c))
         for i, c in enumerate(ranked, 1):
             cands.append({**keyd, "candidate": c, "party": race.party.get(c, ""), "party_simple": party_simple(race.party.get(c), c),
                           "votes": race.state[c], "pct": pct(race.state[c], total), "rank": i,
@@ -615,7 +722,7 @@ def main():
         ctot = defaultdict(int)
         for (fips, c), v in race.county.items():
             ctot[fips] += v
-        for (fips, c), v in sorted(race.county.items(), key=lambda x: (x[0][0], -x[1])):
+        for (fips, c), v in sorted(race.county.items(), key=lambda x: (x[0][0], -x[1], x[0][1])):
             counties.append({**keyd, "county_fips": fips, "county_name": tmpl.get(fips) or race.county_name.get(fips, ""),
                              "candidate": c, "party_simple": party_simple(race.party.get(c), c), "votes": v,
                              "pct": pct(v, ctot[fips]), "county_total": ctot[fips], "source": getattr(race, "county_source", "") or src["source"]})
@@ -646,6 +753,7 @@ def main():
     write_compat(chosen, tmpl)
     write_coverage(races, ros, src_by_state)
     checks(races, ros)
+    print(f"reader cache: {len(CACHE_USE['taken'])} states taken, {len(CACHE_USE['read'])} read" + (": " + " ".join(CACHE_USE["read"]) if CACHE_USE["read"] else ""))
     (OUT / "build_log.txt").write_text(f"built {datetime.now(timezone.utc):%Y-%m-%dT%H:%M:%SZ}\n" + "\n".join(LOG) + "\n")
     log(f"wrote {len(races)} races, {len(cands)} candidate rows, {len(counties)} county rows, "
         f"{sum(len(v) for v in precincts.values())} precinct rows ({len(precincts)} states)")

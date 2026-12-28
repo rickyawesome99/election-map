@@ -1,0 +1,22 @@
+{
+ "year": 2026,
+ "st": "NV",
+ "office": "USH",
+ "builder": "build_results_medsl",
+ "variant": "",
+ "src": "official-2026",
+ "written": "2026-12-28T00:03:34Z",
+ "rounding": "each side to its rounded total by largest remainder",
+ "first_pid": 32000001,
+ "n": 1731,
+ "shapes": 1731,
+ "shapes_are_base": true,
+ "shape_source": "base precincts, by name",
+ "basis": "slot",
+ "rows": {
+  "units": 3155,
+  "spread": 4126,
+  "unit_names": 1070,
+  "built": 1376
+ }
+}

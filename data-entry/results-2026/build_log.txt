@@ -1,4 +1,4 @@
-built 2026-12-27T05:53:28Z
+built 2026-12-28T17:53:02Z
 civicAPI: 5166 races from 5166 payloads; 0 skipped
 AL: 149 races from Alabama Secretary of State
 AK: 53 races from Alaska Division of Elections
@@ -54,6 +54,7 @@ certified counts: 1 federal/governor races moved off the frozen civicAPI count (
 certified legislative counts over civicAPI: 0 races: 
 AP fill-in: 1 races, certified: TX 1; still unofficial: 
 official rows ('state_house', 'MS', '77', 1): total lines from Mississippi Secretary of State (first round, certified 2026-12-02)
+official rows ('state_house', 'MS', '77', 1): 2 counties of the runoff from Rankin County and Simpson County Election Commissions, Mississippi (each county's Official Recapitulation of the General Runoff Election of 1 December 2026; supplied by the user 2026-12-27)
 official rows ('state_house', 'MS', '70', 1): total lines from Mississippi Secretary of State (first round, certified 2026-12-02)
 official rows ('state_house', 'MS', '70', 1): 1 counties from Mississippi Secretary of State (first round, certified 2026-12-02)
 official rows ('state_house', 'IN', '7', 0): 3 counties from Indiana Election Division
@@ -81,12 +82,16 @@ official rows ('state_house', 'OH', '64', 0): total lines from Ohio Secretary of
 official rows ('state_house', 'OH', '64', 0): 1 counties from Ohio Secretary of State (official results by precinct, 3 November 2026 general)
 official rows ('state_house', 'AR', '8', 0): total lines from Benton County Election Commission, Arkansas (official results, 3 November 2026 general election; contest files downloaded by the user 2026-12-24)
 official rows ('state_house', 'AR', '8', 0): 1 counties from Benton County Election Commission, Arkansas (official results, 3 November 2026 general election; contest files downloaded by the user 2026-12-24)
+official rows ('state_senate', 'TX', '22', 1): total lines from Texas Secretary of State (official results page, results by county; copied by the user 2026-12-27)
+official rows ('state_senate', 'TX', '22', 1): 12 counties from Texas Secretary of State (official results page, results by county; copied by the user 2026-12-27)
+official rows ('state_house', 'TX', '93', 1): total lines from Texas Secretary of State (official results page, results by county; copied by the user 2026-12-27)
+official rows ('state_house', 'TX', '93', 1): 1 counties from Texas Secretary of State (official results page, results by county; copied by the user 2026-12-27)
 runoff ('state_house', 'GA', '151', 0): {'Mike Cheokas': 5035, 'Ethan Wolfe': 3918} replaces the first round {'Mike Cheokas': 9403, 'Ethan Wolfe': 8022, 'Travis Lockhart': 2212}
 runoff ('house', 'LA', '5', 0): {'Patricia "Pat" Moore': 60718, 'Gabe Firment': 83499} replaces the first round {'Stewart Cathey, Jr.': 28168, 'Misti Cordell': 33371, 'Oscar "Omar" Dantzler': 2233, 'Michael Echols': 32905, 'Gabe Firment': 39126, 'Austin Magee': 7910, 'Dan McKay': 16051, 'Patricia "Pat" Moore': 40786, 'Antonio Wilson': 27373}
 runoff ('house', 'LA', '6', 0): {'Chauna Banks': 62091, 'Blake Miguez': 80132} replaces the first round {'Monique Appeaning': 8139, 'Chauna Banks': 51004, 'Rufus Craig': 3478, 'Larry Davis': 11388, 'Rick Edmonds': 49420, 'Patrick "Pat" Forbes': 23869, 'Lindsay Garcia': 33632, 'Michael Mebruer': 3167, 'Blake Miguez': 50376, 'Stephen Wagley': 28239}
 not on the ballot (unopposed, AP roster names only): 115
 coverage: 6262 of 6262 expected races have results
-direct vs civicAPI: 775 races differ by over 0.5%
+direct vs civicAPI: 776 races differ by over 0.5%
   ME-H-71 ME House District 71: direct 3,385 vs civicAPI 2 (+169150.0%)
   ME-H-66 ME House District 66: direct 3,370 vs civicAPI 4 (+84150.0%)
   ME-H-87 ME House District 87: direct 3,216 vs civicAPI 4 (+80300.0%)

@@ -10,7 +10,7 @@ Every adapter turns one source format into `Row`s, one per candidate per reporti
     level     state | county | precinct
     unit      county FIPS for county rows; "<county FIPS>:<precinct id>" for precinct rows
 """
-import csv, gzip, json, re, unicodedata
+import csv, gzip, io, json, re, unicodedata
 from dataclasses import dataclass, field
 from pathlib import Path
 
@@ -201,11 +201,23 @@ def nyt_seat(label):
 
 def write_csv(path, fields, rows, gz=False):
     path.parent.mkdir(parents=True, exist_ok=True)
-    opener = (lambda: gzip.open(path, "wt", newline="")) if gz else (lambda: path.open("w", newline=""))
-    with opener() as f:
-        w = csv.DictWriter(f, fieldnames=fields, extrasaction="ignore")
-        w.writeheader()
-        w.writerows(rows)
+    if not gz:
+        with path.open("w", newline="") as f:
+            w = csv.DictWriter(f, fieldnames=fields, extrasaction="ignore")
+            w.writeheader()
+            w.writerows(rows)
+        return
+    # A gzip file with no time or name in its header, written only when its bytes change: an unchanged
+    # state's precinct file is then the same file after every build (2026-12-27).
+    text = io.StringIO(newline="")
+    w = csv.DictWriter(text, fieldnames=fields, extrasaction="ignore")
+    w.writeheader()
+    w.writerows(rows)
+    raw = io.BytesIO()
+    with gzip.GzipFile(filename="", mode="wb", fileobj=raw, mtime=0) as z:
+        z.write(text.getvalue().encode("utf-8"))
+    if not path.exists() or path.read_bytes() != raw.getvalue():
+        path.write_bytes(raw.getvalue())
 
 
 def read_json(path):

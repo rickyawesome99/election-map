@@ -25,6 +25,12 @@ AZ,senate,az-secretary-of-state-2026,30,1402340,1113173,1402340,1113173,0.0,yes,
 AZ,senate,az-state-mine-inspector-2026,30,1314969,1175949,1314969,1175949,0.0,yes,
 AZ,senate,az-treasurer-2026,30,1360017,1162900,1360017,1162900,0.0,yes,
 AZ,senate,az-superintendent-of-public-instruction-2026,30,1346133,1180320,1346133,1180320,0.0,yes,
+CO,house,co-attorney-general-2026,65,1561708,1083814,1561708,1083814,0.2,yes,
+CO,house,co-secretary-of-state-2026,65,1600313,975549,1600313,975549,0.2,yes,
+CO,house,co-treasurer-2026,65,1553308,1016653,1553308,1016653,0.2,yes,
+CO,senate,co-attorney-general-2026,21,1497070,1030347,1561708,1083814,39.5,,40% of the votes in precincts with no legislative vote
+CO,senate,co-secretary-of-state-2026,21,1535679,925354,1600313,975549,39.5,,40% of the votes in precincts with no legislative vote
+CO,senate,co-treasurer-2026,21,1490471,965689,1553308,1016653,39.5,,40% of the votes in precincts with no legislative vote
 DE,house,de-attorney-general-2026,41,240626,137516,240626,137516,0.0,yes,
 DE,house,de-auditor-of-accounts-2026,41,227685,130928,227685,130928,0.0,yes,
 DE,house,de-treasurer-2026,41,235779,141812,235779,141812,0.0,yes,
@@ -99,6 +105,16 @@ NE,senate,ne-attorney-general-2026,25,300239,340474,330924,416670,46.2,,46% of t
 NE,senate,ne-auditor-of-public-accounts-2026,25,156725,422019,174995,505803,45.9,,46% of the votes in precincts with no legislative vote
 NE,senate,ne-secretary-of-state-2026,25,281148,328910,308544,403134,46.2,,46% of the votes in precincts with no legislative vote
 NE,senate,ne-treasurer-2026,25,284289,354364,312366,433312,46.3,,46% of the votes in precincts with no legislative vote
+NV,house,nv-attorney-general-2026,39,564462,358210,613597,448319,0.0,,the districts do not add up to the race
+NV,house,nv-lieutenant-governor-2026,39,548949,358742,595050,446365,0.0,,the districts do not add up to the race
+NV,house,nv-secretary-of-state-2026,39,572243,340150,622251,426733,0.0,,the districts do not add up to the race
+NV,house,nv-controller-2026,39,543109,373873,589213,467699,0.0,,the districts do not add up to the race
+NV,house,nv-treasurer-2026,39,552178,371218,599162,464398,0.0,,the districts do not add up to the race
+NV,senate,nv-attorney-general-2026,10,564462,358210,613597,448319,50.2,,50% of the votes in precincts with no legislative vote
+NV,senate,nv-lieutenant-governor-2026,10,548949,358742,595050,446365,50.3,,50% of the votes in precincts with no legislative vote
+NV,senate,nv-secretary-of-state-2026,10,572243,340150,622251,426733,50.2,,50% of the votes in precincts with no legislative vote
+NV,senate,nv-controller-2026,10,543109,373873,589213,467699,50.2,,50% of the votes in precincts with no legislative vote
+NV,senate,nv-treasurer-2026,10,552178,371218,599162,464398,50.2,,50% of the votes in precincts with no legislative vote
 NM,house,nm-attorney-general-2026,70,454193,266459,454231,266487,0.0,yes,
 NM,house,nm-commissioner-of-public-lands-2026,70,434117,281084,434168,281111,0.0,yes,
 NM,house,nm-secretary-of-state-2026,70,436874,280049,436913,280074,0.0,yes,
@@ -109,6 +125,10 @@ NM,senate,nm-commissioner-of-public-lands-2026,1,15584,25167,434168,281111,97.6,
 NM,senate,nm-secretary-of-state-2026,1,15815,24878,436913,280074,97.7,,98% of the votes in precincts with no legislative vote
 NM,senate,nm-auditor-2026,1,15617,24878,431664,281442,97.7,,98% of the votes in precincts with no legislative vote
 NM,senate,nm-treasurer-2026,1,15566,25066,427064,287071,97.7,,98% of the votes in precincts with no legislative vote
+NY,house,ny-attorney-general-2026,125,2809436,1528841,3774469,2451589,0.0,,the districts do not add up to the race
+NY,house,ny-comptroller-2026,125,2964994,1331917,4021252,2167081,0.0,,the districts do not add up to the race
+NY,senate,ny-attorney-general-2026,53,2776564,1499100,3774469,2451589,1.4,,1.4% of the votes could not be placed
+NY,senate,ny-comptroller-2026,53,2926140,1308315,4021252,2167081,1.4,,1.4% of the votes could not be placed
 OH,house,oh-attorney-general-2026,99,2339658,2285707,2339658,2285707,0.0,yes,
 OH,house,oh-auditor-of-state-2026,99,2291590,2339850,2291590,2339850,0.0,yes,
 OH,house,oh-secretary-of-state-2026,99,2340984,2155980,2340984,2155980,0.0,yes,

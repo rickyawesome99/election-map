@@ -600,6 +600,15 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2024-CA-house-2,general,chris-coulombe,Chris Coulombe,Chris Coulombe,R,,R,106734,,,site_files_2026-12
 2024-CA-house-20,general,mike-boudreaux,Mike Boudreaux,Mike Boudreaux,R,,D,100926,,,wikipedia
 2024-CA-house-20,general,vince-fong,Vince Fong,Vince Fong,R,,R,187862,1,1,site_files_2026-12
+2024-CA-house-20-special,primary,vince-fong,Vince Fong,Vince Fong,R,,R,51194,,,state_election_office
+2024-CA-house-20-special,primary,mike-boudreaux,Mike Boudreaux,Mike Boudreaux,R,,O,31202,,,state_election_office
+2024-CA-house-20-special,primary,marisa-wood,Marisa Wood,Marisa Wood,D,,O,27337,,,state_election_office
+2024-CA-house-20-special,primary,kyle-kirkland,Kyle Kirkland,Kyle Kirkland,R,,O,5941,,,state_election_office
+2024-CA-house-20-special,primary,harmesh-kumar,Harmesh Kumar,Harmesh Kumar,D,,O,2885,,,state_election_office
+2024-CA-house-20-special,primary,ben-dewell,Ben Dewell,Ben Dewell,O,No party preference,O,1074,,,state_election_office
+2024-CA-house-20-special,primary,david-fluhart,David Fluhart,David J. Fluhart,O,No party preference,O,878,,,state_election_office
+2024-CA-house-20-special,primary,james-cardoza,James Cardoza,James V. Cardoza,O,No party preference,O,298,,,state_election_office
+2024-CA-house-20-special,primary,anna-zoe-cohen,Anna Zoë Cohen,Anna Zoë Cohen,R,,O,289,,,state_election_office
 2024-CA-house-20-special,runoff,vince-fong,Vince Fong,Vince Fong,R,Republican,R,50643,,1,wikipedia
 2024-CA-house-20-special,runoff,mike-boudreaux,Mike Boudreaux,Mike Boudreaux,R,Republican,O,32952,,,wikipedia
 2024-CA-house-21,general,jim-costa,Jim Costa,Jim Costa,D,,D,102798,1,1,site_files_2026-12
@@ -1882,6 +1891,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2024-FL-state_senate-23,general,danny-burgess,Danny Burgess,Danny Burgess,R,,R,163859,1,1,medsl_precinct_2024
 2024-FL-state_senate-23,general,ben-braver,Ben Braver,Ben Braver,D,,D,105038,,,medsl_precinct_2024
 2024-FL-state_senate-23,general,john-houman,John Houman,John Houman,O,,O,10022,,,medsl_precinct_2024
+2024-FL-state_senate-24-special,general,mack-bernard,Mack Bernard,Mack Bernard,D,,D,,,1,ballotpedia
 2024-FL-state_senate-25,general,kristen-arrington,Kristen Arrington,Kristen Arrington,D,,D,113095,,1,medsl_precinct_2024
 2024-FL-state_senate-25,general,jose-martinez,Jose Martinez,Jose Martinez,R,,R,106596,,,medsl_precinct_2024
 2024-FL-state_senate-27,general,ben-albritton,Ben Albritton,Ben Albritton,R,,R,189809,1,1,medsl_precinct_2024
@@ -6837,6 +6847,11 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2024-ND-state_house-9,general,david-brien,David Brien,David Brien,R,,R,2266,,,medsl_precinct_2024
 2024-ND-state_house-9,general,robert-graywater,Robert Graywater,Robert Graywater,R,,R,1817,,,medsl_precinct_2024
 2024-ND-state_house-9,general,,Write-In,Write-In,O,,O,4,,,medsl_precinct_2024
+2024-ND-state_house-9-special,general,jayme-davis,Jayme Davis,Jayme Davis,D,,D,3032,,1,state_election_office
+2024-ND-state_house-9-special,general,collette-brown,Collette Brown,Collette Brown,D,,O,2302,,1,state_election_office
+2024-ND-state_house-9-special,general,david-brien,David Brien,David Brien,R,,R,2266,,,state_election_office
+2024-ND-state_house-9-special,general,robert-graywater,Robert Graywater,Robert Graywater,R,,O,1817,,,state_election_office
+2024-ND-state_house-9-special,general,,Other candidates,,O,,O,4,,,state_election_office
 2024-ND-state_senate-10,general,ryan-braunberger,Ryan Braunberger,Ryan G Braunberger,D,,D,3064,1,1,medsl_precinct_2024
 2024-ND-state_senate-10,general,george-roughead,George Roughead,George Roughead,R,,R,2955,,,medsl_precinct_2024
 2024-ND-state_senate-10,general,,Write-In,Write-In,O,,O,11,,,medsl_precinct_2024

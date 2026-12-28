@@ -341,11 +341,46 @@ def roundtrip_statewide(root, races, totals, aliases):
     return n, diffs
 
 
+# ── first rounds held apart from the race's own file ─────────────────────────
+def first_round_file(root, names, races, totals):
+    """data-entry/first_rounds/totals.csv: the first count of a race decided in a later round, for a race whose own
+    file has no place for one (the tracked statewide file). One line per candidate: race_id (the standard's), round,
+    date, candidate, party, party_label, votes, source, source_url. The race line is not touched: its deciding
+    round stays the entry. A candidate who is on a side in the deciding round is on that side here; everyone else is other."""
+    path = os.path.join(root, "data-entry", "first_rounds", "totals.csv")
+    rows, problems = [], []
+    if not os.path.exists(path):
+        return rows, problems
+    race = {r[0]: r for r in races}
+    held = collections.defaultdict(set)
+    side = {}
+    for t in totals:
+        held[t[0]].add(t[1])
+        if t[0] in race and t[1] == race[t[0]][9] and t[2] and t[7] in ("D", "R"):
+            side[(t[0], t[2])] = t[7]
+    seen = set()
+    for r in csv.DictReader(open(path, encoding="utf-8")):
+        rid, rnd = r["race_id"], r["round"]
+        if rid not in race:
+            problems.append(f"{rid}: the first-round file names a race that does not exist")
+            continue
+        if rnd == race[rid][9] or (rnd in held[rid] and (rid, rnd) not in seen):
+            problems.append(f"{rid}: the race already holds the round {rnd}")
+            continue
+        seen.add((rid, rnd))
+        st, year = race[rid][3], race[rid][1]
+        cid = names.resolve(r["candidate"], st, year, rid)
+        party = r["party"] if r["party"] in PARTY_CODES else "O"
+        rows.append([rid, rnd, cid, names.name.get(cid, r["candidate"]), r["candidate"], party, r["party_label"], side.get((rid, cid), "O"),
+                     _int(r["votes"]), "", "", r["source"]])
+    return rows, problems
+
+
 # ── special elections ────────────────────────────────────────────────────────
 SP_OFFICE = {"house": "house", "senate": "senate", "governor": "governor", "state-house": "state_house", "state-senate": "state_senate"}
 SP_ROUND = {"general": "general", "runoff": "runoff", "primary-decided": "primary", "rcv-final": "rcv_final"}
 SP_SOURCE = {"Wikipedia": "wikipedia", "Ballotpedia": "ballotpedia", "State election office": "state_election_office", "Louisiana Secretary of State": "la_sos",
-             "Mississippi Secretary of State": "ms_sos", "New Jersey Division of Elections": "nj_doe"}
+             "Mississippi Secretary of State": "ms_sos", "New Jersey Division of Elections": "nj_doe", "Press report": "press_report"}
 DETAIL_COLS = ["race_id", "special_id", "seat_label", "vacated_by", "reason", "concurrent_regular", "tracked_before", "tpl", "tpl_used", "tpl_reason",
                "first_round", "first_round_date", "counties", "source_url", "note",
                "office_in_list", "seat_in_list", "round_in_list", "source_in_list", "dem_candidate", "rep_candidate", "dem_votes", "rep_votes", "total_votes", "margin", "winner", "winner_party", "date_in_list", "position", "names_candidates", "list_figures"]
@@ -434,8 +469,9 @@ def specials(root, names, seats, have_races, have_totals, statewide_alias, list_
                 district, post = hit[0], ""
             base = I.race_id(year, st, office, district or None, kind="special")
             regular = I.race_id(year, st, office, district or None)
-            if rnd == "runoff" and e["date"][5:7] in ("01", "02"):
-                # A January runoff belongs to the November election of the year before.
+            if rnd == "runoff" and e["date"][5:7] in ("01", "02") and not first:
+                # A January runoff belongs to the November election of the year before (a special that carries
+                # its own first round already has that round's year).
                 early = I.race_id(year - 1, st, office, district or None, kind="special")
                 if early in existing:
                     base, year = early, year - 1
@@ -533,6 +569,7 @@ def specials(root, names, seats, have_races, have_totals, statewide_alias, list_
         if first:
             # the first round's lines, as a round of the same race (nobody is marked: the runoff decided it)
             fr_rows, fr_listed = [], 0
+            runoff_source, source = source, SP_SOURCE.get(first.get("source"), source)  # the first round may name its own source
             for c in first["candidates"]:
                 cid = names.resolve(c["name"], st, year, rid)
                 party = c["party"] if c["party"] in "DR" else "O"
@@ -542,6 +579,7 @@ def specials(root, names, seats, have_races, have_totals, statewide_alias, list_
             if first.get("total", 0) > fr_listed:
                 fr_rows.append([rid, first["round"], "", "Other candidates", "", "O", "", "O", first["total"] - fr_listed, "", "", source])
             rows = fr_rows + rows
+            source = runoff_source
         if rid in existing and replaced:  # the list's totals in place of the other file's (source ranking)
             old = existing[rid]
             old[10], old[11] = total or "", status

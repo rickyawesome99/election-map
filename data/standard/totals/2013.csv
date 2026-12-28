@@ -2,6 +2,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2013-AL-house-1-special,general,bradley-byrne,Bradley Byrne,Bradley Byrne,R,Republican,R,36071,,1,wikipedia
 2013-AL-house-1-special,general,burton-leflore,Burton LeFlore,Burton LeFlore,D,Democratic,D,14985,,,wikipedia
 2013-AL-house-1-special,general,,Write-ins,Write-ins,O,Write-ins,O,350,,,wikipedia
+2013-AL-state_house-11-special,general,randall-shedd,Randall Shedd,Randall Shedd,R,,R,,,1,ballotpedia
 2013-AL-state_house-74-special,general,dimitri-polizos,Dimitri Polizos,Dimitri Polizos,R,,R,,,1,ballotpedia
 2013-AL-state_house-97-special,general,adline-clarke,Adline Clarke,Adline C. Clarke,D,,D,1270,,1,ballotpedia
 2013-AL-state_house-97-special,general,burton-leflore,Burton LeFlore,Burton LeFlore,O,Independent,O,104,,,ballotpedia
@@ -19,7 +20,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2013-CA-state_house-80-special,general,,Lincoln Pickard (write-in),Lincoln Pickard (write-in),O,Independent,O,140,,,ballotpedia
 2013-CA-state_senate-16-special,general,andy-vidak,Andy Vidak,Andy Vidak,R,,R,42224,,1,ballotpedia
 2013-CA-state_senate-16-special,general,leticia-perez,Leticia Perez,Leticia Perez,D,,D,39140,,,ballotpedia
-2013-CA-state_senate-26-special,general,holly-mitchell,Holly Mitchell,Holly Mitchell,D,,D,,,1,ballotpedia
+2013-CA-state_senate-26-special,primary,holly-mitchell,Holly Mitchell,Holly Mitchell,D,,D,19481,,1,state_election_office
+2013-CA-state_senate-26-special,primary,mervin-evans,Mervin Evans,Mervin Evans,D,,O,4579,,,state_election_office
 2013-CA-state_senate-32-special,general,norma-torres,Norma Torres,Norma Torres,D,,D,21251,,1,ballotpedia
 2013-CA-state_senate-32-special,general,paul-leon,Paul Leon,Paul Leon,R,,R,14432,,,ballotpedia
 2013-CA-state_senate-4-special,general,jim-nielsen,Jim Nielsen,Jim Nielsen,R,,R,97849,,1,ballotpedia
@@ -34,7 +36,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2013-FL-state_house-2-special,general,jeremy-lau,Jeremy Lau,Jeremy Lau,D,,D,8065,,,ballotpedia
 2013-FL-state_house-36-special,general,amanda-murphy,Amanda Murphy,Amanda Murphy,D,,D,9615,,1,ballotpedia
 2013-FL-state_house-36-special,general,bill-gunter,Bill Gunter,Bill Gunter,R,,R,9293,,,ballotpedia
-2013-GA-state_house-100-special,general,dewey-mcclain,Dewey McClain,Dewey McClain,D,,D,,,1,ballotpedia
+2013-GA-state_house-100-special,general,dewey-mcclain,Dewey McClain,Dewey McClain,D,,D,562,,1,state_election_office
 2013-GA-state_house-104-special,general,chuck-efstration,Chuck Efstration,Chuck Efstration,R,,R,1230,,1,ballotpedia
 2013-GA-state_house-104-special,general,teresa-cantrell,Teresa Cantrell,Teresa Cantrell,R,,O,675,,,ballotpedia
 2013-GA-state_house-127-special,general,brian-prince,Brian Prince,Brian Prince,D,,D,1444,,1,ballotpedia
@@ -75,6 +77,20 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2013-KY-state_senate-13-special,general,reggie-thomas,Reggie Thomas,Reggie Thomas,D,,D,4040,,1,ballotpedia
 2013-KY-state_senate-13-special,general,richard-moloney,Richard Moloney,Richard Moloney,O,Independent,O,2617,,,ballotpedia
 2013-KY-state_senate-13-special,general,michael-e-johnson-ky,Michael E. Johnson,Michael E. Johnson,R,,R,851,,,ballotpedia
+2013-LA-house-5-special,primary,neil-riser,Neil Riser,Neil Riser,R,,O,33045,,,wikipedia
+2013-LA-house-5-special,primary,vance-mcallister,Vance McAllister,Vance McAllister,R,,R,18389,,,wikipedia
+2013-LA-house-5-special,primary,jamie-mayo,Jamie Mayo,Jamie Mayo,D,,O,15318,,,wikipedia
+2013-LA-house-5-special,primary,clyde-holloway,Clyde Holloway,Clyde C. Holloway,R,,O,11250,,,wikipedia
+2013-LA-house-5-special,primary,robert-johnson-la,Robert Johnson,Robert Johnson,D,,O,9971,,,wikipedia
+2013-LA-house-5-special,primary,jay-morris,Jay Morris,Jay Morris,R,,O,7083,,,wikipedia
+2013-LA-house-5-special,primary,marcus-hunter,Marcus Hunter,Marcus Hunter,D,,O,3088,,,wikipedia
+2013-LA-house-5-special,primary,weldon-russell,Weldon Russell,Weldon Russell,D,,O,2554,,,wikipedia
+2013-LA-house-5-special,primary,henry-herford,Henry Herford,"Henry Herford, Jr.",O,,O,886,,,wikipedia
+2013-LA-house-5-special,primary,blake-weatherly,Blake Weatherly,Blake Weatherly,R,,O,517,,,wikipedia
+2013-LA-house-5-special,primary,eliot-barron,Eliot Barron,Eliot S. Barron,O,,O,492,,,wikipedia
+2013-LA-house-5-special,primary,peter-williams,Peter Williams,Peter Williams,O,,O,335,,,wikipedia
+2013-LA-house-5-special,primary,tom-gibbs,Tom Gibbs,Tom Gibbs,O,,O,324,,,wikipedia
+2013-LA-house-5-special,primary,s-b-a-zaitoon,S. B. A. Zaitoon,S. B. A. Zaitoon,O,,O,129,,,wikipedia
 2013-LA-house-5-special,runoff,vance-mcallister,Vance McAllister,Vance McAllister,R,Republican,R,54450,,1,wikipedia
 2013-LA-house-5-special,runoff,neil-riser,Neil Riser,Neil Riser,R,Republican,O,36840,,,wikipedia
 2013-LA-state_house-65-special,general,barry-ivey,Barry Ivey,Barry Ivey,R,,R,2202,,1,ballotpedia
@@ -83,7 +99,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2013-LA-state_house-79-special,general,jack-rizzuto,Jack Rizzuto,Jack Rizzuto,R,,O,1599,,,ballotpedia
 2013-LA-state_house-79-special,general,allison-bent-bowler,Allison Bent Bowler,Allison Bent Bowler,R,,O,447,,,ballotpedia
 2013-LA-state_house-79-special,general,paul-hankins-villalobos,Paul Hankins Villalobos,Paul Hankins Villalobos,R,,O,72,,,ballotpedia
-2013-LA-state_house-87-special,general,ebony-woodruff,Ebony Woodruff,Ebony Woodruff,D,,D,,,1,ballotpedia
+2013-LA-state_house-87-special,general,ebony-woodruff,Ebony Woodruff,Ebony Woodruff,D,,D,,,1,state_election_office
 2013-MA-house-5-special,general,katherine-clark,Katherine Clark,Katherine Clark,D,Democratic,D,40303,,1,wikipedia
 2013-MA-house-5-special,general,frank-addivinola,Frank Addivinola,Frank Addivinola,R,Republican,R,19328,,,wikipedia
 2013-MA-house-5-special,general,james-aulenti,James Aulenti,James Aulenti,O,Independent,O,996,,,wikipedia
@@ -106,7 +122,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2013-MA-state_house-28th_Middlesex-special,general,dennis-john-gianatassi,Dennis John Gianatassi,Dennis John Gianatassi,O,Independent,O,400,,,ballotpedia
 2013-MA-state_house-6th_Bristol-special,general,carole-fiola,Carole Fiola,Carole Fiola,D,,D,2908,,1,ballotpedia
 2013-MA-state_house-6th_Bristol-special,general,david-steinhof,David Steinhof,David L. Steinhof,R,,R,2564,,,ballotpedia
-2013-MA-state_house-8th_Suffolk-special,general,jay-livingstone,Jay Livingstone,Jay Livingstone,D,,D,,,1,ballotpedia
+2013-MA-state_house-8th_Suffolk-special,general,jay-livingstone,Jay Livingstone,Jay Livingstone,D,,D,5771,,1,state_election_office
+2013-MA-state_house-8th_Suffolk-special,general,,Other candidates,,O,,O,316,,,state_election_office
 2013-MA-state_senate-First_Suffolk-special,general,linda-dorcena-forry,Linda Dorcena Forry,Linda Dorcena Forry,D,,D,7863,,1,ballotpedia
 2013-MA-state_senate-First_Suffolk-special,general,joseph-anthony-ureneck,Joseph Anthony Ureneck,Joseph Anthony Ureneck,R,,R,1488,,,ballotpedia
 2013-MA-state_senate-Second_Hampden_and_Hampshire-special,general,donald-humason,Donald Humason,"Donald F. Humason, Jr.",R,,R,18128,,1,ballotpedia
@@ -134,6 +151,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2013-MO-house-8-special,general,,Other candidates,,O,,O,185,,,wikipedia
 2013-MO-state_house-157-special,general,mike-moon,Mike Moon,Mike Moon,R,,R,3668,,1,ballotpedia
 2013-MO-state_house-157-special,general,charles-dake,Charles Dake,Charles Dake,D,,D,2507,,,ballotpedia
+2013-MO-state_house-76-special,general,joshua-peters,Joshua Peters,Joshua Peters,D,,D,1744,,1,state_election_office
 2013-MS-state_house-11-special,runoff,lataisha-jackson,Lataisha Jackson,Lataisha M. Jackson,O,Independent,O,1488,,1,ballotpedia
 2013-MS-state_house-11-special,runoff,anderson-boothe,Anderson Boothe,Anderson Boothe,O,Independent,O,1037,,,ballotpedia
 2013-MS-state_house-110-special,runoff,jeramey-anderson,Jeramey Anderson,Jeramey Anderson,O,Independent,O,1473,,1,ballotpedia
@@ -429,10 +447,10 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2013-PA-state_house-95-special,general,kevin-schreiber,Kevin Schreiber,Kevin Schreiber,D,,D,3460,,1,ballotpedia
 2013-PA-state_house-95-special,general,bryan-tate,Bryan Tate,Bryan Tate,R,,R,2520,,,ballotpedia
 2013-PA-state_house-95-special,general,bill-swartz,Bill Swartz,Bill Swartz,O,Green,O,521,,,ballotpedia
-2013-SC-house-1-special,general,mark-sanford,Mark Sanford,Mark Sanford,R,Republican,R,77600,,1,wikipedia
-2013-SC-house-1-special,general,elizabeth-colbert-busch,Elizabeth Colbert Busch,Elizabeth Colbert Busch,D,Democratic,D,64961,,,wikipedia
-2013-SC-house-1-special,general,eugene-platt,Eugene Platt,Eugene Platt,O,Green,O,690,,,wikipedia
-2013-SC-house-1-special,general,,Other candidates,,O,,O,384,,,wikipedia
+2013-SC-house-1-special,general,mark-sanford,Mark Sanford,Mark Sanford,R,Republican,R,77600,,1,state_election_office
+2013-SC-house-1-special,general,elizabeth-colbert-busch,Elizabeth Colbert Busch,Elizabeth Colbert Busch,D,Democratic,D,64961,,,state_election_office
+2013-SC-house-1-special,general,eugene-platt,Eugene Platt,Eugene Platt,O,Green,O,690,,,state_election_office
+2013-SC-house-1-special,general,,Other candidates,,O,,O,384,,,state_election_office
 2013-SC-state_house-17-special,general,mike-burns,Mike Burns,Mike Burns,R,,R,805,,1,ballotpedia
 2013-SC-state_house-93-special,general,russell-ott,Russell Ott,Russell L. Ott,D,,D,1859,,1,ballotpedia
 2013-SC-state_house-93-special,general,charles-stoudemire,Charles Stoudemire,Charles H. Stoudemire Jr.,R,,R,944,,,ballotpedia
@@ -440,11 +458,25 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2013-SC-state_senate-42-special,general,billy-shuman,Billy Shuman,Billy Shuman,R,,R,1496,,,ballotpedia
 2013-SC-state_senate-42-special,general,alex-thornton,Alex Thornton,Alex Thornton,O,Libertarian,O,98,,,ballotpedia
 2013-SC-state_senate-42-special,general,rodney-travis,Rodney Travis,Rodney Travis,O,Libertarian,O,5,,,ballotpedia
-2013-TN-state_house-91-special,general,raumesh-akbari,Raumesh Akbari,Raumesh Akbari,D,,D,,,1,ballotpedia
-2013-TX-state_house-50-special,runoff,celia-israel,Celia Israel,Celia Israel,D,,D,6275,,1,ballotpedia
-2013-TX-state_house-50-special,runoff,mike-vandewalle,Mike Vandewalle,Mike VanDeWalle,R,,R,4245,,,ballotpedia
-2013-TX-state_senate-6-special,runoff,sylvia-garcia,Sylvia Garcia,Sylvia Garcia,D,,D,9595,,1,ballotpedia
-2013-TX-state_senate-6-special,runoff,carol-alvarado,Carol Alvarado,Carol Alvarado,D,,O,8546,,,ballotpedia
+2013-TN-state_house-91-special,general,raumesh-akbari,Raumesh Akbari,Raumesh Akbari,D,,D,3088,,1,state_election_office
+2013-TN-state_house-91-special,general,jim-tomasik,Jim Tomasik,Jim Tomasik,O,Party not legible in the county report,O,370,,,state_election_office
+2013-TN-state_house-91-special,general,,Other candidates,,O,,O,16,,,state_election_office
+2013-TX-state_house-50-special,general,mike-vandewalle,Mike Vandewalle,Mike VanDeWalle,R,,R,5853,,,state_election_office
+2013-TX-state_house-50-special,general,celia-israel,Celia Israel,Celia Israel,D,,D,4755,,,state_election_office
+2013-TX-state_house-50-special,general,jade-chang-sheppard,Jade Chang Sheppard,Jade Chang Sheppard,D,,O,2335,,,state_election_office
+2013-TX-state_house-50-special,general,rico-reyes,Rico Reyes,Rico Reyes,D,,O,1993,,,state_election_office
+2013-TX-state_house-50-special,runoff,celia-israel,Celia Israel,Celia Israel,D,,D,6275,,1,state_election_office
+2013-TX-state_house-50-special,runoff,mike-vandewalle,Mike Vandewalle,Mike VanDeWalle,R,,R,4245,,,state_election_office
+2013-TX-state_senate-6-special,general,sylvia-garcia,Sylvia Garcia,Sylvia Garcia,D,,D,7424,,,state_election_office
+2013-TX-state_senate-6-special,general,carol-alvarado,Carol Alvarado,Carol Alvarado,D,,O,6813,,,state_election_office
+2013-TX-state_senate-6-special,general,r-w-bray,R. W. Bray,R.W. Bray,R,,O,1015,,,state_election_office
+2013-TX-state_senate-6-special,general,dorothy-olmos,Dorothy Olmos,Dorothy Olmos,R,,O,461,,,state_election_office
+2013-TX-state_senate-6-special,general,joaquin-martinez,Joaquin Martinez,Joaquin Martinez,D,,O,405,,,state_election_office
+2013-TX-state_senate-6-special,general,rudy-reyes,Rudy Reyes,"Rodolfo ""Rudy"" Reyes",O,Independent,O,125,,,state_election_office
+2013-TX-state_senate-6-special,general,maria-selva,Maria Selva,Maria Selva,O,Green,O,73,,,state_election_office
+2013-TX-state_senate-6-special,general,susan-delgado,Susan Delgado,Susan Delgado,D,,O,53,,,state_election_office
+2013-TX-state_senate-6-special,runoff,sylvia-garcia,Sylvia Garcia,Sylvia Garcia,D,,D,9595,,1,state_election_office
+2013-TX-state_senate-6-special,runoff,carol-alvarado,Carol Alvarado,Carol Alvarado,D,,O,8546,,,state_election_office
 2013-VA-attorney_general,general,mark-herring,Mark Herring,Mark Herring,D,,D,1103777,,1,wikipedia
 2013-VA-attorney_general,general,mark-obenshain,Mark Obenshain,Mark Obenshain,R,,R,1103612,,,wikipedia
 2013-VA-attorney_general,general,,Other candidates,,O,,O,4892,,,wikipedia
@@ -611,7 +643,9 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2013-VA-state_house-98,general,keith-hodges,Keith Hodges,M. Keith Hodges,R,,R,17960,1,1,klarner_slers
 2013-VA-state_house-98,general,geneva-love-putt,Geneva Love Putt,Geneva Love Putt,O,,O,5756,,,klarner_slers
 2013-VA-state_house-99,general,margaret-bevans-ransone,Margaret Bevans Ransone,Margaret Bevans Ransone,R,,R,17839,1,1,klarner_slers
-2013-VA-state_senate-14-special,general,john-cosgrove,John Cosgrove,John Cosgrove,R,,R,,,1,ballotpedia
+2013-VA-state_senate-14-special,general,john-cosgrove,John Cosgrove,John Cosgrove,R,,R,2254,,1,state_election_office
+2013-VA-state_senate-14-special,general,kerry-brian-holmes,Kerry Brian Holmes,Kerry Brian Holmes,D,,D,228,,,state_election_office
+2013-VA-state_senate-14-special,general,,Other candidates,,O,,O,81,,,state_election_office
 2013-WA-state_senate-26-special,general,jan-angel,Jan Angel,Jan Angel,R,,R,24112,,1,ballotpedia
 2013-WA-state_senate-26-special,general,nathan-schlicher,Nathan Schlicher,Nathan Schlicher,D,,D,22192,1,,ballotpedia
 2013-WA-state_senate-7-special,general,brian-dansel,Brian Dansel,Brian Dansel,R,,R,18873,,1,ballotpedia
@@ -625,4 +659,5 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2013-WI-state_house-69-special,general,tim-swiggum,Tim Swiggum,Tim Swiggum,O,Putting People Ahead of Politics,O,607,,,ballotpedia
 2013-WI-state_house-82-special,general,ken-skowronski,Ken Skowronski,Ken Skowronski,R,,R,3974,,1,ballotpedia
 2013-WI-state_house-82-special,general,john-hermes,John Hermes,John R. Hermes,D,,D,2211,,,ballotpedia
-2013-WI-state_house-98-special,general,adam-neylon,Adam Neylon,Adam Neylon,R,,R,,,1,ballotpedia
+2013-WI-state_house-98-special,general,adam-neylon,Adam Neylon,Adam Neylon,R,,R,6006,,1,state_election_office
+2013-WI-state_house-98-special,general,,Other candidates,,O,,O,41,,,state_election_office

@@ -535,6 +535,18 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2020-CA-house-24,general,andy-caldwell,Andy Caldwell,Andy Caldwell,R,,R,149781,,,site_files_2026-12
 2020-CA-house-25,general,christy-smith,Christy Smith,Christy Smith,D,,D,169305,,,site_files_2026-12
 2020-CA-house-25,general,mike-garcia,Mike Garcia,Mike Garcia,R,,R,169638,1,1,site_files_2026-12
+2020-CA-house-25-special,primary,christy-smith,Christy Smith,Christy Smith,D,,D,58920,,,state_election_office
+2020-CA-house-25-special,primary,mike-garcia,Mike Garcia,Mike Garcia,R,,R,41365,,,state_election_office
+2020-CA-house-25-special,primary,steve-knight,Steve Knight,Steve Knight,R,,O,27911,,,state_election_office
+2020-CA-house-25-special,primary,cenk-uygur,Cenk Uygur,Cenk Uygur,D,,O,10699,,,state_election_office
+2020-CA-house-25-special,primary,anibal-valdez-ortega,Aníbal Valdéz-Ortega,Aníbal Valdéz-Ortega,D,,O,7473,,,state_election_office
+2020-CA-house-25-special,primary,courtney-lackey,Courtney Lackey,Courtney Lackey,R,,O,3100,,,state_election_office
+2020-CA-house-25-special,primary,robert-cooper,Robert Cooper,Robert Cooper III,D,,O,2986,,,state_election_office
+2020-CA-house-25-special,primary,david-lozano,David Lozano,David Lozano,R,,O,2775,,,state_election_office
+2020-CA-house-25-special,primary,daniel-mercuri,Daniel Mercuri,Daniel Mercuri,R,,O,2567,,,state_election_office
+2020-CA-house-25-special,primary,kenneth-jenks,Kenneth Jenks,Kenneth Jenks,R,,O,2549,,,state_election_office
+2020-CA-house-25-special,primary,getro-elize,Getro Elize,Getro F. Elize,D,,O,1434,,,state_election_office
+2020-CA-house-25-special,primary,david-rudnick,David Rudnick,F. David Rudnick,D,,O,1100,,,state_election_office
 2020-CA-house-25-special,runoff,mike-garcia,Mike Garcia,Mike Garcia,R,Republican,R,95667,,1,wikipedia
 2020-CA-house-25-special,runoff,christy-smith,Christy Smith,Christy Smith,D,Democratic,D,78721,,,wikipedia
 2020-CA-house-26,general,julia-brownley,Julia Brownley,Julia Brownley,D,,D,208856,1,1,site_files_2026-12
@@ -1815,6 +1827,13 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2020-GA-house-4,general,johsie-cruz-ezammudeen,Johsie Cruz Ezammudeen,Johsie Cruz Ezammudeen,R,,R,69393,,,site_files_2026-12
 2020-GA-house-5,general,nikema-williams,Nikema Williams,Nikema Williams,D,,D,301857,,1,site_files_2026-12
 2020-GA-house-5,general,angela-stanton-king,Angela Stanton-King,Angela Stanton-King,R,,R,52646,,,site_files_2026-12
+2020-GA-house-5-special,general,kwanza-hall,Kwanza Hall,Kwanza Hall,D,,D,11104,,,wikipedia
+2020-GA-house-5-special,general,robert-michael-franklin,Robert Michael Franklin,Robert Michael Franklin Jr.,D,,O,9987,,,wikipedia
+2020-GA-house-5-special,general,mable-thomas,Mable Thomas,Mable Thomas,D,,O,6692,,,wikipedia
+2020-GA-house-5-special,general,keisha-waites,Keisha Waites,Keisha Waites,D,,O,4255,,,wikipedia
+2020-GA-house-5-special,general,barrington-martin,Barrington Martin,Barrington Martin II,D,,O,1944,,,wikipedia
+2020-GA-house-5-special,general,chase-oliver,Chase Oliver,Chase Oliver,O,,O,712,,,wikipedia
+2020-GA-house-5-special,general,steven-muhammad,Steven Muhammad,Steven Muhammad,O,,O,282,,,wikipedia
 2020-GA-house-5-special,runoff,kwanza-hall,Kwanza Hall,Kwanza Hall,D,Democratic,D,13450,,1,wikipedia
 2020-GA-house-5-special,runoff,robert-michael-franklin,Robert Michael Franklin,Robert Michael Franklin Jr.,D,Democratic,O,11332,,,wikipedia
 2020-GA-house-6,general,lucy-mcbath,Lucy McBath,Lucy McBath,D,,D,216775,1,1,site_files_2026-12
@@ -1832,6 +1851,9 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2020-GA-public_service_commission-District_1,general,robert-bryant,Robert Bryant,Robert Bryant,D,,D,2255325,,,medsl
 2020-GA-public_service_commission-District_1,general,jason-shaw,Jason Shaw,Jason Shaw,R,,R,2445181,,1,medsl
 2020-GA-public_service_commission-District_1,general,,Other candidates,,O,,O,179011,,,medsl
+2020-GA-public_service_commission-District_4,general,bubba-mcdonald,Bubba McDonald,Lauren 'Bubba' McDonald,R,,R,2415248,,,state_election_office
+2020-GA-public_service_commission-District_4,general,daniel-blackman,Daniel Blackman,Daniel Blackman,D,,D,2272969,,,state_election_office
+2020-GA-public_service_commission-District_4,general,nathan-wilson,Nathan Wilson,Nathan Wilson,L,Libertarian,O,151196,,,state_election_office
 2020-GA-public_service_commission-District_4,runoff,daniel-blackman,Daniel Blackman,Daniel Blackman,D,,D,2200962,,,vest
 2020-GA-public_service_commission-District_4,runoff,bubba-mcdonald,Bubba McDonald,Lauren 'Bubba' McDonald,R,,R,2234689,,1,vest
 2020-GA-senate,general,david-perdue,David Perdue,David Perdue,R,,R,2462617,1,,mit_precinct_returns
@@ -3846,6 +3868,12 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2020-LA-senate,general,jamar-montgomery,Jamar Montgomery,Jamar Montgomery,I,No party,O,5804,,,la_sos
 2020-LA-senate,general,reno-jean-daret,Reno Jean Daret,Reno Jean Daret III,I,No party,O,3954,,,la_sos
 2020-LA-senate,general,xan-john,Xan John,Xan John,O,,O,2813,,,la_sos
+2020-LA-state_house-54-special,primary,joe-orgeron,Joe Orgeron,Joseph Orgeron,R,,R,4040,,1,state_election_office
+2020-LA-state_house-54-special,primary,james-cantrelle,James Cantrelle,James Cantrelle,R,,O,1450,,,state_election_office
+2020-LA-state_house-54-special,primary,donny-lerille,Donny Lerille,Donny Lerille,R,,O,808,,,state_election_office
+2020-LA-state_house-54-special,primary,kevin-duet,Kevin Duet,Kevin Duet,R,,O,691,,,state_election_office
+2020-LA-state_house-54-special,primary,phil-gilligan,Phil Gilligan,Phil Gilligan,R,,O,242,,,state_election_office
+2020-LA-state_house-54-special,primary,dave-carskadon,Dave Carskadon,Dave Carskadon,R,,O,175,,,state_election_office
 2020-MA-house-1,general,richard-neal,Richard Neal,Richard Neal,D,,D,275376,1,1,site_files_2026-12
 2020-MA-house-1,general,,Other candidates,,O,,O,9956,,,site_files_2026-12
 2020-MA-house-2,general,james-mcgovern,James McGovern,James McGovern,D,,D,249854,1,1,site_files_2026-12
@@ -10420,6 +10448,12 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2020-TX-state_senate-28,general,charles-perry,Charles Perry,Charles Perry,R,,R,248025,1,1,klarner_slers
 2020-TX-state_senate-29,general,cesar-blanco,César Blanco,Cesar J. Blanco,D,,D,176360,,1,klarner_slers
 2020-TX-state_senate-29,general,bethany-hatch,Bethany Hatch,Bethany Hatch,R,,R,85619,,,klarner_slers
+2020-TX-state_senate-30-special,general,shelley-luther,Shelley Luther,Shelley Luther,R,,O,22242,,,state_election_office
+2020-TX-state_senate-30-special,general,drew-springer,Drew Springer,Drew Springer,R,,R,22127,,,state_election_office
+2020-TX-state_senate-30-special,general,jacob-minter,Jacob Minter,Jacob Minter,D,,O,14825,,,state_election_office
+2020-TX-state_senate-30-special,general,chris-watts,Chris Watts,Chris Watts,R,,O,4321,,,state_election_office
+2020-TX-state_senate-30-special,general,craig-carter,Craig Carter,Craig Carter,R,,O,3448,,,state_election_office
+2020-TX-state_senate-30-special,general,andy-hopper,Andy Hopper,Andy Hopper,R,,O,2456,,,state_election_office
 2020-TX-state_senate-30-special,runoff,drew-springer,Drew Springer,Drew Springer,R,,R,32761,,1,ballotpedia
 2020-TX-state_senate-30-special,runoff,shelley-luther,Shelley Luther,Shelley Luther,R,,O,25235,,,ballotpedia
 2020-TX-state_senate-4,general,brandon-creighton,Brandon Creighton,Brandon Creighton,R,,R,281105,1,1,klarner_slers
@@ -11318,9 +11352,9 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2020-WI-house-6,general,glenn-grothman,Glenn Grothman,Glenn Grothman,R,,R,238874,1,1,site_files_2026-12
 2020-WI-house-7,general,tricia-zunker,Tricia Zunker,Tricia Zunker,D,,D,162741,,,site_files_2026-12
 2020-WI-house-7,general,tom-tiffany,Tom Tiffany,Tom Tiffany,R,,R,252048,1,1,site_files_2026-12
-2020-WI-house-7-special,general,tom-tiffany,Tom Tiffany,Tom Tiffany,R,Republican,R,109594,,1,wikipedia
-2020-WI-house-7-special,general,tricia-zunker,Tricia Zunker,Tricia Zunker,D,Democratic,D,81955,,,wikipedia
-2020-WI-house-7-special,general,,Other candidates,,O,,O,171,,,wikipedia
+2020-WI-house-7-special,general,tom-tiffany,Tom Tiffany,Tom Tiffany,R,Republican,R,109498,,1,state_election_office
+2020-WI-house-7-special,general,tricia-zunker,Tricia Zunker,Tricia Zunker,D,Democratic,D,82135,,,state_election_office
+2020-WI-house-7-special,general,,Other candidates,,O,,O,87,,,state_election_office
 2020-WI-house-8,general,amanda-stuck,Amanda Stuck,Amanda Stuck,D,,D,149558,,,site_files_2026-12
 2020-WI-house-8,general,mike-gallagher,Mike Gallagher,Mike Gallagher,R,,R,268173,1,1,site_files_2026-12
 2020-WI-president,general,joe-biden,Joe Biden,Joe Biden,D,,D,1630866,,1,site_files_2026-12

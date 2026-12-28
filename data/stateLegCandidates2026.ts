@@ -221,7 +221,7 @@ export const stateLegCandidates2026: Record<string, Partial<Record<Chamber, Reco
       "partyLabel": "Nonpartisan"
      },
      {
-      "name": "Russell Wyatt",
+      "name": "Russell O. Wyatt",
       "party": "O",
       "partyLabel": "Undeclared"
      }

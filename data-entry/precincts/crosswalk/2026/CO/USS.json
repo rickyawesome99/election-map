@@ -1,0 +1,22 @@
+{
+ "year": 2026,
+ "st": "CO",
+ "office": "USS",
+ "builder": "build_results_medsl",
+ "variant": "",
+ "src": "official-2026",
+ "written": "2026-12-28T00:02:22Z",
+ "rounding": "each side to its rounded total by largest remainder",
+ "first_pid": 8000001,
+ "n": 3235,
+ "shapes": 3235,
+ "shapes_are_base": true,
+ "shape_source": "base precincts, by name",
+ "basis": "slot",
+ "rows": {
+  "units": 9588,
+  "spread": 3945,
+  "unit_names": 3225,
+  "built": 3190
+ }
+}

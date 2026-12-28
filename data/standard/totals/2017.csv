@@ -2,9 +2,33 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2017-AL-senate-special,general,doug-jones,Doug Jones,Doug Jones,D,,D,673896,,1,wikipedia
 2017-AL-senate-special,general,roy-moore,Roy Moore,Roy Moore,R,,R,651972,,,wikipedia
 2017-AL-senate-special,general,,Other candidates,,O,,O,22852,,,wikipedia
+2017-AL-state_house-58-special,general,rolanda-hollis,Rolanda Hollis,Rolanda Hollis,D,,D,,,1,ballotpedia
 2017-AL-state_house-67-special,general,prince-chestnut,Prince Chestnut,Prince Chestnut,D,,D,2898,,1,ballotpedia
 2017-AL-state_house-67-special,general,toby-gorden,Toby Gorden,Toby Gorden,O,Independent,O,156,,,ballotpedia
 2017-AL-state_house-67-special,general,,Other candidates,,O,,O,2,,,ballotpedia
+2017-CA-house-34-special,primary,jimmy-gomez,Jimmy Gomez,Jimmy Gomez,D,,D,10728,,,wikipedia
+2017-CA-house-34-special,primary,robert-lee-ahn,Robert Lee Ahn,Robert Lee Ahn,D,,O,9415,,,wikipedia
+2017-CA-house-34-special,primary,maria-cabildo,Maria Cabildo,Maria Cabildo,D,,O,4259,,,wikipedia
+2017-CA-house-34-special,primary,sara-hernandez,Sara Hernandez,Sara Hernandez,D,,O,2358,,,wikipedia
+2017-CA-house-34-special,primary,arturo-carmona,Arturo Carmona,Arturo Carmona,D,,O,2205,,,wikipedia
+2017-CA-house-34-special,primary,wendy-carrillo,Wendy Carrillo,Wendy Carrillo,D,,O,2195,,,wikipedia
+2017-CA-house-34-special,primary,kenneth-mejia,Kenneth Mejia,Kenneth Mejia,O,,O,1964,,,wikipedia
+2017-CA-house-34-special,primary,yolie-flores,Yolie Flores,Yolie Flores,D,,O,1368,,,wikipedia
+2017-CA-house-34-special,primary,william-morrison,William Morrison,William Morrison,R,,O,1360,,,wikipedia
+2017-CA-house-34-special,primary,tracy-van-houten,Tracy Van Houten,Tracy Van Houten,D,,O,1042,,,wikipedia
+2017-CA-house-34-special,primary,alejandra-campoverdi,Alejandra Campoverdi,Alejandra Campoverdi,D,,O,1001,,,wikipedia
+2017-CA-house-34-special,primary,vanessa-aramayo,Vanessa Aramayo,Vanessa L. Aramayo,D,,O,853,,,wikipedia
+2017-CA-house-34-special,primary,sandra-mendoza,Sandra Mendoza,Sandra Mendoza,D,,O,674,,,wikipedia
+2017-CA-house-34-special,primary,steven-mac,Steven Mac,Steven Mac,D,,O,663,,,wikipedia
+2017-CA-house-34-special,primary,raymond-meza,Raymond Meza,Raymond Meza,D,,O,509,,,wikipedia
+2017-CA-house-34-special,primary,mark-edward-padilla,Mark Edward Padilla,Mark Edward Padilla,O,,O,427,,,wikipedia
+2017-CA-house-34-special,primary,ricky-de-la-fuente,Ricky De La Fuente,Ricky De La Fuente,D,,O,331,,,wikipedia
+2017-CA-house-34-special,primary,angela-mcardle,Angela McArdle,Angela E. McArdle,O,,O,319,,,wikipedia
+2017-CA-house-34-special,primary,adrienne-nicole-edwards,Adrienne Nicole Edwards,Adrienne Nicole Edwards,D,,O,182,,,wikipedia
+2017-CA-house-34-special,primary,richard-joseph-sullivan,Richard Joseph Sullivan,Richard Joseph Sullivan,D,,O,155,,,wikipedia
+2017-CA-house-34-special,primary,armando-sotomayor,Armando Sotomayor,Armando Sotomayor,D,,O,118,,,wikipedia
+2017-CA-house-34-special,primary,tenaya-wallace,Tenaya Wallace,Tenaya Wallace,D,,O,103,,,wikipedia
+2017-CA-house-34-special,primary,melissa-garza,Melissa Garza,Melissa Garza,D,,O,79,,,wikipedia
 2017-CA-house-34-special,runoff,jimmy-gomez,Jimmy Gomez,Jimmy Gomez,D,Democratic,D,25569,,1,wikipedia
 2017-CA-house-34-special,runoff,robert-lee-ahn,Robert Lee Ahn,Robert Lee Ahn,D,Democratic,O,17610,,,wikipedia
 2017-CA-state_house-51-special,general,wendy-carrillo,Wendy Carrillo,Wendy Carrillo,D,,D,11100,,1,ballotpedia
@@ -37,6 +61,24 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2017-FL-state_senate-40-special,general,annette-taddeo,Annette Taddeo,Annette Taddeo,D,,D,22656,,1,ballotpedia
 2017-FL-state_senate-40-special,general,jose-felix-diaz,Jose Felix Diaz,Jose Felix Diaz,R,,R,20987,,,ballotpedia
 2017-FL-state_senate-40-special,general,christian-schlaerth,Christian Schlaerth,Christian Schlaerth,O,Independent,O,820,,,ballotpedia
+2017-GA-house-6-special,general,jon-ossoff,Jon Ossoff,Jon Ossoff,D,,D,92673,,,wikipedia
+2017-GA-house-6-special,general,karen-handel,Karen Handel,Karen Handel,R,,R,38071,,,wikipedia
+2017-GA-house-6-special,general,bob-gray,Bob Gray,Bob Gray,R,,O,20802,,,wikipedia
+2017-GA-house-6-special,general,dan-moody,Dan Moody,Dan Moody,R,,O,17028,,,wikipedia
+2017-GA-house-6-special,general,judson-hill,Judson Hill,Judson Hill,R,,O,16870,,,wikipedia
+2017-GA-house-6-special,general,kurt-wilson,Kurt Wilson,Kurt Wilson,R,,O,1820,,,wikipedia
+2017-GA-house-6-special,general,david-abroms,David Abroms,David Abroms,R,,O,1639,,,wikipedia
+2017-GA-house-6-special,general,ragin-edwards,Ragin Edwards,Ragin Edwards,D,,O,504,,,wikipedia
+2017-GA-house-6-special,general,ron-slotin,Ron Slotin,Ron Slotin,D,,O,491,,,wikipedia
+2017-GA-house-6-special,general,bruce-levell,Bruce Levell,Bruce Levell,R,,O,455,,,wikipedia
+2017-GA-house-6-special,general,mohammad-ali-bhuiyan,Mohammad Ali Bhuiyan,Mohammad Ali Bhuiyan,R,,O,415,,,wikipedia
+2017-GA-house-6-special,general,keith-grawert,Keith Grawert,Keith Grawert,R,,O,415,,,wikipedia
+2017-GA-house-6-special,general,amy-kremer,Amy Kremer,Amy Kremer,R,,O,351,,,wikipedia
+2017-GA-house-6-special,general,william-llop,William Llop,William Llop,R,,O,326,,,wikipedia
+2017-GA-house-6-special,general,rebecca-quigg,Rebecca Quigg,Rebecca Quigg,D,,O,304,,,wikipedia
+2017-GA-house-6-special,general,richard-keatley,Richard Keatley,Richard Keatley,D,,O,229,,,wikipedia
+2017-GA-house-6-special,general,alexander-hernandez,Alexander Hernandez,Alexander Hernandez,O,,O,121,,,wikipedia
+2017-GA-house-6-special,general,andre-pollard,Andre Pollard,Andre Pollard,O,,O,55,,,wikipedia
 2017-GA-house-6-special,runoff,karen-handel,Karen Handel,Karen Handel,R,Republican,R,134799,,1,wikipedia
 2017-GA-house-6-special,runoff,jon-ossoff,Jon Ossoff,Jon Ossoff,D,Democratic,D,125517,,,wikipedia
 2017-GA-state_house-117-special,general,deborah-gonzalez,Deborah Gonzalez,Deborah Gonzalez,D,,D,3999,,1,ballotpedia
@@ -56,6 +98,14 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2017-GA-state_house-60-special,runoff,de-andre-pickett,De'Andre Pickett,De'Andre S. Pickett,D,,O,1995,,,ballotpedia
 2017-GA-state_house-89-special,runoff,bee-nguyen,Bee Nguyen,Bee Nguyen,D,,D,4586,,1,ballotpedia
 2017-GA-state_house-89-special,runoff,sachin-varghese,Sachin Varghese,Sachin Varghese,D,,O,4159,,,ballotpedia
+2017-GA-state_senate-32-special,general,christine-triebsch,Christine Triebsch,Christine Triebsch,D,,D,14199,,,state_election_office
+2017-GA-state_senate-32-special,general,kay-kirkpatrick,Kay Kirkpatrick,Kay Kirkpatrick,R,,R,12369,,,state_election_office
+2017-GA-state_senate-32-special,general,roy-daniels,Roy Daniels,Roy Daniels,R,,O,8912,,,state_election_office
+2017-GA-state_senate-32-special,general,gus-makris,Gus Makris,Gus Makris,R,,O,5969,,,state_election_office
+2017-GA-state_senate-32-special,general,matt-campbell-ga,Matt Campbell,Matt Campbell,R,,O,5858,,,state_election_office
+2017-GA-state_senate-32-special,general,bob-wiskind,Bob Wiskind,Bob Wiskind,D,,O,5097,,,state_election_office
+2017-GA-state_senate-32-special,general,exton-howard,Exton Howard,Exton Howard,D,,O,4063,,,state_election_office
+2017-GA-state_senate-32-special,general,hamilton-beck,Hamilton Beck,Hamilton Beck,R,,O,2168,,,state_election_office
 2017-GA-state_senate-32-special,runoff,kay-kirkpatrick,Kay Kirkpatrick,Kay Kirkpatrick,R,,R,18619,,1,ballotpedia
 2017-GA-state_senate-32-special,runoff,christine-triebsch,Christine Triebsch,Christine Triebsch,D,,D,14057,,,ballotpedia
 2017-GA-state_senate-39-special,runoff,nikema-williams,Nikema Williams,Nikema Williams,D,,D,11522,,1,ballotpedia
@@ -93,8 +143,12 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2017-LA-state_house-77-special,general,casey-revere,Casey Revere,Casey Revere,R,,O,1494,,,la_sos
 2017-LA-state_house-77-special,runoff,mark-wright-la,Mark Wright,Mark Wright,R,,R,4368,,1,la_sos
 2017-LA-state_house-77-special,runoff,rob-maness,Rob Maness,Rob Maness,R,,O,3154,,,la_sos
-2017-LA-state_house-8-special,runoff,raymond-crews,Raymond Crews,Raymond Crews,R,,R,3845,,1,ballotpedia
-2017-LA-state_house-8-special,runoff,robbie-gatti,Robbie Gatti,Robbie Gatti Jr.,R,,O,2150,,,ballotpedia
+2017-LA-state_house-8-special,general,raymond-crews,Raymond Crews,Raymond Crews,R,,R,2144,,,la_sos
+2017-LA-state_house-8-special,general,robbie-gatti,Robbie Gatti,Robbie Gatti Jr.,R,,O,1947,,,la_sos
+2017-LA-state_house-8-special,general,duke-lowrie,Duke Lowrie,"Michael ""Duke"" Lowrie",R,,O,806,,,la_sos
+2017-LA-state_house-8-special,general,patrick-harrington,Patrick Harrington,Patrick J. Harrington,R,,O,298,,,la_sos
+2017-LA-state_house-8-special,runoff,raymond-crews,Raymond Crews,Raymond Crews,R,,R,3845,,1,la_sos
+2017-LA-state_house-8-special,runoff,robbie-gatti,Robbie Gatti,Robbie Gatti Jr.,R,,O,2150,,,la_sos
 2017-LA-state_house-92-special,general,joe-stagni,Joe Stagni,Joe Stagni,R,,R,1775,,1,ballotpedia
 2017-LA-state_house-92-special,general,gisela-chevalier,Gisela Chevalier,Gisela Chevalier,R,,O,320,,,ballotpedia
 2017-LA-state_house-92-special,general,chuck-toney,Chuck Toney,Chuck Toney,D,,D,312,,,ballotpedia
@@ -113,6 +167,12 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2017-LA-state_senate-2-special,general,willie-massey-farve,Willie Massey-Farve,Willie Massey-Farve,O,Nonpartisan,O,54,,,la_sos
 2017-LA-state_senate-2-special,runoff,ed-price,Ed Price,"Edward ""Ed"" Price",D,,D,9224,,1,la_sos
 2017-LA-state_senate-2-special,runoff,warren-harang,Warren Harang,Warren Harang III,D,,O,5507,,,la_sos
+2017-LA-treasurer-special,primary,derrick-edwards,Derrick Edwards,Derrick Edwards,D,,D,125503,,,la_sos
+2017-LA-treasurer-special,primary,john-schroder,John Schroder,John Schroder,R,,R,96440,,,la_sos
+2017-LA-treasurer-special,primary,angele-davis,Angele Davis,Angele Davis,R,,O,86880,,,la_sos
+2017-LA-treasurer-special,primary,neil-riser,Neil Riser,Neil Riser,R,,O,72792,,,la_sos
+2017-LA-treasurer-special,primary,terry-hughes,Terry Hughes,Terry Hughes,R,,O,11117,,,la_sos
+2017-LA-treasurer-special,primary,joseph-little,Joseph Little,Joseph D. Little,L,Libertarian,O,8767,,,la_sos
 2017-LA-treasurer-special,runoff,derrick-edwards,Derrick Edwards,Derrick Edwards,D,,D,165271,,,la_sos
 2017-LA-treasurer-special,runoff,john-schroder,John Schroder,John Schroder,R,,R,208144,,1,la_sos
 2017-MA-state_house-1st_Berkshire-special,general,john-barrett,John Barrett,John Barrett III,D,,D,4976,,1,ballotpedia
@@ -447,6 +507,10 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2017-NJ-state_senate-8,general,george-youngkin,George Youngkin,George B. Youngkin,D,,D,28158,,,klarner_slers
 2017-NJ-state_senate-9,general,christopher-connors,Christopher Connors,Christopher J. Connors,R,,R,41438,1,1,klarner_slers
 2017-NJ-state_senate-9,general,brian-corley-white,Brian Corley White,Brian Corley White,D,,D,22717,,,klarner_slers
+2017-NY-state_house-27-special,general,daniel-rosenthal,Daniel Rosenthal,Daniel Rosenthal,D,,D,10248,,1,state_election_office
+2017-NY-state_house-27-special,general,,Other candidates,,O,,O,152,,,state_election_office
+2017-NY-state_house-71-special,general,al-taylor,Al Taylor,Al Taylor,D,"Democratic, Working Families",D,17826,,1,state_election_office
+2017-NY-state_house-71-special,general,,Other candidates,,O,,O,106,,,state_election_office
 2017-NY-state_house-9-special,general,christine-pellegrino,Christine Pellegrino,Christine Pellegrino,D,,D,5324,,1,ballotpedia
 2017-NY-state_house-9-special,general,thomas-gargiulo,Thomas Gargiulo,Thomas Gargiulo,R,,R,3181,,,ballotpedia
 2017-NY-state_house-9-special,general,thomas-gargiulo,Thomas Gargiulo,Thomas Gargiulo,O,Conservative,R,867,,,ballotpedia
@@ -492,21 +556,23 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2017-RI-state_senate-13-special,general,michael-warren-smith,Michael Warren Smith,Michael Smith,R,,R,1309,,,ballotpedia
 2017-RI-state_senate-13-special,general,kimberly-ripoli,Kimberly Ripoli,Kimberly Ripoli,O,Independent,O,74,,,ballotpedia
 2017-RI-state_senate-13-special,general,gregory-larson,Gregory Larson,Gregory Larson,O,Green,O,18,,,ballotpedia
-2017-SC-house-5-special,general,ralph-norman,Ralph Norman,Ralph Norman,R,Republican,R,45076,,1,wikipedia
-2017-SC-house-5-special,general,archie-parnell,Archie Parnell,Archie Parnell,D,Democratic,D,42341,,,wikipedia
-2017-SC-house-5-special,general,josh-thornton,Josh Thornton,Josh Thornton,O,American,O,319,,,wikipedia
-2017-SC-house-5-special,general,victor-kocher,Victor Kocher,Victor Kocher,O,Libertarian,O,273,,,wikipedia
-2017-SC-house-5-special,general,david-kulma,David Kulma,David Kulma,O,Green,O,242,,,wikipedia
-2017-SC-house-5-special,general,,Write-in,Write-in,O,Write-in candidate,O,65,,,wikipedia
+2017-SC-house-5-special,general,ralph-norman,Ralph Norman,Ralph Norman,R,Republican,R,45076,,1,state_election_office
+2017-SC-house-5-special,general,archie-parnell,Archie Parnell,Archie Parnell,D,Democratic,D,42341,,,state_election_office
+2017-SC-house-5-special,general,josh-thornton,Josh Thornton,Josh Thornton,O,American,O,319,,,state_election_office
+2017-SC-house-5-special,general,victor-kocher,Victor Kocher,Victor Kocher,O,Libertarian,O,273,,,state_election_office
+2017-SC-house-5-special,general,david-kulma,David Kulma,David Kulma,O,Green,O,242,,,state_election_office
+2017-SC-house-5-special,general,,Write-in,Write-in,O,Write-in candidate,O,65,,,state_election_office
 2017-SC-state_house-113-special,general,marvin-pendarvis,Marvin Pendarvis,Marvin Pendarvis,D,,D,1463,,1,ballotpedia
 2017-SC-state_house-113-special,general,theron-sandy,Theron Sandy,Theron Sandy II,R,,R,343,,,ballotpedia
 2017-SC-state_house-113-special,general,,Write-ins,Write-ins,O,Other,O,2,,,ballotpedia
 2017-SC-state_house-31-special,general,rosalyn-henderson-myers,Rosalyn Henderson-Myers,Rosalyn Henderson Myers,D,,D,1099,,1,ballotpedia
 2017-SC-state_house-31-special,general,michael-fowler,Michael Fowler,Michael Fowler,R,,R,109,,,ballotpedia
-2017-SC-state_house-48-special,general,bruce-bryant-sc,Bruce Bryant,Bruce Bryant,R,,R,4452,,1,ballotpedia
-2017-SC-state_house-48-special,general,bebs-barron-chorak,Bebs Barron Chorak,Bebs Barron Chorak,D,,D,2881,,,ballotpedia
-2017-SC-state_house-70-special,general,wendy-brawley,Wendy Brawley,Wendy Brawley,D,,D,2522,,1,ballotpedia
-2017-SC-state_house-70-special,general,bill-strickland,Bill Strickland,Bill Strickland,R,,R,705,,,ballotpedia
+2017-SC-state_house-48-special,general,bruce-bryant-sc,Bruce Bryant,Bruce Bryant,R,,R,4452,,1,state_election_office
+2017-SC-state_house-48-special,general,bebs-barron-chorak,Bebs Barron Chorak,Bebs Barron Chorak,D,,D,2881,,,state_election_office
+2017-SC-state_house-48-special,general,,Other candidates,,O,,O,11,,,state_election_office
+2017-SC-state_house-70-special,general,wendy-brawley,Wendy Brawley,Wendy Brawley,D,,D,2522,,1,state_election_office
+2017-SC-state_house-70-special,general,bill-strickland,Bill Strickland,Bill Strickland,R,,R,705,,,state_election_office
+2017-SC-state_house-70-special,general,,Other candidates,,O,,O,3,,,state_election_office
 2017-SC-state_house-84-special,general,ronnie-young,Ronnie Young,Ronnie Young,R,,R,1482,,1,ballotpedia
 2017-SC-state_house-84-special,general,jennifer-lariscey,Jennifer Lariscey,Jennifer Lariscey,D,,D,959,,,ballotpedia
 2017-SC-state_house-84-special,general,lance-weaver,Lance Weaver,S. Lance Weaver,O,Constitution,O,90,,,ballotpedia
@@ -729,6 +795,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2017-WA-state_senate-31-special,general,phil-fortunato,Phil Fortunato,Phil Fortunato,R,,R,16893,,1,ballotpedia
 2017-WA-state_senate-31-special,general,michelle-rylands,Michelle Rylands,Michelle Rylands,D,,D,12574,,,ballotpedia
 2017-WA-state_senate-37-special,general,rebecca-saldana,Rebecca Saldaña,Rebecca Saldaña,D,,D,29811,,1,ballotpedia
+2017-WA-state_senate-45-special,general,manka-dhingra,Manka Dhingra,Manka Dhingra,D,,D,27755,,1,state_election_office
+2017-WA-state_senate-45-special,general,jinyoung-lee-englund,Jinyoung Lee Englund,Jinyoung Lee Englund,R,,R,22361,,,state_election_office
 2017-WA-state_senate-48-special,general,patty-kuderer,Patty Kuderer,Patricia Kuderer,D,,D,21212,,1,ballotpedia
 2017-WA-state_senate-48-special,general,michelle-darnell,Michelle Darnell,Michelle Darnell,O,Libertarian,O,9553,,,ballotpedia
 2017-WA-state_senate-7-special,general,shelly-short,Shelly Short,Shelly Short,R,,R,25444,,1,ballotpedia

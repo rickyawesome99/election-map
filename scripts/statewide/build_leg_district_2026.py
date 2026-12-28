@@ -50,7 +50,7 @@ import sources as S  # noqa: E402
 
 OUT = ROOT / "data-entry" / "state-leg-statewide-offices-2026"
 PAGES = ROOT / "data-entry" / "state-leg-statewide-2026"
-ADAPTERS = P.WHOLE_FILE | {"wi_wec", "vt_sos", "ri_boe", "de_doe", "ks_sos", "nm_sos", "in_sos", "ok_seb", "oh_sos", "ma_sec"}
+ADAPTERS = P.WHOLE_FILE | {"wi_wec", "vt_sos", "ri_boe", "de_doe", "ks_sos", "nm_sos", "in_sos", "ok_seb", "oh_sos", "ma_sec", "co_sos", "nj_doe", "ny_sboe", "nv_sos", "results_export", "mo_sos", "pa_dos", "or_sos", "tx_sos", "il_sbe", "ca_sos"}
 MAX_UNPLACED = 0.10
 CHAMBER = {"state_house": "house", "state_senate": "senate"}
 fold = lambda s: re.sub(r"^0+(?=\d)", "", re.sub(r"[^a-z0-9]", "", str(s).lower()))

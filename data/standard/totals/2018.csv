@@ -552,8 +552,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2018-AR-state_senate-14,general,bill-sample,Bill Sample,Bill Sample,R,,R,21913,1,1,klarner_slers
 2018-AR-state_senate-14,general,michael-colgrove,Michael Colgrove,Michael Colgrove,D,,D,9536,,,klarner_slers
 2018-AR-state_senate-15,general,mark-johnson-ar,Mark Johnson,Mark Johnson,R,,R,,,1,klarner_slers
-2018-AR-state_senate-16-special,general,breanne-davis,Breanne Davis,Breanne Davis,R,,R,,,1,ballotpedia
-2018-AR-state_senate-16-special,general,teresa-gallegos,Teresa Gallegos,Teresa Gallegos,D,,D,,,,ballotpedia
+2018-AR-state_senate-16-special,general,breanne-davis,Breanne Davis,Breanne Davis,R,,R,9165,,1,state_election_office
+2018-AR-state_senate-16-special,general,teresa-gallegos,Teresa Gallegos,Teresa Gallegos,D,,D,2788,,,state_election_office
 2018-AR-state_senate-17,general,scott-flippo,Scott Flippo,Scott Flippo,R,,R,21156,1,1,klarner_slers
 2018-AR-state_senate-17,general,kevin-vornheder,Kevin Vornheder,Kevin Vornheder,O,,O,5321,,,klarner_slers
 2018-AR-state_senate-18,general,missy-irvin,Missy Irvin,Missy Thomas Irvin,R,,R,,1,1,klarner_slers
@@ -561,8 +561,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2018-AR-state_senate-19,general,susi-epperson,Susi Epperson,Susi Epperson,D,,D,6914,,,klarner_slers
 2018-AR-state_senate-20,general,blake-johnson-ar,Blake Johnson,Blake Johnson,R,,R,,1,1,klarner_slers
 2018-AR-state_senate-24,general,keith-ingram,Keith Ingram,Keith M. Ingram,D,,D,,1,1,klarner_slers
-2018-AR-state_senate-29-special,general,ricky-hill,Ricky Hill,Ricky Hill,R,,R,,,1,ballotpedia
-2018-AR-state_senate-29-special,general,steven-mcneely,Steven McNeely,Steven McNeely,D,,D,,,,ballotpedia
+2018-AR-state_senate-29-special,general,ricky-hill,Ricky Hill,Ricky Hill,R,,R,6921,,1,state_election_office
+2018-AR-state_senate-29-special,general,steven-mcneely,Steven McNeely,Steven McNeely,D,,D,1605,,,state_election_office
 2018-AR-state_senate-3,general,cecile-bledsoe,Cecile Bledsoe,Cecile Bledsoe,R,,R,14598,1,1,klarner_slers
 2018-AR-state_senate-3,general,jon-comstock,Jon Comstock,Jon Comstock,D,,D,8968,,,klarner_slers
 2018-AR-state_senate-30,general,linda-pondexter-chesterfield,Linda Pondexter Chesterfield,Linda Pondexter Chesterfield,D,,D,,1,1,klarner_slers
@@ -1006,6 +1006,11 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2018-CA-state_house-53,general,kevin-hee-young-jang,Kevin Hee Young Jang,Kevin Hee Young Jang,D,,D,23002,,,klarner_slers
 2018-CA-state_house-54,general,sydney-kamlager,Sydney Kamlager,Sydney K. Kamlager,D,,D,95643,,1,klarner_slers
 2018-CA-state_house-54,general,tepring-piquado,Tepring Piquado,Tepring Michelle Piquado,D,,D,57760,,,klarner_slers
+2018-CA-state_house-54-special,primary,sydney-kamlager,Sydney Kamlager,Sydney Kamlager,D,,D,22605,,1,state_election_office
+2018-CA-state_house-54-special,primary,tepring-piquado,Tepring Piquado,Tepring Michelle Piquado,D,,O,4673,,,state_election_office
+2018-CA-state_house-54-special,primary,glen-ratcliff,Glen Ratcliff,Glen Ratcliff,R,,R,3826,,,state_election_office
+2018-CA-state_house-54-special,primary,grayson-pangilinan,Grayson Pangilinan,Grayson A. Pangilinan,D,,O,1182,,,state_election_office
+2018-CA-state_house-54-special,primary,steve-dunwoody,Steve Dunwoody,Steve Dunwoody,O,Write-in,O,495,,,state_election_office
 2018-CA-state_house-55,general,phillip-chen,Phillip Chen,Phillip Chen,R,,R,87928,1,1,klarner_slers
 2018-CA-state_house-55,general,gregg-fritchle,Gregg Fritchle,Gregg D. Fritchle,D,,D,72256,,,klarner_slers
 2018-CA-state_house-56,general,eduardo-garcia,Eduardo Garcia,Eduardo Garcia,D,,D,62622,1,1,klarner_slers
@@ -2181,11 +2186,17 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2018-GA-labor_commissioner,general,mark-butler,Mark Butler,Mark Butler,R,,R,2019389,,1,medsl
 2018-GA-lieutenant_governor,general,sarah-riggs-amico,Sarah Riggs Amico,Sarah Riggs Amico,D,,D,1828566,,,medsl
 2018-GA-lieutenant_governor,general,geoff-duncan,Geoff Duncan,Geoff Duncan,R,,R,1951738,,1,medsl
+2018-GA-public_service_commission-District_3,general,chuck-eaton,Chuck Eaton,Chuck Eaton,R,,R,1917656,,,state_election_office
+2018-GA-public_service_commission-District_3,general,lindy-miller,Lindy Miller,Lindy Miller,D,,D,1838020,,,state_election_office
+2018-GA-public_service_commission-District_3,general,ryan-graham,Ryan Graham,Ryan Graham,L,Libertarian,O,102878,,,state_election_office
 2018-GA-public_service_commission-District_3,runoff,lindy-miller,Lindy Miller,Lindy Miller,D,,D,707267,,,vest
 2018-GA-public_service_commission-District_3,runoff,chuck-eaton,Chuck Eaton,Chuck Eaton,R,,R,758553,,1,vest
 2018-GA-public_service_commission-District_5,general,dawn-randolph,Dawn Randolph,Dawn Randolph,D,,D,1820868,,,medsl
 2018-GA-public_service_commission-District_5,general,tricia-pridemore,Tricia Pridemore,Tricia Pridemore,R,,R,1937599,,1,medsl
 2018-GA-public_service_commission-District_5,general,,Other candidates,,O,,O,97203,,,medsl
+2018-GA-secretary_of_state,general,brad-raffensperger,Brad Raffensperger,Brad Raffensperger,R,,R,1906588,,,state_election_office
+2018-GA-secretary_of_state,general,john-barrow,John Barrow,John Barrow,D,,D,1890310,,,state_election_office
+2018-GA-secretary_of_state,general,smythe-duval,Smythe DuVal,Smythe DuVal,L,Libertarian,O,86696,,,state_election_office
 2018-GA-secretary_of_state,runoff,john-barrow,John Barrow,John Barrow,D,,D,709049,,,vest
 2018-GA-secretary_of_state,runoff,brad-raffensperger,Brad Raffensperger,Brad Raffensperger,R,,R,764855,,1,vest
 2018-GA-state_house-1,general,colton-moore,Colton Moore,Colton Moore,R,,R,14272,,1,klarner_slers
@@ -2858,8 +2869,9 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2018-IA-state_senate-23,general,eric-cooper,Eric Cooper,Eric Cooper,O,,O,6273,,,klarner_slers
 2018-IA-state_senate-25,general,annette-sweeney,Annette Sweeney,Annette Sweeney,R,,R,16621,,1,klarner_slers
 2018-IA-state_senate-25,general,tracy-freese,Tracy Freese,Tracy Freese,D,,D,10345,,,klarner_slers
-2018-IA-state_senate-25-special,general,annette-sweeney,Annette Sweeney,Annette Sweeney,R,,R,,,1,ballotpedia
-2018-IA-state_senate-25-special,general,tracy-freese,Tracy Freese,Tracy Freese,D,,D,,,,ballotpedia
+2018-IA-state_senate-25-special,general,annette-sweeney,Annette Sweeney,Annette Sweeney,R,,R,5211,,1,state_election_office
+2018-IA-state_senate-25-special,general,tracy-freese,Tracy Freese,Tracy Freese,D,,D,3397,,,state_election_office
+2018-IA-state_senate-25-special,general,,Other candidates,,O,,O,5,,,state_election_office
 2018-IA-state_senate-27,general,amanda-ragan,Amanda Ragan,Amanda Ragan,D,,D,12823,1,1,klarner_slers
 2018-IA-state_senate-27,general,shannon-latham,Shannon Latham,Shannon Latham,R,,R,12322,,,klarner_slers
 2018-IA-state_senate-29,general,carrie-koelker,Carrie Koelker,Carrie Koelker,R,,R,15493,,1,klarner_slers
@@ -4116,6 +4128,15 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2018-LA-house-6,general,garret-graves,Garret Graves,Garret Graves,R,,R,186553,1,1,site_files_2026-12
 2018-LA-house-6,general,andie-saizan,Andie Saizan,Andie Saizan,D,,O,21627,,,la_sos
 2018-LA-house-6,general,devin-lance-graham,Devin Lance Graham,Devin Lance Graham,I,,O,5256,,,la_sos
+2018-LA-secretary_of_state-special,primary,kyle-ardoin,Kyle Ardoin,Kyle Ardoin,R,,R,298657,,,la_sos
+2018-LA-secretary_of_state-special,primary,gwen-collins-greenup,Gwen Collins-Greenup,Gwen Collins-Greenup,D,,D,289097,,,la_sos
+2018-LA-secretary_of_state-special,primary,renee-fontenot-free,Renee Fontenot Free,Renee Fontenot Free,D,,O,239116,,,la_sos
+2018-LA-secretary_of_state-special,primary,rick-edmonds,Rick Edmonds,Rick Edmonds,R,,O,164955,,,la_sos
+2018-LA-secretary_of_state-special,primary,julie-stokes,Julie Stokes,Julie Stokes,R,,O,163773,,,la_sos
+2018-LA-secretary_of_state-special,primary,thomas-kennedy-la,Thomas Kennedy,Thomas J. Kennedy III,R,,O,137050,,,la_sos
+2018-LA-secretary_of_state-special,primary,a-g-crowe,A.G. Crowe,A.G. Crowe,R,,O,71495,,,la_sos
+2018-LA-secretary_of_state-special,primary,heather-cloud,Heather Cloud,Heather Cloud,R,,O,71195,,,la_sos
+2018-LA-secretary_of_state-special,primary,matt-moreau,Matt Moreau,Matt Moreau,O,No party,O,21579,,,la_sos
 2018-LA-secretary_of_state-special,runoff,gwen-collins-greenup,Gwen Collins-Greenup,Gwen Collins-Greenup,D,,D,210085,,,la_sos
 2018-LA-secretary_of_state-special,runoff,kyle-ardoin,Kyle Ardoin,Kyle Ardoin,R,,R,306568,,1,la_sos
 2018-LA-state_house-33-special,primary,stuart-moss,Stuart Moss,Stuart Moss,R,,R,6795,,1,ballotpedia
@@ -4435,6 +4456,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2018-MA-state_senate-Second_Suffolk_and_Middlesex,general,will-brownsberger,Will Brownsberger,William N. Brownsberger,D,,D,50823,1,1,klarner_slers
 2018-MA-state_senate-Second_Worcester,general,michael-moore-ma-2,Michael Moore,Michael O. Moore,D,,D,51630,1,1,klarner_slers
 2018-MA-state_senate-Third_Essex,general,brendan-crighton,Brendan Crighton,Brendan P. Crighton,D,,D,47179,,1,klarner_slers
+2018-MA-state_senate-Third_Essex-special,general,brendan-crighton,Brendan Crighton,Brendan Crighton,D,,D,2854,,1,state_election_office
+2018-MA-state_senate-Third_Essex-special,general,,Other candidates,,O,,O,88,,,state_election_office
 2018-MA-state_senate-Third_Middlesex,general,mike-barrett-ma,Mike Barrett,Michael J. Barrett,D,,D,59499,1,1,klarner_slers
 2018-MA-state_senate-Worcester_and_Middlesex,general,dean-tran,Dean Tran,Dean Tran,R,,R,33199,,1,klarner_slers
 2018-MA-state_senate-Worcester_and_Middlesex,general,susan-chalifoux-zephir,Susan Chalifoux Zephir,Susan A. Chalifoux Zephir,D,,D,27935,,,klarner_slers
@@ -11046,7 +11069,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2018-TX-state_house-61,general,phil-king,Phil King,Phil King,R,,R,66735,1,1,klarner_slers
 2018-TX-state_house-62,general,reggie-smith,Reggie Smith,Reggie Smith,R,,R,41994,,1,klarner_slers
 2018-TX-state_house-62,general,valerie-hefner,Valerie Hefner,Valerie N. Hefner,D,,D,12076,,,klarner_slers
-2018-TX-state_house-62-special,general,reggie-smith,Reggie Smith,Reggie Smith,R,,R,,,1,ballotpedia
+2018-TX-state_house-62-special,general,reggie-smith,Reggie Smith,Reggie Smith,R,,R,36596,,1,state_election_office
 2018-TX-state_house-63,general,tan-parker,Tan Parker,Tan Parker,R,,R,52971,1,1,klarner_slers
 2018-TX-state_house-63,general,laura-haines,Laura Haines,Laura Haines,D,,D,25944,,,klarner_slers
 2018-TX-state_house-64,general,lynn-stucky,Lynn Stucky,Lynn Stucky,R,,R,36239,1,1,klarner_slers
@@ -11124,8 +11147,16 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2018-TX-state_senate-16,general,don-huffines,Don Huffines,Don Huffines,R,,R,134933,1,,klarner_slers
 2018-TX-state_senate-17,general,joan-huffman,Joan Huffman,Joan Huffman,R,,R,158263,1,1,klarner_slers
 2018-TX-state_senate-17,general,rita-lucido,Rita Lucido,Rita Lucido,D,,D,143978,,,klarner_slers
-2018-TX-state_senate-19-special,runoff,pete-flores,Pete Flores,Peter P. Flores,R,,R,25330,,1,ballotpedia
-2018-TX-state_senate-19-special,runoff,pete-gallego,Pete Gallego,Pete Gallego,D,,D,19367,,,ballotpedia
+2018-TX-state_senate-19-special,general,pete-flores,Pete Flores,Peter P. Flores,R,,R,9003,,,state_election_office
+2018-TX-state_senate-19-special,general,pete-gallego,Pete Gallego,Pete Gallego,D,,D,7580,,,state_election_office
+2018-TX-state_senate-19-special,general,roland-gutierrez,Roland Gutierrez,Roland Gutierrez,D,,O,6389,,,state_election_office
+2018-TX-state_senate-19-special,general,carlos-antonio-raymond,Carlos Antonio Raymond,Carlos Antonio Raymond,R,,O,920,,,state_election_office
+2018-TX-state_senate-19-special,general,tomas-uresti,Tomas Uresti,Thomas Uresti,D,,O,799,,,state_election_office
+2018-TX-state_senate-19-special,general,charlie-urbina-jones,Charlie Urbina Jones,Charlie Urbina Jones,D,,O,789,,,state_election_office
+2018-TX-state_senate-19-special,general,jay-alaniz,Jay Alaniz,Jesse (Jay) Alaniz,R,,O,461,,,state_election_office
+2018-TX-state_senate-19-special,general,tony-valdivia,Tony Valdivia,Tony Valdivia,O,Libertarian,O,266,,,state_election_office
+2018-TX-state_senate-19-special,runoff,pete-flores,Pete Flores,Peter P. Flores,R,,R,25330,,1,state_election_office
+2018-TX-state_senate-19-special,runoff,pete-gallego,Pete Gallego,Pete Gallego,D,,D,19367,,,state_election_office
 2018-TX-state_senate-2,general,bob-hall,Bob Hall,Bob Hall,R,,R,153151,1,1,klarner_slers
 2018-TX-state_senate-2,general,kendall-scudder,Kendall Scudder,Kendall Scudder,D,,D,104897,,,klarner_slers
 2018-TX-state_senate-23,general,royce-west,Royce West,Royce West,D,,D,192148,1,1,klarner_slers

@@ -219,6 +219,30 @@ export const CERTIFIED_2026: Record<string, Certification> = {
     note: "The release is dated Dec 11 and does not give the day of signature.",
   },
   KS: { date: "2026-12-01", body: "State Board of Canvassers", source: "https://kansasreflector.com/2026/12/01/kansas-officials-certify-november-election-outcomes-after-close-race-audits-tweak-totals/", note: "U.S. Senate, U.S. House and governor, read Dec 13 from the Secretary of State's precinct workbooks; totals equal the Official Vote Totals. The Kansas House workbook was not posted yet. One small Johnson County precinct is redacted by the state." },
+  MO: {
+    date: "2026-12-04",
+    body: "Board of State Canvassers",
+    source: "https://www.sos.mo.gov/default.aspx?PageId=10693",
+    note: "Precincts are read from county and city election offices' own files; counties without a posted file carry their certified totals as estimates.",
+  },
+  NJ: {
+    date: "2026-12-02",
+    body: "Board of State Canvassers",
+    source: "https://www.nj.gov/state/assets/pdf/meeting-notice/njelections/njelections-bosc-2026-1202-meeting-notice.pdf",
+    note: "The board's notice sets the Dec 2 meeting to certify U.S. Senate and the twelve U.S. House seats; the Division of Elections' official lists are dated the same day. Precincts are read from the county clerks' files.",
+  },
+  IL: {
+    date: "2026-12-04",
+    body: "State Board of Elections",
+    source: "https://capitolnewsillinois.com/news/midterm-election-turnout-was-average-in-illinois/",
+    note: "The report of Dec 9 says the board certified 'on Friday', which is Dec 4; the board's own site refused the read. Precincts are read from the election authorities' own files, over 80% of the vote; the other counties carry their certified totals as estimates.",
+  },
+  MT: {
+    date: "2026-11-30",
+    body: "Board of State Canvassers",
+    source: "https://montanafreepress.org/2026/12/03/how-montanans-voted-2026-by-precinct/",
+    note: "The report of Dec 3 says the final canvass was certified and released that week; Nov 30 is the day the canvass was scheduled and the statutory day, not read from the canvass itself (the Secretary of State's site refused the read). Precincts are the state's exports for all 56 counties.",
+  },
 };
 
 /**
@@ -231,4 +255,4 @@ export const SHOWN_EARLY_2026: Record<string, { since: string; note: string }> =
 export const shows2026 = (abbr: string): boolean => Boolean(CERTIFIED_2026[abbr] || SHOWN_EARLY_2026[abbr]);
 
 /** As-of date for the list above. */
-export const CERTIFIED_2026_AS_OF = "2026-12-18";
+export const CERTIFIED_2026_AS_OF = "2026-12-28";

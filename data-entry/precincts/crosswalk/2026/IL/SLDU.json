@@ -1,0 +1,22 @@
+{
+ "year": 2026,
+ "st": "IL",
+ "office": "SLDU",
+ "builder": "build_results_medsl",
+ "variant": "",
+ "src": "official-2026",
+ "written": "2026-12-28T15:14:59Z",
+ "rounding": "each side to its rounded total by largest remainder",
+ "first_pid": 17000001,
+ "n": 8657,
+ "shapes": 8657,
+ "shapes_are_base": true,
+ "shape_source": "base precincts, by name",
+ "basis": "party",
+ "rows": {
+  "units": 7718,
+  "spread": 3900,
+  "unit_names": 4658,
+  "built": 6013
+ }
+}

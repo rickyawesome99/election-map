@@ -273,15 +273,36 @@ section("Legislative district results", (differ) => {
 // Stage 3 (2026-12-24), from the state offices: the runoff that decided each of these is now the entry (it held the first round only).
 const RUNOFF_ADDED = ["SLH-GA-2-2014-01-07", "SLH-GA-22-2014-01-07", "SLS-LA-2-2017-05-27", "SLH-LA-77-2017-11-18", "SLH-TX-100-2019-11-05", "SLH-TX-148-2019-11-05", "SLH-TX-28-2019-11-05",
   "SLS-GA-39-2020-11-03", "SLH-TX-2-2023-11-07", "SLS-TX-9-2025-11-04", "SLH-GA-23-2025-12-09"];
+// 2026-12-27 (the user's completeness rule: totals and county results for every special), from state and county election offices.
+// County results entered for these federal specials (New Jersey 1st 2014 and Wisconsin 7th 2020 with their totals corrected to the
+// state documents; Louisiana 5th 2013, Georgia 6th 2017 and California 34th 2017 with their first rounds):
+const COUNTIES_ADDED_1227 = ["H-AZ-08-2018-04-24", "H-CA-34-2017-06-06", "H-FL-13-2014-03-11", "H-GA-05-2020-12-01", "H-GA-06-2017-06-20", "H-HI-01-2016-11-08", "H-IL-02-2013-04-09", "H-IL-18-2015-09-10", "H-KS-04-2017-04-11", "H-KY-01-2016-11-08", "H-KY-04-2012-11-06", "H-LA-05-2013-11-16", "H-MA-05-2013-12-10", "H-MI-13-2018-11-06", "H-MT-01-2017-05-25", "H-NC-03-2019-09-10", "H-NC-09-2019-09-10", "H-NC-12-2014-11-04", "H-NJ-01-2014-11-04", "H-NY-11-2015-05-05", "H-OH-12-2018-08-07", "H-PA-02-2016-11-08", "H-PA-18-2018-03-13", "H-TX-18-2024-11-05", "H-TX-27-2018-06-30", "H-UT-03-2017-11-07", "H-VA-07-2014-11-04", "H-WA-01-2012-11-06", "H-WI-07-2020-05-12", "S-CA-2024-11-05", "S-CA2-2022-11-08"];
+// The user's hand downloads of 2026-12-27: county results from the state files (Ohio 8th 2016 with its total corrected from ballots
+// to votes; Georgia 5th 2020, already above, gains its first round); two South Carolina House specials of 2017 gain their write-ins.
+const HAND_DOWNLOADS_1227 = ["H-SC-01-2013-05-07", "H-SC-05-2017-06-20", "H-FL-19-2014-06-24", "H-OH-08-2016-06-07", "H-OH-11-2021-11-02", "H-MI-11-2012-11-06", "SLH-SC-48-2017-06-20", "SLH-SC-70-2017-06-20"];
+// Mississippi specials read from the county recapitulations and state certifications the user supplied: a runoff with its first round; House 29 (2021) held no election.
+const MS_SCANS_1227 = ["SLH-MS-52-2012-11-06", "SLS-MS-19-2012-11-06", "SLS-MS-17-2014-11-04", "SLH-MS-89-2016-11-08", "SLH-MS-106-2016-11-08", "SLH-MS-29-2021-11-02", "SLH-MS-45-2015-05-05", "SLH-MS-16-2025-11-04", "SLH-MS-36-2025-11-04", "SLH-MS-39-2025-11-04", "SLH-MS-41-2025-11-04", "SLS-MS-34-2025-11-04", "SLS-MS-41-2025-11-04", "SLS-MS-42-2025-11-04"];
+// Iowa canvass summaries and Oklahoma results-site captures the user supplied.
+const IA_OK_1227 = ["SLS-IA-22-2012-12-11", "SLH-IA-5-2015-11-03", "SLH-IA-21-2015-12-08", "SLS-IA-45-2016-12-27", "SLS-IA-25-2018-04-10", "SLS-OK-34-2016-01-12", "SLS-OK-28-2020-11-03", "SLS-OK-48-2024-11-05", "SLS-WI-33-2012-12-04", "SLS-WI-20-2015-04-07", "SLH-WI-99-2015-09-29", "SLH-MN-46A-2015-11-03", "SLH-MN-50B-2016-02-09", "SLH-SC-63-2015-04-14", "SLH-SC-100-2016-08-30", "SLS-ME-32-2016-03-29"];
+const NO_ELECTION_1228 = ["SW-OK-ok-corporation-commission-seat-3-2012-11-06", "SLH-AL-34-2012-12-11", "SLH-AL-11-2013-05-07", "SLH-AL-74-2013-12-03", "SLH-AL-31-2014-02-04", "SLH-AL-79-2016-11-29", "SLH-AL-58-2017-05-23", "SLH-TX-38-2022-05-07", "SLS-FL-24-2024-11-05", "SLH-AL-5-2016-02-16", "SLH-CT-121-2016-02-02", "SLH-CT-75-2016-04-26"];
+const PRIMARY_RUNOFF_1228 = ["SLS-SC-32-2014-11-04", "SLS-SC-45-2015-10-20", "SLH-SC-106-2015-09-15", "SLS-AR-16-2015-02-10"];
+const FIRST_ROUNDS_1228 = ["SLS-TX-6-2013-01-26", "SLH-TX-50-2013-11-05", "SLH-TX-123-2015-01-06", "SLH-TX-17-2015-01-06", "SLS-TX-26-2015-01-06", "SLH-TX-13-2015-01-13", "SLH-TX-124-2015-04-21", "SLH-TX-118-2015-11-03", "SLH-TX-120-2016-05-07", "SLS-TX-19-2018-09-18", "SLH-TX-145-2019-03-05", "SLH-TX-125-2019-03-12", "SLH-LA-66-2015-02-21", "SLH-LA-29-2016-04-09", "SLH-LA-8-2017-04-29", "H-LA-02-2021-04-24", "H-CA-25-2020-05-12", "H-CA-22-2022-06-07", "H-CA-20-2024-05-21", "SLS-TX-30-2020-12-19", "SLH-TX-68-2021-02-23", "H-TX-06-2021-07-27", "SLH-TX-10-2021-09-28", "SLH-TX-118-2021-11-02", "H-TX-18-2026-01-31", "H-GA-14-2026-04-07", "H-GA-13-2026-08-25", "SLS-GA-32-2017-04-18"];
+// An official count entered for these legislative specials, which held none (decided at an all-party primary: that round and its date):
+const COUNTS_ADDED_1227 = ["SLH-AR-9-2016-11-08", "SLH-CA-11-2022-06-07", "SLH-CA-32-2025-04-29", "SLH-CA-49-2022-04-19", "SLH-CA-54-2018-06-05", "SLH-CA-54-2021-07-20", "SLH-CA-79-2021-06-08", "SLH-CT-90-2016-11-08", "SLH-FL-94-2022-03-08", "SLH-GA-100-2013-11-05", "SLH-GA-129-2022-12-20", "SLH-GA-90-2021-03-09", "SLH-LA-101-2022-04-30", "SLH-LA-102-2021-12-11", "SLH-LA-16-2021-12-11", "SLH-LA-26-2019-02-23", "SLH-LA-54-2020-08-15", "SLH-LA-67-2025-06-07", "SLH-MA-10th Essex-2016-05-10", "SLH-MA-13th Suffolk-2014-04-01", "SLH-MA-2nd Suffolk-2014-04-01", "SLH-MA-5th Suffolk-2014-04-29", "SLH-MA-8th Suffolk-2013-06-25", "SLH-MA-9th Plymouth-2016-03-01", "SLH-MI-11-2016-11-08", "SLH-MI-28-2016-11-08", "SLH-MO-76-2013-04-02", "SLH-NJ-16-2012-11-06", "SLH-NJ-18-2016-11-08", "SLH-NJ-26-2012-11-06", "SLH-NJ-29-2016-11-08", "SLH-NJ-4-2012-11-06", "SLH-NY-27-2017-11-07", "SLH-NY-59-2016-04-19", "SLH-NY-62-2016-04-19", "SLH-NY-65-2016-04-19", "SLH-NY-71-2017-11-07", "SLH-PA-168-2016-07-12", "SLH-PA-192-2016-03-15", "SLH-PA-200-2016-03-15", "SLH-PA-57-2016-03-15", "SLH-RI-49-2014-02-25", "SLH-TN-14-2015-09-29", "SLH-TN-91-2013-11-21", "SLH-TX-62-2018-11-06", "SLH-VA-77-2016-11-08", "SLH-VA-89-2012-12-18", "SLH-WI-98-2013-04-02", "SLS-AR-16-2018-05-22", "SLS-AR-29-2018-05-22", "SLS-CA-21-2015-05-19", "SLS-CA-26-2013-09-17", "SLS-CA-30-2021-05-04", "SLS-CA-36-2025-04-29", "SLS-GA-54-2016-12-13", "SLS-KY-16-2012-12-18", "SLS-KY-19-2012-11-06", "SLS-LA-14-2025-03-29", "SLS-LA-17-2022-12-10", "SLS-LA-23-2025-03-29", "SLS-LA-27-2021-12-11", "SLS-LA-5-2022-12-10", "SLS-LA-7-2021-07-10", "SLS-MA-First Suffolk and Middlesex-2016-05-10", "SLS-MA-Third Essex-2018-03-06", "SLS-MA-plymouthnorfolk-2016-05-10", "SLS-MI-4-2016-11-08", "SLS-MO-4-2016-11-08", "SLS-NJ-18-2016-11-08", "SLS-NJ-5-2015-11-03", "SLS-PA-9-2016-04-26", "SLS-VA-14-2013-08-06", "SLS-VA-33-2019-01-08", "SLS-VA-5-2016-11-08", "SLS-WA-45-2017-11-07"];
+// No ballots cast in the special itself: the count stays empty, the note and source say what the state's record shows.
+const NO_BALLOT_NOTES_1227 = ["SLH-AL-27-2024-07-16", "SLH-AL-55-2023-09-26", "SLH-AL-80-2016-04-12", "SLH-AR-36-2019-11-05", "SLH-AR-45-2018-11-06", "SLH-AR-83-2018-05-22", "SLH-FL-97-2019-06-18", "SLH-GA-42-2017-11-07", "SLH-LA-10-2018-11-06", "SLH-LA-35-2021-03-20", "SLH-LA-45-2025-06-07", "SLH-LA-8-2015-02-21", "SLH-LA-80-2016-11-08", "SLH-LA-85-2016-08-06", "SLH-LA-87-2013-11-16", "SLH-LA-97-2014-11-04", "SLH-OK-97-2025-09-09", "SLH-TX-41-2012-11-06", "SLH-UT-58-2015-07-30", "SLS-AL-35-2013-01-29", "SLS-AL-9-2024-04-23", "SLS-HI-5-2024-11-05"];
 // Entries taken out of the list, and entries added to it, since the copy was frozen.
 const SPECIALS_REMOVED: Record<string, string> = {
   "SLH-ND-15-2024-11-05-2": "2026-12-24: the same two-seat contest as SLH-ND-15-2024-11-05, listed twice",
   "SLH-GA-28-2019-04-09-2": "2026-12-24: the April 2019 rerun of the House 28 primary, listed twice",
+  "SLH-ND-9A-2024-11-05": "2026-12-27: one two-seat contest for District 9 (SLH-ND-9-2024-11-05), listed as two after the former subdistricts",
+  "SLH-ND-9B-2024-11-05": "2026-12-27: one two-seat contest for District 9 (SLH-ND-9-2024-11-05), listed as two after the former subdistricts",
 };
 const SPECIALS_ADDED: Record<string, string> = {
   "SLS-WV-3-2016-11-08": "2026-12-24 (hand downloads): the unexpired term on the ballot with the regular seat; West Virginia Secretary of State official results",
   "SLH-NJ-15-2018-11-06-2": "2026-12-24: the district held two separate one-seat specials that day",
   "SLH-NJ-38-2018-11-06-2": "2026-12-24: the district held two separate one-seat specials that day",
+  "SLH-ND-9-2024-11-05": "2026-12-27: North Dakota Secretary of State, one contest for two seats (was SLH-ND-9A and SLH-ND-9B)",
 };
 const SPECIALS_CHANGED: Record<string, string> = {
   "SLH-AR-8-2026-11-03": "2026-12-24 (hand downloads): 7,063 to 4,764 -> 7,070 to 4,771, Benton County official results",
@@ -296,6 +317,15 @@ const SPECIALS_CHANGED: Record<string, string> = {
   "S-FL2-2026-11-03": "2026-12-23: read from the official 2026 results file, not the saved feed (source text only)",
   "S-OH2-2026-11-03": "2026-12-23: read from the official 2026 results file, not the saved feed (total 4,686,101 -> 4,686,455)",
   "H-MA-05-2013-12-10": "2026-12-25: total 61,380 -> 61,296, the 84 blank ballots taken out (Secretary of the Commonwealth)",
+  ...Object.fromEntries(COUNTIES_ADDED_1227.map((id) => [id, "2026-12-27: county results entered from the state or county election office"])),
+  ...Object.fromEntries(HAND_DOWNLOADS_1227.map((id) => [id, "2026-12-27: entered from the state file the user supplied"])),
+  ...Object.fromEntries(IA_OK_1227.map((id) => [id, "2026-12-27: entered from the state canvass or results page the user supplied"])),
+  ...Object.fromEntries(NO_ELECTION_1228.map((id) => [id, "2026-12-28: no-election note, or a press count where no canvass is online"])),
+  ...Object.fromEntries(PRIMARY_RUNOFF_1228.map((id) => [id, "2026-12-28: the list held a party primary runoff; the entry is now the general election"])),
+  ...Object.fromEntries(FIRST_ROUNDS_1228.map((id) => [id, "2026-12-28: first round entered from the state's results; the list's date corrected to the runoff's"])),
+  ...Object.fromEntries(MS_SCANS_1227.map((id) => [id, "2026-12-27: entered from the Mississippi county and state documents the user supplied"])),
+  ...Object.fromEntries(COUNTS_ADDED_1227.map((id) => [id, "2026-12-27: an official count entered where the list held none"])),
+  ...Object.fromEntries(NO_BALLOT_NOTES_1227.map((id) => [id, "2026-12-27: no ballots cast; note and source rewritten from the state's record"])),
   "SW-SD-sd-public-utilities-commission-seat-1-2012-11-06": "2026-12-23: the list is rebuilt from statewide_races.csv, whose figures the standard already held (D 111,448, R 226,588, total 338,036)",
 };
 section("Special elections", (differ) => {
@@ -417,7 +447,7 @@ countyFile("special list", "data-entry/specials/special_county_results.csv", [..
 // file; the standard files a race's county rows under the race's source. The figures are compared; the label is the file's.
 const HAND_COUNTY_SOURCE = new Map<string, string>();
 for (const r of fileRows(readFileSync(join(process.cwd(), "data-entry", "results_2026_official_rows.csv"), "utf8"))) {
-  if (r.level === "county") HAND_COUNTY_SOURCE.set(`${r.office} ${r.state} ${r.seat} ${r.special}`, r.source);
+  if (r.level === "county" || r.level === "runoff_county") HAND_COUNTY_SOURCE.set(`${r.office} ${r.state} ${r.seat} ${r.special}`, r.source);
 }
 countyFile("2026 candidates", "data-entry/results-2026/counties.csv", results2026CountyFileRows().map((r) => ({ ...r, source: HAND_COUNTY_SOURCE.get(`${r.office} ${r.state} ${r.seat} ${r.special}`) ?? r.source })), (r) => `${r.office} ${r.race_id} ${r.county_fips} ${r.candidate}`, { merge: ALASKA_2026 });
 

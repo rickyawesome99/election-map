@@ -106,6 +106,13 @@ SHAPES_2016: set[tuple[str, int]] = {(s_, y_) for y_, sts_ in _ON_2016.items() f
 NOT_ON_2016: dict[tuple[str, int], set[str]] = {("ND", 2012): {"SLDU", "SLDL"}}
 
 
+# A state's own precinct shapes for a year with no VEST file (added 2026-12-27): Texas 2026 is the Legislative Council's
+# Precincts26G, which carries no votes. Its precincts are named as the county files name them: county and code, "085-0001".
+OWN_SHAPES: dict[tuple[str, int], str] = {("TX", 2026): "tlc/2026/precincts26g.zip"}
+# The last crosswalk's block sums by (old precinct, 2024 precinct), kept for carrying 2024 weights back to the old shapes.
+PAIRS: dict[str, pd.DataFrame] = {}
+
+
 # How Ohio's two big abbreviating counties write their towns: the 2012 files and VEST's 2016 names disagree on which.
 _FRANKLIN_OH = {"COLS": "COLUMBUS", "DUB": "DUBLIN", "GAH": "GAHANNA", "HILL": "HILLIARD", "UA": "UPPER ARLINGTON", "WORTH": "WORTHINGTON"}
 _MONTGOMERY_OH = {"BROOKVILLE": "BRK", "BUTLER": "BT", "CLAYTON": "CTN", "CLAY": "CLA", "CENTERVILLE": "CV", "DAYTON": "DAY", "ENGLEWOOD": "ENG",
@@ -166,6 +173,10 @@ def vest_layer(st: str, year: int) -> str | None:
     # KY and NJ 2020 report on coarse units (county groups, municipalities); VEST also publishes its own
     # estimates on 2020 VTDs for them, which are a far finer starting point.
     est = RAW / "vest" / str(year) / f"{st.lower()}_{year}_vtd_estimates.zip"
+    if (st, year) in OWN_SHAPES:
+        est = RAW / OWN_SHAPES[(st, year)]
+        if not est.exists():
+            return None
     z = est if est.exists() else RAW / "vest" / str(year) / f"{st.lower()}_{year}.zip"
     if not z.exists():
         z = RAW / "vest" / str(year) / f"{st.lower()}.zip"  # some 2016 files carry no year in the name
@@ -221,6 +232,8 @@ def load_old(st: str, year: int) -> gpd.GeoDataFrame | None:
         old = names_2016(old, st)
     if "/mggg/" in layer:
         old = mggg_as_vest(old, st, year)
+    if (st, year) == ("TX", 2026):
+        old = gpd.GeoDataFrame({"NAME": [f"{int(c):03d}-{p}" for c, p in zip(old["CNTY"], old["PREC"])]}, geometry=old.geometry, crs=old.crs)
     old = old[~old.geometry.isna() & ~old.geometry.is_empty].reset_index(drop=True)
     bad = ~old.geometry.is_valid
     if bad.any():
@@ -242,6 +255,7 @@ def crosswalk(st: str, old: gpd.GeoDataFrame) -> tuple[np.ndarray, np.ndarray, n
     old_id = assign(pts, old, "oid").astype("int64")
     xw = pd.DataFrame({"oid": old_id.values, "pid": new_pid.values, "pop": pts["pop"].values, "one": 1})
     g = xw.groupby(["oid", "pid"], as_index=False)[["pop", "one"]].sum()
+    PAIRS[st] = g[["oid", "pid", "pop", "one"]].copy()
     tot = g.groupby("oid")[["pop", "one"]].transform("sum")
     g["w"] = np.where(tot["pop"] > 0, g["pop"] / tot["pop"].replace(0, np.nan), g["one"] / tot["one"])
     # Old precincts holding no block at all: the 2024 precinct under their interior point.

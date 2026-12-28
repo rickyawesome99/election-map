@@ -63,8 +63,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2026-AK-state_house-22,general,,Write-in,Write-in,W,,O,13,,,state_election_office
 2026-AK-state_house-23,general,jamie-allard,Jamie Allard,Jamie Allard,R,Republican,R,4174,,1,state_election_office
 2026-AK-state_house-23,general,jim-arlington,Jim Arlington,Jim Arlington,D,Democratic,D,3547,,,state_election_office
-2026-AK-state_house-23,general,ruby-jones,Ruby Jones,Ruby Jones,R,Republican,R,0,,,state_election_office
 2026-AK-state_house-23,general,lee-hammermeister,Lee Hammermeister,Lee E. Hammermeister,D,Democratic,D,0,,,state_election_office
+2026-AK-state_house-23,general,ruby-jones,Ruby Jones,Ruby Jones,R,Republican,R,0,,,state_election_office
 2026-AK-state_house-23,rcv_first,lee-hammermeister,Lee Hammermeister,Lee Hammermeister,D,,D,640,,,ak_doe
 2026-AK-state_house-23,rcv_first,jamie-allard,Jamie Allard,Jamie Allard,R,,R,3314,,,ak_doe
 2026-AK-state_house-23,rcv_first,jim-arlington,Jim Arlington,Jim Arlington,D,,D,2504,,,ak_doe
@@ -201,8 +201,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2026-AK-state_senate-K,general,,Write-in,Write-in,W,,O,484,,,state_election_office
 2026-AK-state_senate-M,general,ryan-berry,Ryan Berry,Ryan Berry,R,Republican,R,6309,,1,state_election_office
 2026-AK-state_senate-M,general,cathy-tilton,Cathy Tilton,Cathy L. Tilton,R,Republican,R,5842,,,state_election_office
-2026-AK-state_senate-M,general,zane-vrvilo,Zane Vrvilo,Zane Vrvilo,R,Republican,R,0,,,state_election_office
 2026-AK-state_senate-M,general,patricia-chesbro,Patricia Chesbro,Patricia R. Chesbro,D,Democratic,D,0,,,state_election_office
+2026-AK-state_senate-M,general,zane-vrvilo,Zane Vrvilo,Zane Vrvilo,R,Republican,R,0,,,state_election_office
 2026-AK-state_senate-M,rcv_first,zane-vrvilo,Zane Vrvilo,Zane Vrvilo,R,,R,908,,,ak_doe
 2026-AK-state_senate-M,rcv_first,ryan-berry,Ryan Berry,Ryan Berry,R,,R,5165,,,ak_doe
 2026-AK-state_senate-M,rcv_first,cathy-tilton,Cathy Tilton,Cathy Tilton,R,,R,5243,,,ak_doe
@@ -220,8 +220,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2026-AK-state_senate-Q,general,,Write-in,Write-in,W,,O,74,,,state_election_office
 2026-AK-state_senate-S,general,bryce-edgmon,Bryce Edgmon,Bryce Edgmon,O,Undeclared,O,3491,,1,state_election_office
 2026-AK-state_senate-S,general,darren-deacon,Darren Deacon,Darren Morgan Deacon,R,Republican,R,2494,,,state_election_office
-2026-AK-state_senate-S,general,wassilie-guy,Wassilie Guy,"Wassilie P. ""WG"" Guy",D,Democratic,D,0,,,state_election_office
 2026-AK-state_senate-S,general,rick-robb,Rick Robb,"Richard ""Rick"" Robb",I,Nonpartisan,O,0,,,state_election_office
+2026-AK-state_senate-S,general,wassilie-guy,Wassilie Guy,"Wassilie P. ""WG"" Guy",D,Democratic,D,0,,,state_election_office
 2026-AK-state_senate-S,rcv_first,rick-robb,Rick Robb,Richard Robb,I,,O,882,,,ak_doe
 2026-AK-state_senate-S,rcv_first,wassilie-guy,Wassilie Guy,Wassilie Guy,D,,D,1900,,,ak_doe
 2026-AK-state_senate-S,rcv_first,bryce-edgmon,Bryce Edgmon,Bryce Edgmon,I,,O,2772,,,ak_doe
@@ -2589,10 +2589,32 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2026-GA-house-12,general,ceretta-smith,Ceretta Smith,Ceretta Smith,D,Dem,D,129637,,,state_election_office
 2026-GA-house-13,general,jasmine-clark,Jasmine Clark,Jasmine Clark,D,Dem,D,248094,,1,state_election_office
 2026-GA-house-13,general,jonathan-chavez,Jonathan Chavez,Jonathan Chavez,R,Rep,R,62680,,,state_election_office
+2026-GA-house-13-special,general,marcye-scott,Marcye Scott,Marcye Scott,D,Democratic,O,9441,,,state_election_office
+2026-GA-house-13-special,general,everton-blair,Everton Blair,Everton Blair,D,Democratic,D,7680,,,state_election_office
+2026-GA-house-13-special,general,caesar-gonzales,Caesar Gonzales,Caesar Gonzales,R,Republican,O,1778,,,state_election_office
+2026-GA-house-13-special,general,fayth-park,Fayth Park,Fayth Park,R,Republican,O,972,,,state_election_office
+2026-GA-house-13-special,general,carlos-moore,Carlos Moore,Carlos Moore,D,Democratic,O,639,,,state_election_office
 2026-GA-house-13-special,runoff,everton-blair,Everton Blair,Everton Blair,D,Democratic,D,9895,,1,wikipedia
 2026-GA-house-13-special,runoff,marcye-scott,Marcye Scott,Marcye Scott,D,Democratic,O,8447,,,wikipedia
 2026-GA-house-14,general,clay-fuller,Clay Fuller,Clay Fuller,R,Rep,R,168830,1,1,state_election_office
 2026-GA-house-14,general,shawn-harris,Shawn Harris,Shawn Harris,D,Dem,D,118446,,,state_election_office
+2026-GA-house-14-special,general,shawn-harris,Shawn Harris,Shawn Harris,D,Democratic,D,43273,,,state_election_office
+2026-GA-house-14-special,general,clay-fuller,Clay Fuller,Clay Fuller,R,Republican,R,40409,,,state_election_office
+2026-GA-house-14-special,general,colton-moore,Colton Moore,Colton Moore,R,Republican,O,13475,,,state_election_office
+2026-GA-house-14-special,general,brian-stover,Brian Stover,Brian Stover,R,Republican,O,5422,,,state_election_office
+2026-GA-house-14-special,general,tom-gray,Tom Gray,Tom Gray,R,Republican,O,4081,,,state_election_office
+2026-GA-house-14-special,general,jim-davis-ga,Jim Davis,Jim Davis,D,Democratic,O,1775,,,state_election_office
+2026-GA-house-14-special,general,nicky-lama,Nicky Lama,Nicky Lama,R,Republican,O,1364,,,state_election_office
+2026-GA-house-14-special,general,jim-tully,Jim Tully,Jim Tully,R,Republican,O,1309,,,state_election_office
+2026-GA-house-14-special,general,jonathan-hobbs,Jonathan Hobbs,Jonathan Hobbs,D,Democratic,O,1098,,,state_election_office
+2026-GA-house-14-special,general,beau-brown,Beau Brown,Beau Brown,R,Republican,O,927,,,state_election_office
+2026-GA-house-14-special,general,jenna-turnipseed,Jenna Turnipseed,Jenna Turnipseed,R,Republican,O,633,,,state_election_office
+2026-GA-house-14-special,general,star-black,Star Black,Star Black,R,Republican,O,473,,,state_election_office
+2026-GA-house-14-special,general,eric-cunningham,Eric Cunningham,Eric Cunningham,R,Republican,O,406,,,state_election_office
+2026-GA-house-14-special,general,reagan-box,Reagan Box,Reagan Box,R,Republican,O,347,,,state_election_office
+2026-GA-house-14-special,general,andrew-underwood,Andrew Underwood,Andrew Underwood,O,Libertarian,O,321,,,state_election_office
+2026-GA-house-14-special,general,megahn-strickland,Megahn Strickland,Megahn Strickland,R,Republican,O,296,,,state_election_office
+2026-GA-house-14-special,general,rob-ruszkowski,Rob Ruszkowski,Rob Ruszkowski,O,Independent,O,281,,,state_election_office
 2026-GA-house-14-special,runoff,clay-fuller,Clay Fuller,Clay Fuller,R,Republican,R,72338,,1,wikipedia
 2026-GA-house-14-special,runoff,shawn-harris,Shawn Harris,Shawn Harris,D,Democratic,D,57097,,,wikipedia
 2026-GA-house-2,general,sanford-bishop,Sanford Bishop,Sanford Bishop,D,Dem,D,148422,1,1,state_election_office
@@ -9208,8 +9230,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2026-NH-state_house-RO19,general,susan-porcelli,Susan Porcelli,Susan M. Porcelli,R,Republican,R,1405,,1,state_election_office
 2026-NH-state_house-RO19,general,wendy-larson-nh,Wendy Larson,Wendy Larson,D,Democratic,D,1332,,,state_election_office
 2026-NH-state_house-RO19,general,,Write-in,Write-in,W,,O,1,,,state_election_office
-2026-NH-state_house-RO2,general,jason-osborne,Jason Osborne,Jason Osborne,R,Republican,R,4112,,1,state_election_office
 2026-NH-state_house-RO2,general,jim-spillane,Jim Spillane,James Spillane,R,Republican,R,4112,,1,state_election_office
+2026-NH-state_house-RO2,general,jason-osborne,Jason Osborne,Jason Osborne,R,Republican,R,4112,,1,state_election_office
 2026-NH-state_house-RO2,general,will-huebner,Will Huebner,Will Huebner,R,Republican,R,4026,,1,state_election_office
 2026-NH-state_house-RO2,general,judith-lindsey,Judith Lindsey,Judith Lindsey,D,Democratic,D,3419,,,state_election_office
 2026-NH-state_house-RO2,general,kendra-cohen,Kendra Cohen,Kendra Cohen,D,Democratic,D,3398,,,state_election_office
@@ -12927,8 +12949,6 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2026-TX-house-17,general,casey-shepard,Casey Shepard,Casey Shepard,D,Democratic,D,124901,,,state_election_office
 2026-TX-house-18,general,christian-menefee,Christian Menefee,Christian Menefee,D,Democratic,D,193768,,1,state_election_office
 2026-TX-house-18,general,ronald-whitfield,Ronald Whitfield,Ronald Whitfield,R,Republican,R,31438,,,state_election_office
-2026-TX-house-18-special,runoff,christian-menefee,Christian Menefee,Christian Menefee,D,Democratic,D,18646,,1,wikipedia
-2026-TX-house-18-special,runoff,amanda-edwards,Amanda Edwards,Amanda Edwards,D,Democratic,O,8434,,,wikipedia
 2026-TX-house-19,general,tom-sell,Tom Sell,Tom Sell,R,Republican,R,154464,,1,state_election_office
 2026-TX-house-19,general,kyle-rable,Kyle Rable,Kyle Rable,D,Democratic,D,67977,,,state_election_office
 2026-TX-house-2,general,steve-toth,Steve Toth,Steve Toth,R,Republican,R,145012,,1,state_election_office
@@ -13286,8 +13306,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2026-TX-state_house-92,general,jp-woodruff,JP Woodruff,JP Woodruff,R,Republican,R,15093,,,state_election_office
 2026-TX-state_house-93,general,ericka-lomick,Ericka Lomick,Ericka Lomick,D,Democratic,D,39059,,1,state_election_office
 2026-TX-state_house-93,general,alan-blaylock,Alan Blaylock,Alan Blaylock,R,Republican,R,38215,,,state_election_office
-2026-TX-state_house-93-special,general,ericka-lomick,Ericka Lomick,Ericka Lomick,D,Democratic,D,39434,,1,civicapi
-2026-TX-state_house-93-special,general,alan-blaylock,Alan Blaylock,Alan Blaylock,R,Republican,R,37684,,,civicapi
+2026-TX-state_house-93-special,general,ericka-lomick,Ericka Lomick,Ericka Lomick,D,Democratic,D,39434,,1,state_election_office
+2026-TX-state_house-93-special,general,alan-blaylock,Alan Blaylock,Alan Blaylock,R,Republican,R,37684,,,state_election_office
 2026-TX-state_house-94,general,katie-o-brien-duzan,Katie O'Brien Duzan,Katie O'Brien Duzan,D,Democratic,D,36799,,1,state_election_office
 2026-TX-state_house-94,general,cheryl-bean,Cheryl Bean,Cheryl Bean,R,Republican,R,33309,,,state_election_office
 2026-TX-state_house-95,general,nicole-collier,Nicole Collier,Nicole Collier,D,Democratic,D,43569,1,1,state_election_office
@@ -13314,8 +13334,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2026-TX-state_senate-21,general,julie-dahlberg,Julie Dahlberg,Julie Dahlberg,R,Republican,R,84428,,,state_election_office
 2026-TX-state_senate-22,general,david-cook-tx,David Cook,David Cook,R,Republican,R,186747,,1,state_election_office
 2026-TX-state_senate-22,general,amy-martinez-salas,Amy Martinez-Salas,Amy Martinez-Salas,D,Democratic,D,146974,,,state_election_office
-2026-TX-state_senate-22-special,general,david-cook-tx,David Cook,David Cook,R,,R,186639,,1,ap_certified
-2026-TX-state_senate-22-special,general,amy-martinez-salas,Amy Martinez-Salas,Amy Martinez-Salas,D,,D,145665,,,ap_certified
+2026-TX-state_senate-22-special,general,david-cook-tx,David Cook,David Cook,R,Republican,R,186639,,1,state_election_office
+2026-TX-state_senate-22-special,general,amy-martinez-salas,Amy Martinez-Salas,Amy Martinez-Salas,D,Democratic,D,145665,,,state_election_office
 2026-TX-state_senate-24,general,pete-flores,Pete Flores,Pete Flores,R,Republican,R,193373,1,1,state_election_office
 2026-TX-state_senate-24,general,joe-herrera,Joe Herrera,Joe P. Herrera,D,Democratic,D,147807,,,state_election_office
 2026-TX-state_senate-26,general,jose-menendez,José Menéndez,Jose Menendez,D,Democratic,D,181417,1,1,state_election_office
