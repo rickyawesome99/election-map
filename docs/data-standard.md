@@ -181,11 +181,22 @@ Montana (45 of 56), Missouri (St. Louis County and City, St. Charles, Jefferson,
 - **Michigan by county (2026-12-28).** The Department of State posts no precinct file for 2026, so `mi_sos` reads
   the county clerks' own postings (`raw/direct/MI/precincts/{County}/`, reader `scripts/results_2026/mi_precincts.py`,
   chosen by file name): Enhanced Voting exports, Clarity sites (`fetch_clarity_precincts.py MI`), statements of votes
-  cast as PDF or Word, precinct reports, Washtenaw's and Iron's pages, Marquette's archive, Benzie's table. 55 counties,
-  about 70% of the vote. A precinct line is kept only where the state's county file has votes for that contest in that
+  cast as PDF or Word, precinct reports, Washtenaw's and Iron's pages, Marquette's archive, Benzie's table, Wayne's precinct canvass workbook (Detroit
+  included), Livingston's canvass, Allegan's and Sanilac's "Results per Precinct", Mason's custom table, Roscommon's XML.
+  64 counties, about 94% of the vote. A precinct line is kept only where the state's county file has votes for that contest in that
   county. Names are put on the map's by `michigan_names` in `split_official.py`: a line takes the map's precinct only
   where its city or township has the same set of precinct numbers in the file and on the map; otherwise it is spread
   within the city or township. A county's misspelling of a certified name is a line of `SPELLING` in the reader.
+- **Michigan's scanned statements (2026-12-28).** Ten counties post their statement of votes only as a scanned
+  image. The figures are read off the image by `scripts/results_2026/scan/` (Apple's Vision recognition, then a
+  table reader; steps in its README) and kept as `data-entry/results_2026_scan_reads/MI/{County}.csv`, which
+  `mi_precincts.py` reads with the other counties. No read figure is taken on trust: a candidate's line is kept
+  only when its precincts add up to the state's certified county figure, and a contest is written only when every
+  candidate with 1% or more of its votes has such a line. Whole: Tuscola, Dickinson, Schoolcraft, Ontonagon,
+  Mackinac, Mecosta, Montmorency, Lapeer. Part: Keweenaw (governor and the two legislative seats), Ogemaw (the
+  two legislative seats). Lapeer's statement closes each contest with a few ballots of no precinct ("Cumulative"):
+  its precincts add up to the certified figure less those, 14 votes in all. A name the recognition garbles is a
+  row of `scan/name_fixes.csv`. The scans are `raw/direct/MI/precincts/{County}/sovc-scan.pdf`.
 - **Montana's last eleven counties (2026-12-28).** The state's export refuses the per-county workbook of eleven
   counties; for them `results_export` reads the export by contest (`raw/direct/MT/precincts/by_contest/`, a workbook
   per contest with a sheet per county, downloaded by the user). A county with its own workbook is not read there, a

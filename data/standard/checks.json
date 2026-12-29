@@ -1,5 +1,5 @@
 {
- "built": "2026-12-28T12:57:59",
+ "built": "2026-12-28T18:56:32",
  "checks": [
   {
    "check": "the hand-edited files have their columns",
@@ -624,12 +624,9 @@
   {
    "check": "statewide offices matched to the certified county figures in this build",
    "level": "list",
-   "ok": false,
-   "count": 2,
-   "examples": [
-    "MI 2026 USS: scaled 4; now 2,521,897/2,180,443 (certified 2,521,908/2,180,444)",
-    "MI 2026 GOV: scaled 3; now 2,615,257/2,094,560 (certified 2,615,251/2,094,566)"
-   ]
+   "ok": true,
+   "count": 0,
+   "examples": []
   },
   {
    "check": "precinct votes are filed under a district the file names",
@@ -662,7 +659,7 @@
    "check": "a split precinct's pieces add up to the precinct",
    "level": "list",
    "ok": false,
-   "count": 670,
+   "count": 671,
    "examples": [
     "CA 2026 USH: 8,464 precincts",
     "WA 2020 SLDL: 3,813 precincts",
@@ -742,7 +739,7 @@
    ]
   },
   {
-   "check": "every as-reported table is rebuilt from the rows, line for line (579 tables, 33,236,543 lines)",
+   "check": "every as-reported table is rebuilt from the rows, line for line (579 tables, 33,259,835 lines)",
    "level": "stop",
    "ok": true,
    "count": 0,
@@ -772,8 +769,8 @@
     "TX 2024 PRES: 383 precincts, 698 votes",
     "TX 2024 USS: 289 precincts, 540 votes",
     "CA 2026 GOV: 1587 precincts, 2,015 votes",
-    "MI 2026 GOV: 36 precincts, 47 votes",
-    "MI 2026 USS: 44 precincts, 54 votes",
+    "MI 2026 GOV: 36 precincts, 45 votes",
+    "MI 2026 USS: 64 precincts, 74 votes",
     "NJ 2026 USS: 610 precincts, 684 votes",
     "NV 2026 GOV: 203 precincts, 270 votes",
     "NY 2026 GOV: 149 precincts, 181 votes",

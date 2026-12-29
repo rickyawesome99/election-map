@@ -243,7 +243,7 @@ def michigan_names(d: pd.DataFrame) -> pd.Series:
     "Auburn Hills, Precinct 3"; the map's (2024) are "Alpena City Precinct 001". Many cities and townships drew fewer,
     larger precincts after 2024, so a number alone does not say the ground is the same. A line takes the map's name
     only where its city or township has the same set of precinct numbers in the file as on the map. In any other
-    city or township the line keeps the place's name and loses its number ("Ada Township (2026 precinct 4)"), so that
+    city or township the line keeps the place's name and loses its number ("Ada Township (redrawn d)", the number as letters), so that
     the builder keeps its votes inside that place and does not pair it with the old precinct of the same number."""
     import json
     meta = json.loads((ROOT / "data-entry" / "precincts" / "anchors" / "MI.json").read_text())["precincts"]
@@ -253,6 +253,13 @@ def michigan_names(d: pd.DataFrame) -> pd.Series:
         g = re.match(r"^(.*) (City|Charter Township|Charter Twp|Township)(?: Ward (\d+),)? Precinct (\d+)(?: Label (\w+))?$", str(m["name"]))
         if g:
             on_map.setdefault((str(m["county"]).zfill(5), base(g[1]), "C" if g[2] == "City" else "T"), []).append((int(g[4]), g[5] or "", str(m["name"])))
+
+    def letters(n):   # 1 -> a, 27 -> aa
+        n, out = int(n), ""
+        while n > 0:
+            n, r = divmod(n - 1, 26)
+            out = chr(97 + r) + out
+        return out or "z"
 
     def parse(county, name):
         u = re.sub(r"\s+", " ", str(name).upper().replace(".", "")).strip()
@@ -290,7 +297,7 @@ def michigan_names(d: pd.DataFrame) -> pd.Series:
                 to[county, name] = next(n for p, _, n in there if p == pct)
             elif there and pct is not None:
                 place = re.match(r"^(.*?)(?: Ward \d+,)? Precinct \d+", there[0][2])[1]
-                to[county, name] = f"{place} (2026 precinct {'%d-' % ward if ward else ''}{pct})"
+                to[county, name] = f"{place} (redrawn {letters(ward) + '-' if ward else ''}{letters(pct)})"   # no digits: the builder reads a number in a name as a precinct's number
             else:
                 to[county, name] = name
     return pd.Series([to[str(c).zfill(5), n] for c, n in zip(d["county_fips"], d["precinct_name"])], index=d.index)

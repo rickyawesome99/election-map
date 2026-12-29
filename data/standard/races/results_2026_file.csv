@@ -14,7 +14,7 @@ standard_race_id,office,state,seat,special,race_id,label,contest,candidates_n,de
 2026-LA-senate,senate,LA,,0,LA,Louisiana,contested,2,Jamie Davis,Julia Letlow,Julia Letlow,R,Julia Letlow,R,,64,0,,1466982,0.0,,
 2026-MA-senate,senate,MA,,0,MA-2,Massachusetts,contested,4,Edward J. Markey,John Deaton,Edward J. Markey,D,Edward J. Markey,D,,14,2393,1.0,2694427,0.141,,
 2026-ME-senate,senate,ME,,0,ME-2,Maine,contested,2,Troy Jackson,Susan Collins,Troy Jackson,D,Troy Jackson,D,,16,493,1.0,709758,1.267,,
-2026-MI-senate,senate,MI,,0,MI-2,Michigan,contested,6,Abdul El-Sayed,Mike Rogers,Abdul El-Sayed,D,Abdul El-Sayed,D,,83,2561,0.7035,4781063,0.363,,
+2026-MI-senate,senate,MI,,0,MI-2,Michigan,contested,6,Abdul El-Sayed,Mike Rogers,Abdul El-Sayed,D,Abdul El-Sayed,D,,83,3793,0.9655,4781063,0.363,,
 2026-MN-senate,senate,MN,,0,MN-2,Minnesota,contested,4,Peggy Flanagan,Michele Tafoya,Peggy Flanagan,D,Peggy Flanagan,D,,87,4105,1.0,2832868,0.0,,
 2026-MS-senate,senate,MS,,0,MS-2,Mississippi,contested,3,Scott Colom,Cindy Hyde-Smith,Scott Colom,D,Scott Colom,D,,82,0,,972744,0.0,,
 2026-MT-senate,senate,MT,,0,MT-2,Montana,contested,4,Alani Bankhead,Kurt Alme,Kurt Alme,R,Kurt Alme,R,,56,728,1.0,489269,0.0,,
@@ -51,7 +51,7 @@ standard_race_id,office,state,seat,special,race_id,label,contest,candidates_n,de
 2026-MA-governor,governor,MA,,0,MA,Massachusetts,contested,3,Maura Healey,Michael Roger Minogue,Maura Healey,D,Maura Healey,D,,14,2393,1.0,2711615,0.092,,
 2026-MD-governor,governor,MD,,0,MD,Maryland,contested,4,Wes Moore,Dan Cox,Wes Moore,D,Wes Moore,D,,24,1979,1.0,2254987,0.249,,
 2026-ME-governor,governor,ME,,0,ME,Maine,contested,3,Hannah Pingree,Bobby Charles,Hannah Pingree,D,Hannah Pingree,D,,16,493,1.0,711565,1.526,,
-2026-MI-governor,governor,MI,,0,MI,Michigan,contested,5,Jocelyn Benson,John James,Jocelyn Benson,D,Jocelyn Benson,D,,83,2561,0.7044,4774001,0.38,,
+2026-MI-governor,governor,MI,,0,MI,Michigan,contested,5,Jocelyn Benson,John James,Jocelyn Benson,D,Jocelyn Benson,D,,83,3798,0.9659,4774001,0.38,,
 2026-MN-governor,governor,MN,,0,MN,Minnesota,contested,3,Amy Klobuchar and Ben Schierer,Lisa Demuth and Ryan Wilson,Amy Klobuchar and Ben Schierer,D,,,,87,4105,1.0,2831267,0.0,,
 2026-NE-governor,governor,NE,,0,NE,Nebraska,contested,4,Lynne Walz,Jim Pillen,Jim Pillen,R,Jim Pillen,R,,93,1415,1.0,768267,0.0,,
 2026-NH-governor,governor,NH,,0,NH,New Hampshire,contested,3,Cinde Warmington,Kelly Ayotte,Kelly Ayotte,R,Kelly Ayotte,R,,10,320,1.0,631981,0.152,,
@@ -268,19 +268,19 @@ standard_race_id,office,state,seat,special,race_id,label,contest,candidates_n,de
 2026-MD-house-8,house,MD,8,0,2408,MD-08,contested,3,Jamie Raskin,Cheryl Riley,Jamie Raskin,D,Jamie Raskin,D,,2,199,1.0,294568,0.0,,
 2026-ME-house-1,house,ME,1,0,2301,ME-01,contested,2,Chellie Pingree,Ronald Russell,Chellie Pingree,D,Chellie Pingree,D,,6,116,1.0,375045,1.947,,
 2026-ME-house-2,house,ME,2,0,2302,ME-02,contested,3,Matthew Dunlap,Paul LePage,Paul LePage,R,Paul LePage,R,,11,384,1.0,335380,0.016,,
-2026-MI-house-1,house,MI,1,0,2601,MI-01,contested,7,Callie Barr,Jack Bergman,Jack Bergman,R,Jack Bergman,R,,36,300,0.64,404950,-0.001,,
-2026-MI-house-2,house,MI,2,0,2602,MI-02,contested,4,Benjamin Ambrose,John Moolenaar,John Moolenaar,R,John Moolenaar,R,,20,323,0.8628,358741,0.076,,
-2026-MI-house-3,house,MI,3,0,2603,MI-03,contested,3,Hillary Scholten,Terri DeBoer,Hillary Scholten,D,Hillary Scholten,D,,3,196,0.8496,370668,-0.111,,
-2026-MI-house-4,house,MI,4,0,2604,MI-04,contested,3,Sean McCann,Bill Huizenga,Sean McCann,D,Sean McCann,D,,6,157,0.5658,371758,-1.071,,
+2026-MI-house-1,house,MI,1,0,2601,MI-01,contested,7,Callie Barr,Jack Bergman,Jack Bergman,R,Jack Bergman,R,,36,403,0.7993,404950,-0.001,,
+2026-MI-house-2,house,MI,2,0,2602,MI-02,contested,4,Benjamin Ambrose,John Moolenaar,John Moolenaar,R,John Moolenaar,R,,20,368,0.9593,358741,0.076,,
+2026-MI-house-3,house,MI,3,0,2603,MI-03,contested,3,Hillary Scholten,Terri DeBoer,Hillary Scholten,D,Hillary Scholten,D,,3,244,1.0,370668,-0.111,,
+2026-MI-house-4,house,MI,4,0,2604,MI-04,contested,3,Sean McCann,Bill Huizenga,Sean McCann,D,Sean McCann,D,,6,272,1.0,371758,-1.071,,
 2026-MI-house-5,house,MI,5,0,2605,MI-05,contested,5,Christian Vukasovich,Tim Walberg,Tim Walberg,R,Tim Walberg,R,,10,341,0.9918,337595,-0.032,,
-2026-MI-house-6,house,MI,6,0,2606,MI-06,contested,6,Debbie Dingell,Heather Smiley,Debbie Dingell,D,Debbie Dingell,D,,4,136,0.5637,390218,4.417,,
-2026-MI-house-7,house,MI,7,0,2607,MI-07,contested,3,William Lawrence,Tom Barrett,William Lawrence,D,William Lawrence,D,,7,200,0.7175,397486,-0.054,,
-2026-MI-house-8,house,MI,8,0,2608,MI-08,contested,5,Kristen McDonald Rivet,Tom Smith,Kristen McDonald Rivet,D,Kristen McDonald Rivet,D,,5,240,0.8578,352924,0.001,,
-2026-MI-house-9,house,MI,9,0,2609,MI-09,contested,6,Ray Pooley,Lisa McClain,Lisa McClain,R,Lisa McClain,R,,7,185,0.7433,395847,-0.038,,
+2026-MI-house-6,house,MI,6,0,2606,MI-06,contested,6,Debbie Dingell,Heather Smiley,Debbie Dingell,D,Debbie Dingell,D,,4,226,1.0,390218,4.417,,
+2026-MI-house-7,house,MI,7,0,2607,MI-07,contested,3,William Lawrence,Tom Barrett,William Lawrence,D,William Lawrence,D,,7,265,1.0,397486,-0.054,,
+2026-MI-house-8,house,MI,8,0,2608,MI-08,contested,5,Kristen McDonald Rivet,Tom Smith,Kristen McDonald Rivet,D,Kristen McDonald Rivet,D,,5,241,0.8596,352924,0.001,,
+2026-MI-house-9,house,MI,9,0,2609,MI-09,contested,6,Ray Pooley,Lisa McClain,Lisa McClain,R,Lisa McClain,R,,7,273,0.9606,395847,-0.038,,
 2026-MI-house-10,house,MI,10,0,2610,MI-10,contested,5,Christina Hines,Michael Bouchard Jr.,Christina Hines,D,Christina Hines,D,,2,215,1.0,359286,-0.126,,
 2026-MI-house-11,house,MI,11,0,2611,MI-11,contested,5,Jeremy Moss,Ethan Baker,Jeremy Moss,D,Jeremy Moss,D,,1,230,1.0,392301,0.066,,
-2026-MI-house-12,house,MI,12,0,2612,MI-12,contested,5,Rashida Tlaib,James Hooper,Rashida Tlaib,D,Rashida Tlaib,D,,2,44,0.1562,325927,0.029,,
-2026-MI-house-13,house,MI,13,0,2613,MI-13,contested,5,Donavan McKinney,T.P. Nykoriak,Donavan McKinney,D,Donavan McKinney,D,,1,0,,275192,-0.098,,
+2026-MI-house-12,house,MI,12,0,2612,MI-12,contested,5,Rashida Tlaib,James Hooper,Rashida Tlaib,D,Rashida Tlaib,D,,2,347,1.0,325927,0.029,,
+2026-MI-house-13,house,MI,13,0,2613,MI-13,contested,5,Donavan McKinney,T.P. Nykoriak,Donavan McKinney,D,Donavan McKinney,D,,1,375,0.9998,275192,-0.098,,
 2026-MN-house-1,house,MN,1,0,2701,MN-01,contested,2,Jake Johnson,Brad Finstad,Jake Johnson,D,Jake Johnson,D,,21,750,1.0,326197,0.057,,
 2026-MN-house-2,house,MN,2,0,2702,MN-02,contested,2,Matt Little,Eric Pratt,Matt Little,D,Matt Little,D,,5,260,1.0,375243,0.0,,
 2026-MN-house-3,house,MN,3,0,2703,MN-03,contested,2,Kelly Morrison,Tyler Bass,Kelly Morrison,D,Kelly Morrison,D,,2,229,1.0,378010,0.0,,
@@ -2465,56 +2465,56 @@ standard_race_id,office,state,seat,special,race_id,label,contest,candidates_n,de
 2026-ME-state_house-149,state_house,ME,149,0,ME-H-149,ME House District 149,contested,2,Mallory A. Cook,Timothy R. Towne,Mallory A. Cook,D,Mallory A. Cook,D,,1,3,1.0,4954,-0.202,4944,0.0
 2026-ME-state_house-150,state_house,ME,150,0,ME-H-150,ME House District 150,contested,2,Alexandros Orestis,Mark F. Zimmer,Alexandros Orestis,D,Alexandros Orestis,D,,1,4,1.0,5272,0.0,5272,0.0
 2026-ME-state_house-151,state_house,ME,151,0,ME-H-151,ME House District 151,contested,2,Kristi M. Mathieson,Suzanne Johnson,Kristi M. Mathieson,D,Kristi M. Mathieson,D,,1,2,1.0,5116,0.0,5116,0.0
-2026-MI-state_house-1,state_house,MI,1,0,MI-H-1,MI House District 1,contested,2,Tyrone Carter,Valerie Whittaker,Tyrone Carter,D,Tyrone Carter,D,,1,0,,20655,-0.218,20610,0.0
-2026-MI-state_house-2,state_house,MI,2,0,MI-H-2,MI House District 2,contested,2,Joanna Whaley,Ron Kokinda,Joanna Whaley,D,Joanna Whaley,D,,1,0,,35876,-0.287,35773,0.0
-2026-MI-state_house-3,state_house,MI,3,0,MI-H-3,MI House District 3,contested,2,Alabas Farhat,Gus Tarraf,Alabas Farhat,D,Alabas Farhat,D,,1,0,,29439,-0.285,29355,0.0
-2026-MI-state_house-4,state_house,MI,4,0,MI-H-4,MI House District 4,contested,2,Regina Ross,Everett Davis,Regina Ross,D,Regina Ross,D,,1,0,,28321,-0.166,28274,0.0
-2026-MI-state_house-5,state_house,MI,5,0,MI-H-5,MI House District 5,contested,2,Candace Calloway,Chris Venable,Candace Calloway,D,Candace Calloway,D,,2,12,0.387,24288,62.624,39498,0.0
+2026-MI-state_house-1,state_house,MI,1,0,MI-H-1,MI House District 1,contested,2,Tyrone Carter,Valerie Whittaker,Tyrone Carter,D,Tyrone Carter,D,,1,48,1.0,20655,-0.218,20610,0.0
+2026-MI-state_house-2,state_house,MI,2,0,MI-H-2,MI House District 2,contested,2,Joanna Whaley,Ron Kokinda,Joanna Whaley,D,Joanna Whaley,D,,1,21,1.0,35876,-0.287,35773,0.0
+2026-MI-state_house-3,state_house,MI,3,0,MI-H-3,MI House District 3,contested,2,Alabas Farhat,Gus Tarraf,Alabas Farhat,D,Alabas Farhat,D,,1,34,1.0,29439,-0.285,29355,0.0
+2026-MI-state_house-4,state_house,MI,4,0,MI-H-4,MI House District 4,contested,2,Regina Ross,Everett Davis,Regina Ross,D,Regina Ross,D,,1,72,1.0,28321,-0.166,28274,0.0
+2026-MI-state_house-5,state_house,MI,5,0,MI-H-5,MI House District 5,contested,2,Candace Calloway,Chris Venable,Candace Calloway,D,Candace Calloway,D,,2,60,1.0,24288,62.624,39498,0.0
 2026-MI-state_house-6,state_house,MI,6,0,MI-H-6,MI House District 6,contested,2,Melanie Macey,Mike Steger,Melanie Macey,D,Melanie Macey,D,,1,28,1.0,0,,54362,0.0
-2026-MI-state_house-7,state_house,MI,7,0,MI-H-7,MI House District 7,contested,2,Tonya Myers Phillips,Reginald Moorer,Tonya Myers Phillips,D,Tonya Myers Phillips,D,,1,0,,26374,0.686,26555,0.0
-2026-MI-state_house-8,state_house,MI,8,0,MI-H-8,MI House District 8,contested,3,Chris Gilmer-Hill,Bruce P. Langran,Chris Gilmer-Hill,D,Chris Gilmer-Hill,D,,2,7,0.3627,24110,56.537,37741,0.0
-2026-MI-state_house-9,state_house,MI,9,0,MI-H-9,MI House District 9,contested,4,Willie Burton,Michele Lundgren,Willie Burton,D,Willie Burton,D,,1,0,,31366,-0.281,31278,0.0
-2026-MI-state_house-10,state_house,MI,10,0,MI-H-10,MI House District 10,contested,3,Veronica Paiz,Peter Ochs,Veronica Paiz,D,Veronica Paiz,D,,1,0,,44724,-0.168,44649,0.0
-2026-MI-state_house-11,state_house,MI,11,0,MI-H-11,MI House District 11,contested,2,Kimberly Fisher,Matthew Stafford,Kimberly Fisher,D,Kimberly Fisher,D,,2,15,0.4272,27711,-0.307,27626,0.0
-2026-MI-state_house-12,state_house,MI,12,0,MI-H-12,MI House District 12,contested,2,Kimberly L. Edwards,Randell J. Shafer,Kimberly L. Edwards,D,Kimberly L. Edwards,D,,2,16,0.7728,37554,-0.32,37434,0.0
+2026-MI-state_house-7,state_house,MI,7,0,MI-H-7,MI House District 7,contested,2,Tonya Myers Phillips,Reginald Moorer,Tonya Myers Phillips,D,Tonya Myers Phillips,D,,1,51,1.0,26374,0.686,26555,0.0
+2026-MI-state_house-8,state_house,MI,8,0,MI-H-8,MI House District 8,contested,3,Chris Gilmer-Hill,Bruce P. Langran,Chris Gilmer-Hill,D,Chris Gilmer-Hill,D,,2,65,1.0,24110,56.537,37741,0.0
+2026-MI-state_house-9,state_house,MI,9,0,MI-H-9,MI House District 9,contested,4,Willie Burton,Michele Lundgren,Willie Burton,D,Willie Burton,D,,1,59,1.0,31366,-0.281,31278,0.0
+2026-MI-state_house-10,state_house,MI,10,0,MI-H-10,MI House District 10,contested,3,Veronica Paiz,Peter Ochs,Veronica Paiz,D,Veronica Paiz,D,,1,37,1.0,44724,-0.168,44649,0.0
+2026-MI-state_house-11,state_house,MI,11,0,MI-H-11,MI House District 11,contested,2,Kimberly Fisher,Matthew Stafford,Kimberly Fisher,D,Kimberly Fisher,D,,2,56,1.0,27711,-0.307,27626,0.0
+2026-MI-state_house-12,state_house,MI,12,0,MI-H-12,MI House District 12,contested,2,Kimberly L. Edwards,Randell J. Shafer,Kimberly L. Edwards,D,Kimberly L. Edwards,D,,2,32,1.0,37554,-0.32,37434,0.0
 2026-MI-state_house-13,state_house,MI,13,0,MI-H-13,MI House District 13,contested,2,Mai Xiong,Mark Thomas Foster,Mai Xiong,D,Mai Xiong,D,,1,27,1.0,40866,-0.392,40706,0.0
 2026-MI-state_house-14,state_house,MI,14,0,MI-H-14,MI House District 14,contested,3,Mike McFall,Larry Szyska,Mike McFall,D,Mike McFall,D,,2,33,1.0,40111,0.05,40131,0.0
-2026-MI-state_house-15,state_house,MI,15,0,MI-H-15,MI House District 15,contested,2,Jalal Abdallah,Hassan H Nehme,Jalal Abdallah,D,Jalal Abdallah,D,,1,0,,36464,-0.76,36187,0.0
-2026-MI-state_house-16,state_house,MI,16,0,MI-H-16,MI House District 16,contested,2,Stephanie A. Young,Brian M. Duggan,Stephanie A. Young,D,Stephanie A. Young,D,,1,0,,41974,-0.041,41957,0.0
-2026-MI-state_house-17,state_house,MI,17,0,MI-H-17,MI House District 17,contested,2,Laurie Pohutsky,Ken Crider,Laurie Pohutsky,D,Laurie Pohutsky,D,,1,0,,39093,0.588,39323,0.0
+2026-MI-state_house-15,state_house,MI,15,0,MI-H-15,MI House District 15,contested,2,Jalal Abdallah,Hassan H Nehme,Jalal Abdallah,D,Jalal Abdallah,D,,1,29,1.0,36464,-0.76,36187,0.0
+2026-MI-state_house-16,state_house,MI,16,0,MI-H-16,MI House District 16,contested,2,Stephanie A. Young,Brian M. Duggan,Stephanie A. Young,D,Stephanie A. Young,D,,1,42,1.0,41974,-0.041,41957,0.0
+2026-MI-state_house-17,state_house,MI,17,0,MI-H-17,MI House District 17,contested,2,Laurie Pohutsky,Ken Crider,Laurie Pohutsky,D,Laurie Pohutsky,D,,1,38,1.0,39093,0.588,39323,0.0
 2026-MI-state_house-18,state_house,MI,18,0,MI-H-18,MI House District 18,contested,2,Kelly Garrett,Ryan Foster,Kelly Garrett,D,Kelly Garrett,D,,1,37,1.0,0,,47323,0.0
 2026-MI-state_house-19,state_house,MI,19,0,MI-H-19,MI House District 19,contested,2,Samantha Steckloff,Kevin J. Hammer,Samantha Steckloff,D,Samantha Steckloff,D,,1,34,1.0,0,,50243,0.0
 2026-MI-state_house-20,state_house,MI,20,0,MI-H-20,MI House District 20,contested,2,Noah Arbit,S. David Sullivan,Noah Arbit,D,Noah Arbit,D,,1,30,1.0,0,,51896,0.0
 2026-MI-state_house-21,state_house,MI,21,0,MI-H-21,MI House District 21,contested,2,Kelly Breen,Ross Barranco,Kelly Breen,D,Kelly Breen,D,,1,33,1.0,0,,43205,0.0
-2026-MI-state_house-22,state_house,MI,22,0,MI-H-22,MI House District 22,contested,2,Lisa McIntyre,Casey J. Noce,Lisa McIntyre,D,Lisa McIntyre,D,,1,0,,54164,0.087,54211,0.0
-2026-MI-state_house-23,state_house,MI,23,0,MI-H-23,MI House District 23,contested,3,Jason Morgan,Miriam Corvino,Jason Morgan,D,Jason Morgan,D,,3,25,0.7873,42524,0.089,42562,0.0
-2026-MI-state_house-24,state_house,MI,24,0,MI-H-24,MI House District 24,contested,2,Ranjeev Puri,Allison Kay Fuller,Ranjeev Puri,D,Ranjeev Puri,D,,1,0,,47062,-0.34,46902,0.0
-2026-MI-state_house-25,state_house,MI,25,0,MI-H-25,MI House District 25,contested,2,Peter Herzberg,Dawn Udell,Peter Herzberg,D,Peter Herzberg,D,,1,0,,37241,-0.357,37108,0.0
-2026-MI-state_house-26,state_house,MI,26,0,MI-H-26,MI House District 26,contested,2,Dylan Wegela,Chris Dobis,Dylan Wegela,D,Dylan Wegela,D,,1,0,,34342,-0.434,34193,0.0
-2026-MI-state_house-27,state_house,MI,27,0,MI-H-27,MI House District 27,contested,2,Jaime Churches,Rylee Linting,Jaime Churches,D,Jaime Churches,D,,1,0,,44676,-0.184,44594,0.0
-2026-MI-state_house-28,state_house,MI,28,0,MI-H-28,MI House District 28,contested,2,Sherry A. Berecz,Jamie Thompson,Sherry A. Berecz,D,Sherry A. Berecz,D,,2,8,0.2009,41243,-0.23,41148,0.0
-2026-MI-state_house-29,state_house,MI,29,0,MI-H-29,MI House District 29,contested,2,Darian Counts,James DeSana,James DeSana,R,James DeSana,R,,2,8,0.2611,37946,-0.319,37825,0.0
+2026-MI-state_house-22,state_house,MI,22,0,MI-H-22,MI House District 22,contested,2,Lisa McIntyre,Casey J. Noce,Lisa McIntyre,D,Lisa McIntyre,D,,1,29,1.0,54164,0.087,54211,0.0
+2026-MI-state_house-23,state_house,MI,23,0,MI-H-23,MI House District 23,contested,3,Jason Morgan,Miriam Corvino,Jason Morgan,D,Jason Morgan,D,,3,29,1.0,42524,0.089,42562,0.0
+2026-MI-state_house-24,state_house,MI,24,0,MI-H-24,MI House District 24,contested,2,Ranjeev Puri,Allison Kay Fuller,Ranjeev Puri,D,Ranjeev Puri,D,,1,18,1.0,47062,-0.34,46902,0.0
+2026-MI-state_house-25,state_house,MI,25,0,MI-H-25,MI House District 25,contested,2,Peter Herzberg,Dawn Udell,Peter Herzberg,D,Peter Herzberg,D,,1,21,1.0,37241,-0.357,37108,0.0
+2026-MI-state_house-26,state_house,MI,26,0,MI-H-26,MI House District 26,contested,2,Dylan Wegela,Chris Dobis,Dylan Wegela,D,Dylan Wegela,D,,1,32,1.0,34342,-0.434,34193,0.0
+2026-MI-state_house-27,state_house,MI,27,0,MI-H-27,MI House District 27,contested,2,Jaime Churches,Rylee Linting,Jaime Churches,D,Jaime Churches,D,,1,20,1.0,44676,-0.184,44594,0.0
+2026-MI-state_house-28,state_house,MI,28,0,MI-H-28,MI House District 28,contested,2,Sherry A. Berecz,Jamie Thompson,Sherry A. Berecz,D,Sherry A. Berecz,D,,2,32,1.0,41243,-0.23,41148,0.0
+2026-MI-state_house-29,state_house,MI,29,0,MI-H-29,MI House District 29,contested,2,Darian Counts,James DeSana,James DeSana,R,James DeSana,R,,2,25,1.0,37946,-0.319,37825,0.0
 2026-MI-state_house-30,state_house,MI,30,0,MI-H-30,MI House District 30,contested,2,Omar G. Ferdin,William Bruck,William Bruck,R,William Bruck,R,,2,41,1.0,42536,0.007,42539,0.0
-2026-MI-state_house-31,state_house,MI,31,0,MI-H-31,MI House District 31,contested,2,Shannon Dare Wayne,Laura M. Perry,Shannon Dare Wayne,D,Shannon Dare Wayne,D,,4,16,0.4921,46006,0.03,46020,0.0
+2026-MI-state_house-31,state_house,MI,31,0,MI-H-31,MI House District 31,contested,2,Shannon Dare Wayne,Laura M. Perry,Shannon Dare Wayne,D,Shannon Dare Wayne,D,,4,30,1.0,46006,0.03,46020,0.0
 2026-MI-state_house-32,state_house,MI,32,0,MI-H-32,MI House District 32,contested,4,Jimmie Wilson Jr.,Mike Eller,Jimmie Wilson Jr.,D,Jimmie Wilson Jr.,D,,1,22,1.0,40714,0.039,40730,0.0
 2026-MI-state_house-33,state_house,MI,33,0,MI-H-33,MI House District 33,contested,2,Morgan Foreman,Catherine Rogers,Morgan Foreman,D,Morgan Foreman,D,,1,29,1.0,51421,0.115,51480,0.0
 2026-MI-state_house-34,state_house,MI,34,0,MI-H-34,MI House District 34,contested,2,John Dahlgren,Nancy Jenkins-Arno,Nancy Jenkins-Arno,R,Nancy Jenkins-Arno,R,,1,36,1.0,0,,40371,0.0
 2026-MI-state_house-35,state_house,MI,35,0,MI-H-35,MI House District 35,contested,2,Jeff Cooley,Jennifer Wortz,Jennifer Wortz,R,Jennifer Wortz,R,,3,48,1.0,36124,0.003,36125,0.0
 2026-MI-state_house-36,state_house,MI,36,0,MI-H-36,MI House District 36,contested,2,Cole Slaski,Steve Carra,Steve Carra,R,Steve Carra,R,,2,53,0.9972,35032,0.288,35133,0.0
 2026-MI-state_house-37,state_house,MI,37,0,MI-H-37,MI House District 37,contested,2,Angela M. Jones,Brad Paquette,Brad Paquette,R,Brad Paquette,R,,2,41,0.9998,37239,0.019,37246,0.0
-2026-MI-state_house-38,state_house,MI,38,0,MI-H-38,MI House District 38,contested,3,Joey Andrews,Mark Krieger,Joey Andrews,D,Joey Andrews,D,,3,35,0.844,45726,0.022,45736,0.0
-2026-MI-state_house-39,state_house,MI,39,0,MI-H-39,MI House District 39,contested,3,Kerry Tapper,Pauline Wendzel,Pauline Wendzel,R,Pauline Wendzel,R,,3,30,0.88,39267,0.008,39270,0.0
+2026-MI-state_house-38,state_house,MI,38,0,MI-H-38,MI House District 38,contested,3,Joey Andrews,Mark Krieger,Joey Andrews,D,Joey Andrews,D,,3,41,0.9997,45726,0.022,45736,0.0
+2026-MI-state_house-39,state_house,MI,39,0,MI-H-39,MI House District 39,contested,3,Kerry Tapper,Pauline Wendzel,Pauline Wendzel,R,Pauline Wendzel,R,,3,34,1.0,39267,0.008,39270,0.0
 2026-MI-state_house-40,state_house,MI,40,0,MI-H-40,MI House District 40,contested,2,Matt Longjohn,Robert M. Sitarski,Matt Longjohn,D,Matt Longjohn,D,,1,28,1.0,47967,-0.196,47873,0.0
 2026-MI-state_house-41,state_house,MI,41,0,MI-H-41,MI House District 41,contested,3,Jen Strebs,Nicole C. Sabel,Jen Strebs,D,Jen Strebs,D,,1,25,1.0,34494,-0.258,34405,0.0
-2026-MI-state_house-42,state_house,MI,42,0,MI-H-42,MI House District 42,contested,2,Nick Rowe,Matt Hall,Matt Hall,R,Matt Hall,R,,2,30,0.8351,46300,0.069,46332,0.0
-2026-MI-state_house-43,state_house,MI,43,0,MI-H-43,MI House District 43,contested,2,Alan Swank,Rachelle Smit,Rachelle Smit,R,Rachelle Smit,R,,4,9,0.2928,0,,46349,0.0
+2026-MI-state_house-42,state_house,MI,42,0,MI-H-42,MI House District 42,contested,2,Nick Rowe,Matt Hall,Matt Hall,R,Matt Hall,R,,2,34,1.0,46300,0.069,46332,0.0
+2026-MI-state_house-43,state_house,MI,43,0,MI-H-43,MI House District 43,contested,2,Alan Swank,Rachelle Smit,Rachelle Smit,R,Rachelle Smit,R,,4,34,1.0,0,,46349,0.0
 2026-MI-state_house-44,state_house,MI,44,0,MI-H-44,MI House District 44,contested,2,Jim Haadsma,Steve Frisbie,Jim Haadsma,D,Jim Haadsma,D,,1,29,0.9999,0,,33573,0.0
 2026-MI-state_house-45,state_house,MI,45,0,MI-H-45,MI House District 45,contested,2,Randy Davis,Sarah Lightner,Sarah Lightner,R,Sarah Lightner,R,,3,39,1.0,41970,0.017,41977,0.0
 2026-MI-state_house-46,state_house,MI,46,0,MI-H-46,MI House District 46,contested,2,Jan Maino,Kathy Schmaltz,Jan Maino,D,Jan Maino,D,,2,30,1.0,34453,0.015,34458,0.0
 2026-MI-state_house-47,state_house,MI,47,0,MI-H-47,MI House District 47,contested,2,Carrie A. Rheingans,Justin Griffis,Carrie A. Rheingans,D,Carrie A. Rheingans,D,,2,39,1.0,53041,0.151,53121,0.0
-2026-MI-state_house-48,state_house,MI,48,0,MI-H-48,MI House District 48,contested,2,Jennifer A. Conlin,Brian Ignatowski,Jennifer A. Conlin,D,Jennifer A. Conlin,D,,3,20,0.494,53730,0.045,53754,0.0
-2026-MI-state_house-49,state_house,MI,49,0,MI-H-49,MI House District 49,contested,3,Dan Pelchat,Ann M. Bollin,Ann M. Bollin,R,Ann M. Bollin,R,,2,17,0.4193,0,,48183,0.0
-2026-MI-state_house-50,state_house,MI,50,0,MI-H-50,MI House District 50,contested,2,Cassie Canedo,Jason Woolford,Jason Woolford,R,Jason Woolford,R,,1,0,,0,,50505,0.0
+2026-MI-state_house-48,state_house,MI,48,0,MI-H-48,MI House District 48,contested,2,Jennifer A. Conlin,Brian Ignatowski,Jennifer A. Conlin,D,Jennifer A. Conlin,D,,3,34,1.0,53730,0.045,53754,0.0
+2026-MI-state_house-49,state_house,MI,49,0,MI-H-49,MI House District 49,contested,3,Dan Pelchat,Ann M. Bollin,Ann M. Bollin,R,Ann M. Bollin,R,,2,35,1.0,0,,48183,0.0
+2026-MI-state_house-50,state_house,MI,50,0,MI-H-50,MI House District 50,contested,2,Cassie Canedo,Jason Woolford,Jason Woolford,R,Jason Woolford,R,,1,30,1.0,0,,50505,0.0
 2026-MI-state_house-51,state_house,MI,51,0,MI-H-51,MI House District 51,contested,2,Stacey McDuffie,Matt Maddock,Matt Maddock,R,Matt Maddock,R,,1,31,1.0,0,,50702,0.0
 2026-MI-state_house-52,state_house,MI,52,0,MI-H-52,MI House District 52,contested,2,Brendan P. Leddy,Mike Harris,Mike Harris,R,Mike Harris,R,,1,27,1.0,0,,48556,0.0
 2026-MI-state_house-53,state_house,MI,53,0,MI-H-53,MI House District 53,contested,2,Brenda Carter,Melissa Schultz,Brenda Carter,D,Brenda Carter,D,,1,23,1.0,0,,32498,0.0
@@ -2528,32 +2528,32 @@ standard_race_id,office,state,seat,special,race_id,label,contest,candidates_n,de
 2026-MI-state_house-61,state_house,MI,61,0,MI-H-61,MI House District 61,contested,2,Denise Mentzer,Robert Wojtowicz,Denise Mentzer,D,Denise Mentzer,D,,1,26,1.0,41862,-0.248,41758,0.0
 2026-MI-state_house-62,state_house,MI,62,0,MI-H-62,MI House District 62,contested,2,Matthew Smith,Alicia St. Germaine,Alicia St. Germaine,R,Alicia St. Germaine,R,,1,23,1.0,42522,-0.386,42358,0.0
 2026-MI-state_house-63,state_house,MI,63,0,MI-H-63,MI House District 63,contested,2,Jamie Sonneberger,Pamela Hornberger,Pamela Hornberger,R,Pamela Hornberger,R,,2,29,1.0,46146,-0.347,45986,0.0
-2026-MI-state_house-64,state_house,MI,64,0,MI-H-64,MI House District 64,contested,2,Ken Heuvelman,Joseph G. Pavlov,Joseph G. Pavlov,R,Joseph G. Pavlov,R,,2,33,0.9534,41704,0.017,41711,0.0
-2026-MI-state_house-65,state_house,MI,65,0,MI-H-65,MI House District 65,contested,2,James M. O'Brien,Jaime Greene,Jaime Greene,R,Jaime Greene,R,,3,28,0.6697,45911,0.037,45928,0.0
+2026-MI-state_house-64,state_house,MI,64,0,MI-H-64,MI House District 64,contested,2,Ken Heuvelman,Joseph G. Pavlov,Joseph G. Pavlov,R,Joseph G. Pavlov,R,,2,35,1.0,41704,0.017,41711,0.0
+2026-MI-state_house-65,state_house,MI,65,0,MI-H-65,MI House District 65,contested,2,James M. O'Brien,Jaime Greene,Jaime Greene,R,Jaime Greene,R,,3,39,1.0,45911,0.037,45928,0.0
 2026-MI-state_house-66,state_house,MI,66,0,MI-H-66,MI House District 66,contested,2,Ned Zimmer,Josh Schriver,Josh Schriver,R,Josh Schriver,R,,2,29,1.0,50896,0.02,50906,0.0
-2026-MI-state_house-67,state_house,MI,67,0,MI-H-67,MI House District 67,contested,2,Leslie Getz,Phil Green,Phil Green,R,Phil Green,R,,3,11,0.3863,0,,43502,0.0
+2026-MI-state_house-67,state_house,MI,67,0,MI-H-67,MI House District 67,contested,2,Leslie Getz,Phil Green,Phil Green,R,Phil Green,R,,3,30,1.0,0,,43502,0.0
 2026-MI-state_house-68,state_house,MI,68,0,MI-H-68,MI House District 68,contested,4,Matt Schlinker,David W. Martin,Matt Schlinker,D,Matt Schlinker,D,,2,29,1.0,0,,45514,0.0
 2026-MI-state_house-69,state_house,MI,69,0,MI-H-69,MI House District 69,contested,3,Jasper Ryan Martus,Patrick Duvendeck,Jasper Ryan Martus,D,Jasper Ryan Martus,D,,1,38,1.0,0,,39912,0.0
 2026-MI-state_house-70,state_house,MI,70,0,MI-H-70,MI House District 70,contested,2,Cynthia R. Neeley,Larry Hutchinson,Cynthia R. Neeley,D,Cynthia R. Neeley,D,,1,34,1.0,0,,28286,0.0
 2026-MI-state_house-71,state_house,MI,71,0,MI-H-71,MI House District 71,contested,2,Stephen Schlaack,Brian BeGole,Brian BeGole,R,Brian BeGole,R,,3,42,1.0,44636,0.018,44644,0.0
-2026-MI-state_house-72,state_house,MI,72,0,MI-H-72,MI House District 72,contested,2,Thomas Ryan,Mike Mueller,Mike Mueller,R,Mike Mueller,R,,3,28,0.896,0,,48517,0.0
+2026-MI-state_house-72,state_house,MI,72,0,MI-H-72,MI House District 72,contested,2,Thomas Ryan,Mike Mueller,Mike Mueller,R,Mike Mueller,R,,3,32,1.0,0,,48517,0.0
 2026-MI-state_house-73,state_house,MI,73,0,MI-H-73,MI House District 73,contested,2,Julie Brixie,Joshua Jon Rockey,Julie Brixie,D,Julie Brixie,D,,1,33,1.0,40558,-0.313,40431,0.0
 2026-MI-state_house-74,state_house,MI,74,0,MI-H-74,MI House District 74,contested,2,Harold A. Pope,Clinton Tarver,Harold A. Pope,D,Harold A. Pope,D,,1,22,1.0,39649,-0.27,39542,0.0
 2026-MI-state_house-75,state_house,MI,75,0,MI-H-75,MI House District 75,contested,2,Penelope Tsernoglou,Frank Lambert,Penelope Tsernoglou,D,Penelope Tsernoglou,D,,3,35,1.0,47424,0.063,47454,0.0
 2026-MI-state_house-76,state_house,MI,76,0,MI-H-76,MI House District 76,contested,2,Angela Witwer,Bill Kaiser,Angela Witwer,D,Angela Witwer,D,,1,31,1.0,46467,0.028,46480,0.0
 2026-MI-state_house-77,state_house,MI,77,0,MI-H-77,MI House District 77,contested,3,Emily Dievendorf,Sally Jo Nelton,Emily Dievendorf,D,Emily Dievendorf,D,,3,30,1.0,44616,0.029,44629,0.0
 2026-MI-state_house-78,state_house,MI,78,0,MI-H-78,MI House District 78,contested,3,Rachel Gross,Brandon L. Strong,Brandon L. Strong,R,Brandon L. Strong,R,,4,39,0.9929,40511,0.007,40514,0.0
-2026-MI-state_house-79,state_house,MI,79,0,MI-H-79,MI House District 79,contested,2,Zach Abbott,Angela Rigas,Angela Rigas,R,Angela Rigas,R,,3,29,0.925,48384,0.01,48389,0.0
+2026-MI-state_house-79,state_house,MI,79,0,MI-H-79,MI House District 79,contested,2,Zach Abbott,Angela Rigas,Angela Rigas,R,Angela Rigas,R,,3,32,1.0,48384,0.01,48389,0.0
 2026-MI-state_house-80,state_house,MI,80,0,MI-H-80,MI House District 80,contested,2,Lily Cheng-Schulting,Doug Lee,Lily Cheng-Schulting,D,Lily Cheng-Schulting,D,,1,30,1.0,46099,-0.191,46011,0.0
 2026-MI-state_house-81,state_house,MI,81,0,MI-H-81,MI House District 81,contested,2,Stephen Wooden,Holly DeBoer,Stephen Wooden,D,Stephen Wooden,D,,1,30,1.0,49322,-0.172,49237,0.0
 2026-MI-state_house-82,state_house,MI,82,0,MI-H-82,MI House District 82,contested,2,Kristian C. Grant,Ryan Malinoski,Kristian C. Grant,D,Kristian C. Grant,D,,1,27,1.0,36960,-0.26,36864,0.0
 2026-MI-state_house-83,state_house,MI,83,0,MI-H-83,MI House District 83,contested,2,John Fitzgerald,Cindy Ramirez,John Fitzgerald,D,John Fitzgerald,D,,1,21,1.0,32924,-0.325,32817,0.0
 2026-MI-state_house-84,state_house,MI,84,0,MI-H-84,MI House District 84,contested,2,Khristian Silvis,Drew Jake Robbins,Khristian Silvis,D,Khristian Silvis,D,,1,28,1.0,44100,-0.27,43981,0.0
-2026-MI-state_house-85,state_house,MI,85,0,MI-H-85,MI House District 85,contested,2,Richard Abraham,Bradley Slagh,Bradley Slagh,R,Bradley Slagh,R,,1,0,,0,,48757,0.0
-2026-MI-state_house-86,state_house,MI,86,0,MI-H-86,MI House District 86,contested,2,Joseph McClusky,Nancy DeBoer,Joseph McClusky,D,Joseph McClusky,D,,2,0,,0,,43992,0.0
+2026-MI-state_house-85,state_house,MI,85,0,MI-H-85,MI House District 85,contested,2,Richard Abraham,Bradley Slagh,Bradley Slagh,R,Bradley Slagh,R,,1,33,1.0,0,,48757,0.0
+2026-MI-state_house-86,state_house,MI,86,0,MI-H-86,MI House District 86,contested,2,Joseph McClusky,Nancy DeBoer,Joseph McClusky,D,Joseph McClusky,D,,2,32,1.0,0,,43992,0.0
 2026-MI-state_house-87,state_house,MI,87,0,MI-H-87,MI House District 87,contested,2,Will Snyder,Cody A. Chipman,Will Snyder,D,Will Snyder,D,,1,24,1.0,0,,34602,0.0
-2026-MI-state_house-88,state_house,MI,88,0,MI-H-88,MI House District 88,contested,2,Kiel Reid,Greg VanWoerkom,Greg VanWoerkom,R,Greg VanWoerkom,R,,2,6,0.2373,0,,51318,0.0
-2026-MI-state_house-89,state_house,MI,89,0,MI-H-89,MI House District 89,contested,2,Meegan Zickus,Joe Moss,Joe Moss,R,Joe Moss,R,,3,13,0.412,43090,0.039,43107,0.0
+2026-MI-state_house-88,state_house,MI,88,0,MI-H-88,MI House District 88,contested,2,Kiel Reid,Greg VanWoerkom,Greg VanWoerkom,R,Greg VanWoerkom,R,,2,40,1.0,0,,51318,0.0
+2026-MI-state_house-89,state_house,MI,89,0,MI-H-89,MI House District 89,contested,2,Meegan Zickus,Joe Moss,Joe Moss,R,Joe Moss,R,,3,39,1.0,43090,0.039,43107,0.0
 2026-MI-state_house-90,state_house,MI,90,0,MI-H-90,MI House District 90,contested,2,Rachel Crowther,Lynn Afendoulis,Lynn Afendoulis,R,Lynn Afendoulis,R,,1,33,1.0,51094,-0.207,50988,0.0
 2026-MI-state_house-91,state_house,MI,91,0,MI-H-91,MI House District 91,contested,2,Frank Lafata,Pat Outman,Pat Outman,R,Pat Outman,R,,3,39,1.0,41481,0.024,41491,0.0
 2026-MI-state_house-92,state_house,MI,92,0,MI-H-92,MI House District 92,contested,2,Luke Del Castillo,Jerry Neyer,Jerry Neyer,R,Jerry Neyer,R,,2,35,1.0,35174,-0.293,35071,0.0
@@ -2561,20 +2561,20 @@ standard_race_id,office,state,seat,special,race_id,label,contest,candidates_n,de
 2026-MI-state_house-94,state_house,MI,94,0,MI-H-94,MI House District 94,contested,2,Amos O'Neal,Don Sugg,Amos O'Neal,D,Amos O'Neal,D,,1,33,1.0,33998,-0.306,33894,0.0
 2026-MI-state_house-95,state_house,MI,95,0,MI-H-95,MI House District 95,contested,2,AnnMarie Horseman,Bill G. Schuette,Bill G. Schuette,R,Bill G. Schuette,R,,3,37,0.9986,45313,0.126,45370,0.0
 2026-MI-state_house-96,state_house,MI,96,0,MI-H-96,MI House District 96,contested,2,Christopher R. Girard,Timothy Beson,Timothy Beson,R,Timothy Beson,R,,1,0,,0,,42726,0.0
-2026-MI-state_house-97,state_house,MI,97,0,MI-H-97,MI House District 97,contested,2,Jack Bader,Briar Bearss,Briar Bearss,R,Briar Bearss,R,,4,22,0.5608,43006,0.021,43015,0.0
-2026-MI-state_house-98,state_house,MI,98,0,MI-H-98,MI House District 98,contested,2,Keith Brusseau,Gregory L. Alexander,Gregory L. Alexander,R,Gregory L. Alexander,R,,4,0,,0,,41690,0.0
-2026-MI-state_house-99,state_house,MI,99,0,MI-H-99,MI House District 99,contested,3,David Forgione,Mike Hoadley,Mike Hoadley,R,Mike Hoadley,R,,6,33,0.5341,43225,0.002,43226,0.0
-2026-MI-state_house-100,state_house,MI,100,0,MI-H-100,MI House District 100,contested,2,Tracy Ruell,Tom Kunse,Tom Kunse,R,Tom Kunse,R,,4,37,0.5675,41980,0.01,41984,0.0
-2026-MI-state_house-101,state_house,MI,101,0,MI-H-101,MI House District 101,contested,2,Christopher R. Crain,Jaxon Deur,Jaxon Deur,R,Jaxon Deur,R,,5,42,0.6539,42355,0.002,42356,0.0
-2026-MI-state_house-102,state_house,MI,102,0,MI-H-102,MI House District 102,contested,3,Angel Coon,Curt Vanderwall,Curt Vanderwall,R,Curt Vanderwall,R,,4,32,0.6947,0,,46115,0.0
+2026-MI-state_house-97,state_house,MI,97,0,MI-H-97,MI House District 97,contested,2,Jack Bader,Briar Bearss,Briar Bearss,R,Briar Bearss,R,,4,38,0.9174,43006,0.021,43015,0.0
+2026-MI-state_house-98,state_house,MI,98,0,MI-H-98,MI House District 98,contested,2,Keith Brusseau,Gregory L. Alexander,Gregory L. Alexander,R,Gregory L. Alexander,R,,4,41,0.6387,0,,41690,0.0
+2026-MI-state_house-99,state_house,MI,99,0,MI-H-99,MI House District 99,contested,3,David Forgione,Mike Hoadley,Mike Hoadley,R,Mike Hoadley,R,,6,50,0.7663,43225,0.002,43226,0.0
+2026-MI-state_house-100,state_house,MI,100,0,MI-H-100,MI House District 100,contested,2,Tracy Ruell,Tom Kunse,Tom Kunse,R,Tom Kunse,R,,4,56,0.9999,41980,0.01,41984,0.0
+2026-MI-state_house-101,state_house,MI,101,0,MI-H-101,MI House District 101,contested,2,Christopher R. Crain,Jaxon Deur,Jaxon Deur,R,Jaxon Deur,R,,5,46,0.6896,42355,0.002,42356,0.0
+2026-MI-state_house-102,state_house,MI,102,0,MI-H-102,MI House District 102,contested,3,Angel Coon,Curt Vanderwall,Curt Vanderwall,R,Curt Vanderwall,R,,4,50,0.9944,0,,46115,0.0
 2026-MI-state_house-103,state_house,MI,103,0,MI-H-103,MI House District 103,contested,3,Betsy Coffia,Edwin B. Dean,Betsy Coffia,D,Betsy Coffia,D,,3,39,1.0,57376,0.028,57392,0.0
 2026-MI-state_house-104,state_house,MI,104,0,MI-H-104,MI House District 104,contested,3,Mitchell Ryan Distin,John R. Roth,John R. Roth,R,John R. Roth,R,,6,36,0.5784,49858,0.018,49867,0.0
-2026-MI-state_house-105,state_house,MI,105,0,MI-H-105,MI House District 105,contested,3,Rachel Longendyke Teeter,Ken Borton,Ken Borton,R,Ken Borton,R,,7,29,0.3456,0,,46376,0.0
-2026-MI-state_house-106,state_house,MI,106,0,MI-H-106,MI House District 106,contested,2,Mary Lucille Hamilton,Cam Cavitt,Cam Cavitt,R,Cam Cavitt,R,,6,39,0.6073,0,,46433,0.0
-2026-MI-state_house-107,state_house,MI,107,0,MI-H-107,MI House District 107,contested,2,Melissa Perron,Parker Fairbairn,Parker Fairbairn,R,Parker Fairbairn,R,,5,33,0.6108,0,,48982,0.0
-2026-MI-state_house-108,state_house,MI,108,0,MI-H-108,MI House District 108,contested,2,Rachel M. Keys,Larry Johnson,Larry Johnson,R,Larry Johnson,R,,6,34,0.6098,39886,-0.005,39884,0.0
-2026-MI-state_house-109,state_house,MI,109,0,MI-H-109,MI House District 109,contested,2,Anna Aho Rink,Karl Bohnak,Anna Aho Rink,D,Anna Aho Rink,D,,4,34,0.8323,0,,44413,0.0
-2026-MI-state_house-110,state_house,MI,110,0,MI-H-110,MI House District 110,contested,2,Brian Irizarry,Gregory Markkanen,Gregory Markkanen,R,Gregory Markkanen,R,,6,51,0.683,0,,41113,0.0
+2026-MI-state_house-105,state_house,MI,105,0,MI-H-105,MI House District 105,contested,3,Rachel Longendyke Teeter,Ken Borton,Ken Borton,R,Ken Borton,R,,7,42,0.6272,0,,46376,0.0
+2026-MI-state_house-106,state_house,MI,106,0,MI-H-106,MI House District 106,contested,2,Mary Lucille Hamilton,Cam Cavitt,Cam Cavitt,R,Cam Cavitt,R,,6,60,0.8489,0,,46433,0.0
+2026-MI-state_house-107,state_house,MI,107,0,MI-H-107,MI House District 107,contested,2,Melissa Perron,Parker Fairbairn,Parker Fairbairn,R,Parker Fairbairn,R,,5,61,1.0,0,,48982,0.0
+2026-MI-state_house-108,state_house,MI,108,0,MI-H-108,MI House District 108,contested,2,Rachel M. Keys,Larry Johnson,Larry Johnson,R,Larry Johnson,R,,6,49,0.7469,39886,-0.005,39884,0.0
+2026-MI-state_house-109,state_house,MI,109,0,MI-H-109,MI House District 109,contested,2,Anna Aho Rink,Karl Bohnak,Anna Aho Rink,D,Anna Aho Rink,D,,4,40,0.9008,0,,44413,0.0
+2026-MI-state_house-110,state_house,MI,110,0,MI-H-110,MI House District 110,contested,2,Brian Irizarry,Gregory Markkanen,Gregory Markkanen,R,Gregory Markkanen,R,,6,76,1.0,0,,41113,0.0
 2026-MN-state_house-1A,state_house,MN,1A,0,MN-H-1A,MN House District 1A,contested,2,Leanna Sandahl,John Burkel,John Burkel,R,,,,4,174,1.0,,,18437,0.0
 2026-MN-state_house-1B,state_house,MN,1B,0,MN-H-1B,MN House District 1B,contested,2,Jennifer Compeau,Steve Gander,Steve Gander,R,,,,4,141,1.0,,,16817,0.0
 2026-MN-state_house-2A,state_house,MN,2A,0,MN-H-2A,MN House District 2A,contested,2,Reed J. Olson,Bidal Duran Jr,Bidal Duran Jr,R,,,,3,64,1.0,,,18051,0.0
@@ -5619,44 +5619,44 @@ standard_race_id,office,state,seat,special,race_id,label,contest,candidates_n,de
 2026-ME-state_senate-33,state_senate,ME,33,0,ME-S-33,ME Senate District 33,contested,2,Mark H. Vigliotta,Matthew A. Harrington,Matthew A. Harrington,R,Matthew A. Harrington,R,,1,5,1.0,16847,0.297,16897,0.0
 2026-ME-state_senate-34,state_senate,ME,34,0,ME-S-34,ME Senate District 34,contested,2,Daniel R. Sayre,Jonathan R. Fallon,Daniel R. Sayre,D,Daniel R. Sayre,D,,1,6,1.0,23910,-0.209,23860,0.0
 2026-ME-state_senate-35,state_senate,ME,35,0,ME-S-35,ME Senate District 35,contested,2,Michele Meyer,Julie N. Rakic,Michele Meyer,D,Michele Meyer,D,,1,6,1.0,22120,4.304,23072,0.0
-2026-MI-state_senate-1,state_senate,MI,1,0,MI-S-1,MI Senate District 1,contested,2,Justin Onwenu,Patrick O'Connell,Justin Onwenu,D,Justin Onwenu,D,,1,0,,81544,-0.273,81321,0.0
-2026-MI-state_senate-2,state_senate,MI,2,0,MI-S-2,MI Senate District 2,contested,3,Abbas Alawieh,Harry Sawicki,Abbas Alawieh,D,Abbas Alawieh,D,,1,0,,102570,-0.198,102367,0.0
-2026-MI-state_senate-3,state_senate,MI,3,0,MI-S-3,MI Senate District 3,contested,3,John Conyers III,Mark Ashley Price,John Conyers III,D,John Conyers III,D,,1,0,,82999,0.064,83052,0.0
-2026-MI-state_senate-4,state_senate,MI,4,0,MI-S-4,MI Senate District 4,contested,4,Darrin Camilleri,Marcie Grzywacz,Darrin Camilleri,D,Darrin Camilleri,D,,1,0,,121791,0.047,121848,0.0
-2026-MI-state_senate-5,state_senate,MI,5,0,MI-S-5,MI Senate District 5,contested,2,Matt Koleszar,Estelle Oliansky,Matt Koleszar,D,Matt Koleszar,D,,1,0,,126553,-0.314,126156,0.0
-2026-MI-state_senate-6,state_senate,MI,6,0,MI-S-6,MI Senate District 6,contested,2,Mary Cavanagh,Joi Pokerwinski,Mary Cavanagh,D,Mary Cavanagh,D,,1,0,,99182,-0.037,99145,0.0
+2026-MI-state_senate-1,state_senate,MI,1,0,MI-S-1,MI Senate District 1,contested,2,Justin Onwenu,Patrick O'Connell,Justin Onwenu,D,Justin Onwenu,D,,1,150,1.0,81544,-0.273,81321,0.0
+2026-MI-state_senate-2,state_senate,MI,2,0,MI-S-2,MI Senate District 2,contested,3,Abbas Alawieh,Harry Sawicki,Abbas Alawieh,D,Abbas Alawieh,D,,1,89,1.0,102570,-0.198,102367,0.0
+2026-MI-state_senate-3,state_senate,MI,3,0,MI-S-3,MI Senate District 3,contested,3,John Conyers III,Mark Ashley Price,John Conyers III,D,John Conyers III,D,,1,167,1.0,82999,0.064,83052,0.0
+2026-MI-state_senate-4,state_senate,MI,4,0,MI-S-4,MI Senate District 4,contested,4,Darrin Camilleri,Marcie Grzywacz,Darrin Camilleri,D,Darrin Camilleri,D,,1,73,1.0,121791,0.047,121848,0.0
+2026-MI-state_senate-5,state_senate,MI,5,0,MI-S-5,MI Senate District 5,contested,2,Matt Koleszar,Estelle Oliansky,Matt Koleszar,D,Matt Koleszar,D,,1,68,1.0,126553,-0.314,126156,0.0
+2026-MI-state_senate-6,state_senate,MI,6,0,MI-S-6,MI Senate District 6,contested,2,Mary Cavanagh,Joi Pokerwinski,Mary Cavanagh,D,Mary Cavanagh,D,,1,166,1.0,99182,-0.037,99145,0.0
 2026-MI-state_senate-7,state_senate,MI,7,0,MI-S-7,MI Senate District 7,contested,2,Jason Hoskins,Anthony Paesano,Jason Hoskins,D,Jason Hoskins,D,,1,88,1.0,0,,124628,0.0
-2026-MI-state_senate-8,state_senate,MI,8,0,MI-S-8,MI Senate District 8,contested,2,Dayna Polehanki,Kenneth D. Massey,Dayna Polehanki,D,Dayna Polehanki,D,,2,43,0.4854,141501,0.182,141758,0.0
+2026-MI-state_senate-8,state_senate,MI,8,0,MI-S-8,MI Senate District 8,contested,2,Dayna Polehanki,Kenneth D. Massey,Dayna Polehanki,D,Dayna Polehanki,D,,2,80,1.0,141501,0.182,141758,0.0
 2026-MI-state_senate-9,state_senate,MI,9,0,MI-S-9,MI Senate District 9,contested,4,Theresa Brooks,Michael Webber,Theresa Brooks,D,Theresa Brooks,D,,2,73,1.0,122912,0.08,123010,0.0
 2026-MI-state_senate-10,state_senate,MI,10,0,MI-S-10,MI Senate District 10,contested,2,Natalie Price,Michelle Nard,Natalie Price,D,Natalie Price,D,,2,86,1.0,132759,0.068,132849,0.0
 2026-MI-state_senate-11,state_senate,MI,11,0,MI-S-11,MI Senate District 11,contested,2,Veronica Klinefelt,Johnnie S. Townsend,Veronica Klinefelt,D,Veronica Klinefelt,D,,1,80,1.0,111114,-0.413,110655,0.0
-2026-MI-state_senate-12,state_senate,MI,12,0,MI-S-12,MI Senate District 12,contested,2,Kevin Hertel,John Goldwater,Kevin Hertel,D,Kevin Hertel,D,,3,52,0.7301,132450,-0.352,131984,0.0
+2026-MI-state_senate-12,state_senate,MI,12,0,MI-S-12,MI Senate District 12,contested,2,Kevin Hertel,John Goldwater,Kevin Hertel,D,Kevin Hertel,D,,3,69,1.0,132450,-0.352,131984,0.0
 2026-MI-state_senate-13,state_senate,MI,13,0,MI-S-13,MI Senate District 13,contested,2,Sean Carlson,Ryan Berman,Sean Carlson,D,Sean Carlson,D,,1,90,1.0,0,,135003,0.0
 2026-MI-state_senate-14,state_senate,MI,14,0,MI-S-14,MI Senate District 14,contested,2,Sue Shink,Tawn Shawnelle Beliger,Sue Shink,D,Sue Shink,D,,2,97,1.0,130937,0.066,131023,0.0
 2026-MI-state_senate-15,state_senate,MI,15,0,MI-S-15,MI Senate District 15,contested,2,Felicia Brabec,Jason Rogers,Felicia Brabec,D,Felicia Brabec,D,,3,77,1.0,136576,0.09,136699,0.0
 2026-MI-state_senate-16,state_senate,MI,16,0,MI-S-16,MI Senate District 16,contested,2,Deandre Barnes,Joseph Bellino Jr.,Joseph Bellino Jr.,R,Joseph Bellino Jr.,R,,3,116,1.0,121229,0.015,121247,0.0
 2026-MI-state_senate-17,state_senate,MI,17,0,MI-S-17,MI Senate District 17,contested,2,Ashleigh Baker,Jonathan Lindsey,Jonathan Lindsey,R,Jonathan Lindsey,R,,7,142,0.9999,108201,0.013,108215,0.0
-2026-MI-state_senate-18,state_senate,MI,18,0,MI-S-18,MI Senate District 18,contested,2,Anthony Pennock,Thomas A. Albert,Thomas A. Albert,R,Thomas A. Albert,R,,6,77,0.8391,122430,0.357,122867,0.0
+2026-MI-state_senate-18,state_senate,MI,18,0,MI-S-18,MI Senate District 18,contested,2,Anthony Pennock,Thomas A. Albert,Thomas A. Albert,R,Thomas A. Albert,R,,6,90,1.0,122430,0.357,122867,0.0
 2026-MI-state_senate-19,state_senate,MI,19,0,MI-S-19,MI Senate District 19,contested,2,Julie M. Rogers,Shaun Young,Julie M. Rogers,D,Julie M. Rogers,D,,2,88,1.0,129177,-0.207,128909,0.0
-2026-MI-state_senate-20,state_senate,MI,20,0,MI-S-20,MI Senate District 20,contested,3,Dale Murney,Chris Moraitis,Chris Moraitis,R,Chris Moraitis,R,,4,75,0.7498,122958,0.011,122971,0.0
+2026-MI-state_senate-20,state_senate,MI,20,0,MI-S-20,MI Senate District 20,contested,3,Dale Murney,Chris Moraitis,Chris Moraitis,R,Chris Moraitis,R,,4,99,0.9999,122958,0.011,122971,0.0
 2026-MI-state_senate-21,state_senate,MI,21,0,MI-S-21,MI Senate District 21,contested,2,Sarah Anthony,Josh Burns,Sarah Anthony,D,Sarah Anthony,D,,2,81,1.0,123255,0.054,123321,0.0
-2026-MI-state_senate-22,state_senate,MI,22,0,MI-S-22,MI Senate District 22,contested,2,Robert Hower,Mike Murphy,Mike Murphy,R,Mike Murphy,R,,5,23,0.2374,145742,0.025,145778,0.0
-2026-MI-state_senate-23,state_senate,MI,23,0,MI-S-23,MI Senate District 23,contested,2,Greg Hill,Donni Steele,Donni Steele,R,Donni Steele,R,,3,74,0.918,0,,144664,0.0
+2026-MI-state_senate-22,state_senate,MI,22,0,MI-S-22,MI Senate District 22,contested,2,Robert Hower,Mike Murphy,Mike Murphy,R,Mike Murphy,R,,5,88,1.0,145742,0.025,145778,0.0
+2026-MI-state_senate-23,state_senate,MI,23,0,MI-S-23,MI Senate District 23,contested,2,Greg Hill,Donni Steele,Donni Steele,R,Donni Steele,R,,3,80,1.0,0,,144664,0.0
 2026-MI-state_senate-24,state_senate,MI,24,0,MI-S-24,MI Senate District 24,contested,2,Edlira Sako,Douglas Chester Wozniak,Douglas Chester Wozniak,R,Douglas Chester Wozniak,R,,1,66,1.0,133665,-0.338,133213,0.0
-2026-MI-state_senate-25,state_senate,MI,25,0,MI-S-25,MI Senate District 25,contested,2,April L. Osentoski,Andrew Beeler,Andrew Beeler,R,Andrew Beeler,R,,6,67,0.6545,123985,-0.004,123980,0.0
-2026-MI-state_senate-26,state_senate,MI,26,0,MI-S-26,MI Senate District 26,contested,2,Brendan J. Johnson,Matthew Bierlein,Matthew Bierlein,R,Matthew Bierlein,R,,4,59,0.621,123083,0.019,123107,0.0
+2026-MI-state_senate-25,state_senate,MI,25,0,MI-S-25,MI Senate District 25,contested,2,April L. Osentoski,Andrew Beeler,Andrew Beeler,R,Andrew Beeler,R,,6,109,0.8773,123985,-0.004,123980,0.0
+2026-MI-state_senate-26,state_senate,MI,26,0,MI-S-26,MI Senate District 26,contested,2,Brendan J. Johnson,Matthew Bierlein,Matthew Bierlein,R,Matthew Bierlein,R,,4,100,1.0,123083,0.019,123107,0.0
 2026-MI-state_senate-27,state_senate,MI,27,0,MI-S-27,MI Senate District 27,contested,2,John D. Cherry,Bill Bain,John D. Cherry,D,John D. Cherry,D,,1,92,1.0,0,,107720,0.0
 2026-MI-state_senate-28,state_senate,MI,28,0,MI-S-28,MI Senate District 28,contested,4,Rashida Harrison,Julie L. DeRose,Rashida Harrison,D,Rashida Harrison,D,,3,94,1.0,126138,0.036,126183,0.0
 2026-MI-state_senate-29,state_senate,MI,29,0,MI-S-29,MI Senate District 29,contested,2,Abbie Groff-Blaszak,Brady A. Middleton,Abbie Groff-Blaszak,D,Abbie Groff-Blaszak,D,,1,74,1.0,110293,-0.25,110017,0.0
-2026-MI-state_senate-30,state_senate,MI,30,0,MI-S-30,MI Senate District 30,contested,2,Carol Glanville,Mark E. Huizenga,Carol Glanville,D,Carol Glanville,D,,2,70,0.8556,138706,0.347,139188,0.0
-2026-MI-state_senate-31,state_senate,MI,31,0,MI-S-31,MI Senate District 31,contested,2,Chris Kleinjans,John Wetzel,John Wetzel,R,John Wetzel,R,,2,0,,0,,142259,0.0
-2026-MI-state_senate-32,state_senate,MI,32,0,MI-S-32,MI Senate District 32,contested,2,Rebecca Amidon,Kim Cole,Rebecca Amidon,D,Rebecca Amidon,D,,5,92,0.8758,0,,123764,0.0
-2026-MI-state_senate-33,state_senate,MI,33,0,MI-S-33,MI Senate District 33,contested,2,Stan Opal,Gina Johnsen,Gina Johnsen,R,Gina Johnsen,R,,7,118,0.9913,122096,0.088,122203,0.0
-2026-MI-state_senate-34,state_senate,MI,34,0,MI-S-34,MI Senate District 34,contested,2,Tyler Landgraf,Roger Hauck,Roger Hauck,R,Roger Hauck,R,,11,127,0.8275,116811,0.001,116812,0.0
+2026-MI-state_senate-30,state_senate,MI,30,0,MI-S-30,MI Senate District 30,contested,2,Carol Glanville,Mark E. Huizenga,Carol Glanville,D,Carol Glanville,D,,2,88,1.0,138706,0.347,139188,0.0
+2026-MI-state_senate-31,state_senate,MI,31,0,MI-S-31,MI Senate District 31,contested,2,Chris Kleinjans,John Wetzel,John Wetzel,R,John Wetzel,R,,2,108,1.0,0,,142259,0.0
+2026-MI-state_senate-32,state_senate,MI,32,0,MI-S-32,MI Senate District 32,contested,2,Rebecca Amidon,Kim Cole,Rebecca Amidon,D,Rebecca Amidon,D,,5,114,1.0,0,,123764,0.0
+2026-MI-state_senate-33,state_senate,MI,33,0,MI-S-33,MI Senate District 33,contested,2,Stan Opal,Gina Johnsen,Gina Johnsen,R,Gina Johnsen,R,,7,122,1.0,122096,0.088,122203,0.0
+2026-MI-state_senate-34,state_senate,MI,34,0,MI-S-34,MI Senate District 34,contested,2,Tyler Landgraf,Roger Hauck,Roger Hauck,R,Roger Hauck,R,,11,146,0.983,116811,0.001,116812,0.0
 2026-MI-state_senate-35,state_senate,MI,35,0,MI-S-35,MI Senate District 35,contested,3,Chedrick Greene,Jason Tunney,Chedrick Greene,D,Chedrick Greene,D,,3,61,0.6399,122845,0.075,122937,0.0
-2026-MI-state_senate-36,state_senate,MI,36,0,MI-S-36,MI Senate District 36,contested,2,Mark W. Yonkman,Michele Hoitenga,Michele Hoitenga,R,Michele Hoitenga,R,,16,68,0.3462,135722,0.01,135736,0.0
-2026-MI-state_senate-37,state_senate,MI,37,0,MI-S-37,MI Senate District 37,contested,2,Kate Gallup,John Damoose,John Damoose,R,John Damoose,R,,8,106,0.7731,147545,0.023,147579,0.0
-2026-MI-state_senate-38,state_senate,MI,38,0,MI-S-38,MI Senate District 38,contested,3,Kelli J. Van Ginhoven,David Prestin,David Prestin,R,David Prestin,R,,15,116,0.6968,124915,0.011,124929,0.0
+2026-MI-state_senate-36,state_senate,MI,36,0,MI-S-36,MI Senate District 36,contested,2,Mark W. Yonkman,Michele Hoitenga,Michele Hoitenga,R,Michele Hoitenga,R,,16,119,0.5993,135722,0.01,135736,0.0
+2026-MI-state_senate-37,state_senate,MI,37,0,MI-S-37,MI Senate District 37,contested,2,Kate Gallup,John Damoose,John Damoose,R,John Damoose,R,,8,134,0.9035,147545,0.023,147579,0.0
+2026-MI-state_senate-38,state_senate,MI,38,0,MI-S-38,MI Senate District 38,contested,3,Kelli J. Van Ginhoven,David Prestin,David Prestin,R,David Prestin,R,,15,162,0.8714,124915,0.011,124929,0.0
 2026-MN-state_senate-1,state_senate,MN,1,0,MN-S-1,MN Senate District 1,contested,2,Bjorn Solberg,Mark Johnson,Mark Johnson,R,,,,8,315,1.0,,,35311,0.0
 2026-MN-state_senate-2,state_senate,MN,2,0,MN-S-2,MN Senate District 2,contested,3,Dan R. Rogers,Steve Green,Steve Green,R,,,,8,189,1.0,,,37799,0.0
 2026-MN-state_senate-3,state_senate,MN,3,0,MN-S-3,MN Senate District 3,contested,2,Grant Hauschild,Andrea Zupancich,Grant Hauschild,D,,,,5,132,1.0,,,45823,0.0

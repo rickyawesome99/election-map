@@ -61,10 +61,10 @@ ME,house,governor,151,391364,272710,391365,272710,3.8,1.12,71.5,105,85,91,,4% of
 ME,house,senate,151,379629,338596,379634,338595,3.9,0.96,71.3,105,85,90,,4% of the votes in precincts with no vote for the chamber
 ME,senate,governor,35,391364,272710,391363,272709,2.8,0.56,15.1,25,25,25,,3% of the votes in precincts with no vote for the chamber
 ME,senate,senate,35,379629,338596,379630,338595,2.9,0.59,15.3,25,24,25,,3% of the votes in precincts with no vote for the chamber
-MI,house,governor,110,2615232,2094548,2615257,2094563,0.0,0.34,94.4,110,110,99,yes,
-MI,house,senate,110,2521890,2180422,2521894,2180441,0.0,0.36,94.8,110,110,99,yes,
-MI,senate,governor,38,2615232,2094548,2615257,2094560,0.0,0.31,20.8,38,38,36,yes,
-MI,senate,senate,38,2521890,2180422,2521897,2180443,0.0,0.30,18.8,38,38,37,yes,
+MI,house,governor,110,2615231,2094547,2615257,2094569,0.2,0.18,94.4,110,110,99,yes,
+MI,house,senate,110,2521888,2180421,2521903,2180431,0.2,0.17,94.8,110,110,99,yes,
+MI,senate,governor,38,2615231,2094547,2615259,2094564,0.2,0.15,8.6,38,38,38,yes,
+MI,senate,senate,38,2521888,2180421,2521904,2180434,0.2,0.12,8.6,38,38,38,yes,
 MN,house,governor,134,1570672,1206705,1570672,1206705,0.0,0.00,12.6,117,117,116,yes,
 MN,house,senate,134,1521835,1233592,1521835,1233592,0.0,0.00,12.6,117,117,116,yes,
 MN,senate,governor,67,1570672,1206705,1570672,1206705,0.0,0.00,5.1,63,63,63,yes,
@@ -90,7 +90,7 @@ NM,senate,senate,0,0,0,459027,266515,100.0,,,0,0,0,,no legislative votes by prec
 NV,house,governor,42,568323,482163,568430,482326,0.0,2.22,23.3,27,27,22,yes,
 NV,senate,governor,11,567465,478312,568430,482326,44.1,128.20,141.5,8,5,8,,44% of the votes in precincts with no vote for the chamber
 NY,house,governor,150,3785783,2494124,3795629,2499723,0.0,0.57,14.4,97,97,97,yes,
-NY,senate,governor,63,3752599,2464528,3795629,2499723,1.0,0.31,51.4,45,43,45,,1% of the votes in precincts with no vote for the chamber
+NY,senate,governor,63,3785783,2494124,3795629,2499723,1.0,0.26,19.7,45,44,45,,1% of the votes in precincts with no vote for the chamber
 OH,house,governor,99,2460474,2065047,2460470,2065050,0.0,0.00,1.9,90,90,90,yes,
 OH,house,senate,99,2354302,2104029,2354300,2104029,0.0,0.00,1.9,90,90,90,yes,
 OH,senate,governor,17,1936552,1390321,2460475,2065047,50.0,37.18,201.7,16,5,16,,50% of the votes in precincts with no vote for the chamber
@@ -119,10 +119,10 @@ SD,senate,governor,35,111161,193335,111161,193334,0.0,0.00,6.5,12,12,12,yes,
 SD,senate,senate,35,120513,184590,120513,184591,0.0,0.00,6.6,12,11,11,yes,
 TN,house,senate,99,887622,1138901,887624,1138901,0.0,0.00,7.6,59,59,59,yes,
 TN,senate,senate,17,726007,734919,887621,1138899,47.3,44.31,83.8,7,3,7,,47% of the votes in precincts with no vote for the chamber
-TX,house,governor,144,4981710,4327478,5253029,4540464,5.0,0.00,91.6,129,125,129,,5% of the votes in precincts with no vote for the chamber
-TX,house,senate,144,5187236,4065801,5469625,4264320,5.0,0.01,91.6,129,125,129,,5% of the votes in precincts with no vote for the chamber
-TX,senate,governor,16,4345957,3598940,5253030,4540462,50.0,39.38,265.8,14,1,14,,50% of the votes in precincts with no vote for the chamber
-TX,senate,senate,16,4525129,3375088,5469624,4264320,50.0,39.46,266.1,14,1,14,,50% of the votes in precincts with no vote for the chamber
+TX,house,governor,150,5253003,4540460,5253029,4540464,5.0,0.00,18.0,133,131,133,,5% of the votes in precincts with no vote for the chamber
+TX,house,senate,150,5469596,4264309,5469625,4264320,5.0,0.01,18.0,133,131,133,,5% of the votes in precincts with no vote for the chamber
+TX,senate,governor,16,4462142,3750017,5253030,4540462,50.0,39.38,298.1,14,1,14,,50% of the votes in precincts with no vote for the chamber
+TX,senate,senate,16,4646616,3518586,5469624,4264320,50.0,39.46,298.4,14,1,14,,50% of the votes in precincts with no vote for the chamber
 VA,house,senate,0,0,0,2251716,1393864,100.0,,,0,0,0,,no legislative votes by precinct
 VA,senate,senate,0,0,0,2251716,1393865,100.0,,,0,0,0,,no legislative votes by precinct
 VT,house,governor,109,141631,162048,141631,162048,0.0,0.00,33.2,59,35,32,yes,

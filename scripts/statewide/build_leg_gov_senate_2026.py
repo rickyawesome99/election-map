@@ -98,6 +98,14 @@ def split(rows, placement):
                 if f == fips:
                     for s, w in d.items():
                         base[s] += w
+        if not sum(base.values()):
+            # no vote of this race placed in the county (its statewide race is held by county while its legislative
+            # seats are by precinct: Ogemaw, Michigan, 2026): by the county's legislative votes
+            base = defaultdict(float)
+            for unit, seats in placement.items():
+                if unit.split("-")[1] == fips:
+                    for s, w in seats.items():
+                        base[s] += w
         t = sum(base.values())
         if t <= 0:
             lost += v
