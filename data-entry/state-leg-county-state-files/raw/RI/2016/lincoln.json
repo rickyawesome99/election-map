@@ -1,0 +1,90 @@
+{ "election_name" : "General Election", "election_date" : "November 8, 2016", "last_updated" : "February 27, 2017 03:28 PM", "precinct_count" : "12", "precincts_reporting" : "12", "contests" : [
+  { "name" : "Presidential Electors For:", "contest_number" : "301", "total_votes" : "11408", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Donald J. Trump", "party_code" : "REP", "votes" : "5410" }, 
+    { "name" : "Hillary Clinton", "party_code" : "DEM", "votes" : "5279" }, 
+    { "name" : "Gary Johnson", "party_code" : "Lib", "votes" : "362" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "205" }, 
+    { "name" : "Jill Stein", "party_code" : "Grn", "votes" : "138" }, 
+    { "name" : "&quot;Rocky&quot; Roque  De La Fuente", "party_code" : "AMD", "votes" : "14" } ] },
+  { "name" : "Representative in Congress District 1", "contest_number" : "302", "total_votes" : "10753", "votes_allowed" : "1", "candidates" : [
+    { "name" : "David N. Cicilline", "party_code" : "DEM", "votes" : "5583" }, 
+    { "name" : "Harold Russell Taub", "party_code" : "REP", "votes" : "5139" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "31" } ] },
+  { "name" : "Senator in General Assembly District 17", "contest_number" : "320", "total_votes" : "9797", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Thomas J. Paolino", "party_code" : "REP", "votes" : "4919" }, 
+    { "name" : "Jina N. Petrarca-Karampetsos", "party_code" : "DEM", "votes" : "4852" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "26" } ] },
+  { "name" : "Senator in General Assembly District 19", "contest_number" : "322", "total_votes" : "1144", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Ryan W. Pearson", "party_code" : "DEM", "votes" : "673" }, 
+    { "name" : "Billy J. Charette", "party_code" : "REP", "votes" : "466" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "5" } ] },
+  { "name" : "Representative in General Assembly District 44", "contest_number" : "385", "total_votes" : "1512", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Gregory J. Costantino", "party_code" : "DEM", "votes" : "1459" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "53" } ] },
+  { "name" : "Representative in General Assembly District 45", "contest_number" : "386", "total_votes" : "2005", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Mia A. Ackerman", "party_code" : "DEM", "votes" : "935" }, 
+    { "name" : "Paul W. Santoro", "party_code" : "Ind", "votes" : "638" }, 
+    { "name" : "Ronald Rossi", "party_code" : "REP", "votes" : "429" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "3" } ] },
+  { "name" : "Representative in General Assembly District 46", "contest_number" : "387", "total_votes" : "6739", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Jeremiah T. O&#39;Grady", "party_code" : "DEM", "votes" : "3019" }, 
+    { "name" : "Bradley J. Collins", "party_code" : "Ind", "votes" : "1705" }, 
+    { "name" : "John J. Cullen", "party_code" : "Ind", "votes" : "1301" }, 
+    { "name" : "Paul J. DiDomenico", "party_code" : "Ind", "votes" : "683" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "31" } ] },
+  { "name" : "Town Council Lincoln District 1", "contest_number" : "525", "total_votes" : "1885", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Arthur S. Russo, Jr.", "party_code" : "Ind", "votes" : "1853" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "32" } ] },
+  { "name" : "Town Council Lincoln District 2", "contest_number" : "526", "total_votes" : "1581", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Bruce J. Ogni", "party_code" : "Ind", "votes" : "1558" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "23" } ] },
+  { "name" : "Town Council Lincoln District 3", "contest_number" : "527", "total_votes" : "2278", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Keith E. Macksoud", "party_code" : "Ind", "votes" : "2229" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "49" } ] },
+  { "name" : "Town Council Lincoln District 4", "contest_number" : "528", "total_votes" : "1949", "votes_allowed" : "1", "candidates" : [
+    { "name" : "James R. Jahnz", "party_code" : "DEM", "votes" : "1894" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "55" } ] },
+  { "name" : "Town Council Lincoln District 5", "contest_number" : "529", "total_votes" : "1521", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Kenneth G. Pichette", "party_code" : "REP", "votes" : "1471" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "50" } ] },
+  { "name" : "Non-Partisan School Committee-At-Large Town of Lincoln", "contest_number" : "530", "total_votes" : "14837", "votes_allowed" : "2", "candidates" : [
+    { "name" : "Joseph B. Goho", "party_code" : "NON", "votes" : "5365" }, 
+    { "name" : "Julie M. Zito", "party_code" : "NON", "votes" : "4845" }, 
+    { "name" : "William J. McManus", "party_code" : "NON", "votes" : "4523" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "104" } ] },
+  { "name" : "Non-Partisan School Committee Lincoln District 2", "contest_number" : "531", "total_votes" : "1668", "votes_allowed" : "1", "candidates" : [
+    { "name" : "John Picozzi", "party_code" : "NON", "votes" : "1058" }, 
+    { "name" : "James K. Olick, Jr.", "party_code" : "NON", "votes" : "595" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "15" } ] },
+  { "name" : "Non-Partisan School Committee Lincoln District 4", "contest_number" : "532", "total_votes" : "1889", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Maryanne H. Roll", "party_code" : "NON", "votes" : "1812" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "77" } ] },
+  { "name" : "Water Commissioner Lincoln District 2", "contest_number" : "533", "total_votes" : "1551", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Eric F. Fox", "party_code" : "DEM", "votes" : "1515" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "36" } ] },
+  { "name" : "Water Commissioner Lincoln District 4", "contest_number" : "534", "total_votes" : "1954", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Julie A. Labreche", "party_code" : "Ind", "votes" : "1927" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "27" } ] },
+  { "name" : "1. STATE CONSTITUTIONAL APPROVAL", "contest_number" : "635", "total_votes" : "10924", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "6545" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "4379" } ] },
+  { "name" : "2. AMENDMENT TO THE CONSTITUTION OF THE STATE", "contest_number" : "636", "total_votes" : "10591", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "8312" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2279" } ] },
+  { "name" : "3. VETERANS HOME BONDS - $27,000,000", "contest_number" : "638", "total_votes" : "10883", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "8960" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1923" } ] },
+  { "name" : "4. LEVERAGING HIGHER EDUCATION TO CREATE JOBS", "contest_number" : "639", "total_votes" : "10734", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "6092" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "4642" } ] },
+  { "name" : "5. PORT INFRASTRUCTURE BONDS - $70,000,000", "contest_number" : "640", "total_votes" : "10620", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "6640" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3980" } ] },
+  { "name" : "6. GREEN ECONOMY BONDS - $35,000,000", "contest_number" : "641", "total_votes" : "10683", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "7025" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3658" } ] },
+  { "name" : "7. HOUSING OPPORTUNITY BONDS - $50,000,000", "contest_number" : "642", "total_votes" : "10715", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "5498" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "5217" }
+  ]}
+]}

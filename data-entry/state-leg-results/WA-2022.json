@@ -1781,7 +1781,21 @@
     "demVotes": 41035,
     "repVotes": 17074,
     "othVotes": 0,
-    "totalVotes": 58109
+    "totalVotes": 58109,
+    "candidates": [
+     {
+      "name": "Yasmin Trudeau",
+      "party": "D",
+      "votes": 41035,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Ashley Ray",
+      "party": "R",
+      "votes": 17074
+     }
+    ]
    },
    "29": {
     "demVotes": 22622,

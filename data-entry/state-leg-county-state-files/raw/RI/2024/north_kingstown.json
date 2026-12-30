@@ -1,0 +1,78 @@
+{ "election_name" : "General Election", "election_date" : "November 05, 2024", "last_updated" : "November 22, 2024 05:00 PM", "precinct_count" : "11", "precincts_reporting" : "11", "contests" : [
+  { "name" : "Presidential Electors For:", "contest_number" : "1", "total_votes" : "17368", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Kamala D. Harris", "party_code" : "DEM", "votes" : "10145" }, 
+    { "name" : "Donald J. Trump", "party_code" : "REP", "votes" : "6673" }, 
+    { "name" : "Robert F. Kennedy, Jr.", "party_code" : "Ken", "votes" : "215" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "127" }, 
+    { "name" : "Chase Oliver", "party_code" : "Lib", "votes" : "92" }, 
+    { "name" : "Jill Stein", "party_code" : "Grn", "votes" : "83" }, 
+    { "name" : "Claudia De la Cruz", "party_code" : "S&L", "votes" : "20" }, 
+    { "name" : "Robert &quot;Robby&quot; Wells", "party_code" : "Par", "votes" : "13" } ] },
+  { "name" : "Senator in Congress", "contest_number" : "2", "total_votes" : "16945", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Sheldon Whitehouse", "party_code" : "DEM", "votes" : "10156" }, 
+    { "name" : "REP Patricia Morgan", "party_code" : "REP", "votes" : "6757" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "32" } ] },
+  { "name" : "Representative in Congress District 2", "contest_number" : "4", "total_votes" : "16717", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Seth Magaziner", "party_code" : "DEM", "votes" : "10296" }, 
+    { "name" : "REP Steven Corvi", "party_code" : "REP", "votes" : "6390" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "31" } ] },
+  { "name" : "Senator in General Assembly District 35", "contest_number" : "39", "total_votes" : "6064", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Bridget G. Valverde", "party_code" : "DEM", "votes" : "5725" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "339" } ] },
+  { "name" : "Senator in General Assembly District 36", "contest_number" : "40", "total_votes" : "6582", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Alana M. DiMario", "party_code" : "DEM", "votes" : "6258" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "324" } ] },
+  { "name" : "Representative in General Assembly District 31", "contest_number" : "73", "total_votes" : "7793", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Julie A. Casimiro", "party_code" : "DEM", "votes" : "4674" }, 
+    { "name" : "REP Lisa Marie Leavitt", "party_code" : "REP", "votes" : "3100" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "19" } ] },
+  { "name" : "Representative in General Assembly District 32", "contest_number" : "74", "total_votes" : "6937", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Robert E. Craven", "party_code" : "DEM", "votes" : "6606" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "331" } ] },
+  { "name" : "Town Council TOWN OF NORTH KINGSTOWN", "contest_number" : "252", "total_votes" : "64276", "votes_allowed" : "5", "candidates" : [
+    { "name" : "DEM Gregory Anthony Mancini", "party_code" : "DEM", "votes" : "8535" }, 
+    { "name" : "DEM Kimberly A. Page", "party_code" : "DEM", "votes" : "7794" }, 
+    { "name" : "Ind Elizabeth Hill Ross", "party_code" : "Ind", "votes" : "7170" }, 
+    { "name" : "DEM Linnea M. Drew", "party_code" : "DEM", "votes" : "7148" }, 
+    { "name" : "DEM Matthew B. McCoy", "party_code" : "DEM", "votes" : "7090" }, 
+    { "name" : "Ind Richard A. Welch", "party_code" : "Ind", "votes" : "6847" }, 
+    { "name" : "DEM Lawrence C. Mandel", "party_code" : "DEM", "votes" : "6610" }, 
+    { "name" : "Ind Joseph Manuel Teixeira, Jr.", "party_code" : "Ind", "votes" : "6450" }, 
+    { "name" : "Ind Rickey Lee Thompson", "party_code" : "Ind", "votes" : "6359" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "273" } ] },
+  { "name" : "School Committee Town of North Kingstown", "contest_number" : "253", "total_votes" : "52184", "votes_allowed" : "4", "candidates" : [
+    { "name" : "Ind Megan M. Reilly", "party_code" : "Ind", "votes" : "7689" }, 
+    { "name" : "DEM Jennifer S. Lima", "party_code" : "DEM", "votes" : "6961" }, 
+    { "name" : "Ind Sheri L. Kennedy", "party_code" : "Ind", "votes" : "6660" }, 
+    { "name" : "DEM Robert David Case", "party_code" : "DEM", "votes" : "6600" }, 
+    { "name" : "Ind Pamela R. Pinheiro", "party_code" : "Ind", "votes" : "6358" }, 
+    { "name" : "Ind Justin R. Kinnes", "party_code" : "Ind", "votes" : "6108" }, 
+    { "name" : "DEM Debra Lee Lukacsko", "party_code" : "DEM", "votes" : "5874" }, 
+    { "name" : "DEM Donna M. Lico", "party_code" : "DEM", "votes" : "5816" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "118" } ] },
+  { "name" : "1. CONSTITUTIONAL CONVENTION", "contest_number" : "328", "total_votes" : "16185", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "10883" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "5302" } ] },
+  { "name" : "2. HIGHER EDUCATION FACILITIES - $160,500,000", "contest_number" : "329", "total_votes" : "16613", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "9250" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "7363" } ] },
+  { "name" : "3. HOUSING AND COMMUNITY OPPORTUNITY - $120,000,000", "contest_number" : "330", "total_votes" : "16539", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "9165" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "7374" } ] },
+  { "name" : "4. GREEN ECONOMY BONDS - $53,000,000", "contest_number" : "331", "total_votes" : "16609", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "10933" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "5676" } ] },
+  { "name" : "5. CULTURAL ARTS AND ECONOMY GRANT PROGRAM - $10,000,000", "contest_number" : "332", "total_votes" : "16326", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "8207" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "8119" } ] },
+  { "name" : "6. NEW SAFETY COMPLEX, POLICE, FIRE STATIONS $60,000,000", "contest_number" : "410", "total_votes" : "16625", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "10018" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "6607" } ] },
+  { "name" : "7. SCHOOL FACILITY UPGRADES $137,200,000", "contest_number" : "411", "total_votes" : "16631", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "9602" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "7029" } ] },
+  { "name" : "8. SALE OF PROPERTIES", "contest_number" : "412", "total_votes" : "16096", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "8830" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "7266" }
+  ]}
+]}

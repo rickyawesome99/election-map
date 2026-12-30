@@ -283,8 +283,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2016-AR-state_house-97,general,bob-ballinger,Bob Ballinger,Bob Ballinger,R,,R,,1,1,klarner_slers
 2016-AR-state_house-98,general,ron-mcnair,Ron McNair,Ron McNair,R,,R,,1,1,klarner_slers
 2016-AR-state_house-99,general,jack-fortner,Jack Fortner,Jack Fortner,R,,R,,,1,klarner_slers
-2016-AR-state_house-99-special,general,jack-fortner,Jack Fortner,Jack Fortner,R,,R,8086,,1,ballotpedia
-2016-AR-state_house-99-special,general,richard-bernard,Richard Bernard,Richard Bernard,O,Libertarian,O,1759,,,ballotpedia
+2016-AR-state_house-99-special,general,jack-fortner,Jack Fortner,Jack Fortner,R,,R,9487,,1,state_election_office
+2016-AR-state_house-99-special,general,richard-bernard,Richard Bernard,Richard Bernard,O,Libertarian,O,2165,,,state_election_office
 2016-AR-state_senate-1,general,bart-hester,Bart Hester,Bart Hester,R,,R,,1,1,klarner_slers
 2016-AR-state_senate-11,general,jimmy-hickey,Jimmy Hickey,Jimmy Hickey,R,,R,,1,1,klarner_slers
 2016-AR-state_senate-12,general,bruce-maloch,Bruce Maloch,Bruce Maloch,D,,D,,1,1,klarner_slers
@@ -1884,8 +1884,11 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2016-GA-state_house-160,general,james-woodall,James Woodall,James Woodall,D,,D,5292,,,klarner_slers
 2016-GA-state_house-161,general,bill-hitchens,Bill Hitchens,Bill Hitchens,R,,R,20835,1,1,klarner_slers
 2016-GA-state_house-162,general,carl-gilliard,Carl Gilliard,Carl Gilliard,D,,D,15092,,1,klarner_slers
-2016-GA-state_house-162-special,runoff,carl-gilliard,Carl Gilliard,Carl Gilliard,O,Nonpartisan,O,943,,1,ballotpedia
-2016-GA-state_house-162-special,runoff,alicia-blakely,Alicia Blakely,Alicia Blakely,O,Nonpartisan,O,340,,,ballotpedia
+2016-GA-state_house-162-special,general,carl-gilliard,Carl Gilliard,Carl Gilliard,O,Nonpartisan,O,1270,,,state_election_office
+2016-GA-state_house-162-special,general,alicia-blakely,Alicia Blakely,Alicia Blakely,O,Nonpartisan,O,790,,,state_election_office
+2016-GA-state_house-162-special,general,josey-sheppard,Josey Sheppard,Josey M. Sheppard,O,Nonpartisan,O,678,,,state_election_office
+2016-GA-state_house-162-special,runoff,carl-gilliard,Carl Gilliard,Carl Gilliard,O,Nonpartisan,O,943,,1,state_election_office
+2016-GA-state_house-162-special,runoff,alicia-blakely,Alicia Blakely,Alicia Blakely,O,Nonpartisan,O,340,,,state_election_office
 2016-GA-state_house-163,general,craig-gordon,Craig Gordon,J. Craig Gordon,D,,D,15649,1,1,klarner_slers
 2016-GA-state_house-164,general,ron-stephens,Ron Stephens,Ron Stephens,R,,R,14973,1,1,klarner_slers
 2016-GA-state_house-165,general,mickey-stephens,Mickey Stephens,Mickey Stephens,D,,D,18197,1,1,klarner_slers
@@ -1959,8 +1962,11 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2016-GA-state_house-56,general,mable-thomas,Mable Thomas,Mable Thomas,D,,D,16683,1,1,klarner_slers
 2016-GA-state_house-57,general,pat-gardner,Pat Gardner,Pat Gardner,D,,D,23832,1,1,klarner_slers
 2016-GA-state_house-58,general,park-cannon,Park Cannon,Park Cannon,D,,D,23287,,1,klarner_slers
-2016-GA-state_house-58-special,runoff,park-cannon,Park Cannon,Park Cannon,D,,D,668,,1,ballotpedia
-2016-GA-state_house-58-special,runoff,ralph-long,Ralph Long,"Ralph Long, III",D,,O,464,,,ballotpedia
+2016-GA-state_house-58-special,general,park-cannon,Park Cannon,Park Cannon,D,,D,396,,,state_election_office
+2016-GA-state_house-58-special,general,ralph-long,Ralph Long,"Ralph Long, III",D,,O,281,,,state_election_office
+2016-GA-state_house-58-special,general,kwame-thompson,Kwame Thompson,Kwame Thompson,D,,O,158,,,state_election_office
+2016-GA-state_house-58-special,runoff,park-cannon,Park Cannon,Park Cannon,D,,D,668,,1,state_election_office
+2016-GA-state_house-58-special,runoff,ralph-long,Ralph Long,"Ralph Long, III",D,,O,464,,,state_election_office
 2016-GA-state_house-59,general,david-dreyer,David Dreyer,David Dreyer,D,,D,20276,,1,klarner_slers
 2016-GA-state_house-6,general,jason-ridley,Jason Ridley,Jason T. Ridley,R,,R,14654,,1,klarner_slers
 2016-GA-state_house-60,general,keisha-waites,Keisha Waites,Keisha Waites,D,,D,15824,1,1,klarner_slers
@@ -5577,10 +5583,20 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2016-MS-state_house-106-special,general,daniel-wise,Daniel Wise,Daniel Wise,O,Nonpartisan,O,1165,,,state_election_office
 2016-MS-state_house-106-special,runoff,john-glen-corley,John Glen Corley,John Glen Corley,O,Nonpartisan,O,1085,,1,state_election_office
 2016-MS-state_house-106-special,runoff,greg-holcomb,Greg Holcomb,Greg Holcomb,O,Nonpartisan,O,912,,,state_election_office
-2016-MS-state_house-29-special,runoff,abe-marshall-hudson,Abe Marshall Hudson,Abe Marshall Hudson Jr.,O,Nonpartisan,O,1306,,1,ballotpedia
-2016-MS-state_house-29-special,runoff,earl-lucas,Earl Lucas,Earl S. Lucas,O,Nonpartisan,O,777,,,ballotpedia
-2016-MS-state_house-72-special,runoff,debra-gibbs,Debra Gibbs,Debra Gibbs,O,Nonpartisan,O,921,,1,ballotpedia
-2016-MS-state_house-72-special,runoff,synarus-green,Synarus Green,Synarus Green,O,Nonpartisan,O,897,,,ballotpedia
+2016-MS-state_house-29-special,general,abe-marshall-hudson,Abe Marshall Hudson,Abe Marshall Hudson Jr.,O,Nonpartisan,O,1021,,,ms_sos
+2016-MS-state_house-29-special,general,earl-lucas,Earl Lucas,Earl S. Lucas,O,Nonpartisan,O,533,,,ms_sos
+2016-MS-state_house-29-special,general,cynthia-blockett,Cynthia Blockett,Cynthia Blockett,O,Nonpartisan,O,302,,,ms_sos
+2016-MS-state_house-29-special,general,darryl-johnson,Darryl Johnson,Darryl R. Johnson Sr.,O,Nonpartisan,O,229,,,ms_sos
+2016-MS-state_house-29-special,general,henry-knox,Henry Knox,Henry Knox,O,Nonpartisan,O,152,,,ms_sos
+2016-MS-state_house-29-special,general,dalerick-wesley,Dalerick Wesley,Dalerick Wesley,O,Nonpartisan,O,43,,,ms_sos
+2016-MS-state_house-29-special,runoff,abe-marshall-hudson,Abe Marshall Hudson,Abe Marshall Hudson Jr.,O,Nonpartisan,O,1306,,1,ms_sos
+2016-MS-state_house-29-special,runoff,earl-lucas,Earl Lucas,Earl S. Lucas,O,Nonpartisan,O,777,,,ms_sos
+2016-MS-state_house-72-special,general,debra-gibbs,Debra Gibbs,Debra Gibbs,O,Nonpartisan,O,702,,,ms_sos
+2016-MS-state_house-72-special,general,synarus-green,Synarus Green,Synarus Green,O,Nonpartisan,O,699,,,ms_sos
+2016-MS-state_house-72-special,general,theresa-kennedy,Theresa Kennedy,Theresa G. Kennedy,O,Nonpartisan,O,201,,,ms_sos
+2016-MS-state_house-72-special,general,shae-buchanon-williams,Shae Buchanon-Williams,A. Shae Buchanon-Williams,O,Nonpartisan,O,159,,,ms_sos
+2016-MS-state_house-72-special,runoff,debra-gibbs,Debra Gibbs,Debra Gibbs,O,Nonpartisan,O,921,,1,ms_sos
+2016-MS-state_house-72-special,runoff,synarus-green,Synarus Green,Synarus Green,O,Nonpartisan,O,897,,,ms_sos
 2016-MS-state_house-89-special,general,donnie-scoggin,Donnie Scoggin,Donnie Scoggin,O,Nonpartisan,O,4901,,,state_election_office
 2016-MS-state_house-89-special,general,ron-swindall,Ron Swindall,Ron Swindall,O,Nonpartisan,O,3226,,,state_election_office
 2016-MS-state_house-89-special,general,travis-mac-haynes,Travis Mac Haynes,Travis Mac Haynes,O,Nonpartisan,O,2207,,,state_election_office
@@ -5888,8 +5904,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2016-NC-senate,general,,Other candidates,,O,,O,167592,,,site_files_2026-12
 2016-NC-state_house-1,general,bob-steinburg,Bob Steinburg,Bob Steinburg,R,,R,25363,1,1,klarner_slers
 2016-NC-state_house-1,general,sam-davis,Sam Davis,Sam Davis,D,,D,14240,,,klarner_slers
-2016-NC-state_house-10,general,john-bell-nc,John Bell,John R. Bell,R,,R,26465,1,1,klarner_slers
-2016-NC-state_house-10,general,evelyn-paul,Evelyn Paul,Evelyn Paul,D,,D,10529,,,klarner_slers
+2016-NC-state_house-10,general,john-bell-nc,John Bell,John R. Bell,R,,R,26440,1,1,klarner_slers
+2016-NC-state_house-10,general,evelyn-paul,Evelyn Paul,Evelyn Paul,D,,D,10514,,,klarner_slers
 2016-NC-state_house-100,general,john-autry,John Autry,John Autry,D,,D,25736,,1,klarner_slers
 2016-NC-state_house-101,general,beverly-millerearle,Beverly Millerearle,Beverly Millerearle,D,,D,27476,1,1,klarner_slers
 2016-NC-state_house-101,general,justin-dunn,Justin Dunn,Justin Dunn,R,,R,8691,,,klarner_slers
@@ -5905,27 +5921,27 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2016-NC-state_house-108,general,john-torbett,John Torbett,John A. Torbett,R,,R,24636,1,1,klarner_slers
 2016-NC-state_house-109,general,dana-bumgardner,Dana Bumgardner,Dana Bumgardner,R,,R,21687,1,1,klarner_slers
 2016-NC-state_house-109,general,susan-maxon,Susan Maxon,Susan Maxon,D,,D,13755,,,klarner_slers
-2016-NC-state_house-11,general,duane-hall,Duane Hall,Duane Hall,D,,D,24623,1,1,klarner_slers
+2016-NC-state_house-11,general,duane-hall,Duane Hall,Duane Hall,D,,D,24624,1,1,klarner_slers
 2016-NC-state_house-11,general,ray-martin,Ray Martin,Ray Martin,R,,R,12924,,,klarner_slers
 2016-NC-state_house-11,general,brian-lewis,Brian Lewis,Brian Lewis,O,,O,2897,,,klarner_slers
 2016-NC-state_house-110,general,kelly-hastings,Kelly Hastings,Kelly Hastings,R,,R,24931,1,1,klarner_slers
 2016-NC-state_house-111,general,tim-moore,Tim Moore,Tim Moore,R,,R,25398,1,1,klarner_slers
-2016-NC-state_house-112,general,david-rogers-nc,David Rogers,David Rogers,R,,R,22936,,1,klarner_slers
+2016-NC-state_house-112,general,david-rogers-nc,David Rogers,David Rogers,R,,R,22938,,1,klarner_slers
 2016-NC-state_house-112,general,ben-edwards,Ben Edwards,Ben Edwards,O,,O,9388,,,klarner_slers
-2016-NC-state_house-113,general,cody-henson,Cody Henson,Cody Henson,R,,R,26847,,1,klarner_slers
+2016-NC-state_house-113,general,cody-henson,Cody Henson,Cody Henson,R,,R,26848,,1,klarner_slers
 2016-NC-state_house-113,general,maureen-mahancopelof,Maureen Mahancopelof,Maureen Mahancopelof,D,,D,16726,,,klarner_slers
-2016-NC-state_house-114,general,susan-fisher,Susan Fisher,Susan C. Fisher,D,,D,39227,1,1,klarner_slers
-2016-NC-state_house-115,general,john-ager,John Ager,John Ager,D,,D,25249,1,1,klarner_slers
-2016-NC-state_house-115,general,frank-moretz,Frank Moretz,Frank Moretz,R,,R,20176,,,klarner_slers
-2016-NC-state_house-116,general,brian-turner,Brian Turner,Brian Turner,D,,D,28004,1,1,klarner_slers
+2016-NC-state_house-114,general,susan-fisher,Susan Fisher,Susan C. Fisher,D,,D,39243,1,1,klarner_slers
+2016-NC-state_house-115,general,john-ager,John Ager,John Ager,D,,D,25257,1,1,klarner_slers
+2016-NC-state_house-115,general,frank-moretz,Frank Moretz,Frank Moretz,R,,R,20183,,,klarner_slers
+2016-NC-state_house-116,general,brian-turner,Brian Turner,Brian Turner,D,,D,28014,1,1,klarner_slers
 2016-NC-state_house-117,general,chuck-mcgrady,Chuck McGrady,Chuck McGrady,R,,R,30659,1,1,klarner_slers
 2016-NC-state_house-118,general,michele-presnell,Michele Presnell,Michele D. Presnell,R,,R,21754,1,1,klarner_slers
 2016-NC-state_house-118,general,rhonda-cole-schandevel,Rhonda Cole Schandevel,Rhonda Cole Schandevel,D,,D,17549,,,klarner_slers
 2016-NC-state_house-119,general,mike-clampitt,Mike Clampitt,Mike Clampitt,R,,R,17757,,1,klarner_slers
 2016-NC-state_house-119,general,joe-queen,Joe Queen,Joe Sam Queen,D,,D,17480,1,,klarner_slers
-2016-NC-state_house-12,general,george-graham,George Graham,George Graham,D,,D,23757,1,1,klarner_slers
-2016-NC-state_house-120,general,kevin-corbin,Kevin Corbin,Kevin Corbin,R,,R,29046,,1,klarner_slers
-2016-NC-state_house-120,general,randy-hogsed,Randy Hogsed,Randy Hogsed,D,,D,11281,,,klarner_slers
+2016-NC-state_house-12,general,george-graham,George Graham,George Graham,D,,D,23689,1,1,klarner_slers
+2016-NC-state_house-120,general,kevin-corbin,Kevin Corbin,Kevin Corbin,R,,R,29047,,1,klarner_slers
+2016-NC-state_house-120,general,randy-hogsed,Randy Hogsed,Randy Hogsed,D,,D,11282,,,klarner_slers
 2016-NC-state_house-13,general,patricia-mcelraft,Patricia McElraft,Patricia McElraft,R,,R,29188,1,1,klarner_slers
 2016-NC-state_house-13,general,rodney-alexander-nc,Rodney Alexander,Rodney Alexander,D,,D,12024,,,klarner_slers
 2016-NC-state_house-14,general,george-cleveland,George Cleveland,George G. Cleveland,R,,R,18908,1,1,klarner_slers
@@ -5933,117 +5949,117 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2016-NC-state_house-15,general,dan-whitten,Dan Whitten,Dan Whitten,D,,D,5797,,,klarner_slers
 2016-NC-state_house-16,general,chris-millis,Chris Millis,Chris W. Millis,R,,R,23649,1,1,klarner_slers
 2016-NC-state_house-16,general,steve-unger-nc,Steve Unger,Steve Unger,D,,D,11656,,,klarner_slers
-2016-NC-state_house-17,general,frank-iler,Frank Iler,Frank Iler,R,,R,32755,1,1,klarner_slers
+2016-NC-state_house-17,general,frank-iler,Frank Iler,Frank Iler,R,,R,32757,1,1,klarner_slers
 2016-NC-state_house-17,general,charles-warren,Charles Warren,Charles Warren,D,,D,16549,,,klarner_slers
 2016-NC-state_house-18,general,susi-hamilton,Susi Hamilton,Susi Hamilton,D,,D,22006,1,1,klarner_slers
-2016-NC-state_house-18,general,gerald-benton,Gerald Benton,Gerald Benton,R,,R,14010,,,klarner_slers
-2016-NC-state_house-19,general,ted-davis,Ted Davis,Ted Davis Jr.,R,,R,31132,1,1,klarner_slers
+2016-NC-state_house-18,general,gerald-benton,Gerald Benton,Gerald Benton,R,,R,14011,,,klarner_slers
+2016-NC-state_house-19,general,ted-davis,Ted Davis,Ted Davis Jr.,R,,R,31133,1,1,klarner_slers
 2016-NC-state_house-2,general,larry-yarborough,Larry Yarborough,Larry Yarborough,R,,R,22760,1,1,klarner_slers
 2016-NC-state_house-2,general,joe-parrish,Joe Parrish,Joe Parrish,D,,D,14775,,,klarner_slers
-2016-NC-state_house-20,general,holly-grange,Holly Grange,Holly Grange,R,,R,32573,,1,klarner_slers
+2016-NC-state_house-20,general,holly-grange,Holly Grange,Holly Grange,R,,R,32576,,1,klarner_slers
 2016-NC-state_house-21,general,larry-bell,Larry Bell,Larry M. Bell,D,,D,24564,1,1,klarner_slers
-2016-NC-state_house-22,general,william-brisson,William Brisson,William Brisson,D,,D,21055,1,1,klarner_slers
+2016-NC-state_house-22,general,william-brisson,William Brisson,William Brisson,D,,D,21091,1,1,klarner_slers
 2016-NC-state_house-23,general,shelly-willingham,Shelly Willingham,Shelly Willingham,D,,D,27208,1,1,klarner_slers
 2016-NC-state_house-24,general,jean-farmer-butterfield,Jean Farmer-Butterfield,Jean Farmer-Butterfield,D,,D,26895,1,1,klarner_slers
-2016-NC-state_house-25,general,jeffrey-collins,Jeffrey Collins,Jeffrey L. Collins,R,,R,27968,1,1,klarner_slers
+2016-NC-state_house-25,general,jeffrey-collins,Jeffrey Collins,Jeffrey L. Collins,R,,R,27969,1,1,klarner_slers
 2016-NC-state_house-25,general,james-gailliard,James Gailliard,James D. Gailliard,D,,D,13099,,,klarner_slers
 2016-NC-state_house-26,general,donna-mcdowell-white,Donna McDowell White,Donna McDowell White,R,,R,25899,,1,klarner_slers
 2016-NC-state_house-26,general,rich-nixon,Rich Nixon,Rich Nixon,D,,D,18716,,,klarner_slers
 2016-NC-state_house-27,general,michael-wray,Michael Wray,Michael H. Wray,D,,D,29200,1,1,klarner_slers
 2016-NC-state_house-28,general,larry-strickland,Larry Strickland,Larry C. Strickland,R,,R,26161,,1,klarner_slers
 2016-NC-state_house-28,general,patricia-oliver,Patricia Oliver,Patricia Oliver,D,,D,10897,,,klarner_slers
-2016-NC-state_house-29,general,larry-hall,Larry Hall,Larry D. Hall,D,,D,39510,1,1,klarner_slers
-2016-NC-state_house-3,general,michael-speciale,Michael Speciale,Michael Speciale,R,,R,23269,1,1,klarner_slers
-2016-NC-state_house-3,general,marva-fisher-baldwin,Marva Fisher Baldwin,Marva Fisher Baldwin,D,,D,12637,,,klarner_slers
-2016-NC-state_house-30,general,paul-luebke,Paul Luebke,Paul Luebke,D,,D,37009,1,1,klarner_slers
-2016-NC-state_house-30,general,elissa-fuchs,Elissa Fuchs,Elissa Fuchs,R,,R,13098,,,klarner_slers
-2016-NC-state_house-31,general,mickey-michaux,Mickey Michaux,Hm Michaux Jr.,D,,D,34477,1,1,klarner_slers
-2016-NC-state_house-32,general,terry-garrison,Terry Garrison,Terry Garrison,D,,D,29147,,1,klarner_slers
-2016-NC-state_house-33,general,rosa-gill,Rosa Gill,Rosa U. Gill,D,,D,33092,1,1,klarner_slers
-2016-NC-state_house-34,general,grier-martin,Grier Martin,Grier Martin,D,,D,31334,1,1,klarner_slers
+2016-NC-state_house-29,general,larry-hall,Larry Hall,Larry D. Hall,D,,D,39607,1,1,klarner_slers
+2016-NC-state_house-3,general,michael-speciale,Michael Speciale,Michael Speciale,R,,R,23273,1,1,klarner_slers
+2016-NC-state_house-3,general,marva-fisher-baldwin,Marva Fisher Baldwin,Marva Fisher Baldwin,D,,D,12638,,,klarner_slers
+2016-NC-state_house-30,general,paul-luebke,Paul Luebke,Paul Luebke,D,,D,37094,1,1,klarner_slers
+2016-NC-state_house-30,general,elissa-fuchs,Elissa Fuchs,Elissa Fuchs,R,,R,13132,,,klarner_slers
+2016-NC-state_house-31,general,mickey-michaux,Mickey Michaux,Hm Michaux Jr.,D,,D,34540,1,1,klarner_slers
+2016-NC-state_house-32,general,terry-garrison,Terry Garrison,Terry Garrison,D,,D,29142,,1,klarner_slers
+2016-NC-state_house-33,general,rosa-gill,Rosa Gill,Rosa U. Gill,D,,D,33094,1,1,klarner_slers
+2016-NC-state_house-34,general,grier-martin,Grier Martin,Grier Martin,D,,D,31335,1,1,klarner_slers
 2016-NC-state_house-34,general,bill-morris-nc,Bill Morris,Bill Morris,R,,R,15049,,,klarner_slers
-2016-NC-state_house-35,general,chris-malone,Chris Malone,Chris Malone,R,,R,25116,1,1,klarner_slers
-2016-NC-state_house-35,general,terence-everitt,Terence Everitt,Terence Everitt,D,,D,22144,,,klarner_slers
+2016-NC-state_house-35,general,chris-malone,Chris Malone,Chris Malone,R,,R,25117,1,1,klarner_slers
+2016-NC-state_house-35,general,terence-everitt,Terence Everitt,Terence Everitt,D,,D,22145,,,klarner_slers
 2016-NC-state_house-36,general,nelson-dollar,Nelson Dollar,Nelson Dollar,R,,R,25295,1,1,klarner_slers
-2016-NC-state_house-36,general,jennifer-ferrell,Jennifer Ferrell,Jennifer Ferrell,D,,D,23874,,,klarner_slers
+2016-NC-state_house-36,general,jennifer-ferrell,Jennifer Ferrell,Jennifer Ferrell,D,,D,23875,,,klarner_slers
 2016-NC-state_house-37,general,linda-hunt-williams,Linda Hunt-Williams,Linda Hunt-Williams,R,,R,27448,,1,klarner_slers
 2016-NC-state_house-37,general,randy-barrow,Randy Barrow,Randy Barrow,D,,D,22569,,,klarner_slers
 2016-NC-state_house-38,general,yvonne-lewis-holley,Yvonne Lewis Holley,Yvonne Lewis Holley,D,,D,28990,1,1,klarner_slers
 2016-NC-state_house-38,general,olen-watson,Olen Watson,Olen Watson III,O,,O,5196,,,klarner_slers
-2016-NC-state_house-39,general,darren-jackson,Darren Jackson,Darren Jackson,D,,D,31899,1,1,klarner_slers
+2016-NC-state_house-39,general,darren-jackson,Darren Jackson,Darren Jackson,D,,D,31901,1,1,klarner_slers
 2016-NC-state_house-4,general,jimmy-dixon,Jimmy Dixon,Jimmy Dixon,R,,R,24646,1,1,klarner_slers
-2016-NC-state_house-40,general,joe-john,Joe John,Joe John,D,,D,23793,,1,klarner_slers
+2016-NC-state_house-40,general,joe-john,Joe John,Joe John,D,,D,23786,,1,klarner_slers
 2016-NC-state_house-40,general,marilyn-avila,Marilyn Avila,Marilyn Avila,R,,R,23402,1,,klarner_slers
-2016-NC-state_house-41,general,gale-adcock,Gale Adcock,Gale Adcock,D,,D,27490,1,1,klarner_slers
+2016-NC-state_house-41,general,gale-adcock,Gale Adcock,Gale Adcock,D,,D,27491,1,1,klarner_slers
 2016-NC-state_house-41,general,chris-shoffner,Chris Shoffner,Chris M. Shoffner,R,,R,20745,,,klarner_slers
 2016-NC-state_house-42,general,marvin-lucas,Marvin Lucas,Marvin W. Lucas,D,,D,24213,1,1,klarner_slers
 2016-NC-state_house-43,general,elmer-floyd,Elmer Floyd,Elmer Floyd,D,,D,27121,1,1,klarner_slers
 2016-NC-state_house-44,general,billy-richardson,Billy Richardson,William Richardson,D,,D,15433,,1,klarner_slers
 2016-NC-state_house-44,general,jim-arp,Jim Arp,Jim Arp,R,,R,15086,,,klarner_slers
 2016-NC-state_house-45,general,john-szoka,John Szoka,John Szoka,R,,R,23495,1,1,klarner_slers
-2016-NC-state_house-46,general,brenden-jones,Brenden Jones,Brenden Jones,R,,R,19589,,1,klarner_slers
-2016-NC-state_house-46,general,tim-benton,Tim Benton,Tim Benton,D,,D,11825,,,klarner_slers
+2016-NC-state_house-46,general,brenden-jones,Brenden Jones,Brenden Jones,R,,R,19607,,1,klarner_slers
+2016-NC-state_house-46,general,tim-benton,Tim Benton,Tim Benton,D,,D,11836,,,klarner_slers
 2016-NC-state_house-47,general,charles-graham,Charles Graham,Charles Graham,D,,D,17366,1,1,klarner_slers
-2016-NC-state_house-48,general,garland-pierce,Garland Pierce,Garland E. Pierce,D,,D,24074,1,1,klarner_slers
+2016-NC-state_house-48,general,garland-pierce,Garland Pierce,Garland E. Pierce,D,,D,24076,1,1,klarner_slers
 2016-NC-state_house-49,general,cynthia-ball,Cynthia Ball,Cynthia Ball,D,,D,26975,,1,klarner_slers
 2016-NC-state_house-49,general,gary-pendleton,Gary Pendleton,Gary Pendleton,R,,R,26155,1,,klarner_slers
 2016-NC-state_house-5,general,howard-hunter,Howard Hunter,Howard Jacque Hunter III,D,,D,25961,1,1,klarner_slers
-2016-NC-state_house-50,general,graig-meyer,Graig Meyer,Graig R. Meyer,D,,D,27253,1,1,klarner_slers
-2016-NC-state_house-50,general,rod-chaney,Rod Chaney,Rod Chaney,R,,R,20329,,,klarner_slers
+2016-NC-state_house-50,general,graig-meyer,Graig Meyer,Graig R. Meyer,D,,D,27278,1,1,klarner_slers
+2016-NC-state_house-50,general,rod-chaney,Rod Chaney,Rod Chaney,R,,R,20347,,,klarner_slers
 2016-NC-state_house-51,general,john-sauls,John Sauls,John Sauls,R,,R,17904,,1,klarner_slers
 2016-NC-state_house-51,general,brad-salmon,Brad Salmon,Brad Salmon,D,,D,14262,1,,klarner_slers
-2016-NC-state_house-52,general,jamie-boles,Jamie Boles,Jamie Boles,R,,R,31143,1,1,klarner_slers
+2016-NC-state_house-52,general,jamie-boles,Jamie Boles,Jamie Boles,R,,R,31146,1,1,klarner_slers
 2016-NC-state_house-53,general,david-lewis-nc,David Lewis,David R. Lewis,R,,R,19548,1,1,klarner_slers
 2016-NC-state_house-53,general,jon-blum,Jon Blum,Jon Blum,D,,D,12678,,,klarner_slers
 2016-NC-state_house-54,general,robert-reives,Robert Reives,Robert T. Reives II,D,,D,24773,1,1,klarner_slers
 2016-NC-state_house-54,general,wesley-seawell,Wesley Seawell,Wesley Seawell,R,,R,18534,,,klarner_slers
 2016-NC-state_house-55,general,mark-brody,Mark Brody,Mark Brody,R,,R,20901,1,1,klarner_slers
-2016-NC-state_house-55,general,kim-hargett,Kim Hargett,Kim Hargett,D,,D,13718,,,klarner_slers
+2016-NC-state_house-55,general,kim-hargett,Kim Hargett,Kim Hargett,D,,D,13719,,,klarner_slers
 2016-NC-state_house-56,general,verla-insko,Verla Insko,Verla Insko,D,,D,43144,1,1,klarner_slers
 2016-NC-state_house-57,general,pricey-harrison,Pricey Harrison,Mary Price Harrison,D,,D,31518,1,1,klarner_slers
 2016-NC-state_house-58,general,amos-quick,Amos Quick,Amos Quick,D,,D,35176,,1,klarner_slers
 2016-NC-state_house-59,general,jon-hardister,Jon Hardister,Jon Hardister,R,,R,28980,1,1,klarner_slers
 2016-NC-state_house-59,general,scott-jones-nc,Scott Jones,Scott A. Jones,D,,D,19060,,,klarner_slers
-2016-NC-state_house-6,general,beverly-boswell,Beverly Boswell,Beverly Boswell,R,,R,22153,,1,klarner_slers
-2016-NC-state_house-6,general,warren-judge,Warren Judge,Warren Judge,D,,D,20620,,,klarner_slers
+2016-NC-state_house-6,general,beverly-boswell,Beverly Boswell,Beverly Boswell,R,,R,22022,,1,klarner_slers
+2016-NC-state_house-6,general,warren-judge,Warren Judge,Warren Judge,D,,D,20471,,,klarner_slers
 2016-NC-state_house-60,general,cecil-brockman,Cecil Brockman,Cecil Brockman,D,,D,27035,1,1,klarner_slers
 2016-NC-state_house-61,general,john-faircloth,John Faircloth,John Faircloth,R,,R,31767,1,1,klarner_slers
 2016-NC-state_house-62,general,john-blust,John Blust,John M. Blust,R,,R,32010,1,1,klarner_slers
-2016-NC-state_house-63,general,stephen-ross,Stephen Ross,Stephen Ross,R,,R,26057,1,1,klarner_slers
-2016-NC-state_house-64,general,dennis-riddell,Dennis Riddell,Dennis Riddell,R,,R,23849,1,1,klarner_slers
-2016-NC-state_house-65,general,bert-jones,Bert Jones,Bert Jones,R,,R,21858,1,1,klarner_slers
+2016-NC-state_house-63,general,stephen-ross,Stephen Ross,Stephen Ross,R,,R,26068,1,1,klarner_slers
+2016-NC-state_house-64,general,dennis-riddell,Dennis Riddell,Dennis Riddell,R,,R,23857,1,1,klarner_slers
+2016-NC-state_house-65,general,bert-jones,Bert Jones,Bert Jones,R,,R,21857,1,1,klarner_slers
 2016-NC-state_house-65,general,keith-duncan,Keith Duncan,H. Keith Duncan,D,,D,14336,,,klarner_slers
 2016-NC-state_house-66,general,ken-goodman,Ken Goodman,Ken Goodman,D,,D,23396,1,1,klarner_slers
 2016-NC-state_house-67,general,justin-burr,Justin Burr,Justin P. Burr,R,,R,20421,1,1,klarner_slers
 2016-NC-state_house-67,general,carson-snyder,Carson Snyder,Carson Roger Snyder,D,,D,10637,,,klarner_slers
 2016-NC-state_house-67,general,billy-mills,Billy Mills,Billy Mills,O,,O,7288,,,klarner_slers
 2016-NC-state_house-68,general,craig-horn,Craig Horn,Craig Horn,R,,R,30953,1,1,klarner_slers
-2016-NC-state_house-69,general,dean-arp,Dean Arp,Dean Arp,R,,R,23248,1,1,klarner_slers
-2016-NC-state_house-69,general,gordon-daniels,Gordon Daniels,Gordon B. Daniels,D,,D,11969,,,klarner_slers
+2016-NC-state_house-69,general,dean-arp,Dean Arp,Dean Arp,R,,R,23249,1,1,klarner_slers
+2016-NC-state_house-69,general,gordon-daniels,Gordon Daniels,Gordon B. Daniels,D,,D,11970,,,klarner_slers
 2016-NC-state_house-7,general,bobbie-richardson,Bobbie Richardson,Bobbie J. Richardson,D,,D,23329,1,1,klarner_slers
 2016-NC-state_house-7,general,william-duke-hancock,William Duke Hancock,William Duke Hancock II,R,,R,11072,,,klarner_slers
 2016-NC-state_house-70,general,pat-hurley,Pat Hurley,Pat B. Hurley,R,,R,24856,1,1,klarner_slers
 2016-NC-state_house-70,general,lois-bohnsack,Lois Bohnsack,Lois Bohnsack,D,,D,7789,,,klarner_slers
-2016-NC-state_house-71,general,evelyn-terry,Evelyn Terry,Evelyn Terry,D,,D,25407,1,1,klarner_slers
-2016-NC-state_house-72,general,edward-hanes,Edward Hanes,Edward Hanes Jr.,D,,D,28180,1,1,klarner_slers
+2016-NC-state_house-71,general,evelyn-terry,Evelyn Terry,Evelyn Terry,D,,D,25414,1,1,klarner_slers
+2016-NC-state_house-72,general,edward-hanes,Edward Hanes,Edward Hanes Jr.,D,,D,28192,1,1,klarner_slers
 2016-NC-state_house-73,general,lee-zachary,Lee Zachary,Lee Zachary,R,,R,30354,1,1,klarner_slers
-2016-NC-state_house-74,general,debra-conrad,Debra Conrad,Debra Conrad,R,,R,27204,1,1,klarner_slers
-2016-NC-state_house-74,general,marilynn-baker,Marilynn Baker,Marilynn Baker,D,,D,15624,,,klarner_slers
-2016-NC-state_house-75,general,donny-lambeth,Donny Lambeth,Donny C. Lambeth,R,,R,30808,1,1,klarner_slers
-2016-NC-state_house-76,general,carl-ford,Carl Ford,Carl Ford,R,,R,29588,1,1,klarner_slers
+2016-NC-state_house-74,general,debra-conrad,Debra Conrad,Debra Conrad,R,,R,27209,1,1,klarner_slers
+2016-NC-state_house-74,general,marilynn-baker,Marilynn Baker,Marilynn Baker,D,,D,15626,,,klarner_slers
+2016-NC-state_house-75,general,donny-lambeth,Donny Lambeth,Donny C. Lambeth,R,,R,30831,1,1,klarner_slers
+2016-NC-state_house-76,general,carl-ford,Carl Ford,Carl Ford,R,,R,29590,1,1,klarner_slers
 2016-NC-state_house-77,general,harry-warren,Harry Warren,Harry Warren,R,,R,27699,1,1,klarner_slers
-2016-NC-state_house-78,general,allen-ray-mcneill,Allen Ray McNeill,Allen Ray McNeill,R,,R,27039,1,1,klarner_slers
+2016-NC-state_house-78,general,allen-ray-mcneill,Allen Ray McNeill,Allen Ray McNeill,R,,R,27040,1,1,klarner_slers
 2016-NC-state_house-78,general,bill-mccaskill,Bill McCaskill,William McCaskill,D,,D,7579,,,klarner_slers
-2016-NC-state_house-79,general,julia-howard,Julia Howard,Julia Craven Howard,R,,R,31254,1,1,klarner_slers
+2016-NC-state_house-79,general,julia-howard,Julia Howard,Julia Craven Howard,R,,R,31255,1,1,klarner_slers
 2016-NC-state_house-8,general,susan-martin,Susan Martin,Susan Martin,R,,R,21329,1,1,klarner_slers
 2016-NC-state_house-8,general,charlie-pat-farris,Charlie Pat Farris,Charlie Pat Farris,D,,D,21166,,,klarner_slers
-2016-NC-state_house-80,general,sam-watford,Sam Watford,Sam Watford,R,,R,31280,1,1,klarner_slers
-2016-NC-state_house-81,general,larry-potts,Larry Potts,Larry W. Potts,R,,R,24371,,1,klarner_slers
-2016-NC-state_house-81,general,andy-hedrick,Andy Hedrick,Andy Hedrick,D,,D,11434,,,klarner_slers
-2016-NC-state_house-82,general,larry-pittman,Larry Pittman,Larry G. Pittman,R,,R,24626,1,1,klarner_slers
-2016-NC-state_house-82,general,earle-schecter,Earle Schecter,Earle Schecter,D,,D,17894,,,klarner_slers
-2016-NC-state_house-83,general,linda-johnson-nc,Linda Johnson,Linda P. Johnson,R,,R,22913,1,1,klarner_slers
-2016-NC-state_house-83,general,jeremy-hachen,Jeremy Hachen,Jeremy Hachen,D,,D,13397,,,klarner_slers
+2016-NC-state_house-80,general,sam-watford,Sam Watford,Sam Watford,R,,R,31287,1,1,klarner_slers
+2016-NC-state_house-81,general,larry-potts,Larry Potts,Larry W. Potts,R,,R,24379,,1,klarner_slers
+2016-NC-state_house-81,general,andy-hedrick,Andy Hedrick,Andy Hedrick,D,,D,11438,,,klarner_slers
+2016-NC-state_house-82,general,larry-pittman,Larry Pittman,Larry G. Pittman,R,,R,24636,1,1,klarner_slers
+2016-NC-state_house-82,general,earle-schecter,Earle Schecter,Earle Schecter,D,,D,17900,,,klarner_slers
+2016-NC-state_house-83,general,linda-johnson-nc,Linda Johnson,Linda P. Johnson,R,,R,22927,1,1,klarner_slers
+2016-NC-state_house-83,general,jeremy-hachen,Jeremy Hachen,Jeremy Hachen,D,,D,13407,,,klarner_slers
 2016-NC-state_house-84,general,rena-turner,Rena Turner,Rena W. Turner,R,,R,25414,1,1,klarner_slers
 2016-NC-state_house-84,general,john-waynekahl,John Waynekahl,John Waynekahl,D,,D,11266,,,klarner_slers
 2016-NC-state_house-85,general,josh-dobson,Josh Dobson,Josh Dobson,R,,R,29064,1,1,klarner_slers
@@ -6061,7 +6077,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2016-NC-state_house-91,general,eugene-russell,Eugene Russell,Eugene Russell,D,,D,12430,,,klarner_slers
 2016-NC-state_house-92,general,chaz-beasley,Chaz Beasley,Chaz Beasley,D,,D,22941,,1,klarner_slers
 2016-NC-state_house-92,general,danae-caulfield,Danae Caulfield,Beth Danaecaulfield,R,,R,19246,,,klarner_slers
-2016-NC-state_house-93,general,jonathan-jordan,Jonathan Jordan,Jonathan C. Jordan,R,,R,21911,1,1,klarner_slers
+2016-NC-state_house-93,general,jonathan-jordan,Jonathan Jordan,Jonathan C. Jordan,R,,R,21910,1,1,klarner_slers
 2016-NC-state_house-93,general,sue-counts,Sue Counts,Sue Counts,D,,D,19433,,,klarner_slers
 2016-NC-state_house-94,general,jeffrey-elmore,Jeffrey Elmore,Jeffrey Elmore,R,,R,24467,1,1,klarner_slers
 2016-NC-state_house-94,general,michael-lentz,Michael Lentz,Michael T. Lentz,D,,D,8372,,,klarner_slers
@@ -6071,38 +6087,38 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2016-NC-state_house-98,general,john-bradford-nc,John Bradford,John R. Bradford III,R,,R,25428,1,1,klarner_slers
 2016-NC-state_house-98,general,jane-campbell,Jane Campbell,Jane Campbell,O,,O,19597,,,klarner_slers
 2016-NC-state_house-99,general,rodney-moore,Rodney Moore,Rodney W. Moore,D,,D,28838,1,1,klarner_slers
-2016-NC-state_senate-1,general,bill-cook,Bill Cook,Bill Cook,R,,R,53300,1,1,klarner_slers
-2016-NC-state_senate-1,general,brownie-futrell,Brownie Futrell,Brownie Futrell,D,,D,36866,,,klarner_slers
+2016-NC-state_senate-1,general,bill-cook,Bill Cook,Bill Cook,R,,R,53138,1,1,klarner_slers
+2016-NC-state_senate-1,general,brownie-futrell,Brownie Futrell,Brownie Futrell,D,,D,36759,,,klarner_slers
 2016-NC-state_senate-10,general,brent-jackson,Brent Jackson,Brent Jackson,R,,R,56610,1,1,klarner_slers
-2016-NC-state_senate-11,general,rick-horner,Rick Horner,Rick Horner,R,,R,55764,,1,klarner_slers
+2016-NC-state_senate-11,general,rick-horner,Rick Horner,Rick Horner,R,,R,55765,,1,klarner_slers
 2016-NC-state_senate-11,general,albert-pacer,Albert Pacer,Albert Pacer,D,,D,35394,,,klarner_slers
 2016-NC-state_senate-12,general,ronald-rabin,Ronald Rabin,Ronald Rabin,R,,R,45228,1,1,klarner_slers
 2016-NC-state_senate-12,general,susan-byerly,Susan Byerly,Susan Byerly,D,,D,33426,,,klarner_slers
-2016-NC-state_senate-13,general,danny-earl-britt,Danny Earl Britt,Danny Earl R. Britt,R,,R,34117,,1,klarner_slers
-2016-NC-state_senate-13,general,jane-smith,Jane Smith,Jane W. Smith,D,,D,27933,1,,klarner_slers
-2016-NC-state_senate-14,general,dan-blue,Dan Blue,Dan Blue,D,,D,73868,1,1,klarner_slers
+2016-NC-state_senate-13,general,danny-earl-britt,Danny Earl Britt,Danny Earl R. Britt,R,,R,34126,,1,klarner_slers
+2016-NC-state_senate-13,general,jane-smith,Jane Smith,Jane W. Smith,D,,D,27940,1,,klarner_slers
+2016-NC-state_senate-14,general,dan-blue,Dan Blue,Dan Blue,D,,D,73870,1,1,klarner_slers
 2016-NC-state_senate-15,general,john-alexander,John Alexander,John Alexander,R,,R,58999,1,1,klarner_slers
 2016-NC-state_senate-15,general,laurel-deegan-fricke,Laurel Deegan-Fricke,Laurel Deegan-Fricke,D,,D,53905,,,klarner_slers
-2016-NC-state_senate-16,general,jay-chaudhuri,Jay Chaudhuri,Jay Chaudhuri,D,,D,68840,,1,klarner_slers
+2016-NC-state_senate-16,general,jay-chaudhuri,Jay Chaudhuri,Jay Chaudhuri,D,,D,68842,,1,klarner_slers
 2016-NC-state_senate-16,general,eric-weaver,Eric Weaver,Eric Weaver,R,,R,36530,,,klarner_slers
 2016-NC-state_senate-17,general,tamara-barringer,Tamara Barringer,Tamara Barringer,R,,R,59105,1,1,klarner_slers
-2016-NC-state_senate-17,general,susan-evans-nc,Susan Evans,Susan P. Evans,D,,D,58062,,,klarner_slers
-2016-NC-state_senate-18,general,chad-barefoot,Chad Barefoot,Chad Barefoot,R,,R,57119,1,1,klarner_slers
-2016-NC-state_senate-18,general,gil-johnson,Gil Johnson,Gil Johnson,D,,D,46103,,,klarner_slers
+2016-NC-state_senate-17,general,susan-evans-nc,Susan Evans,Susan P. Evans,D,,D,58063,,,klarner_slers
+2016-NC-state_senate-18,general,chad-barefoot,Chad Barefoot,Chad Barefoot,R,,R,57121,1,1,klarner_slers
+2016-NC-state_senate-18,general,gil-johnson,Gil Johnson,Gil Johnson,D,,D,46105,,,klarner_slers
 2016-NC-state_senate-19,general,wesley-meredith,Wesley Meredith,Wesley Meredith,R,,R,40359,1,1,klarner_slers
 2016-NC-state_senate-19,general,toni-morris,Toni Morris,Toni Morris,D,,D,31149,,,klarner_slers
-2016-NC-state_senate-2,general,norman-sanderson,Norman Sanderson,Norman Sanderson,R,,R,58026,1,1,klarner_slers
-2016-NC-state_senate-2,general,dorothea-white,Dorothea White,Dorothea E. White,D,,D,29502,,,klarner_slers
-2016-NC-state_senate-20,general,floyd-mckissick,Floyd McKissick,Floyd B. McKissick Jr.,D,,D,71831,1,1,klarner_slers
-2016-NC-state_senate-20,general,barbara-howe,Barbara Howe,Barbara Howe,O,,O,16185,,,klarner_slers
-2016-NC-state_senate-21,general,ben-clark,Ben Clark,Ben Clark,D,,D,49079,1,1,klarner_slers
+2016-NC-state_senate-2,general,norman-sanderson,Norman Sanderson,Norman Sanderson,R,,R,58032,1,1,klarner_slers
+2016-NC-state_senate-2,general,dorothea-white,Dorothea White,Dorothea E. White,D,,D,29505,,,klarner_slers
+2016-NC-state_senate-20,general,floyd-mckissick,Floyd McKissick,Floyd B. McKissick Jr.,D,,D,71865,1,1,klarner_slers
+2016-NC-state_senate-20,general,barbara-howe,Barbara Howe,Barbara Howe,O,,O,16202,,,klarner_slers
+2016-NC-state_senate-21,general,ben-clark,Ben Clark,Ben Clark,D,,D,49081,1,1,klarner_slers
 2016-NC-state_senate-21,general,dan-travieso,Dan Travieso,Dan Travieso,R,,R,19338,,,klarner_slers
-2016-NC-state_senate-22,general,mike-woodard,Mike Woodard,Mike Woodard,D,,D,74551,1,1,klarner_slers
-2016-NC-state_senate-22,general,greg-doucette,Greg Doucette,T. Greg Doucette,R,,R,39155,,,klarner_slers
+2016-NC-state_senate-22,general,mike-woodard,Mike Woodard,Mike Woodard,D,,D,74693,1,1,klarner_slers
+2016-NC-state_senate-22,general,greg-doucette,Greg Doucette,T. Greg Doucette,R,,R,39198,,,klarner_slers
 2016-NC-state_senate-23,general,valerie-foushee,Valerie Foushee,Valerie P. Foushee,D,,D,79520,1,1,klarner_slers
 2016-NC-state_senate-23,general,mary-lopez-carter,Mary Lopez-Carter,Mary Lopez-Carter,R,,R,37322,,,klarner_slers
-2016-NC-state_senate-24,general,rick-gunn,Rick Gunn,Rick Gunn,R,,R,51820,1,1,klarner_slers
-2016-NC-state_senate-24,general,john-thorpe,John Thorpe,John Thorpe,D,,D,33441,,,klarner_slers
+2016-NC-state_senate-24,general,rick-gunn,Rick Gunn,Rick Gunn,R,,R,51833,1,1,klarner_slers
+2016-NC-state_senate-24,general,john-thorpe,John Thorpe,John Thorpe,D,,D,33456,,,klarner_slers
 2016-NC-state_senate-25,general,tom-mcinnis,Tom McInnis,Tom McInnis,R,,R,53621,1,1,klarner_slers
 2016-NC-state_senate-25,general,dannie-montgomery,Dannie Montgomery,Dannie M. Montgomery,D,,D,30416,,,klarner_slers
 2016-NC-state_senate-26,general,phil-berger,Phil Berger,Philip E. Berger,R,,R,67908,1,1,klarner_slers
@@ -6110,52 +6126,52 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2016-NC-state_senate-27,general,michael-garrett,Michael Garrett,Michael Garrett,D,,D,47731,,,klarner_slers
 2016-NC-state_senate-28,general,gladys-robinson,Gladys Robinson,Gladys A. Robinson,D,,D,74232,1,1,klarner_slers
 2016-NC-state_senate-28,general,devin-king,Devin King,Devin R. King,R,,R,14265,,,klarner_slers
-2016-NC-state_senate-29,general,jerry-tillman,Jerry Tillman,Jerry W. Tillman,R,,R,71644,1,1,klarner_slers
-2016-NC-state_senate-3,general,erica-smith-ingram,Erica Smith-Ingram,Erica Smith-Ingram,D,,D,57506,1,1,klarner_slers
+2016-NC-state_senate-29,general,jerry-tillman,Jerry Tillman,Jerry W. Tillman,R,,R,71648,1,1,klarner_slers
+2016-NC-state_senate-3,general,erica-smith-ingram,Erica Smith-Ingram,Erica Smith-Ingram,D,,D,57507,1,1,klarner_slers
 2016-NC-state_senate-30,general,shirley-blackburn-randleman,Shirley Blackburn Randleman,Shirley Blackburn Randleman,R,,R,59602,1,1,klarner_slers
 2016-NC-state_senate-30,general,michael-holleman,Michael Holleman,Michael W. Holleman,D,,D,22435,,,klarner_slers
-2016-NC-state_senate-31,general,joyce-krawiec,Joyce Krawiec,Joyce Krawiec,R,,R,83579,1,1,klarner_slers
-2016-NC-state_senate-32,general,paul-lowe,Paul Lowe,Paul Lowe Jr.,D,,D,63667,,1,klarner_slers
-2016-NC-state_senate-33,general,cathy-dunn,Cathy Dunn,Cathy Dunn,R,,R,59354,,1,klarner_slers
-2016-NC-state_senate-33,general,jim-beall-graham,Jim Beall Graham,Jim Beallgraham,D,,D,23802,,,klarner_slers
+2016-NC-state_senate-31,general,joyce-krawiec,Joyce Krawiec,Joyce Krawiec,R,,R,83599,1,1,klarner_slers
+2016-NC-state_senate-32,general,paul-lowe,Paul Lowe,Paul Lowe Jr.,D,,D,63691,,1,klarner_slers
+2016-NC-state_senate-33,general,cathy-dunn,Cathy Dunn,Cathy Dunn,R,,R,59367,,1,klarner_slers
+2016-NC-state_senate-33,general,jim-beall-graham,Jim Beall Graham,Jim Beallgraham,D,,D,23809,,,klarner_slers
 2016-NC-state_senate-34,general,andrew-brock,Andrew Brock,Andrew C. Brock,R,,R,69470,1,1,klarner_slers
-2016-NC-state_senate-35,general,tommy-tucker,Tommy Tucker,Tommy Tucker,R,,R,73030,1,1,klarner_slers
-2016-NC-state_senate-36,general,paul-newton,Paul Newton,Paul R. Newton,R,,R,59556,,1,klarner_slers
-2016-NC-state_senate-36,general,robert-brown-nc,Robert Brown,Robert Brown,D,,D,35649,,,klarner_slers
+2016-NC-state_senate-35,general,tommy-tucker,Tommy Tucker,Tommy Tucker,R,,R,73032,1,1,klarner_slers
+2016-NC-state_senate-36,general,paul-newton,Paul Newton,Paul R. Newton,R,,R,59584,,1,klarner_slers
+2016-NC-state_senate-36,general,robert-brown-nc,Robert Brown,Robert Brown,D,,D,35664,,,klarner_slers
 2016-NC-state_senate-37,general,jeff-jackson,Jeff Jackson,Jeff Jackson,D,,D,57804,1,1,klarner_slers
 2016-NC-state_senate-37,general,bob-diamond,Bob Diamond,Bob Diamond,R,,R,27279,,,klarner_slers
 2016-NC-state_senate-38,general,joel-ford,Joel Ford,Joel Ford,D,,D,67059,1,1,klarner_slers
 2016-NC-state_senate-38,general,richard-rivette,Richard Rivette,Richard Rivette,R,,R,17764,,,klarner_slers
 2016-NC-state_senate-39,general,dan-bishop,Dan Bishop,Dan Bishop,R,,R,58739,,1,klarner_slers
 2016-NC-state_senate-39,general,lloyd-scher,Lloyd Scher,Lloyd Scher,D,,D,44655,,,klarner_slers
-2016-NC-state_senate-4,general,angela-bryant,Angela Bryant,Angela R. Bryant,D,,D,56589,1,1,klarner_slers
-2016-NC-state_senate-4,general,richard-scott,Richard Scott,Richard Scott,R,,R,27039,,,klarner_slers
+2016-NC-state_senate-4,general,angela-bryant,Angela Bryant,Angela R. Bryant,D,,D,56584,1,1,klarner_slers
+2016-NC-state_senate-4,general,richard-scott,Richard Scott,Richard Scott,R,,R,27038,,,klarner_slers
 2016-NC-state_senate-40,general,joyce-waddell,Joyce Waddell,Joyce Waddell,D,,D,61481,1,1,klarner_slers
 2016-NC-state_senate-40,general,marguerite-cooke,Marguerite Cooke,Marguerite Cooke,R,,R,13032,,,klarner_slers
 2016-NC-state_senate-41,general,jeff-tarte,Jeff Tarte,Jeff Tarte,R,,R,55519,1,1,klarner_slers
 2016-NC-state_senate-41,general,jonathan-hudson,Jonathan Hudson,Jonathan Hudson,D,,D,41453,,,klarner_slers
-2016-NC-state_senate-42,general,andy-wells,Andy Wells,Andy Wells,R,,R,69300,1,1,klarner_slers
+2016-NC-state_senate-42,general,andy-wells,Andy Wells,Andy Wells,R,,R,69301,1,1,klarner_slers
 2016-NC-state_senate-43,general,kathy-harrington,Kathy Harrington,Kathy Harrington,R,,R,65054,1,1,klarner_slers
 2016-NC-state_senate-44,general,david-curtis-nc,David Curtis,David L. Curtis,R,,R,71114,1,1,klarner_slers
 2016-NC-state_senate-44,general,nic-haag,Nic Haag,Nic Haag,O,,O,20881,,,klarner_slers
-2016-NC-state_senate-45,general,deanna-ballard,Deanna Ballard,Deanna Ballard,R,,R,56759,,1,klarner_slers
+2016-NC-state_senate-45,general,deanna-ballard,Deanna Ballard,Deanna Ballard,R,,R,56758,,1,klarner_slers
 2016-NC-state_senate-45,general,art-sherwood,Art Sherwood,Art Sherwood,D,,D,30559,,,klarner_slers
 2016-NC-state_senate-46,general,warren-daniel,Warren Daniel,Warren Daniel,R,,R,52997,1,1,klarner_slers
 2016-NC-state_senate-46,general,anne-fischer,Anne Fischer,Anne Fischer,D,,D,27106,,,klarner_slers
-2016-NC-state_senate-47,general,ralph-hise,Ralph Hise,Ralph Hise,R,,R,56020,1,1,klarner_slers
+2016-NC-state_senate-47,general,ralph-hise,Ralph Hise,Ralph Hise,R,,R,56021,1,1,klarner_slers
 2016-NC-state_senate-47,general,mary-jane-boyd,Mary Jane Boyd,Mary Jane Boyd,D,,D,30364,,,klarner_slers
-2016-NC-state_senate-48,general,chuck-edwards,Chuck Edwards,Chuck Edwards,R,,R,61450,,1,klarner_slers
-2016-NC-state_senate-48,general,norm-bossert,Norm Bossert,Norman Bossert,D,,D,37592,,,klarner_slers
-2016-NC-state_senate-49,general,terry-van-duyn,Terry van Duyn,Terry van Duyn,D,,D,71802,1,1,klarner_slers
-2016-NC-state_senate-49,general,william-meredith,William Meredith,William Meredith,O,,O,24665,,,klarner_slers
-2016-NC-state_senate-5,general,don-davis,Don Davis,Don Davis,D,,D,57952,1,1,klarner_slers
-2016-NC-state_senate-50,general,jim-davis-nc,Jim Davis,Jim Davis,R,,R,59026,1,1,klarner_slers
-2016-NC-state_senate-50,general,jane-hipps,Jane Hipps,Jane Hipps,D,,D,35475,,,klarner_slers
+2016-NC-state_senate-48,general,chuck-edwards,Chuck Edwards,Chuck Edwards,R,,R,61455,,1,klarner_slers
+2016-NC-state_senate-48,general,norm-bossert,Norm Bossert,Norman Bossert,D,,D,37596,,,klarner_slers
+2016-NC-state_senate-49,general,terry-van-duyn,Terry van Duyn,Terry van Duyn,D,,D,71828,1,1,klarner_slers
+2016-NC-state_senate-49,general,william-meredith,William Meredith,William Meredith,O,,O,24672,,,klarner_slers
+2016-NC-state_senate-5,general,don-davis,Don Davis,Don Davis,D,,D,57882,1,1,klarner_slers
+2016-NC-state_senate-50,general,jim-davis-nc,Jim Davis,Jim Davis,R,,R,59028,1,1,klarner_slers
+2016-NC-state_senate-50,general,jane-hipps,Jane Hipps,Jane Hipps,D,,D,35476,,,klarner_slers
 2016-NC-state_senate-6,general,harry-brown,Harry Brown,Harry Brown,R,,R,45391,1,1,klarner_slers
-2016-NC-state_senate-7,general,louis-milford-pate,Louis Milford Pate,Louis Milford Pate Jr.,R,,R,66070,1,1,klarner_slers
-2016-NC-state_senate-8,general,bill-rabon,Bill Rabon,Bill Rabon,R,,R,78231,1,1,klarner_slers
-2016-NC-state_senate-9,general,michael-lee-nc,Michael Lee,Michael Lee,R,,R,60170,1,1,klarner_slers
-2016-NC-state_senate-9,general,andrew-barnhill,Andrew Barnhill,Andrew Barnhill,D,,D,44741,,,klarner_slers
+2016-NC-state_senate-7,general,louis-milford-pate,Louis Milford Pate,Louis Milford Pate Jr.,R,,R,66035,1,1,klarner_slers
+2016-NC-state_senate-8,general,bill-rabon,Bill Rabon,Bill Rabon,R,,R,78274,1,1,klarner_slers
+2016-NC-state_senate-9,general,michael-lee-nc,Michael Lee,Michael Lee,R,,R,60174,1,1,klarner_slers
+2016-NC-state_senate-9,general,andrew-barnhill,Andrew Barnhill,Andrew Barnhill,D,,D,44743,,,klarner_slers
 2016-NC-superintendent,general,june-atkinson,June Atkinson,June Atkinson,D,,D,2231903,,,medsl
 2016-NC-superintendent,general,mark-johnson-nc,Mark Johnson,Mark Johnson,R,,R,2285783,,1,medsl
 2016-NC-treasurer,general,dan-blue-iii,Dan Blue III,Dan Blue III,D,,D,2129762,,,medsl
@@ -6192,8 +6208,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2016-ND-state_house-14,general,jon-nelson-nd,Jon Nelson,Jon Nelson,R,,R,4661,1,1,klarner_slers
 2016-ND-state_house-14,general,mark-nelson-nd,Mark Nelson,Mark Nelson,D,,D,1965,,,klarner_slers
 2016-ND-state_house-14,general,bonita-lindseth,Bonita Lindseth,Bonita Lindseth,D,,D,1692,,,klarner_slers
-2016-ND-state_house-15,general,,Democratic candidates,,D,,D,2462,,,klarner_slers
-2016-ND-state_house-15,general,,Republican candidates,,R,,R,3883,,,klarner_slers
+2016-ND-state_house-15,general,greg-westlind,Greg Westlind,Greg Westlind,R,,R,3883,1,1,klarner_slers
+2016-ND-state_house-15,general,brenda-bergsrud,Brenda Bergsrud,Brenda Bergsrud,D,,D,2462,,,klarner_slers
 2016-ND-state_house-16,general,ben-koppelman,Ben Koppelman,Ben Koppelman,R,,R,4493,1,1,klarner_slers
 2016-ND-state_house-16,general,andrew-marschall,Andrew Marschall,Andrew Marschall,R,,R,3200,,1,klarner_slers
 2016-ND-state_house-16,general,lisa-dullum,Lisa Dullum,Lisa K. Dullum,D,,D,3087,,,klarner_slers
@@ -7929,12 +7945,10 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2016-NY-state_senate-8,general,michael-venditto,Michael Venditto,Michael Venditto,R,,R,68285,1,,klarner_slers
 2016-NY-state_senate-9,general,todd-kaminsky,Todd Kaminsky,Todd D. Kaminsky,D,,D,75739,,1,klarner_slers
 2016-NY-state_senate-9,general,christopher-mcgrath,Christopher McGrath,Christopher T. McGrath,R,,R,69217,,,klarner_slers
-2016-NY-state_senate-9-special,general,todd-kaminsky,Todd Kaminsky,Todd Kaminsky,D,,D,33978,,1,ballotpedia
-2016-NY-state_senate-9-special,general,christopher-mcgrath,Christopher McGrath,Christopher McGrath,R,,R,33198,,,ballotpedia
-2016-NY-state_senate-9-special,general,laurence-hirsh,Laurence Hirsh,Laurence Hirsh,O,Green,O,772,,,ballotpedia
-2016-NY-state_senate-9-special,general,,Blank,Blank,O,Blank,O,111,,,ballotpedia
-2016-NY-state_senate-9-special,general,,Write-in,Write-in,O,Write-in,O,56,,,ballotpedia
-2016-NY-state_senate-9-special,general,,Void,Void,O,Void,O,,,,ballotpedia
+2016-NY-state_senate-9-special,general,todd-kaminsky,Todd Kaminsky,Todd Kaminsky,D,,D,35618,,1,state_election_office
+2016-NY-state_senate-9-special,general,christopher-mcgrath,Christopher McGrath,Christopher McGrath,R,,R,34732,,,state_election_office
+2016-NY-state_senate-9-special,general,laurence-hirsh,Laurence Hirsh,Laurence Hirsh,O,Green,O,805,,,state_election_office
+2016-NY-state_senate-9-special,general,,Other candidates,,O,,O,56,,,state_election_office
 2016-OH-house-1,general,michele-young,Michele Young,Michele Young,D,,D,144644,,,site_files_2026-12
 2016-OH-house-1,general,steve-chabot,Steve Chabot,Steve Chabot,R,,R,210014,1,1,site_files_2026-12
 2016-OH-house-1,general,,Other candidates,,O,,O,130,,,site_files_2026-12
@@ -10016,6 +10030,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2016-TX-state_house-113,general,rhetta-andrews-bowers,Rhetta Andrews Bowers,Rhetta Andrews Bowers,D,,D,24795,,,klarner_slers
 2016-TX-state_house-114,general,jason-villalba,Jason Villalba,Jason Villalba,R,,R,37588,1,1,klarner_slers
 2016-TX-state_house-114,general,jim-burke,Jim Burke,Jim Burke,D,,D,27367,,,klarner_slers
+2016-TX-state_house-114,general,anthony-holan,Anthony Holan,Anthony Holan,O,,O,2502,,,klarner_slers
 2016-TX-state_house-115,general,matt-rinaldi,Matt Rinaldi,Matt Rinaldi,R,,R,29987,1,1,klarner_slers
 2016-TX-state_house-115,general,dorotha-ocker,Dorotha Ocker,Dorotha M. Ocker,D,,D,28939,,,klarner_slers
 2016-TX-state_house-116,general,diana-arevalo,Diana Arevalo,Diana Arevalo,D,,D,36772,,1,klarner_slers
@@ -10040,6 +10055,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2016-TX-state_house-125,general,justin-rodriguez,Justin Rodriguez,Justin Rodriguez,D,,D,38774,1,1,klarner_slers
 2016-TX-state_house-126,general,kevin-roberts-tx,Kevin Roberts,Kevin Roberts,R,,R,35528,,1,klarner_slers
 2016-TX-state_house-126,general,joy-dawson-thomas,Joy Dawson-Thomas,Joy Dawson-Thomas,D,,D,23991,,,klarner_slers
+2016-TX-state_house-126,general,eric-moquin,Eric Moquin,Eric B. Moquin,O,,O,1735,,,klarner_slers
 2016-TX-state_house-127,general,dan-huberty,Dan Huberty,Dan Huberty,R,,R,49712,1,1,klarner_slers
 2016-TX-state_house-127,general,scott-ford,Scott Ford,Scott Ford,O,,O,7486,,,klarner_slers
 2016-TX-state_house-127,general,joseph-mcelligott,Joseph McElligott,Joseph McElligott,O,,O,3501,,,klarner_slers
@@ -10055,12 +10071,14 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2016-TX-state_house-133,general,jim-murphy-tx,Jim Murphy,Jim Murphy,R,,R,54471,1,1,klarner_slers
 2016-TX-state_house-134,general,sarah-davis-tx,Sarah Davis,Sarah Davis,R,,R,48192,1,1,klarner_slers
 2016-TX-state_house-134,general,ben-rose,Ben Rose,Ben Rose,D,,D,38958,,,klarner_slers
+2016-TX-state_house-134,general,gilberto-velasquez,Gilberto Velasquez,Gilberto Velasquez Jr.,O,,O,2831,,,klarner_slers
 2016-TX-state_house-135,general,gary-elkins,Gary Elkins,Gary Elkins,R,,R,32682,1,1,klarner_slers
 2016-TX-state_house-135,general,jesse-ybanez,Jesse Ybanez,Jesse A. Ybanez,D,,D,26905,,,klarner_slers
 2016-TX-state_house-136,general,tony-dale,Tony Dale,Tony Dale,R,,R,41643,1,1,klarner_slers
 2016-TX-state_house-136,general,paul-gordon,Paul Gordon,Paul R. Gordon,D,,D,34077,,,klarner_slers
 2016-TX-state_house-137,general,gene-wu,Gene Wu,Gene Wu,D,,D,18088,1,1,klarner_slers
 2016-TX-state_house-137,general,kendall-baker,Kendall Baker,Kendall L. Baker,R,,R,8178,,,klarner_slers
+2016-TX-state_house-137,general,dan-biggs,Dan Biggs,Dan Biggs,O,,O,735,,,klarner_slers
 2016-TX-state_house-138,general,dwayne-bohac,Dwayne Bohac,Dwayne Bohac,R,,R,31958,1,1,klarner_slers
 2016-TX-state_house-139,general,jarvis-johnson,Jarvis Johnson,Jarvis D. Johnson,D,,D,41913,,1,klarner_slers
 2016-TX-state_house-139-special,general,jarvis-johnson,Jarvis Johnson,Jarvis Johnson,D,,D,1530,,1,ballotpedia
@@ -10076,6 +10094,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2016-TX-state_house-146,general,shawn-thierry,Shawn Thierry,Shawn Thierry,D,,D,39452,,1,klarner_slers
 2016-TX-state_house-147,general,garnet-coleman,Garnet Coleman,Garnet F. Coleman,D,,D,43900,1,1,klarner_slers
 2016-TX-state_house-147,general,matt-murphy-tx,Matt Murphy,Matt Murphy,R,,R,11985,,,klarner_slers
+2016-TX-state_house-147,general,brian-harrison-tx,Brian Harrison,Brian M. Harrison,O,,O,1676,,,klarner_slers
 2016-TX-state_house-148,general,jessica-cristina-farrar,Jessica Cristina Farrar,Jessica Cristina Farrar,D,,D,33633,1,1,klarner_slers
 2016-TX-state_house-149,general,hubert-vo,Hubert Vo,Hubert Vo,D,,D,27613,1,1,klarner_slers
 2016-TX-state_house-149,general,bryan-chu,Bryan Chu,Bryan Chu,R,,R,15840,,,klarner_slers
@@ -10108,6 +10127,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2016-TX-state_house-32,general,todd-hunter,Todd Hunter,Todd Hunter,R,,R,40435,1,1,klarner_slers
 2016-TX-state_house-33,general,justin-holland,Justin Holland,Justin Holland,R,,R,56802,,1,klarner_slers
 2016-TX-state_house-33,general,karen-jacobs,Karen Jacobs,Karen Jacobs,D,,D,24199,,,klarner_slers
+2016-TX-state_house-33,general,rick-donaldson,Rick Donaldson,Rick Donaldson,O,,O,2783,,,klarner_slers
 2016-TX-state_house-34,general,abel-herrero,Abel Herrero,Abel Herrero,D,,D,33221,1,1,klarner_slers
 2016-TX-state_house-35,general,oscar-longoria,Oscar Longoria,Oscar Longoria,D,,D,25812,1,1,klarner_slers
 2016-TX-state_house-36,general,sergio-munoz,Sergio Muñoz,Sergio Munoz Jr.,D,,D,29633,1,1,klarner_slers
@@ -10131,6 +10151,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2016-TX-state_house-46,general,adam-michael-greeley,Adam Michael Greeley,Adam Michael Greeley,O,,O,2178,,,klarner_slers
 2016-TX-state_house-47,general,paul-workman,Paul Workman,Paul Workman,R,,R,54785,1,1,klarner_slers
 2016-TX-state_house-47,general,ana-jordan,Ana Jordan,Ana Jordan,D,,D,42635,,,klarner_slers
+2016-TX-state_house-47,general,scott-mckinlay,Scott McKinlay,Scott G. McKinlay,O,,O,4838,,,klarner_slers
 2016-TX-state_house-48,general,donna-howard,Donna Howard,Donna Howard,D,,D,60512,1,1,klarner_slers
 2016-TX-state_house-48,general,ben-easton,Ben Easton,Ben Easton,O,,O,15702,,,klarner_slers
 2016-TX-state_house-49,general,gina-hinojosa,Gina Hinojosa,Gina Hinojosa,D,,D,68398,,1,klarner_slers
@@ -10144,6 +10165,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2016-TX-state_house-52,general,henry-knetsar,Henry Knetsar,Henry Knetsar,O,,O,13082,,,klarner_slers
 2016-TX-state_house-53,general,andrew-murr,Andrew Murr,Andrew S. Murr,R,,R,54741,1,1,klarner_slers
 2016-TX-state_house-53,general,stephanie-lochte-ertel,Stephanie Lochte Ertel,Stephanie Lochte Ertel,D,,D,14256,,,klarner_slers
+2016-TX-state_house-53,general,brian-holk,Brian Holk,Brian Holk,O,,O,2170,,,klarner_slers
 2016-TX-state_house-54,general,scott-cosper,Scott Cosper,Scott Cosper,R,,R,28894,,1,klarner_slers
 2016-TX-state_house-54,general,sandra-blankenship,Sandra Blankenship,Sandra Blankenship,D,,D,23794,,,klarner_slers
 2016-TX-state_house-55,general,hugh-shine,Hugh Shine,Hugh D. Shine,R,,R,35950,,1,klarner_slers
@@ -10163,13 +10185,17 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2016-TX-state_house-65,general,alex-mendoza,Alex Mendoza,Alex Mendoza,D,,D,26759,,,klarner_slers
 2016-TX-state_house-66,general,matt-shaheen,Matt Shaheen,Matt Shaheen,R,,R,40368,1,1,klarner_slers
 2016-TX-state_house-66,general,gnanse-nelson,Gnanse Nelson,Gnanse Nelson,D,,D,27240,,,klarner_slers
+2016-TX-state_house-66,general,shawn-jones,Shawn Jones,Shawn W. Jones,O,,O,2726,,,klarner_slers
 2016-TX-state_house-67,general,jeff-leach,Jeff Leach,Jeff Leach,R,,R,41440,1,1,klarner_slers
 2016-TX-state_house-67,general,scott-coleman,Scott Coleman,Scott Coleman,D,,D,29036,,,klarner_slers
+2016-TX-state_house-67,general,ray-brewer,Ray Brewer,Ray Brewer,O,,O,2704,,,klarner_slers
 2016-TX-state_house-68,general,drew-springer,Drew Springer,Drew Springer,R,,R,50625,1,1,klarner_slers
 2016-TX-state_house-69,general,james-frank,James Frank,James B. Frank,R,,R,41640,1,1,klarner_slers
 2016-TX-state_house-7,general,jay-dean,Jay Dean,Jay Dean,R,,R,45026,,1,klarner_slers
 2016-TX-state_house-70,general,scott-sanford,Scott Sanford,Scott Sanford,R,,R,56684,1,1,klarner_slers
 2016-TX-state_house-70,general,john-bryant,John Bryant,John Bryant,D,,D,24057,,,klarner_slers
+2016-TX-state_house-70,general,rachel-wester,Rachel Wester,Rachel Wester,O,,O,3160,,,klarner_slers
+2016-TX-state_house-70,general,emmett-merwin,Emmett Merwin,Emmett Merwin,O,,O,598,,,klarner_slers
 2016-TX-state_house-71,general,stan-lambert,Stan Lambert,Stan Lambert,R,,R,44335,,1,klarner_slers
 2016-TX-state_house-71,general,pierce-lopachin,Pierce Lopachin,Pierce Lopachin,D,,D,10647,,,klarner_slers
 2016-TX-state_house-72,general,drew-darby,Drew Darby,Drew Darby,R,,R,46571,1,1,klarner_slers
@@ -10194,6 +10220,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2016-TX-state_house-88,general,ken-king,Ken King,Ken King,R,,R,41209,1,1,klarner_slers
 2016-TX-state_house-89,general,jodie-laubenberg,Jodie Laubenberg,Jodie Laubenberg,R,,R,48341,1,1,klarner_slers
 2016-TX-state_house-89,general,denise-hamilton,Denise Hamilton,Denise Hamilton,D,,D,24861,,,klarner_slers
+2016-TX-state_house-89,general,bob-worthington,Bob Worthington,Bob Worthington,O,,O,2890,,,klarner_slers
 2016-TX-state_house-9,general,chris-paddie,Chris Paddie,Chris Paddie,R,,R,53172,1,1,klarner_slers
 2016-TX-state_house-90,general,ramon-romero,Ramon Romero,Ramon Romero Jr.,D,,D,20925,1,1,klarner_slers
 2016-TX-state_house-91,general,stephanie-klick,Stephanie Klick,Stephanie Klick,R,,R,43601,1,1,klarner_slers
@@ -10211,6 +10238,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2016-TX-state_house-96,general,sandra-lee,Sandra Lee,Sandra D. Lee,D,,D,29434,,,klarner_slers
 2016-TX-state_house-97,general,craig-goldman,Craig Goldman,Craig Goldman,R,,R,39537,1,1,klarner_slers
 2016-TX-state_house-97,general,elizabeth-tarrant,Elizabeth Tarrant,Elizabeth Tarrant,D,,D,27019,,,klarner_slers
+2016-TX-state_house-97,general,patrick-wentworth,Patrick Wentworth,Patrick Wentworth,O,,O,2531,,,klarner_slers
 2016-TX-state_house-98,general,giovanni-capriglione,Giovanni Capriglione,Giovanni Capriglione,R,,R,65348,1,1,klarner_slers
 2016-TX-state_house-98,general,maricela-sanchez-chibli,Maricela Sanchez Chibli,Maricela Sanchezchibli,D,,D,21547,,,klarner_slers
 2016-TX-state_house-99,general,charlie-geren,Charlie Geren,Charlie Geren,R,,R,45201,1,1,klarner_slers
@@ -10225,6 +10253,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2016-TX-state_senate-18,general,kathie-stone,Kathie Stone,Kathie L. Stone,O,,O,37965,,,klarner_slers
 2016-TX-state_senate-19,general,carlos-uresti,Carlos Uresti,Carlos I. Uresti,D,,D,134997,1,1,klarner_slers
 2016-TX-state_senate-19,general,pete-flores,Pete Flores,Peter P. Flores,R,,R,97682,,,klarner_slers
+2016-TX-state_senate-19,general,maximilian-martin,Maximilian Martin,Maximilian Martin,O,,O,8948,,,klarner_slers
 2016-TX-state_senate-20,general,juan-hinojosa-tx,Juan Hinojosa,Juan Hinojosa,D,,D,132128,1,1,klarner_slers
 2016-TX-state_senate-20,general,velma-arellano,Velma Arellano,Velma A. Arellano,R,,R,82098,,,klarner_slers
 2016-TX-state_senate-21,general,judith-zaffirini,Judith Zaffirini,Judith Zaffirini,D,,D,160959,1,1,klarner_slers
@@ -10465,13 +10494,13 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2016-VA-president,general,,Other candidates,,O,,O,233715,,,site_files_2026-12
 2016-VA-state_house-77-special,general,cliff-hayes,Cliff Hayes,Cliff Hayes,D,,D,27116,,1,state_election_office
 2016-VA-state_house-77-special,general,,Other candidates,,O,,O,857,,,state_election_office
-2016-VA-state_house-93-special,general,michael-paul-mullin,Michael Paul Mullin,Michael P. Mullin,D,,D,20417,,1,ballotpedia
-2016-VA-state_house-93-special,general,heather-cordasco,Heather Cordasco,Heather L. Cordasco,R,,R,17634,,,ballotpedia
-2016-VA-state_house-93-special,general,,Write-In,Write-In,O,Other,O,93,,,ballotpedia
-2016-VA-state_senate-1-special,general,monty-mason,Monty Mason,T. Monty Mason,D,,D,49251,,1,ballotpedia
-2016-VA-state_senate-1-special,general,thomas-holston,Thomas Holston,Thomas R. Holston,R,,R,31740,,,ballotpedia
-2016-VA-state_senate-1-special,general,john-bloom,John Bloom,John B. Bloom,O,Independent,O,3534,,,ballotpedia
-2016-VA-state_senate-1-special,general,,Write-In,Write-In,O,Other,O,237,,,ballotpedia
+2016-VA-state_house-93-special,general,michael-paul-mullin,Michael Paul Mullin,Michael P. Mullin,D,,D,20417,,1,state_election_office
+2016-VA-state_house-93-special,general,heather-cordasco,Heather Cordasco,Heather L. Cordasco,R,,R,17634,,,state_election_office
+2016-VA-state_house-93-special,general,,Write-In,Write-In,O,Other,O,97,,,state_election_office
+2016-VA-state_senate-1-special,general,monty-mason,Monty Mason,T. Monty Mason,D,,D,49251,,1,state_election_office
+2016-VA-state_senate-1-special,general,thomas-holston,Thomas Holston,Thomas R. Holston,R,,R,31740,,,state_election_office
+2016-VA-state_senate-1-special,general,john-bloom,John Bloom,John B. Bloom,O,Independent,O,3534,,,state_election_office
+2016-VA-state_senate-1-special,general,,Write-In,Write-In,O,Other,O,286,,,state_election_office
 2016-VA-state_senate-5-special,general,lionell-spruill,Lionell Spruill,Lionell Spruill,D,,D,66989,,1,state_election_office
 2016-VA-state_senate-5-special,general,,Other candidates,,O,,O,2627,,,state_election_office
 2016-VT-attorney_general,general,t-j-donovan,T.J. Donovan,T.J. Donovan,D,,D,200020,,1,medsl

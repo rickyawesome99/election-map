@@ -1997,6 +1997,11 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2024-GA-state_house-124,general,melanie-miller-ga,Melanie Miller,Melanie M Miller,D,,D,11913,,,medsl_precinct_2024
 2024-GA-state_house-125,general,gary-richardson-ga,Gary Richardson,Gary Richardson,R,,R,20341,,1,medsl_precinct_2024
 2024-GA-state_house-125,general,kay-turner,Kay Turner,Kay Turner,D,,D,11194,,,medsl_precinct_2024
+2024-GA-state_house-125-special,general,gary-richardson-ga,Gary Richardson,Gary Richardson,R,,R,1694,,,state_election_office
+2024-GA-state_house-125-special,general,cj-pearson,CJ Pearson,CJ Pearson,R,,O,1390,,,state_election_office
+2024-GA-state_house-125-special,general,jim-steed,Jim Steed,Jim Steed,R,,O,794,,,state_election_office
+2024-GA-state_house-125-special,general,kay-turner,Kay Turner,Kay Turner,D,,O,612,,,state_election_office
+2024-GA-state_house-125-special,general,john-turpish,John Turpish,John Turpish,O,Libertarian,O,27,,,state_election_office
 2024-GA-state_house-125-special,runoff,gary-richardson-ga,Gary Richardson,Gary Richardson,R,,R,3916,,1,ballotpedia
 2024-GA-state_house-125-special,runoff,cj-pearson,CJ Pearson,CJ Pearson,R,,O,2589,,,ballotpedia
 2024-GA-state_house-126,general,lc-myles-jr,LC Myles Jr.,Lc Myles Jr.,D,,D,15465,,1,medsl_precinct_2024
@@ -2022,8 +2027,12 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2024-GA-state_house-139,general,carmen-rice,Carmen Rice,Carmen Rice,R,,R,19069,,1,medsl_precinct_2024
 2024-GA-state_house-139,general,carl-sprayberry,Carl Sprayberry,Carl Sprayberry,D,,D,10665,,,medsl_precinct_2024
 2024-GA-state_house-139,general,robert-mallard,Robert Mallard,Robert Mallard,O,,O,40,,,medsl_precinct_2024
-2024-GA-state_house-139-special,runoff,carmen-rice,Carmen Rice,Carmen Rice,R,,R,2204,,1,ballotpedia
-2024-GA-state_house-139-special,runoff,sean-knox,Sean Knox,Sean Knox,R,,O,1679,,,ballotpedia
+2024-GA-state_house-139-special,general,sean-knox,Sean Knox,Sean Knox,R,,O,1045,,,state_election_office
+2024-GA-state_house-139-special,general,carmen-rice,Carmen Rice,Carmen Rice,R,,R,1034,,,state_election_office
+2024-GA-state_house-139-special,general,robert-mallard,Robert Mallard,Robert Mallard,O,,O,237,,,state_election_office
+2024-GA-state_house-139-special,general,donald-moeller,Donald Moeller,Donald Moeller,R,,O,140,,,state_election_office
+2024-GA-state_house-139-special,runoff,carmen-rice,Carmen Rice,Carmen Rice,R,,R,1157,,1,state_election_office
+2024-GA-state_house-139-special,runoff,sean-knox,Sean Knox,Sean Knox,R,,O,918,,,state_election_office
 2024-GA-state_house-14,general,mitchell-scoggins,Mitchell Scoggins,Mitchell L Scoggins,R,,R,30460,1,1,medsl_precinct_2024
 2024-GA-state_house-140,general,teddy-reese,Teddy Reese,Tremaine Teddy Reese,D,,D,12939,1,1,medsl_precinct_2024
 2024-GA-state_house-141,general,carolyn-hugley,Carolyn Hugley,Carolyn F Hugley,D,,D,18479,1,1,medsl_precinct_2024
@@ -10646,10 +10655,11 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2024-SC-state_senate-19,general,tameika-isaac-devine,Tameika Isaac Devine,Tameika Isaac Devine,D,,D,33703,,1,medsl_precinct_2024
 2024-SC-state_senate-19,general,chris-nelums,Chris Nelums,Chris Nelums,O,,O,4779,,,medsl_precinct_2024
 2024-SC-state_senate-19,general,,Write-In,Write-In,O,,O,136,,,medsl_precinct_2024
-2024-SC-state_senate-19-special,general,tameika-isaac-devine,Tameika Isaac Devine,Tameika Isaac Devine,D,,D,4572,,1,ballotpedia
-2024-SC-state_senate-19-special,general,kizzie-smalls,Kizzie Smalls,Kizzie Smalls,R,,R,513,,,ballotpedia
-2024-SC-state_senate-19-special,general,michael-addison,Michael Addison,Michael Addison,O,Independence Party,O,144,,,ballotpedia
-2024-SC-state_senate-19-special,general,chris-nelums,Chris Nelums,Chris Nelums,O,United Citizens Party,O,85,,,ballotpedia
+2024-SC-state_senate-19-special,general,tameika-isaac-devine,Tameika Isaac Devine,Tameika Isaac Devine,D,,D,4568,,1,state_election_office
+2024-SC-state_senate-19-special,general,kizzie-smalls,Kizzie Smalls,Kizzie Smalls,R,,R,513,,,state_election_office
+2024-SC-state_senate-19-special,general,michael-addison,Michael Addison,Michael Addison,O,Independence Party,O,144,,,state_election_office
+2024-SC-state_senate-19-special,general,chris-nelums,Chris Nelums,Chris Nelums,O,United Citizens Party,O,85,,,state_election_office
+2024-SC-state_senate-19-special,general,,Other candidates,,O,,O,4,,,state_election_office
 2024-SC-state_senate-2,general,rex-rice,Rex Rice,Rex F Rice,R,,R,47204,1,1,medsl_precinct_2024
 2024-SC-state_senate-2,general,,Write-In,Write-In,O,,O,530,,,medsl_precinct_2024
 2024-SC-state_senate-20,general,ed-sutton,Ed Sutton,Ed Sutton,D,,D,31418,,1,medsl_precinct_2024
@@ -11256,7 +11266,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2024-TX-state_house-108,general,meyer,Meyer,Meyer,R,,R,60227,,1,medsl_precinct_2024
 2024-TX-state_house-108,general,ginsberg,Ginsberg,Ginsberg,D,,D,44307,,,medsl_precinct_2024
 2024-TX-state_house-109,general,davis-tx,Davis,Davis,D,,D,56138,,1,medsl_precinct_2024
-2024-TX-state_house-11,general,shofner,Shofner,Shofner,R,,R,62320,,1,medsl_precinct_2024
+2024-TX-state_house-11,general,shofner,Shofner,Shofner,R,,R,62338,,1,medsl_precinct_2024
 2024-TX-state_house-110,general,rose,Rose,Rose,D,,D,30618,,1,medsl_precinct_2024
 2024-TX-state_house-111,general,davis-tx,Davis,Davis,D,,D,53039,,1,medsl_precinct_2024
 2024-TX-state_house-112,general,button,Button,Button,R,,R,47456,,1,medsl_precinct_2024
@@ -11295,8 +11305,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2024-TX-state_house-128,general,hagan-tx,Hagan,Hagan,O,,O,1932,,,medsl_precinct_2024
 2024-TX-state_house-129,general,paul,Paul,Paul,R,,R,52419,,1,medsl_precinct_2024
 2024-TX-state_house-129,general,peterson,Peterson,Peterson,D,,D,33758,,,medsl_precinct_2024
-2024-TX-state_house-13,general,orr-tx,Orr,Orr,R,,R,55326,,1,medsl_precinct_2024
-2024-TX-state_house-13,general,hunter,Hunter,Hunter,D,,D,17303,,,medsl_precinct_2024
+2024-TX-state_house-13,general,orr-tx,Orr,Orr,R,,R,55317,,1,medsl_precinct_2024
+2024-TX-state_house-13,general,hunter,Hunter,Hunter,D,,D,17301,,,medsl_precinct_2024
 2024-TX-state_house-130,general,oliverson,Oliverson,Oliverson,R,,R,63270,,1,medsl_precinct_2024
 2024-TX-state_house-130,general,robinson,Robinson,Robinson,D,,D,28671,,,medsl_precinct_2024
 2024-TX-state_house-131,general,allen-tx,Allen,Allen,D,,D,36948,,1,medsl_precinct_2024
@@ -11338,7 +11348,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2024-TX-state_house-17,general,venable,Venable,Venable,D,,D,27389,,,medsl_precinct_2024
 2024-TX-state_house-18,general,holt,Holt,Holt,R,,R,69326,,1,medsl_precinct_2024
 2024-TX-state_house-18,general,steele,Steele,Steele,O,,O,10749,,,medsl_precinct_2024
-2024-TX-state_house-19,general,troxclair,Troxclair,Troxclair,R,,R,87415,,1,medsl_precinct_2024
+2024-TX-state_house-19,general,troxclair,Troxclair,Troxclair,R,,R,87416,,1,medsl_precinct_2024
 2024-TX-state_house-19,general,handley,Handley,Handley,D,,D,31486,,,medsl_precinct_2024
 2024-TX-state_house-19,general,sawin,Sawin,Sawin,O,,O,4478,,,medsl_precinct_2024
 2024-TX-state_house-2,general,money,Money,Money,R,,R,71222,,1,medsl_precinct_2024
@@ -11347,8 +11357,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2024-TX-state_house-20,general,wyman,Wyman,Wyman,D,,D,43148,,,medsl_precinct_2024
 2024-TX-state_house-21,general,phelan,Phelan,Phelan,R,,R,66398,,1,medsl_precinct_2024
 2024-TX-state_house-22,general,manuel,Manuel,Manuel,D,,D,34336,,1,medsl_precinct_2024
-2024-TX-state_house-23,general,leo-wilson,Leo Wilson,Leo Wilson,R,,R,53832,,1,medsl_precinct_2024
-2024-TX-state_house-23,general,merugumala,Merugumala,Merugumala,D,,D,26675,,,medsl_precinct_2024
+2024-TX-state_house-23,general,leo-wilson,Leo Wilson,Leo Wilson,R,,R,53841,,1,medsl_precinct_2024
+2024-TX-state_house-23,general,merugumala,Merugumala,Merugumala,D,,D,26680,,,medsl_precinct_2024
 2024-TX-state_house-24,general,bonnen,Bonnen,Bonnen,R,,R,78761,,1,medsl_precinct_2024
 2024-TX-state_house-25,general,vasut,Vasut,Vasut,R,,R,47002,,1,medsl_precinct_2024
 2024-TX-state_house-25,general,daggett,Daggett,Daggett,D,,D,29999,,,medsl_precinct_2024
@@ -11361,9 +11371,9 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2024-TX-state_house-29,general,barry-tx,Barry,Barry,R,,R,49655,,1,medsl_precinct_2024
 2024-TX-state_house-29,general,bell-tx,Bell,Bell,D,,D,31060,,,medsl_precinct_2024
 2024-TX-state_house-3,general,bell-tx,Bell,Bell,R,,R,85793,,1,medsl_precinct_2024
-2024-TX-state_house-30,general,louderback,Louderback,Louderback,R,,R,57176,,1,medsl_precinct_2024
-2024-TX-state_house-30,general,bassham,Bassham,Bassham,D,,D,17115,,,medsl_precinct_2024
-2024-TX-state_house-31,general,guillen,Guillen,Guillen,R,,R,50642,,1,medsl_precinct_2024
+2024-TX-state_house-30,general,louderback,Louderback,Louderback,R,,R,57180,,1,medsl_precinct_2024
+2024-TX-state_house-30,general,bassham,Bassham,Bassham,D,,D,17120,,,medsl_precinct_2024
+2024-TX-state_house-31,general,guillen,Guillen,Guillen,R,,R,50653,,1,medsl_precinct_2024
 2024-TX-state_house-32,general,hunter,Hunter,Hunter,R,,R,54091,,1,medsl_precinct_2024
 2024-TX-state_house-32,general,mcauliffe,McAuliffe,McAuliffe,D,,D,24656,,,medsl_precinct_2024
 2024-TX-state_house-33,general,pierson,Pierson,Pierson,R,,R,70996,,1,medsl_precinct_2024
@@ -11379,24 +11389,25 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2024-TX-state_house-4,general,bell-tx,Bell,Bell,R,,R,60287,,1,medsl_precinct_2024
 2024-TX-state_house-4,general,bar-sela,Bar Sela,Bar Sela,D,,D,26240,,,medsl_precinct_2024
 2024-TX-state_house-40,general,canales,Canales,Canales,D,,D,34671,,1,medsl_precinct_2024
-2024-TX-state_house-41,general,guerra,Guerra,Guerra,D,,D,57207,,1,medsl_precinct_2024
-2024-TX-state_house-42,general,raymond-tx,Raymond,Raymond,D,,D,38622,,1,medsl_precinct_2024
-2024-TX-state_house-43,general,lozano,Lozano,Lozano,R,,R,43816,,1,medsl_precinct_2024
-2024-TX-state_house-43,general,casarez,Casarez,Casarez,D,,D,21847,,,medsl_precinct_2024
+2024-TX-state_house-41,general,bobby-guerra,Bobby Guerra,Bobby Guerra,D,,D,30589,,1,medsl_precinct_2024
+2024-TX-state_house-41,general,john-guerra,John Guerra,John Robert Guerra,R,,R,26618,,,medsl_precinct_2024
+2024-TX-state_house-42,general,raymond-tx,Raymond,Raymond,D,,D,38584,,1,medsl_precinct_2024
+2024-TX-state_house-43,general,lozano,Lozano,Lozano,R,,R,43812,,1,medsl_precinct_2024
+2024-TX-state_house-43,general,casarez,Casarez,Casarez,D,,D,21842,,,medsl_precinct_2024
 2024-TX-state_house-44,general,schoolcraft,Schoolcraft,Schoolcraft,R,,R,57466,,1,medsl_precinct_2024
 2024-TX-state_house-44,general,norman,Norman,Norman,D,,D,30780,,,medsl_precinct_2024
 2024-TX-state_house-45,general,zwiener,Zwiener,Zwiener,D,,D,52912,,1,medsl_precinct_2024
 2024-TX-state_house-45,general,moreno,Moreno,Moreno,R,,R,40312,,,medsl_precinct_2024
-2024-TX-state_house-46,general,cole,Cole,Cole,D,,D,60830,,1,medsl_precinct_2024
+2024-TX-state_house-46,general,cole,Cole,Cole,D,,D,60832,,1,medsl_precinct_2024
 2024-TX-state_house-46,general,kosich,Kosich,Kosich,R,,R,22223,,,medsl_precinct_2024
-2024-TX-state_house-47,general,goodwin,Goodwin,Goodwin,D,,D,59013,,1,medsl_precinct_2024
-2024-TX-state_house-47,general,firsing,Firsing,Firsing,R,,R,39065,,,medsl_precinct_2024
+2024-TX-state_house-47,general,goodwin,Goodwin,Goodwin,D,,D,59016,,1,medsl_precinct_2024
+2024-TX-state_house-47,general,firsing,Firsing,Firsing,R,,R,39066,,,medsl_precinct_2024
 2024-TX-state_house-48,general,howard-tx,Howard,Howard,D,,D,72631,,1,medsl_precinct_2024
 2024-TX-state_house-48,general,mccarthy-tx,McCarthy,McCarthy,O,,O,14871,,,medsl_precinct_2024
-2024-TX-state_house-49,general,hinojosa,Hinojosa,Hinojosa,D,,D,80490,,1,medsl_precinct_2024
+2024-TX-state_house-49,general,hinojosa,Hinojosa,Hinojosa,D,,D,80498,,1,medsl_precinct_2024
 2024-TX-state_house-5,general,hefner,Hefner,Hefner,R,,R,74381,,1,medsl_precinct_2024
-2024-TX-state_house-5,general,nichols,Nichols,Nichols,O,,O,905,,,medsl_precinct_2024
-2024-TX-state_house-50,general,talarico,Talarico,Talarico,D,,D,48288,,1,medsl_precinct_2024
+2024-TX-state_house-5,general,nichols,Nichols,Nichols,O,,O,910,,,medsl_precinct_2024
+2024-TX-state_house-50,general,talarico,Talarico,Talarico,D,,D,48289,,1,medsl_precinct_2024
 2024-TX-state_house-51,general,flores,Flores,Flores,D,,D,52801,,1,medsl_precinct_2024
 2024-TX-state_house-52,general,harris-tx,Harris,Harris,R,,R,62830,,1,medsl_precinct_2024
 2024-TX-state_house-52,general,birkholz,Birkholz,Birkholz,D,,D,48884,,,medsl_precinct_2024
@@ -11435,10 +11446,10 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2024-TX-state_house-66,general,carstens,Carstens,Carstens,D,,D,37098,,,medsl_precinct_2024
 2024-TX-state_house-67,general,leach,Leach,Leach,R,,R,56107,,1,medsl_precinct_2024
 2024-TX-state_house-67,general,washington,Washington,Washington,D,,D,37051,,,medsl_precinct_2024
-2024-TX-state_house-68,general,spiller,Spiller,Spiller,R,,R,79552,,1,medsl_precinct_2024
-2024-TX-state_house-68,general,swann,Swann,Swann,D,,D,11704,,,medsl_precinct_2024
-2024-TX-state_house-69,general,frank,Frank,Frank,R,,R,53577,,1,medsl_precinct_2024
-2024-TX-state_house-69,general,coppage,Coppage,Coppage,D,,D,14514,,,medsl_precinct_2024
+2024-TX-state_house-68,general,spiller,Spiller,Spiller,R,,R,79554,,1,medsl_precinct_2024
+2024-TX-state_house-68,general,swann,Swann,Swann,D,,D,11705,,,medsl_precinct_2024
+2024-TX-state_house-69,general,frank,Frank,Frank,R,,R,53583,,1,medsl_precinct_2024
+2024-TX-state_house-69,general,coppage,Coppage,Coppage,D,,D,14518,,,medsl_precinct_2024
 2024-TX-state_house-7,general,dean,Dean,Dean,R,,R,59056,,1,medsl_precinct_2024
 2024-TX-state_house-7,general,cooper,Cooper,Cooper,D,,D,20520,,,medsl_precinct_2024
 2024-TX-state_house-70,general,plesa,Plesa,Plesa,D,,D,38183,,1,medsl_precinct_2024
@@ -11448,8 +11459,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2024-TX-state_house-72,general,darby,Darby,Darby,R,,R,57821,,1,medsl_precinct_2024
 2024-TX-state_house-73,general,isaac,Isaac,Isaac,R,,R,91924,,1,medsl_precinct_2024
 2024-TX-state_house-73,general,duval-tx,Duval,Duval,D,,D,36686,,,medsl_precinct_2024
-2024-TX-state_house-74,general,morales,Morales,Morales,D,,D,28197,,1,medsl_precinct_2024
-2024-TX-state_house-74,general,garza,Garza,Garza,R,,R,26367,,,medsl_precinct_2024
+2024-TX-state_house-74,general,morales,Morales,Morales,D,,D,28203,,1,medsl_precinct_2024
+2024-TX-state_house-74,general,garza,Garza,Garza,R,,R,26378,,,medsl_precinct_2024
 2024-TX-state_house-75,general,gonzalez-tx,Gonzalez,Gonzalez,D,,D,35033,,1,medsl_precinct_2024
 2024-TX-state_house-76,general,lalani,Lalani,Lalani,D,,D,39770,,1,medsl_precinct_2024
 2024-TX-state_house-76,general,simmons-tx,Simmons,Simmons,R,,R,30615,,,medsl_precinct_2024
@@ -11458,23 +11469,23 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2024-TX-state_house-79,general,ordaz-perez,Ordaz Perez,Ordaz Perez,D,,D,41652,,1,medsl_precinct_2024
 2024-TX-state_house-8,general,harris-tx,Harris,Harris,R,,R,60938,,1,medsl_precinct_2024
 2024-TX-state_house-8,general,salter,Salter,Salter,D,,D,13961,,,medsl_precinct_2024
-2024-TX-state_house-80,general,mclaughlin-tx,McLaughlin,McLaughlin,R,,R,31174,,1,medsl_precinct_2024
-2024-TX-state_house-80,general,castellano,Castellano,Castellano,D,,D,21225,,,medsl_precinct_2024
-2024-TX-state_house-81,general,landgraf,Landgraf,Landgraf,R,,R,41552,,1,medsl_precinct_2024
+2024-TX-state_house-80,general,mclaughlin-tx,McLaughlin,McLaughlin,R,,R,31182,,1,medsl_precinct_2024
+2024-TX-state_house-80,general,castellano,Castellano,Castellano,D,,D,21231,,,medsl_precinct_2024
+2024-TX-state_house-81,general,landgraf,Landgraf,Landgraf,R,,R,41508,,1,medsl_precinct_2024
 2024-TX-state_house-82,general,craddick,Craddick,Craddick,R,,R,50546,,1,medsl_precinct_2024
 2024-TX-state_house-82,general,schafersman,Schafersman,Schafersman,D,,D,10555,,,medsl_precinct_2024
-2024-TX-state_house-83,general,burrows,Burrows,Burrows,R,,R,69894,,1,medsl_precinct_2024
+2024-TX-state_house-83,general,burrows,Burrows,Burrows,R,,R,69899,,1,medsl_precinct_2024
 2024-TX-state_house-84,general,tepper,Tepper,Tepper,R,,R,37021,,1,medsl_precinct_2024
 2024-TX-state_house-84,general,lopez,Lopez,Lopez,D,,D,20733,,,medsl_precinct_2024
 2024-TX-state_house-85,general,kitzman,Kitzman,Kitzman,R,,R,75040,,1,medsl_precinct_2024
 2024-TX-state_house-86,general,smithee,Smithee,Smithee,R,,R,68942,,1,medsl_precinct_2024
 2024-TX-state_house-87,general,fairly,Fairly,Fairly,R,,R,42317,,1,medsl_precinct_2024
 2024-TX-state_house-87,general,gassaway,Gassaway,Gassaway,D,,D,11048,,,medsl_precinct_2024
-2024-TX-state_house-87,general,mcgunegle,McGunegle,McGunegle,O,,O,43,,,medsl_precinct_2024
+2024-TX-state_house-87,general,mcgunegle,McGunegle,McGunegle,O,,O,55,,,medsl_precinct_2024
 2024-TX-state_house-88,general,king,King,King,R,,R,54093,,1,medsl_precinct_2024
 2024-TX-state_house-89,general,noble,Noble,Noble,R,,R,55900,,1,medsl_precinct_2024
 2024-TX-state_house-89,general,evans,Evans,Evans,D,,D,36292,,,medsl_precinct_2024
-2024-TX-state_house-9,general,ashby,Ashby,Ashby,R,,R,73993,,1,medsl_precinct_2024
+2024-TX-state_house-9,general,ashby,Ashby,Ashby,R,,R,74006,,1,medsl_precinct_2024
 2024-TX-state_house-90,general,romero,Romero,Romero,D,,D,35674,,1,medsl_precinct_2024
 2024-TX-state_house-91,general,lowe,Lowe,Lowe,R,,R,53970,,1,medsl_precinct_2024
 2024-TX-state_house-92,general,bhojani,Bhojani,Bhojani,D,,D,35274,,1,medsl_precinct_2024
@@ -11491,26 +11502,26 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2024-TX-state_house-98,general,white-tx,White,White,D,,D,33845,,,medsl_precinct_2024
 2024-TX-state_house-99,general,geren,Geren,Geren,R,,R,47708,,1,medsl_precinct_2024
 2024-TX-state_house-99,general,coffey-tx,Coffey,Coffey,D,,D,28233,,,medsl_precinct_2024
-2024-TX-state_senate-10,general,king,King,King,R,,R,227473,,1,medsl_precinct_2024
-2024-TX-state_senate-10,general,morris,Morris,Morris,D,,D,141162,,,medsl_precinct_2024
+2024-TX-state_senate-10,general,king,King,King,R,,R,227475,,1,medsl_precinct_2024
+2024-TX-state_senate-10,general,morris,Morris,Morris,D,,D,141163,,,medsl_precinct_2024
 2024-TX-state_senate-12,general,parker-tx,Parker,Parker,R,,R,277734,,1,medsl_precinct_2024
 2024-TX-state_senate-12,general,draper,Draper,Draper,D,,D,174875,,,medsl_precinct_2024
-2024-TX-state_senate-14,general,eckhardt,Eckhardt,Eckhardt,D,,D,321021,,1,medsl_precinct_2024
+2024-TX-state_senate-14,general,eckhardt,Eckhardt,Eckhardt,D,,D,321035,,1,medsl_precinct_2024
 2024-TX-state_senate-15,general,cook-tx,Cook,Cook,D,,D,200680,,1,medsl_precinct_2024
 2024-TX-state_senate-15,general,trahan,Trahan,Trahan,R,,R,123515,,,medsl_precinct_2024
 2024-TX-state_senate-15-special,general,molly-cook,Molly Cook,Molly Cook,D,,D,9370,,1,ballotpedia
 2024-TX-state_senate-15-special,general,jarvis-johnson,Jarvis Johnson,Jarvis Johnson,D,,O,7052,,,ballotpedia
 2024-TX-state_senate-16,general,johnson-tx,Johnson,Johnson,D,,D,187557,,1,medsl_precinct_2024
-2024-TX-state_senate-17,general,huffman,Huffman,Huffman,R,,R,238324,,1,medsl_precinct_2024
-2024-TX-state_senate-17,general,cheng,Cheng,Cheng,D,,D,133126,,,medsl_precinct_2024
+2024-TX-state_senate-17,general,huffman,Huffman,Huffman,R,,R,238328,,1,medsl_precinct_2024
+2024-TX-state_senate-17,general,cheng,Cheng,Cheng,D,,D,133127,,,medsl_precinct_2024
 2024-TX-state_senate-20,general,hinojosa,Hinojosa,Hinojosa,D,,D,178987,,1,medsl_precinct_2024
 2024-TX-state_senate-23,general,west,West,West,D,,D,253413,,1,medsl_precinct_2024
-2024-TX-state_senate-25,general,campbell,Campbell,Campbell,R,,R,321652,,1,medsl_precinct_2024
+2024-TX-state_senate-25,general,campbell,Campbell,Campbell,R,,R,321653,,1,medsl_precinct_2024
 2024-TX-state_senate-25,general,fox,Fox,Fox,D,,D,184312,,,medsl_precinct_2024
-2024-TX-state_senate-27,general,hinojosa,Hinojosa,Hinojosa,R,,R,126081,,1,medsl_precinct_2024
-2024-TX-state_senate-27,general,lamantia,Lamantia,Lamantia,D,,D,123310,,,medsl_precinct_2024
-2024-TX-state_senate-27,general,vargas,Vargas,Vargas,O,,O,5957,,,medsl_precinct_2024
-2024-TX-state_senate-29,general,blanco,Blanco,Blanco,D,,D,174722,,1,medsl_precinct_2024
+2024-TX-state_senate-27,general,hinojosa,Hinojosa,Hinojosa,R,,R,126073,,1,medsl_precinct_2024
+2024-TX-state_senate-27,general,lamantia,Lamantia,Lamantia,D,,D,123305,,,medsl_precinct_2024
+2024-TX-state_senate-27,general,vargas,Vargas,Vargas,O,,O,5956,,,medsl_precinct_2024
+2024-TX-state_senate-29,general,blanco,Blanco,Blanco,D,,D,174731,,1,medsl_precinct_2024
 2024-TX-state_senate-30,general,hagenbuch,Hagenbuch,Hagenbuch,R,,R,289981,,1,medsl_precinct_2024
 2024-TX-state_senate-30,general,frey,Frey,Frey,D,,D,155949,,,medsl_precinct_2024
 2024-TX-state_senate-6,general,alvarado,Alvarado,Alvarado,D,,D,119280,,1,medsl_precinct_2024

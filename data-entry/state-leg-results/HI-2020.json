@@ -1182,7 +1182,21 @@
     "demVotes": 11508,
     "repVotes": 10335,
     "othVotes": 0,
-    "totalVotes": 21843
+    "totalVotes": 21843,
+    "candidates": [
+     {
+      "name": "Bennette Misalucha",
+      "party": "D",
+      "votes": 11508,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Kelly Puamailani Kitashima",
+      "party": "R",
+      "votes": 10335
+     }
+    ]
    },
    "19": {
     "demVotes": 8813,

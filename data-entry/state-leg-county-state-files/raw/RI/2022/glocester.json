@@ -1,0 +1,84 @@
+{ "election_name" : "General Election", "election_date" : "November 08, 2022", "last_updated" : "November 22, 2022 02:54 PM", "precinct_count" : "5", "precincts_reporting" : "5", "contests" : [
+  { "name" : "Representative in Congress District 2", "contest_number" : "2", "total_votes" : "4643", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Allan W. Fung", "party_code" : "REP", "votes" : "2749" }, 
+    { "name" : "DEM Seth M. Magaziner", "party_code" : "DEM", "votes" : "1752" }, 
+    { "name" : "MOD William H. Gilbert", "party_code" : "MOD", "votes" : "138" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "4" } ] },
+  { "name" : "Governor", "contest_number" : "3", "total_votes" : "4657", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Ashley Marie Kalus", "party_code" : "REP", "votes" : "2637" }, 
+    { "name" : "DEM Daniel J. McKee", "party_code" : "DEM", "votes" : "1878" }, 
+    { "name" : "Ind Zachary Baker Hurwitz", "party_code" : "Ind", "votes" : "50" }, 
+    { "name" : "Lib Elijah J. Gizzarelli", "party_code" : "Lib", "votes" : "43" }, 
+    { "name" : "Ind Paul A. Rianna, Jr.", "party_code" : "Ind", "votes" : "41" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "8" } ] },
+  { "name" : "Lieutenant Governor", "contest_number" : "4", "total_votes" : "4620", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Aaron C. Guckian", "party_code" : "REP", "votes" : "2466" }, 
+    { "name" : "DEM Sabina Matos", "party_code" : "DEM", "votes" : "1326" }, 
+    { "name" : "Ind Ross K. McCurdy", "party_code" : "Ind", "votes" : "825" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "3" } ] },
+  { "name" : "Secretary of State", "contest_number" : "5", "total_votes" : "4551", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Pat V. Cortellessa", "party_code" : "REP", "votes" : "2658" }, 
+    { "name" : "DEM Gregg Amore", "party_code" : "DEM", "votes" : "1890" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "3" } ] },
+  { "name" : "Attorney General", "contest_number" : "6", "total_votes" : "4591", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Charles C. Calenda", "party_code" : "REP", "votes" : "2607" }, 
+    { "name" : "DEM Peter F. Neronha", "party_code" : "DEM", "votes" : "1981" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "3" } ] },
+  { "name" : "General Treasurer", "contest_number" : "7", "total_votes" : "4556", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP James L. Lathrop", "party_code" : "REP", "votes" : "2857" }, 
+    { "name" : "DEM James A. Diossa", "party_code" : "DEM", "votes" : "1697" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "2" } ] },
+  { "name" : "Senator in General Assembly District 23", "contest_number" : "30", "total_votes" : "3699", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Jessica de la Cruz", "party_code" : "REP", "votes" : "3544" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "155" } ] },
+  { "name" : "Representative in General Assembly District 40", "contest_number" : "85", "total_votes" : "3477", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Michael W. Chippendale", "party_code" : "REP", "votes" : "2339" }, 
+    { "name" : "DEM Linda A. Nichols", "party_code" : "DEM", "votes" : "1134" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "4" } ] },
+  { "name" : "Representative in General Assembly District 47", "contest_number" : "92", "total_votes" : "353", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP David J. Place", "party_code" : "REP", "votes" : "234" }, 
+    { "name" : "DEM Paul A. Roselli", "party_code" : "DEM", "votes" : "119" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "0" } ] },
+  { "name" : "Representative in General Assembly District 53", "contest_number" : "98", "total_votes" : "695", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Brian J. Rea", "party_code" : "REP", "votes" : "399" }, 
+    { "name" : "DEM Bernard A. Hawkins", "party_code" : "DEM", "votes" : "296" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "0" } ] },
+  { "name" : "Town Clerk Town of Glocester", "contest_number" : "197", "total_votes" : "3815", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Jean M. Fecteau", "party_code" : "REP", "votes" : "3707" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "108" } ] },
+  { "name" : "Town Council Town of Glocester", "contest_number" : "198", "total_votes" : "17558", "votes_allowed" : "5", "candidates" : [
+    { "name" : "REP Walter M. O. Steere, III", "party_code" : "REP", "votes" : "2530" }, 
+    { "name" : "REP Cheryl A. Greathouse", "party_code" : "REP", "votes" : "2298" }, 
+    { "name" : "REP William Austin Worthy, Jr.", "party_code" : "REP", "votes" : "2264" }, 
+    { "name" : "REP Jonathan E. Burlingame", "party_code" : "REP", "votes" : "2246" }, 
+    { "name" : "REP Stephen W. Arnold", "party_code" : "REP", "votes" : "2113" }, 
+    { "name" : "Ind William E. Reichert", "party_code" : "Ind", "votes" : "1804" }, 
+    { "name" : "Ind David R. Laplante", "party_code" : "Ind", "votes" : "1755" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "1352" }, 
+    { "name" : "Ind Mark Robert Howard", "party_code" : "Ind", "votes" : "1196" } ] },
+  { "name" : "Non-Partisan School Committee Town of Glocester", "contest_number" : "199", "total_votes" : "9526", "votes_allowed" : "3", "candidates" : [
+    { "name" : "Cynthia A. Joyce", "party_code" : "NON", "votes" : "2468" }, 
+    { "name" : "Marc C. Rizzo", "party_code" : "NON", "votes" : "2460" }, 
+    { "name" : "Amy A. Ferreira", "party_code" : "NON", "votes" : "1659" }, 
+    { "name" : "Patricia J. Henry", "party_code" : "NON", "votes" : "1561" }, 
+    { "name" : "Jessica Michelle Wilhelm", "party_code" : "NON", "votes" : "1240" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "138" } ] },
+  { "name" : "Director of Human Services Town of Glocester", "contest_number" : "200", "total_votes" : "3497", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP John S. Luszcz", "party_code" : "REP", "votes" : "3418" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "79" } ] },
+  { "name" : "Town Sergeant Town of Glocester", "contest_number" : "201", "total_votes" : "558", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "558" } ] },
+  { "name" : "1. URI NARRAGANSETT BAY CAMPUS - $100,000,000", "contest_number" : "346", "total_votes" : "4492", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2615" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1877" } ] },
+  { "name" : "2. RHODE ISLAND SCHOOL BUILDINGS - $250,000,000", "contest_number" : "347", "total_votes" : "4529", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2708" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1821" } ] },
+  { "name" : "3. GREEN ECONOMY BONDS - $50,000,000", "contest_number" : "348", "total_votes" : "4506", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2499" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2007" } ] },
+  { "name" : "4. LICENSES FOR RECREATION CANNABIS RELATED BUSINESSES", "contest_number" : "394", "total_votes" : "4463", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2480" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1983" }
+  ]}
+]}

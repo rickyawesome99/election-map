@@ -1,0 +1,110 @@
+{ "election_name" : "General Election", "election_date" : "November 6, 2018", "last_updated" : "November 19, 2018 03:04 PM", "precinct_count" : "5", "precincts_reporting" : "5", "contests" : [
+  { "name" : "Senator in Congress", "contest_number" : "301", "total_votes" : "6123", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Sheldon Whitehouse", "party_code" : "DEM", "votes" : "3907" }, 
+    { "name" : "Robert G. Flanders, Jr.", "party_code" : "REP", "votes" : "2204" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "12" } ] },
+  { "name" : "Representative in Congress District 1", "contest_number" : "302", "total_votes" : "6092", "votes_allowed" : "1", "candidates" : [
+    { "name" : "David N. Cicilline", "party_code" : "DEM", "votes" : "3838" }, 
+    { "name" : "Patrick J. Donovan", "party_code" : "REP", "votes" : "2245" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "9" } ] },
+  { "name" : "Governor", "contest_number" : "304", "total_votes" : "6125", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Gina M. Raimondo", "party_code" : "DEM", "votes" : "3589" }, 
+    { "name" : "Allan W. Fung", "party_code" : "REP", "votes" : "1918" }, 
+    { "name" : "Joseph A. Trillo", "party_code" : "Ind", "votes" : "283" }, 
+    { "name" : "William H. Gilbert", "party_code" : "MOD", "votes" : "181" }, 
+    { "name" : "Luis Daniel Munoz", "party_code" : "Ind", "votes" : "86" }, 
+    { "name" : "Anne Armstrong", "party_code" : "Com", "votes" : "54" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "14" } ] },
+  { "name" : "Lieutenant Governor", "contest_number" : "305", "total_votes" : "5930", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Daniel J. McKee", "party_code" : "DEM", "votes" : "3584" }, 
+    { "name" : "Paul E. Pence", "party_code" : "REP", "votes" : "1836" }, 
+    { "name" : "Joel J. Hellmann", "party_code" : "MOD", "votes" : "203" }, 
+    { "name" : "Jonathan J. Riccitelli", "party_code" : "Ind", "votes" : "142" }, 
+    { "name" : "Ross K. McCurdy", "party_code" : "Ind", "votes" : "126" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "39" } ] },
+  { "name" : "Secretary of State", "contest_number" : "306", "total_votes" : "5975", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Nellie M. Gorbea", "party_code" : "DEM", "votes" : "4056" }, 
+    { "name" : "Pat V. Cortellessa", "party_code" : "REP", "votes" : "1914" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "5" } ] },
+  { "name" : "Attorney General", "contest_number" : "307", "total_votes" : "5599", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Peter F. Neronha", "party_code" : "DEM", "votes" : "4465" }, 
+    { "name" : "Alan Gordon", "party_code" : "Com", "votes" : "1080" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "54" } ] },
+  { "name" : "General Treasurer", "contest_number" : "308", "total_votes" : "5982", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Seth Magaziner", "party_code" : "DEM", "votes" : "3859" }, 
+    { "name" : "Michael G. Riley", "party_code" : "REP", "votes" : "2120" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "3" } ] },
+  { "name" : "Senator in General Assembly District 12", "contest_number" : "320", "total_votes" : "6026", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Louis P. DiPalma", "party_code" : "DEM", "votes" : "4177" }, 
+    { "name" : "Amy E. Veri", "party_code" : "REP", "votes" : "1839" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "10" } ] },
+  { "name" : "Representative in General Assembly District 72", "contest_number" : "418", "total_votes" : "2265", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Terri-Denise Cortvriend", "party_code" : "DEM", "votes" : "1276" }, 
+    { "name" : "Kenneth J. Mendonca", "party_code" : "REP", "votes" : "988" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "1" } ] },
+  { "name" : "Representative in General Assembly District 73", "contest_number" : "419", "total_votes" : "1070", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Marvin L. Abney", "party_code" : "DEM", "votes" : "715" }, 
+    { "name" : "David A. Quiroa", "party_code" : "REP", "votes" : "289" }, 
+    { "name" : "David A. Quiroa, Jr.", "party_code" : "Ind", "votes" : "63" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "3" } ] },
+  { "name" : "Representative in General Assembly District 74", "contest_number" : "420", "total_votes" : "2672", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Deborah L. Ruggiero", "party_code" : "DEM", "votes" : "1409" }, 
+    { "name" : "Rebecca Schiff", "party_code" : "REP", "votes" : "1260" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "3" } ] },
+  { "name" : "Non-Partisan Town Council TOWN OF MIDDLETOWN", "contest_number" : "547", "total_votes" : "31401", "votes_allowed" : "7", "candidates" : [
+    { "name" : "Paul M. Rodrigues", "party_code" : "NON", "votes" : "3962" }, 
+    { "name" : "Terri Flynn", "party_code" : "NON", "votes" : "3880" }, 
+    { "name" : "M. Theresa Santos", "party_code" : "NON", "votes" : "3819" }, 
+    { "name" : "Robert J. Sylvia", "party_code" : "NON", "votes" : "3633" }, 
+    { "name" : "Barbara A. VonVillas", "party_code" : "NON", "votes" : "3579" }, 
+    { "name" : "Henry F. Lombardi, Jr.", "party_code" : "NON", "votes" : "3379" }, 
+    { "name" : "Dennis B. Turano", "party_code" : "NON", "votes" : "3188" }, 
+    { "name" : "Antone C. Viveiros", "party_code" : "NON", "votes" : "3039" }, 
+    { "name" : "Lawrence Frank", "party_code" : "NON", "votes" : "2720" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "202" } ] },
+  { "name" : "Non-Partisan School Committee TOWN OF MIDDLETOWN", "contest_number" : "548", "total_votes" : "12219", "votes_allowed" : "3", "candidates" : [
+    { "name" : "Theresa Marie Silveira Spengler", "party_code" : "NON", "votes" : "4327" }, 
+    { "name" : "Douglas W. Arnold", "party_code" : "NON", "votes" : "3916" }, 
+    { "name" : "Liana Ferreira-Fenton", "party_code" : "NON", "votes" : "3879" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "97" } ] },
+  { "name" : "1. RHODE ISLAND SCHOOL BUILDINGS - $250,000,000", "contest_number" : "656", "total_votes" : "5880", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "4541" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1339" } ] },
+  { "name" : "2. HIGHER EDUCATION FACILITIES - $70,000,000", "contest_number" : "657", "total_votes" : "5818", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "3553" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2265" } ] },
+  { "name" : "3. GREEN ECONOMY AND CLEAN WATER - $47,300,000", "contest_number" : "658", "total_votes" : "5860", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "4705" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1155" } ] },
+  { "name" : "QUESTIONS 4 - 13 AMENDMENTS TO MIDDLETOWN HOME RULE", "contest_number" : "689", "total_votes" : "5728", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "4100" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1628" } ] },
+  { "name" : "5. TOWN OF MIDDLETOWN", "contest_number" : "690", "total_votes" : "5692", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "4320" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1372" } ] },
+  { "name" : "6. TOWN OF MIDDLETOWN", "contest_number" : "691", "total_votes" : "5852", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "5298" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "554" } ] },
+  { "name" : "7. TOWN OF MIDDLETOWN", "contest_number" : "692", "total_votes" : "5635", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "4886" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "749" } ] },
+  { "name" : "8. TOWN OF MIDDLETOWN", "contest_number" : "693", "total_votes" : "5795", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "4954" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "841" } ] },
+  { "name" : "9. TOWN OF MIDDLETOWN", "contest_number" : "694", "total_votes" : "5665", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "3694" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1971" } ] },
+  { "name" : "10. TOWN OF MIDDLETOWN", "contest_number" : "695", "total_votes" : "5697", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "3392" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2305" } ] },
+  { "name" : "11. TOWN OF MIDDLETOWN", "contest_number" : "696", "total_votes" : "5706", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "3388" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2318" } ] },
+  { "name" : "12. TOWN OF MIDDLETOWN", "contest_number" : "697", "total_votes" : "5670", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "3468" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2202" } ] },
+  { "name" : "13. TOWN OF MIDDLETOWN", "contest_number" : "698", "total_votes" : "5696", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2866" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2830" }
+  ]}
+]}

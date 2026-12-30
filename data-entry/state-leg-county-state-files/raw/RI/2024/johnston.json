@@ -1,0 +1,100 @@
+{ "election_name" : "General Election", "election_date" : "November 05, 2024", "last_updated" : "November 22, 2024 05:00 PM", "precinct_count" : "13", "precincts_reporting" : "13", "contests" : [
+  { "name" : "Presidential Electors For:", "contest_number" : "1", "total_votes" : "15717", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Donald J. Trump", "party_code" : "REP", "votes" : "9212" }, 
+    { "name" : "Kamala D. Harris", "party_code" : "DEM", "votes" : "6205" }, 
+    { "name" : "Robert F. Kennedy, Jr.", "party_code" : "Ken", "votes" : "127" }, 
+    { "name" : "Jill Stein", "party_code" : "Grn", "votes" : "53" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "48" }, 
+    { "name" : "Chase Oliver", "party_code" : "Lib", "votes" : "42" }, 
+    { "name" : "Claudia De la Cruz", "party_code" : "S&L", "votes" : "19" }, 
+    { "name" : "Robert &quot;Robby&quot; Wells", "party_code" : "Par", "votes" : "11" } ] },
+  { "name" : "Senator in Congress", "contest_number" : "2", "total_votes" : "15092", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Patricia Morgan", "party_code" : "REP", "votes" : "7702" }, 
+    { "name" : "DEM Sheldon Whitehouse", "party_code" : "DEM", "votes" : "7356" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "34" } ] },
+  { "name" : "Representative in Congress District 2", "contest_number" : "4", "total_votes" : "14891", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Seth Magaziner", "party_code" : "DEM", "votes" : "7494" }, 
+    { "name" : "REP Steven Corvi", "party_code" : "REP", "votes" : "7356" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "41" } ] },
+  { "name" : "Senator in General Assembly District 7", "contest_number" : "11", "total_votes" : "746", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Frank A. Ciccone", "party_code" : "DEM", "votes" : "697" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "49" } ] },
+  { "name" : "Senator in General Assembly District 25", "contest_number" : "29", "total_votes" : "14015", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Andrew R. Dimitri", "party_code" : "DEM", "votes" : "8145" }, 
+    { "name" : "REP Karin N. Gorman", "party_code" : "REP", "votes" : "5833" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "37" } ] },
+  { "name" : "Representative in General Assembly District 13", "contest_number" : "55", "total_votes" : "694", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Ramon A. Perez", "party_code" : "DEM", "votes" : "635" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "59" } ] },
+  { "name" : "Representative in General Assembly District 42", "contest_number" : "84", "total_votes" : "5464", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Richard R. Fascia", "party_code" : "REP", "votes" : "3016" }, 
+    { "name" : "DEM Kelsey K. Coletta", "party_code" : "DEM", "votes" : "2436" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "12" } ] },
+  { "name" : "Representative in General Assembly District 43", "contest_number" : "85", "total_votes" : "7242", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Deborah A. Fellela", "party_code" : "DEM", "votes" : "3864" }, 
+    { "name" : "REP Nicola A. Grasso", "party_code" : "REP", "votes" : "3347" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "31" } ] },
+  { "name" : "Representative in General Assembly District 44", "contest_number" : "86", "total_votes" : "1174", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Gregory J. Costantino", "party_code" : "DEM", "votes" : "611" }, 
+    { "name" : "REP Peter Trementozzi", "party_code" : "REP", "votes" : "560" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "3" } ] },
+  { "name" : "Town Council Johnston District 1", "contest_number" : "211", "total_votes" : "2088", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Linda L. Folcarelli", "party_code" : "DEM", "votes" : "1966" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "122" } ] },
+  { "name" : "Town Council Johnston District 2", "contest_number" : "212", "total_votes" : "2200", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Lauren A. Garzone", "party_code" : "DEM", "votes" : "2069" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "131" } ] },
+  { "name" : "Town Council Johnston District 3", "contest_number" : "213", "total_votes" : "2810", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Alfred T. Carnevale", "party_code" : "DEM", "votes" : "1680" }, 
+    { "name" : "Ind Karen Ann Paquin", "party_code" : "Ind", "votes" : "1103" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "27" } ] },
+  { "name" : "Town Council Johnston District 4", "contest_number" : "214", "total_votes" : "2589", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Robert V. Russo", "party_code" : "DEM", "votes" : "2452" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "137" } ] },
+  { "name" : "Town Council Johnston District 5", "contest_number" : "215", "total_votes" : "2704", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Robert J. Civetti", "party_code" : "DEM", "votes" : "2527" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "177" } ] },
+  { "name" : "School Committee Johnston District 1", "contest_number" : "216", "total_votes" : "2086", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Robert Alfonso La Fazia", "party_code" : "DEM", "votes" : "1971" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "115" } ] },
+  { "name" : "School Committee Johnston District 4", "contest_number" : "217", "total_votes" : "2522", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Joseph W. Rotella", "party_code" : "DEM", "votes" : "2405" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "117" } ] },
+  { "name" : "1. CONSTITUTIONAL CONVENTION", "contest_number" : "328", "total_votes" : "14020", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "8986" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "5034" } ] },
+  { "name" : "2. HIGHER EDUCATION FACILITIES - $160,500,000", "contest_number" : "329", "total_votes" : "14190", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "7773" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "6417" } ] },
+  { "name" : "3. HOUSING AND COMMUNITY OPPORTUNITY - $120,000,000", "contest_number" : "330", "total_votes" : "14163", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "8496" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "5667" } ] },
+  { "name" : "4. GREEN ECONOMY BONDS - $53,000,000", "contest_number" : "331", "total_votes" : "14086", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "8153" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "5933" } ] },
+  { "name" : "5. CULTURAL ARTS AND ECONOMY GRANT PROGRAM - $10,000,000", "contest_number" : "332", "total_votes" : "13967", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "7358" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "6609" } ] },
+  { "name" : "6.  STORMWATER AND SEWER FACILITIES UPGRADES $40,000,000", "contest_number" : "397", "total_votes" : "14020", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "10577" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3443" } ] },
+  { "name" : "7. TOWN REPRESENTATION ON THE JOHNSTON SCHOOL COMMITTEE", "contest_number" : "398", "total_votes" : "13933", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "7329" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "6604" } ] },
+  { "name" : "8. FOUR-YEAR TERMS FOR JOHNSTON TOWN COUNCIL MEMBERS", "contest_number" : "399", "total_votes" : "13951", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "8193" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "5758" } ] },
+  { "name" : "9. CODE OF ETHICS", "contest_number" : "400", "total_votes" : "13988", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "11608" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2380" } ] },
+  { "name" : "10. CREATION OF AUXILIARY PROBATE JUDGE POSITION", "contest_number" : "401", "total_votes" : "13696", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "6991" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "6705" } ] },
+  { "name" : "11. BUDGET INTRODUCTION AND ENACTMENT", "contest_number" : "402", "total_votes" : "13845", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "10727" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3118" } ] },
+  { "name" : "12. AUDIT AND AUDIT STANDARDS FOR THE TOWN AND SCHOOL DE", "contest_number" : "403", "total_votes" : "13939", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "11374" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2565" }
+  ]}
+]}

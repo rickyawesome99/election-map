@@ -730,16 +730,18 @@ def step_county():
     store_of.update({(d[0], d[1]): d[9] for d in pieces})
     sides, dup = C.prefer_candidate_rows(third_base + added, r26 + fr, lambda rid, rnd: store_of.get((rid, rnd), ""))
     rows = sides + sw + sp + r26 + fr + pd_rows + frf
+    lop, p10 = C.leg_own_precincts(ROOT, RR, counties, {(r[0], r[1]) for r in rows})
+    rows += lop
     carried += hc + hcar + swc + spc + tc + c26 + dup
     seen_twice = collections.Counter((r[0], r[1], r[2], r[3], r[4], r[6]) for r in rows)
     check("a candidate has one row per county in a round", [k for k, n in seen_twice.items() if n > 1][:50])
     filed += hfiled + swf + spf + tf + f26
 
-    not_county = [p for p in problems + p2 + p3 + p4 + p6 + p7 + p8 + p9 if "is not a county" in p]
+    not_county = [p for p in problems + p2 + p3 + p4 + p6 + p7 + p8 + p9 + p10 if "is not a county" in p]
     check("every county row is filed under a county on the list", not_county + hprob)
-    check("every county file belongs to a race", [p for p in problems + p2 + p3 + p4 + p6 + p7 + p8 + p9 if "no race" in p])
+    check("every county file belongs to a race", [p for p in problems + p2 + p3 + p4 + p6 + p7 + p8 + p9 + p10 if "no race" in p])
     check("the president-by-district county file adds up line by line", [p for p in p8 if "adds up to" in p])
-    check("a county file's candidates are candidates of its race", [p for p in p6 + p7 + p9 if "candidate of the race" in p or "not a round" in p])
+    check("a county file's candidates are candidates of its race", [p for p in p6 + p7 + p9 + p10 if "candidate of the race" in p or "not a round" in p])
     check("a named third candidate fits inside the county's other votes", p5)
     known = set(RR.race)
     check("every race id in the county rows exists (2008 president has no race line)", sorted({r[0] for r in rows if r[0] not in known and not r[0].startswith("2008-")}))
@@ -763,7 +765,9 @@ def step_county():
         # A Senate special's rows from the special list's county file (labelled as that file's usual origin) are open
         # to a line that names the special: its counties may have been entered from the state's own table (2026-12-27).
         senate_special = p[2] == "senate" and p[0] != "2026" and (race_of.get(r[0]) or {}).get("type") == "special"
-        if not labelled or (p[2] == "house" and p[0] != "2026") or senate_special:
+        # A legislative special's rows from the same file are open to a line that names its district (2026-12-28).
+        leg_special = p[2] in ("state_senate", "state_house") and p[0] != "2026" and (race_of.get(r[0]) or {}).get("type") == "special" and r[9] == "wikipedia"
+        if not labelled or (p[2] == "house" and p[0] != "2026") or senate_special or leg_special:
             x = race_of.get(r[0]) or {"office": p[2], "year": p[0], "type": "regular", "state": p[1], "district": p[3] if len(p) > 3 else ""}
             by_scope[(x["office"], x["year"], x["type"], x["state"])].append((r, x, labelled))
     unused, relabelled = [], set()

@@ -1,0 +1,123 @@
+{ "election_name" : "General Election", "election_date" : "November 8, 2016", "last_updated" : "February 27, 2017 03:28 PM", "precinct_count" : "34", "precincts_reporting" : "34", "contests" : [
+  { "name" : "Presidential Electors For:", "contest_number" : "301", "total_votes" : "41440", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Hillary Clinton", "party_code" : "DEM", "votes" : "20038" }, 
+    { "name" : "Donald J. Trump", "party_code" : "REP", "votes" : "18338" }, 
+    { "name" : "Gary Johnson", "party_code" : "Lib", "votes" : "1466" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "956" }, 
+    { "name" : "Jill Stein", "party_code" : "Grn", "votes" : "581" }, 
+    { "name" : "&quot;Rocky&quot; Roque  De La Fuente", "party_code" : "AMD", "votes" : "61" } ] },
+  { "name" : "Representative in Congress District 2", "contest_number" : "303", "total_votes" : "39562", "votes_allowed" : "1", "candidates" : [
+    { "name" : "James R. Langevin", "party_code" : "DEM", "votes" : "23708" }, 
+    { "name" : "Rhue R. Reis", "party_code" : "REP", "votes" : "11521" }, 
+    { "name" : "Jeffrey C. Johnson", "party_code" : "Ind", "votes" : "2664" }, 
+    { "name" : "Salvatore G. Caiozzo", "party_code" : "Ind", "votes" : "1599" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "70" } ] },
+  { "name" : "Senator in General Assembly District 29", "contest_number" : "332", "total_votes" : "12986", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Michael J. McCaffrey", "party_code" : "DEM", "votes" : "8341" }, 
+    { "name" : "Ronald A. Loparto", "party_code" : "Ind", "votes" : "4585" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "60" } ] },
+  { "name" : "Senator in General Assembly District 30", "contest_number" : "333", "total_votes" : "9769", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Jeanine Calkin", "party_code" : "DEM", "votes" : "9256" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "513" } ] },
+  { "name" : "Senator in General Assembly District 31", "contest_number" : "334", "total_votes" : "10150", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Erin Lynch Prata", "party_code" : "DEM", "votes" : "9674" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "476" } ] },
+  { "name" : "Representative in General Assembly District 19", "contest_number" : "360", "total_votes" : "6455", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Joseph McNamara", "party_code" : "DEM", "votes" : "3889" }, 
+    { "name" : "David D. Mastriano", "party_code" : "Ind", "votes" : "2535" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "31" } ] },
+  { "name" : "Representative in General Assembly District 20", "contest_number" : "361", "total_votes" : "5068", "votes_allowed" : "1", "candidates" : [
+    { "name" : "David A. Bennett", "party_code" : "DEM", "votes" : "2919" }, 
+    { "name" : "Daniel Elliott", "party_code" : "Ind", "votes" : "2125" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "24" } ] },
+  { "name" : "Representative in General Assembly District 21", "contest_number" : "362", "total_votes" : "6207", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Camille F. Vella-Wilkinson", "party_code" : "DEM", "votes" : "2758" }, 
+    { "name" : "Michael W. Penta", "party_code" : "REP", "votes" : "2179" }, 
+    { "name" : "Michael L. Underwood", "party_code" : "Ind", "votes" : "1064" }, 
+    { "name" : "Andrew C. Knutton", "party_code" : "Ind", "votes" : "171" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "35" } ] },
+  { "name" : "Representative in General Assembly District 22", "contest_number" : "363", "total_votes" : "6000", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Joseph J. Solomon, Jr.", "party_code" : "DEM", "votes" : "3847" }, 
+    { "name" : "Elizabeth K. Smith", "party_code" : "Ind", "votes" : "2130" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "23" } ] },
+  { "name" : "Representative in General Assembly District 23", "contest_number" : "364", "total_votes" : "4941", "votes_allowed" : "1", "candidates" : [
+    { "name" : "K. Joseph Shekarchi", "party_code" : "DEM", "votes" : "4733" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "208" } ] },
+  { "name" : "Representative in General Assembly District 24", "contest_number" : "365", "total_votes" : "7233", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Evan P. Shanley", "party_code" : "DEM", "votes" : "3910" }, 
+    { "name" : "Stacia Huyler", "party_code" : "REP", "votes" : "3309" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "14" } ] },
+  { "name" : "Representative in General Assembly District 26", "contest_number" : "367", "total_votes" : "704", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Patricia L. Morgan", "party_code" : "REP", "votes" : "390" }, 
+    { "name" : "Anthony J. Paolino", "party_code" : "DEM", "votes" : "256" }, 
+    { "name" : "Vincent Marzullo", "party_code" : "Ind", "votes" : "56" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "2" } ] },
+  { "name" : "Representative in General Assembly District 27", "contest_number" : "368", "total_votes" : "719", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Patricia A. Serpa", "party_code" : "DEM", "votes" : "394" }, 
+    { "name" : "Mark E. Bourget", "party_code" : "Ind", "votes" : "322" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "3" } ] },
+  { "name" : "Mayor City of Warwick", "contest_number" : "609", "total_votes" : "40501", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Scott Avedisian", "party_code" : "REP", "votes" : "26281" }, 
+    { "name" : "Richard C. Corrente", "party_code" : "DEM", "votes" : "14086" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "134" } ] },
+  { "name" : "Council Warwick Ward 1", "contest_number" : "610", "total_votes" : "4890", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Richard K. Corley", "party_code" : "DEM", "votes" : "2613" }, 
+    { "name" : "Richard H. Cascella, Jr.", "party_code" : "REP", "votes" : "2206" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "71" } ] },
+  { "name" : "Council Warwick Ward 2", "contest_number" : "611", "total_votes" : "3944", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Jeremy Rix", "party_code" : "DEM", "votes" : "2760" }, 
+    { "name" : "John Silvaggio", "party_code" : "REP", "votes" : "1149" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "35" } ] },
+  { "name" : "Council Warwick Ward 3", "contest_number" : "612", "total_votes" : "3495", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Timothy J. Howe", "party_code" : "DEM", "votes" : "2016" }, 
+    { "name" : "Kenneth F. Nelson", "party_code" : "Ind", "votes" : "1455" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "24" } ] },
+  { "name" : "Council Warwick Ward 4", "contest_number" : "613", "total_votes" : "4111", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Joseph J. Solomon", "party_code" : "DEM", "votes" : "2531" }, 
+    { "name" : "Ernest W. Flagg", "party_code" : "Ind", "votes" : "1561" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "19" } ] },
+  { "name" : "Council Warwick Ward 5", "contest_number" : "614", "total_votes" : "3515", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Edgar N. Ladouceur", "party_code" : "DEM", "votes" : "3404" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "111" } ] },
+  { "name" : "Council Warwick Ward 6", "contest_number" : "615", "total_votes" : "4069", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Donna M. Travis", "party_code" : "DEM", "votes" : "2497" }, 
+    { "name" : "James Ferola", "party_code" : "REP", "votes" : "1552" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "20" } ] },
+  { "name" : "Council Warwick Ward 7", "contest_number" : "616", "total_votes" : "3471", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Stephen P. McAllister", "party_code" : "DEM", "votes" : "3338" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "133" } ] },
+  { "name" : "Council Warwick Ward 8", "contest_number" : "617", "total_votes" : "3317", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Joseph E. Gallucci", "party_code" : "DEM", "votes" : "3182" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "135" } ] },
+  { "name" : "Council Warwick Ward 9", "contest_number" : "618", "total_votes" : "4208", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Steve Merolla", "party_code" : "DEM", "votes" : "4045" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "163" } ] },
+  { "name" : "Non-Partisan School Committee At-Large City of Warwick", "contest_number" : "619", "total_votes" : "55259", "votes_allowed" : "2", "candidates" : [
+    { "name" : "Karen A. Bachus", "party_code" : "NON", "votes" : "18799" }, 
+    { "name" : "David A. Testa", "party_code" : "NON", "votes" : "13681" }, 
+    { "name" : "Dean L. Johnson", "party_code" : "NON", "votes" : "11780" }, 
+    { "name" : "Daniel E. Hall", "party_code" : "NON", "votes" : "10463" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "536" } ] },
+  { "name" : "1. STATE CONSTITUTIONAL APPROVAL", "contest_number" : "635", "total_votes" : "39268", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "21654" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "17614" } ] },
+  { "name" : "2. AMENDMENT TO THE CONSTITUTION OF THE STATE", "contest_number" : "636", "total_votes" : "37952", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "28733" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "9219" } ] },
+  { "name" : "3. VETERANS HOME BONDS - $27,000,000", "contest_number" : "638", "total_votes" : "39247", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "32869" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "6378" } ] },
+  { "name" : "4. LEVERAGING HIGHER EDUCATION TO CREATE JOBS", "contest_number" : "639", "total_votes" : "38612", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "21076" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "17536" } ] },
+  { "name" : "5. PORT INFRASTRUCTURE BONDS - $70,000,000", "contest_number" : "640", "total_votes" : "38286", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "23965" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "14321" } ] },
+  { "name" : "6. GREEN ECONOMY BONDS - $35,000,000", "contest_number" : "641", "total_votes" : "38485", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "24837" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "13648" } ] },
+  { "name" : "7. HOUSING OPPORTUNITY BONDS - $50,000,000", "contest_number" : "642", "total_votes" : "38616", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "21773" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "16843" }
+  ]}
+]}

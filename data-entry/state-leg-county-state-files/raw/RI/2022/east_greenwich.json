@@ -1,0 +1,75 @@
+{ "election_name" : "General Election", "election_date" : "November 08, 2022", "last_updated" : "November 22, 2022 02:54 PM", "precinct_count" : "5", "precincts_reporting" : "5", "contests" : [
+  { "name" : "Representative in Congress District 2", "contest_number" : "2", "total_votes" : "6824", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Seth M. Magaziner", "party_code" : "DEM", "votes" : "3719" }, 
+    { "name" : "REP Allan W. Fung", "party_code" : "REP", "votes" : "2955" }, 
+    { "name" : "MOD William H. Gilbert", "party_code" : "MOD", "votes" : "146" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "4" } ] },
+  { "name" : "Governor", "contest_number" : "3", "total_votes" : "6787", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Daniel J. McKee", "party_code" : "DEM", "votes" : "4005" }, 
+    { "name" : "REP Ashley Marie Kalus", "party_code" : "REP", "votes" : "2578" }, 
+    { "name" : "Ind Zachary Baker Hurwitz", "party_code" : "Ind", "votes" : "78" }, 
+    { "name" : "Lib Elijah J. Gizzarelli", "party_code" : "Lib", "votes" : "53" }, 
+    { "name" : "Ind Paul A. Rianna, Jr.", "party_code" : "Ind", "votes" : "44" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "29" } ] },
+  { "name" : "Lieutenant Governor", "contest_number" : "4", "total_votes" : "6740", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Sabina Matos", "party_code" : "DEM", "votes" : "3288" }, 
+    { "name" : "REP Aaron C. Guckian", "party_code" : "REP", "votes" : "3199" }, 
+    { "name" : "Ind Ross K. McCurdy", "party_code" : "Ind", "votes" : "250" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "3" } ] },
+  { "name" : "Secretary of State", "contest_number" : "5", "total_votes" : "6666", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Gregg Amore", "party_code" : "DEM", "votes" : "3958" }, 
+    { "name" : "REP Pat V. Cortellessa", "party_code" : "REP", "votes" : "2703" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "5" } ] },
+  { "name" : "Attorney General", "contest_number" : "6", "total_votes" : "6727", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Peter F. Neronha", "party_code" : "DEM", "votes" : "4079" }, 
+    { "name" : "REP Charles C. Calenda", "party_code" : "REP", "votes" : "2641" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "7" } ] },
+  { "name" : "General Treasurer", "contest_number" : "7", "total_votes" : "6677", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM James A. Diossa", "party_code" : "DEM", "votes" : "3490" }, 
+    { "name" : "REP James L. Lathrop", "party_code" : "REP", "votes" : "3180" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "7" } ] },
+  { "name" : "Senator in General Assembly District 35", "contest_number" : "42", "total_votes" : "6664", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Bridget G. Valverde", "party_code" : "DEM", "votes" : "3823" }, 
+    { "name" : "REP Doreen M. Costa", "party_code" : "REP", "votes" : "2834" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "7" } ] },
+  { "name" : "Representative in General Assembly District 24", "contest_number" : "69", "total_votes" : "550", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Evan Patrick Shanley", "party_code" : "DEM", "votes" : "339" }, 
+    { "name" : "Ind Jonathan H. Martin", "party_code" : "Ind", "votes" : "205" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "6" } ] },
+  { "name" : "Representative in General Assembly District 30", "contest_number" : "75", "total_votes" : "6102", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Justine A. Caldwell", "party_code" : "DEM", "votes" : "3433" }, 
+    { "name" : "REP Amanda M. Blau", "party_code" : "REP", "votes" : "2664" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "5" } ] },
+  { "name" : "Town Council Town of East Greenwich", "contest_number" : "165", "total_votes" : "27183", "votes_allowed" : "5", "candidates" : [
+    { "name" : "DEM Mark Schwager", "party_code" : "DEM", "votes" : "4159" }, 
+    { "name" : "DEM Michael P. Donegan", "party_code" : "DEM", "votes" : "4099" }, 
+    { "name" : "DEM Michael J. Zarrella", "party_code" : "DEM", "votes" : "3700" }, 
+    { "name" : "DEM Renu R. Englehart", "party_code" : "DEM", "votes" : "3647" }, 
+    { "name" : "DEM Caryn Pam Corenthal", "party_code" : "DEM", "votes" : "3453" }, 
+    { "name" : "REP Brian E. Turner", "party_code" : "REP", "votes" : "2865" }, 
+    { "name" : "REP Brandon H. Salomon", "party_code" : "REP", "votes" : "2594" }, 
+    { "name" : "REP Peter G. Rodgers", "party_code" : "REP", "votes" : "2559" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "107" } ] },
+  { "name" : "School Committee Town of East Greenwich", "contest_number" : "166", "total_votes" : "22257", "votes_allowed" : "4", "candidates" : [
+    { "name" : "DEM Nicole M. Bucka", "party_code" : "DEM", "votes" : "3630" }, 
+    { "name" : "DEM Alyson D. Powell", "party_code" : "DEM", "votes" : "3531" }, 
+    { "name" : "DEM Eugene P. Quinn", "party_code" : "DEM", "votes" : "3376" }, 
+    { "name" : "DEM Clare S. Cecil-Karb", "party_code" : "DEM", "votes" : "3142" }, 
+    { "name" : "REP Peter T. Carney", "party_code" : "REP", "votes" : "2882" }, 
+    { "name" : "REP Justin K. Cahir", "party_code" : "REP", "votes" : "2821" }, 
+    { "name" : "REP Theresa M. Daly", "party_code" : "REP", "votes" : "2816" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "59" } ] },
+  { "name" : "1. URI NARRAGANSETT BAY CAMPUS - $100,000,000", "contest_number" : "346", "total_votes" : "6588", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "4176" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2412" } ] },
+  { "name" : "2. RHODE ISLAND SCHOOL BUILDINGS - $250,000,000", "contest_number" : "347", "total_votes" : "6615", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "4987" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1628" } ] },
+  { "name" : "3. GREEN ECONOMY BONDS - $50,000,000", "contest_number" : "348", "total_votes" : "6575", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "4533" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2042" } ] },
+  { "name" : "4. LICENSES FOR LOCAL RECREATIONAL CANNABIS BUSINESSES", "contest_number" : "385", "total_votes" : "6517", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3327" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "3190" }
+  ]}
+]}

@@ -1,0 +1,90 @@
+{ "election_name" : "General Election", "election_date" : "November 6, 2018", "last_updated" : "November 19, 2018 03:04 PM", "precinct_count" : "10", "precincts_reporting" : "10", "contests" : [
+  { "name" : "Senator in Congress", "contest_number" : "301", "total_votes" : "9497", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Sheldon Whitehouse", "party_code" : "DEM", "votes" : "5245" }, 
+    { "name" : "Robert G. Flanders, Jr.", "party_code" : "REP", "votes" : "4239" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "13" } ] },
+  { "name" : "Representative in Congress District 2", "contest_number" : "303", "total_votes" : "9441", "votes_allowed" : "1", "candidates" : [
+    { "name" : "James R. Langevin", "party_code" : "DEM", "votes" : "5864" }, 
+    { "name" : "Salvatore G. Caiozzo", "party_code" : "REP", "votes" : "3558" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "19" } ] },
+  { "name" : "Governor", "contest_number" : "304", "total_votes" : "9492", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Allan W. Fung", "party_code" : "REP", "votes" : "4191" }, 
+    { "name" : "Gina M. Raimondo", "party_code" : "DEM", "votes" : "4084" }, 
+    { "name" : "Joseph A. Trillo", "party_code" : "Ind", "votes" : "597" }, 
+    { "name" : "William H. Gilbert", "party_code" : "MOD", "votes" : "295" }, 
+    { "name" : "Luis Daniel Munoz", "party_code" : "Ind", "votes" : "153" }, 
+    { "name" : "Anne Armstrong", "party_code" : "Com", "votes" : "132" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "40" } ] },
+  { "name" : "Lieutenant Governor", "contest_number" : "305", "total_votes" : "9296", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Daniel J. McKee", "party_code" : "DEM", "votes" : "5297" }, 
+    { "name" : "Paul E. Pence", "party_code" : "REP", "votes" : "3221" }, 
+    { "name" : "Jonathan J. Riccitelli", "party_code" : "Ind", "votes" : "288" }, 
+    { "name" : "Joel J. Hellmann", "party_code" : "MOD", "votes" : "255" }, 
+    { "name" : "Ross K. McCurdy", "party_code" : "Ind", "votes" : "211" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "24" } ] },
+  { "name" : "Secretary of State", "contest_number" : "306", "total_votes" : "9310", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Nellie M. Gorbea", "party_code" : "DEM", "votes" : "5772" }, 
+    { "name" : "Pat V. Cortellessa", "party_code" : "REP", "votes" : "3526" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "12" } ] },
+  { "name" : "Attorney General", "contest_number" : "307", "total_votes" : "8836", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Peter F. Neronha", "party_code" : "DEM", "votes" : "6584" }, 
+    { "name" : "Alan Gordon", "party_code" : "Com", "votes" : "2129" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "123" } ] },
+  { "name" : "General Treasurer", "contest_number" : "308", "total_votes" : "9304", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Seth Magaziner", "party_code" : "DEM", "votes" : "5552" }, 
+    { "name" : "Michael G. Riley", "party_code" : "REP", "votes" : "3740" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "12" } ] },
+  { "name" : "Senator in General Assembly District 9", "contest_number" : "317", "total_votes" : "8742", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Adam J. Satchell", "party_code" : "DEM", "votes" : "5487" }, 
+    { "name" : "David F. Gaipo", "party_code" : "REP", "votes" : "3242" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "13" } ] },
+  { "name" : "Senator in General Assembly District 27", "contest_number" : "335", "total_votes" : "584", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Hanna M. Gallo", "party_code" : "DEM", "votes" : "374" }, 
+    { "name" : "Jonathan J. Keith", "party_code" : "REP", "votes" : "210" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "0" } ] },
+  { "name" : "Representative in General Assembly District 25", "contest_number" : "371", "total_votes" : "2575", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Thomas E. Noret", "party_code" : "DEM", "votes" : "1636" }, 
+    { "name" : "Dorinne L. Albright", "party_code" : "REP", "votes" : "937" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "2" } ] },
+  { "name" : "Representative in General Assembly District 26", "contest_number" : "372", "total_votes" : "2872", "votes_allowed" : "1", "candidates" : [
+    { "name" : "James B. Jackson", "party_code" : "DEM", "votes" : "1600" }, 
+    { "name" : "Tammy L. Collins", "party_code" : "REP", "votes" : "1268" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "4" } ] },
+  { "name" : "Representative in General Assembly District 27", "contest_number" : "373", "total_votes" : "3882", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Patricia A. Serpa", "party_code" : "DEM", "votes" : "2419" }, 
+    { "name" : "Mark E. Bourget", "party_code" : "REP", "votes" : "1456" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "7" } ] },
+  { "name" : "Town Council West Warwick Ward 1", "contest_number" : "646", "total_votes" : "2319", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Mary Quinn Williamson", "party_code" : "DEM", "votes" : "1267" }, 
+    { "name" : "Angelo A. Padula, Jr.", "party_code" : "Ind", "votes" : "1044" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "8" } ] },
+  { "name" : "Town Council West Warwick Ward 2", "contest_number" : "647", "total_votes" : "1459", "votes_allowed" : "1", "candidates" : [
+    { "name" : "David Gosselin, Jr.", "party_code" : "DEM", "votes" : "900" }, 
+    { "name" : "Richard J. Houle", "party_code" : "Ind", "votes" : "557" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "2" } ] },
+  { "name" : "Town Council West Warwick Ward 3", "contest_number" : "648", "total_votes" : "1306", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Jason K. Messier", "party_code" : "Ind", "votes" : "753" }, 
+    { "name" : "Anna M. Spodnik", "party_code" : "Ind", "votes" : "547" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "6" } ] },
+  { "name" : "School Committee West Warwick Ward 1", "contest_number" : "649", "total_votes" : "2301", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Joseph A. DiMartino", "party_code" : "DEM", "votes" : "1300" }, 
+    { "name" : "Patricia A. Keenan", "party_code" : "REP", "votes" : "996" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "5" } ] },
+  { "name" : "School Committee West Warwick Ward 2", "contest_number" : "650", "total_votes" : "1263", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Rene E. Coutu", "party_code" : "DEM", "votes" : "1215" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "48" } ] },
+  { "name" : "School Committee West Warwick Ward 3", "contest_number" : "651", "total_votes" : "1304", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Luis R. Colon, Jr.", "party_code" : "DEM", "votes" : "706" }, 
+    { "name" : "Christopher R. Messier", "party_code" : "Ind", "votes" : "596" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "2" } ] },
+  { "name" : "1. RHODE ISLAND SCHOOL BUILDINGS - $250,000,000", "contest_number" : "656", "total_votes" : "8903", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "6644" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2259" } ] },
+  { "name" : "2. HIGHER EDUCATION FACILITIES - $70,000,000", "contest_number" : "657", "total_votes" : "8849", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "4640" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "4209" } ] },
+  { "name" : "3. GREEN ECONOMY AND CLEAN WATER - $47,300,000", "contest_number" : "658", "total_votes" : "8870", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "6655" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2215" }
+  ]}
+]}

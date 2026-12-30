@@ -1,0 +1,82 @@
+{ "election_name" : "General Election", "election_date" : "November 6, 2018", "last_updated" : "November 19, 2018 03:04 PM", "precinct_count" : "5", "precincts_reporting" : "5", "contests" : [
+  { "name" : "Senator in Congress", "contest_number" : "301", "total_votes" : "8285", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Sheldon Whitehouse", "party_code" : "DEM", "votes" : "5568" }, 
+    { "name" : "Robert G. Flanders, Jr.", "party_code" : "REP", "votes" : "2696" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "21" } ] },
+  { "name" : "Representative in Congress District 1", "contest_number" : "302", "total_votes" : "8208", "votes_allowed" : "1", "candidates" : [
+    { "name" : "David N. Cicilline", "party_code" : "DEM", "votes" : "5514" }, 
+    { "name" : "Patrick J. Donovan", "party_code" : "REP", "votes" : "2673" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "21" } ] },
+  { "name" : "Governor", "contest_number" : "304", "total_votes" : "8268", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Gina M. Raimondo", "party_code" : "DEM", "votes" : "5376" }, 
+    { "name" : "Allan W. Fung", "party_code" : "REP", "votes" : "2270" }, 
+    { "name" : "Joseph A. Trillo", "party_code" : "Ind", "votes" : "266" }, 
+    { "name" : "William H. Gilbert", "party_code" : "MOD", "votes" : "177" }, 
+    { "name" : "Luis Daniel Munoz", "party_code" : "Ind", "votes" : "84" }, 
+    { "name" : "Anne Armstrong", "party_code" : "Com", "votes" : "69" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "26" } ] },
+  { "name" : "Lieutenant Governor", "contest_number" : "305", "total_votes" : "8039", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Daniel J. McKee", "party_code" : "DEM", "votes" : "5265" }, 
+    { "name" : "Paul E. Pence", "party_code" : "REP", "votes" : "1956" }, 
+    { "name" : "Joel J. Hellmann", "party_code" : "MOD", "votes" : "458" }, 
+    { "name" : "Jonathan J. Riccitelli", "party_code" : "Ind", "votes" : "134" }, 
+    { "name" : "Ross K. McCurdy", "party_code" : "Ind", "votes" : "127" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "99" } ] },
+  { "name" : "Secretary of State", "contest_number" : "306", "total_votes" : "8105", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Nellie M. Gorbea", "party_code" : "DEM", "votes" : "5875" }, 
+    { "name" : "Pat V. Cortellessa", "party_code" : "REP", "votes" : "2222" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "8" } ] },
+  { "name" : "Attorney General", "contest_number" : "307", "total_votes" : "7521", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Peter F. Neronha", "party_code" : "DEM", "votes" : "6474" }, 
+    { "name" : "Alan Gordon", "party_code" : "Com", "votes" : "971" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "76" } ] },
+  { "name" : "General Treasurer", "contest_number" : "308", "total_votes" : "8132", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Seth Magaziner", "party_code" : "DEM", "votes" : "5752" }, 
+    { "name" : "Michael G. Riley", "party_code" : "REP", "votes" : "2372" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "8" } ] },
+  { "name" : "Senator in General Assembly District 32", "contest_number" : "340", "total_votes" : "8139", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Cynthia Armour Coyne", "party_code" : "DEM", "votes" : "5635" }, 
+    { "name" : "David Aucoin", "party_code" : "REP", "votes" : "2494" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "10" } ] },
+  { "name" : "Representative in General Assembly District 66", "contest_number" : "412", "total_votes" : "4647", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Liana M. Cassar", "party_code" : "DEM", "votes" : "3049" }, 
+    { "name" : "Rhonda Holmes", "party_code" : "REP", "votes" : "1591" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "7" } ] },
+  { "name" : "Representative in General Assembly District 67", "contest_number" : "413", "total_votes" : "3294", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Jason Knight", "party_code" : "DEM", "votes" : "2617" }, 
+    { "name" : "Daryl Gould", "party_code" : "Lib", "votes" : "660" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "17" } ] },
+  { "name" : "Moderator TOWN OF BARRINGTON", "contest_number" : "422", "total_votes" : "6919", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Julia P. Califano", "party_code" : "DEM", "votes" : "6746" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "173" } ] },
+  { "name" : "Town Council TOWN OF BARRINGTON", "contest_number" : "423", "total_votes" : "12982", "votes_allowed" : "2", "candidates" : [
+    { "name" : "Jacob N. Brier", "party_code" : "DEM", "votes" : "4472" }, 
+    { "name" : "Michael W. Carroll", "party_code" : "DEM", "votes" : "4418" }, 
+    { "name" : "Stephen B. Primiano", "party_code" : "REP", "votes" : "4001" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "91" } ] },
+  { "name" : "School Committee TOWN OF BARRINGTON", "contest_number" : "424", "total_votes" : "17597", "votes_allowed" : "3", "candidates" : [
+    { "name" : "Gina J. Bae", "party_code" : "DEM", "votes" : "5503" }, 
+    { "name" : "Erika L. Sevetson", "party_code" : "DEM", "votes" : "4267" }, 
+    { "name" : "Patrick John McCrann", "party_code" : "DEM", "votes" : "4226" }, 
+    { "name" : "John D. Alessandro, Jr.", "party_code" : "REP", "votes" : "3484" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "117" } ] },
+  { "name" : "1. RHODE ISLAND SCHOOL BUILDINGS - $250,000,000", "contest_number" : "656", "total_votes" : "8021", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "6317" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1704" } ] },
+  { "name" : "2. HIGHER EDUCATION FACILITIES - $70,000,000", "contest_number" : "657", "total_votes" : "7969", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "5165" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2804" } ] },
+  { "name" : "3. GREEN ECONOMY AND CLEAN WATER - $47,300,000", "contest_number" : "658", "total_votes" : "8028", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "6748" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1280" } ] },
+  { "name" : "4. TOWN COUNCIL MEETINGS TOWN OF BARRINGTON", "contest_number" : "659", "total_votes" : "7777", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "6955" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "822" } ] },
+  { "name" : "5. COMMISSION OF CEMETERIES AND BURIAL GROUNDS", "contest_number" : "660", "total_votes" : "7772", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "5548" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2224" } ] },
+  { "name" : "6. DEPARTMENT OF PUBLIC WORKS TOWN OF BARRINGTON", "contest_number" : "661", "total_votes" : "7828", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "6098" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1730" }
+  ]}
+]}

@@ -1,0 +1,110 @@
+{ "election_name" : "General Election", "election_date" : "November 6, 2018", "last_updated" : "November 19, 2018 03:04 PM", "precinct_count" : "18", "precincts_reporting" : "18", "contests" : [
+  { "name" : "Senator in Congress", "contest_number" : "301", "total_votes" : "17042", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Sheldon Whitehouse", "party_code" : "DEM", "votes" : "11441" }, 
+    { "name" : "Robert G. Flanders, Jr.", "party_code" : "REP", "votes" : "5547" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "54" } ] },
+  { "name" : "Representative in Congress District 1", "contest_number" : "302", "total_votes" : "16952", "votes_allowed" : "1", "candidates" : [
+    { "name" : "David N. Cicilline", "party_code" : "DEM", "votes" : "11572" }, 
+    { "name" : "Patrick J. Donovan", "party_code" : "REP", "votes" : "5332" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "48" } ] },
+  { "name" : "Governor", "contest_number" : "304", "total_votes" : "17052", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Gina M. Raimondo", "party_code" : "DEM", "votes" : "9974" }, 
+    { "name" : "Allan W. Fung", "party_code" : "REP", "votes" : "5084" }, 
+    { "name" : "Joseph A. Trillo", "party_code" : "Ind", "votes" : "906" }, 
+    { "name" : "William H. Gilbert", "party_code" : "MOD", "votes" : "488" }, 
+    { "name" : "Luis Daniel Munoz", "party_code" : "Ind", "votes" : "306" }, 
+    { "name" : "Anne Armstrong", "party_code" : "Com", "votes" : "226" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "68" } ] },
+  { "name" : "Lieutenant Governor", "contest_number" : "305", "total_votes" : "16550", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Daniel J. McKee", "party_code" : "DEM", "votes" : "11288" }, 
+    { "name" : "Paul E. Pence", "party_code" : "REP", "votes" : "3919" }, 
+    { "name" : "Joel J. Hellmann", "party_code" : "MOD", "votes" : "522" }, 
+    { "name" : "Jonathan J. Riccitelli", "party_code" : "Ind", "votes" : "364" }, 
+    { "name" : "Ross K. McCurdy", "party_code" : "Ind", "votes" : "342" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "115" } ] },
+  { "name" : "Secretary of State", "contest_number" : "306", "total_votes" : "16591", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Nellie M. Gorbea", "party_code" : "DEM", "votes" : "12204" }, 
+    { "name" : "Pat V. Cortellessa", "party_code" : "REP", "votes" : "4351" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "36" } ] },
+  { "name" : "Attorney General", "contest_number" : "307", "total_votes" : "15695", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Peter F. Neronha", "party_code" : "DEM", "votes" : "12899" }, 
+    { "name" : "Alan Gordon", "party_code" : "Com", "votes" : "2631" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "165" } ] },
+  { "name" : "General Treasurer", "contest_number" : "308", "total_votes" : "16520", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Seth Magaziner", "party_code" : "DEM", "votes" : "11734" }, 
+    { "name" : "Michael G. Riley", "party_code" : "REP", "votes" : "4752" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "34" } ] },
+  { "name" : "Senator in General Assembly District 14", "contest_number" : "322", "total_votes" : "7148", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Valarie J. Lawson", "party_code" : "DEM", "votes" : "6867" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "281" } ] },
+  { "name" : "Senator in General Assembly District 18", "contest_number" : "326", "total_votes" : "6176", "votes_allowed" : "1", "candidates" : [
+    { "name" : "William J. Conley, Jr.", "party_code" : "DEM", "votes" : "4533" }, 
+    { "name" : "Jack R. Peters", "party_code" : "Ind", "votes" : "1610" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "33" } ] },
+  { "name" : "Senator in General Assembly District 32", "contest_number" : "340", "total_votes" : "1796", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Cynthia Armour Coyne", "party_code" : "DEM", "votes" : "1183" }, 
+    { "name" : "David Aucoin", "party_code" : "REP", "votes" : "613" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "0" } ] },
+  { "name" : "Representative in General Assembly District 63", "contest_number" : "409", "total_votes" : "4717", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Katherine S. Kazarian", "party_code" : "DEM", "votes" : "4525" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "192" } ] },
+  { "name" : "Representative in General Assembly District 64", "contest_number" : "410", "total_votes" : "3206", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Jose R. Serodio", "party_code" : "DEM", "votes" : "3080" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "126" } ] },
+  { "name" : "Representative in General Assembly District 65", "contest_number" : "411", "total_votes" : "4596", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Gregg Amore", "party_code" : "DEM", "votes" : "4445" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "151" } ] },
+  { "name" : "Representative in General Assembly District 66", "contest_number" : "412", "total_votes" : "2030", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Liana M. Cassar", "party_code" : "DEM", "votes" : "1184" }, 
+    { "name" : "Rhonda Holmes", "party_code" : "REP", "votes" : "839" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "7" } ] },
+  { "name" : "Mayor CITY OF EAST PROVIDENCE", "contest_number" : "481", "total_votes" : "16053", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Roberto L. DaSilva", "party_code" : "NON", "votes" : "8384" }, 
+    { "name" : "James M. Russo", "party_code" : "NON", "votes" : "7552" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "117" } ] },
+  { "name" : "Council-At-Large CITY OF EAST PROVIDENCE", "contest_number" : "482", "total_votes" : "14264", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Robert P. Rodericks", "party_code" : "NON", "votes" : "7503" }, 
+    { "name" : "Kalyn A. Chattelle", "party_code" : "NON", "votes" : "6613" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "148" } ] },
+  { "name" : "Council East Providence Ward 1", "contest_number" : "483", "total_votes" : "3801", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Robert Britto", "party_code" : "NON", "votes" : "3715" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "86" } ] },
+  { "name" : "Council East Providence Ward 2", "contest_number" : "484", "total_votes" : "2953", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Anna M. Sousa", "party_code" : "NON", "votes" : "1692" }, 
+    { "name" : "Joshua Luis Pereira", "party_code" : "NON", "votes" : "1236" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "25" } ] },
+  { "name" : "Council East Providence Ward 3", "contest_number" : "485", "total_votes" : "2970", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Nathan W. Cahoon", "party_code" : "NON", "votes" : "2911" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "59" } ] },
+  { "name" : "Council East Providence Ward 4", "contest_number" : "486", "total_votes" : "3842", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Ricardo Dias Mourato", "party_code" : "NON", "votes" : "3735" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "107" } ] },
+  { "name" : "School Committee-At-Large CITY OF EAST PROVIDENCE", "contest_number" : "487", "total_votes" : "13266", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Joel Monteiro", "party_code" : "NON", "votes" : "13000" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "266" } ] },
+  { "name" : "School Committee East Providence Ward 1", "contest_number" : "488", "total_votes" : "3660", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Charles S. Tsonos", "party_code" : "NON", "votes" : "3585" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "75" } ] },
+  { "name" : "School Committee East Providence Ward 2", "contest_number" : "489", "total_votes" : "2583", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Anthony J. Ferreira", "party_code" : "NON", "votes" : "2531" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "52" } ] },
+  { "name" : "School Committee East Providence Ward 3", "contest_number" : "490", "total_votes" : "3058", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Karen Jean Oliveira", "party_code" : "NON", "votes" : "3015" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "43" } ] },
+  { "name" : "School Committee East Providence Ward 4", "contest_number" : "491", "total_votes" : "3901", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Jessica Beauchaine", "party_code" : "NON", "votes" : "3826" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "75" } ] },
+  { "name" : "1. RHODE ISLAND SCHOOL BUILDINGS - $250,000,000", "contest_number" : "656", "total_votes" : "16286", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "13202" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3084" } ] },
+  { "name" : "2. HIGHER EDUCATION FACILITIES - $70,000,000", "contest_number" : "657", "total_votes" : "15956", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "9786" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "6170" } ] },
+  { "name" : "3. GREEN ECONOMY AND CLEAN WATER - $47,300,000", "contest_number" : "658", "total_votes" : "16072", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "13203" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2869" } ] },
+  { "name" : "4. NEW HIGH SCHOOL $189,500,000 BONDS AND NOTES", "contest_number" : "682", "total_votes" : "15936", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "12373" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3563" }
+  ]}
+]}

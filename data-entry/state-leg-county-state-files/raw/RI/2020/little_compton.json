@@ -1,0 +1,52 @@
+{ "election_name" : "General Election", "election_date" : "November 3, 2020", "last_updated" : "November 24, 2020 02:34 PM", "precinct_count" : "2", "precincts_reporting" : "2", "contests" : [
+  { "name" : "Presidential Electors For:", "contest_number" : "301", "total_votes" : "2535", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Joseph R. Biden", "party_code" : "DEM", "votes" : "1524" }, 
+    { "name" : "Donald J. Trump", "party_code" : "REP", "votes" : "951" }, 
+    { "name" : "Jo Jorgensen", "party_code" : "Lib", "votes" : "28" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "18" }, 
+    { "name" : "Brian Carroll", "party_code" : "AS", "votes" : "8" }, 
+    { "name" : "Gloria La Riva", "party_code" : "S&L", "votes" : "5" }, 
+    { "name" : "Roque &quot;Rocky&quot; De La Fuente", "party_code" : "All", "votes" : "1" } ] },
+  { "name" : "Senator in Congress", "contest_number" : "302", "total_votes" : "2455", "votes_allowed" : "1", "candidates" : [
+    { "name" : "John F. Reed", "party_code" : "DEM", "votes" : "1594" }, 
+    { "name" : "Allen R. Waters", "party_code" : "REP", "votes" : "858" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "3" } ] },
+  { "name" : "Representative in Congress District 1", "contest_number" : "303", "total_votes" : "2279", "votes_allowed" : "1", "candidates" : [
+    { "name" : "David N. Cicilline", "party_code" : "DEM", "votes" : "1517" }, 
+    { "name" : "Frederick Wysocki", "party_code" : "Ind", "votes" : "444" }, 
+    { "name" : "Jeffrey Edward Lemire", "party_code" : "Ind", "votes" : "303" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "15" } ] },
+  { "name" : "Senator in General Assembly District 12", "contest_number" : "316", "total_votes" : "1894", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Louis P. DiPalma", "party_code" : "DEM", "votes" : "1832" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "62" } ] },
+  { "name" : "Representative in General Assembly District 71", "contest_number" : "413", "total_votes" : "2445", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Michelle E. McGaw", "party_code" : "DEM", "votes" : "1353" }, 
+    { "name" : "Amy E. Veri", "party_code" : "REP", "votes" : "972" }, 
+    { "name" : "Nathan Joseph Melvin", "party_code" : "Ind", "votes" : "120" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "0" } ] },
+  { "name" : "Town Moderator TOWN OF LITTLE COMPTON", "contest_number" : "530", "total_votes" : "2059", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Scott A. Morrison", "party_code" : "REP", "votes" : "2025" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "34" } ] },
+  { "name" : "Town Clerk TOWN OF LITTLE COMPTON", "contest_number" : "531", "total_votes" : "2153", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Carol A. Wordell", "party_code" : "REP", "votes" : "2128" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "25" } ] },
+  { "name" : "Town Council TOWN OF LITTLE COMPTON", "contest_number" : "532", "total_votes" : "10043", "votes_allowed" : "5", "candidates" : [
+    { "name" : "Robert L. Mushen", "party_code" : "REP", "votes" : "1492" }, 
+    { "name" : "Gary S. Mataronas", "party_code" : "REP", "votes" : "1421" }, 
+    { "name" : "Paul J. Golembeske", "party_code" : "REP", "votes" : "1307" }, 
+    { "name" : "Andrew Wilder Moore", "party_code" : "DEM", "votes" : "1261" }, 
+    { "name" : "Anya R. Wallack", "party_code" : "DEM", "votes" : "1201" }, 
+    { "name" : "Patrick A. McHugh", "party_code" : "DEM", "votes" : "1168" }, 
+    { "name" : "Nicole H. B. Barnard", "party_code" : "DEM", "votes" : "1086" }, 
+    { "name" : "Jeremy T. Allen", "party_code" : "DEM", "votes" : "1079" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "28" } ] },
+  { "name" : "School Committee TOWN OF LITTLE COMPTON", "contest_number" : "533", "total_votes" : "3816", "votes_allowed" : "2", "candidates" : [
+    { "name" : "Hannah C. Ayotte", "party_code" : "DEM", "votes" : "1490" }, 
+    { "name" : "Michael W. Rocha, II", "party_code" : "REP", "votes" : "1244" }, 
+    { "name" : "Travis H. Auty", "party_code" : "DEM", "votes" : "1070" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "12" } ] },
+  { "name" : "1. CHANGING THE OFFICIAL NAME OF THE STATE", "contest_number" : "624", "total_votes" : "2426", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1275" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1151" }
+  ]}
+]}

@@ -1,0 +1,84 @@
+{ "election_name" : "General Election", "election_date" : "November 6, 2018", "last_updated" : "November 19, 2018 03:04 PM", "precinct_count" : "1", "precincts_reporting" : "1", "contests" : [
+  { "name" : "Senator in Congress", "contest_number" : "301", "total_votes" : "772", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Sheldon Whitehouse", "party_code" : "DEM", "votes" : "604" }, 
+    { "name" : "Robert G. Flanders, Jr.", "party_code" : "REP", "votes" : "167" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "1" } ] },
+  { "name" : "Representative in Congress District 2", "contest_number" : "303", "total_votes" : "771", "votes_allowed" : "1", "candidates" : [
+    { "name" : "James R. Langevin", "party_code" : "DEM", "votes" : "636" }, 
+    { "name" : "Salvatore G. Caiozzo", "party_code" : "REP", "votes" : "135" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "0" } ] },
+  { "name" : "Governor", "contest_number" : "304", "total_votes" : "772", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Gina M. Raimondo", "party_code" : "DEM", "votes" : "569" }, 
+    { "name" : "Allan W. Fung", "party_code" : "REP", "votes" : "140" }, 
+    { "name" : "Joseph A. Trillo", "party_code" : "Ind", "votes" : "20" }, 
+    { "name" : "William H. Gilbert", "party_code" : "MOD", "votes" : "18" }, 
+    { "name" : "Anne Armstrong", "party_code" : "Com", "votes" : "12" }, 
+    { "name" : "Luis Daniel Munoz", "party_code" : "Ind", "votes" : "11" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "2" } ] },
+  { "name" : "Lieutenant Governor", "contest_number" : "305", "total_votes" : "756", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Daniel J. McKee", "party_code" : "DEM", "votes" : "569" }, 
+    { "name" : "Paul E. Pence", "party_code" : "REP", "votes" : "150" }, 
+    { "name" : "Joel J. Hellmann", "party_code" : "MOD", "votes" : "13" }, 
+    { "name" : "Ross K. McCurdy", "party_code" : "Ind", "votes" : "13" }, 
+    { "name" : "Jonathan J. Riccitelli", "party_code" : "Ind", "votes" : "11" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "0" } ] },
+  { "name" : "Secretary of State", "contest_number" : "306", "total_votes" : "757", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Nellie M. Gorbea", "party_code" : "DEM", "votes" : "614" }, 
+    { "name" : "Pat V. Cortellessa", "party_code" : "REP", "votes" : "143" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "0" } ] },
+  { "name" : "Attorney General", "contest_number" : "307", "total_votes" : "705", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Peter F. Neronha", "party_code" : "DEM", "votes" : "616" }, 
+    { "name" : "Alan Gordon", "party_code" : "Com", "votes" : "84" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "5" } ] },
+  { "name" : "General Treasurer", "contest_number" : "308", "total_votes" : "749", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Seth Magaziner", "party_code" : "DEM", "votes" : "571" }, 
+    { "name" : "Michael G. Riley", "party_code" : "REP", "votes" : "178" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "0" } ] },
+  { "name" : "Senator in General Assembly District 37", "contest_number" : "345", "total_votes" : "685", "votes_allowed" : "1", "candidates" : [
+    { "name" : "V. Susan Sosnowski", "party_code" : "DEM", "votes" : "677" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "8" } ] },
+  { "name" : "Representative in General Assembly District 36", "contest_number" : "382", "total_votes" : "615", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Blake A. Filippi", "party_code" : "REP", "votes" : "561" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "54" } ] },
+  { "name" : "First Warden TOWN OF NEW SHOREHAM", "contest_number" : "556", "total_votes" : "745", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Kenneth C. Lacoste", "party_code" : "REP", "votes" : "460" }, 
+    { "name" : "Mark A. Emmanuelle", "party_code" : "Ind", "votes" : "274" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "11" } ] },
+  { "name" : "Second Warden TOWN OF NEW SHOREHAM", "contest_number" : "557", "total_votes" : "695", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Andre Marc Boudreau", "party_code" : "DEM", "votes" : "677" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "18" } ] },
+  { "name" : "Town Council TOWN OF NEW SHOREHAM", "contest_number" : "558", "total_votes" : "2097", "votes_allowed" : "3", "candidates" : [
+    { "name" : "Sven C. Risom", "party_code" : "DEM", "votes" : "545" }, 
+    { "name" : "Martha A. Ball", "party_code" : "DEM", "votes" : "541" }, 
+    { "name" : "Christopher A. Willi", "party_code" : "DEM", "votes" : "452" }, 
+    { "name" : "Leslie Dodge Slate", "party_code" : "Ind", "votes" : "273" }, 
+    { "name" : "Paul C. Filippi", "party_code" : "Ind", "votes" : "256" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "30" } ] },
+  { "name" : "Town Sergeant TOWN OF NEW SHOREHAM", "contest_number" : "559", "total_votes" : "657", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Thomas W. Durden, II", "party_code" : "DEM", "votes" : "650" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "7" } ] },
+  { "name" : "Non-Partisan School Committee TOWN OF NEW SHOREHAM", "contest_number" : "560", "total_votes" : "680", "votes_allowed" : "2", "candidates" : [
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "680" } ] },
+  { "name" : "Non-Partisan Block Island Land Trust Trustee", "contest_number" : "561", "total_votes" : "1972", "votes_allowed" : "3", "candidates" : [
+    { "name" : "Keith H. Lang", "party_code" : "NON", "votes" : "660" }, 
+    { "name" : "Harold E. Hatfield, III", "party_code" : "NON", "votes" : "653" }, 
+    { "name" : "Barbara Ann MacMullan", "party_code" : "NON", "votes" : "633" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "26" } ] },
+  { "name" : "Non-Partisan Block Island Housing Board", "contest_number" : "562", "total_votes" : "623", "votes_allowed" : "1", "candidates" : [
+    { "name" : "John C. Spier", "party_code" : "NON", "votes" : "598" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "25" } ] },
+  { "name" : "Moderator TOWN OF NEW SHOREHAM", "contest_number" : "563", "total_votes" : "248", "votes_allowed" : "1", "candidates" : [
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "248" } ] },
+  { "name" : "Assistant Moderator TOWN OF NEW SHOREHAM", "contest_number" : "564", "total_votes" : "193", "votes_allowed" : "1", "candidates" : [
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "193" } ] },
+  { "name" : "1. RHODE ISLAND SCHOOL BUILDINGS - $250,000,000", "contest_number" : "656", "total_votes" : "744", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "634" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "110" } ] },
+  { "name" : "2. HIGHER EDUCATION FACILITIES - $70,000,000", "contest_number" : "657", "total_votes" : "732", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "547" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "185" } ] },
+  { "name" : "3. GREEN ECONOMY AND CLEAN WATER - $47,300,000", "contest_number" : "658", "total_votes" : "741", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "651" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "90" }
+  ]}
+]}

@@ -1,0 +1,93 @@
+{ "election_name" : "General Election", "election_date" : "November 05, 2024", "last_updated" : "November 22, 2024 05:00 PM", "precinct_count" : "12", "precincts_reporting" : "12", "contests" : [
+  { "name" : "Presidential Electors For:", "contest_number" : "1", "total_votes" : "12603", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Kamala D. Harris", "party_code" : "DEM", "votes" : "6268" }, 
+    { "name" : "Donald J. Trump", "party_code" : "REP", "votes" : "6001" }, 
+    { "name" : "Robert F. Kennedy, Jr.", "party_code" : "Ken", "votes" : "123" }, 
+    { "name" : "Jill Stein", "party_code" : "Grn", "votes" : "86" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "70" }, 
+    { "name" : "Chase Oliver", "party_code" : "Lib", "votes" : "34" }, 
+    { "name" : "Claudia De la Cruz", "party_code" : "S&L", "votes" : "14" }, 
+    { "name" : "Robert &quot;Robby&quot; Wells", "party_code" : "Par", "votes" : "7" } ] },
+  { "name" : "Senator in Congress", "contest_number" : "2", "total_votes" : "12263", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Sheldon Whitehouse", "party_code" : "DEM", "votes" : "6705" }, 
+    { "name" : "REP Patricia Morgan", "party_code" : "REP", "votes" : "5519" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "39" } ] },
+  { "name" : "Representative in Congress District 1", "contest_number" : "3", "total_votes" : "12121", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Gabriel Amo", "party_code" : "DEM", "votes" : "6527" }, 
+    { "name" : "REP Allen R. Waters", "party_code" : "REP", "votes" : "4950" }, 
+    { "name" : "Ind C. D. Reynolds", "party_code" : "Ind", "votes" : "614" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "30" } ] },
+  { "name" : "Senator in General Assembly District 17", "contest_number" : "21", "total_votes" : "10310", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Thomas J. Paolino", "party_code" : "REP", "votes" : "5927" }, 
+    { "name" : "DEM Cameron J. Deutsch", "party_code" : "DEM", "votes" : "4345" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "38" } ] },
+  { "name" : "Senator in General Assembly District 19", "contest_number" : "23", "total_votes" : "1199", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Ryan W. Pearson", "party_code" : "DEM", "votes" : "677" }, 
+    { "name" : "Ind Amanda J. Blais", "party_code" : "Ind", "votes" : "515" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "7" } ] },
+  { "name" : "Senator in General Assembly District 22", "contest_number" : "26", "total_votes" : "428", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM David P. Tikoian", "party_code" : "DEM", "votes" : "405" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "23" } ] },
+  { "name" : "Representative in General Assembly District 44", "contest_number" : "86", "total_votes" : "2353", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Gregory J. Costantino", "party_code" : "DEM", "votes" : "1262" }, 
+    { "name" : "REP Peter Trementozzi", "party_code" : "REP", "votes" : "1084" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "7" } ] },
+  { "name" : "Representative in General Assembly District 45", "contest_number" : "87", "total_votes" : "1848", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Mia A. Ackerman", "party_code" : "DEM", "votes" : "1733" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "115" } ] },
+  { "name" : "Representative in General Assembly District 46", "contest_number" : "88", "total_votes" : "7426", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Mary Ann Shallcross Smith", "party_code" : "DEM", "votes" : "4471" }, 
+    { "name" : "REP Angelo Kapsimalis", "party_code" : "REP", "votes" : "2939" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "16" } ] },
+  { "name" : "Town Council Lincoln District 1", "contest_number" : "218", "total_votes" : "2166", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Ind Arthur S. Russo, Jr.", "party_code" : "Ind", "votes" : "2139" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "27" } ] },
+  { "name" : "Town Council Lincoln District 2", "contest_number" : "219", "total_votes" : "2446", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Ind Bruce J. Ogni", "party_code" : "Ind", "votes" : "1501" }, 
+    { "name" : "DEM Bonnie Taylor", "party_code" : "DEM", "votes" : "931" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "14" } ] },
+  { "name" : "Town Council Lincoln District 3", "contest_number" : "220", "total_votes" : "2396", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Ind Keith E. Macksoud", "party_code" : "Ind", "votes" : "2334" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "62" } ] },
+  { "name" : "Town Council Lincoln District 4", "contest_number" : "221", "total_votes" : "2034", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Pamela M. Azar", "party_code" : "DEM", "votes" : "1929" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "105" } ] },
+  { "name" : "Town Council Lincoln District 5", "contest_number" : "222", "total_votes" : "1575", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Ind Kenneth G. Pichette", "party_code" : "Ind", "votes" : "1553" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "22" } ] },
+  { "name" : "Non-Partisan School Committee-At-Large Town of Lincoln", "contest_number" : "223", "total_votes" : "13818", "votes_allowed" : "2", "candidates" : [
+    { "name" : "Lindsay C. Sullivan", "party_code" : "NON", "votes" : "7218" }, 
+    { "name" : "Mary Anne H. Roll", "party_code" : "NON", "votes" : "6376" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "224" } ] },
+  { "name" : "Non-Partisan School Committee Lincoln District 2", "contest_number" : "224", "total_votes" : "2092", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Steven C. Carvalho", "party_code" : "NON", "votes" : "2064" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "28" } ] },
+  { "name" : "Non-Partisan School Committee Lincoln District 4", "contest_number" : "225", "total_votes" : "1983", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Joseph B. Goho", "party_code" : "NON", "votes" : "1933" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "50" } ] },
+  { "name" : "Water Commissioner Lincoln District 1", "contest_number" : "226", "total_votes" : "2142", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Ind Edward Sliney", "party_code" : "Ind", "votes" : "2125" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "17" } ] },
+  { "name" : "Water Commissioner Lincoln District 2", "contest_number" : "227", "total_votes" : "2105", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Ind Kenneth B. Booth", "party_code" : "Ind", "votes" : "2077" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "28" } ] },
+  { "name" : "Water Commissioner Lincoln District 4", "contest_number" : "228", "total_votes" : "2065", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Ind Julie A. Labreche", "party_code" : "Ind", "votes" : "2037" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "28" } ] },
+  { "name" : "1. CONSTITUTIONAL CONVENTION", "contest_number" : "328", "total_votes" : "11725", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "7302" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "4423" } ] },
+  { "name" : "2. HIGHER EDUCATION FACILITIES - $160,500,000", "contest_number" : "329", "total_votes" : "11943", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "7118" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "4825" } ] },
+  { "name" : "3. HOUSING AND COMMUNITY OPPORTUNITY - $120,000,000", "contest_number" : "330", "total_votes" : "11911", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "7312" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "4599" } ] },
+  { "name" : "4. GREEN ECONOMY BONDS - $53,000,000", "contest_number" : "331", "total_votes" : "11889", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "7741" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "4148" } ] },
+  { "name" : "5. CULTURAL ARTS AND ECONOMY GRANT PROGRAM - $10,000,000", "contest_number" : "332", "total_votes" : "11846", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "6301" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "5545" }
+  ]}
+]}

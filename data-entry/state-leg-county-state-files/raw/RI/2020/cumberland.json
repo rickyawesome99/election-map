@@ -1,0 +1,106 @@
+{ "election_name" : "General Election", "election_date" : "November 3, 2020", "last_updated" : "November 24, 2020 02:34 PM", "precinct_count" : "14", "precincts_reporting" : "14", "contests" : [
+  { "name" : "Presidential Electors For:", "contest_number" : "301", "total_votes" : "19678", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Joseph R. Biden", "party_code" : "DEM", "votes" : "10869" }, 
+    { "name" : "Donald J. Trump", "party_code" : "REP", "votes" : "8418" }, 
+    { "name" : "Jo Jorgensen", "party_code" : "Lib", "votes" : "206" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "102" }, 
+    { "name" : "Roque &quot;Rocky&quot; De La Fuente", "party_code" : "All", "votes" : "38" }, 
+    { "name" : "Brian Carroll", "party_code" : "AS", "votes" : "27" }, 
+    { "name" : "Gloria La Riva", "party_code" : "S&L", "votes" : "18" } ] },
+  { "name" : "Senator in Congress", "contest_number" : "302", "total_votes" : "18755", "votes_allowed" : "1", "candidates" : [
+    { "name" : "John F. Reed", "party_code" : "DEM", "votes" : "11640" }, 
+    { "name" : "Allen R. Waters", "party_code" : "REP", "votes" : "7089" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "26" } ] },
+  { "name" : "Representative in Congress District 1", "contest_number" : "303", "total_votes" : "17944", "votes_allowed" : "1", "candidates" : [
+    { "name" : "David N. Cicilline", "party_code" : "DEM", "votes" : "11087" }, 
+    { "name" : "Frederick Wysocki", "party_code" : "Ind", "votes" : "3653" }, 
+    { "name" : "Jeffrey Edward Lemire", "party_code" : "Ind", "votes" : "3051" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "153" } ] },
+  { "name" : "Senator in General Assembly District 19", "contest_number" : "323", "total_votes" : "10855", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Ryan W. Pearson", "party_code" : "DEM", "votes" : "10345" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "510" } ] },
+  { "name" : "Senator in General Assembly District 20", "contest_number" : "324", "total_votes" : "4283", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Roger A. Picard", "party_code" : "DEM", "votes" : "4126" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "157" } ] },
+  { "name" : "Representative in General Assembly District 45", "contest_number" : "387", "total_votes" : "4179", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Mia A. Ackerman", "party_code" : "DEM", "votes" : "3982" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "197" } ] },
+  { "name" : "Representative in General Assembly District 51", "contest_number" : "393", "total_votes" : "397", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Robert D. Phillips", "party_code" : "DEM", "votes" : "371" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "26" } ] },
+  { "name" : "Representative in General Assembly District 52", "contest_number" : "394", "total_votes" : "8753", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Alex D. Marszalkowski", "party_code" : "DEM", "votes" : "4476" }, 
+    { "name" : "Christopher J. Hogan", "party_code" : "REP", "votes" : "3740" }, 
+    { "name" : "Daniel P. Baglini", "party_code" : "Ind", "votes" : "533" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "4" } ] },
+  { "name" : "Representative in General Assembly District 57", "contest_number" : "399", "total_votes" : "3568", "votes_allowed" : "1", "candidates" : [
+    { "name" : "James N. McLaughlin", "party_code" : "DEM", "votes" : "3463" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "105" } ] },
+  { "name" : "Mayor TOWN OF CUMBERLAND", "contest_number" : "458", "total_votes" : "16158", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Jeffrey J. Mutter", "party_code" : "DEM", "votes" : "15594" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "564" } ] },
+  { "name" : "Town Council  At-Large TOWN OF CUMBERLAND", "contest_number" : "459", "total_votes" : "23120", "votes_allowed" : "2", "candidates" : [
+    { "name" : "Peter J. Bradley", "party_code" : "DEM", "votes" : "11430" }, 
+    { "name" : "Michael L. Kinch", "party_code" : "DEM", "votes" : "11159" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "531" } ] },
+  { "name" : "Town Council District 1 Cumberland", "contest_number" : "460", "total_votes" : "2714", "votes_allowed" : "1", "candidates" : [
+    { "name" : "James K. Metivier", "party_code" : "Ind", "votes" : "1711" }, 
+    { "name" : "James T. Higgins", "party_code" : "DEM", "votes" : "985" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "18" } ] },
+  { "name" : "Town Council District 2 Cumberland", "contest_number" : "461", "total_votes" : "3379", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Timothy C. Magill, Jr.", "party_code" : "DEM", "votes" : "3296" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "83" } ] },
+  { "name" : "Town Council District 3 Cumberland", "contest_number" : "462", "total_votes" : "2813", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Lisa A. Beaulieu", "party_code" : "DEM", "votes" : "2736" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "77" } ] },
+  { "name" : "Town Council District 4 Cumberland", "contest_number" : "463", "total_votes" : "3579", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Scott R. Schmitt", "party_code" : "REP", "votes" : "3455" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "124" } ] },
+  { "name" : "Town Council District 5 Cumberland", "contest_number" : "464", "total_votes" : "2866", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Robert G. Shaw, Jr.", "party_code" : "DEM", "votes" : "2762" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "104" } ] },
+  { "name" : "Non-Partisan School Committee At-Large", "contest_number" : "465", "total_votes" : "22923", "votes_allowed" : "2", "candidates" : [
+    { "name" : "Kerry E. Feather", "party_code" : "Ind", "votes" : "11679" }, 
+    { "name" : "Paul DiModica", "party_code" : "NON", "votes" : "10675" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "569" } ] },
+  { "name" : "Non-Partisan School Committee District 1 Cumberland", "contest_number" : "466", "total_votes" : "2171", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Mark Fiorillo", "party_code" : "NON", "votes" : "2122" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "49" } ] },
+  { "name" : "Non-Partisan School Committee District 2 Cumberland", "contest_number" : "467", "total_votes" : "3170", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Karen A. Freedman", "party_code" : "NON", "votes" : "3118" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "52" } ] },
+  { "name" : "Non-Partisan School Committee District 3 Cumberland", "contest_number" : "468", "total_votes" : "2713", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Keri L. Smith", "party_code" : "NON", "votes" : "2677" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "36" } ] },
+  { "name" : "Non-Partisan School Committee District 4 Cumberland", "contest_number" : "469", "total_votes" : "623", "votes_allowed" : "1", "candidates" : [
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "623" } ] },
+  { "name" : "Non-Partisan School Committee District 5 Cumberland", "contest_number" : "470", "total_votes" : "2801", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Denis Joseph Collins", "party_code" : "NON", "votes" : "2737" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "64" } ] },
+  { "name" : "Non-Partisan Fire Committee At-Large TOWN OF CUMBERLAND", "contest_number" : "471", "total_votes" : "22747", "votes_allowed" : "2", "candidates" : [
+    { "name" : "Dana L. Jones", "party_code" : "NON", "votes" : "11434" }, 
+    { "name" : "Paul W. Santoro", "party_code" : "NON", "votes" : "11078" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "235" } ] },
+  { "name" : "Non-Partisan Fire Committee District 1 Cumberland", "contest_number" : "472", "total_votes" : "330", "votes_allowed" : "1", "candidates" : [
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "330" } ] },
+  { "name" : "Non-Partisan Fire Committee District 2 Cumberland", "contest_number" : "473", "total_votes" : "3222", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Timothy E. Hogan", "party_code" : "NON", "votes" : "3188" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "34" } ] },
+  { "name" : "Non-Partisan Fire Committee District 3 Cumberland", "contest_number" : "474", "total_votes" : "2926", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Cynthia Marian Ouellette", "party_code" : "NON", "votes" : "1645" }, 
+    { "name" : "James E. Scullin", "party_code" : "NON", "votes" : "1258" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "23" } ] },
+  { "name" : "Non-Partisan Fire Committee District 4 Cumberland", "contest_number" : "475", "total_votes" : "3242", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Phillip C. Koutsogiane", "party_code" : "NON", "votes" : "3199" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "43" } ] },
+  { "name" : "Non-Partisan Fire Committee District 5 Cumberland", "contest_number" : "476", "total_votes" : "2811", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Vincent M. Picone", "party_code" : "NON", "votes" : "2767" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "44" } ] },
+  { "name" : "1. CHANGING THE OFFICIAL NAME OF THE STATE", "contest_number" : "624", "total_votes" : "18177", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "9180" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "8997" } ] },
+  { "name" : "2. RECREATIONAL AREAS IN THE TOWN", "contest_number" : "655", "total_votes" : "18099", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "14099" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "4000" }
+  ]}
+]}

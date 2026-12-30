@@ -1,0 +1,122 @@
+{ "election_name" : "General Election", "election_date" : "November 8, 2016", "last_updated" : "February 27, 2017 03:28 PM", "precinct_count" : "4", "precincts_reporting" : "4", "contests" : [
+  { "name" : "Presidential Electors For:", "contest_number" : "301", "total_votes" : "5052", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Hillary Clinton", "party_code" : "DEM", "votes" : "2685" }, 
+    { "name" : "Donald J. Trump", "party_code" : "REP", "votes" : "1987" }, 
+    { "name" : "Gary Johnson", "party_code" : "Lib", "votes" : "175" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "122" }, 
+    { "name" : "Jill Stein", "party_code" : "Grn", "votes" : "73" }, 
+    { "name" : "&quot;Rocky&quot; Roque  De La Fuente", "party_code" : "AMD", "votes" : "10" } ] },
+  { "name" : "Representative in Congress District 1", "contest_number" : "302", "total_votes" : "4661", "votes_allowed" : "1", "candidates" : [
+    { "name" : "David N. Cicilline", "party_code" : "DEM", "votes" : "2857" }, 
+    { "name" : "Harold Russell Taub", "party_code" : "REP", "votes" : "1776" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "28" } ] },
+  { "name" : "Senator in General Assembly District 10", "contest_number" : "313", "total_votes" : "4730", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Walter S. Felag, Jr.", "party_code" : "DEM", "votes" : "3347" }, 
+    { "name" : "Jarrod E. Hazard", "party_code" : "Ind", "votes" : "1352" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "31" } ] },
+  { "name" : "Representative in General Assembly District 67", "contest_number" : "408", "total_votes" : "2710", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Jason Knight", "party_code" : "DEM", "votes" : "1117" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "830" }, 
+    { "name" : "Daryl Gould", "party_code" : "Lib", "votes" : "763" } ] },
+  { "name" : "Representative in General Assembly District 68", "contest_number" : "409", "total_votes" : "1884", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Kenneth A. Marshall", "party_code" : "DEM", "votes" : "1082" }, 
+    { "name" : "William James Hunt, Jr.", "party_code" : "Lib", "votes" : "758" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "44" } ] },
+  { "name" : "Town Council Town of Warren", "contest_number" : "606", "total_votes" : "18419", "votes_allowed" : "5", "candidates" : [
+    { "name" : "Joseph A. DePasquale", "party_code" : "Ind", "votes" : "3178" }, 
+    { "name" : "Christopher W. Stanley", "party_code" : "REP", "votes" : "2731" }, 
+    { "name" : "Keri M. Cronin", "party_code" : "DEM", "votes" : "2709" }, 
+    { "name" : "John W. Hanley", "party_code" : "Ind", "votes" : "2498" }, 
+    { "name" : "Steven R. Thompson", "party_code" : "DEM", "votes" : "2496" }, 
+    { "name" : "P. Brandt Heckert", "party_code" : "DEM", "votes" : "2438" }, 
+    { "name" : "Paul Edward Brule", "party_code" : "DEM", "votes" : "2208" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "161" } ] },
+  { "name" : "Town Moderator Town of Warren", "contest_number" : "607", "total_votes" : "570", "votes_allowed" : "1", "candidates" : [
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "570" } ] },
+  { "name" : "Non-Partisan Bristol/Warren Regional School Committee", "contest_number" : "608", "total_votes" : "6127", "votes_allowed" : "2", "candidates" : [
+    { "name" : "John P. Saviano", "party_code" : "NON", "votes" : "3033" }, 
+    { "name" : "John C. Bento", "party_code" : "NON", "votes" : "3005" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "89" } ] },
+  { "name" : "1. STATE CONSTITUTIONAL APPROVAL", "contest_number" : "635", "total_votes" : "4771", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2838" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1933" } ] },
+  { "name" : "2. AMENDMENT TO THE CONSTITUTION OF THE STATE", "contest_number" : "636", "total_votes" : "4518", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "3536" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "982" } ] },
+  { "name" : "3. VETERANS HOME BONDS - $27,000,000", "contest_number" : "638", "total_votes" : "4735", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "4036" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "699" } ] },
+  { "name" : "4. LEVERAGING HIGHER EDUCATION TO CREATE JOBS", "contest_number" : "639", "total_votes" : "4608", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2500" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2108" } ] },
+  { "name" : "5. PORT INFRASTRUCTURE BONDS - $70,000,000", "contest_number" : "640", "total_votes" : "4566", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2834" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1732" } ] },
+  { "name" : "6. GREEN ECONOMY BONDS - $35,000,000", "contest_number" : "641", "total_votes" : "4603", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "3186" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1417" } ] },
+  { "name" : "7. HOUSING OPPORTUNITY BONDS - $50,000,000", "contest_number" : "642", "total_votes" : "4541", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2555" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1986" } ] },
+  { "name" : "8. MAINTENANCE AND CONSTRUCTION OF SEWERS AND SEWERAGE", "contest_number" : "724", "total_votes" : "4586", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "3587" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "999" } ] },
+  { "name" : "9.  CHARTER AMENDMENT RE: COUNCIL TERMS", "contest_number" : "725", "total_votes" : "4449", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2870" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1579" } ] },
+  { "name" : "10. CHARTER AMENDMENT RE: COUNCIL TERMS", "contest_number" : "726", "total_votes" : "4510", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "3443" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1067" } ] },
+  { "name" : "11. CHARTER AMENDMENT RE: COUNCIL POWERS AND DUTIES", "contest_number" : "727", "total_votes" : "4433", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2409" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2024" } ] },
+  { "name" : "12. CHARTER AMENDMENT RE: TOWN MANAGER", "contest_number" : "728", "total_votes" : "4569", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "3160" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1409" } ] },
+  { "name" : "13. CHARTER AMENDMENT RE: TOWN MANAGER", "contest_number" : "729", "total_votes" : "4417", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "3254" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1163" } ] },
+  { "name" : "14. CHARTER AMENDMENT RE: COMPETITIVE BIDDING", "contest_number" : "730", "total_votes" : "4325", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "3203" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1122" } ] },
+  { "name" : "15. CHARTER AMENDMENT RE: DEPARTMENT OF FINANCE", "contest_number" : "731", "total_votes" : "4324", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "3207" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1117" } ] },
+  { "name" : "16. CHARTER AMENDMENT RE: TOWN CLERK", "contest_number" : "732", "total_votes" : "4434", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "3480" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "954" } ] },
+  { "name" : "17. CHARTER AMENDMENT RE: TOWN CLERK", "contest_number" : "733", "total_votes" : "4358", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "3475" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "883" } ] },
+  { "name" : "18. CHARTER AMENDMENT RE: PLANNING", "contest_number" : "734", "total_votes" : "4347", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "3439" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "908" } ] },
+  { "name" : "19. CHARTER AMENDMENT RE: PUBLIC WORKS", "contest_number" : "735", "total_votes" : "4396", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "3503" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "893" } ] },
+  { "name" : "20. CHARTER AMENDMENT RE: PUBLIC SAFETY", "contest_number" : "736", "total_votes" : "4420", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "3585" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "835" } ] },
+  { "name" : "21. CHARTER AMENDMENT RE: PARKS AND RECREATION", "contest_number" : "737", "total_votes" : "4435", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "3406" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1029" } ] },
+  { "name" : "22. CHARTER AMENDMENT RE: WASTEWATER MANAGEMENT", "contest_number" : "738", "total_votes" : "4286", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2645" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1641" } ] },
+  { "name" : "23. CHARTER AMENDMENT RE: HARBORMASTER/HARBOR COM.", "contest_number" : "739", "total_votes" : "4249", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2643" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1606" } ] },
+  { "name" : "24. CHARTER AMENDMENT RE: GENERAL PROVISIONS", "contest_number" : "740", "total_votes" : "4198", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "3314" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "884" } ] },
+  { "name" : "25. CHARTER AMENDMENT RE: CERTAIN TOWN OFFICES/BOARDS", "contest_number" : "741", "total_votes" : "4178", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "3158" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1020" } ] },
+  { "name" : "26. CHARTER AMENDMENT RE: BUDGET", "contest_number" : "742", "total_votes" : "4219", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2673" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1546" } ] },
+  { "name" : "27. CHARTER AMENDMENT RE: REORGANIZATION, GRAMMATICAL", "contest_number" : "743", "total_votes" : "4251", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "3356" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "895" }
+  ]}
+]}

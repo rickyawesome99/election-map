@@ -1,0 +1,85 @@
+{ "election_name" : "General Election", "election_date" : "November 05, 2024", "last_updated" : "November 22, 2024 05:00 PM", "precinct_count" : "10", "precincts_reporting" : "10", "contests" : [
+  { "name" : "Presidential Electors For:", "contest_number" : "1", "total_votes" : "10160", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Kamala D. Harris", "party_code" : "DEM", "votes" : "7102" }, 
+    { "name" : "Donald J. Trump", "party_code" : "REP", "votes" : "2784" }, 
+    { "name" : "Robert F. Kennedy, Jr.", "party_code" : "Ken", "votes" : "111" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "64" }, 
+    { "name" : "Jill Stein", "party_code" : "Grn", "votes" : "48" }, 
+    { "name" : "Chase Oliver", "party_code" : "Lib", "votes" : "39" }, 
+    { "name" : "Claudia De la Cruz", "party_code" : "S&L", "votes" : "10" }, 
+    { "name" : "Robert &quot;Robby&quot; Wells", "party_code" : "Par", "votes" : "2" } ] },
+  { "name" : "Senator in Congress", "contest_number" : "2", "total_votes" : "9741", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Sheldon Whitehouse", "party_code" : "DEM", "votes" : "6985" }, 
+    { "name" : "REP Patricia Morgan", "party_code" : "REP", "votes" : "2734" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "22" } ] },
+  { "name" : "Representative in Congress District 1", "contest_number" : "3", "total_votes" : "9474", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Gabriel Amo", "party_code" : "DEM", "votes" : "6711" }, 
+    { "name" : "REP Allen R. Waters", "party_code" : "REP", "votes" : "2369" }, 
+    { "name" : "Ind C. D. Reynolds", "party_code" : "Ind", "votes" : "372" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "22" } ] },
+  { "name" : "Senator in General Assembly District 12", "contest_number" : "16", "total_votes" : "1003", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Louis DiPalma", "party_code" : "DEM", "votes" : "970" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "33" } ] },
+  { "name" : "Senator in General Assembly District 13", "contest_number" : "17", "total_votes" : "8139", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Dawn Euer", "party_code" : "DEM", "votes" : "5799" }, 
+    { "name" : "REP David A. Quiroa", "party_code" : "REP", "votes" : "2321" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "19" } ] },
+  { "name" : "Representative in General Assembly District 73", "contest_number" : "115", "total_votes" : "3018", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Marvin L. Abney", "party_code" : "DEM", "votes" : "2923" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "95" } ] },
+  { "name" : "Representative in General Assembly District 75", "contest_number" : "117", "total_votes" : "4670", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Lauren H. Carson", "party_code" : "DEM", "votes" : "4545" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "125" } ] },
+  { "name" : "Non-Partisan Council-At-Large City of Newport", "contest_number" : "237", "total_votes" : "26564", "votes_allowed" : "4", "candidates" : [
+    { "name" : "Charles M. Holder, Jr.", "party_code" : "NON", "votes" : "4757" }, 
+    { "name" : "Stephanie Smyth", "party_code" : "NON", "votes" : "4609" }, 
+    { "name" : "Xaykham Rexford Khamsyvoravong", "party_code" : "NON", "votes" : "4446" }, 
+    { "name" : "Jeanne-Marie Napolitano", "party_code" : "NON", "votes" : "3843" }, 
+    { "name" : "John M. Walker", "party_code" : "NON", "votes" : "3259" }, 
+    { "name" : "Mark D. Aramli", "party_code" : "NON", "votes" : "3102" }, 
+    { "name" : "Ian Billings Martins", "party_code" : "NON", "votes" : "2409" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "139" } ] },
+  { "name" : "Non-Partisan Council Newport Ward 1", "contest_number" : "238", "total_votes" : "2162", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Ellen M. Pinnock", "party_code" : "NON", "votes" : "1095" }, 
+    { "name" : "Hugo J. DeAscentis, Jr.", "party_code" : "NON", "votes" : "1050" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "17" } ] },
+  { "name" : "Non-Partisan Council Newport Ward 2", "contest_number" : "239", "total_votes" : "3320", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Lynn Underwood Ceglie", "party_code" : "NON", "votes" : "1717" }, 
+    { "name" : "Matthew J. Grant", "party_code" : "NON", "votes" : "1593" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "10" } ] },
+  { "name" : "Non-Partisan Council Newport Ward 3", "contest_number" : "240", "total_votes" : "2315", "votes_allowed" : "1", "candidates" : [
+    { "name" : "David R. Carlin, III", "party_code" : "NON", "votes" : "2259" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "56" } ] },
+  { "name" : "Non-Partisan School Committee CITY OF NEWPORT", "contest_number" : "241", "total_votes" : "33661", "votes_allowed" : "7", "candidates" : [
+    { "name" : "Elizabeth Cullen", "party_code" : "NON", "votes" : "3633" }, 
+    { "name" : "Stephanie Winslow", "party_code" : "NON", "votes" : "3595" }, 
+    { "name" : "Rebecca Bolan", "party_code" : "NON", "votes" : "3318" }, 
+    { "name" : "James A. Dring", "party_code" : "NON", "votes" : "3285" }, 
+    { "name" : "Robert J. Leary", "party_code" : "NON", "votes" : "3214" }, 
+    { "name" : "Sandra J. Flowers", "party_code" : "NON", "votes" : "3165" }, 
+    { "name" : "Robert B. Power", "party_code" : "NON", "votes" : "2978" }, 
+    { "name" : "Penelope Billington Hunt", "party_code" : "NON", "votes" : "2950" }, 
+    { "name" : "Molly Kapstein Cote", "party_code" : "NON", "votes" : "2884" }, 
+    { "name" : "Kendra Wilson Muenter", "party_code" : "NON", "votes" : "2384" }, 
+    { "name" : "Loretta Burke", "party_code" : "NON", "votes" : "2130" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "125" } ] },
+  { "name" : "1. CONSTITUTIONAL CONVENTION", "contest_number" : "328", "total_votes" : "8988", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "5648" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "3340" } ] },
+  { "name" : "2. HIGHER EDUCATION FACILITIES - $160,500,000", "contest_number" : "329", "total_votes" : "9304", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "6017" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3287" } ] },
+  { "name" : "3. HOUSING AND COMMUNITY OPPORTUNITY - $120,000,000", "contest_number" : "330", "total_votes" : "9343", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "6817" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2526" } ] },
+  { "name" : "4. GREEN ECONOMY BONDS - $53,000,000", "contest_number" : "331", "total_votes" : "9360", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "7141" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2219" } ] },
+  { "name" : "5. CULTURAL ARTS AND ECONOMY GRANT PROGRAM - $10,000,000", "contest_number" : "332", "total_votes" : "9335", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "6138" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3197" } ] },
+  { "name" : "6. MUNICIPAL FACILITY UPGRADES $98,500,000", "contest_number" : "408", "total_votes" : "9396", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "6753" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2643" }
+  ]}
+]}

@@ -1,0 +1,70 @@
+{ "election_name" : "General Election", "election_date" : "November 08, 2022", "last_updated" : "November 22, 2022 02:54 PM", "precinct_count" : "6", "precincts_reporting" : "6", "contests" : [
+  { "name" : "Representative in Congress District 1", "contest_number" : "1", "total_votes" : "8100", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM David N. Cicilline", "party_code" : "DEM", "votes" : "5589" }, 
+    { "name" : "REP Allen R. Waters", "party_code" : "REP", "votes" : "2486" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "25" } ] },
+  { "name" : "Governor", "contest_number" : "3", "total_votes" : "8116", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Daniel J. McKee", "party_code" : "DEM", "votes" : "5461" }, 
+    { "name" : "REP Ashley Marie Kalus", "party_code" : "REP", "votes" : "2333" }, 
+    { "name" : "Ind Zachary Baker Hurwitz", "party_code" : "Ind", "votes" : "124" }, 
+    { "name" : "Lib Elijah J. Gizzarelli", "party_code" : "Lib", "votes" : "83" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "59" }, 
+    { "name" : "Ind Paul A. Rianna, Jr.", "party_code" : "Ind", "votes" : "56" } ] },
+  { "name" : "Lieutenant Governor", "contest_number" : "4", "total_votes" : "8029", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Sabina Matos", "party_code" : "DEM", "votes" : "4807" }, 
+    { "name" : "REP Aaron C. Guckian", "party_code" : "REP", "votes" : "2729" }, 
+    { "name" : "Ind Ross K. McCurdy", "party_code" : "Ind", "votes" : "472" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "21" } ] },
+  { "name" : "Secretary of State", "contest_number" : "5", "total_votes" : "7998", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Gregg Amore", "party_code" : "DEM", "votes" : "5519" }, 
+    { "name" : "REP Pat V. Cortellessa", "party_code" : "REP", "votes" : "2469" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "10" } ] },
+  { "name" : "Attorney General", "contest_number" : "6", "total_votes" : "8041", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Peter F. Neronha", "party_code" : "DEM", "votes" : "5623" }, 
+    { "name" : "REP Charles C. Calenda", "party_code" : "REP", "votes" : "2406" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "12" } ] },
+  { "name" : "General Treasurer", "contest_number" : "7", "total_votes" : "7970", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM James A. Diossa", "party_code" : "DEM", "votes" : "4833" }, 
+    { "name" : "REP James L. Lathrop", "party_code" : "REP", "votes" : "3122" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "15" } ] },
+  { "name" : "Senator in General Assembly District 32", "contest_number" : "39", "total_votes" : "8022", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Pamela J. Lauria", "party_code" : "DEM", "votes" : "5199" }, 
+    { "name" : "REP Rhonda Holmes", "party_code" : "REP", "votes" : "2799" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "24" } ] },
+  { "name" : "Representative in General Assembly District 66", "contest_number" : "111", "total_votes" : "4057", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Jennifer Smith Boylan", "party_code" : "DEM", "votes" : "2343" }, 
+    { "name" : "Ind Samuel R. Read", "party_code" : "Ind", "votes" : "1699" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "15" } ] },
+  { "name" : "Representative in General Assembly District 67", "contest_number" : "112", "total_votes" : "3917", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Jason P. Knight", "party_code" : "DEM", "votes" : "2518" }, 
+    { "name" : "REP Scott W. Fuller", "party_code" : "REP", "votes" : "1393" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "6" } ] },
+  { "name" : "Moderator Town of Barrington", "contest_number" : "121", "total_votes" : "6584", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Richard F. Staples, Jr.", "party_code" : "DEM", "votes" : "6283" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "301" } ] },
+  { "name" : "Town Council Town of Barrington", "contest_number" : "122", "total_votes" : "14513", "votes_allowed" : "2", "candidates" : [
+    { "name" : "DEM Kathleen R. Berard", "party_code" : "DEM", "votes" : "4848" }, 
+    { "name" : "DEM Braxton Howard Medlin", "party_code" : "DEM", "votes" : "3796" }, 
+    { "name" : "REP Raymond G. Clark, Jr.", "party_code" : "REP", "votes" : "3119" }, 
+    { "name" : "REP Jarrod A. Ryan", "party_code" : "REP", "votes" : "2719" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "31" } ] },
+  { "name" : "School Committee Town of Barrington", "contest_number" : "123", "total_votes" : "14738", "votes_allowed" : "2", "candidates" : [
+    { "name" : "Ind Thomas J. Peck", "party_code" : "Ind", "votes" : "4507" }, 
+    { "name" : "Ind William F. Bell, Jr.", "party_code" : "Ind", "votes" : "4373" }, 
+    { "name" : "DEM Margaret Reid", "party_code" : "DEM", "votes" : "3243" }, 
+    { "name" : "DEM Hakan Rudy Seber", "party_code" : "DEM", "votes" : "2577" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "38" } ] },
+  { "name" : "1. URI NARRAGANSETT BAY CAMPUS - $100,000,000", "contest_number" : "346", "total_votes" : "8004", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "5255" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2749" } ] },
+  { "name" : "2. RHODE ISLAND SCHOOL BUILDINGS - $250,000,000", "contest_number" : "347", "total_votes" : "8048", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "6266" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1782" } ] },
+  { "name" : "3. GREEN ECONOMY BONDS - $50,000,000", "contest_number" : "348", "total_votes" : "8026", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "5999" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2027" } ] },
+  { "name" : "4. RI CANNABIS ACT", "contest_number" : "349", "total_votes" : "7955", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "4214" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "3741" }
+  ]}
+]}

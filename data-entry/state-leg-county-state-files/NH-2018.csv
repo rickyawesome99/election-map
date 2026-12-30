@@ -1,0 +1,751 @@
+race_id,round,county_fips,candidate,slot,votes,source
+2018-NH-state_house-BE1,general,33001,Harry Viens,R,923,klarner_slers
+2018-NH-state_house-BE1,general,33001,Ruth Gulick,D,788,klarner_slers
+2018-NH-state_house-BE2,general,33001,Deanna Jurius,R,3337,klarner_slers
+2018-NH-state_house-BE2,general,33001,Diane Hanley,D,2941,klarner_slers
+2018-NH-state_house-BE2,general,33001,Dorothy Piquado,D,2826,klarner_slers
+2018-NH-state_house-BE2,general,33001,Eliza Leadbeater,O,808,klarner_slers
+2018-NH-state_house-BE2,general,33001,Glen Aldrich,R,3324,klarner_slers
+2018-NH-state_house-BE2,general,33001,Harry H. Bean,R,3331,klarner_slers
+2018-NH-state_house-BE2,general,33001,Jonathan D. MacKie,R,3143,klarner_slers
+2018-NH-state_house-BE2,general,33001,Rosemary Uicker,D,2830,klarner_slers
+2018-NH-state_house-BE2,general,33001,Stephen McBrian,D,2436,klarner_slers
+2018-NH-state_house-BE3,general,33001,Carlos Cardona,D,2344,klarner_slers
+2018-NH-state_house-BE3,general,33001,David Huot,D,2875,klarner_slers
+2018-NH-state_house-BE3,general,33001,Frank Tilton,R,3002,klarner_slers
+2018-NH-state_house-BE3,general,33001,Gail Ober,D,2586,klarner_slers
+2018-NH-state_house-BE3,general,33001,Hans R. Larsson,R,2504,klarner_slers
+2018-NH-state_house-BE3,general,33001,Peter J. Spanos,R,3000,klarner_slers
+2018-NH-state_house-BE3,general,33001,Philip Spagnuolo Jr.,D,2542,klarner_slers
+2018-NH-state_house-BE3,general,33001,Richard B. Beaudoin,R,2587,klarner_slers
+2018-NH-state_house-BE4,general,33001,Charles E. Mitchell,D,1184,klarner_slers
+2018-NH-state_house-BE4,general,33001,Dennis H. Fields,R,1422,klarner_slers
+2018-NH-state_house-BE4,general,33001,Stanley H. Robinson,D,1200,klarner_slers
+2018-NH-state_house-BE4,general,33001,Timothy Lang Sr.,R,1380,klarner_slers
+2018-NH-state_house-BE5,general,33001,Betty Ann Abbott,D,1621,klarner_slers
+2018-NH-state_house-BE5,general,33001,George Feeney,R,2512,klarner_slers
+2018-NH-state_house-BE5,general,33001,Michelle J. Carter,D,1463,klarner_slers
+2018-NH-state_house-BE5,general,33001,Peter Varney,R,2404,klarner_slers
+2018-NH-state_house-BE6,general,33001,George Condode-Metraky,D,828,klarner_slers
+2018-NH-state_house-BE6,general,33001,John R. Plumer,R,1442,klarner_slers
+2018-NH-state_house-BE6,general,33001,Justin D. Borden,D,1004,klarner_slers
+2018-NH-state_house-BE6,general,33001,Mike Sylvia,R,1418,klarner_slers
+2018-NH-state_house-BE7,general,33001,Barbara Comtois,R,1078,klarner_slers
+2018-NH-state_house-BE7,general,33001,Katherine Preston,D,872,klarner_slers
+2018-NH-state_house-BE8,general,33001,Raymond Howard Jr.,R,3670,klarner_slers
+2018-NH-state_house-BE8,general,33001,Ruth Larson,D,2600,klarner_slers
+2018-NH-state_house-BE9,general,33001,Charlie St Clair,D,4368,klarner_slers
+2018-NH-state_house-BE9,general,33001,Steven Whalley,R,4331,klarner_slers
+2018-NH-state_house-CA1,general,33003,Anita Burroughs,D,1281,klarner_slers
+2018-NH-state_house-CA1,general,33003,Gene G. Chandler,R,1074,klarner_slers
+2018-NH-state_house-CA2,general,33003,Frank McCarthy,R,1696,klarner_slers
+2018-NH-state_house-CA2,general,33003,Harrison Kanzler,D,2304,klarner_slers
+2018-NH-state_house-CA2,general,33003,Karen C. Umberger,R,1809,klarner_slers
+2018-NH-state_house-CA2,general,33003,Stephen L. Woodcock,D,2187,klarner_slers
+2018-NH-state_house-CA2,general,33003,Tom Buco,D,2323,klarner_slers
+2018-NH-state_house-CA2,general,33003,William Cuccio,R,1400,klarner_slers
+2018-NH-state_house-CA3,general,33003,Jerry Knirk,D,1911,klarner_slers
+2018-NH-state_house-CA3,general,33003,Mark E. McConkey,R,1677,klarner_slers
+2018-NH-state_house-CA3,general,33003,Susan Ticehurst,D,1861,klarner_slers
+2018-NH-state_house-CA4,general,33003,Caroline Nesbitt,D,2004,klarner_slers
+2018-NH-state_house-CA4,general,33003,Glenn Cordelli,R,2504,klarner_slers
+2018-NH-state_house-CA4,general,33003,John A. Morrissey,D,1938,klarner_slers
+2018-NH-state_house-CA4,general,33003,Karel A. Crawford,R,2479,klarner_slers
+2018-NH-state_house-CA5,general,33003,Bill Nelson,R,2407,klarner_slers
+2018-NH-state_house-CA5,general,33003,Ed Comeau,R,2388,klarner_slers
+2018-NH-state_house-CA5,general,33003,Knute Ogren,D,1506,klarner_slers
+2018-NH-state_house-CA5,general,33003,Lino M. Avellani,R,2404,klarner_slers
+2018-NH-state_house-CA5,general,33003,Patricia Pustell,D,1530,klarner_slers
+2018-NH-state_house-CA5,general,33003,Theresa Swanick,D,1642,klarner_slers
+2018-NH-state_house-CA6,general,33003,David W. Owen,D,1554,klarner_slers
+2018-NH-state_house-CA6,general,33003,Edith Desmarais,D,1738,klarner_slers
+2018-NH-state_house-CA6,general,33003,John T. MacDonald,R,1859,klarner_slers
+2018-NH-state_house-CA6,general,33003,Matthew Plache,R,1647,klarner_slers
+2018-NH-state_house-CA7,general,33003,Ed Butler,D,6317,klarner_slers
+2018-NH-state_house-CA7,general,33003,Joseph N. Mosca,R,3990,klarner_slers
+2018-NH-state_house-CA8,general,33003,Richard T. Stuart,D,3712,klarner_slers
+2018-NH-state_house-CA8,general,33003,William M. Marsh,R,5624,klarner_slers
+2018-NH-state_house-CH1,general,33005,Cathryn Harvey,D,3369,klarner_slers
+2018-NH-state_house-CH1,general,33005,Kate Day,R,2336,klarner_slers
+2018-NH-state_house-CH1,general,33005,Lucy McVitty Weber,D,3358,klarner_slers
+2018-NH-state_house-CH1,general,33005,Michael D. Abbott,D,3458,klarner_slers
+2018-NH-state_house-CH1,general,33005,Paul Berch,D,3270,klarner_slers
+2018-NH-state_house-CH10,general,33005,Ed Bryans,R,633,klarner_slers
+2018-NH-state_house-CH10,general,33005,Sandy Swinburne,D,1020,klarner_slers
+2018-NH-state_house-CH11,general,33005,John B. Hunt,R,1947,klarner_slers
+2018-NH-state_house-CH11,general,33005,John Oday,R,1684,klarner_slers
+2018-NH-state_house-CH11,general,33005,Patricia Martin,D,1449,klarner_slers
+2018-NH-state_house-CH11,general,33005,Susan S. Silverman,D,1439,klarner_slers
+2018-NH-state_house-CH12,general,33005,Barry Faulkner,D,1561,klarner_slers
+2018-NH-state_house-CH12,general,33005,David A. Pierce,R,1358,klarner_slers
+2018-NH-state_house-CH12,general,33005,Jennie Gomarlo,D,1811,klarner_slers
+2018-NH-state_house-CH12,general,33005,Jim McConnell,R,1518,klarner_slers
+2018-NH-state_house-CH13,general,33005,Chester Lapointe II,R,538,klarner_slers
+2018-NH-state_house-CH13,general,33005,Henry A. L. Parkhurst,D,763,klarner_slers
+2018-NH-state_house-CH14,general,33005,Craig R. Thompson,D,3671,klarner_slers
+2018-NH-state_house-CH14,general,33005,Franklin W. Sterling Jr.,R,3550,klarner_slers
+2018-NH-state_house-CH15,general,33005,Bruce L. Tatro,D,3579,klarner_slers
+2018-NH-state_house-CH15,general,33005,Stephen K. Malone,R,2674,klarner_slers
+2018-NH-state_house-CH16,general,33005,Darryl W. Perry,O,1034,klarner_slers
+2018-NH-state_house-CH16,general,33005,Joe Schapiro,D,6200,klarner_slers
+2018-NH-state_house-CH16,general,33005,William A. Pearson,D,5805,klarner_slers
+2018-NH-state_house-CH2,general,33005,Anne Cartwright,R,716,klarner_slers
+2018-NH-state_house-CH2,general,33005,John E. Mann,D,908,klarner_slers
+2018-NH-state_house-CH3,general,33005,Daniel Adams Eaton,D,916,klarner_slers
+2018-NH-state_house-CH3,general,33005,Robert Darcy,R,690,klarner_slers
+2018-NH-state_house-CH4,general,33005,David Crawford,O,173,klarner_slers
+2018-NH-state_house-CH4,general,33005,David Morrill,D,974,klarner_slers
+2018-NH-state_house-CH5,general,33005,John Bordenet,D,1475,klarner_slers
+2018-NH-state_house-CH6,general,33005,David R. Meader,D,1391,klarner_slers
+2018-NH-state_house-CH7,general,33005,Robert Call,O,244,klarner_slers
+2018-NH-state_house-CH7,general,33005,Sparky von Plinsky,D,1398,klarner_slers
+2018-NH-state_house-CH8,general,33005,Donovan Fenton,D,1576,klarner_slers
+2018-NH-state_house-CH8,general,33005,John Therriault,R,661,klarner_slers
+2018-NH-state_house-CH9,general,33005,Christopher Mazerall,R,1498,klarner_slers
+2018-NH-state_house-CH9,general,33005,Douglas Ley,D,2096,klarner_slers
+2018-NH-state_house-CH9,general,33005,Richard Ames,D,2255,klarner_slers
+2018-NH-state_house-CO1,general,33007,John Fothergill,R,1501,klarner_slers
+2018-NH-state_house-CO1,general,33007,Michael Furbush,R,1191,klarner_slers
+2018-NH-state_house-CO2,general,33007,Wayne Moynihan,D,1026,klarner_slers
+2018-NH-state_house-CO3,general,33007,Gaston Gingues,R,749,klarner_slers
+2018-NH-state_house-CO3,general,33007,Henry Noel,D,1474,klarner_slers
+2018-NH-state_house-CO3,general,33007,Larry L. Laflamme,D,1638,klarner_slers
+2018-NH-state_house-CO3,general,33007,Robert Theberge,R,1290,klarner_slers
+2018-NH-state_house-CO3,general,33007,Stuart Light,O,191,klarner_slers
+2018-NH-state_house-CO3,general,33007,Yvonne Thomas,D,1523,klarner_slers
+2018-NH-state_house-CO4,general,33007,Herb Richardson,D,782,klarner_slers
+2018-NH-state_house-CO4,general,33007,Kevin Craig,R,786,klarner_slers
+2018-NH-state_house-CO5,general,33007,Edith Tucker,D,1300,klarner_slers
+2018-NH-state_house-CO6,general,33007,William A. Hatch,D,893,klarner_slers
+2018-NH-state_house-CO7,general,33007,Cathleen A. Fountain,D,2347,klarner_slers
+2018-NH-state_house-CO7,general,33007,Troy Merner,R,2672,klarner_slers
+2018-NH-state_house-GR1,general,33009,Calvin Beaulier,R,1222,klarner_slers
+2018-NH-state_house-GR1,general,33009,Erin T. Hennessey,R,1729,klarner_slers
+2018-NH-state_house-GR1,general,33009,Jan G. Edick,D,1412,klarner_slers
+2018-NH-state_house-GR1,general,33009,Linda Massimilla,D,1882,klarner_slers
+2018-NH-state_house-GR10,general,33009,Roger W. Dontonville,D,1421,klarner_slers
+2018-NH-state_house-GR11,general,33009,Roy Russell,R,927,klarner_slers
+2018-NH-state_house-GR11,general,33009,Timothy Josephson,D,1042,klarner_slers
+2018-NH-state_house-GR12,general,33009,Baronet H. W. Harrington,R,1152,klarner_slers
+2018-NH-state_house-GR12,general,33009,Garrett Muscatel,D,5582,klarner_slers
+2018-NH-state_house-GR12,general,33009,Mary Jane Mulligan,D,5155,klarner_slers
+2018-NH-state_house-GR12,general,33009,Polly Kent Campion,D,5699,klarner_slers
+2018-NH-state_house-GR12,general,33009,Sharon Nordgren,D,5712,klarner_slers
+2018-NH-state_house-GR13,general,33009,George Sykes,D,4328,klarner_slers
+2018-NH-state_house-GR13,general,33009,Laurel Stavis,D,4318,klarner_slers
+2018-NH-state_house-GR13,general,33009,Michael Balog,R,1636,klarner_slers
+2018-NH-state_house-GR13,general,33009,Richard M. Abel,D,4202,klarner_slers
+2018-NH-state_house-GR13,general,33009,Susan W. Almy,D,4422,klarner_slers
+2018-NH-state_house-GR14,general,33009,Dennis Wagner,R,2515,klarner_slers
+2018-NH-state_house-GR14,general,33009,Elaine H. French,D,2915,klarner_slers
+2018-NH-state_house-GR15,general,33009,Denny Ruprecht,D,2127,klarner_slers
+2018-NH-state_house-GR15,general,33009,Rebecca Bailey,R,1737,klarner_slers
+2018-NH-state_house-GR16,general,33009,Francesca Diggs,D,2192,klarner_slers
+2018-NH-state_house-GR16,general,33009,Linda Luhtala,R,2000,klarner_slers
+2018-NH-state_house-GR17,general,33009,Joshua Adjutant,D,3089,klarner_slers
+2018-NH-state_house-GR17,general,33009,Stephen Darrow,R,2782,klarner_slers
+2018-NH-state_house-GR2,general,33009,Robert A. Peraino,R,963,klarner_slers
+2018-NH-state_house-GR2,general,33009,Timothy Egan,D,1208,klarner_slers
+2018-NH-state_house-GR3,general,33009,Ben Hight,R,1009,klarner_slers
+2018-NH-state_house-GR3,general,33009,Susan Ford,D,1238,klarner_slers
+2018-NH-state_house-GR4,general,33009,Rick M. Ladd,R,1186,klarner_slers
+2018-NH-state_house-GR5,general,33009,Bonnie Ham,R,735,klarner_slers
+2018-NH-state_house-GR5,general,33009,Jerry M. Stringham,D,749,klarner_slers
+2018-NH-state_house-GR6,general,33009,Gail Sanborn,R,1095,klarner_slers
+2018-NH-state_house-GR6,general,33009,Kevin G. Maes,D,1174,klarner_slers
+2018-NH-state_house-GR7,general,33009,Richard Osborne,D,809,klarner_slers
+2018-NH-state_house-GR7,general,33009,Tiffany Johnson,R,735,klarner_slers
+2018-NH-state_house-GR8,general,33009,David L. Nash,R,1291,klarner_slers
+2018-NH-state_house-GR8,general,33009,Hank Marquis,R,1146,klarner_slers
+2018-NH-state_house-GR8,general,33009,Joyce Weston,D,2360,klarner_slers
+2018-NH-state_house-GR8,general,33009,Lynn Durham,R,1309,klarner_slers
+2018-NH-state_house-GR8,general,33009,Sallie Fellows,D,2447,klarner_slers
+2018-NH-state_house-GR8,general,33009,Suzanne Smith,D,2528,klarner_slers
+2018-NH-state_house-GR9,general,33009,Catherine Mulholland,D,1558,klarner_slers
+2018-NH-state_house-GR9,general,33009,John Babiarz,O,175,klarner_slers
+2018-NH-state_house-GR9,general,33009,Ned Gordon,R,2386,klarner_slers
+2018-NH-state_house-GR9,general,33009,Rosalie T. Babiarz,O,113,klarner_slers
+2018-NH-state_house-GR9,general,33009,Tejasinha Sivalingam,D,1054,klarner_slers
+2018-NH-state_house-GR9,general,33009,Vincent Paul Migliore,R,1723,klarner_slers
+2018-NH-state_house-HI1,general,33011,Jim Fedolfi,R,1745,klarner_slers
+2018-NH-state_house-HI1,general,33011,Keith T. Cobbett,O,365,klarner_slers
+2018-NH-state_house-HI1,general,33011,Marjorie Porter,D,1676,klarner_slers
+2018-NH-state_house-HI1,general,33011,Richard D. McNamara,D,1536,klarner_slers
+2018-NH-state_house-HI10,general,33011,Daniel Heck,R,602,klarner_slers
+2018-NH-state_house-HI10,general,33011,Holly Beene Seal,R,581,klarner_slers
+2018-NH-state_house-HI10,general,33011,Jean Leniol Jeudy,D,1341,klarner_slers
+2018-NH-state_house-HI10,general,33011,Nicholas M. Goroff,O,118,klarner_slers
+2018-NH-state_house-HI10,general,33011,Pat Long,D,1404,klarner_slers
+2018-NH-state_house-HI11,general,33011,Donald J. Bouchard,D,1268,klarner_slers
+2018-NH-state_house-HI11,general,33011,Jean Mathieu,R,888,klarner_slers
+2018-NH-state_house-HI11,general,33011,Michael Leviss,R,739,klarner_slers
+2018-NH-state_house-HI11,general,33011,Nicole Klein,D,1294,klarner_slers
+2018-NH-state_house-HI12,general,33011,Amanda Bouldin,D,1067,klarner_slers
+2018-NH-state_house-HI12,general,33011,Andrew Bouldin,D,944,klarner_slers
+2018-NH-state_house-HI12,general,33011,Lisa M. Freeman,R,727,klarner_slers
+2018-NH-state_house-HI13,general,33011,Kathy J. Desjardin,D,1793,klarner_slers
+2018-NH-state_house-HI13,general,33011,Kirk D. McConville,R,1557,klarner_slers
+2018-NH-state_house-HI13,general,33011,Larry G. Gagne,R,1771,klarner_slers
+2018-NH-state_house-HI13,general,33011,Peter J. MacOne,D,1627,klarner_slers
+2018-NH-state_house-HI14,general,33011,Andreas W. Reif,R,992,klarner_slers
+2018-NH-state_house-HI14,general,33011,Mary C. Freitas,D,1439,klarner_slers
+2018-NH-state_house-HI14,general,33011,Mary Heath,D,1381,klarner_slers
+2018-NH-state_house-HI14,general,33011,Roland A. Six,R,953,klarner_slers
+2018-NH-state_house-HI15,general,33011,Angel C. Brisson,R,1516,klarner_slers
+2018-NH-state_house-HI15,general,33011,Erika Connors,D,1932,klarner_slers
+2018-NH-state_house-HI15,general,33011,Mark Warden,R,1798,klarner_slers
+2018-NH-state_house-HI15,general,33011,Ryan M. Curran,D,1484,klarner_slers
+2018-NH-state_house-HI16,general,33011,Barbara Shaw,D,1616,klarner_slers
+2018-NH-state_house-HI16,general,33011,Joshua Query,D,1292,klarner_slers
+2018-NH-state_house-HI16,general,33011,Thomas M. Robert,R,1169,klarner_slers
+2018-NH-state_house-HI16,general,33011,Victoria Sullivan,R,1218,klarner_slers
+2018-NH-state_house-HI17,general,33011,Dan Garthwaite,R,1224,klarner_slers
+2018-NH-state_house-HI17,general,33011,Heidi Hamer,D,1574,klarner_slers
+2018-NH-state_house-HI17,general,33011,Tammy Simmons,R,1235,klarner_slers
+2018-NH-state_house-HI17,general,33011,Timothy Smith,D,1369,klarner_slers
+2018-NH-state_house-HI18,general,33011,Brittany Ping,R,822,klarner_slers
+2018-NH-state_house-HI18,general,33011,Joshua Holmes,R,817,klarner_slers
+2018-NH-state_house-HI18,general,33011,Patricia Cornell,D,1260,klarner_slers
+2018-NH-state_house-HI18,general,33011,Willis Griffith,D,1121,klarner_slers
+2018-NH-state_house-HI19,general,33011,Bob Backus,D,1726,klarner_slers
+2018-NH-state_house-HI19,general,33011,Dick Marston,R,1311,klarner_slers
+2018-NH-state_house-HI19,general,33011,Kendall Snow,D,1650,klarner_slers
+2018-NH-state_house-HI19,general,33011,Patrick Sweeney,R,1346,klarner_slers
+2018-NH-state_house-HI2,general,33011,Aaron R. Gill,D,1883,klarner_slers
+2018-NH-state_house-HI2,general,33011,Gary S. Hopper,R,2019,klarner_slers
+2018-NH-state_house-HI2,general,33011,Jp Marzullo,R,1912,klarner_slers
+2018-NH-state_house-HI2,general,33011,Keith Erf,R,2236,klarner_slers
+2018-NH-state_house-HI2,general,33011,Lisa M. Wilber,O,755,klarner_slers
+2018-NH-state_house-HI2,general,33011,Rachel Cisto,D,1385,klarner_slers
+2018-NH-state_house-HI2,general,33011,Rebecca Mitchell,D,1408,klarner_slers
+2018-NH-state_house-HI20,general,33011,Daniel Westervelt,D,1419,klarner_slers
+2018-NH-state_house-HI20,general,33011,Geoffrey Westervelt,D,1220,klarner_slers
+2018-NH-state_house-HI20,general,33011,Ralph G. Boehm,R,1945,klarner_slers
+2018-NH-state_house-HI20,general,33011,Rich Lascelles,R,2088,klarner_slers
+2018-NH-state_house-HI21,general,33011,Bob Lheureux,R,5698,klarner_slers
+2018-NH-state_house-HI21,general,33011,Brenda E. Grady,D,5040,klarner_slers
+2018-NH-state_house-HI21,general,33011,Brian Stisser,D,4475,klarner_slers
+2018-NH-state_house-HI21,general,33011,Chuck Mower,D,4770,klarner_slers
+2018-NH-state_house-HI21,general,33011,Dick Barry,R,5327,klarner_slers
+2018-NH-state_house-HI21,general,33011,Dick Hinch,R,5304,klarner_slers
+2018-NH-state_house-HI21,general,33011,Jack Balcom,R,4990,klarner_slers
+2018-NH-state_house-HI21,general,33011,Jeanine Notter,R,5405,klarner_slers
+2018-NH-state_house-HI21,general,33011,John James Washburn,R,4711,klarner_slers
+2018-NH-state_house-HI21,general,33011,Kathryn Stack,D,5110,klarner_slers
+2018-NH-state_house-HI21,general,33011,Keith A. Jeffery,R,4769,klarner_slers
+2018-NH-state_house-HI21,general,33011,Kim Kojak,D,4817,klarner_slers
+2018-NH-state_house-HI21,general,33011,Lindsay Tausch,R,5003,klarner_slers
+2018-NH-state_house-HI21,general,33011,Nancy A. Murphy,D,5414,klarner_slers
+2018-NH-state_house-HI21,general,33011,Rosemarie Rung,D,5440,klarner_slers
+2018-NH-state_house-HI21,general,33011,Wendy Thomas,D,5294,klarner_slers
+2018-NH-state_house-HI22,general,33011,Daniel T. Veilleux,D,2859,klarner_slers
+2018-NH-state_house-HI22,general,33011,Julie Radhakrishnan,D,2999,klarner_slers
+2018-NH-state_house-HI22,general,33011,Megan A. Murray,D,3243,klarner_slers
+2018-NH-state_house-HI22,general,33011,Peter T. Hansen,R,2726,klarner_slers
+2018-NH-state_house-HI22,general,33011,Reed Panasiti,R,2872,klarner_slers
+2018-NH-state_house-HI22,general,33011,Scott Courtemanche,R,2521,klarner_slers
+2018-NH-state_house-HI23,general,33011,Carolyn Halstead,R,2655,klarner_slers
+2018-NH-state_house-HI23,general,33011,Charlie Burns,R,2745,klarner_slers
+2018-NH-state_house-HI23,general,33011,Joelle Martin,D,3310,klarner_slers
+2018-NH-state_house-HI23,general,33011,John A. Frazier,D,2721,klarner_slers
+2018-NH-state_house-HI23,general,33011,John Yule,R,2551,klarner_slers
+2018-NH-state_house-HI23,general,33011,Michael E. Thornton,R,2558,klarner_slers
+2018-NH-state_house-HI23,general,33011,Paul Dargie,D,3110,klarner_slers
+2018-NH-state_house-HI23,general,33011,Peter Petrigno,D,3106,klarner_slers
+2018-NH-state_house-HI24,general,33011,Ivy Vann,D,2232,klarner_slers
+2018-NH-state_house-HI24,general,33011,Peter R. Leishman,D,2332,klarner_slers
+2018-NH-state_house-HI25,general,33011,Laura Lynch,D,1128,klarner_slers
+2018-NH-state_house-HI25,general,33011,Lisa D. Beaudoin,D,1106,klarner_slers
+2018-NH-state_house-HI25,general,33011,Paul Somero,R,1906,klarner_slers
+2018-NH-state_house-HI25,general,33011,Tim Merlino,R,1850,klarner_slers
+2018-NH-state_house-HI26,general,33011,Brett Hall,D,1546,klarner_slers
+2018-NH-state_house-HI26,general,33011,Brian Lee Rater,D,1441,klarner_slers
+2018-NH-state_house-HI26,general,33011,Jack B. Flanagan,R,1615,klarner_slers
+2018-NH-state_house-HI26,general,33011,John Lewicke,R,1540,klarner_slers
+2018-NH-state_house-HI27,general,33011,James H. Kelly,R,1924,klarner_slers
+2018-NH-state_house-HI27,general,33011,Jim Belanger,R,2075,klarner_slers
+2018-NH-state_house-HI27,general,33011,Michelle Stjohn,D,2147,klarner_slers
+2018-NH-state_house-HI27,general,33011,Tom Harris,D,1863,klarner_slers
+2018-NH-state_house-HI28,general,33011,Bruce Cohen,D,2057,klarner_slers
+2018-NH-state_house-HI28,general,33011,Carl W. Seidel,R,1809,klarner_slers
+2018-NH-state_house-HI28,general,33011,Elizabeth Ferreira,R,1921,klarner_slers
+2018-NH-state_house-HI28,general,33011,Jan Schmidt,D,2286,klarner_slers
+2018-NH-state_house-HI28,general,33011,Tom Lanzara,R,1929,klarner_slers
+2018-NH-state_house-HI28,general,33011,William Bordy,D,2119,klarner_slers
+2018-NH-state_house-HI29,general,33011,Michael A. Balboni,R,1294,klarner_slers
+2018-NH-state_house-HI29,general,33011,Michael McCarthy,D,1396,klarner_slers
+2018-NH-state_house-HI29,general,33011,Paul R. Bergeron,D,3082,klarner_slers
+2018-NH-state_house-HI29,general,33011,Ray Newman,D,1774,klarner_slers
+2018-NH-state_house-HI29,general,33011,Sue Newman,D,1928,klarner_slers
+2018-NH-state_house-HI3,general,33011,Dan Pickering,D,1331,klarner_slers
+2018-NH-state_house-HI3,general,33011,Tim Lord,R,1071,klarner_slers
+2018-NH-state_house-HI30,general,33011,Doris Hohensee,R,1119,klarner_slers
+2018-NH-state_house-HI30,general,33011,Lisa Scontsas,R,1305,klarner_slers
+2018-NH-state_house-HI30,general,33011,Mariellen J. MacKay,R,1165,klarner_slers
+2018-NH-state_house-HI30,general,33011,Patricia S. Klee,D,1943,klarner_slers
+2018-NH-state_house-HI30,general,33011,Sherry Dutzy,D,1861,klarner_slers
+2018-NH-state_house-HI30,general,33011,Suzanne Vail,D,1847,klarner_slers
+2018-NH-state_house-HI31,general,33011,David E. Cote,D,1329,klarner_slers
+2018-NH-state_house-HI31,general,33011,Fred E. Davis Jr.,D,1160,klarner_slers
+2018-NH-state_house-HI31,general,33011,Manny Espitia,D,1221,klarner_slers
+2018-NH-state_house-HI32,general,33011,Allison Nutting-Wong,D,2128,klarner_slers
+2018-NH-state_house-HI32,general,33011,Dan Toomey,D,2205,klarner_slers
+2018-NH-state_house-HI32,general,33011,Di Lothrop,R,1621,klarner_slers
+2018-NH-state_house-HI32,general,33011,Frank Moore,R,1692,klarner_slers
+2018-NH-state_house-HI32,general,33011,Michael P. Pedersen,D,2083,klarner_slers
+2018-NH-state_house-HI32,general,33011,Paula Johnson,R,1829,klarner_slers
+2018-NH-state_house-HI33,general,33011,Fran Nutter-Upham,D,1393,klarner_slers
+2018-NH-state_house-HI33,general,33011,Ken Gidge,D,1625,klarner_slers
+2018-NH-state_house-HI33,general,33011,Kevin Scully,R,1198,klarner_slers
+2018-NH-state_house-HI33,general,33011,Mark King,D,1449,klarner_slers
+2018-NH-state_house-HI34,general,33011,Catherine Sofikitis,D,1425,klarner_slers
+2018-NH-state_house-HI34,general,33011,Deb Stevens,D,1447,klarner_slers
+2018-NH-state_house-HI34,general,33011,Dee Hogan,R,1151,klarner_slers
+2018-NH-state_house-HI34,general,33011,Donald Whalen,R,1087,klarner_slers
+2018-NH-state_house-HI34,general,33011,Greg Indruk,D,1367,klarner_slers
+2018-NH-state_house-HI35,general,33011,Latha Mangipudi,D,2186,klarner_slers
+2018-NH-state_house-HI35,general,33011,Laura Damphousse Telerski,D,2215,klarner_slers
+2018-NH-state_house-HI35,general,33011,Michael Mader,R,1216,klarner_slers
+2018-NH-state_house-HI35,general,33011,Paul Hutsteiner,R,1222,klarner_slers
+2018-NH-state_house-HI35,general,33011,Peter Silva,R,1387,klarner_slers
+2018-NH-state_house-HI35,general,33011,Skip Cleaver,D,2032,klarner_slers
+2018-NH-state_house-HI36,general,33011,Bill Ohm,R,1597,klarner_slers
+2018-NH-state_house-HI36,general,33011,Iang Jeon,R,1292,klarner_slers
+2018-NH-state_house-HI36,general,33011,Linda Harriott-Gathright,D,2077,klarner_slers
+2018-NH-state_house-HI36,general,33011,Marty Jack,D,2039,klarner_slers
+2018-NH-state_house-HI36,general,33011,Michael B. Obrien Sr.,D,2100,klarner_slers
+2018-NH-state_house-HI36,general,33011,Paula Moran Desjardins,R,1471,klarner_slers
+2018-NH-state_house-HI37,general,33011,Alejandro Urrutia,D,4832,klarner_slers
+2018-NH-state_house-HI37,general,33011,Alicia Lekas,R,7101,klarner_slers
+2018-NH-state_house-HI37,general,33011,Andrew Prout,R,6819,klarner_slers
+2018-NH-state_house-HI37,general,33011,Andrew Renzullo,R,7224,klarner_slers
+2018-NH-state_house-HI37,general,33011,Barbara A. Blue,D,5203,klarner_slers
+2018-NH-state_house-HI37,general,33011,Bob Greene,R,7148,klarner_slers
+2018-NH-state_house-HI37,general,33011,Caleb Q. Dyer,O,1113,klarner_slers
+2018-NH-state_house-HI37,general,33011,David Hennessey,D,5003,klarner_slers
+2018-NH-state_house-HI37,general,33011,Grace Kennedy,D,5261,klarner_slers
+2018-NH-state_house-HI37,general,33011,Hal Lynde,D,4959,klarner_slers
+2018-NH-state_house-HI37,general,33011,Hershel Nunez,R,6722,klarner_slers
+2018-NH-state_house-HI37,general,33011,James R. Whittemore,R,6957,klarner_slers
+2018-NH-state_house-HI37,general,33011,Jordan G. Ulery,R,7057,klarner_slers
+2018-NH-state_house-HI37,general,33011,Kim Rice,R,7553,klarner_slers
+2018-NH-state_house-HI37,general,33011,Krysten Evans,D,5162,klarner_slers
+2018-NH-state_house-HI37,general,33011,Lana Paliy,D,4882,klarner_slers
+2018-NH-state_house-HI37,general,33011,Louis Alciere,O,758,klarner_slers
+2018-NH-state_house-HI37,general,33011,Lynne Ober,R,7827,klarner_slers
+2018-NH-state_house-HI37,general,33011,Michael R. Drouin,D,4722,klarner_slers
+2018-NH-state_house-HI37,general,33011,Nancy Brucker,D,5100,klarner_slers
+2018-NH-state_house-HI37,general,33011,Paul Moriarty,D,5209,klarner_slers
+2018-NH-state_house-HI37,general,33011,Robert S. Sherman,D,4967,klarner_slers
+2018-NH-state_house-HI37,general,33011,Russell Ober,R,7500,klarner_slers
+2018-NH-state_house-HI37,general,33011,Tony Lekas,R,6812,klarner_slers
+2018-NH-state_house-HI38,general,33011,Chris Balch,D,4970,klarner_slers
+2018-NH-state_house-HI38,general,33011,David Bedard,R,4518,klarner_slers
+2018-NH-state_house-HI38,general,33011,James Bosman,D,4784,klarner_slers
+2018-NH-state_house-HI38,general,33011,John J. Valera,R,4341,klarner_slers
+2018-NH-state_house-HI39,general,33011,Gary A. Evans,D,5120,klarner_slers
+2018-NH-state_house-HI39,general,33011,John A. Burt,R,6104,klarner_slers
+2018-NH-state_house-HI4,general,33011,Jennifer Bernet,D,2073,klarner_slers
+2018-NH-state_house-HI4,general,33011,Jim Kofalt,R,1804,klarner_slers
+2018-NH-state_house-HI4,general,33011,Kermit Williams,D,2001,klarner_slers
+2018-NH-state_house-HI4,general,33011,Ron Shattuck,R,1886,klarner_slers
+2018-NH-state_house-HI40,general,33011,Kat McGhee,D,7403,klarner_slers
+2018-NH-state_house-HI40,general,33011,Keith Ammon,R,6783,klarner_slers
+2018-NH-state_house-HI41,general,33011,Laurie Sanborn,R,8405,klarner_slers
+2018-NH-state_house-HI41,general,33011,Lisa Nash,D,8276,klarner_slers
+2018-NH-state_house-HI42,general,33011,Jacqueline Chretien,D,5884,klarner_slers
+2018-NH-state_house-HI42,general,33011,Joseph Lachance,R,3774,klarner_slers
+2018-NH-state_house-HI42,general,33011,Matt Wilhelm,D,5200,klarner_slers
+2018-NH-state_house-HI42,general,33011,Phillip Harris,R,3472,klarner_slers
+2018-NH-state_house-HI43,general,33011,Benjamin C. Baroody,D,5149,klarner_slers
+2018-NH-state_house-HI43,general,33011,Chris Herbert,D,5410,klarner_slers
+2018-NH-state_house-HI43,general,33011,Jason Hodgdon,R,3770,klarner_slers
+2018-NH-state_house-HI43,general,33011,Michael A. Garcia,R,3838,klarner_slers
+2018-NH-state_house-HI43,general,33011,Richard N. Komi,D,4517,klarner_slers
+2018-NH-state_house-HI43,general,33011,Ross W. Terrio,R,3868,klarner_slers
+2018-NH-state_house-HI44,general,33011,Candace Moulton,D,4237,klarner_slers
+2018-NH-state_house-HI44,general,33011,Heather A. Ledoux,D,4532,klarner_slers
+2018-NH-state_house-HI44,general,33011,Mark McLean,R,4742,klarner_slers
+2018-NH-state_house-HI44,general,33011,Mark Proulx,R,4818,klarner_slers
+2018-NH-state_house-HI45,general,33011,Alex Avery,O,427,klarner_slers
+2018-NH-state_house-HI45,general,33011,Carlos Gonzalez,R,3265,klarner_slers
+2018-NH-state_house-HI45,general,33011,Connie van Houten,D,4268,klarner_slers
+2018-NH-state_house-HI45,general,33011,Jane E. Beaulieu,D,4446,klarner_slers
+2018-NH-state_house-HI45,general,33011,Scott Eich,R,2936,klarner_slers
+2018-NH-state_house-HI5,general,33011,David Woodbury,D,2001,klarner_slers
+2018-NH-state_house-HI5,general,33011,Donna Mombourquette,D,1944,klarner_slers
+2018-NH-state_house-HI5,general,33011,Gerald Griffin,R,1936,klarner_slers
+2018-NH-state_house-HI5,general,33011,N. Glen Dickey,R,1851,klarner_slers
+2018-NH-state_house-HI6,general,33011,Barbara J. Griffin,R,3376,klarner_slers
+2018-NH-state_house-HI6,general,33011,Cole Riel,D,3039,klarner_slers
+2018-NH-state_house-HI6,general,33011,F. Eric Emmerling,D,2605,klarner_slers
+2018-NH-state_house-HI6,general,33011,Fred Plett,R,3009,klarner_slers
+2018-NH-state_house-HI6,general,33011,Jeffrey R. Day,R,2957,klarner_slers
+2018-NH-state_house-HI6,general,33011,Joe Alexander Jr.,R,2966,klarner_slers
+2018-NH-state_house-HI6,general,33011,Judi Lanza,D,2930,klarner_slers
+2018-NH-state_house-HI6,general,33011,Melanie Renfrew-Hebert,D,2876,klarner_slers
+2018-NH-state_house-HI6,general,33011,Michael Gunski,R,3279,klarner_slers
+2018-NH-state_house-HI6,general,33011,Reta Chaffee MacGregor,D,2879,klarner_slers
+2018-NH-state_house-HI6,general,33011,Richard W. Manzo,O,517,klarner_slers
+2018-NH-state_house-HI7,general,33011,Bart Fromuth,R,4781,klarner_slers
+2018-NH-state_house-HI7,general,33011,Catherine A. Rombeau,D,4275,klarner_slers
+2018-NH-state_house-HI7,general,33011,David J. Danielson,R,5128,klarner_slers
+2018-NH-state_house-HI7,general,33011,Jerry Hanauer,D,3571,klarner_slers
+2018-NH-state_house-HI7,general,33011,John A. Graham,R,4919,klarner_slers
+2018-NH-state_house-HI7,general,33011,Kamee Verdrager Leshner,D,3747,klarner_slers
+2018-NH-state_house-HI7,general,33011,Linda Gould,R,5470,klarner_slers
+2018-NH-state_house-HI7,general,33011,Linda Reaca Camarota,R,4840,klarner_slers
+2018-NH-state_house-HI7,general,33011,Michael D. Trento,R,4908,klarner_slers
+2018-NH-state_house-HI7,general,33011,Richard B. Friedman,D,3717,klarner_slers
+2018-NH-state_house-HI7,general,33011,Spencer Dias,O,583,klarner_slers
+2018-NH-state_house-HI7,general,33011,Sue Mullen,D,5569,klarner_slers
+2018-NH-state_house-HI7,general,33011,Wayne L. Goldner,D,3944,klarner_slers
+2018-NH-state_house-HI8,general,33011,Andrew Fromuth,R,1906,klarner_slers
+2018-NH-state_house-HI8,general,33011,Diane M. Langley,D,2252,klarner_slers
+2018-NH-state_house-HI8,general,33011,Jeff Goley,D,2322,klarner_slers
+2018-NH-state_house-HI9,general,33011,Anthony B. Pugh,R,1306,klarner_slers
+2018-NH-state_house-HI9,general,33011,Doug Whitfield,R,1395,klarner_slers
+2018-NH-state_house-HI9,general,33011,Iz Piedra,D,1833,klarner_slers
+2018-NH-state_house-HI9,general,33011,Linda Disilvestro,D,2160,klarner_slers
+2018-NH-state_house-ME1,general,33013,Ken Wells,D,1128,klarner_slers
+2018-NH-state_house-ME1,general,33013,Louise Andrus,R,1086,klarner_slers
+2018-NH-state_house-ME10,general,33013,David Luneau,D,3635,klarner_slers
+2018-NH-state_house-ME10,general,33013,John French VI,R,1741,klarner_slers
+2018-NH-state_house-ME10,general,33013,Luke Diamond,R,1582,klarner_slers
+2018-NH-state_house-ME10,general,33013,Mary Jane Wallner,D,3637,klarner_slers
+2018-NH-state_house-ME10,general,33013,Mel Myler,D,3501,klarner_slers
+2018-NH-state_house-ME11,general,33013,Kevin J. Miller,R,633,klarner_slers
+2018-NH-state_house-ME11,general,33013,Steve Shurtleff,D,1153,klarner_slers
+2018-NH-state_house-ME12,general,33013,Connie Lane,D,1031,klarner_slers
+2018-NH-state_house-ME13,general,33013,Beth Richards,D,940,klarner_slers
+2018-NH-state_house-ME14,general,33013,Jim MacKay,D,1199,klarner_slers
+2018-NH-state_house-ME14,general,33013,Mike Visconti,R,404,klarner_slers
+2018-NH-state_house-ME15,general,33013,Ryan Buchanan,D,1033,klarner_slers
+2018-NH-state_house-ME16,general,33013,Bob Bertrand,R,604,klarner_slers
+2018-NH-state_house-ME16,general,33013,Timothy Soucy,D,1487,klarner_slers
+2018-NH-state_house-ME17,general,33013,Dennis R. Soucy,R,718,klarner_slers
+2018-NH-state_house-ME17,general,33013,Safiya Wazir,D,907,klarner_slers
+2018-NH-state_house-ME18,general,33013,Kris Schultz,D,878,klarner_slers
+2018-NH-state_house-ME18,general,33013,Mary Donnelly,R,532,klarner_slers
+2018-NH-state_house-ME19,general,33013,Christy Dolat Bartlett,D,1394,klarner_slers
+2018-NH-state_house-ME19,general,33013,Todd B. Haywood,R,1008,klarner_slers
+2018-NH-state_house-ME2,general,33013,Dave Testerman,R,1030,klarner_slers
+2018-NH-state_house-ME2,general,33013,Delaney F. Carrier,D,750,klarner_slers
+2018-NH-state_house-ME2,general,33013,Scott A. Burns,D,946,klarner_slers
+2018-NH-state_house-ME2,general,33013,Werner D. Horn,R,996,klarner_slers
+2018-NH-state_house-ME20,general,33013,Brian Seaworth,R,1956,klarner_slers
+2018-NH-state_house-ME20,general,33013,Clinton A. Hanson Jr.,D,1784,klarner_slers
+2018-NH-state_house-ME20,general,33013,David Doherty,D,1976,klarner_slers
+2018-NH-state_house-ME20,general,33013,Dianne E. Schuett,D,2015,klarner_slers
+2018-NH-state_house-ME20,general,33013,Peter Gagyi,R,1673,klarner_slers
+2018-NH-state_house-ME20,general,33013,Richard R. Bilodeau,R,1827,klarner_slers
+2018-NH-state_house-ME21,general,33013,James C. Allard,R,1775,klarner_slers
+2018-NH-state_house-ME21,general,33013,John F. Klose,R,1638,klarner_slers
+2018-NH-state_house-ME21,general,33013,Mary E. Frambach,D,1190,klarner_slers
+2018-NH-state_house-ME21,general,33013,Miriam Cahill-Yeaton,D,1405,klarner_slers
+2018-NH-state_house-ME22,general,33013,Alan J. Turcotte,D,829,klarner_slers
+2018-NH-state_house-ME22,general,33013,Scott W. McDonald,R,718,klarner_slers
+2018-NH-state_house-ME23,general,33013,Gary L. Woods,D,2945,klarner_slers
+2018-NH-state_house-ME23,general,33013,John F. Martin,R,2346,klarner_slers
+2018-NH-state_house-ME23,general,33013,Mary Beth Walz,D,2997,klarner_slers
+2018-NH-state_house-ME23,general,33013,Paul Brassard,R,2342,klarner_slers
+2018-NH-state_house-ME23,general,33013,Richard E. Johnson,R,2559,klarner_slers
+2018-NH-state_house-ME23,general,33013,Samantha Fox,D,2812,klarner_slers
+2018-NH-state_house-ME24,general,33013,Dick Marple,R,2644,klarner_slers
+2018-NH-state_house-ME24,general,33013,Frank R. Kotowski,R,2904,klarner_slers
+2018-NH-state_house-ME24,general,33013,Harry Kozlowski,D,2479,klarner_slers
+2018-NH-state_house-ME24,general,33013,Kathleen M. Martins,D,2531,klarner_slers
+2018-NH-state_house-ME24,general,33013,Madalasa Gurung,D,2295,klarner_slers
+2018-NH-state_house-ME24,general,33013,Marcy Rothenberg,D,2404,klarner_slers
+2018-NH-state_house-ME24,general,33013,Michael Yakubovich,R,2839,klarner_slers
+2018-NH-state_house-ME24,general,33013,Thomas C. Walsh,R,2998,klarner_slers
+2018-NH-state_house-ME25,general,33013,David Karrick,D,2327,klarner_slers
+2018-NH-state_house-ME25,general,33013,Natalie J. Wells,R,2195,klarner_slers
+2018-NH-state_house-ME26,general,33013,Howard C. Pearl,R,4071,klarner_slers
+2018-NH-state_house-ME26,general,33013,Lorrie J. Carey,D,3831,klarner_slers
+2018-NH-state_house-ME27,general,33013,Art Ellison,D,5798,klarner_slers
+2018-NH-state_house-ME27,general,33013,Rebeccca McWilliams,D,6419,klarner_slers
+2018-NH-state_house-ME28,general,33013,Andrew Georgevits,R,2278,klarner_slers
+2018-NH-state_house-ME28,general,33013,Katherine D. Rogers,D,3137,klarner_slers
+2018-NH-state_house-ME29,general,33013,Carol McGuire,R,2795,klarner_slers
+2018-NH-state_house-ME29,general,33013,Erin Canterbury,D,2037,klarner_slers
+2018-NH-state_house-ME3,general,33013,Greg Hill,R,1408,klarner_slers
+2018-NH-state_house-ME3,general,33013,Jim Lintner,D,1108,klarner_slers
+2018-NH-state_house-ME3,general,33013,Joyce May Fulweiler,D,1295,klarner_slers
+2018-NH-state_house-ME3,general,33013,Kathleen Lauerrago,R,1277,klarner_slers
+2018-NH-state_house-ME4,general,33013,Douglas B. Long,R,810,klarner_slers
+2018-NH-state_house-ME4,general,33013,Tom Schamberg,D,938,klarner_slers
+2018-NH-state_house-ME5,general,33013,Andy Schmidt,D,1478,klarner_slers
+2018-NH-state_house-ME5,general,33013,Dan Wolf,R,2012,klarner_slers
+2018-NH-state_house-ME5,general,33013,Karen E. Ebel,D,2250,klarner_slers
+2018-NH-state_house-ME6,general,33013,Beth Rodd,D,1570,klarner_slers
+2018-NH-state_house-ME6,general,33013,Mark H. Lindsley,R,1111,klarner_slers
+2018-NH-state_house-ME6,general,33013,Rod Pimentel,D,1516,klarner_slers
+2018-NH-state_house-ME6,general,33013,Thomas A. Dunne Jr.,R,967,klarner_slers
+2018-NH-state_house-ME7,general,33013,Clyde Carson,D,1265,klarner_slers
+2018-NH-state_house-ME7,general,33013,Terry Ellen Cox,R,1052,klarner_slers
+2018-NH-state_house-ME8,general,33013,Edward J. Cherian,D,626,klarner_slers
+2018-NH-state_house-ME8,general,33013,Robert L. Forsythe,R,632,klarner_slers
+2018-NH-state_house-ME9,general,33013,George Saunderson,D,1874,klarner_slers
+2018-NH-state_house-ME9,general,33013,Howard Moffett,D,1991,klarner_slers
+2018-NH-state_house-ME9,general,33013,Jose E. Cambrils,R,1573,klarner_slers
+2018-NH-state_house-ME9,general,33013,Michael Moffett,R,1819,klarner_slers
+2018-NH-state_house-RO1,general,33015,David Coursin,D,1005,klarner_slers
+2018-NH-state_house-RO1,general,33015,Joseph McCaffrey,R,988,klarner_slers
+2018-NH-state_house-RO10,general,33015,Dennis Acton,R,1424,klarner_slers
+2018-NH-state_house-RO11,general,33015,Allen W. Cook,R,997,klarner_slers
+2018-NH-state_house-RO11,general,33015,Liz McConnell,D,1098,klarner_slers
+2018-NH-state_house-RO12,general,33015,Kenneth Peterson,D,720,klarner_slers
+2018-NH-state_house-RO12,general,33015,Scott Wallace,R,1094,klarner_slers
+2018-NH-state_house-RO13,general,33015,David Welch,R,4007,klarner_slers
+2018-NH-state_house-RO13,general,33015,Dennis E. Green,R,3812,klarner_slers
+2018-NH-state_house-RO13,general,33015,Joe Guthrie,R,4117,klarner_slers
+2018-NH-state_house-RO13,general,33015,Kenneth L. Weyler,R,3855,klarner_slers
+2018-NH-state_house-RO14,general,33015,Beth Cacciotti,D,2257,klarner_slers
+2018-NH-state_house-RO14,general,33015,Debra L. Desimone,R,3431,klarner_slers
+2018-NH-state_house-RO14,general,33015,George Hamblen,D,2155,klarner_slers
+2018-NH-state_house-RO14,general,33015,Kate Delfino,D,2686,klarner_slers
+2018-NH-state_house-RO14,general,33015,Norman L. Major,R,3615,klarner_slers
+2018-NH-state_house-RO14,general,33015,Peter Owen McVay,D,2037,klarner_slers
+2018-NH-state_house-RO14,general,33015,Peter Torosian,R,3623,klarner_slers
+2018-NH-state_house-RO14,general,33015,Robert D. Harb,R,3201,klarner_slers
+2018-NH-state_house-RO15,general,33015,Charles R. Melvin Sr.,R,1031,klarner_slers
+2018-NH-state_house-RO15,general,33015,Kate Michaels,D,936,klarner_slers
+2018-NH-state_house-RO16,general,33015,Dan Davis,R,1496,klarner_slers
+2018-NH-state_house-RO16,general,33015,Peter D. Oldak,D,1437,klarner_slers
+2018-NH-state_house-RO17,general,33015,Charlotte Dilorenzo,D,3181,klarner_slers
+2018-NH-state_house-RO17,general,33015,Ellen Read,D,3049,klarner_slers
+2018-NH-state_house-RO17,general,33015,Harrison Debree,R,1947,klarner_slers
+2018-NH-state_house-RO17,general,33015,Michael Cahill,D,3262,klarner_slers
+2018-NH-state_house-RO18,general,33015,Brian T. Griset,R,2380,klarner_slers
+2018-NH-state_house-RO18,general,33015,Edward Duncan,R,2522,klarner_slers
+2018-NH-state_house-RO18,general,33015,Gaby Grossman,D,4690,klarner_slers
+2018-NH-state_house-RO18,general,33015,Julie D. Gilman,D,4795,klarner_slers
+2018-NH-state_house-RO18,general,33015,Lisa Bunker,D,4504,klarner_slers
+2018-NH-state_house-RO18,general,33015,Robert Goeman,R,2362,klarner_slers
+2018-NH-state_house-RO18,general,33015,Skip Berrien,D,4522,klarner_slers
+2018-NH-state_house-RO19,general,33015,Daniel Shepard,R,1637,klarner_slers
+2018-NH-state_house-RO19,general,33015,Debra Altschiller,D,2293,klarner_slers
+2018-NH-state_house-RO19,general,33015,Lester Cuff Jr.,D,1932,klarner_slers
+2018-NH-state_house-RO19,general,33015,Patrick Abrami,R,2064,klarner_slers
+2018-NH-state_house-RO2,general,33015,Alan Bershtein,R,3196,klarner_slers
+2018-NH-state_house-RO2,general,33015,Gwen Friend,D,3060,klarner_slers
+2018-NH-state_house-RO2,general,33015,James Spillane,R,3271,klarner_slers
+2018-NH-state_house-RO2,general,33015,Kevin Verville,R,3115,klarner_slers
+2018-NH-state_house-RO2,general,33015,Lloyd Carr,D,2267,klarner_slers
+2018-NH-state_house-RO2,general,33015,Rebecca Hutchinson,D,2944,klarner_slers
+2018-NH-state_house-RO20,general,33015,Aboul B. Khan,R,2233,klarner_slers
+2018-NH-state_house-RO20,general,33015,Denis Rice,D,1385,klarner_slers
+2018-NH-state_house-RO20,general,33015,Greg Marrow,D,1511,klarner_slers
+2018-NH-state_house-RO20,general,33015,Max Abramson,R,1980,klarner_slers
+2018-NH-state_house-RO20,general,33015,Patricia M. Okeefe,D,1819,klarner_slers
+2018-NH-state_house-RO20,general,33015,William L. Fowler,R,2053,klarner_slers
+2018-NH-state_house-RO21,general,33015,Michelle Zaino,R,3493,klarner_slers
+2018-NH-state_house-RO21,general,33015,Mike Edgar,D,4028,klarner_slers
+2018-NH-state_house-RO21,general,33015,Patricia J. Bushway,D,3907,klarner_slers
+2018-NH-state_house-RO21,general,33015,Philip Webb Bean,R,3541,klarner_slers
+2018-NH-state_house-RO21,general,33015,Robert Renny Cushing,D,4027,klarner_slers
+2018-NH-state_house-RO21,general,33015,Sharleene Page Hurst,R,3089,klarner_slers
+2018-NH-state_house-RO21,general,33015,Tom Loughman,D,3999,klarner_slers
+2018-NH-state_house-RO21,general,33015,Tracy Emerick,R,3306,klarner_slers
+2018-NH-state_house-RO22,general,33015,Henry A. Marsh,R,1209,klarner_slers
+2018-NH-state_house-RO22,general,33015,Jim Maggiore,D,1381,klarner_slers
+2018-NH-state_house-RO23,general,33015,Dennis Malloy,D,1580,klarner_slers
+2018-NH-state_house-RO23,general,33015,Rob Robertson,R,1224,klarner_slers
+2018-NH-state_house-RO24,general,33015,Jaci Grote,D,2249,klarner_slers
+2018-NH-state_house-RO24,general,33015,Julie Tucker,R,1975,klarner_slers
+2018-NH-state_house-RO24,general,33015,Kate Catalano,R,1722,klarner_slers
+2018-NH-state_house-RO24,general,33015,Kate Murray,D,2229,klarner_slers
+2018-NH-state_house-RO25,general,33015,Laura Pantelakos,D,1623,klarner_slers
+2018-NH-state_house-RO25,general,33015,Tom Lukacz,R,606,klarner_slers
+2018-NH-state_house-RO26,general,33015,Rebecca McBeath,D,2111,klarner_slers
+2018-NH-state_house-RO27,general,33015,Peter Somssich,D,1481,klarner_slers
+2018-NH-state_house-RO28,general,33015,Gerald W. R. Ward,D,1352,klarner_slers
+2018-NH-state_house-RO29,general,33015,David Meuse,D,1669,klarner_slers
+2018-NH-state_house-RO3,general,33015,Deborah Nelson,D,1228,klarner_slers
+2018-NH-state_house-RO3,general,33015,Jennifer Dube,D,1347,klarner_slers
+2018-NH-state_house-RO3,general,33015,Kathleen M. Hoelzel,R,1973,klarner_slers
+2018-NH-state_house-RO3,general,33015,Kevin Pratt,R,2250,klarner_slers
+2018-NH-state_house-RO3,general,33015,Michael Costable Jr.,R,1903,klarner_slers
+2018-NH-state_house-RO3,general,33015,Michelle Couture,D,1347,klarner_slers
+2018-NH-state_house-RO30,general,33015,Jacqueline Cali-Pitts,D,6761,klarner_slers
+2018-NH-state_house-RO31,general,33015,Gianfranco Dirienzo,R,3015,klarner_slers
+2018-NH-state_house-RO31,general,33015,Tamara le,D,4285,klarner_slers
+2018-NH-state_house-RO32,general,33015,Terry Roy,R,4613,klarner_slers
+2018-NH-state_house-RO32,general,33015,Tom Chase,D,3883,klarner_slers
+2018-NH-state_house-RO33,general,33015,Eric Turer,D,2684,klarner_slers
+2018-NH-state_house-RO33,general,33015,Josh Yokela,R,3168,klarner_slers
+2018-NH-state_house-RO34,general,33015,Lewis F. Hadley Jr.,D,5189,klarner_slers
+2018-NH-state_house-RO34,general,33015,Mark Pearson,R,7915,klarner_slers
+2018-NH-state_house-RO35,general,33015,Deborah L. Hobson,R,2711,klarner_slers
+2018-NH-state_house-RO35,general,33015,Rick Faulconer,D,2135,klarner_slers
+2018-NH-state_house-RO36,general,33015,Debra Picucci,R,6084,klarner_slers
+2018-NH-state_house-RO36,general,33015,Patricia T. Lovejoy,D,10895,klarner_slers
+2018-NH-state_house-RO37,general,33015,Elaine Andrews-Ahearn,D,6040,klarner_slers
+2018-NH-state_house-RO37,general,33015,Jason A. Janvrin,R,6192,klarner_slers
+2018-NH-state_house-RO4,general,33015,Becky Owens,R,4236,klarner_slers
+2018-NH-state_house-RO4,general,33015,Benjamin Geiger,D,2622,klarner_slers
+2018-NH-state_house-RO4,general,33015,Chris True,R,4416,klarner_slers
+2018-NH-state_house-RO4,general,33015,Cynthia Herman,D,2934,klarner_slers
+2018-NH-state_house-RO4,general,33015,Jason Osborne,R,4093,klarner_slers
+2018-NH-state_house-RO4,general,33015,Jess Edwards,R,4371,klarner_slers
+2018-NH-state_house-RO4,general,33015,Patrick McLaughlin,D,2784,klarner_slers
+2018-NH-state_house-RO4,general,33015,Stephen Dangelo,D,2698,klarner_slers
+2018-NH-state_house-RO4,general,33015,Todd Bedard,D,2834,klarner_slers
+2018-NH-state_house-RO4,general,33015,Tony Piemonte,R,3948,klarner_slers
+2018-NH-state_house-RO5,general,33015,Al Baldasaro,R,5119,klarner_slers
+2018-NH-state_house-RO5,general,33015,Anne Warner,D,4634,klarner_slers
+2018-NH-state_house-RO5,general,33015,Betsy McKinney,R,5251,klarner_slers
+2018-NH-state_house-RO5,general,33015,David C. Lundgren,R,5462,klarner_slers
+2018-NH-state_house-RO5,general,33015,Doug Thomas,R,4753,klarner_slers
+2018-NH-state_house-RO5,general,33015,Kyle Foden,D,4090,klarner_slers
+2018-NH-state_house-RO5,general,33015,Luisa Piette,D,4386,klarner_slers
+2018-NH-state_house-RO5,general,33015,Mack Leathurby,D,4151,klarner_slers
+2018-NH-state_house-RO5,general,33015,Martha Smith,D,4330,klarner_slers
+2018-NH-state_house-RO5,general,33015,Paul Skudlarek,D,4303,klarner_slers
+2018-NH-state_house-RO5,general,33015,Robin Skudlarek,D,4501,klarner_slers
+2018-NH-state_house-RO5,general,33015,Roger Fillio,R,4583,klarner_slers
+2018-NH-state_house-RO5,general,33015,Sherman Packard,R,4914,klarner_slers
+2018-NH-state_house-RO5,general,33015,Tom Dolan,R,5198,klarner_slers
+2018-NH-state_house-RO6,general,33015,Anne Copp,O,1595,klarner_slers
+2018-NH-state_house-RO6,general,33015,Brian K. Chirichiello,R,5078,klarner_slers
+2018-NH-state_house-RO6,general,33015,David C. Love,R,5209,klarner_slers
+2018-NH-state_house-RO6,general,33015,David E. Milz,R,4883,klarner_slers
+2018-NH-state_house-RO6,general,33015,Frank V. Sapareto,R,4211,klarner_slers
+2018-NH-state_house-RO6,general,33015,Fred Bates,D,4095,klarner_slers
+2018-NH-state_house-RO6,general,33015,Jim Webb,R,4976,klarner_slers
+2018-NH-state_house-RO6,general,33015,John Potucek,R,4648,klarner_slers
+2018-NH-state_house-RO6,general,33015,John T. Oconnor,R,5018,klarner_slers
+2018-NH-state_house-RO6,general,33015,Katherine Prudhomme-Obrien,R,4985,klarner_slers
+2018-NH-state_house-RO6,general,33015,Mary Eisner,D,4986,klarner_slers
+2018-NH-state_house-RO6,general,33015,Michelle E. Sawyer-Moge,D,4511,klarner_slers
+2018-NH-state_house-RO6,general,33015,Owen D. Ingram,D,4086,klarner_slers
+2018-NH-state_house-RO6,general,33015,Paul Doolittle,D,4395,klarner_slers
+2018-NH-state_house-RO6,general,33015,Phyllis Katsakiores,R,5648,klarner_slers
+2018-NH-state_house-RO6,general,33015,Ronald J. Cooper III,D,4095,klarner_slers
+2018-NH-state_house-RO6,general,33015,Sean Cohen,D,4245,klarner_slers
+2018-NH-state_house-RO6,general,33015,Stephen Pearson,R,4587,klarner_slers
+2018-NH-state_house-RO7,general,33015,Charles E. McMahon,R,3665,klarner_slers
+2018-NH-state_house-RO7,general,33015,Ioana Singureanu,D,2151,klarner_slers
+2018-NH-state_house-RO7,general,33015,Joel M. Desilets,R,3329,klarner_slers
+2018-NH-state_house-RO7,general,33015,Kristi St Laurent,D,3147,klarner_slers
+2018-NH-state_house-RO7,general,33015,Marie Yanish,D,2283,klarner_slers
+2018-NH-state_house-RO7,general,33015,Mary E. Griffin,R,3718,klarner_slers
+2018-NH-state_house-RO7,general,33015,Stephen D. Mavrellis,D,2333,klarner_slers
+2018-NH-state_house-RO7,general,33015,Walter Kolodziej,R,3318,klarner_slers
+2018-NH-state_house-RO8,general,33015,Arthur Barnes,R,5649,klarner_slers
+2018-NH-state_house-RO8,general,33015,Betty Gay,R,5618,klarner_slers
+2018-NH-state_house-RO8,general,33015,Bob Elliott,R,5519,klarner_slers
+2018-NH-state_house-RO8,general,33015,Bonnie L. Wright,D,4294,klarner_slers
+2018-NH-state_house-RO8,general,33015,Cam Iannalfo,D,3665,klarner_slers
+2018-NH-state_house-RO8,general,33015,Daryl A. Abbas,R,5707,klarner_slers
+2018-NH-state_house-RO8,general,33015,David Hickernell,D,3363,klarner_slers
+2018-NH-state_house-RO8,general,33015,Ed Declercq,R,5254,klarner_slers
+2018-NH-state_house-RO8,general,33015,Everett P. McBride Jr.,R,5709,klarner_slers
+2018-NH-state_house-RO8,general,33015,Fred Doucette,R,5618,klarner_slers
+2018-NH-state_house-RO8,general,33015,George D. Perry,D,3468,klarner_slers
+2018-NH-state_house-RO8,general,33015,Gregory F. Davis,D,3633,klarner_slers
+2018-NH-state_house-RO8,general,33015,Jacqueline Muollo,D,3673,klarner_slers
+2018-NH-state_house-RO8,general,33015,Janet Breslin,D,4168,klarner_slers
+2018-NH-state_house-RO8,general,33015,John Janigian,R,5429,klarner_slers
+2018-NH-state_house-RO8,general,33015,John Sytek,R,5780,klarner_slers
+2018-NH-state_house-RO8,general,33015,Kelly Moss,D,4767,klarner_slers
+2018-NH-state_house-RO8,general,33015,Sean McBride Lewis,D,3717,klarner_slers
+2018-NH-state_house-RO9,general,33015,Jerry Marceau,D,1105,klarner_slers
+2018-NH-state_house-RO9,general,33015,Mark Vallone,D,1691,klarner_slers
+2018-NH-state_house-RO9,general,33015,Michael Vose,R,1433,klarner_slers
+2018-NH-state_house-RO9,general,33015,Sean D. Morrison,R,1549,klarner_slers
+2018-NH-state_house-ST1,general,33017,Abigail Rooney,R,1249,klarner_slers
+2018-NH-state_house-ST1,general,33017,Larry Brown,D,1009,klarner_slers
+2018-NH-state_house-ST1,general,33017,Peter T. Hayward,R,1297,klarner_slers
+2018-NH-state_house-ST10,general,33017,Amy Cann,D,921,klarner_slers
+2018-NH-state_house-ST10,general,33017,Jody L. McNally,R,960,klarner_slers
+2018-NH-state_house-ST11,general,33017,Chuck Grassie,D,942,klarner_slers
+2018-NH-state_house-ST11,general,33017,Sue Delemus,R,853,klarner_slers
+2018-NH-state_house-ST12,general,33017,Mac Kittredge,R,965,klarner_slers
+2018-NH-state_house-ST12,general,33017,Pamela J. Hubbard,D,944,klarner_slers
+2018-NH-state_house-ST13,general,33017,Casey M. Conley,D,1627,klarner_slers
+2018-NH-state_house-ST13,general,33017,Debra Childs,R,559,klarner_slers
+2018-NH-state_house-ST14,general,33017,Kate Harris,O,690,klarner_slers
+2018-NH-state_house-ST14,general,33017,Kristina Fargo,D,1334,klarner_slers
+2018-NH-state_house-ST15,general,33017,Collin Coppinger,R,1183,klarner_slers
+2018-NH-state_house-ST15,general,33017,Linn Opderbecke,D,1686,klarner_slers
+2018-NH-state_house-ST16,general,33017,Sherry Frost,D,1703,klarner_slers
+2018-NH-state_house-ST17,general,33017,Kenneth S. Vincent,D,2353,klarner_slers
+2018-NH-state_house-ST17,general,33017,Michael Castaldo,R,2026,klarner_slers
+2018-NH-state_house-ST17,general,33017,Peter Bixby,D,2476,klarner_slers
+2018-NH-state_house-ST17,general,33017,Susan Treleaven,D,2637,klarner_slers
+2018-NH-state_house-ST18,general,33017,Cecilia Rich,D,1923,klarner_slers
+2018-NH-state_house-ST18,general,33017,Dale Sprague,O,601,klarner_slers
+2018-NH-state_house-ST18,general,33017,Gerri Cannon,D,2055,klarner_slers
+2018-NH-state_house-ST18,general,33017,Jarec Rondeau,O,147,klarner_slers
+2018-NH-state_house-ST18,general,33017,Jodi Lavoie-Carnes,R,1538,klarner_slers
+2018-NH-state_house-ST18,general,33017,Matthew L. Spencer,R,1727,klarner_slers
+2018-NH-state_house-ST18,general,33017,Padraic Ohare,R,1378,klarner_slers
+2018-NH-state_house-ST18,general,33017,Wendy Chase,D,2215,klarner_slers
+2018-NH-state_house-ST19,general,33017,Patrick Coleman,R,1150,klarner_slers
+2018-NH-state_house-ST19,general,33017,Peter B. Schmidt,D,3299,klarner_slers
+2018-NH-state_house-ST2,general,33017,Emmanuel Krasner,D,1001,klarner_slers
+2018-NH-state_house-ST2,general,33017,James F. Horgan,R,1154,klarner_slers
+2018-NH-state_house-ST2,general,33017,Joe Pitre,R,1065,klarner_slers
+2018-NH-state_house-ST2,general,33017,Sylvia J. Arcouette,D,872,klarner_slers
+2018-NH-state_house-ST20,general,33017,Thomas Southworth,D,3562,klarner_slers
+2018-NH-state_house-ST21,general,33017,Catt Sandler,D,4989,klarner_slers
+2018-NH-state_house-ST21,general,33017,Philip Munck,R,3794,klarner_slers
+2018-NH-state_house-ST22,general,33017,Peg Higgins,D,1926,klarner_slers
+2018-NH-state_house-ST22,general,33017,Thomas L. Kaczynski Jr.,R,1697,klarner_slers
+2018-NH-state_house-ST23,general,33017,Don E. Leeman,R,1914,klarner_slers
+2018-NH-state_house-ST23,general,33017,Sandra B. Keans,D,2014,klarner_slers
+2018-NH-state_house-ST24,general,33017,Brandon Phinney,O,377,klarner_slers
+2018-NH-state_house-ST24,general,33017,Jeremiah Minihan,D,1550,klarner_slers
+2018-NH-state_house-ST24,general,33017,Mona Perreault,R,1720,klarner_slers
+2018-NH-state_house-ST25,general,33017,Amanda Gourgue,D,3634,klarner_slers
+2018-NH-state_house-ST25,general,33017,Joe Hannon,R,2774,klarner_slers
+2018-NH-state_house-ST3,general,33017,Bob Perry,D,1478,klarner_slers
+2018-NH-state_house-ST3,general,33017,Ellen Phillips,D,1458,klarner_slers
+2018-NH-state_house-ST3,general,33017,Kurt Wuelper,R,1677,klarner_slers
+2018-NH-state_house-ST3,general,33017,Michael Harrington,R,1683,klarner_slers
+2018-NH-state_house-ST4,general,33017,Cassandra Levesque,D,2061,klarner_slers
+2018-NH-state_house-ST4,general,33017,Jenny Wilson,R,1801,klarner_slers
+2018-NH-state_house-ST4,general,33017,Matthew D. Towne,D,1983,klarner_slers
+2018-NH-state_house-ST4,general,33017,Robert J. Drew,R,1787,klarner_slers
+2018-NH-state_house-ST5,general,33017,Jeffrey C. Salloway,D,1416,klarner_slers
+2018-NH-state_house-ST5,general,33017,Scott Bugbee,R,808,klarner_slers
+2018-NH-state_house-ST6,general,33017,Cam Kenney,D,5055,klarner_slers
+2018-NH-state_house-ST6,general,33017,Janet G. Wall,D,6436,klarner_slers
+2018-NH-state_house-ST6,general,33017,Judith Spang,D,5137,klarner_slers
+2018-NH-state_house-ST6,general,33017,Marjorie Smith,D,5286,klarner_slers
+2018-NH-state_house-ST6,general,33017,Mark Racic,R,1858,klarner_slers
+2018-NH-state_house-ST6,general,33017,Timothy Horrigan,D,5046,klarner_slers
+2018-NH-state_house-ST7,general,33017,Deborah Kaczynski,R,952,klarner_slers
+2018-NH-state_house-ST7,general,33017,Timothy Fontneau,D,1111,klarner_slers
+2018-NH-state_house-ST8,general,33017,Donna R. Ellis,D,832,klarner_slers
+2018-NH-state_house-ST8,general,33017,Sharyn Cornish Stuart,R,715,klarner_slers
+2018-NH-state_house-ST9,general,33017,Elaine M. Lauterborn,D,933,klarner_slers
+2018-NH-state_house-ST9,general,33017,Steven P. Beaudoin,R,1136,klarner_slers
+2018-NH-state_house-SU1,general,33019,Brian M. Sullivan,D,2751,klarner_slers
+2018-NH-state_house-SU1,general,33019,Lee Oxenham,D,2644,klarner_slers
+2018-NH-state_house-SU1,general,33019,Tanya D. McIntire,R,1330,klarner_slers
+2018-NH-state_house-SU1,general,33019,Virginia Drye,R,1692,klarner_slers
+2018-NH-state_house-SU10,general,33019,Conlin Smith,R,1609,klarner_slers
+2018-NH-state_house-SU10,general,33019,John R. Cloutier,D,2289,klarner_slers
+2018-NH-state_house-SU11,general,33019,Bruce L. Cragin,D,1703,klarner_slers
+2018-NH-state_house-SU11,general,33019,Steven Smith,R,2057,klarner_slers
+2018-NH-state_house-SU2,general,33019,Gates Lucas,R,1136,klarner_slers
+2018-NH-state_house-SU2,general,33019,Sue Gottling,D,1016,klarner_slers
+2018-NH-state_house-SU3,general,33019,Andrew S. Ohearne,D,613,klarner_slers
+2018-NH-state_house-SU3,general,33019,Francis Gauthier,R,416,klarner_slers
+2018-NH-state_house-SU4,general,33019,Gary Merchant,D,883,klarner_slers
+2018-NH-state_house-SU4,general,33019,John J. Oconnor,R,655,klarner_slers
+2018-NH-state_house-SU5,general,33019,Chad Rolston,D,638,klarner_slers
+2018-NH-state_house-SU5,general,33019,Walter A. Stapleton,R,666,klarner_slers
+2018-NH-state_house-SU6,general,33019,John Callum,R,1103,klarner_slers
+2018-NH-state_house-SU6,general,33019,Larry Flint,D,983,klarner_slers
+2018-NH-state_house-SU6,general,33019,Skip Rollins,R,1523,klarner_slers
+2018-NH-state_house-SU6,general,33019,Virginia Obrien Irwin,D,1079,klarner_slers
+2018-NH-state_house-SU7,general,33019,Claudia y. Istel,D,990,klarner_slers
+2018-NH-state_house-SU7,general,33019,Judy Aron,R,1122,klarner_slers
+2018-NH-state_house-SU8,general,33019,John W. Streeter,D,829,klarner_slers
+2018-NH-state_house-SU8,general,33019,Tom Laware,R,836,klarner_slers
+2018-NH-state_house-SU9,general,33019,Linda Tanner,D,4938,klarner_slers
+2018-NH-state_house-SU9,general,33019,Margaret M. Drye,R,4335,klarner_slers

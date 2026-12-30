@@ -1,0 +1,81 @@
+{ "election_name" : "General Election", "election_date" : "November 6, 2018", "last_updated" : "November 19, 2018 03:04 PM", "precinct_count" : "3", "precincts_reporting" : "3", "contests" : [
+  { "name" : "Senator in Congress", "contest_number" : "301", "total_votes" : "3420", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Sheldon Whitehouse", "party_code" : "DEM", "votes" : "1779" }, 
+    { "name" : "Robert G. Flanders, Jr.", "party_code" : "REP", "votes" : "1631" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "10" } ] },
+  { "name" : "Representative in Congress District 2", "contest_number" : "303", "total_votes" : "3376", "votes_allowed" : "1", "candidates" : [
+    { "name" : "James R. Langevin", "party_code" : "DEM", "votes" : "1939" }, 
+    { "name" : "Salvatore G. Caiozzo", "party_code" : "REP", "votes" : "1432" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "5" } ] },
+  { "name" : "Governor", "contest_number" : "304", "total_votes" : "3423", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Gina M. Raimondo", "party_code" : "DEM", "votes" : "1552" }, 
+    { "name" : "Allan W. Fung", "party_code" : "REP", "votes" : "1434" }, 
+    { "name" : "Joseph A. Trillo", "party_code" : "Ind", "votes" : "221" }, 
+    { "name" : "William H. Gilbert", "party_code" : "MOD", "votes" : "116" }, 
+    { "name" : "Anne Armstrong", "party_code" : "Com", "votes" : "46" }, 
+    { "name" : "Luis Daniel Munoz", "party_code" : "Ind", "votes" : "44" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "10" } ] },
+  { "name" : "Lieutenant Governor", "contest_number" : "305", "total_votes" : "3327", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Daniel J. McKee", "party_code" : "DEM", "votes" : "1655" }, 
+    { "name" : "Paul E. Pence", "party_code" : "REP", "votes" : "1339" }, 
+    { "name" : "Jonathan J. Riccitelli", "party_code" : "Ind", "votes" : "126" }, 
+    { "name" : "Joel J. Hellmann", "party_code" : "MOD", "votes" : "109" }, 
+    { "name" : "Ross K. McCurdy", "party_code" : "Ind", "votes" : "92" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "6" } ] },
+  { "name" : "Secretary of State", "contest_number" : "306", "total_votes" : "3326", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Nellie M. Gorbea", "party_code" : "DEM", "votes" : "1890" }, 
+    { "name" : "Pat V. Cortellessa", "party_code" : "REP", "votes" : "1433" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "3" } ] },
+  { "name" : "Attorney General", "contest_number" : "307", "total_votes" : "3024", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Peter F. Neronha", "party_code" : "DEM", "votes" : "2109" }, 
+    { "name" : "Alan Gordon", "party_code" : "Com", "votes" : "889" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "26" } ] },
+  { "name" : "General Treasurer", "contest_number" : "308", "total_votes" : "3325", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Seth Magaziner", "party_code" : "DEM", "votes" : "1761" }, 
+    { "name" : "Michael G. Riley", "party_code" : "REP", "votes" : "1558" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "6" } ] },
+  { "name" : "Senator in General Assembly District 34", "contest_number" : "342", "total_votes" : "3322", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Elaine J. Morgan", "party_code" : "REP", "votes" : "1814" }, 
+    { "name" : "Jennifer C. Douglas", "party_code" : "DEM", "votes" : "1504" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "4" } ] },
+  { "name" : "Representative in General Assembly District 38", "contest_number" : "384", "total_votes" : "2781", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Brian Patrick Kennedy", "party_code" : "DEM", "votes" : "1546" }, 
+    { "name" : "Michael James Geary", "party_code" : "Ind", "votes" : "1229" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "6" } ] },
+  { "name" : "Representative in General Assembly District 39", "contest_number" : "385", "total_votes" : "523", "votes_allowed" : "1", "candidates" : [
+    { "name" : "William Degnan", "party_code" : "DEM", "votes" : "263" }, 
+    { "name" : "Justin K. Price", "party_code" : "REP", "votes" : "260" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "0" } ] },
+  { "name" : "Town Clerk TOWN OF HOPKINTON", "contest_number" : "511", "total_votes" : "2915", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Elizabeth J. Cook-Martin", "party_code" : "Ind", "votes" : "2895" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "20" } ] },
+  { "name" : "Town Council TOWN OF HOPKINTON", "contest_number" : "512", "total_votes" : "10261", "votes_allowed" : "5", "candidates" : [
+    { "name" : "Sharon A. Davis", "party_code" : "DEM", "votes" : "2272" }, 
+    { "name" : "Scott Bill Hirst", "party_code" : "REP", "votes" : "2098" }, 
+    { "name" : "Barbara Ann Capalbo", "party_code" : "Ind", "votes" : "1871" }, 
+    { "name" : "Frank T. Landolfi", "party_code" : "Ind", "votes" : "1730" }, 
+    { "name" : "Sylvia K. Thompson", "party_code" : "DEM", "votes" : "1704" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "586" } ] },
+  { "name" : "Chariho School Committee TOWN OF HOPKINTON", "contest_number" : "513", "total_votes" : "4316", "votes_allowed" : "3", "candidates" : [
+    { "name" : "Sylvia K. Stanley", "party_code" : "Ind", "votes" : "2151" }, 
+    { "name" : "George M. Abbott", "party_code" : "REP", "votes" : "1838" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "327" } ] },
+  { "name" : "Town Sergeant TOWN OF HOPKINTON", "contest_number" : "514", "total_votes" : "2506", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Matthew Michael Urbec", "party_code" : "REP", "votes" : "2425" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "81" } ] },
+  { "name" : "Director Of Public Welfare TOWN OF HOPKINTON", "contest_number" : "515", "total_votes" : "2437", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Rhonda L. Herriott Urbec", "party_code" : "REP", "votes" : "2364" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "73" } ] },
+  { "name" : "Town Moderator TOWN OF HOPKINTON", "contest_number" : "516", "total_votes" : "211", "votes_allowed" : "1", "candidates" : [
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "211" } ] },
+  { "name" : "1. RHODE ISLAND SCHOOL BUILDINGS - $250,000,000", "contest_number" : "656", "total_votes" : "3286", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2117" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1169" } ] },
+  { "name" : "2. HIGHER EDUCATION FACILITIES - $70,000,000", "contest_number" : "657", "total_votes" : "3257", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1711" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1546" } ] },
+  { "name" : "3. GREEN ECONOMY AND CLEAN WATER - $47,300,000", "contest_number" : "658", "total_votes" : "3276", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2317" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "959" }
+  ]}
+]}

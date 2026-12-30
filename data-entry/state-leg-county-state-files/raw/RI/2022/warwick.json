@@ -1,0 +1,132 @@
+{ "election_name" : "General Election", "election_date" : "November 08, 2022", "last_updated" : "November 22, 2022 02:54 PM", "precinct_count" : "34", "precincts_reporting" : "34", "contests" : [
+  { "name" : "Representative in Congress District 2", "contest_number" : "2", "total_votes" : "34316", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Seth M. Magaziner", "party_code" : "DEM", "votes" : "17625" }, 
+    { "name" : "REP Allan W. Fung", "party_code" : "REP", "votes" : "15606" }, 
+    { "name" : "MOD William H. Gilbert", "party_code" : "MOD", "votes" : "1050" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "35" } ] },
+  { "name" : "Governor", "contest_number" : "3", "total_votes" : "34234", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Daniel J. McKee", "party_code" : "DEM", "votes" : "19026" }, 
+    { "name" : "REP Ashley Marie Kalus", "party_code" : "REP", "votes" : "14074" }, 
+    { "name" : "Ind Zachary Baker Hurwitz", "party_code" : "Ind", "votes" : "443" }, 
+    { "name" : "Ind Paul A. Rianna, Jr.", "party_code" : "Ind", "votes" : "330" }, 
+    { "name" : "Lib Elijah J. Gizzarelli", "party_code" : "Lib", "votes" : "276" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "85" } ] },
+  { "name" : "Lieutenant Governor", "contest_number" : "4", "total_votes" : "33933", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Aaron C. Guckian", "party_code" : "REP", "votes" : "16054" }, 
+    { "name" : "DEM Sabina Matos", "party_code" : "DEM", "votes" : "15928" }, 
+    { "name" : "Ind Ross K. McCurdy", "party_code" : "Ind", "votes" : "1896" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "55" } ] },
+  { "name" : "Secretary of State", "contest_number" : "5", "total_votes" : "33639", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Gregg Amore", "party_code" : "DEM", "votes" : "19409" }, 
+    { "name" : "REP Pat V. Cortellessa", "party_code" : "REP", "votes" : "14180" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "50" } ] },
+  { "name" : "Attorney General", "contest_number" : "6", "total_votes" : "33828", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Peter F. Neronha", "party_code" : "DEM", "votes" : "19988" }, 
+    { "name" : "REP Charles C. Calenda", "party_code" : "REP", "votes" : "13792" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "48" } ] },
+  { "name" : "General Treasurer", "contest_number" : "7", "total_votes" : "33661", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM James A. Diossa", "party_code" : "DEM", "votes" : "17462" }, 
+    { "name" : "REP James L. Lathrop", "party_code" : "REP", "votes" : "16142" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "57" } ] },
+  { "name" : "Senator in General Assembly District 29", "contest_number" : "36", "total_votes" : "10057", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Anthony Phillip DeLuca, II", "party_code" : "REP", "votes" : "5257" }, 
+    { "name" : "DEM Jennifer T. Rourke", "party_code" : "DEM", "votes" : "4772" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "28" } ] },
+  { "name" : "Senator in General Assembly District 30", "contest_number" : "37", "total_votes" : "12827", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Mark P. McKenney", "party_code" : "DEM", "votes" : "7338" }, 
+    { "name" : "REP Marjorie Ann Tudino", "party_code" : "REP", "votes" : "5454" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "35" } ] },
+  { "name" : "Senator in General Assembly District 31", "contest_number" : "38", "total_votes" : "10788", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Matthew L. LaMountain", "party_code" : "DEM", "votes" : "6646" }, 
+    { "name" : "REP Lisa Morse", "party_code" : "REP", "votes" : "4114" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "28" } ] },
+  { "name" : "Representative in General Assembly District 19", "contest_number" : "64", "total_votes" : "4592", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Joseph McNamara", "party_code" : "DEM", "votes" : "4289" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "303" } ] },
+  { "name" : "Representative in General Assembly District 20", "contest_number" : "65", "total_votes" : "5114", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM David A. Bennett", "party_code" : "DEM", "votes" : "3167" }, 
+    { "name" : "Ind Dan Elliott", "party_code" : "Ind", "votes" : "1910" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "37" } ] },
+  { "name" : "Representative in General Assembly District 21", "contest_number" : "66", "total_votes" : "5232", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Camille F. Vella-Wilkinson", "party_code" : "DEM", "votes" : "2618" }, 
+    { "name" : "REP Marie A. Hopkins", "party_code" : "REP", "votes" : "2580" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "34" } ] },
+  { "name" : "Representative in General Assembly District 22", "contest_number" : "67", "total_votes" : "5412", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Joseph J. Solomon, Jr.", "party_code" : "DEM", "votes" : "3034" }, 
+    { "name" : "REP David Stone", "party_code" : "REP", "votes" : "2363" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "15" } ] },
+  { "name" : "Representative in General Assembly District 23", "contest_number" : "68", "total_votes" : "5699", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM K. Joseph Shekarchi", "party_code" : "DEM", "votes" : "3416" }, 
+    { "name" : "REP Dana James Traversie", "party_code" : "REP", "votes" : "2278" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "5" } ] },
+  { "name" : "Representative in General Assembly District 24", "contest_number" : "69", "total_votes" : "6216", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Evan Patrick Shanley", "party_code" : "DEM", "votes" : "4025" }, 
+    { "name" : "Ind Jonathan H. Martin", "party_code" : "Ind", "votes" : "2154" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "37" } ] },
+  { "name" : "Representative in General Assembly District 26", "contest_number" : "71", "total_votes" : "456", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Patricia L. Morgan", "party_code" : "REP", "votes" : "258" }, 
+    { "name" : "DEM Samara R. Yelle", "party_code" : "DEM", "votes" : "196" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "2" } ] },
+  { "name" : "Mayor City of Warwick", "contest_number" : "316", "total_votes" : "31671", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Ind Frank J. Picozzi", "party_code" : "Ind", "votes" : "30884" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "787" } ] },
+  { "name" : "Council Warwick Ward 1", "contest_number" : "317", "total_votes" : "4404", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM William A. Foley", "party_code" : "DEM", "votes" : "2502" }, 
+    { "name" : "Ind Patrick E. Maloney, Jr.", "party_code" : "Ind", "votes" : "1871" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "31" } ] },
+  { "name" : "Council Warwick Ward 2", "contest_number" : "318", "total_votes" : "2820", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Jeremy M. Rix", "party_code" : "DEM", "votes" : "2634" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "186" } ] },
+  { "name" : "Council Warwick Ward 3", "contest_number" : "319", "total_votes" : "2743", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Timothy J. Howe", "party_code" : "DEM", "votes" : "2581" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "162" } ] },
+  { "name" : "Council Warwick Ward 4", "contest_number" : "320", "total_votes" : "3544", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM James W. McElroy", "party_code" : "DEM", "votes" : "1535" }, 
+    { "name" : "REP Ryan P. Kelly", "party_code" : "REP", "votes" : "1031" }, 
+    { "name" : "Ind Michael Wayne Penta", "party_code" : "Ind", "votes" : "971" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "7" } ] },
+  { "name" : "Council Warwick Ward 5", "contest_number" : "321", "total_votes" : "3461", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Edgar N. Ladouceur", "party_code" : "DEM", "votes" : "2343" }, 
+    { "name" : "Ind Michael S. Koerner", "party_code" : "Ind", "votes" : "1036" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "82" } ] },
+  { "name" : "Council Warwick Ward 6", "contest_number" : "322", "total_votes" : "2922", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Donna M. Travis", "party_code" : "DEM", "votes" : "2676" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "246" } ] },
+  { "name" : "Council Warwick Ward 7", "contest_number" : "323", "total_votes" : "3117", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Stephen P. McAllister, II", "party_code" : "DEM", "votes" : "2922" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "195" } ] },
+  { "name" : "Council Warwick Ward 8", "contest_number" : "324", "total_votes" : "2542", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Anthony E. Sinapi", "party_code" : "DEM", "votes" : "2393" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "149" } ] },
+  { "name" : "Council Warwick Ward 9", "contest_number" : "325", "total_votes" : "3739", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Vincent J. Gebhart", "party_code" : "DEM", "votes" : "3549" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "190" } ] },
+  { "name" : "Non-Partisan School Committee Warwick District 1", "contest_number" : "326", "total_votes" : "9935", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Shaun P. Galligan", "party_code" : "NON", "votes" : "5925" }, 
+    { "name" : "Frank Allan Brown", "party_code" : "NON", "votes" : "3889" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "121" } ] },
+  { "name" : "Non-Partisan School Committee Warwick District 2", "contest_number" : "327", "total_votes" : "9566", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Leah Ann Hazelwood", "party_code" : "NON", "votes" : "6145" }, 
+    { "name" : "Steven A. DiPalma", "party_code" : "NON", "votes" : "3294" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "127" } ] },
+  { "name" : "Non-Partisan School Committee Warwick District 3", "contest_number" : "328", "total_votes" : "10154", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Michelle Kirby Chapman", "party_code" : "NON", "votes" : "5064" }, 
+    { "name" : "Charles J. Donovan, Jr.", "party_code" : "NON", "votes" : "4940" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "150" } ] },
+  { "name" : "1. URI NARRAGANSETT BAY CAMPUS - $100,000,000", "contest_number" : "346", "total_votes" : "33138", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "17355" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "15783" } ] },
+  { "name" : "2. RHODE ISLAND SCHOOL BUILDINGS - $250,000,000", "contest_number" : "347", "total_votes" : "33225", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "22178" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "11047" } ] },
+  { "name" : "3. GREEN ECONOMY BONDS - $50,000,000", "contest_number" : "348", "total_votes" : "33136", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "21283" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "11853" } ] },
+  { "name" : "4. REPLACE PILGRIM/ TOLL GATE HIGH SCHOOLS $350,000,000", "contest_number" : "503", "total_votes" : "33045", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "19423" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "13622" } ] },
+  { "name" : "5. MAYORAL AND COUNCIL TERM LENGTHS AND TERM LIMITS", "contest_number" : "504", "total_votes" : "32886", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "20902" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "11984" }
+  ]}
+]}

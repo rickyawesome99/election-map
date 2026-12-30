@@ -1,0 +1,91 @@
+{ "election_name" : "General Election", "election_date" : "November 08, 2022", "last_updated" : "November 22, 2022 02:54 PM", "precinct_count" : "8", "precincts_reporting" : "8", "contests" : [
+  { "name" : "Representative in Congress District 1", "contest_number" : "1", "total_votes" : "8346", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM David N. Cicilline", "party_code" : "DEM", "votes" : "5019" }, 
+    { "name" : "REP Allen R. Waters", "party_code" : "REP", "votes" : "3317" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "10" } ] },
+  { "name" : "Governor", "contest_number" : "3", "total_votes" : "8371", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Daniel J. McKee", "party_code" : "DEM", "votes" : "4835" }, 
+    { "name" : "REP Ashley Marie Kalus", "party_code" : "REP", "votes" : "3259" }, 
+    { "name" : "Ind Zachary Baker Hurwitz", "party_code" : "Ind", "votes" : "102" }, 
+    { "name" : "Lib Elijah J. Gizzarelli", "party_code" : "Lib", "votes" : "78" }, 
+    { "name" : "Ind Paul A. Rianna, Jr.", "party_code" : "Ind", "votes" : "77" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "20" } ] },
+  { "name" : "Lieutenant Governor", "contest_number" : "4", "total_votes" : "8210", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Sabina Matos", "party_code" : "DEM", "votes" : "4233" }, 
+    { "name" : "REP Aaron C. Guckian", "party_code" : "REP", "votes" : "3485" }, 
+    { "name" : "Ind Ross K. McCurdy", "party_code" : "Ind", "votes" : "482" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "10" } ] },
+  { "name" : "Secretary of State", "contest_number" : "5", "total_votes" : "8157", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Gregg Amore", "party_code" : "DEM", "votes" : "4817" }, 
+    { "name" : "REP Pat V. Cortellessa", "party_code" : "REP", "votes" : "3333" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "7" } ] },
+  { "name" : "Attorney General", "contest_number" : "6", "total_votes" : "8237", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Peter F. Neronha", "party_code" : "DEM", "votes" : "5096" }, 
+    { "name" : "REP Charles C. Calenda", "party_code" : "REP", "votes" : "3137" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "4" } ] },
+  { "name" : "General Treasurer", "contest_number" : "7", "total_votes" : "8143", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM James A. Diossa", "party_code" : "DEM", "votes" : "4449" }, 
+    { "name" : "REP James L. Lathrop", "party_code" : "REP", "votes" : "3688" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "6" } ] },
+  { "name" : "Senator in General Assembly District 10", "contest_number" : "17", "total_votes" : "2927", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Walter S. Felag, Jr.", "party_code" : "DEM", "votes" : "1743" }, 
+    { "name" : "REP Allyn E. Meyers", "party_code" : "REP", "votes" : "1183" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "1" } ] },
+  { "name" : "Senator in General Assembly District 11", "contest_number" : "18", "total_votes" : "2802", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Linda L. Ujifusa", "party_code" : "DEM", "votes" : "1615" }, 
+    { "name" : "REP Kenneth J. Mendonca", "party_code" : "REP", "votes" : "884" }, 
+    { "name" : "Ind Mario J. Teixeira", "party_code" : "Ind", "votes" : "217" }, 
+    { "name" : "Ind Andrew V. Kelly", "party_code" : "Ind", "votes" : "84" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "2" } ] },
+  { "name" : "Senator in General Assembly District 32", "contest_number" : "39", "total_votes" : "2467", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Pamela J. Lauria", "party_code" : "DEM", "votes" : "1436" }, 
+    { "name" : "REP Rhonda Holmes", "party_code" : "REP", "votes" : "1028" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "3" } ] },
+  { "name" : "Representative in General Assembly District 68", "contest_number" : "113", "total_votes" : "3870", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM June S. Speakman", "party_code" : "DEM", "votes" : "2117" }, 
+    { "name" : "REP Rae-Ann Lawrence", "party_code" : "REP", "votes" : "1744" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "9" } ] },
+  { "name" : "Representative in General Assembly District 69", "contest_number" : "114", "total_votes" : "4351", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Susan Ann Donovan", "party_code" : "DEM", "votes" : "2614" }, 
+    { "name" : "REP Robert Emmett O&#39;Neill", "party_code" : "REP", "votes" : "1726" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "11" } ] },
+  { "name" : "Town Administrator Town of Bristol", "contest_number" : "124", "total_votes" : "7309", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Ind Steven Contente", "party_code" : "Ind", "votes" : "7168" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "141" } ] },
+  { "name" : "Town Clerk Town of Bristol", "contest_number" : "125", "total_votes" : "6986", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Melissa M. Cordeiro", "party_code" : "DEM", "votes" : "6787" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "199" } ] },
+  { "name" : "Town Council Town of Bristol", "contest_number" : "126", "total_votes" : "32406", "votes_allowed" : "5", "candidates" : [
+    { "name" : "Ind Antonio A. Teixeira", "party_code" : "Ind", "votes" : "4907" }, 
+    { "name" : "REP Mary A. Parella", "party_code" : "REP", "votes" : "4646" }, 
+    { "name" : "Ind Nathan T. Calouro", "party_code" : "Ind", "votes" : "4486" }, 
+    { "name" : "DEM Timothy Edward Sweeney", "party_code" : "DEM", "votes" : "4483" }, 
+    { "name" : "DEM Aaron J. Ley", "party_code" : "DEM", "votes" : "4265" }, 
+    { "name" : "Ind Edward P. Stuart, Jr.", "party_code" : "Ind", "votes" : "3736" }, 
+    { "name" : "DEM Bethany Sousa Foster", "party_code" : "DEM", "votes" : "3303" }, 
+    { "name" : "DEM Andrew James Broten", "party_code" : "DEM", "votes" : "2473" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "107" } ] },
+  { "name" : "Non-Partisan Regional School Committee Town of Bristol", "contest_number" : "127", "total_votes" : "18656", "votes_allowed" : "3", "candidates" : [
+    { "name" : "Jessica A. Almeida", "party_code" : "NON", "votes" : "3354" }, 
+    { "name" : "Carly N. Reich", "party_code" : "NON", "votes" : "2811" }, 
+    { "name" : "Adam C. McGovern", "party_code" : "NON", "votes" : "2722" }, 
+    { "name" : "Anthony B. Morettini", "party_code" : "NON", "votes" : "2328" }, 
+    { "name" : "Richard Andrew Ruggiero", "party_code" : "NON", "votes" : "2281" }, 
+    { "name" : "Margaret Elise Richards", "party_code" : "NON", "votes" : "1973" }, 
+    { "name" : "William M. O&#39;Dell", "party_code" : "NON", "votes" : "1637" }, 
+    { "name" : "Brian Reid Bradshaw", "party_code" : "NON", "votes" : "1485" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "65" } ] },
+  { "name" : "1. URI NARRAGANSETT BAY CAMPUS - $100,000,000", "contest_number" : "346", "total_votes" : "8043", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "4441" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3602" } ] },
+  { "name" : "2. RHODE ISLAND SCHOOL BUILDINGS - $250,000,000", "contest_number" : "347", "total_votes" : "8124", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "6061" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2063" } ] },
+  { "name" : "3. GREEN ECONOMY BONDS - $50,000,000", "contest_number" : "348", "total_votes" : "8064", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "5391" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2673" } ] },
+  { "name" : "4. ISSUANCE OF CANNABIS LICENSES WITHIN THE MUNICIPALITY", "contest_number" : "350", "total_votes" : "7913", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "4057" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3856" }
+  ]}
+]}

@@ -1,0 +1,77 @@
+{ "election_name" : "General Election", "election_date" : "November 08, 2022", "last_updated" : "November 22, 2022 02:54 PM", "precinct_count" : "7", "precincts_reporting" : "7", "contests" : [
+  { "name" : "Representative in Congress District 1", "contest_number" : "1", "total_votes" : "7697", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM David N. Cicilline", "party_code" : "DEM", "votes" : "4654" }, 
+    { "name" : "REP Allen R. Waters", "party_code" : "REP", "votes" : "3035" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "8" } ] },
+  { "name" : "Governor", "contest_number" : "3", "total_votes" : "7704", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Daniel J. McKee", "party_code" : "DEM", "votes" : "4529" }, 
+    { "name" : "REP Ashley Marie Kalus", "party_code" : "REP", "votes" : "2938" }, 
+    { "name" : "Ind Zachary Baker Hurwitz", "party_code" : "Ind", "votes" : "100" }, 
+    { "name" : "Lib Elijah J. Gizzarelli", "party_code" : "Lib", "votes" : "66" }, 
+    { "name" : "Ind Paul A. Rianna, Jr.", "party_code" : "Ind", "votes" : "48" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "23" } ] },
+  { "name" : "Lieutenant Governor", "contest_number" : "4", "total_votes" : "7591", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Sabina Matos", "party_code" : "DEM", "votes" : "3920" }, 
+    { "name" : "REP Aaron C. Guckian", "party_code" : "REP", "votes" : "3214" }, 
+    { "name" : "Ind Ross K. McCurdy", "party_code" : "Ind", "votes" : "450" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "7" } ] },
+  { "name" : "Secretary of State", "contest_number" : "5", "total_votes" : "7556", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Gregg Amore", "party_code" : "DEM", "votes" : "4469" }, 
+    { "name" : "REP Pat V. Cortellessa", "party_code" : "REP", "votes" : "3080" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "7" } ] },
+  { "name" : "Attorney General", "contest_number" : "6", "total_votes" : "7579", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Peter F. Neronha", "party_code" : "DEM", "votes" : "4679" }, 
+    { "name" : "REP Charles C. Calenda", "party_code" : "REP", "votes" : "2893" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "7" } ] },
+  { "name" : "General Treasurer", "contest_number" : "7", "total_votes" : "7519", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM James A. Diossa", "party_code" : "DEM", "votes" : "4102" }, 
+    { "name" : "REP James L. Lathrop", "party_code" : "REP", "votes" : "3411" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "6" } ] },
+  { "name" : "Senator in General Assembly District 11", "contest_number" : "18", "total_votes" : "7595", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Linda L. Ujifusa", "party_code" : "DEM", "votes" : "4093" }, 
+    { "name" : "REP Kenneth J. Mendonca", "party_code" : "REP", "votes" : "3101" }, 
+    { "name" : "Ind Andrew V. Kelly", "party_code" : "Ind", "votes" : "291" }, 
+    { "name" : "Ind Mario J. Teixeira", "party_code" : "Ind", "votes" : "104" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "6" } ] },
+  { "name" : "Representative in General Assembly District 69", "contest_number" : "114", "total_votes" : "104", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Susan Ann Donovan", "party_code" : "DEM", "votes" : "70" }, 
+    { "name" : "REP Robert Emmett O&#39;Neill", "party_code" : "REP", "votes" : "34" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "0" } ] },
+  { "name" : "Representative in General Assembly District 71", "contest_number" : "116", "total_votes" : "3241", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Michelle Elise McGaw", "party_code" : "DEM", "votes" : "2062" }, 
+    { "name" : "Ind Kobe J. Taylor", "party_code" : "Ind", "votes" : "1149" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "30" } ] },
+  { "name" : "Representative in General Assembly District 72", "contest_number" : "117", "total_votes" : "2896", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Terri-Denise Cortvriend", "party_code" : "DEM", "votes" : "2759" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "137" } ] },
+  { "name" : "Town Council Town of Portsmouth", "contest_number" : "276", "total_votes" : "41720", "votes_allowed" : "7", "candidates" : [
+    { "name" : "DEM Kevin M. Aguiar", "party_code" : "DEM", "votes" : "4102" }, 
+    { "name" : "REP Keith E. Hamilton", "party_code" : "REP", "votes" : "4069" }, 
+    { "name" : "DEM Daniela T. Abbott", "party_code" : "DEM", "votes" : "3927" }, 
+    { "name" : "DEM J. Mark Ryan", "party_code" : "DEM", "votes" : "3832" }, 
+    { "name" : "DEM Charles J. Levesque", "party_code" : "DEM", "votes" : "3801" }, 
+    { "name" : "DEM Leonard B. Katzman", "party_code" : "DEM", "votes" : "3646" }, 
+    { "name" : "REP David M. Gleason", "party_code" : "REP", "votes" : "3590" }, 
+    { "name" : "DEM Juan Carlos Payero", "party_code" : "DEM", "votes" : "3303" }, 
+    { "name" : "REP David G. Reise", "party_code" : "REP", "votes" : "3153" }, 
+    { "name" : "REP Sharlene M. Patton", "party_code" : "REP", "votes" : "3143" }, 
+    { "name" : "DEM Timothy E. Grissett", "party_code" : "DEM", "votes" : "3026" }, 
+    { "name" : "Ind Michael DiPaola", "party_code" : "Ind", "votes" : "1980" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "148" } ] },
+  { "name" : "School Committee Town of Portsmouth", "contest_number" : "277", "total_votes" : "17837", "votes_allowed" : "4", "candidates" : [
+    { "name" : "DEM Sondra A. Blank", "party_code" : "DEM", "votes" : "4404" }, 
+    { "name" : "DEM Isabelle Altman Kelly", "party_code" : "DEM", "votes" : "4393" }, 
+    { "name" : "DEM Frederick W. Faerber, III", "party_code" : "DEM", "votes" : "4384" }, 
+    { "name" : "DEM Emily Egginton Skeehan", "party_code" : "DEM", "votes" : "4374" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "282" } ] },
+  { "name" : "1. URI NARRAGANSETT BAY CAMPUS - $100,000,000", "contest_number" : "346", "total_votes" : "7546", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "4185" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3361" } ] },
+  { "name" : "2. RHODE ISLAND SCHOOL BUILDINGS - $250,000,000", "contest_number" : "347", "total_votes" : "7579", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "5204" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2375" } ] },
+  { "name" : "3. GREEN ECONOMY BONDS - $50,000,000", "contest_number" : "348", "total_votes" : "7551", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "4843" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2708" }
+  ]}
+]}

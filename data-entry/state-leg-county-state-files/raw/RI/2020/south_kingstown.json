@@ -1,0 +1,70 @@
+{ "election_name" : "General Election", "election_date" : "November 3, 2020", "last_updated" : "November 24, 2020 02:34 PM", "precinct_count" : "11", "precincts_reporting" : "11", "contests" : [
+  { "name" : "Presidential Electors For:", "contest_number" : "301", "total_votes" : "16688", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Joseph R. Biden", "party_code" : "DEM", "votes" : "11254" }, 
+    { "name" : "Donald J. Trump", "party_code" : "REP", "votes" : "5003" }, 
+    { "name" : "Jo Jorgensen", "party_code" : "Lib", "votes" : "212" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "121" }, 
+    { "name" : "Roque &quot;Rocky&quot; De La Fuente", "party_code" : "All", "votes" : "38" }, 
+    { "name" : "Brian Carroll", "party_code" : "AS", "votes" : "30" }, 
+    { "name" : "Gloria La Riva", "party_code" : "S&L", "votes" : "30" } ] },
+  { "name" : "Senator in Congress", "contest_number" : "302", "total_votes" : "16182", "votes_allowed" : "1", "candidates" : [
+    { "name" : "John F. Reed", "party_code" : "DEM", "votes" : "11615" }, 
+    { "name" : "Allen R. Waters", "party_code" : "REP", "votes" : "4530" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "37" } ] },
+  { "name" : "Representative in Congress District 2", "contest_number" : "304", "total_votes" : "16090", "votes_allowed" : "1", "candidates" : [
+    { "name" : "James R. Langevin", "party_code" : "DEM", "votes" : "10735" }, 
+    { "name" : "Robert B. Lancia", "party_code" : "REP", "votes" : "5309" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "46" } ] },
+  { "name" : "Senator in General Assembly District 35", "contest_number" : "339", "total_votes" : "706", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Bridget G. Valverde", "party_code" : "DEM", "votes" : "418" }, 
+    { "name" : "Charles P. Callanan", "party_code" : "REP", "votes" : "287" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "1" } ] },
+  { "name" : "Senator in General Assembly District 37", "contest_number" : "341", "total_votes" : "13727", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Virginia S. Sosnowski", "party_code" : "DEM", "votes" : "9401" }, 
+    { "name" : "David A. Tacey", "party_code" : "REP", "votes" : "4279" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "47" } ] },
+  { "name" : "Senator in General Assembly District 38", "contest_number" : "342", "total_votes" : "937", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Dennis L. Algiere", "party_code" : "REP", "votes" : "868" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "69" } ] },
+  { "name" : "Representative in General Assembly District 33", "contest_number" : "375", "total_votes" : "3191", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Carol Hagan McEntee", "party_code" : "DEM", "votes" : "3069" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "122" } ] },
+  { "name" : "Representative in General Assembly District 34", "contest_number" : "376", "total_votes" : "2933", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Teresa A. Tanzi", "party_code" : "DEM", "votes" : "2793" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "140" } ] },
+  { "name" : "Representative in General Assembly District 35", "contest_number" : "377", "total_votes" : "4588", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Kathleen A. Fogarty", "party_code" : "DEM", "votes" : "4386" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "202" } ] },
+  { "name" : "Representative in General Assembly District 36", "contest_number" : "378", "total_votes" : "1607", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Blake A. Filippi", "party_code" : "REP", "votes" : "1503" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "104" } ] },
+  { "name" : "Town Council TOWN OF SOUTH KINGSTOWN", "contest_number" : "588", "total_votes" : "62270", "votes_allowed" : "5", "candidates" : [
+    { "name" : "Deborah D. Bergner", "party_code" : "DEM", "votes" : "7816" }, 
+    { "name" : "Rory H. McEntee", "party_code" : "DEM", "votes" : "7519" }, 
+    { "name" : "Abel G. Collins", "party_code" : "DEM", "votes" : "7467" }, 
+    { "name" : "Deborah J. Kelso", "party_code" : "DEM", "votes" : "6846" }, 
+    { "name" : "Jessica L. Rose", "party_code" : "DEM", "votes" : "6744" }, 
+    { "name" : "Charles G. Sweet", "party_code" : "Ind", "votes" : "6686" }, 
+    { "name" : "Alex M. Petrucci", "party_code" : "Ind", "votes" : "6209" }, 
+    { "name" : "James L. Lathrop", "party_code" : "REP", "votes" : "5115" }, 
+    { "name" : "Dorald W. Beasley", "party_code" : "Ind", "votes" : "3989" }, 
+    { "name" : "David N. Laudati", "party_code" : "Ind", "votes" : "3787" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "92" } ] },
+  { "name" : "School Committee TOWN OF SOUTH KINGSTOWN", "contest_number" : "589", "total_votes" : "50298", "votes_allowed" : "4", "candidates" : [
+    { "name" : "Paula J. Whitford", "party_code" : "DEM", "votes" : "7177" }, 
+    { "name" : "Christie L. Fish", "party_code" : "DEM", "votes" : "7104" }, 
+    { "name" : "Michelle Brousseau", "party_code" : "DEM", "votes" : "6796" }, 
+    { "name" : "Melissa A. Boyd", "party_code" : "DEM", "votes" : "6717" }, 
+    { "name" : "Robert A. Hicks", "party_code" : "Ind", "votes" : "6624" }, 
+    { "name" : "Paula L. Bradley", "party_code" : "Ind", "votes" : "5748" }, 
+    { "name" : "Karen A. Humes", "party_code" : "Ind", "votes" : "5257" }, 
+    { "name" : "Jacy A. Northup", "party_code" : "Ind", "votes" : "4783" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "92" } ] },
+  { "name" : "1. CHANGING THE OFFICIAL NAME OF THE STATE", "contest_number" : "624", "total_votes" : "15668", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "9065" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "6603" } ] },
+  { "name" : "2. FINANCE CAPITAL IMPROVEMENT PROJECTS", "contest_number" : "729", "total_votes" : "15617", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "11927" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3690" }
+  ]}
+]}

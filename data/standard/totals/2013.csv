@@ -7,8 +7,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2013-AL-state_house-97-special,general,adline-clarke,Adline Clarke,Adline C. Clarke,D,,D,1270,,1,ballotpedia
 2013-AL-state_house-97-special,general,burton-leflore,Burton LeFlore,Burton LeFlore,O,Independent,O,104,,,ballotpedia
 2013-AL-state_house-97-special,general,david-blunt,David Blunt,David Blunt,O,Independent,O,40,,,ballotpedia
-2013-CA-state_house-45-special,general,matt-dababneh,Matt Dababneh,Matt Dababneh,D,,D,14984,,1,ballotpedia
-2013-CA-state_house-45-special,general,susan-shelley,Susan Shelley,Susan Shelley,R,,R,14665,,,ballotpedia
+2013-CA-state_house-45-special,general,matt-dababneh,Matt Dababneh,Matt Dababneh,D,,D,14984,,1,state_election_office
+2013-CA-state_house-45-special,general,susan-shelley,Susan Shelley,Susan Shelley,R,,R,14655,,,state_election_office
 2013-CA-state_house-52-special,general,freddie-rodriguez,Freddie Rodriguez,Freddie Rodriguez,D,,D,7630,,1,ballotpedia
 2013-CA-state_house-52-special,general,paul-leon,Paul Leon,Paul Leon,O,Independent,O,7230,,,ballotpedia
 2013-CA-state_house-54-special,general,sebastian-ridley-thomas,Sebastian Ridley-Thomas,Sebastian Ridley-Thomas,D,,D,13992,,1,ballotpedia
@@ -41,14 +41,35 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2013-GA-state_house-104-special,general,teresa-cantrell,Teresa Cantrell,Teresa Cantrell,R,,O,675,,,ballotpedia
 2013-GA-state_house-127-special,general,brian-prince,Brian Prince,Brian Prince,D,,D,1444,,1,ballotpedia
 2013-GA-state_house-127-special,general,diane-brack-evans,Diane Brack Evans,Diane B. Evans,D,,O,1111,,,ballotpedia
-2013-GA-state_house-21-special,runoff,scot-turner,Scot Turner,Scot Turner,R,,R,903,,1,ballotpedia
-2013-GA-state_house-21-special,runoff,brian-laurens,Brian Laurens,Brian Laurens,R,,O,599,,,ballotpedia
-2013-GA-state_house-71-special,runoff,david-stover,David Stover,David Stover,R,,R,1356,,1,ballotpedia
-2013-GA-state_house-71-special,runoff,thomas-crymes,Thomas Crymes,Thomas Crymes,R,,O,885,,,ballotpedia
-2013-GA-state_senate-11-special,runoff,dean-burke,Dean Burke,Dean Burke,R,,R,7739,,1,ballotpedia
-2013-GA-state_senate-11-special,runoff,mike-keown,Mike Keown,Mike Keown,R,,O,5507,,,ballotpedia
-2013-GA-state_senate-14-special,runoff,bruce-thompson,Bruce Thompson,Bruce Thompson,R,,R,2982,,1,ballotpedia
-2013-GA-state_senate-14-special,runoff,matt-laughridge,Matt Laughridge,Matt Laughridge,R,,O,1356,,,ballotpedia
+2013-GA-state_house-21-special,general,scot-turner,Scot Turner,Scot Turner,R,,R,1496,,,state_election_office
+2013-GA-state_house-21-special,general,brian-laurens,Brian Laurens,Brian Laurens,R,,O,971,,,state_election_office
+2013-GA-state_house-21-special,general,natalie-bergeron,Natalie Bergeron,Natalie Bergeron,D,,O,691,,,state_election_office
+2013-GA-state_house-21-special,general,kenneth-mimbs,Kenneth Mimbs,Kenneth A. Mimbs,R,,O,67,,,state_election_office
+2013-GA-state_house-21-special,runoff,scot-turner,Scot Turner,Scot Turner,R,,R,903,,1,state_election_office
+2013-GA-state_house-21-special,runoff,brian-laurens,Brian Laurens,Brian Laurens,R,,O,599,,,state_election_office
+2013-GA-state_house-71-special,general,david-stover,David Stover,David Stover,R,,R,1166,,,state_election_office
+2013-GA-state_house-71-special,general,thomas-crymes,Thomas Crymes,Thomas Crymes,R,,O,545,,,state_election_office
+2013-GA-state_house-71-special,general,darryl-marmon,Darryl Marmon,Darryl Marmon,R,,O,459,,,state_election_office
+2013-GA-state_house-71-special,general,cynthia-bennett,Cynthia Bennett,Cynthia C. Bennett,D,,O,457,,,state_election_office
+2013-GA-state_house-71-special,general,michael-farbo,Michael Farbo,Michael Farbo Jr.,R,,O,70,,,state_election_office
+2013-GA-state_house-71-special,general,richard-weisser,Richard Weisser,Richard Weisser,R,,O,35,,,state_election_office
+2013-GA-state_house-71-special,runoff,david-stover,David Stover,David Stover,R,,R,1356,,1,state_election_office
+2013-GA-state_house-71-special,runoff,thomas-crymes,Thomas Crymes,Thomas Crymes,R,,O,885,,,state_election_office
+2013-GA-state_senate-11-special,general,dean-burke,Dean Burke,Dean Burke,R,,R,5286,,,state_election_office
+2013-GA-state_senate-11-special,general,mike-keown,Mike Keown,Mike Keown,R,,O,4636,,,state_election_office
+2013-GA-state_senate-11-special,general,brad-hughes,Brad Hughes,Brad Hughes,R,,O,969,,,state_election_office
+2013-GA-state_senate-11-special,general,jeffrey-bivins,Jeffrey Bivins,Jeffrey G. Bivins,O,Libertarian,O,804,,,state_election_office
+2013-GA-state_senate-11-special,general,eugene-mcnease,Eugene McNease,Eugene McNease,R,,O,584,,,state_election_office
+2013-GA-state_senate-11-special,general,marshall-berman,Marshall Berman,Marshall Berman,R,,O,132,,,state_election_office
+2013-GA-state_senate-11-special,runoff,dean-burke,Dean Burke,Dean Burke,R,,R,7739,,1,state_election_office
+2013-GA-state_senate-11-special,runoff,mike-keown,Mike Keown,Mike Keown,R,,O,5507,,,state_election_office
+2013-GA-state_senate-14-special,general,bruce-thompson,Bruce Thompson,Bruce Thompson,R,,R,2406,,,state_election_office
+2013-GA-state_senate-14-special,general,matt-laughridge,Matt Laughridge,Matt Laughridge,R,,O,1842,,,state_election_office
+2013-GA-state_senate-14-special,general,dwight-pullen,Dwight Pullen,Dwight Pullen,R,,O,1541,,,state_election_office
+2013-GA-state_senate-14-special,general,christopher-nesmith,Christopher Nesmith,Christopher G. Nesmith,D,,O,863,,,state_election_office
+2013-GA-state_senate-14-special,general,nicole-ebbeskotte,Nicole Ebbeskotte,Nicole Ebbeskotte,R,,O,554,,,state_election_office
+2013-GA-state_senate-14-special,runoff,bruce-thompson,Bruce Thompson,Bruce Thompson,R,,R,2982,,1,state_election_office
+2013-GA-state_senate-14-special,runoff,matt-laughridge,Matt Laughridge,Matt Laughridge,R,,O,1356,,,state_election_office
 2013-GA-state_senate-21-special,general,brandon-beach,Brandon Beach,Brandon Beach,R,,R,5471,,1,ballotpedia
 2013-GA-state_senate-21-special,general,sean-jerguson,Sean Jerguson,Sean Jerguson,R,,O,4032,,,ballotpedia
 2013-GA-state_senate-30-special,general,mike-dugan,Mike Dugan,Mike Dugan,R,,R,3299,,1,ballotpedia
@@ -152,14 +173,36 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2013-MO-state_house-157-special,general,mike-moon,Mike Moon,Mike Moon,R,,R,3668,,1,ballotpedia
 2013-MO-state_house-157-special,general,charles-dake,Charles Dake,Charles Dake,D,,D,2507,,,ballotpedia
 2013-MO-state_house-76-special,general,joshua-peters,Joshua Peters,Joshua Peters,D,,D,1744,,1,state_election_office
-2013-MS-state_house-11-special,runoff,lataisha-jackson,Lataisha Jackson,Lataisha M. Jackson,O,Independent,O,1488,,1,ballotpedia
-2013-MS-state_house-11-special,runoff,anderson-boothe,Anderson Boothe,Anderson Boothe,O,Independent,O,1037,,,ballotpedia
-2013-MS-state_house-110-special,runoff,jeramey-anderson,Jeramey Anderson,Jeramey Anderson,O,Independent,O,1473,,1,ballotpedia
-2013-MS-state_house-110-special,runoff,aneice-liddell,Aneice Liddell,Aneice R. Liddell,O,Independent,O,1021,,,ballotpedia
-2013-MS-state_house-36-special,runoff,karl-gibbs,Karl Gibbs,Karl Gibbs,O,Independent,O,1427,,1,ballotpedia
-2013-MS-state_house-36-special,runoff,eddie-longstreet,Eddie Longstreet,Eddie Longstreet,O,Independent,O,1192,,,ballotpedia
-2013-MS-state_house-5-special,runoff,john-faulkner,John Faulkner,John Faulkner,O,Independent,O,1015,,1,ballotpedia
-2013-MS-state_house-5-special,runoff,andre-deberry,Andre Deberry,Andre R. DeBerry,O,Independent,O,863,,,ballotpedia
+2013-MS-state_house-11-special,general,lataisha-jackson,Lataisha Jackson,Lataisha M. Jackson,O,Independent,O,939,,,ms_sos
+2013-MS-state_house-11-special,general,anderson-boothe,Anderson Boothe,Anderson Boothe,O,Independent,O,770,,,ms_sos
+2013-MS-state_house-11-special,general,marshall-bartlett,Marshall Bartlett,Marshall Bartlett,O,Independent,O,650,,,ms_sos
+2013-MS-state_house-11-special,general,ederic-kerney,Ederic Kerney,Ederic L. Kerney,O,Independent,O,337,,,ms_sos
+2013-MS-state_house-11-special,runoff,lataisha-jackson,Lataisha Jackson,Lataisha M. Jackson,O,Independent,O,1488,,1,ms_sos
+2013-MS-state_house-11-special,runoff,anderson-boothe,Anderson Boothe,Anderson Boothe,O,Independent,O,1037,,,ms_sos
+2013-MS-state_house-110-special,general,jeramey-anderson,Jeramey Anderson,Jeramey Anderson,O,Independent,O,926,,,ms_sos
+2013-MS-state_house-110-special,general,aneice-liddell,Aneice Liddell,Aneice R. Liddell,O,Independent,O,670,,,ms_sos
+2013-MS-state_house-110-special,general,mitch-ellerby,Mitch Ellerby,Mitch Ellerby,O,Independent,O,412,,,ms_sos
+2013-MS-state_house-110-special,general,tyres-autrey,Tyres Autrey,Tyres Autrey,O,Independent,O,186,,,ms_sos
+2013-MS-state_house-110-special,general,anne-mcmillion,Anne McMillion,Anne A. McMillion,O,Independent,O,45,,,ms_sos
+2013-MS-state_house-110-special,runoff,jeramey-anderson,Jeramey Anderson,Jeramey Anderson,O,Independent,O,1473,,1,ms_sos
+2013-MS-state_house-110-special,runoff,aneice-liddell,Aneice Liddell,Aneice R. Liddell,O,Independent,O,1021,,,ms_sos
+2013-MS-state_house-36-special,general,karl-gibbs,Karl Gibbs,Karl Gibbs,O,Independent,O,843,,,ms_sos
+2013-MS-state_house-36-special,general,eddie-longstreet,Eddie Longstreet,Eddie Longstreet,O,Independent,O,659,,,ms_sos
+2013-MS-state_house-36-special,general,jeannie-johnson-staten,Jeannie Johnson Staten,Jeannie Johnson Staten,O,Independent,O,651,,,ms_sos
+2013-MS-state_house-36-special,general,jimmy-davidson,Jimmy Davidson,Jimmy Davidson,O,Independent,O,340,,,ms_sos
+2013-MS-state_house-36-special,general,bobbie-davis,Bobbie Davis,Bobbie C. Davis,O,Independent,O,339,,,ms_sos
+2013-MS-state_house-36-special,general,roderick-van-daniel,Roderick Van Daniel,Roderick Van Daniel,O,Independent,O,172,,,ms_sos
+2013-MS-state_house-36-special,runoff,karl-gibbs,Karl Gibbs,Karl Gibbs,O,Independent,O,1427,,1,ms_sos
+2013-MS-state_house-36-special,runoff,eddie-longstreet,Eddie Longstreet,Eddie Longstreet,O,Independent,O,1192,,,ms_sos
+2013-MS-state_house-5-special,general,andre-deberry,Andre Deberry,Andre R. DeBerry,O,Independent,O,960,,,ms_sos
+2013-MS-state_house-5-special,general,john-faulkner,John Faulkner,John Faulkner,O,Independent,O,588,,,ms_sos
+2013-MS-state_house-5-special,general,daylon-cannon,Daylon Cannon,Daylon Cannon,O,Independent,O,325,,,ms_sos
+2013-MS-state_house-5-special,general,robert-earl-young,Robert Earl Young,Robert Earl Young,O,Independent,O,321,,,ms_sos
+2013-MS-state_house-5-special,general,lee-edward-gill,Lee Edward Gill,Lee Edward Gill,O,Independent,O,127,,,ms_sos
+2013-MS-state_house-5-special,general,clyde-ellzey,Clyde Ellzey,"Arthur ""Clyde"" Ellzey",O,Independent,O,109,,,ms_sos
+2013-MS-state_house-5-special,general,jacqueline-simon,Jacqueline Simon,Jacqueline Simon,O,Independent,O,83,,,ms_sos
+2013-MS-state_house-5-special,runoff,john-faulkner,John Faulkner,John Faulkner,O,Independent,O,1015,,1,ms_sos
+2013-MS-state_house-5-special,runoff,andre-deberry,Andre Deberry,Andre R. DeBerry,O,Independent,O,863,,,ms_sos
 2013-MS-state_house-55-special,general,oscar-denton,Oscar Denton,Oscar Denton,O,Independent,O,899,,1,ballotpedia
 2013-MS-state_house-55-special,general,chris-green,Chris Green,Chris Green,O,Independent,O,464,,,ballotpedia
 2013-MS-state_house-55-special,general,andrew-harrell,Andrew Harrell,Andrew W. Harrell,O,Independent,O,145,,,ballotpedia
@@ -175,8 +218,17 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2013-MS-state_house-95-special,general,tommy-ballard,Tommy Ballard,Tommy Ballard,O,Independent,O,64,,,ballotpedia
 2013-MS-state_senate-16-special,general,angela-turner,Angela Turner,Angela Turner,O,Independent,O,4522,,1,ballotpedia
 2013-MS-state_senate-16-special,general,kenny-fowler,Kenny Fowler,Kenny Fowler,O,Independent,O,1811,,,ballotpedia
-2013-MS-state_senate-28-special,runoff,sollie-norwood,Sollie Norwood,Sollie Norwood,O,Independent,O,1379,,1,ballotpedia
-2013-MS-state_senate-28-special,runoff,marshand-crisler,Marshand Crisler,Marshand Crisler,O,Independent,O,1165,,,ballotpedia
+2013-MS-state_senate-28-special,general,marshand-crisler,Marshand Crisler,Marshand Crisler,O,Independent,O,775,,,ms_sos
+2013-MS-state_senate-28-special,general,sollie-norwood,Sollie Norwood,Sollie Norwood,O,Independent,O,675,,,ms_sos
+2013-MS-state_senate-28-special,general,tamarra-grace-butler,Tamarra Grace Butler,Tamarra Grace Butler,O,Independent,O,652,,,ms_sos
+2013-MS-state_senate-28-special,general,cassandra-welchlin,Cassandra Welchlin,Cassandra Welchlin,O,Independent,O,284,,,ms_sos
+2013-MS-state_senate-28-special,general,tommy-wallace,Tommy Wallace,"Tommy L. Wallace, II",O,Independent,O,204,,,ms_sos
+2013-MS-state_senate-28-special,general,jimmy-stewart,Jimmy Stewart,"James ""Jimmy"" Stewart",O,Independent,O,162,,,ms_sos
+2013-MS-state_senate-28-special,general,kathy-sykes,Kathy Sykes,Kathy L. Sykes,O,Independent,O,136,,,ms_sos
+2013-MS-state_senate-28-special,general,cindy-ayers-elliott,Cindy Ayers-Elliott,Cindy Ayers-Elliott,O,Independent,O,119,,,ms_sos
+2013-MS-state_senate-28-special,general,antonio-porter,Antonio Porter,Antonio Porter,O,Independent,O,15,,,ms_sos
+2013-MS-state_senate-28-special,runoff,sollie-norwood,Sollie Norwood,Sollie Norwood,O,Independent,O,1379,,1,ms_sos
+2013-MS-state_senate-28-special,runoff,marshand-crisler,Marshand Crisler,Marshand Crisler,O,Independent,O,1165,,,ms_sos
 2013-NH-state_house-HI14-special,general,mary-heath,Mary Heath,Mary Heath,D,,D,350,,1,ballotpedia
 2013-NH-state_house-HI14-special,general,ross-terrio,Ross Terrio,Ross W. Terrio,R,,R,313,,,ballotpedia
 2013-NH-state_house-HI31-special,general,pam-brown-nh,Pam Brown,Pam Brown,D,,D,203,,1,ballotpedia
@@ -454,10 +506,10 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2013-SC-state_house-17-special,general,mike-burns,Mike Burns,Mike Burns,R,,R,805,,1,ballotpedia
 2013-SC-state_house-93-special,general,russell-ott,Russell Ott,Russell L. Ott,D,,D,1859,,1,ballotpedia
 2013-SC-state_house-93-special,general,charles-stoudemire,Charles Stoudemire,Charles H. Stoudemire Jr.,R,,R,944,,,ballotpedia
-2013-SC-state_senate-42-special,general,marlon-kimpson,Marlon Kimpson,Marlon Kimpson,D,,D,6255,,1,ballotpedia
-2013-SC-state_senate-42-special,general,billy-shuman,Billy Shuman,Billy Shuman,R,,R,1496,,,ballotpedia
-2013-SC-state_senate-42-special,general,alex-thornton,Alex Thornton,Alex Thornton,O,Libertarian,O,98,,,ballotpedia
-2013-SC-state_senate-42-special,general,rodney-travis,Rodney Travis,Rodney Travis,O,Libertarian,O,5,,,ballotpedia
+2013-SC-state_senate-42-special,general,marlon-kimpson,Marlon Kimpson,Marlon Kimpson,D,,D,6268,,1,state_election_office
+2013-SC-state_senate-42-special,general,billy-shuman,Billy Shuman,Billy Shuman,R,,R,1496,,,state_election_office
+2013-SC-state_senate-42-special,general,alex-thornton,Alex Thornton,Alex Thornton,O,Libertarian,O,98,,,state_election_office
+2013-SC-state_senate-42-special,general,,Other candidates,,O,,O,6,,,state_election_office
 2013-TN-state_house-91-special,general,raumesh-akbari,Raumesh Akbari,Raumesh Akbari,D,,D,3088,,1,state_election_office
 2013-TN-state_house-91-special,general,jim-tomasik,Jim Tomasik,Jim Tomasik,O,Party not legible in the county report,O,370,,,state_election_office
 2013-TN-state_house-91-special,general,,Other candidates,,O,,O,16,,,state_election_office

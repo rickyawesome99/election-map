@@ -1,0 +1,81 @@
+{ "election_name" : "General Election", "election_date" : "November 05, 2024", "last_updated" : "November 22, 2024 05:00 PM", "precinct_count" : "2", "precincts_reporting" : "2", "contests" : [
+  { "name" : "Presidential Electors For:", "contest_number" : "1", "total_votes" : "868", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Kamala D. Harris", "party_code" : "DEM", "votes" : "661" }, 
+    { "name" : "Donald J. Trump", "party_code" : "REP", "votes" : "177" }, 
+    { "name" : "Robert F. Kennedy, Jr.", "party_code" : "Ken", "votes" : "12" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "12" }, 
+    { "name" : "Chase Oliver", "party_code" : "Lib", "votes" : "2" }, 
+    { "name" : "Jill Stein", "party_code" : "Grn", "votes" : "2" }, 
+    { "name" : "Claudia De la Cruz", "party_code" : "S&L", "votes" : "2" }, 
+    { "name" : "Robert &quot;Robby&quot; Wells", "party_code" : "Par", "votes" : "0" } ] },
+  { "name" : "Senator in Congress", "contest_number" : "2", "total_votes" : "856", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Sheldon Whitehouse", "party_code" : "DEM", "votes" : "685" }, 
+    { "name" : "REP Patricia Morgan", "party_code" : "REP", "votes" : "167" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "4" } ] },
+  { "name" : "Representative in Congress District 2", "contest_number" : "4", "total_votes" : "843", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Seth Magaziner", "party_code" : "DEM", "votes" : "672" }, 
+    { "name" : "REP Steven Corvi", "party_code" : "REP", "votes" : "171" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "0" } ] },
+  { "name" : "Senator in General Assembly District 36", "contest_number" : "40", "total_votes" : "734", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Alana M. DiMario", "party_code" : "DEM", "votes" : "726" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "8" } ] },
+  { "name" : "Representative in General Assembly District 36", "contest_number" : "78", "total_votes" : "726", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Tina L. Spears", "party_code" : "DEM", "votes" : "720" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "6" } ] },
+  { "name" : "Moderator TOWN OF NEW SHOREHAM", "contest_number" : "242", "total_votes" : "683", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Christopher J. Blane", "party_code" : "REP", "votes" : "655" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "28" } ] },
+  { "name" : "Assistant Moderator TOWN OF NEW SHOREHAM", "contest_number" : "243", "total_votes" : "684", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Jessica K. Willi", "party_code" : "DEM", "votes" : "661" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "23" } ] },
+  { "name" : "First Warden TOWN OF NEW SHOREHAM", "contest_number" : "244", "total_votes" : "734", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Keith John Stover", "party_code" : "DEM", "votes" : "697" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "37" } ] },
+  { "name" : "Second Warden TOWN OF NEW SHOREHAM", "contest_number" : "245", "total_votes" : "727", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Nancy Dodge", "party_code" : "DEM", "votes" : "648" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "79" } ] },
+  { "name" : "Town Sergeant TOWN OF NEW SHOREHAM", "contest_number" : "246", "total_votes" : "767", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Thomas William Durden, II", "party_code" : "DEM", "votes" : "761" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "6" } ] },
+  { "name" : "Tax Assessor TOWN OF NEW SHOREHAM", "contest_number" : "247", "total_votes" : "720", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Cynthia May Geer", "party_code" : "REP", "votes" : "714" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "6" } ] },
+  { "name" : "Town Council TOWN OF NEW SHOREHAM", "contest_number" : "248", "total_votes" : "2096", "votes_allowed" : "3", "candidates" : [
+    { "name" : "DEM William A. McCombe", "party_code" : "DEM", "votes" : "603" }, 
+    { "name" : "DEM Margaret O&#39;Neill", "party_code" : "DEM", "votes" : "602" }, 
+    { "name" : "REP Tristan Payne", "party_code" : "REP", "votes" : "526" }, 
+    { "name" : "Ind Susan Milner", "party_code" : "Ind", "votes" : "314" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "51" } ] },
+  { "name" : "Non-Partisan Block Island Land Trust Trustee Town of New", "contest_number" : "249", "total_votes" : "1450", "votes_allowed" : "2", "candidates" : [
+    { "name" : "Wendy L. Crawford", "party_code" : "NON", "votes" : "725" }, 
+    { "name" : "Corrie Heinz", "party_code" : "NON", "votes" : "720" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "5" } ] },
+  { "name" : "Non-Partisan Block Island Housing Board Town of New Shor", "contest_number" : "250", "total_votes" : "1307", "votes_allowed" : "2", "candidates" : [
+    { "name" : "Shannon Cotter Marsella", "party_code" : "NON", "votes" : "719" }, 
+    { "name" : "Mark Andrew Maguire", "party_code" : "NON", "votes" : "579" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "9" } ] },
+  { "name" : "Non-Partisan School Committee Town of New Shoreham", "contest_number" : "251", "total_votes" : "1867", "votes_allowed" : "3", "candidates" : [
+    { "name" : "Ryan P. McGarry", "party_code" : "NON", "votes" : "674" }, 
+    { "name" : "Ann C. Hall", "party_code" : "NON", "votes" : "656" }, 
+    { "name" : "Christopher A. Willi", "party_code" : "NON", "votes" : "492" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "45" } ] },
+  { "name" : "1. CONSTITUTIONAL CONVENTION", "contest_number" : "328", "total_votes" : "752", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "413" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "339" } ] },
+  { "name" : "2. HIGHER EDUCATION FACILITIES - $160,500,000", "contest_number" : "329", "total_votes" : "793", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "566" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "227" } ] },
+  { "name" : "3. HOUSING AND COMMUNITY OPPORTUNITY - $120,000,000", "contest_number" : "330", "total_votes" : "800", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "642" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "158" } ] },
+  { "name" : "4. GREEN ECONOMY BONDS - $53,000,000", "contest_number" : "331", "total_votes" : "794", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "631" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "163" } ] },
+  { "name" : "5. CULTURAL ARTS AND ECONOMY GRANT PROGRAM - $10,000,000", "contest_number" : "332", "total_votes" : "788", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "550" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "238" } ] },
+  { "name" : "6. FINANCE OF PORTABLE PUMP AND TOW VEHICLE $1,000,000", "contest_number" : "409", "total_votes" : "794", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "638" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "156" }
+  ]}
+]}

@@ -1,0 +1,75 @@
+{ "election_name" : "General Election", "election_date" : "November 08, 2022", "last_updated" : "November 22, 2022 02:54 PM", "precinct_count" : "6", "precincts_reporting" : "6", "contests" : [
+  { "name" : "Representative in Congress District 1", "contest_number" : "1", "total_votes" : "8498", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Allen R. Waters", "party_code" : "REP", "votes" : "4319" }, 
+    { "name" : "DEM David N. Cicilline", "party_code" : "DEM", "votes" : "4157" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "22" } ] },
+  { "name" : "Governor", "contest_number" : "3", "total_votes" : "8552", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Ashley Marie Kalus", "party_code" : "REP", "votes" : "4151" }, 
+    { "name" : "DEM Daniel J. McKee", "party_code" : "DEM", "votes" : "4129" }, 
+    { "name" : "Ind Zachary Baker Hurwitz", "party_code" : "Ind", "votes" : "108" }, 
+    { "name" : "Ind Paul A. Rianna, Jr.", "party_code" : "Ind", "votes" : "78" }, 
+    { "name" : "Lib Elijah J. Gizzarelli", "party_code" : "Lib", "votes" : "60" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "26" } ] },
+  { "name" : "Lieutenant Governor", "contest_number" : "4", "total_votes" : "8455", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Aaron C. Guckian", "party_code" : "REP", "votes" : "4539" }, 
+    { "name" : "DEM Sabina Matos", "party_code" : "DEM", "votes" : "3300" }, 
+    { "name" : "Ind Ross K. McCurdy", "party_code" : "Ind", "votes" : "602" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "14" } ] },
+  { "name" : "Secretary of State", "contest_number" : "5", "total_votes" : "8408", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Pat V. Cortellessa", "party_code" : "REP", "votes" : "4250" }, 
+    { "name" : "DEM Gregg Amore", "party_code" : "DEM", "votes" : "4153" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "5" } ] },
+  { "name" : "Attorney General", "contest_number" : "6", "total_votes" : "8454", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Peter F. Neronha", "party_code" : "DEM", "votes" : "4513" }, 
+    { "name" : "REP Charles C. Calenda", "party_code" : "REP", "votes" : "3931" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "10" } ] },
+  { "name" : "General Treasurer", "contest_number" : "7", "total_votes" : "8425", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP James L. Lathrop", "party_code" : "REP", "votes" : "4763" }, 
+    { "name" : "DEM James A. Diossa", "party_code" : "DEM", "votes" : "3649" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "13" } ] },
+  { "name" : "Senator in General Assembly District 22", "contest_number" : "29", "total_votes" : "8469", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM David P. Tikoian", "party_code" : "DEM", "votes" : "4399" }, 
+    { "name" : "REP Paul M. Santucci", "party_code" : "REP", "votes" : "4048" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "22" } ] },
+  { "name" : "Representative in General Assembly District 44", "contest_number" : "89", "total_votes" : "4125", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Gregory J. Costantino", "party_code" : "DEM", "votes" : "2257" }, 
+    { "name" : "REP Peter Anthony Trementozzi", "party_code" : "REP", "votes" : "1861" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "7" } ] },
+  { "name" : "Representative in General Assembly District 53", "contest_number" : "98", "total_votes" : "4263", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Bernard A. Hawkins", "party_code" : "DEM", "votes" : "2149" }, 
+    { "name" : "REP Brian J. Rea", "party_code" : "REP", "votes" : "2104" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "10" } ] },
+  { "name" : "Town Council Town of Smithfield", "contest_number" : "304", "total_votes" : "35753", "votes_allowed" : "5", "candidates" : [
+    { "name" : "REP Michael P. Iannotti", "party_code" : "REP", "votes" : "4623" }, 
+    { "name" : "DEM John J. Tassoni, Jr.", "party_code" : "DEM", "votes" : "4430" }, 
+    { "name" : "REP Rachel S. Toppi", "party_code" : "REP", "votes" : "4367" }, 
+    { "name" : "DEM Sean M. Kilduff", "party_code" : "DEM", "votes" : "3986" }, 
+    { "name" : "DEM T. Michael Lawton", "party_code" : "DEM", "votes" : "3900" }, 
+    { "name" : "DEM Kathryn A. Zimmerman", "party_code" : "DEM", "votes" : "3747" }, 
+    { "name" : "DEM Angelica L. Bovis", "party_code" : "DEM", "votes" : "3737" }, 
+    { "name" : "REP Susan Anne Grenon", "party_code" : "REP", "votes" : "3628" }, 
+    { "name" : "REP Edward F. DeMayo", "party_code" : "REP", "votes" : "3253" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "82" } ] },
+  { "name" : "School Committee Town of Smithfield", "contest_number" : "305", "total_votes" : "22937", "votes_allowed" : "3", "candidates" : [
+    { "name" : "REP Amanda Fafard", "party_code" : "REP", "votes" : "4337" }, 
+    { "name" : "REP Jessica L. Sala", "party_code" : "REP", "votes" : "4199" }, 
+    { "name" : "REP Richard B. Iannitelli", "party_code" : "REP", "votes" : "4192" }, 
+    { "name" : "DEM Elizabeth A. Worthley", "party_code" : "DEM", "votes" : "3327" }, 
+    { "name" : "DEM Kristina A. Fox", "party_code" : "DEM", "votes" : "3034" }, 
+    { "name" : "DEM Aaron R. Bishop", "party_code" : "DEM", "votes" : "2611" }, 
+    { "name" : "Ind Edward J. Quattrini", "party_code" : "Ind", "votes" : "1213" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "24" } ] },
+  { "name" : "1. URI NARRAGANSETT BAY CAMPUS - $100,000,000", "contest_number" : "346", "total_votes" : "8336", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "4276" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "4060" } ] },
+  { "name" : "2. RHODE ISLAND SCHOOL BUILDINGS - $250,000,000", "contest_number" : "347", "total_votes" : "8389", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "5708" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2681" } ] },
+  { "name" : "3. GREEN ECONOMY BONDS - $50,000,000", "contest_number" : "348", "total_votes" : "8343", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "4938" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3405" } ] },
+  { "name" : "4. NEW CANNABIS RELATED LICENSES", "contest_number" : "474", "total_votes" : "8284", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "4200" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "4084" }
+  ]}
+]}

@@ -2713,6 +2713,12 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2026-GA-state_house-13,general,vincent-mendes,Vincent Mendes,Vincent Mendes,D,Dem,D,7614,,,state_election_office
 2026-GA-state_house-130,general,sheila-clark-nelson,Sheila Clark Nelson,Sheila Clark Nelson,D,Dem,D,13407,1,1,state_election_office
 2026-GA-state_house-130,general,david-carson-ga,David Carson,David Carson,R,Rep,R,4528,,,state_election_office
+2026-GA-state_house-130-special,general,sheila-clark-nelson,Sheila Clark Nelson,Sheila Clark Nelson,D,,D,567,,,state_election_office
+2026-GA-state_house-130-special,general,thomas-mcadams,Thomas McAdams,Thomas McAdams,R,,R,340,,,state_election_office
+2026-GA-state_house-130-special,general,karen-gordon,Karen Gordon,Karen Gordon,D,,O,333,,,state_election_office
+2026-GA-state_house-130-special,general,sha-qunta-calles,Sha'Qunta Calles,Sha'Qunta Calles,D,,O,236,,,state_election_office
+2026-GA-state_house-130-special,general,david-carson-ga,David Carson,David Carson,R,,O,136,,,state_election_office
+2026-GA-state_house-130-special,general,lafawn-pinkney-mealing,LaFawn Pinkney-Mealing,LaFawn S. Pinkney-Mealing,D,,O,81,,,state_election_office
 2026-GA-state_house-130-special,runoff,sheila-clark-nelson,Sheila Clark Nelson,Sheila Clark Nelson,D,,D,1107,,1,ballotpedia
 2026-GA-state_house-130-special,runoff,thomas-mcadams,Thomas McAdams,Thomas McAdams,R,,R,459,,,ballotpedia
 2026-GA-state_house-131,general,rob-clifton-ga,Rob Clifton,Rob Clifton,R,Rep,R,15148,1,1,state_election_office
@@ -2798,6 +2804,11 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2026-GA-state_house-176,general,james-burchett,James Burchett,James Burchett,R,Rep,R,11617,1,1,state_election_office
 2026-GA-state_house-176,general,marcus-ryan,Marcus Ryan,Marcus T. Ryan,D,Dem,D,4849,,,state_election_office
 2026-GA-state_house-177,general,elsie-napier,Elsie Napier,Elsie Cason Napier,D,Dem,D,11540,,1,state_election_office
+2026-GA-state_house-177-special,general,alvin-payton,Alvin Payton,Alvin Payton Jr.,D,,D,587,,,state_election_office
+2026-GA-state_house-177-special,general,eric-howard,Eric Howard,Eric Howard,D,,O,325,,,state_election_office
+2026-GA-state_house-177-special,general,kristina-cheek-mcbride,Kristina Cheek McBride,Kristina Cheek McBride,D,,O,296,,,state_election_office
+2026-GA-state_house-177-special,general,tim-huff,Tim Huff,Tim Huff,O,,O,230,,,state_election_office
+2026-GA-state_house-177-special,general,blake-alexander-robinson,Blake Alexander Robinson,Blake Alexander Robinson,D,,O,203,,,state_election_office
 2026-GA-state_house-177-special,runoff,alvin-payton,Alvin Payton,Alvin Payton Jr.,D,,D,369,,1,ballotpedia
 2026-GA-state_house-177-special,runoff,eric-howard,Eric Howard,Eric Howard,D,,O,180,,,ballotpedia
 2026-GA-state_house-178,general,steven-meeks,Steven Meeks,Steven Meeks,R,Rep,R,16602,1,1,state_election_office
@@ -2945,6 +2956,10 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2026-GA-state_house-92,general,rhonda-taylor,Rhonda Taylor,Rhonda Taylor,D,Dem,D,22549,1,1,state_election_office
 2026-GA-state_house-93,general,doreen-carter,Doreen Carter,Doreen Carter,D,Dem,D,20584,1,1,state_election_office
 2026-GA-state_house-94,general,venola-mason,Venola Mason,Venola Mason,D,Dem,D,23274,1,1,state_election_office
+2026-GA-state_house-94-special,general,venola-mason,Venola Mason,Venola Mason,D,,D,1199,,,state_election_office
+2026-GA-state_house-94-special,general,kelly-kautz,Kelly Kautz,Kelly Kautz,D,,O,629,,,state_election_office
+2026-GA-state_house-94-special,general,audrey-taylor-lux,Audrey Taylor Lux,Audrey Taylor Lux,D,,O,442,,,state_election_office
+2026-GA-state_house-94-special,general,ikenna-ugwumadu,Ikenna Ugwumadu,Ikenna Ugwumadu,D,,O,441,,,state_election_office
 2026-GA-state_house-94-special,runoff,venola-mason,Venola Mason,Venola Mason,D,,D,1132,,1,ballotpedia
 2026-GA-state_house-94-special,runoff,kelly-kautz,Kelly Kautz,Kelly Kautz,D,,O,521,,,ballotpedia
 2026-GA-state_house-95,general,dar-shun-kendrick,Dar'Shun Kendrick,Darshun Nicole Kendrick,D,Dem,D,20748,1,1,state_election_office
@@ -2970,6 +2985,12 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2026-GA-state_senate-16,general,sonya-wimberly-hawkins,Sonya Wimberly Hawkins,Sonya Wimberly Hawkins,D,Dem,D,36569,,,state_election_office
 2026-GA-state_senate-17,general,gail-davenport,Gail Davenport,Gail Davenport,D,Dem,D,73397,1,1,state_election_office
 2026-GA-state_senate-18,general,steven-mcneel,Steven McNeel,Steven McNeel,R,Rep,R,58730,1,1,state_election_office
+2026-GA-state_senate-18-special,general,lemario-brown,LeMario Brown,LeMario Brown,D,,D,7947,,,state_election_office
+2026-GA-state_senate-18-special,general,steven-mcneel,Steven McNeel,Steven McNeel,R,,R,4581,,,state_election_office
+2026-GA-state_senate-18-special,general,eric-wilson,Eric Wilson,Eric S. Wilson,R,,O,4357,,,state_election_office
+2026-GA-state_senate-18-special,general,lauren-daniel,Lauren Daniel,Lauren Daniel,R,,O,4052,,,state_election_office
+2026-GA-state_senate-18-special,general,nathan-warnock,Nathan Warnock,Nathan Warnock,R,,O,310,,,state_election_office
+2026-GA-state_senate-18-special,general,eugene-allison,Eugene Allison,Eugene Allison,R,,O,271,,,state_election_office
 2026-GA-state_senate-18-special,runoff,steven-mcneel,Steven McNeel,Steven McNeel,R,,R,14998,,1,ballotpedia
 2026-GA-state_senate-18-special,runoff,lemario-brown,LeMario Brown,LeMario Brown,D,,D,10247,,,ballotpedia
 2026-GA-state_senate-19,general,david-sikes,David Sikes,David Sikes,R,Rep,R,39582,,1,state_election_office
@@ -3036,6 +3057,10 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2026-GA-state_senate-52,general,chuck-hufstetler,Chuck Hufstetler,Chuck Hufstetler,R,Rep,R,55687,1,1,state_election_office
 2026-GA-state_senate-53,general,lanny-thomas,Lanny Thomas,Lanny Thomas,R,Rep,R,45648,1,1,state_election_office
 2026-GA-state_senate-53,general,jack-zibluk,Jack Zibluk,"John Bentley ""Jack"" Zibluk",D,Dem,D,16101,,,state_election_office
+2026-GA-state_senate-53-special,general,lanny-thomas,Lanny Thomas,Lanny Thomas,R,,R,11799,,,state_election_office
+2026-GA-state_senate-53-special,general,jack-zibluk,Jack Zibluk,Jack Zibluk,D,,D,8228,,,state_election_office
+2026-GA-state_senate-53-special,general,denise-pierce-burns,Denise Pierce Burns,Denise Pierce Burns,R,,O,6372,,,state_election_office
+2026-GA-state_senate-53-special,general,blake-elsberry,Blake Elsberry,Blake Elsberry,R,,O,4087,,,state_election_office
 2026-GA-state_senate-53-special,runoff,lanny-thomas,Lanny Thomas,Lanny Thomas,R,,R,22133,,1,ballotpedia
 2026-GA-state_senate-53-special,runoff,jack-zibluk,Jack Zibluk,Jack Zibluk,D,,D,10102,,,ballotpedia
 2026-GA-state_senate-54,general,chuck-payne,Chuck Payne,Chuck Payne,R,Rep,R,45754,1,1,state_election_office
@@ -3047,6 +3072,9 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2026-GA-state_senate-6,general,jermarkus-jacobs,Jermarkus Jacobs,JerMarkus A. Jacobs,D,Dem,D,28563,,,state_election_office
 2026-GA-state_senate-7,general,ruwa-romman,Ruwa Romman,Ruwa Romman,D,Dem,D,45729,,1,state_election_office
 2026-GA-state_senate-7,general,aizaz-shaikh,Aizaz Shaikh,Aizaz Shahbaz Shaikh,R,Rep,R,23556,,,state_election_office
+2026-GA-state_senate-7-special,general,aizaz-shaikh,Aizaz Shaikh,Aizaz Shaikh,R,,R,9896,,,state_election_office
+2026-GA-state_senate-7-special,general,adrienne-white,Adrienne White,Adrienne White,D,,D,9798,,,state_election_office
+2026-GA-state_senate-7-special,general,astrid-ross,Astrid Ross,Astrid S. Ross,D,,O,9671,,,state_election_office
 2026-GA-state_senate-7-special,runoff,adrienne-white,Adrienne White,Adrienne White,D,,D,8510,,1,ballotpedia
 2026-GA-state_senate-7-special,runoff,aizaz-shaikh,Aizaz Shaikh,Aizaz Shaikh,R,,R,8131,,,ballotpedia
 2026-GA-state_senate-8,general,russ-goodman,Russ Goodman,Russ Goodman,R,Rep,R,44698,1,1,state_election_office

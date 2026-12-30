@@ -1,0 +1,89 @@
+{ "election_name" : "General Election", "election_date" : "November 6, 2018", "last_updated" : "November 19, 2018 03:04 PM", "precinct_count" : "9", "precincts_reporting" : "9", "contests" : [
+  { "name" : "Senator in Congress", "contest_number" : "301", "total_votes" : "13222", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Sheldon Whitehouse", "party_code" : "DEM", "votes" : "7610" }, 
+    { "name" : "Robert G. Flanders, Jr.", "party_code" : "REP", "votes" : "5594" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "18" } ] },
+  { "name" : "Representative in Congress District 2", "contest_number" : "303", "total_votes" : "13039", "votes_allowed" : "1", "candidates" : [
+    { "name" : "James R. Langevin", "party_code" : "DEM", "votes" : "8398" }, 
+    { "name" : "Salvatore G. Caiozzo", "party_code" : "REP", "votes" : "4613" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "28" } ] },
+  { "name" : "Governor", "contest_number" : "304", "total_votes" : "13140", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Gina M. Raimondo", "party_code" : "DEM", "votes" : "6605" }, 
+    { "name" : "Allan W. Fung", "party_code" : "REP", "votes" : "5092" }, 
+    { "name" : "Joseph A. Trillo", "party_code" : "Ind", "votes" : "553" }, 
+    { "name" : "William H. Gilbert", "party_code" : "MOD", "votes" : "498" }, 
+    { "name" : "Luis Daniel Munoz", "party_code" : "Ind", "votes" : "207" }, 
+    { "name" : "Anne Armstrong", "party_code" : "Com", "votes" : "134" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "51" } ] },
+  { "name" : "Lieutenant Governor", "contest_number" : "305", "total_votes" : "12797", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Daniel J. McKee", "party_code" : "DEM", "votes" : "7522" }, 
+    { "name" : "Paul E. Pence", "party_code" : "REP", "votes" : "4114" }, 
+    { "name" : "Joel J. Hellmann", "party_code" : "MOD", "votes" : "427" }, 
+    { "name" : "Jonathan J. Riccitelli", "party_code" : "Ind", "votes" : "324" }, 
+    { "name" : "Ross K. McCurdy", "party_code" : "Ind", "votes" : "317" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "93" } ] },
+  { "name" : "Secretary of State", "contest_number" : "306", "total_votes" : "12876", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Nellie M. Gorbea", "party_code" : "DEM", "votes" : "8400" }, 
+    { "name" : "Pat V. Cortellessa", "party_code" : "REP", "votes" : "4463" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "13" } ] },
+  { "name" : "Attorney General", "contest_number" : "307", "total_votes" : "11972", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Peter F. Neronha", "party_code" : "DEM", "votes" : "9783" }, 
+    { "name" : "Alan Gordon", "party_code" : "Com", "votes" : "2040" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "149" } ] },
+  { "name" : "General Treasurer", "contest_number" : "308", "total_votes" : "12845", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Seth Magaziner", "party_code" : "DEM", "votes" : "7880" }, 
+    { "name" : "Michael G. Riley", "party_code" : "REP", "votes" : "4954" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "11" } ] },
+  { "name" : "Senator in General Assembly District 35", "contest_number" : "343", "total_votes" : "3047", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Bridget G. Valverde", "party_code" : "DEM", "votes" : "1642" }, 
+    { "name" : "Dana W. Gee", "party_code" : "REP", "votes" : "1401" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "4" } ] },
+  { "name" : "Senator in General Assembly District 36", "contest_number" : "344", "total_votes" : "9804", "votes_allowed" : "1", "candidates" : [
+    { "name" : "James C. Sheehan", "party_code" : "DEM", "votes" : "6550" }, 
+    { "name" : "John P. Silvaggio", "party_code" : "REP", "votes" : "3223" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "31" } ] },
+  { "name" : "Representative in General Assembly District 31", "contest_number" : "377", "total_votes" : "4683", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Julie A. Casimiro", "party_code" : "DEM", "votes" : "4249" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "434" } ] },
+  { "name" : "Representative in General Assembly District 32", "contest_number" : "378", "total_votes" : "7120", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Robert E. Craven, Sr.", "party_code" : "DEM", "votes" : "4525" }, 
+    { "name" : "William W. Murphy", "party_code" : "REP", "votes" : "2583" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "12" } ] },
+  { "name" : "Town Council TOWN OF NORTH KINGSTOWN", "contest_number" : "565", "total_votes" : "56892", "votes_allowed" : "5", "candidates" : [
+    { "name" : "Gregory A. Mancini", "party_code" : "DEM", "votes" : "6579" }, 
+    { "name" : "Stacey L. Elliott", "party_code" : "DEM", "votes" : "5952" }, 
+    { "name" : "Kerry P. McKay", "party_code" : "REP", "votes" : "5834" }, 
+    { "name" : "Richard A. Welch", "party_code" : "DEM", "votes" : "5654" }, 
+    { "name" : "Mary K. Brimer", "party_code" : "REP", "votes" : "5306" }, 
+    { "name" : "Kevin V. Maloney", "party_code" : "Ind", "votes" : "5247" }, 
+    { "name" : "Ellen S. Waxman", "party_code" : "Ind", "votes" : "5073" }, 
+    { "name" : "John Pyne, Jr.", "party_code" : "DEM", "votes" : "4841" }, 
+    { "name" : "Rickey L. Thompson", "party_code" : "DEM", "votes" : "4805" }, 
+    { "name" : "Randy G. Wietman", "party_code" : "REP", "votes" : "4738" }, 
+    { "name" : "Sean C. Daylor", "party_code" : "Ind", "votes" : "2703" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "160" } ] },
+  { "name" : "School Committee TOWN OF NORTH KINGSTOWN", "contest_number" : "566", "total_votes" : "19220", "votes_allowed" : "2", "candidates" : [
+    { "name" : "Lisa A. Hildebrand", "party_code" : "DEM", "votes" : "7577" }, 
+    { "name" : "Gregory B. Blasbalg", "party_code" : "DEM", "votes" : "6647" }, 
+    { "name" : "Tony Jones", "party_code" : "MOD", "votes" : "4783" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "213" } ] },
+  { "name" : "1. RHODE ISLAND SCHOOL BUILDINGS - $250,000,000", "contest_number" : "656", "total_votes" : "12770", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "9479" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3291" } ] },
+  { "name" : "2. HIGHER EDUCATION FACILITIES - $70,000,000", "contest_number" : "657", "total_votes" : "12692", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "7812" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "4880" } ] },
+  { "name" : "3. GREEN ECONOMY AND CLEAN WATER - $47,300,000", "contest_number" : "658", "total_votes" : "12752", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "10036" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2716" } ] },
+  { "name" : "4. TOWN OF NORTH KINGSTOWN", "contest_number" : "699", "total_votes" : "12701", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Yes", "party_code" : "NON", "votes" : "9598" }, 
+    { "name" : "No", "party_code" : "NON", "votes" : "3103" } ] },
+  { "name" : "5. SEC. 301 - NUMBER; SELECTION; TERM", "contest_number" : "700", "total_votes" : "12404", "votes_allowed" : "1", "candidates" : [
+    { "name" : "No", "party_code" : "NON", "votes" : "7054" }, 
+    { "name" : "Yes", "party_code" : "NON", "votes" : "5350" } ] },
+  { "name" : "6. SEC. 903 - VACANCIES TOWN OF NORTH KINGSTOWN", "contest_number" : "701", "total_votes" : "12326", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Yes", "party_code" : "NON", "votes" : "8715" }, 
+    { "name" : "No", "party_code" : "NON", "votes" : "3611" }
+  ]}
+]}

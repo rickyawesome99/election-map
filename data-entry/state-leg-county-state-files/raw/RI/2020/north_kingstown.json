@@ -1,0 +1,55 @@
+{ "election_name" : "General Election", "election_date" : "November 3, 2020", "last_updated" : "November 24, 2020 02:34 PM", "precinct_count" : "10", "precincts_reporting" : "10", "contests" : [
+  { "name" : "Presidential Electors For:", "contest_number" : "301", "total_votes" : "17577", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Joseph R. Biden", "party_code" : "DEM", "votes" : "10534" }, 
+    { "name" : "Donald J. Trump", "party_code" : "REP", "votes" : "6633" }, 
+    { "name" : "Jo Jorgensen", "party_code" : "Lib", "votes" : "203" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "124" }, 
+    { "name" : "Roque &quot;Rocky&quot; De La Fuente", "party_code" : "All", "votes" : "35" }, 
+    { "name" : "Brian Carroll", "party_code" : "AS", "votes" : "33" }, 
+    { "name" : "Gloria La Riva", "party_code" : "S&L", "votes" : "15" } ] },
+  { "name" : "Senator in Congress", "contest_number" : "302", "total_votes" : "17123", "votes_allowed" : "1", "candidates" : [
+    { "name" : "John F. Reed", "party_code" : "DEM", "votes" : "11162" }, 
+    { "name" : "Allen R. Waters", "party_code" : "REP", "votes" : "5940" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "21" } ] },
+  { "name" : "Representative in Congress District 2", "contest_number" : "304", "total_votes" : "17077", "votes_allowed" : "1", "candidates" : [
+    { "name" : "James R. Langevin", "party_code" : "DEM", "votes" : "10191" }, 
+    { "name" : "Robert B. Lancia", "party_code" : "REP", "votes" : "6851" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "35" } ] },
+  { "name" : "Senator in General Assembly District 35", "contest_number" : "339", "total_votes" : "3943", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Bridget G. Valverde", "party_code" : "DEM", "votes" : "2138" }, 
+    { "name" : "Charles P. Callanan", "party_code" : "REP", "votes" : "1802" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "3" } ] },
+  { "name" : "Senator in General Assembly District 36", "contest_number" : "340", "total_votes" : "12932", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Alana DiMario", "party_code" : "DEM", "votes" : "6434" }, 
+    { "name" : "Doreen M. Costa", "party_code" : "REP", "votes" : "5370" }, 
+    { "name" : "Matthew M. Mannix", "party_code" : "Ind", "votes" : "1107" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "21" } ] },
+  { "name" : "Representative in General Assembly District 31", "contest_number" : "373", "total_votes" : "5758", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Julie A. Casimiro", "party_code" : "DEM", "votes" : "5467" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "291" } ] },
+  { "name" : "Representative in General Assembly District 32", "contest_number" : "374", "total_votes" : "7108", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Robert E. Craven", "party_code" : "DEM", "votes" : "6766" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "342" } ] },
+  { "name" : "Town Council TOWN OF NORTH KINGSTOWN", "contest_number" : "553", "total_votes" : "68283", "votes_allowed" : "5", "candidates" : [
+    { "name" : "Gregory A. Mancini", "party_code" : "DEM", "votes" : "8728" }, 
+    { "name" : "Kimberly Ann Page", "party_code" : "DEM", "votes" : "8392" }, 
+    { "name" : "Katherine K. Anderson", "party_code" : "DEM", "votes" : "7701" }, 
+    { "name" : "Kerry P. McKay", "party_code" : "REP", "votes" : "7510" }, 
+    { "name" : "Mary K. Brimer", "party_code" : "REP", "votes" : "7317" }, 
+    { "name" : "Kevin V. Maloney", "party_code" : "Ind", "votes" : "7027" }, 
+    { "name" : "Randy G. Wietman", "party_code" : "REP", "votes" : "6939" }, 
+    { "name" : "John D. Kliever", "party_code" : "DEM", "votes" : "6819" }, 
+    { "name" : "Brad L. Artery", "party_code" : "DEM", "votes" : "6328" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "1522" } ] },
+  { "name" : "School Committee TOWN OF NORTH KINGSTOWN", "contest_number" : "554", "total_votes" : "39880", "votes_allowed" : "3", "candidates" : [
+    { "name" : "Jennifer S. Lima", "party_code" : "DEM", "votes" : "9069" }, 
+    { "name" : "Jennifer P. Hoskins", "party_code" : "DEM", "votes" : "8427" }, 
+    { "name" : "Jacob W. Mather", "party_code" : "DEM", "votes" : "7921" }, 
+    { "name" : "Hannah R. Zangari", "party_code" : "REP", "votes" : "7843" }, 
+    { "name" : "Robert S. Jones", "party_code" : "REP", "votes" : "6437" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "183" } ] },
+  { "name" : "1. CHANGING THE OFFICIAL NAME OF THE STATE", "contest_number" : "624", "total_votes" : "16278", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "8506" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "7772" }
+  ]}
+]}

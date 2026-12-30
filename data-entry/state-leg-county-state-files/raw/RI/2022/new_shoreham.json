@@ -1,0 +1,83 @@
+{ "election_name" : "General Election", "election_date" : "November 08, 2022", "last_updated" : "November 22, 2022 02:54 PM", "precinct_count" : "1", "precincts_reporting" : "1", "contests" : [
+  { "name" : "Representative in Congress District 2", "contest_number" : "2", "total_votes" : "740", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Seth M. Magaziner", "party_code" : "DEM", "votes" : "533" }, 
+    { "name" : "REP Allan W. Fung", "party_code" : "REP", "votes" : "168" }, 
+    { "name" : "MOD William H. Gilbert", "party_code" : "MOD", "votes" : "39" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "0" } ] },
+  { "name" : "Governor", "contest_number" : "3", "total_votes" : "738", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Daniel J. McKee", "party_code" : "DEM", "votes" : "551" }, 
+    { "name" : "REP Ashley Marie Kalus", "party_code" : "REP", "votes" : "148" }, 
+    { "name" : "Ind Zachary Baker Hurwitz", "party_code" : "Ind", "votes" : "20" }, 
+    { "name" : "Ind Paul A. Rianna, Jr.", "party_code" : "Ind", "votes" : "8" }, 
+    { "name" : "Lib Elijah J. Gizzarelli", "party_code" : "Lib", "votes" : "6" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "5" } ] },
+  { "name" : "Lieutenant Governor", "contest_number" : "4", "total_votes" : "731", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Sabina Matos", "party_code" : "DEM", "votes" : "518" }, 
+    { "name" : "REP Aaron C. Guckian", "party_code" : "REP", "votes" : "164" }, 
+    { "name" : "Ind Ross K. McCurdy", "party_code" : "Ind", "votes" : "49" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "0" } ] },
+  { "name" : "Secretary of State", "contest_number" : "5", "total_votes" : "730", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Gregg Amore", "party_code" : "DEM", "votes" : "575" }, 
+    { "name" : "REP Pat V. Cortellessa", "party_code" : "REP", "votes" : "155" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "0" } ] },
+  { "name" : "Attorney General", "contest_number" : "6", "total_votes" : "732", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Peter F. Neronha", "party_code" : "DEM", "votes" : "583" }, 
+    { "name" : "REP Charles C. Calenda", "party_code" : "REP", "votes" : "148" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "1" } ] },
+  { "name" : "General Treasurer", "contest_number" : "7", "total_votes" : "725", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM James A. Diossa", "party_code" : "DEM", "votes" : "528" }, 
+    { "name" : "REP James L. Lathrop", "party_code" : "REP", "votes" : "197" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "0" } ] },
+  { "name" : "Senator in General Assembly District 36", "contest_number" : "43", "total_votes" : "729", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Alana M. DiMario", "party_code" : "DEM", "votes" : "557" }, 
+    { "name" : "REP Patrick W. Murray", "party_code" : "REP", "votes" : "172" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "0" } ] },
+  { "name" : "Representative in General Assembly District 36", "contest_number" : "81", "total_votes" : "731", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Tina L. Spears", "party_code" : "DEM", "votes" : "583" }, 
+    { "name" : "REP John F. Pacheco, III", "party_code" : "REP", "votes" : "148" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "0" } ] },
+  { "name" : "Moderator Town of New Shoreham", "contest_number" : "245", "total_votes" : "623", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Margaret M. O&#39;Neill", "party_code" : "DEM", "votes" : "588" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "35" } ] },
+  { "name" : "Assistant Moderator Town of New Shoreham", "contest_number" : "246", "total_votes" : "684", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Ryan P. McGarry", "party_code" : "DEM", "votes" : "672" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "12" } ] },
+  { "name" : "First Warden Town of New Shoreham", "contest_number" : "247", "total_votes" : "681", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Keith John Stover", "party_code" : "DEM", "votes" : "664" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "17" } ] },
+  { "name" : "Second Warden Town of New Shoreham", "contest_number" : "248", "total_votes" : "655", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Sven Christian Risom", "party_code" : "DEM", "votes" : "641" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "14" } ] },
+  { "name" : "Town Council Town of New Shoreham", "contest_number" : "249", "total_votes" : "1679", "votes_allowed" : "3", "candidates" : [
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "1068" }, 
+    { "name" : "DEM Martha A. Ball", "party_code" : "DEM", "votes" : "517" }, 
+    { "name" : "Ind Steven C. Filippi", "party_code" : "Ind", "votes" : "94" } ] },
+  { "name" : "Town Sergeant Town of New Shoreham", "contest_number" : "250", "total_votes" : "668", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Thomas William Durden, II", "party_code" : "DEM", "votes" : "664" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "4" } ] },
+  { "name" : "Block Island Land Trust Trustee Town of New Shoreham", "contest_number" : "251", "total_votes" : "1953", "votes_allowed" : "3", "candidates" : [
+    { "name" : "Harold E. Hatfield", "party_code" : "NON", "votes" : "580" }, 
+    { "name" : "Barbara A. MacMullan", "party_code" : "NON", "votes" : "534" }, 
+    { "name" : "Andrew R. Transue", "party_code" : "NON", "votes" : "498" }, 
+    { "name" : "Christopher G. Warfel", "party_code" : "NON", "votes" : "321" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "20" } ] },
+  { "name" : "Block Island Housing Board Town of New Shoreham", "contest_number" : "252", "total_votes" : "139", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "139" } ] },
+  { "name" : "Non-Partisan School Committee Town of New Shoreham", "contest_number" : "253", "total_votes" : "466", "votes_allowed" : "2", "candidates" : [
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "466" } ] },
+  { "name" : "Tax Assessor Town of New Shoreham", "contest_number" : "254", "total_votes" : "195", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "195" } ] },
+  { "name" : "1. URI NARRAGANSETT BAY CAMPUS - $100,000,000", "contest_number" : "346", "total_votes" : "687", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "516" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "171" } ] },
+  { "name" : "2. RHODE ISLAND SCHOOL BUILDINGS - $250,000,000", "contest_number" : "347", "total_votes" : "691", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "580" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "111" } ] },
+  { "name" : "3. GREEN ECONOMY BONDS - $50,000,000", "contest_number" : "348", "total_votes" : "695", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "564" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "131" } ] },
+  { "name" : "4. ISSUANCE OF CANNABIS LICENSES", "contest_number" : "421", "total_votes" : "687", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "377" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "310" }
+  ]}
+]}

@@ -1,0 +1,103 @@
+{ "election_name" : "General Election", "election_date" : "November 08, 2022", "last_updated" : "November 22, 2022 02:54 PM", "precinct_count" : "10", "precincts_reporting" : "10", "contests" : [
+  { "name" : "Representative in Congress District 2", "contest_number" : "2", "total_votes" : "13546", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Seth M. Magaziner", "party_code" : "DEM", "votes" : "7441" }, 
+    { "name" : "REP Allan W. Fung", "party_code" : "REP", "votes" : "5693" }, 
+    { "name" : "MOD William H. Gilbert", "party_code" : "MOD", "votes" : "405" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "7" } ] },
+  { "name" : "Governor", "contest_number" : "3", "total_votes" : "13494", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Daniel J. McKee", "party_code" : "DEM", "votes" : "8021" }, 
+    { "name" : "REP Ashley Marie Kalus", "party_code" : "REP", "votes" : "4996" }, 
+    { "name" : "Ind Zachary Baker Hurwitz", "party_code" : "Ind", "votes" : "204" }, 
+    { "name" : "Lib Elijah J. Gizzarelli", "party_code" : "Lib", "votes" : "113" }, 
+    { "name" : "Ind Paul A. Rianna, Jr.", "party_code" : "Ind", "votes" : "112" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "48" } ] },
+  { "name" : "Lieutenant Governor", "contest_number" : "4", "total_votes" : "13347", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Sabina Matos", "party_code" : "DEM", "votes" : "6571" }, 
+    { "name" : "REP Aaron C. Guckian", "party_code" : "REP", "votes" : "5949" }, 
+    { "name" : "Ind Ross K. McCurdy", "party_code" : "Ind", "votes" : "808" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "19" } ] },
+  { "name" : "Secretary of State", "contest_number" : "5", "total_votes" : "13231", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Gregg Amore", "party_code" : "DEM", "votes" : "7951" }, 
+    { "name" : "REP Pat V. Cortellessa", "party_code" : "REP", "votes" : "5265" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "15" } ] },
+  { "name" : "Attorney General", "contest_number" : "6", "total_votes" : "13334", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Peter F. Neronha", "party_code" : "DEM", "votes" : "8412" }, 
+    { "name" : "REP Charles C. Calenda", "party_code" : "REP", "votes" : "4914" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "8" } ] },
+  { "name" : "General Treasurer", "contest_number" : "7", "total_votes" : "13252", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM James A. Diossa", "party_code" : "DEM", "votes" : "6771" }, 
+    { "name" : "REP James L. Lathrop", "party_code" : "REP", "votes" : "6464" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "17" } ] },
+  { "name" : "Senator in General Assembly District 35", "contest_number" : "42", "total_votes" : "6262", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Bridget G. Valverde", "party_code" : "DEM", "votes" : "3430" }, 
+    { "name" : "REP Doreen M. Costa", "party_code" : "REP", "votes" : "2824" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "8" } ] },
+  { "name" : "Senator in General Assembly District 36", "contest_number" : "43", "total_votes" : "6974", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Alana M. DiMario", "party_code" : "DEM", "votes" : "4142" }, 
+    { "name" : "REP Patrick W. Murray", "party_code" : "REP", "votes" : "2828" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "4" } ] },
+  { "name" : "Representative in General Assembly District 31", "contest_number" : "76", "total_votes" : "6095", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Julie A. Casimiro", "party_code" : "DEM", "votes" : "3617" }, 
+    { "name" : "REP Lisa Marie Leavitt", "party_code" : "REP", "votes" : "2458" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "20" } ] },
+  { "name" : "Representative in General Assembly District 32", "contest_number" : "77", "total_votes" : "7087", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Robert E. Craven", "party_code" : "DEM", "votes" : "4532" }, 
+    { "name" : "REP Ryan J. Hansen", "party_code" : "REP", "votes" : "2538" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "17" } ] },
+  { "name" : "Town Council Town of North Kingstown", "contest_number" : "255", "total_votes" : "60669", "votes_allowed" : "5", "candidates" : [
+    { "name" : "DEM Gregory A. Mancini", "party_code" : "DEM", "votes" : "6893" }, 
+    { "name" : "DEM Katherine K. Anderson", "party_code" : "DEM", "votes" : "6549" }, 
+    { "name" : "DEM Kimberly A. Page", "party_code" : "DEM", "votes" : "6538" }, 
+    { "name" : "DEM Matthew B. McCoy", "party_code" : "DEM", "votes" : "5978" }, 
+    { "name" : "DEM Lawrence C. Mandel", "party_code" : "DEM", "votes" : "5659" }, 
+    { "name" : "REP Mary K. Brimer", "party_code" : "REP", "votes" : "5138" }, 
+    { "name" : "REP Kalen M. Arreola", "party_code" : "REP", "votes" : "4725" }, 
+    { "name" : "REP Randy George Wietman", "party_code" : "REP", "votes" : "4506" }, 
+    { "name" : "REP Christopher J. Zangari", "party_code" : "REP", "votes" : "4497" }, 
+    { "name" : "REP William H. King", "party_code" : "REP", "votes" : "4425" }, 
+    { "name" : "Ind Richard A. Welch", "party_code" : "Ind", "votes" : "3026" }, 
+    { "name" : "Ind Rickey L. Thompson", "party_code" : "Ind", "votes" : "2681" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "54" } ] },
+  { "name" : "School Committee Town of North Kingstown", "contest_number" : "256", "total_votes" : "24630", "votes_allowed" : "2", "candidates" : [
+    { "name" : "DEM Erin West Earle", "party_code" : "DEM", "votes" : "6456" }, 
+    { "name" : "DEM Thomas G. Briody", "party_code" : "DEM", "votes" : "5822" }, 
+    { "name" : "REP James A. Gallo", "party_code" : "REP", "votes" : "4761" }, 
+    { "name" : "REP Robert S. Jones", "party_code" : "REP", "votes" : "4106" }, 
+    { "name" : "Ind Krystle L. Simas", "party_code" : "Ind", "votes" : "1976" }, 
+    { "name" : "Ind Karen B. Kuzminsky", "party_code" : "Ind", "votes" : "1492" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "17" } ] },
+  { "name" : "1. URI NARRAGANSETT BAY CAMPUS - $100,000,000", "contest_number" : "346", "total_votes" : "13175", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "8447" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "4728" } ] },
+  { "name" : "2. RHODE ISLAND SCHOOL BUILDINGS - $250,000,000", "contest_number" : "347", "total_votes" : "13204", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "9691" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3513" } ] },
+  { "name" : "3. GREEN ECONOMY BONDS - $50,000,000", "contest_number" : "348", "total_votes" : "13151", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "8995" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "4156" } ] },
+  { "name" : "4. NEW CANNABIS RELATED LICENSES IN NORTH KINGSTOWN", "contest_number" : "429", "total_votes" : "13138", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Yes", "party_code" : "NON", "votes" : "7183" }, 
+    { "name" : "No", "party_code" : "NON", "votes" : "5955" } ] },
+  { "name" : "5. PROPERTY TOWN OF NORTH KINGSTOWN", "contest_number" : "430", "total_votes" : "12076", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Yes", "party_code" : "NON", "votes" : "7868" }, 
+    { "name" : "No", "party_code" : "NON", "votes" : "4208" } ] },
+  { "name" : "6. PURCHASE, SALE, OR LEASE OF REAL PROPERTY", "contest_number" : "431", "total_votes" : "12108", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Yes", "party_code" : "NON", "votes" : "6241" }, 
+    { "name" : "No", "party_code" : "NON", "votes" : "5867" } ] },
+  { "name" : "7. PURCHASE, SALE, OR LEASE OF REAL PROPERTY", "contest_number" : "432", "total_votes" : "12082", "votes_allowed" : "1", "candidates" : [
+    { "name" : "No", "party_code" : "NON", "votes" : "6939" }, 
+    { "name" : "Yes", "party_code" : "NON", "votes" : "5143" } ] },
+  { "name" : "8. APPOINTMENTS", "contest_number" : "433", "total_votes" : "11860", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Yes", "party_code" : "NON", "votes" : "6051" }, 
+    { "name" : "No", "party_code" : "NON", "votes" : "5809" } ] },
+  { "name" : "9. PLANNING COMMISSION", "contest_number" : "434", "total_votes" : "11929", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Yes", "party_code" : "NON", "votes" : "7462" }, 
+    { "name" : "No", "party_code" : "NON", "votes" : "4467" } ] },
+  { "name" : "10. AMENDING THE CHARTER", "contest_number" : "435", "total_votes" : "11934", "votes_allowed" : "1", "candidates" : [
+    { "name" : "No", "party_code" : "NON", "votes" : "6187" }, 
+    { "name" : "Yes", "party_code" : "NON", "votes" : "5747" } ] },
+  { "name" : "11. AMENDING THE CHARTER", "contest_number" : "436", "total_votes" : "11954", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Yes", "party_code" : "NON", "votes" : "8136" }, 
+    { "name" : "No", "party_code" : "NON", "votes" : "3818" }
+  ]}
+]}

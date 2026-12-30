@@ -1,0 +1,85 @@
+{ "election_name" : "General Election", "election_date" : "November 08, 2022", "last_updated" : "November 22, 2022 02:54 PM", "precinct_count" : "2", "precincts_reporting" : "2", "contests" : [
+  { "name" : "Representative in Congress District 2", "contest_number" : "2", "total_votes" : "2222", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Allan W. Fung", "party_code" : "REP", "votes" : "1292" }, 
+    { "name" : "DEM Seth M. Magaziner", "party_code" : "DEM", "votes" : "855" }, 
+    { "name" : "MOD William H. Gilbert", "party_code" : "MOD", "votes" : "73" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "2" } ] },
+  { "name" : "Governor", "contest_number" : "3", "total_votes" : "2217", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Ashley Marie Kalus", "party_code" : "REP", "votes" : "1223" }, 
+    { "name" : "DEM Daniel J. McKee", "party_code" : "DEM", "votes" : "914" }, 
+    { "name" : "Ind Zachary Baker Hurwitz", "party_code" : "Ind", "votes" : "34" }, 
+    { "name" : "Lib Elijah J. Gizzarelli", "party_code" : "Lib", "votes" : "22" }, 
+    { "name" : "Ind Paul A. Rianna, Jr.", "party_code" : "Ind", "votes" : "18" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "6" } ] },
+  { "name" : "Lieutenant Governor", "contest_number" : "4", "total_votes" : "2206", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Aaron C. Guckian", "party_code" : "REP", "votes" : "1180" }, 
+    { "name" : "DEM Sabina Matos", "party_code" : "DEM", "votes" : "671" }, 
+    { "name" : "Ind Ross K. McCurdy", "party_code" : "Ind", "votes" : "353" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "2" } ] },
+  { "name" : "Secretary of State", "contest_number" : "5", "total_votes" : "2172", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Pat V. Cortellessa", "party_code" : "REP", "votes" : "1257" }, 
+    { "name" : "DEM Gregg Amore", "party_code" : "DEM", "votes" : "914" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "1" } ] },
+  { "name" : "Attorney General", "contest_number" : "6", "total_votes" : "2195", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Charles C. Calenda", "party_code" : "REP", "votes" : "1248" }, 
+    { "name" : "DEM Peter F. Neronha", "party_code" : "DEM", "votes" : "947" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "0" } ] },
+  { "name" : "General Treasurer", "contest_number" : "7", "total_votes" : "2172", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP James L. Lathrop", "party_code" : "REP", "votes" : "1345" }, 
+    { "name" : "DEM James A. Diossa", "party_code" : "DEM", "votes" : "827" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "0" } ] },
+  { "name" : "Senator in General Assembly District 21", "contest_number" : "28", "total_votes" : "2197", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Gordon E. Rogers", "party_code" : "REP", "votes" : "1331" }, 
+    { "name" : "DEM Giang Bui", "party_code" : "DEM", "votes" : "859" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "7" } ] },
+  { "name" : "Representative in General Assembly District 40", "contest_number" : "85", "total_votes" : "2197", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Michael W. Chippendale", "party_code" : "REP", "votes" : "1474" }, 
+    { "name" : "DEM Linda A. Nichols", "party_code" : "DEM", "votes" : "721" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "2" } ] },
+  { "name" : "Town Moderator Town of Foster", "contest_number" : "191", "total_votes" : "1808", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Robert A. Boyden", "party_code" : "REP", "votes" : "1752" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "56" } ] },
+  { "name" : "Town Clerk Town of Foster", "contest_number" : "192", "total_votes" : "1832", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Susan M. Dillon", "party_code" : "REP", "votes" : "1780" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "52" } ] },
+  { "name" : "Town Council Town of Foster", "contest_number" : "193", "total_votes" : "9849", "votes_allowed" : "5", "candidates" : [
+    { "name" : "REP Denise L. DiFranco", "party_code" : "REP", "votes" : "1218" }, 
+    { "name" : "REP Steven Paul Bellucci", "party_code" : "REP", "votes" : "1187" }, 
+    { "name" : "REP Heidi Rogers", "party_code" : "REP", "votes" : "1100" }, 
+    { "name" : "REP Christie H. Stone", "party_code" : "REP", "votes" : "1085" }, 
+    { "name" : "REP David A. Paolino", "party_code" : "REP", "votes" : "1034" }, 
+    { "name" : "DEM Cheryl A. Hawes", "party_code" : "DEM", "votes" : "943" }, 
+    { "name" : "DEM Scott M. Pollard", "party_code" : "DEM", "votes" : "904" }, 
+    { "name" : "DEM David A. Rathbun", "party_code" : "DEM", "votes" : "891" }, 
+    { "name" : "DEM George Leonard Sackal", "party_code" : "DEM", "votes" : "813" }, 
+    { "name" : "Ind Ronald Francis Cervasio", "party_code" : "Ind", "votes" : "651" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "23" } ] },
+  { "name" : "Non-Partisan School Committee Town of Foster", "contest_number" : "194", "total_votes" : "3542", "votes_allowed" : "2", "candidates" : [
+    { "name" : "Shelley D. Pezza", "party_code" : "NON", "votes" : "973" }, 
+    { "name" : "Eileen P. Cook", "party_code" : "NON", "votes" : "954" }, 
+    { "name" : "Jennifer A. Spaziano", "party_code" : "NON", "votes" : "802" }, 
+    { "name" : "Lauren E. Haynes", "party_code" : "NON", "votes" : "798" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "15" } ] },
+  { "name" : "Town Sergeant Town of Foster", "contest_number" : "195", "total_votes" : "1662", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Michael C. Coggeshall", "party_code" : "DEM", "votes" : "1600" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "62" } ] },
+  { "name" : "Tax Board of Review Town of Foster", "contest_number" : "196", "total_votes" : "1597", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Patricia J. Moreau", "party_code" : "DEM", "votes" : "1540" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "57" } ] },
+  { "name" : "1. URI NARRAGANSETT BAY CAMPUS - $100,000,000", "contest_number" : "346", "total_votes" : "2126", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1214" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "912" } ] },
+  { "name" : "2. RHODE ISLAND SCHOOL BUILDINGS - $250,000,000", "contest_number" : "347", "total_votes" : "2136", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1217" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "919" } ] },
+  { "name" : "3. GREEN ECONOMY BONDS - $50,000,000", "contest_number" : "348", "total_votes" : "2117", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1155" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "962" } ] },
+  { "name" : "4. CHARTER AMENDMENT RE: ANNUAL APPROPRIATIONS", "contest_number" : "392", "total_votes" : "2039", "votes_allowed" : "1", "candidates" : [
+    { "name" : "No", "party_code" : "NON", "votes" : "1085" }, 
+    { "name" : "Yes", "party_code" : "NON", "votes" : "954" } ] },
+  { "name" : "5. CHARTER AMENDMENT RE: TOWN TREASURER NAME CHANGE", "contest_number" : "393", "total_votes" : "2073", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Yes", "party_code" : "NON", "votes" : "1141" }, 
+    { "name" : "No", "party_code" : "NON", "votes" : "932" }
+  ]}
+]}

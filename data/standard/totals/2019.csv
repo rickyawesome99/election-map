@@ -36,14 +36,32 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2019-FL-state_house-38-special,general,kelly-smith-fl,Kelly Smith,Kelly Smith,D,,D,7685,,,ballotpedia
 2019-FL-state_house-7-special,general,jason-shoaf,Jason Shoaf,Jason Shoaf,R,,R,11606,,1,ballotpedia
 2019-FL-state_house-7-special,general,ryan-terrell-fl,Ryan Terrell,Ryan Terrell,D,,D,4671,,,ballotpedia
+2019-GA-state_house-152-special,general,jim-quinn,Jim Quinn,Jim Quinn,R,,O,3863,,,state_election_office
+2019-GA-state_house-152-special,general,bill-yearta,Bill Yearta,Bill Yearta,R,,R,3184,,,state_election_office
+2019-GA-state_house-152-special,general,mary-egler,Mary Egler,Mary Egler,D,,O,1409,,,state_election_office
+2019-GA-state_house-152-special,general,tyler-johnson-ga,Tyler Johnson,Tyler Johnson,R,,O,835,,,state_election_office
 2019-GA-state_house-152-special,runoff,bill-yearta,Bill Yearta,Bill Yearta,R,,R,3419,,1,ballotpedia
 2019-GA-state_house-152-special,runoff,jim-quinn,Jim Quinn,Jim Quinn,R,,O,3302,,,ballotpedia
+2019-GA-state_house-176-special,general,franklin-patten,Franklin Patten,Franklin Patten,R,,O,1522,,,state_election_office
+2019-GA-state_house-176-special,general,james-burchett,James Burchett,James Burchett,R,,R,1497,,,state_election_office
+2019-GA-state_house-176-special,general,barbara-seidman,Barbara Seidman,Barbara Seidman,D,,O,361,,,state_election_office
+2019-GA-state_house-176-special,general,barbara-griffin-ga,Barbara Griffin,Barbara Griffin,D,,O,144,,,state_election_office
 2019-GA-state_house-176-special,runoff,james-burchett,James Burchett,James Burchett,R,,R,2561,,1,ballotpedia
 2019-GA-state_house-176-special,runoff,franklin-patten,Franklin Patten,Franklin Patten,R,,O,1758,,,ballotpedia
 2019-GA-state_house-28-special,primary,chris-erwin,Chris Erwin,Chris Erwin,O,,O,4612,,1,site_files_2026-12
 2019-GA-state_house-28-special,primary,dan-gasaway,Dan Gasaway,Dan Gasaway,O,,O,1495,,,site_files_2026-12
+2019-GA-state_house-5-special,general,jesse-vaughn,Jesse Vaughn,Jesse Vaughn,R,,O,1187,,,state_election_office
+2019-GA-state_house-5-special,general,matt-barton,Matt Barton,Matt Barton,R,,R,816,,,state_election_office
+2019-GA-state_house-5-special,general,scott-tidwell,Scott Tidwell,Scott Tidwell,R,,O,739,,,state_election_office
+2019-GA-state_house-5-special,general,larry-massey,Larry Massey,Larry Massey Jr.,R,,O,524,,,state_election_office
+2019-GA-state_house-5-special,general,brian-rosser,Brian Rosser,Brian Rosser,D,,O,163,,,state_election_office
+2019-GA-state_house-5-special,general,steve-cochran,Steve Cochran,Steve Cochran,R,,O,92,,,state_election_office
 2019-GA-state_house-5-special,runoff,matt-barton,Matt Barton,Matt Barton,R,,R,1712,,1,ballotpedia
 2019-GA-state_house-5-special,runoff,jesse-vaughn,Jesse Vaughn,Jesse Vaughn,R,,O,1400,,,ballotpedia
+2019-GA-state_house-71-special,general,philip-singleton,Philip Singleton,Philip Singleton,R,,R,1843,,,state_election_office
+2019-GA-state_house-71-special,general,marcy-sakrison,Marcy Sakrison,Marcy Sakrison,R,,O,1711,,,state_election_office
+2019-GA-state_house-71-special,general,jill-prouty,Jill Prouty,Jill E. Prouty,D,,O,1107,,,state_election_office
+2019-GA-state_house-71-special,general,nina-blackwelder,Nina Blackwelder,Nina Blackwelder,R,,O,343,,,state_election_office
 2019-GA-state_house-71-special,runoff,philip-singleton,Philip Singleton,Philip Singleton,R,,R,2558,,1,ballotpedia
 2019-GA-state_house-71-special,runoff,marcy-sakrison,Marcy Sakrison,Marcy Sakrison,R,,O,1789,,,ballotpedia
 2019-IA-state_house-46-special,general,ross-wilburn,Ross Wilburn,Ross Wilburn,D,,D,1231,,1,ballotpedia
@@ -486,8 +504,13 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2019-MS-state_house-10,general,bobby-dailey,Bobby Dailey,Bobby E. Dailey,D,,D,2677,,,klarner_slers
 2019-MS-state_house-100,general,ken-morgan,Ken Morgan,Ken Morgan,R,,R,6844,1,1,klarner_slers
 2019-MS-state_house-101,general,kent-mccarty,Kent McCarty,Kent McCarty,R,,R,7719,,1,klarner_slers
-2019-MS-state_house-101-special,runoff,kent-mccarty,Kent McCarty,Kent McCarty,O,Nonpartisan,O,1761,,1,ballotpedia
-2019-MS-state_house-101-special,runoff,steven-utroska,Steven Utroska,Steven Utroska,O,Nonpartisan,O,826,,,ballotpedia
+2019-MS-state_house-101-special,general,kent-mccarty,Kent McCarty,Kent McCarty,O,Nonpartisan,O,1246,,,ms_sos
+2019-MS-state_house-101-special,general,steven-utroska,Steven Utroska,Steven Utroska,O,Nonpartisan,O,751,,,ms_sos
+2019-MS-state_house-101-special,general,andrew-waites,Andrew Waites,Andrew Waites,O,Nonpartisan,O,717,,,ms_sos
+2019-MS-state_house-101-special,general,daniel-waide,Daniel Waide,Daniel Waide,O,Nonpartisan,O,250,,,ms_sos
+2019-MS-state_house-101-special,general,gary-crist,Gary Crist,Gary Crist,O,Nonpartisan,O,244,,,ms_sos
+2019-MS-state_house-101-special,runoff,kent-mccarty,Kent McCarty,Kent McCarty,O,Nonpartisan,O,1761,,1,ms_sos
+2019-MS-state_house-101-special,runoff,steven-utroska,Steven Utroska,Steven Utroska,O,Nonpartisan,O,826,,,ms_sos
 2019-MS-state_house-102,general,missy-mcgee,Missy McGee,Missy Warren McGee,R,,R,3891,,1,klarner_slers
 2019-MS-state_house-102,general,brandon-terrion-rue,Brandon Terrion Rue,Brandon Terrion Rue,D,,D,2182,,,klarner_slers
 2019-MS-state_house-103,general,percy-watson,Percy Watson,Percy W. Watson,D,,D,4866,1,1,klarner_slers

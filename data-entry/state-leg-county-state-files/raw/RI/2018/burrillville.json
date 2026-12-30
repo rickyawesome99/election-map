@@ -1,0 +1,79 @@
+{ "election_name" : "General Election", "election_date" : "November 6, 2018", "last_updated" : "November 19, 2018 03:04 PM", "precinct_count" : "6", "precincts_reporting" : "6", "contests" : [
+  { "name" : "Senator in Congress", "contest_number" : "301", "total_votes" : "6033", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Robert G. Flanders, Jr.", "party_code" : "REP", "votes" : "3366" }, 
+    { "name" : "Sheldon Whitehouse", "party_code" : "DEM", "votes" : "2656" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "11" } ] },
+  { "name" : "Representative in Congress District 2", "contest_number" : "303", "total_votes" : "5959", "votes_allowed" : "1", "candidates" : [
+    { "name" : "James R. Langevin", "party_code" : "DEM", "votes" : "3117" }, 
+    { "name" : "Salvatore G. Caiozzo", "party_code" : "REP", "votes" : "2831" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "11" } ] },
+  { "name" : "Governor", "contest_number" : "304", "total_votes" : "6025", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Allan W. Fung", "party_code" : "REP", "votes" : "3364" }, 
+    { "name" : "Gina M. Raimondo", "party_code" : "DEM", "votes" : "1880" }, 
+    { "name" : "Joseph A. Trillo", "party_code" : "Ind", "votes" : "358" }, 
+    { "name" : "William H. Gilbert", "party_code" : "MOD", "votes" : "210" }, 
+    { "name" : "Luis Daniel Munoz", "party_code" : "Ind", "votes" : "105" }, 
+    { "name" : "Anne Armstrong", "party_code" : "Com", "votes" : "90" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "18" } ] },
+  { "name" : "Lieutenant Governor", "contest_number" : "305", "total_votes" : "5876", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Daniel J. McKee", "party_code" : "DEM", "votes" : "2730" }, 
+    { "name" : "Paul E. Pence", "party_code" : "REP", "votes" : "2571" }, 
+    { "name" : "Ross K. McCurdy", "party_code" : "Ind", "votes" : "222" }, 
+    { "name" : "Jonathan J. Riccitelli", "party_code" : "Ind", "votes" : "190" }, 
+    { "name" : "Joel J. Hellmann", "party_code" : "MOD", "votes" : "152" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "11" } ] },
+  { "name" : "Secretary of State", "contest_number" : "306", "total_votes" : "5860", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Nellie M. Gorbea", "party_code" : "DEM", "votes" : "3056" }, 
+    { "name" : "Pat V. Cortellessa", "party_code" : "REP", "votes" : "2799" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "5" } ] },
+  { "name" : "Attorney General", "contest_number" : "307", "total_votes" : "5395", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Peter F. Neronha", "party_code" : "DEM", "votes" : "3539" }, 
+    { "name" : "Alan Gordon", "party_code" : "Com", "votes" : "1784" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "72" } ] },
+  { "name" : "General Treasurer", "contest_number" : "308", "total_votes" : "5840", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Seth Magaziner", "party_code" : "DEM", "votes" : "2934" }, 
+    { "name" : "Michael G. Riley", "party_code" : "REP", "votes" : "2896" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "10" } ] },
+  { "name" : "Senator in General Assembly District 23", "contest_number" : "331", "total_votes" : "5970", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Jessica de la Cruz", "party_code" : "REP", "votes" : "3198" }, 
+    { "name" : "Kevin D. Heitke", "party_code" : "DEM", "votes" : "2764" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "8" } ] },
+  { "name" : "Representative in General Assembly District 47", "contest_number" : "393", "total_votes" : "4957", "votes_allowed" : "1", "candidates" : [
+    { "name" : "David J. Place", "party_code" : "REP", "votes" : "2789" }, 
+    { "name" : "Cale P. Keable", "party_code" : "DEM", "votes" : "2149" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "19" } ] },
+  { "name" : "Representative in General Assembly District 48", "contest_number" : "394", "total_votes" : "824", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Brian C. Newberry", "party_code" : "REP", "votes" : "790" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "34" } ] },
+  { "name" : "Town Council TOWN OF BURRILLVILLE", "contest_number" : "429", "total_votes" : "21465", "votes_allowed" : "4", "candidates" : [
+    { "name" : "Donald A. Fox", "party_code" : "REP", "votes" : "2845" }, 
+    { "name" : "Amanda K. Gingell", "party_code" : "DEM", "votes" : "2570" }, 
+    { "name" : "Stephen N. Rawson", "party_code" : "REP", "votes" : "2328" }, 
+    { "name" : "Dennis M. Anderson", "party_code" : "REP", "votes" : "2163" }, 
+    { "name" : "Scott Anthony Cardon", "party_code" : "DEM", "votes" : "2087" }, 
+    { "name" : "Cynthia J. Lussier", "party_code" : "DEM", "votes" : "2066" }, 
+    { "name" : "Michael R. Lamoureux", "party_code" : "DEM", "votes" : "2051" }, 
+    { "name" : "Justin P. Batalon", "party_code" : "REP", "votes" : "1866" }, 
+    { "name" : "Mark A. St. Pierre", "party_code" : "Ind", "votes" : "1443" }, 
+    { "name" : "John Anthony Scott", "party_code" : "Ind", "votes" : "1220" }, 
+    { "name" : "Matthew J. Zanni", "party_code" : "Ind", "votes" : "808" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "18" } ] },
+  { "name" : "Non-Partisan School Committee TOWN OF BURRILLVILLE", "contest_number" : "430", "total_votes" : "20949", "votes_allowed" : "5", "candidates" : [
+    { "name" : "Silvia A. St. Pierre", "party_code" : "NON", "votes" : "3879" }, 
+    { "name" : "Alexandra LeClair", "party_code" : "NON", "votes" : "3801" }, 
+    { "name" : "Terri A. Lacey", "party_code" : "NON", "votes" : "3689" }, 
+    { "name" : "Donison L. Allen", "party_code" : "NON", "votes" : "3339" }, 
+    { "name" : "Sean M. Bouzan", "party_code" : "NON", "votes" : "3133" }, 
+    { "name" : "Victor Bevilacqua, Jr.", "party_code" : "NON", "votes" : "3027" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "81" } ] },
+  { "name" : "1. RHODE ISLAND SCHOOL BUILDINGS - $250,000,000", "contest_number" : "656", "total_votes" : "5713", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "3840" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1873" } ] },
+  { "name" : "2. HIGHER EDUCATION FACILITIES - $70,000,000", "contest_number" : "657", "total_votes" : "5660", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3185" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2475" } ] },
+  { "name" : "3. GREEN ECONOMY AND CLEAN WATER - $47,300,000", "contest_number" : "658", "total_votes" : "5695", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "4085" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1610" }
+  ]}
+]}

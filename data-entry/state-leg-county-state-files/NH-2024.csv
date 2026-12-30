@@ -1,0 +1,917 @@
+race_id,round,county_fips,candidate,slot,votes,source
+2024-NH-state_house-BE1,general,33001,David Rose,D,1000,medsl_precinct_2024
+2024-NH-state_house-BE1,general,33001,Tom Ploszaj,R,1342,medsl_precinct_2024
+2024-NH-state_house-BE1,general,33001,Write-In,O,1,medsl_precinct_2024
+2024-NH-state_house-BE2,general,33001,Ben Brookmyer,D,1579,medsl_precinct_2024
+2024-NH-state_house-BE2,general,33001,Lynn Thomas,D,1913,medsl_precinct_2024
+2024-NH-state_house-BE2,general,33001,Matt Coker,R,2648,medsl_precinct_2024
+2024-NH-state_house-BE2,general,33001,Matthew Lunney,R,2112,medsl_precinct_2024
+2024-NH-state_house-BE2,general,33001,Write-In,O,8,medsl_precinct_2024
+2024-NH-state_house-BE3,general,33001,Andrew R Sanborn,D,1816,medsl_precinct_2024
+2024-NH-state_house-BE3,general,33001,Juliet Harvey-Bolia,R,2333,medsl_precinct_2024
+2024-NH-state_house-BE3,general,33001,Write-In,O,3,medsl_precinct_2024
+2024-NH-state_house-BE4,general,33001,Travis Toner,R,3011,medsl_precinct_2024
+2024-NH-state_house-BE4,general,33001,Write-In,O,48,medsl_precinct_2024
+2024-NH-state_house-BE5,general,33001,Charlie St Clair,D,3641,medsl_precinct_2024
+2024-NH-state_house-BE5,general,33001,Erika Gray,D,2919,medsl_precinct_2024
+2024-NH-state_house-BE5,general,33001,Jon Hildreth,D,3224,medsl_precinct_2024
+2024-NH-state_house-BE5,general,33001,Mike Bordes,R,4040,medsl_precinct_2024
+2024-NH-state_house-BE5,general,33001,Richard Littlefield,R,3464,medsl_precinct_2024
+2024-NH-state_house-BE5,general,33001,Sheri Minor,R,3852,medsl_precinct_2024
+2024-NH-state_house-BE5,general,33001,Steven T Bogert,R,3703,medsl_precinct_2024
+2024-NH-state_house-BE5,general,33001,Wendy Chase,D,3075,medsl_precinct_2024
+2024-NH-state_house-BE5,general,33001,Write-In,O,12,medsl_precinct_2024
+2024-NH-state_house-BE6,general,33001,Bob McLean,D,3642,medsl_precinct_2024
+2024-NH-state_house-BE6,general,33001,David Nagel,R,4731,medsl_precinct_2024
+2024-NH-state_house-BE6,general,33001,Glen Aldrich,R,4262,medsl_precinct_2024
+2024-NH-state_house-BE6,general,33001,Harry H Bean,R,4997,medsl_precinct_2024
+2024-NH-state_house-BE6,general,33001,Jonathan D Arsenault,D,2805,medsl_precinct_2024
+2024-NH-state_house-BE6,general,33001,Kurt Webber,D,3645,medsl_precinct_2024
+2024-NH-state_house-BE6,general,33001,Lena Nirk,D,3382,medsl_precinct_2024
+2024-NH-state_house-BE6,general,33001,Russell Dumais,R,4673,medsl_precinct_2024
+2024-NH-state_house-BE6,general,33001,Write-In,O,17,medsl_precinct_2024
+2024-NH-state_house-BE7,general,33001,Barbara Comtois,R,4031,medsl_precinct_2024
+2024-NH-state_house-BE7,general,33001,Paul A Terry,R,4019,medsl_precinct_2024
+2024-NH-state_house-BE7,general,33001,Peter R Varney,R,4159,medsl_precinct_2024
+2024-NH-state_house-BE7,general,33001,Ruth Larson,D,2547,medsl_precinct_2024
+2024-NH-state_house-BE7,general,33001,Stephanie Vuolo,D,2124,medsl_precinct_2024
+2024-NH-state_house-BE7,general,33001,Susan Church Stevens,D,2130,medsl_precinct_2024
+2024-NH-state_house-BE7,general,33001,Write-In,O,8,medsl_precinct_2024
+2024-NH-state_house-BE8,general,33001,Don House,D,2680,medsl_precinct_2024
+2024-NH-state_house-BE8,general,33001,Douglas Trottier,R,4569,medsl_precinct_2024
+2024-NH-state_house-BE8,general,33001,Lisa M Freeman,R,4445,medsl_precinct_2024
+2024-NH-state_house-BE8,general,33001,Sheryl Anderson,D,3014,medsl_precinct_2024
+2024-NH-state_house-BE8,general,33001,Write-In,O,10,medsl_precinct_2024
+2024-NH-state_house-CA1,general,33003,David Paige,D,2974,medsl_precinct_2024
+2024-NH-state_house-CA1,general,33003,Karen C Umberger,R,2826,medsl_precinct_2024
+2024-NH-state_house-CA1,general,33003,Stephen L Woodcock,D,3284,medsl_precinct_2024
+2024-NH-state_house-CA1,general,33003,Tom Buco,D,2901,medsl_precinct_2024
+2024-NH-state_house-CA1,general,33003,Write-In,O,7,medsl_precinct_2024
+2024-NH-state_house-CA2,general,33003,Anita Burroughs,D,2832,medsl_precinct_2024
+2024-NH-state_house-CA2,general,33003,Chris McAleer,D,2635,medsl_precinct_2024
+2024-NH-state_house-CA2,general,33003,Maureen Blanchard,R,2048,medsl_precinct_2024
+2024-NH-state_house-CA2,general,33003,Write-In,O,11,medsl_precinct_2024
+2024-NH-state_house-CA3,general,33003,Joseph Hamblen,R,3335,medsl_precinct_2024
+2024-NH-state_house-CA3,general,33003,Karel A Crawford,R,3771,medsl_precinct_2024
+2024-NH-state_house-CA3,general,33003,Kim Johnson,D,3170,medsl_precinct_2024
+2024-NH-state_house-CA3,general,33003,Sandra Ringelstein,D,3115,medsl_precinct_2024
+2024-NH-state_house-CA3,general,33003,Write-In,O,7,medsl_precinct_2024
+2024-NH-state_house-CA4,general,33003,Donna V Ackerman,D,2542,medsl_precinct_2024
+2024-NH-state_house-CA4,general,33003,Lino M Avellani,R,3600,medsl_precinct_2024
+2024-NH-state_house-CA4,general,33003,Mike Belcher,R,3232,medsl_precinct_2024
+2024-NH-state_house-CA4,general,33003,Write-In,O,7,medsl_precinct_2024
+2024-NH-state_house-CA5,general,33003,Jonathan H Smith,R,1890,medsl_precinct_2024
+2024-NH-state_house-CA5,general,33003,Write-In,O,43,medsl_precinct_2024
+2024-NH-state_house-CA6,general,33003,John T MacDonald,R,3332,medsl_precinct_2024
+2024-NH-state_house-CA6,general,33003,Karen Burnett-Kurie,D,2327,medsl_precinct_2024
+2024-NH-state_house-CA6,general,33003,Katy Peternel,R,3134,medsl_precinct_2024
+2024-NH-state_house-CA6,general,33003,Kayla Hewitt,D,2862,medsl_precinct_2024
+2024-NH-state_house-CA6,general,33003,Write-In,O,6,medsl_precinct_2024
+2024-NH-state_house-CA7,general,33003,Bobbi Boudman,D,3871,medsl_precinct_2024
+2024-NH-state_house-CA7,general,33003,Glenn Cordelli,R,5095,medsl_precinct_2024
+2024-NH-state_house-CA7,general,33003,Write-In,O,7,medsl_precinct_2024
+2024-NH-state_house-CA8,general,33003,Brian R Taylor,R,6555,medsl_precinct_2024
+2024-NH-state_house-CA8,general,33003,James Pittman,D,4823,medsl_precinct_2024
+2024-NH-state_house-CA8,general,33003,Richard R Brown,R,7137,medsl_precinct_2024
+2024-NH-state_house-CA8,general,33003,Rob Davies,D,4770,medsl_precinct_2024
+2024-NH-state_house-CA8,general,33003,Write-In,O,6,medsl_precinct_2024
+2024-NH-state_house-CH1,general,33005,Dylan Germana,D,1639,medsl_precinct_2024
+2024-NH-state_house-CH1,general,33005,Write-In,O,12,medsl_precinct_2024
+2024-NH-state_house-CH10,general,33005,Alan Gross,D,1921,medsl_precinct_2024
+2024-NH-state_house-CH10,general,33005,Barry Faulkner,D,2250,medsl_precinct_2024
+2024-NH-state_house-CH10,general,33005,Daniel Leclair,R,2187,medsl_precinct_2024
+2024-NH-state_house-CH10,general,33005,Sly Karasinski,R,2220,medsl_precinct_2024
+2024-NH-state_house-CH11,general,33005,Denis Vincent Murphy II,R,1110,medsl_precinct_2024
+2024-NH-state_house-CH11,general,33005,Natalie Quevedo,D,882,medsl_precinct_2024
+2024-NH-state_house-CH11,general,33005,Write-In,O,2,medsl_precinct_2024
+2024-NH-state_house-CH12,general,33005,Dick H Thackston III,R,1366,medsl_precinct_2024
+2024-NH-state_house-CH12,general,33005,Jack Gettens,D,1128,medsl_precinct_2024
+2024-NH-state_house-CH12,general,33005,Write-In,O,3,medsl_precinct_2024
+2024-NH-state_house-CH13,general,33005,Donald R Primrose,R,2000,medsl_precinct_2024
+2024-NH-state_house-CH13,general,33005,Richard Ames,D,2155,medsl_precinct_2024
+2024-NH-state_house-CH14,general,33005,Deni Dickler,D,1270,medsl_precinct_2024
+2024-NH-state_house-CH14,general,33005,John B Hunt,R,2351,medsl_precinct_2024
+2024-NH-state_house-CH14,general,33005,Write-In,O,1,medsl_precinct_2024
+2024-NH-state_house-CH15,general,33005,Jerry L Sickels,R,6041,medsl_precinct_2024
+2024-NH-state_house-CH15,general,33005,John W Winter,R,6142,medsl_precinct_2024
+2024-NH-state_house-CH15,general,33005,Nicholas Germana,D,9927,medsl_precinct_2024
+2024-NH-state_house-CH15,general,33005,Samantha Jacobs,D,10363,medsl_precinct_2024
+2024-NH-state_house-CH15,general,33005,Write-In,O,23,medsl_precinct_2024
+2024-NH-state_house-CH16,general,33005,Bob Willis,R,3379,medsl_precinct_2024
+2024-NH-state_house-CH16,general,33005,James Gruber,D,4879,medsl_precinct_2024
+2024-NH-state_house-CH16,general,33005,Write-In,O,3,medsl_precinct_2024
+2024-NH-state_house-CH17,general,33005,Jennifer Rhodes,R,5204,medsl_precinct_2024
+2024-NH-state_house-CH17,general,33005,Kristan Tilton,D,3973,medsl_precinct_2024
+2024-NH-state_house-CH17,general,33005,Write-In,O,3,medsl_precinct_2024
+2024-NH-state_house-CH18,general,33005,Hannah Bissex,D,3420,medsl_precinct_2024
+2024-NH-state_house-CH18,general,33005,Jim Qualey,R,3903,medsl_precinct_2024
+2024-NH-state_house-CH18,general,33005,Rita Mattson,R,4061,medsl_precinct_2024
+2024-NH-state_house-CH18,general,33005,Tom Hsu,D,3056,medsl_precinct_2024
+2024-NH-state_house-CH18,general,33005,Write-In,O,1,medsl_precinct_2024
+2024-NH-state_house-CH2,general,33005,Dru Fox,D,1563,medsl_precinct_2024
+2024-NH-state_house-CH2,general,33005,Nathan Carbone,R,816,medsl_precinct_2024
+2024-NH-state_house-CH2,general,33005,Write-In,O,2,medsl_precinct_2024
+2024-NH-state_house-CH3,general,33005,Philip Jones,D,2014,medsl_precinct_2024
+2024-NH-state_house-CH3,general,33005,Write-In,O,37,medsl_precinct_2024
+2024-NH-state_house-CH4,general,33005,Jodi Newell,D,1553,medsl_precinct_2024
+2024-NH-state_house-CH4,general,33005,Thomas Savastano,R,814,medsl_precinct_2024
+2024-NH-state_house-CH4,general,33005,Write-In,O,8,medsl_precinct_2024
+2024-NH-state_house-CH5,general,33005,Lucy McVitty Weber,D,1610,medsl_precinct_2024
+2024-NH-state_house-CH5,general,33005,William J Sommer,R,1211,medsl_precinct_2024
+2024-NH-state_house-CH5,general,33005,Write-In,O,3,medsl_precinct_2024
+2024-NH-state_house-CH6,general,33005,Cathryn A Harvey,D,2611,medsl_precinct_2024
+2024-NH-state_house-CH6,general,33005,Paul Berch,D,2620,medsl_precinct_2024
+2024-NH-state_house-CH6,general,33005,Robert Sutherland,R,2063,medsl_precinct_2024
+2024-NH-state_house-CH6,general,33005,Sean Graves,R,2500,medsl_precinct_2024
+2024-NH-state_house-CH6,general,33005,Write-In,O,4,medsl_precinct_2024
+2024-NH-state_house-CH7,general,33005,Terri O'Rorke,D,1899,medsl_precinct_2024
+2024-NH-state_house-CH7,general,33005,Write-In,O,21,medsl_precinct_2024
+2024-NH-state_house-CH8,general,33005,Lucius Parshall,D,2005,medsl_precinct_2024
+2024-NH-state_house-CH8,general,33005,Write-In,O,54,medsl_precinct_2024
+2024-NH-state_house-CH9,general,33005,Daniel Adams Eaton,D,1485,medsl_precinct_2024
+2024-NH-state_house-CH9,general,33005,Rich Nalevanko,R,1524,medsl_precinct_2024
+2024-NH-state_house-CO1,general,33007,Cathleen A Fountain,D,1544,medsl_precinct_2024
+2024-NH-state_house-CO1,general,33007,James W Tierney Jr.,R,1632,medsl_precinct_2024
+2024-NH-state_house-CO1,general,33007,Sean C Durkin,R,1960,medsl_precinct_2024
+2024-NH-state_house-CO1,general,33007,Write-In,O,4,medsl_precinct_2024
+2024-NH-state_house-CO2,general,33007,Arnold G Davis,R,1734,medsl_precinct_2024
+2024-NH-state_house-CO2,general,33007,Write-In,O,4,medsl_precinct_2024
+2024-NH-state_house-CO3,general,33007,Mike Ouellet,R,1465,medsl_precinct_2024
+2024-NH-state_house-CO3,general,33007,Write-In,O,9,medsl_precinct_2024
+2024-NH-state_house-CO4,general,33007,Seth King,R,1425,medsl_precinct_2024
+2024-NH-state_house-CO4,general,33007,Suzy Colt,D,1143,medsl_precinct_2024
+2024-NH-state_house-CO5,general,33007,Brian L Valerino,R,2032,medsl_precinct_2024
+2024-NH-state_house-CO5,general,33007,Corinne Cascadden,D,1768,medsl_precinct_2024
+2024-NH-state_house-CO5,general,33007,Henry W Noel,D,1561,medsl_precinct_2024
+2024-NH-state_house-CO5,general,33007,Peter Morency,R,1932,medsl_precinct_2024
+2024-NH-state_house-CO5,general,33007,Write-In,O,2,medsl_precinct_2024
+2024-NH-state_house-CO6,general,33007,Maggie Baker,D,981,medsl_precinct_2024
+2024-NH-state_house-CO6,general,33007,Michael P Murphy,R,1175,medsl_precinct_2024
+2024-NH-state_house-CO6,general,33007,Write-In,O,2,medsl_precinct_2024
+2024-NH-state_house-CO7,general,33007,Eamon Kelley,D,3039,medsl_precinct_2024
+2024-NH-state_house-CO7,general,33007,Lori Korzen,R,3421,medsl_precinct_2024
+2024-NH-state_house-CO7,general,33007,Write-In,O,4,medsl_precinct_2024
+2024-NH-state_house-GR1,general,33009,Calvin Beaulier,R,2911,medsl_precinct_2024
+2024-NH-state_house-GR1,general,33009,Darrell A Louis,R,3238,medsl_precinct_2024
+2024-NH-state_house-GR1,general,33009,Joseph Barton,R,3039,medsl_precinct_2024
+2024-NH-state_house-GR1,general,33009,Linda Massimilla,D,2755,medsl_precinct_2024
+2024-NH-state_house-GR1,general,33009,Timothy T Egan,D,2551,medsl_precinct_2024
+2024-NH-state_house-GR1,general,33009,Vern Masters,D,2203,medsl_precinct_2024
+2024-NH-state_house-GR1,general,33009,Write-In,O,1,medsl_precinct_2024
+2024-NH-state_house-GR10,general,33009,John Sellers,R,1490,medsl_precinct_2024
+2024-NH-state_house-GR10,general,33009,Richard A Lobban Jr.,D,1284,medsl_precinct_2024
+2024-NH-state_house-GR10,general,33009,Write-In,O,4,medsl_precinct_2024
+2024-NH-state_house-GR11,general,33009,Lex Berezhny,R,1826,medsl_precinct_2024
+2024-NH-state_house-GR11,general,33009,Write-In,O,25,medsl_precinct_2024
+2024-NH-state_house-GR12,general,33009,Ellen Rockmore,D,6305,medsl_precinct_2024
+2024-NH-state_house-GR12,general,33009,Mary Hakken-Phillips,D,6315,medsl_precinct_2024
+2024-NH-state_house-GR12,general,33009,Russell Muirhead,D,6351,medsl_precinct_2024
+2024-NH-state_house-GR12,general,33009,Terry Spahr,D,6174,medsl_precinct_2024
+2024-NH-state_house-GR12,general,33009,Write-In,O,19,medsl_precinct_2024
+2024-NH-state_house-GR13,general,33009,Laurel Stavis,D,1982,medsl_precinct_2024
+2024-NH-state_house-GR13,general,33009,Write-In,O,17,medsl_precinct_2024
+2024-NH-state_house-GR14,general,33009,George Sykes,D,2216,medsl_precinct_2024
+2024-NH-state_house-GR14,general,33009,Write-In,O,7,medsl_precinct_2024
+2024-NH-state_house-GR15,general,33009,Thomas Cormen,D,2170,medsl_precinct_2024
+2024-NH-state_house-GR15,general,33009,Write-In,O,6,medsl_precinct_2024
+2024-NH-state_house-GR16,general,33009,David Fracht,D,1867,medsl_precinct_2024
+2024-NH-state_house-GR16,general,33009,Write-In,O,25,medsl_precinct_2024
+2024-NH-state_house-GR17,general,33009,Susan Almy,D,6376,medsl_precinct_2024
+2024-NH-state_house-GR17,general,33009,Write-In,O,36,medsl_precinct_2024
+2024-NH-state_house-GR18,general,33009,Carolyn Fluehr-Lobban,D,5069,medsl_precinct_2024
+2024-NH-state_house-GR18,general,33009,Donald McFarlane,R,5533,medsl_precinct_2024
+2024-NH-state_house-GR18,general,33009,Write-In,O,4,medsl_precinct_2024
+2024-NH-state_house-GR2,general,33009,Eddie Qi,R,849,medsl_precinct_2024
+2024-NH-state_house-GR2,general,33009,Jared Sullivan,D,1529,medsl_precinct_2024
+2024-NH-state_house-GR2,general,33009,Write-In,O,3,medsl_precinct_2024
+2024-NH-state_house-GR3,general,33009,Jerry M Stringham,D,1146,medsl_precinct_2024
+2024-NH-state_house-GR3,general,33009,Paul H Schirduan,R,821,medsl_precinct_2024
+2024-NH-state_house-GR3,general,33009,Write-In,O,4,medsl_precinct_2024
+2024-NH-state_house-GR4,general,33009,Heather P Baldwin,D,1211,medsl_precinct_2024
+2024-NH-state_house-GR4,general,33009,Steven Babin,R,1046,medsl_precinct_2024
+2024-NH-state_house-GR4,general,33009,Write-In,O,1,medsl_precinct_2024
+2024-NH-state_house-GR5,general,33009,Dustin Vigneault,D,1217,medsl_precinct_2024
+2024-NH-state_house-GR5,general,33009,Marie L Bjelobrk,R,2088,medsl_precinct_2024
+2024-NH-state_house-GR5,general,33009,Rachael E Booth,D,1375,medsl_precinct_2024
+2024-NH-state_house-GR5,general,33009,Rick Ladd,R,2126,medsl_precinct_2024
+2024-NH-state_house-GR5,general,33009,Write-In,O,25,medsl_precinct_2024
+2024-NH-state_house-GR6,general,33009,Jolene T Farmer,D,1099,medsl_precinct_2024
+2024-NH-state_house-GR6,general,33009,Linda Franz,R,1326,medsl_precinct_2024
+2024-NH-state_house-GR6,general,33009,Write-In,O,3,medsl_precinct_2024
+2024-NH-state_house-GR7,general,33009,Janet Marie Lucas,D,1057,medsl_precinct_2024
+2024-NH-state_house-GR7,general,33009,Jon A Gablinske,R,1034,medsl_precinct_2024
+2024-NH-state_house-GR7,general,33009,Write-In,O,1,medsl_precinct_2024
+2024-NH-state_house-GR8,general,33009,Bill Bolton,D,3079,medsl_precinct_2024
+2024-NH-state_house-GR8,general,33009,Peter Lovett,D,3165,medsl_precinct_2024
+2024-NH-state_house-GR8,general,33009,Sallie Fellows,D,3204,medsl_precinct_2024
+2024-NH-state_house-GR8,general,33009,Timothy F Sweetsir,R,2685,medsl_precinct_2024
+2024-NH-state_house-GR8,general,33009,Write-In,O,43,medsl_precinct_2024
+2024-NH-state_house-GR9,general,33009,Kevin M Howard,R,1233,medsl_precinct_2024
+2024-NH-state_house-GR9,general,33009,Thomas Oppel,D,1305,medsl_precinct_2024
+2024-NH-state_house-HI1,general,33011,Ann Balcom-Dadak,D,2772,medsl_precinct_2024
+2024-NH-state_house-HI1,general,33011,Bj Murphy,D,2814,medsl_precinct_2024
+2024-NH-state_house-HI1,general,33011,Jeffrey Tenczar,R,5308,medsl_precinct_2024
+2024-NH-state_house-HI1,general,33011,Lisa Brown,D,3059,medsl_precinct_2024
+2024-NH-state_house-HI1,general,33011,Paul L Dadak,D,2701,medsl_precinct_2024
+2024-NH-state_house-HI1,general,33011,Sandra Panek,R,5250,medsl_precinct_2024
+2024-NH-state_house-HI1,general,33011,Tim Mannion,R,5157,medsl_precinct_2024
+2024-NH-state_house-HI1,general,33011,Tom Mannion,R,5052,medsl_precinct_2024
+2024-NH-state_house-HI1,general,33011,Write-In,O,13,medsl_precinct_2024
+2024-NH-state_house-HI10,general,33011,Bill Ohm,R,2563,medsl_precinct_2024
+2024-NH-state_house-HI10,general,33011,Dana Albrecht,R,2206,medsl_precinct_2024
+2024-NH-state_house-HI10,general,33011,John Cawthron,R,2095,medsl_precinct_2024
+2024-NH-state_house-HI10,general,33011,Linda Harriott-Gathright,D,2788,medsl_precinct_2024
+2024-NH-state_house-HI10,general,33011,Marty Jack,D,2746,medsl_precinct_2024
+2024-NH-state_house-HI10,general,33011,Melbourne Moran Jr.,D,2414,medsl_precinct_2024
+2024-NH-state_house-HI10,general,33011,Write-In,O,7,medsl_precinct_2024
+2024-NH-state_house-HI11,general,33011,Kristie Hart,R,1856,medsl_precinct_2024
+2024-NH-state_house-HI11,general,33011,Laura Telerski,D,2586,medsl_precinct_2024
+2024-NH-state_house-HI11,general,33011,Manoj Chourasia,D,2368,medsl_precinct_2024
+2024-NH-state_house-HI11,general,33011,Peter Silva,R,1839,medsl_precinct_2024
+2024-NH-state_house-HI11,general,33011,Robert J Sullivan,R,1779,medsl_precinct_2024
+2024-NH-state_house-HI11,general,33011,Will Darby,D,2417,medsl_precinct_2024
+2024-NH-state_house-HI11,general,33011,Write-In,O,4,medsl_precinct_2024
+2024-NH-state_house-HI12,general,33011,Adam Presa,R,7918,medsl_precinct_2024
+2024-NH-state_house-HI12,general,33011,Bill Boyd,R,7949,medsl_precinct_2024
+2024-NH-state_house-HI12,general,33011,George R Dieter,D,6454,medsl_precinct_2024
+2024-NH-state_house-HI12,general,33011,James Flis,D,6447,medsl_precinct_2024
+2024-NH-state_house-HI12,general,33011,Jeanine Notter,R,7881,medsl_precinct_2024
+2024-NH-state_house-HI12,general,33011,John Frechette,R,7384,medsl_precinct_2024
+2024-NH-state_house-HI12,general,33011,Julie Miles,R,8096,medsl_precinct_2024
+2024-NH-state_house-HI12,general,33011,Kathryn Stack,D,7070,medsl_precinct_2024
+2024-NH-state_house-HI12,general,33011,Marc Nozell,D,6769,medsl_precinct_2024
+2024-NH-state_house-HI12,general,33011,Maureen Mooney,R,8483,medsl_precinct_2024
+2024-NH-state_house-HI12,general,33011,Nancy A Murphy,D,7999,medsl_precinct_2024
+2024-NH-state_house-HI12,general,33011,Rebecca Boutin,D,6977,medsl_precinct_2024
+2024-NH-state_house-HI12,general,33011,Rebekah Woodman,R,7240,medsl_precinct_2024
+2024-NH-state_house-HI12,general,33011,Rosemarie Rung,D,7945,medsl_precinct_2024
+2024-NH-state_house-HI12,general,33011,Tracy Coyer,R,7056,medsl_precinct_2024
+2024-NH-state_house-HI12,general,33011,Wendy En Thomas,D,7479,medsl_precinct_2024
+2024-NH-state_house-HI13,general,33011,Alejandro Urrutia,D,5033,medsl_precinct_2024
+2024-NH-state_house-HI13,general,33011,Andrew Prout,R,7002,medsl_precinct_2024
+2024-NH-state_house-HI13,general,33011,Cathy Kenny,R,7718,medsl_precinct_2024
+2024-NH-state_house-HI13,general,33011,Dillon Dumont,R,7519,medsl_precinct_2024
+2024-NH-state_house-HI13,general,33011,Jeremy Slottje,R,6345,medsl_precinct_2024
+2024-NH-state_house-HI13,general,33011,John Knowles,D,5405,medsl_precinct_2024
+2024-NH-state_house-HI13,general,33011,Jordan G Ulery,R,6996,medsl_precinct_2024
+2024-NH-state_house-HI13,general,33011,Robert Wherry,R,6573,medsl_precinct_2024
+2024-NH-state_house-HI13,general,33011,Ryan Burke,D,5387,medsl_precinct_2024
+2024-NH-state_house-HI13,general,33011,Timothy Wyatt,D,5363,medsl_precinct_2024
+2024-NH-state_house-HI13,general,33011,Write-In,O,66,medsl_precinct_2024
+2024-NH-state_house-HI14,general,33011,Mahendra Bakshi,D,1525,medsl_precinct_2024
+2024-NH-state_house-HI14,general,33011,Michael Aniskovich,D,1920,medsl_precinct_2024
+2024-NH-state_house-HI14,general,33011,Raymond C Peeples Jr.,R,3060,medsl_precinct_2024
+2024-NH-state_house-HI14,general,33011,Richard W Lascelles,R,3111,medsl_precinct_2024
+2024-NH-state_house-HI14,general,33011,Write-In,O,4,medsl_precinct_2024
+2024-NH-state_house-HI15,general,33011,Lara Quiroga,D,2057,medsl_precinct_2024
+2024-NH-state_house-HI15,general,33011,Mark McLean,R,2656,medsl_precinct_2024
+2024-NH-state_house-HI15,general,33011,Mark Proulx,R,2605,medsl_precinct_2024
+2024-NH-state_house-HI15,general,33011,Thomas Katsiantonis,D,2092,medsl_precinct_2024
+2024-NH-state_house-HI15,general,33011,Write-In,O,2,medsl_precinct_2024
+2024-NH-state_house-HI16,general,33011,Dan Bergeron,D,2520,medsl_precinct_2024
+2024-NH-state_house-HI16,general,33011,Larry G Gagne,R,2530,medsl_precinct_2024
+2024-NH-state_house-HI16,general,33011,William Infantine,R,2387,medsl_precinct_2024
+2024-NH-state_house-HI16,general,33011,Write-In,O,12,medsl_precinct_2024
+2024-NH-state_house-HI17,general,33011,Ben Prescott,R,2332,medsl_precinct_2024
+2024-NH-state_house-HI17,general,33011,David J Preece,D,2368,medsl_precinct_2024
+2024-NH-state_house-HI17,general,33011,Linda Disilvestro,D,2736,medsl_precinct_2024
+2024-NH-state_house-HI17,general,33011,Write-In,O,15,medsl_precinct_2024
+2024-NH-state_house-HI18,general,33011,Jessica Grill,D,2296,medsl_precinct_2024
+2024-NH-state_house-HI18,general,33011,Julie Smith,D,2041,medsl_precinct_2024
+2024-NH-state_house-HI18,general,33011,Juliet Belle Dipietro,R,1934,medsl_precinct_2024
+2024-NH-state_house-HI18,general,33011,Steven Kesselring,R,2050,medsl_precinct_2024
+2024-NH-state_house-HI18,general,33011,Write-In,O,2,medsl_precinct_2024
+2024-NH-state_house-HI19,general,33011,Matt Drew,R,2134,medsl_precinct_2024
+2024-NH-state_house-HI19,general,33011,Samuel Petali,D,1590,medsl_precinct_2024
+2024-NH-state_house-HI19,general,33011,Suzanne L Chretien,D,1986,medsl_precinct_2024
+2024-NH-state_house-HI19,general,33011,Write-In,O,23,medsl_precinct_2024
+2024-NH-state_house-HI2,general,33011,Brian Labrie,R,6888,medsl_precinct_2024
+2024-NH-state_house-HI2,general,33011,Catherine A Rombeau,D,6602,medsl_precinct_2024
+2024-NH-state_house-HI2,general,33011,Danielle Evansic,R,6443,medsl_precinct_2024
+2024-NH-state_house-HI2,general,33011,Jeff Kerr,D,5976,medsl_precinct_2024
+2024-NH-state_house-HI2,general,33011,John Fitzgerald,D,6118,medsl_precinct_2024
+2024-NH-state_house-HI2,general,33011,John Schneller,R,6546,medsl_precinct_2024
+2024-NH-state_house-HI2,general,33011,Kevin Boyarsky,D,5993,medsl_precinct_2024
+2024-NH-state_house-HI2,general,33011,Kristin Noble,R,6929,medsl_precinct_2024
+2024-NH-state_house-HI2,general,33011,Linda Gould,R,6955,medsl_precinct_2024
+2024-NH-state_house-HI2,general,33011,Loren Foxx,D,6575,medsl_precinct_2024
+2024-NH-state_house-HI2,general,33011,Matthew Sullivan,D,6089,medsl_precinct_2024
+2024-NH-state_house-HI2,general,33011,Peter Kujawski,R,6495,medsl_precinct_2024
+2024-NH-state_house-HI2,general,33011,Shana Potvin,D,5968,medsl_precinct_2024
+2024-NH-state_house-HI2,general,33011,Ted Gorski,R,6894,medsl_precinct_2024
+2024-NH-state_house-HI2,general,33011,Write-In,O,32,medsl_precinct_2024
+2024-NH-state_house-HI20,general,33011,Alissandra Murray,D,1905,medsl_precinct_2024
+2024-NH-state_house-HI20,general,33011,Jose R Marte,R,1639,medsl_precinct_2024
+2024-NH-state_house-HI20,general,33011,Joshua Query,D,1680,medsl_precinct_2024
+2024-NH-state_house-HI20,general,33011,Pierre Dupont,R,1889,medsl_precinct_2024
+2024-NH-state_house-HI20,general,33011,Write-In,O,9,medsl_precinct_2024
+2024-NH-state_house-HI21,general,33011,Andrew Fromuth,R,2439,medsl_precinct_2024
+2024-NH-state_house-HI21,general,33011,Christine Seibert,D,3113,medsl_precinct_2024
+2024-NH-state_house-HI21,general,33011,Matthew B Wilhelm,D,2648,medsl_precinct_2024
+2024-NH-state_house-HI21,general,33011,Write-In,O,10,medsl_precinct_2024
+2024-NH-state_house-HI22,general,33011,Bill Gabler,R,1550,medsl_precinct_2024
+2024-NH-state_house-HI22,general,33011,Karl Beisel,R,1401,medsl_precinct_2024
+2024-NH-state_house-HI22,general,33011,Nicole Leapley,D,1614,medsl_precinct_2024
+2024-NH-state_house-HI22,general,33011,Patricia Cornell,D,1720,medsl_precinct_2024
+2024-NH-state_house-HI22,general,33011,Write-In,O,2,medsl_precinct_2024
+2024-NH-state_house-HI23,general,33011,Jean Jeudy,D,1699,medsl_precinct_2024
+2024-NH-state_house-HI23,general,33011,Maryngwanda Georges,D,1763,medsl_precinct_2024
+2024-NH-state_house-HI23,general,33011,Tim Peters,R,1385,medsl_precinct_2024
+2024-NH-state_house-HI23,general,33011,Write-In,O,2,medsl_precinct_2024
+2024-NH-state_house-HI24,general,33011,Chris Herbert,D,1767,medsl_precinct_2024
+2024-NH-state_house-HI24,general,33011,Dennis M Demars,R,1632,medsl_precinct_2024
+2024-NH-state_house-HI24,general,33011,Donald J Bouchard,D,1665,medsl_precinct_2024
+2024-NH-state_house-HI24,general,33011,Write-In,O,14,medsl_precinct_2024
+2024-NH-state_house-HI25,general,33011,Hyacinth J Landry,D,1143,medsl_precinct_2024
+2024-NH-state_house-HI25,general,33011,Kathleen Paquette,R,1333,medsl_precinct_2024
+2024-NH-state_house-HI25,general,33011,Kathy Staub,D,1252,medsl_precinct_2024
+2024-NH-state_house-HI25,general,33011,Write-In,O,4,medsl_precinct_2024
+2024-NH-state_house-HI26,general,33011,Brian D Cole,R,1882,medsl_precinct_2024
+2024-NH-state_house-HI26,general,33011,Michael Reuschel,D,1492,medsl_precinct_2024
+2024-NH-state_house-HI26,general,33011,Patrick N Long,D,1843,medsl_precinct_2024
+2024-NH-state_house-HI26,general,33011,Write-In,O,6,medsl_precinct_2024
+2024-NH-state_house-HI27,general,33011,Mary Murphy,R,1336,medsl_precinct_2024
+2024-NH-state_house-HI27,general,33011,Susan Kane,D,912,medsl_precinct_2024
+2024-NH-state_house-HI28,general,33011,David Erikson,D,1961,medsl_precinct_2024
+2024-NH-state_house-HI28,general,33011,Keith Erf,R,3255,medsl_precinct_2024
+2024-NH-state_house-HI28,general,33011,Luke Drake Jr.,D,1804,medsl_precinct_2024
+2024-NH-state_house-HI28,general,33011,Travis Corcoran,R,3004,medsl_precinct_2024
+2024-NH-state_house-HI28,general,33011,Write-In,O,1,medsl_precinct_2024
+2024-NH-state_house-HI29,general,33011,Henry R Giasson III,R,4566,medsl_precinct_2024
+2024-NH-state_house-HI29,general,33011,Jim Craig,D,4484,medsl_precinct_2024
+2024-NH-state_house-HI29,general,33011,Joe Alexander,R,5027,medsl_precinct_2024
+2024-NH-state_house-HI29,general,33011,Judi L Lanza,D,4385,medsl_precinct_2024
+2024-NH-state_house-HI29,general,33011,Judy Johnson,D,4323,medsl_precinct_2024
+2024-NH-state_house-HI29,general,33011,Melanie Renfrew-Hebert,D,4170,medsl_precinct_2024
+2024-NH-state_house-HI29,general,33011,Sheila Seidel,R,4876,medsl_precinct_2024
+2024-NH-state_house-HI29,general,33011,Sherri Reinfurt,R,4652,medsl_precinct_2024
+2024-NH-state_house-HI29,general,33011,Write-In,O,8,medsl_precinct_2024
+2024-NH-state_house-HI3,general,33011,David M Narkunas,R,1050,medsl_precinct_2024
+2024-NH-state_house-HI3,general,33011,Fred Davis,D,1419,medsl_precinct_2024
+2024-NH-state_house-HI3,general,33011,Joost Jg Baumeister,R,943,medsl_precinct_2024
+2024-NH-state_house-HI3,general,33011,Marc W Plamondon,D,1389,medsl_precinct_2024
+2024-NH-state_house-HI3,general,33011,Paige Beauchemin,D,1597,medsl_precinct_2024
+2024-NH-state_house-HI3,general,33011,Write-In,O,8,medsl_precinct_2024
+2024-NH-state_house-HI30,general,33011,Jim Creighton,R,3182,medsl_precinct_2024
+2024-NH-state_house-HI30,general,33011,Jim Fedolfi,R,2884,medsl_precinct_2024
+2024-NH-state_house-HI30,general,33011,Marjorie Porter,D,2528,medsl_precinct_2024
+2024-NH-state_house-HI30,general,33011,Michael H Schamel,D,2233,medsl_precinct_2024
+2024-NH-state_house-HI30,general,33011,Riche Colcombe,R,3172,medsl_precinct_2024
+2024-NH-state_house-HI30,general,33011,William Bryk,D,2141,medsl_precinct_2024
+2024-NH-state_house-HI30,general,33011,Write-In,O,5,medsl_precinct_2024
+2024-NH-state_house-HI31,general,33011,Jarvis M Adams IV,R,1081,medsl_precinct_2024
+2024-NH-state_house-HI31,general,33011,Molly C Howard,D,1244,medsl_precinct_2024
+2024-NH-state_house-HI32,general,33011,Diane Kelley,R,3784,medsl_precinct_2024
+2024-NH-state_house-HI32,general,33011,Jennifer Bernet,D,2377,medsl_precinct_2024
+2024-NH-state_house-HI32,general,33011,Jim Kofalt,R,3666,medsl_precinct_2024
+2024-NH-state_house-HI32,general,33011,Kermit Williams,D,2344,medsl_precinct_2024
+2024-NH-state_house-HI32,general,33011,Mike Pellerito,D,2349,medsl_precinct_2024
+2024-NH-state_house-HI32,general,33011,Shane Sirois,R,3689,medsl_precinct_2024
+2024-NH-state_house-HI32,general,33011,Write-In,O,1,medsl_precinct_2024
+2024-NH-state_house-HI33,general,33011,Jonah Orion Wheeler,D,2920,medsl_precinct_2024
+2024-NH-state_house-HI33,general,33011,Kimberly Thomas,R,1555,medsl_precinct_2024
+2024-NH-state_house-HI33,general,33011,Peter R Leishman,D,2932,medsl_precinct_2024
+2024-NH-state_house-HI33,general,33011,Write-In,O,28,medsl_precinct_2024
+2024-NH-state_house-HI34,general,33011,Daniel Leclerc,D,3979,medsl_precinct_2024
+2024-NH-state_house-HI34,general,33011,Daniel Veilleux,D,4025,medsl_precinct_2024
+2024-NH-state_house-HI34,general,33011,Diane Layton,R,3478,medsl_precinct_2024
+2024-NH-state_house-HI34,general,33011,Russ Hodgkins,R,3484,medsl_precinct_2024
+2024-NH-state_house-HI34,general,33011,Stephanie Grund,D,4209,medsl_precinct_2024
+2024-NH-state_house-HI34,general,33011,Terry Reiber,R,3240,medsl_precinct_2024
+2024-NH-state_house-HI35,general,33011,Kat McGhee,D,2856,medsl_precinct_2024
+2024-NH-state_house-HI35,general,33011,Liz Barbour,R,2867,medsl_precinct_2024
+2024-NH-state_house-HI35,general,33011,Sue Homola,R,2682,medsl_precinct_2024
+2024-NH-state_house-HI35,general,33011,Will Walker,D,2665,medsl_precinct_2024
+2024-NH-state_house-HI35,general,33011,Write-In,O,7,medsl_precinct_2024
+2024-NH-state_house-HI36,general,33011,Carol Schreck,D,2257,medsl_precinct_2024
+2024-NH-state_house-HI36,general,33011,Diane Pauer,R,2856,medsl_precinct_2024
+2024-NH-state_house-HI36,general,33011,John W Suiter,R,2690,medsl_precinct_2024
+2024-NH-state_house-HI36,general,33011,Peter A Cook,D,2409,medsl_precinct_2024
+2024-NH-state_house-HI36,general,33011,Write-In,O,2,medsl_precinct_2024
+2024-NH-state_house-HI37,general,33011,Megan A Murray,D,8424,medsl_precinct_2024
+2024-NH-state_house-HI37,general,33011,Pamela D Coughlin,R,8290,medsl_precinct_2024
+2024-NH-state_house-HI37,general,33011,Write-In,O,13,medsl_precinct_2024
+2024-NH-state_house-HI38,general,33011,Kim Rice,R,11070,medsl_precinct_2024
+2024-NH-state_house-HI38,general,33011,Luan Baci,D,7491,medsl_precinct_2024
+2024-NH-state_house-HI38,general,33011,Ralph G Boehm,R,9997,medsl_precinct_2024
+2024-NH-state_house-HI38,general,33011,Write-In,O,25,medsl_precinct_2024
+2024-NH-state_house-HI39,general,33011,Benjamin C Baroody,D,6117,medsl_precinct_2024
+2024-NH-state_house-HI39,general,33011,Jonathan Morton,R,6438,medsl_precinct_2024
+2024-NH-state_house-HI39,general,33011,Mark Warden,R,6627,medsl_precinct_2024
+2024-NH-state_house-HI39,general,33011,Maxine B Mosley,D,6120,medsl_precinct_2024
+2024-NH-state_house-HI39,general,33011,Write-In,O,14,medsl_precinct_2024
+2024-NH-state_house-HI4,general,33011,Linda V Ryan,D,2853,medsl_precinct_2024
+2024-NH-state_house-HI4,general,33011,Michael McCarthy,R,2690,medsl_precinct_2024
+2024-NH-state_house-HI4,general,33011,Ray Newman,D,2767,medsl_precinct_2024
+2024-NH-state_house-HI4,general,33011,Sue Newman,D,2857,medsl_precinct_2024
+2024-NH-state_house-HI4,general,33011,Write-In,O,31,medsl_precinct_2024
+2024-NH-state_house-HI40,general,33011,Alex Krantz,R,7992,medsl_precinct_2024
+2024-NH-state_house-HI40,general,33011,Andre Rosa,R,7821,medsl_precinct_2024
+2024-NH-state_house-HI40,general,33011,Carla Gericke,R,7889,medsl_precinct_2024
+2024-NH-state_house-HI40,general,33011,Carlos Gonzalez,R,8460,medsl_precinct_2024
+2024-NH-state_house-HI40,general,33011,Erin Kerwin,D,9911,medsl_precinct_2024
+2024-NH-state_house-HI40,general,33011,Mark S MacKenzie,D,9777,medsl_precinct_2024
+2024-NH-state_house-HI40,general,33011,Suraj Budathoki,D,8815,medsl_precinct_2024
+2024-NH-state_house-HI40,general,33011,Trinidad Tellez,D,9135,medsl_precinct_2024
+2024-NH-state_house-HI40,general,33011,Write-In,O,43,medsl_precinct_2024
+2024-NH-state_house-HI41,general,33011,Karen Hegner,D,6249,medsl_precinct_2024
+2024-NH-state_house-HI41,general,33011,Lee Xavier Davis,R,5154,medsl_precinct_2024
+2024-NH-state_house-HI41,general,33011,Lily M Foss,D,7085,medsl_precinct_2024
+2024-NH-state_house-HI41,general,33011,Melodye Lachance Smith,R,5184,medsl_precinct_2024
+2024-NH-state_house-HI41,general,33011,Ryan Hebert,R,5819,medsl_precinct_2024
+2024-NH-state_house-HI41,general,33011,Tim Hartnett,D,6642,medsl_precinct_2024
+2024-NH-state_house-HI41,general,33011,Write-In,O,20,medsl_precinct_2024
+2024-NH-state_house-HI42,general,33011,Andrew Stokinger,D,2902,medsl_precinct_2024
+2024-NH-state_house-HI42,general,33011,Brian Paquette,D,3130,medsl_precinct_2024
+2024-NH-state_house-HI42,general,33011,Gerald Griffin,R,3349,medsl_precinct_2024
+2024-NH-state_house-HI42,general,33011,Keith Ammon,R,3376,medsl_precinct_2024
+2024-NH-state_house-HI42,general,33011,Lisa Cm Post,R,3376,medsl_precinct_2024
+2024-NH-state_house-HI42,general,33011,Sarah E Chadzynski,D,3100,medsl_precinct_2024
+2024-NH-state_house-HI42,general,33011,Write-In,O,9,medsl_precinct_2024
+2024-NH-state_house-HI43,general,33011,Elizabeth Keenan,R,4050,medsl_precinct_2024
+2024-NH-state_house-HI43,general,33011,Gary L Daniels,R,4297,medsl_precinct_2024
+2024-NH-state_house-HI43,general,33011,Michael Facques,R,4111,medsl_precinct_2024
+2024-NH-state_house-HI43,general,33011,Michael Varraso,D,3821,medsl_precinct_2024
+2024-NH-state_house-HI43,general,33011,Paul Dargie,D,4236,medsl_precinct_2024
+2024-NH-state_house-HI43,general,33011,Peter Petrigno,D,4480,medsl_precinct_2024
+2024-NH-state_house-HI43,general,33011,Scott Lawrence,D,3892,medsl_precinct_2024
+2024-NH-state_house-HI43,general,33011,Vanessa L Sheehan,R,4351,medsl_precinct_2024
+2024-NH-state_house-HI43,general,33011,Write-In,O,12,medsl_precinct_2024
+2024-NH-state_house-HI44,general,33011,Eric Emmerling,D,5899,medsl_precinct_2024
+2024-NH-state_house-HI44,general,33011,Lisa Mazur,R,8269,medsl_precinct_2024
+2024-NH-state_house-HI44,general,33011,Marie B Morgan,D,6329,medsl_precinct_2024
+2024-NH-state_house-HI44,general,33011,Ross Berry,R,7871,medsl_precinct_2024
+2024-NH-state_house-HI44,general,33011,Write-In,O,6,medsl_precinct_2024
+2024-NH-state_house-HI45,general,33011,Jack Flanagan,R,5953,medsl_precinct_2024
+2024-NH-state_house-HI45,general,33011,Karen Calabro,D,5118,medsl_precinct_2024
+2024-NH-state_house-HI45,general,33011,Write-In,O,11,medsl_precinct_2024
+2024-NH-state_house-HI5,general,33011,Allison Dyer,R,2510,medsl_precinct_2024
+2024-NH-state_house-HI5,general,33011,Dale Swanson,D,2795,medsl_precinct_2024
+2024-NH-state_house-HI5,general,33011,Heather Raymond,D,2964,medsl_precinct_2024
+2024-NH-state_house-HI5,general,33011,Joseph Capriotti,R,2506,medsl_precinct_2024
+2024-NH-state_house-HI5,general,33011,Sean Rogers,R,2535,medsl_precinct_2024
+2024-NH-state_house-HI5,general,33011,Susan A Elberger,D,2929,medsl_precinct_2024
+2024-NH-state_house-HI5,general,33011,Write-In,O,9,medsl_precinct_2024
+2024-NH-state_house-HI6,general,33011,Carry Spier,D,2195,medsl_precinct_2024
+2024-NH-state_house-HI6,general,33011,Daniel Richardson,R,1687,medsl_precinct_2024
+2024-NH-state_house-HI6,general,33011,Doris Hohensee,R,1634,medsl_precinct_2024
+2024-NH-state_house-HI6,general,33011,Lee Ann Kluger,D,2322,medsl_precinct_2024
+2024-NH-state_house-HI6,general,33011,Paul R Berube,R,1923,medsl_precinct_2024
+2024-NH-state_house-HI6,general,33011,Suzanne Vail,D,2251,medsl_precinct_2024
+2024-NH-state_house-HI6,general,33011,Write-In,O,4,medsl_precinct_2024
+2024-NH-state_house-HI7,general,33011,Alicia Gregg,D,2123,medsl_precinct_2024
+2024-NH-state_house-HI7,general,33011,Avalon Lewis,R,1685,medsl_precinct_2024
+2024-NH-state_house-HI7,general,33011,Catherine M Sofikitis,D,1814,medsl_precinct_2024
+2024-NH-state_house-HI7,general,33011,Dee Hogan,R,1585,medsl_precinct_2024
+2024-NH-state_house-HI7,general,33011,Louis C Juris,D,1833,medsl_precinct_2024
+2024-NH-state_house-HI7,general,33011,Write-In,O,41,medsl_precinct_2024
+2024-NH-state_house-HI8,general,33011,Christal Lloyd,D,2047,medsl_precinct_2024
+2024-NH-state_house-HI8,general,33011,Efstathia Booras,D,1935,medsl_precinct_2024
+2024-NH-state_house-HI8,general,33011,Frances E Nutter-Upham,D,1798,medsl_precinct_2024
+2024-NH-state_house-HI8,general,33011,Kevin Scully,R,2082,medsl_precinct_2024
+2024-NH-state_house-HI8,general,33011,Write-In,O,17,medsl_precinct_2024
+2024-NH-state_house-HI9,general,33011,Sanjeev K Manohar,D,2940,medsl_precinct_2024
+2024-NH-state_house-HI9,general,33011,Santosh Salvi,D,3103,medsl_precinct_2024
+2024-NH-state_house-HI9,general,33011,William Dolan,D,3204,medsl_precinct_2024
+2024-NH-state_house-HI9,general,33011,Write-In,O,16,medsl_precinct_2024
+2024-NH-state_house-ME1,general,33013,Lorrie J Carey,D,956,medsl_precinct_2024
+2024-NH-state_house-ME1,general,33013,Rick Devoid,R,1095,medsl_precinct_2024
+2024-NH-state_house-ME10,general,33013,Germano Martins,D,3702,medsl_precinct_2024
+2024-NH-state_house-ME10,general,33013,John A Leavitt,R,5426,medsl_precinct_2024
+2024-NH-state_house-ME10,general,33013,Madalasa Gurung,D,3943,medsl_precinct_2024
+2024-NH-state_house-ME10,general,33013,Robert A Ray,D,4081,medsl_precinct_2024
+2024-NH-state_house-ME10,general,33013,Stephen E Boyd,R,5235,medsl_precinct_2024
+2024-NH-state_house-ME10,general,33013,Thomas C Walsh,R,5723,medsl_precinct_2024
+2024-NH-state_house-ME10,general,33013,William P Lynch,D,4254,medsl_precinct_2024
+2024-NH-state_house-ME10,general,33013,Write-In,O,6,medsl_precinct_2024
+2024-NH-state_house-ME10,general,33013,Yury Polozov,R,4894,medsl_precinct_2024
+2024-NH-state_house-ME11,general,33013,Al Turcotte,D,1233,medsl_precinct_2024
+2024-NH-state_house-ME11,general,33013,Matthew Pitaro,R,1287,medsl_precinct_2024
+2024-NH-state_house-ME11,general,33013,Write-In,O,1,medsl_precinct_2024
+2024-NH-state_house-ME12,general,33013,Brian Seaworth,R,2161,medsl_precinct_2024
+2024-NH-state_house-ME12,general,33013,Dianne E Schuett,D,2012,medsl_precinct_2024
+2024-NH-state_house-ME12,general,33013,Maurice Regan,D,1864,medsl_precinct_2024
+2024-NH-state_house-ME12,general,33013,Peter L Mehegan,R,2185,medsl_precinct_2024
+2024-NH-state_house-ME12,general,33013,Write-In,O,2,medsl_precinct_2024
+2024-NH-state_house-ME13,general,33013,Clayton Wood,R,2145,medsl_precinct_2024
+2024-NH-state_house-ME13,general,33013,Cyril Aures,R,1901,medsl_precinct_2024
+2024-NH-state_house-ME13,general,33013,Dan Schroth,D,915,medsl_precinct_2024
+2024-NH-state_house-ME13,general,33013,James C Allard,O,803,medsl_precinct_2024
+2024-NH-state_house-ME13,general,33013,Sally Kelly,D,1509,medsl_precinct_2024
+2024-NH-state_house-ME13,general,33013,Write-In,O,1,medsl_precinct_2024
+2024-NH-state_house-ME14,general,33013,Dan McGuire,R,2168,medsl_precinct_2024
+2024-NH-state_house-ME14,general,33013,Kathy Desroches,O,114,medsl_precinct_2024
+2024-NH-state_house-ME14,general,33013,Write-In,O,20,medsl_precinct_2024
+2024-NH-state_house-ME15,general,33013,Tracy Anne Bricchi,D,1750,medsl_precinct_2024
+2024-NH-state_house-ME15,general,33013,Write-In,O,24,medsl_precinct_2024
+2024-NH-state_house-ME16,general,33013,Connie Lane,D,1285,medsl_precinct_2024
+2024-NH-state_house-ME16,general,33013,Laurence R Weissbrot,R,892,medsl_precinct_2024
+2024-NH-state_house-ME17,general,33013,Beth Richards,D,787,medsl_precinct_2024
+2024-NH-state_house-ME17,general,33013,Diana Freeman,R,504,medsl_precinct_2024
+2024-NH-state_house-ME18,general,33013,Jim MacKay,D,1526,medsl_precinct_2024
+2024-NH-state_house-ME18,general,33013,Kristen Jackson,R,752,medsl_precinct_2024
+2024-NH-state_house-ME18,general,33013,Write-In,O,1,medsl_precinct_2024
+2024-NH-state_house-ME19,general,33013,Mary Jane Wallner,D,2160,medsl_precinct_2024
+2024-NH-state_house-ME19,general,33013,Write-In,O,10,medsl_precinct_2024
+2024-NH-state_house-ME2,general,33013,Greg Hill,R,1901,medsl_precinct_2024
+2024-NH-state_house-ME2,general,33013,Write-In,O,24,medsl_precinct_2024
+2024-NH-state_house-ME20,general,33013,Eric Gallager,D,1437,medsl_precinct_2024
+2024-NH-state_house-ME20,general,33013,Write-In,O,2,medsl_precinct_2024
+2024-NH-state_house-ME21,general,33013,Robert G Bertrand,R,907,medsl_precinct_2024
+2024-NH-state_house-ME21,general,33013,Timothy Soucy,D,1849,medsl_precinct_2024
+2024-NH-state_house-ME21,general,33013,Write-In,O,1,medsl_precinct_2024
+2024-NH-state_house-ME22,general,33013,Dennis Blankenbeker,R,986,medsl_precinct_2024
+2024-NH-state_house-ME22,general,33013,James Leon Roesener,D,1244,medsl_precinct_2024
+2024-NH-state_house-ME22,general,33013,Write-In,O,1,medsl_precinct_2024
+2024-NH-state_house-ME23,general,33013,Andrew Georgevits,R,974,medsl_precinct_2024
+2024-NH-state_house-ME23,general,33013,Merryl Gibbs,D,1099,medsl_precinct_2024
+2024-NH-state_house-ME23,general,33013,Write-In,O,1,medsl_precinct_2024
+2024-NH-state_house-ME24,general,33013,Matthew S Hicks,D,1786,medsl_precinct_2024
+2024-NH-state_house-ME24,general,33013,Thom Bloomquist,R,1166,medsl_precinct_2024
+2024-NH-state_house-ME24,general,33013,Write-In,O,1,medsl_precinct_2024
+2024-NH-state_house-ME25,general,33013,James Thibault,R,4105,medsl_precinct_2024
+2024-NH-state_house-ME25,general,33013,Joyce May Fulweiler,D,2686,medsl_precinct_2024
+2024-NH-state_house-ME25,general,33013,Write-In,O,2,medsl_precinct_2024
+2024-NH-state_house-ME26,general,33013,Alvin B See,R,6959,medsl_precinct_2024
+2024-NH-state_house-ME26,general,33013,Mason Donovan,D,5154,medsl_precinct_2024
+2024-NH-state_house-ME26,general,33013,Write-In,O,5,medsl_precinct_2024
+2024-NH-state_house-ME27,general,33013,Carol McGuire,R,8636,medsl_precinct_2024
+2024-NH-state_house-ME27,general,33013,Kathleen Martins,D,6365,medsl_precinct_2024
+2024-NH-state_house-ME27,general,33013,Phillip James Walker,D,5625,medsl_precinct_2024
+2024-NH-state_house-ME27,general,33013,Ray Plante,R,7908,medsl_precinct_2024
+2024-NH-state_house-ME27,general,33013,Write-In,O,7,medsl_precinct_2024
+2024-NH-state_house-ME28,general,33013,Brian Blackden,R,2449,medsl_precinct_2024
+2024-NH-state_house-ME28,general,33013,Jim Snodgrass,D,3419,medsl_precinct_2024
+2024-NH-state_house-ME28,general,33013,Write-In,O,2,medsl_precinct_2024
+2024-NH-state_house-ME29,general,33013,Claude Lompufu Bongambe,R,2499,medsl_precinct_2024
+2024-NH-state_house-ME29,general,33013,Kris Schultz,D,4633,medsl_precinct_2024
+2024-NH-state_house-ME29,general,33013,Write-In,O,4,medsl_precinct_2024
+2024-NH-state_house-ME3,general,33013,Bryan Morse,R,2178,medsl_precinct_2024
+2024-NH-state_house-ME3,general,33013,Ernesto L Gonzalez,R,2009,medsl_precinct_2024
+2024-NH-state_house-ME3,general,33013,Justine Hoppe,D,1531,medsl_precinct_2024
+2024-NH-state_house-ME3,general,33013,Scott A Burns,D,1811,medsl_precinct_2024
+2024-NH-state_house-ME3,general,33013,Write-In,O,7,medsl_precinct_2024
+2024-NH-state_house-ME30,general,33013,Gary L Woods,D,6208,medsl_precinct_2024
+2024-NH-state_house-ME30,general,33013,Robert C Washburn Sr.,R,3441,medsl_precinct_2024
+2024-NH-state_house-ME30,general,33013,Write-In,O,10,medsl_precinct_2024
+2024-NH-state_house-ME4,general,33013,Edward R Friedrich,D,2086,medsl_precinct_2024
+2024-NH-state_house-ME4,general,33013,Jose E Cambrils,R,2523,medsl_precinct_2024
+2024-NH-state_house-ME4,general,33013,Michael Moffett,R,2798,medsl_precinct_2024
+2024-NH-state_house-ME4,general,33013,Ruth Heath,D,2311,medsl_precinct_2024
+2024-NH-state_house-ME4,general,33013,Write-In,O,1,medsl_precinct_2024
+2024-NH-state_house-ME5,general,33013,David A Nesbitt,D,2006,medsl_precinct_2024
+2024-NH-state_house-ME5,general,33013,Deborah Aylward,R,2471,medsl_precinct_2024
+2024-NH-state_house-ME5,general,33013,Lorna Carlisle,D,2082,medsl_precinct_2024
+2024-NH-state_house-ME5,general,33013,Louise Andrus,R,2878,medsl_precinct_2024
+2024-NH-state_house-ME5,general,33013,Write-In,O,4,medsl_precinct_2024
+2024-NH-state_house-ME6,general,33013,Tom Schamberg,D,1366,medsl_precinct_2024
+2024-NH-state_house-ME6,general,33013,Victor Prieto,R,973,medsl_precinct_2024
+2024-NH-state_house-ME6,general,33013,Write-In,O,1,medsl_precinct_2024
+2024-NH-state_house-ME7,general,33013,Claire A Ketteler,R,1603,medsl_precinct_2024
+2024-NH-state_house-ME7,general,33013,Dorothy L Hitchmoth,R,1966,medsl_precinct_2024
+2024-NH-state_house-ME7,general,33013,Gregory M Sargent,D,2614,medsl_precinct_2024
+2024-NH-state_house-ME7,general,33013,Karen E Ebel,D,2721,medsl_precinct_2024
+2024-NH-state_house-ME7,general,33013,Write-In,O,2,medsl_precinct_2024
+2024-NH-state_house-ME8,general,33013,Eileen Kelly,D,2765,medsl_precinct_2024
+2024-NH-state_house-ME8,general,33013,James Bass Parker,R,2390,medsl_precinct_2024
+2024-NH-state_house-ME8,general,33013,Natalie Wells,R,2637,medsl_precinct_2024
+2024-NH-state_house-ME8,general,33013,Sherry L Gould,R,2572,medsl_precinct_2024
+2024-NH-state_house-ME8,general,33013,Stephanie Payeur,D,2694,medsl_precinct_2024
+2024-NH-state_house-ME8,general,33013,Tony Caplan,D,2700,medsl_precinct_2024
+2024-NH-state_house-ME8,general,33013,Write-In,O,9,medsl_precinct_2024
+2024-NH-state_house-ME9,general,33013,Darlene Gildersleeve,R,3363,medsl_precinct_2024
+2024-NH-state_house-ME9,general,33013,David Germain,R,3667,medsl_precinct_2024
+2024-NH-state_house-ME9,general,33013,David Luneau,D,4944,medsl_precinct_2024
+2024-NH-state_house-ME9,general,33013,Eleana Marie Colby,D,5022,medsl_precinct_2024
+2024-NH-state_house-ME9,general,33013,James Newsom,D,4884,medsl_precinct_2024
+2024-NH-state_house-ME9,general,33013,John F Martin,R,3515,medsl_precinct_2024
+2024-NH-state_house-ME9,general,33013,Matthew Poulin,R,3979,medsl_precinct_2024
+2024-NH-state_house-ME9,general,33013,Muriel Hall,D,5261,medsl_precinct_2024
+2024-NH-state_house-ME9,general,33013,Write-In,O,22,medsl_precinct_2024
+2024-NH-state_house-RO1,general,33015,Charlotte Fyfe,D,2822,medsl_precinct_2024
+2024-NH-state_house-RO1,general,33015,Hal Rafter,D,2956,medsl_precinct_2024
+2024-NH-state_house-RO1,general,33015,James Guzofski,R,3192,medsl_precinct_2024
+2024-NH-state_house-RO1,general,33015,Pamela Sanderson,D,2801,medsl_precinct_2024
+2024-NH-state_house-RO1,general,33015,Paul D Tudor,R,3085,medsl_precinct_2024
+2024-NH-state_house-RO1,general,33015,Scott R Bryer,R,3336,medsl_precinct_2024
+2024-NH-state_house-RO1,general,33015,Write-In,O,5,medsl_precinct_2024
+2024-NH-state_house-RO10,general,33015,Ellen Read,D,3922,medsl_precinct_2024
+2024-NH-state_house-RO10,general,33015,Jeanene Cooper,R,2833,medsl_precinct_2024
+2024-NH-state_house-RO10,general,33015,Michael Cahill,D,4074,medsl_precinct_2024
+2024-NH-state_house-RO10,general,33015,Toni Weinstein,D,3795,medsl_precinct_2024
+2024-NH-state_house-RO10,general,33015,Write-In,O,23,medsl_precinct_2024
+2024-NH-state_house-RO11,general,33015,Brian Griset,R,3233,medsl_precinct_2024
+2024-NH-state_house-RO11,general,33015,Gaby Grossman,D,6026,medsl_precinct_2024
+2024-NH-state_house-RO11,general,33015,Julie D Gilman,D,6126,medsl_precinct_2024
+2024-NH-state_house-RO11,general,33015,Linda J Haskins,D,5840,medsl_precinct_2024
+2024-NH-state_house-RO11,general,33015,Mark Paige,D,6111,medsl_precinct_2024
+2024-NH-state_house-RO11,general,33015,Robert Goeman,R,3216,medsl_precinct_2024
+2024-NH-state_house-RO11,general,33015,William A Smith,R,3161,medsl_precinct_2024
+2024-NH-state_house-RO11,general,33015,Write-In,O,16,medsl_precinct_2024
+2024-NH-state_house-RO12,general,33015,Allison Knab,D,3046,medsl_precinct_2024
+2024-NH-state_house-RO12,general,33015,James Scamman,R,2326,medsl_precinct_2024
+2024-NH-state_house-RO12,general,33015,Jessica Kliskey,R,2053,medsl_precinct_2024
+2024-NH-state_house-RO12,general,33015,Write-In,O,5,medsl_precinct_2024
+2024-NH-state_house-RO12,general,33015,Zoe R Manos,D,2906,medsl_precinct_2024
+2024-NH-state_house-RO13,general,33015,Charles Foote,R,7983,medsl_precinct_2024
+2024-NH-state_house-RO13,general,33015,David E Milz,R,7844,medsl_precinct_2024
+2024-NH-state_house-RO13,general,33015,David Love,R,8646,medsl_precinct_2024
+2024-NH-state_house-RO13,general,33015,Elle Gallo,D,6925,medsl_precinct_2024
+2024-NH-state_house-RO13,general,33015,Erica Layon,R,8283,medsl_precinct_2024
+2024-NH-state_house-RO13,general,33015,Frances Keenan,D,6402,medsl_precinct_2024
+2024-NH-state_house-RO13,general,33015,Jamie Carreau,D,6677,medsl_precinct_2024
+2024-NH-state_house-RO13,general,33015,Jodi Nelson,R,8555,medsl_precinct_2024
+2024-NH-state_house-RO13,general,33015,John Potucek,R,7942,medsl_precinct_2024
+2024-NH-state_house-RO13,general,33015,Johnathan West,D,6780,medsl_precinct_2024
+2024-NH-state_house-RO13,general,33015,Katherine Prudhomme-O'Brien,R,7905,medsl_precinct_2024
+2024-NH-state_house-RO13,general,33015,Phyllis Katsakiores,R,8123,medsl_precinct_2024
+2024-NH-state_house-RO13,general,33015,Richard Tripp,R,7831,medsl_precinct_2024
+2024-NH-state_house-RO13,general,33015,Sanjeev Lath,D,6174,medsl_precinct_2024
+2024-NH-state_house-RO13,general,33015,Stephen Pearson,R,7889,medsl_precinct_2024
+2024-NH-state_house-RO13,general,33015,Write-In,O,201,medsl_precinct_2024
+2024-NH-state_house-RO14,general,33015,Kenneth L Weyler,R,2797,medsl_precinct_2024
+2024-NH-state_house-RO14,general,33015,Pam Brown,R,2791,medsl_precinct_2024
+2024-NH-state_house-RO14,general,33015,Shaw Tilton,D,2367,medsl_precinct_2024
+2024-NH-state_house-RO14,general,33015,Write-In,O,23,medsl_precinct_2024
+2024-NH-state_house-RO15,general,33015,Joe Guthrie,R,3292,medsl_precinct_2024
+2024-NH-state_house-RO15,general,33015,Laurie A Warnock,D,2234,medsl_precinct_2024
+2024-NH-state_house-RO15,general,33015,Lilli Walsh,R,3101,medsl_precinct_2024
+2024-NH-state_house-RO15,general,33015,Lisa Demio,D,1927,medsl_precinct_2024
+2024-NH-state_house-RO15,general,33015,Write-In,O,2,medsl_precinct_2024
+2024-NH-state_house-RO16,general,33015,Anne H Fenn,D,6532,medsl_precinct_2024
+2024-NH-state_house-RO16,general,33015,Bill Fanning,D,5945,medsl_precinct_2024
+2024-NH-state_house-RO16,general,33015,David Lundgren,R,7917,medsl_precinct_2024
+2024-NH-state_house-RO16,general,33015,Doug Thomas,R,7302,medsl_precinct_2024
+2024-NH-state_house-RO16,general,33015,Jim Green,D,6170,medsl_precinct_2024
+2024-NH-state_house-RO16,general,33015,Kristine Perez,R,7962,medsl_precinct_2024
+2024-NH-state_house-RO16,general,33015,Michela Hites,D,6082,medsl_precinct_2024
+2024-NH-state_house-RO16,general,33015,Paul Skudlarek,D,5958,medsl_precinct_2024
+2024-NH-state_house-RO16,general,33015,Ron Dunn,R,7393,medsl_precinct_2024
+2024-NH-state_house-RO16,general,33015,Sherman Packard,R,7260,medsl_precinct_2024
+2024-NH-state_house-RO16,general,33015,Tom Dolan,R,7895,medsl_precinct_2024
+2024-NH-state_house-RO16,general,33015,Wayne D MacDonald,R,6898,medsl_precinct_2024
+2024-NH-state_house-RO16,general,33015,William Adams,D,5816,medsl_precinct_2024
+2024-NH-state_house-RO16,general,33015,Write-In,O,75,medsl_precinct_2024
+2024-NH-state_house-RO17,general,33015,Bob Lynn,R,5225,medsl_precinct_2024
+2024-NH-state_house-RO17,general,33015,Charles E McMahon,R,5445,medsl_precinct_2024
+2024-NH-state_house-RO17,general,33015,Daniel Popovici-Muller,R,5236,medsl_precinct_2024
+2024-NH-state_house-RO17,general,33015,David Martsolf,D,3501,medsl_precinct_2024
+2024-NH-state_house-RO17,general,33015,Edward Schoen,D,2924,medsl_precinct_2024
+2024-NH-state_house-RO17,general,33015,Katelyn Kuttab,R,5370,medsl_precinct_2024
+2024-NH-state_house-RO17,general,33015,Marie Yanish,D,3373,medsl_precinct_2024
+2024-NH-state_house-RO17,general,33015,Michael Caruso,D,3306,medsl_precinct_2024
+2024-NH-state_house-RO17,general,33015,Write-In,O,16,medsl_precinct_2024
+2024-NH-state_house-RO18,general,33015,Debra L Desimone,R,2905,medsl_precinct_2024
+2024-NH-state_house-RO18,general,33015,Jay Markell,R,2540,medsl_precinct_2024
+2024-NH-state_house-RO18,general,33015,Michael Boucher,D,2064,medsl_precinct_2024
+2024-NH-state_house-RO18,general,33015,Write-In,O,13,medsl_precinct_2024
+2024-NH-state_house-RO19,general,33015,Susan M Porcelli,R,1846,medsl_precinct_2024
+2024-NH-state_house-RO19,general,33015,Wendy Larson,D,1379,medsl_precinct_2024
+2024-NH-state_house-RO2,general,33015,James Spillane,R,5435,medsl_precinct_2024
+2024-NH-state_house-RO2,general,33015,Jason Osborne,R,5792,medsl_precinct_2024
+2024-NH-state_house-RO2,general,33015,Judith Lindsey,D,3569,medsl_precinct_2024
+2024-NH-state_house-RO2,general,33015,Kendra Cohen,D,3594,medsl_precinct_2024
+2024-NH-state_house-RO2,general,33015,Kevin Verville,R,5399,medsl_precinct_2024
+2024-NH-state_house-RO2,general,33015,Nick Karakoudas,D,3326,medsl_precinct_2024
+2024-NH-state_house-RO2,general,33015,Write-In,O,17,medsl_precinct_2024
+2024-NH-state_house-RO20,general,33015,Charles R Melvin Sr.,R,4132,medsl_precinct_2024
+2024-NH-state_house-RO20,general,33015,Elizabeth Kosta,D,3050,medsl_precinct_2024
+2024-NH-state_house-RO20,general,33015,James Summers,R,3749,medsl_precinct_2024
+2024-NH-state_house-RO20,general,33015,Nancy Bishop,D,2932,medsl_precinct_2024
+2024-NH-state_house-RO20,general,33015,Robert Harb,R,4297,medsl_precinct_2024
+2024-NH-state_house-RO20,general,33015,Stan G Duncan,D,2585,medsl_precinct_2024
+2024-NH-state_house-RO20,general,33015,Write-In,O,5,medsl_precinct_2024
+2024-NH-state_house-RO21,general,33015,Jennifer Mandelbaum,D,2576,medsl_precinct_2024
+2024-NH-state_house-RO21,general,33015,Write-In,O,32,medsl_precinct_2024
+2024-NH-state_house-RO22,general,33015,Kate Murray,D,2462,medsl_precinct_2024
+2024-NH-state_house-RO22,general,33015,Thom Rossi,R,1064,medsl_precinct_2024
+2024-NH-state_house-RO22,general,33015,Write-In,O,2,medsl_precinct_2024
+2024-NH-state_house-RO23,general,33015,Jennifer L Smith,R,1414,medsl_precinct_2024
+2024-NH-state_house-RO23,general,33015,Jim Maggiore,D,1913,medsl_precinct_2024
+2024-NH-state_house-RO23,general,33015,Write-In,O,1,medsl_precinct_2024
+2024-NH-state_house-RO24,general,33015,Dennis Malloy,D,3361,medsl_precinct_2024
+2024-NH-state_house-RO24,general,33015,Jaci Grote,D,3479,medsl_precinct_2024
+2024-NH-state_house-RO24,general,33015,Kevin Szmyd,R,2603,medsl_precinct_2024
+2024-NH-state_house-RO24,general,33015,Lyn Leddy,O,889,medsl_precinct_2024
+2024-NH-state_house-RO24,general,33015,Marilyn Page,R,2934,medsl_precinct_2024
+2024-NH-state_house-RO24,general,33015,Write-In,O,68,medsl_precinct_2024
+2024-NH-state_house-RO25,general,33015,Claire Karibian,D,6217,medsl_precinct_2024
+2024-NH-state_house-RO25,general,33015,Daniel Guild,D,5486,medsl_precinct_2024
+2024-NH-state_house-RO25,general,33015,Dennis Mannion,R,8470,medsl_precinct_2024
+2024-NH-state_house-RO25,general,33015,Dionne Garon,D,5596,medsl_precinct_2024
+2024-NH-state_house-RO25,general,33015,Donna Loranger,D,6068,medsl_precinct_2024
+2024-NH-state_house-RO25,general,33015,Ernest M Hicks,D,5414,medsl_precinct_2024
+2024-NH-state_house-RO25,general,33015,Fred Doucette,R,9685,medsl_precinct_2024
+2024-NH-state_house-RO25,general,33015,Greg F Davis,D,5663,medsl_precinct_2024
+2024-NH-state_house-RO25,general,33015,Jack Connell,D,5832,medsl_precinct_2024
+2024-NH-state_house-RO25,general,33015,Joe Sweeney,R,9723,medsl_precinct_2024
+2024-NH-state_house-RO25,general,33015,John Janigian,R,9221,medsl_precinct_2024
+2024-NH-state_house-RO25,general,33015,John Sytek,R,9120,medsl_precinct_2024
+2024-NH-state_house-RO25,general,33015,Lorie Ball,R,9583,medsl_precinct_2024
+2024-NH-state_house-RO25,general,33015,Susan J Vandecasteele,R,8991,medsl_precinct_2024
+2024-NH-state_house-RO25,general,33015,Tanya Donnelly,R,9399,medsl_precinct_2024
+2024-NH-state_house-RO25,general,33015,Valerie McDonnell,R,9084,medsl_precinct_2024
+2024-NH-state_house-RO25,general,33015,Write-In,O,56,medsl_precinct_2024
+2024-NH-state_house-RO26,general,33015,Buzz Scherr,D,2042,medsl_precinct_2024
+2024-NH-state_house-RO26,general,33015,Write-In,O,11,medsl_precinct_2024
+2024-NH-state_house-RO27,general,33015,Diane D Bitter,R,948,medsl_precinct_2024
+2024-NH-state_house-RO27,general,33015,Gerald Wr Ward,D,1538,medsl_precinct_2024
+2024-NH-state_house-RO27,general,33015,Write-In,O,5,medsl_precinct_2024
+2024-NH-state_house-RO28,general,33015,Carrie Sorensen,D,2254,medsl_precinct_2024
+2024-NH-state_house-RO28,general,33015,Sue Polidura,R,790,medsl_precinct_2024
+2024-NH-state_house-RO28,general,33015,Write-In,O,7,medsl_precinct_2024
+2024-NH-state_house-RO29,general,33015,Alan S Blair,D,4520,medsl_precinct_2024
+2024-NH-state_house-RO29,general,33015,Bruce Theriault,R,4355,medsl_precinct_2024
+2024-NH-state_house-RO29,general,33015,Chris Muns,D,5067,medsl_precinct_2024
+2024-NH-state_house-RO29,general,33015,David Hagen,R,4351,medsl_precinct_2024
+2024-NH-state_house-RO29,general,33015,Erica de Vries,D,4802,medsl_precinct_2024
+2024-NH-state_house-RO29,general,33015,Ken Sheffert,R,4239,medsl_precinct_2024
+2024-NH-state_house-RO29,general,33015,Mike Edgar,D,4969,medsl_precinct_2024
+2024-NH-state_house-RO29,general,33015,Nicholas D Bridle,R,4823,medsl_precinct_2024
+2024-NH-state_house-RO29,general,33015,Write-In,O,7,medsl_precinct_2024
+2024-NH-state_house-RO3,general,33015,Jane W van Zandt,D,1271,medsl_precinct_2024
+2024-NH-state_house-RO3,general,33015,Mary J Ford,R,2107,medsl_precinct_2024
+2024-NH-state_house-RO3,general,33015,Write-In,O,3,medsl_precinct_2024
+2024-NH-state_house-RO30,general,33015,Aboul B Khan,R,2947,medsl_precinct_2024
+2024-NH-state_house-RO30,general,33015,Bob Albright,D,1733,medsl_precinct_2024
+2024-NH-state_house-RO30,general,33015,Justin G Packard,D,1503,medsl_precinct_2024
+2024-NH-state_house-RO30,general,33015,Matt Sabourin,R,2563,medsl_precinct_2024
+2024-NH-state_house-RO30,general,33015,Write-In,O,10,medsl_precinct_2024
+2024-NH-state_house-RO31,general,33015,Charlotte Lister,D,4641,medsl_precinct_2024
+2024-NH-state_house-RO31,general,33015,Dave Depuy,D,4425,medsl_precinct_2024
+2024-NH-state_house-RO31,general,33015,Jess Edwards,R,8166,medsl_precinct_2024
+2024-NH-state_house-RO31,general,33015,Terry Roy,R,7397,medsl_precinct_2024
+2024-NH-state_house-RO31,general,33015,Write-In,O,11,medsl_precinct_2024
+2024-NH-state_house-RO32,general,33015,Diana West,D,3369,medsl_precinct_2024
+2024-NH-state_house-RO32,general,33015,Melissa A Litchfield,R,5268,medsl_precinct_2024
+2024-NH-state_house-RO32,general,33015,Write-In,O,24,medsl_precinct_2024
+2024-NH-state_house-RO33,general,33015,Alexis Simpson,D,15455,medsl_precinct_2024
+2024-NH-state_house-RO33,general,33015,Write-In,O,176,medsl_precinct_2024
+2024-NH-state_house-RO34,general,33015,Jade Demio,D,4074,medsl_precinct_2024
+2024-NH-state_house-RO34,general,33015,Mark A Pearson,R,7071,medsl_precinct_2024
+2024-NH-state_house-RO34,general,33015,Write-In,O,4,medsl_precinct_2024
+2024-NH-state_house-RO35,general,33015,Julius F Soti,R,13479,medsl_precinct_2024
+2024-NH-state_house-RO35,general,33015,Michelle Stith,D,11005,medsl_precinct_2024
+2024-NH-state_house-RO35,general,33015,Write-In,O,30,medsl_precinct_2024
+2024-NH-state_house-RO36,general,33015,Eric B Miller,D,4519,medsl_precinct_2024
+2024-NH-state_house-RO36,general,33015,JD Bernardy,R,6524,medsl_precinct_2024
+2024-NH-state_house-RO36,general,33015,Write-In,O,5,medsl_precinct_2024
+2024-NH-state_house-RO37,general,33015,James D Meuse,D,4991,medsl_precinct_2024
+2024-NH-state_house-RO37,general,33015,Write-In,O,44,medsl_precinct_2024
+2024-NH-state_house-RO38,general,33015,Janet Larsen,R,5007,medsl_precinct_2024
+2024-NH-state_house-RO38,general,33015,Peggy Balboni,D,5341,medsl_precinct_2024
+2024-NH-state_house-RO38,general,33015,Write-In,O,2,medsl_precinct_2024
+2024-NH-state_house-RO39,general,33015,Ned Raynolds,D,6128,medsl_precinct_2024
+2024-NH-state_house-RO39,general,33015,Write-In,O,58,medsl_precinct_2024
+2024-NH-state_house-RO4,general,33015,Art Hunt,D,1857,medsl_precinct_2024
+2024-NH-state_house-RO4,general,33015,Brian Nadeau,R,3440,medsl_precinct_2024
+2024-NH-state_house-RO4,general,33015,Christopher Lee,D,1982,medsl_precinct_2024
+2024-NH-state_house-RO4,general,33015,Cindy L Bennett,R,3389,medsl_precinct_2024
+2024-NH-state_house-RO4,general,33015,David K Bodman,D,1928,medsl_precinct_2024
+2024-NH-state_house-RO4,general,33015,Mike Drago,R,3574,medsl_precinct_2024
+2024-NH-state_house-RO4,general,33015,Write-In,O,128,medsl_precinct_2024
+2024-NH-state_house-RO40,general,33015,John P Carty,D,6712,medsl_precinct_2024
+2024-NH-state_house-RO40,general,33015,Linda McGrath,R,8018,medsl_precinct_2024
+2024-NH-state_house-RO40,general,33015,Write-In,O,8,medsl_precinct_2024
+2024-NH-state_house-RO5,general,33015,Cody M Belanger,R,2337,medsl_precinct_2024
+2024-NH-state_house-RO5,general,33015,Jade A Flad-Vilardi,D,1511,medsl_precinct_2024
+2024-NH-state_house-RO5,general,33015,Mark Vallone,D,2541,medsl_precinct_2024
+2024-NH-state_house-RO5,general,33015,Michael Vose,R,2511,medsl_precinct_2024
+2024-NH-state_house-RO5,general,33015,Write-In,O,8,medsl_precinct_2024
+2024-NH-state_house-RO6,general,33015,Allen Cook,R,1496,medsl_precinct_2024
+2024-NH-state_house-RO6,general,33015,Eric S Turer,D,1534,medsl_precinct_2024
+2024-NH-state_house-RO6,general,33015,Write-In,O,1,medsl_precinct_2024
+2024-NH-state_house-RO7,general,33015,Laurence A Miner,R,2183,medsl_precinct_2024
+2024-NH-state_house-RO7,general,33015,Write-In,O,29,medsl_precinct_2024
+2024-NH-state_house-RO8,general,33015,Sayra Lynn Devito,R,1680,medsl_precinct_2024
+2024-NH-state_house-RO8,general,33015,Sheila S Johannesen,D,1035,medsl_precinct_2024
+2024-NH-state_house-RO8,general,33015,Write-In,O,3,medsl_precinct_2024
+2024-NH-state_house-RO9,general,33015,Donald Evan Selby,R,2389,medsl_precinct_2024
+2024-NH-state_house-RO9,general,33015,Keith D Cronyn,D,1357,medsl_precinct_2024
+2024-NH-state_house-RO9,general,33015,Leslie Kruithof,D,1357,medsl_precinct_2024
+2024-NH-state_house-RO9,general,33015,Vicki Wilson,R,2376,medsl_precinct_2024
+2024-NH-state_house-RO9,general,33015,Write-In,O,1,medsl_precinct_2024
+2024-NH-state_house-ST1,general,33017,Fred Pitman,D,1240,medsl_precinct_2024
+2024-NH-state_house-ST1,general,33017,Manny Krasner,D,1532,medsl_precinct_2024
+2024-NH-state_house-ST1,general,33017,Robley Hall,R,1640,medsl_precinct_2024
+2024-NH-state_house-ST1,general,33017,Sue Delemus,R,1961,medsl_precinct_2024
+2024-NH-state_house-ST1,general,33017,Write-In,O,1,medsl_precinct_2024
+2024-NH-state_house-ST10,general,33017,Jeffrey D Berlin,R,2416,medsl_precinct_2024
+2024-NH-state_house-ST10,general,33017,Loren Selig,D,5076,medsl_precinct_2024
+2024-NH-state_house-ST10,general,33017,Marjorie Smith,D,5135,medsl_precinct_2024
+2024-NH-state_house-ST10,general,33017,Timothy Horrigan,D,4886,medsl_precinct_2024
+2024-NH-state_house-ST10,general,33017,Wayne M Burton,D,4850,medsl_precinct_2024
+2024-NH-state_house-ST10,general,33017,Write-In,O,26,medsl_precinct_2024
+2024-NH-state_house-ST11,general,33017,Bill Taylor,R,2408,medsl_precinct_2024
+2024-NH-state_house-ST11,general,33017,Denis Grenier,R,2439,medsl_precinct_2024
+2024-NH-state_house-ST11,general,33017,Erik Johnson,D,4250,medsl_precinct_2024
+2024-NH-state_house-ST11,general,33017,Janet G Wall,D,4500,medsl_precinct_2024
+2024-NH-state_house-ST11,general,33017,Joe Bazo,R,2455,medsl_precinct_2024
+2024-NH-state_house-ST11,general,33017,Thomas Southworth,D,4121,medsl_precinct_2024
+2024-NH-state_house-ST11,general,33017,Write-In,O,3,medsl_precinct_2024
+2024-NH-state_house-ST12,general,33017,Dawn M Evans,D,4110,medsl_precinct_2024
+2024-NH-state_house-ST12,general,33017,John J Stone,D,3961,medsl_precinct_2024
+2024-NH-state_house-ST12,general,33017,Jonathan Wilson,R,3221,medsl_precinct_2024
+2024-NH-state_house-ST12,general,33017,Ken Hilton,R,3446,medsl_precinct_2024
+2024-NH-state_house-ST12,general,33017,Myles England,D,3992,medsl_precinct_2024
+2024-NH-state_house-ST12,general,33017,Padraic O'Hare,R,3101,medsl_precinct_2024
+2024-NH-state_house-ST12,general,33017,Wayne Pearson,D,3905,medsl_precinct_2024
+2024-NH-state_house-ST12,general,33017,Will Milus,R,2925,medsl_precinct_2024
+2024-NH-state_house-ST12,general,33017,Write-In,O,15,medsl_precinct_2024
+2024-NH-state_house-ST13,general,33017,Daniel A Furman,R,1345,medsl_precinct_2024
+2024-NH-state_house-ST13,general,33017,Peter Bixby,D,1568,medsl_precinct_2024
+2024-NH-state_house-ST14,general,33017,Elliot Ross Boutin,R,797,medsl_precinct_2024
+2024-NH-state_house-ST14,general,33017,Peter B Schmidt,D,2255,medsl_precinct_2024
+2024-NH-state_house-ST14,general,33017,Write-In,O,2,medsl_precinct_2024
+2024-NH-state_house-ST15,general,33017,Alice Wade,D,2047,medsl_precinct_2024
+2024-NH-state_house-ST15,general,33017,Keith Mistretta,R,869,medsl_precinct_2024
+2024-NH-state_house-ST15,general,33017,Write-In,O,2,medsl_precinct_2024
+2024-NH-state_house-ST16,general,33017,Diana M Day,R,1484,medsl_precinct_2024
+2024-NH-state_house-ST16,general,33017,Gary R Gilmore,D,2076,medsl_precinct_2024
+2024-NH-state_house-ST16,general,33017,Write-In,O,1,medsl_precinct_2024
+2024-NH-state_house-ST17,general,33017,Jessica F Lamontagne,D,1739,medsl_precinct_2024
+2024-NH-state_house-ST17,general,33017,Matthew D Albion,R,983,medsl_precinct_2024
+2024-NH-state_house-ST17,general,33017,Write-In,O,1,medsl_precinct_2024
+2024-NH-state_house-ST18,general,33017,Kimberly McGlinchey,D,5031,medsl_precinct_2024
+2024-NH-state_house-ST18,general,33017,Michael Harrington,R,6670,medsl_precinct_2024
+2024-NH-state_house-ST18,general,33017,Write-In,O,2,medsl_precinct_2024
+2024-NH-state_house-ST19,general,33017,Daniel Fitzpatrick,D,6040,medsl_precinct_2024
+2024-NH-state_house-ST19,general,33017,David Walker,R,6641,medsl_precinct_2024
+2024-NH-state_house-ST19,general,33017,Jenny O Wilson,R,5970,medsl_precinct_2024
+2024-NH-state_house-ST19,general,33017,John Larochelle,D,6127,medsl_precinct_2024
+2024-NH-state_house-ST19,general,33017,Kelley Potenza,R,6428,medsl_precinct_2024
+2024-NH-state_house-ST19,general,33017,Melena Lugo,D,5781,medsl_precinct_2024
+2024-NH-state_house-ST19,general,33017,Write-In,O,11,medsl_precinct_2024
+2024-NH-state_house-ST2,general,33017,Claudine R Burnham,R,2780,medsl_precinct_2024
+2024-NH-state_house-ST2,general,33017,Glenn Bailey,R,2935,medsl_precinct_2024
+2024-NH-state_house-ST2,general,33017,Larry Brown,D,2041,medsl_precinct_2024
+2024-NH-state_house-ST2,general,33017,Marilyn J Foster,D,1969,medsl_precinct_2024
+2024-NH-state_house-ST2,general,33017,Michael Granger,R,2835,medsl_precinct_2024
+2024-NH-state_house-ST2,general,33017,Pamela J Hubbard,D,2154,medsl_precinct_2024
+2024-NH-state_house-ST2,general,33017,Write-In,O,6,medsl_precinct_2024
+2024-NH-state_house-ST20,general,33017,Allan Howland,D,9824,medsl_precinct_2024
+2024-NH-state_house-ST20,general,33017,Joseph Rowell,R,4783,medsl_precinct_2024
+2024-NH-state_house-ST20,general,33017,Write-In,O,17,medsl_precinct_2024
+2024-NH-state_house-ST21,general,33017,Gary Fratus,R,4860,medsl_precinct_2024
+2024-NH-state_house-ST21,general,33017,Geoffrey Smith,D,8417,medsl_precinct_2024
+2024-NH-state_house-ST21,general,33017,John V Caggiano,R,4836,medsl_precinct_2024
+2024-NH-state_house-ST21,general,33017,Luz Bay,D,9261,medsl_precinct_2024
+2024-NH-state_house-ST21,general,33017,Renee L Blaisdell,R,5173,medsl_precinct_2024
+2024-NH-state_house-ST21,general,33017,Seth Miller,D,8809,medsl_precinct_2024
+2024-NH-state_house-ST21,general,33017,Write-In,O,8,medsl_precinct_2024
+2024-NH-state_house-ST3,general,33017,Ellen Phillips,D,985,medsl_precinct_2024
+2024-NH-state_house-ST3,general,33017,Susan Deroy,R,1954,medsl_precinct_2024
+2024-NH-state_house-ST3,general,33017,Write-In,O,4,medsl_precinct_2024
+2024-NH-state_house-ST4,general,33017,Adam Mulholland,D,3906,medsl_precinct_2024
+2024-NH-state_house-ST4,general,33017,Cassandra Levesque,D,4286,medsl_precinct_2024
+2024-NH-state_house-ST4,general,33017,Heath Howard,D,4200,medsl_precinct_2024
+2024-NH-state_house-ST4,general,33017,Kurt Wuelper,R,4184,medsl_precinct_2024
+2024-NH-state_house-ST4,general,33017,Len Turcotte,R,4349,medsl_precinct_2024
+2024-NH-state_house-ST4,general,33017,Seamus Casey,R,4050,medsl_precinct_2024
+2024-NH-state_house-ST4,general,33017,Write-In,O,4,medsl_precinct_2024
+2024-NH-state_house-ST5,general,33017,Patricia Turner,D,1365,medsl_precinct_2024
+2024-NH-state_house-ST5,general,33017,Thomas L Kaczynski Jr.,R,1499,medsl_precinct_2024
+2024-NH-state_house-ST6,general,33017,Denise Dede-Poulin,R,1482,medsl_precinct_2024
+2024-NH-state_house-ST6,general,33017,Kathleen M MacLeod,D,1358,medsl_precinct_2024
+2024-NH-state_house-ST6,general,33017,Write-In,O,1,medsl_precinct_2024
+2024-NH-state_house-ST7,general,33017,Aidan Ankarberg,R,1532,medsl_precinct_2024
+2024-NH-state_house-ST7,general,33017,David Herman,D,1282,medsl_precinct_2024
+2024-NH-state_house-ST7,general,33017,Write-In,O,1,medsl_precinct_2024
+2024-NH-state_house-ST8,general,33017,Chuck Grassie,D,1232,medsl_precinct_2024
+2024-NH-state_house-ST8,general,33017,Samuel Farrington,R,1498,medsl_precinct_2024
+2024-NH-state_house-ST8,general,33017,Write-In,O,2,medsl_precinct_2024
+2024-NH-state_house-ST9,general,33017,Amy Malone,D,1234,medsl_precinct_2024
+2024-NH-state_house-ST9,general,33017,Brandon Phinney,R,1143,medsl_precinct_2024
+2024-NH-state_house-ST9,general,33017,Write-In,O,1,medsl_precinct_2024
+2024-NH-state_house-SU1,general,33019,Brian M Sullivan,D,1565,medsl_precinct_2024
+2024-NH-state_house-SU1,general,33019,Joel T Hutchins,R,811,medsl_precinct_2024
+2024-NH-state_house-SU1,general,33019,Write-In,O,2,medsl_precinct_2024
+2024-NH-state_house-SU2,general,33019,Virginia Drye,R,1102,medsl_precinct_2024
+2024-NH-state_house-SU2,general,33019,William Palmer,D,1662,medsl_precinct_2024
+2024-NH-state_house-SU3,general,33019,Nikki Murphy,D,2566,medsl_precinct_2024
+2024-NH-state_house-SU3,general,33019,Skip Rollins,R,3936,medsl_precinct_2024
+2024-NH-state_house-SU3,general,33019,Steven Smith,R,3508,medsl_precinct_2024
+2024-NH-state_house-SU3,general,33019,Walter Spilsbury,R,3130,medsl_precinct_2024
+2024-NH-state_house-SU3,general,33019,Write-In,O,12,medsl_precinct_2024
+2024-NH-state_house-SU4,general,33019,Claudia Istel,D,1154,medsl_precinct_2024
+2024-NH-state_house-SU4,general,33019,Judy Aron,R,1806,medsl_precinct_2024
+2024-NH-state_house-SU4,general,33019,Write-In,O,1,medsl_precinct_2024
+2024-NH-state_house-SU5,general,33019,George C Grant,R,1686,medsl_precinct_2024
+2024-NH-state_house-SU5,general,33019,Linda Tanner,D,1670,medsl_precinct_2024
+2024-NH-state_house-SU5,general,33019,Write-In,O,3,medsl_precinct_2024
+2024-NH-state_house-SU6,general,33019,Dale Girard,D,2895,medsl_precinct_2024
+2024-NH-state_house-SU6,general,33019,Emily Sandblade,R,2149,medsl_precinct_2024
+2024-NH-state_house-SU6,general,33019,Gary Merchant,D,2639,medsl_precinct_2024
+2024-NH-state_house-SU6,general,33019,John R Cloutier,D,2804,medsl_precinct_2024
+2024-NH-state_house-SU6,general,33019,Robert W Merrill Jr.,R,2257,medsl_precinct_2024
+2024-NH-state_house-SU6,general,33019,Sean F McCarthy,O,626,medsl_precinct_2024
+2024-NH-state_house-SU6,general,33019,Wayne J Hemingway,R,2783,medsl_precinct_2024
+2024-NH-state_house-SU6,general,33019,Write-In,O,5,medsl_precinct_2024
+2024-NH-state_house-SU7,general,33019,Jenny Ramsey,D,4236,medsl_precinct_2024
+2024-NH-state_house-SU7,general,33019,Margaret M Drye,R,4904,medsl_precinct_2024
+2024-NH-state_house-SU7,general,33019,Write-In,O,3,medsl_precinct_2024
+2024-NH-state_house-SU8,general,33019,Codi Raymond,D,5351,medsl_precinct_2024
+2024-NH-state_house-SU8,general,33019,Hope Damon,D,5992,medsl_precinct_2024
+2024-NH-state_house-SU8,general,33019,Jonathan F Stone,R,5581,medsl_precinct_2024
+2024-NH-state_house-SU8,general,33019,Michael Aron,R,5744,medsl_precinct_2024
+2024-NH-state_house-SU8,general,33019,Write-In,O,5,medsl_precinct_2024

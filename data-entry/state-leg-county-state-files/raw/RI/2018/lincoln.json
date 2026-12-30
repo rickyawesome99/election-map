@@ -1,0 +1,102 @@
+{ "election_name" : "General Election", "election_date" : "November 6, 2018", "last_updated" : "November 19, 2018 03:04 PM", "precinct_count" : "11", "precincts_reporting" : "11", "contests" : [
+  { "name" : "Senator in Congress", "contest_number" : "301", "total_votes" : "9196", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Sheldon Whitehouse", "party_code" : "DEM", "votes" : "4973" }, 
+    { "name" : "Robert G. Flanders, Jr.", "party_code" : "REP", "votes" : "4201" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "22" } ] },
+  { "name" : "Representative in Congress District 1", "contest_number" : "302", "total_votes" : "9152", "votes_allowed" : "1", "candidates" : [
+    { "name" : "David N. Cicilline", "party_code" : "DEM", "votes" : "4983" }, 
+    { "name" : "Patrick J. Donovan", "party_code" : "REP", "votes" : "4142" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "27" } ] },
+  { "name" : "Governor", "contest_number" : "304", "total_votes" : "9191", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Gina M. Raimondo", "party_code" : "DEM", "votes" : "4193" }, 
+    { "name" : "Allan W. Fung", "party_code" : "REP", "votes" : "4002" }, 
+    { "name" : "Joseph A. Trillo", "party_code" : "Ind", "votes" : "448" }, 
+    { "name" : "William H. Gilbert", "party_code" : "MOD", "votes" : "250" }, 
+    { "name" : "Luis Daniel Munoz", "party_code" : "Ind", "votes" : "156" }, 
+    { "name" : "Anne Armstrong", "party_code" : "Com", "votes" : "112" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "30" } ] },
+  { "name" : "Lieutenant Governor", "contest_number" : "305", "total_votes" : "9042", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Daniel J. McKee", "party_code" : "DEM", "votes" : "5353" }, 
+    { "name" : "Paul E. Pence", "party_code" : "REP", "votes" : "2936" }, 
+    { "name" : "Joel J. Hellmann", "party_code" : "MOD", "votes" : "284" }, 
+    { "name" : "Jonathan J. Riccitelli", "party_code" : "Ind", "votes" : "239" }, 
+    { "name" : "Ross K. McCurdy", "party_code" : "Ind", "votes" : "189" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "41" } ] },
+  { "name" : "Secretary of State", "contest_number" : "306", "total_votes" : "9023", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Nellie M. Gorbea", "party_code" : "DEM", "votes" : "5495" }, 
+    { "name" : "Pat V. Cortellessa", "party_code" : "REP", "votes" : "3515" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "13" } ] },
+  { "name" : "Attorney General", "contest_number" : "307", "total_votes" : "8488", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Peter F. Neronha", "party_code" : "DEM", "votes" : "6592" }, 
+    { "name" : "Alan Gordon", "party_code" : "Com", "votes" : "1789" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "107" } ] },
+  { "name" : "General Treasurer", "contest_number" : "308", "total_votes" : "9042", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Seth Magaziner", "party_code" : "DEM", "votes" : "5304" }, 
+    { "name" : "Michael G. Riley", "party_code" : "REP", "votes" : "3725" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "13" } ] },
+  { "name" : "Senator in General Assembly District 17", "contest_number" : "325", "total_votes" : "8164", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Thomas J. Paolino", "party_code" : "REP", "votes" : "4172" }, 
+    { "name" : "Dennis Lavallee", "party_code" : "DEM", "votes" : "3978" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "14" } ] },
+  { "name" : "Senator in General Assembly District 19", "contest_number" : "327", "total_votes" : "926", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Ryan W. Pearson", "party_code" : "DEM", "votes" : "581" }, 
+    { "name" : "Billy J. Charette", "party_code" : "REP", "votes" : "345" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "0" } ] },
+  { "name" : "Representative in General Assembly District 44", "contest_number" : "390", "total_votes" : "1296", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Gregory J. Costantino", "party_code" : "DEM", "votes" : "1229" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "67" } ] },
+  { "name" : "Representative in General Assembly District 45", "contest_number" : "391", "total_votes" : "1360", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Mia A. Ackerman", "party_code" : "DEM", "votes" : "1297" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "63" } ] },
+  { "name" : "Representative in General Assembly District 46", "contest_number" : "392", "total_votes" : "5844", "votes_allowed" : "1", "candidates" : [
+    { "name" : "John W. Lyle, Jr.", "party_code" : "REP", "votes" : "2747" }, 
+    { "name" : "Mary Ann Shallcross Smith", "party_code" : "DEM", "votes" : "2540" }, 
+    { "name" : "John J. Cullen", "party_code" : "Ind", "votes" : "549" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "8" } ] },
+  { "name" : "Town Administrator TOWN OF LINCOLN", "contest_number" : "530", "total_votes" : "8178", "votes_allowed" : "1", "candidates" : [
+    { "name" : "T. Joseph Almond", "party_code" : "REP", "votes" : "7871" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "307" } ] },
+  { "name" : "Town Council Lincoln District 1", "contest_number" : "531", "total_votes" : "1613", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Arthur S. Russo, Jr.", "party_code" : "Ind", "votes" : "1590" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "23" } ] },
+  { "name" : "Town Council Lincoln District 2", "contest_number" : "532", "total_votes" : "1312", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Bruce J. Ogni", "party_code" : "Ind", "votes" : "1285" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "27" } ] },
+  { "name" : "Town Council Lincoln District 3", "contest_number" : "533", "total_votes" : "1942", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Keith E. Macksoud", "party_code" : "Ind", "votes" : "1908" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "34" } ] },
+  { "name" : "Town Council Lincoln District 4", "contest_number" : "534", "total_votes" : "1655", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Pamela Azar", "party_code" : "DEM", "votes" : "1566" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "89" } ] },
+  { "name" : "Town Council Lincoln District 5", "contest_number" : "535", "total_votes" : "1209", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Kenneth G. Pichette", "party_code" : "REP", "votes" : "1176" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "33" } ] },
+  { "name" : "Non-Partisan School Committee Lincoln District 1", "contest_number" : "536", "total_votes" : "1600", "votes_allowed" : "1", "candidates" : [
+    { "name" : "William J. McManus", "party_code" : "NON", "votes" : "1576" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "24" } ] },
+  { "name" : "Non-Partisan School Committee Lincoln District 3", "contest_number" : "537", "total_votes" : "1828", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Kristine L. Donabedian", "party_code" : "NON", "votes" : "1790" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "38" } ] },
+  { "name" : "Non-Partisan School Committee Lincoln District 5", "contest_number" : "538", "total_votes" : "1153", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Staci R. Rapko-Bruckner", "party_code" : "NON", "votes" : "1135" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "18" } ] },
+  { "name" : "Water Commissioner Lincoln District 1", "contest_number" : "539", "total_votes" : "1617", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Edward K. Sliney", "party_code" : "Ind", "votes" : "1598" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "19" } ] },
+  { "name" : "Water Commissioner Lincoln District 3", "contest_number" : "540", "total_votes" : "1882", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Edward F. Fox", "party_code" : "Ind", "votes" : "1852" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "30" } ] },
+  { "name" : "Water Commissioner Lincoln District 5", "contest_number" : "541", "total_votes" : "1191", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Louis S. Long", "party_code" : "Ind", "votes" : "1181" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "10" } ] },
+  { "name" : "1. RHODE ISLAND SCHOOL BUILDINGS - $250,000,000", "contest_number" : "656", "total_votes" : "8771", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "6653" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2118" } ] },
+  { "name" : "2. HIGHER EDUCATION FACILITIES - $70,000,000", "contest_number" : "657", "total_votes" : "8712", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "5146" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3566" } ] },
+  { "name" : "3. GREEN ECONOMY AND CLEAN WATER - $47,300,000", "contest_number" : "658", "total_votes" : "8751", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "6933" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1818" }
+  ]}
+]}

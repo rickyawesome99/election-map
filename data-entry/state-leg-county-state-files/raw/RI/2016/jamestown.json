@@ -1,0 +1,88 @@
+{ "election_name" : "General Election", "election_date" : "November 8, 2016", "last_updated" : "February 27, 2017 03:28 PM", "precinct_count" : "3", "precincts_reporting" : "3", "contests" : [
+  { "name" : "Presidential Electors For:", "contest_number" : "301", "total_votes" : "3563", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Hillary Clinton", "party_code" : "DEM", "votes" : "2172" }, 
+    { "name" : "Donald J. Trump", "party_code" : "REP", "votes" : "1148" }, 
+    { "name" : "Gary Johnson", "party_code" : "Lib", "votes" : "119" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "72" }, 
+    { "name" : "Jill Stein", "party_code" : "Grn", "votes" : "46" }, 
+    { "name" : "&quot;Rocky&quot; Roque  De La Fuente", "party_code" : "AMD", "votes" : "6" } ] },
+  { "name" : "Representative in Congress District 1", "contest_number" : "302", "total_votes" : "3338", "votes_allowed" : "1", "candidates" : [
+    { "name" : "David N. Cicilline", "party_code" : "DEM", "votes" : "2009" }, 
+    { "name" : "Harold Russell Taub", "party_code" : "REP", "votes" : "1318" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "11" } ] },
+  { "name" : "Senator in General Assembly District 13", "contest_number" : "316", "total_votes" : "3394", "votes_allowed" : "1", "candidates" : [
+    { "name" : "M. Teresa Paiva-Weed", "party_code" : "DEM", "votes" : "2024" }, 
+    { "name" : "Sav Rebecchi", "party_code" : "Ind", "votes" : "1357" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "13" } ] },
+  { "name" : "Representative in General Assembly District 74", "contest_number" : "415", "total_votes" : "3440", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Deborah L. Ruggiero", "party_code" : "DEM", "votes" : "1899" }, 
+    { "name" : "Rebecca Schiff", "party_code" : "REP", "votes" : "1535" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "6" } ] },
+  { "name" : "Town Moderator Town of Jamestown", "contest_number" : "515", "total_votes" : "2953", "votes_allowed" : "1", "candidates" : [
+    { "name" : "John A. Murphy", "party_code" : "DEM", "votes" : "2894" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "59" } ] },
+  { "name" : "Town Council Town of Jamestown", "contest_number" : "516", "total_votes" : "12066", "votes_allowed" : "5", "candidates" : [
+    { "name" : "Blake A. Dickinson", "party_code" : "REP", "votes" : "2482" }, 
+    { "name" : "Kristine Sandra Trocki", "party_code" : "DEM", "votes" : "2386" }, 
+    { "name" : "Mary E. Meagher", "party_code" : "DEM", "votes" : "2347" }, 
+    { "name" : "Michael G. White", "party_code" : "DEM", "votes" : "2301" }, 
+    { "name" : "Eugene B. Mihaly", "party_code" : "DEM", "votes" : "2176" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "374" } ] },
+  { "name" : "School Committee Town of Jamestown", "contest_number" : "517", "total_votes" : "7175", "votes_allowed" : "3", "candidates" : [
+    { "name" : "Sally F. Schott", "party_code" : "DEM", "votes" : "2492" }, 
+    { "name" : "Dorothy S. Strang", "party_code" : "DEM", "votes" : "2313" }, 
+    { "name" : "Agnes C. Filkins", "party_code" : "DEM", "votes" : "2309" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "61" } ] },
+  { "name" : "1. STATE CONSTITUTIONAL APPROVAL", "contest_number" : "635", "total_votes" : "3397", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1892" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1505" } ] },
+  { "name" : "2. AMENDMENT TO THE CONSTITUTION OF THE STATE", "contest_number" : "636", "total_votes" : "3297", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2817" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "480" } ] },
+  { "name" : "3. VETERANS HOME BONDS - $27,000,000", "contest_number" : "638", "total_votes" : "3388", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2803" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "585" } ] },
+  { "name" : "4. LEVERAGING HIGHER EDUCATION TO CREATE JOBS", "contest_number" : "639", "total_votes" : "3356", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2149" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1207" } ] },
+  { "name" : "5. PORT INFRASTRUCTURE BONDS - $70,000,000", "contest_number" : "640", "total_votes" : "3319", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2189" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1130" } ] },
+  { "name" : "6. GREEN ECONOMY BONDS - $35,000,000", "contest_number" : "641", "total_votes" : "3345", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2326" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1019" } ] },
+  { "name" : "7. HOUSING OPPORTUNITY BONDS - $50,000,000", "contest_number" : "642", "total_votes" : "3281", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1939" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1342" } ] },
+  { "name" : "8. Town Council - Special Meetings", "contest_number" : "684", "total_votes" : "3303", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "3096" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "207" } ] },
+  { "name" : "9. Procedure for Adopting Ordinance", "contest_number" : "685", "total_votes" : "3253", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2947" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "306" } ] },
+  { "name" : "10. Town Administrator", "contest_number" : "686", "total_votes" : "3223", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2840" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "383" } ] },
+  { "name" : "11. Tax Assessor", "contest_number" : "687", "total_votes" : "3209", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2797" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "412" } ] },
+  { "name" : "12. Board of Assessment Review", "contest_number" : "688", "total_votes" : "3168", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2328" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "840" } ] },
+  { "name" : "13. Town Moderator", "contest_number" : "689", "total_votes" : "3241", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2680" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "561" } ] },
+  { "name" : "14. Library Trustees", "contest_number" : "690", "total_votes" : "3228", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2772" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "456" } ] },
+  { "name" : "15. Vacancies", "contest_number" : "691", "total_votes" : "3273", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2731" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "542" } ] },
+  { "name" : "16. Elected Officials", "contest_number" : "692", "total_votes" : "3263", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2857" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "406" } ] },
+  { "name" : "17. Membership and Terms", "contest_number" : "693", "total_votes" : "3224", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2050" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1174" }
+  ]}
+]}

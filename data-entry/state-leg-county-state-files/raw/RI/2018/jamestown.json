@@ -1,0 +1,84 @@
+{ "election_name" : "General Election", "election_date" : "November 6, 2018", "last_updated" : "November 19, 2018 03:04 PM", "precinct_count" : "2", "precincts_reporting" : "2", "contests" : [
+  { "name" : "Senator in Congress", "contest_number" : "301", "total_votes" : "3265", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Sheldon Whitehouse", "party_code" : "DEM", "votes" : "2173" }, 
+    { "name" : "Robert G. Flanders, Jr.", "party_code" : "REP", "votes" : "1086" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "6" } ] },
+  { "name" : "Representative in Congress District 1", "contest_number" : "302", "total_votes" : "3226", "votes_allowed" : "1", "candidates" : [
+    { "name" : "David N. Cicilline", "party_code" : "DEM", "votes" : "2131" }, 
+    { "name" : "Patrick J. Donovan", "party_code" : "REP", "votes" : "1090" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "5" } ] },
+  { "name" : "Governor", "contest_number" : "304", "total_votes" : "3234", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Gina M. Raimondo", "party_code" : "DEM", "votes" : "1971" }, 
+    { "name" : "Allan W. Fung", "party_code" : "REP", "votes" : "972" }, 
+    { "name" : "Joseph A. Trillo", "party_code" : "Ind", "votes" : "133" }, 
+    { "name" : "William H. Gilbert", "party_code" : "MOD", "votes" : "88" }, 
+    { "name" : "Luis Daniel Munoz", "party_code" : "Ind", "votes" : "36" }, 
+    { "name" : "Anne Armstrong", "party_code" : "Com", "votes" : "25" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "9" } ] },
+  { "name" : "Lieutenant Governor", "contest_number" : "305", "total_votes" : "3124", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Daniel J. McKee", "party_code" : "DEM", "votes" : "2032" }, 
+    { "name" : "Paul E. Pence", "party_code" : "REP", "votes" : "826" }, 
+    { "name" : "Joel J. Hellmann", "party_code" : "MOD", "votes" : "108" }, 
+    { "name" : "Jonathan J. Riccitelli", "party_code" : "Ind", "votes" : "66" }, 
+    { "name" : "Ross K. McCurdy", "party_code" : "Ind", "votes" : "65" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "27" } ] },
+  { "name" : "Secretary of State", "contest_number" : "306", "total_votes" : "3170", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Nellie M. Gorbea", "party_code" : "DEM", "votes" : "2252" }, 
+    { "name" : "Pat V. Cortellessa", "party_code" : "REP", "votes" : "916" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "2" } ] },
+  { "name" : "Attorney General", "contest_number" : "307", "total_votes" : "3070", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Peter F. Neronha", "party_code" : "DEM", "votes" : "2770" }, 
+    { "name" : "Alan Gordon", "party_code" : "Com", "votes" : "273" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "27" } ] },
+  { "name" : "General Treasurer", "contest_number" : "308", "total_votes" : "3151", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Seth Magaziner", "party_code" : "DEM", "votes" : "2176" }, 
+    { "name" : "Michael G. Riley", "party_code" : "REP", "votes" : "972" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "3" } ] },
+  { "name" : "Senator in General Assembly District 13", "contest_number" : "321", "total_votes" : "3150", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Dawn M. Euer", "party_code" : "DEM", "votes" : "2130" }, 
+    { "name" : "Matthew Paul Perry", "party_code" : "REP", "votes" : "1018" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "2" } ] },
+  { "name" : "Representative in General Assembly District 74", "contest_number" : "420", "total_votes" : "3214", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Deborah L. Ruggiero", "party_code" : "DEM", "votes" : "1959" }, 
+    { "name" : "Rebecca Schiff", "party_code" : "REP", "votes" : "1253" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "2" } ] },
+  { "name" : "Town Moderator TOWN OF JAMESTOWN", "contest_number" : "517", "total_votes" : "2744", "votes_allowed" : "1", "candidates" : [
+    { "name" : "John A. Murphy", "party_code" : "DEM", "votes" : "2671" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "73" } ] },
+  { "name" : "Town Council TOWN OF JAMESTOWN", "contest_number" : "518", "total_votes" : "13695", "votes_allowed" : "5", "candidates" : [
+    { "name" : "Michael G. White", "party_code" : "DEM", "votes" : "2001" }, 
+    { "name" : "Mary E. Meagher", "party_code" : "DEM", "votes" : "1973" }, 
+    { "name" : "Nancy A. Beye", "party_code" : "Ind", "votes" : "1700" }, 
+    { "name" : "Randall White", "party_code" : "DEM", "votes" : "1690" }, 
+    { "name" : "William J. Piva, Jr.", "party_code" : "REP", "votes" : "1657" }, 
+    { "name" : "Cynthia Karen Long-Raterron", "party_code" : "DEM", "votes" : "1577" }, 
+    { "name" : "Eugene B. Mihaly", "party_code" : "DEM", "votes" : "1523" }, 
+    { "name" : "Blake A. Dickinson", "party_code" : "REP", "votes" : "1497" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "77" } ] },
+  { "name" : "School Committee TOWN OF JAMESTOWN", "contest_number" : "519", "total_votes" : "4493", "votes_allowed" : "2", "candidates" : [
+    { "name" : "Kristine A. Lapierre", "party_code" : "DEM", "votes" : "2238" }, 
+    { "name" : "Keith J. Roberts", "party_code" : "DEM", "votes" : "2178" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "77" } ] },
+  { "name" : "School Committee TOWN OF JAMESTOWN", "contest_number" : "520", "total_votes" : "2449", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Sheila M. Reilly", "party_code" : "DEM", "votes" : "2406" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "43" } ] },
+  { "name" : "1. RHODE ISLAND SCHOOL BUILDINGS - $250,000,000", "contest_number" : "656", "total_votes" : "3181", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2488" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "693" } ] },
+  { "name" : "2. HIGHER EDUCATION FACILITIES - $70,000,000", "contest_number" : "657", "total_votes" : "3149", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2090" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1059" } ] },
+  { "name" : "3. GREEN ECONOMY AND CLEAN WATER - $47,300,000", "contest_number" : "658", "total_votes" : "3167", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2537" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "630" } ] },
+  { "name" : "4. NEW CONSTRUCTION, DEMOLITION, RENOVATIONS AND/OR", "contest_number" : "683", "total_votes" : "3197", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1671" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1526" } ] },
+  { "name" : "5. LIBRARY RENOVATIONS, REPAIRS AND/OR EXPANSION AND", "contest_number" : "684", "total_votes" : "3208", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2284" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "924" } ] },
+  { "name" : "6. REPLACEMENTS, RENOVATIONS AND IMPROVEMENTS AND", "contest_number" : "685", "total_votes" : "3217", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2565" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "652" }
+  ]}
+]}

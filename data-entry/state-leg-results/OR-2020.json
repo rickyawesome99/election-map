@@ -1264,8 +1264,27 @@
    "10": {
     "demVotes": 37725,
     "repVotes": 37149,
-    "othVotes": 0,
-    "totalVotes": 74874
+    "othVotes": 2775,
+    "totalVotes": 77649,
+    "candidates": [
+     {
+      "name": "Deb Patterson",
+      "party": "D",
+      "votes": 37725,
+      "winner": true
+     },
+     {
+      "name": "Denyc Boles",
+      "party": "R",
+      "votes": 37149,
+      "incumbent": true
+     },
+     {
+      "name": "Taylor Rickey",
+      "party": "O",
+      "votes": 2775
+     }
+    ]
    },
    "12": {
     "demVotes": 32389,

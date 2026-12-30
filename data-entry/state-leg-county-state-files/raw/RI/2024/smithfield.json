@@ -1,0 +1,64 @@
+{ "election_name" : "General Election", "election_date" : "November 05, 2024", "last_updated" : "November 22, 2024 05:00 PM", "precinct_count" : "7", "precincts_reporting" : "7", "contests" : [
+  { "name" : "Presidential Electors For:", "contest_number" : "1", "total_votes" : "11757", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Donald J. Trump", "party_code" : "REP", "votes" : "6214" }, 
+    { "name" : "Kamala D. Harris", "party_code" : "DEM", "votes" : "5254" }, 
+    { "name" : "Robert F. Kennedy, Jr.", "party_code" : "Ken", "votes" : "122" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "62" }, 
+    { "name" : "Jill Stein", "party_code" : "Grn", "votes" : "52" }, 
+    { "name" : "Chase Oliver", "party_code" : "Lib", "votes" : "31" }, 
+    { "name" : "Robert &quot;Robby&quot; Wells", "party_code" : "Par", "votes" : "11" }, 
+    { "name" : "Claudia De la Cruz", "party_code" : "S&L", "votes" : "11" } ] },
+  { "name" : "Senator in Congress", "contest_number" : "2", "total_votes" : "11365", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Patricia Morgan", "party_code" : "REP", "votes" : "5725" }, 
+    { "name" : "DEM Sheldon Whitehouse", "party_code" : "DEM", "votes" : "5623" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "17" } ] },
+  { "name" : "Representative in Congress District 1", "contest_number" : "3", "total_votes" : "11176", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Gabriel Amo", "party_code" : "DEM", "votes" : "5455" }, 
+    { "name" : "REP Allen R. Waters", "party_code" : "REP", "votes" : "5184" }, 
+    { "name" : "Ind C. D. Reynolds", "party_code" : "Ind", "votes" : "524" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "13" } ] },
+  { "name" : "Senator in General Assembly District 22", "contest_number" : "26", "total_votes" : "9091", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM David P. Tikoian", "party_code" : "DEM", "votes" : "8648" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "443" } ] },
+  { "name" : "Representative in General Assembly District 44", "contest_number" : "86", "total_votes" : "5463", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Gregory J. Costantino", "party_code" : "DEM", "votes" : "2960" }, 
+    { "name" : "REP Peter Trementozzi", "party_code" : "REP", "votes" : "2495" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "8" } ] },
+  { "name" : "Representative in General Assembly District 53", "contest_number" : "95", "total_votes" : "5582", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Paul M. Santucci", "party_code" : "REP", "votes" : "3032" }, 
+    { "name" : "DEM Bernard Hawkins", "party_code" : "DEM", "votes" : "2535" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "15" } ] },
+  { "name" : "Town Council TOWN OF SMITHFIELD", "contest_number" : "290", "total_votes" : "44705", "votes_allowed" : "5", "candidates" : [
+    { "name" : "REP Rachel S. Toppi", "party_code" : "REP", "votes" : "5595" }, 
+    { "name" : "DEM John J. Tassoni, Jr.", "party_code" : "DEM", "votes" : "5564" }, 
+    { "name" : "REP Michael P. Iannotti", "party_code" : "REP", "votes" : "5445" }, 
+    { "name" : "DEM Angelica L. Bovis", "party_code" : "DEM", "votes" : "5262" }, 
+    { "name" : "DEM Thomas Winfield", "party_code" : "DEM", "votes" : "5233" }, 
+    { "name" : "REP Amy B. Christian", "party_code" : "REP", "votes" : "4932" }, 
+    { "name" : "REP Susan Anne Grenon", "party_code" : "REP", "votes" : "4367" }, 
+    { "name" : "DEM Stefanie D. Howell", "party_code" : "DEM", "votes" : "4154" }, 
+    { "name" : "REP Edward F. DeMayo", "party_code" : "REP", "votes" : "4058" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "95" } ] },
+  { "name" : "School Committee TOWN OF SMITHFIELD", "contest_number" : "291", "total_votes" : "19948", "votes_allowed" : "2", "candidates" : [
+    { "name" : "REP Ashley E. Hogan", "party_code" : "REP", "votes" : "6033" }, 
+    { "name" : "REP Jeffrey R. LeBlanc", "party_code" : "REP", "votes" : "5015" }, 
+    { "name" : "DEM Benjamin W. Caisse", "party_code" : "DEM", "votes" : "4844" }, 
+    { "name" : "DEM Robert J. Randall", "party_code" : "DEM", "votes" : "4033" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "23" } ] },
+  { "name" : "1. CONSTITUTIONAL CONVENTION", "contest_number" : "328", "total_votes" : "10823", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "7152" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "3671" } ] },
+  { "name" : "2. HIGHER EDUCATION FACILITIES - $160,500,000", "contest_number" : "329", "total_votes" : "11017", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "5864" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "5153" } ] },
+  { "name" : "3. HOUSING AND COMMUNITY OPPORTUNITY - $120,000,000", "contest_number" : "330", "total_votes" : "10999", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "5824" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "5175" } ] },
+  { "name" : "4. GREEN ECONOMY BONDS - $53,000,000", "contest_number" : "331", "total_votes" : "10991", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "6576" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "4415" } ] },
+  { "name" : "5. CULTURAL ARTS AND ECONOMY GRANT PROGRAM - $10,000,000", "contest_number" : "332", "total_votes" : "10968", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "5857" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "5111" }
+  ]}
+]}

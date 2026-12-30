@@ -503,6 +503,39 @@ def first_round_file(root, R, counties):
     return rows, problems
 
 
+def leg_own_precincts(root, R, counties, on_file=()):
+    """data-entry/state-leg-county-own-precincts/{year}.csv: regular legislative races by county, summed from that
+    year's own precincts by scripts/build-state-leg-county-own-precincts.py (race_id, round, county_fips,
+    candidate as filed, slot, votes, source). A round that another county file already holds is left to that file."""
+    import glob
+    rows, problems = [], []
+    held = set(on_file)
+    # the state's own county canvass first (scripts/build-state-leg-county-state-files.py): a round it holds is not read from the precinct sums
+    paths = sorted(glob.glob(os.path.join(root, "data-entry", "state-leg-county-state-files", "??-2*.csv"))) + [None] + sorted(glob.glob(os.path.join(root, "data-entry", "state-leg-county-own-precincts", "2*.csv")))
+    from_state = set()
+    for path in paths:
+        if path is None:
+            held |= from_state
+            continue
+        for r in csv.DictReader(open(path, encoding="utf-8")):
+            rid, rnd, place = r["race_id"], r["round"], r["county_fips"]
+            if (rid, rnd) in held:
+                continue
+            from_state.add((rid, rnd))
+            if rid not in R.race:
+                problems.append(f"legislature own-precinct file {rid}: no race")
+                continue
+            t = next((t for t in R.rounds[rid][rnd] if t["name_as_filed"] == r["candidate"] and t["slot"] == r["slot"]), None)
+            if not t:
+                problems.append(f"legislature own-precinct file {rid} {rnd}: {r['candidate']!r} is not a candidate of the race in that round")
+                continue
+            if place not in counties:
+                problems.append(f"legislature own-precinct file {rid}: {place!r} is not a county")
+                continue
+            rows.append([rid, rnd, place, t["candidate_id"], t["candidate"], t["party"], t["slot"], _int(r["votes"]), (r.get("estimated") or "").strip(), r["source"]])
+    return rows, problems
+
+
 def president_districts(root, R, county_ids):
     """data-entry/president_district_county_canvass.csv: the electoral-vote districts of Maine and Nebraska by
     county, as the state's canvass prints them (a county split between two districts has a row under each).

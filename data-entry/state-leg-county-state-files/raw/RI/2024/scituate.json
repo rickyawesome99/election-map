@@ -1,0 +1,79 @@
+{ "election_name" : "General Election", "election_date" : "November 05, 2024", "last_updated" : "November 22, 2024 05:00 PM", "precinct_count" : "4", "precincts_reporting" : "4", "contests" : [
+  { "name" : "Presidential Electors For:", "contest_number" : "1", "total_votes" : "6679", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Donald J. Trump", "party_code" : "REP", "votes" : "3983" }, 
+    { "name" : "Kamala D. Harris", "party_code" : "DEM", "votes" : "2538" }, 
+    { "name" : "Robert F. Kennedy, Jr.", "party_code" : "Ken", "votes" : "55" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "37" }, 
+    { "name" : "Jill Stein", "party_code" : "Grn", "votes" : "35" }, 
+    { "name" : "Chase Oliver", "party_code" : "Lib", "votes" : "13" }, 
+    { "name" : "Claudia De la Cruz", "party_code" : "S&L", "votes" : "12" }, 
+    { "name" : "Robert &quot;Robby&quot; Wells", "party_code" : "Par", "votes" : "6" } ] },
+  { "name" : "Senator in Congress", "contest_number" : "2", "total_votes" : "6513", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Patricia Morgan", "party_code" : "REP", "votes" : "3798" }, 
+    { "name" : "DEM Sheldon Whitehouse", "party_code" : "DEM", "votes" : "2710" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "5" } ] },
+  { "name" : "Representative in Congress District 2", "contest_number" : "4", "total_votes" : "6422", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Steven Corvi", "party_code" : "REP", "votes" : "3606" }, 
+    { "name" : "DEM Seth Magaziner", "party_code" : "DEM", "votes" : "2806" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "10" } ] },
+  { "name" : "Senator in General Assembly District 21", "contest_number" : "25", "total_votes" : "5010", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Gordon Rogers", "party_code" : "REP", "votes" : "4865" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "145" } ] },
+  { "name" : "Representative in General Assembly District 41", "contest_number" : "83", "total_votes" : "6442", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Robert Quattrocchi", "party_code" : "REP", "votes" : "4137" }, 
+    { "name" : "DEM Shaina N. Smith", "party_code" : "DEM", "votes" : "2300" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "5" } ] },
+  { "name" : "Town Clerk TOWN OF SCITUATE", "contest_number" : "282", "total_votes" : "6413", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Margaret McGraw Long", "party_code" : "DEM", "votes" : "3508" }, 
+    { "name" : "REP Robert A. Dexter", "party_code" : "REP", "votes" : "2901" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "4" } ] },
+  { "name" : "School Committee TOWN OF SCITUATE", "contest_number" : "283", "total_votes" : "7360", "votes_allowed" : "2", "candidates" : [
+    { "name" : "REP David R. Medbury", "party_code" : "REP", "votes" : "3969" }, 
+    { "name" : "REP Lori Hart LaFauci", "party_code" : "REP", "votes" : "3228" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "163" } ] },
+  { "name" : "Town Treasurer TOWN OF SCITUATE", "contest_number" : "284", "total_votes" : "5040", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Theodore J. Przybyla, Jr.", "party_code" : "REP", "votes" : "4934" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "106" } ] },
+  { "name" : "Town Sergeant TOWN OF SCITUATE", "contest_number" : "285", "total_votes" : "6201", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Bradford A. Dexter", "party_code" : "REP", "votes" : "3920" }, 
+    { "name" : "DEM Timothy L. Smith", "party_code" : "DEM", "votes" : "2272" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "9" } ] },
+  { "name" : "Town Moderator TOWN OF SCITUATE", "contest_number" : "286", "total_votes" : "6348", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Harry J. Hall, IV", "party_code" : "REP", "votes" : "3545" }, 
+    { "name" : "DEM Michael J. Marcello", "party_code" : "DEM", "votes" : "2794" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "9" } ] },
+  { "name" : "Town Council TOWN OF SCITUATE", "contest_number" : "287", "total_votes" : "28614", "votes_allowed" : "7", "candidates" : [
+    { "name" : "REP Theresa C. Yeaw", "party_code" : "REP", "votes" : "3726" }, 
+    { "name" : "REP David M. D&#39;Agostino", "party_code" : "REP", "votes" : "3558" }, 
+    { "name" : "REP Charles A. Collins, Jr.", "party_code" : "REP", "votes" : "3325" }, 
+    { "name" : "REP Gary Grande", "party_code" : "REP", "votes" : "3325" }, 
+    { "name" : "REP Timothy J. McCormick", "party_code" : "REP", "votes" : "3310" }, 
+    { "name" : "REP Peter W. Meusert", "party_code" : "REP", "votes" : "3146" }, 
+    { "name" : "REP Jason A. Parmelee", "party_code" : "REP", "votes" : "3126" }, 
+    { "name" : "DEM Jenna Lipsky Ruthaford", "party_code" : "DEM", "votes" : "2567" }, 
+    { "name" : "DEM Sacha Hummel", "party_code" : "DEM", "votes" : "2370" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "161" } ] },
+  { "name" : "Director of Public Welfare Town of Scituate", "contest_number" : "288", "total_votes" : "6170", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Joseph Adam Steiner, III", "party_code" : "REP", "votes" : "3847" }, 
+    { "name" : "DEM Scott Kearnan", "party_code" : "DEM", "votes" : "2314" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "9" } ] },
+  { "name" : "Board of Assessment Review Town of Scituate", "contest_number" : "289", "total_votes" : "4949", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Rita J. LaDuke", "party_code" : "REP", "votes" : "4866" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "83" } ] },
+  { "name" : "1. CONSTITUTIONAL CONVENTION", "contest_number" : "328", "total_votes" : "6181", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "4304" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1877" } ] },
+  { "name" : "2. HIGHER EDUCATION FACILITIES - $160,500,000", "contest_number" : "329", "total_votes" : "6301", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3195" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "3106" } ] },
+  { "name" : "3. HOUSING AND COMMUNITY OPPORTUNITY - $120,000,000", "contest_number" : "330", "total_votes" : "6266", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3153" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "3113" } ] },
+  { "name" : "4. GREEN ECONOMY BONDS - $53,000,000", "contest_number" : "331", "total_votes" : "6288", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "3523" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2765" } ] },
+  { "name" : "5. CULTURAL ARTS AND ECONOMY GRANT PROGRAM - $10,000,000", "contest_number" : "332", "total_votes" : "6257", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3560" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2697" }
+  ]}
+]}

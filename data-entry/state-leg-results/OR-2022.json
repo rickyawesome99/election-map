@@ -1390,8 +1390,26 @@
    "18": {
     "demVotes": 30534,
     "repVotes": 17848,
-    "othVotes": 5599,
-    "totalVotes": 53981
+    "othVotes": 5658,
+    "totalVotes": 54040,
+    "candidates": [
+     {
+      "name": "Wlnsvey Campos",
+      "party": "D",
+      "votes": 30534,
+      "winner": true
+     },
+     {
+      "name": "Kimberly Rice",
+      "party": "R",
+      "votes": 17848
+     },
+     {
+      "name": "Rich Vial",
+      "party": "O",
+      "votes": 5599
+     }
+    ]
    },
    "19": {
     "demVotes": 48309,

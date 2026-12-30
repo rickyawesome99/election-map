@@ -1,0 +1,60 @@
+{ "election_name" : "General Election", "election_date" : "November 3, 2020", "last_updated" : "November 24, 2020 02:34 PM", "precinct_count" : "5", "precincts_reporting" : "5", "contests" : [
+  { "name" : "Presidential Electors For:", "contest_number" : "301", "total_votes" : "5220", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Joseph R. Biden", "party_code" : "DEM", "votes" : "2909" }, 
+    { "name" : "Donald J. Trump", "party_code" : "REP", "votes" : "2198" }, 
+    { "name" : "Jo Jorgensen", "party_code" : "Lib", "votes" : "64" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "27" }, 
+    { "name" : "Roque &quot;Rocky&quot; De La Fuente", "party_code" : "All", "votes" : "9" }, 
+    { "name" : "Gloria La Riva", "party_code" : "S&L", "votes" : "9" }, 
+    { "name" : "Brian Carroll", "party_code" : "AS", "votes" : "4" } ] },
+  { "name" : "Senator in Congress", "contest_number" : "302", "total_votes" : "4989", "votes_allowed" : "1", "candidates" : [
+    { "name" : "John F. Reed", "party_code" : "DEM", "votes" : "3044" }, 
+    { "name" : "Allen R. Waters", "party_code" : "REP", "votes" : "1940" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "5" } ] },
+  { "name" : "Representative in Congress District 2", "contest_number" : "304", "total_votes" : "4944", "votes_allowed" : "1", "candidates" : [
+    { "name" : "James R. Langevin", "party_code" : "DEM", "votes" : "2811" }, 
+    { "name" : "Robert B. Lancia", "party_code" : "REP", "votes" : "2127" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "6" } ] },
+  { "name" : "Senator in General Assembly District 34", "contest_number" : "338", "total_votes" : "2677", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Jennifer C. Douglas", "party_code" : "DEM", "votes" : "1391" }, 
+    { "name" : "Elaine J. Morgan", "party_code" : "REP", "votes" : "1284" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "2" } ] },
+  { "name" : "Senator in General Assembly District 38", "contest_number" : "342", "total_votes" : "1732", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Dennis L. Algiere", "party_code" : "REP", "votes" : "1669" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "63" } ] },
+  { "name" : "Representative in General Assembly District 36", "contest_number" : "378", "total_votes" : "3902", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Blake A. Filippi", "party_code" : "REP", "votes" : "3772" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "130" } ] },
+  { "name" : "Town Moderator TOWN OF CHARLESTOWN", "contest_number" : "434", "total_votes" : "4429", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Charles W. Beck", "party_code" : "Ind", "votes" : "2707" }, 
+    { "name" : "Ronald J. Areglado", "party_code" : "Ind", "votes" : "1707" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "15" } ] },
+  { "name" : "Chariho School Committee TOWN OF CHARLESTOWN", "contest_number" : "435", "total_votes" : "3901", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Gail L. McAllister", "party_code" : "Ind", "votes" : "3878" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "23" } ] },
+  { "name" : "Town Council TOWN OF CHARLESTOWN", "contest_number" : "436", "total_votes" : "21315", "votes_allowed" : "5", "candidates" : [
+    { "name" : "Deborah A. Carney", "party_code" : "DEM", "votes" : "2423" }, 
+    { "name" : "Cody W. Clarkin", "party_code" : "Ind", "votes" : "2169" }, 
+    { "name" : "Susan J. Cooper", "party_code" : "Ind", "votes" : "2072" }, 
+    { "name" : "Bonnita B. Van Slyke", "party_code" : "Ind", "votes" : "2058" }, 
+    { "name" : "Grace F. Klinger", "party_code" : "REP", "votes" : "2009" }, 
+    { "name" : "Sheila M. Andrew", "party_code" : "Ind", "votes" : "1980" }, 
+    { "name" : "Stephen J. Stokes", "party_code" : "REP", "votes" : "1974" }, 
+    { "name" : "Jodi J. Frank", "party_code" : "DEM", "votes" : "1962" }, 
+    { "name" : "David M. Wilkinson", "party_code" : "Ind", "votes" : "1962" }, 
+    { "name" : "W. Scott Keeley", "party_code" : "DEM", "votes" : "1791" }, 
+    { "name" : "Jacob A. Wolfgang", "party_code" : "Ind", "votes" : "886" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "29" } ] },
+  { "name" : "Non-Partisan Planning Commission TOWN OF CHARLESTOWN", "contest_number" : "437", "total_votes" : "13660", "votes_allowed" : "4", "candidates" : [
+    { "name" : "Ruth L. Platner", "party_code" : "NON", "votes" : "2701" }, 
+    { "name" : "Frances M. Topping", "party_code" : "NON", "votes" : "2389" }, 
+    { "name" : "Patricia A. Stamps", "party_code" : "NON", "votes" : "2290" }, 
+    { "name" : "Walter B. Mahony, III", "party_code" : "NON", "votes" : "2218" }, 
+    { "name" : "Gordon L. Foer", "party_code" : "NON", "votes" : "2210" }, 
+    { "name" : "Howard T. Stephens", "party_code" : "NON", "votes" : "1813" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "39" } ] },
+  { "name" : "1. CHANGING THE OFFICIAL NAME OF THE STATE", "contest_number" : "624", "total_votes" : "4902", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2459" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2443" }
+  ]}
+]}

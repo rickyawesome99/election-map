@@ -1,0 +1,90 @@
+{ "election_name" : "General Election", "election_date" : "November 08, 2022", "last_updated" : "November 22, 2022 02:54 PM", "precinct_count" : "3", "precincts_reporting" : "3", "contests" : [
+  { "name" : "Representative in Congress District 2", "contest_number" : "2", "total_votes" : "5089", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Allan W. Fung", "party_code" : "REP", "votes" : "3107" }, 
+    { "name" : "DEM Seth M. Magaziner", "party_code" : "DEM", "votes" : "1845" }, 
+    { "name" : "MOD William H. Gilbert", "party_code" : "MOD", "votes" : "130" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "7" } ] },
+  { "name" : "Governor", "contest_number" : "3", "total_votes" : "5072", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Ashley Marie Kalus", "party_code" : "REP", "votes" : "2828" }, 
+    { "name" : "DEM Daniel J. McKee", "party_code" : "DEM", "votes" : "2111" }, 
+    { "name" : "Ind Zachary Baker Hurwitz", "party_code" : "Ind", "votes" : "54" }, 
+    { "name" : "Ind Paul A. Rianna, Jr.", "party_code" : "Ind", "votes" : "37" }, 
+    { "name" : "Lib Elijah J. Gizzarelli", "party_code" : "Lib", "votes" : "35" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "7" } ] },
+  { "name" : "Lieutenant Governor", "contest_number" : "4", "total_votes" : "5013", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Aaron C. Guckian", "party_code" : "REP", "votes" : "3036" }, 
+    { "name" : "DEM Sabina Matos", "party_code" : "DEM", "votes" : "1650" }, 
+    { "name" : "Ind Ross K. McCurdy", "party_code" : "Ind", "votes" : "324" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "3" } ] },
+  { "name" : "Secretary of State", "contest_number" : "5", "total_votes" : "4953", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Pat V. Cortellessa", "party_code" : "REP", "votes" : "2935" }, 
+    { "name" : "DEM Gregg Amore", "party_code" : "DEM", "votes" : "2013" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "5" } ] },
+  { "name" : "Attorney General", "contest_number" : "6", "total_votes" : "4993", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Charles C. Calenda", "party_code" : "REP", "votes" : "2781" }, 
+    { "name" : "DEM Peter F. Neronha", "party_code" : "DEM", "votes" : "2209" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "3" } ] },
+  { "name" : "General Treasurer", "contest_number" : "7", "total_votes" : "4953", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP James L. Lathrop", "party_code" : "REP", "votes" : "3181" }, 
+    { "name" : "DEM James A. Diossa", "party_code" : "DEM", "votes" : "1770" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "2" } ] },
+  { "name" : "Senator in General Assembly District 21", "contest_number" : "28", "total_votes" : "4922", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Gordon E. Rogers", "party_code" : "REP", "votes" : "3288" }, 
+    { "name" : "DEM Giang Bui", "party_code" : "DEM", "votes" : "1629" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "5" } ] },
+  { "name" : "Representative in General Assembly District 41", "contest_number" : "86", "total_votes" : "4975", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Robert J. Quattrocchi", "party_code" : "REP", "votes" : "3397" }, 
+    { "name" : "DEM James S. Safford", "party_code" : "DEM", "votes" : "1569" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "9" } ] },
+  { "name" : "Town Clerk Town of Scituate", "contest_number" : "296", "total_votes" : "4992", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Margaret McGraw Long", "party_code" : "DEM", "votes" : "2760" }, 
+    { "name" : "REP Robert A. Dexter", "party_code" : "REP", "votes" : "2228" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "4" } ] },
+  { "name" : "School Committee Town of Scituate", "contest_number" : "297", "total_votes" : "12013", "votes_allowed" : "3", "candidates" : [
+    { "name" : "REP Colleen M. Rose", "party_code" : "REP", "votes" : "2830" }, 
+    { "name" : "REP Erika Anne McCormick", "party_code" : "REP", "votes" : "2487" }, 
+    { "name" : "DEM Coleen P. Pendergast", "party_code" : "DEM", "votes" : "2226" }, 
+    { "name" : "REP Lori Hart LaFauci", "party_code" : "REP", "votes" : "2223" }, 
+    { "name" : "Ind Kathleen M. Schmeling", "party_code" : "Ind", "votes" : "2194" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "53" } ] },
+  { "name" : "Town Treasurer Town of Scituate", "contest_number" : "298", "total_votes" : "4003", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Theodore J. Przybyla", "party_code" : "REP", "votes" : "3908" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "95" } ] },
+  { "name" : "Town Council Town of Scituate", "contest_number" : "299", "total_votes" : "24005", "votes_allowed" : "7", "candidates" : [
+    { "name" : "REP Abbie J. Groves", "party_code" : "REP", "votes" : "3123" }, 
+    { "name" : "REP Theresa C. Yeaw", "party_code" : "REP", "votes" : "2916" }, 
+    { "name" : "REP Jason A. Parmelee", "party_code" : "REP", "votes" : "2815" }, 
+    { "name" : "REP David A. Dagostino", "party_code" : "REP", "votes" : "2814" }, 
+    { "name" : "REP Gary Grande", "party_code" : "REP", "votes" : "2738" }, 
+    { "name" : "REP Charles A. Collins, Jr.", "party_code" : "REP", "votes" : "2673" }, 
+    { "name" : "REP Timothy John McCormick", "party_code" : "REP", "votes" : "2631" }, 
+    { "name" : "DEM Sacha A. Hummel", "party_code" : "DEM", "votes" : "2109" }, 
+    { "name" : "Ind Allen P. Durand", "party_code" : "Ind", "votes" : "2049" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "137" } ] },
+  { "name" : "Town Sergeant Town of Scituate", "contest_number" : "300", "total_votes" : "4004", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Bradford A. Dexter", "party_code" : "REP", "votes" : "3935" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "69" } ] },
+  { "name" : "Town Moderator Town of Scituate", "contest_number" : "301", "total_votes" : "4923", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP David M. Dagostino", "party_code" : "REP", "votes" : "2649" }, 
+    { "name" : "DEM Michael J. Marcello", "party_code" : "DEM", "votes" : "2269" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "5" } ] },
+  { "name" : "Director of Public Welfare Town of Scituate", "contest_number" : "302", "total_votes" : "3935", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Joseph Adam Steiner, III", "party_code" : "REP", "votes" : "3880" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "55" } ] },
+  { "name" : "Board of Assessment Review Town of Scituate", "contest_number" : "303", "total_votes" : "3878", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP David B. Campbell", "party_code" : "REP", "votes" : "3811" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "67" } ] },
+  { "name" : "1. URI NARRAGANSETT BAY CAMPUS - $100,000,000", "contest_number" : "346", "total_votes" : "4869", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2673" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2196" } ] },
+  { "name" : "2. RHODE ISLAND SCHOOL BUILDINGS - $250,000,000", "contest_number" : "347", "total_votes" : "4898", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "3111" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1787" } ] },
+  { "name" : "3. GREEN ECONOMY BONDS - $50,000,000", "contest_number" : "348", "total_votes" : "4871", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2729" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2142" } ] },
+  { "name" : "4. RI CANNABIS ACT:STATE ISSUED LICENSES", "contest_number" : "473", "total_votes" : "4748", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2398" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2350" }
+  ]}
+]}

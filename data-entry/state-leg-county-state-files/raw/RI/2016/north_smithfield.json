@@ -1,0 +1,72 @@
+{ "election_name" : "General Election", "election_date" : "November 8, 2016", "last_updated" : "February 27, 2017 03:28 PM", "precinct_count" : "6", "precincts_reporting" : "6", "contests" : [
+  { "name" : "Presidential Electors For:", "contest_number" : "301", "total_votes" : "6251", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Donald J. Trump", "party_code" : "REP", "votes" : "3242" }, 
+    { "name" : "Hillary Clinton", "party_code" : "DEM", "votes" : "2570" }, 
+    { "name" : "Gary Johnson", "party_code" : "Lib", "votes" : "226" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "128" }, 
+    { "name" : "Jill Stein", "party_code" : "Grn", "votes" : "75" }, 
+    { "name" : "&quot;Rocky&quot; Roque  De La Fuente", "party_code" : "AMD", "votes" : "10" } ] },
+  { "name" : "Representative in Congress District 1", "contest_number" : "302", "total_votes" : "5834", "votes_allowed" : "1", "candidates" : [
+    { "name" : "David N. Cicilline", "party_code" : "DEM", "votes" : "2937" }, 
+    { "name" : "Harold Russell Taub", "party_code" : "REP", "votes" : "2891" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "6" } ] },
+  { "name" : "Senator in General Assembly District 17", "contest_number" : "320", "total_votes" : "2814", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Thomas J. Paolino", "party_code" : "REP", "votes" : "1694" }, 
+    { "name" : "Jina N. Petrarca-Karampetsos", "party_code" : "DEM", "votes" : "1116" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "4" } ] },
+  { "name" : "Senator in General Assembly District 23", "contest_number" : "326", "total_votes" : "1176", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Paul W. Fogarty", "party_code" : "DEM", "votes" : "691" }, 
+    { "name" : "Stephen N. Rawson", "party_code" : "REP", "votes" : "484" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "1" } ] },
+  { "name" : "Senator in General Assembly District 24", "contest_number" : "327", "total_votes" : "1467", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Marc A. Cote", "party_code" : "DEM", "votes" : "1434" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "33" } ] },
+  { "name" : "Representative in General Assembly District 48", "contest_number" : "389", "total_votes" : "5108", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Brian C. Newberry", "party_code" : "REP", "votes" : "5026" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "82" } ] },
+  { "name" : "Non-Partisan Town Administrator", "contest_number" : "569", "total_votes" : "5516", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Gary S. Ezovski", "party_code" : "NON", "votes" : "3849" }, 
+    { "name" : "Robert Paul Boucher", "party_code" : "NON", "votes" : "1651" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "16" } ] },
+  { "name" : "Non-Partisan Town Council Town of North Smithfield", "contest_number" : "570", "total_votes" : "23179", "votes_allowed" : "5", "candidates" : [
+    { "name" : "Thomas McGee, IV", "party_code" : "NON", "votes" : "3672" }, 
+    { "name" : "John A. Beauregard", "party_code" : "NON", "votes" : "3101" }, 
+    { "name" : "Claire Vallieres O&#39;Hara", "party_code" : "NON", "votes" : "3054" }, 
+    { "name" : "Paul J. Zwolenski", "party_code" : "NON", "votes" : "2906" }, 
+    { "name" : "Daniel C. Halloran", "party_code" : "NON", "votes" : "2251" }, 
+    { "name" : "Lucien E. Benoit", "party_code" : "NON", "votes" : "2168" }, 
+    { "name" : "Michael Clifford", "party_code" : "NON", "votes" : "2165" }, 
+    { "name" : "Paul M. Jones", "party_code" : "NON", "votes" : "1924" }, 
+    { "name" : "Anthony L. Soly", "party_code" : "NON", "votes" : "1879" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "59" } ] },
+  { "name" : "Non-Partisan School Committee North Smithfield", "contest_number" : "571", "total_votes" : "13950", "votes_allowed" : "3", "candidates" : [
+    { "name" : "Jean B. Meo", "party_code" : "NON", "votes" : "2880" }, 
+    { "name" : "Margaret A. Votta", "party_code" : "NON", "votes" : "2707" }, 
+    { "name" : "James Jesse Lombardi, III", "party_code" : "NON", "votes" : "2414" }, 
+    { "name" : "William J. Connell", "party_code" : "NON", "votes" : "2397" }, 
+    { "name" : "Liane Marie Jalette", "party_code" : "NON", "votes" : "2204" }, 
+    { "name" : "Frances R. Johannis", "party_code" : "NON", "votes" : "1315" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "33" } ] },
+  { "name" : "1. STATE CONSTITUTIONAL APPROVAL", "contest_number" : "635", "total_votes" : "5849", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "3581" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2268" } ] },
+  { "name" : "2. AMENDMENT TO THE CONSTITUTION OF THE STATE", "contest_number" : "636", "total_votes" : "5627", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "4238" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1389" } ] },
+  { "name" : "3. VETERANS HOME BONDS - $27,000,000", "contest_number" : "638", "total_votes" : "5848", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "4780" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1068" } ] },
+  { "name" : "4. LEVERAGING HIGHER EDUCATION TO CREATE JOBS", "contest_number" : "639", "total_votes" : "5705", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2883" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2822" } ] },
+  { "name" : "5. PORT INFRASTRUCTURE BONDS - $70,000,000", "contest_number" : "640", "total_votes" : "5640", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "3281" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2359" } ] },
+  { "name" : "6. GREEN ECONOMY BONDS - $35,000,000", "contest_number" : "641", "total_votes" : "5677", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "3510" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2167" } ] },
+  { "name" : "7. HOUSING OPPORTUNITY BONDS - $50,000,000", "contest_number" : "642", "total_votes" : "5703", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3175" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2528" }
+  ]}
+]}

@@ -1,0 +1,102 @@
+{ "election_name" : "General Election", "election_date" : "November 4, 2014", "last_updated" : "November 14, 2014 02:35 PM", "precinct_count" : "8", "precincts_reporting" : "8", "contests" : [
+  { "name" : "SENATOR IN CONGRESS", "contest_number" : "101", "total_votes" : "6780", "votes_allowed" : "1", "candidates" : [
+    { "name" : "John F. REED", "party_code" : "DEM", "votes" : "4517" }, 
+    { "name" : "Mark S. ZACCARIA", "party_code" : "REP", "votes" : "2255" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "8" } ] },
+  { "name" : "REPRESENTATIVE IN CONGRESS DISTRICT 1", "contest_number" : "102", "total_votes" : "6749", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Cormick Brendan LYNCH", "party_code" : "REP", "votes" : "3439" }, 
+    { "name" : "David N. CICILLINE", "party_code" : "DEM", "votes" : "3299" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "11" } ] },
+  { "name" : "GOVERNOR", "contest_number" : "104", "total_votes" : "6863", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Gina M. RAIMONDO", "party_code" : "DEM", "votes" : "2824" }, 
+    { "name" : "Allan W. FUNG", "party_code" : "REP", "votes" : "2477" }, 
+    { "name" : "Robert J. HEALEY, JR.", "party_code" : "MOD", "votes" : "1426" }, 
+    { "name" : "Kate L. FLETCHER", "party_code" : "IND", "votes" : "95" }, 
+    { "name" : "Leon M. KAYARIAN", "party_code" : "IND", "votes" : "28" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "13" } ] },
+  { "name" : "LIEUTENANT GOVERNOR", "contest_number" : "105", "total_votes" : "6511", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Daniel J. McKEE", "party_code" : "DEM", "votes" : "2936" }, 
+    { "name" : "Catherine Terry TAYLOR", "party_code" : "REP", "votes" : "2671" }, 
+    { "name" : "William H. GILBERT", "party_code" : "MOD", "votes" : "644" }, 
+    { "name" : "Tony JONES", "party_code" : "Lib", "votes" : "242" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "18" } ] },
+  { "name" : "SECRETARY OF STATE", "contest_number" : "106", "total_votes" : "6534", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Nellie M. GORBEA", "party_code" : "DEM", "votes" : "3445" }, 
+    { "name" : "John M. CARLEVALE, SR.", "party_code" : "REP", "votes" : "3078" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "11" } ] },
+  { "name" : "ATTORNEY GENERAL", "contest_number" : "107", "total_votes" : "6611", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Peter F. KILMARTIN", "party_code" : "DEM", "votes" : "3368" }, 
+    { "name" : "Dawson Tucker HODGSON", "party_code" : "REP", "votes" : "3235" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "8" } ] },
+  { "name" : "GENERAL TREASURER", "contest_number" : "108", "total_votes" : "6349", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Seth MAGAZINER", "party_code" : "DEM", "votes" : "3582" }, 
+    { "name" : "Ernest A. ALMONTE", "party_code" : "IND", "votes" : "2762" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "5" } ] },
+  { "name" : "SENATOR IN GENERAL ASSEMBLY DISTRICT 11", "contest_number" : "119", "total_votes" : "6303", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Christopher Scott OTTIANO", "party_code" : "REP", "votes" : "4734" }, 
+    { "name" : "Taylor A. DAME", "party_code" : "IND", "votes" : "1557" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "12" } ] },
+  { "name" : "REPRESENTATIVE IN GENERAL ASSEMBLY DISTRICT 69", "contest_number" : "215", "total_votes" : "203", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Raymond E. GALLISON, JR.", "party_code" : "DEM", "votes" : "195" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "8" } ] },
+  { "name" : "REPRESENTATIVE IN GENERAL ASSEMBLY DISTRICT 70", "contest_number" : "216", "total_votes" : "784", "votes_allowed" : "1", "candidates" : [
+    { "name" : "John G. EDWARDS", "party_code" : "DEM", "votes" : "773" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "11" } ] },
+  { "name" : "REPRESENTATIVE IN GENERAL ASSEMBLY DISTRICT 71", "contest_number" : "217", "total_votes" : "1826", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Dennis M. CANARIO", "party_code" : "DEM", "votes" : "980" }, 
+    { "name" : "Norbert J. RATTAY", "party_code" : "REP", "votes" : "845" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "1" } ] },
+  { "name" : "REPRESENTATIVE IN GENERAL ASSEMBLY DISTRICT 72", "contest_number" : "218", "total_votes" : "3644", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Daniel Patrick REILLY", "party_code" : "REP", "votes" : "2072" }, 
+    { "name" : "Linda Dill FINN", "party_code" : "DEM", "votes" : "1565" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "7" } ] },
+  { "name" : "TOWN CLERK TOWN OF PORTSMOUTH", "contest_number" : "382", "total_votes" : "6523", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Joanne M. MOWER", "party_code" : "REP", "votes" : "3292" }, 
+    { "name" : "Jennifer M. WEST", "party_code" : "DEM", "votes" : "3223" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "8" } ] },
+  { "name" : "TOWN COUNCIL TOWN OF PORTSMOUTH", "contest_number" : "383", "total_votes" : "40247", "votes_allowed" : "7", "candidates" : [
+    { "name" : "Keith E. HAMILTON", "party_code" : "REP", "votes" : "3969" }, 
+    { "name" : "David M. GLEASON", "party_code" : "IND", "votes" : "3612" }, 
+    { "name" : "Elizabeth A. PEDRO", "party_code" : "REP", "votes" : "3479" }, 
+    { "name" : "James Arthur SEVENEY", "party_code" : "DEM", "votes" : "3405" }, 
+    { "name" : "Joseph W. ROBICHEAU", "party_code" : "REP", "votes" : "3244" }, 
+    { "name" : "Kevin M. AGUIAR", "party_code" : "DEM", "votes" : "3169" }, 
+    { "name" : "Michael A. BUDDEMEYER", "party_code" : "DEM", "votes" : "3164" }, 
+    { "name" : "Constance L. HARDING", "party_code" : "IND", "votes" : "3118" }, 
+    { "name" : "Allen J. SHERS", "party_code" : "REP", "votes" : "3017" }, 
+    { "name" : "Leonard Barry KATZMAN", "party_code" : "DEM", "votes" : "2901" }, 
+    { "name" : "Judith J. STAVEN", "party_code" : "IND", "votes" : "2808" }, 
+    { "name" : "Tasha M. MacGIBBON", "party_code" : "DEM", "votes" : "2221" }, 
+    { "name" : "Elias J. WHEELER", "party_code" : "DEM", "votes" : "2110" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "30" } ] },
+  { "name" : "SCHOOL COMMITTEE TOWN OF PORTSMOUTH", "contest_number" : "384", "total_votes" : "21727", "votes_allowed" : "4", "candidates" : [
+    { "name" : "Frederick W. FAERBER, III", "party_code" : "IND", "votes" : "4353" }, 
+    { "name" : "John L. WOJICHOWSKI", "party_code" : "DEM", "votes" : "3732" }, 
+    { "name" : "Thomas Richard VADNEY", "party_code" : "REP", "votes" : "3652" }, 
+    { "name" : "Jessica A. LINEBERGER", "party_code" : "DEM", "votes" : "3362" }, 
+    { "name" : "Erica MEDLEY", "party_code" : "REP", "votes" : "3342" }, 
+    { "name" : "David Dunn CROSTON", "party_code" : "DEM", "votes" : "3244" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "42" } ] },
+  { "name" : "QUESTION 1 - CASINO GAMING AT NEWPORT GRAND", "contest_number" : "484", "total_votes" : "6794", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Question 1  APPROVE", "party_code" : "NON", "votes" : "3546" }, 
+    { "name" : "Question 1  REJECT", "party_code" : "NON", "votes" : "3248" } ] },
+  { "name" : "QUESTION 2 - RESTRICTION ON GAMBLING", "contest_number" : "485", "total_votes" : "6678", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Question 2  APPROVE", "party_code" : "NON", "votes" : "4625" }, 
+    { "name" : "Question 2  REJECT", "party_code" : "NON", "votes" : "2053" } ] },
+  { "name" : "QUESTION 3 - CONSTITUTIONAL CONVENTION", "contest_number" : "486", "total_votes" : "6550", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Question 3  REJECT", "party_code" : "NON", "votes" : "3463" }, 
+    { "name" : "Question 3  APPROVE", "party_code" : "NON", "votes" : "3087" } ] },
+  { "name" : "QUESTION 4 - HIGHER EDUCATION FACILITIES BONDS", "contest_number" : "487", "total_votes" : "6447", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Question 4  APPROVE", "party_code" : "NON", "votes" : "4074" }, 
+    { "name" : "Question 4  REJECT", "party_code" : "NON", "votes" : "2373" } ] },
+  { "name" : "QUESTION 5 - CREATIVE AND CULTURAL ECONOMY BONDS", "contest_number" : "488", "total_votes" : "6662", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Question 5  APPROVE", "party_code" : "NON", "votes" : "3809" }, 
+    { "name" : "Question 5  REJECT", "party_code" : "NON", "votes" : "2853" } ] },
+  { "name" : "QUESTION 6 - MASS TRANSIT HUB INFRASTRUCTURE BONDS", "contest_number" : "489", "total_votes" : "6406", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Question 6  APPROVE", "party_code" : "NON", "votes" : "3925" }, 
+    { "name" : "Question 6  REJECT", "party_code" : "NON", "votes" : "2481" } ] },
+  { "name" : "QUESTION 7 - CLEAN WATER, OPEN SPACE, HEALTHY COMM BONDS", "contest_number" : "490", "total_votes" : "6621", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Question 7  APPROVE", "party_code" : "NON", "votes" : "4459" }, 
+    { "name" : "Question 7  REJECT", "party_code" : "NON", "votes" : "2162" }
+  ]}
+]}

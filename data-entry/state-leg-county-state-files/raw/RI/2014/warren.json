@@ -1,0 +1,115 @@
+{ "election_name" : "General Election", "election_date" : "November 4, 2014", "last_updated" : "November 14, 2014 02:35 PM", "precinct_count" : "3", "precincts_reporting" : "3", "contests" : [
+  { "name" : "SENATOR IN CONGRESS", "contest_number" : "101", "total_votes" : "3612", "votes_allowed" : "1", "candidates" : [
+    { "name" : "John F. REED", "party_code" : "DEM", "votes" : "2626" }, 
+    { "name" : "Mark S. ZACCARIA", "party_code" : "REP", "votes" : "981" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "5" } ] },
+  { "name" : "REPRESENTATIVE IN CONGRESS DISTRICT 1", "contest_number" : "102", "total_votes" : "3607", "votes_allowed" : "1", "candidates" : [
+    { "name" : "David N. CICILLINE", "party_code" : "DEM", "votes" : "2058" }, 
+    { "name" : "Cormick Brendan LYNCH", "party_code" : "REP", "votes" : "1540" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "9" } ] },
+  { "name" : "GOVERNOR", "contest_number" : "104", "total_votes" : "3773", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Robert J. HEALEY, JR.", "party_code" : "MOD", "votes" : "1797" }, 
+    { "name" : "Gina M. RAIMONDO", "party_code" : "DEM", "votes" : "1118" }, 
+    { "name" : "Allan W. FUNG", "party_code" : "REP", "votes" : "825" }, 
+    { "name" : "Kate L. FLETCHER", "party_code" : "IND", "votes" : "18" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "9" }, 
+    { "name" : "Leon M. KAYARIAN", "party_code" : "IND", "votes" : "6" } ] },
+  { "name" : "LIEUTENANT GOVERNOR", "contest_number" : "105", "total_votes" : "3458", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Daniel J. McKEE", "party_code" : "DEM", "votes" : "1741" }, 
+    { "name" : "Catherine Terry TAYLOR", "party_code" : "REP", "votes" : "1064" }, 
+    { "name" : "William H. GILBERT", "party_code" : "MOD", "votes" : "488" }, 
+    { "name" : "Tony JONES", "party_code" : "Lib", "votes" : "146" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "19" } ] },
+  { "name" : "SECRETARY OF STATE", "contest_number" : "106", "total_votes" : "3491", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Nellie M. GORBEA", "party_code" : "DEM", "votes" : "2264" }, 
+    { "name" : "John M. CARLEVALE, SR.", "party_code" : "REP", "votes" : "1218" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "9" } ] },
+  { "name" : "ATTORNEY GENERAL", "contest_number" : "107", "total_votes" : "3563", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Peter F. KILMARTIN", "party_code" : "DEM", "votes" : "2041" }, 
+    { "name" : "Dawson Tucker HODGSON", "party_code" : "REP", "votes" : "1514" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "8" } ] },
+  { "name" : "GENERAL TREASURER", "contest_number" : "108", "total_votes" : "3558", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Seth MAGAZINER", "party_code" : "DEM", "votes" : "2219" }, 
+    { "name" : "Ernest A. ALMONTE", "party_code" : "IND", "votes" : "1335" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "4" } ] },
+  { "name" : "SENATOR IN GENERAL ASSEMBLY DISTRICT 10", "contest_number" : "118", "total_votes" : "2983", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Walter S. FELAG, JR.", "party_code" : "DEM", "votes" : "2909" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "74" } ] },
+  { "name" : "REPRESENTATIVE IN GENERAL ASSEMBLY DISTRICT 67", "contest_number" : "213", "total_votes" : "1744", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Jan P. MALIK", "party_code" : "DEM", "votes" : "1691" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "53" } ] },
+  { "name" : "REPRESENTATIVE IN GENERAL ASSEMBLY DISTRICT 68", "contest_number" : "214", "total_votes" : "1109", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Kenneth A. MARSHALL", "party_code" : "DEM", "votes" : "1085" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "24" } ] },
+  { "name" : "TOWN COUNCIL TOWN OF WARREN", "contest_number" : "425", "total_votes" : "15833", "votes_allowed" : "5", "candidates" : [
+    { "name" : "Joseph A. DePASQUALE", "party_code" : "IND", "votes" : "2054" }, 
+    { "name" : "P. Brandt HECKERT", "party_code" : "DEM", "votes" : "1961" }, 
+    { "name" : "David S. FRERICHS", "party_code" : "DEM", "votes" : "1901" }, 
+    { "name" : "Steven R. THOMPSON", "party_code" : "DEM", "votes" : "1772" }, 
+    { "name" : "Scott Francis LIAL", "party_code" : "IND", "votes" : "1761" }, 
+    { "name" : "Keri M. CRONIN", "party_code" : "IND", "votes" : "1686" }, 
+    { "name" : "Christopher W. STANLEY", "party_code" : "REP", "votes" : "1671" }, 
+    { "name" : "Catherine A. TATTRIE", "party_code" : "DEM", "votes" : "1654" }, 
+    { "name" : "Mark T. AUBIN", "party_code" : "DEM", "votes" : "1347" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "26" } ] },
+  { "name" : "TOWN MODERATOR TOWN OF WARREN", "contest_number" : "426", "total_votes" : "2686", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Pasquale T. ANNARUMMO", "party_code" : "DEM", "votes" : "2634" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "52" } ] },
+  { "name" : "NON-PARTISAN BRISTOL/WARREN REGIONAL TOWN OF WARREN", "contest_number" : "427", "total_votes" : "3222", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Erin P. SCHOFIELD", "party_code" : "NON", "votes" : "1327" }, 
+    { "name" : "Susan RANCOURT", "party_code" : "NON", "votes" : "975" }, 
+    { "name" : "Paul Edward BRULE", "party_code" : "NON", "votes" : "912" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "8" } ] },
+  { "name" : "NON-PARTISAN CHARTER REVIEW COMMISSION TOWN OF WARREN", "contest_number" : "428", "total_votes" : "21118", "votes_allowed" : "9", "candidates" : [
+    { "name" : "Julie BLOUNT", "party_code" : "NON", "votes" : "1917" }, 
+    { "name" : "Tara Kee THIBAUDEAU", "party_code" : "NON", "votes" : "1477" }, 
+    { "name" : "William A. ESTRELLA, JR.", "party_code" : "NON", "votes" : "1387" }, 
+    { "name" : "Jane R. MacDOUGALL", "party_code" : "NON", "votes" : "1202" }, 
+    { "name" : "Erin K. KOPECKY", "party_code" : "NON", "votes" : "1144" }, 
+    { "name" : "Judith FARDIG", "party_code" : "NON", "votes" : "1139" }, 
+    { "name" : "John L. TATTRIE", "party_code" : "NON", "votes" : "907" }, 
+    { "name" : "Ely G. BARKETT", "party_code" : "NON", "votes" : "892" }, 
+    { "name" : "Darcy E. DaCOSTA", "party_code" : "NON", "votes" : "826" }, 
+    { "name" : "Andre A. ASSELIN", "party_code" : "NON", "votes" : "800" }, 
+    { "name" : "William J. KEMP, III", "party_code" : "NON", "votes" : "791" }, 
+    { "name" : "Kristin M. MacDONALD", "party_code" : "NON", "votes" : "787" }, 
+    { "name" : "Steven S. SILVA", "party_code" : "NON", "votes" : "771" }, 
+    { "name" : "Jane Fiske HARRISON", "party_code" : "NON", "votes" : "745" }, 
+    { "name" : "Alexander B. SCOTT", "party_code" : "NON", "votes" : "709" }, 
+    { "name" : "Dana K. WARREN", "party_code" : "NON", "votes" : "694" }, 
+    { "name" : "David OLIVEIRA", "party_code" : "NON", "votes" : "680" }, 
+    { "name" : "Theresa P. CATALANO", "party_code" : "NON", "votes" : "679" }, 
+    { "name" : "David W. McCARTHY", "party_code" : "NON", "votes" : "674" }, 
+    { "name" : "Sandrea Jean SPERONI", "party_code" : "NON", "votes" : "644" }, 
+    { "name" : "John R. BARKER", "party_code" : "NON", "votes" : "618" }, 
+    { "name" : "Andrea Rose STEWART", "party_code" : "NON", "votes" : "529" }, 
+    { "name" : "Sara I. VOLINO", "party_code" : "NON", "votes" : "431" }, 
+    { "name" : "Edward S. ACKLEY", "party_code" : "NON", "votes" : "382" }, 
+    { "name" : "Jerrold S. BLITEFIELD", "party_code" : "NON", "votes" : "268" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "25" } ] },
+  { "name" : "QUESTION 1 - CASINO GAMING AT NEWPORT GRAND", "contest_number" : "484", "total_votes" : "3618", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Question 1  APPROVE", "party_code" : "NON", "votes" : "2282" }, 
+    { "name" : "Question 1  REJECT", "party_code" : "NON", "votes" : "1336" } ] },
+  { "name" : "QUESTION 2 - RESTRICTION ON GAMBLING", "contest_number" : "485", "total_votes" : "3469", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Question 2  APPROVE", "party_code" : "NON", "votes" : "2421" }, 
+    { "name" : "Question 2  REJECT", "party_code" : "NON", "votes" : "1048" } ] },
+  { "name" : "QUESTION 3 - CONSTITUTIONAL CONVENTION", "contest_number" : "486", "total_votes" : "3451", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Question 3  REJECT", "party_code" : "NON", "votes" : "1798" }, 
+    { "name" : "Question 3  APPROVE", "party_code" : "NON", "votes" : "1653" } ] },
+  { "name" : "QUESTION 4 - HIGHER EDUCATION FACILITIES BONDS", "contest_number" : "487", "total_votes" : "3440", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Question 4  APPROVE", "party_code" : "NON", "votes" : "2004" }, 
+    { "name" : "Question 4  REJECT", "party_code" : "NON", "votes" : "1436" } ] },
+  { "name" : "QUESTION 5 - CREATIVE AND CULTURAL ECONOMY BONDS", "contest_number" : "488", "total_votes" : "3579", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Question 5  APPROVE", "party_code" : "NON", "votes" : "2246" }, 
+    { "name" : "Question 5  REJECT", "party_code" : "NON", "votes" : "1333" } ] },
+  { "name" : "QUESTION 6 - MASS TRANSIT HUB INFRASTRUCTURE BONDS", "contest_number" : "489", "total_votes" : "3395", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Question 6  APPROVE", "party_code" : "NON", "votes" : "2073" }, 
+    { "name" : "Question 6  REJECT", "party_code" : "NON", "votes" : "1322" } ] },
+  { "name" : "QUESTION 7 - CLEAN WATER, OPEN SPACE, HEALTHY COMM BONDS", "contest_number" : "490", "total_votes" : "3542", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Question 7  APPROVE", "party_code" : "NON", "votes" : "2571" }, 
+    { "name" : "Question 7  REJECT", "party_code" : "NON", "votes" : "971" } ] },
+  { "name" : "QUESTION 8 - TOWN OF WARREN", "contest_number" : "874", "total_votes" : "3568", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Question 8  APPROVE", "party_code" : "NON", "votes" : "2444" }, 
+    { "name" : "Question 8  REJECT", "party_code" : "NON", "votes" : "1124" }
+  ]}
+]}

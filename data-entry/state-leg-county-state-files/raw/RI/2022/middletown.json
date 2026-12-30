@@ -1,0 +1,79 @@
+{ "election_name" : "General Election", "election_date" : "November 08, 2022", "last_updated" : "November 22, 2022 02:54 PM", "precinct_count" : "5", "precincts_reporting" : "5", "contests" : [
+  { "name" : "Representative in Congress District 1", "contest_number" : "1", "total_votes" : "5896", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM David N. Cicilline", "party_code" : "DEM", "votes" : "3828" }, 
+    { "name" : "REP Allen R. Waters", "party_code" : "REP", "votes" : "2056" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "12" } ] },
+  { "name" : "Governor", "contest_number" : "3", "total_votes" : "5910", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Daniel J. McKee", "party_code" : "DEM", "votes" : "3682" }, 
+    { "name" : "REP Ashley Marie Kalus", "party_code" : "REP", "votes" : "2030" }, 
+    { "name" : "Ind Zachary Baker Hurwitz", "party_code" : "Ind", "votes" : "76" }, 
+    { "name" : "Ind Paul A. Rianna, Jr.", "party_code" : "Ind", "votes" : "61" }, 
+    { "name" : "Lib Elijah J. Gizzarelli", "party_code" : "Lib", "votes" : "51" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "10" } ] },
+  { "name" : "Lieutenant Governor", "contest_number" : "4", "total_votes" : "5794", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Sabina Matos", "party_code" : "DEM", "votes" : "3226" }, 
+    { "name" : "REP Aaron C. Guckian", "party_code" : "REP", "votes" : "2174" }, 
+    { "name" : "Ind Ross K. McCurdy", "party_code" : "Ind", "votes" : "384" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "10" } ] },
+  { "name" : "Secretary of State", "contest_number" : "5", "total_votes" : "5785", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Gregg Amore", "party_code" : "DEM", "votes" : "3666" }, 
+    { "name" : "REP Pat V. Cortellessa", "party_code" : "REP", "votes" : "2115" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "4" } ] },
+  { "name" : "Attorney General", "contest_number" : "6", "total_votes" : "5809", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Peter F. Neronha", "party_code" : "DEM", "votes" : "3815" }, 
+    { "name" : "REP Charles C. Calenda", "party_code" : "REP", "votes" : "1992" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "2" } ] },
+  { "name" : "General Treasurer", "contest_number" : "7", "total_votes" : "5749", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM James A. Diossa", "party_code" : "DEM", "votes" : "3358" }, 
+    { "name" : "REP James L. Lathrop", "party_code" : "REP", "votes" : "2384" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "7" } ] },
+  { "name" : "Senator in General Assembly District 12", "contest_number" : "19", "total_votes" : "5807", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Louis P. DiPalma", "party_code" : "DEM", "votes" : "4172" }, 
+    { "name" : "REP Stephen J. Horridge", "party_code" : "REP", "votes" : "1632" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "3" } ] },
+  { "name" : "Representative in General Assembly District 72", "contest_number" : "117", "total_votes" : "1823", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Terri-Denise Cortvriend", "party_code" : "DEM", "votes" : "1765" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "58" } ] },
+  { "name" : "Representative in General Assembly District 73", "contest_number" : "118", "total_votes" : "886", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Marvin L. Abney", "party_code" : "DEM", "votes" : "846" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "40" } ] },
+  { "name" : "Representative in General Assembly District 74", "contest_number" : "119", "total_votes" : "1804", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Alex S. Finkelman", "party_code" : "DEM", "votes" : "1706" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "98" } ] },
+  { "name" : "Non-Partisan Town Council Town of Middletown", "contest_number" : "236", "total_votes" : "26634", "votes_allowed" : "7", "candidates" : [
+    { "name" : "Peter D. Connerton, Sr.", "party_code" : "NON", "votes" : "3414" }, 
+    { "name" : "Thomas P. Welch, III", "party_code" : "NON", "votes" : "3288" }, 
+    { "name" : "Emily M. Tessier", "party_code" : "NON", "votes" : "3165" }, 
+    { "name" : "Paul M. Rodrigues", "party_code" : "NON", "votes" : "3106" }, 
+    { "name" : "Christopher M. Logan", "party_code" : "NON", "votes" : "2894" }, 
+    { "name" : "M. Theresa Santos", "party_code" : "NON", "votes" : "2820" }, 
+    { "name" : "Dennis B. Turano", "party_code" : "NON", "votes" : "2813" }, 
+    { "name" : "Barbara A. VonVillas", "party_code" : "NON", "votes" : "2802" }, 
+    { "name" : "Antone C. Viveiros", "party_code" : "NON", "votes" : "2187" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "145" } ] },
+  { "name" : "Non-Partisan School Committee Town of Middletown", "contest_number" : "237", "total_votes" : "11279", "votes_allowed" : "3", "candidates" : [
+    { "name" : "Wendy E. Heaney", "party_code" : "NON", "votes" : "2984" }, 
+    { "name" : "Theresa M. Silveira Spengler", "party_code" : "NON", "votes" : "2873" }, 
+    { "name" : "Gregory M. Huet", "party_code" : "NON", "votes" : "2702" }, 
+    { "name" : "Liana Fenton", "party_code" : "NON", "votes" : "2662" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "58" } ] },
+  { "name" : "1. URI NARRAGANSETT BAY CAMPUS - $100,000,000", "contest_number" : "346", "total_votes" : "5711", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "3556" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2155" } ] },
+  { "name" : "2. RHODE ISLAND SCHOOL BUILDINGS - $250,000,000", "contest_number" : "347", "total_votes" : "5735", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "4328" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1407" } ] },
+  { "name" : "3. GREEN ECONOMY BONDS - $50,000,000", "contest_number" : "348", "total_votes" : "5717", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "3978" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1739" } ] },
+  { "name" : "4. NEWPORT/ MIDDLETOWN - REGIONAL SCHOOL DISTRICT", "contest_number" : "415", "total_votes" : "5797", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "3735" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2062" } ] },
+  { "name" : "5. MIDDLETOWN SCHOOLS - $235,000,000", "contest_number" : "416", "total_votes" : "5790", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "4273" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1517" } ] },
+  { "name" : "6. CANNABIS LICENSES IN MIDDLETOWN", "contest_number" : "417", "total_votes" : "5816", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "3308" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2508" }
+  ]}
+]}

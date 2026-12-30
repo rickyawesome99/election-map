@@ -1,0 +1,116 @@
+{ "election_name" : "General Election", "election_date" : "November 8, 2016", "last_updated" : "February 27, 2017 03:28 PM", "precinct_count" : "8", "precincts_reporting" : "8", "contests" : [
+  { "name" : "Presidential Electors For:", "contest_number" : "301", "total_votes" : "8423", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Hillary Clinton", "party_code" : "DEM", "votes" : "4034" }, 
+    { "name" : "Donald J. Trump", "party_code" : "REP", "votes" : "3797" }, 
+    { "name" : "Gary Johnson", "party_code" : "Lib", "votes" : "287" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "179" }, 
+    { "name" : "Jill Stein", "party_code" : "Grn", "votes" : "120" }, 
+    { "name" : "&quot;Rocky&quot; Roque  De La Fuente", "party_code" : "AMD", "votes" : "6" } ] },
+  { "name" : "Representative in Congress District 1", "contest_number" : "302", "total_votes" : "7832", "votes_allowed" : "1", "candidates" : [
+    { "name" : "David N. Cicilline", "party_code" : "DEM", "votes" : "4387" }, 
+    { "name" : "Harold Russell Taub", "party_code" : "REP", "votes" : "3427" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "18" } ] },
+  { "name" : "Senator in General Assembly District 10", "contest_number" : "313", "total_votes" : "3650", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Walter S. Felag, Jr.", "party_code" : "DEM", "votes" : "2335" }, 
+    { "name" : "Jarrod E. Hazard", "party_code" : "Ind", "votes" : "1301" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "14" } ] },
+  { "name" : "Senator in General Assembly District 11", "contest_number" : "314", "total_votes" : "1081", "votes_allowed" : "1", "candidates" : [
+    { "name" : "John A. Pagliarini, Jr.", "party_code" : "REP", "votes" : "588" }, 
+    { "name" : "James Arthur Seveney", "party_code" : "DEM", "votes" : "490" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "3" } ] },
+  { "name" : "Senator in General Assembly District 12", "contest_number" : "315", "total_votes" : "2780", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Louis P. DiPalma", "party_code" : "DEM", "votes" : "1417" }, 
+    { "name" : "Amy E. Veri", "party_code" : "REP", "votes" : "1355" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "8" } ] },
+  { "name" : "Representative in General Assembly District 70", "contest_number" : "411", "total_votes" : "4226", "votes_allowed" : "1", "candidates" : [
+    { "name" : "John G. Edwards", "party_code" : "DEM", "votes" : "4100" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "126" } ] },
+  { "name" : "Representative in General Assembly District 71", "contest_number" : "412", "total_votes" : "2526", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Dennis M. Canario", "party_code" : "DEM", "votes" : "1337" }, 
+    { "name" : "Justin W. La Croix", "party_code" : "REP", "votes" : "1185" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "4" } ] },
+  { "name" : "Non-Partisan Town Council Town of Tiverton", "contest_number" : "599", "total_votes" : "36215", "votes_allowed" : "7", "candidates" : [
+    { "name" : "Randy J. Lebeau", "party_code" : "NON", "votes" : "3045" }, 
+    { "name" : "John G. Edwards, V", "party_code" : "NON", "votes" : "2807" }, 
+    { "name" : "Joan B. Chabot", "party_code" : "NON", "votes" : "2576" }, 
+    { "name" : "Joseph C. Perry, Jr.", "party_code" : "NON", "votes" : "2511" }, 
+    { "name" : "Patricia M. Hilton", "party_code" : "NON", "votes" : "2360" }, 
+    { "name" : "Christine E. Ryan", "party_code" : "NON", "votes" : "2309" }, 
+    { "name" : "Denise M. deMedeiros", "party_code" : "NON", "votes" : "2296" }, 
+    { "name" : "Donna J. Cook", "party_code" : "NON", "votes" : "2140" }, 
+    { "name" : "Jay J. Lambert", "party_code" : "NON", "votes" : "2017" }, 
+    { "name" : "David Perry", "party_code" : "NON", "votes" : "1938" }, 
+    { "name" : "Peter A. Mello", "party_code" : "NON", "votes" : "1871" }, 
+    { "name" : "Michael S. Burk", "party_code" : "NON", "votes" : "1857" }, 
+    { "name" : "Joseph R. Sousa", "party_code" : "NON", "votes" : "1775" }, 
+    { "name" : "Andrea L. Souza", "party_code" : "NON", "votes" : "1696" }, 
+    { "name" : "Renee deJesus-Jones", "party_code" : "NON", "votes" : "1626" }, 
+    { "name" : "James S. O&#39;Dell", "party_code" : "NON", "votes" : "1255" }, 
+    { "name" : "Madeline L. O&#39;Dell", "party_code" : "NON", "votes" : "1197" }, 
+    { "name" : "Leslie A. Poldervaart", "party_code" : "NON", "votes" : "817" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "122" } ] },
+  { "name" : "Non-Partisan Town Clerk Town of Tiverton", "contest_number" : "600", "total_votes" : "5907", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Nancy L. Mello", "party_code" : "NON", "votes" : "5863" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "44" } ] },
+  { "name" : "Non-Partisan Treasurer Town of Tiverton", "contest_number" : "601", "total_votes" : "5391", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Denise G. Saurette", "party_code" : "NON", "votes" : "5343" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "48" } ] },
+  { "name" : "Judge Of Probate Town of Tiverton", "contest_number" : "602", "total_votes" : "5652", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Richard P. D&#39;Addario", "party_code" : "DEM", "votes" : "5575" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "77" } ] },
+  { "name" : "Non-Partisan School Committee Town of Tiverton", "contest_number" : "603", "total_votes" : "19910", "votes_allowed" : "4", "candidates" : [
+    { "name" : "Sally A. Black", "party_code" : "NON", "votes" : "4357" }, 
+    { "name" : "Diane M. Farnworth", "party_code" : "NON", "votes" : "3444" }, 
+    { "name" : "Jerome M. Larkin", "party_code" : "NON", "votes" : "3344" }, 
+    { "name" : "Elaine D. Pavao", "party_code" : "NON", "votes" : "3181" }, 
+    { "name" : "Linda Larsen", "party_code" : "NON", "votes" : "3030" }, 
+    { "name" : "Carol J. Herrmann", "party_code" : "NON", "votes" : "2485" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "69" } ] },
+  { "name" : "Non-Partisan Budget Committee Town of Tiverton", "contest_number" : "604", "total_votes" : "25252", "votes_allowed" : "6", "candidates" : [
+    { "name" : "Jay P. Edwards", "party_code" : "NON", "votes" : "3438" }, 
+    { "name" : "Jennifer J. Rashleigh", "party_code" : "NON", "votes" : "3159" }, 
+    { "name" : "Justin David Katz", "party_code" : "NON", "votes" : "2964" }, 
+    { "name" : "Jeffrey E. Caron", "party_code" : "NON", "votes" : "2725" }, 
+    { "name" : "Brendan C. McNally", "party_code" : "NON", "votes" : "2723" }, 
+    { "name" : "Ruth E. Hollenbach", "party_code" : "NON", "votes" : "2712" }, 
+    { "name" : "Alexander J. Cote", "party_code" : "NON", "votes" : "2636" }, 
+    { "name" : "Robert D. Coulter", "party_code" : "NON", "votes" : "2499" }, 
+    { "name" : "John A. Perkins, Jr.", "party_code" : "NON", "votes" : "2289" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "107" } ] },
+  { "name" : "Town Sergeant Town of Tiverton", "contest_number" : "605", "total_votes" : "245", "votes_allowed" : "1", "candidates" : [
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "245" } ] },
+  { "name" : "1. STATE CONSTITUTIONAL APPROVAL", "contest_number" : "635", "total_votes" : "8193", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "4316" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3877" } ] },
+  { "name" : "2. AMENDMENT TO THE CONSTITUTION OF THE STATE", "contest_number" : "636", "total_votes" : "7408", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "5701" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1707" } ] },
+  { "name" : "3. VETERANS HOME BONDS - $27,000,000", "contest_number" : "638", "total_votes" : "7907", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "6597" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1310" } ] },
+  { "name" : "4. LEVERAGING HIGHER EDUCATION TO CREATE JOBS", "contest_number" : "639", "total_votes" : "7633", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3887" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "3746" } ] },
+  { "name" : "5. PORT INFRASTRUCTURE BONDS - $70,000,000", "contest_number" : "640", "total_votes" : "7516", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "4225" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3291" } ] },
+  { "name" : "6. GREEN ECONOMY BONDS - $35,000,000", "contest_number" : "641", "total_votes" : "7589", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "4708" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2881" } ] },
+  { "name" : "7. HOUSING OPPORTUNITY BONDS - $50,000,000", "contest_number" : "642", "total_votes" : "7612", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "4208" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "3404" } ] },
+  { "name" : "8. TIVERTON CASINO", "contest_number" : "720", "total_votes" : "8301", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "4334" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3967" } ] },
+  { "name" : "9. $15,438,230 BOND TO REPLACE ROOF AND HVAC", "contest_number" : "721", "total_votes" : "7963", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "5837" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2126" } ] },
+  { "name" : "10.  Wastewater Management Commission", "contest_number" : "722", "total_votes" : "7349", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "5699" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1650" } ] },
+  { "name" : "11. Personnel Board Duties and Responsibilities", "contest_number" : "723", "total_votes" : "7379", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "4847" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2532" }
+  ]}
+]}

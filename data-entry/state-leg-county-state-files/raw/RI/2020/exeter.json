@@ -1,0 +1,67 @@
+{ "election_name" : "General Election", "election_date" : "November 3, 2020", "last_updated" : "November 24, 2020 02:34 PM", "precinct_count" : "4", "precincts_reporting" : "4", "contests" : [
+  { "name" : "Presidential Electors For:", "contest_number" : "301", "total_votes" : "4082", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Donald J. Trump", "party_code" : "REP", "votes" : "2009" }, 
+    { "name" : "Joseph R. Biden", "party_code" : "DEM", "votes" : "1974" }, 
+    { "name" : "Jo Jorgensen", "party_code" : "Lib", "votes" : "55" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "23" }, 
+    { "name" : "Roque &quot;Rocky&quot; De La Fuente", "party_code" : "All", "votes" : "9" }, 
+    { "name" : "Brian Carroll", "party_code" : "AS", "votes" : "8" }, 
+    { "name" : "Gloria La Riva", "party_code" : "S&L", "votes" : "4" } ] },
+  { "name" : "Senator in Congress", "contest_number" : "302", "total_votes" : "3951", "votes_allowed" : "1", "candidates" : [
+    { "name" : "John F. Reed", "party_code" : "DEM", "votes" : "2165" }, 
+    { "name" : "Allen R. Waters", "party_code" : "REP", "votes" : "1785" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "1" } ] },
+  { "name" : "Representative in Congress District 2", "contest_number" : "304", "total_votes" : "3947", "votes_allowed" : "1", "candidates" : [
+    { "name" : "James R. Langevin", "party_code" : "DEM", "votes" : "1979" }, 
+    { "name" : "Robert B. Lancia", "party_code" : "REP", "votes" : "1968" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "0" } ] },
+  { "name" : "Senator in General Assembly District 34", "contest_number" : "338", "total_votes" : "3893", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Elaine J. Morgan", "party_code" : "REP", "votes" : "2143" }, 
+    { "name" : "Jennifer C. Douglas", "party_code" : "DEM", "votes" : "1749" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "1" } ] },
+  { "name" : "Representative in General Assembly District 31", "contest_number" : "373", "total_votes" : "891", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Julie A. Casimiro", "party_code" : "DEM", "votes" : "847" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "44" } ] },
+  { "name" : "Representative in General Assembly District 39", "contest_number" : "381", "total_votes" : "2751", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Justin K. Price", "party_code" : "REP", "votes" : "1460" }, 
+    { "name" : "Megan L. Cotter", "party_code" : "DEM", "votes" : "1291" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "0" } ] },
+  { "name" : "Town Moderator TOWN OF EXETER", "contest_number" : "484", "total_votes" : "3059", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Peter V. Lacouture", "party_code" : "DEM", "votes" : "2980" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "79" } ] },
+  { "name" : "Town Clerk TOWN OF EXETER", "contest_number" : "485", "total_votes" : "3175", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Lynn M. Hawkins", "party_code" : "DEM", "votes" : "3108" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "67" } ] },
+  { "name" : "School Committee TOWN OF EXETER", "contest_number" : "486", "total_votes" : "4666", "votes_allowed" : "2", "candidates" : [
+    { "name" : "Paul R. McFadden", "party_code" : "REP", "votes" : "2371" }, 
+    { "name" : "Michael J. Picillo", "party_code" : "REP", "votes" : "2223" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "72" } ] },
+  { "name" : "Town Council TOWN OF EXETER", "contest_number" : "487", "total_votes" : "15772", "votes_allowed" : "5", "candidates" : [
+    { "name" : "Michael A. Lefebvre", "party_code" : "REP", "votes" : "1892" }, 
+    { "name" : "Calvin A. Ellis", "party_code" : "DEM", "votes" : "1809" }, 
+    { "name" : "Daniel W. Patterson", "party_code" : "REP", "votes" : "1746" }, 
+    { "name" : "Olivia DeFrancesco", "party_code" : "DEM", "votes" : "1692" }, 
+    { "name" : "Francis T. Maher, Jr.", "party_code" : "REP", "votes" : "1610" }, 
+    { "name" : "Manuel Andrews", "party_code" : "DEM", "votes" : "1453" }, 
+    { "name" : "Francis P. DiGregorio", "party_code" : "Ind", "votes" : "1452" }, 
+    { "name" : "Raymond A. Morrissey, Jr.", "party_code" : "Ind", "votes" : "1441" }, 
+    { "name" : "Robert M. Conn", "party_code" : "DEM", "votes" : "1366" }, 
+    { "name" : "Andrew M. Patty", "party_code" : "Ind", "votes" : "1275" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "36" } ] },
+  { "name" : "Town Sergeant TOWN OF EXETER", "contest_number" : "488", "total_votes" : "3182", "votes_allowed" : "1", "candidates" : [
+    { "name" : "William Gilbert Donovan", "party_code" : "Ind", "votes" : "3160" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "22" } ] },
+  { "name" : "Town Treasurer TOWN OF EXETER", "contest_number" : "489", "total_votes" : "3066", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Maria Lawler", "party_code" : "DEM", "votes" : "3014" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "52" } ] },
+  { "name" : "Director Of  Social Services TOWN OF EXETER", "contest_number" : "490", "total_votes" : "3079", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Jessica Leah DeMartino", "party_code" : "Ind", "votes" : "3067" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "12" } ] },
+  { "name" : "Zoning Inspector TOWN OF EXETER", "contest_number" : "491", "total_votes" : "3147", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Hal Morgan", "party_code" : "REP", "votes" : "3096" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "51" } ] },
+  { "name" : "1. CHANGING THE OFFICIAL NAME OF THE STATE", "contest_number" : "624", "total_votes" : "3786", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2174" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1612" }
+  ]}
+]}

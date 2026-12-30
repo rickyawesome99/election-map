@@ -1,0 +1,80 @@
+{ "election_name" : "General Election", "election_date" : "November 6, 2018", "last_updated" : "November 19, 2018 03:04 PM", "precinct_count" : "5", "precincts_reporting" : "5", "contests" : [
+  { "name" : "Senator in Congress", "contest_number" : "301", "total_votes" : "7077", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Sheldon Whitehouse", "party_code" : "DEM", "votes" : "4042" }, 
+    { "name" : "Robert G. Flanders, Jr.", "party_code" : "REP", "votes" : "3020" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "15" } ] },
+  { "name" : "Representative in Congress District 2", "contest_number" : "303", "total_votes" : "6952", "votes_allowed" : "1", "candidates" : [
+    { "name" : "James R. Langevin", "party_code" : "DEM", "votes" : "4458" }, 
+    { "name" : "Salvatore G. Caiozzo", "party_code" : "REP", "votes" : "2483" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "11" } ] },
+  { "name" : "Governor", "contest_number" : "304", "total_votes" : "7029", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Gina M. Raimondo", "party_code" : "DEM", "votes" : "3560" }, 
+    { "name" : "Allan W. Fung", "party_code" : "REP", "votes" : "2724" }, 
+    { "name" : "Joseph A. Trillo", "party_code" : "Ind", "votes" : "319" }, 
+    { "name" : "William H. Gilbert", "party_code" : "MOD", "votes" : "235" }, 
+    { "name" : "Luis Daniel Munoz", "party_code" : "Ind", "votes" : "97" }, 
+    { "name" : "Anne Armstrong", "party_code" : "Com", "votes" : "73" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "21" } ] },
+  { "name" : "Lieutenant Governor", "contest_number" : "305", "total_votes" : "6822", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Daniel J. McKee", "party_code" : "DEM", "votes" : "4189" }, 
+    { "name" : "Paul E. Pence", "party_code" : "REP", "votes" : "2042" }, 
+    { "name" : "Joel J. Hellmann", "party_code" : "MOD", "votes" : "231" }, 
+    { "name" : "Jonathan J. Riccitelli", "party_code" : "Ind", "votes" : "194" }, 
+    { "name" : "Ross K. McCurdy", "party_code" : "Ind", "votes" : "137" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "29" } ] },
+  { "name" : "Secretary of State", "contest_number" : "306", "total_votes" : "6852", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Nellie M. Gorbea", "party_code" : "DEM", "votes" : "4550" }, 
+    { "name" : "Pat V. Cortellessa", "party_code" : "REP", "votes" : "2297" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "5" } ] },
+  { "name" : "Attorney General", "contest_number" : "307", "total_votes" : "6326", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Peter F. Neronha", "party_code" : "DEM", "votes" : "5166" }, 
+    { "name" : "Alan Gordon", "party_code" : "Com", "votes" : "1099" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "61" } ] },
+  { "name" : "General Treasurer", "contest_number" : "308", "total_votes" : "6866", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Seth Magaziner", "party_code" : "DEM", "votes" : "4252" }, 
+    { "name" : "Michael G. Riley", "party_code" : "REP", "votes" : "2609" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "5" } ] },
+  { "name" : "Senator in General Assembly District 35", "contest_number" : "343", "total_votes" : "3456", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Bridget G. Valverde", "party_code" : "DEM", "votes" : "1972" }, 
+    { "name" : "Dana W. Gee", "party_code" : "REP", "votes" : "1481" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "3" } ] },
+  { "name" : "Senator in General Assembly District 36", "contest_number" : "344", "total_votes" : "3386", "votes_allowed" : "1", "candidates" : [
+    { "name" : "James C. Sheehan", "party_code" : "DEM", "votes" : "2280" }, 
+    { "name" : "John P. Silvaggio", "party_code" : "REP", "votes" : "1090" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "16" } ] },
+  { "name" : "Representative in General Assembly District 33", "contest_number" : "379", "total_votes" : "3586", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Carol Hagan McEntee", "party_code" : "DEM", "votes" : "2141" }, 
+    { "name" : "Deborah Rowley", "party_code" : "REP", "votes" : "1438" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "7" } ] },
+  { "name" : "Representative in General Assembly District 34", "contest_number" : "380", "total_votes" : "3293", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Ewa M. Dzwierzynski", "party_code" : "Ind", "votes" : "1782" }, 
+    { "name" : "Teresa Tanzi", "party_code" : "DEM", "votes" : "1505" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "6" } ] },
+  { "name" : "Non-Partisan Town Council TOWN OF NARRAGANSETT", "contest_number" : "549", "total_votes" : "23082", "votes_allowed" : "5", "candidates" : [
+    { "name" : "Jesse Pugh", "party_code" : "NON", "votes" : "3763" }, 
+    { "name" : "Patrick W. Murray", "party_code" : "NON", "votes" : "3640" }, 
+    { "name" : "Matthew M. Mannix", "party_code" : "NON", "votes" : "3433" }, 
+    { "name" : "Richard M. Lema", "party_code" : "NON", "votes" : "3215" }, 
+    { "name" : "Jill A. Lawler", "party_code" : "NON", "votes" : "3160" }, 
+    { "name" : "Susan Cicilline-Buonanno", "party_code" : "NON", "votes" : "3067" }, 
+    { "name" : "Winters B. Hames, III", "party_code" : "NON", "votes" : "2666" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "138" } ] },
+  { "name" : "Non-Partisan School Committee TOWN OF NARRAGANSETT", "contest_number" : "550", "total_votes" : "18796", "votes_allowed" : "5", "candidates" : [
+    { "name" : "Tammy J. McNeiece", "party_code" : "NON", "votes" : "3950" }, 
+    { "name" : "Diane S. Nobles", "party_code" : "NON", "votes" : "3401" }, 
+    { "name" : "Rebecca H. Durkin", "party_code" : "NON", "votes" : "3344" }, 
+    { "name" : "Justin Skenyon", "party_code" : "NON", "votes" : "2964" }, 
+    { "name" : "Frank M. White", "party_code" : "NON", "votes" : "2643" }, 
+    { "name" : "Alexander T. Menzies", "party_code" : "NON", "votes" : "2446" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "48" } ] },
+  { "name" : "1. RHODE ISLAND SCHOOL BUILDINGS - $250,000,000", "contest_number" : "656", "total_votes" : "6747", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "4979" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1768" } ] },
+  { "name" : "2. HIGHER EDUCATION FACILITIES - $70,000,000", "contest_number" : "657", "total_votes" : "6730", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "4498" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2232" } ] },
+  { "name" : "3. GREEN ECONOMY AND CLEAN WATER - $47,300,000", "contest_number" : "658", "total_votes" : "6748", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "5361" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1387" }
+  ]}
+]}

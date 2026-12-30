@@ -1,0 +1,163 @@
+{ "election_name" : "General Election", "election_date" : "November 05, 2024", "last_updated" : "November 22, 2024 05:00 PM", "precinct_count" : "15", "precincts_reporting" : "15", "contests" : [
+  { "name" : "Presidential Electors For:", "contest_number" : "1", "total_votes" : "19405", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Kamala D. Harris", "party_code" : "DEM", "votes" : "10101" }, 
+    { "name" : "Donald J. Trump", "party_code" : "REP", "votes" : "8771" }, 
+    { "name" : "Robert F. Kennedy, Jr.", "party_code" : "Ken", "votes" : "209" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "112" }, 
+    { "name" : "Jill Stein", "party_code" : "Grn", "votes" : "105" }, 
+    { "name" : "Chase Oliver", "party_code" : "Lib", "votes" : "73" }, 
+    { "name" : "Claudia De la Cruz", "party_code" : "S&L", "votes" : "19" }, 
+    { "name" : "Robert &quot;Robby&quot; Wells", "party_code" : "Par", "votes" : "15" } ] },
+  { "name" : "Senator in Congress", "contest_number" : "2", "total_votes" : "18713", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Sheldon Whitehouse", "party_code" : "DEM", "votes" : "10577" }, 
+    { "name" : "REP Patricia Morgan", "party_code" : "REP", "votes" : "8098" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "38" } ] },
+  { "name" : "Representative in Congress District 1", "contest_number" : "3", "total_votes" : "18292", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Gabriel Amo", "party_code" : "DEM", "votes" : "10198" }, 
+    { "name" : "REP Allen R. Waters", "party_code" : "REP", "votes" : "7002" }, 
+    { "name" : "Ind C. D. Reynolds", "party_code" : "Ind", "votes" : "1056" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "36" } ] },
+  { "name" : "Senator in General Assembly District 19", "contest_number" : "23", "total_votes" : "13012", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Ryan W. Pearson", "party_code" : "DEM", "votes" : "7406" }, 
+    { "name" : "Ind Amanda J. Blais", "party_code" : "Ind", "votes" : "5555" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "51" } ] },
+  { "name" : "Senator in General Assembly District 20", "contest_number" : "24", "total_votes" : "4089", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Brian J. Thompson", "party_code" : "DEM", "votes" : "3906" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "183" } ] },
+  { "name" : "Representative in General Assembly District 45", "contest_number" : "87", "total_votes" : "4245", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Mia A. Ackerman", "party_code" : "DEM", "votes" : "3998" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "247" } ] },
+  { "name" : "Representative in General Assembly District 51", "contest_number" : "93", "total_votes" : "333", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Robert D. Phillips", "party_code" : "DEM", "votes" : "312" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "21" } ] },
+  { "name" : "Representative in General Assembly District 52", "contest_number" : "94", "total_votes" : "6954", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Alex Daniel Marszalkowski", "party_code" : "DEM", "votes" : "6652" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "302" } ] },
+  { "name" : "Representative in General Assembly District 57", "contest_number" : "99", "total_votes" : "4030", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Brandon T. Voas", "party_code" : "DEM", "votes" : "2091" }, 
+    { "name" : "Ind James N. McLaughlin", "party_code" : "Ind", "votes" : "1922" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "17" } ] },
+  { "name" : "Mayor TOWN OF CUMBERLAND", "contest_number" : "160", "total_votes" : "18625", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Jeffrey J. Mutter", "party_code" : "DEM", "votes" : "10915" }, 
+    { "name" : "Ind Bradford S. Dean", "party_code" : "Ind", "votes" : "7662" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "48" } ] },
+  { "name" : "Non-Partisan Town Council At-Large Town of Cumberland", "contest_number" : "161", "total_votes" : "22069", "votes_allowed" : "2", "candidates" : [
+    { "name" : "Peter J. Bradley", "party_code" : "NON", "votes" : "11387" }, 
+    { "name" : "Michael L. Kinch", "party_code" : "NON", "votes" : "10409" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "273" } ] },
+  { "name" : "Non-Partisan Town Council Cumberland District 1", "contest_number" : "162", "total_votes" : "2453", "votes_allowed" : "1", "candidates" : [
+    { "name" : "James K. Metivier", "party_code" : "NON", "votes" : "2395" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "58" } ] },
+  { "name" : "Non-Partisan Town Council Cumberland District 2", "contest_number" : "163", "total_votes" : "2755", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Timothy Magill, Jr.", "party_code" : "NON", "votes" : "2715" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "40" } ] },
+  { "name" : "Non-Partisan Town Council Cumberland District 3", "contest_number" : "164", "total_votes" : "3261", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Lisa A. Beaulieu", "party_code" : "NON", "votes" : "2025" }, 
+    { "name" : "Brian D. Bernardo", "party_code" : "NON", "votes" : "1212" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "24" } ] },
+  { "name" : "Non-Partisan Town Council Cumberland District 4", "contest_number" : "165", "total_votes" : "3466", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Jodi C. Harrington-Sweet", "party_code" : "NON", "votes" : "1827" }, 
+    { "name" : "Ronald J. Carlstrom, III", "party_code" : "NON", "votes" : "1100" }, 
+    { "name" : "Bruce Lemois", "party_code" : "NON", "votes" : "512" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "27" } ] },
+  { "name" : "Non-Partisan Town Council Cumberland District 5", "contest_number" : "166", "total_votes" : "3021", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Robert G. Shaw, Jr.", "party_code" : "NON", "votes" : "1892" }, 
+    { "name" : "Jason C. Asermely", "party_code" : "NON", "votes" : "1101" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "28" } ] },
+  { "name" : "Non-Partisan School Committee At-Large Town of Cumberlan", "contest_number" : "167", "total_votes" : "22329", "votes_allowed" : "2", "candidates" : [
+    { "name" : "Amy Shallcross Vogel", "party_code" : "NON", "votes" : "8708" }, 
+    { "name" : "Andrew Bacon", "party_code" : "NON", "votes" : "7466" }, 
+    { "name" : "Raymond Salvatore", "party_code" : "NON", "votes" : "5946" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "209" } ] },
+  { "name" : "Non-Partisan School Committee Cumberland District 1", "contest_number" : "168", "total_votes" : "2410", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Heather C. Chea", "party_code" : "NON", "votes" : "2360" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "50" } ] },
+  { "name" : "Non-Partisan School Committee Cumberland District 2", "contest_number" : "169", "total_votes" : "2722", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Kerry E. Feather", "party_code" : "NON", "votes" : "2683" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "39" } ] },
+  { "name" : "Non-Partisan School Committee Cumberland District 3", "contest_number" : "170", "total_votes" : "3022", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Keri L. Smith", "party_code" : "NON", "votes" : "1661" }, 
+    { "name" : "Corey Blais", "party_code" : "NON", "votes" : "1335" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "26" } ] },
+  { "name" : "Non-Partisan School Committee Cumberland District 4", "contest_number" : "171", "total_votes" : "3500", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Lisa M. Goldstein", "party_code" : "NON", "votes" : "1831" }, 
+    { "name" : "Matt Doumato", "party_code" : "NON", "votes" : "1646" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "23" } ] },
+  { "name" : "Non-Partisan School Committee Cumberland District 5", "contest_number" : "172", "total_votes" : "3080", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Jason J. Dean", "party_code" : "NON", "votes" : "1888" }, 
+    { "name" : "Jacques Dextradeur, II", "party_code" : "NON", "votes" : "1170" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "22" } ] },
+  { "name" : "Non-Partisan Fire Committee At-Large Town of Cumberland", "contest_number" : "173", "total_votes" : "20989", "votes_allowed" : "2", "candidates" : [
+    { "name" : "Timothy E. Hogan", "party_code" : "NON", "votes" : "11483" }, 
+    { "name" : "Dana L. Jones", "party_code" : "NON", "votes" : "9301" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "205" } ] },
+  { "name" : "Non-Partisan Fire Committee Cumberland District 1", "contest_number" : "174", "total_votes" : "2433", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Robert A. Archambault", "party_code" : "NON", "votes" : "2392" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "41" } ] },
+  { "name" : "Non-Partisan Fire Committee Cumberland District 2", "contest_number" : "175", "total_votes" : "250", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "250" } ] },
+  { "name" : "Non-Partisan Fire Committee Cumberland District 3", "contest_number" : "176", "total_votes" : "2855", "votes_allowed" : "1", "candidates" : [
+    { "name" : "James E. Scullin", "party_code" : "NON", "votes" : "2818" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "37" } ] },
+  { "name" : "Non-Partisan Fire Committee Cumberland District 4", "contest_number" : "177", "total_votes" : "3038", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Phillip Koutsogiane", "party_code" : "NON", "votes" : "2987" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "51" } ] },
+  { "name" : "Non-Partisan Fire Committee Cumberland District 5", "contest_number" : "178", "total_votes" : "2780", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Vincent Picone", "party_code" : "NON", "votes" : "2745" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "35" } ] },
+  { "name" : "1. CONSTITUTIONAL CONVENTION", "contest_number" : "328", "total_votes" : "17649", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "10773" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "6876" } ] },
+  { "name" : "2. HIGHER EDUCATION FACILITIES - $160,500,000", "contest_number" : "329", "total_votes" : "18011", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "10511" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "7500" } ] },
+  { "name" : "3. HOUSING AND COMMUNITY OPPORTUNITY - $120,000,000", "contest_number" : "330", "total_votes" : "17928", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "10926" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "7002" } ] },
+  { "name" : "4. GREEN ECONOMY BONDS - $53,000,000", "contest_number" : "331", "total_votes" : "17881", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "11743" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "6138" } ] },
+  { "name" : "5. CULTURAL ARTS AND ECONOMY GRANT PROGRAM - $10,000,000", "contest_number" : "332", "total_votes" : "17750", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "8965" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "8785" } ] },
+  { "name" : "6. VACANCIES ON SCHOOL COMMITTEE", "contest_number" : "355", "total_votes" : "17126", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "13502" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3624" } ] },
+  { "name" : "7. REQUIREMENT FOR PUBLIC HEARING CHARTER REVIEW COMMISS", "contest_number" : "356", "total_votes" : "16570", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "13631" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2939" } ] },
+  { "name" : "8. COUNCIL PROCEDURE", "contest_number" : "357", "total_votes" : "16509", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "14109" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2400" } ] },
+  { "name" : "9. RESIDENCY REQUIREMENTS OF CERTAIN APPOINTED OFFICIALS", "contest_number" : "358", "total_votes" : "16494", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "9976" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "6518" } ] },
+  { "name" : "10. DUTIES AND POWERS OF FINANCE DIRECTOR", "contest_number" : "359", "total_votes" : "16470", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "12847" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3623" } ] },
+  { "name" : "11. ABSENCE OR DISABILITY OF MAYOR", "contest_number" : "360", "total_votes" : "16857", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "13087" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3770" } ] },
+  { "name" : "12. PURCHASING", "contest_number" : "361", "total_votes" : "16718", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "10584" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "6134" } ] },
+  { "name" : "13. MAYOR&#39;S SALARY", "contest_number" : "362", "total_votes" : "17317", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "12419" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "4898" } ] },
+  { "name" : "14. PREFERENCE IN AWARDING BIDS TO TOWN BUSINESSES", "contest_number" : "363", "total_votes" : "16893", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "12122" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "4771" } ] },
+  { "name" : "15. MISCELLANEOUS AMENDMENTS", "contest_number" : "364", "total_votes" : "17254", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "12730" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "4524" } ] },
+  { "name" : "16. APPOINTMENT OF MEMBERS OF THE HISTORIC DISTRICT COMM", "contest_number" : "365", "total_votes" : "17279", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "14529" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2750" } ] },
+  { "name" : "17. ESTABLISHMENT OF BUILDING COMMITTEE", "contest_number" : "366", "total_votes" : "16791", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "9157" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "7634" } ] },
+  { "name" : "18. AUTHORITY FOR ADDITIONAL SWORN POLICE OFFICERS", "contest_number" : "367", "total_votes" : "17295", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "12810" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "4485" }
+  ]}
+]}

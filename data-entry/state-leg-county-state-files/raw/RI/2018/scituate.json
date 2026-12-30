@@ -1,0 +1,103 @@
+{ "election_name" : "General Election", "election_date" : "November 6, 2018", "last_updated" : "November 19, 2018 03:04 PM", "precinct_count" : "3", "precincts_reporting" : "3", "contests" : [
+  { "name" : "Senator in Congress", "contest_number" : "301", "total_votes" : "5215", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Robert G. Flanders, Jr.", "party_code" : "REP", "votes" : "3067" }, 
+    { "name" : "Sheldon Whitehouse", "party_code" : "DEM", "votes" : "2138" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "10" } ] },
+  { "name" : "Representative in Congress District 2", "contest_number" : "303", "total_votes" : "5168", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Salvatore G. Caiozzo", "party_code" : "REP", "votes" : "2591" }, 
+    { "name" : "James R. Langevin", "party_code" : "DEM", "votes" : "2573" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "4" } ] },
+  { "name" : "Governor", "contest_number" : "304", "total_votes" : "5249", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Allan W. Fung", "party_code" : "REP", "votes" : "3053" }, 
+    { "name" : "Gina M. Raimondo", "party_code" : "DEM", "votes" : "1657" }, 
+    { "name" : "Joseph A. Trillo", "party_code" : "Ind", "votes" : "254" }, 
+    { "name" : "William H. Gilbert", "party_code" : "MOD", "votes" : "141" }, 
+    { "name" : "Luis Daniel Munoz", "party_code" : "Ind", "votes" : "78" }, 
+    { "name" : "Anne Armstrong", "party_code" : "Com", "votes" : "44" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "22" } ] },
+  { "name" : "Lieutenant Governor", "contest_number" : "305", "total_votes" : "5044", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Paul E. Pence", "party_code" : "REP", "votes" : "2401" }, 
+    { "name" : "Daniel J. McKee", "party_code" : "DEM", "votes" : "2151" }, 
+    { "name" : "Ross K. McCurdy", "party_code" : "Ind", "votes" : "198" }, 
+    { "name" : "Jonathan J. Riccitelli", "party_code" : "Ind", "votes" : "177" }, 
+    { "name" : "Joel J. Hellmann", "party_code" : "MOD", "votes" : "106" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "11" } ] },
+  { "name" : "Secretary of State", "contest_number" : "306", "total_votes" : "5057", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Pat V. Cortellessa", "party_code" : "REP", "votes" : "2586" }, 
+    { "name" : "Nellie M. Gorbea", "party_code" : "DEM", "votes" : "2466" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "5" } ] },
+  { "name" : "Attorney General", "contest_number" : "307", "total_votes" : "4535", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Peter F. Neronha", "party_code" : "DEM", "votes" : "3250" }, 
+    { "name" : "Alan Gordon", "party_code" : "Com", "votes" : "1222" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "63" } ] },
+  { "name" : "General Treasurer", "contest_number" : "308", "total_votes" : "5079", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Michael G. Riley", "party_code" : "REP", "votes" : "2754" }, 
+    { "name" : "Seth Magaziner", "party_code" : "DEM", "votes" : "2321" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "4" } ] },
+  { "name" : "Senator in General Assembly District 21", "contest_number" : "329", "total_votes" : "5128", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Gordon E. Rogers", "party_code" : "REP", "votes" : "2081" }, 
+    { "name" : "Michael D. Fine", "party_code" : "Ind", "votes" : "1796" }, 
+    { "name" : "James S. Safford", "party_code" : "DEM", "votes" : "1249" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "2" } ] },
+  { "name" : "Representative in General Assembly District 41", "contest_number" : "387", "total_votes" : "5122", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Robert J. Quattrocchi", "party_code" : "REP", "votes" : "3258" }, 
+    { "name" : "Michael Christopher Steiner", "party_code" : "DEM", "votes" : "1861" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "3" } ] },
+  { "name" : "Town Clerk TOWN OF SCITUATE", "contest_number" : "607", "total_votes" : "5162", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Margaret McGraw Long", "party_code" : "DEM", "votes" : "2871" }, 
+    { "name" : "Theresa C. Yeaw", "party_code" : "REP", "votes" : "2287" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "4" } ] },
+  { "name" : "School Committee TOWN OF SCITUATE", "contest_number" : "608", "total_votes" : "14324", "votes_allowed" : "3", "candidates" : [
+    { "name" : "Erika Anne McCormick", "party_code" : "REP", "votes" : "2597" }, 
+    { "name" : "Coleen P. Pendergast", "party_code" : "DEM", "votes" : "2408" }, 
+    { "name" : "Mary E. Manning-Morse", "party_code" : "REP", "votes" : "2380" }, 
+    { "name" : "Michael J. Marcello", "party_code" : "DEM", "votes" : "2361" }, 
+    { "name" : "Kirk R. Loiselle", "party_code" : "REP", "votes" : "2305" }, 
+    { "name" : "Kristin Patricia Polseno", "party_code" : "DEM", "votes" : "2262" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "11" } ] },
+  { "name" : "Town Council TOWN OF SCITUATE", "contest_number" : "609", "total_votes" : "30371", "votes_allowed" : "7", "candidates" : [
+    { "name" : "Abbie J. Groves", "party_code" : "REP", "votes" : "3238" }, 
+    { "name" : "James H. Brady, Jr.", "party_code" : "REP", "votes" : "3200" }, 
+    { "name" : "Timothy J. McCormick", "party_code" : "REP", "votes" : "2792" }, 
+    { "name" : "Brenda L. Frederickson", "party_code" : "REP", "votes" : "2711" }, 
+    { "name" : "Gary Grande", "party_code" : "REP", "votes" : "2608" }, 
+    { "name" : "David A. Dagostino", "party_code" : "REP", "votes" : "2598" }, 
+    { "name" : "Charles A. Collins, Jr.", "party_code" : "REP", "votes" : "2325" }, 
+    { "name" : "Debra A. Archetto", "party_code" : "DEM", "votes" : "2016" }, 
+    { "name" : "Kimberly M. Smith", "party_code" : "DEM", "votes" : "1950" }, 
+    { "name" : "Scott D. Amaral", "party_code" : "Ind", "votes" : "1561" }, 
+    { "name" : "Michael J. Payette", "party_code" : "Ind", "votes" : "1524" }, 
+    { "name" : "Nicholas J. Izzi", "party_code" : "Ind", "votes" : "1431" }, 
+    { "name" : "John F. Mahoney", "party_code" : "Ind", "votes" : "1322" }, 
+    { "name" : "Thomas P. Galligan", "party_code" : "Ind", "votes" : "1028" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "67" } ] },
+  { "name" : "Town Treasurer TOWN OF SCITUATE", "contest_number" : "610", "total_votes" : "5045", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Theodore J. Przybyla", "party_code" : "REP", "votes" : "2897" }, 
+    { "name" : "Shawn P. Scott", "party_code" : "DEM", "votes" : "2144" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "4" } ] },
+  { "name" : "Town Sergeant TOWN OF SCITUATE", "contest_number" : "611", "total_votes" : "4193", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Bradford A. Dexter", "party_code" : "REP", "votes" : "4108" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "85" } ] },
+  { "name" : "Town Moderator TOWN OF SCITUATE", "contest_number" : "612", "total_votes" : "4009", "votes_allowed" : "1", "candidates" : [
+    { "name" : "David M. Dagostino", "party_code" : "REP", "votes" : "3846" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "163" } ] },
+  { "name" : "Director Of Public Welfare TOWN OF SCITUATE", "contest_number" : "613", "total_votes" : "4787", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Joseph Adam Steiner, III", "party_code" : "REP", "votes" : "2883" }, 
+    { "name" : "Neal J. Drobnis", "party_code" : "DEM", "votes" : "1902" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "2" } ] },
+  { "name" : "Board Of  Assessment Review TOWN OF SCITUATE", "contest_number" : "614", "total_votes" : "7432", "votes_allowed" : "2", "candidates" : [
+    { "name" : "Rita J. Laduke", "party_code" : "REP", "votes" : "2807" }, 
+    { "name" : "Theodore J. Richard, III", "party_code" : "REP", "votes" : "2511" }, 
+    { "name" : "Patricia Marie Patterson", "party_code" : "DEM", "votes" : "2088" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "26" } ] },
+  { "name" : "1. RHODE ISLAND SCHOOL BUILDINGS - $250,000,000", "contest_number" : "656", "total_votes" : "4962", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "3361" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1601" } ] },
+  { "name" : "2. HIGHER EDUCATION FACILITIES - $70,000,000", "contest_number" : "657", "total_votes" : "4928", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2523" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2405" } ] },
+  { "name" : "3. GREEN ECONOMY AND CLEAN WATER - $47,300,000", "contest_number" : "658", "total_votes" : "4957", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "3424" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1533" }
+  ]}
+]}

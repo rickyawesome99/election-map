@@ -1,5 +1,5 @@
 race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,incumbent,winner,source
-2015-AR-state_senate-16-special,general,greg-standridge,Greg Standridge,Greg Standridge,R,,R,110,,1,press_report
+2015-AR-state_senate-16-special,general,greg-standridge,Greg Standridge,Greg Standridge,R,,R,110,,1,state_election_office
 2015-CA-state_senate-21-special,primary,sharon-runner,Sharon Runner,Sharon Runner,R,,R,26360,,1,state_election_office
 2015-CA-state_senate-21-special,primary,steve-hill,Steve Hill,Steve Hill,O,Write-in,O,996,,,state_election_office
 2015-CA-state_senate-21-special,primary,joshua-conaway,Joshua Conaway,Joshua Conaway,O,Write-in,O,252,,,state_election_office
@@ -39,23 +39,48 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2015-FL-state_senate-6-special,general,david-cox,David Cox,David Cox,D,,D,12595,,,ballotpedia
 2015-GA-state_house-120-special,general,trey-rhodes,Trey Rhodes,Trey Rhodes,R,,R,2713,,1,ballotpedia
 2015-GA-state_house-120-special,general,jesse-copelan,Jesse Copelan,Jesse Copelan,R,,O,2366,,,ballotpedia
-2015-GA-state_house-122-special,runoff,jodi-lott,Jodi Lott,Jodi Lott,R,,R,4102,,1,ballotpedia
-2015-GA-state_house-122-special,runoff,mack-taylor,Mack Taylor,Mack Taylor,R,,O,1290,,,ballotpedia
-2015-GA-state_house-146-special,runoff,shaw-blackmon,Shaw Blackmon,Shaw Blackmon,R,,R,2520,,1,ballotpedia
-2015-GA-state_house-146-special,runoff,larry-walker,Larry Walker,Larry Walker,R,,O,1905,,,ballotpedia
-2015-GA-state_house-155-special,runoff,clay-pirkle,Clay Pirkle,Clay Pirkle,R,,R,2341,,1,ballotpedia
-2015-GA-state_house-155-special,runoff,horace-hudgins,Horace Hudgins,Horace Hudgins,R,,O,1636,,,ballotpedia
-2015-GA-state_house-24-special,runoff,sheri-smallwood-gilligan,Sheri Smallwood Gilligan,Sheri Smallwood Gilligan,R,,R,2858,,1,ballotpedia
-2015-GA-state_house-24-special,runoff,david-van-sant,David Van Sant,David Van Sant,R,,O,947,,,ballotpedia
+2015-GA-state_house-122-special,general,jodi-lott,Jodi Lott,Jodi Lott,R,,R,3000,,,state_election_office
+2015-GA-state_house-122-special,general,mack-taylor,Mack Taylor,Mack Taylor,R,,O,2174,,,state_election_office
+2015-GA-state_house-122-special,general,joe-mullins,Joe Mullins,Joe Mullins,R,,O,1123,,,state_election_office
+2015-GA-state_house-122-special,general,pat-goodwin,Pat Goodwin,Pat Goodwin,R,,O,1020,,,state_election_office
+2015-GA-state_house-122-special,runoff,jodi-lott,Jodi Lott,Jodi Lott,R,,R,4102,,1,state_election_office
+2015-GA-state_house-122-special,runoff,mack-taylor,Mack Taylor,Mack Taylor,R,,O,1290,,,state_election_office
+2015-GA-state_house-146-special,general,shaw-blackmon,Shaw Blackmon,Shaw Blackmon,R,,R,1735,,,state_election_office
+2015-GA-state_house-146-special,general,larry-walker,Larry Walker,Larry Walker,R,,O,1397,,,state_election_office
+2015-GA-state_house-146-special,general,kelly-burke-ga,Kelly Burke,Kelly Burke,R,,O,828,,,state_election_office
+2015-GA-state_house-146-special,runoff,shaw-blackmon,Shaw Blackmon,Shaw Blackmon,R,,R,2520,,1,state_election_office
+2015-GA-state_house-146-special,runoff,larry-walker,Larry Walker,Larry Walker,R,,O,1905,,,state_election_office
+2015-GA-state_house-155-special,general,clay-pirkle,Clay Pirkle,Clay Pirkle,R,,R,1386,,,state_election_office
+2015-GA-state_house-155-special,general,horace-hudgins,Horace Hudgins,Horace Hudgins,R,,O,1204,,,state_election_office
+2015-GA-state_house-155-special,general,scott-lowell-downing,Scott Lowell Downing,Scott Lowell Downing,R,,O,910,,,state_election_office
+2015-GA-state_house-155-special,general,sherry-miley,Sherry Miley,Sherry Miley,R,,O,301,,,state_election_office
+2015-GA-state_house-155-special,runoff,clay-pirkle,Clay Pirkle,Clay Pirkle,R,,R,2341,,1,state_election_office
+2015-GA-state_house-155-special,runoff,horace-hudgins,Horace Hudgins,Horace Hudgins,R,,O,1636,,,state_election_office
+2015-GA-state_house-24-special,general,sheri-smallwood-gilligan,Sheri Smallwood Gilligan,Sheri Smallwood Gilligan,R,,R,1785,,,state_election_office
+2015-GA-state_house-24-special,general,david-van-sant,David Van Sant,David Van Sant,R,,O,878,,,state_election_office
+2015-GA-state_house-24-special,general,ethan-underwood,Ethan Underwood,Ethan Underwood,R,,O,739,,,state_election_office
+2015-GA-state_house-24-special,general,will-kremer,Will Kremer,Will Kremer,R,,O,171,,,state_election_office
+2015-GA-state_house-24-special,runoff,sheri-smallwood-gilligan,Sheri Smallwood Gilligan,Sheri Smallwood Gilligan,R,,R,2858,,1,state_election_office
+2015-GA-state_house-24-special,runoff,david-van-sant,David Van Sant,David Van Sant,R,,O,947,,,state_election_office
 2015-GA-state_house-48-special,general,betty-price,Betty Price,Betty Price,R,,R,1358,,1,ballotpedia
 2015-GA-state_house-48-special,general,dave-mccleary,Dave McCleary,Dave McCleary,R,,O,909,,,ballotpedia
 2015-GA-state_house-48-special,general,james-johnson-ga,James Johnson,James W. Johnson,R,,O,388,,,ballotpedia
 2015-GA-state_house-50-special,general,brad-raffensperger,Brad Raffensperger,Bradford Jay Raffensperger,R,,R,1510,,1,ballotpedia
 2015-GA-state_house-50-special,general,kelly-stewart,Kelly Stewart,Kelly Leigh Stewart,R,,O,1351,,,ballotpedia
-2015-GA-state_house-55-special,runoff,marie-metze,Marie Metze,Marie Metze,D,,D,1421,,1,ballotpedia
-2015-GA-state_house-55-special,runoff,shelitha-robertson,Shelitha Robertson,Shelitha Robertson,D,,O,1020,,,ballotpedia
-2015-GA-state_house-80-special,runoff,taylor-bennett,Taylor Bennett,Taylor J. Bennett,D,,D,2715,,1,ballotpedia
-2015-GA-state_house-80-special,runoff,max-davis,Max Davis,J. Max Davis,R,,R,2263,,,ballotpedia
+2015-GA-state_house-55-special,general,shelitha-robertson,Shelitha Robertson,Shelitha Robertson,D,,O,851,,,state_election_office
+2015-GA-state_house-55-special,general,marie-metze,Marie Metze,Marie Metze,D,,D,842,,,state_election_office
+2015-GA-state_house-55-special,general,mike-fitzgerald,Mike Fitzgerald,Mike Fitzgerald,D,,O,619,,,state_election_office
+2015-GA-state_house-55-special,general,john-franklin-guest,John Franklin Guest,John Guest,O,,O,226,,,state_election_office
+2015-GA-state_house-55-special,general,alysia-brown,Alysia Brown,Alysia Brown,D,,O,181,,,state_election_office
+2015-GA-state_house-55-special,general,raghu-raju,Raghu Raju,Raghu R. Raju,D,,O,50,,,state_election_office
+2015-GA-state_house-55-special,runoff,marie-metze,Marie Metze,Marie Metze,D,,D,1421,,1,state_election_office
+2015-GA-state_house-55-special,runoff,shelitha-robertson,Shelitha Robertson,Shelitha Robertson,D,,O,1020,,,state_election_office
+2015-GA-state_house-80-special,general,taylor-bennett,Taylor Bennett,Taylor J. Bennett,D,,D,1473,,,state_election_office
+2015-GA-state_house-80-special,general,max-davis,Max Davis,J. Max Davis,R,,R,1259,,,state_election_office
+2015-GA-state_house-80-special,general,catherine-bernard,Catherine Bernard,Catherine S. Bernard,R,,O,1203,,,state_election_office
+2015-GA-state_house-80-special,general,loren-collins,Loren Collins,Loren Collins,R,,O,63,,,state_election_office
+2015-GA-state_house-80-special,runoff,taylor-bennett,Taylor Bennett,Taylor J. Bennett,D,,D,2715,,1,state_election_office
+2015-GA-state_house-80-special,runoff,max-davis,Max Davis,J. Max Davis,R,,R,2263,,,state_election_office
 2015-GA-state_house-92-special,general,doreen-carter,Doreen Carter,Doreen Carter,D,,D,808,,1,ballotpedia
 2015-GA-state_house-92-special,general,sherri-washington,Sherri Washington,Sherri Washington,D,,O,726,,,ballotpedia
 2015-GA-state_senate-20-special,general,larry-walker,Larry Walker,Larry Walker,R,,R,4111,,1,ballotpedia
@@ -64,8 +89,16 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2015-GA-state_senate-20-special,general,mike-reece,Mike Reece,Mike Reece,R,,O,461,,,ballotpedia
 2015-GA-state_senate-20-special,general,brooks-keisler,Brooks Keisler,Brooks Keisler,R,,O,420,,,ballotpedia
 2015-GA-state_senate-20-special,general,vivian-childs,Vivian Childs,Vivian Childs,R,,O,388,,,ballotpedia
-2015-GA-state_senate-43-special,runoff,janice-van-ness,Janice van Ness,Janice Frey Van Ness,R,,R,3865,,1,ballotpedia
-2015-GA-state_senate-43-special,runoff,tonya-anderson,Tonya Anderson,Tonya Anderson,D,,D,3781,,,ballotpedia
+2015-GA-state_senate-43-special,general,janice-van-ness,Janice van Ness,Janice Frey Van Ness,R,,R,2995,,,state_election_office
+2015-GA-state_senate-43-special,general,tonya-anderson,Tonya Anderson,Tonya Anderson,D,,D,2110,,,state_election_office
+2015-GA-state_senate-43-special,general,stan-williams,Stan Williams,Stan Williams,D,,O,1170,,,state_election_office
+2015-GA-state_senate-43-special,general,sharon-griffin-sawyer,Sharon Griffin Sawyer,Sharon Griffin Sawyer,D,,O,763,,,state_election_office
+2015-GA-state_senate-43-special,general,marcus-jordan,Marcus Jordan,Marcus Jordan,D,,O,446,,,state_election_office
+2015-GA-state_senate-43-special,general,diane-adoma,Diane Adoma,Diane Adoma,R,,O,278,,,state_election_office
+2015-GA-state_senate-43-special,general,bill-kennedy,Bill Kennedy,"William ""Bill"" Kennedy",R,,O,254,,,state_election_office
+2015-GA-state_senate-43-special,general,rodney-upton,Rodney Upton,Rodney Upton,D,,O,59,,,state_election_office
+2015-GA-state_senate-43-special,runoff,janice-van-ness,Janice van Ness,Janice Frey Van Ness,R,,R,3865,,1,state_election_office
+2015-GA-state_senate-43-special,runoff,tonya-anderson,Tonya Anderson,Tonya Anderson,D,,D,3781,,,state_election_office
 2015-IA-state_house-21-special,general,tom-moore,Tom Moore,Tom Moore,R,,R,1412,,1,state_election_office
 2015-IA-state_house-21-special,general,tim-ennis,Tim Ennis,Tim Ennis,D,,D,853,,,state_election_office
 2015-IA-state_house-21-special,general,,Other candidates,,O,,O,2,,,state_election_office
@@ -417,8 +450,21 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2015-MS-governor,general,robert-gray,Robert Gray,Robert Gray,D,,D,234858,,,site_files_2026-12
 2015-MS-governor,general,phil-bryant,Phil Bryant,Phil Bryant,R,,R,480399,1,1,site_files_2026-12
 2015-MS-governor,general,,Other candidates,,O,,O,10046,,,site_files_2026-12
-2015-MS-house-1-special,runoff,trent-kelly,Trent Kelly,Trent Kelly,R,Republican,R,69516,,1,wikipedia
-2015-MS-house-1-special,runoff,walter-zinn,Walter Zinn,Walter Zinn,D,Democratic,D,29831,,,wikipedia
+2015-MS-house-1-special,general,walter-zinn,Walter Zinn,Walter Zinn,D,,D,15385,,,ms_sos
+2015-MS-house-1-special,general,trent-kelly,Trent Kelly,Trent Kelly,R,,R,14418,,,ms_sos
+2015-MS-house-1-special,general,mike-tagert,Mike Tagert,Mike Tagert,R,,O,11231,,,ms_sos
+2015-MS-house-1-special,general,greg-pirkle,Greg Pirkle,Greg Pirkle,R,,O,7142,,,ms_sos
+2015-MS-house-1-special,general,starner-jones,Starner Jones,Starner Jones,R,,O,6993,,,ms_sos
+2015-MS-house-1-special,general,chip-mills,Chip Mills,Chip Mills,R,,O,6929,,,ms_sos
+2015-MS-house-1-special,general,henry-ross,Henry Ross,Henry Ross,R,,O,4313,,,ms_sos
+2015-MS-house-1-special,general,boyce-adams,Boyce Adams,Boyce Adams,R,,O,4037,,,ms_sos
+2015-MS-house-1-special,general,nancy-adams-collins,Nancy Adams Collins,Nancy Adams Collins,R,,O,4006,,,ms_sos
+2015-MS-house-1-special,general,sam-adcock,Sam Adcock,Sam Adcock,R,,O,4000,,,ms_sos
+2015-MS-house-1-special,general,edward-troy-holliday,Edward Troy Holliday,Edward Troy Holliday,R,,O,3958,,,ms_sos
+2015-MS-house-1-special,general,quentin-whitwell,Quentin Whitwell,Quentin Whitwell,R,,O,3124,,,ms_sos
+2015-MS-house-1-special,general,daniel-sparks,Daniel Sparks,Daniel Sparks,R,,O,2828,,,ms_sos
+2015-MS-house-1-special,runoff,trent-kelly,Trent Kelly,Trent Kelly,R,Republican,R,69516,,1,ms_sos
+2015-MS-house-1-special,runoff,walter-zinn,Walter Zinn,Walter Zinn,D,Democratic,D,29831,,,ms_sos
 2015-MS-insurance_commissioner,general,mike-chaney,Mike Chaney,Mike Chaney,R,,R,591566,,1,state_election_office
 2015-MS-lieutenant_governor,general,tim-johnson-ms,Tim Johnson,Tim Johnson,D,,D,258937,,,openelections
 2015-MS-lieutenant_governor,general,tate-reeves,Tate Reeves,Tate Reeves,R,,R,433247,,1,openelections
@@ -851,14 +897,11 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2015-NY-state_house-128-special,general,david-stott,David Stott,David Stott,O,Conservative,O,2111,,,ballotpedia
 2015-NY-state_house-29-special,general,alicia-hyndman,Alicia Hyndman,Alicia Hyndman,D,,D,4045,,1,ballotpedia
 2015-NY-state_house-29-special,general,scherie-murray,Scherie Murray,Scherie Murray,R,,R,312,,,ballotpedia
-2015-NY-state_house-43-special,general,diana-richardson,Diana Richardson,Diana Richardson,O,Working Families,O,4284,,1,ballotpedia
-2015-NY-state_house-43-special,general,shirley-patterson,Shirley Patterson,Shirley Patterson,O,Independent,O,2160,,,ballotpedia
-2015-NY-state_house-43-special,general,menachem-raitport,Menachem Raitport,Menachem Raitport,R,,R,1370,,,ballotpedia
-2015-NY-state_house-43-special,general,menachem-raitport,Menachem Raitport,Menachem Raitport,O,Conservative,R,448,,,ballotpedia
-2015-NY-state_house-43-special,general,geoffrey-davis,Geoffrey Davis,Geoffrey Davis,O,Love Yourself,O,333,,,ballotpedia
-2015-NY-state_house-43-special,general,,Blank,Blank,O,Other,O,31,,,ballotpedia
-2015-NY-state_house-43-special,general,,Scattering,Scattering,O,Other,O,17,,,ballotpedia
-2015-NY-state_house-43-special,general,,Void,Void,O,Other,O,,,,ballotpedia
+2015-NY-state_house-43-special,general,diana-richardson,Diana Richardson,Diana Richardson,O,Working Families,O,4284,,1,state_election_office
+2015-NY-state_house-43-special,general,shirley-patterson,Shirley Patterson,Shirley Patterson,O,Independence,O,2160,,,state_election_office
+2015-NY-state_house-43-special,general,menachem-raitport,Menachem Raitport,Menachem Raitport,R,,R,1818,,,state_election_office
+2015-NY-state_house-43-special,general,geoffrey-davis,Geoffrey Davis,Geoffrey Davis,O,Love Yourself,O,333,,,state_election_office
+2015-NY-state_house-43-special,general,,Other candidates,,O,,O,17,,,state_election_office
 2015-NY-state_house-46-special,general,pamela-harris,Pamela Harris,Pamela Harris,D,,D,4595,,1,ballotpedia
 2015-NY-state_house-46-special,general,lucretia-regina-potter,Lucretia Regina-Potter,Lucretia Regina-Potter,R,,R,2707,,,ballotpedia
 2015-NY-state_senate-19-special,general,roxanne-persaud,Roxanne Persaud,Roxanne Persaud,D,,D,7546,,1,ballotpedia
@@ -903,9 +946,9 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2015-SC-state_house-106-special,general,,Other candidates,,O,,O,9,,,state_election_office
 2015-SC-state_house-63-special,general,jay-jordan,Jay Jordan,Jay Jordan,R,,R,515,,1,state_election_office
 2015-SC-state_house-63-special,general,,Other candidates,,O,,O,7,,,state_election_office
-2015-SC-state_senate-45-special,general,margie-bright-matthews,Margie Bright Matthews,Margie Bright Matthews,D,,D,5763,,1,ballotpedia
-2015-SC-state_senate-45-special,general,alberto-fernandez,Alberto Fernandez,Alberto Fernandez,R,,R,750,,,ballotpedia
-2015-SC-state_senate-45-special,general,,Other candidates,,O,,O,2,,,ballotpedia
+2015-SC-state_senate-45-special,general,margie-bright-matthews,Margie Bright Matthews,Margie Bright Matthews,D,,D,5763,,1,state_election_office
+2015-SC-state_senate-45-special,general,alberto-fernandez,Alberto Fernandez,Alberto Fernandez,R,,R,750,,,state_election_office
+2015-SC-state_senate-45-special,general,,Other candidates,,O,,O,2,,,state_election_office
 2015-TN-state_house-14-special,general,jason-zachary,Jason Zachary,Jason Zachary,R,,R,210,,1,state_election_office
 2015-TX-state_house-118-special,general,john-lujan,John Lujan,John Lujan,R,,R,1904,,,state_election_office
 2015-TX-state_house-118-special,general,tomas-uresti,Tomas Uresti,Tomas Uresti,D,,D,1415,,,state_election_office
@@ -1058,9 +1101,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2015-VA-state_house-74-special,general,joseph-morrissey,Joseph Morrissey,Joseph Morrissey,O,Independent,O,2840,1,1,ballotpedia
 2015-VA-state_house-74-special,general,kevin-sullivan,Kevin Sullivan,Kevin J. Sullivan,D,,D,2242,,,ballotpedia
 2015-VA-state_house-74-special,general,matt-walton,Matt Walton,Matt D. Walton,R,,R,1622,,,ballotpedia
-2015-VA-state_house-74-special-2,general,joseph-morrissey,Joseph Morrissey,Joseph Morrissey,O,Independent,O,2840,1,1,ballotpedia
-2015-VA-state_house-74-special-2,general,kevin-sullivan,Kevin Sullivan,Kevin J. Sullivan,D,,D,2242,,,ballotpedia
-2015-VA-state_house-74-special-2,general,matt-walton,Matt Walton,Matt D. Walton,R,,R,1622,,,ballotpedia
+2015-VA-state_house-74-special-2,general,lamont-bagby,Lamont Bagby,Lamont Bagby,D,,D,2192,,1,state_election_office
+2015-VA-state_house-74-special-2,general,david-lambert,David Lambert,David M. Lambert,O,Independent,O,399,,,state_election_office
 2015-VA-state_house-75,general,roslyn-tyler,Roslyn Tyler,Roslyn C. Tyler,D,,D,12396,1,1,klarner_slers
 2015-VA-state_house-76,general,chris-jones-va,Chris Jones,S. Chris Jones,R,,R,6044,1,1,klarner_slers
 2015-VA-state_house-77,general,lionell-spruill,Lionell Spruill,Lionell Spruill Sr.,D,,D,5692,1,1,klarner_slers

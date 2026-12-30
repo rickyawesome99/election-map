@@ -1,0 +1,84 @@
+{ "election_name" : "General Election", "election_date" : "November 6, 2018", "last_updated" : "November 19, 2018 03:04 PM", "precinct_count" : "4", "precincts_reporting" : "4", "contests" : [
+  { "name" : "Senator in Congress", "contest_number" : "301", "total_votes" : "3773", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Sheldon Whitehouse", "party_code" : "DEM", "votes" : "2198" }, 
+    { "name" : "Robert G. Flanders, Jr.", "party_code" : "REP", "votes" : "1566" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "9" } ] },
+  { "name" : "Representative in Congress District 2", "contest_number" : "303", "total_votes" : "3723", "votes_allowed" : "1", "candidates" : [
+    { "name" : "James R. Langevin", "party_code" : "DEM", "votes" : "2337" }, 
+    { "name" : "Salvatore G. Caiozzo", "party_code" : "REP", "votes" : "1381" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "5" } ] },
+  { "name" : "Governor", "contest_number" : "304", "total_votes" : "3768", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Gina M. Raimondo", "party_code" : "DEM", "votes" : "2003" }, 
+    { "name" : "Allan W. Fung", "party_code" : "REP", "votes" : "1361" }, 
+    { "name" : "Joseph A. Trillo", "party_code" : "Ind", "votes" : "189" }, 
+    { "name" : "William H. Gilbert", "party_code" : "MOD", "votes" : "118" }, 
+    { "name" : "Anne Armstrong", "party_code" : "Com", "votes" : "46" }, 
+    { "name" : "Luis Daniel Munoz", "party_code" : "Ind", "votes" : "42" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "9" } ] },
+  { "name" : "Lieutenant Governor", "contest_number" : "305", "total_votes" : "3653", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Daniel J. McKee", "party_code" : "DEM", "votes" : "2095" }, 
+    { "name" : "Paul E. Pence", "party_code" : "REP", "votes" : "1243" }, 
+    { "name" : "Joel J. Hellmann", "party_code" : "MOD", "votes" : "103" }, 
+    { "name" : "Jonathan J. Riccitelli", "party_code" : "Ind", "votes" : "99" }, 
+    { "name" : "Ross K. McCurdy", "party_code" : "Ind", "votes" : "90" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "23" } ] },
+  { "name" : "Secretary of State", "contest_number" : "306", "total_votes" : "3656", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Nellie M. Gorbea", "party_code" : "DEM", "votes" : "2312" }, 
+    { "name" : "Pat V. Cortellessa", "party_code" : "REP", "votes" : "1342" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "2" } ] },
+  { "name" : "Attorney General", "contest_number" : "307", "total_votes" : "3350", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Peter F. Neronha", "party_code" : "DEM", "votes" : "2550" }, 
+    { "name" : "Alan Gordon", "party_code" : "Com", "votes" : "776" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "24" } ] },
+  { "name" : "General Treasurer", "contest_number" : "308", "total_votes" : "3663", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Seth Magaziner", "party_code" : "DEM", "votes" : "2173" }, 
+    { "name" : "Michael G. Riley", "party_code" : "REP", "votes" : "1485" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "5" } ] },
+  { "name" : "Senator in General Assembly District 34", "contest_number" : "342", "total_votes" : "1963", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Jennifer C. Douglas", "party_code" : "DEM", "votes" : "1025" }, 
+    { "name" : "Elaine J. Morgan", "party_code" : "REP", "votes" : "933" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "5" } ] },
+  { "name" : "Senator in General Assembly District 38", "contest_number" : "346", "total_votes" : "1284", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Dennis L. Algiere", "party_code" : "REP", "votes" : "1221" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "63" } ] },
+  { "name" : "Representative in General Assembly District 36", "contest_number" : "382", "total_votes" : "2897", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Blake A. Filippi", "party_code" : "REP", "votes" : "2758" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "139" } ] },
+  { "name" : "Town Moderator TOWN OF CHARLESTOWN", "contest_number" : "437", "total_votes" : "3410", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Charles W. Beck", "party_code" : "Ind", "votes" : "1827" }, 
+    { "name" : "Jan V. Knost", "party_code" : "Ind", "votes" : "1572" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "11" } ] },
+  { "name" : "Chariho School Committee TOWN OF CHARLESTOWN", "contest_number" : "438", "total_votes" : "7535", "votes_allowed" : "3", "candidates" : [
+    { "name" : "Donna Chambers", "party_code" : "Ind", "votes" : "2665" }, 
+    { "name" : "Linda Delfino Lyall", "party_code" : "Ind", "votes" : "2496" }, 
+    { "name" : "Craig F. Louzon", "party_code" : "Ind", "votes" : "2322" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "52" } ] },
+  { "name" : "Town Council TOWN OF CHARLESTOWN", "contest_number" : "439", "total_votes" : "15898", "votes_allowed" : "5", "candidates" : [
+    { "name" : "Virginia Lee", "party_code" : "Ind", "votes" : "1911" }, 
+    { "name" : "Deborah A. Carney", "party_code" : "Ind", "votes" : "1831" }, 
+    { "name" : "Bonnita B. Van Slyke", "party_code" : "Ind", "votes" : "1829" }, 
+    { "name" : "Julie A. Carroccia", "party_code" : "Ind", "votes" : "1739" }, 
+    { "name" : "David M. Wilkinson", "party_code" : "Ind", "votes" : "1639" }, 
+    { "name" : "Jodi J. Frank", "party_code" : "Ind", "votes" : "1447" }, 
+    { "name" : "William H. Wilson", "party_code" : "Ind", "votes" : "1428" }, 
+    { "name" : "Frank D. Glista", "party_code" : "Ind", "votes" : "1421" }, 
+    { "name" : "Timothy E. Quillen", "party_code" : "Ind", "votes" : "1339" }, 
+    { "name" : "Jane W. Glander", "party_code" : "Ind", "votes" : "1281" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "33" } ] },
+  { "name" : "Non-Partisan Planning Commission TOWN OF CHARLESTOWN", "contest_number" : "440", "total_votes" : "9665", "votes_allowed" : "4", "candidates" : [
+    { "name" : "Sarah E. St. Laurent", "party_code" : "NON", "votes" : "2412" }, 
+    { "name" : "Denise L. Rhodes", "party_code" : "NON", "votes" : "2409" }, 
+    { "name" : "Frances M. Topping", "party_code" : "NON", "votes" : "2395" }, 
+    { "name" : "Ruth L. Platner", "party_code" : "NON", "votes" : "2390" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "59" } ] },
+  { "name" : "1. RHODE ISLAND SCHOOL BUILDINGS - $250,000,000", "contest_number" : "656", "total_votes" : "3579", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2547" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1032" } ] },
+  { "name" : "2. HIGHER EDUCATION FACILITIES - $70,000,000", "contest_number" : "657", "total_votes" : "3559", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2113" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1446" } ] },
+  { "name" : "3. GREEN ECONOMY AND CLEAN WATER - $47,300,000", "contest_number" : "658", "total_votes" : "3576", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2784" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "792" }
+  ]}
+]}

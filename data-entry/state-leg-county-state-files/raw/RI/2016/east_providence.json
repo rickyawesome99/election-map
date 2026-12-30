@@ -1,0 +1,96 @@
+{ "election_name" : "General Election", "election_date" : "November 8, 2016", "last_updated" : "February 27, 2017 03:28 PM", "precinct_count" : "19", "precincts_reporting" : "19", "contests" : [
+  { "name" : "Presidential Electors For:", "contest_number" : "301", "total_votes" : "20410", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Hillary Clinton", "party_code" : "DEM", "votes" : "11904" }, 
+    { "name" : "Donald J. Trump", "party_code" : "REP", "votes" : "7134" }, 
+    { "name" : "Gary Johnson", "party_code" : "Lib", "votes" : "631" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "448" }, 
+    { "name" : "Jill Stein", "party_code" : "Grn", "votes" : "263" }, 
+    { "name" : "&quot;Rocky&quot; Roque  De La Fuente", "party_code" : "AMD", "votes" : "30" } ] },
+  { "name" : "Representative in Congress District 1", "contest_number" : "302", "total_votes" : "18589", "votes_allowed" : "1", "candidates" : [
+    { "name" : "David N. Cicilline", "party_code" : "DEM", "votes" : "12034" }, 
+    { "name" : "Harold Russell Taub", "party_code" : "REP", "votes" : "6470" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "85" } ] },
+  { "name" : "Senator in General Assembly District 14", "contest_number" : "317", "total_votes" : "8096", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Daniel Da Ponte", "party_code" : "DEM", "votes" : "7790" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "306" } ] },
+  { "name" : "Senator in General Assembly District 18", "contest_number" : "321", "total_votes" : "5947", "votes_allowed" : "1", "candidates" : [
+    { "name" : "William J. Conley, Jr.", "party_code" : "DEM", "votes" : "5703" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "244" } ] },
+  { "name" : "Senator in General Assembly District 32", "contest_number" : "335", "total_votes" : "2014", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Cynthia Armour Coyne", "party_code" : "DEM", "votes" : "1163" }, 
+    { "name" : "James A. Kazounis", "party_code" : "REP", "votes" : "843" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "8" } ] },
+  { "name" : "Representative in General Assembly District 63", "contest_number" : "404", "total_votes" : "6360", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Katherine S. Kazarian", "party_code" : "DEM", "votes" : "4155" }, 
+    { "name" : "Christopher J. Holland", "party_code" : "REP", "votes" : "2191" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "14" } ] },
+  { "name" : "Representative in General Assembly District 64", "contest_number" : "405", "total_votes" : "3629", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Helder J. Cunha", "party_code" : "DEM", "votes" : "3417" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "212" } ] },
+  { "name" : "Representative in General Assembly District 65", "contest_number" : "406", "total_votes" : "4950", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Gregg Amore", "party_code" : "DEM", "votes" : "4791" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "159" } ] },
+  { "name" : "Representative in General Assembly District 66", "contest_number" : "407", "total_votes" : "1723", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Joy S. Hearn", "party_code" : "DEM", "votes" : "1664" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "59" } ] },
+  { "name" : "Council-At-Large City of East Providence", "contest_number" : "480", "total_votes" : "13258", "votes_allowed" : "1", "candidates" : [
+    { "name" : "James A. Briden", "party_code" : "NON", "votes" : "12933" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "325" } ] },
+  { "name" : "Council East Providence Ward 1", "contest_number" : "481", "total_votes" : "3974", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Robert Britto", "party_code" : "NON", "votes" : "3883" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "91" } ] },
+  { "name" : "Council East Providence Ward 2", "contest_number" : "482", "total_votes" : "3464", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Anna M. Sousa", "party_code" : "NON", "votes" : "1847" }, 
+    { "name" : "Bruce Rogers", "party_code" : "NON", "votes" : "1579" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "38" } ] },
+  { "name" : "Council East Providence Ward 3", "contest_number" : "483", "total_votes" : "4023", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Joseph A. Botelho, Jr.", "party_code" : "NON", "votes" : "2151" }, 
+    { "name" : "Candace Cain Seel", "party_code" : "NON", "votes" : "1845" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "27" } ] },
+  { "name" : "Council East Providence Ward 4", "contest_number" : "484", "total_votes" : "5058", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Brian J. Faria", "party_code" : "NON", "votes" : "2538" }, 
+    { "name" : "Timothy J. Conley", "party_code" : "NON", "votes" : "2473" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "47" } ] },
+  { "name" : "School Committee-At-Large City of East Providence", "contest_number" : "485", "total_votes" : "16263", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Joel Monteiro", "party_code" : "NON", "votes" : "8373" }, 
+    { "name" : "Christine A. Rossi", "party_code" : "NON", "votes" : "7732" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "158" } ] },
+  { "name" : "School Committee East Providence Ward 1", "contest_number" : "486", "total_votes" : "3757", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Charles S. Tsonos", "party_code" : "NON", "votes" : "3659" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "98" } ] },
+  { "name" : "School Committee East Providence Ward 2", "contest_number" : "487", "total_votes" : "2766", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Anthony J. Ferreira", "party_code" : "NON", "votes" : "2698" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "68" } ] },
+  { "name" : "School Committee East Providence Ward 3", "contest_number" : "488", "total_votes" : "3041", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Nathan W. Cahoon", "party_code" : "NON", "votes" : "2980" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "61" } ] },
+  { "name" : "School Committee East Providence Ward 4", "contest_number" : "489", "total_votes" : "5075", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Jessica Beauchaine", "party_code" : "NON", "votes" : "2727" }, 
+    { "name" : "Chris Dias", "party_code" : "NON", "votes" : "2318" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "30" } ] },
+  { "name" : "1. STATE CONSTITUTIONAL APPROVAL", "contest_number" : "635", "total_votes" : "18821", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "11074" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "7747" } ] },
+  { "name" : "2. AMENDMENT TO THE CONSTITUTION OF THE STATE", "contest_number" : "636", "total_votes" : "17919", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "14062" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3857" } ] },
+  { "name" : "3. VETERANS HOME BONDS - $27,000,000", "contest_number" : "638", "total_votes" : "18825", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "16217" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2608" } ] },
+  { "name" : "4. LEVERAGING HIGHER EDUCATION TO CREATE JOBS", "contest_number" : "639", "total_votes" : "18413", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "10983" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "7430" } ] },
+  { "name" : "5. PORT INFRASTRUCTURE BONDS - $70,000,000", "contest_number" : "640", "total_votes" : "18196", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "11816" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "6380" } ] },
+  { "name" : "6. GREEN ECONOMY BONDS - $35,000,000", "contest_number" : "641", "total_votes" : "18256", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "12570" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "5686" } ] },
+  { "name" : "7. HOUSING OPPORTUNITY BONDS - $50,000,000", "contest_number" : "642", "total_votes" : "18387", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "11561" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "6826" } ] },
+  { "name" : "8.  Charter Amendment", "contest_number" : "666", "total_votes" : "18168", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "13246" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "4922" }
+  ]}
+]}

@@ -1,0 +1,58 @@
+{ "election_name" : "General Election", "election_date" : "November 3, 2020", "last_updated" : "November 24, 2020 02:34 PM", "precinct_count" : "6", "precincts_reporting" : "6", "contests" : [
+  { "name" : "Presidential Electors For:", "contest_number" : "301", "total_votes" : "7206", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Donald J. Trump", "party_code" : "REP", "votes" : "3550" }, 
+    { "name" : "Joseph R. Biden", "party_code" : "DEM", "votes" : "3507" }, 
+    { "name" : "Jo Jorgensen", "party_code" : "Lib", "votes" : "85" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "34" }, 
+    { "name" : "Brian Carroll", "party_code" : "AS", "votes" : "11" }, 
+    { "name" : "Roque &quot;Rocky&quot; De La Fuente", "party_code" : "All", "votes" : "10" }, 
+    { "name" : "Gloria La Riva", "party_code" : "S&L", "votes" : "9" } ] },
+  { "name" : "Senator in Congress", "contest_number" : "302", "total_votes" : "6927", "votes_allowed" : "1", "candidates" : [
+    { "name" : "John F. Reed", "party_code" : "DEM", "votes" : "3904" }, 
+    { "name" : "Allen R. Waters", "party_code" : "REP", "votes" : "3017" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "6" } ] },
+  { "name" : "Representative in Congress District 1", "contest_number" : "303", "total_votes" : "6570", "votes_allowed" : "1", "candidates" : [
+    { "name" : "David N. Cicilline", "party_code" : "DEM", "votes" : "3709" }, 
+    { "name" : "Frederick Wysocki", "party_code" : "Ind", "votes" : "1474" }, 
+    { "name" : "Jeffrey Edward Lemire", "party_code" : "Ind", "votes" : "1350" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "37" } ] },
+  { "name" : "Senator in General Assembly District 17", "contest_number" : "321", "total_votes" : "3306", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Thomas J. Paolino", "party_code" : "REP", "votes" : "2057" }, 
+    { "name" : "John Douglas Barr, II", "party_code" : "DEM", "votes" : "1244" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "5" } ] },
+  { "name" : "Senator in General Assembly District 23", "contest_number" : "327", "total_votes" : "1441", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Jessica de la Cruz", "party_code" : "REP", "votes" : "877" }, 
+    { "name" : "Paul A. Roselli", "party_code" : "DEM", "votes" : "564" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "0" } ] },
+  { "name" : "Senator in General Assembly District 24", "contest_number" : "328", "total_votes" : "1508", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Melissa A. Murray", "party_code" : "DEM", "votes" : "1435" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "73" } ] },
+  { "name" : "Representative in General Assembly District 48", "contest_number" : "390", "total_votes" : "5652", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Brian C. Newberry", "party_code" : "REP", "votes" : "5485" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "167" } ] },
+  { "name" : "Non-Partisan Town Administrator TOWN OF NORTH SMITHFIELD", "contest_number" : "562", "total_votes" : "6263", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Paul J. Zwolenski", "party_code" : "NON", "votes" : "3774" }, 
+    { "name" : "Douglas B. Osier", "party_code" : "NON", "votes" : "2455" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "34" } ] },
+  { "name" : "Non-Partisan Town Council TOWN OF NORTH SMITHFIELD", "contest_number" : "563", "total_votes" : "24199", "votes_allowed" : "5", "candidates" : [
+    { "name" : "Kimberly L. Alves", "party_code" : "NON", "votes" : "3109" }, 
+    { "name" : "John A. Beauregard", "party_code" : "NON", "votes" : "2970" }, 
+    { "name" : "Claire Vallieres O&#39;Hara", "party_code" : "NON", "votes" : "2850" }, 
+    { "name" : "Paul E. Vadenais", "party_code" : "NON", "votes" : "2835" }, 
+    { "name" : "Stephen M. Corriveau", "party_code" : "NON", "votes" : "2275" }, 
+    { "name" : "Megan Lindsy Staples", "party_code" : "NON", "votes" : "2127" }, 
+    { "name" : "Teresa Bartomioli", "party_code" : "NON", "votes" : "2045" }, 
+    { "name" : "Christopher P. Simpkins", "party_code" : "NON", "votes" : "1985" }, 
+    { "name" : "Cheryl A. Marandola", "party_code" : "NON", "votes" : "1977" }, 
+    { "name" : "Ana M. Parsons", "party_code" : "NON", "votes" : "1935" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "91" } ] },
+  { "name" : "Non-Partisan School Committee North Smithfield", "contest_number" : "564", "total_votes" : "12388", "votes_allowed" : "3", "candidates" : [
+    { "name" : "James J. Lombardi, III", "party_code" : "NON", "votes" : "4398" }, 
+    { "name" : "Jean B. Meo", "party_code" : "NON", "votes" : "3975" }, 
+    { "name" : "Margaret A. Votta", "party_code" : "NON", "votes" : "3934" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "81" } ] },
+  { "name" : "1. CHANGING THE OFFICIAL NAME OF THE STATE", "contest_number" : "624", "total_votes" : "6537", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3689" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2848" }
+  ]}
+]}

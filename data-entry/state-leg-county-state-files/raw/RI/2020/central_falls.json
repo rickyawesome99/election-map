@@ -1,0 +1,58 @@
+{ "election_name" : "General Election", "election_date" : "November 3, 2020", "last_updated" : "November 24, 2020 02:34 PM", "precinct_count" : "9", "precincts_reporting" : "9", "contests" : [
+  { "name" : "Presidential Electors For:", "contest_number" : "301", "total_votes" : "4272", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Joseph R. Biden", "party_code" : "DEM", "votes" : "3073" }, 
+    { "name" : "Donald J. Trump", "party_code" : "REP", "votes" : "1113" }, 
+    { "name" : "Gloria La Riva", "party_code" : "S&L", "votes" : "27" }, 
+    { "name" : "Jo Jorgensen", "party_code" : "Lib", "votes" : "25" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "16" }, 
+    { "name" : "Roque &quot;Rocky&quot; De La Fuente", "party_code" : "All", "votes" : "10" }, 
+    { "name" : "Brian Carroll", "party_code" : "AS", "votes" : "8" } ] },
+  { "name" : "Senator in Congress", "contest_number" : "302", "total_votes" : "3668", "votes_allowed" : "1", "candidates" : [
+    { "name" : "John F. Reed", "party_code" : "DEM", "votes" : "3002" }, 
+    { "name" : "Allen R. Waters", "party_code" : "REP", "votes" : "658" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "8" } ] },
+  { "name" : "Representative in Congress District 1", "contest_number" : "303", "total_votes" : "3798", "votes_allowed" : "1", "candidates" : [
+    { "name" : "David N. Cicilline", "party_code" : "DEM", "votes" : "3185" }, 
+    { "name" : "Frederick Wysocki", "party_code" : "Ind", "votes" : "311" }, 
+    { "name" : "Jeffrey Edward Lemire", "party_code" : "Ind", "votes" : "281" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "21" } ] },
+  { "name" : "Senator in General Assembly District 16", "contest_number" : "320", "total_votes" : "3484", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Jonathon Acosta", "party_code" : "DEM", "votes" : "3300" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "184" } ] },
+  { "name" : "Representative in General Assembly District 56", "contest_number" : "398", "total_votes" : "2326", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Joshua J. Giraldo", "party_code" : "DEM", "votes" : "2267" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "59" } ] },
+  { "name" : "Representative in General Assembly District 57", "contest_number" : "399", "total_votes" : "1056", "votes_allowed" : "1", "candidates" : [
+    { "name" : "James N. McLaughlin", "party_code" : "DEM", "votes" : "1033" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "23" } ] },
+  { "name" : "Non-Partisan Mayor CITY OF CENTRAL FALLS", "contest_number" : "427", "total_votes" : "3926", "votes_allowed" : "1", "candidates" : [
+    { "name" : "L. Maria Rivera", "party_code" : "NON", "votes" : "3024" }, 
+    { "name" : "Joseph P. Moran, III", "party_code" : "NON", "votes" : "879" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "23" } ] },
+  { "name" : "Non-Partisan City Council - At Large", "contest_number" : "428", "total_votes" : "5033", "votes_allowed" : "2", "candidates" : [
+    { "name" : "Tatiana Baena", "party_code" : "NON", "votes" : "1718" }, 
+    { "name" : "Glendaliz Colon", "party_code" : "NON", "votes" : "1288" }, 
+    { "name" : "Carlene P. Fonseca", "party_code" : "NON", "votes" : "1223" }, 
+    { "name" : "Kevin K. Kazarian", "party_code" : "NON", "votes" : "777" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "27" } ] },
+  { "name" : "Non-Partisan City Council Ward 1 Central Falls", "contest_number" : "429", "total_votes" : "607", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Meaghan Levasseur", "party_code" : "NON", "votes" : "587" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "20" } ] },
+  { "name" : "Non-Partisan City Council Ward 2 Central Falls", "contest_number" : "430", "total_votes" : "740", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Adamaris Villar", "party_code" : "NON", "votes" : "385" }, 
+    { "name" : "Robert A. Ferri", "party_code" : "NON", "votes" : "350" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "5" } ] },
+  { "name" : "Non-Partisan City Council Ward 3 Central Falls", "contest_number" : "431", "total_votes" : "588", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Hugo A. Figueroa", "party_code" : "NON", "votes" : "577" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "11" } ] },
+  { "name" : "Non-Partisan City Council Ward 4 Central Falls", "contest_number" : "432", "total_votes" : "666", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Franklin Solano", "party_code" : "NON", "votes" : "657" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "9" } ] },
+  { "name" : "Non-Partisan City Council Ward 5 Central Falls", "contest_number" : "433", "total_votes" : "741", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Jessica Vega", "party_code" : "NON", "votes" : "729" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "12" } ] },
+  { "name" : "1. CHANGING THE OFFICIAL NAME OF THE STATE", "contest_number" : "624", "total_votes" : "2870", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2124" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "746" }
+  ]}
+]}

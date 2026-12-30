@@ -1,0 +1,135 @@
+{ "election_name" : "General Election", "election_date" : "November 6, 2018", "last_updated" : "November 19, 2018 03:04 PM", "precinct_count" : "7", "precincts_reporting" : "7", "contests" : [
+  { "name" : "Senator in Congress", "contest_number" : "301", "total_votes" : "6500", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Sheldon Whitehouse", "party_code" : "DEM", "votes" : "3675" }, 
+    { "name" : "Robert G. Flanders, Jr.", "party_code" : "REP", "votes" : "2815" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "10" } ] },
+  { "name" : "Representative in Congress District 1", "contest_number" : "302", "total_votes" : "6441", "votes_allowed" : "1", "candidates" : [
+    { "name" : "David N. Cicilline", "party_code" : "DEM", "votes" : "3684" }, 
+    { "name" : "Patrick J. Donovan", "party_code" : "REP", "votes" : "2751" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "6" } ] },
+  { "name" : "Governor", "contest_number" : "304", "total_votes" : "6497", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Gina M. Raimondo", "party_code" : "DEM", "votes" : "3516" }, 
+    { "name" : "Allan W. Fung", "party_code" : "REP", "votes" : "2370" }, 
+    { "name" : "Joseph A. Trillo", "party_code" : "Ind", "votes" : "321" }, 
+    { "name" : "William H. Gilbert", "party_code" : "MOD", "votes" : "148" }, 
+    { "name" : "Luis Daniel Munoz", "party_code" : "Ind", "votes" : "74" }, 
+    { "name" : "Anne Armstrong", "party_code" : "Com", "votes" : "54" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "14" } ] },
+  { "name" : "Lieutenant Governor", "contest_number" : "305", "total_votes" : "6248", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Daniel J. McKee", "party_code" : "DEM", "votes" : "3458" }, 
+    { "name" : "Paul E. Pence", "party_code" : "REP", "votes" : "2280" }, 
+    { "name" : "Joel J. Hellmann", "party_code" : "MOD", "votes" : "213" }, 
+    { "name" : "Jonathan J. Riccitelli", "party_code" : "Ind", "votes" : "139" }, 
+    { "name" : "Ross K. McCurdy", "party_code" : "Ind", "votes" : "130" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "28" } ] },
+  { "name" : "Secretary of State", "contest_number" : "306", "total_votes" : "6281", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Nellie M. Gorbea", "party_code" : "DEM", "votes" : "3936" }, 
+    { "name" : "Pat V. Cortellessa", "party_code" : "REP", "votes" : "2340" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "5" } ] },
+  { "name" : "Attorney General", "contest_number" : "307", "total_votes" : "5665", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Peter F. Neronha", "party_code" : "DEM", "votes" : "4413" }, 
+    { "name" : "Alan Gordon", "party_code" : "Com", "votes" : "1200" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "52" } ] },
+  { "name" : "General Treasurer", "contest_number" : "308", "total_votes" : "6234", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Seth Magaziner", "party_code" : "DEM", "votes" : "3704" }, 
+    { "name" : "Michael G. Riley", "party_code" : "REP", "votes" : "2525" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "5" } ] },
+  { "name" : "Senator in General Assembly District 10", "contest_number" : "318", "total_votes" : "2500", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Walter S. Felag, Jr.", "party_code" : "DEM", "votes" : "2438" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "62" } ] },
+  { "name" : "Senator in General Assembly District 11", "contest_number" : "319", "total_votes" : "920", "votes_allowed" : "1", "candidates" : [
+    { "name" : "James Arthur Seveney", "party_code" : "DEM", "votes" : "525" }, 
+    { "name" : "Stephanie L. Calise", "party_code" : "REP", "votes" : "394" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "1" } ] },
+  { "name" : "Senator in General Assembly District 12", "contest_number" : "320", "total_votes" : "2208", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Louis P. DiPalma", "party_code" : "DEM", "votes" : "1272" }, 
+    { "name" : "Amy E. Veri", "party_code" : "REP", "votes" : "935" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "1" } ] },
+  { "name" : "Representative in General Assembly District 70", "contest_number" : "416", "total_votes" : "3393", "votes_allowed" : "1", "candidates" : [
+    { "name" : "John G. Edwards", "party_code" : "DEM", "votes" : "3288" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "105" } ] },
+  { "name" : "Representative in General Assembly District 71", "contest_number" : "417", "total_votes" : "1509", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Dennis M. Canario", "party_code" : "DEM", "votes" : "1448" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "61" } ] },
+  { "name" : "Non-Partisan Town Council TOWN OF TIVERTON", "contest_number" : "619", "total_votes" : "35083", "votes_allowed" : "7", "candidates" : [
+    { "name" : "Donna J. Cook", "party_code" : "NON", "votes" : "2506" }, 
+    { "name" : "Justin David Katz", "party_code" : "NON", "votes" : "2348" }, 
+    { "name" : "Nancy L. Driggs", "party_code" : "NON", "votes" : "2317" }, 
+    { "name" : "Denise M. deMedeiros", "party_code" : "NON", "votes" : "2230" }, 
+    { "name" : "Joseph C. Perry, Jr.", "party_code" : "NON", "votes" : "2217" }, 
+    { "name" : "Patricia M. Hilton", "party_code" : "NON", "votes" : "2115" }, 
+    { "name" : "Robert D. Coulter", "party_code" : "NON", "votes" : "2020" }, 
+    { "name" : "Stephen T. Clarke", "party_code" : "NON", "votes" : "2003" }, 
+    { "name" : "John G. Edwards, V", "party_code" : "NON", "votes" : "1949" }, 
+    { "name" : "Kelly A. Levesque", "party_code" : "NON", "votes" : "1937" }, 
+    { "name" : "Richard A. Rom", "party_code" : "NON", "votes" : "1898" }, 
+    { "name" : "Raymond D. Fougere", "party_code" : "NON", "votes" : "1893" }, 
+    { "name" : "Randy J. Lebeau", "party_code" : "NON", "votes" : "1886" }, 
+    { "name" : "Joan B. Chabot", "party_code" : "NON", "votes" : "1811" }, 
+    { "name" : "David Perry", "party_code" : "NON", "votes" : "1788" }, 
+    { "name" : "David J. Paull", "party_code" : "NON", "votes" : "1596" }, 
+    { "name" : "Michael S. Burk", "party_code" : "NON", "votes" : "1472" }, 
+    { "name" : "William C. McLaughlin", "party_code" : "NON", "votes" : "992" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "105" } ] },
+  { "name" : "Non-Partisan Town Clerk TOWN OF TIVERTON", "contest_number" : "620", "total_votes" : "5219", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Nancy L. Mello", "party_code" : "NON", "votes" : "3567" }, 
+    { "name" : "Lori A. Roy", "party_code" : "NON", "votes" : "1634" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "18" } ] },
+  { "name" : "Judge Of Probate TOWN OF TIVERTON", "contest_number" : "621", "total_votes" : "4476", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Richard P. D&#39;Addario", "party_code" : "DEM", "votes" : "4383" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "93" } ] },
+  { "name" : "Non-Partisan School Committee TOWN OF TIVERTON", "contest_number" : "622", "total_votes" : "8053", "votes_allowed" : "2", "candidates" : [
+    { "name" : "Elaine D. Pavao", "party_code" : "NON", "votes" : "2997" }, 
+    { "name" : "Gloria C. Crist", "party_code" : "NON", "votes" : "2464" }, 
+    { "name" : "Deborah A. Pallasch", "party_code" : "NON", "votes" : "2118" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "474" } ] },
+  { "name" : "Non-Partisan Budget Committee TOWN OF TIVERTON", "contest_number" : "623", "total_votes" : "25830", "votes_allowed" : "6", "candidates" : [
+    { "name" : "Deborah G. Janick", "party_code" : "NON", "votes" : "2677" }, 
+    { "name" : "Joseph R. Sousa", "party_code" : "NON", "votes" : "2551" }, 
+    { "name" : "Jeffrey E. Caron", "party_code" : "NON", "votes" : "2551" }, 
+    { "name" : "Thomas B. Haley", "party_code" : "NON", "votes" : "2515" }, 
+    { "name" : "Jennifer L. Joslyn", "party_code" : "NON", "votes" : "2505" }, 
+    { "name" : "Sheri M. Aakre", "party_code" : "NON", "votes" : "2503" }, 
+    { "name" : "Justin W. LaCroix", "party_code" : "NON", "votes" : "2457" }, 
+    { "name" : "Michael C. DeCotis", "party_code" : "NON", "votes" : "2205" }, 
+    { "name" : "Thor D. Aakre", "party_code" : "NON", "votes" : "1990" }, 
+    { "name" : "Alexander J. Cote", "party_code" : "NON", "votes" : "1977" }, 
+    { "name" : "Stuart W. Gilfillen", "party_code" : "NON", "votes" : "1840" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "59" } ] },
+  { "name" : "Town Sergeant TOWN OF TIVERTON", "contest_number" : "624", "total_votes" : "310", "votes_allowed" : "1", "candidates" : [
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "310" } ] },
+  { "name" : "1. RHODE ISLAND SCHOOL BUILDINGS - $250,000,000", "contest_number" : "656", "total_votes" : "6274", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "4311" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1963" } ] },
+  { "name" : "2. HIGHER EDUCATION FACILITIES - $70,000,000", "contest_number" : "657", "total_votes" : "6198", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3114" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "3084" } ] },
+  { "name" : "3. GREEN ECONOMY AND CLEAN WATER - $47,300,000", "contest_number" : "658", "total_votes" : "6195", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "4364" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1831" } ] },
+  { "name" : "4. VACANCY OF ELECTED POSITIONS", "contest_number" : "721", "total_votes" : "6070", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "3190" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2880" } ] },
+  { "name" : "5. ADVOCACY BY TOWN OFFICIALS TOWN OF TIVERTON", "contest_number" : "722", "total_votes" : "6172", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3574" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2598" } ] },
+  { "name" : "6. CHARTER COMPLAINTS TOWN OF TIVERTON", "contest_number" : "723", "total_votes" : "6156", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3107" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "3049" } ] },
+  { "name" : "7. TEMPORARY EMPLOYEES TOWN OF TIVERTON", "contest_number" : "724", "total_votes" : "6122", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3592" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2530" } ] },
+  { "name" : "8. NON-SUBSTANTIVE CHANGES TOWN OF TIVERTON", "contest_number" : "725", "total_votes" : "6108", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "3429" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2679" } ] },
+  { "name" : "9. BOARD MEMBERSHIP TOWN OF TIVERTON", "contest_number" : "726", "total_votes" : "6140", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3448" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2692" } ] },
+  { "name" : "10. CASINO GAMING REVENUE TOWN OF TIVERTON", "contest_number" : "727", "total_votes" : "6252", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3133" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "3119" } ] },
+  { "name" : "11. FINANCIAL TOWN REFERENDUM TOWN OF TIVERTON", "contest_number" : "728", "total_votes" : "6075", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3084" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2991" }
+  ]}
+]}

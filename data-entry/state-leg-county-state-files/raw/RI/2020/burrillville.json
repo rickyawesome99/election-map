@@ -1,0 +1,48 @@
+{ "election_name" : "General Election", "election_date" : "November 3, 2020", "last_updated" : "November 24, 2020 02:34 PM", "precinct_count" : "7", "precincts_reporting" : "7", "contests" : [
+  { "name" : "Presidential Electors For:", "contest_number" : "301", "total_votes" : "8538", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Donald J. Trump", "party_code" : "REP", "votes" : "4906" }, 
+    { "name" : "Joseph R. Biden", "party_code" : "DEM", "votes" : "3434" }, 
+    { "name" : "Jo Jorgensen", "party_code" : "Lib", "votes" : "126" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "37" }, 
+    { "name" : "Gloria La Riva", "party_code" : "S&L", "votes" : "15" }, 
+    { "name" : "Roque &quot;Rocky&quot; De La Fuente", "party_code" : "All", "votes" : "13" }, 
+    { "name" : "Brian Carroll", "party_code" : "AS", "votes" : "7" } ] },
+  { "name" : "Senator in Congress", "contest_number" : "302", "total_votes" : "8189", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Allen R. Waters", "party_code" : "REP", "votes" : "4299" }, 
+    { "name" : "John F. Reed", "party_code" : "DEM", "votes" : "3876" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "14" } ] },
+  { "name" : "Representative in Congress District 2", "contest_number" : "304", "total_votes" : "8180", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Robert B. Lancia", "party_code" : "REP", "votes" : "4478" }, 
+    { "name" : "James R. Langevin", "party_code" : "DEM", "votes" : "3690" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "12" } ] },
+  { "name" : "Senator in General Assembly District 23", "contest_number" : "327", "total_votes" : "8229", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Jessica de la Cruz", "party_code" : "REP", "votes" : "5568" }, 
+    { "name" : "Paul A. Roselli", "party_code" : "DEM", "votes" : "2597" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "64" } ] },
+  { "name" : "Representative in General Assembly District 47", "contest_number" : "389", "total_votes" : "5759", "votes_allowed" : "1", "candidates" : [
+    { "name" : "David J. Place", "party_code" : "REP", "votes" : "5521" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "238" } ] },
+  { "name" : "Representative in General Assembly District 48", "contest_number" : "390", "total_votes" : "1111", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Brian C. Newberry", "party_code" : "REP", "votes" : "1079" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "32" } ] },
+  { "name" : "Town Council TOWN OF BURRILLVILLE", "contest_number" : "425", "total_votes" : "20748", "votes_allowed" : "3", "candidates" : [
+    { "name" : "Raymond J. Trinque", "party_code" : "REP", "votes" : "4239" }, 
+    { "name" : "Justin P. Batalon", "party_code" : "REP", "votes" : "4018" }, 
+    { "name" : "Jeremy P. Bailey", "party_code" : "DEM", "votes" : "3819" }, 
+    { "name" : "Mary Gauvin", "party_code" : "DEM", "votes" : "2919" }, 
+    { "name" : "Michael S. Puyana", "party_code" : "REP", "votes" : "2883" }, 
+    { "name" : "Matthew J. Zanni", "party_code" : "DEM", "votes" : "2819" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "51" } ] },
+  { "name" : "Non-Partisan School Committee TOWN OF BURRILLVILLE", "contest_number" : "426", "total_votes" : "15011", "votes_allowed" : "3", "candidates" : [
+    { "name" : "Dorothy A. Cardon", "party_code" : "NON", "votes" : "5532" }, 
+    { "name" : "Victor Bevilacqua, Jr.", "party_code" : "NON", "votes" : "4657" }, 
+    { "name" : "Sean M. Bouzan", "party_code" : "NON", "votes" : "4652" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "170" } ] },
+  { "name" : "1. CHANGING THE OFFICIAL NAME OF THE STATE", "contest_number" : "624", "total_votes" : "7974", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "5074" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2900" } ] },
+  { "name" : "2. SCHOOLS/SCHOOL FACILITIES $7,000,000 BONDS AND NOTES", "contest_number" : "638", "total_votes" : "7905", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "5730" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2175" }
+  ]}
+]}

@@ -1,0 +1,90 @@
+{ "election_name" : "General Election", "election_date" : "November 08, 2022", "last_updated" : "November 22, 2022 02:54 PM", "precinct_count" : "12", "precincts_reporting" : "12", "contests" : [
+  { "name" : "Representative in Congress District 1", "contest_number" : "1", "total_votes" : "7963", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM David N. Cicilline", "party_code" : "DEM", "votes" : "4307" }, 
+    { "name" : "REP Allen R. Waters", "party_code" : "REP", "votes" : "3638" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "18" } ] },
+  { "name" : "Governor", "contest_number" : "3", "total_votes" : "8012", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Daniel J. McKee", "party_code" : "DEM", "votes" : "4007" }, 
+    { "name" : "REP Ashley Marie Kalus", "party_code" : "REP", "votes" : "3677" }, 
+    { "name" : "Ind Zachary Baker Hurwitz", "party_code" : "Ind", "votes" : "130" }, 
+    { "name" : "Ind Paul A. Rianna, Jr.", "party_code" : "Ind", "votes" : "112" }, 
+    { "name" : "Lib Elijah J. Gizzarelli", "party_code" : "Lib", "votes" : "67" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "19" } ] },
+  { "name" : "Lieutenant Governor", "contest_number" : "4", "total_votes" : "7833", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Sabina Matos", "party_code" : "DEM", "votes" : "3703" }, 
+    { "name" : "REP Aaron C. Guckian", "party_code" : "REP", "votes" : "3662" }, 
+    { "name" : "Ind Ross K. McCurdy", "party_code" : "Ind", "votes" : "453" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "15" } ] },
+  { "name" : "Secretary of State", "contest_number" : "5", "total_votes" : "7735", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Gregg Amore", "party_code" : "DEM", "votes" : "4111" }, 
+    { "name" : "REP Pat V. Cortellessa", "party_code" : "REP", "votes" : "3607" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "17" } ] },
+  { "name" : "Attorney General", "contest_number" : "6", "total_votes" : "7826", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Peter F. Neronha", "party_code" : "DEM", "votes" : "4324" }, 
+    { "name" : "REP Charles C. Calenda", "party_code" : "REP", "votes" : "3491" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "11" } ] },
+  { "name" : "General Treasurer", "contest_number" : "7", "total_votes" : "7788", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM James A. Diossa", "party_code" : "DEM", "votes" : "4078" }, 
+    { "name" : "REP James L. Lathrop", "party_code" : "REP", "votes" : "3697" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "13" } ] },
+  { "name" : "Senator in General Assembly District 20", "contest_number" : "27", "total_votes" : "3818", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Roger A. Picard", "party_code" : "DEM", "votes" : "2382" }, 
+    { "name" : "REP Jonathan Matthew Resendes", "party_code" : "REP", "votes" : "1425" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "11" } ] },
+  { "name" : "Senator in General Assembly District 24", "contest_number" : "31", "total_votes" : "4045", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Melissa A. Murray", "party_code" : "DEM", "votes" : "2302" }, 
+    { "name" : "REP Craig J. Lacouture", "party_code" : "REP", "votes" : "1729" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "14" } ] },
+  { "name" : "Representative in General Assembly District 49", "contest_number" : "94", "total_votes" : "2044", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Ind Jon D. Brien", "party_code" : "Ind", "votes" : "1044" }, 
+    { "name" : "DEM Glenn F. Dusablon", "party_code" : "DEM", "votes" : "988" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "12" } ] },
+  { "name" : "Representative in General Assembly District 50", "contest_number" : "95", "total_votes" : "2339", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Stephen M. Casey", "party_code" : "DEM", "votes" : "2188" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "151" } ] },
+  { "name" : "Representative in General Assembly District 51", "contest_number" : "96", "total_votes" : "2290", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Robert D. Phillips", "party_code" : "DEM", "votes" : "2165" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "125" } ] },
+  { "name" : "Non-Partisan Mayor City of Woonsocket", "contest_number" : "343", "total_votes" : "6748", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Lisa Baldelli-Hunt", "party_code" : "NON", "votes" : "5145" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "1603" } ] },
+  { "name" : "Non-Partisan City Council City of Woonsocket", "contest_number" : "344", "total_votes" : "40481", "votes_allowed" : "7", "candidates" : [
+    { "name" : "Valerie Gonzalez", "party_code" : "NON", "votes" : "4242" }, 
+    { "name" : "Scott McGee", "party_code" : "NON", "votes" : "4053" }, 
+    { "name" : "Christopher A. Beauchamp", "party_code" : "NON", "votes" : "3885" }, 
+    { "name" : "David M. Soucy", "party_code" : "NON", "votes" : "3689" }, 
+    { "name" : "Garrett S. Mancieri", "party_code" : "NON", "votes" : "3613" }, 
+    { "name" : "Brian J. Thompson", "party_code" : "NON", "votes" : "3225" }, 
+    { "name" : "John F. Ward", "party_code" : "NON", "votes" : "3181" }, 
+    { "name" : "Daniel M. Gendron", "party_code" : "NON", "votes" : "2934" }, 
+    { "name" : "Benjamin L. Shatraw", "party_code" : "NON", "votes" : "2886" }, 
+    { "name" : "James C. Cournoyer", "party_code" : "NON", "votes" : "2834" }, 
+    { "name" : "Roger G. Jalette, Sr.", "party_code" : "NON", "votes" : "2694" }, 
+    { "name" : "Shannon Steven Ross", "party_code" : "NON", "votes" : "1586" }, 
+    { "name" : "Michael E. Disney", "party_code" : "NON", "votes" : "1150" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "509" } ] },
+  { "name" : "Non-Partisan School Committee City of Woonsocket", "contest_number" : "345", "total_votes" : "23105", "votes_allowed" : "5", "candidates" : [
+    { "name" : "Paul A. Bourget", "party_code" : "NON", "votes" : "4227" }, 
+    { "name" : "Lynn B. Kapiskas", "party_code" : "NON", "votes" : "4146" }, 
+    { "name" : "Amie Lynn Costa", "party_code" : "NON", "votes" : "4047" }, 
+    { "name" : "Donald G. Burke", "party_code" : "NON", "votes" : "3803" }, 
+    { "name" : "Alan M. LeClaire", "party_code" : "NON", "votes" : "3524" }, 
+    { "name" : "Michelle Marie Sztabor", "party_code" : "NON", "votes" : "3173" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "185" } ] },
+  { "name" : "1. URI NARRAGANSETT BAY CAMPUS - $100,000,000", "contest_number" : "346", "total_votes" : "7586", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "3813" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3773" } ] },
+  { "name" : "2. RHODE ISLAND SCHOOL BUILDINGS - $250,000,000", "contest_number" : "347", "total_votes" : "7588", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "5367" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2221" } ] },
+  { "name" : "3. GREEN ECONOMY BONDS - $50,000,000", "contest_number" : "348", "total_votes" : "7336", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "4356" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2980" } ] },
+  { "name" : "4. APPOINTMENT OF THE CITY SOLICITOR", "contest_number" : "519", "total_votes" : "7394", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3853" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "3541" } ] },
+  { "name" : "5. RELATING TO CANNABIS ESTABLISHMENTS AND PUBLIC USE", "contest_number" : "520", "total_votes" : "7446", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "4614" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2832" }
+  ]}
+]}

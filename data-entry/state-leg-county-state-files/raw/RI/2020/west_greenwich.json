@@ -1,0 +1,56 @@
+{ "election_name" : "General Election", "election_date" : "November 3, 2020", "last_updated" : "November 24, 2020 02:34 PM", "precinct_count" : "5", "precincts_reporting" : "5", "contests" : [
+  { "name" : "Presidential Electors For:", "contest_number" : "301", "total_votes" : "4000", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Donald J. Trump", "party_code" : "REP", "votes" : "2242" }, 
+    { "name" : "Joseph R. Biden", "party_code" : "DEM", "votes" : "1693" }, 
+    { "name" : "Jo Jorgensen", "party_code" : "Lib", "votes" : "41" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "13" }, 
+    { "name" : "Roque &quot;Rocky&quot; De La Fuente", "party_code" : "All", "votes" : "6" }, 
+    { "name" : "Brian Carroll", "party_code" : "AS", "votes" : "3" }, 
+    { "name" : "Gloria La Riva", "party_code" : "S&L", "votes" : "2" } ] },
+  { "name" : "Senator in Congress", "contest_number" : "302", "total_votes" : "3867", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Allen R. Waters", "party_code" : "REP", "votes" : "1958" }, 
+    { "name" : "John F. Reed", "party_code" : "DEM", "votes" : "1906" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "3" } ] },
+  { "name" : "Representative in Congress District 2", "contest_number" : "304", "total_votes" : "3868", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Robert B. Lancia", "party_code" : "REP", "votes" : "2174" }, 
+    { "name" : "James R. Langevin", "party_code" : "DEM", "votes" : "1690" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "4" } ] },
+  { "name" : "Senator in General Assembly District 21", "contest_number" : "325", "total_votes" : "956", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Gordon E. Rogers", "party_code" : "REP", "votes" : "930" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "26" } ] },
+  { "name" : "Senator in General Assembly District 33", "contest_number" : "337", "total_votes" : "1426", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Leonidas P. Raptakis", "party_code" : "DEM", "votes" : "1344" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "82" } ] },
+  { "name" : "Senator in General Assembly District 34", "contest_number" : "338", "total_votes" : "782", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Elaine J. Morgan", "party_code" : "REP", "votes" : "517" }, 
+    { "name" : "Jennifer C. Douglas", "party_code" : "DEM", "votes" : "264" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "1" } ] },
+  { "name" : "Representative in General Assembly District 29", "contest_number" : "371", "total_votes" : "2393", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Sherry Roberts", "party_code" : "REP", "votes" : "2332" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "61" } ] },
+  { "name" : "Representative in General Assembly District 30", "contest_number" : "372", "total_votes" : "895", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Antonio Giarrusso", "party_code" : "REP", "votes" : "543" }, 
+    { "name" : "Justine A. Caldwell", "party_code" : "DEM", "votes" : "352" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "0" } ] },
+  { "name" : "Town Council TOWN OF WEST GREENWICH", "contest_number" : "613", "total_votes" : "12875", "votes_allowed" : "5", "candidates" : [
+    { "name" : "Mark D. Tourgee", "party_code" : "REP", "votes" : "2472" }, 
+    { "name" : "Mark D. Boyer", "party_code" : "REP", "votes" : "2287" }, 
+    { "name" : "Linda Rekas Sloan", "party_code" : "REP", "votes" : "2230" }, 
+    { "name" : "Thomas E. Mulcahey", "party_code" : "REP", "votes" : "2160" }, 
+    { "name" : "Lee K. Kissinger", "party_code" : "REP", "votes" : "2037" }, 
+    { "name" : "Kelly A. Stewart", "party_code" : "DEM", "votes" : "1620" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "69" } ] },
+  { "name" : "School Committee TOWN OF WEST GREENWICH", "contest_number" : "614", "total_votes" : "3020", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Andrea R. Munro", "party_code" : "Ind", "votes" : "2990" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "30" } ] },
+  { "name" : "Town Moderator TOWN OF WEST GREENWICH", "contest_number" : "615", "total_votes" : "3128", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Elaine M. Eccleston", "party_code" : "REP", "votes" : "3087" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "41" } ] },
+  { "name" : "Town Sergeant TOWN OF WEST GREENWICH", "contest_number" : "616", "total_votes" : "3124", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Gregory C. Coutcher", "party_code" : "REP", "votes" : "3078" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "46" } ] },
+  { "name" : "1. CHANGING THE OFFICIAL NAME OF THE STATE", "contest_number" : "624", "total_votes" : "3795", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2315" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1480" }
+  ]}
+]}

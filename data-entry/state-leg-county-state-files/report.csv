@@ -1,0 +1,76 @@
+state,year,races,taken,not_taken
+AL,2018,140,137,a major candidate's certified figure is no column's total: 3
+CA,2012,100,100,
+CA,2014,100,100,
+CA,2016,100,100,
+CA,2020,100,100,
+FL,2012,105,105,
+FL,2014,84,83,race not in the state file: 1
+FL,2016,103,103,
+FL,2018,104,104,
+FL,2020,115,115,
+FL,2022,100,100,
+ID,2012,105,100,race not in the state file: 5
+ID,2014,105,104,race not in the state file: 1
+ID,2016,105,105,
+ID,2018,105,104,race not in the state file: 1
+ID,2020,105,105,
+ID,2022,105,104,race not in the state file: 1
+IN,2016,125,22,a major candidate's certified figure is no column's total: 103
+IN,2018,125,125,
+IN,2022,125,124,a major candidate's certified figure is no column's total: 1
+IN,2024,125,125,
+KY,2016,119,119,
+KY,2020,119,119,
+LA,2019,92,92,
+LA,2023,76,76,
+MA,2012,200,32,race not in the state file: 168
+MA,2014,200,32,race not in the state file: 168
+MA,2016,200,31,race not in the state file: 168; a major candidate's certified figure is no column's total: 1
+MA,2018,200,32,race not in the state file: 168
+MA,2020,200,32,race not in the state file: 168
+MA,2022,200,198,a major candidate's certified figure is no column's total: 2
+ME,2016,186,186,
+ME,2022,186,186,
+ME,2024,186,178,a major candidate's certified figure is no column's total: 8
+MS,2019,174,173,race not in the state file: 1
+NC,2016,170,170,
+NC,2022,170,170,
+NJ,2019,40,36,a major candidate's certified figure is no column's total: 4
+NJ,2021,80,80,
+NJ,2023,80,80,
+NJ,2025,40,39,race not in the state file: 1
+NM,2012,112,108,race not in the state file: 2; a major candidate's certified figure is no column's total: 2
+NM,2024,112,111,a major candidate's certified figure is no column's total: 1
+RI,2014,113,113,
+RI,2016,113,112,a major candidate's certified figure is no column's total: 1
+RI,2018,113,113,
+RI,2020,113,113,
+RI,2022,113,113,
+RI,2024,115,112,race not in the state file: 2; a major candidate's certified figure is no column's total: 1
+SC,2016,170,169,a major candidate's certified figure is no column's total: 1
+SC,2022,124,123,a major candidate's certified figure is no column's total: 1
+TX,2012,181,181,
+TX,2014,165,165,
+TX,2016,166,166,
+TX,2018,164,163,race not in the state file: 1
+TX,2020,166,166,
+TX,2022,113,113,
+TX,2024,165,165,
+UT,2016,90,90,
+UT,2018,90,90,
+UT,2020,90,89,a major candidate's certified figure is no column's total: 1
+WA,2012,124,124,
+WA,2014,123,122,race not in the state file: 1
+WA,2016,124,124,
+WA,2018,123,123,
+WA,2020,123,123,
+WA,2022,122,122,
+WA,2024,74,74,
+NH,2012,204,204,
+NH,2014,204,204,
+NH,2016,204,204,
+NH,2018,204,204,
+NH,2020,204,204,
+NH,2022,203,203,
+NH,2024,203,203,

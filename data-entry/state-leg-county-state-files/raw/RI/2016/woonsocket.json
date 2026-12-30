@@ -1,0 +1,82 @@
+{ "election_name" : "General Election", "election_date" : "November 8, 2016", "last_updated" : "February 27, 2017 03:28 PM", "precinct_count" : "13", "precincts_reporting" : "13", "contests" : [
+  { "name" : "Presidential Electors For:", "contest_number" : "301", "total_votes" : "12691", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Hillary Clinton", "party_code" : "DEM", "votes" : "6346" }, 
+    { "name" : "Donald J. Trump", "party_code" : "REP", "votes" : "5442" }, 
+    { "name" : "Gary Johnson", "party_code" : "Lib", "votes" : "447" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "232" }, 
+    { "name" : "Jill Stein", "party_code" : "Grn", "votes" : "202" }, 
+    { "name" : "&quot;Rocky&quot; Roque  De La Fuente", "party_code" : "AMD", "votes" : "22" } ] },
+  { "name" : "Representative in Congress District 1", "contest_number" : "302", "total_votes" : "11269", "votes_allowed" : "1", "candidates" : [
+    { "name" : "David N. Cicilline", "party_code" : "DEM", "votes" : "7174" }, 
+    { "name" : "Harold Russell Taub", "party_code" : "REP", "votes" : "4059" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "36" } ] },
+  { "name" : "Senator in General Assembly District 20", "contest_number" : "323", "total_votes" : "4516", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Roger A. Picard", "party_code" : "DEM", "votes" : "4402" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "114" } ] },
+  { "name" : "Senator in General Assembly District 24", "contest_number" : "327", "total_votes" : "5285", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Marc A. Cote", "party_code" : "DEM", "votes" : "5165" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "120" } ] },
+  { "name" : "Representative in General Assembly District 49", "contest_number" : "390", "total_votes" : "2740", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Michael A. Morin", "party_code" : "DEM", "votes" : "2675" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "65" } ] },
+  { "name" : "Representative in General Assembly District 50", "contest_number" : "391", "total_votes" : "3352", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Stephen M. Casey", "party_code" : "DEM", "votes" : "3257" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "95" } ] },
+  { "name" : "Representative in General Assembly District 51", "contest_number" : "392", "total_votes" : "3228", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Robert D. Phillips", "party_code" : "DEM", "votes" : "3150" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "78" } ] },
+  { "name" : "Non-Partisan Mayor City of Woonsocket", "contest_number" : "633", "total_votes" : "11817", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Lisa Baldelli-Hunt", "party_code" : "NON", "votes" : "7885" }, 
+    { "name" : "Roger G. Jalette, Sr.", "party_code" : "NON", "votes" : "3842" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "90" } ] },
+  { "name" : "Non-Partisan City Council City of Woonsocket", "contest_number" : "634", "total_votes" : "57288", "votes_allowed" : "7", "candidates" : [
+    { "name" : "Melissa A. Murray", "party_code" : "NON", "votes" : "5357" }, 
+    { "name" : "Christopher A. Beauchamp", "party_code" : "NON", "votes" : "5047" }, 
+    { "name" : "Denise D. Sierra", "party_code" : "NON", "votes" : "4911" }, 
+    { "name" : "Jon D. Brien", "party_code" : "NON", "votes" : "4725" }, 
+    { "name" : "Daniel M. Gendron", "party_code" : "NON", "votes" : "4649" }, 
+    { "name" : "Richard J. Fagnant", "party_code" : "NON", "votes" : "4410" }, 
+    { "name" : "James C. Cournoyer", "party_code" : "NON", "votes" : "4163" }, 
+    { "name" : "Albert G. Brien", "party_code" : "NON", "votes" : "4057" }, 
+    { "name" : "J. Michel Martineau", "party_code" : "NON", "votes" : "3778" }, 
+    { "name" : "Kenneth A. Finlay", "party_code" : "NON", "votes" : "3620" }, 
+    { "name" : "Scott A. Maclennan", "party_code" : "NON", "votes" : "3257" }, 
+    { "name" : "Philip E. Labrecque", "party_code" : "NON", "votes" : "3041" }, 
+    { "name" : "Garrett S. Mancieri", "party_code" : "NON", "votes" : "3015" }, 
+    { "name" : "Eric R. Cartier", "party_code" : "NON", "votes" : "3007" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "251" } ] },
+  { "name" : "1. STATE CONSTITUTIONAL APPROVAL", "contest_number" : "635", "total_votes" : "11352", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "7756" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3596" } ] },
+  { "name" : "2. AMENDMENT TO THE CONSTITUTION OF THE STATE", "contest_number" : "636", "total_votes" : "10756", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "7934" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2822" } ] },
+  { "name" : "3. VETERANS HOME BONDS - $27,000,000", "contest_number" : "638", "total_votes" : "11289", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "9334" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1955" } ] },
+  { "name" : "4. LEVERAGING HIGHER EDUCATION TO CREATE JOBS", "contest_number" : "639", "total_votes" : "10986", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "6003" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "4983" } ] },
+  { "name" : "5. PORT INFRASTRUCTURE BONDS - $70,000,000", "contest_number" : "640", "total_votes" : "10789", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "6400" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "4389" } ] },
+  { "name" : "6. GREEN ECONOMY BONDS - $35,000,000", "contest_number" : "641", "total_votes" : "10868", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "7124" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3744" } ] },
+  { "name" : "7. HOUSING OPPORTUNITY BONDS - $50,000,000", "contest_number" : "642", "total_votes" : "10938", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "6105" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "4833" } ] },
+  { "name" : "8. BUDGET AND FINANCE", "contest_number" : "779", "total_votes" : "10797", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "8919" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1878" } ] },
+  { "name" : "9. COMMITTEES", "contest_number" : "780", "total_votes" : "10471", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "7987" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2484" } ] },
+  { "name" : "10. TIME, PLACE OF REGULAR MEETINGS", "contest_number" : "781", "total_votes" : "10578", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "8792" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1786" } ] },
+  { "name" : "11. BUDGET RESERVE ACCOUNT", "contest_number" : "782", "total_votes" : "10499", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "7674" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2825" }
+  ]}
+]}

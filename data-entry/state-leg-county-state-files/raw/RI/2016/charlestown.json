@@ -1,0 +1,73 @@
+{ "election_name" : "General Election", "election_date" : "November 8, 2016", "last_updated" : "February 27, 2017 03:28 PM", "precinct_count" : "5", "precincts_reporting" : "5", "contests" : [
+  { "name" : "Presidential Electors For:", "contest_number" : "301", "total_votes" : "4443", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Hillary Clinton", "party_code" : "DEM", "votes" : "2207" }, 
+    { "name" : "Donald J. Trump", "party_code" : "REP", "votes" : "1906" }, 
+    { "name" : "Gary Johnson", "party_code" : "Lib", "votes" : "183" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "86" }, 
+    { "name" : "Jill Stein", "party_code" : "Grn", "votes" : "56" }, 
+    { "name" : "&quot;Rocky&quot; Roque  De La Fuente", "party_code" : "AMD", "votes" : "5" } ] },
+  { "name" : "Representative in Congress District 2", "contest_number" : "303", "total_votes" : "4151", "votes_allowed" : "1", "candidates" : [
+    { "name" : "James R. Langevin", "party_code" : "DEM", "votes" : "2232" }, 
+    { "name" : "Rhue R. Reis", "party_code" : "REP", "votes" : "1444" }, 
+    { "name" : "Jeffrey C. Johnson", "party_code" : "Ind", "votes" : "359" }, 
+    { "name" : "Salvatore G. Caiozzo", "party_code" : "Ind", "votes" : "112" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "4" } ] },
+  { "name" : "Senator in General Assembly District 34", "contest_number" : "337", "total_votes" : "2306", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Catherine Cool Rumsey", "party_code" : "DEM", "votes" : "1200" }, 
+    { "name" : "Elaine J. Morgan", "party_code" : "REP", "votes" : "1104" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "2" } ] },
+  { "name" : "Senator in General Assembly District 38", "contest_number" : "341", "total_votes" : "1460", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Dennis L. Algiere", "party_code" : "REP", "votes" : "1414" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "46" } ] },
+  { "name" : "Representative in General Assembly District 36", "contest_number" : "377", "total_votes" : "3594", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Blake A. Filippi", "party_code" : "Ind", "votes" : "3545" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "49" } ] },
+  { "name" : "Town Moderator Town of Charlestown", "contest_number" : "433", "total_votes" : "3240", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Leone D. Mainelli", "party_code" : "Ind", "votes" : "3205" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "35" } ] },
+  { "name" : "Town Council Town of Charlestown", "contest_number" : "434", "total_votes" : "14767", "votes_allowed" : "5", "candidates" : [
+    { "name" : "Virginia Lee", "party_code" : "Ind", "votes" : "2637" }, 
+    { "name" : "Denise L. Rhodes", "party_code" : "Ind", "votes" : "2574" }, 
+    { "name" : "Julie A. Carroccia", "party_code" : "Ind", "votes" : "2524" }, 
+    { "name" : "Steven J. Williams", "party_code" : "Ind", "votes" : "2513" }, 
+    { "name" : "Bonnita B. Van Slyke", "party_code" : "Ind", "votes" : "2427" }, 
+    { "name" : "Robert L. Malin", "party_code" : "DEM", "votes" : "1986" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "106" } ] },
+  { "name" : "Chariho School Committee Town of Charlestown", "contest_number" : "435", "total_votes" : "3227", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Stephen M. Huzyk", "party_code" : "Ind", "votes" : "3184" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "43" } ] },
+  { "name" : "Non-Partisan Planning Commission Town of Charlestown", "contest_number" : "436", "total_votes" : "9939", "votes_allowed" : "4", "candidates" : [
+    { "name" : "Lewis E. Johnson", "party_code" : "NON", "votes" : "2633" }, 
+    { "name" : "Sherry D. Krupka", "party_code" : "NON", "votes" : "2451" }, 
+    { "name" : "Erin P. Russell", "party_code" : "NON", "votes" : "2435" }, 
+    { "name" : "Frances M. Topping", "party_code" : "NON", "votes" : "2355" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "65" } ] },
+  { "name" : "1. STATE CONSTITUTIONAL APPROVAL", "contest_number" : "635", "total_votes" : "4197", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2435" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1762" } ] },
+  { "name" : "2. AMENDMENT TO THE CONSTITUTION OF THE STATE", "contest_number" : "636", "total_votes" : "4023", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "3119" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "904" } ] },
+  { "name" : "3. VETERANS HOME BONDS - $27,000,000", "contest_number" : "638", "total_votes" : "4187", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "3504" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "683" } ] },
+  { "name" : "4. LEVERAGING HIGHER EDUCATION TO CREATE JOBS", "contest_number" : "639", "total_votes" : "4114", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2303" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1811" } ] },
+  { "name" : "5. PORT INFRASTRUCTURE BONDS - $70,000,000", "contest_number" : "640", "total_votes" : "4009", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2505" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1504" } ] },
+  { "name" : "6. GREEN ECONOMY BONDS - $35,000,000", "contest_number" : "641", "total_votes" : "4095", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2627" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1468" } ] },
+  { "name" : "7. HOUSING OPPORTUNITY BONDS - $50,000,000", "contest_number" : "642", "total_votes" : "4037", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2074" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1963" } ] },
+  { "name" : "8. AMENDMENT TO THE CHARLESTOWN TOWN CHARTER", "contest_number" : "652", "total_votes" : "4110", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2897" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1213" } ] },
+  { "name" : "9. CHARIHO REGIONAL SCHOOL DISTRICT BONDS", "contest_number" : "653", "total_votes" : "4129", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2697" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1432" }
+  ]}
+]}

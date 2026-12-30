@@ -1,0 +1,161 @@
+{ "election_name" : "General Election", "election_date" : "November 6, 2018", "last_updated" : "November 19, 2018 03:04 PM", "precinct_count" : "13", "precincts_reporting" : "13", "contests" : [
+  { "name" : "Senator in Congress", "contest_number" : "301", "total_votes" : "13984", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Sheldon Whitehouse", "party_code" : "DEM", "votes" : "8050" }, 
+    { "name" : "Robert G. Flanders, Jr.", "party_code" : "REP", "votes" : "5907" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "27" } ] },
+  { "name" : "Representative in Congress District 1", "contest_number" : "302", "total_votes" : "13867", "votes_allowed" : "1", "candidates" : [
+    { "name" : "David N. Cicilline", "party_code" : "DEM", "votes" : "8017" }, 
+    { "name" : "Patrick J. Donovan", "party_code" : "REP", "votes" : "5829" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "21" } ] },
+  { "name" : "Governor", "contest_number" : "304", "total_votes" : "13993", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Gina M. Raimondo", "party_code" : "DEM", "votes" : "7033" }, 
+    { "name" : "Allan W. Fung", "party_code" : "REP", "votes" : "5349" }, 
+    { "name" : "Joseph A. Trillo", "party_code" : "Ind", "votes" : "688" }, 
+    { "name" : "William H. Gilbert", "party_code" : "MOD", "votes" : "455" }, 
+    { "name" : "Luis Daniel Munoz", "party_code" : "Ind", "votes" : "290" }, 
+    { "name" : "Anne Armstrong", "party_code" : "Com", "votes" : "137" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "41" } ] },
+  { "name" : "Lieutenant Governor", "contest_number" : "305", "total_votes" : "13782", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Daniel J. McKee", "party_code" : "DEM", "votes" : "8626" }, 
+    { "name" : "Paul E. Pence", "party_code" : "REP", "votes" : "3805" }, 
+    { "name" : "Joel J. Hellmann", "party_code" : "MOD", "votes" : "606" }, 
+    { "name" : "Jonathan J. Riccitelli", "party_code" : "Ind", "votes" : "397" }, 
+    { "name" : "Ross K. McCurdy", "party_code" : "Ind", "votes" : "302" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "46" } ] },
+  { "name" : "Secretary of State", "contest_number" : "306", "total_votes" : "13596", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Nellie M. Gorbea", "party_code" : "DEM", "votes" : "8877" }, 
+    { "name" : "Pat V. Cortellessa", "party_code" : "REP", "votes" : "4705" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "14" } ] },
+  { "name" : "Attorney General", "contest_number" : "307", "total_votes" : "12620", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Peter F. Neronha", "party_code" : "DEM", "votes" : "10151" }, 
+    { "name" : "Alan Gordon", "party_code" : "Com", "votes" : "2339" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "130" } ] },
+  { "name" : "General Treasurer", "contest_number" : "308", "total_votes" : "13634", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Seth Magaziner", "party_code" : "DEM", "votes" : "8425" }, 
+    { "name" : "Michael G. Riley", "party_code" : "REP", "votes" : "5199" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "10" } ] },
+  { "name" : "Senator in General Assembly District 19", "contest_number" : "327", "total_votes" : "9959", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Ryan W. Pearson", "party_code" : "DEM", "votes" : "5865" }, 
+    { "name" : "Billy J. Charette", "party_code" : "REP", "votes" : "4084" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "10" } ] },
+  { "name" : "Senator in General Assembly District 20", "contest_number" : "328", "total_votes" : "3792", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Roger A. Picard", "party_code" : "DEM", "votes" : "2206" }, 
+    { "name" : "Michael A. Veri", "party_code" : "REP", "votes" : "1583" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "3" } ] },
+  { "name" : "Representative in General Assembly District 45", "contest_number" : "391", "total_votes" : "3111", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Mia A. Ackerman", "party_code" : "DEM", "votes" : "2952" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "159" } ] },
+  { "name" : "Representative in General Assembly District 51", "contest_number" : "397", "total_votes" : "296", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Robert D. Phillips", "party_code" : "DEM", "votes" : "190" }, 
+    { "name" : "Rufus R. Bailey, Jr.", "party_code" : "MOD", "votes" : "104" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "2" } ] },
+  { "name" : "Representative in General Assembly District 52", "contest_number" : "398", "total_votes" : "6542", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Alex D. Marszalkowski", "party_code" : "DEM", "votes" : "3853" }, 
+    { "name" : "Brandon Scott Bell", "party_code" : "REP", "votes" : "2685" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "4" } ] },
+  { "name" : "Representative in General Assembly District 57", "contest_number" : "403", "total_votes" : "2682", "votes_allowed" : "1", "candidates" : [
+    { "name" : "James N. McLaughlin", "party_code" : "DEM", "votes" : "2594" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "88" } ] },
+  { "name" : "Mayor TOWN OF CUMBERLAND", "contest_number" : "460", "total_votes" : "11653", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Jeffrey J. Mutter", "party_code" : "DEM", "votes" : "10897" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "756" } ] },
+  { "name" : "Town Council At-Large TOWN OF CUMBERLAND", "contest_number" : "461", "total_votes" : "20037", "votes_allowed" : "2", "candidates" : [
+    { "name" : "Michael L. Kinch", "party_code" : "DEM", "votes" : "7456" }, 
+    { "name" : "Peter J. Bradley", "party_code" : "DEM", "votes" : "7345" }, 
+    { "name" : "James E. Scullin", "party_code" : "Ind", "votes" : "5066" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "170" } ] },
+  { "name" : "Town Council Cumberland District 1", "contest_number" : "462", "total_votes" : "1987", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Stephanie M. Gemski", "party_code" : "DEM", "votes" : "965" }, 
+    { "name" : "James K. Metivier", "party_code" : "Ind", "votes" : "902" }, 
+    { "name" : "Adam Samir Khoury", "party_code" : "Ind", "votes" : "115" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "5" } ] },
+  { "name" : "Town Council Cumberland District 2", "contest_number" : "463", "total_votes" : "2439", "votes_allowed" : "1", "candidates" : [
+    { "name" : "E. Craig Dwyer", "party_code" : "DEM", "votes" : "2381" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "58" } ] },
+  { "name" : "Town Council Cumberland District 3", "contest_number" : "464", "total_votes" : "2134", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Lisa A. Beaulieu", "party_code" : "DEM", "votes" : "2062" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "72" } ] },
+  { "name" : "Town Council Cumberland District 4", "contest_number" : "465", "total_votes" : "2673", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Scott R. Schmitt", "party_code" : "REP", "votes" : "2586" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "87" } ] },
+  { "name" : "Town Council Cumberland District 5", "contest_number" : "466", "total_votes" : "2042", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Robert G. Shaw, Jr.", "party_code" : "DEM", "votes" : "1970" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "72" } ] },
+  { "name" : "Non-Partisan School Committee At-Large", "contest_number" : "467", "total_votes" : "17209", "votes_allowed" : "2", "candidates" : [
+    { "name" : "Paul DiModica", "party_code" : "NON", "votes" : "8566" }, 
+    { "name" : "Raymond Thomas Salvatore", "party_code" : "NON", "votes" : "8406" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "237" } ] },
+  { "name" : "Non-Partisan School Committee Cumberland District 1", "contest_number" : "468", "total_votes" : "1592", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Mark Fiorillo", "party_code" : "NON", "votes" : "1571" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "21" } ] },
+  { "name" : "Non-Partisan School Committee Cumberland District 2", "contest_number" : "469", "total_votes" : "2372", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Karen A. Freedman", "party_code" : "NON", "votes" : "2339" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "33" } ] },
+  { "name" : "Non-Partisan School Committee Cumberland District 3", "contest_number" : "470", "total_votes" : "2015", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Jennifer Renee Bernardo", "party_code" : "NON", "votes" : "1993" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "22" } ] },
+  { "name" : "Non-Partisan School Committee Cumberland District 4", "contest_number" : "471", "total_votes" : "2665", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Heidi A. Waters", "party_code" : "NON", "votes" : "2076" }, 
+    { "name" : "David S. Francazio", "party_code" : "NON", "votes" : "571" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "18" } ] },
+  { "name" : "Non-Partisan School Committee Cumberland District 5", "contest_number" : "472", "total_votes" : "1973", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Stephen F. Hess", "party_code" : "NON", "votes" : "1941" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "32" } ] },
+  { "name" : "Non-Partisan Fire Committee At-Large TOWN OF CUMBERLAND", "contest_number" : "473", "total_votes" : "18924", "votes_allowed" : "2", "candidates" : [
+    { "name" : "Dana L. Jones", "party_code" : "NON", "votes" : "5251" }, 
+    { "name" : "Paul W. Santoro", "party_code" : "NON", "votes" : "4746" }, 
+    { "name" : "Bruce A. Lemois", "party_code" : "NON", "votes" : "4675" }, 
+    { "name" : "Charles D. Wilk", "party_code" : "NON", "votes" : "4112" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "140" } ] },
+  { "name" : "Non-Partisan Fire Committee Cumberland District 1", "contest_number" : "474", "total_votes" : "169", "votes_allowed" : "1", "candidates" : [
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "169" } ] },
+  { "name" : "Non-Partisan Fire Committee Cumberland District 2", "contest_number" : "475", "total_votes" : "2294", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Timothy E. Hogan", "party_code" : "NON", "votes" : "2276" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "18" } ] },
+  { "name" : "Non-Partisan Fire Committee Cumberland District 3", "contest_number" : "476", "total_votes" : "1928", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Cynthia M. Ouellette", "party_code" : "NON", "votes" : "1904" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "24" } ] },
+  { "name" : "Non-Partisan Fire Committee Cumberland District 4", "contest_number" : "477", "total_votes" : "2345", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Phillip C. Koutsogiane", "party_code" : "NON", "votes" : "2311" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "34" } ] },
+  { "name" : "Non-Partisan Fire Committee Cumberland District 5", "contest_number" : "478", "total_votes" : "1911", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Vincent M. Picone", "party_code" : "NON", "votes" : "1879" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "32" } ] },
+  { "name" : "1. RHODE ISLAND SCHOOL BUILDINGS - $250,000,000", "contest_number" : "656", "total_votes" : "13276", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "10387" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2889" } ] },
+  { "name" : "2. HIGHER EDUCATION FACILITIES - $70,000,000", "contest_number" : "657", "total_votes" : "13120", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "7567" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "5553" } ] },
+  { "name" : "3. GREEN ECONOMY AND CLEAN WATER - $47,300,000", "contest_number" : "658", "total_votes" : "13165", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "10542" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2623" } ] },
+  { "name" : "4. STREET PAVEMENT IMPROVEMENTS TOWN OF CUMBERLAND", "contest_number" : "673", "total_votes" : "13342", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "11741" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1601" } ] },
+  { "name" : "5. CONSTRUCTION, REPAIR AND RENOVATION OF SCHOOLS", "contest_number" : "674", "total_votes" : "13316", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "10538" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2778" } ] },
+  { "name" : "6. TERM AND TERM LIMITS OF ELECTED OFFICIALS", "contest_number" : "675", "total_votes" : "12929", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "6695" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "6234" } ] },
+  { "name" : "7. TERM OF MAYORAL APPOINTMENTS TOWN OF CUMBERLAND", "contest_number" : "676", "total_votes" : "12599", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "8745" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3854" } ] },
+  { "name" : "8. NOTIFICATION AND APPROVAL OF MAYORAL APPOINTMENTS", "contest_number" : "677", "total_votes" : "12673", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "10489" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2184" } ] },
+  { "name" : "9. TERM OF CHIEF OF POLICE, RESCUE DIRECTOR AND WATER", "contest_number" : "678", "total_votes" : "12696", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "8538" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "4158" } ] },
+  { "name" : "10. HIRING LEGAL COUNSEL FOR THE TOWN", "contest_number" : "679", "total_votes" : "12436", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "7505" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "4931" } ] },
+  { "name" : "11. UPDATING OF DEPARTMENT OF RESCUE SERVICES", "contest_number" : "680", "total_votes" : "12814", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "10821" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1993" } ] },
+  { "name" : "12. MISCELLANEOUS AMENDMENTS TOWN OF CUMBERLAND", "contest_number" : "681", "total_votes" : "12502", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "9083" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3419" }
+  ]}
+]}

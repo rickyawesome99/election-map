@@ -1,0 +1,48 @@
+{ "election_name" : "General Election", "election_date" : "November 3, 2020", "last_updated" : "November 24, 2020 02:34 PM", "precinct_count" : "4", "precincts_reporting" : "4", "contests" : [
+  { "name" : "Presidential Electors For:", "contest_number" : "301", "total_votes" : "5926", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Joseph R. Biden", "party_code" : "DEM", "votes" : "3524" }, 
+    { "name" : "Donald J. Trump", "party_code" : "REP", "votes" : "2261" }, 
+    { "name" : "Jo Jorgensen", "party_code" : "Lib", "votes" : "74" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "38" }, 
+    { "name" : "Roque &quot;Rocky&quot; De La Fuente", "party_code" : "All", "votes" : "11" }, 
+    { "name" : "Brian Carroll", "party_code" : "AS", "votes" : "11" }, 
+    { "name" : "Gloria La Riva", "party_code" : "S&L", "votes" : "7" } ] },
+  { "name" : "Senator in Congress", "contest_number" : "302", "total_votes" : "5653", "votes_allowed" : "1", "candidates" : [
+    { "name" : "John F. Reed", "party_code" : "DEM", "votes" : "3816" }, 
+    { "name" : "Allen R. Waters", "party_code" : "REP", "votes" : "1827" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "10" } ] },
+  { "name" : "Representative in Congress District 1", "contest_number" : "303", "total_votes" : "5433", "votes_allowed" : "1", "candidates" : [
+    { "name" : "David N. Cicilline", "party_code" : "DEM", "votes" : "3624" }, 
+    { "name" : "Frederick Wysocki", "party_code" : "Ind", "votes" : "1031" }, 
+    { "name" : "Jeffrey Edward Lemire", "party_code" : "Ind", "votes" : "741" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "37" } ] },
+  { "name" : "Senator in General Assembly District 10", "contest_number" : "314", "total_votes" : "5698", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Walter S. Felag, Jr.", "party_code" : "DEM", "votes" : "3941" }, 
+    { "name" : "Mark W. Smiley", "party_code" : "REP", "votes" : "1747" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "10" } ] },
+  { "name" : "Representative in General Assembly District 67", "contest_number" : "409", "total_votes" : "2611", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Jason Knight", "party_code" : "DEM", "votes" : "2469" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "142" } ] },
+  { "name" : "Representative in General Assembly District 68", "contest_number" : "410", "total_votes" : "2145", "votes_allowed" : "1", "candidates" : [
+    { "name" : "June S. Speakman", "party_code" : "DEM", "votes" : "1315" }, 
+    { "name" : "William J. Hunt, Jr.", "party_code" : "Lib", "votes" : "819" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "11" } ] },
+  { "name" : "Town Council TOWN OF WARREN", "contest_number" : "597", "total_votes" : "6853", "votes_allowed" : "2", "candidates" : [
+    { "name" : "Steven P. Calenda", "party_code" : "Ind", "votes" : "3460" }, 
+    { "name" : "P. Brandt Heckert", "party_code" : "DEM", "votes" : "3270" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "123" } ] },
+  { "name" : "Non-Partisan Bristol/Warren Regional School Committee", "contest_number" : "598", "total_votes" : "8533", "votes_allowed" : "2", "candidates" : [
+    { "name" : "Tara Kee Thibaudeau", "party_code" : "NON", "votes" : "3311" }, 
+    { "name" : "Nichola C. Piper", "party_code" : "NON", "votes" : "2667" }, 
+    { "name" : "David Matheson", "party_code" : "NON", "votes" : "1796" }, 
+    { "name" : "Daryl W. Gould", "party_code" : "NON", "votes" : "696" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "63" } ] },
+  { "name" : "Non-Partisan Charter Review Commission TOWN OF WARREN", "contest_number" : "599", "total_votes" : "7214", "votes_allowed" : "9", "candidates" : [
+    { "name" : "Alexander Robert Galinelli", "party_code" : "NON", "votes" : "3519" }, 
+    { "name" : "John C. Bento", "party_code" : "NON", "votes" : "3193" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "502" } ] },
+  { "name" : "1. CHANGING THE OFFICIAL NAME OF THE STATE", "contest_number" : "624", "total_votes" : "5527", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2918" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2609" }
+  ]}
+]}

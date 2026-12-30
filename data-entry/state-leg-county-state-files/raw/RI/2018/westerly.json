@@ -1,0 +1,91 @@
+{ "election_name" : "General Election", "election_date" : "November 6, 2018", "last_updated" : "November 19, 2018 03:04 PM", "precinct_count" : "7", "precincts_reporting" : "7", "contests" : [
+  { "name" : "Senator in Congress", "contest_number" : "301", "total_votes" : "9086", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Sheldon Whitehouse", "party_code" : "DEM", "votes" : "5320" }, 
+    { "name" : "Robert G. Flanders, Jr.", "party_code" : "REP", "votes" : "3755" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "11" } ] },
+  { "name" : "Representative in Congress District 2", "contest_number" : "303", "total_votes" : "8974", "votes_allowed" : "1", "candidates" : [
+    { "name" : "James R. Langevin", "party_code" : "DEM", "votes" : "5725" }, 
+    { "name" : "Salvatore G. Caiozzo", "party_code" : "REP", "votes" : "3239" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "10" } ] },
+  { "name" : "Governor", "contest_number" : "304", "total_votes" : "9087", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Gina M. Raimondo", "party_code" : "DEM", "votes" : "5104" }, 
+    { "name" : "Allan W. Fung", "party_code" : "REP", "votes" : "3157" }, 
+    { "name" : "Joseph A. Trillo", "party_code" : "Ind", "votes" : "421" }, 
+    { "name" : "William H. Gilbert", "party_code" : "MOD", "votes" : "219" }, 
+    { "name" : "Luis Daniel Munoz", "party_code" : "Ind", "votes" : "94" }, 
+    { "name" : "Anne Armstrong", "party_code" : "Com", "votes" : "75" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "17" } ] },
+  { "name" : "Lieutenant Governor", "contest_number" : "305", "total_votes" : "8803", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Daniel J. McKee", "party_code" : "DEM", "votes" : "5124" }, 
+    { "name" : "Paul E. Pence", "party_code" : "REP", "votes" : "3025" }, 
+    { "name" : "Joel J. Hellmann", "party_code" : "MOD", "votes" : "249" }, 
+    { "name" : "Jonathan J. Riccitelli", "party_code" : "Ind", "votes" : "221" }, 
+    { "name" : "Ross K. McCurdy", "party_code" : "Ind", "votes" : "169" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "15" } ] },
+  { "name" : "Secretary of State", "contest_number" : "306", "total_votes" : "8802", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Nellie M. Gorbea", "party_code" : "DEM", "votes" : "5559" }, 
+    { "name" : "Pat V. Cortellessa", "party_code" : "REP", "votes" : "3236" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "7" } ] },
+  { "name" : "Attorney General", "contest_number" : "307", "total_votes" : "7981", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Peter F. Neronha", "party_code" : "DEM", "votes" : "6072" }, 
+    { "name" : "Alan Gordon", "party_code" : "Com", "votes" : "1808" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "101" } ] },
+  { "name" : "General Treasurer", "contest_number" : "308", "total_votes" : "8730", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Seth Magaziner", "party_code" : "DEM", "votes" : "5158" }, 
+    { "name" : "Michael G. Riley", "party_code" : "REP", "votes" : "3565" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "7" } ] },
+  { "name" : "Senator in General Assembly District 38", "contest_number" : "346", "total_votes" : "7508", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Dennis L. Algiere", "party_code" : "REP", "votes" : "7242" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "266" } ] },
+  { "name" : "Representative in General Assembly District 36", "contest_number" : "382", "total_votes" : "501", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Blake A. Filippi", "party_code" : "REP", "votes" : "482" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "19" } ] },
+  { "name" : "Representative in General Assembly District 37", "contest_number" : "383", "total_votes" : "5001", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Samuel A. Azzinaro", "party_code" : "DEM", "votes" : "4855" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "146" } ] },
+  { "name" : "Representative in General Assembly District 38", "contest_number" : "384", "total_votes" : "2246", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Brian Patrick Kennedy", "party_code" : "DEM", "votes" : "1447" }, 
+    { "name" : "Michael James Geary", "party_code" : "Ind", "votes" : "792" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "7" } ] },
+  { "name" : "Town Council TOWN OF WESTERLY", "contest_number" : "640", "total_votes" : "45966", "votes_allowed" : "7", "candidates" : [
+    { "name" : "Sharon E. Ahern", "party_code" : "Ind", "votes" : "5047" }, 
+    { "name" : "Caswell Cooke, Jr.", "party_code" : "Ind", "votes" : "4975" }, 
+    { "name" : "Christopher A. Duhamel", "party_code" : "DEM", "votes" : "4778" }, 
+    { "name" : "Suzanne K. Giorno", "party_code" : "DEM", "votes" : "4623" }, 
+    { "name" : "Karen A. Cioffi", "party_code" : "Ind", "votes" : "4298" }, 
+    { "name" : "William J. Aiello", "party_code" : "DEM", "votes" : "4195" }, 
+    { "name" : "Brian H. McCuin", "party_code" : "DEM", "votes" : "4077" }, 
+    { "name" : "Louis P. Sposato, Jr.", "party_code" : "Ind", "votes" : "3986" }, 
+    { "name" : "Philip M. Overton", "party_code" : "REP", "votes" : "3934" }, 
+    { "name" : "Mario P. Celico", "party_code" : "REP", "votes" : "3015" }, 
+    { "name" : "Thomas E. Northup, Jr.", "party_code" : "REP", "votes" : "2875" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "163" } ] },
+  { "name" : "School Committee TOWN OF WESTERLY", "contest_number" : "641", "total_votes" : "19675", "votes_allowed" : "3", "candidates" : [
+    { "name" : "Mary Adams", "party_code" : "Ind", "votes" : "5148" }, 
+    { "name" : "Marianne A. Nardone", "party_code" : "REP", "votes" : "4871" }, 
+    { "name" : "Patricia A. Panciera", "party_code" : "DEM", "votes" : "4808" }, 
+    { "name" : "Diana L. Serra", "party_code" : "DEM", "votes" : "4625" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "223" } ] },
+  { "name" : "1. RHODE ISLAND SCHOOL BUILDINGS - $250,000,000", "contest_number" : "656", "total_votes" : "8706", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "6492" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2214" } ] },
+  { "name" : "2. HIGHER EDUCATION FACILITIES - $70,000,000", "contest_number" : "657", "total_votes" : "8608", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "5064" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3544" } ] },
+  { "name" : "3. GREEN ECONOMY AND CLEAN WATER - $47,300,000", "contest_number" : "658", "total_votes" : "8636", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "6655" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1981" } ] },
+  { "name" : "4. AUTHORIZING ISSUANCE OF BONDS AND NOTES  IN AN", "contest_number" : "734", "total_votes" : "8600", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "6727" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1873" } ] },
+  { "name" : "5. COUNCIL VACANCY TOWN OF WESTERLY", "contest_number" : "735", "total_votes" : "8439", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "6145" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2294" } ] },
+  { "name" : "6. REDUNDANT ETHICS COMMISSION TOWN OF WESTERLY", "contest_number" : "736", "total_votes" : "8410", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "5583" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2827" } ] },
+  { "name" : "7. ADMINISTRATION OF TOWN FINANCES TOWN OF WESTERLY", "contest_number" : "737", "total_votes" : "8409", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "5896" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2513" }
+  ]}
+]}

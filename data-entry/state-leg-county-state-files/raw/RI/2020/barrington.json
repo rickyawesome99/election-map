@@ -1,0 +1,61 @@
+{ "election_name" : "General Election", "election_date" : "November 3, 2020", "last_updated" : "November 24, 2020 02:34 PM", "precinct_count" : "6", "precincts_reporting" : "6", "contests" : [
+  { "name" : "Presidential Electors For:", "contest_number" : "301", "total_votes" : "10832", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Joseph R. Biden", "party_code" : "DEM", "votes" : "7713" }, 
+    { "name" : "Donald J. Trump", "party_code" : "REP", "votes" : "2889" }, 
+    { "name" : "Jo Jorgensen", "party_code" : "Lib", "votes" : "113" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "78" }, 
+    { "name" : "Brian Carroll", "party_code" : "AS", "votes" : "14" }, 
+    { "name" : "Roque &quot;Rocky&quot; De La Fuente", "party_code" : "All", "votes" : "13" }, 
+    { "name" : "Gloria La Riva", "party_code" : "S&L", "votes" : "12" } ] },
+  { "name" : "Senator in Congress", "contest_number" : "302", "total_votes" : "10524", "votes_allowed" : "1", "candidates" : [
+    { "name" : "John F. Reed", "party_code" : "DEM", "votes" : "7778" }, 
+    { "name" : "Allen R. Waters", "party_code" : "REP", "votes" : "2733" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "13" } ] },
+  { "name" : "Representative in Congress District 1", "contest_number" : "303", "total_votes" : "10082", "votes_allowed" : "1", "candidates" : [
+    { "name" : "David N. Cicilline", "party_code" : "DEM", "votes" : "7403" }, 
+    { "name" : "Frederick Wysocki", "party_code" : "Ind", "votes" : "1534" }, 
+    { "name" : "Jeffrey Edward Lemire", "party_code" : "Ind", "votes" : "1076" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "69" } ] },
+  { "name" : "Senator in General Assembly District 32", "contest_number" : "336", "total_votes" : "8789", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Cynthia Armour Coyne", "party_code" : "DEM", "votes" : "8443" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "346" } ] },
+  { "name" : "Representative in General Assembly District 66", "contest_number" : "408", "total_votes" : "4871", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Liana M. Cassar", "party_code" : "DEM", "votes" : "4703" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "168" } ] },
+  { "name" : "Representative in General Assembly District 67", "contest_number" : "409", "total_votes" : "3742", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Jason Knight", "party_code" : "DEM", "votes" : "3582" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "160" } ] },
+  { "name" : "Moderator TOWN OF BARRINGTON", "contest_number" : "418", "total_votes" : "8424", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Richard F. Staples, Jr.", "party_code" : "DEM", "votes" : "8195" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "229" } ] },
+  { "name" : "Town Council TOWN OF BARRINGTON", "contest_number" : "419", "total_votes" : "22719", "votes_allowed" : "3", "candidates" : [
+    { "name" : "Robert J. Humm", "party_code" : "DEM", "votes" : "6781" }, 
+    { "name" : "Annelise S. Conway", "party_code" : "DEM", "votes" : "6318" }, 
+    { "name" : "Carl P. Kustell", "party_code" : "DEM", "votes" : "4824" }, 
+    { "name" : "John D. Alessandro, Jr.", "party_code" : "Ind", "votes" : "4556" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "240" } ] },
+  { "name" : "School Committee TOWN OF BARRINGTON", "contest_number" : "420", "total_votes" : "20256", "votes_allowed" : "3", "candidates" : [
+    { "name" : "Amanda Regino Basse", "party_code" : "DEM", "votes" : "6615" }, 
+    { "name" : "Megan P. Douglas", "party_code" : "DEM", "votes" : "6597" }, 
+    { "name" : "Patrick J. McCrann", "party_code" : "DEM", "votes" : "6572" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "472" } ] },
+  { "name" : "1. CHANGING THE OFFICIAL NAME OF THE STATE", "contest_number" : "624", "total_votes" : "10095", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "6499" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3596" } ] },
+  { "name" : "2. COUNCIL - NUMBER, SELECTION, TERM TOWN OF BARRINGTON", "contest_number" : "626", "total_votes" : "9876", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "8336" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1540" } ] },
+  { "name" : "3. FINANCIAL TOWN MEETING LIMITATIONS ON MOTIONS", "contest_number" : "627", "total_votes" : "9798", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "8104" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1694" } ] },
+  { "name" : "4. POLICE DEPARTMENT - CONSTABLES TOWN OF BARRINGTON", "contest_number" : "628", "total_votes" : "9823", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "6157" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3666" } ] },
+  { "name" : "5. FINANCIAL PROVISIONS - PROPOSED BUDGET", "contest_number" : "629", "total_votes" : "9572", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "7216" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2356" } ] },
+  { "name" : "6. FINANCIAL TOWN MEETING:  EMERGENCY BUDGET", "contest_number" : "630", "total_votes" : "9474", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "5889" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3585" }
+  ]}
+]}

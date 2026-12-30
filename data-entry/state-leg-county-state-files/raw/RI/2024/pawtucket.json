@@ -1,0 +1,131 @@
+{ "election_name" : "General Election", "election_date" : "November 05, 2024", "last_updated" : "November 22, 2024 05:00 PM", "precinct_count" : "29", "precincts_reporting" : "29", "contests" : [
+  { "name" : "Presidential Electors For:", "contest_number" : "1", "total_votes" : "24660", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Kamala D. Harris", "party_code" : "DEM", "votes" : "15934" }, 
+    { "name" : "Donald J. Trump", "party_code" : "REP", "votes" : "8003" }, 
+    { "name" : "Robert F. Kennedy, Jr.", "party_code" : "Ken", "votes" : "267" }, 
+    { "name" : "Jill Stein", "party_code" : "Grn", "votes" : "177" }, 
+    { "name" : "Claudia De la Cruz", "party_code" : "S&L", "votes" : "106" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "95" }, 
+    { "name" : "Chase Oliver", "party_code" : "Lib", "votes" : "54" }, 
+    { "name" : "Robert &quot;Robby&quot; Wells", "party_code" : "Par", "votes" : "24" } ] },
+  { "name" : "Senator in Congress", "contest_number" : "2", "total_votes" : "22771", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Sheldon Whitehouse", "party_code" : "DEM", "votes" : "16054" }, 
+    { "name" : "REP Patricia Morgan", "party_code" : "REP", "votes" : "6635" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "82" } ] },
+  { "name" : "Representative in Congress District 1", "contest_number" : "3", "total_votes" : "22997", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Gabriel Amo", "party_code" : "DEM", "votes" : "16126" }, 
+    { "name" : "REP Allen R. Waters", "party_code" : "REP", "votes" : "5672" }, 
+    { "name" : "Ind C. D. Reynolds", "party_code" : "Ind", "votes" : "1122" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "77" } ] },
+  { "name" : "Senator in General Assembly District 8", "contest_number" : "12", "total_votes" : "8388", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Lori Urso", "party_code" : "DEM", "votes" : "5447" }, 
+    { "name" : "Ind Cathyann Palocsik", "party_code" : "Ind", "votes" : "2870" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "71" } ] },
+  { "name" : "Senator in General Assembly District 15", "contest_number" : "19", "total_votes" : "6453", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Meghan E. Kallman", "party_code" : "DEM", "votes" : "6247" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "206" } ] },
+  { "name" : "Senator in General Assembly District 16", "contest_number" : "20", "total_votes" : "1188", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Jonathon Acosta", "party_code" : "DEM", "votes" : "1157" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "31" } ] },
+  { "name" : "Senator in General Assembly District 18", "contest_number" : "22", "total_votes" : "4298", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Robert Britto", "party_code" : "DEM", "votes" : "4085" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "213" } ] },
+  { "name" : "Representative in General Assembly District 46", "contest_number" : "88", "total_votes" : "429", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Mary Ann Shallcross Smith", "party_code" : "DEM", "votes" : "316" }, 
+    { "name" : "REP Angelo Kapsimalis", "party_code" : "REP", "votes" : "109" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "4" } ] },
+  { "name" : "Representative in General Assembly District 58", "contest_number" : "100", "total_votes" : "3234", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Cherie L. Cruz", "party_code" : "DEM", "votes" : "3108" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "126" } ] },
+  { "name" : "Representative in General Assembly District 59", "contest_number" : "101", "total_votes" : "3794", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Jennifer A. Stewart", "party_code" : "DEM", "votes" : "3703" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "91" } ] },
+  { "name" : "Representative in General Assembly District 60", "contest_number" : "102", "total_votes" : "2600", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Karen Alzate", "party_code" : "DEM", "votes" : "2493" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "107" } ] },
+  { "name" : "Representative in General Assembly District 61", "contest_number" : "103", "total_votes" : "5683", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Leonela Felix", "party_code" : "DEM", "votes" : "3256" }, 
+    { "name" : "REP Kevin J. Whalen", "party_code" : "REP", "votes" : "2407" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "20" } ] },
+  { "name" : "Representative in General Assembly District 62", "contest_number" : "104", "total_votes" : "3919", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Mary Duffy Messier", "party_code" : "DEM", "votes" : "3733" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "186" } ] },
+  { "name" : "Representative in General Assembly District 63", "contest_number" : "105", "total_votes" : "155", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Katherine Sheena Kazarian", "party_code" : "DEM", "votes" : "152" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "3" } ] },
+  { "name" : "Representative in General Assembly District 64", "contest_number" : "106", "total_votes" : "635", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Jenni Azanero Furtado", "party_code" : "DEM", "votes" : "613" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "22" } ] },
+  { "name" : "Mayor CITY OF PAWTUCKET", "contest_number" : "264", "total_votes" : "22588", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Donald R. Grebien", "party_code" : "DEM", "votes" : "15029" }, 
+    { "name" : "Ind Nathan T. Luciano", "party_code" : "Ind", "votes" : "7367" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "192" } ] },
+  { "name" : "Council At - Large City of Pawtucket", "contest_number" : "265", "total_votes" : "37985", "votes_allowed" : "3", "candidates" : [
+    { "name" : "DEM Michael A. Araujo", "party_code" : "DEM", "votes" : "14184" }, 
+    { "name" : "DEM Yesenia Rubio", "party_code" : "DEM", "votes" : "11956" }, 
+    { "name" : "DEM Roberto H. Moreno", "party_code" : "DEM", "votes" : "10946" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "899" } ] },
+  { "name" : "Council Pawtucket District 1", "contest_number" : "266", "total_votes" : "3290", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM David P. Moran", "party_code" : "DEM", "votes" : "3146" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "144" } ] },
+  { "name" : "Council Pawtucket District 2", "contest_number" : "267", "total_votes" : "3822", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Mark J. Wildenhain", "party_code" : "DEM", "votes" : "2599" }, 
+    { "name" : "Ind Oscar B. Libreros", "party_code" : "Ind", "votes" : "1205" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "18" } ] },
+  { "name" : "Council Pawtucket District 3", "contest_number" : "268", "total_votes" : "3954", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Terrence E. Mercer", "party_code" : "DEM", "votes" : "3785" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "169" } ] },
+  { "name" : "Council Pawtucket District 4", "contest_number" : "269", "total_votes" : "2935", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Neicy Narcisa Coderre", "party_code" : "DEM", "votes" : "2836" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "99" } ] },
+  { "name" : "Council Pawtucket District 5", "contest_number" : "270", "total_votes" : "2580", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Clovis C. Gregor", "party_code" : "DEM", "votes" : "2513" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "67" } ] },
+  { "name" : "Council Pawtucket District 6", "contest_number" : "271", "total_votes" : "2955", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Marlena Martins Stachowiak", "party_code" : "DEM", "votes" : "2851" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "104" } ] },
+  { "name" : "School Committee City of Pawtucket", "contest_number" : "272", "total_votes" : "78032", "votes_allowed" : "7", "candidates" : [
+    { "name" : "DEM Kimberly A. Grant", "party_code" : "DEM", "votes" : "11244" }, 
+    { "name" : "DEM Juan Pablo Barrera", "party_code" : "DEM", "votes" : "10867" }, 
+    { "name" : "DEM Joanne Bonollo", "party_code" : "DEM", "votes" : "10564" }, 
+    { "name" : "DEM Angeliz Rosa", "party_code" : "DEM", "votes" : "10012" }, 
+    { "name" : "DEM Omar Reyes", "party_code" : "DEM", "votes" : "9517" }, 
+    { "name" : "DEM James T. Chellel, Jr.", "party_code" : "DEM", "votes" : "9300" }, 
+    { "name" : "DEM Matthew Wildenhain", "party_code" : "DEM", "votes" : "9246" }, 
+    { "name" : "Ind David C. Fargnoli", "party_code" : "Ind", "votes" : "6529" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "753" } ] },
+  { "name" : "1. CONSTITUTIONAL CONVENTION", "contest_number" : "328", "total_votes" : "20768", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "10582" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "10186" } ] },
+  { "name" : "2. HIGHER EDUCATION FACILITIES - $160,500,000", "contest_number" : "329", "total_votes" : "21553", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "15095" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "6458" } ] },
+  { "name" : "3. HOUSING AND COMMUNITY OPPORTUNITY - $120,000,000", "contest_number" : "330", "total_votes" : "21443", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "17099" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "4344" } ] },
+  { "name" : "4. GREEN ECONOMY BONDS - $53,000,000", "contest_number" : "331", "total_votes" : "21481", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "16262" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "5219" } ] },
+  { "name" : "5. CULTURAL ARTS AND ECONOMY GRANT PROGRAM - $10,000,000", "contest_number" : "332", "total_votes" : "21886", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "15047" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "6839" } ] },
+  { "name" : "6. ENVIRONMENTAL INFRASTRUCTURE IMPROVEMENTS $20,000,000", "contest_number" : "413", "total_votes" : "22049", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "19348" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2701" } ] },
+  { "name" : "7. SMALL PURCHASES", "contest_number" : "414", "total_votes" : "20513", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "14618" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "5895" } ] },
+  { "name" : "8. CITY COUNCIL ORGANIZATIONAL MEETING TIME", "contest_number" : "415", "total_votes" : "21619", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "18064" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3555" } ] },
+  { "name" : "9. SCHOOL CONSTRUCTION AND RENOVATION REPORTING", "contest_number" : "416", "total_votes" : "21114", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "18411" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2703" } ] },
+  { "name" : "10. HUMAN RESOURCE DIRECTOR", "contest_number" : "417", "total_votes" : "20618", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "15733" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "4885" } ] },
+  { "name" : "11. PLANNING COMMISSION ALTERNATE MEMBERS", "contest_number" : "418", "total_votes" : "20578", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "14292" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "6286" }
+  ]}
+]}

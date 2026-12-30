@@ -1,0 +1,74 @@
+{ "election_name" : "General Election", "election_date" : "November 05, 2024", "last_updated" : "November 22, 2024 05:00 PM", "precinct_count" : "6", "precincts_reporting" : "6", "contests" : [
+  { "name" : "Presidential Electors For:", "contest_number" : "1", "total_votes" : "6380", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Donald J. Trump", "party_code" : "REP", "votes" : "3781" }, 
+    { "name" : "Kamala D. Harris", "party_code" : "DEM", "votes" : "2470" }, 
+    { "name" : "Robert F. Kennedy, Jr.", "party_code" : "Ken", "votes" : "60" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "27" }, 
+    { "name" : "Chase Oliver", "party_code" : "Lib", "votes" : "21" }, 
+    { "name" : "Jill Stein", "party_code" : "Grn", "votes" : "14" }, 
+    { "name" : "Claudia De la Cruz", "party_code" : "S&L", "votes" : "4" }, 
+    { "name" : "Robert &quot;Robby&quot; Wells", "party_code" : "Par", "votes" : "3" } ] },
+  { "name" : "Senator in Congress", "contest_number" : "2", "total_votes" : "6184", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Patricia Morgan", "party_code" : "REP", "votes" : "3558" }, 
+    { "name" : "DEM Sheldon Whitehouse", "party_code" : "DEM", "votes" : "2615" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "11" } ] },
+  { "name" : "Representative in Congress District 2", "contest_number" : "4", "total_votes" : "6097", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Steven Corvi", "party_code" : "REP", "votes" : "3400" }, 
+    { "name" : "DEM Seth Magaziner", "party_code" : "DEM", "votes" : "2690" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "7" } ] },
+  { "name" : "Senator in General Assembly District 23", "contest_number" : "27", "total_votes" : "6152", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Jessica de la Cruz", "party_code" : "REP", "votes" : "3979" }, 
+    { "name" : "DEM Lewis J. Pryeor", "party_code" : "DEM", "votes" : "2170" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "3" } ] },
+  { "name" : "Representative in General Assembly District 40", "contest_number" : "82", "total_votes" : "4721", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Michael W. Chippendale", "party_code" : "REP", "votes" : "3234" }, 
+    { "name" : "DEM Linda A. Nichols", "party_code" : "DEM", "votes" : "1484" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "3" } ] },
+  { "name" : "Representative in General Assembly District 47", "contest_number" : "89", "total_votes" : "448", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP David J. Place", "party_code" : "REP", "votes" : "306" }, 
+    { "name" : "DEM Paul A. Roselli", "party_code" : "DEM", "votes" : "142" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "0" } ] },
+  { "name" : "Representative in General Assembly District 53", "contest_number" : "95", "total_votes" : "909", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Paul M. Santucci", "party_code" : "REP", "votes" : "543" }, 
+    { "name" : "DEM Bernard Hawkins", "party_code" : "DEM", "votes" : "363" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "3" } ] },
+  { "name" : "Town Council TOWN OF GLOCESTER", "contest_number" : "197", "total_votes" : "20717", "votes_allowed" : "5", "candidates" : [
+    { "name" : "REP Walter M. O. Steere, III", "party_code" : "REP", "votes" : "3454" }, 
+    { "name" : "REP Jonathan E. Burlingame", "party_code" : "REP", "votes" : "3310" }, 
+    { "name" : "REP Cheryl Greathouse", "party_code" : "REP", "votes" : "3123" }, 
+    { "name" : "REP William Worthy", "party_code" : "REP", "votes" : "3096" }, 
+    { "name" : "REP Stephanie Lynn Calise", "party_code" : "REP", "votes" : "2845" }, 
+    { "name" : "Ind Gregory Gabel", "party_code" : "Ind", "votes" : "2739" }, 
+    { "name" : "Ind Mark Howard", "party_code" : "Ind", "votes" : "1993" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "157" } ] },
+  { "name" : "Town Clerk TOWN OF GLOCESTER", "contest_number" : "198", "total_votes" : "5341", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Jean M. Fecteau", "party_code" : "REP", "votes" : "5244" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "97" } ] },
+  { "name" : "Director of Human Services Town of Glocester", "contest_number" : "199", "total_votes" : "5085", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP John S. Luszcz", "party_code" : "REP", "votes" : "5011" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "74" } ] },
+  { "name" : "Town Sergeant TOWN OF GLOCESTER", "contest_number" : "200", "total_votes" : "4936", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Albert K. Aubin", "party_code" : "REP", "votes" : "4844" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "92" } ] },
+  { "name" : "Non-Partisan School Committee Town of Glocester", "contest_number" : "201", "total_votes" : "10948", "votes_allowed" : "3", "candidates" : [
+    { "name" : "Michael Joseph Joyce", "party_code" : "NON", "votes" : "3836" }, 
+    { "name" : "Mary Elizabeth Keeling", "party_code" : "NON", "votes" : "3637" }, 
+    { "name" : "Aaron W. Dupuis", "party_code" : "NON", "votes" : "3362" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "113" } ] },
+  { "name" : "1. CONSTITUTIONAL CONVENTION", "contest_number" : "328", "total_votes" : "5949", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "4181" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1768" } ] },
+  { "name" : "2. HIGHER EDUCATION FACILITIES - $160,500,000", "contest_number" : "329", "total_votes" : "6019", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3422" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2597" } ] },
+  { "name" : "3. HOUSING AND COMMUNITY OPPORTUNITY - $120,000,000", "contest_number" : "330", "total_votes" : "6007", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3178" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2829" } ] },
+  { "name" : "4. GREEN ECONOMY BONDS - $53,000,000", "contest_number" : "331", "total_votes" : "6010", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "3280" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2730" } ] },
+  { "name" : "5. CULTURAL ARTS AND ECONOMY GRANT PROGRAM - $10,000,000", "contest_number" : "332", "total_votes" : "6012", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3621" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2391" }
+  ]}
+]}

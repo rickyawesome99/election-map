@@ -1,0 +1,57 @@
+{ "election_name" : "General Election", "election_date" : "November 05, 2024", "last_updated" : "November 22, 2024 05:00 PM", "precinct_count" : "7", "precincts_reporting" : "7", "contests" : [
+  { "name" : "Presidential Electors For:", "contest_number" : "1", "total_votes" : "8724", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Donald J. Trump", "party_code" : "REP", "votes" : "5378" }, 
+    { "name" : "Kamala D. Harris", "party_code" : "DEM", "votes" : "3158" }, 
+    { "name" : "Robert F. Kennedy, Jr.", "party_code" : "Ken", "votes" : "96" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "31" }, 
+    { "name" : "Chase Oliver", "party_code" : "Lib", "votes" : "27" }, 
+    { "name" : "Jill Stein", "party_code" : "Grn", "votes" : "22" }, 
+    { "name" : "Claudia De la Cruz", "party_code" : "S&L", "votes" : "7" }, 
+    { "name" : "Robert &quot;Robby&quot; Wells", "party_code" : "Par", "votes" : "5" } ] },
+  { "name" : "Senator in Congress", "contest_number" : "2", "total_votes" : "8427", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Patricia Morgan", "party_code" : "REP", "votes" : "4934" }, 
+    { "name" : "DEM Sheldon Whitehouse", "party_code" : "DEM", "votes" : "3480" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "13" } ] },
+  { "name" : "Representative in Congress District 2", "contest_number" : "4", "total_votes" : "8337", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Steven Corvi", "party_code" : "REP", "votes" : "4761" }, 
+    { "name" : "DEM Seth Magaziner", "party_code" : "DEM", "votes" : "3570" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "6" } ] },
+  { "name" : "Senator in General Assembly District 23", "contest_number" : "27", "total_votes" : "8398", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Jessica de la Cruz", "party_code" : "REP", "votes" : "6021" }, 
+    { "name" : "DEM Lewis J. Pryeor", "party_code" : "DEM", "votes" : "2368" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "9" } ] },
+  { "name" : "Representative in General Assembly District 47", "contest_number" : "89", "total_votes" : "6703", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP David J. Place", "party_code" : "REP", "votes" : "4667" }, 
+    { "name" : "DEM Paul A. Roselli", "party_code" : "DEM", "votes" : "2026" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "10" } ] },
+  { "name" : "Representative in General Assembly District 48", "contest_number" : "90", "total_votes" : "1369", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Brian C. Newberry", "party_code" : "REP", "votes" : "1327" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "42" } ] },
+  { "name" : "Town Council TOWN OF BURRILLVILLE", "contest_number" : "125", "total_votes" : "14798", "votes_allowed" : "3", "candidates" : [
+    { "name" : "REP Anne M. Brown", "party_code" : "REP", "votes" : "5108" }, 
+    { "name" : "REP Kevin S. McDaniel", "party_code" : "REP", "votes" : "4729" }, 
+    { "name" : "REP Justin P. Batalon", "party_code" : "REP", "votes" : "4494" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "467" } ] },
+  { "name" : "School Committee TOWN OF BURRILLVILLE", "contest_number" : "126", "total_votes" : "15403", "votes_allowed" : "3", "candidates" : [
+    { "name" : "REP Sean Bouzan", "party_code" : "REP", "votes" : "4139" }, 
+    { "name" : "REP Donison Lapham Allen", "party_code" : "REP", "votes" : "4011" }, 
+    { "name" : "REP Victor Bevilacqua, Jr.", "party_code" : "REP", "votes" : "3680" }, 
+    { "name" : "Ind John Anthony Scott", "party_code" : "Ind", "votes" : "3395" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "178" } ] },
+  { "name" : "1. CONSTITUTIONAL CONVENTION", "contest_number" : "328", "total_votes" : "7941", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "5630" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2311" } ] },
+  { "name" : "2. HIGHER EDUCATION FACILITIES - $160,500,000", "contest_number" : "329", "total_votes" : "8064", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "4390" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "3674" } ] },
+  { "name" : "3. HOUSING AND COMMUNITY OPPORTUNITY - $120,000,000", "contest_number" : "330", "total_votes" : "8056", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "4057" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3999" } ] },
+  { "name" : "4. GREEN ECONOMY BONDS - $53,000,000", "contest_number" : "331", "total_votes" : "8049", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "4571" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3478" } ] },
+  { "name" : "5. CULTURAL ARTS AND ECONOMY GRANT PROGRAM - $10,000,000", "contest_number" : "332", "total_votes" : "8011", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "4623" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "3388" }
+  ]}
+]}

@@ -1777,8 +1777,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2020-FL-state_senate-17,general,scot-fretwell,Scot Fretwell,Scot Fretwell,D,,D,114515,,,klarner_slers
 2020-FL-state_senate-19,general,darryl-rouson,Darryl Rouson,Darryl Ervin Rouson,D,,D,174343,1,1,klarner_slers
 2020-FL-state_senate-19,general,christina-paylan,Christina Paylan,Christina Paylan,O,,O,79463,,,klarner_slers
-2020-FL-state_senate-20,general,,Democratic candidates,,D,,D,116685,,,klarner_slers
-2020-FL-state_senate-20,general,,Republican candidates,,R,,R,141607,,,klarner_slers
+2020-FL-state_senate-20,general,danny-burgess,Danny Burgess,Danny Burgess,R,,R,141607,,1,klarner_slers
+2020-FL-state_senate-20,general,kathy-lewis,Kathy Lewis,Kathy Lewis,D,,D,116685,,,klarner_slers
 2020-FL-state_senate-21,general,jim-boyd,Jim Boyd,Jim Boyd,R,,R,191673,,1,klarner_slers
 2020-FL-state_senate-21,general,anthony-eldon,Anthony Eldon,Anthony Eldon,D,,D,122480,,,klarner_slers
 2020-FL-state_senate-23,general,joe-gruters,Joe Gruters,Joe Gruters,R,,R,188126,1,1,klarner_slers
@@ -1827,13 +1827,13 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2020-GA-house-4,general,johsie-cruz-ezammudeen,Johsie Cruz Ezammudeen,Johsie Cruz Ezammudeen,R,,R,69393,,,site_files_2026-12
 2020-GA-house-5,general,nikema-williams,Nikema Williams,Nikema Williams,D,,D,301857,,1,site_files_2026-12
 2020-GA-house-5,general,angela-stanton-king,Angela Stanton-King,Angela Stanton-King,R,,R,52646,,,site_files_2026-12
-2020-GA-house-5-special,general,kwanza-hall,Kwanza Hall,Kwanza Hall,D,,D,11104,,,wikipedia
-2020-GA-house-5-special,general,robert-michael-franklin,Robert Michael Franklin,Robert Michael Franklin Jr.,D,,O,9987,,,wikipedia
-2020-GA-house-5-special,general,mable-thomas,Mable Thomas,Mable Thomas,D,,O,6692,,,wikipedia
-2020-GA-house-5-special,general,keisha-waites,Keisha Waites,Keisha Waites,D,,O,4255,,,wikipedia
-2020-GA-house-5-special,general,barrington-martin,Barrington Martin,Barrington Martin II,D,,O,1944,,,wikipedia
-2020-GA-house-5-special,general,chase-oliver,Chase Oliver,Chase Oliver,O,,O,712,,,wikipedia
-2020-GA-house-5-special,general,steven-muhammad,Steven Muhammad,Steven Muhammad,O,,O,282,,,wikipedia
+2020-GA-house-5-special,general,kwanza-hall,Kwanza Hall,Kwanza Hall,D,,D,11104,,,state_election_office
+2020-GA-house-5-special,general,robert-michael-franklin,Robert Michael Franklin,Robert Michael Franklin Jr.,D,,O,9987,,,state_election_office
+2020-GA-house-5-special,general,mable-thomas,Mable Thomas,Mable Thomas,D,,O,6692,,,state_election_office
+2020-GA-house-5-special,general,keisha-waites,Keisha Waites,Keisha Waites,D,,O,4255,,,state_election_office
+2020-GA-house-5-special,general,barrington-martin,Barrington Martin,Barrington Martin II,D,,O,1944,,,state_election_office
+2020-GA-house-5-special,general,chase-oliver,Chase Oliver,Chase Oliver,O,,O,712,,,state_election_office
+2020-GA-house-5-special,general,steven-muhammad,Steven Muhammad,Steven Muhammad,O,,O,282,,,state_election_office
 2020-GA-house-5-special,runoff,kwanza-hall,Kwanza Hall,Kwanza Hall,D,Democratic,D,13450,,1,wikipedia
 2020-GA-house-5-special,runoff,robert-michael-franklin,Robert Michael Franklin,Robert Michael Franklin Jr.,D,Democratic,O,11332,,,wikipedia
 2020-GA-house-6,general,lucy-mcbath,Lucy McBath,Lucy McBath,D,,D,216775,1,1,site_files_2026-12
@@ -2159,6 +2159,9 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2020-GA-state_senate-12,general,tracy-taylor,Tracy Taylor,Tracy Taylor,R,,R,22546,,,klarner_slers
 2020-GA-state_senate-13,general,carden-summers,Carden Summers,Carden H. Summers,R,,R,48153,,1,klarner_slers
 2020-GA-state_senate-13,general,mary-egler,Mary Egler,Mary Egler,D,,D,21178,,,klarner_slers
+2020-GA-state_senate-13-special,general,carden-summers,Carden Summers,Carden Summers,R,,R,5156,,,state_election_office
+2020-GA-state_senate-13-special,general,jim-quinn,Jim Quinn,Jim Quinn,R,,O,5048,,,state_election_office
+2020-GA-state_senate-13-special,general,mary-egler,Mary Egler,Mary Egler,D,,O,1760,,,state_election_office
 2020-GA-state_senate-13-special,runoff,carden-summers,Carden Summers,Carden Summers,R,,R,6294,,1,ballotpedia
 2020-GA-state_senate-13-special,runoff,jim-quinn,Jim Quinn,Jim Quinn,R,,O,5811,,,ballotpedia
 2020-GA-state_senate-14,general,bruce-thompson,Bruce Thompson,Bruce Thompson,R,,R,66534,1,1,klarner_slers
@@ -2207,6 +2210,11 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2020-GA-state_senate-39-special,runoff,sonya-halpern,Sonya Halpern,Sonya Halpern,O,,O,4435,,1,state_election_office
 2020-GA-state_senate-39-special,runoff,linda-pritchett,Linda Pritchett,Linda Pritchett,O,,O,1055,,,state_election_office
 2020-GA-state_senate-4,general,billy-hickman,Billy Hickman,Billy Hickman,R,,R,65492,,1,klarner_slers
+2020-GA-state_senate-4-special,general,billy-hickman,Billy Hickman,Billy Hickman,R,,R,12038,,,state_election_office
+2020-GA-state_senate-4-special,general,scott-bohlke,Scott Bohlke,Scott Bohlke,R,,O,11493,,,state_election_office
+2020-GA-state_senate-4-special,general,stephen-jared-sammons,Stephen Jared Sammons,Stephen Jared Sammons,O,,O,5892,,,state_election_office
+2020-GA-state_senate-4-special,general,kathy-palmer,Kathy Palmer,Kathy Palmer,R,,O,5490,,,state_election_office
+2020-GA-state_senate-4-special,general,neil-singleton,Neil Singleton,Neil Singleton,R,,O,1064,,,state_election_office
 2020-GA-state_senate-4-special,runoff,billy-hickman,Billy Hickman,Billy Hickman,R,,R,9540,,1,ballotpedia
 2020-GA-state_senate-4-special,runoff,scott-bohlke,Scott Bohlke,Scott Bohlke,R,,O,7409,,,ballotpedia
 2020-GA-state_senate-40,general,sally-harrell,Sally Harrell,Sally Harrell,D,,D,54359,1,1,klarner_slers
@@ -2352,8 +2360,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2020-HI-state_senate-13,general,karl-rhoads,Karl Rhoads,Karl A. Rhoads,D,,D,,1,1,klarner_slers
 2020-HI-state_senate-14,general,donna-kim,Donna Kim,Donna Mercado Kim,D,,D,,1,1,klarner_slers
 2020-HI-state_senate-15,general,glenn-wakai,Glenn Wakai,Glenn Wakai,D,,D,,1,1,klarner_slers
-2020-HI-state_senate-16,general,,Democratic candidates,,D,,D,11508,,,klarner_slers
-2020-HI-state_senate-16,general,,Republican candidates,,R,,R,10335,,,klarner_slers
+2020-HI-state_senate-16,general,bennette-misalucha,Bennette Misalucha,Bennette Misalucha,D,,D,11508,1,1,klarner_slers
+2020-HI-state_senate-16,general,kelly-puamailani-kitashima,Kelly Puamailani Kitashima,Kelly Puamailani Kitashima,R,,R,10335,,,klarner_slers
 2020-HI-state_senate-19,general,kurt-fevella,Kurt Fevella,Kurt Fevella,R,,R,12345,1,1,klarner_slers
 2020-HI-state_senate-19,general,rida-cabanilla-arakawa,Rida Cabanilla Arakawa,Rida Cabanilla Arakawa,D,,D,8813,,,klarner_slers
 2020-HI-state_senate-2,general,joy-san-buena-ventura,Joy San Buena Ventura,Joy San Buena Ventura,D,,D,14225,,1,klarner_slers
@@ -3026,8 +3034,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2020-IL-state_senate-1,general,antonio-munoz,Antonio Munoz,Antonio Munoz,D,,D,47959,1,1,klarner_slers
 2020-IL-state_senate-10,general,rob-martwick,Rob Martwick,Robert Martwick,D,,D,53351,,1,klarner_slers
 2020-IL-state_senate-10,general,anthony-beckman,Anthony Beckman,Anthony Beckman,R,,R,45841,,,klarner_slers
-2020-IL-state_senate-11,general,,Democratic candidates,,D,,D,46700,,,klarner_slers
-2020-IL-state_senate-11,general,,Other candidates,,O,,O,11916,,,klarner_slers
+2020-IL-state_senate-11,general,celina-villanueva,Celina Villanueva,Celina Villanueva,D,,D,46700,1,1,klarner_slers
+2020-IL-state_senate-11,general,mary-ellen-brown,Mary Ellen Brown,Mary Ellen Brown,O,,O,11916,,,klarner_slers
 2020-IL-state_senate-13,general,robert-peters,Robert Peters,Robert Peters,D,,D,79024,,1,klarner_slers
 2020-IL-state_senate-16,general,jacqueline-collins,Jacqueline Collins,Jacqueline Collins,D,,D,64671,1,1,klarner_slers
 2020-IL-state_senate-19,general,mike-hastings,Mike Hastings,Michael E. Hastings,D,,D,90460,1,1,klarner_slers
@@ -5622,19 +5630,44 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2020-MS-senate,general,mike-espy,Mike Espy,Mike Espy,D,,D,578691,,,site_files_2026-12
 2020-MS-senate,general,cindy-hyde-smith,Cindy Hyde-Smith,Cindy Hyde-Smith,R,,R,709511,1,1,site_files_2026-12
 2020-MS-senate,general,,Other candidates,,O,,O,23152,,,site_files_2026-12
-2020-MS-state_house-37-special,runoff,lynn-wright,Lynn Wright,Lynn Wright,O,Nonpartisan,O,1576,,1,ballotpedia
-2020-MS-state_house-37-special,runoff,david-chism,David Chism,David Chism,O,Nonpartisan,O,909,,,ballotpedia
+2020-MS-state_house-37-special,general,lynn-wright,Lynn Wright,Lynn Wright,O,Nonpartisan,O,1411,,,ms_sos
+2020-MS-state_house-37-special,general,david-chism,David Chism,David Chism,O,Nonpartisan,O,920,,,ms_sos
+2020-MS-state_house-37-special,general,vicky-rose,Vicky Rose,Vicky Rose,O,Nonpartisan,O,531,,,ms_sos
+2020-MS-state_house-37-special,runoff,lynn-wright,Lynn Wright,Lynn Wright,O,Nonpartisan,O,1576,,1,ms_sos
+2020-MS-state_house-37-special,runoff,david-chism,David Chism,David Chism,O,Nonpartisan,O,909,,,ms_sos
+2020-MS-state_house-66-special,general,de-keither-stamps,De'Keither Stamps,De'Keither Stamps,O,Nonpartisan,O,762,,,ms_sos
+2020-MS-state_house-66-special,general,bob-lee,Bob Lee,Bob Lee Jr.,O,Nonpartisan,O,494,,,ms_sos
+2020-MS-state_house-66-special,general,gregory-divinity,Gregory Divinity,Gregory Divinity,O,Nonpartisan,O,457,,,ms_sos
+2020-MS-state_house-66-special,general,calvin-williams,Calvin Williams,Calvin Williams,O,Nonpartisan,O,116,,,ms_sos
+2020-MS-state_house-66-special,general,kathryn-perry,Kathryn Perry,Kathryn Perry,O,Nonpartisan,O,45,,,ms_sos
+2020-MS-state_house-66-special,general,fabian-nelson,Fabian Nelson,Fabian Nelson,O,Nonpartisan,O,33,,,ms_sos
 2020-MS-state_house-66-special,runoff,de-keither-stamps,De'Keither Stamps,De'Keither Stamps,O,Nonpartisan,O,912,,1,ballotpedia
 2020-MS-state_house-66-special,runoff,bob-lee,Bob Lee,Bob Lee Jr.,O,Nonpartisan,O,572,,,ballotpedia
-2020-MS-state_house-87-special,runoff,bubba-tubb,Bubba Tubb,Joseph Tubb,O,Nonpartisan,O,932,,1,ballotpedia
-2020-MS-state_house-87-special,runoff,matthew-conoly,Matthew Conoly,Matthew Conoly,O,Nonpartisan,O,666,,,ballotpedia
+2020-MS-state_house-87-special,general,bubba-tubb,Bubba Tubb,Joseph Tubb,O,Nonpartisan,O,4239,,,ms_sos
+2020-MS-state_house-87-special,general,matthew-conoly,Matthew Conoly,Matthew Conoly,O,Nonpartisan,O,3565,,,ms_sos
+2020-MS-state_house-87-special,general,david-wayne-morgan,David Wayne Morgan,David Wayne Morgan,O,Nonpartisan,O,1648,,,ms_sos
+2020-MS-state_house-87-special,runoff,bubba-tubb,Bubba Tubb,Joseph Tubb,O,Nonpartisan,O,932,,1,ms_sos
+2020-MS-state_house-87-special,runoff,matthew-conoly,Matthew Conoly,Matthew Conoly,O,Nonpartisan,O,666,,,ms_sos
 2020-MS-state_house-88-special,general,robin-robinson,Robin Robinson,Robin Robinson,O,Nonpartisan,O,1471,,1,ballotpedia
 2020-MS-state_house-88-special,general,michael-walker-ms,Michael Walker,Michael Walker,O,Nonpartisan,O,745,,,ballotpedia
 2020-MS-state_house-88-special,general,nonpartisan-dykes,Nonpartisan Dykes,Jason Dykes (Nonpartisan),O,"Withdrew, still on ballot",O,43,,,ballotpedia
-2020-MS-state_senate-15-special,runoff,bart-williams,Bart Williams,Bart Williams,O,Nonpartisan,O,4097,,1,ballotpedia
-2020-MS-state_senate-15-special,runoff,joyce-meek-yates,Joyce Meek Yates,Joyce Meek Yates,O,Nonpartisan,O,3555,,,ballotpedia
-2020-MS-state_senate-39-special,runoff,jason-barrett-ms,Jason Barrett,Jason Barrett,O,Nonpartisan,O,4884,,1,ballotpedia
-2020-MS-state_senate-39-special,runoff,bill-sones,Bill Sones,Bill Sones,O,Nonpartisan,O,3698,,,ballotpedia
+2020-MS-state_senate-15-special,general,bart-williams,Bart Williams,Bart Williams,O,Nonpartisan,O,2967,,,ms_sos
+2020-MS-state_senate-15-special,general,joyce-meek-yates,Joyce Meek Yates,Joyce Meek Yates,O,Nonpartisan,O,2460,,,ms_sos
+2020-MS-state_senate-15-special,general,bricklee-miller,Bricklee Miller,Bricklee Miller,O,Nonpartisan,O,2170,,,ms_sos
+2020-MS-state_senate-15-special,general,levon-murphy,Levon Murphy,Levon Murphy Jr.,O,Nonpartisan,O,1222,,,ms_sos
+2020-MS-state_senate-15-special,runoff,bart-williams,Bart Williams,Bart Williams,O,Nonpartisan,O,4097,,1,ms_sos
+2020-MS-state_senate-15-special,runoff,joyce-meek-yates,Joyce Meek Yates,Joyce Meek Yates,O,Nonpartisan,O,3555,,,ms_sos
+2020-MS-state_senate-39-special,general,bill-sones,Bill Sones,Bill Sones,O,Nonpartisan,O,2847,,,ms_sos
+2020-MS-state_senate-39-special,general,jason-barrett-ms,Jason Barrett,Jason Barrett,O,Nonpartisan,O,2758,,,ms_sos
+2020-MS-state_senate-39-special,general,beth-brown,Beth Brown,Beth Brown,O,Nonpartisan,O,1465,,,ms_sos
+2020-MS-state_senate-39-special,general,michael-smith-ms,Michael Smith,Michael Smith,O,Nonpartisan,O,1430,,,ms_sos
+2020-MS-state_senate-39-special,general,prentiss-smith,Prentiss Smith,Prentiss Smith,O,Nonpartisan,O,838,,,ms_sos
+2020-MS-state_senate-39-special,general,ben-johnson,Ben Johnson,Ben Johnson,O,Nonpartisan,O,675,,,ms_sos
+2020-MS-state_senate-39-special,general,cindy-bryan,Cindy Bryan,Cindy Bryan,O,Nonpartisan,O,432,,,ms_sos
+2020-MS-state_senate-39-special,general,mike-campbell-ms,Mike Campbell,Mike Campbell,O,Nonpartisan,O,347,,,ms_sos
+2020-MS-state_senate-39-special,general,josh-davis,Josh Davis,Josh Davis,O,Nonpartisan,O,291,,,ms_sos
+2020-MS-state_senate-39-special,runoff,jason-barrett-ms,Jason Barrett,Jason Barrett,O,Nonpartisan,O,4884,,1,ms_sos
+2020-MS-state_senate-39-special,runoff,bill-sones,Bill Sones,Bill Sones,O,Nonpartisan,O,3698,,,ms_sos
 2020-MT-attorney_general,general,raph-graybill,Raph Graybill,Raph Graybill,D,,D,247025,,,medsl
 2020-MT-attorney_general,general,austin-knudsen,Austin Knudsen,Austin Knudsen,R,,R,348322,,1,medsl
 2020-MT-auditor,general,shane-morigeau,Shane Morigeau,Shane Morigeau,D,,D,232634,,,medsl
@@ -8715,8 +8748,9 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2020-OR-state_house-9,general,cal-mukumoto,Cal Mukumoto,Cal Mukumoto,D,,D,15988,,,klarner_slers
 2020-OR-state_senate-1,general,dallas-heard,Dallas Heard,Dallas Heard,R,,R,51417,1,1,klarner_slers
 2020-OR-state_senate-1,general,kat-stone,Kat Stone,Kat Stone,D,,D,23369,,,klarner_slers
-2020-OR-state_senate-10,general,,Democratic candidates,,D,,D,37725,,,klarner_slers
-2020-OR-state_senate-10,general,,Republican candidates,,R,,R,37149,,,klarner_slers
+2020-OR-state_senate-10,general,deb-patterson,Deb Patterson,Deb Patterson,D,,D,37725,,1,klarner_slers
+2020-OR-state_senate-10,general,denyc-boles,Denyc Boles,Denyc Boles,R,,R,37149,1,,klarner_slers
+2020-OR-state_senate-10,general,taylor-rickey,Taylor Rickey,Taylor Rickey,O,,O,2775,,,klarner_slers
 2020-OR-state_senate-12,general,brian-boquist,Brian Boquist,Brian J. Boquist,R,,R,45391,1,1,klarner_slers
 2020-OR-state_senate-12,general,bernadette-hansen,Bernadette Hansen,Bernadette Hansen,D,,D,32389,,,klarner_slers
 2020-OR-state_senate-14,general,kate-lieber,Kate Lieber,Kate Lieber,D,,D,48900,,1,klarner_slers
@@ -10175,12 +10209,14 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2020-TX-state_house-104,general,jessica-gonzalez,Jessica González,Jessica Gonzalez,D,,D,35710,1,1,klarner_slers
 2020-TX-state_house-105,general,terry-meza,Terry Meza,Terry Meza,D,,D,31502,1,1,klarner_slers
 2020-TX-state_house-105,general,gerson-hernandez,Gerson Hernandez,Gerson Hernandez,R,,R,24087,,,klarner_slers
+2020-TX-state_house-105,general,bret-bolton,Bret Bolton,Bret Bolton,O,,O,1724,,,klarner_slers
 2020-TX-state_house-106,general,jared-patterson,Jared Patterson,Jared Patterson,R,,R,73692,1,1,klarner_slers
 2020-TX-state_house-106,general,jennifer-skidonenko,Jennifer Skidonenko,Jennifer Skidonenko,D,,D,52257,,,klarner_slers
 2020-TX-state_house-107,general,victoria-neave,Victoria Neave,Victoria Neave,D,,D,34940,1,1,klarner_slers
 2020-TX-state_house-107,general,samuel-smith,Samuel Smith,Samuel Smith,R,,R,26906,,,klarner_slers
 2020-TX-state_house-108,general,morgan-meyer,Morgan Meyer,Morgan Meyer,R,,R,50229,1,1,klarner_slers
 2020-TX-state_house-108,general,joanna-cattanach,Joanna Cattanach,Joanna Cattanach,D,,D,48590,,,klarner_slers
+2020-TX-state_house-108,general,ed-rankin,Ed Rankin,Ed Rankin,O,,O,2340,,,klarner_slers
 2020-TX-state_house-109,general,carl-sherman-sr,Carl Sherman Sr.,Carl O. Sherman Sr.,D,,D,64145,1,1,klarner_slers
 2020-TX-state_house-109,general,eugene-allen,Eugene Allen,Dr Eugene Allen,R,,R,12880,,,klarner_slers
 2020-TX-state_house-11,general,travis-clardy,Travis Clardy,Travis Clardy,R,,R,49864,1,1,klarner_slers
@@ -10189,6 +10225,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2020-TX-state_house-111,general,yvonne-davis,Yvonne Davis,Yvonne Davis,D,,D,59450,1,1,klarner_slers
 2020-TX-state_house-112,general,angie-chen-button,Angie Chen Button,Angie Chen Button,R,,R,33759,1,1,klarner_slers
 2020-TX-state_house-112,general,brandy-chambers,Brandy Chambers,Brandy K. Chambers,D,,D,33537,,,klarner_slers
+2020-TX-state_house-112,general,shane-newsom,Shane Newsom,Shane D. Newsom,O,,O,1719,,,klarner_slers
 2020-TX-state_house-113,general,rhetta-andrews-bowers,Rhetta Andrews Bowers,Rhetta Andrews Bowers,D,,D,35627,1,1,klarner_slers
 2020-TX-state_house-113,general,will-douglas,Will Douglas,Will Douglas,R,,R,33194,,,klarner_slers
 2020-TX-state_house-114,general,john-turner,John Turner,John Turner,D,,D,42842,1,1,klarner_slers
@@ -10199,13 +10236,18 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2020-TX-state_house-116,general,robert-litoff,Robert Litoff,Robert Litoff,R,,R,18510,,,klarner_slers
 2020-TX-state_house-117,general,philip-cortez,Philip Cortez,Philip Cortez,D,,D,50092,1,1,klarner_slers
 2020-TX-state_house-117,general,carlos-antonio-raymond,Carlos Antonio Raymond,Carlos Antonio Raymond,R,,R,37711,,,klarner_slers
+2020-TX-state_house-117,general,tony-quinones,Tony Quinones,Tony Quinones,O,,O,3518,,,klarner_slers
 2020-TX-state_house-118,general,leo-pacheco,Leo Pacheco,Leo Pacheco,D,,D,33230,1,1,klarner_slers
 2020-TX-state_house-118,general,adam-salyer,Adam Salyer,Adam Salyer,R,,R,23376,,,klarner_slers
+2020-TX-state_house-118,general,eric-jason-velasquez,Eric Jason Velasquez,Eric Jason Velasquez,O,,O,1952,,,klarner_slers
 2020-TX-state_house-119,general,liz-campos,Liz Campos,Elizabeth Campos,D,,D,37574,,1,klarner_slers
 2020-TX-state_house-119,general,george-garza,George Garza,George B. Garza,R,,R,21154,,,klarner_slers
+2020-TX-state_house-119,general,arthur-thomas,Arthur Thomas,Arthur M. Thomas IV,O,,O,1370,,,klarner_slers
+2020-TX-state_house-119,general,antonio-padron,Antonio Padron,Antonio Padron,O,,O,828,,,klarner_slers
 2020-TX-state_house-12,general,kyle-kacal,Kyle Kacal,Kyle Kacal,R,,R,49785,1,1,klarner_slers
 2020-TX-state_house-120,general,barbara-gervin-hawkins,Barbara Gervin-Hawkins,Barbara Gervin-Hawkins,D,,D,40004,1,1,klarner_slers
 2020-TX-state_house-120,general,ronald-payne,Ronald Payne,Ronald Payne,R,,R,18830,,,klarner_slers
+2020-TX-state_house-120,general,shawn-huckabay,Shawn Huckabay,Shawn Huckabay,O,,O,1950,,,klarner_slers
 2020-TX-state_house-121,general,steve-allison,Steve Allison,Steve Allison,R,,R,50367,1,1,klarner_slers
 2020-TX-state_house-121,general,celina-montoya,Celina Montoya,Celina Montoya,D,,D,43863,,,klarner_slers
 2020-TX-state_house-122,general,lyle-larson,Lyle Larson,Lyle Larson,R,,R,74149,1,1,klarner_slers
@@ -10230,12 +10272,15 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2020-TX-state_house-132,general,gina-calanni,Gina Calanni,Gina Calanni,D,,D,48514,1,,klarner_slers
 2020-TX-state_house-133,general,jim-murphy-tx,Jim Murphy,Jim Murphy,R,,R,50785,1,1,klarner_slers
 2020-TX-state_house-133,general,sandra-moore,Sandra Moore,Sandra G. Moore,D,,D,36550,,,klarner_slers
+2020-TX-state_house-133,general,james-harren,James Harren,James Harren,O,,O,1490,,,klarner_slers
 2020-TX-state_house-134,general,ann-johnson,Ann Johnson,Ann Johnson,D,,D,56895,,1,klarner_slers
 2020-TX-state_house-134,general,sarah-davis-tx,Sarah Davis,Sarah Davis,R,,R,51960,1,,klarner_slers
 2020-TX-state_house-135,general,jon-rosenthal,Jon Rosenthal,Jon E. Rosenthal,D,,D,36760,1,1,klarner_slers
 2020-TX-state_house-135,general,justin-ray,Justin Ray,Justin Ray,R,,R,36460,,,klarner_slers
+2020-TX-state_house-135,general,paul-bilyeu,Paul Bilyeu,Paul Bilyeu,O,,O,1703,,,klarner_slers
 2020-TX-state_house-136,general,john-bucy,John Bucy,John H. Bucy III,D,,D,53887,1,1,klarner_slers
 2020-TX-state_house-136,general,mike-guevara,Mike Guevara,Mike Guevara,R,,R,43533,,,klarner_slers
+2020-TX-state_house-136,general,brian-elliott,Brian Elliott,Brian Elliott,O,,O,3653,,,klarner_slers
 2020-TX-state_house-137,general,gene-wu,Gene Wu,Gene Wu,D,,D,23502,1,1,klarner_slers
 2020-TX-state_house-137,general,lee-sharp,Lee Sharp,Lee Sharp,O,,O,5342,,,klarner_slers
 2020-TX-state_house-138,general,lacey-hull,Lacey Hull,Lacey Hull,R,,R,33081,,1,klarner_slers
@@ -10253,6 +10298,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2020-TX-state_house-144,general,tony-salas,Tony Salas,Tony Salas,R,,R,13528,,,klarner_slers
 2020-TX-state_house-145,general,christina-morales,Christina Morales,Christina Morales,D,,D,27415,,1,klarner_slers
 2020-TX-state_house-145,general,martha-fierro,Martha Fierro,Martha Elena Fierro,R,,R,14445,,,klarner_slers
+2020-TX-state_house-145,general,richard-aaron-howell,Richard Aaron Howell,Richard Aaron Howell,O,,O,970,,,klarner_slers
 2020-TX-state_house-146,general,shawn-thierry,Shawn Thierry,Shawn Nicole Thierry,D,,D,45151,1,1,klarner_slers
 2020-TX-state_house-146,general,jj-campbell,JJ Campbell,Jj Campbell,O,,O,6723,,,klarner_slers
 2020-TX-state_house-147,general,garnet-coleman,Garnet Coleman,Garnet F. Coleman,D,,D,58763,1,1,klarner_slers
@@ -10264,6 +10310,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2020-TX-state_house-15,general,lorena-perez-mcgill,Lorena Perez McGill,Lorena Perez McGill,D,,D,36111,,,klarner_slers
 2020-TX-state_house-150,general,valoree-swanson,Valoree Swanson,Valoree Swanson,R,,R,56512,1,1,klarner_slers
 2020-TX-state_house-150,general,michael-walsh-tx,Michael Walsh,Michael Robert Walsh,D,,D,37466,,,klarner_slers
+2020-TX-state_house-150,general,jesse-herrera,Jesse Herrera,Jesse Herrera,O,,O,3206,,,klarner_slers
 2020-TX-state_house-16,general,will-metcalf,Will Metcalf,Will Metcalf,R,,R,74821,1,1,klarner_slers
 2020-TX-state_house-17,general,john-cyrier,John Cyrier,John P. Cyrier,R,,R,45219,1,1,klarner_slers
 2020-TX-state_house-17,general,madeline-eden,Madeline Eden,Madeline Eden,D,,D,25881,,,klarner_slers
@@ -10280,6 +10327,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2020-TX-state_house-23,general,jeff-antonelli,Jeff Antonelli,Jeff Antonelli,D,,D,31154,,,klarner_slers
 2020-TX-state_house-24,general,greg-bonnen,Greg Bonnen,Greg Bonnen,R,,R,65560,1,1,klarner_slers
 2020-TX-state_house-24,general,brian-rogers,Brian Rogers,Brian J. Rogers,D,,D,25848,,,klarner_slers
+2020-TX-state_house-24,general,dick-illyes,Dick Illyes,Dick Illyes,O,,O,2356,,,klarner_slers
 2020-TX-state_house-25,general,cody-vasut,Cody Vasut,Cody Thane Vasut,R,,R,48492,,1,klarner_slers
 2020-TX-state_house-25,general,patrick-henry-tx,Patrick Henry,Patrick Henry,D,,D,19261,,,klarner_slers
 2020-TX-state_house-26,general,jacey-jetton,Jacey Jetton,Jacey Jetton,R,,R,43438,,1,klarner_slers
@@ -10315,15 +10363,18 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2020-TX-state_house-43,general,jm-lozano,JM Lozano,J. M. Lozano,R,,R,45357,1,1,klarner_slers
 2020-TX-state_house-44,general,john-kuempel,John Kuempel,John Kuempel,R,,R,67308,1,1,klarner_slers
 2020-TX-state_house-44,general,robert-bohmfalk,Robert Bohmfalk,Robert Bohmfalk,D,,D,29433,,,klarner_slers
+2020-TX-state_house-44,general,julian-mardock,Julian Mardock,Julian Mardock,O,,O,3100,,,klarner_slers
 2020-TX-state_house-45,general,erin-zwiener,Erin Zwiener,Erin Zwiener,D,,D,57383,1,1,klarner_slers
 2020-TX-state_house-45,general,carrie-isaac,Carrie Isaac,Carrie Isaac,R,,R,56175,,,klarner_slers
 2020-TX-state_house-46,general,sheryl-cole,Sheryl Cole,Sheryl Cole,D,,D,62064,1,1,klarner_slers
 2020-TX-state_house-47,general,vikki-goodwin,Vikki Goodwin,Vikki Goodwin,D,,D,66816,1,1,klarner_slers
 2020-TX-state_house-47,general,justin-berry,Justin Berry,Justin Berry,R,,R,65474,,,klarner_slers
+2020-TX-state_house-47,general,mike-clark,Mike Clark,Michael Clark,O,,O,3311,,,klarner_slers
 2020-TX-state_house-48,general,donna-howard,Donna Howard,Donna Howard,D,,D,73590,1,1,klarner_slers
 2020-TX-state_house-48,general,bill-strieber,Bill Strieber,Bill Strieber,R,,R,31382,,,klarner_slers
 2020-TX-state_house-49,general,gina-hinojosa,Gina Hinojosa,Gina Hinojosa,D,,D,80258,1,1,klarner_slers
 2020-TX-state_house-49,general,charles-allan-meyer,Charles Allan Meyer,Charles Allan Meyer,R,,R,18277,,,klarner_slers
+2020-TX-state_house-49,general,kenneth-moore,Kenneth Moore,Kenneth M. Moore,O,,O,3248,,,klarner_slers
 2020-TX-state_house-5,general,cole-hefner,Cole Hefner,Cole Hefner,R,,R,59197,1,1,klarner_slers
 2020-TX-state_house-5,general,lawyanda-prince,Lawyanda Prince,Lawyanda Prince,D,,D,14824,,,klarner_slers
 2020-TX-state_house-50,general,celia-israel,Celia Israel,Celia Israel,D,,D,63449,1,1,klarner_slers
@@ -10349,6 +10400,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2020-TX-state_house-60,general,glenn-rogers,Glenn Rogers,Glenn Rogers,R,,R,75270,,1,klarner_slers
 2020-TX-state_house-61,general,phil-king,Phil King,Phil King,R,,R,87526,1,1,klarner_slers
 2020-TX-state_house-61,general,christopher-cox,Christopher Cox,Christopher Cox,D,,D,14940,,,klarner_slers
+2020-TX-state_house-61,general,j-k-stephenson,J. K. Stephenson,J. K. Stephenson,O,,O,3049,,,klarner_slers
 2020-TX-state_house-62,general,reggie-smith,Reggie Smith,Reggie Smith,R,,R,59020,1,1,klarner_slers
 2020-TX-state_house-62,general,gary-thomas-tx,Gary Thomas,Gary D. Thomas,D,,D,16074,,,klarner_slers
 2020-TX-state_house-63,general,tan-parker,Tan Parker,Tan Parker,R,,R,73297,1,1,klarner_slers
@@ -10359,6 +10411,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2020-TX-state_house-65,general,kronda-thimesch,Kronda Thimesch,Kronda Thimesch,R,,R,38156,,,klarner_slers
 2020-TX-state_house-66,general,matt-shaheen,Matt Shaheen,Matt Shaheen,R,,R,42728,1,1,klarner_slers
 2020-TX-state_house-66,general,sharon-hirsch,Sharon Hirsch,Sharon Hirsch,D,,D,41879,,,klarner_slers
+2020-TX-state_house-66,general,shawn-jones,Shawn Jones,Shawn Jones,O,,O,1600,,,klarner_slers
 2020-TX-state_house-67,general,jeff-leach,Jeff Leach,Jeff Leach,R,,R,49113,1,1,klarner_slers
 2020-TX-state_house-67,general,lorenzo-sanchez,Lorenzo Sanchez,Lorenzo Sanchez,D,,D,45867,,,klarner_slers
 2020-TX-state_house-68,general,drew-springer,Drew Springer,Drew Springer,R,,R,56656,1,1,klarner_slers
@@ -10391,11 +10444,13 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2020-TX-state_house-84,general,john-gibson-tx,John Gibson,John Gibson,D,,D,22208,,,klarner_slers
 2020-TX-state_house-85,general,phil-stephenson,Phil Stephenson,Phil Stephenson,R,,R,43024,1,1,klarner_slers
 2020-TX-state_house-85,general,joey-cardenas,Joey Cardenas,Joey Cardenas III,D,,D,31372,,,klarner_slers
+2020-TX-state_house-85,general,michael-miller,Michael Miller,Michael L. Miller,O,,O,1838,,,klarner_slers
 2020-TX-state_house-86,general,john-smithee,John Smithee,John Smithee,R,,R,67985,1,1,klarner_slers
 2020-TX-state_house-87,general,four-price,Four Price,Four Price,R,,R,44412,1,1,klarner_slers
 2020-TX-state_house-88,general,ken-king,Ken King,Ken King,R,,R,45771,1,1,klarner_slers
 2020-TX-state_house-89,general,candy-noble,Candy Noble,Candy Noble,R,,R,58102,1,1,klarner_slers
 2020-TX-state_house-89,general,sugar-ray-ash,Sugar Ray Ash,Sugar Ray Ash,D,,D,37837,,,klarner_slers
+2020-TX-state_house-89,general,ed-kless,Ed Kless,Ed Kless,O,,O,2466,,,klarner_slers
 2020-TX-state_house-9,general,chris-paddie,Chris Paddie,Chris Paddie,R,,R,62151,1,1,klarner_slers
 2020-TX-state_house-90,general,ramon-romero,Ramon Romero,Ramon Romero,D,,D,25329,1,1,klarner_slers
 2020-TX-state_house-90,general,elva-camacho,Elva Camacho,Elva Camacho,R,,R,9656,,,klarner_slers
@@ -10403,15 +10458,19 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2020-TX-state_house-91,general,jeromey-sims,Jeromey Sims,Jeromey Sims,D,,D,25521,,,klarner_slers
 2020-TX-state_house-92,general,jeff-cason,Jeff Cason,Jeff Cason,R,,R,39875,,1,klarner_slers
 2020-TX-state_house-92,general,jeff-whitfield,Jeff Whitfield,Jeff Whitfield,D,,D,36996,,,klarner_slers
+2020-TX-state_house-92,general,brody-mulligan,Brody Mulligan,Brody Mulligan,O,,O,1513,,,klarner_slers
 2020-TX-state_house-93,general,matt-krause,Matt Krause,Matt Krause,R,,R,45876,1,1,klarner_slers
 2020-TX-state_house-93,general,lydia-bean,Lydia Bean,Lydia Bean,D,,D,38339,,,klarner_slers
 2020-TX-state_house-94,general,tony-tinderholt,Tony Tinderholt,Tony Tinderholt,R,,R,38602,1,1,klarner_slers
 2020-TX-state_house-94,general,alisa-simmons,Alisa Simmons,Alisa Simmons,D,,D,34757,,,klarner_slers
+2020-TX-state_house-94,general,jessica-pallett,Jessica Pallett,Jessica Pallett,O,,O,2371,,,klarner_slers
 2020-TX-state_house-95,general,nicole-collier,Nicole Collier,Nicole Collier,D,,D,46120,1,1,klarner_slers
 2020-TX-state_house-96,general,david-cook-tx,David Cook,David Cook,R,,R,45053,,1,klarner_slers
 2020-TX-state_house-96,general,joe-drago,Joe Drago,Joe Drago,D,,D,40550,,,klarner_slers
+2020-TX-state_house-96,general,nelson-range,Nelson Range,Nelson Range,O,,O,2362,,,klarner_slers
 2020-TX-state_house-97,general,craig-goldman,Craig Goldman,Craig Goldman,R,,R,43852,1,1,klarner_slers
 2020-TX-state_house-97,general,elizabeth-beck,Elizabeth Beck,Elizabeth Beck,D,,D,37707,,,klarner_slers
+2020-TX-state_house-97,general,rod-wingo,Rod Wingo,Rod Wingo,O,,O,1884,,,klarner_slers
 2020-TX-state_house-98,general,giovanni-capriglione,Giovanni Capriglione,Giovanni Capriglione,R,,R,71459,1,1,klarner_slers
 2020-TX-state_house-98,general,debra-edmondson,Debra Edmondson,Debra Edmondson,D,,D,33867,,,klarner_slers
 2020-TX-state_house-99,general,charlie-geren,Charlie Geren,Charlie Geren,R,,R,62554,1,1,klarner_slers
@@ -10419,6 +10478,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2020-TX-state_senate-1,general,audrey-spanko,Audrey Spanko,Audrey Spanko,D,,D,87885,,,klarner_slers
 2020-TX-state_senate-11,general,larry-taylor,Larry Taylor,Larry Taylor,R,,R,231268,1,1,klarner_slers
 2020-TX-state_senate-11,general,susan-criss,Susan Criss,Susan Criss,D,,D,148225,,,klarner_slers
+2020-TX-state_senate-11,general,jared-wissel,Jared Wissel,Jared Wissel,O,,O,9519,,,klarner_slers
 2020-TX-state_senate-12,general,jane-nelson,Jane Nelson,Jane Nelson,R,,R,293399,1,1,klarner_slers
 2020-TX-state_senate-12,general,shadi-zitoon,Shadi Zitoon,Shadi Zitoon,D,,D,177610,,,klarner_slers
 2020-TX-state_senate-13,general,borris-miles,Borris Miles,Borris L. Miles,D,,D,200195,1,1,klarner_slers
@@ -10433,6 +10493,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2020-TX-state_senate-18,general,michael-antalan,Michael Antalan,Michael Antalan,D,,D,144489,,,klarner_slers
 2020-TX-state_senate-19,general,roland-gutierrez,Roland Gutierrez,Roland Gutierrez,D,,D,158726,,1,klarner_slers
 2020-TX-state_senate-19,general,pete-flores,Pete Flores,Peter P. Flores,R,,R,148213,,,klarner_slers
+2020-TX-state_senate-19,general,jo-anne-valdivia,Jo-Anne Valdivia,Jo-Anne Valdivia,O,,O,11465,,,klarner_slers
 2020-TX-state_senate-20,general,juan-hinojosa-tx,Juan Hinojosa,Juan Hinojosa,D,,D,154311,1,1,klarner_slers
 2020-TX-state_senate-20,general,judy-cutright,Judy Cutright,Judy Cutright,R,,R,109563,,,klarner_slers
 2020-TX-state_senate-21,general,judith-zaffirini,Judith Zaffirini,Judith Zaffirini,D,,D,167672,1,1,klarner_slers
@@ -10458,6 +10519,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2020-TX-state_senate-30-special,runoff,shelley-luther,Shelley Luther,Shelley Luther,R,,O,25235,,,ballotpedia
 2020-TX-state_senate-4,general,brandon-creighton,Brandon Creighton,Brandon Creighton,R,,R,281105,1,1,klarner_slers
 2020-TX-state_senate-4,general,jay-stittleburg,Jay Stittleburg,Jay Stittleburg,D,,D,126019,,,klarner_slers
+2020-TX-state_senate-4,general,cameron-brock,Cameron Brock,Cameron Brock,O,,O,10277,,,klarner_slers
 2020-TX-state_senate-6,general,carol-alvarado,Carol Alvarado,Carol Alvarado,D,,D,137895,,1,klarner_slers
 2020-TX-state_senate-6,general,timothy-duffield,Timothy Duffield,Timothy Duffield,O,,O,26166,,,klarner_slers
 2020-UT-attorney_general,general,greg-skordas,Greg Skordas,Greg Skordas,D,,D,489500,,,medsl
@@ -11319,8 +11381,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2020-WA-state_senate-28,general,steve-oban,Steve Oban,Steve Oban,R,,R,34793,1,,klarner_slers
 2020-WA-state_senate-3,general,andy-billig,Andy Billig,Andy Billig,D,,D,38858,1,1,klarner_slers
 2020-WA-state_senate-3,general,dave-lucas,Dave Lucas,Dave Lucas,R,,R,27848,,,klarner_slers
-2020-WA-state_senate-38,general,,Democratic candidates,,D,,D,39799,,,klarner_slers
-2020-WA-state_senate-38,general,,Republican candidates,,R,,R,27818,,,klarner_slers
+2020-WA-state_senate-38,general,june-robinson,June Robinson,June Robinson,D,,D,39799,1,1,klarner_slers
+2020-WA-state_senate-38,general,bernard-moody,Bernard Moody,Bernard Moody,R,,R,27818,,,klarner_slers
 2020-WA-state_senate-39,general,keith-wagoner,Keith Wagoner,Keith L. Wagoner,R,,R,52386,1,1,klarner_slers
 2020-WA-state_senate-39,general,kathryn-lewandowsky,Kathryn Lewandowsky,Kathryn A. Lewandowsky,O,,O,27578,,,klarner_slers
 2020-WA-state_senate-4,general,mike-padden,Mike Padden,Mike Padden,R,,R,56161,1,1,klarner_slers

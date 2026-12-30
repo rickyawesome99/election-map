@@ -14,11 +14,28 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2023-FL-state_house-24-special,general,ryan-chamberlin,Ryan Chamberlin,Ryan Chamberlin,R,,R,6685,,1,ballotpedia
 2023-FL-state_house-24-special,general,r-fox,R. Fox,Robert Fox (R),O,Write-in,O,883,,,ballotpedia
 2023-FL-state_house-24-special,general,,Other candidates,,O,,O,1886,,,ballotpedia
+2023-GA-state_house-119-special,general,holt-persinger,Holt Persinger,Holt Persinger,R,,R,910,,,state_election_office
+2023-GA-state_house-119-special,general,charles-chase,Charles Chase,Charles Chase III,R,,O,831,,,state_election_office
+2023-GA-state_house-119-special,general,bill-ritter,Bill Ritter,Bill Ritter,R,,O,596,,,state_election_office
+2023-GA-state_house-119-special,general,renee-lord,Renee Lord,Renee Lord,R,,O,406,,,state_election_office
+2023-GA-state_house-119-special,general,shelbey-diamond-alexander,Shelbey Diamond-Alexander,Shelbey Diamond-Alexander,D,,O,382,,,state_election_office
+2023-GA-state_house-119-special,general,joseph-grodzicki,Joseph Grodzicki,Joseph Grodzicki,R,,O,73,,,state_election_office
+2023-GA-state_house-119-special,general,joe-price,Joe Price,Joe Price,R,,O,64,,,state_election_office
 2023-GA-state_house-119-special,runoff,holt-persinger,Holt Persinger,Holt Persinger,R,,R,1400,,1,ballotpedia
 2023-GA-state_house-119-special,runoff,charles-chase,Charles Chase,Charles Chase III,R,,O,963,,,ballotpedia
 2023-GA-state_house-172-special,general,chas-cannon,Chas Cannon,Charles Cannon,R,,R,3428,,1,ballotpedia
+2023-GA-state_house-68-special,general,mark-baker,Mark Baker,Mark Baker,D,,O,645,,,state_election_office
+2023-GA-state_house-68-special,general,derrick-jackson,Derrick Jackson,Derrick Jackson,D,,D,628,,,state_election_office
+2023-GA-state_house-68-special,general,taiwo-idowu,Taiwo Idowu,Taiwo Idowu,D,,O,342,,,state_election_office
+2023-GA-state_house-68-special,general,jane-williams,Jane Williams,Jane Williams,D,,O,262,,,state_election_office
+2023-GA-state_house-68-special,general,john-culbreth,John Culbreth,John Culbreth,D,,O,70,,,state_election_office
 2023-GA-state_house-68-special,runoff,derrick-jackson,Derrick Jackson,Derrick Jackson,D,,D,918,,1,ballotpedia
 2023-GA-state_house-68-special,runoff,mark-baker,Mark Baker,Mark Baker,D,,O,903,,,ballotpedia
+2023-GA-state_house-7-special,general,sheree-ralston,Sheree Ralston,Sheree Ralston,R,,O,3583,,,state_election_office
+2023-GA-state_house-7-special,general,johnny-chastain,Johnny Chastain,Johnny Chastain,R,,R,3130,,,state_election_office
+2023-GA-state_house-7-special,general,justin-heitman,Justin Heitman,Justin Heitman,R,,O,590,,,state_election_office
+2023-GA-state_house-7-special,general,brian-pritchard,Brian Pritchard,Brian K. Pritchard,R,,O,490,,,state_election_office
+2023-GA-state_house-7-special,general,richie-stone,Richie Stone,Richie Stone,R,,O,169,,,state_election_office
 2023-GA-state_house-7-special,runoff,johnny-chastain,Johnny Chastain,Johnny Chastain,R,,R,4565,,1,ballotpedia
 2023-GA-state_house-7-special,runoff,sheree-ralston,Sheree Ralston,Sheree Ralston,R,,O,4085,,,ballotpedia
 2023-GA-state_house-75-special,general,eric-bell,Eric Bell,Eric Bell II,D,,D,2222,,1,ballotpedia
@@ -417,8 +434,11 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2023-MS-state_house-23,general,andy-stepp,Andy Stepp,Andrew 'Andy' Stepp,R,,R,5829,,1,ms_sos
 2023-MS-state_house-23,general,danny-lampley,Danny Lampley,Danny Lampley,D,,D,1283,,,ms_sos
 2023-MS-state_house-23,general,andy-clark-ms,Andy Clark,Andy Clark,O,,O,994,,,ms_sos
-2023-MS-state_house-23-special,runoff,perry-van-bailey,Perry Van Bailey,Perry Van Bailey,O,Nonpartisan,O,1195,,1,ballotpedia
-2023-MS-state_house-23-special,runoff,andy-stepp,Andy Stepp,Andrew Stepp,O,Nonpartisan,O,1188,,,ballotpedia
+2023-MS-state_house-23-special,general,andy-stepp,Andy Stepp,Andrew Stepp,O,Nonpartisan,O,1142,,,ms_sos
+2023-MS-state_house-23-special,general,perry-van-bailey,Perry Van Bailey,Perry Van Bailey,O,Nonpartisan,O,900,,,ms_sos
+2023-MS-state_house-23-special,general,andy-clark-ms,Andy Clark,Andy Clark,O,Nonpartisan,O,317,,,ms_sos
+2023-MS-state_house-23-special,runoff,perry-van-bailey,Perry Van Bailey,Perry Van Bailey,O,Nonpartisan,O,1195,,1,ms_sos
+2023-MS-state_house-23-special,runoff,andy-stepp,Andy Stepp,Andrew Stepp,O,Nonpartisan,O,1188,,,ms_sos
 2023-MS-state_house-24,general,jeff-hale,Jeff Hale,Jeffery S. Hale,R,,R,4064,1,1,ms_sos
 2023-MS-state_house-24,general,david-olds,David Olds,David G. Olds,D,,D,1971,,,ms_sos
 2023-MS-state_house-25,general,dan-eubanks,Dan Eubanks,Dan Eubanks,R,,R,3745,1,1,ms_sos

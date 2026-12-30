@@ -1,0 +1,87 @@
+{ "election_name" : "General Election", "election_date" : "November 6, 2018", "last_updated" : "November 19, 2018 03:04 PM", "precinct_count" : "2", "precincts_reporting" : "2", "contests" : [
+  { "name" : "Senator in Congress", "contest_number" : "301", "total_votes" : "2128", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Robert G. Flanders, Jr.", "party_code" : "REP", "votes" : "1129" }, 
+    { "name" : "Sheldon Whitehouse", "party_code" : "DEM", "votes" : "995" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "4" } ] },
+  { "name" : "Representative in Congress District 2", "contest_number" : "303", "total_votes" : "2112", "votes_allowed" : "1", "candidates" : [
+    { "name" : "James R. Langevin", "party_code" : "DEM", "votes" : "1106" }, 
+    { "name" : "Salvatore G. Caiozzo", "party_code" : "REP", "votes" : "1004" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "2" } ] },
+  { "name" : "Governor", "contest_number" : "304", "total_votes" : "2125", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Allan W. Fung", "party_code" : "REP", "votes" : "1091" }, 
+    { "name" : "Gina M. Raimondo", "party_code" : "DEM", "votes" : "781" }, 
+    { "name" : "Joseph A. Trillo", "party_code" : "Ind", "votes" : "114" }, 
+    { "name" : "William H. Gilbert", "party_code" : "MOD", "votes" : "75" }, 
+    { "name" : "Luis Daniel Munoz", "party_code" : "Ind", "votes" : "33" }, 
+    { "name" : "Anne Armstrong", "party_code" : "Com", "votes" : "21" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "10" } ] },
+  { "name" : "Lieutenant Governor", "contest_number" : "305", "total_votes" : "2101", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Daniel J. McKee", "party_code" : "DEM", "votes" : "793" }, 
+    { "name" : "Paul E. Pence", "party_code" : "REP", "votes" : "743" }, 
+    { "name" : "Ross K. McCurdy", "party_code" : "Ind", "votes" : "467" }, 
+    { "name" : "Jonathan J. Riccitelli", "party_code" : "Ind", "votes" : "53" }, 
+    { "name" : "Joel J. Hellmann", "party_code" : "MOD", "votes" : "42" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "3" } ] },
+  { "name" : "Secretary of State", "contest_number" : "306", "total_votes" : "2084", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Nellie M. Gorbea", "party_code" : "DEM", "votes" : "1119" }, 
+    { "name" : "Pat V. Cortellessa", "party_code" : "REP", "votes" : "964" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "1" } ] },
+  { "name" : "Attorney General", "contest_number" : "307", "total_votes" : "1890", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Peter F. Neronha", "party_code" : "DEM", "votes" : "1280" }, 
+    { "name" : "Alan Gordon", "party_code" : "Com", "votes" : "591" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "19" } ] },
+  { "name" : "General Treasurer", "contest_number" : "308", "total_votes" : "2078", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Seth Magaziner", "party_code" : "DEM", "votes" : "1043" }, 
+    { "name" : "Michael G. Riley", "party_code" : "REP", "votes" : "1034" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "1" } ] },
+  { "name" : "Senator in General Assembly District 21", "contest_number" : "329", "total_votes" : "2125", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Gordon E. Rogers", "party_code" : "REP", "votes" : "895" }, 
+    { "name" : "Michael D. Fine", "party_code" : "Ind", "votes" : "785" }, 
+    { "name" : "James S. Safford", "party_code" : "DEM", "votes" : "443" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "2" } ] },
+  { "name" : "Representative in General Assembly District 40", "contest_number" : "386", "total_votes" : "2110", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Michael W. Chippendale", "party_code" : "REP", "votes" : "1309" }, 
+    { "name" : "Lauren Niedel-Gresh", "party_code" : "DEM", "votes" : "799" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "2" } ] },
+  { "name" : "Town Moderator TOWN OF FOSTER", "contest_number" : "500", "total_votes" : "1732", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Robert A. Boyden", "party_code" : "REP", "votes" : "1673" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "59" } ] },
+  { "name" : "Town Clerk TOWN OF FOSTER", "contest_number" : "501", "total_votes" : "1743", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Susan M. Dillon", "party_code" : "REP", "votes" : "1688" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "55" } ] },
+  { "name" : "Town Council TOWN OF FOSTER", "contest_number" : "502", "total_votes" : "9583", "votes_allowed" : "5", "candidates" : [
+    { "name" : "Denise L. DiFranco", "party_code" : "REP", "votes" : "1127" }, 
+    { "name" : "Cheryl A. Hawes", "party_code" : "DEM", "votes" : "1037" }, 
+    { "name" : "Christie H. Stone", "party_code" : "REP", "votes" : "995" }, 
+    { "name" : "Joseph D. Cardillo", "party_code" : "DEM", "votes" : "945" }, 
+    { "name" : "Heidi Rogers", "party_code" : "REP", "votes" : "943" }, 
+    { "name" : "Gail M. Lawson", "party_code" : "DEM", "votes" : "926" }, 
+    { "name" : "Marvin J. Nadiger, Jr.", "party_code" : "Ind", "votes" : "915" }, 
+    { "name" : "Joseph D. Carey", "party_code" : "DEM", "votes" : "900" }, 
+    { "name" : "Lisa M. Johnston", "party_code" : "REP", "votes" : "892" }, 
+    { "name" : "Robert A. Moreau", "party_code" : "REP", "votes" : "883" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "20" } ] },
+  { "name" : "Non-Partisan School Committee TOWN OF FOSTER", "contest_number" : "503", "total_votes" : "4462", "votes_allowed" : "3", "candidates" : [
+    { "name" : "Shelley D. Pezza", "party_code" : "NON", "votes" : "1521" }, 
+    { "name" : "Kathleen Tegan Swanson", "party_code" : "NON", "votes" : "1481" }, 
+    { "name" : "Brendan Scott Mara", "party_code" : "NON", "votes" : "1412" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "48" } ] },
+  { "name" : "Town Sergeant TOWN OF FOSTER", "contest_number" : "504", "total_votes" : "2030", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Michael Coggeshall", "party_code" : "DEM", "votes" : "1300" }, 
+    { "name" : "Erasmo Torres", "party_code" : "REP", "votes" : "728" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "2" } ] },
+  { "name" : "Tax Board Of Review TOWN OF FOSTER", "contest_number" : "505", "total_votes" : "2023", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Sandra Anne Sheldon", "party_code" : "REP", "votes" : "1013" }, 
+    { "name" : "Lynne Stender Rider", "party_code" : "DEM", "votes" : "1009" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "1" } ] },
+  { "name" : "1. RHODE ISLAND SCHOOL BUILDINGS - $250,000,000", "contest_number" : "656", "total_votes" : "2068", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1232" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "836" } ] },
+  { "name" : "2. HIGHER EDUCATION FACILITIES - $70,000,000", "contest_number" : "657", "total_votes" : "2061", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1143" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "918" } ] },
+  { "name" : "3. GREEN ECONOMY AND CLEAN WATER - $47,300,000", "contest_number" : "658", "total_votes" : "2069", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1382" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "687" }
+  ]}
+]}

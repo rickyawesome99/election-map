@@ -1,0 +1,66 @@
+{ "election_name" : "General Election", "election_date" : "November 8, 2016", "last_updated" : "February 27, 2017 03:28 PM", "precinct_count" : "6", "precincts_reporting" : "6", "contests" : [
+  { "name" : "Presidential Electors For:", "contest_number" : "301", "total_votes" : "9758", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Hillary Clinton", "party_code" : "DEM", "votes" : "6153" }, 
+    { "name" : "Donald J. Trump", "party_code" : "REP", "votes" : "2898" }, 
+    { "name" : "Gary Johnson", "party_code" : "Lib", "votes" : "340" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "246" }, 
+    { "name" : "Jill Stein", "party_code" : "Grn", "votes" : "110" }, 
+    { "name" : "&quot;Rocky&quot; Roque  De La Fuente", "party_code" : "AMD", "votes" : "11" } ] },
+  { "name" : "Representative in Congress District 1", "contest_number" : "302", "total_votes" : "9218", "votes_allowed" : "1", "candidates" : [
+    { "name" : "David N. Cicilline", "party_code" : "DEM", "votes" : "5471" }, 
+    { "name" : "Harold Russell Taub", "party_code" : "REP", "votes" : "3708" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "39" } ] },
+  { "name" : "Senator in General Assembly District 32", "contest_number" : "335", "total_votes" : "9438", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Cynthia Armour Coyne", "party_code" : "DEM", "votes" : "4924" }, 
+    { "name" : "James A. Kazounis", "party_code" : "REP", "votes" : "4488" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "26" } ] },
+  { "name" : "Representative in General Assembly District 66", "contest_number" : "407", "total_votes" : "4370", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Joy S. Hearn", "party_code" : "DEM", "votes" : "4199" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "171" } ] },
+  { "name" : "Representative in General Assembly District 67", "contest_number" : "408", "total_votes" : "3780", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Jason Knight", "party_code" : "DEM", "votes" : "2619" }, 
+    { "name" : "Daryl Gould", "party_code" : "Lib", "votes" : "952" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "209" } ] },
+  { "name" : "Moderator Town of Barrington", "contest_number" : "417", "total_votes" : "7596", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Julia P. Califano", "party_code" : "DEM", "votes" : "7421" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "175" } ] },
+  { "name" : "Town Council Town of Barrington", "contest_number" : "418", "total_votes" : "24303", "votes_allowed" : "3", "candidates" : [
+    { "name" : "Steven J. Boyajian", "party_code" : "DEM", "votes" : "4524" }, 
+    { "name" : "Kate G. Weymouth", "party_code" : "DEM", "votes" : "4384" }, 
+    { "name" : "Peter N. Dennehy", "party_code" : "REP", "votes" : "3930" }, 
+    { "name" : "Ann P. Strong", "party_code" : "Ind", "votes" : "3911" }, 
+    { "name" : "Melissa M. Horne", "party_code" : "DEM", "votes" : "3891" }, 
+    { "name" : "Geoffrey E. Grove", "party_code" : "REP", "votes" : "3608" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "55" } ] },
+  { "name" : "School Committee Town of Barrington", "contest_number" : "419", "total_votes" : "21227", "votes_allowed" : "3", "candidates" : [
+    { "name" : "Anna S. Clancy", "party_code" : "DEM", "votes" : "5767" }, 
+    { "name" : "Megan P. Douglas", "party_code" : "DEM", "votes" : "5245" }, 
+    { "name" : "Gina M. Pine", "party_code" : "Ind", "votes" : "5026" }, 
+    { "name" : "Pamela J. Lauria", "party_code" : "DEM", "votes" : "4971" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "218" } ] },
+  { "name" : "1. STATE CONSTITUTIONAL APPROVAL", "contest_number" : "635", "total_votes" : "9440", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "5211" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "4229" } ] },
+  { "name" : "2. AMENDMENT TO THE CONSTITUTION OF THE STATE", "contest_number" : "636", "total_votes" : "9140", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "7849" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1291" } ] },
+  { "name" : "3. VETERANS HOME BONDS - $27,000,000", "contest_number" : "638", "total_votes" : "9396", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "7893" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1503" } ] },
+  { "name" : "4. LEVERAGING HIGHER EDUCATION TO CREATE JOBS", "contest_number" : "639", "total_votes" : "9264", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "5861" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3403" } ] },
+  { "name" : "5. PORT INFRASTRUCTURE BONDS - $70,000,000", "contest_number" : "640", "total_votes" : "9142", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "5873" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3269" } ] },
+  { "name" : "6. GREEN ECONOMY BONDS - $35,000,000", "contest_number" : "641", "total_votes" : "9288", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "6787" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2501" } ] },
+  { "name" : "7. HOUSING OPPORTUNITY BONDS - $50,000,000", "contest_number" : "642", "total_votes" : "9228", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "4809" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "4419" } ] },
+  { "name" : "8. CONSTRUCTION OF NEW BARRINGTON MIDDLE SCHOOL BOND", "contest_number" : "643", "total_votes" : "9407", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "6003" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3404" }
+  ]}
+]}

@@ -1,0 +1,142 @@
+{ "election_name" : "General Election", "election_date" : "November 8, 2016", "last_updated" : "February 27, 2017 03:28 PM", "precinct_count" : "32", "precincts_reporting" : "32", "contests" : [
+  { "name" : "Presidential Electors For:", "contest_number" : "301", "total_votes" : "23001", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Hillary Clinton", "party_code" : "DEM", "votes" : "15574" }, 
+    { "name" : "Donald J. Trump", "party_code" : "REP", "votes" : "6221" }, 
+    { "name" : "Gary Johnson", "party_code" : "Lib", "votes" : "533" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "369" }, 
+    { "name" : "Jill Stein", "party_code" : "Grn", "votes" : "268" }, 
+    { "name" : "&quot;Rocky&quot; Roque  De La Fuente", "party_code" : "AMD", "votes" : "36" } ] },
+  { "name" : "Representative in Congress District 1", "contest_number" : "302", "total_votes" : "20970", "votes_allowed" : "1", "candidates" : [
+    { "name" : "David N. Cicilline", "party_code" : "DEM", "votes" : "15516" }, 
+    { "name" : "Harold Russell Taub", "party_code" : "REP", "votes" : "5324" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "130" } ] },
+  { "name" : "Senator in General Assembly District 8", "contest_number" : "311", "total_votes" : "7176", "votes_allowed" : "1", "candidates" : [
+    { "name" : "James E. Doyle, II", "party_code" : "DEM", "votes" : "6760" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "416" } ] },
+  { "name" : "Senator in General Assembly District 15", "contest_number" : "318", "total_votes" : "6108", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Donna M. Nesselbush", "party_code" : "DEM", "votes" : "5905" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "203" } ] },
+  { "name" : "Senator in General Assembly District 16", "contest_number" : "319", "total_votes" : "1478", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Elizabeth A. Crowley", "party_code" : "DEM", "votes" : "1457" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "21" } ] },
+  { "name" : "Senator in General Assembly District 18", "contest_number" : "321", "total_votes" : "3263", "votes_allowed" : "1", "candidates" : [
+    { "name" : "William J. Conley, Jr.", "party_code" : "DEM", "votes" : "3157" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "106" } ] },
+  { "name" : "Representative in General Assembly District 46", "contest_number" : "387", "total_votes" : "293", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Jeremiah T. O&#39;Grady", "party_code" : "DEM", "votes" : "200" }, 
+    { "name" : "John J. Cullen", "party_code" : "Ind", "votes" : "42" }, 
+    { "name" : "Bradley J. Collins", "party_code" : "Ind", "votes" : "28" }, 
+    { "name" : "Paul J. DiDomenico", "party_code" : "Ind", "votes" : "19" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "4" } ] },
+  { "name" : "Representative in General Assembly District 58", "contest_number" : "399", "total_votes" : "3431", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Carlos Eduardo Tobon", "party_code" : "DEM", "votes" : "2554" }, 
+    { "name" : "Jonathan Vallecilla", "party_code" : "Ind", "votes" : "857" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "20" } ] },
+  { "name" : "Representative in General Assembly District 59", "contest_number" : "400", "total_votes" : "4148", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Jean Philippe Barros", "party_code" : "DEM", "votes" : "3044" }, 
+    { "name" : "Lori J. Barden", "party_code" : "Ind", "votes" : "834" }, 
+    { "name" : "Andrew E. Maguire", "party_code" : "Ind", "votes" : "258" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "12" } ] },
+  { "name" : "Representative in General Assembly District 60", "contest_number" : "401", "total_votes" : "3300", "votes_allowed" : "1", "candidates" : [
+    { "name" : "David A. Coughlin, Jr.", "party_code" : "DEM", "votes" : "2735" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "565" } ] },
+  { "name" : "Representative in General Assembly District 61", "contest_number" : "402", "total_votes" : "4440", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Raymond H. Johnston, Jr.", "party_code" : "DEM", "votes" : "2886" }, 
+    { "name" : "James W. Obenchain", "party_code" : "Ind", "votes" : "1539" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "15" } ] },
+  { "name" : "Representative in General Assembly District 62", "contest_number" : "403", "total_votes" : "3879", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Mary Duffy Messier", "party_code" : "DEM", "votes" : "3772" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "107" } ] },
+  { "name" : "Mayor City of Pawtucket", "contest_number" : "572", "total_votes" : "20764", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Donald R. Grebien", "party_code" : "DEM", "votes" : "15545" }, 
+    { "name" : "John T. Arcaro", "party_code" : "SOS", "votes" : "5090" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "129" } ] },
+  { "name" : "Council At-Large City of Pawtucket", "contest_number" : "573", "total_votes" : "39833", "votes_allowed" : "3", "candidates" : [
+    { "name" : "Sandra C. Cano", "party_code" : "DEM", "votes" : "13461" }, 
+    { "name" : "Lorenzo C. Tetreault", "party_code" : "DEM", "votes" : "9890" }, 
+    { "name" : "Albert Joseph Vitali, Jr.", "party_code" : "DEM", "votes" : "9375" }, 
+    { "name" : "Rodney A. Barber", "party_code" : "Ind", "votes" : "6726" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "381" } ] },
+  { "name" : "Council Pawtucket District 1", "contest_number" : "574", "total_votes" : "2970", "votes_allowed" : "1", "candidates" : [
+    { "name" : "David P. Moran", "party_code" : "DEM", "votes" : "2877" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "93" } ] },
+  { "name" : "Council Pawtucket District 2", "contest_number" : "575", "total_votes" : "3148", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Mark J. WildenhainDEM", "party_code" : "DEM", "votes" : "3075" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "73" } ] },
+  { "name" : "Council Pawtucket District 3", "contest_number" : "576", "total_votes" : "3423", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Terrence E. Mercer", "party_code" : "DEM", "votes" : "3348" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "75" } ] },
+  { "name" : "Council Pawtucket District 4", "contest_number" : "577", "total_votes" : "3063", "votes_allowed" : "1", "candidates" : [
+    { "name" : "John J. Barry, III", "party_code" : "DEM", "votes" : "2987" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "76" } ] },
+  { "name" : "Council Pawtucket District 5", "contest_number" : "578", "total_votes" : "2598", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Meghan E. Kallman", "party_code" : "DEM", "votes" : "2538" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "60" } ] },
+  { "name" : "Council Pawtucket District 6", "contest_number" : "579", "total_votes" : "2984", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Timothy P. Rudd, Jr.", "party_code" : "DEM", "votes" : "2920" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "64" } ] },
+  { "name" : "School Committee City of Pawtucket", "contest_number" : "580", "total_votes" : "72747", "votes_allowed" : "7", "candidates" : [
+    { "name" : "Michael Anthony Araujo", "party_code" : "DEM", "votes" : "12050" }, 
+    { "name" : "Elena Vasquez", "party_code" : "DEM", "votes" : "10978" }, 
+    { "name" : "Joanne M. Bonollo", "party_code" : "DEM", "votes" : "10364" }, 
+    { "name" : "John J. Crowley", "party_code" : "DEM", "votes" : "9912" }, 
+    { "name" : "Erin Dube", "party_code" : "DEM", "votes" : "9654" }, 
+    { "name" : "Gerard A. Charbonneau", "party_code" : "DEM", "votes" : "9523" }, 
+    { "name" : "Joseph C. Knight", "party_code" : "DEM", "votes" : "9221" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "1045" } ] },
+  { "name" : "1. STATE CONSTITUTIONAL APPROVAL", "contest_number" : "635", "total_votes" : "19631", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "12280" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "7351" } ] },
+  { "name" : "2. AMENDMENT TO THE CONSTITUTION OF THE STATE", "contest_number" : "636", "total_votes" : "18875", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "14915" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3960" } ] },
+  { "name" : "3. VETERANS HOME BONDS - $27,000,000", "contest_number" : "638", "total_votes" : "19488", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "17066" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2422" } ] },
+  { "name" : "4. LEVERAGING HIGHER EDUCATION TO CREATE JOBS", "contest_number" : "639", "total_votes" : "19390", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "13166" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "6224" } ] },
+  { "name" : "5. PORT INFRASTRUCTURE BONDS - $70,000,000", "contest_number" : "640", "total_votes" : "20021", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "13449" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "6572" } ] },
+  { "name" : "6. GREEN ECONOMY BONDS - $35,000,000", "contest_number" : "641", "total_votes" : "20067", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "14925" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "5142" } ] },
+  { "name" : "7. HOUSING OPPORTUNITY BONDS - $50,000,000", "contest_number" : "642", "total_votes" : "20397", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "14647" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "5750" } ] },
+  { "name" : "8. PUBLIC RECREATION FACILITIES $2,500,000", "contest_number" : "703", "total_votes" : "19912", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "15001" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "4911" } ] },
+  { "name" : "9. SCHOOLS AND SCHOOL FACILITIES $24,000,000", "contest_number" : "704", "total_votes" : "20416", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "17178" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3238" } ] },
+  { "name" : "10. STREETS AND SIDEWALKS $1,000,000", "contest_number" : "705", "total_votes" : "19439", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "16754" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2685" } ] },
+  { "name" : "11. PUBLIC BUILDINGS $1,600,000", "contest_number" : "706", "total_votes" : "19134", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "12808" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "6326" } ] },
+  { "name" : "12. CITY HALL TOWER $5,000,000", "contest_number" : "707", "total_votes" : "19103", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "9974" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "9129" } ] },
+  { "name" : "13. SEWER AND SANITATION SYSTEM $1,600,000", "contest_number" : "708", "total_votes" : "20310", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "17088" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3222" } ] },
+  { "name" : "14. ROAD SAFETY IMPROVEMENT $1,000,000", "contest_number" : "709", "total_votes" : "20272", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "15177" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "5095" } ] },
+  { "name" : "15. BRIDGES $300,000", "contest_number" : "710", "total_votes" : "20337", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "17309" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3028" } ] },
+  { "name" : "16. CODE OF ETHICS", "contest_number" : "711", "total_votes" : "18663", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "15578" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3085" } ] },
+  { "name" : "17. CHANGES AND ADDITIONS TO THE DEPARTMENTS AND BOARDS", "contest_number" : "712", "total_votes" : "18155", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "12877" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "5278" } ] },
+  { "name" : "18. COUNCIL OUTSIDE LEGAL SERVICES", "contest_number" : "713", "total_votes" : "18172", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "11514" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "6658" }
+  ]}
+]}

@@ -1,0 +1,122 @@
+{ "election_name" : "General Election", "election_date" : "November 08, 2022", "last_updated" : "November 22, 2022 02:54 PM", "precinct_count" : "17", "precincts_reporting" : "17", "contests" : [
+  { "name" : "Representative in Congress District 2", "contest_number" : "2", "total_votes" : "14539", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Allan W. Fung", "party_code" : "REP", "votes" : "7977" }, 
+    { "name" : "DEM Seth M. Magaziner", "party_code" : "DEM", "votes" : "6103" }, 
+    { "name" : "MOD William H. Gilbert", "party_code" : "MOD", "votes" : "440" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "19" } ] },
+  { "name" : "Governor", "contest_number" : "3", "total_votes" : "14513", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Ashley Marie Kalus", "party_code" : "REP", "votes" : "7346" }, 
+    { "name" : "DEM Daniel J. McKee", "party_code" : "DEM", "votes" : "6779" }, 
+    { "name" : "Ind Zachary Baker Hurwitz", "party_code" : "Ind", "votes" : "167" }, 
+    { "name" : "Ind Paul A. Rianna, Jr.", "party_code" : "Ind", "votes" : "110" }, 
+    { "name" : "Lib Elijah J. Gizzarelli", "party_code" : "Lib", "votes" : "83" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "28" } ] },
+  { "name" : "Lieutenant Governor", "contest_number" : "4", "total_votes" : "14402", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Aaron C. Guckian", "party_code" : "REP", "votes" : "8004" }, 
+    { "name" : "DEM Sabina Matos", "party_code" : "DEM", "votes" : "5649" }, 
+    { "name" : "Ind Ross K. McCurdy", "party_code" : "Ind", "votes" : "727" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "22" } ] },
+  { "name" : "Secretary of State", "contest_number" : "5", "total_votes" : "14295", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Pat V. Cortellessa", "party_code" : "REP", "votes" : "7598" }, 
+    { "name" : "DEM Gregg Amore", "party_code" : "DEM", "votes" : "6672" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "25" } ] },
+  { "name" : "Attorney General", "contest_number" : "6", "total_votes" : "14358", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Charles C. Calenda", "party_code" : "REP", "votes" : "7384" }, 
+    { "name" : "DEM Peter F. Neronha", "party_code" : "DEM", "votes" : "6955" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "19" } ] },
+  { "name" : "General Treasurer", "contest_number" : "7", "total_votes" : "14305", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP James L. Lathrop", "party_code" : "REP", "votes" : "8149" }, 
+    { "name" : "DEM James A. Diossa", "party_code" : "DEM", "votes" : "6130" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "26" } ] },
+  { "name" : "Senator in General Assembly District 21", "contest_number" : "28", "total_votes" : "4541", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Gordon E. Rogers", "party_code" : "REP", "votes" : "2848" }, 
+    { "name" : "DEM Giang Bui", "party_code" : "DEM", "votes" : "1684" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "9" } ] },
+  { "name" : "Senator in General Assembly District 33", "contest_number" : "40", "total_votes" : "8097", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Leonidas P. Raptakis", "party_code" : "DEM", "votes" : "7544" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "553" } ] },
+  { "name" : "Representative in General Assembly District 25", "contest_number" : "70", "total_votes" : "823", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Thomas E. Noret", "party_code" : "DEM", "votes" : "770" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "53" } ] },
+  { "name" : "Representative in General Assembly District 26", "contest_number" : "71", "total_votes" : "1567", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Patricia L. Morgan", "party_code" : "REP", "votes" : "931" }, 
+    { "name" : "DEM Samara R. Yelle", "party_code" : "DEM", "votes" : "632" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "4" } ] },
+  { "name" : "Representative in General Assembly District 27", "contest_number" : "72", "total_votes" : "1529", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Patricia A. Serpa", "party_code" : "DEM", "votes" : "840" }, 
+    { "name" : "REP Andrew N. Kowalski", "party_code" : "REP", "votes" : "688" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "1" } ] },
+  { "name" : "Representative in General Assembly District 28", "contest_number" : "73", "total_votes" : "6058", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP George A. Nardone", "party_code" : "REP", "votes" : "3539" }, 
+    { "name" : "DEM Scott J. Guthrie", "party_code" : "DEM", "votes" : "2510" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "9" } ] },
+  { "name" : "Representative in General Assembly District 29", "contest_number" : "74", "total_votes" : "2686", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Sherry L. Roberts", "party_code" : "REP", "votes" : "2543" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "143" } ] },
+  { "name" : "Representative in General Assembly District 40", "contest_number" : "85", "total_votes" : "809", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Michael W. Chippendale", "party_code" : "REP", "votes" : "555" }, 
+    { "name" : "DEM Linda A. Nichols", "party_code" : "DEM", "votes" : "254" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "0" } ] },
+  { "name" : "Non-Partisan Town Council Coventry District 1", "contest_number" : "140", "total_votes" : "3099", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Jonathan J. Pascua", "party_code" : "NON", "votes" : "1778" }, 
+    { "name" : "Christopher A. Anderson", "party_code" : "NON", "votes" : "1293" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "28" } ] },
+  { "name" : "Non-Partisan Town Council Coventry District 4", "contest_number" : "141", "total_votes" : "1968", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Hillary V. Lima", "party_code" : "NON", "votes" : "1877" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "91" } ] },
+  { "name" : "Non-Partisan School Committee Coventry District 2", "contest_number" : "142", "total_votes" : "2510", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Bradford A. Mayer", "party_code" : "NON", "votes" : "2428" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "82" } ] },
+  { "name" : "Non-Partisan School Committee Coventry District 3", "contest_number" : "143", "total_votes" : "2002", "votes_allowed" : "1", "candidates" : [
+    { "name" : "John A. Cambio, Jr.", "party_code" : "NON", "votes" : "1939" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "63" } ] },
+  { "name" : "Non-Partisan School Committee Coventry District 5", "contest_number" : "144", "total_votes" : "2279", "votes_allowed" : "1", "candidates" : [
+    { "name" : "James P. Pierson", "party_code" : "NON", "votes" : "2206" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "73" } ] },
+  { "name" : "1. URI NARRAGANSETT BAY CAMPUS - $100,000,000", "contest_number" : "346", "total_votes" : "14041", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "7729" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "6312" } ] },
+  { "name" : "2. RHODE ISLAND SCHOOL BUILDINGS - $250,000,000", "contest_number" : "347", "total_votes" : "14087", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "9003" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "5084" } ] },
+  { "name" : "3. GREEN ECONOMY BONDS - $50,000,000", "contest_number" : "348", "total_votes" : "14016", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "7650" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "6366" } ] },
+  { "name" : "4. TOWN COUNCIL - NUMBER", "contest_number" : "365", "total_votes" : "13589", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "7790" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "5799" } ] },
+  { "name" : "5. TOWN COUNCIL - TERM", "contest_number" : "366", "total_votes" : "13919", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "10937" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2982" } ] },
+  { "name" : "6. SCHOOL COMMITTEE - NUMBER", "contest_number" : "367", "total_votes" : "13736", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "8241" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "5495" } ] },
+  { "name" : "7. SCHOOL COMMITTEE - TERM", "contest_number" : "368", "total_votes" : "13768", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "10818" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2950" } ] },
+  { "name" : "8. TOWN COUNCIL - STIPEND", "contest_number" : "369", "total_votes" : "13733", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "8948" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "4785" } ] },
+  { "name" : "9. SCHOOL COMMITTEE - STIPEND", "contest_number" : "370", "total_votes" : "13729", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "9058" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "4671" } ] },
+  { "name" : "10. TOWN SOLICITOR - APPOINTMENT", "contest_number" : "371", "total_votes" : "13586", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "10181" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3405" } ] },
+  { "name" : "11. CHARTER REVIEW COMMISSION - QUALIFICATION", "contest_number" : "372", "total_votes" : "13307", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "7754" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "5553" } ] },
+  { "name" : "12. COMPREHENSIVE CHARTER REVIEW COMMISSION", "contest_number" : "373", "total_votes" : "13312", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "7478" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "5834" } ] },
+  { "name" : "13. TOWN COUNCIL, SCHOOL COMMITTEE - FILLING VACANCIES", "contest_number" : "374", "total_votes" : "13338", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "9049" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "4289" } ] },
+  { "name" : "14. FINANCIAL PROVISIONS - TOWN BUDGET, ALTERNATE BUDGET", "contest_number" : "375", "total_votes" : "13570", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "7759" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "5811" } ] },
+  { "name" : "15. RHODE ISLAND CANNABIS ACT - LOCAL LICENSING", "contest_number" : "376", "total_votes" : "14023", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "8402" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "5621" }
+  ]}
+]}

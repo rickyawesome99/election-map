@@ -1,0 +1,96 @@
+{ "election_name" : "General Election", "election_date" : "November 08, 2022", "last_updated" : "November 22, 2022 02:54 PM", "precinct_count" : "12", "precincts_reporting" : "12", "contests" : [
+  { "name" : "Representative in Congress District 2", "contest_number" : "2", "total_votes" : "10790", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Allan W. Fung", "party_code" : "REP", "votes" : "6250" }, 
+    { "name" : "DEM Seth M. Magaziner", "party_code" : "DEM", "votes" : "4277" }, 
+    { "name" : "MOD William H. Gilbert", "party_code" : "MOD", "votes" : "254" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "9" } ] },
+  { "name" : "Governor", "contest_number" : "3", "total_votes" : "10796", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Ashley Marie Kalus", "party_code" : "REP", "votes" : "5563" }, 
+    { "name" : "DEM Daniel J. McKee", "party_code" : "DEM", "votes" : "4941" }, 
+    { "name" : "Ind Paul A. Rianna, Jr.", "party_code" : "Ind", "votes" : "115" }, 
+    { "name" : "Ind Zachary Baker Hurwitz", "party_code" : "Ind", "votes" : "93" }, 
+    { "name" : "Lib Elijah J. Gizzarelli", "party_code" : "Lib", "votes" : "68" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "16" } ] },
+  { "name" : "Lieutenant Governor", "contest_number" : "4", "total_votes" : "10672", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Aaron C. Guckian", "party_code" : "REP", "votes" : "5914" }, 
+    { "name" : "DEM Sabina Matos", "party_code" : "DEM", "votes" : "4202" }, 
+    { "name" : "Ind Ross K. McCurdy", "party_code" : "Ind", "votes" : "543" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "13" } ] },
+  { "name" : "Secretary of State", "contest_number" : "5", "total_votes" : "10606", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Pat V. Cortellessa", "party_code" : "REP", "votes" : "5545" }, 
+    { "name" : "DEM Gregg Amore", "party_code" : "DEM", "votes" : "5035" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "26" } ] },
+  { "name" : "Attorney General", "contest_number" : "6", "total_votes" : "10645", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Peter F. Neronha", "party_code" : "DEM", "votes" : "5431" }, 
+    { "name" : "REP Charles C. Calenda", "party_code" : "REP", "votes" : "5193" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "21" } ] },
+  { "name" : "General Treasurer", "contest_number" : "7", "total_votes" : "10606", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP James L. Lathrop", "party_code" : "REP", "votes" : "5826" }, 
+    { "name" : "DEM James A. Diossa", "party_code" : "DEM", "votes" : "4758" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "22" } ] },
+  { "name" : "Senator in General Assembly District 7", "contest_number" : "14", "total_votes" : "579", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Frank Anthony Ciccone", "party_code" : "DEM", "votes" : "537" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "42" } ] },
+  { "name" : "Senator in General Assembly District 25", "contest_number" : "32", "total_votes" : "7780", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Frank Lombardo, III", "party_code" : "DEM", "votes" : "7257" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "523" } ] },
+  { "name" : "Representative in General Assembly District 13", "contest_number" : "58", "total_votes" : "678", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Ramon A. Perez", "party_code" : "DEM", "votes" : "374" }, 
+    { "name" : "Ind Ivan J. Montanez", "party_code" : "Ind", "votes" : "290" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "14" } ] },
+  { "name" : "Representative in General Assembly District 42", "contest_number" : "87", "total_votes" : "3792", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Edward T. Cardillo, Jr.", "party_code" : "DEM", "votes" : "2010" }, 
+    { "name" : "REP Harold K. Borders, Jr.", "party_code" : "REP", "votes" : "1768" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "14" } ] },
+  { "name" : "Representative in General Assembly District 43", "contest_number" : "88", "total_votes" : "5077", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Deborah Ann Fellela", "party_code" : "DEM", "votes" : "2621" }, 
+    { "name" : "REP Nicola Antonio Grasso", "party_code" : "REP", "votes" : "2441" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "15" } ] },
+  { "name" : "Representative in General Assembly District 44", "contest_number" : "89", "total_votes" : "923", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Peter Anthony Trementozzi", "party_code" : "REP", "votes" : "472" }, 
+    { "name" : "DEM Gregory J. Costantino", "party_code" : "DEM", "votes" : "449" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "2" } ] },
+  { "name" : "Mayor Town of Johnston", "contest_number" : "211", "total_votes" : "10421", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Joseph M. Polisena, Jr.", "party_code" : "DEM", "votes" : "7186" }, 
+    { "name" : "Ind Karen E. Cappelli Chadwick", "party_code" : "Ind", "votes" : "1705" }, 
+    { "name" : "Ind Brenda Lynn Leone", "party_code" : "Ind", "votes" : "1430" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "100" } ] },
+  { "name" : "Town Council Johnston District 1", "contest_number" : "212", "total_votes" : "1419", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Linda L. Folcarelli", "party_code" : "DEM", "votes" : "1343" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "76" } ] },
+  { "name" : "Town Council Johnston District 2", "contest_number" : "213", "total_votes" : "1645", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Lauren Garzone", "party_code" : "DEM", "votes" : "1524" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "121" } ] },
+  { "name" : "Town Council Johnston District 3", "contest_number" : "214", "total_votes" : "1599", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Alfred T. Carnevale", "party_code" : "DEM", "votes" : "1516" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "83" } ] },
+  { "name" : "Town Council Johnston District 4", "contest_number" : "215", "total_votes" : "1854", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Robert V. Russo", "party_code" : "DEM", "votes" : "1773" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "81" } ] },
+  { "name" : "Town Council Johnston District 5", "contest_number" : "216", "total_votes" : "2412", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Robert J. Civetti", "party_code" : "DEM", "votes" : "1441" }, 
+    { "name" : "Ind Jeanette A. Scarcella", "party_code" : "Ind", "votes" : "948" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "23" } ] },
+  { "name" : "School Committee Johnston District 2", "contest_number" : "217", "total_votes" : "1585", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Dawn M. Aloisio", "party_code" : "DEM", "votes" : "1493" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "92" } ] },
+  { "name" : "School Committee Johnston District 3", "contest_number" : "218", "total_votes" : "1544", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Marysue Andreozzi", "party_code" : "DEM", "votes" : "1470" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "74" } ] },
+  { "name" : "School Committee Johnston District 5", "contest_number" : "219", "total_votes" : "2013", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Susan M. Mansolillo", "party_code" : "DEM", "votes" : "1905" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "108" } ] },
+  { "name" : "1. URI NARRAGANSETT BAY CAMPUS - $100,000,000", "contest_number" : "346", "total_votes" : "10109", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "5226" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "4883" } ] },
+  { "name" : "2. RHODE ISLAND SCHOOL BUILDINGS - $250,000,000", "contest_number" : "347", "total_votes" : "10195", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "7463" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2732" } ] },
+  { "name" : "3. GREEN ECONOMY BONDS - $50,000,000", "contest_number" : "348", "total_votes" : "10085", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "6041" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "4044" } ] },
+  { "name" : "4. RHODE ISLAND CANNABIS ACT - LOCAL LICENSING", "contest_number" : "397", "total_votes" : "9804", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "5490" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "4314" }
+  ]}
+]}

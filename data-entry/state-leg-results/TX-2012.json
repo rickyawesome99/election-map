@@ -226,8 +226,8 @@
    "14": {
     "demVotes": 14614,
     "repVotes": 24269,
-    "othVotes": 0,
-    "totalVotes": 38883,
+    "othVotes": 1463,
+    "totalVotes": 40346,
     "candidates": [
      {
       "name": "John Raney",
@@ -239,6 +239,11 @@
       "name": "Judy le Unes",
       "party": "D",
       "votes": 14614
+     },
+     {
+      "name": "Joshua Baker",
+      "party": "O",
+      "votes": 1463
      }
     ]
    },
@@ -454,8 +459,8 @@
    "27": {
     "demVotes": 42304,
     "repVotes": 18119,
-    "othVotes": 0,
-    "totalVotes": 60423,
+    "othVotes": 920,
+    "totalVotes": 61343,
     "candidates": [
      {
       "name": "Ronald Reynolds",
@@ -468,6 +473,11 @@
       "name": "Kris Allfrey",
       "party": "R",
       "votes": 18119
+     },
+     {
+      "name": "John Henry Petter IV",
+      "party": "O",
+      "votes": 920
      }
     ]
    },
@@ -652,8 +662,8 @@
    "38": {
     "demVotes": 22408,
     "repVotes": 7984,
-    "othVotes": 0,
-    "totalVotes": 30392,
+    "othVotes": 1274,
+    "totalVotes": 31666,
     "candidates": [
      {
       "name": "Eddie Lucio III",
@@ -666,6 +676,11 @@
       "name": "Alex Torres",
       "party": "R",
       "votes": 7984
+     },
+     {
+      "name": "Nancy Mishou",
+      "party": "O",
+      "votes": 1274
      }
     ]
    },
@@ -777,8 +792,8 @@
    "45": {
     "demVotes": 26557,
     "repVotes": 33604,
-    "othVotes": 0,
-    "totalVotes": 60161,
+    "othVotes": 2495,
+    "totalVotes": 62656,
     "candidates": [
      {
       "name": "Jason A. Isaac",
@@ -791,6 +806,11 @@
       "name": "John Adams",
       "party": "D",
       "votes": 26557
+     },
+     {
+      "name": "Jim Duke",
+      "party": "O",
+      "votes": 2495
      }
     ]
    },
@@ -818,8 +838,8 @@
    "47": {
     "demVotes": 31294,
     "repVotes": 49220,
-    "othVotes": 0,
-    "totalVotes": 80514,
+    "othVotes": 4216,
+    "totalVotes": 84730,
     "candidates": [
      {
       "name": "Paul Daniel Workman",
@@ -832,14 +852,19 @@
       "name": "Chris Frandsen",
       "party": "D",
       "votes": 31294
+     },
+     {
+      "name": "Nick Tanner",
+      "party": "O",
+      "votes": 4216
      }
     ]
    },
    "48": {
     "demVotes": 46512,
     "repVotes": 27922,
-    "othVotes": 0,
-    "totalVotes": 74434,
+    "othVotes": 4134,
+    "totalVotes": 78568,
     "candidates": [
      {
       "name": "Donna Howard",
@@ -852,6 +877,11 @@
       "name": "Robert Dartanian Thomas",
       "party": "R",
       "votes": 27922
+     },
+     {
+      "name": "Joe Edgar",
+      "party": "O",
+      "votes": 4134
      }
     ]
    },
@@ -1138,8 +1168,8 @@
    "64": {
     "demVotes": 19275,
     "repVotes": 34245,
-    "othVotes": 0,
-    "totalVotes": 53520,
+    "othVotes": 2526,
+    "totalVotes": 56046,
     "candidates": [
      {
       "name": "Myra Crownover",
@@ -1152,14 +1182,19 @@
       "name": "Mary Brown",
       "party": "D",
       "votes": 19275
+     },
+     {
+      "name": "Ian C. Kull",
+      "party": "O",
+      "votes": 2526
      }
     ]
    },
    "65": {
     "demVotes": 20481,
     "repVotes": 31386,
-    "othVotes": 0,
-    "totalVotes": 51867,
+    "othVotes": 1224,
+    "totalVotes": 53091,
     "candidates": [
      {
       "name": "Ron Simmons",
@@ -1171,6 +1206,11 @@
       "name": "Gary E. Brown",
       "party": "D",
       "votes": 20481
+     },
+     {
+      "name": "Alex Mendoza",
+      "party": "O",
+      "votes": 1224
      }
     ]
    },
@@ -1635,8 +1675,8 @@
    "93": {
     "demVotes": 18797,
     "repVotes": 29527,
-    "othVotes": 0,
-    "totalVotes": 48324,
+    "othVotes": 1768,
+    "totalVotes": 50092,
     "candidates": [
      {
       "name": "Matt Krause",
@@ -1648,6 +1688,11 @@
       "name": "Shane Hardin",
       "party": "D",
       "votes": 18797
+     },
+     {
+      "name": "Bruce Beckman",
+      "party": "O",
+      "votes": 1768
      }
     ]
    },
@@ -1715,8 +1760,8 @@
    "97": {
     "demVotes": 24159,
     "repVotes": 38139,
-    "othVotes": 0,
-    "totalVotes": 62298,
+    "othVotes": 1873,
+    "totalVotes": 64171,
     "candidates": [
      {
       "name": "Craig Goldman",
@@ -1728,6 +1773,11 @@
       "name": "Gary Grassia",
       "party": "D",
       "votes": 24159
+     },
+     {
+      "name": "Rod Wingo",
+      "party": "O",
+      "votes": 1873
      }
     ]
    },
@@ -1754,8 +1804,8 @@
    "99": {
     "demVotes": 16763,
     "repVotes": 36715,
-    "othVotes": 0,
-    "totalVotes": 53478,
+    "othVotes": 2009,
+    "totalVotes": 55487,
     "candidates": [
      {
       "name": "Charlie Geren",
@@ -1768,6 +1818,11 @@
       "name": "Michael McClure",
       "party": "D",
       "votes": 16763
+     },
+     {
+      "name": "Dan Hawkins",
+      "party": "O",
+      "votes": 2009
      }
     ]
    },
@@ -1862,8 +1917,8 @@
    "105": {
     "demVotes": 20923,
     "repVotes": 21705,
-    "othVotes": 0,
-    "totalVotes": 42628,
+    "othVotes": 725,
+    "totalVotes": 43353,
     "candidates": [
      {
       "name": "Linda Harper-Brown",
@@ -1876,6 +1931,11 @@
       "name": "Rosemary Robbins",
       "party": "D",
       "votes": 20923
+     },
+     {
+      "name": "Saul Arechar",
+      "party": "O",
+      "votes": 725
      }
     ]
    },
@@ -2051,8 +2111,8 @@
    "115": {
     "demVotes": 21784,
     "repVotes": 29082,
-    "othVotes": 0,
-    "totalVotes": 50866,
+    "othVotes": 1711,
+    "totalVotes": 52577,
     "candidates": [
      {
       "name": "Bennett Ratliff",
@@ -2064,6 +2124,11 @@
       "name": "Mary Clare Fabishak",
       "party": "D",
       "votes": 21784
+     },
+     {
+      "name": "Preston Poulter",
+      "party": "O",
+      "votes": 1711
      }
     ]
    },
@@ -2246,8 +2311,8 @@
    "125": {
     "demVotes": 28857,
     "repVotes": 17501,
-    "othVotes": 0,
-    "totalVotes": 46358,
+    "othVotes": 799,
+    "totalVotes": 47157,
     "candidates": [
      {
       "name": "Justin Rodriguez",
@@ -2259,6 +2324,11 @@
       "name": "Alma Perez Jackson",
       "party": "R",
       "votes": 17501
+     },
+     {
+      "name": "Timothy Giddens",
+      "party": "O",
+      "votes": 799
      }
     ]
    },
@@ -2618,8 +2688,8 @@
    "144": {
     "demVotes": 12446,
     "repVotes": 10885,
-    "othVotes": 0,
-    "totalVotes": 23331,
+    "othVotes": 573,
+    "totalVotes": 23904,
     "candidates": [
      {
       "name": "Mary Ann Perez",
@@ -2631,6 +2701,11 @@
       "name": "David Pineda",
       "party": "R",
       "votes": 10885
+     },
+     {
+      "name": "Robb Rourke",
+      "party": "O",
+      "votes": 573
      }
     ]
    },
@@ -2889,8 +2964,8 @@
    "8": {
     "demVotes": 99010,
     "repVotes": 178238,
-    "othVotes": 0,
-    "totalVotes": 277248,
+    "othVotes": 8899,
+    "totalVotes": 286147,
     "candidates": [
      {
       "name": "Ken Paxton",
@@ -2902,14 +2977,19 @@
       "name": "Jack G. B. Ternan Jr.",
       "party": "D",
       "votes": 99010
+     },
+     {
+      "name": "Ed Kless",
+      "party": "O",
+      "votes": 8899
      }
     ]
    },
    "9": {
     "demVotes": 89255,
     "repVotes": 136288,
-    "othVotes": 0,
-    "totalVotes": 225543,
+    "othVotes": 8034,
+    "totalVotes": 233577,
     "candidates": [
      {
       "name": "Kelly Hancock",
@@ -2921,6 +3001,11 @@
       "name": "Pete Martinez",
       "party": "D",
       "votes": 89255
+     },
+     {
+      "name": "Dave McElwee",
+      "party": "O",
+      "votes": 8034
      }
     ]
    },
@@ -3142,8 +3227,8 @@
    "21": {
     "demVotes": 129894,
     "repVotes": 56032,
-    "othVotes": 0,
-    "totalVotes": 185926,
+    "othVotes": 6147,
+    "totalVotes": 192073,
     "candidates": [
      {
       "name": "Judith Zaffirini",
@@ -3156,6 +3241,11 @@
       "name": "Grant Rostig",
       "party": "R",
       "votes": 56032
+     },
+     {
+      "name": "Joseph Morse",
+      "party": "O",
+      "votes": 6147
      }
     ]
    },

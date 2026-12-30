@@ -94,10 +94,17 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2017-GA-state_house-4-special,general,eddie-caldwell,Eddie Caldwell,Eddie Caldwell,R,,O,704,,,ballotpedia
 2017-GA-state_house-4-special,general,peter-pociask,Peter Pociask,Peter Pociask,D,,D,516,,,ballotpedia
 2017-GA-state_house-4-special,general,beau-patton,Beau Patton,Beau Patton,R,,O,426,,,ballotpedia
-2017-GA-state_house-60-special,runoff,kim-schofield,Kim Schofield,Kim Schofield,D,,D,2229,,1,ballotpedia
-2017-GA-state_house-60-special,runoff,de-andre-pickett,De'Andre Pickett,De'Andre S. Pickett,D,,O,1995,,,ballotpedia
-2017-GA-state_house-89-special,runoff,bee-nguyen,Bee Nguyen,Bee Nguyen,D,,D,4586,,1,ballotpedia
-2017-GA-state_house-89-special,runoff,sachin-varghese,Sachin Varghese,Sachin Varghese,D,,O,4159,,,ballotpedia
+2017-GA-state_house-60-special,general,kim-schofield,Kim Schofield,Kim Schofield,D,,D,1853,,,state_election_office
+2017-GA-state_house-60-special,general,de-andre-pickett,De'Andre Pickett,De'Andre S. Pickett,D,,O,1807,,,state_election_office
+2017-GA-state_house-60-special,general,sparkle-adams,Sparkle Adams,Sparkle Adams,D,,O,1510,,,state_election_office
+2017-GA-state_house-60-special,runoff,kim-schofield,Kim Schofield,Kim Schofield,D,,D,2229,,1,state_election_office
+2017-GA-state_house-60-special,runoff,de-andre-pickett,De'Andre Pickett,De'Andre S. Pickett,D,,O,1995,,,state_election_office
+2017-GA-state_house-89-special,general,bee-nguyen,Bee Nguyen,Bee Nguyen,D,,D,4255,,,state_election_office
+2017-GA-state_house-89-special,general,sachin-varghese,Sachin Varghese,Sachin Varghese,D,,O,3639,,,state_election_office
+2017-GA-state_house-89-special,general,monique-keane,Monique Keane,Monique Keane,D,,O,1865,,,state_election_office
+2017-GA-state_house-89-special,general,david-abbott-ga,David Abbott,David C. Abbott,D,,O,954,,,state_election_office
+2017-GA-state_house-89-special,runoff,bee-nguyen,Bee Nguyen,Bee Nguyen,D,,D,4586,,1,state_election_office
+2017-GA-state_house-89-special,runoff,sachin-varghese,Sachin Varghese,Sachin Varghese,D,,O,4159,,,state_election_office
 2017-GA-state_senate-32-special,general,christine-triebsch,Christine Triebsch,Christine Triebsch,D,,D,14199,,,state_election_office
 2017-GA-state_senate-32-special,general,kay-kirkpatrick,Kay Kirkpatrick,Kay Kirkpatrick,R,,R,12369,,,state_election_office
 2017-GA-state_senate-32-special,general,roy-daniels,Roy Daniels,Roy Daniels,R,,O,8912,,,state_election_office
@@ -108,10 +115,23 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2017-GA-state_senate-32-special,general,hamilton-beck,Hamilton Beck,Hamilton Beck,R,,O,2168,,,state_election_office
 2017-GA-state_senate-32-special,runoff,kay-kirkpatrick,Kay Kirkpatrick,Kay Kirkpatrick,R,,R,18619,,1,ballotpedia
 2017-GA-state_senate-32-special,runoff,christine-triebsch,Christine Triebsch,Christine Triebsch,D,,D,14057,,,ballotpedia
-2017-GA-state_senate-39-special,runoff,nikema-williams,Nikema Williams,Nikema Williams,D,,D,11522,,1,ballotpedia
-2017-GA-state_senate-39-special,runoff,linda-pritchett,Linda Pritchett,Linda Pritchett,D,,O,11047,,,ballotpedia
-2017-GA-state_senate-6-special,runoff,jen-jordan,Jen Jordan,Jen Jordan,D,,D,10688,,1,ballotpedia
-2017-GA-state_senate-6-special,runoff,jaha-howard,Jaha Howard,Jaha Howard,D,,O,6028,,,ballotpedia
+2017-GA-state_senate-39-special,general,nikema-williams,Nikema Williams,Nikema Williams,D,,D,9208,,,state_election_office
+2017-GA-state_senate-39-special,general,linda-pritchett,Linda Pritchett,Linda Pritchett,D,,O,8337,,,state_election_office
+2017-GA-state_senate-39-special,general,nick-carlson,Nick Carlson,Nick Carlson,R,,O,3840,,,state_election_office
+2017-GA-state_senate-39-special,general,marckeith-dejesus,Marckeith DeJesus,Marckeith DeJesus,D,,O,2883,,,state_election_office
+2017-GA-state_senate-39-special,general,elijah-tutt,Elijah Tutt,Elijah Tutt,D,,O,2178,,,state_election_office
+2017-GA-state_senate-39-special,runoff,nikema-williams,Nikema Williams,Nikema Williams,D,,D,11522,,1,state_election_office
+2017-GA-state_senate-39-special,runoff,linda-pritchett,Linda Pritchett,Linda Pritchett,D,,O,11047,,,state_election_office
+2017-GA-state_senate-6-special,general,jen-jordan,Jen Jordan,Jen Jordan,D,,D,5868,,,state_election_office
+2017-GA-state_senate-6-special,general,jaha-howard,Jaha Howard,Jaha Howard,D,,O,5408,,,state_election_office
+2017-GA-state_senate-6-special,general,leah-aldridge,Leah Aldridge,Leah Aldridge,R,,O,4431,,,state_election_office
+2017-GA-state_senate-6-special,general,charlie-fiveash,Charlie Fiveash,Charlie Fiveash,R,,O,4026,,,state_election_office
+2017-GA-state_senate-6-special,general,matt-bentley,Matt Bentley,Matt Bentley,R,,O,2695,,,state_election_office
+2017-GA-state_senate-6-special,general,kathy-eichenblatt,Kathy Eichenblatt,Kathy Eichenblatt,R,,O,728,,,state_election_office
+2017-GA-state_senate-6-special,general,taos-wynn,Taos Wynn,Taos Wynn,D,,O,562,,,state_election_office
+2017-GA-state_senate-6-special,general,leo-smith,Leo Smith,Leo Smith,R,,O,299,,,state_election_office
+2017-GA-state_senate-6-special,runoff,jen-jordan,Jen Jordan,Jen Jordan,D,,D,10688,,1,state_election_office
+2017-GA-state_senate-6-special,runoff,jaha-howard,Jaha Howard,Jaha Howard,D,,O,6028,,,state_election_office
 2017-IA-state_house-22-special,general,jon-jacobsen,Jon Jacobsen,Jon Jacobsen,R,,R,1070,,1,ballotpedia
 2017-IA-state_house-22-special,general,carol-forristall,Carol Forristall,Carol Forristall,O,Independent,O,804,,,ballotpedia
 2017-IA-state_house-22-special,general,ray-stevens,Ray Stevens,Ray Stevens,O,Write-in,O,450,,,ballotpedia
@@ -123,11 +143,9 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2017-IA-state_house-89-special,general,monica-kurth,Monica Kurth,Monica Hosch Kurth,D,,D,2081,,1,ballotpedia
 2017-IA-state_house-89-special,general,mike-gonzales,Mike Gonzales,Mike Gonzales,R,,R,784,,,ballotpedia
 2017-IA-state_house-89-special,general,,Other candidates,,O,,O,9,,,ballotpedia
-2017-IA-state_senate-3-special,general,jim-carlin,Jim Carlin,Jim Carlin,R,,R,3707,,1,ballotpedia
-2017-IA-state_senate-3-special,general,todd-wendt,Todd Wendt,Todd Wendt,D,,D,3083,,,ballotpedia
-2017-IA-state_senate-3-special,general,,Scattering,Scattering,O,Other,O,11,,,ballotpedia
-2017-IA-state_senate-3-special,general,,Overvote,Overvote,O,Other,O,2,,,ballotpedia
-2017-IA-state_senate-3-special,general,,Undervote,Undervote,O,Other,O,2,,,ballotpedia
+2017-IA-state_senate-3-special,general,jim-carlin,Jim Carlin,Jim Carlin,R,,R,3707,,1,state_election_office
+2017-IA-state_senate-3-special,general,todd-wendt,Todd Wendt,Todd Wendt,D,,D,3083,,,state_election_office
+2017-IA-state_senate-3-special,general,,Scattering,Scattering,O,Other,O,11,,,state_election_office
 2017-KS-house-4-special,general,ron-estes,Ron Estes,Ron Estes,R,Republican,R,64044,,1,wikipedia
 2017-KS-house-4-special,general,james-thompson,James Thompson,James Thompson,D,Democratic,D,56435,,,wikipedia
 2017-KS-house-4-special,general,chris-rockhold,Chris Rockhold,Chris Rockhold,O,Libertarian,O,2115,,,wikipedia
@@ -183,19 +201,17 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2017-MA-state_house-3rd_Essex-special,general,shaun-toohey,Shaun Toohey,Shaun P. Toohey,R,,R,3403,,,ballotpedia
 2017-MA-state_house-3rd_Essex-special,general,,Blank votes,Blank votes,O,Other,O,49,,,ballotpedia
 2017-MA-state_house-3rd_Essex-special,general,all-others,All Others,All others,O,Other,O,24,,,ballotpedia
-2017-MA-state_senate-Bristol_and_Norfolk-special,general,paul-feeney,Paul Feeney,Paul Feeney,D,,D,6985,,1,ballotpedia
-2017-MA-state_senate-Bristol_and_Norfolk-special,general,jacob-ventura,Jacob Ventura,Jacob Ventura,R,,R,6406,,,ballotpedia
-2017-MA-state_senate-Bristol_and_Norfolk-special,general,joe-shortsleeve,Joe Shortsleeve,Joe Shortsleeve,O,Independent,O,1355,,,ballotpedia
-2017-MA-state_senate-Bristol_and_Norfolk-special,general,all-others,All Others,All Others,O,Other,O,17,,,ballotpedia
-2017-MA-state_senate-Bristol_and_Norfolk-special,general,,Blank Votes,Blank Votes,O,Other,O,9,,,ballotpedia
-2017-MA-state_senate-Fourth_Middlesex-special,general,cindy-friedman,Cindy Friedman,Cindy Friedman,D,,D,7874,,1,ballotpedia
-2017-MA-state_senate-Fourth_Middlesex-special,general,ian-jackson,Ian Jackson,Ian Jackson,O,Green-Rainbow,O,832,,,ballotpedia
-2017-MA-state_senate-Worcester_and_Middlesex-special,general,dean-tran,Dean Tran,Dean Tran,R,,R,7290,,1,ballotpedia
-2017-MA-state_senate-Worcester_and_Middlesex-special,general,susan-chalifoux-zephir,Susan Chalifoux Zephir,Susan A. Chalifoux Zephir,D,,D,6614,,,ballotpedia
-2017-MA-state_senate-Worcester_and_Middlesex-special,general,claire-freda,Claire Freda,Claire M. Freda,O,Unenrolled,O,1554,,,ballotpedia
-2017-MA-state_senate-Worcester_and_Middlesex-special,general,charlene-dicalogero,Charlene Dicalogero,Charlene R. DiCalogero,O,Green-Rainbow,O,201,,,ballotpedia
-2017-MA-state_senate-Worcester_and_Middlesex-special,general,,Blank Votes,Blank Votes,O,Other,O,28,,,ballotpedia
-2017-MA-state_senate-Worcester_and_Middlesex-special,general,all-others,All Others,All Others,O,Other,O,6,,,ballotpedia
+2017-MA-state_senate-Bristol_and_Norfolk-special,general,paul-feeney,Paul Feeney,Paul Feeney,D,,D,6985,,1,state_election_office
+2017-MA-state_senate-Bristol_and_Norfolk-special,general,jacob-ventura,Jacob Ventura,Jacob Ventura,R,,R,6406,,,state_election_office
+2017-MA-state_senate-Bristol_and_Norfolk-special,general,joe-shortsleeve,Joe Shortsleeve,Joe Shortsleeve,O,Independent,O,1355,,,state_election_office
+2017-MA-state_senate-Bristol_and_Norfolk-special,general,all-others,All Others,All Others,O,Other,O,17,,,state_election_office
+2017-MA-state_senate-Fourth_Middlesex-special,general,cindy-friedman,Cindy Friedman,Cindy Friedman,D,,D,7876,,1,state_election_office
+2017-MA-state_senate-Fourth_Middlesex-special,general,ian-jackson,Ian Jackson,Ian Jackson,O,Green-Rainbow,O,832,,,state_election_office
+2017-MA-state_senate-Worcester_and_Middlesex-special,general,dean-tran,Dean Tran,Dean Tran,R,,R,7290,,1,state_election_office
+2017-MA-state_senate-Worcester_and_Middlesex-special,general,susan-chalifoux-zephir,Susan Chalifoux Zephir,Susan A. Chalifoux Zephir,D,,D,6614,,,state_election_office
+2017-MA-state_senate-Worcester_and_Middlesex-special,general,claire-freda,Claire Freda,Claire M. Freda,O,Unenrolled,O,1554,,,state_election_office
+2017-MA-state_senate-Worcester_and_Middlesex-special,general,charlene-dicalogero,Charlene Dicalogero,Charlene R. DiCalogero,O,Green-Rainbow,O,201,,,state_election_office
+2017-MA-state_senate-Worcester_and_Middlesex-special,general,all-others,All Others,All Others,O,Other,O,6,,,state_election_office
 2017-ME-state_house-56-special,general,rick-mason,Rick Mason,Richard Mason,R,,R,1180,,1,ballotpedia
 2017-ME-state_house-56-special,general,scott-gaiason,Scott Gaiason,Scott Gaiason,D,,D,868,,,ballotpedia
 2017-ME-state_house-56-special,general,,Blank votes,Blank votes,O,Other,O,28,,,ballotpedia
@@ -223,18 +239,30 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2017-MO-state_senate-8-special,general,mike-cierpiot,Mike Cierpiot,Mike Cierpiot,R,,R,12852,,1,ballotpedia
 2017-MO-state_senate-8-special,general,hillary-shields,Hillary Shields,Hillary Shields,D,,D,10872,,,ballotpedia
 2017-MO-state_senate-8-special,general,jacob-turk,Jacob Turk,Jacob Turk,O,Independent,O,1806,,,ballotpedia
-2017-MS-state_house-102-special,runoff,missy-mcgee,Missy McGee,Missy Warren McGee,O,Nonpartisan,O,2110,,1,ballotpedia
-2017-MS-state_house-102-special,runoff,kathryn-rehner,Kathryn Rehner,Kathryn Rehner,O,Nonpartisan,O,1000,,,ballotpedia
+2017-MS-state_house-102-special,general,missy-mcgee,Missy McGee,Missy Warren McGee,O,Nonpartisan,O,1491,,,ms_sos
+2017-MS-state_house-102-special,general,kathryn-rehner,Kathryn Rehner,Kathryn Rehner,O,Nonpartisan,O,812,,,ms_sos
+2017-MS-state_house-102-special,general,casey-mercier,Casey Mercier,Casey Mercier,O,Nonpartisan,O,709,,,ms_sos
+2017-MS-state_house-102-special,general,cory-ferraez,Cory Ferraez,Cory Ferraez,O,Nonpartisan,O,316,,,ms_sos
+2017-MS-state_house-102-special,runoff,missy-mcgee,Missy McGee,Missy Warren McGee,O,Nonpartisan,O,2110,,1,ms_sos
+2017-MS-state_house-102-special,runoff,kathryn-rehner,Kathryn Rehner,Kathryn Rehner,O,Nonpartisan,O,1000,,,ms_sos
 2017-MS-state_house-108-special,general,stacey-hobgood-wilkes,Stacey Hobgood-Wilkes,Stacey Hobgood Wilkes,O,Nonpartisan,O,1383,,1,ballotpedia
 2017-MS-state_house-108-special,general,tavish-cordero-kelly,Tavish Cordero Kelly,Tavish Cordero Kelly,O,Nonpartisan,O,815,,,ballotpedia
 2017-MS-state_house-108-special,general,jerry-frazier,Jerry Frazier,Jerry Frazier,O,Nonpartisan,O,536,,,ballotpedia
-2017-MS-state_house-38-special,general,cheikh-taylor,Cheikh Taylor,Cheikh Taylor,O,Nonpartisan,O,2762,,1,ballotpedia
-2017-MS-state_house-38-special,general,lisa-wynn,Lisa Wynn,Lisa Wynn,O,Nonpartisan,O,1241,,,ballotpedia
-2017-MS-state_house-38-special,general,narissa-bradford,Narissa Bradford,Narissa Bradford,O,Nonpartisan,O,595,,,ballotpedia
-2017-MS-state_house-54-special,runoff,kevin-ford-ms,Kevin Ford,Kevin Ford,O,Nonpartisan,O,1434,,1,ballotpedia
-2017-MS-state_house-54-special,runoff,randy-easterling,Randy Easterling,Randy Easterling,O,Nonpartisan,O,961,,,ballotpedia
-2017-MS-state_senate-10-special,runoff,neil-whaley,Neil Whaley,Neil Whaley,O,Nonpartisan,O,3591,,1,ballotpedia
-2017-MS-state_senate-10-special,runoff,sharon-gipson,Sharon Gipson,Sharon Gipson,O,Nonpartisan,O,2964,,,ballotpedia
+2017-MS-state_house-38-special,general,cheikh-taylor,Cheikh Taylor,Cheikh Taylor,O,Nonpartisan,O,2762,,1,ms_sos
+2017-MS-state_house-38-special,general,lisa-wynn,Lisa Wynn,Lisa Wynn,O,Nonpartisan,O,1241,,,ms_sos
+2017-MS-state_house-38-special,general,narissa-bradford,Narissa Bradford,Narissa Bradford,O,Nonpartisan,O,595,,,ms_sos
+2017-MS-state_house-54-special,general,kevin-ford-ms,Kevin Ford,Kevin Ford,O,Nonpartisan,O,931,,,ms_sos
+2017-MS-state_house-54-special,general,randy-easterling,Randy Easterling,Randy Easterling,O,Nonpartisan,O,846,,,ms_sos
+2017-MS-state_house-54-special,general,joe-bonelli,Joe Bonelli,Joe Bonelli,O,Nonpartisan,O,770,,,ms_sos
+2017-MS-state_house-54-special,runoff,kevin-ford-ms,Kevin Ford,Kevin Ford,O,Nonpartisan,O,1434,,1,ms_sos
+2017-MS-state_house-54-special,runoff,randy-easterling,Randy Easterling,Randy Easterling,O,Nonpartisan,O,961,,,ms_sos
+2017-MS-state_senate-10-special,general,neil-whaley,Neil Whaley,Neil Whaley,O,Nonpartisan,O,2244,,,ms_sos
+2017-MS-state_senate-10-special,general,sharon-gipson,Sharon Gipson,Sharon Gipson,O,Nonpartisan,O,1905,,,ms_sos
+2017-MS-state_senate-10-special,general,michael-cathey,Michael Cathey,Michael Cathey,O,Nonpartisan,O,1050,,,ms_sos
+2017-MS-state_senate-10-special,general,ray-minor,Ray Minor,Ray Minor,O,Nonpartisan,O,624,,,ms_sos
+2017-MS-state_senate-10-special,general,lennell-lucas,Lennell Lucas,Lennell Lucas,O,Nonpartisan,O,448,,,ms_sos
+2017-MS-state_senate-10-special,runoff,neil-whaley,Neil Whaley,Neil Whaley,O,Nonpartisan,O,3591,,1,ms_sos
+2017-MS-state_senate-10-special,runoff,sharon-gipson,Sharon Gipson,Sharon Gipson,O,Nonpartisan,O,2964,,,ms_sos
 2017-MS-state_senate-49-special,general,joel-carter,Joel Carter,Joel Carter,O,Nonpartisan,O,1986,,1,ballotpedia
 2017-MS-state_senate-49-special,general,dan-carr,Dan Carr,Dan Carr,O,Nonpartisan,O,1004,,,ballotpedia
 2017-MS-state_senate-49-special,general,ron-meyers,Ron Meyers,Ron Meyers,O,Nonpartisan,O,778,,,ballotpedia
@@ -511,19 +539,12 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2017-NY-state_house-27-special,general,,Other candidates,,O,,O,152,,,state_election_office
 2017-NY-state_house-71-special,general,al-taylor,Al Taylor,Al Taylor,D,"Democratic, Working Families",D,17826,,1,state_election_office
 2017-NY-state_house-71-special,general,,Other candidates,,O,,O,106,,,state_election_office
-2017-NY-state_house-9-special,general,christine-pellegrino,Christine Pellegrino,Christine Pellegrino,D,,D,5324,,1,ballotpedia
-2017-NY-state_house-9-special,general,thomas-gargiulo,Thomas Gargiulo,Thomas Gargiulo,R,,R,3181,,,ballotpedia
-2017-NY-state_house-9-special,general,thomas-gargiulo,Thomas Gargiulo,Thomas Gargiulo,O,Conservative,R,867,,,ballotpedia
-2017-NY-state_house-9-special,general,christine-pellegrino,Christine Pellegrino,Christine Pellegrino,O,Working Families,D,513,,,ballotpedia
-2017-NY-state_house-9-special,general,thomas-gargiulo,Thomas Gargiulo,Thomas Gargiulo,O,Independence,R,292,,,ballotpedia
-2017-NY-state_house-9-special,general,,Scattering,Scattering,O,Scattering,O,14,,,ballotpedia
-2017-NY-state_house-9-special,general,,Blank,Blank,O,Blank,O,5,,,ballotpedia
-2017-NY-state_house-9-special,general,,Void,Void,O,Void,O,4,,,ballotpedia
-2017-NY-state_senate-26-special,general,brian-kavanagh,Brian Kavanagh,Brian Kavanagh,D,,D,17782,,1,ballotpedia
-2017-NY-state_senate-26-special,general,unrecorded,Unrecorded,Unrecorded,O,Other,O,5079,,,ballotpedia
-2017-NY-state_senate-26-special,general,analicia-alexander,Analicia Alexander,Analicia Alexander,R,,R,4072,,,ballotpedia
-2017-NY-state_senate-26-special,general,brian-kavanagh,Brian Kavanagh,Brian Kavanagh,O,Working Families,D,2090,,,ballotpedia
-2017-NY-state_senate-26-special,general,,Write-ins,Write-ins,O,Other,O,143,,,ballotpedia
+2017-NY-state_house-9-special,general,christine-pellegrino,Christine Pellegrino,Christine Pellegrino,D,,D,5837,,1,state_election_office
+2017-NY-state_house-9-special,general,thomas-gargiulo,Thomas Gargiulo,Thomas Gargiulo,R,,R,4340,,,state_election_office
+2017-NY-state_house-9-special,general,,Other candidates,,O,,O,14,,,state_election_office
+2017-NY-state_senate-26-special,general,brian-kavanagh,Brian Kavanagh,Brian Kavanagh,D,,D,34674,,1,state_election_office
+2017-NY-state_senate-26-special,general,analicia-alexander,Analicia Alexander,Analicia Alexander,R,,R,5915,,,state_election_office
+2017-NY-state_senate-26-special,general,,Other candidates,,O,,O,186,,,state_election_office
 2017-NY-state_senate-30-special,general,brian-benjamin,Brian Benjamin,Brian Benjamin,D,,D,8106,,1,ballotpedia
 2017-NY-state_senate-30-special,general,,Scattering,Scattering,O,Scattering,O,309,,,ballotpedia
 2017-NY-state_senate-30-special,general,dawn-simmons,Dawn Simmons,Dawn Simmons,R,,R,287,,,ballotpedia

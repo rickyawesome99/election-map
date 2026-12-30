@@ -1,0 +1,81 @@
+{ "election_name" : "General Election", "election_date" : "November 3, 2020", "last_updated" : "November 24, 2020 02:34 PM", "precinct_count" : "8", "precincts_reporting" : "8", "contests" : [
+  { "name" : "Presidential Electors For:", "contest_number" : "301", "total_votes" : "9292", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Joseph R. Biden", "party_code" : "DEM", "votes" : "5123" }, 
+    { "name" : "Donald J. Trump", "party_code" : "REP", "votes" : "4017" }, 
+    { "name" : "Jo Jorgensen", "party_code" : "Lib", "votes" : "84" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "32" }, 
+    { "name" : "Roque &quot;Rocky&quot; De La Fuente", "party_code" : "All", "votes" : "17" }, 
+    { "name" : "Gloria La Riva", "party_code" : "S&L", "votes" : "10" }, 
+    { "name" : "Brian Carroll", "party_code" : "AS", "votes" : "9" } ] },
+  { "name" : "Senator in Congress", "contest_number" : "302", "total_votes" : "8785", "votes_allowed" : "1", "candidates" : [
+    { "name" : "John F. Reed", "party_code" : "DEM", "votes" : "5380" }, 
+    { "name" : "Allen R. Waters", "party_code" : "REP", "votes" : "3396" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "9" } ] },
+  { "name" : "Representative in Congress District 1", "contest_number" : "303", "total_votes" : "8238", "votes_allowed" : "1", "candidates" : [
+    { "name" : "David N. Cicilline", "party_code" : "DEM", "votes" : "5229" }, 
+    { "name" : "Frederick Wysocki", "party_code" : "Ind", "votes" : "1658" }, 
+    { "name" : "Jeffrey Edward Lemire", "party_code" : "Ind", "votes" : "1312" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "39" } ] },
+  { "name" : "Senator in General Assembly District 10", "contest_number" : "314", "total_votes" : "4351", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Walter S. Felag, Jr.", "party_code" : "DEM", "votes" : "2599" }, 
+    { "name" : "Mark W. Smiley", "party_code" : "REP", "votes" : "1748" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "4" } ] },
+  { "name" : "Senator in General Assembly District 11", "contest_number" : "315", "total_votes" : "885", "votes_allowed" : "1", "candidates" : [
+    { "name" : "James Arthur Seveney", "party_code" : "DEM", "votes" : "850" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "35" } ] },
+  { "name" : "Senator in General Assembly District 12", "contest_number" : "316", "total_votes" : "2268", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Louis P. DiPalma", "party_code" : "DEM", "votes" : "2188" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "80" } ] },
+  { "name" : "Representative in General Assembly District 70", "contest_number" : "412", "total_votes" : "5785", "votes_allowed" : "1", "candidates" : [
+    { "name" : "John G. Edwards", "party_code" : "DEM", "votes" : "3525" }, 
+    { "name" : "Christopher M. Borden", "party_code" : "REP", "votes" : "2245" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "15" } ] },
+  { "name" : "Representative in General Assembly District 71", "contest_number" : "413", "total_votes" : "2783", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Michelle E. McGaw", "party_code" : "DEM", "votes" : "1536" }, 
+    { "name" : "Amy E. Veri", "party_code" : "REP", "votes" : "1097" }, 
+    { "name" : "Nathan Joseph Melvin", "party_code" : "Ind", "votes" : "145" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "5" } ] },
+  { "name" : "Non-Partisan Town Council TOWN OF TIVERTON", "contest_number" : "590", "total_votes" : "40725", "votes_allowed" : "7", "candidates" : [
+    { "name" : "Denise M. deMedeiros", "party_code" : "NON", "votes" : "3743" }, 
+    { "name" : "Deborah G. Janick", "party_code" : "NON", "votes" : "3453" }, 
+    { "name" : "Jay P. Edwards", "party_code" : "NON", "votes" : "3437" }, 
+    { "name" : "Joseph C. Perry, Jr.", "party_code" : "NON", "votes" : "3424" }, 
+    { "name" : "William J. Vieira", "party_code" : "NON", "votes" : "2788" }, 
+    { "name" : "Donna J. Cook", "party_code" : "NON", "votes" : "2788" }, 
+    { "name" : "Michael S. Burk", "party_code" : "NON", "votes" : "2518" }, 
+    { "name" : "J. Scott Burns", "party_code" : "NON", "votes" : "2407" }, 
+    { "name" : "Nancy L. Driggs", "party_code" : "NON", "votes" : "2376" }, 
+    { "name" : "Gavin Black", "party_code" : "NON", "votes" : "2338" }, 
+    { "name" : "Joseph R. Sousa", "party_code" : "NON", "votes" : "2297" }, 
+    { "name" : "David J. Paull", "party_code" : "NON", "votes" : "2086" }, 
+    { "name" : "Sheri M. Aakre", "party_code" : "NON", "votes" : "2050" }, 
+    { "name" : "Robert D. Coulter", "party_code" : "NON", "votes" : "1804" }, 
+    { "name" : "Joel A. Bishop", "party_code" : "NON", "votes" : "1695" }, 
+    { "name" : "Raymond D. Fougere", "party_code" : "NON", "votes" : "1387" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "134" } ] },
+  { "name" : "Non-Partisan Town Clerk TOWN OF TIVERTON", "contest_number" : "591", "total_votes" : "7056", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Joan B. Chabot", "party_code" : "NON", "votes" : "4177" }, 
+    { "name" : "Thomas R. Buchanan", "party_code" : "NON", "votes" : "2846" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "33" } ] },
+  { "name" : "Non-Partisan Treasurer TOWN OF TIVERTON", "contest_number" : "592", "total_votes" : "6183", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Denise G. Saurette", "party_code" : "NON", "votes" : "6127" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "56" } ] },
+  { "name" : "Judge Of Probate TOWN OF TIVERTON", "contest_number" : "593", "total_votes" : "6361", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Richard P. D&#39;Addario", "party_code" : "DEM", "votes" : "6256" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "105" } ] },
+  { "name" : "Non-Partisan School Committee TOWN OF TIVERTON", "contest_number" : "594", "total_votes" : "14262", "votes_allowed" : "3", "candidates" : [
+    { "name" : "Diane M. Farnworth", "party_code" : "NON", "votes" : "5020" }, 
+    { "name" : "Michael C. DeCotis", "party_code" : "NON", "votes" : "4639" }, 
+    { "name" : "Jerome M. Larkin", "party_code" : "NON", "votes" : "4435" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "168" } ] },
+  { "name" : "Non-Partisan Budget Committee TOWN OF TIVERTON", "contest_number" : "595", "total_votes" : "7155", "votes_allowed" : "5", "candidates" : [
+    { "name" : "David Perry", "party_code" : "NON", "votes" : "5657" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "1498" } ] },
+  { "name" : "Town Sergeant TOWN OF TIVERTON", "contest_number" : "596", "total_votes" : "5960", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Kelly A. Levesque", "party_code" : "NON", "votes" : "5831" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "129" } ] },
+  { "name" : "1. CHANGING THE OFFICIAL NAME OF THE STATE", "contest_number" : "624", "total_votes" : "8265", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "4168" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "4097" }
+  ]}
+]}

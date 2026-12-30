@@ -1,0 +1,71 @@
+{ "election_name" : "General Election", "election_date" : "November 3, 2020", "last_updated" : "November 24, 2020 02:34 PM", "precinct_count" : "3", "precincts_reporting" : "3", "contests" : [
+  { "name" : "Presidential Electors For:", "contest_number" : "301", "total_votes" : "2865", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Donald J. Trump", "party_code" : "REP", "votes" : "1582" }, 
+    { "name" : "Joseph R. Biden", "party_code" : "DEM", "votes" : "1224" }, 
+    { "name" : "Jo Jorgensen", "party_code" : "Lib", "votes" : "34" }, 
+    { "name" : "Roque &quot;Rocky&quot; De La Fuente", "party_code" : "All", "votes" : "10" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "9" }, 
+    { "name" : "Brian Carroll", "party_code" : "AS", "votes" : "4" }, 
+    { "name" : "Gloria La Riva", "party_code" : "S&L", "votes" : "2" } ] },
+  { "name" : "Senator in Congress", "contest_number" : "302", "total_votes" : "2739", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Allen R. Waters", "party_code" : "REP", "votes" : "1407" }, 
+    { "name" : "John F. Reed", "party_code" : "DEM", "votes" : "1330" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "2" } ] },
+  { "name" : "Representative in Congress District 2", "contest_number" : "304", "total_votes" : "2736", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Robert B. Lancia", "party_code" : "REP", "votes" : "1506" }, 
+    { "name" : "James R. Langevin", "party_code" : "DEM", "votes" : "1226" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "4" } ] },
+  { "name" : "Senator in General Assembly District 21", "contest_number" : "325", "total_votes" : "2133", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Gordon E. Rogers", "party_code" : "REP", "votes" : "1918" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "215" } ] },
+  { "name" : "Representative in General Assembly District 40", "contest_number" : "382", "total_votes" : "2743", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Michael W. Chippendale", "party_code" : "REP", "votes" : "1829" }, 
+    { "name" : "Linda A. Nichols", "party_code" : "DEM", "votes" : "910" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "4" } ] },
+  { "name" : "Town Moderator TOWN OF FOSTER", "contest_number" : "492", "total_votes" : "2183", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Robert A. Boyden", "party_code" : "REP", "votes" : "2117" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "66" } ] },
+  { "name" : "Town Clerk TOWN OF FOSTER", "contest_number" : "493", "total_votes" : "2218", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Susan M. Dillon", "party_code" : "REP", "votes" : "2156" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "62" } ] },
+  { "name" : "Town Council TOWN OF FOSTER", "contest_number" : "494", "total_votes" : "11229", "votes_allowed" : "5", "candidates" : [
+    { "name" : "Heidi Rogers", "party_code" : "REP", "votes" : "1402" }, 
+    { "name" : "David A. Paolino", "party_code" : "REP", "votes" : "1366" }, 
+    { "name" : "Denise L. DiFranco", "party_code" : "REP", "votes" : "1352" }, 
+    { "name" : "Christie H. Stone", "party_code" : "REP", "votes" : "1301" }, 
+    { "name" : "Cheryl A. Hawes", "party_code" : "DEM", "votes" : "1246" }, 
+    { "name" : "Gail M. Lawson", "party_code" : "DEM", "votes" : "1165" }, 
+    { "name" : "Robert A. Moreau", "party_code" : "REP", "votes" : "1159" }, 
+    { "name" : "Anthony J. Renzi", "party_code" : "DEM", "votes" : "1135" }, 
+    { "name" : "Marvin J. Nadiger, Jr.", "party_code" : "Ind", "votes" : "1037" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "66" } ] },
+  { "name" : "Non-Partisan School Committee TOWN OF FOSTER", "contest_number" : "495", "total_votes" : "2025", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Brendan Scott Mara", "party_code" : "NON", "votes" : "1992" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "33" } ] },
+  { "name" : "Town Sergeant TOWN OF FOSTER", "contest_number" : "496", "total_votes" : "2635", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Michael Coggeshall", "party_code" : "DEM", "votes" : "1353" }, 
+    { "name" : "Kevin J. Donovan", "party_code" : "REP", "votes" : "1278" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "4" } ] },
+  { "name" : "Tax Board Of Review TOWN OF FOSTER", "contest_number" : "497", "total_votes" : "2026", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Lynne Stender Rider", "party_code" : "DEM", "votes" : "1929" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "97" } ] },
+  { "name" : "1. CHANGING THE OFFICIAL NAME OF THE STATE", "contest_number" : "624", "total_votes" : "2645", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1668" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "977" } ] },
+  { "name" : "2. COUNCIL TERMS TOWN OF FOSTER", "contest_number" : "659", "total_votes" : "2619", "votes_allowed" : "1", "candidates" : [
+    { "name" : "No", "party_code" : "NON", "votes" : "1452" }, 
+    { "name" : "Yes", "party_code" : "NON", "votes" : "1167" } ] },
+  { "name" : "3. CLERK TERMS TOWN OF FOSTER", "contest_number" : "660", "total_votes" : "2617", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Yes", "party_code" : "NON", "votes" : "1362" }, 
+    { "name" : "No", "party_code" : "NON", "votes" : "1255" } ] },
+  { "name" : "4. ANNUAL APPROPRIATIONS TOWN OF FOSTER", "contest_number" : "661", "total_votes" : "2544", "votes_allowed" : "1", "candidates" : [
+    { "name" : "No", "party_code" : "NON", "votes" : "1420" }, 
+    { "name" : "Yes", "party_code" : "NON", "votes" : "1124" } ] },
+  { "name" : "5. TOWN TREASURER NAME CHANGE TOWN OF FOSTER", "contest_number" : "662", "total_votes" : "2594", "votes_allowed" : "1", "candidates" : [
+    { "name" : "No", "party_code" : "NON", "votes" : "1326" }, 
+    { "name" : "Yes", "party_code" : "NON", "votes" : "1268" } ] },
+  { "name" : "6. TOWN PURCHASES TOWN OF FOSTER", "contest_number" : "663", "total_votes" : "2487", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Yes", "party_code" : "NON", "votes" : "1583" }, 
+    { "name" : "No", "party_code" : "NON", "votes" : "904" }
+  ]}
+]}

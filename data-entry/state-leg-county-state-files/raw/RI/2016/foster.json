@@ -1,0 +1,112 @@
+{ "election_name" : "General Election", "election_date" : "November 8, 2016", "last_updated" : "February 27, 2017 03:28 PM", "precinct_count" : "3", "precincts_reporting" : "3", "contests" : [
+  { "name" : "Presidential Electors For:", "contest_number" : "301", "total_votes" : "2534", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Donald J. Trump", "party_code" : "REP", "votes" : "1374" }, 
+    { "name" : "Hillary Clinton", "party_code" : "DEM", "votes" : "967" }, 
+    { "name" : "Gary Johnson", "party_code" : "Lib", "votes" : "99" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "55" }, 
+    { "name" : "Jill Stein", "party_code" : "Grn", "votes" : "36" }, 
+    { "name" : "&quot;Rocky&quot; Roque  De La Fuente", "party_code" : "AMD", "votes" : "3" } ] },
+  { "name" : "Representative in Congress District 2", "contest_number" : "303", "total_votes" : "2372", "votes_allowed" : "1", "candidates" : [
+    { "name" : "James R. Langevin", "party_code" : "DEM", "votes" : "1112" }, 
+    { "name" : "Rhue R. Reis", "party_code" : "REP", "votes" : "981" }, 
+    { "name" : "Jeffrey C. Johnson", "party_code" : "Ind", "votes" : "184" }, 
+    { "name" : "Salvatore G. Caiozzo", "party_code" : "Ind", "votes" : "92" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "3" } ] },
+  { "name" : "Senator in General Assembly District 21", "contest_number" : "324", "total_votes" : "2417", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Nicholas D. Kettle", "party_code" : "REP", "votes" : "1378" }, 
+    { "name" : "Margaux S. Morisseau", "party_code" : "DEM", "votes" : "1033" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "6" } ] },
+  { "name" : "Representative in General Assembly District 40", "contest_number" : "381", "total_votes" : "2393", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Michael W. Chippendale", "party_code" : "REP", "votes" : "1656" }, 
+    { "name" : "Joseph D. Cardillo", "party_code" : "DEM", "votes" : "733" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "4" } ] },
+  { "name" : "Town Moderator Town of Foster", "contest_number" : "498", "total_votes" : "2318", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Robert A. Boyden", "party_code" : "REP", "votes" : "1448" }, 
+    { "name" : "Sergio A. Spaziano", "party_code" : "DEM", "votes" : "862" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "8" } ] },
+  { "name" : "Town Clerk Town of Foster", "contest_number" : "499", "total_votes" : "2375", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Susan M. Dillon", "party_code" : "REP", "votes" : "1328" }, 
+    { "name" : "Jane Christopher", "party_code" : "DEM", "votes" : "1040" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "7" } ] },
+  { "name" : "Town Council Town of Foster", "contest_number" : "500", "total_votes" : "10621", "votes_allowed" : "5", "candidates" : [
+    { "name" : "Denise L. DiFranco", "party_code" : "REP", "votes" : "1499" }, 
+    { "name" : "Christie H. Stone", "party_code" : "REP", "votes" : "1351" }, 
+    { "name" : "Gordon E. Rogers", "party_code" : "REP", "votes" : "1274" }, 
+    { "name" : "Michael E. Dillon", "party_code" : "REP", "votes" : "1182" }, 
+    { "name" : "Cheryl A. Hawes", "party_code" : "DEM", "votes" : "1145" }, 
+    { "name" : "James J. Sheldon", "party_code" : "REP", "votes" : "1071" }, 
+    { "name" : "Lynne Stender Rider", "party_code" : "DEM", "votes" : "1034" }, 
+    { "name" : "John L. Lewis, Jr.", "party_code" : "DEM", "votes" : "1018" }, 
+    { "name" : "Jon Restivo", "party_code" : "DEM", "votes" : "996" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "51" } ] },
+  { "name" : "Non-Partisan School Committee Town of Foster", "contest_number" : "501", "total_votes" : "5693", "votes_allowed" : "3", "candidates" : [
+    { "name" : "Shelley D. Pezza", "party_code" : "NON", "votes" : "1668" }, 
+    { "name" : "Kathleen Swanson", "party_code" : "NON", "votes" : "1627" }, 
+    { "name" : "Brendan Scott Mara", "party_code" : "NON", "votes" : "1421" }, 
+    { "name" : "Ronald F. Cervasio", "party_code" : "NON", "votes" : "958" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "19" } ] },
+  { "name" : "Town Sergeant Town of Foster", "contest_number" : "502", "total_votes" : "1930", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Michael Coggeshall", "party_code" : "DEM", "votes" : "1880" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "50" } ] },
+  { "name" : "Tax Board Of Review Town of Foster", "contest_number" : "503", "total_votes" : "1886", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Ruth C. Spencer", "party_code" : "REP", "votes" : "1854" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "32" } ] },
+  { "name" : "1. STATE CONSTITUTIONAL APPROVAL", "contest_number" : "635", "total_votes" : "2437", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1312" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1125" } ] },
+  { "name" : "2. AMENDMENT TO THE CONSTITUTION OF THE STATE", "contest_number" : "636", "total_votes" : "2357", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1739" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "618" } ] },
+  { "name" : "3. VETERANS HOME BONDS - $27,000,000", "contest_number" : "638", "total_votes" : "2425", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1860" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "565" } ] },
+  { "name" : "4. LEVERAGING HIGHER EDUCATION TO CREATE JOBS", "contest_number" : "639", "total_votes" : "2376", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1326" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1050" } ] },
+  { "name" : "5. PORT INFRASTRUCTURE BONDS - $70,000,000", "contest_number" : "640", "total_votes" : "2344", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1276" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1068" } ] },
+  { "name" : "6. GREEN ECONOMY BONDS - $35,000,000", "contest_number" : "641", "total_votes" : "2387", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1383" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1004" } ] },
+  { "name" : "7. HOUSING OPPORTUNITY BONDS - $50,000,000", "contest_number" : "642", "total_votes" : "2335", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1405" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "930" } ] },
+  { "name" : "8. ARTICLE V, SCHOOL COMMITTEE", "contest_number" : "672", "total_votes" : "2357", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1301" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1056" } ] },
+  { "name" : "9. ARTICLE VI, APPOINTIVE OFFICERS AND TOWN SERGEANT", "contest_number" : "673", "total_votes" : "2346", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1565" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "781" } ] },
+  { "name" : "10. ARTICLE VI, APPOINTIVE OFFICERS AND TOWN SERGEANT", "contest_number" : "674", "total_votes" : "2316", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1489" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "827" } ] },
+  { "name" : "11. ARTICLE VII, PUBLIC WORKS DEPARTMENT", "contest_number" : "675", "total_votes" : "2326", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1531" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "795" } ] },
+  { "name" : "12. ARTICLE VII, PUBLIC WORKS DEPARTMENT", "contest_number" : "676", "total_votes" : "2313", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1463" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "850" } ] },
+  { "name" : "13. ARTICLE IX, PLANNING &amp; ZONING", "contest_number" : "677", "total_votes" : "2312", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1589" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "723" } ] },
+  { "name" : "14. ARTICLE X, FINANCIAL PROCEDURES", "contest_number" : "678", "total_votes" : "2322", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1702" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "620" } ] },
+  { "name" : "15. ARTICLE X, FINANCIAL PROCEDURES", "contest_number" : "679", "total_votes" : "2294", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1231" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1063" } ] },
+  { "name" : "16. ARTICLE XI, TREASURER&#39;S DEPARTMENT", "contest_number" : "680", "total_votes" : "2262", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1430" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "832" } ] },
+  { "name" : "17. ARTICLE XI, TREASURER&#39;S DEPARTMENT", "contest_number" : "681", "total_votes" : "2239", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1378" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "861" } ] },
+  { "name" : "18. ARTICLE XIV, GENERAL PROVISIONS", "contest_number" : "682", "total_votes" : "2252", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1608" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "644" } ] },
+  { "name" : "19. ARTICLE XIV, GENERAL PROVISIONS", "contest_number" : "683", "total_votes" : "2249", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1769" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "480" }
+  ]}
+]}

@@ -1894,7 +1894,16 @@
     "repVotes": 55595,
     "othVotes": 0,
     "totalVotes": 55595,
-    "uncontested": true
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Art Swann",
+      "party": "R",
+      "votes": 55595,
+      "incumbent": true,
+      "winner": true
+     }
+    ]
    },
    "3": {
     "demVotes": 0,

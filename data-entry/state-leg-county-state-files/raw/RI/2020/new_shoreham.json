@@ -1,0 +1,64 @@
+{ "election_name" : "General Election", "election_date" : "November 3, 2020", "last_updated" : "November 24, 2020 02:34 PM", "precinct_count" : "2", "precincts_reporting" : "2", "contests" : [
+  { "name" : "Presidential Electors For:", "contest_number" : "301", "total_votes" : "955", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Joseph R. Biden", "party_code" : "DEM", "votes" : "748" }, 
+    { "name" : "Donald J. Trump", "party_code" : "REP", "votes" : "195" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "7" }, 
+    { "name" : "Jo Jorgensen", "party_code" : "Lib", "votes" : "4" }, 
+    { "name" : "Roque &quot;Rocky&quot; De La Fuente", "party_code" : "All", "votes" : "1" }, 
+    { "name" : "Brian Carroll", "party_code" : "AS", "votes" : "0" }, 
+    { "name" : "Gloria La Riva", "party_code" : "S&L", "votes" : "0" } ] },
+  { "name" : "Senator in Congress", "contest_number" : "302", "total_votes" : "909", "votes_allowed" : "1", "candidates" : [
+    { "name" : "John F. Reed", "party_code" : "DEM", "votes" : "728" }, 
+    { "name" : "Allen R. Waters", "party_code" : "REP", "votes" : "180" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "1" } ] },
+  { "name" : "Representative in Congress District 2", "contest_number" : "304", "total_votes" : "906", "votes_allowed" : "1", "candidates" : [
+    { "name" : "James R. Langevin", "party_code" : "DEM", "votes" : "724" }, 
+    { "name" : "Robert B. Lancia", "party_code" : "REP", "votes" : "181" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "1" } ] },
+  { "name" : "Senator in General Assembly District 37", "contest_number" : "341", "total_votes" : "906", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Virginia S. Sosnowski", "party_code" : "DEM", "votes" : "728" }, 
+    { "name" : "David A. Tacey", "party_code" : "REP", "votes" : "174" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "4" } ] },
+  { "name" : "Representative in General Assembly District 36", "contest_number" : "378", "total_votes" : "654", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Blake A. Filippi", "party_code" : "REP", "votes" : "588" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "66" } ] },
+  { "name" : "Moderator TOWN OF NEW SHOREHAM", "contest_number" : "543", "total_votes" : "813", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Margaret M. O&#39;Neill", "party_code" : "DEM", "votes" : "801" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "12" } ] },
+  { "name" : "Assistant Moderator TOWN OF NEW SHOREHAM", "contest_number" : "544", "total_votes" : "57", "votes_allowed" : "1", "candidates" : [
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "57" } ] },
+  { "name" : "First Warden TOWN OF NEW SHOREHAM", "contest_number" : "545", "total_votes" : "919", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Andre M. Boudreau", "party_code" : "DEM", "votes" : "594" }, 
+    { "name" : "Kenneth C. Lacoste", "party_code" : "REP", "votes" : "321" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "4" } ] },
+  { "name" : "Second Warden TOWN OF NEW SHOREHAM", "contest_number" : "546", "total_votes" : "758", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Sven C. Risom", "party_code" : "DEM", "votes" : "725" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "33" } ] },
+  { "name" : "Town Council TOWN OF NEW SHOREHAM", "contest_number" : "547", "total_votes" : "2290", "votes_allowed" : "3", "candidates" : [
+    { "name" : "Keith J. Stover", "party_code" : "DEM", "votes" : "707" }, 
+    { "name" : "Martha A. Ball", "party_code" : "DEM", "votes" : "627" }, 
+    { "name" : "Mark A. Emmanuelle", "party_code" : "Ind", "votes" : "488" }, 
+    { "name" : "Christopher A. Willi", "party_code" : "DEM", "votes" : "442" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "26" } ] },
+  { "name" : "Town Sergeant TOWN OF NEW SHOREHAM", "contest_number" : "548", "total_votes" : "828", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Thomas William Durden, II", "party_code" : "DEM", "votes" : "818" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "10" } ] },
+  { "name" : "Tax Assessor TOWN OF NEW SHOREHAM", "contest_number" : "549", "total_votes" : "844", "votes_allowed" : "1", "candidates" : [
+    { "name" : "John A. Desmarais", "party_code" : "DEM", "votes" : "840" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "4" } ] },
+  { "name" : "Non-Partisan Block Island Land Trust Trustee", "contest_number" : "550", "total_votes" : "1577", "votes_allowed" : "2", "candidates" : [
+    { "name" : "Wendy L. Crawford", "party_code" : "NON", "votes" : "786" }, 
+    { "name" : "Corrie E. Heinz", "party_code" : "NON", "votes" : "783" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "8" } ] },
+  { "name" : "Non-Partisan Block Island Housing Board", "contest_number" : "551", "total_votes" : "822", "votes_allowed" : "2", "candidates" : [
+    { "name" : "Kathryn A. McManus", "party_code" : "NON", "votes" : "748" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "74" } ] },
+  { "name" : "Non-Partisan School Committee TOWN OF NEW SHOREHAM", "contest_number" : "552", "total_votes" : "1547", "votes_allowed" : "3", "candidates" : [
+    { "name" : "Ann C. Hall", "party_code" : "NON", "votes" : "725" }, 
+    { "name" : "Jessica K. Willi", "party_code" : "NON", "votes" : "587" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "235" } ] },
+  { "name" : "1. CHANGING THE OFFICIAL NAME OF THE STATE", "contest_number" : "624", "total_votes" : "832", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "552" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "280" }
+  ]}
+]}

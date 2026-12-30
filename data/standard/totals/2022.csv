@@ -2487,6 +2487,10 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-GA-state_house-44,general,willie-mae-oyogoa,Willie Mae Oyogoa,Willie Mae Oyogoa,D,,D,10666,,,klarner_slers
 2022-GA-state_house-45,general,sharon-cooper,Sharon Cooper,Sharon Cooper,R,,R,18572,1,1,klarner_slers
 2022-GA-state_house-45,general,dustin-mccormick,Dustin McCormick,Dustin McCormick,D,,D,12966,,,klarner_slers
+2022-GA-state_house-45-special,general,mitchell-kaye,Mitchell Kaye,Mitchell Kaye,R,,R,2274,,,state_election_office
+2022-GA-state_house-45-special,general,dustin-mccormick,Dustin McCormick,Dustin McCormick,D,,D,2212,,,state_election_office
+2022-GA-state_house-45-special,general,pamela-alayon,Pamela Alayon,Pamela Alayon,R,,O,737,,,state_election_office
+2022-GA-state_house-45-special,general,darryl-wilson-ga,Darryl Wilson,Darryl Wilson,R,,O,242,,,state_election_office
 2022-GA-state_house-45-special,runoff,mitchell-kaye,Mitchell Kaye,Mitchell Kaye,R,,R,2815,,1,ballotpedia
 2022-GA-state_house-45-special,runoff,dustin-mccormick,Dustin McCormick,Dustin McCormick,D,,D,2159,,,ballotpedia
 2022-GA-state_house-46,general,john-carson-ga,John Carson,John Carson,R,,R,17920,1,1,klarner_slers
@@ -6582,8 +6586,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-MT-state_senate-13,general,casey-schreiner,Casey Schreiner,Casey Schreiner,D,,D,2508,,,klarner_slers
 2022-MT-state_senate-14,general,russel-tempel,Russel Tempel,Russel E. Tempel,R,,R,5624,1,1,klarner_slers
 2022-MT-state_senate-14,general,david-brewer,David Brewer,David H. Brewer,D,,D,2231,,,klarner_slers
-2022-MT-state_senate-15,general,,Democratic candidates,,D,,D,1883,,,klarner_slers
-2022-MT-state_senate-15,general,,Republican candidates,,R,,R,7504,,,klarner_slers
+2022-MT-state_senate-15,general,dan-bartel,Dan Bartel,Dan Bartel,R,,R,7504,1,1,klarner_slers
+2022-MT-state_senate-15,general,cindy-palmer,Cindy Palmer,Cindy Palmer,D,,D,1883,,,klarner_slers
 2022-MT-state_senate-19,general,ken-bogner,Ken Bogner,Kenneth Bogner,R,,R,7643,1,1,klarner_slers
 2022-MT-state_senate-20,general,barry-usher,Barry Usher,Barry Usher,R,,R,7739,,1,klarner_slers
 2022-MT-state_senate-22,general,daniel-zolnikov,Daniel Zolnikov,Daniel Zolnikov,R,,R,4853,,1,klarner_slers
@@ -6600,8 +6604,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-MT-state_senate-33,general,adam-dewis,Adam Dewis,Adam Dewis,R,,R,3799,,,klarner_slers
 2022-MT-state_senate-34,general,shelley-vance,Shelley Vance,Shelley Vance,R,,R,6516,,1,klarner_slers
 2022-MT-state_senate-34,general,damion-lynn,Damion Lynn,Damion Lynn,D,,D,3683,,,klarner_slers
-2022-MT-state_senate-39,general,,Democratic candidates,,D,,D,3725,,,klarner_slers
-2022-MT-state_senate-39,general,,Republican candidates,,R,,R,4491,,,klarner_slers
+2022-MT-state_senate-39,general,terry-vermeire,Terry Vermeire,Terry Vermeire,R,,R,4491,,1,klarner_slers
+2022-MT-state_senate-39,general,jesse-mullen,Jesse Mullen,Jesse Mullen,D,,D,3725,,,klarner_slers
 2022-MT-state_senate-4,general,john-fuller,John Fuller,John Fuller,R,,R,5180,,1,klarner_slers
 2022-MT-state_senate-4,general,kyle-waterman,Kyle Waterman,Kyle Waterman,D,,D,3149,,,klarner_slers
 2022-MT-state_senate-41,general,janet-ellis,Janet Ellis,Janet Ellis,D,,D,5423,1,1,klarner_slers
@@ -9597,9 +9601,10 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-OR-state_senate-16,general,melissa-busch,Melissa Busch,Melissa Busch,D,,D,31585,,,klarner_slers
 2022-OR-state_senate-17,general,elizabeth-steiner-hayward,Elizabeth Steiner Hayward,Elizabeth Steinerhayward,D,,D,46647,1,1,klarner_slers
 2022-OR-state_senate-17,general,john-verbeek,John Verbeek,John Verbeek,R,,R,12377,,,klarner_slers
-2022-OR-state_senate-18,general,,Democratic candidates,,D,,D,30534,,,klarner_slers
-2022-OR-state_senate-18,general,,Republican candidates,,R,,R,17848,,,klarner_slers
-2022-OR-state_senate-18,general,,Other candidates,,O,,O,5599,,,klarner_slers
+2022-OR-state_senate-18,general,wlnsvey-campos,Wlnsvey Campos,Wlnsvey Campos,D,,D,30534,,1,state_election_office
+2022-OR-state_senate-18,general,kimberly-rice,Kimberly Rice,Kimberly Rice,R,,R,17848,,,state_election_office
+2022-OR-state_senate-18,general,richard-vial,Richard Vial,Rich Vial,O,Independent,O,5599,,,state_election_office
+2022-OR-state_senate-18,general,,Other candidates,,O,,O,59,,,state_election_office
 2022-OR-state_senate-19,general,rob-wagner,Rob Wagner,Rob Wagner,D,,D,48309,1,1,klarner_slers
 2022-OR-state_senate-19,general,ben-edtl,Ben Edtl,Ben Edtl,R,,R,24767,,,klarner_slers
 2022-OR-state_senate-20,general,mark-meek,Mark Meek,Mark Meek,D,,D,31317,,1,klarner_slers
@@ -11016,6 +11021,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-TX-state_house-121,general,becca-moyer-defelice,Becca Moyer Defelice,Becca Moyer Defelice,D,,D,34721,,,klarner_slers
 2022-TX-state_house-122,general,mark-dorazio,Mark Dorazio,Mark Dorazio,R,,R,47804,,1,klarner_slers
 2022-TX-state_house-122,general,angi-aramburu,Angi Aramburu,Angi Aramburu,D,,D,35105,,,klarner_slers
+2022-TX-state_house-122,general,stephanie-berlin,Stephanie Berlin,Stephanie Berlin,O,,O,2420,,,klarner_slers
 2022-TX-state_house-123,general,diego-bernal,Diego Bernal,Diego Bernal,D,,D,34414,1,1,klarner_slers
 2022-TX-state_house-123,general,charlotte-valdez,Charlotte Valdez,Charlotte Valdez,R,,R,17138,,,klarner_slers
 2022-TX-state_house-124,general,josey-garcia,Josey Garcia,Josey Garcia,D,,D,23633,,1,klarner_slers
@@ -11037,12 +11043,15 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-TX-state_house-132,general,cameron-campbell,Cameron Campbell,Cameron Campbell,D,,D,24483,,,klarner_slers
 2022-TX-state_house-133,general,mano-deayala,Mano DeAyala,Mano Deayala,R,,R,36849,,1,klarner_slers
 2022-TX-state_house-133,general,mohamad-maarouf,Mohamad Maarouf,Mohamad Maarouf,D,,D,21826,,,klarner_slers
+2022-TX-state_house-133,general,james-harren,James Harren,James Harren,O,,O,1297,,,klarner_slers
 2022-TX-state_house-134,general,ann-johnson,Ann Johnson,Ann Johnson,D,,D,49688,1,1,klarner_slers
 2022-TX-state_house-134,general,ryan-mcconnico,Ryan McConnico,Ryan McConnico,R,,R,29968,,,klarner_slers
+2022-TX-state_house-134,general,carol-unsicker,Carol Unsicker,Carol Unsicker,O,,O,1058,,,klarner_slers
 2022-TX-state_house-135,general,jon-rosenthal,Jon Rosenthal,Jon Rosenthal,D,,D,23354,1,1,klarner_slers
 2022-TX-state_house-135,general,mike-may,Mike May,Mike May,R,,R,17178,,,klarner_slers
 2022-TX-state_house-136,general,john-bucy,John Bucy,John H. Bucy III,D,,D,36137,1,1,klarner_slers
 2022-TX-state_house-136,general,michelle-evans,Michelle Evans,Michelle Evans,R,,R,21240,,,klarner_slers
+2022-TX-state_house-136,general,burton-culley,Burton Culley,Burton Culley,O,,O,1552,,,klarner_slers
 2022-TX-state_house-137,general,gene-wu,Gene Wu,Gene Wu,D,,D,14451,1,1,klarner_slers
 2022-TX-state_house-137,general,lee-sharp,Lee Sharp,Lee Sharp,O,,O,4559,,,klarner_slers
 2022-TX-state_house-138,general,lacey-hull,Lacey Hull,Lacey Hull,R,,R,32395,1,1,klarner_slers
@@ -11063,8 +11072,10 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-TX-state_house-147-special,general,danielle-keys-bess,Danielle Keys Bess,Danielle Keys Bess,D,,O,2125,,,ballotpedia
 2022-TX-state_house-148,general,penny-morales-shaw,Penny Morales Shaw,Penny Morales Shaw,D,,D,20456,1,1,klarner_slers
 2022-TX-state_house-148,general,kay-smith,Kay Smith,Kay Smith,R,,R,15691,,,klarner_slers
+2022-TX-state_house-148,general,grizzle-trojacek,Grizzle Trojacek,Grizzle Trojacek,O,,O,697,,,klarner_slers
 2022-TX-state_house-149,general,hubert-vo,Hubert Vo,Hubert Vo,D,,D,19034,1,1,klarner_slers
 2022-TX-state_house-149,general,lily-truong,Lily Truong,Lily Truong,R,,R,11975,,,klarner_slers
+2022-TX-state_house-149,general,braxton-bogue,Braxton Bogue,Braxton Bogue,O,,O,799,,,klarner_slers
 2022-TX-state_house-15,general,steve-toth,Steve Toth,Steve Toth,R,,R,47021,1,1,klarner_slers
 2022-TX-state_house-15,general,kristin-johnson,Kristin Johnson,Kristin Johnson,D,,D,24578,,,klarner_slers
 2022-TX-state_house-150,general,valoree-swanson,Valoree Swanson,Valoree Swanson,R,,R,34842,1,1,klarner_slers
@@ -11072,6 +11083,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-TX-state_house-16,general,will-metcalf,Will Metcalf,Will Metcalf,R,,R,,1,1,klarner_slers
 2022-TX-state_house-17,general,stan-gerdes,Stan Gerdes,Stan Gerdes,R,,R,39092,,1,klarner_slers
 2022-TX-state_house-17,general,madeline-eden,Madeline Eden,Madeline Eden,D,,D,19404,,,klarner_slers
+2022-TX-state_house-17,general,linda-curtis,Linda Curtis,Linda Curtis,O,,O,2388,,,klarner_slers
 2022-TX-state_house-18,general,ernest-bailes,Ernest Bailes,Ernest Bailes,R,,R,,1,1,klarner_slers
 2022-TX-state_house-19,general,ellen-troxclair,Ellen Troxclair,Ellen Troxclair,R,,R,70492,,1,klarner_slers
 2022-TX-state_house-19,general,pam-baggett,Pam Baggett,Pam Baggett,D,,D,26533,,,klarner_slers
@@ -11085,6 +11097,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-TX-state_house-23,general,keith-henry,Keith Henry,Keith G. Henry,D,,D,20192,,,klarner_slers
 2022-TX-state_house-24,general,greg-bonnen,Greg Bonnen,Greg Bonnen,R,,R,47240,1,1,klarner_slers
 2022-TX-state_house-24,general,michael-creedon,Michael Creedon,Michael J. Creedon,D,,D,20842,,,klarner_slers
+2022-TX-state_house-24,general,ryan-mccamy,Ryan McCamy,Ryan L. McCamy,O,,O,1374,,,klarner_slers
 2022-TX-state_house-25,general,cody-vasut,Cody Vasut,Cody Thane Vasut,R,,R,,1,1,klarner_slers
 2022-TX-state_house-26,general,jacey-jetton,Jacey Jetton,Jacey Jetton,R,,R,37376,1,1,klarner_slers
 2022-TX-state_house-26,general,daniel-lee,Daniel Lee,Daniel Lee,D,,D,24230,,,klarner_slers
@@ -11125,15 +11138,18 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-TX-state_house-45,general,michelle-lopez,Michelle Lopez,Michelle M. Lopez,R,,R,26888,,,klarner_slers
 2022-TX-state_house-46,general,sheryl-cole,Sheryl Cole,Sheryl Cole,D,,D,47273,1,1,klarner_slers
 2022-TX-state_house-46,general,sam-strasser,Sam Strasser,Sam Strasser,R,,R,13628,,,klarner_slers
+2022-TX-state_house-46,general,thomas-kost,Thomas Kost,Thomas Kost,O,,O,1726,,,klarner_slers
 2022-TX-state_house-47,general,vikki-goodwin,Vikki Goodwin,Vikki Goodwin,D,,D,51045,1,1,klarner_slers
 2022-TX-state_house-47,general,rob-mccarthy,Rob McCarthy,Rob McCarthy,R,,R,32272,,,klarner_slers
 2022-TX-state_house-48,general,donna-howard,Donna Howard,Donna Howard,D,,D,64039,1,1,klarner_slers
 2022-TX-state_house-48,general,daniel-jerome-mccarthy,Daniel Jerome McCarthy,Daniel Jerome McCarthy,O,,O,16439,,,klarner_slers
 2022-TX-state_house-49,general,gina-hinojosa,Gina Hinojosa,Gina Hinojosa,D,,D,68786,1,1,klarner_slers
 2022-TX-state_house-49,general,katherine-griffin,Katherine Griffin,Katherine Griffin,R,,R,11882,,,klarner_slers
+2022-TX-state_house-49,general,david-roberson,David Roberson,J. David Roberson,O,,O,1768,,,klarner_slers
 2022-TX-state_house-5,general,cole-hefner,Cole Hefner,Cole Hefner,R,,R,,1,1,klarner_slers
 2022-TX-state_house-50,general,james-talarico,James Talarico,James Talarico,D,,D,36881,1,1,klarner_slers
 2022-TX-state_house-50,general,victor-johnson,Victor Johnson,Victor Johnson,R,,R,9718,,,klarner_slers
+2022-TX-state_house-50,general,ted-brown,Ted Brown,Ted Brown,O,,O,1392,,,klarner_slers
 2022-TX-state_house-51,general,maria-luisa-flores,Maria Luisa Flores,Maria Luisa Flores,D,,D,42393,,1,klarner_slers
 2022-TX-state_house-51,general,robert-reynolds,Robert Reynolds,Robert Reynolds,R,,R,7818,,,klarner_slers
 2022-TX-state_house-52,general,caroline-harris,Caroline Harris,Caroline Harris,R,,R,43498,,1,klarner_slers
@@ -11168,6 +11184,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-TX-state_house-68,general,david-spiller,David Spiller,David Spiller,R,,R,,,1,klarner_slers
 2022-TX-state_house-69,general,james-frank,James Frank,James B. Frank,R,,R,40299,1,1,klarner_slers
 2022-TX-state_house-69,general,walter-coppage,Walter Coppage,Walter Coppage,D,,D,9528,,,klarner_slers
+2022-TX-state_house-69,general,michael-neumann,Michael Neumann,Michael Neumann,O,,O,1100,,,klarner_slers
 2022-TX-state_house-7,general,jay-dean,Jay Dean,Jay Dean,R,,R,,1,1,klarner_slers
 2022-TX-state_house-70,general,mihaela-plesa,Mihaela Pleșa,Mihaela Elizabeth Plesa,D,,D,29660,,1,klarner_slers
 2022-TX-state_house-70,general,jamee-jolly,Jamee Jolly,Jamee Jolly,R,,R,28801,,,klarner_slers
@@ -11194,6 +11211,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-TX-state_house-84,general,carl-tepper,Carl Tepper,Carl Tepper,R,,R,,,1,klarner_slers
 2022-TX-state_house-85,general,stan-kitzman,Stan Kitzman,Stan Kitzman,R,,R,49359,,1,klarner_slers
 2022-TX-state_house-85,general,larry-baggett,Larry Baggett,Larry E. Baggett,D,,D,16201,,,klarner_slers
+2022-TX-state_house-85,general,michael-miller,Michael Miller,Michael L. Miller,O,,O,1308,,,klarner_slers
 2022-TX-state_house-86,general,john-smithee,John Smithee,John T. Smithee,R,,R,,1,1,klarner_slers
 2022-TX-state_house-87,general,four-price,Four Price,Four Price,R,,R,32924,1,1,klarner_slers
 2022-TX-state_house-87,general,nick-hearn,Nick Hearn,Nick Hearn,O,,O,4887,,,klarner_slers
@@ -11242,6 +11260,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-TX-state_senate-20,general,westley-wright,Westley Wright,Westley Wright,R,,R,70536,,,klarner_slers
 2022-TX-state_senate-21,general,judith-zaffirini,Judith Zaffirini,Judith Zaffirini,D,,D,129832,1,1,klarner_slers
 2022-TX-state_senate-21,general,julie-dahlberg,Julie Dahlberg,Julie Dahlberg,R,,R,75799,,,klarner_slers
+2022-TX-state_senate-21,general,arthur-dibianca,Arthur Dibianca,Arthur DiBianca,O,,O,5282,,,klarner_slers
 2022-TX-state_senate-22,general,brian-birdwell,Brian Birdwell,Brian Birdwell,R,,R,190988,1,1,klarner_slers
 2022-TX-state_senate-22,general,jeremy-schroppel,Jeremy Schroppel,Jeremy Schroppel,O,,O,66204,,,klarner_slers
 2022-TX-state_senate-23,general,royce-west,Royce West,Royce West,D,,D,,1,1,klarner_slers
@@ -11258,6 +11277,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-TX-state_senate-29,general,derek-zubeldia,Derek Zubeldia,Derek L. Zubeldia,R,,R,62544,,,klarner_slers
 2022-TX-state_senate-3,general,robert-nichols,Robert Nichols,Robert Nichols,R,,R,213288,1,1,klarner_slers
 2022-TX-state_senate-3,general,stephen-russell,Stephen Russell,Steve Russell,D,,D,58285,,,klarner_slers
+2022-TX-state_senate-3,general,desarae-lindsey,Desarae Lindsey,Desarae Lindsey,O,,O,3941,,,klarner_slers
 2022-TX-state_senate-30,general,drew-springer,Drew Springer,Drew Springer,R,,R,,,1,klarner_slers
 2022-TX-state_senate-31,general,kevin-sparks,Kevin Sparks,Kevin Sparks,R,,R,,,1,klarner_slers
 2022-TX-state_senate-4,general,brandon-creighton,Brandon Creighton,Brandon Creighton,R,,R,202341,1,1,klarner_slers
@@ -11268,6 +11288,7 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-TX-state_senate-7,general,paul-bettencourt,Paul Bettencourt,Paul Bettencourt,R,,R,,1,1,klarner_slers
 2022-TX-state_senate-8,general,angela-paxton,Angela Paxton,Angela Paxton,R,,R,187754,1,1,klarner_slers
 2022-TX-state_senate-8,general,jonathan-cocks,Jonathan Cocks,Jonathan Cocks,D,,D,128399,,,klarner_slers
+2022-TX-state_senate-8,general,ed-kless,Ed Kless,Edward Kless,O,,O,9293,,,klarner_slers
 2022-TX-state_senate-9,general,kelly-hancock,Kelly Hancock,Kelly Hancock,R,,R,166864,1,1,klarner_slers
 2022-TX-state_senate-9,general,gwenn-burud,Gwenn Burud,Gwenn Burud,D,,D,111019,,,klarner_slers
 2022-UT-house-1,general,rick-edwin-jones,Rick Edwin Jones,Rick Edwin Jones,D,,D,87986,,,site_files_2026-12
@@ -12013,8 +12034,8 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2022-WA-state_senate-21,general,janelle-cass,Janelle Cass,Janelle Cass,R,,R,21069,,,klarner_slers
 2022-WA-state_senate-26,general,emily-randall,Emily Randall,Emily Randall,D,,D,38222,1,1,klarner_slers
 2022-WA-state_senate-26,general,jesse-young,Jesse Young,Jesse L. Young,R,,R,36946,,,klarner_slers
-2022-WA-state_senate-27,general,,Democratic candidates,,D,,D,41035,,,klarner_slers
-2022-WA-state_senate-27,general,,Republican candidates,,R,,R,17074,,,klarner_slers
+2022-WA-state_senate-27,general,yasmin-trudeau,Yasmin Trudeau,Yasmin Trudeau,D,,D,41035,1,1,klarner_slers
+2022-WA-state_senate-27,general,ashley-ray,Ashley Ray,Ashley Ray,R,,R,17074,,,klarner_slers
 2022-WA-state_senate-29,general,steve-conway,Steve Conway,Steve Conway,D,,D,22622,1,1,klarner_slers
 2022-WA-state_senate-29,general,terry-harder,Terry Harder,Terry Harder,R,,R,15631,,,klarner_slers
 2022-WA-state_senate-30,general,claire-wilson,Claire Wilson,Claire Wilson,D,,D,23282,1,1,klarner_slers

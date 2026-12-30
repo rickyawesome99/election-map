@@ -1,0 +1,83 @@
+{ "election_name" : "General Election", "election_date" : "November 8, 2016", "last_updated" : "February 27, 2017 03:28 PM", "precinct_count" : "9", "precincts_reporting" : "9", "contests" : [
+  { "name" : "Presidential Electors For:", "contest_number" : "301", "total_votes" : "9658", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Hillary Clinton", "party_code" : "DEM", "votes" : "6287" }, 
+    { "name" : "Donald J. Trump", "party_code" : "REP", "votes" : "2644" }, 
+    { "name" : "Gary Johnson", "party_code" : "Lib", "votes" : "332" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "237" }, 
+    { "name" : "Jill Stein", "party_code" : "Grn", "votes" : "144" }, 
+    { "name" : "&quot;Rocky&quot; Roque  De La Fuente", "party_code" : "AMD", "votes" : "14" } ] },
+  { "name" : "Representative in Congress District 1", "contest_number" : "302", "total_votes" : "8751", "votes_allowed" : "1", "candidates" : [
+    { "name" : "David N. Cicilline", "party_code" : "DEM", "votes" : "6058" }, 
+    { "name" : "Harold Russell Taub", "party_code" : "REP", "votes" : "2667" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "26" } ] },
+  { "name" : "Senator in General Assembly District 12", "contest_number" : "315", "total_votes" : "995", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Louis P. DiPalma", "party_code" : "DEM", "votes" : "680" }, 
+    { "name" : "Amy E. Veri", "party_code" : "REP", "votes" : "315" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "0" } ] },
+  { "name" : "Senator in General Assembly District 13", "contest_number" : "316", "total_votes" : "7838", "votes_allowed" : "1", "candidates" : [
+    { "name" : "M. Teresa Paiva-Weed", "party_code" : "DEM", "votes" : "5585" }, 
+    { "name" : "Sav Rebecchi", "party_code" : "Ind", "votes" : "2227" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "26" } ] },
+  { "name" : "Representative in General Assembly District 73", "contest_number" : "414", "total_votes" : "2922", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Marvin L. Abney", "party_code" : "DEM", "votes" : "2841" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "81" } ] },
+  { "name" : "Representative in General Assembly District 75", "contest_number" : "416", "total_votes" : "5193", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Lauren H. Carson", "party_code" : "DEM", "votes" : "2909" }, 
+    { "name" : "Michael Warren Smith", "party_code" : "Ind", "votes" : "2265" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "19" } ] },
+  { "name" : "Non-Partisan Council-At-Large City of Newport", "contest_number" : "545", "total_votes" : "24339", "votes_allowed" : "4", "candidates" : [
+    { "name" : "Henry F. Winthrop", "party_code" : "NON", "votes" : "5070" }, 
+    { "name" : "Jeanne Marie Napolitano", "party_code" : "NON", "votes" : "4901" }, 
+    { "name" : "Jamie P. Bova", "party_code" : "NON", "votes" : "4094" }, 
+    { "name" : "John F. Florez", "party_code" : "NON", "votes" : "3918" }, 
+    { "name" : "Justin S. McLaughlin", "party_code" : "NON", "votes" : "3764" }, 
+    { "name" : "Kimberly L. Shute", "party_code" : "NON", "votes" : "1383" }, 
+    { "name" : "Claude Andrews Lavarre", "party_code" : "NON", "votes" : "1092" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "117" } ] },
+  { "name" : "Non-Partisan Council Newport Ward 1", "contest_number" : "546", "total_votes" : "2046", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Susan D. Taylor", "party_code" : "NON", "votes" : "1081" }, 
+    { "name" : "Marco T. Camacho", "party_code" : "NON", "votes" : "955" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "10" } ] },
+  { "name" : "Non-Partisan Council Newport Ward 2", "contest_number" : "547", "total_votes" : "2296", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Lynn Underwood Ceglie", "party_code" : "NON", "votes" : "2255" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "41" } ] },
+  { "name" : "Non-Partisan Council Newport Ward 3", "contest_number" : "548", "total_votes" : "2027", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Kathryn E. Leonard", "party_code" : "NON", "votes" : "1963" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "64" } ] },
+  { "name" : "Non-Partisan School Committee City of Newport", "contest_number" : "549", "total_votes" : "35407", "votes_allowed" : "7", "candidates" : [
+    { "name" : "Raymond E. Gomes", "party_code" : "NON", "votes" : "3789" }, 
+    { "name" : "Kathleen M. Silvia", "party_code" : "NON", "votes" : "3729" }, 
+    { "name" : "Jo Eva Gaines", "party_code" : "NON", "votes" : "3525" }, 
+    { "name" : "Rebecca Bolan", "party_code" : "NON", "votes" : "3386" }, 
+    { "name" : "Sandra J. Flowers", "party_code" : "NON", "votes" : "3286" }, 
+    { "name" : "David R. Carlin, III", "party_code" : "NON", "votes" : "3106" }, 
+    { "name" : "David Charles Hanos, Jr.", "party_code" : "NON", "votes" : "2807" }, 
+    { "name" : "Robert J. Leary", "party_code" : "NON", "votes" : "2790" }, 
+    { "name" : "Jennifer Elizabeth Jackson", "party_code" : "NON", "votes" : "2347" }, 
+    { "name" : "Henry P. Kniskern", "party_code" : "NON", "votes" : "2304" }, 
+    { "name" : "Thomas S. Phelan", "party_code" : "NON", "votes" : "2181" }, 
+    { "name" : "Adrienne Clemente Haylor", "party_code" : "NON", "votes" : "2056" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "101" } ] },
+  { "name" : "1. STATE CONSTITUTIONAL APPROVAL", "contest_number" : "635", "total_votes" : "8911", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "4741" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "4170" } ] },
+  { "name" : "2. AMENDMENT TO THE CONSTITUTION OF THE STATE", "contest_number" : "636", "total_votes" : "8431", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "7030" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1401" } ] },
+  { "name" : "3. VETERANS HOME BONDS - $27,000,000", "contest_number" : "638", "total_votes" : "8820", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "7589" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1231" } ] },
+  { "name" : "4. LEVERAGING HIGHER EDUCATION TO CREATE JOBS", "contest_number" : "639", "total_votes" : "8658", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "5894" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2764" } ] },
+  { "name" : "5. PORT INFRASTRUCTURE BONDS - $70,000,000", "contest_number" : "640", "total_votes" : "8480", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "5824" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2656" } ] },
+  { "name" : "6. GREEN ECONOMY BONDS - $35,000,000", "contest_number" : "641", "total_votes" : "8646", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "6602" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2044" } ] },
+  { "name" : "7. HOUSING OPPORTUNITY BONDS - $50,000,000", "contest_number" : "642", "total_votes" : "8695", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "5517" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3178" }
+  ]}
+]}

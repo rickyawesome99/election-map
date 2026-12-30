@@ -1,0 +1,85 @@
+{ "election_name" : "General Election", "election_date" : "November 05, 2024", "last_updated" : "November 22, 2024 05:00 PM", "precinct_count" : "4", "precincts_reporting" : "4", "contests" : [
+  { "name" : "Presidential Electors For:", "contest_number" : "1", "total_votes" : "4074", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Donald J. Trump", "party_code" : "REP", "votes" : "2075" }, 
+    { "name" : "Kamala D. Harris", "party_code" : "DEM", "votes" : "1870" }, 
+    { "name" : "Robert F. Kennedy, Jr.", "party_code" : "Ken", "votes" : "54" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "27" }, 
+    { "name" : "Jill Stein", "party_code" : "Grn", "votes" : "22" }, 
+    { "name" : "Chase Oliver", "party_code" : "Lib", "votes" : "19" }, 
+    { "name" : "Robert &quot;Robby&quot; Wells", "party_code" : "Par", "votes" : "6" }, 
+    { "name" : "Claudia De la Cruz", "party_code" : "S&L", "votes" : "1" } ] },
+  { "name" : "Senator in Congress", "contest_number" : "2", "total_votes" : "3975", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Patricia Morgan", "party_code" : "REP", "votes" : "2085" }, 
+    { "name" : "DEM Sheldon Whitehouse", "party_code" : "DEM", "votes" : "1885" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "5" } ] },
+  { "name" : "Representative in Congress District 2", "contest_number" : "4", "total_votes" : "3905", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Seth Magaziner", "party_code" : "DEM", "votes" : "1958" }, 
+    { "name" : "REP Steven Corvi", "party_code" : "REP", "votes" : "1941" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "6" } ] },
+  { "name" : "Senator in General Assembly District 34", "contest_number" : "38", "total_votes" : "3903", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Elaine J. Morgan", "party_code" : "REP", "votes" : "2233" }, 
+    { "name" : "DEM Stephen Moffitt", "party_code" : "DEM", "votes" : "1663" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "7" } ] },
+  { "name" : "Representative in General Assembly District 31", "contest_number" : "73", "total_votes" : "834", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Julie A. Casimiro", "party_code" : "DEM", "votes" : "457" }, 
+    { "name" : "REP Lisa Marie Leavitt", "party_code" : "REP", "votes" : "375" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "2" } ] },
+  { "name" : "Representative in General Assembly District 39", "contest_number" : "81", "total_votes" : "3098", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Megan L. Cotter", "party_code" : "DEM", "votes" : "1671" }, 
+    { "name" : "REP Justin K. Price", "party_code" : "REP", "votes" : "1424" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "3" } ] },
+  { "name" : "Town Moderator TOWN OF EXETER", "contest_number" : "187", "total_votes" : "2925", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Peter V. Lacouture", "party_code" : "DEM", "votes" : "2816" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "109" } ] },
+  { "name" : "School Committee TOWN OF EXETER", "contest_number" : "188", "total_votes" : "4532", "votes_allowed" : "2", "candidates" : [
+    { "name" : "REP Shelley O&#39;Connor", "party_code" : "REP", "votes" : "2249" }, 
+    { "name" : "REP Kevin Robishaw, Jr.", "party_code" : "REP", "votes" : "2164" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "119" } ] },
+  { "name" : "Town Council TOWN OF EXETER", "contest_number" : "189", "total_votes" : "16446", "votes_allowed" : "5", "candidates" : [
+    { "name" : "REP Daniel W. Patterson", "party_code" : "REP", "votes" : "1787" }, 
+    { "name" : "REP Diane Bampton Allen", "party_code" : "REP", "votes" : "1752" }, 
+    { "name" : "DEM Olivia DeFrancesco", "party_code" : "DEM", "votes" : "1707" }, 
+    { "name" : "DEM Calvin A. Ellis", "party_code" : "DEM", "votes" : "1703" }, 
+    { "name" : "REP Raymond A. Morrissey, Jr.", "party_code" : "REP", "votes" : "1677" }, 
+    { "name" : "REP Milan Adams, IV", "party_code" : "REP", "votes" : "1668" }, 
+    { "name" : "REP Jamie S. Schiffer", "party_code" : "REP", "votes" : "1625" }, 
+    { "name" : "DEM Cheryl A. Fernstrom", "party_code" : "DEM", "votes" : "1577" }, 
+    { "name" : "DEM Ernest A. Balasco", "party_code" : "DEM", "votes" : "1471" }, 
+    { "name" : "DEM Michelle Kurzbach", "party_code" : "DEM", "votes" : "1458" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "21" } ] },
+  { "name" : "Town Sergeant TOWN OF EXETER", "contest_number" : "190", "total_votes" : "3261", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Ind Scote N. Miller", "party_code" : "Ind", "votes" : "3222" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "39" } ] },
+  { "name" : "Zoning Inspector TOWN OF EXETER", "contest_number" : "191", "total_votes" : "3568", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Hal Morgan", "party_code" : "REP", "votes" : "1889" }, 
+    { "name" : "Ind David W. Thornley", "party_code" : "Ind", "votes" : "1660" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "19" } ] },
+  { "name" : "1. CONSTITUTIONAL CONVENTION", "contest_number" : "328", "total_votes" : "3772", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2535" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1237" } ] },
+  { "name" : "2. HIGHER EDUCATION FACILITIES - $160,500,000", "contest_number" : "329", "total_votes" : "3884", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1998" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1886" } ] },
+  { "name" : "3. HOUSING AND COMMUNITY OPPORTUNITY - $120,000,000", "contest_number" : "330", "total_votes" : "3865", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1947" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1918" } ] },
+  { "name" : "4. GREEN ECONOMY BONDS - $53,000,000", "contest_number" : "331", "total_votes" : "3868", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2322" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1546" } ] },
+  { "name" : "5. CULTURAL ARTS AND ECONOMY GRANT PROGRAM - $10,000,000", "contest_number" : "332", "total_votes" : "3839", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2030" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1809" } ] },
+  { "name" : "6. TOWN ADMINISTRATOR POSITION", "contest_number" : "368", "total_votes" : "3767", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2467" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1300" } ] },
+  { "name" : "7. GRANTS, GIFTS, AND OTHER FUNDS RECEIVED BY THE TOWN", "contest_number" : "369", "total_votes" : "3794", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2826" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "968" } ] },
+  { "name" : "8. REMOVAL OF OUTDATED PURCHASING LANGUAGE", "contest_number" : "370", "total_votes" : "3782", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2726" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1056" } ] },
+  { "name" : "9. CONSERVATION COMMISSION FROM 7 TO 5 MEMBERS", "contest_number" : "371", "total_votes" : "3853", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2612" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1241" }
+  ]}
+]}

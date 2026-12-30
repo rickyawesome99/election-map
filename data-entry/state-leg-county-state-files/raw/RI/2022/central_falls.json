@@ -1,0 +1,73 @@
+{ "election_name" : "General Election", "election_date" : "November 08, 2022", "last_updated" : "November 22, 2022 02:54 PM", "precinct_count" : "7", "precincts_reporting" : "7", "contests" : [
+  { "name" : "Representative in Congress District 1", "contest_number" : "1", "total_votes" : "1639", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM David N. Cicilline", "party_code" : "DEM", "votes" : "1270" }, 
+    { "name" : "REP Allen R. Waters", "party_code" : "REP", "votes" : "366" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "3" } ] },
+  { "name" : "Governor", "contest_number" : "3", "total_votes" : "1636", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Daniel J. McKee", "party_code" : "DEM", "votes" : "1189" }, 
+    { "name" : "REP Ashley Marie Kalus", "party_code" : "REP", "votes" : "397" }, 
+    { "name" : "Ind Zachary Baker Hurwitz", "party_code" : "Ind", "votes" : "23" }, 
+    { "name" : "Ind Paul A. Rianna, Jr.", "party_code" : "Ind", "votes" : "14" }, 
+    { "name" : "Lib Elijah J. Gizzarelli", "party_code" : "Lib", "votes" : "12" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "1" } ] },
+  { "name" : "Lieutenant Governor", "contest_number" : "4", "total_votes" : "1624", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Sabina Matos", "party_code" : "DEM", "votes" : "1175" }, 
+    { "name" : "REP Aaron C. Guckian", "party_code" : "REP", "votes" : "370" }, 
+    { "name" : "Ind Ross K. McCurdy", "party_code" : "Ind", "votes" : "78" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "1" } ] },
+  { "name" : "Secretary of State", "contest_number" : "5", "total_votes" : "1591", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Gregg Amore", "party_code" : "DEM", "votes" : "1211" }, 
+    { "name" : "REP Pat V. Cortellessa", "party_code" : "REP", "votes" : "375" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "5" } ] },
+  { "name" : "Attorney General", "contest_number" : "6", "total_votes" : "1599", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Peter F. Neronha", "party_code" : "DEM", "votes" : "1231" }, 
+    { "name" : "REP Charles C. Calenda", "party_code" : "REP", "votes" : "364" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "4" } ] },
+  { "name" : "General Treasurer", "contest_number" : "7", "total_votes" : "1642", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM James A. Diossa", "party_code" : "DEM", "votes" : "1267" }, 
+    { "name" : "REP James L. Lathrop", "party_code" : "REP", "votes" : "373" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "2" } ] },
+  { "name" : "Senator in General Assembly District 16", "contest_number" : "23", "total_votes" : "1607", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Jonathon Acosta", "party_code" : "DEM", "votes" : "1120" }, 
+    { "name" : "Ind Elizabeth A. Crowley", "party_code" : "Ind", "votes" : "480" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "7" } ] },
+  { "name" : "Representative in General Assembly District 56", "contest_number" : "101", "total_votes" : "955", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Joshua J.D. Giraldo", "party_code" : "DEM", "votes" : "934" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "21" } ] },
+  { "name" : "Representative in General Assembly District 57", "contest_number" : "102", "total_votes" : "408", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Brandon T. Voas", "party_code" : "DEM", "votes" : "272" }, 
+    { "name" : "REP Dennis Huard", "party_code" : "REP", "votes" : "107" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "29" } ] },
+  { "name" : "Representative in General Assembly District 60", "contest_number" : "105", "total_votes" : "113", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Karen Alzate", "party_code" : "DEM", "votes" : "105" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "8" } ] },
+  { "name" : "Non-Partisan City Council-At-Large City of Central Falls", "contest_number" : "130", "total_votes" : "1680", "votes_allowed" : "2", "candidates" : [
+    { "name" : "Tatiana Baena", "party_code" : "NON", "votes" : "1075" }, 
+    { "name" : "Laurilim Rosado Martinez", "party_code" : "NON", "votes" : "570" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "35" } ] },
+  { "name" : "Non-Partisan City Council Central Falls Ward 1", "contest_number" : "131", "total_votes" : "296", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Meaghan Levasseur", "party_code" : "NON", "votes" : "287" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "9" } ] },
+  { "name" : "Non-Partisan City Council Central Falls Ward 2", "contest_number" : "132", "total_votes" : "293", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Robert A. Ferri", "party_code" : "NON", "votes" : "281" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "12" } ] },
+  { "name" : "Non-Partisan City Council Central Falls Ward 3", "contest_number" : "133", "total_votes" : "220", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Kevin K. Kazarian", "party_code" : "NON", "votes" : "214" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "6" } ] },
+  { "name" : "Non-Partisan City Council Central Falls Ward 4", "contest_number" : "134", "total_votes" : "270", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Franklin Solano", "party_code" : "NON", "votes" : "266" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "4" } ] },
+  { "name" : "Non-Partisan City Council Central Falls Ward 5", "contest_number" : "135", "total_votes" : "301", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Rafael Peguero", "party_code" : "NON", "votes" : "293" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "8" } ] },
+  { "name" : "1. URI NARRAGANSETT BAY CAMPUS - $100,000,000", "contest_number" : "346", "total_votes" : "1375", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "991" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "384" } ] },
+  { "name" : "2. RHODE ISLAND SCHOOL BUILDINGS - $250,000,000", "contest_number" : "347", "total_votes" : "1423", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1228" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "195" } ] },
+  { "name" : "3. GREEN ECONOMY BONDS - $50,000,000", "contest_number" : "348", "total_votes" : "1374", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1116" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "258" }
+  ]}
+]}

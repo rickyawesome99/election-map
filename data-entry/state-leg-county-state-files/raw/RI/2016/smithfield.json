@@ -1,0 +1,67 @@
+{ "election_name" : "General Election", "election_date" : "November 8, 2016", "last_updated" : "February 27, 2017 03:28 PM", "precinct_count" : "7", "precincts_reporting" : "7", "contests" : [
+  { "name" : "Presidential Electors For:", "contest_number" : "301", "total_votes" : "10378", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Donald J. Trump", "party_code" : "REP", "votes" : "5254" }, 
+    { "name" : "Hillary Clinton", "party_code" : "DEM", "votes" : "4402" }, 
+    { "name" : "Gary Johnson", "party_code" : "Lib", "votes" : "377" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "212" }, 
+    { "name" : "Jill Stein", "party_code" : "Grn", "votes" : "118" }, 
+    { "name" : "&quot;Rocky&quot; Roque  De La Fuente", "party_code" : "AMD", "votes" : "15" } ] },
+  { "name" : "Representative in Congress District 1", "contest_number" : "302", "total_votes" : "9807", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Harold Russell Taub", "party_code" : "REP", "votes" : "5006" }, 
+    { "name" : "David N. Cicilline", "party_code" : "DEM", "votes" : "4777" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "24" } ] },
+  { "name" : "Senator in General Assembly District 22", "contest_number" : "325", "total_votes" : "9876", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Stephen R. Archambault", "party_code" : "DEM", "votes" : "5399" }, 
+    { "name" : "Brent Andrew Barrows", "party_code" : "REP", "votes" : "4457" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "20" } ] },
+  { "name" : "Representative in General Assembly District 44", "contest_number" : "385", "total_votes" : "3648", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Gregory J. Costantino", "party_code" : "DEM", "votes" : "3498" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "150" } ] },
+  { "name" : "Representative in General Assembly District 53", "contest_number" : "394", "total_votes" : "5057", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Thomas J. Winfield", "party_code" : "DEM", "votes" : "2985" }, 
+    { "name" : "Stephanie L. Westgate", "party_code" : "REP", "votes" : "2063" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "9" } ] },
+  { "name" : "Town Council Town of Smithfield", "contest_number" : "595", "total_votes" : "43841", "votes_allowed" : "5", "candidates" : [
+    { "name" : "Paul M. Santucci", "party_code" : "REP", "votes" : "4868" }, 
+    { "name" : "Suzanna L. Alba", "party_code" : "DEM", "votes" : "4841" }, 
+    { "name" : "Alberto J. LaGreca, Jr.", "party_code" : "REP", "votes" : "4737" }, 
+    { "name" : "T. Michael Lawton", "party_code" : "DEM", "votes" : "4388" }, 
+    { "name" : "Maxine A. Cavanagh", "party_code" : "REP", "votes" : "4385" }, 
+    { "name" : "Richard A. Poirier", "party_code" : "REP", "votes" : "4254" }, 
+    { "name" : "Bernard A. Hawkins", "party_code" : "DEM", "votes" : "4235" }, 
+    { "name" : "Kenneth V. Orabona", "party_code" : "DEM", "votes" : "4202" }, 
+    { "name" : "Matthew P. DeAngelis", "party_code" : "DEM", "votes" : "4055" }, 
+    { "name" : "John Henry Yoakum", "party_code" : "REP", "votes" : "3795" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "81" } ] },
+  { "name" : "School Committee Town of Smithfield", "contest_number" : "596", "total_votes" : "17551", "votes_allowed" : "2", "candidates" : [
+    { "name" : "Sean J. Clough", "party_code" : "REP", "votes" : "4991" }, 
+    { "name" : "Cheryl A. Hodgins", "party_code" : "DEM", "votes" : "4586" }, 
+    { "name" : "Ryan J. McNelis", "party_code" : "DEM", "votes" : "4466" }, 
+    { "name" : "Philip G. Hirons, Jr.", "party_code" : "REP", "votes" : "3466" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "42" } ] },
+  { "name" : "1. STATE CONSTITUTIONAL APPROVAL", "contest_number" : "635", "total_votes" : "9894", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "5549" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "4345" } ] },
+  { "name" : "2. AMENDMENT TO THE CONSTITUTION OF THE STATE", "contest_number" : "636", "total_votes" : "9570", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "7280" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2290" } ] },
+  { "name" : "3. VETERANS HOME BONDS - $27,000,000", "contest_number" : "638", "total_votes" : "9896", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "8176" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1720" } ] },
+  { "name" : "4. LEVERAGING HIGHER EDUCATION TO CREATE JOBS", "contest_number" : "639", "total_votes" : "9722", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "5151" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "4571" } ] },
+  { "name" : "5. PORT INFRASTRUCTURE BONDS - $70,000,000", "contest_number" : "640", "total_votes" : "9611", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "5730" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3881" } ] },
+  { "name" : "6. GREEN ECONOMY BONDS - $35,000,000", "contest_number" : "641", "total_votes" : "9700", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "5875" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3825" } ] },
+  { "name" : "7. HOUSING OPPORTUNITY BONDS - $50,000,000", "contest_number" : "642", "total_votes" : "9690", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "5211" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "4479" } ] },
+  { "name" : "8. Non-Binding Referendum Question", "contest_number" : "718", "total_votes" : "8961", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "5274" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3687" }
+  ]}
+]}

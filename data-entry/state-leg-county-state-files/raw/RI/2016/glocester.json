@@ -1,0 +1,79 @@
+{ "election_name" : "General Election", "election_date" : "November 8, 2016", "last_updated" : "February 27, 2017 03:28 PM", "precinct_count" : "5", "precincts_reporting" : "5", "contests" : [
+  { "name" : "Presidential Electors For:", "contest_number" : "301", "total_votes" : "5263", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Donald J. Trump", "party_code" : "REP", "votes" : "2914" }, 
+    { "name" : "Hillary Clinton", "party_code" : "DEM", "votes" : "1977" }, 
+    { "name" : "Gary Johnson", "party_code" : "Lib", "votes" : "179" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "98" }, 
+    { "name" : "Jill Stein", "party_code" : "Grn", "votes" : "90" }, 
+    { "name" : "&quot;Rocky&quot; Roque  De La Fuente", "party_code" : "AMD", "votes" : "5" } ] },
+  { "name" : "Representative in Congress District 2", "contest_number" : "303", "total_votes" : "4926", "votes_allowed" : "1", "candidates" : [
+    { "name" : "James R. Langevin", "party_code" : "DEM", "votes" : "2369" }, 
+    { "name" : "Rhue R. Reis", "party_code" : "REP", "votes" : "2003" }, 
+    { "name" : "Jeffrey C. Johnson", "party_code" : "Ind", "votes" : "357" }, 
+    { "name" : "Salvatore G. Caiozzo", "party_code" : "Ind", "votes" : "189" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "8" } ] },
+  { "name" : "Senator in General Assembly District 23", "contest_number" : "326", "total_votes" : "5068", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Paul W. Fogarty", "party_code" : "DEM", "votes" : "2981" }, 
+    { "name" : "Stephen N. Rawson", "party_code" : "REP", "votes" : "2076" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "11" } ] },
+  { "name" : "Representative in General Assembly District 40", "contest_number" : "381", "total_votes" : "3441", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Michael W. Chippendale", "party_code" : "REP", "votes" : "2432" }, 
+    { "name" : "Joseph D. Cardillo", "party_code" : "DEM", "votes" : "1006" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "3" } ] },
+  { "name" : "Representative in General Assembly District 47", "contest_number" : "388", "total_votes" : "384", "votes_allowed" : "1", "candidates" : [
+    { "name" : "David J. Place", "party_code" : "REP", "votes" : "208" }, 
+    { "name" : "Cale P. Keable", "party_code" : "DEM", "votes" : "175" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "1" } ] },
+  { "name" : "Representative in General Assembly District 53", "contest_number" : "394", "total_votes" : "1142", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Stephanie L. Westgate", "party_code" : "REP", "votes" : "585" }, 
+    { "name" : "Thomas J. Winfield", "party_code" : "DEM", "votes" : "555" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "2" } ] },
+  { "name" : "Town Clerk Town of Glocester", "contest_number" : "504", "total_votes" : "4407", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Jean M. Fecteau", "party_code" : "REP", "votes" : "4329" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "78" } ] },
+  { "name" : "Non-Partisan School Committee Town of Glocester", "contest_number" : "505", "total_votes" : "11338", "votes_allowed" : "3", "candidates" : [
+    { "name" : "Mary E. Keeling", "party_code" : "NON", "votes" : "3316" }, 
+    { "name" : "Jonathan E. Burlingame", "party_code" : "NON", "votes" : "3003" }, 
+    { "name" : "Anthony E. Autiello, Jr.", "party_code" : "NON", "votes" : "2751" }, 
+    { "name" : "James P. Houghton", "party_code" : "NON", "votes" : "2162" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "106" } ] },
+  { "name" : "Town Council Town of Glocester", "contest_number" : "506", "total_votes" : "21089", "votes_allowed" : "5", "candidates" : [
+    { "name" : "George O. Steere, Jr.", "party_code" : "REP", "votes" : "2974" }, 
+    { "name" : "Walter M. O. Steere, III", "party_code" : "REP", "votes" : "2760" }, 
+    { "name" : "Patricia Jean Henry", "party_code" : "REP", "votes" : "2463" }, 
+    { "name" : "Edward C. Burlingame", "party_code" : "REP", "votes" : "2443" }, 
+    { "name" : "William E. Reichert", "party_code" : "Ind", "votes" : "2376" }, 
+    { "name" : "Michael L. DeGrange", "party_code" : "REP", "votes" : "2250" }, 
+    { "name" : "Linda A. Nichols", "party_code" : "DEM", "votes" : "2032" }, 
+    { "name" : "Aaron W. Dupuis", "party_code" : "Ind", "votes" : "1882" }, 
+    { "name" : "Lauren Niedel-Gresh", "party_code" : "DEM", "votes" : "1840" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "69" } ] },
+  { "name" : "Director Of Human Services Town of Glocester", "contest_number" : "507", "total_votes" : "4332", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Judith A. Branch", "party_code" : "REP", "votes" : "4276" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "56" } ] },
+  { "name" : "Town Sergeant Town of Glocester", "contest_number" : "508", "total_votes" : "4269", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Kevin P. Walsh", "party_code" : "REP", "votes" : "4213" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "56" } ] },
+  { "name" : "1. STATE CONSTITUTIONAL APPROVAL", "contest_number" : "635", "total_votes" : "5027", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2611" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2416" } ] },
+  { "name" : "2. AMENDMENT TO THE CONSTITUTION OF THE STATE", "contest_number" : "636", "total_votes" : "4843", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "3627" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1216" } ] },
+  { "name" : "3. VETERANS HOME BONDS - $27,000,000", "contest_number" : "638", "total_votes" : "5006", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "4028" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "978" } ] },
+  { "name" : "4. LEVERAGING HIGHER EDUCATION TO CREATE JOBS", "contest_number" : "639", "total_votes" : "4934", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2629" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2305" } ] },
+  { "name" : "5. PORT INFRASTRUCTURE BONDS - $70,000,000", "contest_number" : "640", "total_votes" : "4884", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2737" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2147" } ] },
+  { "name" : "6. GREEN ECONOMY BONDS - $35,000,000", "contest_number" : "641", "total_votes" : "4919", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2883" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2036" } ] },
+  { "name" : "7. HOUSING OPPORTUNITY BONDS - $50,000,000", "contest_number" : "642", "total_votes" : "4893", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2773" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2120" }
+  ]}
+]}

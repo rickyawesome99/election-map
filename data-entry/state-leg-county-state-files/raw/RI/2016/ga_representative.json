@@ -1,0 +1,426 @@
+{ "election_name" : "General Election", "election_date" : "November 8, 2016", "last_updated" : "February 27, 2017 03:28 PM", "contests" : [
+  { "name" : "Representative in General Assembly District 1", "contest_number" : "342", "precinct_count" : "9", "precincts_reporting" : "9", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Edith H. Ajello", "party_code" : "DEM", "votes" : "2963" }, 
+    { "name" : "Raymond M. Mathieu", "party_code" : "Ind", "votes" : "1398" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "7" }
+  ]}
+, 
+  { "name" : "Representative in General Assembly District 2", "contest_number" : "343", "precinct_count" : "7", "precincts_reporting" : "7", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Christopher R. Blazejewski", "party_code" : "DEM", "votes" : "3476" }, 
+    { "name" : "Mark G. Teoli", "party_code" : "REP", "votes" : "636" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "14" }
+  ]}
+, 
+  { "name" : "Representative in General Assembly District 3", "contest_number" : "344", "precinct_count" : "5", "precincts_reporting" : "5", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Moira Jayne Walsh", "party_code" : "DEM", "votes" : "2893" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "106" }
+  ]}
+, 
+  { "name" : "Representative in General Assembly District 4", "contest_number" : "345", "precinct_count" : "5", "precincts_reporting" : "5", "votes_allowed" : "1", "candidates" : [
+    { "name" : "J. Aaron Regunberg", "party_code" : "DEM", "votes" : "5826" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "195" }
+  ]}
+, 
+  { "name" : "Representative in General Assembly District 5", "contest_number" : "346", "precinct_count" : "6", "precincts_reporting" : "6", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Marcia Ranglin-Vassell", "party_code" : "DEM", "votes" : "2460" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "967" }, 
+    { "name" : "Roland Joseph Lavallee", "party_code" : "REP", "votes" : "610" }
+  ]}
+, 
+  { "name" : "Representative in General Assembly District 6", "contest_number" : "347", "precinct_count" : "8", "precincts_reporting" : "8", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Raymond A. Hull", "party_code" : "DEM", "votes" : "4191" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "104" }
+  ]}
+, 
+  { "name" : "Representative in General Assembly District 7", "contest_number" : "348", "precinct_count" : "6", "precincts_reporting" : "6", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Daniel P. McKiernan", "party_code" : "DEM", "votes" : "3496" }, 
+    { "name" : "Grant A. Van Eck", "party_code" : "Ind", "votes" : "623" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "32" }
+  ]}
+, 
+  { "name" : "Representative in General Assembly District 8", "contest_number" : "349", "precinct_count" : "7", "precincts_reporting" : "7", "votes_allowed" : "1", "candidates" : [
+    { "name" : "John Joseph Lombardi", "party_code" : "DEM", "votes" : "3036" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "73" }
+  ]}
+, 
+  { "name" : "Representative in General Assembly District 9", "contest_number" : "350", "precinct_count" : "8", "precincts_reporting" : "8", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Anastasia P. Williams", "party_code" : "DEM", "votes" : "2723" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "181" }
+  ]}
+, 
+  { "name" : "Representative in General Assembly District 10", "contest_number" : "351", "precinct_count" : "6", "precincts_reporting" : "6", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Scott A. Slater", "party_code" : "DEM", "votes" : "2953" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "59" }
+  ]}
+, 
+  { "name" : "Representative in General Assembly District 11", "contest_number" : "352", "precinct_count" : "5", "precincts_reporting" : "5", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Grace Diaz", "party_code" : "DEM", "votes" : "3543" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "108" }
+  ]}
+, 
+  { "name" : "Representative in General Assembly District 12", "contest_number" : "353", "precinct_count" : "5", "precincts_reporting" : "5", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Joseph S. Almeida", "party_code" : "DEM", "votes" : "1815" }, 
+    { "name" : "Luis Antonio Vargas", "party_code" : "Ind", "votes" : "1591" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "9" }
+  ]}
+, 
+  { "name" : "Representative in General Assembly District 13", "contest_number" : "354", "precinct_count" : "4", "precincts_reporting" : "4", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Ramon A. Perez", "party_code" : "DEM", "votes" : "2898" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "127" }
+  ]}
+, 
+  { "name" : "Representative in General Assembly District 14", "contest_number" : "355", "precinct_count" : "7", "precincts_reporting" : "7", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Charlene Lima", "party_code" : "DEM", "votes" : "3235" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "103" }
+  ]}
+, 
+  { "name" : "Representative in General Assembly District 15", "contest_number" : "356", "precinct_count" : "4", "precincts_reporting" : "4", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Nicholas A. Mattiello", "party_code" : "DEM", "votes" : "3611" }, 
+    { "name" : "Steven Frias", "party_code" : "REP", "votes" : "3526" }, 
+    { "name" : "Patrick E. Vallier", "party_code" : "Ind", "votes" : "202" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "9" }
+  ]}
+, 
+  { "name" : "Representative in General Assembly District 16", "contest_number" : "357", "precinct_count" : "6", "precincts_reporting" : "6", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Robert B. Lancia", "party_code" : "REP", "votes" : "3425" }, 
+    { "name" : "Christopher T. Millea", "party_code" : "DEM", "votes" : "3355" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "18" }
+  ]}
+, 
+  { "name" : "Representative in General Assembly District 17", "contest_number" : "358", "precinct_count" : "7", "precincts_reporting" : "7", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Robert B. Jacquard", "party_code" : "DEM", "votes" : "4619" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "191" }
+  ]}
+, 
+  { "name" : "Representative in General Assembly District 18", "contest_number" : "359", "precinct_count" : "4", "precincts_reporting" : "4", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Arthur Handy", "party_code" : "DEM", "votes" : "4514" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "192" }
+  ]}
+, 
+  { "name" : "Representative in General Assembly District 19", "contest_number" : "360", "precinct_count" : "6", "precincts_reporting" : "6", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Joseph McNamara", "party_code" : "DEM", "votes" : "4352" }, 
+    { "name" : "David D. Mastriano", "party_code" : "Ind", "votes" : "2793" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "34" }
+  ]}
+, 
+  { "name" : "Representative in General Assembly District 20", "contest_number" : "361", "precinct_count" : "7", "precincts_reporting" : "7", "votes_allowed" : "1", "candidates" : [
+    { "name" : "David A. Bennett", "party_code" : "DEM", "votes" : "2926" }, 
+    { "name" : "Daniel Elliott", "party_code" : "Ind", "votes" : "2129" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "24" }
+  ]}
+, 
+  { "name" : "Representative in General Assembly District 21", "contest_number" : "362", "precinct_count" : "4", "precincts_reporting" : "4", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Camille F. Vella-Wilkinson", "party_code" : "DEM", "votes" : "2758" }, 
+    { "name" : "Michael W. Penta", "party_code" : "REP", "votes" : "2179" }, 
+    { "name" : "Michael L. Underwood", "party_code" : "Ind", "votes" : "1064" }, 
+    { "name" : "Andrew C. Knutton", "party_code" : "Ind", "votes" : "171" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "35" }
+  ]}
+, 
+  { "name" : "Representative in General Assembly District 22", "contest_number" : "363", "precinct_count" : "5", "precincts_reporting" : "5", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Joseph J. Solomon, Jr.", "party_code" : "DEM", "votes" : "3847" }, 
+    { "name" : "Elizabeth K. Smith", "party_code" : "Ind", "votes" : "2130" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "23" }
+  ]}
+, 
+  { "name" : "Representative in General Assembly District 23", "contest_number" : "364", "precinct_count" : "5", "precincts_reporting" : "5", "votes_allowed" : "1", "candidates" : [
+    { "name" : "K. Joseph Shekarchi", "party_code" : "DEM", "votes" : "4733" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "208" }
+  ]}
+, 
+  { "name" : "Representative in General Assembly District 24", "contest_number" : "365", "precinct_count" : "6", "precincts_reporting" : "6", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Evan P. Shanley", "party_code" : "DEM", "votes" : "3910" }, 
+    { "name" : "Stacia Huyler", "party_code" : "REP", "votes" : "3309" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "14" }
+  ]}
+, 
+  { "name" : "Representative in General Assembly District 25", "contest_number" : "366", "precinct_count" : "6", "precincts_reporting" : "6", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Jared R. Nunes", "party_code" : "DEM", "votes" : "3441" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "138" }
+  ]}
+, 
+  { "name" : "Representative in General Assembly District 26", "contest_number" : "367", "precinct_count" : "5", "precincts_reporting" : "5", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Patricia L. Morgan", "party_code" : "REP", "votes" : "3192" }, 
+    { "name" : "Anthony J. Paolino", "party_code" : "DEM", "votes" : "2079" }, 
+    { "name" : "Vincent Marzullo", "party_code" : "Ind", "votes" : "504" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "10" }
+  ]}
+, 
+  { "name" : "Representative in General Assembly District 27", "contest_number" : "368", "precinct_count" : "5", "precincts_reporting" : "5", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Patricia A. Serpa", "party_code" : "DEM", "votes" : "3543" }, 
+    { "name" : "Mark E. Bourget", "party_code" : "Ind", "votes" : "2735" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "20" }
+  ]}
+, 
+  { "name" : "Representative in General Assembly District 28", "contest_number" : "369", "precinct_count" : "7", "precincts_reporting" : "7", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Robert A. Nardolillo", "party_code" : "REP", "votes" : "4288" }, 
+    { "name" : "Ryan M. Hall", "party_code" : "DEM", "votes" : "2463" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "15" }
+  ]}
+, 
+  { "name" : "Representative in General Assembly District 29", "contest_number" : "370", "precinct_count" : "8", "precincts_reporting" : "8", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Sherry Roberts", "party_code" : "REP", "votes" : "3950" }, 
+    { "name" : "Lisa P. Tomasso", "party_code" : "DEM", "votes" : "3269" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "10" }
+  ]}
+, 
+  { "name" : "Representative in General Assembly District 30", "contest_number" : "371", "precinct_count" : "6", "precincts_reporting" : "6", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Antonio Giarrusso", "party_code" : "REP", "votes" : "6248" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "162" }
+  ]}
+, 
+  { "name" : "Representative in General Assembly District 31", "contest_number" : "372", "precinct_count" : "5", "precincts_reporting" : "5", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Julie A. Casimiro", "party_code" : "DEM", "votes" : "4293" }, 
+    { "name" : "Michael Paul Marfeo", "party_code" : "REP", "votes" : "3165" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "14" }
+  ]}
+, 
+  { "name" : "Representative in General Assembly District 32", "contest_number" : "373", "precinct_count" : "5", "precincts_reporting" : "5", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Robert E. Craven, Sr.", "party_code" : "DEM", "votes" : "4337" }, 
+    { "name" : "Mark S. Zaccaria", "party_code" : "REP", "votes" : "3458" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "12" }
+  ]}
+, 
+  { "name" : "Representative in General Assembly District 33", "contest_number" : "374", "precinct_count" : "6", "precincts_reporting" : "6", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Carol Hagan McEntee", "party_code" : "DEM", "votes" : "4466" }, 
+    { "name" : "Douglas J. Buonanno", "party_code" : "Ind", "votes" : "2874" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "25" }
+  ]}
+, 
+  { "name" : "Representative in General Assembly District 34", "contest_number" : "375", "precinct_count" : "4", "precincts_reporting" : "4", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Teresa Tanzi", "party_code" : "DEM", "votes" : "4612" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "317" }
+  ]}
+, 
+  { "name" : "Representative in General Assembly District 35", "contest_number" : "376", "precinct_count" : "3", "precincts_reporting" : "3", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Kathleen A. Fogarty", "party_code" : "DEM", "votes" : "2825" }, 
+    { "name" : "Bruce K. Waidler", "party_code" : "Ind", "votes" : "2054" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "14" }
+  ]}
+, 
+  { "name" : "Representative in General Assembly District 36", "contest_number" : "377", "precinct_count" : "8", "precincts_reporting" : "8", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Blake A. Filippi", "party_code" : "Ind", "votes" : "6531" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "113" }
+  ]}
+, 
+  { "name" : "Representative in General Assembly District 37", "contest_number" : "378", "precinct_count" : "4", "precincts_reporting" : "4", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Samuel A. Azzinaro", "party_code" : "DEM", "votes" : "5449" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "137" }
+  ]}
+, 
+  { "name" : "Representative in General Assembly District 38", "contest_number" : "379", "precinct_count" : "4", "precincts_reporting" : "4", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Brian Patrick Kennedy", "party_code" : "DEM", "votes" : "3173" }, 
+    { "name" : "Michael James Geary", "party_code" : "Ind", "votes" : "2726" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "11" }
+  ]}
+, 
+  { "name" : "Representative in General Assembly District 39", "contest_number" : "380", "precinct_count" : "5", "precincts_reporting" : "5", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Justin Price", "party_code" : "REP", "votes" : "4122" }, 
+    { "name" : "Larry Valencia", "party_code" : "DEM", "votes" : "2737" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "7" }
+  ]}
+, 
+  { "name" : "Representative in General Assembly District 40", "contest_number" : "381", "precinct_count" : "6", "precincts_reporting" : "6", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Michael W. Chippendale", "party_code" : "REP", "votes" : "5002" }, 
+    { "name" : "Joseph D. Cardillo", "party_code" : "DEM", "votes" : "2185" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "11" }
+  ]}
+, 
+  { "name" : "Representative in General Assembly District 41", "contest_number" : "382", "precinct_count" : "4", "precincts_reporting" : "4", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Robert J. Quattrocchi", "party_code" : "REP", "votes" : "4058" }, 
+    { "name" : "Michael J. Marcello", "party_code" : "DEM", "votes" : "3871" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "15" }
+  ]}
+, 
+  { "name" : "Representative in General Assembly District 42", "contest_number" : "383", "precinct_count" : "5", "precincts_reporting" : "5", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Stephen R. Ucci", "party_code" : "DEM", "votes" : "4911" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "181" }
+  ]}
+, 
+  { "name" : "Representative in General Assembly District 43", "contest_number" : "384", "precinct_count" : "7", "precincts_reporting" : "7", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Deborah A. Fellela", "party_code" : "DEM", "votes" : "3585" }, 
+    { "name" : "Karin N. Gorman", "party_code" : "Ind", "votes" : "2581" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "33" }
+  ]}
+, 
+  { "name" : "Representative in General Assembly District 44", "contest_number" : "385", "precinct_count" : "5", "precincts_reporting" : "5", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Gregory J. Costantino", "party_code" : "DEM", "votes" : "5735" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "230" }
+  ]}
+, 
+  { "name" : "Representative in General Assembly District 45", "contest_number" : "386", "precinct_count" : "6", "precincts_reporting" : "6", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Mia A. Ackerman", "party_code" : "DEM", "votes" : "3129" }, 
+    { "name" : "Paul W. Santoro", "party_code" : "Ind", "votes" : "2230" }, 
+    { "name" : "Ronald Rossi", "party_code" : "REP", "votes" : "1178" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "8" }
+  ]}
+, 
+  { "name" : "Representative in General Assembly District 46", "contest_number" : "387", "precinct_count" : "9", "precincts_reporting" : "9", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Jeremiah T. O&#39;Grady", "party_code" : "DEM", "votes" : "3219" }, 
+    { "name" : "Bradley J. Collins", "party_code" : "Ind", "votes" : "1733" }, 
+    { "name" : "John J. Cullen", "party_code" : "Ind", "votes" : "1343" }, 
+    { "name" : "Paul J. DiDomenico", "party_code" : "Ind", "votes" : "702" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "35" }
+  ]}
+, 
+  { "name" : "Representative in General Assembly District 47", "contest_number" : "388", "precinct_count" : "6", "precincts_reporting" : "6", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Cale P. Keable", "party_code" : "DEM", "votes" : "3122" }, 
+    { "name" : "David J. Place", "party_code" : "REP", "votes" : "2988" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "20" }
+  ]}
+, 
+  { "name" : "Representative in General Assembly District 48", "contest_number" : "389", "precinct_count" : "6", "precincts_reporting" : "6", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Brian C. Newberry", "party_code" : "REP", "votes" : "5988" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "103" }
+  ]}
+, 
+  { "name" : "Representative in General Assembly District 49", "contest_number" : "390", "precinct_count" : "5", "precincts_reporting" : "5", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Michael A. Morin", "party_code" : "DEM", "votes" : "2675" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "65" }
+  ]}
+, 
+  { "name" : "Representative in General Assembly District 50", "contest_number" : "391", "precinct_count" : "4", "precincts_reporting" : "4", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Stephen M. Casey", "party_code" : "DEM", "votes" : "3257" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "95" }
+  ]}
+, 
+  { "name" : "Representative in General Assembly District 51", "contest_number" : "392", "precinct_count" : "4", "precincts_reporting" : "4", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Robert D. Phillips", "party_code" : "DEM", "votes" : "3375" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "92" }
+  ]}
+, 
+  { "name" : "Representative in General Assembly District 52", "contest_number" : "393", "precinct_count" : "5", "precincts_reporting" : "5", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Alex D. Marszalkowski", "party_code" : "DEM", "votes" : "4018" }, 
+    { "name" : "Lisa M. Cannon", "party_code" : "REP", "votes" : "3627" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "11" }
+  ]}
+, 
+  { "name" : "Representative in General Assembly District 53", "contest_number" : "394", "precinct_count" : "4", "precincts_reporting" : "4", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Thomas J. Winfield", "party_code" : "DEM", "votes" : "3540" }, 
+    { "name" : "Stephanie L. Westgate", "party_code" : "REP", "votes" : "2648" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "11" }
+  ]}
+, 
+  { "name" : "Representative in General Assembly District 54", "contest_number" : "395", "precinct_count" : "7", "precincts_reporting" : "7", "votes_allowed" : "1", "candidates" : [
+    { "name" : "William W. O&#39;Brien", "party_code" : "DEM", "votes" : "4886" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "170" }
+  ]}
+, 
+  { "name" : "Representative in General Assembly District 55", "contest_number" : "396", "precinct_count" : "7", "precincts_reporting" : "7", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Arthur J. Corvese", "party_code" : "DEM", "votes" : "5085" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "174" }
+  ]}
+, 
+  { "name" : "Representative in General Assembly District 56", "contest_number" : "397", "precinct_count" : "5", "precincts_reporting" : "5", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Shelby Maldonado", "party_code" : "DEM", "votes" : "2205" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "38" }
+  ]}
+, 
+  { "name" : "Representative in General Assembly District 57", "contest_number" : "398", "precinct_count" : "6", "precincts_reporting" : "6", "votes_allowed" : "1", "candidates" : [
+    { "name" : "James N. McLaughlin", "party_code" : "DEM", "votes" : "3907" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "129" }
+  ]}
+, 
+  { "name" : "Representative in General Assembly District 58", "contest_number" : "399", "precinct_count" : "5", "precincts_reporting" : "5", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Carlos Eduardo Tobon", "party_code" : "DEM", "votes" : "2554" }, 
+    { "name" : "Jonathan Vallecilla", "party_code" : "Ind", "votes" : "857" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "20" }
+  ]}
+, 
+  { "name" : "Representative in General Assembly District 59", "contest_number" : "400", "precinct_count" : "6", "precincts_reporting" : "6", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Jean Philippe Barros", "party_code" : "DEM", "votes" : "3044" }, 
+    { "name" : "Lori J. Barden", "party_code" : "Ind", "votes" : "834" }, 
+    { "name" : "Andrew E. Maguire", "party_code" : "Ind", "votes" : "258" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "12" }
+  ]}
+, 
+  { "name" : "Representative in General Assembly District 60", "contest_number" : "401", "precinct_count" : "6", "precincts_reporting" : "6", "votes_allowed" : "1", "candidates" : [
+    { "name" : "David A. Coughlin, Jr.", "party_code" : "DEM", "votes" : "2735" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "565" }
+  ]}
+, 
+  { "name" : "Representative in General Assembly District 61", "contest_number" : "402", "precinct_count" : "6", "precincts_reporting" : "6", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Raymond H. Johnston, Jr.", "party_code" : "DEM", "votes" : "2886" }, 
+    { "name" : "James W. Obenchain", "party_code" : "Ind", "votes" : "1539" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "15" }
+  ]}
+, 
+  { "name" : "Representative in General Assembly District 62", "contest_number" : "403", "precinct_count" : "7", "precincts_reporting" : "7", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Mary Duffy Messier", "party_code" : "DEM", "votes" : "3772" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "107" }
+  ]}
+, 
+  { "name" : "Representative in General Assembly District 63", "contest_number" : "404", "precinct_count" : "7", "precincts_reporting" : "7", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Katherine S. Kazarian", "party_code" : "DEM", "votes" : "4155" }, 
+    { "name" : "Christopher J. Holland", "party_code" : "REP", "votes" : "2191" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "14" }
+  ]}
+, 
+  { "name" : "Representative in General Assembly District 64", "contest_number" : "405", "precinct_count" : "3", "precincts_reporting" : "3", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Helder J. Cunha", "party_code" : "DEM", "votes" : "3417" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "212" }
+  ]}
+, 
+  { "name" : "Representative in General Assembly District 65", "contest_number" : "406", "precinct_count" : "6", "precincts_reporting" : "6", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Gregg Amore", "party_code" : "DEM", "votes" : "4791" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "159" }
+  ]}
+, 
+  { "name" : "Representative in General Assembly District 66", "contest_number" : "407", "precinct_count" : "5", "precincts_reporting" : "5", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Joy S. Hearn", "party_code" : "DEM", "votes" : "5863" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "230" }
+  ]}
+, 
+  { "name" : "Representative in General Assembly District 67", "contest_number" : "408", "precinct_count" : "4", "precincts_reporting" : "4", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Jason Knight", "party_code" : "DEM", "votes" : "3736" }, 
+    { "name" : "Daryl Gould", "party_code" : "Lib", "votes" : "1715" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "1039" }
+  ]}
+, 
+  { "name" : "Representative in General Assembly District 68", "contest_number" : "409", "precinct_count" : "5", "precincts_reporting" : "5", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Kenneth A. Marshall", "party_code" : "DEM", "votes" : "4078" }, 
+    { "name" : "William James Hunt, Jr.", "party_code" : "Lib", "votes" : "2529" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "57" }
+  ]}
+, 
+  { "name" : "Representative in General Assembly District 69", "contest_number" : "410", "precinct_count" : "7", "precincts_reporting" : "7", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Susan R. Donovan", "party_code" : "DEM", "votes" : "2607" }, 
+    { "name" : "Antonio F. Avila", "party_code" : "REP", "votes" : "1917" }, 
+    { "name" : "Analee A. Berretto", "party_code" : "Lib", "votes" : "809" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "9" }
+  ]}
+, 
+  { "name" : "Representative in General Assembly District 70", "contest_number" : "411", "precinct_count" : "6", "precincts_reporting" : "6", "votes_allowed" : "1", "candidates" : [
+    { "name" : "John G. Edwards", "party_code" : "DEM", "votes" : "5189" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "162" }
+  ]}
+, 
+  { "name" : "Representative in General Assembly District 71", "contest_number" : "412", "precinct_count" : "5", "precincts_reporting" : "5", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Dennis M. Canario", "party_code" : "DEM", "votes" : "3973" }, 
+    { "name" : "Justin W. La Croix", "party_code" : "REP", "votes" : "3249" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "10" }
+  ]}
+, 
+  { "name" : "Representative in General Assembly District 72", "contest_number" : "413", "precinct_count" : "5", "precincts_reporting" : "5", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Kenneth J. Mendonca", "party_code" : "REP", "votes" : "3791" }, 
+    { "name" : "Linda Dill Finn", "party_code" : "DEM", "votes" : "3625" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "6" }
+  ]}
+, 
+  { "name" : "Representative in General Assembly District 73", "contest_number" : "414", "precinct_count" : "4", "precincts_reporting" : "4", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Marvin L. Abney", "party_code" : "DEM", "votes" : "3777" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "107" }
+  ]}
+, 
+  { "name" : "Representative in General Assembly District 74", "contest_number" : "415", "precinct_count" : "4", "precincts_reporting" : "4", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Deborah L. Ruggiero", "party_code" : "DEM", "votes" : "3389" }, 
+    { "name" : "Rebecca Schiff", "party_code" : "REP", "votes" : "3162" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "8" }
+  ]}
+, 
+  { "name" : "Representative in General Assembly District 75", "contest_number" : "416", "precinct_count" : "5", "precincts_reporting" : "5", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Lauren H. Carson", "party_code" : "DEM", "votes" : "2909" }, 
+    { "name" : "Michael Warren Smith", "party_code" : "Ind", "votes" : "2265" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "19" }
+  ]}
+]}

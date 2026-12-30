@@ -1,0 +1,78 @@
+{ "election_name" : "General Election", "election_date" : "November 05, 2024", "last_updated" : "November 22, 2024 05:00 PM", "precinct_count" : "11", "precincts_reporting" : "11", "contests" : [
+  { "name" : "Presidential Electors For:", "contest_number" : "1", "total_votes" : "14203", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Donald J. Trump", "party_code" : "REP", "votes" : "7086" }, 
+    { "name" : "Kamala D. Harris", "party_code" : "DEM", "votes" : "6797" }, 
+    { "name" : "Robert F. Kennedy, Jr.", "party_code" : "Ken", "votes" : "134" }, 
+    { "name" : "Jill Stein", "party_code" : "Grn", "votes" : "64" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "53" }, 
+    { "name" : "Chase Oliver", "party_code" : "Lib", "votes" : "35" }, 
+    { "name" : "Claudia De la Cruz", "party_code" : "S&L", "votes" : "24" }, 
+    { "name" : "Robert &quot;Robby&quot; Wells", "party_code" : "Par", "votes" : "10" } ] },
+  { "name" : "Senator in Congress", "contest_number" : "2", "total_votes" : "13694", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Sheldon Whitehouse", "party_code" : "DEM", "votes" : "7173" }, 
+    { "name" : "REP Patricia Morgan", "party_code" : "REP", "votes" : "6491" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "30" } ] },
+  { "name" : "Representative in Congress District 2", "contest_number" : "4", "total_votes" : "13496", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Seth Magaziner", "party_code" : "DEM", "votes" : "7549" }, 
+    { "name" : "REP Steven Corvi", "party_code" : "REP", "votes" : "5915" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "32" } ] },
+  { "name" : "Senator in General Assembly District 9", "contest_number" : "13", "total_votes" : "10040", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM John P. Burke", "party_code" : "DEM", "votes" : "9337" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "703" } ] },
+  { "name" : "Senator in General Assembly District 27", "contest_number" : "31", "total_votes" : "630", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Hanna Gallo", "party_code" : "DEM", "votes" : "584" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "46" } ] },
+  { "name" : "Representative in General Assembly District 25", "contest_number" : "67", "total_votes" : "3345", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Thomas E. Noret", "party_code" : "DEM", "votes" : "3090" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "255" } ] },
+  { "name" : "Representative in General Assembly District 26", "contest_number" : "68", "total_votes" : "3973", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Earl A. Read, III", "party_code" : "DEM", "votes" : "1997" }, 
+    { "name" : "REP Jeffrey W. Fisher", "party_code" : "REP", "votes" : "1458" }, 
+    { "name" : "Ind Vincent Marzullo", "party_code" : "Ind", "votes" : "513" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "5" } ] },
+  { "name" : "Representative in General Assembly District 27", "contest_number" : "69", "total_votes" : "5394", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Patricia A. Serpa", "party_code" : "DEM", "votes" : "3339" }, 
+    { "name" : "REP Andrew N. Kowalski", "party_code" : "REP", "votes" : "2048" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "7" } ] },
+  { "name" : "Town Council West Warwick Ward 4", "contest_number" : "321", "total_votes" : "2280", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Ind Jason Edward Licciardi", "party_code" : "Ind", "votes" : "2207" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "73" } ] },
+  { "name" : "Town Council West Warwick Ward 5", "contest_number" : "322", "total_votes" : "2548", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Mark E. Dennison", "party_code" : "REP", "votes" : "2460" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "88" } ] },
+  { "name" : "School Committee West Warwick Ward 4", "contest_number" : "323", "total_votes" : "2239", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Dennis L. Peacock", "party_code" : "DEM", "votes" : "2109" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "130" } ] },
+  { "name" : "School Committee West Warwick Ward 5", "contest_number" : "324", "total_votes" : "3164", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Angela S. Coburn", "party_code" : "DEM", "votes" : "1788" }, 
+    { "name" : "REP Kenneth R. Naylor, Jr.", "party_code" : "REP", "votes" : "1368" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "8" } ] },
+  { "name" : "1. CONSTITUTIONAL CONVENTION", "contest_number" : "328", "total_votes" : "12860", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "8018" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "4842" } ] },
+  { "name" : "2. HIGHER EDUCATION FACILITIES - $160,500,000", "contest_number" : "329", "total_votes" : "13114", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "7099" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "6015" } ] },
+  { "name" : "3. HOUSING AND COMMUNITY OPPORTUNITY - $120,000,000", "contest_number" : "330", "total_votes" : "13125", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "8720" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "4405" } ] },
+  { "name" : "4. GREEN ECONOMY BONDS - $53,000,000", "contest_number" : "331", "total_votes" : "13057", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "8218" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "4839" } ] },
+  { "name" : "5. CULTURAL ARTS AND ECONOMY GRANT PROGRAM - $10,000,000", "contest_number" : "332", "total_votes" : "12903", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "6458" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "6445" } ] },
+  { "name" : "6.  ARTICLE 5 - BUDGET PROCESS", "contest_number" : "422", "total_votes" : "12581", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "8051" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "4530" } ] },
+  { "name" : "7.  ARTICLE 5 - SECTION 505 - TRANSFER OF APPROPRIATIONS", "contest_number" : "423", "total_votes" : "12594", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "6999" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "5595" } ] },
+  { "name" : "8.  ARTICLE 7 - SECTION 706 - COMPETITIVE BIDDING", "contest_number" : "424", "total_votes" : "12397", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "8202" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "4195" } ] },
+  { "name" : "9.  ARTICLE 20 - SECTION 2004 - PENSION BOARD", "contest_number" : "425", "total_votes" : "12407", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "8286" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "4121" }
+  ]}
+]}

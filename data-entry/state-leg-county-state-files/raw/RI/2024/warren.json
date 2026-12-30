@@ -1,0 +1,56 @@
+{ "election_name" : "General Election", "election_date" : "November 05, 2024", "last_updated" : "November 22, 2024 05:00 PM", "precinct_count" : "5", "precincts_reporting" : "5", "contests" : [
+  { "name" : "Presidential Electors For:", "contest_number" : "1", "total_votes" : "6112", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Kamala D. Harris", "party_code" : "DEM", "votes" : "3479" }, 
+    { "name" : "Donald J. Trump", "party_code" : "REP", "votes" : "2462" }, 
+    { "name" : "Robert F. Kennedy, Jr.", "party_code" : "Ken", "votes" : "65" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "34" }, 
+    { "name" : "Chase Oliver", "party_code" : "Lib", "votes" : "31" }, 
+    { "name" : "Jill Stein", "party_code" : "Grn", "votes" : "25" }, 
+    { "name" : "Claudia De la Cruz", "party_code" : "S&L", "votes" : "10" }, 
+    { "name" : "Robert &quot;Robby&quot; Wells", "party_code" : "Par", "votes" : "6" } ] },
+  { "name" : "Senator in Congress", "contest_number" : "2", "total_votes" : "5902", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Sheldon Whitehouse", "party_code" : "DEM", "votes" : "3590" }, 
+    { "name" : "REP Patricia Morgan", "party_code" : "REP", "votes" : "2299" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "13" } ] },
+  { "name" : "Representative in Congress District 1", "contest_number" : "3", "total_votes" : "5795", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Gabriel Amo", "party_code" : "DEM", "votes" : "3425" }, 
+    { "name" : "REP Allen R. Waters", "party_code" : "REP", "votes" : "2052" }, 
+    { "name" : "Ind C. D. Reynolds", "party_code" : "Ind", "votes" : "313" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "5" } ] },
+  { "name" : "Senator in General Assembly District 10", "contest_number" : "14", "total_votes" : "5808", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Walter S. Felag, Jr.", "party_code" : "DEM", "votes" : "3564" }, 
+    { "name" : "REP Allyn E. Meyers", "party_code" : "REP", "votes" : "2224" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "20" } ] },
+  { "name" : "Representative in General Assembly District 67", "contest_number" : "109", "total_votes" : "2268", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Jason P. Knight", "party_code" : "DEM", "votes" : "2135" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "133" } ] },
+  { "name" : "Representative in General Assembly District 68", "contest_number" : "110", "total_votes" : "2715", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM June S. Speakman", "party_code" : "DEM", "votes" : "1588" }, 
+    { "name" : "Ind John W. Hanley", "party_code" : "Ind", "votes" : "1118" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "9" } ] },
+  { "name" : "Town Council TOWN OF WARREN", "contest_number" : "302", "total_votes" : "8324", "votes_allowed" : "2", "candidates" : [
+    { "name" : "DEM Derrik L. Trombley", "party_code" : "DEM", "votes" : "3087" }, 
+    { "name" : "DEM Louis A. Rego", "party_code" : "DEM", "votes" : "2652" }, 
+    { "name" : "Ind Timothy L. White", "party_code" : "Ind", "votes" : "2512" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "73" } ] },
+  { "name" : "Bristol/Warren Regional School Committee Town of Warren", "contest_number" : "303", "total_votes" : "7108", "votes_allowed" : "2", "candidates" : [
+    { "name" : "Christine Barlow", "party_code" : "NON", "votes" : "3669" }, 
+    { "name" : "Nichola Piper", "party_code" : "NON", "votes" : "3320" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "119" } ] },
+  { "name" : "1. CONSTITUTIONAL CONVENTION", "contest_number" : "328", "total_votes" : "5591", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3655" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1936" } ] },
+  { "name" : "2. HIGHER EDUCATION FACILITIES - $160,500,000", "contest_number" : "329", "total_votes" : "5711", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "3104" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2607" } ] },
+  { "name" : "3. HOUSING AND COMMUNITY OPPORTUNITY - $120,000,000", "contest_number" : "330", "total_votes" : "5713", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "3582" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2131" } ] },
+  { "name" : "4. GREEN ECONOMY BONDS - $53,000,000", "contest_number" : "331", "total_votes" : "5706", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "3792" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1914" } ] },
+  { "name" : "5. CULTURAL ARTS AND ECONOMY GRANT PROGRAM - $10,000,000", "contest_number" : "332", "total_votes" : "5693", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "3169" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2524" }
+  ]}
+]}

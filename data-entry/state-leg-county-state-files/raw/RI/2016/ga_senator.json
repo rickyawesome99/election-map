@@ -1,0 +1,209 @@
+{ "election_name" : "General Election", "election_date" : "November 8, 2016", "last_updated" : "February 27, 2017 03:28 PM", "contests" : [
+  { "name" : "Senator in General Assembly District 1", "contest_number" : "304", "precinct_count" : "16", "precincts_reporting" : "16", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Maryellen Goodwin", "party_code" : "DEM", "votes" : "6267" }, 
+    { "name" : "Jeffrey Orlando Caminero", "party_code" : "REP", "votes" : "1244" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "69" }
+  ]}
+, 
+  { "name" : "Senator in General Assembly District 2", "contest_number" : "305", "precinct_count" : "11", "precincts_reporting" : "11", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Ana B. Quezada", "party_code" : "DEM", "votes" : "6417" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "174" }
+  ]}
+, 
+  { "name" : "Senator in General Assembly District 3", "contest_number" : "306", "precinct_count" : "10", "precincts_reporting" : "10", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Gayle L. Goldin", "party_code" : "DEM", "votes" : "9820" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "372" }
+  ]}
+, 
+  { "name" : "Senator in General Assembly District 4", "contest_number" : "307", "precinct_count" : "15", "precincts_reporting" : "15", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Dominick J. Ruggerio", "party_code" : "DEM", "votes" : "8485" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "374" }
+  ]}
+, 
+  { "name" : "Senator in General Assembly District 5", "contest_number" : "308", "precinct_count" : "13", "precincts_reporting" : "13", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Paul V. Jabour", "party_code" : "DEM", "votes" : "6739" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "197" }
+  ]}
+, 
+  { "name" : "Senator in General Assembly District 6", "contest_number" : "309", "precinct_count" : "14", "precincts_reporting" : "14", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Harold M. Metts", "party_code" : "DEM", "votes" : "6383" }, 
+    { "name" : "Russell C. Hryzan", "party_code" : "Ind", "votes" : "966" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "41" }
+  ]}
+, 
+  { "name" : "Senator in General Assembly District 7", "contest_number" : "310", "precinct_count" : "11", "precincts_reporting" : "11", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Frank A. Ciccone, III", "party_code" : "DEM", "votes" : "6402" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "244" }
+  ]}
+, 
+  { "name" : "Senator in General Assembly District 8", "contest_number" : "311", "precinct_count" : "10", "precincts_reporting" : "10", "votes_allowed" : "1", "candidates" : [
+    { "name" : "James E. Doyle, II", "party_code" : "DEM", "votes" : "6760" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "416" }
+  ]}
+, 
+  { "name" : "Senator in General Assembly District 9", "contest_number" : "312", "precinct_count" : "9", "precincts_reporting" : "9", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Adam J. Satchell", "party_code" : "DEM", "votes" : "8241" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "353" }
+  ]}
+, 
+  { "name" : "Senator in General Assembly District 10", "contest_number" : "313", "precinct_count" : "9", "precincts_reporting" : "9", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Walter S. Felag, Jr.", "party_code" : "DEM", "votes" : "8296" }, 
+    { "name" : "Jarrod E. Hazard", "party_code" : "Ind", "votes" : "3741" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "60" }
+  ]}
+, 
+  { "name" : "Senator in General Assembly District 11", "contest_number" : "314", "precinct_count" : "12", "precincts_reporting" : "12", "votes_allowed" : "1", "candidates" : [
+    { "name" : "James Arthur Seveney", "party_code" : "DEM", "votes" : "6621" }, 
+    { "name" : "John A. Pagliarini, Jr.", "party_code" : "REP", "votes" : "6135" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "22" }
+  ]}
+, 
+  { "name" : "Senator in General Assembly District 12", "contest_number" : "315", "precinct_count" : "10", "precincts_reporting" : "10", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Louis P. DiPalma", "party_code" : "DEM", "votes" : "7911" }, 
+    { "name" : "Amy E. Veri", "party_code" : "REP", "votes" : "5059" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "21" }
+  ]}
+, 
+  { "name" : "Senator in General Assembly District 13", "contest_number" : "316", "precinct_count" : "9", "precincts_reporting" : "9", "votes_allowed" : "1", "candidates" : [
+    { "name" : "M. Teresa Paiva-Weed", "party_code" : "DEM", "votes" : "7609" }, 
+    { "name" : "Sav Rebecchi", "party_code" : "Ind", "votes" : "3584" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "39" }
+  ]}
+, 
+  { "name" : "Senator in General Assembly District 14", "contest_number" : "317", "precinct_count" : "8", "precincts_reporting" : "8", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Daniel Da Ponte", "party_code" : "DEM", "votes" : "7790" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "306" }
+  ]}
+, 
+  { "name" : "Senator in General Assembly District 15", "contest_number" : "318", "precinct_count" : "11", "precincts_reporting" : "11", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Donna M. Nesselbush", "party_code" : "DEM", "votes" : "6457" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "217" }
+  ]}
+, 
+  { "name" : "Senator in General Assembly District 16", "contest_number" : "319", "precinct_count" : "12", "precincts_reporting" : "12", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Elizabeth A. Crowley", "party_code" : "DEM", "votes" : "4742" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "113" }
+  ]}
+, 
+  { "name" : "Senator in General Assembly District 17", "contest_number" : "320", "precinct_count" : "12", "precincts_reporting" : "12", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Thomas J. Paolino", "party_code" : "REP", "votes" : "7224" }, 
+    { "name" : "Jina N. Petrarca-Karampetsos", "party_code" : "DEM", "votes" : "6942" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "35" }
+  ]}
+, 
+  { "name" : "Senator in General Assembly District 18", "contest_number" : "321", "precinct_count" : "15", "precincts_reporting" : "15", "votes_allowed" : "1", "candidates" : [
+    { "name" : "William J. Conley, Jr.", "party_code" : "DEM", "votes" : "8860" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "350" }
+  ]}
+, 
+  { "name" : "Senator in General Assembly District 19", "contest_number" : "322", "precinct_count" : "10", "precincts_reporting" : "10", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Ryan W. Pearson", "party_code" : "DEM", "votes" : "7135" }, 
+    { "name" : "Billy J. Charette", "party_code" : "REP", "votes" : "5686" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "31" }
+  ]}
+, 
+  { "name" : "Senator in General Assembly District 20", "contest_number" : "323", "precinct_count" : "10", "precincts_reporting" : "10", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Roger A. Picard", "party_code" : "DEM", "votes" : "7888" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "225" }
+  ]}
+, 
+  { "name" : "Senator in General Assembly District 21", "contest_number" : "324", "precinct_count" : "11", "precincts_reporting" : "11", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Nicholas D. Kettle", "party_code" : "REP", "votes" : "8282" }, 
+    { "name" : "Margaux S. Morisseau", "party_code" : "DEM", "votes" : "6101" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "35" }
+  ]}
+, 
+  { "name" : "Senator in General Assembly District 22", "contest_number" : "325", "precinct_count" : "10", "precincts_reporting" : "10", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Stephen R. Archambault", "party_code" : "DEM", "votes" : "7290" }, 
+    { "name" : "Brent Andrew Barrows", "party_code" : "REP", "votes" : "5357" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "35" }
+  ]}
+, 
+  { "name" : "Senator in General Assembly District 23", "contest_number" : "326", "precinct_count" : "11", "precincts_reporting" : "11", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Paul W. Fogarty", "party_code" : "DEM", "votes" : "7628" }, 
+    { "name" : "Stephen N. Rawson", "party_code" : "REP", "votes" : "5475" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "26" }
+  ]}
+, 
+  { "name" : "Senator in General Assembly District 24", "contest_number" : "327", "precinct_count" : "9", "precincts_reporting" : "9", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Marc A. Cote", "party_code" : "DEM", "votes" : "6599" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "153" }
+  ]}
+, 
+  { "name" : "Senator in General Assembly District 25", "contest_number" : "328", "precinct_count" : "12", "precincts_reporting" : "12", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Frank Lombardo, III", "party_code" : "DEM", "votes" : "8219" }, 
+    { "name" : "Louis Vinagro, Jr.", "party_code" : "Ind", "votes" : "4246" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "80" }
+  ]}
+, 
+  { "name" : "Senator in General Assembly District 26", "contest_number" : "329", "precinct_count" : "8", "precincts_reporting" : "8", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Frank S. Lombardi", "party_code" : "DEM", "votes" : "8905" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "373" }
+  ]}
+, 
+  { "name" : "Senator in General Assembly District 27", "contest_number" : "330", "precinct_count" : "12", "precincts_reporting" : "12", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Hanna M. Gallo", "party_code" : "DEM", "votes" : "7276" }, 
+    { "name" : "Jonathan J. Keith", "party_code" : "REP", "votes" : "5779" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "28" }
+  ]}
+, 
+  { "name" : "Senator in General Assembly District 28", "contest_number" : "331", "precinct_count" : "12", "precincts_reporting" : "12", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Joshua Miller", "party_code" : "DEM", "votes" : "8473" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "340" }
+  ]}
+, 
+  { "name" : "Senator in General Assembly District 29", "contest_number" : "332", "precinct_count" : "10", "precincts_reporting" : "10", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Michael J. McCaffrey", "party_code" : "DEM", "votes" : "8341" }, 
+    { "name" : "Ronald A. Loparto", "party_code" : "Ind", "votes" : "4585" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "60" }
+  ]}
+, 
+  { "name" : "Senator in General Assembly District 30", "contest_number" : "333", "precinct_count" : "11", "precincts_reporting" : "11", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Jeanine Calkin", "party_code" : "DEM", "votes" : "9256" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "513" }
+  ]}
+, 
+  { "name" : "Senator in General Assembly District 31", "contest_number" : "334", "precinct_count" : "12", "precincts_reporting" : "12", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Erin Lynch Prata", "party_code" : "DEM", "votes" : "9674" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "476" }
+  ]}
+, 
+  { "name" : "Senator in General Assembly District 32", "contest_number" : "335", "precinct_count" : "10", "precincts_reporting" : "10", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Cynthia Armour Coyne", "party_code" : "DEM", "votes" : "8012" }, 
+    { "name" : "James A. Kazounis", "party_code" : "REP", "votes" : "6873" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "47" }
+  ]}
+, 
+  { "name" : "Senator in General Assembly District 33", "contest_number" : "336", "precinct_count" : "16", "precincts_reporting" : "16", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Leonidas P. Raptakis", "party_code" : "DEM", "votes" : "6824" }, 
+    { "name" : "Scott R. Copley", "party_code" : "Ind", "votes" : "6418" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "41" }
+  ]}
+, 
+  { "name" : "Senator in General Assembly District 34", "contest_number" : "337", "precinct_count" : "11", "precincts_reporting" : "11", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Elaine J. Morgan", "party_code" : "REP", "votes" : "7856" }, 
+    { "name" : "Catherine Cool Rumsey", "party_code" : "DEM", "votes" : "6444" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "8" }
+  ]}
+, 
+  { "name" : "Senator in General Assembly District 35", "contest_number" : "338", "precinct_count" : "11", "precincts_reporting" : "11", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Mark W. Gee", "party_code" : "REP", "votes" : "10944" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "337" }
+  ]}
+, 
+  { "name" : "Senator in General Assembly District 36", "contest_number" : "339", "precinct_count" : "8", "precincts_reporting" : "8", "votes_allowed" : "1", "candidates" : [
+    { "name" : "James C. Sheehan", "party_code" : "DEM", "votes" : "11337" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "461" }
+  ]}
+, 
+  { "name" : "Senator in General Assembly District 37", "contest_number" : "340", "precinct_count" : "9", "precincts_reporting" : "9", "votes_allowed" : "1", "candidates" : [
+    { "name" : "V. Susan Sosnowski", "party_code" : "DEM", "votes" : "7577" }, 
+    { "name" : "Sven P. Soderberg", "party_code" : "Ind", "votes" : "5236" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "39" }
+  ]}
+, 
+  { "name" : "Senator in General Assembly District 38", "contest_number" : "341", "precinct_count" : "10", "precincts_reporting" : "10", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Dennis L. Algiere", "party_code" : "REP", "votes" : "11057" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "249" }
+  ]}
+]}

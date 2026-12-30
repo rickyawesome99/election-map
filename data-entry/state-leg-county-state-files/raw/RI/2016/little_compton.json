@@ -1,0 +1,77 @@
+{ "election_name" : "General Election", "election_date" : "November 8, 2016", "last_updated" : "February 27, 2017 03:28 PM", "precinct_count" : "2", "precincts_reporting" : "2", "contests" : [
+  { "name" : "Presidential Electors For:", "contest_number" : "301", "total_votes" : "2186", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Hillary Clinton", "party_code" : "DEM", "votes" : "1165" }, 
+    { "name" : "Donald J. Trump", "party_code" : "REP", "votes" : "821" }, 
+    { "name" : "Gary Johnson", "party_code" : "Lib", "votes" : "105" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "49" }, 
+    { "name" : "Jill Stein", "party_code" : "Grn", "votes" : "40" }, 
+    { "name" : "&quot;Rocky&quot; Roque  De La Fuente", "party_code" : "AMD", "votes" : "6" } ] },
+  { "name" : "Representative in Congress District 1", "contest_number" : "302", "total_votes" : "2048", "votes_allowed" : "1", "candidates" : [
+    { "name" : "David N. Cicilline", "party_code" : "DEM", "votes" : "1075" }, 
+    { "name" : "Harold Russell Taub", "party_code" : "REP", "votes" : "969" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "4" } ] },
+  { "name" : "Senator in General Assembly District 12", "contest_number" : "315", "total_votes" : "2100", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Amy E. Veri", "party_code" : "REP", "votes" : "1053" }, 
+    { "name" : "Louis P. DiPalma", "party_code" : "DEM", "votes" : "1044" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "3" } ] },
+  { "name" : "Representative in General Assembly District 71", "contest_number" : "412", "total_votes" : "2061", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Dennis M. Canario", "party_code" : "DEM", "votes" : "1079" }, 
+    { "name" : "Justin W. La Croix", "party_code" : "REP", "votes" : "979" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "3" } ] },
+  { "name" : "Town Moderator Town of Little Compton", "contest_number" : "535", "total_votes" : "1801", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Scott A. Morrison", "party_code" : "REP", "votes" : "1779" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "22" } ] },
+  { "name" : "Town Clerk Town of Little Compton", "contest_number" : "536", "total_votes" : "1943", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Carol A. Wordell", "party_code" : "REP", "votes" : "1930" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "13" } ] },
+  { "name" : "Town Council Town of Little Compton", "contest_number" : "537", "total_votes" : "8911", "votes_allowed" : "5", "candidates" : [
+    { "name" : "Robert L. Mushen", "party_code" : "REP", "votes" : "1450" }, 
+    { "name" : "Gary S. Mataronas", "party_code" : "REP", "votes" : "1348" }, 
+    { "name" : "Paul J. Golembeske", "party_code" : "REP", "votes" : "1313" }, 
+    { "name" : "Fred M. Bodington, III", "party_code" : "REP", "votes" : "1182" }, 
+    { "name" : "Charles N. Appleton, Jr.", "party_code" : "REP", "votes" : "1099" }, 
+    { "name" : "Jeremy T. Allen", "party_code" : "Ind", "votes" : "1021" }, 
+    { "name" : "James W. H. Tumber", "party_code" : "Ind", "votes" : "934" }, 
+    { "name" : "Matthew D. Gillette", "party_code" : "Lib", "votes" : "526" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "38" } ] },
+  { "name" : "Town Treasurer And Collector Of Taxes Little Compton", "contest_number" : "538", "total_votes" : "1851", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Mary-Jane M. Harrington", "party_code" : "DEM", "votes" : "1828" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "23" } ] },
+  { "name" : "Assessor Of Taxes Town of Little Compton", "contest_number" : "539", "total_votes" : "1769", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Robert H. Goff, Jr.", "party_code" : "Ind", "votes" : "1752" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "17" } ] },
+  { "name" : "School Committee Town of Little Compton", "contest_number" : "540", "total_votes" : "3894", "votes_allowed" : "2", "candidates" : [
+    { "name" : "Jana P. Porter", "party_code" : "Ind", "votes" : "1245" }, 
+    { "name" : "Edward H. Bowen, III", "party_code" : "Ind", "votes" : "1009" }, 
+    { "name" : "Joseph M. Quinn", "party_code" : "REP", "votes" : "842" }, 
+    { "name" : "Peg Bugara", "party_code" : "REP", "votes" : "792" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "6" } ] },
+  { "name" : "1. STATE CONSTITUTIONAL APPROVAL", "contest_number" : "635", "total_votes" : "2120", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1400" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "720" } ] },
+  { "name" : "2. AMENDMENT TO THE CONSTITUTION OF THE STATE", "contest_number" : "636", "total_votes" : "1987", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1638" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "349" } ] },
+  { "name" : "3. VETERANS HOME BONDS - $27,000,000", "contest_number" : "638", "total_votes" : "2069", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1554" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "515" } ] },
+  { "name" : "4. LEVERAGING HIGHER EDUCATION TO CREATE JOBS", "contest_number" : "639", "total_votes" : "2048", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1031" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1017" } ] },
+  { "name" : "5. PORT INFRASTRUCTURE BONDS - $70,000,000", "contest_number" : "640", "total_votes" : "2013", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1093" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "920" } ] },
+  { "name" : "6. GREEN ECONOMY BONDS - $35,000,000", "contest_number" : "641", "total_votes" : "2050", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1305" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "745" } ] },
+  { "name" : "7. HOUSING OPPORTUNITY BONDS - $50,000,000", "contest_number" : "642", "total_votes" : "2027", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1029" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "998" } ] },
+  { "name" : "8.  TAX ASSESSORS", "contest_number" : "694", "total_votes" : "1981", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1222" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "759" } ] },
+  { "name" : "9. RECREATION, CONSERVATION AND OPEN SPACE COMMITTEE", "contest_number" : "695", "total_votes" : "1990", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1655" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "335" }
+  ]}
+]}

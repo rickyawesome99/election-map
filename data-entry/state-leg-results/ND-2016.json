@@ -227,7 +227,20 @@
     "repVotes": 3883,
     "othVotes": 0,
     "totalVotes": 6345,
-    "uncontested": true
+    "candidates": [
+     {
+      "name": "Greg Westlind",
+      "party": "R",
+      "votes": 3883,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Brenda Bergsrud",
+      "party": "D",
+      "votes": 2462
+     }
+    ]
    },
    "16": {
     "demVotes": 6059,

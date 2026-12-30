@@ -1,0 +1,110 @@
+{ "election_name" : "General Election", "election_date" : "November 6, 2018", "last_updated" : "November 19, 2018 03:04 PM", "precinct_count" : "5", "precincts_reporting" : "5", "contests" : [
+  { "name" : "Senator in Congress", "contest_number" : "301", "total_votes" : "5020", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Robert G. Flanders, Jr.", "party_code" : "REP", "votes" : "2511" }, 
+    { "name" : "Sheldon Whitehouse", "party_code" : "DEM", "votes" : "2503" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "6" } ] },
+  { "name" : "Representative in Congress District 1", "contest_number" : "302", "total_votes" : "4994", "votes_allowed" : "1", "candidates" : [
+    { "name" : "David N. Cicilline", "party_code" : "DEM", "votes" : "2533" }, 
+    { "name" : "Patrick J. Donovan", "party_code" : "REP", "votes" : "2456" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "5" } ] },
+  { "name" : "Governor", "contest_number" : "304", "total_votes" : "5006", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Allan W. Fung", "party_code" : "REP", "votes" : "2338" }, 
+    { "name" : "Gina M. Raimondo", "party_code" : "DEM", "votes" : "2112" }, 
+    { "name" : "Joseph A. Trillo", "party_code" : "Ind", "votes" : "224" }, 
+    { "name" : "William H. Gilbert", "party_code" : "MOD", "votes" : "166" }, 
+    { "name" : "Luis Daniel Munoz", "party_code" : "Ind", "votes" : "100" }, 
+    { "name" : "Anne Armstrong", "party_code" : "Com", "votes" : "58" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "8" } ] },
+  { "name" : "Lieutenant Governor", "contest_number" : "305", "total_votes" : "4931", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Daniel J. McKee", "party_code" : "DEM", "votes" : "2689" }, 
+    { "name" : "Paul E. Pence", "party_code" : "REP", "votes" : "1829" }, 
+    { "name" : "Joel J. Hellmann", "party_code" : "MOD", "votes" : "177" }, 
+    { "name" : "Jonathan J. Riccitelli", "party_code" : "Ind", "votes" : "118" }, 
+    { "name" : "Ross K. McCurdy", "party_code" : "Ind", "votes" : "107" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "11" } ] },
+  { "name" : "Secretary of State", "contest_number" : "306", "total_votes" : "4918", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Nellie M. Gorbea", "party_code" : "DEM", "votes" : "2815" }, 
+    { "name" : "Pat V. Cortellessa", "party_code" : "REP", "votes" : "2101" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "2" } ] },
+  { "name" : "Attorney General", "contest_number" : "307", "total_votes" : "4531", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Peter F. Neronha", "party_code" : "DEM", "votes" : "3376" }, 
+    { "name" : "Alan Gordon", "party_code" : "Com", "votes" : "1114" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "41" } ] },
+  { "name" : "General Treasurer", "contest_number" : "308", "total_votes" : "4893", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Seth Magaziner", "party_code" : "DEM", "votes" : "2734" }, 
+    { "name" : "Michael G. Riley", "party_code" : "REP", "votes" : "2154" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "5" } ] },
+  { "name" : "Senator in General Assembly District 17", "contest_number" : "325", "total_votes" : "2353", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Thomas J. Paolino", "party_code" : "REP", "votes" : "1288" }, 
+    { "name" : "Dennis Lavallee", "party_code" : "DEM", "votes" : "1061" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "4" } ] },
+  { "name" : "Senator in General Assembly District 23", "contest_number" : "331", "total_votes" : "997", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Jessica de la Cruz", "party_code" : "REP", "votes" : "533" }, 
+    { "name" : "Kevin D. Heitke", "party_code" : "DEM", "votes" : "463" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "1" } ] },
+  { "name" : "Senator in General Assembly District 24", "contest_number" : "332", "total_votes" : "1501", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Melissa A. Murray", "party_code" : "DEM", "votes" : "736" }, 
+    { "name" : "Glenn F. Dusablon", "party_code" : "Ind", "votes" : "519" }, 
+    { "name" : "Richard L. Garrepy", "party_code" : "Ind", "votes" : "168" }, 
+    { "name" : "Michael Disney", "party_code" : "Ind", "votes" : "73" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "5" } ] },
+  { "name" : "Representative in General Assembly District 48", "contest_number" : "394", "total_votes" : "4161", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Brian C. Newberry", "party_code" : "REP", "votes" : "4004" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "157" } ] },
+  { "name" : "Non-Partisan Town Administrator", "contest_number" : "575", "total_votes" : "4230", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Gary S. Ezovski", "party_code" : "NON", "votes" : "4123" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "107" } ] },
+  { "name" : "Non-Partisan Town Council TOWN OF NORTH SMITHFIELD", "contest_number" : "576", "total_votes" : "18138", "votes_allowed" : "5", "candidates" : [
+    { "name" : "Paul E. Vadenais", "party_code" : "NON", "votes" : "3241" }, 
+    { "name" : "Teresa Bartomioli", "party_code" : "NON", "votes" : "3163" }, 
+    { "name" : "Douglas B. Osier", "party_code" : "NON", "votes" : "2981" }, 
+    { "name" : "Paul J. Zwolenski", "party_code" : "NON", "votes" : "2926" }, 
+    { "name" : "Claire Vallieres O&#39;Hara", "party_code" : "NON", "votes" : "2706" }, 
+    { "name" : "John A. Beauregard", "party_code" : "NON", "votes" : "2501" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "620" } ] },
+  { "name" : "Non-Partisan School Committee North Smithfield", "contest_number" : "577", "total_votes" : "7249", "votes_allowed" : "2", "candidates" : [
+    { "name" : "William J. Connell", "party_code" : "NON", "votes" : "2717" }, 
+    { "name" : "Paul M. Jones", "party_code" : "NON", "votes" : "2294" }, 
+    { "name" : "Frances R. Johannis", "party_code" : "NON", "votes" : "2188" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "50" } ] },
+  { "name" : "1. RHODE ISLAND SCHOOL BUILDINGS - $250,000,000", "contest_number" : "656", "total_votes" : "4802", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "3265" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1537" } ] },
+  { "name" : "2. HIGHER EDUCATION FACILITIES - $70,000,000", "contest_number" : "657", "total_votes" : "4756", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2464" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2292" } ] },
+  { "name" : "3. GREEN ECONOMY AND CLEAN WATER - $47,300,000", "contest_number" : "658", "total_votes" : "4777", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "3472" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1305" } ] },
+  { "name" : "4. WATER SYSTEM INFRASTRUCTURE BONDS $1,000,000", "contest_number" : "702", "total_votes" : "4628", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "3105" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1523" } ] },
+  { "name" : "QUESTIONS  5 - 13 AMENDMENTS TO THE NORTH SMITHFIELD", "contest_number" : "703", "total_votes" : "4668", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3103" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1565" } ] },
+  { "name" : "6. Town Administrator. Amends: Article V. Town Adm", "contest_number" : "704", "total_votes" : "4773", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2693" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2080" } ] },
+  { "name" : "7. Term Limits. Amends: Article II. Elections", "contest_number" : "705", "total_votes" : "4799", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "3755" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1044" } ] },
+  { "name" : "8. School Department. Amends: Article XIV. School", "contest_number" : "706", "total_votes" : "4732", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "3027" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1705" } ] },
+  { "name" : "9. Recall. Amends: Article II. Elections", "contest_number" : "707", "total_votes" : "4613", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2919" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1694" } ] },
+  { "name" : "10. Debt Limit. Amends: Article VII. Department of Fin.", "contest_number" : "708", "total_votes" : "4693", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2419" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2274" } ] },
+  { "name" : "11. Asset Management Commission. Amends: Article XV.", "contest_number" : "709", "total_votes" : "4598", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2783" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1815" } ] },
+  { "name" : "12.  Town Planner. Amends: Article XII", "contest_number" : "710", "total_votes" : "4408", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2944" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1464" } ] },
+  { "name" : "13.  Editing and Terminology Changes", "contest_number" : "711", "total_votes" : "4489", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "3240" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1249" }
+  ]}
+]}

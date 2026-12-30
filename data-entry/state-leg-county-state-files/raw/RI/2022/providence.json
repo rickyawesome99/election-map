@@ -1,0 +1,210 @@
+{ "election_name" : "General Election", "election_date" : "November 08, 2022", "last_updated" : "November 22, 2022 02:54 PM", "precinct_count" : "82", "precincts_reporting" : "81", "contests" : [
+  { "name" : "Representative in Congress District 1", "contest_number" : "1", "total_votes" : "18128", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM David N. Cicilline", "party_code" : "DEM", "votes" : "15837" }, 
+    { "name" : "REP Allen R. Waters", "party_code" : "REP", "votes" : "2235" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "56" } ] },
+  { "name" : "Representative in Congress District 2", "contest_number" : "2", "total_votes" : "15285", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Seth M. Magaziner", "party_code" : "DEM", "votes" : "11492" }, 
+    { "name" : "REP Allan W. Fung", "party_code" : "REP", "votes" : "3417" }, 
+    { "name" : "MOD William H. Gilbert", "party_code" : "MOD", "votes" : "340" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "36" } ] },
+  { "name" : "Governor", "contest_number" : "3", "total_votes" : "33298", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Daniel J. McKee", "party_code" : "DEM", "votes" : "26862" }, 
+    { "name" : "REP Ashley Marie Kalus", "party_code" : "REP", "votes" : "5371" }, 
+    { "name" : "Ind Zachary Baker Hurwitz", "party_code" : "Ind", "votes" : "383" }, 
+    { "name" : "Lib Elijah J. Gizzarelli", "party_code" : "Lib", "votes" : "271" }, 
+    { "name" : "Ind Paul A. Rianna, Jr.", "party_code" : "Ind", "votes" : "234" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "177" } ] },
+  { "name" : "Lieutenant Governor", "contest_number" : "4", "total_votes" : "33054", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Sabina Matos", "party_code" : "DEM", "votes" : "26217" }, 
+    { "name" : "REP Aaron C. Guckian", "party_code" : "REP", "votes" : "5576" }, 
+    { "name" : "Ind Ross K. McCurdy", "party_code" : "Ind", "votes" : "1175" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "86" } ] },
+  { "name" : "Secretary of State", "contest_number" : "5", "total_votes" : "32754", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Gregg Amore", "party_code" : "DEM", "votes" : "27423" }, 
+    { "name" : "REP Pat V. Cortellessa", "party_code" : "REP", "votes" : "5235" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "96" } ] },
+  { "name" : "Attorney General", "contest_number" : "6", "total_votes" : "32900", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Peter F. Neronha", "party_code" : "DEM", "votes" : "27713" }, 
+    { "name" : "REP Charles C. Calenda", "party_code" : "REP", "votes" : "5101" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "86" } ] },
+  { "name" : "General Treasurer", "contest_number" : "7", "total_votes" : "32804", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM James A. Diossa", "party_code" : "DEM", "votes" : "26148" }, 
+    { "name" : "REP James L. Lathrop", "party_code" : "REP", "votes" : "6550" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "106" } ] },
+  { "name" : "Senator in General Assembly District 1", "contest_number" : "8", "total_votes" : "3877", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Maryellen Goodwin", "party_code" : "DEM", "votes" : "3138" }, 
+    { "name" : "Ind Niyoka P. Powell", "party_code" : "Ind", "votes" : "720" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "19" } ] },
+  { "name" : "Senator in General Assembly District 2", "contest_number" : "9", "total_votes" : "3088", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Ana B. Quezada", "party_code" : "DEM", "votes" : "2979" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "109" } ] },
+  { "name" : "Senator in General Assembly District 3", "contest_number" : "10", "total_votes" : "7186", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Samuel D. Zurier", "party_code" : "DEM", "votes" : "7008" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "178" } ] },
+  { "name" : "Senator in General Assembly District 4", "contest_number" : "11", "total_votes" : "881", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Dominick J. Ruggerio", "party_code" : "DEM", "votes" : "823" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "58" } ] },
+  { "name" : "Senator in General Assembly District 5", "contest_number" : "12", "total_votes" : "6178", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Samuel W. Bell", "party_code" : "DEM", "votes" : "5795" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "383" } ] },
+  { "name" : "Senator in General Assembly District 6", "contest_number" : "13", "total_votes" : "4181", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Tiara T. Mack", "party_code" : "DEM", "votes" : "3521" }, 
+    { "name" : "REP Adriana J. Bonilla", "party_code" : "REP", "votes" : "630" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "30" } ] },
+  { "name" : "Senator in General Assembly District 7", "contest_number" : "14", "total_votes" : "2718", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Frank Anthony Ciccone", "party_code" : "DEM", "votes" : "2599" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "119" } ] },
+  { "name" : "Senator in General Assembly District 15", "contest_number" : "22", "total_votes" : "1862", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Meghan E. Kallman", "party_code" : "DEM", "votes" : "1679" }, 
+    { "name" : "REP Barbara J. Quigley", "party_code" : "REP", "votes" : "181" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "2" } ] },
+  { "name" : "Senator in General Assembly District 28", "contest_number" : "35", "total_votes" : "891", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Joshua Miller", "party_code" : "DEM", "votes" : "861" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "30" } ] },
+  { "name" : "Representative in General Assembly District 1", "contest_number" : "46", "total_votes" : "2792", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Edith Hanover Ajello", "party_code" : "DEM", "votes" : "2444" }, 
+    { "name" : "Ind Thomas Edward O&#39;Connell", "party_code" : "Ind", "votes" : "332" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "16" } ] },
+  { "name" : "Representative in General Assembly District 2", "contest_number" : "47", "total_votes" : "3201", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Christopher R. Blazejewski", "party_code" : "DEM", "votes" : "3122" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "79" } ] },
+  { "name" : "Representative in General Assembly District 3", "contest_number" : "48", "total_votes" : "1477", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Nathan W. Biah", "party_code" : "DEM", "votes" : "1428" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "49" } ] },
+  { "name" : "Representative in General Assembly District 4", "contest_number" : "49", "total_votes" : "5671", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Rebecca M. Kislak", "party_code" : "DEM", "votes" : "5021" }, 
+    { "name" : "REP Alex W. Cannon", "party_code" : "REP", "votes" : "632" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "18" } ] },
+  { "name" : "Representative in General Assembly District 5", "contest_number" : "50", "total_votes" : "2362", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Anthony J. DeSimone", "party_code" : "DEM", "votes" : "1880" }, 
+    { "name" : "Ind Stacey Jana Capizzano", "party_code" : "Ind", "votes" : "466" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "16" } ] },
+  { "name" : "Representative in General Assembly District 6", "contest_number" : "51", "total_votes" : "2258", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Raymond A. Hull", "party_code" : "DEM", "votes" : "2162" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "96" } ] },
+  { "name" : "Representative in General Assembly District 7", "contest_number" : "52", "total_votes" : "2655", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM David Morales", "party_code" : "DEM", "votes" : "2154" }, 
+    { "name" : "Ind Christopher L. Ireland", "party_code" : "Ind", "votes" : "473" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "28" } ] },
+  { "name" : "Representative in General Assembly District 8", "contest_number" : "53", "total_votes" : "2269", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM John J. Lombardi", "party_code" : "DEM", "votes" : "2216" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "53" } ] },
+  { "name" : "Representative in General Assembly District 9", "contest_number" : "54", "total_votes" : "1896", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Enrique George Sanchez", "party_code" : "DEM", "votes" : "1836" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "60" } ] },
+  { "name" : "Representative in General Assembly District 10", "contest_number" : "55", "total_votes" : "1672", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Scott A. Slater", "party_code" : "DEM", "votes" : "1628" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "44" } ] },
+  { "name" : "Representative in General Assembly District 11", "contest_number" : "56", "total_votes" : "2034", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Grace Diaz", "party_code" : "DEM", "votes" : "1739" }, 
+    { "name" : "REP Emmanuel C. Nyema", "party_code" : "REP", "votes" : "273" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "22" } ] },
+  { "name" : "Representative in General Assembly District 12", "contest_number" : "57", "total_votes" : "1459", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Jose F. Batista", "party_code" : "DEM", "votes" : "1418" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "41" } ] },
+  { "name" : "Representative in General Assembly District 13", "contest_number" : "58", "total_votes" : "1493", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Ramon A. Perez", "party_code" : "DEM", "votes" : "1002" }, 
+    { "name" : "Ind Ivan J. Montanez", "party_code" : "Ind", "votes" : "468" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "23" } ] },
+  { "name" : "Representative in General Assembly District 14", "contest_number" : "59", "total_votes" : "202", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Charlene Lima", "party_code" : "DEM", "votes" : "196" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "6" } ] },
+  { "name" : "Mayor City of Providence", "contest_number" : "278", "total_votes" : "30138", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Brett P. Smiley", "party_code" : "DEM", "votes" : "28351" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "1787" } ] },
+  { "name" : "Council Providence Ward 1", "contest_number" : "279", "total_votes" : "2778", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM John M. Goncalves", "party_code" : "DEM", "votes" : "2719" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "59" } ] },
+  { "name" : "Council Providence Ward 2", "contest_number" : "280", "total_votes" : "3768", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Helen D. Anthony", "party_code" : "DEM", "votes" : "3673" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "95" } ] },
+  { "name" : "Council Providence Ward 3", "contest_number" : "281", "total_votes" : "4267", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Susan R. Anderbois", "party_code" : "DEM", "votes" : "3689" }, 
+    { "name" : "Ind Michael Fink", "party_code" : "Ind", "votes" : "551" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "27" } ] },
+  { "name" : "Council Providence Ward 4", "contest_number" : "282", "total_votes" : "1756", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Justin M. Roias", "party_code" : "DEM", "votes" : "1377" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "379" } ] },
+  { "name" : "Council Providence Ward 5", "contest_number" : "283", "total_votes" : "2899", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Jo-Ann Ryan", "party_code" : "DEM", "votes" : "2682" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "217" } ] },
+  { "name" : "Council Providence Ward 6", "contest_number" : "284", "total_votes" : "1532", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Miguel A. Sanchez", "party_code" : "DEM", "votes" : "1165" }, 
+    { "name" : "REP Jorge Porras", "party_code" : "REP", "votes" : "363" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "4" } ] },
+  { "name" : "Council Providence Ward 7", "contest_number" : "285", "total_votes" : "1312", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Ana S. Vargas", "party_code" : "DEM", "votes" : "1216" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "96" } ] },
+  { "name" : "Council Providence Ward 8", "contest_number" : "286", "total_votes" : "1419", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM James E. Taylor", "party_code" : "DEM", "votes" : "1387" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "32" } ] },
+  { "name" : "Council Providence Ward 9", "contest_number" : "287", "total_votes" : "1644", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Juan M. Pichardo", "party_code" : "DEM", "votes" : "926" }, 
+    { "name" : "FAN Diego T. Arene-Morley", "party_code" : "FAN", "votes" : "613" }, 
+    { "name" : "Ind Jose F. Perez Corporan", "party_code" : "Ind", "votes" : "92" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "13" } ] },
+  { "name" : "Council Providence Ward 10", "contest_number" : "288", "total_votes" : "1386", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Pedro J. Espinal", "party_code" : "DEM", "votes" : "1330" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "56" } ] },
+  { "name" : "Council Providence Ward 11", "contest_number" : "289", "total_votes" : "1257", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Mary K. Harris", "party_code" : "DEM", "votes" : "1038" }, 
+    { "name" : "Ind Cedric Russell", "party_code" : "Ind", "votes" : "214" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "5" } ] },
+  { "name" : "Council Providence Ward 12", "contest_number" : "290", "total_votes" : "1434", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Althea A. Graves", "party_code" : "DEM", "votes" : "1180" }, 
+    { "name" : "Ind Seangsouk Keobouthanh", "party_code" : "Ind", "votes" : "245" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "9" } ] },
+  { "name" : "Council Providence Ward 13", "contest_number" : "291", "total_votes" : "2704", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Rachel M. Miller", "party_code" : "DEM", "votes" : "2630" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "74" } ] },
+  { "name" : "Council Providence Ward 14", "contest_number" : "292", "total_votes" : "1667", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Shelley Tracee Peterson", "party_code" : "DEM", "votes" : "1589" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "78" } ] },
+  { "name" : "Council Providence Ward 15", "contest_number" : "293", "total_votes" : "997", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Oscar O. Vargas", "party_code" : "DEM", "votes" : "937" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "60" } ] },
+  { "name" : "1. URI NARRAGANSETT BAY CAMPUS - $100,000,000", "contest_number" : "346", "total_votes" : "30365", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "22855" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "7510" } ] },
+  { "name" : "2. RHODE ISLAND SCHOOL BUILDINGS - $250,000,000", "contest_number" : "347", "total_votes" : "30963", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "27853" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3110" } ] },
+  { "name" : "3. GREEN ECONOMY BONDS - $50,000,000", "contest_number" : "348", "total_votes" : "30269", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "25982" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "4287" } ] },
+  { "name" : "4. SCHOOL RENOVATIONS", "contest_number" : "451", "total_votes" : "29769", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "26801" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2968" } ] },
+  { "name" : "5. APPROVAL OF MAYOR APPOINTMENTS", "contest_number" : "452", "total_votes" : "31144", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "27112" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "4032" } ] },
+  { "name" : "6. VOTES REQUIRED TO HIRE CONSULTANTS", "contest_number" : "453", "total_votes" : "30282", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "18798" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "11484" } ] },
+  { "name" : "7. REMOVAL PROCEDURE FOR APPOINTED OFFICERS", "contest_number" : "454", "total_votes" : "30072", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "20558" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "9514" } ] },
+  { "name" : "8. INCREASING THE PURCHASING THRESHOLD", "contest_number" : "455", "total_votes" : "29897", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "19798" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "10099" } ] },
+  { "name" : "9. WATER SUPPLY MANAGER - RESPONSIBILITIES", "contest_number" : "456", "total_votes" : "29749", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "21525" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "8224" } ] },
+  { "name" : "10. DEPARTMENT HEADS", "contest_number" : "457", "total_votes" : "30448", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "28210" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2238" } ] },
+  { "name" : "11. ADDITION OF ELECTED SCHOOL BOARD MEMBERS", "contest_number" : "458", "total_votes" : "30886", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "22368" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "8518" } ] },
+  { "name" : "12. CHAIRMAN AND VICE-CHAIRMAN LANGUAGE", "contest_number" : "459", "total_votes" : "30945", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "24746" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "6199" } ] },
+  { "name" : "13. CITY TREASURER", "contest_number" : "460", "total_votes" : "28874", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "24925" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3949" } ] },
+  { "name" : "14. CITY PLAN COMMISSION", "contest_number" : "461", "total_votes" : "28734", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "25049" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3685" }
+  ]}
+]}

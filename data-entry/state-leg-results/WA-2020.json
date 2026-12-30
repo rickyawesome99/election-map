@@ -2104,7 +2104,21 @@
     "demVotes": 39799,
     "repVotes": 27818,
     "othVotes": 0,
-    "totalVotes": 67617
+    "totalVotes": 67617,
+    "candidates": [
+     {
+      "name": "June Robinson",
+      "party": "D",
+      "votes": 39799,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Bernard Moody",
+      "party": "R",
+      "votes": 27818
+     }
+    ]
    },
    "39": {
     "demVotes": 0,

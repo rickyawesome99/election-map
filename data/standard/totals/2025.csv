@@ -76,6 +76,9 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2025-GA-public_service_commission-District_2-special,general,tim-echols,Tim Echols,Tim Echols,R,,R,582402,,,state_election_office
 2025-GA-public_service_commission-District_3-special,general,peter-hubbard,Peter Hubbard,Peter Hubbard,D,,D,982157,,1,state_election_office
 2025-GA-public_service_commission-District_3-special,general,fitz-johnson,Fitz Johnson,Fitz Johnson,R,,R,578476,,,state_election_office
+2025-GA-state_house-106-special,general,marqus-cole,Marqus Cole,Marqus Cole,D,,O,3171,,,state_election_office
+2025-GA-state_house-106-special,general,muhammad-akbar-ali,Muhammad Akbar Ali,Muhammad Akbar Ali,D,,D,2613,,,state_election_office
+2025-GA-state_house-106-special,general,jamie-parker,Jamie Parker,Jamie Parker,R,,O,2355,,,state_election_office
 2025-GA-state_house-106-special,runoff,muhammad-akbar-ali,Muhammad Akbar Ali,Muhammad Akbar Ali,D,,D,949,,1,ballotpedia
 2025-GA-state_house-106-special,runoff,marqus-cole,Marqus Cole,Marqus Cole,D,,O,794,,,ballotpedia
 2025-GA-state_house-121-special,general,eric-gisler,Eric Gisler,Eric Gisler,D,,D,5874,,1,ballotpedia
@@ -88,16 +91,29 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2025-GA-state_house-23-special,general,william-ware,William Ware,William Ware,R,,O,16,,,state_election_office
 2025-GA-state_house-23-special,runoff,bill-fincher,Bill Fincher,Bill Fincher,R,,R,4345,,1,state_election_office
 2025-GA-state_house-23-special,runoff,scott-sanders,Scott Sanders,Scott Sanders,D,,D,1742,,,state_election_office
+2025-GA-state_senate-21-special,general,debra-shigley,Debra Shigley,Debra Shigley,D,,D,8444,,,state_election_office
+2025-GA-state_senate-21-special,general,jason-dickerson,Jason Dickerson,Jason Dickerson,R,,R,3709,,,state_election_office
+2025-GA-state_senate-21-special,general,steve-west,Steve West,Steve West,R,,O,3642,,,state_election_office
+2025-GA-state_senate-21-special,general,brian-will,Brian Will,Brian Will,R,,O,2192,,,state_election_office
+2025-GA-state_senate-21-special,general,brice-futch,Brice Futch,Brice Futch,R,,O,1749,,,state_election_office
+2025-GA-state_senate-21-special,general,lance-calvert,Lance Calvert,Lance Calvert,R,,O,1424,,,state_election_office
+2025-GA-state_senate-21-special,general,stephanie-donegan,Stephanie Donegan,Stephanie Donegan,R,,O,207,,,state_election_office
 2025-GA-state_senate-21-special,runoff,jason-dickerson,Jason Dickerson,Jason Dickerson,R,,R,19065,,1,ballotpedia
 2025-GA-state_senate-21-special,runoff,debra-shigley,Debra Shigley,Debra Shigley,D,,D,11955,,,ballotpedia
+2025-GA-state_senate-35-special,general,jaha-howard,Jaha Howard,Jaha Howard,D,,D,5135,,,state_election_office
+2025-GA-state_senate-35-special,general,roger-bruce,Roger Bruce,Roger Bruce,D,,O,3992,,,state_election_office
+2025-GA-state_senate-35-special,general,josh-tolbert,Josh Tolbert,Josh Tolbert,R,,O,2765,,,state_election_office
+2025-GA-state_senate-35-special,general,erica-denise-solomon,Erica-Denise Solomon,Erica-Denise Solomon,D,,O,2721,,,state_election_office
+2025-GA-state_senate-35-special,general,john-williams-ga,John Williams,John D. Williams,D,,O,832,,,state_election_office
+2025-GA-state_senate-35-special,general,corenza-morris,Corenza Morris,Corenza Morris,O,Independent,O,290,,,state_election_office
 2025-GA-state_senate-35-special,runoff,jaha-howard,Jaha Howard,Jaha Howard,D,,D,3232,,1,ballotpedia
 2025-GA-state_senate-35-special,runoff,roger-bruce,Roger Bruce,Roger Bruce,D,,O,2993,,,ballotpedia
 2025-IA-state_house-100-special,general,blaine-watkins,Blaine Watkins,Blaine Watkins,R,,R,2749,,1,ballotpedia
 2025-IA-state_house-100-special,general,nannette-griffin,Nannette Griffin,Nannette Griffin,D,,D,2574,,,ballotpedia
 2025-IA-state_house-100-special,general,,Other candidates,,O,,O,13,,,ballotpedia
-2025-IA-state_house-7-special,general,wendy-larson-ia,Wendy Larson,Wendy Larson,R,,R,2818,,1,ballotpedia
-2025-IA-state_house-7-special,general,rachel-burns,Rachel Burns,Rachel Burns,D,,D,1201,,,ballotpedia
-2025-IA-state_house-7-special,general,,Other candidates,,O,,O,5,,,ballotpedia
+2025-IA-state_house-7-special,general,wendy-larson-ia,Wendy Larson,Wendy Larson,R,,R,2818,,1,state_election_office
+2025-IA-state_house-7-special,general,rachel-burns,Rachel Burns,Rachel Burns,D,,D,1201,,,state_election_office
+2025-IA-state_house-7-special,general,,Other candidates,,O,,O,7,,,state_election_office
 2025-IA-state_house-78-special,general,angel-ramirez,Angel Ramirez,Angel Ramirez,D,,D,2747,,1,ballotpedia
 2025-IA-state_house-78-special,general,bernie-hayes,Bernie Hayes,Bernie Hayes,R,,R,721,,,ballotpedia
 2025-IA-state_house-78-special,general,,Other candidates,,O,,O,6,,,ballotpedia
@@ -152,13 +168,21 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2025-MN-state_senate-60-special,general,,Other candidates,,O,,O,32,,,ballotpedia
 2025-MS-state_house-22-special,general,justin-crosby,Justin Crosby,Justin Crosby,D,,D,2901,,1,ballotpedia
 2025-MS-state_house-22-special,general,jon-lancaster,Jon Lancaster,Jon Lancaster,R,,R,2529,1,,ballotpedia
-2025-MS-state_house-23-special,runoff,perry-van-bailey,Perry Van Bailey,Perry Van Bailey,O,Nonpartisan,O,1357,,1,ballotpedia
-2025-MS-state_house-23-special,runoff,colby-bollinger,Colby Bollinger,Colby Bollinger,O,Nonpartisan,O,1325,,,ballotpedia
+2025-MS-state_house-23-special,general,perry-van-bailey,Perry Van Bailey,Perry Van Bailey,O,Nonpartisan,O,1190,,,ms_sos
+2025-MS-state_house-23-special,general,colby-bollinger,Colby Bollinger,Colby Bollinger,O,Nonpartisan,O,939,,,ms_sos
+2025-MS-state_house-23-special,general,travis-wright,Travis Wright,Travis Wright,O,Nonpartisan,O,583,,,ms_sos
+2025-MS-state_house-23-special,general,andy-clark-ms,Andy Clark,Andy Clark,O,Nonpartisan,O,171,,,ms_sos
+2025-MS-state_house-23-special,general,danny-lampley,Danny Lampley,Danny Lampley,O,Nonpartisan,O,30,,,ms_sos
+2025-MS-state_house-23-special,runoff,perry-van-bailey,Perry Van Bailey,Perry Van Bailey,O,Nonpartisan,O,1357,,1,ms_sos
+2025-MS-state_house-23-special,runoff,colby-bollinger,Colby Bollinger,Colby Bollinger,O,Nonpartisan,O,1325,,,ms_sos
 2025-MS-state_house-26-special,general,otha-williams,Otha Williams,Otha Williams III,O,Nonpartisan,O,1342,,1,ballotpedia
 2025-MS-state_house-26-special,general,kimberlyn-seals,Kimberlyn Seals,Kimberlyn Seals,O,Nonpartisan,O,862,,,ballotpedia
 2025-MS-state_house-26-special,general,mary-frances-dear-moton,Mary Frances Dear-Moton,Mary Frances Dear-Moton,O,Nonpartisan,O,345,,,ballotpedia
 2025-MS-state_house-36-special,general,karl-gibbs,Karl Gibbs,Incumbent Karl Gibbs,D,,D,,,1,state_election_office
 2025-MS-state_house-39-special,general,dana-mclean,Dana McLean,Incumbent Dana Underwood McLean,R,,R,,,1,state_election_office
+2025-MS-state_house-82-special,general,gregory-elliott,Gregory Elliott,Gregory Elliott,O,Nonpartisan,O,556,,,ms_sos
+2025-MS-state_house-82-special,general,joseph-norwood,Joseph Norwood,Joseph Norwood,O,Nonpartisan,O,413,,,ms_sos
+2025-MS-state_house-82-special,general,joseph-denson,Joseph Denson,Joseph Denson,O,Nonpartisan,O,410,,,ms_sos
 2025-MS-state_house-82-special,runoff,gregory-elliott,Gregory Elliott,Gregory Elliott,O,Nonpartisan,O,808,,1,ballotpedia
 2025-MS-state_house-82-special,runoff,joseph-norwood,Joseph Norwood,Joseph Norwood,O,Nonpartisan,O,426,,,ballotpedia
 2025-MS-state_senate-1-special,general,michael-mclendon,Michael McLendon,Michael McLendon,R,,R,5318,1,1,ballotpedia
@@ -174,10 +198,23 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2025-MS-state_senate-19-special,general,dianne-black,Dianne Black,Dianne Black,D,,D,3036,,,ballotpedia
 2025-MS-state_senate-2-special,general,theresa-gillespie-isom,Theresa Gillespie Isom,Theresa Gillespie Isom,D,,D,3646,,1,ballotpedia
 2025-MS-state_senate-2-special,general,charlie-hoots,Charlie Hoots,Charlie Hoots,R,,R,2235,,,ballotpedia
-2025-MS-state_senate-24-special,runoff,justin-pope,Justin Pope,Justin Pope,O,Nonpartisan,O,1969,,1,ballotpedia
-2025-MS-state_senate-24-special,runoff,curressia-brown,Curressia Brown,Curressia Brown,O,Nonpartisan,O,1669,,,ballotpedia
-2025-MS-state_senate-26-special,runoff,kamesha-mumford,Kamesha Mumford,Kamesha Mumford,O,Nonpartisan,O,3720,,1,ballotpedia
-2025-MS-state_senate-26-special,runoff,letitia-johnson,Letitia Johnson,Letitia Johnson,O,Nonpartisan,O,2931,,,ballotpedia
+2025-MS-state_senate-24-special,general,curressia-brown,Curressia Brown,Curressia Brown,O,Nonpartisan,O,1547,,,ms_sos
+2025-MS-state_senate-24-special,general,justin-pope,Justin Pope,Justin Pope,O,Nonpartisan,O,1245,,,ms_sos
+2025-MS-state_senate-24-special,general,everette-hill,Everette Hill,Everette Hill,O,Nonpartisan,O,1005,,,ms_sos
+2025-MS-state_senate-24-special,general,jason-colquett,Jason Colquett,Jason Colquett,O,Nonpartisan,O,1001,,,ms_sos
+2025-MS-state_senate-24-special,general,loretta-mcclee,Loretta McClee,Loretta McClee,O,Nonpartisan,O,965,,,ms_sos
+2025-MS-state_senate-24-special,general,georgio-proctor,Georgio Proctor,Georgio Proctor,O,Nonpartisan,O,504,,,ms_sos
+2025-MS-state_senate-24-special,runoff,justin-pope,Justin Pope,Justin Pope,O,Nonpartisan,O,1969,,1,ms_sos
+2025-MS-state_senate-24-special,runoff,curressia-brown,Curressia Brown,Curressia Brown,O,Nonpartisan,O,1669,,,ms_sos
+2025-MS-state_senate-26-special,general,kamesha-mumford,Kamesha Mumford,Kamesha Mumford,O,Nonpartisan,O,3725,,,ms_sos
+2025-MS-state_senate-26-special,general,letitia-johnson,Letitia Johnson,Letitia Johnson,O,Nonpartisan,O,2629,,,ms_sos
+2025-MS-state_senate-26-special,general,coleman-boyd,Coleman Boyd,Coleman Boyd,O,Nonpartisan,O,1521,,,ms_sos
+2025-MS-state_senate-26-special,general,theresa-kennedy,Theresa Kennedy,Theresa Kennedy,O,Nonpartisan,O,701,,,ms_sos
+2025-MS-state_senate-26-special,general,jermaine-cooley,Jermaine Cooley,Jermaine Cooley,O,Nonpartisan,O,593,,,ms_sos
+2025-MS-state_senate-26-special,general,jeffery-stallworth,Jeffery Stallworth,Jeffery Stallworth,O,Nonpartisan,O,191,,,ms_sos
+2025-MS-state_senate-26-special,general,james-pittman,James Pittman,James Pittman,O,Nonpartisan,O,189,,,ms_sos
+2025-MS-state_senate-26-special,runoff,kamesha-mumford,Kamesha Mumford,Kamesha Mumford,O,Nonpartisan,O,3720,,1,ms_sos
+2025-MS-state_senate-26-special,runoff,letitia-johnson,Letitia Johnson,Letitia Johnson,O,Nonpartisan,O,2931,,,ms_sos
 2025-MS-state_senate-34-special,general,juan-barnett,Juan Barnett,Incumbent Juan Barnett,D,,D,,,1,state_election_office
 2025-MS-state_senate-41-special,general,joey-fillingane,Joey Fillingane,Incumbent Joey Fillingane,R,,R,,,1,state_election_office
 2025-MS-state_senate-44-special,general,chris-johnson-ms,Chris Johnson,Chris Johnson,R,,R,5363,1,1,ballotpedia

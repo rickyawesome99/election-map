@@ -1,0 +1,109 @@
+{ "election_name" : "General Election", "election_date" : "November 05, 2024", "last_updated" : "November 22, 2024 05:00 PM", "precinct_count" : "5", "precincts_reporting" : "5", "contests" : [
+  { "name" : "Presidential Electors For:", "contest_number" : "1", "total_votes" : "5354", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Kamala D. Harris", "party_code" : "DEM", "votes" : "2867" }, 
+    { "name" : "Donald J. Trump", "party_code" : "REP", "votes" : "2350" }, 
+    { "name" : "Robert F. Kennedy, Jr.", "party_code" : "Ken", "votes" : "56" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "34" }, 
+    { "name" : "Jill Stein", "party_code" : "Grn", "votes" : "24" }, 
+    { "name" : "Chase Oliver", "party_code" : "Lib", "votes" : "13" }, 
+    { "name" : "Claudia De la Cruz", "party_code" : "S&L", "votes" : "6" }, 
+    { "name" : "Robert &quot;Robby&quot; Wells", "party_code" : "Par", "votes" : "4" } ] },
+  { "name" : "Senator in Congress", "contest_number" : "2", "total_votes" : "5197", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Sheldon Whitehouse", "party_code" : "DEM", "votes" : "2901" }, 
+    { "name" : "REP Patricia Morgan", "party_code" : "REP", "votes" : "2290" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "6" } ] },
+  { "name" : "Representative in Congress District 2", "contest_number" : "4", "total_votes" : "5099", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Seth Magaziner", "party_code" : "DEM", "votes" : "2934" }, 
+    { "name" : "REP Steven Corvi", "party_code" : "REP", "votes" : "2157" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "8" } ] },
+  { "name" : "Senator in General Assembly District 34", "contest_number" : "38", "total_votes" : "2629", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Stephen Moffitt", "party_code" : "DEM", "votes" : "1358" }, 
+    { "name" : "REP Elaine J. Morgan", "party_code" : "REP", "votes" : "1266" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "5" } ] },
+  { "name" : "Senator in General Assembly District 38", "contest_number" : "42", "total_votes" : "2496", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Victoria Gu", "party_code" : "DEM", "votes" : "1469" }, 
+    { "name" : "REP Westin J. Place", "party_code" : "REP", "votes" : "1026" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "1" } ] },
+  { "name" : "Representative in General Assembly District 36", "contest_number" : "78", "total_votes" : "3917", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Tina L. Spears", "party_code" : "DEM", "votes" : "3782" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "135" } ] },
+  { "name" : "Town Moderator TOWN OF CHARLESTOWN", "contest_number" : "134", "total_votes" : "4746", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Ind David M. Wilkinson", "party_code" : "Ind", "votes" : "2479" }, 
+    { "name" : "DEM Raymond S. Dreczko, Jr.", "party_code" : "DEM", "votes" : "2255" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "12" } ] },
+  { "name" : "Chariho School Committee TOWN OF CHARLESTOWN", "contest_number" : "135", "total_votes" : "3874", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Laura Chapman", "party_code" : "REP", "votes" : "3740" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "134" } ] },
+  { "name" : "Town Council TOWN OF CHARLESTOWN", "contest_number" : "136", "total_votes" : "22861", "votes_allowed" : "5", "candidates" : [
+    { "name" : "REP Richard Rippy Serra", "party_code" : "REP", "votes" : "2648" }, 
+    { "name" : "DEM Deborah A. Carney", "party_code" : "DEM", "votes" : "2643" }, 
+    { "name" : "REP Stephen J. Stokes", "party_code" : "REP", "votes" : "2466" }, 
+    { "name" : "REP Craig T. Marr", "party_code" : "REP", "votes" : "2399" }, 
+    { "name" : "DEM Peter A. Slom", "party_code" : "DEM", "votes" : "2291" }, 
+    { "name" : "DEM Sarah R. Fletcher", "party_code" : "DEM", "votes" : "2276" }, 
+    { "name" : "REP Angela J. Jalbert", "party_code" : "REP", "votes" : "2130" }, 
+    { "name" : "DEM Peter M. Keating", "party_code" : "DEM", "votes" : "2077" }, 
+    { "name" : "Ind Ruth L. Platner", "party_code" : "Ind", "votes" : "1998" }, 
+    { "name" : "Ind Bonnita B. Van Slyke", "party_code" : "Ind", "votes" : "1915" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "18" } ] },
+  { "name" : "Non-Partisan Planning Commission TOWN OF CHARLESTOWN", "contest_number" : "137", "total_votes" : "12358", "votes_allowed" : "4", "candidates" : [
+    { "name" : "Glenn A. Babcock", "party_code" : "NON", "votes" : "2382" }, 
+    { "name" : "Sarah E. St. Laurent", "party_code" : "NON", "votes" : "2241" }, 
+    { "name" : "Lisa Marie St. Godard", "party_code" : "NON", "votes" : "2140" }, 
+    { "name" : "Carol A. Mossa", "party_code" : "NON", "votes" : "2084" }, 
+    { "name" : "Coleen M. Galvin Yaroshenko", "party_code" : "NON", "votes" : "1749" }, 
+    { "name" : "Laura Anne Rom", "party_code" : "NON", "votes" : "1725" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "37" } ] },
+  { "name" : "1. CONSTITUTIONAL CONVENTION", "contest_number" : "328", "total_votes" : "4893", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3372" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1521" } ] },
+  { "name" : "2. HIGHER EDUCATION FACILITIES - $160,500,000", "contest_number" : "329", "total_votes" : "5015", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2846" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2169" } ] },
+  { "name" : "3. HOUSING AND COMMUNITY OPPORTUNITY - $120,000,000", "contest_number" : "330", "total_votes" : "4996", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2878" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2118" } ] },
+  { "name" : "4. GREEN ECONOMY BONDS - $53,000,000", "contest_number" : "331", "total_votes" : "4988", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "3248" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1740" } ] },
+  { "name" : "5. CULTURAL ARTS AND ECONOMY GRANT PROGRAM - $10,000,000", "contest_number" : "332", "total_votes" : "4967", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2602" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2365" } ] },
+  { "name" : "6. SWITCH RD CAMPUS UPGRADES - $15,000,000", "contest_number" : "339", "total_votes" : "4899", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "3312" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1587" } ] },
+  { "name" : "7. TOWN COUNCIL ELECTIONS", "contest_number" : "340", "total_votes" : "4844", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2608" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2236" } ] },
+  { "name" : "8. COUNCIL MEETINGS &amp; CONDUCT", "contest_number" : "341", "total_votes" : "4681", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2349" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2332" } ] },
+  { "name" : "9. ORDINANCE ADOPTION PROCEDURE", "contest_number" : "342", "total_votes" : "4671", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2661" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2010" } ] },
+  { "name" : "10. TOWN ADMINISTRATOR APPOINTMENT AND QUALIFICATIONS", "contest_number" : "343", "total_votes" : "4781", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2930" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1851" } ] },
+  { "name" : "11. PROCEDURES FOR BUDGET COMMISSION", "contest_number" : "344", "total_votes" : "4772", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "3845" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "927" } ] },
+  { "name" : "12. FINANCIAL REFERENDUM NOTICE", "contest_number" : "345", "total_votes" : "4748", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2973" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1775" } ] },
+  { "name" : "13. FINANCIAL REFERENDUM TAX LEVY", "contest_number" : "346", "total_votes" : "4763", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "3894" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "869" } ] },
+  { "name" : "14. EMERGENCY MEDICAL SERVICES", "contest_number" : "347", "total_votes" : "4928", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2896" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2032" } ] },
+  { "name" : "15. PLANNING COMMISSION ELECTIONS", "contest_number" : "348", "total_votes" : "4774", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2396" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2378" } ] },
+  { "name" : "16. PLANNING COMMISSION MEETINGS AND QUORUM", "contest_number" : "349", "total_votes" : "4747", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "3758" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "989" } ] },
+  { "name" : "17. DUAL OFFICE HOLDING", "contest_number" : "350", "total_votes" : "4823", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2978" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1845" }
+  ]}
+]}

@@ -1,0 +1,101 @@
+{ "election_name" : "General Election", "election_date" : "November 4, 2014", "last_updated" : "November 14, 2014 02:35 PM", "precinct_count" : "9", "precincts_reporting" : "9", "contests" : [
+  { "name" : "SENATOR IN CONGRESS", "contest_number" : "101", "total_votes" : "10907", "votes_allowed" : "1", "candidates" : [
+    { "name" : "John F. REED", "party_code" : "DEM", "votes" : "6843" }, 
+    { "name" : "Mark S. ZACCARIA", "party_code" : "REP", "votes" : "4047" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "17" } ] },
+  { "name" : "REPRESENTATIVE IN CONGRESS DISTRICT 2", "contest_number" : "103", "total_votes" : "10798", "votes_allowed" : "1", "candidates" : [
+    { "name" : "James R. LANGEVIN", "party_code" : "DEM", "votes" : "6128" }, 
+    { "name" : "Rhue R. REIS", "party_code" : "REP", "votes" : "4650" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "20" } ] },
+  { "name" : "GOVERNOR", "contest_number" : "104", "total_votes" : "11088", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Allan W. FUNG", "party_code" : "REP", "votes" : "4305" }, 
+    { "name" : "Gina M. RAIMONDO", "party_code" : "DEM", "votes" : "4166" }, 
+    { "name" : "Robert J. HEALEY, JR.", "party_code" : "MOD", "votes" : "2422" }, 
+    { "name" : "Kate L. FLETCHER", "party_code" : "IND", "votes" : "146" }, 
+    { "name" : "Leon M. KAYARIAN", "party_code" : "IND", "votes" : "27" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "22" } ] },
+  { "name" : "LIEUTENANT GOVERNOR", "contest_number" : "105", "total_votes" : "10627", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Daniel J. McKEE", "party_code" : "DEM", "votes" : "4783" }, 
+    { "name" : "Catherine Terry TAYLOR", "party_code" : "REP", "votes" : "4359" }, 
+    { "name" : "William H. GILBERT", "party_code" : "MOD", "votes" : "1029" }, 
+    { "name" : "Tony JONES", "party_code" : "Lib", "votes" : "424" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "32" } ] },
+  { "name" : "SECRETARY OF STATE", "contest_number" : "106", "total_votes" : "10531", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Nellie M. GORBEA", "party_code" : "DEM", "votes" : "5745" }, 
+    { "name" : "John M. CARLEVALE, SR.", "party_code" : "REP", "votes" : "4760" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "26" } ] },
+  { "name" : "ATTORNEY GENERAL", "contest_number" : "107", "total_votes" : "10767", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Dawson Tucker HODGSON", "party_code" : "REP", "votes" : "6069" }, 
+    { "name" : "Peter F. KILMARTIN", "party_code" : "DEM", "votes" : "4679" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "19" } ] },
+  { "name" : "GENERAL TREASURER", "contest_number" : "108", "total_votes" : "10444", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Seth MAGAZINER", "party_code" : "DEM", "votes" : "5508" }, 
+    { "name" : "Ernest A. ALMONTE", "party_code" : "IND", "votes" : "4910" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "26" } ] },
+  { "name" : "SENATOR IN GENERAL ASSEMBLY DISTRICT 35", "contest_number" : "143", "total_votes" : "2476", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Mark W. GEE", "party_code" : "REP", "votes" : "1333" }, 
+    { "name" : "James M. CALLAGHAN", "party_code" : "DEM", "votes" : "1139" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "4" } ] },
+  { "name" : "SENATOR IN GENERAL ASSEMBLY DISTRICT 36", "contest_number" : "144", "total_votes" : "6387", "votes_allowed" : "1", "candidates" : [
+    { "name" : "James C. SHEEHAN", "party_code" : "DEM", "votes" : "6150" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "237" } ] },
+  { "name" : "REPRESENTATIVE IN GENERAL ASSEMBLY DISTRICT 31", "contest_number" : "177", "total_votes" : "4795", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Doreen Marie COSTA", "party_code" : "REP", "votes" : "2547" }, 
+    { "name" : "Julie A. CASIMIRO", "party_code" : "DEM", "votes" : "2242" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "6" } ] },
+  { "name" : "REPRESENTATIVE IN GENERAL ASSEMBLY DISTRICT 32", "contest_number" : "178", "total_votes" : "5998", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Robert E. CRAVEN, SR.", "party_code" : "DEM", "votes" : "3111" }, 
+    { "name" : "Sharon L. GAMBA", "party_code" : "REP", "votes" : "2867" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "20" } ] },
+  { "name" : "TOWN COUNCIL TOWN OF NORTH KINGSTOWN", "contest_number" : "360", "total_votes" : "47124", "votes_allowed" : "5", "candidates" : [
+    { "name" : "Kerry P. McKAY", "party_code" : "REP", "votes" : "5996" }, 
+    { "name" : "Kevin V. MALONEY", "party_code" : "IND", "votes" : "5757" }, 
+    { "name" : "Carol H. HUESTON", "party_code" : "REP", "votes" : "5289" }, 
+    { "name" : "Jason A. ALBUQUERQUE", "party_code" : "REP", "votes" : "4678" }, 
+    { "name" : "Ellen S. WAXMAN", "party_code" : "DEM", "votes" : "4671" }, 
+    { "name" : "Richard A. WELCH", "party_code" : "DEM", "votes" : "4607" }, 
+    { "name" : "Ellen BALASCO", "party_code" : "DEM", "votes" : "4530" }, 
+    { "name" : "Victor J. PICHETTE", "party_code" : "REP", "votes" : "4152" }, 
+    { "name" : "Richard E. LAMERE", "party_code" : "IND", "votes" : "3872" }, 
+    { "name" : "Rickey L. THOMPSON", "party_code" : "DEM", "votes" : "3529" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "43" } ] },
+  { "name" : "SCHOOL COMMITTEE TOWN OF NORTH KINGSTOWN", "contest_number" : "361", "total_votes" : "15898", "votes_allowed" : "2", "candidates" : [
+    { "name" : "Larry D. CERESI", "party_code" : "IND", "votes" : "5806" }, 
+    { "name" : "Gregory B. BLASBALG", "party_code" : "DEM", "votes" : "5370" }, 
+    { "name" : "Mariacristina C. McKENDALL", "party_code" : "REP", "votes" : "4639" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "83" } ] },
+  { "name" : "QUESTION 1 - CASINO GAMING AT NEWPORT GRAND", "contest_number" : "484", "total_votes" : "10860", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Question 1  APPROVE", "party_code" : "NON", "votes" : "6079" }, 
+    { "name" : "Question 1  REJECT", "party_code" : "NON", "votes" : "4781" } ] },
+  { "name" : "QUESTION 2 - RESTRICTION ON GAMBLING", "contest_number" : "485", "total_votes" : "10604", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Question 2  APPROVE", "party_code" : "NON", "votes" : "7557" }, 
+    { "name" : "Question 2  REJECT", "party_code" : "NON", "votes" : "3047" } ] },
+  { "name" : "QUESTION 3 - CONSTITUTIONAL CONVENTION", "contest_number" : "486", "total_votes" : "10540", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Question 3  REJECT", "party_code" : "NON", "votes" : "5804" }, 
+    { "name" : "Question 3  APPROVE", "party_code" : "NON", "votes" : "4736" } ] },
+  { "name" : "QUESTION 4 - HIGHER EDUCATION FACILITIES BONDS", "contest_number" : "487", "total_votes" : "10401", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Question 4  APPROVE", "party_code" : "NON", "votes" : "6954" }, 
+    { "name" : "Question 4  REJECT", "party_code" : "NON", "votes" : "3447" } ] },
+  { "name" : "QUESTION 5 - CREATIVE AND CULTURAL ECONOMY BONDS", "contest_number" : "488", "total_votes" : "10718", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Question 5  APPROVE", "party_code" : "NON", "votes" : "6163" }, 
+    { "name" : "Question 5  REJECT", "party_code" : "NON", "votes" : "4555" } ] },
+  { "name" : "QUESTION 6 - MASS TRANSIT HUB INFRASTRUCTURE BONDS", "contest_number" : "489", "total_votes" : "10143", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Question 6  APPROVE", "party_code" : "NON", "votes" : "6014" }, 
+    { "name" : "Question 6  REJECT", "party_code" : "NON", "votes" : "4129" } ] },
+  { "name" : "QUESTION 7 - CLEAN WATER, OPEN SPACE, HEALTHY COMM BONDS", "contest_number" : "490", "total_votes" : "10378", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Question 7  APPROVE", "party_code" : "NON", "votes" : "7255" }, 
+    { "name" : "Question 7  REJECT", "party_code" : "NON", "votes" : "3123" } ] },
+  { "name" : "QUESTION 8 - TOWN OF NORTH KINGSTOWN", "contest_number" : "729", "total_votes" : "10272", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Question 8  NO", "party_code" : "NON", "votes" : "5924" }, 
+    { "name" : "Question 8  YES", "party_code" : "NON", "votes" : "4348" } ] },
+  { "name" : "QUESTION 9 - TOWN OF NORTH KINGSTOWN", "contest_number" : "730", "total_votes" : "10318", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Question 9  NO", "party_code" : "NON", "votes" : "5977" }, 
+    { "name" : "Question 9  YES", "party_code" : "NON", "votes" : "4341" } ] },
+  { "name" : "QUESTION 10 - TOWN OF NORTH KINGSTOWN", "contest_number" : "731", "total_votes" : "10255", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Question 10  YES", "party_code" : "NON", "votes" : "7474" }, 
+    { "name" : "Question 10  NO", "party_code" : "NON", "votes" : "2781" } ] },
+  { "name" : "QUESTION 11 - TOWN OF NORTH KINGSTOWN", "contest_number" : "732", "total_votes" : "10105", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Question 11  YES", "party_code" : "NON", "votes" : "6791" }, 
+    { "name" : "Question 11  NO", "party_code" : "NON", "votes" : "3314" }
+  ]}
+]}

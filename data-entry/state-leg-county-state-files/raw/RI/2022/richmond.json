@@ -1,0 +1,103 @@
+{ "election_name" : "General Election", "election_date" : "November 08, 2022", "last_updated" : "November 22, 2022 02:54 PM", "precinct_count" : "3", "precincts_reporting" : "3", "contests" : [
+  { "name" : "Representative in Congress District 2", "contest_number" : "2", "total_votes" : "3677", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Allan W. Fung", "party_code" : "REP", "votes" : "1891" }, 
+    { "name" : "DEM Seth M. Magaziner", "party_code" : "DEM", "votes" : "1634" }, 
+    { "name" : "MOD William H. Gilbert", "party_code" : "MOD", "votes" : "149" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "3" } ] },
+  { "name" : "Governor", "contest_number" : "3", "total_votes" : "3677", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Ashley Marie Kalus", "party_code" : "REP", "votes" : "1770" }, 
+    { "name" : "DEM Daniel J. McKee", "party_code" : "DEM", "votes" : "1763" }, 
+    { "name" : "Ind Zachary Baker Hurwitz", "party_code" : "Ind", "votes" : "59" }, 
+    { "name" : "Lib Elijah J. Gizzarelli", "party_code" : "Lib", "votes" : "44" }, 
+    { "name" : "Ind Paul A. Rianna, Jr.", "party_code" : "Ind", "votes" : "32" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "9" } ] },
+  { "name" : "Lieutenant Governor", "contest_number" : "4", "total_votes" : "3637", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Aaron C. Guckian", "party_code" : "REP", "votes" : "1895" }, 
+    { "name" : "DEM Sabina Matos", "party_code" : "DEM", "votes" : "1489" }, 
+    { "name" : "Ind Ross K. McCurdy", "party_code" : "Ind", "votes" : "245" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "8" } ] },
+  { "name" : "Secretary of State", "contest_number" : "5", "total_votes" : "3619", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Pat V. Cortellessa", "party_code" : "REP", "votes" : "1847" }, 
+    { "name" : "DEM Gregg Amore", "party_code" : "DEM", "votes" : "1765" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "7" } ] },
+  { "name" : "Attorney General", "contest_number" : "6", "total_votes" : "3632", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Peter F. Neronha", "party_code" : "DEM", "votes" : "1839" }, 
+    { "name" : "REP Charles C. Calenda", "party_code" : "REP", "votes" : "1792" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "1" } ] },
+  { "name" : "General Treasurer", "contest_number" : "7", "total_votes" : "3616", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP James L. Lathrop", "party_code" : "REP", "votes" : "2033" }, 
+    { "name" : "DEM James A. Diossa", "party_code" : "DEM", "votes" : "1581" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "2" } ] },
+  { "name" : "Senator in General Assembly District 34", "contest_number" : "41", "total_votes" : "3632", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Elaine J. Morgan", "party_code" : "REP", "votes" : "1933" }, 
+    { "name" : "DEM Jennifer C. Douglas", "party_code" : "DEM", "votes" : "1697" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "2" } ] },
+  { "name" : "Representative in General Assembly District 39", "contest_number" : "84", "total_votes" : "3640", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Megan L. Cotter", "party_code" : "DEM", "votes" : "1626" }, 
+    { "name" : "REP Justin K. Price", "party_code" : "REP", "votes" : "1553" }, 
+    { "name" : "Ind Sean Patrick Comella", "party_code" : "Ind", "votes" : "461" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "0" } ] },
+  { "name" : "Town Council Town of Richmond", "contest_number" : "294", "total_votes" : "15631", "votes_allowed" : "5", "candidates" : [
+    { "name" : "REP Richard G. Nassaney", "party_code" : "REP", "votes" : "1686" }, 
+    { "name" : "REP Michael A. Colasante", "party_code" : "REP", "votes" : "1597" }, 
+    { "name" : "DEM Samantha R. Wilcox", "party_code" : "DEM", "votes" : "1595" }, 
+    { "name" : "REP Helen F. Sheehan", "party_code" : "REP", "votes" : "1558" }, 
+    { "name" : "REP Mark H. Trimmer", "party_code" : "REP", "votes" : "1529" }, 
+    { "name" : "DEM Ronald D. Newman", "party_code" : "DEM", "votes" : "1505" }, 
+    { "name" : "DEM Lauren E. Cacciola Parmer", "party_code" : "DEM", "votes" : "1360" }, 
+    { "name" : "Ind Mark T. Reynolds", "party_code" : "Ind", "votes" : "1343" }, 
+    { "name" : "REP Jeffrey M. Vaillancourt", "party_code" : "REP", "votes" : "1331" }, 
+    { "name" : "Ind James H. Palmisciano", "party_code" : "Ind", "votes" : "1130" }, 
+    { "name" : "Ind Daniel E. Madnick", "party_code" : "Ind", "votes" : "980" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "17" } ] },
+  { "name" : "Chariho School Committee Town of Richmond", "contest_number" : "295", "total_votes" : "6463", "votes_allowed" : "2", "candidates" : [
+    { "name" : "REP Patricia A. Pouliot", "party_code" : "REP", "votes" : "1549" }, 
+    { "name" : "REP Kathryn E. Colasante", "party_code" : "REP", "votes" : "1496" }, 
+    { "name" : "DEM Jessica Marie Purcell", "party_code" : "DEM", "votes" : "1469" }, 
+    { "name" : "Ind Ryan P. Callahan", "party_code" : "Ind", "votes" : "1033" }, 
+    { "name" : "Ind William G. Day", "party_code" : "Ind", "votes" : "904" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "12" } ] },
+  { "name" : "1. URI NARRAGANSETT BAY CAMPUS - $100,000,000", "contest_number" : "346", "total_votes" : "3593", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1832" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1761" } ] },
+  { "name" : "2. RHODE ISLAND SCHOOL BUILDINGS - $250,000,000", "contest_number" : "347", "total_votes" : "3614", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2177" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1437" } ] },
+  { "name" : "3. GREEN ECONOMY BONDS - $50,000,000", "contest_number" : "348", "total_votes" : "3596", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2071" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1525" } ] },
+  { "name" : "4. LICENSES FOR CANNABIS RELATED BUSINESSES", "contest_number" : "462", "total_votes" : "3611", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2098" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1513" } ] },
+  { "name" : "5. TOWN MANAGER", "contest_number" : "463", "total_votes" : "3420", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1802" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1618" } ] },
+  { "name" : "6. BUDGET REFERENDUM", "contest_number" : "464", "total_votes" : "3395", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2315" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1080" } ] },
+  { "name" : "7. HIRING DECISIONS", "contest_number" : "465", "total_votes" : "3467", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2406" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1061" } ] },
+  { "name" : "8. MANAGER PERFORMANCE REVIEW", "contest_number" : "466", "total_votes" : "3494", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "3016" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "478" } ] },
+  { "name" : "9. EMPLOYEE PERFORMANCE REVIEW", "contest_number" : "467", "total_votes" : "3482", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2952" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "530" } ] },
+  { "name" : "10. TEMPORARY MANAGER", "contest_number" : "468", "total_votes" : "3439", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2405" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1034" } ] },
+  { "name" : "11. RECREATION DEPARTMENT", "contest_number" : "469", "total_votes" : "3410", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2059" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1351" } ] },
+  { "name" : "12. MUNICIPAL COURT", "contest_number" : "470", "total_votes" : "3341", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1776" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1565" } ] },
+  { "name" : "13. CHARTER AMENDMENT", "contest_number" : "471", "total_votes" : "3328", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1953" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1375" } ] },
+  { "name" : "14. TEXT CORRECTION", "contest_number" : "472", "total_votes" : "3431", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2665" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "766" }
+  ]}
+]}

@@ -2507,7 +2507,20 @@
     "demVotes": 116685,
     "repVotes": 141607,
     "othVotes": 0,
-    "totalVotes": 258292
+    "totalVotes": 258292,
+    "candidates": [
+     {
+      "name": "Danny Burgess",
+      "party": "R",
+      "votes": 141607,
+      "winner": true
+     },
+     {
+      "name": "Kathy Lewis",
+      "party": "D",
+      "votes": 116685
+     }
+    ]
    },
    "21": {
     "demVotes": 122480,

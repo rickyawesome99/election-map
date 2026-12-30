@@ -1,0 +1,40 @@
+{ "election_name" : "General Election", "election_date" : "November 3, 2020", "last_updated" : "November 24, 2020 02:34 PM", "precinct_count" : "3", "precincts_reporting" : "3", "contests" : [
+  { "name" : "Presidential Electors For:", "contest_number" : "301", "total_votes" : "4808", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Joseph R. Biden", "party_code" : "DEM", "votes" : "2346" }, 
+    { "name" : "Donald J. Trump", "party_code" : "REP", "votes" : "2343" }, 
+    { "name" : "Jo Jorgensen", "party_code" : "Lib", "votes" : "66" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "21" }, 
+    { "name" : "Roque &quot;Rocky&quot; De La Fuente", "party_code" : "All", "votes" : "14" }, 
+    { "name" : "Brian Carroll", "party_code" : "AS", "votes" : "9" }, 
+    { "name" : "Gloria La Riva", "party_code" : "S&L", "votes" : "9" } ] },
+  { "name" : "Senator in Congress", "contest_number" : "302", "total_votes" : "4656", "votes_allowed" : "1", "candidates" : [
+    { "name" : "John F. Reed", "party_code" : "DEM", "votes" : "2557" }, 
+    { "name" : "Allen R. Waters", "party_code" : "REP", "votes" : "2091" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "8" } ] },
+  { "name" : "Representative in Congress District 2", "contest_number" : "304", "total_votes" : "4640", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Robert B. Lancia", "party_code" : "REP", "votes" : "2322" }, 
+    { "name" : "James R. Langevin", "party_code" : "DEM", "votes" : "2313" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "5" } ] },
+  { "name" : "Senator in General Assembly District 34", "contest_number" : "338", "total_votes" : "4623", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Elaine J. Morgan", "party_code" : "REP", "votes" : "2516" }, 
+    { "name" : "Jennifer C. Douglas", "party_code" : "DEM", "votes" : "2106" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "1" } ] },
+  { "name" : "Representative in General Assembly District 39", "contest_number" : "381", "total_votes" : "4587", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Justin K. Price", "party_code" : "REP", "votes" : "2369" }, 
+    { "name" : "Megan L. Cotter", "party_code" : "DEM", "votes" : "2213" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "5" } ] },
+  { "name" : "Town Council TOWN OF RICHMOND", "contest_number" : "576", "total_votes" : "12066", "votes_allowed" : "5", "candidates" : [
+    { "name" : "Richard G. Nassaney", "party_code" : "REP", "votes" : "2715" }, 
+    { "name" : "Lauren E. Cacciola Parmer", "party_code" : "DEM", "votes" : "2387" }, 
+    { "name" : "Nell M. Carpenter", "party_code" : "Ind", "votes" : "2308" }, 
+    { "name" : "Ronald D. Newman", "party_code" : "Ind", "votes" : "2297" }, 
+    { "name" : "James H. Palmisciano", "party_code" : "Ind", "votes" : "2155" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "204" } ] },
+  { "name" : "Chariho School Committee TOWN OF RICHMOND", "contest_number" : "577", "total_votes" : "3839", "votes_allowed" : "2", "candidates" : [
+    { "name" : "Sheila A. Grover", "party_code" : "Ind", "votes" : "3560" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "279" } ] },
+  { "name" : "1. CHANGING THE OFFICIAL NAME OF THE STATE", "contest_number" : "624", "total_votes" : "4565", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2564" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2001" }
+  ]}
+]}

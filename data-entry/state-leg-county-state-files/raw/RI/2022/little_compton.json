@@ -1,0 +1,121 @@
+{ "election_name" : "General Election", "election_date" : "November 08, 2022", "last_updated" : "November 22, 2022 02:54 PM", "precinct_count" : "1", "precincts_reporting" : "1", "contests" : [
+  { "name" : "Representative in Congress District 1", "contest_number" : "1", "total_votes" : "2102", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM David N. Cicilline", "party_code" : "DEM", "votes" : "1233" }, 
+    { "name" : "REP Allen R. Waters", "party_code" : "REP", "votes" : "867" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "2" } ] },
+  { "name" : "Governor", "contest_number" : "3", "total_votes" : "2101", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Daniel J. McKee", "party_code" : "DEM", "votes" : "1206" }, 
+    { "name" : "REP Ashley Marie Kalus", "party_code" : "REP", "votes" : "822" }, 
+    { "name" : "Ind Zachary Baker Hurwitz", "party_code" : "Ind", "votes" : "33" }, 
+    { "name" : "Ind Paul A. Rianna, Jr.", "party_code" : "Ind", "votes" : "19" }, 
+    { "name" : "Lib Elijah J. Gizzarelli", "party_code" : "Lib", "votes" : "15" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "6" } ] },
+  { "name" : "Lieutenant Governor", "contest_number" : "4", "total_votes" : "2063", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Sabina Matos", "party_code" : "DEM", "votes" : "1033" }, 
+    { "name" : "REP Aaron C. Guckian", "party_code" : "REP", "votes" : "903" }, 
+    { "name" : "Ind Ross K. McCurdy", "party_code" : "Ind", "votes" : "126" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "1" } ] },
+  { "name" : "Secretary of State", "contest_number" : "5", "total_votes" : "2058", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Gregg Amore", "party_code" : "DEM", "votes" : "1186" }, 
+    { "name" : "REP Pat V. Cortellessa", "party_code" : "REP", "votes" : "871" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "1" } ] },
+  { "name" : "Attorney General", "contest_number" : "6", "total_votes" : "2075", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Peter F. Neronha", "party_code" : "DEM", "votes" : "1244" }, 
+    { "name" : "REP Charles C. Calenda", "party_code" : "REP", "votes" : "831" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "0" } ] },
+  { "name" : "General Treasurer", "contest_number" : "7", "total_votes" : "2059", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM James A. Diossa", "party_code" : "DEM", "votes" : "1063" }, 
+    { "name" : "REP James L. Lathrop", "party_code" : "REP", "votes" : "996" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "0" } ] },
+  { "name" : "Senator in General Assembly District 12", "contest_number" : "19", "total_votes" : "2075", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Louis P. DiPalma", "party_code" : "DEM", "votes" : "1304" }, 
+    { "name" : "REP Stephen J. Horridge", "party_code" : "REP", "votes" : "768" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "3" } ] },
+  { "name" : "Representative in General Assembly District 71", "contest_number" : "116", "total_votes" : "1960", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Michelle Elise McGaw", "party_code" : "DEM", "votes" : "1220" }, 
+    { "name" : "Ind Kobe J. Taylor", "party_code" : "Ind", "votes" : "729" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "11" } ] },
+  { "name" : "Town Moderator Town of Little Compton", "contest_number" : "232", "total_votes" : "1707", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Scott A. Morrison", "party_code" : "REP", "votes" : "1664" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "43" } ] },
+  { "name" : "Town Clerk Town of Little Compton", "contest_number" : "233", "total_votes" : "1773", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Carol A. Wordell", "party_code" : "REP", "votes" : "1749" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "24" } ] },
+  { "name" : "Town Council Town of Little Compton", "contest_number" : "234", "total_votes" : "8917", "votes_allowed" : "5", "candidates" : [
+    { "name" : "REP Robert L. Mushen", "party_code" : "REP", "votes" : "1150" }, 
+    { "name" : "REP Gary S. Mataronas", "party_code" : "REP", "votes" : "1118" }, 
+    { "name" : "DEM Patrick A. McHugh", "party_code" : "DEM", "votes" : "1102" }, 
+    { "name" : "REP Paul J. Golembeske", "party_code" : "REP", "votes" : "1101" }, 
+    { "name" : "DEM Andrew Wilder Iriarte Moore", "party_code" : "DEM", "votes" : "980" }, 
+    { "name" : "REP Maureen R. Rego", "party_code" : "REP", "votes" : "975" }, 
+    { "name" : "Ind Polly G. Allen", "party_code" : "Ind", "votes" : "862" }, 
+    { "name" : "Ind Mikel A. Folcarelli", "party_code" : "Ind", "votes" : "856" }, 
+    { "name" : "REP David A. Beauchemin", "party_code" : "REP", "votes" : "746" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "27" } ] },
+  { "name" : "School Committee Town of Little Compton", "contest_number" : "235", "total_votes" : "5831", "votes_allowed" : "3", "candidates" : [
+    { "name" : "DEM Travis H. Auty", "party_code" : "DEM", "votes" : "1052" }, 
+    { "name" : "DEM Megan T. Gonzalez", "party_code" : "DEM", "votes" : "1043" }, 
+    { "name" : "REP Susan E. Kinnane", "party_code" : "REP", "votes" : "1015" }, 
+    { "name" : "DEM Mark A. Gleicher", "party_code" : "DEM", "votes" : "937" }, 
+    { "name" : "REP Jonathan F. Babbitt", "party_code" : "REP", "votes" : "923" }, 
+    { "name" : "REP Brandon E. Pineo", "party_code" : "REP", "votes" : "861" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "0" } ] },
+  { "name" : "1. URI NARRAGANSETT BAY CAMPUS - $100,000,000", "contest_number" : "346", "total_votes" : "2019", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1198" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "821" } ] },
+  { "name" : "2. RHODE ISLAND SCHOOL BUILDINGS - $250,000,000", "contest_number" : "347", "total_votes" : "2049", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1445" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "604" } ] },
+  { "name" : "3. GREEN ECONOMY BONDS - $50,000,000", "contest_number" : "348", "total_votes" : "2026", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1392" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "634" } ] },
+  { "name" : "4. RHODE ISLAND CANNABIS ACT - LOCAL LICENSING", "contest_number" : "399", "total_votes" : "2016", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1148" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "868" } ] },
+  { "name" : "5. TOWN PROPERTY", "contest_number" : "400", "total_votes" : "1914", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1395" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "519" } ] },
+  { "name" : "6. ELECTIONS TO OFFICE AT TOWN MEETING", "contest_number" : "401", "total_votes" : "1881", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1407" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "474" } ] },
+  { "name" : "7. DATE AND PURPOSE OF FINANCIAL TOWN MEETING", "contest_number" : "402", "total_votes" : "1897", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1624" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "273" } ] },
+  { "name" : "8. NOTICE AND AGENDA FOR MEETINGS", "contest_number" : "403", "total_votes" : "1833", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1500" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "333" } ] },
+  { "name" : "9. BUDGET COMMITTEE", "contest_number" : "404", "total_votes" : "1853", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1327" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "526" } ] },
+  { "name" : "10. PREPARATION OF THE BUDGET", "contest_number" : "405", "total_votes" : "1851", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1471" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "380" } ] },
+  { "name" : "11. CAPITAL PROGRAM", "contest_number" : "406", "total_votes" : "1823", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1492" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "331" } ] },
+  { "name" : "12. TOWN TREASURER/TAX COLLECTOR", "contest_number" : "407", "total_votes" : "1856", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1457" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "399" } ] },
+  { "name" : "13. TOWN TREASURER/TAX COLLECTOR", "contest_number" : "408", "total_votes" : "1822", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1381" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "441" } ] },
+  { "name" : "14. TAX ASSESSORS", "contest_number" : "409", "total_votes" : "1836", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1364" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "472" } ] },
+  { "name" : "15. TAX ASSESSMENT BOARD OF REVIEW", "contest_number" : "410", "total_votes" : "1824", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1402" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "422" } ] },
+  { "name" : "16. TOWN FINANCE DIRECTOR", "contest_number" : "411", "total_votes" : "1833", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1369" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "464" } ] },
+  { "name" : "17. LITTLE COMPTON HOUSING TRUST", "contest_number" : "412", "total_votes" : "1856", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1334" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "522" } ] },
+  { "name" : "18. POLICE DEPARTMENT", "contest_number" : "413", "total_votes" : "1914", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1689" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "225" } ] },
+  { "name" : "19. FIRE DEPARTMENT", "contest_number" : "414", "total_votes" : "1919", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1693" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "226" }
+  ]}
+]}

@@ -1,0 +1,84 @@
+{ "election_name" : "General Election", "election_date" : "November 08, 2022", "last_updated" : "November 22, 2022 02:54 PM", "precinct_count" : "3", "precincts_reporting" : "3", "contests" : [
+  { "name" : "Representative in Congress District 2", "contest_number" : "2", "total_votes" : "3719", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Allan W. Fung", "party_code" : "REP", "votes" : "1932" }, 
+    { "name" : "DEM Seth M. Magaziner", "party_code" : "DEM", "votes" : "1647" }, 
+    { "name" : "MOD William H. Gilbert", "party_code" : "MOD", "votes" : "138" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "2" } ] },
+  { "name" : "Governor", "contest_number" : "3", "total_votes" : "3719", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Ashley Marie Kalus", "party_code" : "REP", "votes" : "1870" }, 
+    { "name" : "DEM Daniel J. McKee", "party_code" : "DEM", "votes" : "1721" }, 
+    { "name" : "Ind Zachary Baker Hurwitz", "party_code" : "Ind", "votes" : "50" }, 
+    { "name" : "Lib Elijah J. Gizzarelli", "party_code" : "Lib", "votes" : "38" }, 
+    { "name" : "Ind Paul A. Rianna, Jr.", "party_code" : "Ind", "votes" : "33" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "7" } ] },
+  { "name" : "Lieutenant Governor", "contest_number" : "4", "total_votes" : "3666", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Aaron C. Guckian", "party_code" : "REP", "votes" : "1922" }, 
+    { "name" : "DEM Sabina Matos", "party_code" : "DEM", "votes" : "1507" }, 
+    { "name" : "Ind Ross K. McCurdy", "party_code" : "Ind", "votes" : "230" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "7" } ] },
+  { "name" : "Secretary of State", "contest_number" : "5", "total_votes" : "3650", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Pat V. Cortellessa", "party_code" : "REP", "votes" : "1929" }, 
+    { "name" : "DEM Gregg Amore", "party_code" : "DEM", "votes" : "1716" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "5" } ] },
+  { "name" : "Attorney General", "contest_number" : "6", "total_votes" : "3662", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Charles C. Calenda", "party_code" : "REP", "votes" : "1880" }, 
+    { "name" : "DEM Peter F. Neronha", "party_code" : "DEM", "votes" : "1777" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "5" } ] },
+  { "name" : "General Treasurer", "contest_number" : "7", "total_votes" : "3667", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP James L. Lathrop", "party_code" : "REP", "votes" : "2106" }, 
+    { "name" : "DEM James A. Diossa", "party_code" : "DEM", "votes" : "1557" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "4" } ] },
+  { "name" : "Senator in General Assembly District 34", "contest_number" : "41", "total_votes" : "3673", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Elaine J. Morgan", "party_code" : "REP", "votes" : "2027" }, 
+    { "name" : "DEM Jennifer C. Douglas", "party_code" : "DEM", "votes" : "1638" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "8" } ] },
+  { "name" : "Representative in General Assembly District 38", "contest_number" : "83", "total_votes" : "3097", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Brian Patrick Kennedy", "party_code" : "DEM", "votes" : "1667" }, 
+    { "name" : "REP Donald J. Kohlman, II", "party_code" : "REP", "votes" : "1422" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "8" } ] },
+  { "name" : "Representative in General Assembly District 39", "contest_number" : "84", "total_votes" : "567", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Megan L. Cotter", "party_code" : "DEM", "votes" : "268" }, 
+    { "name" : "REP Justin K. Price", "party_code" : "REP", "votes" : "254" }, 
+    { "name" : "Ind Sean Patrick Comella", "party_code" : "Ind", "votes" : "43" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "2" } ] },
+  { "name" : "Town Clerk Town of Hopkinton", "contest_number" : "202", "total_votes" : "3121", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Ind Marita D. Murray", "party_code" : "Ind", "votes" : "3090" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "31" } ] },
+  { "name" : "Town Council Town of Hopkinton", "contest_number" : "203", "total_votes" : "13748", "votes_allowed" : "5", "candidates" : [
+    { "name" : "REP Michael James Geary", "party_code" : "REP", "votes" : "2026" }, 
+    { "name" : "DEM Sharon A. Davis", "party_code" : "DEM", "votes" : "1885" }, 
+    { "name" : "Ind Stephen C. Moffitt, Jr.", "party_code" : "Ind", "votes" : "1767" }, 
+    { "name" : "REP Robert W. Burns", "party_code" : "REP", "votes" : "1705" }, 
+    { "name" : "REP Scott Bill Hirst", "party_code" : "REP", "votes" : "1679" }, 
+    { "name" : "REP Robert Thomas Greene", "party_code" : "REP", "votes" : "1631" }, 
+    { "name" : "REP Edwin W. James", "party_code" : "REP", "votes" : "1520" }, 
+    { "name" : "Ind Robert J. Marvel", "party_code" : "Ind", "votes" : "1473" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "62" } ] },
+  { "name" : "Chariho School Committee Town of Hopkinton", "contest_number" : "204", "total_votes" : "7578", "votes_allowed" : "3", "candidates" : [
+    { "name" : "REP Polly A. Hopkins", "party_code" : "REP", "votes" : "2008" }, 
+    { "name" : "REP Tyler M. Champlin", "party_code" : "REP", "votes" : "1923" }, 
+    { "name" : "REP Larry Clark Phelps", "party_code" : "REP", "votes" : "1828" }, 
+    { "name" : "DEM endawnis M. Spears", "party_code" : "DEM", "votes" : "1749" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "70" } ] },
+  { "name" : "Director of Public Welfare Town of Hopkinton", "contest_number" : "205", "total_votes" : "2742", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Maria Cristina Lavigne", "party_code" : "REP", "votes" : "2666" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "76" } ] },
+  { "name" : "Town Moderator Town of Hopkinton", "contest_number" : "206", "total_votes" : "2774", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP David A. Stall", "party_code" : "REP", "votes" : "2492" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "282" } ] },
+  { "name" : "Town Sergeant Town of Hopkinton", "contest_number" : "207", "total_votes" : "318", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "318" } ] },
+  { "name" : "1. URI NARRAGANSETT BAY CAMPUS - $100,000,000", "contest_number" : "346", "total_votes" : "3632", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1960" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1672" } ] },
+  { "name" : "2. RHODE ISLAND SCHOOL BUILDINGS - $250,000,000", "contest_number" : "347", "total_votes" : "3649", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2173" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1476" } ] },
+  { "name" : "3. GREEN ECONOMY BONDS - $50,000,000", "contest_number" : "348", "total_votes" : "3636", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2038" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1598" } ] },
+  { "name" : "4. RETAIL SALE OF ADULT RECREATIONAL USE CANNABIS", "contest_number" : "395", "total_votes" : "3600", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2196" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1404" }
+  ]}
+]}

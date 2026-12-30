@@ -1,0 +1,145 @@
+{ "election_name" : "General Election", "election_date" : "November 6, 2018", "last_updated" : "November 19, 2018 03:04 PM", "precinct_count" : "30", "precincts_reporting" : "30", "contests" : [
+  { "name" : "Senator in Congress", "contest_number" : "301", "total_votes" : "31242", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Sheldon Whitehouse", "party_code" : "DEM", "votes" : "17896" }, 
+    { "name" : "Robert G. Flanders, Jr.", "party_code" : "REP", "votes" : "13274" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "72" } ] },
+  { "name" : "Representative in Congress District 2", "contest_number" : "303", "total_votes" : "30863", "votes_allowed" : "1", "candidates" : [
+    { "name" : "James R. Langevin", "party_code" : "DEM", "votes" : "19627" }, 
+    { "name" : "Salvatore G. Caiozzo", "party_code" : "REP", "votes" : "11152" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "84" } ] },
+  { "name" : "Governor", "contest_number" : "304", "total_votes" : "31390", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Allan W. Fung", "party_code" : "REP", "votes" : "16651" }, 
+    { "name" : "Gina M. Raimondo", "party_code" : "DEM", "votes" : "12687" }, 
+    { "name" : "Joseph A. Trillo", "party_code" : "Ind", "votes" : "886" }, 
+    { "name" : "William H. Gilbert", "party_code" : "MOD", "votes" : "492" }, 
+    { "name" : "Luis Daniel Munoz", "party_code" : "Ind", "votes" : "366" }, 
+    { "name" : "Anne Armstrong", "party_code" : "Com", "votes" : "232" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "76" } ] },
+  { "name" : "Lieutenant Governor", "contest_number" : "305", "total_votes" : "30340", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Daniel J. McKee", "party_code" : "DEM", "votes" : "17639" }, 
+    { "name" : "Paul E. Pence", "party_code" : "REP", "votes" : "10194" }, 
+    { "name" : "Jonathan J. Riccitelli", "party_code" : "Ind", "votes" : "928" }, 
+    { "name" : "Joel J. Hellmann", "party_code" : "MOD", "votes" : "883" }, 
+    { "name" : "Ross K. McCurdy", "party_code" : "Ind", "votes" : "493" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "203" } ] },
+  { "name" : "Secretary of State", "contest_number" : "306", "total_votes" : "30548", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Nellie M. Gorbea", "party_code" : "DEM", "votes" : "19134" }, 
+    { "name" : "Pat V. Cortellessa", "party_code" : "REP", "votes" : "11354" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "60" } ] },
+  { "name" : "Attorney General", "contest_number" : "307", "total_votes" : "28374", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Peter F. Neronha", "party_code" : "DEM", "votes" : "22566" }, 
+    { "name" : "Alan Gordon", "party_code" : "Com", "votes" : "5462" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "346" } ] },
+  { "name" : "General Treasurer", "contest_number" : "308", "total_votes" : "30390", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Seth Magaziner", "party_code" : "DEM", "votes" : "18604" }, 
+    { "name" : "Michael G. Riley", "party_code" : "REP", "votes" : "11720" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "66" } ] },
+  { "name" : "Senator in General Assembly District 26", "contest_number" : "334", "total_votes" : "8255", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Frank S. Lombardi", "party_code" : "DEM", "votes" : "7916" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "339" } ] },
+  { "name" : "Senator in General Assembly District 27", "contest_number" : "335", "total_votes" : "11064", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Hanna M. Gallo", "party_code" : "DEM", "votes" : "6671" }, 
+    { "name" : "Jonathan J. Keith", "party_code" : "REP", "votes" : "4378" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "15" } ] },
+  { "name" : "Senator in General Assembly District 28", "contest_number" : "336", "total_votes" : "7917", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Joshua Miller", "party_code" : "DEM", "votes" : "7615" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "302" } ] },
+  { "name" : "Representative in General Assembly District 14", "contest_number" : "360", "total_votes" : "2674", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Charlene Lima", "party_code" : "DEM", "votes" : "2572" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "102" } ] },
+  { "name" : "Representative in General Assembly District 15", "contest_number" : "361", "total_votes" : "6628", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Nicholas A. Mattiello", "party_code" : "DEM", "votes" : "3464" }, 
+    { "name" : "Steven Frias", "party_code" : "REP", "votes" : "3135" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "29" } ] },
+  { "name" : "Representative in General Assembly District 16", "contest_number" : "362", "total_votes" : "6134", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Christopher T. Millea", "party_code" : "DEM", "votes" : "3223" }, 
+    { "name" : "Robert B. Lancia", "party_code" : "REP", "votes" : "2896" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "15" } ] },
+  { "name" : "Representative in General Assembly District 17", "contest_number" : "363", "total_votes" : "4497", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Robert B. Jacquard", "party_code" : "DEM", "votes" : "4311" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "186" } ] },
+  { "name" : "Representative in General Assembly District 18", "contest_number" : "364", "total_votes" : "4458", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Arthur Handy", "party_code" : "DEM", "votes" : "4285" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "173" } ] },
+  { "name" : "Representative in General Assembly District 19", "contest_number" : "365", "total_votes" : "686", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Joseph McNamara", "party_code" : "DEM", "votes" : "514" }, 
+    { "name" : "Ruth M. Page", "party_code" : "REP", "votes" : "168" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "4" } ] },
+  { "name" : "Representative in General Assembly District 20", "contest_number" : "366", "total_votes" : "23", "votes_allowed" : "1", "candidates" : [
+    { "name" : "David A. Bennett", "party_code" : "DEM", "votes" : "12" }, 
+    { "name" : "Dan Elliott", "party_code" : "Ind", "votes" : "11" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "0" } ] },
+  { "name" : "Representative in General Assembly District 41", "contest_number" : "387", "total_votes" : "1999", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Robert J. Quattrocchi", "party_code" : "REP", "votes" : "1285" }, 
+    { "name" : "Michael Christopher Steiner", "party_code" : "DEM", "votes" : "711" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "3" } ] },
+  { "name" : "Representative in General Assembly District 42", "contest_number" : "388", "total_votes" : "1099", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Stephen R. Ucci", "party_code" : "DEM", "votes" : "1061" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "38" } ] },
+  { "name" : "Council-City Wide CITY OF CRANSTON", "contest_number" : "446", "total_votes" : "71707", "votes_allowed" : "3", "candidates" : [
+    { "name" : "Steven A. Stycos", "party_code" : "DEM", "votes" : "13674" }, 
+    { "name" : "Michael J. Farina", "party_code" : "REP", "votes" : "13341" }, 
+    { "name" : "Kenneth J. Hopkins", "party_code" : "REP", "votes" : "11723" }, 
+    { "name" : "Sarah K. Lee", "party_code" : "DEM", "votes" : "11229" }, 
+    { "name" : "Gail D. Harvey", "party_code" : "DEM", "votes" : "11029" }, 
+    { "name" : "Amy L. Ricci", "party_code" : "REP", "votes" : "10538" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "173" } ] },
+  { "name" : "Council Cranston Ward 1", "contest_number" : "447", "total_votes" : "5232", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Lammis J. Vargas", "party_code" : "DEM", "votes" : "3946" }, 
+    { "name" : "Christopher R. Sparks", "party_code" : "REP", "votes" : "1269" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "17" } ] },
+  { "name" : "Council Cranston Ward 2", "contest_number" : "448", "total_votes" : "3924", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Paul J. McAuley", "party_code" : "DEM", "votes" : "3791" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "133" } ] },
+  { "name" : "Council Cranston Ward 3", "contest_number" : "449", "total_votes" : "3301", "votes_allowed" : "1", "candidates" : [
+    { "name" : "John P. Donegan", "party_code" : "DEM", "votes" : "2212" }, 
+    { "name" : "Derik A. Tutt", "party_code" : "REP", "votes" : "1084" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "5" } ] },
+  { "name" : "Council Cranston Ward 4", "contest_number" : "450", "total_votes" : "6572", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Edward J. Brady", "party_code" : "REP", "votes" : "4048" }, 
+    { "name" : "Thomas A. Cappalli", "party_code" : "DEM", "votes" : "2509" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "15" } ] },
+  { "name" : "Council Cranston Ward 5", "contest_number" : "451", "total_votes" : "4514", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Christopher G. Paplauskas", "party_code" : "REP", "votes" : "4329" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "185" } ] },
+  { "name" : "Council Cranston Ward 6", "contest_number" : "452", "total_votes" : "4994", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Michael W. Favicchio", "party_code" : "REP", "votes" : "2899" }, 
+    { "name" : "Stephen T. Tranghese", "party_code" : "DEM", "votes" : "2088" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "7" } ] },
+  { "name" : "Non-Partisan School Committee-City Wide", "contest_number" : "453", "total_votes" : "24827", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Michael Anthony Traficante", "party_code" : "NON", "votes" : "24091" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "736" } ] },
+  { "name" : "Non-Partisan School Committee Cranston Ward 1", "contest_number" : "454", "total_votes" : "4505", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Sara K. Tindall-Woodman", "party_code" : "NON", "votes" : "2906" }, 
+    { "name" : "Michael D. Baer", "party_code" : "NON", "votes" : "1533" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "66" } ] },
+  { "name" : "Non-Partisan School Committee Cranston Ward 2", "contest_number" : "455", "total_votes" : "3775", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Stephanie Giangrande Culhane", "party_code" : "NON", "votes" : "3693" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "82" } ] },
+  { "name" : "Non-Partisan School Committee Cranston Ward 3", "contest_number" : "456", "total_votes" : "3022", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Paul H. Archetto", "party_code" : "NON", "votes" : "1685" }, 
+    { "name" : "Domenic F. Fusco, Jr.", "party_code" : "NON", "votes" : "1294" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "43" } ] },
+  { "name" : "Non-Partisan School Committee Cranston Ward 4", "contest_number" : "457", "total_votes" : "5394", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Vincent L. Turchetta, Jr.", "party_code" : "NON", "votes" : "5300" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "94" } ] },
+  { "name" : "Non-Partisan School Committee Cranston Ward 5", "contest_number" : "458", "total_votes" : "4386", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Janice Ruggieri", "party_code" : "NON", "votes" : "4298" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "88" } ] },
+  { "name" : "Non-Partisan School Committee Cranston Ward 6", "contest_number" : "459", "total_votes" : "4112", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Daniel R. Wall", "party_code" : "NON", "votes" : "4039" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "73" } ] },
+  { "name" : "1. RHODE ISLAND SCHOOL BUILDINGS - $250,000,000", "contest_number" : "656", "total_votes" : "29446", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "23276" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "6170" } ] },
+  { "name" : "2. HIGHER EDUCATION FACILITIES - $70,000,000", "contest_number" : "657", "total_votes" : "29191", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "17314" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "11877" } ] },
+  { "name" : "3. GREEN ECONOMY AND CLEAN WATER - $47,300,000", "contest_number" : "658", "total_votes" : "29261", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "22932" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "6329" } ] },
+  { "name" : "4. PLAYGROUNDS AND ATHLETIC FIELDS CITY OF CRANSTON", "contest_number" : "672", "total_votes" : "28647", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "20784" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "7863" }
+  ]}
+]}

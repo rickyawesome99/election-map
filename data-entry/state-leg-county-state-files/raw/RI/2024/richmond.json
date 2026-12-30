@@ -1,0 +1,64 @@
+{ "election_name" : "General Election", "election_date" : "November 05, 2024", "last_updated" : "November 22, 2024 05:00 PM", "precinct_count" : "4", "precincts_reporting" : "4", "contests" : [
+  { "name" : "Presidential Electors For:", "contest_number" : "1", "total_votes" : "4971", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Donald J. Trump", "party_code" : "REP", "votes" : "2493" }, 
+    { "name" : "Kamala D. Harris", "party_code" : "DEM", "votes" : "2331" }, 
+    { "name" : "Robert F. Kennedy, Jr.", "party_code" : "Ken", "votes" : "53" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "30" }, 
+    { "name" : "Chase Oliver", "party_code" : "Lib", "votes" : "29" }, 
+    { "name" : "Jill Stein", "party_code" : "Grn", "votes" : "25" }, 
+    { "name" : "Robert &quot;Robby&quot; Wells", "party_code" : "Par", "votes" : "5" }, 
+    { "name" : "Claudia De la Cruz", "party_code" : "S&L", "votes" : "5" } ] },
+  { "name" : "Senator in Congress", "contest_number" : "2", "total_votes" : "4856", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Sheldon Whitehouse", "party_code" : "DEM", "votes" : "2428" }, 
+    { "name" : "REP Patricia Morgan", "party_code" : "REP", "votes" : "2422" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "6" } ] },
+  { "name" : "Representative in Congress District 2", "contest_number" : "4", "total_votes" : "4800", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Seth Magaziner", "party_code" : "DEM", "votes" : "2513" }, 
+    { "name" : "REP Steven Corvi", "party_code" : "REP", "votes" : "2282" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "5" } ] },
+  { "name" : "Senator in General Assembly District 34", "contest_number" : "38", "total_votes" : "4797", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Elaine J. Morgan", "party_code" : "REP", "votes" : "2459" }, 
+    { "name" : "DEM Stephen Moffitt", "party_code" : "DEM", "votes" : "2335" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "3" } ] },
+  { "name" : "Representative in General Assembly District 39", "contest_number" : "81", "total_votes" : "4764", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Megan L. Cotter", "party_code" : "DEM", "votes" : "2573" }, 
+    { "name" : "REP Justin K. Price", "party_code" : "REP", "votes" : "2187" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "4" } ] },
+  { "name" : "Town Council TOWN OF RICHMOND", "contest_number" : "280", "total_votes" : "20138", "votes_allowed" : "5", "candidates" : [
+    { "name" : "DEM Samantha R. Wilcox", "party_code" : "DEM", "votes" : "2533" }, 
+    { "name" : "DEM Mark T. Reynolds", "party_code" : "DEM", "votes" : "2240" }, 
+    { "name" : "DEM James Palmisciano", "party_code" : "DEM", "votes" : "2228" }, 
+    { "name" : "DEM Daniel E. Madnick", "party_code" : "DEM", "votes" : "2045" }, 
+    { "name" : "REP Jeffrey L. Dinsmore", "party_code" : "REP", "votes" : "1989" }, 
+    { "name" : "REP Michael A. Colasante", "party_code" : "REP", "votes" : "1910" }, 
+    { "name" : "REP Nell Carpenter", "party_code" : "REP", "votes" : "1877" }, 
+    { "name" : "REP Roger St. Onge", "party_code" : "REP", "votes" : "1787" }, 
+    { "name" : "Ind Mark H. Trimmer", "party_code" : "Ind", "votes" : "1766" }, 
+    { "name" : "REP Thomas J. Marron", "party_code" : "REP", "votes" : "1735" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "28" } ] },
+  { "name" : "Chariho School Committee Town of Richmond", "contest_number" : "281", "total_votes" : "8755", "votes_allowed" : "2", "candidates" : [
+    { "name" : "DEM Jessica M. Purcell", "party_code" : "DEM", "votes" : "2344" }, 
+    { "name" : "DEM Karen J. Reynolds", "party_code" : "DEM", "votes" : "2159" }, 
+    { "name" : "REP Louise D. Dinsmore", "party_code" : "REP", "votes" : "2132" }, 
+    { "name" : "REP Clay Johnson", "party_code" : "REP", "votes" : "2113" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "7" } ] },
+  { "name" : "1. CONSTITUTIONAL CONVENTION", "contest_number" : "328", "total_votes" : "4613", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3233" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1380" } ] },
+  { "name" : "2. HIGHER EDUCATION FACILITIES - $160,500,000", "contest_number" : "329", "total_votes" : "4718", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2497" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2221" } ] },
+  { "name" : "3. HOUSING AND COMMUNITY OPPORTUNITY - $120,000,000", "contest_number" : "330", "total_votes" : "4702", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2422" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2280" } ] },
+  { "name" : "4. GREEN ECONOMY BONDS - $53,000,000", "contest_number" : "331", "total_votes" : "4706", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2812" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1894" } ] },
+  { "name" : "5. CULTURAL ARTS AND ECONOMY GRANT PROGRAM - $10,000,000", "contest_number" : "332", "total_votes" : "4697", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2595" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2102" } ] },
+  { "name" : "6. SWITCH RD CAMPUS UPGRADES - $15,000,000", "contest_number" : "420", "total_votes" : "4699", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2587" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2112" }
+  ]}
+]}

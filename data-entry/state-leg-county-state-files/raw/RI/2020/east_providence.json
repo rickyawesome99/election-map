@@ -1,0 +1,67 @@
+{ "election_name" : "General Election", "election_date" : "November 3, 2020", "last_updated" : "November 24, 2020 02:34 PM", "precinct_count" : "19", "precincts_reporting" : "19", "contests" : [
+  { "name" : "Presidential Electors For:", "contest_number" : "301", "total_votes" : "23153", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Joseph R. Biden", "party_code" : "DEM", "votes" : "14735" }, 
+    { "name" : "Donald J. Trump", "party_code" : "REP", "votes" : "7930" }, 
+    { "name" : "Jo Jorgensen", "party_code" : "Lib", "votes" : "204" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "132" }, 
+    { "name" : "Roque &quot;Rocky&quot; De La Fuente", "party_code" : "All", "votes" : "58" }, 
+    { "name" : "Gloria La Riva", "party_code" : "S&L", "votes" : "49" }, 
+    { "name" : "Brian Carroll", "party_code" : "AS", "votes" : "45" } ] },
+  { "name" : "Senator in Congress", "contest_number" : "302", "total_votes" : "22073", "votes_allowed" : "1", "candidates" : [
+    { "name" : "John F. Reed", "party_code" : "DEM", "votes" : "15663" }, 
+    { "name" : "Allen R. Waters", "party_code" : "REP", "votes" : "6363" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "47" } ] },
+  { "name" : "Representative in Congress District 1", "contest_number" : "303", "total_votes" : "21538", "votes_allowed" : "1", "candidates" : [
+    { "name" : "David N. Cicilline", "party_code" : "DEM", "votes" : "15213" }, 
+    { "name" : "Frederick Wysocki", "party_code" : "Ind", "votes" : "3587" }, 
+    { "name" : "Jeffrey Edward Lemire", "party_code" : "Ind", "votes" : "2555" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "183" } ] },
+  { "name" : "Senator in General Assembly District 14", "contest_number" : "318", "total_votes" : "11147", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Valarie J. Lawson", "party_code" : "DEM", "votes" : "8062" }, 
+    { "name" : "Major Pettaway", "party_code" : "Ind", "votes" : "3017" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "68" } ] },
+  { "name" : "Senator in General Assembly District 18", "contest_number" : "322", "total_votes" : "6708", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Cynthia M. Mendes", "party_code" : "DEM", "votes" : "6310" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "398" } ] },
+  { "name" : "Senator in General Assembly District 32", "contest_number" : "336", "total_votes" : "1907", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Cynthia Armour Coyne", "party_code" : "DEM", "votes" : "1796" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "111" } ] },
+  { "name" : "Representative in General Assembly District 63", "contest_number" : "405", "total_votes" : "5987", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Katherine S. Kazarian", "party_code" : "DEM", "votes" : "5740" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "247" } ] },
+  { "name" : "Representative in General Assembly District 64", "contest_number" : "406", "total_votes" : "4479", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Brianna E. Henries", "party_code" : "DEM", "votes" : "4264" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "215" } ] },
+  { "name" : "Representative in General Assembly District 65", "contest_number" : "407", "total_votes" : "5922", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Gregg Amore", "party_code" : "DEM", "votes" : "5691" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "231" } ] },
+  { "name" : "Representative in General Assembly District 66", "contest_number" : "408", "total_votes" : "2050", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Liana M. Cassar", "party_code" : "DEM", "votes" : "1910" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "140" } ] },
+  { "name" : "School Committee-At-Large CITY OF EAST PROVIDENCE", "contest_number" : "479", "total_votes" : "20027", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Joel N. Monteiro", "party_code" : "NON", "votes" : "10465" }, 
+    { "name" : "Chrissy Rossi", "party_code" : "NON", "votes" : "9395" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "167" } ] },
+  { "name" : "School Committee Ward 1 East Providence", "contest_number" : "480", "total_votes" : "5062", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Charles S. Tsonos", "party_code" : "NON", "votes" : "3066" }, 
+    { "name" : "Michael J. Budziszek, Jr.", "party_code" : "NON", "votes" : "1926" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "70" } ] },
+  { "name" : "School Committee Ward 2 East Providence", "contest_number" : "481", "total_votes" : "4047", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Max D. Brandle", "party_code" : "NON", "votes" : "2034" }, 
+    { "name" : "Anthony J. Ferreira", "party_code" : "NON", "votes" : "1985" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "28" } ] },
+  { "name" : "School Committe Ward 3 East Providence", "contest_number" : "482", "total_votes" : "4767", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Jenni Azanero", "party_code" : "NON", "votes" : "2519" }, 
+    { "name" : "Francis E. Fogarty", "party_code" : "NON", "votes" : "2207" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "41" } ] },
+  { "name" : "School Committee Ward 4 East Providence", "contest_number" : "483", "total_votes" : "5007", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Jessica Beauchaine", "party_code" : "NON", "votes" : "4866" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "141" } ] },
+  { "name" : "1. CHANGING THE OFFICIAL NAME OF THE STATE", "contest_number" : "624", "total_votes" : "20279", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "11352" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "8927" } ] },
+  { "name" : "2.  Charter Commission CITY OF EAST PROVIDENCE", "contest_number" : "657", "total_votes" : "19201", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "12951" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "6250" }
+  ]}
+]}

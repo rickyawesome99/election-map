@@ -1,0 +1,73 @@
+{ "election_name" : "General Election", "election_date" : "November 05, 2024", "last_updated" : "November 22, 2024 05:00 PM", "precinct_count" : "5", "precincts_reporting" : "5", "contests" : [
+  { "name" : "Presidential Electors For:", "contest_number" : "1", "total_votes" : "9100", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Kamala D. Harris", "party_code" : "DEM", "votes" : "5051" }, 
+    { "name" : "Donald J. Trump", "party_code" : "REP", "votes" : "3823" }, 
+    { "name" : "Robert F. Kennedy, Jr.", "party_code" : "Ken", "votes" : "86" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "59" }, 
+    { "name" : "Jill Stein", "party_code" : "Grn", "votes" : "39" }, 
+    { "name" : "Chase Oliver", "party_code" : "Lib", "votes" : "24" }, 
+    { "name" : "Robert &quot;Robby&quot; Wells", "party_code" : "Par", "votes" : "9" }, 
+    { "name" : "Claudia De la Cruz", "party_code" : "S&L", "votes" : "9" } ] },
+  { "name" : "Senator in Congress", "contest_number" : "2", "total_votes" : "8797", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Sheldon Whitehouse", "party_code" : "DEM", "votes" : "5054" }, 
+    { "name" : "REP Patricia Morgan", "party_code" : "REP", "votes" : "3725" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "18" } ] },
+  { "name" : "Representative in Congress District 2", "contest_number" : "4", "total_votes" : "8631", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Seth Magaziner", "party_code" : "DEM", "votes" : "5170" }, 
+    { "name" : "REP Steven Corvi", "party_code" : "REP", "votes" : "3445" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "16" } ] },
+  { "name" : "Senator in General Assembly District 36", "contest_number" : "40", "total_votes" : "6043", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Alana M. DiMario", "party_code" : "DEM", "votes" : "5773" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "270" } ] },
+  { "name" : "Representative in General Assembly District 33", "contest_number" : "75", "total_votes" : "4265", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Carol Hagan McEntee", "party_code" : "DEM", "votes" : "2382" }, 
+    { "name" : "REP Jessica Drew Day", "party_code" : "REP", "votes" : "1867" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "16" } ] },
+  { "name" : "Representative in General Assembly District 34", "contest_number" : "76", "total_votes" : "4103", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Teresa Tanzi", "party_code" : "DEM", "votes" : "2248" }, 
+    { "name" : "REP Joanne R. Forti", "party_code" : "REP", "votes" : "1846" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "9" } ] },
+  { "name" : "Non-Partisan Town Council TOWN OF NARRAGANSETT", "contest_number" : "235", "total_votes" : "31325", "votes_allowed" : "5", "candidates" : [
+    { "name" : "Alexander T. Menzies", "party_code" : "NON", "votes" : "4024" }, 
+    { "name" : "James P. Durkin", "party_code" : "NON", "votes" : "4014" }, 
+    { "name" : "Donna Vignali", "party_code" : "NON", "votes" : "3819" }, 
+    { "name" : "Jason Colonies", "party_code" : "NON", "votes" : "3653" }, 
+    { "name" : "Ryan J. Torrealday", "party_code" : "NON", "votes" : "3532" }, 
+    { "name" : "Jill A. Lawler", "party_code" : "NON", "votes" : "2997" }, 
+    { "name" : "Steven J. Ferrandi", "party_code" : "NON", "votes" : "2772" }, 
+    { "name" : "Ewa M. Dzwierzynski", "party_code" : "NON", "votes" : "2552" }, 
+    { "name" : "Rupert Friday", "party_code" : "NON", "votes" : "2387" }, 
+    { "name" : "Winters B. Hames, III", "party_code" : "NON", "votes" : "1439" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "136" } ] },
+  { "name" : "Non-Partisan School Committee TOWN OF NARRAGANSETT", "contest_number" : "236", "total_votes" : "21755", "votes_allowed" : "5", "candidates" : [
+    { "name" : "Tammy J. McNeiece", "party_code" : "NON", "votes" : "3926" }, 
+    { "name" : "Carolyn J. Tudino", "party_code" : "NON", "votes" : "3637" }, 
+    { "name" : "Justin Wolf Skenyon", "party_code" : "NON", "votes" : "3316" }, 
+    { "name" : "Diane S. Nobles", "party_code" : "NON", "votes" : "3082" }, 
+    { "name" : "David Pavone", "party_code" : "NON", "votes" : "2705" }, 
+    { "name" : "Jennifer E. Armstrong", "party_code" : "NON", "votes" : "2698" }, 
+    { "name" : "Gregory V. Lato", "party_code" : "NON", "votes" : "2279" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "112" } ] },
+  { "name" : "1. CONSTITUTIONAL CONVENTION", "contest_number" : "328", "total_votes" : "8225", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "5559" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2666" } ] },
+  { "name" : "2. HIGHER EDUCATION FACILITIES - $160,500,000", "contest_number" : "329", "total_votes" : "8476", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "5435" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3041" } ] },
+  { "name" : "3. HOUSING AND COMMUNITY OPPORTUNITY - $120,000,000", "contest_number" : "330", "total_votes" : "8420", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "5266" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3154" } ] },
+  { "name" : "4. GREEN ECONOMY BONDS - $53,000,000", "contest_number" : "331", "total_votes" : "8422", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "5446" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2976" } ] },
+  { "name" : "5. CULTURAL ARTS AND ECONOMY GRANT PROGRAM - $10,000,000", "contest_number" : "332", "total_votes" : "8378", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "4550" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3828" } ] },
+  { "name" : "6. PRESERVATION EASEMENT ON KINNEY BUNGALOW", "contest_number" : "406", "total_votes" : "8211", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "5814" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2397" } ] },
+  { "name" : "7. TAXPAYER FUNDED AFFORDABLE HOUSING BONDS $3,000,000", "contest_number" : "407", "total_votes" : "8311", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "4738" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3573" }
+  ]}
+]}

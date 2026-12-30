@@ -1,0 +1,71 @@
+{ "election_name" : "General Election", "election_date" : "November 3, 2020", "last_updated" : "November 24, 2020 02:34 PM", "precinct_count" : "6", "precincts_reporting" : "6", "contests" : [
+  { "name" : "Presidential Electors For:", "contest_number" : "301", "total_votes" : "9030", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Joseph R. Biden", "party_code" : "DEM", "votes" : "5333" }, 
+    { "name" : "Donald J. Trump", "party_code" : "REP", "votes" : "3551" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "62" }, 
+    { "name" : "Jo Jorgensen", "party_code" : "Lib", "votes" : "56" }, 
+    { "name" : "Roque &quot;Rocky&quot; De La Fuente", "party_code" : "All", "votes" : "14" }, 
+    { "name" : "Gloria La Riva", "party_code" : "S&L", "votes" : "9" }, 
+    { "name" : "Brian Carroll", "party_code" : "AS", "votes" : "5" } ] },
+  { "name" : "Senator in Congress", "contest_number" : "302", "total_votes" : "8754", "votes_allowed" : "1", "candidates" : [
+    { "name" : "John F. Reed", "party_code" : "DEM", "votes" : "5769" }, 
+    { "name" : "Allen R. Waters", "party_code" : "REP", "votes" : "2973" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "12" } ] },
+  { "name" : "Representative in Congress District 2", "contest_number" : "304", "total_votes" : "8727", "votes_allowed" : "1", "candidates" : [
+    { "name" : "James R. Langevin", "party_code" : "DEM", "votes" : "5147" }, 
+    { "name" : "Robert B. Lancia", "party_code" : "REP", "votes" : "3558" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "22" } ] },
+  { "name" : "Senator in General Assembly District 35", "contest_number" : "339", "total_votes" : "4330", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Bridget G. Valverde", "party_code" : "DEM", "votes" : "2348" }, 
+    { "name" : "Charles P. Callanan", "party_code" : "REP", "votes" : "1977" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "5" } ] },
+  { "name" : "Senator in General Assembly District 36", "contest_number" : "340", "total_votes" : "4251", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Alana DiMario", "party_code" : "DEM", "votes" : "2175" }, 
+    { "name" : "Doreen M. Costa", "party_code" : "REP", "votes" : "1402" }, 
+    { "name" : "Matthew M. Mannix", "party_code" : "Ind", "votes" : "672" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "2" } ] },
+  { "name" : "Representative in General Assembly District 33", "contest_number" : "375", "total_votes" : "3259", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Carol Hagan McEntee", "party_code" : "DEM", "votes" : "3120" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "139" } ] },
+  { "name" : "Representative in General Assembly District 34", "contest_number" : "376", "total_votes" : "2937", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Teresa A. Tanzi", "party_code" : "DEM", "votes" : "2739" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "198" } ] },
+  { "name" : "Non-Partisan Town Council TOWN OF NARRAGANSETT", "contest_number" : "536", "total_votes" : "31168", "votes_allowed" : "5", "candidates" : [
+    { "name" : "Jesse Pugh", "party_code" : "NON", "votes" : "4816" }, 
+    { "name" : "Susan P. Cicilline Buonanno", "party_code" : "NON", "votes" : "4362" }, 
+    { "name" : "Patrick W. Murray", "party_code" : "NON", "votes" : "3874" }, 
+    { "name" : "Ewa M. Dzwierzynski", "party_code" : "NON", "votes" : "3368" }, 
+    { "name" : "Deborah A. Kopech", "party_code" : "NON", "votes" : "2757" }, 
+    { "name" : "Laurie A. Kelly", "party_code" : "NON", "votes" : "2732" }, 
+    { "name" : "Jill A. Lawler", "party_code" : "NON", "votes" : "2593" }, 
+    { "name" : "Richard M. Lema", "party_code" : "NON", "votes" : "2219" }, 
+    { "name" : "Winters B. Hames, III", "party_code" : "NON", "votes" : "2135" }, 
+    { "name" : "Steven B. Belaus", "party_code" : "NON", "votes" : "1934" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "378" } ] },
+  { "name" : "Non-Partisan School Committee TOWN OF NARRAGANSETT", "contest_number" : "537", "total_votes" : "23427", "votes_allowed" : "5", "candidates" : [
+    { "name" : "Tammy J. McNeiece", "party_code" : "NON", "votes" : "4224" }, 
+    { "name" : "Diane S. Nobles", "party_code" : "NON", "votes" : "3131" }, 
+    { "name" : "Alexander T. Menzies", "party_code" : "NON", "votes" : "3101" }, 
+    { "name" : "Joshua L. LaPlante", "party_code" : "NON", "votes" : "3063" }, 
+    { "name" : "Justin Wolf Skenyon", "party_code" : "NON", "votes" : "2752" }, 
+    { "name" : "Ethan J. Farrell", "party_code" : "NON", "votes" : "2751" }, 
+    { "name" : "Alicia M. Vignali Henry", "party_code" : "NON", "votes" : "2720" }, 
+    { "name" : "Matthew S. Ulricksen", "party_code" : "NON", "votes" : "1598" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "87" } ] },
+  { "name" : "1. CHANGING THE OFFICIAL NAME OF THE STATE", "contest_number" : "624", "total_votes" : "8594", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "4353" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "4241" } ] },
+  { "name" : "2. AMENDMENT TO THE NARRAGANSETT HOME RULE CHARTER", "contest_number" : "681", "total_votes" : "8198", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Yes", "party_code" : "NON", "votes" : "5830" }, 
+    { "name" : "No", "party_code" : "NON", "votes" : "2368" } ] },
+  { "name" : "3. AMENDMENT TO THE NARRAGANSETT CODE OF ORDINANCES", "contest_number" : "682", "total_votes" : "8450", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Yes", "party_code" : "NON", "votes" : "5643" }, 
+    { "name" : "No", "party_code" : "NON", "votes" : "2807" } ] },
+  { "name" : "4. AMENDMENT TO THE NARRAGANSETT HOME RULE CHARTER", "contest_number" : "683", "total_votes" : "8252", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Yes", "party_code" : "NON", "votes" : "5718" }, 
+    { "name" : "No", "party_code" : "NON", "votes" : "2534" } ] },
+  { "name" : "5. ADOPTION OF RESOLUTION  DISPOSITION OF REAL PROPERTY", "contest_number" : "684", "total_votes" : "8262", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Yes", "party_code" : "NON", "votes" : "5567" }, 
+    { "name" : "No", "party_code" : "NON", "votes" : "2695" }
+  ]}
+]}

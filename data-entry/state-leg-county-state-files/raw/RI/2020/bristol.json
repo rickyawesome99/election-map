@@ -1,0 +1,85 @@
+{ "election_name" : "General Election", "election_date" : "November 3, 2020", "last_updated" : "November 24, 2020 02:34 PM", "precinct_count" : "10", "precincts_reporting" : "10", "contests" : [
+  { "name" : "Presidential Electors For:", "contest_number" : "301", "total_votes" : "11657", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Joseph R. Biden", "party_code" : "DEM", "votes" : "6813" }, 
+    { "name" : "Donald J. Trump", "party_code" : "REP", "votes" : "4595" }, 
+    { "name" : "Jo Jorgensen", "party_code" : "Lib", "votes" : "139" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "60" }, 
+    { "name" : "Gloria La Riva", "party_code" : "S&L", "votes" : "19" }, 
+    { "name" : "Roque &quot;Rocky&quot; De La Fuente", "party_code" : "All", "votes" : "17" }, 
+    { "name" : "Brian Carroll", "party_code" : "AS", "votes" : "14" } ] },
+  { "name" : "Senator in Congress", "contest_number" : "302", "total_votes" : "11182", "votes_allowed" : "1", "candidates" : [
+    { "name" : "John F. Reed", "party_code" : "DEM", "votes" : "7512" }, 
+    { "name" : "Allen R. Waters", "party_code" : "REP", "votes" : "3653" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "17" } ] },
+  { "name" : "Representative in Congress District 1", "contest_number" : "303", "total_votes" : "10734", "votes_allowed" : "1", "candidates" : [
+    { "name" : "David N. Cicilline", "party_code" : "DEM", "votes" : "7011" }, 
+    { "name" : "Frederick Wysocki", "party_code" : "Ind", "votes" : "2022" }, 
+    { "name" : "Jeffrey Edward Lemire", "party_code" : "Ind", "votes" : "1621" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "80" } ] },
+  { "name" : "Senator in General Assembly District 10", "contest_number" : "314", "total_votes" : "4372", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Walter S. Felag, Jr.", "party_code" : "DEM", "votes" : "2713" }, 
+    { "name" : "Mark W. Smiley", "party_code" : "REP", "votes" : "1651" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "8" } ] },
+  { "name" : "Senator in General Assembly District 11", "contest_number" : "315", "total_votes" : "2162", "votes_allowed" : "1", "candidates" : [
+    { "name" : "James Arthur Seveney", "party_code" : "DEM", "votes" : "2084" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "78" } ] },
+  { "name" : "Senator in General Assembly District 32", "contest_number" : "336", "total_votes" : "3034", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Cynthia Armour Coyne", "party_code" : "DEM", "votes" : "2907" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "127" } ] },
+  { "name" : "Representative in General Assembly District 68", "contest_number" : "410", "total_votes" : "5285", "votes_allowed" : "1", "candidates" : [
+    { "name" : "June S. Speakman", "party_code" : "DEM", "votes" : "3079" }, 
+    { "name" : "William J. Hunt, Jr.", "party_code" : "Lib", "votes" : "2176" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "30" } ] },
+  { "name" : "Representative in General Assembly District 69", "contest_number" : "411", "total_votes" : "5505", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Susan R. Donovan", "party_code" : "DEM", "votes" : "3197" }, 
+    { "name" : "Ann L. Costa", "party_code" : "REP", "votes" : "2293" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "15" } ] },
+  { "name" : "Town Administrator TOWN OF BRISTOL", "contest_number" : "421", "total_votes" : "9912", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Steven Contente", "party_code" : "Ind", "votes" : "9714" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "198" } ] },
+  { "name" : "Town Clerk TOWN OF BRISTOL", "contest_number" : "422", "total_votes" : "9335", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Melissa Cordeiro", "party_code" : "DEM", "votes" : "8986" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "349" } ] },
+  { "name" : "Town Council TOWN OF BRISTOL", "contest_number" : "423", "total_votes" : "43035", "votes_allowed" : "5", "candidates" : [
+    { "name" : "Nathan T. Calouro", "party_code" : "DEM", "votes" : "6277" }, 
+    { "name" : "Antonio A. Teixeira", "party_code" : "Ind", "votes" : "6104" }, 
+    { "name" : "Mary A. Parella", "party_code" : "REP", "votes" : "6051" }, 
+    { "name" : "Timothy Edward Sweeney", "party_code" : "DEM", "votes" : "5542" }, 
+    { "name" : "Aaron J. Ley", "party_code" : "DEM", "votes" : "5197" }, 
+    { "name" : "Michael Thomas Byrnes", "party_code" : "Ind", "votes" : "4783" }, 
+    { "name" : "Bethany Sousa Foster", "party_code" : "DEM", "votes" : "4505" }, 
+    { "name" : "Adam M. Ramos", "party_code" : "DEM", "votes" : "4363" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "213" } ] },
+  { "name" : "Non-Partisan Regional School Committee TOWN OF BRISTOL", "contest_number" : "424", "total_votes" : "22475", "votes_allowed" : "3", "candidates" : [
+    { "name" : "Sarah Jane Bullard", "party_code" : "NON", "votes" : "3956" }, 
+    { "name" : "Karen L. Cabral", "party_code" : "NON", "votes" : "3837" }, 
+    { "name" : "Marjorie J. McBride", "party_code" : "NON", "votes" : "2982" }, 
+    { "name" : "Brian Reid Bradshaw", "party_code" : "NON", "votes" : "2876" }, 
+    { "name" : "Andrew Benn", "party_code" : "NON", "votes" : "2557" }, 
+    { "name" : "Jamie M. Brooks", "party_code" : "NON", "votes" : "2433" }, 
+    { "name" : "William M. O&#39;Dell", "party_code" : "NON", "votes" : "2165" }, 
+    { "name" : "Corrie Leigh DaLuz", "party_code" : "NON", "votes" : "1532" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "137" } ] },
+  { "name" : "1. CHANGING THE OFFICIAL NAME OF THE STATE", "contest_number" : "624", "total_votes" : "10537", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "5298" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "5239" } ] },
+  { "name" : "2. CHANGING TITLE OF TOWN ADMINISTRATOR TO MAYOR", "contest_number" : "632", "total_votes" : "10864", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "5760" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "5104" } ] },
+  { "name" : "FILLING TEMPORARY VACANCY IN OFFICE OF TOWN ADMIN/MAYOR", "contest_number" : "633", "total_votes" : "10512", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "7162" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3350" } ] },
+  { "name" : "4. EXTENDING THE TIMEFRAME FOR APPOINTMENT", "contest_number" : "634", "total_votes" : "10279", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "7419" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2860" } ] },
+  { "name" : "5. ELIMINATING THE RESIDENCY REQUIREMENT FOR THE SEALER", "contest_number" : "635", "total_votes" : "10037", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "5358" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "4679" } ] },
+  { "name" : "6. CONFORMING PURCHASING REQUIREMENTS TO STATE LAW", "contest_number" : "636", "total_votes" : "9892", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "6992" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2900" } ] },
+  { "name" : "7. ELIMINATING THE REQUIREMENT FOR THE CAPITAL PROJECT", "contest_number" : "637", "total_votes" : "10132", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "5639" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "4493" }
+  ]}
+]}

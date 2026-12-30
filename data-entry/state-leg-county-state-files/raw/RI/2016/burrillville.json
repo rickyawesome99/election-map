@@ -1,0 +1,87 @@
+{ "election_name" : "General Election", "election_date" : "November 8, 2016", "last_updated" : "February 27, 2017 03:28 PM", "precinct_count" : "7", "precincts_reporting" : "7", "contests" : [
+  { "name" : "Presidential Electors For:", "contest_number" : "301", "total_votes" : "7270", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Donald J. Trump", "party_code" : "REP", "votes" : "4139" }, 
+    { "name" : "Hillary Clinton", "party_code" : "DEM", "votes" : "2558" }, 
+    { "name" : "Gary Johnson", "party_code" : "Lib", "votes" : "295" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "155" }, 
+    { "name" : "Jill Stein", "party_code" : "Grn", "votes" : "109" }, 
+    { "name" : "&quot;Rocky&quot; Roque  De La Fuente", "party_code" : "AMD", "votes" : "14" } ] },
+  { "name" : "Representative in Congress District 2", "contest_number" : "303", "total_votes" : "6750", "votes_allowed" : "1", "candidates" : [
+    { "name" : "James R. Langevin", "party_code" : "DEM", "votes" : "3401" }, 
+    { "name" : "Rhue R. Reis", "party_code" : "REP", "votes" : "2496" }, 
+    { "name" : "Jeffrey C. Johnson", "party_code" : "Ind", "votes" : "653" }, 
+    { "name" : "Salvatore G. Caiozzo", "party_code" : "Ind", "votes" : "188" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "12" } ] },
+  { "name" : "Senator in General Assembly District 23", "contest_number" : "326", "total_votes" : "6885", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Paul W. Fogarty", "party_code" : "DEM", "votes" : "3956" }, 
+    { "name" : "Stephen N. Rawson", "party_code" : "REP", "votes" : "2915" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "14" } ] },
+  { "name" : "Representative in General Assembly District 47", "contest_number" : "388", "total_votes" : "5746", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Cale P. Keable", "party_code" : "DEM", "votes" : "2947" }, 
+    { "name" : "David J. Place", "party_code" : "REP", "votes" : "2780" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "19" } ] },
+  { "name" : "Representative in General Assembly District 48", "contest_number" : "389", "total_votes" : "983", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Brian C. Newberry", "party_code" : "REP", "votes" : "962" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "21" } ] },
+  { "name" : "Town Council Town of Burrillville", "contest_number" : "424", "total_votes" : "17780", "votes_allowed" : "3", "candidates" : [
+    { "name" : "Raymond J. Trinque", "party_code" : "REP", "votes" : "3483" }, 
+    { "name" : "John F. Pacheco, III", "party_code" : "REP", "votes" : "3131" }, 
+    { "name" : "Jeremy P. Bailey", "party_code" : "DEM", "votes" : "2706" }, 
+    { "name" : "John Anthony Scott", "party_code" : "Ind", "votes" : "2050" }, 
+    { "name" : "James Harrison Libby", "party_code" : "Ind", "votes" : "1994" }, 
+    { "name" : "Michael J. Dutilly", "party_code" : "DEM", "votes" : "1749" }, 
+    { "name" : "James H. Alix", "party_code" : "DEM", "votes" : "1605" }, 
+    { "name" : "David J. LaCroix, Jr.", "party_code" : "Ind", "votes" : "1029" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "33" } ] },
+  { "name" : "Non-Partisan School Committee Town of Burrillville", "contest_number" : "425", "total_votes" : "20534", "votes_allowed" : "4", "candidates" : [
+    { "name" : "Dorothy A. Cardon", "party_code" : "NON", "votes" : "3802" }, 
+    { "name" : "Mark S. Brizard", "party_code" : "NON", "votes" : "3640" }, 
+    { "name" : "John Michael Karmozyn, Jr.", "party_code" : "NON", "votes" : "3584" }, 
+    { "name" : "Donison L. Allen", "party_code" : "NON", "votes" : "3335" }, 
+    { "name" : "Mary Margaret Karmozyn", "party_code" : "NON", "votes" : "3186" }, 
+    { "name" : "Victor Bevilacqua, Jr.", "party_code" : "NON", "votes" : "2903" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "84" } ] },
+  { "name" : "1. STATE CONSTITUTIONAL APPROVAL", "contest_number" : "635", "total_votes" : "6936", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "4128" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2808" } ] },
+  { "name" : "2. AMENDMENT TO THE CONSTITUTION OF THE STATE", "contest_number" : "636", "total_votes" : "6575", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "4850" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1725" } ] },
+  { "name" : "3. VETERANS HOME BONDS - $27,000,000", "contest_number" : "638", "total_votes" : "6770", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "5634" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1136" } ] },
+  { "name" : "4. LEVERAGING HIGHER EDUCATION TO CREATE JOBS", "contest_number" : "639", "total_votes" : "6751", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3542" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "3209" } ] },
+  { "name" : "5. PORT INFRASTRUCTURE BONDS - $70,000,000", "contest_number" : "640", "total_votes" : "6674", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "3800" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2874" } ] },
+  { "name" : "6. GREEN ECONOMY BONDS - $35,000,000", "contest_number" : "641", "total_votes" : "6733", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "4154" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2579" } ] },
+  { "name" : "7. HOUSING OPPORTUNITY BONDS - $50,000,000", "contest_number" : "642", "total_votes" : "6715", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3932" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2783" } ] },
+  { "name" : "8. INCREASES TIMEFRAME TO HOLDING RECALL ELECTION", "contest_number" : "645", "total_votes" : "6204", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "4417" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1787" } ] },
+  { "name" : "9. PAYMENT BY TOWN BY MEANS OTHER THAN BY CHECK", "contest_number" : "646", "total_votes" : "6677", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "5365" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1312" } ] },
+  { "name" : "10. BUDGET SCHEDULE AND PROCEDURE", "contest_number" : "647", "total_votes" : "6496", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "5618" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "878" } ] },
+  { "name" : "11. DEPARTMENT OF PLANNING AND DEVELOPMENT", "contest_number" : "648", "total_votes" : "6324", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "4467" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1857" } ] },
+  { "name" : "12. SEALER OF WEIGHTS AND MEASURES", "contest_number" : "649", "total_votes" : "6325", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "4760" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1565" } ] },
+  { "name" : "13. DEPARTMENT OF PUBLIC WELFARE", "contest_number" : "650", "total_votes" : "6437", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "4824" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1613" } ] },
+  { "name" : "14. DUTIES OF TOWN SOLICITOR", "contest_number" : "651", "total_votes" : "6449", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "3829" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2620" }
+  ]}
+]}

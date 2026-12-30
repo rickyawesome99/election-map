@@ -1,0 +1,96 @@
+{ "election_name" : "General Election", "election_date" : "November 3, 2020", "last_updated" : "November 24, 2020 02:34 PM", "precinct_count" : "5", "precincts_reporting" : "5", "contests" : [
+  { "name" : "Presidential Electors For:", "contest_number" : "301", "total_votes" : "6113", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Donald J. Trump", "party_code" : "REP", "votes" : "3351" }, 
+    { "name" : "Joseph R. Biden", "party_code" : "DEM", "votes" : "2638" }, 
+    { "name" : "Jo Jorgensen", "party_code" : "Lib", "votes" : "62" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "38" }, 
+    { "name" : "Roque &quot;Rocky&quot; De La Fuente", "party_code" : "All", "votes" : "10" }, 
+    { "name" : "Brian Carroll", "party_code" : "AS", "votes" : "8" }, 
+    { "name" : "Gloria La Riva", "party_code" : "S&L", "votes" : "6" } ] },
+  { "name" : "Senator in Congress", "contest_number" : "302", "total_votes" : "5890", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Allen R. Waters", "party_code" : "REP", "votes" : "2971" }, 
+    { "name" : "John F. Reed", "party_code" : "DEM", "votes" : "2910" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "9" } ] },
+  { "name" : "Representative in Congress District 2", "contest_number" : "304", "total_votes" : "5871", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Robert B. Lancia", "party_code" : "REP", "votes" : "3187" }, 
+    { "name" : "James R. Langevin", "party_code" : "DEM", "votes" : "2673" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "11" } ] },
+  { "name" : "Senator in General Assembly District 23", "contest_number" : "327", "total_votes" : "5906", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Jessica de la Cruz", "party_code" : "REP", "votes" : "3916" }, 
+    { "name" : "Paul A. Roselli", "party_code" : "DEM", "votes" : "1970" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "20" } ] },
+  { "name" : "Representative in General Assembly District 40", "contest_number" : "382", "total_votes" : "4081", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Michael W. Chippendale", "party_code" : "REP", "votes" : "2686" }, 
+    { "name" : "Linda A. Nichols", "party_code" : "DEM", "votes" : "1391" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "4" } ] },
+  { "name" : "Representative in General Assembly District 47", "contest_number" : "389", "total_votes" : "380", "votes_allowed" : "1", "candidates" : [
+    { "name" : "David J. Place", "party_code" : "REP", "votes" : "369" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "11" } ] },
+  { "name" : "Representative in General Assembly District 53", "contest_number" : "395", "total_votes" : "1346", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Brian J. Rea", "party_code" : "REP", "votes" : "713" }, 
+    { "name" : "Bernard A. Hawkins", "party_code" : "DEM", "votes" : "631" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "2" } ] },
+  { "name" : "Town Clerk TOWN OF GLOCESTER", "contest_number" : "498", "total_votes" : "5170", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Jean M. Fecteau", "party_code" : "REP", "votes" : "5079" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "91" } ] },
+  { "name" : "Non-Partisan School Committee TOWN OF GLOCESTER", "contest_number" : "499", "total_votes" : "11526", "votes_allowed" : "3", "candidates" : [
+    { "name" : "Mary E. Keeling", "party_code" : "NON", "votes" : "3981" }, 
+    { "name" : "Jonathan E. Burlingame", "party_code" : "NON", "votes" : "3945" }, 
+    { "name" : "Aaron W. Dupuis", "party_code" : "NON", "votes" : "3495" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "105" } ] },
+  { "name" : "Town Council TOWN OF GLOCESTER", "contest_number" : "500", "total_votes" : "20975", "votes_allowed" : "5", "candidates" : [
+    { "name" : "Walter M. O. Steere, III", "party_code" : "REP", "votes" : "3266" }, 
+    { "name" : "Julian P. Forgue", "party_code" : "REP", "votes" : "3122" }, 
+    { "name" : "William E. Reichert", "party_code" : "Ind", "votes" : "3054" }, 
+    { "name" : "William A. Worthy, Jr.", "party_code" : "REP", "votes" : "2957" }, 
+    { "name" : "Stephen W. Arnold", "party_code" : "REP", "votes" : "2923" }, 
+    { "name" : "David R. Laplante", "party_code" : "Ind", "votes" : "2777" }, 
+    { "name" : "Michelle N. Allen", "party_code" : "Ind", "votes" : "2747" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "129" } ] },
+  { "name" : "Director Of  Human Services TOWN OF GLOCESTER", "contest_number" : "501", "total_votes" : "4790", "votes_allowed" : "1", "candidates" : [
+    { "name" : "John S. Luszcz", "party_code" : "REP", "votes" : "4714" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "76" } ] },
+  { "name" : "Town Sergeant TOWN OF GLOCESTER", "contest_number" : "502", "total_votes" : "4871", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Kevin P. Walsh", "party_code" : "REP", "votes" : "4791" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "80" } ] },
+  { "name" : "1. CHANGING THE OFFICIAL NAME OF THE STATE", "contest_number" : "624", "total_votes" : "5650", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3597" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2053" } ] },
+  { "name" : "2. COUNCIL AUTHORIZATION OF CONTRACTS TOWN OF GLOCESTER", "contest_number" : "665", "total_votes" : "5421", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "4023" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1398" } ] },
+  { "name" : "3. LIMITATION ON ADDITIONAL EXPENDITURES", "contest_number" : "666", "total_votes" : "5456", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "4462" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "994" } ] },
+  { "name" : "4. REGIONALIZATION PROPOSALS TOWN OF GLOCESTER", "contest_number" : "667", "total_votes" : "5390", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "4378" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1012" } ] },
+  { "name" : "5. SCHOOL OVER SPENDING NOTIFICATION TOWN OF GLOCESTER", "contest_number" : "668", "total_votes" : "5457", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "4476" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "981" } ] },
+  { "name" : "6. HR POSITION ELIMINATED FROM FINANCE DEPT.", "contest_number" : "669", "total_votes" : "5373", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "3611" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1762" } ] },
+  { "name" : "7. NON-PROFIT BUDGET REQUESTS TOWN OF GLOCESTER", "contest_number" : "670", "total_votes" : "5253", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "3868" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1385" } ] },
+  { "name" : "8. COPIES OF BUDGET TOWN OF GLOCESTER", "contest_number" : "671", "total_votes" : "5313", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "4046" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1267" } ] },
+  { "name" : "9. LAND TRUST APPROPRIATION TOWN OF GLOCESTER", "contest_number" : "672", "total_votes" : "5448", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3261" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2187" } ] },
+  { "name" : "10. FORMS OF DISCRIMINATION INCLUDED TOWN OF GLOCESTER", "contest_number" : "673", "total_votes" : "5483", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "4139" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1344" } ] },
+  { "name" : "11. APPOINTED TOWN PLANNER TOWN OF GLOCESTER", "contest_number" : "674", "total_votes" : "5453", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2931" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2522" } ] },
+  { "name" : "12. APPOINTED RECREATION DIRECTOR TOWN OF GLOCESTER", "contest_number" : "675", "total_votes" : "5465", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "3103" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2362" } ] },
+  { "name" : "13. APPOINTED TOWN MANAGER TOWN OF GLOCESTER", "contest_number" : "676", "total_votes" : "5471", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3263" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2208" }
+  ]}
+]}

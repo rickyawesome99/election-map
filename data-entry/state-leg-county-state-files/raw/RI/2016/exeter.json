@@ -1,0 +1,94 @@
+{ "election_name" : "General Election", "election_date" : "November 8, 2016", "last_updated" : "February 27, 2017 03:28 PM", "precinct_count" : "4", "precincts_reporting" : "4", "contests" : [
+  { "name" : "Presidential Electors For:", "contest_number" : "301", "total_votes" : "3586", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Donald J. Trump", "party_code" : "REP", "votes" : "1820" }, 
+    { "name" : "Hillary Clinton", "party_code" : "DEM", "votes" : "1471" }, 
+    { "name" : "Gary Johnson", "party_code" : "Lib", "votes" : "144" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "86" }, 
+    { "name" : "Jill Stein", "party_code" : "Grn", "votes" : "56" }, 
+    { "name" : "&quot;Rocky&quot; Roque  De La Fuente", "party_code" : "AMD", "votes" : "9" } ] },
+  { "name" : "Representative in Congress District 2", "contest_number" : "303", "total_votes" : "3375", "votes_allowed" : "1", "candidates" : [
+    { "name" : "James R. Langevin", "party_code" : "DEM", "votes" : "1583" }, 
+    { "name" : "Rhue R. Reis", "party_code" : "REP", "votes" : "1409" }, 
+    { "name" : "Jeffrey C. Johnson", "party_code" : "Ind", "votes" : "289" }, 
+    { "name" : "Salvatore G. Caiozzo", "party_code" : "Ind", "votes" : "88" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "6" } ] },
+  { "name" : "Senator in General Assembly District 34", "contest_number" : "337", "total_votes" : "3413", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Elaine J. Morgan", "party_code" : "REP", "votes" : "1907" }, 
+    { "name" : "Catherine Cool Rumsey", "party_code" : "DEM", "votes" : "1504" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "2" } ] },
+  { "name" : "Representative in General Assembly District 31", "contest_number" : "372", "total_votes" : "984", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Julie A. Casimiro", "party_code" : "DEM", "votes" : "534" }, 
+    { "name" : "Michael Paul Marfeo", "party_code" : "REP", "votes" : "450" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "0" } ] },
+  { "name" : "Representative in General Assembly District 39", "contest_number" : "380", "total_votes" : "2369", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Justin Price", "party_code" : "REP", "votes" : "1476" }, 
+    { "name" : "Larry Valencia", "party_code" : "DEM", "votes" : "891" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "2" } ] },
+  { "name" : "Town Moderator Town of Exeter", "contest_number" : "490", "total_votes" : "2714", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Peter V. Lacouture", "party_code" : "DEM", "votes" : "2656" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "58" } ] },
+  { "name" : "Town Clerk Town of Exeter", "contest_number" : "491", "total_votes" : "2763", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Lynn M. Hawkins", "party_code" : "DEM", "votes" : "2710" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "53" } ] },
+  { "name" : "School Committee Town of Exeter", "contest_number" : "492", "total_votes" : "5777", "votes_allowed" : "2", "candidates" : [
+    { "name" : "Aimee M. Gardiner", "party_code" : "Ind", "votes" : "1568" }, 
+    { "name" : "Paul R. McFadden", "party_code" : "REP", "votes" : "1499" }, 
+    { "name" : "Valerie J. Zuercher", "party_code" : "Ind", "votes" : "1451" }, 
+    { "name" : "Michael J. Picillo", "party_code" : "REP", "votes" : "1245" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "14" } ] },
+  { "name" : "Town Council Town of Exeter", "contest_number" : "493", "total_votes" : "13991", "votes_allowed" : "5", "candidates" : [
+    { "name" : "Kevin Phillip McGovern", "party_code" : "Ind", "votes" : "1710" }, 
+    { "name" : "Calvin A. Ellis", "party_code" : "DEM", "votes" : "1588" }, 
+    { "name" : "Daniel W. Patterson", "party_code" : "REP", "votes" : "1549" }, 
+    { "name" : "Francis T. Maher, Jr.", "party_code" : "REP", "votes" : "1525" }, 
+    { "name" : "Raymond A. Morrissey, Jr.", "party_code" : "Ind", "votes" : "1469" }, 
+    { "name" : "Maeyee Lee Barrette", "party_code" : "DEM", "votes" : "1335" }, 
+    { "name" : "David Alan Stukus", "party_code" : "REP", "votes" : "1289" }, 
+    { "name" : "Joseph St. Lawrence, III", "party_code" : "REP", "votes" : "1231" }, 
+    { "name" : "Marvin John Hughes", "party_code" : "DEM", "votes" : "1199" }, 
+    { "name" : "Jonathan J. Riccitelli", "party_code" : "Ind", "votes" : "1074" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "22" } ] },
+  { "name" : "Town Sergeant Town of Exeter", "contest_number" : "494", "total_votes" : "2906", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Richard S. Brown", "party_code" : "REP", "votes" : "2839" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "67" } ] },
+  { "name" : "Town Treasurer Town of Exeter", "contest_number" : "495", "total_votes" : "2689", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Maria Lawler", "party_code" : "DEM", "votes" : "2659" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "30" } ] },
+  { "name" : "Director Of  Public Welfare Town of Exeter", "contest_number" : "496", "total_votes" : "2689", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Christine Heart-Skaggs", "party_code" : "Ind", "votes" : "2670" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "19" } ] },
+  { "name" : "Zoning Inspector Town of Exeter", "contest_number" : "497", "total_votes" : "2816", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Hal Morgan", "party_code" : "REP", "votes" : "2776" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "40" } ] },
+  { "name" : "1. STATE CONSTITUTIONAL APPROVAL", "contest_number" : "635", "total_votes" : "3448", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1879" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1569" } ] },
+  { "name" : "2. AMENDMENT TO THE CONSTITUTION OF THE STATE", "contest_number" : "636", "total_votes" : "3325", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2522" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "803" } ] },
+  { "name" : "3. VETERANS HOME BONDS - $27,000,000", "contest_number" : "638", "total_votes" : "3433", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2717" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "716" } ] },
+  { "name" : "4. LEVERAGING HIGHER EDUCATION TO CREATE JOBS", "contest_number" : "639", "total_votes" : "3383", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1732" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1651" } ] },
+  { "name" : "5. PORT INFRASTRUCTURE BONDS - $70,000,000", "contest_number" : "640", "total_votes" : "3325", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1914" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1411" } ] },
+  { "name" : "6. GREEN ECONOMY BONDS - $35,000,000", "contest_number" : "641", "total_votes" : "3352", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1951" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1401" } ] },
+  { "name" : "7. HOUSING OPPORTUNITY BONDS - $50,000,000", "contest_number" : "642", "total_votes" : "3290", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1925" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1365" } ] },
+  { "name" : "8. Director of Public Welfare Title Change", "contest_number" : "667", "total_votes" : "3285", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2371" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "914" } ] },
+  { "name" : "9. Abolish Animal Shelter Facility Fund", "contest_number" : "668", "total_votes" : "3318", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1799" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1519" } ] },
+  { "name" : "10.  Abolish Transfer Station Facility Fund", "contest_number" : "669", "total_votes" : "3311", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1964" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1347" }
+  ]}
+]}

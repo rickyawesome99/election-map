@@ -1,0 +1,85 @@
+{ "election_name" : "General Election", "election_date" : "November 8, 2016", "last_updated" : "February 27, 2017 03:28 PM", "precinct_count" : "10", "precincts_reporting" : "10", "contests" : [
+  { "name" : "Presidential Electors For:", "contest_number" : "301", "total_votes" : "10665", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Hillary Clinton", "party_code" : "DEM", "votes" : "5771" }, 
+    { "name" : "Donald J. Trump", "party_code" : "REP", "votes" : "4080" }, 
+    { "name" : "Gary Johnson", "party_code" : "Lib", "votes" : "428" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "239" }, 
+    { "name" : "Jill Stein", "party_code" : "Grn", "votes" : "134" }, 
+    { "name" : "&quot;Rocky&quot; Roque  De La Fuente", "party_code" : "AMD", "votes" : "13" } ] },
+  { "name" : "Representative in Congress District 1", "contest_number" : "302", "total_votes" : "9679", "votes_allowed" : "1", "candidates" : [
+    { "name" : "David N. Cicilline", "party_code" : "DEM", "votes" : "5719" }, 
+    { "name" : "Harold Russell Taub", "party_code" : "REP", "votes" : "3938" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "22" } ] },
+  { "name" : "Senator in General Assembly District 10", "contest_number" : "313", "total_votes" : "3717", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Walter S. Felag, Jr.", "party_code" : "DEM", "votes" : "2614" }, 
+    { "name" : "Jarrod E. Hazard", "party_code" : "Ind", "votes" : "1088" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "15" } ] },
+  { "name" : "Senator in General Assembly District 11", "contest_number" : "314", "total_votes" : "2419", "votes_allowed" : "1", "candidates" : [
+    { "name" : "James Arthur Seveney", "party_code" : "DEM", "votes" : "1372" }, 
+    { "name" : "John A. Pagliarini, Jr.", "party_code" : "REP", "votes" : "1039" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "8" } ] },
+  { "name" : "Senator in General Assembly District 32", "contest_number" : "335", "total_votes" : "3480", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Cynthia Armour Coyne", "party_code" : "DEM", "votes" : "1925" }, 
+    { "name" : "James A. Kazounis", "party_code" : "REP", "votes" : "1542" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "13" } ] },
+  { "name" : "Representative in General Assembly District 68", "contest_number" : "409", "total_votes" : "4780", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Kenneth A. Marshall", "party_code" : "DEM", "votes" : "2996" }, 
+    { "name" : "William James Hunt, Jr.", "party_code" : "Lib", "votes" : "1771" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "13" } ] },
+  { "name" : "Representative in General Assembly District 69", "contest_number" : "410", "total_votes" : "4979", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Susan R. Donovan", "party_code" : "DEM", "votes" : "2440" }, 
+    { "name" : "Antonio F. Avila", "party_code" : "REP", "votes" : "1765" }, 
+    { "name" : "Analee A. Berretto", "party_code" : "Lib", "votes" : "767" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "7" } ] },
+  { "name" : "Town Administrator Town of Bristol", "contest_number" : "420", "total_votes" : "9761", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Steven Contente", "party_code" : "Ind", "votes" : "4890" }, 
+    { "name" : "Antonio A. Teixeira", "party_code" : "Ind", "votes" : "4849" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "22" } ] },
+  { "name" : "Town Clerk Town of Bristol", "contest_number" : "421", "total_votes" : "8441", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Louis P. Cirillo", "party_code" : "REP", "votes" : "8327" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "114" } ] },
+  { "name" : "Town Council Town of Bristol", "contest_number" : "422", "total_votes" : "42143", "votes_allowed" : "5", "candidates" : [
+    { "name" : "Timothy Edward Sweeney", "party_code" : "DEM", "votes" : "5628" }, 
+    { "name" : "Andrew T. Tyska", "party_code" : "DEM", "votes" : "5368" }, 
+    { "name" : "Nathan T. Calouro", "party_code" : "DEM", "votes" : "5367" }, 
+    { "name" : "Mary A. Parella", "party_code" : "REP", "votes" : "5185" }, 
+    { "name" : "Edward P. Stuart, Jr.", "party_code" : "DEM", "votes" : "4741" }, 
+    { "name" : "Patrick M. McCarthy", "party_code" : "REP", "votes" : "4251" }, 
+    { "name" : "Aaron John Ley", "party_code" : "DEM", "votes" : "4137" }, 
+    { "name" : "Ann S. Gardner", "party_code" : "Ind", "votes" : "3990" }, 
+    { "name" : "Marco Capaldi", "party_code" : "REP", "votes" : "3353" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "123" } ] },
+  { "name" : "Non-Partisan Regional School Committee Town of Bristol", "contest_number" : "423", "total_votes" : "20758", "votes_allowed" : "3", "candidates" : [
+    { "name" : "Marjorie J. McBride", "party_code" : "NON", "votes" : "4474" }, 
+    { "name" : "Adam M. Ramos", "party_code" : "NON", "votes" : "4077" }, 
+    { "name" : "Brian Reid Bradshaw", "party_code" : "NON", "votes" : "3348" }, 
+    { "name" : "Lisa Raposo LaBollita", "party_code" : "NON", "votes" : "3252" }, 
+    { "name" : "R. Andrew Benn", "party_code" : "NON", "votes" : "2992" }, 
+    { "name" : "Dessie L. Wainwright", "party_code" : "NON", "votes" : "2538" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "77" } ] },
+  { "name" : "1. STATE CONSTITUTIONAL APPROVAL", "contest_number" : "635", "total_votes" : "9821", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "5737" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "4084" } ] },
+  { "name" : "2. AMENDMENT TO THE CONSTITUTION OF THE STATE", "contest_number" : "636", "total_votes" : "9334", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "7431" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1903" } ] },
+  { "name" : "3. VETERANS HOME BONDS - $27,000,000", "contest_number" : "638", "total_votes" : "9760", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "8042" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1718" } ] },
+  { "name" : "4. LEVERAGING HIGHER EDUCATION TO CREATE JOBS", "contest_number" : "639", "total_votes" : "9492", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "5093" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "4399" } ] },
+  { "name" : "5. PORT INFRASTRUCTURE BONDS - $70,000,000", "contest_number" : "640", "total_votes" : "9366", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "5523" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3843" } ] },
+  { "name" : "6. GREEN ECONOMY BONDS - $35,000,000", "contest_number" : "641", "total_votes" : "9495", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "6351" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3144" } ] },
+  { "name" : "7. HOUSING OPPORTUNITY BONDS - $50,000,000", "contest_number" : "642", "total_votes" : "9509", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "5118" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "4391" } ] },
+  { "name" : "8. CAPITAL IMPROVEMENT PROJECTS $17,000,000", "contest_number" : "644", "total_votes" : "9362", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "6460" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2902" }
+  ]}
+]}

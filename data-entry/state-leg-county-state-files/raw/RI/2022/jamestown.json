@@ -1,0 +1,64 @@
+{ "election_name" : "General Election", "election_date" : "November 08, 2022", "last_updated" : "November 22, 2022 02:54 PM", "precinct_count" : "2", "precincts_reporting" : "2", "contests" : [
+  { "name" : "Representative in Congress District 1", "contest_number" : "1", "total_votes" : "3189", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM David N. Cicilline", "party_code" : "DEM", "votes" : "2182" }, 
+    { "name" : "REP Allen R. Waters", "party_code" : "REP", "votes" : "1004" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "3" } ] },
+  { "name" : "Governor", "contest_number" : "3", "total_votes" : "3192", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Daniel J. McKee", "party_code" : "DEM", "votes" : "2101" }, 
+    { "name" : "REP Ashley Marie Kalus", "party_code" : "REP", "votes" : "972" }, 
+    { "name" : "Ind Zachary Baker Hurwitz", "party_code" : "Ind", "votes" : "54" }, 
+    { "name" : "Lib Elijah J. Gizzarelli", "party_code" : "Lib", "votes" : "33" }, 
+    { "name" : "Ind Paul A. Rianna, Jr.", "party_code" : "Ind", "votes" : "22" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "10" } ] },
+  { "name" : "Lieutenant Governor", "contest_number" : "4", "total_votes" : "3156", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Sabina Matos", "party_code" : "DEM", "votes" : "1858" }, 
+    { "name" : "REP Aaron C. Guckian", "party_code" : "REP", "votes" : "1121" }, 
+    { "name" : "Ind Ross K. McCurdy", "party_code" : "Ind", "votes" : "167" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "10" } ] },
+  { "name" : "Secretary of State", "contest_number" : "5", "total_votes" : "3142", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Gregg Amore", "party_code" : "DEM", "votes" : "2133" }, 
+    { "name" : "REP Pat V. Cortellessa", "party_code" : "REP", "votes" : "1007" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "2" } ] },
+  { "name" : "Attorney General", "contest_number" : "6", "total_votes" : "3189", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Peter F. Neronha", "party_code" : "DEM", "votes" : "2447" }, 
+    { "name" : "REP Charles C. Calenda", "party_code" : "REP", "votes" : "741" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "1" } ] },
+  { "name" : "General Treasurer", "contest_number" : "7", "total_votes" : "3134", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM James A. Diossa", "party_code" : "DEM", "votes" : "1932" }, 
+    { "name" : "REP James L. Lathrop", "party_code" : "REP", "votes" : "1199" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "3" } ] },
+  { "name" : "Senator in General Assembly District 13", "contest_number" : "20", "total_votes" : "3148", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Dawn M. Euer", "party_code" : "DEM", "votes" : "2146" }, 
+    { "name" : "REP David A. Quiroa", "party_code" : "REP", "votes" : "993" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "9" } ] },
+  { "name" : "Representative in General Assembly District 74", "contest_number" : "119", "total_votes" : "2471", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Alex S. Finkelman", "party_code" : "DEM", "votes" : "2381" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "90" } ] },
+  { "name" : "Town Moderator Town of Jamestown", "contest_number" : "208", "total_votes" : "2589", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM John Austin Murphy", "party_code" : "DEM", "votes" : "2518" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "71" } ] },
+  { "name" : "Town Council Town of Jamestown", "contest_number" : "209", "total_votes" : "10928", "votes_allowed" : "5", "candidates" : [
+    { "name" : "DEM Nancy A. Beye", "party_code" : "DEM", "votes" : "2189" }, 
+    { "name" : "DEM Mary E. Meagher", "party_code" : "DEM", "votes" : "2150" }, 
+    { "name" : "DEM Michael G. White", "party_code" : "DEM", "votes" : "2114" }, 
+    { "name" : "DEM Erik G. Brine", "party_code" : "DEM", "votes" : "2075" }, 
+    { "name" : "DEM Randall White", "party_code" : "DEM", "votes" : "2064" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "336" } ] },
+  { "name" : "School Committee Town of Jamestown", "contest_number" : "210", "total_votes" : "4292", "votes_allowed" : "2", "candidates" : [
+    { "name" : "DEM Kristine A. LaPierre", "party_code" : "DEM", "votes" : "2122" }, 
+    { "name" : "DEM Christian H. Cowan", "party_code" : "DEM", "votes" : "2070" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "100" } ] },
+  { "name" : "1. URI NARRAGANSETT BAY CAMPUS - $100,000,000", "contest_number" : "346", "total_votes" : "3123", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2223" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "900" } ] },
+  { "name" : "2. RHODE ISLAND SCHOOL BUILDINGS - $250,000,000", "contest_number" : "347", "total_votes" : "3130", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2413" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "717" } ] },
+  { "name" : "3. GREEN ECONOMY BONDS - $50,000,000", "contest_number" : "348", "total_votes" : "3127", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2332" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "795" } ] },
+  { "name" : "4. RI CANNABIS ACT: MUNICIPAL AUTHORITY", "contest_number" : "396", "total_votes" : "3091", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1629" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1462" }
+  ]}
+]}

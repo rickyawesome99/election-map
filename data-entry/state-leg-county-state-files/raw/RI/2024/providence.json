@@ -1,0 +1,140 @@
+{ "election_name" : "General Election", "election_date" : "November 05, 2024", "last_updated" : "November 22, 2024 05:00 PM", "precinct_count" : "83", "precincts_reporting" : "83", "contests" : [
+  { "name" : "Presidential Electors For:", "contest_number" : "1", "total_votes" : "56395", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Kamala D. Harris", "party_code" : "DEM", "votes" : "41481" }, 
+    { "name" : "Donald J. Trump", "party_code" : "REP", "votes" : "12971" }, 
+    { "name" : "Jill Stein", "party_code" : "Grn", "votes" : "599" }, 
+    { "name" : "Claudia De la Cruz", "party_code" : "S&L", "votes" : "468" }, 
+    { "name" : "Robert F. Kennedy, Jr.", "party_code" : "Ken", "votes" : "392" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "323" }, 
+    { "name" : "Chase Oliver", "party_code" : "Lib", "votes" : "139" }, 
+    { "name" : "Robert &quot;Robby&quot; Wells", "party_code" : "Par", "votes" : "22" } ] },
+  { "name" : "Senator in Congress", "contest_number" : "2", "total_votes" : "51663", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Sheldon Whitehouse", "party_code" : "DEM", "votes" : "41185" }, 
+    { "name" : "REP Patricia Morgan", "party_code" : "REP", "votes" : "10189" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "289" } ] },
+  { "name" : "Representative in Congress District 1", "contest_number" : "3", "total_votes" : "27237", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Gabriel Amo", "party_code" : "DEM", "votes" : "22171" }, 
+    { "name" : "REP Allen R. Waters", "party_code" : "REP", "votes" : "3993" }, 
+    { "name" : "Ind C. D. Reynolds", "party_code" : "Ind", "votes" : "919" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "154" } ] },
+  { "name" : "Representative in Congress District 2", "contest_number" : "4", "total_votes" : "23593", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Seth Magaziner", "party_code" : "DEM", "votes" : "18108" }, 
+    { "name" : "REP Steven Corvi", "party_code" : "REP", "votes" : "5317" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "168" } ] },
+  { "name" : "Senator in General Assembly District 1", "contest_number" : "5", "total_votes" : "6050", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Jacob Bissaillon", "party_code" : "DEM", "votes" : "5773" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "277" } ] },
+  { "name" : "Senator in General Assembly District 2", "contest_number" : "6", "total_votes" : "5320", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Ana B. Quezada", "party_code" : "DEM", "votes" : "5096" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "224" } ] },
+  { "name" : "Senator in General Assembly District 3", "contest_number" : "7", "total_votes" : "9339", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Samuel D. Zurier", "party_code" : "DEM", "votes" : "9141" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "198" } ] },
+  { "name" : "Senator in General Assembly District 4", "contest_number" : "8", "total_votes" : "1370", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Dominick J. Ruggerio", "party_code" : "DEM", "votes" : "1280" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "90" } ] },
+  { "name" : "Senator in General Assembly District 5", "contest_number" : "9", "total_votes" : "10099", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Samuel W. Bell", "party_code" : "DEM", "votes" : "7937" }, 
+    { "name" : "REP William D. Connell, Jr.", "party_code" : "REP", "votes" : "2105" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "57" } ] },
+  { "name" : "Senator in General Assembly District 6", "contest_number" : "10", "total_votes" : "6705", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Tiara TyShae Mack", "party_code" : "DEM", "votes" : "6469" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "236" } ] },
+  { "name" : "Senator in General Assembly District 7", "contest_number" : "11", "total_votes" : "4858", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Frank A. Ciccone", "party_code" : "DEM", "votes" : "4643" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "215" } ] },
+  { "name" : "Senator in General Assembly District 15", "contest_number" : "19", "total_votes" : "2245", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Meghan E. Kallman", "party_code" : "DEM", "votes" : "2209" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "36" } ] },
+  { "name" : "Senator in General Assembly District 28", "contest_number" : "32", "total_votes" : "1426", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Lammis J. Vargas", "party_code" : "DEM", "votes" : "1375" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "51" } ] },
+  { "name" : "Representative in General Assembly District 1", "contest_number" : "43", "total_votes" : "3462", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Edith H. Ajello", "party_code" : "DEM", "votes" : "3395" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "67" } ] },
+  { "name" : "Representative in General Assembly District 2", "contest_number" : "44", "total_votes" : "4415", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Christopher R. Blazejewski", "party_code" : "DEM", "votes" : "4298" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "117" } ] },
+  { "name" : "Representative in General Assembly District 3", "contest_number" : "45", "total_votes" : "2852", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Nathan W. Biah", "party_code" : "DEM", "votes" : "2732" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "120" } ] },
+  { "name" : "Representative in General Assembly District 4", "contest_number" : "46", "total_votes" : "6873", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Rebecca M. Kislak", "party_code" : "DEM", "votes" : "6705" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "168" } ] },
+  { "name" : "Representative in General Assembly District 5", "contest_number" : "47", "total_votes" : "3277", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Anthony J. DeSimone", "party_code" : "DEM", "votes" : "3132" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "145" } ] },
+  { "name" : "Representative in General Assembly District 6", "contest_number" : "48", "total_votes" : "3293", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Raymond A. Hull", "party_code" : "DEM", "votes" : "3169" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "124" } ] },
+  { "name" : "Representative in General Assembly District 7", "contest_number" : "49", "total_votes" : "3927", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM David Morales", "party_code" : "DEM", "votes" : "3757" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "170" } ] },
+  { "name" : "Representative in General Assembly District 8", "contest_number" : "50", "total_votes" : "3710", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM John J. Lombardi", "party_code" : "DEM", "votes" : "3615" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "95" } ] },
+  { "name" : "Representative in General Assembly District 9", "contest_number" : "51", "total_votes" : "3023", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Enrique G. Sanchez", "party_code" : "DEM", "votes" : "2911" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "112" } ] },
+  { "name" : "Representative in General Assembly District 10", "contest_number" : "52", "total_votes" : "2820", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Scott A. Slater", "party_code" : "DEM", "votes" : "2698" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "122" } ] },
+  { "name" : "Representative in General Assembly District 11", "contest_number" : "53", "total_votes" : "3160", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Grace Diaz", "party_code" : "DEM", "votes" : "3027" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "133" } ] },
+  { "name" : "Representative in General Assembly District 12", "contest_number" : "54", "total_votes" : "2896", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Jose F. Batista", "party_code" : "DEM", "votes" : "2789" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "107" } ] },
+  { "name" : "Representative in General Assembly District 13", "contest_number" : "55", "total_votes" : "2226", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Ramon A. Perez", "party_code" : "DEM", "votes" : "2096" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "130" } ] },
+  { "name" : "Representative in General Assembly District 14", "contest_number" : "56", "total_votes" : "345", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Charlene Lima", "party_code" : "DEM", "votes" : "328" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "17" } ] },
+  { "name" : "Non-Partisan School Board Providence District 1", "contest_number" : "275", "total_votes" : "11335", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Corey Jones", "party_code" : "NON", "votes" : "7551" }, 
+    { "name" : "Michael L. Jefferson", "party_code" : "NON", "votes" : "1773" }, 
+    { "name" : "Herman Batchelor Brewster", "party_code" : "NON", "votes" : "1747" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "264" } ] },
+  { "name" : "Non-Partisan School Board Providence District 2", "contest_number" : "276", "total_votes" : "9365", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Michelle Lee Fontes", "party_code" : "NON", "votes" : "3098" }, 
+    { "name" : "Kobi Jason Dennis", "party_code" : "NON", "votes" : "2579" }, 
+    { "name" : "Andrew Grover", "party_code" : "NON", "votes" : "1778" }, 
+    { "name" : "Toni D. Akin", "party_code" : "NON", "votes" : "1078" }, 
+    { "name" : "Christopher Ireland", "party_code" : "NON", "votes" : "616" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "216" } ] },
+  { "name" : "Non-Partisan School Board Providence District 3", "contest_number" : "277", "total_votes" : "6615", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Heidi Silverio", "party_code" : "NON", "votes" : "2999" }, 
+    { "name" : "Jenny G. Mercado", "party_code" : "NON", "votes" : "2268" }, 
+    { "name" : "Jorge Porras", "party_code" : "NON", "votes" : "1193" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "155" } ] },
+  { "name" : "Non-Partisan School Board Providence District 4", "contest_number" : "278", "total_votes" : "7429", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Mireya A. Mendoza", "party_code" : "NON", "votes" : "2745" }, 
+    { "name" : "David B. Talan", "party_code" : "NON", "votes" : "2093" }, 
+    { "name" : "Night Jean Muhingabo", "party_code" : "NON", "votes" : "1669" }, 
+    { "name" : "Michael Nina", "party_code" : "NON", "votes" : "811" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "111" } ] },
+  { "name" : "Non-Partisan School Board Providence District 5", "contest_number" : "279", "total_votes" : "7863", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Tyrelle J. Stephens", "party_code" : "NON", "votes" : "5742" }, 
+    { "name" : "DeNeil Jones", "party_code" : "NON", "votes" : "1936" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "185" } ] },
+  { "name" : "1. CONSTITUTIONAL CONVENTION", "contest_number" : "328", "total_votes" : "49017", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "25454" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "23563" } ] },
+  { "name" : "2. HIGHER EDUCATION FACILITIES - $160,500,000", "contest_number" : "329", "total_votes" : "49585", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "38989" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "10596" } ] },
+  { "name" : "3. HOUSING AND COMMUNITY OPPORTUNITY - $120,000,000", "contest_number" : "330", "total_votes" : "48618", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "42998" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "5620" } ] },
+  { "name" : "4. GREEN ECONOMY BONDS - $53,000,000", "contest_number" : "331", "total_votes" : "48139", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "40616" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "7523" } ] },
+  { "name" : "5. CULTURAL ARTS AND ECONOMY GRANT PROGRAM - $10,000,000", "contest_number" : "332", "total_votes" : "48230", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "38775" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "9455" } ] },
+  { "name" : "6. SCHOOL FACILITY UPGRADES $400,000,000", "contest_number" : "419", "total_votes" : "47453", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "41752" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "5701" }
+  ]}
+]}

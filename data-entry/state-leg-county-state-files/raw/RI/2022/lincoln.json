@@ -1,0 +1,108 @@
+{ "election_name" : "General Election", "election_date" : "November 08, 2022", "last_updated" : "November 22, 2022 02:54 PM", "precinct_count" : "11", "precincts_reporting" : "11", "contests" : [
+  { "name" : "Representative in Congress District 1", "contest_number" : "1", "total_votes" : "9106", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM David N. Cicilline", "party_code" : "DEM", "votes" : "4931" }, 
+    { "name" : "REP Allen R. Waters", "party_code" : "REP", "votes" : "4155" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "20" } ] },
+  { "name" : "Governor", "contest_number" : "3", "total_votes" : "9155", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Daniel J. McKee", "party_code" : "DEM", "votes" : "4979" }, 
+    { "name" : "REP Ashley Marie Kalus", "party_code" : "REP", "votes" : "3894" }, 
+    { "name" : "Ind Zachary Baker Hurwitz", "party_code" : "Ind", "votes" : "106" }, 
+    { "name" : "Ind Paul A. Rianna, Jr.", "party_code" : "Ind", "votes" : "84" }, 
+    { "name" : "Lib Elijah J. Gizzarelli", "party_code" : "Lib", "votes" : "65" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "27" } ] },
+  { "name" : "Lieutenant Governor", "contest_number" : "4", "total_votes" : "9070", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Aaron C. Guckian", "party_code" : "REP", "votes" : "4435" }, 
+    { "name" : "DEM Sabina Matos", "party_code" : "DEM", "votes" : "4006" }, 
+    { "name" : "Ind Ross K. McCurdy", "party_code" : "Ind", "votes" : "615" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "14" } ] },
+  { "name" : "Secretary of State", "contest_number" : "5", "total_votes" : "8998", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Gregg Amore", "party_code" : "DEM", "votes" : "4833" }, 
+    { "name" : "REP Pat V. Cortellessa", "party_code" : "REP", "votes" : "4152" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "13" } ] },
+  { "name" : "Attorney General", "contest_number" : "6", "total_votes" : "9031", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Peter F. Neronha", "party_code" : "DEM", "votes" : "5149" }, 
+    { "name" : "REP Charles C. Calenda", "party_code" : "REP", "votes" : "3870" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "12" } ] },
+  { "name" : "General Treasurer", "contest_number" : "7", "total_votes" : "9023", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP James L. Lathrop", "party_code" : "REP", "votes" : "4679" }, 
+    { "name" : "DEM James A. Diossa", "party_code" : "DEM", "votes" : "4321" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "23" } ] },
+  { "name" : "Senator in General Assembly District 17", "contest_number" : "24", "total_votes" : "7797", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Thomas J. Paolino", "party_code" : "REP", "votes" : "3346" }, 
+    { "name" : "Ind John W. Lyle, Jr.", "party_code" : "Ind", "votes" : "2703" }, 
+    { "name" : "DEM Cameron Joseph Deutsch", "party_code" : "DEM", "votes" : "1738" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "10" } ] },
+  { "name" : "Senator in General Assembly District 19", "contest_number" : "26", "total_votes" : "860", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Ryan W. Pearson", "party_code" : "DEM", "votes" : "526" }, 
+    { "name" : "REP Dionne Marie Larson", "party_code" : "REP", "votes" : "330" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "4" } ] },
+  { "name" : "Senator in General Assembly District 22", "contest_number" : "29", "total_votes" : "458", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM David P. Tikoian", "party_code" : "DEM", "votes" : "236" }, 
+    { "name" : "REP Paul M. Santucci", "party_code" : "REP", "votes" : "222" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "0" } ] },
+  { "name" : "Representative in General Assembly District 44", "contest_number" : "89", "total_votes" : "1843", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Gregory J. Costantino", "party_code" : "DEM", "votes" : "1023" }, 
+    { "name" : "REP Peter Anthony Trementozzi", "party_code" : "REP", "votes" : "817" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "3" } ] },
+  { "name" : "Representative in General Assembly District 45", "contest_number" : "90", "total_votes" : "1652", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Mia A. Ackerman", "party_code" : "DEM", "votes" : "933" }, 
+    { "name" : "REP Thomas Alexander Rando", "party_code" : "REP", "votes" : "716" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "3" } ] },
+  { "name" : "Representative in General Assembly District 46", "contest_number" : "91", "total_votes" : "5446", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Mary Ann Shallcross Smith", "party_code" : "DEM", "votes" : "3312" }, 
+    { "name" : "Ind Angelo Kapsimalis", "party_code" : "Ind", "votes" : "2101" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "33" } ] },
+  { "name" : "Town Administrator Town of Lincoln", "contest_number" : "220", "total_votes" : "9045", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Ind Philip G. Gould", "party_code" : "Ind", "votes" : "6880" }, 
+    { "name" : "REP John J. Cullen", "party_code" : "REP", "votes" : "2115" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "50" } ] },
+  { "name" : "Town Council Lincoln District 1", "contest_number" : "221", "total_votes" : "1751", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Ind Arthur Silvio Russo, Jr.", "party_code" : "Ind", "votes" : "1123" }, 
+    { "name" : "DEM Lucas H. Reynolds", "party_code" : "DEM", "votes" : "617" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "11" } ] },
+  { "name" : "Town Council Lincoln District 2", "contest_number" : "222", "total_votes" : "1771", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Ind Bruce J. Ogni", "party_code" : "Ind", "votes" : "904" }, 
+    { "name" : "DEM Bonnie S. Taylor", "party_code" : "DEM", "votes" : "402" }, 
+    { "name" : "Ind John Barr, II", "party_code" : "Ind", "votes" : "285" }, 
+    { "name" : "Ind David A. Hart", "party_code" : "Ind", "votes" : "173" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "7" } ] },
+  { "name" : "Town Council Lincoln District 3", "contest_number" : "223", "total_votes" : "1907", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Ind Keith E. Macksoud", "party_code" : "Ind", "votes" : "1858" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "49" } ] },
+  { "name" : "Town Council Lincoln District 4", "contest_number" : "224", "total_votes" : "1609", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Pamela M. Azar", "party_code" : "DEM", "votes" : "1500" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "109" } ] },
+  { "name" : "Town Council Lincoln District 5", "contest_number" : "225", "total_votes" : "1096", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Kenneth G. Pichette", "party_code" : "REP", "votes" : "1049" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "47" } ] },
+  { "name" : "Non-Partisan School Committee Lincoln District 1", "contest_number" : "226", "total_votes" : "1425", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Mario Carreno", "party_code" : "NON", "votes" : "1384" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "41" } ] },
+  { "name" : "Non-Partisan School Committee Lincoln District 3", "contest_number" : "227", "total_votes" : "1755", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Cheryl D. Derhagopian", "party_code" : "NON", "votes" : "1711" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "44" } ] },
+  { "name" : "Non-Partisan School Committee Lincoln District 5", "contest_number" : "228", "total_votes" : "136", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "136" } ] },
+  { "name" : "Water Commissioner Lincoln District 1", "contest_number" : "229", "total_votes" : "1584", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Abigail B. Altabef", "party_code" : "DEM", "votes" : "871" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "713" } ] },
+  { "name" : "Water Commissioner Lincoln District 3", "contest_number" : "230", "total_votes" : "1842", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Ind Edward F. Fox", "party_code" : "Ind", "votes" : "1785" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "57" } ] },
+  { "name" : "Water Commissioner Lincoln District 5", "contest_number" : "231", "total_votes" : "1084", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Ind Louis S. Long", "party_code" : "Ind", "votes" : "1072" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "12" } ] },
+  { "name" : "1. URI NARRAGANSETT BAY CAMPUS - $100,000,000", "contest_number" : "346", "total_votes" : "8920", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "4990" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3930" } ] },
+  { "name" : "2. RHODE ISLAND SCHOOL BUILDINGS - $250,000,000", "contest_number" : "347", "total_votes" : "8955", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "6452" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2503" } ] },
+  { "name" : "3. GREEN ECONOMY BONDS - $50,000,000", "contest_number" : "348", "total_votes" : "8915", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "5811" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3104" } ] },
+  { "name" : "4. CANNABIS LICENSES IN LINCOLN", "contest_number" : "398", "total_votes" : "8758", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "4441" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "4317" }
+  ]}
+]}

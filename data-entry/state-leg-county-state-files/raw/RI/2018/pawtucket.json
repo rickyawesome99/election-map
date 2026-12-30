@@ -1,0 +1,146 @@
+{ "election_name" : "General Election", "election_date" : "November 6, 2018", "last_updated" : "November 19, 2018 03:04 PM", "precinct_count" : "31", "precincts_reporting" : "31", "contests" : [
+  { "name" : "Senator in Congress", "contest_number" : "301", "total_votes" : "17031", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Sheldon Whitehouse", "party_code" : "DEM", "votes" : "12710" }, 
+    { "name" : "Robert G. Flanders, Jr.", "party_code" : "REP", "votes" : "4273" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "48" } ] },
+  { "name" : "Representative in Congress District 1", "contest_number" : "302", "total_votes" : "16918", "votes_allowed" : "1", "candidates" : [
+    { "name" : "David N. Cicilline", "party_code" : "DEM", "votes" : "12682" }, 
+    { "name" : "Patrick J. Donovan", "party_code" : "REP", "votes" : "4182" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "54" } ] },
+  { "name" : "Governor", "contest_number" : "304", "total_votes" : "17051", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Gina M. Raimondo", "party_code" : "DEM", "votes" : "11087" }, 
+    { "name" : "Allan W. Fung", "party_code" : "REP", "votes" : "3940" }, 
+    { "name" : "Joseph A. Trillo", "party_code" : "Ind", "votes" : "752" }, 
+    { "name" : "Luis Daniel Munoz", "party_code" : "Ind", "votes" : "530" }, 
+    { "name" : "William H. Gilbert", "party_code" : "MOD", "votes" : "460" }, 
+    { "name" : "Anne Armstrong", "party_code" : "Com", "votes" : "228" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "54" } ] },
+  { "name" : "Lieutenant Governor", "contest_number" : "305", "total_votes" : "16681", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Daniel J. McKee", "party_code" : "DEM", "votes" : "12290" }, 
+    { "name" : "Paul E. Pence", "party_code" : "REP", "votes" : "3053" }, 
+    { "name" : "Joel J. Hellmann", "party_code" : "MOD", "votes" : "469" }, 
+    { "name" : "Jonathan J. Riccitelli", "party_code" : "Ind", "votes" : "395" }, 
+    { "name" : "Ross K. McCurdy", "party_code" : "Ind", "votes" : "355" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "119" } ] },
+  { "name" : "Secretary of State", "contest_number" : "306", "total_votes" : "16615", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Nellie M. Gorbea", "party_code" : "DEM", "votes" : "13077" }, 
+    { "name" : "Pat V. Cortellessa", "party_code" : "REP", "votes" : "3509" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "29" } ] },
+  { "name" : "Attorney General", "contest_number" : "307", "total_votes" : "16074", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Peter F. Neronha", "party_code" : "DEM", "votes" : "13426" }, 
+    { "name" : "Alan Gordon", "party_code" : "Com", "votes" : "2521" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "127" } ] },
+  { "name" : "General Treasurer", "contest_number" : "308", "total_votes" : "16466", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Seth Magaziner", "party_code" : "DEM", "votes" : "12624" }, 
+    { "name" : "Michael G. Riley", "party_code" : "REP", "votes" : "3812" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "30" } ] },
+  { "name" : "Senator in General Assembly District 8", "contest_number" : "316", "total_votes" : "6478", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Sandra C. Cano", "party_code" : "DEM", "votes" : "4707" }, 
+    { "name" : "Richard R. Karsulavitch", "party_code" : "REP", "votes" : "1752" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "19" } ] },
+  { "name" : "Senator in General Assembly District 15", "contest_number" : "323", "total_votes" : "5299", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Donna M. Nesselbush", "party_code" : "DEM", "votes" : "5138" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "161" } ] },
+  { "name" : "Senator in General Assembly District 16", "contest_number" : "324", "total_votes" : "1181", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Elizabeth A. Crowley", "party_code" : "DEM", "votes" : "1162" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "19" } ] },
+  { "name" : "Senator in General Assembly District 18", "contest_number" : "326", "total_votes" : "3107", "votes_allowed" : "1", "candidates" : [
+    { "name" : "William J. Conley, Jr.", "party_code" : "DEM", "votes" : "2215" }, 
+    { "name" : "Jack R. Peters", "party_code" : "Ind", "votes" : "880" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "12" } ] },
+  { "name" : "Representative in General Assembly District 46", "contest_number" : "392", "total_votes" : "224", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Mary Ann Shallcross Smith", "party_code" : "DEM", "votes" : "150" }, 
+    { "name" : "John W. Lyle, Jr.", "party_code" : "REP", "votes" : "46" }, 
+    { "name" : "John J. Cullen", "party_code" : "Ind", "votes" : "27" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "1" } ] },
+  { "name" : "Representative in General Assembly District 58", "contest_number" : "404", "total_votes" : "2532", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Carlos Eduardo Tobon", "party_code" : "DEM", "votes" : "2451" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "81" } ] },
+  { "name" : "Representative in General Assembly District 59", "contest_number" : "405", "total_votes" : "3063", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Jean Philippe Barros", "party_code" : "DEM", "votes" : "2989" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "74" } ] },
+  { "name" : "Representative in General Assembly District 60", "contest_number" : "406", "total_votes" : "2448", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Karen Alzate", "party_code" : "DEM", "votes" : "2368" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "80" } ] },
+  { "name" : "Representative in General Assembly District 61", "contest_number" : "407", "total_votes" : "3845", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Raymond H. Johnston, Jr.", "party_code" : "DEM", "votes" : "2646" }, 
+    { "name" : "Nathan T. Luciano", "party_code" : "REP", "votes" : "1184" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "15" } ] },
+  { "name" : "Representative in General Assembly District 62", "contest_number" : "408", "total_votes" : "3213", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Mary Duffy Messier", "party_code" : "DEM", "votes" : "3115" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "98" } ] },
+  { "name" : "Mayor CITY OF PAWTUCKET", "contest_number" : "578", "total_votes" : "16570", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Donald R. Grebien", "party_code" : "DEM", "votes" : "11721" }, 
+    { "name" : "David F. Norton", "party_code" : "HBS", "votes" : "4737" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "112" } ] },
+  { "name" : "Council At-Large CITY OF PAWTUCKET", "contest_number" : "579", "total_votes" : "34072", "votes_allowed" : "3", "candidates" : [
+    { "name" : "Michael Anthony Araujo", "party_code" : "DEM", "votes" : "9175" }, 
+    { "name" : "Elena Vasquez", "party_code" : "DEM", "votes" : "8680" }, 
+    { "name" : "Albert Joseph Vitali, Jr.", "party_code" : "DEM", "votes" : "7254" }, 
+    { "name" : "Melissa L. DaRosa", "party_code" : "Ind", "votes" : "4890" }, 
+    { "name" : "Rodney A. Barber", "party_code" : "Ind", "votes" : "3813" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "260" } ] },
+  { "name" : "Council Pawtucket District 1", "contest_number" : "580", "total_votes" : "2264", "votes_allowed" : "1", "candidates" : [
+    { "name" : "David P. Moran", "party_code" : "DEM", "votes" : "2187" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "77" } ] },
+  { "name" : "Council Pawtucket District 2", "contest_number" : "581", "total_votes" : "2412", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Mark J. Wildenhain", "party_code" : "DEM", "votes" : "2351" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "61" } ] },
+  { "name" : "Council Pawtucket District 3", "contest_number" : "582", "total_votes" : "2782", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Terrence E. Mercer", "party_code" : "DEM", "votes" : "2712" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "70" } ] },
+  { "name" : "Council Pawtucket District 4", "contest_number" : "583", "total_votes" : "2608", "votes_allowed" : "1", "candidates" : [
+    { "name" : "John J. Barry, III", "party_code" : "DEM", "votes" : "1985" }, 
+    { "name" : "Pamela J. Braman", "party_code" : "Ind", "votes" : "613" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "10" } ] },
+  { "name" : "Council Pawtucket District 5", "contest_number" : "584", "total_votes" : "1962", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Meghan E. Kallman", "party_code" : "DEM", "votes" : "1913" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "49" } ] },
+  { "name" : "Council Pawtucket District 6", "contest_number" : "585", "total_votes" : "2426", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Timothy P. Rudd, Jr.", "party_code" : "DEM", "votes" : "2368" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "58" } ] },
+  { "name" : "School Committee CITY OF PAWTUCKET", "contest_number" : "586", "total_votes" : "64491", "votes_allowed" : "7", "candidates" : [
+    { "name" : "Joanne M. Bonollo", "party_code" : "DEM", "votes" : "9573" }, 
+    { "name" : "Kimberly A. Grant", "party_code" : "DEM", "votes" : "9204" }, 
+    { "name" : "Erin Dube", "party_code" : "DEM", "votes" : "8515" }, 
+    { "name" : "Roberto H. Moreno", "party_code" : "DEM", "votes" : "8193" }, 
+    { "name" : "Gerard A. Charbonneau", "party_code" : "DEM", "votes" : "8028" }, 
+    { "name" : "Joseph C. Knight", "party_code" : "DEM", "votes" : "7754" }, 
+    { "name" : "Stephen O. Larbi", "party_code" : "DEM", "votes" : "7467" }, 
+    { "name" : "Jorge A. Gil", "party_code" : "Ind", "votes" : "5239" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "518" } ] },
+  { "name" : "1. RHODE ISLAND SCHOOL BUILDINGS - $250,000,000", "contest_number" : "656", "total_votes" : "15907", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "13612" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2295" } ] },
+  { "name" : "2. HIGHER EDUCATION FACILITIES - $70,000,000", "contest_number" : "657", "total_votes" : "15851", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "10743" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "5108" } ] },
+  { "name" : "3. GREEN ECONOMY AND CLEAN WATER - $47,300,000", "contest_number" : "658", "total_votes" : "15810", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "13434" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2376" } ] },
+  { "name" : "4. CONSTRUCTION, RENOVATION AND EQUIPPING OF PUBLIC", "contest_number" : "712", "total_votes" : "16322", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "13857" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2465" } ] },
+  { "name" : "5. RENOVATION AND RECONSTRUCTION OF PUBLIC RECREATION", "contest_number" : "713", "total_votes" : "16200", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "12124" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "4076" } ] },
+  { "name" : "6. CONSTRUCTION, REPAIR AND REHABILITATION OF STREETS", "contest_number" : "714", "total_votes" : "16296", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "14274" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2022" } ] },
+  { "name" : "7. RENOVATION AND IMPROVEMENT OF PUBLIC BUILDINGS", "contest_number" : "715", "total_votes" : "15528", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "10689" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "4839" } ] },
+  { "name" : "8. REPAVING OF CITY STREETS $5,000,000 BONDS AND NOTES", "contest_number" : "716", "total_votes" : "15681", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "13776" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1905" } ] },
+  { "name" : "9. CONSTRUCTION AND RECONSTRUCTION OF SEWER AND", "contest_number" : "717", "total_votes" : "15642", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "13429" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2213" } ] },
+  { "name" : "10. IMPROVEMENT AND REPLACEMENT OF TRAFFIC CONTROL", "contest_number" : "718", "total_votes" : "15432", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "10033" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "5399" } ] },
+  { "name" : "11. RECONSTRUCTION OF BRIDGES $1,000,000 BONDS AND", "contest_number" : "719", "total_votes" : "15703", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "13570" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2133" }
+  ]}
+]}

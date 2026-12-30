@@ -1,0 +1,116 @@
+{ "election_name" : "General Election", "election_date" : "November 3, 2020", "last_updated" : "November 24, 2020 02:34 PM", "precinct_count" : "32", "precincts_reporting" : "32", "contests" : [
+  { "name" : "Presidential Electors For:", "contest_number" : "301", "total_votes" : "25788", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Joseph R. Biden", "party_code" : "DEM", "votes" : "18053" }, 
+    { "name" : "Donald J. Trump", "party_code" : "REP", "votes" : "7257" }, 
+    { "name" : "Jo Jorgensen", "party_code" : "Lib", "votes" : "188" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "121" }, 
+    { "name" : "Gloria La Riva", "party_code" : "S&L", "votes" : "68" }, 
+    { "name" : "Roque &quot;Rocky&quot; De La Fuente", "party_code" : "All", "votes" : "52" }, 
+    { "name" : "Brian Carroll", "party_code" : "AS", "votes" : "49" } ] },
+  { "name" : "Senator in Congress", "contest_number" : "302", "total_votes" : "23616", "votes_allowed" : "1", "candidates" : [
+    { "name" : "John F. Reed", "party_code" : "DEM", "votes" : "18166" }, 
+    { "name" : "Allen R. Waters", "party_code" : "REP", "votes" : "5375" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "75" } ] },
+  { "name" : "Representative in Congress District 1", "contest_number" : "303", "total_votes" : "23969", "votes_allowed" : "1", "candidates" : [
+    { "name" : "David N. Cicilline", "party_code" : "DEM", "votes" : "18591" }, 
+    { "name" : "Frederick Wysocki", "party_code" : "Ind", "votes" : "2811" }, 
+    { "name" : "Jeffrey Edward Lemire", "party_code" : "Ind", "votes" : "2443" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "124" } ] },
+  { "name" : "Senator in General Assembly District 8", "contest_number" : "312", "total_votes" : "9251", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Sandra C. Cano", "party_code" : "DEM", "votes" : "6610" }, 
+    { "name" : "Richard R. Karsulavitch", "party_code" : "REP", "votes" : "2610" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "31" } ] },
+  { "name" : "Senator in General Assembly District 15", "contest_number" : "319", "total_votes" : "7466", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Meghan E. Kallman", "party_code" : "DEM", "votes" : "7233" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "233" } ] },
+  { "name" : "Senator in General Assembly District 16", "contest_number" : "320", "total_votes" : "1594", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Jonathon Acosta", "party_code" : "DEM", "votes" : "1540" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "54" } ] },
+  { "name" : "Senator in General Assembly District 18", "contest_number" : "322", "total_votes" : "3850", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Cynthia M. Mendes", "party_code" : "DEM", "votes" : "3703" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "147" } ] },
+  { "name" : "Representative in General Assembly District 46", "contest_number" : "388", "total_votes" : "347", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Mary Ann Shallcross Smith", "party_code" : "DEM", "votes" : "216" }, 
+    { "name" : "John W. Lyle, Jr.", "party_code" : "Ind", "votes" : "70" }, 
+    { "name" : "John J. Cullen", "party_code" : "REP", "votes" : "59" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "2" } ] },
+  { "name" : "Representative in General Assembly District 58", "contest_number" : "400", "total_votes" : "3615", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Carlos Eduardo Tobon", "party_code" : "DEM", "votes" : "3497" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "118" } ] },
+  { "name" : "Representative in General Assembly District 59", "contest_number" : "401", "total_votes" : "4241", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Jean Philippe Barros", "party_code" : "DEM", "votes" : "4142" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "99" } ] },
+  { "name" : "Representative in General Assembly District 60", "contest_number" : "402", "total_votes" : "3625", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Karen Alzate", "party_code" : "DEM", "votes" : "3511" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "114" } ] },
+  { "name" : "Representative in General Assembly District 61", "contest_number" : "403", "total_votes" : "5485", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Leonela Felix", "party_code" : "DEM", "votes" : "3500" }, 
+    { "name" : "Robert O. Wheeler, III", "party_code" : "REP", "votes" : "1973" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "12" } ] },
+  { "name" : "Representative in General Assembly District 62", "contest_number" : "404", "total_votes" : "4609", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Mary Duffy Messier", "party_code" : "DEM", "votes" : "4451" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "158" } ] },
+  { "name" : "Mayor CITY OF PAWTUCKET", "contest_number" : "565", "total_votes" : "22128", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Donald R. Grebien", "party_code" : "DEM", "votes" : "21078" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "1050" } ] },
+  { "name" : "Council At - Large CITY OF PAWTUCKET", "contest_number" : "566", "total_votes" : "42683", "votes_allowed" : "3", "candidates" : [
+    { "name" : "Melissa L. DaRosa", "party_code" : "DEM", "votes" : "14564" }, 
+    { "name" : "Michael A. Araujo", "party_code" : "DEM", "votes" : "14250" }, 
+    { "name" : "Elena Vasquez", "party_code" : "DEM", "votes" : "12910" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "959" } ] },
+  { "name" : "Council District 1 Pawtucket", "contest_number" : "567", "total_votes" : "3419", "votes_allowed" : "1", "candidates" : [
+    { "name" : "David P. Moran", "party_code" : "DEM", "votes" : "3291" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "128" } ] },
+  { "name" : "Council District 2 Pawtucket", "contest_number" : "568", "total_votes" : "4111", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Mark J. Wildenhain", "party_code" : "DEM", "votes" : "2942" }, 
+    { "name" : "Nathan T. Luciano", "party_code" : "REP", "votes" : "1158" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "11" } ] },
+  { "name" : "Council District 3 Pawtucket", "contest_number" : "569", "total_votes" : "4080", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Terrence E. Mercer", "party_code" : "DEM", "votes" : "3968" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "112" } ] },
+  { "name" : "Council District 4 Pawtucket", "contest_number" : "570", "total_votes" : "3765", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Alexis C. Schuette", "party_code" : "DEM", "votes" : "2578" }, 
+    { "name" : "Joseph C. Flanagan", "party_code" : "Ind", "votes" : "1169" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "18" } ] },
+  { "name" : "Council District 5 Pawtucket", "contest_number" : "571", "total_votes" : "2792", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Ama Mensah Amponsah", "party_code" : "DEM", "votes" : "2710" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "82" } ] },
+  { "name" : "Council District 6 Pawtucket", "contest_number" : "572", "total_votes" : "3624", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Timothy P. Rudd, Jr.", "party_code" : "DEM", "votes" : "3521" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "103" } ] },
+  { "name" : "School Committee CITY OF PAWTUCKET", "contest_number" : "573", "total_votes" : "85113", "votes_allowed" : "7", "candidates" : [
+    { "name" : "Kimberly A. Grant", "party_code" : "DEM", "votes" : "12794" }, 
+    { "name" : "Joanne M. Bonollo", "party_code" : "DEM", "votes" : "12558" }, 
+    { "name" : "Erin Dube", "party_code" : "DEM", "votes" : "11331" }, 
+    { "name" : "Roberto H. Moreno", "party_code" : "DEM", "votes" : "10711" }, 
+    { "name" : "Gerard A. Charbonneau", "party_code" : "DEM", "votes" : "10372" }, 
+    { "name" : "Joseph C. Knight", "party_code" : "DEM", "votes" : "9989" }, 
+    { "name" : "Stephen O. Larbi", "party_code" : "DEM", "votes" : "9565" }, 
+    { "name" : "Rodney A. Barber", "party_code" : "Ind", "votes" : "7051" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "742" } ] },
+  { "name" : "1. CHANGING THE OFFICIAL NAME OF THE STATE", "contest_number" : "624", "total_votes" : "21780", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "14070" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "7710" } ] },
+  { "name" : "2. IMPROVEMENT AND REPLACEMENT OF TRAFFIC CONTROL DEVICE", "contest_number" : "686", "total_votes" : "23619", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "15446" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "8173" } ] },
+  { "name" : "3. RENOVATION AND IMPROVEMENT OF PUBLIC BUILDINGS", "contest_number" : "687", "total_votes" : "23598", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "18093" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "5505" } ] },
+  { "name" : "4. REPAVING OF STREETS $3,000,000 BONDS AND NOTES", "contest_number" : "688", "total_votes" : "23749", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "21230" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2519" } ] },
+  { "name" : "5. CONSTRUCTION AND RECONSTRUCTION OF SIDEWALKS", "contest_number" : "689", "total_votes" : "22601", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "19010" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3591" } ] },
+  { "name" : "6. CONSTRUCTION AND RECONSTRUCTION OF SEWER AND SANITAT", "contest_number" : "690", "total_votes" : "22596", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "20050" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2546" } ] },
+  { "name" : "7. RENOVATION AND RECONSTRUCTION OF PUBLIC RECREATION FA", "contest_number" : "691", "total_votes" : "22410", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "17685" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "4725" } ] },
+  { "name" : "8. AMENDMENT TO THE PAWTUCKET HOME RULE CHARTER", "contest_number" : "692", "total_votes" : "21622", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "14440" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "7182" }
+  ]}
+]}

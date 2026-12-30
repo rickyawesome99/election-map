@@ -1,0 +1,99 @@
+{ "election_name" : "General Election", "election_date" : "November 6, 2018", "last_updated" : "November 19, 2018 03:04 PM", "precinct_count" : "16", "precincts_reporting" : "16", "contests" : [
+  { "name" : "Senator in Congress", "contest_number" : "301", "total_votes" : "12160", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Sheldon Whitehouse", "party_code" : "DEM", "votes" : "7186" }, 
+    { "name" : "Robert G. Flanders, Jr.", "party_code" : "REP", "votes" : "4946" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "28" } ] },
+  { "name" : "Representative in Congress District 1", "contest_number" : "302", "total_votes" : "12053", "votes_allowed" : "1", "candidates" : [
+    { "name" : "David N. Cicilline", "party_code" : "DEM", "votes" : "7406" }, 
+    { "name" : "Patrick J. Donovan", "party_code" : "REP", "votes" : "4617" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "30" } ] },
+  { "name" : "Governor", "contest_number" : "304", "total_votes" : "12158", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Gina M. Raimondo", "party_code" : "DEM", "votes" : "5708" }, 
+    { "name" : "Allan W. Fung", "party_code" : "REP", "votes" : "5129" }, 
+    { "name" : "Joseph A. Trillo", "party_code" : "Ind", "votes" : "643" }, 
+    { "name" : "William H. Gilbert", "party_code" : "MOD", "votes" : "296" }, 
+    { "name" : "Luis Daniel Munoz", "party_code" : "Ind", "votes" : "217" }, 
+    { "name" : "Anne Armstrong", "party_code" : "Com", "votes" : "127" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "38" } ] },
+  { "name" : "Lieutenant Governor", "contest_number" : "305", "total_votes" : "11946", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Daniel J. McKee", "party_code" : "DEM", "votes" : "7526" }, 
+    { "name" : "Paul E. Pence", "party_code" : "REP", "votes" : "3281" }, 
+    { "name" : "Jonathan J. Riccitelli", "party_code" : "Ind", "votes" : "525" }, 
+    { "name" : "Joel J. Hellmann", "party_code" : "MOD", "votes" : "288" }, 
+    { "name" : "Ross K. McCurdy", "party_code" : "Ind", "votes" : "260" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "66" } ] },
+  { "name" : "Secretary of State", "contest_number" : "306", "total_votes" : "11932", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Nellie M. Gorbea", "party_code" : "DEM", "votes" : "7865" }, 
+    { "name" : "Pat V. Cortellessa", "party_code" : "REP", "votes" : "4049" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "18" } ] },
+  { "name" : "Attorney General", "contest_number" : "307", "total_votes" : "11278", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Peter F. Neronha", "party_code" : "DEM", "votes" : "9151" }, 
+    { "name" : "Alan Gordon", "party_code" : "Com", "votes" : "2020" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "107" } ] },
+  { "name" : "General Treasurer", "contest_number" : "308", "total_votes" : "11907", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Seth Magaziner", "party_code" : "DEM", "votes" : "7797" }, 
+    { "name" : "Michael G. Riley", "party_code" : "REP", "votes" : "4097" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "13" } ] },
+  { "name" : "Senator in General Assembly District 4", "contest_number" : "312", "total_votes" : "5003", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Dominick J. Ruggerio", "party_code" : "DEM", "votes" : "4798" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "205" } ] },
+  { "name" : "Senator in General Assembly District 7", "contest_number" : "315", "total_votes" : "1467", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Frank A. Ciccone, III", "party_code" : "DEM", "votes" : "1410" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "57" } ] },
+  { "name" : "Senator in General Assembly District 15", "contest_number" : "323", "total_votes" : "496", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Donna M. Nesselbush", "party_code" : "DEM", "votes" : "476" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "20" } ] },
+  { "name" : "Senator in General Assembly District 17", "contest_number" : "325", "total_votes" : "1360", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Dennis Lavallee", "party_code" : "DEM", "votes" : "821" }, 
+    { "name" : "Thomas J. Paolino", "party_code" : "REP", "votes" : "538" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "1" } ] },
+  { "name" : "Senator in General Assembly District 22", "contest_number" : "330", "total_votes" : "2159", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Stephen R. Archambault", "party_code" : "DEM", "votes" : "1453" }, 
+    { "name" : "Gregory James Tocco", "party_code" : "REP", "votes" : "697" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "9" } ] },
+  { "name" : "Representative in General Assembly District 6", "contest_number" : "352", "total_votes" : "1269", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Raymond A. Hull", "party_code" : "DEM", "votes" : "1232" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "37" } ] },
+  { "name" : "Representative in General Assembly District 54", "contest_number" : "400", "total_votes" : "4264", "votes_allowed" : "1", "candidates" : [
+    { "name" : "William W. O&#39;Brien", "party_code" : "DEM", "votes" : "4116" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "148" } ] },
+  { "name" : "Representative in General Assembly District 55", "contest_number" : "401", "total_votes" : "4512", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Arthur J. Corvese", "party_code" : "DEM", "votes" : "4378" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "134" } ] },
+  { "name" : "Council At-Large TOWN OF NORTH PROVIDENCE", "contest_number" : "567", "total_votes" : "11516", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Dino P. Autiello", "party_code" : "DEM", "votes" : "8070" }, 
+    { "name" : "Francesco M. Martinelli, III", "party_code" : "Ind", "votes" : "3393" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "53" } ] },
+  { "name" : "Council North Providence District 1", "contest_number" : "568", "total_votes" : "3072", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Ronald R. Baccala, Jr.", "party_code" : "DEM", "votes" : "2983" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "89" } ] },
+  { "name" : "Council North Providence District 2", "contest_number" : "569", "total_votes" : "3533", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Stefano V. Famiglietti", "party_code" : "DEM", "votes" : "3445" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "88" } ] },
+  { "name" : "Council North Providence District 3", "contest_number" : "570", "total_votes" : "3902", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Mario Michael Martone", "party_code" : "DEM", "votes" : "2713" }, 
+    { "name" : "Brendan Snodgrass", "party_code" : "REP", "votes" : "1180" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "9" } ] },
+  { "name" : "School Committee At-Large TOWN OF NORTH PROVIDENCE", "contest_number" : "571", "total_votes" : "10030", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Anthony R. Marciano", "party_code" : "DEM", "votes" : "9735" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "295" } ] },
+  { "name" : "School Committee North Providence District 1", "contest_number" : "572", "total_votes" : "3107", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Frank W. Pallotta, Jr.", "party_code" : "DEM", "votes" : "3024" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "83" } ] },
+  { "name" : "School Committee North Providence District 2", "contest_number" : "573", "total_votes" : "3436", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Charles F. Pollock, Jr.", "party_code" : "DEM", "votes" : "3341" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "95" } ] },
+  { "name" : "School Committee North Providence District 3", "contest_number" : "574", "total_votes" : "3332", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Arthur A. Corsini", "party_code" : "DEM", "votes" : "3233" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "99" } ] },
+  { "name" : "1. RHODE ISLAND SCHOOL BUILDINGS - $250,000,000", "contest_number" : "656", "total_votes" : "11099", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "8780" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2319" } ] },
+  { "name" : "2. HIGHER EDUCATION FACILITIES - $70,000,000", "contest_number" : "657", "total_votes" : "10993", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "6829" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "4164" } ] },
+  { "name" : "3. GREEN ECONOMY AND CLEAN WATER - $47,300,000", "contest_number" : "658", "total_votes" : "11020", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "8762" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2258" }
+  ]}
+]}

@@ -1,0 +1,77 @@
+{ "election_name" : "General Election", "election_date" : "November 8, 2016", "last_updated" : "February 27, 2017 03:28 PM", "precinct_count" : "6", "precincts_reporting" : "6", "contests" : [
+  { "name" : "Presidential Electors For:", "contest_number" : "301", "total_votes" : "7689", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Hillary Clinton", "party_code" : "DEM", "votes" : "4019" }, 
+    { "name" : "Donald J. Trump", "party_code" : "REP", "votes" : "3122" }, 
+    { "name" : "Gary Johnson", "party_code" : "Lib", "votes" : "283" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "198" }, 
+    { "name" : "Jill Stein", "party_code" : "Grn", "votes" : "59" }, 
+    { "name" : "&quot;Rocky&quot; Roque  De La Fuente", "party_code" : "AMD", "votes" : "8" } ] },
+  { "name" : "Representative in Congress District 2", "contest_number" : "303", "total_votes" : "7296", "votes_allowed" : "1", "candidates" : [
+    { "name" : "James R. Langevin", "party_code" : "DEM", "votes" : "4070" }, 
+    { "name" : "Rhue R. Reis", "party_code" : "REP", "votes" : "2666" }, 
+    { "name" : "Jeffrey C. Johnson", "party_code" : "Ind", "votes" : "342" }, 
+    { "name" : "Salvatore G. Caiozzo", "party_code" : "Ind", "votes" : "206" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "12" } ] },
+  { "name" : "Senator in General Assembly District 33", "contest_number" : "336", "total_votes" : "379", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Leonidas P. Raptakis", "party_code" : "DEM", "votes" : "221" }, 
+    { "name" : "Scott R. Copley", "party_code" : "Ind", "votes" : "157" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "1" } ] },
+  { "name" : "Senator in General Assembly District 35", "contest_number" : "338", "total_votes" : "5715", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Mark W. Gee", "party_code" : "REP", "votes" : "5557" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "158" } ] },
+  { "name" : "Representative in General Assembly District 30", "contest_number" : "371", "total_votes" : "5897", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Antonio Giarrusso", "party_code" : "REP", "votes" : "5743" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "154" } ] },
+  { "name" : "Town Moderator Town of East Greenwich", "contest_number" : "476", "total_votes" : "5741", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Arthur C. Barton, III", "party_code" : "REP", "votes" : "5613" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "128" } ] },
+  { "name" : "Town Council Town of East Greenwich", "contest_number" : "477", "total_votes" : "29879", "votes_allowed" : "5", "candidates" : [
+    { "name" : "Suzanne McGee Cienki", "party_code" : "REP", "votes" : "3907" }, 
+    { "name" : "Mark Schwager", "party_code" : "DEM", "votes" : "3790" }, 
+    { "name" : "Andrew F. Deutsch", "party_code" : "REP", "votes" : "3697" }, 
+    { "name" : "Sean M. Todd", "party_code" : "REP", "votes" : "3541" }, 
+    { "name" : "Nino M. Granatiero", "party_code" : "REP", "votes" : "3350" }, 
+    { "name" : "Sean P. Barron", "party_code" : "REP", "votes" : "3151" }, 
+    { "name" : "Patrick S. Bristol", "party_code" : "DEM", "votes" : "3047" }, 
+    { "name" : "Michael J. Zarrella", "party_code" : "DEM", "votes" : "2994" }, 
+    { "name" : "Yash Dhuri", "party_code" : "DEM", "votes" : "2326" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "76" } ] },
+  { "name" : "School Committee Town of East Greenwich", "contest_number" : "478", "total_votes" : "16855", "votes_allowed" : "3", "candidates" : [
+    { "name" : "Matthew R. Plain", "party_code" : "REP", "votes" : "4808" }, 
+    { "name" : "Jeffrey A. Dronzek", "party_code" : "Ind", "votes" : "4318" }, 
+    { "name" : "Carolyn Mark", "party_code" : "DEM", "votes" : "4201" }, 
+    { "name" : "Stuart L. Peterson", "party_code" : "REP", "votes" : "3435" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "93" } ] },
+  { "name" : "School Committee Town of East Greenwich", "contest_number" : "479", "total_votes" : "6746", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Lori McEwen", "party_code" : "DEM", "votes" : "3508" }, 
+    { "name" : "Aaron C. Guckian", "party_code" : "REP", "votes" : "3228" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "10" } ] },
+  { "name" : "1. STATE CONSTITUTIONAL APPROVAL", "contest_number" : "635", "total_votes" : "7315", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3864" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "3451" } ] },
+  { "name" : "2. AMENDMENT TO THE CONSTITUTION OF THE STATE", "contest_number" : "636", "total_votes" : "7052", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "5841" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1211" } ] },
+  { "name" : "3. VETERANS HOME BONDS - $27,000,000", "contest_number" : "638", "total_votes" : "7260", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "5783" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1477" } ] },
+  { "name" : "4. LEVERAGING HIGHER EDUCATION TO CREATE JOBS", "contest_number" : "639", "total_votes" : "7188", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "4449" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2739" } ] },
+  { "name" : "5. PORT INFRASTRUCTURE BONDS - $70,000,000", "contest_number" : "640", "total_votes" : "7073", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "4552" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2521" } ] },
+  { "name" : "6. GREEN ECONOMY BONDS - $35,000,000", "contest_number" : "641", "total_votes" : "7125", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "4641" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2484" } ] },
+  { "name" : "7. HOUSING OPPORTUNITY BONDS - $50,000,000", "contest_number" : "642", "total_votes" : "7077", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "3692" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3385" } ] },
+  { "name" : "8. ROAD REPAIRS $5,000,000 BONDS AND NOTES", "contest_number" : "664", "total_votes" : "7183", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "5789" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1394" } ] },
+  { "name" : "9. AMENDMENT TO THE TOWN CHARTER", "contest_number" : "665", "total_votes" : "6877", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "3473" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3404" }
+  ]}
+]}

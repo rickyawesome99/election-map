@@ -1,0 +1,79 @@
+{ "election_name" : "General Election", "election_date" : "November 8, 2016", "last_updated" : "February 27, 2017 03:28 PM", "precinct_count" : "2", "precincts_reporting" : "2", "contests" : [
+  { "name" : "Presidential Electors For:", "contest_number" : "301", "total_votes" : "891", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Hillary Clinton", "party_code" : "DEM", "votes" : "609" }, 
+    { "name" : "Donald J. Trump", "party_code" : "REP", "votes" : "214" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "33" }, 
+    { "name" : "Gary Johnson", "party_code" : "Lib", "votes" : "19" }, 
+    { "name" : "Jill Stein", "party_code" : "Grn", "votes" : "16" }, 
+    { "name" : "&quot;Rocky&quot; Roque  De La Fuente", "party_code" : "AMD", "votes" : "0" } ] },
+  { "name" : "Representative in Congress District 2", "contest_number" : "303", "total_votes" : "845", "votes_allowed" : "1", "candidates" : [
+    { "name" : "James R. Langevin", "party_code" : "DEM", "votes" : "640" }, 
+    { "name" : "Rhue R. Reis", "party_code" : "REP", "votes" : "141" }, 
+    { "name" : "Jeffrey C. Johnson", "party_code" : "Ind", "votes" : "40" }, 
+    { "name" : "Salvatore G. Caiozzo", "party_code" : "Ind", "votes" : "22" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "2" } ] },
+  { "name" : "Senator in General Assembly District 37", "contest_number" : "340", "total_votes" : "861", "votes_allowed" : "1", "candidates" : [
+    { "name" : "V. Susan Sosnowski", "party_code" : "DEM", "votes" : "601" }, 
+    { "name" : "Sven P. Soderberg", "party_code" : "Ind", "votes" : "258" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "2" } ] },
+  { "name" : "Representative in General Assembly District 36", "contest_number" : "377", "total_votes" : "772", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Blake A. Filippi", "party_code" : "Ind", "votes" : "751" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "21" } ] },
+  { "name" : "First Warden Town of New Shoreham", "contest_number" : "550", "total_votes" : "735", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Kenneth C. Lacoste", "party_code" : "REP", "votes" : "681" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "54" } ] },
+  { "name" : "Second Warden Town of New Shoreham", "contest_number" : "551", "total_votes" : "751", "votes_allowed" : "1", "candidates" : [
+    { "name" : "F. Norris Pike", "party_code" : "DEM", "votes" : "715" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "36" } ] },
+  { "name" : "Town Council Town of New Shoreham", "contest_number" : "552", "total_votes" : "2429", "votes_allowed" : "3", "candidates" : [
+    { "name" : "Andre Marc Boudreau", "party_code" : "DEM", "votes" : "635" }, 
+    { "name" : "Martha A. Ball", "party_code" : "DEM", "votes" : "498" }, 
+    { "name" : "Christopher A. Willi", "party_code" : "DEM", "votes" : "446" }, 
+    { "name" : "Christopher G. Warfel", "party_code" : "Ind", "votes" : "411" }, 
+    { "name" : "Leslie Dodge Slate", "party_code" : "Ind", "votes" : "240" }, 
+    { "name" : "Gerald Paul Zarrella, Sr.", "party_code" : "REP", "votes" : "179" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "20" } ] },
+  { "name" : "Town Sergeant Town of New Shoreham", "contest_number" : "553", "total_votes" : "711", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Thomas W. Durden, II", "party_code" : "DEM", "votes" : "701" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "10" } ] },
+  { "name" : "Non-Partisan School Committee Town of New Shoreham", "contest_number" : "554", "total_votes" : "2117", "votes_allowed" : "3", "candidates" : [
+    { "name" : "Ann Hall", "party_code" : "NON", "votes" : "709" }, 
+    { "name" : "Jessica K. Willi", "party_code" : "NON", "votes" : "697" }, 
+    { "name" : "William B. Padien", "party_code" : "NON", "votes" : "677" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "34" } ] },
+  { "name" : "Non-Partisan Block Island Land Trust Trustee", "contest_number" : "555", "total_votes" : "1506", "votes_allowed" : "2", "candidates" : [
+    { "name" : "Wendy L. Crawford", "party_code" : "NON", "votes" : "764" }, 
+    { "name" : "H. Dennis Heinz", "party_code" : "NON", "votes" : "726" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "16" } ] },
+  { "name" : "Non-Partisan Block Island Housing Board", "contest_number" : "556", "total_votes" : "819", "votes_allowed" : "2", "candidates" : [
+    { "name" : "Kathryn F. McManus", "party_code" : "NON", "votes" : "667" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "152" } ] },
+  { "name" : "Moderator Town of New Shoreham", "contest_number" : "557", "total_votes" : "206", "votes_allowed" : "1", "candidates" : [
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "206" } ] },
+  { "name" : "Assistant Moderator Town of New Shoreham", "contest_number" : "558", "total_votes" : "125", "votes_allowed" : "1", "candidates" : [
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "125" } ] },
+  { "name" : "Tax Assessor Town of New Shoreham", "contest_number" : "559", "total_votes" : "208", "votes_allowed" : "1", "candidates" : [
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "208" } ] },
+  { "name" : "1. STATE CONSTITUTIONAL APPROVAL", "contest_number" : "635", "total_votes" : "837", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "533" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "304" } ] },
+  { "name" : "2. AMENDMENT TO THE CONSTITUTION OF THE STATE", "contest_number" : "636", "total_votes" : "803", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "682" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "121" } ] },
+  { "name" : "3. VETERANS HOME BONDS - $27,000,000", "contest_number" : "638", "total_votes" : "834", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "767" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "67" } ] },
+  { "name" : "4. LEVERAGING HIGHER EDUCATION TO CREATE JOBS", "contest_number" : "639", "total_votes" : "812", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "609" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "203" } ] },
+  { "name" : "5. PORT INFRASTRUCTURE BONDS - $70,000,000", "contest_number" : "640", "total_votes" : "802", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "581" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "221" } ] },
+  { "name" : "6. GREEN ECONOMY BONDS - $35,000,000", "contest_number" : "641", "total_votes" : "832", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "694" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "138" } ] },
+  { "name" : "7. HOUSING OPPORTUNITY BONDS - $50,000,000", "contest_number" : "642", "total_votes" : "817", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "597" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "220" }
+  ]}
+]}

@@ -1,0 +1,53 @@
+{ "election_name" : "General Election", "election_date" : "November 3, 2020", "last_updated" : "November 24, 2020 02:34 PM", "precinct_count" : "11", "precincts_reporting" : "11", "contests" : [
+  { "name" : "Presidential Electors For:", "contest_number" : "301", "total_votes" : "14001", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Joseph R. Biden", "party_code" : "DEM", "votes" : "7234" }, 
+    { "name" : "Donald J. Trump", "party_code" : "REP", "votes" : "6493" }, 
+    { "name" : "Jo Jorgensen", "party_code" : "Lib", "votes" : "143" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "73" }, 
+    { "name" : "Roque &quot;Rocky&quot; De La Fuente", "party_code" : "All", "votes" : "28" }, 
+    { "name" : "Brian Carroll", "party_code" : "AS", "votes" : "15" }, 
+    { "name" : "Gloria La Riva", "party_code" : "S&L", "votes" : "15" } ] },
+  { "name" : "Senator in Congress", "contest_number" : "302", "total_votes" : "13490", "votes_allowed" : "1", "candidates" : [
+    { "name" : "John F. Reed", "party_code" : "DEM", "votes" : "8253" }, 
+    { "name" : "Allen R. Waters", "party_code" : "REP", "votes" : "5223" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "14" } ] },
+  { "name" : "Representative in Congress District 2", "contest_number" : "304", "total_votes" : "13479", "votes_allowed" : "1", "candidates" : [
+    { "name" : "James R. Langevin", "party_code" : "DEM", "votes" : "7656" }, 
+    { "name" : "Robert B. Lancia", "party_code" : "REP", "votes" : "5802" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "21" } ] },
+  { "name" : "Senator in General Assembly District 9", "contest_number" : "313", "total_votes" : "12594", "votes_allowed" : "1", "candidates" : [
+    { "name" : "John P. Burke", "party_code" : "DEM", "votes" : "7367" }, 
+    { "name" : "Jeffery L. Kozlin", "party_code" : "REP", "votes" : "5201" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "26" } ] },
+  { "name" : "Senator in General Assembly District 27", "contest_number" : "331", "total_votes" : "790", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Hanna M. Gallo", "party_code" : "DEM", "votes" : "426" }, 
+    { "name" : "Pat V. Cortellessa", "party_code" : "REP", "votes" : "301" }, 
+    { "name" : "Jonathan J. Keith", "party_code" : "Ind", "votes" : "62" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "1" } ] },
+  { "name" : "Representative in General Assembly District 25", "contest_number" : "367", "total_votes" : "3233", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Thomas E. Noret", "party_code" : "DEM", "votes" : "3065" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "168" } ] },
+  { "name" : "Representative in General Assembly District 26", "contest_number" : "368", "total_votes" : "4098", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Patricia L. Morgan", "party_code" : "REP", "votes" : "2168" }, 
+    { "name" : "James B. Jackson", "party_code" : "DEM", "votes" : "1923" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "7" } ] },
+  { "name" : "Representative in General Assembly District 27", "contest_number" : "369", "total_votes" : "4531", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Patricia A. Serpa", "party_code" : "DEM", "votes" : "4287" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "244" } ] },
+  { "name" : "Town Council Ward 4 West Warwick", "contest_number" : "617", "total_votes" : "2236", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Jason Licciardi, Sr.", "party_code" : "Ind", "votes" : "2185" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "51" } ] },
+  { "name" : "Town Council Ward 5 West Warwick", "contest_number" : "618", "total_votes" : "2652", "votes_allowed" : "1", "candidates" : [
+    { "name" : "John F. D&#39;Amico", "party_code" : "DEM", "votes" : "2521" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "131" } ] },
+  { "name" : "School Committee Ward 4 West Warwick", "contest_number" : "619", "total_votes" : "2179", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Susan M. St. Amand", "party_code" : "DEM", "votes" : "2078" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "101" } ] },
+  { "name" : "School Committee Ward 5 West Warwick", "contest_number" : "620", "total_votes" : "2668", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Stephen H. Lawton", "party_code" : "DEM", "votes" : "2546" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "122" } ] },
+  { "name" : "1. CHANGING THE OFFICIAL NAME OF THE STATE", "contest_number" : "624", "total_votes" : "12202", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "6574" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "5628" }
+  ]}
+]}

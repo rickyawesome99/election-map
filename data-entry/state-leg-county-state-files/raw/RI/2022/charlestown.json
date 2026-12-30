@@ -1,0 +1,87 @@
+{ "election_name" : "General Election", "election_date" : "November 08, 2022", "last_updated" : "November 22, 2022 02:54 PM", "precinct_count" : "4", "precincts_reporting" : "4", "contests" : [
+  { "name" : "Representative in Congress District 2", "contest_number" : "2", "total_votes" : "4180", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Seth M. Magaziner", "party_code" : "DEM", "votes" : "2133" }, 
+    { "name" : "REP Allan W. Fung", "party_code" : "REP", "votes" : "1905" }, 
+    { "name" : "MOD William H. Gilbert", "party_code" : "MOD", "votes" : "139" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "3" } ] },
+  { "name" : "Governor", "contest_number" : "3", "total_votes" : "4187", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Daniel J. McKee", "party_code" : "DEM", "votes" : "2311" }, 
+    { "name" : "REP Ashley Marie Kalus", "party_code" : "REP", "votes" : "1735" }, 
+    { "name" : "Ind Zachary Baker Hurwitz", "party_code" : "Ind", "votes" : "51" }, 
+    { "name" : "Lib Elijah J. Gizzarelli", "party_code" : "Lib", "votes" : "43" }, 
+    { "name" : "Ind Paul A. Rianna, Jr.", "party_code" : "Ind", "votes" : "35" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "12" } ] },
+  { "name" : "Lieutenant Governor", "contest_number" : "4", "total_votes" : "4130", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Sabina Matos", "party_code" : "DEM", "votes" : "1932" }, 
+    { "name" : "REP Aaron C. Guckian", "party_code" : "REP", "votes" : "1925" }, 
+    { "name" : "Ind Ross K. McCurdy", "party_code" : "Ind", "votes" : "265" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "8" } ] },
+  { "name" : "Secretary of State", "contest_number" : "5", "total_votes" : "4086", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Gregg Amore", "party_code" : "DEM", "votes" : "2249" }, 
+    { "name" : "REP Pat V. Cortellessa", "party_code" : "REP", "votes" : "1833" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "4" } ] },
+  { "name" : "Attorney General", "contest_number" : "6", "total_votes" : "4123", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Peter F. Neronha", "party_code" : "DEM", "votes" : "2342" }, 
+    { "name" : "REP Charles C. Calenda", "party_code" : "REP", "votes" : "1778" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "3" } ] },
+  { "name" : "General Treasurer", "contest_number" : "7", "total_votes" : "4078", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP James L. Lathrop", "party_code" : "REP", "votes" : "2089" }, 
+    { "name" : "DEM James A. Diossa", "party_code" : "DEM", "votes" : "1985" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "4" } ] },
+  { "name" : "Senator in General Assembly District 34", "contest_number" : "41", "total_votes" : "2060", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Jennifer C. Douglas", "party_code" : "DEM", "votes" : "1035" }, 
+    { "name" : "REP Elaine J. Morgan", "party_code" : "REP", "votes" : "1017" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "8" } ] },
+  { "name" : "Senator in General Assembly District 38", "contest_number" : "45", "total_votes" : "2056", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Victoria Gu", "party_code" : "DEM", "votes" : "1036" }, 
+    { "name" : "REP Westin J. Place", "party_code" : "REP", "votes" : "670" }, 
+    { "name" : "Ind Caswell Cooke, Jr.", "party_code" : "Ind", "votes" : "350" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "0" } ] },
+  { "name" : "Representative in General Assembly District 36", "contest_number" : "81", "total_votes" : "4146", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Tina L. Spears", "party_code" : "DEM", "votes" : "2408" }, 
+    { "name" : "REP John F. Pacheco, III", "party_code" : "REP", "votes" : "1733" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "5" } ] },
+  { "name" : "Town Moderator Town of Charlestown", "contest_number" : "136", "total_votes" : "3493", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Ind Charles W. Beck", "party_code" : "Ind", "votes" : "3456" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "37" } ] },
+  { "name" : "Chariho School Committee Town of Charlestown", "contest_number" : "137", "total_votes" : "10204", "votes_allowed" : "3", "candidates" : [
+    { "name" : "Ind Craig F. Louzon", "party_code" : "Ind", "votes" : "2405" }, 
+    { "name" : "Ind Donna Chambers", "party_code" : "Ind", "votes" : "2306" }, 
+    { "name" : "Ind Linda Delfino Lyall", "party_code" : "Ind", "votes" : "2104" }, 
+    { "name" : "REP Kim M. Coulter", "party_code" : "REP", "votes" : "1809" }, 
+    { "name" : "REP James E. Sullivan", "party_code" : "REP", "votes" : "1558" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "22" } ] },
+  { "name" : "Town Council Town of Charlestown", "contest_number" : "138", "total_votes" : "17691", "votes_allowed" : "5", "candidates" : [
+    { "name" : "DEM Deborah Ann Carney", "party_code" : "DEM", "votes" : "2106" }, 
+    { "name" : "REP Richard Rippy Serra", "party_code" : "REP", "votes" : "1967" }, 
+    { "name" : "REP Grace F. Klinger", "party_code" : "REP", "votes" : "1890" }, 
+    { "name" : "REP Stephen J. Stokes", "party_code" : "REP", "votes" : "1811" }, 
+    { "name" : "Ind Susan J. Cooper", "party_code" : "Ind", "votes" : "1789" }, 
+    { "name" : "Ind Peter N. Gardner", "party_code" : "Ind", "votes" : "1655" }, 
+    { "name" : "Ind Ann E. Owen", "party_code" : "Ind", "votes" : "1549" }, 
+    { "name" : "Ind Lorna M. Persson", "party_code" : "Ind", "votes" : "1542" }, 
+    { "name" : "Ind David M. Wilkinson", "party_code" : "Ind", "votes" : "1533" }, 
+    { "name" : "Ind Joshua D. Vallee", "party_code" : "Ind", "votes" : "1311" }, 
+    { "name" : "Ind James M. Mageau, Sr.", "party_code" : "Ind", "votes" : "522" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "16" } ] },
+  { "name" : "Non-Partisan Planning Commission Town of Charlestown", "contest_number" : "139", "total_votes" : "9072", "votes_allowed" : "3", "candidates" : [
+    { "name" : "Patricia A. Stamps", "party_code" : "NON", "votes" : "2030" }, 
+    { "name" : "Lisa Marie St. Godard", "party_code" : "NON", "votes" : "1965" }, 
+    { "name" : "Carol Ann Mossa", "party_code" : "NON", "votes" : "1786" }, 
+    { "name" : "Walter B. Mahony, III", "party_code" : "NON", "votes" : "1760" }, 
+    { "name" : "Gabrielle E. Godino", "party_code" : "NON", "votes" : "1496" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "35" } ] },
+  { "name" : "1. URI NARRAGANSETT BAY CAMPUS - $100,000,000", "contest_number" : "346", "total_votes" : "4081", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2483" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1598" } ] },
+  { "name" : "2. RHODE ISLAND SCHOOL BUILDINGS - $250,000,000", "contest_number" : "347", "total_votes" : "4075", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2833" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1242" } ] },
+  { "name" : "3. GREEN ECONOMY BONDS - $50,000,000", "contest_number" : "348", "total_votes" : "4061", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2650" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1411" } ] },
+  { "name" : "4. RI CANNABIS ACT; MUNICIPAL AUTHORITY", "contest_number" : "364", "total_votes" : "4009", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2175" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1834" }
+  ]}
+]}

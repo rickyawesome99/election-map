@@ -1,0 +1,90 @@
+{ "election_name" : "General Election", "election_date" : "November 6, 2018", "last_updated" : "November 19, 2018 03:04 PM", "precinct_count" : "1", "precincts_reporting" : "1", "contests" : [
+  { "name" : "Senator in Congress", "contest_number" : "301", "total_votes" : "1962", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Sheldon Whitehouse", "party_code" : "DEM", "votes" : "1159" }, 
+    { "name" : "Robert G. Flanders, Jr.", "party_code" : "REP", "votes" : "796" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "7" } ] },
+  { "name" : "Representative in Congress District 1", "contest_number" : "302", "total_votes" : "1952", "votes_allowed" : "1", "candidates" : [
+    { "name" : "David N. Cicilline", "party_code" : "DEM", "votes" : "1151" }, 
+    { "name" : "Patrick J. Donovan", "party_code" : "REP", "votes" : "795" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "6" } ] },
+  { "name" : "Governor", "contest_number" : "304", "total_votes" : "1940", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Gina M. Raimondo", "party_code" : "DEM", "votes" : "1098" }, 
+    { "name" : "Allan W. Fung", "party_code" : "REP", "votes" : "658" }, 
+    { "name" : "Joseph A. Trillo", "party_code" : "Ind", "votes" : "86" }, 
+    { "name" : "William H. Gilbert", "party_code" : "MOD", "votes" : "48" }, 
+    { "name" : "Luis Daniel Munoz", "party_code" : "Ind", "votes" : "30" }, 
+    { "name" : "Anne Armstrong", "party_code" : "Com", "votes" : "16" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "4" } ] },
+  { "name" : "Lieutenant Governor", "contest_number" : "305", "total_votes" : "1894", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Daniel J. McKee", "party_code" : "DEM", "votes" : "1104" }, 
+    { "name" : "Paul E. Pence", "party_code" : "REP", "votes" : "655" }, 
+    { "name" : "Joel J. Hellmann", "party_code" : "MOD", "votes" : "58" }, 
+    { "name" : "Ross K. McCurdy", "party_code" : "Ind", "votes" : "37" }, 
+    { "name" : "Jonathan J. Riccitelli", "party_code" : "Ind", "votes" : "34" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "6" } ] },
+  { "name" : "Secretary of State", "contest_number" : "306", "total_votes" : "1920", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Nellie M. Gorbea", "party_code" : "DEM", "votes" : "1246" }, 
+    { "name" : "Pat V. Cortellessa", "party_code" : "REP", "votes" : "672" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "2" } ] },
+  { "name" : "Attorney General", "contest_number" : "307", "total_votes" : "1745", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Peter F. Neronha", "party_code" : "DEM", "votes" : "1451" }, 
+    { "name" : "Alan Gordon", "party_code" : "Com", "votes" : "281" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "13" } ] },
+  { "name" : "General Treasurer", "contest_number" : "308", "total_votes" : "1903", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Seth Magaziner", "party_code" : "DEM", "votes" : "1170" }, 
+    { "name" : "Michael G. Riley", "party_code" : "REP", "votes" : "733" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "0" } ] },
+  { "name" : "Senator in General Assembly District 12", "contest_number" : "320", "total_votes" : "1919", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Louis P. DiPalma", "party_code" : "DEM", "votes" : "1184" }, 
+    { "name" : "Amy E. Veri", "party_code" : "REP", "votes" : "735" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "0" } ] },
+  { "name" : "Representative in General Assembly District 71", "contest_number" : "417", "total_votes" : "1446", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Dennis M. Canario", "party_code" : "DEM", "votes" : "1414" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "32" } ] },
+  { "name" : "Town Moderator TOWN OF LITTLE COMPTON", "contest_number" : "542", "total_votes" : "1598", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Scott A. Morrison", "party_code" : "REP", "votes" : "1549" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "49" } ] },
+  { "name" : "Town Clerk TOWN OF LITTLE COMPTON", "contest_number" : "543", "total_votes" : "1687", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Carol A. Wordell", "party_code" : "REP", "votes" : "1655" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "32" } ] },
+  { "name" : "Town Council TOWN OF LITTLE COMPTON", "contest_number" : "544", "total_votes" : "9264", "votes_allowed" : "5", "candidates" : [
+    { "name" : "Robert L. Mushen", "party_code" : "REP", "votes" : "1085" }, 
+    { "name" : "Andrew W. Moore", "party_code" : "DEM", "votes" : "1025" }, 
+    { "name" : "Gary S. Mataronas", "party_code" : "REP", "votes" : "973" }, 
+    { "name" : "Paul J. Golembeske", "party_code" : "REP", "votes" : "954" }, 
+    { "name" : "Lawrence G. Anderson", "party_code" : "DEM", "votes" : "952" }, 
+    { "name" : "Karen D. Ryan", "party_code" : "DEM", "votes" : "944" }, 
+    { "name" : "Jeremy T. Allen", "party_code" : "DEM", "votes" : "868" }, 
+    { "name" : "Fred M. Bodington, III", "party_code" : "REP", "votes" : "858" }, 
+    { "name" : "Heath S. Comley", "party_code" : "DEM", "votes" : "803" }, 
+    { "name" : "Monica S. Hopton", "party_code" : "REP", "votes" : "789" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "13" } ] },
+  { "name" : "Town Treasurer And  Collector Of Taxes", "contest_number" : "545", "total_votes" : "1604", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Mary-Jane M. Harrington", "party_code" : "DEM", "votes" : "1551" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "53" } ] },
+  { "name" : "School Committee TOWN OF LITTLE COMPTON", "contest_number" : "546", "total_votes" : "4674", "votes_allowed" : "3", "candidates" : [
+    { "name" : "Rita A. Kenahan", "party_code" : "DEM", "votes" : "1249" }, 
+    { "name" : "Polly Gracia Allen", "party_code" : "Ind", "votes" : "1223" }, 
+    { "name" : "Patrick McHugh", "party_code" : "DEM", "votes" : "1169" }, 
+    { "name" : "Michael W. Rocha, II", "party_code" : "REP", "votes" : "1006" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "27" } ] },
+  { "name" : "1. RHODE ISLAND SCHOOL BUILDINGS - $250,000,000", "contest_number" : "656", "total_votes" : "1857", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1336" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "521" } ] },
+  { "name" : "2. HIGHER EDUCATION FACILITIES - $70,000,000", "contest_number" : "657", "total_votes" : "1833", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1072" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "761" } ] },
+  { "name" : "3. GREEN ECONOMY AND CLEAN WATER - $47,300,000", "contest_number" : "658", "total_votes" : "1848", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1406" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "442" } ] },
+  { "name" : "4. FINANCIAL PROCEDURES TOWN OF LITTLE COMPTON", "contest_number" : "686", "total_votes" : "1807", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1601" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "206" } ] },
+  { "name" : "5. TOWN OFFICIALS TOWN OF LITTLE COMPTON", "contest_number" : "687", "total_votes" : "1753", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1194" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "559" } ] },
+  { "name" : "6. TOWN OFFICIALS TOWN OF LITTLE COMPTON", "contest_number" : "688", "total_votes" : "1778", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1462" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "316" }
+  ]}
+]}

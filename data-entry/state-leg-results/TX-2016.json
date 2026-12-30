@@ -544,8 +544,8 @@
    "33": {
     "demVotes": 24199,
     "repVotes": 56802,
-    "othVotes": 0,
-    "totalVotes": 81001,
+    "othVotes": 2783,
+    "totalVotes": 83784,
     "candidates": [
      {
       "name": "Justin Holland",
@@ -557,6 +557,11 @@
       "name": "Karen Jacobs",
       "party": "D",
       "votes": 24199
+     },
+     {
+      "name": "Rick Donaldson",
+      "party": "O",
+      "votes": 2783
      }
     ]
    },
@@ -801,8 +806,8 @@
    "47": {
     "demVotes": 42635,
     "repVotes": 54785,
-    "othVotes": 0,
-    "totalVotes": 97420,
+    "othVotes": 4838,
+    "totalVotes": 102258,
     "candidates": [
      {
       "name": "Paul Workman",
@@ -815,6 +820,11 @@
       "name": "Ana Jordan",
       "party": "D",
       "votes": 42635
+     },
+     {
+      "name": "Scott G. McKinlay",
+      "party": "O",
+      "votes": 4838
      }
     ]
    },
@@ -924,8 +934,8 @@
    "53": {
     "demVotes": 14256,
     "repVotes": 54741,
-    "othVotes": 0,
-    "totalVotes": 68997,
+    "othVotes": 2170,
+    "totalVotes": 71167,
     "candidates": [
      {
       "name": "Andrew S. Murr",
@@ -938,6 +948,11 @@
       "name": "Stephanie Lochte Ertel",
       "party": "D",
       "votes": 14256
+     },
+     {
+      "name": "Brian Holk",
+      "party": "O",
+      "votes": 2170
      }
     ]
    },
@@ -1149,8 +1164,8 @@
    "66": {
     "demVotes": 27240,
     "repVotes": 40368,
-    "othVotes": 0,
-    "totalVotes": 67608,
+    "othVotes": 2726,
+    "totalVotes": 70334,
     "candidates": [
      {
       "name": "Matt Shaheen",
@@ -1163,14 +1178,19 @@
       "name": "Gnanse Nelson",
       "party": "D",
       "votes": 27240
+     },
+     {
+      "name": "Shawn W. Jones",
+      "party": "O",
+      "votes": 2726
      }
     ]
    },
    "67": {
     "demVotes": 29036,
     "repVotes": 41440,
-    "othVotes": 0,
-    "totalVotes": 70476,
+    "othVotes": 2704,
+    "totalVotes": 73180,
     "candidates": [
      {
       "name": "Jeff Leach",
@@ -1183,6 +1203,11 @@
       "name": "Scott Coleman",
       "party": "D",
       "votes": 29036
+     },
+     {
+      "name": "Ray Brewer",
+      "party": "O",
+      "votes": 2704
      }
     ]
    },
@@ -1221,8 +1246,8 @@
    "70": {
     "demVotes": 24057,
     "repVotes": 56684,
-    "othVotes": 0,
-    "totalVotes": 80741,
+    "othVotes": 3758,
+    "totalVotes": 84499,
     "candidates": [
      {
       "name": "Scott Sanford",
@@ -1235,6 +1260,16 @@
       "name": "John Bryant",
       "party": "D",
       "votes": 24057
+     },
+     {
+      "name": "Rachel Wester",
+      "party": "O",
+      "votes": 3160
+     },
+     {
+      "name": "Emmett Merwin",
+      "party": "O",
+      "votes": 598
      }
     ]
    },
@@ -1538,8 +1573,8 @@
    "89": {
     "demVotes": 24861,
     "repVotes": 48341,
-    "othVotes": 0,
-    "totalVotes": 73202,
+    "othVotes": 2890,
+    "totalVotes": 76092,
     "candidates": [
      {
       "name": "Jodie Laubenberg",
@@ -1552,6 +1587,11 @@
       "name": "Denise Hamilton",
       "party": "D",
       "votes": 24861
+     },
+     {
+      "name": "Bob Worthington",
+      "party": "O",
+      "votes": 2890
      }
     ]
    },
@@ -1701,8 +1741,8 @@
    "97": {
     "demVotes": 27019,
     "repVotes": 39537,
-    "othVotes": 0,
-    "totalVotes": 66556,
+    "othVotes": 2531,
+    "totalVotes": 69087,
     "candidates": [
      {
       "name": "Craig Goldman",
@@ -1715,6 +1755,11 @@
       "name": "Elizabeth Tarrant",
       "party": "D",
       "votes": 27019
+     },
+     {
+      "name": "Patrick Wentworth",
+      "party": "O",
+      "votes": 2531
      }
     ]
    },
@@ -2033,8 +2078,8 @@
    "114": {
     "demVotes": 27367,
     "repVotes": 37588,
-    "othVotes": 0,
-    "totalVotes": 64955,
+    "othVotes": 2502,
+    "totalVotes": 67457,
     "candidates": [
      {
       "name": "Jason Villalba",
@@ -2047,6 +2092,11 @@
       "name": "Jim Burke",
       "party": "D",
       "votes": 27367
+     },
+     {
+      "name": "Anthony Holan",
+      "party": "O",
+      "votes": 2502
      }
     ]
    },
@@ -2241,8 +2291,8 @@
    "126": {
     "demVotes": 23991,
     "repVotes": 35528,
-    "othVotes": 0,
-    "totalVotes": 59519,
+    "othVotes": 1735,
+    "totalVotes": 61254,
     "candidates": [
      {
       "name": "Kevin Roberts",
@@ -2254,6 +2304,11 @@
       "name": "Joy Dawson-Thomas",
       "party": "D",
       "votes": 23991
+     },
+     {
+      "name": "Eric B. Moquin",
+      "party": "O",
+      "votes": 1735
      }
     ]
    },
@@ -2390,8 +2445,8 @@
    "134": {
     "demVotes": 38958,
     "repVotes": 48192,
-    "othVotes": 0,
-    "totalVotes": 87150,
+    "othVotes": 2831,
+    "totalVotes": 89981,
     "candidates": [
      {
       "name": "Sarah Davis",
@@ -2404,6 +2459,11 @@
       "name": "Ben Rose",
       "party": "D",
       "votes": 38958
+     },
+     {
+      "name": "Gilberto Velasquez Jr.",
+      "party": "O",
+      "votes": 2831
      }
     ]
    },
@@ -2450,8 +2510,8 @@
    "137": {
     "demVotes": 18088,
     "repVotes": 8178,
-    "othVotes": 0,
-    "totalVotes": 26266,
+    "othVotes": 735,
+    "totalVotes": 27001,
     "candidates": [
      {
       "name": "Gene Wu",
@@ -2464,6 +2524,11 @@
       "name": "Kendall L. Baker",
       "party": "R",
       "votes": 8178
+     },
+     {
+      "name": "Dan Biggs",
+      "party": "O",
+      "votes": 735
      }
     ]
    },
@@ -2616,8 +2681,8 @@
    "147": {
     "demVotes": 43900,
     "repVotes": 11985,
-    "othVotes": 0,
-    "totalVotes": 55885,
+    "othVotes": 1676,
+    "totalVotes": 57561,
     "candidates": [
      {
       "name": "Garnet F. Coleman",
@@ -2630,6 +2695,11 @@
       "name": "Matt Murphy",
       "party": "R",
       "votes": 11985
+     },
+     {
+      "name": "Brian M. Harrison",
+      "party": "O",
+      "votes": 1676
      }
     ]
    },
@@ -2823,8 +2893,8 @@
    "19": {
     "demVotes": 134997,
     "repVotes": 97682,
-    "othVotes": 0,
-    "totalVotes": 232679,
+    "othVotes": 8948,
+    "totalVotes": 241627,
     "candidates": [
      {
       "name": "Carlos I. Uresti",
@@ -2837,6 +2907,11 @@
       "name": "Peter P. Flores",
       "party": "R",
       "votes": 97682
+     },
+     {
+      "name": "Maximilian Martin",
+      "party": "O",
+      "votes": 8948
      }
     ]
    },

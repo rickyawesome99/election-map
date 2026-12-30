@@ -1,0 +1,65 @@
+{ "election_name" : "General Election", "election_date" : "November 3, 2020", "last_updated" : "November 24, 2020 02:34 PM", "precinct_count" : "6", "precincts_reporting" : "6", "contests" : [
+  { "name" : "Presidential Electors For:", "contest_number" : "301", "total_votes" : "8608", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Joseph R. Biden", "party_code" : "DEM", "votes" : "5529" }, 
+    { "name" : "Donald J. Trump", "party_code" : "REP", "votes" : "2885" }, 
+    { "name" : "Jo Jorgensen", "party_code" : "Lib", "votes" : "115" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "44" }, 
+    { "name" : "Brian Carroll", "party_code" : "AS", "votes" : "14" }, 
+    { "name" : "Roque &quot;Rocky&quot; De La Fuente", "party_code" : "All", "votes" : "12" }, 
+    { "name" : "Gloria La Riva", "party_code" : "S&L", "votes" : "9" } ] },
+  { "name" : "Senator in Congress", "contest_number" : "302", "total_votes" : "8162", "votes_allowed" : "1", "candidates" : [
+    { "name" : "John F. Reed", "party_code" : "DEM", "votes" : "5750" }, 
+    { "name" : "Allen R. Waters", "party_code" : "REP", "votes" : "2404" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "8" } ] },
+  { "name" : "Representative in Congress District 1", "contest_number" : "303", "total_votes" : "7799", "votes_allowed" : "1", "candidates" : [
+    { "name" : "David N. Cicilline", "party_code" : "DEM", "votes" : "5511" }, 
+    { "name" : "Frederick Wysocki", "party_code" : "Ind", "votes" : "1323" }, 
+    { "name" : "Jeffrey Edward Lemire", "party_code" : "Ind", "votes" : "922" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "43" } ] },
+  { "name" : "Senator in General Assembly District 12", "contest_number" : "316", "total_votes" : "6927", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Louis P. DiPalma", "party_code" : "DEM", "votes" : "6740" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "187" } ] },
+  { "name" : "Representative in General Assembly District 72", "contest_number" : "414", "total_votes" : "2941", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Terri-Denise Cortvriend", "party_code" : "DEM", "votes" : "1796" }, 
+    { "name" : "Kenneth J. Mendonca", "party_code" : "REP", "votes" : "1141" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "4" } ] },
+  { "name" : "Representative in General Assembly District 73", "contest_number" : "415", "total_votes" : "1180", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Marvin L. Abney", "party_code" : "DEM", "votes" : "1148" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "32" } ] },
+  { "name" : "Representative in General Assembly District 74", "contest_number" : "416", "total_votes" : "3068", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Deborah L. Ruggiero", "party_code" : "DEM", "votes" : "2947" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "121" } ] },
+  { "name" : "Non-Partisan School Committee TOWN OF MIDDLETOWN", "contest_number" : "534", "total_votes" : "11440", "votes_allowed" : "2", "candidates" : [
+    { "name" : "Tami E. Holden", "party_code" : "NON", "votes" : "2751" }, 
+    { "name" : "William R. O&#39;Connell", "party_code" : "NON", "votes" : "2736" }, 
+    { "name" : "Cynthia L. Perry", "party_code" : "NON", "votes" : "2668" }, 
+    { "name" : "Vanessa G. Ellermann", "party_code" : "NON", "votes" : "2128" }, 
+    { "name" : "Frances Marie  Connolly Moldveen", "party_code" : "NON", "votes" : "1092" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "65" } ] },
+  { "name" : "Non-Partisan Town Council TOWN OF MIDDLETOWN", "contest_number" : "535", "total_votes" : "40674", "votes_allowed" : "7", "candidates" : [
+    { "name" : "Terri Flynn", "party_code" : "NON", "votes" : "3825" }, 
+    { "name" : "Paul M. Rodrigues", "party_code" : "NON", "votes" : "3162" }, 
+    { "name" : "M. Theresa Santos", "party_code" : "NON", "votes" : "3103" }, 
+    { "name" : "Barbara A. VonVillas", "party_code" : "NON", "votes" : "3052" }, 
+    { "name" : "Thomas P. Welch, III", "party_code" : "NON", "votes" : "2992" }, 
+    { "name" : "Robert J. Sylvia", "party_code" : "NON", "votes" : "2827" }, 
+    { "name" : "Dennis B. Turano", "party_code" : "NON", "votes" : "2695" }, 
+    { "name" : "Kathleen B. Ventura", "party_code" : "NON", "votes" : "2578" }, 
+    { "name" : "Christopher M. Logan", "party_code" : "NON", "votes" : "2491" }, 
+    { "name" : "Audrey J. MacLeod-Pfeiffer", "party_code" : "NON", "votes" : "2033" }, 
+    { "name" : "Antone C. Viveiros", "party_code" : "NON", "votes" : "1817" }, 
+    { "name" : "James R. Miller", "party_code" : "NON", "votes" : "1799" }, 
+    { "name" : "Gregory M. Huet", "party_code" : "NON", "votes" : "1704" }, 
+    { "name" : "Thomas A. Heaney, Jr.", "party_code" : "NON", "votes" : "1683" }, 
+    { "name" : "Lawrence Frank", "party_code" : "NON", "votes" : "1671" }, 
+    { "name" : "Arthur S. Weber, Jr.", "party_code" : "NON", "votes" : "1660" }, 
+    { "name" : "Daniel P. Titus", "party_code" : "NON", "votes" : "1490" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "92" } ] },
+  { "name" : "1. CHANGING THE OFFICIAL NAME OF THE STATE", "contest_number" : "624", "total_votes" : "7908", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "4293" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3615" } ] },
+  { "name" : "2. THE ACQUISITION AND PRESERVATION OF OPEN SPACE", "contest_number" : "680", "total_votes" : "7929", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "6315" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1614" }
+  ]}
+]}

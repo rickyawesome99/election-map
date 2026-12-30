@@ -2240,7 +2240,21 @@
     "repVotes": 0,
     "othVotes": 11916,
     "totalVotes": 58616,
-    "uncontested": true
+    "uncontested": true,
+    "candidates": [
+     {
+      "name": "Celina Villanueva",
+      "party": "D",
+      "votes": 46700,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Mary Ellen Brown",
+      "party": "O",
+      "votes": 11916
+     }
+    ]
    },
    "13": {
     "demVotes": 79024,

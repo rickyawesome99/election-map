@@ -1,0 +1,85 @@
+{ "election_name" : "General Election", "election_date" : "November 6, 2018", "last_updated" : "November 19, 2018 03:04 PM", "precinct_count" : "4", "precincts_reporting" : "4", "contests" : [
+  { "name" : "Senator in Congress", "contest_number" : "301", "total_votes" : "2843", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Robert G. Flanders, Jr.", "party_code" : "REP", "votes" : "1597" }, 
+    { "name" : "Sheldon Whitehouse", "party_code" : "DEM", "votes" : "1240" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "6" } ] },
+  { "name" : "Representative in Congress District 2", "contest_number" : "303", "total_votes" : "2813", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Salvatore G. Caiozzo", "party_code" : "REP", "votes" : "1425" }, 
+    { "name" : "James R. Langevin", "party_code" : "DEM", "votes" : "1386" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "2" } ] },
+  { "name" : "Governor", "contest_number" : "304", "total_votes" : "2841", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Allan W. Fung", "party_code" : "REP", "votes" : "1559" }, 
+    { "name" : "Gina M. Raimondo", "party_code" : "DEM", "votes" : "962" }, 
+    { "name" : "Joseph A. Trillo", "party_code" : "Ind", "votes" : "149" }, 
+    { "name" : "William H. Gilbert", "party_code" : "MOD", "votes" : "103" }, 
+    { "name" : "Luis Daniel Munoz", "party_code" : "Ind", "votes" : "35" }, 
+    { "name" : "Anne Armstrong", "party_code" : "Com", "votes" : "23" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "10" } ] },
+  { "name" : "Lieutenant Governor", "contest_number" : "305", "total_votes" : "2785", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Paul E. Pence", "party_code" : "REP", "votes" : "1350" }, 
+    { "name" : "Daniel J. McKee", "party_code" : "DEM", "votes" : "1226" }, 
+    { "name" : "Jonathan J. Riccitelli", "party_code" : "Ind", "votes" : "79" }, 
+    { "name" : "Joel J. Hellmann", "party_code" : "MOD", "votes" : "75" }, 
+    { "name" : "Ross K. McCurdy", "party_code" : "Ind", "votes" : "47" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "8" } ] },
+  { "name" : "Secretary of State", "contest_number" : "306", "total_votes" : "2791", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Nellie M. Gorbea", "party_code" : "DEM", "votes" : "1425" }, 
+    { "name" : "Pat V. Cortellessa", "party_code" : "REP", "votes" : "1364" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "2" } ] },
+  { "name" : "Attorney General", "contest_number" : "307", "total_votes" : "2517", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Peter F. Neronha", "party_code" : "DEM", "votes" : "1782" }, 
+    { "name" : "Alan Gordon", "party_code" : "Com", "votes" : "688" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "47" } ] },
+  { "name" : "General Treasurer", "contest_number" : "308", "total_votes" : "2789", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Michael G. Riley", "party_code" : "REP", "votes" : "1475" }, 
+    { "name" : "Seth Magaziner", "party_code" : "DEM", "votes" : "1312" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "2" } ] },
+  { "name" : "Senator in General Assembly District 21", "contest_number" : "329", "total_votes" : "839", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Gordon E. Rogers", "party_code" : "REP", "votes" : "416" }, 
+    { "name" : "James S. Safford", "party_code" : "DEM", "votes" : "245" }, 
+    { "name" : "Michael D. Fine", "party_code" : "Ind", "votes" : "177" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "1" } ] },
+  { "name" : "Senator in General Assembly District 33", "contest_number" : "341", "total_votes" : "1354", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Leonidas P. Raptakis", "party_code" : "DEM", "votes" : "676" }, 
+    { "name" : "Scott R. Copley", "party_code" : "REP", "votes" : "675" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "3" } ] },
+  { "name" : "Senator in General Assembly District 34", "contest_number" : "342", "total_votes" : "586", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Elaine J. Morgan", "party_code" : "REP", "votes" : "393" }, 
+    { "name" : "Jennifer C. Douglas", "party_code" : "DEM", "votes" : "193" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "0" } ] },
+  { "name" : "Representative in General Assembly District 29", "contest_number" : "375", "total_votes" : "2079", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Sherry Roberts", "party_code" : "REP", "votes" : "1411" }, 
+    { "name" : "Ernest J. Nardolillo", "party_code" : "Ind", "votes" : "662" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "6" } ] },
+  { "name" : "Representative in General Assembly District 30", "contest_number" : "376", "total_votes" : "668", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Antonio Giarrusso", "party_code" : "REP", "votes" : "394" }, 
+    { "name" : "Justine A. Caldwell", "party_code" : "DEM", "votes" : "273" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "1" } ] },
+  { "name" : "Town Council TOWN OF WEST GREENWICH", "contest_number" : "642", "total_votes" : "8890", "votes_allowed" : "5", "candidates" : [
+    { "name" : "Mark D. Tourgee", "party_code" : "REP", "votes" : "1887" }, 
+    { "name" : "Robert John Andrews", "party_code" : "REP", "votes" : "1790" }, 
+    { "name" : "Linda Rekas Sloan", "party_code" : "REP", "votes" : "1747" }, 
+    { "name" : "Mark D. Boyer", "party_code" : "REP", "votes" : "1686" }, 
+    { "name" : "Thomas E. Mulcahey", "party_code" : "REP", "votes" : "1668" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "112" } ] },
+  { "name" : "School Committee TOWN OF WEST GREENWICH", "contest_number" : "643", "total_votes" : "3397", "votes_allowed" : "2", "candidates" : [
+    { "name" : "Sheryl R. Green", "party_code" : "REP", "votes" : "1765" }, 
+    { "name" : "Claudine N. Pande", "party_code" : "Ind", "votes" : "1607" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "25" } ] },
+  { "name" : "Town Moderator TOWN OF WEST GREENWICH", "contest_number" : "644", "total_votes" : "2250", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Elaine M. Eccleston", "party_code" : "REP", "votes" : "2224" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "26" } ] },
+  { "name" : "Town Sergeant TOWN OF WEST GREENWICH", "contest_number" : "645", "total_votes" : "2237", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Frank J. Vollucci", "party_code" : "REP", "votes" : "2207" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "30" } ] },
+  { "name" : "1. RHODE ISLAND SCHOOL BUILDINGS - $250,000,000", "contest_number" : "656", "total_votes" : "2683", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1723" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "960" } ] },
+  { "name" : "2. HIGHER EDUCATION FACILITIES - $70,000,000", "contest_number" : "657", "total_votes" : "2671", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1408" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1263" } ] },
+  { "name" : "3. GREEN ECONOMY AND CLEAN WATER - $47,300,000", "contest_number" : "658", "total_votes" : "2683", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1873" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "810" }
+  ]}
+]}

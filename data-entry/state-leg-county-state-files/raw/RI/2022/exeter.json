@@ -1,0 +1,101 @@
+{ "election_name" : "General Election", "election_date" : "November 08, 2022", "last_updated" : "November 22, 2022 02:54 PM", "precinct_count" : "3", "precincts_reporting" : "3", "contests" : [
+  { "name" : "Representative in Congress District 2", "contest_number" : "2", "total_votes" : "3225", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Allan W. Fung", "party_code" : "REP", "votes" : "1708" }, 
+    { "name" : "DEM Seth M. Magaziner", "party_code" : "DEM", "votes" : "1415" }, 
+    { "name" : "MOD William H. Gilbert", "party_code" : "MOD", "votes" : "96" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "6" } ] },
+  { "name" : "Governor", "contest_number" : "3", "total_votes" : "3219", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Ashley Marie Kalus", "party_code" : "REP", "votes" : "1578" }, 
+    { "name" : "DEM Daniel J. McKee", "party_code" : "DEM", "votes" : "1524" }, 
+    { "name" : "Ind Zachary Baker Hurwitz", "party_code" : "Ind", "votes" : "42" }, 
+    { "name" : "Ind Paul A. Rianna, Jr.", "party_code" : "Ind", "votes" : "39" }, 
+    { "name" : "Lib Elijah J. Gizzarelli", "party_code" : "Lib", "votes" : "28" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "8" } ] },
+  { "name" : "Lieutenant Governor", "contest_number" : "4", "total_votes" : "3179", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Aaron C. Guckian", "party_code" : "REP", "votes" : "1729" }, 
+    { "name" : "DEM Sabina Matos", "party_code" : "DEM", "votes" : "1271" }, 
+    { "name" : "Ind Ross K. McCurdy", "party_code" : "Ind", "votes" : "176" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "3" } ] },
+  { "name" : "Secretary of State", "contest_number" : "5", "total_votes" : "3146", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Pat V. Cortellessa", "party_code" : "REP", "votes" : "1665" }, 
+    { "name" : "DEM Gregg Amore", "party_code" : "DEM", "votes" : "1477" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "4" } ] },
+  { "name" : "Attorney General", "contest_number" : "6", "total_votes" : "3177", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Peter F. Neronha", "party_code" : "DEM", "votes" : "1598" }, 
+    { "name" : "REP Charles C. Calenda", "party_code" : "REP", "votes" : "1574" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "5" } ] },
+  { "name" : "General Treasurer", "contest_number" : "7", "total_votes" : "3153", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP James L. Lathrop", "party_code" : "REP", "votes" : "1837" }, 
+    { "name" : "DEM James A. Diossa", "party_code" : "DEM", "votes" : "1311" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "5" } ] },
+  { "name" : "Senator in General Assembly District 34", "contest_number" : "41", "total_votes" : "3169", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Elaine J. Morgan", "party_code" : "REP", "votes" : "1794" }, 
+    { "name" : "DEM Jennifer C. Douglas", "party_code" : "DEM", "votes" : "1373" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "2" } ] },
+  { "name" : "Representative in General Assembly District 31", "contest_number" : "76", "total_votes" : "687", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Julie A. Casimiro", "party_code" : "DEM", "votes" : "372" }, 
+    { "name" : "REP Lisa Marie Leavitt", "party_code" : "REP", "votes" : "314" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "1" } ] },
+  { "name" : "Representative in General Assembly District 39", "contest_number" : "84", "total_votes" : "2495", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Justin K. Price", "party_code" : "REP", "votes" : "1192" }, 
+    { "name" : "DEM Megan L. Cotter", "party_code" : "DEM", "votes" : "1137" }, 
+    { "name" : "Ind Sean Patrick Comella", "party_code" : "Ind", "votes" : "166" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "0" } ] },
+  { "name" : "Town Moderator Town of Exeter", "contest_number" : "183", "total_votes" : "2495", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Peter V. Lacouture", "party_code" : "DEM", "votes" : "2399" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "96" } ] },
+  { "name" : "Town Clerk Town of Exeter", "contest_number" : "184", "total_votes" : "2553", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Lynn M. Hawkins", "party_code" : "DEM", "votes" : "2482" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "71" } ] },
+  { "name" : "School Committee Town of Exeter", "contest_number" : "185", "total_votes" : "3057", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Ind Kevin Phillip McGovern", "party_code" : "Ind", "votes" : "1568" }, 
+    { "name" : "REP Kevin John Robishaw, Jr.", "party_code" : "REP", "votes" : "1482" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "7" } ] },
+  { "name" : "Town Council Town of Exeter", "contest_number" : "186", "total_votes" : "13733", "votes_allowed" : "5", "candidates" : [
+    { "name" : "DEM Olivia DeFrancesco", "party_code" : "DEM", "votes" : "1540" }, 
+    { "name" : "DEM Calvin A. Ellis", "party_code" : "DEM", "votes" : "1510" }, 
+    { "name" : "REP Michael Albert Lefebvre", "party_code" : "REP", "votes" : "1371" }, 
+    { "name" : "REP Diane Bampton Allen", "party_code" : "REP", "votes" : "1370" }, 
+    { "name" : "REP Daniel W. Patterson", "party_code" : "REP", "votes" : "1352" }, 
+    { "name" : "REP Effie A. Lopez", "party_code" : "REP", "votes" : "1341" }, 
+    { "name" : "REP Milan E. Adams, IV", "party_code" : "REP", "votes" : "1292" }, 
+    { "name" : "Ind Francis P. DiGregorio", "party_code" : "Ind", "votes" : "1197" }, 
+    { "name" : "DEM Stephen Andrew Sovet", "party_code" : "DEM", "votes" : "1102" }, 
+    { "name" : "Ind Raymond A. Morrissey, Jr.", "party_code" : "Ind", "votes" : "910" }, 
+    { "name" : "Ind Mark B. Lyles", "party_code" : "Ind", "votes" : "719" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "29" } ] },
+  { "name" : "Town Sergeant Town of Exeter", "contest_number" : "187", "total_votes" : "2713", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Ind Scote N. Miller", "party_code" : "Ind", "votes" : "2668" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "45" } ] },
+  { "name" : "Town Treasurer Town of Exeter", "contest_number" : "188", "total_votes" : "2484", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Maria Lawler", "party_code" : "DEM", "votes" : "2424" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "60" } ] },
+  { "name" : "Director of Social Services Town of Exeter", "contest_number" : "189", "total_votes" : "2593", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Ind Jessica Leah DeMartino", "party_code" : "Ind", "votes" : "2572" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "21" } ] },
+  { "name" : "Zoning Inspector Town of Exeter", "contest_number" : "190", "total_votes" : "2547", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Hal Morgan", "party_code" : "REP", "votes" : "2471" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "76" } ] },
+  { "name" : "1. URI NARRAGANSETT BAY CAMPUS - $100,000,000", "contest_number" : "346", "total_votes" : "3072", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1611" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1461" } ] },
+  { "name" : "2. RHODE ISLAND SCHOOL BUILDINGS - $250,000,000", "contest_number" : "347", "total_votes" : "3068", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1937" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1131" } ] },
+  { "name" : "3. GREEN ECONOMY BONDS - $50,000,000", "contest_number" : "348", "total_votes" : "3074", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1790" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1284" } ] },
+  { "name" : "4. PROCEDURES FOR QUORUM", "contest_number" : "388", "total_votes" : "2890", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1734" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1156" } ] },
+  { "name" : "5. Director of Social Services from Elected to Appointed", "contest_number" : "389", "total_votes" : "2920", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1491" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1429" } ] },
+  { "name" : "6. CHANGE TERM OF THE TOWN CLERK", "contest_number" : "390", "total_votes" : "3006", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1795" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1211" } ] },
+  { "name" : "7. CHANGE TERM OF THE TOWN TREASURER", "contest_number" : "391", "total_votes" : "3015", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1748" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1267" }
+  ]}
+]}

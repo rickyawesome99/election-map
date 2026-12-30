@@ -1,0 +1,94 @@
+{ "election_name" : "General Election", "election_date" : "November 3, 2020", "last_updated" : "November 24, 2020 02:34 PM", "precinct_count" : "9", "precincts_reporting" : "9", "contests" : [
+  { "name" : "Presidential Electors For:", "contest_number" : "301", "total_votes" : "10917", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Joseph R. Biden", "party_code" : "DEM", "votes" : "6649" }, 
+    { "name" : "Donald J. Trump", "party_code" : "REP", "votes" : "3995" }, 
+    { "name" : "Jo Jorgensen", "party_code" : "Lib", "votes" : "148" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "73" }, 
+    { "name" : "Roque &quot;Rocky&quot; De La Fuente", "party_code" : "All", "votes" : "24" }, 
+    { "name" : "Brian Carroll", "party_code" : "AS", "votes" : "15" }, 
+    { "name" : "Gloria La Riva", "party_code" : "S&L", "votes" : "13" } ] },
+  { "name" : "Senator in Congress", "contest_number" : "302", "total_votes" : "10565", "votes_allowed" : "1", "candidates" : [
+    { "name" : "John F. Reed", "party_code" : "DEM", "votes" : "6987" }, 
+    { "name" : "Allen R. Waters", "party_code" : "REP", "votes" : "3565" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "13" } ] },
+  { "name" : "Representative in Congress District 1", "contest_number" : "303", "total_votes" : "9954", "votes_allowed" : "1", "candidates" : [
+    { "name" : "David N. Cicilline", "party_code" : "DEM", "votes" : "6667" }, 
+    { "name" : "Frederick Wysocki", "party_code" : "Ind", "votes" : "1949" }, 
+    { "name" : "Jeffrey Edward Lemire", "party_code" : "Ind", "votes" : "1255" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "83" } ] },
+  { "name" : "Senator in General Assembly District 11", "contest_number" : "315", "total_votes" : "8323", "votes_allowed" : "1", "candidates" : [
+    { "name" : "James Arthur Seveney", "party_code" : "DEM", "votes" : "8006" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "317" } ] },
+  { "name" : "Representative in General Assembly District 69", "contest_number" : "411", "total_votes" : "408", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Susan R. Donovan", "party_code" : "DEM", "votes" : "234" }, 
+    { "name" : "Ann L. Costa", "party_code" : "REP", "votes" : "172" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "2" } ] },
+  { "name" : "Representative in General Assembly District 70", "contest_number" : "412", "total_votes" : "1595", "votes_allowed" : "1", "candidates" : [
+    { "name" : "John G. Edwards", "party_code" : "DEM", "votes" : "1040" }, 
+    { "name" : "Christopher M. Borden", "party_code" : "REP", "votes" : "549" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "6" } ] },
+  { "name" : "Representative in General Assembly District 71", "contest_number" : "413", "total_votes" : "2981", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Michelle E. McGaw", "party_code" : "DEM", "votes" : "1715" }, 
+    { "name" : "Amy E. Veri", "party_code" : "REP", "votes" : "1084" }, 
+    { "name" : "Nathan Joseph Melvin", "party_code" : "Ind", "votes" : "175" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "7" } ] },
+  { "name" : "Representative in General Assembly District 72", "contest_number" : "414", "total_votes" : "5367", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Terri-Denise Cortvriend", "party_code" : "DEM", "votes" : "2985" }, 
+    { "name" : "Kenneth J. Mendonca", "party_code" : "REP", "votes" : "2377" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "5" } ] },
+  { "name" : "Town Council TOWN OF PORTSMOUTH", "contest_number" : "574", "total_votes" : "46600", "votes_allowed" : "7", "candidates" : [
+    { "name" : "Michael A. Buddemeyer", "party_code" : "DEM", "votes" : "6044" }, 
+    { "name" : "Kevin M. Aguiar", "party_code" : "DEM", "votes" : "5931" }, 
+    { "name" : "Keith E. Hamilton", "party_code" : "REP", "votes" : "5881" }, 
+    { "name" : "Linda L. Ujifusa", "party_code" : "DEM", "votes" : "5757" }, 
+    { "name" : "Andrew V. Kelly", "party_code" : "DEM", "votes" : "5721" }, 
+    { "name" : "Daniela T. H. Abbott", "party_code" : "DEM", "votes" : "5666" }, 
+    { "name" : "J. Mark Ryan", "party_code" : "DEM", "votes" : "5521" }, 
+    { "name" : "Leonard Barry Katzman", "party_code" : "DEM", "votes" : "5427" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "652" } ] },
+  { "name" : "School Committee TOWN OF PORTSMOUTH", "contest_number" : "575", "total_votes" : "19166", "votes_allowed" : "3", "candidates" : [
+    { "name" : "Emily A. Copeland", "party_code" : "DEM", "votes" : "6801" }, 
+    { "name" : "Karen E. Marlow McDaid", "party_code" : "DEM", "votes" : "6073" }, 
+    { "name" : "Juan Carlos Payero", "party_code" : "DEM", "votes" : "6014" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "278" } ] },
+  { "name" : "1. CHANGING THE OFFICIAL NAME OF THE STATE", "contest_number" : "624", "total_votes" : "10055", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "5309" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "4746" } ] },
+  { "name" : "2. GRAMMATICAL REVISION AND COUNCIL NUMBER, TERM, SELECT", "contest_number" : "694", "total_votes" : "9728", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "8336" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1392" } ] },
+  { "name" : "3. TOWN COUNCIL, PRESIDING OFFICER TOWN OF PORTSMOUTH", "contest_number" : "695", "total_votes" : "9835", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "8957" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "878" } ] },
+  { "name" : "4. TOWN COUNCIL POWERS TOWN OF PORTSMOUTH", "contest_number" : "696", "total_votes" : "9623", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "8389" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1234" } ] },
+  { "name" : "5. BUDGET, PROVISIONAL TOWN OF PORTSMOUTH", "contest_number" : "697", "total_votes" : "9794", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "9077" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "717" } ] },
+  { "name" : "6. TOWN DEPARTMENTS, FIRE TOWN OF PORTSMOUTH", "contest_number" : "698", "total_votes" : "9872", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "8097" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1775" } ] },
+  { "name" : "7. SCHOOL DEPARTMENT, SCHOOL COMMITTEE COMPENSATION", "contest_number" : "699", "total_votes" : "9647", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "6889" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2758" } ] },
+  { "name" : "8. ORGANIZATION AND RULES, SELECTING CLERK OF THE SCHOOL", "contest_number" : "700", "total_votes" : "9763", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "7539" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2224" } ] },
+  { "name" : "9. APPOINTMENT OF A SUPERINTENDENT TOWN OF PORTSMOUTH", "contest_number" : "701", "total_votes" : "9726", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "8385" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1341" } ] },
+  { "name" : "10. APPOINTMENT AND REMOVAL OF OTHER SCHOOL EMPLOYEES", "contest_number" : "702", "total_votes" : "9516", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "7688" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1828" } ] },
+  { "name" : "11. PUBLIC RECORDS TOWN OF PORTSMOUTH", "contest_number" : "703", "total_votes" : "9650", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "8678" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "972" } ] },
+  { "name" : "12. CONFLICT OF INTEREST TOWN OF PORTSMOUTH", "contest_number" : "704", "total_votes" : "9697", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "8851" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "846" } ] },
+  { "name" : "13. COLLECTIVE BARGAINING TOWN OF PORTSMOUTH", "contest_number" : "705", "total_votes" : "9484", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "6872" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2612" }
+  ]}
+]}

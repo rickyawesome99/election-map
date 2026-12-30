@@ -1,0 +1,94 @@
+{ "election_name" : "General Election", "election_date" : "November 6, 2018", "last_updated" : "November 19, 2018 03:04 PM", "precinct_count" : "3", "precincts_reporting" : "3", "contests" : [
+  { "name" : "Senator in Congress", "contest_number" : "301", "total_votes" : "2986", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Robert G. Flanders, Jr.", "party_code" : "REP", "votes" : "1529" }, 
+    { "name" : "Sheldon Whitehouse", "party_code" : "DEM", "votes" : "1450" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "7" } ] },
+  { "name" : "Representative in Congress District 2", "contest_number" : "303", "total_votes" : "2961", "votes_allowed" : "1", "candidates" : [
+    { "name" : "James R. Langevin", "party_code" : "DEM", "votes" : "1600" }, 
+    { "name" : "Salvatore G. Caiozzo", "party_code" : "REP", "votes" : "1357" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "4" } ] },
+  { "name" : "Governor", "contest_number" : "304", "total_votes" : "2976", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Allan W. Fung", "party_code" : "REP", "votes" : "1420" }, 
+    { "name" : "Gina M. Raimondo", "party_code" : "DEM", "votes" : "1213" }, 
+    { "name" : "Joseph A. Trillo", "party_code" : "Ind", "votes" : "167" }, 
+    { "name" : "William H. Gilbert", "party_code" : "MOD", "votes" : "102" }, 
+    { "name" : "Anne Armstrong", "party_code" : "Com", "votes" : "35" }, 
+    { "name" : "Luis Daniel Munoz", "party_code" : "Ind", "votes" : "33" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "6" } ] },
+  { "name" : "Lieutenant Governor", "contest_number" : "305", "total_votes" : "2888", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Daniel J. McKee", "party_code" : "DEM", "votes" : "1366" }, 
+    { "name" : "Paul E. Pence", "party_code" : "REP", "votes" : "1212" }, 
+    { "name" : "Jonathan J. Riccitelli", "party_code" : "Ind", "votes" : "136" }, 
+    { "name" : "Joel J. Hellmann", "party_code" : "MOD", "votes" : "92" }, 
+    { "name" : "Ross K. McCurdy", "party_code" : "Ind", "votes" : "73" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "9" } ] },
+  { "name" : "Secretary of State", "contest_number" : "306", "total_votes" : "2895", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Nellie M. Gorbea", "party_code" : "DEM", "votes" : "1616" }, 
+    { "name" : "Pat V. Cortellessa", "party_code" : "REP", "votes" : "1274" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "5" } ] },
+  { "name" : "Attorney General", "contest_number" : "307", "total_votes" : "2605", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Peter F. Neronha", "party_code" : "DEM", "votes" : "1893" }, 
+    { "name" : "Alan Gordon", "party_code" : "Com", "votes" : "683" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "29" } ] },
+  { "name" : "General Treasurer", "contest_number" : "308", "total_votes" : "2920", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Seth Magaziner", "party_code" : "DEM", "votes" : "1505" }, 
+    { "name" : "Michael G. Riley", "party_code" : "REP", "votes" : "1411" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "4" } ] },
+  { "name" : "Senator in General Assembly District 34", "contest_number" : "342", "total_votes" : "2909", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Elaine J. Morgan", "party_code" : "REP", "votes" : "1628" }, 
+    { "name" : "Jennifer C. Douglas", "party_code" : "DEM", "votes" : "1279" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "2" } ] },
+  { "name" : "Representative in General Assembly District 31", "contest_number" : "377", "total_votes" : "689", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Julie A. Casimiro", "party_code" : "DEM", "votes" : "621" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "68" } ] },
+  { "name" : "Representative in General Assembly District 39", "contest_number" : "385", "total_votes" : "2047", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Justin K. Price", "party_code" : "REP", "votes" : "1180" }, 
+    { "name" : "William Degnan", "party_code" : "DEM", "votes" : "865" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "2" } ] },
+  { "name" : "Town Moderator TOWN OF EXETER", "contest_number" : "492", "total_votes" : "2311", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Peter V. Lacouture", "party_code" : "DEM", "votes" : "2257" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "54" } ] },
+  { "name" : "Town Clerk TOWN OF EXETER", "contest_number" : "493", "total_votes" : "2390", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Lynn M. Hawkins", "party_code" : "DEM", "votes" : "2339" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "51" } ] },
+  { "name" : "School Committee TOWN OF EXETER", "contest_number" : "494", "total_votes" : "4496", "votes_allowed" : "2", "candidates" : [
+    { "name" : "Diane Bampton Allen", "party_code" : "REP", "votes" : "1562" }, 
+    { "name" : "Theresa C. Donovan", "party_code" : "Ind", "votes" : "1497" }, 
+    { "name" : "Michael J. Picillo", "party_code" : "REP", "votes" : "1397" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "40" } ] },
+  { "name" : "Town Council TOWN OF EXETER", "contest_number" : "495", "total_votes" : "11928", "votes_allowed" : "5", "candidates" : [
+    { "name" : "Calvin A. Ellis", "party_code" : "DEM", "votes" : "1580" }, 
+    { "name" : "Francis Paul DiGregorio", "party_code" : "Ind", "votes" : "1339" }, 
+    { "name" : "Robert M. Conn", "party_code" : "DEM", "votes" : "1311" }, 
+    { "name" : "Manuel Andrews", "party_code" : "DEM", "votes" : "1306" }, 
+    { "name" : "Daniel W. Patterson", "party_code" : "REP", "votes" : "1280" }, 
+    { "name" : "Francis T. Maher, Jr.", "party_code" : "REP", "votes" : "1274" }, 
+    { "name" : "Raymond A. Morrissey, Jr.", "party_code" : "Ind", "votes" : "1170" }, 
+    { "name" : "Marvin John Hughes", "party_code" : "Ind", "votes" : "999" }, 
+    { "name" : "Edward F. Nataly", "party_code" : "Ind", "votes" : "991" }, 
+    { "name" : "Erik Gjelsvik", "party_code" : "Ind", "votes" : "634" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "44" } ] },
+  { "name" : "Town Sergeant TOWN OF EXETER", "contest_number" : "496", "total_votes" : "2419", "votes_allowed" : "1", "candidates" : [
+    { "name" : "William G. Donovan", "party_code" : "Ind", "votes" : "2390" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "29" } ] },
+  { "name" : "Town Treasurer TOWN OF EXETER", "contest_number" : "497", "total_votes" : "2329", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Maria Lawler", "party_code" : "DEM", "votes" : "2286" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "43" } ] },
+  { "name" : "Director Of Social Services TOWN OF EXETER", "contest_number" : "498", "total_votes" : "2340", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Christine Heart-Skaggs", "party_code" : "Ind", "votes" : "2326" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "14" } ] },
+  { "name" : "Zoning Inspector TOWN OF EXETER", "contest_number" : "499", "total_votes" : "2759", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Hal Morgan", "party_code" : "REP", "votes" : "1554" }, 
+    { "name" : "Richard H. Armstrong", "party_code" : "Ind", "votes" : "1200" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "5" } ] },
+  { "name" : "1. RHODE ISLAND SCHOOL BUILDINGS - $250,000,000", "contest_number" : "656", "total_votes" : "2854", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1862" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "992" } ] },
+  { "name" : "2. HIGHER EDUCATION FACILITIES - $70,000,000", "contest_number" : "657", "total_votes" : "2846", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1439" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1407" } ] },
+  { "name" : "3. GREEN ECONOMY AND CLEAN WATER - $47,300,000", "contest_number" : "658", "total_votes" : "2851", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2002" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "849" }
+  ]}
+]}

@@ -1,0 +1,72 @@
+{ "election_name" : "General Election", "election_date" : "November 3, 2020", "last_updated" : "November 24, 2020 02:34 PM", "precinct_count" : "17", "precincts_reporting" : "17", "contests" : [
+  { "name" : "Presidential Electors For:", "contest_number" : "301", "total_votes" : "16851", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Joseph R. Biden", "party_code" : "DEM", "votes" : "9438" }, 
+    { "name" : "Donald J. Trump", "party_code" : "REP", "votes" : "7129" }, 
+    { "name" : "Jo Jorgensen", "party_code" : "Lib", "votes" : "145" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "66" }, 
+    { "name" : "Gloria La Riva", "party_code" : "S&L", "votes" : "31" }, 
+    { "name" : "Brian Carroll", "party_code" : "AS", "votes" : "23" }, 
+    { "name" : "Roque &quot;Rocky&quot; De La Fuente", "party_code" : "All", "votes" : "19" } ] },
+  { "name" : "Senator in Congress", "contest_number" : "302", "total_votes" : "15910", "votes_allowed" : "1", "candidates" : [
+    { "name" : "John F. Reed", "party_code" : "DEM", "votes" : "10569" }, 
+    { "name" : "Allen R. Waters", "party_code" : "REP", "votes" : "5301" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "40" } ] },
+  { "name" : "Representative in Congress District 1", "contest_number" : "303", "total_votes" : "15459", "votes_allowed" : "1", "candidates" : [
+    { "name" : "David N. Cicilline", "party_code" : "DEM", "votes" : "10420" }, 
+    { "name" : "Frederick Wysocki", "party_code" : "Ind", "votes" : "2809" }, 
+    { "name" : "Jeffrey Edward Lemire", "party_code" : "Ind", "votes" : "2085" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "145" } ] },
+  { "name" : "Senator in General Assembly District 4", "contest_number" : "308", "total_votes" : "6945", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Dominick J. Ruggerio", "party_code" : "DEM", "votes" : "6593" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "352" } ] },
+  { "name" : "Senator in General Assembly District 7", "contest_number" : "311", "total_votes" : "2009", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Frank A. Ciccone", "party_code" : "DEM", "votes" : "1935" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "74" } ] },
+  { "name" : "Senator in General Assembly District 15", "contest_number" : "319", "total_votes" : "612", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Meghan E. Kallman", "party_code" : "DEM", "votes" : "585" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "27" } ] },
+  { "name" : "Senator in General Assembly District 17", "contest_number" : "321", "total_votes" : "1735", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Thomas J. Paolino", "party_code" : "REP", "votes" : "950" }, 
+    { "name" : "John Douglas Barr, II", "party_code" : "DEM", "votes" : "784" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "1" } ] },
+  { "name" : "Senator in General Assembly District 22", "contest_number" : "326", "total_votes" : "2916", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Stephen R. Archambault", "party_code" : "DEM", "votes" : "1757" }, 
+    { "name" : "Paul M. Santucci", "party_code" : "REP", "votes" : "913" }, 
+    { "name" : "Stephen G. Tocco", "party_code" : "Ind", "votes" : "240" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "6" } ] },
+  { "name" : "Representative in General Assembly District 6", "contest_number" : "348", "total_votes" : "1855", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Raymond A. Hull", "party_code" : "DEM", "votes" : "1463" }, 
+    { "name" : "Jorge Porras", "party_code" : "Ind", "votes" : "378" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "14" } ] },
+  { "name" : "Representative in General Assembly District 54", "contest_number" : "396", "total_votes" : "5678", "votes_allowed" : "1", "candidates" : [
+    { "name" : "William W. O&#39;Brien", "party_code" : "DEM", "votes" : "5481" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "197" } ] },
+  { "name" : "Representative in General Assembly District 55", "contest_number" : "397", "total_votes" : "6077", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Arthur J. Corvese", "party_code" : "DEM", "votes" : "5872" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "205" } ] },
+  { "name" : "Mayor TOWN OF NORTH PROVIDENCE", "contest_number" : "555", "total_votes" : "14689", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Charles Lombardi", "party_code" : "DEM", "votes" : "14050" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "639" } ] },
+  { "name" : "Council District 1 North Providence", "contest_number" : "556", "total_votes" : "4258", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Steven A. Loporchio", "party_code" : "DEM", "votes" : "4146" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "112" } ] },
+  { "name" : "Council District 2 North Providence", "contest_number" : "557", "total_votes" : "4692", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Kenneth J. Amoriggi, II", "party_code" : "DEM", "votes" : "4570" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "122" } ] },
+  { "name" : "Council District 3 North Providence", "contest_number" : "558", "total_votes" : "4497", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Steven Di Lorenzo", "party_code" : "DEM", "votes" : "4348" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "149" } ] },
+  { "name" : "School Committee District 1 North Providence", "contest_number" : "559", "total_votes" : "4179", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Gina M. Picard", "party_code" : "DEM", "votes" : "4041" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "138" } ] },
+  { "name" : "School Committee District 2 North Providence", "contest_number" : "560", "total_votes" : "4768", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Roderick E. Da Silva", "party_code" : "DEM", "votes" : "4608" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "160" } ] },
+  { "name" : "School Committee District 3 North Providence", "contest_number" : "561", "total_votes" : "4489", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Steven M. Andreozzi", "party_code" : "DEM", "votes" : "4330" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "159" } ] },
+  { "name" : "1. CHANGING THE OFFICIAL NAME OF THE STATE", "contest_number" : "624", "total_votes" : "14886", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "7707" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "7179" }
+  ]}
+]}

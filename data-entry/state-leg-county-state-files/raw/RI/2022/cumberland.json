@@ -1,0 +1,88 @@
+{ "election_name" : "General Election", "election_date" : "November 08, 2022", "last_updated" : "November 22, 2022 02:54 PM", "precinct_count" : "14", "precincts_reporting" : "14", "contests" : [
+  { "name" : "Representative in Congress District 1", "contest_number" : "1", "total_votes" : "13299", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM David N. Cicilline", "party_code" : "DEM", "votes" : "7329" }, 
+    { "name" : "REP Allen R. Waters", "party_code" : "REP", "votes" : "5937" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "33" } ] },
+  { "name" : "Governor", "contest_number" : "3", "total_votes" : "13398", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Daniel J. McKee", "party_code" : "DEM", "votes" : "7587" }, 
+    { "name" : "REP Ashley Marie Kalus", "party_code" : "REP", "votes" : "5400" }, 
+    { "name" : "Ind Zachary Baker Hurwitz", "party_code" : "Ind", "votes" : "152" }, 
+    { "name" : "Ind Paul A. Rianna, Jr.", "party_code" : "Ind", "votes" : "117" }, 
+    { "name" : "Lib Elijah J. Gizzarelli", "party_code" : "Lib", "votes" : "93" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "49" } ] },
+  { "name" : "Lieutenant Governor", "contest_number" : "4", "total_votes" : "13244", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Sabina Matos", "party_code" : "DEM", "votes" : "6372" }, 
+    { "name" : "REP Aaron C. Guckian", "party_code" : "REP", "votes" : "6151" }, 
+    { "name" : "Ind Ross K. McCurdy", "party_code" : "Ind", "votes" : "696" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "25" } ] },
+  { "name" : "Secretary of State", "contest_number" : "5", "total_votes" : "13137", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Gregg Amore", "party_code" : "DEM", "votes" : "7329" }, 
+    { "name" : "REP Pat V. Cortellessa", "party_code" : "REP", "votes" : "5787" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "21" } ] },
+  { "name" : "Attorney General", "contest_number" : "6", "total_votes" : "13199", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Peter F. Neronha", "party_code" : "DEM", "votes" : "7792" }, 
+    { "name" : "REP Charles C. Calenda", "party_code" : "REP", "votes" : "5391" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "16" } ] },
+  { "name" : "General Treasurer", "contest_number" : "7", "total_votes" : "13168", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM James A. Diossa", "party_code" : "DEM", "votes" : "6765" }, 
+    { "name" : "REP James L. Lathrop", "party_code" : "REP", "votes" : "6380" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "23" } ] },
+  { "name" : "Senator in General Assembly District 19", "contest_number" : "26", "total_votes" : "9455", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Ryan W. Pearson", "party_code" : "DEM", "votes" : "5602" }, 
+    { "name" : "REP Dionne Marie Larson", "party_code" : "REP", "votes" : "3826" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "27" } ] },
+  { "name" : "Senator in General Assembly District 20", "contest_number" : "27", "total_votes" : "3688", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Roger A. Picard", "party_code" : "DEM", "votes" : "2150" }, 
+    { "name" : "REP Jonathan Matthew Resendes", "party_code" : "REP", "votes" : "1535" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "3" } ] },
+  { "name" : "Representative in General Assembly District 45", "contest_number" : "90", "total_votes" : "3876", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Mia A. Ackerman", "party_code" : "DEM", "votes" : "2129" }, 
+    { "name" : "REP Thomas Alexander Rando", "party_code" : "REP", "votes" : "1740" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "7" } ] },
+  { "name" : "Representative in General Assembly District 51", "contest_number" : "96", "total_votes" : "203", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Robert D. Phillips", "party_code" : "DEM", "votes" : "184" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "19" } ] },
+  { "name" : "Representative in General Assembly District 52", "contest_number" : "97", "total_votes" : "6418", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Alex Daniel Marszalkowski", "party_code" : "DEM", "votes" : "3609" }, 
+    { "name" : "REP Christopher J. Hogan", "party_code" : "REP", "votes" : "2797" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "12" } ] },
+  { "name" : "Representative in General Assembly District 57", "contest_number" : "102", "total_votes" : "2667", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Brandon T. Voas", "party_code" : "DEM", "votes" : "1480" }, 
+    { "name" : "REP Dennis Huard", "party_code" : "REP", "votes" : "844" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "343" } ] },
+  { "name" : "Non-Partisan Fire Committee At-Large Town of Cumberland", "contest_number" : "159", "total_votes" : "16349", "votes_allowed" : "2", "candidates" : [
+    { "name" : "Timothy E. Hogan", "party_code" : "NON", "votes" : "8878" }, 
+    { "name" : "Dana L. Jones", "party_code" : "NON", "votes" : "7263" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "208" } ] },
+  { "name" : "Non-Partisan Fire Committee Cumberland District 1", "contest_number" : "160", "total_votes" : "1641", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Robert Alan Archambault", "party_code" : "NON", "votes" : "1606" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "35" } ] },
+  { "name" : "Non-Partisan Fire Committee Cumberland District 2", "contest_number" : "161", "total_votes" : "2147", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Paul W. Santoro", "party_code" : "NON", "votes" : "2114" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "33" } ] },
+  { "name" : "Non-Partisan Fire Committee Cumberland District 3", "contest_number" : "162", "total_votes" : "2187", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Cynthia Marian Ouellette", "party_code" : "NON", "votes" : "2149" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "38" } ] },
+  { "name" : "Non-Partisan Fire Committee Cumberland District 4", "contest_number" : "163", "total_votes" : "2405", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Phillip C. Koutsogiane", "party_code" : "NON", "votes" : "2368" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "37" } ] },
+  { "name" : "Non-Partisan Fire Committee Cumberland District 5", "contest_number" : "164", "total_votes" : "2099", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Vincent M. Picone", "party_code" : "NON", "votes" : "2056" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "43" } ] },
+  { "name" : "1. URI NARRAGANSETT BAY CAMPUS - $100,000,000", "contest_number" : "346", "total_votes" : "12871", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "6836" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "6035" } ] },
+  { "name" : "2. RHODE ISLAND SCHOOL BUILDINGS - $250,000,000", "contest_number" : "347", "total_votes" : "12975", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "9549" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3426" } ] },
+  { "name" : "3. GREEN ECONOMY BONDS - $50,000,000", "contest_number" : "348", "total_votes" : "12893", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "8314" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "4579" } ] },
+  { "name" : "4. TOWN COUNCIL NON-PARTISAN ELECTIONS", "contest_number" : "383", "total_votes" : "12578", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "8018" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "4560" } ] },
+  { "name" : "5. RHODE ISLAND CANNABIS ACT - LOCAL LICENSING", "contest_number" : "384", "total_votes" : "12868", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "6979" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "5889" }
+  ]}
+]}

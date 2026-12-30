@@ -1,0 +1,78 @@
+{ "election_name" : "General Election", "election_date" : "November 3, 2020", "last_updated" : "November 24, 2020 02:34 PM", "precinct_count" : "19", "precincts_reporting" : "19", "contests" : [
+  { "name" : "Presidential Electors For:", "contest_number" : "301", "total_votes" : "20004", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Donald J. Trump", "party_code" : "REP", "votes" : "10461" }, 
+    { "name" : "Joseph R. Biden", "party_code" : "DEM", "votes" : "9123" }, 
+    { "name" : "Jo Jorgensen", "party_code" : "Lib", "votes" : "232" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "89" }, 
+    { "name" : "Roque &quot;Rocky&quot; De La Fuente", "party_code" : "All", "votes" : "40" }, 
+    { "name" : "Brian Carroll", "party_code" : "AS", "votes" : "37" }, 
+    { "name" : "Gloria La Riva", "party_code" : "S&L", "votes" : "22" } ] },
+  { "name" : "Senator in Congress", "contest_number" : "302", "total_votes" : "19253", "votes_allowed" : "1", "candidates" : [
+    { "name" : "John F. Reed", "party_code" : "DEM", "votes" : "10440" }, 
+    { "name" : "Allen R. Waters", "party_code" : "REP", "votes" : "8788" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "25" } ] },
+  { "name" : "Representative in Congress District 2", "contest_number" : "304", "total_votes" : "19255", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Robert B. Lancia", "party_code" : "REP", "votes" : "9696" }, 
+    { "name" : "James R. Langevin", "party_code" : "DEM", "votes" : "9532" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "27" } ] },
+  { "name" : "Senator in General Assembly District 21", "contest_number" : "325", "total_votes" : "4795", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Gordon E. Rogers", "party_code" : "REP", "votes" : "4572" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "223" } ] },
+  { "name" : "Senator in General Assembly District 33", "contest_number" : "337", "total_votes" : "10566", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Leonidas P. Raptakis", "party_code" : "DEM", "votes" : "9927" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "639" } ] },
+  { "name" : "Representative in General Assembly District 25", "contest_number" : "367", "total_votes" : "1120", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Thomas E. Noret", "party_code" : "DEM", "votes" : "1058" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "62" } ] },
+  { "name" : "Representative in General Assembly District 26", "contest_number" : "368", "total_votes" : "1732", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Patricia L. Morgan", "party_code" : "REP", "votes" : "1021" }, 
+    { "name" : "James B. Jackson", "party_code" : "DEM", "votes" : "703" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "8" } ] },
+  { "name" : "Representative in General Assembly District 27", "contest_number" : "369", "total_votes" : "939", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Patricia A. Serpa", "party_code" : "DEM", "votes" : "887" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "52" } ] },
+  { "name" : "Representative in General Assembly District 28", "contest_number" : "370", "total_votes" : "7953", "votes_allowed" : "1", "candidates" : [
+    { "name" : "George A. Nardone", "party_code" : "REP", "votes" : "4641" }, 
+    { "name" : "Scott J. Guthrie", "party_code" : "DEM", "votes" : "3302" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "10" } ] },
+  { "name" : "Representative in General Assembly District 29", "contest_number" : "371", "total_votes" : "4338", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Sherry Roberts", "party_code" : "REP", "votes" : "4174" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "164" } ] },
+  { "name" : "Representative in General Assembly District 40", "contest_number" : "382", "total_votes" : "1566", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Michael W. Chippendale", "party_code" : "REP", "votes" : "1030" }, 
+    { "name" : "Linda A. Nichols", "party_code" : "DEM", "votes" : "534" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "2" } ] },
+  { "name" : "Non-Partisan Town Council District 2 Coventry", "contest_number" : "438", "total_votes" : "3419", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Jennifer M. Ludwig", "party_code" : "NON", "votes" : "1740" }, 
+    { "name" : "Bradford A. Mayer", "party_code" : "NON", "votes" : "1660" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "19" } ] },
+  { "name" : "Non-Partisan Town Council District 3 Coventry", "contest_number" : "439", "total_votes" : "2742", "votes_allowed" : "1", "candidates" : [
+    { "name" : "James E. LeBlanc", "party_code" : "NON", "votes" : "2667" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "75" } ] },
+  { "name" : "Non-Partisan Town Council District 5 Coventry", "contest_number" : "440", "total_votes" : "3638", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Kimberly A. Shockley", "party_code" : "NON", "votes" : "1896" }, 
+    { "name" : "Debra L. Bacon", "party_code" : "NON", "votes" : "1693" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "49" } ] },
+  { "name" : "Non-Partisan School Committee District 1 Coventry", "contest_number" : "441", "total_votes" : "2890", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Lucas W. Murray", "party_code" : "NON", "votes" : "2813" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "77" } ] },
+  { "name" : "Non-Partisan School Committee District 4 Coventry", "contest_number" : "442", "total_votes" : "2698", "votes_allowed" : "1", "candidates" : [
+    { "name" : "David P. Florio", "party_code" : "NON", "votes" : "2617" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "81" } ] },
+  { "name" : "1. CHANGING THE OFFICIAL NAME OF THE STATE", "contest_number" : "624", "total_votes" : "18953", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "11278" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "7675" } ] },
+  { "name" : "2. TOWN MANAGER QUALIFICATIONS TOWN OF COVENTRY", "contest_number" : "640", "total_votes" : "18204", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "11870" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "6334" } ] },
+  { "name" : "3. GENERAL PROVISIONS TOWN OF COVENTRY", "contest_number" : "641", "total_votes" : "17928", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "14360" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3568" } ] },
+  { "name" : "4. REQUIRING PUBLIC COMMENT ON COUNCIL MEETING AGENDAS", "contest_number" : "642", "total_votes" : "17580", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "14918" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2662" } ] },
+  { "name" : "5. ACTING TOWN MANAGER TOWN OF COVENTRY", "contest_number" : "643", "total_votes" : "17986", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "13553" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "4433" }
+  ]}
+]}

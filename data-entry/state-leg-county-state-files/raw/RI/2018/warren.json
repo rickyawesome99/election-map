@@ -1,0 +1,78 @@
+{ "election_name" : "General Election", "election_date" : "November 6, 2018", "last_updated" : "November 19, 2018 03:04 PM", "precinct_count" : "3", "precincts_reporting" : "3", "contests" : [
+  { "name" : "Senator in Congress", "contest_number" : "301", "total_votes" : "4005", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Sheldon Whitehouse", "party_code" : "DEM", "votes" : "2463" }, 
+    { "name" : "Robert G. Flanders, Jr.", "party_code" : "REP", "votes" : "1534" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "8" } ] },
+  { "name" : "Representative in Congress District 1", "contest_number" : "302", "total_votes" : "3976", "votes_allowed" : "1", "candidates" : [
+    { "name" : "David N. Cicilline", "party_code" : "DEM", "votes" : "2511" }, 
+    { "name" : "Patrick J. Donovan", "party_code" : "REP", "votes" : "1458" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "7" } ] },
+  { "name" : "Governor", "contest_number" : "304", "total_votes" : "3989", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Gina M. Raimondo", "party_code" : "DEM", "votes" : "2162" }, 
+    { "name" : "Allan W. Fung", "party_code" : "REP", "votes" : "1387" }, 
+    { "name" : "Joseph A. Trillo", "party_code" : "Ind", "votes" : "192" }, 
+    { "name" : "William H. Gilbert", "party_code" : "MOD", "votes" : "119" }, 
+    { "name" : "Luis Daniel Munoz", "party_code" : "Ind", "votes" : "62" }, 
+    { "name" : "Anne Armstrong", "party_code" : "Com", "votes" : "50" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "17" } ] },
+  { "name" : "Lieutenant Governor", "contest_number" : "305", "total_votes" : "3850", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Daniel J. McKee", "party_code" : "DEM", "votes" : "2356" }, 
+    { "name" : "Paul E. Pence", "party_code" : "REP", "votes" : "1091" }, 
+    { "name" : "Joel J. Hellmann", "party_code" : "MOD", "votes" : "142" }, 
+    { "name" : "Jonathan J. Riccitelli", "party_code" : "Ind", "votes" : "119" }, 
+    { "name" : "Ross K. McCurdy", "party_code" : "Ind", "votes" : "98" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "44" } ] },
+  { "name" : "Secretary of State", "contest_number" : "306", "total_votes" : "3905", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Nellie M. Gorbea", "party_code" : "DEM", "votes" : "2672" }, 
+    { "name" : "Pat V. Cortellessa", "party_code" : "REP", "votes" : "1232" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "1" } ] },
+  { "name" : "Attorney General", "contest_number" : "307", "total_votes" : "3662", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Peter F. Neronha", "party_code" : "DEM", "votes" : "2876" }, 
+    { "name" : "Alan Gordon", "party_code" : "Com", "votes" : "750" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "36" } ] },
+  { "name" : "General Treasurer", "contest_number" : "308", "total_votes" : "3897", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Seth Magaziner", "party_code" : "DEM", "votes" : "2577" }, 
+    { "name" : "Michael G. Riley", "party_code" : "REP", "votes" : "1313" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "7" } ] },
+  { "name" : "Senator in General Assembly District 10", "contest_number" : "318", "total_votes" : "3464", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Walter S. Felag, Jr.", "party_code" : "DEM", "votes" : "3351" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "113" } ] },
+  { "name" : "Representative in General Assembly District 67", "contest_number" : "413", "total_votes" : "2173", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Jason Knight", "party_code" : "DEM", "votes" : "1448" }, 
+    { "name" : "Daryl Gould", "party_code" : "Lib", "votes" : "696" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "29" } ] },
+  { "name" : "Representative in General Assembly District 68", "contest_number" : "414", "total_votes" : "1568", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Laufton Ascencao", "party_code" : "DEM", "votes" : "1017" }, 
+    { "name" : "William James Hunt, Jr.", "party_code" : "Lib", "votes" : "540" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "11" } ] },
+  { "name" : "Town Council TOWN OF WARREN", "contest_number" : "625", "total_votes" : "15413", "votes_allowed" : "5", "candidates" : [
+    { "name" : "Joseph A. DePasquale", "party_code" : "Ind", "votes" : "2440" }, 
+    { "name" : "Keri M. Cronin", "party_code" : "DEM", "votes" : "2272" }, 
+    { "name" : "John W. Hanley", "party_code" : "Ind", "votes" : "1962" }, 
+    { "name" : "Steven P. Calenda", "party_code" : "Ind", "votes" : "1953" }, 
+    { "name" : "P. Brandt Heckert", "party_code" : "DEM", "votes" : "1900" }, 
+    { "name" : "June S. Speakman", "party_code" : "DEM", "votes" : "1836" }, 
+    { "name" : "Keith Edward Phillis", "party_code" : "DEM", "votes" : "1615" }, 
+    { "name" : "Barry L. Lial", "party_code" : "Ind", "votes" : "1344" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "91" } ] },
+  { "name" : "Non-Partisan Bristol/Warren Regional School Committee", "contest_number" : "626", "total_votes" : "3583", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Erin P. Schofield", "party_code" : "NON", "votes" : "1869" }, 
+    { "name" : "Charles A. Thibaudeau, Jr.", "party_code" : "NON", "votes" : "1694" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "20" } ] },
+  { "name" : "1. RHODE ISLAND SCHOOL BUILDINGS - $250,000,000", "contest_number" : "656", "total_votes" : "3846", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2950" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "896" } ] },
+  { "name" : "2. HIGHER EDUCATION FACILITIES - $70,000,000", "contest_number" : "657", "total_votes" : "3803", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2135" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1668" } ] },
+  { "name" : "3. GREEN ECONOMY AND CLEAN WATER - $47,300,000", "contest_number" : "658", "total_votes" : "3826", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "3053" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "773" } ] },
+  { "name" : "QUESTIONS 4 -5 AMENDMENTS TO THE WARREN HOME RULE", "contest_number" : "731", "total_votes" : "3749", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2222" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1527" } ] },
+  { "name" : "5. ADVERTISEMENT OF THE FINAL BUDGET TOWN OF WARREN", "contest_number" : "732", "total_votes" : "3753", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2322" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1431" }
+  ]}
+]}

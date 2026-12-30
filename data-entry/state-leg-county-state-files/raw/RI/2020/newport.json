@@ -1,0 +1,73 @@
+{ "election_name" : "General Election", "election_date" : "November 3, 2020", "last_updated" : "November 24, 2020 02:34 PM", "precinct_count" : "10", "precincts_reporting" : "10", "contests" : [
+  { "name" : "Presidential Electors For:", "contest_number" : "301", "total_votes" : "10712", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Joseph R. Biden", "party_code" : "DEM", "votes" : "7866" }, 
+    { "name" : "Donald J. Trump", "party_code" : "REP", "votes" : "2662" }, 
+    { "name" : "Jo Jorgensen", "party_code" : "Lib", "votes" : "85" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "61" }, 
+    { "name" : "Roque &quot;Rocky&quot; De La Fuente", "party_code" : "All", "votes" : "16" }, 
+    { "name" : "Brian Carroll", "party_code" : "AS", "votes" : "12" }, 
+    { "name" : "Gloria La Riva", "party_code" : "S&L", "votes" : "10" } ] },
+  { "name" : "Senator in Congress", "contest_number" : "302", "total_votes" : "10205", "votes_allowed" : "1", "candidates" : [
+    { "name" : "John F. Reed", "party_code" : "DEM", "votes" : "7917" }, 
+    { "name" : "Allen R. Waters", "party_code" : "REP", "votes" : "2276" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "12" } ] },
+  { "name" : "Representative in Congress District 1", "contest_number" : "303", "total_votes" : "9761", "votes_allowed" : "1", "candidates" : [
+    { "name" : "David N. Cicilline", "party_code" : "DEM", "votes" : "7651" }, 
+    { "name" : "Frederick Wysocki", "party_code" : "Ind", "votes" : "1184" }, 
+    { "name" : "Jeffrey Edward Lemire", "party_code" : "Ind", "votes" : "882" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "44" } ] },
+  { "name" : "Senator in General Assembly District 12", "contest_number" : "316", "total_votes" : "948", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Louis P. DiPalma", "party_code" : "DEM", "votes" : "926" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "22" } ] },
+  { "name" : "Senator in General Assembly District 13", "contest_number" : "317", "total_votes" : "7304", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Dawn M. Euer", "party_code" : "DEM", "votes" : "7085" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "219" } ] },
+  { "name" : "Representative in General Assembly District 73", "contest_number" : "415", "total_votes" : "3321", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Marvin L. Abney", "party_code" : "DEM", "votes" : "3247" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "74" } ] },
+  { "name" : "Representative in General Assembly District 75", "contest_number" : "417", "total_votes" : "5970", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Lauren H. Carson", "party_code" : "DEM", "votes" : "4143" }, 
+    { "name" : "Patrick J. Donovan", "party_code" : "REP", "votes" : "1820" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "7" } ] },
+  { "name" : "Non-Partisan Council-At-Large CITY OF NEWPORT", "contest_number" : "538", "total_votes" : "28653", "votes_allowed" : "4", "candidates" : [
+    { "name" : "Jeanne-Marie Napolitano", "party_code" : "NON", "votes" : "4758" }, 
+    { "name" : "Jamie P. Bova", "party_code" : "NON", "votes" : "4716" }, 
+    { "name" : "Lynn Underwood Ceglie", "party_code" : "NON", "votes" : "3951" }, 
+    { "name" : "Elizabeth Fuerte", "party_code" : "NON", "votes" : "3659" }, 
+    { "name" : "Kevin Michaud", "party_code" : "NON", "votes" : "3634" }, 
+    { "name" : "Susan D. Taylor", "party_code" : "NON", "votes" : "3615" }, 
+    { "name" : "Elizabeth Evans Cullen", "party_code" : "NON", "votes" : "2382" }, 
+    { "name" : "Justin S. McLaughlin", "party_code" : "NON", "votes" : "1495" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "443" } ] },
+  { "name" : "Non-Partisan Council Ward 1 Newport", "contest_number" : "539", "total_votes" : "2329", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Angela McCalla", "party_code" : "NON", "votes" : "1610" }, 
+    { "name" : "Hugo J. DeAscentis, Jr.", "party_code" : "NON", "votes" : "711" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "8" } ] },
+  { "name" : "Non-Partisan Council Ward 2 Newport", "contest_number" : "540", "total_votes" : "3588", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Charles M. Holder, Jr.", "party_code" : "NON", "votes" : "1813" }, 
+    { "name" : "Kim M. Salerno", "party_code" : "NON", "votes" : "1761" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "14" } ] },
+  { "name" : "Non-Partisan Council Ward 3 Newport", "contest_number" : "541", "total_votes" : "3117", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Kathryn E. Leonard", "party_code" : "NON", "votes" : "1625" }, 
+    { "name" : "Paul E. Marshall", "party_code" : "NON", "votes" : "1483" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "9" } ] },
+  { "name" : "Non-Partisan School Committee CITY OF NEWPORT", "contest_number" : "542", "total_votes" : "38882", "votes_allowed" : "7", "candidates" : [
+    { "name" : "Rebecca Bolan", "party_code" : "NON", "votes" : "4671" }, 
+    { "name" : "Stephanie J. Winslow", "party_code" : "NON", "votes" : "4562" }, 
+    { "name" : "Raymond E. Gomes", "party_code" : "NON", "votes" : "4547" }, 
+    { "name" : "Sandra J. Flowers", "party_code" : "NON", "votes" : "4396" }, 
+    { "name" : "Louisa H. Boatwright", "party_code" : "NON", "votes" : "4354" }, 
+    { "name" : "James A. Dring", "party_code" : "NON", "votes" : "4056" }, 
+    { "name" : "Robert J. Leary", "party_code" : "NON", "votes" : "3723" }, 
+    { "name" : "David R. Carlin, III", "party_code" : "NON", "votes" : "3441" }, 
+    { "name" : "Michael J. Cullen", "party_code" : "NON", "votes" : "2607" }, 
+    { "name" : "Nycole S. Matthews", "party_code" : "NON", "votes" : "2356" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "169" } ] },
+  { "name" : "1. CHANGING THE OFFICIAL NAME OF THE STATE", "contest_number" : "624", "total_votes" : "9934", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "5956" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3978" } ] },
+  { "name" : "2. ADDITION TO PELL ELEMENTARY AND CONSTRUCTION OF HS", "contest_number" : "685", "total_votes" : "10014", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "7838" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2176" }
+  ]}
+]}

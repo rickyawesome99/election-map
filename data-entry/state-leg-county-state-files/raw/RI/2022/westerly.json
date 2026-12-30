@@ -1,0 +1,102 @@
+{ "election_name" : "General Election", "election_date" : "November 08, 2022", "last_updated" : "November 22, 2022 02:54 PM", "precinct_count" : "7", "precincts_reporting" : "7", "contests" : [
+  { "name" : "Representative in Congress District 2", "contest_number" : "2", "total_votes" : "9594", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Seth M. Magaziner", "party_code" : "DEM", "votes" : "4917" }, 
+    { "name" : "REP Allan W. Fung", "party_code" : "REP", "votes" : "4326" }, 
+    { "name" : "MOD William H. Gilbert", "party_code" : "MOD", "votes" : "342" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "9" } ] },
+  { "name" : "Governor", "contest_number" : "3", "total_votes" : "9592", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Daniel J. McKee", "party_code" : "DEM", "votes" : "5426" }, 
+    { "name" : "REP Ashley Marie Kalus", "party_code" : "REP", "votes" : "3904" }, 
+    { "name" : "Ind Zachary Baker Hurwitz", "party_code" : "Ind", "votes" : "87" }, 
+    { "name" : "Ind Paul A. Rianna, Jr.", "party_code" : "Ind", "votes" : "85" }, 
+    { "name" : "Lib Elijah J. Gizzarelli", "party_code" : "Lib", "votes" : "75" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "15" } ] },
+  { "name" : "Lieutenant Governor", "contest_number" : "4", "total_votes" : "9344", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Sabina Matos", "party_code" : "DEM", "votes" : "4625" }, 
+    { "name" : "REP Aaron C. Guckian", "party_code" : "REP", "votes" : "4187" }, 
+    { "name" : "Ind Ross K. McCurdy", "party_code" : "Ind", "votes" : "526" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "6" } ] },
+  { "name" : "Secretary of State", "contest_number" : "5", "total_votes" : "9272", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Gregg Amore", "party_code" : "DEM", "votes" : "5162" }, 
+    { "name" : "REP Pat V. Cortellessa", "party_code" : "REP", "votes" : "4101" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "9" } ] },
+  { "name" : "Attorney General", "contest_number" : "6", "total_votes" : "9345", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Peter F. Neronha", "party_code" : "DEM", "votes" : "5306" }, 
+    { "name" : "REP Charles C. Calenda", "party_code" : "REP", "votes" : "4034" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "5" } ] },
+  { "name" : "General Treasurer", "contest_number" : "7", "total_votes" : "9329", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP James L. Lathrop", "party_code" : "REP", "votes" : "4735" }, 
+    { "name" : "DEM James A. Diossa", "party_code" : "DEM", "votes" : "4590" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "4" } ] },
+  { "name" : "Senator in General Assembly District 38", "contest_number" : "45", "total_votes" : "9575", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Victoria Gu", "party_code" : "DEM", "votes" : "4193" }, 
+    { "name" : "Ind Caswell Cooke, Jr.", "party_code" : "Ind", "votes" : "2861" }, 
+    { "name" : "REP Westin J. Place", "party_code" : "REP", "votes" : "2518" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "3" } ] },
+  { "name" : "Representative in General Assembly District 36", "contest_number" : "81", "total_votes" : "702", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Tina L. Spears", "party_code" : "DEM", "votes" : "377" }, 
+    { "name" : "REP John F. Pacheco, III", "party_code" : "REP", "votes" : "323" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "2" } ] },
+  { "name" : "Representative in General Assembly District 37", "contest_number" : "82", "total_votes" : "5116", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Samuel Angelo Azzinaro", "party_code" : "DEM", "votes" : "4965" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "151" } ] },
+  { "name" : "Representative in General Assembly District 38", "contest_number" : "83", "total_votes" : "2388", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Brian Patrick Kennedy", "party_code" : "DEM", "votes" : "1507" }, 
+    { "name" : "REP Donald J. Kohlman, II", "party_code" : "REP", "votes" : "879" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "2" } ] },
+  { "name" : "Town Council Town of Westerly", "contest_number" : "329", "total_votes" : "43031", "votes_allowed" : "7", "candidates" : [
+    { "name" : "REP Philip M. Overton, Jr.", "party_code" : "REP", "votes" : "5202" }, 
+    { "name" : "DEM Edward P. Morrone", "party_code" : "DEM", "votes" : "5106" }, 
+    { "name" : "DEM Kevin J. Lowther, II", "party_code" : "DEM", "votes" : "5008" }, 
+    { "name" : "Ind William J. Aiello", "party_code" : "Ind", "votes" : "4704" }, 
+    { "name" : "DEM Joy L. Cordio", "party_code" : "DEM", "votes" : "4681" }, 
+    { "name" : "Ind Dylan J. LaPietra", "party_code" : "Ind", "votes" : "4620" }, 
+    { "name" : "DEM Mary E. Scialabba", "party_code" : "DEM", "votes" : "4299" }, 
+    { "name" : "Ind Robert L. Lombardo", "party_code" : "Ind", "votes" : "3652" }, 
+    { "name" : "Ind Mark J. Sullivan", "party_code" : "Ind", "votes" : "3129" }, 
+    { "name" : "Ind Mark S. Melvan", "party_code" : "Ind", "votes" : "2475" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "155" } ] },
+  { "name" : "School Committee Town of Westerly", "contest_number" : "330", "total_votes" : "22994", "votes_allowed" : "3", "candidates" : [
+    { "name" : "DEM Leslie S. Dunn", "party_code" : "DEM", "votes" : "4243" }, 
+    { "name" : "REP Lori E. Wycall", "party_code" : "REP", "votes" : "4151" }, 
+    { "name" : "DEM Michael W. Ober", "party_code" : "DEM", "votes" : "3976" }, 
+    { "name" : "Ind Timothy C. Killam", "party_code" : "Ind", "votes" : "3455" }, 
+    { "name" : "DEM Angela B. Goethals", "party_code" : "DEM", "votes" : "3284" }, 
+    { "name" : "Ind Seth M. Logan", "party_code" : "Ind", "votes" : "2921" }, 
+    { "name" : "Ind Felix A. Martinez, III", "party_code" : "Ind", "votes" : "912" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "52" } ] },
+  { "name" : "1. URI NARRAGANSETT BAY CAMPUS - $100,000,000", "contest_number" : "346", "total_votes" : "9257", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "5361" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3896" } ] },
+  { "name" : "2. RHODE ISLAND SCHOOL BUILDINGS - $250,000,000", "contest_number" : "347", "total_votes" : "9290", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "6533" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2757" } ] },
+  { "name" : "3. GREEN ECONOMY BONDS - $50,000,000", "contest_number" : "348", "total_votes" : "9179", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "5880" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3299" } ] },
+  { "name" : "4. BONDS AND NOTES NOT TO EXCEED $50,000,000", "contest_number" : "505", "total_votes" : "9141", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "6217" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2924" } ] },
+  { "name" : "5. RHODE ISLAND CANNABIS ACT - MUNICIPAL AUTHORITY", "contest_number" : "506", "total_votes" : "9242", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "5087" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "4155" } ] },
+  { "name" : "6. TOWN COUNCIL TERM LIMITS", "contest_number" : "507", "total_votes" : "9088", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "6531" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2557" } ] },
+  { "name" : "7. DIRECTOR OF PUBLIC WORKS", "contest_number" : "508", "total_votes" : "8982", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "6524" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2458" } ] },
+  { "name" : "8. DIRECTOR OF DEVELOPMENT SERVICES", "contest_number" : "509", "total_votes" : "8825", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "6300" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2525" } ] },
+  { "name" : "9. RHODE ISLAND CODE OF ETHICS", "contest_number" : "510", "total_votes" : "8900", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "6721" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2179" } ] },
+  { "name" : "10. INDEPENDENT AUDIT", "contest_number" : "511", "total_votes" : "8854", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "7324" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1530" } ] },
+  { "name" : "11. FINANCIAL IMPACT STATEMENT AND PUBLIC ACCESS", "contest_number" : "512", "total_votes" : "8773", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "5850" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2923" }
+  ]}
+]}

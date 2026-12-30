@@ -48,6 +48,9 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2021-CT-state_senate-36-special,general,ryan-fazio,Ryan Fazio,Ryan Fazio,R,,R,8913,,1,ballotpedia
 2021-CT-state_senate-36-special,general,alexis-gevanter,Alexis Gevanter,Alexis Gevanter,D,,D,8460,,,ballotpedia
 2021-CT-state_senate-36-special,general,john-blankley,John Blankley,John Blankley,O,Independent,O,408,,,ballotpedia
+2021-GA-state_house-156-special,general,leesa-hagan,Leesa Hagan,Leesa Hagan,R,,R,2068,,,state_election_office
+2021-GA-state_house-156-special,general,wally-sapp,Wally Sapp,Wally Sapp,R,,O,2031,,,state_election_office
+2021-GA-state_house-156-special,general,wright-gres,Wright Gres,Wright Gres,D,,O,702,,,state_election_office
 2021-GA-state_house-156-special,runoff,leesa-hagan,Leesa Hagan,Leesa Hagan,R,,R,3131,,1,ballotpedia
 2021-GA-state_house-156-special,runoff,wally-sapp,Wally Sapp,Wally Sapp,R,,O,2926,,,ballotpedia
 2021-GA-state_house-165-special,general,edna-jackson,Edna Jackson,Edna Jackson,D,,D,2743,,1,ballotpedia
@@ -55,6 +58,11 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2021-GA-state_house-165-special,general,clinton-cowart,Clinton Cowart,Clinton Cowart,O,L,O,802,,,ballotpedia
 2021-GA-state_house-165-special,general,clinton-young,Clinton Young,Clinton Young,D,,O,442,,,ballotpedia
 2021-GA-state_house-165-special,general,sabrina-kent,Sabrina Kent,Sabrina Kent,D,,O,201,,,ballotpedia
+2021-GA-state_house-34-special,general,devan-seabaugh,Devan Seabaugh,Devan Seabaugh,R,,R,3339,,,state_election_office
+2021-GA-state_house-34-special,general,priscilla-smith,Priscilla Smith,Priscilla Smith,D,,D,1741,,,state_election_office
+2021-GA-state_house-34-special,general,sam-hensley,Sam Hensley,Sam Hensley Jr.,D,,O,1116,,,state_election_office
+2021-GA-state_house-34-special,general,david-blinkhorn,David Blinkhorn,David Blinkhorn,R,,O,839,,,state_election_office
+2021-GA-state_house-34-special,general,chris-neill,Chris Neill,Chris Neill,O,Libertarian,O,54,,,state_election_office
 2021-GA-state_house-34-special,runoff,devan-seabaugh,Devan Seabaugh,Devan Seabaugh,R,,R,5606,,1,ballotpedia
 2021-GA-state_house-34-special,runoff,priscilla-smith,Priscilla Smith,Priscilla Smith,D,,D,3299,,,ballotpedia
 2021-GA-state_house-90-special,general,stan-watson,Stan Watson,Stan Watson,D,,O,849,,,state_election_office
@@ -147,8 +155,17 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2021-MI-state_senate-8-special,general,martin-genter,Martin Genter,Martin Genter,D,,D,18838,,,ballotpedia
 2021-MO-state_house-45-special,general,david-smith-mo,David Smith,David T. Smith,D,,D,1801,,1,ballotpedia
 2021-MO-state_house-45-special,general,glenn-nielsen,Glenn Nielsen,Glenn Nielsen,O,L,O,594,,,ballotpedia
-2021-MS-state_senate-32-special,runoff,rod-hickman,Rod Hickman,Rod Hickman,O,Nonpartisan,O,4358,,1,ballotpedia
-2021-MS-state_senate-32-special,runoff,minh-duong,Minh Duong,Minh Duong,O,Nonpartisan,O,2910,,,ballotpedia
+2021-MS-state_senate-32-special,general,rod-hickman,Rod Hickman,Rod Hickman,O,Nonpartisan,O,1895,,,ms_sos
+2021-MS-state_senate-32-special,general,minh-duong,Minh Duong,Minh Duong,O,Nonpartisan,O,1669,,,ms_sos
+2021-MS-state_senate-32-special,general,kim-houston,Kim Houston,Kim Houston,O,Nonpartisan,O,993,,,ms_sos
+2021-MS-state_senate-32-special,general,keith-jackson,Keith Jackson,Keith Jackson,O,Nonpartisan,O,975,,,ms_sos
+2021-MS-state_senate-32-special,general,stan-copeland,Stan Copeland,Stan Copeland,O,Nonpartisan,O,783,,,ms_sos
+2021-MS-state_senate-32-special,general,james-creer,James Creer,James Creer,O,Nonpartisan,O,572,,,ms_sos
+2021-MS-state_senate-32-special,general,justin-creer,Justin Creer,Justin Creer,O,Nonpartisan,O,305,,,ms_sos
+2021-MS-state_senate-32-special,general,w-j-coleman,W.J. Coleman,W.J. Coleman,O,Nonpartisan,O,139,,,ms_sos
+2021-MS-state_senate-32-special,general,bradley-joseph-sudduth,Bradley Joseph Sudduth,Bradley Joseph Sudduth,O,Nonpartisan,O,98,,,ms_sos
+2021-MS-state_senate-32-special,runoff,rod-hickman,Rod Hickman,Rod Hickman,O,Nonpartisan,O,4358,,1,ms_sos
+2021-MS-state_senate-32-special,runoff,minh-duong,Minh Duong,Minh Duong,O,Nonpartisan,O,2910,,,ms_sos
 2021-MS-state_senate-38-special,general,kelvin-butler,Kelvin Butler,Kelvin Butler,O,Nonpartisan,O,2969,,1,ballotpedia
 2021-MS-state_senate-38-special,general,gary-brumfield,Gary Brumfield,Gary Brumfield,O,Nonpartisan,O,2709,,,ballotpedia
 2021-NH-state_house-CH9-special,general,andrew-maneval,Andrew Maneval,Andrew Maneval,D,,D,1209,,1,ballotpedia
@@ -421,16 +438,16 @@ race_id,round,candidate_id,candidate,name_as_filed,party,party_label,slot,votes,
 2021-PA-state_house-164-special,general,gina-curry,Gina Curry,Gina Curry,D,,D,6896,,1,ballotpedia
 2021-PA-state_house-164-special,general,brian-sharif-taylor,Brian Sharif Taylor,Brian Sharif Taylor,R,,R,1564,,,ballotpedia
 2021-PA-state_house-164-special,general,aniket-josan,Aniket Josan,Aniket Josan,O,L,O,218,,,ballotpedia
-2021-PA-state_house-59-special,general,leslie-baum-rossi,Leslie Baum Rossi,Leslie Baum Rossi,R,,R,8608,,1,ballotpedia
-2021-PA-state_house-59-special,general,mariah-fisher,Mariah Fisher,Mariah Fisher,D,,D,4571,,,ballotpedia
-2021-PA-state_house-59-special,general,robb-luther,Robb Luther,Robb Luther,O,L,O,347,,,ballotpedia
+2021-PA-state_house-59-special,general,leslie-baum-rossi,Leslie Baum Rossi,Leslie Baum Rossi,R,,R,10538,,1,state_election_office
+2021-PA-state_house-59-special,general,mariah-fisher,Mariah Fisher,Mariah Fisher,D,,D,5272,,,state_election_office
+2021-PA-state_house-59-special,general,robb-luther,Robb Luther,Robb Luther,O,L,O,402,,,state_election_office
 2021-PA-state_house-60-special,general,abby-major,Abby Major,Abby Major,R,,R,10116,,1,ballotpedia
 2021-PA-state_house-60-special,general,frank-prazenica,Frank Prazenica,Frank Prazenica,D,,D,3249,,,ballotpedia
 2021-PA-state_house-60-special,general,andrew-hreha,Andrew Hreha,Andrew Hreha,O,L,O,568,,,ballotpedia
-2021-PA-state_senate-22-special,general,marty-flynn-pa,Marty Flynn,Martin Flynn,D,,D,28449,,1,ballotpedia
-2021-PA-state_senate-22-special,general,chris-chermak,Chris Chermak,Chris Chermak,R,,R,20989,,,ballotpedia
-2021-PA-state_senate-22-special,general,marlene-sebastianelli,Marlene Sebastianelli,Marlene Sebastianelli,O,G,O,5170,,,ballotpedia
-2021-PA-state_senate-22-special,general,nathan-covington,Nathan Covington,Nathan Covington,O,L,O,643,,,ballotpedia
+2021-PA-state_senate-22-special,general,marty-flynn-pa,Marty Flynn,Martin Flynn,D,,D,30548,,1,state_election_office
+2021-PA-state_senate-22-special,general,chris-chermak,Chris Chermak,Chris Chermak,R,,R,22465,,,state_election_office
+2021-PA-state_senate-22-special,general,marlene-sebastianelli,Marlene Sebastianelli,Marlene Sebastianelli,O,G,O,5373,,,state_election_office
+2021-PA-state_senate-22-special,general,nathan-covington,Nathan Covington,Nathan Covington,O,L,O,698,,,state_election_office
 2021-PA-state_senate-48-special,general,chris-gebhard,Chris Gebhard,Chris Gebhard,R,,R,30367,,1,ballotpedia
 2021-PA-state_senate-48-special,general,calvin-clements,Calvin Clements,Calvin Clements,D,,D,14806,,,ballotpedia
 2021-PA-state_senate-48-special,general,ed-krebs,Ed Krebs,Ed Krebs,O,Bring People Together,O,2326,,,ballotpedia

@@ -1,0 +1,85 @@
+{ "election_name" : "General Election", "election_date" : "November 05, 2024", "last_updated" : "November 22, 2024 05:00 PM", "precinct_count" : "3", "precincts_reporting" : "3", "contests" : [
+  { "name" : "Presidential Electors For:", "contest_number" : "1", "total_votes" : "3946", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Kamala D. Harris", "party_code" : "DEM", "votes" : "2657" }, 
+    { "name" : "Donald J. Trump", "party_code" : "REP", "votes" : "1171" }, 
+    { "name" : "Robert F. Kennedy, Jr.", "party_code" : "Ken", "votes" : "43" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "25" }, 
+    { "name" : "Jill Stein", "party_code" : "Grn", "votes" : "24" }, 
+    { "name" : "Chase Oliver", "party_code" : "Lib", "votes" : "22" }, 
+    { "name" : "Robert &quot;Robby&quot; Wells", "party_code" : "Par", "votes" : "2" }, 
+    { "name" : "Claudia De la Cruz", "party_code" : "S&L", "votes" : "2" } ] },
+  { "name" : "Senator in Congress", "contest_number" : "2", "total_votes" : "3886", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Sheldon Whitehouse", "party_code" : "DEM", "votes" : "2659" }, 
+    { "name" : "REP Patricia Morgan", "party_code" : "REP", "votes" : "1221" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "6" } ] },
+  { "name" : "Representative in Congress District 1", "contest_number" : "3", "total_votes" : "3850", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Gabriel Amo", "party_code" : "DEM", "votes" : "2635" }, 
+    { "name" : "REP Allen R. Waters", "party_code" : "REP", "votes" : "1053" }, 
+    { "name" : "Ind C. D. Reynolds", "party_code" : "Ind", "votes" : "158" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "4" } ] },
+  { "name" : "Senator in General Assembly District 13", "contest_number" : "17", "total_votes" : "3785", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Dawn Euer", "party_code" : "DEM", "votes" : "2581" }, 
+    { "name" : "REP David A. Quiroa", "party_code" : "REP", "votes" : "1198" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "6" } ] },
+  { "name" : "Representative in General Assembly District 74", "contest_number" : "116", "total_votes" : "3020", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Alex S. Finkelman", "party_code" : "DEM", "votes" : "2927" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "93" } ] },
+  { "name" : "Town Moderator TOWN OF JAMESTOWN", "contest_number" : "208", "total_votes" : "2981", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Dennis H. Webster", "party_code" : "DEM", "votes" : "2903" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "78" } ] },
+  { "name" : "Town Council TOWN OF JAMESTOWN", "contest_number" : "209", "total_votes" : "14626", "votes_allowed" : "5", "candidates" : [
+    { "name" : "DEM Nancy Ann Beye", "party_code" : "DEM", "votes" : "2243" }, 
+    { "name" : "DEM Erik G. Brine", "party_code" : "DEM", "votes" : "2195" }, 
+    { "name" : "DEM Mary E. Meagher", "party_code" : "DEM", "votes" : "2086" }, 
+    { "name" : "DEM Mary G. Glackin", "party_code" : "DEM", "votes" : "1931" }, 
+    { "name" : "DEM Ernest Edward Ross", "party_code" : "DEM", "votes" : "1902" }, 
+    { "name" : "Ind Richard J. Smith", "party_code" : "Ind", "votes" : "1709" }, 
+    { "name" : "Ind Michael T. DiMeglio, Jr.", "party_code" : "Ind", "votes" : "1474" }, 
+    { "name" : "Ind Nicola Kouttab", "party_code" : "Ind", "votes" : "1010" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "76" } ] },
+  { "name" : "School Committee TOWN OF JAMESTOWN", "contest_number" : "210", "total_votes" : "7563", "votes_allowed" : "3", "candidates" : [
+    { "name" : "DEM Lisa Tuttle", "party_code" : "DEM", "votes" : "2719" }, 
+    { "name" : "DEM Joshua D. Furtado", "party_code" : "DEM", "votes" : "2457" }, 
+    { "name" : "DEM Andrew Allsopp", "party_code" : "DEM", "votes" : "2309" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "78" } ] },
+  { "name" : "1. CONSTITUTIONAL CONVENTION", "contest_number" : "328", "total_votes" : "3665", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2383" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1282" } ] },
+  { "name" : "2. HIGHER EDUCATION FACILITIES - $160,500,000", "contest_number" : "329", "total_votes" : "3766", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2542" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1224" } ] },
+  { "name" : "3. HOUSING AND COMMUNITY OPPORTUNITY - $120,000,000", "contest_number" : "330", "total_votes" : "3752", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2558" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1194" } ] },
+  { "name" : "4. GREEN ECONOMY BONDS - $53,000,000", "contest_number" : "331", "total_votes" : "3773", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2769" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1004" } ] },
+  { "name" : "5. CULTURAL ARTS AND ECONOMY GRANT PROGRAM - $10,000,000", "contest_number" : "332", "total_votes" : "3726", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2200" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1526" } ] },
+  { "name" : "6. OFFICIAL NAME OF THE STATE OF RHODE ISLAND", "contest_number" : "389", "total_votes" : "3628", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2322" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1306" } ] },
+  { "name" : "7. COUNCIL VACANCIES", "contest_number" : "390", "total_votes" : "3649", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1937" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1712" } ] },
+  { "name" : "8. ORDINANCE ADOPTION PROCEDURE", "contest_number" : "391", "total_votes" : "3550", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1782" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1768" } ] },
+  { "name" : "9. TOWN ADMINISTRATOR RESIDENCY REQUIREMENT", "contest_number" : "392", "total_votes" : "3642", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2471" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1171" } ] },
+  { "name" : "10. BUILDING OFFICIAL SERVE AS ZONING ENFORCEMENT OFFICE", "contest_number" : "393", "total_votes" : "3579", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2077" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1502" } ] },
+  { "name" : "11.  SCHOOL COMMITTEE VACANCIES", "contest_number" : "394", "total_votes" : "3633", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1997" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1636" } ] },
+  { "name" : "12. CHARTER REFERENCE CONSISTENCY", "contest_number" : "395", "total_votes" : "3420", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2564" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "856" } ] },
+  { "name" : "13. FULL CHARTER REVIEW FREQUENCY", "contest_number" : "396", "total_votes" : "3493", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2648" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "845" }
+  ]}
+]}

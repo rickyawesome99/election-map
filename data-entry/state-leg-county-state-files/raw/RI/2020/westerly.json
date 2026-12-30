@@ -1,0 +1,65 @@
+{ "election_name" : "General Election", "election_date" : "November 3, 2020", "last_updated" : "November 24, 2020 02:34 PM", "precinct_count" : "8", "precincts_reporting" : "8", "contests" : [
+  { "name" : "Presidential Electors For:", "contest_number" : "301", "total_votes" : "12854", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Joseph R. Biden", "party_code" : "DEM", "votes" : "7153" }, 
+    { "name" : "Donald J. Trump", "party_code" : "REP", "votes" : "5463" }, 
+    { "name" : "Jo Jorgensen", "party_code" : "Lib", "votes" : "127" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "64" }, 
+    { "name" : "Roque &quot;Rocky&quot; De La Fuente", "party_code" : "All", "votes" : "18" }, 
+    { "name" : "Brian Carroll", "party_code" : "AS", "votes" : "16" }, 
+    { "name" : "Gloria La Riva", "party_code" : "S&L", "votes" : "13" } ] },
+  { "name" : "Senator in Congress", "contest_number" : "302", "total_votes" : "12278", "votes_allowed" : "1", "candidates" : [
+    { "name" : "John F. Reed", "party_code" : "DEM", "votes" : "7626" }, 
+    { "name" : "Allen R. Waters", "party_code" : "REP", "votes" : "4641" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "11" } ] },
+  { "name" : "Representative in Congress District 2", "contest_number" : "304", "total_votes" : "12216", "votes_allowed" : "1", "candidates" : [
+    { "name" : "James R. Langevin", "party_code" : "DEM", "votes" : "7280" }, 
+    { "name" : "Robert B. Lancia", "party_code" : "REP", "votes" : "4923" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "13" } ] },
+  { "name" : "Senator in General Assembly District 38", "contest_number" : "342", "total_votes" : "10171", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Dennis L. Algiere", "party_code" : "REP", "votes" : "9792" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "379" } ] },
+  { "name" : "Representative in General Assembly District 36", "contest_number" : "378", "total_votes" : "682", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Blake A. Filippi", "party_code" : "REP", "votes" : "664" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "18" } ] },
+  { "name" : "Representative in General Assembly District 37", "contest_number" : "379", "total_votes" : "7692", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Samuel A. Azzinaro", "party_code" : "DEM", "votes" : "5341" }, 
+    { "name" : "Timothy Shawn  McLaughlin, Jr.", "party_code" : "Ind", "votes" : "2318" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "33" } ] },
+  { "name" : "Representative in General Assembly District 38", "contest_number" : "380", "total_votes" : "3188", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Brian Patrick Kennedy", "party_code" : "DEM", "votes" : "1974" }, 
+    { "name" : "Donald J. Kohlman, II", "party_code" : "REP", "votes" : "1204" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "10" } ] },
+  { "name" : "Town Council TOWN OF WESTERLY", "contest_number" : "611", "total_votes" : "53758", "votes_allowed" : "7", "candidates" : [
+    { "name" : "Sharon E. Ahern", "party_code" : "Ind", "votes" : "6745" }, 
+    { "name" : "Caswell Cooke, Jr.", "party_code" : "Ind", "votes" : "6727" }, 
+    { "name" : "Christopher A. Duhamel", "party_code" : "DEM", "votes" : "6411" }, 
+    { "name" : "Philip M. Overton, Jr.", "party_code" : "REP", "votes" : "6077" }, 
+    { "name" : "Suzanne K. Giorno", "party_code" : "DEM", "votes" : "6064" }, 
+    { "name" : "Karen A. Cioffi", "party_code" : "Ind", "votes" : "5947" }, 
+    { "name" : "Brian H. McCuin", "party_code" : "DEM", "votes" : "5528" }, 
+    { "name" : "Dylan J. LaPietra", "party_code" : "Ind", "votes" : "5115" }, 
+    { "name" : "Jarraid Michael Belanger", "party_code" : "Ind", "votes" : "4934" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "210" } ] },
+  { "name" : "School Committee TOWN OF WESTERLY", "contest_number" : "612", "total_votes" : "39290", "votes_allowed" : "5", "candidates" : [
+    { "name" : "Diane Chiaradio Bowdy", "party_code" : "DEM", "votes" : "6266" }, 
+    { "name" : "Christine M. Cooke", "party_code" : "REP", "votes" : "6149" }, 
+    { "name" : "Giuseppe Gencarelli", "party_code" : "DEM", "votes" : "5810" }, 
+    { "name" : "Robert M. Cillino", "party_code" : "DEM", "votes" : "5578" }, 
+    { "name" : "Rebecca A. Fowler", "party_code" : "Ind", "votes" : "5491" }, 
+    { "name" : "Timothy C. Killam", "party_code" : "Ind", "votes" : "4976" }, 
+    { "name" : "Michael W. Ober", "party_code" : "DEM", "votes" : "4933" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "87" } ] },
+  { "name" : "1. CHANGING THE OFFICIAL NAME OF THE STATE", "contest_number" : "624", "total_votes" : "11712", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "5961" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "5751" } ] },
+  { "name" : "2. WINNAPAUG POND AQUATIC ECOSYSTEM RESTORATION PROJECT", "contest_number" : "731", "total_votes" : "11770", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "8045" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3725" } ] },
+  { "name" : "3. WASTEWATER TREATMENT FACILITIES $1,550,000", "contest_number" : "732", "total_votes" : "11783", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "9377" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2406" } ] },
+  { "name" : "4. AMENDMENT TO THE WESTERLY TOWN CHARTER RE: DIRECTOR", "contest_number" : "733", "total_votes" : "11219", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "5821" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "5398" }
+  ]}
+]}

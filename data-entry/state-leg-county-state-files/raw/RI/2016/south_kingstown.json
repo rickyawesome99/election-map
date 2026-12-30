@@ -1,0 +1,88 @@
+{ "election_name" : "General Election", "election_date" : "November 8, 2016", "last_updated" : "February 27, 2017 03:28 PM", "precinct_count" : "11", "precincts_reporting" : "11", "contests" : [
+  { "name" : "Presidential Electors For:", "contest_number" : "301", "total_votes" : "14617", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Hillary Clinton", "party_code" : "DEM", "votes" : "8677" }, 
+    { "name" : "Donald J. Trump", "party_code" : "REP", "votes" : "4627" }, 
+    { "name" : "Gary Johnson", "party_code" : "Lib", "votes" : "568" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "394" }, 
+    { "name" : "Jill Stein", "party_code" : "Grn", "votes" : "331" }, 
+    { "name" : "&quot;Rocky&quot; Roque  De La Fuente", "party_code" : "AMD", "votes" : "20" } ] },
+  { "name" : "Representative in Congress District 2", "contest_number" : "303", "total_votes" : "13857", "votes_allowed" : "1", "candidates" : [
+    { "name" : "James R. Langevin", "party_code" : "DEM", "votes" : "7280" }, 
+    { "name" : "Rhue R. Reis", "party_code" : "REP", "votes" : "3409" }, 
+    { "name" : "Jeffrey C. Johnson", "party_code" : "Ind", "votes" : "2762" }, 
+    { "name" : "Salvatore G. Caiozzo", "party_code" : "Ind", "votes" : "381" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "25" } ] },
+  { "name" : "Senator in General Assembly District 35", "contest_number" : "338", "total_votes" : "432", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Mark W. Gee", "party_code" : "REP", "votes" : "411" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "21" } ] },
+  { "name" : "Senator in General Assembly District 37", "contest_number" : "340", "total_votes" : "11991", "votes_allowed" : "1", "candidates" : [
+    { "name" : "V. Susan Sosnowski", "party_code" : "DEM", "votes" : "6976" }, 
+    { "name" : "Sven P. Soderberg", "party_code" : "Ind", "votes" : "4978" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "37" } ] },
+  { "name" : "Senator in General Assembly District 38", "contest_number" : "341", "total_votes" : "855", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Dennis L. Algiere", "party_code" : "REP", "votes" : "823" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "32" } ] },
+  { "name" : "Representative in General Assembly District 33", "contest_number" : "374", "total_votes" : "3585", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Carol Hagan McEntee", "party_code" : "DEM", "votes" : "2223" }, 
+    { "name" : "Douglas J. Buonanno", "party_code" : "Ind", "votes" : "1354" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "8" } ] },
+  { "name" : "Representative in General Assembly District 34", "contest_number" : "375", "total_votes" : "2499", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Teresa Tanzi", "party_code" : "DEM", "votes" : "2362" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "137" } ] },
+  { "name" : "Representative in General Assembly District 35", "contest_number" : "376", "total_votes" : "4893", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Kathleen A. Fogarty", "party_code" : "DEM", "votes" : "2825" }, 
+    { "name" : "Bruce K. Waidler", "party_code" : "Ind", "votes" : "2054" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "14" } ] },
+  { "name" : "Representative in General Assembly District 36", "contest_number" : "377", "total_votes" : "1669", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Blake A. Filippi", "party_code" : "Ind", "votes" : "1636" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "33" } ] },
+  { "name" : "Town Council Town of South Kingstown", "contest_number" : "597", "total_votes" : "53274", "votes_allowed" : "5", "candidates" : [
+    { "name" : "Margaret M. Healy", "party_code" : "DEM", "votes" : "6901" }, 
+    { "name" : "Joe Viele", "party_code" : "Ind", "votes" : "6843" }, 
+    { "name" : "Bryant C. Da Cruz", "party_code" : "DEM", "votes" : "6532" }, 
+    { "name" : "Liz Gledhill", "party_code" : "Ind", "votes" : "6178" }, 
+    { "name" : "Abel G. Collins", "party_code" : "DEM", "votes" : "6034" }, 
+    { "name" : "William M. Gates, IV", "party_code" : "Ind", "votes" : "4680" }, 
+    { "name" : "Karina L. Burston", "party_code" : "DEM", "votes" : "3743" }, 
+    { "name" : "Andrew P. Shea", "party_code" : "Ind", "votes" : "3738" }, 
+    { "name" : "Robin L. Downes", "party_code" : "DEM", "votes" : "3032" }, 
+    { "name" : "James S. Hill", "party_code" : "Ind", "votes" : "2685" }, 
+    { "name" : "Sean P. Ford", "party_code" : "Ind", "votes" : "2635" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "273" } ] },
+  { "name" : "School Committee Town of South Kingstown", "contest_number" : "598", "total_votes" : "40681", "votes_allowed" : "4", "candidates" : [
+    { "name" : "Alycia C. Collins", "party_code" : "Ind", "votes" : "5657" }, 
+    { "name" : "Kim L. Kimball", "party_code" : "Ind", "votes" : "5592" }, 
+    { "name" : "Michelle Brousseau-Cavallaro", "party_code" : "DEM", "votes" : "4914" }, 
+    { "name" : "Jonathan E. Daly-LaBelle", "party_code" : "Ind", "votes" : "4306" }, 
+    { "name" : "Andrew Gilmartin", "party_code" : "Ind", "votes" : "4271" }, 
+    { "name" : "Stephen Scott Mueller", "party_code" : "DEM", "votes" : "4238" }, 
+    { "name" : "Brian D. Kleczek", "party_code" : "Ind", "votes" : "3899" }, 
+    { "name" : "W. Keith Vorhaben", "party_code" : "DEM", "votes" : "3877" }, 
+    { "name" : "Kevin M. Jackson", "party_code" : "DEM", "votes" : "3835" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "92" } ] },
+  { "name" : "1. STATE CONSTITUTIONAL APPROVAL", "contest_number" : "635", "total_votes" : "13869", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "8076" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "5793" } ] },
+  { "name" : "2. AMENDMENT TO THE CONSTITUTION OF THE STATE", "contest_number" : "636", "total_votes" : "13374", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "11059" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2315" } ] },
+  { "name" : "3. VETERANS HOME BONDS - $27,000,000", "contest_number" : "638", "total_votes" : "13822", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "11573" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2249" } ] },
+  { "name" : "4. LEVERAGING HIGHER EDUCATION TO CREATE JOBS", "contest_number" : "639", "total_votes" : "13720", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "9122" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "4598" } ] },
+  { "name" : "5. PORT INFRASTRUCTURE BONDS - $70,000,000", "contest_number" : "640", "total_votes" : "13430", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "8899" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "4531" } ] },
+  { "name" : "6. GREEN ECONOMY BONDS - $35,000,000", "contest_number" : "641", "total_votes" : "13675", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "9705" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3970" } ] },
+  { "name" : "7. HOUSING OPPORTUNITY BONDS - $50,000,000", "contest_number" : "642", "total_votes" : "13591", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "8103" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "5488" } ] },
+  { "name" : "8. AMENDMENT TO THE SOUTH KINGSTOWN HOME RULE CHARTER", "contest_number" : "719", "total_votes" : "13218", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "9815" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3403" }
+  ]}
+]}

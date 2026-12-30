@@ -1,0 +1,77 @@
+{ "election_name" : "General Election", "election_date" : "November 3, 2020", "last_updated" : "November 24, 2020 02:34 PM", "precinct_count" : "4", "precincts_reporting" : "4", "contests" : [
+  { "name" : "Presidential Electors For:", "contest_number" : "301", "total_votes" : "6683", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Donald J. Trump", "party_code" : "REP", "votes" : "3806" }, 
+    { "name" : "Joseph R. Biden", "party_code" : "DEM", "votes" : "2735" }, 
+    { "name" : "Jo Jorgensen", "party_code" : "Lib", "votes" : "69" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "38" }, 
+    { "name" : "Roque &quot;Rocky&quot; De La Fuente", "party_code" : "All", "votes" : "15" }, 
+    { "name" : "Brian Carroll", "party_code" : "AS", "votes" : "12" }, 
+    { "name" : "Gloria La Riva", "party_code" : "S&L", "votes" : "8" } ] },
+  { "name" : "Senator in Congress", "contest_number" : "302", "total_votes" : "6464", "votes_allowed" : "1", "candidates" : [
+    { "name" : "John F. Reed", "party_code" : "DEM", "votes" : "3248" }, 
+    { "name" : "Allen R. Waters", "party_code" : "REP", "votes" : "3204" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "12" } ] },
+  { "name" : "Representative in Congress District 2", "contest_number" : "304", "total_votes" : "6452", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Robert B. Lancia", "party_code" : "REP", "votes" : "3616" }, 
+    { "name" : "James R. Langevin", "party_code" : "DEM", "votes" : "2821" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "15" } ] },
+  { "name" : "Senator in General Assembly District 21", "contest_number" : "325", "total_votes" : "5048", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Gordon E. Rogers", "party_code" : "REP", "votes" : "4897" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "151" } ] },
+  { "name" : "Representative in General Assembly District 41", "contest_number" : "383", "total_votes" : "6360", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Robert J. Quattrocchi", "party_code" : "REP", "votes" : "4172" }, 
+    { "name" : "Pamela Carosi", "party_code" : "DEM", "votes" : "2177" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "11" } ] },
+  { "name" : "Town Clerk TOWN OF SCITUATE", "contest_number" : "578", "total_votes" : "6414", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Margaret McGraw Long", "party_code" : "DEM", "votes" : "3767" }, 
+    { "name" : "Robert A. Dexter", "party_code" : "REP", "votes" : "2640" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "7" } ] },
+  { "name" : "School Committee TOWN OF SCITUATE", "contest_number" : "579", "total_votes" : "11669", "votes_allowed" : "2", "candidates" : [
+    { "name" : "Carolyn J. Dias", "party_code" : "DEM", "votes" : "3103" }, 
+    { "name" : "Kevin T. Pendergast", "party_code" : "DEM", "votes" : "2752" }, 
+    { "name" : "Walter F. Rowe", "party_code" : "REP", "votes" : "2582" }, 
+    { "name" : "Joseph G. Murray", "party_code" : "REP", "votes" : "2242" }, 
+    { "name" : "Joseph Maggiacomo, III", "party_code" : "Ind", "votes" : "971" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "19" } ] },
+  { "name" : "Town Council TOWN OF SCITUATE", "contest_number" : "580", "total_votes" : "37804", "votes_allowed" : "7", "candidates" : [
+    { "name" : "Abbie J. Groves", "party_code" : "REP", "votes" : "3533" }, 
+    { "name" : "James H. Brady, Jr.", "party_code" : "REP", "votes" : "3241" }, 
+    { "name" : "Theresa C. Yeaw", "party_code" : "REP", "votes" : "3159" }, 
+    { "name" : "Timothy J. McCormick", "party_code" : "REP", "votes" : "3145" }, 
+    { "name" : "David A. Dagostino", "party_code" : "REP", "votes" : "2966" }, 
+    { "name" : "Michael J. Marcello", "party_code" : "DEM", "votes" : "2927" }, 
+    { "name" : "Gary Grande", "party_code" : "REP", "votes" : "2912" }, 
+    { "name" : "Charles A. Collins, Jr.", "party_code" : "REP", "votes" : "2902" }, 
+    { "name" : "Debra A. Archetto", "party_code" : "DEM", "votes" : "2136" }, 
+    { "name" : "Sacha A. Hummel", "party_code" : "DEM", "votes" : "2071" }, 
+    { "name" : "Annamarie Cimini", "party_code" : "DEM", "votes" : "2023" }, 
+    { "name" : "William K. Austin", "party_code" : "DEM", "votes" : "1902" }, 
+    { "name" : "Terrell Jordan Parker", "party_code" : "DEM", "votes" : "1841" }, 
+    { "name" : "Donald R. Delaere, Jr.", "party_code" : "GG", "votes" : "1514" }, 
+    { "name" : "Thomas P. Galligan", "party_code" : "Ind", "votes" : "1434" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "98" } ] },
+  { "name" : "Town Treasurer TOWN OF SCITUATE", "contest_number" : "581", "total_votes" : "5127", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Theodore J. Przybyla", "party_code" : "REP", "votes" : "4983" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "144" } ] },
+  { "name" : "Town Sergeant TOWN OF SCITUATE", "contest_number" : "582", "total_votes" : "5098", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Bradford A. Dexter", "party_code" : "REP", "votes" : "4976" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "122" } ] },
+  { "name" : "Town Moderator TOWN OF SCITUATE", "contest_number" : "583", "total_votes" : "6142", "votes_allowed" : "1", "candidates" : [
+    { "name" : "David M. Dagostino", "party_code" : "REP", "votes" : "3289" }, 
+    { "name" : "John C. Tessitore", "party_code" : "DEM", "votes" : "1839" }, 
+    { "name" : "Steven A. Venditelli", "party_code" : "Ind", "votes" : "1004" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "10" } ] },
+  { "name" : "Director Of  Public Welfare TOWN OF SCITUATE", "contest_number" : "584", "total_votes" : "5027", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Joseph Adam Steiner, III", "party_code" : "REP", "votes" : "4935" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "92" } ] },
+  { "name" : "Board Of  Assessment Review TOWN OF SCITUATE", "contest_number" : "585", "total_votes" : "4517", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Joseph J. DeAngelis", "party_code" : "DEM", "votes" : "4328" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "189" } ] },
+  { "name" : "1. CHANGING THE OFFICIAL NAME OF THE STATE", "contest_number" : "624", "total_votes" : "6333", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "4051" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2282" } ] },
+  { "name" : "2. Constitution of the State of Rhode Island &amp; Prov", "contest_number" : "707", "total_votes" : "6017", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3255" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2762" }
+  ]}
+]}

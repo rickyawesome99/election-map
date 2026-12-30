@@ -1,0 +1,99 @@
+{ "election_name" : "General Election", "election_date" : "November 08, 2022", "last_updated" : "November 22, 2022 02:54 PM", "precinct_count" : "10", "precincts_reporting" : "10", "contests" : [
+  { "name" : "Representative in Congress District 2", "contest_number" : "2", "total_votes" : "9795", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Allan W. Fung", "party_code" : "REP", "votes" : "4825" }, 
+    { "name" : "DEM Seth M. Magaziner", "party_code" : "DEM", "votes" : "4631" }, 
+    { "name" : "MOD William H. Gilbert", "party_code" : "MOD", "votes" : "333" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "6" } ] },
+  { "name" : "Governor", "contest_number" : "3", "total_votes" : "9786", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Daniel J. McKee", "party_code" : "DEM", "votes" : "5046" }, 
+    { "name" : "REP Ashley Marie Kalus", "party_code" : "REP", "votes" : "4428" }, 
+    { "name" : "Ind Zachary Baker Hurwitz", "party_code" : "Ind", "votes" : "129" }, 
+    { "name" : "Ind Paul A. Rianna, Jr.", "party_code" : "Ind", "votes" : "102" }, 
+    { "name" : "Lib Elijah J. Gizzarelli", "party_code" : "Lib", "votes" : "66" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "15" } ] },
+  { "name" : "Lieutenant Governor", "contest_number" : "4", "total_votes" : "9696", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Aaron C. Guckian", "party_code" : "REP", "votes" : "4865" }, 
+    { "name" : "DEM Sabina Matos", "party_code" : "DEM", "votes" : "4316" }, 
+    { "name" : "Ind Ross K. McCurdy", "party_code" : "Ind", "votes" : "503" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "12" } ] },
+  { "name" : "Secretary of State", "contest_number" : "5", "total_votes" : "9657", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Gregg Amore", "party_code" : "DEM", "votes" : "5138" }, 
+    { "name" : "REP Pat V. Cortellessa", "party_code" : "REP", "votes" : "4500" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "19" } ] },
+  { "name" : "Attorney General", "contest_number" : "6", "total_votes" : "9692", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Peter F. Neronha", "party_code" : "DEM", "votes" : "5332" }, 
+    { "name" : "REP Charles C. Calenda", "party_code" : "REP", "votes" : "4344" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "16" } ] },
+  { "name" : "General Treasurer", "contest_number" : "7", "total_votes" : "9643", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP James L. Lathrop", "party_code" : "REP", "votes" : "4830" }, 
+    { "name" : "DEM James A. Diossa", "party_code" : "DEM", "votes" : "4795" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "18" } ] },
+  { "name" : "Senator in General Assembly District 9", "contest_number" : "16", "total_votes" : "9049", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM John P. Burke", "party_code" : "DEM", "votes" : "5027" }, 
+    { "name" : "REP Donald R. Raupp, Jr.", "party_code" : "REP", "votes" : "4003" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "19" } ] },
+  { "name" : "Senator in General Assembly District 27", "contest_number" : "34", "total_votes" : "467", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Hanna M. Gallo", "party_code" : "DEM", "votes" : "420" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "47" } ] },
+  { "name" : "Representative in General Assembly District 25", "contest_number" : "70", "total_votes" : "2275", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Thomas E. Noret", "party_code" : "DEM", "votes" : "2121" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "154" } ] },
+  { "name" : "Representative in General Assembly District 26", "contest_number" : "71", "total_votes" : "2936", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Patricia L. Morgan", "party_code" : "REP", "votes" : "1730" }, 
+    { "name" : "DEM Samara R. Yelle", "party_code" : "DEM", "votes" : "1194" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "12" } ] },
+  { "name" : "Representative in General Assembly District 27", "contest_number" : "72", "total_votes" : "3959", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Patricia A. Serpa", "party_code" : "DEM", "votes" : "2376" }, 
+    { "name" : "REP Andrew N. Kowalski", "party_code" : "REP", "votes" : "1576" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "7" } ] },
+  { "name" : "Town Council West Warwick Ward 1", "contest_number" : "336", "total_votes" : "2251", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Mary Quinn Williamson", "party_code" : "DEM", "votes" : "1205" }, 
+    { "name" : "Ind Angelo A. Padula, Jr.", "party_code" : "Ind", "votes" : "1027" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "19" } ] },
+  { "name" : "Town Council West Warwick Ward 2", "contest_number" : "337", "total_votes" : "1582", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM David Gosselin, Jr.", "party_code" : "DEM", "votes" : "969" }, 
+    { "name" : "REP Steven T. Ponte", "party_code" : "REP", "votes" : "612" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "1" } ] },
+  { "name" : "Town Council West Warwick Ward 3", "contest_number" : "338", "total_votes" : "1371", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Ind Jason K. Messier", "party_code" : "Ind", "votes" : "787" }, 
+    { "name" : "Ind John A. Read", "party_code" : "Ind", "votes" : "573" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "11" } ] },
+  { "name" : "School Committee West Warwick Ward 1", "contest_number" : "339", "total_votes" : "1859", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Joseph A. DiMartino", "party_code" : "DEM", "votes" : "1725" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "134" } ] },
+  { "name" : "School Committee West Warwick Ward 2", "contest_number" : "340", "total_votes" : "1568", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Rene E. Coutu", "party_code" : "DEM", "votes" : "890" }, 
+    { "name" : "REP Olivia Marie Caronna", "party_code" : "REP", "votes" : "676" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "2" } ] },
+  { "name" : "School Committee West Warwick Ward 3", "contest_number" : "341", "total_votes" : "1164", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Luis R. Colon, Jr.", "party_code" : "DEM", "votes" : "1084" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "80" } ] },
+  { "name" : "School Committee West Warwick Ward 5", "contest_number" : "342", "total_votes" : "1977", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Angela S. Coburn", "party_code" : "DEM", "votes" : "1827" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "150" } ] },
+  { "name" : "1. URI NARRAGANSETT BAY CAMPUS - $100,000,000", "contest_number" : "346", "total_votes" : "9321", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "4792" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "4529" } ] },
+  { "name" : "2. RHODE ISLAND SCHOOL BUILDINGS - $250,000,000", "contest_number" : "347", "total_votes" : "9367", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "6794" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2573" } ] },
+  { "name" : "3. GREEN ECONOMY BONDS - $50,000,000", "contest_number" : "348", "total_votes" : "9297", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "5760" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3537" } ] },
+  { "name" : "4. STATE ISSUANCE OF LICENSES FOR CANNABIS BUSINESSES", "contest_number" : "514", "total_votes" : "9426", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "5702" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3724" } ] },
+  { "name" : "5. COUNCIL VACANCY ARTICLE IV, Section 403 VACANCIES", "contest_number" : "515", "total_votes" : "9273", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "5933" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3340" } ] },
+  { "name" : "6. SCHOOL COMMITTEE VACANCY", "contest_number" : "516", "total_votes" : "9243", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "6012" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3231" } ] },
+  { "name" : "7. PUBLIC WORKS DIRECTOR - QUALIFICATIONS", "contest_number" : "517", "total_votes" : "9271", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "7093" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2178" } ] },
+  { "name" : "8. CODIFICATION AND REVIEW OF ORDINANCES", "contest_number" : "518", "total_votes" : "9226", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "6658" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2568" }
+  ]}
+]}

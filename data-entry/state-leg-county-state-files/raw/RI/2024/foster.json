@@ -1,0 +1,71 @@
+{ "election_name" : "General Election", "election_date" : "November 05, 2024", "last_updated" : "November 22, 2024 05:00 PM", "precinct_count" : "3", "precincts_reporting" : "3", "contests" : [
+  { "name" : "Presidential Electors For:", "contest_number" : "1", "total_votes" : "2948", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Donald J. Trump", "party_code" : "REP", "votes" : "1760" }, 
+    { "name" : "Kamala D. Harris", "party_code" : "DEM", "votes" : "1113" }, 
+    { "name" : "Robert F. Kennedy, Jr.", "party_code" : "Ken", "votes" : "33" }, 
+    { "name" : "Chase Oliver", "party_code" : "Lib", "votes" : "15" }, 
+    { "name" : "Jill Stein", "party_code" : "Grn", "votes" : "15" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "10" }, 
+    { "name" : "Robert &quot;Robby&quot; Wells", "party_code" : "Par", "votes" : "1" }, 
+    { "name" : "Claudia De la Cruz", "party_code" : "S&L", "votes" : "1" } ] },
+  { "name" : "Senator in Congress", "contest_number" : "2", "total_votes" : "2878", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Patricia Morgan", "party_code" : "REP", "votes" : "1676" }, 
+    { "name" : "DEM Sheldon Whitehouse", "party_code" : "DEM", "votes" : "1198" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "4" } ] },
+  { "name" : "Representative in Congress District 2", "contest_number" : "4", "total_votes" : "2824", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Steven Corvi", "party_code" : "REP", "votes" : "1606" }, 
+    { "name" : "DEM Seth Magaziner", "party_code" : "DEM", "votes" : "1213" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "5" } ] },
+  { "name" : "Senator in General Assembly District 21", "contest_number" : "25", "total_votes" : "2173", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Gordon Rogers", "party_code" : "REP", "votes" : "1949" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "224" } ] },
+  { "name" : "Representative in General Assembly District 40", "contest_number" : "82", "total_votes" : "2827", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Michael W. Chippendale", "party_code" : "REP", "votes" : "1987" }, 
+    { "name" : "DEM Linda A. Nichols", "party_code" : "DEM", "votes" : "834" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "6" } ] },
+  { "name" : "Town Moderator TOWN OF FOSTER", "contest_number" : "192", "total_votes" : "2216", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Robert A. Boyden", "party_code" : "REP", "votes" : "2138" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "78" } ] },
+  { "name" : "Town Council TOWN OF FOSTER", "contest_number" : "193", "total_votes" : "12589", "votes_allowed" : "5", "candidates" : [
+    { "name" : "REP Steven Henry Plouffe", "party_code" : "REP", "votes" : "1469" }, 
+    { "name" : "REP Christie H. Stone", "party_code" : "REP", "votes" : "1336" }, 
+    { "name" : "REP Heidi W. Rogers", "party_code" : "REP", "votes" : "1275" }, 
+    { "name" : "REP Catherine Bay", "party_code" : "REP", "votes" : "1261" }, 
+    { "name" : "REP James D. Barrentine", "party_code" : "REP", "votes" : "1141" }, 
+    { "name" : "DEM Susan Elizabeth Joyce", "party_code" : "DEM", "votes" : "1128" }, 
+    { "name" : "DEM Cheryl Ann Hawes", "party_code" : "DEM", "votes" : "1080" }, 
+    { "name" : "DEM Robert Paul Horton", "party_code" : "DEM", "votes" : "1074" }, 
+    { "name" : "DEM Philip Michael Keefe", "party_code" : "DEM", "votes" : "981" }, 
+    { "name" : "DEM George L. Sackal", "party_code" : "DEM", "votes" : "964" }, 
+    { "name" : "Ind Bradford Smith", "party_code" : "Ind", "votes" : "855" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "25" } ] },
+  { "name" : "Non-Partisan School Committee TOWN OF FOSTER", "contest_number" : "194", "total_votes" : "2026", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Brendan Scott Mara", "party_code" : "NON", "votes" : "1976" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "50" } ] },
+  { "name" : "Town Sergeant TOWN OF FOSTER", "contest_number" : "195", "total_votes" : "2688", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Michael Coggeshall", "party_code" : "DEM", "votes" : "1371" }, 
+    { "name" : "REP Erazmo Torres", "party_code" : "REP", "votes" : "1306" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "11" } ] },
+  { "name" : "Tax Board of Review Town of Foster", "contest_number" : "196", "total_votes" : "2186", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Denise L. DiFranco", "party_code" : "REP", "votes" : "2121" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "65" } ] },
+  { "name" : "1. CONSTITUTIONAL CONVENTION", "contest_number" : "328", "total_votes" : "2716", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1963" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "753" } ] },
+  { "name" : "2. HIGHER EDUCATION FACILITIES - $160,500,000", "contest_number" : "329", "total_votes" : "2769", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1601" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1168" } ] },
+  { "name" : "3. HOUSING AND COMMUNITY OPPORTUNITY - $120,000,000", "contest_number" : "330", "total_votes" : "2758", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1554" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1204" } ] },
+  { "name" : "4. GREEN ECONOMY BONDS - $53,000,000", "contest_number" : "331", "total_votes" : "2773", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1494" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1279" } ] },
+  { "name" : "5. CULTURAL ARTS AND ECONOMY GRANT PROGRAM - $10,000,000", "contest_number" : "332", "total_votes" : "2749", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1669" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1080" } ] },
+  { "name" : "6. ANNUAL APPROPRIATIONS", "contest_number" : "372", "total_votes" : "2680", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1510" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1170" }
+  ]}
+]}

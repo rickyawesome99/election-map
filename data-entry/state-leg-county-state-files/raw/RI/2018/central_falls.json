@@ -1,0 +1,106 @@
+{ "election_name" : "General Election", "election_date" : "November 6, 2018", "last_updated" : "November 19, 2018 03:04 PM", "precinct_count" : "8", "precincts_reporting" : "8", "contests" : [
+  { "name" : "Senator in Congress", "contest_number" : "301", "total_votes" : "2524", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Sheldon Whitehouse", "party_code" : "DEM", "votes" : "2135" }, 
+    { "name" : "Robert G. Flanders, Jr.", "party_code" : "REP", "votes" : "377" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "12" } ] },
+  { "name" : "Representative in Congress District 1", "contest_number" : "302", "total_votes" : "2532", "votes_allowed" : "1", "candidates" : [
+    { "name" : "David N. Cicilline", "party_code" : "DEM", "votes" : "2143" }, 
+    { "name" : "Patrick J. Donovan", "party_code" : "REP", "votes" : "377" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "12" } ] },
+  { "name" : "Governor", "contest_number" : "304", "total_votes" : "2561", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Gina M. Raimondo", "party_code" : "DEM", "votes" : "1936" }, 
+    { "name" : "Allan W. Fung", "party_code" : "REP", "votes" : "363" }, 
+    { "name" : "Luis Daniel Munoz", "party_code" : "Ind", "votes" : "120" }, 
+    { "name" : "Joseph A. Trillo", "party_code" : "Ind", "votes" : "72" }, 
+    { "name" : "William H. Gilbert", "party_code" : "MOD", "votes" : "44" }, 
+    { "name" : "Anne Armstrong", "party_code" : "Com", "votes" : "20" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "6" } ] },
+  { "name" : "Lieutenant Governor", "contest_number" : "305", "total_votes" : "2485", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Daniel J. McKee", "party_code" : "DEM", "votes" : "2102" }, 
+    { "name" : "Paul E. Pence", "party_code" : "REP", "votes" : "260" }, 
+    { "name" : "Jonathan J. Riccitelli", "party_code" : "Ind", "votes" : "50" }, 
+    { "name" : "Joel J. Hellmann", "party_code" : "MOD", "votes" : "41" }, 
+    { "name" : "Ross K. McCurdy", "party_code" : "Ind", "votes" : "24" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "8" } ] },
+  { "name" : "Secretary of State", "contest_number" : "306", "total_votes" : "2475", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Nellie M. Gorbea", "party_code" : "DEM", "votes" : "2156" }, 
+    { "name" : "Pat V. Cortellessa", "party_code" : "REP", "votes" : "316" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "3" } ] },
+  { "name" : "Attorney General", "contest_number" : "307", "total_votes" : "2418", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Peter F. Neronha", "party_code" : "DEM", "votes" : "2139" }, 
+    { "name" : "Alan Gordon", "party_code" : "Com", "votes" : "269" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "10" } ] },
+  { "name" : "General Treasurer", "contest_number" : "308", "total_votes" : "2427", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Seth Magaziner", "party_code" : "DEM", "votes" : "2058" }, 
+    { "name" : "Michael G. Riley", "party_code" : "REP", "votes" : "361" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "8" } ] },
+  { "name" : "Senator in General Assembly District 16", "contest_number" : "324", "total_votes" : "2304", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Elizabeth A. Crowley", "party_code" : "DEM", "votes" : "2237" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "67" } ] },
+  { "name" : "Representative in General Assembly District 56", "contest_number" : "402", "total_votes" : "1541", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Shelby Maldonado", "party_code" : "DEM", "votes" : "1513" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "28" } ] },
+  { "name" : "Representative in General Assembly District 57", "contest_number" : "403", "total_votes" : "714", "votes_allowed" : "1", "candidates" : [
+    { "name" : "James N. McLaughlin", "party_code" : "DEM", "votes" : "698" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "16" } ] },
+  { "name" : "City Council-At Large CITY OF CENTRAL FALLS", "contest_number" : "431", "total_votes" : "3304", "votes_allowed" : "2", "candidates" : [
+    { "name" : "L. Maria Rivera", "party_code" : "NON", "votes" : "1612" }, 
+    { "name" : "Agostinho F. Silva", "party_code" : "NON", "votes" : "742" }, 
+    { "name" : "Carlene Patricia Fonseca", "party_code" : "NON", "votes" : "717" }, 
+    { "name" : "Lorraine J. Savard", "party_code" : "NON", "votes" : "221" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "12" } ] },
+  { "name" : "City Council Central Falls Ward 1", "contest_number" : "432", "total_votes" : "367", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Jonathon Acosta", "party_code" : "NON", "votes" : "363" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "4" } ] },
+  { "name" : "City Council Central Falls Ward 2", "contest_number" : "433", "total_votes" : "488", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Robert A. Ferri", "party_code" : "NON", "votes" : "371" }, 
+    { "name" : "Edna S. Poulin", "party_code" : "NON", "votes" : "115" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "2" } ] },
+  { "name" : "City Council Central Falls Ward 3", "contest_number" : "434", "total_votes" : "379", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Hugo A. Figueroa", "party_code" : "NON", "votes" : "371" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "8" } ] },
+  { "name" : "City Council Central Falls Ward 4", "contest_number" : "435", "total_votes" : "449", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Franklin Solano", "party_code" : "NON", "votes" : "440" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "9" } ] },
+  { "name" : "City Council Central Falls Ward 5", "contest_number" : "436", "total_votes" : "583", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Jessica Vega", "party_code" : "NON", "votes" : "446" }, 
+    { "name" : "Thomas Lazieh", "party_code" : "NON", "votes" : "134" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "3" } ] },
+  { "name" : "1. RHODE ISLAND SCHOOL BUILDINGS - $250,000,000", "contest_number" : "656", "total_votes" : "2234", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2028" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "206" } ] },
+  { "name" : "2. HIGHER EDUCATION FACILITIES - $70,000,000", "contest_number" : "657", "total_votes" : "2223", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1784" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "439" } ] },
+  { "name" : "3. GREEN ECONOMY AND CLEAN WATER - $47,300,000", "contest_number" : "658", "total_votes" : "2182", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1957" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "225" } ] },
+  { "name" : "4. FINANCE THE DESIGN, CONSTRUCTION, RENOVATION AND", "contest_number" : "662", "total_votes" : "2239", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1997" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "242" } ] },
+  { "name" : "5. FINANCE THE DESIGN, CONSTRUCTION, RENOVATION, REPAIR", "contest_number" : "663", "total_votes" : "2218", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1906" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "312" } ] },
+  { "name" : "6. FINANCE THE DESIGN, CONSTRUCTION, RENOVATION,", "contest_number" : "664", "total_votes" : "2359", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1915" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "444" } ] },
+  { "name" : "7. CHARTER AMENDMENT REGARDING CODE OF ETHICS", "contest_number" : "665", "total_votes" : "2262", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1949" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "313" } ] },
+  { "name" : "8. CHARTER AMENDMENT REGARDING RAINY DAY FUND", "contest_number" : "666", "total_votes" : "2287", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1787" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "500" } ] },
+  { "name" : "9. CHARTER AMENDMENT REGARDING FUNDING THE PENSION", "contest_number" : "667", "total_votes" : "2286", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1837" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "449" } ] },
+  { "name" : "10. CHARTER AMENDMENT REGARDING DIVERSITY OF LANGUAGES", "contest_number" : "668", "total_votes" : "2330", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1878" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "452" } ] },
+  { "name" : "11. CHARTER AMENDMENT REGARDING RECALL OF CITY COUNCIL", "contest_number" : "669", "total_votes" : "2296", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1955" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "341" } ] },
+  { "name" : "12. CHARTER AMENDMENT REGARDING QUORUM OF CITY COUNCIL", "contest_number" : "670", "total_votes" : "1998", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1663" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "335" }
+  ]}
+]}

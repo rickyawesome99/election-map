@@ -1,0 +1,82 @@
+{ "election_name" : "General Election", "election_date" : "November 08, 2022", "last_updated" : "November 22, 2022 02:54 PM", "precinct_count" : "4", "precincts_reporting" : "4", "contests" : [
+  { "name" : "Representative in Congress District 2", "contest_number" : "2", "total_votes" : "7264", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Seth M. Magaziner", "party_code" : "DEM", "votes" : "3868" }, 
+    { "name" : "REP Allan W. Fung", "party_code" : "REP", "votes" : "3199" }, 
+    { "name" : "MOD William H. Gilbert", "party_code" : "MOD", "votes" : "195" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "2" } ] },
+  { "name" : "Governor", "contest_number" : "3", "total_votes" : "7252", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Daniel J. McKee", "party_code" : "DEM", "votes" : "4252" }, 
+    { "name" : "REP Ashley Marie Kalus", "party_code" : "REP", "votes" : "2752" }, 
+    { "name" : "Ind Zachary Baker Hurwitz", "party_code" : "Ind", "votes" : "117" }, 
+    { "name" : "Ind Paul A. Rianna, Jr.", "party_code" : "Ind", "votes" : "55" }, 
+    { "name" : "Lib Elijah J. Gizzarelli", "party_code" : "Lib", "votes" : "54" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "22" } ] },
+  { "name" : "Lieutenant Governor", "contest_number" : "4", "total_votes" : "7145", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Sabina Matos", "party_code" : "DEM", "votes" : "3458" }, 
+    { "name" : "REP Aaron C. Guckian", "party_code" : "REP", "votes" : "3321" }, 
+    { "name" : "Ind Ross K. McCurdy", "party_code" : "Ind", "votes" : "357" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "9" } ] },
+  { "name" : "Secretary of State", "contest_number" : "5", "total_votes" : "7070", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Gregg Amore", "party_code" : "DEM", "votes" : "4201" }, 
+    { "name" : "REP Pat V. Cortellessa", "party_code" : "REP", "votes" : "2865" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "4" } ] },
+  { "name" : "Attorney General", "contest_number" : "6", "total_votes" : "7136", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Peter F. Neronha", "party_code" : "DEM", "votes" : "4464" }, 
+    { "name" : "REP Charles C. Calenda", "party_code" : "REP", "votes" : "2668" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "4" } ] },
+  { "name" : "General Treasurer", "contest_number" : "7", "total_votes" : "7079", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM James A. Diossa", "party_code" : "DEM", "votes" : "3588" }, 
+    { "name" : "REP James L. Lathrop", "party_code" : "REP", "votes" : "3487" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "4" } ] },
+  { "name" : "Senator in General Assembly District 36", "contest_number" : "43", "total_votes" : "7099", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Alana M. DiMario", "party_code" : "DEM", "votes" : "3776" }, 
+    { "name" : "REP Patrick W. Murray", "party_code" : "REP", "votes" : "3317" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "6" } ] },
+  { "name" : "Representative in General Assembly District 33", "contest_number" : "78", "total_votes" : "3584", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Carol Hagan McEntee", "party_code" : "DEM", "votes" : "2146" }, 
+    { "name" : "REP Jessica A. Drew Day", "party_code" : "REP", "votes" : "1435" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "3" } ] },
+  { "name" : "Representative in General Assembly District 34", "contest_number" : "79", "total_votes" : "3445", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Teresa A. Tanzi", "party_code" : "DEM", "votes" : "1903" }, 
+    { "name" : "REP Catherine E. Canavan", "party_code" : "REP", "votes" : "1537" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "5" } ] },
+  { "name" : "Non-Partisan Town Council Town of Narragansett", "contest_number" : "238", "total_votes" : "25975", "votes_allowed" : "5", "candidates" : [
+    { "name" : "Susan P. Cicilline Buonanno", "party_code" : "NON", "votes" : "3711" }, 
+    { "name" : "Ewa M. Dzwierzynski", "party_code" : "NON", "votes" : "3609" }, 
+    { "name" : "Deborah A. Kopech", "party_code" : "NON", "votes" : "2890" }, 
+    { "name" : "Jill A. Lawler", "party_code" : "NON", "votes" : "2764" }, 
+    { "name" : "Steven J. Ferrandi", "party_code" : "NON", "votes" : "2461" }, 
+    { "name" : "Laurie A. Kelly", "party_code" : "NON", "votes" : "2418" }, 
+    { "name" : "Matthew M. Mannix", "party_code" : "NON", "votes" : "2180" }, 
+    { "name" : "Winters B. Hames, III", "party_code" : "NON", "votes" : "1985" }, 
+    { "name" : "Alicia M. Vignali Henry", "party_code" : "NON", "votes" : "1913" }, 
+    { "name" : "Robert Edward Patterson", "party_code" : "NON", "votes" : "1899" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "145" } ] },
+  { "name" : "Non-Partisan School Committee Town of Narragansett", "contest_number" : "239", "total_votes" : "17950", "votes_allowed" : "5", "candidates" : [
+    { "name" : "Tammy J. McNeiece", "party_code" : "NON", "votes" : "3689" }, 
+    { "name" : "Alexander T. Menzies", "party_code" : "NON", "votes" : "3164" }, 
+    { "name" : "Justin Wolf Skenyon", "party_code" : "NON", "votes" : "3131" }, 
+    { "name" : "Diane S. Nobles", "party_code" : "NON", "votes" : "3096" }, 
+    { "name" : "Jennifer E. Armstrong", "party_code" : "NON", "votes" : "2957" }, 
+    { "name" : "Tony Jones", "party_code" : "NON", "votes" : "1814" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "99" } ] },
+  { "name" : "1. URI NARRAGANSETT BAY CAMPUS - $100,000,000", "contest_number" : "346", "total_votes" : "7006", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "4869" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2137" } ] },
+  { "name" : "2. RHODE ISLAND SCHOOL BUILDINGS - $250,000,000", "contest_number" : "347", "total_votes" : "6982", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "5096" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1886" } ] },
+  { "name" : "3. GREEN ECONOMY BONDS - $50,000,000", "contest_number" : "348", "total_votes" : "6916", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "4713" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2203" } ] },
+  { "name" : "4. RETAIL SALE OF ADULT RECREATIONAL CANNABIS", "contest_number" : "418", "total_votes" : "7037", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "3702" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3335" } ] },
+  { "name" : "5. ROADWAYS, SIDEWALKS, STORM DRAINS, PUBLIC BUILDINGS", "contest_number" : "419", "total_votes" : "7044", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "5871" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1173" } ] },
+  { "name" : "6. SALE OF MISCELLANEOUS SURPLUS TANGIBLE PROPERTY", "contest_number" : "420", "total_votes" : "6974", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "6304" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "670" }
+  ]}
+]}

@@ -1,0 +1,103 @@
+{ "election_name" : "General Election", "election_date" : "November 08, 2022", "last_updated" : "November 22, 2022 02:54 PM", "precinct_count" : "9", "precincts_reporting" : "9", "contests" : [
+  { "name" : "Representative in Congress District 1", "contest_number" : "1", "total_votes" : "7286", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM David N. Cicilline", "party_code" : "DEM", "votes" : "5354" }, 
+    { "name" : "REP Allen R. Waters", "party_code" : "REP", "votes" : "1919" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "13" } ] },
+  { "name" : "Governor", "contest_number" : "3", "total_votes" : "7285", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Daniel J. McKee", "party_code" : "DEM", "votes" : "5161" }, 
+    { "name" : "REP Ashley Marie Kalus", "party_code" : "REP", "votes" : "1890" }, 
+    { "name" : "Ind Zachary Baker Hurwitz", "party_code" : "Ind", "votes" : "92" }, 
+    { "name" : "Ind Paul A. Rianna, Jr.", "party_code" : "Ind", "votes" : "64" }, 
+    { "name" : "Lib Elijah J. Gizzarelli", "party_code" : "Lib", "votes" : "58" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "20" } ] },
+  { "name" : "Lieutenant Governor", "contest_number" : "4", "total_votes" : "7144", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Sabina Matos", "party_code" : "DEM", "votes" : "4674" }, 
+    { "name" : "REP Aaron C. Guckian", "party_code" : "REP", "votes" : "2078" }, 
+    { "name" : "Ind Ross K. McCurdy", "party_code" : "Ind", "votes" : "384" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "8" } ] },
+  { "name" : "Secretary of State", "contest_number" : "5", "total_votes" : "7099", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Gregg Amore", "party_code" : "DEM", "votes" : "5144" }, 
+    { "name" : "REP Pat V. Cortellessa", "party_code" : "REP", "votes" : "1949" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "6" } ] },
+  { "name" : "Attorney General", "contest_number" : "6", "total_votes" : "7159", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Peter F. Neronha", "party_code" : "DEM", "votes" : "5273" }, 
+    { "name" : "REP Charles C. Calenda", "party_code" : "REP", "votes" : "1879" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "7" } ] },
+  { "name" : "General Treasurer", "contest_number" : "7", "total_votes" : "7073", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM James A. Diossa", "party_code" : "DEM", "votes" : "4706" }, 
+    { "name" : "REP James L. Lathrop", "party_code" : "REP", "votes" : "2363" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "4" } ] },
+  { "name" : "Senator in General Assembly District 12", "contest_number" : "19", "total_votes" : "978", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Louis P. DiPalma", "party_code" : "DEM", "votes" : "726" }, 
+    { "name" : "REP Stephen J. Horridge", "party_code" : "REP", "votes" : "252" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "0" } ] },
+  { "name" : "Senator in General Assembly District 13", "contest_number" : "20", "total_votes" : "6082", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Dawn M. Euer", "party_code" : "DEM", "votes" : "4383" }, 
+    { "name" : "REP David A. Quiroa", "party_code" : "REP", "votes" : "1692" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "7" } ] },
+  { "name" : "Representative in General Assembly District 73", "contest_number" : "118", "total_votes" : "2209", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Marvin L. Abney", "party_code" : "DEM", "votes" : "2137" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "72" } ] },
+  { "name" : "Representative in General Assembly District 75", "contest_number" : "120", "total_votes" : "3610", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Lauren H. Carson", "party_code" : "DEM", "votes" : "3485" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "125" } ] },
+  { "name" : "Non-Partisan Council-At-Large City of Newport", "contest_number" : "240", "total_votes" : "21411", "votes_allowed" : "4", "candidates" : [
+    { "name" : "Xaykham Rexford Khamsyvoravong", "party_code" : "NON", "votes" : "4916" }, 
+    { "name" : "Jeanne-Marie Napolitano", "party_code" : "NON", "votes" : "3213" }, 
+    { "name" : "Mark D. Aramli", "party_code" : "NON", "votes" : "3157" }, 
+    { "name" : "Lynn Underwood Ceglie", "party_code" : "NON", "votes" : "3023" }, 
+    { "name" : "Stephanie A. Smyth", "party_code" : "NON", "votes" : "2910" }, 
+    { "name" : "Katherine A. Jessup", "party_code" : "NON", "votes" : "2497" }, 
+    { "name" : "Eames Hamilton Yates, Jr.", "party_code" : "NON", "votes" : "1574" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "121" } ] },
+  { "name" : "Non-Partisan Council Newport Ward 1", "contest_number" : "241", "total_votes" : "1358", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Angela McCalla", "party_code" : "NON", "votes" : "1319" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "39" } ] },
+  { "name" : "Non-Partisan Council Newport Ward 2", "contest_number" : "242", "total_votes" : "2286", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Charles M. Holder, Jr.", "party_code" : "NON", "votes" : "2240" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "46" } ] },
+  { "name" : "Non-Partisan Council Newport Ward 3", "contest_number" : "243", "total_votes" : "1716", "votes_allowed" : "1", "candidates" : [
+    { "name" : "David R. Carlin", "party_code" : "NON", "votes" : "1655" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "61" } ] },
+  { "name" : "Non-Partisan School Committee City of Newport", "contest_number" : "244", "total_votes" : "26357", "votes_allowed" : "7", "candidates" : [
+    { "name" : "Louisa H. Boatwright", "party_code" : "NON", "votes" : "3678" }, 
+    { "name" : "Rebecca Bolan", "party_code" : "NON", "votes" : "3505" }, 
+    { "name" : "Stephanie J. Winslow", "party_code" : "NON", "votes" : "3486" }, 
+    { "name" : "Sandra J. Flowers", "party_code" : "NON", "votes" : "3419" }, 
+    { "name" : "James A. Dring", "party_code" : "NON", "votes" : "3219" }, 
+    { "name" : "Robert J. Leary", "party_code" : "NON", "votes" : "3144" }, 
+    { "name" : "Kendra Wilson Muenter", "party_code" : "NON", "votes" : "2941" }, 
+    { "name" : "Robert B. Power", "party_code" : "NON", "votes" : "2878" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "87" } ] },
+  { "name" : "1. URI NARRAGANSETT BAY CAMPUS - $100,000,000", "contest_number" : "346", "total_votes" : "7025", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "4998" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2027" } ] },
+  { "name" : "2. RHODE ISLAND SCHOOL BUILDINGS - $250,000,000", "contest_number" : "347", "total_votes" : "7051", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "5629" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1422" } ] },
+  { "name" : "3. GREEN ECONOMY BONDS - $50,000,000", "contest_number" : "348", "total_votes" : "7016", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "5395" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1621" } ] },
+  { "name" : "4. STATE ISSUANCE OF LICENSES FOR CANNABIS BUSINESSES", "contest_number" : "422", "total_votes" : "7069", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "4297" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2772" } ] },
+  { "name" : "5. ESTABLISHMENT OF A REGIONAL SCHOOL DISTRICT", "contest_number" : "423", "total_votes" : "6972", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3681" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "3291" } ] },
+  { "name" : "6. CHARTER AMENDMENT: QUORUM; PROCEDURE", "contest_number" : "424", "total_votes" : "6491", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "5195" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1296" } ] },
+  { "name" : "7. CHARTER AMENDMENT: NOMINATION PETITION; SIGNATURES", "contest_number" : "425", "total_votes" : "6353", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "5276" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1077" } ] },
+  { "name" : "8. CHARTER AMENDMENT: CANVASSING AUTHORITY", "contest_number" : "426", "total_votes" : "6318", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "5079" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1239" } ] },
+  { "name" : "9. CHARTER AMENDMENT:  TRUST AND INVESTMENT COMMISSION", "contest_number" : "427", "total_votes" : "6302", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "4918" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1384" } ] },
+  { "name" : "10. CHARTER AMENDMENT:  OATH OF OFFICE", "contest_number" : "428", "total_votes" : "6644", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "6015" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "629" }
+  ]}
+]}

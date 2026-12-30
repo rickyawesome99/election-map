@@ -132,7 +132,7 @@ year,state,office,party,votes,seats_won,races,races_contested
 2020,FL,state_house,R,5075575,78,120,95
 2020,FL,state_house,O,18959,0,120,95
 2020,FL,state_senate,D,2642318,9,21,18
-2020,FL,state_senate,R,2663076,11,21,18
+2020,FL,state_senate,R,2663076,12,21,18
 2020,FL,state_senate,O,79463,0,21,18
 2020,GA,house,D,2393089,6,14,14
 2020,GA,house,R,2490396,8,14,14
@@ -161,7 +161,7 @@ year,state,office,party,votes,seats_won,races,races_contested
 2020,HI,state_house,D,240042,47,51,28
 2020,HI,state_house,R,105475,4,51,28
 2020,HI,state_house,O,18712,0,51,28
-2020,HI,state_senate,D,112858,12,14,6
+2020,HI,state_senate,D,112858,13,14,6
 2020,HI,state_senate,R,56447,1,14,6
 2020,HI,state_senate,O,10866,0,14,6
 2020,IA,house,D,762271,1,4,4
@@ -206,7 +206,7 @@ year,state,office,party,votes,seats_won,races,races_contested
 2020,IL,state_house,D,3157943,73,118,55
 2020,IL,state_house,R,2113389,45,118,55
 2020,IL,state_house,O,119000,0,118,55
-2020,IL,state_senate,D,1261848,17,22,10
+2020,IL,state_senate,D,1261848,18,22,10
 2020,IL,state_senate,R,627734,3,22,10
 2020,IL,state_senate,O,11916,0,22,10
 2020,IN,attorney_general,D,1229626,0,1,1
@@ -599,9 +599,9 @@ year,state,office,party,votes,seats_won,races,races_contested
 2020,OR,state_house,D,1209550,37,60,53
 2020,OR,state_house,R,958075,23,60,53
 2020,OR,state_house,O,14288,0,60,53
-2020,OR,state_senate,D,628347,6,16,12
+2020,OR,state_senate,D,628347,7,16,12
 2020,OR,state_senate,R,516030,9,16,12
-2020,OR,state_senate,O,0,0,16,12
+2020,OR,state_senate,O,2775,0,16,12
 2020,OR,treasurer,D,1166703,1,1,1
 2020,OR,treasurer,R,936916,0,1,1
 2020,OR,treasurer,O,153836,0,1,1
@@ -703,10 +703,10 @@ year,state,office,party,votes,seats_won,races,races_contested
 2020,TX,senate,O,292293,0,1,1
 2020,TX,state_house,D,4520636,67,150,94
 2020,TX,state_house,R,5706165,83,150,94
-2020,TX,state_house,O,103703,0,150,94
+2020,TX,state_house,O,159224,0,150,94
 2020,TX,state_senate,D,2247642,8,16,13
 2020,TX,state_senate,R,2696684,8,16,13
-2020,TX,state_senate,O,76170,0,16,13
+2020,TX,state_senate,O,107431,0,16,13
 2020,US,agriculture_commissioner,D,2744634,0,2,2
 2020,US,agriculture_commissioner,R,3382234,2,2,2
 2020,US,agriculture_commissioner,O,0,0,2,2
@@ -751,10 +751,10 @@ year,state,office,party,votes,seats_won,races,races_contested
 2020,US,senate,O,2725236,0,35,35
 2020,US,state_house,D,66443417,2139,4351,2813
 2020,US,state_house,R,66455318,2556,4351,2813
-2020,US,state_house,O,1519643,17,4351,2813
-2020,US,state_senate,D,41249893,527,1157,783
-2020,US,state_senate,R,38424132,638,1157,783
-2020,US,state_senate,O,852626,0,1157,783
+2020,US,state_house,O,1575164,17,4351,2813
+2020,US,state_senate,D,41249893,531,1157,783
+2020,US,state_senate,R,38424132,639,1157,783
+2020,US,state_senate,O,886662,0,1157,783
 2020,US,superintendent,D,2865055,0,2,2
 2020,US,superintendent,R,3063330,2,2,2
 2020,US,superintendent,O,24202,0,2,2
@@ -857,7 +857,7 @@ year,state,office,party,votes,seats_won,races,races_contested
 2020,WA,state_house,D,4142482,57,98,84
 2020,WA,state_house,R,3179128,41,98,84
 2020,WA,state_house,O,182721,0,98,84
-2020,WA,state_senate,D,987057,12,26,20
+2020,WA,state_senate,D,987057,13,26,20
 2020,WA,state_senate,R,975687,13,26,20
 2020,WA,state_senate,O,27578,0,26,20
 2020,WA,treasurer,D,2089159,1,1,1

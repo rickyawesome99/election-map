@@ -1,0 +1,88 @@
+{ "election_name" : "General Election", "election_date" : "November 8, 2016", "last_updated" : "February 27, 2017 03:28 PM", "precinct_count" : "4", "precincts_reporting" : "4", "contests" : [
+  { "name" : "Presidential Electors For:", "contest_number" : "301", "total_votes" : "6005", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Donald J. Trump", "party_code" : "REP", "votes" : "3536" }, 
+    { "name" : "Hillary Clinton", "party_code" : "DEM", "votes" : "2045" }, 
+    { "name" : "Gary Johnson", "party_code" : "Lib", "votes" : "208" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "128" }, 
+    { "name" : "Jill Stein", "party_code" : "Grn", "votes" : "77" }, 
+    { "name" : "&quot;Rocky&quot; Roque  De La Fuente", "party_code" : "AMD", "votes" : "11" } ] },
+  { "name" : "Representative in Congress District 2", "contest_number" : "303", "total_votes" : "5648", "votes_allowed" : "1", "candidates" : [
+    { "name" : "James R. Langevin", "party_code" : "DEM", "votes" : "2587" }, 
+    { "name" : "Rhue R. Reis", "party_code" : "REP", "votes" : "2363" }, 
+    { "name" : "Jeffrey C. Johnson", "party_code" : "Ind", "votes" : "389" }, 
+    { "name" : "Salvatore G. Caiozzo", "party_code" : "Ind", "votes" : "296" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "13" } ] },
+  { "name" : "Senator in General Assembly District 21", "contest_number" : "324", "total_votes" : "5741", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Nicholas D. Kettle", "party_code" : "REP", "votes" : "3263" }, 
+    { "name" : "Margaux S. Morisseau", "party_code" : "DEM", "votes" : "2460" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "18" } ] },
+  { "name" : "Representative in General Assembly District 41", "contest_number" : "382", "total_votes" : "5779", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Michael J. Marcello", "party_code" : "DEM", "votes" : "2899" }, 
+    { "name" : "Robert J. Quattrocchi", "party_code" : "REP", "votes" : "2870" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "10" } ] },
+  { "name" : "Town Clerk Town of Scituate", "contest_number" : "587", "total_votes" : "4939", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Margaret McGraw Long", "party_code" : "DEM", "votes" : "4853" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "86" } ] },
+  { "name" : "School Committee Town of Scituate", "contest_number" : "588", "total_votes" : "9807", "votes_allowed" : "2", "candidates" : [
+    { "name" : "Carolyn J. Dias", "party_code" : "Ind", "votes" : "2885" }, 
+    { "name" : "James Scacco, Jr.", "party_code" : "REP", "votes" : "2485" }, 
+    { "name" : "Jean N. Esposito", "party_code" : "DEM", "votes" : "2362" }, 
+    { "name" : "Erin L. Erickson", "party_code" : "REP", "votes" : "2060" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "15" } ] },
+  { "name" : "Town Treasurer Town of Scituate", "contest_number" : "589", "total_votes" : "5535", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Theodore J. Przybyla", "party_code" : "REP", "votes" : "2993" }, 
+    { "name" : "Sharon S. Johnson", "party_code" : "DEM", "votes" : "2534" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "8" } ] },
+  { "name" : "Town Sergeant Town of Scituate", "contest_number" : "590", "total_votes" : "4773", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Bradford A. Dexter", "party_code" : "REP", "votes" : "4698" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "75" } ] },
+  { "name" : "Town Moderator Town of Scituate", "contest_number" : "591", "total_votes" : "5412", "votes_allowed" : "1", "candidates" : [
+    { "name" : "David M. Dagostino", "party_code" : "REP", "votes" : "3485" }, 
+    { "name" : "Marco P. Schiappa", "party_code" : "DEM", "votes" : "1917" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "10" } ] },
+  { "name" : "Town Council Town of Scituate", "contest_number" : "592", "total_votes" : "32058", "votes_allowed" : "7", "candidates" : [
+    { "name" : "Nicholas J. Izzi", "party_code" : "Ind", "votes" : "2699" }, 
+    { "name" : "Brenda L. Frederickson", "party_code" : "REP", "votes" : "2653" }, 
+    { "name" : "Scott D. Amaral", "party_code" : "Ind", "votes" : "2550" }, 
+    { "name" : "Michael J. Payette", "party_code" : "Ind", "votes" : "2432" }, 
+    { "name" : "David A. Dagostino", "party_code" : "REP", "votes" : "2428" }, 
+    { "name" : "Charles A. Collins, Jr.", "party_code" : "REP", "votes" : "2422" }, 
+    { "name" : "John F. Mahoney", "party_code" : "Ind", "votes" : "2408" }, 
+    { "name" : "John F. Winfield, Jr.", "party_code" : "REP", "votes" : "2370" }, 
+    { "name" : "Kathleen L. Knight Bianchi", "party_code" : "REP", "votes" : "2334" }, 
+    { "name" : "David B. Campbell", "party_code" : "REP", "votes" : "2252" }, 
+    { "name" : "William H. Hurry, Jr.", "party_code" : "REP", "votes" : "2030" }, 
+    { "name" : "Janine E. Grigelevich", "party_code" : "DEM", "votes" : "1933" }, 
+    { "name" : "Kara Marie Fay", "party_code" : "DEM", "votes" : "1771" }, 
+    { "name" : "John C. Tessitore", "party_code" : "DEM", "votes" : "1711" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "65" } ] },
+  { "name" : "Director Of  Public Welfare Town of Scituate", "contest_number" : "593", "total_votes" : "5398", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Joseph Adam Steiner, III", "party_code" : "REP", "votes" : "3249" }, 
+    { "name" : "Neal J. Drobnis", "party_code" : "DEM", "votes" : "2139" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "10" } ] },
+  { "name" : "Board Of  Assessment Review Town of Scituate", "contest_number" : "594", "total_votes" : "4666", "votes_allowed" : "2", "candidates" : [
+    { "name" : "Brian E. Carpenter", "party_code" : "REP", "votes" : "4557" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "109" } ] },
+  { "name" : "1. STATE CONSTITUTIONAL APPROVAL", "contest_number" : "635", "total_votes" : "5687", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2859" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2828" } ] },
+  { "name" : "2. AMENDMENT TO THE CONSTITUTION OF THE STATE", "contest_number" : "636", "total_votes" : "5505", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "4079" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1426" } ] },
+  { "name" : "3. VETERANS HOME BONDS - $27,000,000", "contest_number" : "638", "total_votes" : "5692", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "4489" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1203" } ] },
+  { "name" : "4. LEVERAGING HIGHER EDUCATION TO CREATE JOBS", "contest_number" : "639", "total_votes" : "5589", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2939" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2650" } ] },
+  { "name" : "5. PORT INFRASTRUCTURE BONDS - $70,000,000", "contest_number" : "640", "total_votes" : "5524", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "3085" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2439" } ] },
+  { "name" : "6. GREEN ECONOMY BONDS - $35,000,000", "contest_number" : "641", "total_votes" : "5581", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "3112" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2469" } ] },
+  { "name" : "7. HOUSING OPPORTUNITY BONDS - $50,000,000", "contest_number" : "642", "total_votes" : "5564", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3266" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2298" }
+  ]}
+]}

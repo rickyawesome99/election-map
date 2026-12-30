@@ -1,0 +1,74 @@
+{ "election_name" : "General Election", "election_date" : "November 3, 2020", "last_updated" : "November 24, 2020 02:34 PM", "precinct_count" : "12", "precincts_reporting" : "12", "contests" : [
+  { "name" : "Presidential Electors For:", "contest_number" : "301", "total_votes" : "12671", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Joseph R. Biden", "party_code" : "DEM", "votes" : "6633" }, 
+    { "name" : "Donald J. Trump", "party_code" : "REP", "votes" : "5779" }, 
+    { "name" : "Jo Jorgensen", "party_code" : "Lib", "votes" : "130" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "71" }, 
+    { "name" : "Roque &quot;Rocky&quot; De La Fuente", "party_code" : "All", "votes" : "28" }, 
+    { "name" : "Brian Carroll", "party_code" : "AS", "votes" : "19" }, 
+    { "name" : "Gloria La Riva", "party_code" : "S&L", "votes" : "11" } ] },
+  { "name" : "Senator in Congress", "contest_number" : "302", "total_votes" : "12258", "votes_allowed" : "1", "candidates" : [
+    { "name" : "John F. Reed", "party_code" : "DEM", "votes" : "7514" }, 
+    { "name" : "Allen R. Waters", "party_code" : "REP", "votes" : "4721" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "23" } ] },
+  { "name" : "Representative in Congress District 1", "contest_number" : "303", "total_votes" : "11840", "votes_allowed" : "1", "candidates" : [
+    { "name" : "David N. Cicilline", "party_code" : "DEM", "votes" : "7150" }, 
+    { "name" : "Frederick Wysocki", "party_code" : "Ind", "votes" : "2419" }, 
+    { "name" : "Jeffrey Edward Lemire", "party_code" : "Ind", "votes" : "2168" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "103" } ] },
+  { "name" : "Senator in General Assembly District 17", "contest_number" : "321", "total_votes" : "10957", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Thomas J. Paolino", "party_code" : "REP", "votes" : "6453" }, 
+    { "name" : "John Douglas Barr, II", "party_code" : "DEM", "votes" : "4484" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "20" } ] },
+  { "name" : "Senator in General Assembly District 19", "contest_number" : "323", "total_votes" : "1040", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Ryan W. Pearson", "party_code" : "DEM", "votes" : "993" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "47" } ] },
+  { "name" : "Representative in General Assembly District 44", "contest_number" : "386", "total_votes" : "1732", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Gregory J. Costantino", "party_code" : "DEM", "votes" : "1630" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "102" } ] },
+  { "name" : "Representative in General Assembly District 45", "contest_number" : "387", "total_votes" : "1868", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Mia A. Ackerman", "party_code" : "DEM", "votes" : "1771" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "97" } ] },
+  { "name" : "Representative in General Assembly District 46", "contest_number" : "388", "total_votes" : "7705", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Mary Ann Shallcross Smith", "party_code" : "DEM", "votes" : "2946" }, 
+    { "name" : "John W. Lyle, Jr.", "party_code" : "Ind", "votes" : "2488" }, 
+    { "name" : "John J. Cullen", "party_code" : "REP", "votes" : "2253" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "18" } ] },
+  { "name" : "Town Council District 1 Lincoln", "contest_number" : "520", "total_votes" : "2140", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Arthur S. Russo, Jr.", "party_code" : "Ind", "votes" : "2107" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "33" } ] },
+  { "name" : "Town Council District 2 Lincoln", "contest_number" : "521", "total_votes" : "1763", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Bruce J. Ogni", "party_code" : "Ind", "votes" : "1727" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "36" } ] },
+  { "name" : "Town Council District 3 Lincoln", "contest_number" : "522", "total_votes" : "2999", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Keith E. Macksoud", "party_code" : "Ind", "votes" : "1910" }, 
+    { "name" : "Dean L. Lees, Jr.", "party_code" : "DEM", "votes" : "1070" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "19" } ] },
+  { "name" : "Town Council District 4 Lincoln", "contest_number" : "523", "total_votes" : "2670", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Pamela M. Azar", "party_code" : "DEM", "votes" : "1447" }, 
+    { "name" : "Robert K. Leahy, Jr.", "party_code" : "REP", "votes" : "1219" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "4" } ] },
+  { "name" : "Town Council District 5 Lincoln", "contest_number" : "524", "total_votes" : "1682", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Kenneth G. Pichette", "party_code" : "REP", "votes" : "1618" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "64" } ] },
+  { "name" : "Non-Partisan School Committee-At-Large TOWN OF LINCOLN", "contest_number" : "525", "total_votes" : "14358", "votes_allowed" : "2", "candidates" : [
+    { "name" : "John Picozzi", "party_code" : "NON", "votes" : "7853" }, 
+    { "name" : "Joseph B. Goho", "party_code" : "NON", "votes" : "6235" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "270" } ] },
+  { "name" : "Non-Partisan School Committee District 2 Lincoln", "contest_number" : "526", "total_votes" : "1686", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Steven Carvalho", "party_code" : "NON", "votes" : "1659" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "27" } ] },
+  { "name" : "Non-Partisan School Committee District 4 Lincoln", "contest_number" : "527", "total_votes" : "2201", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Mary Anne H. Roll", "party_code" : "NON", "votes" : "2164" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "37" } ] },
+  { "name" : "Water Commissioner District 2 Lincoln", "contest_number" : "528", "total_votes" : "1687", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Eric F. Fox", "party_code" : "DEM", "votes" : "1637" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "50" } ] },
+  { "name" : "Water Commissioner District 4 Lincoln", "contest_number" : "529", "total_votes" : "2248", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Julie A. Labreche", "party_code" : "Ind", "votes" : "2218" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "30" } ] },
+  { "name" : "1. CHANGING THE OFFICIAL NAME OF THE STATE", "contest_number" : "624", "total_votes" : "11539", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "6006" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "5533" }
+  ]}
+]}

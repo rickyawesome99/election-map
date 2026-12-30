@@ -1,0 +1,95 @@
+{ "election_name" : "General Election", "election_date" : "November 08, 2022", "last_updated" : "November 22, 2022 02:54 PM", "precinct_count" : "7", "precincts_reporting" : "7", "contests" : [
+  { "name" : "Representative in Congress District 1", "contest_number" : "1", "total_votes" : "6186", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM David N. Cicilline", "party_code" : "DEM", "votes" : "3378" }, 
+    { "name" : "REP Allen R. Waters", "party_code" : "REP", "votes" : "2804" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "4" } ] },
+  { "name" : "Governor", "contest_number" : "3", "total_votes" : "6206", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Daniel J. McKee", "party_code" : "DEM", "votes" : "3285" }, 
+    { "name" : "REP Ashley Marie Kalus", "party_code" : "REP", "votes" : "2745" }, 
+    { "name" : "Ind Zachary Baker Hurwitz", "party_code" : "Ind", "votes" : "73" }, 
+    { "name" : "Lib Elijah J. Gizzarelli", "party_code" : "Lib", "votes" : "47" }, 
+    { "name" : "Ind Paul A. Rianna, Jr.", "party_code" : "Ind", "votes" : "42" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "14" } ] },
+  { "name" : "Lieutenant Governor", "contest_number" : "4", "total_votes" : "6126", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Sabina Matos", "party_code" : "DEM", "votes" : "2910" }, 
+    { "name" : "REP Aaron C. Guckian", "party_code" : "REP", "votes" : "2879" }, 
+    { "name" : "Ind Ross K. McCurdy", "party_code" : "Ind", "votes" : "331" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "6" } ] },
+  { "name" : "Secretary of State", "contest_number" : "5", "total_votes" : "6073", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Gregg Amore", "party_code" : "DEM", "votes" : "3307" }, 
+    { "name" : "REP Pat V. Cortellessa", "party_code" : "REP", "votes" : "2764" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "2" } ] },
+  { "name" : "Attorney General", "contest_number" : "6", "total_votes" : "6145", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Peter F. Neronha", "party_code" : "DEM", "votes" : "3532" }, 
+    { "name" : "REP Charles C. Calenda", "party_code" : "REP", "votes" : "2609" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "4" } ] },
+  { "name" : "General Treasurer", "contest_number" : "7", "total_votes" : "6081", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM James A. Diossa", "party_code" : "DEM", "votes" : "3118" }, 
+    { "name" : "REP James L. Lathrop", "party_code" : "REP", "votes" : "2959" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "4" } ] },
+  { "name" : "Senator in General Assembly District 10", "contest_number" : "17", "total_votes" : "3654", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Walter S. Felag, Jr.", "party_code" : "DEM", "votes" : "2022" }, 
+    { "name" : "REP Allyn E. Meyers", "party_code" : "REP", "votes" : "1632" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "0" } ] },
+  { "name" : "Senator in General Assembly District 12", "contest_number" : "19", "total_votes" : "2485", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Louis P. DiPalma", "party_code" : "DEM", "votes" : "1412" }, 
+    { "name" : "REP Stephen J. Horridge", "party_code" : "REP", "votes" : "1070" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "3" } ] },
+  { "name" : "Representative in General Assembly District 70", "contest_number" : "115", "total_votes" : "5306", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM John G. Edwards, IV", "party_code" : "DEM", "votes" : "2901" }, 
+    { "name" : "REP Christopher M. Borden", "party_code" : "REP", "votes" : "2401" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "4" } ] },
+  { "name" : "Representative in General Assembly District 71", "contest_number" : "116", "total_votes" : "776", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Michelle Elise McGaw", "party_code" : "DEM", "votes" : "505" }, 
+    { "name" : "Ind Kobe J. Taylor", "party_code" : "Ind", "votes" : "267" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "4" } ] },
+  { "name" : "Non-Partisan Town Council Town of Tiverton", "contest_number" : "308", "total_votes" : "20786", "votes_allowed" : "7", "candidates" : [
+    { "name" : "John G. Edwards, V", "party_code" : "NON", "votes" : "3254" }, 
+    { "name" : "Joseph C. Perry, Jr.", "party_code" : "NON", "votes" : "3115" }, 
+    { "name" : "Denise M. deMedeiros", "party_code" : "NON", "votes" : "3083" }, 
+    { "name" : "Deborah G. Janick", "party_code" : "NON", "votes" : "2941" }, 
+    { "name" : "Jay Phillip Edwards", "party_code" : "NON", "votes" : "2839" }, 
+    { "name" : "Michael S. Burk", "party_code" : "NON", "votes" : "2829" }, 
+    { "name" : "Dennis J. Milbourne", "party_code" : "NON", "votes" : "2410" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "315" } ] },
+  { "name" : "Non-Partisan Town Clerk Town of Tiverton", "contest_number" : "309", "total_votes" : "4591", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Joan B. Chabot", "party_code" : "NON", "votes" : "4551" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "40" } ] },
+  { "name" : "Judge of Probate Town of Tiverton", "contest_number" : "310", "total_votes" : "4348", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Richard P. D&#39;Addario", "party_code" : "DEM", "votes" : "4249" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "99" } ] },
+  { "name" : "Non-Partisan School Committee Town of Tiverton", "contest_number" : "311", "total_votes" : "7105", "votes_allowed" : "2", "candidates" : [
+    { "name" : "Elaine Pavao", "party_code" : "NON", "votes" : "3729" }, 
+    { "name" : "Deborah A. Pallasch", "party_code" : "NON", "votes" : "3303" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "73" } ] },
+  { "name" : "Non-Partisan Budget Committee Town of Tiverton", "contest_number" : "312", "total_votes" : "3715", "votes_allowed" : "6", "candidates" : [
+    { "name" : "Daniel J. Deren", "party_code" : "NON", "votes" : "3472" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "243" } ] },
+  { "name" : "Town Sergeant Town of Tiverton", "contest_number" : "313", "total_votes" : "284", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "284" } ] },
+  { "name" : "1. URI NARRAGANSETT BAY CAMPUS - $100,000,000", "contest_number" : "346", "total_votes" : "5917", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2972" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2945" } ] },
+  { "name" : "2. RHODE ISLAND SCHOOL BUILDINGS - $250,000,000", "contest_number" : "347", "total_votes" : "5950", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "4026" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1924" } ] },
+  { "name" : "3. GREEN ECONOMY BONDS - $50,000,000", "contest_number" : "348", "total_votes" : "5903", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "3662" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2241" } ] },
+  { "name" : "4. ARTICLES IV, V and IX", "contest_number" : "477", "total_votes" : "5788", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "3689" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2099" } ] },
+  { "name" : "5. ARTICLE X Section 1007 PERSONNEL BOARD", "contest_number" : "478", "total_votes" : "5728", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "3606" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2122" } ] },
+  { "name" : "6. ARTICLE III and All Related Sections", "contest_number" : "479", "total_votes" : "5655", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "3537" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2118" } ] },
+  { "name" : "7. ARTICLE VII BUDGET COMMITTEE", "contest_number" : "480", "total_votes" : "5724", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "3655" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2069" } ] },
+  { "name" : "8. TITLE 21 CHAPTER 28.11 The Rhode Island Cannabis Act", "contest_number" : "481", "total_votes" : "5943", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "3258" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2685" }
+  ]}
+]}

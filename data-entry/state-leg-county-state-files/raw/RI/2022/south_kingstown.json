@@ -1,0 +1,96 @@
+{ "election_name" : "General Election", "election_date" : "November 08, 2022", "last_updated" : "November 22, 2022 02:54 PM", "precinct_count" : "11", "precincts_reporting" : "11", "contests" : [
+  { "name" : "Representative in Congress District 2", "contest_number" : "2", "total_votes" : "13141", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Seth M. Magaziner", "party_code" : "DEM", "votes" : "8218" }, 
+    { "name" : "REP Allan W. Fung", "party_code" : "REP", "votes" : "4600" }, 
+    { "name" : "MOD William H. Gilbert", "party_code" : "MOD", "votes" : "318" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "5" } ] },
+  { "name" : "Governor", "contest_number" : "3", "total_votes" : "13068", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Daniel J. McKee", "party_code" : "DEM", "votes" : "8591" }, 
+    { "name" : "REP Ashley Marie Kalus", "party_code" : "REP", "votes" : "4074" }, 
+    { "name" : "Ind Zachary Baker Hurwitz", "party_code" : "Ind", "votes" : "156" }, 
+    { "name" : "Lib Elijah J. Gizzarelli", "party_code" : "Lib", "votes" : "111" }, 
+    { "name" : "Ind Paul A. Rianna, Jr.", "party_code" : "Ind", "votes" : "99" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "37" } ] },
+  { "name" : "Lieutenant Governor", "contest_number" : "4", "total_votes" : "12877", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Sabina Matos", "party_code" : "DEM", "votes" : "7414" }, 
+    { "name" : "REP Aaron C. Guckian", "party_code" : "REP", "votes" : "4684" }, 
+    { "name" : "Ind Ross K. McCurdy", "party_code" : "Ind", "votes" : "762" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "17" } ] },
+  { "name" : "Secretary of State", "contest_number" : "5", "total_votes" : "12796", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Gregg Amore", "party_code" : "DEM", "votes" : "8495" }, 
+    { "name" : "REP Pat V. Cortellessa", "party_code" : "REP", "votes" : "4289" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "12" } ] },
+  { "name" : "Attorney General", "contest_number" : "6", "total_votes" : "12922", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Peter F. Neronha", "party_code" : "DEM", "votes" : "8927" }, 
+    { "name" : "REP Charles C. Calenda", "party_code" : "REP", "votes" : "3987" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "8" } ] },
+  { "name" : "General Treasurer", "contest_number" : "7", "total_votes" : "12827", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM James A. Diossa", "party_code" : "DEM", "votes" : "7448" }, 
+    { "name" : "REP James L. Lathrop", "party_code" : "REP", "votes" : "5366" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "13" } ] },
+  { "name" : "Senator in General Assembly District 35", "contest_number" : "42", "total_votes" : "1189", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Bridget G. Valverde", "party_code" : "DEM", "votes" : "798" }, 
+    { "name" : "REP Doreen M. Costa", "party_code" : "REP", "votes" : "389" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "2" } ] },
+  { "name" : "Senator in General Assembly District 37", "contest_number" : "44", "total_votes" : "10517", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Virginia S. Sosnowski", "party_code" : "DEM", "votes" : "6077" }, 
+    { "name" : "REP Raymond E. Gardner", "party_code" : "REP", "votes" : "3084" }, 
+    { "name" : "Ind Anita Norton Jacobson", "party_code" : "Ind", "votes" : "1352" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "4" } ] },
+  { "name" : "Senator in General Assembly District 38", "contest_number" : "45", "total_votes" : "1192", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Victoria Gu", "party_code" : "DEM", "votes" : "728" }, 
+    { "name" : "REP Westin J. Place", "party_code" : "REP", "votes" : "336" }, 
+    { "name" : "Ind Caswell Cooke, Jr.", "party_code" : "Ind", "votes" : "128" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "0" } ] },
+  { "name" : "Representative in General Assembly District 33", "contest_number" : "78", "total_votes" : "3383", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Carol Hagan McEntee", "party_code" : "DEM", "votes" : "2112" }, 
+    { "name" : "REP Jessica A. Drew Day", "party_code" : "REP", "votes" : "1267" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "4" } ] },
+  { "name" : "Representative in General Assembly District 34", "contest_number" : "79", "total_votes" : "2798", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Teresa A. Tanzi", "party_code" : "DEM", "votes" : "2022" }, 
+    { "name" : "REP Catherine E. Canavan", "party_code" : "REP", "votes" : "772" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "4" } ] },
+  { "name" : "Representative in General Assembly District 35", "contest_number" : "80", "total_votes" : "4479", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Kathleen A. Fogarty", "party_code" : "DEM", "votes" : "2879" }, 
+    { "name" : "REP William R. Paniccia, III", "party_code" : "REP", "votes" : "1594" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "6" } ] },
+  { "name" : "Representative in General Assembly District 36", "contest_number" : "81", "total_votes" : "2106", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Tina L. Spears", "party_code" : "DEM", "votes" : "1362" }, 
+    { "name" : "REP John F. Pacheco, III", "party_code" : "REP", "votes" : "743" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "1" } ] },
+  { "name" : "Town Council Town of South Kingstown", "contest_number" : "306", "total_votes" : "56531", "votes_allowed" : "5", "candidates" : [
+    { "name" : "DEM Deborah D. Bergner", "party_code" : "DEM", "votes" : "7323" }, 
+    { "name" : "DEM Rory H. McEntee", "party_code" : "DEM", "votes" : "7275" }, 
+    { "name" : "DEM Michael K. Marran", "party_code" : "DEM", "votes" : "6728" }, 
+    { "name" : "DEM Jessica Lee Rose", "party_code" : "DEM", "votes" : "6708" }, 
+    { "name" : "DEM Patricia A. Alley", "party_code" : "DEM", "votes" : "6340" }, 
+    { "name" : "REP Charles Gregory Sweet", "party_code" : "REP", "votes" : "5388" }, 
+    { "name" : "REP Alex M. Petrucci", "party_code" : "REP", "votes" : "4564" }, 
+    { "name" : "REP David A. Cote", "party_code" : "REP", "votes" : "4180" }, 
+    { "name" : "REP Sean A. O&#39;Donnell", "party_code" : "REP", "votes" : "4003" }, 
+    { "name" : "REP Nathan L. Barrington", "party_code" : "REP", "votes" : "3962" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "60" } ] },
+  { "name" : "School Committee Town of South Kingstown", "contest_number" : "307", "total_votes" : "30689", "votes_allowed" : "3", "candidates" : [
+    { "name" : "DEM Carol A. Vetter", "party_code" : "DEM", "votes" : "7560" }, 
+    { "name" : "Ind Katherine M. Macinanti", "party_code" : "Ind", "votes" : "7201" }, 
+    { "name" : "DEM James L. Restivo", "party_code" : "DEM", "votes" : "7089" }, 
+    { "name" : "REP Michael E. Day", "party_code" : "REP", "votes" : "4664" }, 
+    { "name" : "REP Lacey A. McGreevy", "party_code" : "REP", "votes" : "4084" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "91" } ] },
+  { "name" : "1. URI NARRAGANSETT BAY CAMPUS - $100,000,000", "contest_number" : "346", "total_votes" : "12791", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "8655" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "4136" } ] },
+  { "name" : "2. RHODE ISLAND SCHOOL BUILDINGS - $250,000,000", "contest_number" : "347", "total_votes" : "12834", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "9483" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3351" } ] },
+  { "name" : "3. GREEN ECONOMY BONDS - $50,000,000", "contest_number" : "348", "total_votes" : "12767", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "9087" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3680" } ] },
+  { "name" : "4. RI CANNABIS ACT: STATE - ISSUED LICENSES", "contest_number" : "475", "total_votes" : "12710", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "7659" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "5051" } ] },
+  { "name" : "5. ADD THIRD ALTERNATE MEMBER TO ZONING BOARD", "contest_number" : "476", "total_votes" : "12226", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "9071" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3155" }
+  ]}
+]}

@@ -1,0 +1,135 @@
+{ "election_name" : "General Election", "election_date" : "November 08, 2022", "last_updated" : "November 22, 2022 02:54 PM", "precinct_count" : "17", "precincts_reporting" : "17", "contests" : [
+  { "name" : "Representative in Congress District 1", "contest_number" : "1", "total_votes" : "15826", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM David N. Cicilline", "party_code" : "DEM", "votes" : "10409" }, 
+    { "name" : "REP Allen R. Waters", "party_code" : "REP", "votes" : "5371" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "46" } ] },
+  { "name" : "Governor", "contest_number" : "3", "total_votes" : "15894", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Daniel J. McKee", "party_code" : "DEM", "votes" : "9923" }, 
+    { "name" : "REP Ashley Marie Kalus", "party_code" : "REP", "votes" : "5395" }, 
+    { "name" : "Ind Zachary Baker Hurwitz", "party_code" : "Ind", "votes" : "245" }, 
+    { "name" : "Ind Paul A. Rianna, Jr.", "party_code" : "Ind", "votes" : "142" }, 
+    { "name" : "Lib Elijah J. Gizzarelli", "party_code" : "Lib", "votes" : "139" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "50" } ] },
+  { "name" : "Lieutenant Governor", "contest_number" : "4", "total_votes" : "15664", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Sabina Matos", "party_code" : "DEM", "votes" : "8968" }, 
+    { "name" : "REP Aaron C. Guckian", "party_code" : "REP", "votes" : "5736" }, 
+    { "name" : "Ind Ross K. McCurdy", "party_code" : "Ind", "votes" : "912" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "48" } ] },
+  { "name" : "Secretary of State", "contest_number" : "5", "total_votes" : "15751", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Gregg Amore", "party_code" : "DEM", "votes" : "11255" }, 
+    { "name" : "REP Pat V. Cortellessa", "party_code" : "REP", "votes" : "4470" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "26" } ] },
+  { "name" : "Attorney General", "contest_number" : "6", "total_votes" : "15627", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Peter F. Neronha", "party_code" : "DEM", "votes" : "10537" }, 
+    { "name" : "REP Charles C. Calenda", "party_code" : "REP", "votes" : "5057" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "33" } ] },
+  { "name" : "General Treasurer", "contest_number" : "7", "total_votes" : "15555", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM James A. Diossa", "party_code" : "DEM", "votes" : "9525" }, 
+    { "name" : "REP James L. Lathrop", "party_code" : "REP", "votes" : "5991" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "39" } ] },
+  { "name" : "Senator in General Assembly District 14", "contest_number" : "21", "total_votes" : "8112", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Valarie J. Lawson", "party_code" : "DEM", "votes" : "4856" }, 
+    { "name" : "REP David V. O&#39;Connell", "party_code" : "REP", "votes" : "2697" }, 
+    { "name" : "Ind Nicholas Alexander Ferrara", "party_code" : "Ind", "votes" : "552" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "7" } ] },
+  { "name" : "Senator in General Assembly District 18", "contest_number" : "25", "total_votes" : "4738", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Robert Britto", "party_code" : "DEM", "votes" : "3194" }, 
+    { "name" : "REP Anna Maria Peters", "party_code" : "REP", "votes" : "1513" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "31" } ] },
+  { "name" : "Senator in General Assembly District 32", "contest_number" : "39", "total_votes" : "2776", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Pamela J. Lauria", "party_code" : "DEM", "votes" : "1583" }, 
+    { "name" : "REP Rhonda Holmes", "party_code" : "REP", "votes" : "1190" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "3" } ] },
+  { "name" : "Representative in General Assembly District 63", "contest_number" : "108", "total_votes" : "4993", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Katherine S. Kazarian", "party_code" : "DEM", "votes" : "3515" }, 
+    { "name" : "REP Anthony Sionni", "party_code" : "REP", "votes" : "1466" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "12" } ] },
+  { "name" : "Representative in General Assembly District 64", "contest_number" : "109", "total_votes" : "2806", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Brianna E. Henries", "party_code" : "DEM", "votes" : "1830" }, 
+    { "name" : "Ind Antonio U. de Simas", "party_code" : "Ind", "votes" : "951" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "25" } ] },
+  { "name" : "Representative in General Assembly District 65", "contest_number" : "110", "total_votes" : "5428", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Matthew S. Dawson", "party_code" : "DEM", "votes" : "3613" }, 
+    { "name" : "REP John R. Peters", "party_code" : "REP", "votes" : "1807" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "8" } ] },
+  { "name" : "Representative in General Assembly District 66", "contest_number" : "111", "total_votes" : "2198", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Jennifer Smith Boylan", "party_code" : "DEM", "votes" : "1241" }, 
+    { "name" : "Ind Samuel R. Read", "party_code" : "Ind", "votes" : "942" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "15" } ] },
+  { "name" : "Mayor City of East Providence", "contest_number" : "167", "total_votes" : "15280", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Roberto L. DaSilva", "party_code" : "NON", "votes" : "9198" }, 
+    { "name" : "John J. Rossi", "party_code" : "NON", "votes" : "5972" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "110" } ] },
+  { "name" : "Council-At-Large City of East Providence", "contest_number" : "168", "total_votes" : "13641", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Robert P. Rodericks", "party_code" : "NON", "votes" : "7694" }, 
+    { "name" : "Brian D. Castro", "party_code" : "NON", "votes" : "5792" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "155" } ] },
+  { "name" : "Council Ward 1 City of East Providence", "contest_number" : "169", "total_votes" : "3947", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Frank J. Rego", "party_code" : "NON", "votes" : "2770" }, 
+    { "name" : "Edward J. Wencis", "party_code" : "NON", "votes" : "1139" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "38" } ] },
+  { "name" : "Council Ward 2 City of East Providence", "contest_number" : "170", "total_votes" : "2356", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Anna M. Sousa", "party_code" : "NON", "votes" : "1791" }, 
+    { "name" : "Dunia Teresa D. Jesus Rego Samayoa", "party_code" : "NON", "votes" : "539" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "26" } ] },
+  { "name" : "Council Ward 3 City of East Providence", "contest_number" : "171", "total_votes" : "3356", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Francis E. Fogarty", "party_code" : "NON", "votes" : "1741" }, 
+    { "name" : "Nathan W. Cahoon", "party_code" : "NON", "votes" : "1600" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "15" } ] },
+  { "name" : "Council Ward 4 City of East Providence", "contest_number" : "172", "total_votes" : "4325", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Richard A. Lawson, Jr.", "party_code" : "NON", "votes" : "2304" }, 
+    { "name" : "Ricardo Dias Mourato", "party_code" : "NON", "votes" : "1986" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "35" } ] },
+  { "name" : "School Committee-At-Large City of East Providence", "contest_number" : "173", "total_votes" : "13758", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Anthony J. Ferreira", "party_code" : "NON", "votes" : "7534" }, 
+    { "name" : "Miles F. Bonalewicz", "party_code" : "NON", "votes" : "6109" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "115" } ] },
+  { "name" : "School Committee Ward 1 City of East Providence", "contest_number" : "174", "total_votes" : "3870", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Ryan M. Queenan", "party_code" : "NON", "votes" : "2091" }, 
+    { "name" : "Charles S. Tsonos", "party_code" : "NON", "votes" : "1730" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "49" } ] },
+  { "name" : "School Committee Ward 2 City of East Providence", "contest_number" : "175", "total_votes" : "2373", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Max D. Brandle", "party_code" : "NON", "votes" : "1476" }, 
+    { "name" : "Carissa C. Moglia", "party_code" : "NON", "votes" : "881" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "16" } ] },
+  { "name" : "School Committee Ward 3 City of East Providence", "contest_number" : "176", "total_votes" : "3284", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Jenni Azanero", "party_code" : "NON", "votes" : "1904" }, 
+    { "name" : "David P. Luiz", "party_code" : "NON", "votes" : "1360" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "20" } ] },
+  { "name" : "School Committee Ward 4 City of East Providence", "contest_number" : "177", "total_votes" : "4348", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Jessica Beauchaine", "party_code" : "NON", "votes" : "2633" }, 
+    { "name" : "Jessica L. Medeiros", "party_code" : "NON", "votes" : "1686" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "29" } ] },
+  { "name" : "Charter Commission At-Large City of East Providence", "contest_number" : "178", "total_votes" : "11582", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Bruce W. Rogers", "party_code" : "NON", "votes" : "11055" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "527" } ] },
+  { "name" : "Charter Commission Ward 1 City of East Providence", "contest_number" : "179", "total_votes" : "3325", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Manuel F. Vinhateiro, Jr.", "party_code" : "NON", "votes" : "3206" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "119" } ] },
+  { "name" : "Charter Commission Ward 2 City of East Providence", "contest_number" : "180", "total_votes" : "2085", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Julie A. Silva", "party_code" : "NON", "votes" : "2011" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "74" } ] },
+  { "name" : "Charter Commission Ward 3 City of East Providence", "contest_number" : "181", "total_votes" : "2808", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Marc E. Furtado", "party_code" : "NON", "votes" : "2723" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "85" } ] },
+  { "name" : "Charter Commission Ward 4 City of East Providence", "contest_number" : "182", "total_votes" : "3728", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Michael A. Sullo", "party_code" : "NON", "votes" : "2051" }, 
+    { "name" : "Scott S. Scienzo", "party_code" : "NON", "votes" : "1612" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "65" } ] },
+  { "name" : "1. URI NARRAGANSETT BAY CAMPUS - $100,000,000", "contest_number" : "346", "total_votes" : "15067", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "8926" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "6141" } ] },
+  { "name" : "2. RHODE ISLAND SCHOOL BUILDINGS - $250,000,000", "contest_number" : "347", "total_votes" : "15173", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "11606" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3567" } ] },
+  { "name" : "3. GREEN ECONOMY BONDS - $50,000,000", "contest_number" : "348", "total_votes" : "15035", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "10731" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "4304" } ] },
+  { "name" : "4. MARTIN SCHOOL &amp; WADDINGTON SCHOOL $148,000,000", "contest_number" : "386", "total_votes" : "14936", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "11676" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3260" } ] },
+  { "name" : "5. RHODE ISLAND CANNABIS ACT - LOCAL LICENSING", "contest_number" : "387", "total_votes" : "14985", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "9312" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "5673" }
+  ]}
+]}

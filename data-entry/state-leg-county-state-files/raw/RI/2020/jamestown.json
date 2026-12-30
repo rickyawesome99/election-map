@@ -1,0 +1,53 @@
+{ "election_name" : "General Election", "election_date" : "November 3, 2020", "last_updated" : "November 24, 2020 02:34 PM", "precinct_count" : "3", "precincts_reporting" : "3", "contests" : [
+  { "name" : "Presidential Electors For:", "contest_number" : "301", "total_votes" : "4084", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Joseph R. Biden", "party_code" : "DEM", "votes" : "2795" }, 
+    { "name" : "Donald J. Trump", "party_code" : "REP", "votes" : "1212" }, 
+    { "name" : "Jo Jorgensen", "party_code" : "Lib", "votes" : "44" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "19" }, 
+    { "name" : "Gloria La Riva", "party_code" : "S&L", "votes" : "10" }, 
+    { "name" : "Brian Carroll", "party_code" : "AS", "votes" : "3" }, 
+    { "name" : "Roque &quot;Rocky&quot; De La Fuente", "party_code" : "All", "votes" : "1" } ] },
+  { "name" : "Senator in Congress", "contest_number" : "302", "total_votes" : "3986", "votes_allowed" : "1", "candidates" : [
+    { "name" : "John F. Reed", "party_code" : "DEM", "votes" : "2952" }, 
+    { "name" : "Allen R. Waters", "party_code" : "REP", "votes" : "1028" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "6" } ] },
+  { "name" : "Representative in Congress District 1", "contest_number" : "303", "total_votes" : "3775", "votes_allowed" : "1", "candidates" : [
+    { "name" : "David N. Cicilline", "party_code" : "DEM", "votes" : "2706" }, 
+    { "name" : "Frederick Wysocki", "party_code" : "Ind", "votes" : "671" }, 
+    { "name" : "Jeffrey Edward Lemire", "party_code" : "Ind", "votes" : "374" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "24" } ] },
+  { "name" : "Senator in General Assembly District 13", "contest_number" : "317", "total_votes" : "3130", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Dawn M. Euer", "party_code" : "DEM", "votes" : "3019" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "111" } ] },
+  { "name" : "Representative in General Assembly District 74", "contest_number" : "416", "total_votes" : "3271", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Deborah L. Ruggiero", "party_code" : "DEM", "votes" : "3164" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "107" } ] },
+  { "name" : "Town Moderator TOWN OF JAMESTOWN", "contest_number" : "509", "total_votes" : "3264", "votes_allowed" : "1", "candidates" : [
+    { "name" : "John A. Murphy", "party_code" : "DEM", "votes" : "3194" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "70" } ] },
+  { "name" : "Town Council TOWN OF JAMESTOWN", "contest_number" : "510", "total_votes" : "16253", "votes_allowed" : "5", "candidates" : [
+    { "name" : "Nancy A. Beye", "party_code" : "DEM", "votes" : "2422" }, 
+    { "name" : "Mary E. Meagher", "party_code" : "DEM", "votes" : "2370" }, 
+    { "name" : "Michael G. White", "party_code" : "DEM", "votes" : "2268" }, 
+    { "name" : "Erik G. Brine", "party_code" : "DEM", "votes" : "2187" }, 
+    { "name" : "Randall White", "party_code" : "DEM", "votes" : "2175" }, 
+    { "name" : "William J. Piva, Jr.", "party_code" : "REP", "votes" : "2107" }, 
+    { "name" : "Claudine M. Charron", "party_code" : "REP", "votes" : "1379" }, 
+    { "name" : "Michael P. Drzal", "party_code" : "REP", "votes" : "1278" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "67" } ] },
+  { "name" : "School Committee TOWN OF JAMESTOWN", "contest_number" : "511", "total_votes" : "8063", "votes_allowed" : "3", "candidates" : [
+    { "name" : "Sally Florentino Schott", "party_code" : "DEM", "votes" : "2860" }, 
+    { "name" : "Agnes C. Filkins", "party_code" : "DEM", "votes" : "2568" }, 
+    { "name" : "Andrew C. Allsopp", "party_code" : "DEM", "votes" : "2537" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "98" } ] },
+  { "name" : "1. CHANGING THE OFFICIAL NAME OF THE STATE", "contest_number" : "624", "total_votes" : "3853", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2217" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1636" } ] },
+  { "name" : "2. LIBRARY $1,500,000 BONDS AND NOTES TOWN OF JAMESTOWN", "contest_number" : "677", "total_votes" : "3930", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "3023" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "907" } ] },
+  { "name" : "3. Section 219: Initiative and Referendum", "contest_number" : "679", "total_votes" : "3582", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "2417" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1165" }
+  ]}
+]}

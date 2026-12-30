@@ -1,0 +1,97 @@
+{ "election_name" : "General Election", "election_date" : "November 05, 2024", "last_updated" : "November 22, 2024 05:00 PM", "precinct_count" : "18", "precincts_reporting" : "18", "contests" : [
+  { "name" : "Presidential Electors For:", "contest_number" : "1", "total_votes" : "20332", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Donald J. Trump", "party_code" : "REP", "votes" : "11222" }, 
+    { "name" : "Kamala D. Harris", "party_code" : "DEM", "votes" : "8624" }, 
+    { "name" : "Robert F. Kennedy, Jr.", "party_code" : "Ken", "votes" : "226" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "91" }, 
+    { "name" : "Jill Stein", "party_code" : "Grn", "votes" : "75" }, 
+    { "name" : "Chase Oliver", "party_code" : "Lib", "votes" : "61" }, 
+    { "name" : "Claudia De la Cruz", "party_code" : "S&L", "votes" : "20" }, 
+    { "name" : "Robert &quot;Robby&quot; Wells", "party_code" : "Par", "votes" : "13" } ] },
+  { "name" : "Senator in Congress", "contest_number" : "2", "total_votes" : "19685", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Patricia Morgan", "party_code" : "REP", "votes" : "10359" }, 
+    { "name" : "DEM Sheldon Whitehouse", "party_code" : "DEM", "votes" : "9293" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "33" } ] },
+  { "name" : "Representative in Congress District 2", "contest_number" : "4", "total_votes" : "19365", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Steven Corvi", "party_code" : "REP", "votes" : "9722" }, 
+    { "name" : "DEM Seth Magaziner", "party_code" : "DEM", "votes" : "9612" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "31" } ] },
+  { "name" : "Senator in General Assembly District 21", "contest_number" : "25", "total_votes" : "4803", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Gordon Rogers", "party_code" : "REP", "votes" : "4595" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "208" } ] },
+  { "name" : "Senator in General Assembly District 33", "contest_number" : "37", "total_votes" : "13254", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Leonidas P. Raptakis", "party_code" : "DEM", "votes" : "7773" }, 
+    { "name" : "REP James P. Pierson", "party_code" : "REP", "votes" : "5442" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "39" } ] },
+  { "name" : "Representative in General Assembly District 25", "contest_number" : "67", "total_votes" : "1107", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Thomas E. Noret", "party_code" : "DEM", "votes" : "1028" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "79" } ] },
+  { "name" : "Representative in General Assembly District 26", "contest_number" : "68", "total_votes" : "2117", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Earl A. Read, III", "party_code" : "DEM", "votes" : "1129" }, 
+    { "name" : "REP Jeffrey W. Fisher", "party_code" : "REP", "votes" : "772" }, 
+    { "name" : "Ind Vincent Marzullo", "party_code" : "Ind", "votes" : "211" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "5" } ] },
+  { "name" : "Representative in General Assembly District 27", "contest_number" : "69", "total_votes" : "2164", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Patricia A. Serpa", "party_code" : "DEM", "votes" : "1197" }, 
+    { "name" : "REP Andrew N. Kowalski", "party_code" : "REP", "votes" : "963" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "4" } ] },
+  { "name" : "Representative in General Assembly District 28", "contest_number" : "70", "total_votes" : "8019", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP George A. Nardone", "party_code" : "REP", "votes" : "4589" }, 
+    { "name" : "DEM Scott Guthrie", "party_code" : "DEM", "votes" : "3418" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "12" } ] },
+  { "name" : "Representative in General Assembly District 29", "contest_number" : "71", "total_votes" : "3461", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Sherry L. Roberts", "party_code" : "REP", "votes" : "3338" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "123" } ] },
+  { "name" : "Representative in General Assembly District 40", "contest_number" : "82", "total_votes" : "1067", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Michael W. Chippendale", "party_code" : "REP", "votes" : "743" }, 
+    { "name" : "DEM Linda A. Nichols", "party_code" : "DEM", "votes" : "324" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "0" } ] },
+  { "name" : "Non-Partisan Town Council At-Large Town of Coventry", "contest_number" : "138", "total_votes" : "22533", "votes_allowed" : "2", "candidates" : [
+    { "name" : "Frank M. Brown, Jr.", "party_code" : "NON", "votes" : "8175" }, 
+    { "name" : "John Paul A. Verducci", "party_code" : "NON", "votes" : "8035" }, 
+    { "name" : "Leo R. Blais", "party_code" : "NON", "votes" : "6023" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "300" } ] },
+  { "name" : "Non-Partisan Town Council Coventry District 2", "contest_number" : "139", "total_votes" : "3411", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Alisa M. Capaldi", "party_code" : "NON", "votes" : "1909" }, 
+    { "name" : "Cheryl A. Kane", "party_code" : "NON", "votes" : "1467" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "35" } ] },
+  { "name" : "Non-Partisan Town Council Coventry District 3", "contest_number" : "140", "total_votes" : "2669", "votes_allowed" : "1", "candidates" : [
+    { "name" : "James E. LeBlanc", "party_code" : "NON", "votes" : "2600" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "69" } ] },
+  { "name" : "Non-Partisan Town Council Coventry District 5", "contest_number" : "141", "total_votes" : "3305", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Scott R. Copley", "party_code" : "NON", "votes" : "1904" }, 
+    { "name" : "Michael J. Grattan, Jr.", "party_code" : "NON", "votes" : "1355" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "46" } ] },
+  { "name" : "Non-Partisan School Committee At-Large Town of Coventry", "contest_number" : "142", "total_votes" : "18884", "votes_allowed" : "2", "candidates" : [
+    { "name" : "Dorothy A. Jackvony", "party_code" : "NON", "votes" : "10407" }, 
+    { "name" : "Cody J. Reidl", "party_code" : "NON", "votes" : "8110" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "367" } ] },
+  { "name" : "Non-Partisan School Committee Coventry District 1", "contest_number" : "143", "total_votes" : "2947", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Ana Isabel R. Dos Reis-Couto", "party_code" : "NON", "votes" : "2847" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "100" } ] },
+  { "name" : "Non-Partisan School Committee Coventry District 4", "contest_number" : "144", "total_votes" : "2608", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Amanda M. Carlow", "party_code" : "NON", "votes" : "2528" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "80" } ] },
+  { "name" : "1. CONSTITUTIONAL CONVENTION", "contest_number" : "328", "total_votes" : "18559", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "12328" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "6231" } ] },
+  { "name" : "2. HIGHER EDUCATION FACILITIES - $160,500,000", "contest_number" : "329", "total_votes" : "18941", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "10099" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "8842" } ] },
+  { "name" : "3. HOUSING AND COMMUNITY OPPORTUNITY - $120,000,000", "contest_number" : "330", "total_votes" : "18886", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "9945" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "8941" } ] },
+  { "name" : "4. GREEN ECONOMY BONDS - $53,000,000", "contest_number" : "331", "total_votes" : "18869", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "10800" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "8069" } ] },
+  { "name" : "5. CULTURAL ARTS AND ECONOMY GRANT PROGRAM - $10,000,000", "contest_number" : "332", "total_votes" : "18721", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "10995" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "7726" } ] },
+  { "name" : "6. COMMENCEMENT OF TERMS", "contest_number" : "351", "total_votes" : "17553", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "11084" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "6469" } ] },
+  { "name" : "7. BI-ANNUAL COMMUNICATION/ SHARING OF TOWN GOVERNMENT", "contest_number" : "352", "total_votes" : "18021", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "13637" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "4384" }
+  ]}
+]}

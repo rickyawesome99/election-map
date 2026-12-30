@@ -74,8 +74,8 @@
    "5": {
     "demVotes": 0,
     "repVotes": 74381,
-    "othVotes": 905,
-    "totalVotes": 75286,
+    "othVotes": 910,
+    "totalVotes": 75291,
     "candidates": [
      {
       "name": "Hefner",
@@ -86,7 +86,7 @@
      {
       "name": "Nichols",
       "party": "O",
-      "votes": 905
+      "votes": 910
      }
     ]
    },
@@ -149,14 +149,14 @@
    },
    "9": {
     "demVotes": 0,
-    "repVotes": 73993,
+    "repVotes": 74006,
     "othVotes": 0,
-    "totalVotes": 73993,
+    "totalVotes": 74006,
     "candidates": [
      {
       "name": "Ashby",
       "party": "R",
-      "votes": 73993,
+      "votes": 74006,
       "winner": true
      }
     ],
@@ -188,14 +188,14 @@
    },
    "11": {
     "demVotes": 0,
-    "repVotes": 62320,
+    "repVotes": 62338,
     "othVotes": 0,
-    "totalVotes": 62320,
+    "totalVotes": 62338,
     "candidates": [
      {
       "name": "Shofner",
       "party": "R",
-      "votes": 62320,
+      "votes": 62338,
       "winner": true
      }
     ],
@@ -221,21 +221,21 @@
     ]
    },
    "13": {
-    "demVotes": 17303,
-    "repVotes": 55326,
+    "demVotes": 17301,
+    "repVotes": 55317,
     "othVotes": 0,
-    "totalVotes": 72629,
+    "totalVotes": 72618,
     "candidates": [
      {
       "name": "Orr",
       "party": "R",
-      "votes": 55326,
+      "votes": 55317,
       "winner": true
      },
      {
       "name": "Hunter",
       "party": "D",
-      "votes": 17303
+      "votes": 17301
      }
     ]
    },
@@ -332,14 +332,14 @@
    },
    "19": {
     "demVotes": 31486,
-    "repVotes": 87415,
+    "repVotes": 87416,
     "othVotes": 4478,
-    "totalVotes": 123379,
+    "totalVotes": 123380,
     "candidates": [
      {
       "name": "Troxclair",
       "party": "R",
-      "votes": 87415,
+      "votes": 87416,
       "winner": true
      },
      {
@@ -404,21 +404,21 @@
     "uncontested": true
    },
    "23": {
-    "demVotes": 26675,
-    "repVotes": 53832,
+    "demVotes": 26680,
+    "repVotes": 53841,
     "othVotes": 0,
-    "totalVotes": 80507,
+    "totalVotes": 80521,
     "candidates": [
      {
       "name": "Leo Wilson",
       "party": "R",
-      "votes": 53832,
+      "votes": 53841,
       "winner": true
      },
      {
       "name": "Merugumala",
       "party": "D",
-      "votes": 26675
+      "votes": 26680
      }
     ]
    },
@@ -533,34 +533,34 @@
     ]
    },
    "30": {
-    "demVotes": 17115,
-    "repVotes": 57176,
+    "demVotes": 17120,
+    "repVotes": 57180,
     "othVotes": 0,
-    "totalVotes": 74291,
+    "totalVotes": 74300,
     "candidates": [
      {
       "name": "Louderback",
       "party": "R",
-      "votes": 57176,
+      "votes": 57180,
       "winner": true
      },
      {
       "name": "Bassham",
       "party": "D",
-      "votes": 17115
+      "votes": 17120
      }
     ]
    },
    "31": {
     "demVotes": 0,
-    "repVotes": 50642,
+    "repVotes": 50653,
     "othVotes": 0,
-    "totalVotes": 50642,
+    "totalVotes": 50653,
     "candidates": [
      {
       "name": "Guillen",
       "party": "R",
-      "votes": 50642,
+      "votes": 50653,
       "winner": true
      }
     ],
@@ -724,45 +724,49 @@
     "totalVotes": 57207,
     "candidates": [
      {
-      "name": "Guerra",
+      "name": "Bobby Guerra",
       "party": "D",
-      "votes": 57207,
+      "votes": 30589,
       "winner": true
+     },
+     {
+      "name": "John Robert Guerra",
+      "party": "R",
+      "votes": 26618
      }
-    ],
-    "uncontested": true
+    ]
    },
    "42": {
-    "demVotes": 38622,
+    "demVotes": 38584,
     "repVotes": 0,
     "othVotes": 0,
-    "totalVotes": 38622,
+    "totalVotes": 38584,
     "candidates": [
      {
       "name": "Raymond",
       "party": "D",
-      "votes": 38622,
+      "votes": 38584,
       "winner": true
      }
     ],
     "uncontested": true
    },
    "43": {
-    "demVotes": 21847,
-    "repVotes": 43816,
+    "demVotes": 21842,
+    "repVotes": 43812,
     "othVotes": 0,
-    "totalVotes": 65663,
+    "totalVotes": 65654,
     "candidates": [
      {
       "name": "Lozano",
       "party": "R",
-      "votes": 43816,
+      "votes": 43812,
       "winner": true
      },
      {
       "name": "Casarez",
       "party": "D",
-      "votes": 21847
+      "votes": 21842
      }
     ]
    },
@@ -805,15 +809,15 @@
     ]
    },
    "46": {
-    "demVotes": 60830,
+    "demVotes": 60832,
     "repVotes": 22223,
     "othVotes": 0,
-    "totalVotes": 83053,
+    "totalVotes": 83055,
     "candidates": [
      {
       "name": "Cole",
       "party": "D",
-      "votes": 60830,
+      "votes": 60832,
       "winner": true
      },
      {
@@ -824,21 +828,21 @@
     ]
    },
    "47": {
-    "demVotes": 59013,
-    "repVotes": 39065,
+    "demVotes": 59016,
+    "repVotes": 39066,
     "othVotes": 0,
-    "totalVotes": 98078,
+    "totalVotes": 98082,
     "candidates": [
      {
       "name": "Goodwin",
       "party": "D",
-      "votes": 59013,
+      "votes": 59016,
       "winner": true
      },
      {
       "name": "Firsing",
       "party": "R",
-      "votes": 39065
+      "votes": 39066
      }
     ]
    },
@@ -862,30 +866,30 @@
     ]
    },
    "49": {
-    "demVotes": 80490,
+    "demVotes": 80498,
     "repVotes": 0,
     "othVotes": 0,
-    "totalVotes": 80490,
+    "totalVotes": 80498,
     "candidates": [
      {
       "name": "Hinojosa",
       "party": "D",
-      "votes": 80490,
+      "votes": 80498,
       "winner": true
      }
     ],
     "uncontested": true
    },
    "50": {
-    "demVotes": 48288,
+    "demVotes": 48289,
     "repVotes": 0,
     "othVotes": 0,
-    "totalVotes": 48288,
+    "totalVotes": 48289,
     "candidates": [
      {
       "name": "Talarico",
       "party": "D",
-      "votes": 48288,
+      "votes": 48289,
       "winner": true
      }
     ],
@@ -1217,40 +1221,40 @@
     ]
    },
    "68": {
-    "demVotes": 11704,
-    "repVotes": 79552,
+    "demVotes": 11705,
+    "repVotes": 79554,
     "othVotes": 0,
-    "totalVotes": 91256,
+    "totalVotes": 91259,
     "candidates": [
      {
       "name": "Spiller",
       "party": "R",
-      "votes": 79552,
+      "votes": 79554,
       "winner": true
      },
      {
       "name": "Swann",
       "party": "D",
-      "votes": 11704
+      "votes": 11705
      }
     ]
    },
    "69": {
-    "demVotes": 14514,
-    "repVotes": 53577,
+    "demVotes": 14518,
+    "repVotes": 53583,
     "othVotes": 0,
-    "totalVotes": 68091,
+    "totalVotes": 68101,
     "candidates": [
      {
       "name": "Frank",
       "party": "R",
-      "votes": 53577,
+      "votes": 53583,
       "winner": true
      },
      {
       "name": "Coppage",
       "party": "D",
-      "votes": 14514
+      "votes": 14518
      }
     ]
    },
@@ -1327,21 +1331,21 @@
     ]
    },
    "74": {
-    "demVotes": 28197,
-    "repVotes": 26367,
+    "demVotes": 28203,
+    "repVotes": 26378,
     "othVotes": 0,
-    "totalVotes": 54564,
+    "totalVotes": 54581,
     "candidates": [
      {
       "name": "Morales",
       "party": "D",
-      "votes": 28197,
+      "votes": 28203,
       "winner": true
      },
      {
       "name": "Garza",
       "party": "R",
-      "votes": 26367
+      "votes": 26378
      }
     ]
    },
@@ -1425,34 +1429,34 @@
     "uncontested": true
    },
    "80": {
-    "demVotes": 21225,
-    "repVotes": 31174,
+    "demVotes": 21231,
+    "repVotes": 31182,
     "othVotes": 0,
-    "totalVotes": 52399,
+    "totalVotes": 52413,
     "candidates": [
      {
       "name": "McLaughlin",
       "party": "R",
-      "votes": 31174,
+      "votes": 31182,
       "winner": true
      },
      {
       "name": "Castellano",
       "party": "D",
-      "votes": 21225
+      "votes": 21231
      }
     ]
    },
    "81": {
     "demVotes": 0,
-    "repVotes": 41552,
+    "repVotes": 41508,
     "othVotes": 0,
-    "totalVotes": 41552,
+    "totalVotes": 41508,
     "candidates": [
      {
       "name": "Landgraf",
       "party": "R",
-      "votes": 41552,
+      "votes": 41508,
       "winner": true
      }
     ],
@@ -1479,14 +1483,14 @@
    },
    "83": {
     "demVotes": 0,
-    "repVotes": 69894,
+    "repVotes": 69899,
     "othVotes": 0,
-    "totalVotes": 69894,
+    "totalVotes": 69899,
     "candidates": [
      {
       "name": "Burrows",
       "party": "R",
-      "votes": 69894,
+      "votes": 69899,
       "winner": true
      }
     ],
@@ -1544,8 +1548,8 @@
    "87": {
     "demVotes": 11048,
     "repVotes": 42317,
-    "othVotes": 43,
-    "totalVotes": 53408,
+    "othVotes": 55,
+    "totalVotes": 53420,
     "candidates": [
      {
       "name": "Fairly",
@@ -1561,7 +1565,7 @@
      {
       "name": "McGunegle",
       "party": "O",
-      "votes": 43
+      "votes": 55
      }
     ]
    },
@@ -2726,21 +2730,21 @@
     ]
    },
    "10": {
-    "demVotes": 141162,
-    "repVotes": 227473,
+    "demVotes": 141163,
+    "repVotes": 227475,
     "othVotes": 0,
-    "totalVotes": 368635,
+    "totalVotes": 368638,
     "candidates": [
      {
       "name": "King",
       "party": "R",
-      "votes": 227473,
+      "votes": 227475,
       "winner": true
      },
      {
       "name": "Morris",
       "party": "D",
-      "votes": 141162
+      "votes": 141163
      }
     ]
    },
@@ -2764,15 +2768,15 @@
     ]
    },
    "14": {
-    "demVotes": 321021,
+    "demVotes": 321035,
     "repVotes": 0,
     "othVotes": 0,
-    "totalVotes": 321021,
+    "totalVotes": 321035,
     "candidates": [
      {
       "name": "Eckhardt",
       "party": "D",
-      "votes": 321021,
+      "votes": 321035,
       "winner": true
      }
     ],
@@ -2813,21 +2817,21 @@
     "uncontested": true
    },
    "17": {
-    "demVotes": 133126,
-    "repVotes": 238324,
+    "demVotes": 133127,
+    "repVotes": 238328,
     "othVotes": 0,
-    "totalVotes": 371450,
+    "totalVotes": 371455,
     "candidates": [
      {
       "name": "Huffman",
       "party": "R",
-      "votes": 238324,
+      "votes": 238328,
       "winner": true
      },
      {
       "name": "Cheng",
       "party": "D",
-      "votes": 133126
+      "votes": 133127
      }
     ]
    },
@@ -2863,14 +2867,14 @@
    },
    "25": {
     "demVotes": 184312,
-    "repVotes": 321652,
+    "repVotes": 321653,
     "othVotes": 0,
-    "totalVotes": 505964,
+    "totalVotes": 505965,
     "candidates": [
      {
       "name": "Campbell",
       "party": "R",
-      "votes": 321652,
+      "votes": 321653,
       "winner": true
      },
      {
@@ -2881,39 +2885,39 @@
     ]
    },
    "27": {
-    "demVotes": 123310,
-    "repVotes": 126081,
-    "othVotes": 5957,
-    "totalVotes": 255348,
+    "demVotes": 123305,
+    "repVotes": 126073,
+    "othVotes": 5956,
+    "totalVotes": 255334,
     "candidates": [
      {
       "name": "Hinojosa",
       "party": "R",
-      "votes": 126081,
+      "votes": 126073,
       "winner": true
      },
      {
       "name": "Lamantia",
       "party": "D",
-      "votes": 123310
+      "votes": 123305
      },
      {
       "name": "Vargas",
       "party": "O",
-      "votes": 5957
+      "votes": 5956
      }
     ]
    },
    "29": {
-    "demVotes": 174722,
+    "demVotes": 174731,
     "repVotes": 0,
     "othVotes": 0,
-    "totalVotes": 174722,
+    "totalVotes": 174731,
     "candidates": [
      {
       "name": "Blanco",
       "party": "D",
-      "votes": 174722,
+      "votes": 174731,
       "winner": true
      }
     ],

@@ -1,0 +1,113 @@
+{ "election_name" : "General Election", "election_date" : "November 3, 2020", "last_updated" : "November 24, 2020 02:34 PM", "precinct_count" : "7", "precincts_reporting" : "7", "contests" : [
+  { "name" : "Presidential Electors For:", "contest_number" : "301", "total_votes" : "11528", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Donald J. Trump", "party_code" : "REP", "votes" : "5744" }, 
+    { "name" : "Joseph R. Biden", "party_code" : "DEM", "votes" : "5566" }, 
+    { "name" : "Jo Jorgensen", "party_code" : "Lib", "votes" : "118" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "56" }, 
+    { "name" : "Roque &quot;Rocky&quot; De La Fuente", "party_code" : "All", "votes" : "20" }, 
+    { "name" : "Gloria La Riva", "party_code" : "S&L", "votes" : "13" }, 
+    { "name" : "Brian Carroll", "party_code" : "AS", "votes" : "11" } ] },
+  { "name" : "Senator in Congress", "contest_number" : "302", "total_votes" : "11146", "votes_allowed" : "1", "candidates" : [
+    { "name" : "John F. Reed", "party_code" : "DEM", "votes" : "6453" }, 
+    { "name" : "Allen R. Waters", "party_code" : "REP", "votes" : "4684" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "9" } ] },
+  { "name" : "Representative in Congress District 1", "contest_number" : "303", "total_votes" : "10682", "votes_allowed" : "1", "candidates" : [
+    { "name" : "David N. Cicilline", "party_code" : "DEM", "votes" : "6016" }, 
+    { "name" : "Frederick Wysocki", "party_code" : "Ind", "votes" : "2510" }, 
+    { "name" : "Jeffrey Edward Lemire", "party_code" : "Ind", "votes" : "2065" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "91" } ] },
+  { "name" : "Senator in General Assembly District 22", "contest_number" : "326", "total_votes" : "11171", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Stephen R. Archambault", "party_code" : "DEM", "votes" : "5381" }, 
+    { "name" : "Paul M. Santucci", "party_code" : "REP", "votes" : "5022" }, 
+    { "name" : "Stephen G. Tocco", "party_code" : "Ind", "votes" : "740" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "28" } ] },
+  { "name" : "Representative in General Assembly District 44", "contest_number" : "386", "total_votes" : "4136", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Gregory J. Costantino", "party_code" : "DEM", "votes" : "3929" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "207" } ] },
+  { "name" : "Representative in General Assembly District 53", "contest_number" : "395", "total_votes" : "5544", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Bernard A. Hawkins", "party_code" : "DEM", "votes" : "2850" }, 
+    { "name" : "Brian J. Rea", "party_code" : "REP", "votes" : "2679" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "15" } ] },
+  { "name" : "Town Council TOWN OF SMITHFIELD", "contest_number" : "586", "total_votes" : "46518", "votes_allowed" : "5", "candidates" : [
+    { "name" : "David P. Tikoian", "party_code" : "DEM", "votes" : "5862" }, 
+    { "name" : "Suzanna L. Alba", "party_code" : "DEM", "votes" : "5574" }, 
+    { "name" : "Sean M. Kilduff", "party_code" : "DEM", "votes" : "5049" }, 
+    { "name" : "T. Michael Lawton", "party_code" : "DEM", "votes" : "4934" }, 
+    { "name" : "Angelica L. Bovis", "party_code" : "DEM", "votes" : "4587" }, 
+    { "name" : "Marina R. Emin", "party_code" : "REP", "votes" : "4535" }, 
+    { "name" : "Philip G. Hirons, Jr.", "party_code" : "REP", "votes" : "4412" }, 
+    { "name" : "Rosanne Morales", "party_code" : "REP", "votes" : "3992" }, 
+    { "name" : "James W. Archer", "party_code" : "REP", "votes" : "3989" }, 
+    { "name" : "Zofia Grzegorzewska", "party_code" : "REP", "votes" : "3509" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "75" } ] },
+  { "name" : "School Committee TOWN OF SMITHFIELD", "contest_number" : "587", "total_votes" : "19312", "votes_allowed" : "2", "candidates" : [
+    { "name" : "Anthony J. Torregrossa", "party_code" : "DEM", "votes" : "5554" }, 
+    { "name" : "Benjamin W. Caisse", "party_code" : "DEM", "votes" : "4765" }, 
+    { "name" : "Kellie Ann Heenan", "party_code" : "REP", "votes" : "4713" }, 
+    { "name" : "Michelle Manning Pereira", "party_code" : "REP", "votes" : "4245" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "35" } ] },
+  { "name" : "1. CHANGING THE OFFICIAL NAME OF THE STATE", "contest_number" : "624", "total_votes" : "10181", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "5940" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "4241" } ] },
+  { "name" : "2. TOWN COUNCIL TOWN OF SMITHFIELD", "contest_number" : "709", "total_votes" : "10450", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "6412" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "4038" } ] },
+  { "name" : "3. VACANCIES, FORFEITURE OF OFFICE, FILLING OF VACANCIES", "contest_number" : "710", "total_votes" : "10144", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "5790" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "4354" } ] },
+  { "name" : "4. FINANCE DEPARTMENT TOWN OF SMITHFIELD", "contest_number" : "711", "total_votes" : "10136", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "5865" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "4271" } ] },
+  { "name" : "5. FINANCE DEPARTMENT TOWN OF SMITHFIELD", "contest_number" : "712", "total_votes" : "10089", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "7576" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2513" } ] },
+  { "name" : "6. FINANCE DEPARTMENT TOWN OF SMITHFIELD", "contest_number" : "713", "total_votes" : "10042", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "7758" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2284" } ] },
+  { "name" : "7. FIRE DEPARTMENT TOWN OF SMITHFIELD", "contest_number" : "714", "total_votes" : "10451", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "8277" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2174" } ] },
+  { "name" : "8. TOWN SOLICITOR TOWN OF SMITHFIELD", "contest_number" : "715", "total_votes" : "10070", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "7647" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2423" } ] },
+  { "name" : "9. DIRECTOR OF HUMAN SERVICES TOWN OF SMITHFIELD", "contest_number" : "716", "total_votes" : "10224", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "7385" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2839" } ] },
+  { "name" : "10. PLANNING BOARD TOWN OF SMITHFIELD", "contest_number" : "717", "total_votes" : "10115", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "5439" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "4676" } ] },
+  { "name" : "11. PLANNING BOARD TOWN OF SMITHFIELD", "contest_number" : "718", "total_votes" : "10184", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "7576" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2608" } ] },
+  { "name" : "12. SMITHFIELD EMERGENCY MANAGEMENT AGENCY", "contest_number" : "719", "total_votes" : "10203", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "6088" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "4115" } ] },
+  { "name" : "13. PARKS AND RECREATION TOWN OF SMITHFIELD", "contest_number" : "720", "total_votes" : "10374", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "7412" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2962" } ] },
+  { "name" : "14. LAND TRUST TOWN OF SMITHFIELD", "contest_number" : "721", "total_votes" : "9881", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "6636" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3245" } ] },
+  { "name" : "15. TOWN ENGINEER TOWN OF SMITHFIELD", "contest_number" : "722", "total_votes" : "10245", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "5230" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "5015" } ] },
+  { "name" : "16. MANAGEMENT INTERNAL CONTROL PROGRAM", "contest_number" : "723", "total_votes" : "10090", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "6157" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3933" } ] },
+  { "name" : "17. FINANCIAL PROCEDURES TOWN OF SMITHFIELD", "contest_number" : "724", "total_votes" : "10095", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "5927" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "4168" } ] },
+  { "name" : "18. CAPITAL PROGRAM TOWN OF SMITHFIELD", "contest_number" : "725", "total_votes" : "10076", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "5967" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "4109" } ] },
+  { "name" : "19. FINANCIAL PROCEDURES TOWN OF SMITHFIELD", "contest_number" : "726", "total_votes" : "10203", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "8024" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "2179" } ] },
+  { "name" : "20. OTHER POST-EMPLOYMENT BENEFITS TRUST FUND", "contest_number" : "727", "total_votes" : "9908", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "4994" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "4914" } ] },
+  { "name" : "21. SCHOOL COMMITTEE - VACANCIES, FORFEITURE OF OFFICE", "contest_number" : "728", "total_votes" : "10229", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "6032" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "4197" }
+  ]}
+]}

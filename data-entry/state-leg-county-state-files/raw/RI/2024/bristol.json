@@ -1,0 +1,72 @@
+{ "election_name" : "General Election", "election_date" : "November 05, 2024", "last_updated" : "November 22, 2024 05:00 PM", "precinct_count" : "9", "precincts_reporting" : "9", "contests" : [
+  { "name" : "Presidential Electors For:", "contest_number" : "1", "total_votes" : "11616", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Kamala D. Harris", "party_code" : "DEM", "votes" : "6590" }, 
+    { "name" : "Donald J. Trump", "party_code" : "REP", "votes" : "4721" }, 
+    { "name" : "Robert F. Kennedy, Jr.", "party_code" : "Ken", "votes" : "112" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "71" }, 
+    { "name" : "Jill Stein", "party_code" : "Grn", "votes" : "59" }, 
+    { "name" : "Chase Oliver", "party_code" : "Lib", "votes" : "37" }, 
+    { "name" : "Claudia De la Cruz", "party_code" : "S&L", "votes" : "21" }, 
+    { "name" : "Robert &quot;Robby&quot; Wells", "party_code" : "Par", "votes" : "5" } ] },
+  { "name" : "Senator in Congress", "contest_number" : "2", "total_votes" : "11178", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Sheldon Whitehouse", "party_code" : "DEM", "votes" : "6680" }, 
+    { "name" : "REP Patricia Morgan", "party_code" : "REP", "votes" : "4484" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "14" } ] },
+  { "name" : "Representative in Congress District 1", "contest_number" : "3", "total_votes" : "10943", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Gabriel Amo", "party_code" : "DEM", "votes" : "6506" }, 
+    { "name" : "REP Allen R. Waters", "party_code" : "REP", "votes" : "3881" }, 
+    { "name" : "Ind C. D. Reynolds", "party_code" : "Ind", "votes" : "538" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "18" } ] },
+  { "name" : "Senator in General Assembly District 10", "contest_number" : "14", "total_votes" : "3922", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Walter S. Felag, Jr.", "party_code" : "DEM", "votes" : "2203" }, 
+    { "name" : "REP Allyn E. Meyers", "party_code" : "REP", "votes" : "1710" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "9" } ] },
+  { "name" : "Senator in General Assembly District 11", "contest_number" : "15", "total_votes" : "3036", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Linda L. Ujifusa", "party_code" : "DEM", "votes" : "2930" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "106" } ] },
+  { "name" : "Senator in General Assembly District 32", "contest_number" : "36", "total_votes" : "2378", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Pamela J. Lauria", "party_code" : "DEM", "votes" : "2276" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "102" } ] },
+  { "name" : "Representative in General Assembly District 68", "contest_number" : "110", "total_votes" : "4838", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM June S. Speakman", "party_code" : "DEM", "votes" : "2826" }, 
+    { "name" : "Ind John W. Hanley", "party_code" : "Ind", "votes" : "1983" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "29" } ] },
+  { "name" : "Representative in General Assembly District 69", "contest_number" : "111", "total_votes" : "5646", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Susan Ann Donovan", "party_code" : "DEM", "votes" : "3577" }, 
+    { "name" : "Ind Sergei M. Sharenko", "party_code" : "Ind", "votes" : "2047" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "22" } ] },
+  { "name" : "Town Administrator TOWN OF BRISTOL", "contest_number" : "121", "total_votes" : "9610", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Ind Steven Contente", "party_code" : "Ind", "votes" : "9421" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "189" } ] },
+  { "name" : "Town Clerk TOWN OF BRISTOL", "contest_number" : "122", "total_votes" : "9359", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Melissa M. Cordeiro", "party_code" : "DEM", "votes" : "9086" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "273" } ] },
+  { "name" : "Town Council TOWN OF BRISTOL", "contest_number" : "123", "total_votes" : "32628", "votes_allowed" : "5", "candidates" : [
+    { "name" : "Ind Antonio A. Teixeira", "party_code" : "Ind", "votes" : "6731" }, 
+    { "name" : "REP Mary A. Parella", "party_code" : "REP", "votes" : "6596" }, 
+    { "name" : "DEM Timothy Edward Sweeney", "party_code" : "DEM", "votes" : "6438" }, 
+    { "name" : "DEM Aaron J. Ley", "party_code" : "DEM", "votes" : "6436" }, 
+    { "name" : "Ind Nathan T. Calouro", "party_code" : "Ind", "votes" : "6131" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "296" } ] },
+  { "name" : "Non-Partisan Regional School Committee TOWN OF BRISTOL", "contest_number" : "124", "total_votes" : "18174", "votes_allowed" : "3", "candidates" : [
+    { "name" : "Megan J. Ferreira", "party_code" : "NON", "votes" : "6280" }, 
+    { "name" : "Glenn T. Donovan", "party_code" : "NON", "votes" : "6138" }, 
+    { "name" : "Margaret Elise Richards", "party_code" : "NON", "votes" : "5553" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "203" } ] },
+  { "name" : "1. CONSTITUTIONAL CONVENTION", "contest_number" : "328", "total_votes" : "10600", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "6994" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "3606" } ] },
+  { "name" : "2. HIGHER EDUCATION FACILITIES - $160,500,000", "contest_number" : "329", "total_votes" : "10752", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "5978" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "4774" } ] },
+  { "name" : "3. HOUSING AND COMMUNITY OPPORTUNITY - $120,000,000", "contest_number" : "330", "total_votes" : "10786", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "7067" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3719" } ] },
+  { "name" : "4. GREEN ECONOMY BONDS - $53,000,000", "contest_number" : "331", "total_votes" : "10786", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "7106" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3680" } ] },
+  { "name" : "5. CULTURAL ARTS AND ECONOMY GRANT PROGRAM - $10,000,000", "contest_number" : "332", "total_votes" : "10734", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "5906" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "4828" }
+  ]}
+]}

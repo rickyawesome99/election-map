@@ -1,0 +1,66 @@
+{ "election_name" : "General Election", "election_date" : "November 05, 2024", "last_updated" : "November 22, 2024 05:00 PM", "precinct_count" : "2", "precincts_reporting" : "2", "contests" : [
+  { "name" : "Presidential Electors For:", "contest_number" : "1", "total_votes" : "2562", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Kamala D. Harris", "party_code" : "DEM", "votes" : "1518" }, 
+    { "name" : "Donald J. Trump", "party_code" : "REP", "votes" : "974" }, 
+    { "name" : "Robert F. Kennedy, Jr.", "party_code" : "Ken", "votes" : "31" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "14" }, 
+    { "name" : "Jill Stein", "party_code" : "Grn", "votes" : "12" }, 
+    { "name" : "Chase Oliver", "party_code" : "Lib", "votes" : "10" }, 
+    { "name" : "Claudia De la Cruz", "party_code" : "S&L", "votes" : "3" }, 
+    { "name" : "Robert &quot;Robby&quot; Wells", "party_code" : "Par", "votes" : "0" } ] },
+  { "name" : "Senator in Congress", "contest_number" : "2", "total_votes" : "2527", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Sheldon Whitehouse", "party_code" : "DEM", "votes" : "1517" }, 
+    { "name" : "REP Patricia Morgan", "party_code" : "REP", "votes" : "1005" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "5" } ] },
+  { "name" : "Representative in Congress District 1", "contest_number" : "3", "total_votes" : "2486", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Gabriel Amo", "party_code" : "DEM", "votes" : "1456" }, 
+    { "name" : "REP Allen R. Waters", "party_code" : "REP", "votes" : "916" }, 
+    { "name" : "Ind C. D. Reynolds", "party_code" : "Ind", "votes" : "111" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "3" } ] },
+  { "name" : "Senator in General Assembly District 12", "contest_number" : "16", "total_votes" : "1886", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Louis DiPalma", "party_code" : "DEM", "votes" : "1820" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "66" } ] },
+  { "name" : "Representative in General Assembly District 71", "contest_number" : "113", "total_votes" : "1818", "votes_allowed" : "1", "candidates" : [
+    { "name" : "DEM Michelle E. McGaw", "party_code" : "DEM", "votes" : "1749" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "69" } ] },
+  { "name" : "Town Moderator TOWN OF LITTLE COMPTON", "contest_number" : "229", "total_votes" : "1991", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Scott A. Morrison", "party_code" : "REP", "votes" : "1950" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "41" } ] },
+  { "name" : "Town Clerk TOWN OF LITTLE COMPTON", "contest_number" : "230", "total_votes" : "2101", "votes_allowed" : "1", "candidates" : [
+    { "name" : "REP Carol A. Wordell", "party_code" : "REP", "votes" : "2075" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "26" } ] },
+  { "name" : "Town Council TOWN OF LITTLE COMPTON", "contest_number" : "231", "total_votes" : "10764", "votes_allowed" : "5", "candidates" : [
+    { "name" : "REP Robert L. Mushen", "party_code" : "REP", "votes" : "1347" }, 
+    { "name" : "DEM Patrick A. McHugh", "party_code" : "DEM", "votes" : "1293" }, 
+    { "name" : "REP Gary S. Mataronas", "party_code" : "REP", "votes" : "1272" }, 
+    { "name" : "DEM Victoria G. Talbot", "party_code" : "DEM", "votes" : "1258" }, 
+    { "name" : "DEM Andrew Wilder Iriarte Moore", "party_code" : "DEM", "votes" : "1190" }, 
+    { "name" : "REP Paul J. Golembeske", "party_code" : "REP", "votes" : "1174" }, 
+    { "name" : "REP Maureen R. Rego", "party_code" : "REP", "votes" : "1105" }, 
+    { "name" : "DEM Martina A. Halsey", "party_code" : "DEM", "votes" : "1059" }, 
+    { "name" : "REP Scott W. Lewis", "party_code" : "REP", "votes" : "1042" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "24" } ] },
+  { "name" : "School Committee TOWN OF LITTLE COMPTON", "contest_number" : "232", "total_votes" : "4669", "votes_allowed" : "2", "candidates" : [
+    { "name" : "DEM Susan D. Chase", "party_code" : "DEM", "votes" : "1240" }, 
+    { "name" : "DEM Amy L. Gleicher", "party_code" : "DEM", "votes" : "1121" }, 
+    { "name" : "REP Michael W. Rocha, II", "party_code" : "REP", "votes" : "1012" }, 
+    { "name" : "REP Brandon E. Pineo", "party_code" : "REP", "votes" : "876" }, 
+    { "name" : "Ind Travis D. Snow", "party_code" : "Ind", "votes" : "417" }, 
+    { "name" : "Write-in", "party_code" : "NON", "votes" : "3" } ] },
+  { "name" : "1. CONSTITUTIONAL CONVENTION", "contest_number" : "328", "total_votes" : "2361", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Reject", "party_code" : "NON", "votes" : "1571" }, 
+    { "name" : "Approve", "party_code" : "NON", "votes" : "790" } ] },
+  { "name" : "2. HIGHER EDUCATION FACILITIES - $160,500,000", "contest_number" : "329", "total_votes" : "2404", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1501" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "903" } ] },
+  { "name" : "3. HOUSING AND COMMUNITY OPPORTUNITY - $120,000,000", "contest_number" : "330", "total_votes" : "2421", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1551" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "870" } ] },
+  { "name" : "4. GREEN ECONOMY BONDS - $53,000,000", "contest_number" : "331", "total_votes" : "2429", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1688" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "741" } ] },
+  { "name" : "5. CULTURAL ARTS AND ECONOMY GRANT PROGRAM - $10,000,000", "contest_number" : "332", "total_votes" : "2435", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "1451" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "984" }
+  ]}
+]}

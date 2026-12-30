@@ -2032,7 +2032,21 @@
     "demVotes": 1883,
     "repVotes": 7504,
     "othVotes": 0,
-    "totalVotes": 9387
+    "totalVotes": 9387,
+    "candidates": [
+     {
+      "name": "Dan Bartel",
+      "party": "R",
+      "votes": 7504,
+      "incumbent": true,
+      "winner": true
+     },
+     {
+      "name": "Cindy Palmer",
+      "party": "D",
+      "votes": 1883
+     }
+    ]
    },
    "19": {
     "demVotes": 0,
@@ -2215,7 +2229,20 @@
     "demVotes": 3725,
     "repVotes": 4491,
     "othVotes": 0,
-    "totalVotes": 8216
+    "totalVotes": 8216,
+    "candidates": [
+     {
+      "name": "Terry Vermeire",
+      "party": "R",
+      "votes": 4491,
+      "winner": true
+     },
+     {
+      "name": "Jesse Mullen",
+      "party": "D",
+      "votes": 3725
+     }
+    ]
    },
    "41": {
     "demVotes": 5423,

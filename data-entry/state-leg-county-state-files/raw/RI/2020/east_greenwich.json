@@ -1,0 +1,46 @@
+{ "election_name" : "General Election", "election_date" : "November 3, 2020", "last_updated" : "November 24, 2020 02:34 PM", "precinct_count" : "6", "precincts_reporting" : "6", "contests" : [
+  { "name" : "Presidential Electors For:", "contest_number" : "301", "total_votes" : "8647", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Joseph R. Biden", "party_code" : "DEM", "votes" : "5218" }, 
+    { "name" : "Donald J. Trump", "party_code" : "REP", "votes" : "3227" }, 
+    { "name" : "Jo Jorgensen", "party_code" : "Lib", "votes" : "104" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "73" }, 
+    { "name" : "Roque &quot;Rocky&quot; De La Fuente", "party_code" : "All", "votes" : "9" }, 
+    { "name" : "Brian Carroll", "party_code" : "AS", "votes" : "8" }, 
+    { "name" : "Gloria La Riva", "party_code" : "S&L", "votes" : "8" } ] },
+  { "name" : "Senator in Congress", "contest_number" : "302", "total_votes" : "8448", "votes_allowed" : "1", "candidates" : [
+    { "name" : "John F. Reed", "party_code" : "DEM", "votes" : "5451" }, 
+    { "name" : "Allen R. Waters", "party_code" : "REP", "votes" : "2993" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "4" } ] },
+  { "name" : "Representative in Congress District 2", "contest_number" : "304", "total_votes" : "8420", "votes_allowed" : "1", "candidates" : [
+    { "name" : "James R. Langevin", "party_code" : "DEM", "votes" : "5007" }, 
+    { "name" : "Robert B. Lancia", "party_code" : "REP", "votes" : "3401" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "12" } ] },
+  { "name" : "Senator in General Assembly District 33", "contest_number" : "337", "total_votes" : "355", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Leonidas P. Raptakis", "party_code" : "DEM", "votes" : "341" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "14" } ] },
+  { "name" : "Senator in General Assembly District 35", "contest_number" : "339", "total_votes" : "7888", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Bridget G. Valverde", "party_code" : "DEM", "votes" : "4459" }, 
+    { "name" : "Charles P. Callanan", "party_code" : "REP", "votes" : "3415" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "14" } ] },
+  { "name" : "Representative in General Assembly District 30", "contest_number" : "372", "total_votes" : "8371", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Justine A. Caldwell", "party_code" : "DEM", "votes" : "4470" }, 
+    { "name" : "Antonio Giarrusso", "party_code" : "REP", "votes" : "3889" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "12" } ] },
+  { "name" : "Town Council TOWN OF EAST GREENWICH", "contest_number" : "477", "total_votes" : "25783", "votes_allowed" : "5", "candidates" : [
+    { "name" : "Mark Schwager", "party_code" : "DEM", "votes" : "5355" }, 
+    { "name" : "Michael J. Zarrella", "party_code" : "DEM", "votes" : "5227" }, 
+    { "name" : "Michael P. Donegan", "party_code" : "DEM", "votes" : "4987" }, 
+    { "name" : "Renu R. Englehart", "party_code" : "DEM", "votes" : "4900" }, 
+    { "name" : "Caryn P. Corenthal", "party_code" : "DEM", "votes" : "4881" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "433" } ] },
+  { "name" : "School Committee TOWN OF EAST GREENWICH", "contest_number" : "478", "total_votes" : "17194", "votes_allowed" : "3", "candidates" : [
+    { "name" : "Kevin Barry Murphy", "party_code" : "DEM", "votes" : "4953" }, 
+    { "name" : "William J. Hangan", "party_code" : "DEM", "votes" : "4342" }, 
+    { "name" : "Timothy F. Munoz", "party_code" : "DEM", "votes" : "4252" }, 
+    { "name" : "Monica M. Mason", "party_code" : "REP", "votes" : "3515" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "132" } ] },
+  { "name" : "1. CHANGING THE OFFICIAL NAME OF THE STATE", "contest_number" : "624", "total_votes" : "8201", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "4688" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "3513" }
+  ]}
+]}

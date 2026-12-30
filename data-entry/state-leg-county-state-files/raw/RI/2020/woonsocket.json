@@ -1,0 +1,66 @@
+{ "election_name" : "General Election", "election_date" : "November 3, 2020", "last_updated" : "November 24, 2020 02:34 PM", "precinct_count" : "13", "precincts_reporting" : "13", "contests" : [
+  { "name" : "Presidential Electors For:", "contest_number" : "301", "total_votes" : "13838", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Joseph R. Biden", "party_code" : "DEM", "votes" : "7289" }, 
+    { "name" : "Donald J. Trump", "party_code" : "REP", "votes" : "6265" }, 
+    { "name" : "Jo Jorgensen", "party_code" : "Lib", "votes" : "154" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "47" }, 
+    { "name" : "Gloria La Riva", "party_code" : "S&L", "votes" : "33" }, 
+    { "name" : "Roque &quot;Rocky&quot; De La Fuente", "party_code" : "All", "votes" : "28" }, 
+    { "name" : "Brian Carroll", "party_code" : "AS", "votes" : "22" } ] },
+  { "name" : "Senator in Congress", "contest_number" : "302", "total_votes" : "12576", "votes_allowed" : "1", "candidates" : [
+    { "name" : "John F. Reed", "party_code" : "DEM", "votes" : "7870" }, 
+    { "name" : "Allen R. Waters", "party_code" : "REP", "votes" : "4685" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "21" } ] },
+  { "name" : "Representative in Congress District 1", "contest_number" : "303", "total_votes" : "12547", "votes_allowed" : "1", "candidates" : [
+    { "name" : "David N. Cicilline", "party_code" : "DEM", "votes" : "8076" }, 
+    { "name" : "Jeffrey Edward Lemire", "party_code" : "Ind", "votes" : "2344" }, 
+    { "name" : "Frederick Wysocki", "party_code" : "Ind", "votes" : "2064" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "63" } ] },
+  { "name" : "Senator in General Assembly District 20", "contest_number" : "324", "total_votes" : "5023", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Roger A. Picard", "party_code" : "DEM", "votes" : "4865" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "158" } ] },
+  { "name" : "Senator in General Assembly District 24", "contest_number" : "328", "total_votes" : "5587", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Melissa A. Murray", "party_code" : "DEM", "votes" : "5337" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "250" } ] },
+  { "name" : "Representative in General Assembly District 49", "contest_number" : "391", "total_votes" : "3393", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Steven J. Lima", "party_code" : "DEM", "votes" : "2155" }, 
+    { "name" : "Vincent J. Bono", "party_code" : "Ind", "votes" : "1219" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "19" } ] },
+  { "name" : "Representative in General Assembly District 50", "contest_number" : "392", "total_votes" : "3861", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Stephen M. Casey", "party_code" : "DEM", "votes" : "3700" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "161" } ] },
+  { "name" : "Representative in General Assembly District 51", "contest_number" : "393", "total_votes" : "3687", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Robert D. Phillips", "party_code" : "DEM", "votes" : "3563" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "124" } ] },
+  { "name" : "Non-Partisan Mayor CITY OF WOONSOCKET", "contest_number" : "621", "total_votes" : "13050", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Lisa Baldelli-Hunt", "party_code" : "NON", "votes" : "7502" }, 
+    { "name" : "Jon D. Brien", "party_code" : "NON", "votes" : "5497" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "51" } ] },
+  { "name" : "Non-Partisan City Council CITY OF WOONSOCKET", "contest_number" : "622", "total_votes" : "59519", "votes_allowed" : "7", "candidates" : [
+    { "name" : "Valerie Gonzalez", "party_code" : "NON", "votes" : "5496" }, 
+    { "name" : "John F. Ward", "party_code" : "NON", "votes" : "5446" }, 
+    { "name" : "David M. Soucy", "party_code" : "NON", "votes" : "5212" }, 
+    { "name" : "James C. Cournoyer", "party_code" : "NON", "votes" : "5081" }, 
+    { "name" : "Daniel M. Gendron", "party_code" : "NON", "votes" : "4872" }, 
+    { "name" : "Denise D. Sierra", "party_code" : "NON", "votes" : "4679" }, 
+    { "name" : "Roger G. Jalette, Sr.", "party_code" : "NON", "votes" : "4479" }, 
+    { "name" : "Garrett S. Mancieri", "party_code" : "NON", "votes" : "4097" }, 
+    { "name" : "Marlene B. Guay", "party_code" : "NON", "votes" : "3922" }, 
+    { "name" : "Alexander G. Kithes", "party_code" : "NON", "votes" : "3849" }, 
+    { "name" : "Margaux S. Morisseau", "party_code" : "NON", "votes" : "3845" }, 
+    { "name" : "Charmaine Webster", "party_code" : "NON", "votes" : "3731" }, 
+    { "name" : "Vaughan G. Miller", "party_code" : "NON", "votes" : "2771" }, 
+    { "name" : "Michael Disney", "party_code" : "NON", "votes" : "1714" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "325" } ] },
+  { "name" : "Non-Partisan School Committee CITY OF WOONSOCKET", "contest_number" : "623", "total_votes" : "32644", "votes_allowed" : "5", "candidates" : [
+    { "name" : "Paul A. Bourget", "party_code" : "NON", "votes" : "7071" }, 
+    { "name" : "Amie L. Costa", "party_code" : "NON", "votes" : "6778" }, 
+    { "name" : "Lynn B. Kapiskas", "party_code" : "NON", "votes" : "6528" }, 
+    { "name" : "Donald G. Burke", "party_code" : "NON", "votes" : "6171" }, 
+    { "name" : "Alan M. LeClaire", "party_code" : "NON", "votes" : "5779" }, 
+    { "name" : "WRITE-IN", "party_code" : "NON", "votes" : "317" } ] },
+  { "name" : "1. CHANGING THE OFFICIAL NAME OF THE STATE", "contest_number" : "624", "total_votes" : "11387", "votes_allowed" : "1", "candidates" : [
+    { "name" : "Approve", "party_code" : "NON", "votes" : "5820" }, 
+    { "name" : "Reject", "party_code" : "NON", "votes" : "5567" }
+  ]}
+]}
